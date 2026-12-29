@@ -1,168 +1,481 @@
 {
  "medical": true,
- "title": "Urticaria (Hives)",
+ "clinicalScope": "Urticaria in children and adults presenting to East African and low-resource hospitals",
+ "title": "Urticaria",
  "subject": "Medicine",
- "summary": "Urticaria is a transient, pruritic wheal‑and‑flare skin eruption caused by mast‑cell degranulation. It ranges from mild, self‑limited episodes to severe, life‑threatening angio‑edema. Management focuses on identifying triggers, controlling symptoms, and preventing complications.",
+ "summary": "Urticaria means itchy, raised skin patches called wheals that come and go within a day. It happens when mast cells release histamine, making small blood vessels leak fluid into the skin.",
  "aka": [
-  "hives",
-  "wheals",
-  "angio‑edema (when deep)"
+  "Hives",
+  "Nettle rash"
+ ],
+ "glance": [
+  {
+   "a": "Core lesion",
+   "b": "Itchy wheal that fades within 24 hours"
+  },
+  {
+   "a": "Main mediator",
+   "b": "Histamine from mast cells"
+  },
+  {
+   "a": "Key distinction",
+   "b": "Acute lasts under six weeks; chronic lasts six weeks or more"
+  },
+  {
+   "a": "Danger sign",
+   "b": "Swelling of the throat or tongue that may block breathing"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Urticaria presents as erythematous, edematous plaques (wheals) that appear suddenly, last <24 h each, and are intensely itchy. Diagnosis is clinical; no skin biopsy is needed unless atypical.",
+   "h": "Definition and classification",
+   "p": "Urticaria is a common skin disorder in which mast cells release histamine, causing dermal blood vessels to leak fluid and form itchy wheals. It is classified by duration and by whether a trigger is identified.",
    "b": [
-    "Wheal: raised, blanchable, pruritic plaque lasting <24 h",
-    "Flare: surrounding erythema due to vasodilation",
-    "Angio‑edema: deeper, non‑blanching swelling of lips, eyelids, genitalia"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is graded by extent, impact on daily activities, and presence of systemic features (e.g., airway compromise). The Urticaria Activity Score (UAS7) quantifies daily wheal and itch counts over a week.",
-   "b": [
-    "Mild: <20 % BSA, no sleep disturbance",
-    "Moderate: 20‑50 % BSA or sleep disturbance",
-    "Severe: >50 % BSA, angio‑edema, or anaphylaxis risk"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, the most common triggers are infections, drugs, and insect bites; idiopathic cases dominate when no trigger is found.",
-   "b": [
-    "Infections: viral (hepatitis B, HIV), parasitic (schistosomiasis, malaria)",
-    "Drugs: antibiotics (penicillins, sulfonamides), NSAIDs, opiates",
-    "Insect venom: bees, wasps, ants",
-    "Food allergens: peanuts, shellfish, tropical fruits",
-    "Physical triggers: cold, pressure, sunlight",
-    "Autoimmune/idiopathic: >50 % of chronic cases"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report sudden onset of itchy wheals that migrate across the body, often with a burning sensation. Angio‑edema may involve lips, eyelids, or genitalia and can threaten the airway.",
-   "b": [
-    "Wheals appear and fade within minutes to hours",
-    "Itch is the dominant symptom; pain suggests cellulitis",
-    "Systemic signs (wheezing, hypotension) suggest anaphylaxis"
-   ]
-  },
-  {
-   "h": "Investigations",
+    "Wheal: raised, pale-centred, itchy skin swelling with red edge that resolves within 24 hours",
+    "Angioedema: deeper swelling of dermis and subcutaneous tissue, often lips, eyelids or tongue",
+    "Acute urticaria: wheals present for less than six weeks",
+    "Chronic urticaria: wheals occurring most days for six weeks or more",
+    "Spontaneous urticaria: no external trigger identified",
+    "Inducible urticaria: wheals triggered by heat, cold, pressure, vibration or exercise"
+   ],
    "t": [
     {
-     "a": "Complete blood count",
-     "b": "Detect eosinophilia or infection; eosinophilia supports allergic or parasitic cause"
+     "a": "Skin lesion",
+     "b": "Confirms wheal if it appears, itches and fades within a day"
     },
     {
-     "a": "Serum IgE (if available)",
-     "b": "Elevated in IgE‑mediated urticaria; normal does not exclude disease"
-    },
-    {
-     "a": "Skin prick or specific IgE testing",
-     "b": "Identify IgE‑mediated allergens; not essential for acute management"
-    },
-    {
-     "a": "HIV, hepatitis B serology",
-     "b": "Screen for infections that can precipitate chronic urticaria in endemic areas"
-    },
-    {
-     "a": "Thyroid function tests",
-     "b": "Autoimmune thyroid disease is linked to chronic urticaria"
-    },
-    {
-     "a": "If labs unavailable",
-     "b": "Rely on thorough history and trial of avoidance; treat empirically"
+     "a": "Duration history",
+     "b": "Separates acute from chronic at six weeks"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Airway obstruction from angio‑edema, hypotension, or progression to anaphylaxis requires immediate emergency care.",
+   "h": "Epidemiology",
+   "p": "Urticaria affects people of all ages and both sexes, with acute episodes common in children and chronic disease more frequent in adults. It is not infectious and does not spread from person to person.",
    "b": [
-    "Rapid swelling of tongue, lips, or throat",
-    "Stridor, wheeze, or dyspnea",
-    "Sudden drop in blood pressure or syncope"
+    "Lifetime occurrence is common worldwide, including Kenya and other East African countries",
+    "Acute urticaria is frequent in children after infections, foods or insect bites",
+    "Chronic spontaneous urticaria is more common in adults, especially women",
+    "No person-to-person transmission because it is not caused by an organism",
+    "Environmental triggers such as heat, sweat and plant contact are relevant in warm climates",
+    "Limited published East African figures, so exact local prevalence is uncertain"
+   ],
+   "t": [
+    {
+     "a": "History of onset",
+     "b": "Links first episode to food, drug, infection, sting or physical trigger"
+    },
+    {
+     "a": "Duration and recurrence",
+     "b": "Classifies acute versus chronic at six weeks"
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "First‑line therapy is a non‑sedating H1‑antihistamine; escalation to higher doses, H2 blockers, or short courses of oral corticosteroids follows if control is inadequate. Epinephrine is reserved for anaphylaxis.",
+   "h": "Aetiology and risk factors",
+   "p": "Most acute urticaria results from type I hypersensitivity in which allergen-bound IgE triggers mast-cell degranulation, while some drugs and physical factors cause direct mast-cell release. Chronic cases are often autoimmune or idiopathic.",
    "b": [
-    "Second‑generation H1‑antihistamine (e.g., cetirizine) – blocks histamine receptors, minimal sedation",
-    "Increase H1‑antihistamine dose up to fourfold if needed",
-    "Add H2‑antihistamine (e.g., ranitidine) for refractory cases",
-    "Short course oral prednisolone (≤10 days) for severe flare‑ups",
-    "Epinephrine auto‑injector for angio‑edema threatening airway",
-    "Identify and avoid trigger (drug, food, insect bite)",
-    "Educate patient on self‑administration of epinephrine"
+    "Type I hypersensitivity: allergen cross-links IgE on mast cells causing histamine release",
+    "Common triggers: foods, drugs, insect stings, pollen, latex and infections",
+    "IgE-independent release: opioids and some antibiotics directly activate mast cells",
+    "Physical triggers: heat, cold, pressure, sunlight, vibration and exercise",
+    "Chronic spontaneous urticaria may involve autoantibodies against IgE or its receptor",
+    "Hereditary angioedema: inherited C1 inhibitor deficiency causing complement activation and swelling without itch"
+   ],
+   "t": [
+    {
+     "a": "Allergy history",
+     "b": "Identifies likely trigger such as food, drug or sting"
+    },
+    {
+     "a": "Family history of swelling",
+     "b": "Suggests hereditary angioedema rather than ordinary urticaria"
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Chronic urticaria (>6 weeks) warrants review after 2‑4 weeks of optimized antihistamine therapy. Counsel on trigger avoidance and provide an action plan for recurrence.",
+   "h": "Pathogenesis: how it develops",
    "b": [
-    "Re‑assess UAS7 to gauge response",
-    "Consider referral to allergy/immunology if no trigger identified",
-    "Vaccinate against hepatitis B and maintain HIV prophylaxis in endemic areas"
+    "Trigger binds IgE already attached to mast cells in the skin",
+    "Mast cells degranulate and release histamine and other mediators",
+    "Histamine acts on H1 receptors in dermal small vessels",
+    "Vessels become leaky and fluid escapes into the dermis",
+    "Local oedema forms a raised, pale-centred wheal with red flare",
+    "Nerve endings are stimulated, producing itch; each wheal usually fades within 24 hours"
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Pathology and organ changes",
+   "p": "Urticaria results from localized mast cell degranulation in the dermis, causing dermal microvascular hyperpermeability. Grossly, lesions appear as evanescent, raised, erythematous wheals with surrounding flare. Microscopically, there is dermal edema and a sparse perivascular lymphocytic infiltrate.",
    "b": [
-    "Erythema multiforme – target lesions, fixed location",
-    "Contact dermatitis – localized to exposure site, slower onset",
-    "Cellulitis – painful, warm, often febrile, no blanching wheals"
+    "Mast cell degranulation triggers dermal capillary leakage",
+    "Wheals arise from localized dermal edema and erythema",
+    "Lesions are evanescent, fading within 24 hours",
+    "No primary skin lesion; surface may appear normal between flares",
+    "Histology shows dermal edema and perivascular inflammation",
+    "Eosinophils may be present in chronic urticaria"
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Clinical features",
+   "p": "Urticaria presents as intensely pruritic, transient wheals that may be accompanied by angioedema. Wheals vary in size, have a pale center and erythematous border, and resolve without bruising or scaling. Angioedema involves deeper dermal or subcutaneous tissue, often affecting the face, lips, or extremities.",
    "b": [
-    "Normal eosinophil count does not exclude allergic urticaria",
-    "Negative skin prick test does not rule out non‑IgE mediated triggers"
+    "Wheals are pruritic, erythematous, and pale-centered",
+    "Individual lesions fade within hours without trace",
+    "Angioedema causes non-pitting swelling of lips or eyes",
+    "Systemic symptoms may include headache or abdominal pain",
+    "Physical triggers may induce wheals within minutes",
+    "Chronic urticaria lasts more than 6 weeks"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history should identify potential triggers, duration, and associated symptoms. Examination should look for wheals, angioedema, and signs of anaphylaxis. In resource-limited settings, assess for insect sting exposure and new drug intake.",
+   "b": [
+    "Ask about recent drug, food, or insect sting exposure",
+    "Document duration of individual wheals and total episode length",
+    "Examine skin for wheals and areas of angioedema",
+    "Check for associated throat tightness or breathing difficulty",
+    "Review for history of similar episodes or atopy",
+    "Examine for chronicity: present >6 weeks suggests chronic"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory investigations are usually not required for acute urticaria but may help identify underlying cause in chronic cases. Interpretation relies on clinical correlation rather than isolated thresholds.",
+   "b": [
+    "Serum total IgE: elevated in atopic or allergic triggers",
+    "CBC with differential: eosinophilia suggests allergic etiology",
+    "ESR or CRP: may be raised in chronic inflammatory disease",
+    "Complement levels (C4): low in hereditary angioedema",
+    "Specific allergen testing: only if history strongly points to a cause",
+    "Biopsy: reserved for atypical or treatment-resistant cases"
+   ],
+   "t": [
+    {
+     "a": "Serum total IgE",
+     "b": "Answers if atopic basis exists; elevated suggests allergic trigger"
+    },
+    {
+     "a": "CBC with differential",
+     "b": "Answers if eosinophilia present; supports allergic etiology"
+    },
+    {
+     "a": "Complement C4 level",
+     "b": "Answers if low; suggests hereditary angioedema"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Urticaria means itchy, raised wheals from mast cell release of histamine and other mediators. It must be separated from other itchy rashes and from angioedema, which affects deeper skin and can block the airway.",
+   "b": [
+    "Contact dermatitis: itchy rash at the site of contact with an irritant or allergen, without fleeting wheals.",
+    "Atopic dermatitis: chronic itchy eczema in flexures, with dry skin and lichenification, not transient wheals.",
+    "Insect bites: localised papules or blisters at bite sites, persisting for days rather than hours.",
+    "Angioedema: deeper swelling of lips, eyelids or throat, often non-itchy and lasting longer than urticaria.",
+    "Hereditary angioedema: recurrent swelling without urticaria or itch, due to C1 inhibitor deficiency, risk of airway obstruction.",
+    "Anaphylaxis: urticaria plus wheeze, stridor, throat tightness, hypotension or collapse; treat as an emergency."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Urticaria is classified by duration and by whether a trigger is found. Acute disease lasts less than six weeks; chronic disease persists for six weeks or more.",
+   "b": [
+    "Acute urticaria: wheals present for less than six weeks, often triggered by foods, drugs, infections or insect stings.",
+    "Chronic spontaneous urticaria: wheals most days for six weeks or longer with no identifiable external trigger.",
+    "Chrinducible urticaria: wheals appear after a definite physical trigger such as heat, cold, pressure or exercise.",
+    "Mild: limited itchy wheals without swelling of the lips, tongue or throat and no breathing difficulty.",
+    "Moderate: widespread wheals with marked itch or facial angioedema but stable airway and circulation.",
+    "Severe: any wheeze, stridor, throat tightness, hypotension or collapse indicates anaphylaxis and needs immediate adrenaline."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "First assess airway, breathing and circulation. Remove any obvious trigger and treat mild disease with a non-sedating antihistamine; reserve adrenaline for anaphylaxis.",
+   "b": [
+    "Check airway, breathing, circulation, oxygen saturation and blood pressure in every patient with widespread urticaria.",
+    "Stop suspected foods, drugs, insect exposure or physical triggers when a clear cause is identified.",
+    "Give a non-sedating second-generation antihistamine for itchy wheals without airway or circulatory compromise.",
+    "Use a short course of oral corticosteroids only for severe or prolonged episodes, not for routine chronic urticaria.",
+    "Give intramuscular adrenaline immediately for anaphylaxis: airway swelling, wheeze, stridor, hypotension or collapse.",
+    "Refer to an allergy or immunology clinic when the cause is unclear, disease is chronic, or anaphylaxis has occurred."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Second-generation H1 antihistamines are first-line for itchy wheals because they cause less sedation. Adrenaline is the life-saving drug for anaphylaxis.",
+   "b": [
+    "Cetirizine: selective H1 receptor antagonist; blocks histamine-mediated itch, wheal and flare; oral, well absorbed, partly renally excreted; adverse effects include mild sedation, headache and dry mouth; avoid in severe renal impairment; may add to sedatives; monitor for drowsiness and urinary retention.",
+    "Loratadine: selective H1 antagonist; oral, undergoes first-pass hepatic metabolism to active desloratadine; adverse effects include headache, dry mouth and rare sedation; caution in severe liver disease; may interact with strong CYP3A4 inhibitors; monitor liver function and sedation.",
+    "Adrenaline: alpha and beta adrenergic agonist; reverses vasodilation, bronchospasm and angioedema; intramuscular absorption is rapid; metabolised by COMT and MAO; adverse effects include tremor, palpitations, hypertension and arrhythmia; avoid in uncontrolled coronary disease; interacts with beta-blockers and tricyclic antidepressants; monitor pulse, blood pressure and oxygen s"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Urticaria is usually benign but can signal severe allergy or underlying disease. Watch for systemic involvement or organ compromise.",
+   "b": [
+    "Angioedema without urticaria may threaten airway",
+    "Systemic anaphylaxis features: wheeze, low blood pressure, collapse",
+    "Chronic urticaria may mask autoimmune thyroid disease",
+    "Stevens-Johnson syndrome features: mucosal blistering, skin detachment",
+    "Drug reaction with eosinophilia and systemic symptoms: fever, rash, organ involvement",
+    "Elevated tryptase suggests mast cell activation disorder"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, lactation, infancy, older age and chronic illness change urticaria risk and treatment choices.",
+   "b": [
+    "Pregnancy: avoid oral antihistamines unless benefits outweigh risks; topical agents preferred",
+    "Breastfeeding: most second-generation antihisteroids compatible, confirm with local protocol",
+    "Newborns and children: use weight-based dosing of safe antihistamines; avoid codeine",
+    "Older people: increased sensitivity to anticholinergic effects; start low, go slow",
+    "Kidney disease: adjust antihistamine doses; avoid cumulative toxic drugs",
+    "Liver disease: prefer non-sedating antihistamines; monitor for accumulation",
+    "HIV: higher incidence of chronic urticaria; rule out opportunistic infections"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Identify and avoid triggers; most acute cases resolve without recurrence. Chronic urticaria requires long-term control.",
+   "b": [
+    "Primary prevention: avoid known triggers (foods, drugs, insect stings) when possible",
+    "Secondary prevention: early antihistamine use stops progression to severe reactions",
+    "Tertiary prevention: chronic disease management prevents quality-of-life impact",
+    "Vaccination: no specific vaccine; ensure routine immunisations up to date",
+    "Screening: check thyroid function in chronic urticaria; test for hepatitis if indicated",
+    "Follow-up: reassess control every 3 months; step down medication if symptoms absent 6 months",
+    "Prognosis: acute urticaria resolves in days to weeks; chronic may remit spontaneously after years"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapid swelling of tongue, lips, or throat",
-  "Stridor, wheezing, or difficulty breathing",
-  "Sudden hypotension or loss of consciousness"
+  "Sudden throat swelling or voice change",
+  "Difficulty breathing or wheeze",
+  "Rapid drop in blood pressure or fainting",
+  "Severe abdominal pain with vomiting",
+  "Swelling of lips/genitals with airway compromise"
  ],
  "faq": [
   {
-   "q": "Why do wheals disappear within 24 hours?",
-   "a": "Mast‑cell mediators cause transient vascular leakage that resolves as the fluid is reabsorbed."
+   "q": "What is the primary pathophysiology of acute urticaria?",
+   "a": "Mast cell degranulation causing dermal microvascular leakage and wheal formation."
   },
   {
-   "q": "Can antihistamines be used in pregnancy?",
-   "a": "Second‑generation antihistamines are considered low risk; avoid sedating first‑generation agents unless necessary."
+   "q": "How does hereditary angioedema differ from allergic urticaria?",
+   "a": "It is due to C1‑esterase inhibitor deficiency, not IgE, and lacks urticaria."
   },
   {
-   "q": "When is chronic urticaria diagnosed?",
-   "a": "When wheals or angio‑edema persist for more than six weeks."
+   "q": "When is epinephrine indicated in a patient with urticaria?",
+   "a": "When any sign of anaphylaxis such as airway compromise, hypotension, or respiratory distress is present."
   }
  ],
  "exam": [
-  "A 28‑year‑old farmer presents with sudden itchy wheals and lip swelling after a bee sting – what immediate steps do you take? — Assess airway, give epinephrine if airway threatened, then give H1‑antihistamine.",
-  "How does chronic urticaria differ from acute urticaria in terms of work‑up? — Chronic (>6 weeks) requires basic labs (CBC, thyroid, hepatitis, HIV) and consideration of autoimmune causes.",
-  "Why is a second‑generation H1‑antihistamine preferred over diphenhydramine in most patients? — Provides effective itch control with minimal sedation, preserving cognition for ward duties.",
-  "A patient on high‑dose cetirizine still has daily wheals – what is the next pharmacologic option? — Add an H2‑antihistamine or a short course of oral corticosteroid; consider omalizumab if available.",
-  "What clinical feature distinguishes urticaria from cellulitis? — Urticaria wheals blanch with pressure and resolve within 24 h; cellulitis is painful, warm, and progressive.",
-  "In a low‑resource setting without serum IgE, how would you identify an allergic trigger? — Detailed exposure history, temporal relation to meals/drugs, and trial of avoidance; skin prick testing only if available.",
-  "Explain the pathophysiology of hereditary angio‑edema and why standard antihistamines may fail. — Deficiency of C1‑esterase inhibitor leads to unchecked bradykinin production; antihistamines target histamine, not bradykinin.",
-  "What red‑flag symptom in a patient with urticaria mandates emergency referral? — Rapid onset of airway‑compromising angio‑edema or hypotension indicating anaphylaxis."
+  "What is the first step in managing a patient with acute urticaria and no anaphylaxis signs? — Assess airway, give a second‑generation antihistamine, observe.",
+  "How do you differentiate urticaria from cellulitis on exam? — Urticaria has transient, blanchable wheals; cellulitis is fixed, warm, non‑blanching.",
+  "Why are systemic corticosteroids not first‑line for isolated urticaria? — They have slower onset and more side effects; antihistamines work faster.",
+  "What trigger should be specifically asked about in East African settings? — Insect stings, local herbal medicines, and antibiotics.",
+  "When is referral to a specialist indicated for chronic urticaria? — Symptoms persist >6 weeks despite optimal antihistamine therapy.",
+  "What laboratory test is useful if hereditary angioedema is suspected? — Quantitative C4 and C1‑esterase inhibitor level.",
+  "Why is epinephrine auto‑injector preferred over oral antihistamines in anaphylaxis? — It provides rapid vasoconstriction and bronchodilation, reversing life‑threatening symptoms.",
+  "What feature on history suggests a non‑IgE mediated urticaria? — Onset after opiate or radiocontrast exposure without prior sensitisation.",
+  "How would you counsel a patient about avoiding triggers? — Identify and avoid known foods, drugs, insects; keep a symptom diary.",
+  "What is the role of a second‑generation antihistamine in chronic urticaria? — Daily dosing reduces wheals and itch with minimal sedation."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient develops itchy, raised, erythematous skin lesions that appear and disappear within 24 hours. What is the primary mechanism?",
+   "o": [
+    "IgE-mediated mast cell degranulation",
+    "IgG-mediated complement activation",
+    "T-cell mediated delayed hypersensitivity",
+    "Direct bacterial toxin effect",
+    "IgA-mediated immune complex deposition"
+   ],
+   "a": 0,
+   "e": "Urticaria wheals result from mast cell degranulation causing dermal vascular leak, commonly via IgE type I hypersensitivity. The other options describe different hypersensitivity or infectious mechanisms."
+  },
+  {
+   "q": "Which feature best distinguishes urticarial wheals from fixed erythematous plaques?",
+   "o": [
+    "Lesions resolve within 24 hours without scarring",
+    "Lesions persist for weeks with scale",
+    "Lesions are painful and ulcerate",
+    "Lesions are always purpuric",
+    "Lesions occur only on sun-exposed skin"
+   ],
+   "a": 0,
+   "e": "Urticarial wheals are transient, typically fading within 24 hours and leaving no mark. Persistent, scaly, ulcerated, purpuric, or sun-distributed lesions suggest other diagnoses."
+  },
+  {
+   "q": "A patient has recurrent swelling of the lips and eyelids without itching or wheals, with a family history of similar episodes. What is the likely underlying defect?",
+   "o": [
+    "C1 esterase inhibitor deficiency",
+    "IgE antibody excess",
+    "Platelet dysfunction",
+    "Iron deficiency",
+    "Vitamin C deficiency"
+   ],
+   "a": 0,
+   "e": "Recurrent non-pruritic angioedema with a family pattern suggests hereditary angioedema due to C1 esterase inhibitor deficiency. IgE excess causes wheals and itching; the others do not cause this pattern."
+  },
+  {
+   "q": "Which finding in a patient with urticaria indicates possible anaphylaxis rather than isolated skin disease?",
+   "o": [
+    "Wheeze and throat tightness",
+    "Mild itching limited to the trunk",
+    "Lesions lasting less than one hour",
+    "Family history of allergy",
+    "Recent pollen exposure"
+   ],
+   "a": 0,
+   "e": "Respiratory symptoms such as wheeze or throat tightness signal airway involvement and possible anaphylaxis. Isolated itching, short-lived wheals, family history, or pollen exposure alone do not define anaphylaxis."
+  },
+  {
+   "q": "Which investigation is most useful to confirm chronic spontaneous urticaria?",
+   "o": [
+    "Detailed history and physical examination",
+    "Skin biopsy for all patients",
+    "Routine skin prick testing for foods",
+    "Random total IgE alone",
+    "Chest X-ray"
+   ],
+   "a": 0,
+   "e": "Chronic spontaneous urticaria is diagnosed clinically from the history and examination; routine allergy testing is not indicated unless a specific trigger is suggested. Biopsy, isolated IgE, and chest X-ray are not standard confirmatory tests."
+  },
+  {
+   "q": "A child develops urticaria and facial swelling within minutes of eating peanuts. What is the most important immediate clinical priority?",
+   "o": [
+    "Assess airway, breathing, and circulation",
+    "Apply topical steroid to the skin",
+    "Observe for 10 minutes without intervention",
+    "Request a food allergy skin test",
+    "Start an elimination diet at home"
+   ],
+   "a": 0,
+   "e": "Rapid-onset urticaria with facial swelling may progress to anaphylaxis, so immediate assessment of airway, breathing, and circulation is essential. Topical steroids, observation, testing, or dietary changes are not first priorities."
+  },
+  {
+   "q": "A 35-year-old male presents with sudden onset of pruritic wheals and lip swelling 30 minutes after taking a new antibiotic. He has no respiratory distress. What is the most likely trigger mechanism?",
+   "o": [
+    "IgE-mediated type I hypersensitivity",
+    "IgG-mediated type II hypersensitivity",
+    "Direct mast cell degranulation without IgE",
+    "Immune complex deposition type III",
+    "T-cell mediated delayed type IV"
+   ],
+   "a": 2,
+   "e": "The stem describes acute urticaria after antibiotic exposure without respiratory symptoms. Opiates and certain antibiotics directly cause mast cell degranulation independent of IgE, unlike typical allergic triggers which require IgE binding."
+  },
+  {
+   "q": "A 28-year-old female develops painful swelling of the lips and eyelids without urticaria. She reports a family history of similar episodes. What is the most likely diagnosis?",
+   "o": [
+    "Idiopathic urticaria",
+    "Hereditary angioedema",
+    "Acute contact dermatitis",
+    "Drug eruption",
+    "Systemic lupus erythematosus"
+   ],
+   "a": 1,
+   "e": "The absence of urticaria with family history suggests hereditary angioedema due to C1 esterase inhibitor deficiency. This involves uncontrolled complement activation affecting lips, throat and eyelids, unlike IgE-mediated urticaria."
+  },
+  {
+   "q": "A 45-year-old male with known chronic urticaria presents with sudden stridor and respiratory difficulty. What is the immediate priority?",
+   "o": [
+    "Oral antihistamine",
+    "Intramuscular adrenaline",
+    "Inhaled bronchodilator",
+    "Observation only",
+    "Oral corticosteroid"
+   ],
+   "a": 1,
+   "e": "Stridor indicates potential laryngeal involvement which can compromise the airway. Intramuscular adrenaline is the first-line treatment for anaphylaxis with airway compromise, acting as a potent vasoconstrictor and bronchodilator."
+  },
+  {
+   "q": "A 5-year-old child in a resource-limited setting presents with urticaria and abdominal pain. Which associated feature would most concern you for anaphylaxis?",
+   "o": [
+    "Isolated skin rash",
+    "Abdominal pain with vomiting",
+    "Mild itching without wheeze",
+    "Single wheal on arm",
+    "Clear urine output"
+   ],
+   "a": 1,
+   "e": "Abdominal pain with vomiting is a cardinal manifestation of anaphylaxis representing gastrointestinal involvement. The presence of urticaria plus any organ system manifestation (respiratory, cardiovascular, gastrointestinal) defines anaphylaxis."
+  },
+  {
+   "q": "A 60-year-old female with chronic urticaria refractory to antihistamines requires second-line management. What is the recommended next step?",
+   "o": [
+    "Increase antihistamine dose 4-fold",
+    "Add oral corticosteroid",
+    "Omalizumab injection",
+    "Immunosuppressive cyclophosphamide",
+    "Discontinue all treatment"
+   ],
+   "a": 2,
+   "e": "Omalizumab (anti-IgE monoclonal antibody) is the recommended add-on therapy for chronic spontaneous urticaria inadequately controlled by H1-antihistamines. Corticosteroids are for short-term use only due to side effects."
+  },
+  {
+   "q": "A 25-year-old male with urticaria and angioedema is found to have low C4 and C1 esterase inhibitor levels. What is the most likely underlying condition?",
+   "o": [
+    "Allergic rhinitis",
+    "Systemic mastocytosis",
+    "Hereditary angioedema type I",
+    "Cutaneous T-cell lymphoma",
+    "Vasculitis"
+   ],
+   "a": 2,
+   "e": "Low C4 and C1 esterase inhibitor levels are diagnostic of hereditary angioedema type I, an inherited deficiency causing uncontrolled complement activation. This differs from allergic urticaria where complement levels are normal."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient develops itchy raised skin lesions that appear and disappear within hours. Name the lesions and state the main mechanism.",
+   "marks": 5,
+   "answer": "The lesions are wheals (hives). Mast cells degranulate and release histamine. Histamine increases dermal microvascular permeability, causing local oedema, erythema and pruritus. Most cases are type I hypersensitivity mediated by IgE."
+  },
+  {
+   "q": "List four common triggers of acute urticaria.",
+   "marks": 5,
+   "answer": "Foods such as nuts, eggs or shellfish; medications such as antibiotics or opiates; insect stings; and aeroallergens such as pollen. Physical triggers such as heat, cold or pressure may also cause wheals."
+  },
+  {
+   "q": "A patient with urticaria has throat tightness and wheeze. Name the syndrome and state the first-line treatment.",
+   "marks": 5,
+   "answer": "This is anaphylaxis. Give intramuscular adrenaline immediately into the anterolateral thigh. Call for help, lie the patient flat, give oxygen and establish intravenous access if available."
+  },
+  {
+   "q": "Distinguish urticaria from hereditary angioedema.",
+   "marks": 5,
+   "answer": "Urticaria causes itchy wheals that come and go within hours and is usually IgE mediated. Hereditary angioedema is caused by C1 esterase inhibitor deficiency, causes non-itchy swelling of lips, throat, eyelids, genitals or limbs, and may obstruct the airway."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss urticaria under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Common triggers include foods such as nuts, eggs, milk or shellfish; medications such as antibiotics and opiates; insect stings; and aeroallergens such as pollen. Infections, physical stimuli such as heat, cold, pressure or sunlight, and contact with latex may also provoke wheals. Many cases are idiopathic. Hereditary angioedema is a separate inherited disorder caused by C1 esterase inhibitor deficiency. **Mechanism (4 marks)** Antigen binds IgE on mast cells, causing degranulation. Histamine and other mediators increase dermal microvascular permeability, producing local oedema, erythema and itching. Opiates and some antibiotics can directly trigger mast cell release without IgE. In hereditary angioedema, uncontrolled complement activation increases vascular leakage and causes deep tissue swelling. **Clinical features (4 marks)** Urticaria presents as raised, erythematous, intensely itchy wheals of varying size. Individual wheals usually resolve within 24 hours while new lesions appear. Angioedema causes deeper, non-pitting swelling of lips, eyelids, tongue, throat, genitals or extremities. Throat tightness, wheeze, stridor, vomiting, abdominal pain or faintness suggests anaphylaxis. **Investigations (4 marks)** Diagnosis is mainly clinical. In low-resource settings, test for malaria and other common infections if fever is present. Consider a full blood count, erythrocyte sedimentation rate, C-reactive protein, thyroid function and liver tests when a systemic cause is suspected. Allergy testing is rarely available and is not required for routine management. **Management (4 marks)** Identify and remove the trigger. Give a second-generation antihistamine such as cetirizine or loratadine; chlorpheniramine may be used where these are unavailable. For severe or persistent disease, add short-course oral prednisolone under supervision. For anaphylaxis, give intramuscular adrenaline immediately, position the patient flat, give oxygen, establish intravenous access and arrange urgent airway support. **Complications (4 marks)** The major complication is anaphylaxis with airway obstruction from laryngeal angioedema, bronchospasm or cardiovascular collapse. Chronic urticaria can cause sleep disturbance, poor concentration and reduced quality of life. Swelling of the face, genitals or hands may cause functional impairment and distress."
+  }
  ],
  "related": [
+  "Angioedema",
   "Anaphylaxis",
-  "Angio‑edema",
   "Drug hypersensitivity reactions",
-  "Atopic dermatitis",
-  "Autoimmune thyroid disease",
-  "Parasitic skin manifestations"
+  "Mast cell disorders",
+  "Chronic spontaneous urticaria",
+  "C1‑esterase inhibitor deficiency"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-02",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,249 +1,510 @@
 {
  "medical": true,
- "title": "Acute Glomerulonephritis in Paediatrics",
+ "clinicalScope": "Acute post-streptococcal glomerulonephritis in children in East African low-resource hospitals",
+ "title": "Acute Glomerulonephritis",
  "subject": "Paediatrics",
- "summary": "Acute glomerulonephritis (AGN) is an immune‑mediated inflammation of the glomerulus, often following infection. It presents with haematuria, oedema and hypertension, and requires prompt assessment of renal function and underlying cause.",
+ "summary": "Acute glomerulonephritis is sudden inflammation of the kidney filters after an infection, causing cola-coloured urine, swelling and high blood pressure. Technically it is immune-mediated glomerular inflammation, often post-streptococcal, with haematuria, proteinuria, oedema and hypertension.",
  "aka": [
-  "Post‑streptococcal GN",
-  "Acute post‑infectious GN"
+  "Post-streptococcal glomerulonephritis",
+  "Post-infectious glomerulonephritis"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Group A beta-haemolytic streptococcal throat or skin infection"
+  },
+  {
+   "a": "Key test",
+   "b": "Urinalysis showing blood and protein; low complement C3"
+  },
+  {
+   "a": "Pattern",
+   "b": "Cola-coloured urine, facial puffiness, raised blood pressure"
+  },
+  {
+   "a": "Care",
+   "b": "Treat infection, control blood pressure and fluid, monitor kidney function"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "AGN is characterised by sudden onset of glomerular inflammation, usually immune‑complex mediated. Diagnosis rests on clinical features, urinalysis, renal function and, where available, serology.",
+   "h": "Definition and classification",
+   "p": "Acute glomerulonephritis is sudden immune inflammation of the glomeruli, the kidney's filtering units. It is classified by cause as post-infectious, especially post-streptococcal, or non-infectious such as lupus or vasculitis.",
    "b": [
-    "Haematuria (cola‑red urine), proteinuria, oedema, hypertension"
-   ],
+    "Immune inflammation of glomeruli causing haematuria, proteinuria, oedema and hypertension",
+    "Most often follows Group A streptococcal throat or skin infection one to three weeks earlier",
+    "Nephritic syndrome pattern: blood and protein in urine with reduced urine output",
+    "Distinct from nephrotic syndrome, which has heavy proteinuria and low albumin",
+    "Post-streptococcal is the common childhood type in East Africa",
+    "Rapidly progressive glomerulonephritis is a separate, faster kidney-loss entity"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It mainly affects school-aged children, more often boys, after common throat or skin infections. It occurs worldwide and is frequent in East Africa where sore throats and impetigo are common.",
+   "b": [
+    "Common in children aged five to twelve years",
+    "More frequent in boys than girls",
+    "Follows untreated Group A streptococcal pharyngitis or impetigo",
+    "Common in Kenya and East Africa where skin infections are widespread",
+    "Peaks two to four weeks after a sore throat outbreak",
+    "No reliable local incidence figures available"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The usual trigger is infection with nephritogenic strains of Group A beta-haemolytic streptococcus. Risk factors include crowded living, limited access to antibiotics and recurrent skin infections.",
+   "b": [
+    "Nephritogenic Group A beta-haemolytic streptococcus infection",
+    "Previous streptococcal pharyngitis or impetigo",
+    "Crowded households and shared sleeping spaces",
+    "Limited access to penicillin or other antibiotics",
+    "Recurrent untreated skin sores in tropical settings",
+    "Age five to twelve years is the highest-risk group"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Streptococcal antigens form immune complexes that deposit in the glomeruli and activate complement. This injures the filtration barrier, so red cells and protein leak into urine and fluid is retained.",
+   "b": [
+    "Streptococcal infection triggers antibody production against bacterial antigens",
+    "Antigen-antibody complexes deposit in glomerular capillary walls",
+    "Complement C3 is activated and consumed, lowering blood C3 levels",
+    "Inflammation damages the glomerular filtration barrier",
+    "Red blood cells leak into urine, producing cola-coloured or smoky urine",
+    "Protein leaks into urine and sodium retention causes oedema and hypertension"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acute glomerulonephritis is immune-mediated inflammation of the kidney glomeruli, usually after infection. It mainly affects the kidneys, with glomerular damage reducing filtration and causing fluid retention.",
+   "b": [
+    "Gross: kidneys are enlarged, firm, pale, with petechial cortical haemorrhages on cut surface.",
+    "Microscopic: hypercellular glomeruli from neutrophil and monocyte infiltration, with capillary loop thickening.",
+    "Immune complexes deposit in glomerular basement membrane and mesangium, activating complement.",
+    "Affected organs: kidneys primarily; severe hypertension can also strain heart and brain.",
+    "Tubules and interstitium are usually spared early, distinguishing it from primary tubular injury.",
+    "Lesions may resolve over weeks or progress to chronic glomerular scarring in some cases."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The child typically passes cola-red urine, develops puffiness around the eyes and legs, and has raised blood pressure. Some also feel tired, nauseated, or pass less urine.",
+   "b": [
+    "Cola-red or smoky urine from glomerular haematuria, often the first noticed symptom.",
+    "Periorbital oedema worse in the morning, spreading to ankles and dependent areas.",
+    "Hypertension from sodium and water retention and increased renin activity.",
+    "Oliguria with reduced urine output despite fluid intake.",
+    "Mild proteinuria, usually not nephrotic range.",
+    "Headache, lethargy, nausea, or abdominal discomfort may accompany fluid overload."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about sore throat or skin infection one to three weeks before illness, urine colour, swelling, and urine volume. Examine for oedema, measure blood pressure, and check for signs of fluid overload.",
+   "b": [
+    "Recent pharyngitis or impetigo one to three weeks before onset supports post-infectious cause.",
+    "Inspect for periorbital and dependent oedema; press over the shin to test for pitting.",
+    "Measure blood pressure with correct cuff size; hypertension is common and important.",
+    "Palpate for enlarged kidneys or bladder; listen for lung crackles from pulmonary oedema.",
+    "Check neck veins for raised venous pressure indicating circulatory overload.",
+    "Assess consciousness for headache, irritability, or seizures suggesting hypertensive encephalopathy."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm glomerular injury, assess kidney function, and look for a preceding streptococcal infection. Results guide admission, treatment, and escalation decisions.",
    "t": [
     {
      "a": "Urinalysis",
-     "b": "Detects red cell casts and proteinuria – confirms glomerular source"
+     "b": "Shows haematuria and proteinuria; red cell casts confirm glomerular bleeding rather than urinary tract bleeding."
     },
     {
-     "a": "Serum creatinine",
-     "b": "Shows rise in GFR; a rise >50% from baseline suggests significant injury"
+     "a": "Blood urea and creatinine",
+     "b": "Raised levels indicate reduced glomerular filtration and acute kidney injury."
     },
     {
-     "a": "ASO titre or anti‑DNase B",
-     "b": "Positive in post‑streptococcal AGN; supports diagnosis when clinical picture fits"
+     "a": "Serum complement C3",
+     "b": "Low C3 supports post-streptococcal glomerulonephritis; it usually returns to normal by six to eight weeks."
     },
     {
-     "a": "Complement C3",
-     "b": "Low in post‑streptococcal AGN; normal in other forms"
+     "a": "Anti-streptolysin O titre",
+     "b": "Elevated titre indicates recent group A streptococcal infection."
     },
     {
-     "a": "Urine microscopy",
-     "b": "Red cell casts indicate glomerular bleeding"
+     "a": "Blood pressure",
+     "b": "Repeated elevated readings confirm hypertension needing treatment and monitoring."
+    },
+    {
+     "a": "Throat swab or skin culture",
+     "b": "Positive group A streptococcus supports the infectious trigger when available."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acute post‑streptococcal glomerulonephritis (APSGN) is the commonest cause in African children, but other immune‑mediated GN must be considered.",
+   "b": [
+    "Post‑streptococcal GN: 1‑3 weeks after throat or skin infection, cola‑red urine, periorbital oedema.",
+    "IgA nephropathy: episodic haematuria concurrent with mucosal infection, normal complement.",
+    "Lupus nephritis: ANA positive, multi‑system disease, often proteinuria >1 g/day.",
+    "Anti‑GBM disease: rapid renal decline, pulmonary haemorrhage, linear IgG on immunofluorescence.",
+    "Henoch‑Schönlein purpura GN: palpable purpura, arthralgia, abdominal pain, IgA deposition."
+   ],
+   "t": [
+    {
+     "a": "Complement C3 level",
+     "b": "Low C3 supports post‑streptococcal or lupus; normal C3 suggests IgA or HSP."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Staging guides monitoring and urgency of intervention. The KDIGO acute kidney injury stages are used, with Stage 3 requiring urgent review.",
+   "p": "Assess renal function, urine output, and hypertension to decide inpatient care and need for dialysis.",
    "b": [
-    "Stage 1: Cr 1.5–1.9× baseline or ≥0.3 mg/dL rise",
-    "Stage 2: Cr 2.0–2.9× baseline",
-    "Stage 3: Cr ≥3.0× baseline or Cr ≥4 mg/dL or need for dialysis"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, infections dominate. The hierarchy starts with streptococcal pharyngitis or impetigo, then moves to other bacterial, viral and parasitic triggers.",
-   "b": [
-    "Streptococcus pyogenes (pharyngitis, impetigo)",
-    "Streptococcus pneumoniae",
-    "Staphylococcus aureus",
-    "HIV infection",
-    "Malaria (severe anaemia can precipitate AGN)",
-    "Schistosomiasis (S. haematobium)",
-    "Sickle cell disease (hyperfiltration injury)",
-    "Rheumatic heart disease (secondary infection)"
+    "Serum creatinine rise >0.3 mg/dL within 48 h indicates acute kidney injury stage 2.",
+    "Urine output <0.5 mL/kg/h for >6 h defines oliguria, a marker of severe AKI.",
+    "Systolic blood pressure ≥150 mmHg or diastolic ≥100 mmHg signals severe hypertension requiring IV therapy.",
+    "Presence of pulmonary oedema or encephalopathy denotes life‑threatening fluid overload.",
+    "Persistent proteinuria >1 g/day after 4 weeks suggests evolving chronic kidney disease."
    ],
    "t": [
     {
-     "a": "Rapid strep test",
-     "b": "Confirms streptococcal throat infection – first step if pharyngitis suspected"
-    },
-    {
-     "a": "Skin culture",
-     "b": "Identifies streptococcal impetigo source"
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Screen if risk factors present – HIV can trigger immune complex GN"
+     "a": "Urine protein/creatinine ratio",
+     "b": ">0.5 g/g indicates nephrotic‑range proteinuria, worsening prognosis."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children often appear suddenly ill with dark urine and swelling. Blood pressure is frequently high, and the child may be irritable or lethargic.",
+   "h": "First steps in an emergency",
+   "p": "Stabilise airway, breathing, circulation, then rapidly evaluate renal status and blood pressure.",
    "b": [
-    "Coloured urine (cola‑red)",
-    "Periorbital or pedal oedema",
-    "Hypertension (≥95th percentile for age)",
-    "Reduced urine output"
+    "Place child supine, elevate legs 20°, monitor vitals every 5 min, start IV access with isotonic saline bolus 10 mL/kg if hypotensive.",
+    "Measure blood pressure; if ≥150/100 mmHg, begin IV labetalol infusion titrated to <130/80 mmHg.",
+    "Obtain bedside capillary glucose; treat hypoglycaemia immediately.",
+    "Draw blood for creatinine, electrolytes, urea, C3, ASO titre, and urinalysis before fluids.",
+    "Insert urinary catheter for accurate output measurement and sample collection."
    ],
    "t": [
     {
-     "a": "Blood pressure measurement",
-     "b": "Detects hypertension; a systolic >95th percentile is a red flag"
-    },
-    {
-     "a": "Urine dipstick",
-     "b": "Rapidly identifies proteinuria and haematuria"
+     "a": "Point‑of‑care creatinine",
+     "b": "Elevated value confirms AKI; guides urgency of nephrology referral."
     }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Tests should answer the ‘who, what, where, why’ of the renal insult. In low‑resource settings, prioritize bedside tests and simple labs.",
+   "h": "Management, step by step",
+   "p": "Target the underlying immune trigger, control hypertension, manage fluid balance, and monitor for complications.",
    "b": [
-    "Urine dipstick",
-    "Serum creatinine",
-    "ASO titre"
+    "If recent streptococcal infection confirmed, give supportive care; antibiotics (penicillin) only to eradicate residual bacteria, not to alter GN course.",
+    "Control hypertension with IV labetalol or nicardipine; aim for systolic 110‑130 mmHg, diastolic 70‑80 mmHg.",
+    "Restrict sodium to <2 g/day;",
+    "Monitor electrolytes every 12 h; treat hyperkalemia with calcium gluconate, insulin‑glucose, and kayexalate as needed.",
+    "If creatinine rises >4 mg/dL or oliguria persists >24 h, initiate peritoneal dialysis, the preferred modality in low‑resource settings.",
+    "Educate caregivers on low‑salt diet, fluid restriction, and signs of worsening oedema or hypertension for follow‑up."
    ],
    "t": [
     {
-     "a": "Urine dipstick",
-     "b": "Answers: Is there haematuria or proteinuria? A positive red cell count confirms glomerular bleeding"
-    },
-    {
-     "a": "Serum creatinine",
-     "b": "Answers: Is renal function impaired? A rise >50% from baseline indicates significant injury"
-    },
-    {
-     "a": "ASO titre",
-     "b": "Answers: Is there recent streptococcal infection? A titre >200 IU/mL supports post‑streptococcal AGN"
-    },
-    {
-     "a": "Complement C3",
-     "b": "Answers: Is complement consumed? Low C3 suggests post‑streptococcal AGN"
+     "a": "Renal ultrasound",
+     "b": "Assesses kidney size, excludes obstruction; normal size supports primary GN."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Early recognition of life‑threatening complications is vital. Watch for rapidly rising creatinine, pulmonary oedema, severe hypertension and seizures.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Acute glomerulonephritis is immune‑mediated glomerular inflammation, often after streptococcal infection. Treatment targets blood pressure, fluid overload and infection rather than the immune process itself.",
    "b": [
-    "Acute kidney injury (Stage 3)",
-    "Pulmonary oedema",
-    "Hypertensive encephalopathy",
-    "Severe anaemia"
-   ],
-   "t": [
-    {
-     "a": "Serum creatinine",
-     "b": "A rise to ≥4 mg/dL or need for dialysis signals imminent failure"
-    },
-    {
-     "a": "Blood pressure",
-     "b": "Systolic >180 mmHg or diastolic >110 mmHg warrants emergency management"
-    }
+    "Loop diuretics block sodium‑potassium‑chloride reabsorption in the thick ascending limb, increasing urine output to reduce oedema and pulmonary congestion.",
+    "They are absorbed orally or intravenously, act within minutes to an hour, and are eliminated mainly by the kidneys.",
+    "Adverse effects include hypokalaemia, hyponatraemia, dehydration and worsening renal function.",
+    "Avoid in anuria and severe hypovolaemia; monitor blood pressure, urine output, electrolytes and creatinine.",
+    "Antibiotics such as penicillin treat residual streptococcal infection by inhibiting bacterial cell‑wall synthesis.",
+    "Penicillin is renally cleared; avoid in severe penicillin allergy and monitor for rash, diarrhoea and anaphylaxis."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying trigger, control hypertension, and support renal function. Avoid nephrotoxic drugs and monitor fluid balance closely.",
+   "h": "Complications and red flags",
+   "p": "Most children recover, but severe inflammation can cause dangerous fluid retention, kidney failure or brain effects from high blood pressure. Early recognition prevents lasting harm.",
    "b": [
-    "Antibiotics for streptococcal infection (penicillin V or amoxicillin) – first line"
-   ],
-   "t": [
-    {
-     "a": "Hydrochlorothiazide",
-     "b": "Answers: How to lower blood pressure? It reduces volume and is safe in AGN"
-    },
-    {
-     "a": "Furosemide",
-     "b": "Answers: How to manage oedema? It promotes diuresis but avoid over‑diuresis"
-    },
-    {
-     "a": "Avoid NSAIDs",
-     "b": "Answers: Why? They reduce renal perfusion and worsen injury"
-    }
+    "Hypertensive encephalopathy presents with severe headache, vomiting, blurred vision, seizures or altered consciousness.",
+    "Acute kidney injury shows falling urine output, rising creatinine, breathlessness and fluid overload.",
+    "Hypervolaemia causes pulmonary oedema with crackles, raised jugular pressure and marked breathlessness.",
+    "Severe hypertension may cause retinal changes, nosebleeds or persistent vomiting.",
+    "Persistent haematuria, proteinuria or reduced kidney function after several weeks needs specialist review.",
+    "Red flags: seizures, confusion, inability to pass urine, chest pain or severe respiratory distress."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of blood pressure, urine output and renal function is essential. Prevention focuses on early treatment of infections and vaccination where available.",
+   "h": "Mother, baby and child",
+   "p": "The condition mainly affects school‑aged children after throat or skin infection. Pregnancy and newborns are rarely involved, but kidney disease changes drug handling.",
    "b": [
-    "Monthly BP checks for 6 months",
-    "Urine dipstick every 2 weeks until normal",
-    "Vaccination against streptococcal disease (if available)"
-   ],
-   "t": [
-    {
-     "a": "Serum creatinine",
-     "b": "Answers: Is renal function improving? A decline toward baseline indicates recovery"
-    }
+    "Children aged 4 to 12 years are most commonly affected, often one to three weeks after streptococcal pharyngitis or impetigo.",
+    "Pregnancy is uncommonly affected; existing kidney disease raises risks of pre‑eclampsia and fetal growth restriction.",
+    "Breastfeeding is generally compatible with loop diuretics and antibiotics after checking infant exposure.",
+    "Newborns rarely develop post‑infectious glomerulonephritis; consider congenital infection or other causes.",
+    "Older people are not the typical group; similar illness suggests other glomerulonephritis types.",
+    "Kidney disease reduces drug clearance, increasing toxicity; liver disease may alter protein binding and metabolism.",
+    "HIV can cause immune‑complex kidney disease and should be considered in at‑risk populations."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Differential diagnosis includes acute tubular necrosis, post‑renal obstruction and systemic vasculitis.",
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Prompt treatment of streptococcal infections and good hygiene reduce the chance of post‑infectious glomerulonephritis. Most children recover fully with monitoring.",
    "b": [
-    "Acute tubular necrosis – no haematuria, more oliguria"
-   ],
-   "t": [
-    {
-     "a": "Urine microscopy",
-     "b": "Answers: Are there red cell casts? Their presence favours AGN"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low complement can be normal in some infections; ASO titres may be elevated in asymptomatic carriers. Clinical correlation is mandatory.",
-   "b": [
-    "ASO titre may remain high for months post‑infection"
-   ],
-   "t": [
-    {
-     "a": "ASO titre",
-     "b": "Answers: Does a high titre confirm AGN? No – it only indicates recent streptococcal exposure"
-    }
+    "Primary prevention: treat streptococcal sore throat and skin sores early; improve access to clean water and wound care.",
+    "Secondary prevention: check blood pressure, urine and kidney function at regular clinic visits after diagnosis.",
+    "Tertiary prevention: control blood pressure and proteinuria to prevent chronic kidney disease progression.",
+    "Vaccination against preventable respiratory infections reduces streptococcal spread in schools and households.",
+    "Screen close contacts in outbreaks for sore throat, skin infection, haematuria and hypertension.",
+    "Public health measures include health education on handwashing, early clinic attendance and school surveillance.",
+    "Prognosis is excellent in most children, with recovery over weeks to months; a minority develop persistent kidney disease."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden oliguria or anuria",
-  "Severe hypertension (SBP >180 mmHg)",
-  "Pulmonary oedema",
-  "Seizures",
-  "Rapid rise in serum creatinine to ≥4 mg/dL"
+  "Cola-red urine",
+  "Facial or leg swelling",
+  "Blood pressure high",
+  "Headache or blurred vision",
+  "Reduced urine output",
+  "Breathlessness",
+  "Chest pain"
  ],
  "faq": [
   {
-   "q": "Why is hypertension common in AGN?",
-   "a": "Immune complex deposition increases vascular permeability and activates renin‑angiotensin system, raising blood pressure."
+   "q": "What is acute glomerulonephritis?",
+   "a": "Immune inflammation of the glomeruli, often after infection, causing haematuria, proteinuria, oedema and hypertension."
   },
   {
-   "q": "Can AGN resolve without treatment?",
-   "a": "Mild cases may recover spontaneously, but untreated severe AGN often leads to chronic kidney disease."
+   "q": "What is the commonest cause in children?",
+   "a": "Post-streptococcal infection, usually after throat or skin infection."
   },
   {
-   "q": "What is the role of steroids in AGN?",
-   "a": "Steroids are reserved for rapidly progressive GN or lupus nephritis; they are not routinely used in post‑streptococcal AGN."
+   "q": "How is it confirmed?",
+   "a": "Urinalysis showing blood and protein, raised blood pressure, low complement C3, and evidence of recent streptococcal infection."
+  },
+  {
+   "q": "What are the main complications?",
+   "a": "Severe hypertension, hypertensive encephalopathy, acute kidney injury, fluid overload and circulatory congestion."
+  },
+  {
+   "q": "Is it the same as nephrotic syndrome?",
+   "a": "No. Acute glomerulonephritis is a nephritic syndrome with haematuria and hypertension; nephrotic syndrome has heavy proteinuria, hypoalbuminemia and oedema without prominent haematuria."
   }
  ],
  "exam": [
-  "What is the first investigation you would order in a child with suspected AGN and why? — Urine dipstick to confirm haematuria and proteinuria, the hallmark of glomerular injury.",
-  "How would you differentiate AGN from acute tubular necrosis on bedside exam? — Presence of red cell casts on microscopy suggests AGN, whereas ATN shows muddy brown granular casts.",
-  "A child with AGN develops severe hypertension. What is the first drug you would give and why? — Hydrochlorothiazide; it lowers BP by diuresis and is safe in renal disease.",
-  "Why is NSAID use contraindicated in AGN? — NSAIDs reduce prostaglandin‑mediated vasodilation of afferent arterioles, worsening renal perfusion.",
-  "What is the significance of a low C3 complement level in a child with haematuria? — It indicates complement consumption typical of post‑streptococcal AGN.",
-  "When would you consider dialysis in a child with AGN? — If serum creatinine rises to ≥4 mg/dL, oliguria persists, or fluid overload causes pulmonary oedema.",
-  "How does schistosomiasis lead to AGN in endemic areas? — Chronic S. haematobium infection causes immune complex deposition in the glomerulus, triggering inflammation.",
-  "What is the most common trigger of AGN in low‑resource settings? — Streptococcal pharyngitis or impetigo."
+  "What are the typical features of acute glomerulonephritis? — Cola-red urine, facial or leg oedema, hypertension, proteinuria, and sometimes reduced urine output after an infection.",
+  "How does it differ from nephrotic syndrome? — Acute glomerulonephritis has haematuria and hypertension; nephrotic syndrome has heavy proteinuria, hypoalbuminemia and oedema without prominent haematuria.",
+  "What investigation supports post-streptococcal acute glomerulonephritis? — Low serum complement C3 and evidence of recent streptococcal infection such as raised anti-streptolysin O titre.",
+  "Why is blood pressure control important? — Severe hypertension can cause hypertensive encephalopathy, seizures and worsening kidney injury.",
+  "When should renal replacement therapy be considered? — Refractory fluid overload, severe hyperkalaemia, symptomatic uraemia or refractory acidosis despite medical treatment.",
+  "How does acute glomerulonephritis differ from rapidly progressive glomerulonephritis? — Acute glomerulonephritis usually follows infection and often recovers; rapidly progressive glomerulonephritis shows fast loss of kidney function over days to weeks.",
+  "Why avoid non-steroidal anti-inflammatory drugs? — They can reduce renal perfusion and worsen acute kidney injury.",
+  "What distinguishes acute glomerulonephritis from haemolytic uraemic syndrome? — Haemolytic uraemic syndrome has microangiopathic haemolytic anaemia, thrombocytopenia and acute kidney injury, usually without low complement C3.",
+  "What is the role of throat swab culture? — It may identify group A streptococcus but treatment of acute glomerulonephritis is supportive; antibiotics are given only if active infection is present.",
+  "How is fluid managed? — Restrict intake to sensible insensible losses plus measured urine output; avoid overload while maintaining perfusion.",
+  "What long-term follow-up is needed? — Monitor blood pressure, urine protein and blood, and kidney function until they normalise; refer if persistence or progression."
+ ],
+ "mcqs": [
+  {
+   "q": "A 9-year-old child presents two weeks after a sore throat with cola-coloured urine, facial oedema and blood pressure above the 95th percentile for age. Which mechanism best explains acute post-streptococcal glomerulonephritis?",
+   "o": [
+    "Direct bacterial invasion of glomeruli",
+    "Immune complex deposition in glomeruli",
+    "IgA deposition in mesangium",
+    "Antibody-mediated basement membrane injury",
+    "Tubular toxin from streptococci"
+   ],
+   "a": 1,
+   "e": "Post-streptococcal AGN is immune complex mediated, classically subepithelial humps after streptococcal infection. Direct invasion, IgA nephropathy, anti-GBM injury and tubular toxin are different entities."
+  },
+  {
+   "q": "A child with acute glomerulonephritis has gross haematuria, puffy eyelids and hypertension. Which urinalysis finding supports glomerular rather than urinary tract bleeding?",
+   "o": [
+    "Sterile pyuria",
+    "Dysmorphic red cells with red cell casts",
+    "Nitrite positivity",
+    "Large ketones",
+    "Pure white cells"
+   ],
+   "a": 1,
+   "e": "Dysmorphic red cells and red cell casts indicate glomerular haematuria. Nitrites suggest infection, ketones and white cells do not establish glomerular bleeding."
+  },
+  {
+   "q": "Which investigation is most useful to confirm recent streptococcal infection in suspected post-streptococcal glomerulonephritis?",
+   "o": [
+    "Blood culture",
+    "Throat culture",
+    "Anti-streptolysin O titre",
+    "Urine culture",
+    "Renal biopsy"
+   ],
+   "a": 2,
+   "e": "Anti-streptolysin O titre shows recent streptococcal infection. Throat culture may be negative by the time nephritis appears, and biopsy is not needed routinely."
+  },
+  {
+   "q": "A child with acute glomerulonephritis has severe hypertension, headache and vomiting. What is the priority concern?",
+   "o": [
+    "Hypertensive encephalopathy",
+    "Urinary tract infection",
+    "Nephrotic syndrome",
+    "Diabetes insipidus",
+    "Hypercalcaemia"
+   ],
+   "a": 0,
+   "e": "Severe hypertension with neurological symptoms suggests hypertensive encephalopathy, an emergency. The other options do not explain this acute presentation."
+  },
+  {
+   "q": "Which finding indicates severe acute kidney injury in a child with acute glomerulonephritis?",
+   "o": [
+    "Urine output 1 ml/kg/hour",
+    "Urine output 0.5 ml/kg/hour",
+    "Urine output 0.1 ml/kg/hour",
+    "Urine output 5 ml/kg/hour",
+    "Urine output 10 ml/kg/hour"
+   ],
+   "a": 2,
+   "e": "0.1 ml/kg/hour indicates oliguria consistent with severe acute kidney injury. Higher outputs are less concerning."
+  },
+  {
+   "q": "A child with acute glomerulonephritis has hypertension, oedema and rising creatinine. Which initial management principle applies in a low-resource setting?",
+   "o": [
+    "Immediate dialysis for all",
+    "Restrict salt and fluid, treat hypertension, monitor renal function",
+    "Start broad-spectrum antibiotics",
+    "Give high-dose steroids",
+    "Encourage high protein intake"
+   ],
+   "a": 1,
+   "e": "Supportive care with salt and fluid restriction, blood pressure control and monitoring is standard. Dialysis, antibiotics and steroids are not routine unless specific indications exist."
+  },
+  {
+   "q": "A 9-year-old child presents two weeks after a sore throat with cola-coloured urine, facial oedema and blood pressure above the 95th percentile for age. Urine dipstick shows blood 3+ and protein 1+. What is the most likely diagnosis?",
+   "o": [
+    "IgA nephropathy",
+    "Post-streptococcal acute glomerulonephritis",
+    "Minimal change disease",
+    "Nephrotic syndrome",
+    "Urinary tract infection"
+   ],
+   "a": 1,
+   "e": "Post-streptococcal acute glomerulonephritis classically follows a throat infection by 1-3 weeks and causes haematuria, oedema and hypertension. IgA nephropathy usually presents within days of infection. Minimal change disease causes heavy proteinuria without haematuria or hypertension."
+  },
+  {
+   "q": "A child with acute glomerulonephritis has severe hypertension, headache and vomiting. What is the most important initial management step?",
+   "o": [
+    "Start oral antibiotics immediately",
+    "Restrict salt and fluid and begin antihypertensive treatment",
+    "Give a rapid intravenous fluid bolus",
+    "Start high-dose corticosteroids",
+    "Arrange urgent dialysis"
+   ],
+   "a": 1,
+   "e": "Hypertension in acute glomerulonephritis is usually from salt and water retention; restrict salt and fluid and treat blood pressure to prevent hypertensive encephalopathy. Fluid bolus can worsen overload. Steroids and dialysis are not routine initial treatment."
+  },
+  {
+   "q": "A child with acute glomerulonephritis develops reduced urine output, rising creatinine and hyperkalaemia. What is the main complication?",
+   "o": [
+    "Nephrotic syndrome",
+    "Acute kidney injury",
+    "Chronic kidney disease",
+    "Urinary tract infection",
+    "Hypertensive retinopathy"
+   ],
+   "a": 1,
+   "e": "Oliguria with rising creatinine and hyperkalaemia indicates acute kidney injury, a known complication of severe acute glomerulonephritis. Nephrotic syndrome is defined by heavy proteinuria and hypoalbuminaemia, not this pattern."
+  },
+  {
+   "q": "A child with acute glomerulonephritis has hypertension and pulmonary oedema. Which drug class is most appropriate for blood pressure control?",
+   "o": [
+    "Calcium channel blocker",
+    "Beta blocker",
+    "Intravenous loop diuretic",
+    "Oral steroid",
+    "Antibiotic"
+   ],
+   "a": 2,
+   "e": "A loop diuretic reduces extracellular fluid volume and treats both hypertension and pulmonary oedema. Steroids and antibiotics do not treat the acute volume overload. Calcium channel blockers are not first-line for volume-related hypertension."
+  },
+  {
+   "q": "A 6-year-old with acute glomerulonephritis has gross haematuria but normal blood pressure, no oedema and normal renal function. What is the best management?",
+   "o": [
+    "Admit for dialysis",
+    "Start corticosteroids",
+    "Observe with blood pressure and urine monitoring",
+    "Give a blood transfusion",
+    "Start anticoagulation"
+   ],
+   "a": 2,
+   "e": "Mild acute glomerulonephritis with normal blood pressure and renal function is managed supportively with observation and monitoring. Dialysis, steroids, transfusion and anticoagulation are not indicated."
+  },
+  {
+   "q": "A child with acute glomerulonephritis has persistent severe hypertension despite salt restriction. Which antihypertensive is appropriate?",
+   "o": [
+    "Oral nifedipine",
+    "Intravenous furosemide",
+    "Oral amoxicillin",
+    "Oral paracetamol",
+    "Topical glyceryl trinitrate"
+   ],
+   "a": 0,
+   "e": "A calcium channel blocker such as nifedipine is appropriate for persistent hypertension. Furosemide is for volume overload, amoxicillin is an antibiotic, paracetamol is an analgesic and topical glyceryl trinitrate is not used for paediatric hypertension."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 9-year-old child presents two weeks after a sore throat with cola-coloured urine, facial swelling and a blood pressure of 140/90 mmHg. What is the most likely diagnosis and what are the four key clinical features?",
+   "marks": 5,
+   "answer": "Most likely acute post-streptococcal glomerulonephritis. Key features are haematuria, proteinuria, oedema and hypertension. It follows a streptococcal infection by about one to three weeks."
+  },
+  {
+   "q": "Name two investigations that support the diagnosis of acute post-streptococcal glomerulonephritis and state what each shows.",
+   "marks": 5,
+   "answer": "Throat swab or anti-streptolysin O titre shows recent streptococcal infection. Low serum complement C3 supports immune-complex mediated glomerular inflammation."
+  },
+  {
+   "q": "A child with acute glomerulonephritis has severe hypertension and a severe headache. What is the main danger and what immediate step should be taken?",
+   "marks": 5,
+   "answer": "The danger is hypertensive encephalopathy. The child needs urgent assessment and treatment of severe hypertension in a facility able to monitor blood pressure and neurological status."
+  },
+  {
+   "q": "List three complications of acute glomerulonephritis that require hospital admission.",
+   "marks": 5,
+   "answer": "Severe hypertension with encephalopathy, acute kidney injury with fluid overload or hyperkalaemia, and significant proteinuria with nephrotic-range oedema."
+  },
+  {
+   "q": "How should fluid be managed in a child with acute glomerulonephritis and oedema?",
+   "marks": 5,
+   "answer": "Restrict fluid and salt intake while monitoring urine output and weight. Treat underlying cause and manage hypertension; avoid over-diuresis in a child who is already intravascularly depleted."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Define acute glomerulonephritis, describe its causes and mechanism in a child, outline the clinical features and investigations, and explain the principles of management and important complications.",
+   "marks": 20,
+   "answer": "**Definition and classification (4 marks)** Acute glomerulonephritis is immune-mediated inflammation of the glomeruli causing haematuria, proteinuria, oedema and hypertension. In children the commonest form is acute post-streptococcal glomerulonephritis. Other causes include other infections, lupus nephritis, vasculitis and anti-glomerular basement membrane disease. **Causes and mechanism (4 marks)** It commonly follows group A streptococcal pharyngitis or skin infection after a latent period of about one to three weeks. Antibodies formed against the infection form immune complexes that deposit in the glomerular basement membrane and mesangium. Complement activation attracts inflammatory cells, increases glomerular permeability and reduces filtration. **Clinical features (4 marks)** The child passes cola-coloured or smoky urine, has puffiness of the face or generalised oedema, and develops hypertension. There may be headache, nausea, reduced urine output and shortness of breath if fluid overload occurs. **Investigations (4 marks)** Urine dipstick shows blood and protein; microscopy confirms red blood cells and red cell casts. Blood tests measure urea, creatinine, electrolytes and complement C3. A throat swab or anti-streptolysin O titre supports recent streptococcal infection. Blood pressure is measured with an appropriate cuff. **Management (4 marks)** Manage in hospital if hypertension is severe, urine output is poor or kidney function is impaired. Restrict salt and fluid, treat hypertension, and manage hyperkalaemia or fluid overload if present. Treat any continuing infection. Most children recover supportively; dialysis is needed only for severe acute kidney injury. **Complications (4 marks)** Important complications are hypertensive encephalopathy, acute kidney injury, fluid overload with pulmonary oedema, severe electrolyte disturbance and persistent or rapidly progressive glomerulonephritis. Most post-streptococcal cases recover completely, but a minority develop chronic kidney disease."
+  }
  ],
  "related": [
-  "Post‑streptococcal glomerulonephritis",
-  "Acute tubular necrosis",
-  "Hypertensive nephropathy",
-  "Lupus nephritis",
-  "Rheumatic heart disease"
+  "Post-streptococcal glomerulonephritis",
+  "Nephrotic syndrome",
+  "Rapidly progressive glomerulonephritis",
+  "Hypertensive encephalopathy",
+  "Acute kidney injury",
+  "Rheumatic fever",
+  "Haemolytic uraemic syndrome",
+  "Complement C3"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-19",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

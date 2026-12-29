@@ -1,156 +1,458 @@
 {
  "medical": true,
+ "clinicalScope": "Acute otitis media in children in East African low-resource hospitals.",
  "title": "Otitis Media in Children",
  "subject": "Paediatrics",
- "summary": "Acute otitis media is a common bacterial infection of the middle ear in children, often following a viral upper respiratory tract infection. Diagnosis is clinical, supported by otoscopy; treatment is usually antibiotics plus analgesia, with careful monitoring for complications.",
+ "summary": "Otitis media is a painful middle-ear infection common in children. It means fluid and pus collect behind the eardrum, often after a cold, causing ear pain, fever and sometimes hearing loss.",
  "aka": [
-  "Acute Otitis Media"
+  "Acute otitis media",
+  "Middle ear infection",
+  "Suppurative otitis media"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Streptococcus pneumoniae, Haemophilus influenzae, Moraxella catarrhalis."
+  },
+  {
+   "a": "Spread",
+   "b": "Via eustachian tube after viral upper respiratory infection."
+  },
+  {
+   "a": "Key test",
+   "b": "Otoscopy showing a bulging, red, immobile eardrum."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Amoxicillin per local paediatric guideline."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Acute otitis media (AOM) is inflammation of the middle ear with effusion and purulent discharge, usually bacterial, following a viral URI.",
+   "h": "Definition and classification",
+   "p": "Acute otitis media is inflammation of the middle ear with fluid and signs of infection. Otitis media with effusion is fluid behind the eardrum without acute infection.",
    "b": [
-    "Classic triad: ear pain, fever, irritability in children"
+    "Acute otitis media: middle-ear infection with rapid onset of pain and fever.",
+    "Otitis media with effusion: non-infected fluid behind the eardrum.",
+    "Chronic suppurative otitis media: persistent ear discharge through a perforated eardrum.",
+    "Recurrent acute otitis media: three or more episodes in six months.",
+    "Mastoiditis: infection spreading to the mastoid air cells behind the ear."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Acute otitis media mainly affects young children, especially those aged six months to two years. It is common worldwide and frequent in East African outpatient and ward settings.",
+   "b": [
+    "Most common in children aged six months to two years.",
+    "Risk rises with attendance at daycare or crowded households.",
+    "More frequent after viral upper respiratory tract infections.",
+    "Common reason for paediatric visits in Kenya and East Africa.",
+    "Higher burden where access to vaccines and antibiotics is limited.",
+    "Boys and girls are affected about equally."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Bacteria usually reach the middle ear through the eustachian tube after a viral cold. Viruses can also initiate the inflammation.",
+   "b": [
+    "Streptococcus pneumoniae is a leading bacterial cause.",
+    "Haemophilus influenzae is another common bacterial cause.",
+    "Moraxella catarrhalis causes many cases in young children.",
+    "Viral respiratory infections precede many bacterial episodes.",
+    "Short or immature eustachian tubes in infants increase risk.",
+    "Passive tobacco smoke exposure raises the risk of recurrence."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A viral cold causes eustachian tube blockage, trapping fluid in the middle ear. Bacteria then multiply in this fluid, producing pus and pressure.",
+   "b": [
+    "Viral infection inflames the nasopharynx and eustachian tube.",
+    "Tube blockage prevents middle-ear fluid from draining.",
+    "Fluid accumulates behind the eardrum, causing pressure and pain.",
+    "Bacteria multiply in trapped fluid, forming pus.",
+    "Pus pushes on the eardrum, making it bulge and turn red.",
+    "Inflammation and pus reduce eardrum movement, causing hearing loss."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acute otitis media (AOM) is infection of the middle ear cavity behind an intact tympanic membrane, often following viral URI. The inflamed mucosa swells, fluid accumulates, and bacterial invasion produces pus.",
+   "b": [
+    "Middle ear mucosa becomes hyperemic and edematous, producing serous or purulent effusion",
+    "Eustachian tube dysfunction traps secretions, allowing bacterial proliferation",
+    "Common pathogens: Streptococcus pneumoniae, Haemophilus influenzae (non‑typeable), Moraxella catarrhalis",
+    "Grossly the tympanic membrane appears bulging, erythematous, and may have loss of light reflex",
+    "Microscopically neutrophilic infiltrate fills the middle‑ear space with fibrinous exudate"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children with AOM present with rapid onset ear pain and systemic signs, often after a cold. The illness may affect feeding and sleep.",
+   "b": [
+    "Ear pain (otalgia) that worsens when lying down or chewing",
+    "Fever usually 38 °C or higher, may be accompanied by irritability",
+    "Ear tugging or pulling in infants, especially when crying",
+    "Reduced hearing and a sense of ear fullness due to fluid behind the drum",
+    "Possible otorrhoea if tympanic membrane perforates, appearing as cloudy discharge"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and otoscopic exam differentiate AOM from otitis media with effusion and other causes of ear discomfort.",
+   "b": [
+    "Recent upper‑respiratory infection within 7‑10 days, often with nasal congestion",
+    "Absence of prior chronic ear disease; recurrent episodes raise concern for risk factors",
+    "Ask about feeding difficulties, sleep disturbance, and fever pattern",
+    "Otoscopic finding: bulging tympanic membrane, loss of cone of light, and reduced mobility on pneumatic otoscopy",
+    "Observe for mastoid tenderness, which may suggest spread to mastoid bone"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "In low‑resource settings, diagnosis relies on clinical assessment; limited tests help confirm complications or atypical cases.",
+   "b": [
+    "Pneumatic otoscopy assesses membrane mobility; reduced movement supports AOM",
+    "Tympanometry shows Type B flat curve indicating fluid behind the drum",
+    "If perforation occurs, culture of otorrhoea identifies bacterial species for targeted therapy",
+    "Complete blood count may show neutrophilia but is not diagnostic",
+    "Head ultrasound or CT is reserved for suspected intracranial extension, showing temporal lobe or cerebellar abscess"
    ],
    "t": [
     {
-     "a": "Otoscopy",
-     "b": "Shows bulging, erythematous tympanic membrane; a normal TM rules out AOM"
+     "a": "Pneumatic otoscopy",
+     "b": "Answers whether middle‑ear pressure is normal; reduced mobility indicates effusion and inflammation"
     },
     {
-     "a": "Aspirated fluid culture (if available)",
-     "b": "Confirms bacterial etiology; guides antibiotic choice if resistant patterns are known"
+     "a": "Tympanometry",
+     "b": "Answers presence of middle‑ear fluid; flat Type B trace confirms fluid without air"
+    },
+    {
+     "a": "Otorrhoea culture",
+     "b": "Answers causative organism when perforation present; growth guides antibiotic choice"
+    },
+    {
+     "a": "CBC",
+     "b": "Answers systemic inflammatory response; neutrophil predominance supports bacterial infection"
+    },
+    {
+     "a": "CT brain",
+     "b": "Answers for intracranial complication; hypodense lesion with ring enhancement suggests abscess"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acute otitis media presents with ear pain and a bulging, opaque tympanic membrane. Distinguish it from otitis externa (painful, tender external ear) and serous otitis media (fluid behind an intact, often amber tympanic membrane). Consider referred pain from dental abscesses or temporomandibular joint disorders in older children.",
+   "b": [
+    "Bulging tympanic membrane indicates acute infection",
+    "Erythema alone is nonspecific without bulging",
+    "Otitis externa: tender, swollen external ear canal",
+    "Serous otitis media: fluid behind intact membrane",
+    "Dental abscess may refer pain to the ear",
+    "TM perforation suggests chronic or severe infection"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the presence of complications and systemic signs.",
+   "p": "Severity is classified by duration, symptoms, and tympanic membrane findings. Mild cases have mild symptoms and mild erythema; moderate to severe cases feature intense pain, bulging, or purulent discharge. Staging guides the need for analgesia versus immediate antibiotics.",
    "b": [
-    "Mild: pain, fever <39°C, no vomiting",
-    "Moderate: persistent fever >39°C, vomiting, poor feeding",
-    "Severe: mastoiditis, facial nerve palsy, or intracranial spread"
+    "Symptoms < 48 hours classify as early infection",
+    "Bulging TM indicates moderate-severe disease",
+    "Purulent discharge suggests bacterial superinfection",
+    "Fever > 39°C warrants urgent assessment",
+    "Bilateral involvement often indicates more severe infection",
+    "Mastoid tenderness signals possible complication"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Bacterial pathogens dominate; viral causes are rare.",
+   "h": "Management, step by step",
+   "p": "Management begins with analgesia and observation for 48-72 hours in children over 2 years with unilateral disease. Antibiotics are reserved for severe cases, bilateral infection in children under 2, or failure to improve. Refer urgently for complications or recurrent episodes.",
    "b": [
-    "Streptococcus pneumoniae",
-    "Haemophilus influenzae (non‑typable)",
-    "Moraxella catarrhalis"
+    "Analgesia with ibuprofen or paracetamol first",
+    "Observation for 48-72 hours in stable children",
+    "Antibiotics if no improvement after 3 days",
+    "Amoxicillin first-line for 5-7 days",
+    "Refer if mastoiditis or facial nerve signs",
+    "Advise return if worsening or new symptoms"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "First-line treatment targets common pathogens like Streptococcus pneumoniae. Adjunctive care focuses on symptom relief and preventing complications. Always assess for antibiotic allergy and local resistance patterns before prescribing.",
+   "b": [
+    "Amoxicillin inhibits bacterial cell wall synthesis",
+    "Good oral absorption, peak levels in 1-2 hours",
+    "Excreted renally, half-life ~1 hour",
+    "Common adverse effects: diarrhea, rash",
+    "Contraindicated in severe penicillin allergy",
+    "Resistance rising; check local susceptibility"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Otitis media is infection or inflammation of the middle ear behind the eardrum. It can spread to nearby structures and cause lasting hearing loss.",
+   "b": [
+    "Mastoiditis: infection spreads to the mastoid bone behind the ear, causing pain, swelling and redness over that bone.",
+    "Chronic suppurative otitis media: persistent ear discharge through a perforated eardrum for more than six weeks.",
+    "Hearing loss: fluid behind the eardrum or damage to the ossicles can delay speech and language development.",
+    "Intracranial spread: rare but serious infection can reach the brain, causing meningitis or brain abscess.",
+    "Red flags: pain behind the ear, swelling behind the ear, ear discharge, high fever, severe headache, neck stiffness or altered consciousness.",
+    "Perforated eardrum: sudden pain relief followed by blood-stained or pus discharge from the ear canal."
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Otitis media mainly affects young children because their eustachian tubes are short and horizontal. It is not usually a pregnancy or newborn condition.",
+   "b": [
+    "Pregnancy: otitis media does not directly affect the fetus; treat pain and infection safely in pregnancy.",
+    "Breastfeeding: exclusive breastfeeding for the first six months reduces the risk of otitis media in infants.",
+    "Newborns: otitis media is uncommon in the neonatal period; assess fever and irritability carefully.",
+    "Children: peak age is six months to three years; bottle feeding while lying flat increases risk.",
+    "Older people: not a typical presentation; consider chronic ear disease or malignancy in new adult ear discharge.",
+    "Kidney and liver disease: choose antibiotics carefully and adjust doses if renal impairment is present.",
+    "HIV: HIV-exposed and HIV-infected children have more frequent and severe otitis media; confirm HIV status and antiretroviral history."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most acute otitis media resolves without complications, but recurrent episodes need review to protect hearing and speech.",
+   "b": [
+    "Primary prevention: breastfeed, avoid tobacco smoke, limit pacifier use and do not bottle-feed while lying flat.",
+    "Secondary prevention: early treatment of acute episodes and prompt review of recurrent ear infections prevent complications.",
+    "Tertiary prevention: hearing assessment and speech therapy for children with persistent otitis media with effusion.",
+    "Vaccination: pneumococcal conjugate vaccine and Haemophilus influenzae type b vaccine reduce bacterial otitis media.",
+    "Screening: routine hearing testing at clinic visits identifies silent effusion and language delay risk.",
+    "Public health: reduce indoor air pollution, improve nutrition and ensure timely vaccination in low-resource settings.",
+    "Follow-up: re-examine the ear after treatment to confirm resolution of effusion and check eardrum healing.",
+    "Prognosis: most children recover fully; persistent effusion beyond three months needs specialist referral."
    ],
    "t": [
     {
-     "a": "HIV status",
-     "b": "HIV‑positive children have higher rates of AOM and atypical pathogens"
-    },
-    {
-     "a": "Recent antibiotic use",
-     "b": "May select for resistant organisms"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Children present with ear pain, fever, irritability, and sometimes vomiting or refusal to eat.",
-   "b": [
-    "Ear tugging or pulling in infants",
-    "Difficulty sleeping",
-    "Ear discharge if perforation occurs"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Most investigations are not required in low‑resource settings; focus on clinical exam.",
-   "t": [
-    {
      "a": "Otoscopy",
-     "b": "A bulging, red TM with loss of landmarks indicates AOM"
+     "b": "Shows a bulging, red eardrum in acute otitis media or fluid behind the eardrum in otitis media with effusion."
     },
     {
-     "a": "Temperature",
-     "b": "Normal temperature does not exclude AOM in young children"
+     "a": "Pneumatic otoscopy",
+     "b": "Reduced eardrum movement confirms middle-ear fluid when available."
     },
     {
-     "a": "Pulse oximetry (if available)",
-     "b": "Detects hypoxaemia if complications like pneumonia develop"
+     "a": "Hearing test",
+     "b": "Detects conductive hearing loss from effusion and guides referral for persistent cases."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Watch for signs of mastoiditis, facial nerve palsy, or intracranial spread.",
-   "b": [
-    "Painless swelling behind ear",
-    "Facial droop",
-    "Severe headache, vomiting, altered consciousness"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the infection, relieve pain, and monitor for complications.",
-   "b": [
-    "If no improvement in 48–72h or worsening, re‑evaluate for complications"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑assessment in 48–72h; prevention focuses on vaccination and hygiene.",
-   "b": [
-    "Treating chronic adenoid hypertrophy if recurrent AOM"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Differential includes otitis externa, chronic otitis media, and ear trauma.",
-   "b": [
-    "Ear trauma: history of injury, tympanic membrane perforation"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal tympanic membrane can mask AOM in infants; low-grade fever may be absent.",
-   "b": [
-    "Fever may be absent in malnourished or immunocompromised children"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe ear pain with fever >39°C and vomiting",
-  "Painless swelling behind ear",
-  "Facial droop",
-  "Severe headache or vomiting",
-  "Altered consciousness"
+  "Persistent fever >38 °C for >24 h",
+  "Bulging tympanic membrane with severe pain",
+  "Vomiting, lethargy or seizures",
+  "Unilateral otorrhoea with foul smell",
+  "Hearing loss with language regression",
+  "Signs of mastoiditis: post‑auricular swelling or erythema"
  ],
  "faq": [
   {
-   "q": "Can AOM be left untreated?",
-   "a": "No, untreated AOM can lead to mastoiditis, hearing loss, and intracranial complications."
+   "q": "What is the most common cause of acute otitis media in children?",
+   "a": "Streptococcus pneumoniae, Haemophilus influenzae (non‑typeable) and Moraxella catarrhalis."
   },
   {
-   "q": "When is a tympanostomy tube indicated?",
-   "a": "For recurrent AOM (≥3 episodes in 6 months or ≥4 in 12 months) or persistent effusion causing hearing loss."
+   "q": "Why is amoxicillin preferred as first‑line therapy?",
+   "a": "It covers the typical bacteria, is oral, inexpensive and has a narrow spectrum."
   },
   {
-   "q": "Is a chest X‑ray needed for AOM?",
-   "a": "Only if there is suspicion of mastoiditis or intracranial spread; otherwise not required."
+   "q": "When should a child with otitis media be referred for imaging?",
+   "a": "If there is suspicion of mastoiditis, intracranial complication, or no improvement after 48‑72 h of appropriate therapy."
   }
  ],
  "exam": [
-  "A 2‑year‑old presents with ear pain and fever; otoscopy shows a bulging, erythematous TM. What is the first step in management? — Start amoxicillin; give analgesia; advise parents on ear protection.",
-  "A child with AOM has a fever that persists after 48h of antibiotics. What should you do? — Re‑evaluate for complications; consider changing antibiotic or adding a second agent.",
-  "A 4‑year‑old with AOM has a history of penicillin allergy. Which antibiotic is appropriate? — Amoxicillin‑clavulanate or cefuroxime.",
-  "A child with AOM develops a painless swelling behind the ear. What is the likely complication? — Mastoiditis; urgent ENT referral.",
-  "A 3‑month‑old infant has no fever but has ear tugging and irritability. Otoscopy shows a bulging TM. What is the diagnosis? — AOM; fever may be absent in infants.",
-  "A child with AOM has a normal tympanic membrane on otoscopy. What is the next step? — Consider otitis externa or chronic otitis media; repeat exam or refer.",
-  "A 5‑year‑old with recurrent AOM has hearing loss. What preventive measure is indicated? — Tympanostomy tubes and evaluation for adenoid hypertrophy.",
-  "A child with AOM is on amoxicillin but develops a rash. What is the likely cause? — Possible allergic reaction; stop antibiotic and consider alternative."
+  "What is the key clinical feature that confirms acute otitis media? — Bulging, erythematous tympanic membrane with reduced mobility on pneumatic otoscopy.",
+  "How do you differentiate serous otitis media from acute otitis media? — Serous: dull, retracted membrane, fluid level, no pain; acute: bulging, painful, erythema.",
+  "Why is ceftriaxone used in children who cannot tolerate oral medication? — Provides high serum levels, covers common pathogens, and can be given once daily intramuscularly or intravenously.",
+  "What complication should be monitored for in recurrent acute otitis media? — Mastoiditis, indicated by post‑auricular tenderness, swelling or erythema.",
+  "When is tympanostomy tube insertion indicated? — Recurrent AOM (>3 episodes/6 months or >4/12 months) or persistent effusion >3 months with hearing loss.",
+  "Why is the use of topical quinolones discouraged in children? — Limited safety data and risk of ototoxicity; they are reserved for specific cases with perforation.",
+  "What is the role of pneumococcal conjugate vaccine in otitis media prevention? — Reduces incidence of vaccine‑type pneumococcal AOM and overall disease burden.",
+  "How does HIV infection affect otitis media presentation? — Higher recurrence, atypical pathogens, and increased risk of mastoiditis.",
+  "What clinical sign suggests progression to mastoiditis? — Post‑auricular swelling, tenderness, and displacement of the ear pinna outward.",
+  "What is the recommended follow‑up interval after starting antibiotics for AOM? — Re‑examine in 48‑72 h if no clinical improvement or earlier if severe symptoms.",
+  "Why should analgesia be part of AOM management? — Pain control improves comfort, feeding and reduces distress; acetaminophen or ibuprofen are appropriate."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 2-year-old child has fever, ear pain, and a bulging tympanic membrane after an upper respiratory infection. Which structure is most likely infected?",
+   "o": [
+    "External auditory canal",
+    "Middle ear",
+    "Inner ear",
+    "Mastoid air cells",
+    "Eustachian tube mucosa"
+   ],
+   "a": 1,
+   "e": "Acute otitis media is infection of the middle ear space. External canal infection causes otitis externa; inner ear infection is rare; mastoid air cells are involved in mastoiditis; Eustachian tube dysfunction predisposes but is not the infected site."
+  },
+  {
+   "q": "A child with acute otitis media has pus behind an intact tympanic membrane. Which finding best supports this diagnosis?",
+   "o": [
+    "Pinna tenderness on pulling",
+    "Bulging tympanic membrane",
+    "Clear nasal discharge",
+    "Posterior cervical lymphadenopathy",
+    "Hearing loss only in one ear"
+   ],
+   "a": 1,
+   "e": "Bulging of the tympanic membrane indicates middle-ear effusion and inflammation. Pinna tenderness suggests external otitis; nasal discharge and lymphadenopathy are nonspecific; unilateral hearing loss alone is insufficient."
+  },
+  {
+   "q": "A 6-month-old has recurrent ear infections and poor weight gain. Which investigation best assesses middle-ear effusion in otitis media with effusion?",
+   "o": [
+    "Pure-tone audiometry",
+    "Tympanometry",
+    "CT temporal bone",
+    "Skull X-ray",
+    "Ear swab culture"
+   ],
+   "a": 1,
+   "e": "Tympanometry detects middle-ear fluid by measuring tympanic membrane mobility. Pure-tone audiometry is unreliable in infants; CT and skull X-ray are not first-line; swab culture samples the canal, not the middle ear."
+  },
+  {
+   "q": "A child with acute otitis media develops pain behind the ear, swelling over the mastoid, and the pinna is pushed forward. Which complication is most likely?",
+   "o": [
+    "Facial nerve palsy",
+    "Mastoiditis",
+    "Labyrinthitis",
+    "Meningitis",
+    "Brain abscess"
+   ],
+   "a": 1,
+   "e": "Postauricular pain, swelling, and forward displacement of the pinna indicate mastoiditis, infection of mastoid air cells. Facial nerve palsy and labyrinthitis cause neurological symptoms; meningitis and brain abscess are rarer and present differently."
+  },
+  {
+   "q": "A child has recurrent acute otitis media. Which factor most increases risk?",
+   "o": [
+    "Breastfeeding",
+    "Exposure to tobacco smoke",
+    "Seasonal allergies",
+    "Frequent hand washing",
+    "Living at high altitude"
+   ],
+   "a": 1,
+   "e": "Tobacco smoke exposure impairs Eustachian tube and immune function, increasing otitis media risk. Breastfeeding is protective; hand washing reduces transmission; allergies and altitude are not established major risks."
+  },
+  {
+   "q": "A child with otitis media with effusion has fluctuating hearing loss. What is the main long-term concern if untreated?",
+   "o": [
+    "Permanent deafness",
+    "Speech and language delay",
+    "Tympanic membrane perforation",
+    "Chronic otorrhea",
+    "Mastoiditis"
+   ],
+   "a": 1,
+   "e": "Persistent conductive hearing loss from effusion can impair speech and language development. Permanent deafness, perforation, chronic discharge, and mastoiditis are not the typical primary concern of uncomplicated effusion."
+  },
+  {
+   "q": "A child with acute otitis media fails to improve after 48 h of amoxicillin. The most appropriate next step is?",
+   "o": [
+    "Switch to high‑dose amoxicillin-clavulanate",
+    "Add oral azithromycin",
+    "Change to ceftriaxone IM daily for 5 days",
+    "Observe without change",
+    "Start oral prednisolone"
+   ],
+   "a": 2,
+   "e": "Failure after 48 h suggests resistant organism; ceftriaxone IM is recommended second‑line. High‑dose amox‑clavulanate is an option but ceftriaxone is preferred in low‑resource settings. Steroids are not indicated."
+  },
+  {
+   "q": "A 2‑year‑old with acute otitis media develops a post‑auricular swelling, fever, and a tender mastoid area. The most likely complication is?",
+   "o": [
+    "Mastoiditis",
+    "Labyrinthitis",
+    "Facial nerve palsy",
+    "Temporal lobe abscess",
+    "Cholesteatoma"
+   ],
+   "a": 0,
+   "e": "Post‑auricular swelling with tenderness indicates acute mastoiditis, a common complication of untreated otitis media. Labyrinthitis and facial palsy are less common; abscess forms later; cholesteatoma is chronic."
+  },
+  {
+   "q": "In a child with sickle cell disease presenting with acute otitis media, which additional precaution is essential?",
+   "o": [
+    "Obtain a full blood count before antibiotics",
+    "Administer pneumococcal vaccine if not done",
+    "Give intravenous fluids to prevent vaso‑occlusion",
+    "Screen for HIV before treatment",
+    "Perform tympanometry before antibiotics"
+   ],
+   "a": 2,
+   "e": "Sickle cell patients are at risk of vaso‑occlusive crisis; adequate hydration is essential during infection. Vaccination is routine but not an acute precaution; CBC is not required before antibiotics."
+  },
+  {
+   "q": "A 6‑month‑old with acute otitis media is HIV‑positive and on antiretroviral therapy. Which antibiotic choice is safest?",
+   "o": [
+    "Amoxicillin",
+    "Ceftriaxone",
+    "Azithromycin",
+    "Clarithromycin",
+    "Co‑trimoxazole"
+   ],
+   "a": 1,
+   "e": "Ceftriaxone is safe and effective in HIV‑positive children and avoids macrolide‑induced QT prolongation. Amoxicillin is first line but ceftriaxone is preferred when immune compromise raises risk of treatment failure."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common bacterial pathogen causing acute otitis media in East African children and how does it reach the middle ear?",
+   "marks": 5,
+   "answer": "Streptococcus pneumoniae is the most common. It reaches the middle ear via the eustachian tube after nasopharyngeal colonisation, especially when tube function is impaired by viral URI."
+  },
+  {
+   "q": "List three clinical signs that suggest acute otitis media in a child under five years.",
+   "marks": 5,
+   "answer": "Bulging tympanic membrane, reduced mobility on pneumatic otoscopy, and ear pain (otalgia) reported or inferred from irritability."
+  },
+  {
+   "q": "Which investigation confirms middle‑ear effusion in a child with suspected otitis media with effusion?",
+   "marks": 5,
+   "answer": "Tympanometry showing a Type B flat trace confirms fluid in the middle ear."
+  },
+  {
+   "q": "Name two serious intracranial complications of chronic otitis media and a key preventive measure for each.",
+   "marks": 5,
+   "answer": "Temporal lobe abscess – early effective antibiotic therapy; mastoiditis – prompt drainage of the mastoid and control of infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation, diagnosis and management of acute otitis media in low‑resource paediatric settings.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Acute otitis media follows viral upper‑respiratory infection that impairs eustachian tube function, allowing nasopharyngeal bacteria to ascend and proliferate in the middle ear. Inflammation leads to fluid accumulation, increased pressure and tympanic membrane bulging. **Clinical presentation (5 marks)** Children present with ear pain, fever, irritability, and often a recent URI. On examination, the tympanic membrane is erythematous, bulging, and may have loss of landmarks. In infants, signs include pulling at the ear and feeding difficulty. **Diagnosis (5 marks)** Diagnosis is clinical; pneumatic otoscopy demonstrates reduced membrane mobility. Tympanometry (Type B) confirms effusion. In low‑resource settings, diagnosis relies on visual otoscopy and symptom pattern. Provide analgesia with paracetamol. Counsel caregivers on adherence, fever monitoring and danger signs (persistent fever, worsening pain, neck stiffness). Referral for mastoiditis or intracranial spread if symptoms persist beyond 48 h or neurological signs appear."
+  },
+  {
+   "q": "Explain the complications of chronic otitis media with effusion in children, their mechanisms and strategies for prevention and early detection in resource‑limited hospitals.",
+   "marks": 20,
+   "answer": "**Complications (6 marks)** Persistent effusion can cause conductive hearing loss, speech‑language delay, and mastoiditis. Fluid serves as a nidus for bacterial invasion, leading to acute mastoiditis or intracranial abscesses (temporal lobe, cerebellum). Chronic inflammation may erode ossicles, worsening hearing loss. **Mechanisms (5 marks)** Eustachian tube dysfunction traps secretions; inadequate ventilation promotes bacterial growth. Recurrent infections damage the mucosa and bone, allowing spread to adjacent structures. **Prevention (5 marks)** Routine immunisation (pneumococcal, Hib, measles) reduces pathogen load. Early treatment of upper‑respiratory infections, proper positioning during feeding, and avoidance of smoke exposure support tube function. In children with recurrent episodes, consider tympanostomy tubes when feasible. **Early detection (4 marks)** Regular hearing screening at immunisation visits, use of simple whisper test, and periodic otoscopic checks by trained staff. Prompt referral for audiology when loss is suspected. **Management of complications (0 marks – integrated in above)** Mastoiditis requires intravenous antibiotics and surgical drainage; abscesses need neurosurgical consultation. Early recognition and treatment limit morbidity."
+  }
+ ],
+ "related": [
+  "Serous otitis media",
+  "Mastoiditis",
+  "Pneumococcal conjugate vaccination",
+  "HIV‑related ear infections",
+  "Antibiotic stewardship in paediatrics",
+  "Pneumatic otoscopy technique",
+  "Hearing assessment in children"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-03",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

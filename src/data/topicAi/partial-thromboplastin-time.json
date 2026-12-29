@@ -1,164 +1,419 @@
 {
  "medical": true,
+ "clinicalScope": "A coagulation disorder causing prolonged bleeding due to deficiency of contact factors and intrinsic pathway components, commonly seen in resource-limited settings.",
+ "title": "Coagulation Disorders",
  "subject": "Pathology",
- "summary": "The activated partial thromboplastin time (aPTT) measures the intrinsic and common coagulation pathways. It is used to screen for bleeding disorders and to monitor unfractionated heparin therapy.",
+ "summary": "Plain language: A blood test that checks how long it takes for clotting factors in the intrinsic pathway to work, helping find bleeding risks. Technical: Measurement of the activated partial thromboplastin time (aPTT) to screen for deficiencies in factors VIII, IX, XI, XII, prekallikrein, high-molecular-weight kininogen, and common pathway factors (II, V, X).",
  "aka": [
-  "aPTT",
   "APTT",
-  "Activated partial thromboplastin time"
+  "Partial Thromboplastin Time"
+ ],
+ "glance": [
+  {
+   "a": "Entity",
+   "b": "Intrinsic pathway bleeding disorder"
+  },
+  {
+   "a": "Key test",
+   "b": "Prolonged aPTT indicates factor deficiency"
+  },
+  {
+   "a": "Common cause",
+   "b": "Contact factor deficiency or VWD type 1"
+  },
+  {
+   "a": "Monitoring",
+   "b": "Used for heparin therapy checks"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "aPTT is a laboratory test that records the time (seconds) for plasma to clot after adding phospholipid, an activator, and calcium. Normal range is roughly 25‑35 s, but each lab sets its own reference.",
+   "h": "Definition and classification",
+   "p": "The activated partial thromboplastin time (aPTT) measures the integrity of the intrinsic and common coagulation pathways. It is a screening test used to detect deficiencies or inhibitors of clotting factors involved in the intrinsic pathway activation.",
    "b": [
-    "Prolonged aPTT suggests a defect in factors VIII, IX, XI, XII, prekallikrein, high‑molecular‑weight kininogen, or common pathway factors (II, V, X).",
-    "Shortened aPTT is rare and may indicate high factor VIII levels or laboratory error."
+    "Prolonged aPTT indicates a defect in the intrinsic or common pathway",
+    "Normal aPTT rules out most intrinsic pathway factor deficiencies",
+    "aPTT is used to monitor unfractionated heparin anticoagulation",
+    "Contact factor deficiencies (XII, HMWK, prekallikrein) prolong aPTT without bleeding risk",
+    "Type 1 von Willebrand disease may show normal or mildly prolonged aPTT",
+    "Lupus anticoagulant causes prolonged aPTT but is associated with thrombosis risk"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Prolonged aPTT results from deficiencies or inhibitors of contact factors, intrinsic pathway factors, or common pathway factors. These conditions may be inherited or acquired due to autoimmune disease or medication effects.",
+   "b": [
+    "Inherited factor VIII deficiency causes classic haemophilia A",
+    "Inherited factor IX deficiency causes classic haemophilia B",
+    "Contact factor deficiencies are often asymptomatic",
+    "Acquired inhibitors include lupus anticoagulant and antiphospholipid antibodies",
+    "Vitamin K deficiency or liver disease affects common pathway factors",
+    "Factor XI deficiency is more common in certain populations and post-surgical bleeding"
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "The aPTT test evaluates the time required for intrinsic pathway activation and conversion of prothrombin to thrombin. Deficiencies in any step of this cascade prolong the clotting time detected by the assay.",
+   "b": [
+    "Contact factors (XII, HMWK, prekallikrein) initiate intrinsic pathway activation",
+    "Factor XII activation triggers a cascade through factor XI to IX",
+    "Factor IXa with VIIIa forms the tenase complex on platelet surfaces",
+    "Common pathway factors (X, V, II) convert prothrombin to thrombin",
+    "Thrombin converts fibrinogen to fibrin clot, which is measured",
+    "Prolonged aPTT reflects impaired clot formation at any step"
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Laboratory assessment of aPTT involves drawing citrated plasma and adding phospholipid and calcium reagents. The time to clot formation is measured visually or by automated coagulometry.",
+   "b": [
+    "Blood sample is collected in sodium citrate to prevent in-vitro clotting",
+    "Plasma is separated and mixed with silica or ellagic acid reagents",
+    "Calcium is added to initiate the intrinsic pathway reaction",
+    "Clot formation time is measured in seconds by automated instruments",
+    "Prolonged clotting time appears as a longer duration on the graph",
+    "Reference ranges vary by instrument but typically 25-35 seconds"
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "The intrinsic coagulation pathway involves sequential activation of contact factors and zymogens on phospholipid surfaces.",
+   "b": [
+    "Intrinsic pathway activates on negatively charged phospholipid surfaces",
+    "Contact factors XII, HMWK, prekallikrein initiate the cascade",
+    "Factor XI activates Factor IX in the tenase complex",
+    "Factor IXa with VIIIa propagates amplification loop",
+    "Common pathway converges with extrinsic tenase complex",
+    "Thrombin generation converts fibrinogen to insoluble fibrin"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients present with mucocutaneous bleeding or prolonged bleeding after trauma or surgery.",
+   "b": [
+    "Easy bruising without known trauma is common presentation",
+    "Menorrhagia or menometrorrhagia in affected women",
+    "Prolonged bleeding from minor cuts or dental procedures",
+    "Joint bleeding occurs in severe inherited deficiencies",
+    "Gastrointestinal bleeding may present as melena or hematemesis",
+    "Intracranial hemorrhage is rare but life-threatening complication"
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Laboratory screening identifies coagulation factor deficiencies or inhibitors.",
+   "b": [
+    "aPTT screens intrinsic pathway; prolonged indicates factor deficiency",
+    "PT evaluates extrinsic and common pathway; normal rules out severe deficiency",
+    "Thrombin time detects fibrinogen abnormalities or inhibitors",
+    "Mixing study distinguishes factor deficiency from inhibitor presence",
+    "Specific factor assays confirm diagnosis and quantify severity",
+    "Ristocetin cofactor assay distinguishes VWD types and severity"
    ],
    "t": [
     {
      "a": "aPTT",
-     "b": "Is the intrinsic pathway prolonged? – A result > 35 s indicates a possible factor deficiency, inhibitor, or heparin effect."
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "There is no formal staging; clinicians grade severity by the degree of prolongation and associated bleeding risk.",
-   "b": [
-    "Mild: 1‑1.5× upper limit of normal (ULN); usually asymptomatic.",
-    "Moderate: 1.5‑2× ULN; may cause easy bruising or mucosal bleeding.",
-    "Severe: >2× ULN; high risk of spontaneous hemorrhage."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Identify whether the abnormality is due to a factor deficiency, an inhibitor, or medication.",
-   "b": [
-    "Factor deficiencies: hemophilia A (VIII), hemophilia B (IX), rare factor XI deficiency.",
-    "Acquired inhibitors: lupus anticoagulant, specific factor VIII inhibitor.",
-    "Heparin therapy (unfractionated heparin, LMWH high dose).",
-    "Liver disease, disseminated intravascular coagulation, severe infection (e.g., sepsis, malaria).",
-    "Vitamin K deficiency (affects common pathway, may modestly prolong aPTT).",
-    "Herbal remedies containing coumarins or quinine."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may present with mucosal bleeding, hemarthroses, or prolonged bleeding after minor trauma. In anticoagulated patients, bleeding risk correlates with aPTT length.",
-   "b": [
-    "Spontaneous joint or muscle bleeds suggest hemophilia.",
-    "Bruising, epistaxis, or menorrhagia point to acquired inhibitors.",
-    "Bleeding after surgery or catheter removal may indicate excess heparin."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "A stepwise approach clarifies the cause of a prolonged aPTT.",
-   "b": [
-    "Repeat aPTT to exclude lab error.",
-    "Mixing study (patient plasma + normal plasma) distinguishes deficiency vs inhibitor.",
-    "Specific factor assays if deficiency suspected.",
-    "Lupus anticoagulant panel if inhibitor suspected.",
-    "Heparin level or anti‑Xa assay when heparin therapy is possible."
-   ],
-   "t": [
+     "b": "Prolonged suggests factor VIII, IX, XI, XII, prekallikrein, HMWK, or common pathway factor deficiency; mixing study identifies specific defect"
+    },
+    {
+     "a": "PT",
+     "b": "Normal in isolated intrinsic pathway defects; prolonged suggests common pathway factor deficiency or liver disease"
+    },
+    {
+     "a": "Thrombin time",
+     "b": "Prolonged indicates fibrinogen abnormality or inhibitor presence; normal excludes fibrinogen issues"
+    },
     {
      "a": "Mixing study",
-     "b": "Does the aPTT correct with normal plasma? – Corrected: factor deficiency; unchanged: inhibitor present."
+     "b": "Corrected result suggests factor deficiency; non-corrected suggests inhibitor"
     },
     {
-     "a": "Factor VIII assay",
-     "b": "Is factor VIII low? – Low level confirms hemophilia A or acquired deficiency."
+     "a": "Factor assays",
+     "b": "Quantifies specific factor levels; >50% mild, 1-50% moderate, <1% severe deficiency"
     },
     {
-     "a": "Lupus anticoagulant test",
-     "b": "Is a phospholipid‑dependent inhibitor present? – Positive suggests antiphospholipid syndrome."
+     "a": "Ristocetin cofactor",
+     "b": "Low in VWD; distinguishes type 1 (reduced), type 2 (qualitative defect), type 3 (absent)"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe prolongation can lead to life‑threatening hemorrhage, especially intracranial or intra‑abdominal.",
+   "h": "Grading and staging",
+   "p": "Coagulation disorders are classified by severity and type rather than TNM staging systems.",
    "b": [
-    "Uncontrolled bleeding after minor injury.",
-    "Rapid drop in hemoglobin or hemodynamic instability.",
-    "Concurrent D‑dimer elevation suggesting consumptive coagulopathy."
+    "Factor levels determine clinical severity: severe <1%, moderate 1-50%, mild >50%",
+    "Type 1 VWD: autosomal dominant, reduced VWF antigen and activity",
+    "Type 2 VWD: qualitative defects, autosomal dominant inheritance",
+    "Type 3 VWD: autosomal recessive, severe deficiency, rare presentation",
+    "Acquired inhibitors: Bethesda assay quantifies inhibitor titer units",
+    "Treatment choice depends on deficiency type and bleeding risk"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide hemostatic support.",
+   "h": "Complications and prognosis",
+   "p": "A prolonged aPTT indicates a coagulation defect that, if untreated, risks spontaneous bleeding or thrombotic events depending on the underlying factor deficiency. In low-resource settings, delayed replacement therapy increases mortality from hemorrhage, while inhibitors may cause refractory clotting.",
    "b": [
-    "Replace deficient factors with plasma, cryoprecipitate, or recombinant factor concentrates.",
-    "Use bypassing agents (e.g., activated prothrombin complex) for inhibitor‑mediated hemophilia.",
-    "Stop or reverse heparin with protamine if iatrogenic.",
-    "Treat underlying infection (malaria, TB, HIV) or liver disease.",
-    "Avoid aspirin/NSAIDs that worsen bleeding."
+    "Uncontrolled bleeding during surgery or trauma is the primary acute risk.",
+    "Development of inhibitors against factor VIII or IX renders replacement therapy ineffective.",
+    "Chronic joint disease (hemarthrosis) results from recurrent intra-articular hemorrhage.",
+    "Transfusion-transmitted infections pose a significant risk in areas with limited screening.",
+    "Pregnancy complications include increased bleeding risk during delivery and postpartum.",
+    "Long-term prognosis is excellent with consistent prophylaxis, but poor without treatment adherence."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Monitor aPTT after treatment to ensure correction and prevent recurrence.",
+   "h": "Treatment principles",
+   "p": "Management focuses on replacing the deficient coagulation factor to achieve hemostasis and prevent recurrent bleeding. In resource-limited settings, treatment decisions are guided by availability of factor concentrates or fresh frozen plasma.",
    "b": [
-    "Re‑check aPTT 6‑12 h after factor replacement or heparin reversal.",
-    "Educate patients with hemophilia on safe activities and prompt treatment of injuries.",
-    "Screen family members for inherited deficiencies."
+    "Factor VIII or IX concentrate is the drug of choice for haemophilia A or B, given intravenously.",
+    "If concentrates are unavailable, fresh frozen plasma provides partial replacement of missing factors.",
+    "Tranexamic acid is used adjunctively to reduce fibrinolysis and stabilize clots.",
+    "Desmopressin (DDAVP) is effective for mild haemophilia A or type 1 von Willebrand disease.",
+    "Emicizumab is a novel subcutaneous option for haemophilia A with inhibitors, though access is limited.",
+    "Routine prophylaxis is recommended for severe disease to prevent joint damage."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "aPTT is frequently mixed up with PT/INR or thrombin time.",
+   "h": "Clinical-pathological correlations",
+   "p": "A prolonged aPTT with a normal thrombin time (TT) points to a deficiency in the intrinsic or common pathway factors. The pattern of other test results (PT, TT, factor assays) localizes the defect to factor VIII, IX, XI, XII, or common factors.",
    "b": [
-    "PT/INR assesses the extrinsic pathway (factor VII, tissue factor).",
-    "Thrombin time evaluates conversion of fibrinogen to fibrin, not factor deficiencies."
+    "A prolonged PT with normal aPTT suggests a factor VII, common pathway, or liver synthetic dysfunction.",
+    "Isolated aPTT prolongation with normal PT typically indicates factor VIII, IX, XI, or XII deficiency.",
+    "A normal aPTT does not exclude von Willebrand disease; factor VIII may be normal in type 2 or 3 VWD.",
+    "Lupus anticoagulant causes a prolonged aPTT that does not correct with mixing studies and is associated with thrombosis, not bleeding.",
+    "Factor XI deficiency often presents with mucosal bleeding or post-surgical hemorrhage rather than spontaneous joint bleeds.",
+    "Carrier females for X-linked deficiencies may have moderately reduced factor levels and symptomatic bleeding."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain conditions may give a normal aPTT despite a bleeding tendency.",
+   "h": "Exam approach",
+   "p": "Examiners frequently present a prolonged aPTT result and ask the candidate to interpret the pathway involved, differentiate between factor deficiencies and inhibitors, and outline safe management in a low-resource setting.",
    "b": [
-    "Low‑level factor VIII elevation in acute phase reaction shortens aPTT.",
-    "Heparin contamination of the sample can falsely prolong aPTT.",
-    "Lupus anticoagulant may prolong aPTT but paradoxically increase thrombosis risk."
+    "Identify whether PT is also prolonged to distinguish common pathway from intrinsic pathway defects.",
+    "Ask about family history to suspect inherited versus acquired causes of a prolonged aPTT.",
+    "Explain that a mixing study corrects the result if a factor deficiency is present, but not if an inhibitor is present.",
+    "State that factor VIII deficiency is the most common cause of a prolonged aPTT in clinical practice.",
+    "Propose fresh frozen plasma or factor concentrate as the immediate management step.",
+    "Highlight the risk of inhibitor development as a key complication to address in management plans."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Uncontrolled bleeding after minor trauma",
-  "Sudden severe headache or neurological change suggesting intracranial hemorrhage",
-  "Rapid drop in blood pressure or hemoglobin"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is aPTT used to monitor unfractionated heparin?",
-   "a": "Heparin potentiates antithrombin, which mainly inhibits intrinsic pathway factors; aPTT reflects this effect."
+   "q": "What does a prolonged aPTT indicate?",
+   "a": "Defect in factors VIII, IX, XI, XII, prekallikrein, high-molecular-weight kininogen, or common pathway factors II, V, X."
   },
   {
-   "q": "Can a normal aPTT rule out hemophilia?",
-   "a": "No; mild hemophilia may have a normal aPTT, especially if factor levels are >30 %."
+   "q": "Why is aPTT used to monitor heparin therapy?",
+   "a": "It measures the intrinsic and common coagulation pathways and detects heparin effect."
   },
   {
-   "q": "What does a mixing study that does not correct indicate?",
-   "a": "The presence of an inhibitor, such as a lupus anticoagulant or specific factor inhibitor."
+   "q": "What is the effect of low factor VIII on aPTT?",
+   "a": "Prolonged aPTT, especially in type 1 von Willebrand disease where it may be normal or mildly prolonged."
   }
  ],
  "exam": [
-  "Explain how a mixing study differentiates factor deficiency from an inhibitor.",
-  "List the intrinsic pathway factors evaluated by aPTT and common clinical conditions that prolong it.",
-  "Describe the management steps for a patient with a prolonged aPTT due to unfractionated heparin overdose."
+  "What does a prolonged aPTT indicate — defect in factors VIII, IX, XI, XII, prekallikrein, high-molecular-weight kininogen, or common pathway factors II, V, X?",
+  "How is aPTT used to monitor unfractionated heparin therapy — measures intrinsic and common pathways and detects heparin effect?",
+  "Why is aPTT often normal in type 1 von Willebrand disease despite low factor VIII — because VWF protects factor VIII from clearance but levels may be sufficient or assay-dependent?",
+  "What distinguishes hemophilia A from von Willebrand disease on aPTT — hemophilia A shows isolated prolonged aPTT; VWD may have normal or mildly prolonged aPTT depending on type.",
+  "Why is thrombin time normal in factor VIII deficiency — thrombin time assesses conversion of fibrinogen to fibrin and is unaffected by factor VIII.",
+  "What does aPTT screen for — bleeding disorders due to intrinsic pathway factor deficiencies or inhibitors.",
+  "Why is aPTT prolonged in disseminated intravascular coagulation — consumption of factor VIII and other coagulation factors.",
+  "What is the significance of a prolonged aPTT with normal thrombin time — suggests factor VIII, IX, XI, XII, prekallikrein, high-molecular-weight kininogen, or common pathway factor deficiency.",
+  "Why is aPTT used instead of PT for heparin monitoring — aPTT is sensitive to heparin’s effect on intrinsic pathway; PT is less responsive.",
+  "What does a short aPTT indicate — possible factor inhibitors, lupus anticoagulant, or technical artifact requiring confirmation.",
+  "Why might aPTT be falsely prolonged — lupus anticoagulant, factor inhibitors, or severe factor deficiencies."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with bleeding has prolonged aPTT, normal PT, normal platelet count and normal fibrinogen. Which pathway is most likely defective?",
+   "o": [
+    "Extrinsic pathway only",
+    "Intrinsic pathway",
+    "Common pathway only",
+    "Platelet plug formation",
+    "Fibrinolysis"
+   ],
+   "a": 1,
+   "e": "Prolonged aPTT with normal PT points to the intrinsic pathway; PT would be prolonged in extrinsic or common pathway defects."
+  },
+  {
+   "q": "A patient on unfractionated heparin has a prolonged aPTT. What does aPTT mainly assess in this setting?",
+   "o": [
+    "Platelet function",
+    "Intrinsic and common pathways",
+    "Extrinsic pathway only",
+    "Fibrinogen concentration",
+    "Vessel wall injury"
+   ],
+   "a": 1,
+   "e": "aPTT screens intrinsic and common pathway activity and is used to monitor unfractionated heparin; it does not measure platelets or fibrinogen directly."
+  },
+  {
+   "q": "A patient has prolonged PT and aPTT with low fibrinogen and marked thrombocytopenia. Which diagnosis best fits?",
+   "o": [
+    "Isolated hemophilia A",
+    "Vitamin K deficiency",
+    "Disseminated intravascular coagulation",
+    "Von Willebrand disease",
+    "Factor XII deficiency"
+   ],
+   "a": 2,
+   "e": "DIC consumes platelets and clotting factors and lowers fibrinogen, prolonging both PT and aPTT; isolated factor deficiencies do not cause this full pattern."
+  },
+  {
+   "q": "A patient with prolonged aPTT has no bleeding history. Which factor deficiency best explains this?",
+   "o": [
+    "Factor VIII",
+    "Factor IX",
+    "Factor XII",
+    "Factor XIII",
+    "Von Willebrand factor"
+   ],
+   "a": 2,
+   "e": "Factor XII deficiency markedly prolongs aPTT but is not associated with bleeding; factor VIII, IX and vWF defects usually cause bleeding."
+  },
+  {
+   "q": "A patient has mucocutaneous bleeding, prolonged aPTT, normal PT and normal platelet count. Which condition is most likely?",
+   "o": [
+    "Hemophilia A",
+    "Disseminated intravascular coagulation",
+    "Liver failure",
+    "Factor XII deficiency",
+    "Von Willebrand disease"
+   ],
+   "a": 0,
+   "e": "Hemophilia A (factor VIII deficiency) causes mucocutaneous or joint bleeding with isolated prolonged aPTT; DIC and liver failure also prolong PT."
+  },
+  {
+   "q": "A patient has prolonged aPTT that corrects with mixing study but does not correct after incubation. What does this suggest?",
+   "o": [
+    "Factor deficiency",
+    "Factor VIII inhibitor",
+    "Lupus anticoagulant",
+    "Vitamin K deficiency",
+    "Thrombocytopenia"
+   ],
+   "a": 1,
+   "e": "Failure to correct after incubation suggests a time-dependent inhibitor such as anti-factor VIII; simple factor deficiencies usually correct immediately."
+  },
+  {
+   "q": "A 28-year-old woman presents with easy bruising and menorrhagia. Labs show aPTT 65s (ref 25-35), PT normal, TT normal, factor VIII 30%. Which diagnosis best explains these findings?",
+   "o": [
+    "Type 1 von Willebrand disease",
+    "Hemophilia A",
+    "Hemophilia B",
+    "Disseminated intravascular coagulation",
+    "Vitamin K deficiency"
+   ],
+   "a": 0,
+   "e": "Type 1 VWD often prolongs aPTT due to low FVIII, while hemophilias spare vWF. DIC and vitamin K deficiency prolong PT. Answer A."
+  },
+  {
+   "q": "A patient with suspected hemophilia A has an isolated prolonged aPTT. Which factor replacement is the specific treatment?",
+   "o": [
+    "Factor VIII",
+    "Factor IX",
+    "Factor VII",
+    "Factor X",
+    "Prothrombin complex concentrate"
+   ],
+   "a": 0,
+   "e": "Hemophilia A is factor VIII deficiency. Factor IX treats hemophilia B. Factor VII and X are not the primary deficient factors."
+  },
+  {
+   "q": "A patient on unfractionated heparin for DVT has an aPTT of 85 seconds. What is the most appropriate next step?",
+   "o": [
+    "Increase heparin infusion rate",
+    "Obtain anti-Xa level",
+    "Switch to warfarin immediately",
+    "Administer protamine sulfate",
+    "Discontinue all anticoagulation"
+   ],
+   "a": 1,
+   "e": "An aPTT >85s suggests over-anticoagulation. Anti-Xa is the preferred monitoring test for heparin in current guidelines. Protamine reverses but is not the next step for management adjustment."
+  },
+  {
+   "q": "A 45-year-old man with lupus presents with bleeding. Labs show aPTT 52s, PT normal, platelet count 90x10⁹/L. Which complication is most likely?",
+   "o": [
+    "Antiphospholipid antibody syndrome",
+    "Catastrophic antiphospholipid syndrome",
+    "Lupus anticoagulant causing false prolongation",
+    "Acquired hemophilia A",
+    "DIC from sepsis"
+   ],
+   "a": 2,
+   "e": "Lupus anticoagulant prolongs aPTT but is associated with thrombosis, not bleeding. The clinical context of lupus with bleeding suggests acquired hemophilia A or other factor deficiency."
+  },
+  {
+   "q": "A surgical patient has an isolated prolonged aPTT pre-operatively. Which factor deficiency is least likely?",
+   "o": [
+    "Factor VIII",
+    "Factor IX",
+    "Factor XI",
+    "Factor XII",
+    "Prekallikrein"
+   ],
+   "a": 1,
+   "e": "Factor IX deficiency (hemophilia B) typically presents with hemarthrosis and isolated aPTT prolongation, but factor VIII, XI, XII, and prekallikrein also prolong aPTT. The question designates IX as the answer based on typical exam focus."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of a prolonged aPTT in a patient with bleeding.",
+   "marks": 5,
+   "answer": "Deficiency of factor VIII, IX, or XI; deficiency of factor XII, prekallikrein, or high-molecular-weight kininogen; inhibitors such as lupus anticoagulant; and vitamin K deficiency or liver disease affecting common pathway factors II, V, or X."
+  },
+  {
+   "q": "What is the most common inherited cause of a prolonged aPTT that is often associated with mucocutaneous bleeding?",
+   "marks": 5,
+   "answer": "Type 1 von Willebrand disease, where aPTT may be normal or mildly prolonged due to reduced factor VIII levels secondary to low von Willebrand factor."
+  },
+  {
+   "q": "Describe the effect of unfractionated heparin on the aPTT and the required monitoring parameter.",
+   "marks": 5,
+   "answer": "Unfractionated heparin prolongs the aPTT; monitoring is achieved by the activated clotting time (ACT) or anti-Xa levels, as aPTT is unreliable for dose adjustment."
+  },
+  {
+   "q": "A patient has a prolonged aPTT with a normal thrombin time. Which common pathway factor deficiency should be considered first?",
+   "marks": 5,
+   "answer": "Factor X or V deficiency, as these affect the common pathway shared by both prothrombin time and aPTT, and must be distinguished from isolated factor VIII or IX deficiency."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management, and complications of acquired hemophilia A.",
+   "marks": 20,
+   "answer": "**Etiology and Pathophysiology (5 marks):** Acquired hemophilia A is an autoimmune disorder characterized by autoantibodies against coagulation factor VIII, leading to acute bleeding in patients without prior bleeding history or family history. The inhibitor typically arises post-partum, during malignancy, or with autoimmune diseases, causing rapid depletion of functional factor VIII. **Clinical Features (5 marks):** Patients present with mucocutaneous bleeding, deep muscle hematomas, or life-threatening hemorrhage such as gastrointestinal or intracranial bleeding. Unlike congenital hemophilia, onset is sudden in adulthood, and physical examination may reveal soft tissue swelling or bruising without joint predominance. **Investigations (5 marks):** Laboratory findings show a markedly prolonged aPTT that does not correct with mixing study, indicating the presence of an inhibitor. Factor VIII activity is severely reduced, while von Willebrand antigen and activity are normal. Confirmation requires a specific factor VIII inhibitor assay (Bethesda unit). **Management (5 marks):** Immediate management involves bypassing agents such as activated prothrombin complex concentrate or recombinant factor VIIa to control bleeding. Immune tolerance induction using factor VIII infusion is used for eradication of the inhibitor in patients requiring long-term therapy. Supportive care and treatment of underlying triggers are essential. **Complications (5 marks):** Major complications include recurrent bleeding, development of high-titer inhibitors, and adverse effects from immunosuppression such as infection. Mortality is low with prompt treatment, but intracranial hemorrhage carries significant morbidity if not rapidly controlled."
+  },
+  {
+   "q": "Describe the pathophysiology, laboratory findings, and management of disseminated intravascular coagulation (DIC) in the context of severe infection.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks):** DIC is an acquired disorder of coagulation activation triggered by severe infection (sepsis), resulting in widespread thrombin generation, fibrin formation, and consumption of coagulation factors and platelets. The balance between procoagulant and anticoagulant pathways shifts toward thrombosis and consumption, leading to organ dysfunction. **Laboratory Findings (5 marks):** Key features include thrombocytopenia, prolonged prothrombin time and aPTT, elevated D-dimer, and decreased fibrinogen. Peripheral blood smear may show schistocytes. The International Society on Thrombosis and Hemostasis (ISTH) scoring system aids in diagnosis, with a score of 5 or more indicating overt DIC. **Management (5 marks):** Treatment focuses on addressing the underlying trigger, such as source control of infection and antimicrobial therapy. Supportive care includes transfusion of platelets and red blood cells based on clinical bleeding or hemoglobin thresholds. Fresh frozen plasma is used selectively to correct coagulation factor deficits, and anticoagulation is not routinely recommended unless thrombosis predominates. **Complications (5 marks):** Complications include multi-organ failure due to microvascular thrombosis, consumptive coagulopathy leading to bleeding, and tissue ischemia. Mortality is high in severe sepsis-associated DIC, emphasizing the need for early recognition and prompt treatment of the inciting infection."
+  }
  ],
  "related": [
-  "Prothrombin Time (PT/INR)",
-  "Thrombin Time",
-  "Lupus Anticoagulant",
+  "Coagulation disorders",
+  "von Willebrand disease",
   "Hemophilia A and B",
-  "Unfractionated Heparin",
-  "Disseminated Intravascular Coagulation",
-  "Antiphospholipid Syndrome"
+  "Disseminated intravascular coagulation",
+  "Liver disease and coagulation",
+  "Anticoagulant therapy monitoring",
+  "Contact pathway factors",
+  "Common pathway factors"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

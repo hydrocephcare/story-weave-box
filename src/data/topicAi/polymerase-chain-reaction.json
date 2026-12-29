@@ -1,121 +1,430 @@
 {
  "medical": true,
+ "clinicalScope": "Polymerase Chain Reaction used in diagnostic laboratories serving adult and paediatric patients in East African and other low-resource hospitals.",
+ "title": "Polymerase Chain Reaction",
  "subject": "Biochemistry & genetics",
- "summary": "PCR is a laboratory technique that makes millions of copies of a specific DNA fragment in a few hours. It enables detection of pathogens, genetic mutations, and forensic identification, turning tiny samples into diagnostic material.",
+ "summary": "PCR makes many copies of a chosen DNA segment so tiny amounts can be detected. It uses repeated heating and cooling with a heat-stable DNA polymerase to double the target DNA each cycle.",
  "aka": [
-  "Polymerase Chain Reaction"
+  "Polymerase chain reaction"
+ ],
+ "glance": [
+  {
+   "a": "Method",
+   "b": "Amplifies specific DNA segments exponentially."
+  },
+  {
+   "a": "Key steps",
+   "b": "Denaturation, primer annealing, extension."
+  },
+  {
+   "a": "Main enzyme",
+   "b": "Heat-stable Taq DNA polymerase."
+  },
+  {
+   "a": "Clinical use",
+   "b": "Detects pathogens and genetic mutations from small samples."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "PCR mimics natural DNA replication but does it in a test tube using heat‑stable DNA polymerase. It is the backbone of modern molecular diagnostics.",
+   "h": "Overview and biological role",
+   "p": "PCR is a laboratory technique that makes millions of copies of a specific DNA fragment in a few hours. It enables detection of pathogens, genetic mutations, and forensic identification, turning tiny samples into diagnostic material.",
    "b": [
     "Requires template DNA, primers, nucleotides, polymerase, and a thermal cycler.",
-    "Amplifies a target region exponentially (doubling each cycle)."
+    "Amplifies a target region exponentially, doubling each cycle.",
+    "Detects very low amounts of DNA from blood, swabs, or tissue biopsies.",
+    "Used for HIV DNA testing in infants under 18 months because maternal antibodies persist.",
+    "Supports diagnosis of tuberculosis and other infections where culture is slow or unavailable.",
+    "Helps identify genetic mutations for inherited disease counselling."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Three temperature steps are repeated: denaturation separates strands, annealing lets primers bind, and extension copies the target.",
+   "h": "Structure and key components",
+   "p": "A PCR reaction mixes template DNA with short DNA primers, free nucleotides, buffer, and a heat-stable DNA polymerase in a thin-walled tube.",
    "b": [
-    "Denaturation at ~95 °C breaks hydrogen bonds.",
-    "Annealing at 50‑65 °C allows short primers to hybridise.",
-    "Extension at 72 °C where Taq polymerase adds nucleotides."
-   ],
-   "t": [
-    {
-     "a": "Gel electrophoresis of PCR product",
-     "b": "Confirms amplification; a band of expected size means target DNA present."
-    },
-    {
-     "a": "Real‑time PCR (qPCR) Ct value",
-     "b": "Quantifies DNA; low Ct indicates high pathogen load."
-    }
+    "Template DNA contains the target sequence to be copied.",
+    "Two primers flank the target and define the amplified region.",
+    "Deoxynucleotide triphosphates supply the building blocks for new DNA strands.",
+    "Taq polymerase withstands high denaturation temperatures and extends primers.",
+    "Magnesium ions act as a cofactor for polymerase activity.",
+    "Buffer maintains the correct pH and ionic strength for enzyme function."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Each cycle has three temperature steps that separate DNA, bind primers, and synthesise new strands. Repeating cycles doubles the amount of target DNA exponentially.",
+   "b": [
+    "Denaturation at about 95 degrees Celsius breaks hydrogen bonds and separates double-stranded DNA.",
+    "Annealing at 50 to 65 degrees Celsius lets primers bind to their complementary sequences.",
+    "Extension at 72 degrees Celsius lets Taq polymerase add nucleotides to the primer ends.",
+    "Each new strand serves as a template in the next cycle.",
+    "After 25 to 35 cycles, the target region may be amplified more than a million-fold.",
+    "Real-time PCR detects amplification as it occurs using fluorescent probes."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Taq DNA polymerase is the standard enzyme because it remains active after repeated high-temperature denaturation. Magnesium is required for polymerase catalysis.",
+   "b": [
+    "Taq polymerase comes from Thermus aquaticus and works best at about 72 degrees Celsius.",
+    "It adds deoxynucleotides to the 3 prime end of an annealed primer.",
+    "Magnesium chloride stabilises primer-template binding and supports enzyme activity.",
+    "Hot-start polymerase reduces nonspecific amplification before the first denaturation step.",
+    "Proofreading polymerases can be used when high fidelity is needed for sequencing.",
+    "Buffer salts maintain conditions suitable for repeated thermal cycling."
    ]
   },
   {
    "h": "Regulation",
-   "p": "In the clinic, PCR use is governed by laboratory accreditation, quality control, and biosafety standards to avoid contamination and false results.",
+   "p": "PCR amplifies a specific DNA segment by repeated temperature cycles. Each cycle doubles the target, so tiny amounts become detectable.",
    "b": [
-    "Separate pre‑ and post‑amplification areas.",
-    "Include negative (no‑template) and positive controls each run."
+    "Denaturation at about 95 degrees Celsius separates double-stranded DNA into single strands.",
+    "Annealing at 50 to 65 degrees Celsius lets short primers bind to their complementary target sequences.",
+    "Extension at 72 degrees Celsius lets Taq polymerase add nucleotides to extend each primer.",
+    "Taq polymerase is heat-stable and survives repeated high-temperature denaturation steps.",
+    "Separate pre-amplification and post-amplification areas reduce contamination risk.",
+    "Include positive and negative controls in every run to confirm validity."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Technical failures or biological factors can produce false‑negative or false‑positive results, affecting patient care.",
+   "h": "Integration and energy balance",
+   "p": "PCR does not generate cellular energy; it consumes energy supplied by nucleotide triphosphates. It integrates molecular biology with clinical diagnostics by making rare sequences measurable.",
    "b": [
-    "Inhibitors in blood, sputum, or stool block polymerase activity.",
-    "Contamination with previous amplicons creates spurious positives."
-   ],
-   "t": [
-    {
-     "a": "Inhibition control spike‑in",
-     "b": "Detects presence of PCR inhibitors; a failed control prompts repeat or sample dilution."
-    }
+    "Each extension incorporates deoxynucleotide triphosphates, releasing pyrophosphate and driving polymerisation forward.",
+    "Primers define the exact region amplified, giving specificity to the assay.",
+    "Mg2+ is a required cofactor for Taq polymerase activity.",
+    "Exponential amplification means one target molecule can yield millions of copies after 30 cycles.",
+    "RT-PCR first converts RNA to complementary DNA using reverse transcriptase before PCR.",
+    "Nested PCR uses a second primer set to increase sensitivity but raises contamination risk."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "PCR is used to diagnose infectious diseases, identify genetic mutations, and monitor treatment response, often where rapid decisions are needed.",
+   "h": "Clinical and disease correlations",
+   "p": "PCR detects pathogen genetic material when culture or antibody testing is slow or unavailable. It is especially useful in infants because maternal antibodies can confuse serology.",
    "b": [
-    "Detects TB, HIV, malaria, hepatitis B, and SARS‑CoV‑2 from small specimens.",
-    "Finds sickle‑cell mutation or thalassaemia alleles for newborn screening.",
-    "Tracks viral load to guide antiretroviral therapy."
+    "HIV DNA or RNA PCR diagnoses infant HIV before 18 months, when maternal IgG still makes antibody tests unreliable.",
+    "PCR detects SARS-CoV-2 RNA and is a common nucleic acid amplification test.",
+    "PCR identifies genetic mutations for inherited disease diagnosis and carrier testing.",
+    "PCR supports forensic identification and tissue matching from very small samples.",
+    "A positive PCR indicates presence of target genetic material, not necessarily viable organism or active disease.",
+    "In low-resource settings, centralised PCR may need sample transport and stable power or cold chain."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Interpret PCR results with clinical context, sample quality, and timing of infection. Controls distinguish true amplification from contamination or failure.",
+   "b": [
+    "Cycle threshold is the cycle number at which fluorescence crosses the detection threshold; lower values mean more starting target.",
+    "Negative control with no amplification excludes reagent contamination.",
+    "Positive control confirms reagents and cycling conditions worked.",
+    "Internal extraction control verifies that nucleic acid was recovered from the sample.",
+    "Inhibitors in blood or stool can cause false-negative results; repeat with purified extract if needed.",
+    "Quantitative PCR reports viral load, useful for monitoring treatment response over time."
    ],
    "t": [
     {
-     "a": "HIV viral load PCR",
-     "b": "Answers whether therapy is suppressing virus; high copies indicate treatment failure."
+     "a": "HIV DNA/RNA PCR in infants under 18 months",
+     "b": "Confirms or excludes infant HIV despite persistent maternal antibodies."
     },
     {
-     "a": "Mycobacterium tuberculosis PCR (e.g., GeneXpert)",
-     "b": "Detects TB DNA and rifampicin resistance; a positive result starts anti‑TB therapy urgently."
+     "a": "RT-PCR for SARS-CoV-2",
+     "b": "Detects viral RNA; positive means target RNA present, interpret with symptoms and exposure."
+    },
+    {
+     "a": "Quantitative PCR viral load",
+     "b": "Measures target copies per millilitre; falling values suggest treatment response."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on the steps, why each reagent matters, and common pitfalls that change clinical interpretation.",
+   "h": "Disorders and consequences",
+   "p": "Polymerase Chain Reaction (PCR) is a laboratory technique that makes millions of copies of a specific DNA fragment in a few hours. It enables detection of pathogens, genetic mutations, and forensic identification, turning tiny samples into diagnostic material.",
    "b": [
-    "Remember Taq polymerase is heat‑stable; regular polymerases denature at 95 °C.",
-    "A false‑negative PCR in TB often stems from sputum inhibitors; consider sample processing."
+    "PCR amplifies specific DNA segments exponentially, doubling the target region each cycle using a thermal cycler.",
+    "It detects pathogens such as HIV in infants under 18 months where maternal antibodies persist.",
+    "PCR identifies genetic mutations and supports forensic identification from very small samples.",
+    "Reverse transcription PCR (RT-PCR) converts RNA to DNA before amplification, used for RNA viruses.",
+    "Contamination with trace DNA can cause false-positive results because amplification is extremely sensitive.",
+    "Results must be interpreted with clinical context; a positive PCR does not always indicate active disease."
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "PCR guides treatment by identifying the causative organism or resistance genes, allowing targeted therapy rather than empirical treatment. It also monitors treatment response by measuring pathogen load over time.",
+   "b": [
+    "HIV DNA or RNA PCR confirms infant HIV infection before 18 months, guiding early antiretroviral initiation.",
+    "PCR detects resistance mutations, helping clinicians choose effective antimicrobial or antiviral agents.",
+    "Serial PCR quantifies viral load to assess whether treatment is suppressing replication.",
+    "Rapid pathogen identification shortens time to appropriate therapy in low-resource settings.",
+    "Negative PCR may support stopping unnecessary antibiotics when clinical suspicion is low.",
+    "Results should guide, not replace, clinical judgement and local treatment guidelines."
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Errors in sample handling, primer design, or interpretation can produce misleading PCR results. Recognising these pitfalls prevents incorrect diagnosis and inappropriate treatment.",
+   "b": [
+    "Contamination during sample collection can cause false-positive PCR due to extreme sensitivity.",
+    "Improper storage or transport degrades nucleic acids, leading to false-negative results.",
+    "Inhibitors in blood or stool samples may block polymerase and reduce amplification.",
+    "PCR detects genetic material but cannot distinguish viable organisms from dead remnants.",
+    "A positive result does not prove the organism is causing the current illness.",
+    "Repeat testing or alternative specimens may be needed when results conflict with clinical findings."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect knowledge of PCR components, thermal cycling steps, and clinical applications such as infant HIV diagnosis. Structure answers around technique, uses, limitations, and interpretation.",
+   "b": [
+    "List requirements: template DNA, primers, nucleotides, DNA polymerase, and thermal cycler.",
+    "Describe denaturation at about 95 degrees Celsius, annealing at 50 to 65 degrees Celsius, extension at 72 degrees Celsius.",
+    "Explain exponential amplification where DNA doubles each PCR cycle.",
+    "Distinguish PCR for DNA from RT-PCR, which first converts RNA to complementary DNA.",
+    "Relate PCR to infant HIV diagnosis because maternal IgG antibodies persist under 18 months.",
+    "Interpret results with caution, correlating PCR findings with clinical presentation and other tests."
+   ],
+   "t": [
+    {
+     "a": "HIV DNA/RNA PCR in infants under 18 months",
+     "b": "Confirms HIV infection despite persistent maternal antibodies; positive result indicates likely infection."
+    },
+    {
+     "a": "RT-PCR for RNA viruses",
+     "b": "Detects viral RNA after reverse transcription; positive result indicates presence of viral genetic material."
+    },
+    {
+     "a": "Resistance gene PCR",
+     "b": "Identifies mutations associated with drug resistance; guides selection of effective antimicrobial therapy."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe sepsis with unknown pathogen – rapid PCR can guide antimicrobial choice.",
-  "Acute neurological decline with suspected viral encephalitis – PCR of CSF for HSV is urgent."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can PCR replace culture for all infections?",
-   "a": "No; culture provides susceptibility data, while PCR only detects DNA. Use both when possible."
+   "q": "What is polymerase chain reaction?",
+   "a": "A laboratory technique that makes millions of copies of a specific DNA fragment in a few hours."
   },
   {
-   "q": "Why is a negative PCR not always reassuring?",
-   "a": "Sample quality, timing, and inhibitors can mask true infection; repeat or use alternative tests."
+   "q": "What does PCR require?",
+   "a": "Template DNA, primers, nucleotides, polymerase, and a thermal cycler."
   },
   {
-   "q": "Is PCR useful in low‑resource settings?",
-   "a": "Simplified cartridge‑based PCR (e.g., GeneXpert) offers rapid, near‑point‑of‑care testing for TB and COVID‑19."
+   "q": "How does PCR amplify DNA?",
+   "a": "Repeated cycles of denaturation, primer annealing, and extension double the target region each cycle."
+  },
+  {
+   "q": "What are the three main steps?",
+   "a": "Denaturation at about 95 °C breaks hydrogen bonds; annealing at 50 to 65 °C lets primers bind; extension at 72 °C lets polymerase add nucleotides."
   }
  ],
  "exam": [
-  "Explain the three temperature steps of PCR and the role of each component.",
-  "Interpret a real‑time PCR Ct value of 18 for SARS‑CoV‑2 and its clinical implication.",
-  "List two common causes of false‑negative PCR results and how to mitigate them."
+  "Describe polymerase chain reaction — It amplifies a specific DNA segment exponentially using template DNA, primers, nucleotides, polymerase, and a thermal cycler through repeated denaturation, annealing, and extension cycles.",
+  "Why use HIV DNA or RNA PCR in infants under 18 months — Maternal IgG antibodies cross the placenta and persist, so antibody tests cannot distinguish infant infection from maternal antibodies.",
+  "How does reverse transcription PCR differ from standard PCR — It first converts RNA into complementary DNA before amplification, allowing detection of RNA viruses such as SARS-CoV-2.",
+  "What are the temperature steps in PCR — Denaturation at about 95 °C breaks hydrogen bonds, annealing at 50 to 65 °C allows primer binding, and extension at 72 °C allows polymerase to add nucleotides.",
+  "What can PCR detect in clinical practice — Pathogens, genetic mutations, and forensic material from very small samples.",
+  "Why is separate pre- and post-amplification workspace important — It prevents amplicon contamination that causes false-positive results.",
+  "What is a limitation of PCR — It detects genetic material but does not by itself prove viable organism or clinical disease.",
+  "When is PCR used for parvovirus diagnosis — When a definitive diagnosis is required, alongside serum parvovirus IgM and IgG titers.",
+  "What is the role of Taq polymerase — It is a heat-stable DNA polymerase that extends primers at 72 °C.",
+  "How does PCR turn tiny samples into diagnostic material — Exponential amplification doubles the target region each cycle, producing millions of copies from minimal starting material."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-month-old infant born to an HIV-positive mother has a positive HIV DNA PCR. Maternal IgG antibodies may persist until 18 months. What does this PCR result indicate?",
+   "o": [
+    "Maternal antibody transfer only",
+    "Active HIV infection requiring confirmation",
+    "Past resolved infection",
+    "Passive immunity from breastfeeding",
+    "Laboratory contamination only"
+   ],
+   "a": 1,
+   "e": "HIV DNA PCR detects viral genetic material and indicates active infection in infants under 18 months because antibody tests cannot distinguish maternal from infant antibodies. A single positive result should be confirmed with a repeat test. Distractors confuse antibody persistence, passive immunity, or unresolved test error with direct viral detection."
+  },
+  {
+   "q": "Which component of polymerase chain reaction provides the free nucleotides needed to build new DNA strands?",
+   "o": [
+    "Template DNA",
+    "Primers",
+    "Taq polymerase",
+    "Deoxynucleotide triphosphates",
+    "Thermal cycler"
+   ],
+   "a": 3,
+   "e": "Deoxynucleotide triphosphates are the building blocks incorporated by polymerase during extension. Template DNA is copied, primers define the target, Taq polymerase synthesises DNA, and the thermal cycler controls temperature changes."
+  },
+  {
+   "q": "During which polymerase chain reaction step do short primers bind to their complementary sequences on the single-stranded DNA template?",
+   "o": [
+    "Denaturation",
+    "Annealing",
+    "Extension",
+    "Initial activation",
+    "Final hold"
+   ],
+   "a": 1,
+   "e": "Annealing occurs at about 50 to 65 degrees Celsius and allows primers to hybridise to target sequences. Denaturation separates strands at about 95 degrees Celsius, while extension at 72 degrees Celsius enables polymerase to add nucleotides."
+  },
+  {
+   "q": "A patient with suspected acute parvovirus infection requires definitive diagnosis. Which investigations are appropriate?",
+   "o": [
+    "Serum parvovirus IgM and IgG titres and PCR",
+    "Chest X-ray only",
+    "Stool culture only",
+    "Blood group and crossmatch only",
+    "Urinalysis only"
+   ],
+   "a": 0,
+   "e": "Definitive parvovirus diagnosis uses serum IgM and IgG titres plus PCR techniques. IgM suggests recent infection, IgG indicates past exposure or immunity, and PCR detects viral DNA. The other options do not diagnose parvovirus."
+  },
+  {
+   "q": "What is the main advantage of polymerase chain reaction in diagnosing HIV in infants under 18 months?",
+   "o": [
+    "Detects maternal IgG antibodies",
+    "Detects HIV DNA or RNA directly",
+    "Measures CD4 count only",
+    "Determines blood group",
+    "Replaces clinical examination"
+   ],
+   "a": 1,
+   "e": "PCR detects HIV genetic material directly, avoiding false results from persistent maternal transplacental IgG antibodies. Antibody assays cannot reliably distinguish maternal from infant antibodies before 18 months. CD4 count, blood grouping, and examination do not establish infant HIV infection."
+  },
+  {
+   "q": "Which clinical sample type is most appropriate for SARS-CoV-2 detection by reverse transcription polymerase chain reaction?",
+   "o": [
+    "Upper respiratory tract swab",
+    "Random urine sample",
+    "Hair sample",
+    "Nail clipping",
+    "Saliva only after food"
+   ],
+   "a": 0,
+   "e": "RT-PCR detects SARS-CoV-2 RNA from respiratory specimens such as nasopharyngeal or oropharyngeal swabs. Urine, hair, and nails are not standard diagnostic samples, and eating immediately before saliva collection may reduce yield."
+  },
+  {
+   "q": "A 10-day-old infant born to an HIV-positive mother requires confirmation of HIV infection before maternal antibodies disappear. Which test is most appropriate?",
+   "o": [
+    "HIV antibody ELISA",
+    "HIV DNA/RNA PCR",
+    "CD4 count",
+    "Western blot",
+    "Rapid antibody test"
+   ],
+   "a": 1,
+   "e": "HIV DNA/RNA PCR detects viral genetic material in infants under 18 months because maternal IgG antibodies persist and make antibody tests unreliable. Antibody ELISA, Western blot and rapid tests detect antibodies, not the virus, and CD4 count does not diagnose infection."
+  },
+  {
+   "q": "A clinician sends a nasopharyngeal swab for SARS-CoV-2 testing using reverse-transcription PCR. What does this assay detect?",
+   "o": [
+    "Viral RNA",
+    "Host DNA",
+    "Bacterial DNA",
+    "Viral antibodies",
+    "Host antibodies"
+   ],
+   "a": 0,
+   "e": "RT-PCR detects SARS-CoV-2 RNA after reverse transcription to complementary DNA. It does not detect host DNA or RNA, bacterial DNA, or antibodies."
+  },
+  {
+   "q": "A laboratory performs PCR to amplify a specific DNA segment. Which component is essential for extending primers during the extension step?",
+   "o": [
+    "Taq polymerase",
+    "Restriction enzyme",
+    "DNA ligase",
+    "Reverse transcriptase",
+    "RNA primase"
+   ],
+   "a": 0,
+   "e": "Taq polymerase adds nucleotides to the annealed primers at about 72 degrees Celsius. Restriction enzymes cut DNA, ligase joins fragments, reverse transcriptase makes DNA from RNA, and RNA primase is not used in standard PCR."
+  },
+  {
+   "q": "Which clinical application is best suited to PCR?",
+   "o": [
+    "Detecting a specific genetic mutation",
+    "Measuring blood glucose",
+    "Assessing kidney size",
+    "Testing blood group by agglutination",
+    "Measuring blood pressure"
+   ],
+   "a": 0,
+   "e": "PCR amplifies and detects specific DNA sequences, including genetic mutations. It does not measure glucose, kidney size, blood group antigens, or blood pressure."
+  },
+  {
+   "q": "A patient has suspected parvovirus B19 infection and a definitive diagnosis is required. Which workup is appropriate?",
+   "o": [
+    "Serum parvovirus IgM and IgG titers and PCR",
+    "Chest X-ray only",
+    "Stool culture",
+    "Blood glucose",
+    "Urinalysis"
+   ],
+   "a": 0,
+   "e": "Definitive parvovirus diagnosis uses serum IgM and IgG titers together with PCR techniques. Chest X-ray, stool culture, glucose and urinalysis do not establish parvovirus infection."
+  },
+  {
+   "q": "In PCR, what happens during denaturation at about 95 degrees Celsius?",
+   "o": [
+    "Hydrogen bonds between DNA strands break",
+    "Primers bind to the template",
+    "Taq polymerase adds nucleotides",
+    "DNA is degraded",
+    "RNA is transcribed"
+   ],
+   "a": 0,
+   "e": "Denaturation separates double-stranded DNA by breaking hydrogen bonds. Primer binding occurs during annealing, and nucleotide addition occurs during extension."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define polymerase chain reaction and list its five core components.",
+   "marks": 5,
+   "answer": "Polymerase chain reaction is a laboratory technique that makes millions of copies of a specific DNA fragment in a few hours. Core components: template DNA, two primers, deoxynucleotides, heat-stable DNA polymerase, and a thermal cycler."
+  },
+  {
+   "q": "Describe the three temperature steps of one PCR cycle and what happens at each step.",
+   "marks": 5,
+   "answer": "Denaturation at about 95 °C separates DNA strands by breaking hydrogen bonds. Annealing at 50 to 65 °C allows primers to bind to their complementary sequences. Extension at 72 °C allows Taq polymerase to add nucleotides and synthesise new DNA strands."
+  },
+  {
+   "q": "Explain why HIV DNA or RNA PCR is used to diagnose HIV in infants under 18 months.",
+   "marks": 5,
+   "answer": "Maternal IgG antibodies cross the placenta and can persist in the infant for up to 18 months, so antibody tests cannot distinguish maternal from infant infection. PCR detects viral genetic material directly, confirming infant infection."
+  },
+  {
+   "q": "Give two clinical uses of PCR in low-resource hospitals and one limitation of the technique.",
+   "marks": 5,
+   "answer": "Uses: early infant HIV diagnosis and detection of specific pathogen genetic material. Limitation: PCR requires trained staff, stable electricity, contamination-free areas, and equipment that may be unavailable or costly in low-resource settings."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss polymerase chain reaction under the headings: principle, technique, clinical applications, interpretation, and role in low-resource hospitals.",
+   "marks": 20,
+   "answer": "**Principle (4 marks)** Polymerase chain reaction is a laboratory technique that amplifies a specific segment of DNA exponentially, doubling the target with each cycle. It converts minute amounts of nucleic acid into enough material for detection, enabling identification of pathogens, genetic mutations, and other targets. **Technique (6 marks)** The reaction needs template DNA, two sequence-specific primers, deoxynucleotides, a heat-stable DNA polymerase such as Taq polymerase, buffer, and a thermal cycler. Each cycle has three steps: denaturation at about 95 °C separates DNA strands, annealing at 50 to 65 °C lets primers bind to complementary sequences, and extension at 72 °C allows the polymerase to synthesise new strands. Repeating cycles produces millions of copies. **Clinical applications (5 marks)** PCR detects pathogens whose culture is slow or impossible, identifies genetic mutations, supports forensic identification, and diagnoses HIV in infants under 18 months because maternal antibody tests are unreliable at that age. Reverse-transcription PCR first converts RNA to DNA before amplification and is used for RNA viruses. **Interpretation (3 marks)** A positive result means the target genetic sequence is present; it does not always prove viable organisms or active disease. A negative result does not exclude infection if sampling, transport, or inhibition is inadequate. Results must be interpreted with the clinical context. **Role in low-resource hospitals (2 marks)** PCR centralises testing, improves diagnostic accuracy, and guides targeted treatment. Challenges include cost, need for reliable electricity, trained personnel, contamination control, and maintenance, so placement and referral networks should match local capacity."
+  }
  ],
  "related": [
-  "Real‑time quantitative PCR (qPCR)",
-  "Reverse transcription PCR (RT‑PCR)",
-  "DNA sequencing",
-  "Antimicrobial susceptibility testing",
-  "GeneXpert MTB/RIF",
-  "Next‑generation sequencing"
+  "DNA structure",
+  "Reverse transcription",
+  "HIV diagnosis in infants",
+  "SARS-CoV-2 testing",
+  "Molecular diagnostics",
+  "Genetic mutation detection",
+  "Contamination control in laboratories",
+  "Nucleic acid amplification tests"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

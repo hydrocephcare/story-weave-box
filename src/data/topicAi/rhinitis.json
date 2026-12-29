@@ -1,164 +1,441 @@
 {
  "medical": true,
- "title": "Allergic and Infectious Rhinitis",
+ "clinicalScope": "Allergic rhinitis in children and adults presenting to low‑resource East African hospitals",
+ "title": "Allergic Rhinitis Overview",
  "subject": "Medicine",
- "summary": "Rhinitis is inflammation of the nasal mucosa that may be allergic, infectious, or mixed. In low‑resource settings the clinician must rely on history, simple exam and targeted tests to differentiate causes and prevent complications.",
+ "summary": "Rhinitis is inflammation of the nasal lining that causes sneezing, itching and runny nose. In allergic rhinitis, IgE‑mediated response to airborne allergens triggers these symptoms.",
  "aka": [
-  "rhinitis",
-  "nasal inflammation",
-  "hay fever (allergic)"
+  "Hay fever",
+  "IgE‑mediated rhinitis"
+ ],
+ "glance": [
+  {
+   "a": "Mechanism",
+   "b": "IgE‑mediated mast cell degranulation"
+  },
+  {
+   "a": "Trigger",
+   "b": "Dust mites, pollens, molds"
+  },
+  {
+   "a": "Key sign",
+   "b": "Clear watery rhinorrhoea with nasal itching"
+  },
+  {
+   "a": "First line",
+   "b": "Intranasal corticosteroid"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Rhinitis is defined as symptomatic inflammation of the nasal mucosa lasting >10 minutes and characterised by rhinorrhoea, congestion, sneezing or itching. Diagnosis is clinical, supported by symptom pattern and simple bedside tests.",
+   "h": "Definition and classification",
+   "p": "Allergic rhinitis is a symptomatic, IgE‑driven inflammation of the nasal mucosa. It is classified by duration and pattern of exposure.",
    "b": [
-    "Allergic rhinitis: intermittent or persistent symptoms with clear triggers (dust, pollen, pets).",
-    "Infectious rhinitis: recent upper‑respiratory infection, purulent discharge, fever.",
-    "Mixed rhinitis: coexistence of allergic background and superimposed infection."
+    "Intermittent disease occurs less than four days per week or less than four weeks total",
+    "Persistent disease occurs most days for more than four weeks",
+    "Seasonal (extrinsic) rhinitis is triggered by outdoor pollens",
+    "Perennial (intrinsic) rhinitis is triggered by indoor allergens such as dust‑mite feces",
+    "Mixed rhinitis combines seasonal and perennial triggers"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Allergic rhinitis affects a substantial proportion of the East African population, especially school‑aged children in urban centres.",
+   "b": [
+    "Prevalence in Kenyan schoolchildren ranges from 15 % to 20 % in urban areas",
+    "Higher rates are reported in coastal regions where pollen counts are elevated",
+    "Rural communities have lower prevalence due to reduced indoor allergen exposure",
+    "Incidence rises after age five and peaks in adolescence",
+    "Both sexes are equally affected; no gender predilection is documented"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The disease results from sensitisation to inhaled allergens in genetically predisposed individuals, with environmental modifiers common in low‑resource settings.",
+   "b": [
+    "House dust‑mite species Dermatophagoides pteronyssinus and D. farinae are the principal indoor allergens",
+    "Grass and ragweed pollens dominate seasonal triggers during the long rainy season",
+    "Mold spores thrive in poorly ventilated homes and increase risk",
+    "Family history of atopy, eczema or asthma raises individual susceptibility",
+    "Passive tobacco smoke exposure worsens nasal inflammation and symptom severity"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Allergen exposure initiates a cascade of immune events that culminate in the characteristic nasal signs and laboratory findings.",
+   "b": [
+    "Allergen particles bind specific IgE on mast cells in the nasal epitheli‑um",
+    "Cross‑linking triggers mast‑cell degranulation releasing histamine, leukotrienes and prostaglandins",
+    "These mediators cause vasodilation, increased vascular permeability and glandular secretion producing rhinorrhoea and congestion",
+    "Late‑phase response recruits eosinophils and Th2 lymphocytes, leading to mucosal edema and nasal itching",
+    "Nasal smear shows >20 eosinophils per high‑power field, confirming allergic inflammation"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Rhinitis is inflammation of the nasal mucosa, the moist lining inside the nose. It may affect the anterior part visible on exam or the posterior nasopharynx. Grossly, the mucosa appears swollen, pale or red, and may produce excess secretions. Microscopically, there is infiltration of inflammatory cells (eosinophils in allergic, neutrophils in infectious) into the lamina propria with dilated capillaries and glandular hyperplasia.",
+   "b": [
+    "Mucosa swollen and pale or erythematous on inspection",
+    "Anterior rhinorrhoea or posterior drip of secretions",
+    "Nasal obstruction due to mucosal swelling or polyps",
+    "Loss of ciliary function and goblet cell metaplasia",
+    "Eosinophil infiltration in allergic, neutrophil in infectious types",
+    "Middle turbinate hypertrophy in chronic allergic rhinitis"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with nasal symptoms that may be acute (hours to days) or chronic (weeks to months). Symptoms often fluctuate with seasons, allergens, or infections. The nose may feel blocked, itchy, or runny, and post-nasal drip can cause throat irritation or cough.",
+   "b": [
+    "Nasal congestion or blockage, often worse at night",
+    "Clear watery discharge in allergic, purulent in infectious",
+    "Itching of the nose, palate, or eyes",
+    "Sneezing paroxysms, especially in allergic rhinitis",
+    "Decreased sense of smell (anosmia) in severe or chronic cases",
+    "Facial pressure or headache over the forehead"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history differentiates allergic, infectious, and non-allergic causes. Ask about timing, triggers, associated atopy, and duration. Examination of the nose and sinuses localises the pathology and looks for complications.",
+   "b": [
+    "Duration of symptoms: acute (<4 weeks) or chronic (>12 weeks)",
+    "Seasonal pattern suggests allergic; perennial suggests indoor triggers",
+    "Associated eye symptoms (allergic conjunctivitis) or asthma",
+    "Examination: pale or boggy mucosa, turbinate swelling",
+    "Check for nasal polyps in chronic allergic or aspirin-exacerbated disease",
+    "Look for septal deviation or nasal masses if unilateral"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Most cases are diagnosed clinically; investigations target specific causes or assess severity. Allergy testing and imaging are reserved for refractory or complicated disease.",
+   "b": [
+    "Skin prick test or specific IgE if allergic cause suspected",
+    "Question: identifies sensitising allergens; positive shows wheal and flare",
+    "Nasal endoscopy: visualises mucosa, polyps, and secretions",
+    "Question: excludes structural disease or sinusitis; shows pale boggy mucosa in allergic",
+    "Allergen-specific IgE blood test: quantifies sensitisation",
+    "Question: confirms allergy when skin test unsafe; elevated indicates sensitisation",
+    "Rhinoscopy: anterior nasal speculum exam",
+    "Question: detects polyps, foreign bodies, or septal deviation",
+    "Imaging (CT) only if sinusitis suspected or surgery planned",
+    "Question: details bony anatomy and mucosal thickening"
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Rhinitis presents with nasal congestion, rhinorrhoea, sneezing, and itching. In low‑resource settings, the clinician must differentiate allergic, infectious, and structural causes using history and simple examination. Tropical aetiologies such as fungal sinusitis or parasitic infestation should be considered when eosinophilia or nasal masses are present.",
+   "b": [
+    "Allergic rhinitis: itchy nose, sneezing, clear discharge, seasonal or perennial triggers",
+    "Infectious rhinitis: purulent discharge, facial pain, fever suggesting bacterial or viral origin",
+    "Vasomotor rhinitis: non‑allergic triggers like strong odours, temperature changes, spicy food",
+    "Drug‑induced rhinitis: over‑use of topical decongestants causing rebound congestion",
+    "Nasal polyps: bilateral, painless obstruction, often associated with aspirin sensitivity",
+    "Fungal sinusitis: unilateral discharge, nasal crusting, may occur in immunocompromised hosts"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by symptom impact on daily life (ARIA classification).",
+   "p": "Severity is determined by symptom frequency, impact on daily activities, and presence of comorbid conditions such as asthma or sinusitis. Intermittent symptoms occur less than 4 days per week or for less than 4 weeks; persistent symptoms occur more frequently. Assess quality of life and need for work or school absence to guide escalation.",
    "b": [
-    "Mild: symptoms do not interfere with sleep, work or school.",
-    "Moderate‑severe: symptoms cause sleep disturbance, reduced concentration, or impaired daily activities."
+    "Intermittent: symptoms <4 days/week or <4 weeks duration",
+    "Persistent: symptoms ≥4 days/week and ≥4 weeks duration",
+    "Mild: no sleep disturbance, normal activities, no troublesome symptoms",
+    "Moderate/severe: sleep disturbance, impaired daily activities, troublesome symptoms",
+    "Assess for comorbid asthma or nasal polyps as these affect staging",
+    "Use symptom frequency and functional impairment to decide step‑up or step‑down therapy"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Identify the most probable aetiology before ordering investigations.",
+   "h": "Management, step by step",
+   "p": "First‑line management focuses on allergen avoidance, saline irrigation, and intranasal corticosteroids for allergic rhinitis. In infectious rhinitis, supportive care is mainstay; antibiotics only if bacterial super‑infection is suspected. Step‑up therapy with antihistamines or leukotriene receptor antagonists if symptoms persist. Refer for functional endoscopic sinus surgery if medical management fails or structural disease is present.",
    "b": [
-    "Allergic: dust‑mite, pollen, animal dander, mould – common in urban and peri‑urban homes.",
-    "Viral infection: rhinovirus, influenza, RSV – most frequent cause of acute rhinitis.",
-    "Bacterial superinfection: Staphylococcus aureus, Streptococcus pneumoniae – suggested by purulent discharge >10 days.",
-    "Occupational irritants: smoke, chemicals, herbal remedies.",
-    "Systemic diseases: HIV (nasal opportunistic infections), TB (nasal cavity involvement), sickle‑cell vaso‑occlusion causing mucosal edema."
+    "Allergen avoidance: reduce dust mite exposure, keep windows closed during high pollen counts",
+    "Saline nasal irrigation: daily to clear allergens and mucus, safe in all ages",
+    "Intranasal corticosteroids: first‑line for moderate‑severe allergic rhinitis, takes effect after days",
+    "Oral antihistamines: for mild symptoms or as adjunct, sedating types used at night",
+    "Leukotriene receptor antagonists: alternative for aspirin‑exacerbated respiratory disease",
+    "Surgery: functional endoscopic sinusectomy for refractory cases or nasal polyps"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Typical history and exam findings guide the differential.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in rhinitis target symptom relief or disease modification. Intranasal corticosteroids reduce inflammation by suppressing multiple mediators. Antihistamines block histamine H1 receptors. Leukotriene receptor antagonists inhibit cysteinyl leukotrienes. Decongestants cause vasoconstriction but carry rebound risk.",
    "b": [
-    "Allergic: itchy nose, watery rhinorrhoea, sneezing, pale/edematous turbinates, clear discharge.",
-    "Infectious: sore throat, fever, malaise, purulent or coloured discharge, erythematous turbinates.",
-    "Mixed: combination of the above, often with a history of atopy."
+    "Intranasal corticosteroids: mechanism is glucocorticoid receptor activation suppressing NF‑κB and cytokine release; absorption is nasal, metabolism hepatic, elimination renal, half‑life 3‑6 hours",
+    "Oral antihistamines: H1‑receptor blockade preventing histamine‑induced vasodilation and itch; absorption rapid, metabolism hepatic, elimination renal, half‑life 4‑8 hours",
+    "Leukotriene receptor antagonists: block cysteinyl‑LTRs reducing smooth muscle contraction and mucus secretion; absorption oral, metabolism hepatic, elimination renal",
+    "Topical decongestants: α‑adrenergic agonist causing vasoconstriction; short‑term use only due to rebound congestion (rhinitis medicamentosa)",
+    "Oral decongestants: systemic α‑agonists, contraindicated in hypertension, hyperthyroidism, and cardiac arrhythmias",
+    "Monitor: symptom control, adverse effects (epistaxis, septal perforation with long‑term steroids), and treatment response after 2 weeks"
    ]
   },
   {
-   "h": "Investigations",
-   "t": [
-    {
-     "a": "Nasal smear for eosinophils",
-     "b": "Is the inflammation allergic? → >5 % eosinophils supports allergic rhinitis."
-    },
-    {
-     "a": "Rapid antigen test for influenza/RSV (if available)",
-     "b": "Is a viral infection present? → Positive test directs supportive care, avoids unnecessary antibiotics."
-    },
-    {
-     "a": "Full blood count",
-     "b": "Is there bacterial infection or eosinophilia? → Neutrophilia suggests bacterial superinfection; eosinophilia supports allergy."
-    },
-    {
-     "a": "Nasal endoscopy (if feasible)",
-     "b": "Are there polyps, fungal debris or TB lesions? → Visualises structural disease; absence of equipment → rely on exam and history."
-    },
-    {
-     "a": "HIV test (if risk factors present)",
-     "b": "Is immunosuppression contributing? → Positive test prompts opportunistic infection work‑up."
-    }
+   "h": "Complications and red flags",
+   "p": "Rhinitis is inflammation of the nasal mucosa causing congestion, discharge, and post-nasal drip. In low-resource settings, differentiate allergic, infectious, and mixed causes to prevent progression.",
+   "b": [
+    "Nasal polyps develop from chronic inflammation blocking sinus drainage",
+    "Secondary bacterial sinusitis presents with facial pain and purulent discharge",
+    "Nosebleeds result from dry mucosa or frequent rubbing and picking",
+    "Otitis media can arise from Eustachian tube dysfunction with fluid buildup",
+    "Asthma exacerbations may be triggered by allergic or infectious rhinitis",
+    "Red flag: unilateral symptoms, epistaxis unresponsive to pressure, or facial swelling"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Recognise features that demand urgent referral.",
+   "h": "Special groups",
+   "p": "Pregnancy, lactation, infancy, childhood, and comorbidities require tailored assessment. Avoid harmful agents and focus on safe symptom control.",
    "b": [
-    "Persistent unilateral purulent discharge >2 weeks → possible bacterial sinusitis or neoplasm.",
-    "Severe facial pain, swelling, fever → orbital cellulitis or cavernous sinus thrombosis.",
-    "Nasal bleeding with anaemia, or epistaxis refractory to compression → coagulopathy or vascular lesion.",
-    "Signs of systemic infection in HIV or TB patients."
+    "Pregnancy: hormonal rhinitis worsens congestion; avoid oral decongestants in first trimester",
+    "Breastfeeding: topical nasal sprays are preferred; systemic agents require risk-benefit assessment",
+    "Newborns and infants: nasal obstruction feeds poorly; use saline drops and gentle suctioning",
+    "Children: allergic rhinitis common; screen for asthma and nasal polyps if symptoms persistent",
+    "Older people: evaluate for atrophic rhinitis, nasal masses, and medication side effects",
+    "Kidney/liver disease: avoid oral decongestants; prefer saline and inhaled corticosteroids"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, relieve symptoms and prevent recurrence.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on allergen avoidance, infection control, and chronic disease management. Prognosis is good with consistent treatment and trigger avoidance.",
    "b": [
-    "Allergic rhinitis: intranasal corticosteroid spray (first‑line), oral antihistamine for breakthrough symptoms, allergen avoidance.",
-    "Infectious rhinitis: supportive care (hydration, saline irrigation); antibiotics only if bacterial superinfection suspected (purulent discharge >10 days, fever, rising WBC).",
-    "Mixed rhinitis: combine above; consider short course oral steroids if severe edema.",
-    "Avoid NSAIDs in patients with nasal polyps and asthma due to risk of aspirin‑exacerbated respiratory disease."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Ensure control and monitor for complications.",
-   "b": [
-    "Re‑evaluate after 2–4 weeks; adjust intranasal steroid dose if symptoms persist.",
-    "Educate on dust‑mite control: pillow covers, washing bedding at 60 °C, reducing indoor humidity.",
-    "Vaccinate against influenza and pneumococcus in high‑risk patients.",
-    "Screen for asthma in persistent allergic rhinitis."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic rhinitis.",
-   "b": [
-    "Acute sinusitis – pain over sinuses, worse when leaning forward.",
-    "Nasal polyposis – bilateral pale masses causing obstruction, often with asthma.",
-    "Non‑allergic rhinitis (vasomotor) – triggered by temperature changes, strong odors, no eosinophilia."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls.",
-   "b": [
-    "Normal CBC does not exclude early bacterial infection; rely on clinical course.",
-    "Negative viral rapid test does not rule out infection; consider incubation period.",
-    "Eosinophil count may be low in chronic allergic rhinitis on steroids."
+    "Primary prevention: avoid known triggers (dust, smoke, strong odours) and promote hand hygiene",
+    "Secondary prevention: early treatment of acute rhinitis prevents chronicity and sinusitis",
+    "Tertiary prevention: chronic disease management reduces polyps and asthma attacks",
+    "Vaccination: influenza and pneumococcal vaccines reduce infectious exacerbations",
+    "Follow-up: review symptom control every 3 months; adjust therapy if no improvement",
+    "Prognosis: allergic rhinitis is chronic but controllable; infectious rhinitis resolves with supportive care"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe facial swelling, visual changes, or high fever – possible orbital cellulitis.",
-  "Unilateral nasal mass with epistaxis – rule out malignancy.",
-  "Rapid deterioration in an HIV‑positive patient."
+  "worsening shortness of breath",
+  "inability to speak in full sentences",
+  "peaked nasal discharge with facial pain",
+  "high fever unresponsive to antipyretics"
  ],
  "faq": [
   {
-   "q": "Can allergic rhinitis become chronic sinusitis?",
-   "a": "Yes; persistent mucosal edema can obstruct sinus drainage, leading to secondary bacterial sinusitis."
+   "q": "Can allergic rhinitis occur without asthma?",
+   "a": "Yes, allergic rhinitis can exist independently of asthma, though the two conditions frequently coexist and share inflammatory pathways."
   },
   {
-   "q": "Why are intranasal steroids preferred over oral antihistamines?",
-   "a": "They act locally on the inflamed mucosa, reduce congestion and are effective for both intermittent and persistent disease."
+   "q": "Is nasal polyposis common in this region?",
+   "a": "Nasal polyps are uncommon in pure allergic rhinitis but are frequently associated with aspirin-exacerbated respiratory disease and chronic sinusitis."
   },
   {
-   "q": "When should antibiotics be given for rhinitis?",
-   "a": "Only when there is clear evidence of bacterial superinfection: purulent discharge >10 days, fever, or rising neutrophil count."
+   "q": "Should I routinely prescribe antibiotics for acute rhinitis?",
+   "a": "No, antibiotics are not indicated for viral acute rhinitis; they are only considered if bacterial superinfection is suspected, typically with purulent discharge lasting beyond 10 days."
   }
  ],
  "exam": [
-  "A 12‑year‑old with year‑round sneezing, itchy eyes and pale turbinates – which medication is first‑line and why? — Intranasal corticosteroid; it targets mucosal inflammation and works regardless of trigger exposure.",
-  "A patient presents with 7‑day history of sore throat, clear rhinorrhoea, and low‑grade fever; nasal smear shows 2 % eosinophils. What is the most likely diagnosis? — Viral rhinitis; low eosinophils and systemic viral symptoms point to infection.",
-  "You suspect bacterial superinfection in a patient with rhinitis lasting 12 days, purulent discharge and neutrophilia. What is your next step? — Start a short course of amoxicillin (or appropriate local antibiotic) after confirming no contraindications.",
-  "A patient with known asthma reports worsening nasal congestion after taking ibuprofen. What condition should you consider and how does it affect management? — Aspirin‑exacerbated respiratory disease; avoid NSAIDs and use leukotriene receptor antagonist if needed.",
-  "In a low‑resource clinic, a rapid influenza test is unavailable. How would you decide whether to give antiviral therapy? — Base decision on epidemiologic season, typical symptoms, and risk factors (e.g., pregnancy, HIV) rather than a test.",
-  "A HIV‑positive adult presents with chronic nasal crusting and foul odour. Which opportunistic infection is most likely and what investigation would you order? — Rhinosporidiosis or fungal sinusitis; obtain nasal swab for fungal culture and consider CT if available.",
-  "During follow‑up, a patient’s symptoms persist despite intranasal steroids. What next therapeutic option is appropriate? — Add a short course of oral antihistamine or consider a leukotriene receptor antagonist; assess adherence and technique first.",
-  "What red‑flag symptom in rhinitis warrants immediate referral to ENT? — Unilateral persistent purulent discharge with epistaxis or facial pain, suggesting neoplasm or invasive infection."
+  "What key feature distinguishes allergic rhinitis from infectious rhinitis? — Presence of itchy nose/eyes, sneezing paroxysms and clear discharge suggests allergy; purulent discharge and facial pain suggest infection.",
+  "Which condition must be excluded when a patient presents with rhinitis and nasal polyps? — Aspirin-exacerbated respiratory disease (AERD) must be excluded, as it features nasal polyps, asthma and NSAID intolerance.",
+  "Why is nasal endoscopy preferred over anterior rhinoscopy in chronic rhinitis? — Endoscopy visualises the middle meatus, detects polyps and sinus outflow tract obstruction that anterior rhinoscopy misses.",
+  "What is the recommended first-line pharmacotherapy for moderate persistent allergic rhinitis? — Intranasal corticosteroids are first-line; antihistamines are second-line or for mild intermittent symptoms.",
+  "Which sign on nasal examination suggests a deviated nasal septum? — Palpable asymmetry of the nasal cavity with deviation of the septum observed during anterior rhinoscopy.",
+  "Why should oral decongestants be used with caution in patients with hypertension? — They can increase blood pressure via alpha-adrenergic stimulation; caution is advised in hypertensive patients.",
+  "What red flag in a rhinitis patient warrants urgent referral? — Unilateral bloody nasal discharge, which may indicate malignancy or severe infection.",
+  "How does the clinician differentiate vasomotor rhinitis from allergic rhinitis on history? — Vasomotor rhinitis lacks the itch, sneezing and seasonal variation characteristic of allergy; triggers include odours, temperature changes.",
+  "What is the role of skin prick testing in the routine management of rhinitis in low-resource settings? — It is not routinely available; management relies on response to empirical therapy and avoidance of identified triggers.",
+  "Which feature suggests allergic fungal rhinosinusitis? — Eosinophilic mucin on nasal endoscopy with allergic fungal balls in an atopic patient.",
+  "Why is intranasal corticosteroid spray technique important? — Poor technique reduces efficacy; the patient should sniff gently after spraying to deposit medication nasally."
+ ],
+ "mcqs": [
+  {
+   "q": "A 25-year-old presents with sneezing, itchy nose and watery discharge for 6 months. What is the most likely subtype of allergic rhinitis?",
+   "o": [
+    "Intermittent",
+    "Persistent mild",
+    "Persistent moderate-severe",
+    "Occupational",
+    "Infectious"
+   ],
+   "a": 0,
+   "e": "Symptoms lasting less than 4 weeks define intermittent allergic rhinitis; persistent symptoms lasting more than 4 weeks indicate the persistent subtype."
+  },
+  {
+   "q": "Which clinical feature best differentiates allergic rhinitis from infectious rhinitis in a primary care setting?",
+   "o": [
+    "Itchy nose and eyes",
+    "Facial pain and fever",
+    "Unilateral symptoms",
+    "Green nasal discharge",
+    "Nasal polyps"
+   ],
+   "a": 0,
+   "e": "Itchy nose, eyes or palate are hallmark allergic features; fever, facial pain and purulent discharge suggest infection rather than allergy."
+  },
+  {
+   "q": "A patient reports nasal congestion worse at night and upon waking. Which investigation is most appropriate initially?",
+   "o": [
+    "CT scan of paranasal sinuses",
+    "Skin prick testing",
+    "Nasal endoscopy",
+    "Serum total IgE",
+    "Trial of intranasal corticosteroid"
+   ],
+   "a": 4,
+   "e": "A therapeutic trial of intranasal corticosteroid is first-line diagnostic and management step; imaging and allergy testing are reserved for refractory or complicated cases."
+  },
+  {
+   "q": "Rhinorrhoea, nasal obstruction and post-nasal drip lasting 8 weeks in a 30-year-old. Which finding on anterior rhinoscopy would most suggest allergic rhinitis?",
+   "o": [
+    "Pale, oedematous turbinates",
+    "Bright red turbinates",
+    "Purulent discharge",
+    "Nasal polyps",
+    "Deviated septum"
+   ],
+   "a": 0,
+   "e": "Allergic rhinitis typically shows pale or bluish, oedematous nasal mucosa with clear secretions; polyps or purulence suggest alternative diagnoses."
+  },
+  {
+   "q": "A patient with chronic rhinitis has nasal eosinophilia on examination. Which condition should be considered?",
+   "o": [
+    "Allergic rhinitis",
+    "Non-allergic rhinitis with eosinophilia syndrome",
+    "Vasomotor rhinitis",
+    "Atrophic rhinitis",
+    "Rhinosinusitis"
+   ],
+   "a": 1,
+   "e": "Non-allergic rhinitis with eosinophilia syndrome (NARES) presents with eosinophilic inflammation without identifiable allergen sensitisation; it mimics allergic rhinitis clinically."
+  },
+  {
+   "q": "Which finding on nasal examination would most reliably indicate allergic fungal rhinosinusitis?",
+   "o": [
+    "Bilateral nasal polyps with allergic mucin",
+    "Unilateral nasal polyp with purulent discharge",
+    "Clear watery discharge alone",
+    "Erythematous turbinates without polyps",
+    "Nasal septal perforation"
+   ],
+   "a": 0,
+   "e": "Allergic fungal rhinosinusitis characteristically presents with bilateral nasal polyps and eosinophilic mucin within the nasal cavity; unilateral polyps suggest alternative pathology."
+  },
+  {
+   "q": "A 28-year-old presents with sneezing, watery nasal discharge and itchy eyes for 6 months. What is the most likely diagnosis?",
+   "o": [
+    "Allergic rhinitis",
+    "Vasomotor rhinitis",
+    "Chronic sinusitis",
+    "Nasal polyposis",
+    "Drug-induced rhinitis"
+   ],
+   "a": 0,
+   "e": "Allergic rhinitis typically presents with sneezing, itching, and watery discharge, often seasonal or perennial. Vasomotor rhinitis lacks prominent itching. Chronic sinusitis usually involves facial pain and purulent discharge."
+  },
+  {
+   "q": "Which examination finding is characteristic of allergic rhinitis?",
+   "o": [
+    "Nasal polyps",
+    "Nasal crease",
+    "Nasal septal perforation",
+    "Turbinate hypertrophy with pale mucosa",
+    "Nasal crusting"
+   ],
+   "a": 3,
+   "e": "Allergic rhinitis often causes turbinate hypertrophy with pale, bluish or translucent mucosa due to venous congestion and edema. A nasal crease may result from frequent rubbing but is not a primary sign."
+  },
+  {
+   "q": "A patient with allergic rhinitis reports worsening symptoms after starting ibuprofen. What is the most likely explanation?",
+   "o": [
+    "NSAID-exacerbated respiratory disease",
+    "Drug-induced rhinitis",
+    "Allergic reaction to excipients",
+    "Sinus infection",
+    "Vasomotor rhinitis"
+   ],
+   "a": 0,
+   "e": "NSAID-exacerbated respiratory disease involves rhinitis, asthma and nasal polyps with sensitivity to aspirin/NSAIDs. Simple drug-induced rhinitis is usually from topical decongestants."
+  },
+  {
+   "q": "In a resource-limited setting, which finding would suggest allergic rather than infectious rhinitis?",
+   "o": [
+    "Purulent nasal discharge",
+    "Facial pain",
+    "Unilateral symptoms",
+    "Seasonal symptom pattern",
+    "High fever"
+   ],
+   "a": 3,
+   "e": "Allergic rhinitis often follows a seasonal or perennial pattern without fever. Purulent discharge, facial pain and high fever suggest bacterial infection. Unilateral symptoms raise suspicion for sinusitis or foreign body."
+  },
+  {
+   "q": "Which complication of allergic rhinitis requires urgent referral in low-resource settings?",
+   "o": [
+    "Otitis media",
+    "Nasal polyps",
+    "Sleep apnea",
+    "Nasal septal deviation",
+    "Eustachian tube dysfunction"
+   ],
+   "a": 2,
+   "e": "Chronic allergic rhinitis can cause obstructive sleep apnea due to nasal obstruction. In resource-limited settings, untreated sleep apnea carries cardiovascular and cognitive risks requiring ENT referral."
+  },
+  {
+   "q": "A 10-year-old with allergic rhinitis and intermittent asthma should be managed by:",
+   "o": [
+    "Avoiding identified allergens only",
+    "Intranasal corticosteroid plus low-dose inhaled corticosteroid",
+    "Oral antihistamine alone",
+    "Nasal decongestant spray for 2 weeks",
+    "Immunotherapy as first-line treatment"
+   ],
+   "a": 1,
+   "e": "Guidelines recommend intranasal corticosteroids as first-line for allergic rhinitis. When asthma is present, adding a low-dose inhaled corticosteroid addresses both upper and lower airway inflammation. Antihistamines alone are insufficient for comorbid asthma."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three common causes of rhinitis in low-resource settings.",
+   "marks": 5,
+   "answer": "Allergic rhinitis triggered by house dust mites, pollen, or animal dander; infectious rhinitis due to common viral upper respiratory infections; and non-allergic rhinitis from occupational irritants or hormonal changes."
+  },
+  {
+   "q": "Describe the key clinical features that differentiate allergic from infectious rhinitis.",
+   "marks": 5,
+   "answer": "Allergic rhinitis presents with clear watery discharge, sneezing, itchy nose/eyes, and nasal blockage without fever. Infectious rhinitis typically features coloured discharge, facial pain, fever, and may follow a cold or sinus infection."
+  },
+  {
+   "q": "What are the essential components of history-taking for a rhinitis patient in an East African hospital?",
+   "marks": 5,
+   "answer": "Duration and seasonality of symptoms, presence of itching or sneezing, exposure to triggers (dust, smoke, pets), associated allergic disease (asthma, eczema), and impact on sleep or daily activities."
+  },
+  {
+   "q": "Identify two red flag symptoms in rhinitis that warrant urgent investigation.",
+   "marks": 5,
+   "answer": "Unilateral nasal obstruction with blood-stained discharge, or persistent symptoms unresponsive to treatment, which may indicate nasal mass or foreign body requiring examination."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Allergic Rhinitis: Causes, Mechanism, Features, Investigations, Management and Complications.",
+   "marks": 20,
+   "answer": "**Definition and Epidemiology (5 marks)** Allergic rhinitis is an IgE-mediated inflammatory condition of the nasal mucosa triggered by allergens such as house dust mites, pollen, or animal dander. It affects up to 30% of the population and is highly prevalent in East Africa due to high dust-mite exposure. It is often comorbid with allergic asthma and eczema. **Pathophysiology (5 marks)** Upon allergen exposure, sensitised mast cells release histamine and other mediators, causing vasodilation, increased vascular permeability, and mucus secretion. Late-phase inflammation involves eosinophils and Th2 cytokines, leading to persistent symptoms even after allergen removal. **Clinical Features (5 marks)** Patients present with sneezing, watery rhinorrhoea, nasal itching, and blockage. Symptoms are typically bilateral and seasonal or perennial. Itching of the eyes, palate, or ears is characteristic. Examination may show pale or bluish nasal mucosa and clear secretions. Conjunctivitis may accompany nasal symptoms. **Investigations (3 marks)** Diagnosis is primarily clinical based on history and examination. Skin prick testing or specific IgE blood tests confirm the sensitising allergen in refractory cases. Rhinoscopy may exclude structural pathology. FeNO and total IgE are supportive but not routine in low-resource settings. **Management (2 marks)** First-line treatment is intranasal corticosteroid sprays for moderate-severe disease. Oral antihistamines provide rapid relief of sneezing and itch. Allergen avoidance (e.g., bedding covers, reducing indoor dust) is essential. Intranasal ipratropium may help rhinorrhoea. Step-down therapy after 3 months of control is recommended. **Complications (2 marks)** Untreated or poorly controlled allergic rhinitis can lead to sinusitis, otitis media with effusion, and sleep disturbance causing daytime fatigue. It significantly impairs quality of life, school, and work performance, and is a risk factor for developing asthma."
+  }
  ],
  "related": [
-  "Asthma",
-  "Chronic sinusitis",
+  "Allergic asthma",
   "Nasal polyposis",
-  "Aspirin‑exacerbated respiratory disease",
-  "Upper respiratory tract infection",
-  "Allergic conjunctivitis"
+  "Sinusitis",
+  "Nosebleeds (epistaxis)",
+  "Nasal foreign body",
+  "Deviated nasal septum",
+  "Olfactory dysfunction",
+  "Nasopharyngeal carcinoma"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-22",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

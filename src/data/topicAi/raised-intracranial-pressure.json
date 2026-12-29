@@ -1,167 +1,504 @@
 {
  "medical": true,
+ "clinicalScope": "Raised intracranial pressure in adults and children in East African low-resource hospitals",
+ "title": "Raised Intracranial Pressure",
  "subject": "Medicine",
- "summary": "Raised intracranial pressure (ICP) occurs when the pressure inside the skull exceeds normal limits, compromising cerebral perfusion and risking herniation. Prompt recognition, investigation and treatment are essential to prevent irreversible brain injury.",
+ "summary": "Raised intracranial pressure means pressure inside the skull is higher than normal, which can squeeze the brain and reduce blood flow. It may follow injury, infection, bleeding, or a mass and can cause headache, vomiting, reduced consciousness, or herniation.",
  "aka": [
-  "↑ICP",
-  "ICP elevation",
-  "intracranial hypertension"
+  "Increased intracranial pressure",
+  "Intracranial hypertension"
+ ],
+ "glance": [
+  {
+   "a": "Normal ICP",
+   "b": "5 to 15 mm Hg in adults"
+  },
+  {
+   "a": "Key warning signs",
+   "b": "Papilloedema, unequal pupils, abnormal posture"
+  },
+  {
+   "a": "Main danger",
+   "b": "Reduced cerebral perfusion and brain herniation"
+  },
+  {
+   "a": "Avoid lumbar puncture",
+   "b": "If raised ICP signs are present"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "ICP is the pressure of cerebrospinal fluid (CSF) and brain tissue within the rigid skull. Normal ICP is 5‑15 mm Hg; values >20 mm Hg are considered raised and require action.",
+   "h": "Definition and classification",
+   "p": "Raised intracranial pressure is a sustained pressure inside the cranial vault above 5 to 15 mm Hg in adults that can reduce cerebral perfusion and cause neurological signs or herniation. It is classified by cause as diffuse or focal.",
    "b": [
-    "Diagnosis is clinical (headache, vomiting, altered consciousness) plus objective measurement when possible."
+    "Normal adult ICP is 5 to 15 mm Hg; sustained pressure above this range is raised ICP.",
+    "The skull is a fixed box containing brain, blood, and cerebrospinal fluid.",
+    "Raised ICP may be diffuse from global brain swelling or focal from a mass lesion.",
+    "Focal causes include tumour, abscess, and intracerebral haemorrhage.",
+    "Diffuse causes include severe malaria, meningitis, head injury, and hypoxic brain injury.",
+    "Herniation occurs when pressure shifts brain tissue across fixed structures."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Raised intracranial pressure complicates common acute neurological illnesses in East Africa, especially after infection, trauma, or stroke. Exact population figures are not certain.",
+   "b": [
+    "It affects adults and children admitted with severe infection, head injury, stroke, or brain tumour.",
+    "In Kenya and East Africa, infectious and traumatic causes are common.",
+    "Cerebral malaria and bacterial meningitis can cause diffuse cerebral swelling.",
+    "Road traffic injuries and falls are important causes of traumatic raised ICP.",
+    "Limited neurosurgical access increases risk of deterioration and death.",
+    "No reliable incidence figure is available for the region."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes fall into increased brain tissue volume, increased blood volume, or increased cerebrospinal fluid volume within the fixed skull. Risk factors reflect local disease burden and access to care.",
+   "b": [
+    "Space-occupying lesions such as tumour, abscess, or haemorrhage raise local pressure.",
+    "Diffuse cerebral oedema follows severe malaria, meningitis, or hypoxic injury.",
+    "Head injury causes contusion, swelling, and sometimes intracranial bleeding.",
+    "Hydrocephalus from blocked CSF flow raises pressure globally.",
+    "Hypertension increases risk of haemorrhagic stroke and raised ICP.",
+    "Delayed presentation and limited CT access delay recognition in low-resource settings."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "An added volume inside the fixed skull displaces cerebrospinal fluid and blood at first, then pressure rises and compresses vessels, reducing perfusion and causing more swelling.",
+   "b": [
+    "Initial compensation shifts CSF and blood to keep ICP normal.",
+    "Once compensation is exhausted, small volume increases cause steep pressure rises.",
+    "Raised ICP compresses cerebral vessels and lowers cerebral perfusion pressure.",
+    "Reduced perfusion causes ischaemia, which worsens cytotoxic oedema.",
+    "Cushing response shows rising blood pressure, slow pulse, and irregular breathing.",
+    "Herniation can compress the brainstem and cause abnormal posture, pupil changes, or death."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Raised Intracranial Pressure (↑ ICP) is a sustained increase in pressure within the cranial vault above the normal adult range of 5‑15 mm Hg, sufficient to compromise cerebral perfusion, produce neurological signs, or cause herniation. It results from mass lesions (tumours, abscesses, haemorrhages), impaired CSF absorption, or cerebral oedema, triggering a vicious cycle of further pressure elevation.",
+   "b": [
+    "Epidural or subdural haematoma presents as an acute or subacute focal mass within the skull",
+    "Brain tumours cause gradual mass effect with surrounding vasogenic oedema on imaging",
+    "Cerebral abscess forms a pyogenic capsule with surrounding oedema and mass effect",
+    "Intracerebral haemorrhage produces a blood clot within brain parenchyma with mass effect",
+    "Ventricular enlargement occurs when CSF flow is obstructed or absorption impaired",
+    "Microscopically, chronic ↑ ICP shows glial scarring, neuronal loss, and perivascular lymphocytic infiltrates"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with headache, vomiting (often projectile and unrelated to eating), and visual disturbances. The headache is typically worse in the morning and improves after vomiting. Focal neurological deficits depend on the underlying mass location. Drowsiness progresses to coma as cerebral perfusion fails.",
+   "b": [
+    "Morning headache that improves after vomiting suggests raised ICP",
+    "Projectile vomiting without nausea is a classic feature",
+    "Papilloedema on fundoscopy indicates chronic raised ICP",
+    "Sixth nerve palsy (abduens) occurs from increased intracranial pressure",
+    "Focal motor weakness localises the lesion within the brain",
+    "Altered consciousness ranging from confusion to coma"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history should elicit onset, progression, and any predisposing factors such as head trauma, infection, or known cancer. The neurological examination localises the lesion and assesses the level of consciousness. Specific signs raise suspicion for raised ICP or brain shift.",
+   "b": [
+    "Document baseline GCS, pupillary size and reactivity, and respiratory pattern",
+    "Search for focal signs: hemiparesis, hemisensory loss, or cranial nerve palsies",
+    "Look for papilloedema using an ophthalmoscope; note disc swelling and venous engorgement",
+    "Assess for neck stiffness if meningitis is suspected as a cause of ↑ ICP",
+    "Check for Cushing's triad: hypertension, bradycardia, and irregular breathing in decompensated ↑ ICP",
+    "Record any seizure history or focal neurological events"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and physiological monitoring confirm the diagnosis, localise the lesion, and assess severity. Lumbar puncture is contraindicated if signs of raised ICP or brain shift are present.",
+   "b": [
+    "Non-contrast CT is the first-line investigation to detect bleed, mass effect, and hydrocephalus",
+    "MRI is superior for differentiating tumour abscess from oedema and assessing cranial nerves",
+    "Fundoscopy must be performed before lumbar puncture to exclude papilloedema",
+    "Lumbar puncture is absolutely contraindicated with GCS <10, focal deficits, or papilloedema",
+    "ICP bolt reading >20 mm Hg mandates urgent neurosurgical review and possible hyperosmolar therapy",
+    "Blood films looking for malaria parasites are essential in endemic regions before assuming aetiology"
    ],
    "t": [
     {
-     "a": "Fundoscopic exam (papilledema)",
-     "b": "Does the patient have optic disc swelling? Presence suggests chronic ICP elevation."
+     "a": "Non-contrast CT head",
+     "b": "Answers: Is there a mass lesion, bleed, or hydrocephalus? Result: Hyperdense collection = acute bleed; low density = tumour or abscess; enlarged ventricles = obstructive hydrocephalus"
     },
     {
-     "a": "CT head (non‑contrast)",
-     "b": "Is there mass effect, midline shift, or hydrocephalus? Positive findings confirm a structural cause of raised ICP."
+     "a": "MRI brain with contrast",
+     "b": "Answers: Characterises tumour type, abscess wall enhancement, and extent of oedema. Result: Ring-enhancing lesion = abscess or tumour; homogeneous enhancement = lymphoma"
     },
     {
-     "a": "ICP monitor (invasive)",
-     "b": "What is the measured pressure? Direct values guide treatment intensity. If unavailable, use clinical surrogates."
+     "a": "Fundoscopy",
+     "b": "Answers: Is papilloedema present? Result: Blurred disc margins, venous engorgement = chronic ↑ ICP; disc hyperaemia = optic neuritis"
+    },
+    {
+     "a": "ICP monitoring (bolt or EVD)",
+     "b": "Answers: What is the opening pressure? Result: >20 mm Hg indicates significant ↑ ICP requiring intervention; sustained >25 mm Hg carries herniation risk"
+    },
+    {
+     "a": "CBC and blood film",
+     "b": "Answers: Is there infection, anaemia, or thrombocytopenia? Result: Leukocytosis with left shift = bacterial; malarial parasites = cerebral malaria mimic"
+    },
+    {
+     "a": "Coagulation screen (PT/INR, aPTT)",
+     "b": "Answers: Is coagulopathy present? Result: Elevated INR >1.5 or aPTT prolonged = high bleeding risk for procedures"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Raised intracranial pressure (ICP) results from mass lesions, oedema, or impaired CSF dynamics. In low-resource settings, infections and trauma are common causes. Distinguish from stroke, seizures, and metabolic encephalopathy.",
+   "b": [
+    "Brain tumours: space-occupying lesion increasing ICP",
+    "Intracranial abscess: pyogenic infection causing focal mass and inflammation",
+    "Intracranial haemorrhage: acute bleed raising ICP rapidly",
+    "CNS infections (meningoencephalitis): diffuse inflammation and oedema",
+    "Traumatic brain injury: contusion or epidural/subdural haematoma",
+    "Idiopathic intracranial hypertension: raised ICP without mass lesion"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by ICP value and clinical impact.",
+   "p": "ICP severity is defined by absolute pressure and clinical signs of herniation. Sustained ICP >20 mmHg indicates significant compromise. Clinical staging relies on GCS, pupillary response, and respiratory pattern.",
    "b": [
-    "Mild: 20‑25 mm Hg, no focal deficits.",
-    "Moderate: 26‑35 mm Hg, early signs (vomiting, headache).",
-    "Severe: >35 mm Hg or signs of herniation (unequal pupils, abnormal breathing)."
+    "Mild: ICP 15-20 mmHg with no neurological deterioration",
+    "Moderate: ICP 20-25 mmHg with changing consciousness",
+    "Severe: ICP >25 mmHg or signs of herniation",
+    "GCS <8 indicates severe impairment and intubation need",
+    "Fixed dilated pupil suggests uncal herniation",
+    "Irregular breathing (Cushing's) indicates brainstem compression"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Raised ICP results from any process that adds volume to the intracranial compartment.",
+   "h": "Management, step by step",
+   "p": "Immediate priorities are airway, breathing, and circulation. Reduce ICP with osmotherapy and head elevation. Treat the underlying cause urgently. Transfer to neurosurgical care if available.",
    "b": [
-    "Focal mass lesions – tumour, abscess, intracerebral haemorrhage.",
-    "Diffuse cerebral edema – traumatic brain injury, hypoxic injury, severe infection.",
-    "Obstructive hydrocephalus – aqueductal stenosis, meningitis, TB meningitis.",
-    "Venous outflow obstruction – cerebral venous sinus thrombosis, sickle‑cell vaso‑occlusion."
+    "Position head of bed elevated 30 degrees to aid venous drainage",
+    "Administer hypertonic saline or mannitol to lower ICP",
+    "Avoid lumbar puncture if signs of raised ICP are present",
+    "Control fever and avoid agitation to reduce metabolic demand",
+    "Reverse anticoagulation if bleed is the cause",
+    "Prepare for emergent neurosurgical intervention if indicated"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop a stereotyped triad and other warning signs.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological ICP reduction relies on osmotic agents and adjunctive drugs. Mannitol and hypertonic saline are first-line. Adjuncts include sedatives and anticonvulsants. Steroids are specific to tumour oedema.",
    "b": [
-    "Headache worse when supine, early morning nausea/vomiting.",
-    "Altered mental status ranging from lethargy to coma.",
-    "Cushing's triad: hypertension, bradycardia, irregular respirations."
+    "Mannitol: osmotic diuretic that draws fluid from brain interstitium into blood",
+    "Pharmacokinetics: given IV, acts within 15-30 minutes, duration 2-4 hours",
+    "Adverse effects: electrolyte shifts, renal impairment, rebound ICP",
+    "Hypertonic saline: 3% NaCl solution expanding plasma volume",
+    "Adverse effects: hypernatraemia, fluid overload, renal stress",
+    "Diazepam/phenytoin: control seizures which can worsen ICP",
+    "Adverse effects: respiratory depression, hypotension",
+    "Dexamethasone: reduces vasogenic oedema around tumours",
+    "Contraindicated in viral infections without specific indication",
+    "Monitor serum osmolality, sodium, and GCS serially"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Targeted tests identify cause, quantify pressure and monitor complications.",
+   "h": "Complications and red flags",
+   "p": "Raised intracranial pressure (ICP) above 15 mmHg compromises brain perfusion and can lead to life-threatening herniation. Early recognition prevents irreversible brain damage.",
+   "b": [
+    "Papilloedema indicates sustained ICP elevation and risks optic atrophy",
+    "New seizures suggest brain irritation from rising pressure",
+    "GCS < 10 signals impending herniation and requires urgent action",
+    "Abnormal posturing (decorticate/decerebrate) indicates brainstem compression",
+    "Irregular breathing patterns reflect brainstem dysfunction",
+    "Cushing triad (hypertension, bradycardia, irregular respirations) marks late decompensation"
+   ],
    "t": [
     {
-     "a": "CT head (non‑contrast)",
-     "b": "Is there a space‑occupying lesion or hydrocephalus? Positive findings direct surgical or medical therapy."
+     "a": "Fundoscopy",
+     "b": "Papilloedema confirms raised ICP; blurred discs indicate chronicity"
     },
     {
-     "a": "Lumbar puncture (if no mass effect)",
-     "b": "Is opening pressure >250 mm H₂O? Confirms elevated CSF pressure; CSF analysis can reveal infection (TB, bacterial)."
-    },
-    {
-     "a": "MRI brain",
-     "b": "What is the underlying pathology when CT is equivocal? Detects diffuse edema, small infarcts, or venous thrombosis."
-    },
-    {
-     "a": "Blood tests (CBC, CRP, malaria smear, HIV, TB PCR)",
-     "b": "Are there systemic infections or hematologic disorders contributing? Guides antimicrobial choice."
+     "a": "CT head",
+     "b": "Mass lesion or shift; herniation signs mandate immediate neurosurgical referral"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unchecked ICP leads to brain herniation and death.",
+   "h": "Special groups",
+   "p": "ICP physiology differs across the lifespan and comorbidities; management must be tailored to underlying vulnerability.",
    "b": [
-    "Unilateral or fixed dilated pupil.",
-    "Decerebrate or decorticate posturing.",
-    "Rapidly falling Glasgow Coma Scale."
+    "Pregnancy: pre-eclampsia can cause ICP rise; monitor BP and fundoscopy closely",
+    "Breastfeeding: safe analgesics preferred; avoid NSAIDs if coagulopathy present",
+    "Newborns/children: fontanelle bulge indicates ICP; use age-appropriate GCS",
+    "Older people: cerebral atrophy lowers ICP threshold; falls raise haemorrhage risk",
+    "Kidney disease: fluid overload worsens ICP; monitor electrolytes carefully",
+    "Liver disease: coagulopathy risks lumbar puncture; prioritise imaging first"
+   ],
+   "t": [
+    {
+     "a": "Lumbar puncture",
+     "b": "Contraindicated if signs of raised ICP or coagulopathy present"
+    },
+    {
+     "a": "GCS",
+     "b": "Lower baseline in children/elderly; track change rather than absolute score"
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, reduce intracranial volume, and protect cerebral perfusion.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets aetiology; follow-up monitors for recurrence or late deficits. Prognosis depends on speed of intervention and underlying cause.",
    "b": [
-    "Elevate head of bed 30°, maintain neutral neck.",
-    "Hyperventilate briefly (PaCO₂ 30‑35 mm Hg) if imminent herniation.",
-    "Administer osmotic agents (mannitol or hypertonic saline) to draw fluid out of brain.",
-    "Use corticosteroids only for vasogenic edema from tumours, not for traumatic edema.",
-    "Treat infections aggressively (e.g., anti‑TB drugs for TB meningitis)."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "After acute control, monitor for recurrence and address modifiable risks.",
-   "b": [
-    "Serial neurological exams and repeat imaging as indicated.",
-    "Control blood pressure, treat seizures, and ensure adequate hydration.",
-    "Vaccinate against meningitis, manage HIV and malaria to reduce infectious causes."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic raised ICP but have different management.",
-   "b": [
-    "Migraine headache – no papilledema, normal imaging.",
-    "Seizure post‑ictal state – transient confusion without sustained pressure elevation.",
-    "Acute stroke – may cause edema but not always high ICP initially."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some findings may appear normal despite dangerous ICP.",
-   "b": [
-    "Normal CT early after trauma can miss diffuse edema; clinical signs still guide treatment.",
-    "Papilledema may be absent in acute rises; rely on other signs."
+    "Primary: treat infections (malaria, TB) promptly; secure safe water and nutrition",
+    "Secondary: early CT for headache with neurological signs; avoid unnecessary lumbar puncture",
+    "Tertiary: rehabilitation for survivors; monitor for post-traumatic epilepsy",
+    "Vaccination: routine childhood immunisations reduce infectious aetiologies",
+    "Screening: high-risk groups (HIV, chronic headache) need neuroimaging access",
+    "Prognosis: good if treated early; guarded if herniation occurs or cause irreversible"
+   ],
+   "t": [
+    {
+     "a": "MRI head",
+     "b": "Better detail for tumour/abscess; follow-up scans guide recovery"
+    },
+    {
+     "a": "Repeat GCS",
+     "b": "Improving trend indicates resolution; plateau or decline warns of complication"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of consciousness",
-  "Fixed or unequal pupils",
-  "Severe, worsening headache with vomiting",
-  "New focal neurological deficit"
+  "Sudden severe headache with neck stiffness",
+  "Decreased consciousness or inability to rouse",
+  "New focal weakness or numbness",
+  "Irregular or abnormal breathing pattern",
+  "Persistent vomiting without nausea",
+  "Visible bulging of the fontanelle in infants",
+  "Seizure lasting more than 5 minutes"
  ],
  "faq": [
   {
-   "q": "Why does raising the head of the bed help?",
-   "a": "It improves venous drainage from the brain, lowering intracranial volume and pressure."
+   "q": "What are the early warning signs of raised intracranial pressure?",
+   "a": "Headache (often worse in morning), nausea, vomiting, transient visual disturbances, and papilloedema on fundoscopy."
   },
   {
-   "q": "Can lumbar puncture be done in all patients with suspected raised ICP?",
-   "a": "No; if imaging shows a mass lesion or midline shift, LP risks herniation and is contraindicated."
+   "q": "When is lumbar puncture contraindicated?",
+   "a": "In the presence of signs of raised intracranial pressure such as papilloedema, focal neurological deficits, GCS less than 10, or new-onset seizures."
   },
   {
-   "q": "When are corticosteroids indicated?",
-   "a": "Only for vasogenic edema from brain tumours; they do not improve outcomes in traumatic or infectious edema."
+   "q": "What fundoscopic finding suggests raised intracranial pressure?",
+   "a": "Papilloedema, which is optic disc swelling due to increased intracranial pressure."
   }
  ],
  "exam": [
-  "Explain how the Monro‑Kellie doctrine relates to raised ICP.",
-  "List the first three most common causes of raised ICP in a low‑resource setting and how you would investigate each.",
-  "Describe the step‑wise management of a patient with severe ICP and signs of impending herniation."
+  "What are the key clinical features of raised intracranial pressure — — Headache (often worse on waking or with Valsalva), nausea, vomiting, papilloedema, altered consciousness, and focal neurological signs; diagnosis confirmed by neuroimaging and measurement of opening pressure.",
+  "How does papilloedema differ from other optic disc swelling — — Papilloedema is bilateral, often asymmetric, associated with raised intracranial pressure, and shows venous engorgement and disc hyperaemia without disc haemorrhages or exudates typically.",
+  "What immediate steps should be taken if a patient with suspected raised intracranial pressure deteriorates — — Secure airway, high-flow oxygen, elevate head of bed 30 degrees, avoid neck flexion, prepare for urgent neuroimaging, and consider mannitol or hypertonic saline if available and no contraindications.",
+  "Which neuroimaging modality is preferred initial investigation — — Non-contrast CT head is first-line to detect mass effect, haemorrhage, or hydrocephalus; MRI provides greater detail for aetiology but may delay time-critical management.",
+  "Why is hyperventilation used cautiously in raised intracranial pressure — — Hyperventilation reduces ICP by causing cerebral vasoconstriction but may precipitate cerebral ischaemia; it is a temporising measure while preparing definitive therapy.",
+  "What are the contraindications to lumbar puncture in this context — — Signs of raised intracranial pressure (papilloedema, GCS <10, new seizures), focal neurological deficits, and coagulopathy due to risk of brain herniation.",
+  "Describe the vicious cycle of raised intracranial pressure — — Initial mass lesion ↑ ICP → CSF displacement → further pressure build-up → vascular compression → ↓ cerebral perfusion → ischaemic injury → cytotoxic oedema → further ICP rise.",
+  "Name two drugs used to acutely reduce intracranial pressure and their mechanism — — Mannitol (osmotic diuretic draws fluid from brain parenchyma into vasculature) and hypertonic saline (increases plasma osmolarity to reduce brain water content).",
+  "What bedside manoeuvre can temporarily lower intracranial pressure — — Elevating the head of the bed to 30 degrees promotes venous drainage from the cranial vault.",
+  "Identify the pathological hallmark of malignant cerebral oedema — — Loss of autoregulation leading to raised ICP, cerebral ischaemia, and potential herniation syndromes (uncal, central, tonsillar).",
+  "Why is seizure control important in raised intracranial pressure — — Convulsions increase ICP through elevated intracranial glutamate levels and metabolic demand; controlling seizures helps break the vicious cycle of oedema and raised pressure."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with worsening headache, vomiting, and confusion. Fundoscopy shows bilateral disc swelling. What is the most likely underlying mechanism?",
+   "o": [
+    "Cerebral edema from HIV encephalopathy",
+    "CSF obstruction due to space-occupying lesion",
+    "Increased CSF production by choroid plexus",
+    "Venous sinus thrombosis from coagulopathy",
+    "Mass effect from cerebral toxoplasmosis"
+   ],
+   "a": 4,
+   "e": "The clinical presentation with disc swelling (papilloedema) indicates raised intracranial pressure. In this setting, cerebral toxoplasmosis is the most common mass lesion causing focal symptoms and raised ICP. Other options like HIV encephalopathy typically do not cause disc swelling, and CSF production is normally regulated."
+  },
+  {
+   "q": "Which finding on clinical examination is an absolute contraindication to performing a lumbar puncture in a patient with suspected meningitis?",
+   "o": [
+    "Neck stiffness",
+    "Photophobia",
+    "Papilloedema",
+    "Kernig's sign",
+    "Positive Babinski sign"
+   ],
+   "a": 2,
+   "e": "Papilloedema indicates raised intracranial pressure, which makes lumbar puncture dangerous due to risk of brain herniation. Neck stiffness, photophobia, Kernig's sign and Babinski sign are meningeal irritation signs and do not contraindicate lumbar puncture."
+  },
+  {
+   "q": "A patient with suspected cerebral malaria develops altered consciousness. Which investigation finding would most strongly suggest raised intracranial pressure rather than just parasite sequestration?",
+   "o": [
+    "Peripheral blood smear showing >5% parasitaemia",
+    "Retinal haemorrhages on fundoscopy",
+    "Papilloedema on fundoscopy",
+    "Positive malaria rapid test",
+    "Elevated C-reactive protein"
+   ],
+   "a": 2,
+   "e": "Papilloedema is a direct sign of raised intracranial pressure. Retinal haemorrhages can occur in severe malaria but are not specific for raised ICP. The blood smear and rapid test confirm malaria, and CRP is non-specific."
+  },
+  {
+   "q": "Which clinical sign is characterised by the ipsilateral pupil becoming dilated and unresponsive to light, indicating impending brain herniation?",
+   "o": [
+    "Decorticate posturing",
+    "Cushing's triad",
+    "Oculomotor nerve palsy",
+    "Abnormal posturing",
+    "Irregular breathing"
+   ],
+   "a": 2,
+   "e": "An ipsilateral dilated, fixed pupil indicates uncal herniation compressing the oculomotor nerve. Decorticate posturing and abnormal posturing are generalized motor responses. Cushing's triad includes hypertension, bradycardia and irregular breathing. Irregular breathing is a component of Cushing's triad."
+  },
+  {
+   "q": "A trauma patient has a GCS of 8, right-sided weakness, and a dilated right pupil. CT head shows a right-sided acute subdural haematoma. What is the immediate priority management?",
+   "o": [
+    "Administer mannitol 20%",
+    "Obtain arterial blood gas",
+    "Reverse anticoagulation only",
+    "Administer anticonvulsants",
+    "Insert urinary catheter"
+   ],
+   "a": 0,
+   "e": "Mannitol 20% is an osmotic diuretic that rapidly reduces raised intracranial pressure. Reversing anticoagulation is important but does not acutely lower ICP. The other options do not address the immediate life-threatening raised ICP."
+  },
+  {
+   "q": "Which fundoscopic finding specifically indicates chronically elevated intracranial pressure rather than acute inflammation?",
+   "o": [
+    "Retinal haemorrhages",
+    "Cotton-wool spots",
+    "Papilloedema",
+    "Microaneurysms",
+    "Vitreous floaters"
+   ],
+   "a": 2,
+   "e": "Papilloedema (disc swelling with blurred margins) is the specific sign of raised intracranial pressure. Retinal haemorrhages and cotton-wool spots can occur in acute conditions like severe malaria or diabetes. Microaneurysms are typical of diabetic retinopathy."
+  },
+  {
+   "q": "A 35-year-old HIV patient presents with worsening headache, vomiting, and confusion. Fundoscopy shows bilateral papilloedema. What is the most likely diagnosis?",
+   "o": [
+    "Tuberculous meningitis",
+    "Cryptococcal meningitis",
+    "Bacterial meningitis",
+    "Viral encephalitis",
+    "Malaria cerebritis"
+   ],
+   "a": 1,
+   "e": "Cryptococcal meningitis is the most common cause of chronic meningitis with papilloedema in HIV patients. Tuberculous meningitis typically presents with basal exudates and cranial nerve palsies. Bacterial meningitis usually has acute onset and purulent CSF. Viral encephalitis often features seizures and focal signs. Malaria cerebritis rarely causes papilloedema."
+  },
+  {
+   "q": "A trauma patient arrives after a motorcycle accident with GCS 8, right pupil 4mm and left 3mm, and deviation of the trachea. What is the immediate priority?",
+   "o": [
+    "Administer mannitol 20%",
+    "Perform emergency tracheostomy",
+    "Obtain CT scan of the head",
+    "Insert an intracranial bolt",
+    "Prepare for immediate neurosurgical referral"
+   ],
+   "a": 4,
+   "e": "The patient has signs of raised ICP with uncal herniation (pupil asymmetry, tracheal deviation). Immediate neurosurgical referral is life-saving. Mannitol may be given en route but definitive management requires surgery. CT scan delays time-critical intervention."
+  },
+  {
+   "q": "Which finding on fundoscopy is most specifically associated with raised intracranial pressure in a patient with suspected cerebral malaria?",
+   "o": [
+    "Retinal haemorrhages with pale centres",
+    "Vitreous haemorrhage",
+    "Optic disc oedema (papilloedema)",
+    "Hard exudates",
+    "Branch retinal artery occlusion"
+   ],
+   "a": 2,
+   "e": "Papilloedema (optic disc oedema) is the fundoscopic sign of raised ICP. In cerebral malaria, retinal haemorrhages with pale centres and vessel changes are common, but papilloedema specifically indicates raised ICP. Hard exudates and vitreous haemorrhage are not typical of raised ICP."
+  },
+  {
+   "q": "A parturient with pre-eclampsia at 38 weeks presents with visual disturbances and GCS 14. Lumbar puncture is planned to rule out CNS infection. What is the correct action?",
+   "o": [
+    "Proceed with lumbar puncture as visual changes are not a contraindication",
+    "Adminize anticonvulsants first, then perform lumbar puncture",
+    "Contraindicated due to risk of brain herniation",
+    "Perform CT head before lumbar puncture",
+    "Lumbar puncture is safe if blood pressure is controlled"
+   ],
+   "a": 2,
+   "e": "Pre-eclampsia with visual disturbances indicates severe disease and possible raised ICP. Lumbar puncture is contraindicated in signs of raised ICP due to risk of brain herniation. CT head or ophthalmological assessment should precede any lumbar puncture."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with known brain tumour presents with new-onset seizures and decreasing level of consciousness. Which sign would most strongly suggest impending herniation?",
+   "o": [
+    "Ipsilateral pupillary dilation with contralateral hemiparesis",
+    "Contralateral pupillary constriction with ipsilateral hemiparesis",
+    "Bilateral pupillary constriction with decerebrate posturing",
+    "Preservation of pupillary reflexes with ataxia",
+    "Generalized tonic-clonic seizures lasting 5 minutes"
+   ],
+   "a": 0,
+   "e": "Ipsilateral pupillary dilation with contralateral hemiparesis indicates uncal herniation with compression of the oculomotor nerve. This is a surgical emergency. Contralateral pupillary constriction suggests bilateral hemispheric disease. Decerebrate posturing indicates midbrain involvement."
+  },
+  {
+   "q": "A 10-year-old child presents with acute onset of vomiting, headache, and lethargy. Fundoscopy is performed and shows no papilloedema. What does this suggest about the acuity of the raised ICP?",
+   "o": [
+    "The condition is chronic and ICP has been elevated for weeks",
+    "The ICP elevation is acute and papilloedema has not yet developed",
+    "The child has a low ICP baseline",
+    "Fundoscopy is unreliable in children under 12",
+    "Papilloedema is always present in raised ICP regardless of acuity"
+   ],
+   "a": 1,
+   "e": "Papilloedema requires time to develop, typically days to weeks of sustained raised ICP. In acute settings (hours to days), increased ICP may be present without visible disc swelling. The absence of papilloedema does not exclude raised ICP in acute presentations."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define raised intracranial pressure and state the normal adult intracranial pressure range.",
+   "marks": 5,
+   "answer": "Raised intracranial pressure is a sustained increase in pressure within the cranial vault above the normal adult range of 5 to 15 mm Hg, sufficient to compromise cerebral perfusion, produce neurological signs, or cause herniation."
+  },
+  {
+   "q": "List four clinical features of raised intracranial pressure.",
+   "marks": 5,
+   "answer": "Headache, vomiting, altered consciousness, and papilloedema. Other features include unequal or sluggish pupils, abnormal posture, and irregular breathing."
+  },
+  {
+   "q": "Name three contraindications to lumbar puncture in suspected raised intracranial pressure.",
+   "marks": 5,
+   "answer": "Papilloedema, focal neurological deficit, and Glasgow Coma Scale below 10. Coagulopathy is also a contraindication."
+  },
+  {
+   "q": "Describe the vicious cycle by which raised intracranial pressure worsens brain injury.",
+   "marks": 5,
+   "answer": "Raised pressure displaces cerebrospinal fluid and compresses cerebral vasculature, reducing perfusion and causing ischaemia. Ischaemia increases cerebral oedema, which further raises intracranial pressure."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of raised intracranial pressure in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Common causes include focal mass lesions such as tumours, abscesses and haemorrhages. Infectious and traumatic aetiologies are frequent in East African and other low-resource settings. Any lesion occupying space inside the fixed cranial vault can raise pressure. **Mechanism (4 marks)** The cranial vault is rigid. A mass, swelling or blood increases intracranial volume, displacing cerebrospinal fluid. Pressure builds further, compressing vasculature and reducing cerebral perfusion. Ischaemia causes more oedema, creating a vicious cycle that may lead to brain shift and herniation. **Features (4 marks)** Patients may have headache, vomiting, altered consciousness, seizures, papilloedema, unequal or sluggish pupils, abnormal posture and irregular breathing. A reduced Glasgow Coma Scale suggests severe impairment. **Investigations (4 marks)** Clinical assessment is primary. Fundoscopy may show papilloedema. Avoid lumbar puncture when papilloedema, focal deficit, Glasgow Coma Scale below 10, new seizures or coagulopathy are present because of herniation risk. Use CT where available; otherwise manage on clinical findings. **Management (4 marks)** Prioritise airway, breathing and circulation. Control blood pressure in haemorrhagic stroke and reverse anticoagulation when indicated. Treat raised intracranial pressure and refer for neurosurgery if available. Control convulsions and avoid lumbar puncture in contraindicated cases. **Complications (4 marks)** Complications include progressive neurological deterioration, brain herniation, respiratory irregularity, cardiac arrest and death. Delayed recognition increases mortality in low-resource hospitals."
+  }
  ],
  "related": [
-  "Cerebral edema",
-  "Hydrocephalus",
-  "Brain herniation",
-  "Traumatic brain injury",
+  "Raised Intracranial Pressure",
   "Meningitis",
-  "Intracerebral haemorrhage",
-  "Neuro‑critical care"
+  "Encephalitis",
+  "Intracranial Haemorrhage",
+  "Head Injury",
+  "Brain Tumour",
+  "Cerebral Malaria",
+  "Status Epilepticus"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

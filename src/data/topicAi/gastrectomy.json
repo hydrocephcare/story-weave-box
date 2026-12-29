@@ -1,152 +1,459 @@
 {
  "medical": true,
- "title": "Gastrectomy",
+ "clinicalScope": "Surgical removal of part or all of the stomach, performed for malignancy, severe peptic ulcer disease, or trauma.",
+ "title": "Gastrectomy: Surgical Principles and Indications",
  "subject": "Surgery",
- "summary": "Gastrectomy is the surgical removal of part or all of the stomach, usually for cancer, peptic ulcer or severe reflux. Post‑operative care focuses on nutrition, acid control and monitoring for complications such as leak, bleeding or dumping syndrome.",
+ "summary": "Gastrectomy is the surgical removal of part or all of the stomach. It is performed to treat gastric cancer, severe peptic ulcers, or trauma. The procedure significantly alters digestion and requires lifelong nutritional management.",
  "aka": [
   "Partial gastrectomy",
   "Total gastrectomy",
-  "Billroth I",
-  "Billroth II",
-  "Roux‑en‑Y"
+  "Vagotomy and pyloroplasty"
+ ],
+ "glance": [
+  {
+   "a": "Procedure",
+   "b": "Removal of part or all of the stomach."
+  },
+  {
+   "a": "Primary Indication",
+   "b": "Gastric cancer is the most common reason."
+  },
+  {
+   "a": "Key Complication",
+   "b": "Dumping syndrome and nutritional deficiencies are common."
+  },
+  {
+   "a": "Reconstruction",
+   "b": "Anastomosis connects the esophagus or jejunum to the stomach remnant."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Gastrectomy is any resection of the stomach. Diagnosis of the underlying disease (gastric cancer, ulcer, reflux) is made by endoscopy with biopsy, imaging and histology.",
+   "h": "What it is and why it is done",
+   "p": "Gastrectomy is the surgical removal of part or all of the stomach. It is performed to treat gastric cancer, severe peptic ulcer disease, or trauma. The procedure significantly alters digestion and requires lifelong nutritional management.",
    "b": [
-    "Surgical removal of stomach tissue"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Staging depends on the underlying pathology. For cancer, the TNM system is used; for ulcers, the Borrmann classification guides extent of resection."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In East Africa the leading indications are gastric cancer, peptic ulcer disease (often H. pylori‑related) and severe reflux disease.",
-   "b": [
-    "Gastric cancer",
-    "Peptic ulcer disease",
-    "Reflux disease"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may have dysphagia, early satiety, weight loss, epigastric pain, vomiting or bleeding. Post‑operative symptoms include nausea, early dumping, dehydration and protein loss.",
-   "b": [
-    "Dysphagia",
-    "Early satiety",
-    "Weight loss",
-    "Epigastric pain",
-    "Vomiting"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Pre‑op workup includes endoscopy, biopsy, CT abdomen, blood tests and nutritional assessment. Post‑op monitoring focuses on haemoglobin, electrolytes and weight.",
+    "Partial gastrectomy removes the antrum and pylorus, leaving the body intact.",
+    "Total gastrectomy removes the entire stomach and often the lower esophagus.",
+    "It is the definitive treatment for gastric adenocarcinoma at all stages.",
+    "It is used for refractory peptic ulcer disease when medical therapy fails.",
+    "It may be performed for trauma when the stomach is irreparably damaged.",
+    "It can be palliative to relieve obstruction in advanced malignancy."
+   ],
    "t": [
     {
-     "a": "Upper GI endoscopy",
-     "b": "Shows ulcer, tumour or reflux changes; biopsy confirms diagnosis"
+     "a": "Billroth I",
+     "b": "Gastroduodenostomy; connects stomach remnant directly to duodenum."
     },
     {
-     "a": "CT abdomen",
-     "b": "Stages cancer, detects metastasis or complications"
+     "a": "Billroth II",
+     "b": "Gastrojejunostomy; connects stomach to jejunum with a Roux limb."
     },
     {
-     "a": "Hb, electrolytes, albumin",
-     "b": "Detects bleeding, dehydration, protein loss"
-    },
-    {
-     "a": "Stool occult blood",
-     "b": "Screen for post‑op bleeding when endoscopy unavailable"
+     "a": "Roux-en-Y",
+     "b": "Preferred reconstruction for total gastrectomy to prevent bile reflux."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Early complications: anastomotic leak, bleeding, infection, gastric outlet obstruction. Late complications: dumping syndrome, malabsorption, bile reflux gastritis, stump cancer.",
+   "h": "Indications",
+   "p": "The primary indications for gastrectomy are gastric malignancy and severe, refractory peptic ulcer disease. It is also indicated for trauma and as a palliative measure for unresectable tumors.",
    "b": [
-    "Bleeding",
-    "Infection",
-    "Dumping syndrome",
-    "Malabsorption"
+    "Gastric adenocarcinoma is the most common indication for the procedure.",
+    "Malignant gastric ulcers must be resected to exclude cancer.",
+    "Refractory peptic ulcers unresponsive to maximal medical therapy.",
+    "Severe gastric bleeding from a non-bleeding visible vessel.",
+    "Traumatic injury to the stomach with extensive lacerations.",
+    "Palliation of gastric outlet obstruction in advanced cancer."
+   ],
+   "t": [
+    {
+     "a": "Stump Cancer",
+     "b": "Occurs 15-20 years after a previous partial gastrectomy."
+    },
+    {
+     "a": "Bile Reflux",
+     "b": "A major risk after Billroth II reconstruction."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first. Post‑op care includes proton‑pump inhibitors, nutritional support (oral or enteral), monitoring for dumping and early mobilisation. Avoid NSAIDs and antiplatelets unless necessary.",
+   "h": "Contraindications and risks to weigh",
+   "p": "Absolute contraindications are rare and often relate to the patient's inability to tolerate surgery. Relative contraindications include severe comorbidities. Risks include infection, bleeding, and long-term nutritional complications.",
    "b": [
-    "PPIs to reduce acid",
-    "Enteral nutrition",
-    "Early mobilisation",
-    "Avoid NSAIDs"
+    "Severe, uncontrolled cardiac or pulmonary disease is a major risk.",
+    "Unresectable metastatic disease is a contraindication to curative surgery.",
+    "Major postoperative complications include anastomotic leak and infection.",
+    "Dumping syndrome is a common, chronic functional complication.",
+    "Nutritional deficiencies, particularly of vitamin B12 and iron, are long-term risks.",
+    "Mortality risk is higher in patients with poor nutritional status."
+   ],
+   "t": [
+    {
+     "a": "Anastomotic Leak",
+     "b": "A life-threatening complication requiring reoperation."
+    },
+    {
+     "a": "Dumping Syndrome",
+     "b": "Early symptoms include nausea, bloating, and dizziness."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular endoscopy at 6–12 months post‑op to detect stump cancer or recurrence. Vaccinate against hepatitis B, treat H. pylori, counsel on diet and avoid smoking.",
+   "h": "Anatomy you must know first",
+   "p": "Understanding the stomach's blood supply, innervation, and lymphatic drainage is critical for surgical planning and anticipating complications. The vagus nerve and the gastroduodenal artery are key anatomical landmarks.",
    "b": [
-    "Endoscopy surveillance",
-    "H. pylori eradication",
-    "Hepatitis B vaccination"
+    "The left gastric artery supplies the lesser curvature and is a common source of bleeding.",
+    "The right gastroepiploic artery supplies the greater curvature and is a key landmark.",
+    "The vagus nerve provides parasympathetic innervation to the stomach.",
+    "The celiac trunk gives rise to the common hepatic, splenic, and left gastric arteries.",
+    "Lymph nodes along the lesser curvature drain to the celiac nodes.",
+    "The pylorus is the anatomical landmark for the gastroduodenal junction."
+   ],
+   "t": [
+    {
+     "a": "Vagus Nerve",
+     "b": "Divided during vagotomy to reduce acid secretion."
+    },
+    {
+     "a": "Celiac Trunk",
+     "b": "The primary arterial supply to the stomach."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Gastric ulcer, gastric cancer, peptic ulcer disease, reflux oesophagitis, and functional dyspepsia.",
+   "h": "Preparing the patient and consent",
+   "p": "Gastrectomy means removal of part or all of the stomach, most often for gastric cancer, severe ulcer disease, or benign tumours. Consent must cover the operation, reconstruction, and risks specific to low-resource settings.",
    "b": [
-    "Gastric ulcer",
-    "Gastric cancer"
+    "Explain that the stomach stores food and begins digestion; removal changes meal size and vitamin absorption.",
+    "Assess fitness: heart, lung, kidney, nutrition, and ability to tolerate major surgery and anaesthesia.",
+    "Correct anaemia and low albumin where possible; check bleeding risk before incision.",
+    "Obtain consent for partial or total gastrectomy, anastomosis, possible stoma, blood transfusion, and death.",
+    "Document understanding in the patient's own words and involve a relative if the patient wishes.",
+    "Plan stoma site marking if a feeding jejunostomy or gastrostomy is anticipated."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Post‑op hypoalbuminaemia may be falsely normal if protein loss is slow; occult bleeding may be missed if stool occult blood is not repeated.",
+   "h": "Equipment and anaesthesia",
+   "p": "The operating table must allow reverse Trendelenburg positioning. General anaesthesia with endotracheal intubation is required for airway control and muscle relaxation.",
    "b": [
-    "Occult bleeding may be intermittent"
+    "Standard laparotomy set with abdominal retractors, bowel clamps, and cutting and stapling devices.",
+    "Nasogastric tube, urinary catheter, and warmed intravenous fluids for resuscitation.",
+    "Endotracheal tube, laryngoscope, ventilator, pulse oximeter, blood pressure cuff, and ECG leads.",
+    "Suction apparatus, diathermy, suture material, and abdominal packs.",
+    "Anaesthetist checks airway, intravenous access, and emergency drugs before induction.",
+    "Maintain normothermia with warmed fluids and blankets where available."
+   ]
+  },
+  {
+   "h": "Steps in order",
+   "p": "The surgeon makes an upper abdominal incision, inspects the peritoneal cavity, and removes the diseased stomach portion with its lymph nodes. Continuity is restored by joining stomach or oesophagus to bowel.",
+   "b": [
+    "Make a midline upper abdominal incision and explore for spread to liver, peritoneum, or distant nodes.",
+    "Mobilise the stomach by dividing the greater and lesser omentum and short gastric vessels.",
+    "Ligate the left and right gastric and gastroepiploic arteries and remove the specified nodal stations.",
+    "Resect the tumour or ulcer with an adequate margin of normal stomach.",
+    "Reconstruct with Billroth I gastroduodenostomy, Billroth II gastrojejunostomy, or Roux-en-Y after total gastrectomy.",
+    "Close the abdomen in layers and place drains only if there is bleeding or leak concern."
+   ]
+  },
+  {
+   "h": "Care afterwards",
+   "p": "Early care focuses on airway, breathing, circulation, pain control, and detection of anastomotic leak. Nutrition is reintroduced gradually as gut function returns.",
+   "b": [
+    "Monitor pulse, blood pressure, urine output, consciousness, and wound drainage every hour at first.",
+    "Start clear liquids only after bowel sounds return and there is no leak; advance slowly to small frequent meals.",
+    "Give parenteral vitamin B12, iron, folate, and calcium after total or distal gastrectomy as needed.",
+    "Watch for dumping syndrome: sweating, palpitations, dizziness, and diarrhoea soon after meals.",
+    "Check for anastomotic leak with fever, tachycardia, abdominal pain, or drain fluid containing food or bile.",
+    "Encourage early mobilisation, deep breathing, and wound care to reduce chest infection and clot risk."
+   ]
+  },
+  {
+   "h": "Complications and what to do",
+   "p": "Gastrectomy removes part or all of the stomach, usually for cancer, bleeding ulcer, or perforation. It changes digestion and can cause early problems such as bleeding, leak, or obstruction, and later problems such as dumping syndrome, anaemia, and weight loss.",
+   "b": [
+    "Bleeding: check pulse and blood pressure, insert wide-bore cannula, send crossmatch, and call senior help early.",
+    "Anastomotic leak: suspect fever, tachycardia, and abdominal pain; keep nil by mouth, start broad-spectrum antibiotics, and request urgent review.",
+    "Dumping syndrome: advise small low-carbohydrate meals and lying down after eating; severe cases need nutritional support.",
+    "Iron and vitamin B12 deficiency: check blood count and B12 levels; replace as needed and monitor regularly.",
+    "Weight loss and malnutrition: assess intake, give high-protein supplements, and refer to dietitian if available.",
+    "Small-bowel obstruction: look for distension and vomiting; insert nasogastric tube, keep nil by mouth, and review surgically."
+   ]
+  },
+  {
+   "h": "Reading the result",
+   "p": "Histology tells whether the removed tissue is cancer, ulcer, or benign disease and guides further treatment. The margin status and lymph node findings determine whether chemotherapy or radiotherapy is needed.",
+   "b": [
+    "Margin positive: tumour cells at the cut edge mean higher recurrence risk; discuss oncology referral.",
+    "Lymph nodes positive: nodal spread changes staging and usually indicates adjuvant chemotherapy.",
+    "Poorly differentiated tumour: more aggressive behaviour; influences prognosis and treatment intensity.",
+    "Benign ulcer with no atypia: supports ulcer surgery; continue follow-up and H. pylori treatment if present.",
+    "Stump cancer after previous gastrectomy: biopsy any ulcer at the anastomosis because it may be malignant."
+   ],
+   "t": [
+    {
+     "a": "Histopathology report",
+     "b": "Confirms diagnosis, margin status, tumour type, grade, and lymph node involvement."
+    },
+    {
+     "a": "Tumour staging",
+     "b": "Uses depth of invasion, nodal status, and distant spread to guide adjuvant therapy."
+    }
+   ]
+  },
+  {
+   "h": "Alternatives",
+   "p": "Not every stomach condition needs removal; endoscopic or medical options may be safer in low-resource settings. Choice depends on lesion size, histology, patient fitness, and available expertise.",
+   "b": [
+    "Endoscopic mucosal resection: for very early mucosal tumours without lymph node involvement.",
+    "Endoscopic submucosal dissection: for larger early lesions confined to the mucosa.",
+    "Medical therapy for bleeding ulcer: proton pump inhibitors and H. pylori eradication when available.",
+    "Chemotherapy or radiotherapy: used when surgery is not possible or as adjuvant treatment.",
+    "Palliative stenting: relieves outlet obstruction in advanced inoperable gastric cancer.",
+    "Watchful waiting: suitable for small benign polyps with endoscopic surveillance."
+   ],
+   "t": [
+    {
+     "a": "Endoscopic resection vs gastrectomy",
+     "b": "Endoscopy preserves the stomach but suits only early disease; gastrectomy removes more tissue and nodes."
+    },
+    {
+     "a": "Medical vs surgical ulcer treatment",
+     "b": "Medical therapy avoids operation but fails in refractory bleeding or perforation."
+    }
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Present the operation, indication, reconstruction, and complications clearly, then answer questions on nutrition and follow-up. Examiners often ask about dumping syndrome, vitamin deficiencies, and stump cancer.",
+   "b": [
+    "State indication: gastric cancer, bleeding ulcer, perforation, or benign tumour.",
+    "Name reconstruction: Billroth I, Billroth II, or Roux-en-Y based on anatomy and surgeon preference.",
+    "Describe dumping syndrome: vasomotor and gastrointestinal symptoms after rapid gastric emptying.",
+    "List deficiencies: iron, vitamin B12, folate, and protein-calorie malnutrition after gastrectomy.",
+    "Explain stump cancer: malignancy in the gastric remnant years after partial gastrectomy, often from bile reflux.",
+    "Plan follow-up: regular clinical review, blood tests, nutrition assessment, and oncology input if needed."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain or distension, haematemesis, persistent vomiting, sudden weight loss, jaundice, or signs of sepsis"
+  "Fever above 38 degrees Celsius",
+  "Fresh or dark blood in vomit or stool",
+  "Severe or worsening abdominal pain",
+  "Inability to keep fluids down",
+  "Yellowing of skin or eyes",
+  "Shortness of breath or chest pain",
+  "Signs of wound infection such as redness, swelling or pus"
  ],
  "faq": [
   {
-   "q": "What is the most common indication for gastrectomy in low‑resource settings?",
-   "a": "Gastric cancer and peptic ulcer disease, often related to H. pylori infection."
+   "q": "What is a gastrectomy?",
+   "a": "Removal of part or all of the stomach, usually for cancer, severe ulcer disease, trauma or perforation."
   },
   {
-   "q": "Why are proton‑pump inhibitors used after gastrectomy?",
-   "a": "They reduce acid secretion, preventing ulceration at the anastomosis and improving nutritional absorption."
+   "q": "Will I need vitamin supplements after gastrectomy?",
+   "a": "Yes, lifelong monitoring and replacement of vitamins such as B12, iron and calcium are often needed because absorption is reduced."
   },
   {
-   "q": "Can a patient develop dumping syndrome after a Billroth I?",
-   "a": "Yes, rapid gastric emptying into the duodenum can cause early dumping symptoms such as nausea, dizziness and diarrhoea."
+   "q": "What are common early complications?",
+   "a": "Bleeding, anastomotic leak, infection, chest problems and nutritional deficiency."
   }
  ],
  "exam": [
-  "What is the first investigation you would order in a patient with suspected gastric cancer? — Endoscopy with biopsy to confirm malignancy and assess depth of invasion.",
-  "A patient presents with early satiety and weight loss after a Billroth II. What complication should you suspect? — Dumping syndrome; look for post‑prandial hypoglycaemia and diarrhoea.",
-  "During a ward round you notice a patient with a recent subtotal gastrectomy has a sudden drop in haemoglobin. What is the most urgent step? — Check for anastomotic leak with clinical exam and, if available, CT or bedside ultrasound; start resuscitation.",
-  "Why are NSAIDs contraindicated in a post‑gastrectomy patient? — They increase gastric mucosal bleeding risk and impair healing of the anastomosis.",
-  "A patient develops bile reflux gastritis after a Billroth II. What pharmacological treatment is most appropriate? — Proton‑pump inhibitor to reduce acid and protect mucosa.",
-  "You are asked to counsel a patient on diet after a total gastrectomy. What key point should you emphasise? — Small, frequent meals low in fat and fibre to prevent dumping and optimise absorption.",
-  "What is the recommended surveillance interval for stump cancer after a partial gastrectomy? — Endoscopy at 6–12 months post‑op, then annually if normal.",
-  "You observe a patient with post‑gastrectomy protein loss. Which drug can help reduce protein loss? — Octreotide, a somatostatin analogue, reduces splanchnic protein loss."
+  "What are the main indications for gastrectomy? — Gastric cancer, complicated bleeding or perforated peptic ulcer, severe trauma, and selected benign tumours or polyps.",
+  "What is the difference between total and subtotal gastrectomy? — Total removes the whole stomach; subtotal removes the antrum and pylorus with part of the body, leaving the proximal stomach.",
+  "What reconstruction options follow distal gastrectomy? — Billroth I gastroduodenostomy, Billroth II gastrojejunostomy with duodenal stump closure, or Roux-en-Y gastrojejunostomy.",
+  "Why must every gastric ulcer be biopsied or excised? — A malignant ulcer can look benign, so histology is needed to exclude cancer.",
+  "What is dumping syndrome and how does it present? — Rapid emptying of hyperosmolar gastric contents into the small bowel causes cramps, diarrhoea, dizziness and sweating after meals.",
+  "Why is vitamin B12 deficiency common after total gastrectomy? — Loss of parietal cells removes intrinsic factor, which is required for B12 absorption in the terminal ileum.",
+  "What is afferent loop syndrome? — Obstruction of the afferent jejunal limb after Billroth II causes postprandial pain and bilious vomiting without food.",
+  "What is stump cancer and when does it occur? — Cancer in the remaining gastric stump after partial gastrectomy, typically 15 to 20 years later, linked to bile reflux.",
+  "What are red flags after gastrectomy requiring urgent review? — Fever, severe abdominal pain, bleeding, inability to tolerate oral intake, wound infection, or signs of anastomotic leak.",
+  "How is post-gastrectomy malnutrition prevented? — Small frequent meals, protein-rich diet, avoidance of simple sugars, and lifelong monitoring with replacement of iron, calcium and vitamin B12 as needed."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has a subtotal gastrectomy with Billroth II reconstruction. Which complication results from rapid emptying of hyperosmolar chyme into the jejunum, causing early postprandial abdominal cramps, diarrhoea, tachycardia and dizziness?",
+   "o": [
+    "Dumping syndrome",
+    "Afferent loop syndrome",
+    "Efferent loop obstruction",
+    "Stump cancer",
+    "Marginal ulceration"
+   ],
+   "a": 0,
+   "e": "Dumping syndrome occurs after rapid delivery of hyperosmolar chyme into the small bowel following gastrectomy, causing fluid shifts and vasomotor symptoms. Afferent loop syndrome causes postprandial pain relieved by bilious vomiting. Efferent loop obstruction causes bilious vomiting without relief. Stump cancer occurs years later. Marginal ulceration causes epigastric pain, often related to acid and H. pylori."
+  },
+  {
+   "q": "After total gastrectomy, loss of gastric parietal cells leads to intrinsic factor deficiency. Which deficiency develops and what is the typical blood picture?",
+   "o": [
+    "Iron deficiency with microcytosis",
+    "Vitamin B12 deficiency with macrocytosis",
+    "Folate deficiency with macrocytosis",
+    "Vitamin D deficiency with normal indices",
+    "Calcium deficiency with normal indices"
+   ],
+   "a": 1,
+   "e": "Parietal cells produce intrinsic factor needed for terminal ileal vitamin B12 absorption; its loss causes megaloblastic anaemia with macrocytosis. Iron is absorbed in the duodenum and proximal jejunum and is not primarily dependent on intrinsic factor. Folate deficiency is not the classic post-total gastrectomy picture."
+  },
+  {
+   "q": "A patient who had a partial gastrectomy 18 years ago now presents with weight loss and epigastric pain. What is the mechanism of the gastric stump carcinoma?",
+   "o": [
+    "Chronic bile reflux causing mucosal metaplasia",
+    "Recurrent peptic ulcer disease",
+    "Residual H. pylori in the antrum",
+    "Anastomotic stricture",
+    "Adhesive small bowel obstruction"
+   ],
+   "a": 0,
+   "e": "Gastric stump cancer typically appears 15 to 20 years after partial gastrectomy and is linked to chronic bile reflux into the gastric remnant causing mucosal injury and metaplasia. Recurrent ulcer, H. pylori, stricture and obstruction do not explain delayed stump malignancy."
+  },
+  {
+   "q": "Which finding best supports a diagnosis of afferent loop syndrome after Billroth II gastrectomy?",
+   "o": [
+    "Postprandial epigastric pain followed by bilious vomiting that relieves the pain",
+    "Early satiety and diarrhoea within 30 minutes of meals",
+    "Painless jaundice with a palpable gallbladder",
+    "Haematemesis and melena",
+    "Projectile non-bilious vomiting immediately after eating"
+   ],
+   "a": 0,
+   "e": "Afferent loop syndrome is obstruction of the duodenal stump limb, causing postprandial pain relieved by bilious vomiting. Dumping causes early vasomotor and diarrhoeal symptoms. Painless jaundice suggests biliary obstruction. Haematemesis suggests bleeding. Projectile vomiting suggests gastric outlet obstruction."
+  },
+  {
+   "q": "A patient develops epigastric pain and melena at the gastrojejunal anastomosis months after distal gastrectomy. What is the most important associated factor to exclude?",
+   "o": [
+    "Helicobacter pylori infection",
+    "Excessive carbohydrate intake",
+    "Vitamin B12 deficiency",
+    "Bile reflux",
+    "Anastomotic stricture"
+   ],
+   "a": 0,
+   "e": "Marginal ulceration at the anastomosis is strongly associated with H. pylori infection, acid exposure, smoking and NSAIDs; H. pylori must be sought and treated. Carbohydrate intake relates to dumping. B12 deficiency causes anaemia. Bile reflux contributes to gastritis and stump cancer. Stricture causes obstructive vomiting."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm suspected afferent loop syndrome after Billroth II reconstruction?",
+   "o": [
+    "Contrast meal showing delayed emptying of the afferent limb",
+    "Upper gastrointestinal endoscopy",
+    "Abdominal ultrasound",
+    "Serum amylase",
+    "CT abdomen without contrast"
+   ],
+   "a": 0,
+   "e": "A contrast meal can demonstrate the afferent loop and delayed emptying, supporting afferent loop syndrome. Endoscopy may not reach the afferent limb reliably. Ultrasound, amylase and non-contrast CT are not the primary confirmatory tests for this mechanical loop problem."
+  },
+  {
+   "q": "A 58‑year‑old man with resectable distal gastric adenocarcinoma (T2N0) undergoes surgery. Which reconstruction after subtotal gastrectomy provides the lowest risk of bile reflux gastritis?",
+   "o": [
+    "Billroth I gastroduodenostomy",
+    "Billroth II gastrojejunostomy with duodenal stump closure",
+    "Roux‑en‑Y gastrojejunostomy",
+    "Simple gastrojejunostomy without limb division",
+    "No reconstruction, end‑to‑end anastomosis"
+   ],
+   "a": 2,
+   "e": "Roux‑en‑Y separates bile flow from the gastric remnant, minimizing bile reflux. Billroth I preserves duodenal continuity, risking reflux; Billroth II can cause alkaline reflux; simple gastrojejunostomy without limb division does not prevent bile reaching the stomach; end‑to‑end anastomosis is not a reconstruction method."
+  },
+  {
+   "q": "A 45‑year‑old man with a bleeding gastric ulcer undergoes distal gastrectomy. Which intra‑operative adjunct reduces postoperative ulcer recurrence?",
+   "o": [
+    "Truncal vagotomy",
+    "Selective vagotomy of the gastric antrum",
+    "Pyloroplasty",
+    "Prophylactic proton‑pump inhibitor infusion",
+    "No adjunct needed"
+   ],
+   "a": 0,
+   "e": "Truncal vagotomy reduces acid secretion, lowering ulcer recurrence after gastrectomy. Selective vagotomy does not address duodenal acid exposure. Pyloroplasty aids gastric emptying but does not affect acid. Prophylactic PPI is postoperative, not intra‑operative. No adjunct leaves acid hypersecretion unchanged."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with early gastric cancer (confined to mucosa) is considered for curative treatment. Which option offers the best oncologic outcome with minimal resources?",
+   "o": [
+    "Endoscopic submucosal dissection",
+    "Total gastrectomy with Roux‑en‑Y",
+    "Distal gastrectomy with Billroth II",
+    "Laparoscopic wedge resection",
+    "Observation only"
+   ],
+   "a": 0,
+   "e": "Endoscopic submucosal dissection achieves en‑bloc resection of mucosal cancer with low morbidity and no need for major surgery, fitting low‑resource settings. Total gastrectomy is overtreatment; distal gastrectomy is unnecessary for mucosal disease; wedge resection may leave positive margins; observation risks progression."
+  },
+  {
+   "q": "A 60‑year‑old HIV‑positive patient with CD4 180 cells/µL requires subtotal gastrectomy for gastric cancer. Which peri‑operative consideration is most critical?",
+   "o": [
+    "Avoiding prophylactic antibiotics",
+    "Using a high‑dose PPI post‑operatively",
+    "Delaying surgery until CD4 >350",
+    "Administering stress‑dose steroids",
+    "Ensuring peri‑operative antiretroviral therapy continuation"
+   ],
+   "a": 4,
+   "e": "Continuing antiretroviral therapy maintains viral suppression and reduces opportunistic infection risk. Prophylactic antibiotics are still indicated; PPI use is routine but not the key issue; delaying surgery may worsen cancer; stress steroids are not indicated."
+  },
+  {
+   "q": "A patient develops an anastomotic leak after Billroth II gastrectomy. Which immediate management step is recommended in a low‑resource setting?",
+   "o": [
+    "Immediate re‑exploration and repair",
+    "Percutaneous drainage under ultrasound guidance",
+    "High‑dose intravenous antibiotics only",
+    "Total parenteral nutrition without intervention",
+    "Endoscopic stent placement"
+   ],
+   "a": 1,
+   "e": "Percutaneous drainage is effective, minimally invasive, and feasible without advanced surgical facilities. Immediate re‑exploration is higher risk and resource‑intensive. Antibiotics alone do not control the collection; TPN does not address the leak; endoscopic stents may not be available."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three indications for gastrectomy in a low-resource hospital.",
+   "marks": 5,
+   "answer": "1. Bleeding gastric or duodenal ulcer not controlled by endoscopic or medical treatment. 2. Gastric cancer amenable to curative resection. 3. Perforated peptic ulcer with peritonitis requiring urgent surgery."
+  },
+  {
+   "q": "Name two reconstruction options after distal gastrectomy.",
+   "marks": 5,
+   "answer": "1. Billroth I: gastroduodenostomy. 2. Billroth II: gastrojejunostomy with closure of the duodenal stump. Roux-en-Y gastrojejunostomy is another accepted option."
+  },
+  {
+   "q": "State two early complications after gastrectomy.",
+   "marks": 5,
+   "answer": "1. Anastomotic leak causing peritonitis. 2. Postoperative bleeding from the staple line or suture line. Wound infection and chest infection are also common early problems."
+  },
+  {
+   "q": "State two late nutritional problems after gastrectomy.",
+   "marks": 5,
+   "answer": "1. Iron deficiency from reduced acid and loss of the duodenal absorption site. 2. Vitamin B12 deficiency from loss of intrinsic factor, causing megaloblastic anaemia. Dumping syndrome may also occur after meals."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the preoperative assessment, operative steps, postoperative care and complications of distal gastrectomy for a bleeding peptic ulcer in a district hospital.",
+   "marks": 20,
+   "answer": "**Indications and preoperative assessment (4 marks)** Gastrectomy is indicated for a bleeding gastric or duodenal ulcer that cannot be controlled by endoscopic therapy, medical treatment, or suture ligation, and for a gastric ulcer where malignancy must be excluded by biopsy or excision. Assess the patient with full blood count, urea and electrolytes, liver function tests, coagulation profile, blood group and cross-match, chest X-ray and ECG if available. Resuscitate with intravenous fluids and blood transfusion to correct shock and anaemia before anaesthesia. Insert a nasogastric tube and start broad-spectrum intravenous antibiotics covering upper gastrointestinal flora. **Operative steps (6 marks)** Under general anaesthesia, perform a midline upper abdominal incision. Identify the ulcer, mobilise the distal stomach and resect it with a margin of normal tissue, ensuring the ulcer is included in the specimen. Send the ulcer for histology to exclude malignancy. Reconstruct continuity using Billroth I gastroduodenostomy or Billroth II gastrojejunostomy with closure of the duodenal stump; Roux-en-Y is an alternative. Achieve meticulous haemostasis, close the abdomen in layers and apply a sterile dressing. **Postoperative care (6 marks)** Monitor pulse, blood pressure, urine output, abdominal distension and nasogastric output hourly at first. Keep the patient nil by mouth until bowel sounds return and nasogastric output decreases, then introduce sips of clear fluids and advance diet gradually. Provide analgesia, continue intravenous fluids, maintain nasogastric drainage as needed, and encourage early mobilisation and deep breathing to prevent chest complications. Check haemoglobin regularly and transfuse if bleeding recurs. **Complications (4 marks)** Early complications include anastomotic leak, postoperative bleeding, wound infection, chest infection and intra-abdominal abscess. Late complications include dumping syndrome after meals, iron deficiency anaemia, vitamin B12 deficiency causing megaloblastic anaemia, and recurrent ulceration at the anastomosis. Stump cancer may develop many years after partial gastrectomy due to bile reflux."
+  }
  ],
  "related": [
   "Gastric cancer",
   "Peptic ulcer disease",
+  "Gastric perforation",
   "Dumping syndrome",
-  "Bile reflux gastritis",
-  "Stump cancer",
-  "Proton‑pump inhibitors",
-  "H. pylori eradication"
+  "Vitamin B12 deficiency",
+  "Anastomotic leak",
+  "Billroth I",
+  "Billroth II"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-05",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

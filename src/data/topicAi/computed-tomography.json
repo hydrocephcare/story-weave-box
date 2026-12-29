@@ -1,151 +1,484 @@
 {
  "medical": true,
+ "clinicalScope": "Computed tomography imaging for adult patients in East African low-resource hospitals",
  "title": "Computed Tomography in Clinical Practice",
  "subject": "Medicine",
- "summary": "CT provides cross‑sectional images that reveal anatomy and pathology not seen on plain radiographs. In low‑resource settings it guides urgent decisions when other modalities are unavailable.",
+ "summary": "A CT scan uses X-rays from many angles to make cross-sectional pictures of the body. It shows internal structures in slices that help doctors find injury or disease.",
  "aka": [
-  "CAT scan"
+  "CT scan",
+  "computerised tomography",
+  "computed axial tomography"
+ ],
+ "glance": [
+  {
+   "a": "Principle",
+   "b": "X-ray beams rotate around the patient and detectors measure attenuation."
+  },
+  {
+   "a": "Output",
+   "b": "Axial images displayed in Hounsfield units; bone is white, air is black."
+  },
+  {
+   "a": "Key use",
+   "b": "Detects bleeding, fractures, tumours and organ injury quickly."
+  },
+  {
+   "a": "Low-resource note",
+   "b": "Use when ultrasound and plain X-ray cannot answer the clinical question."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "CT uses rotating X‑ray beams and detectors to create axial images of the body, reconstructed into slices. It is ordered when detailed anatomy is needed beyond plain X‑ray.",
+   "h": "Definition and classification",
+   "p": "Computed tomography is an imaging method that combines rotating X-ray beams with computer processing to create cross-sectional images of the body. Images are measured in Hounsfield units, where water is zero and denser tissues are positive.",
    "b": [
-    "Provides 1‑5 mm slice thickness",
-    "Can be performed with or without intravenous contrast"
+    "Uses ionising radiation, unlike ultrasound or magnetic resonance imaging.",
+    "Produces axial slices that can be reconstructed into coronal and sagittal views.",
+    "Conventional CT gives good detail of bone, lung and soft tissue structures.",
+    "High-resolution CT uses thin slices to assess fine lung or pleural detail.",
+    "CT angiography visualises blood vessels after contrast material is given.",
+    "Dual-energy CT can characterise tissue composition and urate deposits."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "CT findings are graded by established radiologic scores (e.g., CT severity index for COVID‑19, Bosniak classification for renal cysts). Staging informs treatment urgency.",
+   "h": "Epidemiology",
+   "p": "CT use is increasing worldwide as hospitals obtain scanners, but availability remains limited in many East African low-resource centres. Patients who need CT are often referred from district hospitals to regional or national referral hospitals.",
    "b": [
-    "CT severity index ≥ 15 → high risk of respiratory failure",
-    "Bosniak III/IV → consider surgical excision"
+    "Most commonly used for trauma, stroke, cancer staging and abdominal emergencies.",
+    "Urban referral centres have greater CT access than rural district hospitals.",
+    "Emergency CT is often reserved for patients whose management may change.",
+    "Children and pregnant women are scanned only when benefit outweighs radiation risk.",
+    "No reliable figure is available for CT utilisation across Kenya and East Africa."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The indication for CT varies by organ. In East Africa the most common reasons are:",
+   "h": "Aetiology and risk factors",
+   "p": "CT itself is not a disease, so it has no aetiology; risk relates to radiation exposure and contrast reactions. Clinical risk factors determine whether a scan is justified.",
    "b": [
-    "Pulmonary infection or TB with cavitation",
-    "Abdominal pain from appendicitis, perforated ulcer, or intestinal obstruction",
-    "Head trauma from road‑traffic accidents",
-    "Suspected malaria‑related cerebral edema"
+    "Repeated CT scans increase cumulative ionising radiation dose over a lifetime.",
+    "Younger patients have longer life expectancy and greater radiation sensitivity.",
+    "Pregnancy requires justification because radiation may affect the fetus.",
+    "Intravenous contrast carries higher risk in severe kidney impairment or prior contrast reaction.",
+    "Allergy history, renal function and pregnancy status should be checked before contrast CT.",
+    "Clinical benefit must outweigh radiation risk for every requested scan."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients are usually symptomatic (fever, pain, altered consciousness) and require imaging to confirm or exclude serious pathology.",
+   "h": "Pathogenesis: how it develops",
+   "p": "This section does not apply because CT is an imaging technology, not a disease process. The following describes image formation rather than disease development.",
    "b": [
-    "Fever + cough → CT chest for TB or empyema",
-    "Acute abdomen → CT abdomen/pelvis for perforation",
-    "Head injury with GCS < 13 → CT brain for bleed"
+    "X-ray tube rotates around the patient while detectors record transmitted radiation.",
+    "Dense tissues attenuate X-rays more and appear white on the image.",
+    "Air attenuates little and appears black; soft tissue appears grey.",
+    "Computer reconstructs attenuation data into axial cross-sectional images.",
+    "Contrast material increases attenuation in blood vessels and perfused organs.",
+    "Window settings adjust display to highlight bone, lung, brain or soft tissue."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "CT is selected after bedside assessment and basic labs. When contrast is unavailable, non‑contrast scans still give valuable information.",
+   "h": "Pathology and organ changes",
+   "p": "Computed tomography uses X-rays to make cross-sectional images of the body. It shows organ structure, bleeding, masses, fluid collections and bone detail.",
+   "b": [
+    "X-ray beams rotate around the patient while detectors measure attenuation through tissues.",
+    "Dense bone appears white, air appears black, fluid and soft tissue appear grey.",
+    "Intravenous contrast highlights blood vessels and increases enhancement of vascular organs.",
+    "Organs commonly assessed include brain, lungs, liver, spleen, kidneys and bones.",
+    "Pathology appears as abnormal density, altered shape, disrupted architecture or unexpected fluid.",
+    "Repeated scans expose patients to ionising radiation, so use is justified by clinical need."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "CT itself causes no symptoms, but contrast may cause warmth or a metallic taste. Findings explain the patient's illness.",
+   "b": [
+    "Head CT may show bleeding, stroke, mass effect or hydrocephalus in a confused or injured patient.",
+    "Chest CT may show pneumonia, pulmonary embolism, lung mass or pleural fluid.",
+    "Abdominal CT may show appendicitis, bowel obstruction, abscess, stones or organ injury.",
+    "Spinal CT shows fractures, cord compression or vertebral collapse after trauma.",
+    "Renal CT shows stones, hydronephrosis, tumours or trauma.",
+    "Contrast reactions are rare but may include itching, rash or hypotension."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about allergy, kidney disease, pregnancy, diabetes and metformin use before contrast CT. Examine the patient for the problem being imaged.",
+   "b": [
+    "Confirm allergy history, especially prior reaction to iodinated contrast medium.",
+    "Check renal function because contrast can worsen kidney injury in susceptible patients.",
+    "Ask about pregnancy because radiation may harm the fetus.",
+    "Ask about metformin in diabetic patients because it may need to be withheld around contrast.",
+    "Examine the relevant system, such as abdomen for pain or neurology for head injury.",
+    "Document symptoms that match suspected CT findings, such as headache, haematuria or shortness of breath."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "CT is interpreted by comparing tissue density and enhancement with normal anatomy. Plain X-ray and ultrasound may be used first where CT is unavailable.",
    "t": [
     {
-     "a": "CT chest (non‑contrast)",
-     "b": "Detects cavitary TB, pneumothorax, or pleural effusion; a cavity with thick wall suggests TB."
+     "a": "Non-contrast CT head",
+     "b": "Answers whether there is acute bleeding, large stroke, mass or skull fracture. Blood appears white; early stroke may appear darker."
     },
     {
-     "a": "CT abdomen with IV contrast",
-     "b": "Answers if there is perforation, abscess, or vascular injury; extravasated contrast indicates leak."
+     "a": "Contrast CT abdomen",
+     "b": "Answers cause of abdominal pain, mass, abscess or organ injury. Enhancement helps distinguish viable from dead tissue."
     },
     {
-     "a": "CT head (non‑contrast)",
-     "b": "Identifies intracranial bleed, mass, or edema; hyperdense crescent = subdural hematoma."
+     "a": "CT pulmonary angiography",
+     "b": "Answers whether a pulmonary embolism is present. A filling defect in a pulmonary artery indicates clot."
     },
     {
-     "a": "CT when contrast unavailable",
-     "b": "Use non‑contrast to look for high‑density blood, calcifications, or air; if still inconclusive, arrange transfer."
+     "a": "CT urography",
+     "b": "Answers cause of haematuria, stones or urinary tract obstruction. Contrast excretion outlines the collecting system."
+    },
+    {
+     "a": "Erect chest X-ray",
+     "b": "Answers whether free air under the diaphragm suggests perforated hollow viscus. Air appears as a dark crescent under the diaphragm."
+    },
+    {
+     "a": "Ultrasound",
+     "b": "Answers fluid presence, gallstones or kidney dilation when CT is unavailable. It uses sound waves and has no radiation."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "CT itself can cause contrast nephropathy and radiation injury; recognise when the benefit outweighs risk.",
+   "h": "Differential diagnosis",
+   "p": "CT uses X-rays to make cross-sectional body images. It helps distinguish causes of similar symptoms such as abdominal pain, headache, or trauma.",
    "b": [
-    "Acute kidney injury before IV contrast → avoid contrast",
-    "Pregnancy → use non‑contrast or defer unless life‑threatening",
-    "Allergy to iodinated contrast → pre‑medicate or use non‑contrast"
+    "Appendicitis versus mesenteric adenitis in right lower quadrant pain.",
+    "Intracranial haemorrhage versus ischaemic stroke in acute headache.",
+    "Pulmonary embolism versus pneumonia in chest pain and hypoxia.",
+    "Solid abdominal mass versus simple cyst on contrast CT.",
+    "Bowel obstruction versus ileus using dilated loops and air levels.",
+    "Renal stone versus urinary tract infection in flank pain."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause identified on CT, then provide supportive care. Choose drugs that address the pathology without worsening imaging findings.",
+   "h": "Severity and staging",
+   "p": "CT findings grade injury or disease extent and guide treatment urgency. Staging uses size, spread, and involvement of nearby structures.",
    "b": [
-    "TB cavity → start standard anti‑TB regimen; avoid steroids unless massive airway obstruction",
-    "Perforated ulcer → IV antibiotics (e.g., ceftriaxone) and surgical consult; avoid NSAIDs",
-    "Intracranial bleed → reverse coagulopathy, control blood pressure; avoid anticoagulants"
+    "Liver laceration graded by depth and involvement of vessels.",
+    "Solid tumour staged by size, nodal spread, and distant metastases.",
+    "Pulmonary embolism sized by clot burden in main or segmental arteries.",
+    "Intracranial bleed sized by volume and midline shift.",
+    "Bowel obstruction severity by degree of dilation and transition point.",
+    "Renal trauma staged by collecting system involvement and urine leak."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Repeat CT only when clinical change occurs; use ultrasound or plain X‑ray for routine monitoring to limit radiation.",
+   "h": "Management, step by step",
+   "p": "Confirm the clinical question before scanning and check kidney function if contrast is planned. Use non-contrast or contrast CT based on the suspected condition.",
    "b": [
-    "Post‑TB: repeat CT at 6 months if symptoms persist",
-    "After abdominal surgery: ultrasound for fluid collections",
-    "Low‑dose CT for lung cancer screening in high‑risk smokers"
+    "Assess airway, breathing, circulation before moving an unstable patient to CT.",
+    "Check creatinine and allergy history before intravenous contrast.",
+    "Choose non-contrast CT for acute headache or suspected renal stone.",
+    "Use portal venous phase contrast for abdominal trauma or tumour staging.",
+    "Report findings with a structured description and recommended next step.",
+    "Correlate CT results with examination and laboratory findings before acting."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "CT is frequently mixed up with MRI or plain radiography.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Intravenous iodinated contrast improves vessel and organ visibility. It is not a treatment drug but carries specific risks that must be managed.",
    "b": [
-    "MRI gives better soft‑tissue contrast but is less available",
-    "Chest X‑ray is quicker but misses early parenchymal disease"
+    "Iodine-based contrast increases X-ray attenuation in blood vessels and organs.",
+    "Contrast is given intravenously and eliminated mainly by the kidneys.",
+    "Major adverse effect is contrast-induced nephropathy in at-risk patients.",
+    "Avoid in severe kidney failure unless benefit outweighs risk.",
+    "Screen for prior contrast reaction and asthma before administration.",
+    "Monitor urine output and renal function after contrast in high-risk patients."
+   ],
+   "t": [
+    {
+     "a": "Serum creatinine before contrast",
+     "b": "Estimates kidney function and contrast nephropathy risk."
+    },
+    {
+     "a": "Non-contrast CT head",
+     "b": "Detects acute blood without needing contrast."
+    },
+    {
+     "a": "Contrast CT abdomen",
+     "b": "Shows organ perfusion and helps stage tumours."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls are common in low‑resource settings.",
+   "h": "Complications and red flags",
+   "p": "CT uses ionising radiation and often intravenous contrast. Both can harm patients if not checked before the scan.",
    "b": [
-    "Non‑contrast CT may miss small bowel ischemia; consider clinical signs",
-    "Contrast enhancement can be absent in renal failure, mimicking non‑vascular lesions"
+    "Contrast may cause kidney injury, especially with existing kidney disease or dehydration; check kidney function first.",
+    "Contrast allergy can cause rash, wheeze, low blood pressure or anaphylaxis; have resuscitation ready.",
+    "Radiation exposure carries a small long-term cancer risk; use CT only when it changes management.",
+    "Sedation in children can cause breathing problems; monitor oxygen and airway throughout.",
+    "Red flags after contrast: facial swelling, breathing difficulty, widespread rash or collapse; treat immediately.",
+    "Red flags after scan: worsening pain, neurological decline or uncontrolled bleeding need urgent review."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Some patients need altered CT planning or extra precautions because of age, pregnancy, illness or immune status.",
+   "b": [
+    "Pregnancy: avoid CT of the abdomen or pelvis unless essential; shield the pelvis and use ultrasound or MRI when possible.",
+    "Breastfeeding: CT contrast is generally considered compatible; discuss any local pause policy with the radiology team.",
+    "Newborns and children: use lowest radiation dose and child-specific settings; sedation may be needed to keep still.",
+    "Older people: assess kidney function and hydration before contrast; they are more prone to contrast kidney injury.",
+    "Kidney disease: check creatinine and estimate glomerular filtration rate; use hydration and the lowest necessary contrast volume.",
+    "Liver disease: CT helps detect masses, bleeding or fluid; contrast interpretation may be altered by poor liver function.",
+    "HIV: CT may show opportunistic infections or cancers; immune status guides the likely findings and urgency."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "CT itself does not prevent disease, but appropriate use prevents harm and guides treatment that improves outcomes.",
+   "b": [
+    "Primary prevention: limit unnecessary CT scans and use ultrasound or plain X-ray when they answer the question.",
+    "Secondary prevention: follow-up CT after trauma, cancer treatment or infection to detect recurrence or complications early.",
+    "Tertiary prevention: use CT results to plan surgery, drainage or cancer therapy and reduce long-term disability.",
+    "Vaccination: not applicable to CT; vaccination prevents infections that might otherwise need CT for diagnosis.",
+    "Screening: CT screening is not routine in low-resource settings except in specific high-risk programmes.",
+    "Public health: train staff in justification, optimisation and dose reduction; keep records of radiation exposure where possible.",
+    "Prognosis depends on the underlying condition found on CT, not on the scan itself; early treatment improves outcomes."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of consciousness with suspected intracranial bleed",
-  "Severe abdominal pain with signs of peritonitis",
-  "High‑grade fever with respiratory distress and possible empyema"
+  "Sudden severe chest pain with shortness of breath",
+  "New confusion or reduced consciousness",
+  "Sudden weakness or numbness on one side",
+  "Severe abdominal pain with vomiting or blood loss",
+  "Head injury with loss of consciousness or repeated vomiting",
+  "Sudden loss of vision or speech",
+  "Difficulty breathing with bluish lips or face"
  ],
  "faq": [
   {
-   "q": "Can CT replace X‑ray in diagnosing TB?",
-   "a": "CT is more sensitive for cavitation and mediastinal nodes, but X‑ray remains first line where CT is unavailable."
+   "q": "What is a CT scan?",
+   "a": "A CT scan uses X-rays and a computer to make detailed cross-sectional pictures of the body."
   },
   {
-   "q": "Is contrast always needed for abdominal CT?",
-   "a": "Contrast improves detection of leak and vascular injury; if contraindicated, non‑contrast can still identify perforation by free air."
+   "q": "Is CT safe?",
+   "a": "It uses ionising radiation, so it is done only when the expected benefit outweighs the small risk."
   },
   {
-   "q": "What is the safest way to limit radiation in children?",
-   "a": "Use low‑dose protocols, limit scanned area, and consider ultrasound first when feasible."
+   "q": "How is it different from an X-ray?",
+   "a": "Plain X-ray gives one shadow picture; CT gives many slice images that show internal structures in more detail."
   }
  ],
  "exam": [
-  "A 30‑year‑old man with HIV presents with chronic cough and weight loss – which imaging modality best confirms pulmonary TB and why — CT chest shows cavitary lesions with thick walls, more sensitive than X‑ray for early disease.",
-  "A child with head injury and GCS = 12 is unstable – what is your next step and what CT finding would change management — Perform non‑contrast CT; a subdural hematoma >10 mm thickness mandates neurosurgical evacuation.",
-  "A patient with acute abdomen and raised urea is allergic to iodinated contrast – how would you still obtain useful imaging — Use non‑contrast CT to look for free air and fluid; if still equivocal, arrange ultrasound or transfer for MRI.",
-  "You see a peripheral lung nodule on CT in a non‑smoker; what are the key features that differentiate benign from malignant — Smooth borders, <6 mm size, and calcification suggest benign; spiculated margins and growth on follow‑up suggest malignancy.",
-  "During a CT scan for suspected perforated ulcer, the radiologist reports ‘no contrast extravasation’ but the patient remains febrile — What else should you consider and how to act — Look for retroperitoneal air on plain film; start broad‑spectrum antibiotics and surgical review.",
-  "A pregnant woman in her second trimester needs imaging for suspected appendicitis — which modality is preferred and why — Ultrasound first; if inconclusive, low‑dose non‑contrast CT is acceptable because fetal radiation dose is below harmful thresholds.",
-  "Explain why high‑resolution CT (HRCT) is preferred over conventional CT for evaluating asbestosis — HRCT visualises interlobular septal thickening and honeycombing with thin slices, increasing sensitivity for early disease.",
-  "A patient with renal failure requires CT for trauma — how do you modify the study to avoid worsening kidney function — Perform non‑contrast CT; if vascular injury is suspected, use low‑osmolar contrast with pre‑hydration and monitor creatinine."
+  "When is CT preferred over plain chest X-ray? — CT shows lung parenchyma, pleural thickening, and early silicotic nodulation better than chest radiograph and defines extent of disease.",
+  "What does erect chest X-ray add in acute abdomen? — It checks for free gas under the diaphragm suggesting perforated viscus.",
+  "Why use high-resolution CT in asbestos exposure? — HRCT improves detection of asbestosis compared with conventional CT.",
+  "What is CT useful for in complex fractures? — It gives 3-D detail of fracture lines and helps classify AO/OTA patterns for spinal and articular injuries.",
+  "When is brain CT indicated after birth injury? — Later in meconium aspiration syndrome when the infant is stable and the neurologic examination is abnormal.",
+  "What does contrast CT abdomen and pelvis show? — Cross-sectional anatomy and pathology not seen on plain radiographs, including structural causes in the urinary tract.",
+  "How does CT help in chronic cough? — It delineates underlying structural causes such as endobronchial masses or extrinsic compression.",
+  "What is a key limitation in low-resource hospitals? — CT availability may be limited, so ultrasound and plain X-ray are often first-line.",
+  "What should be checked before contrast CT? — Renal function and allergy history to reduce risk of contrast reaction.",
+  "Why avoid unnecessary CT in children? — Children are more radiosensitive; use ultrasound or MRI when appropriate.",
+  "What does CT show in silicosis? — Presence and extent of nodulation and early conglomeration better than chest radiograph.",
+  "When is CT used in pre-operative planning? — To map anatomy and pathology precisely before surgery."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with prior asbestos exposure has suspected pleural thickening. Which imaging modality is most sensitive for detecting pleural thickening?",
+   "o": [
+    "Erect chest X-ray",
+    "Ultrasound",
+    "Conventional CT",
+    "High-resolution CT",
+    "MRI"
+   ],
+   "a": 2,
+   "e": "Conventional CT is more sensitive than chest X-ray or ultrasound for pleural thickening; HRCT is preferred for asbestosis, not pleural thickening."
+  },
+  {
+   "q": "A worker with silica exposure has suspected silicosis. Which statement best compares CT with chest radiography?",
+   "o": [
+    "CT is less sensitive",
+    "CT is equivalent",
+    "CT better assesses nodule extent and early conglomeration",
+    "CT only detects cavitation",
+    "CT cannot detect nodules"
+   ],
+   "a": 2,
+   "e": "CT is superior to chest radiography for assessing presence, extent of silicotic nodules, and early conglomeration."
+  },
+  {
+   "q": "In stable meconium aspiration syndrome with an abnormal neurologic examination, which brain imaging studies are indicated?",
+   "o": [
+    "CT only",
+    "MRI only",
+    "MRI, CT, or cranial ultrasonography",
+    "X-ray only",
+    "No imaging"
+   ],
+   "a": 2,
+   "e": "MRI, CT, or cranial ultrasonography may be used; cranial ultrasound is often most practical at the bedside."
+  },
+  {
+   "q": "For complex articular and spinal fractures, what is the main advantage of CT?",
+   "o": [
+    "Cheaper than X-ray",
+    "No radiation",
+    "Provides 3-D detail of fracture lines and helps classify AO/OTA patterns",
+    "Better for ligament injury",
+    "Replaces clinical examination"
+   ],
+   "a": 2,
+   "e": "CT gives detailed 3-D fracture anatomy and supports AO/OTA classification; MRI is better for ligament assessment."
+  },
+  {
+   "q": "A patient has haematuria and suspected renal tract pathology. What does CT abdomen and pelvis with intravenous contrast provide?",
+   "o": [
+    "Only kidney size",
+    "Cross-sectional images revealing anatomy and pathology not seen on plain radiographs",
+    "Only urinary collecting system detail",
+    "No added value over ultrasound",
+    "Only bone detail"
+   ],
+   "a": 1,
+   "e": "Contrast CT abdomen and pelvis shows cross-sectional anatomy and pathology missed on plain radiographs."
+  },
+  {
+   "q": "Which plain film is used to check for free intraperitoneal gas?",
+   "o": [
+    "Abdominal ultrasound",
+    "Erect chest X-ray",
+    "CT abdomen",
+    "Lateral skull X-ray",
+    "Kidney-ureter-bladder X-ray"
+   ],
+   "a": 1,
+   "e": "An erect chest X-ray detects subdiaphragmatic free air; CT is more sensitive but not the initial check described."
+  },
+  {
+   "q": "A 45-year-old man with long-term asbestos exposure presents with progressive dyspnoea. Which CT finding best supports asbestosis?",
+   "o": [
+    "Pleural plaques only",
+    "Reticular opacities in the lower lung zones",
+    "Central cavitation",
+    "Upper lobe fibrosis",
+    "Hilar lymphadenopathy"
+   ],
+   "a": 1,
+   "e": "Asbestosis typically shows basal reticular opacities on HRCT. Pleural plaques indicate exposure but not asbestosis. Cavitation, upper lobe fibrosis and hilar lymphadenopathy are not typical."
+  },
+  {
+   "q": "A 30-year-old miner with silica exposure has cough and dyspnoea. Why is CT preferred over chest radiograph for silicosis?",
+   "o": [
+    "It is cheaper",
+    "It detects nodules and early conglomeration better",
+    "It measures lung function",
+    "It replaces sputum testing",
+    "It has no radiation"
+   ],
+   "a": 1,
+   "e": "CT is more sensitive than radiography for silicotic nodules and early conglomeration. It does not measure lung function or replace microbiology, and it uses radiation."
+  },
+  {
+   "q": "A newborn with meconium aspiration syndrome develops abnormal tone and poor feeding. Which brain imaging is indicated once stable?",
+   "o": [
+    "Skull X-ray",
+    "MRI or CT or cranial ultrasound",
+    "Echocardiogram",
+    "Abdominal ultrasound",
+    "No imaging"
+   ],
+   "a": 1,
+   "e": "Abnormal neurology in stable MAS warrants brain imaging such as MRI, CT or cranial ultrasound. Skull X-ray, echocardiogram and abdominal ultrasound do not assess brain injury."
+  },
+  {
+   "q": "A patient has a complex articular fracture after a fall. What is the main role of CT?",
+   "o": [
+    "To measure bone density",
+    "To show 3-D fracture lines and AO/OTA pattern",
+    "To assess nerve conduction",
+    "To replace surgical fixation",
+    "To test joint stability clinically"
+   ],
+   "a": 1,
+   "e": "CT provides 3-D detail of fracture lines and helps classify AO/OTA patterns for operative planning. It does not measure density, test nerves or replace fixation."
+  },
+  {
+   "q": "A patient with haematuria needs evaluation of a suspected renal mass. Which CT is most appropriate?",
+   "o": [
+    "Non-contrast CT head",
+    "CT abdomen and pelvis with intravenous contrast",
+    "Chest X-ray",
+    "Ultrasound only",
+    "MRI spine"
+   ],
+   "a": 1,
+   "e": "CT abdomen and pelvis with intravenous contrast delineates renal anatomy and masses. Non-contrast head CT, chest X-ray and MRI spine do not evaluate the kidney adequately."
+  },
+  {
+   "q": "A patient with suspected perforated viscus is too unstable for CT. What is the initial bedside test for free intraperitoneal gas?",
+   "o": [
+    "Abdominal ultrasound",
+    "Erect chest X-ray",
+    "CT abdomen",
+    "Diagnostic peritoneal lavage",
+    "Barium enema"
+   ],
+   "a": 1,
+   "e": "An erect chest X-ray can show free subdiaphragmatic gas. CT is more sensitive but not suitable if unstable. Barium enema is contraindicated in suspected perforation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What advantage does high‑resolution CT (HRCT) have over plain chest radiography in detecting asbestos‑related lung disease?",
+   "marks": 5,
+   "answer": "HRCT visualises interstitial fibrosis, honey‑comb change and pleural plaques with greater sensitivity; it detects early asbestosis and subtle pleural thickening that may be invisible on a plain film."
+  },
+  {
+   "q": "When is an erect chest X‑ray preferred to CT in evaluating acute abdominal pain?",
+   "marks": 5,
+   "answer": "An erect chest X‑ray is used first to look for free intraperitoneal gas under the diaphragm, a rapid bedside sign of perforated viscus when CT is unavailable or delayed."
+  },
+  {
+   "q": "List three trauma scenarios where CT is the imaging modality of choice in low‑resource hospitals and why.",
+   "marks": 5,
+   "answer": "1. Suspected complex articular fracture – CT shows fracture lines in three dimensions for AO/OTA classification. 2. Spinal injury – CT delineates vertebral body disruption and canal compromise. 3. Head injury with altered consciousness – CT rapidly identifies intracranial haemorrhage, skull fracture or mass effect when MRI is not feasible."
+  },
+  {
+   "q": "What key CT finding suggests early silicosis before radiographic nodules appear?",
+   "marks": 5,
+   "answer": "CT reveals small (<5 mm) ground‑glass opacities and scattered low‑density nodules in the upper lobes, often with subtle conglomeration, preceding visible silicotic nodules on plain film."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the role of computed tomography in the diagnosis and management of thoracic trauma in low‑resource settings, covering indications, technique, interpretation, benefits, limitations and potential complications.",
+   "marks": 20,
+   "answer": "**Indications (5 marks)** CT is indicated for suspected rib fractures with underlying pulmonary injury, flail chest, mediastinal air, vascular injury, spinal involvement and when plain radiographs are inconclusive. **Technique (4 marks)** A multidetector CT with thin (1 mm) axial slices, reconstructed in lung and mediastinal windows, is performed; intravenous contrast is added if vascular injury or active bleeding is suspected. **Interpretation (5 marks)** Key findings include displaced rib fractures, pulmonary contusion (ground‑glass opacity), pneumothorax, haemothorax, mediastinal widening, aortic injury (intimal flap, pseudo‑aneurysm) and spinal fractures. 3‑D reconstructions aid surgical planning. **Benefits (3 marks)** CT provides rapid, comprehensive anatomic detail, detects injuries missed on X‑ray, guides operative versus conservative management and reduces missed life‑threatening lesions. **Limitations (2 marks)** Limited scanner availability, need for electricity and maintenance, radiation exposure, and contrast‑related nephrotoxicity in patients with renal impairment. **Complications (1 mark)** Potential contrast allergic reaction, contrast‑induced nephropathy, and radiation‑induced skin injury with repeated scans."
+  },
+  {
+   "q": "Discuss how computed tomography is used to evaluate occupational lung diseases such as asbestosis and silicosis, including pathophysiology, imaging features, grading, role of HRCT, and impact on patient management in low‑resource environments.",
+   "marks": 20,
+   "answer": "**Pathophysiology (4 marks)** Inhaled asbestos fibres cause pleural fibrosis and interstitial collagen deposition; silica particles trigger macrophage activation, leading to nodular fibrosis and progressive massive fibrosis. **Imaging Features (5 marks)** Asbestosis: HRCT shows subpleural reticulation, honey‑comb change, and lower‑lobe predominant fibrosis; pleural plaques appear as focal, calcified, thickened pleura. Silicosis: CT displays small upper‑lobe nodules, conglomerate masses, and progressive massive fibrosis with traction bronchiectasis. **Grading (3 marks)** CT severity is graded by extent of fibrosis (mild <25 % lung involvement, moderate 25‑50 %, severe >50 %) and by number/size of nodules or plaques, guiding prognosis. **Role of HRCT (4 marks)** HRCT provides high‑resolution lung parenchymal detail, detecting early disease before chest X‑ray changes; it differentiates asbestosis from other interstitial lung diseases and quantifies pleural thickening. **Impact on Management (4 marks)** Early detection allows cessation of exposure, initiation of pulmonary rehabilitation, and monitoring for complications such as mesothelioma. In low‑resource hospitals, CT findings prioritize referral for specialist care, justify use of limited bronchoscopy or biopsy, and support compensation claims."
+  }
  ],
  "related": [
-  "Chest X‑ray",
-  "Magnetic Resonance Imaging",
+  "Plain radiography",
   "Ultrasound",
-  "Radiation safety",
-  "Contrast nephropathy"
+  "Magnetic resonance imaging",
+  "Contrast reactions",
+  "Radiation protection",
+  "Pleural disease",
+  "Silicosis",
+  "Abdominal trauma"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-05",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

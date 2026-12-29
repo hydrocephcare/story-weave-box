@@ -1,193 +1,489 @@
 {
  "medical": true,
- "title": "Oesophageal Atresia",
+ "clinicalScope": "Oesophageal atresia with tracheo-oesophageal fistula in newborns in East African hospitals",
+ "title": "Oesophageal Atresia Surgery",
  "subject": "Surgery",
- "summary": "A congenital interruption of the oesophagus, usually with a tracheo‑oesophageal fistula, presenting in the newborn with drooling, choking and inability to swallow. Early recognition and surgical repair are life‑saving.",
+ "summary": "A baby is born with a gullet that ends in a blind pouch, often joined to the windpipe, so milk cannot reach the stomach and may enter the lungs. Technically, oesophageal atresia is a congenital interruption of oesophageal continuity, usually with a tracheo-oesophageal fistula, causing drooling, choking and respiratory distress at first feeds.",
  "aka": [
-  "Oesophageal atresia with tracheo‑oesophageal fistula"
+  "Oesophageal atresia with tracheo-oesophageal fistula"
+ ],
+ "glance": [
+  {
+   "a": "Entity",
+   "b": "Congenital blind-ended upper oesophagus, usually with distal tracheo-oesophageal fistula"
+  },
+  {
+   "a": "Presentation",
+   "b": "Excessive drooling, choking, cyanosis and frothing at the first feed in a newborn"
+  },
+  {
+   "a": "Diagnosis",
+   "b": "Inability to pass a nasogastric tube, confirmed by coiled tube in the upper pouch on X-ray"
+  },
+  {
+   "a": "Treatment",
+   "b": "Early surgical ligation of the fistula and primary anastomosis of the oesophagus"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Oesophageal atresia (OA) is a failure of the oesophagus to form a continuous tube. Most cases (≈85–90%) are type C: proximal blind pouch with a distal tracheo‑oesophageal fistula (TOF).",
+   "h": "Definition and classification",
+   "p": "Oesophageal atresia is a congenital interruption of the oesophagus, most often with a tracheo-oesophageal fistula connecting the oesophagus to the trachea.",
    "b": [
-    "Blind upper pouch",
-    "Distal fistula to trachea"
+    "Type A: atresia without fistula, both pouches end blindly, about 10 percent of cases.",
+    "Type C: atresia with distal tracheo-oesophageal fistula, the commonest form, about 85 to 90 percent.",
+    "Type B: atresia with proximal fistula only, rare.",
+    "Type D: atresia with both proximal and distal fistulas, very rare.",
+    "H-type fistula: tracheo-oesophageal connection without atresia, rare.",
+    "Classification guides surgical approach and predicts associated anomalies."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Oesophageal atresia occurs in newborns worldwide and is usually apparent immediately after birth.",
+   "b": [
+    "Affects newborns of both sexes, usually presenting in the first hours of life.",
+    "More common in babies born to mothers with diabetes mellitus.",
+    "Often associated with other congenital anomalies, especially cardiac and vertebral defects.",
+    "Seen in referral hospitals across Kenya and East Africa, often after delayed presentation.",
+    "Exact local incidence is not reliably documented; figures vary by centre.",
+    "Low-resource settings face delayed diagnosis and limited neonatal surgical care."
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The upper oesophageal pouch ends blindly in the upper mediastinum, while the distal segment usually arises from the trachea.",
+   "b": [
+    "Upper pouch lies in the posterior mediastinum, behind the trachea and in front of the spine.",
+    "Distal fistula commonly joins the trachea near the carina or right main bronchus.",
+    "Oesophageal blood supply comes from the oesophageal branches of the aorta and thyroid arteries.",
+    "Recurrent laryngeal nerves run in the tracheo-oesophageal groove and are at risk during dissection.",
+    "Azygos vein arches over the right main bronchus and may be divided for access.",
+    "Key landmarks are the carina, aortic arch and the blind upper pouch."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Oesophageal atresia results from abnormal separation of the primitive foregut into trachea and oesophagus during embryogenesis.",
+   "b": [
+    "Failure of the tracheo-oesophageal septum to form normally during the fourth week of development.",
+    "Maternal diabetes mellitus is a recognised maternal risk factor.",
+    "Often part of the VACTERL association: vertebral, anal, cardiac, tracheo-oesophageal, renal and limb anomalies.",
+    "Genetic syndromes and chromosomal abnormalities may be associated.",
+    "Most cases occur sporadically without a clear family history.",
+    "Environmental causes are not firmly established."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Failure of the tracheoesophageal septum to separate the foregut leaves a blind upper oesophageal pouch and often a distal tracheo-oesophageal fistula. Saliva cannot reach the stomach and feeds enter the airway, causing aspiration and respiratory distress.",
+   "b": [
+    "Foregut fails to divide into trachea and oesophagus during the fourth week of embryonic development.",
+    "Upper oesophagus ends in a blind pouch while the distal segment often connects to the trachea.",
+    "Polyhydramnios develops because the fetus cannot swallow amniotic fluid.",
+    "Newborn drools and chokes as saliva overflows the blind pouch.",
+    "Milk regurgitates and enters the lungs through the fistula, causing coughing and cyanosis.",
+    "Aspiration pneumonitis and abdominal distension follow air passage through the fistula into the stomach."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The oesophagus shows a congenital interruption, most often with the proximal segment ending blindly and the distal segment arising from the trachea. Associated organs may include the heart, spine, anus and kidneys.",
+   "b": [
+    "Gross: upper oesophageal pouch is blind-ended and the distal segment may connect to the trachea.",
+    "Microscopic: oesophageal mucosa is present but continuity is lost at the atresia site.",
+    "Trachea may have an abnormal opening communicating with the distal oesophagus.",
+    "Stomach can be distended with air passed through a distal tracheo-oesophageal fistula.",
+    "Heart defects, vertebral anomalies, imperforate anus and renal anomalies may coexist.",
+    "Lungs show aspiration changes such as inflammation and infection from swallowed feeds."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "A newborn with oesophageal atresia cannot swallow saliva or feeds and develops immediate feeding and breathing problems. Drooling, choking, coughing and cyanosis appear at the first feed.",
+   "b": [
+    "Excessive drooling from inability to swallow saliva.",
+    "Choking, coughing and cyanosis immediately after starting feeds.",
+    "Frothy bubbles at the mouth and nose.",
+    "Respiratory distress with tachypnoea and recurrent aspiration pneumonia.",
+    "Abdominal distension when air passes through a distal fistula into the stomach.",
+    "Polyhydramnios may be noted antenatally because fetal swallowing is absent."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about antenatal polyhydramnios, feeding difficulty, choking and respiratory distress at birth. Examine for drooling, frothing, cyanosis, respiratory distress and associated anomalies.",
+   "b": [
+    "Maternal history: polyhydramnios on ultrasound suggests impaired fetal swallowing.",
+    "Birth history: immediate choking and coughing with the first feed is typical.",
+    "Feeding history: inability to feed with recurrent regurgitation and cyanotic episodes.",
+    "Examination: profuse salivation and froth at the mouth and nose.",
+    "Respiratory examination: tachypnoea, retractions, wheeze and reduced air entry from aspiration.",
+    "Abdominal examination: distension suggests air entering the stomach through a distal fistula.",
+    "Check for associated anomalies: heart murmur, spinal curvature, imperforate anus and abnormal kidneys."
    ],
    "t": [
     {
-     "a": "Neonatal exam",
-     "b": "Look for drooling, choking, cyanosis on feeding – indicates aspiration risk"
+     "a": "Pass a soft catheter through the nose or mouth",
+     "b": "It stops at the blind pouch, usually 10 to 12 centimetres from the lips, confirming oesophageal atresia."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Shows a dilated proximal oesophageal pouch and a gasless abdomen if no distal fistula; a double‑bubble sign suggests OA without TOF"
+     "a": "Chest and abdominal X-ray",
+     "b": "Shows the coiled catheter in the upper pouch and gas in the stomach if a distal fistula is present."
     }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Initial work‑up confirms the anatomical type and screens for associated anomalies. Imaging guides surgical planning.",
+   "b": [
+    "Chest X‑ray with nasogastric tube shows tube coiled in upper pouch, indicating atresia.",
+    "Contrast oesophagram delineates blind pouch and distal fistula location, confirming Gross type.",
+    "Echocardiogram screens for congenital heart disease, present in up to 50% of cases.",
+    "Renal ultrasound detects renal anomalies, part of VACTERL association.",
+    "Blood gas assesses respiratory status; metabolic acidosis may reflect aspiration.",
+    "Abdominal ultrasound checks for duodenal atresia or other gastrointestinal anomalies."
+   ],
+   "t": [
+    {
+     "a": "Chest X‑ray with NG tube",
+     "b": "Answers tube position; coiled tube in upper mediastinum confirms atresia."
+    },
+    {
+     "a": "Contrast oesophagram",
+     "b": "Answers anatomy of oesophagus and fistula; contrast passing to trachea confirms distal TEF."
+    },
+    {
+     "a": "Echocardiogram",
+     "b": "Answers presence of cardiac defects; any structural abnormality requires cardiology input."
+    },
+    {
+     "a": "Renal ultrasound",
+     "b": "Answers renal morphology; detects hydronephrosis or agenesis associated with VACTERL."
+    },
+    {
+     "a": "Blood gas analysis",
+     "b": "Answers acid‑base status; metabolic acidosis suggests aspiration or sepsis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Conditions that mimic feeding difficulty and drooling in the newborn must be considered.",
+   "b": [
+    "Pure esophageal atresia without fistula presents with absent gastric bubble on X‑ray.",
+    "Tracheoesophageal fistula without atresia allows air entry, causing coughing during feeds.",
+    "Laryngeal cleft causes aspiration and stridor, distinguished by flexible laryngoscopy.",
+    "Severe gastro‑oesophageal reflux presents with vomiting but retains gastric bubble.",
+    "Congenital diaphragmatic hernia can cause respiratory distress and nasogastric coil in chest.",
+    "Ankyloglossia limits oral intake but does not cause radiographic tube coiling."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Classification is based on fistula type (A–E). Type C is most common and carries the highest mortality if untreated. Severity is judged by associated anomalies and respiratory compromise.",
+   "p": "Severity is graded by anatomical type and presence of associated anomalies, guiding urgency of repair.",
    "b": [
-    "Type A: proximal pouch only",
-    "Type B: distal pouch only",
-    "Type C: proximal pouch + distal TOF",
-    "Type D: proximal pouch + proximal TOF",
-    "Type E: proximal pouch + distal TOF + proximal TOF"
+    "Gross type C (proximal atresia with distal TEF) is most common and requires prompt surgery within 24‑48 h.",
+    "Type A (isolated atresia) may allow delayed repair if respiratory status stable.",
+    "Presence of major cardiac defect (e.g., VSD) raises peri‑operative risk and may postpone repair.",
+    "Long gap (>3 cm) between pouch and distal segment predicts need for staged repair or traction.",
+    "Associated VACTERL anomalies increase morbidity and dictate multidisciplinary follow‑up.",
+    "Low birth weight (<2 kg) heightens surgical risk, often delaying definitive closure."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Exact etiology unknown; multifactorial with genetic and environmental contributors. In low‑resource settings, maternal infections (e.g., rubella), malnutrition, and teratogenic drugs increase risk.",
+   "h": "Management, step by step",
+   "p": "Management combines stabilisation, prevention of aspiration, and definitive surgical repair, adapted to low‑resource settings.",
    "b": [
-    "Genetic syndromes (e.g., VACTERL)",
-    "Maternal diabetes",
-    "Teratogens (e.g., thalidomide)",
-    "Infections (rubella, CMV)"
+    "Place a soft silastic nasogastric tube in upper pouch; keep suction to prevent pooling.",
+    "Administer intravenous fluids and electrolytes; monitor for dehydration and acidosis.",
+    "If polyhydramnios present, anticipate respiratory distress at birth and provide gentle ventilation.",
+    "Perform surgical repair (right thoracotomy) within first two days for type C lesions.",
+    "For long‑gap atresia, use traction techniques or delayed primary anastomosis when feasible.",
+    "Post‑operative care includes gradual feeds, monitor for anastomotic leak, and schedule cardiac/renal follow‑up."
+   ]
+  },
+  {
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Oesophageal atresia is a congenital blind upper oesophageal pouch, usually with a tracheo-oesophageal fistula. Surgery separates the fistula and joins the oesophagus so the baby can swallow safely.",
+   "b": [
+    "Indication: confirmed oesophageal atresia with or without tracheo-oesophageal fistula in a stable newborn.",
+    "Option: primary anastomosis when the gap between oesophageal ends is small.",
+    "Option: staged repair with gastrostomy and later anastomosis when the gap is long or the baby is unstable.",
+    "Main steps: divide the fistula, close the tracheal defect, mobilise both oesophageal ends and suture them together.",
+    "Structures at risk: recurrent laryngeal nerve, trachea, aorta and the distal oesophageal blood supply.",
+    "Aftercare: nursed nil by mouth, chest drain in place, feeds started through the repair only after a contrast study shows no leak."
    ],
    "t": [
     {
-     "a": "Ultrasound",
-     "b": "Detects polyhydramnios and fetal swallowing absence – early clue to OA"
+     "a": "Contrast swallow after repair",
+     "b": "Answers whether the anastomosis is leaking; contrast outside the oesophagus means a leak."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Newborns present with excessive drooling, choking on feeds, cyanosis, and respiratory distress. Failure to pass a nasogastric tube beyond 10–15 cm is a key bedside sign.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support anaesthesia and treat reflux after repair; none corrects the anatomical defect.",
    "b": [
-    "Drooling",
-    "Choking on feeds",
-    "Cyanosis",
-    "Respiratory distress"
+    "Atropine: blocks muscarinic receptors to reduce secretions; given before anaesthesia.",
+    "Propofol: intravenous anaesthetic that acts on GABA receptors for rapid induction.",
+    "Suxamethonium: depolarising muscle relaxant causing brief paralysis for intubation.",
+    "Omeprazole: proton pump inhibitor that blocks gastric acid secretion to protect the anastomosis.",
+    "Monitor: heart rate after atropine, oxygen during anaesthesia, and signs of reflux or feeding intolerance."
    ],
    "t": [
     {
-     "a": "Nasogastric tube insertion",
-     "b": "If it stops at 10–15 cm, suspect OA; if it passes into stomach, rule out OA"
+     "a": "Proton pump inhibitor",
+     "b": "Reduces acid exposure at the repair site; lack of symptom improvement suggests ongoing reflux or stricture."
     }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are limited in low‑resource settings; focus on clinical exam and plain radiography.",
-   "t": [
-    {
-     "a": "Plain chest X‑ray",
-     "b": "Shows air in proximal pouch and absence of gas in abdomen if no distal fistula; double‑bubble sign in OA without TOF"
-    },
-    {
-     "a": "Neonatal ultrasound",
-     "b": "Can identify polyhydramnios and rule out other abdominal anomalies"
-    },
-    {
-     "a": "Blood gas",
-     "b": "Assess for hypoxia and hypercapnia due to aspiration"
-    }
+   "h": "Complications and red flags",
+   "p": "Leakage at the join and narrowing of the oesophagus are the main problems after repair.",
+   "b": [
+    "Anastomotic leak: saliva or feed escapes into the chest, causing infection and respiratory distress.",
+    "Anastomotic stricture: scar narrows the oesophagus, leading to drooling, choking and poor weight gain.",
+    "Recurrent tracheo-oesophageal fistula: feed enters the airway, causing coughing and pneumonia.",
+    "Gastro-oesophageal reflux: acid damages the repair and causes heartburn-like pain in older children.",
+    "Red flag: new choking, cyanosis or fever after surgery needs urgent review."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Immediate complications include aspiration pneumonia, severe hypoxia, and cardiac failure. Delayed repair leads to malnutrition, failure to thrive, and chronic lung disease.",
+   "h": "Special groups",
+   "p": "Newborns are the main group affected; older children may need long-term reflux and swallowing follow-up.",
    "b": [
-    "Aspiration pneumonia",
-    "Hypoxia",
-    "Cardiac failure"
-   ],
-   "t": [
-    {
-     "a": "Pulse oximetry",
-     "b": "SpO2 <90% on room air indicates severe respiratory compromise"
-    }
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Urgent stabilization, airway protection, and surgical repair within 24–48 h. Pre‑operative care includes suctioning, antibiotics for aspiration, and fluid resuscitation.",
-   "b": [
-    "Suctioning of airway",
-    "IV antibiotics (e.g., ampicillin + gentamicin)",
-    "Fluid resuscitation"
-   ],
-   "t": [
-    {
-     "a": "Surgical repair",
-     "b": "Primary anastomosis of oesophagus; if gap >5 cm, staged repair with esophagostomy and delayed reconstruction"
-    },
-    {
-     "a": "Post‑operative care",
-     "b": "Monitor for leak, infection, and feeding tolerance"
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Post‑operative follow‑up focuses on growth, feeding, and monitoring for reflux or strictures. Prevention is limited but includes maternal health optimisation and avoidance of teratogens.",
-   "b": [
-    "Regular growth monitoring",
-    "Feeding trials",
-    "Reflux management"
-   ],
-   "t": [
-    {
-     "a": "Barium swallow",
-     "b": "Detects strictures or leaks at 4–6 weeks post‑op"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Congenital diaphragmatic hernia (CDA) and tracheoesophageal fistula without atresia can mimic respiratory distress but differ in feeding tolerance and imaging findings.",
-   "b": [
-    "CDA – abdominal contents in chest",
-    "TEF without OA – feeds tolerated but coughing"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "A normal chest X‑ray may miss a small distal fistula; polyhydramnios can be caused by other fetal swallowing disorders.",
-   "b": [
-    "Small distal fistula may not show gasless abdomen",
-    "Polyhydramnios also seen in anencephaly"
+    "Pregnancy: polyhydramnios may signal fetal oesophageal atresia because the fetus cannot swallow amniotic fluid.",
+    "Breastfeeding: not possible until the oesophagus is repaired and feeding is safe.",
+    "Newborns: high risk of aspiration pneumonia from saliva pooling in the blind pouch.",
+    "Children: need growth monitoring and swallow assessment after repair.",
+    "Older people: not relevant because this is a congenital newborn condition.",
+    "Kidney or liver disease: no specific change unless associated anomalies are present.",
+    "HIV: no specific change unless the infant is immunocompromised."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe cyanosis, apnea, or inability to pass a nasogastric tube beyond 10–15 cm in a newborn"
+  "drooling or frothing at the mouth",
+  "choking or coughing with feeds",
+  "respiratory distress or cyanosis",
+  "abdominal distension",
+  "bilious vomiting",
+  "failure to pass meconium"
  ],
  "faq": [
   {
-   "q": "What is the most common type of oesophageal atresia?",
-   "a": "Type C – proximal blind pouch with a distal tracheo‑oesophageal fistula."
+   "q": "What is oesophageal atresia?",
+   "a": "A congenital blind upper oesophageal pouch that interrupts swallowing, often with a tracheo-oesophageal fistula."
   },
   {
-   "q": "Why is suctioning important before surgery?",
-   "a": "It removes pooled saliva and reduces aspiration risk during anesthesia."
+   "q": "What are the common presenting signs?",
+   "a": "Excessive drooling, choking or coughing during feeds, froth from the mouth, and respiratory distress."
   },
   {
-   "q": "Can OA be diagnosed antenatally?",
-   "a": "Yes, polyhydramnios and absent fetal swallowing on ultrasound are early clues."
+   "q": "How is it confirmed?",
+   "a": "Inability to pass a nasogastric tube into the stomach and confirmation on plain chest and abdominal X-ray."
+  },
+  {
+   "q": "What is the definitive treatment?",
+   "a": "Surgical repair of the oesophagus and closure of any tracheo-oesophageal fistula."
   }
  ],
  "exam": [
-  "A 2‑hour old infant presents with drooling and cyanosis on feeding. What is the first bedside test you perform? — Insert a nasogastric tube; if it stops at 10–15 cm, OA is likely.",
-  "During surgery you find a gap >5 cm between oesophageal ends. What is the next step? — Perform a staged repair with oesophagostomy and delayed reconstruction.",
-  "An infant with suspected OA is given ampicillin and gentamicin pre‑operatively. Why are these antibiotics chosen? — They cover common skin flora and enteric organisms that may cause aspiration pneumonia.",
-  "A chest X‑ray shows a double‑bubble sign. What does this indicate? — Oesophageal atresia without a distal fistula.",
-  "A newborn with OA develops severe hypoxia despite suctioning. What complication is most likely? — Aspiration pneumonia.",
-  "Post‑operative feeding is delayed. What investigation can identify a stricture? — Barium swallow at 4–6 weeks."
+  "What is oesophageal atresia? — congenital interruption of oesophageal continuity with a blind upper pouch, often associated with tracheo-oesophageal fistula",
+  "Which antenatal finding may suggest oesophageal atresia? — polyhydramnios because the fetus cannot swallow amniotic fluid",
+  "What are the typical newborn signs? — drooling, choking on feeds, frothing, coughing, cyanosis, and respiratory distress",
+  "Why is a nasogastric tube passed in a newborn with feeding difficulty? — to diagnose oesophageal atresia when the tube coils in the blind pouch and cannot reach the stomach",
+  "What X-ray findings support the diagnosis? — coiled nasogastric tube in the upper oesophagus, gasless abdomen, and air in the stomach or bowel if a distal fistula is present",
+  "Which associated anomalies should be sought? — cardiac defects, vertebral anomalies, anorectal malformations, and renal or limb anomalies as part of VACTERL association",
+  "Why must feeding be withheld? — to prevent aspiration of milk or saliva through a tracheo-oesophageal fistula into the lungs",
+  "What is the initial management before surgery? — nil by mouth, continuous suction of the upper pouch, head elevation, and intravenous fluids",
+  "What is the definitive treatment? — prompt surgical repair of the oesophageal atresia and closure of the tracheo-oesophageal fistula",
+  "What complications may occur after repair? — anastomotic leak, stricture, recurrent fistula, gastro-oesophageal reflux, and respiratory problems"
+ ],
+ "mcqs": [
+  {
+   "q": "A newborn drools excessively, chokes at the first feed, and has froth at the mouth. What is the most likely diagnosis?",
+   "o": [
+    "Duodenal atresia",
+    "Oesophageal atresia",
+    "Pyloric stenosis",
+    "Intestinal malrotation",
+    "Necrotising enterocolitis"
+   ],
+   "a": 1,
+   "e": "Oesophageal atresia causes a blind upper pouch so saliva cannot pass, leading to drooling, choking and froth. Duodenal atresia causes bilious vomiting, pyloric stenosis causes non-bilious projectile vomiting, malrotation causes bilious vomiting, and necrotising enterocolitis causes abdominal distension and bloody stools."
+  },
+  {
+   "q": "A baby with suspected oesophageal atresia has a nasogastrtic tube that coils in the upper chest on x-ray. What does this show?",
+   "o": [
+    "Distal tracheo-oesophageal fistula",
+    "Proximal oesophageal pouch",
+    "Normal stomach bubble",
+    "Tracheal compression",
+    "Diaphragmatic hernia"
+   ],
+   "a": 1,
+   "e": "Coiling of the nasogastric tube in the upper chest confirms a blind proximal oesophageal pouch. A distal fistula does not stop the tube from reaching the stomach. A normal stomach bubble suggests the tube passed beyond the atresia."
+  },
+  {
+   "q": "Which antenatal finding is most strongly associated with oesophageal atresia?",
+   "o": [
+    "Oligohydramnios",
+    "Polyhydramnios",
+    "Renal agenesis",
+    "Cardiac defect",
+    "Limb anomaly"
+   ],
+   "a": 1,
+   "e": "The fetus cannot swallow amniotic fluid when the oesophagus is interrupted, so fluid accumulates and causes polyhydramnios. The other options are associated anomalies but are not the direct antenatal clue."
+  },
+  {
+   "q": "Which associated anomaly is most important to look for in a newborn with oesophageal atresia?",
+   "o": [
+    "Duodenal atresia",
+    "Congenital heart disease",
+    "Anencephaly",
+    "Radial aplasia",
+    "Diaphragmatic hernia"
+   ],
+   "a": 1,
+   "e": "Congenital heart defects are the most common and clinically important associated anomaly and must be assessed before anaesthesia and repair. The others occur less often or are part of specific syndromes."
+  },
+  {
+   "q": "A baby with oesophageal atresia and distal tracheo-oesophageal fistula develops coughing and cyanosis during feeds. What is the mechanism?",
+   "o": [
+    "Air enters the stomach through the fistula",
+    "Milk passes from the oesophagus into the trachea",
+    "The proximal pouch obstructs the airway",
+    "The stomach cannot empty",
+    "The diaphragm is paralysed"
+   ],
+   "a": 1,
+   "e": "A distal fistula connects the lower oesophagus to the trachea, so swallowed milk can enter the airway and cause coughing, cyanosis and aspiration. Air entering the stomach causes distension but not coughing during feeds."
+  },
+  {
+   "q": "Which type of oesophageal atresia with tracheo-oesophageal fistula accounts for most cases?",
+   "o": [
+    "Atresia without fistula",
+    "Proximal fistula only",
+    "Distal fistula with atresia",
+    "H-type fistula",
+    "Double fistula"
+   ],
+   "a": 2,
+   "e": "Oesophageal atresia with a distal tracheo-oesophageal fistula is the commonest type, accounting for about 85 to 90 percent of cases. The other types are much less frequent."
+  },
+  {
+   "q": "A newborn presents with excessive drooling, choking, and frothy secretions. Which anomaly is most likely?",
+   "o": [
+    "Duodenal atresia",
+    "Oesophageal atresia with distal tracheo-oesophageal fistula",
+    "Pyloric stenosis",
+    "Meckel's diverticulum",
+    "Hirschsprung disease"
+   ],
+   "a": 1,
+   "e": "Oesophageal atresia with distal tracheo-oesophageal fistula (Type C) is the most common OA/TOF variant, presenting with drooling and choking. Duodenal atresia causes bilious vomiting, not drooling. Pyloric stenosis presents with projectile vomiting. Meckel's and Hirschsprung present later with different features."
+  },
+  {
+   "q": "Which associated anomaly is most frequently seen with oesophageal atresia?",
+   "o": [
+    "Duodenal atresia",
+    "Tracheo-oesophageal fistula",
+    "Imperforate anus",
+    "Renal agenesis",
+    "Congenital heart disease"
+   ],
+   "a": 4,
+   "e": "Congenital heart disease is the most common associated anomaly in oesophageal atresia. Duodenal atresia can coexist but is less frequent. Tracheo-oesophageal fistula is part of the primary defect, not an associated anomaly. Imperforate anus and renal agenesis occur but less commonly."
+  },
+  {
+   "q": "In a resource-limited setting, what is the immediate first step for a newborn suspected of oesophageal atresia?",
+   "o": [
+    "Pass a nasogastric tube to decompress",
+    "Keep the infant nil by mouth and prepare for surgical repair",
+    "Administer intravenous fluids and antibiotics",
+    "Perform a barium swallow immediately",
+    "Refer for endoscopic dilatation"
+   ],
+   "a": 1,
+   "e": "The infant must remain nil by mouth to prevent aspiration and pneumonia. Passing an NG tube risks forcing air/secretions into the trachea via the fistula. Surgical repair is definitive management. Barium swallow and endoscopy are diagnostic but not the immediate first step in an unstable newborn."
+  },
+  {
+   "q": "Which clinical sign localises the level of oesophageal obstruction in oesophageal atresia?",
+   "o": [
+    "Abdominal distension",
+    "Upper abdominal resonance with absent bowel sounds",
+    "Shifting dullness",
+    "Lower chest dullness",
+    "Hyperresonance to percussion"
+   ],
+   "a": 1,
+   "e": "On examination, the upper oesophageal pouch is resonant to percussion and the lower chest is dull (due to airless lung). This upper resonance with lower dullness localises the obstruction. Abdominal distension may occur if a distal fistula allows air entry. Shifting dullness and hyperresonance are not typical localising signs for OA."
+  },
+  {
+   "q": "A 2-day-old infant with oesophageal atresia develops respiratory distress. What is the most likely cause?",
+   "o": [
+    "Pneumonia from aspiration",
+    "Bronchospasm",
+    "Pulmonary hypertension",
+    "Diaphragmatic eventration",
+    "Airway oedema from intubation"
+   ],
+   "a": 0,
+   "e": "Respiratory distress in oesophageal atresia is most commonly due to aspiration of saliva/secretions through the tracheo-oesophageal fistula, leading to pneumonia. Bronchospasm, pulmonary hypertension, eventration and intubation oedema are less common immediate causes."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the most common anatomical pattern of oesophageal atresia with tracheo-oesophageal fistula.",
+   "marks": 5,
+   "answer": "Upper oesophageal pouch ends blindly. Distal oesophagus arises from the trachea as a distal tracheo-oesophageal fistula. This pattern accounts for most cases. Air passes into the stomach through the fistula. Milk entering the blind pouch can spill into the trachea."
+  },
+  {
+   "q": "List four newborn features that suggest oesophageal atresia with distal tracheo-oesophageal fistula.",
+   "marks": 5,
+   "answer": "Excessive drooling. Choking and coughing at the first feed. Frothy white secretions from the mouth and nose. Regurgitation with cyanosis or respiratory distress. Inability to pass a nasogastric tube beyond the upper pouch."
+  },
+  {
+   "q": "Explain why polyhydramnios may be present before birth in oesophageal atresia.",
+   "marks": 5,
+   "answer": "The fetus normally swallows amniotic fluid. Oesophageal atresia blocks swallowing, so fluid accumulates in the amniotic sac. This causes polyhydramnios, often noticed on antenatal ultrasound."
+  },
+  {
+   "q": "State two immediate pre-operative measures for a newborn with suspected oesophageal atresia.",
+   "marks": 5,
+   "answer": "Keep the baby nil by mouth. Insert a nasogastric tube on free drainage to empty the blind pouch. Nurse the infant propped up to reduce aspiration. Give intravenous fluids and start broad-spectrum antibiotics."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss oesophageal atresia with tracheo-oesophageal fistula under causes, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Oesophageal atresia is a congenital failure of the oesophagus to form a continuous tube. It most often occurs with a tracheo-oesophageal fistula, an abnormal connection between the oesophagus and trachea. The commonest pattern is a blind upper pouch with a distal fistula from the trachea to the lower oesophagus. Associated anomalies include heart defects, duodenal atresia and vertebral or renal anomalies. **Clinical features (5 marks)** The newborn drools excessively and cannot swallow saliva. At the first feed there is choking, coughing, cyanosis and frothing from the mouth and nose. Respiratory distress may occur from aspiration. A nasogastric tube meets resistance and coils in the upper pouch on x-ray. Associated polyhydramnios may have been noted before birth. **Investigations (4 marks)** Plain chest and abdominal x-ray shows a coiled nasogastric tube in the upper pouch and air in the stomach if a distal fistula is present. Absence of stomach gas suggests no fistula. Echocardiography looks for associated heart defects. Contrast studies are not routine because they increase aspiration risk. **Management (5 marks)** Keep the baby nil by mouth and nurse propped up. Suction the pouch regularly. Insert a nasogastric tube on free drainage. Give intravenous fluids and antibiotics. Surgical repair consists of ligating the fistula and joining the two oesophageal ends, usually in the newborn period. If the gap is too long, staged repair or gastrostomy may be needed. **Complications (2 marks)** Anastomotic leak or stricture can cause dysphagia. Recurrent fistula may cause choking and aspiration. Long-term gastro-oesophageal reflux and respiratory problems may persist."
+  }
  ],
  "related": [
-  "Tracheo‑oesophageal fistula",
+  "Tracheo-oesophageal fistula",
   "VACTERL association",
-  "Congenital diaphragmatic hernia",
-  "Esophageal atresia repair techniques",
-  "Aspiration pneumonia",
-  "Reflux in infants",
-  "Surgical staging of oesophageal atresia"
+  "Polyhydramnios",
+  "Neonatal respiratory distress",
+  "Congenital heart disease",
+  "Anorectal malformation",
+  "Neonatal surgical emergencies",
+  "Nasogastric tube insertion"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-08",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

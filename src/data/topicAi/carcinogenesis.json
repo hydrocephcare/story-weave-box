@@ -1,161 +1,420 @@
 {
  "medical": true,
+ "clinicalScope": "Carcinogenesis in adults in East African and other low-resource hospitals.",
+ "title": "Robbins Basic Pathology",
  "subject": "Pathology",
- "summary": "Carcinogenesis is the multistep transformation of normal cells into malignant ones driven by genetic damage. Clinicians must recognize risk factors, interpret diagnostic tests, and initiate early treatment to improve outcomes.",
+ "summary": "Carcinogenesis means normal cells turn into cancer through accumulated genetic damage. It is the multistep process by which normal cells become malignant, driven by mutations that disrupt growth control.",
  "aka": [
-  "Cancer development",
-  "Oncogenesis"
+  "tumorigenesis",
+  "oncogenesis",
+  "malignant transformation"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "normal cells after genetic damage."
+  },
+  {
+   "a": "Red flag",
+   "b": "persistent high-risk HPV infection."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "histology showing atypia and invasion."
+  },
+  {
+   "a": "Treatment",
+   "b": "stage-directed surgery, radiotherapy, or chemotherapy."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Carcinogenesis is the process by which normal cells acquire mutations that enable uncontrolled growth and invasion. Diagnosis relies on histology, immunohistochemistry, and molecular testing to confirm malignancy and identify driver mutations.",
+   "h": "Definition and classification",
+   "p": "Carcinogenesis is the multistep transformation of normal cells into malignant ones driven by genetic damage. It may be classified by initiating agent and by the tissue of origin.",
    "b": [
-    "Histologic confirmation of atypia and invasion",
-    "Immunostains for lineage markers",
-    "Molecular profiling for actionable mutations"
-   ],
+    "Carcinomas arise from epithelial cells such as skin, cervix, or bronchus.",
+    "Sarcomas arise from connective tissue such as bone, muscle, or fat.",
+    "Leukaemias arise from blood-forming cells in bone marrow.",
+    "Lymphomas arise from lymphoid cells in lymph nodes.",
+    "Initiation is the first irreversible DNA damage to a cell.",
+    "Promotion is clonal expansion of initiated cells without new DNA damage."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Carcinogenesis results from exogenous agents or endogenous products of cell metabolism causing genetic damage. Persistent high-risk HPV infection is the major causal factor in cervical carcinogenesis.",
+   "b": [
+    "Tobacco smoke causes lung, bladder, and upper aerodigestive tract cancers.",
+    "UV radiation causes basal cell carcinoma, squamous cell carcinoma, and melanoma.",
+    "Aflatoxin B1 contaminates stored maize and groundnuts and causes hepatocellular carcinoma.",
+    "Hepatitis B and C viruses cause chronic inflammation and hepatocellular carcinoma.",
+    "Persistent high-risk HPV causes cervical, anal, and oropharyngeal cancers.",
+    "Inherited mutations such as BRCA1 or BRCA2 increase breast and ovarian cancer risk."
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "Carcinogenesis proceeds through initiation, promotion, and progression, each adding genetic damage and malignant behaviour. A lethal genetic mutation is required for carcinogenesis to occur.",
+   "b": [
+    "Initiation: carcinogen causes irreversible DNA mutation in a normal cell.",
+    "Promotion: initiated cell clones expand under hormonal or inflammatory stimuli.",
+    "Progression: further mutations produce invasion and metastasis.",
+    "HPV E6 degrades p53, removing cell-cycle arrest and apoptosis.",
+    "HPV E7 inactivates retinoblastoma protein, driving uncontrolled proliferation.",
+    "Histologic atypia and invasion confirm malignant transformation."
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Malignant tumours show gross features that reflect rapid, disorganised growth and invasion. Benign tumours remain localised and usually encapsulated.",
+   "b": [
+    "Carcinomas often appear as irregular, firm, white or grey masses.",
+    "Ulceration with raised everted margins is common in squamous cell carcinoma.",
+    "Scirrhous breast carcinoma feels hard due to dense desmoplastic stroma.",
+    "Medullary tumours are soft and fleshy with prominent lymphoid infiltrate.",
+    "Melanomas show irregular borders, colour variegation, and satellite nodules.",
+    "Sarcomas appear as bulky, fleshy masses with necrosis and haemorrhage."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "Cancer cells look abnormal under the microscope and can invade nearby tissues or spread to distant sites. This section describes the tissue changes seen in carcinogenesis.",
+   "b": [
+    "Anaplasia means cells lose normal shape and organisation, with large dark nuclei and frequent mitoses.",
+    "Dysplasia shows disordered maturation and nuclear pleomorphism without invasion through the basement membrane.",
+    "Carcinoma in situ means full-thickness epithelial atypia with no stromal invasion.",
+    "Invasive carcinoma has malignant cells crossing the basement membrane into stroma.",
+    "High-grade tumours have more mitoses, necrosis and less resemblance to normal tissue.",
+    "Low-grade tumours retain some normal architecture and grow more slowly."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Early cancer may cause no symptoms, while advanced disease produces local and systemic effects. Recognising warning signs allows earlier referral and treatment.",
+   "b": [
+    "A non-healing ulcer or lump that grows over weeks may signal malignancy.",
+    "Unexplained weight loss, night sweats and persistent fatigue are common constitutional signs.",
+    "Bleeding not related to injury, such as coughing blood or abnormal vaginal bleeding, needs assessment.",
+    "A change in bowel habit or persistent indigestion may indicate gastrointestinal cancer.",
+    "A firm, painless, fixed lymph node may represent metastatic spread.",
+    "Bone pain or neurological symptoms can occur with distant metastases."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis requires tissue sampling and often imaging to determine spread. Results guide staging and treatment choices.",
    "t": [
     {
      "a": "Biopsy",
-     "b": "Presence of invasive atypical cells confirms cancer"
+     "b": "Answers whether cancer is present; malignant cells confirm carcinoma."
+    },
+    {
+     "a": "Histopathology",
+     "b": "Answers tumour type and grade; invasion through basement membrane confirms malignancy."
     },
     {
      "a": "Immunohistochemistry",
-     "b": "Markers (e.g., CK7, CK20) guide origin"
+     "b": "Answers cell lineage; positive lineage markers support tumour origin."
     },
     {
-     "a": "Next‑generation sequencing",
-     "b": "Identifies targetable alterations (e.g., EGFR, KRAS)"
+     "a": "CT or ultrasound",
+     "b": "Answers tumour size and spread; enlarged nodes or lesions suggest metastasis."
+    },
+    {
+     "a": "Pap smear or HPV testing",
+     "b": "Answers cervical cancer risk; high-risk HPV or abnormal cells need colposcopy."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging uses TNM to describe tumor size, nodal involvement, and metastasis, guiding prognosis and treatment. Early stage often curable; advanced disease requires systemic therapy.",
+   "h": "Grading and staging",
+   "p": "Grading describes how abnormal cells look; staging describes how far cancer has spread. Both determine prognosis and treatment intensity.",
    "b": [
-    "T: tumor size/extent",
-    "N: regional lymph nodes",
-    "M: distant metastasis"
-   ],
-   "t": [
-    {
-     "a": "Imaging (CT/MRI)",
-     "b": "Defines T and N status"
-    },
-    {
-     "a": "PET-CT",
-     "b": "Detects M1 disease"
-    }
+    "TNM staging uses T for tumour size and local extent.",
+    "N describes involvement of regional lymph nodes.",
+    "M indicates distant metastasis to other organs.",
+    "Stage I is localised; stage IV is widespread metastatic disease.",
+    "Higher grade and stage usually mean more aggressive treatment and worse prognosis.",
+    "Staging helps decide surgery, radiotherapy, chemotherapy or palliative care."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Carcinogenesis arises from genetic mutations caused by exogenous agents (tobacco, UV, aflatoxin) or endogenous processes (replication errors, oxidative stress). Viral infections (HPV, HBV, HCV) are major contributors, especially in low‑resource settings.",
+   "h": "Complications and prognosis",
+   "p": "Carcinogenesis is the multistep transformation of normal cells into malignant cells driven by accumulated genetic damage. Prognosis depends on stage at detection, tumour type and access to timely treatment.",
    "b": [
-    "Tobacco smoke",
-    "UV radiation",
-    "Aflatoxin B1",
-    "HIV/HBV/HCV infection"
-   ],
-   "t": [
-    {
-     "a": "Serology for HBV/HCV",
-     "b": "Chronic infection increases liver cancer risk"
-    },
-    {
-     "a": "HPV DNA testing",
-     "b": "Predicts cervical or oropharyngeal cancer"
-    }
+    "Invasion into surrounding tissue destroys normal organ structure and function.",
+    "Metastatic spread to distant organs is the main cause of cancer death.",
+    "Persistent high-risk HPV infection is the major causal factor in cervical carcinogenesis.",
+    "Tobacco smoke, UV radiation and aflatoxin B1 are common exogenous carcinogens.",
+    "Early detection before invasion greatly improves survival prospects.",
+    "Genetic damage is the foundation of carcinogenesis and underlies all malignant transformation."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Symptoms are often nonspecific: weight loss, fatigue, pain, or a mass. Site‑specific signs include hematuria for bladder cancer or jaundice for hepatocellular carcinoma.",
+   "h": "Treatment principles",
+   "p": "Management aims to remove or destroy malignant tissue while preserving function and preventing recurrence or spread. Treatment choice depends on histology, stage and available hospital resources.",
    "b": [
-    "Unexplained weight loss",
-    "Persistent cough or hemoptysis",
-    "Abdominal pain or mass"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Detects masses or lymphadenopathy"
-    }
+    "Surgical excision removes localised tumours with clear margins when feasible.",
+    "Radiotherapy uses ionising radiation to damage tumour cell DNA.",
+    "Systemic chemotherapy targets rapidly dividing cells throughout the body.",
+    "Persistent high-risk HPV vaccination prevents cervical carcinogenesis before exposure.",
+    "Aflatoxin B1 exposure reduction lowers hepatocellular carcinoma risk in endemic areas.",
+    "Palliative care controls symptoms when cure is not possible in low-resource settings."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "A stepwise approach combines imaging, laboratory, and tissue studies to confirm malignancy, assess extent, and guide therapy.",
+   "h": "Clinical-pathological correlations",
+   "p": "Pathology links the initiating genetic event to the visible tumour and its behaviour. Histology confirms atypia and invasion, while immunostains identify tumour lineage.",
    "b": [
-    "Imaging (CT, MRI, ultrasound)",
-    "Laboratory (CBC, LFTs, tumor markers)",
-    "Biopsy with histology and molecular tests"
-   ],
-   "t": [
-    {
-     "a": "CBC",
-     "b": "May indicate marrow involvement or chronic disease"
-    },
-    {
-     "a": "Liver function tests",
-     "b": "Supports liver cancer diagnosis"
-    },
-    {
-     "a": "Tumor markers (AFP, CEA, PSA)",
-     "b": "Assist in diagnosis and monitoring"
-    }
+    "Initiation is irreversible DNA damage caused by exogenous agents or endogenous metabolism.",
+    "Promotion drives clonal expansion of initiated cells without new mutations.",
+    "Progression adds further mutations, producing invasion and metastatic potential.",
+    "HPV E6 and E7 oncoproteins inactivate tumour suppressor pathways in cervical carcinogenesis.",
+    "Hepatitis B and C chronic infection causes proliferation that raises mutation risk.",
+    "TNM staging classifies tumour size, nodal spread and distant metastasis."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapidly enlarging masses, unexplained bleeding, or new neurological deficits suggest aggressive disease or metastasis. Complications include cachexia, organ failure, and treatment‑related toxicity.",
+   "h": "Exam approach",
+   "p": "Present a clear history of risk factors, symptoms and examination findings before offering a differential. State how histology and staging will guide treatment and prognosis.",
    "b": [
-    "Sudden pain or swelling",
-    "Unexplained hematuria or hemoptysis",
-    "New neurological signs"
-   ],
-   "t": [
-    {
-     "a": "Imaging",
-     "b": "Indicates advanced disease"
-    }
+    "Ask about tobacco, alcohol, HPV risk, aflatoxin exposure and family cancer history.",
+    "Inspect and palpate for lumps, ulceration, lymph nodes and organomegaly.",
+    "Request biopsy for histologic confirmation of atypia and invasion.",
+    "Use immunostains for lineage markers when tumour origin is uncertain.",
+    "Record TNM stage: tumour extent, nodal status and distant metastasis.",
+    "Discuss complications, prognosis and resource-appropriate treatment options."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly enlarging mass",
-  "Unexplained bleeding",
-  "New neurological deficits"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the earliest sign of carcinogenesis?",
-   "a": "Genetic mutations are silent; the first clinical sign is usually a mass or symptom related to the tumor site."
+   "q": "What is the major causal factor in cervical carcinogenesis?",
+   "a": "Persistent high-risk HPV infection"
   },
   {
-   "q": "Can lifestyle changes reverse cancer?",
-   "a": "They can reduce risk and improve outcomes but cannot reverse established malignancy."
+   "q": "What are the core principles of carcinogenesis?",
+   "a": "Genetic damage is the foundation, involving initiation, promotion, and progression steps"
   },
   {
-   "q": "Why is HPV vaccination important?",
-   "a": "It prevents the high‑risk viral oncoproteins E6/E7 that drive cervical and oropharyngeal cancers."
+   "q": "Which viruses increase risk for carcinogenesis through cellular proliferation?",
+   "a": "Hepatitis B and C viruses"
   }
  ],
  "exam": [
-  "Explain how tobacco smoke leads to mutations that drive lung cancer.",
-  "Describe the TNM staging system for colorectal cancer and its clinical implications.",
-  "Outline the first‑line management of a patient with newly diagnosed stage II breast cancer."
+  "What is the major causal factor in cervical carcinogenesis — Persistent high-risk HPV infection is the primary cause, with E6 and E7 oncoproteins inactivating tumor suppressors p53 and Rb",
+  "Describe the core principles of carcinogenesis — Initiation involves DNA damage, promotion drives clonal expansion, and progression requires additional mutations with invasion and metastasis",
+  "Why is tobacco smoke a major risk factor in carcinogenesis — It causes DNA damage and promotes clonal expansion of mutated cells",
+  "What is the significance of aflatoxin B1 in carcinogenesis — It is a potent hepatocarcinogen causing DNA adducts and mutations, particularly in hepatocellular carcinoma",
+  "How do hepatitis B and C viruses contribute to carcinogenesis — They induce chronic inflammation and cellular proliferation, increasing risk for subsequent mutagenic events",
+  "What distinguishes initiation from promotion in carcinogenesis — Initiation creates genetic mutations, while promotion drives clonal expansion of initiated cells",
+  "Why is histologic confirmation essential in diagnosis — It confirms atypia and invasion, differentiating carcinoma from benign lesions",
+  "What immunostains are used for lineage markers in carcinoma diagnosis — Pan-cytokeratin, CEA, and lineage-specific markers depending on tumor origin",
+  "Why is molecular profiling performed in carcinoma — To identify actionable mutations for targeted therapy selection",
+  "How is severity and staging determined in carcinoma — Using TNM classification: T for tumor size/extent, N for regional nodes, M for distant metastasis",
+  "What are the key risk factors for squamous cell carcinoma of the cervix — Persistent high-risk HPV infection, tobacco smoke, and other exogenous agents"
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old woman has persistent high-risk HPV infection. Which viral oncoproteins primarily drive cervical carcinogenesis by inactivating tumour suppressor proteins?",
+   "o": [
+    "E1 and E2",
+    "E4 and E5",
+    "E6 and E7",
+    "L1 and L2",
+    "E8 and E9"
+   ],
+   "a": 2,
+   "e": "HPV E6 degrades p53 and E7 inactivates retinoblastoma protein, removing cell-cycle control. E1/E2 are replication proteins, L1/L2 are capsid proteins, and E4/E5 are not the primary transforming oncoproteins."
+  },
+  {
+   "q": "A patient with chronic hepatitis B develops hepatocellular carcinoma. Which mechanism explains how hepatitis viruses increase carcinogenesis risk?",
+   "o": [
+    "Direct conversion of hepatocytes into malignant cells",
+    "Chronic inflammation causing repeated cellular proliferation and mutation risk",
+    "Production of aflatoxin B1 by the virus",
+    "Inherited BRCA mutation",
+    "Spontaneous regression of premalignant lesions"
+   ],
+   "a": 1,
+   "e": "Hepatitis B and C cause ongoing liver injury and regeneration, increasing opportunities for DNA mutations. They do not directly transform cells, produce aflatoxin, relate to BRCA, or cause spontaneous regression."
+  },
+  {
+   "q": "Which statement correctly describes the sequence of carcinogenesis?",
+   "o": [
+    "Promotion, initiation, progression",
+    "Initiation, promotion, progression",
+    "Progression, initiation, promotion",
+    "Initiation only is required",
+    "Promotion alone causes invasion"
+   ],
+   "a": 1,
+   "e": "Carcinogenesis follows initiation (DNA damage), promotion (clonal expansion of initiated cells), then progression (further mutations, invasion and metastasis). All three steps are part of the multistep process."
+  },
+  {
+   "q": "A 60-year-old man has a biopsy showing marked nuclear atypia and stromal invasion. What is required to confirm malignancy?",
+   "o": [
+    "Clinical impression alone",
+    "Serum tumour marker elevation",
+    "Histopathologic confirmation of atypia and invasion",
+    "Imaging showing a mass",
+    "Positive family history"
+   ],
+   "a": 2,
+   "e": "Malignancy is confirmed by histology demonstrating cellular atypia and invasion through the basement membrane. Markers, imaging and family history support but do not replace histologic diagnosis."
+  },
+  {
+   "q": "Which environmental exposure is a recognized cause of carcinogenesis through DNA damage?",
+   "o": [
+    "Tobacco smoke",
+    "Regular handwashing",
+    "Oral rehydration salts",
+    "Mosquito nets",
+    "Clean drinking water"
+   ],
+   "a": 0,
+   "e": "Tobacco smoke contains carcinogens that cause genetic damage and is an established cause of multiple cancers. Handwashing, rehydration salts, mosquito nets and clean water are preventive, not carcinogenic."
+  },
+  {
+   "q": "A tumour is staged using tumour size, nodal spread and distant metastasis. What does the M component represent?",
+   "o": [
+    "Regional lymph node involvement",
+    "Distant metastasis",
+    "Tumour grade",
+    "Tumour size and local extent",
+    "Molecular profiling result"
+   ],
+   "a": 1,
+   "e": "In TNM staging, M denotes distant metastasis. N denotes regional nodes, T denotes tumour size and extent, grade is separate, and molecular profiling guides therapy but is not the M component."
+  },
+  {
+   "q": "A 35-year-old female presents with postcoital bleeding. Visual inspection with acetic acid reveals a 2cm ulcerated lesion. Which diagnostic test confirms the diagnosis?",
+   "o": [
+    "Serum CA-125 level",
+    "Punch biopsy of the lesion",
+    "Chest X-ray",
+    "Cervical cytology alone",
+    "CT scan of abdomen"
+   ],
+   "a": 1,
+   "e": "A punch biopsy is required for histologic confirmation of atypia and invasion. Serum markers, imaging, or cytology alone cannot establish a tissue diagnosis."
+  },
+  {
+   "q": "A 50-year-old male from a high-risk region presents with progressive dysphagia and weight loss. Endoscopy shows a fungating lesion. Which immunostain is most useful to establish squamous lineage?",
+   "o": [
+    "CK7",
+    "CK20",
+    "p16",
+    "CEA",
+    "Beta-human chorionic gonadotropin"
+   ],
+   "a": 2,
+   "e": "p16 immunostain is a surrogate marker for high-risk HPV infection and is used to confirm squamous differentiation. CK7/CK20 panels and CEA are non-specific."
+  },
+  {
+   "q": "A 45-year-old female with a 3cm cervical cancer on imaging is found to have a parametrial invasion on examination. What is the most appropriate surgical management?",
+   "o": [
+    "Radical hysterectomy with pelvic lymph node dissection",
+    "Simple hysterectomy",
+    "Radiotherapy alone",
+    "Chemotherapy alone",
+    "Palliative stenting"
+   ],
+   "a": 0,
+   "e": "Radical hysterectomy with pelvic lymph node dissection is the standard for early-stage disease with parametrial involvement. Simple hysterectomy is inadequate for invasive cancer."
+  },
+  {
+   "q": "A patient with advanced cervical cancer develops bilateral hydronephrosis. Which finding on examination best confirms ureteric obstruction?",
+   "o": [
+    "Distended bladder on palpation",
+    "Shift dullness to the flanks",
+    "Reduced urine output without flank pain",
+    "Palpable bladder on examination",
+    "Lower limb edema"
+   ],
+   "a": 3,
+   "e": "A palpable, full bladder on examination indicates lower urinary tract obstruction, commonly from parametrial extension compressing the ureters. Shift dullness suggests ascites, not ureteric obstruction."
+  },
+  {
+   "q": "A 60-year-old female with a history of tobacco use presents with a new ulcerated lesion. Which risk factor is most strongly associated with oral cavity carcinogenesis in this setting?",
+   "o": [
+    "Chronic alcohol use only",
+    "Tobacco smoke and alcohol synergism",
+    "Dietary aflatoxin exposure",
+    "Persistent high-risk HPV infection",
+    "Ultraviolet radiation exposure"
+   ],
+   "a": 1,
+   "e": "Tobacco smoke and alcohol act synergistically to increase the risk of oral cavity carcinogenesis. Aflatoxin is linked to hepatocellular carcinoma; HPV is causal in cervical cancer."
+  },
+  {
+   "q": "A young female patient with early-stage cervical cancer desires fertility preservation. Which treatment option is most appropriate?",
+   "o": [
+    "Modified radical hysterectomy",
+    "Conization with clear margins",
+    "Radiotherapy with brachytherapy",
+    "Total hysterectomy",
+    "Observation without treatment"
+   ],
+   "a": 1,
+   "e": "Conization with clear margins may be curative for selected stage IA1 lesions while preserving fertility. Modified radical hysterectomy and radiotherapy are definitive but non-fertility-sparing."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the primary molecular mechanism by which high‑risk HPV leads to cervical cancer?",
+   "marks": 5,
+   "answer": "High‑risk HPV integrates its DNA into host cells, producing the oncoproteins E6 and E7. E6 binds p53, promoting its degradation and preventing apoptosis. E7 binds retinoblastoma protein (pRb), releasing E2F transcription factors and driving uncontrolled cell‑cycle progression. The combined loss of p53‑mediated DNA‑damage response and pRb‑mediated cell‑cycle control permits accumulation of further mutations, initiating malignant transformation."
+  },
+  {
+   "q": "List three major exogenous risk factors for carcinogenesis and give one example for each.",
+   "marks": 5,
+   "answer": "Tobacco smoke – contains polycyclic aromatic hydrocarbons causing DNA adducts; Ultraviolet radiation – induces pyrimidine dimers in skin cells; Aflatoxin B1 – produced by Aspergillus species contaminating stored grains, causes p53 mutation in hepatocytes."
+  },
+  {
+   "q": "Describe the three histopathologic stages of carcinogenesis and a key feature of each.",
+   "marks": 5,
+   "answer": "Initiation – irreversible DNA damage or mutation in a single cell; Promotion – clonal expansion of mutated cells without further genetic change, often driven by chronic inflammation; Progression – acquisition of additional mutations, loss of differentiation, invasion of basement membrane and metastasis."
+  },
+  {
+   "q": "What investigations confirm a diagnosis of invasive cervical cancer and what information does each provide?",
+   "marks": 5,
+   "answer": "Colposcopic directed biopsy – provides histologic confirmation of invasive carcinoma; Immunohistochemistry for p16INK4a – surrogate marker of high‑risk HPV activity; MRI pelvis – delineates tumor size, parametrial invasion and local staging; CT chest/abdomen/pelvis – assesses nodal and distant metastasis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the multistep process of carcinogenesis, using cervical cancer as an example, and discuss how clinicians can intervene at each stage to improve outcomes.",
+   "marks": 20,
+   "answer": "**Initiation (5 marks)** High‑risk HPV infection introduces viral DNA into cervical epithelial cells. The E6 and E7 oncoproteins cause irreversible DNA damage by degrading p53 and inactivating pRb, creating the first genetic hit. Early detection of persistent HPV infection through HPV DNA testing allows primary prevention by vaccination and secondary prevention by regular screening. **Promotion (5 marks)** Mutated cells undergo clonal expansion under the influence of chronic inflammation, hormonal factors, or co‑infection. This stage is histologically seen as cervical intra‑epithelial neoplasia (CIN). Clinicians intervene with ablative (cryotherapy) or excisional (LEEP) procedures to eradicate precancerous lesions, halting progression. **Progression (5 marks)** Additional mutations (e.g., PI3K pathway activation) enable invasion of the basement membrane, forming invasive carcinoma. Staging with MRI and PET‑CT guides treatment. Definitive management includes radical hysterectomy for early disease or chemoradiation (cisplatin‑based) for locally advanced disease, aiming for cure. **Prevention and Surveillance (5 marks)** Primary prevention: prophylactic HPV vaccination (bivalent, quadrivalent, or nonavalent) before sexual debut reduces incidence of high‑risk HPV infection. Secondary prevention: Pap smear cytology combined with HPV testing every 3–5 years detects CIN early. Tertiary prevention: post‑treatment surveillance with Pap/HPV testing every 6–12 months detects recurrence. By targeting each carcinogenic step, clinicians can markedly lower morbidity and mortality in low‑resource settings."
+  },
+  {
+   "q": "Discuss the major environmental and viral risk factors for cancer, the underlying genetic damage they cause, and the clinical approaches to risk reduction and early detection in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Environmental Risk Factors (6 marks)** Tobacco smoke delivers polycyclic aromatic hydrocarbons that form DNA adducts, leading to KRAS and TP53 mutations. UV radiation creates pyrimidine dimers, causing skin‑cell p53 loss and basal‑cell carcinoma. Aflatoxin B1, common in poorly stored grains, forms aflatoxin‑DNA adducts that produce a characteristic TP53 codon 249 mutation, predisposing to hepatocellular carcinoma. Public health measures—taxes on tobacco, community education on sun protection, and proper grain storage—reduce exposure. **Viral Risk Factors (6 marks)** High‑risk HPV integrates into cervical epithelium, expressing E6/E7 oncoproteins that degrade p53 and inactivate pRb, initiating cervical carcinogenesis. Hepatitis B and C viruses cause chronic hepatic inflammation, increasing cell turnover and the chance of random mutations; they also produce viral proteins that interfere with DNA‑repair pathways, leading to hepatocellular carcinoma. HIV infection amplifies oncogenic virus effects by impairing immune surveillance. **Genetic Damage Mechanisms (4 marks)** Both exogenous agents and viral proteins cause direct DNA lesions (adducts, dimers) or indirect damage via oxidative stress. Failure of nucleotide excision repair or mismatch repair allows mutations to persist, driving the multistep transformation from normal cell to malignant clone. **Clinical Risk‑Reduction Strategies (4 marks)** Vaccination: HPV vaccine (2‑dose schedule) for girls and boys before sexual debut; hepatitis B vaccine for newborns. Screening: Visual inspection with acetic acid (VIA) for cervical lesions, affordable and effective in low‑resource settings. Ultrasound surveillance for liver nodules in chronic hepatitis patients. Education: counseling on tobacco cessation, safe sun practices, and proper food storage. By integrating these interventions, clinicians can markedly lower cancer incidence despite limited resources."
+  }
  ],
  "related": [
-  "Oncogenic viruses",
-  "Tumor staging",
-  "Cancer screening",
-  "Chemotherapy mechanisms",
-  "Public health and cancer prevention"
+  "Cervical Cancer",
+  "Hepatocellular Carcinoma",
+  "Molecular Oncology",
+  "HPV Infection",
+  "TNM Staging",
+  "Immunohistochemistry in Carcinoma",
+  "Cancer Prevention",
+  "Genetic Factors in Cancer"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

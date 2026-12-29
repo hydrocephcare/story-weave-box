@@ -1,126 +1,480 @@
 {
  "medical": true,
- "title": "Neurofibromatosis",
+ "clinicalScope": "Neurofibromatosis type 1 in children and adults presenting to East African and low-resource hospitals.",
+ "title": "Neurofibromatosis type 1 pathology",
  "subject": "Pathology",
- "summary": "Neurofibromatosis is a genetic disorder of neural crest cells, presenting with café‑au‑lait spots, neurofibromas and optic gliomas. NF1 is most common, NF2 involves vestibular schwannomas, and schwannomatosis is a distinct entity.",
+ "summary": "Neurofibromatosis type 1 is an inherited disorder of neural crest cells that causes skin spots and nerve tumours. It results from a pathogenic variant in the NF1 gene on chromosome 17, leading to loss of neurofibromin and uncontrolled cell growth.",
  "aka": [
-  "Schwannomatosis"
+  "von Recklinghausen disease",
+  "perineural fibromatosis"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal dominant with high penetrance."
+  },
+  {
+   "a": "Defect",
+   "b": "NF1 gene on chromosome 17; loss of neurofibromin."
+  },
+  {
+   "a": "Main risk",
+   "b": "Malignant peripheral nerve sheath tumour."
+  },
+  {
+   "a": "Care",
+   "b": "Lifelong surveillance and genetic counselling."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Neurofibromatosis refers to three distinct hereditary syndromes: NF1 (chromosome 17), NF2 (chromosome 22) and schwannomatosis. Diagnosis relies on clinical criteria and, when available, genetic testing.",
+   "h": "Definition, types and tissue of origin",
+   "p": "Neurofibromatosis type 1 is a genetic disorder of neural crest cells causing multiple benign and malignant nerve tumours. It is one of three distinct neurofibromatoses and should not be confused with neurofibromatosis type 2 or schwannomatosis.",
    "b": [
-    "NF1: 6+ café‑au‑lait macules >5 mm (children) or >15 mm (adults), 2+ neurofibromas, axillary/inguinal freckling, optic glioma, Lisch nodules, pheochromocytoma, bony dysplasia",
-    "NF2: bilateral vestibular schwannomas, meningiomas, ependymomas, schwannomas of spinal roots",
-    "Schwannomatosis: multiple schwannomas without vestibular involvement, no CNS tumors"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "NF1 is staged by the NIH criteria: mild (few cutaneous lesions), moderate (multiple neurofibromas, optic glioma), severe (multiple CNS tumors, skeletal abnormalities)."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Autosomal dominant mutations in NF1, NF2 or SMARCB1/ LZTR1 genes. De novo mutations occur in ~50% of cases. In low‑resource settings, consanguinity may increase recurrence."
-  },
-  {
-   "h": "How it presents",
-   "p": "Early childhood: café‑au‑lait macules, axillary freckling. Adolescence: cutaneous neurofibromas, plexiform neurofibromas, optic pathway glioma symptoms (blurred vision). Adults: spinal neurofibromas, hearing loss (NF2).",
-   "b": [
-    "Café‑au‑lait spots – diagnostic hallmark",
-    "Optic glioma – visual loss, proptosis",
-    "Plexiform neurofibroma – disfiguring, risk of malignant transformation",
-    "Vestibular schwannoma – tinnitus, hearing loss"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Use available resources; prioritize imaging and basic labs.",
+    "Neurofibromatosis type 1 arises from neural crest-derived cells throughout the body.",
+    "The three types are neurofibromatosis type 1, neurofibromatosis type 2, and schwannomatosis.",
+    "Neurofibromatosis type 1 is caused by a pathogenic variant in the NF1 gene on chromosome 17.",
+    "Neurofibromin normally restrains the RAS signalling pathway; its loss permits tumour growth.",
+    "Tumours arise from Schwann cells, fibroblasts, perineurial cells, and glial cells.",
+    "Neurofibromatosis type 2 mainly causes bilateral vestibular schwannomas and is a separate disease."
+   ],
    "t": [
     {
-     "a": "MRI brain and spine",
-     "b": "Detects optic glioma, vestibular schwannoma, spinal neurofibromas; absence suggests other causes"
+     "a": "Clinical diagnostic criteria",
+     "b": "Confirms neurofibromatosis type 1 when two or more major features are present."
     },
     {
-     "a": "Ultrasound of abdomen",
-     "b": "Screen for pheochromocytoma if hypertension present"
-    },
-    {
-     "a": "Basic metabolic panel",
-     "b": "Rule out electrolyte disturbances from adrenal tumors"
-    },
-    {
-     "a": "Genetic testing (NF1 gene panel)",
-     "b": "Confirms diagnosis when clinical criteria equivocal"
+     "a": "NF1 gene testing",
+     "b": "Identifies the pathogenic variant and supports diagnosis in uncertain cases."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be life‑threatening: malignant peripheral nerve sheath tumour, optic pathway glioma causing blindness, pheochromocytoma crisis, spinal cord compression.",
+   "h": "Who gets it and why",
+   "p": "Neurofibromatosis type 1 affects males and females equally and occurs in all populations. About half of cases are inherited from an affected parent, while the rest arise from a new pathogenic variant.",
    "b": [
-    "Rapidly enlarging neurofibroma – suspect malignancy",
-    "Severe visual loss – urgent ophthalmology",
-    "Hypertension with headache – pheochromocytoma"
+    "Inheritance is autosomal dominant, so each child of an affected person has a 50 percent risk.",
+    "About half of affected people have an affected parent; the rest have a new variant.",
+    "Variable expression means family members may have mild or severe disease.",
+    "A person with no family history can still have a new pathogenic variant.",
+    "No environmental cause is known; low-resource setting does not change inheritance.",
+    "Prenatal testing may be offered when the family variant is known."
    ]
   },
   {
-   "h": "Management",
-   "p": "Multidisciplinary care: surveillance, symptomatic treatment, surgery when indicated. Avoid drugs that increase bleeding risk or interact with anaesthesia.",
+   "h": "How it grows",
+   "p": "Loss of neurofibromin removes inhibition of RAS signalling, allowing neural crest-derived cells to proliferate and form tumours. Tumours may be cutaneous, plexiform, or involve the optic pathway and adrenal medulla.",
    "b": [
-    "Regular ophthalmology review for optic glioma",
-    "Audiometry for vestibular schwannoma",
-    "Neurosurgical referral for symptomatic spinal neurofibromas",
-    "Beta‑blockers for pheochromocytoma (avoid clonidine)"
+    "Neurofibromin normally acts as a tumour suppressor by limiting RAS activity.",
+    "Biallelic inactivation of NF1 in a Schwann cell can initiate a neurofibroma.",
+    "Plexiform neurofibromas grow along nerve fascicles and may involve large body regions.",
+    "Cutaneous neurofibromas are soft nodules in or under the skin.",
+    "Optic pathway gliomas arise from glial cells and may affect vision.",
+    "Phaeochromocytomas arise from adrenal medullary cells and are uncommon."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Annual review of growth, vision, hearing, blood pressure. Genetic counselling for families. No preventive cure; early detection of complications improves outcomes."
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Grossly, cutaneous neurofibromas are soft, skin-coloured nodules, while plexiform neurofibromas feel like a bag of worms along a nerve. Microscopically, tumours show wavy spindle cells in a myxoid collagenous stroma with mast cells.",
+   "b": [
+    "Cutaneous neurofibromas are well circumscribed, soft, and often pedunculated.",
+    "Plexiform neurofibromas are diffuse, tortuous masses that wrap around nerves.",
+    "Microscopy shows wavy spindle-shaped nuclei in a collagenous, myxoid background.",
+    "Mast cells are commonly scattered within neurofibroma stroma.",
+    "Optic pathway gliomas are pilocytic astrocytomas with bipolar cells and Rosenthal fibres.",
+    "Malignant transformation produces a malignant peripheral nerve sheath tumour with atypical cells."
+   ],
+   "t": [
+    {
+     "a": "Skin biopsy",
+     "b": "Shows neurofibroma histology and supports diagnosis."
+    },
+    {
+     "a": "MRI",
+     "b": "Defines plexiform tumour extent and optic pathway involvement."
+    }
+   ]
   },
   {
-   "h": "Often confused with",
-   "p": "Tuberous sclerosis (café‑au‑lait spots, seizures), Sturge‑Weber syndrome (port‑wine stain, leptomeningeal angioma), neurofibromatosis type 1 vs. schwannomatosis (absence of vestibular schwannoma)."
+   "h": "Clinical features by site",
+   "p": "Neurofibromatosis type 1 (NF1) produces cutaneous, ocular and peripheral‑nerve lesions that vary by anatomic region. Students must recognise the pattern to differentiate NF1 from NF2 or schwannomatosis.",
+   "b": [
+    "Café‑au‑lait macules: six or more, >5 mm prepubertal, >15 mm post‑pubertal, flat, uniform colour.",
+    "Axillary or inguinal freckling (Crowe’s sign) appears after infancy, irregularly distributed.",
+    "Cutaneous neurofibromas: soft papules, often pedunculated, increase after puberty, may coalesce into “bag of worms”.",
+    "Plexiform neurofibroma: diffuse, often congenital, involves a nerve trunk, can cause disfigurement or functional loss.",
+    "Lisch nodules: iris hamartomas, visible on slit lamp, asymptomatic but diagnostic.",
+    "Optic pathway glioma: presents with visual loss or proptosis, more common in children."
+   ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Café‑au‑lait spots may appear in other dermatoses; small neurofibromas can be missed on physical exam; MRI may not detect small peripheral lesions."
+   "h": "Examination of the lump or lesion",
+   "p": "When palpating a neurofibroma, note consistency, mobility and relationship to surrounding structures; this guides urgency and referral.",
+   "b": [
+    "Cutaneous neurofibroma feels doughy, mobile over skin, non‑tender, no fixation to deep fascia.",
+    "Plexiform neurofibroma feels infiltrative, ill‑defined, may be firm where fibrous tissue predominates.",
+    "Assess for overlying skin changes: hyperpigmentation, ulceration or café‑au‑lait background.",
+    "Check for neurovascular compromise: distal pulses, sensation, motor strength if lesion over limb.",
+    "Document size with a ruler, noting any rapid increase over weeks.",
+    "Compare both sides for symmetry; asymmetry raises suspicion for malignant change."
+   ]
+  },
+  {
+   "h": "Features that suggest malignancy",
+   "p": "Malignant peripheral nerve‑sheath tumour (MPNST) is the principal cancer arising in NF1 neurofibromas; early detection is critical.",
+   "b": [
+    "Size ≥5 cm, especially if measured in two dimensions, warrants urgent imaging.",
+    "Rapid growth over weeks or months, reported by patient or caregiver.",
+    "Pain disproportionate to size, new onset or worsening despite analgesia.",
+    "Fixity to deep structures or loss of mobility on palpation.",
+    "Neurological deficit distal to lesion suggests nerve invasion.",
+    "MRI showing heterogeneous signal, necrotic areas, or perilesional edema suggests MPNST rather than benign neurofibroma."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Select investigations that answer whether a lesion is benign, its extent and whether malignant transformation has occurred.",
+   "b": [
+    "Ultrasound: first‑line for superficial lesions; hypoechoic, homogeneous suggests benign neurofibroma, irregular margins raise concern.",
+    "MRI with contrast: delineates size, depth, internal heterogeneity; “target sign” favours benign, necrosis favours MPNST.",
+    "CT scan: useful for bony involvement or lung metastases in suspected MPNST; spiculated mass indicates aggressive disease.",
+    "PET‑FDG: standardized uptake value (SUV) ≥3.5 suggests high metabolic activity consistent with malignancy.",
+    "Genetic testing: NF1 gene mutation confirms diagnosis, does not differentiate benign from malignant but guides counseling.",
+    "Biopsy: core needle under imaging guidance; histology showing spindle cells with high mitotic rate confirms MPNST."
+   ],
+   "t": [
+    {
+     "a": "Ultrasound",
+     "b": "Answers lesion depth and vascularity; homogeneous hypoechoic lesion = benign, irregular heterogeneous = possible malignancy"
+    },
+    {
+     "a": "MRI with contrast",
+     "b": "Answers size, extent, internal characteristics; target sign = benign neurofibroma, necrotic/heterogeneous = suspect MPNST"
+    },
+    {
+     "a": "CT scan",
+     "b": "Answers bony involvement or pulmonary spread; spiculated mass = aggressive lesion"
+    },
+    {
+     "a": "PET‑FDG",
+     "b": "Answers metabolic activity; SUV ≥3.5 = high suspicion for malignancy"
+    },
+    {
+     "a": "Genetic testing",
+     "b": "Answers underlying NF1 mutation; confirms diagnosis, informs family counseling"
+    },
+    {
+     "a": "Biopsy",
+     "b": "Answers definitive histology; spindle cells with high mitoses = MPNST"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Neurofibromatosis type 1 (NF1) is a genetic neurocutaneous disorder. The main differential includes other phakomatoses and sporadic skin lesions.",
+   "b": [
+    "Café-au-lait spots: distinguish from lentigines and Mongolian spots by size (>5mm) and number.",
+    "Neurofibromas: differentiate from dermal melanocytic naevi and skin tags by soft consistency and skin-colour.",
+    "NF2: differentiate from NF1 by bilateral vestibular schwannomas and absence of CALMs.",
+    "Schwannomatosis: differentiate by multiple schwannomas without vestibular involvement or CALMs.",
+    "Spinal tumours: differentiate NF1-associated gliomas from other primary brain tumours by optic pathway location.",
+    "Lymphangioleiomyomatosis: consider in women with cystic lung disease and no skin findings."
+   ]
+  },
+  {
+   "h": "When to leave it and when to treat it",
+   "p": "Management depends on lesion type, symptoms, and risk of malignant change. Asymptomatic lesions often need only observation.",
+   "b": [
+    "Leave: isolated CALMs without other NF1 features and low family history.",
+    "Leave: small, stable cutaneous neurofibromas in adults without pain or rapid growth.",
+    "Watch: new lesions, change in size, or pain in existing neurofibromas.",
+    "Treat: neurofibromas causing functional impairment, compression of nerves, or cosmetic concern.",
+    "Treat: symptomatic optic gliomas with visual deterioration or raised intracranial pressure.",
+    "Treat: pheochromocytoma surgically if biochemical evidence of catecholamine excess."
+   ]
+  },
+  {
+   "h": "Removal: the operation and its risks",
+   "p": "Surgical excision is the mainstay for symptomatic or concerning lesions. Pre-operative assessment is essential.",
+   "b": [
+    "Indications: pain, nerve compression, suspected malignant transformation, or cosmetic deformity.",
+    "Options: local excision with margin control; en bloc resection for deep or large lesions.",
+    "Structures at risk: adjacent peripheral nerves, blood vessels, and spinal nerve roots.",
+    "Anaesthesia: regional block for superficial lesions; general anaesthesia for deep or spinal lesions.",
+    "Risk of recurrence: incomplete excision or new tumour formation along nerve sheaths.",
+    "Post-op: monitor for wound healing issues and neurological deficit."
+   ]
+  },
+  {
+   "h": "Medicines, where they have a place",
+   "p": "Pharmacological management targets symptoms and specific tumour types; most lesions require no drug therapy.",
+   "b": [
+    "No routine drug to prevent neurofibroma formation or growth in NF1.",
+    "Sirolimus or everolimus: considered for refractory plexiform neurofibromas under specialist care.",
+    "Pain management: simple analgesics; avoid long-term opioids without specialist review.",
+    "Chemotherapy: reserved for malignant peripheral nerve sheath tumours (MPNST) or inoperable disease.",
+    "Statins: investigational role in NF1-associated tumour growth, not standard practice.",
+    "Bisphosphonates: for bone pain or pathological fractures if indicated."
+   ]
+  },
+  {
+   "h": "Complications, recurrence and malignant change",
+   "p": "Neurofibromatosis type 1 carries risks of malignant transformation in plexiform neurofibromas and optic pathway gliomas. Type 2 carries risk of bilateral vestibular schwannoma progression. Schwannomatosis may cause progressive neurological deficits from multiple schwannomas.",
+   "b": [
+    "Malignant transformation of plexiform neurofibroma to sarcoma occurs in 5-10% of cases.",
+    "Optic pathway gliomas may cause visual loss, requiring regular ophthalmologic assessment.",
+    "Peripheral neuropathy may develop from nerve compression by enlarging tumours.",
+    "Spinal cord compression can occur with large intramedullary or extramedullary lesions.",
+    "Cutaneous neurofibromas may ulcerate or become secondarily infected.",
+    "Recurrence after surgical excision is common due to diffuse infiltrative growth."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "A systematic assessment focuses on cutaneous signs, neurological function, and tumour burden. In low-resource settings, visual inspection and simple neurological tests guide referral. Always exclude other causes of café-au-lait macules.",
+   "b": [
+    "Inspect for ≥6 café-au-lait macules >5mm in pre-pubertal or >15mm in post-pubertal individuals.",
+    "Examine axillae and groin for multiple freckling (Crowe's sign).",
+    "Palpate for cutaneous and subcutaneous neurofibromas, noting number and distribution.",
+    "Assess for Lisch nodules on slit-lamp examination of the iris.",
+    "Test hearing and vestibular function for bilateral vestibular schwannoma suspicion in NF2.",
+    "Document family history for autosomal dominant inheritance pattern and genetic counselling."
+   ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly enlarging neurofibroma",
-  "Severe visual loss",
-  "Sudden severe headache with hypertension",
-  "Neurological deficit suggesting spinal cord compression"
+  "New or sudden hearing loss",
+  "Rapidly growing mass with pain",
+  "New focal neurological deficit",
+  "Seizure",
+  "Severe hypertension with headache"
  ],
  "faq": [
   {
-   "q": "What is the most common mutation in NF1?",
-   "a": "A nonsense or missense mutation in the NF1 gene on chromosome 17."
+   "q": "What are the main types of neurofibromatosis?",
+   "a": "NF1, NF2, and schwannomatosis are distinct genetic disorders."
   },
   {
-   "q": "Can NF1 cause learning difficulties?",
-   "a": "Yes, cognitive impairment and attention deficits are common in NF1."
+   "q": "How do café-au-lait spots help diagnose NF1?",
+   "a": "Presence of 6 or more CALMs >5mm in prepubertal or >15mm in adult confirms diagnosis."
   },
   {
-   "q": "Is there a cure for neurofibromatosis?",
-   "a": "No, treatment is supportive and aimed at managing complications."
+   "q": "Why are bilateral vestibular schwannomas key for NF2?",
+   "a": "They are the hallmark feature distinguishing NF2 from other neurofibromatoses."
   }
  ],
  "exam": [
-  "A 12‑year‑old presents with multiple café‑au‑lait spots and axillary freckling – what is the next best investigation? — MRI brain to screen for optic glioma; if unavailable, ophthalmology review.",
-  "A 35‑year‑old with NF2 has bilateral tinnitus and hearing loss – which tumour is most likely? — Vestibular schwannoma; explain why other CNS tumours are less likely.",
-  "A patient with NF1 develops sudden severe headache and hypertension – what is the immediate concern? — Pheochromocytoma crisis; start alpha‑blockade before beta‑blocker.",
-  "A plexiform neurofibroma suddenly enlarges – what complication should you suspect? — Malignant peripheral nerve sheath tumour; urgent imaging and referral.",
-  "During a ward round you note a patient with NF1 has a new visual disturbance – what is the most urgent step? — Ophthalmology assessment for optic pathway glioma.",
-  "A patient with NF1 is scheduled for spinal surgery – what peri‑operative medication should be avoided? — Anticoagulants that increase bleeding risk; use careful haemostasis.",
-  "A child with NF1 has a café‑au‑lait spot <5 mm – does this meet diagnostic criteria? — No, need 6+ spots >5 mm or >15 mm in adults.",
-  "A patient with NF2 has a solitary mass on the neck – is this likely part of NF2? — Unlikely; NF2 usually has multiple bilateral vestibular schwannomas."
+  "What are the diagnostic criteria for NF1? — 6 or more CALMs >5mm (prepubertal) or >15mm (adult), two or more neurofibromas, axillary/freckling, optic glioma, family history, or skeletal abnormalities.",
+  "How does NF2 differ from NF1 regarding tumours? — NF2 features bilateral vestibular schwannomas; NF1 more commonly has peripheral neurofibromas, optic gliomas, and spinal schwannomas.",
+  "Which tumour type is most specifically associated with NF2 and why is it clinically significant? — Bilateral vestibular schwannomas causing hearing loss and tinnitus; early detection guides surgical timing to preserve function.",
+  "What skin and mucosal features support an NF1 diagnosis? — Café-au-lait macules, axillary or inguinal freckling, and cutaneous neurofibromas of various types.",
+  "Why is Zollinger-Ellison syndrome rare in NF1 despite both being genetic? — Different gene pathways; NF1 involves neurofibromin 1 mutation, ZES involves MEN1 menin mutation.",
+  "What is the significance of optic pathway gliomas in NF1? — They occur in ~15% of patients, often asymptomatic, but can cause visual loss or endocrine dysfunction requiring monitoring.",
+  "How should a solitary cutaneous lesion be evaluated in a suspected NF patient? — Exclusion of other diagnoses; a single lesion without other NF1 criteria is unlikely to represent neurofibromatosis.",
+  "What are the cancer risks in NF1 and which require specific surveillance? — Increased risk of malignant peripheral nerve sheath tumours, gliomas, and pheochromocytoma; regular screening advised.",
+  "Describe the inheritance pattern of NF1 and its implications for family planning. — Autosomal dominant with ~50% inheritance; ~50% are new mutations; genetic counselling recommended for affected individuals.",
+  "Why might a patient with NF1 develop hypertension and what should be excluded? — Pheochromocytoma (rare, <5%) must be ruled out with biochemical testing if hypertension is severe or paroxysmal."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 12-year-old presents with multiple café-au-lait macules and axillary freckling. Which investigation confirms the diagnosis?",
+   "o": [
+    "Genetic testing for NF2 mutation",
+    "MRI brain with contrast",
+    "Skin biopsy for neurofibroma",
+    "Measurement of urinary vanillylmandelic acid",
+    "X-ray of long bones for sphenoid wing dysplasia"
+   ],
+   "a": 4,
+   "e": "NF1 diagnosis requires ≥5 café-au-lait macules >5mm in pre-pubertal individuals. Genetic testing targets NF1 on chromosome 17; urinary VMA assesses pheochromocytoma, not diagnosis."
+  },
+  {
+   "q": "A young adult presents with bilateral vestibular schwannomas and hearing loss. Which NF type is most likely?",
+   "o": [
+    "Neurofibromatosis type 1",
+    "Neurofibromatosis type 2",
+    "Schwannomatosis",
+    "Tuberous sclerosis",
+    "Von Hippel-Lindau disease"
+   ],
+   "a": 1,
+   "e": "NF2 is defined by bilateral vestibular schwannomas. NF1 typically has unilateral schwannomas. Schwannomatosis involves multiple schwannomas but rarely bilateral vestibular tumors."
+  },
+  {
+   "q": "A patient with known NF1 develops new headaches. Which finding on examination would raise suspicion for optic glioma?",
+   "o": [
+    "Visual acuity 6/6 with color vision normal",
+    "Relative afferent pupillary defect on direct ophthalmoscopy",
+    "Papilledema without visual field changes",
+    "Normal fundoscopy with intact extraocular movements",
+    "Preserved near vision with delayed near reflex"
+   ],
+   "a": 1,
+   "e": "Optic gliomas often cause visual pathway compression. An RAPD indicates optic nerve dysfunction. Papilledema suggests increased ICP from other causes. Fundoscopy may be normal early in glioma."
+  },
+  {
+   "q": "Which feature distinguishes neurofibromatosis type 1 from type 2 regarding tumor pathology?",
+   "o": [
+    "NF1 has higher risk of malignant peripheral nerve sheath tumors",
+    "NF2 has higher risk of renal cell carcinoma",
+    "Schwannomatosis has higher risk of breast cancer",
+    "NF1 has higher risk of thyroid adenomas",
+    "NF2 has higher risk of osteosarcoma"
+   ],
+   "a": 0,
+   "e": "NF1 carries increased risk of malignant peripheral nerve sheath tumors (MPNST) and gliomas. NF2 primarily causes vestibular schwannomas and meningiomas. Malignant transformation is a key NF1 complication."
+  },
+  {
+   "q": "A 30-year-old with NF1 presents with a painful abdominal mass. Which investigation is most appropriate initial step?",
+   "o": [
+    "CT scan of abdomen with contrast",
+    "Ultrasound abdomen",
+    "Measurement of serum calcium",
+    "Endoscopy with biopsy",
+    "Bone scan"
+   ],
+   "a": 1,
+   "e": "Initial imaging for abdominal mass is ultrasound. NF1 patients can develop pheochromocytoma (often <5% incidence) or neurofibromas. CT follows if ultrasound is indeterminate. Serum VMA may be measured if pheochromocytoma suspected."
+  },
+  {
+   "q": "Which skin finding is most specific for neurofibromatosis type 1 in a child with 3 café-au-lait macules?",
+   "o": [
+    "Multiple skin tags",
+    "Axillary or inguinal freckling",
+    "Palmar plantar hyperkeratosis",
+    "Eruptive vellus hair cysts",
+    "Cutaneous horns on sun-exposed areas"
+   ],
+   "a": 1,
+   "e": "Axillary or inguinal freckling is a major diagnostic criterion for NF1. Skin tags are benign proliferations without specific association. The presence of freckling in axillary/increal regions supports NF1 diagnosis even with few CALMs."
+  },
+  {
+   "q": "A 7‑year‑old boy from a rural clinic presents with six café‑au‑lait macules larger than 5 mm, axillary freckling and multiple cutaneous neurofibromas. Which surveillance test is most appropriate at this visit?",
+   "o": [
+    "MRI of the brain",
+    "Abdominal ultrasound",
+    "Serum catecholamines",
+    "Ophthalmologic exam with fundoscopy",
+    "Chest X‑ray"
+   ],
+   "a": 3,
+   "e": "Ophthalmologic exam detects optic pathway gliomas, the most common serious complication in children with NF1. MRI is reserved for abnormal eye findings. Abdominal ultrasound and catecholamines screen for pheochromocytoma, which is rare in children. Chest X‑ray is not indicated."
+  },
+  {
+   "q": "A 22‑year‑old woman with NF2 complains of progressive unilateral hearing loss and tinnitus. Which medication is first‑line to control tumor‑related edema while awaiting surgery?",
+   "o": [
+    "Dexamethasone",
+    "Bevacizumab",
+    "Carbamazepine",
+    "Prednisone",
+    "Acetazolamide"
+   ],
+   "a": 0,
+   "e": "Dexamethasone is the standard short‑term corticosteroid for reducing peritumoral edema in vestibular schwannoma. Bevacizumab is used for progressive tumor growth, not acute edema. Carbamazepine treats neuropathic pain, not edema. Prednisone is less potent for rapid edema control. Acetazolamide has no role."
+  },
+  {
+   "q": "A 35‑year‑old man with NF1 is found to have a 3 cm adrenal mass incidentally on CT. Which finding would most strongly suggest a pheochromocytoma requiring surgical removal?",
+   "o": [
+    "Serum calcium 11 mg/dL",
+    "Plasma free metanephrines elevated",
+    "Elevated fasting glucose",
+    "Positive antinuclear antibody",
+    "Low serum potassium"
+   ],
+   "a": 1,
+   "e": "Elevated plasma free metanephrines are the most sensitive and specific test for pheochromocytoma. Calcium elevation suggests hyperparathyroidism, not adrenal medullary tumor. Glucose, ANA, and potassium are unrelated."
+  },
+  {
+   "q": "In a low‑resource district hospital, a child with NF1 presents with new onset seizures. Which imaging modality is most feasible and diagnostic for suspected optic pathway glioma?",
+   "o": [
+    "CT head without contrast",
+    "MRI brain with contrast",
+    "Transcranial Doppler ultrasound",
+    "Fundoscopic photography",
+    "Plain skull X‑ray"
+   ],
+   "a": 0,
+   "e": "CT without contrast is often the only available imaging in low‑resource settings and can reveal mass effect of an optic glioma. MRI is gold standard but may be unavailable. Doppler, fundus photography, and X‑ray do not visualize intracranial tumors."
+  },
+  {
+   "q": "A pregnant woman with known NF2 is 28 weeks gestation and reports worsening balance and vertigo. Which management step balances maternal safety and fetal exposure?",
+   "o": [
+    "Immediate surgical resection of the vestibular schwannoma",
+    "High‑dose intravenous methylprednisolone",
+    "Observation until postpartum with vestibular rehabilitation",
+    "Start temozolomide therapy",
+    "Radiation therapy with stereotactic radiosurgery"
+   ],
+   "a": 2,
+   "e": "Observation with vestibular rehabilitation avoids fetal drug exposure and surgical risks. Surgery and radiation are contraindicated in pregnancy. High‑dose steroids have maternal/fetal side effects, and temozolomide is teratogenic."
+  },
+  {
+   "q": "A 50‑year‑old man with NF1 develops a rapidly enlarging painful nodule on his forearm. Which pathology finding confirms malignant peripheral nerve sheath tumor (MPNST)?",
+   "o": [
+    "Spindle cells with S‑100 positivity",
+    "Rosenthal fibers",
+    "Keratin pearls",
+    "Sheets of uniform small round cells",
+    "Necrotic core with high mitotic rate and loss of S‑100"
+   ],
+   "a": 4,
+   "e": "MPNST shows high mitotic activity, necrosis, and loss of S‑100 expression, distinguishing it from benign neurofibroma (which retains S‑100). Rosenthal fibers are seen in pilocytic astrocytoma, keratin pearls in squamous carcinoma, and uniform small round cells in Ewing sarcoma."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What genetic mutation underlies NF1 and how does it lead to the clinical manifestations?",
+   "marks": 5,
+   "answer": "NF1 is caused by a heterozygous loss‑of‑function mutation in the NF1 gene on chromosome 17q11.2, which encodes neurofibromin, a Ras‑GTPase‑activating protein. Absence of neurofibromin results in unchecked Ras signalling, promoting cellular proliferation and tumour formation. The downstream effect produces café‑au‑lait macules, cutaneous neurofibromas, axillary freckling and predisposes to optic pathway gliomas and pheochromocytoma. The mutation is autosomal dominant with 50 % transmission risk; 50 % of cases arise de novo."
+  },
+  {
+   "q": "List the diagnostic criteria for NF1 and explain which three are required for a definitive diagnosis.",
+   "marks": 5,
+   "answer": "The NIH criteria for NF1 require two or more of: (1) six or more café‑au‑lait macules >5 mm pre‑puberty or >15 mm post‑puberty; (2) two or more neurofibromas of any type or one plexiform neurofibroma; (3) freckling in axillary or inguinal regions; (4) optic pathway glioma; (5) two or more Lisch nodules on slit‑lamp exam; (6) distinctive osseous lesion such as sphenoid dysplasia; (7) a first‑degree relative with NF1. Any three of these satisfy the diagnostic threshold."
+  },
+  {
+   "q": "Describe the typical imaging findings of vestibular schwannomas in NF2.",
+   "marks": 5,
+   "answer": "MRI with gadolinium of the internal auditory canals shows an enhancing, well‑circumscribed mass arising from the vestibular portion of CN VIII. Lesions are usually iso‑intense on T1, hyperintense on T2, and enhance homogeneously. Bilateral involvement is characteristic of NF2; each tumour may cause enlargement of the canal and cerebellopontine angle compression, producing a ‘ice‑cream‑cone’ appearance on axial cuts."
+  },
+  {
+   "q": "How should a patient with NF1 and a newly diagnosed pheochromocytoma be managed in a low‑resource setting?",
+   "marks": 5,
+   "answer": "First, confirm catecholamine excess with plasma‑free metanephrines or 24‑hour urinary catecholamines. Stabilise blood pressure with an alpha‑blocker (e.g., phenoxybenzamine) titrated to orthostatic tolerance, then add a beta‑blocker if tachycardia persists. Arrange surgical resection, preferably laparoscopic adrenalectomy, using peri‑operative monitoring. In settings lacking intensive care, limit tumour size (<5 cm) and ensure adequate fluid replacement to avoid postoperative hypotension."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the pathogenesis, clinical features, investigations and management of Neurofibromatosis type 1, emphasizing challenges in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** NF1 results from a heterozygous loss‑of‑function mutation in the NF1 tumour‑suppressor gene on chromosome 17q11.2. Neurofibromin normally down‑regulates Ras signalling; its deficiency leads to increased cellular proliferation, especially in neural‑crest derived tissues. The mutation is autosomal dominant with 50 % transmission risk; about half of cases are de novo. **Clinical Features (5 marks)** Key manifestations include six or more café‑au‑lait macules (>5 mm in children, >15 mm in adults), axillary or inguinal freckling, cutaneous neurofibromas (often multiple), plexiform neurofibromas, Lisch nodules on the iris, optic pathway gliomas, skeletal dysplasia (e.g., sphenoid wing dysplasia, tibial pseudarthrosis) and a modest risk of pheochromocytoma (<5 %). Learning difficulties and attention‑deficit disorders are common. **Investigations (4 marks)** Diagnosis relies on NIH clinical criteria; genetic testing for NF1 mutations confirms uncertain cases but is often unavailable in low‑resource settings. Baseline ophthalmologic slit‑lamp exam detects Lisch nodules and optic gliomas. MRI of brain and spine is indicated for symptomatic visual loss or back pain to identify gliomas or plexiform tumours. Urinary catecholamines screen for pheochromocytoma when hypertension or palpitations occur. **Management (4 marks)** There is no cure; care focuses on surveillance and symptom control. Annual skin examination, blood pressure monitoring and ophthalmologic review are essential. Surgical excision of painful or disfiguring neurofibromas is performed when facilities permit; otherwise, simple analgesia and wound care are used. Optic gliomas are observed unless visual decline occurs, then low‑dose chemotherapy (carboplatin‑vincristine) is considered, though access may be limited. Pheochromocytoma requires alpha‑blockade before adrenalectomy; if surgery is unavailable, referral to a higher centre is advised. **Challenges in Low‑Resource Settings (2 marks)** Limited imaging, genetics and specialist surgery impede early detection of complications. Reliance on clinical criteria, community health‑worker education and tele‑medicine links to tertiary centres can mitigate gaps. Prioritising blood pressure control, basic ophthalmology and pain management provides the most impact."
+  },
+  {
+   "q": "Discuss the distinguishing features, diagnostic approach and treatment strategies for Neurofibromatosis type 2, with particular reference to resource‑limited environments.",
+   "marks": 20,
+   "answer": "**Distinguishing Features (5 marks)** NF2 is caused by loss‑of‑function mutations in the NF2 gene on chromosome 22q12, encoding merlin, a tumour‑suppressor protein. Unlike NF1, cutaneous café‑au‑lait spots are uncommon. The hallmark is bilateral vestibular schwannomas, leading to early hearing loss, tinnitus and balance disturbance. Additional tumours include meningiomas, spinal schwannomas, ependymomas and cataracts. NF2 follows an autosomal dominant pattern with 50 % transmission; many cases are de novo. **Diagnostic Approach (5 marks)** Clinical suspicion arises from progressive bilateral sensorineural hearing loss in a young adult. MRI of the internal auditory canals with gadolinium is the gold standard, revealing enhancing lesions at the cerebellopontine angles. In low‑resource settings, high‑resolution CT can suggest bony canal enlargement, but referral for MRI is ideal. Genetic testing confirms NF2 but is rarely available; diagnosis may rest on imaging plus family history. **Treatment Strategies (6 marks)** Management aims to preserve hearing and control tumour growth. Small asymptomatic vestibular schwannomas are observed with serial MRI every 6‑12 months. When growth threatens hearing, stereotactic radiosurgery (Gamma Knife) is preferred; however, many low‑resource hospitals lack this technology. Microsurgical resection via retrosigmoid or translabyrinthine approaches remains the mainstay, requiring a skilled neuro‑otologist and intensive postoperative care. For spinal schwannomas causing pain or neurological deficit, surgical excision is indicated. Adjunctive bevacizumab has shown modest hearing preservation but is costly and not widely accessible. **Resource‑Limited Considerations (4 marks)** Prioritise early clinical detection of hearing loss and balance problems; community health workers can screen using simple audiometry kits. When MRI is unavailable, refer suspected cases to regional centres. Establish multidisciplinary links with ophthalmology (for cataracts) and neurosurgery for timely surgery. Use hearing aids and vestibular rehabilitation to improve quality of life when definitive treatment is delayed. Education of families about the autosomal dominant inheritance aids genetic counselling despite limited testing."
+  }
+ ],
+ "related": [
+  "Tuberous sclerosis complex",
+  "Multiple endocrine neoplasia type 1",
+  "Li-Fraumeni syndrome",
+  "Von Hippel-Lindau disease",
+  "Hereditary breast and ovarian cancer syndrome",
+  "Peutz-Jeghers syndrome",
+  "Sturge-Weber syndrome",
+  "Proteus syndrome"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-02",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

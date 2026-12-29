@@ -1,128 +1,425 @@
 {
  "medical": true,
+ "clinicalScope": "Parvovirus B19 infection in children and adults in East African low-resource hospitals.",
+ "title": "Parvovirus B19 Microbiology",
  "subject": "Microbiology & immunology",
- "summary": "Parvovirus B19 is a small, non‑enveloped ssDNA virus that infects erythroid precursors, causing a two‑stage illness: a brief febrile viremia followed by a rash/arthralgia phase. It can trigger aplastic crises in patients with chronic hemolysis or fetal hydrops in pregnancy.",
+ "summary": "Parvovirus B19 is a common childhood virus that causes a bright red cheek rash and joint pain. It is a small single-stranded DNA virus that briefly stops red blood cell production, which can cause severe anaemia in people with haemolytic disease.",
  "aka": [
+  "Erythema infectiosum",
   "Fifth disease",
-  "Erythema infectiosum"
+  "Slapped cheek syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Parvovirus B19, single-stranded DNA virus."
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets and blood; children are the main source."
+  },
+  {
+   "a": "Key test",
+   "b": "Serum PCR or IgM/IgG serology."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Supportive care; transfusion for aplastic crisis."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Parvovirus B19 is the only human pathogenic member of the genus Parvovirus. It spreads by respiratory droplets and has a single serotype, making immunity lifelong after infection.",
+   "h": "Classification and overview",
+   "p": "Parvovirus B19 is the only human pathogenic parvovirus and belongs to the family Parvoviridae.",
    "b": [
-    "Smallest known DNA virus (≈5 kb)",
-    "Non‑enveloped, icosahedral capsid",
-    "Peak incidence in late winter‑spring"
+    "Smallest known DNA virus infecting humans.",
+    "One serotype only; B19 causes human disease.",
+    "Targets erythroid progenitor cells in bone marrow.",
+    "Causes erythema infectiosum, aplastic crisis, and fetal anaemia.",
+    "Infection confers lifelong immunity in most people.",
+    "Common worldwide with seasonal peaks in late winter and spring."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The virus binds the P antigen on erythroid progenitors, enters the nucleus, and replicates using host DNA polymerase, causing cell lysis and transient arrest of red‑cell production.",
+   "h": "Morphology and structure",
+   "p": "The virion is small, non-enveloped, and icosahedral with a linear single-stranded DNA genome.",
    "b": [
-    "ssDNA, linear, single‑strand",
-    "Requires dividing erythroid cells for replication",
-    "Only one serotype → no antigenic variation"
+    "About 22 to 26 nanometres in diameter.",
+    "Lacks a lipid envelope, making it environmentally stable.",
+    "Icosahedral capsid composed of VP1 and VP2 proteins.",
+    "Single-stranded DNA genome of roughly 5.6 kilobases.",
+    "Replicates only in dividing erythroid precursor cells.",
+    "Cannot be grown easily in routine cell culture."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Transmission is mainly via respiratory secretions; after a 4‑day incubation the virus enters the bloodstream, infects bone‑marrow erythroid precursors, and is cleared when IgG appears.",
+   "h": "Virulence factors",
+   "p": "Disease results from direct destruction of red cell precursors and later immune-complex mediated symptoms.",
    "b": [
-    "Contagious during the febrile viremia phase only",
-    "IgM appears ~10 days, IgG confers lasting immunity"
+    "VP2 capsid protein binds host cell receptors for entry.",
+    "Infection induces apoptosis of erythroid progenitor cells.",
+    "Causes a temporary halt in red cell production for about one week.",
+    "Rash and arthritis appear after antibody and immune complexes form.",
+    "Virus is contagious during viraemia before rash appears.",
+    "Persistent infection can occur in immunocompromised patients."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Two clinical phases: (1) infectious febrile illness with high‑titer viremia; (2) immune‑mediated rash/arthralgia after antibodies develop. In high‑risk hosts it can cause pure red‑cell aplasia or fetal hydrops.",
+   "h": "Transmission and epidemiology",
+   "p": "Spread occurs mainly through respiratory droplets, with blood transfusion and vertical transmission also possible.",
    "b": [
-    "Erythema infectiosum (slapped‑cheek rash) in children",
-    "Arthropathy in adults, often symmetric hands/feet",
-    "Aplastic crisis in sickle‑cell disease or chronic hemolysis",
-    "Fetal hydrops, miscarriage, or intrauterine death if infection occurs in pregnancy"
+    "Transmitted by respiratory droplets and close contact.",
+    "Bloodborne transmission can occur through transfusion.",
+    "Vertical transmission may infect the fetus across the placenta.",
+    "Children aged four to fifteen years are the main reservoir.",
+    "About 65 percent of adults show evidence of past infection.",
+    "Outbreaks occur in schools and households, peaking in late winter and spring."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Combine clinical pattern with specific laboratory tests; serology is the mainstay, but PCR is useful when antibodies are absent or immunosuppression is present.",
+   "h": "Pathogenesis and host response",
+   "p": "Parvovirus B19 is a small non-enveloped single-stranded DNA virus that infects erythroid precursors in bone marrow and briefly halts red-cell production. Infection spreads by respiratory droplets, and illness follows viral replication then immune-complex formation.",
    "b": [
-    "If PCR unavailable, rely on IgM/IgG pattern and clinical picture."
+    "Virus enters via respiratory droplets and replicates in the nasopharynx before causing transient viremia.",
+    "Viremia seeds bone marrow and infects erythroid progenitor cells, suppressing red-cell production for about one week.",
+    "During high-level viremia the person is contagious and may have fever, malaise, and headache.",
+    "Specific IgM and IgG appear about one week after infection, mark immune control, and end contagiousness.",
+    "Rash and joint pain are immune-complex mediated and occur after viral clearance, when the person is no longer infectious.",
+    "In chronic anemia, persistent infection can cause prolonged red-cell aplasia without rash."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Most infections are mild or asymptomatic. In children the classic illness is erythema infectiosum, while adults more often report joint pain.",
+   "b": [
+    "Erythema infectiosum begins with fever and malaise, followed by bright red cheeks and later a lace-like rash on the trunk and limbs.",
+    "Arthralgia or arthritis commonly affects small joints of the hands, wrists, knees, and ankles, especially in adults.",
+    "Aplastic crisis causes sudden severe pallor, fatigue, breathlessness, and tachycardia in people with high red-cell turnover.",
+    "Chronic red-cell aplasia presents as worsening anemia without reticulocyte rise in immunocompromised patients.",
+    "Fetal infection may cause severe anemia, hydrops fetalis, or pregnancy loss.",
+    "Rash and joint symptoms appear after the contagious viremic phase has ended."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis combines blood counts with parvovirus-specific serology or nucleic-acid testing. Interpretation depends on the patient’s immune status and clinical setting.",
+   "b": [
+    "Full blood count shows anemia with low reticulocyte count during aplastic crisis.",
+    "Parvovirus B19 IgM indicates recent infection; IgG indicates past infection or immunity.",
+    "PCR detects viral DNA and is useful in immunocompromised patients or fetal infection.",
+    "Amniotic fluid or fetal blood PCR can confirm intrauterine parvovirus infection.",
+    "Bone marrow examination shows giant pronormoblasts and absent erythroid precursors during aplastic crisis.",
+    "A negative IgM early in illness does not exclude infection; repeat testing after one to two weeks may be needed."
    ],
    "t": [
     {
-     "a": "IgM anti‑B19 ELISA",
-     "b": "Is the patient in the acute phase? Positive IgM confirms recent infection; negative IgM with positive IgG indicates past exposure."
+     "a": "Parvovirus B19 IgM and IgG serology",
+     "b": "Answers whether infection is recent or past; positive IgM supports recent infection, IgG alone suggests prior exposure."
     },
     {
-     "a": "IgG anti‑B19 ELISA",
-     "b": "Has the patient developed immunity? Positive IgG shows prior infection or immunity; useful for counseling pregnant women."
+     "a": "Parvovirus B19 PCR",
+     "b": "Answers whether viral DNA is present; useful when serology is unreliable or in chronic or fetal infection."
     },
     {
-     "a": "B19 DNA PCR (blood or marrow)",
-     "b": "Is there active viral replication? Detects virus when serology is equivocal, especially in immunocompromised patients."
-    },
-    {
-     "a": "Complete blood count",
-     "b": "Is there an aplastic crisis? Sudden drop in hemoglobin with reticulocytopenia points to B19‑mediated marrow suppression."
+     "a": "Reticulocyte count",
+     "b": "Answers bone marrow response; low count with anemia supports aplastic crisis."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Supportive care is primary; treat anemia in aplastic crisis and consider IVIG for severe immunocompromised infection. Prevent spread by isolating contagious patients.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "There is no specific antiviral treatment for parvovirus B19. Management is supportive and directed at complications such as severe anemia.",
    "b": [
-    "Red‑cell transfusion for symptomatic anemia or aplastic crisis",
-    "IVIG (pooled immunoglobulin) for chronic infection in immunodeficiency",
-    "No specific antiviral; ribavirin not routinely used",
-    "Isolation until fever resolves and viremia clears (≈1 week)"
+    "Aplastic crisis is treated with red-cell transfusion when anemia is symptomatic or severe.",
+    "Antibiotics and antivirals do not treat parvovirus B19 and should not be used solely for this infection.",
+    "Immunocompromised patients with chronic red-cell aplasia may receive immunoglobulin under specialist care.",
+    "Hand hygiene and respiratory etiquette reduce spread in hospitals and households.",
+    "Pregnant contacts with suspected infection need specialist obstetric assessment and fetal monitoring.",
+    "No vaccine is currently available for routine prevention."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams and clinical reasoning.",
+   "h": "Resistance",
+   "p": "Parvovirus B19 is a small non-enveloped single-stranded DNA virus with one serotype. Infection causes lifelong immunity in most people.",
    "b": [
-    "Parvovirus B19 targets erythroid precursors → pure red‑cell aplasia.",
-    "Contagious period ends when IgM appears; rash phase is non‑infectious.",
-    "In sickle‑cell disease, a sudden drop in hemoglobin with low reticulocytes = aplastic crisis → test for B19."
+    "Non-enveloped capsid resists drying and some disinfectants better than enveloped viruses.",
+    "No specific antiviral treatment is available for parvovirus B19.",
+    "Immunocompromised patients may develop persistent infection and chronic anaemia.",
+    "Previous infection usually protects against repeat clinical disease.",
+    "Intravenous immunoglobulin can help clear persistent infection in selected patients."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "No vaccine is available. Prevention relies on hygiene and protecting high-risk groups, especially pregnant women and people with haemolytic anaemia.",
+   "b": [
+    "Primary prevention: handwashing and avoiding shared cups or utensils during the contagious viraemic phase.",
+    "Secondary prevention: exclude children with slap-cheek rash only while febrile; they are not infectious once rash appears.",
+    "Tertiary prevention: transfuse and monitor patients with aplastic crisis until marrow recovery.",
+    "Vaccination: no licensed parvovirus B19 vaccine exists.",
+    "Screening: not routinely recommended in pregnancy in low-resource settings.",
+    "Public health: isolate immunocompromised patients with chronic anaemia and investigate outbreaks in schools or clinics."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Most infections are mild, but parvovirus B19 can cause severe anaemia when red-cell production stops or crosses the placenta.",
+   "b": [
+    "Aplastic crisis: sudden severe anaemia in patients with high red-cell turnover, such as sickle cell disease.",
+    "Hydrops fetalis: severe fetal anaemia and heart failure after maternal infection in pregnancy.",
+    "Chronic pure red-cell aplasia: persistent anaemia in immunocompromised patients.",
+    "Arthritis: painful joints, especially in adults, usually resolves without joint damage.",
+    "Rare complications include myocarditis and encephalitis."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about fever, slap-cheek rash, joint pain, sickle crises, pregnancy contact and immunodeficiency. Look for pallor, petechiae and joint swelling.",
+   "b": [
+    "Confirm with parvovirus B19 PCR during viraemia or IgM/IgG serology after rash appears.",
+    "Check full blood count and reticulocyte count; reticulocytopenia supports aplastic crisis.",
+    "Differentiate from measles, rubella, drug rash and enteroviral infection.",
+    "Manage aplastic crisis with transfusion support; no specific antiviral is required.",
+    "Counsel pregnant contacts about fetal risk and arrange ultrasound follow-up where available."
+   ],
+   "t": [
+    {
+     "a": "Parvovirus B19 PCR",
+     "b": "Positive during viraemia before rash; indicates current infection and contagiousness."
+    },
+    {
+     "a": "IgM and IgG serology",
+     "b": "IgM indicates recent infection; IgG indicates past infection and immunity."
+    },
+    {
+     "a": "Full blood count with reticulocytes",
+     "b": "Severe anaemia with low reticulocytes suggests aplastic crisis due to marrow suppression."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe anemia with hemodynamic instability",
-  "Fetal hydrops or unexplained miscarriage in a pregnant woman",
-  "Persistent fever and pancytopenia in an immunocompromised patient"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does the rash appear after the fever?",
-   "a": "The rash coincides with antibody formation; immune complexes deposit in skin, causing the characteristic erythema."
+   "q": "What is the typical clinical presentation of parvovirus B19 infection in healthy children?",
+   "a": "Fever, mild upper‑respiratory symptoms followed by a slapped‑cheek rash and possible arthralgia."
   },
   {
-   "q": "Can adults get slapped‑cheek rash?",
-   "a": "Adults rarely develop the classic facial rash; they more often present with arthralgia or a mild flu‑like illness."
+   "q": "Why are patients with hereditary spherocytosis at risk for aplastic crisis?",
+   "a": "Their red‑cell turnover is high; parvovirus B19 halts erythroid precursors, causing sudden severe anemia."
   },
   {
-   "q": "Is there a vaccine for Parvovirus B19?",
-   "a": "No vaccine exists; prevention relies on hygiene and avoiding close contact during the contagious phase."
+   "q": "How is parvovirus B19 infection confirmed in the laboratory?",
+   "a": "Detection of viral DNA by PCR from blood or bone‑marrow; serology shows IgM early, IgG later."
   }
  ],
  "exam": [
-  "Describe the two clinical phases of Parvovirus B19 infection and their pathophysiologic basis.",
-  "A child with sickle‑cell disease presents with sudden anemia and reticulocytopenia. Which test confirms the cause and what is the management?",
-  "Explain why a pregnant woman infected in the first trimester is at risk for fetal hydrops."
+  "What is the next step in a child with sudden drop in hemoglobin and reticulocytopenia? — Check parvovirus B19 PCR and consider transfusion if symptomatic.",
+  "How does the rash of parvovirus B19 differ from measles? — It is a non‑pruritic, erythematous “slapped‑cheek” on face, later lacy reticular on trunk, not confluent.",
+  "Which laboratory finding distinguishes aplastic crisis from hemolytic crisis? — Markedly low reticulocyte count with normal bilirubin.",
+  "Why is parvovirus B19 infection not contagious during the rash phase? — Viremia has resolved; antibodies have neutralized virus.",
+  "What infection control measures are needed for a patient in the febrile stage? — Standard precautions plus droplet isolation until viremia subsides.",
+  "What is the key histologic feature of bone‑marrow in parvovirus B19 aplastic crisis? — Marked reduction of erythroid precursors with normal myeloid series.",
+  "How would you differentiate parvovirus‑induced arthropathy from rheumatoid arthritis? — Transient mono‑ or oligo‑articular pain, no chronic synovitis, resolves with infection.",
+  "What is the recommended management for an aplastic crisis in a patient with sickle cell disease? — Supportive transfusion; monitor for heart failure; treat underlying infection if needed.",
+  "Why are immunocompromised patients at risk for chronic parvovirus B19 infection? — They cannot mount effective IgG response, allowing persistent viremia and anemia.",
+  "What preventive advice should be given to pregnant women regarding parvovirus B20? — Avoid exposure to infected children; infection can cause fetal hydrops."
+ ],
+ "mcqs": [
+  {
+   "q": "A 7‑year‑old with sickle cell disease presents with sudden pallor, Hb 5 g/dL, reticulocyte count 0.2 % and no fever. Which test best confirms parvovirus B19 as the cause?",
+   "o": [
+    "Serum ferritin",
+    "Bone‑marrow biopsy",
+    "Parvovirus B19 PCR on blood",
+    "Direct antiglobulin test",
+    "Serum haptoglobin"
+   ],
+   "a": 2,
+   "e": "PCR detects viral DNA during the aplastic phase; IgM may be negative early. Bone marrow shows hypoplasia but is invasive. Other tests assess hemolysis, not viral infection."
+  },
+  {
+   "q": "During the infectious stage of parvovirus B19, which of the following is true?",
+   "o": [
+    "Patients have a targetoid rash",
+    "Viremia peaks after rash appearance",
+    "Transmission occurs via respiratory droplets",
+    "IgM antibodies are already detectable",
+    "Patients are no longer contagious"
+   ],
+   "a": 2,
+   "e": "Respiratory droplets spread the virus during the febrile viremic stage. Rash and IgM appear later, when contagion has ceased."
+  },
+  {
+   "q": "Which laboratory finding is most characteristic of a parvovirus B19‑induced aplastic crisis?",
+   "o": [
+    "Elevated LDH",
+    "Low haptoglobin",
+    "Reticulocyte count 0.1 %",
+    "Positive direct Coombs test",
+    "Increased indirect bilirubin"
+   ],
+   "a": 2,
+   "e": "Aplastic crisis shows profound reticulocytopenia despite anemia. Hemolysis markers (LDH, haptoglobin, bilirubin) are normal or only mildly altered."
+  },
+  {
+   "q": "A pregnant woman in her second trimester develops a mild rash and arthralgia. Which complication is most concerning for the fetus?",
+   "o": [
+    "Hydrops fetalis",
+    "Neonatal jaundice",
+    "Transient tachypnea",
+    "Neonatal sepsis",
+    "Meconium aspiration"
+   ],
+   "a": 0,
+   "e": "Fetal hydrops results from severe anemia due to transplacental parvovirus infection. Other options are unrelated to parvovirus B19."
+  },
+  {
+   "q": "Which statement best describes the immune phase of parvovirus B19 infection?",
+   "o": [
+    "Virus replicates in the liver causing hepatitis",
+    "IgM antibodies appear before the rash and render the patient non‑contagious",
+    "Cell‑mediated immunity causes bone‑marrow hyperplasia",
+    "Complement activation leads to disseminated intravascular coagulation",
+    "IgG antibodies appear during the febrile phase and increase infectivity"
+   ],
+   "a": 1,
+   "e": "IgM appears as the rash develops, forming immune complexes; at this point the patient is no longer shedding virus. Other statements are inaccurate."
+  },
+  {
+   "q": "In a low‑resource hospital, which diagnostic approach is most feasible to confirm recent parvovirus B19 infection in an outbreak?",
+   "o": [
+    "Quantitative PCR with viral load reporting",
+    "ELISA for IgM antibodies",
+    "Viral culture on fibroblasts",
+    "Bone‑marrow flow cytometry",
+    "Rapid antigen detection strip"
+   ],
+   "a": 1,
+   "e": "IgM ELISA is inexpensive, requires minimal equipment, and detects recent infection. PCR is more sensitive but often unavailable; culture and flow are not practical."
+  },
+  {
+   "q": "A 12‑year‑old boy with sickle cell disease presents with sudden fatigue, pallor and hemoglobin 5 g/dL. No fever, retic count is low. Which is the most appropriate immediate management?",
+   "o": [
+    "Start oral azithromycin",
+    "Administer intravenous ceftriaxone",
+    "Transfuse packed red cells",
+    "Begin high‑dose oral prednisone",
+    "Observe and repeat labs in 48 h"
+   ],
+   "a": 2,
+   "e": "Transfusion corrects severe anemia quickly. Parvovirus B19 causes aplastic crisis; antibiotics, steroids, or observation do not address the acute anemia."
+  },
+  {
+   "q": "A pregnant woman at 20 weeks gestation develops a mild fever and a slapped‑cheek rash. Which test confirms parvovirus B19 infection?",
+   "o": [
+    "Serum IgM ELISA for B19",
+    "Bone‑marrow biopsy",
+    "Rapid influenza antigen test",
+    "Serum hepatitis B surface antigen",
+    "Urine culture"
+   ],
+   "a": 0,
+   "e": "IgM ELISA is the standard diagnostic for acute B19 infection. Bone‑marrow biopsy is unnecessary, and other tests do not detect B19."
+  },
+  {
+   "q": "In an adult with chronic hemolytic anemia who develops an aplastic crisis, which laboratory finding is most characteristic?",
+   "o": [
+    "Elevated reticulocyte count",
+    "Low serum ferritin",
+    "Low reticulocyte count",
+    "Increased lactate dehydrogenase",
+    "Hyperbilirubinemia"
+   ],
+   "a": 2,
+   "e": "Parvovirus B19 suppresses erythropoiesis, causing a low reticulocyte count despite anemia. Other findings may be present but are not specific."
+  },
+  {
+   "q": "Which of the following patients is at highest risk for severe complications from parvovirus B19 infection?",
+   "o": [
+    "A healthy 30‑year‑old man",
+    "A 65‑year‑old with hypertension",
+    "A child with acute lymphoblastic leukemia on chemotherapy",
+    "A woman with well‑controlled asthma",
+    "A teenager with mild eczema"
+   ],
+   "a": 2,
+   "e": "Immunocompromised patients, such as those on chemotherapy, can develop chronic anemia and persistent viremia. Healthy or mildly ill individuals usually have self‑limited disease."
+  },
+  {
+   "q": "A 7‑year‑old with hereditary spherocytosis presents with a rash on the cheeks and arthralgia after a week of mild fever. Which treatment is indicated?",
+   "o": [
+    "Intravenous immunoglobulin",
+    "Oral acyclovir",
+    "Supportive care only",
+    "High‑dose oral corticosteroids",
+    "Immediate splenectomy"
+   ],
+   "a": 2,
+   "e": "Parvovirus B19 infection in children is self‑limited; supportive care suffices. Immunoglobulin is reserved for immunocompromised hosts, antivirals are ineffective, and splenectomy is unrelated."
+  },
+  {
+   "q": "Which preventive measure is most effective in limiting nosocomial spread of parvovirus B19 during the infectious stage?",
+   "o": [
+    "Standard droplet precautions with surgical mask",
+    "Airborne isolation with negative pressure room",
+    "Contact precautions with gown and gloves",
+    "Universal hand hygiene only",
+    "No isolation needed"
+   ],
+   "a": 0,
+   "e": "Parvovirus B19 spreads via respiratory droplets; surgical mask and droplet precautions reduce transmission. Airborne isolation is unnecessary, and contact precautions alone are insufficient."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the structure and genome of parvovirus B19.",
+   "marks": 5,
+   "answer": "Smallest human DNA virus. Non-enveloped. Icosahedral capsid. Single-stranded linear DNA genome. One serotype only."
+  },
+  {
+   "q": "State the two stages of parvovirus B19 disease and when the patient is contagious.",
+   "marks": 5,
+   "answer": "Stage 1 infectious febrile stage: contagious, viraemia, erythroid precursor destruction. Stage 2 symptomatic immune-mediated stage: rash and arthralgia appear with antibody, patient no longer contagious."
+  },
+  {
+   "q": "Why does parvovirus B19 cause aplastic crisis in hereditary spherocytosis?",
+   "marks": 5,
+   "answer": "High red-cell turnover depends on continuous erythroid production. B19 kills erythroid precursors, halting production for about one week, causing sudden severe anaemia."
+  },
+  {
+   "q": "Name the preferred test to confirm acute parvovirus B19 infection.",
+   "marks": 5,
+   "answer": "Polymerase chain reaction testing for parvovirus B19 DNA is important to confirm acute infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss parvovirus B19 infection: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Parvovirus B19 is the only human pathogenic serotype. It is a small non-enveloped icosahedral single-stranded DNA virus. Children aged four to fifteen years are the main reservoir. Infection peaks in late winter and spring. About sixty-five percent of adults are infected by age forty. **Mechanism (4 marks)** Virus replicates in the nasopharynx, causes viraemia, then infects bone marrow erythroid precursors and destroys them. Red-cell production stops for about one week. During stage one the patient is contagious. Rash and arthralgia occur in stage two when antibody and immune complexes appear; the patient is then no longer contagious. **Features (4 marks)** Stage one causes flu-like illness. Stage two causes slapped-cheek facial rash in children, lace-like body rash, and joint pain. In patients with high red-cell turnover such as hereditary spherocytosis, aplastic crisis causes sudden severe anaemia with reticulocytopenia. In pregnancy, infection can cause severe fetal anaemia and hydrops fetalis. **Investigations (4 marks)** Confirm acute infection with parvovirus B19 polymerase chain reaction testing. Assess anaemia with haemoglobin and reticulocyte count. In pregnancy, monitor the fetus with ultrasound for anaemia and hydrops. **Management (2 marks)** Aplastic crisis is managed supportively with red-cell transfusion when indicated. There is no specific antiviral treatment. Exclude pregnant staff from contact with suspected cases. **Complications (2 marks)** Aplastic crisis in chronic haemolytic anaemia. Chronic anaemia in immunodeficiency. Fetal anaemia, hydrops fetalis and pregnancy loss. Transient aplastic crisis may recur with repeat infection in high-turnover states."
+  }
  ],
  "related": [
-  "Human herpesvirus 6",
-  "Epstein‑Barr virus",
-  "Rubella virus",
-  "Hepatitis B virus",
-  "Sickle‑cell disease",
-  "Pure red‑cell aplasia",
-  "Fetal hydrops"
+  "Human parvovirus B19 structure",
+  "Erythroid aplastic crisis",
+  "Hereditary spherocytosis",
+  "Sickle cell disease complications",
+  "Fifth disease (erythema infectiosum)",
+  "PCR diagnostics for viral infections",
+  "Management of anemia in low‑resource settings",
+  "Infection control in low‑resource hospitals"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

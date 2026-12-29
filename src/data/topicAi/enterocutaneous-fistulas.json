@@ -1,169 +1,435 @@
 {
  "medical": true,
- "title": "Enterocutaneous Fistula",
+ "clinicalScope": "Enterocutaneous fistula in adult surgical patients, especially postoperative cases in low‑resource East African hospitals",
+ "title": "Enterocutaneous Fistula Overview",
  "subject": "Surgery",
- "summary": "An enterocutaneous fistula (ECF) is an abnormal tract between the gastrointestinal lumen and skin, causing loss of fluid, electrolytes, and nutrients. Management focuses on source control, nutrition, and sepsis prevention, with higher mortality in low‑resource settings.",
+ "summary": "An enterocutaneous fistula is an abnormal tract linking the intestinal lumen to the skin, causing loss of fluid, electrolytes and nutrients. In surgical practice it most often follows abdominal operations and carries high morbidity in low‑resource settings.",
  "aka": [
-  "enterocutaneous fistula"
+  "Entero‑cutaneous fistula"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Abnormal communication between bowel lumen and skin"
+  },
+  {
+   "a": "Output",
+   "b": "Low <200 mL/24 h, moderate 200‑500 mL/24 h, high >500 mL/24 h"
+  },
+  {
+   "a": "Mortality",
+   "b": "5‑20 % mainly sepsis, malnutrition, electrolyte loss"
+  },
+  {
+   "a": "Key risk",
+   "b": "Post‑operative anastomotic leak"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "An ECF is a pathological communication that allows intestinal contents to exit through the skin. Diagnosis is clinical: visible external opening with stool or bilious drainage, confirmed by contrast study if needed.",
+   "h": "Definition and classification",
+   "p": "Enterocutaneous fistula (ECF) is a pathological tract from any part of the gastrointestinal tract to the cutaneous surface. Classification is based on output volume and anatomical location.",
    "b": [
-    "External opening with enteric output",
-    "Surrounding skin irritation or maceration",
-    "Fistula output measured in mL/24 h"
+    "Low‑output fistula (<200 mL/24 h) usually distal colon, easier to manage",
+    "Moderate‑output fistula (200‑500 mL/24 h) often mid‑small bowel, requires careful fluid balance",
+    "High‑output fistula (>500 mL/24 h) typically proximal small bowel, highest mortality risk",
+    "External opening may be single or multiple, surrounded by macerated skin",
+    "Fistula may be simple (single tract) or complex (multiple tracts, associated abscess)",
+    "Classification guides nutritional support and timing of definitive surgery"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The most widely used classification is based on output volume and anatomical location, which predicts nutritional loss and mortality risk.",
+   "h": "Epidemiology",
+   "p": "Enterocutaneous fistulas occur worldwide but are disproportionately common after abdominal surgery in low‑resource settings such as Kenya and neighboring countries.",
    "b": [
-    "Low output: <200 mL/24 h (usually distal colon)",
-    "Moderate output: 200‑500 mL/24 h",
-    "High output: >500 mL/24 h (proximal small bowel)",
-    "Proximal location and high output carry highest mortality"
+    "Incidence after major abdominal surgery ranges 2‑5 % in low‑resource hospitals",
+    "Post‑operative fistulas account for >80 % of all ECFs in East Africa",
+    "Patients with Crohn’s disease or abdominal tuberculosis have higher spontaneous fistula rates",
+    "Male to female ratio roughly 1.2:1 in surgical series",
+    "Most cases present within 2 weeks of operation, median 10 days",
+    "Mortality is higher (up to 20 %) than high‑resource settings due to delayed nutrition and sepsis control"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource hospitals, postoperative leaks dominate, but infectious and inflammatory conditions are also common.",
+   "h": "Surgical anatomy",
+   "p": "Understanding the layers of the abdominal wall and mesenteric blood supply explains fistula formation and guides operative repair.",
    "b": [
-    "Post‑operative anastomotic leak (most common)",
-    "Inflammatory bowel disease (Crohn’s, ulcerative colitis)",
-    "Abdominal tuberculosis or perforated typhoid",
-    "Radiation enteritis",
-    "Trauma or penetrating injury",
-    "Neoplasia with tumor erosion",
-    "Herbal or traditional remedies causing ulceration"
+    "Fistula tract traverses peritoneum, transversus abdominis, internal oblique, external oblique and skin",
+    "Mesenteric vessels (superior mesenteric artery branches) supply proximal small bowel, vulnerable after anastomotic leak",
+    "Inferior mesenteric artery supplies distal colon; low‑output fistulas often involve this region",
+    "Nerves: lower thoracic intercostal nerves (T7‑T12) and iliohypogastric nerve innervate skin overlying fistula, causing pain on palpation",
+    "Landmark: McBurney’s point may be near fistula from right colon anastomosis",
+    "Lymphatics follow mesenteric vessels; infection can spread to regional nodes, influencing sepsis risk"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often present with a draining wound, abdominal pain, and systemic signs of fluid loss or infection.",
+   "h": "Aetiology and risk factors",
+   "p": "Most enterocutaneous fistulas arise after surgery, but underlying disease and patient factors also contribute.",
    "b": [
-    "Visible stool, bile, or serous fluid from skin",
-    "Peri‑fistular skin maceration, erythema, or ulceration",
-    "Fever, tachycardia, hypotension if sepsis",
-    "Dehydration, weight loss, electrolyte abnormalities"
+    "Post‑operative anastomotic leak is the single most common cause, especially after emergency laparotomy",
+    "Inflammatory bowel disease (Crohn’s) creates transmural ulcers that can perforate to skin",
+    "Abdominal tuberculosis can cause ulcerated ileocecal lesions that form fistulas",
+    "Radiation enteritis weakens bowel wall, predisposing to fistulation after surgery",
+    "Malnutrition, anemia and hypoalbuminaemia impair wound healing and increase fistula risk",
+    "Inadequate intra‑abdominal drainage or missed injuries during surgery raise likelihood of ECF formation"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathogenesis: how it develops",
+   "p": "An enterocutaneous fistula develops when a breach in the bowel wall allows luminal contents to track through soft tissues to the skin, creating a persistent abnormal tract. This process is driven by ongoing inflammation, infection, or impaired healing at the surgical or inflammatory site.",
+   "b": [
+    "Bowel perforation or anastomotic leak creates a full-thickness defect in the gut wall.",
+    "Gastric or intestinal contents leak into the peritoneal cavity or soft tissues.",
+    "Enzymatic digestion of surrounding fascia and muscle weakens tissue planes.",
+    "Inflammatory exudate organizes into a tract connecting the lumen to the skin surface.",
+    "Skin over the tract becomes denuded, macerated, and prone to secondary infection.",
+    "Persistent output leads to fluid, electrolyte, and protein depletion measurable as high fistula output."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Grossly, the fistula appears as a denuded, often irregular tract lined by inflamed granulation tissue connecting the bowel lumen to the cutaneous surface. Microscopically, there is chronic inflammation, ulceration of the overlying epidermis, and fibrous tract formation with mixed inflammatory cell infiltration.",
+   "b": [
+    "Gross: Irregular tract connecting bowel serosa to skin, lined by friable granulation tissue.",
+    "Microscope: Ulcerated epidermis overlying chronic inflammatory infiltrate in the tract wall.",
+    "Bowel segment: Thinned muscularis propria and possible focal necrosis at the defect site.",
+    "Surrounding soft tissue: Fibrosis and adhesions forming the tract pathway.",
+    "Skin: Acanthosis, parakeratosis, and chronic dermatitis from continuous effluent exposure.",
+    "Lymphatics: Possible obstruction or fistula tract involvement with lymphorrhea formation."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with continuous or intermittent drainage of gastrointestinal contents from a skin opening, accompanied by local skin irritation, pain, and systemic signs of malnutrition or sepsis depending on output volume and location. The clinical picture is dominated by the fistula's output characteristics and complications.",
+   "b": [
+    "Skin: Erythema, maceration, and excoriation around the external opening from effluent exposure.",
+    "Output: Measured in mL/24h; high output >500 mL/24h indicates proximal small bowel origin.",
+    "Abdominal: Distension, nausea, or vomiting if associated obstruction or delayed gastric emptying.",
+    "Systemic: Weight loss, protein-energy malnutrition, and fatigue from chronic nutrient loss.",
+    "Infection: Fever, cellulitis, or abscess formation at the fistula site or intra-abdominally.",
+    "Electrolytes: Hypokalemia, hyponatremia, or metabolic acidosis from high-volume output losses."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed surgical history is essential, particularly prior abdominal operations, inflammatory bowel disease diagnosis, or intra-abdominal infections. Examination focuses on identifying the fistula location, characterizing the output, assessing skin integrity, and evaluating for signs of sepsis or fluid depletion.",
+   "b": [
+    "History: Document all prior abdominal surgeries, drain placements, and Crohn's disease status.",
+    "Fistula location: Palpate and mark the external opening; trace to abdominal site if possible.",
+    "Output character: Note color (clear, bilious, feculent), consistency, and volume over 24 hours.",
+    "Skin: Assess for excoriation, cellulitis, or necrosis around the cutaneous aperture.",
+    "Hydration: Check for orthostatic vital signs, dry mucous membranes, and skin turgor.",
+    "Abdomen: Inspect for scar tenderness, distension, palpable masses, or surgical wounds dehiscence."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Identify fistula output, source, and complications using bedside and laboratory tools. Interpretation guides nutrition and sepsis control.",
+   "b": [
+    "Measure fistula output over 24 h;",
+    "Obtain serum electrolytes; low sodium or chloride suggests high‑output loss requiring replacement.",
+    "Serum albumin <30 g/L indicates malnutrition and predicts delayed closure.",
+    "Abdominal CT with oral contrast delineates tract anatomy and detects intra‑abdominal abscesses.",
+    "Blood cultures if fever; positive cultures confirm septic source needing targeted antibiotics."
+   ],
    "t": [
     {
-     "a": "Fistulogram (water‑soluble contrast)",
-     "b": "What is the anatomy of the tract? – Shows origin, course, and distal obstruction."
+     "a": "Serum electrolytes",
+     "b": "Answers electrolyte loss; hyponatraemia or hypochloraemia signals need for IV replacement."
     },
     {
-     "a": "Serum electrolytes, albumin, CRP",
-     "b": "Is the patient malnourished or septic? – Low albumin/↑CRP suggest poor nutrition and inflammation."
+     "a": "Serum albumin",
+     "b": "Answers nutritional status; <30 g/L predicts poor healing and guides early enteral/parenteral nutrition."
     },
     {
-     "a": "Abdominal ultrasound (if CT unavailable)",
-     "b": "Is there an intra‑abdominal collection? – Detects abscess or fluid collection."
+     "a": "Contrast‑enhanced CT abdomen",
+     "b": "Answers anatomical source and associated collections; contrast extravasation confirms active fistula, abscesses require drainage."
     },
     {
-     "a": "Stool output measurement (24‑h collection)",
-     "b": "What is the output volume? – Guides classification and nutrition plan."
-    },
-    {
-     "a": "HIV test (baseline in high‑prevalence area)",
-     "b": "Does immunosuppression contribute? – Positive result may affect healing and infection risk."
+     "a": "Blood cultures",
+     "b": "Answers presence of systemic infection; growth directs antibiotic choice."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications drive mortality and dictate urgent action.",
+   "h": "Differential diagnosis",
+   "p": "Consider other causes of abdominal wall drainage or loss of enteric contents before labeling an enterocutaneous fistula.",
    "b": [
-    "Sepsis with hypotension or organ dysfunction",
-    "High‑output (>500 mL/24 h) leading to acute renal failure",
-    "Electrolyte derangements (hypokalemia, metabolic acidosis)",
-    "Skin necrosis or massive hemorrhage from the tract",
-    "Abdominal compartment syndrome"
+    "Post‑operative wound dehiscence with exposed bowel; lacks continuous enteric output through skin.",
+    "Spontaneous abdominal wall sinus from tuberculous abscess; output is purulent, not enteric.",
+    "Entero‑atmospheric fistula after open abdomen; output directly from exposed viscera, no tract.",
+    "Dermatologic ulcer with fecal staining from incontinence; skin changes without true tract.",
+    "Parenteral nutrition catheter site infection; drainage is serous or purulent, not enteric."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, control output, replace fluids/nutrients, and prevent infection.",
+   "h": "Severity and staging",
+   "p": "Classify fistulas to predict outcome and plan treatment. Output volume and anatomical location are primary determinants.",
    "b": [
-    "Source control: surgical repair or percutaneous drainage if sepsis",
-    "Broad‑spectrum antibiotics covering gram‑negative and anaerobes (e.g., ampicillin‑sulbactam, metronidazole) – avoid nephrotoxic agents in renal failure",
-    "Fluid replacement: replace losses 1‑1.5 × measured output; add potassium as needed",
-    "Enteral nutrition if distal gut usable; otherwise, parenteral nutrition for high‑output or proximal fistulas",
-    "Skin protection: barrier dressings, frequent change, topical antiseptics",
-    "Avoid nasogastric suction in high‑output proximal fistulas – worsens loss"
+    "Low output (<200 mL/24 h) usually distal colon; lowest mortality, often closes spontaneously.",
+    "Moderate output (200‑500 mL/24 h) often mid‑small bowel; intermediate risk, may need nutritional support.",
+    "High output (>500 mL/24 h) typically proximal small bowel; highest mortality, requires aggressive fluid/electrolyte replacement.",
+    "Complex fistula: multiple tracts, associated abscess, or hostile abdomen; staged management essential.",
+    "Short‑bowel syndrome after resection adds intestinal failure, worsening prognosis."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term care aims to close the fistula and restore nutrition.",
+   "h": "Management, step by step",
+   "p": "Control sepsis, protect skin, replace losses, and provide nutrition before definitive closure. Approach is sequential and adaptable.",
    "b": [
-    "Weekly output measurement and wound assessment",
-    "Nutritional labs every 1‑2 weeks",
-    "Optimize glycemic control, treat anemia, and manage HIV/TB if present",
-    "Elective definitive surgery after sepsis control and nutritional repletion (usually >6 weeks)",
-    "Educate patients on wound care and signs of infection"
+    "Stabilize airway, breathing, circulation; give isotonic fluids targeting urine output 0.5‑1 mL/kg/h.",
+    "Replace electrolytes; give potassium chloride and sodium chloride to correct deficits from output loss.",
+    "Apply barrier skin dressing (e.g., zinc‑oxide paste) to prevent maceration and infection.",
+    "Start broad‑spectrum antibiotics covering gram‑negative and anaerobes; de‑escalate after cultures.",
+    "Initiate nutritional support: enteral feeding distal to fistula if possible, otherwise parenteral nutrition aiming for 25‑30 kcal/kg/day.",
+    "Control source: percutaneous drainage of collections or surgical re‑exploration if ongoing leak or uncontrolled sepsis.",
+    "Re‑evaluate fistula after 4‑6 weeks of optimal support; consider definitive surgery if no closure and patient nutritionally optimized."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgical repair is indicated when fistula persists >4 weeks, high output, sepsis, or anatomical complexity. Goal is to restore bowel continuity and skin integrity.",
    "b": [
-    "Entero‑atmospheric fistula – open abdomen without overlying skin",
-    "Entero‑enteric fistula – internal bowel‑to‑bowel connection",
-    "Cutaneous abscess with feculent discharge – no true tract"
+    "Indications: >4 weeks duration, output >500 mL/24 h, uncontrolled sepsis, proximal location, failed conservative management",
+    "Options: primary resection‑anastomosis, staged resection with temporary stoma, fistula takedown with tissue flap",
+    "Key steps: patient optimisation, midline laparotomy, adhesiolysis, identify fistula tract, resect diseased segment, perform tension‑free anastomosis",
+    "Structures at risk: adjacent ureters, major vessels, duodenum, colon, and abdominal wall nerves",
+    "Post‑op care: fluid/electrolyte replacement, wound protection, early enteral nutrition, monitor for leak or wound infection"
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Pharmacology of the drugs used",
+   "p": "Medical therapy supports surgery by controlling infection, reducing output, and providing nutrition. Antibiotics and somatostatin analogues are core agents.",
    "b": [
-    "Normal CRP early in sepsis – may be falsely low in immunocompromised patients",
-    "Serum albumin low for chronic disease, not acute loss – does not reflect current fluid status",
-    "Ultrasound may miss a deep fistulous tract – consider CT or fistulogram if suspicion remains"
+    "Broad‑spectrum IV antibiotics (e.g., piperacillin‑tazobactam) inhibit bacterial cell‑wall synthesis; renal excretion; monitor renal function and liver enzymes",
+    "Metronidazole disrupts DNA synthesis in anaerobes; hepatic metabolism; watch for peripheral neuropathy; avoid in severe liver disease",
+    "Octreotide mimics somatostatin, decreasing gastrointestinal secretions via Gi‑protein inhibition; renal clearance; monitor glucose and gallstone formation",
+    "Total parenteral nutrition provides amino acids, glucose, lipids; central venous infusion; monitor triglycerides, electrolytes, liver enzymes",
+    "Proton‑pump inhibitor reduces gastric acidity, enhancing ulcer healing; hepatic metabolism via CYP2C19; monitor magnesium and risk of C. difficile"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Early recognition of deterioration prevents mortality. Watch for signs of ongoing loss, infection, or abdominal compartment syndrome.",
+   "b": [
+    "High‑output >500 mL/24 h persisting >2 weeks indicates inadequate control, risk of dehydration and electrolyte loss",
+    "Sepsis signs: fever, tachycardia, hypotension, rising white cell count, new organ dysfunction",
+    "Skin maceration with foul odor suggests local infection; requires wound care and possible debridement",
+    "Abdominal compartment syndrome: tense abdomen, decreased urine output, rising airway pressures; emergency decompressive laparotomy needed",
+    "Anastomotic leak: sudden increase in abdominal pain, peritoneal signs, drain output change; requires imaging and possible re‑operation"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management must be adapted for vulnerable populations, balancing efficacy with safety in low‑resource settings.",
+   "b": [
+    "Pregnancy: avoid teratogenic antibiotics (e.g., fluoroquinolones); use beta‑lactams and metronidazole; monitor fetal growth",
+    "Breastfeeding: most beta‑lactams and metronidazole are compatible; avoid high‑dose octreotide unless benefits outweigh risk",
+    "Children: weight‑based dosing of antibiotics; consider growth impact of prolonged TPN; surgical timing similar to adults",
+    "Older people: reduced renal clearance mandates dose adjustment of renally cleared antibiotics; higher risk of wound dehiscence",
+    "Renal disease: avoid nephrotoxic agents; use dose‑adjusted piperacillin‑tazobactam; monitor serum creatinine",
+    "HIV: higher infection risk; ensure CD4 count optimization; avoid drug interactions with antiretrovirals, especially protease inhibitors"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden increase in output >500 mL/24 h with hypotension",
-  "Fever >38 °C and tachycardia >120 bpm",
-  "Rapid skin breakdown or massive bleeding from the tract"
+  "Fever above 38.5°C with abdominal pain or rigors",
+  "Sudden abdominal distension with tenderness or guarding",
+  "Persistent vomiting or inability to tolerate oral intake",
+  "Signs of sepsis: fast heart rate, low blood pressure, confusion",
+  "Fistula output suddenly stops suggesting possible bowel obstruction"
  ],
  "faq": [
   {
-   "q": "Why is high output more dangerous than low output?",
-   "a": "High output causes greater fluid, electrolyte, and nutrient loss, leading quickly to dehydration, renal failure, and malnutrition."
+   "q": "What is an enterocutaneous fistula?",
+   "a": "An abnormal tract between the bowel and skin causing loss of fluid, electrolytes, and nutrients."
   },
   {
-   "q": "Can an ECF close on its own?",
-   "a": "Spontaneous closure occurs in <30 % of low‑output, distal fistulas when infection is controlled and nutrition is adequate."
+   "q": "How is fistula output classified?",
+   "a": "Low output <200 mL/24 h; moderate 200‑500 mL/24 h; high output >500 mL/24 h."
   },
   {
-   "q": "When is surgery indicated?",
-   "a": "When sepsis persists despite drainage, the fistula is high‑output with proximal origin, or after 6 weeks of optimal medical therapy without closure."
+   "q": "What is the most common cause?",
+   "a": "Post‑operative anastomotic leak."
   }
  ],
  "exam": [
-  "What bedside findings differentiate a high‑output proximal ECF from a low‑output distal one? — Measure 24‑h output, note stool characteristics, and locate the opening relative to the umbilicus.",
-  "A patient with a postoperative ECF has a serum albumin of 2.5 g/dL but normal CRP. How do you interpret this? — Low albumin reflects chronic loss; normal CRP does not exclude early sepsis, so monitor closely.",
-  "Why is total parenteral nutrition preferred over enteral feeding in a high‑output jejunal fistula? — Enteral feeds increase fistula output and risk of electrolyte loss; TPN bypasses the gut and allows healing.",
-  "Which antibiotic regimen is appropriate for an ECF in a setting with high rates of anaerobic infection and limited drug formulary? — Ampicillin‑sulbactam plus metronidazole covers gram‑negatives and anaerobes without needing expensive carbapenems.",
-  "A patient’s fistula output suddenly rises to 800 mL/24 h with new fever. What is your next step? — Assume sepsis; obtain cultures, start broad‑spectrum antibiotics, and assess for intra‑abdominal collection needing drainage.",
-  "How does HIV infection affect the prognosis of an ECF? — Immunosuppression delays healing, increases infection risk, and may require earlier surgical intervention.",
-  "When is a fistulogram preferred over CT in low‑resource hospitals? — When CT is unavailable or contraindicated; contrast study directly visualises the tract and distal patency.",
-  "What skin care measures reduce morbidity around an ECF? — Use barrier creams, sterile dressings, and change dressings every 24 h to prevent maceration and secondary infection."
+  "What is the first step in assessing a patient with a suspected enterocutaneous fistula? — A thorough history and examination to identify the fistula location, output volume, and any signs of sepsis or obstruction.",
+  "How is the output volume of an enterocutaneous fistula measured and classified? — Measured in mL/24 h; low output <200 mL/24 h (usually distal), moderate 200‑500 mL/24 h, high output >500 mL/24 h (proximal small bowel).",
+  "Why is high-output proximal enterocutaneous fistula associated with the highest mortality? — Due to massive fluid, electrolyte, and nutrient loss leading to dehydration, malnutrition, and metabolic acidosis.",
+  "What are the key components of initial non-operative management? — Skin protection, fluid and electrolyte replacement, nutritional support, and control of sepsis.",
+  "Which drug class is relatively contraindicated in the routine management of enterocutaneous fistulas and why? — Opioids should be used cautiously as they can decrease gut motility and potentially worsen obstruction or delay diagnosis.",
+  "How does abdominal tuberculosis present as an enterocutaneous fistula and what distinguishes it? — Presents with chronic sinus tracts, often in the context of peritoneal tuberculosis; distinguished by caseous material, poor response to conservative treatment, and positive TB serology or histology.",
+  "What clinical sign suggests developing abdominal compartment syndrome in a patient with an enterocutaneous fistula? — Oliguria, rising intra-abdominal pressure, and new-onset respiratory compromise; diagnosed clinically and requires emergent laparotomy.",
+  "When would surgical intervention be considered for an enterocutaneous fistula? — After a period of conservative management (usually 3‑6 months), if the fistula fails to close, is high output, or has a identifiable anatomical cause amenable to repair.",
+  "Describe the clinical features of a 'high-output' enterocutaneous fistula and the specific electrolyte disturbances to monitor. — Output >500 mL/24 h from proximal small bowel; monitor for hypokalemia, hyponatremia, metabolic acidosis, and volume depletion.",
+  "What is the significance of the 'output to intake ratio' in managing enterocutaneous fistulas? — A ratio >0.5 indicates high output and predicts poor spontaneous closure, necessitating aggressive nutritional and fluid support.",
+  "How should the skin around an enterocutaneous fistula be managed to prevent complications? — Keep clean and dry, use barrier creams or ostomy paste to protect from maceration, and use absorbent dressings to manage output."
+ ],
+ "mcqs": [
+  {
+   "q": "Which is the most common cause of enterocutaneous fistula?",
+   "o": [
+    "Abdominal tuberculosis",
+    "Inflammatory bowel disease",
+    "Postoperative anastomotic leak",
+    "Trauma",
+    "Radiation enteritis"
+   ],
+   "a": 2,
+   "e": "Postoperative anastomotic leak is the most common cause. Inflammatory bowel disease and abdominal tuberculosis are less frequent causes."
+  },
+  {
+   "q": "Which finding best supports the diagnosis of enterocutaneous fistula?",
+   "o": [
+    "Fever alone",
+    "Skin opening with enteric output",
+    "Jaundice",
+    "Oliguria",
+    "Hypoglycaemia"
+   ],
+   "a": 1,
+   "e": "An external opening with enteric output defines the fistula. Fever, jaundice, oliguria and hypoglycaemia are nonspecific and do not establish the diagnosis."
+  },
+  {
+   "q": "A patient with a high-output proximal enterocutaneous fistula develops weakness and poor wound healing. What problem is most likely?",
+   "o": [
+    "Intestinal failure with nutrient malabsorption",
+    "Excess oral intake",
+    "Hyperglycaemia",
+    "Polycythaemia",
+    "Hypertension"
+   ],
+   "a": 0,
+   "e": "High proximal output causes loss of nutrients and fluid, leading to intestinal failure, malnutrition and poor healing. The other options are not typical direct consequences."
+  },
+  {
+   "q": "Which complication contributes most to mortality in enterocutaneous fistula?",
+   "o": [
+    "Sepsis",
+    "Hyperkalaemia",
+    "Hypocalcaemia",
+    "Glycosuria",
+    "Leukocytosis"
+   ],
+   "a": 0,
+   "e": "Sepsis, together with malnutrition and fluid-electrolyte disturbance, is a major cause of death. The other listed findings are not the principal drivers of mortality."
+  },
+  {
+   "q": "Which is the most common cause of an enterocutaneous fistula?",
+   "o": [
+    "Abdominal tuberculosis",
+    "Inflammatory bowel disease",
+    "Postoperative anastomotic leak",
+    "Trauma",
+    "Radiation enteritis"
+   ],
+   "a": 2,
+   "e": "Postoperative anastomotic leak is the most common cause. Inflammatory bowel disease and abdominal tuberculosis are less frequent causes."
+  },
+  {
+   "q": "A patient with a high-output proximal enterocutaneous fistula develops weakness and poor wound healing. What is the main concern?",
+   "o": [
+    "Hyperglycaemia",
+    "Fluid and electrolyte loss with malnutrition",
+    "Hyperkalaemia",
+    "Hypertension",
+    "Polycythaemia"
+   ],
+   "a": 1,
+   "e": "High-output fistulas cause loss of fluid, electrolytes and nutrients, leading to dehydration, electrolyte disturbance and malnutrition. These increase mortality."
+  },
+  {
+   "q": "A patient with an enterocutaneous fistula has fever, tachycardia and purulent discharge around the opening. What is the priority?",
+   "o": [
+    "Immediate fistula closure",
+    "Control sepsis and drain any abscess",
+    "Start oral feeding",
+    "Observe for 24 hours",
+    "Apply a tight pressure dressing"
+   ],
+   "a": 1,
+   "e": "Sepsis and undrained abscess are major causes of death. Source control and sepsis treatment come before definitive fistula repair."
+  },
+  {
+   "q": "Which finding indicates an enterocutaneous fistula rather than a simple wound infection?",
+   "o": [
+    "Enteric material draining from the skin opening",
+    "Erythema around the wound",
+    "Fever alone",
+    "Increased wound pain",
+    "Serous drainage only"
+   ],
+   "a": 0,
+   "e": "An enterocutaneous fistula is defined by bowel contents draining through a skin opening. Redness, fever or pain can occur in wound infection without a fistula."
+  },
+  {
+   "q": "A malnourished patient with an enterocutaneous fistula is being prepared for definitive surgery. When is surgery generally best undertaken?",
+   "o": [
+    "Immediately on diagnosis",
+    "After sepsis control and nutritional optimisation",
+    "Only after output stops completely",
+    "Within six hours of presentation",
+    "Never; fistulas always heal spontaneously"
+   ],
+   "a": 1,
+   "e": "Definite repair is delayed until infection is controlled and nutrition improves. Operating in the inflamed, malnourished state increases failure and mortality."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the three most common causes of enterocutaneous fistula in low‑resource settings and how does each predispose to fistula formation?",
+   "marks": 5,
+   "answer": "Post‑operative anastomotic leak – breakdown of suture line creates a tract to skin. Crohn’s disease – transmural inflammation and ulceration breach wall. Abdominal tuberculosis – caseating granulomas cause necrosis and perforation to skin."
+  },
+  {
+   "q": "Define low, moderate and high output enterocutaneous fistula and explain why output level influences management priorities.",
+   "marks": 5,
+   "answer": "Low output: <200 mL/24 h, usually distal colon. Moderate output: 200‑500 mL/24 h. High output: >500 mL/24 h, usually proximal small bowel. Higher output causes greater fluid, electrolyte and nutrient loss, requiring aggressive resuscitation, parenteral nutrition and earlier operative consideration."
+  },
+  {
+   "q": "List the key investigations required to characterise an enterocutaneous fistula and the specific information each provides.",
+   "marks": 5,
+   "answer": "Fistulogram – delineates tract anatomy and distal patency. Contrast‑enhanced CT abdomen – shows intra‑abdominal collections, bowel continuity and sepsis source. Serum electrolytes and albumin – assess fluid loss and nutritional status. Stool output measurement – quantifies fistula output."
+  },
+  {
+   "q": "Explain the three pillars of definitive management of enterocutaneous fistula and how they interrelate.",
+   "marks": 5,
+   "answer": "Source control – drainage of abscesses and control of sepsis. Nutritional support – replace losses via parenteral or enteral feeding to promote healing. Optimisation of physiology – correct electrolytes, treat infection and maintain skin integrity; all enable definitive closure."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation and investigation of enterocutaneous fistula, emphasizing challenges in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Enterocutaneous fistula (ECF) forms when a breach in the gastrointestinal wall communicates with the skin. Most often this follows an anastomotic leak where suture failure allows intestinal contents to dissect through tissue planes. Inflammatory conditions such as Crohn’s disease cause transmural ulceration that can perforate. Abdominal tuberculosis produces caseating necrosis that similarly breaches the wall. The resulting tract allows continuous loss of fluid, electrolytes and nutrients, leading to intestinal failure. **Clinical Presentation (5 marks)** Patients present with an external opening on the abdomen discharging enteric material. Output may be serous, bilious or feculent depending on location. High‑output fistulas (>500 mL/24 h) cause rapid dehydration, hyponatraemia, hypokalaemia and hypoalbuminaemia. Skin surrounding the opening becomes macerated, erythematous and painful. Systemic sepsis, fever and tachycardia are common when intra‑abdominal collections develop. In low‑resource settings, delayed presentation and limited wound care exacerbate skin breakdown. **Investigation (5 marks)** A fistulogram with water‑soluble contrast maps the tract, identifies distal patency and excludes multiple branches. Contrast‑enhanced CT of the abdomen provides cross‑sectional detail of collections, bowel continuity and any obstructing adhesions. Basic laboratory tests – full blood count, serum electrolytes, renal function and albumin – quantify fluid loss and nutritional deficit. Measuring daily fistula output standardises classification and guides therapy. **Challenges in Low‑Resource Hospitals (5 marks)** Imaging may be limited; reliance on bedside fistulogram with plain radiography is common. Parenteral nutrition formulations are scarce, so clinicians must use locally available amino‑acid solutions or high‑protein enteral feeds via distal feeding tubes. Infection control is hampered by limited sterile supplies, increasing sepsis risk. Staff may have limited experience with complex wound care, leading to delayed source control and higher mortality (5‑20 %). Multidisciplinary collaboration, even with minimal resources, remains essential for successful outcomes."
+  },
+  {
+   "q": "Outline the comprehensive management plan for a high‑output enterocutaneous fistula in a low‑resource setting, covering initial resuscitation, nutritional support, infection control, wound care and timing of definitive surgery.",
+   "marks": 20,
+   "answer": "**Initial Resuscitation (4 marks)** Replace fluid losses with isotonic crystalloids, targeting urine output > 0.5 mL/kg/h. Correct electrolyte deficits – replace potassium, magnesium and bicarbonate as indicated. Monitor vital signs and urine output hourly. **Nutritional Support (5 marks)** Assess nutritional status (albumin < 30 g/L indicates severe deficit). For high‑output proximal fistulas, initiate total parenteral nutrition using available amino‑acid solutions, glucose and lipid emulsions; If parenteral supplies are limited, place a distal feeding tube beyond the fistula and deliver elemental enteral formula, monitoring for tolerance. **Infection Control (4 marks)** Obtain cultures from fistula output and any drains. Start broad‑spectrum antibiotics covering gram‑negative and anaerobic organisms (e.g., ampicillin‑sulbactam) until sensitivities return. Drain all intra‑abdominal collections percutaneously or surgically; ensure adequate source control before definitive repair. **Wound Care (3 marks)** Apply barrier creams or hydrocolloid dressings to protect skin from maceration. Change dressings at least daily; use saline irrigation to cleanse the periwound area. Involve nursing staff in education on fistula output measurement. **Timing of Definitive Surgery (4 marks)** Delay operative closure until sepsis resolved, nutritional parameters improve (albumin > 30 g/L, weight stabilised) and output is reduced (<200 mL/24 h). Perform a single‑stage resection with primary anastomosis if the bowel is healthy; otherwise consider staged resection with temporary stoma. Ensure postoperative monitoring for recurrence, wound infection and electrolyte disturbances."
+  }
  ],
  "related": [
-  "Entero‑atmospheric fistula",
-  "Entero‑enteric fistula",
-  "Abdominal abscess",
+  "Abdominal tuberculosis",
+  "Anastomotic leak",
+  "Short bowel syndrome",
+  "Abdominal compartment syndrome",
+  "Malnutrition",
   "Sepsis",
-  "Nutritional support in surgery",
-  "Post‑operative wound infection"
+  "Nutritional support",
+  "Parenteral nutrition"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-11",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

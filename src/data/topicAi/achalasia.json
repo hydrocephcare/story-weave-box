@@ -1,177 +1,526 @@
 {
  "medical": true,
+ "clinicalScope": "Achalasia is an oesophageal motility disorder causing dysphagia and regurgitation, affecting all ages but more common in adults.",
  "title": "Achalasia",
  "subject": "Medicine",
- "summary": "Achalasia is a motor disorder of the esophagus caused by loss of inhibitory neurons, leading to failure of lower esophageal sphincter relaxation and aperistalsis. Diagnosis relies on clinical features and targeted investigations, while management focuses on relieving obstruction and preventing complications.",
+ "summary": "Achalasia is a disorder where the lower oesophageal sphincter fails to relax and peristalsis is absent, causing food to collect and regurgitate. It is idiopathic in primary form and can be secondary to Chagas disease or other neuropathies.",
  "aka": [
-  "Esophageal achalasia",
-  "Primary achalasia"
+  "Oesophageal achalasia",
+  "Cardiospasm"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "LES failure to relax + absent peristalsis"
+  },
+  {
+   "a": "Key sign",
+   "b": "Regurgitation of undigested food"
+  },
+  {
+   "a": "Main test",
+   "b": "Barium swallow shows 'bird's beak'"
+  },
+  {
+   "a": "First step",
+   "b": "OGD to exclude cancer"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Achalasia is defined by incomplete relaxation of the lower esophageal sphincter (LES), elevated LES resting pressure, and absent peristalsis in the body of the esophagus.",
+   "h": "Definition and classification",
+   "p": "Achalasia is an oesophageal motility disorder characterised by impaired relaxation of the lower oesophageal sphincter and absent or abnormal oesophageal peristalsis, leading to functional obstruction and proximal dilatation. Primary achalasia is idiopathic; secondary achalasia results from identifiable causes such as Chagas disease or autonomic neuropathy.",
    "b": [
-    "Primary (idiopathic) – loss of nitric‑oxide and VIP neurons in the myenteric plexus.",
-    "Secondary – Chagas disease, diabetes, amyloidosis, malignancy, post‑viral neuropathy."
+    "LES fails to relax during swallowing",
+    "Absent peristalsis in the distal oesophagus",
+    "Primary form is idiopathic",
+    "Secondary form linked to Chagas disease",
+    "Tertiary oesophageal spasms may coexist",
+    "Classification: primary vs secondary"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Achalasia affects adults worldwide with equal sex distribution; peak onset between 30 and 60 years. In East Africa, Chagas disease is a leading cause of secondary achalasia, particularly in rural areas. Overall prevalence is estimated at 1 in 100,000, but underdiagnosis is common in low-resource settings.",
+   "b": [
+    "Peak incidence in 3rd to 5th decade",
+    "Equal sex distribution",
+    "Chagas-related achalasia common in East Africa",
+    "Higher rates in rural endemic zones",
+    "Underreporting in low-resource hospitals",
+    "Rare in children unless congenital"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Primary achalasia involves degeneration of inhibitory neurons (nitric oxide and VIP-producing) in the oesophageal myenteric plexus, with autoimmune and genetic contributions. Secondary achalasia results from conditions that damage the enteric nervous system, including Chagas disease, diabetes mellitus, amyloidosis, and prior thoracic surgery or radiation.",
+   "b": [
+    "Autoimmune destruction of myenteric neurons",
+    "Chagas disease (Trypanosoma cruzi)",
+    "Diabetic autonomic neuropathy",
+    "Amyloidosis deposits in oesophageal wall",
+    "Prior thoracic radiation or surgery",
+    "Family history increases risk slightly"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The sequence begins with loss of inhibitory neurons in the oesophageal wall, leading to failure of LES relaxation and absent peristalsis. This causes food stasis, proximal dilatation, and eventual stasis oesophagitis. In secondary cases, the initiating insult (parasite, metabolic disease) triggers neuronal apoptosis or fibrosis.",
+   "b": [
+    "Neuronal loss starts in myenteric plexus",
+    "LES tone becomes unopposed",
+    "Peristaltic waves cease distally",
+    "Food stasis leads to dilatation",
+    "Stasis oesophagitis develops over time",
+    "Secondary causes add inflammatory or fibrotic damage"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Achalasia is a primary oesophageal motility disorder caused by loss of inhibitory neurons in the myenteric plexus, leading to failure of lower oesophageal sphincter relaxation and absent peristalsis. Grossly, the oesophagus is dilated and tortuous with retained secretions; microscopically, there is degeneration of ganglion cells and fibrosis of the muscularis propria.",
+   "b": [
+    "Loss of nitric oxide and VIPergic inhibitory neurons in the oesophageal wall",
+    "Lower oesophageal sphincter fails to relax during swallowing",
+    "Oesophageal body shows aperistalsis or incomplete peristaltic waves",
+    "Distal oesophagus becomes dilated and tortuous over time",
+    "Stasis of food and saliva leads to proximal oesophageal dilatation",
+    "Microscopy reveals ganglion cell loss and fibrous replacement"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with progressive dysphagia to both solids and liquids, regurgitation of undigested food, and chest discomfort. Symptoms often worsen with meals and may be accompanied by nocturnal cough or aspiration.",
+   "b": [
+    "Dysphagia to solids and liquids from disease onset",
+    "Regurgitation of undigested food, often hours after eating",
+    "Retrosternal chest pain or discomfort",
+    "Nocturnal cough or aspiration pneumonitis",
+    "Weight loss due to reduced oral intake",
+    "Halitosis from retained food debris"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed symptom chronology helps distinguish achalasia from mechanical obstruction or malignancy. Examination may be normal, but look for signs of aspiration or weight loss.",
+   "b": [
+    "Symptoms typically progressive over months to years",
+    "Dysphagia affects both solids and liquids equally",
+    "Regurgitation occurs without nausea or vomiting effort",
+    "History of weight loss or recurrent chest infections",
+    "Examination may reveal cachexia or clubbing in chronic cases",
+    "Oral exam may show poor dentition from regurgitation"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Objective testing confirms the diagnosis and excludes pseudo-achalasia. Barium swallow shows characteristic 'bird's beak' narrowing; manometry demonstrates failed LES relaxation and absent peristalsis.",
+   "b": [
+    "Barium swallow shows 'bird's beak' sign at the gastro-oesophageal junction",
+    "Manometry shows incomplete LES relaxation and absent peristalsis",
+    "OGD excludes malignancy, especially in new-onset cases over age 50",
+    "Absent peristalsis on manometry differentiates from outflow obstruction",
+    "Response to treatment helps confirm diagnosis if uncertain",
+    "Low-resource: barium study is preferred where manometry unavailable"
    ],
    "t": [
     {
-     "a": "Barium swallow (esophagram)",
-     "b": "Shows a ‘bird‑beak’ narrowing at the LES with proximal dilation; confirms functional obstruction."
+     "a": "Barium swallow (upper GI series)",
+     "b": "Shows dilated oesophagus with 'bird's beak' tapering at the gastro-oesophageal junction"
     },
     {
-     "a": "High‑resolution manometry",
-     "b": "Demonstrates absent peristalsis and LES pressure > 30 mmHg with < 5 % relaxation; gold‑standard for diagnosis."
+     "a": "High-resolution oesophageal manometry",
+     "b": "Measures LES pressure and relaxation; shows failed relaxation and absent peristalsis"
     },
     {
-     "a": "Endoscopy",
-     "b": "Excludes mechanical obstruction or cancer; may show retained food and a tight LES."
+     "a": "OGD with biopsies",
+     "b": "Excludes malignancy (pseudo-achalasia) and evaluates mucosal integrity"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Plain language: difficulty swallowing can come from a blockage, a nerve problem, or a growth. In achalasia the lower oesophageal sphincter fails to relax and the oesophagus does not squeeze food down properly.",
+   "b": [
+    "Oesophageal cancer: progressive dysphagia, weight loss, older age; confirmed by endoscopy and biopsy.",
+    "Oesophageal stricture: solid-food dysphagia, reflux history, narrows on barium swallow.",
+    "Eosinophilic oesophagitis: young atopic patient, food impaction, rings on endoscopy.",
+    "Chagas disease: endemic exposure, megaoesophagus and megacolon, positive serology.",
+    "Diabetic or autonomic neuropathy: long-standing diabetes, other autonomic symptoms."
+   ],
+   "t": [
+    {
+     "a": "Upper gastrointestinal endoscopy",
+     "b": "Excludes tumour or stricture; food residue and dilated oesophagus support achalasia."
+    },
+    {
+     "a": "Barium swallow",
+     "b": "Bird's-beak tapering at lower oesophageal sphincter with proximal dilatation."
+    },
+    {
+     "a": "Oesophageal manometry",
+     "b": "Confirms incomplete sphincter relaxation and absent peristalsis."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The Chicago Classification grades achalasia by manometric pattern:",
+   "p": "Plain language: doctors grade how badly the oesophagus is stretched and how much swallowing is affected. This helps decide whether to start with dilatation, surgery, or medicines.",
    "b": [
-    "Type I – classic: minimal esophageal pressurization.",
-    "Type II – panesophageal pressurization on swallows.",
-    "Type III – spastic distal contractions."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, the most common cause is primary idiopathic achalasia; secondary causes to consider:",
-   "b": [
-    "Chagas disease (rare but possible in migrants).",
-    "Diabetic autonomic neuropathy.",
-    "Amyloidosis (especially secondary to chronic infections).",
-    "Post‑viral or post‑traumatic neuropathy."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients develop progressive dysphagia to solids and liquids, regurgitation of undigested food, weight loss, and chest discomfort.",
-   "b": [
-    "Nocturnal cough or aspiration pneumonia.",
-    "Occasional heartburn from retained food.",
-    "Visible esophageal dilation on chest X‑ray."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Select tests that answer specific clinical questions; adapt when resources are limited.",
+    "Stage I: minimal dilatation, normal oesophageal body, mild dysphagia.",
+    "Stage II: moderate dilatation, preserved peristalsis, moderate symptoms.",
+    "Stage III: marked dilatation, tortuous oesophagus, severe dysphagia and regurgitation.",
+    "Stage IV: sigmoid oesophagus, severe dilatation, poor response to less invasive therapy.",
+    "Symptom severity: frequency of dysphagia, weight loss, aspiration risk."
+   ],
    "t": [
     {
-     "a": "Barium swallow",
-     "b": "Is there functional obstruction? – ‘bird‑beak’ sign confirms achalasia."
+     "a": "Timed barium swallow",
+     "b": "Measures oesophageal emptying; longer clearance time indicates more severe disease."
     },
     {
-     "a": "Manometry (if available)",
-     "b": "What is the motility pattern? – Classifies type I‑III and guides therapy."
-    },
-    {
-     "a": "Endoscopy",
-     "b": "Is there a mechanical lesion or cancer? – Negative endoscopy supports primary achalasia."
-    },
-    {
-     "a": "Serology for Trypanosoma cruzi (if Chagas suspected)",
-     "b": "Is the cause secondary to Chagas? – Positive test directs antiparasitic therapy."
-    },
-    {
-     "a": "Blood glucose/HbA1c",
-     "b": "Is diabetes contributing? – Poor control suggests secondary neuropathy."
+     "a": "Oesophageal manometry",
+     "b": "Classifies achalasia type I, II or III by contraction pattern and guides therapy."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from chronic stasis and obstruction.",
+   "h": "Management, step by step",
+   "p": "Plain language: treatment aims to open the lower valve so food can pass into the stomach. Options range from medicines to balloon stretching or cutting the muscle.",
    "b": [
-    "Aspiration pneumonia – urgent antibiotics and airway protection.",
-    "Esophageal dilation leading to perforation – surgical emergency.",
-    "Weight loss >10 % body weight – indicates severe disease.",
-    "Development of Barrett’s esophagus or adenocarcinoma – requires surveillance."
+    "Confirm diagnosis with endoscopy, barium swallow and manometry before treatment.",
+    "Exclude malignancy and Chagas disease where relevant.",
+    "First-line definitive therapy: pneumatic dilatation or Heller myotomy.",
+    "Per-oral endoscopic myotomy is an alternative where expertise exists.",
+    "Botulinum toxin gives short-term relief for patients unfit for definitive therapy.",
+    "Calcium-channel blockers or nitrates may help mild symptoms while awaiting definitive care."
+   ],
+   "t": [
+    {
+     "a": "Pneumatic dilatation",
+     "b": "Stretches the lower sphincter; effective but carries perforation risk."
+    },
+    {
+     "a": "Heller myotomy",
+     "b": "Cuts the sphincter muscle; often combined with fundoplication to reduce reflux."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Therapy aims to reduce LES pressure and improve emptying; choose options based on availability and patient condition.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Plain language: some medicines relax the lower oesophageal valve temporarily. They are not a cure and are used when procedures are not possible or while waiting for them.",
    "b": [
-    "Pneumatic dilation – balloon inflated to 30–35 mm; effective for type I/II; avoid if perforation risk high.",
-    "Laparoscopic Heller myotomy with partial fundoplication – preferred surgical option; preserves reflux barrier.",
-    "Per‑oral endoscopic myotomy (POEM) – minimally invasive, useful where endoscopic expertise exists.",
-    "Calcium channel blockers (e.g., nifedipine) or short‑acting nitrates – modest LES relaxation; used when definitive therapy unavailable.",
-    "Nutritional support – high‑calorie liquids, small frequent meals."
+    "Nitrates: relax smooth muscle by increasing cyclic guanosine monophosphate; short-acting, absorbed orally or under the tongue.",
+    "Headache, flushing, hypotension and tolerance with regular use.",
+    "Avoid in severe hypotension, recent phosphodiesterase inhibitor use, and severe anaemia.",
+    "May interact with phosphodiesterase inhibitors causing dangerous blood pressure drops.",
+    "Monitor blood pressure, headache frequency and symptom response.",
+    "Calcium-channel blockers: block calcium entry into smooth muscle, reducing sphincter tone.",
+    "Absorbed orally, metabolised in the liver, eliminated mainly by the kidneys.",
+    "Ankle swelling, flushing, headache, constipation and dizziness.",
+    "Avoid in severe heart failure, significant bradycardia and heart block.",
+    "Interacts with strong CYP3A4 inhibitors and inducers; monitor liver function and blood pressure."
+   ],
+   "t": [
+    {
+     "a": "Botulinum toxin",
+     "b": "Blocks acetylcholine release at the neuromuscular junction; effect lasts weeks to months."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular review ensures symptom control and detects complications.",
+   "h": "Complications and red flags",
+   "p": "Achalasia causes oesophageal stasis and retained food, leading to aspiration pneumonia and malnutrition. Red flags include rapid weight loss, haematemesis, or dysphagia to saliva suggesting possible pseudo-achalasia from malignancy.",
    "b": [
-    "Clinical review every 6–12 months; repeat barium swallow if symptoms recur.",
-    "Endoscopic surveillance for Barrett’s if chronic reflux present.",
-    "Educate on avoiding very hot or bulky foods that increase risk of obstruction."
+    "Aspiration pneumonia risk from retained saliva and food",
+    "Significant weight loss and malnutrition over months",
+    "Chest pain or regurgitation when lying down or after meals",
+    "Red flag: acute onset dysphagia in older patient",
+    "Possible oesophageal stasis leading to fermentation",
+    "Red flag: haematemesis or iron deficiency anaemia"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic dysphagia and regurgitation:",
+   "h": "Special groups",
+   "p": "Management considers physiological changes and organ function. In pregnancy, symptoms may worsen due to gastric compression; safe medical options are limited. Newborns and children present with feeding difficulties and failure to thrive. Older people have higher aspiration risk. Kidney or liver disease may limit drug choices. HIV patients require assessment for Chagas co-infection.",
    "b": [
-    "Esophageal stricture – fixed narrowing on endoscopy; history of reflux or caustic injury.",
-    "Diffuse esophageal spasm – intermittent chest pain, normal LES relaxation on manometry.",
-    "Gastroesophageal reflux disease – predominant heartburn, not LES failure."
+    "Pregnancy: symptoms often worsen, medical treatment limited",
+    "Newborns/children: feeding difficulty, poor weight gain",
+    "Older people: increased aspiration pneumonia risk",
+    "Kidney disease: avoid drugs accumulating in renal failure",
+    "Liver disease: adjust drug metabolism, monitor toxicity",
+    "HIV: screen for Chagas disease if epidemiological risk"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Potential pitfalls in interpretation:",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention targets Chagas disease control in endemic areas. Secondary prevention involves early diagnosis and treatment to prevent dilatation. Tertiary prevention focuses on symptom control and complication avoidance. Regular follow-up assesses treatment success and screens for recurrence or malignancy. Prognosis is chronic; untreated achalasia reduces life expectancy, but treatment improves survival and quality of life.",
    "b": [
-    "Normal barium swallow early in disease – may miss subtle motility loss; proceed to manometry if suspicion high.",
-    "Manometry showing incomplete relaxation but preserved peristalsis – could be early achalasia or EGJ outflow obstruction; correlate clinically.",
-    "Endoscopy showing retained food may be misread as obstruction; always assess LES tone."
+    "Primary: Chagas control, vector eradication in endemic zones",
+    "Secondary: early pneumatic dilatation or Heller myotomy",
+    "Tertiary: long-term proton pump inhibitor therapy",
+    "Follow-up: barium swallow every 1-3 years post-treatment",
+    "Vaccination: no specific vaccine for achalasia",
+    "Prognosis: chronic condition, treatment improves survival"
+   ],
+   "t": [
+    {
+     "a": "Barium swallow",
+     "b": "Shows 'bird's beak' sign; dilated proximal oesophagus, tapered LES"
+    },
+    {
+     "a": "Oesophageal manometry",
+     "b": "Confirms absent peristalsis, incomplete LES relaxation"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe chest pain with vomiting – possible perforation.",
-  "Fever, cough, and dyspnea – suspect aspiration pneumonia.",
-  "Rapid weight loss >10 % in weeks – indicates severe obstruction."
+  "Drooling or inability to swallow saliva",
+  "Severe chest pain or vomiting",
+  "Rapid weight loss or dehydration"
  ],
  "faq": [
   {
-   "q": "Why does achalasia cause both solids and liquids to be dysphagic?",
-   "a": "Because the LES fails to relax, creating a functional blockage that affects all swallowed material."
+   "q": "What is achalasia?",
+   "a": "A disorder where the lower oesophageal sphincter fails to relax and peristalsis is absent, causing food retention and regurgitation."
   },
   {
-   "q": "Can achalasia be cured?",
-   "a": "It can be effectively managed; procedures lower LES pressure but do not restore normal peristalsis."
+   "q": "What causes secondary achalasia?",
+   "a": "Chagas disease, diabetic neuropathy, amyloidosis, polio, or autonomic neuropathy destroying enteric nerves."
   },
   {
-   "q": "Is surgery always required?",
-   "a": "No; pneumatic dilation or pharmacologic therapy may be sufficient, especially where surgery is not feasible."
+   "q": "How is achalasia diagnosed in low-resource settings?",
+   "a": "Barium swallow showing 'bird's beak' narrowing and distal dilatation; OGD to exclude malignancy."
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer presents with 6 months of progressive dysphagia to both solids and liquids. Which investigation would you order first and why? — Barium swallow; it demonstrates the characteristic ‘bird‑beak’ narrowing and guides further testing.",
-  "Manometry shows absent peristalsis and LES pressure 35 mmHg with <5 % relaxation. How does this result classify the disease and influence treatment? — Confirms achalasia (type I); pneumatic dilation is appropriate first‑line.",
-  "A patient with known achalasia develops sudden severe chest pain after a dilation session. What is your immediate concern and next step? — Suspect esophageal perforation; obtain urgent contrast study and arrange surgical consultation.",
-  "In a region with high HIV prevalence, a patient with dysphagia is found to have achalasia. Which secondary cause should be specifically excluded? — HIV‑related opportunistic infections (e.g., CMV) causing esophageal neuropathy; obtain viral load and consider endoscopic biopsy.",
-  "Why are calcium channel blockers only a temporary measure in achalasia management? — They provide modest LES relaxation but do not address the underlying obstruction; definitive therapy is required for lasting relief.",
-  "How would you differentiate achalasia from a peptic stricture on endoscopy? — Achalasia shows a tight, non‑ulcerated LES with retained food; a stricture appears as a focal narrowing with surrounding mucosal inflammation.",
-  "A patient reports regurgitation of undigested food at night. What complication does this predispose to and how should you monitor? — Aspiration pneumonia; monitor for cough, fever, and consider chest X‑ray if symptoms arise.",
-  "What lifestyle advice reduces symptom burden in achalasia? — Eat slowly, chew thoroughly, take small liquid meals, avoid hot or bulky foods, and stay upright after eating."
+  "What is the hallmark oesophageal manometry finding in achalasia — incomplete LES relaxation and absent peristalsis?",
+  "How does barium swallow appearance distinguish achalasia from gastric outlet obstruction — achalasia shows 'bird's beak' tapering with proximal dilatation, whereas gastric outlet obstruction shows gastric dilatation without distal oesophageal change?",
+  "Why is nifedipine or sublingual isosorbide dinitrate used for acute symptom relief in achalasia — they reduce LES pressure via smooth muscle relaxation?",
+  "What feature on examination suggests achalasia rather than a mechanical obstruction — regurgitation of undigested food, often with cough or aspiration, without bilious vomiting?",
+  "Why is botulinum toxin injection preferred over pneumatic dilatation as first-line in resource-limited settings — it is less invasive, requires no specialized equipment, and can be performed endoscopically?",
+  "What is the key difference between primary and secondary achalasia — primary is idiopathic neuronal loss; secondary results from identifiable causes like Chagas disease or diabetes?",
+  "Why is OGD mandatory before treatment — to exclude pseudo-achalasia due to gastric or oesophageal malignancy mimicking achalasia?",
+  "What long-term complication of untreated achalasia requires surgical referral — marked oesophageal dilatation, stasis, and risk of aspiration pneumonia?",
+  "How does Chagas disease cause secondary achalasia — Trypanosoma cruzi infection destroys enteric plexuses, leading to neuronal loss identical to primary achalasia?",
+  "What is the role of laparoscopic Heller myotomy in achalasia management — it surgically cuts the LES to relieve obstruction, often with fundoplication to prevent reflux?",
+  "Which warning sign necessitates immediate upper GI endoscopy — dysphagia progressing to solids and liquids, or weight loss despite medical management?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man presents with progressive dysphagia to solids and liquids, regurgitation of undigested food, and weight loss. Which investigation is most appropriate to confirm the diagnosis of achalasia in a low-resource setting?",
+   "o": [
+    "Upper GI endoscopy alone",
+    "Barium swallow study",
+    "High-resolution esophageal manometry",
+    "24-hour pH monitoring",
+    "CT scan of the chest"
+   ],
+   "a": 1,
+   "e": "Barium swallow shows classic 'bird's beak' appearance due to LES obstruction with proximal dilatation. Endoscopy is normal in primary achalasia but needed to exclude malignancy (pseudo-achalasia). Manometry is gold standard but often unavailable. pH monitoring is for reflux. CT is not first-line."
+  },
+  {
+   "q": "Which feature best distinguishes primary (idiopathic) achalasia from secondary achalasia in a patient from an endemic Chagas disease region?",
+   "o": [
+    "Presence of abdominal pain",
+    "History of diabetes mellitus",
+    "Absent peristalsis on manometry",
+    "Positive serology for Trypanosoma cruzi",
+    "Elevated LES pressure on OGD"
+   ],
+   "a": 3,
+   "e": "Secondary achalasia from Chagas disease has identifiable etiology. Positive serology confirms Chagas as cause. Primary is idiopathic with loss of inhibitory neurons. Absent peristalsis occurs in both. LES pressure may be elevated in both."
+  },
+  {
+   "q": "A patient with known achalasia presents with acute onset of severe chest pain and fever. Which complication should be suspected?",
+   "o": [
+    "Esophageal perforation",
+    "Reflux esophagitis",
+    "Stricture formation",
+    "Aspiration pneumonia",
+    "Bronchospasm"
+   ],
+   "a": 0,
+   "e": "Acute chest pain + fever in achalasia raises concern for esophageal perforation, a rare but serious complication. Reflux esophagitis is chronic. Stricture develops over time. Aspiration pneumonia possible but fever suggests infectious complication like perforation."
+  },
+  {
+   "q": "Which finding on barium swallow is most characteristic of achalasia?",
+   "o": [
+    "Corkscrew esophagus",
+    "Rings and webs",
+    "Bird's beak deformity",
+    "Long stricture",
+    "Hiatus hernia"
+   ],
+   "a": 2,
+   "e": "Bird's beak deformity shows tapered LES with proximal esophageal dilatation. Corkscrew esophagus is typical of chronic idiopathic megaesophagus from any cause. Rings/webs suggest eosinophilic or corrosive stricture. Hiatus hernia is separate entity."
+  },
+  {
+   "q": "A 50-year-old woman with achalasia symptoms undergoes OGD. What is the most important reason to perform endoscopy in all achalasia cases?",
+   "o": [
+    "To dilate the LES",
+    "To exclude pseudo-achalasia due to malignancy",
+    "To measure LES pressure",
+    "To assess esophageal length",
+    "To prescribe prokinetics"
+   ],
+   "a": 1,
+   "e": "OGD is essential to exclude pseudo-achalasia, especially gastric cardia malignancy which can mimic achalasia. Dilatation is therapeutic but not diagnostic. LES pressure measurement requires manometry. Prokinetics have limited role."
+  },
+  {
+   "q": "In a patient with achalasia failing pneumatic dilatation, which second-line treatment is recommended?",
+   "o": [
+    "Long-term proton pump inhibitors",
+    "Heller myotomy with fundoplication",
+    "Sildenafil alone",
+    "Observation only",
+    "Total gastrectomy"
+   ],
+   "a": 1,
+   "e": "Heller myotomy with fundoplication is standard surgical treatment when dilatation fails. PPIs treat reflux but not obstruction. Sildenafil may be used temporarily but not as definitive therapy. Observation risks progression. Gastrectomy is not indicated."
+  },
+  {
+   "q": "A 45-year-old man has progressive dysphagia to solids and liquids, regurgitation of undigested food, and weight loss. Barium swallow shows a dilated oesophagus with a smooth bird-beak narrowing at the lower end. Which is the most likely diagnosis?",
+   "o": [
+    "Oesophageal carcinoma",
+    "Diffuse oesophageal spasm",
+    "Achalasia",
+    "Plummer-Vinson syndrome",
+    "Gastro-oesophageal reflux disease"
+   ],
+   "a": 2,
+   "e": "Progressive dysphagia to both solids and liquids with regurgitation and a bird-beak appearance on barium swallow is classic for achalasia. Carcinoma usually causes irregular narrowing and dysphagia to solids first."
+  },
+  {
+   "q": "Which investigation is most appropriate to exclude pseudo-achalasia caused by malignancy in a patient with suspected achalasia?",
+   "o": [
+    "Barium swallow",
+    "Oesophageal manometry",
+    "Upper gastrointestinal endoscopy",
+    "Chest X-ray",
+    "CT abdomen"
+   ],
+   "a": 2,
+   "e": "Upper gastrointestinal endoscopy excludes tumours at the gastro-oesophageal junction that mimic achalasia. Manometry confirms achalasia but does not exclude malignancy."
+  },
+  {
+   "q": "A patient with achalasia has severe retrosternal chest pain and fever after pneumatic dilatation. What is the most important complication to exclude?",
+   "o": [
+    "Oesophageal perforation",
+    "Aspiration pneumonia",
+    "Gastro-oesophageal reflux",
+    "Oesophageal stricture",
+    "Mallory-Weiss tear"
+   ],
+   "a": 0,
+   "e": "Fever and severe chest pain after pneumatic dilatation suggest oesophageal perforation, a serious complication requiring urgent assessment. Reflux and stricture are not acute presentations."
+  },
+  {
+   "q": "Which patient group is at higher risk of secondary achalasia due to destruction of enteric plexuses by Trypanosoma cruzi?",
+   "o": [
+    "Patients with diabetes mellitus",
+    "Patients with Chagas disease",
+    "Patients with amyloidosis",
+    "Patients with prior polio",
+    "Patients with autonomic neuropathy"
+   ],
+   "a": 1,
+   "e": "Chagas disease causes secondary achalasia through destruction of enteric neurons by Trypanosoma cruzi. The other conditions are less specific causes."
+  },
+  {
+   "q": "A 70-year-old with new dysphagia and rapid weight loss is suspected to have achalasia. What is the most important next step before labelling it idiopathic?",
+   "o": [
+    "Start calcium-channel blocker",
+    "Arrange pneumatic dilatation",
+    "Perform upper gastrointestinal endoscopy",
+    "Begin proton pump inhibitor",
+    "Refer for oesophageal myotomy"
+   ],
+   "a": 2,
+   "e": "Older age and rapid weight loss raise concern for malignancy causing pseudo-achalasia. Endoscopy must exclude cancer before diagnosing idiopathic achalasia."
+  },
+  {
+   "q": "Which feature on barium swallow best supports a diagnosis of achalasia?",
+   "o": [
+    "Multiple strictures",
+    "Bird-beak narrowing at the lower oesophagus",
+    "Hiatal hernia with reflux",
+    "Gastric outlet obstruction",
+    "Duodenal ulcer"
+   ],
+   "a": 1,
+   "e": "Smooth tapering at the lower oesophagus with proximal dilatation, described as bird-beak, supports achalasia. Strictures, hernia, and ulcers indicate other disorders."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathophysiology of primary achalasia.",
+   "marks": 5,
+   "answer": "Primary achalasia is idiopathic loss of inhibitory neurons in the myenteric plexus, including nitric oxide and vasoactive intestinal peptide neurons. This causes failure of lower oesophageal sphincter relaxation and absent peristalsis, producing functional obstruction and proximal oesophageal dilatation."
+  },
+  {
+   "q": "List four typical clinical features of achalasia.",
+   "marks": 5,
+   "answer": "Progressive dysphagia to solids and liquids, regurgitation of undigested food, weight loss, and retrosternal chest pain. Nocturnal cough or aspiration may occur."
+  },
+  {
+   "q": "Name two investigations used to confirm achalasia and state what each shows.",
+   "marks": 5,
+   "answer": "Barium swallow shows smooth tapering at the lower oesophagus with proximal dilatation, often described as a bird's beak. Oesophageal manometry shows incomplete lower oesophageal sphincter relaxation and absent peristalsis."
+  },
+  {
+   "q": "Why is upper gastrointestinal endoscopy performed in suspected achalasia?",
+   "marks": 5,
+   "answer": "Endoscopy excludes pseudo-achalasia caused by carcinoma at the gastro-oesophageal junction, which can mimic achalasia clinically and radiologically."
+  },
+  {
+   "q": "Outline the initial management options for achalasia in a low-resource setting.",
+   "marks": 5,
+   "answer": "Options include pneumatic dilatation, surgical myotomy, or botulinum toxin injection into the lower oesophageal sphincter. Choice depends on local expertise, equipment, patient fitness, and availability of follow-up."
+  },
+  {
+   "q": "Describe two complications of achalasia and how they present.",
+   "marks": 5,
+   "answer": "Oesophageal dilatation and stasis can cause aspiration pneumonia, presenting with cough and fever. Chronic food retention may cause weight loss and malnutrition, and long-standing disease increases squamous cell carcinoma risk."
+  },
+  {
+   "q": "Explain how Chagas disease causes secondary achalasia.",
+   "marks": 5,
+   "answer": "Trypanosoma cruzi infection destroys enteric ganglion cells in the oesophageal wall, leading to loss of inhibitory innervation, impaired sphincter relaxation, and aperistalsis, mimicking primary achalasia."
+  },
+  {
+   "q": "How does achalasia differ from oesophageal stricture in terms of dysphagia pattern?",
+   "marks": 5,
+   "answer": "Achalasia causes dysphagia for both solids and liquids from early in the disease. A peptic or caustic stricture typically causes progressive dysphagia mainly for solids, with liquids affected late."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss achalasia under the headings: causes and mechanism, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes and mechanism (4 marks)** Primary achalasia is idiopathic and results from loss of inhibitory neurons in the myenteric plexus, especially nitric oxide and vasoactive intestinal peptide neurons. Failure of lower oesophageal sphincter relaxation and absent peristalsis cause functional obstruction and progressive proximal oesophageal dilatation. Secondary achalasia may follow Chagas disease, in which Trypanosoma cruzi destroys enteric plexuses, or occur with diabetes, amyloidosis, or autonomic neuropathy. **Clinical features (4 marks)** Patients develop progressive dysphagia to both solids and liquids. Regurgitation of undigested food, often nocturnal, is common. Retrosternal chest pain, weight loss, and malnutrition may occur. Food stasis can cause halitosis, nocturnal cough, and aspiration pneumonia. **Investigations (4 marks)** Barium swallow shows smooth tapering at the gastro-oesophageal junction with proximal oesophageal dilatation, often described as a bird's beak appearance. Oesophageal manometry confirms incomplete lower oesophageal sphincter relaxation and absent peristalsis. Upper gastrointestinal endoscopy excludes pseudo-achalasia, particularly carcinoma at the gastro-oesophageal junction. **Management (4 marks)** Treatment aims to reduce lower oesophageal sphincter pressure. Options include pneumatic dilatation, surgical myotomy, and botulinum toxin injection into the sphincter. In low-resource settings, choice depends on available expertise, equipment, anaesthesia, and follow-up. Dietary modification and treatment of aspiration complications are supportive measures. **Complications (4 marks)** Complications include severe oesophageal dilatation, weight loss, malnutrition, and aspiration pneumonia. Food retention increases oesophagitis risk. Long-standing achalasia is associated with an increased risk of squamous cell carcinoma at the gastro-oesophageal junction."
+  }
  ],
  "related": [
-  "Esophageal motility disorders",
+  "Oesophageal stricture",
+  "Gastric outlet obstruction",
   "Chagas disease",
-  "Gastroesophageal reflux disease",
-  "Esophageal stricture",
-  "Barrett’s esophagus",
-  "Esophageal perforation"
+  "Diabetic autonomic neuropathy",
+  "Malignancy of the oesophagus",
+  "Barium swallow interpretation",
+  "Upper gastrointestinal endoscopy",
+  "Pneumatic dilatation"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-02",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
