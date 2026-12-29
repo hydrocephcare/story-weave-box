@@ -1,244 +1,463 @@
 {
  "medical": true,
- "clinicalScope": "Heart rate abnormalities (tachycardia and bradycardia) in patients of all ages presenting to low‑resource East African hospitals",
- "title": "Heart Rate Abnormalities",
- "subject": "Medicine",
- "summary": "Heart rate is the number of beats per minute and tells clinicians how hard the heart is working. Too fast or too slow can signal infection, dehydration, heart disease or other urgent problems.",
+ "clinicalScope": "Tachycardia in children presenting to hospital in East Africa",
+ "title": "Heart Rate in Paediatrics",
+ "subject": "Paediatrics",
+ "summary": "Plain language: A fast heart rate in a child often means the body is fighting an illness or coping with fluid loss. Clinical framing: Heart rate above age-specific thresholds ( >130 bpm in infants, >100 bpm in older children) signalling physiological stress from infection, dehydration, or anaemia.",
  "aka": [
-  "pulse rate",
-  "tachycardia",
-  "bradycardia"
+  "Tachycardia"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Common causes: malaria, bacterial sepsis, TB in East Africa"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets, faecal-oral, vector-borne (mosquitoes)"
+  },
+  {
+   "a": "Key test",
+   "b": "Age-specific heart rate threshold; fever presence"
+  },
+  {
+   "a": "First-line",
+   "b": "Treat underlying cause; fluid rehydration; antipyretics"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Heart‑rate abnormality refers to a sustained resting rate outside age‑adjusted normal limits. In low‑resource settings, tachycardia is a common early sign of infection, malaria, anemia and dehydration; bradycardia is less frequent but may indicate severe hypoxia, drug toxicity or advanced heart block.",
+   "h": "Definition and classification",
+   "p": "Heart rate is the number of beats per minute; tachycardia denotes a rate exceeding the upper limit of normal for age. In children, tachycardia is defined as >130 bpm in infants (<12 months) and >100 bpm in older children, while bradycardia is <80 bpm in children unless the child is a trained athlete.",
    "b": [
-    "Normal adult resting HR: 60‑100 bpm; children: 80‑130 bpm (age‑specific).",
-    "Tachycardia: >100 bpm in adults, >130 bpm in children.",
-    "Bradycardia: <60 bpm in adults, <80 bpm in children (unless trained athlete).",
-    "In East Africa, up to 30 % of febrile admissions show tachycardia."
+    "Heart rate >130 bpm defines tachycardia in infants under 12 months",
+    "Heart rate >100 bpm defines tachycardia in children over 12 months",
+    "Heart rate <80 bpm defines bradycardia in children unless athlete",
+    "Physiological tachycardia expected during fever or crying",
+    "Pathological tachycardia indicates underlying illness or stress",
+    "Age-specific thresholds must be applied at bedside"
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Identify the most common precipitants in the local context before rare etiologies.",
+   "h": "Epidemiology",
+   "p": "Tachycardia is a common presenting sign in febrile children admitted to hospital. In East African settings, up to 30% of febrile admissions demonstrate tachycardia as a vital sign abnormality. The pattern shows higher prevalence in infants and young children with severe febrile illnesses.",
    "b": [
-    "Infection (malaria, bacterial sepsis, tuberculosis).",
-    "Dehydration from diarrhoea or vomiting.",
-    "Anaemia (nutritional, sickle‑cell, malaria‑related).",
-    "Hyperthyroidism or thyroid storm.",
-    "Pain, anxiety, fever (>38 °C).",
-    "Medications: stimulants, bronchodilators, anticholinergics.",
-    "Electrolyte disturbances (hypokalaemia, hyper‑calcaemia).",
-    "Cardiac causes: arrhythmias, heart failure, myocardial infarction."
+    "Up to 30% of febrile admissions in East Africa show tachycardia",
+    "Higher incidence in infants under 12 months compared to older children",
+    "Peak incidence during malaria and bacterial sepsis seasons",
+    "Urban hospitals report higher rates than rural outreach clinics",
+    "No significant sex predominance in tachycardia occurrence",
+    "Seasonal variation linked to infectious disease outbreaks"
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Heart‑rate is set by the sino‑atrial (SA) node under autonomic balance; stimuli shift this balance.",
+   "h": "Aetiology and risk factors",
+   "p": "The most common causes of tachycardia in this setting are infection, dehydration, and anaemia. Infection-related causes include malaria, bacterial sepsis, and tuberculosis. Dehydration from diarrhoea or vomiting and nutritional anaemia from iron deficiency or sickle-cell trait are major contributors.",
    "b": [
-    "Sympathetic activation ↑ catecholamines → ↑ SA‑node firing → tachycardia.",
-    "Parasympathetic (vagal) tone ↓ → reduced SA‑node inhibition → tachycardia.",
-    "Hypovolemia → baroreceptor unloading → sympathetic surge.",
-    "Anaemia → reduced oxygen‑carrying capacity → tissue hypoxia → compensatory tachycardia.",
-    "Drug blockade of β‑adrenergic receptors → reduced SA‑node firing → bradycardia."
+    "Malaria is the leading infectious cause of tachycardia in East Africa",
+    "Bacterial sepsis commonly presents with elevated heart rate",
+    "Dehydration from diarrhoea or vomiting reduces circulating volume",
+    "Nutritional anaemia (iron deficiency, sickle-cell) increases cardiac workload",
+    "Respiratory infections (pneumonia, TB) trigger tachycardic response",
+    "Mixed aetiology common; multiple factors often coexist"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may notice palpitations or present with symptoms driven by the underlying cause.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Tachycardia develops through physiological mechanisms responding to identifiable triggers. Infection releases pyrogens causing fever; fever increases metabolic rate and heart rate. Dehydration reduces stroke volume, prompting compensatory tachycardia. Anaemia decreases oxygen-carrying capacity, forcing the heart to beat faster to maintain tissue oxygenation.",
    "b": [
-    "Tachycardia: palpitations, dyspnoea, chest discomfort, dizziness, heat intolerance.",
-    "Bradycardia: fatigue, light‑headedness, syncope, cold extremities.",
-    "Often discovered incidentally when measuring pulse or during triage.",
-    "Severe tachycardia (>130 bpm) may cause chest pain or precipitate heart failure."
+    "Infection pyrogens raise hypothalamic set-point causing fever",
+    "Fever increases metabolic demand and cardiac output requirement",
+    "Decreased stroke volume from dehydration triggers compensatory tachycardia",
+    "Reduced haemoglobin lowers oxygen delivery to tissues",
+    "Beta-adrenergic stimulation accelerates sinus node firing",
+    "Clinical sign: bounding pulses may accompany high-output states"
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and systematic exam narrow the differential.",
+   "h": "Pathology and organ changes",
+   "p": "Heart rate reflects the integrated output of the cardiac conduction system and autonomic tone. Pathological elevation (tachycardia) commonly stems from increased metabolic demand, sympathetic stimulation, or reduced stroke volume requiring compensatory faster rates.",
    "b": [
-    "Ask about fever, recent illness, diarrhoea, vomiting, bleeding, medication use, substance use, and recent travel.",
-    "Determine onset (acute vs chronic), pattern (persistent vs episodic), and associated symptoms (chest pain, syncope).",
-    "Measure pulse at radial or carotid for 60 seconds; note regularity, volume, and character.",
-    "Check temperature, respiratory rate, blood pressure, capillary refill, and mental status.",
-    "Look for signs of dehydration (dry mucosa, sunken eyes), anemia (pallor), or heart failure (jugular venous distension, peripheral edema)."
+    "Sinus tachycardia is the most common rhythm, driven by increased automaticity of the sinoatrial node.",
+    "Pathological myocardial changes include fibrosis or infiltration seen in chronic anaemia or endomyocardial fibrosis.",
+    "Pericardial effusion causes tachycardia via reduced cardiac output and reflex sympathetic activation.",
+    "Microscopically, inflammatory cell infiltrates in the myocardium indicate viral or bacterial myocarditis.",
+    "Endocardial fibroelastosis shows marked subendocardial fibrosis and elastin deposition on histology.",
+    "Cardiomyopathy histology varies: dilated shows chamber dilation with thin walls; hypertrophic shows disorganised myocyte bundles."
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Separate primary cardiac rhythm disorders from secondary physiologic responses.",
+   "h": "Clinical features",
+   "p": "Tachycardia presents as an elevated heart rate exceeding age-specific thresholds, often accompanied by signs of the underlying cause. Children may compensate well initially but decompensate rapidly.",
    "b": [
-    "Sinus tachycardia (physiologic response).",
-    "Atrial fibrillation (irregularly irregular rhythm).",
-    "Supraventricular tachycardia (SVT) – sudden onset, often in children.",
-    "Ventricular tachycardia (life‑threatening).",
-    "Complete heart block (bradycardia with dissociated atrial‑ventricular activity).",
-    "Medication‑induced (e.g., β‑blocker, digoxin toxicity)."
+    "Heart rate >130 bpm in children under 1 year; >110 bpm in 1-2 year olds; >100 bpm in older children defines tachycardia.",
+    "Associated tachypnoea is common as the body attempts to maintain oxygen delivery and acid-base balance.",
+    "Peripheral pulses may be bounding or collapsing depending on stroke volume and peripheral resistance.",
+    "Capillary refill time >3 seconds suggests poor peripheral perfusion despite compensatory tachycardia.",
+    "Hepatomegaly may be present in heart failure aetiologies, felt 1-2 cm below the costal margin.",
+    "Murmurs may indicate underlying structural heart disease or anaemia-related flow lesions."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history differentiates physiological tachycardia from pathological causes. Key elements include fever duration, feeding patterns, and exposure to endemic illnesses.",
+   "b": [
+    "Ask about fever pattern, recent diarrhoea or vomiting, and contact with tuberculosis cases.",
+    "Feeding difficulty or poor weight gain suggests chronic illness such as tuberculosis or congenital heart disease.",
+    "Examine for pallor, jaundice, or cyanosis centralising on the conjunctiva, nail beds, and mucous membranes.",
+    "Listen at the apex and bases for new or changing murmurs suggesting structural heart disease.",
+    "Check for signs of dehydration: sunken eyes, dry mucous membranes, reduced skin turgor, and oliguria.",
+    "Palpate the liver edge and look for added heart sounds (S3 gallop) indicating ventricular dysfunction."
    ]
   },
   {
    "h": "Investigations and how to read them",
-   "p": "Prioritise tests that are feasible locally; interpret results in context.",
+   "p": "Investigations aim to identify the underlying cause and assess cardiac strain. Bedside tools guide immediate management; laboratory studies confirm diagnoses.",
+   "b": [
+    "Heart rate alone does not diagnose; it must be interpreted with respiratory rate, blood pressure, and capillary refill.",
+    "Full blood count: anaemia (Hb <8 g/dL) causes high-output tachycardia; leucocytosis suggests bacterial sepsis.",
+    "Blood film for malaria parasites is essential in febrile children with tachycardia in endemic areas.",
+    "Electrolytes: hypokalaemia or hypocalcaemia can prolong QT and alter automaticity; correct before cardioversion if needed.",
+    "Chest X-ray: cardiomegaly or pulmonary oedema suggests cardiac failure; clear lungs favour infection or anaemia.",
+    "ECG may show sinus tachycardia, voltage criteria for hypertrophy, or non-specific ST-T changes.",
+    "Echocardiography assesses ventricular function, valve integrity, and detects pericardial effusion or cardiomyopathy morphology."
+   ],
    "t": [
     {
-     "a": "Pulse oximetry",
-     "b": "Is hypoxia contributing? SpO₂ < 94 % suggests need for oxygen and may explain tachycardia."
+     "a": "Heart rate (bpm)",
+     "b": "Question: Is the rate appropriate for age? Tachycardia >130 bpm (infants), >110 bpm (1-2 yr), >100 bpm (older children). Result: Elevated rate indicates compensatory or pathological drive."
     },
     {
      "a": "Full blood count",
-     "b": "Is anaemia present? Haemoglobin < 8 g/dL strongly drives compensatory tachycardia."
+     "b": "Question: Is anaemia or infection driving the tachycardia? Hb <8 g/dL indicates anaemia; WBC >15×10⁹/L suggests bacterial sepsis."
     },
     {
-     "a": "Rapid malaria test",
-     "b": "Positive result indicates malaria‑related fever and tachycardia; treat promptly."
+     "a": "Blood film for malaria",
+     "b": "Question: Is malaria parasitaemia present? Result: Parasites visible on thick and thin smears confirm diagnosis."
     },
     {
-     "a": "Serum electrolytes (if lab available)",
-     "b": "Identify hypo‑/hyper‑kalaemia, calcium abnormalities that affect rhythm."
+     "a": "Chest X-ray",
+     "b": "Question: Are there signs of cardiac failure or lung pathology? Cardiomegaly or pulmonary venous congestion indicates heart failure; clear lungs favour other causes."
     },
     {
-     "a": "12‑lead ECG (or single‑lead if only handheld device)",
-     "b": "Distinguish sinus tachycardia (regular, narrow QRS) from atrial fibrillation (irregularly irregular) or heart block."
-    },
-    {
-     "a": "Blood cultures (if sepsis suspected)",
-     "b": "Positive culture guides antimicrobial therapy; negative does not rule out infection."
-    },
-    {
-     "a": "If ECG unavailable: bedside cardiac auscultation",
-     "b": "Murmurs or gallops may hint at underlying structural disease."
+     "a": "ECG",
+     "b": "Question: What is the rhythm and are there voltage or conduction abnormalities? Sinus tachycardia pattern; voltage criteria for LVH if present."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Use simple clinical thresholds to decide urgency.",
+   "h": "Differential diagnosis",
+   "p": "Tachycardia in a febrile child is a vital sign of physiological stress. In low-resource settings, common causes include infection, dehydration, and anaemia. Always assess for respiratory distress or altered consciousness alongside heart rate.",
    "b": [
-    "Mild tachycardia: 100‑119 bpm, stable vitals, no organ dysfunction.",
-    "Moderate tachycardia: 120‑149 bpm, may have mild hypotension or dyspnoea.",
-    "Severe tachycardia: ≥150 bpm or associated with systolic BP < 90 mmHg, altered mental status, or chest pain → emergency.",
-    "Bradycardia severity: <50 bpm with symptoms = moderate; <40 bpm with syncope or hypotension = severe."
+    "Malaria: fever with chills, may cause sinus tachycardia or high-output failure.",
+    "Bacterial sepsis: often presents with fever, poor perfusion, and heart rate >180 bpm in infants.",
+    "Dehydration: tachycardia out of proportion to fever, dry mucous membranes, reduced skin turgor.",
+    "Anaemia (nutritional or sickle-cell): high-output state, tachycardia, flow murmur, pallor.",
+    "Respiratory distress: tachypnoea drives tachycardia; look for chest indrawing or wheeze.",
+    "Congenital heart disease: cyanosis, clubbing, abnormal apex beat, may present acutely decompensated."
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Local conditions can mask or exaggerate heart‑rate findings.",
+   "h": "Severity and staging",
+   "p": "Heart rate thresholds define tachycardia severity; values above age-specific cut-offs signal significant physiological compromise. In children, heart rate >160 bpm often indicates severe illness requiring urgent assessment.",
    "b": [
-    "High altitude (common in some East African regions) raises baseline HR.",
-    "Chronic malaria or sickle‑cell disease cause baseline anaemia‑related tachycardia.",
-    "Traditional herbal remedies may contain sympathomimetics.",
-    "Beta‑blocker use can blunt tachycardic response to fever.",
-    "Severe pain or anxiety can produce transient tachycardia unrelated to pathology."
+    "Mild tachycardia: HR 130-159 bpm in children, often compensated.",
+    "Moderate tachycardia: HR 160-180 bpm, may indicate moderate dehydration or infection.",
+    "Severe tachycardia: HR >180 bpm in children, suggests sepsis, heart failure, or severe anaemia.",
+    "Infants (<12 months): tachycardia defined as HR >160 bpm; older children >150 bpm.",
+    "Heart rate alone does not diagnose severity; correlate with perfusion, consciousness, and oxygen saturation.",
+    "Prolonged tachycardia (>24 hours) risks myocardial fatigue and decompensation."
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "Treat the driver first, then address the heart‑rate abnormality.",
+   "p": "Management targets the underlying cause while supporting cardiovascular function. In low-resource settings, rapid assessment, rehydration, and antipyretics form the first line. Oxygen and antibiotics are added if sepsis or severe anaemia is suspected.",
    "b": [
-    "Stabilise airway, breathing, circulation; give oxygen if SpO₂ < 94 %.",
-    "If dehydration: give isotonic IV fluids (e.g., Ringer’s lactate) 20 mL/kg bolus.",
-    "Treat infection: antimalarials for positive rapid test, broad‑spectrum antibiotics for sepsis.",
-    "Correct anaemia: transfuse packed RBCs if Hb < 7 g/dL or symptomatic.",
-    "For symptomatic sinus tachycardia without shock: treat fever, pain, anxiety; consider low‑dose propranolol only if persistent and no contraindication.",
-    "For SVT in children: vagal manoeuvres, then adenosine if available; if not, consider rapid IV amiodarone.",
-    "Monitor vitals every 15 minutes until stable; repeat ECG after interventions."
+    "Assess airway, breathing, and circulation; check capillary refill time and peripheral pulses.",
+    "Treat fever with paracetamol or ibuprofen; antipyretics may reduce tachycardia drive.",
+    "Rehydrate: isotonic fluids (normal saline or Ringer's lactate) for dehydration; 20 ml/kg bolus over 1 hour if shocked.",
+    "If severe anaemia (Hb <5 g/dL): consider blood transfusion if available; otherwise optimise oxygen carrying capacity.",
+    "If suspected sepsis: start empiric antibiotics (ampicillin + gentamicin) after blood culture if possible.",
+    "Continuous cardiac monitoring in severe tachycardia; look for signs of heart failure."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used to manage tachycardia focus on treating the underlying cause rather than rate control alone. Antipyretics reduce fever-driven heart rate; antibiotics treat sepsis; fluids restore perfusion.",
+   "b": [
+    "Paracetamol: analgesic and antipyretic; mechanism via COX inhibition in CNS; half-life 2-4 hours; monitor liver function in overdose.",
+    "Ibuprofen: NSAID; anti-inflammatory, analgesic, antipyretic; half-life 2 hours; contraindicated in dehydration, renal impairment, or active bleeding.",
+    "Amoxicillin: first-line for bacterial pneumonia; mechanism inhibits bacterial cell wall synthesis; half-life 1 hour; generally safe, watch for rash or diarrhoea.",
+    "Ampicillin: penicillin derivative; similar mechanism to amoxicillin; used in sepsis regimens; adjust if renal failure.",
+    "Gentamicin: aminoglycoside; binds 30S ribosomal subunit, inhibits protein synthesis; nephrotoxic and ototoxic; monitor serum levels and creatinine.",
+    "Normal saline (0.9% NaCl): isotonic crystalloid; expands intravascular volume; no metabolism; monitor electrolytes and fluid balance."
    ]
   },
   {
    "h": "Complications and red flags",
-   "p": "Recognise when a heart‑rate abnormality signals impending deterioration.",
+   "p": "Heart rate abnormalities in children signal serious illness requiring urgent assessment. Tachycardia may indicate sepsis, severe anaemia, or cardiac compromise; bradycardia suggests raised intracranial pressure or shock. In low-resource settings, look for respiratory distress, inability to feed, or altered consciousness alongside heart rate changes.",
    "b": [
-    "Tachycardia with hypotension → possible septic shock.",
-    "New‑onset atrial fibrillation with rapid ventricular response → risk of stroke.",
-    "Bradycardia with syncope → high‑grade AV block.",
-    "Persistent tachycardia >150 bpm >30 min → risk of myocardial ischemia.",
-    "Signs of heart failure (pulmonary crackles, peripheral edema) in tachycardic patient."
+    "Tachycardia >130 bpm in children may indicate sepsis or severe anaemia",
+    "Bradycardia <80 bpm with altered consciousness suggests increased intracranial pressure",
+    "Heart rate >180 bpm warrants immediate exclusion of supraventricular tachycardia",
+    "Persistent tachycardia with fever raises concern for malaria or bacterial sepsis",
+    "Heart rate <70 bpm in a shocked child indicates decompensated shock",
+    "New murmur with tachycardia may signal acute rheumatic carditis"
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Adjust expectations and thresholds for children, pregnant women, and patients with HIV/TB.",
+   "h": "Mother, baby and child",
+   "p": "Heart rate assessment varies by age and clinical context. Foetal heart rate is monitored during labour; newborns have higher baseline rates that decrease with age. Children's heart rates are age-dependent and may reflect infection, anaemia, or congenital heart disease.",
    "b": [
-    "Infants: normal HR 100‑160 bpm; tachycardia >180 bpm is concerning.",
-    "Pregnancy: mild increase of 10‑15 bpm is physiological; >120 bpm with dizziness warrants evaluation.",
-    "HIV‑positive patients: opportunistic infections (TB, cryptococcal meningitis) often present with tachycardia.",
-    "Sickle‑cell disease: chronic anaemia → baseline tachycardia; acute vaso‑occlusive crisis may further raise HR."
+    "Newborns: normal heart rate 100-160 bpm; tachycardia if >180 bpm",
+    "Infants (1-12 months): normal 100-150 bpm; tachycardia if >160 bpm",
+    "Children 1-5 years: normal 80-130 bpm; tachycardia if >140 bpm",
+    "Children 6-12 years: normal 70-120 bpm; tachycardia if >130 bpm",
+    "Adolescents: normal 60-100 bpm; same thresholds as adults",
+    "Breastfeeding infants: rapid heart rate may indicate poor latch or maternal infection"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Address underlying causes to avoid recurrent abnormalities.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Heart rate patterns guide prevention and long-term management. Primary prevention focuses on infection control and anaemia prevention. Secondary prevention involves early detection of cardiac disease. Tertiary prevention addresses sequelae of persistent tachycardia. Prognosis depends on identifying and treating the underlying cause.",
    "b": [
-    "Effective treatment of malaria, sepsis or anaemia usually normalises HR within 24‑48 h.",
-    "Educate patients on early fever detection and prompt rehydration.",
-    "Vaccination (e.g., pneumococcal, influenza) reduces infection‑related tachycardia.",
-    "Screen for thyroid disease in persistent unexplained tachycardia.",
-    "Arrange follow‑up within 1 week for patients with persistent arrhythmias."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Be aware of false‑negative or masked findings.",
-   "b": [
-    "Beta‑blockers may hide tachycardia despite ongoing infection.",
-    "Athletic conditioning can cause physiological bradycardia; do not label pathological without symptoms.",
-    "Fever‑induced tachycardia may be misattributed to cardiac disease.",
-    "Low‑quality ECG strips can miss subtle atrial fibrillation."
+    "Primary: treat malaria, improve nutrition, immunise against preventable diseases",
+    "Secondary: auscultate heart rate and rhythm at every well-child visit",
+    "Tertiary: chronic cardiac disease requires regular growth and development monitoring",
+    "Vaccination: routine immunisations reduce infectious causes of tachycardia",
+    "Screening: haemoglobin estimation in febrile children to detect anaemia",
+    "Prognosis: full recovery expected if underlying cause treated promptly"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Heart rate >150 bpm with systolic BP < 90 mmHg",
-  "Heart rate <40 bpm with syncope or altered mental status",
-  "New onset chest pain with tachycardia",
-  "Signs of poor perfusion (cold extremities, delayed capillary refill) despite fluids"
+  "Heart rate >180 bpm in a child with fever",
+  "Heart rate <60 bpm with lethargy or poor feeding",
+  "Heart rate not improving after fluid bolus for dehydration",
+  "New murmur appearing with tachycardia",
+  "Tachycardia with low oxygen saturation (<94%)"
  ],
  "faq": [
   {
-   "q": "Why does fever raise heart rate?",
-   "a": "Each 1 °C rise in body temperature increases metabolic demand, stimulating sympathetic output and raising SA‑node firing by about 10 bpm."
+   "q": "Why does fever increase heart rate in children?",
+   "a": "Physiological tachycardia; heart rate rises approximately 10 bpm for each 1°C rise in temperature as a normal compensatory mechanism."
   },
   {
-   "q": "How can I differentiate sinus tachycardia from atrial fibrillation without an ECG?",
-   "a": "Feel the pulse; a regular, brisk pulse suggests sinus tachycardia, while an irregularly irregular pulse (varying beat‑to‑beat intervals) points to atrial fibrillation."
+   "q": "How do you distinguish tachycardia from fever versus sepsis in a child?",
+   "a": "Fever-driven tachycardia resolves with antipyretics and correlates with temperature; sepsis persists, often with low blood pressure, altered consciousness, and does not fully settle with antipyretics alone."
   },
   {
-   "q": "When is a heart‑rate abnormality an emergency?",
-   "a": "When it is accompanied by hypotension, altered consciousness, chest pain, or signs of organ hypoperfusion; treat as urgent."
+   "q": "What heart rate is considered bradycardia in a 2-year-old child?",
+   "a": "<80 bpm unless the child is a trained athlete; in practice, any heart rate below 80 bpm with poor perfusion warrants urgent assessment."
   }
  ],
  "exam": [
-  "A 7‑year‑old with malaria presents with HR 138 bpm, BP 95/60 mmHg, and dry mucosa. What is the next immediate management step? — Give a rapid IV fluid bolus to correct dehydration before antimalarial therapy.",
-  "A 45‑year‑old febrile patient has HR 115 bpm, SpO₂ 92 %, and a regular pulse. ECG shows narrow‑complex tachycardia. Which drug is first‑line if vagal manoeuvres fail? — Adenosine, because it terminates supraventricular tachycardia without affecting blood pressure.",
-  "Explain why a patient with severe anaemia may have a resting HR of 130 bpm. — Low haemoglobin reduces oxygen delivery, triggering peripheral chemoreceptor‑mediated sympathetic activation to maintain tissue oxygenation.",
-  "A patient on chronic propranolol presents with HR 78 bpm despite fever of 39 °C. How does the medication affect interpretation? — Beta‑blockade blunts the expected tachycardic response, potentially masking severity of infection.",
-  "Distinguish sinus tachycardia from atrial fibrillation on bedside pulse examination. — Sinus tachycardia is regular; atrial fibrillation is irregularly irregular.",
-  "What red‑flag sign in a tachycardic patient indicates possible septic shock? — Systolic BP < 90 mmHg with cool extremities and delayed capillary refill.",
-  "A pregnant woman at 30 weeks gestation has HR 115 bpm and mild dizziness. What is the most likely cause? — Physiological increase in heart rate due to pregnancy; evaluate for anemia if dizziness persists.",
-  "Why is atropine preferred as the first drug for symptomatic bradycardia? — It competitively blocks vagal influence on the SA node, rapidly increasing heart rate.",
-  "List two common tropical infections that can cause tachycardia and how you would confirm them. — Malaria (rapid diagnostic test) and bacterial sepsis (clinical picture plus blood cultures).",
-  "A patient with known heart block presents with HR 38 bpm and syncope. What definitive therapy should be arranged? — Permanent pacemaker implantation after stabilisation."
+  "What is the age-specific tachycardia threshold for a 5-year-old child — >130 bpm?",
+  "How does dehydration cause tachycardia and what clinical sign distinguishes it from sepsis — dry mucous membranes with sunken eyes in dehydration versus cool extremities with capillary refill >3 seconds in sepsis?",
+  "Why is aspirin avoided in children with viral infections and tachycardia — risk of Reye’s syndrome, a rare but fatal hepatic encephalopathy",
+  "What is the most common cause of isolated tachycardia in an afebrile child presenting to clinic — anaemia, particularly nutritional iron-deficiency anaemia in this setting",
+  "Describe the pulse examination sign of hyperthyroidism in a child — bounding, rapid volume pulse with increased rate",
+  "What heart rate defines bradycardia in a neonate — <80 bpm, often indicating hypoxia or sepsis",
+  "How do you assess for shock in a tachycardic child — check for poor perfusion, cool skin, delayed capillary refill, and altered consciousness alongside heart rate",
+  "Why is malaria a frequent cause of tachycardia in East African children — parasite-induced haemolysis causing anaemia and cytokine-mediated metabolic demand",
+  "What ECG finding suggests acute rheumatic fever in a child with tachycardia — prolonged PR interval indicating carditis",
+  "When should a child with tachycardia and fever be admitted versus managed as an outpatient — admission if unable to tolerate oral fluids, signs of severe disease, or heart rate >180 bpm with distress"
+ ],
+ "mcqs": [
+  {
+   "q": "A 2-year-old febrile child in a low-resource setting presents with heart rate 142 bpm. Which finding most specifically suggests malaria as the cause rather than simple viral infection or dehydration?",
+   "o": [
+    "Presence of pallor with capillary refill time >3 seconds",
+    "History of convulsion lasting 5 minutes",
+    "Respiratory rate of 38 breaths/min",
+    "Hepatomegaly 3 cm below costal margin",
+    "Generalized maculopapular rash"
+   ],
+   "a": 3,
+   "e": "Hepatomegaly is a key sign of severe malaria and distinguishes it from simple viral illnesses or dehydration. Pallor suggests anaemia; tachypnea may occur in both; rash and seizures are non-specific."
+  },
+  {
+   "q": "Which clinical sign reliably differentiates tachycardia caused by dehydration from that caused by anaemia in a febrile child?",
+   "o": [
+    "Tachycardia improves rapidly with 20 mL/kg isotonic fluid bolus",
+    "Tachycardia is associated with bounding peripheral pulses",
+    "Tachycardia persists despite adequate fluid resuscitation",
+    "Tachycardia is accompanied by systolic murmur heard best at the apex",
+    "Tachycardia rate is exactly 150 bpm"
+   ],
+   "a": 2,
+   "e": "In dehydration, tachycardia typically resolves with fluid resuscitation. In anaemia, tachycardia persists despite adequate hydration because the underlying low oxygen-carrying capacity remains. Bounding pulses and murmurs may occur in both conditions."
+  },
+  {
+   "q": "A 5-year-old child with known sickle-cell disease presents with heart rate 160 bpm, fever 39°C, and acute onset right upper quadrant pain. Which investigation is most critical to perform immediately?",
+   "o": [
+    "Malaria rapid diagnostic test",
+    "Abdominal ultrasound",
+    "Chest X-ray",
+    "Blood culture and full blood count",
+    "Echocardiogram"
+   ],
+   "a": 3,
+   "e": "Sickle-cell patients are at high risk for overwhelming sepsis. Blood culture and FBC are essential to exclude bacteraemia and identify anaemia or infection. Abdominal pain may indicate splenic sequestration, but sepsis takes priority."
+  },
+  {
+   "q": "In a child with suspected bacterial sepsis and tachycardia, which finding would most strongly suggest a cardiac cause rather than infection?",
+   "o": [
+    "Tachycardia present since birth and improves with antipyretics",
+    "Tachycardia associated with hypotension and narrow pulse pressure",
+    "Tachycardia that increases with fever and decreases with antipyretics",
+    "Tachycardia with bounding pulses and widened pulse pressure",
+    "Tachycardia accompanied by hepatomegaly and ascites"
+   ],
+   "a": 1,
+   "e": "Congenital heart disease often presents with persistent tachycardia from birth that may improve with antipyretics if fever-driven. Sepsis-related tachycardia typically correlates with fever severity and responds to antibiotics/antipyretics. Bounding pulses and wide pulse pressure suggest hyperdynamic states like anaemia or thyrotoxicosis."
+  },
+  {
+   "q": "A 12-month-old infant presents with heart rate 158 bpm, tachypnea, and poor feeding. Which finding would most reliably suggest heart failure as the cause of tachycardia?",
+   "o": [
+    "Capillary refill time 2 seconds",
+    "Systolic blood pressure 85 mmHg",
+    "Third heart sound gallop rhythm",
+    "Respiratory rate 24 breaths/min",
+    "Peripheral pulses 2+ bilaterally"
+   ],
+   "a": 2,
+   "e": "A third heart sound (gallop rhythm) indicates ventricular dysfunction and is a key sign of heart failure in children. Tachypnea and poor feeding are non-specific. Normal capillary refill and blood pressure argue against shock but do not exclude cardiac failure."
+  },
+  {
+   "q": "Which electrocardiogram finding is most indicative of significant myocardial injury or strain in a febrile child with tachycardia?",
+   "o": [
+    "Peak QRS voltage >25 mm in limb leads",
+    "ST-segment elevation in leads V1-V3",
+    "T-wave inversion in multiple leads",
+    "QT interval prolongation >500 ms",
+    "Right bundle branch block pattern"
+   ],
+   "a": 2,
+   "e": "T-wave inversion, especially when widespread, indicates myocardial ischaemia or strain and is seen in conditions like myocarditis. ST-segment elevation is specific for acute pericardial or coronary ischaemic processes. QTc prolongation is a drug effect or electrolyte disturbance."
+  },
+  {
+   "q": "A 3-year-old child presents with fever, tachycardia, and respiratory distress. Which finding most specifically suggests pneumonia as the cause of tachycardia rather than simple fever or dehydration?",
+   "o": [
+    "Tachycardia resolving with antipyretics",
+    "Tachycardia disproportionate to fever magnitude",
+    "Tachycardia improving with fluid bolus",
+    "Tachycardia accompanied by wheeze",
+    "Tachycardia with bounding pulses"
+   ],
+   "a": 1,
+   "e": "Tachycardia disproportionate to fever magnitude indicates a primary respiratory process. Simple fever typically causes modest HR increases; dehydration causes tachycardia out of proportion to fever. Fluid bolus may improve dehydration but not viral/bacterial pneumonia. Wheeze suggests asthma. Bounding pulses suggest hyperdynamic states like sepsis or PDA, not typical pneumonia-specific physiology."
+  },
+  {
+   "q": "In a 6-month-old infant with suspected sepsis and tachycardia, which intervention is most appropriate as initial management?",
+   "o": [
+    "Immediate cardioversion",
+    "Antipyretics only",
+    "Fluid resuscitation with 20 mL/kg isotonic crystalloid",
+    "Administration of beta-blocker",
+    "Urgent echocardiogram"
+   ],
+   "a": 2,
+   "e": "Sepsis with tachycardia in an infant requires prompt fluid resuscitation per pediatric sepsis guidelines. A 20 mL/kg bolus of isotonic crystalloid addresses hypovolemia contributing to tachycardia. Cardioversion is for unstable arrhythmias, not septic tachycardia. Beta-blockers are not first-line in sepsis and may compromise compensatory mechanisms. Echocardiogram is not an acute resuscitation priority."
+  },
+  {
+   "q": "A 2-year-old with known sickle cell disease presents with fever and tachycardia. Which complication should be urgently excluded?",
+   "o": [
+    "Simple viral upper respiratory infection",
+    "Acute chest syndrome",
+    "Transient tachypnea of the newborn",
+    "Exercise-induced asthma",
+    "Allergic rhinitis"
+   ],
+   "a": 1,
+   "e": "Sickle cell disease with fever warrants urgent exclusion of acute chest syndrome, a life-threatening complication. Fever and tachycardia in this context are red flags. Simple viral URIs are less concerning. Transient tachypnea of the newborn is neonatal. Asthma and allergic rhinitis do not typically present with this acute clinical picture in sickle cell."
+  },
+  {
+   "q": "Which clinical sign, when present with tachycardia in a febrile child, should prompt immediate investigation for rheumatic heart disease?",
+   "o": [
+    "Joint pain and swelling",
+    "Palmar erythema",
+    "Mid-systolic click and murmur",
+    "Pitting edema of feet",
+    "Petechial rash"
+   ],
+   "a": 2,
+   "e": "A mid-systolic click and murmur in a febrile child with tachycardia may indicate rheumatic heart disease, especially if there is a history of sore throats. Joint pain suggests arthritis, not specific for RHD. Palmar erythema is seen in liver disease. Pitting edema suggests heart failure from other causes. Petechial rash suggests meningococcemia."
+  },
+  {
+   "q": "A 4-year-old with HIV infection presents with persistent tachycardia despite antipyretics and fluids. Which investigation is most appropriate next?",
+   "o": [
+    "Chest X-ray",
+    "Electrocardiogram",
+    "Thyroid function tests",
+    "Blood culture and sensitivity",
+    "CBC with differential"
+   ],
+   "a": 3,
+   "e": "In an HIV-infected child with persistent tachycardia despite initial measures, bacteremia or sepsis must be excluded. Blood culture and sensitivity are the priority to identify occult infection. Chest X-ray is useful if respiratory signs are present. ECG may show non-specific changes. Thyroid function is less likely acutely relevant. CBC is supportive but not diagnostic."
+  },
+  {
+   "q": "In a resource-limited setting, a febrile child with tachycardia and signs of dehydration who fails to improve after initial fluid resuscitation, which condition should be considered?",
+   "o": [
+    "Simple gastroenteritis",
+    "Myocarditis",
+    "Benign viral fever",
+    "Teething",
+    "Rickets"
+   ],
+   "a": 1,
+   "e": "Failure to improve after fluid resuscitation in a febrile child suggests a non-dehydration cause for tachycardia. Myocarditis can present with fever, tachycardia, and poor response to fluids. Simple gastroenteritis would typically improve with rehydration. Benign viral fevers usually resolve with supportive care. Teething and rickets do not cause significant tachycardia or failure of fluid response."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define tachycardia in a 2-year-old child and list three common causes in a low-resource setting.",
+   "marks": 5,
+   "answer": "Tachycardia in a child is a heart rate above 130 bpm. Common causes include malaria, bacterial sepsis, and dehydration from diarrhoea. Anaemia and hyperthyroidism are also frequent contributors."
+  },
+  {
+   "q": "Describe the mechanism by which hyperthyroidism increases heart rate in children.",
+   "marks": 5,
+   "answer": "Thyroxine (T4) converts to triiodothyronine (T3), which binds nuclear thyroid hormone receptors. This raises gene transcription, increasing metabolic rate, heart rate, and thermogenesis."
+  },
+  {
+   "q": "List four clinical features that differentiate fever with tachycardia due to infection versus hyperthyroidism in a child.",
+   "marks": 5,
+   "answer": "Infection typically presents with fever, possible focal signs, and responds to antipyretics. Hyperthyroidism often lacks fever, features weight loss or increased appetite, tremor, and goitre. Tachycardia in hyperthyroidism is typically sustained and may be accompanied by insomnia."
+  },
+  {
+   "q": "Outline the initial investigation and management plan for a febrile child with tachycardia in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Assess airway, breathing, and circulation. Perform a focused history and examination. Request a malaria rapid test, blood film, and basic blood count. Administer appropriate antimalarials or antibiotics if sepsis suspected. Provide oral rehydration if dehydrated. Monitor vital signs closely."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management, and complications of tachycardia in a febrile child presenting to a low-resource hospital.",
+   "marks": 20,
+   "answer": "Causes: In low-resource settings, infection is the predominant cause. Key organisms include malaria (Plasmodium species), bacterial sepsis, and tuberculosis. Dehydration from gastroenteritis and anaemia (nutritional or sickle-cell related) are also frequent contributors. Mechanism: In infection, tachycardia results from sympathetic activation, pyrogen-induced hypothalamic set-point shift, and anaemia-induced high-output state. In hyperthyroidism, T4 converts to T3, which binds nuclear receptors, increasing metabolic rate, gene transcription, heart rate, and thermogenesis. Clinical features: Fever is common in infection; heart rate is typically very high (>150 bpm), often with bounding pulses. Hyperthyroidism may present with weight loss, goitre, tremor, and insomnia without fever. Investigations: Malaria rapid test or blood film, full blood count to assess for anaemia or leucocytosis, C-reactive protein if available, and thyroid function tests (T3, T4, TSH) if hyperthyroidism is suspected. Electrocardiogram may show sinus tachycardia or voltage changes. Management: Treat the underlying cause—artemisinin-based combination therapy for malaria, appropriate antibiotics for bacterial sepsis, and antipyretics for fever control. Address dehydration with oral rehydration solution or IV fluids if severe. Antithyroid drugs (e.g., carbimazole) are used for hyperthyroidism under specialist guidance. Monitor vital signs continuously. Complications: Prolonged tachycardia can lead to high-output heart failure, myocardial ischaemia due to increased oxygen demand, and metabolic acidosis. In children, severe anaemia combined with tachycardia increases risk of mortality. Prompt identification and treatment of the cause are essential to prevent adverse outcomes."
+  }
  ],
  "related": [
-  "Fever",
-  "Dehydration",
-  "Anemia",
-  "Sepsis",
-  "Malaria",
-  "Arrhythmias",
-  "Electrolyte disturbances",
-  "Thyroid disorders"
+  "Paediatric Tachycardia",
+  "Dehydration Assessment and Management",
+  "Anaemia in Children",
+  "Febrile Child Assessment",
+  "Malaria in Paediatrics",
+  "Acute Rheumatic Fever",
+  "Hyperthyroidism in Children",
+  "Sepsis Recognition and Management"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-24",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-24",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

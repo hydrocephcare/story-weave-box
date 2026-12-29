@@ -1,646 +1,533 @@
 {
  "medical": true,
- "title": "Cystic Fibrosis in Paediatrics",
+ "clinicalScope": "Cystic fibrosis, a life-long autosomal recessive disorder affecting children in East Africa.",
+ "title": "Paediatrics: Cystic Fibrosis",
  "subject": "Paediatrics",
- "summary": "A life‑long, autosomal recessive disorder of chloride transport causing viscous secretions, recurrent pulmonary infections, pancreatic insufficiency and growth failure. Diagnosis hinges on sweat chloride and genetics, management is multidisciplinary.",
+ "summary": "Cystic fibrosis is a genetic disease causing thick mucus that blocks lungs and the pancreas. It is an autosomal recessive disorder of chloride transport.",
  "aka": [
-  "Cystic Fibrosis",
-  "CFTR disease"
+  "Mucoviscidosis"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal recessive; both parents carriers."
+  },
+  {
+   "a": "Defect",
+   "b": "CFTR gene mutation causing thick secretions."
+  },
+  {
+   "a": "Main risk",
+   "b": "Recurrent chest infections and malnutrition."
+  },
+  {
+   "a": "Care",
+   "b": "Multidisciplinary team; no cure."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Cystic fibrosis (CF) is caused by pathogenic variants in the CFTR gene, leading to defective chloride channels. Classic features are early‑onset recurrent chest infections, failure to thrive, steatorrhea and salty skin. Diagnosis is confirmed by a sweat chloride ≥60 mmol/L or by genetic testing for CFTR mutations.",
+   "h": "Definition and classification",
+   "p": "Cystic fibrosis is a life-long autosomal recessive disorder of the CFTR gene, causing defective chloride transport, thick mucus, and multi-organ disease.",
+   "b": [
+    "It is a systemic disease affecting lungs, pancreas, liver, and sweat glands.",
+    "The hallmark is thick, sticky mucus that obstructs airways and pancreatic ducts.",
+    "It is classified as a genetic disorder of epithelial ion transport.",
+    "The classic triad is chronic lung disease, pancreatic insufficiency, and elevated sweat chloride.",
+    "It is not a single disease but a spectrum of clinical severity."
+   ],
    "t": [
     {
      "a": "Sweat chloride test",
-     "b": "Measures chloride concentration in sweat; ≥60 mmol/L confirms CF, 30–59 mmol/L is indeterminate, <30 mmol/L rules it out."
-    },
-    {
-     "a": "Genetic testing",
-     "b": "Detects common CFTR mutations; positive result confirms diagnosis, useful when sweat test unavailable or equivocal."
-    },
-    {
-     "a": "Chest radiograph",
-     "b": "Shows bronchiectasis, hyperinflation or infiltrates; supports clinical suspicion but not diagnostic alone."
+     "b": "Diagnoses CF; >60 mmol/L confirms."
     }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "CF is rare in East Africa but increasingly recognised. It affects both sexes equally and presents in early childhood.",
+   "b": [
+    "It is an autosomal recessive condition, so both parents must be carriers.",
+    "Carrier frequency is estimated at 1 in 25 in some populations.",
+    "In Kenya, it is rare but cases are documented in referral hospitals.",
+    "It is not more common in any specific ethnic group in the region.",
+    "Newborn screening is not routine in East Africa."
+   ],
+   "t": [
+    {
+     "a": "Carrier frequency",
+     "b": "Approximately 1 in 25 in some populations."
+    }
+   ]
+  },
+  {
+   "h": "Genetics and inheritance",
+   "p": "The CFTR gene is located on chromosome 7. Over 2,000 mutations cause the disease, with F508del being the most common.",
+   "b": [
+    "The CFTR gene encodes a protein that regulates chloride and bicarbonate transport.",
+    "The most common mutation is F508del, leading to misfolded and non-functional protein.",
+    "It is inherited in an autosomal recessive pattern.",
+    "Both parents must be carriers for a child to be affected.",
+    "A child with two affected alleles will have the full disease."
+   ],
+   "t": [
+    {
+     "a": "F508del mutation",
+     "b": "Most common cause of CF globally."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The CFTR mutation causes defective chloride channel function, leading to dehydrated mucus, chronic infection, and pancreatic insufficiency.",
+   "b": [
+    "Defective CFTR channels reduce chloride secretion into airway surface liquid.",
+    "This results in thick, dehydrated mucus that cannot be cleared.",
+    "Stagnant mucus promotes bacterial colonisation, leading to chronic bronchitis and bronchiectasis.",
+    "In the pancreas, thick secretions block ducts, causing exocrine insufficiency.",
+    "Exocrine insufficiency leads to malabsorption, steatorrhea, and failure to thrive."
+   ],
+   "t": [
+    {
+     "a": "Bronchiectasis",
+     "b": "A late consequence of chronic airway infection."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Cystic fibrosis is an inherited disorder in which thick, sticky mucus blocks tubes and glands throughout the body. It mainly damages the lungs, pancreas, liver, intestines and sweat glands.",
+   "b": [
+    "Autosomal recessive inheritance means both parents carry one altered gene and each child has a one in four risk of disease.",
+    "Defect in the CFTR chloride channel on epithelial cells reduces chloride movement and water secretion across membranes.",
+    "Airway mucus becomes dehydrated and viscous, impairing mucociliary clearance and causing chronic infection and bronchiectasis.",
+    "Pancreatic ducts are blocked by thick secretions, leading to fibrosis, loss of exocrine tissue and pancreatic insufficiency.",
+    "Liver bile ducts can be obstructed, producing focal biliary cirrhosis and portal hypertension in some patients.",
+    "Intestinal meconium may be abnormally thick, causing meconium ileus in newborns; sweat glands secrete excess chloride and sodium."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children usually present in early childhood with chest symptoms, poor growth and abnormal stools, though milder disease may appear later. Salty-tasting skin is a classic clue.",
+   "b": [
+    "Recurrent early-onset chest infections with cough, wheeze and productive sputum are common presenting features.",
+    "Failure to thrive and poor weight gain occur despite adequate appetite because of malabsorption and chronic infection.",
+    "Steatorrhea causes bulky, greasy, offensive stools due to pancreatic exocrine insufficiency.",
+    "Salty skin is noticed when parents kiss the child and results from high sweat chloride and sodium.",
+    "Meconium ileus may cause delayed passage of stool and abdominal distension in the newborn.",
+    "Clubbing of the fingers develops with chronic lung disease and bronchiectasis."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about repeated respiratory infections, diarrhoea, poor growth, salty skin and family history of similar illness or early death. Examine for signs of chronic lung disease, malnutrition and liver involvement.",
+   "b": [
+    "History of recurrent pneumonia or bronchiolitis from infancy supports chronic suppurative lung disease.",
+    "Ask about stool frequency, consistency, oiliness and whether stools float or are difficult to flush.",
+    "Record weight and height on growth charts; failure to thrive is a key feature.",
+    "Inspect the chest for hyperinflation, increased respiratory rate and use of accessory muscles.",
+    "Auscultate for coarse crackles, wheeze and reduced air entry over affected lung areas.",
+    "Examine the fingers for clubbing and the abdomen for distension or hepatomegaly."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is confirmed by sweat chloride testing and CFTR genetic testing; other tests assess organ involvement and complications.",
+   "b": [
+    "Sweat chloride measures chloride concentration in collected sweat after pilocarpine iontophoresis.",
+    "A sweat chloride result of 60 millimoles per litre or more supports cystic fibrosis; 30 to 59 is intermediate and requires genetic correlation.",
+    "Genetic testing identifies pathogenic CFTR variants and confirms the diagnosis when sweat results are uncertain.",
+    "Newborn immunoreactive trypsinogen is raised in affected infants and is used for screening where available.",
+    "Chest radiograph or CT shows hyperinflation, peribronchial thickening and diffuse central bronchiectasis.",
+    "Sputum culture identifies chronic pathogens such as Pseudomonas aeruginosa and guides exacerbation treatment."
+   ],
+   "t": [
+    {
+     "a": "Sweat chloride test",
+     "b": "Answers whether chloride secretion is abnormal; 60 millimoles per litre or more supports cystic fibrosis, below 30 makes it unlikely, 30 to 59 is intermediate."
+    },
+    {
+     "a": "CFTR genetic testing",
+     "b": "Answers whether two disease-causing variants are present; confirms diagnosis and helps predict phenotype."
+    },
+    {
+     "a": "Immunoreactive trypsinogen",
+     "b": "Answers whether newborn screening is positive; high levels prompt sweat testing and genetic confirmation."
+    },
+    {
+     "a": "Chest imaging",
+     "b": "Answers whether bronchiectasis is present; diffuse central bronchiectasis with hyperinflation is typical."
+    },
+    {
+     "a": "Sputum culture",
+     "b": "Answers which bacteria are causing infection; guides antibiotic choice during exacerbations."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Cystic fibrosis is an autosomal recessive disorder causing thick secretions. It must be distinguished from other causes of chronic lung disease and pancreatic insufficiency in children.",
+   "b": [
+    "Chronic wet cough with copious sputum distinguishes CF from simple asthma",
+    "Clubbing and finger clubbing signal chronic hypoxaemia or infection",
+    "Salty-tasting skin is a classic historical clue for CF",
+    "Wheeze may mimic reactive airways disease but is usually productive",
+    "Differential includes primary ciliary dyskinesia and alpha-1 antitrypsin deficiency",
+    "Exclude tuberculosis and foreign body aspiration in endemic areas"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by the British Cystic Fibrosis Society (BCS) score or the Leeds score, incorporating lung function, weight, and infection status. Early disease is Stage 1 (mild), progressing to Stage 4 (severe) with respiratory failure."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is a CFTR mutation. In low‑resource settings, secondary infections (TB, HIV, malaria) and malnutrition exacerbate disease. Herbal remedies may delay diagnosis."
-  },
-  {
-   "h": "How it presents",
-   "p": "Typical presentation includes chronic cough, wheeze, failure to thrive, steatorrhea, and salty taste. In East Africa, malnutrition and diarrhoea may mask pancreatic insufficiency.",
+   "p": "Disease severity is assessed by pulmonary function, nutritional status, and frequency of acute exacerbations. There is no formal TNM staging; severity guides intensity of therapy.",
    "b": [
-    "Early recurrent chest infections",
-    "Failure to thrive",
-    "Steatorrhea",
-    "Salty skin"
+    "FEV1 or forced vital capacity below 70% predicted indicates moderate-severe disease",
+    "Weight-for-age z-score below -2 reflects significant malnutrition",
+    "Three or more pulmonary exacerbations per year define frequent disease",
+    "Chest X-ray showing diffuse bronchiectasis confirms structural damage",
+    "Sweat chloride above 60 mmol/L confirms diagnosis; 30-59 is intermediate",
+    "Low body mass index correlates with increased mortality risk"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations confirm diagnosis, assess severity, and guide therapy. When tests are unavailable, clinical criteria and family history guide management.",
-   "t": [
-    {
-     "a": "Pulmonary function test (spirometry)",
-     "b": "Assesses FEV1; <70% predicted indicates significant airway obstruction."
-    },
-    {
-     "a": "Abdominal ultrasound",
-     "b": "Detects pancreatic atrophy or cysts; supports diagnosis of exocrine insufficiency."
-    },
-    {
-     "a": "Serum immunoglobulins",
-     "b": "Screen for immunodeficiency; low IgG may worsen infections."
-    },
-    {
-     "a": "Hepatitis B surface antigen",
-     "b": "Screen for co‑infection; HBV can worsen liver disease in CF."
-    }
+   "h": "Management, step by step",
+   "p": "Management is multidisciplinary, targeting airway clearance, infection, nutrition, and organ function. Interventions are escalated based on symptom severity and frequency of exacerbations.",
+   "b": [
+    "Airway clearance techniques (e.g. autogenic drainage) are first-line daily",
+    "Inhaled bronchodilators relieve reversible airway obstruction",
+    "Pancreatic enzyme replacement treats steatorrhea and failure to thrive",
+    "High-calorie diet and fat-soluble vitamin supplementation are essential",
+    "Inhaled antibiotics target chronic Pseudomonas aeruginosa infection",
+    "Oral antibiotics treat acute pulmonary exacerbations as per protocol",
+    "Ivacaftor or lumacaftor/ivacaftor for specific gene mutations if available",
+    "Lung transplantation considered for end-stage disease unresponsive to therapy"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent red flags include sudden respiratory decline, haemoptysis, or failure to thrive despite treatment. Complications include bronchiectasis, CF‑related diabetes, liver disease, and infertility.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs in CF target airway surface liquid balance, bacterial killing, or mutant protein function. Pharmacology must be matched to the specific clinical problem and organ involvement.",
    "b": [
-    "Acute pulmonary exacerbation",
-    "Severe malnutrition",
-    "New onset diabetes"
+    "Inhaled beta-2 agonists: relax bronchial smooth muscle; improve mucus clearance",
+    "Mechanism: beta-2 adrenergic receptor agonism; PK: local airway deposition, minimal systemic absorption",
+    "Key adverse effects: tremor, palpitations, paradoxical bronchospasm",
+    "Contraindications: severe cardiac arrhythmia, uncontrolled hypertension",
+    "Monitor: heart rate, blood pressure, peak flow",
+    "Inhaled hypertonic saline: draws water into airway; improves expectoration",
+    "Mechanism: osmotic gradient; PK: minimal systemic absorption",
+    "Adverse effects: cough, throat irritation, transient desaturation",
+    "Contraindications: acute asthma exacerbation with severe bronchospasm",
+    "Monitor: symptom score, oxygen saturation during first doses",
+    "Pancreatic enzyme replacement (lipase): replaces missing digestive enzymes",
+    "Mechanism: exogenous enzyme activity in duodenum; PK: enteric-coated tablets, enteral absorption",
+    "Key adverse effects: fibrosing colonopathy with high dose, abdominal pain",
+    "Contraindications: severe fibrosing colonopathy, active GI obstruction",
+    "Monitor: stool frequency, fat content, nutritional markers",
+    "Inhaled antibiotics (e.g. tobramycin, colistin): eradicate Pseudomonas"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management is multidisciplinary: treat infections, replace pancreatic enzymes, provide nutritional support, and use airway clearance techniques. Drug choices consider local availability and drug interactions.",
+   "h": "Complications and red flags",
+   "p": "Cystic fibrosis is a lifelong autosomal recessive disorder causing thick secretions, leading to recurrent lung infections, pancreatic insufficiency, and multi-organ damage. Early recognition of deterioration is critical for survival.",
    "b": [
-    "Antibiotics for Pseudomonas (e.g., ciprofloxacin if available)",
-    "Pancreatic enzyme replacement",
-    "High‑calorie diet with medium‑chain triglycerides",
-    "Chest physiotherapy"
+    "Recurrent severe pneumonia with bronchiectasis on imaging",
+    "Hemoptysis from bronchial vessel erosion",
+    "Cystic fibrosis-related diabetes with weight loss",
+    "Clubbing and finger clubbing indicating chronic hypoxia",
+    "Rectal prolapse from chronic cough and malnutrition",
+    "Pneumothorax from ruptured blebs in emphysematous areas"
    ],
    "t": [
     {
-     "a": "Azithromycin",
-     "b": "Long‑term macrolide for anti‑inflammatory effect in Pseudomonas infection; avoid if local resistance high."
+     "a": "Sweat chloride test",
+     "b": ">60 mmol/L confirms CF; <30 mmol/L makes CF unlikely"
     },
     {
-     "a": "CFTR modulators (e.g., ivacaftor)",
-     "b": "Used in patients with specific mutations; not widely available in low‑resource settings."
+     "a": "Genetic testing",
+     "b": "Identifies CFTR mutations; carrier screening for relatives"
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular clinic visits every 3–6 months, monitoring growth, lung function, and infection status. Vaccinations (influenza, pneumococcal) and prophylactic antibiotics reduce exacerbations."
-  },
-  {
-   "h": "Often confused with",
-   "p": "Primary ciliary dyskinesia, bronchial asthma, and allergic bronchopulmonary aspergillosis can mimic CF symptoms.",
+   "h": "Mother, baby and child",
+   "p": "CF affects multiple life stages; reproductive and endocrine issues are common. Family planning and multidisciplinary care improve outcomes from birth through adulthood.",
    "b": [
-    "Kartagener syndrome (sinusitis, bronchiectasis, dextrocardia)",
-    "Asthma (wheeze, reversible obstruction)"
+    "Pregnancy: possible worsening of lung function; specialist obstetric review required",
+    "Breastfeeding: encouraged; increased calorific needs due to malabsorption",
+    "Newborns: meconium ileus presents in 10-20%; requires surgical correction",
+    "Children: failure to thrive from pancreatic exocrine insufficiency; enzyme replacement essential",
+    "Older people: progressive bronchiectasis; lung transplantation considered for end-stage disease",
+    "Kidney and liver disease: focal biliary cirrhosis; renal tubular acidosis from vitamin D deficiency"
+   ],
+   "t": [
+    {
+     "a": "Sweat test in infants",
+     "b": "Can be done at any age; confirmatory if positive; false negatives possible with dehydration"
+    },
+    {
+     "a": "Genetic carrier screening",
+     "b": "Offered to parents; 25% recurrence risk in subsequent pregnancies"
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "A normal sweat chloride in a patient with a rare mutation may delay diagnosis; low IgG can be misinterpreted as normal if not checked."
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Management is multidisciplinary, focusing on airway clearance, nutrition, and infection prevention. Prognosis has improved with modern therapies, but lifelong care is mandatory.",
+   "b": [
+    "Primary prevention: newborn screening; genetic counselling for carrier couples",
+    "Secondary prevention: annual spirometry; early detection of decline; CFRD screening",
+    "Tertiary prevention: physiotherapy; inhaled antibiotics; pancreatic enzyme replacement",
+    "Vaccination: routine immunisations; influenza and pneumococcal annually",
+    "Screening: sweat test at birth if risk; genetic testing for at-risk relatives",
+    "Prognosis: median survival now exceeds 50 years; depends on lung function and nutrition"
+   ],
+   "t": [
+    {
+     "a": "Spirometry",
+     "b": "FEV1 <40% predicted indicates severe disease; monitor trend quarterly"
+    },
+    {
+     "a": "Sweat chloride",
+     "b": "Diagnostic threshold 60 mmol/L; repeat if borderline or if clinical suspicion high"
+    }
+   ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden respiratory distress",
-  "Severe haemoptysis",
-  "Failure to thrive despite therapy",
-  "New onset diabetes"
+  "Rapidly worsening cough, increased sputum volume or purulence",
+  "New onset of shortness of breath or tachypnea",
+  "Persistent fever or night sweats",
+  "Severe abdominal pain or distension",
+  "Sudden onset of bloody sputum",
+  "Significant weight loss or failure to thrive",
+  "New onset of diabetes symptoms"
  ],
  "faq": [
   {
-   "q": "What is the most common mutation in CF?",
-   "a": "The ΔF508 deletion in the CFTR gene is the most frequent worldwide."
+   "q": "What is the definitive test for cystic fibrosis?",
+   "a": "A sweat chloride test measuring 60 mmol/L or more confirms the diagnosis."
   },
   {
-   "q": "Can CF be cured?",
-   "a": "There is no cure, but early diagnosis and comprehensive care can prolong life and improve quality."
+   "q": "How do you manage a pulmonary exacerbation?",
+   "a": "Treat with IV antibiotics, airway clearance, and treat any underlying cause."
   },
   {
-   "q": "Why is pancreatic enzyme replacement important?",
-   "a": "It restores fat digestion, preventing malnutrition and vitamin deficiencies."
+   "q": "What is the most common cause of death in CF?",
+   "a": "Respiratory failure due to progressive bronchiectasis."
   }
  ],
  "exam": [
-  "What is the first investigation you would order in a child with suspected CF? — Sweat chloride test; explain its diagnostic threshold.",
-  "A 6‑year‑old presents with chronic cough and failure to thrive. Which antibiotic is preferred for Pseudomonas if available? — Ciprofloxacin; discuss resistance concerns.",
-  "During a routine visit, the child’s FEV1 falls to 55% predicted. What is the next step? — Intensify airway clearance, review antibiotics, consider adding azithromycin.",
-  "A patient has a sweat chloride of 45 mmol/L but strong clinical suspicion. What is the next step? — Genetic testing or repeat sweat test; consider indeterminate range.",
-  "Which complication is most likely to develop in adolescence? — CF‑related diabetes; explain screening.",
-  "Why are CFTR modulators not routinely used in low‑resource settings? — Limited availability, high cost, and need for specific mutations.",
-  "A child with CF develops severe malnutrition. What nutritional strategy is most appropriate? — High‑calorie diet with medium‑chain triglycerides and enzyme replacement."
+  "A 6-month-old infant presents with failure to thrive, steatorrhea, and recurrent chest infections. What is the most likely diagnosis? — Cystic fibrosis, given the triad of failure to thrive, pancreatic insufficiency, and recurrent infections.",
+  "A 10-year-old boy with CF presents with polyuria, polydipsia, and a HbA1c of 8.5%. What is the most appropriate next step? — Screen for cystic fibrosis-related diabetes with a fasting glucose or HbA1c.",
+  "A 15-year-old with CF has a sweat chloride of 90 mmol/L. What is the most appropriate next step? — Confirm diagnosis with genetic testing for CFTR mutations.",
+  "A 5-year-old with CF develops a fever and increased sputum production. What is the most appropriate initial management? — Start a course of oral antibiotics after sputum culture.",
+  "A 12-year-old with CF has a BMI of 16 kg/m². What is the most appropriate nutritional intervention? — Prescribe a high-calorie, high-protein diet with pancreatic enzyme replacement.",
+  "A 20-year-old with CF has a new onset of hemoptysis. What is the most appropriate initial management? — Perform a chest X-ray and consider bronchoscopy.",
+  "A 10-year-old with CF has a positive sweat chloride test. What is the most appropriate next step? — Refer for genetic counseling and family screening.",
+  "A 7-year-old with CF has a new onset of wheezing. What is the most appropriate initial management? — Prescribe inhaled bronchodilators and steroids.",
+  "A 15-year-old with CF has a new onset of sinus pain and purulent nasal discharge. What is the most appropriate initial management? — Prescribe a short course of oral antibiotics.",
+  "A 10-year-old with CF has a new onset of rectal prolapse. What is the most appropriate initial management? — Prescribe a high-fiber diet and stool softeners.",
+  "A 12-year-old with CF has a new onset of clubbing. What is the most appropriate next step? — Perform a chest X-ray to assess for bronchiectasis.",
+  "A 15-year-old with CF has a new onset of abdominal distension and pain. What is the most appropriate initial management? — Prescribe a course of oral antibiotics and consider bowel rest."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-month-old infant has recurrent chest infections, failure to thrive and greasy stools. Parents report the skin tastes salty. Which inheritance pattern explains the risk to future siblings?",
+   "o": [
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "X-linked recessive",
+    "Mitochondrial",
+    "De novo mutation only"
+   ],
+   "a": 1,
+   "e": "Cystic fibrosis is autosomal recessive; carrier parents have a 25% risk per pregnancy. Dominant, X-linked, mitochondrial and de novo patterns do not fit."
+  },
+  {
+   "q": "A child with suspected cystic fibrosis has a sweat chloride result of 70 mmol/L. How should this result be interpreted?",
+   "o": [
+    "Normal",
+    "Intermediate",
+    "Positive for cystic fibrosis",
+    "Indicates pancreatic sufficiency only",
+    "Excludes cystic fibrosis"
+   ],
+   "a": 2,
+   "e": "A sweat chloride of 60 or more supports cystic fibrosis. Below 30 is normal; 30 to 59 is intermediate and needs further testing."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm the diagnosis in a newborn with meconium ileus and a family history of cystic fibrosis?",
+   "o": [
+    "Chest X-ray",
+    "Sweat chloride test",
+    "Sputum culture",
+    "Stool fat quantification",
+    "Pulse oximetry"
+   ],
+   "a": 1,
+   "e": "Sweat chloride testing confirms cystic fibrosis by measuring chloride concentration. Chest X-ray and sputum culture assess complications but do not diagnose the genetic defect."
+  },
+  {
+   "q": "A 4-year-old with cystic fibrosis has diffuse bronchiectasis on imaging. Which pattern is most characteristic of cystic fibrosis lung disease?",
+   "o": [
+    "Upper lobe only",
+    "Diffuse and central",
+    "Single segmental",
+    "Lower lobe only",
+    "Peripheral subpleural cysts"
+   ],
+   "a": 2,
+   "e": "Cystic fibrosis typically causes diffuse and central bronchiectasis. Localized or peripheral patterns suggest other diagnoses."
+  },
+  {
+   "q": "A teenager with cystic fibrosis has glycosuria and weight loss. Which complication is most likely?",
+   "o": [
+    "Cystic fibrosis-related diabetes",
+    "Acute pancreatitis",
+    "Distal intestinal obstruction syndrome",
+    "Liver cirrhosis",
+    "Pneumothorax"
+   ],
+   "a": 0,
+   "e": "Cystic fibrosis-related diabetes commonly appears in adolescence and adulthood and causes weight loss. The other options do not typically present with glycosuria."
+  },
+  {
+   "q": "A child with cystic fibrosis presents with increased cough, purulent sputum and reduced exercise tolerance. What is the best description of this event?",
+   "o": [
+    "Pulmonary exacerbation",
+    "Pneumothorax",
+    "Cor pulmonale",
+    "Respiratory failure",
+    "Lung collapse"
+   ],
+   "a": 0,
+   "e": "New or worsening respiratory symptoms with sputum changes indicate an acute pulmonary exacerbation. Pneumothorax and respiratory failure are complications, not the description of this symptom complex."
+  },
+  {
+   "q": "A 3-year-old with recurrent chest infections and failure to thrive has a positive sweat test. What is the most likely diagnosis?",
+   "o": [
+    "Asthma",
+    "Primary ciliary dyskinesia",
+    "Cystic fibrosis",
+    "Tuberculosis",
+    "Allergic bronchopulmonary aspergillosis"
+   ],
+   "a": 2,
+   "e": "Cystic fibrosis is confirmed by a positive sweat test showing elevated chloride. Asthma and TB do not cause the full systemic picture of pancreatic insufficiency and salty skin. Primary ciliary dyskinesia often includes dextrocardia and situs inversus, which are absent here."
+  },
+  {
+   "q": "Which finding on chest X-ray is most characteristic of established cystic fibrosis lung disease?",
+   "o": [
+    "Upper lobe predominant nodular opacities",
+    "Diffuse central bronchiectasis",
+    "Isolated peripheral consolidation",
+    "Pleural effusion",
+    "Mediastinal lymphadenopathy"
+   ],
+   "a": 1,
+   "e": "Cystic fibrosis typically causes diffuse, central bronchiectasis due to mucus plugging and chronic infection. Upper lobe predominant disease is more typical of asthma or TB, while peripheral consolidation suggests acute infection rather than the chronic structural change of CF."
+  },
+  {
+   "q": "A 12-year-old with cystic fibrosis presents with polyuria and polydipsia. What is the most likely complication?",
+   "o": [
+    "Type 1 diabetes mellitus",
+    "Cystic fibrosis-related diabetes",
+    "Diabetes insipidus",
+    "Lactic acidosis",
+    "Hypoglycemia"
+   ],
+   "a": 1,
+   "e": "Cystic fibrosis-related diabetes (CFRD) is an insulin-deficient state that appears mostly in adolescence and adulthood. It shares features of both type 1 and type 2 diabetes but is a distinct complication of the disease, not classic type 1 diabetes or diabetes insipidus."
+  },
+  {
+   "q": "In a resource-limited setting, a child with suspected cystic fibrosis has a negative sweat test. What is the most appropriate next step?",
+   "o": [
+    "Repeat sweat test in 3 months",
+    "Genetic testing for CFTR mutations",
+    "Empiric antibiotics for TB",
+    "Chest physiotherapy only",
+    "Diagnose as asthma"
+   ],
+   "a": 1,
+   "e": "If the sweat test is negative but clinical suspicion remains high, genetic testing for CFTR mutations is the recommended next step to confirm or exclude the diagnosis. Empiric TB treatment or asthma diagnosis would miss the underlying genetic condition."
+  },
+  {
+   "q": "A 5-year-old with cystic fibrosis presents with abdominal distension and failure to pass meconium in the first 48 hours. What is the most likely diagnosis?",
+   "o": [
+    "Hirschsprung disease",
+    "Meconium ileus",
+    "Intussusception",
+    "Malrotation",
+    "Gastroesophageal reflux"
+   ],
+   "a": 1,
+   "e": "Meconium ileus is the classic presentation of cystic fibrosis in the newborn period, occurring in about 15% of cases. It presents with abdominal distension and delayed passage of meconium. Hirschsprung disease is a separate entity involving aganglionic megacolon."
+  },
+  {
+   "q": "Which pulmonary complication is most responsible for mortality in adolescents and adults with cystic fibrosis?",
+   "o": [
+    "Pneumothorax",
+    "Hemoptysis",
+    "Respiratory failure",
+    "Lung cancer",
+    "Bronchial asthma"
+   ],
+   "a": 2,
+   "e": "Progressive respiratory failure is the main cause of death in cystic fibrosis. While hemoptysis and pneumothorax are serious complications, they are not the primary cause of mortality. Lung cancer risk is increased but less common than respiratory failure as the immediate cause of death."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathophysiological mechanism of cystic fibrosis.",
+   "marks": 5,
+   "answer": "Cystic fibrosis is an autosomal recessive disorder caused by mutations in the CFTR gene. This gene encodes a chloride channel on epithelial cell surfaces. The mutations cause a defective channel that fails to transport chloride ions out of the cell. This leads to decreased sodium absorption and increased water reabsorption in the airways and pancreas. The resulting thick, sticky mucus obstructs airways and pancreatic ducts, causing chronic infections, inflammation, and organ damage."
+  },
+  {
+   "q": "What is the role of the sweat test in diagnosing cystic fibrosis?",
+   "marks": 5,
+   "answer": "The sweat test is the gold standard diagnostic test. It measures the concentration of chloride in sweat. A sweat chloride concentration of 60 mmol/L or more is diagnostic. A value of 30 to 59 mmol/L is considered equivocal and may require further testing. The test is reliable, simple, and safe. It is performed on the skin, usually on the forearm, after stimulating sweat production with pilocarpine iontophoresis."
+  },
+  {
+   "q": "Identify the most common cause of death in a patient with cystic fibrosis.",
+   "marks": 5,
+   "answer": "The most common cause of death is respiratory failure due to progressive bronchiectasis and chronic infection. This is typically caused by Pseudomonas aeruginosa. The thick mucus leads to recurrent infections, inflammation, and permanent lung damage. Respiratory failure is the primary cause of mortality in patients with cystic fibrosis."
+  },
+  {
+   "q": "Describe the clinical features of pancreatic insufficiency in cystic fibrosis.",
+   "marks": 5,
+   "answer": "Pancreatic insufficiency is a hallmark feature of cystic fibrosis. It occurs due to blockage of pancreatic ducts by thick mucus, preventing digestive enzymes from reaching the small intestine. This leads to malabsorption of fat and protein. Clinical features include steatorrhea (foul-smelling, bulky, greasy stools), failure to thrive, and malnutrition. It is a major contributor to poor growth and development in children with CF."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical presentation, diagnosis, and management of cystic fibrosis in a low-resource setting.",
+   "marks": 20,
+   "answer": "### Causes and Pathophysiology (4 marks) Cystic fibrosis is an autosomal recessive disorder caused by mutations in the CFTR gene. This gene encodes a chloride channel on epithelial cell surfaces. The mutations cause a defective channel that fails to transport chloride ions out of the cell. This leads to decreased sodium absorption and increased water reabsorption in the airways and pancreas. The resulting thick, sticky mucus obstructs airways and pancreatic ducts, causing chronic infections, inflammation, and organ damage. ### Clinical Presentation (4 marks) The clinical presentation is a constellation of systemic and respiratory features. In children, failure to thrive and recurrent chest infections are the earliest signs. Pancreatic insufficiency manifests as steatorrhea and malnutrition. A key diagnostic clue is the 'salty taste' of the skin, often noticed when kissing a child. Respiratory symptoms include a chronic cough, wheeze, and recurrent bacterial infections, most commonly with Staphylococcus aureus and Pseudomonas aeruginosa. ### Diagnosis (4 marks) Diagnosis is based on clinical suspicion and confirmatory tests. The sweat test is the gold standard, measuring sweat chloride. A concentration of 60 mmol/L or more is diagnostic. In low-resource settings, genetic testing may be unavailable, making the sweat test the primary tool. Chest X-ray may show diffuse bronchiectasis, but this is non-specific. A positive family history supports the diagnosis. ### Management (4 marks) Management is multidisciplinary and lifelong. It focuses on airway clearance to remove mucus and prevent infection. This includes chest physiotherapy and, if available, mucolytics like hypertonic saline. Antibiotics are used for acute pulmonary exacerbations. Nutritional support is crucial, including a high-calorie, high-protein diet and pancreatic enzyme replacement therapy for those with pancreatic insufficiency. Regular monitoring of lung function and nutritional status is essential. ### Complications (4 marks) Complications are severe and progressive. Recurrent infections lead to bronchiectasis and respiratory failure, the leading cause of death. Malnutrition and diabetes mellitus are common. Other complications include meconium ileus in newborns, rectal prolapse, and liver disease due to biliary obstruction. In low-resource settings, the lack of access to specialized care and antibiotics leads to earlier and more severe complications, significantly reducing life expectancy."
+  },
+  {
+   "q": "Explain the management of an acute pulmonary exacerbation in a child with cystic fibrosis in a low-resource hospital.",
+   "marks": 20,
+   "answer": "### Recognition and Assessment (4 marks) An acute pulmonary exacerbation is characterized by a worsening of baseline symptoms, including increased cough, sputum production, and dyspnea. The child may have fever, lethargy, and poor appetite. Clinical signs include increased work of breathing, wheeze, and crackles. Assessment involves a thorough history and physical examination. A chest X-ray is useful to rule out other causes and assess the extent of lung disease. Blood tests, including a full blood count and inflammatory markers, help guide treatment. ### Initial Management (4 marks) The immediate goal is to improve oxygenation and clear secretions. The child should be placed in a comfortable position, often sitting up. Supplemental oxygen is administered if oxygen saturation is below 92%. Airway clearance techniques, such as chest physiotherapy, are crucial to mobilize mucus. Nebulized bronchodilators may be used if wheeze is present. Intravenous fluids are given to maintain hydration and electrolyte balance. ### Antibiotic Therapy (4 marks) Antibiotics are the cornerstone of treatment. Empiric therapy should cover common pathogens like Staphylococcus aureus and Pseudomonas aeruginosa. In low-resource settings, intravenous antibiotics such as ceftriaxone or ampicillin-sulbactam are commonly used. The choice should be guided by local antibiotic susceptibility patterns. Oral antibiotics may be used for milder exacerbations or as a step-down therapy. The course of antibiotics is typically 10 to 14 days. ### Supportive Care and Follow-up (4 marks) Supportive care is vital. Nutritional support, including high-calorie feeds, should be continued or increased. Pancreatic enzyme replacement therapy must be optimized. The child should be monitored closely for signs of respiratory failure. Discharge planning involves ensuring the family understands the importance of airway clearance and adherence to the antibiotic regimen. Follow-up with a specialist is essential to prevent future exacerbations and manage long-term complications."
+  }
  ],
  "related": [
-  "Bronchiectasis",
   "Pancreatic insufficiency",
-  "CFTR modulators",
-  "Primary ciliary dyskinesia",
-  "CF‑related diabetes",
-  "Pulmonary exacerbation",
-  "Airway clearance techniques"
+  "Bronchiectasis",
+  "Cystic fibrosis-related diabetes",
+  "Sweat chloride test",
+  "Cystic fibrosis transmembrane conductance regulator",
+  "Cystic fibrosis genetics",
+  "Cystic fibrosis nutrition",
+  "Cystic fibrosis pulmonary exacerbations"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect a focused history and perform a systematic exam to identify classic CF features and rule out mimics.",
-    "b": [
-     "History: chronic cough >3 weeks, recurrent chest infections, wheeze, failure to thrive, steatorrhea, salty skin, neonatal meconium ileus, family history of CF or consanguinity.",
-     "Examination: inspect chest for barrel shape, assess respiratory effort, auscultate for crackles, wheeze, rhonchi; check for digital clubbing, nasal polyps, abdominal distension, palpable liver, and skin for salt crusts.",
-     "Palpate abdomen for hepatomegaly; auscultate bowel sounds for hyperperistalsis; inspect stool for foul, bulky, greasy appearance; check for growth faltering and weight loss; assess for nasal polyps or sinusitis signs."
-    ],
-    "t": [
-     {
-      "a": "Chest auscultation",
-      "b": "Detects crackles, wheeze, or rhonchi indicating airway inflammation or mucus plugging."
-     },
-     {
-      "a": "Digital clubbing",
-      "b": "Suggests chronic hypoxia; present in advanced lung disease."
-     },
-     {
-      "a": "Abdominal palpation",
-      "b": "Hepatomegaly may indicate portal hypertension from malabsorption."
-     },
-     {
-      "a": "Skin inspection for salt crusts",
-      "b": "Positive finding supports CF but not diagnostic."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a tiered approach; interpret results against established thresholds and consider resource constraints.",
-    "b": [
-     "Sweat chloride test (gold standard) – ≥60 mmol/L diagnostic; 40–59 mmol/L equivocal, repeat; <40 mmol/L excludes CF.",
-     "Genetic testing – identifies CFTR mutations; useful when sweat test equivocal or in newborn screening.",
-     "Pulmonary function (spirometry) – FEV1 <70% predicted indicates mild‑moderate disease; <40% severe.",
-     "Abdominal ultrasound – detects pancreatic duct obstruction or fatty liver; not diagnostic alone.",
-     "Serum electrolytes – hyponatremia, hypochloremia may reflect salt loss.",
-     "CBC – eosinophilia may suggest allergic bronchopulmonary aspergillosis."
-    ],
-    "t": [
-     {
-      "a": "Sweat chloride",
-      "b": "Answers: is CF present? Diagnostic if ≥60 mmol/L; equivocal 40–59 mmol/L requires repeat and possible genetic testing."
-     },
-     {
-      "a": "Genetic testing",
-      "b": "Answers: confirm CFTR mutation; guides prognosis and family counselling."
-     },
-     {
-      "a": "Spirometry (FEV1)",
-      "b": "Answers: lung function severity; <70% predicted mild‑moderate, <40% severe; guides therapy escalation."
-     },
-     {
-      "a": "Abdominal ultrasound",
-      "b": "Answers: pancreatic morphology; fatty liver or ductal dilation suggests exocrine insufficiency."
-     },
-     {
-      "a": "Serum electrolytes",
-      "b": "Answers: salt wasting; low sodium/chloride may indicate CF or other causes."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Apply recognised criteria and staging systems to classify disease and guide management.",
-    "b": [
-     "Diagnosis: positive sweat chloride ≥60 mmol/L or two pathogenic CFTR mutations; equivocal sweat requires repeat and genetic testing.",
-     "Staging: British CF Society (BCS) score – integrates FEV1, BMI, exacerbation frequency, and infection status; higher score = more severe.",
-     "Severity: FEV1 <70% predicted = mild‑moderate; <40% predicted = severe; BMI <10th percentile indicates malnutrition.",
-     "Complication risk: monitor for CFRD, liver disease, infertility, and bone disease as disease progresses."
-    ],
-    "t": [
-     {
-      "a": "BCS score",
-      "b": "Answers: overall disease burden; guides multidisciplinary care intensity."
-     },
-     {
-      "a": "FEV1 % predicted",
-      "b": "Answers: lung function severity; thresholds for therapy changes."
-     },
-     {
-      "a": "BMI percentile",
-      "b": "Answers: nutritional status; <10th percentile signals malnutrition."
-     }
-    ]
-   },
-   {
-    "h": "Look‑like conditions",
-    "p": "Differentiate CF from other diseases with overlapping features using key distinguishing points.",
-    "b": [
-     "Primary ciliary dyskinesia – situs inversus, chronic sinusitis, infertility; absence of salty skin.",
-     "Asthma – reversible obstruction on bronchodilator challenge; normal sweat chloride.",
-     "Allergic bronchopulmonary aspergillosis – eosinophilia, central bronchiectasis, positive Aspergillus serology; no steatorrhea.",
-     "Bronchiectasis of other etiology – history of TB, immunodeficiency; sweat chloride normal.",
-     "Neonatal meconium ileus – can be isolated; absence of later CF features."
-    ],
-    "t": [
-     {
-      "a": "Situs inversus",
-      "b": "Points to primary ciliary dyskinesia; not seen in CF."
-     },
-     {
-      "a": "Bronchodilator response",
-      "b": "Asthma shows >12% improvement; CF shows minimal change."
-     },
-     {
-      "a": "Eosinophilia and Aspergillus serology",
-      "b": "Suggests allergic bronchopulmonary aspergillosis; CF may coexist but not primary."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A clear ladder from initial assessment to escalation ensures consistent care.",
-    "b": [
-     "1. Confirm diagnosis with sweat chloride or IRT/genetic testing; if unavailable, use clinical criteria.",
-     "2. Start pancreatic enzyme replacement and high‑calorie diet with medium‑chain triglycerides.",
-     "3. Initiate airway clearance (postural drainage, chest physiotherapy) and inhaled bronchodilators.",
-     "4. Treat acute pulmonary exacerbations with empiric antibiotics covering Pseudomonas (e.g., ciprofloxacin or IV ceftazidime) and adjust once cultures return.",
-     "5. Begin chronic suppression with inhaled tobramycin if FEV1 <60% predicted and sputum culture positive.",
-     "6. Monitor growth, lung function, and nutrition quarterly; liver enzymes every 3 months if on high‑dose vitamin A.",
-     "7. Escalate to CFTR modulator therapy when affordable and patient meets eligibility; monitor ALT/AST per protocol.",
-     "8. Refer to specialist centre for advanced therapies (e.g., lung transplant) when FEV1 <40% predicted or refractory infections."
-    ],
-    "t": [
-     {
-      "a": "Why avoid oral ceftazidime",
-      "b": "No oral formulation; not first‑line for Pseudomonas."
-     },
-     {
-      "a": "Bronchodilator pre‑treatment threshold",
-      "b": "Give before inhaled tobramycin if FEV1 <60% predicted."
-     },
-     {
-      "a": "Vitamin A monitoring",
-      "b": "Check liver enzymes every 3 months during high‑dose therapy."
-     },
-     {
-      "a": "CFTR modulator monitoring",
-      "b": "Baseline ALT/AST, repeat at 2 weeks, then monthly for 3 months, quarterly thereafter; stop if ALT >3× ULN."
-     },
-     {
-      "a": "Massive haemoptysis definition",
-      "b": ">240 mL/24 h or >100 mL/h, or any amount causing instability."
-     }
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognise and manage key adverse effects and interactions.",
-    "b": [
-     "Antibiotics: watch for nephrotoxicity (aminoglycosides), ototoxicity (aminoglycosides), QT prolongation (macrolides).",
-     "Inhaled tobramycin: monitor renal function, avoid concurrent nephrotoxins.",
-     "Azithromycin: monitor for QT prolongation, avoid with other QT‑prolonging drugs.",
-     "Pancrelipase: avoid with antacids containing magnesium or aluminum.",
-     "High‑dose vitamin A: monitor liver enzymes, avoid alcohol.",
-     "CFTR modulators: monitor liver enzymes, avoid concomitant hepatotoxic drugs."
-    ],
-    "t": [
-     {
-      "a": "Nephrotoxicity warning",
-      "b": "Check serum creatinine before and during aminoglycoside therapy."
-     },
-     {
-      "a": "QT prolongation alert",
-      "b": "Obtain baseline ECG before macrolide or azithromycin; repeat if symptoms."
-     },
-     {
-      "a": "Pancrelipase interaction",
-      "b": "Avoid antacids with magnesium/aluminum; use calcium‑based antacids instead."
-     },
-     {
-      "a": "Vitamin A hepatotoxicity",
-      "b": "Discontinue if ALT >3× ULN; reduce dose."
-     },
-     {
-      "a": "CFTR modulator hepatotoxicity",
-      "b": "Stop if ALT >3× ULN; re‑evaluate after 2 weeks."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalat",
-    "p": "Early recognition of complications prevents deterioration.",
-    "b": [
-     "Pulmonary exacerbation: sudden cough, fever, drop in FEV1 >10% predicted.",
-     "Chronic infection: persistent sputum culture positive for Pseudomonas or MRSA.",
-     "Malnutrition: weight <5th percentile, fat‑soluble vitamin deficiency.",
-     "Diabetes: fasting glucose >126 mg/dL or HbA1c >6.5%.",
-     "Liver disease: elevated transaminases, cholestasis.",
-     "Hemoptysis: >240 mL/24 h or hemodynamic instability.",
-     "Recurrent infections: TB or HIV co‑infection."
-    ],
-    "t": [
-     {
-      "a": "When to refer",
-      "b": "FEV1 <40% predicted, refractory infections, or need for transplant evaluation."
-     },
-     {
-      "a": "When to stop antibiotics",
-      "b": "Clinical improvement and culture clearance; avoid prolonged courses."
-     },
-     {
-      "a": "When to start insulin",
-      "b": "Persistent hyperglycaemia despite diet and oral agents."
-     },
-     {
-      "a": "When to stop vitamin A",
-      "b": "ALT >3× ULN or clinical jaundice."
-     },
-     {
-      "a": "When to treat TB",
-      "b": "Positive sputum smear/culture; start standard 6‑month regimen before resuming CF antibiotics."
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities alter presentation, tests, and therapy.",
-    "b": [
-     "HIV: increases risk of opportunistic infections; adjust antibiotic choices; monitor CD4 counts.",
-     "TB: may mimic CF exacerbation; sputum AFB and GeneXpert needed; treat TB first.",
-     "Malnutrition: reduces drug absorption; dose adjustments may be needed; use high‑calorie feeds.",
-     "Pregnancy: avoid nephrotoxic antibiotics; use azithromycin for chronic suppression; monitor liver enzymes.",
-     "Diabetes: monitor glucose; adjust insulin with steroids.",
-     "Herbal remedies: may contain hepatotoxic compounds; counsel patients.",
-     "Alcohol: increases hepatotoxicity risk with vitamin A and CFTR modulators.",
-     "Renal failure: avoid nephrotoxic drugs; adjust dosing of aminoglycosides.",
-     "Liver failure: avoid hepatotoxic drugs; monitor ALT/AST closely.",
-     "Age extremes: infants need higher enzyme doses; elderly may have reduced clearance."
-    ],
-    "t": [
-     {
-      "a": "HIV interaction",
-      "b": "Use antiretrovirals that do not inhibit CYP3A4 to avoid drug‑drug interactions."
-     },
-     {
-      "a": "TB treatment timing",
-      "b": "Resume CF antibiotics after at least 2 months of effective TB therapy."
-     },
-     {
-      "a": "Pregnancy antibiotic choice",
-      "b": "Use azithromycin for chronic suppression; avoid aminoglycosides unless necessary."
-     },
-     {
-      "a": "Herbal remedy caution",
-      "b": "Screen for hepatotoxic herbs; advise discontinuation if liver enzymes rise."
-     },
-     {
-      "a": "Renal dosing",
-      "b": "Reduce aminoglycoside dose based on creatinine clearance."
-     }
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches for vulnerable populations.",
-    "b": [
-     "Children: start enzyme replacement early; use age‑appropriate inhalers; monitor growth closely.",
-     "Pregnancy: avoid nephrotoxins; use azithromycin for chronic suppression; monitor liver enzymes.",
-     "Elderly: assess frailty; adjust drug doses; monitor for polypharmacy interactions.",
-     "People with HIV: coordinate care with ART; monitor for drug interactions.",
-     "Low‑resource settings: rely on clinical criteria; use affordable antibiotics; prioritize nutrition and airway clearance; seek referral for advanced care when possible."
-    ],
-    "t": [
-     {
-      "a": "Children enzyme dose",
-      "b": "Higher per‑kg dose until growth normalises."
-     },
-     {
-      "a": "Pregnancy monitoring",
-      "b": "Check liver enzymes every 3 months; avoid high‑dose vitamin A."
-     },
-     {
-      "a": "Elderly polypharmacy",
-      "b": "Review all medications for CYP interactions."
-     },
-     {
-      "a": "HIV coordination",
-      "b": "Ensure ART does not inhibit CYP3A4 to avoid CFTR modulator toxicity."
-     },
-     {
-      "a": "Low‑resource strategy",
-      "b": "Use IRT screening; treat with available antibiotics; focus on nutrition and physiotherapy."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "CF is autosomal recessive, CFTR mutation causes defective chloride transport",
-   "Sweat chloride >60 mmol/L diagnostic; 40‑59 mmol/L equivocal",
-   "FEV1 <70% predicted = mild‑moderate disease; <40% severe",
-   "Bronchodilator pre‑treatment before inhaled tobramycin if FEV1 <60% predicted",
-   "High‑dose vitamin A monitored with liver enzymes every 3 months; stop if ALT >3× ULN",
-   "Azithromycin used for anti‑inflammatory/biofilm suppression, not primary eradication",
-   "Empiric antibiotics for acute Pseudomonas: ciprofloxacin or IV ceftazidime/piperacillin‑tazobactam",
-   "Massive haemoptysis >240 mL/24 h or >100 mL/h or hemodynamic instability"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define cystic fibrosis and its inheritance pattern.",
-    "a": "CF is an autosomal recessive disorder caused by pathogenic CFTR variants leading to defective chloride channels.",
-    "hot": true
-   },
-   {
-    "q": "What is the first investigation in a child with suspected CF?",
-    "a": "A sweat chloride test; >60 mmol/L confirms CF, 40‑59 mmol/L is equivocal and requires repeat or genetic testing.",
-    "hot": true
-   },
-   {
-    "q": "A 6‑year‑old with chronic cough and failure to thrive has a sweat chloride of 55 mmol/L. What is the next step?",
-    "a": "Repeat the sweat test; if still equivocal, proceed to CFTR genetic testing.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which antibiotic is preferred for acute Pseudomonas exacerbation in a child?",
-    "a": "Ciprofloxacin orally if available; otherwise IV ceftazidime or piperacillin‑tazobactam.",
-    "hot": true
-   },
-   {
-    "q": "When should bronchodilator pre‑treatment be given before inhaled tobramycin?",
-    "a": "If FEV1 <60% predicted.",
-    "hot": true
-   },
-   {
-    "q": "What is the definition of massive haemoptysis in CF?",
-    "a": ">240 mL/24 h or >100 mL/h, or any amount causing hemodynamic instability or airway compromise.",
-    "hot": true
-   },
-   {
-    "q": "Why are CFTR modulators not routinely used in low‑resource settings?",
-    "a": "High cost, need for monitoring liver enzymes, limited availability of supportive care and adherence challenges.",
-    "hot": true
-   },
-   {
-    "q": "Explain the significance of a sweat chloride of 55 mmol/L.",
-    "a": "Equivocal range; requires repeat testing and possibly genetic confirmation before diagnosis.",
-    "past": true
-   },
-   {
-    "q": "How do you differentiate CF from asthma in a child with wheeze?",
-    "a": "CF shows chronic productive cough, failure to thrive, steatorrhea, salty skin, and high sweat chloride; asthma has reversible obstruction and no malabsorption."
-   },
-   {
-    "q": "What is the management of severe malnutrition in a child with CF?",
-    "a": "High‑calorie diet with medium‑chain triglycerides, pancreatic enzyme replacement, and nutritional supplements; monitor growth and weight gain."
-   },
-   {
-    "q": "What is the role of azithromycin in CF?",
-    "a": "Used for chronic suppression of Pseudomonas due to anti‑inflammatory and anti‑biofilm effects, not for acute eradication."
-   },
-   {
-    "q": "Describe the key history questions for a suspected CF case.",
-    "a": "Ask about chronic cough, sputum, failure to thrive, steatorrhea, salty taste, family history of CF, and previous infections."
-   },
-   {
-    "q": "What bedside sign indicates bronchiectasis in CF?",
-    "a": "Recurrent productive cough, clubbing, and a harsh, wet crackle on auscultation; imaging confirms dilated bronchi."
-   },
-   {
-    "q": "When should liver enzymes be checked in a CF patient on high‑dose vitamin A?",
-    "a": "Every 3 months, especially during the initial phase of therapy."
-   },
-   {
-    "q": "Why should TB treatment be completed before resuming CF antibiotics?",
-    "a": "To avoid drug interactions, resistance, and overlapping toxicity; resume CF antibiotics after at least 2 months of effective TB therapy."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 4‑year‑old presents with chronic cough and failure to thrive. Sweat chloride is 58 mmol/L. Which is the best next step?",
-    "o": [
-     "Begin pancreatic enzyme replacement",
-     "Start oral ciprofloxacin",
-     "Repeat sweat test",
-     "Order chest X‑ray"
-    ],
-    "a": 2,
-    "e": "Equivocal result requires repeat testing before diagnosis.",
-    "past": true
-   },
-   {
-    "q": "Which antibiotic is NOT a first‑line option for acute Pseudomonas exacerbation in CF?",
-    "o": [
-     "Azithromycin",
-     "Ceftazidime IV",
-     "Ciprofloxacin",
-     "Piperacillin‑tazobactam"
-    ],
-    "a": 0,
-    "e": "Azithromycin is for chronic suppression, not acute eradication."
-   },
-   {
-    "q": "Massive haemoptysis in CF is defined as:",
-    "o": [
-     ">100 mL/24 h",
-     ">240 mL/24 h",
-     ">50 mL/h",
-     "Any haemoptysis"
-    ],
-    "a": 1,
-    "e": ">240 mL/24 h or >100 mL/h or hemodynamic instability."
-   },
-   {
-    "q": "Which of the following is a correct monitoring schedule for CFTR modulators?",
-    "o": [
-     "Baseline ALT, repeat after 6 months",
-     "Baseline ALT, repeat after 2 weeks, then monthly for 3 months, quarterly thereafter",
-     "No monitoring needed",
-     "Baseline ALT only"
-    ],
-    "a": 1,
-    "e": "Baseline, 2 weeks, monthly for 3 months, then quarterly; stop if ALT >3× ULN."
-   },
-   {
-    "q": "A child with CF develops severe malnutrition. Which dietary strategy is most appropriate?",
-    "o": [
-     "High‑calorie diet with medium‑chain triglycerides",
-     "High‑protein diet",
-     "Low‑fat diet",
-     "Low‑carbohydrate diet"
-    ],
-    "a": 0,
-    "e": "High‑calorie with medium‑chain triglycerides improves absorption."
-   },
-   {
-    "q": "Which laboratory test is used for newborn screening of CF?",
-    "o": [
-     "Sweat chloride",
-     "Serum amylase",
-     "CFTR genetic panel",
-     "Immunoreactive trypsinogen (IRT)"
-    ],
-    "a": 3,
-    "e": "IRT followed by genetic testing is standard newborn screening."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 7‑year‑old boy with CF presents with worsening cough, increased sputum volume, and weight loss. His FEV1 is 55% predicted. Chest X‑ray shows bilateral bronchiectasis.",
-    "qs": [
-     {
-      "q": "What is the next step in management?",
-      "a": "Initiate inhaled tobramycin with bronchodilator pre‑treatment, start oral azithromycin for anti‑inflammatory effect, and review nutritional status."
-     },
-     {
-      "q": "Which antibiotic regimen would you choose for a suspected Pseudomonas infection?",
-      "a": "Ciprofloxacin orally if tolerated; if severe, IV ceftazidime or piperacillin‑tazobactam."
-     },
-     {
-      "q": "How would you monitor liver function during therapy?",
-      "a": "Check ALT/AST every 3 months, especially during high‑dose vitamin A or CFTR modulator therapy; stop if ALT >3× ULN."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming oral ceftazidime is first‑line for Pseudomonas; it is not available orally",
-   "Giving inhaled tobramycin without bronchodilator pre‑treatment if FEV1 >60%",
-   "Under‑monitoring liver enzymes during high‑dose vitamin A",
-   "Resuming CF antibiotics after only 2 weeks of TB treatment",
-   "Treating massive haemoptysis as <240 mL/24 h",
-   "Using azithromycin as primary eradication therapy for Pseudomonas",
-   "Ignoring the need for repeat sweat test when result is 55 mmol/L"
-  ],
-  "exam": [
-   "Define cystic fibrosis and its inheritance pattern. — CF is an autosomal recessive disorder caused by pathogenic CFTR variants leading to defective chloride channels.",
-   "What is the first investigation in a child with suspected CF? — A sweat chloride test; >60 mmol/L confirms CF, 40‑59 mmol/L is equivocal and requires repeat or genetic testing.",
-   "A 6‑year‑old with chronic cough and failure to thrive has a sweat chloride of 55 mmol/L. What is the next step? — Repeat the sweat test; if still equivocal, proceed to CFTR genetic testing.",
-   "Which antibiotic is preferred for acute Pseudomonas exacerbation in a child? — Ciprofloxacin orally if available; otherwise IV ceftazidime or piperacillin‑tazobactam.",
-   "When should bronchodilator pre‑treatment be given before inhaled tobramycin? — If FEV1 <60% predicted.",
-   "What is the definition of massive haemoptysis in CF? — >240 mL/24 h or >100 mL/h, or any amount causing hemodynamic instability or airway compromise.",
-   "Why are CFTR modulators not routinely used in low‑resource settings? — High cost, need for monitoring liver enzymes, limited availability of supportive care and adherence challenges.",
-   "Explain the significance of a sweat chloride of 55 mmol/L. — Equivocal range; requires repeat testing and possibly genetic confirmation before diagnosis.",
-   "How do you differentiate CF from asthma in a child with wheeze? — CF shows chronic productive cough, failure to thrive, steatorrhea, salty skin, and high sweat chloride; asthma has reversible obstruction and no malabsorption.",
-   "What is the management of severe malnutrition in a child with CF? — High‑calorie diet with medium‑chain triglycerides, pancreatic enzyme replacement, and nutritional supplements; monitor growth and weight gain.",
-   "What is the role of azithromycin in CF? — Used for chronic suppression of Pseudomonas due to anti‑inflammatory and anti‑biofilm effects, not for acute eradication.",
-   "Describe the key history questions for a suspected CF case. — Ask about chronic cough, sputum, failure to thrive, steatorrhea, salty taste, family history of CF, and previous infections.",
-   "What bedside sign indicates bronchiectasis in CF? — Recurrent productive cough, clubbing, and a harsh, wet crackle on auscultation; imaging confirms dilated bronchi.",
-   "When should liver enzymes be checked in a CF patient on high‑dose vitamin A? — Every 3 months, especially during the initial phase of therapy."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-05",
-  "checked": "2026-11-05",
-  "trimmed": 1
- }
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

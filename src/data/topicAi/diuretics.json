@@ -1,617 +1,394 @@
 {
  "medical": true,
- "title": "Diuretics: Clinical Application and Principles",
- "subject": "Medicine",
- "summary": "Diuretics are medications that increase urine output by promoting sodium and water excretion, primarily used to manage fluid overload. Clinicians must understand their mechanisms, indications, and potential side effects to optimize patient care. This page focuses on their use in common conditions in low-resource settings.",
+ "clinicalScope": "Heart failure with fluid overload in adults, including low-resource settings",
+ "title": "Diuretics in Clinical Practice",
+ "subject": "Pharmacology",
+ "summary": "Diuretics are medications that increase urine output by promoting sodium and water excretion, primarily used to manage fluid overload in conditions like heart failure. Clinicians must understand their mechanisms, indications, and potential side effects to optimize patient care.",
  "aka": [
-  "Water pills"
+  "water pills",
+  "fluid tablets"
+ ],
+ "glance": [
+  {
+   "a": "Class",
+   "b": "Thiazides, loop, potassium-sparing"
+  },
+  {
+   "a": "Key use",
+   "b": "Reduce extracellular fluid volume in heart failure"
+  },
+  {
+   "a": "Monitoring",
+   "b": "Electrolytes, renal function, weight"
+  },
+  {
+   "a": "Low-resource note",
+   "b": "Oral step-wise approach preferred; avoid IV if possible"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Diuretics are pharmacological agents that increase the rate of urine formation (diuresis) by altering renal handling of electrolytes, particularly sodium. Clinically, their use is diagnosed by a patient's response to therapy, such as reduced oedema, decreased body weight, and improved symptoms of fluid overload like orthopnoea. The need for diuretics is often identified by signs of fluid retention.",
+   "h": "Drug class and classification",
+   "p": "Diuretics are classified by site of action in the nephron and their effect on electrolyte handling. The main groups are loop, thiazide-related, and potassium-sparing agents, each with distinct clinical uses and side-effect profiles.",
    "b": [
-    "Fluid overload is a state of excess total body water and sodium.",
-    "Common signs include peripheral oedema, pulmonary oedema (orthopnoea, dyspnoea), elevated jugular venous pressure (JVP), and ascites.",
-    "Diuretics are not a diagnosis but a treatment for underlying conditions causing fluid retention."
+    "Loop diuretics act on the thick ascending limb of the loop of Henle",
+    "Thiazides act on the distal convoluted tubule to inhibit sodium-chloride cotransport",
+    "Potassium-sparing agents block sodium reabsorption in the collecting duct",
+    "Classification guides choice based on potency and clinical scenario",
+    "High-ceiling diuretics (loop) cause greatest sodium and water loss",
+    "Thiazides are milder and often combined with potassium-sparing drugs"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Diuretics are used to treat conditions causing fluid overload. Understanding the underlying cause is crucial for effective management and to avoid misapplication.",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "Prototype drugs define the structural features that determine diuretic potency and selectivity. Understanding structure-activity relationships helps predict clinical effects and side effects for both prototype and newer agents.",
    "b": [
-    "Heart failure: The most common cause of fluid overload, leading to pulmonary and peripheral oedema. Often seen in patients with rheumatic heart disease, hypertension, or ischaemic heart disease.",
-    "Kidney disease: Impaired renal function leads to reduced excretion of sodium and water, causing oedema and hypertension. Acute kidney injury or chronic kidney disease.",
-    "Liver cirrhosis: Portal hypertension and hypoalbuminaemia lead to ascites and peripheral oedema. Common causes include hepatitis B, alcohol abuse, and schistosomiasis.",
-    "Nephrotic syndrome: Significant proteinuria leads to hypoalbuminaemia, reducing plasma oncotic pressure and causing severe oedema.",
-    "Malnutrition (Kwashiorkor): Severe protein deficiency can lead to hypoalbuminaemia and oedema, particularly in children in low-resource settings.",
-    "Drug-induced oedema: Certain medications like NSAIDs, calcium channel blockers, and corticosteroids can cause fluid retention."
+    "Furosemide is the prototype loop diuretic with a sulfonamide structure",
+    "Hydrochlorothiazide is the prototype thiazide with a benzothiadiazine ring",
+    "Spironolactone is the prototype potassium-sparing agent, a steroid",
+    "Structure determines whether the drug is anionic or cationic in the nephron",
+    "Lipophilicity influences tubular secretion and duration of action",
+    "Combinations often use complementary structures to enhance efficacy"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients requiring diuretics typically present with symptoms and signs of fluid overload, which vary depending on the primary site of fluid accumulation. A thorough history and physical examination are essential.",
+   "h": "Mechanism of action",
+   "p": "Diuretics reduce extracellular fluid volume by inhibiting sodium reabsorption at specific nephron segments, obliging water to follow obligate obligatory osmotic flow. The site of action determines potency, electrolyte loss, and clinical utility in heart failure or hypertension.",
    "b": [
-    "Orthopnoea and paroxysmal nocturnal dyspnoea: Suggestive of pulmonary oedema, often due to heart failure.",
-    "Bilateral ankle oedema: Common in heart failure, kidney disease, liver disease, and nephrotic syndrome.",
-    "Ascites: Abdominal distension due to fluid in the peritoneal cavity, characteristic of liver cirrhosis and severe heart failure.",
-    "Elevated JVP: Indicates increased right atrial pressure, a key sign of heart failure.",
-    "Weight gain: A rapid increase in body weight often reflects fluid accumulation.",
-    "Basal crackles on lung auscultation: Indicative of pulmonary oedema."
+    "Loop diuretics block the Na-K-2Cl cotransporter in the thick ascending limb",
+    "Thiazides inhibit the Na-Cl cotransporter in the distal convoluted tubule",
+    "Potassium-sparing agents antagonize aldosterone or block ENaC channels",
+    "Reduced sodium reabsorption obliges water to follow obligate obligatory osmotic flow",
+    "Afferent arteriole vasoconstriction contributes to volume reduction",
+    "Compensatory RAAS activation may limit long-term efficacy"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to identify the cause of fluid overload, assess renal function, and monitor electrolyte balance, especially in resource-limited settings where advanced tests may be unavailable.",
-   "t": [
-    {
-     "a": "Clinical assessment (history and physical exam)",
-     "b": "To identify signs of fluid overload (oedema, orthopnoea, elevated JVP) and potential underlying causes (e.g., history of heart disease, liver disease). — Presence of signs like bilateral ankle oedema, ascites, or orthopnoea suggests fluid overload. Specific findings like a displaced apex beat or hepatomegaly point to u"
-    },
-    {
-     "a": "Serum electrolytes (Na, K, Cl)",
-     "b": "To monitor for electrolyte imbalances, particularly hypokalaemia (common with loop and thiazide diuretics) or hyperkalaemia (with potassium-sparing diuretics). — Low potassium (hypokalaemia) or low sodium (hyponatraemia) may indicate diuretic side effects or severe underlying disease. High potassium (hyperkalaemia) can"
-    },
-    {
-     "a": "Serum creatinine and urea",
-     "b": "To assess kidney function, which influences diuretic choice and dose, and to detect acute kidney injury. — Elevated creatinine and urea indicate impaired renal function, requiring careful diuretic use. Levels can rise with dehydration, NSAIDs, ACE inhibitors, and thiazide diuretics."
-    },
-    {
-     "a": "Urine output monitoring",
-     "b": "To assess the effectiveness of diuretic therapy. — Increased urine output indicates a response to diuretics. Persistent low output despite adequate dosing may suggest diuretic resistance or worsening renal function."
-    },
-    {
-     "a": "Body weight monitoring",
-     "b": "To track fluid loss and assess diuretic efficacy. — Daily weight loss (e.g., 0.5-1 kg/day) indicates effective diuresis. Persistent weight gain despite diuretics suggests inadequate therapy or resistance."
-    },
-    {
-     "a": "Chest X-ray (CXR)",
-     "b": "To assess for pulmonary oedema, cardiomegaly, or other lung pathologies. — Cardiomegaly and Kerley B lines suggest heart failure. Pleural effusions (especially bilateral) are common in fluid overload. If unavailable, clinical signs like bilateral basal crackles and orthopnoea are crucial."
-    },
-    {
-     "a": "Electrocardiogram (ECG)",
-     "b": "To assess for cardiac arrhythmias or ischaemia, common in heart failure. — Abnormalities like atrial fibrillation or signs of previous myocardial infarction can point to a cardiac cause of fluid overload."
-    },
-    {
-     "a": "Serum albumin",
-     "b": "To assess for hypoalbuminaemia, which can contribute to oedema in conditions like liver cirrhosis or nephrotic syndrome. — Low serum albumin suggests liver disease, nephrotic syndrome, or severe malnutrition."
-    },
-    {
-     "a": "BNP (Brain Natriuretic Peptide) or NT-proBNP",
-     "b": "To support the diagnosis of heart failure, especially when other tests are inconclusive. (Often unavailable in low-resource settings). — High BNP levels strongly suggest heart failure as the cause of fluid overload."
-    }
+   "h": "Pharmacokinetics",
+   "p": "Pharmacokinetic properties such as absorption, distribution, metabolism, and excretion determine dosing frequency and drug interactions. Most diuretics are given orally, but some require careful monitoring in renal impairment.",
+   "b": [
+    "Furosemide has poor oral bioavailability; absorption is erratic in gut oedema",
+    "Hydrochlorothiazide is well-absorbed orally with long half-life",
+    "Spironolactone is extensively metabolised in the liver to active metabolites",
+    "Renal impairment reduces clearance and increases risk of toxicity",
+    "Loop diuretics have short duration; thiazides last 6-12 hours",
+    "Drug interactions with NSAIDs, ACE inhibitors, and potassium supplements are common"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Diuretic therapy, while beneficial, carries risks. Clinicians must be vigilant for complications, especially in vulnerable patients.",
+   "h": "Pharmacodynamics",
+   "p": "Diuretics promote sodium and water excretion, reducing extracellular fluid volume. Thiazides additionally lower peripheral vascular resistance with chronic use.",
    "b": [
-    "Electrolyte imbalances: Hypokalaemia (muscle weakness, arrhythmias), hyponatraemia (confusion, seizures), hypomagnesaemia, hyperkalaemia.",
-    "Dehydration and acute kidney injury: Excessive diuresis can lead to hypovolaemia, prerenal azotemia, and worsening renal function.",
-    "Hypotension: Can cause dizziness, falls, and reduced organ perfusion.",
-    "Ototoxicity: High doses of loop diuretics, especially when given rapidly, can cause transient or permanent hearing loss.",
-    "Metabolic alkalosis: Due to increased hydrogen ion excretion.",
-    "Gout: Thiazide diuretics can increase uric acid levels, precipitating gout attacks.",
-    "Diuretic resistance: Failure to achieve adequate diuresis despite escalating doses, often due to advanced disease or concurrent medications (e.g., NSAIDs)."
+    "Inhibit Na-Cl cotransport in the distal convoluted tubule",
+    "Loop diuretics block Na-K-2Cl in the thick ascending limb",
+    "Carbonic anhydrase inhibitors reduce HCO3- reabsorption in proximal tubule",
+    "Osmotic diuretics create high luminal osmolality to retain water",
+    "Aldosterone antagonists increase K+ retention and Na+ excretion",
+    "Chronic thiazide use decreases peripheral vascular resistance"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management involves treating the underlying cause of fluid overload, initiating appropriate diuretic therapy, and closely monitoring for efficacy and side effects. The choice of diuretic depends on the patient's condition and renal function.",
+   "h": "Indications and clinical selection",
+   "p": "Used for fluid overload in heart failure, cirrhosis, and nephrotic syndrome. Choice depends on site of action and patient factors.",
    "b": [
-    "Treat the underlying cause: This is paramount. Diuretics are symptomatic treatment. For heart failure, optimise bronchodilator therapy, give supplemental oxygen, and manage the underlying cardiac condition. For TB, anti-TB treatment; for infection, antibiotics; for cancer, chemotherapy.",
-    "Loop diuretics (e.g., Furosemide): Most potent, block Na-K-2Cl cotransporter in the thick ascending limb. Used for significant fluid overload, pulmonary oedema, and in patients with impaired renal function. Administer orally or intravenously.",
-    "Thiazide diuretics (e.g., Hydrochlorothiazide): Block Na-Cl cotransporter in the distal convoluted tubule. Less potent than loops, effective for mild-moderate oedema and hypertension, but less effective with GFR below 30 mL/min.",
-    "Potassium-sparing diuretics (e.g., Spironolactone, Amiloride): Weak diuretics, act in the collecting duct. Spironolactone is an aldosterone antagonist, useful in heart failure and liver cirrhosis to counteract secondary hyperaldosteronism and prevent hypokalaemia. Amiloride directly blocks sodium channels.",
-    "Combination therapy: Often used for diuretic resistance. For example, a loop diuretic with a thiazide (sequential nephron blockade) or a loop diuretic with a potassium-sparing diuretic.",
-    "Fluid and sodium restriction: Essential adjuncts to diuretic therapy to reduce the load on the kidneys and heart.",
-    "Monitoring: Daily weight, urine output, blood pressure, and serum electrolytes (especially potassium and creatinine) are crucial."
+    "First-line for acute pulmonary oedema and hypertensive emergencies",
+    "Loop agents preferred in renal impairment or anuria",
+    "Thiazides effective for mild-to-moderate hypertension and oedema",
+    "Potassium-sparing agents for hypokalaemia-prone patients",
+    "Osmotic agents for raised intracranial pressure or acute renal failure",
+    "Combination therapy often needed for resistant oedema"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is essential to adjust diuretic doses, monitor for complications, and reinforce lifestyle modifications. Prevention focuses on managing underlying conditions.",
+   "h": "Contraindications and precautions",
+   "p": "Avoid in anuria, severe electrolyte disturbances, or when renal perfusion is compromised. Monitor closely in vulnerable groups.",
    "b": [
-    "Regular clinical review: Assess oedema, JVP, lung sounds, and symptoms of fluid overload.",
-    "Electrolyte monitoring: Periodically check serum electrolytes, especially potassium, and renal function.",
-    "Patient education: Advise on fluid and sodium restriction, daily weight monitoring, and recognizing signs of worsening fluid overload or dehydration.",
-    "Adherence to treatment: Emphasize the importance of taking diuretics as prescribed and avoiding self-medication with herbal remedies that may interact.",
-    "Manage underlying conditions: Strict control of hypertension, diabetes, and adherence to specific treatments for heart failure, liver disease, or kidney disease."
+    "Contraindicated in anuria or severe renal failure",
+    "Avoid in hypernatraemia or severe dehydration",
+    "Caution in gout as thiazides raise uric acid",
+    "Use cautiously in pregnancy, especially loop diuretics",
+    "Monitor potassium, sodium, and renal function regularly",
+    "Avoid NSAID co-prescribing if possible due to renal risk"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "It is important to distinguish true fluid overload requiring diuretics from other conditions that may present with similar symptoms.",
+   "h": "Adverse effects and toxicity",
+   "p": "Electrolyte imbalances are most common; metabolic alkalosis and renal impairment may occur. Balance benefits against risks.",
    "b": [
-    "Lymphedema: Localized swelling due to lymphatic obstruction, typically unilateral and non-pitting, not responsive to diuretics.",
-    "Lipodema: Symmetrical fatty tissue accumulation, primarily in legs and buttocks, not true oedema and unresponsive to diuretics.",
-    "Venous insufficiency: Chronic leg swelling due to impaired venous return, often improves with leg elevation and compression, may have a component of fluid overload but not primarily a diuretic indication.",
-    "Myxoedema (hypothyroidism): Generalized non-pitting oedema due to mucopolysaccharide deposition, not fluid overload, treated with thyroid hormone replacement."
+    "Hypokalaemia causing arrhythmias or muscle weakness",
+    "Hyponatraemia with confusion or seizures",
+    "Hyperuricaemia triggering gout attacks",
+    "Metabolic alkalosis from volume depletion",
+    "Renal impairment or acute kidney injury",
+    "Photosensitivity with hydrochlorothiazide use"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Several factors can lead to misinterpretation of clinical signs or laboratory results when managing patients on diuretics.",
+   "h": "Interactions",
+   "p": "Diuretics interact with multiple drug classes, altering efficacy or toxicity. Understanding these interactions is vital for safe prescribing in resource-limited settings where polypharmacy is common.",
    "b": [
-    "Serum creatinine: Can be falsely elevated due to dehydration from over-diuresis, mimicking worsening kidney disease. Conversely, in chronic kidney disease, a 'normal' creatinine may still represent significant renal impairment.",
-    "Weight gain: A recent 4 kg weight gain despite diuretic therapy suggests diuretic resistance, non-adherence, or worsening underlying disease, not necessarily failure of the diuretic itself.",
-    "Serum-effusion albumin gradient: In heart failure, effusions can be misclassified if the serum-effusion albumin gradient is not checked (above 1.2 g/dL suggests transudate, even on diuretics).",
-    "Electrolyte levels: Can be influenced by concomitant medications (e.g., ACE inhibitors can cause hyperkalaemia, masking diuretic-induced hypokalaemia).",
-    "JVP: Can be difficult to assess accurately in obese or cachectic patients, or in those with severe tricuspid regurgitation."
+    "NSAIDs reduce diuretic efficacy by inhibiting prostaglandin-mediated renal blood flow",
+    "ACE inhibitors/ARBs may increase risk of hyperkalaemia, especially with potassium-sparing agents",
+    "Lithium toxicity risk rises significantly with thiazide diuretics due to decreased renal clearance",
+    "Gout attacks can be triggered by urate retention from thiazide and loop diuretic use",
+    "Antidiabetic drugs may require dose adjustment as diuretics alter glucose tolerance",
+    "Digitalis toxicity risk increases with electrolyte imbalances caused by diuresis"
+   ]
+  },
+  {
+   "h": "Monitoring and special populations",
+   "p": "Effective diuretic therapy requires careful monitoring of renal function and electrolytes, with special consideration for patient groups at higher risk of adverse outcomes.",
+   "b": [
+    "Check serum electrolytes (Na, K, Cl) within 48-72 hours of initiation or dose change",
+    "Monitor renal function (creatinine, eGFR) to assess adequacy of volume removal",
+    "Orthostatic blood pressure measurement guides safe volume depletion targets",
+    "Pregnant patients require specialist guidance; most diuretics cross the placenta",
+    "Elderly patients are prone to orthostatic hypotension and electrolyte disturbances",
+    "Patients with sulfa allergy must avoid carbonic anhydrase inhibitor diuretics"
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Diuretic resistance poses a significant challenge in clinical practice, particularly in patients with advanced heart failure or renal impairment. Stewardship ensures appropriate use and delays resistance development.",
+   "b": [
+    "True diuretic resistance defined as failure to achieve natriuresis despite high-dose therapy",
+    "Assess adherence and gastrointestinal absorption before labelling resistance",
+    "Renal impairment reduces drug delivery to site of action, limiting efficacy",
+    "Loop diuretics less effective when GFR falls below 30 mL/min without albumin infusion",
+    "Stewardship involves using the lowest effective dose for the shortest necessary duration",
+    "Combination therapy with ACE inhibitors/ARBs often reduces diuretic requirement"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners frequently test the ability to interpret diuretic effects, recognise complications, and make safe prescribing decisions. Structured assessment demonstrates clinical reasoning competence.",
+   "b": [
+    "Identify the diuretic type from clinical scenario and predict electrolyte changes",
+    "Distinguish between diuretic resistance and ongoing fluid overload",
+    "Calculate fluid balance and assess response to incremental dose changes",
+    "Recognise and manage severe electrolyte disturbances (hypokalaemia, hyponatraemia)",
+    "Justify drug choice based on comorbidities (e.g., gout, diabetes, renal function)",
+    "Structure examination response: assessment, investigation, rationale, monitoring plan"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden worsening of breathlessness or orthopnoea",
-  "New onset or worsening chest pain",
-  "Severe dizziness or fainting spells",
-  "Significant decrease in urine output",
-  "New onset confusion or seizures",
-  "Persistent muscle weakness or cramps"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why do some patients on diuretics still gain weight?",
-   "a": "Weight gain despite diuretics often indicates diuretic resistance, non-adherence to medication, or failure to restrict fluid and sodium intake. It can also signal worsening of the underlying condition causing fluid overload."
+   "q": "What is the key difference between diuretic-resistant and diuretic-refractory oedema?",
+   "a": "Resistance implies suboptimal dose or adherence; refractoriness means no response despite maximal tolerated doses and adherence."
   },
   {
-   "q": "What are the most common electrolyte problems with diuretics?",
-   "a": "Hypokalaemia (low potassium) is common with loop and thiazide diuretics, while hyperkalaemia (high potassium) can occur with potassium-sparing diuretics, especially in patients with kidney impairment or on ACE inhibitors."
+   "q": "Which diuretic is preferred for acute heart failure with severe renal impairment?",
+   "a": "Loop diuretics such as furosemide are preferred as they act distally and retain efficacy even with reduced GFR."
   },
   {
-   "q": "Can diuretics harm the kidneys?",
-   "a": "While diuretics help manage fluid overload, excessive diuresis can lead to dehydration and acute kidney injury (prerenal azotemia) by reducing blood flow to the kidneys. Careful monitoring of kidney function is essential."
+   "q": "What causes hyponatraemia with thiazide diuretics and how should it be managed?",
+   "a": "Thiazides impair free water excretion; management involves fluid restriction and switching to a loop diuretic if severe."
   }
  ],
  "exam": [
-  "A 60-year-old patient with known heart failure presents with increasing orthopnoea, bilateral ankle oedema, and a recent 4 kg weight gain despite being on furosemide. What are your immediate concerns and how would you investigate this? — Immediate concerns: Worsening heart failure, diuretic resistance, non-adherence, acute kidney injury, electrolyte imbalance. Investigations: Clinical assessment (JVP, lung crackles, sacral oedema), daily weights, urine output, serum electroly",
-  "You are managing a patient with liver cirrhosis and ascites. Which diuretic would you primarily choose and why? What specific electrolyte imbalance would you monitor for? — Primarily Spironolactone (an aldosterone antagonist) due to secondary hyperaldosteronism in cirrhosis. Furosemide may be added. Monitor for hyperkalaemia with spironolactone and hypokalaemia with furosemide, and hyponatraemia.",
-  "A patient on hydrochlorothiazide for hypertension develops severe muscle cramps. What is your most likely diagnosis and how would you confirm it? — Most likely diagnosis is hypokalaemia. Confirm with serum electrolyte measurement (potassium level).",
-  "What are three common causes of diuretic resistance in a patient with chronic heart failure? — Dehydration, NSAID use, ACE inhibitor use, worsening underlying heart failure, non-adherence to medication, high dietary sodium intake, advanced kidney disease.",
-  "How would you differentiate between pulmonary oedema due to heart failure and acute respiratory distress syndrome (ARDS) on a chest X-ray in a resource-limited setting? — Heart failure: Cardiomegaly, Kerley B lines, bilateral perihilar infiltrates, pleural effusions. ARDS: Normal heart size, diffuse bilateral infiltrates (often peripheral), absence of Kerley B lines, less common pleural effusions. Clinical context and response to diuretics are key.",
-  "A patient with severe malnutrition (Kwashiorkor) presents with generalized oedema. Would you give diuretics? Explain your reasoning. — Diuretics are generally avoided or used with extreme caution. The oedema is primarily due to hypoalbuminaemia, not fluid overload. Diuretics can worsen electrolyte imbalances and dehydration, which are already critical in malnutrition. Focus on nutritional rehabilitation and protein repletion.",
-  "What are the key differences in the mechanism of action and clinical indications between furosemide and hydrochlorothiazide? — Furosemide (loop diuretic) blocks Na-K-2Cl cotransporter in the thick ascending limb, highly potent, effective in renal impairment, used for acute severe fluid overload. Hydrochlorothiazide (thiazide diuretic) blocks Na-Cl cotransporter in the distal convoluted tubule, less potent, less effective in renal impairment (GFR < 30 mL/min), used for mild-mo",
-  "A patient on high-dose intravenous furosemide complains of ringing in their ears. What is your immediate concern and what action would you take? — Immediate concern is ototoxicity. Action: Stop or slow down the furosemide infusion immediately. Assess hearing. Consider alternative diuretics if necessary."
+  "How do you distinguish diuretic resistance from refractoriness in a patient with oedema? — Assess dose adequacy, adherence, and GFR; resistance requires dose optimisation or switch, refractoriness requires investigation of non-adherence and alternative causes.",
+  "Which diuretic class is first-line for acute pulmonary oedema and why? — Loop diuretics are first-line because of rapid onset and ability to reduce preload; thiazides are reserved for combination therapy.",
+  "Why are loop diuretics often combined with thiazide diuretics in resistant oedema? — The combination provides sequential blockade of sodium reabsorption in the distal convoluted tubule and ascending limb, enhancing natriuresis.",
+  "What electrocardiographic or biochemical features suggest hypokalaemia from diuretic use? — U-wave prominence, flattened T-waves, and serum potassium below 3.5 mmol/L; risk increases with high ceil diuretics.",
+  "Which diuretic is preferred in patients with significant renal impairment (eGFR < 30 mL/min) and why? — Loop diuretics are preferred as they retain efficacy at lower GFR compared to thiazides.",
+  "What is the mechanism behind diuretic-induced hyperuricaemia and its clinical relevance? — Reduced urate secretion at the proximal tubule; can precipitate gout attacks, particularly in patients with pre-existing hyperuricaemia.",
+  "How does the serum-effusion albumin gradient help classify exudative versus transudative pleural effusions in heart failure? — A gradient above 1.2 g/dL suggests transudate (heart failure), while below 1.2 g/dL suggests exudate, helping exclude misclassified effusions.",
+  "What are the common causes of diuretic failure besides non-adherence? — Renal impairment, concurrent NSAID or ACE inhibitor use, and severe dehydration.",
+  "Describe the clinical features that differentiate cardiac ascites from cirrhatic ascites. — Cardiac ascites typically presents with peripheral oedema, elevated JVP, and responds to diuretics; cirrhatic ascites often has portal hypertension signs and is diuretic-resistant.",
+  "Why should NSAIDs be avoided or used cautiously with diuretics? — NSAIDs reduce renal blood flow and inhibit prostaglandin-mediated vasodilation, increasing risk of acute kidney injury and reducing diuretic efficacy.",
+  "What monitoring parameters are essential when initiating loop diuretic therapy in a volume-overloaded patient? — Daily weight, input-output balance, serum electrolytes (especially potassium and creatinine), and clinical assessment of oedema and JVP.",
+  "Which diuretic is contraindicated in anuria and what alternative management exists? — Thiazide diuretics are contraindicated in anuria; loop diuretics may have limited effect, requiring renal replacement therapy or alternative fluid management."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient on thiazide diuretics presents with hypokalemia. Which mechanism best explains this electrolyte disturbance?",
+   "o": [
+    "Decreased distal sodium delivery",
+    "Increased potassium secretion",
+    "Enhanced calcium reabsorption",
+    "Metabolic alkalosis from volume depletion",
+    "Reduced glomerular filtration rate"
+   ],
+   "a": 1,
+   "e": "Thiazides inhibit the Na-Cl cotransporter in the distal convoluted tubule, increasing sodium delivery to the collecting duct where potassium secretion occurs. Options A and C are effects but not the primary driver of potassium loss."
+  },
+  {
+   "q": "A patient with heart failure on diuretics develops acute kidney injury. Which finding best suggests prerenal azotemia rather than intrinsic renal disease?",
+   "o": [
+    "Fractional excretion of sodium <1%",
+    "Urine osmolality >500 mOsm/kg",
+    "BUN:creatinine ratio >20:1",
+    "Fractional excretion of sodium >2%",
+    "Urine sodium >40 mEq/L"
+   ],
+   "a": 0,
+   "e": "Prerenal azotemia from diuretic-induced volume depletion shows avid sodium retention (FENa <1%). High urine osmolality and BUN:creatinine ratio also support this, while high FENa and urine sodium suggest intrinsic renal injury."
+  },
+  {
+   "q": "A patient with bilateral ankle oedema and orthopnoea has an exudative pleural effusion. Light's criteria show pleural fluid protein 4.0 g/dL and serum protein 3.5 g/dL. What is the most likely cause?",
+   "o": [
+    "Heart failure",
+    "Pulmonary tuberculosis",
+    "Nephrotic syndrome",
+    "Hypoalbuminemia from liver cirrhosis",
+    "Mesothelioma"
+   ],
+   "a": 0,
+   "e": "Heart failure is the most common cause of exudative effusions by Light's criteria in this setting. Although transudates are typical, about 25% of heart-failure effusions on diuretics are misclassified as exudates (serum-effusion albumin gradient >1.2 g/dL helps clarify)."
+  },
+  {
+   "q": "A patient on long-term thiazide therapy presents with confusion and muscle weakness. Which investigation is most critical to perform first?",
+   "o": [
+    "Serum potassium level",
+    "Serum calcium level",
+    "Serum magnesium level",
+    "Serum sodium level",
+    "Serum bicarbonate level"
+   ],
+   "a": 0,
+   "e": "Thiazides commonly cause hypokalemia, which can present with confusion and muscle weakness. Hypokalemia is the most frequent metabolic abnormality and should be confirmed with a serum potassium measurement before investigating other causes."
+  },
+  {
+   "q": "A patient with suspected diuretic-induced metabolic alkalosis has a low urine chloride. Which condition best explains this finding?",
+   "o": [
+    "Volume depletion from diuretics",
+    "Primary hyperaldosteronism",
+    "Cushing's syndrome",
+    "Bartter's syndrome",
+    "Gitelman's syndrome"
+   ],
+   "a": 0,
+   "e": "Diuretics cause volume depletion, which activates the renin-angiotensin-aldosterone system, leading to increased renal chloride reabsorption and low urine chloride. This distinguishes diuretic-induced alkalosis from other causes like primary hyperaldosteronism where urine chloride is typically high."
+  },
+  {
+   "q": "A 65-year-old man with known heart failure presents with progressive dyspnoea, bilateral ankle oedema, and a 4 kg weight gain over one week despite taking his prescribed diuretic. What is the most appropriate next step in management?",
+   "o": [
+    "Increase the dose of his current diuretic",
+    "Switch to a loop diuretic",
+    "Add an aldosterone antagonist",
+    "Add a thiazide diuretic",
+    "Discontinue all diuretics"
+   ],
+   "a": 1,
+   "e": "The patient has signs of worsening heart failure and fluid overload despite current therapy. A loop diuretic (e.g., furosemide) is more potent than a thiazide and is the preferred choice for acute decompensation or when a thiazide is ineffective. Increasing the dose of the current diuretic may be considered but is less definitive than a switch. Adding an aldosterone antagonist is for chronic management, not acute decompensation. Adding a thiazide is less effective in this setting. Discontinuing diuretics would worsen the condition."
+  },
+  {
+   "q": "A patient with chronic kidney disease (eGFR 25 mL/min/1.73 m²) presents with severe hypertension and significant peripheral oedema. Which class of diuretic is most appropriate for this patient?",
+   "o": [
+    "Thiazide diuretic",
+    "Loop diuretic",
+    "Potassium-sparing diuretic",
+    "Carbonic anhydrase inhibitor",
+    "Osmotic diuretic"
+   ],
+   "a": 1,
+   "e": "Loop diuretics (e.g., furosemide, bumetanide) are the most effective diuretics in patients with significant renal impairment, as their mechanism of action is less dependent on glomerular filtration. Thiazides lose efficacy when eGFR falls below 30 mL/min/1.73 m². Potassium-sparing diuretics are not first-line for volume overload. Carbonic anhydrase inhibitors are not used for hypertension or oedema. Osmotic diuretics are not used for chronic management."
+  },
+  {
+   "q": "A 70-year-old woman with heart failure is started on furosemide. Which of the following is a common adverse effect of this medication that requires monitoring?",
+   "o": [
+    "Hyperkalaemia",
+    "Hypokalaemia",
+    "Hypernatraemia",
+    "Hyperuricaemia",
+    "Hypercalcaemia"
+   ],
+   "a": 1,
+   "e": "Loop diuretics like furosemide promote the excretion of sodium, potassium, and water. Hypokalaemia is a frequent and clinically significant adverse effect, which can predispose to arrhythmias and muscle weakness. Hyperkalaemia is associated with potassium-sparing diuretics. Hypernatraemia is not a typical effect. Hyperuricaemia is a side effect of thiazides. Hypercalcaemia is not associated with diuretics."
+  },
+  {
+   "q": "A patient with severe acute pulmonary oedema is admitted to the emergency department. Which of the following is the most appropriate initial pharmacological intervention?",
+   "o": [
+    "Oral furosemide",
+    "Intravenous furosemide",
+    "Oral spironolactone",
+    "Intravenous morphine",
+    "Intravenous nitroglycerin"
+   ],
+   "a": 1,
+   "e": "Intravenous furosemide is the standard initial treatment for acute pulmonary oedema, as it rapidly reduces preload and afterload. Oral furosemide is too slow. Spironolactone is a chronic medication. Morphine can be used for its anxiolytic and venodilatory effects but is not a primary diuretic. Nitroglycerin is a venodilator but does not promote diuresis."
+  },
+  {
+   "q": "A patient with cirrhosis and ascites is started on spironolactone. Which of the following is the most important laboratory test to monitor in this patient?",
+   "o": [
+    "Serum creatinine",
+    "Serum sodium",
+    "Serum potassium",
+    "Serum bilirubin",
+    "Serum albumin"
+   ],
+   "a": 2,
+   "e": "Spironolactone is a potassium-sparing diuretic. Its use can lead to hyperkalaemia, which is a potentially life-threatening complication, especially in patients with cirrhosis who may have impaired renal function. Monitoring serum potassium is therefore essential. Serum creatinine, sodium, bilirubin, and albumin are also important but not the primary concern with this specific drug."
+  },
+  {
+   "q": "A patient with hypertension and type 2 diabetes mellitus is being initiated on a diuretic for blood pressure control. Which class of diuretic is most appropriate?",
+   "o": [
+    "Loop diuretic",
+    "Thiazide diuretic",
+    "Potassium-sparing diuretic",
+    "Carbonic anhydrase inhibitor",
+    "Osmotic diuretic"
+   ],
+   "a": 1,
+   "e": "Thiazide diuretics (e.g., hydrochlorothiazide, chlorthalidone) are first-line agents for hypertension, particularly in patients with diabetes. They are effective at lowering blood pressure and have a favourable effect on glucose and lipid metabolism. Loop diuretics are reserved for heart failure or renal impairment. Potassium-sparing diuretics are not first-line for hypertension. Carbonic anhydrase inhibitors and osmotic diuretics are not used for this indication."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 65-year-old man with heart failure presents with worsening shortness of breath and bilateral ankle oedema. He reports a 4 kg weight gain over one week despite taking his prescribed diuretics. What is the most likely explanation for his clinical deterioration?",
+   "marks": 5,
+   "answer": "The patient has developed diuretic resistance. The 4 kg weight gain and worsening oedema indicate inadequate fluid removal despite therapy. This suggests either poor adherence, drug interactions (e.g., NSAIDs), or progressive cardiac dysfunction. The clinical picture is consistent with decompensated heart failure."
+  },
+  {
+   "q": "Describe the mechanism of action of loop diuretics compared to thiazide diuretics.",
+   "marks": 5,
+   "answer": "Loop diuretics act on the thick ascending limb of the loop of Henle to inhibit sodium and chloride reabsorption, causing a potent natriuresis. Thiazides act on the distal convoluted tubule to inhibit sodium chloride reabsorption, causing a less potent natriuresis. Loop diuretics are more effective in patients with reduced renal function."
+  },
+  {
+   "q": "A patient with chronic kidney disease presents with severe pedal oedema. Which class of diuretic is most appropriate, and why?",
+   "marks": 5,
+   "answer": "Loop diuretics are most appropriate. Their efficacy is preserved even in advanced kidney disease, whereas thiazide diuretics lose effectiveness as glomerular filtration rate falls below 30 mL/min. Loop diuretics are also preferred for their rapid onset of action in volume overload."
+  },
+  {
+   "q": "What are the key clinical features that distinguish acute pulmonary oedema from pneumonia on chest X-ray?",
+   "marks": 5,
+   "answer": "Acute pulmonary oedema shows perihilar alveolar fluid, Kerley B lines, and cardiomegaly. Pneumonia shows focal consolidation, air bronchograms, and no cardiomegaly. The presence of Kerley B lines and cardiomegaly strongly suggests pulmonary oedema. Clinical features like orthopnoea and bilateral crackles also support the diagnosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the mechanism of action, clinical uses, and common adverse effects of diuretics in the management of heart failure.",
+   "marks": 20,
+   "answer": "**Mechanism of Action** Diuretics increase renal sodium excretion, leading to water loss and reduced extracellular fluid volume. This decreases preload and afterload, improving cardiac output. Loop diuretics act on the thick ascending limb, while thiazides act on the distal convoluted tubule. **Clinical Uses in Heart Failure** Diuretics are first-line for managing volume overload, oedema, and symptoms like dyspnoea. They are essential for relieving pulmonary congestion and preventing hospital readmission. In low-resource settings, they are often the only available therapy for decompensated heart failure. **Adverse Effects** Common side effects include hypokalaemia, hyponatraemia, dehydration, and renal impairment. Loop diuretics can cause ototoxicity and metabolic alkalosis. Thiazides may cause hyperglycaemia and hyperuricaemia. These effects necessitate monitoring electrolytes and adjusting doses."
+  },
+  {
+   "q": "Outline the diagnostic approach and management of a patient presenting with acute pulmonary oedema in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Diagnosis** Diagnosis is clinical, based on symptoms (orthopnoea, dyspnoea) and signs (bilateral crackles, elevated JVP, peripheral oedema). Chest X-ray confirms pulmonary oedema (Kerley B lines, cardiomegaly) and rules out pneumonia. BNP levels may be elevated but are not always available. **Immediate Management** 1. Position the patient upright to aid breathing. 2. Administer oxygen to maintain SpO₂ > 90%. 3. Give a loop diuretic (e.g., furosemide) intravenously for rapid diuresis. 4. Treat the underlying cause (e.g., heart failure, infection). **Follow-up** Monitor weight, electrolytes, and renal function. Adjust diuretic doses based on response. Address contributing factors like NSAIDs or poor adherence. In low-resource settings, focus on symptom relief and preventing complications like hypokalaemia."
+  }
  ],
  "related": [
-  "Heart failure",
-  "Kidney disease",
-  "Liver cirrhosis",
-  "Hypertension",
-  "Electrolyte imbalances",
-  "Pulmonary oedema",
+  "Heart failure management",
+  "Fluid and electrolyte balance",
   "Acute kidney injury",
-  "Rheumatic heart disease"
+  "Gout management",
+  "Pleural effusion assessment",
+  "Renal impairment in heart failure",
+  "Electrocardiography interpretation",
+  "Diuretic pharmacology"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-25",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic physical exam identify the cause, volume status and severity of fluid overload and reveal red‑flags that demand urgent treatment.",
-    "b": [
-     "Onset and speed of weight gain (days vs weeks).",
-     "Associated symptoms: dyspnoea, orthopnoea, cough, chest pain, abdominal distension, reduced urine output.",
-     "Past cardiac, renal, hepatic or nephrotic disease; recent infections (TB, HIV), pregnancy, drug exposures (NSAIDs, steroids).",
-     "Medication list: loop, thiazide, potassium‑sparing, ACE‑I/ARB, digoxin, herbal diuretics.",
-     "Dietary sodium intake and fluid restriction adherence.",
-     "Recent hospitalisations, surgeries or transfusions.",
-     "Family history of heart failure, kidney disease or liver disease."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for peripheral oedema, ascites, pleural effusion, cachexia; presence indicates fluid overload but cannot quantify intravascular volume."
-     },
-     {
-      "a": "Jugular venous pressure (JVP)",
-      "b": "Measure vertical height of venous pulsation above sternal angle; >3 cm suggests elevated right‑heart pressure; cannot differentiate cardiac from hepatic causes."
-     },
-     {
-      "a": "Peripheral oedema grading",
-      "b": "Pitting test: apply firm pressure for 5 seconds; depth of pit (1‑4 mm) correlates with interstitial fluid but not intravascular volume."
-     },
-     {
-      "a": "Lung auscultation",
-      "b": "Identify basal crackles; presence supports pulmonary congestion; absence does not rule out early heart failure."
-     },
-     {
-      "a": "Abdominal examination for ascites",
-      "b": "Inspection, percussion for flank dullness, shifting dullness, fluid thrill; positive tests confirm free fluid but cannot determine SAAG without lab analysis."
-     },
-     {
-      "a": "Blood pressure and heart rate",
-      "b": "Hypertension may coexist; hypotension warns of over‑diuresis; values alone do not indicate volume status."
-     },
-     {
-      "a": "Peripheral pulses and capillary refill",
-      "b": "Delayed refill (>2 seconds) suggests poor perfusion; normal refill does not exclude intravascular depletion."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and imaging studies answer the aetiology, renal handling of electrolytes and the safety of further diuresis.",
-    "b": [
-     "Serum electrolytes (Na, K, Cl, HCO₃) – detect hyponatraemia, hypokalaemia, metabolic alkalosis; guide replacement.",
-     "Serum creatinine & eGFR – assess renal function; rising creatinine >0.3 mg/dL after diuretic suggests AKI.",
-     "Blood urea nitrogen – high BUN/Cr ratio (>20:1) may indicate prerenal depletion.",
-     "Serum albumin – low levels (<30 g/L) point to hepatic or nephrotic loss; affect diuretic response.",
-     "Urine sodium concentration – <20 mmol/L suggests avid sodium retention; >40 mmol/L indicates effective diuresis.",
-     "Urine output chart – trend over 24 h; <0.5 mL/kg/h signals inadequate response.",
-     "Chest X‑ray – look for cardiomegaly, pulmonary congestion, pleural effusion; cannot quantify fluid overload.",
-     "Echocardiography – ejection fraction, valvular disease, IVC size; essential for heart‑failure classification.",
-     "Abdominal ultrasound – ascites volume, liver texture, portal vein diameter; cannot replace SAAG.",
-     "Serum‑ascites albumin gradient (SAAG) = serum albumin – ascitic albumin – >1.1 g/dL indicates portal hypertension; ≤1.1 g/dL suggests peritoneal disease."
-    ],
-    "t": [
-     {
-      "a": "Serum electrolytes",
-      "b": "Answer: Is there a dangerous electrolyte disturbance? High Na (>145 mmol/L) suggests over‑replacement; low K (<3.5 mmol/L) requires potassium‑sparing addition."
-     },
-     {
-      "a": "Serum creatinine/eGFR",
-      "b": "Answer: Is renal function adequate for loop diuretics? eGFR <30 mL/min/1.73 m² may need dose reduction or alternative agents."
-     },
-     {
-      "a": "Urine sodium",
-      "b": "Answer: Is the kidney responding? <20 mmol/L indicates diuretic resistance; consider thiazide add‑on or address underlying RAAS activation."
-     },
-     {
-      "a": "SAAG",
-      "b": "Answer: What is the cause of ascites? >1.1 g/dL → portal hypertension (cirrhosis, heart failure); ≤1.1 g/dL → peritoneal infection, malignancy."
-     },
-     {
-      "a": "Echocardiography",
-      "b": "Answer: What is cardiac contribution? EF <40 % defines systolic failure; preserved EF with high filling pressures suggests diastolic failure."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Answer: Is there pulmonary congestion? Kerley B lines, interstitial edema support heart‑failure; normal film does not exclude early fluid overload."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates clinical signs, imaging and laboratory thresholds to guide intensity of diuretic therapy and need for escalation.",
-    "b": [
-     "Fluid overload present if ≥2 of: peripheral oedema, JVP > 3 cm, basal crackles, ascites, weight gain > 2 kg in 3 days.",
-     "Mild: peripheral oedema only, no pulmonary signs, stable renal function.",
-     "Moderate: bilateral oedema + basal crackles or mild ascites, creatinine rise < 0.3 mg/dL after diuretic.",
-     "Severe: pulmonary oedema with hypoxia (SpO₂ < 90 % on room air), rapid weight gain > 5 kg/week, creatinine rise ≥ 0.3 mg/dL, or SBP < 90 mmHg."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic fluid overload; targeted history, exam and selective tests separate them.",
-    "t": [
-     {
-      "a": "Nephrotic syndrome",
-      "b": "Points: massive proteinuria, hypoalbuminaemia, oedema sparing face. Distinguish by urine dipstick (≥3+ protein) and serum albumin < 30 g/L; diuretics alone insufficient without albumin replacement."
-     },
-     {
-      "a": "Hypoalbuminaemic liver disease (cirrhosis)",
-      "b": "Points: ascites, spider naevi, jaundice, high SAAG (>1.1 g/dL). Ultrasound shows nodular liver; diuretics combined with sodium restriction."
-     },
-     {
-      "a": "Acute respiratory distress syndrome (ARDS)",
-      "b": "Points: severe dyspnoea, bilateral infiltrates, PaO₂/FiO₂ < 200, no JVP elevation. Chest X‑ray differentiates from cardiogenic pulmonary oedema."
-     },
-     {
-      "a": "Severe malnutrition (Kwashiorkor)",
-      "b": "Points: generalized oedema, low weight, dietary history of protein deficiency, normal cardiac exam. Serum albumin markedly low; treat with nutrition before aggressive diuresis."
-     },
-     {
-      "a": "Medication‑induced oedema (e.g., calcium‑channel blockers)",
-      "b": "Points: temporal relation to drug start, peripheral oedema without pulmonary signs, normal cardiac/renal work‑up. Discontinue offending drug."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides safe diuretic use while addressing the underlying cause of fluid overload.",
-    "b": [
-     "1. Confirm the aetiology (heart failure, renal disease, cirrhosis, nephrotic syndrome, drug‑induced) and assess volume status.",
-     "2. Correct reversible precipitants: hold nephrotoxic drugs, treat infection, optimise nutrition, ensure adequate oral intake.",
-     "3. Initiate first‑line oral diuretic based on cause – thiazide‑type for mild hypertension‑related oedema, loop for rapid mobilisation in heart failure, cirrhosis or nephrotic syndrome.",
-     "4. Add a potassium‑sparing agent (spironolactone or amiloride) when hypokalaemia risk is high or when aldosterone antagonism is beneficial (e.g., heart failure, cirrhosis).",
-     "5. Monitor urine output, weight, electrolytes, renal function at least daily; adjust diuretic class or add combination if response inadequate.",
-     "6. Escalate to intravenous loop diuretic if oral therapy fails, if rapid decongestion needed, or if renal function declines.",
-     "7. Refer to specialist (cardiology, nephrology, hepatology) when diuretic resistance persists, serum potassium <3.0 mmol/L, creatinine rises >30 % from baseline, or when ascites is refractory."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects of each diuretic class and practical steps to mitigate them.",
-    "b": [
-     "Loop diuretics – may cause hypokalaemia, hyponatraemia, ototoxicity, and acute kidney injury; check electrolytes, give potassium supplement or add spironolactone, avoid high‑dose rapid IV bolus if hearing loss risk.",
-     "Thiazide‑type – can precipitate hyponatraemia, hypokalaemia, hyperuricaemia, and glucose intolerance; monitor Na⁺, K⁺, uric acid, glucose; consider low‑dose or combine with potassium‑sparing agent.",
-     "Potassium‑sparing (spironolactone, eplerenone, amiloride) – risk of hyperkalaemia, especially with renal impairment or ACE‑I/ARB; check K⁺ and creatinine within 3‑5 days of start.",
-     "Carbonic anhydrase inhibitors – cause metabolic acidosis and hypokalaemia; limit to short courses, monitor bicarbonate and K⁺.",
-     "Osmotic diuretics (mannitol) – may induce volume overload if renal function recovers, and cause electrolyte shifts; use only for cerebral oedema or acute renal failure with careful fluid balance."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise serious sequelae early and act promptly.",
-    "b": [
-     "Severe hyponatraemia (<125 mmol/L) with neurological signs – stop diuretic, give hypertonic saline, involve intensive care.",
-     "Hyperkalaemia (>6.0 mmol/L) or rapid rise >0.5 mmol/L in 24 h – discontinue potassium‑sparing agents, give calcium gluconate, insulin‑glucose, consider dialysis.",
-     "Acute kidney injury – rise in creatinine >30 % from baseline or urine output <0.5 mL/kg/h for >6 h; reduce diuretic dose, assess volume status, consider renal consult.",
-     "Ototoxicity (tinnitus, hearing loss) after high‑dose IV loop – stop infusion, switch to oral, monitor auditory function.",
-     "Diuretic resistance – persistent oedema despite maximal oral therapy; add second class, give IV loop with albumin, evaluate for underlying obstruction or hypoalbuminaemia."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions that alter presentation, investigations, or response to diuretics.",
-    "b": [
-     "HIV/TB – protein‑losing nephropathy and antiretroviral nephrotoxicity increase risk of AKI; monitor creatinine closely, avoid high‑dose loops.",
-     "Malnutrition (Kwashiorkor) – low oncotic pressure limits intravascular refill; give albumin or plasma expanders before diuretic to avoid hypotension.",
-     "Pregnancy – physiological plasma volume expansion; prefer thiazides only in severe hypertension, avoid spironolactone (anti‑androgenic), use loops cautiously.",
-     "Diabetes – thiazides raise glucose; monitor fasting glucose, consider metformin dose adjustment, avoid severe hypokalaemia which predisposes to arrhythmia.",
-     "Herbal remedies (e.g., licorice, ginseng) – may cause sodium retention or potassium loss; obtain full medication history, counsel cessation.",
-     "Alcohol excess – contributes to cirrhosis and hyponatraemia; address abstinence, monitor liver function.",
-     "Renal failure – loops remain effective but risk of ototoxicity rises; use lower IV doses, avoid rapid bolus.",
-     "Liver failure – reduced albumin limits diuretic delivery; combine loop with albumin infusion, monitor for hepatorenal syndrome."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches for vulnerable populations and low‑resource environments.",
-    "b": [
-     "Children – start with thiazide‑type for mild oedema; use weight‑based dosing of loops for acute pulmonary oedema; avoid spironolactone in neonates due to hyperkalaemia risk.",
-     "Pregnancy – loops are category C but acceptable for pulmonary oedema; avoid thiazide in first trimester unless essential; monitor electrolytes weekly.",
-     "Elderly – reduced renal reserve; start low, monitor creatinine and potassium; prefer once‑daily dosing to improve adherence.",
-     "People with HIV – screen for HIV‑associated nephropathy; use loops preferentially; avoid nephrotoxic ART combinations when possible.",
-     "Low‑resource settings – rely on clinical assessment (weight, JVP, peripheral oedema) when labs unavailable; use oral furosemide tablets if IV not feasible; employ urine dipstick for Na⁺ as surrogate."
-    ]
-   }
-  ],
-  "facts": [
-   "Loop diuretics inhibit the Na⁺‑K⁺‑2Cl⁻ cotransporter in the thick ascending limb.",
-   "Thiazide diuretics act on the Na⁺‑Cl⁻ transporter in the distal convoluted tubule.",
-   "Potassium‑sparing diuretics block aldosterone receptors (spironolactone) or ENaC (amiloride).",
-   "Furosemide is the most commonly used IV loop diuretic for acute decompensated heart failure.",
-   "Spironolactone reduces mortality in NYHA class II‑IV heart failure when eGFR >30 mL/min/1.73 m².",
-   "ALLHAT showed chlorthalidone superior to amlodipine and lisinopril for preventing cardiovascular events.",
-   "Serum‑ascites albumin gradient (SAAG) ≥1.1 g/dL indicates portal hypertension‑related ascites.",
-   "Hyponatraemia <130 mmol/L in cirrhosis predicts refractory ascites and poor prognosis.",
-   "In pregnancy, only methyldopa, labetalol and low‑dose furosemide are considered safe for edema."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define diuretic resistance and list three common causes in chronic heart failure.",
-    "a": "Failure to achieve expected natriuresis; causes include reduced renal perfusion, high renin‑angiotensin activation, and concomitant NSAID use.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What bedside test differentiates transudate from exudate in ascitic fluid?",
-    "a": "Serum‑ascites albumin gradient; ≥1.1 g/dL = transudate (portal hypertension), <1.1 g/dL = exudate.",
-    "hot": true
-   },
-   {
-    "q": "A patient on high‑dose IV furosemide develops tinnitus. What is the mechanism and next step?",
-    "a": "Loop‑induced ototoxicity from high peak serum levels; stop or reduce dose and consider switching to continuous infusion.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Why must diuretics be used cautiously in restrictive cardiomyopathy?",
-    "a": "Preload dependence is high; aggressive diuresis can precipitate hypotension and reduced cardiac output.",
-    "hot": true
-   },
-   {
-    "q": "Which diuretic was shown to reduce cardiovascular events in ALLHAT?",
-    "a": "Chlorthalidone, a thiazide‑like diuretic.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the primary contraindication for thiazide diuretics?",
-    "a": "Anuria or severe renal impairment (eGFR <30 mL/min/1.73 m²).",
-    "past": true
-   },
-   {
-    "q": "Explain the long‑term hypotensive effect of thiazides.",
-    "a": "Chronic reduction in plasma volume triggers decreased peripheral resistance and up‑regulation of vasodilatory prostaglandins.",
-    "past": true
-   },
-   {
-    "q": "In a child with poor renal function unresponsive to diuretics, what intervention may be required?",
-    "a": "Renal replacement therapy (peritoneal dialysis) to remove excess fluid.",
-    "past": true
-   },
-   {
-    "q": "What complication can arise from aggressive loop diuresis in severe nephrotic edema?",
-    "a": "Intravitreal hypovolemia leading to acute kidney injury and electrolyte depletion.",
-    "past": true
-   },
-   {
-    "q": "Before giving a loop diuretic to a patient with generalized edema and intravascular depletion, what IV infusion is sometimes needed?",
-    "a": "A crystalloid bolus (e.g., 0.9% saline) to restore effective circulating volume.",
-    "past": true
-   },
-   {
-    "q": "What renal effect is directly caused by loop diuretics inhibiting the Na⁺‑K⁺‑2Cl⁻ cotransporter?",
-    "a": "Increased excretion of sodium, chloride, and water with loss of medullary concentration gradient.",
-    "past": true
-   },
-   {
-    "q": "Why is spironolactone avoided in severe renal impairment (eGFR <30)?",
-    "a": "Risk of hyperkalaemia rises sharply when potassium excretion is reduced."
-   },
-   {
-    "q": "List the step‑by‑step bedside assessment for ascites.",
-    "a": "Inspect for distension, percuss flanks for dullness, perform shifting dullness, tap for fluid thrill; each confirms free fluid and estimates volume."
-   },
-   {
-    "q": "How does HIV infection modify diuretic choice in a patient with heart failure?",
-    "a": "Avoid thiazides if creatinine is rising; prefer loops; monitor for drug‑drug interactions with protease inhibitors."
-   },
-   {
-    "q": "What is the first‑line oral diuretic regimen for uncomplicated hypertension with mild edema?",
-    "a": "Low‑dose thiazide‑like diuretic (chlorthalidone) combined with lifestyle measures."
-   },
-   {
-    "q": "When is a potassium‑sparing diuretic indicated in heart failure?",
-    "a": "When serum potassium is low or when using high‑dose loops that cause hypokalaemia."
-   },
-   {
-    "q": "Describe the effect of NSAIDs on diuretic efficacy.",
-    "a": "NSAIDs reduce prostaglandin‑mediated renal vasodilation, decreasing GFR and blunting natriuresis."
-   },
-   {
-    "q": "What bedside sign cannot differentiate cardiac from hepatic edema?",
-    "a": "Peripheral pitting edema alone; both produce similar findings."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following best explains why thiazides are less effective when eGFR <30 mL/min/1.73 m²?",
-    "o": [
-     "Reduced delivery to the distal tubule",
-     "Increased aldosterone activity",
-     "Enhanced sodium reabsorption upstream",
-     "Higher renal plasma flow"
-    ],
-    "a": 0,
-    "e": "Thiazides act in the distal tubule; low GFR limits drug reaching the site."
-   },
-   {
-    "q": "A cirrhotic patient with ascites has serum albumin 2.5 g/dL and ascitic albumin 1.0 g/dL. What does the SAAG indicate?",
-    "o": [
-     "Portal hypertension",
-     "Peritoneal infection",
-     "Nephrotic syndrome",
-     "Malignancy"
-    ],
-    "a": 0,
-    "e": "SAAG = 1.5 g/dL (≥1.1) points to portal hypertension."
-   },
-   {
-    "q": "Which diuretic class is contraindicated in pregnancy due to teratogenic risk?",
-    "o": [
-     "Loop diuretics",
-     "Thiazides",
-     "Potassium‑sparing (spironolactone)",
-     "Carbonic anhydrase inhibitors"
-    ],
-    "a": 2,
-    "e": "Spironolactone can cause feminization of a male fetus."
-   },
-   {
-    "q": "A patient on hydrochlorothiazide develops severe muscle cramps and low potassium. Which drug can prevent this side effect without losing antihypertensive effect?",
-    "o": [
-     "Add amiloride",
-     "Add furosemide",
-     "Switch to ACE inhibitor",
-     "Add beta‑blocker"
-    ],
-    "a": 0,
-    "e": "Amiloride blocks ENaC, sparing potassium while complementing thiazide effect.",
-    "past": true
-   },
-   {
-    "q": "In a child with refractory hypervolemia and eGFR 15 mL/min/1.73 m², which intervention is most appropriate?",
-    "o": [
-     "High‑dose oral furosemide",
-     "Continuous IV loop infusion",
-     "Peritoneal dialysis",
-     "Renal transplant"
-    ],
-    "a": 2,
-    "e": "Peritoneal dialysis removes fluid when kidneys cannot respond to diuretics.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is the most common cause of diuretic‑induced hyponatraemia?",
-    "o": [
-     "Loop diuretic overuse",
-     "Thiazide diuretic use",
-     "Potassium‑sparing diuretic use",
-     "Carbonic anhydrase inhibitor use"
-    ],
-    "a": 1,
-    "e": "Thiazides impair dilutional capacity, leading to hyponatraemia."
-   },
-   {
-    "q": "A patient with restrictive cardiomyopathy presents with peripheral edema. Which statement is correct?",
-    "o": [
-     "High dose loops are first line",
-     "Vasodilators improve preload safely",
-     "Diuretics may precipitate hypotension",
-     "Beta‑blockers are contraindicated"
-    ],
-    "a": 2,
-    "e": "Preload dependence makes aggressive diuresis risky."
-   }
-  ],
-  "cases": [
-   {
-    "v": "45‑year‑old woman, known liver cirrhosis, presents with increasing abdominal girth, mild dyspnoea, BP 110/70, JVP not elevated, ascites fluid tap shows SAAG 1.3 g/dL.",
-    "qs": [
-     {
-      "q": "Which monitoring parameter is most critical in the first week?",
-      "a": "Serum potassium and renal function to detect hyperkalaemia and AKI."
-     },
-     {
-      "q": "If edema persists after 2 weeks, what next step is recommended?",
-      "a": "Add a thiazide‑like diuretic (chlorthalidone) or consider large‑volume paracentesis with albumin."
-     }
-    ]
-   },
-   {
-    "v": "70‑year‑old man with NYHA III heart failure, weight gain 4 kg in 3 days, crackles, BP 130/80, on ACE‑I and beta‑blocker, serum K⁺ 3.4 mmol/L.",
-    "qs": [
-     {
-      "q": "Which diuretic adjustment best addresses his current presentation?",
-      "a": "Increase loop diuretic dose and add a potassium‑sparing agent such as spironolactone."
-     },
-     {
-      "q": "What bedside sign helps differentiate pulmonary from peripheral edema?",
-      "a": "Basal crackles indicate pulmonary congestion; pitting edema alone does not."
-     },
-     {
-      "q": "What is the most important electrolyte to monitor after adding spironolactone?",
-      "a": "Serum potassium, aiming to keep it ≤5.0 mmol/L."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing diuretic resistance with non‑adherence; always assess renal function and concomitant drugs first.",
-   "Prescribing thiazides in severe renal impairment without checking eGFR, leading to ineffective diuresis.",
-   "Failing to give a fluid bolus before loops in patients with intravascular depletion, causing AKI.",
-   "Ignoring the need for potassium supplementation when using high‑dose loops, resulting in hypokalaemia.",
-   "Using spironolactone in advanced CKD without monitoring potassium, precipitating hyperkalaemia.",
-   "Assuming all ascites are due to portal hypertension; not calculating SAAG can miss peritoneal infection.",
-   "Over‑relying on urine output alone to judge diuretic efficacy without checking electrolytes.",
-   "Neglecting drug interactions (e.g., NSAIDs, ACE‑I) that blunt diuretic response."
-  ],
-  "exam": [
-   "Define diuretic resistance and list three common causes in chronic heart failure. — Failure to achieve expected natriuresis; causes include reduced renal perfusion, high renin‑angiotensin activation, and concomitant NSAID use.",
-   "What bedside test differentiates transudate from exudate in ascitic fluid? — Serum‑ascites albumin gradient; ≥1.1 g/dL = transudate (portal hypertension), <1.1 g/dL = exudate.",
-   "A patient on high‑dose IV furosemide develops tinnitus. What is the mechanism and next step? — Loop‑induced ototoxicity from high peak serum levels; stop or reduce dose and consider switching to continuous infusion.",
-   "Why must diuretics be used cautiously in restrictive cardiomyopathy? — Preload dependence is high; aggressive diuresis can precipitate hypotension and reduced cardiac output.",
-   "Which diuretic was shown to reduce cardiovascular events in ALLHAT? — Chlorthalidone, a thiazide‑like diuretic.",
-   "What is the primary contraindication for thiazide diuretics? — Anuria or severe renal impairment (eGFR <30 mL/min/1.73 m²).",
-   "Explain the long‑term hypotensive effect of thiazides. — Chronic reduction in plasma volume triggers decreased peripheral resistance and up‑regulation of vasodilatory prostaglandins.",
-   "In a child with poor renal function unresponsive to diuretics, what intervention may be required? — Renal replacement therapy (peritoneal dialysis) to remove excess fluid.",
-   "What complication can arise from aggressive loop diuresis in severe nephrotic edema? — Intravitreal hypovolemia leading to acute kidney injury and electrolyte depletion.",
-   "Before giving a loop diuretic to a patient with generalized edema and intravascular depletion, what IV infusion is sometimes needed? — A crystalloid bolus (e.g., 0.9% saline) to restore effective circulating volume.",
-   "What renal effect is directly caused by loop diuretics inhibiting the Na⁺‑K⁺‑2Cl⁻ cotransporter? — Increased excretion of sodium, chloride, and water with loss of medullary concentration gradient.",
-   "Why is spironolactone avoided in severe renal impairment (eGFR <30)? — Risk of hyperkalaemia rises sharply when potassium excretion is reduced.",
-   "List the step‑by‑step bedside assessment for ascites. — Inspect for distension, percuss flanks for dullness, perform shifting dullness, tap for fluid thrill; each confirms free fluid and estimates volume.",
-   "How does HIV infection modify diuretic choice in a patient with heart failure? — Avoid thiazides if creatinine is rising; prefer loops; monitor for drug‑drug interactions with protease inhibitors."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-10-28",
-  "checked": "2026-10-28"
- }
+ "kind": "pharmacology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

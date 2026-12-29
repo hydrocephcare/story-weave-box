@@ -1,201 +1,411 @@
 {
  "medical": true,
- "clinicalScope": "Haemoglobin as the oxygen‑carrying protein in red blood cells, focusing on its biochemistry, genetics and clinical relevance for adult patients in East African low‑resource hospitals.",
- "title": "Haemoglobin Biochemistry and Clinical Correlates",
+ "clinicalScope": "Haemoglobin structure and disorders in Year 4 clinical students",
+ "title": "Haemoglobin Biochemistry",
  "subject": "Biochemistry & genetics",
- "summary": "Haemoglobin is the iron‑containing protein that transports oxygen and carbon dioxide in red blood cells. Understanding its structure, synthesis, and disorders helps clinicians diagnose anaemia, polycythaemia and haemoglobinopathies, especially where laboratory resources are limited.",
- "aka": [
-  "haemoglobin"
+ "summary": "Plain language: Haemoglobin is the red pigment in blood that carries oxygen from the lungs to the body and brings carbon dioxide back. Technical: A tetrameric iron-containing protein essential for gas exchange; its synthesis, structure, and variants define anaemia, polycythaemia, and haemoglobinopathies.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Function",
+   "b": "Oxygen and carbon dioxide transport"
+  },
+  {
+   "a": "Structure",
+   "b": "Tetramer of two alpha and two beta globin chains"
+  },
+  {
+   "a": "Genetics",
+   "b": "Autosomal codominant inheritance"
+  },
+  {
+   "a": "Disorders",
+   "b": "Anaemia, polycythaemia, thalassaemias, sickle cell"
+  }
  ],
  "sections": [
   {
    "h": "Overview and biological role",
-   "p": "Haemoglobin (Hb) is a tetrameric metalloprotein in erythrocytes that binds up to four O₂ molecules, delivering oxygen to tissues and returning CO₂ to the lungs.",
+   "p": "Haemoglobin is the iron-containing protein in red blood cells that binds oxygen in the lungs and releases it to tissues, while carrying carbon dioxide back for exhalation. Its concentration and variants are central to diagnosing anaemia, polycythaemia, and inherited haemoglobin disorders.",
    "b": [
-    "Each Hb molecule consists of two α‑ and two β‑globin chains (HbA) in adults.",
-    "The iron atom in the heme group reversibly binds O₂; affinity is modulated by pH, CO₂, temperature and 2,3‑BPG (Bohr effect).",
-    "Carbamino‑Hb and bicarbonate transport account for most CO₂ carriage.",
-    "Normal adult Hb concentration: 120–160 g/L (women) and 130–170 g/L (men)."
+    "Essential for aerobic metabolism in all human cells",
+    "Synthesised continuously from erythropoietin-stimulated precursors",
+    "Molecular oxygen binding occurs via heme iron in a cooperative manner",
+    "Normal adult HbA constitutes 95-98% of total haemoglobin",
+    "Fetal HbF predominates in pregnancy and early infancy",
+    "Pathological variants cause structural or thalassaemia disorders"
    ]
   },
   {
    "h": "Structure and key components",
-   "p": "The globin chains are encoded by genes on chromosomes 11 (α‑globin) and 16 (β‑globin). Heme synthesis occurs partly in mitochondria and partly in the cytosol of erythroid precursors.",
+   "p": "Each haemoglobin molecule consists of four globin polypeptide chains surrounding a central heme group with an iron atom that reversibly binds oxygen. The balance of alpha and non-alpha chains determines the adult haemoglobin subtype.",
    "b": [
-    "α‑globin genes: HBA1, HBA2; β‑globin gene: HBB.",
-    "Heme biosynthesis steps: ALA → porphobilinogen → ... → protoporphyrin IX + Fe²⁺ → heme.",
-    "2,3‑BPG binds the β‑chains, lowering O₂ affinity and facilitating release in tissues.",
-    "Post‑translational modifications (e.g., acetylation) fine‑tune function."
+    "Four polypeptide chains: two alpha-like and two beta-like globins",
+    "Each chain binds one heme group with an iron (Fe2+) centre",
+    "Heme iron must remain reduced (Fe2+) to bind oxygen",
+    "Alpha chains encoded on chromosome 16, beta chains on chromosome 11",
+    "Fetal HbF has two alpha and two gamma chains",
+    "Sickle cell HbS results from a single amino acid substitution"
    ]
   },
   {
    "h": "Pathway or mechanism step by step",
-   "p": "Oxygen loading in the pulmonary capillaries and unloading in peripheral tissues follow cooperative binding, described by the sigmoid oxygen‑dissociation curve.",
+   "p": "Haemoglobin synthesis proceeds through a regulated sequence of globin chain production and heme incorporation, switching from fetal to adult composition after birth. Imbalance between chain production causes thalassaemia phenotypes.",
    "b": [
-    "Step 1: O₂ enters alveoli, diffuses into blood, binds deoxy‑Hb (Hb + 4 O₂ → HbO₂).",
-    "Step 2: 2,3‑BPG stabilises the T‑state, shifting the curve right in hypoxia.",
-    "Step 3: In tissues, increased CO₂, H⁺, temperature promote O₂ release (Bohr effect).",
-    "Step 4: CO₂ is carried as carbamino‑Hb (≈5 %) and as bicarbonate (≈70 %)."
+    "Erythroid progenitor cells upregulate globin gene transcription",
+    "Heme biosynthesis begins in mitochondria with glycine and succinyl-CoA",
+    "Iron insertion into protoporphyrin IX occurs in the cytosol via ferrochelatase",
+    "Alpha-globin chains are produced in excess; excess forms inclusion bodies",
+    "Beta-globin chain deficiency leads to beta-thalassaemia trait",
+    "Chain imbalance precipitates oxidative damage to red cell membranes"
    ]
   },
   {
    "h": "Enzymes and cofactors",
-   "p": "Key enzymes drive heme synthesis; iron, vitamin B6, B12 and folate are essential cofactors for globin production.",
+   "p": "Several enzymes and cofactors are essential for haemoglobin synthesis, prosthetic group formation, and globin chain stabilisation. Deficiencies or mutations in these factors produce specific haematological phenotypes.",
    "b": [
-    "δ‑Aminolevulinic acid synthase (ALAS) – rate‑limiting, requires pyridoxine (B6).",
-    "Uroporphyrinogen decarboxylase – deficiency causes porphyria cutanea tarda.",
-    "Ferrochelatase inserts Fe²⁺ into protoporphyrin IX; iron deficiency reduces Hb output.",
-    "Erythropoietin (EPO) from kidney stimulates red cell production."
+    "Aminolevulinate synthase initiates heme biosynthesis in mitochondria",
+    "Ferrochelatase inserts iron into protoporphyrin IX to form heme",
+    "Vitamin B12 and folate are cofactors for DNA synthesis in erythroblasts",
+    "2,3-Bisphosphoglycerate (2,3-BPG) modulates Hb-O2 affinity in red cells",
+    "Globin chain synthesis requires zinc finger transcription factors",
+    "Enzyme deficiencies cause Heinz body formation or methemoglobinemia"
    ]
   },
   {
    "h": "Regulation",
-   "p": "Hb synthesis is tightly coordinated with erythropoiesis and iron homeostasis.",
+   "p": "Hemoglobin synthesis and oxygen sensing are tightly regulated by iron availability, erythropoietin, and feedback from tissue oxygenation. In low-resource settings, nutritional deficiencies and genetic variants are common drivers of imbalance.",
    "b": [
-    "Hypoxia → ↑EPO → marrow erythroid proliferation.",
-    "Hepcidin, produced by liver, blocks ferroportin; inflammation raises hepcidin → functional iron deficiency.",
-    "Feedback: high Hb/hematocrit suppresses EPO.",
-    "Genetic regulation: locus control region (LCR) upstream of α‑globin cluster."
+    "Iron is essential for heme group formation in each globin chain.",
+    "Erythropoietin from kidneys stimulates red cell production when oxygen is low.",
+    "Hypoxia-inducible factor stabilizes erythropoietin gene expression.",
+    "Alpha-thalassaemia reduces globin chain synthesis, causing microcytosis.",
+    "Beta-thalassaemia causes excess alpha chains, leading to precipitation and hemolysis.",
+    "Glucose-6-phosphate dehydrogenase deficiency precipitates anemia under oxidative stress."
    ]
   },
   {
    "h": "Integration and energy balance",
-   "p": "Adequate Hb ensures tissue oxygen delivery for aerobic metabolism; low Hb forces reliance on anaerobic glycolysis, causing lactate accumulation.",
+   "p": "Hemoglobin mass reflects the balance between production, destruction, and loss. Energy metabolism supports erythropoiesis; chronic hypoxia shifts metabolism to sustain oxygen delivery despite low hemoglobin.",
    "b": [
-    "Cardiac output rises to compensate for anaemia (high‑output failure risk).",
-    "In chronic hypoxia, 2,3‑BPG rises, shifting O₂ curve right.",
-    "Iron deficiency impairs mitochondrial respiration via reduced cytochrome function.",
-    "Severe anaemia (<70 g/L) can precipitate tissue hypoxia despite normal cardiac output."
+    "2,3-Bisphosphoglycerate in red cells modulates hemoglobin oxygen affinity.",
+    "Fetal hemoglobin has higher oxygen affinity than adult hemoglobin.",
+    "Chronic inflammation suppresses erythropoiesis via hepcidin-mediated iron sequestration.",
+    "Reticulocyte count indicates bone marrow response to anemia or hemolysis.",
+    "Plasma ferritin reflects iron stores; low values confirm iron deficiency.",
+    "Vitamin B12 and folate deficiency impair DNA synthesis in erythroblasts."
    ]
   },
   {
    "h": "Clinical and disease correlations",
-   "p": "Disorders of Hb synthesis or structure manifest as anaemia, polycythaemia, or haemoglobinopathies, each with distinct epidemiology in East Africa.",
+   "p": "Patients present with anemia, jaundice, or symptoms of hypoxia. In East Africa, malaria, sickle cell disease, and thalassaemia traits are prevalent and must be excluded in any hemoglobinopathy workup.",
    "b": [
-    "Iron‑deficiency anaemia – most common; diet low in heme iron, chronic malaria or helminthic blood loss.",
-    "Sickle cell disease (HbS) – β‑globin point mutation (Glu6Val); prevalent in malaria‑endemic zones.",
-    "β‑Thalassaemia trait – reduced β‑chain synthesis; common in coastal Kenya and Tanzania.",
-    "Polycythaemia vera – clonal myeloproliferation; rare but important when Hb > 180 g/L."
+    "Sickle cell disease causes vaso-occlusive crises and acute chest syndrome.",
+    "Thalassaemia trait often asymptomatic with microcytic hypochromic blood film.",
+    "Malaria paroxysms correlate with parasite lifecycle and hemoglobin breakdown.",
+    "Jaundice in hemolysis suggests unconjugated hyperbilirubinemia from heme catabolism.",
+    "Clubbing and cyanosis indicate chronic hypoxemia from severe anemia.",
+    "Splenomegaly is common in hemolytic anemias and thalassaemia intermedia."
    ]
   },
   {
    "h": "Laboratory assessment and interpretation",
-   "p": "When electrophoresis is unavailable, sickling test or solubility test can screen for HbS.",
+   "p": "Blood film, hemoglobin electrophoresis, and iron studies confirm diagnosis. Thresholds for transfusion and further investigation follow standard guidelines adapted for resource-limited settings.",
+   "b": [
+    "Hemoglobin below 8 g/dL may indicate severe anemia requiring urgent review.",
+    "Mean corpuscular volume low in iron deficiency or thalassaemia trait.",
+    "Peripheral smear shows microcytosis, anisopoikilocytosis, or target cells.",
+    "Hemoglobin electrophoresis identifies beta-globin variants or reduced A2/F.",
+    "Reticulocyte count elevated in hemolysis; low in production defects.",
+    "Ferritin low confirms iron deficiency; normal/high suggests anemia of chronic disease."
+   ],
    "t": [
     {
-     "a": "Complete blood count (CBC)",
-     "b": "What is the haemoglobin concentration and red cell indices? → Low Hb with low MCV suggests iron deficiency; high MCV with high HbA₂ suggests β‑thalassaemia trait."
-    },
-    {
-     "a": "Peripheral smear",
-     "b": "What morphological clues are present? → Microcytosis, hypochromia (iron deficiency); target cells (thalassaemia); sickled cells (SCD)."
-    },
-    {
-     "a": "Serum ferritin",
-     "b": "Is iron store depleted? → Ferritin < 30 µg/L confirms iron deficiency; acute phase reaction may raise ferritin falsely."
-    },
-    {
-     "a": "Hemoglobin electrophoresis / HPLC",
-     "b": "Which Hb fractions are present? → ↑HbS in SCD; ↑HbA₂ (>3.5 %) in β‑thalassaemia trait."
+     "a": "Hemoglobin electrophoresis",
+     "b": "Identifies variant hemoglobin (e.g., sickle, C, D) and quantifies alpha/beta globin fractions."
     },
     {
      "a": "Reticulocyte count",
-     "b": "Is marrow response appropriate? → Elevated retics in haemolysis; low in aplastic states."
+     "b": "High indicates compensatory marrow response; low suggests underproduction or bone marrow failure."
     }
    ]
   },
   {
    "h": "Disorders and consequences",
-   "p": "Key pathologies linked to abnormal haemoglobin affect oxygen delivery, cause hemolysis or hyperviscosity.",
+   "p": "Haemoglobin is the iron-containing protein in red blood cells that carries oxygen; disorders arise from structural variants, synthesis defects, or acquired losses, leading to anaemia, polycythaemia, or haemoglobinopathies that impair tissue oxygenation and organ function.",
    "b": [
-    "Anaemia → fatigue, dyspnoea, tachycardia; severe (<70 g/L) may cause heart failure.",
-    "Sickle cell crisis → vaso‑occlusion, acute chest syndrome, splenic sequestration.",
-    "Thalassaemia major → severe anaemia, skeletal deformities, iron overload from transfusions.",
-    "Polycythaemia → hyperviscosity, headache, thrombosis risk."
+    "Sickle cell disease causes vaso-occlusive crises and chronic haemolysis predominantly in low-resource tropical settings.",
+    "Thalassaemia syndromes reduce globin chain production leading to microcytic hypochromic anaemia and bone expansion.",
+    "Acquired anaemia from iron deficiency is the most common global nutritional disorder, especially where diet lacks haem iron.",
+    "Polycythaemia vera is a myeloproliferative disorder with increased red cell mass and risk of thrombosis.",
+    "HbE disease is prevalent in Southeast Asia and causes mild microcytic anaemia with target cells on film.",
+    "Haemoglobin C disease presents with mild anaemia and splenomegaly, often mistaken for other haemoglobinopathies."
    ]
   },
   {
    "h": "Therapeutic implications",
-   "p": "Management targets the underlying cause, corrects Hb level, and prevents complications.",
+   "p": "Management targets correcting the underlying cause, preventing complications, and supporting oxygen delivery; in low-resource settings simple interventions such as transfusion, folic acid, and hydroxycarbamide are cornerstone therapies.",
    "b": [
-    "Iron deficiency – oral ferrous sulfate (or IV iron if malabsorption); treat helminthic infection.",
-    "Sickle cell – hydroxyurea to raise HbF, prophylactic penicillin, vaccination, transfusion for severe crises.",
-    "β‑Thalassaemia trait – usually no treatment; counsel on carrier status.",
-    "Polycythaemia vera – phlebotomy to keep haematocrit < 45 % and low‑dose aspirin."
+    "Iron supplementation treats iron-deficiency anaemia when ferritin is low and transferrin saturation is <20%.",
+    "Hydroxycarbamide is the drug of choice for sickle cell disease to reduce crisis frequency.",
+    "Simple transfusion raises haemoglobin acutely in severe anaemia or stroke prevention in sickle cell.",
+    "Exchange transfusion is indicated for life-threatening sickle cell complications such as acute chest syndrome.",
+    "Hydroxycarbamide requires regular blood counts and renal function monitoring due to myelosuppression risk."
    ]
   },
   {
    "h": "Common errors",
-   "p": "Pitfalls often arise from mis‑interpreting laboratory values or overlooking local disease patterns.",
+   "p": "Misinterpreting thresholds, overlooking trait status, and attributing all anaemia to iron deficiency delay correct diagnosis and lead to inappropriate treatment in endemic regions.",
    "b": [
-    "Ferritin may be normal or high in infection, masking iron deficiency.",
-    "Relying on Hb alone can miss early thalassaemia (normal Hb, abnormal indices).",
-    "Assuming all anaemia is nutritional ignores malaria‑related hemolysis.",
-    "Using pulse oximetry alone cannot differentiate between low Hb and low saturation."
+    "Assuming microcytic anaemia is always iron deficiency without checking ferritin in malaria-endemic areas.",
+    "Ignoring silent carrier status for sickle cell trait when requesting genotype screening.",
+    "Using HbA1c to monitor glycaemia in a patient with coexistent haemoglobinopathy invalidates the result.",
+    "Prescribing high-dose iron without confirming iron stores can cause oxidative stress and adverse effects.",
+    "Failing to request sickle cell solubility test when unexplained painful swelling of a joint occurs.",
+    "Misreading a peripheral blood film and attributing target cells solely to thalassaemia without considering HbE."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "When faced with a patient with abnormal Hb, follow a systematic framework:",
+   "p": "Examiners expect you to interpret haemoglobin variants, recognise red flags for severe anaemia, and justify management choices against local epidemiology and available resources.",
    "b": [
-    "1️⃣ History: diet, menstrual loss, malaria episodes, family history of sickle cell/thalassaemia.",
-    "2️⃣ Examination: pallor, jaundice, splenomegaly, tachycardia, blood pressure.",
-    "3️⃣ First test: CBC with indices; interpret in context.",
-    "4️⃣ Targeted follow‑up: ferritin, smear, electrophoresis as indicated.",
-    "5️⃣ Management plan: treat cause, consider transfusion thresholds (Hb < 70 g/L in stable adults)."
+    "When asked about a painful hand swelling in a young adult, think sickle cell crisis and request solubility test.",
+    "A haemoglobin below 8 g/dL with symptoms warrants urgent transfusion regardless of acuity.",
+    "Distinguish thalassaemia trait (low MCV, normal RDW) from iron deficiency (low MCV, high RDW).",
+    "A positive sickle solubility with normal HbA2 suggests sickle cell trait, not disease.",
+    "An elevated haemoglobin with haematocrit >55% in a smoker raises suspicion for polycythaemia vera.",
+    "Always correlate film morphology (target cells, sickle cells, basophilic stippling) with the specific haemoglobinopathy."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe dyspnoea or chest pain with Hb < 70 g/L",
-  "Acute vaso‑occlusive crisis in sickle cell disease",
-  "Signs of high‑output cardiac failure (e.g., pulmonary oedema) in severe anaemia",
-  "Sudden neurological change suggesting stroke in sickle cell or polycythaemia"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does 2,3‑BPG shift the oxygen‑dissociation curve?",
-   "a": "It binds β‑chains, stabilising the low‑affinity T‑state, so O₂ is released more readily to tissues."
+   "q": "What is haemoglobin?",
+   "a": "An iron-containing protein in red blood cells that carries oxygen from the lungs to tissues and returns carbon dioxide to the lungs."
   },
   {
-   "q": "Can a normal Hb level rule out iron deficiency?",
-   "a": "No; early iron deficiency may have normal Hb but low ferritin and microcytosis."
+   "q": "What is haemoglobin made of?",
+   "a": "Four globin chains, each bound to a haem group containing one iron atom that binds oxygen."
   },
   {
-   "q": "What is the first‑line test for sickle cell disease in a low‑resource setting?",
-   "a": "A sickling solubility test; confirm with electrophoresis when available."
+   "q": "Why is haemoglobin important in low-resource settings?",
+   "a": "It guides anaemia diagnosis, transfusion decisions, and detection of inherited disorders such as sickle cell disease and thalassaemia."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman from rural Tanzania presents with fatigue, pallor and a CBC showing Hb 85 g/L, MCV 68 fL, low ferritin. What is the most likely diagnosis and immediate management? — Iron‑deficiency anaemia; start oral iron, treat any helminth infection, advise dietary iron.",
-  "A child with known sickle cell disease develops sudden chest pain and hypoxia. Which investigation is most urgent and why? — Chest X‑ray to assess acute chest syndrome; early antibiotics and transfusion may be needed.",
-  "How does chronic malaria infection contribute to anaemia pathophysiologically? — Repeated hemolysis of infected RBCs, dyserythropoiesis, and iron sequestration by hepcidin.",
-  "Explain why HbA₂ is elevated in β‑thalassaemia trait and how this helps diagnosis. — Compensatory increase in δ‑chain synthesis raises HbA₂ (>3.5 %); distinguishes trait from iron deficiency.",
-  "A patient has Hb 190 g/L, haematocrit 58 %, and no obvious hypoxia. What condition should you consider and what is the first therapeutic step? — Polycythaemia vera; therapeutic phlebotomy to reduce haematocrit below 45 %.",
-  "Why might serum ferritin be falsely normal in a patient with concurrent infection? — Ferritin is an acute‑phase reactant and rises with inflammation, masking iron deficiency.",
-  "In a low‑resource clinic without electrophoresis, how would you screen for β‑thalassaemia trait? — Look for microcytic hypochromic anemia with normal iron studies; consider family history and target cells on smear.",
-  "What is the physiological basis for the Bohr effect and its clinical relevance in sepsis? — Increased CO₂/H⁺ lowers Hb affinity, facilitating O₂ release; in sepsis, this helps tissue oxygenation despite anemia.",
-  "When is blood transfusion indicated for anaemia in an adult without cardiac disease? — When Hb < 70 g/L or symptomatic (e.g., severe dyspnoea, tachycardia).",
-  "Describe how hydroxyurea benefits patients with sickle cell disease. — Increases fetal Hb (HbF) which inhibits HbS polymerisation, reducing vaso‑occlusive episodes."
+  "Describe normal adult haemoglobin structure — two alpha chains and two beta chains, each with a haem group containing iron that binds oxygen.",
+  "How is oxygen carried by haemoglobin — iron in the ferrous state binds oxygen reversibly; binding is cooperative and affected by pH, carbon dioxide, temperature and 2,3-BPG.",
+  "What is the oxygen-haemoglobin dissociation curve — a plot of haemoglobin saturation against oxygen partial pressure; right shift means reduced affinity and easier oxygen release to tissues.",
+  "What causes a right shift of the curve — increased hydrogen ions, carbon dioxide, temperature or 2,3-BPG, as occurs in hypoxia, fever or acidosis.",
+  "What causes a left shift of the curve — decreased hydrogen ions, carbon dioxide, temperature or 2,3-BPG, as in alkalosis or hypothermia, increasing oxygen affinity.",
+  "How is fetal haemoglobin different — two alpha and two gamma chains, higher oxygen affinity than adult haemoglobin, allowing oxygen transfer across the placenta.",
+  "What happens in sickle cell disease — a mutation in the beta chain causes haemoglobin S to polymerise when deoxygenated, deforming red cells into sickle shapes.",
+  "What happens in thalassaemia — reduced or absent synthesis of alpha or beta globin chains, causing imbalanced chain production, ineffective erythropoiesis and anaemia.",
+  "Why is haemoglobin electrophoresis useful — it separates haemoglobin variants by charge and helps identify Hb S, Hb C and abnormal Hb A2 or Hb F patterns.",
+  "How does malaria affect haemoglobin — Plasmodium parasites infect and destroy red cells, causing haemolysis, anaemia and sometimes severe anaemia requiring urgent care.",
+  "What is polycythaemia — raised haemoglobin or haematocrit, often from chronic hypoxaemia such as long-standing lung disease, increasing blood viscosity."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old woman from rural Tanzania presents with fatigue, pallor, and koilonychia. Hb 7.2 g/dL, MCV 72 fL, RDW 18%. Which investigation is most critical to confirm the diagnosis?",
+   "o": [
+    "Serum ferritin",
+    "Stool for ova and cysts",
+    "Hb electrophoresis",
+    "Reticulocyte count",
+    "Peripheral blood smear"
+   ],
+   "a": 0,
+   "e": "Iron deficiency anaemia is the most common cause of microcytic hypochromic anaemia globally. Koilonychia and low MCV strongly suggest this. Stool examination is important to identify hookworm as the aetiology in endemic areas, but serum ferritin confirms iron depletion. Hb electrophoresis is for thalassaemia/sickle cell. Reticulocyte count assesses bone marrow response. Peripheral smear shows hypochromia and anisocytosis but is not the definitive confirmatory test."
+  },
+  {
+   "q": "A 5-year-old child admitted with severe anaemia (Hb 4.5 g/dL), jaundice, and splenomegaly. Hb electrophoresis shows HbA2 3.5% and HbF 90%. What is the most likely diagnosis?",
+   "o": [
+    "Sickle cell disease",
+    "Thalassaemia major",
+    "Hereditary spherocytosis",
+    "G6PD deficiency",
+    "Iron deficiency anaemia"
+   ],
+   "a": 1,
+   "e": "The Hb electrophoresis pattern with elevated HbF and HbA2 consistent with the laboratory findings described in the notes is characteristic of beta-thalassaemia major. Sickle cell disease would show HbS. Hereditary spherocytosis and G6PD deficiency are haemolytic anaemias but do not show this specific Hb pattern. Iron deficiency does not elevate HbF."
+  },
+  {
+   "q": "A 28-year-old man with known sickle cell disease presents with acute onset right-sided weakness and slurred speech. Temp 38.2°C. What is the most likely underlying mechanism?",
+   "o": [
+    "Paroxysmal nocturnal haemoglobinuria",
+    "Vaso-occlusive crisis",
+    "Autoimmune haemolysis",
+    "Parasite sequestration",
+    "Vitamin B12 deficiency"
+   ],
+   "a": 1,
+   "e": "The clinical presentation of focal neurological deficits in a sickle cell patient is classic for vaso-occlusive crisis (VOC), where sickled red cells obstruct cerebral microcirculation. Paroxysmal nocturnal haemoglobinuria presents with dark urine and thrombosis. Autoimmune haemolysis would feature haemolysis signs. Parasite sequestration applies to malaria. B12 deficiency causes subacute combined degeneration."
+  },
+  {
+   "q": "A pregnant woman at 28 weeks gestation has a Hb of 10.8 g/dL. Which statement best interprets this result?",
+   "o": [
+    "Diagnosis of iron deficiency anaemia",
+    "Physiological anaemia of pregnancy",
+    "Thalassaemia trait",
+    "Acute blood loss",
+    "Bone marrow failure"
+   ],
+   "a": 1,
+   "e": "Hb 10.8 g/dL in the second trimester is classified as physiological anaemia of pregnancy due to plasma volume expansion. The notes state: 'Lowered haemoglobin during normal pregnancy is a physiological finding'. Iron deficiency would typically present with lower values and microcytosis. Thalassaemia trait usually has higher Hb A2."
+  },
+  {
+   "q": "A 45-year-old man from Uganda presents with splenomegaly, recurrent infections, and Hb 9.0 g/dL. Peripheral smear shows teardrop cells and nucleated RBCs. What is the most likely diagnosis?",
+   "o": [
+    "Myelofibrosis",
+    "Sickle cell disease",
+    "Thalassaemia intermedia",
+    "Chronic myeloid leukaemia",
+    "Myelodysplastic syndrome"
+   ],
+   "a": 0,
+   "e": "The presence of teardrop (dacryocytic) cells and nucleated red blood cells on peripheral smear, accompanied by splenomegaly and anaemia, is the hallmark of myelofibrosis (aggressive or primary). Sickle cell disease would show sickling and HbS. Thalassaemia would show target cells. CML and MDS are possibilities but the specific morphological finding of teardrop cells is most characteristic of myelofibrosis in this context."
+  },
+  {
+   "q": "A patient with chronic leg ulcers and a Hb of 8.5 g/dL has a peripheral smear showing microcytosis, hypochromia, and anisocytosis. Which condition best explains these findings?",
+   "o": [
+    "Sickle cell disease",
+    "Iron deficiency anaemia",
+    "Aplastic anaemia",
+    "Polycythaemia vera",
+    "Autoimmune haemolytic anaemia"
+   ],
+   "a": 1,
+   "e": "Microcytosis, hypochromia, and anisocytosis are the classic morphological features of iron deficiency anaemia. Sickle cell disease typically shows normocytic or slightly macrocytic cells with sickling. Aplastic anaemia shows pancytopenia and normocytic cells. Polycythemia vera features increased Hb. Autoimmune haemolytic anaemia shows spherocytes and reticulocytosis."
+  },
+  {
+   "q": "A 35-year-old woman presents with fatigue and pallor. Hb 9.2 g/dL, MCV 72 fL, RDW 18%. Peripheral smear shows microcytic hypochromic cells. What is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anaemia",
+    "Thalassaemia trait",
+    "Anaemia of chronic disease",
+    "Sideroblastic anaemia",
+    "Lead poisoning"
+   ],
+   "a": 0,
+   "e": "Iron deficiency is the most common cause of microcytic hypochromic anaemia. Thalassaemia trait typically has a higher RBC count and RDW, and serum ferritin would differentiate them. Anaemia of chronic disease is usually normocytic. Sideroblastic and lead poisoning are rare."
+  },
+  {
+   "q": "A 45-year-old man with known sickle cell disease presents with acute onset right-sided weakness and slurred speech. What is the most likely complication?",
+   "o": [
+    "Simple viral syndrome",
+    "Ischemic stroke",
+    "Haemorrhagic stroke",
+    "Sickle cell crisis without neurological involvement",
+    "Transfusion-related acute lung injury"
+   ],
+   "a": 2,
+   "e": "Sickle cell disease carries a high risk of both ischemic and hemorrhagic stroke, particularly in children and young adults. Acute neurological deficits in this setting warrant urgent imaging to differentiate stroke type. Simple viral illness would not cause focal signs."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 28 weeks gestation has Hb 9.5 g/dL. What is the most appropriate next step?",
+   "o": [
+    "Immediate blood transfusion",
+    "Oral iron and folic acid supplementation",
+    "Refer for bone marrow biopsy",
+    "Start hydroxyurea therapy",
+    "Test for G6PD deficiency"
+   ],
+   "a": 1,
+   "e": "Physiological anaemia of pregnancy dilutes haemoglobin, but Hb < 11 g/dL at this gestation warrants investigation and treatment of underlying causes like iron deficiency. Transfusion is reserved for severe cases (Hb < 7 g/dL) with symptoms. Bone marrow biopsy is not first-line."
+  },
+  {
+   "q": "A 10-year-old child from a malaria-endemic area presents with pallor, jaundice, and dark urine. Hb 6.8 g/dL, reticulocyte count 12%. What is the most likely diagnosis?",
+   "o": [
+    "Simple malaria",
+    "Iron deficiency anaemia",
+    "Autoimmune haemolytic anaemia",
+    "G6PD deficiency with haemolysis",
+    "Thalassaemia major"
+   ],
+   "a": 3,
+   "e": "The acute presentation with jaundice, dark urine (indicating haemoglobinuria), and markedly elevated reticulocytes suggests intravascular haemolysis. G6PD deficiency is common in malaria-endemic areas and can cause acute haemolytic crises, especially after certain foods or drugs. Simple malaria typically presents with fever and anaemia develops more slowly."
+  },
+  {
+   "q": "A 55-year-old man with polycythaemia vera presents with headache, dizziness, and a ruddy complexion. Hb 18.5 g/dL, haematocrit 55%. What is the most appropriate initial management?",
+   "o": [
+    "Immediate phlebotomy",
+    "Low-dose aspirin",
+    "Hydroxyurea therapy",
+    "Radiation therapy",
+    "Observation only"
+   ],
+   "a": 0,
+   "e": "Polycythaemia vera with symptomatic hyperviscosity (headache, dizziness) requires immediate therapeutic phlebotomy to reduce haematocrit. Low-dose aspirin is used for cardiovascular risk reduction but does not address the acute viscosity. Hydroxyurea is for cytoreduction when phlebotomy is insufficient or not tolerated."
+  },
+  {
+   "q": "A 25-year-old woman with known beta-thalassaemia trait presents for genetic counselling. Which of the following is true regarding her condition?",
+   "o": [
+    "She will develop severe anaemia requiring regular transfusions",
+    "Her partner must also have the trait for at-risk pregnancies",
+    "Her haemoglobin will be > 12 g/dL",
+    "Iron overload is the main feature",
+    "She is at risk of developing sickle cell disease"
+   ],
+   "a": 1,
+   "e": "Beta-thalassaemia trait is asymptomatic with mild microcytic anaemia. If both partners are carriers, there is a 25% risk with each pregnancy of having a child with beta-thalassaemia major, which requires regular transfusions. The woman herself does not have the disease and her haemoglobin is usually near normal or mildly decreased."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define sickle cell disease and name one common genotype found in East African populations.",
+   "marks": 5,
+   "answer": "Sickle cell disease is an autosomal recessive disorder caused by a point mutation (Glu6Val) in the beta-globin gene, producing haemoglobin S. The common genotype in East Africa is HbSS."
+  },
+  {
+   "q": "Describe the mechanism of anaemia in thalassaemia trait.",
+   "marks": 5,
+   "answer": "Thalassaemia trait results from reduced or absent synthesis of globin chains. Alpha-thalassaemia deletes genes; beta-thalassaemia has point mutations. Imbalanced chain production precipitates precipitation of excess chains, ineffective erythropoiesis, and hemolysis, causing microcytic hypochromic anaemia."
+  },
+  {
+   "q": "List three clinical features that distinguish iron deficiency anaemia from thalassaemia trait in a child.",
+   "marks": 5,
+   "answer": "Iron deficiency anaemia typically presents with pallor, koilonychia, and pica. Thalassaemia trait often has marked microcytosis disproportionate to anaemia, normal or increased red cell count, and absent peripheral smear anisopoikilocytosis."
+  },
+  {
+   "q": "Explain the role of HbF in the pathogenesis of sickle cell disease.",
+   "marks": 5,
+   "answer": "Fetal haemoglobin (HbF) has a higher oxygen affinity and does not polymerize like HbS. High HbF levels mitigate sickling and reduce complications. Hydroxycarbamide increases HbF, raising the threshold for sickling and improving clinical outcomes."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Sickle cell disease",
+   "marks": 20,
+   "answer": "**Definition and Genetic Basis (4 marks)** Sickle cell disease is an autosomal recessive disorder caused by a point mutation (Glu6Val) in the beta-globin gene on chromosome 11, producing haemoglobin S (HbS). Homozygous HbSS disease is most severe. Heterozygous HbAS carriers are usually asymptomatic but have trait. **Pathophysiology and Mechanism (4 marks)** HbS polymerises when deoxygenated, causing red cell sickling, membrane damage, and rigidification. Sickled cells obstruct microcirculation, causing ischemia, infarction, and haemolysis. Chronic haemolysis releases free haem, leading to oxidative stress, nitric oxide depletion, and endothelial dysfunction. **Clinical Features (4 marks)** Patients present with vaso-occlusive crises causing bone pain, abdominal pain, or acute chest syndrome. Chronic features include dactylitis in children, splenomegaly early followed by autosplenectomy, leg ulcers, and priapism. Growth retardation and delayed puberty may occur due to chronic anaemia. **Investigations (4 marks)** Diagnosis is confirmed by haemoglobin electrophoresis showing HbS. Full blood count shows normocytic anaemia, reticulocytosis, and target cells. Blood film shows sickled cells, Howell-Jolly bodies (post-splenectomy), and nucleated red cells. Genetic testing and parental screening are recommended. **Management and Complications (4 marks)** Management includes penicillin prophylaxis, pneumococcal vaccination, folic acid supplementation, and chronic transfusion for secondary stroke prevention. Analgesia and hydroxycarbamide for crisis management. Complications include acute chest syndrome, organ failure (renal, hepatic), avascular necrosis, and increased mortality without treatment."
+  },
+  {
+   "q": "Thalassaemia syndromes",
+   "marks": 20,
+   "answer": "**Definition and Classification (4 marks)** Thalassaemia refers to inherited disorders of globin chain synthesis. Alpha-thalassaemia results from deletions of alpha-globin genes on chromosome 16; severity depends on the number of missing genes. Beta-thalassaemia results from point mutations or splice site defects in the beta-globin gene, reducing or abolishing chain production. **Pathophysiology and Clinical Features (4 marks)** Imbalanced chain synthesis precipitates excess unpaired chains, causing oxidative damage, ineffective erythropoiesis, and hemolysis. Beta-thalassaemia major presents in infancy with severe microcytic hypochromic anaemia, failure to thrive, hepatosplenomegaly, and bone deformities (expansile skull). Thalassaemia intermedia presents later with milder anaemia and transfusion independence variable. Alpha-thalassaemia trait is often asymptomatic; HbH disease causes hemolysis and splenomegaly. **Investigations (4 marks)** Haemoglobin electrophoresis shows absent or reduced HbA2 (beta-thalassaemia trait) or HbH (alpha-thalassaemia). Full blood count shows severe microcytosis with disproportionate anaemia. Iron studies rule out iron deficiency. Molecular genetic testing confirms diagnosis. Prenatal screening is offered in high-prevalence regions. **Management and Complications (4 marks)** Management includes regular blood transfusions for major disease, iron chelation therapy (deferoxamine or deferasirox) to prevent iron overload, and folic acid. Bone marrow transplantation is curative. Complications include iron overload cardiomyopathy, endocrine dysfunction, osteopenia, and increased infection risk. Prevention via carrier screening and prenatal diagnosis reduces disease burden."
+  }
  ],
  "related": [
-  "Iron‑deficiency anaemia",
+  "Anaemia",
   "Sickle cell disease",
-  "β‑Thalassaemia",
-  "Polycythaemia vera",
-  "Malaria‑induced hemolysis",
-  "Hemolytic anaemia",
-  "Erythropoietin physiology",
-  "Blood transfusion safety"
+  "Thalassaemia",
+  "Iron deficiency",
+  "Malaria",
+  "Oxygen-haemoglobin dissociation curve",
+  "Fetal haemoglobin",
+  "Haemoglobin electrophoresis"
  ],
  "kind": "biochemistry",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-27",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-27",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

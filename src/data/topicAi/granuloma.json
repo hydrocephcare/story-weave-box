@@ -1,205 +1,449 @@
 {
  "medical": true,
- "clinicalScope": "Granuloma as a pathological lesion in humans, focusing on infectious and immune‑mediated causes encountered in East African and other low‑resource hospital settings.",
- "title": "Granuloma",
+ "clinicalScope": "Granulomatous inflammation in multiple organs, endemic in East Africa",
+ "title": "Granuloma Pathology",
  "subject": "Pathology",
- "summary": "A granuloma is a small, organized collection of immune cells that forms when the body tries to wall off a substance it cannot eliminate. It can be caused by infections like tuberculosis, by immune diseases such as sarcoidosis, or by foreign material.",
+ "summary": "A granuloma is the body's attempt to wall off persistent irritants. In endemic regions, it often signals chronic infection or immune dysregulation.",
  "aka": [
-  "Granulomatous inflammation",
-  "Granulomatous lesion"
+  "Tuberculous granuloma",
+  "Sarcoid granuloma",
+  "Foreign body granuloma"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Mycobacterium tuberculosis in endemic areas"
+  },
+  {
+   "a": "Spread",
+   "b": "Airborne droplets or direct inoculation"
+  },
+  {
+   "a": "Key test",
+   "b": "Histopathology showing caseating necrosis"
+  },
+  {
+   "a": "First-line treat",
+   "b": "Anti-tuberculosis therapy if TB confirmed"
+  }
  ],
  "sections": [
   {
    "h": "Definition and classification",
-   "p": "Granulomas are focal aggregates of activated macrophages (epithelioid cells), often with multinucleated giant cells, surrounded by lymphocytes and a rim of fibrosis. They are classified by the presence or absence of central necrosis.",
+   "p": "A granuloma is a structured aggregate of macrophages and lymphocytes attempting to contain insoluble or persistent stimuli.",
    "b": [
-    "Caseating granuloma – central cheese‑like necrosis (e.g., Mycobacterium tuberculosis).",
-    "Non‑caseating granuloma – no necrosis (e.g., sarcoidosis, Crohn’s disease).",
-    "Foreign‑body granuloma – giant cells surrounding inert material (e.g., talc, sutures).",
-    "Necrotising (non‑caseating) granuloma – necrosis without the classic cheese appearance (e.g., certain fungal infections)."
+    "Caseating necrosis indicates TB infection",
+    "Non-caseating granulomas suggest sarcoidosis",
+    "Foreign body granulomas result from inert material",
+    "Granulomas classify by necrosis type and etiology",
+    "Special forms include asteroid bodies and Schaumann bodies",
+    "Epithelioid histiocytes form the granuloma core"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Granulomatous diseases disproportionately affect populations in low-resource settings due to infectious burden.",
+   "b": [
+    "TB causes most granulomas in East Africa",
+    "Sarcoidosis peaks in young adult females",
+    "Buruli ulcer common in tropical wetlands",
+    "Leprosy granulomas in endemic regions",
+    "Fungal granulomas in agricultural workers"
    ]
   },
   {
    "h": "Aetiology and risk factors",
-   "p": "In low‑resource settings the most common triggers are infectious agents, followed by occupational exposures and systemic immune diseases.",
+   "p": "Granuloma formation requires persistent antigenic stimulation combined with specific immune responses.",
    "b": [
-    "Mycobacterium tuberculosis – leading cause of caseating granulomas in Africa.",
-    "Deep fungal infections (Histoplasma capsulatum, Blastomyces dermatitidis) – especially in HIV‑positive patients.",
-    "Schistosoma mansoni eggs – cause granulomas in liver and bladder.",
-    "Sarcoidosis – non‑caseating granulomas, more common in young adults.",
-    "Beryllium exposure – occupational, mimics sarcoidosis.",
-    "Foreign material (sutures, talc, silica) – common after surgery or mining."
+    "TB bacilli survive within alveolar macrophages",
+    "Silica dust triggers macrophage activation",
+    "Beryllium exposure induces hypersensitivity",
+    "Fungal spores resist macrophage digestion",
+    "Leprosy bacilli evade complete clearance",
+    "HIV co-infection increases granuloma risk"
    ]
   },
   {
-   "h": "Pathogenesis step by step",
-   "p": "Granuloma formation is a Th1‑mediated type IV hypersensitivity response that attempts to contain a persistent antigen.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The sequence begins with macrophage activation and progresses to organized granuloma structure with caseation.",
    "b": [
-    "Antigen presentation by dendritic cells to CD4+ Th1 cells.",
-    "Release of IFN‑γ and IL‑2, activating macrophages.",
-    "Macrophages transform into epithelioid cells and fuse into multinucleated giant cells.",
-    "Lymphocyte cuff forms around the core; fibroblasts lay down collagen.",
-    "If antigen persists, central necrosis may develop (caseation)."
+    "Inhaled TB bacilli are phagocytosed by macrophages",
+    "Failed killing leads to macrophage activation and fusion",
+    "Cytokines (TNF, IFN-γ) recruit lymphocytes to the site",
+    "Caseous necrosis forms central cheese-like debris",
+    "Fibrous cuff surrounds the necrotic center",
+    "Caseation indicates intracellular pathogen persistence"
    ]
   },
   {
-   "h": "Gross morphology",
-   "p": "Visible lesions vary with organ and cause; they are usually nodular, firm, and may be calcified.",
+   "h": "Pathology and organ changes",
+   "p": "A granuloma is a focal collection of activated macrophages and lymphocytes that forms to wall off persistent stimuli such as infection, foreign material, or immune dysregulation. In low-resource settings, caseating granulomas are most commonly caused by tuberculosis, but other organisms and drugs can produce similar patterns.",
    "b": [
-    "Lung: 0.5–2 cm nodules, often peripheral; may cavitate in TB.",
-    "Liver: pale, well‑circumscribed nodules; may coalesce into larger fibrotic masses.",
-    "Skin: papules or plaques, sometimes ulcerated.",
-    "Lymph node: rubbery, non‑tender enlargement."
+    "Grossly, granulomas appear as well-circumscribed nodules or masses in the affected organ tissue.",
+    "Microscopically, caseating granulomas show central eosinophilic necrosis surrounded by epithelioid histiocytes and lymphocytes.",
+    "Non-caseating granulomas, as seen in sarcoidosis, lack central necrosis and feature loose collections of epithelioid cells.",
+    "Tuberculosis typically affects the lungs (pulmonary TB) but can involve any organ (extrapulmonary TB).",
+    "Other causes of granulomas include fungal infections (e.g., histoplasmosis), schistosomiasis, and drug reactions.",
+    "In the liver, granulomas may be seen in schistosomiasis or drug-induced injury; in the skin, in tuberculosis or leprosy."
    ]
   },
   {
-   "h": "Microscopic morphology",
-   "p": "The hallmark is a central core of epithelioid macrophages with or without necrosis, surrounded by a lymphocytic rim and peripheral fibrosis.",
+   "h": "Clinical features",
+   "p": "Patients with granulomatous disease often present with non-specific systemic symptoms or organ-specific signs depending on the underlying cause and organ involvement.",
    "b": [
-    "Langhans giant cells – peripheral arrangement of nuclei, typical for TB.",
-    "Foreign‑body giant cells – haphazard nuclei, seen with inert material.",
-    "Caseous necrosis – amorphous, eosinophilic debris, no cellular detail.",
-    "Non‑caseating granuloma – intact epithelioid cells, minimal necrosis."
+    "Fever, night sweats, and weight loss are classic \"B\" symptoms suggesting chronic infection such as tuberculosis.",
+    "Cough, chest pain, or haemoptysis localise the disease to the lungs; many patients are asymptomatic initially.",
+    "Dyspnoea and bilateral hilar lymphadenopathy suggest sarcoidosis, especially in young adults.",
+    "Skin manifestations such as erythema nodosum or lupus pernio may accompany sarcoidosis or TB.",
+    "Joint pain and swelling (arthralgia/arthritis) can occur in sarcoidosis or reactive arthritis following infection.",
+    "Neurological symptoms (headache, seizures) indicate neurosarcoidosis or tuberculous meningitis."
    ]
   },
   {
-   "h": "Clinical manifestations",
-   "p": "Symptoms reflect the organ involved and the underlying cause.",
+   "h": "History and examination",
+   "p": "A targeted history and focused examination are essential to identify the likely aetiology and organ distribution before ordering investigations.",
    "b": [
-    "Pulmonary TB: chronic cough, night sweats, weight loss, hemoptysis.",
-    "Sarcoidosis: dyspnoea, dry cough, skin lesions, uveitis, hypercalcaemia.",
-    "Hepatic schistosomiasis: right‑upper‑quadrant pain, hepatosplenomegaly, portal hypertension.",
-    "Cutaneous foreign‑body granuloma: localized swelling, erythema, occasional discharge."
+    "Ask about exposure to coughing patients, raw milk, bird droppings, or travel to TB-endemic areas.",
+    "Review for symptoms of HIV infection, which predisposes to disseminated tuberculosis and atypical presentations.",
+    "Examine the chest for added breath sounds, reduced air entry, or finger clubbing suggesting chronic lung disease.",
+    "Inspect the skin for nodules, rashes, or chronic ulcers; palpate lymph nodes for size and consistency.",
+    "Perform an abdominal exam to assess hepatosplenomegaly, which is common in visceral leishmaniasis or schistosomiasis.",
+    "Look for signs of uveitis (red eye, photophobia) which may indicate sarcoidosis or TB."
    ]
   },
   {
-   "h": "Investigations and diagnostic criteria",
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm the diagnosis, identify the organism, and assess organ damage; interpretation must consider the clinical context and local disease prevalence.",
+   "b": [
+    "Chest X-ray: shows infiltrates, cavities, or bilateral hilar lymphadenopathy; the ' Ghon complex' indicates primary TB.",
+    "Sputum smear microscopy (Ziehl-Neelsen): detects acid-fast bacilli; a positive result confirms pulmonary TB in the right clinical setting.",
+    "GeneXpert MTB/RIF: rapid molecular test for TB DNA and rifampicin resistance; the recommended initial test for suspected TB.",
+    "Serum ACE level: elevated in sarcoidosis but non-specific; supports the diagnosis when combined with histology.",
+    "Biopsy with histology and special stains (e.g., Ziehl-Neelsen, GMS): definitive diagnosis showing granuloma type and ruling out malignancy.",
+    "HIV test: indicated for all patients with suspected granulomatous disease to guide prophylaxis and antiretroviral therapy."
+   ],
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "Does the image show nodules, cavitation or hilar lymphadenopathy? → Nodules with cavitation suggest TB; bilateral hilar nodes suggest sarcoidosis."
+     "a": "Chest X-ray",
+     "b": "Answers: Is there upper-lobe infiltrates, cavitation, or bilateral hilar lymphadenopathy? Result: Suggestive of TB if upper zone infiltrates or Ghon complex present."
     },
     {
-     "a": "Sputum microscopy (Ziehl‑Neelsen stain)",
-     "b": "Is acid‑fast bacilli present? → Positive confirms mycobacterial infection; if unavailable, proceed to GeneXpert or clinical TB algorithm."
+     "a": "Sputum GeneXpert",
+     "b": "Answers: Is TB DNA present and is there rifampicin resistance? Result: Positive = TB diagnosed; RIF resistance detected = MDR-TB risk."
     },
     {
-     "a": "Histopathology (biopsy)",
-     "b": "What is the granuloma type and are special stains needed? → Caseating granuloma + AFB = TB; non‑caseating + negative stains = sarcoidosis; foreign material visible = foreign‑body granuloma."
+     "a": "Serum ACE",
+     "b": "Answers: Is sarcoidosis likely? Result: Elevated level supports diagnosis but is not confirmatory; can be normal in active disease."
     },
     {
-     "a": "Serum ACE level",
-     "b": "Is ACE elevated? → Supports sarcoidosis but not diagnostic; normal does not exclude."
+     "a": "Biopsy histology",
+     "b": "Answers: Caseating vs non-caseating granuloma? Result: Caseating = TB/fungal; Non-caseating = sarcoidosis or foreign body."
     },
     {
      "a": "HIV test",
-     "b": "Is the patient immunocompromised? → Guides suspicion for opportunistic infections (TB, fungi)."
+     "b": "Answers: Is HIV co-infection present? Result: Positive = start ART; guides TB preventive therapy and drug interactions."
     }
    ]
   },
   {
-   "h": "Grading and staging",
-   "p": "Staging is organ‑specific; for pulmonary sarcoidosis the Scadding radiographic stages are most used.",
+   "h": "Differential diagnosis",
+   "p": "A granuloma is a focal collection of immune cells forming to wall off persistent stimuli. In low-resource settings, infectious causes dominate the differential. Non-caseating granulomas suggest sarcoidosis or hypersensitivity, while caseating granulomas point strongly to tuberculosis or fungal infections.",
    "b": [
-    "Stage 0 – normal chest X‑ray.",
-    "Stage I – bilateral hilar lymphadenopathy only.",
-    "Stage II – lymphadenopathy + parenchymal infiltrates.",
-    "Stage III – parenchymal disease without lymphadenopathy.",
-    "Stage IV – pulmonary fibrosis."
+    "Caseating granulomas: suspect tuberculosis first in endemic areas",
+    "Non-caseating granulomas: consider sarcoidosis or drug reaction",
+    "Fungal aetiologies: histoplasmosis, coccidioidomycosis, blastomycosis",
+    "Non-infectious: sarcoidosis, Crohn disease, hypersensitivity pneumonitis",
+    "Foreign body granulomas: from retained sutures or wood splinters",
+    "Vascular: granulomatous vasculitis (e.g., granulomatosis with polyangiitis)"
    ]
   },
   {
-   "h": "Complications and prognosis",
-   "p": "Complications arise from tissue destruction, obstruction, or systemic effects of the underlying disease.",
+   "h": "Severity and staging",
+   "p": "Granuloma severity depends on organ involvement and systemic inflammation. Tuberculosis granulomas are staged by extent of disease and bacteriological confirmation. Sarcoidosis staging relies on chest X-ray patterns and symptom burden.",
    "b": [
-    "Cavitary TB → haemoptysis, secondary bacterial infection.",
-    "Sarcoid fibrosis → restrictive lung disease, pulmonary hypertension.",
-    "Schistosomal hepatic granulomas → portal hypertension, variceal bleeding.",
-    "Foreign‑body granuloma → chronic pain, secondary infection."
+    "Tuberculosis: stage I limited hilar nodes, stage II hilar + pulmonary, stage III parenchymal only",
+    "Sarcoidosis: stage 0 no nodes, stage I hilar nodes only, stage II hilar + lung, stage III no nodes",
+    "Disseminated tuberculosis: multi-organ failure risk, high mortality without treatment",
+    "Pulmonary symptoms: dyspnoea, cough, haemoptysis indicate worse prognosis",
+    "Extrapulmonary involvement: liver, CNS, or cardiac involvement signals severe disease",
+    "Functional impairment: reduced exercise tolerance or organ failure defines clinical severity"
    ]
   },
   {
-   "h": "Treatment principles",
-   "p": "Therapy targets the inciting cause, modulates the immune response, and prevents organ damage.",
+   "h": "Management, step by step",
+   "p": "Management targets the underlying aetiology. Empirical anti-tuberculosis therapy is initiated where TB is suspected and diagnostics are pending. Supportive care addresses symptoms and organ-specific complications.",
    "b": [
-    "Infectious granulomas – appropriate antimicrobial regimen (e.g., first‑line anti‑TB drugs).",
-    "Sarcoidosis – systemic corticosteroids for symptomatic disease; steroid‑sparing agents (methotrexate) if prolonged therapy needed.",
-    "Schistosomiasis – praziquantel single dose; treat complications (beta‑blockers for portal hypertension).",
-    "Foreign‑body granuloma – surgical excision if symptomatic; otherwise observe."
+    "Start empirical TB treatment if smear-positive or high clinical suspicion in endemic areas",
+    "Confirm diagnosis with histopathology and microbiology before stopping drugs",
+    "Steroid therapy for sarcoidosis with severe organ inflammation or raised calcium",
+    "Anti-fungal agents for confirmed fungal aetiologies (itraconazole, amphotericin)",
+    "Supportive care: analgesia, oxygen for respiratory compromise, wound care for cutaneous",
+    "Directly observed therapy (DOT) improves adherence in resource-limited settings"
    ]
   },
   {
-   "h": "Clinical‑pathological correlations",
-   "p": "Linking morphology to bedside findings helps narrow the differential.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug selection depends entirely on the granuloma aetiology. Anti-tuberculosis and anti-fungal agents form the mainstay for infectious causes, while immunosuppressants treat non-caseating granulomatosis.",
    "b": [
-    "Caseating granuloma + chronic cough → TB until proven otherwise.",
-    "Non‑caseating granuloma + erythema nodosum → consider sarcoidosis (Löfgren’s syndrome).",
-    "Granulomas with eggshell calcification on liver imaging → schistosomiasis.",
-    "Giant cells surrounding suture material on skin biopsy → foreign‑body reaction."
+    "Isoniazid: inhibits mycolic acid synthesis; hepatotoxicity, peripheral neuropathy; monitor LFTs, pyridoxine",
+    "Rifampicin: induces CYP450, causes orange body fluids, drug interactions with ARVs and anticoagulants; monitor LFTs",
+    "Pyrazinamide: unique bioactivation in acidic environment; hepatotoxicity, gout; baseline uric acid helpful",
+    "Ethambutol: optic neuritis risk; visual acuity testing mandatory before and during therapy",
+    "Steroids (prednisolone): suppress inflammation; hyperglycaemia, immunosuppression, osteoporosis with long-term use",
+    "Amphotericin B: polyene binding ergosterol; nephrotoxicity, infusion reactions; monitor K+, creatinine"
    ]
   },
   {
-   "h": "Exam approach",
-   "p": "When faced with a patient suspected of having a granulomatous disease, follow a structured algorithm.",
+   "h": "Complications and red flags",
+   "p": "Granulomas are organized immune wall-offs; caseating types suggest infection, non-caseating suggest sarcoidosis or hypersensitivity. Complications arise from organ damage, fibrosis, or dissemination.",
    "b": [
-    "History – exposure (TB contacts, travel, occupational), HIV status, systemic symptoms.",
-    "Examination – organ‑specific signs (lung fields, skin lesions, lymphadenopathy).",
-    "First investigations – chest X‑ray, HIV test, sputum smear if pulmonary.",
-    "If imaging shows nodules, obtain tissue biopsy when safe.",
-    "Interpret pathology in context; start empiric therapy only when diagnosis is reasonably certain."
+    "Caseating granulomas may caseate and erode into bronchi or blood vessels",
+    "Non-caseating granulomas in sarcoidosis can cause pulmonary fibrosis or cardiac conduction defects",
+    "Disseminated disease may affect liver, spleen, or bone marrow with pancytopenia",
+    "Superinfection of granulomatous skin lesions can occur with secondary bacteria",
+    "Upper airway obstruction from lymph node enlargement is a surgical emergency",
+    "Ocular involvement may lead to uveitis and potential blindness if untreated"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management must be tailored to physiological state and comorbidities; immune status dictates infection risk and drug safety.",
+   "b": [
+    "Pregnancy: screening mandatory; untreated infection teratogenic, drugs like azithromycin preferred",
+    "Breastfeeding: most antimicrobials safe, but monitor infant for GI effects",
+    "Newborns: congenital transmission possible; early PCR and clinical assessment required",
+    "Children: growth monitoring essential; treatment duration adjusted by weight",
+    "Older people: reduced drug clearance; increased risk of adverse drug reactions",
+    "Kidney disease: adjust antibiotic doses; avoid nephrotoxic agents if granuloma infectious",
+    "Liver disease: drug metabolism impaired; prefer hepatically-safe regimens",
+    "HIV: intensified screening for opportunistic infections; ART co-management critical"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Outcomes depend on aetiology; infectious granulomas treated early cure, sarcoidosis often chronic remitting. Public health measures target transmission and early detection.",
+   "b": [
+    "Primary prevention: avoid known antigens (bird proteins, mould spores); occupational hygiene",
+    "Secondary prevention: serial chest X-rays and ACE monitoring for sarcoidosis patients",
+    "Tertiary prevention: pulmonary rehabilitation for fibrotic lung disease; vision preservation",
+    "Vaccination: BCG at birth in endemic areas; no vaccine for non-infectious granulomatosis",
+    "Screening: sputum smear/culture for at-risk contacts; ophthalmological exam if uveitis suspected",
+    "Public health: contact tracing for active TB; health education on respiratory hygiene"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe haemoptysis (>200 mL/24 h)",
-  "Acute respiratory failure",
-  "Rapidly enlarging mass causing airway or vascular compression",
-  "Signs of disseminated TB in an immunocompromised patient"
+  "Fever with night sweats or weight loss",
+  "Breathlessness or cough with blood",
+  "New skin lesions or eye pain/redness",
+  "Severe abdominal pain or bloody diarrhoea"
  ],
  "faq": [
   {
-   "q": "Can a granuloma be benign?",
-   "a": "Yes; many granulomas (e.g., sarcoid, healed TB) are non‑malignant but may cause organ dysfunction."
+   "q": "What is a granuloma?",
+   "a": "An organised collection of immune cells walling off a persistent stimulus, often an infection or foreign body."
   },
   {
-   "q": "Why does TB produce caseation while sarcoidosis does not?",
-   "a": "Mycobacterial antigens trigger a necrotising Th1 response, whereas sarcoidosis involves a more regulated immune reaction without extensive necrosis."
+   "q": "How does TB granuloma differ from sarcoidosis?",
+   "a": "TB shows caseating necrosis and acid-fast bacteria; sarcoidosis shows non-caseating granulomas and bilateral hilar lymphadenopathy."
   },
   {
-   "q": "What if the laboratory cannot perform special stains?",
-   "a": "Rely on clinical context, radiology, and empiric therapy; send specimens to a reference lab when possible."
+   "q": "Can granulomas resolve without treatment?",
+   "a": "Small granulomas may calcify or resolve; large or caseating granulomas usually require antimicrobial therapy."
   }
  ],
  "exam": [
-  "A 30‑year‑old man with chronic cough, night sweats, and a 2 cm cavitary lung nodule on X‑ray – what is the next diagnostic step and why? — Obtain sputum for acid‑fast stain and GeneXpert to confirm TB before starting therapy.",
-  "A patient with bilateral hilar lymphadenopathy, erythema nodosum, and normal calcium – which granulomatous disease is most likely and what test supports it? — Sarcoidosis; serum ACE may be elevated but is not required for diagnosis.",
-  "In a HIV‑positive child with abdominal pain, ultrasound shows peri‑portal hypoechoic nodules – what granulomatous cause should be considered and how to confirm? — Schistosomiasis; stool ova examination or serology, and liver biopsy if needed.",
-  "You see a skin nodule at a previous suture site; biopsy shows foreign‑body giant cells surrounding suture material – what is the management? — Observe if asymptomatic; excise if painful or infected.",
-  "A patient on long‑term steroids for sarcoidosis develops new cough and fever – what complication must you rule out? — Opportunistic infection (e.g., TB or fungal); obtain sputum cultures and consider CT chest.",
-  "How does the presence of Langhans giant cells help narrow the differential? — Their peripheral nuclear arrangement is classic for mycobacterial infection, pointing toward TB.",
-  "What radiographic stage of sarcoidosis predicts the best prognosis and why? — Stage I (bilateral hilar lymphadenopathy only) because fibrosis is absent.",
-  "When is surgical removal of a granuloma indicated? — When the lesion causes functional obstruction, persistent pain, or suspicion of malignancy that cannot be excluded by biopsy.",
-  "Explain why a negative Ziehl‑Neelsen stain does not exclude TB in a granuloma biopsy. — Sensitivity is limited; TB may be paucibacillary; culture or molecular tests are required.",
-  "A patient presents with massive haemoptysis and a known cavitary TB lesion – what immediate action is required? — Secure airway, position patient upright, and arrange urgent bronchoscopy or interventional radiology for haemostasis."
+  "What is the hallmark histological feature of TB granuloma? — Caseating necrosis with central caseum and surrounding lymphocytes, macrophages and giant cells",
+  "How does sarcoidosis granuloma differ? — Non-caseating granulomas without necrosis, often with bilateral hilar lymphadenopathy",
+  "Why is histopathology essential for diagnosis? — To distinguish caseating (infectious) from non-caseating (autoimmune/occupational) patterns",
+  "Which drug is avoided in TB meningitis and why? — Corticosteroids without antituberculosis drugs can worsen outcome; steroids only as adjunct after starting ATT",
+  "What distinguishes lymph node TB from lymphoma on imaging? — TB shows caseating granuloma pattern and often matted nodes; lymphoma shows homogeneous masses with necrosis",
+  "Why is ACE not reliable for TB diagnosis? — ACE is elevated in sarcoidosis but not specific for TB granuloma",
+  "What is the significance of a positive Mantoux test? — Indicates TB infection but does not distinguish latent from active disease",
+  "How does berylliosis mimic sarcoidosis? — Granulomas on histology with beryllium exposure history; beryllium lymphocyte proliferation test confirms",
+  "What ocular feature suggests TB versus sarcoidosis? — TB may cause choroiditis or scleritis; sarcoidosis classically causes uveitis with mutton-fat KPs",
+  "Which imaging finding localises pulmonary TB? — Upper lobe cavitation with apical predominance and possible pleural effusion",
+  "When is GeneXpert MTB/RIF preferred over smear? — For rapid detection and rifampicin resistance in all specimen types, especially HIV-positive patients"
  ],
- "related": [
-  "Tuberculosis",
-  "Sarcoidosis",
-  "Schistosomiasis",
-  "Fungal infections (Histoplasmosis)",
-  "Foreign‑body reaction",
-  "Granulomatous hepatitis",
-  "Bronchogenic carcinoma (mimics granuloma)",
-  "Berylliosis"
+ "mcqs": [
+  {
+   "q": "A 28-year-old female presents with bilateral hilar lymphadenopathy on chest X-ray, erythema nodosum on her shins, and mild arthralgia. She has no constitutional symptoms. What is the most likely diagnosis?",
+   "o": [
+    "Sarcoidosis",
+    "Tuberculosis",
+    "Lymphoma",
+    "Silicosis",
+    "Löfgren syndrome"
+   ],
+   "a": 4,
+   "e": "Löfgren syndrome is a specific, favourable presentation of sarcoidosis defined by the triad of bilateral hilar lymphadenopathy, erythema nodosum, and acute arthralgia. It has a high likelihood of spontaneous remission."
+  },
+  {
+   "q": "A 35-year-old male with a history of working in an electronics factory for 10 years presents with dry cough and fatigue. Biopsy shows non-caseating granulomas. What is the most likely diagnosis?",
+   "o": [
+    "Berylliosis",
+    "Sarcoidosis",
+    "Tuberculosis",
+    "Silicosis",
+    "Histoplasmosis"
+   ],
+   "a": 0,
+   "e": "Berylliosis is a granulomatous lung disease caused by exposure to beryllium, a metal used in electronics and aerospace. The hallmark is non-caseating granulomas, often with a history of occupational exposure."
+  },
+  {
+   "q": "A 40-year-old male with a history of chronic cough and night sweats presents with a chest X-ray showing a cavitary lesion in the upper lobes. Biopsy reveals caseating granulomas. What is the most likely diagnosis?",
+   "o": [
+    "Sarcoidosis",
+    "Tuberculosis",
+    "Lung cancer",
+    "Histoplasmosis",
+    "Berylliosis"
+   ],
+   "a": 1,
+   "e": "Caseating granulomas are the pathological hallmark of tuberculosis. The clinical presentation of chronic cough, night sweats, and an upper lobe cavitary lesion is classic for pulmonary tuberculosis."
+  },
+  {
+   "q": "A 45-year-old male with a history of occupational exposure to silica dust presents with progressive dyspnea, cough, and clubbing. Chest X-ray shows massive fibrosis. What is the most likely diagnosis?",
+   "o": [
+    "Sarcoidosis",
+    "Berylliosis",
+    "Tuberculosis",
+    "Silicosis",
+    "Histoplasmosis"
+   ],
+   "a": 3,
+   "e": "Silicosis is a chronic lung disease caused by inhalation of crystalline silica dust. It is characterised by progressive fibrosis, which leads to symptoms like dyspnea and clubbing."
+  },
+  {
+   "q": "A 30-year-old male is found to have a solitary pulmonary nodule on a routine chest X-ray. The nodule is 2 cm in size and has popcorn calcification on CT. What is the most likely diagnosis?",
+   "o": [
+    "Sarcoidosis",
+    "Berylliosis",
+    "Hamartoma",
+    "Tuberculosis",
+    "Lung cancer"
+   ],
+   "a": 2,
+   "e": "A hamartoma is a benign lung tumour composed of disorganized tissue elements. Popcorn calcification is a classic radiological feature of hamartomas, and they are stable in size over time."
+  },
+  {
+   "q": "A 25-year-old female presents with bilateral hilar lymphadenopathy on chest X-ray and elevated serum angiotensin-converting enzyme (ACE) levels. Biopsy shows non-caseating granulomas. What is the most likely diagnosis?",
+   "o": [
+    "Sarcoidosis",
+    "Tuberculosis",
+    "Lymphoma",
+    "Silicosis",
+    "Berylliosis"
+   ],
+   "a": 0,
+   "e": "Sarcoidosis is the most common cause of bilateral hilar lymphadenopathy in young adults. The combination of non-caseating granulomas and elevated ACE levels strongly supports this diagnosis."
+  },
+  {
+   "q": "A 35-year-old HIV-negative man from rural Kenya presents with fever, weight loss, and cough. Chest X-ray shows upper lobe cavitation and bilateral hilar lymphadenopathy. Sputum AFB is negative. What is the most likely diagnosis?",
+   "o": [
+    "Pulmonary tuberculosis",
+    "Sarcoidosis",
+    "Berylliosis",
+    "Fungal pneumonia",
+    "Lung cancer"
+   ],
+   "a": 0,
+   "e": "Caseating granulomas with AFB-negative smear are typical of TB in low-resource settings; sarcoidosis shows non-caseating granulomas and bilateral hilar nodes without cavitation."
+  },
+  {
+   "q": "A 28-year-old woman found incidentally with bilateral hilar lymphadenopathy on chest X-ray. She is asymptomatic. Biopsy shows non-caseating granulomas. ACE level is elevated. What is the most likely diagnosis?",
+   "o": [
+    "Sarcoidosis",
+    "Tuberculosis",
+    "Hypersensitivity pneumonitis",
+    "Lymphoma",
+    "Chronic beryllium disease"
+   ],
+   "a": 0,
+   "e": "Non-caseating granulomas + bilateral hilar lymphadenopathy + elevated ACE are classic for sarcoidosis; TB would show caseating granulomas and positive AFB."
+  },
+  {
+   "q": "A farmer in Tanzania presents with dyspnea and cough 6 months after cleaning bird cages. Chest CT shows ground-glass opacities and centrilobular nodules. Biopsy shows non-caseating granulomas with lymphocytic alveolitis. What is the most likely diagnosis?",
+   "o": [
+    "Hypersensitivity pneumonitis",
+    "Sarcoidosis",
+    "Tuberculosis",
+    "Aspergilloma",
+    "Pulmonary embolism"
+   ],
+   "a": 0,
+   "e": "Exposure to bird proteins triggers type III/IV hypersensitivity; non-caseating granulomas with lymphocytic alveolitis and exposure history confirm the diagnosis."
+  },
+  {
+   "q": "A 45-year-old man on chronic immunosuppressants for rheumatoid arthritis develops fever and new pulmonary infiltrates. Sputum AFB is negative. Bronchoscopy biopsy shows non-caseating granulomas. What is the most likely cause?",
+   "o": [
+    "Opportunistic infection unmasked by drugs",
+    "Sarcoidosis flare",
+    "Tuberculosis reactivation",
+    "Drug-induced lung disease",
+    "Lymphangitic carcinomatosis"
+   ],
+   "a": 2,
+   "e": "Immunosuppression impairs TB control; non-caseating granulomas with negative AFB in an immunocompromised host strongly suggest TB reactivation rather than sarcoidosis."
+  },
+  {
+   "q": "A 22-year-old woman presents with erythema nodosum, bilateral hilar lymphadenopathy, and arthralgia. Chest X-ray shows hilar nodes without parenchymal disease. What is the most likely diagnosis?",
+   "o": [
+    "Löfgren syndrome",
+    "Sarcoidosis",
+    "Erythema multiforme",
+    "Reactive arthritis",
+    "Henoch-Schonlein purpura"
+   ],
+   "a": 0,
+   "e": "The triad of bilateral hilar lymphadenopathy, erythema nodosum, and acute arthralgia defines Löfgren syndrome, a form of acute sarcoidosis with excellent prognosis."
+  }
  ],
- "kind": "pathology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-24",
+ "saqs": [
+  {
+   "q": "What type of granuloma is characteristic of tuberculosis and how does it differ histologically from sarcoidosis?",
+   "marks": 5,
+   "answer": "Tuberculosis produces caseating granulomas with central necrosis that appears cheese‑like on microscopy. Sarcoidosis shows non‑caseating granulomas lacking necrosis, with tightly packed epithelioid cells and multinucleated giant cells."
+  },
+  {
+   "q": "Name two common causes of hypersensitivity pneumonitis and the key immunologic mechanism involved.",
+   "marks": 5,
+   "answer": "Organic dust from mould spores (farmer’s lung) and bird proteins (pigeon breeder’s lung) are common. They trigger a type III immune‑complex reaction followed by a type IV Th1‑mediated response, leading to lymphocytic alveolitis and granuloma formation."
+  },
+  {
+   "q": "List three clinical features that suggest sarcoidosis in a young adult presenting with respiratory symptoms.",
+   "marks": 5,
+   "answer": "Bilateral hilar lymphadenopathy on chest X‑ray, erythema nodosum on the shins, and arthralgia of the ankles or knees are classic features in young adults."
+  },
+  {
+   "q": "What investigation confirms the presence of granulomas and helps differentiate caseating from non‑caseating types?",
+   "marks": 5,
+   "answer": "A tissue biopsy obtained via bronchoscopy, transbronchial needle aspiration, or surgical excision, examined with histology, identifies granuloma architecture and presence or absence of central necrosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathogenesis, clinical presentation, diagnostic approach, management and potential complications of tuberculosis‑related granulomas.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Mycobacterium tuberculosis is inhaled into alveoli, where macrophages ingest bacilli but fail to kill them. Intracellular survival triggers a Th1‑mediated immune response; interferon‑γ activates macrophages, leading to epithelioid transformation and giant‑cell formation. Persistent antigenic stimulus causes central caseous necrosis, producing the classic caseating granuloma. **Clinical Presentation (5 marks)** Patients may have persistent cough, night sweats, weight loss, and low‑grade fever. Pulmonary disease often presents with upper‑lobe infiltrates, cavitation, and hemoptysis. Extrapulmonary granulomas can involve lymph nodes, pleura, meninges, or bone, producing site‑specific symptoms. **Diagnostic Approach (5 marks)** Initial chest radiograph shows infiltrates, cavitation, or hilar lymphadenopathy. Sputum microscopy for acid‑fast bacilli and GeneXpert PCR confirm infection. CT scanning delineates extent of granulomatous lesions. Definitive diagnosis requires tissue biopsy showing caseating granulomas with acid‑fast organisms on Ziehl‑Neelsen stain. Interferon‑γ release assays support latent infection but not active disease. **Management (3 marks)** Standard therapy uses a 2‑month intensive phase of isoniazid, rifampicin, pyrazinamide, and ethambutol, followed by a 4‑month continuation phase of isoniazid and rifampicin. Directly observed therapy ensures adherence, especially in low‑resource settings. Adjunctive corticosteroids are reserved for severe meningitis or pericardial involvement. **Complications (2 marks)** Uncontrolled disease leads to fibro‑cavitatory destruction, bronchiectasis, and chronic respiratory failure. Disseminated infection can cause miliary TB, tuberculous meningitis, or osteomyelitis. Drug‑resistant strains pose treatment challenges and increase mortality."
+  },
+  {
+   "q": "Explain the mechanisms, typical features, diagnostic work‑up, treatment principles and long‑term sequelae of sarcoidosis‑related granulomas.",
+   "marks": 20,
+   "answer": "**Mechanisms (5 marks)** Sarcoidosis is driven by an exaggerated Th1 immune response to unidentified antigens, possibly inorganic particles or microbial components. Activated CD4+ T‑cells release interferon‑γ and interleukin‑2, recruiting macrophages that differentiate into epithelioid cells and form non‑caseating granulomas. Regulatory T‑cell dysfunction may perpetuate granuloma persistence. **Typical Features (5 marks)** Young adults, especially of African descent, present with dry cough, dyspnoea, and fatigue. Chest imaging often reveals bilateral hilar lymphadenopathy and parenchymal nodules. Extrapulmonary signs include erythema nodosum, arthralgia, uveitis, and hypercalcaemia. Löfgren syndrome (bilateral hilar nodes + erythema nodosum + arthralgia) predicts a favourable course. **Diagnostic Work‑up (5 marks)** First‑line chest X‑ray assesses lymphadenopathy; high‑resolution CT defines nodular patterns. Serum angiotensin‑converting enzyme is frequently elevated but nonspecific. Definitive diagnosis requires tissue biopsy (transbronchial, mediastinoscopic, or skin) showing tight, non‑caseating granulomas without organisms. Exclusion of infections, especially tuberculosis, is essential. **Treatment Principles (3 marks)** Asymptomatic patients may be observed. Indications for therapy include progressive pulmonary decline, severe hypercalcaemia, or organ‑threatening involvement. Steroid‑sparing agents such as methotrexate or azathioprine are used for chronic disease or steroid toxicity. **Long‑term Sequelae (2 marks)** Persistent granulomas can cause pulmonary fibrosis, leading to restrictive lung disease and reduced exercise capacity. Chronic hypercalcaemia may produce nephrolithiasis or renal impairment. Cardiac sarcoid can cause arrhythmias or heart failure, requiring electrophysiologic monitoring."
+  }
+ ],
+ "related": [],
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-24",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

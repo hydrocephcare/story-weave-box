@@ -1,537 +1,528 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Surgical interventions are procedures that physically alter anatomy to treat disease, relieve symptoms, or prevent complications. They are chosen after weighing risks, benefits, and available resources, especially in low‑resource settings.",
+ "clinicalScope": "Pericardial window surgery for symptomatic or recurrent pericardial effusion in adults in East African hospitals.",
+ "title": "Pericardial Window Surgery",
+ "subject": "Surgery",
+ "summary": "Fluid around the heart can squeeze it and stop it pumping properly. A pericardial window is an operation that drains this fluid into the chest or abdomen so it cannot build up again.",
  "aka": [
-  "Surgery",
-  "Operative treatment"
+  "Subxiphoid pericardiotomy",
+  "Pericardial drainage window"
+ ],
+ "glance": [
+  {
+   "a": "Entity",
+   "b": "Pericardial effusion needing surgical drainage."
+  },
+  {
+   "a": "Key test",
+   "b": "Echocardiogram showing fluid around the heart."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Pericardial window for recurrent or purulent effusion."
+  },
+  {
+   "a": "Definitive care",
+   "b": "Pericardiectomy for chronic constrictive pericarditis."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Surgical intervention means any operative procedure performed to correct, remove, or bypass a pathological process. Diagnosis relies on clinical assessment, imaging, and sometimes biopsy to confirm that an operation will address the underlying disease.",
+   "h": "Definition and classification",
+   "p": "A pericardial window is a surgical opening made in the pericardium to drain fluid from the pericardial space. It is classified by approach and purpose.",
    "b": [
-    "Operative indication must be based on clear pathology",
-    "Diagnosis often combines history, exam, and imaging"
+    "Subxiphoid approach uses an incision below the sternum to reach the pericardium.",
+    "Thoracoscopic approach uses small chest incisions and a camera.",
+    "Surgical window is preferred for recurrent or loculated effusions.",
+    "It allows drainage and sends fluid for culture and cytology.",
+    "It treats purulent pericarditis and prevents cardiac tamponade.",
+    "It differs from needle pericardiocentesis, which is temporary drainage."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is staged by disease‑specific systems (e.g., ASA physical status, tumor TNM, hydrocephalus Evans index). Staging guides whether surgery is curative, palliative, or only temporising.",
+   "h": "Epidemiology",
+   "p": "Pericardial effusion occurs when fluid collects between the pericardial layers. It is common where tuberculosis and HIV are prevalent.",
    "b": [
-    "Higher stage usually requires more extensive surgery",
-    "Low‑resource settings may modify staging based on available tools"
+    "Tuberculous pericarditis is a leading cause in East Africa.",
+    "HIV infection increases risk of pericardial effusion.",
+    "Malignancy, uraemia and connective tissue disease also cause it.",
+    "Kenya sees many cases in young adults with HIV or TB.",
+    "Recurrent effusion often needs surgical rather than needle drainage.",
+    "Low-resource hospitals often lack echocardiography for early detection."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Pathologies needing surgery arise from obstruction, infection, neoplasia, trauma, or congenital malformation. In low‑resource areas, infections (TB, HIV‑related abscesses), parasitic disease (schistosomiasis), and rheumatic complications are common triggers.",
+   "h": "Aetiology and risk factors",
+   "p": "Fluid accumulates because of inflammation, infection, malignancy or kidney failure. Risk is higher in immunocompromised patients.",
    "b": [
-    "Obstruction (e.g., bowel blockage)",
-    "Infection (e.g., empyema)",
-    "Neoplasm (e.g., breast cancer)",
-    "Trauma (e.g., splenic rupture)",
-    "Congenital anomaly (e.g., hydrocephalus)"
+    "Tuberculosis causes granulomatous inflammation of the pericardium.",
+    "HIV predisposes to infection and Kaposi sarcoma involving the pericardium.",
+    "Malignancy spreads to the pericardium by direct extension or blood.",
+    "Uraemia from kidney failure causes uraemic pericarditis.",
+    "Autoimmune diseases such as lupus inflame serosal surfaces.",
+    "Prior cardiac surgery or chest radiation can damage the pericardium."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often have acute pain, swelling, functional loss, or systemic signs (fever, weight loss). The presentation reflects the organ involved and the underlying pathology.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Injury to the pericardium makes it leak fluid, which collects and may compress the heart. This sequence leads to tamponade.",
    "b": [
-    "Sudden severe pain suggests torsion or perforation",
-    "Progressive mass may indicate tumor",
-    "Persistent fever with localized signs suggests abscess"
+    "Pericardial inflammation increases vascular permeability and fluid leaks into the sac.",
+    "Fluid accumulates and raises pressure inside the fixed pericardial space.",
+    "Raised pressure impairs diastolic filling of the right ventricle.",
+    "Stroke volume falls and blood pressure drops, causing shock.",
+    "Muffled heart sounds occur because fluid dampens sound transmission.",
+    "Raised jugular venous pressure shows impaired right heart filling."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Tests are ordered to confirm the pathology, assess operative risk, and plan the approach.",
+   "h": "Pathology and organ changes",
+   "p": "Pericardial effusion is an abnormal accumulation of fluid in the pericardial space. Grossly, the pericardium appears distended and pale, often with fibrinous exudate. Microscopically, there is inflammation of the visceral and parietal pericardium with varying degrees of fibrin deposition and capillary congestion.",
+   "b": [
+    "Pericardial inflammation causes fluid transudate or exudate accumulation",
+    "Fluid separates the visceral and parietal pericardial layers",
+    "Chronic effusion leads to fibrous thickening of the pericardium",
+    "Calcium deposition may occur in long-standing effusions (uremic pericarditis)",
+    "Effusion compresses the heart, impairing diastolic filling",
+    "Tissue reaction varies by etiology: tuberculous shows caseating granulomas"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with symptoms related to fluid accumulation and cardiac compression. The onset may be acute or insidious depending on the underlying cause. Symptoms reflect the severity of hemodynamic compromise.",
+   "b": [
+    "Dyspnea on exertion or orthopnea due to reduced cardiac output",
+    "Beck's triad: muffled heart sounds, hypotension, and jugular venous distension",
+    "Low-grade fever may indicate infectious etiology (tuberculous pericarditis)",
+    "Weight loss and night sweats suggest malignancy or TB",
+    "Swelling of the legs (edema) from peripheral venous congestion",
+    "Syncope or near-syncope if cardiac output drops abruptly"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history identifies the underlying cause and chronicity of the effusion. The examination focuses on signs of cardiac tamponade and the specific underlying disease. Low-resource settings must consider tuberculous pericarditis prominently.",
+   "b": [
+    "Ask about HIV status, TB exposure, or previous cardiac surgery",
+    "History of anti-tuberculosis treatment or defaulting from treatment",
+    "Examine for signs of chronic illness: pallor, cachexia, lymphadenopathy",
+    "Check for pericardial rub if recent viral illness or uremia",
+    "Assess JVP height and y‑descent disappearance in tamponade",
+    "Auscultate for basal crackles if pulmonary TB or heart failure"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm the presence of fluid, estimate hemodynamic compromise, and identify the underlying cause. The choice of test depends on availability and clinical suspicion.",
+   "b": [
+    "Point‑of‑care ultrasound can rapidly confirm fluid and assess right‑heart collapse",
+    "HIV testing is recommended for all unexplained effusions in high‑prevalence areas",
+    "Tuberculin skin test or IGRA if TB is suspected; may be false‑negative in HIV",
+    "Empirical anti‑TB therapy should not be delayed while awaiting confirmatory tests",
+    "Pericardiocentesis is both diagnostic and therapeutic for large or hemodynamically significant effusions",
+    "CT pericardium is rarely needed but can define loculations or constrictive physiology"
+   ],
    "t": [
     {
-     "a": "Ultrasound",
-     "b": "Is there a fluid collection or obstruction? Positive: anechoic fluid or dilated loops guide drainage or decompression."
+     "a": "Echocardiography (bedside)",
+     "b": "Right atrial collapse during diastole is highly specific for tamponade; septal bounce may be seen"
     },
     {
-     "a": "CT scan",
-     "b": "What is the extent of tissue damage? Positive: shows perforation, mass effect, or abscess; if unavailable, use plain X‑ray and clinical exam."
+     "a": "ECG",
+     "b": "Electrical alternans indicates large swinging effusion; low voltage suggests significant fluid"
     },
     {
-     "a": "CBC with differential",
-     "b": "Is infection or anemia present? Elevated WBC supports infection; low Hb may require transfusion before surgery."
+     "a": "Chest X‑ray",
+     "b": "Water‑bottle sign indicates moderate to large effusion; may be obscured by pleural effusion"
     },
     {
-     "a": "Serum electrolytes",
-     "b": "Are metabolic derangements present? Correct abnormalities before anesthesia."
+     "a": "Blood tests (CRP, ESR, HIV, TB PCR)",
+     "b": "Elevated ESR/CRP suggests TB or malignancy; HIV test is essential in low‑resource settings"
+    },
+    {
+     "a": "Pericardial fluid analysis (if drained)",
+     "b": "High adenosine deaminase (>40 U/L) strongly suggests tuberculous pericarditis; lymphocytic predominance"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Failure to intervene promptly can lead to organ loss, sepsis, or death. Post‑operative complications include bleeding, infection, and organ dysfunction.",
+   "h": "Differential diagnosis",
+   "p": "Pericardial effusion is an abnormal fluid accumulation in the pericardial space. In low-resource settings, the most common causes are tuberculous pericarditis, malignancy, and idiopathic or uremic origins. Distinguishing the etiology is critical for guiding specific therapy and preventing progression to tamponade.",
    "b": [
-    "Uncontrolled pain or tachycardia after surgery → possible bleed",
-    "Persistent fever → wound infection or intra‑abdominal abscess",
-    "Neurological decline after neurosurgery → raised intracranial pressure"
+    "Tuberculous pericarditis: Most common cause in endemic regions; insidious onset, fever, and basal crackles.",
+    "Malignancy-related effusion: Lung or breast cancer metastases; often insidious, weight loss, and night sweats.",
+    "Uremic pericarditis: Occurs in advanced chronic kidney disease; uremic pericardial friction rub may be present.",
+    "Idiopathic or viral etiology: Subacute presentation, often self-limited, with pleuritic chest pain.",
+    "Post-cardiac injury syndrome: Occurs weeks after myocardial infarction or cardiac surgery; fever and diffuse pericardial effusion.",
+    "Connective tissue disease: Systemic lupus erythematosus or rheumatoid arthritis; often with other systemic features."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography (subxiphoid view)",
+     "b": "Confirms effusion presence; right atrial collapse in diastole indicates cardiac tamponade physiology."
+    },
+    {
+     "a": "Pericardial fluid analysis (exudate vs transudate)",
+     "b": "Exudative fluid (high protein, lymphocytic) suggests tuberculosis or malignancy; transudative suggests uremia or heart failure."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "First treat the underlying cause (e.g., antibiotics for infection) then perform the operation. Peri‑operative care includes fluid resuscitation, analgesia, and monitoring.",
+   "h": "Severity and staging",
+   "p": "Severity is determined by hemodynamic compromise and fluid characteristics. Cardiac tamponade is the life-threatening complication requiring urgent intervention. Constrictive pericarditis represents a chronic, fibrotic stage distinct from acute effusion.",
    "b": [
-    "Broad‑spectrum antibiotics for contaminated cases",
-    "IV crystalloids to maintain perfusion",
-    "Analgesics (opioids, NSAIDs) for pain control",
-    "Avoid anticoagulants when bleeding risk is high"
+    "Echocardiographic signs of tamponade: Right atrial and right ventricular diastolic collapse,ersus plethoric inferior vena cava.",
+    "Hypotension and jugular venous distension: Clinical correlates of elevated intrapericardial pressure.",
+    "Pericardial fluid protein >30 g/L: Suggests exudate, raising suspicion for tuberculosis or malignancy.",
+    "Clinical staging: New York Heart Association (NYHA) class III/IV symptoms indicate severe hemodynamic compromise.",
+    "Constrictive pericarditis: Late stage featuring thickened, calcified pericardium; restrictive filling pattern on echocardiography.",
+    "Uremic pericarditis: Uremic serum creatinine >500 µmol/L; pericardial rub pathognomonic in uremic patients."
+   ],
+   "t": [
+    {
+     "a": "Electrocardiography (low voltage, electrical alternans)",
+     "b": "Low voltage QRS complexes suggest large effusion; electrical alternans indicates swinging heart from large effusion."
+    },
+    {
+     "a": "Chest X-ray (enlarged cardiac silhouette)",
+     "b": "Water-bottle appearance; confirms global cardiomegaly from effusion."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Post‑operative review checks wound healing, functional recovery, and need for adjuvant therapy (e.g., chemotherapy). Prevent recurrence with lifestyle changes, vaccination, or prophylactic surgery when indicated.",
+   "h": "Management, step by step",
+   "p": "Management depends on etiology, hemodynamic stability, and availability of resources. The goal is to relieve tamponade physiology, drain the effusion, and treat the underlying cause. In low-resource settings, expedited diagnosis and timely referral are paramount.",
    "b": [
-    "Schedule wound check within 48 h",
-    "Educate on signs of infection",
-    "Plan physiotherapy for functional recovery"
+    "Pericardiocentesis: Immediate bedside drainage for hemodynamic instability; ultrasound-guided preferred to avoid coronary artery injury.",
+    "Surgical pericardial window (subxiphoid): Indicated for recurrent effusions, loculated collections, or persistent effusion after initial drainage; creates communication with pleural space.",
+    "Anti-tuberculous therapy: First-line for tuberculous pericarditis; includes isoniazid, rifampicin, pyrazinamide, and ethambutol for 6 months.",
+    "Pericorticoid steroids: Adjunctive in tuberculous pericarditis to reduce inflammation and constriction risk; dose tapering guided by clinical response.",
+    "Uremia management: Dialysis or kidney transplantation for end-stage renal disease causing uremic pericarditis.",
+    "Antineoplastic therapy or radiotherapy: Indicated for malignancy-related effusion; may be combined with repeat pericardiocentesis."
+   ],
+   "t": [
+    {
+     "a": "Pericardial fluid cytology",
+     "b": "Identifies malignant cells; positive result guides oncological management and prognosis."
+    },
+    {
+     "a": "Tuberculin skin test or IGRA",
+     "b": "Supports diagnosis of tuberculous pericarditis in endemic areas; positive result in symptomatic patient strongly suggests etiology."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Non‑operative conditions can mimic surgical emergencies.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management targets the underlying etiology, most commonly tuberculous pericarditis or uremia. Adjunctive corticosteroids modulate inflammation. No drugs directly dissolve pericardial fluid; all therapy addresses cause or prevents constriction.",
    "b": [
-    "Appendicitis vs. mesenteric adenitis",
-    "Testicular torsion vs. epididymitis",
-    "Bowel obstruction vs. paralytic ileus"
+    "Isoniazid: Prokaryotic protein synthesis inhibitor; bactericidal for actively dividing Mycobacterium tuberculosis; hepatotoxic; monitor LFTs.",
+    "Rifampicin: Induces hepatic cytochrome P450 enzymes; potent bactericidal agent; key drug for tuberculosis regimens; orange discoloration of body fluids.",
+    "Pyrazinamide: Accumulates in acidic environments (intracellular phagolysosome); sterilizes persisting organisms; hepatotoxic; monitor LFTs.",
+    "Ethambutol: Inhibits arabinogalactan synthesis in mycobacterial cell wall; optic neuritis and color blindness adverse effects; visual acuity monitoring required.",
+    "Prednisone: Glucocorticoid; suppresses inflammation and fibroblast proliferation; reduces risk of constrictive pericarditis in TB; taper over 4-6 weeks.",
+    "Dialysis: Not a drug; removes urea and toxins; indicated when uremic pericarditis refractory to medical management or with severe symptoms."
+   ],
+   "t": [
+    {
+     "a": "Drug interaction: Rifampicin reduces efficacy of oral contraceptives and antiretrovirals.",
+     "b": "Co-administration requires dose adjustment or alternative contraceptive method."
+    },
+    {
+     "a": "Adverse effect monitoring: Baseline and monthly LFTs for isoniazid, rifampicin, pyrazinamide; visual acuity for ethambut",
+     "b": "Early detection of toxicity allows regimen modification before irreversible damage."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal, leading to delayed surgery.",
+   "h": "Complications and red flags",
+   "p": "Surgical management of pericardial effusion carries risks of bleeding, infection, and damage to surrounding organs. Recognizing red flags like severe chest pain or shock is critical for immediate intervention.",
    "b": [
-    "Normal white count in early sepsis",
-    "Ultrasound may miss small perforations",
-    "CT contrast contraindicated in renal failure may limit detection"
+    "Bleeding into the pericardial space can rapidly worsen tamponade and requires urgent re-exploration.",
+    "Infection of the pericardium (purulent pericarditis) may lead to abscess formation and systemic sepsis.",
+    "Pneumothorax is a risk during subxiphoid access, potentially causing respiratory distress.",
+    "Damage to the phrenic nerve can cause hoarseness or diaphragmatic paralysis.",
+    "Cardiac arrhythmias may occur due to direct irritation of the heart during surgery.",
+    "Recurrent effusion or constriction can develop if the procedure is incomplete."
+   ],
+   "t": [
+    {
+     "a": "Cardiac tamponade signs",
+     "b": "Distended neck veins with hypotension and muffled heart sounds indicate impending cardiac arrest."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Low voltage and electrical alternans suggest a large pericardial effusion causing cardiac swings."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Certain patient populations require careful consideration of surgical risks and benefits. Pregnancy, neonates, and those with chronic conditions like HIV or renal failure have unique management needs.",
+   "b": [
+    "Pregnant women with tamponade need urgent pericardiocentesis or subxiphoid window due to fetal risks.",
+    "Neonates with congenital heart defects may require pericardial window for recurrent effusions.",
+    "Patients with HIV are at higher risk for opportunistic infections post-surgery.",
+    "Renal failure patients may have coagulopathy, increasing bleeding risk during surgery.",
+    "Older adults have slower recovery and higher complication rates from cardiac surgery.",
+    "Children require smaller instruments and careful monitoring of fluid balance."
+   ],
+   "t": [
+    {
+     "a": "Pericardiocentesis",
+     "b": "A diagnostic and therapeutic needle aspiration used for acute, life-threatening effusions."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Used to guide pericardiocentesis and assess the size and hemodynamic impact of the effusion."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on treating the underlying cause of the effusion. Follow-up involves monitoring for recurrence and managing chronic conditions to improve long-term outcomes.",
+   "b": [
+    "Treating the underlying cause, such as infection or malignancy, prevents recurrence.",
+    "Regular echocardiography is essential for monitoring patients with known effusions.",
+    "Vaccination against influenza and pneumonia reduces the risk of infectious pericarditis.",
+    "Anticoagulation may be needed for patients with atrial fibrillation and effusion.",
+    "Prognosis depends on the underlying cause and the timeliness of intervention.",
+    "Chronic constriction requires complete pericardiectomy for definitive treatment and symptom relief."
+   ],
+   "t": [
+    {
+     "a": "NYHA Functional Class",
+     "b": "Class III/IV symptoms indicate severe cardiac impairment and the need for surgical intervention."
+    },
+    {
+     "a": "Pericardial constriction",
+     "b": "A chronic condition where thickened pericardium restricts heart filling and requires surgery."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain with rigidity",
-  "Acute loss of vision or speech",
-  "Uncontrolled bleeding or shock"
+  "Beckwith-Davies sign (tachycardia with hypotension, distended neck veins, muffled heart sounds) indicating cardiac tamponade",
+  "Fever, purulent drainage, or increasing chest pain after pericardial intervention suggesting infection",
+  "Sudden dyspnea or hypotension suggesting effusion recurrence or hemodynamic collapse"
  ],
  "faq": [
   {
-   "q": "When is surgery preferred over medical therapy?",
-   "a": "When the disease causes irreversible structural damage, threatens organ function, or cannot be controlled by drugs alone."
+   "q": "What is the typical hospital stay after a pericardial window?",
+   "a": "5 to 7 days depending on drainage and hemodynamic stability"
   },
   {
-   "q": "What if essential imaging is unavailable?",
-   "a": "Rely on focused physical exam, bedside ultrasound, and clinical judgment; consider transfer if safe."
+   "q": "Can pericardial effusion recur after surgical intervention?",
+   "a": "Yes, recurrence is possible; long-term follow-up with echocardiography is required"
   },
   {
-   "q": "How to reduce surgical risk in low‑resource hospitals?",
-   "a": "Optimize hydration, treat anemia, use prophylactic antibiotics, and employ simple, well‑trained techniques."
+   "q": "Is pericardial window surgery painful?",
+   "a": "Post-operative discomfort is managed with analgesics; pain typically resolves within 1-2 weeks"
   }
  ],
  "exam": [
-  "Explain how you would decide between medical versus surgical management for a patient with an abdominal abscess.",
-  "List the key investigations needed before operating on suspected testicular torsion and why each is important.",
-  "Describe the postoperative monitoring priorities after a neurosurgical shunt placement."
+  "How does pericardial window surgery differ from pericardiocentesis? — Pericardial window creates a permanent drainage site in the subxiphoid region under direct vision, allowing continuous effusion evacuation, whereas pericardiocentesis is a needle-based temporary drainage with higher re-accumulation risk",
+  "What are the indications for complete pericardiectomy? — Definitive treatment for chronic constrictive pericarditis with marked symptoms (NYHA class III/IV) when medical management fails",
+  "Why is echocardiography essential before pericardial intervention? — To assess effusion size, hemodynamic compromise, and guide safe needle or surgical approach",
+  "What distinguishes cardiac tamponade from simple pericardial effusion? — Tamponade involves hemodynamic compromise (hypotension, jugular venous distension, muffled heart sounds) due to rapid pressure rise, whereas effusion may be asymptomatic if gradual",
+  "Which sign indicates impending hemodynamic collapse in a patient with pericardial effusion? — Beckwith-Davies sign (tachycardia, hypotension, distended neck veins, muffled heart sounds) or electrical alternans on ECG",
+  "What are the specific risks of a subxiphoid pericardial window? — Pneumothorax, bleeding, injury to the diaphragm or internal mammary vessels, and infection",
+  "When is a pericardial window preferred over medical management alone? — For recurrent effusions, loculated effusions, purulent pericarditis, or when diagnosis is uncertain requiring biopsy",
+  "How is post-procedure drainage managed after pericardial window? — Output is monitored; output less than 30 mL/24 hours typically indicates successful drainage and can precede discharge",
+  "What postoperative monitoring is critical after pericardial window surgery? — Continuous cardiac monitoring for arrhythmias, vital signs for hemodynamic stability, and wound assessment for infection"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive man presents with low-grade fever and dyspnoea. JVP is elevated and muffled heart sounds are heard. What is the most likely diagnosis?",
+   "o": [
+    "Acute myocardial infarction",
+    "Viral pericarditis",
+    "Cardiac tamponade",
+    "Constrictive pericarditis",
+    "Atrial septal defect"
+   ],
+   "a": 2,
+   "e": "Cardiac tamponade is suggested by elevated JVP and muffled heart sounds (Beck's triad). Pericarditis typically has a pericardial friction rub. Myocardial infarction typically has troponin rise and ECG changes."
+  },
+  {
+   "q": "A patient with known tuberculosis presents with progressive dyspnoea. Echocardiography shows a large pericardial effusion withers. Which finding confirms cardiac tamponade?",
+   "o": [
+    "Pulsus paradoxus > 10 mmHg",
+    "Clear lung fields on auscultation",
+    "Blood pressure > 140/90 mmHg",
+    "Oxygen saturation 98% on room air",
+    "Widening of QRS complex on ECG"
+   ],
+   "a": 0,
+   "e": "Pulsus paradoxus > 10 mmHg is a classic sign of cardiac tamponade, representing exaggerated inspiratory drop in blood pressure. Clear lung fields may be present; hypoxia suggests decompensation."
+  },
+  {
+   "q": "In a patient with suspected pericardial effusion undergoing echocardiography, which finding is most suggestive of loculated effusion requiring surgical intervention?",
+   "o": [
+    "Anterior echo-free space > 20 mm",
+    "Diffuse echo-free space around the entire heart",
+    "Right atrial collapse during inspiration",
+    "Left ventricular diastolic collapse",
+    "Right ventricular diastolic collapse"
+   ],
+   "a": 4,
+   "e": "Right ventricular diastolic collapse is a specific sign of significant intrapericardial pressure and is often associated with loculated effusions. Left ventricular collapse is also seen but RV collapse is highly specific."
+  },
+  {
+   "q": "A patient presents with fever, chest pain relieved by sitting forward, and pericardial rub. Which investigation is the gold standard for confirming pericardial effusion?",
+   "o": [
+    "Chest X-ray",
+    "12-lead ECG",
+    "Transthoracic echocardiography",
+    "Cardiac MRI",
+    "Blood cultures"
+   ],
+   "a": 2,
+   "e": "Transthoracic echocardiography is the gold standard for detecting and characterizing pericardial effusion. ECG may show diffuse ST elevation in pericarditis but cannot confirm effusion."
+  },
+  {
+   "q": "A patient with suspected purulent pericarditis is being prepared for surgical intervention. Which procedure is most appropriate?",
+   "o": [
+    "Percutaneous pericardiocentesis alone",
+    "Subxiphoid pericardial window",
+    "Medical management with NSAIDs only",
+    "Coronary artery bypass grafting",
+    "Permanent pacemaker insertion"
+   ],
+   "a": 1,
+   "e": "Subxiphoid pericardial window is indicated for purulent pericarditis, loculated effusions, or recurrent effusions. Percutaneous drainage may be insufficient for thick purulent material."
+  },
+  {
+   "q": "A patient presents with unexplained dyspnoea and a pericardial effusion. Which finding on physical examination suggests the effusion is causing hemodynamic compromise?",
+   "o": [
+    "Tachycardia with narrow pulse pressure",
+    "Basilar crackles on lung auscultation",
+    "Peripheral edema without ascites",
+    "Early diastolic murmur at the apex",
+    "Systolic ejection click at the base"
+   ],
+   "a": 0,
+   "e": "Tachycardia with narrow pulse pressure reflects compensatory mechanisms and reduced cardiac output in cardiac tamponade. Basilar crackles suggest pulmonary edema, not typical for isolated effusion."
+  },
+  {
+   "q": "A 35-year-old man with HIV presents with progressive dyspnea, distended neck veins, and muffled heart sounds. Echocardiography shows a large pericardial effusion. What is the most appropriate next step in management?",
+   "o": [
+    "Administer diuretics",
+    "Perform pericardiocentesis",
+    "Insert a subxiphoid pericardial window",
+    "Start high-dose corticosteroids",
+    "Refer for urgent cardiac surgery"
+   ],
+   "a": 2,
+   "e": "A subxiphoid pericardial window is the preferred initial intervention for a large, symptomatic effusion with tamponade physiology, as it provides immediate drainage and allows for definitive treatment of recurrent or loculated effusions. Diuretics are contraindicated. Pericardiocentesis is a temporary measure."
+  },
+  {
+   "q": "A 50-year-old woman with a history of tuberculosis presents with progressive abdominal swelling and ascites. Physical exam reveals Kussmaul's sign and a pericardial knock. What is the definitive surgical treatment?",
+   "o": [
+    "Pericardiocentesis",
+    "Pericardial window",
+    "Complete pericardiectomy",
+    "Coronary artery bypass grafting",
+    "Valve replacement"
+   ],
+   "a": 2,
+   "e": "Complete pericardiectomy is the definitive treatment for established chronic constrictive pericarditis, which is characterized by the clinical triad of ascites, Kussmaul's sign, and a pericardial knock. Pericardiocentesis and a window are for acute or recurrent effusions."
+  },
+  {
+   "q": "A 12-year-old boy with a history of recurrent pericarditis presents with a small, loculated effusion that is not responding to medical therapy. What is the most appropriate surgical intervention?",
+   "o": [
+    "Pericardiocentesis",
+    "Pericardial window",
+    "Complete pericardiectomy",
+    "Open heart surgery",
+    "Valve replacement"
+   ],
+   "a": 1,
+   "e": "A pericardial window is indicated for recurrent or loculated effusions in children, as it provides a controlled drainage site and prevents recurrence. Complete pericardiectomy is not routinely performed in children due to the risk of complications."
+  },
+  {
+   "q": "A 40-year-old man with a history of a recent myocardial infarction develops a large pericardial effusion with pulsus paradoxus. What is the most critical immediate management step?",
+   "o": [
+    "Administer IV diuretics",
+    "Perform a pericardiocentesis",
+    "Insert a subxiphoid pericardial window",
+    "Start high-dose corticosteroids",
+    "Refer for urgent cardiac surgery"
+   ],
+   "a": 1,
+   "e": "Pericardiocentesis is the most critical immediate step for cardiac tamponade, which is defined by pulsus paradoxus and hemodynamic compromise. It provides rapid decompression of the pericardial space. A window is a definitive procedure, not an emergency intervention."
+  },
+  {
+   "q": "A 55-year-old woman with a history of rheumatic fever presents with progressive dyspnea and fatigue. Echocardiography shows a thickened, calcified pericardium. What is the most likely diagnosis?",
+   "o": [
+    "Acute pericarditis",
+    "Chronic constrictive pericarditis",
+    "Pericardial effusion",
+    "Myocardial infarction",
+    "Cardiac tamponade"
+   ],
+   "a": 1,
+   "e": "Chronic constrictive pericarditis is the correct diagnosis, characterized by a thickened, calcified pericardium. This is a sequela of chronic inflammation, such as from rheumatic fever, and leads to restrictive physiology. The other options are acute or less specific findings."
+  },
+  {
+   "q": "Which of the following is a specific complication of a subxiphoid pericardial window procedure?",
+   "o": [
+    "Anastomotic leak",
+    "Pneumothorax",
+    "Intra-abdominal abscess",
+    "Bowel obstruction",
+    "Deep vein thrombosis"
+   ],
+   "a": 1,
+   "e": "Pneumothorax is a specific complication of a subxiphoid pericardial window, as the procedure involves entering the pleural space. The other options are not directly associated with this procedure."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has a recurrent large pericardial effusion. Name one surgical intervention and one indication for it.",
+   "marks": 5,
+   "answer": "Subxiphoid pericardial window (pericardiotomy). Indications include recurrent or loculated effusion, need for diagnostic biopsy, or purulent pericarditis. It drains fluid into the peritoneal cavity and allows tissue sampling."
+  },
+  {
+   "q": "A patient has chronic constrictive pericarditis with NYHA class IV symptoms. What is the definitive surgical treatment?",
+   "marks": 5,
+   "answer": "Complete pericardiectomy. It removes the fibrotic pericardium to relieve ventricular constriction and is reserved for established chronic constrictive pericarditis with marked symptoms."
+  },
+  {
+   "q": "List three complications of subxiphoid pericardial window creation.",
+   "marks": 5,
+   "answer": "Bleeding, infection, pneumothorax, injury to the heart or phrenic nerve, recurrent effusion, and clot blocking the drain."
+  },
+  {
+   "q": "Describe how a subxiphoid pericardial window drains pericardial fluid.",
+   "marks": 5,
+   "answer": "An incision is made below the xiphoid process, a window is created in the pericardium, and fluid passes into the peritoneal cavity where it is absorbed; a drain may be left temporarily."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss surgical management of pericardial disease, including indications, technique, complications and alternatives.",
+   "marks": 20,
+   "answer": "**Indications 5 marks** Subxiphoid pericardial window is used for recurrent or loculated pericardial effusions, when diagnostic pericardial biopsy is needed, or for purulent pericarditis. Complete pericardiectomy is the definitive treatment for established chronic constrictive pericarditis with marked symptoms, such as NYHA class III or IV heart failure. **Mechanism and technique 5 marks** A pericardial window creates an opening so pericardial fluid drains into the peritoneal cavity and is absorbed. A subxiphoid approach uses an incision below the xiphoid process. Pericardiectomy removes a large portion or all of the fibrotic pericardium, relieving constriction of the heart. **Features prompting referral 5 marks** Recurrent fluid accumulation after drainage, loculated collections, suspected tuberculosis or malignancy, purulent pericarditis, and severe disabling constrictive physiology with poor quality of life despite medical care. **Investigations 5 marks** Echocardiography to quantify effusion and assess tamponade, electrocardiography, chest imaging, and pericardial fluid analysis including culture and cytology when infection or malignancy is suspected. **Complications 5 marks** Bleeding, infection, pneumothorax, injury to the heart or phrenic nerve, drain blockage by clot, recurrent effusion, and, after pericardiectomy, bleeding or low cardiac output syndrome."
+  }
  ],
  "related": [
-  "Anesthesia",
-  "Infection control",
-  "Trauma care",
-  "Oncology surgery",
-  "Neurosurgery",
-  "Urology",
-  "Obstetric surgery",
-  "Pediatric surgery"
+  "Pericardial effusion",
+  "Cardiac tamponade",
+  "Constrictive pericarditis",
+  "Echocardiography",
+  "Subxiphoid approach",
+  "Cardiac surgery"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "b": [
-     "Key history questions should focus on the nature of the pathology requiring intervention: onset, duration, character of pain, associated symptoms (fever, weight loss, altered bowel habit, urinary symptoms), previous similar episodes, and relevant past medical/surgical history.",
-     "Inquire about functional status and impact of symptoms on daily life, which can inform urgency and patient preference for intervention.",
-     "Ask about prior investigations and treatments, including any previous surgical procedures or medical management for the current issue.",
-     "Specifically probe for red flag symptoms that might indicate immediate surgical need or high operative risk (e.g., haemoptysis, severe haematuria, signs of sepsis, acute neurological deficit).",
-     "Explore patient's understanding of their condition and expectations regarding surgical intervention, including potential risks and benefits."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Observe for gross asymmetry, swelling, scars, skin changes (erythema, lesions), distension, or visible masses. A positive result is any abnormality noted. Bedside tests cannot quantify the extent or nature of internal pathology."
-     },
-     {
-      "a": "Palpation",
-      "b": "Systematically palpate the affected area for tenderness, masses, temperature changes, crepitus, or pulsatility. A positive result is localized tenderness, a palpable mass, or increased local temperature. Bedside tests cannot determine the exact nature (e.g., solid vs. cystic) or origin of a mass."
-     },
-     {
-      "a": "Percussion",
-      "b": "Assess for dullness (suggesting fluid or solid mass) or resonance (suggesting air-filled viscus or normal tissue). For ascites, assess for shifting dullness. A positive result is localized dullness or loss of resonance. Bedside tests cannot differentiate between different types of fluid or solid lesions."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Listen for bowel sounds (normal, hyperactive, hypoactive, absent), bruits, or friction rubs. Absent bowel sounds may indicate ileus or peritonitis. A positive result is abnormal bowel sounds or presence of a bruit. Bedside tests cannot determine the cause of absent bowel sounds (e.g., mechanical obstruction vs. ileus)."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "t": [
-     {
-      "a": "Complete Blood Count (CBC)",
-      "b": "Assesses for anaemia (haemoglobin), infection (white cell count), and platelet count. High white cell count (>11 x 10^9/L) suggests inflammation or infection. Low haemoglobin may indicate chronic blood loss or haemodilution. Platelet count is crucial for coagulation assessment."
-     },
-     {
-      "a": "Urea and Electrolytes (U&Es)",
-      "b": "Evaluates renal function (urea, creatinine) and electrolyte balance (sodium, potassium, chloride, bicarbonate). Elevated urea/creatinine indicates renal impairment, which can affect drug clearance and fluid management. Electrolyte derangements require correction pre-operatively."
-     },
-     {
-      "a": "Coagulation Profile (PT/INR, APTT)",
-      "b": "Measures clotting time and intrinsic/extrinsic pathway function. Elevated INR (>1.5) or prolonged APTT (>1.5 times control) indicates coagulopathy requiring correction before surgery. Essential for assessing bleeding risk."
-     },
-     {
-      "a": "Blood Group and Crossmatch",
-      "b": "Identifies patient's blood group and screens for antibodies to prevent transfusion reactions. Essential for elective and emergency surgery where blood loss is anticipated. Crossmatching ensures compatible blood is available."
-     },
-     {
-      "a": "Imaging (Ultrasound, CT, MRI)",
-      "b": "Confirms diagnosis, delineates pathology extent, assesses surrounding structures, and guides surgical approach. Ultrasound is good for superficial structures, gallstones, and fluid collections. CT is excellent for abdominal/thoracic pathology, trauma, and staging. MRI provides detailed soft tissue contrast. Findings li"
-     },
-     {
-      "a": "Plain X-rays",
-      "b": "Useful for detecting foreign bodies, fractures, bowel obstruction (air-fluid levels), or calcifications. Presence of multiple air-fluid levels in dilated loops suggests mechanical obstruction. Free air under the diaphragm indicates perforation."
-     },
-     {
-      "a": "Endoscopy (Gastroscopy, Colonoscopy)",
-      "b": "Direct visualization of mucosal surfaces to diagnose and biopsy lesions (ulcers, polyps, tumours). Allows for therapeutic interventions like polypectomy or haemostasis. Biopsy results are definitive for malignancy or specific inflammatory conditions."
-     },
-     {
-      "a": "What to do when tests are unavailable",
-      "b": "Rely more heavily on clinical assessment and bedside tests. Use empirical management based on likely diagnosis and local protocols. Prioritize essential tests like CBC and U&Es if basic equipment is available. Consider referral to a higher-resource centre if definitive diagnosis or management is impossible."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "b": [
-     "Diagnosis is often a composite of clinical presentation, physical examination findings, and investigation results, confirming a specific pathological process requiring intervention.",
-     "Severity staging systems (e.g., TNM for cancer, ASA for operative risk, Evans index for hydrocephalus) are crucial for prognostication and guiding treatment intensity.",
-     "In low-resource settings, staging may be adapted based on available diagnostic tools; for example, clinical assessment of tumour extent or presence of ascites might substitute for advanced imaging.",
-     "The indication for surgery is based on the severity and nature of the pathology: acute obstruction, uncontrolled infection, progressive malignancy, irreparable trauma, or symptomatic congenital anomalies.",
-     "Operative risk assessment (e.g., ASA physical status) is vital. Patients with multiple comorbidities or extreme age may require more conservative management or staged procedures.",
-     "For conditions like appendicitis, diagnosis is primarily clinical, with imaging used to confirm or exclude, and severity often dictated by time to presentation (e.g., perforated vs. uncomplicated)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Acute Appendicitis vs. Ovarian Torsion",
-      "b": "Appendicitis: typically periumbilical pain migrating to RLQ, anorexia, nausea, RLQ tenderness. Ovarian Torsion: sudden onset severe unilateral lower abdominal pain, often with nausea/vomiting, may have adnexal tenderness. Both can present with fever. Ultrasound is key to differentiate."
-     },
-     {
-      "a": "Bowel Obstruction vs. Mesenteric Ischaemia",
-      "b": "Obstruction: colicky pain, distension, vomiting, constipation, high-pitched bowel sounds initially, later absent. Ischaemia: severe, disproportionate pain, often with bloody diarrhoea, peritonitis may develop late. CT abdomen with IV contrast is crucial for diagnosis."
-     },
-     {
-      "a": "Peptic Ulcer Disease (PUD) vs. Gastric Cancer",
-      "b": "PUD: epigastric pain, often related to meals, relieved by antacids. Cancer: persistent pain, early satiety, weight loss, palpable mass, anaemia. Endoscopy with biopsy is definitive for differentiating."
-     },
-     {
-      "a": "Renal Colic vs. Ectopic Pregnancy",
-      "b": "Renal Colic: severe flank pain radiating to groin, haematuria, nausea/vomiting. Ectopic Pregnancy: amenorrhoea, vaginal bleeding, unilateral lower abdominal pain, adnexal mass, shock in rupture. Urine pregnancy test and ultrasound are essential."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "b": [
-     "**Initial Stabilization (First Things First):** Prioritize airway, breathing, and circulation (ABCs). For unstable patients, this includes securing an airway, providing oxygen, and establishing intravenous access for fluid resuscitation with crystalloids to maintain perfusion and correct hypovolemia.",
-     "**Infection Control:** Initiate broad-spectrum antibiotics empirically for suspected infections or contaminated cases (e.g., perforated viscus, abscess) after obtaining cultures if possible. The choice of antibiotics should cover likely pathogens in the local context.",
-     "**Definitive Surgical Treatment:** Once the patient is stabilized, proceed with the indicated surgical intervention. This may involve open surgery, minimally invasive techniques (laparoscopy, endoscopy), or interventional radiology, depending on the pathology and available resources.",
-     "**Post-operative Monitoring:** Closely monitor vital signs, pain levels, urine output, wound site, and drain output. Assess for signs of complications such as bleeding, infection, or organ dysfunction. Regular clinical assessment is crucial.",
-     "**Nutritional Support:** Initiate appropriate nutritional support, especially for patients undergoing major surgery or those with pre-existing malnutrition. This may involve oral intake, enteral feeding, or parenteral nutrition.",
-     "**When to Escalate or Refer:** Escalate care if there is clinical deterioration (e.g., persistent hypotension, worsening pain, signs of sepsis), new neurological deficits, or failure to improve post-operatively. Refer to higher-level facilities for complex cases requiring specialized surgical expertise or intensive care not available locally."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "b": [
-     "**Opioids (e.g., Morphine):** Common adverse effects include respiratory depression, sedation, nausea, vomiting, constipation, and pruritus. Action: Monitor respiratory rate and oxygen saturation closely. Administer antiemetics for nausea. Prescribe laxatives for constipation. Naloxone can reverse severe respiratory depression.",
-     "**Non-Steroidal Anti-Inflammatory Drugs (NSAIDs):** Risks include gastrointestinal bleeding, renal impairment, and cardiovascular events. Action: Use cautiously in patients with a history of peptic ulcer disease, renal dysfunction, or cardiovascular disease. Administer with food or proton pump inhibitors to reduce GI side effects. Monitor renal function.",
-     "**Broad-spectrum Antibiotics:** Can cause allergic reactions, gastrointestinal upset (diarrhea, C. difficile infection), and renal or hepatic toxicity depending on the agent. Action: Assess for allergies before administration. Monitor for adverse effects and adjust antibiotics based on culture results and clinical response. Probiotics may be considered to prevent C. difficile.",
-     "**Local Anesthetics:** Systemic toxicity (CNS and cardiovascular effects) can occur with overdose or intravascular injection. Action: Adhere to maximum recommended doses. Aspirate before injection to avoid intravascular administration. Monitor for signs of toxicity (e.g., perioral numbness, tinnitus, seizures, bradycardia)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "**Hemorrhage:** Signs include persistent tachycardia, hypotension, decreased urine output, expanding hematoma, or excessive drain output. Action: Immediately assess for source, resuscitate with fluids/blood products, and prepare for re-exploration.",
-     "**Infection (Surgical Site Infection, Sepsis):** Presents with fever, localized pain, redness, swelling, purulent discharge, or systemic signs of sepsis (hypotension, altered mental status). Action: Obtain cultures, initiate appropriate antibiotics, and consider wound exploration or drainage of abscesses.",
-     "**Organ Dysfunction (e.g., Renal Failure, Respiratory Failure):** Indicated by oliguria/anuria, rising creatinine, dyspnea, hypoxemia. Action: Optimize fluid balance, support organ function, and identify underlying cause (e.g., hypovolemia, nephrotoxic drugs, atelectasis).",
-     "**Anastomotic Leak/Dehiscence:** Presents with increasing abdominal pain, fever, peritonitis, or discharge of enteric contents from drains or wounds. Action: Requires urgent re-exploration and repair or diversion.",
-     "**Thromboembolic Events (DVT, PE):** Deep vein thrombosis (DVT) causes leg pain, swelling, tenderness. Pulmonary embolism (PE) causes sudden dyspnea, chest pain, hypoxemia. Action: Administer anticoagulation. Prophylaxis is crucial.",
-     "**Neurological Complications (e.g., after neurosurgery):** New or worsening neurological deficits, altered consciousness, severe headache. Action: Urgent imaging (CT/MRI) to rule out hematoma, edema, or shunt malfunction. Neurosurgical consultation for intervention."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "**HIV/AIDS:** Patients are immunocompromised, increasing risk of opportunistic infections, poor wound healing, and atypical presentations. Action: Optimize antiretroviral therapy (ART) pre-operatively. Prophylactic antibiotics may be considered. Close monitoring for infections.",
-     "**Tuberculosis (TB):** Active TB can complicate surgery, especially in abdominal or bone TB, leading to fistulas or poor healing. Action: Treat active TB pre-operatively if possible. Consider drug interactions with anti-TB medications. Surgical intervention may be delayed until TB is controlled.",
-     "**Malnutrition:** Associated with poor wound healing, increased infection risk, and prolonged recovery. Action: Optimize nutritional status pre-operatively with oral supplements, enteral, or parenteral nutrition. Post-operative nutritional support is critical.",
-     "**Pregnancy:** Surgical interventions carry risks to both mother and fetus. Anesthetic choices and positioning need modification. Action: Involve obstetricians. Minimize radiation exposure. Prioritize maternal stability. Avoid teratogenic drugs.",
-     "**Diabetes Mellitus:** Poor glycemic control increases infection risk, impairs wound healing, and can lead to cardiovascular complications. Action: Strict peri-operative glucose control. Monitor blood glucose frequently. Adjust insulin/oral hypoglycemics.",
-     "**Drugs and Herbal Remedies:** Anticoagulants (e.g., warfarin, traditional remedies) increase bleeding risk. Herbal remedies can interact with anesthetics or affect coagulation. Action: Obtain a thorough medication history. Discontinue anticoagulants pre-operatively as per guidelines. Be aware of potential interactions.",
-     "**Alcohol Abuse:** Associated with liver dysfunction, coagulopathy, withdrawal symptoms, and increased infection risk. Action: Assess liver function. Manage withdrawal symptoms (e.g., benzodiazepines). Nutritional support, especially thiamine.",
-     "**Kidney or Liver Failure:** Impairs drug metabolism and excretion, affects fluid and electrolyte balance, and increases bleeding risk. Action: Adjust drug dosages. Monitor renal/hepatic function closely. Manage fluid and electrolyte imbalances. Consider dialysis if severe renal failure.",
-     "**Age Extremes (Children, Elderly):** Children have different physiological responses to stress and drugs. Elderly patients have reduced physiological reserve, multiple comorbidities, and increased risk of delirium. Action: Tailor fluid management, drug dosages, and monitoring to age-specific needs. In the elderly, focus on pre-habilitation and early mobilization."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "**Children:** Require age-appropriate pain assessment and management. Fluid requirements are calculated based on weight. Temperature regulation is crucial. Psychological preparation for surgery is important. Specific congenital anomalies often require specialized pediatric surgical expertise.",
-     "**Pregnancy:** Elective surgery is generally deferred until after delivery. If urgent, second trimester is safest. Anesthetic agents and techniques must be chosen to minimize fetal exposure and maintain uterine blood flow. Left lateral tilt to avoid aortocaval compression. Fetal monitoring may be required.",
-     "**The Elderly:** Have reduced physiological reserve, making them more susceptible to complications like delirium, cardiac events, and pneumonia. Comprehensive pre-operative assessment to optimize comorbidities is essential. Early mobilization and aggressive pain management are key to prevent complications.",
-     "**People with HIV:** May have compromised immune systems, increasing risk of post-operative infections and delayed wound healing. Pre-operative optimization of antiretroviral therapy (ART) and prophylactic antibiotics may be considered. Careful attention to infection control measures.",
-     "**Low-Resource Settings:** May face limitations in diagnostic tools (e.g., advanced imaging), surgical equipment, blood products, and specialized personnel. Management decisions often involve balancing ideal care with available resources. Emphasis on clinical assessment, basic investigations, and pragmatic surgical approaches. Training of local staff in essential surgical skill"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "ASA physical status I‑V predicts peri‑operative risk; higher grade = higher mortality.",
-   "Hartmann procedure: resection of diseased sigmoid with end colostomy and rectal stump closure.",
-   "Testicular torsion must be operated within 6 hours to preserve >90% viability.",
-   "Renal stone ≤4 mm passes spontaneously in >80% of cases; >10 mm usually requires intervention.",
-   "Enterocutaneous fistula output: low <200 mL/day, moderate 200‑500 mL/day, high >500 mL/day – guides nutrition and surgery.",
-   "PCNL is first‑line for staghorn calculi or stones >20 mm; ESWL for 4‑10 mm stones in favorable anatomy.",
-   "Bile salt reabsorption in terminal ileum uses the apical sodium‑dependent bile acid transporter (ASBT)."
-  ],
-  "mnemonics": [
-   {
-    "n": "FAST",
-    "t": "Fever, Abdominal pain, Swelling, Tenderness – initial red‑flags for surgical abdomen."
-   },
-   {
-    "n": "ABCDE",
-    "t": "Airway, Breathing, Circulation, Disability, Exposure – peri‑operative emergency assessment."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define a surgical intervention and give two examples relevant to low‑resource hospitals.",
-    "a": "Any operative procedure to correct, remove or bypass pathology; e.g., emergency laparotomy for perforated ulcer and bedside incision and drainage of an abscess.",
-    "hot": true
-   },
-   {
-    "q": "What bedside history questions differentiate obstruction from infection as a surgical indication?",
-    "a": "Ask onset and character of pain, vomiting pattern, obstipation, fever, and systemic signs; obstruction gives colicky pain, no stool/flatus, while infection adds fever and localized tenderness.",
-    "hot": true
-   },
-   {
-    "q": "How do you elicit shifting dullness and what does a positive result indicate?",
-    "a": "Patient supine, percuss flank, then turn to side; fluid shifts to dependent side becoming dull, upper side becomes resonant – indicates free intra‑abdominal fluid."
-   },
-   {
-    "q": "Why is pethidine not a first‑line opioid for postoperative pain in renal impairment?",
-    "a": "Its metabolite normeperidine accumulates in renal failure causing neurotoxicity and seizures; safer alternatives are morphine or fentanyl."
-   },
-   {
-    "q": "A 52‑year‑old man undergoes selective vagotomy. Which cellular event in gastric mucosa is disrupted?",
-    "a": "Loss of gastrin‑mediated stimulation of parietal cell H+/K+‑ATPase reduces acid secretion.",
-    "past": true
-   },
-   {
-    "q": "Which statistical test compares pre‑ and post‑operative continuous variables in the same patients?",
-    "a": "Paired t‑test (or Wilcoxon signed‑rank if non‑parametric).",
-    "past": true
-   },
-   {
-    "q": "Initial surgical step for a child with acute tonsillitis, fever, hot‑potato voice and uvular deviation?",
-    "a": "Incision and drainage of peritonsillar abscess (needle aspiration or quinsy tonsillectomy).",
-    "past": true
-   },
-   {
-    "q": "In a premature infant with NEC stage III and perforation, what limited‑surgery alternative is used when extensive laparotomy is too risky?",
-    "a": "Peritoneal drainage via a small tube under local anaesthesia as a temporising measure.",
-    "past": true
-   },
-   {
-    "q": "After vagotomy, which intracellular signalling cascade in parietal cells is down‑regulated?",
-    "a": "The gastrin‑triggered cAMP‑PKA pathway that phosphorylates the H+/K+‑ATPase pump.",
-    "past": true
-   },
-   {
-    "q": "Which transporter in the terminal ileum is lost after ileal resection causing B12 deficiency?",
-    "a": "Cubilin‑intrinsic factor receptor complex mediates vitamin B12 uptake; ASBT mediates bile salt reabsorption.",
-    "past": true
-   },
-   {
-    "q": "What is the fundamental nature of a Hartmann procedure?",
-    "a": "It is a two‑stage operation: resection of diseased sigmoid with creation of an end colostomy and closure of the rectal stump.",
-    "past": true
-   },
-   {
-    "q": "First‑line therapy for acromegaly due to a pituitary adenoma?",
-    "a": "Transsphenoidal surgical removal of the adenoma.",
-    "past": true
-   },
-   {
-    "q": "List the primary indications for surgery in enterocutaneous fistulas.",
-    "a": "Failure of conservative management >4‑6 weeks, high output >500 mL/day, distal obstruction, sepsis, or malignancy."
-   },
-   {
-    "q": "Describe the main surgical option for end‑stage dilated cardiomyopathy.",
-    "a": "Cardiac transplantation; ventricular assist device as bridge or destination therapy when transplant unavailable."
-   },
-   {
-    "q": "What factors determine whether a renal stone will pass spontaneously or need surgery?",
-    "a": "Stone size (≤4 mm likely to pass), location (lower pole less likely), patient pain tolerance, and presence of obstruction or infection."
-   },
-   {
-    "q": "Why is rigidity considered the most specific sign of peritonitis?",
-    "a": "It reflects involuntary guarding of the abdominal wall, an objective finding less influenced by patient anxiety than voluntary guarding."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following is the most appropriate management for a 6‑mm lower pole renal stone in a patient with normal renal function?",
-    "o": [
-     "Immediate percutaneous nephrolithotomy",
-     "Extracorporeal shock‑wave lithotripsy",
-     "Observation only",
-     "Ureteroscopy with laser lithotripsy"
-    ],
-    "a": 2,
-    "e": "Stones ≤4 mm pass spontaneously; 6 mm may be observed with analgesia and hydration, reserving ESWL if it fails."
-   },
-   {
-    "q": "A patient with a perforated sigmoid diverticulum undergoes a Hartmann procedure. Which statement best describes the surgery?",
-    "o": [
-     "Primary anastomosis with protective loop ileostomy",
-     "Laparoscopic lavage only",
-     "Diverting loop colostomy without resection",
-     "Resection with end colostomy and rectal stump closure"
-    ],
-    "a": 3,
-    "e": "Hartmann’s involves resection, end colostomy, and closure of the distal stump.",
-    "past": true
-   },
-   {
-    "q": "In a low‑resource setting without CT, what is the best bedside test to confirm a large intra‑abdominal abscess requiring drainage?",
-    "o": [
-     "Ultrasound guided aspiration",
-     "Abdominal X‑ray",
-     "Serum CRP",
-     "Physical exam only"
-    ],
-    "a": 0,
-    "e": "Ultrasound can identify fluid collections and guide percutaneous drainage."
-   },
-   {
-    "q": "Which postoperative complication is most likely after a ventriculoperitoneal shunt placement?",
-    "o": [
-     "Pulmonary embolism",
-     "Deep vein thrombosis",
-     "Shunt infection",
-     "Acute renal failure"
-    ],
-    "a": 2,
-    "e": "Shunt infection is common; monitor for fever, wound redness, and CSF changes."
-   },
-   {
-    "q": "A neonate with NEC stage III develops perforation. Which surgical approach is preferred when the infant is hemodynamically unstable?",
-    "o": [
-     "Primary resection and anastomosis",
-     "Laparoscopic lavage",
-     "Total colectomy",
-     "Percutaneous peritoneal drainage"
-    ],
-    "a": 3,
-    "e": "Percutaneous peritoneal drainage provides temporary control with lower physiologic stress.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old male farmer presents with 8 hours of sudden, severe left testicular pain, nausea and a high‑riding, tender left testis. No urinary symptoms. Scrotal exam shows absent cremasteric reflex.",
-    "qs": [
-     {
-      "q": "What is the immediate management?",
-      "a": "Urgent scrotal exploration and detorsion within 6 hours; attempt orchiopexy of both testes."
-     },
-     {
-      "q": "Which bedside investigation, if available, would confirm the diagnosis before theatre?",
-      "a": "Scrotal Doppler ultrasound showing absent arterial flow."
-     },
-     {
-      "q": "What postoperative complication should be monitored for?",
-      "a": "Testicular atrophy due to ischemic injury; assess testicular size and Doppler flow at follow‑up."
-     }
-    ]
-   },
-   {
-    "v": "A 70‑year‑old woman with known diverticular disease presents with fever, left lower quadrant pain, and a palpable mass. CT unavailable; plain abdominal X‑ray shows colonic dilation. She is tachycardic and hypotensive.",
-    "qs": [
-     {
-      "q": "What is the most appropriate emergency surgical intervention?",
-      "a": "Hartmann procedure – resect the perforated segment, create end colostomy, close rectal stump."
-     },
-     {
-      "q": "Which pre‑operative investigations are essential in this setting?",
-      "a": "Baseline CBC, electrolytes, blood group and cross‑match, and bedside ultrasound to look for free fluid."
-     },
-     {
-      "q": "What key postoperative monitoring parameter predicts anastomotic leak?",
-      "a": "Serial abdominal examinations for increasing tenderness, rising temperature, and rising white cell count; also monitor drain output if placed."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing voluntary guarding with rigidity; rigidity is the most specific sign of peritonitis.",
-   "Assuming all renal stones >4 mm need immediate surgery; many 4‑10 mm stones can be managed conservatively or with ESWL.",
-   "Using pethidine as first‑line postoperative analgesic in patients with renal impairment.",
-   "Neglecting to give broad‑spectrum antibiotics for contaminated abdominal surgery, increasing infection risk.",
-   "Failing to assess ASA grade, leading to under‑estimation of peri‑operative risk.",
-   "Attempting primary anastomosis in unstable patients with perforated diverticulitis instead of Hartmann’s.",
-   "Overlooking the need for vitamin B12 supplementation after extensive ileal resection.",
-   "Not recognizing that peritoneal drainage, not laparotomy, is the preferred initial step in unstable NEC stage III infants."
-  ],
-  "exam": [
-   "Define a surgical intervention and give two examples relevant to low‑resource hospitals. — Any operative procedure to correct, remove or bypass pathology; e.g., emergency laparotomy for perforated ulcer and bedside incision and drainage of an abscess.",
-   "What bedside history questions differentiate obstruction from infection as a surgical indication? — Ask onset and character of pain, vomiting pattern, obstipation, fever, and systemic signs; obstruction gives colicky pain, no stool/flatus, while infection adds fever and localized tenderness.",
-   "How do you elicit shifting dullness and what does a positive result indicate? — Patient supine, percuss flank, then turn to side; fluid shifts to dependent side becoming dull, upper side becomes resonant – indicates free intra‑abdominal fluid.",
-   "Why is pethidine not a first‑line opioid for postoperative pain in renal impairment? — Its metabolite normeperidine accumulates in renal failure causing neurotoxicity and seizures; safer alternatives are morphine or fentanyl.",
-   "A 52‑year‑old man undergoes selective vagotomy. Which cellular event in gastric mucosa is disrupted? — Loss of gastrin‑mediated stimulation of parietal cell H+/K+‑ATPase reduces acid secretion.",
-   "Which statistical test compares pre‑ and post‑operative continuous variables in the same patients? — Paired t‑test (or Wilcoxon signed‑rank if non‑parametric).",
-   "Initial surgical step for a child with acute tonsillitis, fever, hot‑potato voice and uvular deviation? — Incision and drainage of peritonsillar abscess (needle aspiration or quinsy tonsillectomy).",
-   "In a premature infant with NEC stage III and perforation, what limited‑surgery alternative is used when extensive laparotomy is too risky? — Peritoneal drainage via a small tube under local anaesthesia as a temporising measure.",
-   "After vagotomy, which intracellular signalling cascade in parietal cells is down‑regulated? — The gastrin‑triggered cAMP‑PKA pathway that phosphorylates the H+/K+‑ATPase pump.",
-   "Which transporter in the terminal ileum is lost after ileal resection causing B12 deficiency? — Cubilin‑intrinsic factor receptor complex mediates vitamin B12 uptake; ASBT mediates bile salt reabsorption.",
-   "What is the fundamental nature of a Hartmann procedure? — It is a two‑stage operation: resection of diseased sigmoid with creation of an end colostomy and closure of the rectal stump.",
-   "First‑line therapy for acromegaly due to a pituitary adenoma? — Transsphenoidal surgical removal of the adenoma.",
-   "List the primary indications for surgery in enterocutaneous fistulas. — Failure of conservative management >4‑6 weeks, high output >500 mL/day, distal obstruction, sepsis, or malignancy.",
-   "Describe the main surgical option for end‑stage dilated cardiomyopathy. — Cardiac transplantation; ventricular assist device as bridge or destination therapy when transplant unavailable."
-  ],
-  "model": "gemini-2.5-flash-lite",
-  "generatedAt": "2026-11-13",
-  "checked": "2026-11-13",
-  "trimmed": 5
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

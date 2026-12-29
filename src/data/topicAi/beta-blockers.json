@@ -1,512 +1,467 @@
 {
  "medical": true,
+ "clinicalScope": "Beta blockers for hypertension, angina, heart failure and arrhythmias in adult patients",
+ "title": "Beta Blockers in Medicine",
  "subject": "Pharmacology",
- "summary": "Beta‑blockers block β‑adrenergic receptors, reducing heart rate, contractility and renin release. They are cornerstone therapy for hypertension, angina, heart failure and arrhythmias, but must be used cautiously in asthma, COPD and severe heart failure.",
+ "summary": "Plain language: Beta blockers are medicines that slow the heart and lower blood pressure. Technical: They block beta-adrenergic receptors, reducing heart rate, contractility, and renin release as cornerstone therapy for hypertension, angina, heart failure with reduced ejection fraction, and arrhythmias.",
  "aka": [
-  "β‑blockers",
-  "β‑adrenergic antagonists"
+  "Beta-adrenergic blocking agents"
+ ],
+ "glance": [
+  {
+   "a": "Mechanism",
+   "b": "Block beta receptors, lower heart rate and BP"
+  },
+  {
+   "a": "Key uses",
+   "b": "Hypertension, angina, heart failure, arrhythmias"
+  },
+  {
+   "a": "Major risk",
+   "b": "Bronchospasm in asthmatics"
+  },
+  {
+   "a": "Monitoring",
+   "b": "Heart rate, BP, EF, renal function"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Beta‑blockers are drugs that competitively inhibit β‑adrenergic receptors. They are classified as cardioselective (β1) or non‑selective (β1/β2). Diagnosis of need for therapy is based on clinical indications such as hypertension, angina, heart failure or arrhythmia.",
+   "h": "Definition and classification",
+   "p": "Beta blockers are a class of medicines that block beta-adrenergic receptors, slowing heart rate and reducing cardiac workload. They are classified as non-selective (e.g., propranolol) or beta-1 selective (e.g., metoprolol, bisoprolol).",
    "b": [
-    "Cardioselective: metoprolol, bisoprolol, atenolol",
-    "Non‑selective: propranolol, nadolol, timolol"
+    "Block beta-1 receptors in the heart to reduce heart rate and contractility",
+    "Non-selective agents also block beta-2 receptors, affecting lungs and vessels",
+    "Used for hypertension, angina, heart failure and arrhythmias",
+    "Contraindicated in severe asthma or COPD with bronchospasm risk",
+    "Start low, titrate slowly; avoid in bradycardia or heart block",
+    "Monitor heart rate, blood pressure, and ejection fraction regularly"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Beta blocker therapy is widely used globally for cardiovascular conditions. In East Africa, they are first-line for hypertension and heart failure in public hospitals. Prevalence of hypertension in Kenya exceeds 25%, driving routine beta blocker use.",
+   "b": [
+    "Hypertension affects over 25% of adults in East Africa",
+    "Heart failure with reduced ejection fraction is common in endemic regions",
+    "Beta blockers are essential in national treatment guidelines",
+    "Used in pregnancy-induced hypertension (labour ward setting)",
+    "Access improved but stock-outs occur in peripheral facilities",
+    "Prescribed for secondary prevention after myocardial infarction"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Beta blockers treat conditions driven by excessive adrenergic tone or structural heart disease. Essential hypertension often has genetic and lifestyle contributors. Heart failure frequently follows myocardial infarction or endemic cardiomyopathies.",
+   "b": [
+    "Essential hypertension: multifactorial, salt-sensitive, stress-related",
+    "Heart failure: prior MI, hypertension, endemic dilated cardiomyopathy",
+    "Arrhythmias: structural heart disease or electrical conduction disease",
+    "Angina: coronary artery disease from atherosclerosis or scarring",
+    "Diabetes: autonomic neuropathy may alter heart rate response",
+    "Patients must disclose all medications including traditional remedies"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Beta blockers intervene in the sympathetic nervous system cascade. Excess catecholamines increase heart rate, contractility, and renin secretion. Blocking receptors reverses these effects, lowering workload and oxygen demand.",
+   "b": [
+    "Sympathetic activation raises heart rate and myocardial contractility",
+    "Beta-1 blockade reduces cardiac output and oxygen consumption",
+    "Renin-angiotensin suppression lowers systemic vascular resistance",
+    "Chronic use remodels ventricle, improving ejection fraction over months",
+    "Abrupt withdrawal can cause rebound tachycardia and hypertension",
+    "Monitor for bronchospasm in reactive airways disease patients"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Beta-blockers antagonize beta-adrenergic receptors, reducing sympathetic drive on the heart and vasculature. Chronic use leads to cardiac remodeling with reduced contractility and bronchial smooth muscle adaptation.",
+   "b": [
+    "Blockade of beta-1 receptors in the heart reduces heart rate and myocardial contractility",
+    "Beta-2 receptor blockade in lungs causes bronchial smooth muscle constriction and reduced bronchodilation",
+    "Chronic use induces cardiac beta-receptor downregulation and desensitization",
+    "Peripheral vasoconstriction occurs via unopposed alpha-adrenergic activity",
+    "Metabolic effects include reduced glycogenolysis and masked hypoglycemia symptoms",
+    "Ocular effects involve reduced aqueous humor production lowering intraocular pressure"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with dose-dependent effects ranging from bradycardia and hypotension to bronchospasm and metabolic disturbances. Side effects often mimic the underlying condition being treated.",
+   "b": [
+    "Common presentation includes fatigue, dizziness, and cold extremities from reduced cardiac output",
+    "Bronchospasm occurs especially in asthmatics with non-selective beta-blocker use",
+    "Masked hypoglycemia presents as tachycardia rather than typical adrenergic signs",
+    "Peripheral vasoconstriction causes Raynaud-like symptoms and cold hands/feet",
+    "Sleep disturbances may include vivid dreams and insomnia",
+    "Sudden withdrawal can precipitate rebound tachycardia and hypertension"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed drug history is essential, including over-the-counter and topical preparations. Examination focuses on cardiovascular, respiratory, and metabolic systems.",
+   "b": [
+    "Ask about recent dose changes, new prescriptions, and supplement use",
+    "Record baseline heart rate, blood pressure, and respiratory status",
+    "Examine for signs of bradycardia, hypotension, and peripheral perfusion",
+    "Wheeze or chest tightness may indicate undiagnosed asthma or COPD",
+    "Check for cold, clammy skin suggesting peripheral vasoconstriction",
+    "Look for signs of heart failure decompensation or excessive slowing"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and instrumental tests confirm drug effects, assess organ function, and guide dose adjustment. Interpretation must account for baseline disease and other medications.",
+   "b": [
+    "Heart rate less than 50 beats per minute indicates excessive beta-blockade",
+    "Systolic blood pressure below 90 mmHg suggests hemodynamic compromise",
+    "QRS duration prolongation on ECG signals sodium channel blockade risk",
+    "Serum potassium may be normal or low; monitor with diuretic combination",
+    "Peak flow or spiometry reveals bronchospasm in respiratory-sensitive patients",
+    "Blood glucose monitoring is essential in diabetics on beta-blocker therapy"
+   ],
+   "t": [
+    {
+     "a": "Heart rate",
+     "b": "Bradycardia defined as less than 50 beats per minute; indicates excessive blockade"
+    },
+    {
+     "a": "Blood pressure",
+     "b": "Systolic below 90 mmHg indicates hemodynamic compromise from over-blockade"
+    },
+    {
+     "a": "ECG QRS complex",
+     "b": "Prolongation suggests sodium channel blockade risk alongside beta effects"
+    },
+    {
+     "a": "Serum potassium",
+     "b": "May be normal or low; monitor when combined with diuretics or ACE inhibitors"
+    },
+    {
+     "a": "Peak flow",
+     "b": "Reduced in bronchospasm; helps distinguish drug effect from baseline lung disease"
+    },
+    {
+     "a": "Blood glucose",
+     "b": "May be elevated; masked hypoglycemia due to blocked adrenergic counter-regulatory response"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Beta blockers are drugs that block beta adrenergic receptors, reducing heart rate, contractility and renin release. They are used for hypertension, angina, heart failure and certain arrhythmias.",
+   "b": [
+    "Non-dihydropyridine calcium channel blockers such as verapamil and diltiazem also slow heart rate and reduce contractility.",
+    "Centrally acting agents such as clonidine lower sympathetic outflow but cause rebound hypertension if stopped suddenly.",
+    "Ivabradine lowers heart rate by blocking the funny channel in the sinoatrial node without affecting contractility.",
+    "Digoxin slows ventricular rate in atrial fibrillation but does not block beta receptors.",
+    "ACE inhibitors and ARBs reduce blood pressure and improve heart failure outcomes through different pathways.",
+    "Diuretics reduce blood pressure by increasing sodium and water excretion rather than blocking sympathetic receptors."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "In heart failure, beta‑blocker use is staged with ejection fraction (EF) and New York Heart Association (NYHA) class. In hypertension, staging follows JNC‑8 thresholds.",
+   "p": "Beta blocker selection depends on the condition being treated and the presence of contraindications such as asthma or severe bradycardia. Cardioselective agents are preferred when bronchospasm risk must be minimised.",
    "b": [
-    "HF‑EF <40%: start low‑dose, titrate to target",
-    "Hypertension: stage 1 (SBP 130‑139 or DBP 80‑89), stage 2 (≥140/90)"
+    "Mild hypertension may be controlled with lifestyle measures alone before considering a beta blocker.",
+    "Stable angina often responds to a beta blocker as first-line anti-ischaemic therapy.",
+    "Heart failure with reduced ejection fraction benefits from evidence-based beta blockers such as bisoprolol, carvedilol or metoprolol succinate.",
+    "Post-myocardial infarction patients gain mortality benefit from beta blocker therapy unless contraindicated.",
+    "Supraventricular arrhythmias may be rate-controlled with beta blockers when there is no heart block or severe hypotension.",
+    "Advanced heart block, decompensated heart failure or severe asthma represent high-risk situations where beta blockers are generally avoided."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Beta‑blockers are prescribed for cardiovascular indications. In low‑resource settings, common comorbidities that influence choice include HIV, malaria, schistosomiasis and herbal remedies that may contain β‑agonists.",
+   "h": "Management, step by step",
+   "p": "Confirm the indication, check for contraindications, then start low and titrate according to heart rate, blood pressure and symptoms. Avoid abrupt withdrawal, especially in ischaemic heart disease.",
    "b": [
-    "Hypertension",
-    "Angina pectoris",
-    "Atrial fibrillation",
-    "Heart failure with reduced EF"
+    "Take a full history including asthma, chronic obstructive pulmonary disease, heart block, bradycardia and peripheral vascular disease.",
+    "Measure heart rate and blood pressure before starting and after each dose adjustment.",
+    "Start a cardioselective beta blocker if asthma is unlikely and titrate slowly to target heart rate or blood pressure.",
+    "Use evidence-based agents such as bisoprolol, carvedilol or metoprolol succinate in heart failure with reduced ejection fraction.",
+    "Do not stop suddenly in patients with angina or prior myocardial infarction because rebound ischaemia can occur.",
+    "Use caution with beta blocker eye drops in glaucoma because systemic absorption can precipitate bronchospasm."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients on beta‑blockers may report fatigue, dizziness, cold extremities, bradycardia, or new‑onset dyspnoea. In asthma or COPD, bronchospasm may appear suddenly after initiation.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Beta blockers compete with adrenaline and noradrenaline at beta adrenergic receptors, reducing cardiac output and renin release. Cardioselective agents mainly block beta-1 receptors in the heart.",
    "b": [
-    "Bradycardia (HR <60)",
-    "Hypotension (SBP <90)",
-    "Bronchospasm (wheeze, dyspnoea)"
+    "Non-selective beta blockers such as propranolol block beta-1 and beta-2 receptors and can cause bronchospasm.",
+    "Cardioselective beta blockers such as atenolol, bisoprolol and metoprolol mainly block beta-1 receptors but lose selectivity at high doses.",
+    "Lipophilic agents such as propranolol and metoprolol cross the blood-brain barrier and may cause fatigue or vivid dreams.",
+    "Hepatic metabolism is common; renal elimination matters for hydrophilic agents such as atenolol, especially in renal impairment.",
+    "Important adverse effects include bradycardia, hypotension, fatigue, cold extremities, bronchospasm and worsening heart failure if introduced too fast.",
+    "Contraindications include second- or third-degree heart block, severe bradycardia, decompensated heart failure and asthma.",
+    "Interactions include verapamil or diltiazem causing excessive bradycardia and clonidine causing rebound hypertension if withdrawn abruptly.",
+    "Monitor heart rate, blood pressure, symptoms of heart failure and signs of bronchospasm during treatment."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Baseline and follow‑up investigations guide safe use.",
-   "t": [
-    {
-     "a": "ECG",
-     "b": "Normal HR 60‑100, QTc <440 ms in men, <460 ms in women"
-    },
-    {
-     "a": "Serum creatinine & eGFR",
-     "b": "CrCl <30 ml/min: reduce dose or avoid"
-    },
-    {
-     "a": "Liver function tests",
-     "b": "Elevated transaminases >3× ULN: reconsider drug"
-    },
-    {
-     "a": "Spirometry (if available)",
-     "b": "FEV1/FVC <70% indicates obstructive disease"
-    }
+   "h": "Complications and red flags",
+   "p": "Beta-blockers reduce heart rate and blood pressure; abrupt withdrawal can cause rebound tachycardia, hypertension, or myocardial infarction. In asthma or COPD, non-selective agents may trigger severe bronchospasm. Overdose causes bradycardia, hypotension, and AV block requiring emergency care.",
+   "b": [
+    "Abrupt withdrawal causes rebound tachycardia and hypertension",
+    "Non-selective agents worsen bronchospasm in asthma/COPD",
+    "Overdose presents with bradycardia and hypotension",
+    "Masking hypoglycemia symptoms in diabetic patients",
+    "Heart block or severe bradycardia in conduction disease",
+    "Precipitate acute decompensated heart failure if over-diuresed"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain signs warrant urgent review or discontinuation.",
+   "h": "Special groups",
+   "p": "Dosing and drug choice must be individualized; beta-blockers cross the placenta and appear in breast milk. In renal or hepatic impairment, reduced clearance increases drug accumulation and adverse effect risk. HIV patients on antiretrovirals require interaction screening.",
    "b": [
-    "Severe bronchospasm, wheeze, or asthma attack",
-    "Unexplained hypotension or syncope",
-    "Worsening heart failure (weight gain, oedema)",
-    "New‑onset atrioventricular block"
+    "Pregnancy: only atenolol avoided; others considered if benefits outweigh risks",
+    "Breastfeeding: small amounts excreted; monitor infant for bradycardia",
+    "Newborns/children: use only if essential; dose based on weight",
+    "Older people: start low, go slow; increased fall risk and confusion",
+    "Kidney disease: reduce dose; accumulation if GFR < 30 mL/min",
+    "Liver disease: impaired metabolism; avoid propranolol if cirrhosis"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying condition first, then titrate beta‑blocker while monitoring.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Beta-blockers are initiated after stabilization for heart failure or post-MI. Primary prevention uses them in high-risk hypertension or angina. Secondary prevention targets post-MI, post-TIA, or post-heart failure hospitalisation. Tertiary prevention focuses on symptom control and event reduction. Vaccination against influenza and pneumococcus is recommended. Regular pulse and blood pressure monitoring guides titration. Staging guides duration: post-MI minimum 3 months, heart failure indefinite if tolerated.",
    "b": [
-    "Start with cardioselective agent in asthma/COPD",
-    "Use low‑dose, slow titration in heart failure",
-    "Avoid non‑selective β‑blockers in advanced pulmonary hypertension"
-   ],
-   "t": [
-    {
-     "a": "Beta‑blocker titration schedule",
-     "b": "Monitor HR, BP, weight, and symptoms"
-    },
-    {
-     "a": "Alternative in asthma",
-     "b": "Avoid beta‑blocker even as eye drop"
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular review of blood pressure, heart rate, renal function and symptomatology is essential.",
-   "b": [
-    "Clinic visit every 4‑6 weeks during titration",
-    "Annual review of ECG and renal function",
-    "Patient education on recognising bradycardia and bronchospasm"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Beta‑blockers can be mistaken for calcium channel blockers or diuretics in symptom relief.",
-   "b": [
-    "Calcium channel blockers: cause flushing, constipation, not bronchospasm"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some tests may appear normal despite clinical deterioration.",
-   "b": [
-    "Normal ECG may miss subtle AV block; repeat ECG if symptoms"
+    "Primary prevention: hypertension with additional risk factors",
+    "Secondary prevention: post-MI, post-heart failure admission",
+    "Tertiary prevention: symptom control and event reduction long-term",
+    "Vaccination: annual influenza and pneumococcal strongly advised",
+    "Monitoring: check pulse and BP at each clinic visit",
+    "Staging: post-MI minimum 3 months, heart failure as long as tolerated"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe bronchospasm with wheeze and cyanosis",
-  "Unexplained syncope or fainting",
-  "Rapid weight gain >2 kg in 2 days",
-  "Sudden worsening of dyspnoea"
+  "Severe wheeze or shortness of breath after first dose",
+  "Chest pain or fainting while on therapy",
+  "Signs of low blood pressure or very slow heart rate"
  ],
  "faq": [
   {
-   "q": "Why are cardioselective beta‑blockers preferred in asthma?",
-   "a": "They mainly block β1 receptors, sparing β2 receptors in the lungs, reducing risk of bronchospasm."
+   "q": "Can beta-blockers be used in asthma?",
+   "a": "Generally avoided; selective beta-1 cards may be used with extreme caution if benefits outweigh risks."
   },
   {
-   "q": "Can beta‑blockers worsen heart failure?",
-   "a": "Non‑selective beta‑blockers can impair right ventricular function in advanced pulmonary hypertension; cardioselective agents are safer."
+   "q": "What should be done if a patient on beta-blockers develops bronchospasm?",
+   "a": "Stop the drug immediately and treat with inhaled bronchodilators and steroids."
   },
   {
-   "q": "What is the first step if a patient develops bronchospasm after starting a beta‑blocker?",
-   "a": "Stop the beta‑blocker immediately, give bronchodilator, and consider switching to a cardioselective agent if needed."
+   "q": "Are beta-blocker eye drops safe in patients with respiratory disease?",
+   "a": "Can trigger bronchospasm; use only if essential and monitor closely."
   }
  ],
  "exam": [
-  "A 55‑year‑old man with hypertension and COPD is started on propranolol. He develops wheeze and dyspnoea. — Identify the problem and immediate management.",
-  "A 68‑year‑old woman with heart failure (EF 30%) is on carvedilol. She reports fatigue and dizziness. What investigations would you order?",
-  "A 45‑year‑old HIV patient on antiretrovirals develops bradycardia after starting atenolol. What drug interaction is likely?",
-  "A 60‑year‑old man with atrial fibrillation is on metoprolol. He has a new episode of syncope. What ECG finding would you look for?",
-  "A 70‑year‑old woman with COPD is prescribed bisoprolol. She reports cold hands and fatigue. What dose adjustment is appropriate?",
-  "A 50‑year‑old man with hypertension is on atenolol. He develops a rash and itching. What is the likely adverse effect?",
-  "A 30‑year‑old woman with asthma is prescribed timolol eye drops for glaucoma. What complication should she be warned about?",
-  "A 65‑year‑old man with heart failure is on furosemide and lisinopril. He is now on bisoprolol. What is the rationale for adding the beta‑blocker?"
+  "How do beta-blockers reduce blood pressure — what is the key physiological mechanism? — Block β1 receptors in the kidney, reducing renin release, which lowers angiotensin II and blood pressure.",
+  "Name two beta-blockers evidence-based to reduce mortality in heart failure with reduced ejection fraction. — Bisoprolol and carvedilol.",
+  "A patient with heart failure and asthma is prescribed a beta-blocker. Which agent would you choose and why? — Bisoprolol with careful monitoring, as it is cardioselective and less likely to cause bronchospasm than non-selective agents.",
+  "What is the major risk of non-selective beta-blockers in a patient with pulmonary hypertension? — They can worsen right ventricular function and are generally avoided.",
+  "Describe the mechanism by which beta-blockers control symptoms of thyrotoxicosis. — They block adrenergic receptors, reducing adrenergic symptoms such as tachycardia, tremor, and palpitations.",
+  "A patient on long-term beta-blocker therapy presents with abrupt cessation of medication and rebound tachycardia. What is the underlying mechanism? — Rebound hyperadrenergic state due to unopposed alpha-receptor stimulation after sudden withdrawal.",
+  "Why are beta-blockers contraindicated in patients with severe bradycardia? — They further decrease heart rate, which can lead to heart block or syncope.",
+  "What is the recommended first-line beta-blocker for hypertension in pregnancy, if needed? — Methyldopa is preferred; beta-blockers are generally avoided, but if used, labetalol may be considered with caution.",
+  "A patient with asthma is started on a beta-blocker for angina. What monitoring is essential? — Baseline pulmonary function tests and close monitoring for wheeze or shortness of breath.",
+  "Explain the role of beta-blockers in the management of acute myocardial infarction. — They reduce myocardial oxygen demand by decreasing heart rate and contractility, and improve survival if given early.",
+  "A patient reports feeling lethargic and cold after starting a beta-blocker. What should be checked? — Thyroid function tests, as beta-blockers can mask symptoms of thyrotoxicosis and unmask hypothyroidism."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 55-year-old male with hypertension presents with wheezing after starting a new medication. Which class of antihypertensives is most likely responsible?",
+   "o": [
+    "ACE inhibitors",
+    "Calcium channel blockers",
+    "Beta-blockers",
+    "Diuretics",
+    "Alpha-blockers"
+   ],
+   "a": 2,
+   "e": "Beta-blockers block beta-2 adrenergic receptors in bronchial smooth muscle, causing bronchoconstriction. This effect is dose-related and can occur even with selective beta-1 agents at higher doses. ACE inhibitors, calcium channel blockers, diuretics, and alpha-blockers do not typically cause bronchospasm."
+  },
+  {
+   "q": "Which finding on physical examination reliably suggests the presence of ascites in a patient with suspected heart failure?",
+   "o": [
+    "Pitting edema of the ankles",
+    "Shifting dullness to the flanks",
+    "Capillary refill time > 3 seconds",
+    "Jugular venous distension > 3 cm",
+    "S3 gallop heard at the apex"
+   ],
+   "a": 1,
+   "e": "Shifting dullness is a sign of free fluid in the peritoneal cavity. The fluid level changes with position, making the dependent flank dull and the upper flank resonant. Pitting edema and JVD suggest fluid overload but are not specific for ascites. S3 gallop indicates ventricular dysfunction."
+  },
+  {
+   "q": "A patient with suspected acute decompensated heart failure has elevated jugular venous pressure. What is the key diagnostic feature on echocardiography that confirms the diagnosis?",
+   "o": [
+    "Left ventricular ejection fraction > 50%",
+    "Left ventricular ejection fraction < 40%",
+    "Right ventricular dilation",
+    "Left atrial enlargement",
+    "Pericardial effusion"
+   ],
+   "a": 1,
+   "e": "Echocardiography showing reduced left ventricular ejection fraction (< 40%) confirms heart failure with reduced ejection fraction (HFrEF). LV EF > 50% suggests heart failure with preserved ejection fraction. RV dilation and LA enlargement are supportive but not diagnostic. Pericardial effusion is an alternative diagnosis."
+  },
+  {
+   "q": "Which beta-blocker is preferred for a patient with heart failure and reduced ejection fraction who also has asthma?",
+   "o": [
+    "Atenolol",
+    "Metoprolol succinate",
+    "Nebivolol",
+    "Bisoprolol",
+    "Carvedilol"
+   ],
+   "a": 3,
+   "e": "Bisoprolol is the most cardioselective beta-1 blocker and is preferred in patients with reactive airway disease. Metoprolol, nebivolol, and carvedilol have greater non-selective effects. Atenolol is less cardioselective. Even cardioselective beta-blockers should be used with caution in asthma."
+  },
+  {
+   "q": "A patient with suspected thyrotoxicosis is started on a beta-blocker for symptom control. Which statement regarding beta-blocker use in this setting is correct?",
+   "o": [
+    "Beta-blockers inhibit thyroid hormone synthesis",
+    "Beta-blockers are contraindicated in all thyrotoxic patients",
+    "Beta-blockers provide symptomatic relief but do not treat the underlying thyroid disorder",
+    "Beta-blockers should be stopped once thyroid function normalizes",
+    "Beta-blockers are the first-line definitive treatment for thyrotoxicosis"
+   ],
+   "a": 2,
+   "e": "Beta-blockers (propranolol, metoprolol) control adrenergic symptoms like tachycardia, tremor, and anxiety in thyrotoxicosis. They do not affect thyroid hormone levels or the underlying disease process. Antithyroid drugs (carbimazole/PPTx), radioiodine, or surgery are definitive treatments. Beta-blockers are continued as needed for symptoms."
+  },
+  {
+   "q": "In a patient with primary hypertension, which finding on examination would most strongly suggest a secondary cause rather than essential hypertension?",
+   "o": [
+    "Left ventricular hypertrophy on ECG",
+    "Blood pressure 145/92 mmHg",
+    "No family history of hypertension",
+    "Beta-blocker controlled blood pressure",
+    "Unilateral abdominal bruit"
+   ],
+   "a": 4,
+   "e": "An unilateral abdominal bruit suggests renal artery stenosis, a common secondary cause of hypertension. LVH, BP 145/92, and response to beta-blockers can occur in essential hypertension. Absence of family history does not reliably distinguish etiology. No other options specifically indicate secondary cause."
+  },
+  {
+   "q": "A 45-year-old man with known asthma presents with hypertension. His blood pressure is 160/95 mmHg. He is on inhaled salbutamol and beclomethasone. Which drug is the most appropriate initial choice for his hypertension?",
+   "o": [
+    "Atenolol",
+    "Metoprolol",
+    "Bisoprolol",
+    "Labetalol",
+    "Nifedipine"
+   ],
+   "a": 4,
+   "e": "Nifedipine is a calcium channel blocker, which is safe for patients with asthma. Atenolol, metoprolol, and bisoprolol are cardioselective beta-blockers that can trigger bronchospasm in susceptible individuals. Labetalol is a non-selective beta-blocker and is also contraindicated."
+  },
+  {
+   "q": "A 60-year-old woman with a history of heart failure with reduced ejection fraction (HFrEF) is admitted with worsening dyspnoea and peripheral oedema. She is on furosemide. Which drug should be added to her regimen?",
+   "o": [
+    "Atenolol",
+    "Metoprolol succinate",
+    "Digoxin",
+    "Spironolactone",
+    "Furosemide"
+   ],
+   "a": 1,
+   "e": "Metoprolol succinate is an evidence-based beta-blocker that reduces mortality in HFrEF. Atenolol is less effective. Digoxin is for symptom control. Spironolactone is also a key drug but the question asks for a beta-blocker. Furosemide is already being used."
+  },
+  {
+   "q": "A 30-year-old woman presents with a 6-month history of palpitations, weight loss, and heat intolerance. Her thyroid-stimulating hormone (TSH) is undetectable. Which class of drug would be the most appropriate first-line treatment for her symptoms?",
+   "o": [
+    "Beta-blockers",
+    "Thiazide diuretics",
+    "ACE inhibitors",
+    "Calcium channel blockers",
+    "NSAIDs"
+   ],
+   "a": 0,
+   "e": "Beta-blockers are used to control the adrenergic symptoms (palpitations, tremor, anxiety) of thyrotoxicosis while definitive treatment (antithyroid drugs, radioiodine, or surgery) is planned. Thiazides, ACE inhibitors, and CCBs are not used for this condition. NSAIDs are not indicated."
+  },
+  {
+   "q": "A 55-year-old man with severe chronic obstructive pulmonary disease (COPD) and cor pulmonale is admitted with acute decompensated heart failure. Which beta-blocker is most likely to be safe to use in this setting?",
+   "o": [
+    "Atenolol",
+    "Metoprolol",
+    "Bisoprolol",
+    "Carvedilol",
+    "Propranolol"
+   ],
+   "a": 3,
+   "e": "Carvedilol is a non-selective beta-blocker with alpha-1 blocking activity. The alpha-1 blockade can improve peripheral blood flow and reduce afterload, making it potentially safer in patients with severe COPD and cor pulmonale compared to cardioselective agents like atenolol, metoprolol, or bisoprolol."
+  },
+  {
+   "q": "A 70-year-old man with a history of hypertension and type 2 diabetes presents with a blood pressure of 180/110 mmHg. He has no signs of heart failure. Which drug is the most appropriate first-line choice?",
+   "o": [
+    "Atenolol",
+    "Metoprolol",
+    "Labetalol",
+    "Nifedipine",
+    "Spironolactone"
+   ],
+   "a": 3,
+   "e": "Nifedipine is a first-line antihypertensive for uncomplicated hypertension. Atenolol, metoprolol, and labetalol are also effective but are often second-line. Spironolactone is a potassium-sparing diuretic used for heart failure or resistant hypertension."
+  },
+  {
+   "q": "A 25-year-old woman with a history of severe asthma is prescribed eye drops for glaucoma. Which class of eye drop is most likely to cause bronchospasm?",
+   "o": [
+    "Prostaglandin analogues",
+    "Carbonic anhydrase inhibitors",
+    "Beta-blockers",
+    "Alpha-2 agonists",
+    "Cholinesterase inhibitors"
+   ],
+   "a": 2,
+   "e": "Beta-blockers, even in topical form, can be absorbed systemically and block beta-2 receptors in the lungs, potentially triggering bronchospasm in asthmatic patients. Prostaglandin analogues, carbonic anhydrase inhibitors, alpha-2 agonists, and cholinesterase inhibitors do not have this risk."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient with asthma develops wheeze after starting eye drops for glaucoma. Which drug class is most likely responsible and what should be done?",
+   "marks": 5,
+   "answer": "Beta-blockers, including topical eye drops, can cause bronchospasm. Stop the beta-blocker. Assess airway, breathing and circulation and give bronchodilator treatment. Avoid beta-blockers in asthma unless essential and only under specialist care."
+  },
+  {
+   "q": "How do beta-blockers reduce mortality in heart failure with reduced ejection fraction?",
+   "marks": 5,
+   "answer": "They block beta-adrenergic receptors, reducing heart rate, contractility and renin release. This limits adverse remodelling, prevents tachycardia-induced damage and reduces arrhythmias. Evidence-based agents include bisoprolol, carvedilol and metoprolol succinate."
+  },
+  {
+   "q": "A patient with heart failure and bronchospasm needs a beta-blocker. Which agents are preferred and why?",
+   "marks": 5,
+   "answer": "Use cardioselective beta-blockers such as bisoprolol or metoprolol succinate with caution. Avoid non-selective agents because they block beta-2 receptors in the bronchi and can worsen bronchospasm. Start low and monitor symptoms."
+  },
+  {
+   "q": "Why are non-selective beta-blockers generally avoided in advanced pulmonary hypertension?",
+   "marks": 5,
+   "answer": "They can worsen right ventricular function by reducing contractility and heart rate. In advanced pulmonary hypertension the right ventricle depends on preserved contractility, so beta-blockade may precipitate decompensation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss beta-blockers: mechanism, clinical uses, adverse effects, contraindications and precautions in low-resource settings.",
+   "marks": 20,
+   "answer": "**Mechanism of action (4 marks)** Beta-blockers block beta-adrenergic receptors. Beta-1 blockade in the heart reduces heart rate, contractility and renin release. Beta-2 blockade in the lungs causes bronchoconstriction. Cardioselective agents mainly block beta-1 receptors, while non-selective agents block both beta-1 and beta-2 receptors. **Clinical uses (5 marks)** Beta-blockers are used for hypertension, angina, heart failure with reduced ejection fraction, arrhythmias such as atrial fibrillation, and symptom control in thyrotoxicosis. Evidence-based agents such as bisoprolol, carvedilol and metoprolol succinate reduce mortality in heart failure with reduced ejection fraction. **Adverse effects (4 marks)** Common effects include bradycardia, hypotension, fatigue, cold extremities and sleep disturbance. Bronchospasm may occur, especially with non-selective agents or eye drops. Beta-blockers can mask hypoglycaemic tremor and tachycardia in people with diabetes. **Contraindications and precautions (4 marks)** Avoid in asthma and severe bradycardia or heart block. Use with caution in decompensated heart failure, advanced pulmonary hypertension and peripheral vascular disease. Stop abruptly can cause rebound tachycardia and ischaemia, so reduce gradually when possible. **Application in low-resource settings (3 marks)** Check availability and cost before prescribing. Monitor pulse and blood pressure manually where monitors are scarce. Avoid beta-blockers in patients with wheezing, particularly where biomass smoke and respiratory infections are common. Educate patients not to stop treatment suddenly."
+  }
+ ],
+ "related": [
+  "Hypertension",
+  "Heart failure",
+  "Angina pectoris",
+  "Arrhythmias",
+  "Thyrotoxicosis",
+  "Asthma",
+  "Chronic obstructive pulmonary disease",
+  "Pulmonary hypertension"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam reveal the indication for beta‑blockade, comorbidities that limit drug choice, and early signs of adverse effects.",
-    "b": [
-     "Current cardiovascular indication (HTN, IHD, AF, HFrEF) and target blood pressure or heart‑rate goal.",
-     "Presence of asthma, COPD, or bronchospastic disease; ask about wheeze, inhaler use, recent exacerbations.",
-     "Diabetes mellitus – inquire about hypoglycaemia unawareness, recent HbA1c, and glucose‑lowering regimen.",
-     "Renal function – recent creatinine, urine output, use of diuretics, or dialysis.",
-     "Symptoms of beta‑blocker intolerance: fatigue, dizziness, cold extremities, dyspnoea, bradycardia, depression.",
-     "Medication list – especially other rate‑controlling drugs, calcium‑channel blockers, digoxin, antiretrovirals, and herbal stimulants."
-    ],
-    "t": [
-     {
-      "a": "Pulse examination",
-      "b": "Measure resting HR; a rate <60 bpm suggests overt beta‑blockade. Note regularity and any pauses. Cannot determine cause of bradycardia without ECG."
-     },
-     {
-      "a": "Blood pressure measurement (both arms)",
-      "b": "Systolic <90 mmHg indicates hypotension needing dose reduction. Orthostatic drop >20 mmHg systolic suggests volume depletion, not drug effect alone."
-     },
-     {
-      "a": "Respiratory exam – auscultation",
-      "b": "Wheezes or prolonged expiratory phase point to bronchospasm; a clear chest does not exclude early β2‑mediated bronchoconstriction."
-     },
-     {
-      "a": "Peripheral perfusion assessment",
-      "b": "Cold, clammy hands indicate reduced cardiac output or peripheral vasoconstriction; cannot differentiate drug effect from heart‑failure progression."
-     },
-     {
-      "a": "Jugular venous pressure (JVP) assessment",
-      "b": "Elevated JVP (>3 cm above sternal angle) suggests fluid overload in HF; beta‑blocker therapy alone does not raise JVP."
-     },
-     {
-      "a": "Edema inspection",
-      "b": "pitting edema of lower limbs signals worsening HF; cannot tell if due to beta‑blocker dose or diuretic failure."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and bedside tests confirm the indication, monitor safety, and guide titration, especially where resources are limited.",
-    "b": [
-     "Baseline ECG – confirms sinus rhythm, baseline PR/QRS, and any pre‑existing AV block; a PR >200 ms contraindicates high‑dose non‑selective β‑blocker.",
-     "Serum electrolytes, creatinine, and eGFR – assess renal clearance; creatinine clearance <30 mL/min requires dose caution.",
-     "Fasting glucose/HbA1c – baseline for diabetic patients; beta‑blockers may mask hypoglycaemia symptoms.",
-     "Liver function tests – especially when using carvedilol (mixed α/β) which is hepatically metabolised.",
-     "Echocardiogram – EF measurement; EF <40 % defines HFrEF and justifies β‑blocker initiation.",
-     "Chest X‑ray (if available) – evaluates pulmonary congestion; cannot replace clinical assessment of fluid status."
-    ],
-    "t": [
-     {
-      "a": "ECG",
-      "b": "Answers: Is there sinus rhythm? Any AV block? A PR >200 ms or second‑degree AV block type II means avoid high‑dose non‑selective β‑blocker."
-     },
-     {
-      "a": "Serum creatinine & eGFR",
-      "b": "Answers: Is renal clearance adequate? eGFR <30 mL/min → use cardioselective agents at low dose; avoid dose escalation."
-     },
-     {
-      "a": "HbA1c",
-      "b": "Answers: Baseline glycaemic control; values >8 % signal need for close glucose monitoring after β‑blocker start."
-     },
-     {
-      "a": "Echocardiogram",
-      "b": "Answers: What is EF? EF <40 % = HFrEF – start low‑dose cardioselective β‑blocker, titrate to target HR 50‑60 bpm."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Answers: Is there pulmonary congestion? Presence of interstitial edema supports HF; absence does not rule out early HF."
-     },
-     {
-      "a": "Spirometry (if available)",
-      "b": "Answers: Is there obstructive airway disease? FEV1/FVC <70 % with >12 % reversibility indicates asthma/COPD – choose cardioselective β‑blocker."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Beta‑blocker use is guided by the underlying cardiovascular condition and the patient’s functional status.",
-    "b": [
-     "Hypertension: stage 1 (SBP 130‑139 mmHg or DBP 80‑89 mmHg) – β‑blocker as second‑line after diuretic or ACE‑I; stage 2 (≥140/90 mmHg) – β‑blocker may be combined.",
-     "Ischaemic heart disease: stable angina – β‑blocker indicated if HR >70 bpm or ongoing chest pain despite nitrates.",
-     "Atrial fibrillation with rapid ventricular response: target resting HR 50‑60 bpm; cardioselective agents preferred in lung disease.",
-     "Heart failure with reduced EF: EF <40 % and NYHA class II‑IV – start low‑dose cardioselective β‑blocker, titrate to target HR 50‑60 bpm.",
-     "NYHA classification: I – asymptomatic; II – slight limitation; III – marked limitation; IV – symptoms at rest – guides titration speed."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic beta‑blocker adverse effects or require alternative management.",
-    "t": [
-     {
-      "a": "Hypothyroidism",
-      "b": "Bradycardia, fatigue, cold intolerance – differentiate by TSH >10 mIU/L; treat thyroid before or alongside β‑blocker."
-     },
-     {
-      "a": "Primary adrenal insufficiency",
-      "b": "Hypotension, fatigue, hyperpigmentation – cortisol level low; adrenal crisis can be mistaken for β‑blocker overdose."
-     },
-     {
-      "a": "Severe anemia",
-      "b": "Tachycardia may be misread as inadequate β‑blockade; hemoglobin <8 g/dL requires transfusion before dose escalation."
-     },
-     {
-      "a": "Medication‑induced AV block (e.g., digoxin toxicity)",
-      "b": "Bradycardia with PR prolongation – check digoxin level; stopping β‑blocker alone will not correct block."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures safe initiation, titration and escalation of beta‑blockers while recognising when to stop or refer.",
-    "b": [
-     "1. Confirm indication and baseline status (BP, HR, EF, respiratory disease, renal function).",
-     "2. Choose a cardioselective agent for patients with asthma/COPD or diabetes; avoid non‑selective agents in bronchospastic disease.",
-     "3. Start at the lowest possible dose and titrate every 2‑4 weeks to target heart rate 50‑60 bpm in heart failure or <70 bpm in hypertension, monitoring symptoms.",
-     "4. Review for adverse effects at each visit; if bradycardia <50 bpm, symptomatic hypotension or worsening dyspnoea, pause titration or switch class.",
-     "5. Escalate to combination therapy (e.g., ACE‑I, diuretic, mineralocorticoid antagonist) if target HR not reached and patient tolerates beta‑blocker.",
-     "6. Refer urgently if severe bronchospasm, AV block, syncope, or rapid decompensation of heart failure occurs."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects and drug‑drug interactions that alter safety or efficacy of beta‑blockers.",
-    "b": [
-     "Bradycardia: if HR <50 bpm or symptomatic, reduce dose or switch to a shorter‑acting agent; check for AV‑node blockers.",
-     "Hypotension: assess volume status; hold beta‑blocker if SBP <90 mmHg or symptomatic dizziness.",
-     "Bronchospasm: stop non‑selective agents immediately; switch to cardioselective if lung function permits.",
-     "Fatigue and cold extremities: counsel that these often improve with titration; consider dose reduction if disabling.",
-     "Masking of hypoglycaemia: educate diabetic patients to monitor glucose; avoid high‑dose in insulin‑treated diabetes.",
-     "Interaction with CYP2D6 inhibitors (e.g., fluoxetine, paroxetine): may raise plasma levels of metoprolol; monitor for bradycardia.",
-     "Concurrent calcium‑channel blocker (verapamil/diltiazem): increased risk of AV block; use lowest effective beta‑blocker dose.",
-     "Herbal St John’s wort induces CYP3A4, reducing levels of non‑selective agents; advise avoidance."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise clinical deterioration that mandates rapid escalation or specialist input.",
-    "b": [
-     "New or worsening wheeze with FEV1/FVC <70 %: treat as acute bronchospasm, give inhaled bronchodilator, stop non‑selective beta‑blocker, consider ICU transfer.",
-     "Rapid weight gain >2 kg in 48 h, new peripheral oedema, or rising JVP: suspect decompensated heart failure; increase diuretics, consider inotropic support, refer.",
-     "Syncope with HR <50 bpm or new AV block on ECG: hold beta‑blocker, obtain telemetry, refer to cardiology for possible pacemaker.",
-     "Severe fatigue limiting activities of daily living for >2 weeks despite titration: reassess dose, consider alternative class (e.g., ivabradine in HFrEF).",
-     "Persistent hypotension despite fluid resuscitation: discontinue beta‑blocker, evaluate for adrenal insufficiency or sepsis."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and contextual issues that modify presentation, investigations and treatment choices.",
-    "b": [
-     "HIV: protease inhibitors can inhibit CYP3A4, raising levels of non‑selective agents; prefer cardioselective drugs and monitor ECG.",
-     "TB treatment (rifampicin): induces CYP enzymes, lowering beta‑blocker concentrations; may need dose increase.",
-     "Malnutrition: low albumin reduces drug binding, increasing free beta‑blocker; watch for bradycardia.",
-     "Pregnancy: beta‑blockers cross placenta; use labetalol or metoprolol only if benefits outweigh fetal risk; avoid atenolol due to fetal growth restriction.",
-     "Diabetes: beta‑blockers blunt tachycardic warning of hypoglycaemia; choose agents with less impact on glucose (e.g., carvedilol).",
-     "Renal failure: atenolol and nadolol are renally cleared; dose‑adjust or select hepatic‑cleared agents.",
-     "Liver failure: propranolol and carvedilol require hepatic metabolism; use lower doses or avoid.",
-     "Alcohol excess: potentiates hypotensive effect; counsel reduction."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for vulnerable populations and low‑resource environments.",
-    "b": [
-     "Children: use weight‑based dosing of cardioselective agents (e.g., propranolol for infantile hemangioma); avoid in asthma unless essential.",
-     "Pregnancy: labetalol is first‑line for hypertension; avoid atenolol; monitor fetal growth with serial ultrasounds.",
-     "Elderly: start at half the usual low dose; monitor for orthostatic hypotension and renal function; prefer agents with intrinsic sympathomimetic activity if bradycardia risk high.",
-     "People with HIV: prefer cardioselective agents; review antiretroviral regimen for CYP interactions; monitor CD4 and viral load for drug‑related toxicity.",
-     "Low‑resource settings: if ECG or spirometry unavailable, rely on clinical asthma history and peak flow; use inexpensive cardioselective agents (e.g., metoprolol) and titrate by symptom and pulse.",
-     "Rural clinics: train staff to recognise bronchospasm signs (wheeze, use of accessory muscles) and to stop non‑selective agents promptly."
-    ]
-   }
-  ],
-  "facts": [
-   "Beta‑blockers competitively inhibit β‑adrenergic receptors.",
-   "Cardioselective agents: metoprolol, bisoprolol, atenolol; Non‑selective: propranolol, nadolol, timolol.",
-   "In heart failure EF<40%: start low‑dose, titrate to target HR 50‑60 bpm.",
-   "Hypertension stage 1: SBP 130‑139 or DBP 80‑89; stage 2: ≥140/90.",
-   "Bradycardia: HR <60 bpm; hypotension: SBP <90 mmHg; bronchospasm: wheeze or dyspnoea.",
-   "Asthma diagnosis: FEV1/FVC <70% with >12 % reversibility; non‑selective β‑blockers contraindicated.",
-   "In atrial fibrillation with HF, target HR 50‑60 bpm during β‑blocker titration.",
-   "Beta‑blockers reduce BP by decreasing sympathetic tone, lowering HR and myocardial contractility.",
-   "Common adverse effects: fatigue, dizziness, cold extremities, new‑onset dyspnoea, bradycardia, hypotension, bronchospasm.",
-   "In diabetes, β‑blockers mask hypoglycaemic symptoms and may worsen glycaemic control."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "A 55‑year‑old man with hypertension and COPD is started on propranolol. He develops wheeze and dyspnoea. What is the most likely explanation?",
-    "a": "Propranolol is a non‑selective β‑blocker that blocks β2 receptors in bronchial smooth muscle, precipitating bronchospasm.",
-    "hot": true
-   },
-   {
-    "q": "A 68‑year‑old woman with EF 30% is on carvedilol and reports fatigue and dizziness. What is the first step in management?",
-    "a": "Check blood pressure and heart rate; if SBP <90 mmHg or HR <50 bpm, reduce carvedilol dose or pause until stable.",
-    "hot": true
-   },
-   {
-    "q": "A 45‑year‑old HIV patient on efavirenz develops bradycardia after starting atenolol. What is the most likely cause?",
-    "a": "Atenolol is renally cleared; efavirenz does not significantly increase its levels. The bradycardia is likely due to atenolol’s pharmacodynamic effect."
-   },
-   {
-    "q": "A 60‑year‑old man with atrial fibrillation on metoprolol has a new episode of syncope. What is the most appropriate next step?",
-    "a": "Check pulse and blood pressure; if HR <50 bpm or SBP <90 mmHg, discontinue metoprolol and treat with atropine or temporary pacing if needed.",
-    "hot": true
-   },
-   {
-    "q": "A 70‑year‑old woman with COPD is prescribed bisoprolol. She reports cold hands and fatigue. What dose adjustment is indicated?",
-    "a": "Reduce bisoprolol dose or switch to a cardioselective agent with a lower β2‑blocking effect; monitor for bradycardia and hypotension."
-   },
-   {
-    "q": "A 50‑year‑old man with hypertension is on atenolol and develops a rash and itching. What is the likely diagnosis?",
-    "a": "Drug‑induced hypersensitivity reaction; consider switching to a different β‑blocker or discontinuing if severe."
-   },
-   {
-    "q": "A 30‑year‑old woman with asthma is prescribed timolol eye drops for glaucoma. What complication should be monitored?",
-    "a": "Systemic absorption can cause bronchospasm; monitor respiratory status and consider switching to a non‑β‑blocker eye drop."
-   },
-   {
-    "q": "A 65‑year‑old man with heart failure is on furosemide and lisinopril. He is now started on metoprolol. What is the target heart rate during titration?",
-    "a": "Aim for 50‑60 bpm while monitoring BP and symptoms."
-   },
-   {
-    "q": "A patient with severe anxiety is prescribed a β‑blocker. They feel physically calm but still have intense mental worry. What explains this dissociation?",
-    "a": "β‑blockers block peripheral β1 receptors, reducing physical symptoms, but do not cross the blood‑brain barrier to affect central anxiety pathways.",
-    "past": true
-   },
-   {
-    "q": "A 70‑year‑old man with ischemic heart disease on chronic β‑blocker is scheduled for elective hemicolectomy. What peri‑operative management is recommended?",
-    "a": "Continue β‑blocker until the day of surgery; avoid abrupt withdrawal to prevent rebound tachycardia and arrhythmia.",
-    "past": true
-   },
-   {
-    "q": "An adult with Graves’ disease has tremor, anxiety, and palpitations. β‑blockers are contraindicated due to asthma. Which alternative drug can control tremor?",
-    "a": "Use a non‑β‑adrenergic agent such as a calcium channel blocker (e.g., verapamil) or a centrally acting antihypertensive like clonidine.",
-    "past": true
-   },
-   {
-    "q": "A 58‑year‑old man with COPD requires a β‑blocker for hypertension. Which receptor selectivity is most important to minimize bronchospasm risk?",
-    "a": "Use a cardioselective β1‑blocker (metoprolol, bisoprolol, atenolol).",
-    "past": true
-   },
-   {
-    "q": "A 16‑year‑old with LQT3 syndrome and recurrent syncope despite maximal β‑blocker therapy is evaluated for sudden death prevention. What is the definitive device therapy?",
-    "a": "Implantable cardioverter‑defibrillator (ICD).",
-    "past": true
-   },
-   {
-    "q": "How do β‑blockers decrease blood pressure through their primary mechanism of action?",
-    "a": "They reduce sympathetic outflow, lowering heart rate and myocardial contractility, thereby decreasing cardiac output and systemic vascular resistance.",
-    "past": true
-   },
-   {
-    "q": "Which β‑blocker is non‑cardioselective and must never be given to asthmatic or COPD patients?",
-    "a": "Propranolol.",
-    "past": true
-   },
-   {
-    "q": "What is a notable metabolic adverse effect of β‑blockers in diabetic patients?",
-    "a": "They can mask hypoglycaemic symptoms and may worsen glycaemic control by reducing gluconeogenesis.",
-    "past": true
-   },
-   {
-    "q": "List and explain the management of β‑blocker overdose.",
-    "a": "Initial: airway, breathing, circulation; give activated charcoal if within 1 h; treat bradycardia with atropine; treat hypotension with IV fluids and vasopressors; consider lipid emulsion therapy for lipophilic β‑blockers."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 70‑year‑old man with COPD is started on metoprolol for hypertension. Which of the following is the most appropriate next step?",
-    "o": [
-     "Switch to a non‑selective β‑blocker",
-     "Use a cardioselective β1‑blocker",
-     "Add a bronchodilator",
-     "Discontinue antihypertensive therapy"
-    ],
-    "a": 1,
-    "e": "Cardioselective β1‑blockers spare β2‑bronchial receptors."
-   },
-   {
-    "q": "A 55‑year‑old man with hypertension and asthma is prescribed propranolol. He develops wheeze. Which statement is correct?",
-    "o": [
-     "Propranolol is safe in asthma",
-     "Propranolol increases heart rate",
-     "Propranolol blocks β2 receptors causing bronchospasm",
-     "Propranolol improves lung function"
-    ],
-    "a": 2,
-    "e": "Non‑selective β‑blockers block β2‑bronchial receptors."
-   },
-   {
-    "q": "In heart failure with EF 35%, the target heart rate during β‑blocker titration is:",
-    "o": [
-     "50‑60 bpm",
-     "<70 bpm",
-     "<50 bpm",
-     "80‑90 bpm"
-    ],
-    "a": 0,
-    "e": "Guidelines recommend 50‑60 bpm."
-   },
-   {
-    "q": "A 45‑year‑old HIV patient on efavirenz develops bradycardia after starting atenolol. What is the most likely explanation?",
-    "o": [
-     "Efavirenz increases atenolol levels",
-     "Efavirenz decreases atenolol levels",
-     "Efavirenz has no effect on atenolol",
-     "Atenolol is renally cleared"
-    ],
-    "a": 3,
-    "e": "Atenolol is renally cleared; efavirenz does not significantly alter its levels."
-   },
-   {
-    "q": "Which of the following is a contraindication to β‑blocker use?",
-    "o": [
-     "Asthma",
-     "Stable angina",
-     "Hypertension",
-     "Heart failure with reduced EF"
-    ],
-    "a": 0,
-    "e": "Asthma is a contraindication for non‑selective β‑blockers."
-   }
-  ],
-  "cases": [],
-  "mistakes": [
-   "Assuming propranolol is safe in asthma",
-   "Using atenolol in patients with renal failure without dose adjustment",
-   "Failing to monitor BP/HR when titrating β‑blockers in heart failure",
-   "Misinterpreting a rash as allergic reaction without considering drug‑induced hypersensitivity",
-   "Ignoring the masking of hypoglycaemia in diabetic patients",
-   "Not continuing β‑blocker peri‑operatively leading to rebound tachycardia",
-   "Overlooking the need for cardioselectivity in COPD patients",
-   "Treating tremor in Graves’ disease with propylthiouracil instead of a β‑blocker or alternative"
-  ],
-  "exam": [
-   "A 55‑year‑old man with hypertension and COPD is started on propranolol. He develops wheeze and dyspnoea. What is the most likely explanation? — Propranolol is a non‑selective β‑blocker that blocks β2 receptors in bronchial smooth muscle, precipitating bronchospasm.",
-   "A 68‑year‑old woman with EF 30% is on carvedilol and reports fatigue and dizziness. What is the first step in management? — Check blood pressure and heart rate; if SBP <90 mmHg or HR <50 bpm, reduce carvedilol dose or pause until stable.",
-   "A 45‑year‑old HIV patient on efavirenz develops bradycardia after starting atenolol. What is the most likely cause? — Atenolol is renally cleared; efavirenz does not significantly increase its levels. The bradycardia is likely due to atenolol’s pharmacodynamic effect.",
-   "A 60‑year‑old man with atrial fibrillation on metoprolol has a new episode of syncope. What is the most appropriate next step? — Check pulse and blood pressure; if HR <50 bpm or SBP <90 mmHg, discontinue metoprolol and treat with atropine or temporary pacing if needed.",
-   "A 70‑year‑old woman with COPD is prescribed bisoprolol. She reports cold hands and fatigue. What dose adjustment is indicated? — Reduce bisoprolol dose or switch to a cardioselective agent with a lower β2‑blocking effect; monitor for bradycardia and hypotension.",
-   "A 50‑year‑old man with hypertension is on atenolol and develops a rash and itching. What is the likely diagnosis? — Drug‑induced hypersensitivity reaction; consider switching to a different β‑blocker or discontinuing if severe.",
-   "A 30‑year‑old woman with asthma is prescribed timolol eye drops for glaucoma. What complication should be monitored? — Systemic absorption can cause bronchospasm; monitor respiratory status and consider switching to a non‑β‑blocker eye drop.",
-   "A 65‑year‑old man with heart failure is on furosemide and lisinopril. He is now started on metoprolol. What is the target heart rate during titration? — Aim for 50‑60 bpm while monitoring BP and symptoms.",
-   "A patient with severe anxiety is prescribed a β‑blocker. They feel physically calm but still have intense mental worry. What explains this dissociation? — β‑blockers block peripheral β1 receptors, reducing physical symptoms, but do not cross the blood‑brain barrier to affect central anxiety pathways.",
-   "A 70‑year‑old man with ischemic heart disease on chronic β‑blocker is scheduled for elective hemicolectomy. What peri‑operative management is recommended? — Continue β‑blocker until the day of surgery; avoid abrupt withdrawal to prevent rebound tachycardia and arrhythmia.",
-   "An adult with Graves’ disease has tremor, anxiety, and palpitations. β‑blockers are contraindicated due to asthma. Which alternative drug can control tremor? — Use a non‑β‑adrenergic agent such as a calcium channel blocker (e.g., verapamil) or a centrally acting antihypertensive like clonidine.",
-   "A 58‑year‑old man with COPD requires a β‑blocker for hypertension. Which receptor selectivity is most important to minimize bronchospasm risk? — Use a cardioselective β1‑blocker (metoprolol, bisoprolol, atenolol).",
-   "A 16‑year‑old with LQT3 syndrome and recurrent syncope despite maximal β‑blocker therapy is evaluated for sudden death prevention. What is the definitive device therapy? — Implantable cardioverter‑defibrillator (ICD).",
-   "How do β‑blockers decrease blood pressure through their primary mechanism of action? — They reduce sympathetic outflow, lowering heart rate and myocardial contractility, thereby decreasing cardiac output and systemic vascular resistance."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-10",
-  "checked": "2026-11-10"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

@@ -1,558 +1,437 @@
 {
  "medical": true,
+ "clinicalScope": "Fungal infections in adults in East African and other low-resource hospitals",
+ "title": "Fungi and mycoses",
  "subject": "Microbiology & immunology",
- "summary": "Fungi cause a spectrum of infections from superficial skin disease to life‑threatening systemic mycoses. Understanding host risk, typical presentations, limited diagnostics and pragmatic treatment is essential for clinicians in East African hospitals.",
+ "summary": "Fungi are organisms that can live on skin, in soil, or inside the body and sometimes cause infection. Mycoses range from mild superficial rashes to serious disease in people with weak immunity, especially advanced HIV.",
  "aka": [
-  "Mycoses",
-  "Fungal infections"
+  "Mycoses"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Fungi such as Candida, Cryptococcus, dermatophytes and endemic dimorphic fungi"
+  },
+  {
+   "a": "Spread",
+   "b": "Inhaled spores, skin contact, or endogenous overgrowth after antibiotics or immune suppression"
+  },
+  {
+   "a": "Key test",
+   "b": "KOH wet mount, India ink, culture, histology, or beta-D-glucan where available"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Topical azoles for skin disease; systemic amphotericin B or fluconazole for invasive disease"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Fungi are eukaryotic organisms with cell walls containing chitin and β‑D‑glucan. In humans they act as opportunistic pathogens when immunity is impaired or skin barriers are broken.",
+   "h": "Classification and overview",
+   "p": "Fungi are eukaryotic organisms that cause mycoses grouped by depth and host immunity. Categories are superficial, subcutaneous, opportunistic systemic, and endemic dimorphic infections.",
    "b": [
-    "Broad categories: superficial, subcutaneous, opportunistic systemic, endemic dimorphic.",
-    "Key hosts: HIV/AIDS, diabetes, malnutrition, steroid use, chemotherapy."
+    "Superficial mycoses affect skin, hair, or nails without invading living tissue, such as tinea infections.",
+    "Subcutaneous mycoses follow traumatic inoculation and stay in skin and deeper soft tissue.",
+    "Opportunistic systemic mycoses occur mainly in advanced HIV, diabetes, malnutrition, or after steroids or chemotherapy.",
+    "Endemic dimorphic fungi grow as moulds in the environment and yeasts in the body, with geographic distribution.",
+    "Common pathogens include Candida, Cryptococcus, dermatophytes, Histoplasma, and Blastomyces.",
+    "In East Africa, cryptococcosis and histoplasmosis are important causes of illness in people with advanced HIV."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Most pathogenic fungi grow as yeasts (single cells) or hyphae (filamentous). Dimorphic species exist as molds in the environment and as yeasts in tissue.",
+   "h": "Morphology and structure",
+   "p": "Fungi exist as yeasts, moulds, or both, depending on species and temperature. Their cell walls contain chitin and beta-D-glucan, which are targets for diagnosis and treatment.",
    "b": [
-    "Cell wall components (chitin, β‑D‑glucan) trigger immune response.",
-    "Thermal dimorphism allows survival at 25 °C (environment) and 37 °C (human)."
+    "Yeasts are single oval or round cells that reproduce by budding or fission.",
+    "Moulds are branching filaments called hyphae that form a network termed mycelium.",
+    "Dimorphic fungi switch between mould form in the environment and yeast form in human tissue.",
+    "Pseudohyphae are chains of elongated yeast cells seen in Candida species.",
+    "The cell wall includes chitin and beta-D-glucan, absent from human cells.",
+    "Ergosterol is the main fungal membrane sterol and is the target of azoles and polyenes."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Fungi reach the host by inhalation, direct skin contact, or via contaminated medical devices. Endemic dimorphic fungi are acquired from soil; Candida spreads from endogenous flora.",
+   "h": "Virulence factors",
+   "p": "Fungal virulence depends on adhesion, survival in host tissues, and evasion of immune destruction. Capsules, melanin, and temperature tolerance help fungi cause disease.",
    "b": [
-    "Inhaled conidia → pulmonary infection → hematogenous spread (e.g., Histoplasma).",
-    "Skin breach → subcutaneous infection (e.g., Sporotrichosis)."
+    "Cryptococcus neoformans has a polysaccharide capsule that reduces phagocytosis by immune cells.",
+    "Melanin in Cryptococcus and some dimorphic fungi protects against oxidative killing.",
+    "Thermal dimorphism allows Histoplasma and Blastomyces to survive at body temperature as yeast.",
+    "Candida forms biofilms on catheters and dentures that resist antifungal drugs and host defences.",
+    "Adhesins help Candida bind to mucosal and damaged epithelial surfaces.",
+    "Secreted enzymes such as phospholipases and proteases can damage host tissues and aid invasion."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Clinical disease depends on organism and host immunity. In low‑resource settings the most common are:",
+   "h": "Transmission and epidemiology",
+   "p": "Transmission varies by species and includes environmental exposure, person-to-person contact, and endogenous overgrowth. Risk is greatest with advanced HIV, diabetes, malnutrition, steroids, chemotherapy, or broad-spectrum antibiotics.",
    "b": [
-    "Superficial: tinea corporis, onychomycosis – itchy, ring‑shaped lesions.",
-    "Mucocutaneous: oral thrush, esophageal candidiasis – painful white plaques, dysphagia.",
-    "Opportunistic systemic: Pneumocystis jirovecii pneumonia (PCP), disseminated candidiasis, cryptococcal meningitis – fever, respiratory failure, meningeal signs.",
-    "Endemic dimorphic: Histoplasma capsulatum, Blastomyces dermatitidis – chronic cough, weight loss, hepatosplenomegaly."
+    "Cryptococcus and Histoplasma are acquired by inhaling spores from soil, often contaminated by bird or bat droppings.",
+    "Dermatophytes spread by direct contact with infected people, animals, or contaminated surfaces.",
+    "Candida is usually endogenous and overgrows after antibiotics, in diabetes, or with immune suppression.",
+    "Subcutaneous fungi enter through minor skin trauma, especially in agricultural workers.",
+    "Advanced HIV is the major risk factor for cryptococcal meningitis and Pneumocystis pneumonia in East Africa.",
+    "Malnutrition, diabetes, and prolonged steroids increase susceptibility to invasive fungal disease."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Limited laboratory capacity requires a stepwise approach: clinical suspicion, bedside microscopy, and targeted tests when available.",
-   "t": [
-    {
-     "a": "KOH wet mount of skin scrapings",
-     "b": "Confirms presence of fungal hyphae or yeast; a positive result supports tinea or candidiasis."
-    },
-    {
-     "a": "India ink stain of CSF",
-     "b": "Detects encapsulated yeast of Cryptococcus; a positive result confirms cryptococcal meningitis."
-    },
-    {
-     "a": "Serum β‑D‑glucan",
-     "b": "Elevated in PCP and many invasive fungi; helps when culture unavailable. If unavailable, rely on clinical picture and radiology."
-    },
-    {
-     "a": "Chest X‑ray / portable ultrasound",
-     "b": "Shows diffuse interstitial infiltrates in PCP or cavitary lesions in histoplasmosis; guides further testing."
-    },
-    {
-     "a": "Culture on Sabouraud agar (if lab present)",
-     "b": "Identifies species; not essential for immediate management in resource‑limited settings."
-    }
+   "h": "Pathogenesis and host response",
+   "p": "Fungal spores enter through skin, lungs or gut. In healthy people innate barriers and cell-mediated immunity clear them; in immunocompromised hosts fungi invade tissue and cause disease.",
+   "b": [
+    "Inhaled spores reach alveoli and are engulfed by macrophages.",
+    "CD4 T lymphocytes activate macrophages to kill intracellular fungi.",
+    "HIV or steroid use lowers CD4 function, permitting fungal growth.",
+    "Hyphae or yeast invade lung, blood, brain or skin.",
+    "Tissue invasion causes inflammation, fever and organ dysfunction.",
+    "Superficial fungi colonise keratin without invading deeper tissue."
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Therapy combines antifungal agents with correction of underlying immunosuppression where possible.",
+   "h": "Clinical manifestations",
+   "p": "Fungal disease ranges from itchy skin rashes to fatal pneumonia or meningitis, depending on site and immune status.",
    "b": [
-    "Fluconazole – first‑line for most Candida mucocutaneous disease and cryptococcal meningitis (induction 2 weeks, then consolidation). Chosen for oral availability and low toxicity.",
-    "Amphotericin B deoxycholate – preferred for severe disseminated candidiasis, PCP, and endemic dimorphic infections when IV access possible; avoided if renal function unknown.",
-    "Trimethoprim‑sulfamethoxazole – drug of choice for PCP; also covers some bacterial co‑infections. Avoid in severe sulfa allergy.",
-    "Adjunctive measures – control diabetes, reduce steroids, start antiretroviral therapy in HIV, ensure clean wound care."
+    "Itchy annular scaly rash with central clearing suggests tinea corporis.",
+    "White plaques on oral mucosa that scrape off suggest oral candidiasis.",
+    "Fever, cough, hypoxia and diffuse infiltrates suggest Pneumocystis pneumonia.",
+    "Headache, fever, neck stiffness and confusion suggest cryptococcal meningitis.",
+    "Painless skin nodules or ulcers may follow minor trauma in endemic areas.",
+    "Nail thickening, discolouration and crumbling suggest onychomycosis."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis depends on specimen type and available tests; microscopy is fast, culture identifies species, and antigen tests guide rapid treatment.",
+   "b": [
+    "KOH wet mount shows hyphae or yeast within minutes.",
+    "Gram stain shows budding yeasts in blood or cerebrospinal fluid.",
+    "Fungal culture grows the organism but may take days to weeks.",
+    "Cryptococcal antigen in blood or cerebrospinal fluid supports meningitis.",
+    "Beta-D-glucan is elevated in invasive candidiasis and Pneumocystis pneumonia.",
+    "Histology with special stains shows tissue invasion by fungi."
    ],
    "t": [
     {
-     "a": "Monitor renal function and electrolytes",
-     "b": "Needed when using amphotericin B; if labs unavailable, watch for rising creatinine symptoms (oliguria, fatigue)."
+     "a": "KOH preparation",
+     "b": "Detects fungal elements in skin, nail or respiratory specimens."
     },
     {
-     "a": "Therapeutic drug monitoring for fluconazole (if available)",
-     "b": "Ensures adequate levels in meningitis; if unavailable, use standard duration and clinical response."
+     "a": "Fungal culture",
+     "b": "Identifies species and guides antifungal choice."
+    },
+    {
+     "a": "Cryptococcal antigen",
+     "b": "Positive result supports cryptococcal meningitis."
+    },
+    {
+     "a": "Beta-D-glucan",
+     "b": "Elevated in invasive fungal infection, not specific to one species."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points examiners love:",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Antifungals target fungal cell walls or membranes; choice depends on infection site, severity and drug availability.",
    "b": [
-    "Distinguish PCP (dry cough, normal chest X‑ray early, β‑D‑glucan ↑) from bacterial pneumonia.",
-    "Remember cryptococcal meningitis presents with raised intracranial pressure; therapeutic lumbar puncture is lifesaving.",
-    "In HIV patients with CD4 < 200 cells/µL, any oral thrush warrants evaluation for esophageal candidiasis.",
-    "When cultures are not possible, a KOH positive result is sufficient to start topical azoles for tinea."
+    "Topical azoles treat superficial skin and mucosal candidiasis.",
+    "Oral terbinafine is first-line for dermatophyte nail infection.",
+    "Fluconazole treats oropharyngeal candidiasis and cryptococcal meningitis.",
+    "Amphotericin B binds ergosterol and is used for severe invasive mycoses.",
+    "Flucytosine is combined with amphotericin B for cryptococcal meningitis.",
+    "Echinocandins treat invasive candidiasis where available."
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Fungi are eukaryotic organisms with cell walls containing chitin and ergosterol, distinct from bacteria and viruses. Resistance emerges through mutations in ergosterol synthesis, efflux pump overexpression, and biofilm formation, complicating treatment in immunocompromised patients.",
+   "b": [
+    "Azole resistance via ergosterol pathway mutations",
+    "Amphotericin B resistance through membrane changes",
+    "Echinocandin resistance in Candida glabrata",
+    "Multidrug resistance in Cryptococcus neoformans",
+    "Biofilm formation on indwelling devices reduces drug penetration",
+    "Cross-resistance between azole and flucytosine"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Preventing fungal infections focuses on avoiding exposure, boosting host immunity, and early detection. In resource-limited settings, simple measures and infection control are vital.",
+   "b": [
+    "Avoid soil and bird droppings to prevent endemic fungi",
+    "Antiretroviral therapy reduces opportunistic fungal risk",
+    "Control blood glucose in diabetes to lower infection risk",
+    "Screen HIV patients with CD4 counts below 200 cells/µl",
+    "Use sterile techniques for central line insertion",
+    "Isolate patients with suspected endemic mycoses"
+   ],
+   "t": [
+    {
+     "a": "CD4 count",
+     "b": "Below 200 cells/µl indicates high risk for PCP; prophylaxis indicated"
+    },
+    {
+     "a": "Beta-D-glucan assay",
+     "b": "Elevated suggests fungal infection; supports PCP diagnosis when clinical suspicion exists"
+    }
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Fungal infections can progress from localized disease to life-threatening systemic illness, especially when diagnosis is delayed or host immunity is severely compromised. Complications depend on the fungus and anatomical site.",
+   "b": [
+    "Acute respiratory failure from widespread PCP infection",
+    "Meningitis with Cryptococcus neoformans in HIV patients",
+    "Endocarditis with vegetations on damaged heart valves",
+    "Chronic cavitary lung disease from Aspergillus fumigatus",
+    "Cutaneous dissemination with extensive tissue necrosis",
+    "Organ failure secondary to overwhelming fungal sepsis"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect you to recognise classic presentations, link risk factors to specific fungi, and choose appropriate investigations. Focus on distinguishing endemic from opportunistic mycoses and interpreting key lab tests.",
+   "b": [
+    "Ask about HIV status, diabetes, and steroid use in every case",
+    "Look for oral thrush as a sign of immunosuppression",
+    "Chest X-ray may show diffuse infiltrates in PCP",
+    "Urine antigen testing aids Cryptococcus diagnosis",
+    "Serum galactomannan supports Aspergillus infection",
+    "Skin scrapings with KOH prep confirm dermatophyte infection"
+   ],
+   "t": [
+    {
+     "a": "Histopathology with GMS stain",
+     "b": "Reveals fungal elements in tissue; gold standard for tissue diagnosis"
+    },
+    {
+     "a": "Cryptococcal latex agglutination",
+     "b": "Detects antigen in serum or CSF; useful for screening and monitoring treatment"
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapid respiratory deterioration in suspected PCP or disseminated candidiasis.",
-  "Altered mental status with meningeal signs – suspect cryptococcal meningitis.",
-  "Severe renal impairment after amphotericin B initiation."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is β‑D‑glucan not specific for a single fungus?",
-   "a": "It is a cell‑wall component of many yeasts and molds, so elevation indicates invasive fungal infection but not the exact species."
+   "q": "What is the most common opportunistic fungal infection in HIV/AIDS patients?",
+   "a": "Pneumocystis jirovecii pneumonia (PCP)."
   },
   {
-   "q": "Can topical antifungals treat systemic disease?",
-   "a": "No; they only act on skin or mucosal surfaces. Systemic disease requires oral or IV agents."
+   "q": "Which endemic dimorphic fungus causes chronic cavitary lung disease in East Africa?",
+   "a": "Sporothrix schenckii."
   },
   {
-   "q": "What is the first step if a patient cannot afford fluconazole?",
-   "a": "Use high‑dose itraconazole if available, or consider amphotericin B deoxycholate despite toxicity, after weighing risks."
+   "q": "What skin finding suggests fungal infection in a diabetic patient?",
+   "a": "Intertriginous erythema with chronic ulceration."
   }
  ],
  "exam": [
-  "A 35‑year‑old HIV patient with CD4 150 presents with dry cough and hypoxia – what is your next diagnostic step and why? — Order β‑D‑glucan and a chest X‑ray; a positive β‑D‑glucan with interstitial infiltrates points to PCP, prompting TMP‑SMX therapy.",
-  "A febrile child with a chronic ulcer on the hand after a thorn injury – which fungus is most likely and how would you confirm it? — Suspect Sporothrix schenckii; perform KOH mount and culture on Sabouraud agar; a cigar‑shaped budding yeast at 37 °C confirms diagnosis.",
-  "You have a patient with meningitis signs, elevated opening pressure, and India ink shows encapsulated yeast – what is the immediate management? — Start high‑dose fluconazole (or amphotericin B if severe) and perform therapeutic lumbar puncture to relieve pressure.",
-  "A diabetic patient presents with intertriginous erythema and satellite papules – what is the most likely organism and first‑line therapy? — Candida species; treat with topical azole (clotrimazole) and improve glycemic control.",
-  "In a resource‑limited hospital, cultures are unavailable; how do you diagnose PCP? — Rely on clinical picture (dry cough, hypoxia), chest X‑ray showing diffuse bilateral infiltrates, and a positive serum β‑D‑glucan; start TMP‑SMX empirically.",
-  "Why is amphotericin B avoided in a patient with known chronic kidney disease, and what alternative can be used for severe cryptococcal meningitis? — Amphotericin B is nephrotoxic; fluconazole can be used for induction if renal risk outweighs benefit, monitoring intracranial pressure.",
-  "A patient on long‑term steroids develops oral white plaques that can be scraped off – what is the diagnosis and why must you look for esophageal involvement? — Oral thrush (candidiasis); in immunosuppressed hosts it often extends to the esophagus causing dysphagia, requiring systemic therapy.",
-  "How does HIV infection predispose to fungal infections and which immune cell is most important? — CD4+ T‑lymphocytes orchestrate cell‑mediated immunity; their depletion impairs clearance of intracellular fungi like Pneumocystis and Cryptococcus."
+  "How do you suspect PCP in an HIV patient with fever and dry cough — rapid antigen test or BAL microscopy showing cysts?",
+  "Which single finding distinguishes endemic fungal infection from TB on chest X-ray — well-defined nodules with calcification?",
+  "Why is fluconazole avoided in suspected cryptococcal meningitis — poor CNS penetration without intrathecal therapy?",
+  "What clinical sign suggests cutaneous mucormycosis in a diabetic — rapidly progressive necrotic ulcer with black eschar?",
+  "Which laboratory test is first-line for PCP diagnosis — sputum smear for cysts or BAL fluid microscopy?",
+  "Why are echinocandins preferred over amphotericin B for initial candidemia — better safety, IV/PO switchable?",
+  "What differentiates paracoccidioidomycosis from other endemic mycoses — mucosal ulceration with 'moth-eaten' appearance?",
+  "How do you rule out fungal ball in aspergilloma — chest CT showing cavitary lesion with air-fluid level?",
+  "Which sign on fundoscopy indicates retinal cryptococcosis — multiple cream-coloured lesions with hazy borders?",
+  "Why is isavuconazole preferred over voriconazole in resource-limited settings — narrower drug interactions, once-daily dosing?",
+  "What is the key public health measure to prevent endemic fungal exposure — avoid soil contamination of wounds"
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old HIV-positive patient presents with fever, dry cough, and dyspnea. Chest X-ray shows bilateral interstitial infiltrates. Which investigation is most rapid for confirming *Pneumocystis jirovecii* pneumonia in this setting?",
+   "o": [
+    "Sputum Gram stain",
+    "Serum beta-D-glucan",
+    "Bronchoalveolar lavage microscopy",
+    "Urine antigen test",
+    "Blood culture"
+   ],
+   "a": 1,
+   "e": "Beta-D-glucan is a fungal cell wall component elevated in PCP and provides rapid non-invasive support; however, BAL microscopy with immunofluorescence remains the gold standard for direct confirmation. Sputum Gram stain is insensitive for PCP. Urine antigen and blood culture are not standard for this entity."
+  },
+  {
+   "q": "A 45-year-old man with uncontrolled diabetes mellitus presents with a painful, erythematous, warm swelling over the left shin, progressing over one week. No central necrosis is seen. Which fungal entity is most likely?",
+   "o": [
+    "Aspergillus fumigatus",
+    "Candida albicans",
+    "Rhinosporidium seeberi",
+    "Blastomyces dermatitidis",
+    "Mucorales"
+   ],
+   "a": 4,
+   "e": "Mucormycosis (Mucorales) classically affects immunocompromised or diabetic patients, presenting as rapidly progressive necrotic soft tissue swelling, often over extremities. Candida typically causes mucocutaneous or genital disease, not unilateral limb swelling. Aspergillus more commonly causes pulmonary disease. Blastomyces and Rhinosporidium present with different chronic cutaneous or nasal presentations."
+  },
+  {
+   "q": "A 58-year-old kidney transplant recipient on tacrolimus presents with progressive dyspnea and nonproductive cough of three weeks duration. Chest X-ray shows diffuse reticulonodular opacities. Which serological marker is most useful as an initial screening test?",
+   "o": [
+    "Anti-nuclear antibody",
+    "Beta-D-glucan",
+    "C-reactive protein",
+    "HIV antibody",
+    "Serum galactomannan"
+   ],
+   "a": 1,
+   "e": "Beta-D-glucan detects cell wall component shared by many fungi including *Pneumocystis* and *Candida*, making it a useful broad-screening tool in immunocompromised hosts. Galactomannan is specific for *Aspergillus*. ANA, CRP and HIV serology do not directly confirm fungal infection in this context."
+  },
+  {
+   "q": "A 62-year-old man with AIDS (CD4+ count 85 cells/µL) presents with fever, dry cough, and dyspnea. He is started on empirical antibiotics without improvement. Which finding would most strongly support a diagnosis of *Pneumocystis jirovecii* pneumonia?",
+   "o": [
+    "Peripheral blood eosinophilia",
+    "Hypoxemia with A-a gradient",
+    "Hyperglycemia",
+    "Thrombocytopenia",
+    "Elevated serum creatinine"
+   ],
+   "a": 1,
+   "e": "Hypoxemia out of proportion to clinical findings (increased alveolar-arterial gradient) is a hallmark of PCP physiology. Eosinophilia, hyperglycemia, thrombocytopenia and renal impairment are non-specific and may occur in many conditions but do not directly support the diagnosis."
+  },
+  {
+   "q": "A 35-year-old HIV-negative farmer in rural East Africa presents with a chronic, slowly healing ulcer on the lower leg, present for six months. Microscopy of exudate shows broad-based budding yeast forms. Which fungus is most likely responsible?",
+   "o": [
+    "Candida albicans",
+    "Histoplasma capsulatum",
+    "Sporothrix schenckii",
+    "Blastomyces dermatitidis",
+    "Cryptococcus neoformans"
+   ],
+   "a": 2,
+   "e": "Sporothrix schenckii causes sporotrichosis, a subcutaneous infection typically acquired via traumatic inoculation (e.g., thorns, soil) in agricultural workers. It presents as a chronic ulcerating nodule with lymphangitic spread. The yeast form (broad-based budding) is characteristic on microscopy. Histoplasma and Blastomyces typically cause pulmonary disease; Cryptococcus causes meningoencephalitis in immunocompromised hosts."
+  },
+  {
+   "q": "A 50-year-old man with chronic steroid use for rheumatoid arthritis develops fever and productive cough with bloody sputum. Chest CT shows a cavitary lesion with an air-fluid level in the right upper lobe. Which fungus is most likely?",
+   "o": [
+    "Aspergillus fumigatus",
+    "Candida albicans",
+    "Mucorales",
+    "Cryptococcus neoformans",
+    "Blastomyces dermatitidis"
+   ],
+   "a": 0,
+   "e": "Aspergillus fumigatus commonly causes invasive pulmonary aspergillosis in immunocompromised hosts (e.g., steroid use), presenting with fever, productive cough, and cavitary lung lesions with air-fluid levels ('air crescent' sign later). Mucorales typically presents as necrotic sinus or orbital disease, not isolated cavitary lung lesions. Candida, Cryptococcus and Blastomyces have distinct presentations."
+  },
+  {
+   "q": "A 32-year-old HIV-positive patient on ART presents with progressive dyspnea and dry cough for 3 weeks. Temperature 37.8°C, O2 sat 88% on room air. Chest X-ray shows bilateral interstitial infiltrates. Which investigation is most appropriate for rapid diagnosis?",
+   "o": [
+    "Sputum Gram stain and culture",
+    "Serum beta-D-glucan",
+    "Tuberculin skin test",
+    "Urinary antigen test for Legionella",
+    "Bronchoscopy with lavage for PCR"
+   ],
+   "a": 1,
+   "e": "Serum beta-D-glucan is a cell wall component elevated in Pneumocystis jirovecii pneumonia (PCP), the most common opportunistic fungal infection in HIV. Sputum Gram stain has low yield. Tuberculin test is for TB. Urinary antigen targets bacteria. Bronchoscopy is invasive and not first-line for PCP."
+  },
+  {
+   "q": "A 4-year-old child with severe malnutrition presents with fever, cough, and respiratory distress. Chest X-ray shows bilateral interstitial infiltrates. The child is not known to be HIV-positive. Which antifungal is first-line for suspected PCP in this clinical setting?",
+   "o": [
+    "Fluconazole",
+    "Amphotericin B deoxycholate",
+    "Co-trimoxazole (Septrin)",
+    "Itraconazole",
+    "Flucytosine"
+   ],
+   "a": 2,
+   "e": "Co-trimoxazole is the first-line treatment and prophylaxis for Pneumocystis jirovecii pneumonia, regardless of age or HIV status, as PCP is an opportunistic infection in immunocompromised hosts. Fluconazole and itraconazole have limited activity against Pneumocystis. Amphotericin B is reserved for severe systemic mycoses."
+  },
+  {
+   "q": "A 38-year-old male living with HIV, CD4 count 85 cells/µL, presents with fever and dyspnea. He is started on Co-trimoxazole but develops high fever, rigors, and worsening respiratory symptoms 1 hour after the first dose. What is the most likely cause?",
+   "o": [
+    "Drug hypersensitivity syndrome",
+    "Underlying tuberculosis unmasking",
+    "Severe PCP progression",
+    "Acute kidney injury from co-trimoxazole",
+    "Fungal superinfection"
+   ],
+   "a": 1,
+   "e": "Immune reconstitution inflammatory syndrome (IRIS) unmasking tuberculosis is a well-recognized phenomenon when antiretroviral therapy or prophylaxis is started in advanced HIV. The inflammatory response to previously undiagnosed TB causes acute worsening. Co-trimoxazole hypersensitivity typically presents with rash and eosinophilia, not isolated respiratory decline."
+  },
+  {
+   "q": "A 55-year-old diabetic patient presents with a painful, erythematous, warm swelling over the right foot, initially a small ulcer with black eschar. Temperature 38.2°C. Which fungal infection should be suspected, and what is the key diagnostic feature?",
+   "o": [
+    "Cutaneous candidiasis, identified by pseudohyphae on KOH mount",
+    "Chromoblastomycosis, identified by sclerotic bodies (Murphy's bodies) on histology",
+    "Sporotrichosis, identified by lymphangitic spread",
+    "Zygomycosis (Mucormycosis), identified by broad-angle septate hyphae on tissue",
+    "Aspergillosis, identified by air crescent sign on CT"
+   ],
+   "a": 3,
+   "e": "Zygomycosis (Mucormycosis) commonly affects diabetic patients, especially with ketoacidosis, and presents with rapidly progressive necrotic soft tissue infection. The key histological feature is broad, non-septate or wide-angle septate hyphae. Candida shows pseudohyphae. Aspergillosis typically affects sinuses or lungs. Sporotrichosis presents as lymphocutaneous nodules."
+  },
+  {
+   "q": "A 28-year-old male, HIV-positive, CD4 count 200 cells/µL, presents with multiple painless ulcers on the skin of the arms and legs, each with a necrotic center and raised border. No respiratory symptoms. What is the most likely diagnosis?",
+   "o": [
+    "Cutaneous candidiasis",
+    "Disseminated histoplasmosis",
+    "Chromoblastomycosis",
+    "Penicilliosis marneffei",
+    "Zygomycosis"
+   ],
+   "a": 4,
+   "e": "Penicilliosis marneffei (Penicillium marneffei) is an endemic opportunistic fungal infection in Southeast Asia and parts of East Africa, occurring in HIV patients with CD4 < 200 cells/µL. It classically presents as multiple umbilicated papules or ulcers with necrotic centers on the face and extremities. Histology shows cigar-shaped yeast with transverse septation."
+  },
+  {
+   "q": "A 60-year-old male, post-kidney transplant on tacrolimus and prednisone, presents with fever, cough, and dyspnea. Chest CT shows a cavitary lesion in the right upper lobe with an air crescent sign. Sputum culture grows Aspergillus. Which antifungal is the standard step-down therapy after initial IV treatment?",
+   "o": [
+    "Fluconazole",
+    "Voriconazole",
+    "Amphotericin B",
+    "Caspofungin",
+    "Terbinafine"
+   ],
+   "a": 1,
+   "e": "Voriconazole is the first-line treatment for invasive aspergillosis, including step-down therapy after initial IV control. Fluconazole has poor activity against Aspergillus. Amphotericin B is used for initial severe disease or intolerance. Caspofungin is an echinocandin used as salvage or combination therapy, not standard step-down monotherapy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient with advanced HIV presents with fever, dry cough and progressive shortness of breath. Chest X-ray shows bilateral interstitial infiltrates. Name the likely fungal pathogen and the immune defect responsible.",
+   "marks": 5,
+   "answer": "Pneumocystis jirovecii pneumonia. Defect: reduced CD4+ T-lymphocyte count causing impaired cell-mediated immunity. Typical CD4 threshold: less than 200 cells per microlitre. Oxygen saturation often falls on exertion. Beta-D-glucan may be elevated."
+  },
+  {
+   "q": "A diabetic patient has white plaques on the tongue and inner cheeks that can be wiped off, leaving a red base. Name the organism, the likely predisposing factor, and one first-line topical treatment.",
+   "marks": 5,
+   "answer": "Candida albicans oral candidiasis. Predisposing factor: poorly controlled diabetes mellitus. First-line topical treatment: nystatin suspension or miconazole gel applied to the affected mucosa."
+  },
+  {
+   "q": "A farmer has a chronic ulcerated nodule on the foot after minor trauma. Name the likely category of infection and two fungi that can cause it.",
+   "marks": 5,
+   "answer": "Subcutaneous mycosis following traumatic inoculation. Causative fungi include Madurella species and Fonsecaea species. Lesions may drain grains through sinus tracts."
+  },
+  {
+   "q": "A patient on long-term steroids develops fever and multiple skin lesions. Blood cultures grow yeast. Name the likely organism and two key investigations.",
+   "marks": 5,
+   "answer": "Candidaemia from disseminated candidiasis. Investigations: repeat blood cultures and beta-D-glucan assay. Fundoscopy may show retinal lesions. Echocardiography assesses for vegetations."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss invasive candidiasis in a critically ill patient in a low-resource hospital: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Invasive candidiasis is usually caused by Candida albicans or non-albicans species such as Candida glabrata and Candida tropicalis. Risk factors include broad-spectrum antibiotics, central venous catheters, total parenteral nutrition, neutropenia, diabetes mellitus, major surgery and prolonged intensive care stay. In East African low-resource settings, reuse of poorly sterilised equipment and limited hand hygiene can increase risk. **Mechanism (4 marks)** Candida is a commensal yeast of skin and mucous membranes. When mucosal barriers break down or indwelling devices provide a surface, the organism enters the bloodstream and forms biofilms on catheters. It then seeds organs such as the kidneys, liver, spleen, eyes and heart. Neutrophils and macrophages are the main defenders; impaired phagocyte function permits dissemination. **Features (4 marks)** Patients develop fever without an obvious source, hypotension and multiple organ dysfunction. Skin lesions may appear as small painless pustules or macules. Endophthalmitis causes blurred vision. Candida endocarditis produces vegetations on valve leaflets and may cause new murmurs or embolic events. **Investigations (4 marks)** Blood cultures are the key test, though sensitivity is limited. Beta-D-glucan is often elevated because it is a fungal cell-wall component. Echocardiography looks for vegetations. Fundoscopy detects retinal lesions. Urine culture and microscopy may show Candida in renal involvement. **Management (4 marks)** Remove infected central lines where possible. Start systemic antifungal therapy guided by local availability and susceptibility. Use isolation and strict catheter care. Monitor renal function and blood counts during treatment. Step down to oral therapy only when clinically stable and cultures are negative. **Complications (4 marks)** Complications include septic shock, acute kidney injury, endophthalmitis with blindness, candidal endocarditis, stroke from emboli and death. Relapse occurs if the source is not removed or treatment is too short."
+  }
  ],
  "related": [
-  "HIV‑associated opportunistic infections",
-  "Antifungal pharmacology",
-  "Tuberculosis and co‑infection",
-  "Diabetes‑related skin infections",
-  "Endemic mycoses of Africa"
+  "Opportunistic infections in HIV",
+  "Diabetic foot infections",
+  "Tuberculosis diagnostics",
+  "Meningitis workup",
+  "Severe sepsis management",
+  "Nutrition and immunity",
+  "Antifungal stewardship",
+  "Respiratory diagnostics in low-resource settings"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and systematic physical exam allow rapid discrimination between superficial, subcutaneous, opportunistic and endemic fungal infections, even when laboratory support is minimal.",
-    "b": [
-     "Onset and duration of skin or respiratory symptoms (acute vs chronic).",
-     "Exposure history: travel to endemic areas, soil work, animal contact, recent construction, use of corticosteroids or chemotherapy.",
-     "HIV status, CD4 count, diabetes control, malnutrition, pregnancy, renal or hepatic disease.",
-     "Recent antibiotic or broad‑spectrum antifungal use, indwelling catheters, ventilator support.",
-     "Symptoms of systemic spread: fever, weight loss, night sweats, cough, dyspnea, headache, visual changes."
-    ],
-    "t": [
-     {
-      "a": "Skin inspection",
-      "b": "Look for lesion pattern (ring‑shaped, scaly, ulcerated, nodular). Positive ring‑shaped lesion suggests tinea corporis; nodular lymphangitic spread suggests sporotrichosis."
-     },
-     {
-      "a": "Palpation for satellite papules",
-      "b": "Gentle pressure around erythematous patches. Presence of satellite papules supports candidal intertrigo."
-     },
-     {
-      "a": "Mucosal scraping",
-      "b": "Scrape oral or esophageal plaques with a tongue depressor. White plaques that wipe off leaving erythema indicate Candida; non‑wiping plaques suggest other etiologies."
-     },
-     {
-      "a": "Chest auscultation",
-      "b": "Diffuse crackles may indicate PCP or endemic dimorphic pneumonia; absent findings do not exclude early disease."
-     },
-     {
-      "a": "Fundoscopic exam (if available)",
-      "b": "Look for papilledema or cryptococcal choroiditis; absence does not rule out meningitis."
-     },
-     {
-      "a": "Bedside lumbar puncture (if safe)",
-      "b": "Opening pressure >250 mm H2O suggests cryptococcal meningitis; CSF appearance alone cannot differentiate fungal from bacterial meningitis."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a stepwise algorithm: bedside microscopy, rapid antigen or molecular tests, then culture or histopathology when resources allow.",
-    "b": [
-     "Direct KOH mount of skin scrapings or sputum – answers “is there fungal elements?” Positive hyphae or yeast confirm presence; cannot identify species.",
-     "India ink of CSF – answers “is Cryptococcus present?” Encapsulated yeast seen = positive; sensitivity ~70 %.",
-     "Serum (1→3)-β‑D‑glucan – answers “is there invasive fungal infection?” Value ≥80 pg/mL supports PCP, candidemia, or invasive aspergillosis; false‑positive with hemodialysis filters.",
-     "Cryptococcal antigen lateral flow assay (CrAg LFA) – answers “is Cryptococcus present?” Positive in serum or CSF confirms diagnosis; titers guide severity.",
-     "Gomori methenamine silver (GMS) stain of tissue – answers “what morphology is present?” Budding yeasts with capsule = Cryptococcus; narrow‑based buds = Blastomyces.",
-     "Chest X‑ray – answers “is there pulmonary infiltrate?” Diffuse interstitial pattern suggests PCP; focal cavitary lesion suggests Histoplasma or Blastomyces.",
-     "If culture unavailable: rely on clinical algorithm plus rapid tests; treat empirically according to most likely pathogen."
-    ],
-    "t": [
-     {
-      "a": "KOH microscopy",
-      "b": "Detects fungal cell walls; presence of septate hyphae = dermatophyte, pseudohyphae = Candida. Negative does not exclude deep infection."
-     },
-     {
-      "a": "Serum (1→3)-β‑D‑glucan",
-      "b": "Elevated ≥80 pg/mL supports invasive fungal disease; normal <60 pg/mL makes fungal infection unlikely."
-     },
-     {
-      "a": "CrAg LFA (serum/CSF)",
-      "b": "Positive result = cryptococcal infection; quantitative titer >1:1024 predicts high intracranial pressure."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Diffuse ground‑glass opacity = PCP; miliary nodules = disseminated histoplasmosis; cavitary lesion = blastomycosis."
-     },
-     {
-      "a": "CSF analysis (cell count, protein, glucose)",
-      "b": "Elevated protein >100 mg/dL, low glucose <40 mg/dL, lymphocytic predominance suggest fungal meningitis; not specific without antigen."
-     },
-     {
-      "a": "Histopathology with GMS stain",
-      "b": "Visualizes organism morphology; broad, ribbon‑like aseptate hyphae = Mucorales; narrow‑based buds = Blastomyces."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Apply disease‑specific criteria to decide on inpatient versus outpatient management and to gauge prognosis.",
-    "b": [
-     "PCP: Diagnosis = compatible clinical picture + positive (1→3)-β‑D‑glucan or PCR; severity = PaO2 <70 mm Hg or A‑a gradient >35 mm Hg.",
-     "Cryptococcal meningitis: Diagnosis = positive CSF CrAg or India ink; severity = opening pressure >250 mm H2O or CSF CrAg titer >1:1024.",
-     "Disseminated candidiasis: Diagnosis = positive blood culture or sterile‑site tissue with yeast; severity = ≥2 organ systems involved or septic shock.",
-     "Endemic dimorphic infection (Histoplasma, Blastomyces): Diagnosis = compatible exposure + antigen detection in urine/serum or tissue; severity = hepatic involvement, hypoxia, or >30 % weight loss.",
-     "Superficial tinea: Diagnosis = clinical + KOH; severity = extensive body surface area (>30 %) or immunocompromised host."
-    ],
-    "t": [
-     {
-      "a": "PCP severity score",
-      "b": "PaO2 <70 mm Hg or A‑a gradient >35 mm Hg → ICU admission, consider adjunctive steroids."
-     },
-     {
-      "a": "Cryptococcal meningitis pressure grade",
-      "b": "Opening pressure >250 mm H2O → therapeutic lumbar puncture every 24 h until <200 mm H2O."
-     },
-     {
-      "a": "Disseminated candidiasis organ count",
-      "b": "Involvement of ≥2 non‑contiguous sites → treat as severe infection with amphotericin‑based regimen."
-     },
-     {
-      "a": "Histoplasma antigen quantitative cut‑off",
-      "b": "Urine antigen >0.5 ng/mL supports active disease; rising titers during therapy indicate treatment failure."
-     }
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several bacterial, viral and non‑infectious diseases mimic fungal presentations; a focused comparison helps avoid misdiagnosis.",
-    "b": [
-     "TB vs. endemic dimorphic pneumonia – both cause chronic cough and weight loss; TB shows caseating granulomas on sputum smear, whereas dimorphic fungi show antigen positivity.",
-     "Bacterial cellulitis vs. candidal intertrigo – cellulitis presents with warmth, swelling, systemic fever; candidal lesions have satellite papules and are often moist.",
-     "Viral esophagitis vs. Candida esophagitis – viral ulcers are shallow, multiple, and bleed on touch; Candida plaques are white, removable, and cause odynophagia.",
-     "Mucormycosis vs. aspergillosis – both cause sinus or pulmonary disease; Mucorales show broad aseptate hyphae with right‑angle branching on histology."
-    ],
-    "t": [
-     {
-      "a": "TB",
-      "b": "Chronic cough, night sweats, weight loss; positive sputum AFB smear or GeneXpert distinguishes it from dimorphic fungi."
-     },
-     {
-      "a": "Bacterial cellulitis",
-      "b": "Erythema with well‑demarcated margins, fever, leukocytosis; lack of satellite papules and negative KOH point away from Candida."
-     },
-     {
-      "a": "Viral esophagitis (HSV/CMV)",
-      "b": "Endoscopy shows shallow ulcers; PCR from biopsy differentiates from Candida plaques."
-     },
-     {
-      "a": "Mucormycosis",
-      "b": "Rapid tissue necrosis, black eschar; histology shows broad, ribbon‑like aseptate hyphae with 90° branching, unlike septate Aspergillus."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic ladder guides clinicians from rapid stabilization to definitive antifungal therapy, with clear triggers for escalation or referral in low‑resource settings.",
-    "b": [
-     "1. Confirm diagnosis with bedside microscopy (KOH, India ink, Giemsa) or rapid antigen test; if unavailable, base decision on clinical syndrome and risk factors.",
-     "2. Initiate empiric therapy targeting the most likely pathogen: fluconazole for mucocutaneous Candida or cryptococcal meningitis (if mild), amphotericin B deoxycholate (often with flucytosine) for severe disseminated disease, PCP‑directed TMP‑SMX, and itraconazole for sporotrichosis or dimorphic fungi.",
-     "3. Add adjunctive measures: control glucose, reduce steroids, start ART in HIV, ensure hydration and electrolyte balance, and manage intracranial pressure in cryptococcal meningitis with therapeutic lumbar puncture.",
-     "4. Monitor clinical response daily (fever, respiratory status, lesion size) and laboratory markers (renal function, liver enzymes, complete blood count, serum β‑D‑glucan where available).",
-     "5. Escalate if no improvement within 72 h, if renal function worsens, or if organism is resistant: switch to lipid formulation amphotericin B, add flucytosine, or consider combination azole‑echinocandin therapy.",
-     "6. Refer to higher‑level centre for invasive disease requiring intensive care, neurosurgery, or unavailable susceptibility testing."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key toxicities of the main antifungal classes and practical steps to mitigate them, especially where monitoring capacity is limited.",
-    "b": [
-     "Amphotericin B deoxycholate: nephrotoxicity, hypokalemia, infusion‑related fever. Give pre‑hydration, monitor serum creatinine and potassium; replace potassium aggressively; consider lipid formulation if renal function declines.",
-     "Fluconazole: hepatotoxicity, QT prolongation, drug‑drug interactions via CYP2C9/2C19 inhibition. Check baseline liver enzymes; avoid concomitant drugs that prolong QT (e.g., quinine).",
-     "Itraconazole: hepatotoxicity, strong CYP3A4 inhibition, variable absorption with gastric acidity. Monitor liver enzymes; separate from antacids or proton‑pump inhibitors; use solution form if oral intake is poor.",
-     "TMP‑SMX (for PCP): bone‑marrow suppression, hyperkalemia, renal impairment. Check baseline CBC and electrolytes; hold if severe cytopenia or potassium >5.5 mmol/L; give folic acid supplementation.",
-     "Flucytosine: bone‑marrow suppression, hepatotoxicity, renal clearance. Monitor CBC and renal function twice weekly; discontinue if neutropenia <1 × 10⁹/L or creatinine rises >50 %."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognize disease‑specific complications and set objective thresholds for intensifying care or transferring the patient.",
-    "b": [
-     "Cryptococcal meningitis: persistent headache, opening pressure >250 mm H₂O, or visual loss – perform therapeutic lumbar puncture every 24 h until pressure <200 mm H₂O; consider neurosurgical drainage if refractory.",
-     "Disseminated candidiasis: new organ involvement (e.g., endophthalmitis, osteomyelitis) or persistent fungemia after 72 h – add echinocandin or switch to lipid amphotericin B.",
-     "Dimorphic fungal pneumonia (Histoplasma, Blastomyces): progressive respiratory failure, hemoptysis, or radiographic cavitation – start amphotericin B deoxycholate; if renal risk, use lipid formulation.",
-     "Severe drug toxicity (e.g., rising creatinine >2 × baseline, neutropenia <0.5 × 10⁹/L) – stop offending agent, provide supportive care, and refer for specialist input."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Host conditions and co‑medications that modify presentation, test interpretation, and therapeutic choices.",
-    "b": [
-     "HIV: CD4 <200 cells/µL predisposes to PCP, cryptococcal meningitis, and disseminated histoplasmosis; CD4 count guides prophylaxis and urgency of antifungal therapy.",
-     "TB co‑infection: overlapping pulmonary infiltrates; sputum Xpert MTB/RIF may be negative in fungal disease; consider dual therapy and monitor for drug interactions (rifampicin reduces azole levels).",
-     "Malnutrition: blunted inflammatory signs, low albumin affecting drug binding; adjust dosing of highly protein‑bound agents and monitor for rapid clinical deterioration.",
-     "Pregnancy: avoid amphotericin B deoxycholate only if severe renal risk; fluconazole avoided in first trimester; use liposomal amphotericin B for life‑threatening disease.",
-     "Diabetes: hyperglycaemia fuels Candida growth; tight glucose control improves outcomes; monitor for ketoacidosis when using high‑dose fluconazole.",
-     "Herbal remedies (e.g., St. John’s wort): induce CYP enzymes, reducing azole levels; ask specifically about traditional medicines.",
-     "Alcohol abuse: predisposes to liver dysfunction, increasing risk of azole hepatotoxicity; limit azole use if transaminases >3 × upper limit.",
-     "Renal failure: amphotericin B deoxycholate requires caution; use lipid formulation or dose‑adjusted flucytosine; monitor electrolytes closely."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for vulnerable populations and settings with limited laboratory capacity.",
-    "b": [
-     "Children: prefer fluconazole for mucocutaneous disease; amphotericin B deoxycholate dosing based on body surface area; avoid itraconazole oral solution due to poor taste and absorption.",
-     "Pregnancy: liposomal amphotericin B is drug of choice for severe systemic infection; avoid azoles after first trimester; monitor fetal growth with ultrasound.",
-     "Elderly: higher risk of renal toxicity; start with lipid amphotericin B if possible; assess baseline cognition before using high‑dose steroids for PCP.",
-     "People with HIV: initiate ART after 2–4 weeks of antifungal induction to avoid immune reconstitution inflammatory syndrome; provide secondary prophylaxis until CD4 >200 cells/µL.",
-     "Low‑resource hospitals: rely on bedside KOH, Gram stain, and rapid antigen kits; use high‑dose fluconazole as bridge when amphotericin B unavailable; prioritize infection control and source reduction."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Fungal cell wall contains chitin and β‑D‑glucan, key for immune detection.",
-   "Thermal dimorphism: mold at ≤25 °C, yeast at 37 °C.",
-   "CD4 < 200 cells/µL markedly increases risk of PCP and cryptococcal meningitis.",
-   "Serum (1,3)-β‑D‑glucan > 80 pg/mL supports diagnosis of PCP, candidemia, and invasive aspergillosis.",
-   "India ink positive capsule indicates Cryptococcus neoformans; opening pressure > 250 mmH₂O requires therapeutic lumbar puncture.",
-   "Fluconazole is first‑line for uncomplicated oropharyngeal candidiasis and for consolidation therapy of cryptococcal meningitis.",
-   "Liposomal amphotericin B is the renal‑sparing alternative when amphotericin B deoxycholate is contraindicated."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define opportunistic systemic fungal infection and give two common examples in HIV patients.",
-    "a": "Infections that occur when immunity is compromised; examples: Pneumocystis jirovecii pneumonia and cryptococcal meningitis.",
-    "hot": true
-   },
-   {
-    "q": "What bedside test helps differentiate PCP from bacterial pneumonia?",
-    "a": "Serum (1,3)-β‑D‑glucan; markedly elevated in PCP, usually normal in bacterial pneumonia.",
-    "hot": true
-   },
-   {
-    "q": "Why is amphotericin B deoxycholate used with extreme caution in renal failure?",
-    "a": "It is nephrotoxic, causing tubular injury and electrolyte wasting; monitor renal function and consider lipid formulation.",
-    "hot": true
-   },
-   {
-    "q": "Distinguish Histoplasma capsulatum infection from tuberculosis on chest X‑ray.",
-    "a": "Histoplasma often shows diffuse reticulonodular pattern with mediastinal calcified nodes; TB shows cavitary upper‑lobe lesions and hilar adenopathy.",
-    "hot": true
-   },
-   {
-    "q": "What is the first‑line treatment for uncomplicated oropharyngeal candidiasis?",
-    "a": "Fluconazole oral loading dose followed by daily dosing for 7–14 days."
-   },
-   {
-    "q": "Explain why azoles are not used for induction therapy of severe cryptococcal meningitis.",
-    "a": "Azoles have slower fungicidal activity; amphotericin B plus flucytosine achieves rapid CSF sterilisation, improving survival."
-   },
-   {
-    "q": "A farmer presents with a chronic hand lesion containing yellow granules; which fungus is most likely?",
-    "a": "Madurella mycetomatis (eumycetoma).",
-    "past": true
-   },
-   {
-    "q": "Identify the fungal class with broad, ribbon‑like aseptate hyphae and wide‑angle branching.",
-    "a": "Zygomycetes (now Mucorales).",
-    "past": true
-   },
-   {
-    "q": "Which genus produces aflatoxin B1 linked to hepatic carcinoma?",
-    "a": "Aspergillus (especially A. flavus and A. parasiticus).",
-    "past": true
-   },
-   {
-    "q": "At what temperatures do dimorphic fungi display mold versus yeast forms?",
-    "a": "Mold at ≤25 °C; yeast at 37 °C.",
-    "past": true
-   },
-   {
-    "q": "State a fundamental metabolic difference between true fungi and plants.",
-    "a": "Fungi are heterotrophic, lacking chlorophyll and photosynthesis; they obtain carbon by absorption.",
-    "past": true
-   },
-   {
-    "q": "Fungi lacking a known sexual stage are placed in which taxonomic group?",
-    "a": "They are classified within existing phyla (e.g., Ascomycota, Basidiomycota) based on asexual characteristics.",
-    "past": true
-   },
-   {
-    "q": "Which plasma‑membrane component is the target of polyene and azole antifungals?",
-    "a": "Ergosterol biosynthesis pathway; polyenes bind ergosterol, azoles inhibit lanosterol 14‑α‑demethylase.",
-    "past": true
-   },
-   {
-    "q": "Which fungal phylum accounts for ~85 % of human pathogenic species?",
-    "a": "Ascomycota.",
-    "past": true
-   },
-   {
-    "q": "In a resource‑limited setting without culture, how would you diagnose PCP?",
-    "a": "Combine clinical picture (dry cough, hypoxia, CD4 < 200) with elevated serum (1,3)-β‑D‑glucan and, if possible, induced sputum or BAL showing cysts on Giemsa stain."
-   },
-   {
-    "q": "Why is liposomal amphotericin B preferred over deoxycholate formulation in renal impairment?",
-    "a": "Liposomal formulation has reduced nephrotoxicity while retaining fungicidal activity."
-   },
-   {
-    "q": "What key history points raise suspicion for endemic dimorphic infection?",
-    "a": "Travel or residence in endemic areas, exposure to soil or bird/bat droppings, and chronic respiratory symptoms."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old man with HIV (CD4 120) presents with progressive dyspnea, dry cough and normal chest X‑ray. Which test is most useful to confirm the diagnosis?",
-    "o": [
-     "Sputum Gram stain",
-     "Serum (1,3)-β‑D‑glucan",
-     "Bronchoalveolar lavage for Pneumocystis cysts",
-     "Chest CT showing ground‑glass opacities"
-    ],
-    "a": 2,
-    "e": "Bronchoalveolar lavage visualises Pneumocystis cysts; serum β‑D‑glucan is supportive but not definitive."
-   },
-   {
-    "q": "A patient with cryptococcal meningitis has an opening pressure of 300 mmH₂O. What is the next immediate step?",
-    "o": [
-     "Start high‑dose fluconazole",
-     "Begin oral itraconazole",
-     "Add dexamethasone",
-     "Perform therapeutic lumbar puncture to drain CSF"
-    ],
-    "a": 3,
-    "e": "Therapeutic lumbar puncture reduces intracranial pressure and improves outcomes."
-   },
-   {
-    "q": "A 45‑year‑old farmer has a subcutaneous nodule with black granules. Microscopy shows thin, branching hyphae. Which organism is most likely?",
-    "o": [
-     "Sporothrix schenckii",
-     "Blastomyces dermatitidis",
-     "Histoplasma capsulatum",
-     "Madurella mycetomatis"
-    ],
-    "a": 3,
-    "e": "Yellow/black granules with branching hyphae describe eumycetoma caused by Madurella.",
-    "past": true
-   },
-   {
-    "q": "Which fungal class is characterized by broad, ribbon‑like aseptate hyphae with right‑angle branching?",
-    "o": [
-     "Ascomycetes",
-     "Basidiomycetes",
-     "Mucorales",
-     "Eurotiomycetes"
-    ],
-    "a": 2,
-    "e": "Mucorales (formerly Zygomycetes) have aseptate, wide‑angle branching hyphae.",
-    "past": true
-   },
-   {
-    "q": "A child presents with oral thrush that can be scraped off, no systemic signs. Which drug is first‑line?",
-    "o": [
-     "Amphotericin B",
-     "Fluconazole",
-     "Itraconazole",
-     "Flucytosine"
-    ],
-    "a": 1,
-    "e": "Fluconazole is the standard first‑line for uncomplicated oropharyngeal candidiasis."
-   }
-  ],
-  "cases": [
-   {
-    "v": "28‑year‑old woman, HIV positive, CD4 90, presents with headache, vomiting, and neck stiffness. Opening pressure 280 mmH₂O; CSF India ink shows encapsulated yeast; CSF CrAg positive.",
-    "qs": [
-     {
-      "q": "What is the immediate management step?",
-      "a": "Perform therapeutic lumbar puncture to lower opening pressure below 200 mmH₂O, repeat as needed."
-     },
-     {
-      "q": "What induction therapy should be started?",
-      "a": "Amphotericin B deoxycholate plus flucytosine for at least 2 weeks."
-     },
-     {
-      "q": "What long‑term therapy follows induction?",
-      "a": "High‑dose fluconazole consolidation for 8 weeks, then low‑dose maintenance until immune reconstitution."
-     }
-    ]
-   },
-   {
-    "v": "12‑year‑old boy from a rural area presents with a painless, slowly enlarging ulcer on the forearm after a thorn injury. The ulcer contains yellow granules; microscopy shows thin, septate hyphae.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Eumycetoma, most commonly caused by Madurella mycetomatis."
-     },
-     {
-      "q": "What is the cornerstone of treatment?",
-      "a": "Surgical excision of the granules combined with prolonged itraconazole therapy."
-     },
-     {
-      "q": "Which bedside sign helps differentiate mycetoma from sporotrichosis?",
-      "a": "Presence of visible granules (grains) within the sinus tract; sporotrichosis lacks grains."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Prescribing fluconazole alone for induction of severe cryptococcal meningitis.",
-   "Using amphotericin B deoxycholate in a patient with CrCl < 30 mL/min without renal monitoring or lipid formulation.",
-   "Confusing Sporothrix schenckii as the cause of mycetoma with yellow granules.",
-   "Assuming a normal chest X‑ray rules out PCP; early PCP may have a normal film.",
-   "Neglecting therapeutic lumbar puncture in cryptococcal meningitis with high opening pressure.",
-   "Treating all dimorphic infections with azoles only; severe disease requires amphotericin B‑based regimens.",
-   "Omitting flucytosine from the induction regimen for cryptococcal meningitis when available.",
-   "Relying on culture alone in low‑resource settings; bedside microscopy and antigen tests are essential."
-  ],
-  "exam": [
-   "Define opportunistic systemic fungal infection and give two common examples in HIV patients. — Infections that occur when immunity is compromised; examples: Pneumocystis jirovecii pneumonia and cryptococcal meningitis.",
-   "What bedside test helps differentiate PCP from bacterial pneumonia? — Serum (1,3)-β‑D‑glucan; markedly elevated in PCP, usually normal in bacterial pneumonia.",
-   "Why is amphotericin B deoxycholate used with extreme caution in renal failure? — It is nephrotoxic, causing tubular injury and electrolyte wasting; monitor renal function and consider lipid formulation.",
-   "Distinguish Histoplasma capsulatum infection from tuberculosis on chest X‑ray. — Histoplasma often shows diffuse reticulonodular pattern with mediastinal calcified nodes; TB shows cavitary upper‑lobe lesions and hilar adenopathy.",
-   "What is the first‑line treatment for uncomplicated oropharyngeal candidiasis? — Fluconazole oral loading dose followed by daily dosing for 7–14 days.",
-   "Explain why azoles are not used for induction therapy of severe cryptococcal meningitis. — Azoles have slower fungicidal activity; amphotericin B plus flucytosine achieves rapid CSF sterilisation, improving survival.",
-   "A farmer presents with a chronic hand lesion containing yellow granules; which fungus is most likely? — Madurella mycetomatis (eumycetoma).",
-   "Identify the fungal class with broad, ribbon‑like aseptate hyphae and wide‑angle branching. — Zygomycetes (now Mucorales).",
-   "Which genus produces aflatoxin B1 linked to hepatic carcinoma? — Aspergillus (especially A. flavus and A. parasiticus).",
-   "At what temperatures do dimorphic fungi display mold versus yeast forms? — Mold at ≤25 °C; yeast at 37 °C.",
-   "State a fundamental metabolic difference between true fungi and plants. — Fungi are heterotrophic, lacking chlorophyll and photosynthesis; they obtain carbon by absorption.",
-   "Fungi lacking a known sexual stage are placed in which taxonomic group? — They are classified within existing phyla (e.g., Ascomycota, Basidiomycota) based on asexual characteristics.",
-   "Which plasma‑membrane component is the target of polyene and azole antifungals? — Ergosterol biosynthesis pathway; polyenes bind ergosterol, azoles inhibit lanosterol 14‑α‑demethylase.",
-   "Which fungal phylum accounts for ~85 % of human pathogenic species? — Ascomycota."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-11",
-  "checked": "2026-11-11",
-  "trimmed": 2
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

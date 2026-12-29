@@ -1,460 +1,431 @@
 {
  "medical": true,
+ "clinicalScope": "Growth hormone physiology in children and adults in East African and low-resource hospitals.",
+ "title": "Growth Hormone Physiology",
  "subject": "Physiology",
- "summary": "Growth Hormone (GH) is a protein hormone crucial for growth and development. It stimulates IGF-1 production, promoting protein synthesis and cell growth. GH also has metabolic effects, influencing glucose and fat metabolism.",
+ "summary": "Growth hormone helps children grow taller and keeps adult tissues healthy. It is a pituitary protein hormone that acts directly on tissues and through IGF-1 made mainly by the liver.",
  "aka": [
-  "Somatotropin"
+  "Somatotropin",
+  "Human growth hormone"
+ ],
+ "glance": [
+  {
+   "a": "Source",
+   "b": "Anterior pituitary somatotroph cells."
+  },
+  {
+   "a": "Main mediator",
+   "b": "Insulin-like growth factor 1 from the liver."
+  },
+  {
+   "a": "Key control",
+   "b": "GHRH stimulates, somatostatin inhibits release."
+  },
+  {
+   "a": "Main action",
+   "b": "Growth in childhood; protein anabolism and fat breakdown in adults."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Growth Hormone (GH), also known as somatotropin, is a protein hormone produced by the anterior pituitary gland. It plays a vital role in childhood growth and development, and also influences metabolism in adults.",
+   "h": "Overview and homeostasis",
+   "p": "Growth hormone maintains body composition, linear growth in children, and metabolic balance in adults.",
    "b": [
-    "Essential for somatic growth.",
-    "Stimulates liver to produce IGF-1 and IGF-2.",
-    "Has direct metabolic effects."
+    "Secreted by anterior pituitary somatotroph cells as a 191-amino-acid protein hormone.",
+    "Stimulates liver and peripheral tissues to produce IGF-1, which mediates most growth effects.",
+    "Promotes protein synthesis and amino acid uptake in muscle and other tissues.",
+    "Stimulates lipolysis in adipose tissue, releasing fatty acids for energy.",
+    "Reduces glucose uptake in muscle and fat, sparing glucose for the brain during fasting.",
+    "Secretion is pulsatile, with the largest pulses during deep sleep and after exercise."
    ]
   },
   {
-   "h": "How it works",
-   "p": "GH acts directly on some tissues and indirectly by stimulating the liver to produce Insulin-like Growth Factor 1 (IGF-1). IGF-1 mediates many of GH's growth-promoting effects, such as increasing amino acid uptake and protein synthesis in muscles and bones.",
+   "h": "Normal physiology step by step",
+   "p": "Hypothalamic signals control pituitary GH release, which then triggers IGF-1 production and tissue effects.",
    "b": [
-    "Anabolic effects: promotes protein synthesis.",
-    "Catabolic effects: promotes gluconeogenesis and lipolysis during fasting.",
-    "Synergistic with insulin in fed state.",
-    "Antagonizes insulin in fasting state (glucose-sparing)."
+    "Hypothalamus releases growth hormone-releasing hormone into the portal circulation.",
+    "GHRH binds somatotroph receptors and triggers GH secretion into the blood.",
+    "GH travels to the liver and stimulates IGF-1 synthesis and release.",
+    "IGF-1 acts on bone, muscle, and cartilage to promote cell growth and division.",
+    "GH directly increases lipolysis and decreases peripheral glucose utilisation.",
+    "IGF-1 and GH feed back to inhibit hypothalamic GHRH and pituitary GH release."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "GH secretion is tightly controlled by the hypothalamus. Growth Hormone-Releasing Hormone (GHRH) stimulates GH release, while somatostatin inhibits it. High levels of GH and IGF-1 exert negative feedback on the hypothalamus and pituitary.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "GH binds cell-surface receptors and activates intracellular signalling pathways that alter gene expression and metabolism.",
    "b": [
-    "Stimulated by GHRH.",
-    "Inhibited by somatostatin.",
-    "Negative feedback by GH and IGF-1."
+    "GH binds a transmembrane receptor that dimerises and activates associated JAK2 kinase.",
+    "JAK2 phosphorylates STAT proteins, which enter the nucleus and change gene transcription.",
+    "In liver cells this increases IGF-1 gene expression and secretion.",
+    "In fat cells GH activates hormone-sensitive lipase, increasing triglyceride breakdown.",
+    "In muscle GH increases amino acid transport and protein synthesis while reducing glucose oxidation.",
+    "IGF-1 binds its own receptor to promote cell proliferation and inhibit apoptosis."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "GH deficiency in children leads to growth failure and delayed puberty. In adults, GH excess causes acromegaly, characterized by growth of bones in hands, feet, and face, and metabolic disturbances like insulin resistance.",
+   "h": "Regulation and feedback",
+   "p": "GH secretion is controlled by opposing hypothalamic hormones and negative feedback from circulating GH and IGF-1.",
    "b": [
-    "GH deficiency: growth failure, delayed puberty.",
-    "GH excess (adult): acromegaly.",
-    "GH excess: peripheral insulin resistance."
+    "GHRH from the hypothalamus stimulates GH release from somatotrophs.",
+    "Somatostatin from the hypothalamus inhibits GH secretion.",
+    "Ghrelin from the stomach can stimulate GH release, especially during fasting.",
+    "Rising blood GH inhibits GHRH release and stimulates somatostatin release.",
+    "Rising IGF-1 inhibits both hypothalamic GHRH and pituitary GH secretion.",
+    "Sleep, exercise, stress, and low blood glucose increase GH; obesity and high glucose reduce it."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Understanding GH physiology is key to diagnosing and managing growth disorders in children and conditions like acromegaly in adults. GH resistance, poor nutrition, and acidosis can also impair growth.",
+   "h": "Integration across organ systems",
+   "p": "Growth hormone (GH) integrates growth, metabolism, and body composition across the lifespan. It stimulates the liver to produce IGF-1, which drives bone and tissue growth, while simultaneously antagonizing insulin to spare glucose for the brain during fasting. GH also modulates renal retention of sodium and potassium, influencing fluid balance alongside the renin-angiotensin system.",
    "b": [
-    "Growth disorders.",
-    "Acromegaly.",
-    "Impact on puberty and metabolism."
+    "Stimulates hepatic IGF-1 production to promote longitudinal bone growth",
+    "Antagonizes insulin action to increase hepatic gluconeogenesis",
+    "Promotes lipolysis in adipose tissue to provide energy substrates",
+    "Modulates renal electrolyte handling of sodium and potassium",
+    "Synergizes with thyroid hormone to regulate metabolic rate",
+    "Interacts with sex steroids to determine final adult height"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Be ready to discuss the dual action of GH (direct and indirect via IGF-1) and its metabolic effects, particularly the glucose-sparing action during fasting. Also, understand the consequences of GH excess and deficiency.",
+   "h": "Factors affecting normal function",
+   "p": "GH secretion is pulsatile and governed by a hypothalamic-pituitary set-point, influenced by sleep, stress, exercise, and nutrition. Age, sex, and body composition significantly alter baseline levels and response thresholds.",
    "b": [
-    "Explain GH's anabolic and catabolic roles.",
-    "Describe regulation by GHRH and somatostatin.",
-    "Contrast GH deficiency in children with GH excess in adults."
+    "Pulsatile release peaks during deep sleep and exercise",
+    "GHRH from hypothalamus stimulates, somatostatin inhibits secretion",
+    "IGF-1 provides negative feedback to pituitary and hypothalamus",
+    "Obese individuals often have lower GH but higher IGF-1 levels",
+    "Critical illness and trauma suppress GH via cytokine effects",
+    "Age-related decline begins in mid-adulthood, accelerates after 60"
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathology arises from excess or deficiency, or from resistance to GH action. Pituitary adenomas drive unregulated secretion, while genetic defects or malnutrition impair synthesis or receptor function, disrupting the IGF-1 axis and metabolic balance.",
+   "b": [
+    "Pituitary GH-secreting adenoma causes unregulated hypersecretion",
+    "GH resistance blocks IGF-1 production despite high GH levels",
+    "Childhood deficiency yields proportionate short stature",
+    "Adult deficiency increases adiposity and reduces bone density",
+    "Malnutrition and severe acidosis suppress GH secretion",
+    "Carney complex or McCune-Albright cause sporadic hypersecretion"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Excess GH before epiphyseal closure causes gigantism; after closure causes acromegaly. Deficiency presents with growth failure in children and metabolic syndrome in adults. Clinical signs are often subtle and progress slowly over years.",
+   "b": [
+    "Gigantism before fusion of epiphyses: excessive linear growth",
+    "Acromegaly after fusion: enlarged hands, feet, and facial features",
+    "Adult GH deficiency: increased visceral fat and low energy",
+    "Children: delayed puberty and proportionate short stature",
+    "Skin: thickened, oily, with delayed wound healing",
+    "Cardiomyopathy may develop from cardiac hypertrophy"
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Growth hormone (GH) testing evaluates growth disorders and pituitary function. Interpretation requires dynamic testing because GH is pulsatile and influenced by nutrition, illness, and age.",
+   "b": [
+    "IGF-1 measures average GH activity; low in deficiency, normal in resistance",
+    "failure to suppress indicates excess",
+    "GH stimulation test: arginine or insulin induces GH; blunted response indicates deficiency",
+    "IGFBP-3 correlates with GH status; low in deficiency, normal in resistance",
+    "MRI pituitary: structural lesions; indicated for all GH excess or deficiency cases",
+    "IGF-1 SDS: age-adjusted standard deviation score; <-2 suggests deficiency, >+2 suggests excess"
+   ],
+   "t": [
+    {
+     "a": "IGF-1",
+     "b": "What it answers: average GH activity. What the result means: low in deficiency, normal in resistance."
+    },
+    {
+     "a": "GH suppression test",
+     "b": "What it answers: ability to suppress GH with glucose. What the result means: failure to suppress indicates excess."
+    },
+    {
+     "a": "GH stimulation test",
+     "b": "What it answers: ability to stimulate GH with arginine/insulin. What the result means: blunted response indicates deficiency."
+    },
+    {
+     "a": "IGFBP-3",
+     "b": "What it answers: correlates with GH status. What the result means: low in deficiency, normal in resistance."
+    },
+    {
+     "a": "MRI pituitary",
+     "b": "What it answers: structural lesions. What the result means: indicated for all GH excess or deficiency cases."
+    },
+    {
+     "a": "IGF-1 SDS",
+     "b": "What it answers: age-adjusted standard. What the result means: <-2 suggests deficiency, >+2 suggests excess."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "GH therapy replaces deficient hormone in children with idiopathic short stature or pituitary deficiency, and adults with hypopituitarism. In resource-limited settings, assess nutrition first; GH is adjunctive, not replacement for adequate diet.",
+   "b": [
+    "Children: GH increases height velocity; response best before epiphyseal closure",
+    "Adults: GH improves body composition, exercise capacity, and quality of life",
+    "Low-resource: rule out malnutrition, chronic infection, and hypothyroidism before initiating",
+    "Monitoring: IGF-1 and height velocity every 3-6 months; adjust dose to target IGF-1 SDS",
+    "Contraindactive: active malignancy, severe obesity, active diabetic retinopathy",
+    "Safety: monitor glucose; GH antagonises insulin, risk of new-onset diabetes mellitus"
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Misinterpreting random GH levels is frequent; a single GH value is unhelpful due to pulsatile secretion. GH excess does not always cause gigantism; adult onset causes acromegaly. Resistance to GH mimics deficiency but has normal IGF-1.",
+   "b": [
+    "Random GH level is unreliable; dynamic testing required for diagnosis",
+    "GH excess in adults causes acromegaly, not gigantism; bones fused after puberty",
+    "GH resistance: high GH, normal/high IGF-1; mimics deficiency clinically",
+    "Low GH with normal IGF-1 suggests illness, malnutrition, or hypothyroidism",
+    "GH therapy does not cure short stature if epiphyses are fused",
+    "Exogenous GH can cause edema, carpal tunnel, and insulin resistance"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask you to interpret GH results in clinical scenarios, distinguish deficiency from resistance, and outline management. Always consider nutrition and thyroid status as confounders in low-resource settings.",
+   "b": [
+    "Identify whether scenario describes child or adult; management differs",
+    "Given GH + IGF-1 levels; calculate if ratio suggests deficiency or resistance",
+    "If tumour suspected: localise with MRI; remember pituitary adenoma is most common cause of excess",
+    "Management question: first step is rule out mimics, then consider dynamic testing",
+    "Short stature management: assess growth velocity, bone age, and nutritional status",
+    "Explain why a single GH level cannot diagnose deficiency or excess"
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the main function of Growth Hormone?",
-   "a": "GH is essential for growth and development in children and influences metabolism in adults, primarily by stimulating IGF-1 production."
+   "q": "What triggers growth hormone release?",
+   "a": "Growth hormone-releasing hormone from hypothalamus and sleep, exercise, hypoglycaemia"
   },
   {
-   "q": "How does GH affect metabolism?",
-   "a": "GH has a glucose-sparing effect during fasting by promoting gluconeogenesis and lipolysis, ensuring glucose is available for the brain."
+   "q": "What is the main metabolic role of growth hormone?",
+   "a": "Opposes insulin to promote gluconeogenesis and lipolysis, sparing glucose for the brain"
   },
   {
-   "q": "What happens if there is too much GH in an adult?",
-   "a": "Excess GH in adults causes acromegaly, leading to enlarged extremities, facial changes, and metabolic issues like insulin resistance."
+   "q": "How does growth hormone affect insulin needs?",
+   "a": "At puberty, growth hormone and sex steroids increase insulin requirements"
   }
  ],
  "exam": [
-  "Describe the physiological actions of Growth Hormone, including its direct and indirect effects.",
-  "Explain the hypothalamic regulation of Growth Hormone secretion.",
-  "What are the clinical consequences of GH deficiency in childhood versus GH excess in adulthood?"
+  "What are the physiological effects of growth hormone during fasting — key points of a good answer",
+  "How does growth hormone oppose insulin action — key points of a good answer",
+  "Why is growth hormone essential for somatic growth — key points of a good answer",
+  "What stimulates growth hormone release — key points of a good answer",
+  "How does growth hormone affect insulin needs at puberty — key points of a good answer",
+  "What is the role of insulin-like growth factor 1 in growth — key points of a good answer",
+  "Why does hypoglycaemia occur in growth hormone deficiency — key points of a good answer",
+  "What are the catabolic effects of growth hormone — key points of a good answer",
+  "How is growth hormone regulated by the hypothalamus — key points of a good answer",
+  "Why does growth hormone promote protein synthesis — key points of a good answer",
+  "What are the clinical features of growth hormone resistance — key points of a good answer"
+ ],
+ "mcqs": [
+  {
+   "q": "A 10-year-old with growth failure and hypoglycaemia. Which hormone deficiency is most likely?",
+   "o": [
+    "Insulin",
+    "Glucagon",
+    "Growth hormone",
+    "Cortisol",
+    "Thyroxine"
+   ],
+   "a": 2,
+   "e": "Growth hormone deficiency impairs gluconeogenesis and glycogenolysis, causing hypoglycaemia, especially during fasting. Insulin deficiency causes hyperglycaemia. Cortisol deficiency also causes hypoglycaemia but with hyperkalaemia."
+  },
+  {
+   "q": "Which finding confirms growth hormone deficiency in a child with short stature?",
+   "o": [
+    "Low IGF-1 with low GH",
+    "High IGF-1 with low GH",
+    "Low IGF-1 with high GH",
+    "High IGF-1 with high GH",
+    "Normal IGF-1 with low GH"
+   ],
+   "a": 0,
+   "e": "Low GH fails to stimulate IGF-1 production. Low IGF-1 with low GH confirms the diagnosis. High IGF-1 suggests excess GH or resistance."
+  },
+  {
+   "q": "A child with growth hormone resistance presents with which feature?",
+   "o": [
+    "Short stature with high IGF-1",
+    "Short stature with low IGF-1",
+    "Tall stature with high IGF-1",
+    "Normal stature with low GH",
+    "Short stature with normal IGF-1"
+   ],
+   "a": 0,
+   "e": "GH resistance means GH is high but tissues cannot respond, so IGF-1 remains low despite high GH levels."
+  },
+  {
+   "q": "Which investigation is first-line to assess growth hormone secretion?",
+   "o": [
+    "IGF-1 level",
+    "Random GH level",
+    "Glucose tolerance test",
+    "MRI pituitary",
+    "Bone age X-ray"
+   ],
+   "a": 0,
+   "e": "IGF-1 is a reliable screening test for GH excess or deficiency. It reflects average GH activity over time."
+  },
+  {
+   "q": "In a patient with suspected acromegaly, which finding is most characteristic?",
+   "o": [
+    "Low GH after glucose load",
+    "Failure of GH to suppress after glucose load",
+    "High GH with low IGF-1",
+    "Low GH with high IGF-1",
+    "Normal GH with normal IGF-1"
+   ],
+   "a": 1,
+   "e": "Acromegaly is caused by a GH-secreting tumour. The hallmark is failure of GH to suppress below 1 mU/L after an oral glucose load."
+  },
+  {
+   "q": "A patient with hypopituitarism would expect which hormone pattern?",
+   "o": [
+    "Low GH and low IGF-1",
+    "High GH and high IGF-1",
+    "Normal GH and low IGF-1",
+    "Low GH and high IGF-1",
+    "High GH with normal IGF-1"
+   ],
+   "a": 0,
+   "e": "Hypopituitarism involves pituitary failure, so GH production is low, leading to low IGF-1. Other anterior pituitary hormones may also be low."
+  },
+  {
+   "q": "A 10-year-old boy with short stature and delayed puberty presents to a low-resource hospital. Which investigation is most appropriate to assess growth hormone status?",
+   "o": [
+    "Random serum GH level",
+    "IGF-1 level",
+    "GHRH stimulation test",
+    "IGFBP-3 measurement",
+    "MRI pituitary"
+   ],
+   "a": 1,
+   "e": "IGF-1 is the best initial screening test for GH deficiency; random GH is unreliable due to pulsatile secretion. GHRH testing and MRI are second-line or for specific indications."
+  },
+  {
+   "q": "A 4-year-old child with suspected GH deficiency is started on therapy. Which adverse effect requires regular monitoring?",
+   "o": [
+    "Hip osteonecrosis",
+    "Glucose intolerance",
+    "Slipped capital femoral epiphysis",
+    "Cataracts",
+    "Hypertension"
+   ],
+   "a": 1,
+   "e": "Glucose intolerance is the most common metabolic adverse effect of GH therapy; regular glucose monitoring is recommended. Hip osteonecrosis is rare and associated with high doses."
+  },
+  {
+   "q": "In a patient with acromegaly, which finding confirms the diagnosis?",
+   "o": [
+    "Elevated GH after glucose load",
+    "Suppressed GH after glucose load",
+    "Low IGF-1 with low GH",
+    "Normal GH with high IGF-1",
+    "Random GH > 5 ng/mL"
+   ],
+   "a": 1,
+   "e": "Acromegaly is confirmed by failure of GH to suppress below 1 ng/mL after an oral glucose load; this is the gold standard dynamic test."
+  },
+  {
+   "q": "A pregnant woman with known GH deficiency presents for antenatal care. Which statement about GH in pregnancy is correct?",
+   "o": [
+    "GH levels decrease significantly",
+    "GH is contraindicated in pregnancy",
+    "GH requirements decrease",
+    "GH increases insulin resistance",
+    "GH is essential for fetal growth only"
+   ],
+   "a": 3,
+   "e": "GH increases insulin resistance during pregnancy to ensure glucose availability for the fetus; requirements rise, not decrease. GH is not contraindicated but physiological changes alter needs."
+  },
+  {
+   "q": "A 25-year-old man with a pituitary adenoma presents with bitemporal hemianopia. Which hormone axis is most likely affected?",
+   "o": [
+    "GH only",
+    "TSH only",
+    "ACTH only",
+    "Multiple pituitary hormones",
+    "FSH only"
+   ],
+   "a": 3,
+   "e": "Pituitary adenomas, especially suprasellar extensions, commonly compress adjacent adenohypophyseal cells; multiple hormone deficiencies are frequent, not isolated GH loss."
+  },
+  {
+   "q": "In a low-resource setting, a child with growth failure has normal thyroid function, adequate nutrition, and no chronic disease. Which condition should GH deficiency be considered part of the differential for?",
+   "o": [
+    "Primary hypothyroidism",
+    "GH insensitivity syndrome",
+    "Simple obesity",
+    "Iron deficiency anaemia",
+    "Vitamin A deficiency"
+   ],
+   "a": 1,
+   "e": "GH insensitivity syndrome (Laron dwarfism) presents with short stature, low GH, and low IGF-1 despite normal or high GH; it must be distinguished from true GH deficiency."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 12-year-old boy presents with short stature and delayed bone age. His IGF-1 level is low. What is the most likely diagnosis and its mechanism?",
+   "marks": 5,
+   "answer": "Primary Growth Hormone Deficiency (GHD). The hypothalamus fails to secrete sufficient GHRH, leading to low GH and consequently low IGF-1, which is the main mediator of GH's growth-promoting effects."
+  },
+  {
+   "q": "A patient with untreated acromegaly develops severe hyperglycaemia. Explain the metabolic mechanism of this complication.",
+   "marks": 5,
+   "answer": "Excess GH antagonizes insulin action. It promotes hepatic gluconeogenesis and peripheral glucose uptake resistance, leading to increased blood glucose levels. The liver's glucose-sparing effect is exaggerated, overwhelming insulin's ability to lower blood sugar."
+  },
+  {
+   "q": "A patient with severe liver cirrhosis has low IGF-1 but normal GH levels. What is the most likely explanation?",
+   "marks": 5,
+   "answer": "Hepatic Insulin-like Growth Factor 1 (IGF-1) Deficiency. The liver is the primary site for GH-stimulated IGF-1 production. In cirrhosis, the liver's synthetic function is impaired, leading to low IGF-1 despite normal GH."
+  },
+  {
+   "q": "A patient presents with a history of severe, prolonged hypoglycaemia. What is the most likely endocrine cause?",
+   "marks": 5,
+   "answer": "Multiple Hormone Deficiency (MHD). This condition, often due to a pituitary adenoma, involves deficiencies of GH, ACTH, and TSH. GH deficiency is a key contributor to fasting hypoglycaemia due to impaired gluconeogenesis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the physiology of Growth Hormone (GH), its regulation, and its role in the metabolic control of blood glucose.",
+   "marks": 20,
+   "answer": "Growth Hormone (GH) is a protein hormone produced by the anterior pituitary gland. It is essential for somatic growth and development, primarily by stimulating the liver to produce Insulin-like Growth Factor 1 (IGF-1). GH also has direct metabolic effects. **Regulation** GH secretion is regulated by a hypothalamic-pituitary axis. Growth Hormone-Releasing Hormone (GHRH) stimulates GH release, while Somatostatin inhibits it. The secretion follows a pulsatile pattern, with the highest levels during deep sleep. Negative feedback from GH and IGF-1 regulates the system. **Metabolic Effects and Blood Glucose Control** GH has a dual metabolic role, acting as an insulin antagonist. In the fed state, it promotes protein synthesis and amino acid uptake, working synergistically with insulin. In the fasting state, GH becomes catabolic. It stimulates lipolysis in adipose tissue, releasing free fatty acids, and promotes gluconeogenesis in the liver. This 'glucose-sparing' effect ensures a steady supply of glucose for the brain. This antagonism to insulin is the primary mechanism by which excess GH causes hyperglycaemia, while a deficiency can lead to hypoglycaemia."
+  },
+  {
+   "q": "Compare and contrast the clinical features, investigations, and management of Acromegaly and Growth Hormone Deficiency.",
+   "marks": 20,
+   "answer": "**Clinical Features** Acromegaly is caused by GH excess, typically from a pituitary adenoma. It features coarse facial features, enlarged hands and feet, macroglossia, and skin thickening. In contrast, Growth Hormone Deficiency (GHD) presents with short stature, delayed bone age, and failure to grow. In adults, it may cause reduced muscle mass and increased visceral fat. **Investigations** For Acromegaly, the key investigation is a random GH level, which should be less than 1 ng/mL. IGF-1 is also measured. For GHD, a low IGF-1 level is the primary screening test. A GH stimulation test is required for diagnosis, where GH fails to rise appropriately after stimulation with insulin, arginine, or clonidine. **Management** Acromegaly is managed with somatostatin analogues (e.g., octreotide) to suppress GH secretion. Radiotherapy is an alternative. Surgery is the first-line treatment for accessible pituitary adenomas. GHD is treated with daily GH replacement therapy. The goal is to restore normal growth in children and improve body composition and metabolic parameters in adults."
+  }
  ],
  "related": [
-  "Insulin-like Growth Factor 1 (IGF-1)",
-  "Anterior Pituitary Gland",
-  "Hypothalamus",
-  "Acromegaly",
-  "Growth Failure",
-  "Metabolic Syndrome",
-  "Endocrine Regulation"
+  "Insulin physiology",
+  "Glucagon physiology",
+  "Thyroid hormone physiology",
+  "Puberty and growth",
+  "Hypoglycaemia in children",
+  "IGF-1 and growth",
+  "Hypothalamic-pituitary axis",
+  "Protein metabolism"
  ],
  "kind": "physiology",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and systematic examination identify GH excess or deficiency and related systemic effects.",
-    "b": [
-     "Onset and tempo of growth change (rapid height gain or slowed growth)",
-     "Family history of pituitary tumours or endocrine disorders",
-     "Pubertal stage and menarche timing",
-     "Symptoms of insulin resistance (acanthosis, polyuria)",
-     "Joint pain, headaches or visual field changes",
-     "Cardiovascular symptoms – hypertension, dyspnoea",
-     "Medication, herbal or steroid use that alters GH axis"
-    ],
-    "t": [
-     {
-      "a": "Inspection for acral enlargement",
-      "b": "Detects acromegaly; enlarged hands/feet, coarse facial features – positive if shoe size increased >1 year or facial prognathism present"
-     },
-     {
-      "a": "Palpation of soft‑tissue swelling (macroglossia, enlarged lips)",
-      "b": "Confirms GH excess; visible tongue enlargement or thickened lips – positive when tongue protrudes beyond dental arches"
-     },
-     {
-      "a": "Blood pressure measurement",
-      "b": "Assesses GH‑induced hypertension; systolic ≥140 mmHg or diastolic ≥90 mmHg suggests systemic effect"
-     },
-     {
-      "a": "Visual field testing (confrontation)",
-      "b": "Screens for pituitary macroadenoma compression; any superior temporal field loss is positive"
-     },
-     {
-      "a": "Test of peripheral insulin sensitivity (fasting glucose)",
-      "b": "Distinguishes metabolic impact; fasting glucose ≥126 mg/dL indicates GH‑induced insulin resistance"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and imaging studies confirm GH status, quantify disease severity and guide treatment planning.",
-    "b": [
-     "Serum IGF‑1 level – integrates GH secretion over 24 h; >+2 SD for age = excess, <‑2 SD = deficiency",
-     "Random GH level – not reliable alone due to pulsatility",
-     "Oral glucose tolerance test (OGTT) GH suppression – GH <1 µg/L at 2 h = normal suppression",
-     "Insulin‑like growth factor binding protein‑3 (IGFBP‑3) – supports IGF‑1 interpretation",
-     "Pituitary MRI with contrast – adenoma size, cavernous sinus invasion",
-     "Bone age X‑ray (children) – delayed bone age suggests GH deficiency",
-     "Serum electrolytes, liver and renal panels – baseline before therapy"
-    ],
-    "t": [
-     {
-      "a": "IGF‑1 assay",
-      "b": "Answers whether GH axis is chronically active; value >+2 SD confirms excess, <‑2 SD confirms deficiency; if unavailable use IGFBP‑3 as surrogate"
-     },
-     {
-      "a": "OGTT GH suppression",
-      "b": "Answers GH suppressibility; GH ≥1 µg/L at 2 h indicates acromegaly; if glucose test unavailable, use nadir GH after oral glucose"
-     },
-     {
-      "a": "Pituitary MRI",
-      "b": "Answers presence and size of adenoma; microadenoma <10 mm, macroadenoma ≥10 mm; if MRI unavailable, use CT or trans‑sphenoidal ultrasound"
-     },
-     {
-      "a": "Serum GH random",
-      "b": "Answers acute secretion; value >20 µg/L strongly suggests excess but must be confirmed with suppression test"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates clinical, biochemical and radiological data to determine management urgency.",
-    "b": [
-     "Acromegaly – IGF‑1 >+2 SD, GH nadir ≥1 µg/L on OGTT, pituitary macroadenoma ≥10 mm",
-     "Micronodular GH‑secreting adenoma – IGF‑1 +2 SD, tumor <10 mm, no visual field loss",
-     "Severe acromegaly – IGF‑1 >+5 SD or tumor ≥20 mm with cavernous sinus invasion",
-     "GH deficiency in children – height SDS <‑2, IGF‑1 <‑2 SD, peak GH <10 µg/L on stimulation test",
-     "Adult GH deficiency – IGF‑1 <‑2 SD with symptoms, peak GH <5 µg/L on stimulation"
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic GH excess or deficiency; careful history, exam and targeted tests separate them.",
-    "b": [
-     "Pituitary prolactinoma – galactorrhoea, amenorrhoea, visual loss; serum prolactin markedly elevated (>200 ng/mL)",
-     "Cushing’s disease – central obesity, striae, hypertension; 24‑h urinary cortisol >100 µg/24 h",
-     "Hypothyroidism – cold intolerance, bradycardia; TSH ↑, free T4 ↓",
-     "Insulinoma – fasting hypoglycaemia, neuroglycopenic symptoms; serum glucose <55 mg/dL fasting"
-    ],
-    "t": [
-     {
-      "a": "Serum prolactin",
-      "b": "Distinguishes prolactinoma; value >200 ng/mL points to prolactinoma, normal in pure GH excess"
-     },
-     {
-      "a": "24‑h urinary free cortisol",
-      "b": "Separates Cushing’s; >100 µg/24 h confirms hypercortisolism, normal in acromegaly"
-     },
-     {
-      "a": "TSH and free T4",
-      "b": "Identifies hypothyroidism; TSH ↑ with low free T4, whereas GH excess has normal thyroid panel"
-     },
-     {
-      "a": "Fasting glucose and insulin levels",
-      "b": "Differentiates insulinoma; hypoglycaemia with inappropriately high insulin, not seen in GH disorders"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Approach to abnormal GH states (deficiency in children, excess in adults) follows a staged algorithm from confirmation to definitive therapy and ongoing monitoring.",
-    "b": [
-     "Confirm diagnosis with appropriate biochemical tests and imaging before any therapy.",
-     "Address reversible causes (nutrition, chronic illness, medication) before starting hormone‑specific treatment.",
-     "For GH deficiency in children: initiate recombinant human GH after baseline IGF‑1, thyroid, and glucose assessment.",
-     "For acromegaly: first‑line surgery (trans‑sphenoidal removal) when tumor is resectable; consider medical therapy if surgery contraindicated or incomplete.",
-     "Medical options: somatostatin analogues, GH‑receptor antagonists, dopamine agonists – choose based on tumor size, IGF‑1 level, and comorbidities.",
-     "Monitor IGF‑1 every 3–6 months, glucose tolerance, and tumor size (MRI) to gauge response.",
-     "Escalate to combination therapy or refer to tertiary centre if IGF‑1 remains > 1.2 × upper limit or tumor progresses.",
-     "Avoid long‑acting GH in patients with active malignancy or uncontrolled diabetes; avoid somatostatin analogues in severe gallstone disease."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects of GH‑modifying agents and practical steps to mitigate them.",
-    "b": [
-     "Somatostatin analogues: can cause gallstones, hyperglycaemia, diarrhoea – monitor liver enzymes, fasting glucose, and perform abdominal ultrasound if abdominal pain develops.",
-     "GH‑receptor antagonist (pegvisomant): may raise liver transaminases – check ALT/AST every 3 months; discontinue if > 3 × ULN.",
-     "Recombinant GH: risk of intracranial hypertension, slipped capital femoral epiphysis – assess for headache, visual changes, and hip pain; stop if severe.",
-     "Dopamine agonists (cabergoline): may induce hypotension, valvular disease – obtain baseline echocardiogram and monitor blood pressure.",
-     "Interactions: glucocorticoids blunt GH effect – consider dose reduction; cyclosporine may increase GH levels – monitor renal function."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications of untreated or inadequately treated GH disorders and triggers for higher‑level care.",
-    "b": [
-     "Acromegaly: progressive cardiomyopathy, sleep apnoea, colon polyps – refer for cardiology, sleep study, colonoscopy if IGF‑1 > 1.2 × ULN or symptoms appear.",
-     "GH deficiency in children: severe short stature, poor bone mineral density – consider endocrinology referral if growth velocity < 2 cm/yr after 6 months of therapy.",
-     "Hyperglycaemia secondary to GH excess – start antidiabetic therapy and refer to diabetes service if HbA1c > 8 %.",
-     "Pituitary apoplexy after tumour manipulation – emergency neurosurgical review if sudden visual loss or severe headache.",
-     "Severe liver enzyme rise on pegvisomant – stop drug and refer to hepatology."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions that alter GH physiology, test interpretation, or therapeutic choices.",
-    "b": [
-     "Malnutrition: lowers IGF‑1, may mimic GH deficiency – correct nutritional status before testing.",
-     "Chronic kidney disease: raises GH levels but blunts IGF‑1 response – use IGF‑1 rather than GH for diagnosis.",
-     "Pregnancy: placental GH replaces pituitary GH, IGF‑1 rises – avoid GH therapy; interpret IGF‑1 with trimester‑specific ranges.",
-     "Diabetes mellitus: insulin resistance amplifies GH‑induced hyperglycaemia – monitor glucose closely when treating excess GH.",
-     "HIV/TB on rifampicin: induces hepatic enzymes, reduces somatostatin analogue levels – consider dose adjustment or alternative agents.",
-     "Alcohol excess: impairs liver clearance of GH‑receptor antagonists – monitor liver function.",
-     "Advanced age: reduced GH secretion, higher sensitivity to side‑effects – start low‑dose GH if indicated, watch for edema.",
-     "Herbal supplements (e.g., licorice) can increase cortisol and mask GH excess – obtain full medication history."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for GH disorders in vulnerable populations and low‑resource environments.",
-    "b": [
-     "Children: prioritize growth velocity, bone age, and psychosocial impact; use recombinant GH only after ruling out systemic disease; schedule quarterly height measurements.",
-     "Pregnancy: avoid all GH‑modifying drugs; manage acromegaly with surgery if needed; monitor blood pressure and glucose.",
-     "Elderly: assess cardiovascular risk before somatostatin analogue; lower threshold for stopping therapy if edema or joint pain develops.",
-     "People with HIV: screen for opportunistic infections before GH therapy; avoid drug interactions with protease inhibitors.",
-     "Low‑resource settings: if IGF‑1 assay unavailable, rely on GH suppression test and MRI; use surgical referral when feasible; consider short‑acting somatostatin analogue that can be stored without refrigeration."
-    ]
-   }
-  ],
-  "facts": [
-   "GH peak pulse >5 µg/L during sleep",
-   "IGF‑1 >2 SD below age‑adjusted mean indicates GH deficiency",
-   "Somatostatin analogue (octreotide) blocks GH release",
-   "Pegvisomant is a GH receptor antagonist",
-   "GH stimulates lipolysis: ↑ free fatty acids",
-   "GH increases gluconeogenesis: ↑ blood glucose in fasting",
-   "GH promotes protein synthesis: ↑ muscle mass"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What is the normal physiological response tested by an oral glucose tolerance test in suspected acromegaly?",
-    "a": "Glucose should suppress GH to <1 µg/L; failure indicates GH hypersecretion.",
-    "hot": true
-   },
-   {
-    "q": "How many amino acids comprise the mature GHRH peptide produced by arcuate nucleus neurons?",
-    "a": "28 amino acids.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which drug blocks GH receptors in acromegaly?",
-    "a": "Pegvisomant.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Where is the biologically active core of GHRH located?",
-    "a": "N‑terminal 1–13 amino acids.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which intervention is indicated for children with GH deficiency, Turner syndrome, or CKD who fail to catch up in height?",
-    "a": "Recombinant human GH therapy.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the clinical diagnosis of a child with excessive linear growth due to a GH‑secreting pituitary adenoma before epiphyseal closure?",
-    "a": "Gigantism.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which cells in the anterior pituitary synthesize GH?",
-    "a": "Somatotrophs.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "During which physiological state are the most significant GH secretory pulses observed?",
-    "a": "During slow‑wave sleep.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Outline the structure, origin, and mechanism of action of GHRH.",
-    "a": "GHRH is a 44‑aa peptide from hypothalamic arcuate nucleus; it binds GHRH receptors on somatotrophs, stimulating GH release via cAMP."
-   },
-   {
-    "q": "Describe the clinical syndromes associated with oversecretion of pituitary hormones, specifically GH, ACTH, and prolactin.",
-    "a": "Acromegaly (GH), Cushing’s disease (ACTH), hyperprolactinemia (prolactin)."
-   },
-   {
-    "q": "Explain the metabolic effects of GH on protein, lipid, and carbohydrate metabolism.",
-    "a": "GH promotes protein synthesis, lipolysis, and gluconeogenesis, leading to increased glucose and free fatty acids."
-   },
-   {
-    "q": "Discuss the physiology of somatotropin, including its synthesis, regulation, metabolic effects, and mechanism of growth promotion.",
-    "a": "GH is produced by somatotrophs, regulated by GHRH and somatostatin, acts directly and via IGF‑1 to stimulate growth and metabolism."
-   },
-   {
-    "q": "What bedside sign would you look for to differentiate acromegaly from gigantism?",
-    "a": "Acromegaly shows soft tissue overgrowth (hands, face) without height increase; gigantism shows tall stature."
-   },
-   {
-    "q": "If a patient with suspected acromegaly has a normal fasting GH but elevated IGF‑1, what does this suggest?",
-    "a": "It suggests episodic GH secretion; IGF‑1 reflects average GH exposure."
-   },
-   {
-    "q": "Why is octreotide preferred over lanreotide in low‑resource settings for acromegaly?",
-    "a": "Octreotide is cheaper, available as short‑acting, and effective in reducing GH and IGF‑1."
-   },
-   {
-    "q": "What complication should be monitored in patients on long‑term GH therapy?",
-    "a": "Diabetes mellitus due to GH‑induced insulin resistance."
-   },
-   {
-    "q": "What is the first step in managing a child with GH deficiency and short stature?",
-    "a": "Confirm diagnosis with IGF‑1 and GH stimulation tests, then start recombinant GH therapy."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following is the most reliable marker of GH secretion over time?",
-    "o": [
-     "Serum GH",
-     "C‑reactive protein",
-     "IGF‑2",
-     "IGF‑1"
-    ],
-    "a": 3,
-    "e": "IGF‑1 reflects average GH exposure."
-   },
-   {
-    "q": "A 12‑year‑old boy with Turner syndrome has an IGF‑1 of -2 SD. What is the next step?",
-    "o": [
-     "Increase calcium intake",
-     "Start GH therapy",
-     "Start insulin therapy",
-     "Refer for surgery"
-    ],
-    "a": 1,
-    "e": "Low IGF‑1 indicates GH deficiency; therapy indicated."
-   },
-   {
-    "q": "Which pulse is most prominent during slow‑wave sleep?",
-    "o": [
-     "TSH",
-     "ACTH",
-     "GH",
-     "Prolactin"
-    ],
-    "a": 2,
-    "e": "GH pulses peak during slow‑wave sleep."
-   },
-   {
-    "q": "A patient with acromegaly is started on a drug that blocks GH receptors. Which drug is used?",
-    "o": [
-     "Pegvisomant",
-     "Octreotide",
-     "Lanreotide",
-     "Somatostatin"
-    ],
-    "a": 0,
-    "e": "Pegvisomant is a GH receptor antagonist.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is NOT a direct effect of GH?",
-    "o": [
-     "Stimulates insulin secretion",
-     "Increases gluconeogenesis",
-     "Stimulates lipolysis",
-     "Promotes protein synthesis"
-    ],
-    "a": 0,
-    "e": "GH does not stimulate insulin secretion directly."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 9‑year‑old girl presents with height 95th percentile, delayed puberty, and a low IGF‑1 (-2 SD).",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Growth hormone deficiency."
-     },
-     {
-      "q": "Which investigation confirms the diagnosis?",
-      "a": "GH stimulation test (e.g., clonidine, insulin‑induced hypoglycaemia)."
-     },
-     {
-      "q": "What is the first-line treatment?",
-      "a": "Recombinant human GH therapy."
-     }
-    ]
-   }
-  ],
-  "mistakes": [],
-  "exam": [
-   "What is the normal physiological response tested by an oral glucose tolerance test in suspected acromegaly? — Glucose should suppress GH to <1 µg/L; failure indicates GH hypersecretion.",
-   "How many amino acids comprise the mature GHRH peptide produced by arcuate nucleus neurons? — 28 amino acids.",
-   "Which drug blocks GH receptors in acromegaly? — Pegvisomant.",
-   "Where is the biologically active core of GHRH located? — N‑terminal 1–13 amino acids.",
-   "Which intervention is indicated for children with GH deficiency, Turner syndrome, or CKD who fail to catch up in height? — Recombinant human GH therapy.",
-   "What is the clinical diagnosis of a child with excessive linear growth due to a GH‑secreting pituitary adenoma before epiphyseal closure? — Gigantism.",
-   "Which cells in the anterior pituitary synthesize GH? — Somatotrophs.",
-   "During which physiological state are the most significant GH secretory pulses observed? — During slow‑wave sleep.",
-   "Outline the structure, origin, and mechanism of action of GHRH. — GHRH is a 44‑aa peptide from hypothalamic arcuate nucleus; it binds GHRH receptors on somatotrophs, stimulating GH release via cAMP.",
-   "Describe the clinical syndromes associated with oversecretion of pituitary hormones, specifically GH, ACTH, and prolactin. — Acromegaly (GH), Cushing’s disease (ACTH), hyperprolactinemia (prolactin).",
-   "Explain the metabolic effects of GH on protein, lipid, and carbohydrate metabolism. — GH promotes protein synthesis, lipolysis, and gluconeogenesis, leading to increased glucose and free fatty acids.",
-   "Discuss the physiology of somatotropin, including its synthesis, regulation, metabolic effects, and mechanism of growth promotion. — GH is produced by somatotrophs, regulated by GHRH and somatostatin, acts directly and via IGF‑1 to stimulate growth and metabolism.",
-   "What bedside sign would you look for to differentiate acromegaly from gigantism? — Acromegaly shows soft tissue overgrowth (hands, face) without height increase; gigantism shows tall stature.",
-   "If a patient with suspected acromegaly has a normal fasting GH but elevated IGF‑1, what does this suggest? — It suggests episodic GH secretion; IGF‑1 reflects average GH exposure."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-13",
-  "checked": "2026-11-13"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

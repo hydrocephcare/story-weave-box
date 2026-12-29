@@ -1,567 +1,423 @@
 {
  "medical": true,
- "title": "Phagocytosis in Clinical Practice",
+ "clinicalScope": "Phagocytosis in immune defence against encapsulated bacteria in low-resource settings",
+ "title": "Phagocytosis in Immunology",
  "subject": "Microbiology & immunology",
- "summary": "Phagocytosis is the cellular process by which immune cells engulf and destroy pathogens. Clinicians must recognise when defects or evasion strategies lead to infection, and choose appropriate antibiotics and supportive care.",
+ "summary": "Plain language: Phagocytosis is how immune cells eat and destroy germs to keep us healthy. Technical: A conserved cellular mechanism where phagocytes recognise, engulf, and destroy pathogens via opsonins and surface receptors, crucial for defence against encapsulated organisms.",
  "aka": [
-  "Phagocyte function",
-  "Phagocytic clearance"
+  "Cellular eating",
+  "Engulfment"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Encapsulated bacteria (e.g., Streptococcus pneumoniae)"
+  },
+  {
+   "a": "Spread",
+   "b": "Droplet or contact transmission"
+  },
+  {
+   "a": "Key test",
+   "b": "Gram stain and capsule visualisation"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Penicillin or amoxicillin"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Phagocytosis is performed mainly by neutrophils, macrophages and dendritic cells. It involves chemotaxis, adhesion, engulfment, and intracellular killing. The process is essential for clearing bacteria, fungi, parasites and cellular debris.",
+   "h": "Overview and homeostasis",
+   "p": "Phagocytosis is the active process by which specialised immune cells recognise, engulf, and digest pathogens, maintaining tissue homeostasis and defending against infection. It serves as the first line of innate immunity before adaptive responses develop.",
    "b": [
-    "Neutrophils: first responders, short‑lived",
-    "Macrophages: resident, long‑lived, antigen‑presenting",
-    "Dendritic cells: bridge to adaptive immunity"
+    "Phagocytes patrol tissues seeking non-self markers",
+    "Engulfment requires membrane extension and pseudopod formation",
+    "Digestive enzymes within phagolysosomes degrade engulfed material",
+    "Resolution clears debris and restores tissue integrity",
+    "Homeostasis depends on balanced phagocytic activity and efferocytosis",
+    "Defects lead to recurrent infections or autoimmunity"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Many bacteria have evolved mechanisms to resist phagocytosis: capsules, endotoxins, and surface proteins that inhibit opsonisation. Virulent strains of *Streptococcus pneumoniae* and *Staphylococcus aureus* are classic examples.",
+   "h": "Normal physiology step by step",
+   "p": "The process follows a defined sequence: recognition of pathogen-associated molecular patterns, pseudopod extension around the microbe, fusion of the phagosome with lysosomes, and intracellular killing. Each step requires specific receptors and signalling molecules.",
    "b": [
-    "Capsule blocks complement deposition",
-    "Protein A binds Fc region of IgG",
-    "Endotoxin induces neutrophil apoptosis"
+    "Recognition occurs via pattern recognition receptors (PRRs)",
+    "Pseudopods extend and engulf the target microbe",
+    "Phagosome-lysosome fusion creates the phagolysosome",
+    "Reactive oxygen species kill engulfed pathogens",
+    "Intracellular enzymes degrade microbial components",
+    "Efferocytosis clears apoptotic cells silently"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Pathogens reach phagocytes via bloodstream, mucosal surfaces or direct inoculation. In low‑resource settings, malaria parasites, *Mycobacterium tuberculosis* and HIV compromise phagocyte function.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Phagocytosis is driven by receptor-ligand interactions and intracellular signalling cascades. Key molecules include opsonins like complement and antibodies, and receptors such as FcγR and complement receptors that bridge innate and adaptive immunity.",
    "b": [
-    "Malaria: parasites survive in hepatocytes and erythrocytes, evading splenic clearance",
-    "TB: macrophage infection leads to granuloma formation",
-    "HIV: CD4+ T‑cell loss impairs macrophage activation"
+    "Complement C3b opsonises bacterial surfaces for recognition",
+    "Fcγ receptors bind IgG-coated pathogens",
+    "Toll-like receptors detect microbial motifs",
+    "Rac and Rho GTPases regulate cytoskeletal rearrangement",
+    "Phagolysosome maturation involves Rab GTPase switching",
+    "Reactive nitrogen intermediates enhance microbial killing"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Defective phagocytosis predisposes to severe bacterial infections, sepsis, and opportunistic infections. Common presentations include pneumonia, septicemia, and chronic granulomatous disease.",
+   "h": "Regulation and feedback",
+   "p": "Phagocytic activity is tightly regulated to prevent tissue damage while ensuring pathogen clearance. Negative feedback involves anti-inflammatory cytokines, resolvins, and receptor downregulation after sustained activation.",
    "b": [
-    "Pneumonia in diabetics: impaired neutrophil chemotaxis",
-    "Septicemia in neutropenic patients",
-    "Granulomatous disease: caseating granulomas in TB"
+    "IL-10 and TGF-β suppress excessive phagocyte activation",
+    "Resolvins and protectins promote resolution of inflammation",
+    "Receptor internalisation limits further engulfment capacity",
+    "Annexin A1 mediates leukocyte recruitment cessation",
+    "Splenic clearance removes aged or opsonised cells",
+    "Failure of regulation contributes to chronic inflammatory disease"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is guided by history of immunosuppression, recurrent infections, or atypical presentations. Laboratory tests confirm phagocyte function and identify causative organisms.",
+   "h": "Integration across organ systems",
+   "p": "Phagocytosis is the process by which immune cells engulf and destroy microbes. It links innate immunity to infection control throughout the body.",
    "b": [
-    "If cultures unavailable, use empirical broad‑spectrum antibiotics guided by local resistance patterns."
+    "Neutrophils are short-lived first responders that migrate to infected tissues and phagocytose bacteria.",
+    "Macrophages are long-lived resident cells that phagocytose pathogens and present antigens to T cells.",
+    "Dendritic cells phagocytose microbes and bridge innate and adaptive immunity by activating T lymphocytes.",
+    "The spleen clears opsonised bacteria and damaged cells through splenic macrophage phagocytosis.",
+    "The liver removes opsonised particles from blood via Kupffer cell phagocytosis.",
+    "Lung alveolar macrophages phagocytose inhaled organisms to prevent pneumonia.",
+    "Encapsulated bacteria resist phagocytosis, allowing survival in bloodstream and causing sepsis."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal phagocytosis depends on intact cell numbers, opsonins, and functional intracellular killing. Defects increase infection risk.",
+   "b": [
+    "Neutrophil or macrophage deficiency reduces bacterial clearance and predisposes to recurrent pyogenic infections.",
+    "Complement deficiency impairs opsonisation, decreasing phagocyte binding and uptake of microbes.",
+    "Antibody deficiency reduces Fc-mediated opsonophagocytosis of encapsulated organisms.",
+    "Chronic granulomatous disease impairs oxidative burst, preventing intracellular killing after engulfment.",
+    "Neonatal polymorphonuclear cells have limited phagocytosis and killing, worsened by critical illness.",
+    "Diabetes and malnutrition impair neutrophil chemotaxis and phagocyte function.",
+    "Splenectomy removes a major phagocytic filter, increasing risk from encapsulated bacteria."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathogens evade phagocytosis through capsules, surface proteins, or intracellular survival. Host defects prevent engulfment or killing.",
+   "b": [
+    "Bacterial capsules block complement deposition and prevent phagocyte recognition and engulfment.",
+    "Staphylococcal protein A binds the Fc region of IgG, interfering with opsonophagocytosis.",
+    "Some organisms survive inside phagocytes by resisting lysosomal enzymes and oxidative killing.",
+    "Endotoxin can induce neutrophil apoptosis, reducing the number of active phagocytes.",
+    "Impaired phagocytosis allows encapsulated pneumococci to survive in bloodstream and cause sepsis.",
+    "Defective intracellular killing causes recurrent catalase-positive organism infections.",
+    "Failure to clear apoptotic cells can promote inflammation and autoimmunity."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Defective phagocytosis presents as recurrent, severe, or unusual infections, often with poor wound healing.",
+   "b": [
+    "Recurrent pyogenic skin infections, abscesses, and pneumonia suggest neutrophil or complement defects.",
+    "Invasive disease from encapsulated organisms such as pneumococcus indicates impaired opsonophagocytosis.",
+    "Poor wound healing and persistent infections occur when macrophage phagocytosis is deficient.",
+    "Granulomas may form when macrophages phagocytose but cannot eradicate organisms such as mycobacteria.",
+    "Splenomegaly can result from increased splenic macrophage phagocytosis of parasitised cells.",
+    "Thrombocytopenia may arise from Fc-mediated splenic phagocytosis of antibody-coated platelets.",
+    "Sepsis develops when phagocytic clearance fails and bacteria multiply in the bloodstream."
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Phagocytosis is the process by which immune cells engulf and destroy microbes. Defects cause recurrent severe infections, especially encapsulated organisms.",
+   "b": [
+    "Absolute neutrophil count guides severity of phagocyte defects and infection risk.",
+    "Nitroblue tetrazolium test detects failure of neutrophil oxidative burst after stimulation.",
+    "Dihydrorhodamine flow cytometry measures neutrophil respiratory burst activity quantitatively.",
+    "Chronic granulomatous disease shows absent oxidative burst with normal phagocytosis and digestion.",
+    "Leukocyte adhesion defect shows normal chemotaxis in vitro but poor tissue recruitment clinically.",
+    "Complement screening identifies opsonisation defects that impair phagocytosis of encapsulated bacteria."
    ],
    "t": [
     {
-     "a": "Neutrophil oxidative burst test",
-     "b": "Assesses ability to generate reactive oxygen species; a negative result suggests chronic granulomatous disease."
+     "a": "Absolute neutrophil count",
+     "b": "Answers whether phagocyte numbers are adequate; low count increases bacterial infection risk."
     },
     {
-     "a": "Blood culture",
-     "b": "Identifies bloodstream pathogens; a positive result in a neutropenic patient indicates impaired clearance."
+     "a": "Nitroblue tetrazolium test",
+     "b": "Answers whether neutrophils can generate oxidative burst; failure suggests chronic granulomatous disease."
     },
     {
-     "a": "Complement levels (C3, C4)",
-     "b": "Low levels may indicate consumption by ongoing infection or congenital deficiency."
+     "a": "Dihydrorhodamine flow cytometry",
+     "b": "Answers respiratory burst function quantitatively; absent fluorescence indicates defective killing."
     },
     {
-     "a": "Malaria smear",
-     "b": "Detects parasites that evade splenic phagocytosis; a positive smear in a febrile patient warrants antimalarial therapy."
+     "a": "Complement assay",
+     "b": "Answers whether opsonisation is intact; low complement reduces phagocytosis of encapsulated organisms."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Treat the underlying infection and support phagocyte function. Antibiotics target the organism; adjunctive therapy may include colony‑stimulating factors or immunoglobulin.",
+   "h": "Clinical applications",
+   "p": "Encapsulated bacteria resist phagocytosis unless opsonised by complement or antibody. Neonatal neutrophils have limited phagocytic and killing capacity, worsening with illness.",
    "b": [
-    "Avoid nephrotoxic antibiotics in renal impairment; monitor renal function closely."
-   ],
-   "t": [
-    {
-     "a": "IVIG",
-     "b": "Provides passive antibodies to opsonise pathogens when endogenous production is inadequate."
-    },
-    {
-     "a": "G-CSF",
-     "b": "Stimulates bone marrow to produce neutrophils, improving chemotaxis and phagocytosis."
-    }
+    "Encapsulated pneumococcus survives bloodstream spread because its capsule blocks opsonic phagocytosis.",
+    "Staphylococcus aureus protein A binds antibody Fc regions, interfering with effective phagocytosis.",
+    "Neonates are vulnerable to severe bacterial infection due to immature neutrophil phagocytosis.",
+    "Splenic macrophages clear parasitised red cells; loss of spleen increases encapsulated organism risk.",
+    "Chronic granulomatous disease causes recurrent catalase-positive bacterial and fungal infections.",
+    "Leukocyte adhesion defects cause delayed umbilical separation and recurrent soft-tissue infections."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that phagocytosis is the first line of defence; defects manifest as recurrent, severe infections. In low‑resource settings, empirical therapy must balance efficacy and toxicity.",
+   "h": "Common misconceptions",
+   "p": "Phagocytosis means engulfment alone; destruction requires intracellular killing mechanisms. Normal chemotaxis does not guarantee effective microbial clearance.",
    "b": [
-    "In malaria, splenic sequestration leads to hypersplenism; treat with antimalarials and consider splenectomy if refractory."
-   ],
-   "t": [
-    {
-     "a": "Malaria treatment",
-     "b": "First‑line artemisinin‑based combination; monitor for haemolysis in G6PD deficiency."
-    }
+    "Engulfment is not the same as killing; neutrophils may ingest microbes without destroying them.",
+    "A normal white-cell count does not exclude defective phagocyte function.",
+    "Chronic granulomatous disease affects killing, not the ability to phagocytose organisms.",
+    "Encapsulated organisms can resist phagocytosis even when neutrophil numbers are normal.",
+    "Antibiotics do not replace defective phagocyte killing in immunodeficiency.",
+    "Splenectomy increases risk of overwhelming infection from encapsulated bacteria."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about recurrent infections, organism types, family history, and neonatal illness. Link defects to likely organisms and complications.",
+   "b": [
+    "Define phagocytosis as engulfment and intracellular destruction of pathogens by phagocytes.",
+    "Distinguish neutrophils, macrophages, and dendritic cells by lifespan and antigen presentation.",
+    "Explain how capsules and protein A help pathogens evade phagocytosis.",
+    "Describe neonatal neutrophil dysfunction and its clinical infection risk.",
+    "Interpret nitroblue tetrazolium and dihydrorhodamine results for chronic granulomatous disease.",
+    "Connect splenic macrophage function to post-splenectomy infection risk."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe sepsis with hypotension",
-  "Unexplained pancytopenia",
-  "Persistent fever despite antibiotics"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the role of the respiratory burst in neutrophils?",
-   "a": "It generates reactive oxygen species that kill engulfed bacteria inside the phagosome."
+   "q": "What is phagocytosis?",
+   "a": "Immune cells engulf and destroy pathogens such as bacteria and fungi."
   },
   {
-   "q": "How does a capsule protect bacteria from phagocytosis?",
-   "a": "It prevents complement deposition and antibody binding, blocking opsonisation."
+   "q": "Which cells perform phagocytosis?",
+   "a": "Neutrophils, macrophages, and dendritic cells."
   },
   {
-   "q": "Why are diabetics more prone to infections?",
-   "a": "Hyperglycaemia impairs neutrophil chemotaxis, phagocytosis and microbial killing."
+   "q": "How do capsules help bacteria evade phagocytosis?",
+   "a": "Capsules block complement deposition and prevent opsonisation."
   }
  ],
  "exam": [
-  "[object Object]",
-  "[object Object]",
-  "[object Object]",
-  "[object Object]",
-  "[object Object]",
-  "[object Object]"
+  "Describe the steps of phagocytosis — chemotaxis, adherence, engulfment into a phagosome, fusion with lysosomes, microbial killing, and degradation.",
+  "How do neutrophils differ from macrophages in phagocytosis — neutrophils are short-lived first responders; macrophages are long-lived, resident, and present antigens.",
+  "Why are encapsulated pneumococci harder to phagocytose — the capsule interferes with opsonisation and complement deposition.",
+  "How does Staphylococcus aureus Protein A evade phagocytosis — it binds the Fc region of IgG and prevents effective opsonisation.",
+  "Why are neonates more vulnerable to bacterial infection — neonatal polymorphonuclear cells have limited phagocytic and killing capacity, worsened by illness.",
+  "What happens once encapsulated bacteria reach the bloodstream — the capsule is critical for survival because it blocks opsonic phagocytosis.",
+  "How do macrophages contribute to granuloma formation — they phagocytose organisms, present antigens, and form caseous granulomas with fibrous cuffs.",
+  "What is the role of dendritic cells in phagocytosis — they engulf pathogens and bridge innate and adaptive immunity by presenting antigens to T cells.",
+  "Why might splenomegaly occur in malaria — splenic macrophages phagocytose parasitised red cells, causing reactive splenic enlargement.",
+  "How does immune thrombocytopenia involve phagocytosis — autoantibodies bind platelet GPIIb/IIIa and Fc-mediated splenic phagocytosis removes platelets.",
+  "What is the clinical importance of phagocytic defects — they predispose to recurrent or severe infections and guide antibiotic and supportive choices.",
+  "How does endotoxin affect neutrophils — it can induce neutrophil apoptosis, reducing phagocytic clearance."
+ ],
+ "mcqs": [
+  {
+   "q": "A 2‑month‑old infant with pneumonia shows poor response to penicillin. Gram stain of sputum reveals Gram‑positive diplococci with a thick capsule. Which virulence factor most directly impairs phagocytosis?",
+   "o": [
+    "Protein A",
+    "M protein",
+    "Capsule",
+    "Lipopolysaccharide",
+    "Flagella"
+   ],
+   "a": 2,
+   "e": "Capsule prevents complement deposition and opsonization, directly blocking phagocytosis. Protein A binds Fc IgG (Staph aureus), M protein interferes with opsonization in streptococci but less than capsule. LPS and flagella are not relevant to Gram‑positive diplococci."
+  },
+  {
+   "q": "A 45‑year‑old man with chronic granulomatous disease presents with recurrent skin abscesses. Which laboratory test best confirms defective phagocytic killing?",
+   "o": [
+    "Nitroblue tetrazolium test",
+    "Serum IgG level",
+    "DHR flow cytometry assay",
+    "Complement CH50 assay",
+    "Peripheral smear for neutrophil count"
+   ],
+   "a": 2,
+   "e": "DHR flow cytometry measures the oxidative burst; it is abnormal in chronic granulomatous disease. Nitroblue tetrazolium is obsolete and less quantitative. IgG, complement, and smear do not assess intracellular killing."
+  },
+  {
+   "q": "In a low‑resource hospital, a child with severe malaria develops splenomegaly. Which mechanism explains the enlarged spleen?",
+   "o": [
+    "Increased erythropoiesis",
+    "Reactive splenic macrophage phagocytosis of parasitized erythrocytes",
+    "Portal hypertension",
+    "Congestive heart failure",
+    "Bone marrow infiltration"
+   ],
+   "a": 1,
+   "e": "Parasitized red cells are cleared by splenic macrophages, causing reactive hyperplasia and splenomegaly. The other options do not directly result from malaria infection."
+  },
+  {
+   "q": "A patient with immune thrombocytopenia has isolated low platelets. Which pathophysiologic step leads to platelet destruction?",
+   "o": [
+    "Complement‑mediated lysis",
+    "Fc‑mediated splenic phagocytosis",
+    "Auto‑antibody neutralization of platelet production",
+    "Bone‑marrow aplasia",
+    "Platelet sequestration in liver"
+   ],
+   "a": 1,
+   "e": "Auto‑antibodies bind platelet GPIIb/IIIa; the Fc portion engages splenic macrophages, causing phagocytosis. Complement lysis is not the primary mechanism; production inhibition and marrow aplasia are unrelated."
+  },
+  {
+   "q": "Which of the following best describes the appearance of shifting dullness on physical exam for ascites?",
+   "o": [
+    "Fluid remains static, both flanks dull",
+    "Fluid moves to dependent flank, making that flank dull and upper flank resonant",
+    "Percussion elicits tympany everywhere",
+    "Dullness persists regardless of patient position",
+    "Resonance increases in the right lower quadrant"
+   ],
+   "a": 1,
+   "e": "When the patient turns, fluid shifts to the new dependent side, producing dullness there and resonance on the opposite side. The other descriptions are inaccurate."
+  },
+  {
+   "q": "A neonate with sepsis shows reduced neutrophil oxidative burst on DHR testing. Which additional finding supports a diagnosis of neonatal phagocytic defect?",
+   "o": [
+    "Low serum IgM",
+    "Absent spleen on ultrasound",
+    "Decreased CD11b expression on neutrophils",
+    "Elevated C‑reactive protein",
+    "Thrombocytopenia"
+   ],
+   "a": 2,
+   "e": "Reduced CD11b (integrin) impairs neutrophil adhesion and phagocytosis, common in congenital phagocytic disorders. Low IgM, spleen absence, CRP, and platelet count are not specific for phagocytic defects."
+  },
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever and productive cough. Sputum Gram stain shows gram-positive diplococci. Which antibiotic targets the penicillin-binding proteins to inhibit cell wall synthesis in this organism?",
+   "o": [
+    "Aminoglycosides",
+    "Macrolides",
+    "Penicillins",
+    "Quinolones",
+    "Tetracyclines"
+   ],
+   "a": 2,
+   "e": "Penicillins bind penicillin-binding proteins to block cell wall synthesis. Aminoglycosides, quinolones, and tetracyclines have different targets. Macrolides inhibit protein synthesis but are second-line due to resistance."
+  },
+  {
+   "q": "A 5-year-old child from a rural area presents with high fever, cough, and respiratory distress. Chest X-ray shows consolidation. Which finding on peripheral blood smear would most strongly suggest the diagnosis?",
+   "o": [
+    "Intracellular organisms in neutrophils",
+    "Monomorphic population of lymphocytes",
+    "Large mononuclear cells with inclusion bodies",
+    "Pale, rod-shaped bacteria",
+    "Thrombocytopenia with schistocytes"
+   ],
+   "a": 0,
+   "e": "Intracellular organisms in neutrophils are characteristic of pneumococcal pneumonia. Lymphocytosis suggests viral infection. Inclusion bodies suggest viral etiology. Schistocytes suggest disseminated intravascular coagulation."
+  },
+  {
+   "q": "A 28-year-old pregnant woman presents with fever and cough. Which maternal complication is most specifically associated with this infection during pregnancy?",
+   "o": [
+    "Gestational diabetes",
+    "Pyelonephritis",
+    "Premature rupture of membranes",
+    "Postpartum hemorrhage",
+    "Eclampsia"
+   ],
+   "a": 2,
+   "e": "Pneumococcal infection is associated with premature rupture of membranes and preterm labor. Gestational diabetes, pyelonephritis, hemorrhage, and eclampsia are not directly caused by this bacterial pneumonia."
+  },
+  {
+   "q": "A 45-year-old patient with asplenia presents with fever and lethargy. Which clinical feature best distinguishes overwhelming post-splenectomy sepsis from simple bacterial pneumonia?",
+   "o": [
+    "Cough and sputum production",
+    "Hypotension and rapid progression to shock",
+    "Low-grade fever and headache",
+    "Chest pain and pleuritic symptoms",
+    "Gradual onset of dyspnea"
+   ],
+   "a": 1,
+   "e": "Overwhelming post-splenectomy sepsis presents with acute hypotension and shock, whereas pneumonia primarily features respiratory symptoms. Cough, chest pain, and gradual dyspnea are pneumonia-specific."
+  },
+  {
+   "q": "A 65-year-old patient with chronic obstructive pulmonary disease develops fever and purulent sputum. Which host defense mechanism is most impaired in this patient regarding clearance of inhaled pathogens?",
+   "o": [
+    "Ciliary escalator function",
+    "Alveolar macrophage phagocytosis",
+    "Neutrophil chemotaxis",
+    "Complement activation",
+    "IgA production"
+   ],
+   "a": 0,
+   "e": "COPD primarily impairs ciliary escalator function in the conducting airways, leading to mucus retention and bacterial colonization. Alveolar macrophage function is relatively preserved unless there is concurrent immunosuppression."
+  },
+  {
+   "q": "A 10-year-old child presents with fever, headache, and petechial rash. Lumbar puncture shows turbid fluid with low glucose and high protein. Which diagnostic test confirms the causative organism directly from cerebrospinal fluid?",
+   "o": [
+    "CSF Gram stain and culture",
+    "CSF viral PCR",
+    "Blood glucose measurement",
+    "Serum C-reactive protein",
+    "Opening pressure measurement"
+   ],
+   "a": 0,
+   "e": "Gram stain and culture of turbid CSF directly demonstrates the organism. Viral PCR would not identify bacteria. CRP is non-specific. Opening pressure indicates meningitis severity but not etiology."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the role of the bacterial capsule in evading phagocytosis by alveolar macrophages.",
+   "marks": 5,
+   "answer": "The capsule is a virulence factor that physically blocks complement deposition and prevents opsonisation. Without opsonins, alveolar macrophages cannot recognise and engulf the bacterium, allowing survival and replication in the lung alveoli."
+  },
+  {
+   "q": "Explain the mechanism of immune thrombocytopenia following severe bacterial sepsis.",
+   "marks": 5,
+   "answer": "During severe sepsis, bacterial products trigger the production of auto-antibodies that bind to platelet glycoprotein IIb/IIIa. These antibody-coated platelets are then cleared by splenic macrophages via Fc-mediated phagocytosis, resulting in thrombocytopenia."
+  },
+  {
+   "q": "Outline the normal function of macrophages in host defence against extracellular pathogens.",
+   "marks": 5,
+   "answer": "Macrophages act as long-lived resident and recruited phagocytes that engulf and destroy extracellular bacteria. They also present antigens to T-lymphocytes, bridging innate and adaptive immunity, and form granulomas to wall off persistent organisms."
+  },
+  {
+   "q": "Describe the phagocytic dysfunction in neonatal sepsis.",
+   "marks": 5,
+   "answer": "Neonatal polymorphonuclear leukocytes have intrinsically limited phagocytic and killing capacity. This defect is further worsened when the infant is clinically ill, predisposing neonates to overwhelming infection with relatively low-virulence organisms."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathogenesis, clinical features, and management of overwhelming bacterial sepsis in a low-resource setting.",
+   "marks": 20,
+   "answer": "Pathogenesis (5 marks): Virulent bacteria, particularly encapsulated organisms like Streptococcus pneumoniae, resist phagocytosis by alveolar macrophages. The capsule prevents complement deposition and opsonisation, allowing bacterial survival in the bloodstream. Overwhelming sepsis occurs when bacterial load exceeds host defence capacity, often in hosts with impaired phagocyte function such as neonates or the malnourished. Clinical features (5 marks): Patients present with fever, rigors, and hypotension. In low-resource settings, signs of organ dysfunction may include altered consciousness, tachypnoea, and poor peripheral perfusion. Petechial or purpuric rashes may indicate disseminated intravascular coagulation. Meningeal signs may suggest concurrent meningitis. Investigations (5 marks): Blood cultures are essential but often negative in resource-limited settings. A full blood count may show leucocytosis or leucopenia. C-reactive protein aids monitoring. Lumbar puncture is required if meningeal signs are present. Rapid diagnostic tests, where available, support etiological identification. Management (5 marks): Immediate empiric antibiotics covering common pathogens, including anti-pneumococcal coverage, should be started without delay. Fluid resuscitation with crystalloids addresses hypotension. Oxygen therapy or mechanical ventilation supports respiratory failure. Corticosteroids are adjunctive in pneumococcal meningitis. Source control and treatment of any identifiable focus are critical. Complications (5 marks): Complications include acute respiratory distress syndrome, multi-organ failure, and septic shock. Neurological sequelae may persist after meningococcal or pneumococcal meningitis. Disseminated intravascular coagulation can lead to bleeding or thrombosis. Long-term follow-up is required for survivors of severe sepsis to assess cognitive and physical impairment."
+  }
  ],
  "related": [
+  "Innate immunity",
+  "Opsonisation",
+  "Complement system",
   "Neutrophil function",
-  "Macrophage activation",
-  "Granuloma formation",
-  "Antibody‑mediated opsonisation",
-  "Sepsis management",
-  "Immunodeficiency disorders",
-  "Antimicrobial stewardship",
-  "Malaria pathophysiology"
+  "Macrophage function",
+  "Encapsulated organisms",
+  "Streptococcus pneumoniae",
+  "Staphylococcus aureus"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and physical examination are crucial for identifying impaired phagocytosis and its complications, especially in resource-limited settings where advanced diagnostics may be unavailable. Look for clues of underlying immunosuppression or recurrent, severe infections.",
-    "b": [
-     "Ask about recurrent infections: frequency, severity, unusual pathogens, or prolonged recovery times (e.g., >4 episodes of otitis media/year, >2 episodes of severe sinusitis/year, >2 episodes of pneumonia/year).",
-     "Inquire about specific infection types: deep-seated abscesses, osteomyelitis, cellulitis, or infections with typically low-virulence organisms, which can point to phagocyte defects.",
-     "Ascertain family history of immunodeficiency or recurrent infections, as some phagocytic disorders have a genetic basis.",
-     "Explore comorbidities: diabetes mellitus (impaired neutrophil chemotaxis), HIV (CD4+ T-cell loss impairs macrophage activation), chronic liver disease, renal failure, or malnutrition, which can compromise phagocyte function.",
-     "Document medication history: immunosuppressants (e.g., corticosteroids), chemotherapy, or drugs causing neutropenia.",
-     "Social history: alcohol abuse (impaired neutrophil function, aspiration risk), intravenous drug use (skin and soft tissue infections, endocarditis), exposure to TB or other endemic pathogens.",
-     "General appearance: Assess for signs of chronic illness, malnutrition (e.g., muscle wasting, pallor), or distress. Look for evidence of active infection such as fever, chills, or localized pain.",
-     "Skin and mucous membranes: Inspect for recurrent skin abscesses, cellulitis, mucocutaneous candidiasis, or poor wound healing. Note any petechiae or purpura suggestive of coagulopathy.",
-     "Lymph nodes: Palpate for lymphadenopathy, which can indicate chronic infection or malignancy. Generalized lymphadenopathy may suggest HIV or TB.",
-     "Respiratory examination: Auscultate for crackles, rhonchi, or diminished breath sounds, indicating pneumonia. Assess for signs of respiratory distress (tachypnea, accessory muscle use).",
-     "Abdominal examination: Palpate for hepatosplenomegaly, which can be seen in chronic infections (e.g., malaria, TB) or some phagocytic disorders. In severe malaria, a rapidly enlarging spleen can rupture.",
-     "Neurological examination: Assess for signs of meningitis (neck stiffness, altered mental status) in patients with suspected CNS infections.",
-     "Peripheral perfusion: Assess capillary refill time. Delayed capillary refill (>2 seconds) signals systemic shock and impaired tissue perfusion; bedside test cannot differentiate cause."
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Investigations aim to identify the causative pathogen, assess the extent of infection, and evaluate phagocyte function. In low-resource settings, prioritize basic tests and clinical judgment.",
-    "t": [
-     {
-      "a": "Full Blood Count (FBC) with differential",
-      "b": "Question: Is there neutropenia or other cytopenias? How to read: Neutrophil count < 1.5 ×10⁹/L defines neutropenia, with severe neutropenia (<0.5 ×10⁹/L) indicating high infection risk. Leukocytosis with left shift suggests bacterial infection. Anemia may indicate chronic disease or hemolysis (e.g., malaria). Thrombocy"
-     },
-     {
-      "a": "Blood cultures",
-      "b": "Question: What is the causative organism and its antibiotic susceptibility? How to read: Positive cultures identify bacteremia/fungemia. Susceptibility testing guides targeted therapy. What to do if unavailable: Empiric broad-spectrum antibiotics guided by local resistance patterns and clinical syndrome."
-     },
-     {
-      "a": "Sputum Gram stain and culture",
-      "b": "Question: What is the causative organism in respiratory infections? How to read: Gram stain identifies bacterial morphology (e.g., Gram-positive diplococci, Gram-negative rods) and presence of inflammatory cells. Culture identifies specific pathogens and their susceptibility. What to do if unavailable: Clinical present"
-     },
-     {
-      "a": "Urine dipstick and culture",
-      "b": "Question: Is there a urinary tract infection? How to read: Positive leukocyte esterase and nitrites on dipstick suggest UTI. Culture identifies specific uropathogens. What to do if unavailable: Clinical symptoms of UTI and empiric antibiotics."
-     },
-     {
-      "a": "HIV serology (ELISA, Rapid Diagnostic Test)",
-      "b": "Question: Is HIV an underlying cause of immunosuppression? How to read: Positive test indicates HIV infection, requiring further staging (CD4 count if available). What to do if unavailable: Clinical suspicion based on risk factors and opportunistic infections should prompt empiric treatment and counseling."
-     },
-     {
-      "a": "Chest X-ray (CXR)",
-      "b": "Question: Is there pneumonia or other lung pathology? How to read: Infiltrates, consolidation, effusions, or cavitation suggest pneumonia or TB. What to do if unavailable: Clinical signs of respiratory distress and auscultatory findings guide management."
-     },
-     {
-      "a": "Serum lactate",
-      "b": "Question: Is there tissue hypoperfusion and shock? How to read: Lactate >2 mmol/L indicates tissue hypoperfusion; >4 mmol/L is severe. What to do if unavailable: Clinical signs of shock (hypotension, delayed capillary refill, altered mental status) are used."
-     },
-     {
-      "a": "Dihydrorhodamine (DHR) assay or Nitroblue Tetrazolium (NBT) test",
-      "b": "Question: Is there chronic granulomatous disease (CGD)? How to read: Assesses neutrophil killing ability; a significantly reduced or absent burst indicates chronic granulomatous disease. What to do if unavailable: Recurrent severe bacterial and fungal infections, especially with catalase-positive organisms, should rais"
-     },
-     {
-      "a": "Complement activity assays (CH50, AH50, C3, C4 levels)",
-      "b": "Question: Is there a complement deficiency? How to read: Low CH50/AH50 indicates overall complement pathway deficiency. Low C3/C4 levels indicate specific component deficiencies. What to do if unavailable: Recurrent infections with encapsulated bacteria (e.g., Neisseria, Streptococcus) should raise suspicion."
-     },
-     {
-      "a": "Neutrophil chemotaxis assay",
-      "b": "Question: Is there a defect in neutrophil migration? How to read: In vitro assays measure cell migration toward chemoattractants. Reduced migration indicates a defect. What to do if unavailable: Clinical history of recurrent skin/soft tissue infections or delayed wound healing may suggest a defect."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Diagnosis of impaired phagocytosis often relies on a combination of clinical suspicion, recurrent infection patterns, and specific laboratory tests. Severity is assessed by the extent of infection and systemic inflammatory response.",
-    "b": [
-     "Clinical suspicion: Recurrent, severe, or unusual infections, especially with opportunistic pathogens, in a patient with predisposing factors (e.g., diabetes, HIV, neutropenia).",
-     "Neutropenia: Defined as neutrophil count < 1.5 ×10⁹/L. Severe neutropenia is <0.5 ×10⁹/L, conferring high risk of infection. Profound neutropenia is <0.1 ×10⁹/L.",
-     "Chronic Granulomatous Disease (CGD): Diagnosed by DHR assay or NBT test showing significantly reduced or absent respiratory burst in neutrophils. Clinical features include recurrent severe bacterial and fungal infections, granuloma formation.",
-     "Complement deficiencies: Diagnosed by low levels of specific complement components (C3, C4) or reduced overall complement activity (CH50, AH50). Associated with recurrent infections by encapsulated bacteria.",
-     "Sepsis: Life-threatening organ dysfunction caused by a dysregulated host response to infection. Diagnosed by an increase of ≥2 points on the SOFA (Sequential Organ Failure Assessment) score.",
-     "Septic shock: Sepsis with MAP <65 mmHg requiring vasopressors to maintain MAP ≥65 mmHg and lactate >2 mmol/L despite adequate fluid resuscitation.",
-     "Disseminated Intravascular Coagulation (DIC): A common complication of severe sepsis. Diagnosed by a combination of thrombocytopenia (platelets < 100 × 10⁹/L), prolonged prothrombin time (INR >1.5 or PT >6 seconds above control), prolonged activated partial thromboplastin time (aPTT >6 seconds above control), reduced fibrinogen (<1.0 g/L), and elevated D-dimer."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look-alike conditions",
-    "p": "Several conditions can mimic or complicate impaired phagocytosis, making accurate differentiation crucial for appropriate management.",
-    "t": [
-     {
-      "a": "Primary immunodeficiencies (e.g., antibody deficiencies, T-cell deficiencies)",
-      "b": "Points to it: Recurrent infections, but often with different pathogen spectrum (e.g., encapsulated bacteria in antibody deficiencies, viral/intracellular pathogens in T-cell deficiencies). How to separate: Specific immunodeficiency testing (e.g., immunoglobulin levels, lymphocyte subsets) will differentiate."
-     },
-     {
-      "a": "Cystic Fibrosis",
-      "b": "Points to it: Recurrent respiratory infections, bronchiectasis, pancreatic insufficiency. How to separate: Sweat chloride test, genetic testing for CFTR mutations. Phagocytosis itself is generally normal, but mucus stasis predisposes to infection."
-     },
-     {
-      "a": "Aspiration pneumonia",
-      "b": "Points to it: History of dysphagia, altered consciousness, or GERD; often polymicrobial, involving anaerobes. How to separate: Clinical history and imaging (e.g., CXR showing infiltrates in dependent lung segments). Phagocytosis is not primarily impaired, but the inoculum overwhelms defenses."
-     },
-     {
-      "a": "Malignancy (e.g., leukemia, lymphoma)",
-      "b": "Points to it: Unexplained cytopenias, lymphadenopathy, hepatosplenomegaly, B symptoms (fever, night sweats, weight loss). How to separate: Bone marrow biopsy, lymph node biopsy, flow cytometry. Malignancy can cause neutropenia or suppress immune function."
-     },
-     {
-      "a": "Autoimmune diseases (e.g., SLE)",
-      "b": "Points to it: Multi-system involvement, specific autoantibodies. Can cause secondary immunosuppression (e.g., neutropenia, complement deficiency) or increase infection risk due to treatment. How to separate: Serological markers (ANA, anti-dsDNA), clinical criteria for specific autoimmune diseases."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "b": [
-     "Immediate assessment and resuscitation: For any patient presenting with suspected severe infection or sepsis, immediately assess airway, breathing, and circulation. Provide supplemental oxygen to maintain SpO₂ 90-94%, establish intravenous access, and administer intravenous fluids (e.g., crystalloids) to maintain mean arterial pressure (MAP) ≥ 65 mmHg.",
-     "Empirical broad-spectrum antibiotics: Initiate empirical broad-spectrum antibiotics promptly, ideally within one hour of sepsis recognition, after obtaining blood cultures. The choice should cover likely Gram-positive and Gram-negative bacteria based on local epidemiology and resistance patterns. For severe pneumonia with neutropenia, consider a combination like an anti-pseudom",
-     "Source control: Identify and control the source of infection. This may involve drainage of abscesses, debridement of necrotic tissue, removal of infected devices, or surgical intervention as indicated. Prompt source control is critical for effective treatment.",
-     "Supportive care and monitoring: Continuously monitor vital signs, urine output, and mental status. Assess for signs of organ dysfunction. Provide nutritional support. Consider blood transfusion if hemoglobin is less than 7 g/dL. Monitor inflammatory markers (e.g., C-reactive protein, procalcitonin) to guide de-escalation of antibiotics.",
-     "Specific interventions for phagocytic defects: If a specific phagocytic defect is identified (e.g., chronic granulomatous disease), consider prophylactic antibiotics (e.g., trimethoprim-sulfamethoxazole, itraconazole) and interferon-gamma therapy. For severe neutropenia, granulocyte colony-stimulating factor (G-CSF) may be considered in specific situations, such as prolonged or",
-     "When to escalate or refer: Escalate care to a higher level (e.g., intensive care unit) if there is evidence of septic shock (MAP <65 mmHg requiring vasopressors despite adequate fluid resuscitation, and lactate >2 mmol/L), acute respiratory distress syndrome, or multi-organ dysfunction. Refer to specialists (e.g., infectious disease, immunology) for complex cases or suspected p"
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "b": [
-     "Nephrotoxicity of antibiotics: Aminoglycosides (e.g., gentamicin) and vancomycin are nephrotoxic. Monitor renal function (serum creatinine, urine output) closely, especially in patients with pre-existing renal impairment or those receiving concomitant nephrotoxic drugs. Adjust doses based on renal clearance to prevent acute kidney injury.",
-     "Bone marrow suppression: Some antibiotics (e.g., linezolid, chloramphenicol, prolonged use of trimethoprim-sulfamethoxazole) can cause bone marrow suppression, leading to neutropenia or thrombocytopenia. Monitor complete blood counts regularly, especially during prolonged therapy, and discontinue if severe suppression occurs.",
-     "Clostridioides difficile infection (CDI): Broad-spectrum antibiotics can disrupt gut microbiota, leading to CDI. Suspect CDI in patients developing new-onset diarrhea during or after antibiotic therapy. Test for C. difficile toxin and treat with oral vancomycin or fidaxomicin if positive.",
-     "Drug interactions: Be aware of potential drug interactions. For example, some antifungals (e.g., azoles) can inhibit cytochrome P450 enzymes, affecting metabolism of other drugs like warfarin or immunosuppressants. Consult drug interaction resources.",
-     "Hypersensitivity reactions: Allergic reactions to antibiotics (e.g., penicillin allergy) can range from rash to anaphylaxis. Obtain a thorough allergy history before prescribing. If a reaction occurs, discontinue the offending drug and manage symptoms appropriately."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "Septic shock: Characterized by persistent hypotension (MAP <65 mmHg) requiring vasopressors to maintain MAP ≥65 mmHg and lactate >2 mmol/L despite adequate fluid resuscitation. This is a medical emergency requiring immediate escalation to intensive care, aggressive fluid resuscitation, vasopressor support, and continued source control.",
-     "Acute Respiratory Distress Syndrome (ARDS): Severe hypoxemic respiratory failure with bilateral pulmonary infiltrates not fully explained by cardiac failure or fluid overload. Requires ventilatory support, often with lung-protective strategies, and close monitoring in an ICU setting.",
-     "Disseminated Intravascular Coagulation (DIC): A life-threatening condition characterized by widespread activation of coagulation, leading to microvascular thrombosis and consumption of clotting factors and platelets. Diagnostic criteria include platelets < 100 × 10⁹/L, INR >1.5 or PT >6 seconds above control, fibrinogen <1.0 g/L, and elevated D-dimer. Requires urgent management",
-     "Multi-organ dysfunction syndrome (MODS): Progressive dysfunction of two or more organ systems. This indicates severe, uncontrolled sepsis and necessitates aggressive critical care management, including organ-specific support (e.g., renal replacement therapy for kidney failure, mechanical ventilation for respiratory failure).",
-     "Secondary infections: Immunocompromised patients, especially those with phagocytic defects, are at high risk for secondary bacterial, fungal, or viral infections. Monitor for new fever, worsening clinical status, or new focal signs. Broaden antimicrobial coverage if new infections are suspected."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "HIV/AIDS: CD4+ T-cell loss in HIV impairs T-cell mediated immunity, which indirectly affects macrophage activation and function, increasing susceptibility to opportunistic infections (e.g., Pneumocystis jirovecii pneumonia, Cryptococcus meningitis, disseminated Mycobacterium avium complex). Management requires antiretroviral therapy (ART) and prophylaxis against opportunistic i",
-     "Tuberculosis (TB): Macrophage infection by Mycobacterium tuberculosis leads to granuloma formation, a key host defense mechanism. However, in immunocompromised individuals (e.g., HIV), granulomas may be poorly formed or absent, leading to disseminated disease. Diagnosis can be challenging, and treatment requires prolonged multi-drug regimens.",
-     "Malnutrition: Impairs both innate and adaptive immune responses, including phagocyte function, chemotaxis, and oxidative burst. Malnourished patients are more susceptible to severe infections and have poorer outcomes. Nutritional support is crucial for immune recovery.",
-     "Diabetes Mellitus: Impairs neutrophil chemotaxis, adherence, and phagocytic killing, particularly in poorly controlled diabetes. This increases susceptibility to bacterial and fungal infections, including severe pneumonia, skin and soft tissue infections, and urinary tract infections. Strict glycemic control is essential.",
-     "Alcoholism: Chronic alcohol abuse impairs neutrophil and macrophage function, suppresses cytokine production, and can lead to malnutrition and liver disease, all contributing to increased infection risk (e.g., Klebsiella pneumonia, aspiration pneumonia).",
-     "Renal and Liver Failure: Both conditions can impair immune function, including phagocytosis. Renal failure leads to uremia, which can affect neutrophil function. Liver failure can reduce complement synthesis and impair Kupffer cell function. Drug dosing must be adjusted for impaired organ function, especially for renally or hepatically cleared antibiotics.",
-     "Pregnancy: Physiological changes in pregnancy, such as increased plasma volume, can alter drug pharmacokinetics. While some immune parameters change, there is no widely accepted 'physiological neutrophil dysfunction due to high progesterone' that significantly impairs phagocyte function. However, certain infections can be more severe in pregnancy, and drug choices must consider",
-     "Age extremes (children and elderly): Neonates and young infants have immature immune systems, including less efficient phagocytosis, making them highly vulnerable to severe infections. The elderly often have immunosenescence, with reduced phagocyte function, impaired chemotaxis, and decreased cytokine production, leading to increased susceptibility to infections and atypical pr"
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "Children: Neonates and young infants have immature immune systems, including less efficient phagocytosis, making them highly vulnerable to severe bacterial infections. Fever in a neonate is always a medical emergency. Empirical antibiotic choices must cover common neonatal pathogens (e.g., Group B Streptococcus, E. coli, Listeria monocytogenes).",
-     "Pregnancy: While pregnancy involves immune changes, 'physiological neutrophil dysfunction due to high progesterone' is not a widely accepted or clinically significant cause of impaired phagocyte function leading to increased infection risk. However, certain infections can be more severe in pregnancy, and drug choices must consider fetal safety. Avoid tetracyclines and quinolone",
-     "The elderly: Immunosenescence in the elderly leads to reduced phagocyte function, impaired chemotaxis, and decreased cytokine production, increasing susceptibility to infections and often presenting with atypical symptoms (e.g., confusion, falls, rather than fever). Fluid management should be individualized, guided by hemodynamic status and comorbidities, avoiding aggressive fl",
-     "People with HIV: CD4 count <200 cells/µL is a marker for AIDS-defining conditions and indicates severe immunosuppression, primarily affecting T-cell mediated immunity, which indirectly impairs macrophage activation. These patients are highly susceptible to opportunistic infections. Management includes antiretroviral therapy (ART), prophylaxis against opportunistic infections, a",
-     "Low-resource settings: Diagnosis of phagocytic defects can be challenging due to limited access to specialized laboratory tests (e.g., DHR assay, flow cytometry). Clinical suspicion is paramount, guided by history of recurrent, severe, or unusual infections. Empirical broad-spectrum antibiotics guided by local resistance patterns are crucial when cultures are unavailable. Focus"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Neutrophil count < 1.5 × 10^9/L defines neutropenia",
-   "Severe neutropenia < 0.5 × 10^9/L",
-   "Septic shock: MAP < 65 mmHg requiring vasopressors",
-   "Oxygen SpO2 target 90-94%",
-   "Platelets < 100 × 10^9/L in DIC",
-   "INR > 1.5 or PT > 6 seconds above control in DIC",
-   "Phagolysosomal pH < 5.0",
-   "HIV CD4 count < 200 cells/µL for AIDS-defining conditions",
-   "Serum ferritin > 1000 µg/L in haemophagocytic lymphohistiocytosis (HLH)"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "A patient with AIDS presents with meningitis. Cerebrospinal fluid analysis shows encapsulated yeast cells on India ink staining. Which major virulence factor of this pathogen directly inhibits phagocytosis by host immune cells?",
-    "a": "The capsule of Cryptococcus neoformans is a major virulence factor. It inhibits phagocytosis by preventing complement deposition and opsonisation, and also by directly interfering with phagocyte recognition.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "An immunocompromised patient develops severe pneumonia. A diagnostic sputum Gram stain reveals encapsulated, lancet-shaped Gram-positive diplococci. Which virulence factor is primarily responsible for preventing opsonisation and phagocytosis?",
-    "a": "The polysaccharide capsule of Streptococcus pneumoniae is the primary virulence factor. It prevents opsonisation by inhibiting complement deposition, particularly C3b, and also hinders direct phagocyte engulfment.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "An alcoholic patient develops a severe pneumonia producing thick, mucoid 'currant jelly' sputum. The isolated Gram-negative opportunistic rod owes its prominent mucoid colonial appearance and resistance to phagocytosis primarily to which virulence factor?",
-    "a": "The mucoid appearance and resistance to phagocytosis are due to a prominent polysaccharide capsule, typically hyaluronic acid, in Klebsiella pneumoniae. This capsule inhibits opsonisation and phagocytosis.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which complement component is primarily responsible for marking fungal cells for phagocytosis?",
-    "a": "C3b is the primary complement component that acts as an opsonin, marking fungal cells for phagocytosis. It binds to the fungal surface and is recognised by complement receptors on phagocytes.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which morphological form of dimorphic systemic fungi is specifically responsible for resisting phagocytosis at body temperature in infected tissues?",
-    "a": "The yeast form of dimorphic fungi is responsible for resisting phagocytosis at body temperature (37°C) in infected tissues. This form is more resistant to phagocytic killing compared to the hyphal form.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which chemical factor found in lung secretions acts as an opsonin to promote the phagocytosis of pathogens?",
-    "a": "Surfactant proteins, particularly SP-A and SP-D, act as opsonins in lung secretions. They bind to microbial surfaces and facilitate their recognition and uptake by alveolar macrophages.",
-    "past": true
-   },
-   {
-    "q": "A laboratory technician accidentally inhales spores while processing animal wool samples and subsequently develops a severe hemorrhagic mediastinal pulmonary infection. The isolated organism is a Gram-positive, aerobic, spore-forming rod. What is the likely diagnosis and the mechanism of its resistance to phagocytosis?",
-    "a": "The diagnosis is inhalational anthrax, caused by Bacillus anthracis. Its resistance to phagocytosis is primarily due to its poly-D-glutamic acid capsule, which inhibits complement-mediated opsonisation and phagocyte adherence.",
-    "past": true
-   },
-   {
-    "q": "What are the key steps in phagocytosis?",
-    "a": "The key steps are: 1. Chemotaxis: movement of phagocytes to the site of infection. 2. Adherence: attachment of the phagocyte to the microbe. 3. Engulfment: formation of pseudopods to internalise the microbe. 4. Phagolysosome formation: fusion of phagosome with lysosome. 5. Killing and digestion: destruction of the microbe by lysosomal enzymes and reactive oxygen species."
-   },
-   {
-    "q": "How do bacterial capsules evade phagocytosis?",
-    "a": "Bacterial capsules are typically polysaccharide and prevent phagocytosis by: 1. Inhibiting complement deposition (especially C3b opsonisation). 2. Blocking interaction with phagocyte receptors. 3. Providing a slippery surface that hinders adherence."
-   },
-   {
-    "q": "What is the role of opsonins in phagocytosis?",
-    "a": "Opsonins are molecules that coat pathogens, marking them for phagocytosis. Key opsonins include antibodies (IgG) and complement fragments (C3b). They bind to receptors on phagocytes, enhancing adherence and engulfment."
-   },
-   {
-    "q": "What are the main phagocytic cells in the innate immune system?",
-    "a": "The main phagocytic cells are neutrophils (rapid responders, primarily in acute bacterial infections) and macrophages (resident in tissues, longer-lived, involved in chronic inflammation and antigen presentation)."
-   },
-   {
-    "q": "What is Chronic Granulomatous Disease (CGD)?",
-    "a": "CGD is a primary immunodeficiency disorder characterised by defective function of NADPH oxidase in phagocytes. This impairs the production of reactive oxygen species, leading to a reduced ability to kill ingested microbes and recurrent infections."
-   },
-   {
-    "q": "How does HIV infection impair phagocyte function?",
-    "a": "HIV primarily targets CD4+ T-cells, which are crucial for activating macrophages. Loss of CD4+ T-cells leads to impaired macrophage activation and function, increasing susceptibility to opportunistic infections that are normally controlled by macrophages."
-   },
-   {
-    "q": "What is the significance of phagolysosomal acidification?",
-    "a": "Phagolysosomal acidification to a pH below 5.0 is crucial for optimal activity of lysosomal enzymes and antimicrobial peptides. Failure to acidify impairs the killing and digestion of ingested pathogens."
-   },
-   {
-    "q": "What are the immediate bedside management steps for a patient presenting with suspected sepsis and neutropenia?",
-    "a": "Immediate management includes: 1. Assess airway, breathing, circulation. 2. Administer intravenous fluids for resuscitation to maintain MAP ≥ 65 mmHg. 3. Administer oxygen to maintain SpO2 90-94%. 4. Obtain blood cultures and lactate. 5. Administer broad-spectrum antibiotics promptly."
-   },
-   {
-    "q": "What are the diagnostic criteria for septic shock?",
-    "a": "Septic shock is defined as sepsis with a persistent hypotension requiring vasopressors to maintain a mean arterial pressure (MAP) of ≥ 65 mmHg and having a serum lactate level > 2 mmol/L despite adequate fluid resuscitation."
-   },
-   {
-    "q": "How is neutrophil chemotaxis assessed?",
-    "a": "Neutrophil chemotaxis is assessed by in vitro assays that measure the ability of neutrophils to migrate towards a chemoattractant gradient. It is a functional assay, not determined by cell counts in BAL fluid."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 65-year-old male with poorly controlled diabetes presents with fever, cough, and haemoptysis. Sputum microscopy reveals Gram-negative rods with a prominent capsule. He is diagnosed with severe pneumonia. Which virulence factor is most likely responsible for his impaired ability to clear this infection via phagocytosis?",
-    "o": [
-     "Endotoxin",
-     "Exotoxin",
-     "Flagella",
-     "Capsule"
-    ],
-    "a": 3,
-    "e": "The polysaccharide capsule of many Gram-negative bacteria, like Klebsiella pneumoniae, inhibits opsonisation and phagocytosis, leading to more severe infections, especially in immunocompromised hosts like diabetics."
-   },
-   {
-    "q": "A 30-year-old HIV-positive patient presents with a persistent cough and fever. Sputum Gram stain shows acid-fast bacilli. He is diagnosed with pulmonary tuberculosis. Which mechanism best describes how Mycobacterium tuberculosis evades phagocytosis within macrophages?",
-    "o": [
-     "Inhibition of phagolysosome acidification and fusion",
-     "Secretion of toxins that induce neutrophil apoptosis",
-     "Production of a thick capsule that prevents opsonisation",
-     "Binding of Protein A to the Fc region of IgG"
-    ],
-    "a": 0,
-    "e": "Mycobacterium tuberculosis can survive and replicate within macrophages by preventing the acidification and fusion of the phagosome with the lysosome, creating a niche for its survival."
-   },
-   {
-    "q": "A patient with suspected sepsis and a neutrophil count of 0.3 x 10^9/L is admitted to the ward. What is the most appropriate initial management step regarding antibiotic therapy?",
-    "o": [
-     "Wait for culture results before starting antibiotics",
-     "Administer broad-spectrum antibiotics covering Gram-positive and Gram-negative bacteria",
-     "Start oral antibiotics targeting common respiratory pathogens",
-     "Administer antibiotics specifically targeting anaerobes"
-    ],
-    "a": 1,
-    "e": "In a neutropenic patient with suspected sepsis, prompt administration of broad-spectrum intravenous antibiotics covering likely pathogens is crucial, as they are at high risk of rapid deterioration."
-   },
-   {
-    "q": "Which of the following is a key feature of septic shock?",
-    "o": [
-     "Elevated white blood cell count (>15 x 10^9/L)",
-     "Hypotension requiring vasopressors to maintain MAP ≥ 65 mmHg",
-     "Normal lactate levels (<2 mmol/L)",
-     "Adequate fluid resuscitation alone corrects hypotension"
-    ],
-    "a": 1,
-    "e": "Septic shock is characterised by persistent hypotension requiring vasopressors to maintain adequate mean arterial pressure, indicating circulatory failure despite fluid resuscitation."
-   },
-   {
-    "q": "A patient with a history of recurrent bacterial infections is found to have a neutrophil count of 1.2 x 10^9/L. This condition is defined as:",
-    "o": [
-     "Neutropenia",
-     "Severe neutropenia",
-     "Leukocytosis",
-     "Agranulocytosis"
-    ],
-    "a": 0,
-    "e": "Neutropenia is defined as a neutrophil count below 1.5 x 10^9/L. Severe neutropenia is typically defined as a count below 0.5 x 10^9/L."
-   },
-   {
-    "q": "Which of the following is a primary opsonin that marks pathogens for phagocytosis?",
-    "o": [
-     "Interleukin-1",
-     "Tumour Necrosis Factor-alpha",
-     "C3b fragment",
-     "Interferon-gamma"
-    ],
-    "a": 2,
-    "e": "The C3b fragment of the complement system is a potent opsonin that binds to microbial surfaces, facilitating their recognition and phagocytosis by immune cells."
-   },
-   {
-    "q": "A patient with suspected disseminated intravascular coagulation (DIC) has the following results: Platelets 80 x 10^9/L, PT INR 1.8. What is the significance of these findings?",
-    "o": [
-     "Suggestive of early sepsis",
-     "Indicative of thrombocytosis",
-     "Suggestive of a viral infection",
-     "Consistent with disseminated intravascular coagulation (DIC)"
-    ],
-    "a": 3,
-    "e": "A low platelet count (<100 x 10^9/L) and an elevated INR (>1.5 or PT >6 seconds above control) are key laboratory indicators of disseminated intravascular coagulation (DIC)."
-   },
-   {
-    "q": "What is the target oxygen saturation (SpO2) for oxygen therapy in a patient with sepsis?",
-    "o": [
-     "≥ 94%",
-     "≥ 98%",
-     "90-94%",
-     "85-90%"
-    ],
-    "a": 2,
-    "e": "For patients with sepsis, oxygen therapy aims to maintain SpO2 between 90-94% to avoid potential harm from hyperoxia."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 4-year-old child presents with a 3-day history of fever, cough, and difficulty breathing. On examination, he is febrile (39°C), tachypneic (respiratory rate 50/min), and has intercostal retractions. Chest X-ray shows bilateral consolidation. A peripheral blood smear reveals a neutrophil count of 0.4 x 10^9/L. He is diagnosed with severe pneumonia and neutropenic sepsis.",
-    "qs": [
-     {
-      "q": "What are the immediate bedside management priorities for this child?",
-      "a": "Immediate priorities include assessing airway, breathing, and circulation; administering intravenous fluids for resuscitation to maintain adequate blood pressure; providing supplemental oxygen to maintain SpO2 90-94%; and obtaining blood cultures."
-     },
-     {
-      "q": "What is the most critical initial antibiotic management for this child?",
-      "a": "Prompt administration of broad-spectrum intravenous antibiotics covering Gram-positive and Gram-negative bacteria is essential, given the high risk of severe infection and rapid deterioration in neutropenic sepsis."
-     },
-     {
-      "q": "What is the significance of the low neutrophil count (0.4 x 10^9/L)?",
-      "a": "A neutrophil count of 0.4 x 10^9/L defines severe neutropenia, significantly increasing the child's susceptibility to bacterial and fungal infections and raising the risk of overwhelming sepsis."
-     }
-    ]
-   },
-   {
-    "v": "A 70-year-old man with a history of gout and chronic kidney disease presents with sudden onset of severe pain and swelling in his right great toe. He has a fever of 38.5°C. Examination reveals an erythematous, exquisitely tender first metatarsophalangeal joint. Synovial fluid analysis shows needle-shaped, negatively birefringent crystals on polarized light microscopy.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "The most likely diagnosis is acute gouty arthritis, confirmed by the presence of monosodium urate (MSU) crystals in the synovial fluid."
-     },
-     {
-      "q": "Describe the process by which MSU crystals trigger inflammation after phagocytosis by synovial macrophages.",
-      "a": "MSU crystals are phagocytosed by macrophages, leading to lysosomal damage and the release of inflammatory mediators, particularly IL-1β. This triggers the recruitment of neutrophils and amplifies the inflammatory response."
-     },
-     {
-      "q": "What are the potential complications of recurrent gout, especially in a patient with chronic kidney disease?",
-      "a": "Complications include chronic tophaceous gout, joint damage, and the development of renal complications such as urate nephropathy and nephrolithiasis. Chronic kidney disease also complicates treatment choices."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing delayed capillary refill time (>2 seconds) as a sign of impaired neutrophil function rather than systemic shock and poor perfusion.",
-   "Stating that an absent DHR burst is the *only* indicator of CGD, neglecting that a significantly reduced burst is also diagnostic.",
-   "Defining septic shock solely by hypotension and fluid resuscitation, omitting the requirement for vasopressors and elevated lactate.",
-   "Routinely including anaerobic coverage in empiric broad-spectrum antibiotics for sepsis without a specific source indication.",
-   "Recommending a strict SpO2 target of ≥94% for oxygen therapy in sepsis, instead of the recommended 90-94%.",
-   "Using vague thresholds for DIC, such as 'PT >1.5 x control', instead of the more precise INR >1.5 or PT >6 seconds above control.",
-   "Describing neutrophil chemotaxis as a cell count in BAL fluid, rather than a functional assay measuring cell migration.",
-   "Using an overly broad definition of neutropenia or severe neutropenia without specifying the correct thresholds (<1.5 x 10^9/L and <0.5 x 10^9/L respectively).",
-   "Suggesting a specific C3b concentration threshold defines effective opsonisation in vivo, rather than assessing overall complement activity.",
-   "Attributing impaired phagocytosis solely to acidic pH, without acknowledging the role of other factors or the broader range of infections seen with phagolysosomal dysfunction."
-  ],
-  "exam": [
-   "A patient with AIDS presents with meningitis. Cerebrospinal fluid analysis shows encapsulated yeast cells on India ink staining. Which major virulence factor of this pathogen directly inhibits phagocytosis by host immune cells? — The capsule of Cryptococcus neoformans is a major virulence factor. It inhibits phagocytosis by preventing complement deposition and opsonisation, and also by directly interfering with phagocyte recognition.",
-   "An immunocompromised patient develops severe pneumonia. A diagnostic sputum Gram stain reveals encapsulated, lancet-shaped Gram-positive diplococci. Which virulence factor is primarily responsible for preventing opsonisation and phagocytosis? — The polysaccharide capsule of Streptococcus pneumoniae is the primary virulence factor. It prevents opsonisation by inhibiting complement deposition, particularly C3b, and also hinders direct phagocyte engulfment.",
-   "An alcoholic patient develops a severe pneumonia producing thick, mucoid 'currant jelly' sputum. The isolated Gram-negative opportunistic rod owes its prominent mucoid colonial appearance and resistance to phagocytosis primarily to which virulence factor? — The mucoid appearance and resistance to phagocytosis are due to a prominent polysaccharide capsule, typically hyaluronic acid, in Klebsiella pneumoniae. This capsule inhibits opsonisation and phagocytosis.",
-   "Which complement component is primarily responsible for marking fungal cells for phagocytosis? — C3b is the primary complement component that acts as an opsonin, marking fungal cells for phagocytosis. It binds to the fungal surface and is recognised by complement receptors on phagocytes.",
-   "Which morphological form of dimorphic systemic fungi is specifically responsible for resisting phagocytosis at body temperature in infected tissues? — The yeast form of dimorphic fungi is responsible for resisting phagocytosis at body temperature (37°C) in infected tissues. This form is more resistant to phagocytic killing compared to the hyphal form.",
-   "Which chemical factor found in lung secretions acts as an opsonin to promote the phagocytosis of pathogens? — Surfactant proteins, particularly SP-A and SP-D, act as opsonins in lung secretions. They bind to microbial surfaces and facilitate their recognition and uptake by alveolar macrophages.",
-   "A laboratory technician accidentally inhales spores while processing animal wool samples and subsequently develops a severe hemorrhagic mediastinal pulmonary infection. The isolated organism is a Gram-positive, aerobic, spore-forming rod. What is the likely diagnosis and the mechanism of its resistance to phagocytosis? — The diagnosis is inhalational anthrax, caused by Bacillus anthracis. Its resistance to phagocytosis is primarily due to its poly-D-glutamic acid capsule, which inhibits complement-mediated opsonisation and phagocyte adherence.",
-   "What are the key steps in phagocytosis? — The key steps are: 1. Chemotaxis: movement of phagocytes to the site of infection. 2. Adherence: attachment of the phagocyte to the microbe. 3. Engulfment: formation of pseudopods to internalise the microbe. 4. Phagolysosome formation: fusion of phagosome with lysosome. 5. Killing and digestion: destruction of the microbe by lysosomal enzymes and reactive oxygen species.",
-   "How do bacterial capsules evade phagocytosis? — Bacterial capsules are typically polysaccharide and prevent phagocytosis by: 1. Inhibiting complement deposition (especially C3b opsonisation). 2. Blocking interaction with phagocyte receptors. 3. Providing a slippery surface that hinders adherence.",
-   "What is the role of opsonins in phagocytosis? — Opsonins are molecules that coat pathogens, marking them for phagocytosis. Key opsonins include antibodies (IgG) and complement fragments (C3b). They bind to receptors on phagocytes, enhancing adherence and engulfment.",
-   "What are the main phagocytic cells in the innate immune system? — The main phagocytic cells are neutrophils (rapid responders, primarily in acute bacterial infections) and macrophages (resident in tissues, longer-lived, involved in chronic inflammation and antigen presentation).",
-   "What is Chronic Granulomatous Disease (CGD)? — CGD is a primary immunodeficiency disorder characterised by defective function of NADPH oxidase in phagocytes. This impairs the production of reactive oxygen species, leading to a reduced ability to kill ingested microbes and recurrent infections.",
-   "How does HIV infection impair phagocyte function? — HIV primarily targets CD4+ T-cells, which are crucial for activating macrophages. Loss of CD4+ T-cells leads to impaired macrophage activation and function, increasing susceptibility to opportunistic infections that are normally controlled by macrophages.",
-   "What is the significance of phagolysosomal acidification? — Phagolysosomal acidification to a pH below 5.0 is crucial for optimal activity of lysosomal enzymes and antimicrobial peptides. Failure to acidify impairs the killing and digestion of ingested pathogens."
-  ],
-  "model": "gemini-2.5-flash",
-  "generatedAt": "2026-11-12",
-  "checked": "2026-11-12",
-  "trimmed": 1
- }
+ "kind": "physiology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

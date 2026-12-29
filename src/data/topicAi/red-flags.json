@@ -1,151 +1,517 @@
 {
  "medical": true,
- "title": "Red Flags in Clinical Medicine",
+ "clinicalScope": "Sepsis: life-threatening organ dysfunction caused by a dysregulated host response to infection in adults and children",
+ "title": "Sepsis: Red Flags and Management",
  "subject": "Medicine",
- "summary": "Red flags are clinical clues that signal potentially life‑threatening conditions or urgent complications. Recognising them guides immediate investigation, treatment and referral, especially in low‑resource settings.",
+ "summary": "Sepsis is a medical emergency where an infection triggers a dangerous whole-body reaction that can damage organs. Clinically, it is defined by a new abnormal vital sign, mental status change, or significantly reduced blood flow, often with a known or suspected infection.",
  "aka": [
-  "Urgent signs",
-  "Critical indicators"
+  "Septicaemia",
+  "Blood poisoning"
+ ],
+ "glance": [
+  {
+   "a": "Infection source",
+   "b": "Bacteria, viruses, fungi or parasites"
+  },
+  {
+   "a": "Key sign",
+   "b": "SIRS criteria or organ dysfunction"
+  },
+  {
+   "a": "First-line test",
+   "b": "Blood cultures and lactate"
+  },
+  {
+   "a": "First-line drug",
+   "b": "Broad-spectrum IV antibiotics"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Red flags are specific signs, symptoms or test results that indicate a high probability of a serious underlying pathology requiring prompt action.",
+   "h": "Definition and classification",
+   "p": "Sepsis is a life-threatening organ dysfunction caused by a dysregulated host response to infection. It is classified as severe sepsis when organ dysfunction is present and septic shock when hypotension persists despite adequate fluid resuscitation.",
    "b": [
-    "They are not exhaustive lists but decision points"
+    "Sepsis is defined by life-threatening organ dysfunction caused by a dysregulated host response to infection.",
+    "Organ dysfunction is manifested by an acute change in total bilirubin, creatinine, or platelets.",
+    "Septic shock is defined as sepsis with persisting hypotension requiring vasopressors to maintain MAP of 65 mmHg or more.",
+    "The systemic inflammatory response syndrome (SIRS) criteria are used to identify a systemic inflammatory response.",
+    "SIRS criteria include fever, tachycardia, tachypnoea, and abnormal white blood cell count.",
+    "The qSOFA score is a bedside tool to identify patients with suspected infection at risk of poor outcome."
+   ],
+   "t": [
+    {
+     "a": "Sepsis-3 definition",
+     "b": "Organ dysfunction from infection"
+    },
+    {
+     "a": "qSOFA score",
+     "b": "Three-point score for poor outcome"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Sepsis is a major cause of morbidity and mortality worldwide, with higher incidence in low-resource settings. In East Africa, it is a leading cause of hospital admission and death, often driven by bacterial infections and limited access to care.",
+   "b": [
+    "Sepsis is a leading cause of death from infection in low- and middle-income countries.",
+    "In East Africa, bacterial infections like pneumonia, septicemia, and meningitis are common causes.",
+    "The incidence of sepsis is higher in children and the elderly due to weaker immune systems.",
+    "HIV and malnutrition are major risk factors that increase susceptibility to severe infections.",
+    "Delayed presentation and limited access to antibiotics contribute to higher mortality rates in the region.",
+    "The burden of sepsis is expected to increase with the rise of antimicrobial resistance."
+   ],
+   "t": [
+    {
+     "a": "Regional burden",
+     "b": "High in East Africa due to infections"
+    },
+    {
+     "a": "Risk groups",
+     "b": "Children, elderly, HIV, malnutrition"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Sepsis results from an infection that triggers an exaggerated immune response. Common pathogens include bacteria, viruses, and fungi. Risk factors include immunosuppression, age extremes, chronic diseases, and poor sanitation, which are prevalent in many East African communities.",
+   "b": [
+    "Gram-negative bacteria like Escherichia coli and Klebsiella are common causes of sepsis.",
+    "Gram-positive bacteria such as Staphylococcus aureus and Streptococcus pneumoniae also cause significant infections.",
+    "Fungal infections like Candida are increasingly seen in immunocompromised patients.",
+    "HIV/AIDS, diabetes, and chronic kidney disease are major risk factors for severe sepsis.",
+    "Malnutrition and poor sanitation increase the risk of bacterial and parasitic infections.",
+    "Neonates and the elderly are more vulnerable due to immature or waning immune systems."
+   ],
+   "t": [
+    {
+     "a": "Common pathogens",
+     "b": "Gram-negative and Gram-positive bacteria"
+    },
+    {
+     "a": "Key risk factors",
+     "b": "HIV, diabetes, malnutrition"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The pathogenesis involves an initial infection that triggers a massive release of pro-inflammatory cytokines, leading to endothelial injury, microvascular thrombosis, and widespread capillary leak. This results in tissue hypoperfusion, organ dysfunction, and potential multi-organ failure.",
+   "b": [
+    "Infection triggers a massive release of pro-inflammatory cytokines like TNF-alpha and IL-6.",
+    "Endothelial injury and activation lead to increased vascular permeability and capillary leak.",
+    "Microvascular thrombosis impairs blood flow and oxygen delivery to tissues.",
+    "Tissue hypoperfusion leads to lactic acidosis and organ dysfunction.",
+    "The coagulation cascade is activated, contributing to disseminated intravascular coagulation.",
+    "The immune response can become dysregulated, leading to both excessive inflammation and immunosuppression."
+   ],
+   "t": [
+    {
+     "a": "Cytokine storm",
+     "b": "Triggers inflammation and organ damage"
+    },
+    {
+     "a": "Capillary leak",
+     "b": "Causes hypotension and edema"
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection. It damages blood vessels and organs through inflammation and clotting.",
+   "b": [
+    "Gross: widespread small clots in capillaries of lung, kidney, liver, gut and brain; organs may look swollen and dark red.",
+    "Microscopic: neutrophils in vessel walls, fibrin thrombi in capillaries, cell death in kidney tubules and lung air sacs.",
+    "Organs affected: lungs, kidneys, liver, brain, heart, gut and skin.",
+    "Endothelium becomes leaky, causing fluid to leave vessels and blood pressure to fall.",
+    "Microvascular clotting reduces oxygen delivery while cells cannot use oxygen properly, causing tissue hypoxia.",
+    "Dysregulated cytokines drive fever, low blood pressure and multiple organ failure."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Sepsis presents as infection plus signs that organs are failing. Early recognition prevents death.",
+   "b": [
+    "Fever or low temperature, fast heart rate, fast breathing and low blood pressure.",
+    "Confusion, drowsiness or new disorientation, especially in older people.",
+    "Oliguria or no urine output; mottled, cold or blue skin.",
+    "High blood lactate with poor tissue oxygenation.",
+    "Breathing difficulty, low oxygen levels and chest signs if lungs are involved.",
+    "Abdominal pain, distension or ileus if the gut is affected."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about recent infection, travel, wounds, devices, antibiotics and immune status. Examine for shock and organ failure.",
+   "b": [
+    "Check temperature, pulse, respiratory rate, blood pressure and oxygen saturation at every contact.",
+    "Look for rash, jaundice, neck stiffness, wound infection or source of sepsis.",
+    "Test consciousness with AVPU or Glasgow Coma Scale; new confusion is a red flag.",
+    "Measure capillary refill time; delayed refill suggests poor perfusion.",
+    "Check urine output;",
+    "Examine chest, abdomen, nervous system and skin systematically for the infection source."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm infection, identify the organism and show which organs are failing. Results guide escalation.",
+   "t": [
+    {
+     "a": "Full blood count",
+     "b": "High or low white cell count supports infection; low platelets suggest severe sepsis."
+    },
+    {
+     "a": "Blood lactate",
+     "b": "2 mmol/L or more indicates tissue hypoperfusion; 4 mmol/L or more is severe and requires urgent resuscitation."
+    },
+    {
+     "a": "Blood cultures before antibiotics",
+     "b": "Positive culture identifies the organism; negative does not exclude sepsis."
+    },
+    {
+     "a": "Urine output and creatinine",
+     "b": "Rising creatinine or oliguria indicates acute kidney injury from sepsis."
+    },
+    {
+     "a": "Chest X-ray if respiratory red flags",
+     "b": "Consolidation or effusion identifies pneumonia as the source; reserve for high fever, fast breathing or focal signs."
+    },
+    {
+     "a": "Lumbar puncture if meningitis suspected",
+     "b": "Cloudy fluid, high protein, low glucose and organisms suggest bacterial meningitis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Sepsis is a life‑threatening organ dysfunction caused by a dysregulated host response to infection. In low‑resource settings, consider severe malaria, severe viral infections (e.g., dengue, COVID‑19), bacterial pneumonia, typhoid fever, and acute gastroenteritis with dehydration as key mimics.",
+   "b": [
+    "Severe malaria presents with fever, anaemia, and possible cerebral involvement.",
+    "Severe viral infections often feature rash, conjunctivitis, or prolonged fever without focal signs.",
+    "Bacterial pneumonia typically shows cough, focal chest signs, and consolidation on exam.",
+    "Typhoid fever insidiously rises with relative bradycardia and abdominal distension.",
+    "Acute gastroenteritis dominates with vomiting/diarrhoea and signs of volume depletion."
+   ],
+   "t": [
+    {
+     "a": "Blood culture",
+     "b": "Positive in bacterial sepsis; contamination common in low‑resource labs. Three sets recommended."
+    },
+    {
+     "a": "Malaria rapid test / microscopy",
+     "b": "Detects Plasmodium; density >5% or parasitaemia with danger signs mandates urgent treatment."
+    }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the likelihood of imminent deterioration or death. Staging uses established scores (e.g., CURB‑65 for pneumonia, WHO‑SAGE for malaria).",
+   "p": "Sepsis severity is stratified using the qSOFA score and lactate; organ dysfunction defines severe sepsis. A qSOFA ≥2 or lactate ≥2 mmol/L triggers the Surviving Sepsis Campaign bundle.",
    "b": [
-    "High fever + tachypnoea = severe pneumonia"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, common red‑flag causes include severe infections (TB, malaria, bacterial sepsis), cardiovascular emergencies (rheumatic heart disease, pulmonary embolism), and metabolic derangements (hypoglycaemia, hyperkalaemia).",
-   "b": [
-    "Severe malaria with splenomegaly and anaemia"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often report sudden onset, severe pain, or rapid decline. Physical exam may reveal focal tenderness, abnormal breath sounds, or altered mental status.",
-   "b": [
-    "Chest pain + dyspnoea + tachycardia suggests pulmonary embolism"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigation choice depends on availability and red‑flag presence.",
-   "t": [
-    {
-     "a": "Full blood count",
-     "b": "High WBC or low Hb signals urgent care"
-    },
-    {
-     "a": "Rapid malaria test",
-     "b": "Positive test requires immediate antimalarial therapy"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Absent in low‑resource settings; clinical judgement must guide referral"
-    },
-    {
-     "a": "Pulse oximetry",
-     "b": "Low SpO₂ is a red flag for respiratory failure"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Red flags often herald complications such as sepsis, organ failure, or thromboembolism. Early recognition prevents progression.",
-   "b": [
-    "Severe anaemia + tachycardia = risk of cardiac failure"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide supportive care. Drug choice considers efficacy, safety, and local availability.",
-   "b": [
-    "Antimalarials (artesunate) for severe malaria"
+    "qSOFA ≥2 points: altered mentation, systolic BP ≤100 mmHg, respiratory rate ≥22/min.",
+    "Serum lactate >2 mmol/L indicates tissue hypoperfusion and high mortality risk.",
+    "Severe sepsis includes acute respiratory distress, new confusion, or oliguria (<0.5 mL/kg/h).",
+    "qSOFA is bedside‑friendly; does not require labs but has lower sensitivity than SIRS.",
+    "In resource‑limited settings, clinical suspicion plus lactate (if available) guides escalation."
    ],
    "t": [
     {
-     "a": "Antibiotics",
-     "b": "Choose agents with low nephrotoxicity"
+     "a": "Serum lactate",
+     "b": ">2 mmol/L = high risk of death; serial measurements track resuscitation response."
     },
     {
-     "a": "Anticoagulation",
-     "b": "Monitor for haemorrhage"
+     "a": "C-reactive protein",
+     "b": "Rises 6‑24 h after infection onset; supports bacterial aetiology but not diagnostic alone."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After stabilization, arrange follow‑up to monitor recovery and prevent recurrence. Prevention focuses on vaccination, malaria prophylaxis, and early treatment of infections.",
+   "h": "Management, step by step",
+   "p": "Immediate sepsis management follows the 'Sepsis Six' (or adapted bundle) within the first hour: obtain cultures, administer broad‑spectrum antibiotics, start fluid resuscitation, measure lactate, and commence vasopressors if hypotensive despite fluids.",
    "b": [
-    "Ensure completion of antimalarial course"
+    "Take blood cultures (before antibiotics) and send for full cell count, CRP, and coagulation.",
+    "Give empiric broad‑spectrum antibiotics covering Gram‑positive, Gram‑negative, and atypical pathogens within 1 hour.",
+    "Initiate crystalloid fluid bolus (30 mL/kg) rapidly; reassess for fluid responsiveness before further doses.",
+    "If systolic BP remains ≤100 mmHg after 30 mL/kg, start norepinephrine target MAP ≥65 mmHg.",
+    "Re‑measure lactate at 2 h; falling lactate signals adequate resuscitation.",
+    "Source control (e.g., drain abscess, treat infected wound) is essential if a focus is identified."
+   ],
+   "t": [
+    {
+     "a": "Empiric antibiotic regimen",
+     "b": "Typically a beta‑lactam (ceftriaxzone or ampicillin‑sulbactam) plus a macrolide or fluoroquinolone in severe community‑acquired sepsis."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Many red‑flag conditions mimic benign illnesses. Distinguishing features are key.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Sepsis pharmacotherapy targets the pathogen, hemodynamic support, and organ‑specific modulation. Key drug classes include broad‑spectrum antimicrobials, vasopressors, and inotropes; each has distinct absorption, distribution, and adverse‑effect profiles critical for safe prescribing.",
    "b": [
-    "Severe malaria can mimic dengue; look for splenomegaly and haemoglobinuria"
+    "Ceftriaxone: third‑generation cephalosporin; good Gram‑negative penetration; half‑life ~8 h; adverse effects include biliary sludging, C. difficile risk; contraindicated in severe allergy.",
+    "Vancomycin: covers MRSA; ototoxicity risk with high doses.",
+    "Norepinephrine: first‑line vasopressor; alpha‑1 agonist causes vasoconstriction; metabolism hepatic; monitor MAP and peripheral perfusion.",
+    "Hydrocortisone: adjunct in refractory septic shock (ICU only); steroid‑sparing effect; monitor glucose and infection control.",
+    "Fluids (crystalloids): rapid volume expansion; 0.9 % saline or balanced solutions; watch for fluid overload in cardiac impairment.",
+    "Antipyretics (paracetamol/ibuprofen): reduce fever and discomfort; paracetamol hepatotoxic in overdose; ibuprofen avoid in renal failure or dehydration."
+   ],
+   "t": [
+    {
+     "a": "Drug–drug interactions",
+     "b": "Vancomycin nephrotoxicity enhanced by concurrent nephrotoxic agents (e.g., aminoglycosides, NSAIDs)."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some tests may be falsely normal or abnormal due to local factors. Clinicians must interpret in context.",
+   "h": "Complications and red flags",
+   "p": "Sepsis is life‑threatening organ dysfunction caused by a dysregulated host response to infection. Without rapid treatment it progresses to septic shock, multi‑organ failure and death. Identify red flags immediately to trigger the sepsis bundle.",
    "b": [
-    "HbA1c may be unreliable in sickle cell disease"
+    "Systolic BP 90 mmHg or lower despite fluids",
+    "Heart rate 130 bpm or higher",
+    "Respiratory rate 25 breaths/min or higher",
+    "Altered mental status or confusion",
+    "Lactate 4 mmol/L or higher",
+    "Oliguria (urine output <0.5 mL/kg/h for 6 h)"
+   ],
+   "t": [
+    {
+     "a": "Serum lactate",
+     "b": ">4 mmol/L indicates tissue hypoperfusion; rising trend signals worsening"
+    },
+    {
+     "a": "Blood cultures",
+     "b": "Two sets (aerobic/anaerobic) before antibiotics; positive confirms sepsis"
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, immunosuppression, extremes of age and comorbidities alter sepsis presentation and outcome. Prompt recognition and modified bundles are essential.",
+   "b": [
+    "Pregnant women: consider uterine infection; fetal monitoring needed",
+    "Elderly: may present with confusion rather than fever",
+    "Children: faster deterioration; focus on fluid balance and infection source",
+    "HIV‑positive: higher risk of opportunistic infections; ART status matters",
+    "Kidney disease: reduced drug clearance; monitor lactate and urine output closely",
+    "Liver disease: impaired coagulation and metabolism; adjust antimicrobials"
+   ]
+  },
+  {
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Prevent sepsis through infection control, vaccination and early treatment of infections. After the acute episode, identify the source, complete a focused assessment and ensure chronic disease management. Prognosis depends on organ failure reversal and timely source control.",
+   "b": [
+    "Primary: hand hygiene, safe delivery practices, clean water",
+    "Secondary: prompt treatment of UTI, pneumonia, infected wounds",
+    "Tertiary: source control (drainage, debridement) after stabilisation",
+    "Vaccination: influenza, pneumococcus, COVID‑19 reduce infection triggers",
+    "Screening: identify chronic infections (TB, HIV) that can seed sepsis",
+    "Follow‑up: repeat lactate, organ function at 24 h and discharge; sepsis survivor clinic if organ damage persists"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe chest pain with dyspnoea",
-  "Unexplained haemorrhage",
-  "Sudden neurological deficit",
-  "Persistent high fever >39°C with rigors",
-  "Hypoxaemia (SpO₂ <90%)",
-  "Severe anaemia (Hb <7 g/dL)"
+  "Fever with organ dysfunction or hypotension",
+  "Confusion, reduced consciousness, or seizures",
+  "Cold clammy skin, delayed capillary refill, or poor peripheral perfusion",
+  "Ongoing profuse bleeding or passage of large clots",
+  "Severe pelvic or abdominal pain with tenderness"
  ],
  "faq": [
   {
-   "q": "What is the most urgent red flag in a febrile patient?",
-   "a": "Hypoxaemia (SpO₂ <90%) indicates impending respiratory failure and requires immediate oxygen or ventilation."
+   "q": "What are the red flags for sepsis in a low-resource setting?",
+   "a": "Fever with organ dysfunction, hypotension, altered mental state, or poor peripheral perfusion requiring urgent assessment."
   },
   {
-   "q": "How do you differentiate severe malaria from dengue?",
-   "a": "Severe malaria shows splenomegaly, haemoglobinuria, and a positive rapid malaria test; dengue typically has haemorrhagic signs without splenomegaly."
+   "q": "When should a chest X-ray be done in sepsis?",
+   "a": "Only if high fever, tachypnoea, or focal respiratory signs are present; routine imaging is not recommended."
   },
   {
-   "q": "When is a chest X‑ray mandatory?",
-   "a": "If the patient has high fever, tachypnoea, or focal chest signs—these are red flags that warrant imaging even in low‑resource settings."
+   "q": "What must be checked before starting fluids in sepsis?",
+   "a": "Exclude fluid overload; assess for heart failure signs and monitor urine output."
   }
  ],
  "exam": [
-  "A 28‑year‑old presents with fever, rigors, and haemoglobinuria. What is the next step? — Perform a rapid malaria test; a positive result mandates artesunate therapy.",
-  "A patient with chest pain and tachycardia is found to have a normal ECG. What red flag still warrants urgent care? — Hypoxaemia on pulse oximetry; SpO₂ <90% triggers oxygen therapy.",
-  "A child with severe anaemia (Hb 6 g/dL) is stable. What is the most important red flag to monitor? — Tachycardia >140 bpm indicating impending cardiac failure.",
-  "A patient with suspected pulmonary embolism has a normal Wells score but is haemodynamically unstable. What is the red flag? — Hypotension (SBP <90 mmHg) mandates immediate anticoagulation and possible thrombolysis.",
-  "A patient with suspected sepsis has a creatinine of 1.8 mg/dL. What red flag influences antibiotic choice? — Avoid nephrotoxic agents; prefer ceftriaxone over aminoglycosides.",
-  "A pregnant woman with fever and abdominal pain has a normal abdominal exam. What red flag should prompt imaging? — Persistent fever >39°C and tachycardia suggest ectopic pregnancy or appendicitis.",
-  "A patient with known rheumatic heart disease presents with new atrial fibrillation. What red flag indicates high stroke risk? — Atrial fibrillation in mitral stenosis increases embolic stroke risk; urgent anticoagulation is required.",
-  "A patient with suspected meningitis has a normal CSF opening pressure. What red flag still requires treatment? — Positive Gram stain or bacterial culture; treat empirically with ceftriaxone and dexamethasone."
+  "What are the red flags for sepsis — key points of a good answer",
+  "How does sepsis differ from simple bacteraemia — what to emphasise",
+  "Why is lactate measurement critical in sepsis — key points of a good answer",
+  "Which vasopressor is first-line in septic shock — key points of a good answer",
+  "What is the Surviving Sepsis Campaign 3-hour bundle — key points of a good answer",
+  "Why is broad-spectrum antibiotics given within 1 hour — key points of a good answer",
+  "How do you assess fluid responsiveness — key points of a good answer",
+  "What organ dysfunction defines severe sepsis — key points of a good answer",
+  "Why is source control important in sepsis — key points of a good answer",
+  "What are the common causes of sepsis in East Africa — key points of a good answer",
+  "How do you differentiate septic shock from cardiogenic shock — key points of a good answer",
+  "What is the role of corticosteroids in sepsis — key points of a good answer"
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old man presents with fever, rigors, and confusion. His BP is 80/50 mmHg, HR 130/min, RR 28/min, and SpO2 92% on room air. What is the most critical initial diagnostic step?",
+   "o": [
+    "Immediate CT head",
+    "Blood cultures and lactate",
+    "Chest X-ray",
+    "Urine microscopy",
+    "ECG"
+   ],
+   "a": 1,
+   "e": "Blood cultures and lactate are essential to identify the pathogen and assess tissue perfusion. CT head is for stroke; CXR for pneumonia; urine microscopy for UTI; ECG for arrhythmia."
+  },
+  {
+   "q": "In a low-resource setting, which finding in a patient with fever and hypotension is the strongest indicator of septic shock requiring vasopressors?",
+   "o": [
+    "Heart rate >100/min",
+    "Systolic BP <100 mmHg",
+    "Lactate >2 mmol/L",
+    "Oliguria",
+    "Tachypnoea >20/min"
+   ],
+   "a": 2,
+   "e": "Lactate >2 mmol/L indicates tissue hypoperfusion and is a key marker for septic shock. Hypotension and tachycardia are supportive but lactate is more specific for shock."
+  },
+  {
+   "q": "A 35-year-old woman with pyelonephritis develops hypotension and oliguria. Her urine output is <0.5 mL/kg/h for 6 hours. What is the most appropriate next step?",
+   "o": [
+    "Start IV fluids alone",
+    "Add norepinephrine",
+    "Increase antibiotic dose",
+    "Give diuretics",
+    "Transfer to ICU"
+   ],
+   "a": 1,
+   "e": "Persistent hypotension and oliguria despite fluids indicate septic shock, requiring vasopressors like norepinephrine to maintain perfusion. Fluids alone are insufficient."
+  },
+  {
+   "q": "A patient with suspected sepsis has a lactate of 3.5 mmol/L and a blood glucose of 4.2 mmol/L. What is the most likely explanation for the low glucose?",
+   "o": [
+    "Insulin overdose",
+    "Sepsis-induced insulin resistance",
+    "Pancreatitis",
+    "Malnutrition",
+    "Renal failure"
+   ],
+   "a": 1,
+   "e": "Sepsis causes insulin resistance and increased glucose production, leading to hyperglycemia. However, in this case, the low glucose suggests relative insulin excess or impaired gluconeogenesis."
+  },
+  {
+   "q": "Which laboratory finding is most specific for diagnosing disseminated intravascular coagulation (DIC) in a patient with severe sepsis?",
+   "o": [
+    "Platelet count <100 x10^9/L",
+    "PT prolonged >3 seconds",
+    "Fibrinogen <1.5 g/L",
+    "D-dimer >1 µg/mL",
+    "Hemoglobin <10 g/dL"
+   ],
+   "a": 2,
+   "e": "Fibrinogen <1.5 g/L is a specific marker of DIC in sepsis. Thrombocytopenia, PT prolongation, and D-dimer are supportive but less specific."
+  },
+  {
+   "q": "A patient with sepsis develops new-onset atrial fibrillation. What is the most likely underlying mechanism in this context?",
+   "o": [
+    "Electrolyte imbalance",
+    "Hypoxia",
+    "Sympathetic surge",
+    "Drug toxicity",
+    "Valvular disease"
+   ],
+   "a": 2,
+   "e": "Sepsis causes a sympathetic surge due to systemic inflammation, which can trigger arrhythmias like atrial fibrillation. Hypoxia and electrolyte imbalances are less likely in this scenario."
+  },
+  {
+   "q": "A 35-year-old woman presents with sudden onset severe abdominal pain, vaginal bleeding, and syncope. On examination, she is hypotensive with a tender adnexal mass. Which of the following is the most likely diagnosis?",
+   "o": [
+    "Ruptured ectopic pregnancy",
+    "Ovarian torsion",
+    "Acute appendicitis",
+    "Uterine fibroid degeneration",
+    "Pelvic inflammatory disease"
+   ],
+   "a": 0,
+   "e": "Ruptured ectopic pregnancy classically presents with abdominal pain, vaginal bleeding, and hemodynamic instability (syncope/hypotension) due to intra-abdominal hemorrhage. Ovarian torsion typically presents with nausea and vomiting without bleeding. Appendicitis lacks vaginal bleeding. Fibroid degeneration is subacute. PID usually has fever and discharge."
+  },
+  {
+   "q": "A 65-year-old man with known metastatic prostate cancer presents with acute onset back pain and new urinary retention. He is afebrile but has lower limb weakness. Which red flag finding mandates urgent MRI?",
+   "o": [
+    "Back pain alone",
+    "Urinary retention alone",
+    "Lower limb weakness",
+    "Cancer history",
+    "Afebrile status"
+   ],
+   "a": 2,
+   "e": "Lower limb weakness or spinal cord compression is a red flag in cancer patients requiring urgent MRI to prevent permanent paralysis. Urinary retention alone is concerning but weakness indicates neurological compromise. Back pain is common in metastases but without neurological signs, immediate MRI is not the first step."
+  },
+  {
+   "q": "A 15-year-old girl presents with a 3-day history of sore throat, fever, and pallor. On examination, you observe generalized lymphadenopathy, splenomegaly, and petechial rash. Which of the following is the most likely diagnosis?",
+   "o": [
+    "Infectious mononucleosis",
+    "Acute streptococcal pharyngitis",
+    "Kawasaki disease",
+    "Leukemia",
+    "Rheumatic fever"
+   ],
+   "a": 0,
+   "e": "Infectious mononucleosis (EBV) classically presents with fever, pharyngitis, lymphadenopathy, and splenomegaly. The petechial rash can occur. Splenomegaly is a key physical finding. Acute strep throat lacks splenomegaly. Kawasaki disease features cervical lymphadenopathy and conjunctivitis. Leukemia may have splenomegaly but petechiae are due to thrombocytopenia, and rash is less specific."
+  },
+  {
+   "q": "A 50-year-old man presents with gradual onset dysphagia to solids and liquids over 6 months, associated with 10kg weight loss. He reports regurgitation of undigested food. Which red flag finding mandates urgent endoscopy?",
+   "o": [
+    "Dysphagia to solids only",
+    "Regurgitation of undigested food",
+    "10kg weight loss",
+    "Male gender",
+    "6-month symptom duration"
+   ],
+   "a": 2,
+   "e": "Unintentional weight loss of 10kg is a major red flag suggesting malignancy (e.g., esophageal cancer). While dysphagia and regurgitation are symptoms, the significant weight loss mandates urgent investigation to exclude cancer. In exam contexts, weight loss is the key indicator for urgent referral."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four red flags in sepsis that require urgent assessment.",
+   "marks": 5,
+   "answer": "Hypotension requiring vasopressors, altered consciousness or coma, lactate >4 mmol/L, and oliguria (<0.5 ml/kg/h)."
+  },
+  {
+   "q": "Name two clinical features suggesting severe malaria rather than simple malaria.",
+   "marks": 5,
+   "answer": "Impaired consciousness (Blantyre score ≤2) and severe anaemia (Hb <5 g/dL or packed cell volume <15%)."
+  },
+  {
+   "q": "Identify three red flags in a patient with acute abdominal pain that warrant emergency imaging.",
+   "marks": 5,
+   "answer": "Board rigidity, guarding, and rebound tenderness suggesting peritonitis; absent bowel sounds; and haemodynamic instability."
+  },
+  {
+   "q": "Describe two red flags in a pregnant woman with vaginal bleeding that require urgent obstetric review.",
+   "marks": 5,
+   "answer": "Heavy fresh bleeding (soaking a pad per hour) and abdominal pain with a closed cervix suggesting placenta praevia; or painless bleeding with an open cervix suggesting miscarriage."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, and red-flag management of sepsis in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection. In low-resource settings, common pathogens include bacteria (e.g., Streptococcus pneumoniae), severe malaria, and viral agents. Endothelial injury, microvascular thrombosis, and multi-organ dysfunction follow the initial inflammatory cascade. **Clinical features and red flags (5 marks)** Patients present with fever, tachycardia, tachypnoea, and hypotension. Red flags include altered consciousness, lactate >4 mmol/L, oliguria, and cold clammy skin indicating poor peripheral perfusion. These signal impending septic shock and require immediate action. **Investigations and red flags (5 marks)** Routine chest radiography is reserved for red-flag features (high fever, tachypnoea, focal signs). Blood cultures, full blood count, renal and liver function, and serum lactate are essential. A falling DLCO below 40% predicted is a red flag for respiratory failure, though rare in this context. **Management (5 marks)** The Surviving Sepsis Campaign bundle applies: obtain blood cultures, administer broad-spectrum antibiotics within 1 hour, start balanced crystalloid fluid resuscitation, measure lactate, and add vasopressors (norepinephrine) if hypotension persists. Source control is critical. Referral for dialysis is urgent if renal impairment red flags are present. **Complications (5 marks)** Untreated sepsis progresses to multi-organ failure, acute respiratory distress syndrome, and death. Atrial fibrillation in the context of underlying heart disease is a red flag for embolic stroke. Early goal-directed therapy reduces mortality."
+  }
  ],
  "related": [
-  "Severe Malaria",
-  "Bacterial Sepsis",
-  "Pulmonary Embolism",
-  "Rheumatic Heart Disease",
-  "Hypoxaemia",
-  "Antimicrobial Stewardship"
+  "Sepsis: definitions and epidemiology",
+  "Sepsis: pathophysiology and organ dysfunction",
+  "Sepsis: early recognition and red flags",
+  "Sepsis: fluid resuscitation principles",
+  "Sepsis: antibiotic therapy",
+  "Sepsis: vasopressor use",
+  "Sepsis: source control",
+  "Sepsis: outcome and follow-up"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-16",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

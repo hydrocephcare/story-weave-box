@@ -1,306 +1,482 @@
 {
  "medical": true,
- "clinicalScope": "Initial management of the acute surgical abdomen in children and adults presenting to low‑resource East African hospitals",
- "title": "Initial Management of Acute Surgical Abdomen",
- "subject": "Surgery",
- "summary": "When a patient arrives with sudden severe abdominal pain, the first steps are to keep the airway safe, give oxygen, start fluids and obtain a quick diagnosis. In low‑resource settings clinicians must use simple bedside tools and treat life‑threatening causes while arranging definitive surgery.",
+ "clinicalScope": "Paediatric acute severe asthma in East Africa",
+ "title": "Acute Severe Asthma Management",
+ "subject": "Paediatrics",
+ "summary": "Asthma is a chronic lung disease causing wheezing and breathlessness. In children, an acute severe attack can be life-threatening and requires urgent treatment with oxygen, bronchodilators and steroids.",
  "aka": [
-  "Acute abdomen initial care",
-  "Emergency surgical assessment"
+  "Paediatric acute severe asthma",
+  "Severe asthma exacerbation"
+ ],
+ "glance": [
+  {
+   "a": "Trigger",
+   "b": "Viruses, smoke, allergens, cold air"
+  },
+  {
+   "a": "Sign",
+   "b": "Wheeze, chest retractions, silent chest"
+  },
+  {
+   "a": "Test",
+   "b": "Pulse oximetry shows low oxygen"
+  },
+  {
+   "a": "First-line",
+   "b": "Salbutamol nebuliser + oral prednisolone"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "The acute surgical abdomen is a sudden, severe abdominal pain that suggests intra‑abdominal pathology requiring urgent operative or procedural intervention. Diagnosis rests on a focused history, targeted examination and bedside investigations, recognising that imaging may be limited.",
+   "h": "Definition and classification",
+   "p": "Paediatric acute severe asthma is a life-threatening asthma attack where the child cannot speak in full sentences, breathes rapidly, and has signs of poor airflow.",
    "b": [
-    "Pain onset < 24 h, often maximal at the site of pathology",
-    "Signs of peritonitis: guarding, rigidity, rebound tenderness",
-    "Systemic features: fever, tachycardia, hypotension, altered mental status",
-    "Red‑flag symptoms: vomiting of blood, inability to pass stool or flatus, obstetric pain"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is graded by physiologic derangement (stable, unstable, septic shock) and by the presence of organ failure. Staging guides urgency of surgery and the intensity of resuscitation.",
-   "b": [
-    "Stable: normal BP, urine output >0.5 mL/kg/h, no lactate rise",
-    "Unstable: SBP <90 mmHg, tachycardia >120 bpm, urine output <0.5 mL/kg/h",
-    "Septic shock: hypotension despite 30 mL/kg fluid, lactate ≥2 mmol/L",
-    "Perforated viscus: free air on plain X‑ray or ultrasound, peritoneal signs"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In East African hospitals the common surgical causes differ from high‑income settings because of infectious disease burden and limited screening.",
-   "b": [
-    "Perforated peptic ulcer (H. pylori, NSAID use)",
-    "Acute appendicitis (often perforated at presentation)",
-    "Typhoid intestinal perforation",
-    "Obstetric emergencies: ruptured ectopic pregnancy, uterine rupture",
-    "Intestinal obstruction from adhesions, hernias, or volvulus",
-    "Traumatic hollow‑viscus injury"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation varies with the organ involved but follows a predictable pattern of evolving pain, systemic response and physical signs.",
-   "b": [
-    "Early visceral pain: vague, poorly localized, often periumbilical",
-    "Later parietal pain: sharp, localized, worsens with movement",
-    "Nausea/vomiting (often bilious or feculent in perforation)",
-    "Fever or hypothermia, tachypnea, tachycardia indicating systemic inflammation"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations are chosen to confirm a surgical cause, assess physiologic status and guide resuscitation, keeping in mind that CT may be unavailable.",
+    "It is defined by the inability to speak in full sentences, accessory muscle use, and a respiratory rate of 30 breaths per minute or more.",
+    "The child may have a silent chest, indicating severe airway obstruction and potential respiratory failure.",
+    "It is classified as a medical emergency requiring immediate escalation of therapy.",
+    "Clinical signs include prolonged expiration, use of accessory muscles, and paradoxical chest wall movement.",
+    "It is distinguished from moderate asthma by the severity of symptoms and the risk of rapid deterioration."
+   ],
    "t": [
     {
-     "a": "Focused bedside ultrasound (FAST)",
-     "b": "Detect free fluid or free air when perforation is suspected; a positive scan prompts urgent surgery"
-    },
-    {
-     "a": "Plain abdominal X‑ray (erect & supine)",
-     "b": "Shows air‑fluid levels, dilated loops, or free air; helps differentiate obstruction from perforation"
-    },
-    {
-     "a": "Full blood count & electrolytes",
-     "b": "Identify leukocytosis, anemia, renal impairment; guide fluid and antibiotic choices"
-    },
-    {
-     "a": "Serum lactate",
-     "b": "Screen for tissue hypoperfusion; ≥2 mmol/L suggests shock and need for aggressive resuscitation"
-    },
-    {
-     "a": "Pregnancy test (urine)",
-     "b": "Rule out ectopic pregnancy in women of reproductive age; positive test mandates obstetric review"
+     "a": "ASTHMA SCORE",
+     "b": "Scores like the Princess Alexandra or Westley score help grade severity and guide treatment decisions."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Early recognition of complications prevents mortality. In low‑resource settings, delayed surgery is a common cause of poor outcome.",
+   "h": "Epidemiology",
+   "p": "Asthma is the most common chronic disease in children globally, with high prevalence in urban areas of East Africa due to pollution and allergens.",
    "b": [
-    "Progressive hypotension despite fluids → septic or hemorrhagic shock",
-    "Increasing abdominal distension with absent bowel sounds → evolving peritonitis",
-    "Persistent metabolic acidosis or rising lactate → ongoing hypoperfusion",
-    "Multi‑organ failure: oliguria, altered mental status, respiratory distress"
+    "It affects approximately 10-15% of children in East Africa, with a higher burden in urban slums.",
+    "Viral respiratory infections are the most common trigger for acute severe attacks in this region.",
+    "The incidence is rising in urban areas of Kenya and Tanzania due to environmental factors.",
+    "Seasonal patterns are often linked to cold weather and viral epidemics.",
+    "Hospital admissions for severe asthma are highest during the rainy and cold seasons."
+   ],
+   "t": [
+    {
+     "a": "SEVERITY",
+     "b": "Severe attacks account for a significant proportion of paediatric emergency admissions in East Africa."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Initial management follows the ABCDE framework, early source control, and targeted resuscitation while arranging definitive surgery.",
+   "h": "Aetiology and risk factors",
+   "p": "The main cause is airway inflammation triggered by allergens, infections, or irritants, with genetic predisposition playing a key role in susceptible children.",
    "b": [
-    "Airway & breathing: position patient semi‑recumbent, give supplemental O₂ to keep SpO₂ > 90 % (or 94‑98 % in children).",
-    "Circulation: obtain large‑bore IV (14‑16 G adult, 22‑24 G paediatric), give isotonic crystalloid 20 mL/kg bolus; repeat if MAP < 65 mmHg or urine output < 0.5 mL/kg/h.",
-    "Antibiotics: give broad‑spectrum IV antibiotics (e.g., ceftriaxone + metronidazole) within 1 h of diagnosis, unless a specific pathogen is known.",
-    "Source control: arrange urgent surgical review; if perforated ulcer, consider bedside peritoneal tap for free fluid analysis when imaging unavailable.",
-    "Monitoring: continuous pulse oximetry, heart rate, blood pressure, urine output, and repeat lactate after 2 h."
+    "Common triggers include viral infections (RSV, influenza), cold air, smoke, and allergens like dust or pollen.",
+    "A family history of asthma or atopy significantly increases a child's risk of severe attacks.",
+    "Environmental tobacco smoke exposure is a major risk factor for exacerbations.",
+    "Poor access to controller medications increases the frequency and severity of attacks.",
+    "Obesity has been linked to more severe asthma symptoms in older children.",
+    "Previous severe attacks are a strong predictor of future exacerbations."
+   ],
+   "t": [
+    {
+     "a": "TRIGGER",
+     "b": "Identifying the trigger is crucial to prevent future attacks and guide environmental modifications."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After stabilisation, patients need postoperative care, risk‑factor modification and community education to reduce recurrence.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The attack begins with an inflammatory response in the airways, leading to bronchoconstriction, mucus production, and airway edema, which obstructs airflow.",
    "b": [
-    "Post‑op monitoring for wound infection, anastomotic leak, and renal function.",
-    "Vaccination against hepatitis B and H. pylori eradication where ulcer disease is common.",
-    "Health education on early presentation for abdominal pain, safe NSAID use, and family planning to avoid obstetric emergencies.",
-    "Strengthen referral pathways: clear criteria for transfer to higher‑level centres when imaging or specialist surgery is lacking."
+    "Inflammation causes airway oedema and increased mucus secretion, narrowing the airway lumen.",
+    "Bronchoconstriction of the smooth muscles further reduces the airway diameter.",
+    "The combination of mucus plugs and swelling leads to airflow limitation.",
+    "This results in wheezing due to turbulent airflow through narrowed airways.",
+    "Hypoxaemia develops as ventilation-perfusion mismatch worsens.",
+    "Severe obstruction can lead to respiratory muscle fatigue and respiratory failure."
+   ],
+   "t": [
+    {
+     "a": "MECHANISM",
+     "b": "The pathophysiology is a vicious cycle of inflammation, bronchoconstriction, and mucus plugging."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several non‑surgical conditions mimic an acute abdomen; distinguishing them avoids unnecessary surgery.",
+   "h": "Pathology and organ changes",
+   "p": "In acute severe asthma, the airways show diffuse inflammation and mucus plugging, with smooth muscle hypertrophy and airway wall thickening. Microscopically, there is infiltration of eosinophils, mast cells, and T-lymphocytes around bronchi and bronchioles, along with epithelial damage and squamous metaplasia.",
    "b": [
-    "Acute pancreatitis – presents with epigastric pain radiating to back, elevated serum amylase/lipase; no peritoneal signs unless necrotizing.",
-    "Severe gastroenteritis – diffuse pain, watery diarrhea, no guarding; dehydration dominates.",
-    "Renal colic – flank pain radiating to groin, hematuria, no abdominal rigidity.",
-    "Pelvic inflammatory disease – lower quadrant pain in women, cervical motion tenderness, often no free air."
+    "Airways inflamed with mucus plugging and cellular infiltration",
+    "Smooth muscle hypertrophy and airway wall thickening present",
+    "Eosinophils, mast cells, and T-lymphocytes infiltrate airway walls",
+    "Epithelial damage and squamous metaplasia observed microscopically",
+    "Bronchial hyperresponsiveness to various triggers develops",
+    "Airway remodelling occurs with chronic recurrent inflammation"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "In low‑resource settings, some investigations may be falsely reassuring.",
+   "h": "Clinical features",
+   "p": "The child presents with acute onset of wheeze, tachypnoea, and respiratory distress. Severe cases feature silent chest, paradoxical abdominal movement, and altered consciousness. Cyanosis and exhaustion indicate life-threatening disease requiring immediate intervention.",
    "b": [
-    "Normal white cell count does not exclude perforation; rely on clinical peritonitis.",
-    "Negative FAST may miss small amounts of free fluid; combine with exam findings.",
-    "Serum lactate can be normal early in shock; monitor trends and urine output.",
-    "Urine pregnancy test false‑negative in early gestation; maintain high suspicion in reproductive‑age women."
+    "Wheeze and tachypnoea present on initial assessment",
+    "Chest wall retractions (subcostal or intercostal) visible",
+    "Silent chest may indicate severe airway obstruction",
+    "Paradoxical abdominal movement suggests fatigue",
+    "Altered consciousness signals life-threatening hypoxia",
+    "Cyanosis and exhaustion indicate imminent respiratory failure"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Take a history of present illness focusing on timing, triggers (exercise, allergens, smoke), and previous severity. Ask about ability to speak in full sentences and feed. On examination, assess respiratory rate, oxygen saturation, use of accessory muscles, and auscultate for wheeze or silent chest.",
+   "b": [
+    "Query timing, triggers, and previous attack severity",
+    "Assess ability to speak in full sentences comfortably",
+    "Record respiratory rate and oxygen saturation continuously",
+    "Look for use of accessory muscles during breathing",
+    "Auscultate lung fields for wheeze or silent chest",
+    "Check for signs of exhaustion or altered consciousness"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Key investigations confirm severity and guide escalation. Pulse oximetry targets 94–98%; a reading below 92% indicates severe hypoxaemia. Peak expiratory flow rate measures obstruction severity; below 50% predicted or personal best confirms acute severe asthma. Arterial blood gas may show respiratory acidosis if CO2 is retained.",
+   "b": [
+    "Measure oxygen saturation with pulse oximeter continuously",
+    "Obtain peak flow if child can cooperate; compare to personal best",
+    "Send arterial blood gas if exhausted, silent chest, or confused",
+    "Chest X-ray usually not required unless complications suspected",
+    "Consider serum IgE or allergy testing once acute episode resolved",
+    "Peak flow monitoring at home helps detect worsening trends"
+   ],
+   "t": [
+    {
+     "a": "Pulse oximetry",
+     "b": "Answers: Is the child hypoxaemic? Result below 92% means severe hypoxaemia; target 94–98%"
+    },
+    {
+     "a": "Peak expiratory flow rate",
+     "b": "Answers: How severe is the airflow obstruction? Below 50% predicted or personal best confirms acute severe asthma"
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Answers: Is there CO2 retention or acidosis? Raised pCO2 indicates life-threatening asthma; pH below 7.35 is severe"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Paediatric acute severe asthma presents with respiratory distress; other causes of wheeze must be excluded, especially in low-resource settings where infections are common.",
+   "b": [
+    "Exclude foreign body aspiration if sudden onset and unilateral wheeze",
+    "Distinguish viral wheeze from asthma; response to bronchodilators helps clarify",
+    "Consider eosinophilic bronchitis if bronchodilators ineffective and eosinophilia present",
+    "Rule out lower respiratory tract infection; crackles suggest infection rather than pure asthma",
+    "Differentiate cardiac asthma from wheeze; basal crepitations point to pulmonary oedema",
+    "Malaria can cause respiratory distress; always rule out in endemic areas"
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity is assessed by oxygen requirement, air entry, and clinical signs; life-threatening features mandate immediate escalation.",
+   "b": [
+    "Mild: able to speak in sentences, SpO2 >94% on room air",
+    "Moderate: unable to speak fully, SpO2 88-94%, audible wheeze",
+    "Severe: silent chest, SpO2 <88%, agitation or exhaustion",
+    "Life-threatening: poor respiratory effort, cyanosis, bradycardia",
+    "PEF <50% predicted or personal best confirms severe obstruction",
+    "CO2 retention (high PaCO2) is a late sign of impending respiratory failure"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Initial management follows a structured ABC approach; rapid bronchodilation and oxygen are priorities before fluids or drugs.",
+   "b": [
+    "Position child comfortably; high-flow oxygen if SpO2 below target",
+    "Inhaled salbutamol via spacer: 2-4 puffs every 20 minutes for first hour",
+    "Add ipratropium bromide nebuliser in severe exacerbations",
+    "Systemic corticosteroid: oral prednisolone if tolerated, otherwise IV hydrocortisone",
+    "Magnesium sulphate IV for life-threatening features or poor response to initial therapy",
+    "Consider non-invasive ventilation if fatigue worsening despite drugs"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs target airway smooth muscle and inflammation; understanding their action guides safe use in resource-limited settings.",
+   "b": [
+    "Salbutamol: beta2-agonist; relaxes bronchial smooth muscle via cAMP activation",
+    "Pharmacokinetics: rapid onset (5 min), short half-life (3-6 hrs), hepatic metabolism",
+    "Adverse effects: tremor, tachycardia, hypokalaemia with frequent dosing",
+    "Contraindications: known severe cardiac disease, arrhythmia risk",
+    "Ipratropium: anticholinergic; blocks M3 receptors on airway epithelium",
+    "Corticosteroids: reduce airway inflammation; oral prednisolone has good bioavailability"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "In paediatric acute severe asthma, life-threatening hypoxia and carbon dioxide retention can develop rapidly. Failure to respond to initial bronchodilators or rising respiratory rate are critical warning signs requiring immediate escalation.",
+   "b": [
+    "Silent chest indicates severe airway obstruction and impending respiratory arrest",
+    "Raised jugular venous pressure suggests pulmonary hypertension from CO2 retention",
+    "Exhaustion and lethargy signal fatigue of respiratory muscles",
+    "Hypoxia (SpO2 below 92%) despite high-flow oxygen requires urgent review",
+    "Raised blood pressure initially, then hypotension in decompensation",
+    "Confusion or agitation indicates cerebral hypoxia from CO2 retention"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Age, comorbidities and physiological reserves modify presentation and risk in acute severe asthma. Special attention is needed for infants, the malnourished and those with chronic disease.",
+   "b": [
+    "Infants under 6 months have narrower airways and higher risk of fatal events",
+    "Malnourished children have reduced respiratory muscle strength and poorer outcomes",
+    "Pregnancy increases diaphragmatic pressure and worsens airflow obstruction",
+    "Children with cystic fibrosis may have atypical presentations and resistant organisms",
+    "Older children may under-report symptoms until exhaustion sets in",
+    "HIV-infected children have increased susceptibility to severe lower respiratory infections"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Effective outpatient management reduces acute severe attacks. Regular review, trigger avoidance and written action plans are cornerstone strategies to prevent emergency presentations.",
+   "b": [
+    "Primary prevention: identify and avoid triggers (dust, smoke, pollen) where possible",
+    "Secondary prevention: inhaled corticosteroid controller therapy reduces attack frequency",
+    "Tertiary prevention: acute exacerbations require prompt bronchodilator and steroid response",
+    "Vaccination: annual influenza and pneumococcal vaccines recommended for at-risk children",
+    "Discharge planning: ensure carer understands spacer technique and red-flag symptoms",
+    "Prognosis: most children recover fully with timely treatment; recurrent attacks risk chronic airway changes"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Persistent hypotension despite two fluid boluses",
-  "Sudden loss of consciousness",
-  "Profuse vomiting of blood or coffee‑ground material",
-  "Absent bowel sounds with a rigid abdomen"
+  "Severe wheeze not improving after initial bronchodilators",
+  "Central cyanosis or oxygen saturation below target",
+  "Exhaustion or inability to speak/feed",
+  "Signs of respiratory failure (bradycardia, silent chest)"
  ],
  "faq": [
   {
-   "q": "Why give antibiotics before surgery?",
-   "a": "Early antibiotics reduce bacterial load, limit peritoneal contamination and lower postoperative infection rates, especially when surgery will be delayed."
+   "q": "How should a spacer be used for bronchodilators in children?",
+   "a": "Shake inhaler, attach to spacer, child takes 4 breaths from mouthpiece after each actuation; repeat every 4-6 minutes as needed."
   },
   {
-   "q": "Can I give fluids to a patient with suspected bowel obstruction?",
-   "a": "Yes, give cautious boluses to maintain perfusion, but avoid large volumes that may worsen edema and respiratory compromise."
+   "q": "What are the key signs that asthma is becoming severe?",
+   "a": "Inability to complete sentences, chest retractions, tachycardia, and oxygen saturation below 92% (or local target)."
   },
   {
-   "q": "What if I have no ultrasound?",
-   "a": "Rely on erect chest X‑ray for free air, careful physical exam, and early surgical consultation based on clinical peritonitis."
+   "q": "When should emergency help be sought during an asthma attack?",
+   "a": "If there is no improvement after first few puffs of reliever, or if any sign of severe respiratory distress appears."
   }
  ],
  "exam": [
-  "A 25‑year‑old woman presents with sudden lower‑abdominal pain, guarding and a positive urine pregnancy test. What is the next immediate step and why? — Obtain urgent obstetric‑surgical review for suspected ruptured ectopic pregnancy; time‑critical to prevent hemorrhagic shock.",
-  "A child with severe abdominal pain has SpO₂ 85 % on room air. What oxygen target should you aim for and what device is most feasible? — Target SpO₂ > 90 % using a simple nasal cannula or simple face mask; high‑flow devices may be unavailable.",
-  "After 30 mL/kg crystalloid the patient remains hypotensive with MAP 58 mmHg. What is the recommended next intervention? — Initiate norepinephrine infusion (or dopamine if norepinephrine unavailable) to maintain MAP ≥ 65 mmHg.",
-  "Why is a plain erect chest X‑ray useful in a suspected perforated ulcer when CT is not available? — It can demonstrate free sub‑diaphragmatic air (Rigler’s sign), confirming perforation and prompting surgery.",
-  "A patient with suspected appendicitis has a normal white cell count but marked guarding. How should you proceed? — Base decision on clinical peritonitis; arrange urgent surgical exploration despite normal labs.",
-  "Explain the rationale for giving ceftriaxone plus metronidazole as empirical therapy in the acute abdomen. — Ceftriaxone covers Gram‑negative bacilli; metronidazole adds anaerobic coverage, together addressing most intra‑abdominal flora.",
-  "What are the dangers of giving excessive IV fluids in a patient with peritonitis? — Fluid overload can worsen third‑spacing, cause pulmonary edema, and increase intra‑abdominal pressure, compromising organ perfusion.",
-  "How does lactate guide resuscitation in septic shock from a perforated viscus? — Lactate ≥2 mmol/L indicates tissue hypoperfusion; serial measurements help assess response to fluids and vasopressors.",
-  "A patient with a traumatic hollow‑viscus injury is hemodynamically stable. What imaging is preferred if available? — Focused abdominal CT with contrast, but if unavailable, repeat FAST and monitor clinically.",
-  "What postoperative complication should be monitored for in the first 48 h after emergency laparotomy for perforation? — Anastomotic leak or wound infection; watch for increasing pain, fever, tachycardia, and abdominal distension."
+  "What are the key clinical features distinguishing acute severe asthma from mild/moderate — wheezing, tachypnoea, chest retractions, and ability to speak?",
+  "Which initial investigation is essential for all children with acute asthma — pulse oximetry to assess hypoxaemia and guide oxygen therapy?",
+  "Why is early administration of systemic corticosteroid important in acute severe asthma — to reduce airway inflammation and prevent progression to requiring intubation?",
+  "What is the recommended first-line bronchodilator and delivery method for children — inhaled salbutamol via a pressurised metered-dose inhaler with spacer?",
+  "When is ipratropium bromide added to salbutamol in the initial management of acute severe asthma — during severe exacerbations, particularly if poor response to initial salbutamol.",
+  "What oxygen saturation target is commonly aimed for in children with acute asthma — titrate to 94-98% (or local paediatric emergency protocol target)",
+  "How should repeated doses of salbutamol be administered via spacer in the initial management — according to age, severity and local protocol, typically every 4-6 minutes initially.",
+  "What is the role of nebulised treatment versus MDI-spacer in initial management — nebulised appropriate in severe cases or where MDI-spacer technique is inadequate.",
+  "Why should aminophylline or theophylline be avoided in initial management of acute asthma — narrow therapeutic index, significant side effects, and inferior efficacy compared to inhaled bronchodilators and steroids.",
+  "What indicates the need to transition from initial bronchodilator therapy to maintenance and discharge planning — sustained improvement in symptoms, ability to tolerate oral fluids, and normal oxygen saturation on room air.",
+  "What are the red flag features in history that suggest alternative diagnosis or severe asthma — onset triggered by allergen/exercise, history of poor compliance, or prior life-threatening asthma."
  ],
  "mcqs": [
   {
-   "q": "Which of the following is the most appropriate initial fluid for a septic patient with acute abdomen in a low‑resource setting?",
+   "q": "A 3-year-old child presents with acute onset wheeze, tachypnoea, and chest retractions. Which finding confirms the diagnosis of acute severe asthma?",
    "o": [
-    "5% dextrose",
-    "0.9% saline",
-    "Ringer's lactate",
-    "Albumin 5%",
-    "Blood transfusion"
-   ],
-   "a": 2,
-   "e": "Ringer's lactate provides a more physiologic electrolyte composition and buffers lactate; it is preferred when available. Normal saline can be used if lactate solution is unavailable."
-  },
-  {
-   "q": "A 40‑year‑old man with a perforated duodenal ulcer is hypotensive after 30 mL/kg fluids. Which vasopressor is first‑line according to most guidelines?",
-   "o": [
-    "Phenylephrine",
-    "Norepinephrine",
-    "Epinephrine",
-    "Dopamine",
-    "Vasopressin"
-   ],
-   "a": 1,
-   "e": "Norepinephrine is the recommended first‑line agent to raise MAP while preserving cardiac output; dopamine is reserved when norepinephrine is unavailable."
-  },
-  {
-   "q": "Which bedside sign is most specific for peritonitis?",
-   "o": [
-    "Rebound tenderness",
-    "Guarding",
-    "Rigidity",
-    "All of the above",
-    "None of the above"
+    "Productive cough with fever",
+    "Silent chest on auscultation",
+    "Peak expiratory flow rate >80% predicted",
+    "Hyperinflation on chest X-ray",
+    "Peripheral eosinophilia"
    ],
    "a": 3,
-   "e": "All three (rebound tenderness, guarding, rigidity) are classic signs of peritoneal irritation; their presence together strongly suggests peritonitis."
+   "e": "Option D is correct: hyperinflation is a classic chest X-ray finding in acute severe asthma. Option A describes infection. Option B indicates severe airway obstruction. Option C suggests mild disease. Option E is not a diagnostic criterion."
   },
   {
-   "q": "In a pregnant woman with acute abdomen, which investigation is safest and most informative when CT is not available?",
+   "q": "Which clinical sign indicates life-threatening acute severe asthma in a child?",
    "o": [
-    "MRI without gadolinium",
-    "Abdominal ultrasound",
-    "Contrast‑enhanced CT",
-    "Plain abdominal X‑ray",
-    "Diagnostic laparoscopy"
+    "Able to speak in full sentences",
+    "Heart rate 110 beats/min",
+    "Silent chest on auscultation",
+    "Mild subcostal recession",
+    "Oxygen saturation 97% on room air"
+   ],
+   "a": 2,
+   "e": "Option C is correct: a silent chest indicates severe airway obstruction with minimal air movement. Option A is typical of mild asthma. Option B is non-specific. Option D suggests moderate severity. Option E is a good saturation but does not exclude severe disease."
+  },
+  {
+   "q": "Initial management of acute severe asthma in a child includes all EXCEPT",
+   "o": [
+    "20 mL/kg normal saline bolus over 15 minutes",
+    "Supplemental oxygen to keep SpO2 94-98%",
+    "Inhaled salbutamol via spacer",
+    "Early systemic corticosteroid",
+    "Chest physiotherapy to clear secretions"
+   ],
+   "a": 4,
+   "e": "Option E is correct: chest physiotherapy is not routinely recommended in acute asthma. Option A is for fluid resuscitation in shock, not first-line for isolated asthma. Options B, C, and D are core initial management steps."
+  },
+  {
+   "q": "A 5-year-old with acute severe asthma is started on salbutamol. Which is the appropriate next step if there is no immediate improvement?",
+   "o": [
+    "Administer intravenous antibiotics",
+    "Add ipratropium bromide to salbutamol",
+    "Perform immediate chest CT scan",
+    "Start total parenteral nutrition",
+    "Restrict oral fluids completely"
    ],
    "a": 1,
-   "e": "Abdominal ultrasound is safe in pregnancy and can detect free fluid, gallstones, and obstetric pathology; it is the first‑line imaging modality."
+   "e": "Option B is correct: ipratropium bromide is added to salbutamol in severe exacerbations. Option A is not indicated without infection. Option C is not acute management. Options D and E are inappropriate."
   },
   {
-   "q": "Which antibiotic combination provides the best coverage for intra‑abdominal gram‑negative and anaerobic organisms?",
+   "q": "Which investigation is essential to assess the severity of acute severe asthma in a child?",
    "o": [
-    "Ceftriaxone + metronidazole",
-    "Ciprofloxacin + amoxicillin",
-    "Gentamicin + clindamycin",
-    "Azithromycin + cefazolin",
-    "Vancomycin + meropenem"
+    "Stool culture and sensitivity",
+    "Arterial blood gas measurement",
+    "Abdominal ultrasound",
+    "Serum amylase level",
+    "Sputum Gram stain"
+   ],
+   "a": 1,
+   "e": "Option B is correct: ABG assesses oxygenation and carbon dioxide retention, key for severity assessment. Option A is for gastroenteritis. Options C, D, and E are not relevant to acute asthma assessment."
+  },
+  {
+   "q": "A child with acute severe asthma has been given oxygen and salbutamol. When should systemic corticosteroids be started?",
+   "o": [
+    "Only after intubation",
+    "After 24 hours of symptom duration",
+    "As early as possible in moderate-to-severe cases",
+    "Only if fever is present",
+    "When the child is fully alert"
+   ],
+   "a": 2,
+   "e": "Option C is correct: early corticosteroids reduce inflammation and prevent relapse. Option A is too late. Option B delays treatment. Options D and E are not indications for steroid use."
+  },
+  {
+   "q": "A 3-year-old child presents with acute severe asthma. Which finding indicates the need for immediate escalation of therapy?",
+   "o": [
+    "Persistent wheezing after first salbutamol dose",
+    "SpO2 96% on room air",
+    "Ability to complete full sentences",
+    "Mild subcostal recession",
+    "Heart rate 110 bpm"
    ],
    "a": 0,
-   "e": "Ceftriaxone covers most gram‑negative bacilli; metronidazole adds anaerobic coverage, matching typical intra‑abdominal flora."
+   "e": "Persistent wheezing after initial bronchodilator indicates treatment failure requiring escalation. SpO2 96% is acceptable. Ability to speak sentences suggests mild-moderate disease. Mild recession is expected. Tachycardia can be compensatory."
   },
   {
-   "q": "A child with acute abdomen has a serum lactate of 1.8 mmol/L. Which statement is correct?",
+   "q": "In a resource-limited setting, what is the preferred initial delivery method for salbutamol in a child with acute severe asthma?",
    "o": [
-    "Lactate is normal; no shock",
-    "Lactate may be early and still requires monitoring",
-    "Lactate >2 mmol/L is required for shock diagnosis",
-    "Lactate is irrelevant in children",
-    "Lactate should be ignored if urine output is adequate"
+    "Nebulisation with oxygen",
+    "Metered-dose inhaler with spacer",
+    "Intravenous salbutamol",
+    "Oral salbutamol solution",
+    "Intramuscular injection"
    ],
    "a": 1,
-   "e": "Lactate can be normal early in shock; trends and clinical assessment remain essential."
+   "e": "A pressurised metered-dose inhaler with spacer is effective for many children and preferred where resources are limited. Nebulisation requires oxygen supply. IV/IM routes are not first-line for initial management."
   },
   {
-   "q": "Which of the following is NOT a typical cause of acute surgical abdomen in East Africa?",
+   "q": "A 5-year-old with acute severe asthma is initiated on systemic corticosteroids. When should the beneficial effect typically be observed?",
    "o": [
-    "Typhoid perforation",
-    "Appendicitis",
-    "Diverticulitis",
-    "Obstetric rupture",
-    "Intestinal volvulus"
+    "Within 2 hours",
+    "Within 6-12 hours",
+    "After 24 hours",
+    "Immediately",
+    "After 48 hours"
    ],
-   "a": 2,
-   "e": "Diverticulitis is uncommon in younger African populations; the other options are frequent causes."
+   "a": 1,
+   "e": "Systemic corticosteroids reduce airway inflammation but have a delayed onset of action. Clinical improvement is typically seen within 6-12 hours. They are not immediate rescue therapy."
   },
   {
-   "q": "When is it appropriate to give a proton‑pump inhibitor (PPI) before surgery for a perforated ulcer?",
+   "q": "Which clinical sign would suggest a move from acute severe to life-threatening asthma in a child?",
    "o": [
-    "Never; PPIs delay healing",
-    "Only after surgery",
-    "Immediately to reduce gastric acidity",
-    "Only if the patient is allergic to antibiotics",
-    "Only in chronic ulcer disease"
+    "Decreasing respiratory rate",
+    "Normal breath sounds on auscultation",
+    "Silent chest with severe dyspnoea",
+    "Resolving wheeze",
+    "Improved SpO2 on supplemental oxygen"
    ],
    "a": 2,
-   "e": "Early IV PPI reduces gastric acid secretion, limiting further peritoneal irritation before definitive repair."
+   "e": "A silent chest indicates severe airway obstruction with poor air movement. This is a life-threatening sign. Decreasing respiratory rate can indicate fatigue. Normal breath sounds may occur in very severe obstruction."
+  },
+  {
+   "q": "In a child with acute severe asthma failing initial therapy, when should ipratropium bromide be added to salbutamol?",
+   "o": [
+    "Only in children under 2 years",
+    "In all moderate-severe exacerbations",
+    "Only if wheezing persists after 3 salbutamol doses",
+    "As first-line monotherapy",
+    "Contraindicated in children"
+   ],
+   "a": 2,
+   "e": "Ipratropium bromide is added to salbutamol in severe exacerbations, particularly when there is suboptimal response. It is typically given with the third and subsequent salbutamol doses."
+  },
+  {
+   "q": "A 2-year-old with acute severe asthma is brought to a district hospital. Which action is most critical before administering bronchodilators?",
+   "o": [
+    "Obtain a chest X-ray",
+    "Assess airway, breathing, and circulation",
+    "Start an IV infusion",
+    "Administer oral steroids",
+    "Request spirometry"
+   ],
+   "a": 1,
+   "e": "Primary survey and assessment of airway, breathing, and circulation always take precedence. Stabilisation must occur before diagnostic tests or specific treatments. Pulse oximetry should be applied immediately."
   }
  ],
  "saqs": [
   {
-   "q": "Outline the step‑by‑step initial management of a patient with suspected perforated peptic ulcer presenting in shock. (5 marks)",
+   "q": "A 6-year-old child presents with audible wheeze, tachypnoea, and inability to complete sentences. What is the most likely diagnosis and the first-line management?",
    "marks": 5,
-   "answer": "1. ABC – secure airway, give O₂ to keep SpO₂ > 90 %; 2. Two large‑bore IV lines, give 20 mL/kg crystalloid bolus; repeat if MAP < 65 mmHg; 3. Draw blood for lactate, CBC, electrolytes; 4. Give broad‑spectrum IV antibiotics (ceftriaxone + metronidazole) within 1 h; 5. Obtain erect chest X‑ray or bedside ultrasound for free air, call surgical team for urgent laparotomy; consider IV PPI after antibiotics."
+   "answer": "The most likely diagnosis is paediatric acute severe asthma. First-line management is rapid assessment, oxygen, and bronchodilator therapy with salbutamol via a spacer, followed by systemic corticosteroids if moderate-to-severe."
   },
   {
-   "q": "Describe how you would differentiate between acute appendicitis and typhoid intestinal perforation in a resource‑limited setting. (5 marks)",
+   "q": "A child with acute severe asthma has a pulse oximetry reading of 92%. What is the appropriate oxygen target, and how should you titrate it?",
    "marks": 5,
-   "answer": "1. History – appendicitis: pain migrates from periumbilical to RLQ, anorexia, low‑grade fever; typhoid: prolonged fever, diarrhoea, recent exposure; 2. Examination – localized RLQ tenderness with rebound in appendicitis; diffuse peritonitis, guarding, possible palpable mass in typhoid; 3. Simple labs – leukocytosis common in both, but typhoid may show relative lymphocytosis; 4. Imaging – erect chest X‑ray may show free air in perforation; ultrasound may show inflamed appendix vs. thickened bowel loops; 5. Response – appendicitis often progresses rapidly to perforation, whereas typhoid perforation may follow weeks of illness."
+   "answer": "The oxygen target is 94-98%. Titrate oxygen to achieve this, using a pulse oximeter to monitor saturation. If saturation remains below 94%, increase oxygen flow and reassess the child."
   },
   {
-   "q": "List the key monitoring parameters during the first hour of resuscitation for an acute abdomen patient and explain their relevance. (5 marks)",
+   "q": "A 4-year-old child is in severe respiratory distress with a respiratory rate of 50/min and chest retractions. What is the next step in management?",
    "marks": 5,
-   "answer": "1. Blood pressure & MAP – assess perfusion, guide fluid/vasopressor therapy; 2. Heart rate – detect tachycardia from pain or shock; 3. SpO₂ – ensure adequate oxygenation, target >90 %; 4. Urine output (via catheter) – early sign of renal perfusion, aim >0.5 mL/kg/h; 5. Serum lactate – marker of tissue hypoxia, trend guides adequacy of resuscitation."
+   "answer": "The next step is to administer salbutamol via a spacer, repeating doses every 20 minutes if needed. Assess for improvement in respiratory rate and retractions. If no improvement, consider ipratropium bromide and systemic corticosteroids."
+  },
+  {
+   "q": "A child with acute severe asthma has a lactate level of 3.5 mmol/L. What does this indicate, and how should it influence management?",
+   "marks": 5,
+   "answer": "A lactate of 3.5 mmol/L indicates tissue hypoperfusion, suggesting severe asthma with respiratory or circulatory compromise. This warrants aggressive fluid resuscitation, bronchodilator therapy, and systemic corticosteroids, with close monitoring for shock."
   }
  ],
  "essays": [
   {
-   "q": "Discuss the challenges and adaptations required for the initial management of the acute surgical abdomen in low‑resource East African hospitals, covering resuscitation, diagnosis, antimicrobial therapy and referral pathways. (20 marks)",
+   "q": "Describe the pathophysiology, clinical features, and initial management of paediatric acute severe asthma.",
    "marks": 20,
-   "answer": "1. Resuscitation – limited IV fluids; use isotonic crystalloids (Ringer’s lactate) with careful monitoring to avoid overload; oxygen may be limited to nasal cannulaes; use clinical signs (capillary refill, urine output) when monitors unavailable. 2. Diagnosis – imaging scarcity; rely on thorough history, focused abdominal exam, bedside ultrasound (if available) and plain X‑ray; erect chest X‑ray for free air; use diagnostic peritoneal tap when imaging absent. 3. Antimicrobial therapy – broad‑spectrum agents (ceftriaxone + metronidazole) chosen for coverage of gram‑negative and anaerobes; dosing based on weight; avoid delays even if cultures not possible; prioritize early administration. 4. Referral – clear criteria for transfer (unstable despite fluids, inability to operate, need for CT); establish communication with regional centres; use ambulance or motorbike transport; document vitals and interventions. 5. Human resources – train nurses and junior doctors in ABCDE, FAST, and early surgical sign recognition; use checklists to standardise care. 6. Contextual factors – high prevalence of HIV, TB, malaria; consider drug interactions (e.g., rifampicin reduces antibiotic levels) and immunosuppression increasing infection risk. 7. Prevention – community education on early presentation, safe NSAID use, H. pylori testing/treatment, family planning to reduce obstetric emergencies. 8. Outcome monitoring – audit time to surgery, mortality, and infection rates to identify system gaps."
+   "answer": "**Pathophysiology**: Paediatric acute severe asthma is characterised by airway inflammation, oedema, and bronchoconstriction, leading to airflow obstruction. This causes hypoxaemia, hypercapnia, and respiratory acidosis. Severe cases can lead to respiratory failure and shock. **Clinical Features**: Key features include audible wheeze, tachypnoea (respiratory rate >50/min in a 4-year-old), chest retractions, and inability to speak in full sentences. The child may appear anxious, have a prolonged expiratory phase, and exhibit cyanosis in severe cases. **Initial Management**: Immediate assessment of airway, breathing, and circulation is critical. Administer oxygen to maintain saturation of 94-98%. Give salbutamol via a spacer, repeating every 20 minutes if needed. Add ipratropium bromide in severe cases. Start systemic corticosteroids (oral prednisolone or IV if oral intake is not possible). For hypoxaemia or shock, give IV fluids and consider broad-spectrum antibiotics if sepsis is suspected. Monitor lactate and repeat as indicated."
+  },
+  {
+   "q": "Outline the investigation and monitoring strategy for a child with acute severe asthma in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Investigations**: In a low-resource setting, pulse oximetry is essential to monitor oxygen saturation. A capillary blood gas may be unavailable but can be considered if available. Chest X-ray is not routinely needed but may be performed if complications like pneumothorax are suspected. **Monitoring**: Continuous monitoring of respiratory rate, oxygen saturation, and pulse is critical. Assess for signs of respiratory fatigue, such as decreased chest wall movement or altered mental status. Monitor for hypotension or shock. Repeat lactate if tissue hypoperfusion is suspected. Monitor response to bronchodilators and steroids over time. **Follow-up**: If the child improves, transition to maintenance fluids and oral rehydration. If no improvement or deterioration occurs, escalate care, including ICU admission and advanced interventions like non-invasive ventilation."
   }
  ],
  "related": [
-  "Acute Appendicitis",
-  "Perforated Peptic Ulcer",
-  "Typhoid Intestinal Perforation",
-  "Ectopic Pregnancy",
-  "Septic Shock Management",
-  "Focused Assessment with Sonography for Trauma (FAST)",
-  "Intra‑abdominal Infections"
+  "Paediatric asthma",
+  "Acute severe asthma management",
+  "Bronchodilator therapy in children",
+  "Corticosteroid use in acute asthma",
+  "Oxygen therapy in paediatrics",
+  "Respiratory assessment children",
+  "Acute wheeze in childhood",
+  "Primary care asthma exacerbation"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-02",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-02",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

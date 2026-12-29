@@ -1,230 +1,433 @@
 {
  "medical": true,
- "clinicalScope": "Acute myocardial infarction (heart attack) in adult patients presenting to low‑resource hospitals in East Africa and similar settings",
- "title": "Acute Myocardial Infarction",
+ "clinicalScope": "Myocardial infarction in a middle-aged patient presenting with chest pain",
+ "title": "Myocardial Infarction",
  "subject": "Medicine",
- "summary": "A myocardial infarction (MI) is death of heart muscle caused by a sudden loss of blood flow. In East African hospitals it often presents with crushing chest pain, shortness of breath and sweating, and must be recognised quickly even when advanced tests are unavailable.",
+ "summary": "A myocardial infarction occurs when blood flow to part of the heart muscle stops, causing cell death. It is a medical emergency usually caused by a ruptured coronary artery clot.",
  "aka": [
-  "heart attack",
-  "acute coronary syndrome (STEMI/NSTEMI)"
+  "Heart attack",
+  "Coronary occlusion"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Heart muscle death from blocked blood flow"
+  },
+  {
+   "a": "Key test",
+   "b": "Troponin rise confirms damage"
+  },
+  {
+   "a": "ECG change",
+   "b": "ST elevation indicates blockage"
+  },
+  {
+   "a": "Time limit",
+   "b": "Treatment within 90 minutes saves muscle"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "An acute myocardial infarction is necrosis of cardiac myocytes due to prolonged ischaemia from coronary artery occlusion. It accounts for the leading cause of adult mortality worldwide and is increasingly seen in urbanising African populations where hypertension, diabetes and tobacco use are rising.",
+   "h": "Definition and classification",
+   "p": "A myocardial infarction is heart muscle death from prolonged ischemia, typically from coronary artery blockage. Classified by ECG findings into ST-elevation (STEMI) and non-ST-elevation (NSTEMI) types.",
    "b": [
-    "Incidence rises after age 45 in men and 55 in women.",
-    "Male : female ratio ≈ 2 : 1 in African cohorts.",
-    "HIV infection doubles the risk of premature MI.",
-    "Limited access to primary PCI means thrombolysis remains common."
+    "Blockage stops blood flow to heart muscle",
+    "Cell death occurs after 20-40 minutes of ischemia",
+    "STEMI shows ST elevation on ECG",
+    "NSTEMI has no ST change but troponin rises",
+    "Classified by cardiac biomarker levels",
+    "Recurrent events possible without risk factor control"
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "The dominant mechanism is atherosclerotic plaque rupture with superimposed thrombosis; other causes are less common but important in low‑resource settings.",
+   "h": "Epidemiology",
+   "p": "Myocardial infarction affects adults globally, with increasing burden in East Africa due to rising risk factors. Peak incidence in 5th-7th decades, slightly more common in men unless menopause.",
    "b": [
-    "Atherosclerotic plaque rupture → thrombus (most frequent).",
-    "Coronary artery spasm (e.g., cocaine, severe hypertension).",
-    "Coronary embolism from atrial fibrillation or infective endocarditis.",
-    "Spontaneous coronary artery dissection (young women, postpartum).",
-    "Risk factors: hypertension, diabetes, smoking, dyslipidaemia, HIV, chronic kidney disease, family history."
+    "Major cause of death worldwide",
+    "Rising incidence in sub-Saharan Africa",
+    "Peak age 55-75 years",
+    "Men have higher risk than premenopausal women",
+    "Urbanization increases risk in Kenya",
+    "Rural areas show increasing trends"
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Plaque rupture exposes collagen and lipid core, activating platelets and the coagulation cascade, forming an occlusive thrombus that cuts off oxygen and nutrients, leading to irreversible myocyte death after ~20 minutes.",
+   "h": "Aetiology and risk factors",
+   "p": "Atherosclerosis with plaque rupture is the main cause, accelerated by metabolic and lifestyle factors. Non-modifiable and modifiable risks combine to raise event probability.",
    "b": [
-    "Ischaemia → ATP depletion → loss of Na⁺/K⁺ pump → cellular swelling.",
-    "Reperfusion injury adds oxidative stress and calcium overload.",
-    "Necrosis triggers inflammation, scar formation, and remodelling.",
-    "Infarct size correlates with duration of occlusion and collateral flow."
+    "Smoking doubles myocardial infarction risk",
+    "Hypertension damages artery lining",
+    "Diabetes increases plaque formation",
+    "High LDL cholesterol promotes blockage",
+    "Obesity raises strain on heart",
+    "Family history increases genetic susceptibility"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Classic symptoms are chest discomfort and autonomic signs, but presentations vary with age, sex and comorbidities.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Ischemia develops when coronary flow fails, triggering enzyme release and ECG changes. Each step links to a specific clinical sign or lab finding for recognition.",
    "b": [
-    "Central crushing chest pain, often radiating to left arm, jaw or back.",
-    "Dyspnoea, diaphoresis, nausea/vomiting, sense of impending doom.",
-    "Women and diabetics may have atypical symptoms: epigastric pain, fatigue, syncope.",
-    "In low‑resource settings, delayed presentation (>6 h) is common."
+    "Ruptured plaque forms coronary clot",
+    "Clot blocks artery downstream",
+    "Myocardial cells starve of oxygen",
+    "Troponin leaks into bloodstream",
+    "ECG shows ST elevation or T-wave inversion",
+    "Chest pain localizes to affected artery territory"
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and physical exam can raise suspicion even when ECG or labs are delayed.",
+   "h": "Pathology and organ changes",
+   "p": "Myocardial infarction is the death of heart muscle due to prolonged ischemia, typically from coronary artery occlusion. Grossly, the affected area becomes pale, then yellowish-brown coagulative necrosis; microscopically, there is myocyte death, nuclear fragmentation, and inflammatory cell infiltration.",
    "b": [
-    "Onset: sudden, maximal within minutes; precipitated by exertion or stress.",
-    "Character: pressure, heaviness, squeezing; worsens with inspiration? (unlikely).",
-    "Associated factors: recent smoking, cocaine, fever (suggests infection).",
-    "Examination: look for diaphoresis, pallor, hypotension, new murmurs (papillary muscle rupture), jugular venous distension (tamponade)."
+    "Coronary occlusion causes transmural or subendocardial necrosis of the left ventricle",
+    "Gross appearance evolves from pale area to yellow-brown coagulative necrosis over days",
+    "Microscopically, myocyte death with eosinophilic cytoplasm and loss of nuclei is seen",
+    "Infarct size depends on collateral circulation and duration of ischemia",
+    "Healing involves fibrosis, which may lead to ventricular aneurysm or thinning",
+    "Q-wave formation on ECG corresponds to the scar of transmural infarction"
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Conditions that mimic MI must be considered, especially when ECG is non‑specific.",
+   "h": "Clinical features",
+   "p": "The hallmark is ischemic chest pain, typically central, crushing, and radiating to the left arm or jaw, lasting >15 minutes. Associated symptoms include breathlessness, diaphoresis, nausea, and light-headedness, reflecting autonomic activation and possible right ventricular involvement.",
    "b": [
-    "Pulmonary embolism – pleuritic chest pain, tachypnoea, clear ECG.",
-    "Aortic dissection – tearing pain radiating to back, pulse deficit.",
-    "Pericarditis – diffuse ST‑elevation, friction rub.",
-    "Acute gastritis/peptic ulcer – epigastric pain, relief with antacids.",
-    "Severe anaemia or sepsis – chest discomfort from demand ischaemia."
+    "Central chest pain lasting >15 minutes, often radiating to left arm or jaw",
+    "Associated breathlessness, diaphoresis, nausea, or light-headedness",
+    "Pain may be absent in diabetics, elderly, or those with atypical presentations",
+    "Right ventricular infarction presents with hypotension and clear lung fields",
+    "Cardiogenic shock features include cold clammy skin, oliguria, and altered consciousness",
+    "Fever is uncommon; if present, consider alternative diagnosis or reinfarction"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Key elements include onset and character of chest pain, risk factors (hypertension, diabetes, smoking, family history), and timing relative to exertion or rest. Examination focuses on cardiovascular signs, blood pressure comparison between arms, and basal crepitations suggesting pulmonary edema.",
+   "b": [
+    "Detailed pain history: onset, duration, quality, radiation, and precipitating factors",
+    "Document risk factors: hypertension, diabetes, smoking, hyperlipidaemia, family history",
+    "Examine blood pressure in both arms to detect aortic dissection",
+    "Look for basal crepitations, elevated JVP, and peripheral edema on cardiac exam",
+    "Check for signs of heart failure: crackles, gallop rhythm, hepatomegaly",
+    "Assess for peripheral pulses and look for embolic signs if atrial fibrillation present"
    ]
   },
   {
    "h": "Investigations and how to read them",
-   "p": "Prioritise tests that are available; interpret each in the clinical context.",
+   "p": "The cornerstone investigation is the 12-lead ECG, which should be performed within 10 minutes of presentation. Troponin is the preferred biomarker; it rises within 2–4 hours, peaks at 12–24 hours, and remains elevated for 10–14 days. Serial troponins help detect reinfarction or evolving injury.",
    "b": [
-    "If troponin assay is unavailable, rely on serial ECG changes and clinical picture.",
-    "When thrombolysis is considered, ensure no contraindications (active bleed, recent stroke)."
+    "ECG within 10 minutes: look for ST-elevation or new LBBB diagnosing STEMI",
+    "Troponin: rises 2–4hrs, peaks 12–24hrs, stays up 10–14 days; serial rise/fall confirms acute injury",
+    "CK-MB: rises 4–6hrs, normal in 48–72hrs; useful for reinfarction detection",
+    "Myoglobin: rises 1–2hrs but not specific; not recommended as sole marker",
+    "Chest X-ray: may show pulmonary edema, cardiomegaly, or normal in early presentation",
+    "Echocardiography: wall motion abnormalities, regional hypokinesis, or ventricular thrombus"
    ],
    "t": [
     {
-     "a": "12‑lead ECG",
-     "b": "Is there ST‑segment elevation or new LBBB? → STEMI if ≥1 mm in ≥2 contiguous leads; urgent reperfusion needed."
+     "a": "12-lead ECG",
+     "b": "Answers: presence of ST-elevation or new left bundle branch block (diagnostic of STEMI); or ST-depression/T-wave inversion (NSTEMI). ST-elevation >1mm in 2 contiguous leads indicates acute occlusion."
     },
     {
-     "a": "Cardiac troponin I/T",
-     "b": "Is the level above the 99th percentile and rising/falling? → Confirms myocardial necrosis; helps differentiate NSTEMI from unstable angina."
+     "a": "High-sensitivity Troponin I or T",
+     "b": "Answers: myocardial necrosis. Rises 2–4 hours after pain onset, peaks 12–24 hours, remains elevated 10–14 days. A rising or falling pattern confirms acute infarction; very high levels suggest large infarct or reinfarction."
     },
     {
-     "a": "Chest X‑ray (if ECG unavailable)",
-     "b": "Are there signs of pulmonary oedema, pneumothorax or widened mediastinum? → Guides alternative diagnoses."
-    },
-    {
-     "a": "Point‑of‑care ultrasound (POCUS)",
-     "b": "Is there regional wall motion abnormality or pericardial effusion? → Supports MI and detects complications."
-    },
-    {
-     "a": "Full blood count, renal function, glucose",
-     "b": "Identify anaemia, renal impairment or hyperglycaemia that affect management."
+     "a": "Cardiac biomarkers (CK-MB, Myoglobin)",
+     "b": "Answers: CK-MB rises 4–6 hours, peaks 18–24 hours, normalizes 48–72 hours; useful for detecting reinfarction. Myoglobin rises 1–2 hours but is non-specific."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Risk stratification guides intensity of care and need for invasive therapy.",
+   "h": "Differential diagnosis",
+   "p": "Myocardial infarction must be distinguished from conditions causing chest pain and ECG changes in low-resource settings. Key mimics include unstable angina, pulmonary embolism, and acute pericarditis.",
    "b": [
-    "Killip class I–IV (based on signs of heart failure).",
-    "GRACE score (age, heart rate, systolic BP, creatinine, cardiac arrest, ST deviation, enzymes).",
-    "STEMI = high‑risk, requires reperfusion within 90 min (PCI) or 30 min (thrombolysis).",
-    "NSTEMI: early invasive strategy if GRACE >140 or dynamic ECG changes."
+    "Pain from MI typically radiates to the left arm or jaw, unlike pleuritic pain of pulmonary embolism.",
+    "Baseline ECG shows ST-segment elevation or new left bundle branch block; reciprocal changes suggest posterior MI.",
+    "Troponin rises within 2–4 hours and remains elevated for 10 days; a normal troponin makes MI unlikely.",
+    "Pericarditis pain improves with sitting forward and has widespread ST elevation; MI has localized ST changes.",
+    "Aortic dissection presents with tearing back pain and pulse discrepancies; must be excluded with CT if available."
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Local disease patterns add layers of complexity.",
+   "h": "Severity and staging",
+   "p": "MI severity is determined by the extent of myocardial necrosis, ECG patterns, and hemodynamic stability. Staging helps guide escalation of care.",
    "b": [
-    "HIV‑related vasculitis may cause atypical plaque morphology.",
-    "Malaria or severe anaemia can mask chest pain and lower troponin thresholds.",
-    "Herbal medicines (e.g., bitter kola) may interact with antiplatelet drugs.",
-    "Limited laboratory capacity may delay detection of renal dysfunction."
+    "STEMI (ST-elevation MI) indicates complete coronary occlusion and carries highest mortality if untreated.",
+    "NSTEMI (non-ST-elevation MI) shows elevated troponin without ST elevation; risk stratified using GRACE score.",
+    "GRACE score > 140 identifies high-risk patients needing early invasive strategy; score uses age, heart rate, and biomarkers.",
+    "Cardiogenic shock defined by systolic BP < 90 mmHg for > 30 min despite fluids, with cold extremities and oliguria.",
+    "Heart failure signs (rales, elevated JVP) indicate pump failure and increase in-hospital complication risk."
+   ]
+  },
+  {
+   "h": "First steps in an emergency",
+   "p": "Rapid assessment and stabilization are critical; time to reperfusion is the strongest predictor of survival.",
+   "b": [
+    "Obtain 12-lead ECG within 10 minutes of arrival; diagnose STEMI if ST elevation > 1 mm in 2 contiguous leads.",
+    "Start high-flow oxygen if SpO2 < 90%; avoid routine oxygen in normoxic patients to prevent hyperoxia.",
+    "Obtain cardiac troponin; a rising or falling pattern confirms acute myocardial injury.",
+    "Start IV morphine if pain unrelieved by nitrates; avoid in suspected right ventricular infarction."
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "Treat the occlusion, protect the myocardium, and prevent complications; adapt to resource constraints.",
+   "p": "Definitive therapy aims to restore coronary blood flow and prevent reperfusion injury. Steps follow evidence-based sequences adapted for available resources.",
    "b": [
-    "3️⃣ If PCI not feasible, give streptokinase or tenecteplase (dose per weight) after checking contraindications.",
-    "4️⃣ Anticoagulation with unfractionated heparin (monitor aPTT) or low‑molecular‑weight heparin if labs allow.",
-    "5️⃣ Beta‑blocker (oral or IV) once patient is euvolemic and no signs of heart block.",
-    "6️⃣ High‑flow oxygen only if SpO₂ < 94 %.",
-    "7️⃣ Analgesia with morphine for refractory pain, monitor hypotension.",
-    "8️⃣ Early statin (high‑intensity) once patient stabilises; counsel on lifestyle."
+    "Primary percutaneous coronary intervention (PCI) is the gold standard if available within 90–120 minutes of first medical contact.",
+    "If PCI delayed, administer fibrinolytic therapy (e.g., alteplase) within 30 minutes of arrival; contraindicated if recent surgery or stroke.",
+    "Beta-blocker (e.g., metoprolol) started early if no contraindications (heart failure, bradycardia, severe asthma).",
+    "Statin therapy initiated during hospitalization to lower LDL and stabilize plaques.",
+    "Dual antiplatelet therapy (aspirin plus clopidogrel) for at least 12 months after PCI."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Myocardial infarction management targets restoring blood flow, preventing clot extension, and protecting the heart muscle. Drug choices depend on timing and patient risk.",
+   "b": [
+    "Aspirin irreversibly blocks thromboxane A2 in platelets preventing further clot growth",
+    "P2Y12 inhibitors like clopidogrel block platelet aggregation for up to a week after a single dose",
+    "Heparin and enoxaparin act as anticoagulants by enhancing antithrombin III to inhibit clotting factors",
+    "Fibrinolytics such as alteplase dissolve existing clots but carry a high risk of bleeding",
+    "Beta-blockers reduce myocardial oxygen demand by slowing heart rate and lowering blood pressure",
+    "ACE inhibitors or ARBs remodel the ventricle and reduce afterload after the acute phase"
+   ],
+   "t": [
+    {
+     "a": "Troponin",
+     "b": "Rises 2-4 hours after infarction, peaks at 24 hours, stays elevated for 10 days; the most specific biomarker for myocardial damage"
+    }
    ]
   },
   {
    "h": "Complications and red flags",
-   "p": "Recognise early to intervene promptly.",
+   "p": "Early complications arise from mechanical damage or electrical instability. Late complications stem from healing scar formation and ventricular remodelling.",
    "b": [
-    "Ventricular fibrillation – sudden collapse; requires defibrillation.",
-    "Cardiogenic shock – SBP < 90 mmHg, cool extremities; start inotropes, consider intra‑aortic balloon pump if available.",
-    "Free‑wall rupture → cardiac tamponade; muffled heart sounds, pulsus paradoxus.",
-    "Papillary‑muscle rupture → acute severe mitral regurgitation; new holosystolic murmur, pulmonary oedema.",
-    "Ventricular septal defect – harsh holosystolic murmur, biventricular failure."
+    "Ventricular fibrillation is the commonest cause of death in the first 24 hours after infarction",
+    "Free wall rupture typically occurs 3-5 days later causing cardiac tamponade with muffled heart sounds",
+    "Papillary muscle rupture leads to acute severe mitral regurgitation and pulmonary oedema",
+    "Ventricular septal defect presents as a new holosystolic murmur and acute heart failure",
+    "Post-infarction angina may indicate re-infarction or ongoing ischaemia",
+    "Heart failure symptoms like breathlessness on exertion or orthopnoea suggest pump failure"
    ]
   },
   {
    "h": "Special groups",
-   "p": "Tailor assessment and therapy for populations with unique risks.",
+   "p": "Management must be individualized for patients with comorbidities, pregnancy, or impaired organ function.",
    "b": [
-    "Pregnant women – prefer PCI; avoid streptokinase if possible.",
-    "HIV‑positive patients – watch for drug‑drug interactions with protease inhibitors.",
-    "Elderly frail patients – balance bleeding risk of antithrombotics with ischaemic benefit.",
-    "Patients with chronic kidney disease – adjust heparin dosing, avoid contrast‑induced nephropathy."
+    "Pregnant patients require careful drug selection as many antithrombotics cross the placenta",
+    "Breastfeeding mothers can usually take low-dose aspirin but other anticoagulants need specialist advice",
+    "Elderly patients have higher bleeding risk and may need lower antithrombotic doses",
+    "Renal impairment prolongs half-life of enoxaparin and requires dose adjustment or alternative agents",
+    "Liver disease impairs clotting factor synthesis increasing bleeding risk with anticoagulants",
+    "HIV patients on antiretrovirals may have drug interactions with platelet inhibitors"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Long‑term outcomes depend on infarct size, reperfusion success and secondary prevention.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Secondary prevention targets modifiable risk factors to reduce recurrent events. Lifestyle change is as important as medication.",
    "b": [
-    "Early reperfusion reduces 30‑day mortality by ~30 %.",
-    "Secondary prevention: aspirin lifelong, clopidogrel 12 months (if PCI), high‑intensity statin, blood‑pressure control, smoking cessation.",
-    "Cardiac rehabilitation improves functional capacity and adherence.",
-    "Follow‑up ECG and echocardiogram at 6 weeks to assess ejection fraction and complications."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Be aware of false‑negative or false‑positive findings.",
-   "b": [
-    "Troponin may be normal in the first 2 h of symptom onset; repeat after 3 h.",
-    "ST‑elevation can appear in early repolarisation or pericarditis; clinical context matters.",
-    "Renal failure elevates baseline troponin; look for dynamic change.",
-    "POCUS may miss subtle wall‑motion defects in obese patients."
+    "Smoking cessation halves the risk of recurrent myocardial infarction within 1-2 years",
+    "Blood pressure control to <140/90 mmHg reduces stroke and further cardiac events",
+    "Statins lower LDL cholesterol and stabilize plaques preventing future thrombotic events",
+    "Cardiac rehabilitation improves exercise tolerance and psychological recovery after discharge",
+    "Long-term dual antiplatelet therapy for 12 months post-percutaneous intervention is standard",
+    "Annual review of blood pressure, lipids, glucose control and repeat ECG or stress testing as needed"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Chest pain lasting >20 min with diaphoresis or dyspnoea",
-  "Sudden loss of consciousness",
-  "New hypotension (SBP < 90 mmHg) or signs of shock",
-  "Rapidly worsening shortness of breath with crackles"
+  "New chest pain at rest not relieved by rest or nitrates",
+  "Signs of cardiogenic shock: cold clammy skin, confusion, low urine output",
+  "Sudden shortness of breath with coughing pink frothy sputum"
  ],
  "faq": [
   {
-   "q": "Can a normal ECG rule out MI?",
-   "a": "No. Early MI may have a normal ECG; repeat ECG and use troponin trends."
+   "q": "What is the most common cause of a myocardial infarction?",
+   "a": "Atherosclerosis with plaque rupture causing coronary artery blockage."
   },
   {
-   "q": "Why is aspirin given before any other drug?",
-   "a": "It irreversibly inhibits platelet aggregation, reducing clot propagation within minutes."
+   "q": "Why is aspirin given early in suspected myocardial infarction?",
+   "a": "To inhibit platelet aggregation and reduce mortality."
   },
   {
-   "q": "When is thrombolysis preferred over PCI?",
-   "a": "When PCI cannot be performed within 90 min of first medical contact and there are no contraindications."
+   "q": "Can myocardial infarction occur without chest pain?",
+   "a": "Yes, especially in diabetics, elderly, and women; presentation may be atypical such as breathlessness or epigastric discomfort."
   }
  ],
  "exam": [
-  "A 58‑year‑old man presents 3 h after crushing chest pain; ECG shows ST‑elevation in leads II, III, aVF. What is the next immediate management step and why? — Give aspirin, start thrombolysis (or arrange PCI) because this is an inferior STEMI requiring reperfusion within 90 min.",
-  "A diabetic patient has chest discomfort but a non‑diagnostic ECG; troponin is 0.04 ng/mL (99th percentile = 0.014). How do you interpret this result? — Troponin is above the 99th percentile and rising, confirming NSTEMI; initiate antiplatelet and anticoagulation.",
-  "Which bedside sign would suggest papillary‑muscle rupture after MI? — New loud holosystolic murmur at the apex radiating to the axilla with acute pulmonary oedema.",
-  "Explain why beta‑blockers are contraindicated in a patient with acute decompensated heart failure post‑MI. — They reduce contractility and can worsen hypotension and pulmonary congestion.",
-  "A 35‑year‑old woman with HIV presents with chest pain; ECG is normal. What alternative causes should you consider? — Coronary artery spasm, myocarditis, pulmonary embolism; obtain troponin and consider CT pulmonary angiography if suspicion high.",
-  "How does the GRACE score influence disposition of an NSTEMI patient? — High GRACE (>140) mandates early invasive strategy and possible ICU admission; low score may allow early discharge with outpatient follow‑up.",
-  "What are the absolute contraindications to streptokinase? — Active internal bleeding, recent intracranial haemorrhage, recent major surgery, known hypersensitivity.",
-  "Describe the pathophysiological reason for ventricular fibrillation occurring within the first hour of MI. — Ischaemic myocardium becomes electrically unstable due to ATP depletion and ion channel dysfunction, precipitating chaotic ventricular activity.",
-  "In a setting without troponin assay, which combination of clinical findings can reliably diagnose MI? — Typical chest pain, ST‑elevation on ECG, and new regional wall‑motion abnormality on POCUS.",
-  "Why is high‑intensity statin therapy started even if LDL is not yet measured? — Statins stabilise plaque, reduce inflammation, and improve endothelial function independent of baseline LDL."
+  "How does an ST-elevation myocardial infarction differ from a non-ST-elevation myocardial infarction on the ECG? — STEMI shows ST-segment elevation in contiguous leads; NSTEMI shows ST-segment depression or T-wave inversion without elevation.",
+  "Why is morphine generally avoided as first-line analgesia in acute myocardial infarction? — It may cause histamine release, reduce respiratory drive, and mask neurological assessment; current guidelines favour nitrates or opioids only if nitrates fail.",
+  "What ECG changes indicate reperfusion after thrombolytic therapy or primary percutaneous coronary intervention? — ST-segment elevation resolution of 50% or more at 90 minutes, or ST-segment return to isoelectric line.",
+  "Why is beta-blocker therapy initiated early in myocardial infarction? — To reduce myocardial oxygen demand, control arrhythmias, and improve long-term survival if no contraindications such as severe bradycardia or heart block.",
+  "Describe the typical troponin kinetics in a patient with myocardial infarction. — Troponin I rises 2–4 hours, peaks at 24 hours, and remains elevated for 10 days; it is the most specific biomarker for myocardial necrosis.",
+  "What are the common complications within the first 24 hours of myocardial infarction? — Arrhythmias (especially ventricular fibrillation), cardiogenic shock, and acute heart failure.",
+  "Why is early mobilisation encouraged after uncomplicated myocardial infarction? — To prevent venous thromboembolism, reduce stiffness, and improve cardiovascular fitness during recovery.",
+  "How does a posterior myocardial infarction present differently on the ECG? — ST-segment depression in V1–V2 leads; it localises to the posterior wall of the left ventricle.",
+  "What red flags on history or examination suggest a high-risk myocardial infarction? — Age over 75, diabetes, heart failure, renal impairment, and ongoing chest pain despite rest and nitrates.",
+  "Identify the key components of the ‘door-to-balloon’ time metric and its target in primary percutaneous coronary intervention. — Time from hospital arrival to balloon inflation; target is 90 minutes or less."
  ],
- "related": [
-  "Unstable Angina",
-  "Heart Failure",
-  "Cardiac Arrest",
-  "Coronary Artery Disease",
-  "Thrombolysis",
-  "Percutaneous Coronary Intervention",
-  "Cardiac Rehabilitation"
+ "mcqs": [
+  {
+   "q": "A 55-year-old male presents with 45 minutes of crushing retrosternal pain. ECG shows ST-segment elevation in leads V1-V4. Which biomarker rises first and is most useful for early diagnosis in this setting?",
+   "o": [
+    "Troponin I",
+    "CK-MB",
+    "Myoglobin",
+    "Lactate dehydrogenase",
+    "B-type natriuretic peptide"
+   ],
+   "a": 2,
+   "e": "Myoglobin rises within 1-2 hours and is the earliest biomarker, but it is non-specific. Troponin I is the most specific biomarker for myocardial infarction, rising 2-4 hours after onset. CK-MB rises later (4-6 hours). LDH rises after 24 hours and is not useful for early diagnosis."
+  },
+  {
+   "q": "A patient with suspected acute myocardial infarction has an ECG showing ST-segment elevation. Which finding would most reliably localize the infarct to the inferior wall?",
+   "o": [
+    "ST elevation in leads I, aVL, V5-V6",
+    "ST elevation in leads II, III, aVF",
+    "ST elevation in leads V1-V4",
+    "ST elevation in leads V7-V9",
+    "Reciprocal ST depression in leads I and aVL"
+   ],
+   "a": 1,
+   "e": "ST-segment elevation in leads II, III, and aVF localizes the infarct to the inferior wall of the left ventricle. ST elevation in V1-V4 localizes to the anterior wall. ST elevation in V7-V9 localizes to the posterior wall. Reciprocal ST depression may be seen in other leads but is not the primary localization sign."
+  },
+  {
+   "q": "Which ECG finding is most suggestive of acute right ventricular infarction in a patient with inferior wall myocardial infarction?",
+   "o": [
+    "ST-segment elevation in leads V1-V2",
+    "ST-segment depression in leads II, III, aVF",
+    "ST-segment elevation in leads II, III, aVF",
+    "Tall R waves in leads V5-V6",
+    "Pathological Q waves in leads I and aVL"
+   ],
+   "a": 0,
+   "e": "Right ventricular infarction often accompanies inferior wall MI (usually due to RCA occlusion). ST elevation in V1-V2 (especially V1) is characteristic. Inferior ST elevation with right ventricular involvement shows minimal ST elevation in II, III, aVF and prominent ST elevation in right precordial leads. Right ventricular infarction may present with hypotension and clear lungs."
+  },
+  {
+   "q": "A patient presents with chest pain and ECG shows ST-segment elevation. Troponin is drawn immediately. When is the earliest time troponin would be expected to rise above the 99th percentile upper reference limit after symptom onset?",
+   "o": [
+    "1-2 hours",
+    "2-4 hours",
+    "4-6 hours",
+    "6-8 hours",
+    "8-12 hours"
+   ],
+   "a": 1,
+   "e": "Troponin I rises 2-4 hours after myocardial injury and peaks at 24 hours. It may not be elevated in the very early phase (0-2 hours) of infarction. CK-MB rises 4-6 hours after onset. Myoglobin rises first (1-2 hours) but is non-specific. For reliable diagnosis, serial troponin measurements over 6-12 hours are recommended if the initial value is normal."
+  },
+  {
+   "q": "Which of the following is the most common mechanical complication occurring in the early phase (within 24 hours) of acute myocardial infarction?",
+   "o": [
+    "Ventricular septal rupture",
+    "Papillary muscle rupture with acute mitral regurgitation",
+    "Free wall rupture with cardiac tamponade",
+    "Left ventricular aneurysm formation",
+    "Chronic mitral valve prolapse"
+   ],
+   "a": 1,
+   "e": "Papillary muscle rupture is the most common mechanical complication of acute MI, typically occurring 2-7 days after infarction but can present early. It causes acute severe mitral regurgitation, pulmonary edema, and cardiogenic shock. Free wall rupture typically occurs 3-5 days after MI. Ventricular septal rupture is less common but presents with new holosystolic murmur and heart failure."
+  },
+  {
+   "q": "A patient with suspected acute myocardial infarction has normal initial troponin but persistent chest pain. Serial troponin measurements are planned. How many repeat measurements are typically required to exclude acute myocardial infarction if the initial value is normal?",
+   "o": [
+    "1 repeat at 3 hours",
+    "2 repeats at 3 and 6 hours",
+    "3 repeats at 3, 6, and 9 hours",
+    "4 repeats at 3, 6, 9, and 12 hours",
+    "No repeats needed if ECG is diagnostic"
+   ],
+   "a": 3,
+   "e": "Guidelines recommend serial troponin measurements at 0, 3, and 6 hours (or 0, 1, and 2 hours with high-sensitivity assays) to exclude acute MI. If the initial troponin is normal and clinical suspicion remains high, repeating at 3 and 6 hours is standard. A third measurement may be needed if there is intermediate elevation or unclear clinical picture."
+  },
+  {
+   "q": "A 55-year-old male presents with 2 hours of crushing chest pain. ECG shows ST-segment elevation in leads V1-V4. Troponin I is negative. What is the most appropriate immediate management?",
+   "o": [
+    "Administer aspirin and nitroglycerin only",
+    "Obtain a 12-lead ECG and cardiac enzymes, then observe",
+    "Perform immediate primary percutaneous coronary intervention",
+    "Start high-flow oxygen and morphine, then transfer to ICU",
+    "Initiate thrombolytic therapy if PCI unavailable within 120 minutes"
+   ],
+   "a": 2,
+   "e": "Immediate primary PCI is the gold standard for STEMI when available within 120 minutes of first medical contact. Aspirin and nitroglycerin are adjuncts but do not replace reperfusion. Observation is inappropriate with ST elevation. Thrombolysis is a backup if PCI delay exceeds 120 minutes."
+  },
+  {
+   "q": "Which finding on physical examination is most suggestive of acute pericardial effusion complicating myocardial infarction?",
+   "o": [
+    "Pulsus paradoxus > 10 mmHg",
+    "Elevated JVP with clear lungs",
+    "Pericardial friction rub",
+    "Hypotension with muffled heart sounds and distended neck veins",
+    "Tachycardia with a diastolic murmur"
+   ],
+   "a": 3,
+   "e": "Beck's triad (hypotension, muffled heart sounds, distended neck veins) indicates cardiac tamponade from free wall rupture. A friction rub suggests acute pericarditis without effusion. Pulsus paradoxus is typical of constrictive pericarditis or severe asthma."
+  },
+  {
+   "q": "A patient with known anterior myocardial infarction presents with acute dyspnea and hypotension. Bedside echo shows new severe mitral regurgitation with a flail leaflet. Which complication is most likely?",
+   "o": [
+    "Ventricular septal defect",
+    "Papillary muscle rupture",
+    "Free wall rupture with tamponade",
+    "Left ventricular outflow tract obstruction",
+    "Atrial septal defect"
+   ],
+   "a": 1,
+   "e": "Papillary muscle rupture typically occurs 2-7 days post-MI and causes acute severe mitral regurgitation due to a flail leaflet. VSD rupture presents with new holosystolic murmur at the left sternal border. Free wall rupture causes tamponade physiology."
+  },
+  {
+   "q": "In a resource-limited setting, a patient presents with chest pain and ST-segment elevation. Troponin is unavailable. Which biomarker is most practical for early diagnosis?",
+   "o": [
+    "CK-MB mass",
+    "Myoglobin",
+    "Troponin T point-of-care",
+    "Lactate dehydrogenase",
+    "Aspartate aminotransferase"
+   ],
+   "a": 1,
+   "e": "CK-MB rises 4-6 hours after infarction and returns to normal in 48-72 hours, making it useful for detecting reinfarction. Myoglobin rises first (1-2 hours) but lacks specificity. Troponin is most specific but may be unavailable. LDH and AST are historical markers."
+  }
  ],
+ "saqs": [
+  {
+   "q": "List three modifiable risk factors for acute myocardial infarction.",
+   "marks": 5,
+   "answer": "Hypertension, cigarette smoking, and diabetes mellitus. Each damages endothelium and accelerates atherosclerotic plaque formation."
+  },
+  {
+   "q": "Describe the typical ECG changes in the evolution of an acute anterior myocardial infarction.",
+   "marks": 5,
+   "answer": "Initial ST-segment elevation in leads V1-V4, followed by T-wave inversion within 24-48 hours, and eventual Q-wave development indicating permanent necrosis."
+  },
+  {
+   "q": "What are the three most common mechanical complications of acute myocardial infarction within the first week?",
+   "marks": 5,
+   "answer": "Ventricular free wall rupture, papillary muscle rupture causing acute mitral regurgitation, and septal defect (VSD) formation."
+  },
+  {
+   "q": "List three indications for primary percutaneous coronary intervention (PCI) in suspected acute myocardial infarction.",
+   "marks": 5,
+   "answer": "Persistent ST-segment elevation >1mm in two contiguous leads, new left bundle branch block, and high-risk unstable angina with ongoing ischemia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathophysiology, clinical features, and management of acute myocardial infarction.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Acute myocardial infarction results from rupture of an atherosclerotic plaque in a coronary artery, exposing thrombogenic material and triggering platelet aggregation. This forms an occlusive thrombus, causing transmural ischemia and necrosis of myocardium downstream. Risk factors like hypertension and smoking accelerate plaque formation; diabetes promotes microvascular disease. **Clinical Features (5 marks)** Patients typically present with prolonged, crushing chest pain radiating to the left arm or jaw, often accompanied by diaphoresis and dyspnea. Pain may be atypical in diabetics or the elderly. Associated features include nausea, vertigo, or syncope if arrhythmia develops. Examination may reveal tachycardia, hypotension, or pulmonary crackles if acute heart failure ensues. **Investigations (4 marks)** The diagnosis rests on serial troponin measurements, which rise 2-4 hours post-infarction and peak at 24 hours. A 12-lead ECG is mandatory; ST-segment elevation indicates STEMI, while ST-depression or T-wave inversion suggests NSTEMI. Echocardiography assesses regional wall motion abnormalities and ejection fraction. **Management (4 marks)** Immediate management focuses on reperfusion: primary percutaneous coronary intervention (PCI) within 90 minutes of arrival, or fibrinolysis if PCI is unavailable within 120 minutes. Adjunctive therapy includes aspirin, a P2Y12 inhibitor, and anticoagulation. Beta-blockers and statins are initiated early to reduce myocardial oxygen demand and stabilize plaques. Glycoprotein IIb/IIIa inhibitors may be used in high-risk PCI. **Complications (2 marks)** Early complications (first 24 hours) include ventricular arrhythmias (particularly ventricular fibrillation), cardiogenic shock, and mechanical rupture (free wall, papillary muscle, or VSD). Late complications (weeks to months) comprise left ventricular aneurysm, chronic heart failure, and post-infarction angina."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-20b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 0
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

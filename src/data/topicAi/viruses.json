@@ -1,203 +1,397 @@
 {
  "medical": true,
- "clinicalScope": "General viral infections affecting humans, with emphasis on common diseases seen in East African and other low‑resource hospital settings",
- "title": "Human Viral Infections",
+ "clinicalScope": "HIV infection in adults and adolescents in low-resource settings, particularly East Africa",
+ "title": "HIV Infection Essentials",
  "subject": "Microbiology & immunology",
- "summary": "Viruses are tiny obligate intracellular parasites that cause a wide range of illnesses, from colds to life‑threatening hepatitis or HIV. In low‑resource hospitals the most frequent problems are respiratory, gastrointestinal and blood‑borne viral diseases, often overlapping with malaria, TB or HIV.",
+ "summary": "Plain language: HIV is a virus that attacks the body's immune system, leaving people vulnerable to other infections. Technical: Retroviruses (HIV-1, HIV-2) that infect CD4+ T-cells, causing progressive immunodeficiency if untreated.",
  "aka": [
-  "viral infections",
-  "viral diseases"
+  "AIDS virus",
+  "Retrovirus"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "HIV-1 and HIV-2 retroviruses"
+  },
+  {
+   "a": "Spread",
+   "b": "Unprotected sex, blood, mother-to-child"
+  },
+  {
+   "a": "Key test",
+   "b": "Rapid antibody test or ELISA"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "ART combination"
+  }
  ],
  "sections": [
   {
    "h": "Classification and overview",
-   "p": "Viruses are classified by genome type, capsid symmetry and presence of an envelope. This determines transmission routes, stability in the environment and therapeutic options.",
+   "p": "HIV is classified by the retrovirus type and clinical stage. HIV-1 is globally predominant and more pathogenic; HIV-2 is mainly West African with slower disease progression. Clinical staging uses WHO immunological criteria and opportunistic illness definitions.",
    "b": [
-    "DNA viruses: e.g., hepatitis B (enveloped, partially double‑stranded DNA).",
-    "RNA viruses: e.g., influenza (segmented negative‑sense RNA), HIV (positive‑sense RNA, retrovirus).",
-    "Enveloped viruses survive poorly on dry surfaces but are vulnerable to detergents; non‑enveloped viruses resist disinfectants but are inactivated by heat.",
-    "Key clinical groups in East Africa: respiratory RNA viruses, enteric non‑enveloped viruses, blood‑borne DNA/RNA viruses."
+    "RNA virus that integrates into host genome as provirus",
+    "HIV-1 predominant in East Africa, HIV-2 in West Africa",
+    "Classified as acute, chronic, or AIDS based on CD4 count and events",
+    "Transmission routes: sexual, parental, occupational, bloodborne",
+    "WHO staging guides clinical management without lab in resource-limited settings",
+    "Differentiate from other chronic viral infections like hepatitis"
    ]
   },
   {
    "h": "Morphology and structure",
-   "p": "A virus consists of nucleic acid, a protein capsid, and sometimes a lipid envelope with glycoproteins that mediate cell entry.",
+   "p": "HIV is a spherical enveloped retrovirus. The viral envelope studs with glycoproteins mediate entry into host CD4+ cells. Inside, two copies of positive-sense RNA and essential enzymes are packaged.",
    "b": [
-    "Capsid symmetry: icosahedral (e.g., adenovirus) or helical (e.g., rabies).",
-    "Envelope glycoproteins determine tissue tropism – e.g., HA and NA of influenza bind respiratory epithelium.",
-    "Size ranges from 20 nm (parvovirus) to >300 nm (poxviruses).",
-    "Morphology guides laboratory detection: electron microscopy useful when rapid tests are unavailable."
+    "Spherical virion with lipid envelope derived from host membrane",
+    "Spike proteins: gp120 (binding) and gp41 (fusion) on envelope",
+    "Core contains two copies of positive-sense single-stranded RNA",
+    "Three essential enzymes: reverse transcriptase, integrase, protease",
+    "Protease cleaves polyproteins into functional units for assembly"
    ]
   },
   {
    "h": "Virulence factors",
-   "p": "Virulence derives from proteins that facilitate entry, evade immunity or cause direct cell damage.",
+   "p": "HIV evades immunity and depletes CD4+ T-cells. Key factors include high mutation rate, glycoprotein variability, and integration into host DNA allowing persistent infection despite immune responses.",
    "b": [
-    "Attachment proteins (e.g., HIV gp120) bind specific receptors, dictating host range.",
-    "Enzymes that inhibit interferon responses – e.g., NS1 of influenza.",
-    "Cytopathic effect: viral replication causing cell lysis (e.g., poliovirus).",
-    "Immune‑complex formation leading to vasculitis (e.g., hepatitis B)."
+    "Reverse transcriptase lacks proofreading, generating quasispecies",
+    "gp120 variable loops enable escape from neutralizing antibodies",
+    "Integration by integrase creates latent proviral reservoir",
+    "Nef protein downregulates CD4 and MHC-I on infected cells",
+    "Vpr induces cell cycle arrest to favour replication"
    ]
   },
   {
    "h": "Transmission and epidemiology",
-   "p": "Understanding how viruses spread guides infection control and public‑health measures, especially where resources are limited.",
+   "p": "HIV spreads through specific body fluids from an infected person. In low-resource settings, sexual transmission and mother-to-child are dominant. Key populations and prevention interventions define the epidemic pattern.",
    "b": [
-    "Respiratory droplets: influenza, RSV, SARS‑CoV‑2 – high attack rates in crowded wards.",
-    "Fecal‑oral: rotavirus, hepatitis A – linked to unsafe water and poor sanitation.",
-    "Blood‑borne/sexual: HIV‑1, hepatitis B – prevalent in East Africa; perinatal transmission common for HBV.",
-    "Vector‑borne: dengue, chikungunya – seasonal peaks after rains."
+    "Sexual transmission is the main route in East African generalised epidemics",
+    "Mother-to-child transmission occurs during pregnancy, delivery, breastfeeding",
+    "Bloodborne and occupational exposures carry lower but real risk",
+    "Key populations: sex workers, men who have sex with men, people who inject drugs",
+    "Prevention: PrEP, PEP, VMMC, condoms, safe delivery practices"
    ]
   },
   {
    "h": "Pathogenesis and host response",
-   "p": "Viruses hijack host cell machinery; the clinical picture reflects direct cytopathic damage and the immune response.",
+   "p": "HIV enters CD4+ T-cells via gp120 binding CD4 and a coreceptor (CCR5/CXCR4). Reverse transcription integrates proviral DNA into the host genome, establishing latency. Immune activation and CD4 depletion lead to opportunistic infections and malignancies.",
    "b": [
-    "Entry → uncoating → replication using host enzymes (RNA‑dependent RNA polymerase for RNA viruses).",
-    "Innate immunity: interferon release limits early spread; some viruses block this pathway.",
-    "Adaptive immunity: neutralising antibodies clear extracellular virus; cytotoxic T cells eliminate infected cells.",
-    "Immunopathology: cytokine storm in severe influenza or dengue shock syndrome."
+    "Transmission occurs via blood, semen, vaginal fluids, breast milk",
+    "gp120 binds CD4 and a coreceptor on target cells",
+    "Reverse transcription creates proviral DNA integrated into host chromosome",
+    "CD4+ T-cell depletion reduces immune surveillance",
+    "Low CD4 count permits opportunistic infections",
+    "Viral load measures circulating RNA copies per mL"
    ]
   },
   {
    "h": "Clinical manifestations",
-   "p": "Symptoms vary by organ tropism, patient age and immune status.",
+   "p": "Acute seroconversion illness resembles mononucleosis with fever, rash, and lymphadenopathy. Asymptomatic latency follows, then progressive immune deterioration manifests as AIDS-defining illnesses. Signs depend on the specific opportunistic infection present.",
    "b": [
-    "Upper respiratory: sore throat, cough, fever – common cold (rhinovirus) or influenza.",
-    "Lower respiratory: dyspnoea, crackles, hypoxia – viral pneumonia (influenza, RSV, SARS‑CoV‑2).",
-    "Gastrointestinal: watery diarrhoea, vomiting – rotavirus, adenovirus.",
-    "Hepatic: jaundice, right‑upper‑quadrant pain – hepatitis B or C.",
-    "Systemic: fever, lymphadenopathy – acute HIV seroconversion.",
-    "Neurologic: meningismus, seizures – enterovirus meningitis, HSV encephalitis."
+    "Acute retroviral syndrome: fever, rash, pharyngitis",
+    "Lymphadenopathy persists during clinical latency",
+    "Weight loss and night sweats signal disease progression",
+    "Oral candidiasis presents as white plaques on mucosa",
+    "Pneumocystis pneumonia causes dyspnoea and dry cough",
+    "Kaposi sarcoma presents as purple skin nodules"
    ]
   },
   {
    "h": "Laboratory diagnosis and interpretation",
-   "p": "In low‑resource settings, point‑of‑care tests and clinical algorithms are essential; when unavailable, rely on syndromic management.",
-   "t": [
-    {
-     "a": "Rapid antigen test (influenza, RSV)",
-     "b": "Is the patient infected with a specific respiratory virus? Positive = presence of viral protein; negative does not rule out infection if sensitivity <90%."
-    },
-    {
-     "a": "PCR (if available) for HIV, HBV, SARS‑CoV‑2",
-     "b": "Detects viral nucleic acid; quantitative PCR gives viral load for monitoring therapy."
-    },
-    {
-     "a": "Serology (IgM/IgG) for hepatitis A, EBV",
-     "b": "IgM indicates acute infection; IgG indicates past exposure or immunity."
-    },
-    {
-     "a": "Complete blood count (CBC)",
-     "b": "Does the patient have lymphopenia suggestive of viral infection? Lymphocyte count <1 × 10⁹/L supports viral aetiology, especially in HIV or severe influenza."
-    }
+   "p": "Diagnosis combines serology, virology and immunology. Screening uses rapid antibody tests; confirmation employs ELISA or Western blot. Viral load quantifies RNA; CD4 count stages immunosuppression. Infant diagnosis uses DNA PCR. Results guide treatment initiation and monitoring frequency.",
+   "b": [
+    "Rapid antibody test: positive indicates infection",
+    "ELISA/Western blot: confirms HIV diagnosis",
+    "Plasma HIV-1 RNA (viral load): >1000 copies/mL indicates active replication",
+    "CD4+ T-cell count: <200 cells/µL defines AIDS",
+    "Infant DNA PCR: detects provirus in first weeks of life",
+    "Drug resistance testing: genotype before first-line therapy"
    ]
   },
   {
    "h": "Treatment and antimicrobial pharmacology",
-   "p": "Therapy combines virus‑specific agents (when available) and supportive care; stewardship is critical where drugs are scarce.",
+   "p": "Antiretroviral therapy (ART) suppresses replication and restores immunity. First-line regimens combine two NRTIs with an integrase strand transfer inhibitor. Adherence prevents resistance. Second-line agents include NNRTI or PI-based salvage. Prophylaxis targets OIs in advanced disease.",
    "b": [
-    "Neuraminidase inhibitors (oseltamivir) for influenza – reduce duration if started ≤48 h.",
-    "Nucleoside analogues (tenofovir, lamivudine) for HIV and HBV – suppress replication, prevent resistance.",
-    "Ribavirin for severe RSV in infants only where intensive care is possible.",
-    "Supportive measures: fluid balance, antipyretics, oxygen; avoid routine antibiotics unless bacterial superinfection suspected."
+    "First-line: two NRTIs plus dolutegravir or efavirenz",
+    "NRTIs block reverse transcriptase chain elongation",
+    "Integrase inhibitors prevent viral DNA integration",
+    "Adherence >95% required for viral suppression",
+    "Second-line: switch to ritonavir-boosted PI regimen",
+    "Co-trimoxazole prophylaxis for CD4 <200 cells/µL"
    ]
   },
   {
    "h": "Resistance",
-   "p": "High mutation rates, especially in RNA viruses, drive drug resistance; monitoring is essential.",
+   "p": "HIV can change its genetic material so medicines no longer stop the virus. This is called drug resistance and makes treatment fail.",
    "b": [
-    "HIV: M184V, K103N mutations confer resistance to lamivudine and NNRTIs; requires regimen change.",
-    "Influenza: H275Y mutation reduces oseltamivir efficacy – consider alternative neuraminidase inhibitor if available.",
-    "HBV: YMDD motif mutation leads to lamivudine resistance – switch to tenofovir.",
-    "In low‑resource settings, resistance testing often unavailable; use clinical failure (viral load rise) as trigger."
+    "Resistance develops when antiretroviral medicines are taken irregularly or stopped and restarted.",
+    "Resistance tests show which antiretroviral medicines will still work against the person's virus.",
+    "Cross-resistance means resistance to one medicine can reduce the effect of similar medicines in the same class.",
+    "Using at least three active medicines from two classes reduces the chance of resistance.",
+    "Transmitted resistance means a person acquires a virus that is already resistant to some medicines.",
+    "Adherence support and regular viral load monitoring are the main ways to detect and limit resistance."
    ]
   },
   {
    "h": "Prevention and public health",
-   "p": "Vaccination, hygiene, and vector control are the cornerstones of viral disease prevention in resource‑limited hospitals.",
+   "p": "Preventing HIV means stopping transmission before infection, finding infection early, and treating people so they stay well and cannot pass the virus on.",
    "b": [
-    "Vaccines: BCG (TB but cross‑protects), hepatitis B birth‑dose, measles‑rubella, influenza (seasonal).",
-    "Safe injection practices and blood screening to prevent HIV/HBV transmission.",
-    "Hand hygiene and respiratory etiquette to limit droplet spread.",
-    "Mosquito control (larvicides, bed nets) to curb dengue and chikungunya."
+    "Primary prevention: consistent condom use, avoiding shared needles, and safe blood screening stop sexual and blood-borne spread.",
+    "Secondary prevention: routine HIV testing in antenatal, TB and STI clinics finds infection early for prompt treatment.",
+    "Tertiary prevention: lifelong antiretroviral treatment prevents AIDS, opportunistic illness and onward transmission.",
+    "Vaccination: no HIV vaccine exists; give routine vaccines such as measles and hepatitis B according to national schedules.",
+    "Screening: test all pregnant women, people with TB or STIs, and partners of people living with HIV.",
+    "Public health: provide PrEP for people at high risk, PEP after exposure, voluntary medical male circumcision, PMTCT, needle exchange and partner notification."
    ]
   },
   {
    "h": "Complications",
-   "p": "Complications arise from direct viral damage, immune‑mediated injury or secondary bacterial infection.",
+   "p": "Untreated HIV damages the immune system and allows infections and cancers that a healthy immune system would control.",
    "b": [
-    "Secondary bacterial pneumonia after influenza – high mortality if untreated.",
-    "Chronic hepatitis B → cirrhosis, hepatocellular carcinoma.",
-    "HIV → opportunistic infections (TB, cryptococcal meningitis).",
-    "Dengue shock syndrome – plasma leakage, hemorrhage.",
-    "Post‑infectious encephalitis (e.g., after measles)."
+    "AIDS-defining illnesses include Pneumocystis pneumonia, cerebral toxoplasmosis, oesophageal candidiasis and Kaposi sarcoma.",
+    "HIV-associated tuberculosis is common in East Africa and may present with fever, cough, weight loss and night sweats.",
+    "Chronic HIV infection can cause HIV-associated neurocognitive disorder, wasting and chronic diarrhoea.",
+    "People with advanced HIV have higher risk of non-Hodgkin lymphoma and cervical cancer.",
+    "Immune reconstitution inflammatory syndrome can occur after starting antiretrovirals when the recovering immune system reacts to a hidden infection.",
+    "Advanced HIV increases severe illness and death from common infections such as pneumonia and diarrhoea."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "Examiners test integration of epidemiology, bedside assessment, interpretation of limited tests and rational therapy.",
+   "p": "Ask about risk exposures, fever, weight loss, diarrhoea, oral ulcers and previous HIV tests. Examine for lymphadenopathy, oral thrush, skin lesions and signs of tuberculosis.",
    "b": [
-    "Always start with a focused history (travel, exposure, vaccination) and targeted exam (respiratory, abdominal, neuro).",
-    "Prioritise rapid tests that change immediate management; if unavailable, treat syndromically.",
-    "Know first‑line antivirals and contraindications (e.g., avoid oseltamivir in severe renal impairment).",
-    "Identify red‑flag complications that require escalation (e.g., hypoxia, altered mental status, jaundice)."
+    "Use a rapid HIV antibody test or ELISA for screening; a reactive result needs a confirmatory test according to national algorithm.",
+    "CD4 count measures immune strength; below 200 cells per microlitre indicates advanced HIV and higher risk of opportunistic illness.",
+    "Plasma viral load shows treatment success; the goal is an undetectable viral load on antiretroviral therapy.",
+    "In infants under 18 months, use HIV DNA PCR because maternal antibodies make antibody tests unreliable.",
+    "Always check for tuberculosis, syphilis, hepatitis B and C in people newly diagnosed with HIV.",
+    "Start antiretroviral therapy for everyone with HIV regardless of CD4 count, and check adherence at every visit."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden onset of high‑grade fever with neck stiffness",
-  "Severe dyspnoea, SpO₂ < 90 % on room air",
-  "Altered mental status or seizures in a febrile patient",
-  "Jaundice with coagulopathy (INR > 1.5)",
-  "Rapidly expanding rash with hypotension (possible dengue shock)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why are antibiotics not useful for most viral infections?",
-   "a": "Viruses lack the bacterial targets (cell wall, ribosomes) that antibiotics act on; misuse promotes resistance and harms microbiota."
+   "q": "How is HIV diagnosed in a resource‑limited setting?",
+   "a": "Rapid antibody tests, confirmed by ELISA and viral load; infant DNA PCR at 6 weeks."
   },
   {
-   "q": "Can a viral infection become chronic?",
-   "a": "Yes; hepatitis B, hepatitis C, HIV and some herpesviruses establish persistent infection by integrating or evading immunity."
+   "q": "What is the role of CD4 count in HIV care?",
+   "a": "Stages disease: >500 cells/µL (immune healthy), 200‑500 (immunosuppressed), <200 (AIDS-defining)."
   },
   {
-   "q": "What is the best way to prevent influenza in a low‑resource hospital?",
-   "a": "Annual vaccination of health workers, hand hygiene, and early use of neuraminidase inhibitors for suspected cases."
+   "q": "How is mother‑to‑child transmission prevented?",
+   "a": "ART for mother during pregnancy and delivery, newborn prophylaxis, and safe infant feeding practices."
   }
  ],
  "exam": [
-  "A 6‑year‑old presents with watery diarrhoea, vomiting and no blood in stool during the rainy season – which viral test is most appropriate and why? — Rapid rotavirus antigen test; it is quick, inexpensive, and guides rehydration focus.",
-  "A pregnant woman in her third trimester has fever, myalgia and a maculopapular rash after returning from a rural area – what viral infection is most likely and what is the key management step? — Likely rubella; obtain IgM serology and counsel on fetal risk, consider termination if confirmed early.",
-  "A 35‑year‑old HIV‑positive man on ART develops fever, cough and hypoxia; chest X‑ray shows bilateral infiltrates. Which viral pathogen should be high on the differential and what immediate therapy is indicated? — Influenza; start oseltamivir within 48 h and give supplemental oxygen.",
-  "A child with sickle cell disease presents with fever and a new petechial rash; labs show thrombocytopenia. Which viral infection must be excluded and what test is required? — Dengue; perform NS1 antigen test or PCR if available.",
-  "A nurse is exposed to a needle stick from a patient known to be HBsAg‑positive. What post‑exposure prophylaxis is recommended? — Administer hepatitis B vaccine series and hepatitis B immune globulin within 24 h.",
-  "In a district hospital without PCR, a patient with suspected acute hepatitis B presents. Which serological marker confirms acute infection? — Positive hepatitis B surface antigen (HBsAg) with IgM anti‑HBc.",
-  "A 70‑year‑old with chronic obstructive pulmonary disease develops sudden fever and confusion; lumbar puncture shows lymphocytic pleocytosis. Which virus is most likely and what is the treatment of choice? — HSV encephalitis; give intravenous acyclovir.",
-  "During a dengue outbreak, a patient presents with severe abdominal pain, persistent vomiting and a haematocrit rise of 20 % from baseline. What complication is developing and how should it be managed? — Dengue shock syndrome; aggressive IV fluid resuscitation guided by clinical signs.",
-  "A refugee child presents with a vesicular rash on the trunk and fever; what virus is most probable and what infection control measures are needed in the ward? — Varicella‑zoster virus; isolate the child, use airborne and contact precautions.",
-  "A patient on tenofovir for HIV develops rising serum creatinine; what viral treatment consideration must be made? — Tenofovir nephrotoxicity; switch to an alternative NRTI (e.g., abacavir) if renal function declines.",
-  "A laboratory cannot perform viral PCR for influenza. Which clinical scoring system can help decide on antiviral therapy? — Use the WHO influenza-like illness criteria (fever ≥ 38 °C plus cough or sore throat) to start oseltamivir empirically.",
-  "A teenager with a history of multiple sexual partners tests negative for HIV antibodies but reports recent unprotected sex. What test should be ordered next and why? — HIV RNA PCR (viral load) to detect acute infection before seroconversion."
+  "What is the first test to diagnose HIV — key points?",
+  "How does CD4 count stage HIV disease — key points?",
+  "Which opportunistic infection is most common with a CD4 count <200 — key points?",
+  "What is the recommended ART regimen for treatment‑naïve adults — key points?",
+  "How is virological failure detected — key points?",
+  "What is the purpose of viral load monitoring — key points?",
+  "Which infections qualify for AIDS‑defining illnesses — key points?",
+  "How is PMTCT implemented — key points?",
+  "What is the role of VMMC in HIV prevention — key points?",
+  "When is TB‑Isoniazid preventive therapy given — key points?",
+  "What signs suggest an AIDS‑defining illness — key points?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old with HIV has a CD4 count of 80 cells per microlitre and presents with fever, non-productive cough and shortness of breath. Chest X-ray shows bilateral interstitial infiltrates. Which organism is the most likely cause?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Pneumocystis jirovecii",
+    "Mycobacterium tuberculosis",
+    "Cryptococcus neoformans",
+    "Cytomegalovirus"
+   ],
+   "a": 1,
+   "e": "Pneumocystis jirovecii pneumonia classically occurs with advanced HIV and CD4 below 200 cells per microlitre, causing fever, dry cough and bilateral interstitial infiltrates. Streptococcus pneumoniae is common but typically lobar; tuberculosis and cryptococcus have different patterns; CMV pneumonitis is less common."
+  },
+  {
+   "q": "Which test is used to diagnose HIV infection in an infant younger than 18 months born to an HIV-positive mother?",
+   "o": [
+    "HIV rapid antibody test",
+    "HIV ELISA antibody test",
+    "CD4 count",
+    "HIV DNA PCR",
+    "Viral load only"
+   ],
+   "a": 3,
+   "e": "Maternal antibodies cross the placenta, so antibody tests can be falsely positive in infants under 18 months. HIV DNA PCR detects the virus directly and is the standard early infant diagnostic test. CD4 count and viral load are not primary diagnostic tests in this setting."
+  },
+  {
+   "q": "A patient with HIV has a plasma HIV RNA level reported as below the lower limit of detection on antiretroviral therapy. What does this indicate?",
+   "o": [
+    "HIV has been eradicated",
+    "Treatment failure",
+    "Viral suppression",
+    "Resistance to all antiretrovirals",
+    "No need for further CD4 monitoring"
+   ],
+   "a": 2,
+   "e": "An undetectable viral load on treatment indicates viral suppression and effective therapy. It does not mean eradication because HIV persists in reservoirs. Treatment failure is suggested by rising viral load, and resistance is not assumed from suppression alone."
+  },
+  {
+   "q": "Which clinical stage of HIV infection is defined by unexplained persistent fever for more than one month, diarrhoea for more than one month, or persistent oral candidiasis?",
+   "o": [
+    "Stage 1",
+    "Stage 2",
+    "Stage 3",
+    "Stage 4",
+    "Acute seroconversion illness"
+   ],
+   "a": 2,
+   "e": "WHO clinical stage 3 includes unexplained persistent fever, chronic diarrhoea, or oral candidiasis in an adult with HIV. Stage 4 includes AIDS-defining illnesses such as oesophageal candidiasis, Kaposi sarcoma or Pneumocystis pneumonia."
+  },
+  {
+   "q": "A healthcare worker sustains a needlestick injury from a needle used on an HIV-positive patient. What is the most important immediate action?",
+   "o": [
+    "Wait for seroconversion testing only",
+    "Start post-exposure prophylaxis as soon as possible",
+    "Give hepatitis B immunoglobulin only",
+    "Squeeze the wound to express blood",
+    "Begin lifelong antiretroviral therapy"
+   ],
+   "a": 1,
+   "e": "Post-exposure prophylaxis should be started as soon as possible, ideally within hours, after occupational HIV exposure. The wound should be washed with soap and water, not squeezed. Seroconversion testing follows, and prophylaxis is time-limited, not lifelong."
+  },
+  {
+   "q": "Which finding is most characteristic of acute HIV seroconversion illness?",
+   "o": [
+    "Painless generalised lymphadenopathy only",
+    "Fever, sore throat, rash and generalised lymphadenopathy",
+    "Chronic diarrhoea and weight loss",
+    "Oesophageal candidiasis",
+    "Pulmonary Kaposi sarcoma"
+   ],
+   "a": 1,
+   "e": "Acute HIV seroconversion illness typically presents two to four weeks after exposure with fever, sore throat, maculopapular rash and generalised lymphadenopathy. Chronic diarrhoea, weight loss, oesophageal candidiasis and Kaposi sarcoma indicate advanced disease rather than acute infection."
+  },
+  {
+   "q": "A 32-year-old male presents with persistent fever, night sweats, and weight loss. He is HIV-positive, CD4 count 180 cells/µL. Which opportunistic infection is most likely responsible for his symptoms?",
+   "o": [
+    "Tuberculosis",
+    "Pneumocystis jirovecii pneumonia",
+    "Candidiasis",
+    "Toxoplasmosis",
+    "Cryptococcal meningitis"
+   ],
+   "a": 0,
+   "e": "The patient's CD4 count of 180 cells/µL places him at risk for both TB and PCP, but TB is the most common opportunistic infection in this setting and typically presents with constitutional symptoms like fever and weight loss."
+  },
+  {
+   "q": "Which antiretroviral drug class is recommended as first-line therapy for treatment-naive adults in resource-limited settings according to current WHO guidelines?",
+   "o": [
+    "Non-nucleoside reverse transcriptase inhibitors",
+    "Nucleoside reverse transcriptase inhibitors",
+    "Protease inhibitors",
+    "Integrase strand transfer inhibitors",
+    "Entry inhibitors"
+   ],
+   "a": 4,
+   "e": "WHO 2023 guidelines recommend integrase strand transfer inhibitors (dolutegravir) as the preferred first-line regimen due to higher efficacy and better tolerability compared to NNRTIs."
+  },
+  {
+   "q": "A 25-year-old pregnant woman living with HIV presents for antenatal care. Which intervention is most effective in preventing mother-to-child transmission of HIV?",
+   "o": [
+    "Avoidance of breastfeeding",
+    "Zidovudine monotherapy",
+    "Antiretroviral therapy for the mother and infant",
+    "Elective caesarean section",
+    "Formula feeding alone"
+   ],
+   "a": 2,
+   "e": "WHO recommends lifelong antiretroviral therapy for all pregnant and breastfeeding women regardless of CD4 count. Combined maternal and infant ART reduces transmission risk to less than 1%."
+  },
+  {
+   "q": "A patient with advanced HIV infection (CD4 count 80 cells/µL) presents with fever, headache, and altered consciousness. Which diagnosis should be excluded first?",
+   "o": [
+    "Bacterial meningitis",
+    "Tuberculous meningitis",
+    "Cryptococcal meningitis",
+    "Malaria",
+    "Toxoplasmic encephalitis"
+   ],
+   "a": 1,
+   "e": "In this clinical context with low CD4 count, tuberculous meningitis is the most common cause of focal neurological symptoms and must be excluded before initiating empirical therapy."
+  },
+  {
+   "q": "Which clinical condition represents an AIDS-defining illness in a patient with HIV infection?",
+   "o": [
+    "Recurrent upper respiratory tract infections",
+    "Community-acquired pneumonia",
+    "Kaposi sarcoma",
+    "Uncomplicated urinary tract infection",
+    "Herpes zoster without dissemination"
+   ],
+   "a": 2,
+   "e": "Kaposi sarcoma is an AIDS-defining illness indicating disease progression. The other options are common illnesses that can occur in HIV but do not define AIDS."
+  },
+  {
+   "q": "A healthcare worker sustains a needlestick injury from a patient known to be HIV-positive. What is the recommended immediate action?",
+   "o": [
+    "Wait for test results before initiating prophylaxis",
+    "Initiate post-exposure prophylaxis within 72 hours",
+    "Test the source patient only",
+    "Administer hepatitis B immunoglobulin",
+    "No action needed if the injury was superficial"
+   ],
+   "a": 1,
+   "e": "PEP should be started as soon as possible, ideally within hours, and definitely within 72 hours of exposure. Delaying prophylaxis increases the risk of HIV seroconversion."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the two main HIV types, their geographic distribution and pathogenicity.",
+   "marks": 5,
+   "answer": "HIV-1 is the global predominant type, highly pathogenic and dominant in East Africa. HIV-2 is primarily found in West Africa, has lower transmissibility and causes a slower disease progression."
+  },
+  {
+   "q": "List the key diagnostic tests for HIV infection and their roles.",
+   "marks": 5,
+   "answer": "Screening uses ELISA or rapid antibody tests. Positive results are confirmed with Western blot or immunofluorescence. Viral load measures plasma RNA for monitoring. CD4 count assesses immune status. Infant DNA PCR diagnoses HIV in children born to HIV‑positive mothers."
+  },
+  {
+   "q": "Explain the mechanism of action of first‑line antiretroviral drugs.",
+   "marks": 5,
+   "answer": "NRTIs (e.g., tenofovir, lamivudine) are nucleoside analogues that terminate viral DNA chain elongation. NNRTIs (e.g., efavirenz) bind and inhibit reverse transcriptase allosterically. Protease inhibitors block viral protease, preventing maturation of infectious virions."
+  },
+  {
+   "q": "Describe the clinical features and staging of untreated HIV infection.",
+   "marks": 5,
+   "answer": "Acute infection features flu‑like illness with high viremia. Clinical latency may last years. Without treatment, progression to AIDS defines stage 3: CD4 <200 cells/µL, opportunistic infections (e.g., PCP, KS), weight loss >10% and recurrent bacterial infections."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the natural history, transmission routes, and prevention strategies of HIV infection relevant to low‑resource hospital practice.",
+   "marks": 20,
+   "answer": "### Natural History and Transmission (6 marks) HIV infection progresses from acute retroviral syndrome through a long asymptomatic phase to symptomatic HIV and finally AIDS if untreated. Transmission occurs via unprotected sexual contact, blood exposure (including unsafe injections), mother‑to‑child during pregnancy, delivery or breastfeeding, and occupational needlestick injuries. ### Prevention Strategies (6 marks) Key interventions include voluntary medical male circumcision (VMMC), pre‑exposure prophylaxis (PrEP) for high‑risk groups, post‑exposure prophylaxis (PEP) within 72 hours of exposure, and prevention of mother‑to‑child transmission (PMTCT) using antiretrovirals and safe delivery practices. Condom use and harm‑reduction programmes further reduce transmission. ### Clinical Management in Low‑Resource Settings (4 marks) First‑line therapy is a fixed‑dose combination of two NRTIs plus an NNRTI or protease‑sparing regimen. Adherence support, regular CD4 monitoring, viral load testing where available, and co‑infection management (TB, malaria) are essential. Switch to second‑line agents after confirmed virological failure. ### Complications and Outcomes (4 marks) Untreated HIV leads to AIDS‑defining illnesses (e.g., Kaposi sarcoma, cryptococcal meningitis, severe bacterial pneumonia). Immune reconstitution inflammatory syndrome (IRIS) may occur after antiretroviral initiation. With effective ART, life expectancy approaches that of HIV‑negative individuals, but drug resistance and co‑morbidities remain challenges."
+  }
  ],
  "related": [
-  "Influenza",
   "HIV infection",
-  "Hepatitis B",
-  "Dengue fever",
-  "Respiratory syncytial virus",
-  "Rotavirus",
-  "Vaccination strategies",
-  "Infection control in low‑resource settings"
+  "Opportunistic infections",
+  "Antiretroviral therapy",
+  "Tuberculosis",
+  "Sexually transmitted infections",
+  "Viral hepatitis",
+  "Immunisation in HIV",
+  "Post‑exposure prophylaxis"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-24",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-24",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

@@ -1,219 +1,450 @@
 {
  "medical": true,
- "clinicalScope": "Adult patients of all ages presenting with any cardiac arrhythmia in low‑resource East African hospitals, including common electrolyte‑related, infectious, and structural causes.",
- "title": "Cardiac Arrhythmias",
+ "clinicalScope": "Atrial fibrillation in adult patients presenting to low‑resource hospitals in Kenya and East Africa",
+ "title": "Atrial Fibrillation Overview",
  "subject": "Medicine",
- "summary": "Arrhythmias are abnormal heart rhythms that can be harmless or life‑threatening. In East African hospitals they often arise from electrolyte imbalance, infections, or rheumatic heart disease, and clinicians must recognise patterns, treat reversible causes, and decide when urgent cardioversion is needed.",
+ "summary": "Atrial fibrillation is an irregular, often rapid heart rhythm that can cause fatigue, breathlessness, and stroke. In technical terms it is a supraventricular tachyarrhythmia with disorganized atrial electrical activity and loss of effective atrial contraction.",
  "aka": [
-  "Cardiac rhythm disturbances",
-  "Irregular heartbeat"
+  "AFib"
+ ],
+ "glance": [
+  {
+   "a": "Rhythm",
+   "b": "Irregularly irregular ventricular response"
+  },
+  {
+   "a": "Rate",
+   "b": "Often >100 bpm but can be slow with AV‑node disease"
+  },
+  {
+   "a": "Risk",
+   "b": "Rheumatic heart disease, hypertension, HIV, electrolyte disturbance"
+  },
+  {
+   "a": "First‑line",
+   "b": "Rate control with β‑blocker or digoxin, anticoagulation if CHA₂DS₂‑VASc ≥2"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "An arrhythmia is any disturbance of the normal sequence or rate of electrical activation of the heart. In sub‑Saharan Africa, the prevalence of clinically significant arrhythmias is driven by high rates of rheumatic heart disease, malaria‑related myocarditis, and electrolyte disorders from diarrhoeal disease. Exact prevalence numbers are not well‑recorded, but clinicians encounter them daily on ward rounds and in emergency departments.",
+   "h": "Definition and classification",
+   "p": "Atrial fibrillation (AF) is a sustained arrhythmia characterized by chaotic atrial depolarisation and an irregular ventricular response. It is classified by duration and ventricular rate.",
    "b": [
-    "Sinus rhythm: regular 60‑100 bpm, P‑QRS‑T sequence.",
-    "Bradycardia: <60 bpm, may cause dizziness or syncope.",
-    "Tachycardia: >100 bpm, classified by QRS width.",
-    "Common in patients with HIV, sickle‑cell disease, and chronic kidney disease."
+    "Paroxysmal AF terminates spontaneously or with cardioversion within seven days.",
+    "Persistent AF lasts longer than seven days and requires pharmacologic or electrical cardioversion for termination.",
+    "Long‑standing persistent AF persists >12 months despite attempts at rhythm control.",
+    "Rapid ventricular response defined as ventricular rate >100 bpm at rest.",
+    "Controlled ventricular response defined as rate ≤80 bpm at rest, often targeted in low‑resource settings."
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In low‑resource settings the hierarchy of causes differs from high‑income countries. Electrolyte disturbances, especially hypokalaemia (<3.3 mmol/L) and hyperkalaemia (>5.5 mmol/L), are the most frequent triggers. Infectious myocarditis (malaria, TB, HIV) follows, then structural disease from rheumatic valve damage or sickle‑cell cardiomyopathy. Drug‑induced arrhythmias from quinine, herbal stimulants, and anti‑arrhythmic misuse are also common.",
+   "h": "Epidemiology",
+   "p": "AF prevalence rises with age and comorbidities, and is increasingly recognised in East African hospitals where rheumatic heart disease remains common.",
    "b": [
-    "Hypokalaemia, hypomagnesaemia, hyperkalaemia.",
-    "Acute malaria or TB pericarditis with inflammation.",
-    "Rheumatic mitral stenosis or regurgitation causing atrial enlargement.",
-    "Quinine, aminophylline, or unmonitored beta‑blocker use."
+    "In Kenya, hospital‑based studies report AF in 2–4 % of adult admissions, rising to >10 % in cardiac wards.",
+    "Rheumatic mitral stenosis accounts for up to 30 % of AF cases in rural East Africa.",
+    "Hypertension prevalence of 25 % in adults contributes to AF burden, especially in patients over 60 years.",
+    "HIV infection doubles the odds of AF due to myocarditis and autonomic dysfunction.",
+    "Electrolyte disturbances from diarrhoeal disease are frequent precipitants of new‑onset AF in low‑resource settings."
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Normal impulse generation originates in the sino‑atrial (SA) node, spreads through atria, reaches the atrioventricular (AV) node, then travels via the His‑Purkinje system. Arrhythmias arise when any of these steps is altered: automaticity (enhanced or suppressed pacemaker activity), triggered activity (after‑depolarisations), or re‑entry circuits (dual pathways). Electrolyte shifts change resting membrane potential, making cells more or less excitable; inflammation remodels tissue, creating scar that favours re‑entry.",
+   "h": "Aetiology and risk factors",
+   "p": "AF arises from structural, electrical, and autonomic triggers that destabilise atrial conduction and promote re‑entry circuits.",
    "b": [
-    "In hypokalaemia, increased resting negativity speeds depolarisation → ectopic beats.",
-    "Hyperkalaemia reduces the gradient, slowing conduction and widening QRS.",
-    "Myocardial inflammation creates heterogeneous refractory periods → re‑entry.",
-    "Structural dilation stretches atrial tissue, promoting atrial fibrillation."
+    "Rheumatic mitral valve disease creates left atrial enlargement, fostering re‑entrant circuits.",
+    "Uncontrolled hypertension leads to left ventricular hypertrophy and atrial stretch, increasing AF risk.",
+    "Chronic lung disease and hypoxia cause right atrial pressure overload, precipitating AF.",
+    "Electrolyte imbalances, especially hypokalaemia (<3.3 mmol/L) and hypomagnesaemia, lower atrial refractory periods.",
+    "Alcohol bingeing (holiday heart) can trigger acute AF episodes in otherwise healthy adults."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or report palpitations, dizziness, syncope, dyspnoea, or chest discomfort. In unstable arrhythmias, signs of poor perfusion appear: hypotension (SBP <90 mmHg), altered mental status, cold clammy skin, or acute heart failure with crackles. In severe hyperkalaemia, peaked T waves, widened QRS and possible ventricular fibrillation occur.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Structural remodeling, triggered activity, and autonomic imbalance interact to produce disordered atrial depolarisation and an irregular ventricular rhythm.",
    "b": [
-    "Palpitations: awareness of irregular beats, often described as ‘fluttering’.",
-    "Syncope/presyncope: sudden cerebral hypoperfusion.",
-    "Dyspnoea: due to reduced cardiac output or pulmonary congestion.",
-    "Chest pain: especially with ischaemic tachyarrhythmias."
+    "Left atrial dilation stretches atrial myocytes, shortening refractory periods and enabling multiple wavelets.",
+    "Fibrotic scar tissue from rheumatic inflammation creates conduction block zones, promoting re‑entry.",
+    "Elevated catecholamines during infection increase automaticity, generating ectopic atrial foci.",
+    "Hypokalaemia reduces membrane stability, allowing premature atrial depolarisations that coalesce into fibrillation.",
+    "Irregular atrial impulses reach the AV node variably, producing an irregularly irregular QRS pattern on ECG and variable pulse pressure."
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "Ask about onset, triggers (vomiting, diuretics, malaria treatment), associated symptoms, past cardiac disease, medication and herbal use, and family history of sudden death. Examine pulse (rate, regularity, character), blood pressure, signs of heart failure, and look for peripheral oedema or jugular venous distension. In low‑resource settings, a simple 12‑lead ECG may be unavailable; a handheld single‑lead device can still reveal rhythm.",
+   "h": "Pathology and organ changes",
+   "p": "Arrhythmias result from electrical instability of the myocardium, often secondary to structural heart disease or systemic illness. Gross pathology may show scar tissue, fibrosis, or chamber dilation; microscopic findings reveal inflammatory infiltrates, myocyte degeneration, or conduction system fibrosis.",
    "b": [
-    "Check for irregularly irregular pulse → atrial fibrillation.",
-    "Measure blood pressure; hypotension suggests instability.",
-    "Listen for lung crackles indicating pulmonary congestion.",
-    "Inspect for peripheral oedema or hepatomegaly."
+    "Fibrosis or scar in the myocardium disrupts electrical pathways",
+    "Inflammatory infiltrates in viral myocarditis affect conduction",
+    "Myocyte degeneration and necrosis alter impulse generation",
+    "Fibrosis of the conduction system (bundle branches) causes blocks",
+    "Chamber dilation stretches tissue and slows conduction velocity",
+    "Electrolyte disturbances (K+, Ca2+, Mg2+) alter resting membrane potential"
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Distinguish true arrhythmia from mimics such as premature beats, artefact on ECG, or metabolic tremor. Consider non‑cardiac causes of palpitations (anxiety, hyperthyroidism). In patients with fever and malaria, differentiate malaria‑induced tachycardia from arrhythmia. Structural heart disease may produce murmurs that mimic arrhythmia‑related symptoms.",
+   "h": "Clinical features",
+   "p": "Patients may be asymptomatic or present with palpitations, syncope, or hemodynamic collapse. Findings depend on heart rate, rhythm, and ventricular function. In low-resource settings, look for signs of underlying cardiac disease.",
    "b": [
-    "Premature atrial/ventricular contractions – benign if isolated.",
-    "ECG artefact – check leads and repeat tracing.",
-    "Anxiety‑related tachycardia – resolves with reassurance.",
-    "Hyperthyroidism – check thyroid function if persistent tachycardia."
+    "Palpitations: awareness of irregular or rapid heartbeat",
+    "Syncope: sudden loss of consciousness from low cerebral perfusion",
+    "Dyspnea: breathlessness from heart failure or rapid rates",
+    "Hypotension: low blood pressure from poor cardiac output",
+    "Jugular venous distension: raised central venous pressure",
+    "Peripheral edema: fluid retention from right heart failure"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Elicit symptoms, triggers, and past cardiac or infectious history. Examination focuses on heart rate, rhythm, and signs of cardiac failure or systemic illness. A systematic approach avoids missing reversible causes.",
+   "b": [
+    "Ask about palpitations, syncope, chest pain, or shortness of breath",
+    "Review prior rheumatic fever, HIV, or antiretroviral therapy",
+    "Check for goitre or signs of thyrotoxicosis",
+    "Examine for ankle swelling, hepatomegaly, or basal crepitations",
+    "Feel for a collapsing pulse or sustained heave",
+    "Listen for extra heart sounds (S3, S4) or murmurs"
    ]
   },
   {
    "h": "Investigations and how to read them",
-   "p": "Electrocardiogram (ECG) remains the cornerstone. When a 12‑lead ECG is unavailable, a portable single‑lead device can identify rate, regularity, and QRS width. Basic labs (electrolytes, renal function, malaria rapid test) guide reversible causes. If troponin is not available, clinical assessment for chest pain and ECG changes substitutes.",
+   "p": "Electrocardiography is the cornerstone of arrhythmia diagnosis. Supplementary tests identify underlying causes and assess severity. Interpretation requires correlation with clinical context.",
    "b": [
-    "If ECG unavailable, use pulse palpation and clinical instability to decide on urgent cardioversion."
+    "ECG: rate regularity, QRS width, and P-wave presence define the pattern",
+    "Low potassium below 3.3 mmol/L or high calcium above 2.6 mmol/L may precipitate arrhythmias; correct before cardioversion",
+    "Rises with myocardial injury; supports diagnosis of acute coronary syndrome as arrhythmia trigger",
+    "Assesses ventricular function, chamber size, and valvular disease; guides need for anticoagulation or rate control",
+    "Shows cardiomegaly, pulmonary congestion, or pleural effusion; excludes alternative diagnoses",
+    "Captures intermittent arrhythmias; correlates symptoms with rhythm over 24-48 hours"
    ],
    "t": [
     {
-     "a": "12‑lead ECG",
-     "b": "What is the rhythm and QRS width? – Determines narrow vs wide complex, guides therapy."
+     "a": "ECG: rhythm and morphology",
+     "b": "Identifies the arrhythmia type; rate regularity, QRS width, and P-wave presence define the pattern"
     },
     {
-     "a": "Serum potassium",
-     "b": "Is potassium low enough to cause arrhythmia? – Guides replacement."
+     "a": "Serum electrolytes (K+, Na+, Ca2+, Mg2+)",
+     "b": "Low potassium below 3.3 mmol/L or high calcium above 2.6 mmol/L may precipitate arrhythmias; correct before cardioversion"
     },
     {
-     "a": "Serum magnesium",
-     "b": "Is hypomagnesaemia contributing? – Important for torsades de pointes."
+     "a": "Troponin or CK-MB",
+     "b": "Rises with myocardial injury; supports diagnosis of acute coronary syndrome as arrhythmia trigger"
     },
     {
-     "a": "Malaria rapid diagnostic test",
-     "b": "Is malaria infection present? – Treatable trigger of arrhythmia."
+     "a": "Echocardiography",
+     "b": "Assesses ventricular function, chamber size, and valvular disease; guides need for anticoagulation or rate control"
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows cardiomegaly, pulmonary congestion, or pleural effusion; excludes alternative diagnoses"
+    },
+    {
+     "a": "Holter monitoring or event recorder",
+     "b": "Captures intermittent arrhythmias; correlates symptoms with rhythm over 24-48 hours"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Arrhythmias are classified by haemodynamic impact. Stable: normal BP, no chest pain, no syncope. Unstable: hypotension (SBP <90 mmHg), altered mental status, acute heart failure, or chest pain. Life‑threatening: pulseless ventricular tachycardia/fibrillation or asystole. This staging directs immediate management (observation vs synchronized cardioversion vs advanced cardiac life support).",
+   "h": "Differential diagnosis",
+   "p": "Arrhythmias are abnormal heart rhythms ranging from benign to life-threatening. In low-resource settings, common causes include electrolyte imbalances, infections, and structural heart disease. Clinicians must distinguish between stable rhythms requiring observation and unstable rhythms needing urgent intervention.",
    "b": [
-    "Stable – monitor, treat reversible cause, consider pharmacologic rate control.",
-    "Unstable – immediate synchronized cardioversion, IV fluids, oxygen.",
-    "Life‑threatening – defibrillation, ACLS algorithm.",
-    "Use bedside assessment; do not wait for lab results in unstable patients."
+    "Sinus tachycardia: rate >100 bpm, regular, often due to pain, fever, or hypovolaemia.",
+    "Atrial fibrillation: irregularly irregular rhythm, absent P waves, high stroke risk if untreated.",
+    "Atrial flutter: regular rapid atrial rate, sawtooth flutter waves on ECG.",
+    "Ventricular tachycardia: wide QRS >120 ms, regular, may degenerate to arrest.",
+    "Heart block: PR or QRS prolongation, may cause syncope or bradycardia.",
+    "Supraventricular tachycardia: narrow QRS, regular rapid rate, often paroxysmal."
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑existing severe anaemia, HIV‑related cardiomyopathy, or chronic kidney disease can mask or worsen arrhythmia presentation. Herbal medicines containing ephedrine may precipitate tachyarrhythmias. In malaria, quinine can cause QT prolongation, increasing torsades risk. Low oxygen saturation (SpO2 <92 %) and poor respiratory effort are red flags that may be misattributed to pneumonia rather than arrhythmia‑induced heart failure.",
+   "h": "Severity and staging",
+   "p": "Severity is determined by hemodynamic stability, symptom burden, and ECG findings. Unstable arrhythmias compromise perfusion and require immediate stabilization. Staging guides the urgency of cardioversion or antiarrhythmic therapy.",
    "b": [
-    "Severe anaemia → high-output state, may precipitate atrial fibrillation.",
-    "Quinine therapy → QT prolongation, monitor for torsades.",
-    "Herbal stimulants → sympathetic surge, tachycardia.",
-    "HIV myocarditis → diffuse ventricular dysfunction, predisposes to ventricular tachycardia."
+    "Hemodynamically unstable: hypotension, altered consciousness, or acute heart failure.",
+    "Stable but symptomatic: palpitations, dyspnoea, or chest discomfort at rest.",
+    "Asymptomatic: found incidentally or during routine screening.",
+    "New-onset: within 24 hours of presentation, warrants exclusion of acute ischemia.",
+    "Recurrent: repeated episodes, suggests structural heart disease or electrolyte disorder.",
+    "Fibrillation/flutter with rapid ventricular rate: rate >150 bpm may cause tachycardia-induced cardiomyopathy."
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "1️⃣ Stabilise: oxygen, IV access, cardiac monitoring. 2️⃣ Treat reversible causes: replace K+ if <3.3 mmol/L, give calcium gluconate for hyperkalaemia, correct hypomagnesaemia. 3️⃣ If unstable narrow‑complex SVT → vagal manoeuvres, then adenosine (if available). 4️⃣ Unstable wide‑complex VT → synchronized cardioversion (200 J) or amiodarone infusion. 5️⃣ Stable atrial fibrillation → rate control with beta‑blocker (avoid in asthma) or non‑DHP calcium channel blocker; anticoagulate if CHA₂DS₂‑VASc ≥2. 6️⃣ Long‑term: beta‑blockers for rate control, consider rhythm control (e.g., amiodarone) if symptomatic, and address underlying disease (e.g., rheumatic valve surgery).",
+   "p": "Management follows a structured ABCDE approach. First, assess and stabilize airway, breathing, and circulation. Identify and treat reversible causes such as electrolyte abnormalities or infection. Then decide on rate or rhythm control based on stability and underlying heart disease.",
    "b": [
-    "Do not give beta‑blockers to a patient with acute severe asthma.",
-    "If adenosine unavailable, use rapid IV verapamil for SVT if no heart failure.",
-    "In hyperkalaemia with ECG changes, give calcium gluconate, insulin/glucose, and consider dialysis if renal failure."
+    "ABCDE assessment: ensure perfusion and oxygenation before specific therapy.",
+    "Correct reversible causes: replace potassium/magnesium, treat anaemia or infection.",
+    "Rate control: first-line beta-blocker or calcium-channel blocker if stable.",
+    "Rhythm control: electrical cardioversion for unstable; drugs for stable with contraindications to cardioversion.",
+    "Anticoagulation: assess stroke risk (CHA2DS2-VASc) before cardioversion or in atrial fibrillation.",
+    "Follow-up: arrange cardiology review for recurrent or refractory arrhythmias."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs for arrhythmia management target ion channels or autonomic tone. Choice depends on the arrhythmia type, patient stability, and comorbidities. Monitoring is essential to detect adverse effects and guide therapy adjustments.",
+   "b": [
+    "Beta-blockers (e.g., metoprolol): block beta-1 receptors, reduce AV nodal conduction, half-life 3-7 hours, monitor bradycardia and hypotension.",
+    "Digoxin: inhibits Na/K-ATPase, increases intracellular calcium, long half-life 36-48 hours, monitor digoxin level and renal function.",
+    "Amiodarone: class III antiarrhythmic, prolongs repolarization, extensive hepatic metabolism, half-life weeks, monitor thyroid, liver, and pulmonary toxicity.",
+    "Magnesium sulfate: stabilizes myocardial membrane, replaces deficits in torsades de pointes, half-life 2-4 hours, monitor renal function.",
+    "Procainamide: class Ia antiarrhythmic, blocks sodium channels, long half-life, monitor QRS prolongation and lupus-like syndrome.",
+    "Adenosine: short-acting AV nodal blocker, half-life seconds, used for SVT diagnosis and acute conversion, transient flushing."
    ]
   },
   {
    "h": "Complications and red flags",
-   "p": "Potential complications include stroke from atrial fibrillation, heart failure from persistent tachycardia, myocardial ischaemia, and sudden cardiac death from ventricular fibrillation. Red‑flag signs demanding urgent escalation are hypotension (SBP <90 mmHg), altered consciousness, chest pain suggestive of MI, and wide QRS with peaked T waves indicating severe hyperkalaemia.",
+   "p": "Arrhythmias may cause hemodynamic collapse, stroke, or sudden cardiac death. Red flags include chest pain, syncope, shortness of breath, and new ECG changes.",
    "b": [
-    "Stroke risk – assess CHA₂DS₂‑VASc, start anticoagulation.",
-    "Tachycardia‑induced cardiomyopathy – consider rate control early.",
-    "Ventricular fibrillation – immediate defibrillation.",
-    "Severe hyperkalaemia – peaked T waves, QRS >120 ms, treat urgently."
+    "Rapid ventricular rates can cause myocardial ischemia and heart failure",
+    "Atrial fibrillation increases stroke risk due to thrombus formation",
+    "Prolonged QT interval predisposes to torsades de pointes",
+    "Hemodynamic instability warrants immediate cardioversion or stabilization",
+    "Cardiac arrest may occur without warning in high-risk patients",
+    "Underlying structural heart disease worsens prognosis significantly"
    ]
   },
   {
    "h": "Special groups",
-   "p": "Pregnant women: avoid class IA and IC anti‑arrhythmics; use digoxin cautiously. Children with sickle‑cell disease: monitor for iron overload‑related cardiomyopathy. HIV patients on protease inhibitors may have drug‑drug interactions with amiodarone. In patients with chronic kidney disease, dose‑adjust electrolytes and avoid nephrotoxic anti‑arrhythmics.",
+   "p": "Management must be adjusted for physiological changes and comorbidities. Drug choices and monitoring differ across these populations.",
    "b": [
-    "Pregnancy – prefer beta‑blockers (metoprolol) or digoxin; avoid amiodarone if possible.",
-    "Sickle‑cell – watch for high‑output failure, treat with hydroxyurea to reduce crises.",
-    "HIV on protease inhibitors – monitor for QT prolongation with quinidine.",
-    "CKD – limit IV potassium, use dialysis for refractory hyperkalaemia."
+    "Pregnancy: arrhythmias may worsen; some drugs are teratogenic and must be avoided",
+    "Breastfeeding: drug transfer into milk requires careful selection of safe agents",
+    "Newborns and children: dosing is weight-based; arrhythmias may indicate congenital heart disease",
+    "Older people: increased sensitivity to antiarrhythmics and higher fall risk",
+    "Kidney disease: drug accumulation necessitates dose reduction and therapeutic drug monitoring",
+    "Liver disease: impaired metabolism alters drug levels and increases toxicity risk"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Prognosis depends on underlying cause and rhythm stability. Reversible electrolyte‑driven arrhythmias have excellent outcomes with correction. Structural disease (rheumatic valve disease) carries higher long‑term risk of atrial fibrillation and stroke. Follow‑up includes repeat ECG, electrolyte monitoring, and echocardiography when available. Prevention focuses on treating malaria promptly, ensuring safe diuretic use, and educating patients about herbal supplement risks.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term strategies focus on reducing recurrence, preventing complications, and improving quality of life. Adherence and regular review are essential.",
    "b": [
-    "Re‑check electrolytes 6‑12 h after replacement.",
-    "Annual ECG for patients with rheumatic heart disease.",
-    "Educate on avoiding quinine without supervision.",
-    "Vaccinate against influenza and pneumococcus to reduce cardiac stress."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "In malaria endemic areas, a normal ECG may be falsely reassuring if the patient is in early myocarditis; repeat after 24 h if symptoms persist. Serum potassium measured by point‑of‑care devices can be inaccurate at extreme values; confirm with laboratory assay before giving large potassium doses. Hyperthyroidism can cause sinus tachycardia that mimics arrhythmia; a simple TSH test clarifies the cause.",
-   "b": [
-    "Point‑of‑care K+ <3.0 mmol/L may be artefact; repeat lab test.",
-    "ECG artefact from loose leads can mimic atrial fibrillation.",
-    "Malaria rapid test negative does not exclude myocarditis.",
-    "Thyroid storm can present with tachyarrhythmia; check TSH."
+    "Primary prevention: treat underlying causes such as rheumatic fever and control hypertension",
+    "Secondary prevention: long-term antiarrhythmics after first event and lifestyle modification",
+    "Tertiary prevention: implantable devices for secondary prevention of sudden death",
+    "Vaccination: influenza and pneumococcal vaccines reduce arrhythmia triggers",
+    "Screening: baseline ECG and risk stratification in high-risk groups annually",
+    "Prognosis: depends on cause; idiopathic cases often well-controlled with medication"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Chest pain with new arrhythmia",
-  "Hypotension (SBP <90 mmHg) while arrhythmic",
-  "Altered consciousness or seizures",
-  "Severe dyspnoea with wheeze or crackles",
-  "Wide QRS with peaked T waves (hyperkalaemia)"
+  "New or worsening chest pain",
+  "Severe shortness of breath at rest",
+  "Fainting or near-fainting",
+  "Rapid irregular pulse with low blood pressure",
+  "Sudden collapse"
  ],
  "faq": [
   {
-   "q": "Why is potassium replacement done before giving insulin in DKA?",
-   "a": "Insulin drives potassium into cells; if K+ is already <3.3 mmol/L, insulin can cause dangerous hypokalaemia and precipitate ventricular arrhythmias."
+   "q": "Can arrhythmias be cured in resource-limited settings?",
+   "a": "Many are controlled by treating the underlying cause (e.g., infection, electrolyte imbalance) or with rate-control drugs; some require specialist referral for device therapy."
   },
   {
-   "q": "Can a single‑lead ECG detect ventricular tachycardia?",
-   "a": "It can show a regular wide‑complex tachycardia, suggesting VT, but a 12‑lead is preferred for morphology; in low‑resource settings, treat as VT if the patient is unstable."
+   "q": "Why is amiodarone often avoided as a first-line drug in East African hospitals?",
+   "a": "It requires prolonged ECG monitoring, has serious pulmonary and thyroid side effects, and is often unavailable; rate-control with beta-blockers or digoxin is preferred when appropriate."
   },
   {
-   "q": "When should adenosine be avoided?",
-   "a": "In patients with severe asthma, COPD, or known AV block because it can cause bronchospasm and transient heart block."
+   "q": "How should a clinician tell the difference between atrial fibrillation and atrial flutter on the ward?",
+   "a": "Atrial fibrillation has an irregularly irregular rhythm with no visible P waves; atrial flutter typically shows a'saw-tooth' pattern of flutter waves and a regular ventricular rate, often 2:1 or 4:1 conduction."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with rheumatic mitral stenosis presents with irregular pulse and dyspnoea; ECG shows irregularly irregular rhythm. What is the most appropriate next step? — Identify atrial fibrillation, assess haemodynamic stability, and start rate control with a beta‑blocker (if no asthma) and anticoagulation if CHA₂DS₂‑VASc ≥2.",
-  "A patient on quinine for severe malaria develops a wide‑complex tachycardia and peaked T waves. What electrolyte abnormality should you suspect and how do you treat it? — Hyperkalaemia; give IV calcium gluconate, insulin with glucose, and consider dialysis if renal failure.",
-  "In a child with sickle‑cell disease, you note a regular tachycardia of 130 bpm without fever. Which reversible cause is most likely and what is the first investigation? — High‑output state from anaemia; obtain haemoglobin level and consider transfusion.",
-  "A pregnant woman in her second trimester presents with SVT at 210 bpm, stable vitals. Which drug is preferred for acute conversion? — Vagal manoeuvres first; if ineffective, use adenosine (safe in pregnancy) rather than beta‑blockers or calcium channel blockers.",
-  "You have only a handheld single‑lead ECG and the patient is hypotensive with a regular wide‑complex tachycardia. What is your immediate management? — Treat as unstable ventricular tachycardia: synchronized cardioversion (200 J) while preparing for advanced cardiac life support.",
-  "A patient with HIV on protease inhibitors develops torsades de pointes. Which medication likely contributed and what is the antidote? — Quinidine or other class IA agents; give IV magnesium sulfate and discontinue the offending drug.",
-  "Explain why beta‑blockers are avoided in acute asthma when managing SVT. — They block β2 receptors causing bronchoconstriction, worsening asthma; use vagal manoeuvres or adenosine instead.",
-  "What is the CHA₂DS₂‑VASc score threshold for anticoagulation in atrial fibrillation in this setting? — Score ≥2 warrants anticoagulation; use warfarin if NOACs unavailable.",
-  "During a malaria outbreak, a patient presents with palpitations and a normal ECG. Which condition should still be considered and why? — Early malaria‑related myocarditis may not yet show ECG changes; monitor and repeat ECG after 24 h while treating malaria."
+  "What is the immediate next step if a patient develops a wide-complex tachycardia with a pulse? — Administer synchronized cardioversion if unstable; if stable, obtain a 12-lead ECG to identify the rhythm and consider antiarrhythmic drug therapy after ruling out reversible causes.",
+  "How does digoxin differ from beta-blockavers in controlling ventricular rate in atrial fibrillation? — Digoxin slows AV nodal conduction primarily through parasympathetic enhancement and is useful at rest; beta-blockers reduce sympathetic tone and are preferred if the patient has concomitant hypertension or ischemia.",
+  "Why is intravenous amiodarone reserved for refractory arrhythmias in low-resource settings? — It has a long half-life, risks pulmonary toxicity and thyroid dysfunction, and requires continuous cardiac monitoring which is often unavailable outside intensive care units.",
+  "What ECG finding reliably distinguishes ventricular tachycardia from supraventricular tachycardia with aberrancy? — Capture beats or fusion beats on the ECG; if present, the rhythm is almost certainly ventricular in origin.",
+  "In a patient with known rheumatic heart disease who presents with palpitations, what is the most common underlying arrhythmia and why does it increase stroke risk? — Atrial fibrillation is most common; stasis of blood in the dilated left atrium promotes thrombus formation, necessitating anticoagulation if feasible.",
+  "How should a clinician manage a stable patient with new-onset atrial fibrillation and a rapid ventricular rate in a setting without continuous ECG monitoring? — Control the rate with oral beta-blockers or digoxin, obtain urgent echocardiography to assess valve function, and counsel on anticoagulation based on stroke risk scores.",
+  "What clinical sign differentiates hypokalemia-induced arrhythmias from those caused by hyperkalemia? — Hypokalemia often manifests with U waves on the ECG and predisposes to torsades de pointes; hyperkalemia typically widens the QRS complex and may cause peaked T waves.",
+  "Why is aspirin often co-prescribed with anticoagulants in patients with atrial fibrillation and a mechanical heart valve? — Aspirin adds antiplatelet effect to reduce thrombus formation on the valve surface, but bleeding risk must be carefully weighed against stroke prevention benefits.",
+  "How does one interpret a QRS duration of 140 ms on a 12-lead ECG in a patient with palpitations? — This indicates a wide-complex tachycardia; the clinician must differentiate ventricular tachycardia from supraventricular tachycardia with bundle branch block using clinical criteria and ECG features.",
+  "What precaution is essential when using antiarrhythmic drugs in patients with concomitant heart failure? — Many class I and III agents can worsen heart failure or precipitate torsades de pointes; baseline and serial ECG monitoring and ejection fraction assessment are mandatory before initiation."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old man with rheumatic heart disease presents with palpitations and a heart rate of 140 bpm. ECG shows a regular narrow-complex tachycardia with no visible P waves. What is the most likely diagnosis?",
+   "o": [
+    "Atrial fibrillation",
+    "Atrial flutter",
+    "Sinus tachycardia",
+    "Ventricular tachycardia",
+    "AV nodal re-entry tachycardia"
+   ],
+   "a": 4,
+   "e": "AV nodal re-entry tachycardia (AVNRT) is the most common regular narrow-complex tachycardia. It presents with sudden onset of palpitations and a heart rate typically 150-250 bpm. Atrial fibrillation has irregularly irregular rhythm. Atrial flutter typically has a sawtooth pattern. Sinus tachycardia has visible P waves. Ventricular tachycardia has wide QRS."
+  },
+  {
+   "q": "A 25-year-old woman with known rheumatic heart disease develops sudden shortness of breath and chest pain. She is tachycardic with a heart rate of 110 bpm. ECG shows new atrial fibrillation. What is the most important immediate management step?",
+   "o": [
+    "Immediate electrical cardioversion",
+    "Administer intravenous metoprolol",
+    "Obtain a chest X-ray",
+    "Start oral anticoagulation",
+    "Administer intravenous digoxin"
+   ],
+   "a": 0,
+   "e": "In a patient with rheumatic heart disease presenting with new-onset atrial fibrillation and hemodynamic instability or recent onset (<48 hours), immediate electrical cardioversion is indicated. Anticoagulation is required if atrial fibrillation duration is >48 hours or unknown, but cardioversion takes priority in acute settings. Beta-blockers are for rate control in stable patients."
+  },
+  {
+   "q": "A 45-year-old man with HIV presents with palpitations and dizziness. ECG shows a regular wide-complex tachycardia at 180 bpm. He is hemodynamically stable. What is the appropriate initial management?",
+   "o": [
+    "Immediate synchronized cardioversion",
+    "Intravenous amiodarone",
+    "Intravenous magnesium sulfate",
+    "Observation only",
+    "Intravenous adenosine"
+   ],
+   "a": 1,
+   "e": "For stable patients with wide-complex tachycardia, antiarrhythmic drugs are preferred over immediate cardioversion. Intravenous amiodarone is the recommended first-line agent. Adenosine is contraindicated in wide-complex tachycardia as it may convert to ventricular fibrillation. Magnesium is specific for torsades de pointes."
+  },
+  {
+   "q": "A 50-year-old man presents with palpitations and is found to have a heart rate of 55 bpm on ECG. He reports occasional dizziness but no syncope. He is currently taking medication for a chronic condition. Which of the following is the most likely cause?",
+   "o": [
+    "Sick sinus syndrome",
+    "Hyperkalemia",
+    "Beta-blocker effect",
+    "First-degree heart block",
+    "Normal variant"
+   ],
+   "a": 2,
+   "e": "Beta-blockers reduce heart rate by blocking sympathetic effects on the SA node. In a patient on beta-blocker therapy with a heart rate of 55 bpm and symptoms of dizziness, the medication effect is the most likely cause. Sick sinus syndrome typically presents with alternating bradycardia and tachycardia. Hyperkalemia typically causes peaked T waves and wide QRS."
+  },
+  {
+   "q": "A 40-year-old man with known rheumatic heart disease presents with worsening shortness of breath and orthopnea. He has an irregularly rapid pulse. ECG shows atrial fibrillation with a ventricular rate of 150 bpm. What is the most appropriate rate control strategy?",
+   "o": [
+    "Intravenous metoprolol or esmolol",
+    "Intravenous digoxin loading dose",
+    "Immediate electrical cardioversion",
+    "Oral verapamil",
+    "Intravenous amiodarone for rate control"
+   ],
+   "a": 0,
+   "e": "Beta-blockers (intravenous metoprolol or esmolol) are the first-line agents for rate control in atrial fibrillation with rapid ventricular response, especially in patients with structural heart disease such as rheumatic heart disease. Digoxin is less effective as first-line and takes longer to work. Verapamil is relatively contraindicated in patients with reduced ejection fraction. Amiodarone is primarily for rhythm control, not rate control."
+  },
+  {
+   "q": "A 58‑year‑old man with rheumatic mitral stenosis presents with sudden palpitations, irregular pulse 150/min, narrow QRS. What is the first‑line acute treatment?",
+   "o": [
+    "Immediate IV amiodarone",
+    "Immediate synchronized cardioversion",
+    "IV metoprolol bolus",
+    "IV digoxin loading",
+    "Oral flecainide"
+   ],
+   "a": 1,
+   "e": "Synchronized cardioversion is recommended for unstable atrial fibrillation with rapid ventricular response. Amiodarone, metoprolol, digoxin are slower; flecainide is contraindicated in structural heart disease."
+  },
+  {
+   "q": "A 32‑year‑old woman with HIV on antiretrovirals develops QT prolongation and torsades after starting a macrolide. Which drug should be avoided in this setting?",
+   "o": [
+    "Azithromycin",
+    "Ceftriaxone",
+    "Gentamicin",
+    "Levofloxacin",
+    "Rifampicin"
+   ],
+   "a": 0,
+   "e": "Azithromycin can prolong QT and precipitate torsades, especially with other QT‑prolonging agents. Ceftriaxone and gentamicin do not affect QT; levofloxacin also prolongs QT but is less commonly used with macrolides; rifampicin has no QT effect."
+  },
+  {
+   "q": "A 45‑year‑old farmer with severe hypokalemia (2.8 mmol/L) presents with ventricular ectopy. Which step is essential before giving IV insulin for hyperglycaemia?",
+   "o": [
+    "Give calcium gluconate",
+    "Give potassium replacement",
+    "Give magnesium sulfate",
+    "Give atropine",
+    "Give furosemide"
+   ],
+   "a": 1,
+   "e": "Potassium below 3.3 mmol/L must be corrected before insulin because insulin drives potassium intracellularly, risking fatal arrhythmia. Calcium, magnesium, atropine, and diuretics are not first steps."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with acute decompensated heart failure and new‑onset atrial flutter is haemodynamically unstable. What is the most appropriate immediate action?",
+   "o": [
+    "IV digoxin loading",
+    "IV diltiazem infusion",
+    "Immediate synchronized cardioversion",
+    "Oral beta‑blocker trial",
+    "Observation for spontaneous conversion"
+   ],
+   "a": 2,
+   "e": "Hemodynamic instability mandates immediate synchronized cardioversion. Digoxin and diltiazem act slowly; beta‑blockers may worsen hypotension; observation is unsafe."
+  },
+  {
+   "q": "A 70‑year‑old man with chronic kidney disease stage 4 develops bradycardia (45/min) after starting a rate‑controlling drug for atrial fibrillation. Which agent is most likely responsible?",
+   "o": [
+    "Metoprolol",
+    "Diltiazem",
+    "Amiodarone",
+    "Digoxin",
+    "Sotalol"
+   ],
+   "a": 3,
+   "e": "Digoxin clearance is reduced in CKD, leading to toxicity and bradycardia. Metoprolol and diltiazem can cause bradycardia but are less dependent on renal excretion; amiodarone and sotalol have other toxicity profiles."
+  },
+  {
+   "q": "A 22‑year‑old male with sickle‑cell disease presents with sudden chest pain and a wide‑complex tachycardia at 180/min. Which diagnosis is most likely?",
+   "o": [
+    "Ventricular tachycardia secondary to myocardial infarction",
+    "Supraventricular tachycardia with aberrancy",
+    "Atrial fibrillation with rapid ventricular response",
+    "Torsades de pointes due to hypomagnesemia",
+    "Atrial flutter with 2:1 block"
+   ],
+   "a": 0,
+   "e": "Wide‑complex tachycardia in sickle‑cell disease often reflects ventricular tachycardia from myocardial ischemia due to vaso‑occlusion. SVT with aberrancy is possible but less common; torsades requires prolonged QT; atrial flutter/fibrillation produce narrow QRS unless pre‑existing bundle block."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define sinus rhythm and list two common causes of arrhythmia in East African hospitals.",
+   "marks": 5,
+   "answer": "Sinus rhythm is a regular rhythm with a rate of 60-100 bpm and a normal P-QRS-T sequence. In East African hospitals, arrhythmias commonly arise from electrolyte imbalances (e.g., hypokalemia, hypomagnesemia), infections (e.g., HIV, malaria), or underlying rheumatic heart disease."
+  },
+  {
+   "q": "Describe the mechanism and features of atrial fibrillation in a resource-limited setting.",
+   "marks": 5,
+   "answer": "Atrial fibrillation is an irregularly irregular rhythm with no visible P waves and an irregularly irregular ventricular rate. It often presents with palpitations, shortness of breath, or syncope. In resource-limited settings, it is frequently associated with rheumatic heart disease, hypertension, or thyrotoxicosis, and may cause tachycardia-induced cardiomyopathy if untreated."
+  },
+  {
+   "q": "Outline the initial investigation and management of a patient with suspected ventricular tachycardia.",
+   "marks": 5,
+   "answer": "Initial investigation includes a 12-lead ECG to confirm wide-complex tachycardia and bedside echocardiography to assess cardiac structure and function. Immediate management follows ACLS protocols: assess stability, perform synchronized cardioversion if unstable, or administer amiodarone if stable, while identifying and correcting reversible causes such as electrolyte imbalances."
+  },
+  {
+   "q": "Explain the role of electrolyte disturbances in precipitating arrhythmias and how to manage them in low-resource settings.",
+   "marks": 5,
+   "answer": "Electrolyte disturbances, particularly hypokalemia and hypomagnesemia, increase cardiac automaticity and trigger arrhythmias. Management involves correcting the imbalance with oral or intravenous supplements, monitoring ECG changes, and addressing underlying causes such as diuretic use, malnutrition, or gastrointestinal losses."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Arrhythmias: causes, mechanism, features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "Classification and Causes: Arrhythmias are classified by heart rate (bradycardia <60 bpm, tachycardia >100 bpm) and QRS width (narrow vs wide). In East African hospitals, common causes include electrolyte imbalances (hypokalemia, hypomagnesemia), infections (HIV, malaria, dengue), rheumatic heart disease, congenital heart disease, and medications (antimalarials, antibiotics). Mechanism: Arrhythmias result from altered automaticity, re-entry circuits, or triggered activity due to abnormal impulse formation or conduction. Features: Patients may be asymptomatic or present with palpitations, dizziness, syncope, dyspnea, or hemodynamic instability. Signs include pulse deficit, cannon A waves, or jugular venous distension. Investigations: 12-lead ECG is essential for rhythm identification and QRS classification. Bedside echocardiography assesses structural heart disease and ejection fraction. Holter monitoring or event records may be used for intermittent arrhythmias. Management: Treatment is directed at the underlying cause and rhythm control. Stable tachyarrhythmias may be treated with rate-control agents (beta-blockers, calcium channel blockers) or antiarrhythmics (amiodarone). Unstable patients require immediate synchronized cardioversion. In resource-limited settings, correcting electrolyte abnormalities is priority. Complications: Untreated arrhythmias can lead to thromboembolism (especially atrial fibrillation), heart failure, myocardial ischemia, sudden cardiac death, and reduced quality of life. Anticoagulation is indicated for atrial fibrillation with risk factors using validated scores (e.g., CHA2DS2-VASc)."
+  }
  ],
  "related": [
-  "Electrolyte Disorders",
-  "Rheumatic Heart Disease",
-  "Malaria‑Related Myocarditis",
-  "Heart Failure",
-  "Thrombo‑embolism in Atrial Fibrillation",
-  "Acute Coronary Syndromes",
-  "Drug‑Induced Cardiotoxicity"
+  "Sinus Rhythm",
+  "Bradycardia",
+  "Tachycardia",
+  "Atrial Fibrillation",
+  "Atrial Flutter",
+  "Ventricular Tachycardia",
+  "Heart Block",
+  "Long QT Syndrome"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

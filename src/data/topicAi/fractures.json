@@ -1,227 +1,466 @@
 {
  "medical": true,
- "clinicalScope": "Acute traumatic bone fractures in children and adults presenting to low‑resource East African hospitals",
- "title": "Bone Fractures",
- "subject": "Medicine",
- "summary": "A fracture is a break in bone that causes pain, swelling and loss of function. In low‑resource settings the clinician must rely on history, physical exam and plain radiography, while planning safe immobilisation and infection prevention.",
+ "clinicalScope": "A fracture is a break in bone causing pain, swelling, and loss of function, commonly from trauma in East Africa.",
+ "title": "Fractures: Clinical Guide",
+ "subject": "Surgery",
+ "summary": "A fracture is a break in bone causing pain, swelling, and loss of function. In low-resource settings, clinicians rely on history, exam, and plain radiography for safe immobilisation and infection prevention.",
  "aka": [
-  "Broken bone",
-  "Osseous fracture"
+  "Broken bone"
+ ],
+ "glance": [
+  {
+   "a": "Mechanism",
+   "b": "Road traffic or fall in East Africa"
+  },
+  {
+   "a": "Type",
+   "b": "Greenstick common in children"
+  },
+  {
+   "a": "Sign",
+   "b": "Tenderness and deformity"
+  },
+  {
+   "a": "Imaging",
+   "b": "Plain X-ray first"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "A fracture is a disruption of the continuity of bone cortex, with or without displacement, that may be closed or open.",
+   "h": "Definition and classification",
+   "p": "A fracture is a break in bone continuity causing pain, swelling, and loss of function. Classification depends on whether the skin is broken (open vs closed) and the fracture pattern (e.g., transverse, spiral).",
    "b": [
-    "Globally, trauma accounts for >90 % of fractures; in East Africa road‑traffic injuries and falls are the leading mechanisms.",
-    "Children have a higher proportion of green‑stick and buckle fractures; adults over 60 y have more osteoporotic hip fractures.",
-    "Open (compound) fractures occur in 5‑10 % of all fractures and carry a high infection risk in settings with limited sterile supplies.",
-    "Seasonal peaks correspond to agricultural work (wet season) and school sports (dry season)."
+    "Closed fracture: skin intact over the break",
+    "Open fracture: bone protrudes or wound communicates with break",
+    "Greenstick fracture: partial break common in children",
+    "Pathological fracture: occurs in bone weakened by disease",
+    "Displaced fracture: bone ends misaligned significantly",
+    "Non-displaced fracture: bone ends maintain alignment"
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Most fractures result from mechanical forces that exceed bone strength.",
+   "h": "Epidemiology and mechanism of injury",
+   "p": "In East Africa, road-traffic injuries and falls are the leading causes of fracture. Men have higher rates than women. Urban areas see more road accidents; rural areas see more falls from height. Children sustain more greenstick fractures due to flexible bones.",
    "b": [
-    "High‑energy blunt trauma – road‑traffic collisions, falls from height >1 m.",
-    "Low‑energy falls in the elderly with osteoporosis or vitamin D deficiency.",
-    "Pathological bone weakened by chronic infection (osteomyelitis), sickle‑cell disease, or metastatic cancer.",
-    "Repetitive stress in athletes or laborers (stress fractures).",
-    "Malnutrition, chronic steroid use, and HIV‑associated bone loss increase susceptibility."
+    "Road traffic injuries: leading cause in Kenya and East Africa",
+    "Falls from height: common in rural settings",
+    "Men: higher incidence than women",
+    "Children: more greenstick fractures",
+    "Elderly: osteoporotic fractures after minimal trauma",
+    "Assault: contributes to fracture patterns in trauma units"
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Fracture occurs when applied force surpasses the elastic limit of bone, causing micro‑cracks that coalesce into a complete break.",
+   "h": "Anatomy you must know first",
+   "p": "Understanding bone anatomy, blood supply, and nerve relations is essential for predicting signs and planning surgery. Major long bones have a metaphyseal blood supply vulnerable to disruption.",
    "b": [
-    "Immediate mechanical disruption leads to hemorrhage, periosteal stripping and release of inflammatory mediators.",
-    "Hematoma formation initiates the inflammatory phase, recruiting neutrophils and macrophages.",
-    "Soft callus (fibro‑cartilage) forms within 1‑2 weeks, providing provisional stability.",
-    "Hard callus (woven bone) replaces soft callus by 3‑6 weeks; remodeling to lamellar bone continues for months.",
-    "In open fractures, bacterial contamination can convert the normal healing cascade into chronic osteomyelitis."
+    "Blood supply: metaphyseal arteries feed the diaphysis",
+    "Nerves: femoral nerve injury with hip fractures",
+    "Landmarks: anatomical neck of humerus for surgical approach",
+    "Compartment syndrome: increased pressure in muscle compartments",
+    "Vascular injury: popliteal artery with tibial shaft fractures",
+    "Nerve injury: radial nerve with humeral shaft fractures"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients typically notice sudden, severe pain at the injury site with functional loss.",
+   "h": "What the injury does to the tissues",
+   "p": "A fracture triggers immediate inflammation, bleeding into tissues, and pain. Soft tissue swelling can compromise skin integrity, increasing infection risk in open fractures. Delayed union or non-union may occur if blood supply is severely damaged.",
    "b": [
-    "Localized tenderness, swelling and bruising.",
-    "Visible deformity or shortening of the limb.",
-    "Crepitus – a grating sensation felt when the fragments move.",
-    "Inability to bear weight (lower limb) or use the limb (upper limb).",
-    "Open fracture: bone protruding through skin, active bleeding, contamination."
+    "Hematoma formation: blood collects around the fracture site",
+    "Muscle spasm: protects the injured area initially",
+    "Swelling: peaks within 48-72 hours post-injury",
+    "Skin compromise: open fractures risk sepsis",
+    "Fat embolism: rare but serious with long bone fractures",
+    "Post-traumatic arthritis: joint surface involvement risks arthritis"
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused trauma history combined with a systematic neuro‑vascular exam guides urgent management.",
+   "h": "First steps in an emergency",
+   "p": "In low-resource settings, prioritise airway, breathing, and circulation before assessing the limb. Immobilise the injured area with a splint or traction to prevent further damage and reduce pain before transport or definitive care.",
    "b": [
-    "Mechanism of injury – height, speed, object, point of impact.",
-    "Time since injury, prior fractures, osteoporosis risk factors, HIV/TB status.",
-    "Pain severity, ability to move, numbness or tingling distal to the site.",
-    "Inspect for open wound, contamination, distal pulses, capillary refill, motor and sensory function.",
-    "Check for compartment syndrome: pain out of proportion, pain on passive stretch, tense swelling."
+    "Assess ABCs before examining the limb",
+    "Immobilise the limb with a rigid splint",
+    "Control any active bleeding immediately",
+    "Evaluate neurovascular status distal to the injury",
+    "Provide simple analgesia before manipulation",
+    "Document the injury mechanism and laterality"
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Conditions that mimic fracture must be excluded to avoid missed injuries.",
+   "h": "Clinical features and examination",
+   "p": "A fracture typically presents with localized pain, swelling, and deformity. Inspect the limb for open wounds, ecchymosis, and abnormal positioning. Palpate for tenderness, crepitus, and any gap in the bone continuity.",
    "b": [
-    "Severe sprain or ligament tear – pain but no bony deformity; intact neuro‑vascular exam.",
-    "Contusion with soft‑tissue hematoma – swelling without cortical disruption on imaging.",
-    "Dislocation – loss of joint congruity without fracture line; may coexist.",
-    "Acute osteomyelitis – localized pain, fever, but no acute trauma history.",
-    "Bone tumor (e.g., osteosarcoma) presenting with pathologic fracture – history of progressive pain before injury."
+    "Pain is severe and worsens with movement",
+    "Swelling and bruising develop rapidly",
+    "Deformity or shortening may be visible",
+    "Crepitus indicates bone ends rubbing",
+    "Loss of normal limb contour or alignment",
+    "Protective splinting with holding the limb still"
    ]
   },
   {
    "h": "Investigations and how to read them",
-   "p": "In low‑resource settings plain radiography is the cornerstone; adjuncts are used when available.",
+   "p": "Plain radiography is the first-line imaging to confirm fracture location, type, and displacement. Assess bone alignment, fragment count, and joint involvement. In cases of clinical suspicion without initial X-ray findings, repeat imaging or advanced modalities may be required.",
+   "b": [
+    "X-ray confirms fracture location and type",
+    "Displaced fragments need reduction",
+    "Joint involvement suggests intra-articular injury",
+    "Soft tissue swelling may indicate open fracture risk",
+    "Neurovascular status must be documented",
+    "Compare with opposite limb if available"
+   ],
    "t": [
     {
-     "a": "Plain X‑ray (AP & lateral)",
-     "b": "Confirms fracture line, displacement, comminution, and detects open fracture fragments."
+     "a": "X-ray (AP and lateral views)",
+     "b": "Confirm fracture location, type, and displacement"
     },
     {
-     "a": "Focused Assessment with Sonography for Trauma (FAST)",
-     "b": "Detects intra‑abdominal bleeding in pelvic or femur fractures."
+     "a": "Observe bone alignment",
+     "b": "Displaced: fragments separated; angulated: abnormal axis"
     },
     {
-     "a": "CBC and ESR",
-     "b": "Screen for infection in open fractures; elevated WBC/ESR suggest osteomyelitis."
+     "a": "Soft tissue swelling",
+     "b": "Marked swelling suggests severe injury or open fracture"
     },
     {
-     "a": "Blood glucose",
-     "b": "Identifies hypoglycaemia that can mimic altered mental status in severe trauma."
+     "a": "Joint involvement",
+     "b": "Fracture crossing a joint suggests intra-articular injury"
+    },
+    {
+     "a": "Repeat imaging if clinical suspicion persists",
+     "b": "Some fractures appear only on follow-up or oblique views"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Fractures are classified by location, pattern and soft‑tissue involvement.",
+   "h": "Differential diagnosis and injuries often missed",
+   "p": "Conditions mimicking fracture include bone bruise, stress fracture, joint effusion, and soft tissue injury. Missed injuries commonly involve associated ligament damage, compartment syndrome, or vascular injury, especially in high-energy trauma.",
    "b": [
-    "Gustilo‑Anderson classification for open fractures (Type I‑III) guides antibiotic choice and timing of debridement.",
-    "AO/OTA system categorises fracture morphology (simple, wedge, complex) and guides fixation strategy.",
-    "Compartment syndrome is staged by pressure (>30 mmHg) or clinical criteria; requires emergent fasciotomy.",
-    "Polytrauma (Injury Severity Score ≥ 16) mandates whole‑body assessment and possible damage‑control orthopaedics."
-   ]
-  },
-  {
-   "h": "Complicating and confounding factors",
-   "p": "Local and systemic factors can impede healing or mask severity.",
-   "b": [
-    "Malnutrition, vitamin D deficiency, and chronic HIV infection delay callus formation.",
-    "Concurrent malaria or severe anaemia reduces oxygen delivery to the fracture site.",
-    "Traditional bone‑setting practices may introduce infection or cause mal‑alignment.",
-    "Concurrent anticoagulant therapy (e.g., warfarin) increases risk of hematoma expansion.",
-    "Delayed presentation (>24 h) raises infection risk in open fractures."
+    "Stress fracture: pain with activity, no acute trauma",
+    "Bone bruise: bone contusion without break",
+    "Compartment syndrome: tense, swollen limb with pain out of proportion",
+    "Vascular injury: pulseless or pale limb distal to injury",
+    "Ligament injury: instability without bony break",
+    "Open fracture: wound communicating with fracture site"
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "Initial care focuses on stabilisation, analgesia, infection control and definitive fixation.",
+   "p": "A fracture is a break in bone causing pain, swelling, and loss of function. In low-resource settings, rely on history, exam, and plain radiography, then plan safe immobilisation and infection prevention.",
    "b": [
-    "1️⃣ Primary survey – airway, breathing, circulation; control external bleeding.",
-    "2️⃣ Analgesia – paracetamol ± NSAID; opioid rescue if pain uncontrolled.",
-    "3️⃣ Immobilisation – splint or traction; maintain alignment, avoid further displacement.",
-    "4️⃣ Open fracture – give first‑generation cephalosporin (e.g., cefazolin) within 1 h; consider metronidazole if contaminated.",
-    "5️⃣ Tetanus prophylaxis – booster if >5 y since last dose.",
-    "6️⃣ Definitive fixation – casting for simple closed fractures; surgical fixation (intramedullary nail, plate) for displaced or unstable fractures when theatre is available.",
-    "7️⃣ Post‑operative monitoring – neuro‑vascular checks every 2 h for 24 h, wound inspection, pain control."
+    "Assess airway, breathing, and circulation before local care",
+    "Control bleeding and cover open wounds with sterile dressings",
+    "Reduce displaced fragments only if neurovascular compromise exists",
+    "Apply splint or slab to immobilise above and below the joint",
+    "Analgesia: paracetamol first, then NSAIDs if no contraindication",
+    "Refer urgently for orthopaedic review and definitive fixation"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Early recognition of complications prevents morbidity and mortality.",
+   "h": "Operation: indications and options",
+   "p": "Surgical fixation is indicated for unstable, open, or comminuted fractures where conservative management fails. The goal is anatomical reduction and stable internal fixation.",
    "b": [
-    "Compartment syndrome – pain out of proportion, pallor, pulselessness; requires emergent fasciotomy.",
-    "Neuro‑vascular injury – loss of distal pulses or motor function; urgent reduction or vascular repair.",
-    "Infection – increasing pain, purulent discharge, fever; start broad‑spectrum antibiotics and debride.",
-    "Non‑union – persistent pain and lack of callus at 3 months; consider bone grafting.",
-    "Fat embolism syndrome – respiratory distress, petechial rash, altered mental status after long‑bone fracture."
+    "Indication: open fracture with soft-tissue loss",
+    "Indication: displaced intra-articular fracture",
+    "Indication: failure of closed reduction or casting",
+    "Option: intramedullary nailing for long-bone fractures",
+    "Option: plate and screw fixation for metaphyseal or articular fractures",
+    "Option: external fixation in polytrauma or severe soft-tissue injury"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Analgesia and prophylaxis are the main drug groups. Paracetamol and NSAIDs address pain and inflammation; antibiotics treat open fracture infection risk.",
+   "b": [
+    "Paracetamol: mechanism via central COX inhibition; half-life ~2 hours; monitor liver function in overdose",
+    "NSAIDs (e.g. ibuprofen): inhibit peripheral COX-1/COX-2; avoid in renal impairment, peptic ulcer, or anticoagulant use",
+    "Prophylactic antibiotics (open fracture): co-amoxiclav or ciprofloxacin plus metronidazole; cover MRSA if hospital-acquired",
+    "Adverse effects: NSAIDs cause GI bleeding, renal impairment; paracetamol causes hepatotoxicity in overdose",
+    "Monitor: renal function, liver enzymes, wound healing, and signs of infection",
+    "Contraindication: NSAIDs in active GI bleed, severe heart failure, or pregnancy third trimester"
+   ]
+  },
+  {
+   "h": "Early and late complications",
+   "p": "Fracture management aims to avoid early complications like non-union and late issues such as post-traumatic arthritis. Infection is a major risk in low-resource settings.",
+   "b": [
+    "Early: wound infection, deep infection, compartment syndrome",
+    "Early: non-union if immobilisation inadequate or early weight-bearing",
+    "Late: post-traumatic arthritis especially intra-articular fractures",
+    "Late: malunion causing deformity or limb-length discrepancy",
+    "Late: heterotopic bone formation limiting joint movement",
+    "Late: chronic pain and post-traumatic osteoarthritis"
+   ]
+  },
+  {
+   "h": "Healing and rehabilitation",
+   "p": "Bone healing progresses through inflammatory, reparative, and remodeling phases; clinical union is confirmed when pain resolves and function returns. In low-resource settings, early mobilisation and physiotherapy prevent stiffness and promote safe return to activity.",
+   "b": [
+    "Callus formation visible on X-ray at 3-4 weeks in adults",
+    "Functional brace or cast removed once union confirmed clinically",
+    "Physiotherapy starts early to prevent joint stiffness",
+    "Weight-bearing progressed as pain allows and X-ray shows healing",
+    "Malunion or nonunion recognised by persistent deformity or pain",
+    "Refracture risk highest in first 6 months after cast removal"
    ]
   },
   {
    "h": "Special groups",
-   "p": "Certain populations need tailored approaches.",
+   "p": "Pregnancy, immobility, and metabolic disease alter bone biology and healing capacity; tailored plans protect mother and baby while optimising recovery. Renal or hepatic impairment changes drug metabolism and fracture risk.",
    "b": [
-    "Children – prefer closed reduction and casting; avoid growth‑plate injury.",
-    "Elderly with osteoporosis – consider surgical fixation to allow early mobilisation.",
-    "Pregnant women – protect fetus from radiation; use shielding and limit X‑ray to essential views.",
-    "Patients with sickle‑cell disease – aggressive pain control, hydration, and infection prophylaxis.",
-    "HIV‑positive patients – monitor CD4 count; treat opportunistic infections before elective surgery."
+    "Pregnant patients avoid radiation; ultrasound used for follow-up",
+    "Breastfeeding mothers require calcium and vitamin D supplementation",
+    "Newborns with birth fractures monitored for nerve injury",
+    "Children: greenstick fractures remodel better than adult fractures",
+    "Older people: high risk of osteoporosis-related hip fractures",
+    "Kidney disease: aluminium bone disease increases fracture risk"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Healing time varies; functional outcome depends on timely care and rehabilitation.",
+   "h": "Prevention and prognosis",
+   "p": "Prevention combines lifestyle modification, fall reduction, and management of metabolic bone disease; prognosis depends on fracture type, location, and patient factors. Early rehabilitation improves long-term outcome and reduces chronic pain.",
    "b": [
-    "Typical radiographic union: 6‑8 weeks for long bones, 3‑4 weeks for ribs.",
-    "Early physiotherapy reduces stiffness and improves return to work.",
-    "Fall‑prevention programmes (home safety, vision correction) lower hip fracture incidence in the elderly.",
-    "Calcium + vitamin D supplementation and weight‑bearing exercise improve bone density.",
-    "Community education on safe traditional bone‑setting reduces infection rates."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls are common in low‑resource environments.",
-   "b": [
-    "Normal X‑ray does not exclude occult fracture; consider repeat imaging or ultrasound if pain persists.",
-    "Absence of fever does not rule out infection in immunocompromised patients.",
-    "Peripheral pulses may be palpable despite compartment syndrome; rely on pain and tense swelling.",
-    "Elevated ESR may be due to malaria; correlate clinically before labeling osteomyelitis."
+    "Primary: calcium/vitamin D, weight-bearing exercise, fall-proof homes",
+    "Secondary: treat osteoporosis; bisphosphonates if indicated",
+    "Tertiary: early physiotherapy prevents long-term disability",
+    "Vaccination: influenza and pneumococcal reduce immobility risk",
+    "Screening: bone density scans for postmenopausal women and older men",
+    "Prognosis: most simple fractures unite uneventfully with physiotherapy"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe uncontrolled pain, loss of distal pulses, or expanding swelling (suspect compartment syndrome).",
-  "Visible bone protruding through skin with heavy contamination.",
-  "Signs of systemic infection: fever >38 °C, tachycardia, hypotension.",
-  "Neurological deficit distal to the fracture."
+  "Worsening shortness of breath or chest pain",
+  "Signs of shock (pale, sweaty, fast pulse)",
+  "Inability to move or feel a limb",
+  "Open fracture with bone visible"
  ],
  "faq": [
   {
-   "q": "Can a fracture heal without a cast?",
-   "a": "Minor, non‑displaced fractures may unite with splinting and protected weight‑bearing, but most need immobilisation to ensure proper alignment."
+   "q": "How to distinguish a fracture from a severe sprain?",
+   "a": "History of trauma with bony tenderness and inability to bear weight or walk four steps; X-ray confirms fracture."
   },
   {
-   "q": "Why are antibiotics given before surgery for an open fracture?",
-   "a": "Early antibiotics reduce bacterial load and lower the risk of osteomyelitis; timing within 1 hour is critical."
+   "q": "Why is a tourniquet avoided for limb fractures?",
+   "a": "Tourniquets can cause nerve damage and compartment syndrome; use a broad bandage for immobilisation instead."
   },
   {
-   "q": "Is it safe to give NSAIDs for fracture pain?",
-   "a": "Short‑term NSAIDs provide analgesia and do not significantly impair bone healing; avoid prolonged use in patients with renal disease."
+   "q": "What to do if a fracture site becomes hot, swollen and painful?",
+   "a": "Rule out infection or compartment syndrome; elevate, immobilise urgently and seek surgical review."
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer presents after a fall from a mango tree with a mid‑shaft tibial fracture and a swollen calf; what is your next immediate step and why? — Perform neuro‑vascular assessment and check for compartment syndrome before splinting.",
-  "Explain how the Gustilo‑Anderson classification influences antibiotic choice in open fractures. — Type I: cefazolin alone; Type II: cefazolin + metronidazole; Type III: broad‑spectrum coverage, consider gram‑negative agents.",
-  "A child has a green‑stick fracture of the radius; why is closed reduction preferred over surgical fixation? — The periosteum remains intact, allowing rapid remodeling without disturbing growth plates.",
-  "What clinical signs differentiate compartment syndrome from a simple painful fracture? — Pain on passive stretch, tense swelling, paresthesia, and pain out of proportion to injury.",
-  "In an elderly patient with a hip fracture, what factor most strongly predicts mortality? — Pre‑existing frailty and delayed surgery (>48 h).",
-  "How does HIV infection alter fracture healing and what management adjustments are needed? — Delayed callus formation; ensure optimal nutrition, control opportunistic infections, and monitor for delayed union.",
-  "A patient with a femoral shaft fracture develops sudden dyspnoea, petechial rash and confusion; what is the likely complication and immediate management? — Fat embolism syndrome; provide oxygen, supportive care, and consider ICU admission.",
-  "Why is tetanus prophylaxis mandatory in open fractures even if the patient reports recent vaccination? — Wound contamination can reactivate dormant spores; booster needed if >5 y since last dose.",
-  "Describe the radiographic features that distinguish a comminuted fracture from a simple transverse fracture. — Multiple fracture fragments and loss of cortical continuity versus a single clean line.",
-  "What are the indications for damage‑control orthopaedics in polytrauma patients? — Hemodynamic instability, severe chest/abdominal injury, and need to limit operative time to prevent the ‘second hit’."
+  "How to clinically rule out a fracture in a limb? — Look for bony tenderness and inability to bear weight or walk four steps; confirm with plain radiography.",
+  "What distinguishes a green‑stick fracture from a complete fracture in children? — Green‑stick is an incomplete bend on one cortex; complete fractures break through both cortices.",
+  "Why is bed rest and early mobilisation important after a hip fracture? — Reduces risk of venous thromboembolism and pneumonia; enables safe rehabilitation.",
+  "How to manage a suspected open fracture in a low‑resource setting? — Cover wound with sterile dressing, immobilise the limb, administer tetanus prophylaxis, and arrange urgent surgical review.",
+  "What are the key signs of a flail chest and why is it dangerous? — Paradoxical chest movement on breathing; dangerous because it impairs ventilation and can cause pulmonary contusion.",
+  "Why is aspirin generally avoided in children with fractures? — Risk of Reye’s syndrome; use paracetamol or ibuprofen for pain unless contraindicated.",
+  "How to identify compartment syndrome in a limb? — Pain out of proportion, pallor, pulselessness, paralysis, and paresthesia; requires urgent fasciotomy.",
+  "What is the priority imaging for a patient with chest trauma and breathlessness? — Supine chest X‑ray to look for rib fractures, pneumothorax, or haemothorax.",
+  "Why is immobilisation of the cervical spine assumed in trauma patients until proven otherwise? — To prevent spinal cord injury from unstable fractures during movement.",
+  "How to differentiate a supracondylar femur fracture from a tibial plateau fracture? — Supracondylar is above the knee joint line; tibial plateau is at the top of the tibia involving the joint."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man presents with severe midfoot pain after jumping from a height. He is unable to bear weight. Examination shows significant swelling and ecchymosis over the midfoot. Which fracture is most likely?",
+   "o": [
+    "Calcaneal body fracture",
+    "Lisfranc fracture-dislocation",
+    "Navicular fracture",
+    "Metatarsal shaft fracture",
+    "Talus fracture"
+   ],
+   "a": 1,
+   "e": "Lisfranc injury involves the tarsometatarsal joint complex; missed injuries lead to chronic pain and arthritis. Calcaneal fractures typically result from axial loading. Navicular fractures are rare but cause midfoot pain with weight-bearing. Metatarsal shaft fractures typically have less swelling. Talus fractures are uncommon and often associated with high-energy trauma."
+  },
+  {
+   "q": "A 25-year-old woman presents with ankle pain after a twisting injury. She has significant swelling and tenderness over the posterior malleolus. Which radiographic finding would confirm the diagnosis?",
+   "o": [
+    "AP radiograph showing a horizontal fracture line at the base of the 5th metatarsal",
+    "AP and mortise radiographs showing a fracture through the posterior rim of the distal tibia",
+    "Lateral radiograph showing a fracture line through the talar neck",
+    "Weight-bearing radiograph showing diastasis >5mm between 1st and 2nd metatarsals",
+    "Ultrasound showing posterior tibial tendon disruption"
+   ],
+   "a": 1,
+   "e": "Posterior malleolus fractures are best seen on AP and mortise views of the ankle; they represent a fragment of the tibial plafond. A horizontal fracture at the base of the 5th metatarsal indicates a Jones fracture. Talar neck fractures are seen on lateral views. Diastasis on weight-bearing suggests Lisfranc injury. Ultrasound is not standard for bony injury."
+  },
+  {
+   "q": "A 40-year-old man presents with mid-shaft forearm pain after a fall onto an outstretched hand. He has deformity and swelling. Which investigation is most appropriate to confirm the diagnosis?",
+   "o": [
+    "CT scan of the forearm",
+    "MRI of the forearm",
+    "Plain radiographs (AP and oblique views) of the forearm",
+    "Ultrasound of the forearm",
+    "Bone scan"
+   ],
+   "a": 2,
+   "e": "Plain radiographs are the first-line investigation for suspected forearm fractures; they demonstrate the fracture line and displacement. CT is reserved for complex intra-articular fractures. MRI is not routine for acute trauma. Ultrasound has limited role in adult bony injury. Bone scan is not acute."
+  },
+  {
+   "q": "A 60-year-old woman with osteoporosis presents with new-onset back pain. Radiographs reveal a vertebral compression fracture. Which finding on examination would suggest an underlying pathological cause rather than simple osteoporosis?",
+   "o": [
+    "Kyphosis of the thoracic spine",
+    "Loss of height >3cm",
+    "Multiple vertebral fractures on imaging",
+    "Generalised osteopenia on DEXA scan",
+    "Tenderness over the fracture site"
+   ],
+   "a": 2,
+   "e": "Multiple vertebral fractures suggest a pathological process such as metastasis or osteogenesis imperfecta, rather than isolated age-related osteoporosis. Kyphosis is common in osteoporotic fractures. Height loss occurs but is not specific. DEXA shows bone density but does not exclude pathology. Local tenderness is expected with any fracture."
+  },
+  {
+   "q": "A 20-year-old man presents with groin pain and limited internal rotation after a football injury. Examination shows swelling anterior to the hip joint. Which fracture is most likely?",
+   "o": [
+    "Femoral neck fracture",
+    "Intertrochanteric fracture",
+    "Subcapital fracture of the femur",
+    "Acetabular fracture",
+    "Ischial fracture"
+   ],
+   "a": 2,
+   "e": "A subcapital (femoral neck) fracture in a young adult often results from high-energy trauma or sports injury; it disrupts the medial femoral circumflex blood supply. Femoral neck fractures in the elderly are typically impacted. Intertrochanteric fractures occur in osteoporotic patients. Acetabular fractures result from high-impact trauma. Ischial fractures are rare."
+  },
+  {
+   "q": "A 50-year-old man on long-term corticosteroids presents with a fracture of the distal radius after a minor fall. Which feature best distinguishes this as a pathological fracture rather than a simple traumatic fracture?",
+   "o": [
+    "The fracture occurred after a fall from standing height",
+    "The patient has a history of proximal muscle weakness",
+    "There is significant swelling and bruising around the wrist",
+    "The fracture is transverse in configuration",
+    "The patient reports pain prior to the fall"
+   ],
+   "a": 4,
+   "e": "Pain preceding the fracture suggests a pre-existing bone lesion (pathological fracture) rather than acute trauma. A fall from standing height in a osteoporotic patient may cause a traumatic fracture. Muscle weakness suggests steroid myopathy, not fracture aetiology. Swelling and bruising occur in both. Transverse configuration is a fracture pattern, not indicative of pathology."
+  },
+  {
+   "q": "A 35-year-old man presents with a mid-shaft femur fracture after a motorcycle accident in a rural district hospital. Which finding is most reliable for confirming the diagnosis before imaging is available?",
+   "o": [
+    "Visible deformity at the fracture site",
+    "Severe ecchymosis over the thigh",
+    "Absent distal pulses",
+    "Shortening and external rotation of the limb",
+    "History of inability to stand"
+   ],
+   "a": 3,
+   "e": "The combination of shortening, external rotation, and inability to bear weight is the most reliable clinical sign of a femur fracture. Visible deformity may be absent in isolated fractures. Ecchymosis is non-specific. Pulse loss is a late sign of vascular injury, not a primary diagnostic feature."
+  },
+  {
+   "q": "A 60-year-old woman with known osteoporosis presents after a trivial fall. She reports immediate hip pain and inability to stand. What is the most likely diagnosis?",
+   "o": [
+    "Intertrochanteric fracture",
+    "Subcapital femoral neck fracture",
+    "Patellar fracture",
+    "Tibial plateau fracture",
+    "Acetabular fracture"
+   ],
+   "a": 1,
+   "e": "In elderly patients with osteoporosis, a low-energy fall typically results in a femoral neck (subcapital) fracture due to the weakened bone. Intertrochanteric fractures are also common but subcapital fractures classically present with immediate hip pain after a fall. Patellar and tibial fractures usually follow direct trauma."
+  },
+  {
+   "q": "A 25-year-old man with a closed tibial shaft fracture develops severe pain, pallor, and pulselessness in the foot six hours after injury. Which complication is most likely?",
+   "o": [
+    "Compartment syndrome",
+    "Fat embolism",
+    "Deep vein thrombosis",
+    "Non-union",
+    "Reflex sympathetic dystrophy"
+   ],
+   "a": 0,
+   "e": "The classic presentation of severe pain out of proportion, pallor, and pulselessness six hours after a long bone fracture is acute compartment syndrome. Fat embolism typically presents with respiratory symptoms and petechiae days later. DVT is a risk but does not cause acute pulselessness."
+  },
+  {
+   "q": "A 10-year-old girl presents with a distal radius fracture after a fall onto an outstretched hand. On examination, there is dorsal angulation and the radial styloid is prominent. Which type of fracture is most likely?",
+   "o": [
+    "Colles fracture",
+    "Smith fracture",
+    "Barton fracture",
+    "Galeazzi fracture",
+    "Monteggia fracture"
+   ],
+   "a": 0,
+   "e": "A Colles fracture is the classic distal radius fracture in adults and older children, characterized by dorsal angulation and a prominent radial styloid after a fall on an outstretched hand. A Smith fracture has volar angulation. Barton and Galeazzi involve intra-articular extension or radio-ulnar dissociation."
+  },
+  {
+   "q": "A 45-year-old man with a recent spinal cord injury at T10 presents with a painless fracture of the femur. Which statement best guides management?",
+   "o": [
+    "Immediate surgical fixation is mandatory",
+    "Bisphosphonates are the first-line treatment",
+    "Bed rest alone is sufficient for healing",
+    "Early mobilization with weight-bearing as tolerated is encouraged",
+    "The fracture requires external fixation only"
+   ],
+   "a": 3,
+   "e": "In patients with spinal cord injury, fractures can occur with minimal trauma due to osteoporosis and loss of ambulation. Early mobilization and weight-bearing as tolerated are encouraged to prevent further bone loss and complications, provided the fracture is stable. Immediate surgery is not mandatory for all such fractures."
+  },
+  {
+   "q": "A 5-year-old boy is brought to the clinic with a swollen, deformed forearm after a fall from a tree. He has no open wound. What is the most appropriate initial management in a low-resource setting?",
+   "o": [
+    "Apply a traction splint immediately",
+    "Reduce the fracture under general anesthesia",
+    "Immobilize with a splint or sling and arrange follow-up",
+    "Prescribe oral antibiotics and discharge",
+    "Refer for CT scan"
+   ],
+   "a": 2,
+   "e": "The priority is safe immobilization using a splint or sling to prevent further soft tissue injury and pain, followed by referral for definitive management. Traction splints are for limb-length injuries. Reduction under anesthesia is not the initial step without assessment. CT is not routinely available or necessary."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the key clinical features that differentiate an isolated rib fracture from a flail chest segment.",
+   "marks": 5,
+   "answer": "An isolated rib fracture presents with localised tenderness, swelling, and pain on inspiration. A flail chest segment is defined by two or more adjacent rib fractures creating a free-floating chest wall segment. It causes paradoxical movement: the flail segment moves inward during inspiration and outward during expiration, while the rest of the chest moves normally. Patients often have severe dyspnoea, hypoxia, and subcutaneous emphysema at the site of the flail segment."
+  },
+  {
+   "q": "List four specific clinical signs that should prompt immediate exclusion of a spinal cord injury in a trauma patient with a vertebral fracture.",
+   "marks": 5,
+   "answer": "Loss of voluntary anal sphincter tone, absent perianal sensation, motor weakness or paralysis below the level of injury, and loss of bowel or bladder control. The presence of these signs indicates incomplete or complete cord damage and requires urgent neurological assessment and stabilisation."
+  },
+  {
+   "q": "Outline the immediate management priorities for a patient presenting with an open tibial shaft fracture in a low-resource setting.",
+   "marks": 5,
+   "answer": "Control bleeding with direct pressure, cover the wound with a sterile dressing, immobilise the limb with a splint, administer tetanus prophylaxis, and give a first-generation cephalosporin to prevent infection. Avoid realignment in the field; refer urgently to surgical services for debridement and fixation."
+  },
+  {
+   "q": "Describe the clinical features and diagnostic approach for a suspected pathological fracture secondary to metastatic bone disease.",
+   "marks": 5,
+   "answer": "A pathological fracture occurs with minimal or no trauma in a known cancer patient or one with risk factors. Features include localised pain, swelling, and deformity at the site. Plain radiography confirms the fracture and may show a lytic or blastic lesion. MRI or bone scan is needed to assess the extent of marrow replacement and guide oncological management."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management, and complications of a tibial shaft fracture in an adult.",
+   "marks": 20,
+   "answer": "Causes and Mechanism: Tibial shaft fractures result from high-energy trauma such as road-traffic collisions or falls from height in adults. In low-resource settings, road accidents and agricultural injuries are common mechanisms. The bone typically fractures transversely or obliquely due to direct impact or indirect rotational forces. Clinical Features: Patients present with severe leg pain, inability to bear weight, significant swelling, and deformity. There may be associated neurovascular compromise, presenting as foot drop or pulselessness if the fibula is also injured. Open fractures carry a risk of external bleeding and contamination. Investigations: Plain radiographs (AP and lateral views) confirm the fracture pattern and assess joint involvement. A comprehensive trauma survey is essential to exclude associated injuries. In resource-limited settings, where advanced imaging is unavailable, clinical examination and plain films guide initial management. Management: Immediate priorities include pain control, splinting or traction to maintain limb alignment, and wound care if open. Definitive management involves surgical fixation (intramedullary nailing or plating) once the patient is stabilised. In low-resource settings, external fixation may be used as a temporising measure or definitive treatment if implants are unavailable. Weight-bearing is restricted until union is confirmed. Complications: Compartment syndrome is a surgical emergency requiring fasciotomy. Non-union and mal-union are common, especially with open fractures or delayed treatment. Infection is a major risk in open fractures and in settings with limited sterile techniques. Deep vein thrombosis and fat embolism syndrome are additional systemic risks."
+  },
+  {
+   "q": "Explain the epidemiology, risk factors, clinical presentation, diagnostic approach, and management strategy for a hip fracture in an elderly patient in a low-resource hospital.",
+   "marks": 20,
+   "answer": "Epidemiology and Risk Factors: Hip fractures in the elderly are predominantly caused by low-energy falls, often from standing height. In East Africa and similar settings, rising life expectancy and osteoporosis contribute to increasing incidence. Risk factors include female sex, vitamin D deficiency, malnutrition, and comorbidities such as stroke or Parkinson's disease that increase fall risk. Clinical Presentation: The patient typically presents with acute hip pain after a fall, inability to stand or walk, and significant leg shortening and external rotation of the affected limb. Vital signs may reveal shock if there is associated blood loss. Neurological deficits suggest an underlying pathological process or spinal injury. Diagnostic Approach: Plain radiography (AP and lateral views of the hip) is the primary investigation to confirm the fracture and classify it (intracapsular vs. extracapsular). In patients with negative X-rays but high clinical suspicion, MRI is needed to detect occult fractures. Assessing mobility and cognitive status pre-injury helps predict postoperative recovery. Management Strategy: Immediate management focuses on resuscitation, pain control, and preventing complications of immobility. Surgical intervention is the standard of care, usually within 24–48 hours, to reduce mortality and complications. The choice of prosthesis (hemiarthroplasty vs. total hip arthroplasty) depends on the fracture type and patient pre-morbid function. In low-resource settings, traction may be used temporarily if surgery is delayed, but early mobilisation is crucial to prevent pneumonia and pressure sores. Complications: Mortality is increased in the elderly, especially if surgery is delayed. Medical complications include deep vein thrombosis, pulmonary embolism, pneumonia, and pressure ulcers. Surgical complications include infection, prosthesis failure, and dislocation. Post-operative delirium and loss of independence are common long-term outcomes."
+  }
  ],
  "related": [
-  "Open fracture management",
-  "Compartment syndrome",
-  "Osteomyelitis",
-  "Hip fracture in the elderly",
-  "Pediatric green‑stick fractures",
-  "Bone health and osteoporosis"
+  "Joint injuries",
+  "Spinal cord injury",
+  "Soft tissue infections",
+  "Post‑operative care",
+  "Rehabilitation medicine",
+  "Osteoporosis",
+  "Surgical orthopaedics",
+  "Disaster medicine"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-24",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-24",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

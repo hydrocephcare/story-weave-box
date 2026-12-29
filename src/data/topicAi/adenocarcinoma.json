@@ -1,212 +1,472 @@
 {
  "medical": true,
- "clinicalScope": "Invasive adenocarcinoma arising from glandular epithelium in adult patients presenting to East African and other low‑resource hospitals, with emphasis on the most common sites (lung, colorectal, gastric, cervix, breast).",
- "title": "Adenocarcinoma Overview",
+ "clinicalScope": "Adenocarcinoma arising from glandular epithelium in adults presenting to East African hospitals",
+ "title": "Adenocarcinoma Pathology",
  "subject": "Pathology",
- "summary": "Adenocarcinoma is a cancer that starts in cells that make glands or secrete substances. It can affect many organs; in low‑resource settings the most frequent sites are the lung, colon, stomach, cervix and breast.",
+ "summary": "Adenocarcinoma is a cancer that starts in gland cells that make mucus or other fluids. It forms invasive glands and can occur in organs such as the lung, colon, stomach, cervix and breast. Diagnosis is confirmed by biopsy and immunohistochemistry helps find the organ where it began.",
  "aka": [
-  "Glandular carcinoma",
-  "Adenocarcinomatous cancer"
+  "glandular cancer",
+  "mucinous adenocarcinoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "glandular epithelial cells that secrete mucus or fluid"
+  },
+  {
+   "a": "Red flag",
+   "b": "unexplained weight loss with organ-specific symptoms such as cough or blood in stool"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "biopsy showing invasive glands and mucin, with immunohistochemistry to identify the primary site"
+  },
+  {
+   "a": "Treatment",
+   "b": "surgery when localised, otherwise chemotherapy or radiotherapy depending on stage and site"
+  }
  ],
  "sections": [
   {
    "h": "Definition and classification",
-   "p": "Adenocarcinoma is a malignant tumour composed of cells that form gland‑like structures and produce mucin or other secretions. It is classified by organ of origin and by histologic grade (well, moderately, poorly differentiated).",
+   "p": "Adenocarcinoma is a malignant epithelial tumour that forms gland-like structures and produces mucin. It is classified by the organ of origin and by histological grade and subtype.",
    "b": [
-    "Invasive glands with loss of polarity",
-    "Mucin production detectable with PAS or mucicarmine stains",
-    "Immunohistochemistry (CK7, CK20, CDX2, ER, HER2) helps locate the primary site",
-    "Grades 1‑3 reflect differentiation and correlate with prognosis"
+    "Invasive glands with loss of normal cell polarity and back-to-back gland formation",
+    "Mucin production shown by PAS or mucicarmine stains inside tumour cells",
+    "Well, moderately and poorly differentiated grades based on gland formation",
+    "Common sites include lung, colon, stomach, cervix, breast and pancreas",
+    "Immunohistochemistry such as CK7, CK20, CDX2, ER and HER2 helps identify the primary site",
+    "Adenocarcinoma differs from squamous cell carcinoma, which forms keratin rather than glands"
    ]
   },
   {
-   "h": "Aetiology and risk factors",
-   "p": "Risk factors vary by organ but share themes of chronic irritation, infection, and environmental exposures common in low‑resource settings.",
+   "h": "Epidemiology and risk factors",
+   "p": "Adenocarcinoma occurs in adults and is common in the lung, colon, stomach, cervix and breast in East Africa. Risk depends on the organ involved and on exposures such as smoking, infection and biomass smoke.",
    "b": [
-    "Chronic Helicobacter pylori infection → gastric adenocarcinoma",
-    "Biomass fuel smoke exposure → lung adenocarcinoma in non‑smokers, especially women",
-    "Schistosoma haematobium infection (rare) → bladder adenocarcinoma",
-    "Human papillomavirus (HPV) 16/18 → cervical adenocarcinoma",
-    "HIV‑related immunosuppression → earlier colorectal adenocarcinoma",
-    "Diet low in fruits/vegetables, high in smoked/processed foods → gastric and colorectal cancers"
+    "Lung adenocarcinoma is common in Kenya and often affects people who never smoked, especially women exposed to biomass fuel smoke",
+    "Chronic Helicobacter pylori infection raises the risk of gastric adenocarcinoma",
+    "Most colorectal adenocarcinomas develop from dysplastic adenomas or through serrated pathways",
+    "Long-standing gastro-oesophageal reflux can cause Barrett oesophagus, which increases oesophageal adenocarcinoma risk",
+    "Human papillomavirus is linked to cervical adenocarcinoma, especially in settings with limited screening",
+    "Age, obesity, family history and inherited cancer syndromes increase risk for several adenocarcinoma types"
    ]
   },
   {
-   "h": "Pathogenesis step by step",
-   "p": "Carcinogenesis proceeds through genetic and epigenetic alterations that drive uncontrolled glandular proliferation and invasion.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "The tumour arises from glandular epithelial cells that line organs and secrete mucus or fluid. Named precursors vary by organ and include adenomas, Barrett oesophagus and cervical intraepithelial neoplasia.",
    "b": [
-    "Chronic inflammation → DNA damage (e.g., H. pylori → CagA‑mediated p53 loss)",
-    "Activation of oncogenes (KRAS, EGFR) and loss of tumour suppressors (APC, TP53)",
-    "Acquisition of hallmarks: self‑sufficiency in growth signals, evasion of apoptosis, angiogenesis",
-    "Epithelial‑mesenchymal transition (EMT) enables invasion and metastasis",
-    "Mucin over‑production creates a protective microenvironment"
+    "Colon: dysplastic adenoma progresses through low-grade to high-grade dysplasia before invasive adenocarcinoma",
+    "Oesophagus: chronic reflux causes Barrett oesophagus, where normal lining is replaced by glandular epithelium",
+    "Cervix: glandular intraepithelial neoplasia can precede cervical adenocarcinoma",
+    "Stomach: chronic gastritis from H. pylori may progress through atrophy and intestinal metaplasia to cancer",
+    "Lung: atypical adenomatous hyperplasia and adenocarcinoma in situ are recognised pre-invasive lesions",
+    "Breast: atypical ductal hyperplasia and ductal carcinoma in situ may precede invasive adenocarcinoma"
    ]
   },
   {
-   "h": "Gross morphology",
-   "p": "Macroscopically, adenocarcinomas appear as irregular, firm masses that may ulcerate or infiltrate surrounding tissue.",
+   "h": "Molecular pathogenesis",
+   "p": "Adenocarcinoma develops through accumulated genetic changes that activate growth pathways and disable normal cell controls. Key alterations differ by tumour type and guide targeted treatment where available.",
    "b": [
-    "Lung: peripheral, tan‑white nodules, often with necrotic centre",
-    "Colon: ulcerated polypoid lesion, may cause obstruction",
-    "Stomach: thickened wall with an ulcerated or infiltrative appearance",
-    "Cervix: exophytic or ulcerated mass on the endocervical canal",
-    "Breast: ill‑defined, firm, often with skin dimpling"
+    "KRAS mutations are common in colorectal and pancreatic adenocarcinoma and affect response to EGFR inhibitors",
+    "EGFR mutations and ALK rearrangements occur in lung adenocarcinoma and predict targeted therapy response",
+    "HER2 amplification or overexpression occurs in gastric and breast adenocarcinoma and guides HER2-directed treatment",
+    "CDX2 supports intestinal differentiation and helps distinguish colorectal from other adenocarcinomas",
+    "CK7 and CK20 staining patterns help identify whether a tumour is likely from lung, gut or pancreas",
+    "Loss of tumour suppressor genes such as TP53 and APC permits unchecked glandular growth"
    ]
   },
   {
-   "h": "Microscopic morphology",
-   "p": "Histology shows glandular formation, mucin, and varying degrees of cellular atypia.",
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Adenocarcinoma is a cancer of gland-forming cells. It can arise in many organs; in low-resource settings the most common sites are the lung, stomach, colon, cervix and breast. Grossly, it appears as a firm, often ulcerated mass with variable necrosis. Microscopically, it shows invasive glands lined by atypical cells with loss of polarity and abundant mucin, confirmed by PAS or mucicarmine stain. Immunohistochemistry (CK7, CK20, CDX2) helps identify the organ of origin.",
    "b": [
-    "Well‑differentiated: tall columnar cells, preserved polarity, abundant mucin",
-    "Moderately differentiated: irregular glands, nuclear pleomorphism, mitoses",
-    "Poorly differentiated: solid sheets, loss of gland formation, necrosis",
-    "Special stains: PAS/DAB for mucin, Alcian blue for acidic mucins",
-    "Immunoprofile guides site: CK7+/CK20‑ (lung, breast), CK7‑/CK20+ (colorectal), CDX2+ (colorectal), ER+/PR+ (breast)"
+    "Grossly presents as a firm, often ulcerated mass with variable necrosis",
+    "Microscopically shows invasive glands with loss of cellular polarity",
+    "Abundant intracellular mucin detected with PAS or mucicarmine stain",
+    "Immunohistochemistry uses CK7, CK20 and CDX2 to locate the primary site",
+    "Type 1 endometrioid is the commonest subtype in the endometrium",
+    "Peripheral lung adenocarcinomas often arise from type II pneumocytes"
    ]
   },
   {
-   "h": "Clinical manifestations",
-   "p": "Symptoms reflect the organ involved and the tumour’s local or metastatic effects.",
+   "h": "Clinical features: local, spread and general",
+   "p": "Early disease may be asymptomatic; symptoms depend on the organ of origin. Local tumour growth causes obstruction, bleeding or pain. Spread produces organ-specific signs and general systemic illness.",
    "b": [
-    "Lung: persistent cough, hemoptysis, weight loss, pleural effusion",
-    "Colorectal: change in bowel habit, rectal bleeding, abdominal pain, obstruction",
-    "Gastric: epigastric pain, early satiety, anemia, occult bleeding",
-    "Cervical: post‑coital bleeding, pelvic pain, abnormal discharge",
-    "Breast: palpable lump, skin retraction, nipple discharge"
+    "Local mass effect causes organ-specific symptoms such as dysphagia or change in bowel habit",
+    "Tumour invasion through serosa leads to perforation or haemorrhage",
+    "Lymph node involvement presents as palpable nodes or internal masses",
+    "Blood-borne spread produces distant organ dysfunction",
+    "General symptoms include weight loss, fatigue and low-grade fever",
+    "Organ-specific signs such as jaundice (liver) or haemoptysis (lung)"
    ]
   },
   {
-   "h": "Investigations and diagnostic criteria",
-   "p": "Diagnosis relies on tissue confirmation and staging investigations; when a test is unavailable, clinical judgment and alternative modalities are used.",
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Adenocarcinoma spreads by local extension, lymphatic channels and blood vessels. The route depends on the primary organ and tumour biology.",
+   "b": [
+    "Direct extension invades adjacent structures and breaks through serosa",
+    "Lymphatic spread drains to regional nodes; e.g. para-aortic for cervix",
+    "Blood-borne spread reaches liver, bone, brain or adrenal glands",
+    "Liver is the commonest site of haematogenous metastasis",
+    "Bone metastasis causes pain and pathological fractures",
+    "Brain metastasis presents with neurological deficits or seizures"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis requires histological confirmation. Imaging and endoscopy localise the tumour and assess resectability. Tumour markers support monitoring but are not diagnostic alone.",
+   "b": [
+    "Endoscopy with biopsy localises the primary tumour and obtains tissue",
+    "CT staging assesses tumour size, depth of invasion and nodal status",
+    "MRI pelvis is preferred for rectal and gynaecological primaries",
+    "Liver function tests evaluate hepatic involvement or paraneoplastic effects",
+    "CEA >20 µg/L often indicates advanced disease or recurrence"
+   ],
    "t": [
     {
-     "a": "Biopsy (core or excisional)",
-     "b": "Confirms malignant glandular cells and grade – required for any definitive diagnosis"
+     "a": "Biopsy (endoscopic or core needle)",
+     "b": "Confirms diagnosis; shows invasive glands with mucin and atypical cells"
     },
     {
-     "a": "Chest X‑ray (if CT unavailable)",
-     "b": "Detects peripheral mass or pleural effusion – suggests lung primary"
+     "a": "CT chest/abdomen/pelvis",
+     "b": "Stages disease; assesses local invasion and nodal involvement"
     },
     {
-     "a": "Abdominal ultrasound",
-     "b": "Identifies mass, organomegaly, ascites – useful when CT not accessible"
+     "a": "FDG-PET-CT",
+     "b": "Detects distant metastases not seen on CT"
     },
     {
-     "a": "Serum CEA (carcinoembryonic antigen)",
-     "b": "Monitors treatment response; elevated >5 ng/mL may support colorectal/gastric origin"
+     "a": "Tumour markers (CEA, CA19-9)",
+     "b": "Monitors treatment response and disease recurrence"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Adenocarcinoma is a malignant tumour arising from glandular epithelial cells that secrete mucus or other substances. It most often affects lung, colon, stomach, cervix and breast in low-resource settings.",
+   "b": [
+    "Benign adenoma: non-invasive glandular growth, no basement membrane breach, no distant spread.",
+    "Squamous cell carcinoma: nests of keratinising cells without gland formation or mucin.",
+    "Transitional cell carcinoma: umbrella cells with squamous differentiation, typical of urinary tract.",
+    "Small cell carcinoma: neuroendocrine tumour with small cells, salt-and-pepper chromatin, no glands.",
+    "Metastatic adenocarcinoma: same histology as primary but found at a distant site.",
+    "Granulation tissue: healing inflammation with new vessels, not malignant glands."
+   ],
+   "t": [
+    {
+     "a": "Biopsy with H&E stain",
+     "b": "Shows invasive glands and confirms adenocarcinoma versus benign or other malignant types."
     },
     {
-     "a": "Immunohistochemistry panel (CK7, CK20, CDX2, ER, HER2)",
-     "b": "Helps locate primary when metastasis is first presentation"
+     "a": "Mucicarmine or PAS stain",
+     "b": "Demonstrates intracellular mucin, supporting glandular differentiation."
+    },
+    {
+     "a": "Immunohistochemistry CK7, CK20, CDX2",
+     "b": "Helps identify the primary organ when the tumour is metastatic."
     }
    ]
   },
   {
    "h": "Grading and staging",
-   "p": "Staging follows the TNM system (Tumour size/extent, Node involvement, Metastasis) specific to each organ; grading is histologic.",
+   "p": "Tumour grade describes how abnormal the glands look; stage describes size, local spread, lymph nodes and distant metastases. The TNM system is used for most adenocarcinomas and guides treatment choices.",
    "b": [
-    "T1‑T4 based on depth of invasion (e.g., colorectal T1 = submucosa, T4 = serosa or adjacent organ)",
-    "N0‑N2 based on number and location of regional lymph nodes",
-    "M0 vs M1 distinguishes resectable from metastatic disease",
-    "Stage I‑IV integrates TNM; higher stage predicts poorer survival",
-    "Grade 1 (well) → better prognosis; Grade 3 (poor) → aggressive behaviour"
+    "Grade 1: well-formed glands, closely resembling normal tissue, usually slower growing.",
+    "Grade 2: moderately formed glands, intermediate differentiation and behaviour.",
+    "Grade 3: poorly formed glands or solid sheets, more aggressive and likely to spread.",
+    "T stage: tumour size and depth of invasion into the organ wall or nearby structures.",
+    "N stage: cancer cells in regional lymph nodes, assessed by biopsy or imaging.",
+    "M stage: distant metastases present, such as liver, lung, bone or brain deposits."
+   ],
+   "t": [
+    {
+     "a": "TNM staging",
+     "b": "Combines tumour, node and metastasis findings to assign stage I to IV and direct therapy."
+    }
    ]
   },
   {
-   "h": "Complications and prognosis",
-   "p": "Complications arise from local invasion, metastasis, and treatment side‑effects.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Early-stage disease is usually treated with surgery to remove the tumour and draining lymph nodes. Locally advanced disease may add radiotherapy or systemic drugs before or after surgery. Metastatic disease is treated mainly with systemic anticancer drugs, with radiotherapy for symptom control.",
    "b": [
-    "Obstructive jaundice (pancreatic/ biliary adenocarcinoma)",
-    "Intestinal obstruction or perforation (colorectal)",
-    "Superior vena cava syndrome (lung)",
-    "Hypercalcaemia from bone metastases",
-    "Cachexia and anemia worsen functional status",
-    "Five‑year survival varies: lung ~15 %, colorectal ~60 % (stage‑dependent), gastric ~30 %"
+    "Stage I: surgical removal of the tumour with clear margins and regional lymph node dissection.",
+    "Stage II: surgery followed by adjuvant drugs if high-risk features such as poor grade or node involvement.",
+    "Stage III: neoadjuvant or adjuvant drugs plus radiotherapy, then surgery when resectable.",
+    "Stage IV: systemic anticancer drugs to slow disease and relieve symptoms; surgery only for complications.",
+    "Radiotherapy: uses high-energy beams to kill cancer cells in a defined field, often with drugs.",
+    "Palliative radiotherapy: shrinks painful bone deposits or relieves airway or bowel obstruction."
    ]
   },
   {
-   "h": "Treatment principles",
-   "p": "Management combines curative surgery, systemic therapy, and supportive care, adapted to resource availability.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Anticancer drugs kill rapidly dividing cells or block growth signals. Most are cytotoxic and affect normal dividing tissues, causing predictable toxicities that require monitoring.",
    "b": [
-    "Surgery with negative margins is first‑line for resectable disease",
-    "Adjuvant chemotherapy (e.g., platinum‑based for lung, fluoropyrimidine‑based for colorectal) improves survival",
-    "Targeted therapy (EGFR, HER2) only when molecular testing is feasible",
-    "Radiotherapy for local control (e.g., cervical, rectal) when surgery not possible",
-    "Palliative care: analgesia, nutritional support, management of effusions"
+    "Platinum agents: form DNA cross-links, preventing replication; renal toxicity requires hydration and kidney function checks.",
+    "Antimetabolites: block DNA synthesis during S phase; bone marrow suppression needs blood count monitoring.",
+    "Taxanes: stabilise microtubules and stop cell division; neuropathy and hypersensitivity need observation.",
+    "Anthracyclines: intercalate DNA and inhibit topoisomerase II; cumulative dose can damage heart muscle.",
+    "Targeted agents: block specific receptors or pathways such as HER2 or EGFR; rash and diarrhoea are common.",
+    "Immunotherapy: releases immune checkpoints so T cells attack tumour; immune-related colitis or pneumonitis may occur."
    ]
   },
   {
-   "h": "Clinical‑pathological correlations",
-   "p": "Linking morphology with clinical behaviour guides management decisions.",
+   "h": "Complications and oncological emergencies",
+   "p": "Adenocarcinoma grows locally and spreads via lymphatics or bloodstream, causing organ dysfunction and systemic illness. In low-resource settings, late presentation is common due to limited screening programmes.",
    "b": [
-    "Well‑differentiated tumours often present earlier and are surgically resectable",
-    "Poorly differentiated tumours have higher nodal involvement and need systemic therapy",
-    "Mucinous adenocarcinoma of the colon may present with mucin‑filled ascites (pseudomyxoma peritonei)",
-    "HPV‑positive cervical adenocarcinoma responds better to radiotherapy",
-    "Biomass‑related lung adenocarcinoma often harbours EGFR mutations, influencing targeted therapy choice"
+    "Obstruction of the organ of origin causing inability to swallow, defaecate or pass urine",
+    "Metastatic spread to liver, lungs, bones or brain producing organ-specific failure",
+    "Paraneoplastic syndromes such as hypercalcaemia or syndrome of inappropriate antidiuretic hormone",
+    "Superior vena cava obstruction from mediastinal lymph node compression",
+    "Bleeding from the tumour surface leading to anaemia or overt haemorrhage",
+    "Secondary infections such as pneumonia from aspiration or obstructed airways"
    ]
   },
   {
-   "h": "Exam approach",
-   "p": "When faced with a suspected adenocarcinoma, follow a systematic bedside and investigative pathway.",
+   "h": "Screening, follow-up and prognosis",
+   "p": "Early detection improves survival; prognosis depends on stage at diagnosis, histological grade and patient performance status. Treatment aims to control disease and preserve organ function.",
    "b": [
-    "Take focused history: organ‑specific symptoms, risk exposures (smoking, biomass, infections)",
-    "Perform targeted exam: auscultate lungs, palpate abdomen, inspect breast/cervix",
-    "Order tissue diagnosis first; if unavailable, use imaging and tumour markers to guide urgent referral",
-    "Stage disease before committing to curative surgery",
-    "Discuss multidisciplinary plan: surgery, chemo, radiotherapy, palliative care"
+    "Tissue biopsy with histology and immunohistochemistry confirms diagnosis and subclassifies tumour",
+    "Imaging such as CT chest/abdomen or endoscopy assesses local extent and distant metastases",
+    "Staging systems (TNM) determine treatment options and predict likely outcome",
+    "Regular follow-up with clinical examination and imaging detects recurrence early",
+    "Adjuvant chemotherapy or radiotherapy after surgery improves survival in eligible patients",
+    "Palliative care focuses on symptom relief and quality of life when cure is not possible"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe dyspnoea or massive hemoptysis",
-  "Acute bowel obstruction with vomiting",
-  "Rapidly rising bilirubin with right‑upper‑quadrant pain (obstructive jaundice)",
-  "Unexplained high‑grade fever with neutropenia after chemotherapy"
+  "worsening shortness of breath",
+  "coughing blood",
+  "unexplained weight loss of 5% or more in 1 month",
+  "new abdominal pain or change in bowel habits",
+  "persistent vomiting or inability to keep fluids down"
  ],
  "faq": [
   {
-   "q": "Is every glandular tumour an adenocarcinoma?",
-   "a": "Only malignant tumours that form invasive glands are called adenocarcinomas; benign glandular proliferations are adenomas."
+   "q": "What is the most common type of adenocarcinoma in low-resource settings?",
+   "a": "Lung adenocarcinoma is the most frequent, followed by colorectal, stomach, cervix and breast."
   },
   {
-   "q": "Can adenocarcinoma be cured without surgery?",
-   "a": "In early‑stage disease (e.g., T1N0) some organ sites (e.g., early gastric) may be treated with endoscopic resection, but surgery remains the main curative option."
+   "q": "Can adenocarcinoma be prevented?",
+   "a": "Yes, screening (colonoscopy, cervical smear, mammography) and avoiding risk factors (biomass smoke, H. pylori infection, smoking) reduce incidence."
   },
   {
-   "q": "Why is immunohistochemistry important?",
-   "a": "It identifies the tissue of origin when the primary tumour is unknown, guiding appropriate treatment."
+   "q": "Is adenocarcinoma hereditary?",
+   "a": "Some types run in families (e.g. BRCA and breast/ovarian); genetic counselling is advised for strong family history."
   }
  ],
  "exam": [
-  "A 45‑year‑old woman with chronic biomass fuel exposure presents with a peripheral lung mass and cough. Which molecular test would you request and why? — EGFR mutation analysis; positive result guides EGFR‑TKI therapy, especially in non‑smokers.",
-  "A patient from a rural clinic has occult blood on stool testing and a 3‑cm ulcerated colonic lesion on sigmoidoscopy. What is the next step in staging? — Perform CT of abdomen/pelvis and chest to assess T, N, and M status before surgery.",
-  "During a breast exam you find a firm, ill‑defined mass with skin dimpling. Core biopsy shows poorly differentiated adenocarcinoma, ER‑negative, HER2‑positive. What systemic therapy is indicated? — HER2‑targeted therapy (trastuzumab) combined with chemotherapy; avoid hormonal therapy because ER‑negative.",
-  "A 60‑year‑old man with known gastric adenocarcinoma develops new ascites. Cytology shows malignant cells. How does this finding alter management? — Indicates peritoneal metastasis (M1), shifting treatment from curative surgery to palliative chemotherapy.",
-  "Explain why a high serum CEA is not diagnostic of colorectal cancer in low‑resource settings. — CEA can be elevated in smoking, inflammation, and other cancers; it is only useful for monitoring after tissue diagnosis.",
-  "A patient with HIV presents with weight loss and a right‑sided colonic mass. What additional infection‑related risk should you consider? — Chronic infection with human papillomavirus or EBV can accelerate colorectal carcinogenesis in immunosuppressed hosts.",
-  "You have only an ultrasound available. How can you use it to differentiate a hepatic adenocarcinoma metastasis from a benign hemangioma? — Look for irregular margins, heterogeneous echotexture, and rapid wash‑out on Doppler; hemangioma shows well‑defined, peripheral nodular enhancement.",
-  "During a cervical screening a biopsy shows glandular atypia. Which HPV genotype testing is most relevant? — HPV 16 and 18, as they are most strongly linked to cervical adenocarcinoma.",
-  "A patient with stage III colon cancer is planned for adjuvant therapy but lacks access to oxaliplatin. What alternative regimen can be used? — Fluoropyrimidine (5‑FU) based therapy alone, acknowledging slightly lower efficacy.",
-  "What are the red‑flag signs that require urgent referral for a suspected lung adenocarcinoma? — Massive hemoptysis, new-onset severe dyspnoea, pleural effusion causing respiratory compromise, and rapid weight loss."
+  "What is the most common histological subtype of adenocarcinoma in the lung? — Adenocarcinoma, often arising from peripheral type II pneumocytes or bronchioalveolar stem cells, and strongly associated with biomass fuel smoke in low-resource settings.",
+  "How does adenocarcinoma of the stomach differ from lymphoma? — Adenocarcinoma arises from glandular mucosa and is linked to chronic H. pylori infection, whereas lymphoma is a lymphoid malignancy; biopsy and immunohistochemistry distinguish them.",
+  "Why is surgical resection often the primary treatment for localized adenocarcinoma? — It offers the only curative intent; staging dictates operability and need for adjuvant therapy.",
+  "What role does immunohistochemistry play in classifying adenocarcinoma? — CK7/CK20/CDX2 patterns help identify the organ of origin, guiding treatment and prognosis.",
+  "How does Barrett oesophagus relate to adenocarcinoma risk? — Columnar metaplasia increases risk, but most GORD patients never develop cancer; surveillance endoscopy is recommended.",
+  "What is the significance of mucin production in adenocarcinoma diagnosis? — Mucin detected with PAS or mucicarmine confirms glandular differentiation, a key diagnostic criterion.",
+  "Why are peripheral lung adenocarcinomas often associated with never-smokers in East Africa? — Biomass fuel smoke and air pollution are major environmental risk factors distinct from tobacco.",
+  "How does colorectal adenocarcinoma typically arise? — Most arise from dysplastic adenomas or serrated pathways over years; screening colonoscopy detects precursor lesions.",
+  "What tumour markers are used in breast adenocarcinoma? — Estrogen receptor, progesterone receptor and HER2 status guide endocrine and targeted therapy decisions.",
+  "Why is eradicating H. pylori recommended in gastric adenocarcinoma prevention? — It reduces long-term risk, especially for MALT lymphoma and adenocarcinoma.",
+  "What is the role of low-dose CT screening in lung adenocarcinoma? — It reduces mortality in high-risk smokers, but in low-resource settings symptom awareness and chest X-ray remain primary."
+ ],
+ "mcqs": [
+  {
+   "q": "A 58‑year‑old woman from rural Kenya presents with chronic cough, weight loss and a peripheral lung mass on chest X‑ray. She never smoked but uses biomass fuel for cooking. Histology shows glands with mucin production arising from type II pneumocytes. Which risk factor is most strongly associated with her tumour?",
+   "o": [
+    "Active cigarette smoking",
+    "Asbestos exposure",
+    "Biomass fuel smoke exposure",
+    "Silica dust inhalation",
+    "Radon gas exposure"
+   ],
+   "a": 2,
+   "e": "Biomass fuel smoke is a major risk factor for peripheral lung adenocarcinoma in women who never smoke in low‑resource settings. Cigarette smoking is more linked to squamous cell carcinoma; asbestos, silica and radon are linked to other lung cancers."
+  },
+  {
+   "q": "A 62‑year‑old man undergoes colonoscopy for rectal bleeding. A 3 cm ulcerated polypoid lesion is found 12 cm from the anal verge; biopsy shows moderately differentiated adenocarcinoma. Which feature on histology best confirms the diagnosis of adenocarcinoma?",
+   "o": [
+    "Sheets of uniform small round cells",
+    "Keratin pearls",
+    "Invasive glands with loss of polarity",
+    "Nests of polygonal cells with eosinophilic cytoplasm",
+    "Spindle‑shaped cells in a storiform pattern"
+   ],
+   "a": 2,
+   "e": "Adenocarcinoma is defined by invasive glands that have lost normal polarity. Keratin pearls indicate squamous carcinoma; the other patterns describe different tumour types."
+  },
+  {
+   "q": "A 55‑year‑old woman with long‑standing gastro‑oesophageal reflux disease undergoes endoscopy. Biopsy of a distal oesophageal lesion shows columnar epithelium with goblet cells. Which condition does this histology represent and what is its malignant potential?",
+   "o": [
+    "Barrett oesophagus – high risk of adenocarcinoma",
+    "Barrett oesophagus – low risk of adenocarcinoma",
+    "Gastric ulcer – high risk of adenocarcinoma",
+    "Gastric ulcer – low risk of adenocarcinoma",
+    "Normal squamous mucosa"
+   ],
+   "a": 0,
+   "e": "Barrett oesophagus is columnar metaplasia with goblet cells in the distal oesophagus and confers an increased risk of oesophageal adenocarcinoma. Most people with reflux do not develop cancer, but the presence of Barrett changes the risk."
+  },
+  {
+   "q": "A 48‑year‑old woman from Tanzania presents with post‑menopausal bleeding. Endometrial sampling shows glands resembling normal endometrium but with complex architecture and nuclear atypia. Which subtype of endometrial adenocarcinoma is most likely?",
+   "o": [
+    "Serous carcinoma",
+    "Clear‑cell carcinoma",
+    "Carcinosarcoma",
+    "Endometrioid (type 1) adenocarcinoma",
+    "Mucinous adenocarcinoma"
+   ],
+   "a": 3,
+   "e": "Endometrioid (type 1) adenocarcinoma is the commonest endometrial cancer and shows glandular proliferation with atypia. Serous and clear‑cell types are less common and have different morphology."
+  },
+  {
+   "q": "A 60‑year‑old man with a history of chronic Helicobacter pylori infection undergoes upper GI endoscopy. Biopsy of a gastric ulcer shows irregular glands with mucin production and loss of polarity. Which immunohistochemical panel would best help confirm a gastric origin of this adenocarcinoma?",
+   "o": [
+    "CK7‑positive, CK20‑negative, CDX2‑negative",
+    "CK7‑negative, CK20‑positive, CDX2‑positive",
+    "CK7‑positive, CK20‑positive, CDX2‑positive",
+    "CK7‑negative, CK20‑negative, CDX2‑negative",
+    "CK7‑positive, CK20‑negative, CDX2‑positive"
+   ],
+   "a": 4,
+   "e": "Gastric adenocarcinoma typically expresses CK7 and CDX2, while CK20 is often negative or focal. This pattern helps distinguish it from colorectal tumours (CK20‑positive, CDX2‑positive)."
+  },
+  {
+   "q": "A 70‑year‑old woman from a low‑resource hospital presents with a breast lump. Core biopsy shows invasive glands forming tubules with mucin that stains with PAS. Which statement about this tumour is correct?",
+   "o": [
+    "It is most likely a lobular carcinoma",
+    "It is a mucinous adenocarcinoma of the breast",
+    "It is a squamous cell carcinoma",
+    "It is a sarcoma with glandular differentiation",
+    "It is a metastatic colorectal adenocarcinoma"
+   ],
+   "a": 1,
+   "e": "Mucinous (colloid) breast carcinoma is an adenocarcinoma that produces abundant extracellular mucin staining with PAS. Lobular carcinoma shows single‑file cells; squamous carcinoma and sarcoma have different histology; metastasis would require a different immunoprofile."
+  },
+  {
+   "q": "A 55‑year‑old woman with biopsy‑proven endometrioid endometrial adenocarcinoma stage IA desires fertility preservation. Which management is most appropriate?",
+   "o": [
+    "Total abdominal hysterectomy with bilateral salpingo‑oophorectomy",
+    "High‑dose progestin therapy",
+    "Radiotherapy to the pelvis",
+    "Lymphadenectomy only",
+    "Observation"
+   ],
+   "a": 1,
+   "e": "Progestin therapy can induce regression in early low‑grade endometrioid cancer and preserves fertility. Hysterectomy removes the uterus, radiotherapy is not first line, lymphadenectomy alone does not treat the primary lesion, and observation risks progression."
+  },
+  {
+   "q": "A 62‑year‑old man from rural Kenya presents with a peripheral lung mass, biopsy shows adenocarcinoma arising from type II pneumocytes. Which systemic therapy is first‑line in a resource‑limited setting without access to targeted agents?",
+   "o": [
+    "Carboplatin plus paclitaxel",
+    "Cisplatin alone",
+    "Gefitinib",
+    "Bevacizumab",
+    "Erlotinib"
+   ],
+   "a": 0,
+   "e": "Carboplatin plus paclitaxel is the standard platinum‑doublet regimen for non‑small cell lung adenocarcinoma when targeted therapy is unavailable. Single‑agent cisplatin is less effective, the other options are targeted agents not routinely accessible."
+  },
+  {
+   "q": "A 48‑year‑old man with a 3 cm ulcerated rectal adenocarcinoma 12 cm from the anal verge undergoes low anterior resection. Which postoperative complication is most specific to this surgery?",
+   "o": [
+    "Anastomotic leak",
+    "Pulmonary embolism",
+    "Urinary retention",
+    "Wound infection",
+    "Deep vein thrombosis"
+   ],
+   "a": 0,
+   "e": "An anastomotic leak is a surgery‑specific risk after low anterior resection. Pulmonary embolism, urinary retention, wound infection and DVT are general postoperative complications."
+  },
+  {
+   "q": "A 70‑year‑old woman with gastric adenocarcinoma and chronic H. pylori infection is scheduled for curative gastrectomy. Which peri‑operative measure reduces her long‑term cancer risk?",
+   "o": [
+    "Pre‑operative chemotherapy",
+    "Post‑operative radiotherapy",
+    "Eradication of H. pylori before surgery",
+    "High‑dose vitamin C supplementation",
+    "Prophylactic anticoagulation"
+   ],
+   "a": 2,
+   "e": "Eradicating H. pylori eliminates a known carcinogenic stimulus and lowers recurrence risk. Chemotherapy and radiotherapy are adjuvant, not preventive; vitamin C and anticoagulation have no proven effect on cancer risk."
+  },
+  {
+   "q": "A 35‑year‑old HIV‑positive woman with cervical adenocarcinoma (stage IB2) is planned for chemoradiation. Which chemotherapy agent should be avoided due to severe toxicity in low CD4 counts?",
+   "o": [
+    "Cisplatin",
+    "5‑Fluorouracil",
+    "Carboplatin",
+    "Methotrexate",
+    "Paclitaxel"
+   ],
+   "a": 3,
+   "e": "Methotrexate can cause profound myelosuppression in immunocompromised patients. Cisplatin and 5‑FU are standard radiosensitisers; carboplatin and paclitaxel are alternatives with manageable toxicity."
+  },
+  {
+   "q": "A 58‑year‑old man with metastatic colorectal adenocarcinoma presents with obstructive jaundice from liver metastases. Which palliative intervention provides the quickest relief of bilirubin elevation?",
+   "o": [
+    "Endoscopic biliary stenting",
+    "Percutaneous transhepatic cholangiography without stent",
+    "Systemic chemotherapy alone",
+    "Radiation to liver lesions",
+    "Surgical hepatic resection"
+   ],
+   "a": 0,
+   "e": "Endoscopic biliary stenting rapidly decompresses the biliary tree and lowers bilirubin. Percutaneous cholangiography without stent does not relieve obstruction, chemotherapy and radiation act slowly, and resection is not feasible in widespread disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four risk factors for adenocarcinoma of the stomach in low-resource settings.",
+   "marks": 5,
+   "answer": "Chronic H. pylori infection, tobacco use, diets high in salted or smoked foods, and family history of gastric cancer."
+  },
+  {
+   "q": "Describe the typical macroscopic appearance of a colorectal adenocarcinoma found on colonoscopy.",
+   "marks": 5,
+   "answer": "A polypoid or ulcerated lesion, often sessile or pedunculated, arising from a dysplastic adenoma or serrated pathway; biopsy confirms moderately differentiated adenocarcinoma."
+  },
+  {
+   "q": "Identify three histological features of endometrioid adenocarcinoma (type 1) of the cervix.",
+   "marks": 5,
+   "answer": "Glandular crowding, nuclear atypia with hyperchromasia, and increased mitotic figures confined to the lower third of the epithelium."
+  },
+  {
+   "q": "Explain why biomass fuel smoke is a risk factor for adenocarcinoma in non-smoking women in East Africa.",
+   "marks": 5,
+   "answer": "Long-term inhalation of particulate matter from biomass fuels causes chronic airway inflammation and DNA damage, predisposing to adenocarcinoma in never-smokers."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, pathogenesis, clinical features, and management of adenocarcinoma of the lung in a patient from a low-resource setting.",
+   "marks": 20,
+   "answer": "AETIOLOGY: Tobacco smoking is the dominant cause, but biomass fuel smoke and outdoor air pollution are major contributors in non-smoking women. Occupational exposures and genetic susceptibility also play roles. PATHOGENESIS: Cigarette carcinogens and pollutants induce chronic inflammation, oxidative stress, and genetic mutations in bronchial epithelium; alveolar type II cells or bronchioalveolar stem cells are the presumed cell of origin, with loss of surfactant regulation contributing to tumour-induced inflammation. CLINICAL FEATURES: Insidious onset of dyspnoea, persistent cough, haemoptysis, and weight loss; peripheral tumours may present with pleural effusion or superior vena cava syndrome. INVESTIGATIONS: Chest X-ray showing a pulmonary mass; contrast-enhanced CT to assess size and nodal involvement; biopsy via bronchoscopy or transthoracic needle aspiration confirms adenocarcinoma. Immunohistochemistry (CK7+, TTF-1+) helps establish diagnosis. MANAGEMENT: Staging with CT chest/abdomen and PET-CT; treatment depends on stage—surgery (lobectomy) for early-stage, chemotherapy (platinum-based doublets) for advanced disease, and radiotherapy for palliation or unresectable locally advanced disease. Targeted therapy against EGFR or ALK mutations is used if tested positive. COMPLICATIONS: Metastasis to brain, bone, liver, and adrenal glands; malignant pleural effusion; airway obstruction; and treatment-related toxicities such as neutropenia and fibrosis."
+  },
+  {
+   "q": "Outline the pathophysiology, diagnostic approach, and treatment strategy for adenocarcinoma of the oesophagus in a patient with long-standing GORD.",
+   "marks": 20,
+   "answer": "PATHOPHYSIOLOGY: Chronic gastro-oesophageal reflux causes mucosal injury, leading to Barrett oesophagus (metaplastic change to columnar epithelium). Persistent metaplasia and dysplasia can progress to oesophageal adenocarcinoma. DIAGNOSTIC APPROACH: Upper gastrointestinal endoscopy with systematic biopsies of the Barrett segment; histology confirms intestinal metaplasia or dysplasia. Oesophageal mucosal imaging (e.g., NBI) may target suspicious areas. Endoscopic ultrasound assesses tumour depth and nodal involvement. TREATMENT STRATEGY: Lifestyle modification and proton pump inhibitor therapy to control reflux. Endoscopic ablation (radiofrequency ablation) for high-grade dysplasia to prevent cancer progression. For invasive adenocarcinoma, treatment is multimodal: neoadjuvant chemoradiotherapy or chemotherapy followed by surgical resection (oesophagectomy); endoscopic mucosal resection for early cancer; and palliative endoscopic stenting or radiotherapy for advanced unresectable disease to relieve dysphagia."
+  }
  ],
  "related": [
-  "Squamous cell carcinoma",
-  "Small‑cell lung cancer",
-  "Gastric carcinoma",
-  "Colorectal carcinoma",
+  "Lung cancer",
+  "Colorectal cancer",
+  "Gastric cancer",
+  "Breast cancer",
   "Cervical cancer",
-  "Breast carcinoma",
-  "Tumour markers"
+  "Barrett oesophagus",
+  "H. pylori infection",
+  "Biomass fuel exposure"
  ],
- "kind": "pathology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-27",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-27",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

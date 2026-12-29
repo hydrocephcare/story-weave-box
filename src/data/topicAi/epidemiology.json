@@ -1,194 +1,434 @@
 {
  "medical": true,
- "clinicalScope": "Epidemiology as a public‑health discipline applied to common diseases and health problems in East African and other low‑resource hospital settings",
+ "clinicalScope": "Typhoid fever caused by Salmonella Typhi in East Africa",
+ "title": "Epidemiology of Typhoid Fever",
  "subject": "Public health",
- "summary": "Epidemiology studies how diseases spread, who gets them, and why. In East African hospitals it guides clinicians to recognise patterns, target limited resources and prevent illness.",
+ "summary": "Typhoid fever is a bacterial infection causing sustained high fever and abdominal symptoms. It spreads through contaminated food and water. In East Africa, it remains a major public health burden, especially in children and in areas with poor sanitation.",
  "aka": [
-  "Population health",
-  "Disease surveillance"
+  "Enteric fever",
+  "Salmonella Typhi infection"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Salmonella Typhi, a Gram-negative bacillus"
+  },
+  {
+   "a": "Spread",
+   "b": "Fecal-oral route via contaminated food and water"
+  },
+  {
+   "a": "Key test",
+   "b": "Blood culture remains the gold standard"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral azithromycin or intravenous ceftriaxone"
+  }
  ],
  "sections": [
   {
    "h": "Definition and scope",
-   "p": "Epidemiology is the systematic study of the distribution and determinants of health‑related states in populations, and the application of this knowledge to control health problems.",
+   "p": "Typhoid fever is a systemic bacterial infection caused by Salmonella Typhi, transmitted via the fecal-oral route. It primarily affects the small intestine, leading to fever, abdominal pain, and systemic toxicity.",
    "b": [
-    "Descriptive: person, place, time",
-    "Analytical: risk‑factor identification",
-    "Applied: planning interventions",
-    "Focus on communicable, non‑communicable and injury‑related conditions"
+    "It is a classic example of a waterborne and foodborne disease.",
+    "The infection is endemic in many low-resource settings in East Africa.",
+    "It is caused by a specific serovar of Salmonella enterica.",
+    "The disease is also known as enteric fever.",
+    "It is a major public health concern in the region."
    ]
   },
   {
    "h": "Epidemiology and burden",
-   "p": "In East Africa the leading causes of morbidity and mortality are infectious diseases (malaria, HIV, TB), perinatal conditions, and emerging non‑communicable diseases (hypertension, diabetes).",
+   "p": "Typhoid fever remains a significant public health problem in East Africa, with high incidence rates in children. The burden is closely linked to poor sanitation and limited access to clean water.",
    "b": [
-    "Malaria accounts for ~20% of outpatient visits in rural hospitals",
-    "HIV prevalence in adults 15‑49 y ranges 4‑7 % in most countries",
-    "TB incidence ≈ 200 per 100 000 population",
-    "Hypertension prevalence ≈ 25 % in urban adults"
+    "The incidence is highest in children aged 5-15 years.",
+    "It is endemic in many parts of Kenya and Uganda.",
+    "The burden is greatest in urban slums with poor sanitation.",
+    "The disease is a leading cause of fever in the region.",
+    "It contributes significantly to morbidity and healthcare costs."
    ]
   },
   {
    "h": "Determinants and risk factors",
-   "p": "Determinants are the social, economic, environmental and biological factors that shape disease patterns.",
+   "p": "The primary risk factor for typhoid fever is exposure to contaminated food and water. Other determinants include living conditions, sanitation infrastructure, and the presence of the bacteria in the environment.",
    "b": [
-    "Poverty → limited access to clean water, nutrition, health care",
-    "Agricultural work → exposure to vector habitats (mosquitoes, tsetse)",
-    "Urbanisation → crowding, air pollution, sedentary lifestyle",
-    "Genetic predisposition (e.g., sickle‑cell trait) interacts with infections"
+    "Consumption of raw or undercooked street foods is a major risk.",
+    "Contaminated drinking water is the most common source of infection.",
+    "Poor sanitation and lack of clean water are key determinants.",
+    "Living in crowded urban slums increases the risk of exposure.",
+    "Household contact with a case does not significantly increase risk."
    ]
   },
   {
    "h": "Surveillance and data interpretation",
-   "p": "Surveillance collects routine data to detect trends, outbreaks and evaluate interventions. In low‑resource settings, simple tools (paper registers, mobile SMS) are often used.",
-   "t": [
-    {
-     "a": "Weekly malaria case count",
-     "b": "Is transmission increasing? – Rising counts suggest outbreak; compare to seasonal baseline"
-    },
-    {
-     "a": "Maternal mortality audit",
-     "b": "What are preventable causes? – Identify delays in referral, hemorrhage, infection"
-    },
-    {
-     "a": "TB treatment success rate",
-     "b": "Is the program effective? – <85 % indicates need for adherence support"
-    },
-    {
-     "a": "Blood pressure screening data",
-     "b": "What proportion is uncontrolled? – Guides community‑based hypertension program"
-    }
+   "p": "Effective surveillance is crucial for tracking typhoid trends and guiding control measures. Data interpretation focuses on identifying outbreaks, understanding seasonal patterns, and evaluating the impact of vaccination programs.",
+   "b": [
+    "Routine reporting of fever cases helps monitor disease trends.",
+    "Laboratory confirmation is essential for accurate surveillance data.",
+    "Data is used to target interventions in high-risk areas.",
+    "Surveillance helps evaluate the effectiveness of vaccination campaigns.",
+    "It informs public health policies for prevention and control."
    ]
   },
   {
    "h": "Screening and prevention",
-   "p": "Screening aims to detect disease early when treatment is more effective; prevention reduces incidence.",
+   "p": "Typhoid fever, caused by Salmonella enterica serotype Typhi, remains a major public health challenge in East Africa where water contamination and poor sanitation drive transmission. In resource-limited settings, prevention relies on health education, improved water supplies, and vaccination for high-risk groups. Clinical recognition is key: patients present with prolonged fever, abdominal pain, and relative bradycardia, often misdiagnosed as malaria. Excluding malaria before initiating treatment is standard practice.",
    "b": [
-    "Malaria: intermittent preventive treatment in pregnancy (IPTp) and insecticide‑treated nets",
-    "HIV: provider‑initiated testing and counseling (PITC) in all admissions",
-    "Hypertension: opportunistic BP measurement at every clinic visit",
-    "Cervical cancer: visual inspection with acetic acid (VIA) where cytology unavailable"
+    "Typhoid conjugate vaccine (TCV) recommended for children from 6 months in endemic areas",
+    "Improved water chlorination and sanitation reduce fecal-oral transmission risk",
+    "Health education on handwashing and safe food handling for household contacts",
+    "Case isolation during acute illness prevents household and community spread",
+    "Travel vaccination advised for visitors to typhoid-endemic regions",
+    "Carrier screening and treatment of chronic shedders interrupts transmission cycles"
+   ],
+   "t": [
+    {
+     "a": "Widal test",
+     "b": "Rises in O and H agglutination titres confirm infection; four-fold rise between acute and convalescent sera is diagnostic"
+    },
+    {
+     "a": "Blood culture",
+     "b": "Gold standard; grows S. Typhi from blood in first week of illness, sensitivity decreases after antibiotics"
+    }
    ]
   },
   {
    "h": "Interventions and implementation",
-   "p": "Implementation science evaluates how best to deliver evidence‑based interventions within existing health‑system constraints.",
+   "p": "Managing typhoid in East African hospitals requires rapid exclusion of malaria and initiation of appropriate antibiotics while awaiting laboratory confirmation. Outpatient oral therapy suffices for uncomplicated cases, but severe disease with altered consciousness, intestinal bleeding, or perforation demands inpatient care and intravenous antibiotics. Public health measures must accompany clinical treatment to prevent outbreaks and further spread.",
    "b": [
-    "Task‑shifting: train community health workers to dispense antimalarials",
-    "Bundle care for obstetric hemorrhage (uterotonics, tranexamic acid, rapid transport)",
-    "Integrated NCD clinics: combine hypertension, diabetes and HIV follow‑up",
-    "Use of mHealth reminders for medication adherence"
+    "Avoid chloramphenicol due to toxicity and rising resistance patterns in the region",
+    "Supportive care includes antipyretics, fluid resuscitation, and nutritional support",
+    "Contact tracing and presumptive treatment of household contacts contain outbreak spread",
+    "Health facility infection control prevents transmission within wards and clinics"
+   ],
+   "t": [
+    {
+     "a": "Blood culture sensitivity",
+     "b": "Guides antibiotic choice; resistance to ampicillin, chloramphenicol, and cotrimoxazole common in East Africa"
+    },
+    {
+     "a": "Widal test interpretation",
+     "b": "Titre ≥1:160 supports diagnosis in endemic areas but lacks specificity for treatment decisions"
+    }
    ]
   },
   {
    "h": "Health systems and policy",
-   "p": "Strong health systems provide the platform for epidemiologic actions; policies translate data into action.",
+   "p": "Integrating typhoid control into routine health services strengthens overall disease surveillance and laboratory capacity. National immunization programs now include TCV in routine schedules where feasible, supplemented by catch-up campaigns. Strengthening water, sanitation, and hygiene (WASH) infrastructure provides long-term reduction in typhoid burden. Rational antibiotic use and stewardship programs combat emerging multidrug-resistant strains.",
    "b": [
-    "Essential medicines list ensures availability of first‑line drugs",
-    "District health information system (DHIS2) aggregates routine data",
-    "National malaria strategic plan sets targets for net coverage and case management",
-    "Financing: community health insurance schemes improve access"
+    "National typhoid surveillance systems track antibiotic resistance patterns and outbreak trends",
+    "Routine immunization with TCV integrated into Expanded Programme on Immunization (EPI)",
+    "WASH infrastructure investments deliver sustainable reduction in enteric fever incidence",
+    "Antibiotic stewardship restricts unnecessary third-generation cephalosporin use",
+    "Laboratory capacity building enables blood culture and antimicrobial susceptibility testing",
+    "Cross-border collaboration harmonizes treatment guidelines across East African nations"
+   ],
+   "t": [
+    {
+     "a": "Antimicrobial resistance surveillance",
+     "b": "Monitors emergence of extensively drug-resistant (XDR) S. Typhi lineages"
+    },
+    {
+     "a": "WASH indicators",
+     "b": "Improved water source and sanitation facilities correlate with decreased typhoid incidence"
+    }
    ]
   },
   {
    "h": "Equity and community engagement",
-   "p": "Equity means reducing health gaps between groups; community engagement ensures interventions are culturally acceptable.",
+   "p": "Typhoid disproportionately affects children and underserved populations in resource-constrained settings, requiring targeted approaches that respect cultural practices and address access barriers. Community health workers play a vital role in health education, early case detection, and treatment adherence support. Engaging local leaders and leveraging trusted communication channels improves vaccine acceptance and health-seeking behavior. Reducing financial barriers through subsidized diagnostics and treatment ensures equitable access.",
    "b": [
-    "Engage tribal leaders to promote bed‑net use",
-    "Gender‑sensitive outreach for antenatal care in pastoralist communities",
-    "Subsidised transport vouchers for remote patients",
-    "Participatory mapping of disease hotspots"
+    "Community health workers educate on early symptom recognition and prompt treatment seeking",
+    "School-based hygiene programs promote handwashing and safe water storage practices",
+    "Vaccination campaigns reach hard-to-access populations through mobile clinics and outreach",
+    "Gender-sensitive approaches address barriers women face in accessing health facilities",
+    "Subsidized rapid diagnostic tests improve access for low-income households",
+    "Participatory surveillance involving community members enhances outbreak detection and response"
+   ],
+   "t": [
+    {
+     "a": "Health system equity",
+     "b": "Rural and urban slum populations experience higher typhoid burden due to limited WASH access"
+    },
+    {
+     "a": "Cultural health beliefs",
+     "b": "Traditional remedies may delay appropriate antibiotic treatment; engagement respects these while promoting evidence-based care"
+    }
    ]
   },
   {
    "h": "Monitoring and evaluation",
-   "p": "M&E tracks whether interventions achieve intended outcomes and informs course correction.",
+   "p": "In typhoid fever surveillance, clinical response and culture conversion are tracked to assess intervention impact. Public health follow-up identifies carriers and prevents ongoing transmission in the community.",
    "b": [
-    "Process indicators: % of health facilities reporting weekly malaria data",
-    "Outcome indicators: reduction in under‑5 malaria admissions by 30 % in 2 years",
-    "Impact indicators: decline in age‑standardised mortality rate",
-    "Use of rapid assessment surveys when routine data are incomplete"
+    "Fever clearance after 5 days of appropriate antibiotics signals treatment success",
+    "Stool or urine cultures at completion of therapy detect persistent carriage",
+    "Household contact screening identifies asymptomatic carriers early",
+    "Water quality monitoring correlates with community infection trends",
+    "Antibiotic susceptibility patterns guide local empiric therapy choices",
+    "Relapse rates are monitored to evaluate treatment duration adequacy"
    ]
   },
   {
    "h": "Clinical relevance",
-   "p": "Clinicians use epidemiologic information at the bedside to shape differential diagnoses, ordering of investigations and empiric therapy.",
+   "p": "Typhoid fever remains a major cause of prolonged febrile illness in East African hospitals, particularly among children and travelers. Recognizing the characteristic presentation avoids unnecessary antimalarial exposure and enables targeted isolation.",
    "b": [
-    "High local malaria incidence → treat febrile patient with ACT pending test",
-    "TB hotspot → consider TB in chronic cough even with negative sputum if resources limited",
-    "Seasonal cholera surge → early rehydration and oral cholera vaccine campaigns",
-    "Rising hypertension prevalence → screen all adult admissions"
+    "Prolonged unexplained fever ≥3 days is the cardinal presenting feature",
+    "Abdominal pain and constipation often accompany the systemic illness",
+    "Relative bradycardia and rose spots support the clinical suspicion",
+    "Failure to respond to antimalarials strongly suggests alternative etiology",
+    "Leukopenia rather than leukocytosis is a key haematological clue",
+    "Complication rates rise significantly without prompt antibiotic treatment"
    ]
   },
   {
    "h": "Common limitations",
-   "p": "Low‑resource settings face data quality, diagnostic capacity and workforce challenges.",
+   "p": "Definitive diagnosis of typhoid fever is frequently delayed in low-resource settings due to imperfect test availability and cross-reactivity. These constraints often force reliance on clinical case definitions alone.",
    "b": [
-    "Incomplete registers → under‑reporting of deaths",
-    "Delayed laboratory confirmation (e.g., culture) → reliance on clinical algorithms",
-    "Staff turnover → loss of surveillance expertise",
-    "Limited internet connectivity → delayed data upload"
+    "Blood culture sensitivity drops after 5 days of antibiotic exposure",
+    "Widal test lacks standardization and suffers from high false-positive rates",
+    "Stool culture may remain negative despite active intestinal infection",
+    "Limited access to molecular platforms delays etiological confirmation",
+    "Differentiation from other febrile illnesses is often clinically driven",
+    "Carrier state detection relies on repeated sampling over weeks"
    ]
   },
   {
    "h": "Exam approach",
-   "p": "Examiners test ability to translate epidemiologic data into clinical decisions, public‑health planning and critical appraisal of surveillance systems.",
+   "p": "Examiners frequently present clinical vignettes requiring identification of typhoid fever from differentials and application of rational investigation strategies. Focus on recognizing the classic triad and knowing when to escalate diagnostics.",
    "b": [
-    "Interpret a trend graph of malaria cases and suggest next step",
-    "Identify key risk factors for an outbreak of typhoid in a refugee camp",
-    "Design a simple surveillance tool for postpartum hemorrhage",
-    "Critique the use of a single‑site study to estimate national HIV prevalence"
+    "Ask about travel history to endemic areas and recent antibiotic use",
+    "Look for the classic triad: sustained fever, abdominal symptoms, and leukopenia",
+    "Distinguish from malaria by absence of parasitemia and relative bradycardia",
+    "Request blood culture before starting antibiotics if clinically feasible",
+    "Interpret a rising Widal titre as supportive but not diagnostic alone",
+    "Plan cholecystectomy for confirmed gallbladder carrier with complications"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden surge in deaths or severe illness clusters",
-  "Unexplained high fever (>38 °C) in >3 days with no response to standard therapy",
-  "Rapidly increasing respiratory distress in a ward during rainy season"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is epidemiology important for a bedside doctor?",
-   "a": "It tells you which diseases are most likely in your setting, guiding empiric treatment and appropriate investigations."
+   "q": "How is typhoid fever diagnosed when blood cultures are unavailable?",
+   "a": "Prolonged unexplained fever ≥3 days with abdominal symptoms, toxemia, leukopenia, and failure to respond to antimalarials, supported by local epidemiology."
   },
   {
-   "q": "What if laboratory tests are unavailable?",
-   "a": "Use syndromic algorithms based on local disease prevalence and clinical patterns, and document uncertainty for later confirmation."
+   "q": "What is the mainstay of typhoid fever prevention in resource-limited settings?",
+   "a": "Improved water supply, sanitation, hygiene (WASH) and typhoid conjugate vaccination in endemic areas."
   },
   {
-   "q": "How often should surveillance data be reviewed?",
-   "a": "At minimum weekly for acute infections; monthly for chronic conditions; and quarterly for program evaluation."
+   "q": "How does typhoid fever differ from malaria in endemic regions?",
+   "a": "Typhoid presents with prolonged fever, relative bradycardia, abdominal symptoms and leukopenia; malaria typically has cyclic fevers, thrombocytopenia and responds to antimalarials."
   }
  ],
  "exam": [
-  "A 4‑year‑old presents with fever, cough and night sweats in a high‑TB district – which epidemiologic factor most strongly supports starting empiric TB therapy? — High local TB incidence and prolonged cough >2 weeks.",
-  "You notice a 30 % rise in malaria admissions over two weeks; what is the first public‑health action? — Verify data, then trigger an outbreak response (vector control, community net distribution).",
-  "A district hospital lacks culture facilities; a patient with sepsis is not improving on antimalarials – how do you decide on empiric antibiotics? — Apply local bacterial prevalence data (e.g., gram‑negative bacilli common in urinary sepsis) and use broad‑spectrum agents recommended by national guidelines.",
-  "During a cholera outbreak, what surveillance indicator best measures control success? — Decrease in proportion of acute watery diarrhoea cases testing positive for Vibrio cholerae.",
-  "Explain why task‑shifting to community health workers can improve malaria case management. — Increases access to rapid diagnostic tests and ACTs, reduces delays, and aligns with WHO recommendations for low‑resource settings.",
-  "A health‑facility audit shows 40 % of maternal deaths occur after referral; what determinant does this highlight? — Delays in transport and referral systems (health‑system factor).",
-  "How would you evaluate the impact of a new hypertension screening program after 12 months? — Compare baseline and follow‑up prevalence of uncontrolled BP, assess treatment initiation rates, and calculate reduction in stroke admissions.",
-  "What is the main limitation of using hospital‑based mortality data to estimate community disease burden? — Selection bias: only the most severe cases reach the hospital, under‑representing milder community cases.",
-  "In a refugee camp, you observe a spike in diarrhoea; which risk factor is most likely driving it? — Overcrowding and inadequate water‑sanitation facilities.",
-  "Describe one way to ensure equity when distributing insecticide‑treated nets. — Prioritise households without previous net ownership and vulnerable groups (pregnant women, children <5 y)."
+  "What are the key clinical features suggesting typhoid fever in a febrile patient? — Prolonged fever ≥3 days, abdominal symptoms, relative bradycardia, leukopenia, and toxemia.",
+  "How is typhoid fever confirmed when blood cultures are not available? — By clinical criteria: prolonged unexplained fever, abdominal symptoms, toxemia, leukopenia, and failure to respond to antimalarials, supported by local epidemiology.",
+  "What public health measures prevent typhoid fever in East Africa? — Improved water supply, sanitation, hygiene (WASH) and typhoid conjugate vaccination in endemic areas.",
+  "Why is empirical antibiotic treatment for typhoid started before laboratory confirmation in resource-limited settings? — Because cultures are often delayed or unavailable, and treatment is needed for prolonged unexplained fever with characteristic features.",
+  "What distinguishes typhoid fever from malaria in a patient with prolonged fever? — Typhoid features relative bradycardia, abdominal symptoms and leukopenia; malaria typically has cyclic fevers, thrombocytopenia and responds to antimalarials.",
+  "Which antibiotic class is avoided in typhoid treatment due to high resistance? — Fluoroquinolones, due to widespread resistance in many endemic regions.",
+  "What is the recommended duration of antibiotic therapy for uncomplicated typhoid fever? — Typically 7-14 days, guided by clinical response and local guidelines.",
+  "How does typhoid fever present differently in children compared to adults in resource-limited settings? — Children may present with more non-specific symptoms, higher risk of complications, and fever may be less prolonged; clinical suspicion remains key.",
+  "What is the role of the Widal test in typhoid diagnosis in areas with limited laboratory resources? — It is supportive but not definitive due to high background titres and cross-reactivity; clinical criteria remain primary.",
+  "Which vaccination strategy is recommended for typhoid control in high-risk endemic areas? — Typhoid conjugate vaccination (TCV) offered to children and as catch-up campaigns, providing longer immunity and herd protection.",
+  "What follow-up is required after initiating treatment for typhoid fever? — Clinical reassessment at 48-72 hours for fever reduction and symptom improvement; stool cultures may be checked to confirm eradication."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old man from rural Kenya presents with 10 days of sustained fever, relative bradycardia, and abdominal pain. He has not responded to a 5-day course of artemether-lumefantrine. What is the most likely diagnosis?",
+   "o": [
+    "Acute HIV infection",
+    "Typhoid fever",
+    "Malaria relapse",
+    "Viral hemorrhagic fever",
+    "Tuberculosis"
+   ],
+   "a": 1,
+   "e": "Typhoid fever classically presents with prolonged unexplained fever ≥3 days, abdominal symptoms, and failure to respond to antimalarials. Relative bradycardia supports the diagnosis. HIV and TB typically have different fever patterns. Malaria relapse would not explain the 10-day fever without parasitemia."
+  },
+  {
+   "q": "Which clinical sign is most characteristic of typhoid fever during physical examination?",
+   "o": [
+    "Jaundice with hepatomegaly",
+    "Rose spots on the trunk",
+    "Generalized lymphadenopathy",
+    "Clubbing of fingers",
+    "Aortic regurgitation murmur"
+   ],
+   "a": 1,
+   "e": "Rose spots are pathognomonic for typhoid fever, appearing as pink macules on the trunk and abdomen in approximately 30% of patients. Jaundice suggests hepatitis or malaria. Lymphadenopathy is more typical of TB or HIV. Clubbing and aortic regurgitation are chronic findings not associated with acute typhoid."
+  },
+  {
+   "q": "In a resource-limited setting where blood culture is unavailable, which laboratory finding best supports a diagnosis of typhoid fever?",
+   "o": [
+    "Leukocytosis with neutrophilia",
+    "Thrombocytosis",
+    "Leukopenia with lymphocytosis",
+    "Elevated CRP alone",
+    "Normal WBC count"
+   ],
+   "a": 2,
+   "e": "Leukopenia (WBC <4000/µL) is a hallmark of typhoid fever, occurring in 50-80% of cases. Thrombocytosis may occur in early disease. Leukocytosis suggests bacterial infection other than typhoid. Isolated CRP elevation is non-specific and seen in many infections."
+  },
+  {
+   "q": "A patient with typhoid fever testing positive for HIV should influence management by:",
+   "o": [
+    "Withholding antibiotics until CD4 count is available",
+    "Using the same first-line antibiotic regimen as HIV-negative patients",
+    "Requiring hospitalization for all HIV-coinfected cases",
+    "Avoiding fluoroquinolones due to high resistance risk",
+    "Stopping antiretroviral therapy during acute infection"
+   ],
+   "a": 3,
+   "e": "Typhoid fever in HIV-coinfected patients carries a higher risk of treatment failure and complications due to antibiotic resistance patterns. Fluoroquinolones are often avoided as first-line in many settings. Standard antibiotic regimens remain appropriate, but treatment failure is more common and requires culture-directed therapy."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm typhoid fever in a patient who has received one dose of antibiotics?",
+   "o": [
+    "Blood culture",
+    "Stool culture",
+    "Bone marrow culture",
+    "Widal test",
+    "Rapid antigen test"
+   ],
+   "a": 2,
+   "e": "Bone marrow culture has the highest sensitivity (80-90%) for typhoid fever diagnosis, especially after antibiotic exposure. Blood culture sensitivity drops to 40-70%. Stool culture is less sensitive. Widal test has poor sensitivity and specificity in endemic areas. Rapid antigen tests are not widely validated."
+  },
+  {
+   "q": "A patient returns from Tanzania with 14 days of fever, now showing abdominal distension and altered mental status. Which complication should be excluded first?",
+   "o": [
+    "Intestinal hemorrhage",
+    "Perforation with peritonitis",
+    "Encephalopathy due to hyperammonemia",
+    "Myocarditis",
+    "Hepatic failure"
+   ],
+   "a": 1,
+   "e": "Intestinal hemorrhage and perforation are the most life-threatening complications of typhoid fever, typically occurring in weeks 2-3 of illness. Altered mental status in this setting should prompt immediate assessment for hemorrhage (occult GI bleeding) and perforation. Hepatic failure and myocarditis are less common."
+  },
+  {
+   "q": "A 12‑year‑old in a rural Tanzanian hospital has fever for 5 days, abdominal pain, constipation, and a negative malaria test. Which epidemiologic factor most supports typhoid fever?",
+   "o": [
+    "Recent travel to a coastal city",
+    "Exposure to poultry",
+    "Consumption of street‑vended unpasteurised fruit juice",
+    "Recent vaccination with oral polio vaccine",
+    "Recent use of antimalarial drugs"
+   ],
+   "a": 2,
+   "e": "Unpasteurised fruit juice is a common vehicle for Salmonella Typhi in East Africa. Travel to coastal cities and poultry exposure are less specific. Polio vaccine does not protect against typhoid. Antimalarial use suggests alternative diagnosis but does not support typhoid."
+  },
+  {
+   "q": "In a low‑resource district hospital, which laboratory test gives the highest yield for confirming typhoid fever when blood culture capacity is limited?",
+   "o": [
+    "Widal agglutination test",
+    "Stool culture on MacConkey agar",
+    "Rapid antigen detection test on urine",
+    "PCR on dried blood spots",
+    "Bone‑marrow culture"
+   ],
+   "a": 0,
+   "e": "The Widal test, despite low specificity, is the most available test in many East African settings and is used to support diagnosis when cultures are unavailable. Stool culture is less sensitive early in disease. Urine antigen tests are not standard. PCR and bone‑marrow culture require advanced labs."
+  },
+  {
+   "q": "A pregnant woman in her second trimester presents with probable typhoid fever. Which antimicrobial is recommended as first‑line therapy in East Africa?",
+   "o": [
+    "Ciprofloxacin",
+    "Azithromycin",
+    "Chloramphenicol",
+    "Ceftriaxone",
+    "Trimethoprim‑sulfamethoxazole"
+   ],
+   "a": 3,
+   "e": "Ceftriaxone is safe in pregnancy and effective against multidrug‑resistant Salmonella Typhi. Ciprofloxacin is contraindicated in pregnancy. Azithromycin is an alternative but less available. Chloramphenicol has marrow toxicity. TMP‑SMX is not recommended for typhoid."
+  },
+  {
+   "q": "Which complication is most likely to develop in a child with untreated typhoid fever in a low‑resource setting?",
+   "o": [
+    "Acute respiratory distress syndrome",
+    "Hepatic encephalopathy",
+    "Intestinal perforation",
+    "Renal cortical necrosis",
+    "Septic arthritis"
+   ],
+   "a": 2,
+   "e": "Intestinal perforation is the classic severe complication of untreated typhoid, especially in children. ARDS and hepatic encephalopathy are rare. Renal cortical necrosis and septic arthritis are uncommon in typhoid."
+  },
+  {
+   "q": "During an outbreak, which public health measure most effectively reduces typhoid transmission in East African urban slums?",
+   "o": [
+    "Mass distribution of insecticide‑treated nets",
+    "Booster vaccination with typhoid conjugate vaccine",
+    "Construction of latrines",
+    "Weekly deworming campaigns",
+    "Health education on handwashing only"
+   ],
+   "a": 1,
+   "e": "Typhoid conjugate vaccine boosters have shown rapid reduction in incidence during outbreaks. Latrine construction helps long‑term but slower. Nets and deworming target other diseases. Handwashing alone is insufficient without safe water."
+  },
+  {
+   "q": "A 30‑year‑old HIV‑positive man with CD4 count 180 cells/µL presents with fever and abdominal pain. Which factor increases his risk of severe typhoid disease?",
+   "o": [
+    "Use of cotrimoxazole prophylaxis",
+    "Recent antiretroviral therapy initiation",
+    "Low CD4 count",
+    "Previous BCG vaccination",
+    "Living at altitude"
+   ],
+   "a": 2,
+   "e": "A CD4 count below 200 cells/µL predisposes to severe bacterial infections, including typhoid. Cotrimoxazole does not increase risk. ART initiation may cause IRIS but is not a direct risk factor. BCG and altitude are unrelated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three clinical features supporting a probable typhoid fever diagnosis in a patient with prolonged fever in East Africa.",
+   "marks": 5,
+   "answer": "Prolonged unexplained fever ≥3 days, abdominal symptoms (e.g., constipation or diarrhoea), and toxemia (e.g., relative bradycardia, rose spots). Leukopenia and failure to respond to antimalarials further support the diagnosis."
+  },
+  {
+   "q": "Describe the significance of a negative blood culture in a suspected typhoid fever case from a low-resource setting.",
+   "marks": 5,
+   "answer": "A negative blood culture does not exclude typhoid fever due to prior antibiotic use, intermittent bacteraemia, and limited laboratory capacity. Empirical diagnosis relies on clinical criteria and epidemiological context when cultures are unavailable."
+  },
+  {
+   "q": "Identify two public health measures used to control typhoid fever outbreaks in East African communities.",
+   "marks": 5,
+   "answer": "Improving water source safety and sanitation infrastructure, and conducting health education on handwashing and safe food handling to interrupt faecal-oral transmission."
+  },
+  {
+   "q": "Explain why a patient failing antimalarial treatment should raise suspicion of typhoid fever in a malaria-endemic area.",
+   "marks": 5,
+   "answer": "Typhoid fever presents with prolonged fever and abdominal symptoms that mimic or coexist with malaria. Failure to respond to antimalarials suggests an alternative or concurrent infection, warranting assessment for enteric fever."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the epidemiology, clinical presentation, and public health approach to typhoid fever in East African hospital settings.",
+   "marks": 20,
+   "answer": "**Epidemiology and Definition** Typhoid fever, caused by *Salmonella enterica* serotype Typhi, remains a significant public health challenge in East Africa where sanitation infrastructure is limited. It is transmitted exclusively via the faecal-oral route, often through contaminated water or food. Incidence is highest in children and young adults, with seasonal peaks coinciding with rainy seasons that overwhelm sewage systems. In resource-limited settings, delayed culture results make epidemiology clinically driven. **Clinical Presentation** The typical case presents with insidious onset of sustained fever lasting more than three days, often accompanied by abdominal pain, constipation (more common in children), and headache. Toxic appearance may be disproportionate to fever severity. Characteristic findings include relative bradycardia, rose-coloured macules on the trunk (rose spots), and hepatosplenomegaly. Laboratory features typically show leukopenia rather than leukocytosis, and C-reactive protein may be mildly elevated. The diagnosis is suspected clinically when fever is unexplained and fails to respond to appropriate antimalarial therapy in endemic areas. **Investigations and Public Health Approach** In settings where blood cultures are delayed or unavailable, a probable diagnosis is made based on prolonged unexplained fever (≥3 days), abdominal symptoms, toxemia, leukopenia, and failure to respond to antimalarials, supported by local epidemiology. Public health control focuses on improving water supply chlorination, sanitation coverage, and health education promoting handwashing and safe food handling. Antimicrobial resistance is an emerging concern, making judicious antibiotic use and surveillance critical components of outbreak management. **Management and Complications** Treatment is with appropriate antibiotics based on local resistance patterns, typically a single oral dose of azithromycin or a short course of fluoroquinolones where susceptibility is confirmed. Supportive care includes fluid replacement and fever management. Complications, though less common with prompt treatment, include intestinal perforation, haemorrhage, and neurological involvement (typhoid encephalopathy). Early recognition and treatment significantly reduce mortality, which remains high in untreated cases, particularly among vulnerable populations."
+  }
  ],
  "related": [
-  "Disease surveillance",
-  "Outbreak investigation",
-  "Health‑system strengthening",
-  "Maternal and child health",
-  "Non‑communicable disease control",
-  "Vector‑borne disease control",
-  "Health equity"
+  "Typhoid fever epidemiology",
+  "Enteric fever surveillance",
+  "Waterborne diseases in East Africa",
+  "Typhoid conjugate vaccination",
+  "Antimicrobial resistance in enteric fever",
+  "Clinical fever assessment in resource-limited settings",
+  "Diarrheal disease differentiation",
+  "Public health outbreak response"
  ],
  "kind": "publicHealth",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-23",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-23",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

@@ -1,160 +1,530 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Acute appendicitis is inflammation of the vermiform appendix, usually due to obstruction. It presents with periumbilical pain shifting to the right iliac fossa, anorexia, and low‑grade fever. Prompt diagnosis and surgery prevent perforation and sepsis.",
+ "clinicalScope": "Acute inflammation of the vermiform appendix in a general population",
+ "title": "Acute Appendicitis",
+ "subject": "Surgery",
+ "summary": "Acute appendicitis is inflammation of the appendix, often due to obstruction, causing pain that moves from the belly button to the lower right side. In medical terms, it is an acute inflammatory condition of the vermiform appendix, typically presenting with periumbilical pain migrating to the right iliac fossa, anorexia, and low-grade fever.",
  "aka": [
-  "Acute appendicitis",
-  "Appendiceal inflammation"
+  "acute appendicitis",
+  "ruptured appendix",
+  "perforated appendix"
+ ],
+ "glance": [
+  {
+   "a": "Obstruction",
+   "b": "Luminal blockage by faeces, lymphoid hyperplasia or foreign body"
+  },
+  {
+   "a": "Spread",
+   "b": "Inflammation spreads from the appendix lumen to the serosa"
+  },
+  {
+   "a": "Key test",
+   "b": "Right iliac fossa tenderness, rebound tenderness and guarding"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Emergency appendicectomy with antibiotics"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Inflammation of the appendix caused by luminal obstruction or infection. Diagnosis combines history, physical exam, and selective imaging.",
+   "h": "Definition and classification",
+   "p": "Acute appendicitis is inflammation of the vermiform appendix, usually due to obstruction. It presents with periumbilical pain shifting to the right iliac fossa, anorexia, and low‑grade fever. Prompt diagnosis and surgery prevent perforation and sepsis.",
    "b": [
-    "Classic migration of pain from periumbilical to RLQ",
-    "Rovsing's sign, psoas sign, or obturator sign supports diagnosis",
-    "Adult Appendicitis Score (AAS) ≥ 7 or Paediatric Appendicitis Score (PAS) ≥ 7 suggests surgery"
+    "Acute appendicitis is inflammation of the vermiform appendix, usually due to obstruction.",
+    "It presents with periumbilical pain shifting to the right iliac fossa, anorexia, and low‑grade fever.",
+    "Prompt diagnosis and surgery prevent perforation and sepsis.",
+    "The appendix can be inflamed, gangrenous, or perforated.",
+    "Classification is based on the degree of inflammation and presence of perforation."
    ],
    "t": [
     {
-     "a": "Ultrasound (or CT if available)",
-     "b": "Does the appendix appear enlarged (>6 mm) or non‑compressible? Positive imaging confirms appendicitis; a normal scan does not fully exclude early disease."
+     "a": "Classic presentation",
+     "b": "Pain migrates from periumbilical to right iliac fossa with anorexia and low-grade fever"
     },
     {
-     "a": "White blood cell count",
-     "b": "Is leukocytosis present (>10 ×10⁹/L) with neutrophilia? Supports inflammation but can be normal early; rely on clinical picture if unavailable."
+     "a": "Physical sign",
+     "b": "McBurney point tenderness in the right lower quadrant near the classic appendiceal point"
     }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Appendicitis is a common surgical emergency worldwide. In East Africa, it is a leading cause of acute abdominal pain and emergency surgery. The incidence is higher in developed countries but remains significant in low-resource settings.",
+   "b": [
+    "Appendicitis is a common surgical emergency worldwide.",
+    "In East Africa, it is a leading cause of acute abdominal pain and emergency surgery.",
+    "The incidence is higher in developed countries but remains significant in low-resource settings.",
+    "It affects all age groups but is most common in young adults.",
+    "Perforation rates are higher in children and in low-resource settings due to delayed presentation."
+   ],
+   "t": [
+    {
+     "a": "Age distribution",
+     "b": "Most common in young adults, but can occur at any age"
+    },
+    {
+     "a": "Regional pattern",
+     "b": "Leading cause of acute abdominal pain and emergency surgery in East Africa"
+    }
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The appendix is a narrow, worm-like tube attached to the cecum at the base of the taenia coli. Its blood supply comes from the appendicular artery, a branch of the ileocolic artery. It is innervated by the parasympathetic fibers of the vagus nerve and sympathetic fibers from T10-L1.",
+   "b": [
+    "The appendix is a narrow, worm-like tube attached to the cecum at the base of the taenia coli.",
+    "Its blood supply comes from the appendicular artery, a branch of the ileocolic artery.",
+    "It is innervated by the parasympathetic fibers of the vagus nerve and sympathetic fibers from T10-L1.",
+    "The base of the appendix is fixed to the cecum, while the tip can be retrocecal, pelvic, or subcecal.",
+    "The appendix is located in the right lower quadrant, near McBurney's point."
+   ],
+   "t": [
+    {
+     "a": "Blood supply",
+     "b": "Appendicular artery, a branch of the ileocolic artery"
+    },
+    {
+     "a": "Innervation",
+     "b": "Parasympathetic fibers from the vagus nerve and sympathetic fibers from T10-L1"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The most common cause of appendicitis is obstruction of the appendiceal lumen, often by a faecolith. Other causes include lymphoid hyperplasia, foreign bodies, and tumours. Risk factors include age, family history, and a diet low in fibre.",
+   "b": [
+    "The most common cause of appendicitis is obstruction of the appendiceal lumen, often by a faecolith.",
+    "Other causes include lymphoid hyperplasia, foreign bodies, and tumours.",
+    "Risk factors include age, family history, and a diet low in fibre.",
+    "Lymphoid hyperplasia is a common cause in children and young adults.",
+    "A diet low in fibre may contribute to the formation of faecoliths."
+   ],
+   "t": [
+    {
+     "a": "Primary cause",
+     "b": "Obstruction of the appendiceal lumen, often by a faecolith"
+    },
+    {
+     "a": "Other causes",
+     "b": "Lymphoid hyperplasia, foreign bodies, and tumours"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Appendicitis begins when luminal obstruction traps secretions, increasing intraluminal pressure and compromising microcirculation. This initiates inflammation that progresses to necrosis and potential perforation if untreated.",
+   "b": [
+    "Obstruction triggers increased intraluminal pressure within the appendix",
+    "Ischemia develops as microcirculation is compromised by rising pressure",
+    "Inflammatory exudate accumulates, causing visceral pain around the umbilicus",
+    "Pain localizes to the right iliac fossa as inflammation involves the parietal peritoneum",
+    "Perforation risk rises significantly after 48-72 hours of untreated obstruction",
+    "Localized peritonitis or abscess formation may occur if contained perforation happens"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Grossly, the appendix becomes enlarged, hyperaemic, and may develop pus or gangrene. Microscopically, there is neutrophilic infiltration, vascular congestion, and potential transmural involvement as disease progresses.",
+   "b": [
+    "Appendix distends with fluid and becomes edematous in early stages",
+    "Mural hyperaemia and pus formation appear with disease progression",
+    "Gangrene may develop if ischemia persists beyond critical threshold",
+    "Transmural necrosis occurs in advanced cases before perforation",
+    "Microscopy shows dense neutrophilic infiltrate within appendix wall",
+    "Perforation leads to localized or diffuse peritonitis in surrounding abdomen"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients typically present with periumbilical pain that localizes to the right iliac fossa, accompanied by anorexia, nausea, and low-grade fever. Examination may reveal tenderness, guarding, and rebound in the right lower quadrant.",
+   "b": [
+    "Periumbilical pain migrates to right iliac fossa within hours of onset",
+    "Anorexia almost always accompanies the pain presentation",
+    "Nausea and vomiting may occur, often preceding fever development",
+    "Low-grade fever typically appears if inflammation becomes significant",
+    "McBurney point tenderness on deep palpation of right lower quadrant",
+    "Rebound tenderness may indicate peritoneal irritation from inflammation"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Key historical features include pain migration, anorexia, and symptom duration. Abdominal examination should systematically assess for right lower quadrant tenderness, guarding, and signs of peritoneal irritation, with attention to ruling out alternative diagnoses.",
+   "b": [
+    "Document pain onset location and migration pattern over time",
+    "Assess for anorexia as it has high specificity for appendicitis",
+    "Examine right iliac fossa for tenderness and rebound percussion",
+    "Check for Rovsing sign: left lower quadrant pressure eliciting right pain",
+    "Assess for psoas sign with hip extension eliciting right lower quadrant pain",
+    "Obtain urinary symptoms history to exclude urinary tract pathology"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and scoring tools help confirm appendicitis and assess severity when the clinical picture is uncertain.",
+   "b": [
+    "Ultrasound visualises an appendix >6mm calibre or peri‑appendiceal fluid in thin patients; non‑compressibility supports the diagnosis.",
+    "CT scan is the gold standard: non‑enhancing appendix wall, peri‑appendiceal fat stranding, and abscess detection.",
+    "CBC shows leukocytosis (>10×10⁹/L) with neutrophilia; a left shift supports inflammation.",
+    "serial measurements help monitor progression.",
+    "AAS ≥5 points or PAS ≥2 points raises pre‑test probability; use these scores to guide imaging requests."
+   ],
+   "t": [
+    {
+     "a": "Ultrasound",
+     "b": "Question: Is the appendix dilated or is there peri‑appendiceal fluid? Result: Non‑compressible blind‑ended blind‑ended blind‑ended structure >6 mm confirms appendicitis."
+    },
+    {
+     "a": "CT scan",
+     "b": "Question: Are there wall thickening, fat stranding, or abscess? Result: Non‑enhancing appendix wall and peri‑appendiceal fat stranding confirm complicated appendicitis."
+    },
+    {
+     "a": "CBC (WBC)",
+     "b": "Question: Is there leukocytosis? Result: WBC >10×10⁹/L with neutrophilia supports acute inflammation."
+    },
+    {
+     "a": "Appendicitis Score (AAS/PAS)",
+     "b": "Question: Does the clinical score raise suspicion? Result: AAS ≥5 or PAS ≥2 increases probability; use to decide on imaging."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Many conditions mimic appendicitis; a systematic differential prevents missed diagnoses and unnecessary surgery.",
+   "b": [
+    "Right‑sided diverticulitis: older patients; RLQ mass and fever mimic appendicitis but often have a longer history.",
+    "Ovarian pathology (cyst torsion, ectopic pregnancy): in women of reproductive age; pregnancy test and ultrasound exclude these.",
+    "Mesenteric lymphadenitis: viral prodrome; diffuse RLQ tenderness without a mass differentiates it from appendicitis.",
+    "Gastroenteritis: diffuse abdominal pain, diarrhoea; absence of RLQ guarding makes appendicitis less likely.",
+    "Renal colic: flank pain radiating to groin; urinary symptoms or haematuria point to ureteric stone.",
+    "Ectopic pregnancy rupture: women; positive pregnancy test with intra‑uterine pregnancy excluded by ultrasound."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by intra‑operative findings or imaging: uncomplicated, gangrenous, perforated, or with abscess.",
+   "p": "Appendicitis progresses from simple inflammation to gangrene, perforation, and abscess; clinical and imaging findings dictate urgency.",
    "b": [
-    "Uncomplicated: inflamed but intact wall",
-    "Gangrenous: necrotic wall, high risk of perforation",
-    "Perforated: free air or fluid, requires broader antibiotics"
+    "Simple (early) appendicitis: <48 hours symptoms; confined inflammation; appendiceal wall thickening without perforation.",
+    "Complicated appendicitis: >48 hours symptoms; perforation, gangrene, or peri‑appendiceal abscess; higher perforation risk.",
+    "Ileus or paralytic obstruction: distended bowel, absent bowel sounds; may accompany perforated appendicitis.",
+    "Peritonitis: generalised abdominal rigidity, rebound tenderness; indicates rupture with spillage of faecal content.",
+    "Psoas sign: pain on passive extension of right hip; suggests retrocaecal appendix irritating the psoas muscle.",
+    "Rovsing sign: LLQ palpation causing RLQ pain; supports diagnosis but is not staging."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Obstruction is the primary trigger; infection may follow.",
+   "h": "Management, step by step",
+   "p": "The standard pathway is rapid assessment, analgesia, IV fluids, and timely appendicectomy; antibiotics adjunct in complicated cases.",
    "b": [
-    "Fecalith or stool impaction (most common)",
-    "Lymphoid hyperplasia (children, viral infections)",
-    "Parasites (e.g., Enterobius) in low‑resource settings",
-    "Tuberculous involvement of the appendix (rare, TB endemic areas)",
-    "Neoplasms (carcinoid, mucinous) – uncommon"
+    "Resuscitate with IV fluids; correct dehydration and electrolyte imbalance before theatre.",
+    "Analgesia: paracetamol ± opioids; do withhold analgesia solely to preserve exam findings.",
+    "IV antibiotics (ceftriaxzo + metronidazole) for complicated appendicitis or perforation; adjunct only, not substitute for surgery.",
+    "Appendicectomy (laparoscopic preferred): definitive treatment; within 24 hours of diagnosis for simple disease.",
+    "If abscess present: percutaneous drainage followed by interval appendicectomy after 6‑8 weeks.",
+    "Post‑op: early oral intake, wound care, and discharge when afebrile and tolerating oral fluids."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Pain evolution, systemic signs, and physical findings guide suspicion.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Acute appendicitis requires prompt surgical assessment. Uncomplicated cases may be managed with antibiotics or appendicectomy; perforation or abscess necessitates urgent surgery, drainage, and antibiotics.",
    "b": [
-    "Early: vague periumbilical pain, nausea, anorexia",
-    "Later: RLQ tenderness, guarding, rebound, low‑grade fever",
-    "Children/elderly may have atypical pain or absent fever"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Select tests that answer specific clinical questions; adapt when resources are limited.",
+    "Indication: suspected appendicitis with persistent pain, anorexia, and fever",
+    "Options: laparoscopic appendicectomy is standard; open surgery for perforation or previous abdominal surgery",
+    "Main steps: general anaesthesia, McBurney incision or laparoscopy, appendiceal base ligation, stump closure, peritoneal toileting",
+    "Structures at risk: ureter, iliac vessels, female adnexa, and bowel loops during dissection",
+    "Care afterwards: early ambulation, wound care, analgesia, and watch for wound infection or intra-abdominal abscess"
+   ],
    "t": [
     {
-     "a": "Focused abdominal exam",
-     "b": "Is there localized RLQ tenderness or peritoneal signs? Positive exam raises pre‑test probability."
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Is the appendix visualised and enlarged? Confirms diagnosis; if unavailable, proceed to surgery based on clinical score."
-    },
-    {
-     "a": "CT abdomen with contrast (if available)",
-     "b": "Does CT show an inflamed appendix, perforation, or abscess? Provides definitive staging."
+     "a": "WBC count",
+     "b": "Leukocytosis >15x10⁹/L supports inflammation; left shift indicates severity"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify patients at risk of rapid deterioration.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Perioperative and postoperative management relies on antibiotic coverage and analgesia. Regimens aim to cover Gram‑positive, Gram‑negative, and anaerobic flora.",
    "b": [
-    "Perforation → peritonitis, sepsis",
-    "Appendiceal abscess or phlegmon",
-    "Pediatric or immunocompromised patients may develop rapid sepsis"
+    "IV Ceftriaxzo + Metronidazole: dual Gram‑negative and anaerobic coverage for uncomplicated cases",
+    "Single‑agent Ceftriaxone: alternative where resistance is low; less anaerobic coverage",
+    "Analgesia: Paracetamol and opioid rescue; avoid NSAIDs if perforation suspected due to bleeding risk",
+    "Important adverse effects: anaphylaxis with beta‑lactams; C. difficile colitis with broad‑spectrum antibiotics",
+    "Monitor: temperature, wound signs, and renal function during antibiotic course",
+    "Contraindication: known anaphylaxis to beta‑lactams or metronidazole; pregnancy third trimester with metronidazole caution"
+   ],
+   "t": [
+    {
+     "a": "Procalcitonin",
+     "b": "Rises in bacterial infection; falling levels support antibiotic cessation"
+    },
+    {
+     "a": "Culture from appendix",
+     "b": "Guides targeted therapy if perforation found intra‑operatively"
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Definitive treatment is surgical removal; antibiotics cover typical flora.",
+   "h": "Complications and red flags",
+   "p": "Delayed diagnosis or inadequate treatment leads to local and systemic complications. Perforation risk increases with duration of symptoms and age.",
    "b": [
-    "Appendectomy (open or laparoscopic) – removes source of infection",
-    "Broad‑spectrum IV antibiotics (e.g., a third‑generation cephalosporin plus metronidazole) for uncomplicated cases",
-    "Add anaerobic coverage (metronidazole) and consider extended coverage (piperacillin‑tazobactam) if perforated or abscess present",
-    "Avoid monotherapy with aminoglycosides alone due to poor intra‑abdominal penetration"
+    "Perforation: occurs in ~30% if >48 hours of symptoms; spills faecal matter causing peritonitis",
+    "Abscess: localized collection requiring image‑guided drainage and prolonged antibiotics",
+    "Sepsis: fever, tachycardia, hypotension; mandates ICU resuscitation and broad‑spectrum antibiotics",
+    "Bowel obstruction: adhesions post‑appendicectomy; present with nausea, distension, and absent flatus",
+    "Stump appendicitis: rare recurrence if stump left behind; presents with recurrent RLQ pain",
+    "Red flags: persistent vomiting, inability to pass urine, rising WBC, or free air on imaging"
+   ],
+   "t": [
+    {
+     "a": "Abdominal X‑ray",
+     "b": "Free sub‑phrenic air indicates perforation; non‑specific in early appendicitis"
+    },
+    {
+     "a": "Ultrasound findings",
+     "b": "Non‑compressible appendix >6 mm, peri‑appendiceal fluid, or abscess"
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Post‑operative care focuses on wound healing and monitoring for infection.",
+   "h": "Special groups",
+   "p": "Presentation and management vary by age, physiological state, and comorbidity. Low‑resource settings must adapt diagnostics and thresholds.",
    "b": [
-    "Review wound daily; educate on signs of infection",
-    "In low‑resource settings, ensure adequate hydration and early oral intake when tolerated",
-    "No specific primary prevention; prompt treatment of fecaliths or parasites may reduce risk"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic right lower quadrant pain.",
-   "b": [
-    "Mesenteric adenitis",
-    "Right‑sided colic (ureteric stone)",
-    "Crohn’s disease of the terminal ileum",
-    "Gynecologic pathology (ovarian torsion, ectopic pregnancy)",
-    "Acute cholecystitis (especially in atypical presentations)"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Beware of false‑negative or misleading findings.",
-   "b": [
-    "Normal WBC or CRP early in disease – do not rule out appendicitis",
-    "Ultrasound may miss a retrocecal appendix; consider CT if suspicion remains high",
-    "Pregnancy can shift appendix location, altering exam findings"
+    "Pregnancy: uterus displaces appendix; consider right‑sided pain with vomiting; safe imaging with ultrasound first",
+    "Breastfeeding: most antibiotics compatible; prefer cephalexin or amoxicillin‑clavulanate; monitor infant for diarrhea",
+    "Newborns and children: atypical presentation; look for vomiting, pallor, or refusal to feed; ultrasound is first line",
+    "Older people: diminished pain response; may present with confusion, delirium, or vague abdominal discomfort",
+    "Kidney disease: adjust antibiotic dosing; avoid nephrotoxic agents if possible; monitor creatinine",
+    "Liver disease: metronidazole contraindicated if severe hepatic impairment; prefer single‑agent regimens",
+    "HIV: no specific appendicitis regimen; ensure immune status is considered; standard antibiotics apply"
+   ],
+   "t": [
+    {
+     "a": "Pregnancy test",
+     "b": "Required before any radiation or certain drugs; essential in reproductive‑age patients"
+    },
+    {
+     "a": "Renal function tests",
+     "b": "Guide antibiotic clearance; creatinine >1.5 mmol/L requires dose adjustment"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening abdominal pain, fever >38 °C, vomiting, or signs of peritonitis",
-  "Rapid heart rate, low blood pressure, or altered mental status – possible sepsis"
+  "Worsening pain with inability to pass gas or stool",
+  "High fever or rigors suggesting perforation",
+  "Signs of peritonitis like rigid abdomen or inability to walk"
  ],
  "faq": [
   {
-   "q": "Why does pain start around the umbilicus?",
-   "a": "Visceral afferents from the appendix travel with the mid‑gut to T10, producing periumbilical pain before the parietal peritoneum is inflamed."
+   "q": "How is acute appendicitis diagnosed in low-resource settings?",
+   "a": "Clinical assessment with history of migrating pain, anorexia, and examination signs like Rovsing's; ultrasound is first-line imaging."
   },
   {
-   "q": "When is non‑operative management appropriate?",
-   "a": "In selected uncomplicated cases where surgery is unavailable, antibiotics alone may be used, but recurrence risk remains."
+   "q": "What distinguishes appendicitis from mesenteric lymphadenitis?",
+   "a": "Appendicitis typically has migratory pain to the right iliac fossa and anorexia, while lymphadenitis often has prolonged fever and less specific pain migration."
   },
   {
-   "q": "What is the role of a fecalith?",
-   "a": "A fecalith blocks the lumen, leading to bacterial overgrowth, increased intraluminal pressure, and inflammation."
+   "q": "Why is opioid analgesia sometimes withheld in suspected appendicitis?",
+   "a": "Traditional concern that it may mask clinical signs, but current evidence suggests it does not significantly alter diagnosis when used judiciously."
   }
  ],
  "exam": [
-  "Explain the pathophysiological steps from luminal obstruction to perforation in acute appendicitis.",
-  "Interpret an Adult Appendicitis Score of 8 and outline the next management steps.",
-  "List three red‑flag signs that indicate a perforated appendix and the immediate treatment required."
+  "What are the classic presenting symptoms of acute appendicitis — key points of a good answer",
+  "How does the Appendicitis Inflammatory Marker (AIM) score assist diagnosis — key points of a good answer",
+  "Why is the white cell count often normal early in appendicitis — key points of a good answer",
+  "What does a positive Rovsing's sign indicate — key points of a good answer",
+  "Why is urinary frequency considered a differential diagnosis feature — key points of a good answer",
+  "What is the significance of the psoas sign in appendicitis — key points of a good answer",
+  "Why should a digital rectal examination be performed — key points of a good answer",
+  "What are the indications for urgent surgical review — key points of a good answer",
+  "How does pregnancy alter the clinical presentation of appendicitis — key points of a good answer",
+  "What are the risks of delayed appendicitis diagnosis — key points of a good answer",
+  "Why is the Alvarado score widely used in resource-limited settings — key points of a good answer"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has periumbilical pain that has moved to the right iliac fossa, anorexia, and low-grade fever. Which condition best fits this presentation?",
+   "o": [
+    "Acute appendicitis",
+    "Acute cholecystitis",
+    "Peptic ulcer disease",
+    "Mesenteric ischaemia",
+    "Inferior myocardial infarction"
+   ],
+   "a": 0,
+   "e": "Migratory right iliac fossa pain with anorexia is classic for acute appendicitis; cholecystitis causes right upper quadrant pain, ulcer disease causes epigastric pain, ischaemia causes severe out-of-proportion pain, and inferior MI causes cardiac symptoms."
+  },
+  {
+   "q": "Which finding best describes McBurney-point tenderness?",
+   "o": [
+    "Tenderness in the right lower quadrant near the classic appendiceal point",
+    "Tenderness in the left lower quadrant",
+    "Tenderness in the epigastrium",
+    "Tenderness in the right upper quadrant",
+    "Tenderness in the left upper quadrant"
+   ],
+   "a": 0,
+   "e": "McBurney-point tenderness is right lower quadrant tenderness near the classic appendiceal point; it supports appendicitis but is not diagnostic alone."
+  },
+  {
+   "q": "Which sign involves left lower quadrant palpation provoking right lower quadrant pain?",
+   "o": [
+    "Rovsing sign",
+    "Psoas sign",
+    "Obturator sign",
+    "Murphy sign",
+    "Shifting dullness"
+   ],
+   "a": 0,
+   "e": "Rovsing sign is right lower quadrant pain elicited by left lower quadrant palpation; psoas and obturator signs test hip irritation, Murphy sign relates to the gallbladder, and shifting dullness detects ascites."
+  },
+  {
+   "q": "A patient has right iliac fossa pain, fever, and a raised white cell count. Which investigation is appropriate to help rule out appendicitis in a low-resource setting?",
+   "o": [
+    "Abdominal ultrasound",
+    "Chest X-ray",
+    "CT brain",
+    "Echocardiogram",
+    "Upper GI endoscopy"
+   ],
+   "a": 0,
+   "e": "Abdominal ultrasound can visualise the appendix and exclude appendicitis without radiation; the other tests do not assess the appendix."
+  },
+  {
+   "q": "Which scoring system is used for adults with suspected appendicitis?",
+   "o": [
+    "Adult Appendicitis Score",
+    "Paediatric Appendicitis Score",
+    "Glasgow Coma Scale",
+    "Child-Pugh score",
+    "APACHE II"
+   ],
+   "a": 0,
+   "e": "The Adult Appendicitis Score is for adults; the Paediatric Appendicitis Score is for children; the others assess consciousness, liver disease, or critical illness severity."
+  },
+  {
+   "q": "Which complication is most directly prevented by prompt diagnosis and surgery in appendicitis?",
+   "o": [
+    "Perforation and sepsis",
+    "Chronic gastritis",
+    "Gallstone formation",
+    "Myocardial infarction",
+    "Renal failure"
+   ],
+   "a": 0,
+   "e": "Timely appendicectomy prevents appendix perforation and subsequent sepsis; the other conditions are not direct complications of appendicitis."
+  },
+  {
+   "q": "A patient has right iliac fossa pain, anorexia, low-grade fever, and rebound tenderness. What is the most appropriate initial management?",
+   "o": [
+    "Discharge with oral analgesia",
+    "Start intravenous fluids and antibiotics and arrange urgent surgical review",
+    "Order an elective colonoscopy",
+    "Observe overnight with no treatment",
+    "Start oral laxatives"
+   ],
+   "a": 1,
+   "e": "Suspected appendicitis requires admission, IV fluids, IV antibiotics, and urgent surgical assessment; discharge, colonoscopy, observation, or laxatives risk perforation."
+  },
+  {
+   "q": "A patient with suspected appendicitis is found to have a perforated appendix with generalized peritonitis. Which complication is most directly associated?",
+   "o": [
+    "Acute pancreatitis",
+    "Diffuse peritonitis and possible sepsis",
+    "Chronic gastritis",
+    "Upper gastrointestinal bleeding",
+    "Portal hypertension"
+   ],
+   "a": 1,
+   "e": "Perforation spills enteric contents into the peritoneal cavity, causing diffuse peritonitis and potentially sepsis; the other options are not direct complications."
+  },
+  {
+   "q": "A pregnant patient in the third trimester presents with right iliac fossa pain and suspected appendicitis. Which special consideration is most important?",
+   "o": [
+    "Delay surgery until after delivery",
+    "Obstetric involvement and early surgical consultation because the appendix may be displaced",
+    "Treat only with oral antibiotics",
+    "Perform routine caesarean section first",
+    "Avoid all imaging"
+   ],
+   "a": 1,
+   "e": "Pregnancy alters appendix location and increases fetal risk, so early surgical and obstetric input is needed; surgery should not be automatically delayed."
+  },
+  {
+   "q": "Which finding best supports acute appendicitis on examination?",
+   "o": [
+    "Tenderness in the right iliac fossa",
+    "Jaundice",
+    "Left upper quadrant tenderness",
+    "Painless abdominal distension",
+    "Bradycardia"
+   ],
+   "a": 0,
+   "e": "Right iliac fossa tenderness is a key examination finding; jaundice, left upper quadrant tenderness, painless distension, and bradycardia point elsewhere."
+  },
+  {
+   "q": "A patient with suspected appendicitis is haemodynamically unstable with generalized peritonitis. What is the priority?",
+   "o": [
+    "Outpatient ultrasound",
+    "Resuscitation with IV fluids and urgent laparotomy",
+    "Oral antibiotics and discharge",
+    "Elective CT scan next week",
+    "Analgesia only"
+   ],
+   "a": 1,
+   "e": "Instability with peritonitis suggests perforation and sepsis, requiring immediate resuscitation and urgent surgical intervention."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the typical clinical course of pain in acute appendicitis.",
+   "marks": 5,
+   "answer": "Pain usually begins around the umbilicus as vague visceral pain. Over several hours it shifts to the right iliac fossa as parietal peritoneum becomes inflamed. Anorexia commonly develops early. Nausea may occur, and vomiting usually follows the onset of pain. A low-grade fever may be present."
+  },
+  {
+   "q": "Name two bedside examination findings that may support acute appendicitis and state what each shows.",
+   "marks": 5,
+   "answer": "Tenderness at McBurney point in the right iliac fossa suggests localised peritoneal irritation over the appendix. Rovsing sign is pain in the right iliac fossa when the left lower quadrant is palpated and released, suggesting peritoneal inflammation. Neither sign alone proves appendicitis."
+  },
+  {
+   "q": "List two scoring systems used to assess suspected appendicitis and state their patient groups.",
+   "marks": 5,
+   "answer": "The Adult Appendicitis Score is used in adults. The Paediatric Appendicitis Score is used in children. Both assign points for symptoms, signs and laboratory findings to estimate the likelihood of appendicitis."
+  },
+  {
+   "q": "State two important complications of delayed or untreated acute appendicitis.",
+   "marks": 5,
+   "answer": "The appendix may perforate, releasing intestinal contents into the peritoneal cavity. This can cause localised abscess or generalised peritonitis, leading to sepsis and septic shock if untreated."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss acute appendicitis under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Acute appendicitis is acute inflammation of the vermiform appendix. It most often follows luminal obstruction by faecolith, lymphoid hyperplasia, parasites or a foreign body. Obstruction raises intraluminal pressure and allows bacterial overgrowth. **Mechanism (4 marks)** Obstruction causes mucosal injury, bacterial invasion and wall oedema. The appendix becomes swollen, ischaemic and may necrose. Perforation then spills contents into the peritoneal cavity, causing localised or generalised peritonitis. **Clinical features (4 marks)** Pain typically starts around the umbilicus and migrates to the right iliac fossa over hours. Anorexia is common, with nausea and early low-grade fever. Tenderness is maximal in the right iliac fossa, often with guarding or rebound tenderness. Pain may worsen with coughing or movement. **Investigations (4 marks)** Assess vital signs and look for fever, tachycardia and peritoneal signs. Blood tests may show raised white-cell count and C-reactive protein. Urinalysis helps exclude urinary tract infection. Abdominal ultrasound may show a dilated, non-compressible appendix or an abscess, but a normal scan does not exclude appendicitis. **Management (4 marks)** Give intravenous fluids and broad-spectrum intravenous antibiotics. Provide analgesia and keep the patient nil by mouth. Urgent surgical consultation is required; appendicectomy is the definitive treatment. Perforation with abscess may need drainage and delayed surgery depending on local resources and patient condition. **Complications (4 marks)** Perforation can lead to localised abscess or generalised peritonitis. Sepsis and septic shock may follow. Wound infection, intra-abdominal abscess and adhesive bowel obstruction can occur after surgery. Delayed treatment increases all these risks."
+  }
  ],
  "related": [
-  "Acute abdomen",
-  "Peritonitis",
-  "Intestinal obstruction",
-  "Crohn’s disease",
-  "Gynecologic emergencies",
-  "Sepsis"
+  "Acute gastroenteritis",
+  "Mesenteric lymphadenitis",
+  "Crohn's disease",
+  "Gynaecological acute abdomen",
+  "Ruptured ectopic pregnancy",
+  "Typhoid fever",
+  "Pelvic inflammatory disease",
+  "Caecal carcinoma"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }
