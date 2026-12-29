@@ -1,65 +1,49 @@
 import fs from "node:fs";
 
-const read = (p) => fs.readFileSync(p, "utf8");
-const meta = read("api/og-meta.ts");
-const pagesMiddleware = read("functions/_middleware.ts");
-const sitemap = read("api/sitemap.js");
-const sitemapIndex = read("api/_lib/sitemap-index.js");
-const robots = read("public/robots.txt");
-const essayPage = read("src/pages/EssayStudy.tsx");
-const blogPost = read("src/pages/BlogPost.tsx");
-const essayPaper = read("src/lib/essayPaper.ts");
-const css = read("src/index.css");
-const auditScript = read("scripts/seo/audit-production.mjs");
-const libraryMeta = read("src/lib/libraryMeta.js");
-const libraryPrerender = read("scripts/library/prerender.mjs");
-const htmlTemplate = read("index.html");
-const seoLib = read("src/lib/seo.ts");
-const staticNotePage = read("src/pages/StaticNote.tsx");
-const neonSitemap = read("api/generate-sitemap.ts");
-const sitemapRoute = read("api/sitemap.js");
-const functionDispatcher = read("api/neon-functions.js");
+const read = (path) => fs.readFileSync(path, "utf8");
+const seo = read("src/lib/seo.ts");
+const seoCompat = read("src/lib/seo.js");
+const pageMeta = read("src/lib/pageMeta.js");
+const crawlerMeta = read("api/og-meta.ts");
 
 const checks = [
-  ["temporary crawler failures use retryable 503 responses", /status:\s*503/.test(meta) && /"retry-after":\s*"300"/.test(meta)],
-  ["only allowlisted legacy URLs can use high-confidence redirects", meta.includes("LEGACY_REDIRECT_PATHS") && meta.includes("score >= 0.72") && meta.includes("2 * overlap") && meta.includes("verifiedLegacyRedirect")],
-  ["temporary crawler failures do not permanently redirect to a section hub", !meta.includes("return permanentRedirect(safeSection)") && !meta.includes("const safeSection")],
-  ["interactive clinical cases are excluded from the sitemap", sitemap.includes("clinical") && sitemap.includes("case")],
-  ["exam start routes are excluded from the sitemap", sitemap.includes("exams") && sitemap.includes("start")],
-  ["sitemap filters known removed URLs", sitemap.includes("REMOVED_404") && sitemap.includes("weekly-pathology-exam-april-3-2026-sections-b-and-c")],
-  ["metadata API recognises both SEO audit user agents as crawlers", meta.includes('ua.includes("openseo-audit")') && meta.includes('ua.includes("ompathstudymonitor")')],
-  ["Cloudflare Pages routes crawler requests through the full metadata renderer", pagesMiddleware.includes('const target = new URL("/api/og-meta", request.url)') && pagesMiddleware.includes("mainOgMeta(new Request(target, request))")],
-  ["Cloudflare Pages preserves the requested topic path for crawler metadata", pagesMiddleware.includes('target.searchParams.set("path", path + url.search)') && pagesMiddleware.includes("mainOgMeta(new Request(target, request))")],
-  ["story crawler metadata includes sanitised article body content", meta.includes("function storyPlainText") && meta.includes("function storyBodyHtml") && meta.includes("bodyExtra = \"<article>\" + storyBodyHtml(rawStory) + \"</article>\"") && meta.includes("articleBody: plainStory.slice(0, 12000)")],
-  ["crawler metadata reads generated topic JSON pages", meta.includes("/topics/") && meta.includes("topicSlug") && meta.includes("topicRes.status !== 404")],
-  ["essay crawler metadata combines duplicate slug records", meta.includes("source_count: rows.length") && meta.includes('mergeQuestions("short_answer_questions")')],
-  ["published essay and SAQ papers recognise numbered question headings and model-answer sections", essayPaper.includes("questionHeading = /^#{1,6}") && essayPaper.includes("Model answer") && essayPaper.includes("paperHeadings.length >= 1")],
-  ["essay and SAQ articles route parsed questions through the rich per-question reveal cards", blogPost.includes("parseSaq(parserContent)") && blogPost.includes("if (isEssayPaper && saq)") && blogPost.includes("<SaqCard") && blogPost.includes("mdToHtml(item.answer, { skipTitle: true }).html")],
-  ["browser essay lookup uses the same six-to-twelve character ID suffix rule", essayPage.includes("replace(/-[0-9a-f]{6,12}$/i")],
-  ["shelf-rise keyframes use valid top-level CSS syntax", css.includes("@keyframes shelf-rise") && !css.includes(".paper-body@keyframes shelf-rise")],
-  ["Cloudflare Pages crawler detection includes SEO audit and production-monitor user agents", pagesMiddleware.includes("openseo-audit") && pagesMiddleware.includes("ompathstudymonitor")],
-  ["production SEO monitor uses the crawler-specific route and rejects generic page titles", auditScript.includes('const UA = "OpenSEO-Audit/1.0 OmpathStudySEOMonitor/1.0"') && auditScript.includes("generic app-shell title") && auditScript.includes("missing a primary H1 heading") && auditScript.includes("hidden from crawlers") && auditScript.includes("MIN_VISIBLE_WORDS") && auditScript.includes("visibleWordCount(html)") && auditScript.includes("too thin for indexing") && auditScript.includes("hidden prerender wrapper or blocking loader")],
-  ["production SEO monitor detects duplicate titles across sitemap samples", auditScript.includes("const titleOwners = new Map()") && auditScript.includes("Duplicate page title")],
-  ["static note metadata is length-limited and the AUB page uses concise O&G metadata", seoLib.includes("buildStaticNoteMeta") && staticNotePage.includes("buildStaticNoteMeta(note)") && seoLib.includes("candidate.length <= 60") && seoLib.includes("plain.length > 160")],
-  ["prerendered content is placed directly in the root before JavaScript loads", !htmlTemplate.includes(".prerendered") && !htmlTemplate.includes("clip:rect(0 0 0 0)") && libraryPrerender.includes('const emptyRoot = /<div id="root">') && libraryPrerender.includes('(?=<script type="module")') && libraryPrerender.includes('${body}</div>')],
-  ["static note titles and descriptions are capped before prerendering", libraryPrerender.includes("boundedSeoTitle") && libraryPrerender.includes("boundedSeoDescription") && libraryPrerender.includes("boundedSeoTitle(n.title") && libraryPrerender.includes("boundedSeoDescription(n.description)")],
-  ["library metadata is capped at search snippet lengths", libraryMeta.includes("boundedTitle") && libraryMeta.includes("boundedDescription") && libraryMeta.includes("value.length <= 60") && libraryMeta.includes("text.length <= 160")],
-  ["nested library folder titles preserve subject, parent and leaf context within the 60-character limit", libraryMeta.includes("const context = names.length > 2 ? names.slice(-2) : names.slice(1)") && libraryMeta.includes("const withYear =") && libraryMeta.includes("const withoutYear =") && libraryMeta.includes("candidate.length <= 60")],
-  ["thin deep library folders are noindexed and omitted from the sitemap", libraryMeta.includes("chain.length <= 1 || totalFiles >= 3") && libraryPrerender.includes("noindex: !indexable") && libraryPrerender.includes("data.updated, indexable")],
-  ["homepage is prerendered with substantive content for crawlers", libraryPrerender.includes('write("/", render({') && libraryPrerender.includes("Free medical notes, MCQs and exam resources for MBChB students") && libraryPrerender.includes("Practise and revise")],
-  ["library pages expose selected descendant resources to crawlers", libraryPrerender.includes("Selected resources in this section") && libraryPrerender.includes("collectDescendants")],
-  ["robots.txt publishes the primary sitemap", /Sitemap:\s*https:\/\/www\.ompathstudy\.com\/sitemap\.xml/i.test(robots)],
-  ["robots.txt permits public crawling by default", /User-agent:\s*\*\s*\nAllow:\s*\//i.test(robots)],
-  ["runtime robots.txt uses real line breaks rather than literal backslash-n text", sitemapIndex.includes('lines.join("\\n")') && !sitemapIndex.includes('lines.join("\\\\n")')],
-  ["dynamic sitemap reads published content through Neon rather than the retired Supabase Edge Function", neonSitemap.includes('from "@neondatabase/serverless"') && neonSitemap.includes("neon(databaseUrl)") && neonSitemap.includes("sql.query(") && !neonSitemap.includes("@neondatabase/neon-js") && !neonSitemap.includes("SupabaseAuthAdapter") && !neonSitemap.includes("Deno.env") && !neonSitemap.includes("new Response") && sitemapRoute.includes("/api/generate-sitemap") && !sitemapRoute.includes("strfwaqvxvkhjbqrwmla.supabase.co/functions/v1/generate-sitemap")],
-  ["published full papers are included in the exams sitemap", neonSitemap.includes('fetchAllPublished(sql, "full_papers"') && neonSitemap.includes('const path = `/papers/${paperSlug}`') && neonSitemap.includes("if (!includeExams) continue;")],
-  ["full-paper routes expose crawler metadata for MCQs and written model answers", meta.includes('section === "papers" && param') && meta.includes("fetchFullPaperBySlug(param)") && meta.includes("Section A: Multiple-choice questions") && meta.includes("Model answer")],
-  ["legacy generate-sitemap invocations use the Neon sitemap handler", functionDispatcher.includes('name === "generate-sitemap"') && functionDispatcher.includes("return generateSitemap(req, res)")],
+  ["directory SEO uses the configured production origin", /SITE_URL\\s*=\\s*"https:\\/\\/listings\\.kenyaadverts\\.co\\.ke"/.test(seo)],
+  ["canonical origin is normalised without a trailing slash", /SITE_URL\\s*=\\s*"https:\\/\\/listings\\.kenyaadverts\\.co\\.ke"\\s*;/.test(seo) && !/SITE_URL\\s*=\\s*"[^"]+\\/"/.test(seo)],
+  ["directory brand and title limits are defined", /SITE_NAME\\s*=\\s*"Escorts Hot"/.test(seo) && /MAX_TITLE\\s*=\\s*60/.test(seo)],
+  ["town, suburb, service and listing title pools are present", ["town", "suburb", "service", "listing"].every((kind) => new RegExp(`\\\\b${kind}:\\\\s*\\\\[`).test(seo))],
+  ["matching description pools are present", ["town", "suburb", "service", "listing"].every((kind) => new RegExp(`\\\\b${kind}:\\\\s*\\\\[`).test(seo.slice(seo.indexOf("export const DESC_POOLS"))))],
+  ["dynamic titles are truncated to the configured maximum", /return truncate\\(title, MAX_TITLE\\)/.test(seo)],
+  ["canonical URLs remove query strings and trailing path slashes", /path\\.split\\("\\?"\\)\\[0\\]\\.replace\\(\\/\\\\\\/\\+\\$\\//.test(seo) && /return \`\\$\\{SITE_URL\\}\\$\\{clean\\}\`/.test(seo)],
+  ["directory listing and service description helpers are retained", /export function buildListingDescription/.test(seo) && /export function buildServiceDescription/.test(seo)],
+  ["public slugs are normalised and UUID fragments are removed", /export function cleanPublicSlug/.test(seo) && /replace\\(\\/\\^\\[0-9a-f\\]/i.test(seo)],
+  ["legacy JavaScript SEO imports resolve through a compatibility entry", /export \\* from "\\.\\/seo\\.ts";/.test(seoCompat)],
+  ["fixed-page metadata remains in the directory page map", ["/", "/browse", "/locations", "/escorts", "/services", "/blog"].every((path) => pageMeta.includes(`"${path}"`))],
+  ["crawler metadata consumes the directory SEO helpers", ["buildTitle", "buildDescription", "buildListingDescription", "buildServiceDescription", "canonical", "keywords"].every((name) => crawlerMeta.includes(name))],
 ];
+
+function importedNames(source) {
+  const names = [];
+  const pattern = /import\\s*\\{([^}]+)\\}\\s*from\\s*["'][^"']*seo\\.js["']/g;
+  for (const match of source.matchAll(pattern)) {
+    for (const item of match[1].split(",")) {
+      const name = item.trim().replace(/^type\\s+/, "").split(/\\s+as\\s+/)[0].trim();
+      if (name) names.push(name);
+    }
+  }
+  return names;
+}
+
+const exportedNames = new Set(
+  [...seo.matchAll(/export\\s+(?:async\\s+)?(?:function|const|let|class|type|interface)\\s+(\\w+)/g)].map((match) => match[1]),
+);
+const imports = [...importedNames(pageMeta), ...importedNames(crawlerMeta)];
+const missing = [...new Set(imports.filter((name) => !exportedNames.has(name)))];
+checks.push(["all named imports used by page metadata and crawler metadata are exported", missing.length === 0]);
 
 let failed = false;
 for (const [label, ok] of checks) {
   console.log(`${ok ? "PASS" : "FAIL"}  ${label}`);
   if (!ok) failed = true;
 }
+if (missing.length) console.error("Missing SEO exports:", missing.join(", "));
 if (failed) process.exit(1);
