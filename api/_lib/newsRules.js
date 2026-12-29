@@ -194,6 +194,7 @@ export function problemsWith(report, sources) {
   if (!/^## For medical students/m.test(body) && report.section !== "training") out.push('A section headed "For medical students" is needed.');
   if (!Array.isArray(report.key) || report.key.length < 3 || report.key.length > 5) out.push("Three to five key points are needed.");
   if (/[\u2014]|as an ai|lorem ipsum|\bdelve\b|in conclusion/i.test(body)) out.push("Remove dashes used as pauses and stock phrases.");
+  if (/\b(?:the|this) (?:article|sources?|report provided|text) (?:does|do|did|says?|states?|notes?|gives?|mentions?)\b/i.test(body)) out.push("Never write about \"the article\" or \"the source\": state the fact itself, or leave the sentence out.");
   if (/https?:\/\//.test(body)) out.push("Links belong in the source list, not in the text.");
   if (sources) {
     const official = sources.some((s) => s.official);
