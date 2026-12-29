@@ -2,7 +2,7 @@
 // and publishes our own full explainer on each. "--look" only lists what it would write.
 import fs from "node:fs";
 import { SOURCES } from "./sources.mjs";
-import { pageText, countDay, pickEvents, readFeed } from "./pick.mjs";
+import { pageText, countDay, feedOnPage, pickEvents, readFeed } from "./pick.mjs";
 import { findPictures } from "./pictures.mjs";
 import { maintenanceRequest } from "../topics/maintenance-client.mjs";
 import { stage } from "../workflows/outcome.mjs";
@@ -23,6 +23,19 @@ const topicsFor = (words) => {
   for (const w of words) for (const t of topicIndex) if (out.length < 4 && t.n.toLowerCase().split(/[^a-z]+/).join(" ").includes(w.toLowerCase()) && !out.includes(t.s)) out.push(t.s);
   return out;
 };
+
+/** Reads one site. When its feed has moved, the site's own front page says where to. */
+async function readSource(s) {
+  try { return readFeed(s, await get(s.url)); }
+  catch (error) {
+    if (!/HTTP (404|410)/.test(error.message)) throw error;
+    const home = new URL("/", s.url).href, moved = feedOnPage(await get(home), home);
+    if (!moved || moved === s.url) throw error;
+    const list = readFeed({ ...s, kind: undefined }, await get(moved));
+    note(`- ${s.name}: the feed moved to ${moved} (${list.length} items)`);
+    return list;
+  }
+}
 
 async function withText(items) {
   const out = [];
@@ -58,7 +71,7 @@ async function publish(job, used) {
   job.report = report; job.ready = true;
   let review = await maintenanceRequest("news-check", { report, sources });
   job.ready = false;
-  if (!review.important && !job.kind && !relaxed) throw new Error("held: the reviewer judged it not significant enough");
+  if (!review.important && !job.kind && (!relaxed || job.alone)) throw new Error("held: the reviewer judged it not significant enough");
   if (review.issues.length) {
     ({ report, problems } = await maintenanceRequest("news-draft", { kind: job.kind, section: job.section, report, issues: review.issues, sources }));
     await mend();
@@ -100,27 +113,28 @@ if (guideRun) {
   }
 } else {
   const items = [];
-  const results = await Promise.all(SOURCES.map(async (s) => { try { return [s, readFeed(s, await get(s.url))]; } catch (e) { return [s, [], String(e.message).slice(0, 60)]; } }));
+  const results = await Promise.all(SOURCES.map(async (s) => { try { return [s, await readSource(s)]; } catch (e) { return [s, [], String(e.message).slice(0, 60)]; } }));
   for (const [s, list, error] of results) { items.push(...list); if (!list.length) note(`- ${s.name}: ${error || "nothing readable"}`); }
   const working = results.filter(([, l]) => l.length).length;
   note(`Read ${items.length} items from ${working} of ${SOURCES.length} sites.`);
   if (working < 5) { console.error("Too few sites answered."); process.exit(1); }
   const { news: today, guides } = countDay(known, guideEvents);
   guidesLeft = Math.max(0, DAY_GUIDES - guides);
-  // Behind the day's goal, smaller stories are taken too. They still need an official source or two separate sites, and pass every other check.
+  // Behind the day's goal, smaller stories are taken too. They pass every other check. A guide is not news: it never stands in the way of a story on the same illness.
   const behind = today < DAY_GOAL;
   relaxed = behind;
   room = Math.max(0, Math.min(MOST, DAY_LIMIT - today));
   note(`${today} news reports and ${guides} guides in the last 24 hours, goal ${DAY_GOAL} news${behind ? ": taking smaller stories as well" : ""}.`);
   // Spare stories are kept ready, because some are held back by the checks.
-  const events = pickEvents(items, { known, max: look ? 12 : room * 3, ...(behind ? { least: 28, days: 7 } : {}) });
+  const events = pickEvents(items, { known: known.filter((k) => !guideEvents.has(k.event)), max: look ? 12 : room * 3, ...(behind ? { least: 20, days: 7 } : {}) });
   for (const e of events) {
     note(`- ${e.score} ${e.event}: ${e.title} (${e.items.map((i) => i.name).join(", ")})`);
     if (look) continue;
     const sources = await withText(e.items.slice(0, 4));
     const lead = e.items[0], illness = lead.diseases[0] || "";
     const where = lead.counties[0] || lead.places[0] || (e.kenya ? "Kenya" : "");
-    jobs.push({ title: e.title, event: e.event, section: e.kenya ? "kenya" : AFRICA.test(`${e.title} ${e.items.map((i) => i.places.join(" ")).join(" ")}`) ? "africa" : "world", sources, topics: topicsFor(lead.diseases), pictures: [illness && `${illness} micrograph`, illness && `${illness} ${where}`, illness, `health workers ${where || "Africa"}`, `hospital ${where || "Africa"}`].filter(Boolean) });
+    const alone = !e.items.some((i) => i.official) && new Set(e.items.map((i) => new URL(i.url).hostname.replace(/^www\./, ""))).size < 2;
+    jobs.push({ title: e.title, event: e.event, alone, section: e.kenya ? "kenya" : AFRICA.test(`${e.title} ${e.items.map((i) => i.places.join(" ")).join(" ")}`) ? "africa" : "world", sources, topics: topicsFor(lead.diseases), pictures: [illness && `${illness} micrograph`, illness && `${illness} ${where}`, illness, `health workers ${where || "Africa"}`, `hospital ${where || "Africa"}`].filter(Boolean) });
   }
 }
 
@@ -144,7 +158,7 @@ if (!look) {
       note(`Not published, ${job.title}: ${String(error.message).slice(0, 200)} [${kind}]`);
       const saved = memory.waiting.find((w) => about(w.job) === about(job));
       memory.waiting = memory.waiting.filter((w) => w !== saved);
-      if (kind === "held") memory.held[about(job)] = Date.now();
+      if (kind === "held") memory.held[about(job)] = Date.now() - (/has 0 words/.test(error.message) ? DAY - 2 * 3_600_000 : 0); // an empty draft is tried again after two hours
       // nothing can be published while the reader is out of allowance, so no more is written for it to read
       if (job.ready && kind === "deferred") { readerBusy++; if (!guideRun) memory.waiting.push({ at: saved?.at || Date.now(), job }); }
     }
