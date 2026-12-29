@@ -111,13 +111,20 @@ export function countDay(known, guideEvents, now = Date.now()) {
   return { news: day.length - guides, guides };
 }
 
+/** Large sums and counts in a title ("Sh150m", "322,000"): two titles with the same one and a word in common tell one story. */
+const sums = (t) => new Set((String(t).toLowerCase().replace(/(\d),(?=\d{3})/g, "$1").match(/\d+(?:\.\d+)?/g) || []).filter((n) => Number(n) >= 50 && !/^20[12]\d$/.test(n)));
+export function sameStory(a, b) {
+  const x = bag(a), y = bag(b), shared = [...x].filter((w) => y.has(w) && !/^\d+$/.test(w)).length, sum = [...sums(a)].some((n) => sums(b).has(n));
+  return shared >= 4 || (sum && shared >= 1);
+}
+
 export function pickEvents(items, { now = Date.now(), days = 4, known = [], max = 4, least = 45, again = 10, dropped = () => {} } = {}) {
   const keep = (why, test) => (e) => test(e) || (dropped(why, e), false);
   const seen = new Set();
   const usable = items.filter((i) => { const k = i.url.replace(/[?#].*$/, ""); if (seen.has(k)) return false; seen.add(k); return fresh(i, now, days) && HEALTH.test(`${i.title} ${i.text.slice(0, 300)}`) && !NOT_NEWS.test(i.title) && !/^STAT\+/.test(i.title); }).map(describe).sort((a, b) => Number(b.official) - Number(a.official) || b.time - a.time);
   const groups = [];
   for (const item of usable) { const g = groups.find((x) => x.some((y) => same(y, item))); if (g) g.push(item); else groups.push([item]); }
-  const old = known.map((k) => ({ ...k, bag: bag(k.title) }));
+  const old = known;
   // the same illness in the same country is the same story, however the two were named
   const wordsOf = (t) => new Set(String(t).toLowerCase().replace(/\bdrc\b|democratic republic of (?:the )?congo/g, "congo").split(/[^a-z]+/));
   const told = known.filter((k) => now - k.time < again * 86_400_000).map((k) => wordsOf(`${k.event} ${k.title}`));
@@ -128,7 +135,7 @@ export function pickEvents(items, { now = Date.now(), days = 4, known = [], max 
     .filter(keep("headline not about health", (e) => e.items.some((i) => HEALTH.test(i.title) || (i.official && i.diseases.length > 0))))
     .filter(keep("too few points", (e) => e.score >= least))
     .filter(keep("one site only", (e) => e.items.some((i) => i.official || aloneIsEnough(i)) || new Set(e.items.map((i) => hostOf(i.url))).size >= 2))
-    .filter(keep("already told", (e) => !old.some((k) => now - k.time < again * 86_400_000 && (k.event === e.event || [...e.items[0].bag].filter((w) => k.bag.has(w)).length >= 4))))
+    .filter(keep("already told", (e) => !old.some((k) => now - k.time < again * 86_400_000 && (k.event === e.event || e.items.some((i) => sameStory(i.title, k.title))))))
     .filter(keep("already told", (e) => !covered(e)))
     .sort((a, b) => b.score - a.score)
     .filter((e, i, all) => all.findIndex((x) => x.event === e.event) === i)
