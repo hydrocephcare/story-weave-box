@@ -143,8 +143,9 @@ export function missingParts(report) {
   return out;
 }
 
-/** Newsrooms with their own health editors. One of them is enough for a story that is not about an outbreak or deaths; those still need an official or a second source. */
-export const HEALTH_NEWSROOMS = new Set(["willowhealthmedia.org", "healthpolicy-watch.news", "theconversation.com", "statnews.com", "bbc.com", "bbc.co.uk"]);
+/** Established newsrooms. One of them is enough for an ordinary health story; outbreaks, deaths and accusations still need an official or a second source (pick.mjs). */
+export const HEALTH_NEWSROOMS = new Set(["willowhealthmedia.org", "healthpolicy-watch.news", "theconversation.com", "statnews.com", "bbc.com", "bbc.co.uk", "medicalxpress.com",
+  "nation.africa", "standardmedia.co.ke", "eastleighvoice.co.ke", "capitalfm.co.ke", "citizen.digital", "the-star.co.ke", "kenyanews.go.ke"]);
 /** A list of reasons a report may not be published. Empty means it may. */
 export function problemsWith(report, sources) {
   const out = [];

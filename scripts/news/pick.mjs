@@ -5,8 +5,8 @@ const tag = (xml, ...names) => { for (const n of names) { const m = new RegExp(`
 /** RSS, RDF, Atom and the WHO list, all turned into { title, url, text, date }. */
 import { HEALTH_NEWSROOMS } from "../../api/_lib/newsRules.js";
 const hostOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
-const SERIOUS = /\b(outbreak|epidemic|pandemic|emergency|killed|deaths?|died|dead|fatal|recall\w*|poison\w*)\b/i;
-/** One health newsroom may carry a story alone, unless it is about an outbreak or deaths. */
+const SERIOUS = /\b(outbreak|epidemic|pandemic|emergency|killed|deaths?|died|dead|fatal|poison\w*|arrest\w*|accus\w*|alleg\w*|charged|court|probe|scandal|fraud\w*|corrupt\w*|traffick\w*|seiz\w*|lawsuit|detain\w*|sued)\b/i;
+/** One health newsroom may carry a story alone, unless it is about an outbreak, deaths or an accusation. */
 export const aloneIsEnough = (i) => HEALTH_NEWSROOMS.has(hostOf(i.url)) && !SERIOUS.test(i.title);
 
 /** The address of a site's feed as its own front page gives it, for when the saved one has moved. */
@@ -38,8 +38,8 @@ export function readFeed(source, raw) {
   return items.filter((i) => i.title.length > 12 && /^https?:\/\//.test(i.url)).map((i) => ({ ...i, text: i.text.slice(0, 1500), time: Date.parse(i.date) || 0, source: source.id, name: source.name, official: Boolean(source.official), region: source.region }));
 }
 
-const HEALTH = /\b(outbreak|epidemic|pandemic|disease|virus|viral|infection|bacteri|vaccin|immuni[sz]|cholera|measles|polio|mpox|ebola|marburg|malaria|tubercul|hiv|aids|dengue|chikungunya|yellow fever|rift valley|anthrax|plague|typhoid|hepatitis|mening|kala.?azar|leishman|influenza|flu\b|covid|nipah|mers|lassa|rabies|cancer|diabet|hypertens|stroke|heart|kidney|maternal|newborn|antibiotic|antimicrobial|resistan|drug|medicine|hospital(?!it)|doctor|nurse|clinical officer|interns?\b|internship|patient|health|surgery|transplant|malnutrition|poison|contaminat|snakebite|mental)\w*/i;
-const NOT_NEWS = /\b(horoscope|football|premier league|champions league|\w+ vs?\.? \w+|celebrity|recipe|podcast|quiz|crossword|obituar|dating|betting|stock market|opinion|letters? to|in pictures|photo gallery|watch:|live updates|newsletter|webinar|vacanc|tender|call for (?:papers|applications)|job)\b/i;
+const HEALTH = /\b(outbreak|epidemic|pandemic|disease|virus|viral|infection|bacteri|vaccin|immuni[sz]|cholera|measles|polio|mpox|ebola|marburg|malaria|tubercul|hiv|aids|dengue|chikungunya|yellow fever|rift valley|anthrax|plague|typhoid|hepatitis|mening|kala.?azar|leishman|influenza|flu\b|covid|nipah|mers|lassa|rabies|cancer|diabet|hypertens|stroke|heart|kidney|maternal|newborn|antibiotic|antimicrobial|resistan|drug|medicine|hospital(?!it)|doctor|nurse|clinical officer|interns?\b|internship|patient|health|surgery|transplant|malnutrition|poison|contaminat|snakebite|mental|sickle|dialysis|c-section|caesarean|cesarean|pregnan|childbirth|breast ?(?:feed|milk)|starvation|hunger|food safety|sick|symptom|treatment|therap|dementia|alzheimer|parkinson|epilep|autis|asthma|allerg|obes|psychosis|depressi|anxiety|suicid|addict|endometrio|menopaus|blood|bone marrow|genetic|crispr|gene edit|neurolog|pharmac|clinic|medic|air pollution|sha\b|kmpd[cu]\b|kemsa\b|drown)\w*/i;
+const NOT_NEWS = /\b(horoscope|football|premier league|champions league|\w+ vs?\.? \w+|celebrity|recipe|podcast|quiz|crossword|obituar|dating|betting|stock market|opinion|letters? to|in pictures|photo gallery|watch:|live updates|newsletter|webinar|vacanc|tender|call for (?:papers|applications)|job|staffers|fifa|air ?strikes?|christmas|antitrust|licenses|acquires)\b/i;
 const DISEASES = ["ebola", "bundibugyo", "marburg", "cholera", "measles", "polio", "mpox", "malaria", "tuberculosis", "hiv", "dengue", "chikungunya", "yellow fever", "rift valley fever", "anthrax", "plague", "typhoid", "hepatitis", "meningitis", "kala-azar", "leishmaniasis", "influenza", "covid", "nipah", "mers", "lassa", "rabies", "diphtheria", "pertussis", "zika", "hantavirus", "brucellosis", "trachoma", "cancer", "diabetes", "hypertension", "sickle cell", "malnutrition", "botulism", "methanol", "aflatoxin", "snakebite"];
 const COUNTIES = ["mombasa", "kwale", "kilifi", "tana river", "lamu", "taita taveta", "garissa", "wajir", "mandera", "marsabit", "isiolo", "meru", "tharaka nithi", "embu", "kitui", "machakos", "makueni", "nyandarua", "nyeri", "kirinyaga", "murang'a", "kiambu", "turkana", "west pokot", "samburu", "trans nzoia", "uasin gishu", "elgeyo marakwet", "nandi", "baringo", "laikipia", "nakuru", "narok", "kajiado", "kericho", "bomet", "kakamega", "vihiga", "bungoma", "busia", "siaya", "kisumu", "homa bay", "migori", "kisii", "nyamira", "nairobi", "dadaab", "kakuma"];
 const NEAR = ["uganda", "tanzania", "ethiopia", "somalia", "south sudan", "sudan", "rwanda", "burundi", "congo", "drc"];
@@ -90,7 +90,9 @@ export function weigh(group) {
   if (group.some((i) => i.source === "who-don")) n += 10;
   n += Math.min(18, (sites - 1) * 6);
   if (group.some((i) => i.diseases.length)) n += 5;
-  if (/\b(mice|mouse model|in rats|preprint|shares|stock|earnings|lawsuit)\b/i.test(group[0].title)) n -= 25;
+  // medical studies and safety notices teach students something, wherever they come from
+  if (/\b(study|trial|scientists|researchers|recall\w*|linked to|treatment|therapy|test|guideline|surgery|risk)\b/i.test(group[0].title)) n += 14;
+  if (/\b(mice|mouse model|in rats|preprint|preclinical|shares|stock|earnings|lawsuit)\b/i.test(group[0].title)) n -= 25;
   return n;
 }
 
@@ -113,7 +115,7 @@ export function countDay(known, guideEvents, now = Date.now()) {
 export function pickEvents(items, { now = Date.now(), days = 4, known = [], max = 4, least = 45, again = 10, dropped = () => {} } = {}) {
   const keep = (why, test) => (e) => test(e) || (dropped(why, e), false);
   const seen = new Set();
-  const usable = items.filter((i) => { const k = i.url.replace(/[?#].*$/, ""); if (seen.has(k)) return false; seen.add(k); return fresh(i, now, days) && HEALTH.test(`${i.title} ${i.text.slice(0, 300)}`) && !NOT_NEWS.test(i.title); }).map(describe).sort((a, b) => Number(b.official) - Number(a.official) || b.time - a.time);
+  const usable = items.filter((i) => { const k = i.url.replace(/[?#].*$/, ""); if (seen.has(k)) return false; seen.add(k); return fresh(i, now, days) && HEALTH.test(`${i.title} ${i.text.slice(0, 300)}`) && !NOT_NEWS.test(i.title) && !/^STAT\+/.test(i.title); }).map(describe).sort((a, b) => Number(b.official) - Number(a.official) || b.time - a.time);
   const groups = [];
   for (const item of usable) { const g = groups.find((x) => x.some((y) => same(y, item))); if (g) g.push(item); else groups.push([item]); }
   const old = known.map((k) => ({ ...k, bag: bag(k.title) }));
