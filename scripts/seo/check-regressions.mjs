@@ -22,17 +22,17 @@ const functionDispatcher = read("api/neon-functions.js");
 
 const checks = [
   ["temporary crawler failures use retryable 503 responses", /status:\s*503/.test(meta) && /"retry-after":\s*"300"/.test(meta)],
-  ["only allowlisted legacy URLs can use high-confidence redirects", meta.includes("LEGACY_REDIRECT_PATHS") && meta.includes("score >= 0.72") && meta.includes("2 * overlap") && meta.includes("verifiedLegacyRedirect")],
+  ["legacy directory paths use explicit mappings and renamed listings require a high-confidence match", meta.includes("LEGACY_PLACE_PATHS") && meta.includes("tokenScore") && meta.includes("score >= 0.72") && meta.includes("2 * overlap") && meta.includes("cleanPublicSlug(best)")],
   ["temporary crawler failures do not permanently redirect to a section hub", !meta.includes("return permanentRedirect(safeSection)") && !meta.includes("const safeSection")],
   ["interactive clinical cases are excluded from the sitemap", sitemap.includes("clinical") && sitemap.includes("case")],
   ["exam start routes are excluded from the sitemap", sitemap.includes("exams") && sitemap.includes("start")],
   ["sitemap filters known removed URLs", sitemap.includes("REMOVED_404") && sitemap.includes("weekly-pathology-exam-april-3-2026-sections-b-and-c")],
-  ["metadata API recognises both SEO audit user agents as crawlers", meta.includes('ua.includes("openseo-audit")') && meta.includes('ua.includes("ompathstudymonitor")')],
+  ["metadata API recognises search crawlers and the directory SEO audit agent", meta.includes("function isCrawler") && meta.includes('ua.includes("bot")') && meta.includes('ua.includes("inspectiontool")') && meta.includes('ua.includes("escortshot-audit")')],
   ["Cloudflare Pages routes crawler requests through the full metadata renderer", pagesMiddleware.includes('const target = new URL("/api/og-meta", request.url)') && pagesMiddleware.includes("mainOgMeta(new Request(target, request))")],
   ["Cloudflare Pages preserves the requested topic path for crawler metadata", pagesMiddleware.includes('target.searchParams.set("path", path + url.search)') && pagesMiddleware.includes("mainOgMeta(new Request(target, request))")],
-  ["story crawler metadata includes sanitised article body content", meta.includes("function storyPlainText") && meta.includes("function storyBodyHtml") && meta.includes("bodyExtra = \"<article>\" + storyBodyHtml(rawStory) + \"</article>\"") && meta.includes("articleBody: plainStory.slice(0, 12000)")],
-  ["crawler metadata reads generated topic JSON pages", meta.includes("/topics/") && meta.includes("topicSlug") && meta.includes("topicRes.status !== 404")],
-  ["essay crawler metadata combines duplicate slug records", meta.includes("source_count: rows.length") && meta.includes('mergeQuestions("short_answer_questions")')],
+  ["listing crawler metadata builds a title, description, image and structured data from the live profile", meta.includes("async function fetchListing") && meta.includes('searchTitle(listing.name, services[0], "listing")') && meta.includes("buildListingDescription(vars)") && meta.includes("listing.photo_url") && meta.includes("schemaJson")],
+  ["location and service crawler pages use their configured title and description patterns", meta.includes("fetchLocation(param)") && meta.includes("fetchService(param)") && meta.includes("buildTitle(kind, vars") && meta.includes('buildTitle("service", vars') && meta.includes("buildDescription(kind, vars")],
+  ["listing lookup supports both clean slugs and legacy ID-prefixed URLs", meta.includes("async function fetchListing") && meta.includes("bySlug") && meta.includes("byId") && meta.includes("cleanPublicSlug")],
   ["published essay and SAQ papers recognise numbered question headings and model-answer sections", essayPaper.includes("questionHeading = /^#{1,6}") && essayPaper.includes("Model answer") && essayPaper.includes("paperHeadings.length >= 1")],
   ["essay and SAQ articles route parsed questions through the rich per-question reveal cards", blogPost.includes("parseSaq(parserContent)") && blogPost.includes("if (isEssayPaper && saq)") && blogPost.includes("<SaqCard") && blogPost.includes("mdToHtml(item.answer, { skipTitle: true }).html")],
   ["browser essay lookup uses the same six-to-twelve character ID suffix rule", essayPage.includes("replace(/-[0-9a-f]{6,12}$/i")],
@@ -53,7 +53,7 @@ const checks = [
   ["runtime robots.txt uses real line breaks rather than literal backslash-n text", sitemapIndex.includes('lines.join("\\n")') && !sitemapIndex.includes('lines.join("\\\\n")')],
   ["dynamic sitemap reads published content through Neon rather than the retired Supabase Edge Function", neonSitemap.includes('from "@neondatabase/serverless"') && neonSitemap.includes("neon(databaseUrl)") && neonSitemap.includes("sql.query(") && !neonSitemap.includes("@neondatabase/neon-js") && !neonSitemap.includes("SupabaseAuthAdapter") && !neonSitemap.includes("Deno.env") && !neonSitemap.includes("new Response") && sitemapRoute.includes("/api/generate-sitemap") && !sitemapRoute.includes("strfwaqvxvkhjbqrwmla.supabase.co/functions/v1/generate-sitemap")],
   ["published full papers are included in the exams sitemap", neonSitemap.includes('fetchAllPublished(sql, "full_papers"') && neonSitemap.includes('const path = `/papers/${paperSlug}`') && neonSitemap.includes("if (!includeExams) continue;")],
-  ["full-paper routes expose crawler metadata for MCQs and written model answers", meta.includes('section === "papers" && param') && meta.includes("fetchFullPaperBySlug(param)") && meta.includes("Section A: Multiple-choice questions") && meta.includes("Model answer")],
+  ["individual directory profile routes expose crawler metadata", meta.includes('section === "escort" && param') && meta.includes("fetchListing(param)") && meta.includes('searchTitle(listing.name, services[0], "listing")') && meta.includes("buildListingDescription(vars)")],
   ["legacy generate-sitemap invocations use the Neon sitemap handler", functionDispatcher.includes('name === "generate-sitemap"') && functionDispatcher.includes("return generateSitemap(req, res)")],
 ];
 
