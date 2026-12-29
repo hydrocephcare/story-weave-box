@@ -479,5 +479,466 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A stroke is a sudden loss of brain function caused by a blocked or burst blood vessel. At the bedside, the clinician asks when symptoms started, what exactly happened, and whether the patient can speak, see, move, and swallow normally. The examination then localises the lesion and checks for mimics such as low blood sugar.",
+    "b": [
+     "Ask the patient or witness: exact time symptoms were last seen normal, suddenness of onset, headache, vomiting, seizures, head injury, recent infection, atrial fibrillation, hypertension, diabetes, smoking, and previous stroke or TIA.",
+     "Ask about speech: slurring, wrong words, or inability to speak; ask about vision: double vision or loss of one half of the visual field; ask about weakness, numbness, gait, and swallowing.",
+     "Check airway, breathing, circulation, blood glucose, blood pressure, pulse rate and rhythm, temperature, and oxygen saturation.",
+     "Level of consciousness: use AVPU or Glasgow Coma Scale; note agitation, drowsiness, or coma.",
+     "Speech and language: test fluency, comprehension, repetition, naming, reading, and writing; dysphasia suggests dominant hemisphere involvement.",
+     "Facial symmetry: ask the patient to smile, raise eyebrows, and show teeth; lower-face weakness with forehead sparing suggests central facial palsy.",
+     "Limb power: test shoulder abduction, elbow flexion and extension, wrist and finger extension, hip flexion, knee extension, and ankle dorsiflexion against resistance; compare sides.",
+     "Tone and reflexes: increased tone and brisk reflexes on the weak side support an upper motor neuron lesion; floppiness suggests peripheral or spinal cause.",
+     "Sensation: test light touch, pinprick, position sense, and extinction by simultaneous double stimulation on both sides.",
+     "Gait and coordination: observe walking if safe; test finger-to-nose and heel-to-shin; cerebellar signs suggest posterior circulation stroke.",
+     "Swallowing: give a small sip of water; coughing, choking, or a wet voice suggests aspiration risk and the need for nil by mouth until assessed.",
+     "What bedside testing cannot tell: it cannot distinguish ischaemic from haemorrhagic stroke, identify the exact vessel, or show early infarct changes; imaging is required."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Non-contrast CT of the brain is the first test in most low-resource hospitals because it quickly excludes haemorrhage. Blood glucose must be checked immediately because hypoglycaemia can mimic stroke. Other tests look for causes and complications but do not change the emergency decision about reperfusion.",
+    "b": [
+     "Non-contrast CT brain: excludes haemorrhage; early ischaemic changes may be normal in the first hours; a hyperdense artery suggests occlusion.",
+     "Blood glucose: treat hypoglycaemia immediately; hyperglycaemia worsens outcome and should be managed cautiously.",
+     "Full blood count: excludes severe anaemia or infection; polycythaemia increases clot risk.",
+     "Electrolytes, creatinine: needed before contrast or certain drugs and to guide fluid management.",
+     "Electrocardiogram: detects atrial fibrillation, previous myocardial infarction, or other cardiac sources of embolus.",
+     "Troponin: cardiac injury may coexist with stroke or cause symptoms that mimic stroke.",
+     "Chest X-ray: identifies aspiration pneumonia or heart failure as a complication or cause.",
+     "Brain MRI with diffusion-weighted imaging: more sensitive than CT for early ischaemia, especially posterior circulation and small infarcts; often unavailable.",
+     "Carotid Doppler ultrasound: detects severe carotid stenosis in patients being considered for carotid intervention; availability is limited.",
+     "Echocardiography: looks for mural thrombus, valve disease, or intracardiac shunt as an embolic source; not needed in every patient."
+    ],
+    "t": [
+     {
+      "a": "Non-contrast CT brain",
+      "b": "Answers: is there bleeding? Result: blood appears bright white; ischaemia may be invisible early. If bleeding is present, do not give clot-busting treatment."
+     },
+     {
+      "a": "Blood glucose",
+      "b": "Answers: is this hypoglycaemia mimicking stroke? Result: below 3.0 mmol/L is low and must be corrected before attributing symptoms to stroke."
+     },
+     {
+      "a": "12-lead ECG",
+      "b": "Answers: is there atrial fibrillation or recent heart attack? Result: irregularly irregular rhythm without P waves suggests atrial fibrillation; ST changes suggest cardiac cause or complication."
+     },
+     {
+      "a": "MRI diffusion-weighted imaging",
+      "b": "Answers: is there early ischaemia not seen on CT? Result: bright signal in the affected territory confirms acute infarct; useful when CT is negative but suspicion remains high."
+     },
+     {
+      "a": "Carotid Doppler",
+      "b": "Answers: is there severe carotid artery narrowing? Result: helps decide whether carotid surgery or stenting may prevent recurrent stroke; not an emergency test."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Stroke is diagnosed clinically by sudden focal neurological deficit. Imaging separates ischaemic stroke from haemorrhage. Severity scores help communicate prognosis and decide escalation of care, especially where intensive care beds are scarce.",
+    "b": [
+     "Ischaemic stroke: sudden focal neurological deficit with imaging showing infarct or no haemorrhage; symptoms persist beyond 24 hours or imaging confirms infarction.",
+     "Haemorrhagic stroke: sudden focal deficit with CT showing blood inside brain tissue or subarachnoid space.",
+     "Transient ischaemic attack: stroke-like symptoms that fully resolve within 24 hours, usually within one hour; now treated as a warning of imminent stroke.",
+     "Lacunar syndrome: pure motor hemiparesis, pure sensory stroke, ataxic hemiparesis, dysarthria-clumsy hand, or sensorimotor stroke; suggests small penetrating artery disease.",
+     "Partial anterior circulation syndrome: two of three—unilateral weakness, unilateral sensory loss, homonymous hemianopia—with higher cortical function intact.",
+     "Total anterior circulation syndrome: unilateral weakness, sensory loss, homonymous hemianopia, plus impaired consciousness or higher cortical dysfunction; severe and associated with large vessel blockage.",
+     "Posterior circulation syndrome: vertigo, diplopia, ataxia, dysarthria, crossed sensory signs, or decreased consciousness; CT may be normal early.",
+     "NIH Stroke Scale: quantifies consciousness, gaze, facial palsy, arm and leg power, limb ataxia, sensory loss, language, dysarthria, extinction, and level of consciousness; higher scores mean worse prognosis.",
+     "Glasgow Coma Scale: eye, verbal, and motor responses scored from 3 to 15; useful for serial monitoring and escalation decisions.",
+     "Oxfordshire Community Stroke Project classification: total anterior circulation, partial anterior circulation, lacunar, and posterior circulation syndromes; helps predict outcome and guides investigation."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several non-stroke conditions cause sudden weakness, speech difficulty, or loss of consciousness. Bedside clues and rapid glucose testing help separate them from stroke so that patients are not misdiagnosed and treated incorrectly.",
+    "b": [
+     "Hypoglycaemia: sudden weakness, confusion, or focal signs; blood glucose below 3.0 mmol/L; symptoms reverse rapidly after glucose correction.",
+     "Todd paralysis: weakness after a generalised seizure; history of seizure, postictal drowsiness, and gradual recovery over hours.",
+     "Bell palsy: sudden unilateral lower facial weakness with intact forehead and no limb weakness; eye closure is impaired on the affected side.",
+     "Migraine with aura: gradual spread of visual or sensory symptoms over minutes, often with headache; symptoms fully resolve.",
+     "Functional neurological disorder: inconsistent weakness, give-way weakness, or non-anatomical sensory loss; normal reflexes and power when distracted.",
+     "Brain tumour: subacute progressive headache, seizures, or gradual neurological decline; imaging shows a mass rather than a vascular territory deficit.",
+     "Hyponatraemia: confusion, seizures, or weakness with low serum sodium; common after fluid overload or diuretic use.",
+     "Subdural haematoma: headache, confusion, or focal signs after head injury, often in older adults or those on anticoagulants; CT shows a crescent-shaped collection."
+    ],
+    "t": [
+     {
+      "a": "Hypoglycaemia",
+      "b": "Points to it: diabetes treatment, fasting, confusion, sweating, tremor. Separate: check bedside glucose; symptoms reverse with glucose."
+     },
+     {
+      "a": "Todd paralysis",
+      "b": "Points to it: witnessed seizure before weakness, postictal confusion. Separate: weakness resolves over hours; no infarct on imaging."
+     },
+     {
+      "a": "Bell palsy",
+      "b": "Points to it: forehead spared, no limb or speech signs, painful ear. Separate: isolated facial nerve palsy; stroke causes central facial sparing of forehead."
+     },
+     {
+      "a": "Migraine with aura",
+      "b": "Points to it: gradual spread over minutes, headache, full recovery, prior similar episodes. Separate: no fixed vascular territory deficit on imaging."
+     },
+     {
+      "a": "Functional neurological disorder",
+      "b": "Points to it: inconsistency, give-way weakness, normal power when distracted. Separate: normal imaging and normal reflexes; diagnosis by positive bedside signs."
+     },
+     {
+      "a": "Brain tumour",
+      "b": "Points to it: subacute onset, headache, seizures, gradual decline. Separate: CT or MRI shows mass lesion with oedema, not a vascular territory."
+     },
+     {
+      "a": "Subdural haematoma",
+      "b": "Points to it: head injury, older age, anticoagulant use, fluctuating consciousness. Separate: CT shows crescent-shaped extra-axial collection."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: act fast, check breathing and sugar, get a brain scan, decide if clot-busting treatment is safe, then protect the brain and prevent another stroke. Technical framing: stroke care follows a time-critical ladder. ABCDE assessment comes first; glucose and oxygen are corrected only when abnormal; non-contrast CT excludes haemorrhage before any reperfusion therapy; blood pressure is lowered cautiously only above defined thresholds; swallowing is tested before anything by mouth; antiplatelet therapy starts after haemorrhage is excluded and reperfusion decisions are made; statins and risk-factor control begin early for secondary prevention.",
+    "b": [
+     "Check airway, breathing, circulation, disability and exposure; call for urgent help and note the exact time symptoms were last seen normal.",
+     "Check bedside blood glucose; treat hypoglycaemia and severe hyperglycaemia; give oxygen only if saturation is below the normal target.",
+     "Obtain non-contrast CT brain urgently to exclude haemorrhage and identify large-vessel occlusion or early infarct signs.",
+     "If within the treatment window and no contraindication, offer intravenous thrombolysis for eligible ischaemic stroke; consider thrombectomy for confirmed large-vessel occlusion.",
+     "Do not give aspirin or anticoagulants until intracranial haemorrhage has been excluded on imaging.",
+     "Start antiplatelet therapy after haemorrhage is excluded and reperfusion decisions are complete; avoid anticoagulation in acute non-cardioembolic ischaemic stroke unless a specific indication exists.",
+     "Lower blood pressure only if it is above the acute ischaemic stroke threshold or if haemorrhage, aortic dissection or another emergency requires it; avoid rapid or excessive reduction.",
+     "Test swallowing before oral intake; keep the patient nil by mouth if unsafe; use nasogastric feeding only when indicated and safe.",
+     "Admit to a stroke unit or monitored bed where available; monitor neurological status, blood pressure, oxygen saturation, glucose and temperature regularly.",
+     "Escalate to intensive care or neurosurgery for decreased consciousness, large infarct with mass effect, intracerebral haemorrhage with deterioration, hydrocephalus or refractory seizures."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: medicines that prevent clots can cause bleeding; blood-pressure medicines can drop pressure too far; sugar treatment can cause low sugar. Watch for problems and act early. Technical framing: antiplatelets, anticoagulants, antihypertensives, glucose-lowering agents and statins each have class-specific adverse effects and interactions. Renal and hepatic impairment alter drug clearance and bleeding risk. Drug interactions with herbal remedies and traditional medicines are common in East Africa and may increase bleeding or alter blood pressure control.",
+    "b": [
+     "Aspirin and clopidogrel: major effect is gastrointestinal bleeding or bruising; stop and review if major bleeding occurs; avoid in active bleeding or known hypersensitivity.",
+     "Anticoagulants such as warfarin or direct oral anticoagulants: major effect is bleeding, including intracranial haemorrhage; check renal function and interacting medicines; reverse urgently for life-threatening bleeding or emergency surgery.",
+     "Antihypertensives: major effect is hypotension, reduced cerebral perfusion and acute kidney injury; avoid rapid large reductions in acute stroke; monitor blood pressure, creatinine and potassium.",
+     "Statins: major effect is muscle pain or weakness and rare liver enzyme abnormalities; stop if marked creatine kinase elevation or suspected rhabdomyolysis; avoid in active liver disease or pregnancy.",
+     "Antidiabetic agents: insulin and sulfonylureas can cause hypoglycaemia; metformin is avoided in significant renal impairment or acute illness; check glucose regularly and adjust treatment.",
+     "Interactions: herbal preparations, traditional remedies and some antibiotics can increase bleeding with anticoagulants or alter blood pressure and glucose control; ask specifically about them at every review."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: after a stroke the brain can swell, infections can develop, clots can form in the legs, and another stroke can happen. Nurses and doctors watch for these and act quickly. Technical framing: complications occur in the acute, subacute and chronic phases. Raised intracranial pressure from cytotoxic and vasogenic oedema peaks around days two to five. Immobility causes pneumonia, deep-vein thrombosis, pulmonary embolism, pressure injuries and contractures. Seizures, depression, post-stroke pain and spasticity are common. Escalation is needed for neurological deterioration, airway compromise, respiratory failure, seizures, suspected haemorrhagic transformation or large infarct with mass effect.",
+    "b": [
+     "Neurological deterioration: repeat CT to exclude haemorrhagic transformation or expanding infarct; escalate to intensive care or neurosurgery if consciousness falls or pupils change.",
+     "Raised intracranial pressure: headache, vomiting, reduced consciousness and Cushing response; avoid fluid overload, keep head elevated, control fever and seek urgent neurosurgical review.",
+     "Aspiration pneumonia: cough, fever, hypoxia after feeding; test swallowing before oral intake, keep nil by mouth if unsafe, start antibiotics and physiotherapy as indicated.",
+     "Deep-vein thrombosis and pulmonary embolism: unilateral leg swelling, chest pain or hypoxia; start early mobilisation and mechanical prophylaxis when bleeding risk allows; anticoagulate only when indicated and safe.",
+     "Seizures: treat acute seizures with a benzodiazepine; do not start long-term antiepileptics after a single unprovoked seizure unless epilepsy develops.",
+     "Depression and post-stroke fatigue: low mood, poor motivation and sleep disturbance; assess mood regularly, offer counselling and treat when persistent.",
+     "Shoulder pain and spasticity: position limbs correctly, use early physiotherapy and avoid pulling on the affected arm; consider referral for contracture management."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: HIV, TB, poor nutrition, pregnancy, diabetes, kidney or liver disease, alcohol and extreme age can make stroke harder to recognise and treat, and some medicines may not work as expected. Technical framing: these conditions alter stroke aetiology, presentation, investigation interpretation and treatment safety. HIV and TB can cause vasculitis, opportunistic infections and coagulopathy. Malnutrition affects drug metabolism and recovery. Pregnancy raises stroke risk through pre-eclampsia, eclampsia and postpartum cerebral venous thrombosis. Diabetes worsens microvascular disease and outcome. Kidney or liver failure changes drug clearance and bleeding risk. Alcohol raises blood pressure and haemorrhage risk. Age extremes alter physiology and tolerance of interventions.",
+    "b": [
+     "HIV: consider opportunistic CNS infections, vasculitis and immune reconstitution; check CD4 count and antiretroviral status; avoid drug interactions with antiretrovirals and anticoagulants.",
+     "TB: suspect TB meningitis or tuberculoma in subacute stroke-like illness with fever and weight loss; send cerebrospinal fluid for appropriate testing and start treatment when confirmed.",
+     "Malnutrition: assess weight, muscle wasting and micronutrient status; support feeding safely after swallow assessment; avoid drugs requiring good nutritional reserve or hepatic metabolism when status is poor.",
+     "Pregnancy: evaluate for pre-eclampsia, eclampsia and postpartum cerebral venous thrombosis; control severe hypertension with pregnancy-safe agents; avoid warfarin and certain imaging where alternatives exist.",
+     "Diabetes: avoid tight glucose control in the first 24 to 48 hours; treat hypoglycaemia promptly; manage hyperglycaemia without causing large glucose swings.",
+     "Kidney or liver failure: adjust or avoid drugs cleared by these organs; bleeding risk rises with renal failure and liver synthetic dysfunction; interpret imaging and biomarkers with organ function in mind.",
+     "Alcohol: ask about quantity and pattern; withdrawal can cause seizures and blood-pressure swings; counsel on reduction and offer support services.",
+     "Age extremes: children may present with seizures or altered consciousness rather than focal weakness; the elderly have higher bleeding risk, falls and polypharmacy; tailor investigations and treatment to physiology rather than age alone."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: children, pregnant women, older people and people with HIV need different checks and treatments. In hospitals with few scans or medicines, doctors must use history, examination and available tests to make safe decisions. Technical framing: paediatric stroke is often linked to sickle cell disease, congenital heart disease, infection or trauma and requires age-appropriate investigation and rehabilitation. Pregnancy-related stroke involves hypertensive disorders and venous thrombosis. Older adults have more comorbidities, polypharmacy and falls. People with HIV need stroke prevention integrated with antiretroviral care. Low-resource settings may lack CT, thrombolysis, stroke units and rehabilitation; clinical assessment, aspirin after excluding haemorrhage, blood-pressure control and secondary prevention remain central.",
+    "b": [
+     "Children: consider sickle cell disease, congenital heart disease, infection and trauma; use MRI or CT when available; involve paediatric neurology and haematology early.",
+     "Pregnancy and postpartum: assess blood pressure and urine protein; image for cerebral venous thrombosis when headache, seizures or focal deficits occur; use pregnancy-compatible antihypertensives and avoid teratogenic drugs.",
+     "Elderly: screen for falls, cognitive impairment, frailty and polypharmacy; start rehabilitation early; avoid over-treatment and drug interactions.",
+     "People with HIV: review antiretroviral adherence and interactions; screen for opportunistic CNS disease; integrate stroke prevention with chronic HIV care.",
+     "Low-resource settings: use non-contrast CT where available; if CT is unavailable, base treatment on history and examination while avoiding anticoagulants and antiplatelets until haemorrhage is made unlikely; prioritise aspirin, blood-pressure control, swallowing safety and secondary prevention.",
+     "Rehabilitation: begin early mobilisation and positioning; train family in basic care; refer for physiotherapy, speech therapy and occupational therapy where available; plan community follow-up and carer support."
+    ]
+   }
+  ],
+  "facts": [
+   "Ischaemic stroke accounts for about 80% of all strokes.",
+   "Thrombolysis with alteplase can be given within 4.5 hours of symptom onset.",
+   "Blood pressure should not be lowered unless it is 220/120 mmHg or higher in acute ischaemic stroke.",
+   "Aspirin should be started within 24 to 48 hours after ischaemic stroke once bleeding is excluded.",
+   "A CT scan without bleeding supports ischaemic stroke and allows antiplatelet treatment.",
+   "Atrial fibrillation is a major cause of cardioembolic stroke.",
+   "Hypertension is the leading modifiable risk factor for stroke in Kenya.",
+   "FAST stands for facial droop, arm weakness, speech difficulty, time to call for help.",
+   "NIHSS is used to quantify stroke severity at the bedside.",
+   "Dabigatran is a direct oral anticoagulant and thrombolysis is generally avoided while the patient is on it."
+  ],
+  "mnemonics": [
+   {
+    "n": "FAST",
+    "t": "Facial droop, Arm weakness, Speech difficulty, Time to seek help; used to recognise stroke quickly."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define stroke and transient ischaemic attack.",
+    "a": "A stroke is a sudden loss of brain function caused by a blocked or ruptured blood vessel in the brain. A transient ischaemic attack causes stroke-like symptoms that resolve completely within 24 hours.",
+    "hot": true
+   },
+   {
+    "q": "What is the leading modifiable risk factor for stroke in Kenya?",
+    "a": "Hypertension is the leading modifiable risk factor for stroke in Kenya.",
+    "hot": true
+   },
+   {
+    "q": "A patient arrives within four and a half hours of ischaemic stroke onset and CT shows no bleeding. What reperfusion therapy can be considered?",
+    "a": "Intravenous alteplase may be considered within 4.5 hours of onset if there are no contraindications and bleeding has been excluded.",
+    "hot": true
+   },
+   {
+    "q": "A 62-year-old man with atrial fibrillation on dabigatran presents with acute ischaemic stroke within 2 hours. Which reperfusion therapy is contraindicated?",
+    "a": "Intravenous thrombolysis with alteplase is generally contraindicated while the patient is taking dabigatran because of the high bleeding risk.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How should blood pressure be managed in acute ischaemic stroke?",
+    "a": "Do not lower blood pressure unless it is 220/120 mmHg or higher, or thrombolysis is planned, because lowering it too much can reduce brain perfusion.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A CT scan shows no bleeding in a patient with stroke symptoms. What does this mean for treatment?",
+    "a": "A non-bleeding CT supports ischaemic stroke and means antiplatelet therapy such as aspirin can be started once haemorrhage is excluded."
+   },
+   {
+    "q": "A patient has atrial fibrillation and an ischaemic stroke. What long-term treatment prevents recurrence?",
+    "a": "Long-term anticoagulation is indicated for stroke prevention in atrial fibrillation after the acute period, unless contraindicated."
+   },
+   {
+    "q": "A patient has severe hypertension and an acute ischaemic stroke. When should antihypertensives be started?",
+    "a": "Antihypertensives are usually withheld unless blood pressure is 220/120 mmHg or higher, or the patient is receiving thrombolysis."
+   },
+   {
+    "q": "A patient has difficulty swallowing after a stroke. What is the immediate risk and what should you do?",
+    "a": "The immediate risk is aspiration pneumonia. Keep the patient nil by mouth until a trained person performs a swallowing assessment."
+   },
+   {
+    "q": "A patient has left-sided neglect after a right hemisphere stroke. What does this mean and how does it affect care?",
+    "a": "Neglect means the patient ignores the left side of space and body. It increases falls and dressing errors, so approach from the right and remind them to attend to the left."
+   },
+   {
+    "q": "How do you tell ischaemic from haemorrhagic stroke on initial imaging?",
+    "a": "A non-contrast CT shows blood as a bright area in haemorrhagic stroke; early ischaemic change may be subtle or absent on CT."
+   },
+   {
+    "q": "Why is aspirin avoided before a CT scan in suspected stroke?",
+    "a": "Aspirin can worsen bleeding if the stroke is haemorrhagic, so it should only be given after bleeding is excluded by CT."
+   },
+   {
+    "q": "What are the common complications of acute stroke?",
+    "a": "Common complications include aspiration pneumonia, urinary tract infection, deep vein thrombosis, pressure sores, seizures and depression."
+   },
+   {
+    "q": "What is vascular dementia and how does it present?",
+    "a": "Vascular dementia is cognitive decline caused by cerebrovascular disease. It often presents with stepwise deterioration after multiple strokes and focal neurological signs.",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old man has cognitive impairment with multiple strokes and MRI shows strategic infarcts and small-vessel disease. What is the relationship between vascular disease and Alzheimer disease?",
+    "a": "Vascular disease can coexist with Alzheimer disease and worsen cognitive decline; mixed dementia is common in older adults with stroke risk factors.",
+    "past": true
+   },
+   {
+    "q": "Which drugs can help prevent further strokes after ischaemic stroke?",
+    "a": "Antiplatelet drugs such as aspirin prevent recurrence after non-cardioembolic ischaemic stroke, while anticoagulants are used for atrial fibrillation.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 62-year-old man with atrial fibrillation on dabigatran presents with acute ischaemic stroke within 2 hours of onset. Which reperfusion therapy is contraindicated?",
+    "o": [
+     "Intravenous alteplase",
+     "Mechanical thrombectomy",
+     "Aspirin",
+     "Blood pressure lowering"
+    ],
+    "a": 0,
+    "e": "Intravenous thrombolysis is contraindicated in patients taking direct oral anticoagulants such as dabigatran because of a high risk of intracranial bleeding.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is a modifiable risk factor for stroke?",
+    "o": [
+     "Age",
+     "Family history",
+     "Male sex",
+     "Hypertension"
+    ],
+    "a": 3,
+    "e": "Hypertension can be treated with lifestyle measures and medication, unlike age, sex or family history.",
+    "past": true
+   },
+   {
+    "q": "Ischaemic strokes constitute approximately what percentage of all strokes?",
+    "o": [
+     "About 20 percent",
+     "About 85 percent",
+     "About 60 percent",
+     "About 40 percent"
+    ],
+    "a": 1,
+    "e": "Most strokes are ischaemic, with roughly 85 percent caused by arterial blockage and the remainder by haemorrhage.",
+    "past": true
+   },
+   {
+    "q": "Which of the following tests is NOT useful in making a diagnosis of stroke?",
+    "o": [
+     "Non-contrast CT head",
+     "Blood glucose",
+     "Lumbar puncture as the first test",
+     "Electrocardiogram"
+    ],
+    "a": 2,
+    "e": "Lumbar puncture is not a first-line diagnostic test for acute stroke; non-contrast CT is used first to exclude haemorrhage.",
+    "past": true
+   },
+   {
+    "q": "How should blood pressure be managed in a patient with acute ischaemic stroke who is not a candidate for thrombolysis?",
+    "o": [
+     "Do not lower unless above 220/120 mmHg",
+     "Lower immediately to below 120/80 mmHg",
+     "Start three antihypertensives in the first hour",
+     "Stop all antihypertensives for 24 hours"
+    ],
+    "a": 0,
+    "e": "In acute ischaemic stroke without thrombolysis, blood pressure is generally not lowered unless it is very high, commonly above 220/120 mmHg, to preserve cerebral perfusion.",
+    "past": true
+   },
+   {
+    "q": "Which of the following drugs can help prevent further strokes after an ischaemic stroke due to atrial fibrillation?",
+    "o": [
+     "Paracetamol",
+     "Oral anticoagulant",
+     "Topical nitrates",
+     "Oral vitamin C"
+    ],
+    "a": 1,
+    "e": "Anticoagulation reduces the risk of recurrent cardioembolic stroke in patients with atrial fibrillation.",
+    "past": true
+   },
+   {
+    "q": "A 76-year-old man with hypertension and diabetes has stepwise cognitive decline after several strokes and mild right-sided weakness. What is the most likely diagnosis?",
+    "o": [
+     "Alzheimer disease",
+     "Normal pressure hydrocephalus",
+     "Depression",
+     "Vascular dementia"
+    ],
+    "a": 3,
+    "e": "Stepwise cognitive decline following multiple strokes in a patient with vascular risk factors is typical of vascular dementia.",
+    "past": true
+   },
+   {
+    "q": "A doctor tells a patient, 'You must take this medication twice daily, or your blood pressure will cause a stroke.' This communication style relies primarily on",
+    "o": [
+     "Shared decision-making",
+     "Motivational interviewing",
+     "Fear appeal",
+     "Health literacy assessment"
+    ],
+    "a": 2,
+    "e": "The statement uses threat of a serious outcome to motivate adherence, which is a fear-based communication style.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 58-year-old woman develops sudden left-sided facial and arm weakness with slurred speech. Symptoms began 90 minutes ago. Her blood pressure is 178/102 mmHg and blood glucose is 5.8 mmol/L. Non-contrast CT head shows no haemorrhage.",
+    "qs": [
+     {
+      "q": "What is the next most important treatment decision?",
+      "a": "Assess eligibility for intravenous thrombolysis because she is within 4.5 hours of symptom onset and CT excludes bleeding."
+     },
+     {
+      "q": "Why is her blood pressure not lowered aggressively before thrombolysis?",
+      "a": "Permissive hypertension maintains cerebral blood flow to the ischaemic penumbra; lowering it too much can extend the infarct."
+     },
+     {
+      "q": "What must be checked before giving thrombolysis?",
+      "a": "Confirm no anticoagulant use, recent surgery, bleeding disorder, very high blood pressure, or other contraindications."
+     }
+    ]
+   },
+   {
+    "v": "A 72-year-old man with poorly controlled hypertension has sudden right-sided weakness and deviation of gaze to the left. CT head shows a large left middle cerebral artery territory infarct. On day 3 he becomes drowsy with vomiting and a fixed dilated left pupil.",
+    "qs": [
+     {
+      "q": "What complication is suggested by the new neurological deterioration?",
+      "a": "Malignant middle cerebral artery infarction with raised intracranial pressure and possible uncal herniation."
+     },
+     {
+      "q": "What is the immediate management priority?",
+      "a": "Urgent neurosurgical review for decompressive craniectomy and measures to reduce intracranial pressure while securing the airway."
+     },
+     {
+      "q": "Which examination finding supports raised intracranial pressure?",
+      "a": "A fixed dilated pupil with decreasing consciousness suggests third nerve compression from uncal herniation."
+     }
+    ]
+   },
+   {
+    "v": "A 65-year-old man with ischaemic stroke has a wet, gurgly voice and coughs immediately after drinking water.",
+    "qs": [
+     {
+      "q": "What bedside problem is most likely?",
+      "a": "Oropharyngeal dysphagia with impaired airway protection and high aspiration risk."
+     },
+     {
+      "q": "What should be done before any oral intake?",
+      "a": "Perform a formal swallow assessment and keep the patient nil by mouth until it is passed."
+     },
+     {
+      "q": "What is the safest short-term route for nutrition and medicines if swallowing is unsafe?",
+      "a": "Nasogastric feeding after confirming tube placement, with speech and swallowing therapy review."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming every sudden one-sided weakness is stroke without excluding hypoglycaemia, seizure, Bell palsy or hypoglycaemic hemiplegia.",
+   "Giving intravenous thrombolysis to a patient taking a direct oral anticoagulant such as dabigatran.",
+   "Lowering blood pressure aggressively in acute ischaemic stroke, which can reduce perfusion to the ischaemic penumbra.",
+   "Starting oral food, tablets or liquids before a swallow assessment in a patient with facial weakness or slurred speech.",
+   "Missing posterior circulation stroke by only testing limb power and ignoring vertigo, diplopia, ataxia or reduced consciousness.",
+   "Forgetting to check blood glucose immediately, because hypoglycaemia can mimic stroke and is rapidly reversible.",
+   "Starting aspirin before haemorrhage has been excluded on brain imaging.",
+   "Not arranging secondary prevention, including blood pressure control, antithrombotic or anticoagulant therapy, and smoking cessation."
+  ],
+  "exam": [
+   "Define stroke and transient ischaemic attack. — A stroke is a sudden loss of brain function caused by a blocked or ruptured blood vessel in the brain. A transient ischaemic attack causes stroke-like symptoms that resolve completely within 24 hours.",
+   "What is the leading modifiable risk factor for stroke in Kenya? — Hypertension is the leading modifiable risk factor for stroke in Kenya.",
+   "A patient arrives within four and a half hours of ischaemic stroke onset and CT shows no bleeding. What reperfusion therapy can be considered? — Intravenous alteplase may be considered within 4.5 hours of onset if there are no contraindications and bleeding has been excluded.",
+   "A 62-year-old man with atrial fibrillation on dabigatran presents with acute ischaemic stroke within 2 hours. Which reperfusion therapy is contraindicated? — Intravenous thrombolysis with alteplase is generally contraindicated while the patient is taking dabigatran because of the high bleeding risk.",
+   "How should blood pressure be managed in acute ischaemic stroke? — Do not lower blood pressure unless it is 220/120 mmHg or higher, or thrombolysis is planned, because lowering it too much can reduce brain perfusion.",
+   "A CT scan shows no bleeding in a patient with stroke symptoms. What does this mean for treatment? — A non-bleeding CT supports ischaemic stroke and means antiplatelet therapy such as aspirin can be started once haemorrhage is excluded.",
+   "A patient has atrial fibrillation and an ischaemic stroke. What long-term treatment prevents recurrence? — Long-term anticoagulation is indicated for stroke prevention in atrial fibrillation after the acute period, unless contraindicated.",
+   "A patient has severe hypertension and an acute ischaemic stroke. When should antihypertensives be started? — Antihypertensives are usually withheld unless blood pressure is 220/120 mmHg or higher, or the patient is receiving thrombolysis.",
+   "A patient has difficulty swallowing after a stroke. What is the immediate risk and what should you do? — The immediate risk is aspiration pneumonia. Keep the patient nil by mouth until a trained person performs a swallowing assessment.",
+   "A patient has left-sided neglect after a right hemisphere stroke. What does this mean and how does it affect care? — Neglect means the patient ignores the left side of space and body. It increases falls and dressing errors, so approach from the right and remind them to attend to the left.",
+   "How do you tell ischaemic from haemorrhagic stroke on initial imaging? — A non-contrast CT shows blood as a bright area in haemorrhagic stroke; early ischaemic change may be subtle or absent on CT.",
+   "Why is aspirin avoided before a CT scan in suspected stroke? — Aspirin can worsen bleeding if the stroke is haemorrhagic, so it should only be given after bleeding is excluded by CT.",
+   "What are the common complications of acute stroke? — Common complications include aspiration pneumonia, urinary tract infection, deep vein thrombosis, pressure sores, seizures and depression.",
+   "What is vascular dementia and how does it present? — Vascular dementia is cognitive decline caused by cerebrovascular disease. It often presents with stepwise deterioration after multiple strokes and focal neurological signs."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-29",
+  "checked": "2026-12-29"
+ }
 }

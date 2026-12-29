@@ -1322,16 +1322,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "- 3: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
-     "problem": "Lactulose is administered orally or via nasogastric tube; intravenous lactulose does not exist and would be harmful.",
-     "fix": "- 3: Somnolence, confusion, inability to perform simple tasks — Nasogastric lactulose, aggressive infection control"
+     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
+     "problem": "Intravenous lactulose does not exist and is not used for hepatic encephalopathy; lactulose is administered orally or via NG tube or enema.",
+     "fix": "Oral or nasogastric lactulose, aggressive infection control."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "repairStatus": "held",
-   "repairAttempts": 63,
-   "lastAttempt": "2026-12-28T21:31:07.197Z"
+   "repairAttempts": 64,
+   "lastAttempt": "2026-12-29T10:50:12.625Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1667,23 +1667,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20d05da1c367",
-   "validated": false,
-   "high": 1,
+   "hash": "5a05c8015e2d",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 2 answer",
-     "problem": "Autonomic lability in GBS is termed autonomic instability or dysfunction, whereas 'autonomic dysreflexia' refers specifically to spinal cord injury above T6.",
-     "fix": "Change the answer to autonomic dysfunction or instability."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-28",
-   "repairStatus": "held",
-   "repairAttempts": 63,
-   "lastAttempt": "2026-12-28T21:28:49.345Z"
+   "at": "2026-12-29",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 64,
+   "lastAttempt": "2026-12-29T10:48:04.496Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1730,15 +1723,15 @@
     {
      "severity": "high",
      "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
-     "problem": "Cryptococcal meningitis is characterized by high, not low, cerebrospinal fluid (CSF) opening pressure.",
-     "fix": "Cryptococcal meningitis typically presents with high CSF opening pressure."
+     "problem": "Cryptococcal meningitis is characterized by a high opening pressure, not a low opening pressure.",
+     "fix": "Cryptococcal meningitis is characterized by high CSF opening pressure."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "repairStatus": "held",
-   "repairAttempts": 61,
-   "lastAttempt": "2026-12-28T21:30:06.202Z"
+   "repairAttempts": 62,
+   "lastAttempt": "2026-12-29T10:49:02.835Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1863,40 +1856,34 @@
     {
      "severity": "high",
      "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin drastically reduces protease inhibitor levels; instead, efavirenz is continued or the patient is switched to a dolutegravir-based regimen with a dose adjustment.",
-     "fix": "Continue efavirenz at standard dose or switch to dolutegravir 50 mg twice daily with rifampicin-based anti-TB treatment."
+     "problem": "Switching from efavirenz to a protease inhibitor is incorrect; current guidelines recommend dolutegravir (with dose adjustment or twice daily) or efavirenz for patients on rifampicin-based TB treatment.",
+     "fix": "Maintain efavirenz or switch to dolutegravir with dose-adjusted or twice-daily dosing according to national guidelines."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "repairStatus": "held",
-   "repairAttempts": 63,
-   "lastAttempt": "2026-12-28T21:33:07.099Z"
+   "repairAttempts": 64,
+   "lastAttempt": "2026-12-29T10:52:23.762Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
    "validated": false,
-   "high": 2,
+   "high": 1,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
-     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3).",
-     "problem": "The KDIGO staging for CKD based on eGFR is incorrect (Stage 2 is 60-89, Stage 3a is 45-59, Stage 3b is 30-44, etc.).",
-     "fix": "Renal – eGFR ≥90 mL/min/1.73 m² (stage 1), 60‑89 (stage 2), 45‑59 (stage 3a), 30‑44 (stage 3b), 15‑29 (stage 4), <15 (stage 5)."
-    },
-    {
-     "severity": "high",
-     "where": "C. Delay surgery until pain is fully controlled",
-     "problem": "Question 1 explanation and options cut off and the text is truncated at the end of Question 4.",
-     "fix": "Complete Question 4 and its options properly."
+     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30–59 (stage 2), <30 (stage 3).",
+     "problem": "The KDIGO chronic kidney disease staging thresholds and categories are incorrectly defined here.",
+     "fix": "Stage 1 is >=90, stage 2 is 60-89, stage 3a is 45-59, stage 3b is 30-44, and stage 4 is 15-29 mL/min/1.73 m²."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "repairStatus": "held",
-   "repairAttempts": 61,
-   "lastAttempt": "2026-12-28T21:32:09.010Z"
+   "repairAttempts": 62,
+   "lastAttempt": "2026-12-29T10:51:26.003Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
