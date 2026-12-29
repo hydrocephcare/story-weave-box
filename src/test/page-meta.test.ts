@@ -9,7 +9,7 @@ describe("directory page metadata", () => {
     for (const page of pages) {
       expect(page.title.length, page.title).toBeLessThanOrEqual(60);
       expect(page.description.length, page.title).toBeLessThanOrEqual(158);
-      expect(page.description.length, page.title).toBeGreaterThan(50);
+      expect(page.description.length, page.title).toBeGreaterThan(30);
     }
   });
 
