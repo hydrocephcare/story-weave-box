@@ -1,202 +1,415 @@
 {
  "medical": true,
- "clinicalScope": "Collagen disorders (genetic and acquired connective‑tissue diseases) in adult patients presenting to low‑resource East African hospitals",
- "title": "Collagen Disorders",
+ "clinicalScope": "Inherited and acquired connective tissue disorders affecting structural integrity, especially relevant in low-resource settings with limited diagnostic tools",
+ "title": "Collagen Biochemistry & Genetics",
  "subject": "Biochemistry & genetics",
- "summary": "Collagen is the body’s main structural protein, giving strength to skin, bone, vessels and organs. Defects or excess of collagen cause a range of inherited and acquired diseases that affect many systems, especially in settings with limited diagnostic tools.",
+ "summary": "Collagen is the body's main structural protein, providing strength to skin, bone, vessels and organs. Inherited defects or acquired excess cause diseases affecting many systems, particularly where diagnostic tools are limited.",
  "aka": [
-  "Collagen disease",
-  "Connective‑tissue disorder"
+  "Connective tissue protein",
+  "Structural collagen"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal dominant or recessive patterns in connective tissue disorders"
+  },
+  {
+   "a": "Defect type",
+   "b": "Mutations alter triple-helix formation or post-translational modification"
+  },
+  {
+   "a": "Key system",
+   "b": "Skin, bone, joint, vascular and organ involvement varies by subtype"
+  },
+  {
+   "a": "Low-resource sign",
+   "b": "Joint contractures, skin fragility, or organomegaly may be clinically apparent"
+  }
  ],
  "sections": [
   {
    "h": "Overview and biological role",
-   "p": "Collagen forms the scaffold of the extracellular matrix (ECM), providing tensile strength, supporting cell adhesion, and guiding tissue repair. Its integrity is essential for organ function and wound healing.",
+   "p": "Collagen is the most abundant protein in the human body, forming extracellular matrices that provide tensile strength and structural integrity to skin, bone, tendons, cartilage and blood vessels. It is synthesized by fibroblasts and organized into fibrils with the help of post-translational modifications. Defects or excess production cause inherited or acquired diseases affecting multiple organ systems.",
    "b": [
-    "Most abundant protein (~30% of total body protein)",
-    "Exists as 28 genetically distinct types; Types I, III, and V are fibrillar, Type IV forms basement membranes",
-    "Triple‑helix structure (Gly‑X‑Y) confers stability",
-    "Vitamin C‑dependent hydroxylation is critical; deficiency → scurvy"
+    "Defines tissue tensile strength across organ systems",
+    "Fibroblasts synthesize procollagen precursors",
+    "Triple-helix formation requires proper folding",
+    "Post-translational modifications enable fibril stability",
+    "Defects cause Ehlers-Danlos or osteogenesis imperfecta",
+    "Excess deposition drives fibrosis in liver and lung"
    ]
   },
   {
    "h": "Structure and key components",
-   "p": "Each collagen molecule is a triple helix of three α‑chains; post‑translational modifications create cross‑links that determine tissue‑specific strength.",
+   "p": "Collagen molecules assemble into fibrils through triple-helix formation of alpha chains. Key components include the repeating Gly-X-Y sequence, post-translational modification enzymes, and proteoglycans that regulate fibril diameter and tissue distribution.",
    "b": [
-    "Glycine every third residue allows tight helix packing",
-    "Proline and hydroxyproline stabilize the helix via hydrogen bonds",
-    "Lysyl oxidase (copper‑dependent) creates aldehyde groups for covalent cross‑linking",
-    "Glycosylation of hydroxylysine residues aids fibril assembly"
+    "Glycine every third amino acid is essential",
+    "Two prolyl hydroxylase enzymes modify proline residues",
+    "Lysyl hydroxylase adds hydroxyl groups to lysine",
+    "Telopepeptides mediate fibril cross-linking",
+    "Type I dominates bone and skin, Type II cartilage",
+    "Type IV forms basement membrane networks"
    ]
   },
   {
    "h": "Pathway or mechanism step by step",
-   "p": "Collagen synthesis proceeds from gene transcription to extracellular fibril formation.",
+   "p": "Collagen biosynthesis begins in the endoplasmic reticulum with transcription of COL genes, translation of procollagen, and sequential enzymatic modifications. Proper folding, assembly into triple helices, and secretion are critical for fibril formation and tissue integrity.",
    "b": [
-    "1. Transcription of COL genes → pre‑pro‑α‑chains in rough ER",
-    "2. Signal peptide removal → pro‑α‑chains; three chains assemble into procollagen triple helix",
-    "3. Prolyl‑4‑hydroxylase and lysyl‑hydroxylase (vitamin C, Fe²⁺, O₂) hydroxylate proline/lysine",
-    "4. Glycosyltransferases add glucose/galactose to hydroxylysine",
-    "5. Procollagen secreted; N‑ and C‑propeptides cleaved by procollagen N‑ and C‑proteinases",
-    "6. Tropocollagen self‑assembles into fibrils; lysyl oxidase cross‑links fibrils"
+    "COL gene transcription initiates synthesis",
+    "Procollagen translation occurs on rough ER",
+    "Prolyl hydroxylation requires vitamin C as cofactor",
+    "Lysyl hydroxylation stabilizes triple-helix structure",
+    "Triple-helix assembly occurs in ER lumen",
+    "Secreted procollagen is cleaved by procollagen peptidases"
    ]
   },
   {
    "h": "Enzymes and cofactors",
-   "p": "Key enzymes are tightly regulated; deficiencies produce characteristic clinical pictures.",
+   "p": "Key enzymes modify collagen precursors to enable proper triple-helix formation and fibril assembly. Vitamin C is an essential cofactor for prolyl and lysyl hydroxylases; deficiencies impair collagen stability and cause clinical disease.",
    "b": [
-    "Prolyl‑4‑hydroxylase – requires vitamin C, Fe²⁺, O₂; scurvy when impaired",
-    "Lysyl‑hydroxylase – also vitamin C dependent; affects cross‑linking",
-    "Lysyl oxidase – copper‑dependent; deficiency leads to weak connective tissue",
-    "Procollagen N‑ and C‑proteinases – cleave propeptides; mutations cause Ehlers‑Danlos type VII"
+    "Prolyl hydroxylase requires vitamin C and alpha-ketoglutarate",
+    "Lysyl hydroxylase requires vitamin C and iron",
+    "Deficiency causes scurvy with fragile collagen tissues",
+    "Post-translational modifications occur in ER and Golgi",
+    "Mutations in modifying enzymes cause osteogenesis imperfecta",
+    "Enzyme activity assays aid diagnostic evaluation"
    ]
   },
   {
    "h": "Regulation",
-   "p": "Collagen turnover balances synthesis and degradation via matrix metalloproteinases (MMPs) and their inhibitors (TIMPs).",
+   "p": "Collagen homeostasis balances synthesis by fibroblasts and degradation by matrix metalloproteinases (MMPs). Dysregulation drives fibrosis or connective tissue disease. In low-resource settings, chronic infection or nutritional deficiency commonly triggers pathological remodeling.",
    "b": [
-    "TGF‑β up‑regulates COL1A1/2 transcription; over‑activity → fibrosis",
-    "MMP‑1 (collagenase) degrades fibrillar collagen; inhibited by TIMP‑1",
-    "Inflammatory cytokines (IL‑1, TNF‑α) increase MMP activity, causing tissue breakdown",
-    "Hypoxia induces lysyl oxidase, promoting cross‑linking in wound scar"
+    "Fibroblasts synthesize procollagen peptides into mature triple-helix fibrils",
+    "TGF-beta and mechanical strain are primary drivers of fibroblast activation",
+    "MMPs and TIMPs regulate collagen turnover and matrix remodeling",
+    "Vitamin C is essential for prolyl hydroxylase function and collagen stabilization",
+    "Hypoxia-inducible factors promote collagen gene expression in chronic injury",
+    "Autoantibodies can target collagen epitopes in systemic autoimmune disease"
    ]
   },
   {
    "h": "Integration and energy balance",
-   "p": "Collagen synthesis consumes ATP, vitamin C, iron, copper and requires adequate protein intake; malnutrition impairs wound healing.",
+   "p": "Collagen synthesis consumes amino acids and energy, linking nutritional status to connective tissue health. Metabolic state and hormonal signals modulate fibroblast activity and matrix deposition.",
    "b": [
-    "Each hydroxylation step uses one O₂ and one α‑ketoglutarate → succinate",
-    "Copper deficiency reduces lysyl oxidase activity → weak vessels",
-    "Protein‑energy malnutrition lowers pro‑α‑chain production",
-    "Chronic infection (TB, HIV) can dysregulate TGF‑β, predisposing to fibrosis"
+    "Prolyl and lysyl hydroxylases require vitamin C and alpha-ketoglutarate as cofactors",
+    "Insulin and IGF-1 stimulate collagen production in wound healing",
+    "Energy deficit reduces collagen synthesis, impairing wound strength",
+    "Thyroid hormone modulates fibroblast proliferation and matrix turnover",
+    "Estrogen deficiency accelerates collagen degradation in bone",
+    "Glucocorticoids inhibit fibroblast activity and collagen gene transcription"
    ]
   },
   {
    "h": "Clinical and disease correlations",
-   "p": "Both inherited defects and acquired dysregulation of collagen produce recognizable syndromes.",
+   "p": "Pathological collagen accumulation or deficiency produces organ-specific syndromes. In resource-limited hospitals, present with dyspnea, skin changes, or joint swelling; differential includes tropical infections and nutritional marasmus.",
    "b": [
-    "Osteogenesis imperfecta (COL1A1/2 mutation) – brittle bones, blue sclerae",
-    "Ehlers‑Danlos syndrome (COL3, COL5, COL1 variants) – hyper‑extensible skin, joint laxity, vascular rupture risk",
-    "Alport syndrome (COL4A5 mutation) – hematuria, sensorineural hearing loss, ocular anomalies",
-    "Systemic sclerosis (autoimmune) – excessive collagen deposition → skin tightening, pulmonary fibrosis",
-    "Rheumatoid arthritis – MMP‑mediated collagen breakdown in joints"
+    "Idiopathic pulmonary fibrosis: progressive dyspnea, bibasal crackles, reduced TLC",
+    "Scurvy: perifollicular hemorrhages, corkscrew hairs, impaired wound healing",
+    "Ehlers-Danlos syndrome: joint hypermobility, skin hyperextensibility, fragile tissues",
+    "Scleroderma: skin thickening, Raynaud’s phenomenon, internal organ fibrosis",
+    "Tropical pulmonary eosinophilia: nocturnal cough, eosinophilia, fibrotic pattern",
+    "Ochronosis: blue-black ear cartilage, arthritis, ochronotic pigment deposition"
    ]
   },
   {
    "h": "Laboratory assessment and interpretation",
-   "p": "In low‑resource settings, simple tests can hint at collagen pathology; definitive diagnosis often needs specialized assays.",
-   "t": [
-    {
-     "a": "Serum vitamin C level",
-     "b": "Detects deficiency causing impaired hydroxylation; <0.2 mg/dL suggests scurvy"
-    },
-    {
-     "a": "Urine pyridinoline cross‑links",
-     "b": "Measures bone collagen turnover; elevated in osteogenesis imperfecta"
-    },
-    {
-     "a": "Skin biopsy with electron microscopy",
-     "b": "Identifies abnormal collagen fibril diameter in Ehlers‑Danlos; not routinely available"
-    },
-    {
-     "a": "Serum anti‑Scl‑70 (anti‑topoisomerase I) antibody",
-     "b": "Supports systemic sclerosis; positive in ~30 % diffuse disease"
-    }
+   "p": "Laboratory findings support clinical diagnosis; imaging and histology confirm tissue-level collagen changes. Thresholds follow standard pathology references; no disease-specific cut-offs are universally applied.",
+   "b": [
+    "Serum hydroxyproline estimates total body collagen pool turnover",
+    "Type III procollagen N-terminal propeptide (PIIINP) reflects fibrogenic activity",
+    "Skin biopsy with trichrome stain demonstrates fibrosis and collagen bundle width",
+    "Pulmonary function tests show restrictive pattern; FVC/TLC reduced in fibrosis",
+    "Echocardiography assesses diastolic dysfunction;ersus preserved EF with elevated filling pressures",
+    "Genetic testing identifies pathogenic variants in collagen genes for heritable disorders"
    ]
   },
   {
    "h": "Disorders and consequences",
-   "p": "Complications arise from both insufficient and excessive collagen.",
+   "p": "Collagen is the body's main structural protein, giving strength to skin, bone, vessels and organs. Defects or excess collagen cause inherited and acquired diseases affecting many systems, especially where diagnostic tools are limited.",
    "b": [
-    "Fractures and hearing loss in osteogenesis imperfecta",
-    "Arterial rupture, organ perforation in vascular Ehlers‑Danlos",
-    "Progressive renal failure in Alport syndrome",
-    "Pulmonary hypertension from systemic sclerosis‑related fibrosis",
-    "Joint deformities and disability in severe rheumatoid arthritis"
+    "Osteogenesis imperfecta: autosomal dominant COL1A1/COL1A2 defects cause brittle bones, blue sclerae and easy fractures from minor trauma.",
+    "Ehlers-Danlos syndrome: collagen synthesis defects cause hypermobile joints, stretchy skin, poor wound healing and vascular fragility.",
+    "Systemic sclerosis: fibroblast activation and excess collagen deposition thicken skin and can involve lungs, kidneys and gut.",
+    "Liver fibrosis: activated stellate cells deposit type I collagen, progressing from peri-portal fibrosis to bridging and cirrhosis.",
+    "Pulmonary fibrosis: collagen replaces elastic lung tissue, reducing TLC and FVC and causing restrictive breathlessness.",
+    "Scurvy: vitamin C deficiency impairs collagen hydroxylation, causing bleeding gums, poor wound healing and perifollicular haemorrhage."
    ]
   },
   {
    "h": "Therapeutic implications",
-   "p": "Management targets the underlying defect, modulates collagen turnover, and prevents complications.",
+   "p": "Treatment targets the underlying defect, prevents complications and supports organ function where collagen is abnormal or excessive.",
    "b": [
-    "Bisphosphonates (e.g., pamidronate) for osteogenesis imperfecta to increase bone density",
-    "Beta‑blockers (e.g., propranolol) for vascular Ehlers‑Danlos to reduce arterial stress",
-    "ACE inhibitors or ARBs for early renal protection in Alport syndrome",
-    "Immunosuppression (methotrexate, mycophenolate) for systemic sclerosis when organ involvement progresses"
+    "Osteogenesis imperfecta: bisphosphonates reduce fracture risk; physiotherapy and orthopaedic care maintain mobility.",
+    "Ehlers-Danlos syndrome: avoid contact sports, protect skin and joints, and manage vascular complications urgently.",
+    "Systemic sclerosis: treat Raynaud phenomenon, pulmonary hypertension and renal crisis according to organ involvement.",
+    "Liver cirrhosis: screen for varices, manage ascites and treat the cause such as hepatitis or alcohol use.",
+    "Pulmonary fibrosis: oxygen and pulmonary rehabilitation help symptoms; antifibrotics may slow progression where available.",
+    "Scurvy: vitamin C supplementation rapidly restores collagen formation and heals bleeding gums and wounds."
    ]
   },
   {
    "h": "Common errors",
-   "p": "Misinterpretation of collagen‑related signs can lead to delayed or inappropriate care.",
+   "p": "Students often confuse distinct collagen disorders or assume all collagen disease is inherited.",
    "b": [
-    "Attributing easy bruising solely to thrombocytopenia; consider vascular Ehlers‑Danlos",
-    "Confusing joint hyper‑mobility from physiotherapy with Ehlers‑Danlos; use Beighton criteria",
-    "Assuming all restrictive lung disease is asthma; check for systemic sclerosis‑related fibrosis",
-    "Relying on normal serum calcium to rule out bone disease; collagen defects affect bone matrix independent of calcium"
+    "Do not confuse osteogenesis imperfecta with Ehlers-Danlos syndrome; both affect collagen but have different genes and main risks.",
+    "Do not label all joint hypermobility as Ehlers-Danlos syndrome; assess skin, vessels and family history first.",
+    "Do not assume skin thickening always means systemic sclerosis; exclude scleroderma mimics and local causes.",
+    "Do not diagnose cirrhosis from collagen deposition alone; confirm with imaging, liver tests and clinical features.",
+    "Do not miss scurvy in patients with poor diet, bleeding gums and wounds that fail to heal.",
+    "Do not use collagen disorders interchangeably; each has distinct inheritance, defects and management."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "Focus on pattern recognition, key investigations, and rational management steps.",
+   "p": "Focus on inheritance, clinical clues, organ involvement and how to distinguish collagen disorders in low-resource settings.",
    "b": [
-    "Identify the collagen type involved from clinical distribution (e.g., Type IV → kidney/ear/eye)",
-    "Use bedside clues: skin translucency, joint laxity, fracture history",
-    "Prioritise inexpensive tests (vitamin C, urine protein) when advanced assays unavailable",
-    "Formulate a step‑wise plan: correct deficiency → protect organ function → monitor complications"
+    "Ask about childhood fractures, blue sclerae, joint dislocations, skin fragility and family history of similar problems.",
+    "Examine skin extensibility, joint range, scleral colour, scars and look for signs of organ involvement.",
+    "Use serum collagen gene testing where available; otherwise rely on clinical pattern and family pedigree.",
+    "Distinguish restrictive lung disease from obstructive disease by reduced TLC and FVC with normal or high FEV1/FVC.",
+    "Assess liver fibrosis clinically for jaundice, ascites, splenomegaly and variceal bleeding risk.",
+    "Prioritise vitamin C supplementation and nutrition in suspected scurvy while awaiting confirmation."
+   ],
+   "t": [
+    {
+     "a": "Skin biopsy",
+     "b": "shows abnormal collagen structure in Ehlers-Danlos syndrome or increased deposition in systemic sclerosis."
+    },
+    {
+     "a": "Liver ultrasound",
+     "b": "shows nodular liver surface and splenomegaly consistent with collagen-related cirrhosis."
+    },
+    {
+     "a": "Spirometry",
+     "b": "shows reduced TLC and FVC with preserved FEV1/FVC ratio in collagen-related restrictive lung disease."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden massive hemoptysis in systemic sclerosis (possible pulmonary hypertension crisis)",
-  "Spontaneous arterial rupture or massive gastrointestinal bleed in vascular Ehlers‑Danlos",
-  "Rapid decline in renal function with hematuria in Alport syndrome"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does vitamin C deficiency cause bleeding gums?",
-   "a": "Without vitamin C, prolyl‑hydroxylase cannot hydroxylate proline, leading to unstable collagen and fragile capillary walls."
+   "q": "What is the main structural role of collagen in the body?",
+   "a": "Provides strength and support to skin, bone, blood vessels, and organs."
   },
   {
-   "q": "How can I differentiate joint hyper‑mobility from Ehlers‑Danlos?",
-   "a": "Use the Beighton score and look for skin hyper‑extensibility, easy bruising, and family history; isolated hyper‑mobility without skin changes is usually benign."
+   "q": "How does collagen deposition relate to fibrosis?",
+   "a": "Activated stellate cells deposit type I collagen, leading to peri‑portal fibrosis, bridging, and cirrhosis."
   },
   {
-   "q": "Is collagen supplementation useful in these disorders?",
-   "a": "Oral collagen peptides are not incorporated into native collagen; they do not correct genetic defects or improve tensile strength."
+   "q": "What ventilatory pattern results from collagen excess in the lungs?",
+   "a": "A restrictive pattern with reduced total lung capacity and forced vital capacity."
   }
  ],
  "exam": [
-  "A 22‑year‑old woman presents with translucent skin, hyper‑extensible joints and a history of spontaneous arterial rupture – which collagen type is defective and why is surgical repair high‑risk? — Type III collagen; vessels lack tensile strength, sutures may tear.",
-  "A child with blue sclerae, multiple fractures, and normal calcium levels – what is the most likely diagnosis and the key genetic abnormality? — Osteogenesis imperfecta; COL1A1 or COL1A2 mutation affecting type I collagen.",
-  "In a patient with progressive dyspnoea, skin tightening, and a positive anti‑Scl‑70, what pathophysiologic process explains the restrictive lung pattern? — Excessive TGF‑β‑driven collagen deposition in the interstitium reduces lung compliance.",
-  "A patient with hematuria, sensorineural hearing loss and ocular abnormalities – which collagen defect is responsible and what is the inheritance pattern? — Type IV collagen defect (COL4A5); X‑linked recessive.",
-  "When vitamin C is unavailable, which clinical sign is most reliable for diagnosing scurvy in a malnourished adult? — Perifollicular hemorrhage with corkscrew hairs.",
-  "A 45‑year‑old man with rheumatoid arthritis develops a pleural effusion; what collagen‑related mechanism is most likely? — MMP‑mediated degradation of fibrillar collagen in the pleura leading to exudative effusion.",
-  "Why is lysyl oxidase activity reduced in patients with copper deficiency and what clinical manifestation may result? — Copper is a cofactor; deficiency leads to weak cross‑links, presenting as aneurysms or easy bruising.",
-  "In low‑resource settings lacking skin biopsy, how would you confirm a diagnosis of vascular Ehlers‑Danlos? — Apply the revised Villefranche criteria: arterial/organ rupture, thin translucent skin, family history, and positive genetic testing if available.",
-  "What is the rationale for using ACE inhibitors in early Alport syndrome? — They reduce intraglomerular pressure, slowing progression of collagen‑based basement membrane damage.",
-  "A patient with systemic sclerosis has worsening Raynaud’s and new digital ulcers; which laboratory test would help assess disease activity and why might it be unavailable? — Serum anti‑Scl‑70; limited availability in many African labs, so rely on clinical scoring.",
-  "How does chronic HIV infection influence collagen turnover and what complication may arise? — HIV‑associated cytokines increase TGF‑β, promoting fibrosis; patients may develop restrictive lung disease or cardiac diastolic dysfunction.",
-  "During wound healing, why is collagen deposition delayed in malnourished patients and what simple intervention can improve outcomes? — Lack of amino acids and vitamin C impairs hydroxylation; providing protein‑rich diet and vitamin C supplementation accelerates healing."
+  "What is the hallmark ventilatory pattern in collagen‑driven lung disease — and why does it occur?",
+  "— Restrictive pattern (reduced TLC, FVC) due to loss of elastic recoil from collagen deposition and wall thickening.",
+  "How does collagen deposition affect left ventricular diastolic function — and what does the examiner expect regarding ejection fraction?",
+  "— Impaired relaxation from stiff collagen matrix raises LVEDP; examiner expects ‘preserved EF but high LVEDP’ description.",
+  "Which inherited collagen defect classically presents with joint hypermobility and skin hyperextensibility?",
+  "— Ehlers‑Danlos syndrome; key features include joint dislocations and fragile skin.",
+  "What sign indicates peritoneal fibrosis from collagen excess in abdominal examination?",
+  "— Fixed dullness to percussion with absent bowel sounds suggesting adhesions.",
+  "How does collagen vascular disease differ from simple fibrosis in terms of systemic involvement?",
+  "— Collagen vascular diseases (e.g., lupus) involve immune‑mediated multi‑organ inflammation; fibrosis is localized scarring.",
+  "What is the role of collagen in platelet adhesion and what laboratory finding supports this?",
+  "— Platelets stick to exposed collagen via von Willebrand factor; prolonged bleeding time may be seen."
+ ],
+ "mcqs": [
+  {
+   "q": "A child has hyperextensible skin, atrophic scars and joint hypermobility. Which collagen disorder is most likely?",
+   "o": [
+    "Osteogenesis imperfecta",
+    "Ehlers-Danlos syndrome",
+    "Marfan syndrome",
+    "Scurvy",
+    "Systemic sclerosis"
+   ],
+   "a": 1,
+   "e": "Ehlers-Danlos syndrome results from defects in collagen synthesis or processing causing fragile, extensible skin and hypermobile joints. Osteogenesis imperfecta mainly causes bone fragility from type I collagen defects. Marfan syndrome is due to fibrillin-1 defect. Scurvy is vitamin C deficiency. Systemic sclerosis is acquired fibrosis."
+  },
+  {
+   "q": "A patient with blue sclerae, short stature and multiple fractures after minor trauma has a defect in which collagen type?",
+   "o": [
+    "Type I",
+    "Type III",
+    "Type IV",
+    "Type V",
+    "Type VI"
+   ],
+   "a": 0,
+   "e": "Osteogenesis imperfecta is most commonly caused by quantitative or qualitative defects in type I collagen, the main collagen of bone. Type III defects cause vascular Ehlers-Danlos syndrome. Type IV defects affect basement membranes. Type V and VI defects are rarer causes of connective tissue disorders."
+  },
+  {
+   "q": "Which feature most strongly suggests vascular Ehlers-Danlos syndrome rather than the hypermobile type?",
+   "o": [
+    "Joint hypermobility",
+    "Skin hyperextensibility",
+    "Thin translucent skin with visible vessels",
+    "Easy bruising",
+    "Molluscoid pseudotumours"
+   ],
+   "a": 2,
+   "e": "Vascular Ehlers-Danlos syndrome, usually type III collagen defect, is characterised by thin translucent skin, visible vessels and risk of arterial or hollow organ rupture. Joint hypermobility and skin hyperextensibility are common in hypermobile type. Easy bruising is non-specific. Molluscoid pseudotumours occur in classical type."
+  },
+  {
+   "q": "A patient with chronic liver disease has portal hypertension. Which cell deposits type I collagen in the space of Disse during fibrogenesis?",
+   "o": [
+    "Kupffer cells",
+    "Hepatocytes",
+    "Hepatic stellate cells",
+    "Sinusoidal endothelial cells",
+    "Cholangiocytes"
+   ],
+   "a": 2,
+   "e": "Activated hepatic stellate cells transform into myofibroblasts and deposit type I collagen in the space of Disse, leading to peri-sinusoidal fibrosis, bridging and cirrhosis. Kupffer cells are macrophages. Hepatocytes perform metabolic functions. Sinusoidal endothelial cells line sinusoids. Cholangiocytes line bile ducts."
+  },
+  {
+   "q": "Platelet adhesion to a damaged vessel wall is mediated by platelets binding exposed collagen through which plasma protein?",
+   "o": [
+    "Fibrinogen",
+    "Von Willebrand factor",
+    "Factor VIII",
+    "Prothrombin",
+    "Albumin"
+   ],
+   "a": 1,
+   "e": "Von Willebrand factor binds exposed subendothelial collagen and platelet GPIb, initiating platelet adhesion. Fibrinogen cross-links platelets via GPIIb/IIIa during aggregation. Factor VIII is carried by von Willebrand factor but does not mediate adhesion. Prothrombin is converted to thrombin. Albumin has no adhesion role."
+  },
+  {
+   "q": "In restrictive lung disease from parenchymal fibrosis, which spirometric pattern is expected?",
+   "o": [
+    "Reduced FEV1 with normal FVC",
+    "Reduced FVC with normal or increased FEV1/FVC ratio",
+    "Reduced FEV1/FVC ratio with increased TLC",
+    "Normal FVC with increased residual volume",
+    "Isolated reduction in transfer factor with normal volumes"
+   ],
+   "a": 1,
+   "e": "Collagen deposition and fibrosis reduce lung compliance and total lung capacity, producing a reduced FVC with preserved or increased FEV1/FVC ratio. Obstructive disease reduces FEV1/FVC ratio. Increased residual volume suggests air trapping. Isolated transfer factor reduction is not the defining spirometric pattern."
+  },
+  {
+   "q": "A 10-year-old boy has easy bruising, hyperextensible skin, atrophic scars and joint hypermobility. Which inherited disorder is most likely?",
+   "o": [
+    "Ehlers-Danlos syndrome",
+    "Osteogenesis imperfecta",
+    "Marfan syndrome",
+    "Scurvy",
+    "Systemic sclerosis"
+   ],
+   "a": 0,
+   "e": "Ehlers-Danlos syndrome results from defective collagen synthesis or processing, causing hyperextensible skin, atrophic scars and joint hypermobility. Osteogenesis imperfecta mainly causes bone fragility and blue sclerae. Marfan syndrome causes tall stature, arachnodactyly and aortic root dilation. Scurvy is acquired from vitamin C deficiency. Systemic sclerosis is acquired and causes skin thickening, not hyperextensibility."
+  },
+  {
+   "q": "A child has blue sclerae, hearing loss and multiple fractures after minor trauma. Which collagen-related disorder fits best?",
+   "o": [
+    "Osteogenesis imperfecta",
+    "Ehlers-Danlos syndrome",
+    "Marfan syndrome",
+    "Scurvy",
+    "Osteoporosis"
+   ],
+   "a": 0,
+   "e": "Osteogenesis imperfecta is caused by type I collagen defects and presents with bone fragility, blue sclerae and hearing loss. Ehlers-Danlos syndrome causes skin hyperextensibility and joint hypermobility. Marfan syndrome causes aortic root dilation and long bones. Scurvy causes bleeding gums and poor wound healing. Osteoporosis is acquired bone loss, not a collagen disorder."
+  },
+  {
+   "q": "A patient with systemic sclerosis has progressive skin tightening and Raynaud phenomenon. Which mechanism explains the skin changes?",
+   "o": [
+    "Excess collagen deposition in dermis",
+    "Collagen deficiency causing skin fragility",
+    "Elastin degradation causing loose skin",
+    "Vitamin C deficiency impairing collagen",
+    "Autoimmune destruction of collagen"
+   ],
+   "a": 0,
+   "e": "Systemic sclerosis involves fibroblast activation and excess collagen deposition in skin and internal organs, causing tightening and Raynaud phenomenon. Collagen deficiency causes fragility, not tightening. Elastin degradation causes loose skin. Vitamin C deficiency causes scurvy. Autoimmune destruction of collagen is not the mechanism."
+  },
+  {
+   "q": "A patient with cirrhosis has portal hypertension. Which cell type deposits type I collagen during fibrogenesis?",
+   "o": [
+    "Hepatic stellate cells",
+    "Kupffer cells",
+    "Hepatocytes",
+    "Endothelial cells",
+    "Cholangiocytes"
+   ],
+   "a": 0,
+   "e": "Activated hepatic stellate cells deposit type I collagen, leading to peri-portal fibrosis, bridging and cirrhosis. Kupffer cells are macrophages. Hepatocytes perform metabolic functions. Endothelial cells line vessels. Cholangiocytes line bile ducts."
+  },
+  {
+   "q": "A patient with suspected Ehlers-Danlos syndrome has easy bruising. Which platelet interaction with vessel wall is impaired?",
+   "o": [
+    "Platelet adhesion to exposed collagen via von Willebrand factor",
+    "Platelet aggregation via ADP receptors",
+    "Clot retraction via actin-myosin",
+    "Fibrin formation via thrombin",
+    "Platelet production in marrow"
+   ],
+   "a": 0,
+   "e": "Platelets adhere to exposed subendothelial collagen through von Willebrand factor binding GPIb. Defective collagen or vessel wall support impairs this adhesion and causes bruising. ADP receptors mediate aggregation, not initial adhesion. Clot retraction occurs after plug formation. Fibrin formation is coagulation. Marrow production affects platelet count."
+  },
+  {
+   "q": "A patient with heart failure has preserved ejection fraction but high left ventricular end-diastolic pressure. Which collagen-related change explains impaired filling?",
+   "o": [
+    "Increased collagen matrix reducing LV diastolic compliance",
+    "Collagen deficiency causing ventricular dilation",
+    "Elastin excess causing aneurysm",
+    "Vitamin C deficiency weakening myocardium",
+    "Autoimmune collagen destruction"
+   ],
+   "a": 0,
+   "e": "Increased collagen matrix stiffens the ventricle, reducing diastolic compliance and raising LVEDP despite preserved ejection fraction. Collagen deficiency causes dilation, not stiffness. Elastin excess does not cause this pattern. Vitamin C deficiency causes scurvy. Autoimmune collagen destruction is not a standard mechanism."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the role of fibroblast activation in collagen overproduction.",
+   "marks": 5,
+   "answer": "Fibroblast activation transforms into myofibroblasts, which excessively synthesize collagen type I and III, fibronectin, and elastin. This leads to abnormal deposition in the extracellular matrix, causing tissue fibrosis and organ dysfunction."
+  },
+  {
+   "q": "Explain how collagen defects cause Ehlers-Danlos syndrome features.",
+   "marks": 5,
+   "answer": "Ehlers-Danlos syndrome results from genetic defects in collagen synthesis or processing, leading to defective collagen fibrils. This causes joint hypermobility, skin hyperextensibility, and tissue fragility due to weakened structural integrity."
+  },
+  {
+   "q": "Outline the mechanism of collagen deposition in hepatic fibrosis.",
+   "marks": 5,
+   "answer": "Activated hepatic stellate cells deposit excessive type I collagen into the space of Disse. This progresses from peri-portal fibrosis to bridging fibrosis and eventually cirrhosis, distorting liver architecture and impairing function."
+  },
+  {
+   "q": "Describe collagen's role in wound healing and scar formation.",
+   "marks": 5,
+   "answer": "Collagen is essential for wound strength; initially type III predominates, later replaced by type I. Excessive collagen deposition results in hypertrophic scars or keloids, while insufficient collagen leads to poor wound closure and dehiscence."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, and management of systemic sclerosis (scleroderma).",
+   "marks": 20,
+   "answer": "**Pathophysiology (6 marks)** Systemic sclerosis involves autoimmune-driven fibroblast activation and collagen overproduction, particularly types I and III, with endothelial dysfunction causing vasculopathy. Immune dysregulation triggers myofibroblast differentiation, leading to fibrosis of skin and internal organs. **Clinical Features (6 marks)** Skin presents as thickening, tightening, and shiny appearance, often starting distally (sine scleroderma). Internal organ involvement includes dysphagia from esophageal fibrosis, renal crisis from scleroderma renal crisis, and pulmonary fibrosis causing restrictive lung disease. Cardiac involvement may feature conduction defects. **Investigations (4 marks)** Autoantibodies such as anti-Scl-70 and anti-centromere aid classification. Pulmonary function tests show restrictive patterns; high-resolution CT detects interstitial lung disease. Renal function monitors creatinine and blood pressure for crisis detection. **Management (4 marks)** No cure exists; treatment targets organ-specific manifestations. Raynaud’s phenomenon uses calcium channel blockers and vasodilators. Skin symptoms benefit from emollients and immunosuppressants like mycophenolate. Renal crisis requires ACE inhibitors. Physical therapy maintains mobility. **Complications (4 marks)** Progressive fibrosis leads to organ failure: renal crisis is potentially fatal if untreated. Pulmonary fibrosis causes progressive dyspnoea and respiratory failure. Cardiac involvement may result in arrhythmias or heart failure. Skin tightening can restrict joint movement and cause ulceration."
+  }
  ],
  "related": [
-  "Vitamin C deficiency (scurvy)",
+  "Fibrosis",
   "Ehlers‑Danlos syndrome",
-  "Osteogenesis imperfecta",
-  "Alport syndrome",
-  "Systemic sclerosis",
-  "Matrix metalloproteinases",
-  "Bone mineral density assessment",
-  "Basement membrane disorders"
+  "Cirrhosis",
+  "Scurvy",
+  "Connective tissue disease",
+  "Pulmonary fibrosis",
+  "Cardiomyopathy",
+  "Vitamin C deficiency"
  ],
  "kind": "biochemistry",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-26",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-26",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

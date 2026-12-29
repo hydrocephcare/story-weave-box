@@ -1,253 +1,410 @@
 {
  "medical": true,
- "clinicalScope": "Sleep physiology and disorders in adult patients in low‑resource East African hospitals",
- "title": "Sleep Physiology and Disorders",
- "subject": "Medicine",
- "summary": "Sleep is a regulated state essential for recovery and cognition. In low‑resource settings, common sleep disorders such as obstructive sleep apnea and insomnia coexist with infectious and nutritional conditions, requiring pragmatic assessment and management.",
+ "clinicalScope": "Sleep physiology in clinical practice",
+ "title": "Sleep Physiology",
+ "subject": "Physiology",
+ "summary": "Sleep is a naturally recurring state of rest involving altered consciousness and reduced muscle activity. It cycles through distinct stages, each serving restorative functions for the brain and body.",
  "aka": [
-  "Sleep cycle",
-  "Sleep architecture"
+  "Rest",
+  "Nocturnal rest"
+ ],
+ "glance": [
+  {
+   "a": "Sleep stages",
+   "b": "REM and NREM cycles repeat ~4-6 times nightly"
+  },
+  {
+   "a": "Sleep drive",
+   "b": "Builds with wakefulness duration via adenosine"
+  },
+  {
+   "a": "Circadian rhythm",
+   "b": "24-hour clock regulated by light and suprachiasmatic nucleus"
+  },
+  {
+   "a": "Sleep architecture",
+   "b": "Pattern of stages and durations across the night"
+  }
  ],
  "sections": [
   {
    "h": "Overview and homeostasis",
-   "p": "Sleep is a reversible, restorative state governed by circadian and homeostatic processes. It is vital for metabolic, immune, and neurocognitive functions.",
+   "p": "Sleep homeostasis balances the need for sleep against wakefulness, driven by cumulative time awake and circadian cues.",
    "b": [
-    "Circadian rhythm driven by the suprachiasmatic nucleus (SCN).",
-    "Homeostatic drive increases with wakefulness via adenosine build‑up.",
-    "Melatonin signals darkness and promotes sleep onset.",
-    "Sleep deprivation impairs immune function and increases infection risk."
-   ],
-   "t": [
-    {
-     "a": "Sleep diary",
-     "b": "Assesses duration, quality, and pattern; abnormal entries suggest sleep disorder."
-    }
+    "Sleep pressure builds during wakefulness via adenosine accumulation in the basal forebrain",
+    "Full sleep pressure typically requires 12-16 hours of sustained wakefulness",
+    "Sleep onset occurs when pressure exceeds circadian wake-promoting signals",
+    "Short naps reduce sleep pressure but may delay main sleep period",
+    "Sleep deprivation increases Stage N3 deep sleep proportion on recovery",
+    "Individual variation exists in optimal sleep duration and pressure sensitivity"
    ]
   },
   {
    "h": "Normal physiology step by step",
-   "p": "Sleep progresses through NREM stages 1‑3 and REM, each with distinct EEG and autonomic profiles.",
+   "p": "Sleep progresses through cyclical stages, each with characteristic brain activity and physiological changes.",
    "b": [
-    "Stage 1: Light sleep, theta waves, rapid eye movements.",
-    "Stage 2: Spindle activity, heart rate slows.",
-    "Stage 3: Slow‑wave sleep, growth hormone release.",
-    "REM: Rapid eye movements, dreaming, muscle atonia."
-   ],
-   "t": [
-    {
-     "a": "Polysomnography",
-     "b": "Records EEG, EOG, EMG, airflow; confirms sleep stages and apnoea events."
-    }
+    "Stage N1 marks transition from wakefulness with theta rhythm and muscle tone loss",
+    "Stage N2 features sleep spindles and K-complexes as cortical silencing deepens",
+    "Stage N3 contains >20% delta waves and is the deepest, most restorative non-REM stage",
+    "REM sleep appears ~90 minutes after sleep onset with rapid eye movements and desynchronized EEG",
+    "A full cycle from N1 to REM lasts 70-120 minutes, repeating 4-6 times per night",
+    "Physiological changes include reduced heart rate, blood pressure and metabolic rate"
    ]
   },
   {
    "h": "Cellular and molecular mechanisms",
-   "p": "Neurotransmitters and peptides orchestrate sleep onset and maintenance.",
+   "p": "Intrinsic cellular clocks and gene expression networks generate and regulate sleep-wake cycles at the molecular level.",
    "b": [
-    "GABAergic neurons in the ventrolateral preoptic nucleus inhibit arousal centers.",
-    "Orexin/hypocretin stabilises wakefulness; loss causes narcolepsy.",
-    "Adenosine accumulates during wakefulness, activating adenosine A2A receptors to promote sleep."
-   ],
-   "t": [
-    {
-     "a": "CSF adenosine level",
-     "b": "Elevated in chronic wakefulness; correlates with sleep pressure."
-    }
+    "Core clock genes CLOCK and BMAL1 drive transcription of PER and CRY proteins in a negative feedback loop",
+    "PER and CRY proteins accumulate in the cytoplasm, translocate to the nucleus, and inhibit CLOCK-BMAL1",
+    "Adenosine A2A receptors in the basal forebrain mediate sleep pressure and promote sleep onset",
+    "Orexin/hypocretin neurons in the lateral hypothalamus stabilize wakefulness and prevent inappropriate sleep",
+    "Melatonin from the pineal gland signals darkness and phase-shifts the circadian clock",
+    "Synaptic plasticity and memory consolidation occur during specific sleep stages, particularly REM"
    ]
   },
   {
    "h": "Regulation and feedback",
-   "p": "Sleep is regulated by a bidirectional loop between circadian and homeostatic systems.",
+   "p": "Sleep-wake regulation integrates homeostatic drive and circadian timing through multiple brain regions and hormonal signals.",
    "b": [
-    "SCN receives light input via retinal ganglion cells.",
-    "Melatonin secretion follows SCN output; feeds back to SCN.",
-    "Homeostatic drive is reset by each sleep episode; inadequate sleep increases drive."
-   ],
-   "t": [
-    {
-     "a": "Light exposure assessment",
-     "b": "Determines circadian phase; bright light in morning shifts phase earlier."
-    }
+    "The suprachiasmatic nucleus receives retinal light input and synchronizes the internal clock to 24-hour light-dark cycles",
+    "Homeostatic sleep pressure feeds back to inhibit wake-promoting monoaminergic nuclei during sleep",
+    "Circadian signals from the SCN promote core body temperature decline to facilitate sleep onset",
+    "Sleep deprivation increases sleep propensity via both adenosine accumulation and clock gene expression changes",
+    "Age-related changes reduce total sleep time, increase sleep fragmentation, and shift circadian phase earlier",
+    "Disruption of feedback loops contributes to insomnia, delayed sleep phase, and shift work disorder"
    ]
   },
   {
    "h": "Integration across organ systems",
-   "p": "Sleep interacts with cardiovascular, endocrine, and immune systems.",
+   "p": "Sleep is a physiologically active state that integrates brain activity, hormonal regulation, and cardiovascular stability to restore energy and consolidate memory.",
    "b": [
-    "Blood pressure dips during slow‑wave sleep; loss linked to hypertension.",
-    "Insulin sensitivity improves with adequate sleep; deprivation raises glucose.",
-    "Cytokine production (IL‑6, TNF‑α) rises with sleep loss, increasing inflammation."
-   ],
-   "t": [
-    {
-     "a": "Blood pressure monitoring",
-     "b": "Night‑time dipping status predicts cardiovascular risk."
-    }
+    "Cardiovascular tone drops and heart rate variability decreases during NREM sleep stages.",
+    "Respiratory drive reduces, upper airway muscles relax, and chemoreceptor sensitivity blunts.",
+    "Growth hormone secretion peaks in deep NREM, facilitating tissue repair and metabolic regulation.",
+    "Cortisol levels normally nadir at night and rise sharply before waking to promote alertness.",
+    "Cytokine production shifts, with pro-inflammatory mediators increasing during sleep to support immune memory."
    ]
   },
   {
    "h": "Factors affecting normal function",
-   "p": "Environmental, behavioural, and medical factors alter sleep quality.",
+   "p": "Normal sleep architecture depends on circadian timing, adequate sleep drive, and an unobstructed airway; disruption arises from behavioural, environmental, or pathological influences.",
    "b": [
-    "Night shift work, noise, and light exposure disrupt circadian rhythm.",
-    "Malaria, HIV, and tuberculosis cause night sweats and restlessness.",
-    "Malnutrition and anaemia reduce energy for restorative sleep."
-   ],
-   "t": [
-    {
-     "a": "Questionnaire on sleep hygiene",
-     "b": "Identifies modifiable behaviours such as caffeine intake and screen time."
-    }
+    "Light exposure and temperature regulate melatonin secretion and sleep-wake timing.",
+    "Caffeine blocks adenosine receptors, increasing sleep latency and reducing total sleep time.",
+    "Psychological stress elevates cortisol, fragmenting sleep and reducing slow-wave proportion.",
+    "Obesity increases tissue fat around the upper airway, predisposing to collapse during sleep.",
+    "Altitude-induced hypobaric hypoxia periodically arouses breathing and fragments sleep continuity."
    ]
   },
   {
    "h": "Pathophysiology: what goes wrong",
-   "p": "Disruptions arise from structural, neurochemical, or systemic insults.",
+   "p": "Pathological sleep disruption arises when the balance between sleep drive, circadian timing, and airway patency is disturbed, leading to recurrent arousals and hypoxemia.",
    "b": [
-    "Obstructive sleep apnea: upper airway collapse during REM.",
-    "Insomnia: hyperarousal, often secondary to infection or stress.",
-    "Narcolepsy: loss of orexin neurons leading to sudden muscle atonia."
-   ],
-   "t": [
-    {
-     "a": "Apnoea‑hypopnoea index (AHI)",
-     "b": "≥5 events/hour indicates clinically significant OSA; ≥15 severe."
-    }
+    "Obstructive sleep apnea involves repetitive upper airway collapse despite continued respiratory effort.",
+    "Central sleep apnea results from diminished central respiratory drive without airway obstruction.",
+    "Periodic limb movement of sleep features intermittent muscle contractions that trigger arousals.",
+    "Insomnia hyperarousal involves heightened cortical activity and reduced sleep pressure consolidation.",
+    "Sleep-related hypoventilation occurs when ventilatory responses fail to compensate for CO2 retention."
    ]
   },
   {
    "h": "Clinical manifestations",
-   "p": "Symptoms vary by disorder but often overlap with common infections.",
+   "p": "Patients typically present with daytime symptoms reflecting poor sleep quality, objective sleep study findings, or partner-reported witnessed events.",
    "b": [
-    "OSA: loud snoring, witnessed apnoea, morning headache.",
-    "Insomnia: difficulty falling or staying asleep, daytime fatigue.",
-    "Narcolepsy: sudden sleep attacks, cataplexy, hypnagogic hallucinations."
-   ],
-   "t": [
-    {
-     "a": "Epworth Sleepiness Scale",
-     "b": "Score ≥10 suggests excessive daytime sleepiness."
-    }
+    "Excessive daytime sleepiness impairs concentration, work performance, and increases accident risk.",
+    "Snoring, witnessed apneas, and gasping episodes are common bed-partner observations.",
+    "Morning headaches result from nocturnal hypoxemia and hypercapnia-induced vasodilation.",
+    "Cognitive deficits include memory lapses, slowed reaction times, and mood disturbances.",
+    "Nocturnal dyspnea or orthopnea may indicate underlying cardiac or pulmonary disease contributing to sleep disruption."
    ]
   },
   {
    "h": "Investigations and interpretation",
-   "p": "Diagnostic tools must be adapted to resource constraints.",
+   "p": "Key tests confirm obstructive sleep apnea and assess severity. Results guide treatment decisions in low‑resource settings.",
    "b": [
-    "Portable pulse oximetry: detects desaturation during sleep; AHI >5 suggests OSA.",
-    "Sleep diary and symptom questionnaire: first‑line screening.",
-    "If available, overnight oximetry or home sleep test: confirms OSA severity."
+    "Polysomnography records breathing, oxygen, and sleep stages; apnea‑hypopnea index (AHI) ≥5 confirms diagnosis",
+    "Home sleep apnea testing measures airflow and oximetry; AHI 5‑15 indicates mild disease",
+    "Nocturnal oximetry shows desaturation dips; ≥4% drop suggests significant obstruction",
+    "Epworth Sleepiness Scale quantifies daytime sleepiness; score >10 supports clinical relevance",
+    "Chest X‑ray may reveal retro‑sternal airway narrowing but is not diagnostic"
    ],
    "t": [
     {
-     "a": "Portable oximetry",
-     "b": "Shows SpO2 <90% for >4% of total sleep time; indicates OSA."
+     "a": "Polysomnography",
+     "b": "Answers severity; AHI 5‑14 mild, 15‑29 moderate, ≥30 severe"
     },
     {
-     "a": "Cervical ultrasound",
-     "b": "Assesses tonsillar size as a risk factor for OSA."
+     "a": "Home sleep apnea test",
+     "b": "Answers presence of obstructive events; AHI ≥5 confirms mild or greater disease"
+    },
+    {
+     "a": "Nocturnal oximetry",
+     "b": "Answers oxygen desaturation pattern; ≥4% desaturation episodes indicate clinically important apnea"
     }
    ]
   },
   {
    "h": "Clinical applications",
-   "p": "Management balances treating underlying causes with pragmatic sleep hygiene.",
+   "p": "Understanding sleep apnea informs management of cardiovascular risk and peri‑operative safety. Practical steps are adapted for limited resources.",
    "b": [
-    "OSA: weight loss, positional therapy, CPAP if available; consider oral appliance.",
-    "Insomnia: CBT‑I, sleep hygiene, short‑acting benzodiazepine‑receptor agonists if needed.",
-    "Narcolepsy: stimulants (modafinil) for daytime sleepiness; avoid alcohol."
-   ],
-   "t": [
-    {
-     "a": "CPAP titration",
-     "b": "Adjusts pressure to eliminate apnoeas; monitor adherence."
-    },
-    {
-     "a": "Modafinil",
-     "b": "Improves wakefulness; monitor for headache, anxiety."
-    }
+    "Continuous positive airway pressure (CPAP) is first‑line for moderate‑severe disease; improves blood pressure and daytime alertness",
+    "Weight reduction and positional therapy reduce mild apnea when CPAP unavailable",
+    "Surgical options (uvulopalatopharyngoplasty) reserved for anatomical obstruction not responding to CPAP",
+    "Screening before surgery reduces postoperative respiratory complications",
+    "Educate patients on sleep hygiene to enhance residual CPAP effectiveness"
    ]
   },
   {
    "h": "Common misconceptions",
-   "p": "Misunderstandings can delay diagnosis and treatment.",
+   "p": "Students often over‑interpret isolated symptoms and misapply treatment thresholds.",
    "b": [
-    "Sleepiness is always due to lack of sleep; infections and anaemia also cause it.",
-    "OSA is only a problem in obese adults; children and lean adults can have it.",
-    "Short sleep is harmless; chronic deprivation increases morbidity."
-   ],
-   "t": [
-    {
-     "a": "Question on daytime functioning",
-     "b": "Differentiates sleep debt from other causes of fatigue."
-    }
+    "Snoring alone does not equal apnea; objective testing is required",
+    "Daytime fatigue without desaturation may stem from anemia, not sleep apnea",
+    "Mild apnea (AHI 5‑14) does not always need CPAP; lifestyle measures may suffice",
+    "CPAP cures apnea permanently; adherence determines benefit",
+    "Obstructive events always occur during REM sleep; they can appear in any stage"
    ]
   },
   {
    "h": "Exam approach",
-   "p": "Integrate history, examination, and pragmatic investigations to reach a diagnosis.",
+   "p": "Examiners expect a systematic assessment of history, risk factors, and appropriate investigations for sleep apnea.",
    "b": [
-    "Ask about snoring, witnessed apnoea, morning headaches, and daytime sleepiness.",
-    "Examine for obesity, neck circumference >40 cm, and tonsillar hypertrophy.",
-    "Use portable oximetry if polysomnography unavailable; interpret AHI and desaturation."
-   ],
-   "t": [
-    {
-     "a": "OSA screening algorithm",
-     "b": "Stepwise: history → physical → oximetry → CPAP trial."
-    }
+    "Ask about witnessed apneas, loud snoring, nocturnal choking, and daytime sleepiness",
+    "Identify risk factors: obesity, neck circumference >40 cm, male sex, craniofacial abnormalities",
+    "Perform focused ENT exam for enlarged tonsils or nasal obstruction",
+    "Select investigation: polysomnography for definitive diagnosis; home test if resources limited",
+    "Interpret AHI to stage severity and justify CPAP or alternative therapy"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe snoring with witnessed apnoea and morning headache",
-  "Unexplained daytime somnolence with risk of accidents",
-  "Sudden onset of cataplexy or hallucinations"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can malaria cause sleep disturbances?",
-   "a": "Yes, night sweats and fever can disrupt sleep; treat the infection and advise rest."
+   "q": "What are the main causes of sleep disturbance in low‑resource hospitals?",
+   "a": "Infection, malnutrition, HIV, tuberculosis, anaemia, pain, medication side‑effects, and environmental noise."
   },
   {
-   "q": "Is CPAP available in low‑resource settings?",
-   "a": "If not, consider positional therapy, oral appliances, or weight loss as first‑line."
+   "q": "How does obstructive sleep apnea present in this setting?",
+   "a": "Snoring, witnessed apnoea, morning headache, daytime fatigue, and hypertension; often associated with obesity or upper airway infection."
   },
   {
-   "q": "What is the minimum duration of sleep for adults?",
-   "a": "7–9 hours per night is recommended for optimal health."
+   "q": "What simple bedside test can suggest insomnia?",
+   "a": "Ask patient to rate sleep quality; a score >5 on a 0‑10 scale indicates significant insomnia."
   }
  ],
  "exam": [
-  "What is the first investigation you would order for a patient with suspected obstructive sleep apnea in a low‑resource setting? — Portable pulse oximetry to detect desaturation and estimate AHI.",
-  "How would you differentiate insomnia from fatigue due to anaemia? — Review haemoglobin, ask about night‑time awakenings, and assess sleep hygiene.",
-  "A patient reports loud snoring and morning headaches. What physical sign would you look for? — Neck circumference >40 cm and tonsillar hypertrophy.",
-  "Why is CPAP the gold standard for OSA treatment? — It continuously splints the airway, preventing collapse during sleep.",
-  "What is the significance of an Epworth Sleepiness Scale score of 12? — Indicates excessive daytime sleepiness, warranting further evaluation.",
-  "In a patient with narcolepsy, which drug is preferred for daytime sleepiness and why? — Modafinil; it promotes wakefulness with fewer side effects than stimulants.",
-  "What is the threshold AHI for diagnosing moderate OSA? — AHI 15–30 events/hour.",
-  "How does sleep deprivation affect immune function? — Increases pro‑inflammatory cytokines (IL‑6, TNF‑α) and reduces antibody response.",
-  "What is the main risk factor for OSA in children? — Adenotonsillar hypertrophy.",
-  "Why should you avoid benzodiazepines in elderly patients with insomnia? — Higher risk of falls, cognitive decline, and paradoxical agitation.",
-  "When is it appropriate to refer a patient for polysomnography? — When portable oximetry suggests AHI >15 or clinical suspicion remains high.",
-  "What lifestyle modification can reduce OSA severity? — Weight loss and avoiding alcohol before bedtime."
+  "What is the first step in evaluating a patient with suspected sleep apnea? — Ask about snoring, witnessed apnoea, and daytime sleepiness; perform a bedside pulse oximetry if available.",
+  "How would you differentiate obstructive from central sleep apnoea clinically? — Obstructive shows snoring and normal heart rate; central shows no snoring and variable heart rate.",
+  "Why is polysomnography not routinely available in low‑resource settings? — It requires specialised equipment, trained technicians, and costly maintenance.",
+  "What is the most appropriate initial treatment for uncomplicated insomnia in a resource‑limited hospital? — Cognitive behavioural advice, sleep hygiene, and reassurance.",
+  "When should you refer a patient with suspected sleep disorder to a specialist? — Persistent symptoms despite basic measures, severe apnoea on screening, or associated cardiovascular risk.",
+  "Why is benzodiazepine use discouraged in older patients with sleep problems? — Increased risk of falls, cognitive decline, and respiratory depression.",
+  "What is the role of melatonin in low‑resource settings? — It can be used at low cost for circadian rhythm disorders, but monitor for daytime sedation.",
+  "How can you assess sleep quality using a simple tool? — The Pittsburgh Sleep Quality Index (short form) or a 0‑10 visual analogue scale.",
+  "What environmental modifications can improve sleep in a ward? — Reduce noise after 10 pm, provide earplugs, and ensure a dark, quiet room.",
+  "Why is addressing pain important for sleep in hospitalized patients? — Uncontrolled pain disrupts sleep architecture and prolongs recovery."
+ ],
+ "mcqs": [
+  {
+   "q": "A 34-year-old man reports loud snoring, witnessed apnoeas and unrefreshing sleep. Which mechanism best explains obstructive sleep apnoea?",
+   "o": [
+    "Central respiratory drive failure",
+    "Upper airway collapse during sleep",
+    "Primary alveolar hypoventilation",
+    "Diaphragmatic paralysis",
+    "Pulmonary embolism at night"
+   ],
+   "a": 1,
+   "e": "Obstructive sleep apnoea results from recurrent upper airway collapse during sleep, causing apnoeas and snoring. Central hypoventilation and diaphragmatic paralysis are different entities; pulmonary embolism is unrelated."
+  },
+  {
+   "q": "A patient has difficulty initiating sleep for more than three months with daytime fatigue. Which diagnosis fits best?",
+   "o": [
+    "Obstructive sleep apnoea",
+    "Chronic insomnia",
+    "Narcolepsy",
+    "Restless legs syndrome",
+    "Circadian rhythm disorder"
+   ],
+   "a": 1,
+   "e": "Chronic insomnia is defined by difficulty initiating or maintaining sleep with daytime impairment for at least three months. The other entities have distinct features such as witnessed apnoeas, sudden sleep attacks or leg urge to move."
+  },
+  {
+   "q": "Which investigation is the accepted standard to confirm obstructive sleep apnoea?",
+   "o": [
+    "Chest X-ray",
+    "Polysomnography",
+    "Electroencephalogram alone",
+    "Spirometry",
+    "Echocardiogram"
+   ],
+   "a": 1,
+   "e": "Polysomnography records airflow, respiratory effort, oxygen saturation and sleep stages and is the standard test for obstructive sleep apnoea. Chest X-ray, EEG alone, spirometry and echocardiogram do not diagnose it."
+  },
+  {
+   "q": "A patient with obstructive sleep apnoea is most likely to have which daytime finding?",
+   "o": [
+    "Insomnia only",
+    "Excessive daytime sleepiness",
+    "Nightmares only",
+    "Sleepwalking only",
+    "Sleep talking only"
+   ],
+   "a": 1,
+   "e": "Excessive daytime sleepiness is a hallmark of obstructive sleep apnoea due to fragmented sleep. The other options are not characteristic daytime findings of this condition."
+  },
+  {
+   "q": "Which feature most strongly suggests narcolepsy rather than obstructive sleep apnoea?",
+   "o": [
+    "Loud snoring",
+    "Sudden muscle weakness with emotions",
+    "Witnessed apnoeas",
+    "Morning headache",
+    "Unrefreshing sleep"
+   ],
+   "a": 1,
+   "e": "Sudden muscle weakness triggered by emotions is cataplexy, characteristic of narcolepsy. Snoring, witnessed apnoeas, morning headache and unrefreshing sleep point more to obstructive sleep apnoea."
+  },
+  {
+   "q": "A patient reports an irresistible urge to move the legs in the evening, relieved by movement. Which condition is suggested?",
+   "o": [
+    "Obstructive sleep apnoea",
+    "Restless legs syndrome",
+    "Narcolepsy",
+    "Insomnia",
+    "Sleepwalking"
+   ],
+   "a": 1,
+   "e": "An evening urge to move the legs relieved by movement is typical of restless legs syndrome. Obstructive sleep apnoea causes snoring and apnoeas; narcolepsy causes sleep attacks and cataplexy."
+  },
+  {
+   "q": "A 45‑year‑old male farmer with untreated hypertension presents with loud snoring, witnessed apnoeas, and daytime sleepiness. In a low‑resource hospital, which initial management is most appropriate?",
+   "o": [
+    "Start CPAP therapy immediately",
+    "Refer for overnight polysomnography",
+    "Advise weight loss and positional therapy",
+    "Prescribe oral mandibular advancement device",
+    "Begin oxygen therapy"
+   ],
+   "a": 2,
+   "e": "Weight loss and positional therapy are low‑cost first steps; CPAP and polysomnography may be unavailable. Oral devices need fitting; oxygen does not treat obstruction."
+  },
+  {
+   "q": "A 30‑year‑old nurse with HIV on efavirenz reports vivid dreams and insomnia. Which medication adjustment is safest in this setting?",
+   "o": [
+    "Switch efavirenz to nevirapine",
+    "Add low‑dose trazodone",
+    "Discontinue efavirenz without replacement",
+    "Add melatonin supplement",
+    "Switch efavirenz to dolutegravir"
+   ],
+   "a": 4,
+   "e": "Dolutegravir has a better sleep profile and is recommended when efavirenz causes neuro‑psychiatric effects. Nevirapine has similar CNS side effects; trazodone and melatonin are not first‑line in HIV patients."
+  },
+  {
+   "q": "A 68‑year‑old woman with chronic obstructive pulmonary disease (COPD) develops nocturnal hypoxia. Which sleep‑related complication is she at highest risk for?",
+   "o": [
+    "Obstructive sleep apnea",
+    "Central sleep apnea",
+    "Restless legs syndrome",
+    "Periodic limb movement disorder",
+    "Nocturnal seizures"
+   ],
+   "a": 1,
+   "e": "COPD with chronic hypercapnia predisposes to central sleep apnea due to ventilatory control instability. Obstructive apnea is less common in pure COPD."
+  },
+  {
+   "q": "A 22‑year‑old university student in Tanzania uses khat daily and complains of difficulty falling asleep. Which non‑pharmacological intervention is most evidence‑based?",
+   "o": [
+    "Cognitive‑behavioral therapy for insomnia",
+    "Acupuncture",
+    "Herbal sedative tea",
+    "Sleep hygiene education",
+    "Melatonin supplementation"
+   ],
+   "a": 0,
+   "e": "Cognitive‑behavioral therapy for insomnia is the first‑line, evidence‑based approach and does not rely on unavailable resources. Sleep hygiene alone is insufficient; other options lack robust data."
+  },
+  {
+   "q": "A 55‑year‑old man with poorly controlled diabetes presents with nocturnal polyuria and frequent awakenings. Which underlying sleep disorder should be investigated?",
+   "o": [
+    "Obstructive sleep apnea",
+    "Insomnia secondary to nocturia",
+    "Restless legs syndrome",
+    "Narcolepsy",
+    "Periodic limb movement disorder"
+   ],
+   "a": 0,
+   "e": "Diabetes is a strong risk factor for obstructive sleep apnea, which can cause nocturnal polyuria. Primary insomnia from nocturia is a symptom, not a separate disorder."
+  },
+  {
+   "q": "A pregnant woman in her third trimester reports excessive daytime sleepiness and occasional cataplexy‑like episodes. Which diagnosis is most likely?",
+   "o": [
+    "Obstructive sleep apnea",
+    "Narcolepsy",
+    "Pregnancy‑related fatigue",
+    "Hypothyroidism",
+    "Idiopathic hypersomnia"
+   ],
+   "a": 1,
+   "e": "Cataplexy‑like episodes point to narcolepsy; pregnancy can unmask the condition. Obstructive apnea lacks cataplexy; fatigue is non‑paroxysmal; hypothyroidism presents with other signs."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how the suprachiasmatic nucleus regulates sleep‑wake cycles in a low‑resource hospital setting",
+   "marks": 5,
+   "answer": "The suprachiasmatic nucleus (SCN) receives light input via retinal ganglion cells. Light suppresses melatonin release from the pineal gland, promoting wakefulness. In darkness, melatonin rises, inducing sleep. In low‑resource settings, patients often lack controlled lighting, so natural day‑night cues become crucial for synchronising the SCN and maintaining healthy sleep patterns."
+  },
+  {
+   "q": "List three bedside signs that suggest obstructive sleep apnea in an adult patient",
+   "marks": 5,
+   "answer": "1. Observed apnoeic pauses during sleep reported by a partner. 2. Loud, chronic snoring that worsens when supine. 3. Excessive daytime sleepiness measured by a Epworth score of 11 or more."
+  },
+  {
+   "q": "Describe the impact of untreated insomnia on postoperative recovery in surgical wards",
+   "marks": 5,
+   "answer": "Untreated insomnia raises cortisol, impairs wound healing, and reduces pain tolerance. Patients report higher visual‑analogue pain scores, delayed mobilisation, and longer hospital stay. Sleep fragmentation also worsens delirium risk, especially in older adults."
+  },
+  {
+   "q": "Identify two reversible causes of secondary insomnia common in East African hospitals and how to address them",
+   "marks": 5,
+   "answer": "1. Malaria‑related fever spikes: treat with appropriate antimalarial therapy and antipyretics to reduce night‑time awakenings. 2. Khat chewing: counsel on cessation, provide supportive counseling, and replace with non‑stimulant activities to allow normal sleep onset."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, investigation and management of obstructive sleep apnea in low‑resource settings",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Obstruction of the upper airway occurs during sleep due to pharyngeal muscle relaxation, enlarged tonsils, or obesity‑related fat deposition. Negative intrathoracic pressure further collapses the airway, causing apnoeic episodes and intermittent hypoxia. **Clinical Features (5 marks)** Loud snoring, witnessed apnoeas, nocturnal choking, and excessive daytime sleepiness (Epworth ≥11). Morning headache, irritability, and reduced concentration are common. In low‑resource settings, patients may present with hypertension or poorly controlled diabetes secondary to chronic hypoxia. **Investigation (5 marks)** Clinical assessment is primary: bedside observation of snoring, neck circumference >40 cm, and BMI. Simple screening tools such as the STOP‑Bang questionnaire are used. If available, portable pulse‑oximetry overnight can demonstrate desaturation <90 % for ≥10 % of sleep time. Formal polysomnography is rarely accessible; referral is made only for atypical cases. **Management (5 marks)** First‑line: lifestyle modification—weight reduction, avoidance of alcohol and khat before bedtime, and sleeping in lateral position using a rolled towel. If feasible, a simple nasal dilator or mandibular advancement device may be trialled. In settings with limited CPAP machines, prioritize patients with severe daytime sleepiness or cardiovascular complications for CPAP provision. Education of patients and families about sleep hygiene and adherence is essential. Follow‑up includes repeat symptom scoring and blood pressure monitoring."
+  },
+  {
+   "q": "Explain how poor sleep interacts with common infectious and nutritional disorders in East African hospitals, and outline a pragmatic approach to assessment and treatment",
+   "marks": 20,
+   "answer": "**Interaction with Infectious Diseases (5 marks)** Sleep deprivation impairs innate immunity, reducing natural killer cell activity and cytokine balance. In malaria, fever‑induced night awakenings worsen anaemia and delay parasite clearance. Tuberculosis patients with fragmented sleep have poorer treatment adherence and slower radiographic improvement. **Interaction with Nutritional Disorders (5 marks)** Malnutrition lowers melatonin synthesis due to deficient tryptophan, leading to insomnia. Conversely, insomnia raises cortisol, increasing catabolism and worsening protein‑energy malnutrition. Iron‑deficiency anaemia can cause restless‑leg‑like sensations, further disrupting sleep. **Assessment (5 marks)** Take a focused sleep history: bedtime, awakenings, snoring, daytime sleepiness, and use of stimulants (khat, caffeine). Screen with the Pittsburgh Sleep Quality Index; a global score >5 indicates poor sleep. Examine for fever patterns, weight loss, and signs of anaemia. Basic labs: full blood count, malaria rapid test, and serum ferritin if available. **Treatment (5 marks)** Address underlying infection promptly (e.g., antimalarials, TB therapy). Correct nutritional deficits with protein‑rich meals and iron supplementation. Implement low‑cost sleep hygiene: dim lighting after sunset, quiet environment, limit khat use, and schedule regular bedtime. Education of caregivers ensures adherence and improves overall recovery."
+  }
  ],
  "related": [
-  "Obstructive Sleep Apnea",
+  "Sleep hygiene",
+  "Obstructive sleep apnea",
   "Insomnia",
-  "Narcolepsy",
-  "Sleep Hygiene",
-  "Polysomnography"
+  "Circadian rhythm disorders",
+  "Sleep and infection",
+  "Sleep and anaemia",
+  "Sleep and pain management",
+  "Sleep and medication side‑effects"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-23",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-23",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }
