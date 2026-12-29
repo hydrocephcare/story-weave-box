@@ -143,8 +143,10 @@ export function missingParts(report) {
   return out;
 }
 
-/** Newsrooms with their own health editors. One of them is enough for a story that is not about an outbreak or deaths; those still need an official or a second source. */
-export const HEALTH_NEWSROOMS = new Set(["willowhealthmedia.org", "healthpolicy-watch.news", "theconversation.com", "statnews.com", "bbc.com", "bbc.co.uk"]);
+/** Established newsrooms. One of them is enough for an ordinary health story; outbreaks, deaths and accusations still need an official or a second source (pick.mjs). */
+export const HEALTH_NEWSROOMS = new Set(["willowhealthmedia.org", "healthpolicy-watch.news", "theconversation.com", "statnews.com", "bbc.com", "bbc.co.uk", "medicalxpress.com",
+  "nation.africa", "standardmedia.co.ke", "eastleighvoice.co.ke", "capitalfm.co.ke", "capitalfm.africa", "citizen.digital", "the-star.co.ke", "kenyanews.go.ke"]);
+export const SERIOUS = /\b(outbreak|epidemic|pandemic|emergency|killed|deaths?|died|dead|fatal|poison\w*|arrest\w*|accus\w*|alleg\w*|charged|court|probe|scandal|fraud\w*|corrupt\w*|traffick\w*|seiz\w*|lawsuit|detain\w*|sued)\b/i;
 /** A list of reasons a report may not be published. Empty means it may. */
 export function problemsWith(report, sources) {
   const out = [];
@@ -162,7 +164,7 @@ export function problemsWith(report, sources) {
   if (sources) {
     const official = sources.some((s) => s.official);
     const hosts = new Set(sources.map((s) => { try { return new URL(s.url).hostname.replace(/^www\./, ""); } catch { return ""; } }).filter(Boolean));
-    if (!official && hosts.size < 2 && ![...hosts].some((h) => HEALTH_NEWSROOMS.has(h))) out.push("One official source or two separate sources are needed.");
+    if (!official && hosts.size < 2 && !(sources.some((s) => { try { return HEALTH_NEWSROOMS.has(new URL(s.url).hostname.replace(/^www\./, "")) && !SERIOUS.test(s.title || ""); } catch { return false; } }) && !/\b(outbreak|epidemic|pandemic)\b/i.test(report.title))) out.push("One official source or two separate sources are needed.");
     // the year we are in is not a claim
     const thisYear = String(new Date().getFullYear());
     const missing = unsupportedNumbers(report, sources.map((s) => `${s.title || ""}\n${s.text || ""}\n${s.date || ""}`).join("\n")).filter((n) => n !== thisYear);

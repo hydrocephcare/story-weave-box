@@ -265,6 +265,15 @@ describe("news keeps coming by itself", () => {
     expect(pick("Kenya hospitals get new cancer machines for early treatment")).toHaveLength(1);
     expect(pick("Cholera outbreak confirmed in Kitui hospital")).toHaveLength(0);
   });
+  it("sees the health stories it used to miss, and still leaves out accusations, sport and politics", () => {
+    const one = (id: string, t: string, url: string) => pickEvents(readFeed(src(id), rss(t, url)), { now, least: 14, days: 7 }).length;
+    expect(one("capital", "Kisumu health workers threaten strike over medical cover", "https://capitalfm.africa/a")).toBe(1);
+    expect(one("willow", "Kenya's C-section divide: routine in some counties, rare in others", "https://willowhealthmedia.org/b")).toBe(1);
+    expect(one("medicalxpress", "Leisure-time exercise linked to lower risk of depression and anxiety", "https://medicalxpress.com/c")).toBe(1);
+    expect(one("eastleigh", "Inside Kwale's drug seizure and the trafficking network under probe", "https://eastleighvoice.co.ke/d")).toBe(0);
+    expect(one("kenyans", "Details of billions Kenya is set to receive from FIFA", "https://www.kenyans.co.ke/e")).toBe(0);
+    expect(one("nation", "Doctor accused of fraud at Nairobi hospital", "https://nation.africa/f")).toBe(0);
+  });
   it("finds where a feed has moved, on the same site only", () => {
     const page = `<link rel="alternate" type="application/rss+xml" href="https://other.example/rss"><link rel="alternate" type="application/rss+xml" title="Health" href="/health/feed.xml">`;
     expect(feedOnPage(page, "https://www.paper.co.ke/")).toBe("https://www.paper.co.ke/health/feed.xml");
