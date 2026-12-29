@@ -6,7 +6,7 @@ const read = (path: string) => readFileSync(path, "utf8");
 describe("OmpathStudy publishing automation coverage", () => {
   it("runs weekly exams for all six academic years", () => {
     const workflow = read(".github/workflows/weekly-exams.yml");
-    expect(workflow).toContain('cron: "0 5 * * 1"');
+    expect(workflow).toContain('cron: "15 8 * * 1"');
     expect(workflow).toContain("YEARS=(1 2 3 4 5 6)");
     expect(workflow).toContain("[1-6]");
     expect(workflow).not.toContain("071ae441-f79f-4205-b44f-ec618c9d0fc0");

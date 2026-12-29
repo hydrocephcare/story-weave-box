@@ -92,10 +92,31 @@ jobs:
         id: image_sitemap
         continue-on-error: true
         run: node scripts/seo/image-sitemap.mjs
+      # Question banks come before new topic pages: both use the same free AI allowance, and what runs last gets what is left.
+      - name: Generate note-based MCQ banks through the AI gateway and save them to Neon
+        id: note_mcqs
+        continue-on-error: true
+        timeout-minutes: 45
+        env:
+          NOTE_MCQ_COUNT: ${{ inputs.mcqs || '6' }}
+        run: node scripts/topics/generate-note-banks.mjs mcqs
+      - name: Generate note-based flashcard decks through the AI gateway and save them to Neon
+        id: note_flashcards
+        continue-on-error: true
+        timeout-minutes: 45
+        env:
+          NOTE_FLASHCARD_COUNT: ${{ inputs.flashcards || '3' }}
+        run: node scripts/topics/generate-note-banks.mjs flashcards
       - name: Generate through Supabase, independently review with Gemini, and publish topic pages to Neon
         id: topic_pages
         continue-on-error: true
-        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event.schedule == '0 2 * * *' && '60') || '50' }} --parallel=3
+        env:
+          TOPIC_COUNT: ${{ inputs.count }}
+        # fewer in the morning run of the days on which the weekly exams are written, so that there is allowance left for them
+        run: |
+          count="${TOPIC_COUNT:-45}"
+          if [ -z "$TOPIC_COUNT" ] && [ "${{ github.event.schedule }}" = "0 10 * * *" ] && date -u +%u | grep -q '[135]'; then count=20; fi
+          node scripts/topics/bulk-fill.mjs "$count" --parallel=3
       - name: Rebuild static topic pages with the new comprehensive AI content
         id: merge_new_topics
         continue-on-error: true
@@ -151,20 +172,6 @@ jobs:
         env:
           YEAR_UNITS: ${{ inputs.year_units || (github.event.schedule == '0 2 * * *' && '2') || '1' }}
         run: node scripts/topics/generate-year-unit-notes.mjs
-      - name: Generate note-based MCQ banks through the AI gateway and save them to Neon
-        id: note_mcqs
-        continue-on-error: true
-        timeout-minutes: 45
-        env:
-          NOTE_MCQ_COUNT: ${{ inputs.mcqs || (github.event.schedule == '0 2 * * *' && '2') || '1' }}
-        run: node scripts/topics/generate-note-banks.mjs mcqs
-      - name: Generate note-based flashcard decks through the AI gateway and save them to Neon
-        id: note_flashcards
-        continue-on-error: true
-        timeout-minutes: 45
-        env:
-          NOTE_FLASHCARD_COUNT: ${{ inputs.flashcards || (github.event.schedule == '0 2 * * *' && '2') || '1' }}
-        run: node scripts/topics/generate-note-banks.mjs flashcards
       - name: Verify that all six academic years have published content
         id: year_coverage
         continue-on-error: true

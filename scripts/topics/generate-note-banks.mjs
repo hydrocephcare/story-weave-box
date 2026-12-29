@@ -2,7 +2,7 @@ import { maintenanceRequest } from "./maintenance-client.mjs";
 import { stage } from "../workflows/outcome.mjs";
 
 const mode = process.argv[2] === "flashcards" ? "flashcards" : "mcqs";
-const count = Math.max(1, Math.min(4, Number(process.env[mode === "mcqs" ? "NOTE_MCQ_COUNT" : "NOTE_FLASHCARD_COUNT"] || 2)));
+const count = Math.max(1, Math.min(8, Number(process.env[mode === "mcqs" ? "NOTE_MCQ_COUNT" : "NOTE_FLASHCARD_COUNT"] || 2)));
 const task = mode === "mcqs" ? "note-mcqs" : "note-flashcards";
 const outcome = stage(`Note ${mode}`);
 for (let i = 0; i < count; i++) {
