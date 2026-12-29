@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
-import { countDay, eventKey, feedOnPage, isAbout, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
+import { countDay, eventKey, feedOnPage, isAbout, pageText, pickEvents, readFeed, sameStory } from "../../scripts/news/pick.mjs";
 import { SOURCES } from "../../scripts/news/sources.mjs";
 import { findPictures, readPictures } from "../../scripts/news/pictures.mjs";
 import { addressOf } from "../../api/_lib/newsDesk.js";
@@ -308,4 +308,10 @@ describe("nothing is invented", () => {
     expect(r.title).toBe("Kenya medicines linked to irregular heartbeat");
     expect(r.body).toBe("Text.\n\n## For medical students\n\nMore.");
   });
+});
+
+it("knows a story it has told, under another title", () => {
+  expect(sameStory("10 counties pay doctors' arrears as Sh150m remains pending", "Kenya Doctors Still Await Sh150 Million Salary Arrears, KMPDU Reports")).toBe(true);
+  expect(sameStory("Mombasa's Baba Care draws 322,000 patients", "Kenya Doctors Still Await Sh150 Million Salary Arrears")).toBe(false);
+  expect(problemsWith({ ...good(), body: `${good().body}\n\nThe article does not state how many.` }, sources).join()).toMatch(/Never write about/);
 });
