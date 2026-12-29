@@ -145,7 +145,7 @@ export function missingParts(report) {
 
 /** Established newsrooms. One of them is enough for an ordinary health story; outbreaks, deaths and accusations still need an official or a second source (pick.mjs). */
 export const HEALTH_NEWSROOMS = new Set(["willowhealthmedia.org", "healthpolicy-watch.news", "theconversation.com", "statnews.com", "bbc.com", "bbc.co.uk", "medicalxpress.com",
-  "nation.africa", "standardmedia.co.ke", "eastleighvoice.co.ke", "capitalfm.co.ke", "citizen.digital", "the-star.co.ke", "kenyanews.go.ke"]);
+  "nation.africa", "standardmedia.co.ke", "eastleighvoice.co.ke", "capitalfm.co.ke", "capitalfm.africa", "citizen.digital", "the-star.co.ke", "kenyanews.go.ke"]);
 export const SERIOUS = /\b(outbreak|epidemic|pandemic|emergency|killed|deaths?|died|dead|fatal|poison\w*|arrest\w*|accus\w*|alleg\w*|charged|court|probe|scandal|fraud\w*|corrupt\w*|traffick\w*|seiz\w*|lawsuit|detain\w*|sued)\b/i;
 /** A list of reasons a report may not be published. Empty means it may. */
 export function problemsWith(report, sources) {

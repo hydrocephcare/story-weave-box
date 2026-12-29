@@ -139,6 +139,8 @@ if (guideRun) {
     const lead = e.items[0], illness = lead.diseases[0] || "";
     const where = lead.counties[0] || lead.places[0] || (e.kenya ? "Kenya" : "");
     const alone = !e.items.some((i) => i.official) && new Set(e.items.map((i) => new URL(i.url).hostname.replace(/^www\./, ""))).size < 2;
+    // a story from one site is only as good as what could be read of it: a short summary makes a writer guess
+    if (alone && sources.reduce((n, s) => n + s.text.length, 0) < 2500) { note(`- Too little to read for "${e.title.slice(0, 90)}"`); continue; }
     jobs.push({ title: e.title, event: e.event, alone, section: e.kenya ? "kenya" : AFRICA.test(`${e.title} ${e.items.map((i) => i.places.join(" ")).join(" ")}`) ? "africa" : "world", sources, topics: topicsFor(lead.diseases), pictures: [illness && `${illness} micrograph`, illness && `${illness} ${where}`, illness, `health workers ${where || "Africa"}`, `hospital ${where || "Africa"}`].filter(Boolean) });
   }
 }

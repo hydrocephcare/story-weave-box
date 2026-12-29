@@ -267,7 +267,7 @@ describe("news keeps coming by itself", () => {
   });
   it("sees the health stories it used to miss, and still leaves out accusations, sport and politics", () => {
     const one = (id: string, t: string, url: string) => pickEvents(readFeed(src(id), rss(t, url)), { now, least: 14, days: 7 }).length;
-    expect(one("capital", "Kisumu health workers threaten strike over medical cover", "https://www.capitalfm.co.ke/a")).toBe(1);
+    expect(one("capital", "Kisumu health workers threaten strike over medical cover", "https://capitalfm.africa/a")).toBe(1);
     expect(one("willow", "Kenya's C-section divide: routine in some counties, rare in others", "https://willowhealthmedia.org/b")).toBe(1);
     expect(one("medicalxpress", "Leisure-time exercise linked to lower risk of depression and anxiety", "https://medicalxpress.com/c")).toBe(1);
     expect(one("eastleigh", "Inside Kwale's drug seizure and the trafficking network under probe", "https://eastleighvoice.co.ke/d")).toBe(0);
