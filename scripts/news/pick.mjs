@@ -110,7 +110,8 @@ export function countDay(known, guideEvents, now = Date.now()) {
   return { news: day.length - guides, guides };
 }
 
-export function pickEvents(items, { now = Date.now(), days = 4, known = [], max = 4, least = 45, again = 10 } = {}) {
+export function pickEvents(items, { now = Date.now(), days = 4, known = [], max = 4, least = 45, again = 10, dropped = () => {} } = {}) {
+  const keep = (why, test) => (e) => test(e) || (dropped(why, e), false);
   const seen = new Set();
   const usable = items.filter((i) => { const k = i.url.replace(/[?#].*$/, ""); if (seen.has(k)) return false; seen.add(k); return fresh(i, now, days) && HEALTH.test(`${i.title} ${i.text.slice(0, 300)}`) && !NOT_NEWS.test(i.title); }).map(describe).sort((a, b) => Number(b.official) - Number(a.official) || b.time - a.time);
   const groups = [];
@@ -123,11 +124,11 @@ export function pickEvents(items, { now = Date.now(), days = 4, known = [], max 
   return groups
     .map((g) => ({ event: eventKey(g), score: weigh(g), kenya: g.some((i) => i.kenya), items: g.slice(0, 6), title: g[0].title }))
     // general papers mention a hospital or a virus in passing: a headline has to be about health, or an official body has to name the illness
-    .filter((e) => e.items.some((i) => HEALTH.test(i.title) || (i.official && i.diseases.length > 0)))
-    .filter((e) => e.score >= least)
-    .filter((e) => e.items.some((i) => i.official || aloneIsEnough(i)) || new Set(e.items.map((i) => hostOf(i.url))).size >= 2)
-    .filter((e) => !old.some((k) => now - k.time < again * 86_400_000 && (k.event === e.event || [...e.items[0].bag].filter((w) => k.bag.has(w)).length >= 4)))
-    .filter((e) => !covered(e))
+    .filter(keep("headline not about health", (e) => e.items.some((i) => HEALTH.test(i.title) || (i.official && i.diseases.length > 0))))
+    .filter(keep("too few points", (e) => e.score >= least))
+    .filter(keep("one site only", (e) => e.items.some((i) => i.official || aloneIsEnough(i)) || new Set(e.items.map((i) => hostOf(i.url))).size >= 2))
+    .filter(keep("already told", (e) => !old.some((k) => now - k.time < again * 86_400_000 && (k.event === e.event || [...e.items[0].bag].filter((w) => k.bag.has(w)).length >= 4))))
+    .filter(keep("already told", (e) => !covered(e)))
     .sort((a, b) => b.score - a.score)
     .filter((e, i, all) => all.findIndex((x) => x.event === e.event) === i)
     .slice(0, max);

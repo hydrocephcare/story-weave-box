@@ -85,7 +85,7 @@ async function publish(job, used) {
 }
 
 const run = stage(guideRun ? "Study and career guides" : "Health news desk");
-const { reports: known = [] } = look && !process.env.GITHUB_ACTIONS ? {} : await maintenanceRequest("news-known");
+const { reports: known = [] } = look && !process.env.GITHUB_ACTIONS ? {} : await maintenanceRequest("news-known").catch((e) => { if (look) return {}; throw e; });
 const used = new Set(known.flatMap((k) => k.pictures || []));
 let jobs = [], room = 1, relaxed = false, guidesLeft = 0;
 
@@ -125,8 +125,13 @@ if (guideRun) {
   relaxed = behind;
   room = Math.max(0, Math.min(MOST, DAY_LIMIT - today));
   note(`${today} news reports and ${guides} guides in the last 24 hours, goal ${DAY_GOAL} news${behind ? ": taking smaller stories as well" : ""}.`);
+  const lost = new Map();
+  const dropped = (why, e) => lost.set(why, [...(lost.get(why) || []), e]);
+  if (look) for (const [s, list] of results) if (list.length) note(`  ${s.id}: ${list.length} read, ${list.filter((i) => !i.time).length} without a date, ${list.filter((i) => Date.now() - i.time < 7 * DAY).length} from this week`);
   // Spare stories are kept ready, because some are held back by the checks.
-  const events = pickEvents(items, { known: known.filter((k) => !guideEvents.has(k.event)), max: look ? 12 : room * 3, ...(behind ? { least: 20, days: 7 } : {}) });
+  const events = pickEvents(items, { known: known.filter((k) => !guideEvents.has(k.event)), max: look ? 12 : room * 3, ...(behind ? { least: 20, days: 7 } : {}), dropped });
+  note(`Left out: ${[...lost].map(([why, l]) => `${l.length} ${why}`).join(", ") || "none"}.`);
+  if (look) for (const [why, l] of lost) for (const e of l.sort((a, b) => b.score - a.score).slice(0, 45)) note(`  x ${why} | ${e.score} | ${e.items.map((i) => i.source).join("+")} | ${e.title.slice(0, 110)}`);
   for (const e of events) {
     note(`- ${e.score} ${e.event}: ${e.title} (${e.items.map((i) => i.name).join(", ")})`);
     if (look) continue;
