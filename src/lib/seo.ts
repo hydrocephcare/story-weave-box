@@ -1,4 +1,4 @@
-export const SITE_URL = "https://escortshot.co.ke";
+export const SITE_URL = "https://listings.kenyaadverts.co.ke/";
 export const SITE_NAME = "Escorts Hot";
 export const TITLE_SUFFIX = " | Escorts Hot";
 export const MAX_TITLE = 60;
