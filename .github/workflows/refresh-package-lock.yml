@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  statuses: write
 
 jobs:
   refresh-lockfile:
@@ -31,15 +32,8 @@ jobs:
         run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
 
       - name: Commit updated lockfile
-        run: |
-          if git diff --quiet -- package-lock.json; then
-            echo "Lockfile is already synchronized."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add package-lock.json
-          git commit -m "Fix npm lockfile synchronization for Cloudflare build"
-          git push origin HEAD:main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/git/commit-generated.mjs "Fix npm lockfile synchronization for Cloudflare build" package-lock.json
 
 # Keep this workflow as the canonical lockfile synchronization step for Cloudflare Pages.

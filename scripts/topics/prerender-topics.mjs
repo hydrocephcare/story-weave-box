@@ -6,7 +6,9 @@ export function prerenderTopics({ fs, path, root, esc, shell, crumbs, write, ren
   const dir = path.join(root, "public/topics");
   if (!fs.existsSync(path.join(dir, "index.json"))) return 0;
   const index = JSON.parse(fs.readFileSync(path.join(dir, "index.json"), "utf8"));
-  const today = new Date().toISOString().slice(0, 10);
+  // The day the text of a page was written, for search engines. A page without that date goes out without one: the day the site was built says nothing.
+  const newest = [];
+  const writtenOn = (t) => { const d = String(t.ai?.generatedAt || "").slice(0, 10); if (!/^20\d\d-\d\d-\d\d$/.test(d)) return undefined; newest.push(d); return d; };
   const li = (items) => `<ul>${items.map((x) => `<li>${x}</li>`).join("")}</ul>`;
   const link = (u, t) => `<a href="${esc(u)}">${esc(t)}</a>`;
   let n = 0;
@@ -45,7 +47,7 @@ export function prerenderTopics({ fs, path, root, esc, shell, crumbs, write, ren
       { "@context": "https://schema.org", "@type": "WebPage", name: title, url: `https://www.ompathstudy.com${path1}`, about: { "@type": "MedicalEntity", name: t.n }, isPartOf: { "@type": "WebSite", name: "Ompath Study", url: "https://www.ompathstudy.com" } },
       ...(faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq }] : []),
     ];
-    write(path1, render({ title, description, path: path1, image: `/api/note-card?title=${encodeURIComponent(t.n)}&unit=${encodeURIComponent(t.c || "Medicine")}&kind=Topic&pic=wiki&blurb=${encodeURIComponent(String(description || '').replace(/\s+/g, ' ').slice(0, 150))}`, keywords: [t.n, ...(t.a ?? []), `${t.n} notes`, `${t.n} MCQs`, `${t.n} medical students`], body: shell(parts.join("")), jsonLd, noindex: !indexable }), today, indexable);
+    write(path1, render({ title, description, path: path1, image: `/api/note-card?title=${encodeURIComponent(t.n)}&unit=${encodeURIComponent(t.c || "Medicine")}&kind=Topic&pic=wiki&blurb=${encodeURIComponent(String(description || '').replace(/\s+/g, ' ').slice(0, 150))}`, keywords: [t.n, ...(t.a ?? []), `${t.n} notes`, `${t.n} MCQs`, `${t.n} medical students`], body: shell(parts.join("")), jsonLd, noindex: !indexable }), writtenOn(t), indexable);
     n++;
   }
   // the A to Z page
@@ -55,6 +57,6 @@ export function prerenderTopics({ fs, path, root, esc, shell, crumbs, write, ren
     crumbs([["Home", "/"], ["Topics", null]]) + `<h1>Every topic, one page</h1><p>One page for every subject in the library: notes, images and practice questions on diseases, anatomy, physiology, pathology, microbiology and pharmacology.</p>` +
     [...byDomain.entries()].map(([d, items]) => `<h2>${esc(d)}</h2>${li(items.slice().sort((a, b) => a.n.localeCompare(b.n)).map((i) => link(`/topic/${i.s}`, i.n)))}`).join(""),
   );
-  write("/topics", render({ title: "Medical topics A to Z: diseases, anatomy, physiology and more | Ompath Study", description: "One page for every subject in the library: notes, images and practice questions on diseases, anatomy, physiology, pathology, microbiology and pharmacology for medical students.", path: "/topics", image: `/api/note-card?title=${encodeURIComponent("Medical topics A to Z")}&kind=Topic`, keywords: ["medical topics", "diseases A-Z", "anatomy", "physiology", "pathology", "medical students"], body, jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", name: "Medical topics A to Z", url: "https://www.ompathstudy.com/topics" } }), today);
+  write("/topics", render({ title: "Medical topics A to Z: diseases, anatomy, physiology and more | Ompath Study", description: "One page for every subject in the library: notes, images and practice questions on diseases, anatomy, physiology, pathology, microbiology and pharmacology for medical students.", path: "/topics", image: `/api/note-card?title=${encodeURIComponent("Medical topics A to Z")}&kind=Topic`, keywords: ["medical topics", "diseases A-Z", "anatomy", "physiology", "pathology", "medical students"], body, jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", name: "Medical topics A to Z", url: "https://www.ompathstudy.com/topics" } }), newest.sort().at(-1));
   return n + 1;
 }

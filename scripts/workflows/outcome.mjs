@@ -5,7 +5,7 @@
 import fs from "node:fs";
 
 const BUSY = /AI_BUSY|quota|rate.?limit|\b429\b|\b408\b|\b50[234]\b|\b52\d\b|busy|timed? ?out|timeout|aborted|provider_unavailable|providers? (?:is|are|stayed) |No working Groq or Gemini|temporarily unavailable|gateway (?:is )?unavailable|daily_cap|already_generating|\bconflict\b/i;
-const HELD = /\bheld\b|review_or_structure|structure_check_failed|independent_review_failed|deep_note_validation_failed|did not pass|did not meet|do(?:es)? not meet|too few (?:valid|usable)|not validated|thin topic page|completeness gate/i;
+const HELD = /\bheld\b|review_or_structure|structure_check_failed|independent_review_failed|deep_note_validation_failed|did not pass|did not meet|do(?:es)? not meet|too few (?:valid|usable)|not validated|thin topic page|summary not acceptable|(?:full|complete) topic page (?:needs|requires)|completeness gate/i;
 
 /** "deferred", "held" or "failed" for an error or a message. */
 export function classify(error) {

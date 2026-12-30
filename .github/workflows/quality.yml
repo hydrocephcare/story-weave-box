@@ -93,3 +93,14 @@ jobs:
         run: npm test -- --reporter=dot
       - name: Production build (reuse committed topic corpus; do not reread Supabase)
         run: npm run build
+      - name: Compile the server functions
+        run: npx wrangler pages functions build ./functions --outdir ./.wrangler/pages-functions --compatibility-date 2026-11-27 --compatibility-flags nodejs_compat,nodejs_compat_populate_process_env
+
+  # The main version accepts only commits that carry this check. Daily content jobs get it from scripts/git/push-main.mjs.
+  ready-for-main:
+    needs: quality
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: test "${{ needs.quality.result }}" = "success"

@@ -7,7 +7,7 @@ const since = Date.now() - 2 * 86_400_000;
 const get = async (u) => { const r = await fetch(u, { headers: { "user-agent": "OmpathIndexNow/1.0" } }); if (!r.ok) throw new Error(u + " " + r.status); return r.text(); };
 // "--news" sends only the newest health reports, straight after they are published
 const index = process.argv.includes("--news") ? `<loc>https://${HOST}/stories-sitemap.xml</loc>` : await get(`https://${HOST}/sitemap.xml`);
-const maps = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).filter((u) => !/library-sitemap/.test(u));
+const maps = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const urls = new Set();
 for (const m of maps) {
   let xml = ""; try { xml = await get(m); } catch (e) { console.log("skip", m, String(e.message).slice(0, 60)); continue; }
@@ -21,4 +21,5 @@ console.log(list.length, "urls to send");
 for (let i = 0; i < list.length; i += 9000) {
   const r = await fetch("https://api.indexnow.org/indexnow", { method: "POST", headers: { "content-type": "application/json; charset=utf-8" }, body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList: list.slice(i, i + 9000) }) });
   console.log("batch", i / 9000 + 1, r.status);
+  if (!r.ok) process.exitCode = 1;
 }

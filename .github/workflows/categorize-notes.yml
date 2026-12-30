@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  statuses: write
 
 concurrency:
   group: categorize-notes
@@ -41,14 +42,6 @@ jobs:
         run: node scripts/categorize-drive-notes.mjs ${{ inputs.all && '--all' || '' }}
 
       - name: Save the result
-        run: |
-          if git diff --quiet -- public/data/drive-notes-index.json; then
-            echo "Nothing new to sort."
-          else
-            git config user.name "ompath-bot"
-            git config user.email "ompath-bot@users.noreply.github.com"
-            git add public/data/drive-notes-index.json
-            git commit -m "Sort new Drive notes (weekly)"
-            git pull --rebase origin main
-            git push origin main
-          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/git/commit-generated.mjs "Sort new Drive notes (weekly)" public/data/drive-notes-index.json

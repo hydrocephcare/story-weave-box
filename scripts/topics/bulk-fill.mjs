@@ -54,7 +54,7 @@ async function worker() {
       const existing = fs.existsSync(path.join(DIR, `${it.s}.json`)) ? JSON.parse(fs.readFileSync(path.join(DIR, `${it.s}.json`), "utf8")) : {};
       let page = null;
       let lastError = "AI provider returned no page";
-      for (let attempt = 0; attempt < 5 && !page; attempt++) {
+      for (let attempt = 0; attempt < 3 && !page; attempt++) {
         await waitTurn();
         if (stopQueue) break;
         try {
@@ -81,7 +81,7 @@ async function worker() {
             console.log("AI provider rate limit or Neon daily publishing cap reached; stopping the remaining queue.");
             break;
           }
-          console.warn(`[topic-generation] ${t.n}, attempt ${attempt + 1}/5: ${lastError.slice(0, 300)}`);
+          console.warn(`[topic-generation] ${t.n}, attempt ${attempt + 1}/3: ${lastError.slice(0, 300)}`);
           await new Promise((r) => setTimeout(r, 8000 * (attempt + 1)));
         }
       }
