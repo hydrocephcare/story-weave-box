@@ -402,5 +402,496 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Chromosomal disorders are usually suspected from a child’s growth, development, family pattern, or physical features rather than from symptoms the patient describes. The clinician looks for congenital anomalies, dysmorphic features, developmental delay, and reproductive problems. A careful three-generation family history can reveal miscarriages, stillbirths, early deaths, or relatives with similar features. Examination is a systematic search for minor and major anomalies, with measurements plotted on age-appropriate charts.",
+    "b": [
+     "Ask about pregnancy history, birth weight, congenital anomalies, and newborn screening results.",
+     "Ask about milestones: sitting, walking, first words, school progress, and any regression.",
+     "Ask about puberty, periods, fertility, miscarriages, stillbirths, and family members with similar features or early deaths.",
+     "Draw a three-generation pedigree noting consanguinity, miscarriages, and genetic conditions.",
+     "Measure height, weight, head circumference, arm span, and interpupillary distance; plot on charts.",
+     "Inspect for dysmorphic features: facial shape, eye slant, ear position, nose, palate, hands, feet, and genitalia.",
+     "Look for organomegaly, heart murmurs, skin pigmentation, café-au-lait spots, or skeletal asymmetry.",
+     "Check tone, reflexes, coordination, and behaviour appropriate to age."
+    ],
+    "t": [
+     {
+      "a": "History",
+      "b": "Answers whether features suggest an inherited or de novo chromosomal disorder and guides which test to request."
+     },
+     {
+      "a": "Examination",
+      "b": "Identifies physical signs but cannot diagnose the specific chromosome abnormality; karyotype or microarray is needed."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Karyotyping looks at whole chromosomes under a microscope and detects large gains, losses, and structural rearrangements. Fluorescence in situ hybridisation targets specific loci and is faster for common aneuploidies or known translocations. Chromosomal microarray detects submicroscopic copy-number changes but does not identify balanced rearrangements. When cytogenetics is unavailable, clinical diagnosis and referral to a genetic centre remain the main options.",
+    "b": [
+     "Karyotype: reports total chromosome number, sex chromosomes, and structural changes; example 47,XY,+21 means trisomy 21.",
+     "FISH: confirms a suspected aneuploidy or fusion such as BCR::ABL1; result is positive or negative for the probed region.",
+     "Chromosomal microarray: detects microdeletions and microduplications; report lists genomic coordinates and copy number.",
+     "Parental karyotype: important when a child has a de novo abnormality or a parent has recurrent miscarriage.",
+     "Blood film and count: supports suspected leukaemia but does not replace cytogenetic confirmation."
+    ],
+    "t": [
+     {
+      "a": "Karyotype",
+      "b": "Answers chromosome number and large structure; normal female 46,XX, normal male 46,XY; abnormal reports trisomy, monosomy, or translocation."
+     },
+     {
+      "a": "FISH",
+      "b": "Answers presence of a specific sequence; positive means the target is present, negative means absent for that probe."
+     },
+     {
+      "a": "Chromosomal microarray",
+      "b": "Answers submicroscopic copy-number gains or losses; report states pathogenic, likely pathogenic, uncertain, or benign."
+     },
+     {
+      "a": "When cytogenetics unavailable",
+      "b": "Use clinical assessment, document findings, refer to the nearest genetic service, and avoid labelling based on appearance alone."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "There is no staging system for chromosomal disorders; severity is described by the organs affected, degree of intellectual disability, and risk of complications such as heart disease or leukaemia. Mosaicism means some cells have the abnormality and others do not, often causing milder features. A balanced carrier has no extra or missing genetic material and is usually healthy, but may have reproductive problems because gametes can be unbalanced.",
+    "b": [
+     "Full trisomy: an extra chromosome in all cells; usually more severe than mosaicism.",
+     "Mosaicism: two or more cell lines; severity depends on the proportion of affected cells.",
+     "Translocation: part of one chromosome attached to another; balanced carriers are usually phenotypically normal.",
+     "Deletion: missing segment; severity depends on the genes involved and size of the loss.",
+     "Uniparental disomy: both copies of a chromosome come from one parent; can cause disease through imprinting."
+    ],
+    "t": [
+     {
+      "a": "Karyotype notation",
+      "b": "47,XX,+21: female with trisomy 21; 45,X: Turner syndrome; 47,XXY: Klinefelter syndrome; t(9;22): Philadelphia chromosome."
+     }
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several non-chromosomal conditions can mimic chromosomal syndromes through similar facial features, growth failure, or developmental delay. A single-gene disorder, metabolic disease, teratogen exposure, or severe malnutrition may produce overlapping signs. Karyotype or microarray is required to distinguish them because clinical appearance alone is unreliable.",
+    "b": [
+     "Fetal alcohol spectrum disorder: growth restriction and facial features may resemble chromosomal syndromes; confirmed by maternal alcohol history and exclusion of chromosomal cause.",
+     "Noonan syndrome: short stature, heart defect, and facial features can resemble Turner syndrome; caused by single-gene variants, karyotype is 46,XX or 46,XY.",
+     "Down syndrome look-alikes: Zellweger syndrome and Smith-Lemli-Opitz syndrome may have hypotonia and facial differences; diagnosed by metabolic testing and genetics.",
+     "Cretinism from congenital hypothyroidism: growth and developmental delay may be mistaken for a chromosomal disorder; thyroid function tests separate it.",
+     "Severe malnutrition: wasting and stunting can mimic failure to thrive; dietary history and growth response to feeding help distinguish it."
+    ],
+    "t": [
+     {
+      "a": "Condition",
+      "b": "What points to it and how to separate it from a chromosomal disorder."
+     },
+     {
+      "a": "Fetal alcohol spectrum disorder",
+      "b": "Maternal alcohol exposure in pregnancy; chromosomal studies normal."
+     },
+     {
+      "a": "Noonan syndrome",
+      "b": "Short stature, webbed neck, pulmonary stenosis; normal karyotype, single-gene testing needed."
+     },
+     {
+      "a": "Congenital hypothyroidism",
+      "b": "Prolonged jaundice, hoarse cry, constipation, delayed milestones; high TSH, low free T4."
+     },
+     {
+      "a": "Severe malnutrition",
+      "b": "Improves with nutritional rehabilitation; no chromosomal abnormality."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: chromosome conditions are not treated by fixing the chromosomes themselves. Care means checking for problems early, treating complications, supporting development, and giving families clear information and referral. Technical framing: management is multidisciplinary and condition-specific; there is no cure for most chromosomal disorders, so the ladder focuses on surveillance, complication treatment, genetic counselling, and timely specialist referral.",
+    "b": [
+     "First things first: confirm the karyotype or chromosomal microarray result and document the exact abnormality; examine the baby or child for dysmorphic features, heart murmurs, poor feeding, and developmental delay.",
+     "Check for immediate threats: congenital heart disease, severe feeding difficulty, recurrent infections, seizures, and ambiguous genitalia need urgent paediatric review.",
+     "Refer to genetics for diagnosis, inheritance pattern, recurrence-risk counselling, and testing of parents or siblings when indicated.",
+     "Provide condition-specific treatment: surgery for heart defects, thyroid hormone for congenital hypothyroidism, enzymes or diet for metabolic complications, and early intervention programmes for developmental support.",
+     "Monitor growth, hearing, vision, thyroid function, blood counts, and development at regular intervals according to the syndrome-specific schedule.",
+     "Escalate or refer to cardiology, neurology, endocrinology, or surgery when new symptoms, organ failure, or regression occurs."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: medicines do not correct an abnormal chromosome number or structure. They are used only to treat associated problems such as thyroid failure, seizures, heart failure, or infections. Technical framing: drug choice targets the complication, not the cytogenetic defect; avoid drugs that worsen the underlying organ dysfunction and check interactions in polypharmacy, especially in low-resource settings.",
+    "b": [
+     "Levothyroxine for congenital hypothyroidism: replaces deficient thyroid hormone; monitor TSH and free thyroxine to avoid over- or under-treatment.",
+     "Anticonvulsants such as phenobarbital or valproate for seizures: choose based on seizure type and syndrome; avoid valproate in pregnancy and women of childbearing potential unless no alternative because of teratogenicity.",
+     "Diuretics and ACE inhibitors for congenital heart failure: reduce pulmonary congestion and afterload; avoid ACE inhibitors in pregnancy and monitor renal function and potassium.",
+     "Antibiotics for recurrent infections: use according to local sensitivity patterns; avoid unnecessary broad-spectrum use to limit resistance.",
+     "Iron or transfusion for anaemia: only after confirming cause; avoid routine iron in transfusion-dependent patients because of iron overload."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: the main dangers are heart defects, infections, hormone problems, and delays in learning or growth. Families should seek help quickly for breathing difficulty, blue lips, poor feeding, fits, or sudden worsening. Technical framing: complications depend on the chromosomes involved; common issues include congenital heart defects, immune deficiency, endocrine dysfunction, malignancy risk, and neurodevelopmental impairment.",
+    "b": [
+     "Congenital heart disease: escalate to cardiology for cyanosis, heart failure murmur, poor perfusion, or oxygen saturation below the normal range for age.",
+     "Recurrent or severe infections: refer to immunology if there are repeated pneumonias, failure to thrive, or absent lymphoid tissue on examination.",
+     "Seizures or regression: urgent neurology review; status epilepticus is a medical emergency.",
+     "Leukaemia or lymphoma risk: escalate for unexplained fever, bruising, bone pain, or lymphadenopathy, especially in Down syndrome or Fanconi anaemia.",
+     "Endocrine failure: check thyroid and growth parameters; refer to endocrinology for abnormal results or clinical signs.",
+     "Feeding failure or aspiration: refer for speech and swallowing assessment and nutritional support."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: other illnesses can make chromosome conditions harder to manage. HIV, TB, poor nutrition, pregnancy, diabetes, alcohol, kidney or liver failure, and extreme ages change symptoms, test results, and which medicines are safe. Technical framing: comorbidities alter presentation, increase complication risk, affect drug metabolism, and may require dose adjustment or avoidance of certain agents.",
+    "t": [
+     {
+      "a": "HIV",
+      "b": "Increases infection risk and can mimic or worsen immunodeficiency associated with chromosomal syndromes; confirm status and coordinate antiretroviral care."
+     },
+     {
+      "a": "Tuberculosis",
+      "b": "Consider in any child with failure to thrive, chronic cough, or lymphadenopathy; TB can confound fever and weight-loss workup."
+     },
+     {
+      "a": "Malnutrition",
+      "b": "Worsens growth failure and immune deficiency; assess weight-for-height and provide nutritional rehabilitation where available."
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Affects recurrence-risk counselling and teratogenic drug choices; avoid valproate, ACE inhibitors, and isotretinoin where possible."
+     },
+     {
+      "a": "Diabetes",
+      "b": "Increases congenital anomaly risk and complicates perioperative management; optimise glycaemic control before surgery."
+     },
+     {
+      "a": "Drugs and herbal remedies",
+      "b": "May interact with anticonvulsants or heart medicines; review all traditional and prescribed medicines at every visit."
+     },
+     {
+      "a": "Alcohol",
+      "b": "Causes fetal alcohol spectrum disorders that can mimic chromosomal syndromes; avoid in pregnancy and counsel accordingly."
+     },
+     {
+      "a": "Kidney or liver failure",
+      "b": "Alters drug clearance and electrolyte balance; avoid nephrotoxic drugs and monitor renal and hepatic function."
+     },
+     {
+      "a": "Age extremes",
+      "b": "Newborns may present with feeding difficulty or dysmorphism; elderly patients have higher comorbidity burden and polypharmacy risk."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: babies, pregnant women, older people, and people with HIV need extra care because their bodies respond differently and resources may be limited. Technical framing: management must be adapted to physiology, drug safety, and local availability of tests and specialists.",
+    "t": [
+     {
+      "a": "Children",
+      "b": "Prioritise early intervention, immunisation, growth monitoring, and school placement; involve paediatrics and genetics early."
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Offer prenatal diagnosis and counselling; avoid teratogenic drugs; plan delivery at a centre with neonatal support if major anomalies are expected."
+     },
+     {
+      "a": "Elderly",
+      "b": "Review polypharmacy, assess cognition and falls risk, and coordinate care across multiple chronic conditions."
+     },
+     {
+      "a": "People with HIV",
+      "b": "Integrate antiretroviral therapy with genetic care; watch for overlapping toxicity and immune reconstitution effects."
+     },
+     {
+      "a": "Low-resource settings",
+      "b": "Use clinical diagnosis where karyotyping is unavailable, prioritise breastfeeding and nutrition, train community health workers, and refer to the nearest level capable of cytogenetic testing."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "Humans have 46 chromosomes in somatic cells, arranged as 23 pairs.",
+   "Gametes contain 23 chromosomes, one from each pair.",
+   "Down syndrome is most commonly caused by trisomy 21 due to nondisjunction.",
+   "Klinefelter syndrome karyotype is 47,XXY.",
+   "Turner syndrome karyotype is 45,X.",
+   "Philadelphia chromosome is t(9;22)(q34;q11), producing BCR::ABL1.",
+   "Burkitt lymphoma typically shows t(8;14)(q24;q32), involving MYC.",
+   "Telomeres are TTAGGG repeats that protect chromosome ends.",
+   "A Robertsonian translocation joins two acrocentric chromosomes at their centromeres.",
+   "Nondisjunction is failure of chromosomes or chromatids to separate during cell division."
+  ],
+  "mnemonics": [
+   {
+    "n": "P-M-A-T",
+    "t": "Prophase, Metaphase, Anaphase, Telophase: the order of mitosis."
+   },
+   {
+    "n": "C before T",
+    "t": "Centromere divides before telomere shortening becomes limiting in successive cell divisions."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What is a chromosome?",
+    "a": "A chromosome is a long DNA molecule packaged with histone proteins into nucleosomes, carrying many genes and found in the nucleus of eukaryotic cells.",
+    "hot": true
+   },
+   {
+    "q": "How many chromosomes are in a normal human somatic cell and in a gamete?",
+    "a": "A somatic cell has 46 chromosomes in 23 pairs; a gamete has 23 chromosomes, one from each pair.",
+    "hot": true
+   },
+   {
+    "q": "What is nondisjunction and what disease can it cause?",
+    "a": "Nondisjunction is failure of homologous chromosomes or sister chromatids to separate during meiosis or mitosis, producing aneuploidy such as trisomy 21 in Down syndrome.",
+    "hot": true
+   },
+   {
+    "q": "What is the most common cause of Down syndrome?",
+    "a": "Trisomy 21 caused by maternal meiotic nondisjunction, giving three copies of chromosome 21.",
+    "hot": true
+   },
+   {
+    "q": "What is the karyotype in Klinefelter syndrome?",
+    "a": "47,XXY, an extra X chromosome in a male.",
+    "hot": true
+   },
+   {
+    "q": "What is the Philadelphia chromosome and which disease is it associated with?",
+    "a": "It is the reciprocal translocation t(9;22)(q34;q11) that fuses BCR and ABL1, classically associated with chronic myeloid leukaemia.",
+    "hot": true
+   },
+   {
+    "q": "An older child has weight loss, night sweats, WBC 80,000/mm³, platelets 600,000/mm³, and bone marrow shows Philadelphia chromosome. What is the diagnosis?",
+    "a": "Chronic myeloid leukaemia, a clonal myeloproliferative neoplasm driven by the BCR::ABL1 fusion oncogene.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 29-year-old woman with recurrent miscarriages has a balanced translocation between chromosomes 14 and 21. Which embryologic process is most directly affected?",
+    "a": "Chromosome segregation during meiosis can produce unbalanced gametes, leading to embryos with trisomy 21 or monosomy 21 and recurrent pregnancy loss.",
+    "past": true
+   },
+   {
+    "q": "A 31-year-old woman after a molar pregnancy has paternal uniparental disomy of chromosome 11. Which abnormal pregnancy is this associated with?",
+    "a": "Paternal uniparental disomy of chromosome 11 is associated with Beckwith-Wiedemann syndrome due to imprinting abnormalities at 11p15.",
+    "past": true
+   },
+   {
+    "q": "Which cytogenetic abnormality means one whole copy of chromosome 7 is missing?",
+    "a": "Monosomy 7, written as 46,XY,-7 or 46,XX,-7 depending on sex.",
+    "past": true
+   },
+   {
+    "q": "A balanced Robertsonian translocation involving chromosomes 14 and 21 forms by which cellular process?",
+    "a": "Breakage at or near the centromeres of two acrocentric chromosomes followed by fusion of their long arms, usually during meiosis.",
+    "past": true
+   },
+   {
+    "q": "A cytogeneticist finds t(9;22) in chronic myeloid leukaemia creating a fusion oncogene. Which specific molecular abnormality results?",
+    "a": "The BCR::ABL1 fusion gene produces a constitutively active tyrosine kinase that drives uncontrolled myeloid proliferation.",
+    "past": true
+   },
+   {
+    "q": "A phenotypic expression of one locus completely masks the effect of an independent locus on another chromosome. What is this mechanism?",
+    "a": "Epistasis, specifically dominant epistasis when one gene masks another at a different locus.",
+    "past": true
+   },
+   {
+    "q": "A human gene lacks introns and arose by viral reverse transcriptase insertion into ancestral chromosomes. How is this genomic feature classified?",
+    "a": "A processed pseudogene, formed from retrotransposition of a mature mRNA copy.",
+    "past": true
+   },
+   {
+    "q": "Banding shows one chromosome with two breaks and the middle segment rotated 180 degrees before reattachment. What is this?",
+    "a": "A pericentric inversion if the segment includes the centromere, or a paracentric inversion if it does not.",
+    "past": true
+   },
+   {
+    "q": "FISH confirms SRY on a structurally abnormal sex chromosome in an infant with ambiguous genitalia. What anomaly may this indicate?",
+    "a": "Translocation of SRY, usually from Y to X, can produce an XX male with ambiguous or male genitalia.",
+    "past": true
+   },
+   {
+    "q": "Karyotyping shows 45 chromosomes including a fused metacentric structure from two complete chromosomes joining at centromeres. What is this?",
+    "a": "A Robertsonian translocation, most commonly involving chromosomes 13 and 14 or 14 and 21.",
+    "past": true
+   },
+   {
+    "q": "What is the typical translocation in Burkitt lymphoma?",
+    "a": "t(8;14)(q24;q32), placing MYC next to immunoglobulin heavy-chain enhancers."
+   },
+   {
+    "q": "What is the role of telomeres?",
+    "a": "TTAGGG repeats at chromosome ends protect DNA from degradation and prevent chromosome ends from being recognised as broken DNA."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 12-year-old child has weight loss, night sweats, a white cell count of 80,000/mm³ and platelets of 600,000/mm³. Bone marrow cytogenetics show t(9;22)(q34;q11). What is the most likely diagnosis?",
+    "o": [
+     "Acute lymphoblastic leukaemia",
+     "Burkitt lymphoma",
+     "Chronic myeloid leukaemia",
+     "Iron deficiency anaemia"
+    ],
+    "a": 2,
+    "e": "The Philadelphia chromosome t(9;22) creates BCR-ABL1 and is characteristic of chronic myeloid leukaemia.",
+    "past": true
+   },
+   {
+    "q": "A child with endemic Burkitt lymphoma in East Africa has a tumour biopsy showing t(8;14)(q24;q32). Which gene is placed under immunoglobulin regulatory control?",
+    "o": [
+     "BCR",
+     "MYC",
+     "ABL1",
+     "SRY"
+    ],
+    "a": 1,
+    "e": "t(8;14) translocates MYC to the immunoglobulin heavy-chain locus, driving Burkitt lymphoma.",
+    "past": true
+   },
+   {
+    "q": "A karyotype shows 45 chromosomes with one large metacentric chromosome formed by fusion of chromosomes 13 and 14 at their centromeres. What is this called?",
+    "o": [
+     "Reciprocal translocation",
+     "Robertsonian translocation",
+     "Pericentric inversion",
+     "Paracentric inversion"
+    ],
+    "a": 1,
+    "e": "Fusion of two acrocentric chromosomes at the centromere with loss of short arms is a Robertsonian translocation.",
+    "past": true
+   },
+   {
+    "q": "A woman with recurrent miscarriages carries a balanced Robertsonian translocation involving chromosomes 14 and 21. Which embryologic process is most directly affected?",
+    "o": [
+     "Chromosome segregation during meiosis",
+     "Implantation of the blastocyst",
+     "Gastrulation",
+     "Neural tube closure"
+    ],
+    "a": 0,
+    "e": "Balanced translocations can produce unbalanced gametes during meiosis, causing recurrent miscarriage.",
+    "past": true
+   },
+   {
+    "q": "A karyotype shows absence of one whole copy of chromosome 7. What is the correct term?",
+    "o": [
+     "Monosomy 7",
+     "Trisomy 7",
+     "Triploidy",
+     "Mosaicism"
+    ],
+    "a": 0,
+    "e": "Loss of one whole chromosome from a pair is monosomy.",
+    "past": true
+   },
+   {
+    "q": "A cytogeneticist finds a reciprocal translocation between chromosomes 9 and 22 in chronic myeloid leukaemia, creating a novel fusion oncogene. Which molecular abnormality results?",
+    "o": [
+     "Telomerase activation",
+     "MYC-IgH fusion gene",
+     "P53 deletion",
+     "BCR-ABL1 fusion gene"
+    ],
+    "a": 3,
+    "e": "t(9;22) fuses BCR on chromosome 22 with ABL1 on chromosome 9, producing the BCR-ABL1 tyrosine kinase.",
+    "past": true
+   },
+   {
+    "q": "A gene lacks introns and is thought to have arisen by reverse transcription of processed mRNA followed by insertion into the genome. How is this feature classified?",
+    "o": [
+     "Intron",
+     "Exon",
+     "Pseudogene",
+     "Promoter"
+    ],
+    "a": 2,
+    "e": "A non-functional DNA copy derived from processed mRNA is a processed pseudogene.",
+    "past": true
+   },
+   {
+    "q": "A single chromosome has two breaks and the middle segment rotates 180 degrees before rejoining, including the centromere. What is this structural abnormality?",
+    "o": [
+     "Paracentric inversion",
+     "Deletion",
+     "Reciprocal translocation",
+     "Pericentric inversion"
+    ],
+    "a": 3,
+    "e": "An inversion that includes the centromere is a pericentric inversion.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A newborn has upward-slanting palpebral fissures, a flat nasal bridge, single palmar creases, and hypotonia. The mother is 38 years old.",
+    "qs": [
+     {
+      "q": "What is the most likely chromosomal diagnosis?",
+      "a": "Trisomy 21 (Down syndrome), usually from nondisjunction, with risk increasing with maternal age."
+     },
+     {
+      "q": "Which investigation confirms the diagnosis?",
+      "a": "Karyotyping of peripheral blood lymphocytes to demonstrate three copies of chromosome 21."
+     },
+     {
+      "q": "Name two important associated complications to screen for.",
+      "a": "Congenital heart disease and hypothyroidism; also screen for hearing and vision problems."
+     }
+    ]
+   },
+   {
+    "v": "A 16-year-old phenotypic female presents with primary amenorrhoea, short stature, a webbed neck, and a broad chest with widely spaced nipples.",
+    "qs": [
+     {
+      "q": "What is the most likely karyotype?",
+      "a": "45,X or a structural X chromosome abnormality consistent with Turner syndrome."
+     },
+     {
+      "q": "What is the underlying mechanism?",
+      "a": "Complete or partial monosomy of the X chromosome causing ovarian dysgenesis and oestrogen deficiency."
+     },
+     {
+      "q": "Name two complications requiring long-term follow-up.",
+      "a": "Coarctation of the aorta or other cardiac defects, and increased cardiovascular risk; also monitor renal and thyroid function."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing Robertsonian translocation with reciprocal translocation; Robertsonian involves fusion of acrocentric chromosomes at the centromere.",
+   "Assuming all balanced translocation carriers are clinically unaffected; they may have recurrent miscarriage from unbalanced gametes.",
+   "Calling any extra chromosome Down syndrome; Down syndrome specifically means trisomy 21.",
+   "Thinking telomeres shorten only in cancer; telomere shortening occurs with normal cell division and is maintained in germ and stem cells.",
+   "Missing that Klinefelter syndrome is typically 47,XXY, not 46,XX or 46,XY.",
+   "Confusing monosomy with deletion; monosomy is loss of a whole chromosome, deletion is loss of a chromosome segment.",
+   "Assuming structural chromosome abnormalities are always inherited; many arise de novo.",
+   "Overlooking that maternal age increases the risk of nondisjunction and trisomy 21."
+  ],
+  "exam": [
+   "What is a chromosome? — A chromosome is a long DNA molecule packaged with histone proteins into nucleosomes, carrying many genes and found in the nucleus of eukaryotic cells.",
+   "How many chromosomes are in a normal human somatic cell and in a gamete? — A somatic cell has 46 chromosomes in 23 pairs; a gamete has 23 chromosomes, one from each pair.",
+   "What is nondisjunction and what disease can it cause? — Nondisjunction is failure of homologous chromosomes or sister chromatids to separate during meiosis or mitosis, producing aneuploidy such as trisomy 21 in Down syndrome.",
+   "What is the most common cause of Down syndrome? — Trisomy 21 caused by maternal meiotic nondisjunction, giving three copies of chromosome 21.",
+   "What is the karyotype in Klinefelter syndrome? — 47,XXY, an extra X chromosome in a male.",
+   "What is the Philadelphia chromosome and which disease is it associated with? — It is the reciprocal translocation t(9;22)(q34;q11) that fuses BCR and ABL1, classically associated with chronic myeloid leukaemia.",
+   "An older child has weight loss, night sweats, WBC 80,000/mm³, platelets 600,000/mm³, and bone marrow shows Philadelphia chromosome. What is the diagnosis? — Chronic myeloid leukaemia, a clonal myeloproliferative neoplasm driven by the BCR::ABL1 fusion oncogene.",
+   "A 29-year-old woman with recurrent miscarriages has a balanced translocation between chromosomes 14 and 21. Which embryologic process is most directly affected? — Chromosome segregation during meiosis can produce unbalanced gametes, leading to embryos with trisomy 21 or monosomy 21 and recurrent pregnancy loss.",
+   "A 31-year-old woman after a molar pregnancy has paternal uniparental disomy of chromosome 11. Which abnormal pregnancy is this associated with? — Paternal uniparental disomy of chromosome 11 is associated with Beckwith-Wiedemann syndrome due to imprinting abnormalities at 11p15.",
+   "Which cytogenetic abnormality means one whole copy of chromosome 7 is missing? — Monosomy 7, written as 46,XY,-7 or 46,XX,-7 depending on sex.",
+   "A balanced Robertsonian translocation involving chromosomes 14 and 21 forms by which cellular process? — Breakage at or near the centromeres of two acrocentric chromosomes followed by fusion of their long arms, usually during meiosis.",
+   "A cytogeneticist finds t(9;22) in chronic myeloid leukaemia creating a fusion oncogene. Which specific molecular abnormality results? — The BCR::ABL1 fusion gene produces a constitutively active tyrosine kinase that drives uncontrolled myeloid proliferation.",
+   "A phenotypic expression of one locus completely masks the effect of an independent locus on another chromosome. What is this mechanism? — Epistasis, specifically dominant epistasis when one gene masks another at a different locus.",
+   "A human gene lacks introns and arose by viral reverse transcriptase insertion into ancestral chromosomes. How is this genomic feature classified? — A processed pseudogene, formed from retrotransposition of a mature mRNA copy."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-30",
+  "checked": "2026-12-30"
+ }
 }

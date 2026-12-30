@@ -466,5 +466,506 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Diarrhoea means passing loose or watery stools more often than usual. Acute diarrhoea starts suddenly and lasts less than 14 days; persistent diarrhoea lasts 14 days or more. The history finds the likely cause and how much fluid has been lost. The examination checks dehydration and looks for signs that point to a serious cause.",
+    "b": [
+     "Ask how long the diarrhoea has lasted, how many loose stools each day, and whether the patient passes stool at night.",
+     "Ask about blood or mucus in the stool, vomiting, fever, abdominal pain, recent travel, and food or water that may be unsafe.",
+     "Ask about antibiotics or other medicines, recent hospital stay, and contact with others who have diarrhoea.",
+     "Ask about weight loss, diet, milk intolerance, and whether the patient can drink and keep fluids down.",
+     "Check conscious level, pulse rate and strength, breathing rate, blood pressure, and capillary refill time.",
+     "Look at the eyes and fontanelle in infants, the mouth and tongue for dryness, and the skin for turgor and doughy feel.",
+     "Feel the abdomen for tenderness, masses, distension, and reduced bowel sounds.",
+     "A bedside test cannot tell you the organism causing diarrhoea or distinguish secretory from osmotic diarrhoea."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Most acute diarrhoea is diagnosed from the history and examination. Tests are used when there are red flags, blood in the stool, severe dehydration, persistent symptoms, or an outbreak. In low-resource hospitals, treatment often starts before results return.",
+    "t": [
+     {
+      "a": "Stool microscopy, culture and sensitivity",
+      "b": "Answers whether a bacterial or parasitic cause is present. Look for white blood cells, red blood cells, ova, cysts or trophozoites. Culture grows bacteria such as Shigella, Salmonella and Campylobacter."
+     },
+     {
+      "a": "Stool for Rotavirus antigen",
+      "b": "Answers whether rotavirus is the cause, especially in children under five years. A positive result supports viral diarrhoea and argues against routine antibiotics."
+     },
+     {
+      "a": "Stool osmotic gap",
+      "b": "Answers whether diarrhoea is osmotic or secretory. Calculate as 290 minus two times stool sodium plus stool potassium. A high gap suggests osmotic diarrhoea; a low gap suggests secretory diarrhoea. Secretory diarrhoea continues during fasting."
+     },
+     {
+      "a": "Full blood count",
+      "b": "Answers whether there is anaemia, infection or inflammation. A raised white cell count supports bacterial infection or inflammatory bowel disease; eosinophilia may suggest parasitic infection."
+     },
+     {
+      "a": "Urea, creatinine and electrolytes",
+      "b": "Answers whether dehydration has caused kidney injury or electrolyte disturbance. Raised urea and creatinine with abnormal sodium or potassium guide fluid choice and urgency."
+     },
+     {
+      "a": "Blood glucose",
+      "b": "Answers whether hypoglycaemia is present, which is common and dangerous in malnourished children with diarrhoea."
+     },
+     {
+      "a": "When a test is unavailable",
+      "b": "Treat by syndrome using dehydration classification and local epidemiology. Start rehydration, give zinc to children, and use antibiotics only for dysentery, cholera, or suspected sepsis."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Dehydration is classified as no dehydration, some dehydration, or severe dehydration. This classification guides whether to give oral rehydration solution, intravenous fluids, or both. Persistent diarrhoea lasts 14 days or more; chronic diarrhoea lasts 28 days or more.",
+    "b": [
+     "No dehydration: alert, normal pulse, moist mouth, normal tears, normal skin pinch, passes urine normally.",
+     "Some dehydration: restless or irritable, thirsty, sunken eyes, dry mouth, reduced tears, skin pinch goes back slowly.",
+     "Severe dehydration: lethargic or unconscious, very weak or absent pulse, very sunken eyes, very dry mouth, no tears, skin pinch goes back very slowly, unable to drink or drink poorly.",
+     "Dysentery: diarrhoea with visible blood in the stool, often with fever, abdominal pain and tenesmus.",
+     "Persistent diarrhoea: loose stools for 14 days or more; chronic diarrhoea: loose stools for 28 days or more.",
+     "Malnutrition changes the signs: a wasted child may have warm extremities and still be in septic shock; look for lethargy, poor feeding and breathing difficulty."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions cause diarrhoea but need different treatment. Separating them prevents missing surgical emergencies, inflammatory disease, or complications such as haemolytic uraemic syndrome.",
+    "t": [
+     {
+      "a": "Appendicitis",
+      "b": "Points to it: pain starts around the umbilicus and moves to the right iliac fossa, with vomiting and tenderness. Separate: diarrhoea is usually mild or absent; peritoneal signs and localised tenderness point away from gastroenteritis."
+     },
+     {
+      "a": "Intussusception",
+      "b": "Points to it: infant aged 6 to 18 months, colicky abdominal pain, drawing knees up, vomiting, and redcurrant jelly stool. Separate: a palpable sausage-shaped mass and episodic screaming distinguish it from simple diarrhoea."
+     },
+     {
+      "a": "Inflammatory bowel disease",
+      "b": "Points to it: chronic or recurrent diarrhoea, blood and mucus, weight loss, abdominal pain, family history. Separate: symptoms persist beyond acute infection and may wake the patient at night."
+     },
+     {
+      "a": "Antibiotic-associated diarrhoea / Clostridioides difficile",
+      "b": "Points to it: diarrhoea during or after antibiotics, often with fever and abdominal pain. Separate: recent antibiotic exposure and sometimes pseudomembranous colitis on sigmoidoscopy."
+     },
+     {
+      "a": "Haemolytic uraemic syndrome",
+      "b": "Points to it: preceding bloody diarrhoea, then pallor, reduced urine output, and oedema. Separate: anaemia, thrombocytopenia and azotemia after diarrhoea indicate this complication rather than ongoing infection."
+     },
+     {
+      "a": "Hyperthyroidism",
+      "b": "Points to it: chronic diarrhoea with weight loss, heat intolerance, tremor and tachycardia. Separate: thyroid signs and abnormal thyroid function tests point to endocrine cause rather than gut infection."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: treat diarrhoea by replacing lost water and salts, finding and treating the cause, and stopping medicines that make it worse. Most people recover with fluids alone; antibiotics are only for specific infections.",
+    "b": [
+     "First things first: check airway, breathing, circulation and level of consciousness. Assess dehydration using thirst, pulse, blood pressure, skin turgor, mucous membranes, urine output and consciousness. Separate no dehydration, some dehydration and severe dehydration.",
+     "Start oral rehydration solution for anyone who can drink. Give small, frequent sips. Continue breastfeeding and normal feeding in children. Use zinc supplementation in children under five where recommended.",
+     "Use intravenous fluids when the patient is in shock, has severe dehydration, cannot drink, keeps vomiting, or has ongoing high losses. Switch to oral rehydration as soon as the patient can drink safely.",
+     "Treat the cause only when identified: antibiotics for dysentery with blood and mucus, cholera in outbreaks, or proven bacterial infection; antiparasitic treatment for confirmed giardiasis or amoebiasis. Avoid antibiotics for uncomplicated viral diarrhoea.",
+     "Avoid antimotility drugs such as loperamide in bloody diarrhoea, fever, suspected invasive infection, or children, because they can trap toxins and worsen disease. Avoid routine antiemetics in young children unless specifically indicated.",
+     "Monitor pulse, blood pressure, urine output, consciousness, stool frequency and electrolyte status daily. Escalate or refer if shock persists, kidney function worsens, the patient becomes drowsy, or there is no improvement after 48 hours of correct fluid therapy."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: medicines for diarrhoea can cause side effects or react with other drugs. Know the common problems and act early.",
+    "b": [
+     "Oral rehydration solution is very safe. Rarely, too much sodium can occur if the solution is made too concentrated or given with other salty fluids. Check preparation and watch for thirst, swelling or high blood pressure.",
+     "Intravenous fluids can cause fluid overload, especially in children with severe malnutrition or heart failure. Watch for crackles in the lungs, raised jugular venous pressure, swelling and breathlessness. Slow or stop the infusion if these appear.",
+     "Antibiotics can cause rash, diarrhoea, nausea and, rarely, severe bowel inflammation from Clostridioides difficile. Stop the drug if severe diarrhoea returns after treatment and review the need for further antibiotics.",
+     "Antimotility drugs can cause abdominal bloating, drowsiness, paralytic ileus and toxic megacolon in inflammatory or infectious diarrhoea. Stop immediately if the patient develops severe pain, distension or fever.",
+     "Antiemetics may cause sedation, extrapyramidal reactions or QT prolongation depending on the drug. Avoid in children under specified ages and in patients with Parkinson disease or prolonged QT interval.",
+     "Zinc is generally safe but can cause nausea or a metallic taste. Give with food if tolerated and do not exceed the recommended course duration."
+    ],
+    "t": [
+     {
+      "a": "Oral rehydration solution",
+      "b": "Replace water and electrolytes; continue feeding"
+     },
+     {
+      "a": "Intravenous fluids",
+      "b": "Rapid volume replacement in shock or severe dehydration"
+     },
+     {
+      "a": "Antibiotics",
+      "b": "Only for dysentery, cholera or confirmed invasive bacterial infection"
+     },
+     {
+      "a": "Antiparasitic drugs",
+      "b": "For confirmed giardiasis or amoebiasis"
+     },
+     {
+      "a": "Antimotility drugs",
+      "b": "Avoid in bloody diarrhoea, fever, invasive infection or children"
+     },
+     {
+      "a": "Zinc",
+      "b": "Reduces duration and severity in children under five"
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: diarrhoea becomes dangerous when the body loses too much water and salt, when infection spreads, or when the bowel is damaged. Act fast if the patient looks very ill.",
+    "b": [
+     "Severe dehydration causes low blood pressure, fast pulse, cold limbs, reduced consciousness and kidney failure. Treat as an emergency with intravenous fluids and frequent reassessment.",
+     "Electrolyte disturbances such as low potassium, low sodium or metabolic acidosis can cause weakness, abnormal heart rhythm and confusion. Check electrolytes where available and correct abnormalities.",
+     "Sepsis may develop from invasive intestinal infection. Look for fever, fast breathing, confusion, low blood pressure and cold or warm extremities. Start antibiotics and fluids urgently.",
+     "Toxic megacolon is a rare but life-threatening complication of severe colitis with marked abdominal distension, fever and toxicity. Refer urgently for surgical assessment.",
+     "Persistent diarrhoea lasting more than 14 days can cause malnutrition, especially in children. Assess weight, feeding and micronutrient status and refer for nutritional support.",
+     "Escalate or refer if there is shock, altered consciousness, persistent vomiting, bloody stools with high fever, signs of peritonitis, or failure to improve after 48 hours of correct management."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: other illnesses and habits can make diarrhoea harder to diagnose and treat. Adjust the plan for each patient’s situation.",
+    "b": [
+     "HIV increases the risk of severe, prolonged diarrhoea from cryptosporidium, isospora, cytomegalovirus and other opportunistic infections. Consider HIV testing and treat the underlying immune suppression.",
+     "Tuberculosis can involve the intestines and cause chronic diarrhoea, abdominal pain and weight loss. Think of intestinal tuberculosis in patients with chronic symptoms and known or suspected TB.",
+     "Severe acute malnutrition changes fluid needs and increases the risk of overload and electrolyte disturbance. Use modified rehydration protocols and involve experienced clinicians.",
+     "Pregnancy increases the risk of dehydration and preterm labour from severe diarrhoea. Prioritise rehydration and choose medicines known to be safe in pregnancy.",
+     "Diabetes can worsen dehydration and precipitate hyperglycaemic emergencies. Monitor blood glucose and adjust diabetes treatment during illness.",
+     "Antibiotics, antacids, chemotherapy, metformin and some herbal remedies can cause or worsen diarrhoea. Review all medicines and stop non-essential offenders.",
+     "Alcohol irritates the bowel and can worsen diarrhoea and dehydration. Advise abstinence during acute illness.",
+     "Kidney or liver failure alters fluid and electrolyte handling. Use cautious fluid replacement and monitor closely.",
+     "Age extremes: infants dehydrate quickly and older people may not show classic signs. Check urine output, consciousness and blood pressure carefully in both groups."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: children, pregnant women, older people and people with HIV need tailored care because their bodies respond differently to fluid loss and infection.",
+    "b": [
+     "Children: give oral rehydration solution after every loose stool, continue breastfeeding, give zinc, and use intravenous fluids for shock or severe dehydration. Avoid antimotility drugs.",
+     "Pregnancy: treat dehydration promptly to protect the mother and fetus. Use oral rehydration solution and choose antibiotics only when clearly indicated and safe in pregnancy.",
+     "Older people: dehydration may present as confusion or falls rather than thirst. Check medications, especially diuretics and metformin, and monitor for complications.",
+     "People with HIV: assess CD4 count and antiretroviral status where available. Test for opportunistic infections and start antiretroviral therapy as indicated.",
+     "Low-resource settings: rely on clinical assessment of dehydration, use oral rehydration solution widely, limit antibiotics to clear indications, and promote handwashing, safe water and sanitation.",
+     "Follow-up: review children after persistent diarrhoea for growth and nutrition. Counsel all patients on handwashing, safe food preparation and when to return urgently."
+    ],
+    "t": [
+     {
+      "a": "Children",
+      "b": "ORS after each stool, zinc, continue feeds, IV fluids for shock"
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Prompt rehydration, pregnancy-safe medicines only"
+     },
+     {
+      "a": "Older people",
+      "b": "Watch for confusion, review medicines, monitor closely"
+     },
+     {
+      "a": "HIV",
+      "b": "Test for opportunistic infections, treat immune suppression"
+     },
+     {
+      "a": "Low-resource settings",
+      "b": "Clinical dehydration assessment, ORS, restricted antibiotics, prevention"
+     }
+    ]
+   },
+   {
+    "h": "Exam questions",
+    "p": "Plain language: these questions test whether you can recognise danger, choose fluids correctly and avoid harmful treatments.",
+    "b": [
+     "Define acute diarrhoea and persistent diarrhoea and give the time cut-offs.",
+     "List five red flags in diarrhoea and explain why each matters.",
+     "Describe how to assess dehydration at the bedside without laboratory tests.",
+     "Explain when intravenous fluids are needed instead of oral rehydration solution.",
+     "Distinguish secretory from osmotic diarrhoea using history and stool features.",
+     "Explain why antimotility drugs are avoided in bloody diarrhoea and suspected invasive infection.",
+     "Name four common infectious causes of acute diarrhoea in East Africa.",
+     "Describe the management of a severely malnourished child with diarrhoea and inability to feed.",
+     "A child has a systolic blood pressure of 75 mm Hg with vomiting and diarrhoea. What is the immediate priority?",
+     "Explain why doughy skin in a child with diarrhoea suggests a particular type of dehydration."
+    ]
+   }
+  ],
+  "facts": [
+   "Acute diarrhoea lasts less than 14 days; persistent diarrhoea lasts 14 days or more.",
+   "Chronic diarrhoea lasts 30 days or more.",
+   "Severe dehydration: two or more of lethargy or unconsciousness, sunken eyes, unable to drink or drinks poorly, skin pinch goes back very slowly.",
+   "Some dehydration: two or more of restless or irritable, sunken eyes, drinks eagerly or thirsty, skin pinch goes back slowly.",
+   "No dehydration: not enough signs to classify as some or severe dehydration.",
+   "ORS contains glucose, sodium, potassium, chloride and citrate.",
+   "Zinc is given for 10 to 14 days to children with diarrhoea.",
+   "Antimotility drugs such as loperamide are avoided in bloody diarrhoea and suspected invasive infection.",
+   "Antibiotics are not routinely given for watery diarrhoea; use for dysentery, cholera in selected cases, and systemic infection.",
+   "Blood and mucus in stool suggest invasive bacterial infection such as Shigella, Campylobacter or amoebiasis."
+  ],
+  "mnemonics": [
+   {
+    "n": "ABCDE",
+    "t": "Airway, Breathing, Circulation, Disability, Exposure: the primary survey used to assess and treat the sick child before focusing on diarrhoea and dehydration."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define acute, persistent and chronic diarrhoea.",
+    "a": "Acute diarrhoea is a sudden increase in loose or watery stools lasting less than 14 days. Persistent diarrhoea lasts 14 days or more. Chronic diarrhoea lasts 30 days or more.",
+    "hot": true
+   },
+   {
+    "q": "List the red flags in diarrhoea.",
+    "a": "Passing stools at night, blood or mucus in stool, high fever, severe abdominal pain, signs of severe dehydration, inability to drink or breastfeed, and persistent vomiting.",
+    "hot": true
+   },
+   {
+    "q": "How do you assess dehydration at the bedside?",
+    "a": "Check consciousness, eyes, fontanelle in infants, thirst, drinking ability, skin pinch, pulse and extremities. Classify as no, some or severe dehydration using IMCI criteria.",
+    "hot": true
+   },
+   {
+    "q": "Explain oral rehydration solution and how it works.",
+    "a": "ORS contains glucose and electrolytes. Glucose-coupled sodium absorption in the small intestine draws water and salts back into the body, replacing losses even during ongoing diarrhoea.",
+    "hot": true
+   },
+   {
+    "q": "When are intravenous fluids needed?",
+    "a": "IV fluids are needed for severe dehydration, shock, inability to drink, persistent vomiting, or failure of oral rehydration. Start rapidly and reassess frequently.",
+    "hot": true
+   },
+   {
+    "q": "Distinguish secretory from osmotic diarrhoea.",
+    "a": "Secretory diarrhoea continues during fasting and has a low stool osmotic gap. Osmotic diarrhoea stops when the offending substance is removed and has a high stool osmotic gap.",
+    "hot": true
+   },
+   {
+    "q": "Why are antimotility drugs avoided in some diarrhoea?",
+    "a": "They can slow clearance of invasive organisms and toxins, worsen toxic megacolon, and are unsafe in bloody diarrhoea or suspected dysentery."
+   },
+   {
+    "q": "Name common infectious causes of diarrhoea in East Africa.",
+    "a": "Rotavirus in children, norovirus, Salmonella, Campylobacter, Shigella, Giardia lamblia, Entamoeba histolytica, Vibrio cholerae in outbreaks, and Cryptosporidium in malnourished or HIV-infected children."
+   },
+   {
+    "q": "A severely malnourished child presents with diarrhoea, fever and inability to feed. What should not be addressed on day one?",
+    "a": "Do not start intensive feeding or rapid weight gain on day one; first treat infection, dehydration with caution, hypoglycaemia and hypothermia.",
+    "past": true
+   },
+   {
+    "q": "A 9-year-old with vomiting and diarrhoea has systolic blood pressure 75 mm Hg. What should you do?",
+    "a": "Treat as shock: assess airway, breathing and circulation, give rapid IV fluids according to local paediatric shock guidance, and escalate immediately.",
+    "past": true
+   },
+   {
+    "q": "Doughy skin in a child with acute diarrhoea is associated with which type of dehydration?",
+    "a": "Doughy or boggy skin is associated with severe dehydration, often seen in severe malnutrition where usual signs may be misleading.",
+    "past": true
+   },
+   {
+    "q": "Juliet, a 10-month-old girl, has abdominal pain, diarrhoea, occasional pink stools and a palpable right iliac fossa mass. What is the likely diagnosis?",
+    "a": "Intussusception, classically presenting with colicky abdominal pain, redcurrant jelly stools, vomiting and a sausage-shaped abdominal mass.",
+    "past": true
+   },
+   {
+    "q": "Which immediate life-threatening condition is most likely in a severely wasted 2-year-old with warm extremities, diarrhoea and vomiting?",
+    "a": "Septic shock, specifically warm shock, can occur with warm extremities and requires urgent IV fluids and antibiotics.",
+    "past": true
+   },
+   {
+    "q": "A two-year-old with severe wasting and diarrhoea requires fluid replacement. What should the rehydration solution contain?",
+    "a": "Use a reduced-osmolarity ORS or ReSoMal as per severe acute malnutrition guidance, with careful monitoring because standard ORS sodium may be too high.",
+    "past": true
+   },
+   {
+    "q": "What is the correct statement regarding management of diarrhoea in chronically malnourished children?",
+    "a": "Treat dehydration cautiously, correct hypoglycaemia and hypothermia, manage infection, and introduce feeding gradually after initial stabilisation.",
+    "past": true
+   },
+   {
+    "q": "A 3-year-old after an upper respiratory infection now has diarrhoea, anaemia, thrombocytopenia, azotemia and oliguria. What is the likely diagnosis?",
+    "a": "Haemolytic uraemic syndrome, often following Shiga toxin-producing E. coli infection, causing microangiopathic haemolytic anaemia, thrombocytopenia and acute kidney injury.",
+    "past": true
+   },
+   {
+    "q": "Proven interventions that prevent diarrhoea and pneumonia in children include all except which one?",
+    "a": "The incorrect option is any intervention not supported by evidence, such as routine antibiotics for prevention; breastfeeding, vaccination, clean water, sanitation and handwashing are proven.",
+    "past": true
+   },
+   {
+    "q": "In a young child with a 4-day history of bloody diarrhoea, what is the most likely diagnosis?",
+    "a": "Bacillary dysentery, most commonly Shigella in low-resource settings, requiring assessment for dehydration and appropriate antibiotic treatment.",
+    "past": true
+   },
+   {
+    "q": "A child with acute diarrhoea and dry, sticky skin is most likely suffering from what?",
+    "a": "Dehydration, likely some or severe dehydration depending on associated signs such as sunken eyes, lethargy and poor drinking.",
+    "past": true
+   },
+   {
+    "q": "An alert infant with 2 days of diarrhoea has a depressed fontanelle, tachycardia, sunken eyes and loss of skin elasticity. What is the approximate dehydration?",
+    "a": "These signs indicate some dehydration, roughly 5 to 10 percent fluid loss; severe dehydration is suggested by lethargy, unconsciousness or very slow skin pinch.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 9-year-old child with vomiting and diarrhoea has a systolic blood pressure of 75 mm Hg. What is the correct immediate action?",
+    "o": [
+     "Start oral rehydration solution",
+     "Wait for laboratory results before treating",
+     "Give a rapid intravenous fluid bolus",
+     "Give an antimotility drug"
+    ],
+    "a": 2,
+    "e": "A systolic pressure of 75 mm Hg indicates severe dehydration with shock requiring immediate intravenous fluids.",
+    "past": true
+   },
+   {
+    "q": "A severely malnourished child with diarrhoea, fever and inability to feed should NOT receive which intervention on day one?",
+    "o": [
+     "High-protein feeding to catch up",
+     "Correction of dehydration",
+     "Treatment for infection",
+     "Correction of hypoglycaemia"
+    ],
+    "a": 0,
+    "e": "Aggressive high-protein feeding on day one can overwhelm a malnourished child and is not recommended.",
+    "past": true
+   },
+   {
+    "q": "Doughy skin in a child with acute diarrhoea is associated with which type of dehydration?",
+    "o": [
+     "Hyponatraemic dehydration",
+     "Hypernatraemic dehydration",
+     "Isonatraemic dehydration",
+     "No dehydration"
+    ],
+    "a": 1,
+    "e": "Doughy or dough-like skin is a classic sign of hypernatraemic dehydration.",
+    "past": true
+   },
+   {
+    "q": "A 10-month-old with abdominal pain, diarrhoea, occasional pink stools and a palpable right iliac fossa mass most likely has:",
+    "o": [
+     "Intussusception",
+     "Appendicitis",
+     "Meckel diverticulum",
+     "Gastroenteritis"
+    ],
+    "a": 0,
+    "e": "Colicky abdominal pain, redcurrant jelly stools and a sausage-shaped mass suggest intussusception.",
+    "past": true
+   },
+   {
+    "q": "The most likely immediate life-threatening condition in a severely wasted 2-year-old with warm extremities, diarrhoea and vomiting is:",
+    "o": [
+     "Hypovolaemic shock",
+     "Adrenal crisis",
+     "Diabetic ketoacidosis",
+     "Warm septic shock"
+    ],
+    "a": 3,
+    "e": "Warm extremities with infection signs in a wasted child suggest warm septic shock.",
+    "past": true
+   },
+   {
+    "q": "Rehydration solution for a severely wasted 2-year-old with diarrhoea should contain:",
+    "o": [
+     "High sodium and high potassium",
+     "Low sodium and low potassium",
+     "Standard ORS only",
+     "Plain water"
+    ],
+    "a": 1,
+    "e": "Severely malnourished children need modified rehydration fluid with lower sodium and lower potassium.",
+    "past": true
+   },
+   {
+    "q": "A 3-year-old with an upper respiratory infection followed by diarrhoea, anaemia, thrombocytopenia, azotemia and oliguria most likely has:",
+    "o": [
+     "Acute glomerulonephritis",
+     "Urinary tract infection",
+     "Nephrotic syndrome",
+     "Haemolytic uraemic syndrome"
+    ],
+    "a": 3,
+    "e": "Diarrhoea followed by anaemia, low platelets and kidney failure suggests haemolytic uraemic syndrome.",
+    "past": true
+   },
+   {
+    "q": "An alert infant with diarrhoea, depressed fontanelle, tachycardia, sunken eyes and poor skin elasticity is approximately what percent dehydrated?",
+    "o": [
+     "Less than 5%",
+     "10 to 15%",
+     "5 to 10%",
+     "More than 15%"
+    ],
+    "a": 2,
+    "e": "Multiple clinical signs of dehydration in an alert infant indicate about 5 to 10 percent dehydration."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 6-month-old infant has had watery diarrhoea for three days. The mother reports no urine passed today. The infant is lethargic, has sunken eyes and a very depressed fontanelle. Skin pinch goes back slowly.",
+    "qs": [
+     {
+      "q": "How would you classify this infant's dehydration?",
+      "a": "The infant has severe dehydration based on lethargy, sunken eyes, very depressed fontanelle and slow skin pinch."
+     },
+     {
+      "q": "What is the immediate treatment?",
+      "a": "Start intravenous fluids immediately because the infant has severe dehydration and is lethargic."
+     },
+     {
+      "q": "When can oral rehydration be started?",
+      "a": "Start oral rehydration solution as soon as the infant can drink, usually after initial intravenous resuscitation improves consciousness."
+     }
+    ]
+   },
+   {
+    "v": "A 4-year-old child has had bloody diarrhoea with fever for four days. The child passes many small-volume stools and has abdominal cramps.",
+    "qs": [
+     {
+      "q": "What is the most likely cause?",
+      "a": "Invasive bacterial dysentery, most commonly Shigella in this setting."
+     },
+     {
+      "q": "Which antibiotic is appropriate if treatment is required?",
+      "a": "Use the locally recommended first-line antibiotic for shigellosis according to resistance patterns."
+     },
+     {
+      "q": "Why should antimotility drugs be avoided?",
+      "a": "Antimotility drugs can prolong infection and increase the risk of complications in invasive diarrhoea."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Calling every loose stool diarrhoea without checking frequency and consistency.",
+   "Assuming blood in stool always means inflammatory bowel disease in a child.",
+   "Giving antimotility drugs to a child with bloody diarrhoea or fever.",
+   "Using plain water or sugary drinks instead of oral rehydration solution for dehydration.",
+   "Failing to check for shock, such as pulse, capillary refill and level of consciousness.",
+   "Forgetting to test for HIV and tuberculosis in a child with chronic diarrhoea in a high-prevalence area.",
+   "Prescribing antibiotics for all acute diarrhoea, including viral and watery cases.",
+   "Overlooking severe acute malnutrition as a driver of poor outcome and altered fluid needs."
+  ],
+  "exam": [
+   "Define acute, persistent and chronic diarrhoea. — Acute diarrhoea is a sudden increase in loose or watery stools lasting less than 14 days. Persistent diarrhoea lasts 14 days or more. Chronic diarrhoea lasts 30 days or more.",
+   "List the red flags in diarrhoea. — Passing stools at night, blood or mucus in stool, high fever, severe abdominal pain, signs of severe dehydration, inability to drink or breastfeed, and persistent vomiting.",
+   "How do you assess dehydration at the bedside? — Check consciousness, eyes, fontanelle in infants, thirst, drinking ability, skin pinch, pulse and extremities. Classify as no, some or severe dehydration using IMCI criteria.",
+   "Explain oral rehydration solution and how it works. — ORS contains glucose and electrolytes. Glucose-coupled sodium absorption in the small intestine draws water and salts back into the body, replacing losses even during ongoing diarrhoea.",
+   "When are intravenous fluids needed? — IV fluids are needed for severe dehydration, shock, inability to drink, persistent vomiting, or failure of oral rehydration. Start rapidly and reassess frequently.",
+   "Distinguish secretory from osmotic diarrhoea. — Secretory diarrhoea continues during fasting and has a low stool osmotic gap. Osmotic diarrhoea stops when the offending substance is removed and has a high stool osmotic gap.",
+   "Why are antimotility drugs avoided in some diarrhoea? — They can slow clearance of invasive organisms and toxins, worsen toxic megacolon, and are unsafe in bloody diarrhoea or suspected dysentery.",
+   "Name common infectious causes of diarrhoea in East Africa. — Rotavirus in children, norovirus, Salmonella, Campylobacter, Shigella, Giardia lamblia, Entamoeba histolytica, Vibrio cholerae in outbreaks, and Cryptosporidium in malnourished or HIV-infected children.",
+   "A severely malnourished child presents with diarrhoea, fever and inability to feed. What should not be addressed on day one? — Do not start intensive feeding or rapid weight gain on day one; first treat infection, dehydration with caution, hypoglycaemia and hypothermia.",
+   "A 9-year-old with vomiting and diarrhoea has systolic blood pressure 75 mm Hg. What should you do? — Treat as shock: assess airway, breathing and circulation, give rapid IV fluids according to local paediatric shock guidance, and escalate immediately.",
+   "Doughy skin in a child with acute diarrhoea is associated with which type of dehydration? — Doughy or boggy skin is associated with severe dehydration, often seen in severe malnutrition where usual signs may be misleading.",
+   "Juliet, a 10-month-old girl, has abdominal pain, diarrhoea, occasional pink stools and a palpable right iliac fossa mass. What is the likely diagnosis? — Intussusception, classically presenting with colicky abdominal pain, redcurrant jelly stools, vomiting and a sausage-shaped abdominal mass.",
+   "Which immediate life-threatening condition is most likely in a severely wasted 2-year-old with warm extremities, diarrhoea and vomiting? — Septic shock, specifically warm shock, can occur with warm extremities and requires urgent IV fluids and antibiotics.",
+   "A two-year-old with severe wasting and diarrhoea requires fluid replacement. What should the rehydration solution contain? — Use a reduced-osmolarity ORS or ReSoMal as per severe acute malnutrition guidance, with careful monitoring because standard ORS sodium may be too high."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-30",
+  "checked": "2026-12-30"
+ }
 }

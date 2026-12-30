@@ -500,5 +500,568 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A child with poor growth may simply not be getting enough food, or may be losing nutrients through illness. The history finds the cause; the examination finds severity and complications such as oedema or infection.",
+    "b": [
+     "Ask about exclusive breastfeeding for six months, timely complementary feeds, feeding frequency, appetite, recent illness, diarrhoea, measles, immunisations, HIV exposure, food security, and who prepares meals.",
+     "Measure weight, height or length, mid-upper arm circumference, and look for bilateral pitting oedema; plot weight-for-height and height-for-age on WHO charts.",
+     "Check for visible severe wasting, loss of subcutaneous fat, muscle wasting, skin and hair changes, apathy or irritability, and signs of infection.",
+     "A bedside assessment cannot tell you the exact micronutrient level, the cause of chronic diarrhoea, or whether there is occult tuberculosis or HIV without testing."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Tests confirm severity, identify infections, and detect complications such as hypoglycaemia, anaemia, and electrolyte disturbance. In low-resource settings, treat based on clinical findings when laboratory tests are unavailable.",
+    "t": [
+     {
+      "a": "Blood glucose",
+      "b": "Answers whether the child has hypoglycaemia. Below 3.0 mmol/L is low in a sick child and needs immediate treatment; a normal result does not exclude malnutrition."
+     },
+     {
+      "a": "Haemoglobin or packed cell volume",
+      "b": "Answers whether anaemia is present. Low values support anaemia but do not identify the cause; interpret with clinical context."
+     },
+     {
+      "a": "HIV test",
+      "b": "Answers whether HIV exposure or infection is present. A positive result changes feeding and prophylaxis advice; a negative result does not exclude malnutrition."
+     },
+     {
+      "a": "Stool microscopy and culture",
+      "b": "Answers whether parasites or enteric pathogens explain chronic diarrhoea. A negative result does not exclude infection."
+     },
+     {
+      "a": "Chest X-ray",
+      "b": "Answers whether there is pneumonia or tuberculosis. May be normal in early disease and is not always available."
+     },
+     {
+      "a": "Weight-for-height Z score",
+      "b": "Classifies acute malnutrition. Below minus 3 indicates severe acute malnutrition; minus 2 to minus 3 indicates moderate acute malnutrition."
+     },
+     {
+      "a": "Mid-upper arm circumference",
+      "b": "Identifies severe wasting. Below 11.5 cm indicates severe acute malnutrition in children 6–59 months."
+     },
+     {
+      "a": "Bilateral pitting oedema",
+      "b": "Indicates kwashiorkor or oedematous severe acute malnutrition regardless of weight."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Severe acute malnutrition is diagnosed by very low weight-for-height, very low MUAC, or bilateral pitting oedema. Moderate acute malnutrition is less severe but still needs treatment and follow-up.",
+    "b": [
+     "Severe acute malnutrition: weight-for-height Z score below minus 3, or MUAC below 11.5 cm, or bilateral pitting oedema.",
+     "Moderate acute malnutrition: weight-for-height Z score between minus 2 and minus 3.",
+     "Chronic malnutrition or stunting: height-for-age Z score below minus 2.",
+     "Kwashiorkor: severe acute malnutrition with bilateral pitting oedema.",
+     "Marasmus: severe wasting without oedema.",
+     "Marasmic kwashiorkor: severe wasting with oedema.",
+     "Oedema is graded clinically as mild, moderate, or severe and guides fluid caution during refeeding."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several chronic illnesses cause poor growth and weight loss. The history, examination, and targeted tests separate simple malnutrition from these conditions.",
+    "t": [
+     {
+      "a": "Tuberculosis",
+      "b": "Points to TB: chronic cough, fever, night sweats, contact history. Separate by chest symptoms, chest X-ray, and TB testing where available."
+     },
+     {
+      "a": "HIV infection",
+      "b": "Points to HIV: recurrent infections, oral thrush, parotitis, maternal risk. Separate by HIV antibody or DNA testing."
+     },
+     {
+      "a": "Chronic diarrhoea or malabsorption",
+      "b": "Points to gut disease: persistent watery stools, abdominal distension, failure to thrive despite feeding. Separate by stool tests and response to nutritional therapy."
+     },
+     {
+      "a": "Congenital heart disease",
+      "b": "Points to cardiac cause: breathlessness on feeding, poor weight gain, murmurs. Separate by examination and echocardiography if available."
+     },
+     {
+      "a": "Hypothyroidism",
+      "b": "Points to endocrine cause: prolonged jaundice, constipation, hoarse cry, delayed milestones. Separate by thyroid function testing where available."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: treat the most dangerous problems first—sugar, warmth, infection, feeding, then micronutrients. Medical framing: severe acute malnutrition (SAM) means weight-for-height below minus 3 Z score, MUAC under 11.5 cm, or bilateral pitting oedema. Follow the WHO ten-step ladder adapted for low-resource hospitals.",
+    "b": [
+     "First things first: check blood glucose; if low or cannot be measured, give 10% glucose by mouth or IV. Rewarm slowly with skin-to-skin contact or a warm room; do not bathe the child.",
+     "Check for shock: lethargy, cold limbs, weak pulse. If shock is present, give IV fluids cautiously because the heart is weak and fluid overload can kill.",
+     "Start antibiotics if there is infection, severe oedema, or the child looks very ill; choose broad-spectrum cover for common bacterial infections.",
+     "Begin feeding with starter formula: small, frequent feeds by cup, spoon or nasogastric tube if the child cannot suck. Avoid standard oral rehydration solution for dehydration; use ReSoMal because it has less sodium and more potassium.",
+     "Move to catch-up formula once the child is taking feeds and oedema is settling; increase volume gradually to avoid refeeding syndrome.",
+     "Give vitamin A, folic acid and a multivitamin without iron in the initial phase; add iron only after the child is eating well and infection is controlled.",
+     "Monitor weight, temperature, pulse, breathing, oedema and feeding intake at least every 4 hours initially, then twice daily.",
+     "Escalate or refer if breathing worsens, the child becomes unconscious, glucose falls again, or there is no weight gain after two weeks."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: medicines can help, but a malnourished child’s body handles them differently and side effects can be dangerous. Medical framing: altered drug metabolism, reduced protein binding and organ dysfunction change effects and toxicity.",
+    "b": [
+     "Broad-spectrum antibiotics: may cause rash, diarrhoea or rare allergy. Stop and change the drug if a severe rash, swelling of the face or breathing difficulty occurs.",
+     "Vitamin A in high dose: may cause vomiting, headache or bulging fontanelle. Give the correct age-based dose once; do not repeat routinely.",
+     "Folic acid: usually well tolerated; mask of vitamin B12 deficiency is not a practical issue in children.",
+     "Iron in the initial phase: avoid because free iron fuels bacterial growth and can worsen infection; start only during rehabilitation when intake is good.",
+     "ReSoMal: lower sodium than standard ORS; using standard ORS can cause sodium overload and heart failure in SAM.",
+     "Antimalarials if malaria is present: watch for vomiting, dark urine or anaemia; follow national treatment guidelines.",
+     "Interactions: avoid medicines that sedate breathing or lower blood pressure unless essential; check for tuberculosis or HIV treatment interactions."
+    ],
+    "t": [
+     {
+      "a": "Drug or fluid",
+      "b": "Main effect to watch for and action"
+     },
+     {
+      "a": "Antibiotic",
+      "b": "Rash, allergy, diarrhoea: stop and substitute if severe"
+     },
+     {
+      "a": "Vitamin A",
+      "b": "Vomiting, headache, bulging fontanelle: do not repeat dose"
+     },
+     {
+      "a": "Iron (initial phase)",
+      "b": "May worsen infection: withhold until rehabilitation"
+     },
+     {
+      "a": "Standard ORS",
+      "b": "High sodium: may cause overload; use ReSoMal instead"
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: a malnourished child can deteriorate quickly from infection, low sugar, low temperature or heart failure. Medical framing: complications arise from reduced immunity, electrolyte shifts and organ reserve loss.",
+    "b": [
+     "Hypoglycaemia: sweating, limpness, seizures or unconsciousness. Check glucose and give 10% glucose immediately; recheck after 30 minutes.",
+     "Hypothermia: cold trunk, poor feeding, lethargy. Rewarm with skin-to-skin contact; do not use hot water or direct heat.",
+     "Heart failure from fluid overload: fast breathing, enlarged liver, raised jugular veins, crackles. Reduce fluids and seek senior help.",
+     "Severe infection: fever or low temperature, grunting, drowsiness. Give antibiotics and escalate if no improvement.",
+     "Refeeding syndrome: sudden oedema, heart failure, confusion after starting feeds. Slow feeds, check electrolytes if available, and involve a senior clinician.",
+     "Persistent diarrhoea: ongoing watery stools with dehydration. Reassess for infection, lactose intolerance or HIV; refer if not improving.",
+     "No weight gain after two weeks: possible hidden infection, wrong feeds or social problem. Review the whole plan and refer to a nutrition centre."
+    ],
+    "t": [
+     {
+      "a": "Complication",
+      "b": "When to escalate or refer"
+     },
+     {
+      "a": "Hypoglycaemia",
+      "b": "Immediate treatment; escalate if seizures or unconsciousness persist"
+     },
+     {
+      "a": "Heart failure",
+      "b": "Same day senior review; reduce fluid intake"
+     },
+     {
+      "a": "Severe infection",
+      "b": "No response to first antibiotics within 24–48 hours"
+     },
+     {
+      "a": "Refeeding syndrome",
+      "b": "Urgent senior review; slow or pause feeds"
+     },
+     {
+      "a": "No weight gain after 2 weeks",
+      "b": "Refer to inpatient nutrition or higher-level care"
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: other illnesses and social conditions make malnutrition harder to spot and harder to treat. Medical framing: each factor changes immune status, nutrient needs, drug handling or interpretation of growth measures.",
+    "b": [
+     "HIV: increases metabolic demand and infection risk; weight loss may be from HIV rather than food shortage alone. Test when available and start antiretrovirals according to national guidelines.",
+     "Tuberculosis: chronic cough, fever and night sweats cause wasting and mimic malnutrition. Consider TB in any child not improving with feeding.",
+     "Pregnancy in adolescents: increases nutrient needs and can worsen maternal and fetal outcomes; screen and supplement according to local policy.",
+     "Diabetes: poor control causes weight loss and infections; malnutrition complicates insulin dosing and glucose monitoring.",
+     "Drugs and herbal remedies: some herbs cause diarrhoea or liver injury; ask about all treatments and avoid harmful ones.",
+     "Alcohol in caregivers: reduces money for food and may impair feeding and hygiene; address support needs.",
+     "Kidney failure: reduces drug clearance and causes fluid overload; adjust fluids and avoid nephrotoxic drugs.",
+     "Liver failure: lowers clotting factors and albumin; oedema may be from liver disease, not only malnutrition.",
+     "Age extremes: infants under six months depend entirely on breastfeeding; older children may have school or work demands affecting intake."
+    ],
+    "t": [
+     {
+      "a": "Factor",
+      "b": "How it changes the picture or treatment"
+     },
+     {
+      "a": "HIV",
+      "b": "Higher infection risk; test and treat per guidelines"
+     },
+     {
+      "a": "Tuberculosis",
+      "b": "Chronic wasting; consider if not improving"
+     },
+     {
+      "a": "Adolescent pregnancy",
+      "b": "Higher nutrient needs; screen and supplement"
+     },
+     {
+      "a": "Diabetes",
+      "b": "Weight loss and infection; careful glucose control"
+     },
+     {
+      "a": "Kidney failure",
+      "b": "Reduced drug clearance; adjust fluids and drugs"
+     },
+     {
+      "a": "Liver failure",
+      "b": "Oedema may be hepatic; assess cause"
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: some children and families need extra help because their bodies or situations make normal feeding and treatment harder. Medical framing: age, immune status and setting change risk, drug choice and follow-up.",
+    "b": [
+     "Children under six months: exclusive breastfeeding is the foundation; if the mother is malnourished or ill, support breastfeeding and assess the infant for admission.",
+     "Severe acute malnutrition with oedema: treat as SAM even if weight looks near normal; oedema can mask wasting.",
+     "People with HIV: give antiretrovirals, prevent and treat opportunistic infections, and monitor immune recovery.",
+     "Pregnant adolescents: provide antenatal care, iron and folic acid where policy allows, and nutrition counselling.",
+     "Low-resource settings: use MUAC and weight-for-height where scales or height boards are missing; ReSoMal and ready-to-use therapeutic food may be available at outpatient centres.",
+     "Elderly caregivers: may have their own illness or poor appetite; involve them in feeding support and check household food security.",
+     "Children with disability: may have swallowing problems or cannot communicate hunger; assess feeding technique and provide caregiver support."
+    ],
+    "t": [
+     {
+      "a": "Group",
+      "b": "Key consideration"
+     },
+     {
+      "a": "Infants under 6 months",
+      "b": "Support breastfeeding; assess for admission if failing to thrive"
+     },
+     {
+      "a": "SAM with oedema",
+      "b": "Treat as severe acute malnutrition regardless of weight"
+     },
+     {
+      "a": "HIV",
+      "b": "Antiretrovirals and infection prevention"
+     },
+     {
+      "a": "Pregnant adolescents",
+      "b": "Antenatal nutrition and supplementation"
+     },
+     {
+      "a": "Low-resource setting",
+      "b": "MUAC and ReSoMal; outpatient care where possible"
+     },
+     {
+      "a": "Disability",
+      "b": "Assess swallowing and caregiver feeding support"
+     }
+    ]
+   },
+   {
+    "h": "Exam-style clinical reasoning questions",
+    "p": "Plain language: these questions test whether you can choose the right action, not just repeat facts. Medical framing: apply thresholds, drug rationale and escalation decisions to short cases.",
+    "b": [
+     "A 14-month-old has weight-for-height Z score minus 3.8 and no oedema. How do you classify this and what is the first feeding step?",
+     "A child with SAM has bilateral pitting oedema, temperature 35.5°C and blood glucose 2.6 mmol/L. What do you do in the first hour?",
+     "Why is ReSoMal preferred over standard ORS for dehydration in SAM?",
+     "A child is improving on starter feeds but develops fast breathing, a tender enlarged liver and basal crackles. What is the likely complication and what should you do?",
+     "When should iron be started in a child treated for SAM, and why is it avoided initially?",
+     "A child with SAM has not gained weight after 14 days despite correct feeds. List three things you must review before discharge.",
+     "A mother asks whether she can give her malnourished child a herbal tonic she bought at the market. What do you advise and why?",
+     "A 16-year-old who is pregnant has MUAC 190 mm. How does this change her risk and management compared with an adult pregnant woman?"
+    ]
+   }
+  ],
+  "facts": [
+   "SAM: weight-for-height Z score below minus 3, MUAC below 11.5 cm, or bilateral pitting oedema.",
+   "MAM: weight-for-height Z score between minus 2 and minus 3.",
+   "Stunting: height-for-age Z score below minus 2.",
+   "Underweight: weight-for-age Z score below minus 2.",
+   "Danger signs: lethargy, unconsciousness, convulsions, severe respiratory distress, shock, persistent vomiting, inability to drink or breastfeed.",
+   "ReSoMal: lower sodium and higher potassium than standard ORS, used for dehydration in SAM.",
+   "IV antibiotics: indicated for shock, severe respiratory infection, or any complication requiring admission.",
+   "Initial feeds: F-75 starter formula; catch-up feeds: F-100 or RUTF.",
+   "Routine iron is withheld during initial stabilisation because free iron can worsen infection.",
+   "Vitamin A is given on day 1, day 2, and day 14 to children with eye signs or measles."
+  ],
+  "mnemonics": [
+   {
+    "n": "IMCI danger signs",
+    "t": "Inability to drink or breastfeed, vomiting everything, convulsions, lethargy or unconsciousness—signs that need urgent referral."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "How do you classify acute malnutrition?",
+    "a": "Acute malnutrition is recent wasting. Moderate acute malnutrition is weight-for-height Z score between minus 2 and minus 3. Severe acute malnutrition is weight-for-height Z score below minus 3, MUAC below 11.5 cm, or bilateral pitting oedema.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What distinguishes marasmus from kwashiorkor?",
+    "a": "Marasmus is severe wasting without oedema. Kwashiorkor is characterised by bilateral pitting oedema, often with apathy, skin changes and hair changes.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What are the danger signs requiring urgent care?",
+    "a": "Lethargy or unconsciousness, convulsions, severe respiratory distress, shock, persistent vomiting, and inability to drink or breastfeed.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why is ReSoMal preferred over standard oral rehydration solution?",
+    "a": "ReSoMal has lower sodium and higher potassium, better matching the electrolyte losses and reduced sodium handling capacity of children with severe acute malnutrition.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "When are IV antibiotics indicated?",
+    "a": "IV antibiotics are indicated for shock, severe pneumonia, or any complication requiring inpatient care where oral treatment is not reliable.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What complications should you monitor?",
+    "a": "Hypoglycaemia, hypothermia, dehydration, electrolyte imbalance, heart failure, severe infection, and refeeding complications.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How do you assess severity on examination?",
+    "a": "Check weight-for-height or MUAC, look for bilateral pitting oedema, assess appetite, and identify danger signs such as lethargy, shock or respiratory distress.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why is routine iron avoided in the initial phase?",
+    "a": "Iron can promote bacterial growth and worsen infection during the unstable phase, so it is withheld until the child is recovering and eating well.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What is the immediate management priority in a hypoglycaemic and hypothermic child with SAM?",
+    "a": "Warm the child and give 10% glucose orally or intravenously while checking blood glucose; treat hypoglycaemia before feeding.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What are the underlying causes of malnutrition?",
+    "a": "Household food insecurity, inadequate maternal and child care, poor access to health services, and unhealthy environment including unsafe water and poor sanitation.",
+    "past": true
+   },
+   {
+    "q": "What are the immediate causes of malnutrition?",
+    "a": "Inadequate dietary intake and disease, especially diarrhoea, measles and respiratory infections, which reduce intake and increase nutrient losses.",
+    "past": true
+   },
+   {
+    "q": "How do you tell chronic malnutrition from acute malnutrition?",
+    "a": "Chronic malnutrition is long-term growth failure shown by low height-for-age. Acute malnutrition is recent weight loss shown by low weight-for-height or wasting.",
+    "past": true
+   },
+   {
+    "q": "Which statement about SAM management is correct?",
+    "a": "Management follows stabilisation, rehabilitation and follow-up, starting with F-75, treating infection, correcting hypoglycaemia and hypothermia, and avoiding routine iron initially.",
+    "past": true
+   },
+   {
+    "q": "What are causes of chronic diarrhoea in malnutrition?",
+    "a": "Persistent diarrhoea, intestinal malabsorption, HIV enteropathy, tuberculosis, and parasitic infections such as giardiasis.",
+    "past": true
+   },
+   {
+    "q": "What is the correct diagnostic criterion for SAM in children 6–59 months?",
+    "a": "Weight-for-height Z score below minus 3, MUAC below 11.5 cm, or bilateral pitting oedema.",
+    "past": true
+   },
+   {
+    "q": "How do you manage a child with SAM and anorexia?",
+    "a": "Admit for inpatient care, treat infection, correct hypoglycaemia and hypothermia, start F-75 feeds, and monitor closely because poor appetite predicts mortality."
+   },
+   {
+    "q": "What is the role of ready-to-use therapeutic food?",
+    "a": "RUTF is used for rehabilitation of children with SAM who have appetite and no medical complications, allowing outpatient treatment."
+   },
+   {
+    "q": "When should vitamin A be given?",
+    "a": "Give vitamin A on day 1, day 2 and day 14 to children with eye signs, measles or severe malnutrition."
+   },
+   {
+    "q": "What follow-up is needed after discharge?",
+    "a": "Weekly weight and MUAC checks, continued feeding support, immunisation, deworming where indicated, and monitoring for growth faltering."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 14-month-old child has weight-for-height Z score -3.8 and bilateral pitting oedema. What is the classification?",
+    "o": [
+     "Moderate acute malnutrition",
+     "No malnutrition",
+     "Chronic malnutrition only",
+     "Severe acute malnutrition"
+    ],
+    "a": 3,
+    "e": "Weight-for-height below -3 Z score or bilateral pitting oedema defines severe acute malnutrition.",
+    "past": true
+   },
+   {
+    "q": "A child with severe acute malnutrition has diarrhoea and some dehydration. Which rehydration fluid is preferred?",
+    "o": [
+     "Standard oral rehydration solution",
+     "Plain water",
+     "ReSoMal",
+     "Intravenous normal saline as first line"
+    ],
+    "a": 2,
+    "e": "ReSoMal has lower sodium and higher potassium, safer for children with severe acute malnutrition.",
+    "past": true
+   },
+   {
+    "q": "A 2-year-old with severe acute malnutrition is lethargic, cold and sweating. Capillary blood glucose is 2.4 mmol/L. What is the immediate priority?",
+    "o": [
+     "Start feeding immediately",
+     "Give broad-spectrum IV antibiotics",
+     "Treat hypoglycaemia before feeding",
+     "Wait for laboratory confirmation"
+    ],
+    "a": 2,
+    "e": "Hypoglycaemia can be fatal and must be corrected before oral feeds or other management steps.",
+    "past": true
+   },
+   {
+    "q": "Which finding indicates severe wasting in a child aged 6 months to 5 years?",
+    "o": [
+     "MUAC 12.5 cm",
+     "Height-for-age below -3",
+     "Weight-for-age below -2",
+     "MUAC under 11.5 cm"
+    ],
+    "a": 3,
+    "e": "MUAC below 11.5 cm or bilateral pitting oedema identifies severe wasting.",
+    "past": true
+   },
+   {
+    "q": "A child with severe acute malnutrition has fever and lethargy but no obvious focus of infection. What should be done?",
+    "o": [
+     "Start routine broad-spectrum IV antibiotics",
+     "Observe for 24 hours",
+     "Give only antimalarials",
+     "Withhold antibiotics until culture results"
+    ],
+    "a": 0,
+    "e": "Signs of infection may be hidden in severe acute malnutrition, so early broad-spectrum IV antibiotics are indicated.",
+    "past": true
+   },
+   {
+    "q": "Why is routine iron avoided during the initial phase of managing severe acute malnutrition?",
+    "o": [
+     "It causes constipation",
+     "It may worsen infection and is unnecessary until recovery begins",
+     "It is not absorbed at all",
+     "It causes hypoglycaemia"
+    ],
+    "a": 1,
+    "e": "Iron can promote bacterial growth and oxidative stress; supplementation starts after the child improves.",
+    "past": true
+   },
+   {
+    "q": "A child with severe acute malnutrition develops chronic diarrhoea. Which is NOT a typical underlying cause?",
+    "o": [
+     "Excess vitamin A supplementation",
+     "Cow's milk protein intolerance",
+     "Lactose intolerance",
+     "Persistent intestinal infection"
+    ],
+    "a": 0,
+    "e": "Chronic diarrhoea in malnutrition is usually from infection, lactose intolerance or dietary intolerance, not excess vitamin A.",
+    "past": true
+   },
+   {
+    "q": "Which anthropometric index best reflects chronic malnutrition?",
+    "o": [
+     "Weight-for-height",
+     "Height-for-age",
+     "MUAC",
+     "Weight-for-age"
+    ],
+    "a": 1,
+    "e": "Low height-for-age indicates long-term growth failure or stunting."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 16-month-old child brought to a rural hospital has visible severe wasting, bilateral pitting oedema, apathy, and a temperature of 35.2 °C. The mother reports poor feeding for two weeks and two episodes of diarrhoea.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and severity?",
+      "a": "Severe acute malnutrition with kwashiorkor, indicated by severe wasting and bilateral pitting oedema."
+     },
+     {
+      "q": "What is the immediate management priority?",
+      "a": "Assess and treat hypoglycaemia and hypothermia before starting feeds or antibiotics."
+     },
+     {
+      "q": "Which rehydration solution should be used if the child has diarrhoea with dehydration?",
+      "a": "ReSoMal, because standard oral rehydration solution has too much sodium for severe acute malnutrition."
+     }
+    ]
+   },
+   {
+    "v": "A 24-month-old child in an urban slum has weight-for-height Z score -2.5, no oedema, MUAC 12.0 cm, and a history of recurrent diarrhoea. The child is alert and feeding poorly.",
+    "qs": [
+     {
+      "q": "How would you classify this child's acute malnutrition?",
+      "a": "Moderate acute malnutrition, because weight-for-height Z score is between -2 and -3 without oedema."
+     },
+     {
+      "q": "What is an important part of management besides nutritional rehabilitation?",
+      "a": "Treat and prevent infections, including immunisation status review, deworming where indicated, and management of diarrhoea."
+     },
+     {
+      "q": "What should be avoided in the initial feeding phase?",
+      "a": "Routine iron supplementation and high-protein or high-sodium feeds until the child is recovering."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing moderate acute malnutrition with severe acute malnutrition by forgetting that Z score below -3 or oedema defines severe disease.",
+   "Using standard oral rehydration solution instead of ReSoMal in a child with severe acute malnutrition and dehydration.",
+   "Starting routine iron supplementation during the initial stabilisation phase of severe acute malnutrition management.",
+   "Missing hidden infection because severe acute malnutrition can blunt fever and other typical signs.",
+   "Assuming a well-looking child with wasting does not need urgent assessment for hypoglycaemia or hypothermia.",
+   "Using height-for-age to diagnose acute malnutrition instead of weight-for-height or MUAC.",
+   "Delaying antibiotics in a severely malnourished child with lethargy or fever while waiting for culture results.",
+   "Giving ordinary feeds immediately to a child in shock or with severe hypoglycaemia without stabilisation first."
+  ],
+  "exam": [
+   "How do you classify acute malnutrition? — Acute malnutrition is recent wasting. Moderate acute malnutrition is weight-for-height Z score between minus 2 and minus 3. Severe acute malnutrition is weight-for-height Z score below minus 3, MUAC below 11.5 cm, or bilateral pitting oedema.",
+   "What distinguishes marasmus from kwashiorkor? — Marasmus is severe wasting without oedema. Kwashiorkor is characterised by bilateral pitting oedema, often with apathy, skin changes and hair changes.",
+   "What are the danger signs requiring urgent care? — Lethargy or unconsciousness, convulsions, severe respiratory distress, shock, persistent vomiting, and inability to drink or breastfeed.",
+   "Why is ReSoMal preferred over standard oral rehydration solution? — ReSoMal has lower sodium and higher potassium, better matching the electrolyte losses and reduced sodium handling capacity of children with severe acute malnutrition.",
+   "When are IV antibiotics indicated? — IV antibiotics are indicated for shock, severe pneumonia, or any complication requiring inpatient care where oral treatment is not reliable.",
+   "What complications should you monitor? — Hypoglycaemia, hypothermia, dehydration, electrolyte imbalance, heart failure, severe infection, and refeeding complications.",
+   "How do you assess severity on examination? — Check weight-for-height or MUAC, look for bilateral pitting oedema, assess appetite, and identify danger signs such as lethargy, shock or respiratory distress.",
+   "Why is routine iron avoided in the initial phase? — Iron can promote bacterial growth and worsen infection during the unstable phase, so it is withheld until the child is recovering and eating well.",
+   "What is the immediate management priority in a hypoglycaemic and hypothermic child with SAM? — Warm the child and give 10% glucose orally or intravenously while checking blood glucose; treat hypoglycaemia before feeding.",
+   "What are the underlying causes of malnutrition? — Household food insecurity, inadequate maternal and child care, poor access to health services, and unhealthy environment including unsafe water and poor sanitation.",
+   "What are the immediate causes of malnutrition? — Inadequate dietary intake and disease, especially diarrhoea, measles and respiratory infections, which reduce intake and increase nutrient losses.",
+   "How do you tell chronic malnutrition from acute malnutrition? — Chronic malnutrition is long-term growth failure shown by low height-for-age. Acute malnutrition is recent weight loss shown by low weight-for-height or wasting.",
+   "Which statement about SAM management is correct? — Management follows stabilisation, rehabilitation and follow-up, starting with F-75, treating infection, correcting hypoglycaemia and hypothermia, and avoiding routine iron initially.",
+   "What are causes of chronic diarrhoea in malnutrition? — Persistent diarrhoea, intestinal malabsorption, HIV enteropathy, tuberculosis, and parasitic infections such as giardiasis."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-30",
+  "checked": "2026-12-30"
+ }
 }
