@@ -23,3 +23,6 @@ jobs:
         with:
           node-version: 20
       - run: node scripts/indexnow.mjs ${{ inputs.all && '--all' || '' }}
+      - name: Tell Google about new pages
+        if: always()
+        run: node scripts/google-notify.mjs
