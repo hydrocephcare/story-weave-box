@@ -519,5 +519,434 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A focused bedside assessment is essential before ordering investigations. In low-resource settings, a careful history and examination can differentiate thrombosis from other causes of limb swelling and guide safe use of limited diagnostic tools.",
+    "b": [
+     "Ask about recent immobility (long travel, bed rest, paralysis), surgery, trauma, or hospitalization in the last 3 months; look for cancer history, current oestrogen use (pills, implants), and pregnancy or postpartum status.",
+     "Characterise the swelling: unilateral or bilateral? painful or painless? develop acutely or gradually? assess for varicose veins or previous DVT.",
+     "Systemic symptoms: fever, weight loss, or night sweats suggest malignancy or infection (e.g. tuberculosis, HIV-associated hypercoagulability).",
+     "Examination: inspect for unilateral limb swelling, visible veins, skin redness or discoloration; compare both legs.",
+     "Homans' sign (pain on passive dorsiflexion of the foot) is unreliable and should not be used to rule out DVT; a positive sign suggests deep vein involvement but has poor sensitivity.",
+     "Check for collateral circulation: examine for superficial varices or dilated superficial veins above the clot, which suggest chronic obstruction.",
+     "Look for signs of embolism: sudden dyspnoea, pleuritic chest pain, or hemoptysis suggest pulmonary embolism; check JVP for right heart strain.",
+     "Bedside test limitation: No bedside exam or D-dimer alone can confirm or exclude DVT/PE in a low-pretest-probability setting; imaging is required for diagnosis."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Investigations confirm the diagnosis, assess severity, and identify the underlying cause. In East African and low-resource hospitals, availability of tests varies; algorithms must adapt to what is accessible.",
+    "t": [
+     {
+      "a": "Duplex ultrasound (leg)",
+      "b": "Confirms presence and location of clot; shows compressibility of veins and flow (or absence of flow). A non-compressible femoral or popliteal vein is diagnostic of DVT."
+     },
+     {
+      "a": "D-dimer (latex agglutination or ELISA)",
+      "b": "A negative result effectively rules out acute DVT/PE in outpatients with low or moderate pre-test probability. A positive result is non-specific; it can be raised by infection, inflammation, cancer, recent surgery, or pregnancy."
+     },
+     {
+      "a": "CT Pulmonary Angiography (CTPA)",
+      "b": "Shows filling defects (clots) within the pulmonary arteries. Filling defects segmental or larger are diagnostic of PE. Subsegmental clots are difficult to interpret and may represent artefacts."
+     },
+     {
+      "a": "V/Q scan (Ventilation/Perfusion)",
+      "b": "Used when CTPA is unavailable or contraindicated (e.g. renal failure, contrast allergy). A high-probability scan shows mismatched perfusion defects; low-probability or normal scans require clinical correlation."
+     },
+     {
+      "a": "Compression ultrasound (bedside)",
+      "b": "A quick alternative when duplex is unavailable; non-compressibility of the vein at two levels confirms DVT, but it cannot assess clot extent or distal extension."
+     },
+     {
+      "a": "Arterial Doppler ultrasound",
+      "b": "Assesses arterial patency in acute limb ischemia; absence of distal pulses with monophasic Doppler signals suggests arterial occlusion."
+     },
+     {
+      "a": "Laborical clotting screen (aPTT, PT, fibrinogen)",
+      "b": "Monitors heparin effect (aPTT) or warfarin effect (PT/INR). Prolonged ratios indicate adequate anticoagulation; normal ratios may indicate under-dosing or assay interference."
+     },
+     {
+      "a": "Antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti-beta2-GPI)",
+      "b": "Detect hypercoagulable state. Lupus anticoagulant prolongs aPTT but is associated with thrombosis (paradoxical). Confirmation requires repeat testing after 12 weeks."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Diagnosis relies on objective evidence of clot plus assessment of clinical severity. Staging guides intensity of treatment and risk of recurrence.",
+    "b": [
+     "Clinical diagnosis of DVT: objective compression ultrasound showing non-compressible vein, or proximal DVT on venography/CT.",
+     "Clinical diagnosis of PE: acute onset dyspnoea, pleuritic chest pain, or haemoptysis plus objective evidence of clot on CTPA, V/Q scan, or pulmonary angiography.",
+     "Wells Score for DVT: assign 1 point for active cancer, paralysis, recent bed rest, localized tenderness, calf swelling >3cm, pitting edema, collateral superficial veins; score 0-1 = low, 2 = moderate, 3+ = high probability. Two-level strategy: if unlikely (score 0-1), do D-dimer; if likely, do ultrasound.",
+     "Wells Score for PE: assign 1.5 for HR >100, 3 for DVT signs, 1.5 for hemoptysis, 1 for malignancy, 1 for surgery within 4 weeks, 1 for immobility; 2-level strategy: if PE unlikely (score <4), do D-dimer; if likely, do CTPA.",
+     "Severity stratification for PE: use ESC (European Society of Cardiology) guidelines: high-risk (hemodynamic instability, shock, cardiac arrest); intermediate-high (RV dysfunction + troponin elevation); intermediate-low (RV dysfunction without troponin elevation); low-risk (no RV dysfunction, no troponin elevation).",
+     "Staging of arterial thrombosis: acute limb ischemia (Katz classification: Class I: viable limb with pulse; Class II: viable limb without pulse; Class III: non-viable limb with sensory/motor loss; Class IV: gangrene).",
+     "Bedside severity sign: presence of hypotension, altered mental state, or acute respiratory distress in a patient with suspected PE mandates immediate high-risk classification and consideration of thrombolysis or embolectomy if available."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Many conditions mimic thrombosis, and misdiagnosis leads to unnecessary anticoagulation or missed treatable disease. A structured differential is essential.",
+    "t": [
+     {
+      "a": "Cellulitis / erysipelas",
+      "b": "Unilateral painful, hot, red leg with skin changes; usually has fever and responds to antibiotics; ultrasound shows skin thickening, not non-compressible vein."
+     },
+     {
+      "a": "Baker's cyst",
+      "b": "Swelling behind the knee, often in context of knee arthritis; transillumination may be positive; ultrasound shows an anechoic (fluid-filled) cyst, not a solid clot."
+     },
+     {
+      "a": "Lymphedema",
+      "b": "Chronic swelling, usually bilateral or history of cancer/surgery; pitting initially, then non-pitting; ultrasound shows dilated lymphatics, not venous thrombosis."
+     },
+     {
+      "a": "Popliteal cyst (Ganglion)",
+      "b": "Soft, fluctuant mass in popliteal fossa; transillumination positive; distinct from thrombus which is non-compressible and associated with DVT signs."
+     },
+     {
+      "a": "Muscle strain / calf tear",
+      "b": "Acute onset pain after exercise; tenderness to palpation of muscle belly; no venous swelling or Doppler changes."
+     },
+     {
+      "a": "Erythromelalgia",
+      "b": "Burning pain, redness, and warmth of extremities; often bilateral and triggered by heat or exercise; no clot on imaging; may be primary (genetic) or secondary to myeloproliferative disorders."
+     },
+     {
+      "a": "Lipodermatosclerosis",
+      "b": "Chronic venous insufficiency change: brownish skin, induration, atrophic changes above ankle; history of recurrent DVT; ultrasound shows venous reflux, not acute clot."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Treatment of thrombosis follows a structured sequence aimed at stopping clot extension, preventing embolism, and reducing recurrence. In low-resource settings, accessibility of agents and monitoring capacity guide choices.",
+    "b": [
+     "First things first: Assess airway, breathing, and circulation. If the patient has massive pulmonary embolism with haemodynamic instability, consider emergency reperfusion (thrombolysis or embolectomy) if available; otherwise, stabilise and transfer.",
+     "Definitive treatment: Initiate anticoagulation as soon as possible. For most venous thromboembolism (VTE), start with an injectable parenteral agent (unfractionated heparin or low-molecular-weight heparin) while transitioning to an oral agent. For arterial thrombosis (e.g., myocardial infarction, stroke), antiplatelet therapy is added or substituted.",
+     "Monitoring: Check clinical response (reduction of swelling, resolution of pain). If on unfractionated heparin, monitor activated partial thromboplastin time (aPTT) to keep it within 1.5–2.5 times the control ratio. If on warfarin, monitor prothrombin time/international normalised ratio (PT/INR) aiming for 2.0–3.0 for VTE treatment.",
+     "When to escalate or refer: Escalate if anticoagulation fails (clot extension or new embolism despite therapy), if bleeding occurs, or if the patient develops post-thrombotic syndrome symptoms. Refer to a higher facility for catheter-directed thrombolysis, inferior vena cava filter insertion, or chronic thromboembolic pulmonary hypertension workup."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Antithrombotic drugs target different steps of haemostasis. Choosing the right agent depends on the clot type, organ involvement, renal function, and bleeding risk.",
+    "b": [
+     "Unfractionated heparin (UFH): Acts by enhancing antithrombin III to inhibit thrombin and factor Xa. Given intravenously; effect is rapid but short-lived. Monitor with aPTT. Avoid in severe hepatic failure as clearance is impaired.",
+     "Low-molecular-weight heparin (LMWH): Also enhances antithrombin III but has greater anti-factor Xa activity. Given subcutaneously once or twice daily; fixed dosing based on weight, no routine aPTT monitoring needed (anti-Xa levels only in renal failure or obesity). Contraindicated in severe renal failure (CrCl < 30 mL/min) without dose adjustment.",
+     "Vitamin K antagonists (e.g., warfarin): Inhibit synthesis of vitamin K‑dependent factors (II, VII, IX, X). Oral therapy with slow onset; requires bridging with UFH/LMWH until INR is therapeutic. Major interaction: many foods (especially leafy greens) and drugs affect INR. Monitor INR every 1–4 weeks initially.",
+     "Direct oral anticoagulants (DOACs/apixaban, rivaroxaban, dabigatran): Directly inhibit thrombin or factor Xa. Oral, rapid onset, no routine monitoring needed for most patients. Avoid in severe renal failure (dose reduction required) and in active major bleeding. Switching between DOACs or from warfarin requires careful overlap planning.",
+     "Antiplatelet agents (aspirin, clopidogrel, ticagrelor): Inhibit platelet aggregation. Used for arterial thrombosis (coronary, cerebral). Aspirin irreversibly inhibits cyclo‑oxygenase-1. Clopidogrel and ticagrelor block P2Y12 receptors. Increase bleeding risk; avoid in active peptic ulcer disease without gastroprotection."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Thrombosis complications arise from clot organisation, embolisation, or treatment-related bleeding. Early recognition and escalation improve survival and reduce long-term disability.",
+    "b": [
+     "Post-thrombotic syndrome (PTS): Chronic complication of proximal VTE causing leg pain, swelling, and skin changes due to venous valve damage. Prevention involves early mobilisation and graduated compression stockings.",
+     "Pulmonary embolism (PE): Embolus from deep vein thrombosis lodges in pulmonary arteries. Massive PE causes right heart strain, hypotension, and cardiac arrest. Submassive PE shows right ventricular dysfunction on echo/CT. Escalate to ICU for hemodynamic monitoring and consider thrombolysis if bleeding risk allows.",
+     "Major bleeding: Life-threatening complication of anticoagulation. Signs include gastrointestinal haematuria, intracranial haemorrhage, or retroperitoneal bleed. If bleeding occurs, stop the anticoagulant immediately; give specific reversal agents (vitamin K, prothrombin complex concentrate for warfarin; andexanet alfa or activated PCC for DOACs; protamine sulphate for UFH overd",
+     "Catheter-related thrombosis: Clots forming around central venous lines. Risk factors include prolonged line duration, large bore catheters, and hypercoagulability. Escalate if line is needed for ongoing therapy—consider catheter removal and anticoagulation.",
+     "Recurrence: Risk of repeat clot is highest in the first 6–12 months after a first unprovoked VTE. Long-term secondary prophylaxis may be needed for patients with persistent risk factors (cancer, inherited thrombophilia)."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient comorbidities and external factors modify both the risk of thrombosis and the safety of treatment. Awareness of these is essential for safe management in district hospitals.",
+    "b": [
+     "HIV infection: HIV itself and some antiretroviral therapies (especially protease inhibitors) increase coagulation risk. Manage VTE similarly but review all drugs for interactions (e.g., some DOACs have significant CYP3A4/P-gp interactions with ART).",
+     "Tuberculosis (TB): Active TB and its treatment (especially thalidomide, lenalidomide for complications) are strongly pro-thrombotic. Exclude TB in unexplained thrombosis; treat TB first if present.",
+     "Malnutrition and dehydration: Common in ward settings; hemoconcentration from dehydration raises clot risk. Correct fluid deficit before starting anticoagulation if possible; encourage oral intake.",
+     "Pregnancy: A hypercoagulable state especially in the third trimester and postpartum 6 weeks. Use LMWH (not warfarin due to teratogenicity and placental crossing) for treatment and prophylaxis. Delivery does not immediately remove risk—continue prophylaxis per protocol.",
+     "Diabetes mellitus: Accelerates atherosclerosis and endothelial damage, increasing arterial thrombosis risk. Optimise glycaemic control; be cautious with antiplatelet therapy if renal function is impaired (increased bleed risk).",
+     "Drugs and herbal remedies: Oral contraceptives and hormone replacement therapy raise VTE risk—review necessity. Some herbal supplements (e.g., ginseng, garlic, ginkgo) have antiplatelet effects and may increase bleed risk when combined with anticoagulants.",
+     "Alcohol: Chronic excess impairs liver synthesis of clotting factors and platelets, potentially causing a bleeding diathesis, but acute intoxication can increase clot risk via dehydration and stasis.",
+     "Kidney or liver failure: Severe renal failure (CrCl < 30 mL/min) limits LMWH and DOAC clearance—prefer UFH (reversible) or dose-adjusted DOACs. Severe liver failure reduces synthesis of natural anticoagulants (protein C/S) and clotting factors—anticoagulation bleeding risk is very high; use cautiously and monitor closely.",
+     "Age extremes: Elderly patients have thinner vessels, higher bleed risk, and often multiple comorbidities—start with lower anticoagulant doses, prefer UFH in acute setting for easy reversibility. Very young children: dosing and drug choices differ; consult paediatric guidelines."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Thrombosis management must be individualised for groups with unique physiological or epidemiological profiles. Recommendations below reflect WHO and regional adaptation where possible.",
+    "b": [
+     "Children: Thrombosis is less common but rising with central lines and congenital heart disease. Use weight-based LMWH or UFH dosing. Vitamin K antagonist use is rare and requires specialist input. Always rule out underlying malignancy or genetic thrombophilia.",
+     "Pregnancy: As above, LMWH is the anticoagulant of choice throughout pregnancy and postpartum. Warfarin is contraindicated (teratogenic, fetal bleeding). Low-dose aspirin may be added for antiphospholipid syndrome with prior recurrent loss, under specialist care.",
+     "Elderly (>65 years): Higher baseline bleed risk; use the lowest effective anticoagulant dose. Prefer UFH in hospital for rapid reversibility. Assess fall risk and gastroprotection (proton pump inhibitor) if on long-term therapy. Monitor INR more frequently if on warfarin.",
+     "People with HIV: Increased thrombotic risk from virus and treatment. Screen for antiphospholipid antibodies if unexplained clots. Drug interactions between antiretrovirals and DOACs/warfarin are common—review regimens. LMWH is often preferred in resource-limited settings due to fewer interactions.",
+     "Low-resource settings: Where DOACs are unavailable or unaffordable, LMWH (if refrigeration possible) or UFH (if monitoring capacity exists) are the mainstays. Warfarin is cheap and available but requires reliable INR monitoring, which is often lacking—where INR services are absent, LMWH bridged with clinical follow-up is safer. Graduated compression stockings and early mobilisa"
+    ]
+   }
+  ],
+  "facts": [
+   "Arterial thrombus: predominantly platelets, rich in fibrin, occludes arteries.",
+   "Venous thrombus: predominantly red blood cells and fibrin, occludes veins.",
+   "DVT prophylaxis: recommended for all hospitalized medical and surgical patients unless bleeding risk.",
+   "Warfarin monitoring: INR target 2.0–3.0; check INR 48–72h after start or dose change.",
+   "DOACs (apixaban, rivaroxaban): no routine monitoring required; dose adjust for renal impairment.",
+   "Heparin-induced thrombocytopenia (HIT): platelet count fall >50% after day 5 of heparin; risk of new thrombosis.",
+   "Thrombolysis contraindication: active internal bleeding or recent intracranial hemorrhage.",
+   "Sickle cell disease: increased risk of vaso-occlusive crisis and microthrombosis, especially in East Africa."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember standard initiation therapy."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 22-year-old female with SLE presents with recurrent miscarriages and deep vein thrombosis. Lab shows positive antiphospholipid antibodies. What pathophysiological mechanism is responsible?",
+    "a": "Antiphospholipid antibodies cause a hypercoagulable state by binding to phospholipids, increasing thrombosis risk and causing pregnancy complications.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 30-year-old woman with SLE has recurrent venous thrombosis and a false-positive syphilis test. Which laboratory finding is most likely responsible?",
+    "a": "Anticardiolipin antibodies or lupus anticoagulant interfere with syphilis testing (e.g., VDRL), causing false positivity.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 30-year-old woman with SLE has recurrent venous thrombosis and a false-positive syphilis test. Which antibody is most likely responsible?",
+    "a": "Anticardiolipin antibody (aCL) is the serological marker most commonly associated with false-positive syphilis tests in SLE.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 28-year-old woman with SLE and positive antiphospholipid antibodies but no prior thrombosis. What is the appropriate management regarding anticoagulation?",
+    "a": "No anticoagulation is required unless she has other risk factors; low-dose aspirin may be considered in some guidelines, but definitive anticoagulation is not indicated for asymptomatic APA.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 26-year-old woman with SLE presents with recurrent venous thrombosis and thrombocytopenia. Serology shows high titers of antiphospholipid antibodies. Which complication of SLE is best supported?",
+    "a": "Antiphospholipid syndrome (APS); the combination of thrombosis and thrombocytopenia with positive antibodies defines APS.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 30-year-old woman presents with sore throat, painful swollen neck, fever, rigors, haemoptysis and dyspnoea. Blood cultures grow Fusobacterium necrophorum, and CT shows jugular vein thrombosis with cavitating lung lesions. What is the most likely diagnosis?",
+    "a": "Lemierre's syndrome: acute pharyngitis complicated by septic thrombophlebitis of the internal jugular vein and septic pulmonary emboli.",
+    "hot": true
+   },
+   {
+    "q": "A 58-year-old man presents with crushing substernal chest pain at rest. Coronary angiography reveals a ruptured plaque with acute thrombosis, but the lesion caused only 40% stenosis before the event. Which feature best characterizes this plaque?",
+    "a": "The event was caused by plaque rupture with erosion, not significant luminal stenosis; thin-cap fibroatheroma is the pathological substrate.",
+    "hot": true
+   },
+   {
+    "q": "A 55-year-old woman receives unfractionated heparin infusion for DVT. Which test is most appropriate to monitor her anticoagulant effect?",
+    "a": "aPTT (activated partial thromboplastin time); target is 1.5–2.5 times the control value.",
+    "hot": true
+   },
+   {
+    "q": "A 35-year-old woman with heavy bleeding is started on tranexamic acid. She has a history of deep vein thrombosis. What is the most appropriate action?",
+    "a": "Tranexamic acid is an antifibrinolytic; it is relatively contraindicated in active thrombosis because it may worsen clot stability.",
+    "hot": true
+   },
+   {
+    "q": "A patient develops a platelet fall of over 50% on day 7 of heparin, with a new thrombosis. What is the management?",
+    "a": "Stop heparin immediately; investigate for HIT (heparin-induced thrombocytopenia). If confirmed, switch to a non-heparin anticoagulant (e.g., argatroban or fondaparinux).",
+    "hot": true
+   },
+   {
+    "q": "A 30-year-old male presents with a painful, swollen left calf after a long flight. Duplex ultrasound confirms DVT. Which is the most appropriate initial anticoagulant regimen?",
+    "a": "Low molecular weight heparin (e.g., enoxaparin) or a direct oral anticoagulant (DOAC) is preferred over unfractionated heparin for most outpatient DVT treatment.",
+    "hot": true
+   },
+   {
+    "q": "A 62-year-old man presents with sudden unilateral leg swelling and pain; duplex shows non-compressible femoral vein. After confirming DVT, which next step best reduces his 6-month recurrence risk?",
+    "a": "Discharge on a vitamin K antagonist (e.g., warfarin) or DOAC for at least 3 months, plus graduated compression stockings and assessment for provoking factors.",
+    "hot": true
+   },
+   {
+    "q": "Define Virchow's triad and give one example for each component relevant to a hospitalized East African patient.",
+    "a": "Virchow's triad: (1) Endothelial injury – e.g., IV catheter or malaria-induced vasculopathy; (2) Venous stasis – e.g., heart failure or prolonged bed rest; (3) Hypercoagulability – e.g., cancer, pregnancy, or sickle cell disease.",
+    "hot": true
+   },
+   {
+    "q": "A patient on warfarin develops a swollen, painful calf. INR is 1.8. What is the most likely cause and next step?",
+    "a": "Probable DVT with subtherapeutic INR; restart or increase warfarin dose and add bridging LMWH if high risk of PE.",
+    "hot": true
+   },
+   {
+    "q": "What is the Wells score used for, and how is the probability classified?",
+    "a": "Wells score estimates pre-test probability of DVT: score <2 = low probability; 2–6 = moderate; >6 = high. It guides whether to proceed directly to ultrasound or order a D-dimer first.",
+    "hot": true
+   },
+   {
+    "q": "A 45-year-old man with sudden onset unilateral leg swelling. Duplex ultrasound confirms iliofemoral DVT. What is the rationale for considering catheter-directed thrombolysis?",
+    "a": "Catheter-directed thrombolysis may be considered for massive iliofemoral DVT to improve acute patency and reduce post-thrombotic syndrome, but carries bleeding risk.",
+    "hot": true
+   },
+   {
+    "q": "Differentiate between an arterial thrombus and a venous thrombus based on composition and typical location.",
+    "a": "Arterial thrombus: predominantly platelets, forms at sites of atherosclerotic rupture (e.g., coronary, cerebral, lower limb arteries). Venous thrombus: predominantly fibrin and RBCs, forms in valve pockets of deep veins of the leg or pelvis.",
+    "hot": true
+   },
+   {
+    "q": "What is the most common site for a venous thrombus to originate, and why?",
+    "a": "The valve pockets of the deep veins of the lower leg; venous stasis and valve dysfunction promote platelet and fibrin deposition.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 35-year-old woman with DVT is started on warfarin. Which INR range is therapeutic?",
+    "o": [
+     "A. 1.0–1.5",
+     "B. 2.0–3.0",
+     "C. 3.0–4.0",
+     "D. 4.0–5.0"
+    ],
+    "a": 1,
+    "e": "Warfarin therapeutic INR is 2.0–3.0 for treatment of VTE."
+   },
+   {
+    "q": "A patient on unfractionated heparin develops a platelet count drop of 60% on day 7 with a new clot. What is the most likely diagnosis?",
+    "o": [
+     "A. Iron deficiency anemia",
+     "B. Heparin-induced thrombocytopenia (HIT)",
+     "C. Disseminated intravascular coagulation",
+     "D. Vitamin K deficiency"
+    ],
+    "a": 1,
+    "e": "HIT typically presents with a >50% platelet count fall after day 5 of heparin exposure and new thrombosis."
+   },
+   {
+    "q": "A 28-year-old woman with SLE and antiphospholipid antibodies is found to be pregnant. What is the recommended antenatal management?",
+    "o": [
+     "A. No anticoagulation needed",
+     "B. Low-dose aspirin and/or heparin",
+     "C. Oral warfarin throughout pregnancy",
+     "D. Immediate termination of pregnancy"
+    ],
+    "a": 1,
+    "e": "Warfarin is teratogenic; low-dose aspirin and/or subcutaneous heparin are used in pregnancy with APS."
+   },
+   {
+    "q": "A 58-year-old man presents with acute onset unilateral leg swelling and pain. Duplex ultrasound confirms extensive iliofemoral DVT. Which intervention is most appropriate to reduce post-thrombotic syndrome?",
+    "o": [
+     "A. Compression stockings alone",
+     "B. Systemic thrombolysis",
+     "C. Catheter-directed thrombolysis or mechanical thrombectomy",
+     "D. Bed rest alone"
+    ],
+    "a": 2,
+    "e": "Catheter-directed thrombolysis or mechanical thrombectomy can rapidly remove clot and reduce post-thrombotic syndrome in iliofemoral DVT."
+   },
+   {
+    "q": "A 62-year-old man with atrial fibrillation and a previous GI bleed is started on anticoagulation. Which factor predicts highest bleeding risk?",
+    "o": [
+     "A. Age over 60",
+     "B. History of GI bleed",
+     "C. Uncontrolled hypertension",
+     "D. Renal failure"
+    ],
+    "a": 2,
+    "e": "Uncontrolled hypertension is a major modifiable risk factor for major bleeding on anticoagulants."
+   },
+   {
+    "q": "A patient with suspected pulmonary embolism undergoes CT pulmonary angiography. What is the key finding?",
+    "o": [
+     "A. Ground-glass opacities",
+     "B. Peripheral wedge-shaped infarct",
+     "C. filling defect in pulmonary artery",
+     "D. Pleural effusion"
+    ],
+    "a": 2,
+    "e": "CTPA directly visualises an intraluminal filling defect (clot) within the pulmonary arterial tree."
+   },
+   {
+    "q": "A 26-year-old woman with heavy menstrual bleeding is started on tranexamic acid. She has a history of DVT. What is the most appropriate action?",
+    "o": [
+     "A. Continue tranexamic acid without restriction",
+     "B. Avoid tranexamic acid due to thrombosis risk",
+     "C. Use only if INR is therapeutic",
+     "D. Combine with oral contraceptive pill"
+    ],
+    "a": 1,
+    "e": "Tranexamic acid is an antifibrinolytic; it is relatively contraindicated in patients with active thrombosis or high thrombotic risk."
+   },
+   {
+    "q": "A 30-year-old male returns from a 12-hour flight with a painful, swollen calf. Duplex confirms DVT. What is the first-line pharmacological prophylaxis?",
+    "o": [
+     "A. Warfarin",
+     "B. Unfractionated heparin infusion",
+     "C. Low molecular weight heparin (e.g. enoxaparin)",
+     "D. Aspirin"
+    ],
+    "a": 2,
+    "e": "Low molecular weight heparin is the first-line for acute DVT treatment and prophylaxis in medical patients."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 22-year-old female with known systemic lupus erythematosus presents with a 3-week history of recurrent deep vein thrombosis in her left leg. She reports two first-trimester miscarriages. Laboratory investigations show positive anticardiolipin antibodies and lupus anticoagulant.",
+    "qs": [
+     {
+      "q": "What is the most likely underlying pathophysiological mechanism for her recurrent thrombosis?",
+      "a": "She has antiphospholipid syndrome (APS), an acquired hypercoagulable state caused by antiphospholipid antibodies that increase thrombosis risk and can cause pregnancy morbidity."
+     },
+     {
+      "q": "Which antenatal anticoagulation regimen is safest for her future pregnancies?",
+      "a": "Low-dose aspirin and/or subcutaneous unfractionated heparin or low molecular weight heparin are safe; warfarin is teratogenic and avoided in pregnancy."
+     },
+     {
+      "q": "In addition to anticoagulation, what other investigation or measure would you advise?",
+      "a": "Screen for other autoimmune features; ensure blood pressure and renal function are well controlled, as hypertension and nephropathy increase thrombotic risk in SLE."
+     }
+    ]
+   },
+   {
+    "v": "A 68-year-old male with a 2-pack-year smoking history and hypertension presents with sudden onset severe central chest pain radiating to the back. ECG shows ST-segment elevation in leads V1–V4. Emergency coronary angiography reveals a thrombotic occlusion of the left anterior descending artery with only 30% underlying stenosis.",
+    "qs": [
+     {
+      "q": "What is the most likely mechanism for his myocardial infarction given the angiographic findings?",
+      "a": "The plaque ruptured eroding into the vessel wall, triggering acute platelet-rich thrombus formation despite minimal luminal narrowing."
+     },
+     {
+      "q": "Which feature of the thrombus is predominantly responsible for arterial occlusion in this setting?",
+      "a": "The thrombus is predominantly platelet-rich, formed rapidly after exposure of subendothelial collagen and tissue factor from the ruptured plaque."
+     },
+     {
+      "q": "What is the immediate management to restore coronary flow?",
+      "a": "Primary percutaneous coronary intervention (PCI) with stenting to recanalise the artery and prevent re-occlusion."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming warfarin INR target is 1.0–1.5 (treatment target is 2.0–3.0).",
+   "Using aspirin alone for proximal DVT treatment (LMWH or DOACs are required).",
+   "Stopping anticoagulation abruptly without bridging in mechanical heart valves.",
+   "Mistaking heparin-induced thrombocytopenia for simple heparin allergy.",
+   "Prescribing oral contraceptives in a woman with active DVT without anticoagulation cover.",
+   "Giving thrombolysis in a patient with recent intracranial hemorrhage (absolute contraindication).",
+   "Ignoring travel-related stasis as a risk factor for DVT in long-haul flights.",
+   "Using tranexamic acid in a patient with active venous thrombosis without caution."
+  ],
+  "exam": [
+   "A 22-year-old female with SLE presents with recurrent miscarriages and deep vein thrombosis. Lab shows positive antiphospholipid antibodies. What pathophysiological mechanism is responsible? — Antiphospholipid antibodies cause a hypercoagulable state by binding to phospholipids, increasing thrombosis risk and causing pregnancy complications.",
+   "A 30-year-old woman with SLE has recurrent venous thrombosis and a false-positive syphilis test. Which laboratory finding is most likely responsible? — Anticardiolipin antibodies or lupus anticoagulant interfere with syphilis testing (e.g., VDRL), causing false positivity.",
+   "A 30-year-old woman with SLE has recurrent venous thrombosis and a false-positive syphilis test. Which antibody is most likely responsible? — Anticardiolipin antibody (aCL) is the serological marker most commonly associated with false-positive syphilis tests in SLE.",
+   "A 28-year-old woman with SLE and positive antiphospholipid antibodies but no prior thrombosis. What is the appropriate management regarding anticoagulation? — No anticoagulation is required unless she has other risk factors; low-dose aspirin may be considered in some guidelines, but definitive anticoagulation is not indicated for asymptomatic APA.",
+   "A 26-year-old woman with SLE presents with recurrent venous thrombosis and thrombocytopenia. Serology shows high titers of antiphospholipid antibodies. Which complication of SLE is best supported? — Antiphospholipid syndrome (APS); the combination of thrombosis and thrombocytopenia with positive antibodies defines APS.",
+   "A 30-year-old woman presents with sore throat, painful swollen neck, fever, rigors, haemoptysis and dyspnoea. Blood cultures grow Fusobacterium necrophorum, and CT shows jugular vein thrombosis with cavitating lung lesions. What is the most likely diagnosis? — Lemierre's syndrome: acute pharyngitis complicated by septic thrombophlebitis of the internal jugular vein and septic pulmonary emboli.",
+   "A 58-year-old man presents with crushing substernal chest pain at rest. Coronary angiography reveals a ruptured plaque with acute thrombosis, but the lesion caused only 40% stenosis before the event. Which feature best characterizes this plaque? — The event was caused by plaque rupture with erosion, not significant luminal stenosis; thin-cap fibroatheroma is the pathological substrate.",
+   "A 55-year-old woman receives unfractionated heparin infusion for DVT. Which test is most appropriate to monitor her anticoagulant effect? — aPTT (activated partial thromboplastin time); target is 1.5–2.5 times the control value.",
+   "A 35-year-old woman with heavy bleeding is started on tranexamic acid. She has a history of deep vein thrombosis. What is the most appropriate action? — Tranexamic acid is an antifibrinolytic; it is relatively contraindicated in active thrombosis because it may worsen clot stability.",
+   "A patient develops a platelet fall of over 50% on day 7 of heparin, with a new thrombosis. What is the management? — Stop heparin immediately; investigate for HIT (heparin-induced thrombocytopenia). If confirmed, switch to a non-heparin anticoagulant (e.g., argatroban or fondaparinux).",
+   "A 30-year-old male presents with a painful, swollen left calf after a long flight. Duplex ultrasound confirms DVT. Which is the most appropriate initial anticoagulant regimen? — Low molecular weight heparin (e.g., enoxaparin) or a direct oral anticoagulant (DOAC) is preferred over unfractionated heparin for most outpatient DVT treatment.",
+   "A 62-year-old man presents with sudden unilateral leg swelling and pain; duplex shows non-compressible femoral vein. After confirming DVT, which next step best reduces his 6-month recurrence risk? — Discharge on a vitamin K antagonist (e.g., warfarin) or DOAC for at least 3 months, plus graduated compression stockings and assessment for provoking factors.",
+   "Define Virchow's triad and give one example for each component relevant to a hospitalized East African patient. — Virchow's triad: (1) Endothelial injury – e.g., IV catheter or malaria-induced vasculopathy; (2) Venous stasis – e.g., heart failure or prolonged bed rest; (3) Hypercoagulability – e.g., cancer, pregnancy, or sickle cell disease.",
+   "A patient on warfarin develops a swollen, painful calf. INR is 1.8. What is the most likely cause and next step? — Probable DVT with subtherapeutic INR; restart or increase warfarin dose and add bridging LMWH if high risk of PE."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-30",
+  "checked": "2026-12-30"
+ }
 }
