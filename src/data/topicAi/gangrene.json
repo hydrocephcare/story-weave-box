@@ -1,174 +1,516 @@
 {
  "medical": true,
- "title": "Gangrene",
+ "clinicalScope": "Gangrene in adult patients in East African and other low-resource hospitals",
+ "title": "Gangrene: Surgery Study Page",
  "subject": "Surgery",
- "summary": "Gangrene is irreversible tissue death caused by severe ischemia, infection, or both. Prompt recognition, staging, and treatment are essential to prevent systemic toxicity and limb loss, especially in low‑resource settings.",
+ "summary": "Gangrene means body tissue has died because blood flow stopped or infection destroyed it. It may look dry and black or wet, swollen and foul-smelling, and can progress to sepsis if not treated urgently.",
  "aka": [
-  "Necrosis",
   "Dry gangrene",
   "Wet gangrene",
   "Gas gangrene",
-  "Fournier's gangrene"
+  "Moist gangrene"
+ ],
+ "glance": [
+  {
+   "a": "Type",
+   "b": "Dry, wet or gas gangrene based on appearance and cause"
+  },
+  {
+   "a": "Key sign",
+   "b": "Black leathery or swollen foul-smelling dead tissue"
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical assessment; wound culture and gram stain if available"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Urgent surgical debridement and treat underlying cause"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Gangrene is necrotic tissue resulting from critical loss of blood supply, often compounded by bacterial invasion. Diagnosis is clinical, supported by simple bedside tests.",
+   "h": "Definition and classification",
+   "p": "Gangrene is irreversible tissue death caused by severe ischaemia, infection, or both. It is classified by appearance and associated infection into dry, wet and gas gangrene.",
    "b": [
-    "Loss of tissue viability with black, leathery (dry) or swollen, foul‑smelling (wet) appearance",
-    "Absence of capillary refill, loss of sensation, and presence of crepitus in gas gangrene"
+    "Dry gangrene: dry, black, shrivelled tissue from arterial ischaemia without major infection",
+    "Wet gangrene: swollen, moist, foul-smelling tissue with bacterial infection and pus",
+    "Gas gangrene: wound infection with gas in tissues from Clostridium species",
+    "Internal gangrene: tissue death inside organs such as bowel or gallbladder",
+    "Progressive gangrene: spreading necrosis despite local care",
+    "Senile gangrene: dry gangrene in elderly patients with atherosclerosis"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The most widely used system grades gangrene by depth and infection: dry (stage 1), wet (stage 2), gas (stage 3), and systemic (stage 4).",
+   "h": "Epidemiology",
+   "p": "Gangrene occurs worldwide and is more common where diabetes, vascular disease and delayed care are frequent. In Kenya and East Africa, diabetic foot ulcers and trauma-related wounds often progress because of limited vascular services.",
    "b": [
-    "Stage 1 – dry, demarcated, no infection",
-    "Stage 2 – moist, ulcerated, bacterial colonisation",
-    "Stage 3 – gas‑producing organisms, crepitus, rapid spread",
-    "Stage 4 – sepsis, multi‑organ failure"
+    "Adults with diabetes, peripheral arterial disease or untreated trauma are most at risk",
+    "Rural patients present late due to distance and cost of hospital care",
+    "Warm humid climate promotes wound infection and wet gangrene",
+    "Limited Doppler and angiography services delay diagnosis of ischaemia",
+    "Surgical debridement may be delayed by lack of theatre time",
+    "No reliable national incidence figures are available"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African hospitals the leading precipitants are peripheral arterial disease, diabetic foot, and trauma with delayed presentation.",
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are blocked blood supply and wound infection. Risk factors reduce perfusion or allow bacteria to invade tissue.",
    "b": [
-    "Arterial occlusion (atherosclerosis, embolus, thrombosis)",
-    "Diabetic peripheral vascular disease and neuropathy",
-    "Severe burns or frostbite",
-    "Infected wounds (Clostridium perfringens, Gram‑negative rods)",
-    "Fournier’s gangrene (perineal infection, often polymicrobial)",
-    "Sickle‑cell vaso‑occlusion in distal limbs"
+    "Diabetes mellitus causes neuropathy, poor wound healing and foot ulcers",
+    "Atherosclerosis narrows arteries and reduces limb blood flow",
+    "Smoking constricts vessels and worsens peripheral arterial disease",
+    "Open fractures and compound wounds introduce bacteria into deep tissue",
+    "Severe burns destroy skin barrier and underlying vessels",
+    "Immunosuppression from HIV or malnutrition impairs infection control"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report increasing pain, loss of sensation, and a change in skin colour. Systemic signs appear when infection spreads.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Ischaemia or infection removes oxygen and nutrients, causing cells to die. Dead tissue then attracts bacteria, worsens swelling and may release toxins into the blood.",
    "b": [
-    "Early: severe pain out of proportion, pallor, coldness",
-    "Dry gangrene: black, dry, painless after demarcation",
-    "Wet gangrene: swelling, blistering, foul odor, tenderness",
-    "Gas gangrene: palpable crepitus, rapid expansion, fever"
+    "Artery blockage reduces blood flow, causing pale, cold, painful limb with absent pulses",
+    "Hypoxia makes cells swell and die, producing black, leathery dry gangrene",
+    "Bacteria invade dead tissue, causing swelling, pus and foul odour in wet gangrene",
+    "Gas-forming bacteria produce tissue gas and crepitus on palpation",
+    "Toxins enter circulation causing fever, tachycardia and hypotension",
+    "Wound culture grows organisms and white cell count rises in sepsis"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "Gangrene is irreversible tissue death caused by severe loss of blood supply, often with infection. It turns tissue black, dry and shrunken, or swollen, wet and foul-smelling.",
+   "b": [
+    "Gross: dry gangrene is black, hard, mummified tissue with a sharp line from living skin.",
+    "Wet gangrene is swollen, dark, soft tissue with fluid, blisters and foul smell.",
+    "Gas gangrene shows bronze skin, crepitus from gas, rapid spread and severe pain.",
+    "Microscopy: coagulative necrosis with ghost cells in dry gangrene; liquefactive necrosis with neutrophils in wet gangrene.",
+    "Organs affected: skin and subcutaneous tissue, limbs, toes, fingers and bowel wall.",
+    "Common sites: diabetic foot, pressure points, strangulated hernia or obstructed bowel."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients notice a dark, painful area that may become numb. Wet or gas gangrene can make the patient very ill quickly.",
+   "b": [
+    "Dry gangrene: black, shrunken, painless or mildly painful toe or foot with clear edge.",
+    "Wet gangrene: swollen, dark, moist, foul-smelling wound with spreading redness and fever.",
+    "Gas gangrene: severe pain, bronze skin, crackling feel under skin, rapid tissue destruction.",
+    "Systemic sepsis: fever, fast pulse, low blood pressure, confusion and organ failure.",
+    "Bowel gangrene: severe abdominal pain, distension, vomiting, peritonitis and shock.",
+    "Critical limb ischaemia: rest pain, non-healing ulcer, absent pulses and tissue loss."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about diabetes, smoking, trauma, recent infection, hernia or blocked bowel. Examine the whole limb, skin, pulses and abdomen.",
+   "b": [
+    "History: duration, colour change, pain, trauma, fever, diabetes, smoking, previous ulcers or amputation.",
+    "Examine skin colour, temperature, swelling, blisters, discharge, smell and sensation.",
+    "Palpate for crepitus suggesting gas-forming infection.",
+    "Check peripheral pulses and capillary refill in affected limb.",
+    "Abdominal exam: distension, tenderness, guarding, rigidity and absent bowel sounds.",
+    "Look for strangulated hernia, pressure sores, diabetic foot ulcers and vascular disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm infection, assess blood flow and guide urgent treatment. Results must be interpreted with the clinical picture.",
    "t": [
     {
-     "a": "Pulse oximetry of the affected limb",
-     "b": "Is there arterial inflow? – Absent or very low reading suggests critical ischemia"
+     "a": "Bedside glucose",
+     "b": "Answers: is diabetes uncontrolled? High glucose supports diabetic foot gangrene risk."
     },
     {
-     "a": "Doppler handheld probe (if available)",
-     "b": "Detects arterial flow – No signal supports dry gangrene; diminished flow suggests wet/ischemic gangrene"
+     "a": "Wound swab and culture",
+     "b": "Answers: which organism is present? Growth guides antibiotic choice."
     },
     {
-     "a": "Plain radiograph of the area",
-     "b": "Looks for gas in soft tissues – Presence of radiolucent streaks confirms gas gangrene"
+     "a": "Full blood count",
+     "b": "Answers: is there infection? Raised white cell count suggests sepsis."
     },
     {
-     "a": "Wound swab for Gram stain / culture (if lab present)",
-     "b": "Identifies causative organisms – Guides antibiotic choice; if unavailable, treat empirically for clostridial and gram‑negative coverage"
+     "a": "Creatinine and electrolytes",
+     "b": "Answers: is kidney function impaired? Needed before fluids or contrast imaging."
     },
     {
-     "a": "Full blood count and CRP",
-     "b": "Assesses systemic inflammation – Rising leukocytes/CRP indicate progression to wet gangrene or sepsis"
+     "a": "Doppler ultrasound or ankle-brachial index",
+     "b": "Answers: is limb blood supply reduced? Low ankle-brachial index confirms ischaemia."
     },
     {
-     "a": "Serum lactate (if point‑of‑care device exists)",
-     "b": "Detects tissue hypoperfusion – >2 mmol/L suggests severe ischemia and higher mortality risk"
+     "a": "Abdominal X-ray or erect chest X-ray",
+     "b": "Answers: is there perforation? Free air under diaphragm indicates perforated viscus."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise quickly once infection breaches tissue planes.",
+   "h": "Differential diagnosis",
+   "p": "Gangrene is irreversible tissue death from severe ischaemia, infection, or both. It may be dry, wet, gas, or internal gangrene, each with different causes and urgency.",
    "b": [
-    "Rapid expansion of swelling with crepitus",
-    "High fever, tachycardia, hypotension",
-    "Acute kidney injury from myoglobinuria",
-    "Septic shock and multi‑organ failure"
+    "Dry gangrene: black, dry, mummified tissue from arterial ischaemia without major infection.",
+    "Wet gangrene: swollen, moist, foul-smelling tissue from bacterial infection and ischaemia.",
+    "Gas gangrene: crepitus and rapid spread from gas-producing Clostridium species.",
+    "Internal gangrene: bowel or organ gangrene from strangulated obstruction or torsion.",
+    "Pressure injury: localised necrosis over bony prominences from prolonged pressure.",
+    "Necrotising fasciitis: deep soft-tissue infection with rapid fascial spread and systemic toxicity."
+   ],
+   "t": [
+    {
+     "a": "Wound swab and culture",
+     "b": "Identifies infecting organism and guides antibiotic choice."
+    },
+    {
+     "a": "Doppler ultrasound",
+     "b": "Shows absent or reduced arterial flow supporting ischaemic gangrene."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, eradicate infection, and preserve viable tissue.",
+   "h": "Severity and staging",
+   "p": "Severity depends on tissue depth, infection spread, and systemic involvement. Early staging guides limb salvage versus amputation and urgency of surgery.",
    "b": [
-    "Immediate broad‑spectrum IV antibiotics: penicillin + clindamycin for clostridial, plus a third‑generation cephalosporin for gram‑negatives",
-    "Urgent surgical debridement or amputation of non‑viable tissue – the only definitive therapy",
-    "Fluid resuscitation and electrolytes to counter sepsis",
-    "Analgesia with opioids; avoid NSAIDs if renal function is compromised",
-    "Hyperbaric oxygen (if available) for clostridial gas gangrene"
+    "Localised dry gangrene: limited black tissue, no systemic signs, often chronic.",
+    "Wet gangrene: spreading moist necrosis with infection, high sepsis risk.",
+    "Gas gangrene: crepitus, bronze skin, rapid progression, life-threatening.",
+    "Sepsis: fever, tachycardia, hypotension, organ dysfunction from tissue toxins.",
+    "Limb-threatening: extensive foot or leg gangrene risks amputation and death.",
+    "Systemic toxicity: shock and multi-organ failure require immediate resuscitation."
+   ],
+   "t": [
+    {
+     "a": "Wagner ulcer classification",
+     "b": "Grades diabetic foot lesions from intact skin to extensive gangrene."
+    },
+    {
+     "a": "SIRS criteria",
+     "b": "Two or more of fever, tachycardia, tachypnea, abnormal white cells suggests systemic inflammation."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After acute care, focus on vascular health and wound care to avoid recurrence.",
+   "h": "Management, step by step",
+   "p": "Treat the patient first, then the wound. Resuscitate, control infection, restore perfusion if possible, and remove dead tissue.",
    "b": [
-    "Smoking cessation, antihypertensive and lipid‑lowering therapy for peripheral arterial disease",
-    "Strict glycaemic control and regular foot inspection in diabetics",
-    "Education on early presentation of wounds, especially in sickle‑cell patients",
-    "Vaccination against tetanus"
+    "Assess airway, breathing, circulation; start oxygen and intravenous fluids if shocked.",
+    "Obtain wound swabs and blood cultures before starting antibiotics when possible.",
+    "Start broad-spectrum intravenous antibiotics covering likely Gram-positive and Gram-negative organisms.",
+    "Surgical debridement removes all non-viable tissue; amputation may be needed for extensive gangrene.",
+    "Revascularise ischaemic limbs when anatomy and resources allow.",
+    "Control diabetes, stop smoking, and off-load pressure to prevent recurrence."
+   ],
+   "t": [
+    {
+     "a": "Surgical debridement",
+     "b": "Removes dead tissue, reduces bacterial load, and allows healing or amputation."
+    },
+    {
+     "a": "Revascularisation",
+     "b": "Restores arterial supply to salvageable tissue in ischaemic gangrene."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic gangrene can mislead clinicians.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics treat infection and reduce sepsis risk; analgesia supports debridement and dressing changes. Choice depends on local resistance and severity.",
    "b": [
-    "Necrotizing fasciitis – spreads along fascial planes, usually without the black necrotic core of gangrene",
-    "Severe cellulitis – erythema and edema without tissue death",
-    "Dry ischemic ulcer – black eschar but no infection or systemic toxicity"
+    "Broad-spectrum intravenous antibiotics cover Gram-positive, Gram-negative, and anaerobic organisms.",
+    "Penicillins inhibit bacterial cell-wall synthesis and are often combined with beta-lactamase inhibitors.",
+    "Aminoglycosides bind the 30S ribosomal subunit and block bacterial protein synthesis.",
+    "Metronidazole is reduced inside anaerobic bacteria to toxic metabolites that damage DNA.",
+    "Monitor renal function, hearing, blood counts, and signs of superinfection during therapy.",
+    "Avoid drugs with known hypersensitivity and adjust for renal or hepatic impairment."
+   ],
+   "t": [
+    {
+     "a": "Penicillin with beta-lactamase inhibitor",
+     "b": "Broadens coverage against resistant Gram-positive and some Gram-negative organisms."
+    },
+    {
+     "a": "Aminoglycoside",
+     "b": "Adds Gram-negative coverage but requires renal function monitoring."
+    },
+    {
+     "a": "Metronidazole",
+     "b": "Targets anaerobes common in wet and gas gangrene."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory and bedside findings may be falsely reassuring.",
+   "h": "Complications and red flags",
+   "p": "Gangrene is irreversible tissue death from severe ischaemia, infection, or both. It can spread rapidly and cause sepsis, organ failure, or death without urgent care.",
    "b": [
-    "Normal peripheral pulses early in diabetic neuropathy – tissue may still be ischemic",
-    "Absence of crepitus does not exclude clostridial infection in early stages",
-    "White‑cell count may be normal in immunocompromised patients despite severe infection"
+    "Wet gangrene may progress to sepsis with fever, tachycardia, hypotension and altered consciousness.",
+    "Gas gangrene causes crepitus, severe pain, bronze skin discolouration and rapid tissue destruction.",
+    "Dry gangrene may auto-amputate but can become wet if infected or ischaemia worsens.",
+    "Limb-threatening signs include loss of pulses, cold limb, absent sensation and inability to move the part.",
+    "Systemic toxicity from necrotic tissue can cause shock and multi-organ failure.",
+    "Delayed treatment increases amputation level and mortality."
+   ],
+   "t": [
+    {
+     "a": "Sepsis screening",
+     "b": "Look for fever or hypothermia, fast heart rate, fast breathing, low blood pressure or confusion; these indicate organ dysfunction."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Some patients tolerate infection and ischaemia poorly and deteriorate faster. Management must account for physiology, pregnancy and immunity.",
+   "b": [
+    "Pregnancy: physiological changes can mask sepsis; gangrene threatens both mother and fetus and needs urgent source control.",
+    "Breastfeeding: continue unless the mother is too ill; assess drug safety before prescribing any antimicrobial.",
+    "Newborns and children: thin skin and rapid spread mean early surgical review and careful fluid management.",
+    "Older people: diabetes, peripheral arterial disease and immobility raise risk; sepsis signs may be subtle.",
+    "Kidney disease: fluid and drug dosing need adjustment; contrast imaging may worsen renal function.",
+    "Liver disease: coagulopathy and poor nutrition impair healing and increase bleeding during debridement.",
+    "HIV: immune suppression increases risk of aggressive infection and poor wound healing; check CD4 status if available."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing gangrene means protecting tissue perfusion, treating wounds early and controlling risk factors. Follow-up detects recurrence and supports rehabilitation.",
+   "b": [
+    "Primary prevention: control diabetes, stop smoking, treat hypertension and avoid trauma to insensate feet.",
+    "Secondary prevention: inspect feet daily, treat ulcers promptly and restore blood flow when ischaemia is found.",
+    "Tertiary prevention: wound care, off-loading, physiotherapy and prosthetic training after amputation to prevent repeat loss.",
+    "Vaccination: tetanus immunisation prevents tetanus in contaminated wounds; no vaccine prevents gangrene itself.",
+    "Screening: annual foot examination in people with diabetes identifies neuropathy and peripheral arterial disease early.",
+    "Public health: clean water, safe delivery, road safety and access to surgery reduce trauma and infection-related gangrene.",
+    "Prognosis depends on extent, speed of treatment, comorbidity and whether sepsis develops; early debridement improves survival."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of limb colour with pain and swelling",
-  "Fever >38 °C with expanding black tissue",
-  "Signs of sepsis: tachycardia, hypotension, altered mental status"
+  "Black or dark skin with cold limb",
+  "Rapidly spreading redness, swelling, severe pain",
+  "Foul-smelling wound or black blisters",
+  "Fever, confusion, fast breathing, low urine output",
+  "Non-healing foot ulcer with new black area",
+  "Sudden severe abdominal pain with vomiting and distension"
  ],
  "faq": [
   {
-   "q": "Can dry gangrene become wet gangrene?",
-   "a": "Yes; bacterial colonisation can convert a sterile dry area into an infected wet gangrene, which then requires urgent debridement."
+   "q": "What is gangrene?",
+   "a": "Irreversible tissue death caused by severe lack of blood supply, infection, or both."
   },
   {
-   "q": "Why is clindamycin added to penicillin?",
-   "a": "Clindamycin suppresses toxin production by clostridia, improving outcomes in gas gangrene."
+   "q": "How do dry and wet gangrene differ?",
+   "a": "Dry gangrene is black, leathery and usually not infected; wet gangrene is swollen, moist, foul-smelling and infected."
   },
   {
-   "q": "Is amputation always required?",
-   "a": "If viable tissue remains after debridement, limb‑saving surgery may be possible; amputation is reserved for irreversible necrosis or life‑threatening infection."
+   "q": "Can gangrene spread?",
+   "a": "Yes, especially wet and gas gangrene; infection can enter the blood and cause shock or death."
   }
  ],
  "exam": [
-  "What bedside signs differentiate dry from wet gangrene? — Look for pain, swelling, foul odor, and moisture; dry gangrene is painless, black, and dry.",
-  "A diabetic patient presents with a black toe but no fever. What is your next step? — Assess perfusion (Doppler), obtain wound swab if possible, and plan urgent debridement if tissue is non‑viable.",
-  "How does gas gangrene appear on plain X‑ray and why is this important? — Radiolucent gas streaks in soft tissue confirm clostridial infection, prompting immediate high‑dose penicillin and surgery.",
-  "Why is clindamycin preferred over macrolides in clostridial infection? — It inhibits bacterial protein synthesis and toxin production more effectively, reducing systemic toxicity.",
-  "A patient with Fournier’s gangrene is haemodynamically unstable. What is the priority? — Immediate fluid resuscitation, broad‑spectrum antibiotics, and emergent surgical debridement.",
-  "Explain why a normal peripheral pulse does not rule out gangrene in a diabetic foot. — Neuropathy can mask pain and pulses may be present despite microvascular occlusion; tissue viability must be assessed clinically.",
-  "When would hyperbaric oxygen be indicated and what are its limitations? — Used for clostridial gas gangrene when available; limited by cost, transport time, and contraindications such as untreated pneumothorax.",
-  "What are the key components of long‑term prevention after a gangrenous foot amputation? — Vascular risk reduction, strict glucose control, regular podiatry, and patient education on wound care."
+  "What is gangrene? — Irreversible tissue death from severe ischemia, infection, or both.",
+  "How does dry gangrene appear? — Black, dry, shrunken, leathery tissue with a clear line from living tissue.",
+  "How does wet gangrene appear? — Swollen, moist, dark tissue with foul smell and infection.",
+  "What does crepitus suggest? — Gas in tissues from gas-producing organisms such as Clostridium.",
+  "Why is strangulated bowel obstruction dangerous? — Compromised blood supply causes bowel ischemia, gangrene, perforation, and peritonitis.",
+  "What is phlegmasia cerulea dolens? — Severe venous blockage with painful blue swollen limb that can progress to venous gangrene.",
+  "What does the transmetatarsal level indicate? — Major tissue loss when gangrene extends above this foot level and the foot is not salvageable.",
+  "Why avoid delay in wet gangrene? — Rapid infection spread can cause sepsis, shock, and death.",
+  "What bedside test helps assess limb ischemia? — Palpate foot pulses and use Doppler if available.",
+  "What is the first priority in gangrene with sepsis? — Early resuscitation, urgent source control, and broad-spectrum antibiotics per local protocol.",
+  "When is amputation needed? — When tissue is non-viable, infection cannot be controlled, or life is at risk.",
+  "What is a key complication of bowel gangrene? — Perforation leading to peritonitis and sepsis."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with a strangulated inguinal hernia develops fever, tachycardia and a tense abdomen. Which mechanism explains progression to bowel gangrene?",
+   "o": [
+    "Compromised blood supply causing ischaemia then necrosis",
+    "Mechanical pressure alone without vascular compromise",
+    "Inflammation limited to the mucosal layer",
+    "Spontaneous bacterial seeding of viable bowel",
+    "Lymphatic obstruction with preserved arterial flow"
+   ],
+   "a": 0,
+   "e": "Strangulation compromises blood supply, causing ischaemia, gangrene and possible perforation. The other options do not describe the vascular mechanism of strangulated obstruction."
+  },
+  {
+   "q": "Which finding most supports wet gangrene rather than dry gangrene?",
+   "o": [
+    "Swollen, foul-smelling, moist black tissue",
+    "Dry, black, mummified tissue with clear line of demarcation",
+    "Painless black toe with intact surrounding skin",
+    "Black eschar over a pressure point with no discharge",
+    "Hard, leathery tissue without swelling"
+   ],
+   "a": 0,
+   "e": "Wet gangrene shows swollen, moist, foul-smelling tissue usually with infection. Dry gangrene is dry, black and mummified; the distractors describe dry or non-infective features."
+  },
+  {
+   "q": "A limb has severe pain, dusky blue discoloration and swelling after femoral vein thrombosis. Which condition is most likely?",
+   "o": [
+    "Phlegmasia cerulea dolens",
+    "Dry gangrene from atherosclerosis",
+    "Simple varicose veins",
+    "Cellulitis without vascular compromise",
+    "Lymphoedema"
+   ],
+   "a": 0,
+   "e": "Phlegmasia cerulea dolens is severe venous occlusion with painful cyanotic swelling and risk of venous gangrene. The distractors do not fit acute venous ischaemia."
+  },
+  {
+   "q": "Crepitus in a gangrenous wound suggests which organism group?",
+   "o": [
+    "Gas-producing organisms such as Clostridium",
+    "Organisms that never produce gas",
+    "Only viruses",
+    "Only fungi",
+    "Non-infective tissue necrosis"
+   ],
+   "a": 0,
+   "e": "Crepitus indicates gas in tissues from gas-producing organisms, classically Clostridium in gas gangrene. The other options do not explain gas production."
+  },
+  {
+   "q": "A diabetic foot has extensive gangrene extending above the transmetatarsal level and is non-salvageable. Which classification category fits?",
+   "o": [
+    "Major tissue loss",
+    "Minor tissue loss limited to the toe",
+    "Healed ulcer without tissue loss",
+    "Superficial wound without gangrene",
+    "Non-ischaemic infection only"
+   ],
+   "a": 0,
+   "e": "Extensive gangrene above the transmetatarsal level in a non-salvageable foot is major tissue loss. The distractors describe lesser or absent tissue loss."
+  },
+  {
+   "q": "Which feature indicates irreversible tissue death in gangrene?",
+   "o": [
+    "Loss of tissue viability",
+    "Transient pallor that resolves with warming",
+    "Reversible venous congestion",
+    "Blanching erythema that disappears with pressure",
+    "Normal capillary refill"
+   ],
+   "a": 0,
+   "e": "Gangrene is irreversible tissue death from severe ischaemia, infection or both. The distractors describe reversible or normal findings."
+  },
+  {
+   "q": "A patient with a strangulated inguinal hernia has a gangrenous segment of small bowel. What is the definitive management?",
+   "o": [
+    "Bowel rest and intravenous fluids",
+    "Broad-spectrum antibiotics alone",
+    "Emergency laparotomy with resection of non-viable bowel",
+    "Manual reduction of the hernia",
+    "Observation with serial examinations"
+   ],
+   "a": 2,
+   "e": "Gangrenous bowel from strangulated obstruction requires urgent operative resection of non-viable bowel; antibiotics and fluids are adjuncts, and reduction without assessing viability risks leaving necrotic bowel."
+  },
+  {
+   "q": "A patient with wet gangrene of the foot develops fever, hypotension and spreading erythema. What is the priority next step?",
+   "o": [
+    "Apply dry dressings and elevate the limb",
+    "Start oral antibiotics and review in the morning",
+    "Urgent surgical debridement and source control",
+    "Wait for culture results before treatment",
+    "Amputate only the black toe at bedside"
+   ],
+   "a": 2,
+   "e": "Wet gangrene with systemic toxicity is a surgical emergency requiring urgent debridement; delaying for cultures or limited bedside amputation risks sepsis and death."
+  },
+  {
+   "q": "A patient with gas gangrene of the leg has crepitus, bronze skin discoloration and severe pain out of proportion. Which organism is most classically associated?",
+   "o": [
+    "Clostridium perfringens",
+    "Staphylococcus aureus",
+    "Escherichia coli",
+    "Pseudomonas aeruginosa",
+    "Streptococcus pyogenes"
+   ],
+   "a": 0,
+   "e": "Gas gangrene is classically caused by Clostridium perfringens, which produces gas in tissues; the other organisms are less characteristic of this presentation."
+  },
+  {
+   "q": "A patient with diabetic foot gangrene has a non-healing ulcer extending above the transmetatarsal level and is non-salvageable. How should this limb be categorised?",
+   "o": [
+    "Minor tissue loss",
+    "Major tissue loss",
+    "Localized infection only",
+    "No tissue loss",
+    "Superficial gangrene"
+   ],
+   "a": 1,
+   "e": "Extensive gangrene extending above the transmetatarsal level in a non-salvageable foot fits major tissue loss; lesser or superficial descriptions underestimate severity."
+  },
+  {
+   "q": "A patient with dry gangrene of a toe has no fever, stable vital signs and dry black mummified tissue. What is appropriate initial management?",
+   "o": [
+    "Immediate guillotine amputation",
+    "Conservative local care with dry dressings and vascular assessment",
+    "Incision and drainage of the gangrene",
+    "Wet-to-dry dressings changed twice daily",
+    "Systemic anticoagulation alone"
+   ],
+   "a": 1,
+   "e": "Dry gangrene without infection is often managed conservatively with dry dressings and assessment of perfusion; urgent amputation or drainage is not indicated unless infection or wet changes develop."
+  },
+  {
+   "q": "A patient with strangulated bowel develops gangrene and perforation. What complication is most directly expected?",
+   "o": [
+    "Acute pancreatitis",
+    "Generalised peritonitis",
+    "Pulmonary embolism",
+    "Urinary retention",
+    "Hyperglycaemia"
+   ],
+   "a": 0,
+   "e": "Perforation of gangrenous bowel spills intestinal contents into the peritoneal cavity, causing generalised peritonitis; the other options are not direct complications."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define gangrene and list the two main morphological types.",
+   "marks": 5,
+   "answer": "Gangrene is irreversible tissue death caused by severe ischaemia, infection, or both. Dry gangrene is black, leathery, mummified tissue usually from arterial insufficiency without major infection. Wet gangrene is swollen, soft, foul-smelling tissue from ischaemia with bacterial infection and may progress to gas gangrene if gas-forming organisms are present."
+  },
+  {
+   "q": "A patient with a diabetic foot has a black, dry toe with no surrounding cellulitis. Name the likely type of gangrene and the immediate ward management.",
+   "marks": 5,
+   "answer": "This is dry gangrene. Keep the limb elevated, keep the area dry and clean, avoid sharp debridement until arterial status is known, assess pulses and Doppler if available, start broad-spectrum antibiotics only if infection signs appear, control blood sugar, and arrange urgent surgical review for possible amputation."
+  },
+  {
+   "q": "List four clinical features that suggest wet gangrene rather than dry gangrene.",
+   "marks": 5,
+   "answer": "Swollen, edematous tissue; foul-smelling discharge; surrounding redness and warmth; crepitus if gas-forming organisms are present; rapid spread with fever and systemic toxicity."
+  },
+  {
+   "q": "Name two investigations useful in assessing a patient with suspected limb gangrene in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Handheld Doppler to assess peripheral arterial flow; plain X-ray to detect gas in soft tissues or underlying bone infection. Additional useful tests include full blood count, blood glucose, and wound swab for culture if available."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanisms, clinical features, investigations, management and complications of gangrene in a low-resource surgical setting.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Gangrene results from severe ischaemia, infection, or both. Major causes include arterial occlusion from atherosclerosis, embolism or thrombosis; venous thrombosis causing phlegmasia cerulea dolens; diabetic foot disease with neuropathy and vascular compromise; strangulated intestinal obstruction compromising bowel blood supply; severe burns; crush injury; and injection drug use. In East African and low-resource hospitals, delayed presentation, limited vascular screening and poor glycaemic control increase frequency. **Mechanism (5 marks)** Reduced arterial inflow or venous outflow causes cellular hypoxia. When oxygen delivery falls below tissue needs, cells undergo irreversible injury and die. Bacterial invasion converts dry ischaemic tissue to wet gangrene. Gas-forming organisms such as Clostridium produce gas and toxins, causing rapid tissue destruction and systemic toxicity. Continued bowel distension in obstruction worsens mucosal and wall ischaemia, leading to gangrene, perforation and peritonitis. **Features (5 marks)** Dry gangrene shows a black, shrunken, leathery part with a clear line of separation from living tissue and little pain once mummified. Wet gangrene is swollen, moist, dark, foul-smelling, with erythema, warmth, tenderness and possible crepitus. Systemic features include fever, tachycardia, hypotension and confusion in severe infection. Bowel gangrene presents with severe abdominal pain, distension, vomiting, peritonism and shock. **Investigations (5 marks)** Bedside assessment includes inspection, palpation of pulses, capillary refill and Doppler if available. Plain X-ray may show soft-tissue gas. Blood tests include full blood count, blood glucose, urea and electrolytes and blood culture when sepsis is suspected. Wound swab culture guides antibiotics where laboratory services exist. Surgical exploration confirms bowel gangrene. **Management (10 marks)** Resuscitate with intravenous fluids and oxygen. Control sepsis with broad-spectrum antibiotics according to local policy and source control. Surgical debridement removes all non-viable tissue; amputation may be required for limb gangrene. Bowel gangrene requires urgent laparotomy, resection of non-viable bowel and anastomosis or stoma. Manage diabetes, keep wounds clean and dry, provide nutrition and involve physiotherapy early. **Complications (5 marks)** Sepsis and septic shock, multi-organ failure, haemorrhage from eroded vessels, extension of necrosis, need for higher-level amputation, wound breakdown, chronic disability, intestinal perforation with faecal peritonitis, and death if treatment is delayed."
+  }
  ],
  "related": [
-  "Peripheral arterial disease",
-  "Diabetic foot infection",
-  "Necrotizing fasciitis",
-  "Fournier's gangrene",
-  "Clostridial myonecrosis",
-  "Sickle‑cell vaso‑occlusive crisis"
+  "Dry gangrene",
+  "Wet gangrene",
+  "Gas gangrene",
+  "Strangulated intestinal obstruction",
+  "Phlegmasia cerulea dolens",
+  "Diabetic foot",
+  "Sepsis",
+  "Peritonitis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

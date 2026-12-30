@@ -1,118 +1,446 @@
 {
  "medical": true,
- "title": "Hormone Receptors: Function and Dysfunction",
- "subject": "Biochemistry & genetics",
- "summary": "Hormone receptors are proteins that bind specific hormones, initiating a cellular response. They are crucial for regulating various physiological processes, from metabolism to reproduction. Dysregulation of these receptors can lead to a wide range of diseases.",
+ "clinicalScope": "Hormone receptors in adult patients in East African and low-resource hospitals.",
+ "title": "Hormone Receptors Physiology",
+ "subject": "Physiology",
+ "summary": "Hormone receptors are proteins that bind specific hormones and start a cellular response. They regulate metabolism, growth, reproduction and stress responses through cell surface or nuclear pathways.",
  "aka": [
-  "Endocrine Receptors",
-  "Nuclear Receptors",
-  "Membrane Receptors"
+  "Endocrine receptors",
+  "Hormone binding proteins"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Proteins that bind hormones to trigger cellular responses."
+  },
+  {
+   "a": "Location",
+   "b": "Cell surface for peptide hormones; nucleus for steroid hormones."
+  },
+  {
+   "a": "Action",
+   "b": "Surface receptors use second messengers; nuclear receptors change gene transcription."
+  },
+  {
+   "a": "Clinical link",
+   "b": "Receptor resistance or mutation causes endocrine disease despite normal hormone levels."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Hormone receptors are specialized proteins, located either on the cell surface or inside the cell, that recognize and bind to specific hormones. This binding event triggers a cascade of intracellular signals, ultimately leading to a change in cell function. The specificity of hormone-receptor interactions ensures that hormones exert their effects only on target cells expressing the appropriate receptor.",
+   "h": "Overview and homeostasis",
+   "p": "Hormone receptors maintain internal stability by detecting hormone signals and coordinating tissue responses.",
    "b": [
-    "Receptors are essential for hormone action, mediating cellular responses.",
-    "They can be broadly classified into cell surface receptors and intracellular receptors.",
-    "Dysfunction can lead to endocrine disorders or contribute to cancer development."
+    "Receptors bind only their specific hormone with high affinity and low capacity.",
+    "Binding causes a conformational change that activates intracellular signalling pathways.",
+    "Cell surface receptors mediate rapid effects of peptide and amine hormones.",
+    "Nuclear receptors mediate slower genomic effects of steroid and thyroid hormones.",
+    "Receptor density changes with hormone exposure through up-regulation or down-regulation.",
+    "Homeostasis depends on receptor sensitivity, hormone concentration and target tissue response."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Hormone receptors operate through distinct mechanisms depending on their location. Cell surface receptors, typically for peptide hormones and catecholamines, bind their ligands externally, activating second messenger systems (e.g., cAMP, IP3) to transmit signals inside. Intracellular receptors, primarily for steroid and thyroid hormones, are located in the cytoplasm or nucleus. These hormones, being lipid-soluble, diffuse across the cell membrane to bind their receptors. The hormone-receptor complex then translocates to the nucleus (if not already there) and binds to specific DNA sequences (hormone response elements) to regulate gene transcription.",
+   "h": "Normal physiology step by step",
+   "p": "Hormone action follows a sequence from secretion to cellular response and termination.",
    "b": [
-    "Thyroid hormone receptors (nuclear) mediate genomic effects on metabolism, heart, and CNS.",
-    "T4 is converted to T3, which binds nuclear thyroid hormone receptors with 10- to 15-fold greater affinity than T4.",
-    "The hormone-receptor complex binds to promoter regions of responsive genes, stimulating or inhibiting transcription.",
-    "For nuclear receptors, the hormone-receptor complex releases heat-shock proteins and dimerises (homodimer or heterodimer, e.g., with RXR)."
+    "Endocrine gland releases hormone into the bloodstream for transport to target tissues.",
+    "Hormone travels bound to carrier proteins or free in plasma to reach receptors.",
+    "Hormone binds its specific receptor on the cell surface or inside the cell.",
+    "Receptor activation triggers second messengers or alters gene transcription in the nucleus.",
+    "Target cell produces proteins, enzymes or metabolic changes appropriate to the hormone.",
+    "Hormone is degraded or cleared, ending the signal and allowing receptor reset."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "The sensitivity of a cell to a hormone is determined by the number and activity of its receptors. Receptor expression can be upregulated (increased) or downregulated (decreased) in response to hormone levels, other signaling molecules, or pathological conditions. This dynamic regulation allows cells to adapt their responsiveness to changing physiological demands. For example, prolonged exposure to high hormone concentrations can lead to receptor downregulation, reducing cellular sensitivity.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Receptors convert hormone binding into specific intracellular effects through distinct mechanisms.",
    "b": [
-    "Receptor number and affinity are tightly regulated to maintain homeostasis.",
-    "Upregulation increases cellular sensitivity to a hormone.",
-    "Downregulation decreases cellular sensitivity, often as a feedback mechanism.",
-    "Genetic factors and post-translational modifications also influence receptor function."
+    "G protein-coupled receptors activate G proteins and second messengers such as cyclic AMP.",
+    "Tyrosine kinase receptors autophosphorylate and recruit signalling proteins after hormone binding.",
+    "Nuclear receptors bind hormone response elements in DNA to regulate transcription.",
+    "Thyroid hormone receptor binds T3 with ten to fifteen times greater affinity than T4.",
+    "Receptor dimerisation with partners such as RXR stabilises DNA binding and transcription.",
+    "Heat shock proteins release from unliganded nuclear receptors before hormone binding."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Dysfunction of hormone receptors can manifest in several ways, leading to a spectrum of clinical conditions. This can include mutations in the receptor gene, leading to a non-functional or abnormally functioning receptor, or issues with receptor expression or post-translational modification. In low-resource settings, chronic infections or nutritional deficiencies can also indirectly impact hormone synthesis and receptor function.",
+   "h": "Regulation and feedback",
+   "p": "Endocrine control uses feedback loops to keep hormone levels within narrow ranges.",
    "b": [
-    "Mutations in receptor genes can cause resistance or hypersensitivity to hormones.",
-    "Hyperthyroidism caused by inappropriate TSH secretion is often due to a dominant-negative mutation in thyroid hormone receptor-β (THRB), causing resistance to thyroid hormone (RTH).",
-    "The disorder Adrenal Hypoplasia Congenita is caused by mutation of the DAX1 (NR0B1) gene, a member of the nuclear hormone receptor family, located on Xp21.",
-    "Autoimmune conditions can produce antibodies that block or stimulate receptors.",
-    "Tumors can arise from cells with altered hormone receptor expression, such as ER-positive and/or PR-positive, HER2-negative luminal breast cancers."
+    "Negative feedback occurs when target organ hormones inhibit upstream gland secretion.",
+    "The hypothalamus releases releasing hormones that stimulate anterior pituitary tropic hormones.",
+    "Pituitary hormones act on peripheral glands to produce final effector hormones.",
+    "High final hormone levels suppress hypothalamic and pituitary hormone release.",
+    "Positive feedback amplifies secretion, as in the luteinising hormone surge before ovulation.",
+    "Receptor down-regulation reduces cellular response during prolonged high hormone exposure."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Understanding hormone receptors is fundamental to diagnosing and managing numerous diseases. Many endocrine disorders, such as diabetes mellitus, thyroid disorders, and reproductive issues, involve receptor dysfunction. Furthermore, hormone receptor status is a critical prognostic and predictive marker in various cancers, guiding treatment decisions, especially in breast and prostate cancers. In East African settings, conditions like HIV and TB can impact endocrine function, potentially affecting receptor sensitivity or hormone production.",
+   "h": "Integration across organ systems",
+   "p": "Thyroid hormone receptors coordinate metabolism across the heart, brain, gut, and bone, ensuring energy supply matches demand. They also interact with sex hormone pathways, influencing reproductive function and bone density.",
    "b": [
-    "Receptor status guides treatment for hormone-sensitive cancers (e.g., breast, prostate).",
-    "Resistance to thyroid hormone (RTH) presents with varying degrees of hypo- or hyperthyroidism depending on tissue response.",
-    "Androgen insensitivity syndrome results from defective androgen receptors, leading to partial or complete resistance to testosterone.",
-    "Corticosteroid receptor defects can cause conditions like primary generalized glucocorticoid resistance."
+    "Nuclear receptors in liver increase basal metabolic rate and gluconeogenesis to fuel peripheral tissues.",
+    "Receptors in cardiac myocytes enhance Na+/K+-ATPase activity, raising heart rate and contractility.",
+    "In the CNS, binding regulates thermogenesis, appetite, and mood, explaining hyperactivity in thyrotoxicosis.",
+    "Cross-talk with oestrogen receptors modulates bone turnover, protecting against resorption in health.",
+    "Receptors in the gut accelerate motility, so dysfunction presents as constipation or diarrhoea depending on hormone status.",
+    "Interaction with insulin signalling alters glucose uptake, linking thyroid status to diabetes risk."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Receptor activity depends on hormone availability, intracellular conversion, and regulatory proteins that modulate binding and transcription.",
+   "b": [
+    "Deiodinase enzymes convert T4 to the more active T3; deficiency reduces nuclear receptor activation.",
+    "Serum binding proteins (TBG, albumin) transport hormone; liver disease or oestrogen therapy alters levels.",
+    "Autoantibodies in autoimmune disease can block or stimulate receptors, causing hypo- or hyperfunction.",
+    "Genetic polymorphisms in the receptor gene affect affinity for hormone and clinical severity.",
+    "Drugs such as amiodarone or lithium inhibit conversion or block receptor binding.",
+    "Critical illness syndrome alters receptor expression and cofactor availability, shifting metabolism."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathology arises when receptor signalling is either insufficient (hypothyroidism) or excessive (hyperthyroidism), due to glandular, peripheral, or receptor defects.",
+   "b": [
+    "Primary hypothyroidism: gland destruction (autoimmune or iodine deficiency) lowers hormone output below receptor threshold.",
+    "Resistance to thyroid hormone (RTH): activating THRB mutation prevents nuclear binding despite normal hormone levels.",
+    "Graves' disease: TSH receptor antibodies stimulate thyroid follicular cells, causing unchecked hormone synthesis.",
+    "Thyroiditis: follicular rupture releases pre-formed hormone, transiently causing thyrotoxicosis then hypothyroidism.",
+    "Nodular goitre: autonomously functioning nodules secrete hormone independent of pituitary feedback.",
+    "Receptor cofactor mutations alter transcriptional activity, producing tissue-specific resistance or hypersensitivity."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients present with signs of altered metabolic rate, cardiac function, and neuro-psychiatric status that correlate with hormone excess or deficit.",
+   "b": [
+    "Hypothyroidism: cold intolerance, weight gain, dry skin, constipation, slowed mentation, and menorrhagia.",
+    "Hyperthyroidism: heat intolerance, weight loss, tremor, palpitations, tachycardia, and warm moist skin.",
+    "Ophthalmopathy (Graves): lid lag, stare, and proptosis due to orbital tissue swelling and immune deposition.",
+    "Myxoedema coma: severe hypothermia, respiratory depression, and altered consciousness in decompensated hypothyroidism.",
+    "Thyroid storm: fever, tachycardia >140 bpm, agitation, and vomiting in decompensated hyperthyroidism.",
+    "Subclinical disease: abnormal TSH with normal T4; often asymptomatic but warrants treatment if risk factors exist."
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Hormone receptors are cell proteins that bind specific hormones and switch genes on or off. Testing receptor status guides whether hormone-directed treatment will work.",
+   "b": [
+    "Immunohistochemistry stains tissue to show oestrogen and progesterone receptors in tumour cells.",
+    "Serum hormone assays measure circulating hormone levels but do not prove receptor function.",
+    "Receptor binding assays quantify hormone-receptor affinity in specialised laboratories.",
+    "Genetic testing identifies mutations in nuclear receptor genes such as THRB or DAX1.",
+    "Thyroid function tests interpret TSH and free T4 together when receptor resistance is suspected."
    ],
    "t": [
     {
-     "a": "Hormone Receptor Status (e.g., ER, PR, HER2 in breast cancer)",
-     "b": "Does the tumor express specific hormone receptors? — Positive status indicates the tumor may respond to hormone therapy; negative status suggests other treatment approaches."
+     "a": "Immunohistochemistry for ER/PR",
+     "b": "Answers whether tumour cells carry hormone receptors. Positive means nuclear staining in tumour cells; negative means no staining."
     },
     {
-     "a": "Thyroid Function Tests (TSH, T3, T4)",
-     "b": "Is there evidence of thyroid hormone resistance? — Elevated TSH with normal or elevated T3/T4 suggests resistance to thyroid hormone (RTH), especially if TSH is not suppressed."
+     "a": "Serum TSH and free T4",
+     "b": "Answers whether thyroid hormone action matches hormone levels. High free T4 with non-suppressed TSH suggests thyroid hormone receptor resistance."
     },
     {
-     "a": "Genetic Testing (e.g., THRB, DAX1, androgen receptor genes)",
-     "b": "Is there a genetic mutation causing receptor dysfunction? — Identifies specific mutations, confirming diagnosis and informing genetic counseling. If unavailable, clinical presentation and response to treatment guide management."
+     "a": "THRB gene testing",
+     "b": "Answers whether a mutation causes resistance to thyroid hormone. Pathogenic variant confirms the diagnosis."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "When considering hormone receptors, always think about the entire signaling pathway, from hormone synthesis to cellular response. Consider how defects at different points can lead to similar or distinct clinical presentations. Remember that treatment often targets either the hormone itself or its receptor."
+   "h": "Clinical applications",
+   "p": "Receptor status determines which cancers respond to hormone-blocking therapy. Receptor resistance explains endocrine syndromes with abnormal hormones but expected target-tissue response.",
+   "b": [
+    "ER-positive breast cancers may respond to oestrogen receptor blockers in appropriate settings.",
+    "ER-negative tumours do not benefit from hormone-directed therapy and need other treatment.",
+    "Thyroid hormone receptor resistance causes high thyroid hormones with inappropriately normal TSH.",
+    "Androgen receptor blockers reduce testosterone effects in selected prostate conditions.",
+    "Glucocorticoid receptor status influences response to steroid therapy in inflammatory disease.",
+    "Vitamin D receptor defects cause rickets resistant to standard vitamin D replacement."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "High hormone levels do not always mean the target organ is responding. Receptor presence does not guarantee clinical response to hormone therapy.",
+   "b": [
+    "High hormone levels can occur with normal tissue response if receptors are defective.",
+    "A positive receptor stain does not by itself prove the patient will respond to treatment.",
+    "Receptor testing is not the same as measuring blood hormone concentration.",
+    "Not all breast cancers are hormone-receptor driven; some are HER2-positive or triple-negative.",
+    "Thyroid hormone resistance is not primary hyperthyroidism and should not be treated as such.",
+    "Receptor mutations can be inherited, as in X-linked DAX1 adrenal hypoplasia congenita."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "State the receptor, its location, and what happens when the hormone binds. Then interpret the clinical scenario using receptor status.",
+   "b": [
+    "Name whether the receptor is nuclear or on the cell membrane before describing its action.",
+    "Explain that T3 binds thyroid hormone receptor more strongly than T4.",
+    "Link ER/PR status to hormone-directed treatment decisions in breast cancer.",
+    "Describe thyroid hormone receptor resistance as high hormone with unsuppressed TSH.",
+    "Mention DAX1 as an X-linked nuclear receptor gene causing adrenal hypoplasia congenita.",
+    "Distinguish receptor defects from glandular hormone overproduction or underproduction."
+   ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the difference between an intracellular and a cell surface receptor?",
-   "a": "Intracellular receptors are inside the cell (cytoplasm or nucleus) and bind lipid-soluble hormones. Cell surface receptors are on the cell membrane and bind water-soluble hormones, using second messengers."
+   "q": "What is a hormone receptor?",
+   "a": "A protein that binds a specific hormone and starts a cellular response."
   },
   {
-   "q": "How do hormone receptors contribute to cancer?",
-   "a": "Abnormal hormone receptor expression or function can drive uncontrolled cell growth. For example, estrogen receptor-positive breast cancers rely on estrogen signaling for proliferation, making them targets for anti-estrogen therapies."
+   "q": "Where are thyroid hormone receptors located?",
+   "a": "Inside cells, mainly in the nucleus."
   },
   {
-   "q": "Can herbal remedies affect hormone receptors?",
-   "a": "Yes, some herbal remedies contain compounds that can mimic or interfere with natural hormones, potentially binding to hormone receptors and altering their function. This can lead to unintended side effects or drug interactions."
+   "q": "Which thyroid hormone binds its receptor more strongly?",
+   "a": "T3 binds about 10 to 15 times more strongly than T4."
+  },
+  {
+   "q": "What happens when T3 binds its nuclear receptor?",
+   "a": "The complex binds DNA and changes gene transcription, raising metabolism, heart rate and heat production."
+  },
+  {
+   "q": "What does resistance to thyroid hormone mean?",
+   "a": "Tissues do not respond normally to thyroid hormone despite high hormone levels."
+  },
+  {
+   "q": "Which gene mutation causes congenital adrenal hypoplasia?",
+   "a": "DAX1 (NR0B1) mutation on Xp21."
   }
  ],
  "exam": [
-  "A patient presents with signs of hyperthyroidism, but their TSH is not suppressed. What biochemical abnormality should you consider, and how does it relate to hormone receptors? — Consider Resistance to Thyroid Hormone (RTH) due to a dominant-negative mutation in thyroid hormone receptor-β (THRB), leading to impaired T3 binding and reduced negative feedback on TSH.",
-  "You are reviewing a pathology report for a breast cancer patient that states 'ER/PR positive, HER2 negative'. How does this information guide your clinical management? — This indicates a luminal, hormone-receptor driven tumor. The patient is likely to benefit from endocrine therapy (e.g., tamoxifen or aromatase inhibitors) targeting the estrogen and/or progesterone receptors.",
-  "A young male presents with ambiguous genitalia and primary amenorrhea. Genetic testing reveals a 46,XY karyotype. What hormone receptor defect is most likely, and what is its mechanism? — Androgen Insensitivity Syndrome (AIS) due to a mutation in the androgen receptor gene, leading to a non-functional receptor and inability of target tissues to respond to testosterone.",
-  "Explain how a mutation in the DAX1 (NR0B1) gene, a nuclear hormone receptor, can lead to adrenal hypoplasia congenita. — DAX1 is a transcriptional repressor crucial for adrenal and gonadal development. A mutation leads to loss of function, impairing adrenal cortex development and steroid hormone production, resulting in primary adrenal insufficiency.",
-  "A patient with chronic HIV infection develops symptoms suggestive of hypogonadism. How might the chronic infection indirectly affect hormone receptor function? — Chronic inflammation and illness can suppress the hypothalamic-pituitary-gonadal axis, reducing hormone production. Additionally, some antiretroviral drugs or opportunistic infections could directly or indirectly impair receptor sensitivity or expression.",
-  "Why is it crucial to distinguish between a cell surface receptor and an intracellular receptor when considering drug development? — Cell surface receptors are targets for large, hydrophilic drugs that cannot cross the cell membrane. Intracellular receptors require lipid-soluble drugs that can diffuse into the cell to reach their target, influencing drug delivery and formulation strategies."
+  "Describe the structure and location of hormone receptors — proteins on the cell surface or inside the cell that bind specific hormones and trigger a response.",
+  "Explain how thyroid hormone receptors produce genomic effects — T3 enters the nucleus, binds thyroid hormone receptor, dimerises with RXR, and changes gene transcription.",
+  "Compare T3 and T4 receptor affinity — T3 binds thyroid hormone receptor about 10 to 15 times more strongly than T4.",
+  "Outline the effects of thyroid hormone on target tissues — increased metabolic rate, heart rate, cardiac output, thermogenesis and CNS activity.",
+  "Define resistance to thyroid hormone — reduced tissue response to thyroid hormone, often from a dominant-negative THRB mutation, with high hormone levels and inappropriate TSH.",
+  "Explain how DAX1 mutation causes disease — Xp21 mutation in a nuclear receptor family member causes congenital adrenal hypoplasia and hypogonadotropic hypogonadism.",
+  "Describe hormone-receptor positive breast cancer — ER-positive and/or PR-positive, HER2-negative luminal tumours driven by hormone signalling.",
+  "Explain how anti-androgens act — they bind the androgen receptor and prevent testosterone from producing its normal effect.",
+  "Distinguish nuclear from membrane hormone receptors — nuclear receptors change gene transcription slowly; membrane receptors trigger rapid second-messenger signals.",
+  "Give examples of hormone receptor clinical testing — ER, PR and HER2 testing guides breast cancer treatment; thyroid function tests assess thyroid hormone action.",
+  "Explain why receptor status matters in breast cancer — hormone-receptor-positive tumours may respond to endocrine therapy, while triple-negative tumours do not.",
+  "Describe heat-shock protein release from the hormone-receptor complex — hormone binding releases heat-shock proteins so the receptor can dimerise and bind DNA."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has high free T4 and high TSH with no symptoms of thyrotoxicosis. Family history is similar. Which mechanism best explains this?",
+   "o": [
+    "TSH receptor antibody",
+    "Thyroid hormone receptor-beta resistance",
+    "Iodine deficiency",
+    "Pituitary adenoma",
+    "Primary thyroid failure"
+   ],
+   "a": 1,
+   "e": "High thyroid hormone with non-suppressed TSH fits resistance to thyroid hormone from THRB mutation. TSH receptor antibody causes Graves with suppressed TSH. Iodine deficiency causes hypothyroidism. Pituitary adenoma usually causes acromegaly or prolactin effects. Primary thyroid failure raises TSH with low T4."
+  },
+  {
+   "q": "Which statement best describes T3 action at nuclear thyroid hormone receptors?",
+   "o": [
+    "Binds membrane receptors only",
+    "Has lower affinity than T4",
+    "Forms receptor dimers that regulate gene transcription",
+    "Acts only in the pituitary",
+    "Is inactive until converted to reverse T3"
+   ],
+   "a": 2,
+   "e": "T3 binds nuclear receptors with higher affinity than T4; the hormone-receptor complex dimerises and alters gene transcription. It is not membrane-only, not lower affinity, not pituitary-only, and reverse T3 is largely inactive."
+  },
+  {
+   "q": "A boy has delayed puberty and hypogonadotropic hypogonadism. Which gene mutation is most likely?",
+   "o": [
+    "THRB",
+    "DAX1 (NR0B1)",
+    "ER-alpha",
+    "HER2",
+    "TSHR"
+   ],
+   "a": 1,
+   "e": "DAX1 (NR0B1) on Xp21 causes X-linked adrenal hypoplasia congenita with hypogonadotropic hypogonadism. THRB causes thyroid hormone resistance. ER-alpha and HER2 are breast tumour markers. TSHR causes thyroid dysfunction."
+  },
+  {
+   "q": "A breast tumour is ER-positive, PR-positive and HER2-negative. Which pathway best describes its origin?",
+   "o": [
+    "Basal-like pathway",
+    "Luminal epithelial pathway",
+    "Mesenchymal pathway",
+    "Neuroendocrine pathway",
+    "Squamous pathway"
+   ],
+   "a": 1,
+   "e": "Luminal tumours arise from luminal epithelial cells and are hormone-receptor driven, typically ER-positive and/or PR-positive, HER2-negative. Basal-like tumours are usually triple-negative. The others are not standard hormone-receptor-driven breast pathways."
+  },
+  {
+   "q": "Which drug effect is mediated by blocking hormone receptors?",
+   "o": [
+    "Anti-androgen binding androgen receptor",
+    "TSH stimulation of thyroid",
+    "Insulin receptor agonism",
+    "Thyroxine deiodination",
+    "Calcium channel blockade"
+   ],
+   "a": 0,
+   "e": "Anti-androgens bind the androgen receptor and prevent testosterone action. TSH stimulation is receptor activation, not blockade. Insulin agonism activates receptors. Thyroxine deiodination is hormone conversion. Calcium channel blockade is not hormone-receptor antagonism."
+  },
+  {
+   "q": "A patient has features of thyroid hormone resistance. Which finding supports this diagnosis?",
+   "o": [
+    "Elevated free T4 with non-suppressed TSH",
+    "Low free T4 with high TSH",
+    "High TSH receptor antibodies",
+    "Undetectable TSH with high T3",
+    "Normal T4 with low T3"
+   ],
+   "a": 0,
+   "e": "Resistance to thyroid hormone shows elevated free T4/T3 with inappropriately normal or high TSH due to reduced receptor sensitivity. Primary hypothyroidism has low T4 and high TSH. Graves has high TSH receptor antibodies and suppressed TSH."
+  },
+  {
+   "q": "A 28-year-old woman with Graves' disease is planning pregnancy. Which antithyroid drug is preferred in the first trimester?",
+   "o": [
+    "Carbimazole",
+    "Methimazole",
+    "Propylthiouracil",
+    "Radioactive iodine",
+    "Propranolol"
+   ],
+   "a": 2,
+   "e": "Propylthiouracil is preferred in the first trimester because carbimazole and methimazole carry higher fetal risk; radioactive iodine is contraindicated in pregnancy; propranolol only controls symptoms."
+  },
+  {
+   "q": "A patient with primary hypothyroidism has a serum TSH above the reference range and a free T4 below the reference range. What is the first-line drug?",
+   "o": [
+    "Levothyroxine",
+    "Liothyronine",
+    "Carbimazole",
+    "Propylthiouracil",
+    "Iodine supplements"
+   ],
+   "a": 0,
+   "e": "Levothyroxine replaces deficient T4 and is first-line; liothyronine is not routine first-line; carbimazole and propylthiouracil treat hyperthyroidism; iodine only helps iodine-deficiency hypothyroidism."
+  },
+  {
+   "q": "A patient on long-term levothyroxine presents with palpitations, weight loss and tremor. What is the likely complication?",
+   "o": [
+    "Myxoedema coma",
+    "Thyroid storm",
+    "Overtreatment with thyrotoxicosis",
+    "Adrenal crisis",
+    "Pituitary apoplexy"
+   ],
+   "a": 2,
+   "e": "Symptoms indicate excess thyroid hormone from over-replacement; myxoedema coma and adrenal crisis cause hypothermia and hypotension; thyroid storm is severe untreated hyperthyroidism."
+  },
+  {
+   "q": "A breastfeeding woman requires treatment for hyperthyroidism. Which drug is generally preferred after the first trimester?",
+   "o": [
+    "Carbimazole",
+    "Methimazole",
+    "Propylthiouracil",
+    "Radioactive iodine",
+    "Potassium iodide"
+   ],
+   "a": 1,
+   "e": "Methimazole/carbimazole are preferred during breastfeeding after the first trimester because they appear in lower amounts in milk; radioactive iodine is contraindicated."
+  },
+  {
+   "q": "A patient with suspected thyroid hormone resistance has high free T4 and high TSH without symptoms of hyperthyroidism. Which gene is most often mutated?",
+   "o": [
+    "TSHR",
+    "THRB",
+    "DAX1",
+    "RXRA",
+    "TPO"
+   ],
+   "a": 1,
+   "e": "Resistance to thyroid hormone is usually due to dominant-negative THRB mutations; TSHR causes hyperfunction, DAX1 causes adrenal hypoplasia, RXRA and TPO are not the classic cause."
+  },
+  {
+   "q": "A 45-year-old man with prostate cancer is started on an anti-androgen. How does it act?",
+   "o": [
+    "Blocks the androgen receptor",
+    "Increases testosterone synthesis",
+    "Stimulates TSH receptors",
+    "Blocks oestrogen receptors",
+    "Inhibits thyroid hormone receptors"
+   ],
+   "a": 0,
+   "e": "Anti-androgens bind androgen receptors and prevent testosterone action; they do not increase testosterone or act on TSH, oestrogen or thyroid receptors."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define a hormone receptor and state where thyroid hormone receptors are located.",
+   "marks": 5,
+   "answer": "A hormone receptor is a protein that binds a specific hormone and initiates a cellular response. Thyroid hormone receptors are nuclear receptors located inside target cells. Binding of T3 to its receptor changes gene transcription, increasing metabolic rate, heart rate and thermogenesis."
+  },
+  {
+   "q": "Compare T3 and T4 binding to thyroid hormone receptors.",
+   "marks": 5,
+   "answer": "T3 is the physiologically active thyroid hormone. It binds the thyroid hormone receptor with 10- to 15-fold greater affinity than T4. T4 is converted to T3 before binding. The hormone-receptor complex releases heat-shock proteins and dimerises with another receptor, such as RXR."
+  },
+  {
+   "q": "Name one disease caused by a thyroid hormone receptor mutation and state its inheritance.",
+   "marks": 5,
+   "answer": "Resistance to thyroid hormone is caused by a dominant-negative mutation in thyroid hormone receptor-beta. It results in inappropriate TSH secretion despite high thyroid hormone levels. The mutation is inherited in an autosomal dominant pattern."
+  },
+  {
+   "q": "Name one disease caused by a mutation in a nuclear hormone receptor gene and state the gene and inheritance.",
+   "marks": 5,
+   "answer": "Congenital adrenal hypoplasia is caused by mutation of the DAX1 (NR0B1) gene, a member of the nuclear hormone receptor family on Xp21. It is inherited in an X-linked pattern and causes adrenal insufficiency and hypogonadotropic hypogonadism."
+  },
+  {
+   "q": "Explain how hormone-receptor status guides treatment of luminal breast tumours.",
+   "marks": 5,
+   "answer": "Luminal breast tumours arise from luminal epithelial cells and are hormone-receptor driven. They are ER-positive and/or PR-positive and HER2-negative. This status indicates likely benefit from endocrine therapy that blocks oestrogen signalling or lowers oestrogen levels."
+  },
+  {
+   "q": "Describe one way spironolactone acts as a hormone-receptor antagonist.",
+   "marks": 5,
+   "answer": "Spironolactone binds the androgen receptor and acts as an anti-androgen, preventing testosterone from acting. It also interferes with thyroid hormone receptors. This receptor blockade underlies its hormonal adverse effects."
+  },
+  {
+   "q": "State the mechanism by which a nuclear hormone-receptor complex alters cell function.",
+   "marks": 5,
+   "answer": "The hormone binds its nuclear receptor, which releases heat-shock proteins and dimerises, either as a homodimer or heterodimer such as with RXR. The complex binds DNA response elements and changes gene transcription, altering protein synthesis and cell function."
+  },
+  {
+   "q": "Give one clinical example of a hormone-receptor-driven tumour in a low-resource setting.",
+   "marks": 5,
+   "answer": "ER-positive and/or PR-positive, HER2-negative luminal breast carcinoma is hormone-receptor driven. It is common in East African hospitals. Receptor testing guides endocrine treatment when available."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hormone receptors: their structure, mechanisms of action, clinical importance, examples of receptor-related disease, and application to patient care in low-resource hospitals.",
+   "marks": 20,
+   "answer": "**Definition and structure (4 marks)** Hormone receptors are proteins that bind specific hormones and initiate a cellular response. They are crucial for regulating physiological processes such as metabolism, growth and reproduction. Receptors may be located on the cell surface or inside the cell. Thyroid hormone receptors are nuclear receptors located inside target cells. **Mechanism of nuclear hormone receptors (4 marks)** The hormone binds its nuclear receptor, which releases heat-shock proteins and dimerises, either as a homodimer or heterodimer, for example with RXR. The complex binds DNA response elements and changes gene transcription. T4 is converted to T3, which binds the thyroid hormone receptor with 10- to 15-fold greater affinity than T4. This raises gene transcription, metabolic rate, heart rate and thermogenesis. **Clinical importance and examples (4 marks)** Receptor status guides diagnosis and treatment. Luminal breast tumours arise from luminal epithelial cells and are hormone-receptor driven, being ER-positive and/or PR-positive and HER2-negative. Resistance to thyroid hormone is usually due to a dominant-negative mutation in thyroid hormone receptor-beta, causing inappropriate TSH secretion. Congenital adrenal hypoplasia is caused by mutation of the DAX1 (NR0B1) gene, a nuclear hormone receptor family member on Xp21. **Receptor antagonists (4 marks)** Some drugs block hormone receptors. Spironolactone binds the androgen receptor and acts as an anti-androgen, preventing testosterone from acting, and it interferes with thyroid hormone receptors. Antagonism prevents the hormone from producing its normal cellular effect. **Application in low-resource hospitals (4 marks)** In East African and other low-resource hospitals, receptor testing may be unavailable. Clinicians should recognise hormone-related presentations, use clinical features and basic tests where available, and refer for receptor testing and endocrine therapy when possible. Safe prescribing requires awareness of hormonal adverse effects."
+  }
  ],
  "related": [
-  "Endocrine System",
-  "Steroid Hormones",
-  "Thyroid Hormones",
-  "Signal Transduction",
-  "Gene Regulation",
-  "Breast Cancer",
-  "Adrenal Insufficiency",
-  "Diabetes Mellitus"
+  "Thyroid physiology",
+  "Adrenal physiology",
+  "Reproductive endocrinology",
+  "Breast cancer biology",
+  "Gene transcription",
+  "Signal transduction",
+  "Nuclear receptors",
+  "Endocrine feedback loops"
  ],
  "kind": "physiology",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-04",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

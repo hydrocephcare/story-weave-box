@@ -1,186 +1,502 @@
 {
  "medical": true,
- "title": "Pediatric Gastroesophageal Reflux Disease",
+ "clinicalScope": "Gastroesophageal reflux disease in children in East African and low-resource hospitals",
+ "title": "Paediatric Gastroesophageal Reflux Disease",
  "subject": "Paediatrics",
- "summary": "GERD is the most common esophageal disorder in children, caused by frequent retrograde flow of gastric contents. Diagnosis relies on clinical features and selective testing, with severity staged by symptom frequency and complications.",
+ "summary": "Reflux means stomach contents flow back into the food pipe. Gastroesophageal reflux disease is when this happens often enough to cause distress, poor growth, or complications such as oesophageal inflammation or breathing problems.",
  "aka": [
   "GERD",
-  "Gastro‑oesophageal reflux disease"
+  "Gastro-oesophageal reflux disease",
+  "Acid reflux"
+ ],
+ "glance": [
+  {
+   "a": "Main cause",
+   "b": "Immature stomach valve in infants; neurological impairment or obesity in older children"
+  },
+  {
+   "a": "Key clue",
+   "b": "Frequent regurgitation with distress, poor weight gain, or recurrent cough"
+  },
+  {
+   "a": "First test",
+   "b": "Clinical history and examination; pH monitoring only in selected cases"
+  },
+  {
+   "a": "First care",
+   "b": "Feeding changes, thickened feeds, upright positioning, and treat underlying causes"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "GERD is pathological gastro‑oesophageal reflux that causes troublesome symptoms or complications. Diagnosis is clinical; objective testing is reserved for atypical or refractory cases.",
+   "h": "Definition and classification",
+   "p": "Gastroesophageal reflux disease is the passage of stomach contents into the oesophagus causing symptoms or complications. It is classified by symptom frequency and presence of complications.",
    "b": [
-    "Reflux of gastric contents ≥ twice weekly with associated distress",
-    "Complications such as oesophagitis, stricture, or failure to thrive"
+    "Reflux occurring at least twice weekly with associated distress defines disease in children",
+    "Mild disease means occasional regurgitation with normal growth",
+    "Moderate disease means daily symptoms with weight-for-age below minus two standard deviations",
+    "Severe disease includes failure to thrive, oesophagitis, stricture, or respiratory complications",
+    "Physiological reflux is common in infants and resolves without treatment",
+    "GERD is the most common oesophageal disorder in children of all ages"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It affects infants and children across East Africa, especially those with feeding immaturity or underlying illness. Exact regional figures are not certain.",
+   "b": [
+    "Most common oesophageal disorder in children of all ages",
+    "Common in low-resource hospitals where feeding support is limited",
+    "Higher risk in infants with immature gastro-oesophageal junction",
+    "Increased in children with cerebral palsy, seizures, chronic lung disease, or HIV",
+    "Older children with obesity are at greater risk",
+    "Pattern follows underlying neurological and nutritional status rather than person-to-person spread"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main cause is ineffective barrier at the gastro-oesophageal junction. Other factors increase the frequency or severity of reflux.",
+   "b": [
+    "Infantile feeding immaturity is the most common cause",
+    "Neurological impairment such as cerebral palsy or seizures increases risk",
+    "Obesity raises risk in older children",
+    "Chronic lung disease including bronchopulmonary dysplasia is associated",
+    "HIV infection can delay gastric emptying and worsen reflux",
+    "Prematurity and low birth weight contribute to immature anti-reflux mechanisms"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Gastric contents move backward through a weak gastro-oesophageal junction into the oesophagus. Repeated exposure irritates the lining and can cause complications.",
+   "b": [
+    "Weak lower oesophageal sphincter allows gastric contents to enter the oesophagus",
+    "Delayed gastric emptying increases volume available to reflux",
+    "Acid and enzymes injure oesophageal mucosa causing pain and distress",
+    "Recurrent injury leads to inflammation, strictures, or respiratory symptoms",
+    "Aspiration of refluxed material causes cough or wheezing",
+    "Persistent poor intake and nutrient loss result in failure to thrive"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Gastroesophageal reflux disease (GERD) in children is caused by frequent retrograde flow of gastric contents, leading to inflammation and structural changes in the esophagus and stomach.",
+   "b": [
+    "Gross pathology shows inflamed, erythematous esophageal mucosa with erosions or ulcers in severe cases.",
+    "Microscopic findings include mucosal edema, neutrophilic infiltration, and in chronic cases, columnar metaplasia (Barrett esophagus).",
+    "The lower esophageal sphincter (LES) may be incompetent, allowing gastric contents to reflux.",
+    "Chronic inflammation can lead to esophageal stricture, a narrowing of the esophagus.",
+    "Delayed gastric emptying is a common contributing factor in pediatric GERD.",
+    "Reflux can also cause respiratory complications like bronchial irritation or aspiration."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Clinical presentation varies by age, ranging from simple regurgitation in infants to more complex symptoms in older children, including respiratory issues and failure to thrive.",
+   "b": [
+    "Infants: effortless regurgitation, arching, irritability, and poor weight gain.",
+    "Toddlers and older children: heartburn, chest pain, dysphagia, and chronic cough.",
+    "Respiratory symptoms include recurrent pneumonia, wheezing, and hoarseness.",
+    "Complications include esophagitis, esophageal stricture, and failure to thrive.",
+    "Barrett esophagus is a long-term complication characterized by intestinal metaplasia.",
+    "Growth failure and nutritional deficits may occur due to chronic pain and feeding refusal."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed history focuses on symptom patterns, triggers, and impact on growth, while examination assesses for signs of dehydration, failure to thrive, and respiratory involvement.",
+   "b": [
+    "History: frequency of regurgitation, associated distress, feeding difficulties, and weight gain patterns.",
+    "Ask about triggers: feeding position, certain foods, or medications that worsen symptoms.",
+    "Examine for signs of failure to thrive, including low weight-for-age and poor growth curves.",
+    "Check for respiratory signs like chronic cough, wheezing, or recurrent infections.",
+    "Assess for oral health issues, such as dental enamel erosion from acid reflux.",
+    "Look for signs of esophageal stricture, such as dysphagia or food refusal."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis relies on clinical features and selective testing, with severity staged by symptom frequency and complications, including endoscopy and pH monitoring for confirmation.",
+   "t": [
+    {
+     "a": "Upper GI endoscopy",
+     "b": "Directly visualizes esophagitis, ulcers, or stricture; confirms diagnosis and biopsies for Barrett esophagus."
+    },
+    {
+     "a": "24-hour pH monitoring",
+     "b": "Measures acid reflux episodes; >4% of time with pH <4 indicates significant GERD."
+    },
+    {
+     "a": "Barium swallow",
+     "b": "Shows esophageal dilation, stricture, or reflux; less sensitive than endoscopy but useful for structural assessment."
+    },
+    {
+     "a": "Esophageal pH-impedance",
+     "b": "Detects non-acid reflux; useful when symptoms persist despite acid suppression therapy."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "In children, effortless regurgitation after feeds is common and often benign. Persistent symptoms with poor growth or respiratory distress suggest disease rather than simple reflux.",
+   "b": [
+    "Physiologic infant regurgitation: happy spitter, normal growth, resolves by 12-18 months.",
+    "Cow's milk protein allergy: vomiting, blood or mucus in stool, eczema, often family history.",
+    "Infection: vomiting with fever, diarrhoea, lethargy, or acute onset after well period.",
+    "Pyloric hypertrophy: projectile non-bilious vomiting in young infant, visible gastric peristalsis.",
+    "Intestinal obstruction: bilious vomiting, abdominal distension, no stool, surgical emergency.",
+    "Eosinophilic oesophagitis: older child, dysphagia, food impaction, atopic history."
    ],
    "t": [
     {
-     "a": "Trial of proton‑pump inhibitor (PPI) for 4–8 weeks",
-     "b": "Does the child improve? A positive response supports GERD when endoscopy is unavailable"
+     "a": "Trial of extensively hydrolysed or amino acid formula",
+     "b": "Improvement supports cow's milk protein allergy; no response makes GERD more likely."
     },
     {
-     "a": "Upper GI endoscopy with biopsy",
-     "b": "Is there erosive oesophagitis or Barrett’s? Presence confirms mucosal damage; absence does not exclude GERD"
-    },
-    {
-     "a": "24‑hour pH‑impedance study (if available)",
-     "b": "What is the acid exposure time? >6 % of recording time indicates abnormal reflux"
+     "a": "Abdominal ultrasound",
+     "b": "Pyloric hypertrophy shows thickened pyloric muscle and elongated pyloric channel."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by symptom frequency, impact on growth, and presence of complications.",
+   "p": "Staging guides whether to start with feeding changes alone or add acid suppression. Severity is based on symptom frequency, growth, and complications.",
    "b": [
-    "Mild: occasional regurgitation, no growth impact",
-    "Moderate: daily symptoms, weight‑for‑age <‑2 SD or recurrent cough",
-    "Severe: failure to thrive, oesophagitis, stricture, or respiratory complications"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Most cases are functional, but several conditions increase reflux risk, especially in low‑resource settings.",
-   "b": [
-    "Infantile feeding immaturity (most common)",
-    "Neurological impairment (cerebral palsy, seizures)",
-    "Obesity (in older children)",
-    "Chronic lung disease (e.g., bronchopulmonary dysplasia)",
-    "HIV infection – delayed gastric emptying",
-    "Tuberculosis mediastinal lymphadenitis – external compression",
-    "Helicobacter pylori infection – altered gastric motility"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation varies with age; younger infants cannot verbalise discomfort.",
-   "b": [
-    "Infants: frequent regurgitation, irritability, poor weight gain, arching of back",
-    "Toddlers: chronic cough, wheeze, recurrent otitis media, refusal to eat",
-    "School‑age: heartburn, retrosternal pain, dysphagia, nocturnal vomiting"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations are guided by red‑flag features or failure to respond to empiric therapy.",
-   "b": [
-    "Baseline CBC, electrolytes – look for anemia or dehydration",
-    "Chest X‑ray – assess for aspiration pneumonia when respiratory symptoms dominate"
+    "Mild: regurgitation less than twice weekly, normal weight gain, no distress.",
+    "Moderate: symptoms twice weekly or more, weight-for-age below minus 2 SD, or recurrent cough.",
+    "Severe: failure to thrive, oesophagitis, stricture, haematemesis, or chronic respiratory symptoms.",
+    "Refractory: symptoms persist despite correct acid suppression and feeding measures.",
+    "Complicated: anaemia from oesophageal blood loss, respiratory aspiration, or feeding refusal."
    ],
    "t": [
     {
-     "a": "Upper GI endoscopy",
-     "b": "Is there mucosal injury? Erosive changes confirm severe disease; biopsies rule out eosinophilic oesophagitis"
-    },
-    {
-     "a": "24‑hour pH‑impedance (if present)",
-     "b": "What is the acid exposure? >6 % supports pathological reflux; normal study suggests functional vomiting"
+     "a": "Weight-for-age z score",
+     "b": "Below minus 2 SD indicates significant growth faltering and pushes staging to moderate or severe."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that demand urgent evaluation.",
+   "h": "Management, step by step",
+   "p": "Start with non-drug measures in all infants; reserve medicines for troublesome or complicated disease. Review response after two to four weeks and stop if no benefit.",
    "b": [
-    "Failure to thrive despite adequate calories",
-    "Oesophageal stricture or ulceration",
-    "Recurrent aspiration pneumonia",
-    "Hematemesis or melena",
-    "Severe chest pain mimicking cardiac disease"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat underlying contributors, then use pharmacologic and non‑pharmacologic measures.",
-   "b": [
-    "Positioning: keep infant upright ≥30 min after feeds",
-    "Thickened feeds (rice cereal) for infants – reduces reflux volume",
-    "Weight optimisation in overweight children",
-    "Avoidance of tobacco smoke and herbal irritants"
+    "Thicken feeds with cereal or use thickened formula where available and safe.",
+    "Feed upright, burp frequently, avoid overfeeding and tight nappies or abdominal pressure.",
+    "Trial cow's milk protein elimination in breastfed mother or hydrolysed formula if allergy suspected.",
+    "Start acid suppression only for moderate-severe symptoms, oesophagitis, or failure to thrive.",
+    "Use prokinetics only when delayed gastric emptying is strongly suspected and benefits outweigh risks.",
+    "Refer for surgery only for life-threatening complications refractory to maximal medical therapy."
    ],
    "t": [
     {
-     "a": "Proton‑pump inhibitor (e.g., omeprazole)",
-     "b": "When is a PPI indicated? Persistent symptoms after lifestyle measures; reduces acid exposure and promotes healing"
+     "a": "Upper gastrointestinal contrast study",
+     "b": "Shows hiatal hernia or malrotation but does not diagnose reflux by itself."
     },
     {
-     "a": "H2‑receptor antagonist (e.g., ranitidine)",
-     "b": "When is an H2 blocker used? Mild/moderate disease or as step‑down after PPI; less potent acid suppression"
-    },
-    {
-     "a": "Prokinetic (e.g., metoclopramide)",
-     "b": "When is a prokinetic added? Documented delayed gastric emptying; improves gastric motility"
+     "a": "Oesophageal pH monitoring",
+     "b": "Confirms acid reflux when diagnosis is uncertain or symptoms persist despite treatment."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular review ensures symptom control, growth, and detection of complications.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Acid suppression reduces oesophageal injury but does not stop non-acid reflux. Use the shortest effective course and reassess regularly.",
    "b": [
-    "Re‑assess weight and growth every 4–6 weeks until stable",
-    "Repeat endoscopy only if alarm symptoms develop",
-    "Educate caregivers on feeding techniques and avoidance of triggers"
+    "Proton pump inhibitor: irreversibly blocks gastric H+/K+ ATPase, reducing acid secretion; absorbed poorly from food, metabolised in liver, excreted in urine; headache, diarrhoea, abdominal pain, increased infection risk; avoid with known hypersensitivity; interacts with clopidogrel and some antifungals; monitor symptoms, growth, and vitamin B12 with long use."
+   ],
+   "t": [
+    {
+     "a": "Proton pump inhibitor",
+     "b": "First-line acid suppression for moderate-severe paediatric GERD; stop if no response after four weeks."
+    },
+    {
+     "a": "H2 receptor antagonist",
+     "b": "Alternative acid blocker; tolerance develops with continuous use, so reserve for short courses or breakthrough symptoms."
+    },
+    {
+     "a": "Prokinetic agent",
+     "b": "May improve gastric emptying but cardiac and neurological adverse effects limit routine use."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Differential diagnoses share vomiting or cough but differ in pathophysiology.",
+   "h": "Complications and red flags",
+   "p": "Stomach contents moving back into the food pipe can injure the lining and affect breathing and growth. Repeated reflux may cause inflammation, narrowing, poor weight gain, or lung problems.",
    "b": [
-    "Eosinophilic oesophagitis – allergic inflammation, often with food triggers",
-    "Pyloric stenosis – projectile vomiting in 3–6 week infants, palpable olive mass",
-    "Gastroenteritis – acute diarrhoea, fever, short‑duration vomiting"
+    "Oesophagitis: inflamed food-pipe lining causing pain, feeding refusal, or blood in vomit.",
+    "Stricture: repeated injury narrows the food pipe, leading to difficult swallowing and food impaction.",
+    "Failure to thrive: poor weight gain or weight loss from reduced intake and nutrient loss.",
+    "Respiratory complications: recurrent cough, wheeze, aspiration pneumonia, or apnoea from reflux.",
+    "Red flags: bilious or blood-stained vomit, projectile vomiting, lethargy, fever, or severe abdominal distension.",
+    "Urgent referral: failure to thrive, dysphagia, recurrent aspiration, or haematemesis."
+   ],
+   "t": [
+    {
+     "a": "Upper gastrointestinal endoscopy",
+     "b": "Shows oesophagitis, strictures, or Barrett-type changes; biopsies confirm inflammation or exclude other causes."
+    },
+    {
+     "a": "Barium swallow",
+     "b": "Demonstrates reflux, hiatal hernia, or strictures; less sensitive than endoscopy for mucosal injury."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain investigations may be falsely reassuring.",
+   "h": "Mother, baby and child",
+   "p": "Reflux is common in infants because the valve between stomach and food pipe is immature. Most babies improve with time, but some groups need closer assessment.",
    "b": [
-    "Normal pH study does not exclude non‑acid reflux; impedance needed for full picture",
-    "Absence of erosive changes on endoscopy does not rule out symptomatic GERD"
+    "Pregnancy: maternal reflux does not cause infant reflux; treat maternal symptoms with lifestyle measures first.",
+    "Breastfeeding: continue breastfeeding; thickened feeds may help formula-fed babies with frequent regurgitation.",
+    "Newborns: effortless posseting after feeds is normal if the baby is happy and gaining weight.",
+    "Children: older children report heartburn, regurgitation, chest pain, or chronic cough after meals.",
+    "Older people: not a paediatric focus; consider medication side effects and comorbidities if relevant.",
+    "Kidney and liver disease: dose and choice of acid-reducing drugs may need adjustment; seek specialist advice.",
+    "HIV: associated with delayed gastric emptying and more severe or persistent reflux symptoms."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most infant reflux resolves as the digestive system matures. Persistent or severe disease needs monitoring to prevent complications and support normal growth.",
+   "b": [
+    "Primary prevention: avoid overfeeding, keep the baby upright after feeds, and avoid tobacco smoke exposure.",
+    "Secondary prevention: early recognition of poor weight gain, feeding refusal, or respiratory symptoms allows prompt treatment.",
+    "Tertiary prevention: treat oesophagitis and strictures to prevent recurrence, feeding problems, and further growth failure.",
+    "Vaccination: no vaccine prevents gastroesophageal reflux disease.",
+    "Screening: routine screening is not recommended; assess children with alarm features or chronic respiratory disease.",
+    "Public health: promote breastfeeding, safe feeding practices, nutrition support, and smoke-free homes.",
+    "Follow-up: review weight, feeding, and symptoms regularly; escalate if red flags or complications develop.",
+    "Prognosis: most infants improve by 12 to 18 months; older children and those with neurological impairment may have longer courses."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe weight loss or failure to thrive",
-  "Recurrent aspiration pneumonia",
-  "Bleeding from the gastrointestinal tract",
-  "Persistent vomiting with dehydration"
+  "bilious or blood-stained vomiting",
+  "projectile vomiting in an infant under two months",
+  "failure to gain weight or weight loss",
+  "choking, cyanosis, or recurrent apnoea",
+  "recurrent pneumonia or wheeze not responding to treatment",
+  "severe chest pain or difficulty swallowing",
+  "vomiting that persists despite feeding changes"
  ],
  "faq": [
   {
-   "q": "Why is GERD common in infants?",
-   "a": "Infants have a short, immature oesophagus and a predominantly liquid diet, which predisposes to frequent reflux."
+   "q": "What is gastroesophageal reflux disease in children?",
+   "a": "It is the backward flow of stomach contents into the oesophagus happening at least twice a week and causing distress, poor growth, or complications."
   },
   {
-   "q": "Can a therapeutic trial replace endoscopy?",
-   "a": "In low‑resource settings a 4‑week PPI trial is acceptable when alarm features are absent; lack of response prompts further testing."
+   "q": "How is it different from normal infant posseting?",
+   "a": "Normal posseting is effortless, the baby is happy and growing well, and no treatment is needed."
   },
   {
-   "q": "When should surgery be considered?",
-   "a": "If symptoms persist despite maximal medical therapy, or if complications such as stricture or severe respiratory disease develop."
+   "q": "When are tests needed?",
+   "a": "Tests are used when symptoms are severe, do not improve with simple measures, or when warning signs are present."
   }
  ],
  "exam": [
-  "A 6‑month‑old presents with daily regurgitation and weight‑for‑age −3 SD. What is your next step — assess growth, start a PPI trial, and arrange feeding modification before endoscopy.",
-  "A child on long‑term PPI develops recurrent respiratory infections. Explain why this may be related — acid suppression can alter gastric flora and increase aspiration risk.",
-  "How does eosinophilic oesophagitis differ from GERD on endoscopy — GERD shows erosive changes; eosinophilic oesophagitis shows rings, furrows, and eosinophil‑rich infiltrate.",
-  "A toddler with HIV presents with chronic cough and vomiting. Which additional cause should you consider — mediastinal TB lymphadenitis causing extrinsic oesophageal compression.",
-  "Why are prokinetics not first‑line in infants with GERD — they have limited evidence, risk extrapyramidal effects, and are reserved for documented delayed gastric emptying.",
-  "Describe the positioning strategy for an infant with GERD — keep upright ≥30 minutes after each feed and avoid supine sleep for the first 6 months.",
-  "What red‑flag symptom mandates urgent endoscopy — haematemesis or melena indicating possible ulceration.",
-  "Explain why a normal 24‑hour pH study does not exclude GERD — non‑acid reflux can still cause symptoms; impedance testing is required for detection."
+  "What distinguishes GERD from normal infant regurgitation? — GERD causes distress, poor weight gain, or complications; normal regurgitation is effortless with a happy, thriving baby.",
+  "What are the common causes in this setting? — Feeding immaturity in infants, neurological impairment, obesity in older children, chronic lung disease, and HIV-related delayed gastric emptying.",
+  "How is severity staged? — Mild: occasional regurgitation without growth impact; Moderate: daily symptoms with weight-for-age below minus two standard deviations or recurrent cough; Severe: failure to thrive, oesophagitis, stricture, or respiratory complications.",
+  "Why avoid routine acid suppression in uncomplicated infant reflux? — It does not improve simple effortless regurgitation and may increase infection risk.",
+  "What warning signs require urgent referral? — Bilious or blood-stained vomiting, projectile vomiting under two months, failure to thrive, apnoea, choking, cyanosis, or recurrent pneumonia.",
+  "What does an upper gastrointestinal contrast study show? — It demonstrates reflux and can identify hiatal hernia or anatomical obstruction but does not confirm oesophageal inflammation.",
+  "Why is oesophageal pH monitoring used selectively? — It measures acid exposure in the oesophagus and is reserved for severe or treatment-resistant cases.",
+  "What complications can arise from long-standing reflux? — Oesophagitis, stricture, failure to thrive, and recurrent respiratory symptoms such as cough, wheeze, or pneumonia.",
+  "What feeding measures help an infant with reflux? — Thicken feeds when appropriate, smaller and more frequent feeds, and keep the infant upright after feeds.",
+  "What is the role of prokinetic drugs? — They are not routinely recommended because of limited benefit and potential adverse effects.",
+  "When is surgical referral considered? — For severe complications such as refractory stricture, recurrent aspiration pneumonia, or failure to thrive despite optimal medical management."
+ ],
+ "mcqs": [
+  {
+   "q": "A 9-month-old infant regurgitates after most feeds but is gaining weight appropriately and is otherwise well. What is the most likely diagnosis?",
+   "o": [
+    "Physiological gastroesophageal reflux",
+    "Gastroesophageal reflux disease",
+    "Cow's milk protein allergy",
+    "Pyloric stenosis",
+    "Intussusception"
+   ],
+   "a": 0,
+   "e": "Happy spitters with normal weight gain have physiological reflux; GERD requires troublesome symptoms or complications such as poor growth, oesophagitis or respiratory problems."
+  },
+  {
+   "q": "A 4-year-old with cerebral palsy has daily regurgitation, recurrent cough and weight-for-age below -2 SD. How is this GERD best staged?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Physiological",
+    "Barrett oesophagus"
+   ],
+   "a": 1,
+   "e": "Daily symptoms with weight-for-age below -2 SD or recurrent cough fit moderate GERD; severe disease requires failure to thrive, oesophagitis, stricture or respiratory complications."
+  },
+  {
+   "q": "Which investigation directly demonstrates acid exposure in the distal oesophagus over 24 hours?",
+   "o": [
+    "Oesophageal pH monitoring",
+    "Barium swallow",
+    "Upper gastrointestinal endoscopy",
+    "Chest radiograph",
+    "Gastric emptying study"
+   ],
+   "a": 0,
+   "e": "Twenty-four-hour pH monitoring measures distal oesophageal acid exposure; endoscopy shows mucosal injury, barium swallow assesses anatomy, and gastric emptying studies assess transit."
+  },
+  {
+   "q": "A child with GERD has delayed gastric emptying. Which associated condition most likely explains this?",
+   "o": [
+    "HIV infection",
+    "Physiological infant reflux",
+    "Obesity",
+    "Term birth",
+    "Exclusive breastfeeding"
+   ],
+   "a": 0,
+   "e": "HIV infection is associated with delayed gastric emptying and GERD; physiological infant reflux is common and usually resolves without delayed emptying as the main feature."
+  },
+  {
+   "q": "Which finding indicates complicated severe GERD rather than uncomplicated reflux?",
+   "o": [
+    "Failure to thrive",
+    "Occasional regurgitation",
+    "Post-prandial hiccups",
+    "Normal weight gain",
+    "Happy spitter"
+   ],
+   "a": 0,
+   "e": "Failure to thrive is a complication indicating severe GERD; occasional regurgitation with normal growth is uncomplicated physiological reflux."
+  },
+  {
+   "q": "Which feature most strongly supports pathological GERD in an infant?",
+   "o": [
+    "Regurgitation with weight loss",
+    "Regurgitation after feeds",
+    "Regurgitation when lying down",
+    "Regurgitation with burping",
+    "Regurgitation in a thriving infant"
+   ],
+   "a": 0,
+   "e": "Weight loss or failure to thrive suggests pathological GERD; isolated regurgitation in a thriving infant is usually physiological."
+  },
+  {
+   "q": "A 6-month-old infant with frequent regurgitation after feeds is thriving well, has no respiratory symptoms, and a normal examination. What is the best initial management?",
+   "o": [
+    "Start proton pump inhibitor therapy",
+    "Thicken feeds and keep upright after feeds",
+    "Perform 24-hour pH monitoring",
+    "Order an upper gastrointestinal contrast study",
+    "Refer for fundoplication surgery"
+   ],
+   "a": 1,
+   "e": "Thriving infants with uncomplicated reflux need conservative measures such as feed thickening and upright positioning after feeds. Acid suppression, invasive testing, and surgery are reserved for complicated or severe disease."
+  },
+  {
+   "q": "A 3-year-old child with cerebral palsy has daily regurgitation, recurrent cough, and weight-for-age below minus 2 standard deviations. How should this GERD be staged?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Refractory",
+    "Physiological reflux"
+   ],
+   "a": 1,
+   "e": "Daily symptoms with growth faltering below minus 2 standard deviations fit moderate GERD. Severe disease requires failure to thrive, oesophagitis, stricture, or major respiratory complications."
+  },
+  {
+   "q": "A 10-year-old obese child has heartburn and regurgitation twice weekly with distress. What is the most appropriate first step?",
+   "o": [
+    "Start long-term proton pump inhibitor",
+    "Advise weight reduction and dietary modification",
+    "Perform oesophageal manometry",
+    "Schedule oesophagogastroduodenoscopy",
+    "Begin prokinetic therapy"
+   ],
+   "a": 1,
+   "e": "Initial management of uncomplicated twice-weekly symptomatic reflux focuses on lifestyle measures including weight reduction and dietary changes. Testing and medication are reserved for alarm features or inadequate response."
+  },
+  {
+   "q": "Which complication of chronic GERD is best described as replacement of normal oesophageal squamous epithelium by columnar epithelium?",
+   "o": [
+    "Oesophageal stricture",
+    "Barrett oesophagus",
+    "Oesophageal ulcer",
+    "Oesophageal web",
+    "Mallory-Weiss tear"
+   ],
+   "a": 1,
+   "e": "Barrett oesophagus is columnar metaplasia of the distal oesophagus caused by chronic acid exposure. Stricture is narrowing, ulcer is mucosal loss, and the others are unrelated to this epithelial change."
+  },
+  {
+   "q": "A 2-year-old child with severe GERD and failure to thrive has not improved after conservative measures and acid suppression. What is the next appropriate step?",
+   "o": [
+    "Continue current therapy indefinitely",
+    "Add a prokinetic agent",
+    "Refer for surgical fundoplication",
+    "Perform barium swallow only",
+    "Stop all treatment and observe"
+   ],
+   "a": 2,
+   "e": "Refractory severe GERD with failure to thrive despite medical therapy may warrant surgical fundoplication after specialist assessment. Continuing ineffective therapy or stopping treatment is inappropriate."
+  },
+  {
+   "q": "A 4-year-old child with GERD has recurrent wheezing and aspiration pneumonia. Which feature indicates severe rather than moderate disease?",
+   "o": [
+    "Daily regurgitation",
+    "Weight-for-age below minus 2 standard deviations",
+    "Respiratory complications such as aspiration pneumonia",
+    "Heartburn twice weekly",
+    "Occasional vomiting after feeds"
+   ],
+   "a": 2,
+   "e": "Respiratory complications such as aspiration pneumonia define severe GERD. Daily symptoms and growth below minus 2 standard deviations indicate moderate disease unless complications are present."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 6-month-old infant vomits after most feeds but is growing well and has no respiratory symptoms. What is the likely diagnosis and initial management?",
+   "marks": 5,
+   "answer": "Physiologic gastroesophageal reflux. Reassure parents. Thicken feeds where culturally appropriate. Burp after feeds. Keep infant upright after feeding. Avoid overfeeding. Review growth at each visit. Stop cow's milk protein if allergy is suspected."
+  },
+  {
+   "q": "A 3-year-old with cerebral palsy has daily regurgitation, recurrent cough and poor weight gain. How is GERD staged and what are two red-flag features?",
+   "marks": 5,
+   "answer": "Moderate to severe GERD due to daily symptoms, respiratory symptoms and weight-for-age below minus 2 standard deviations. Red flags: bilious vomiting and haematemesis. Other red flags: failure to thrive and oesophagitis."
+  },
+  {
+   "q": "Name two investigations useful when GERD diagnosis is uncertain or complications are suspected.",
+   "marks": 5,
+   "answer": "Oesophageal pH monitoring to document acid reflux. Upper gastrointestinal contrast study to assess anatomy and exclude malrotation. Endoscopy with biopsy to detect oesophagitis or Barrett oesophagus."
+  },
+  {
+   "q": "A 10-year-old obese child has daily heartburn. Give three lifestyle measures before medication.",
+   "marks": 5,
+   "answer": "Weight reduction. Avoid meals within two to three hours of lying down. Elevate the head of the bed. Avoid trigger foods such as chocolate, caffeine and fatty foods. Avoid tight clothing around the abdomen."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss gastroesophageal reflux disease in children: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Infantile feeding immaturity is the most common cause. Neurological impairment such as cerebral palsy or seizures increases risk. Obesity in older children is a cause. Chronic lung disease including bronchopulmonary dysplasia predisposes to reflux. HIV infection can delay gastric emptying and worsen reflux. **Mechanism (4 marks)** Reflux occurs when gastric contents pass retrogradely into the oesophagus because the lower oesophageal sphincter relaxes inappropriately or is weak. Delayed gastric emptying increases gastric volume and pressure. In infants, a short intra-abdominal oesophagus and liquid diet make regurgitation common. Acid and pepsin injure the oesophageal mucosa when contact is prolonged. **Clinical features (4 marks)** Infants show effortless regurgitation after feeds, irritability and back arching. Older children report heartburn or retrosternal burning. Recurrent cough, wheeze or hoarseness suggests airway involvement. Poor weight gain or failure to thrive indicates significant disease. Blood in vomit or anaemia suggests oesophagitis. **Investigations (4 marks)** Diagnosis is often clinical. Oesophageal pH monitoring confirms acid reflux when the diagnosis is uncertain. Upper gastrointestinal contrast imaging assesses anatomy and excludes malrotation. Endoscopy with biopsy identifies oesophagitis, stricture or Barrett oesophagus. A trial of acid suppression can support the diagnosis. **Management (4 marks)** Thicken feeds and keep infants upright after feeding. Burp regularly and avoid overfeeding. Older children should lose weight if obese and avoid late meals and trigger foods. Acid suppression is reserved for troublesome symptoms or complications. Fundoplication is considered for severe refractory disease with failure to thrive or respiratory complications. **Complications (4 marks)** Oesophagitis causes pain and bleeding. Stricture leads to dysphagia and food impaction. Failure to thrive results from poor intake and nutrient loss. Respiratory complications include recurrent cough, wheeze, aspiration and pneumonia. Barrett oesophagus is a late premalignant change."
+  }
  ],
  "related": [
-  "Eosinophilic oesophagitis",
-  "Pyloric stenosis",
-  "Aspiration pneumonia",
-  "Feeding difficulties in infants",
-  "Pediatric obesity",
-  "HIV‑related gastrointestinal disease"
+  "normal infant regurgitation",
+  "cow's milk protein allergy",
+  "pyloric stenosis",
+  "oesophagitis",
+  "failure to thrive",
+  "aspiration pneumonia",
+  "hiatal hernia",
+  "neurodisability and feeding"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-19",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

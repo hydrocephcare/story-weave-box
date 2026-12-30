@@ -1,112 +1,426 @@
 {
  "medical": true,
+ "clinicalScope": "Hookworm intestinal nematode infection causing chronic blood loss and iron-deficiency anaemia in children and pregnant women in low-resource settings.",
+ "title": "Hookworm infection",
  "subject": "Microbiology & immunology",
- "summary": "Hookworm are blood‑feeding intestinal nematodes that cause chronic iron‑deficiency anemia, especially in children and pregnant women in low‑resource settings.",
+ "summary": "Hookworms are intestinal worms that attach to the gut wall and suck blood, leading to tiredness and anaemia, especially in children and pregnant women where sanitation is poor. Technically, they are nematodes whose infective larvae penetrate skin, migrate through the lungs, mature in the small intestine, and cause chronic iron-deficiency anaemia.",
  "aka": [
-  "Ancylostoma duodenale",
-  "Necator americanus",
-  "hookworm infection"
+  "Ancylostomiasis",
+  "Necatoriasis",
+  "Ground itch"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Necator americanus or Ancylostoma duodenale, blood-feeding intestinal nematodes."
+  },
+  {
+   "a": "Spread",
+   "b": "Infective L3 larvae penetrate intact skin, usually bare feet on contaminated soil."
+  },
+  {
+   "a": "Key test",
+   "b": "Fresh stool microscopy for oval thin-shelled hookworm eggs; cannot distinguish species."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Albendazole or mebendazole plus iron for anaemia; repeat treatment after reinfection risk."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Hookworm infection is a common soil‑transmitted helminthiasis in tropical and subtropical regions. The adult worms live in the small intestine and feed on host blood, leading to chronic anemia and protein loss.",
+   "h": "Classification and overview",
+   "p": "Hookworms are blood-feeding intestinal nematodes in the order Strongylida. Two species infect humans: Necator americanus and Ancylostoma duodenale.",
    "b": [
-    "Prevalent where sanitation is poor",
-    "Most common in children, pregnant women, and agricultural workers"
+    "Classified as phylum Nematoda, class Secernentea, order Strongylida, family Ancylostomidae.",
+    "Necator americanus is the commonest species worldwide and in East Africa.",
+    "Ancylostoma duodenale is more common in parts of Asia and the Mediterranean.",
+    "Adult worms live in the small intestine and attach to the mucosa with buccal teeth or cutting plates.",
+    "They ingest blood and tissue fluid, causing chronic intestinal blood loss.",
+    "Heavy infection in children can cause protein malnutrition and growth impairment."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Ancylostoma duodenale and Necator americanus are slender, reddish‑brown nematodes with a characteristic hook‑shaped anterior end. They are dioecious; females lay up to 10,000 eggs daily.",
+   "h": "Morphology and structure",
+   "p": "Adult hookworms are small, pale, cylindrical worms with a curved anterior end. Eggs passed in faeces are oval with thin, colourless shells.",
    "b": [
-    "Eggs are oval, thin‑shelled, embryonated in soil",
-    "L3 larvae are infective, motile, and can penetrate intact skin"
+    "Adults measure 5 to 13 millimetres, with females larger than males.",
+    "The buccal capsule has teeth in Ancylostoma or cutting plates in Necator.",
+    "Eggs are 60 to 75 micrometres by 35 to 40 micrometres and contain early cleavage stages when passed.",
+    "Eggs hatch in warm moist soil into rhabditiform L1 larvae within one to two days.",
+    "L1 larvae moult twice in soil to become infective, motile L3 larvae.",
+    "L3 larvae survive weeks in soil but are killed by drying, freezing, or direct sunlight."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Infective L3 larvae in contaminated soil penetrate bare skin, enter the bloodstream, migrate to the lungs, ascend the bronchial tree, are swallowed, and mature in the duodenum.",
+   "h": "Virulence factors",
+   "p": "Hookworms cause injury mainly by attaching to the intestinal mucosa and feeding on blood. They also secrete anticoagulants that prolong bleeding after detachment.",
    "b": [
-    "Development to adult takes 4–6 weeks",
-    "Eggs passed in stool require warm, moist soil to hatch"
+    "Buccal teeth or cutting plates latch onto villi and rupture capillaries.",
+    "Anticoagulant proteins such as ancylostomatin inhibit host blood clotting.",
+    "Anti-inflammatory molecules suppress local immune responses at the attachment site.",
+    "Each adult worm can cause daily blood loss of 0.03 to 0.2 millilitres.",
+    "L3 skin penetration causes an itchy papular rash called ground itch.",
+    "Lung migration during L3 passage may cause cough and transient pneumonitis."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Chronic blood loss from worm attachment leads to iron‑deficiency anemia, fatigue, and growth retardation. Heavy infection can cause intestinal obstruction in children.",
+   "h": "Transmission and epidemiology",
+   "p": "Transmission occurs when infective L3 larvae penetrate intact skin from contaminated soil. There is no direct person-to-person spread.",
    "b": [
-    "Anemia severity correlates with worm burden",
-    "Associated with malnutrition and impaired cognitive development"
+    "Infective L3 larvae penetrate skin, commonly of bare feet, ankles, or hands.",
+    "Larvae travel via blood to the lungs, break into alveoli, ascend the airway, and are swallowed.",
+    "Ancylostoma duodenale can also be transmitted by ingestion of L3 larvae.",
+    "Risk is highest where open defecation occurs and people walk barefoot on moist soil.",
+    "Children, pregnant women, farmers, and miners are most heavily exposed.",
+    "Reinfection is frequent because immunity is weak and short-lived."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Demonstration of characteristic eggs in stool is the gold standard. In low‑resource settings, a simple wet mount may suffice; concentration techniques increase sensitivity.",
+   "h": "Pathogenesis and host response",
+   "p": "Hookworm eggs pass in faeces and hatch in warm moist soil. Infective larvae penetrate skin, travel through blood to lungs, are swallowed, mature in the small intestine, and suck blood, causing iron loss and anaemia.",
+   "b": [
+    "Eggs passed in faeces hatch into larvae in warm moist soil.",
+    "L3 larvae penetrate intact skin, often through bare feet.",
+    "Larvae migrate via blood to lungs, then are swallowed.",
+    "Adult worms attach to small bowel mucosa and suck blood.",
+    "Chronic blood loss causes iron-deficiency anaemia, especially in children and pregnant women.",
+    "Eosinophilia may occur during larval migration."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Most infections are silent. Heavy infection causes itchy skin entry sites, cough during lung passage, and anaemia from chronic intestinal blood loss.",
+   "b": [
+    "Itchy papular rash at skin entry site, often on feet.",
+    "Cough or wheeze during larval lung migration.",
+    "Abdominal discomfort or diarrhoea with adult intestinal worms.",
+    "Pallor and fatigue from iron-deficiency anaemia.",
+    "Children may show poor growth and reduced school performance.",
+    "Severe infection can cause protein loss and oedema."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Stool microscopy finds hookworm eggs; blood tests show anaemia and eosinophilia. Eggs cannot reliably distinguish hookworm species.",
+   "b": [
+    "Fresh stool microscopy shows oval thin-shelled hookworm eggs.",
+    "Concentration techniques improve detection in light infection.",
+    "Haemoglobin low with microcytic red cells supports iron-deficiency anaemia.",
+    "Serum ferritin low confirms iron deficiency.",
+    "Peripheral blood eosinophilia common during larval migration.",
+    "Stool ova and parasite exam does not identify species reliably."
+   ],
    "t": [
     {
-     "a": "Stool microscopy (direct wet mount or concentration)",
-     "b": "Does the patient have hookworm eggs? Positive confirms infection; negative does not exclude heavy low‑burden disease."
+     "a": "Stool microscopy for ova",
+     "b": "Detects eggs; positive confirms intestinal adult hookworm infection."
     },
     {
-     "a": "Hemoglobin/hematocrit",
-     "b": "Is there anemia? Low values support clinical suspicion and guide severity assessment."
-    },
-    {
-     "a": "Serum ferritin",
-     "b": "Is iron store depleted? Low ferritin indicates iron‑deficiency anemia from hookworm or other causes."
+     "a": "Full blood count and ferritin",
+     "b": "Shows anaemia and iron deficiency from chronic blood loss."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Single‑dose benzimidazoles eradicate adult worms; iron supplementation corrects anemia. Preventive chemotherapy in endemic areas reduces community worm burden.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Albendazole or mebendazole kills adult worms; iron treats resulting anaemia. Repeat treatment is needed where reinfection is common.",
    "b": [
-    "Albendazole or mebendazole – chosen for high efficacy and safety; avoid ivermectin (ineffective against adult hookworm)",
-    "Oral iron – restores hemoglobin after deworming",
-    "Health education, footwear, and improved sanitation to break transmission"
+    "Albendazole is first-line for intestinal hookworm infection.",
+    "Mebendazole is an alternative anthelmintic.",
+    "Iron replacement corrects iron-deficiency anaemia.",
+    "Treat all household members if reinfection risk is high.",
+    "Improve sanitation and footwear to prevent skin penetration.",
+    "Check haemoglobin after treatment to confirm recovery."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams and clinical practice.",
+   "h": "Resistance",
+   "p": "Hookworms are intestinal nematodes that feed on blood and cause chronic iron-deficiency anaemia. No vaccine exists; control relies on sanitation, footwear and periodic deworming.",
    "b": [
-    "Anemia with eosinophilia in a child from a rural area suggests hookworm",
-    "Diagnosis relies on stool egg detection; a single negative sample does not rule out infection",
-    "Single‑dose albendazole is the recommended first‑line therapy; repeat dosing for heavy infections"
+    "No routine drug-resistance testing is used for hookworm in clinical practice.",
+    "Repeated mass deworming may select for reduced anthelmintic sensitivity over time.",
+    "Benzimidazole drugs remain first-line where local efficacy is preserved.",
+    "Ivermectin is an alternative, especially with co-infection such as strongyloidiasis.",
+    "Treatment failure should prompt re-examination of stool and reinfection risk.",
+    "Resistance is inferred from persistent eggs after correctly taken treatment."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Primary prevention stops larvae entering through intact skin. Secondary prevention detects and treats infection early. Tertiary prevention treats anaemia and prevents complications.",
+   "b": [
+    "Primary: use latrines, wear shoes, avoid sitting on contaminated soil in endemic areas.",
+    "Secondary: screen high-risk groups such as children, pregnant women and farmers.",
+    "Tertiary: give iron supplementation and treat heavy infection to reverse anaemia.",
+    "No licensed hookworm vaccine is currently available.",
+    "Screening uses stool concentration to detect oval thin-shelled eggs.",
+    "Public health: improve sanitation, provide clean water and run school deworming programmes."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Heavy infection causes ongoing blood loss from the small intestine. Iron-deficiency anaemia can affect growth, pregnancy and cognition.",
+   "b": [
+    "Iron-deficiency anaemia with low haemoglobin, low MCV and low ferritin.",
+    "Hypoalbuminaemia and protein loss in very heavy infections.",
+    "Growth retardation and poor school performance in children.",
+    "Increased maternal morbidity and low birthweight in pregnancy.",
+    "Fatigue, breathlessness and reduced work capacity in adults.",
+    "Rare intestinal obstruction may occur with very heavy worm burden."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about barefoot exposure, soil contact, anaemia symptoms and deworming history. Examine for pallor, koilonychia, oedema and signs of chronic blood loss.",
+   "b": [
+    "History: occupation, footwear, latrine use, travel and previous anthelmintic treatment.",
+    "Examination: pallor, koilonychia, tachycardia and flow murmur if anaemia is severe.",
+    "Stool ova and parasite test confirms diagnosis by finding hookworm eggs.",
+    "Full blood count shows microcytic anaemia; ferritin confirms iron deficiency.",
+    "Differential includes malaria, schistosomiasis, Trichuris and nutritional deficiency.",
+    "Treat with albendazole or mebendazole plus iron; repeat stool after treatment."
+   ],
+   "t": [
+    {
+     "a": "Stool ova and parasite",
+     "b": "Detects oval thin-shelled hookworm eggs; positive confirms intestinal infection."
+    },
+    {
+     "a": "Full blood count and ferritin",
+     "b": "Shows microcytic anaemia and low iron stores supporting hookworm-related blood loss."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe anemia (Hb <7 g/dL) with tachycardia or syncope",
-  "Signs of intestinal obstruction (vomiting, abdominal distension, inability to pass stool)",
-  "Acute respiratory distress after larval migration (rare but possible)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can hookworm infection be asymptomatic?",
-   "a": "Yes, light infections often cause no symptoms; anemia and fatigue appear only with moderate‑to‑heavy burdens."
+   "q": "What is hookworm?",
+   "a": "A blood-feeding intestinal nematode that causes chronic iron-deficiency anaemia."
   },
   {
-   "q": "Is a single stool sample enough to rule out infection?",
-   "a": "No; sensitivity improves with multiple samples or concentration techniques, especially in low‑burden cases."
+   "q": "How is hookworm acquired?",
+   "a": "Infective L3 larvae penetrate intact skin, usually through bare feet on contaminated soil."
+  },
+  {
+   "q": "How is hookworm diagnosed?",
+   "a": "Stool microscopy shows oval thin-shelled eggs; anaemia supports chronic infection."
+  },
+  {
+   "q": "What is cutaneous larva migrans?",
+   "a": "A creeping skin eruption caused by migrating animal hookworm larvae; humans are dead-end hosts."
   }
  ],
  "exam": [
-  "Describe the life cycle of hookworm and explain how it leads to anemia.",
-  "List the diagnostic steps for suspected hookworm infection and interpret a negative stool result.",
-  "Compare first‑line treatment options for hookworm and justify why albendazole is preferred."
+  "How does hookworm differ from Ascaris in transmission and main effect? — Hookworm larvae penetrate skin and cause anaemia; Ascaris eggs are swallowed and heavy infection can obstruct the bowel.",
+  "What is the typical stool finding? — Oval thin-shelled eggs, embryonated in soil.",
+  "Who is most at risk of clinically important hookworm anaemia? — Children, pregnant women, and agricultural workers in areas with poor sanitation.",
+  "Why is hookworm relevant to anaemia work-up in East Africa? — Chronic blood loss from adult worms feeding in the intestine causes iron-deficiency anaemia.",
+  "What is cutaneous larva migrans and what causes it? — A creeping skin eruption caused by animal hookworm larvae penetrating skin; humans are dead-end hosts.",
+  "Why is hookworm not an ectoparasite despite skin penetration? — It is a nematode; only the larval stage migrates through skin before maturing in the intestine.",
+  "What local causes of blood loss should be considered alongside hookworm? — Schistosomiasis, peptic ulcer, haemorrhoids, heavy menstrual bleeding, postpartum haemorrhage, colorectal cancer.",
+  "What region-specific measures may reduce hookworm burden? — Improved sanitation, presumptive treatment where indicated, and health education about footwear.",
+  "What is the clinical significance of heavy hookworm infection in children? — It can contribute to anaemia and, rarely, intestinal obstruction.",
+  "What examination finding supports chronic hookworm infection? — Pallor from iron-deficiency anaemia; no pathognomonic abdominal sign.",
+  "What sample is used for diagnosis and what is looked for? — Fresh stool examined for ova; concentration methods improve sensitivity in light infection.",
+  "Why avoid relying on symptoms alone for diagnosis? — Light infection is often asymptomatic; anaemia may be the only clue."
+ ],
+ "mcqs": [
+  {
+   "q": "A 7-year-old child in a rural East African village walks barefoot daily and presents with pallor and fatigue. Stool microscopy shows oval thin-shelled eggs. Which mechanism best explains the anaemia?",
+   "o": [
+    "Adult worms suck blood from the intestinal mucosa",
+    "Larvae migrate through the lungs causing haemoptysis",
+    "Eggs hatch in the bowel and cause malabsorption",
+    "Adult worms release a toxin that destroys red cells",
+    "Larvae encyst in muscle and cause chronic inflammation"
+   ],
+   "a": 0,
+   "e": "Hookworm adults attach to the small bowel mucosa and feed on blood, causing chronic iron loss and anaemia. Lung migration is brief and not the main cause of anaemia. Eggs do not hatch in the bowel, and hookworm does not produce a haemolytic toxin or encyst in muscle."
+  },
+  {
+   "q": "A pregnant woman with hookworm infection has microcytic anaemia. Which investigation result best supports iron deficiency from chronic blood loss?",
+   "o": [
+    "Low serum ferritin with low mean cell volume",
+    "High serum ferritin with high mean cell volume",
+    "Normal ferritin with macrocytosis",
+    "High reticulocyte count with normocytosis",
+    "Low white cell count with thrombocytosis"
+   ],
+   "a": 0,
+   "e": "Chronic hookworm blood loss depletes iron stores, giving low ferritin and microcytosis. High ferritin suggests inflammation or iron overload, macrocytosis suggests folate or B12 deficiency, and reticulocytosis suggests haemolysis or recovery, not chronic iron loss."
+  },
+  {
+   "q": "A patient with cutaneous larva migrans has a serpiginous, itchy track on the foot after walking on contaminated soil. What is the causative stage of the parasite?",
+   "o": [
+    "Infective L3 larvae penetrating the skin",
+    "Adult worms living in the intestine",
+    "Eggs swallowed and hatching in the gut",
+    "Larvae migrating through the lungs",
+    "Encysted larvae in muscle"
+   ],
+   "a": 0,
+   "e": "Cutaneous larva migrans is caused by infective L3 hookworm larvae penetrating the skin and migrating in the epidermis. Adult worms live in the intestine, eggs are passed in faeces, lung migration is transient, and hookworm does not encyst in muscle."
+  },
+  {
+   "q": "A child with heavy hookworm infection presents with abdominal distension and vomiting. Which complication is most directly associated with a heavy worm burden?",
+   "o": [
+    "Intestinal obstruction",
+    "Rectal prolapse",
+    "Hepatic abscess",
+    "Renal failure",
+    "Pericardial effusion"
+   ],
+   "a": 0,
+   "e": "Heavy hookworm infection can cause intestinal obstruction in children. Rectal prolapse is associated with Trichuris, hepatic abscess with amoebiasis, and renal failure or pericardial effusion are not typical direct complications of hookworm."
+  },
+  {
+   "q": "A stool sample from a patient with suspected hookworm is examined. Which finding is diagnostic?",
+   "o": [
+    "Oval thin-shelled eggs in stool",
+    "Adult worms in peripheral blood",
+    "Eggs in sputum",
+    "Positive urine antigen test",
+    "Blood culture growing Gram-negative rods"
+   ],
+   "a": 0,
+   "e": "Hookworm diagnosis is confirmed by identifying oval thin-shelled eggs in stool. Adult worms are not found in blood, eggs are not shed in sputum, there is no standard urine antigen test, and blood culture is irrelevant."
+  },
+  {
+   "q": "A patient with iron-deficiency anaemia lives in a hookworm-endemic area. Which additional test is most useful to assess concurrent malaria as a cause of anaemia?",
+   "o": [
+    "Malaria rapid diagnostic test or blood smear",
+    "Stool culture for bacteria",
+    "Chest X-ray",
+    "Serum vitamin B12 level",
+    "Abdominal ultrasound"
+   ],
+   "a": 0,
+   "e": "Malaria is an important cause of anaemia in endemic areas and is tested with a rapid diagnostic test or blood smear. Stool culture, chest X-ray, B12 level, and ultrasound do not diagnose malaria."
+  },
+  {
+   "q": "A 6-year-old child in a rural East African village has pallor, fatigue, and a microcytic anaemia. Stool microscopy shows hookworm ova. Which is the most appropriate first-line anthelmintic management?",
+   "o": [
+    "Albendazole",
+    "Mebendazole",
+    "Pyrantel pamoate",
+    "Ivermectin",
+    "Praziquantel"
+   ],
+   "a": 0,
+   "e": "Albendazole is first-line for hookworm. Mebendazole is an acceptable alternative. Pyrantel is less preferred. Ivermectin is for strongyloidiasis. Praziquantel is for schistosomiasis."
+  },
+  {
+   "q": "A pregnant woman in her second trimester has hookworm-related anaemia. Which anthelmintic is generally avoided in the first trimester but may be considered after the first trimester when benefits outweigh risks?",
+   "o": [
+    "Albendazole",
+    "Mebendazole",
+    "Pyrantel pamoate",
+    "Ivermectin",
+    "Praziquantel"
+   ],
+   "a": 2,
+   "e": "Pyrantel pamoate is often preferred in pregnancy after the first trimester. Albendazole and mebendazole are generally avoided in the first trimester. Ivermectin is not routine for hookworm in pregnancy. Praziquantel is for schistosomiasis."
+  },
+  {
+   "q": "A child with heavy hookworm infection presents with abdominal distension and vomiting. What complication should be suspected?",
+   "o": [
+    "Intestinal obstruction",
+    "Rectal prolapse",
+    "Cutaneous larva migrans",
+    "Perforation",
+    "Intussusception"
+   ],
+   "a": 0,
+   "e": "Heavy hookworm infection can cause intestinal obstruction in children. Rectal prolapse is associated with Trichuris. Cutaneous larva migrans is a skin larval migration syndrome. Perforation and intussusception are not characteristic hookworm complications."
+  },
+  {
+   "q": "A farmer presents with an intensely itchy, serpiginous track on the foot after walking barefoot on moist soil. What is the most likely diagnosis?",
+   "o": [
+    "Cutaneous larva migrans",
+    "Scabies",
+    "Tinea pedis",
+    "Cellulitis",
+    "Insect bite reaction"
+   ],
+   "a": 0,
+   "e": "Cutaneous larva migrans is caused by hookworm larvae penetrating the skin and migrating, producing a serpiginous track. It is not an ectoparasite infestation. Scabies causes burrows and nocturnal itch. Tinea causes scaling. Cellulitis causes redness and warmth."
+  },
+  {
+   "q": "A patient with hookworm anaemia has a haemoglobin of 78 g/L, MCV 72 fL, and ferritin 12 mcg/L. Besides anthelmintic treatment, what is the key adjunct?",
+   "o": [
+    "Oral iron supplementation",
+    "Blood transfusion",
+    "Vitamin B12",
+    "Folic acid",
+    "Vitamin C"
+   ],
+   "a": 0,
+   "e": "Hookworm causes chronic blood loss and iron-deficiency anaemia. Treat with oral iron and correct the diet. Transfusion is reserved for severe symptomatic anaemia. B12 and folate treat megaloblastic anaemia."
+  },
+  {
+   "q": "Which group is at highest risk of clinically significant hookworm-related anaemia in low-resource settings?",
+   "o": [
+    "Pregnant women",
+    "Elderly men",
+    "Adolescent males",
+    "Healthcare workers",
+    "Urban office workers"
+   ],
+   "a": 0,
+   "e": "Pregnant women and children are at highest risk due to increased iron demand and blood loss. Agricultural workers are also exposed. Elderly men, adolescent males, healthcare workers, and urban office workers are not the highest-risk groups."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "How does hookworm cause iron-deficiency anaemia?",
+   "marks": 5,
+   "answer": "Adult hookworms attach to the small-bowel mucosa and suck blood. Each worm causes chronic blood loss, including blood lost in stool. Persistent loss depletes iron stores, reducing haemoglobin production and causing microcytic anaemia."
+  },
+  {
+   "q": "Describe the life cycle stages of hookworm relevant to human infection.",
+   "marks": 5,
+   "answer": "Eggs passed in faeces hatch in warm moist soil. Larvae moult to infective L3 stage. L3 larvae penetrate intact skin, usually of the feet. They travel via blood to the lungs, ascend the airways, are swallowed, and mature into adults in the small intestine."
+  },
+  {
+   "q": "List four groups at increased risk of hookworm infection in East Africa.",
+   "marks": 5,
+   "answer": "Children, pregnant women, agricultural workers, and people who walk barefoot. Poor sanitation and use of human faeces as fertiliser increase exposure to infective larvae in soil."
+  },
+  {
+   "q": "Name three stool findings that support hookworm infection.",
+   "marks": 5,
+   "answer": "Oval thin-shelled eggs, sometimes embryonated in soil. Eggs may be concentrated by formal-ether sedimentation. Heavy infection may show numerous eggs; larvae are not usually seen in formed stool."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the epidemiology, pathogenesis, clinical features, diagnosis, management and prevention of hookworm infection in a low-resource East African hospital.",
+   "marks": 20,
+   "answer": "**Epidemiology (4 marks)** Hookworms are blood-feeding intestinal nematodes common where sanitation is poor. Transmission is highest in children, pregnant women and agricultural workers who walk barefoot on contaminated soil. Infective L3 larvae develop from eggs passed in faeces and survive in warm moist ground. **Pathogenesis (4 marks)** L3 larvae penetrate intact skin, migrate through the blood to the lungs, are swallowed, and mature in the small intestine. Adult worms attach to the mucosa and suck blood, causing chronic intestinal blood loss and iron loss. Heavy infection can cause protein loss and, rarely, intestinal obstruction in children. **Clinical features (4 marks)** Skin penetration may cause an itchy rash at the entry site. Light infection is often asymptomatic. Heavy infection causes fatigue, pallor, breathlessness on exertion, and signs of iron-deficiency anaemia. Children may show poor growth and reduced school performance. **Investigations (4 marks)** Examine stool for ova using concentration methods such as formal-ether sedimentation. Check haemoglobin, mean cell volume, and serum ferritin to confirm iron-deficiency anaemia. Test for malaria and HIV where anaemia is unexplained, and consider stool examination for other parasites. **Management (4 marks)** Treat with an appropriate oral anthelmintic according to local guidelines. Give oral iron supplementation and correct the diet. Treat coexisting malaria where present. Repeat stool examination after treatment to confirm cure in heavy infection. **Prevention (4 marks)** Improve sanitation and safe disposal of faeces. Promote footwear use and health education about not walking barefoot. In endemic areas, consider presumptive treatment for high-risk groups such as pregnant women and children."
+  }
  ],
  "related": [
-  "Strongyloides stercoralis",
-  "Ascaris lumbricoides",
-  "Trichuris trichiura",
-  "Schistosoma mansoni",
-  "Iron‑deficiency anemia",
-  "Soil‑transmitted helminths"
+  "Iron-deficiency anaemia",
+  "Soil-transmitted helminths",
+  "Cutaneous larva migrans",
+  "Strongyloidiasis",
+  "Ascariasis",
+  "Trichuriasis",
+  "Eosinophilia",
+  "Malaria in pregnancy"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

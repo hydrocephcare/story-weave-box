@@ -1,175 +1,489 @@
 {
  "medical": true,
- "title": "Atrial Septal Defect",
+ "clinicalScope": "Atrial septal defect in children, a congenital hole between the atria causing left-to-right shunt",
+ "title": "Atrial Septal Defect in Paediatrics",
  "subject": "Paediatrics",
- "summary": "A congenital hole between the atria that causes left‑to‑right shunt, leading to right‑heart overload. Diagnosis relies on clinical clues and imaging; management ranges from monitoring to device or surgical closure.",
+ "summary": "A hole between the upper heart chambers lets blood flow from the left atrium to the right atrium. This extra blood overfills the right side of the heart and lungs. Technically it is a congenital left-to-right shunt causing right atrial and right ventricular volume overload.",
  "aka": [
-  "Ostium Secundum Defect",
-  "Ostium Primum Defect"
+  "Ostium secundum atrial septal defect",
+  "Ostium primum atrial septal defect",
+  "Patent foramen ovale"
+ ],
+ "glance": [
+  {
+   "a": "Defect",
+   "b": "Hole in the atrial septum between left and right atria"
+  },
+  {
+   "a": "Shunt",
+   "b": "Left-to-right flow causing right heart volume overload"
+  },
+  {
+   "a": "Key sign",
+   "b": "Fixed split second heart sound with soft pulmonary flow murmur"
+  },
+  {
+   "a": "Confirm",
+   "b": "Echocardiogram showing the defect and shunt direction"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Atrial septal defect is a persistent opening in the interatrial septum allowing oxygen‑rich blood to flow from the left atrium to the right atrium.",
+   "h": "Definition and classification",
+   "p": "An atrial septal defect is a congenital opening in the atrial septum allowing blood to pass between the atria. It is distinct from a patent foramen ovale, which is a common flap-like opening that is usually not haemodynamically significant.",
    "b": [
-    "Left‑to‑right shunt produces volume overload of the right ventricle and pulmonary circulation.",
-    "Most common type is ostium secundum; ostium primum is associated with atrioventricular canal defects."
+    "Ostium secundum ASD: central defect in fossa ovalis from excess septum primum resorption or poor septum secundum formation",
+    "Ostium primum ASD: lower atrial septal defect from failed fusion of septum primum with endocardial cushions",
+    "Sinus venosus ASD: defect near superior or inferior vena cava entry, often with anomalous pulmonary venous drainage",
+    "Coronary sinus ASD: rare unroofing of coronary sinus into left atrium",
+    "Patent foramen ovale: probe-patent fetal flap, usually not a true haemodynamically significant ASD",
+    "Left-to-right shunt: blood moves from higher-pressure left atrium to right atrium during systole"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "ASDs are among the more common congenital heart defects and are found in children worldwide. They occur in East Africa including Kenya, though reliable local incidence figures are not available.",
+   "b": [
+    "ASDs account for a substantial proportion of congenital heart disease in paediatric series",
+    "Ostium secundum is the most common ASD type in children",
+    "Ostium primum ASD is associated with Down syndrome",
+    "Females are affected more often than males for ostium secundum ASD",
+    "Many small defects are detected later in childhood or adulthood",
+    "No person-to-person spread; it is a congenital structural anomaly"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Most ASDs arise from abnormal embryonic atrial septation without a clear inherited cause. Some occur with chromosomal syndromes or maternal exposures.",
+   "b": [
+    "Ostium primum ASD: failed fusion of septum primum with endocardial cushions during fetal development",
+    "Ostium secundum ASD: excessive apoptosis and resorption of septum primum",
+    "Down syndrome: strongly associated with ostium primum ASD and atrioventricular septal defects",
+    "Maternal diabetes: associated with increased risk of congenital heart defects",
+    "Maternal rubella infection in pregnancy: linked to congenital heart anomalies",
+    "Family history of congenital heart disease: modestly increases recurrence risk"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "During fetal life the atrial septum fails to close completely, leaving a communication between the atria. After birth, higher left atrial pressure drives left-to-right shunting.",
+   "b": [
+    "Left atrial pressure exceeds right atrial pressure, so oxygenated blood shunts into the right atrium",
+    "Right atrium and right ventricle receive extra blood volume and dilate over time",
+    "Increased right ventricular output raises pulmonary blood flow and pulmonary artery pressure",
+    "Chronic pulmonary overcirculation can cause breathlessness and recurrent chest infections",
+    "Longstanding severe shunt may raise pulmonary vascular resistance and risk pulmonary hypertension",
+    "Right ventricular volume overload produces a soft pulmonary flow murmur and fixed split second heart sound"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Atrial septal defect (ASD) is a congenital opening in the interatrial septum allowing left‑to‑right shunt. The defect causes chronic volume overload of the right atrium and ventricle.",
+   "b": [
+    "Ostium secundum ASD is most common, located at the fossa ovalis region due to excessive septum primum resorption.",
+    "Ostium primum ASD occurs near the atrioventricular valves when septum primum fails to fuse with endocardial cushions.",
+    "Gross heart shows enlarged right atrium, dilated right ventricle, and thin pulmonary artery walls.",
+    "Microscopy reveals stretched myocardial fibers in the right ventricle and hypertrophied endocardial fibroelastosis.",
+    "Chronic shunt may lead to pulmonary vascular remodeling and eventual Eisenmenger physiology if untreated."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients often remain asymptomatic early, but progressive right‑heart overload produces characteristic signs in childhood or early adulthood.",
+   "b": [
+    "Exercise intolerance and easy fatigue due to reduced systemic output during exertion.",
+    "Exertional dyspnea from pulmonary over‑circulation and mild pulmonary hypertension.",
+    "Palpitations from atrial arrhythmias, especially atrial flutter in older adolescents.",
+    "Fixed splitting of the second heart sound caused by delayed pulmonic closure.",
+    "Peripheral cyanosis is absent unless Eisenmenger reversal occurs after long‑standing shunt."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Focused history and physical exam reveal clues to left‑to‑right shunt and right‑heart strain, essential for bedside diagnosis.",
+   "b": [
+    "History of recurrent respiratory infections may indicate pulmonary over‑circulation in infants.",
+    "Ask about exercise limitation, chest discomfort, or palpitations during activity.",
+    "Inspect for digital clubbing; its presence suggests advanced pulmonary hypertension.",
+    "Auscultate for a widely split S2 that remains fixed during inspiration.",
+    "Palpate a left parasternal heave indicating right ventricular hypertrophy.",
+    "Observe for a systolic ejection murmur at the upper left sternal border due to increased flow across the pulmonary valve."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and hemodynamic studies confirm the defect, quantify shunt size, and assess pulmonary pressures, guiding management decisions.",
+   "b": [
+    "Chest X‑ray shows cardiomegaly with prominent right heart silhouette and increased pulmonary vascular markings.",
+    "Electrocardiogram often displays right axis deviation and tall R waves in V1‑V2.",
+    "Transthoracic echocardiography identifies the defect location, size, and direction of flow with color Doppler.",
+    "Cardiac catheterisation measures Qp/Qs ratio; a ratio ≥1.5 indicates a hemodynamically significant shunt.",
+    "Pulse oximetry is normal at rest; a drop during Valsalva suggests right‑to‑left reversal in Eisenmenger.",
+    "In low‑resource settings, bedside ultrasound can demonstrate right‑heart enlargement and turbulent interatrial flow."
    ],
    "t": [
     {
-     "a": "Clinical exam",
-     "b": "Is there a fixed split S2? – A wide, fixed splitting of S2 suggests an ASD and indicates persistent left‑to‑right shunt."
-    },
-    {
      "a": "Chest X‑ray",
-     "b": "What does the silhouette show? – Enlarged right heart border and increased pulmonary vascular markings support significant shunt."
+     "b": "Shows right‑heart enlargement and increased pulmonary vasculature; supports chronic volume overload."
     },
     {
-     "a": "Echocardiography (2‑D + Doppler)",
-     "b": "Does the image confirm a defect and its size? – Direct visualization of the defect, direction of flow, and estimation of Qp:Qs ratio; Qp:Qs ≥ 1.5 : 1 indicates hemodynamically significant ASD."
+     "a": "ECG",
+     "b": "Reveals right‑axis deviation and right ventricular hypertrophy; indirect evidence of ASD."
     },
     {
-     "a": "Electrocardiogram",
-     "b": "What rhythm clues are present? – Right‑axis deviation and incomplete right bundle‑branch block are typical but not diagnostic."
+     "a": "Echocardiography",
+     "b": "Directly visualises defect, measures size, and assesses shunt direction; definitive diagnostic test."
+    },
+    {
+     "a": "Cardiac catheterisation",
+     "b": "Quantifies shunt (Qp/Qs ≥1.5) and pulmonary pressures; determines suitability for closure."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "An atrial septal defect is a congenital hole between the atria causing a left-to-right shunt and right-heart volume overload. Patent foramen ovale is common in early childhood and is not a haemodynamically significant ASD.",
+   "b": [
+    "Ventricular septal defect: harsh holosystolic murmur at lower left sternal edge, not fixed split S2.",
+    "Patent ductus arteriosus: continuous machinery murmur at upper left sternal edge.",
+    "Partial anomalous pulmonary venous return: similar right overload but abnormal pulmonary venous drainage.",
+    "Physiologic innocent murmur: soft, short, no symptoms, normal ECG and chest X-ray.",
+    "Patent foramen ovale: probe-foramen finding, no significant shunt or right-heart enlargement."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Confirms ASD, shunt size, right-heart enlargement and pulmonary pressure."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows increased pulmonary vascular markings and enlarged right atrium and ventricle."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the magnitude of the left‑to‑right shunt (Qp:Qs) and the impact on right‑heart size and function.",
+   "p": "Severity depends on shunt size and resulting right atrial and ventricular enlargement. Large shunts can raise pulmonary artery pressure and risk irreversible pulmonary vascular disease.",
    "b": [
-    "Mild: Qp:Qs < 1.5 : 1, normal RV size.",
-    "Moderate: Qp:Qs 1.5‑2 : 1, RV enlargement but preserved function.",
-    "Severe: Qp:Qs > 2 : 1, RV dysfunction, pulmonary hypertension."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "ASDs are primarily developmental, but in low‑resource settings consider associated conditions that may worsen presentation.",
-   "b": [
-    "Ostium secundum defect – failure of septum primum resorption or septum secundum under‑development.",
-    "Ostium primum defect – incomplete fusion of endocardial cushions; often with AV valve cleft.",
-    "Associated congenital lesions – e.g., atrioventricular canal, tetralogy of Fallot.",
-    "Co‑existing infections – chronic malaria or HIV can increase pulmonary pressures, unmasking a previously silent ASD."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Children may be asymptomatic early; later signs reflect right‑heart volume overload.",
-   "b": [
-    "Exercise intolerance, easy fatigue.",
-    "Recurrent respiratory infections due to pulmonary congestion.",
-    "Growth failure if shunt is large.",
-    "Auscultation: wide, fixed split S2; systolic ejection murmur at left upper sternal border."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Select tests that answer specific clinical questions; adapt when resources are limited.",
+    "Small shunt: minimal symptoms, normal growth, no right-heart enlargement.",
+    "Moderate shunt: mild exercise intolerance, right atrial and ventricular enlargement on echo.",
+    "Large shunt: marked right-heart volume overload, possible pulmonary hypertension.",
+    "Eisenmenger physiology: shunt reverses, cyanosis and clubbing, closure contraindicated."
+   ],
    "t": [
     {
-     "a": "Pulse oximetry",
-     "b": "Is there desaturation? – Normal saturation; desaturation suggests a right‑to‑left shunt or pulmonary hypertension."
-    },
-    {
-     "a": "Portable echocardiography (if available)",
-     "b": "Can the defect be visualized? – Confirms size, location, and shunt direction; essential before any closure decision."
-    },
-    {
-     "a": "Cardiac MRI (optional)",
-     "b": "What is the precise anatomy? – Useful when echo windows are poor; not required for routine care in low‑resource settings."
-    },
-    {
-     "a": "Blood count and malaria smear",
-     "b": "Are there co‑existing infections? – Anemia or malaria may worsen symptoms; treat before definitive cardiac intervention."
+     "a": "Echocardiographic shunt assessment",
+     "b": "Small shunt needs monitoring; large shunt or pulmonary hypertension needs specialist referral."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that demand urgent referral or intervention.",
+   "h": "Management, step by step",
+   "p": "Confirm diagnosis with echocardiography and assess shunt size, right-heart enlargement and pulmonary pressure. Small asymptomatic defects are observed; larger defects are closed by device or surgery.",
    "b": [
-    "Pulmonary hypertension with right‑to‑left shunt (Eisenmenger syndrome).",
-    "Atrial arrhythmias (atrial flutter/fibrillation).",
-    "Heart failure signs: peripheral edema, hepatomegaly.",
-    "Paradoxical embolus causing stroke or systemic embolism."
+    "Confirm diagnosis and shunt size with echocardiography in every suspected case.",
+    "Refer small asymptomatic defects for periodic clinical and echocardiographic review.",
+    "Refer moderate or large defects for closure by device or surgical repair.",
+    "Treat heart failure with standard measures while awaiting definitive closure.",
+    "Prevent infective endocarditis with good dental hygiene and prompt treatment of skin infections.",
+    "Avoid closure if pulmonary vascular resistance is fixed and high without specialist assessment."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography before closure",
+     "b": "Excludes significant pulmonary hypertension and defines defect size and position."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat associated conditions, monitor, and close the defect when indicated.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug closes an atrial septal defect; medicines are used only for symptoms or complications such as heart failure or atrial arrhythmia. Diuretics reduce fluid overload; digoxin may support ventricular rate control.",
    "b": [
-    "Medical: diuretics for symptomatic heart failure; anticoagulation only if atrial arrhythmia or paradoxical embolus.",
-    "Device closure: percutaneous occluder for secundum defects ≥ 5 mm with adequate rims; preferred in centers with catheter labs.",
-    "Surgical repair: required for large primum defects, inadequate rims, or when device closure is not feasible.",
-    "Avoid: routine long‑term anticoagulation in isolated ASD without arrhythmia due to bleeding risk."
+    "Furosemide: blocks sodium-potassium-chloride cotransport in the thick ascending limb; oral absorption variable, renal elimination; adverse effects include hypokalaemia, dehydration and ototoxicity; contraindicated in anuria; monitor electrolytes, renal function and urine output.",
+    "Digoxin: inhibits sodium-potassium ATPase, increasing intracellular calcium and vagal tone; oral absorption variable, renal elimination, long half-life; adverse effects include nausea, visual changes and arrhythmias; contraindicated in high-grade AV block; monitor serum digoxin level, electrolytes and ECG.",
+    "Spironolactone: aldosterone antagonist promoting sodium and water loss with potassium retention; oral, hepatic metabolism, renal elimination; adverse effects include hyperkalaemia and gynaecomastia; contraindicated in hyperkalaemia and severe renal impairment; monitor potassium and renal function."
+   ],
+   "t": [
+    {
+     "a": "Diuretic therapy",
+     "b": "Relieves pulmonary and systemic congestion but does not close the defect."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long‑term surveillance prevents late complications.",
+   "h": "Complications and red flags",
+   "p": "An atrial septal defect is a hole between the atria causing left-to-right shunt and right-heart volume overload. Untreated large defects can cause irreversible lung vessel damage and stroke risk.",
    "b": [
-    "Echocardiogram every 1‑2 years until closure; then at 5‑year intervals.",
-    "Monitor for pulmonary hypertension; treat early if pressures rise.",
-    "Vaccinate against influenza and pneumococcus to reduce respiratory infections.",
-    "Educate families about signs of arrhythmia or heart failure."
+    "Large shunt causes right atrial and right ventricular enlargement on chest X-ray and echo.",
+    "Pulmonary hypertension develops from chronic increased pulmonary blood flow.",
+    "Eisenmenger syndrome means shunt reverses to right-to-left with cyanosis.",
+    "Atrial arrhythmias, especially atrial fibrillation, occur in older children and adults.",
+    "Paradoxical embolism can pass a clot from veins to systemic circulation.",
+    "Red flags: exertional dyspnoea, poor growth, recurrent chest infections, cyanosis, or stroke."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Mother, baby and child",
+   "p": "Most isolated ASDs do not affect pregnancy, but unrepaired defects with pulmonary hypertension carry high maternal risk. Breastfeeding is generally safe and should not be restricted.",
    "b": [
-    "Patent ductus arteriosus – continuous murmur, left‑to‑right shunt at the ductus, not an atrial defect.",
-    "Ventricular septal defect – harsh holosystolic murmur, shunt at ventricular level.",
-    "Pulmonary hypertension from chronic lung disease – may also cause split S2 but lacks atrial shunt."
+    "Pregnancy is usually well tolerated with small or repaired defects.",
+    "Eisenmenger syndrome in pregnancy has high maternal mortality and needs specialist care.",
+    "Breastfeeding is allowed; no routine medication changes for the mother.",
+    "Newborns are often asymptomatic because fetal shunt patterns differ.",
+    "Infants may show poor feeding, slow weight gain, and recurrent respiratory infections.",
+    "Older children may have exercise intolerance and a fixed split second heart sound."
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Small defects often close spontaneously and need only observation. Larger defects are closed by catheter device or surgery to prevent long-term complications.",
    "b": [
-    "Normal chest X‑ray early in life may give false reassurance; defect can be silent until later.",
-    "ECG may be normal in small ASDs; do not rely on ECG alone to exclude disease."
+    "Primary prevention: rubella immunisation and avoidance of alcohol in pregnancy.",
+    "Secondary prevention: echocardiography to detect defects before symptoms appear.",
+    "Tertiary prevention: closure prevents pulmonary hypertension and heart failure.",
+    "Routine childhood vaccines protect against infections that worsen heart disease.",
+    "Screen siblings only if a genetic syndrome or family history is present.",
+    "Small defects have excellent prognosis; unrepaired large defects shorten life expectancy."
+   ],
+   "t": [
+    {
+     "a": "Transthoracic echocardiogram",
+     "b": "Confirms defect size, shunt direction, right-heart enlargement, and pulmonary pressure."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Shows right bundle branch block and right axis deviation in significant ASD."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden cyanosis or drop in oxygen saturation",
-  "Rapidly worsening dyspnea or chest pain",
-  "New onset atrial arrhythmia",
-  "Signs of right‑sided heart failure"
+  "Severe breathlessness or inability to feed in an infant",
+  "Sudden collapse or chest pain suggesting arrhythmia",
+  "Signs of heart failure not responding to initial diuretics"
  ],
  "faq": [
   {
-   "q": "Why is the split of S2 fixed in ASD?",
-   "a": "Because right‑ventricular systole is delayed by volume overload, keeping the pulmonic component consistently later regardless of breathing."
+   "q": "Can a small ASD close on its own?",
+   "a": "Many small secundum ASDs close spontaneously by age 2-3 years; larger or symptomatic defects usually require intervention."
   },
   {
-   "q": "When is device closure preferred over surgery?",
-   "a": "For secundum defects ≥5 mm with sufficient rim tissue and no associated cardiac anomalies, especially when catheter facilities exist."
+   "q": "Is surgery always needed for atrial septal defect?",
+   "a": "No; small, asymptomatic ASDs are often observed. Closure is advised for moderate-to-large defects or those causing right heart enlargement or symptoms."
   },
   {
-   "q": "Can an ASD close spontaneously?",
-   "a": "Small secundum defects (<5 mm) may close in early childhood; larger defects rarely close without intervention."
+   "q": "What is the long-term outlook after ASD closure?",
+   "a": "Most children have normal life expectancy after successful closure, but regular follow-up is needed to monitor for residual shunts or arrhythmias."
   }
  ],
  "exam": [
-  "What bedside findings would make you suspect an ASD in a 6‑year‑old with recurrent cough? — Fixed split S2, systolic ejection murmur, and signs of right‑heart enlargement on exam.",
-  "How do you differentiate an ASD from a VSD using auscultation? — ASD gives a wide, fixed split S2 and a systolic ejection murmur; VSD produces a harsh holosystolic murmur at the left lower sternal border.",
-  "A child with known ASD develops cyanosis at rest. What is the most likely pathophysiology? — Development of Eisenmenger syndrome with reversal to right‑to‑left shunt.",
-  "When is closure of an ASD indicated in a resource‑limited setting? — When Qp:Qs ≥ 1.5 : 1, RV enlargement, symptoms, or pulmonary pressures are rising, and safe device or surgical options exist.",
-  "Why is routine anticoagulation not recommended for an isolated ASD? — The risk of bleeding outweighs the low baseline embolic risk without atrial arrhythmia.",
-  "What are the contraindications to percutaneous device closure? — Defect size >38 mm, inadequate rim tissue, associated primum defect, or pulmonary hypertension with reversed shunt.",
-  "How would you manage a patient with ASD and concurrent malaria infection awaiting closure? — Treat malaria promptly, monitor for anemia, and defer closure until infection resolves to reduce peri‑procedural risk.",
-  "What long‑term complication should you screen for after successful ASD closure? — Late arrhythmias, especially atrial flutter, and residual pulmonary hypertension."
+  "What is the most common type of ASD in children — ostium secundum — and how does it differ from ostium primum — which involves the inferior septum and often associated with atrioventricular septal defect — —",
+  "How does a left-to-right shunt in ASD lead to right ventricular volume overload and what clinical signs suggest this — —",
+  "Why is antibiotic prophylaxis no longer routinely recommended for ASD device closure — —",
+  "What imaging modality is first-line for confirming the diagnosis of ASD and why — —",
+  "Describe the mechanism of paradoxical embolism through an ASD and its clinical significance — —",
+  "Identify two conditions that must be excluded before closing an ASD device surgically or percutaneously — —",
+  "What ECG finding is typical of a significant ASD and how does it differ from right bundle branch block — —",
+  "Why is digoxin generally avoided in the management of uncomplicated ASD — —",
+  "Describe the typical auscultatory findings in a child with a moderate-to-large ASD — —",
+  "What is the recommended age for closure of an ostium secundum ASD and what factors influence timing — —",
+  "List three long-term complications that may persist or develop after ASD closure — —"
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-year-old child has a fixed split second heart sound and a soft mid-systolic murmur at the upper left sternal border. Which mechanism best explains these findings?",
+   "o": [
+    "Left-to-right shunt causing right ventricular volume overload",
+    "Right-to-left shunt causing cyanosis",
+    "Obstruction to right ventricular outflow",
+    "Pulmonary valve stenosis",
+    "Aortic regurgitation"
+   ],
+   "a": 0,
+   "e": "ASD produces left-to-right shunting, right atrial and ventricular volume overload, delayed pulmonary valve closure causing fixed split S2, and increased flow across the pulmonary valve causing a soft systolic murmur. Right-to-left shunt would cause cyanosis, not these signs. Outflow obstruction or pulmonary stenosis causes a harsh murmur and single loud S2. Aortic regurgitation causes an early diastolic murmur."
+  },
+  {
+   "q": "Which physical finding is most characteristic of an atrial septal defect?",
+   "o": [
+    "Fixed split second heart sound",
+    "Continuous machinery murmur",
+    "Loud single second heart sound",
+    "Harsh holosystolic murmur at lower left sternal border",
+    "Bounding pulses with wide pulse pressure"
+   ],
+   "a": 0,
+   "e": "A fixed split S2 that does not vary with respiration is characteristic of ASD due to delayed right-sided emptying. A continuous machinery murmur suggests PDA. A loud single S2 suggests pulmonary hypertension. A harsh holosystolic murmur at the lower left sternal border suggests VSD. Bounding pulses with wide pulse pressure suggest aortic regurgitation or PDA."
+  },
+  {
+   "q": "A child with suspected ASD has a chest X-ray showing increased pulmonary vascular markings and cardiomegaly. Which echocardiographic view best confirms the defect?",
+   "o": [
+    "Subcostal four-chamber view showing interatrial communication",
+    "Apical long-axis view of the left ventricle",
+    "Parasternal short-axis view of the aortic valve",
+    "Suprasternal view of the aortic arch",
+    "Subcostal sagittal view of the liver"
+   ],
+   "a": 0,
+   "e": "The subcostal four-chamber echocardiographic view visualises both atria and the interatrial septum, allowing direct identification of an ASD and assessment of shunt size and right heart enlargement. Apical long-axis focuses on left ventricular structure. Parasternal short-axis at the aortic valve assesses the aortic valve. Suprasternal view assesses the aortic arch. Subcostal sagittal liver view is unrelated."
+  },
+  {
+   "q": "Which ECG pattern supports the diagnosis of atrial septal defect?",
+   "o": [
+    "Incomplete right bundle branch block with right axis deviation",
+    "Left axis deviation with deep Q waves",
+    "Left bundle branch block with ST elevation",
+    "Right atrial enlargement with tall P waves in inferior leads",
+    "First-degree heart block with prolonged PR interval"
+   ],
+   "a": 0,
+   "e": "ASD commonly causes right ventricular volume overload, producing incomplete right bundle branch block and right axis deviation on ECG. Left axis deviation with deep Q waves suggests left ventricular hypertrophy or infarction. Left bundle branch block with ST elevation is not typical. Tall P waves in inferior leads suggest right atrial enlargement but are less specific. First-degree heart block is not characteristic of ASD."
+  },
+  {
+   "q": "A teenager with unrepaired large ASD develops exertional dyspnoea and cyanosis. Which complication is most likely?",
+   "o": [
+    "Pulmonary hypertension with Eisenmenger syndrome",
+    "Infective endocarditis of the aortic valve",
+    "Acute rheumatic fever",
+    "Systemic hypertension",
+    "Dilated cardiomyopathy of the left ventricle"
+   ],
+   "a": 0,
+   "e": "Long-standing large left-to-right shunt increases pulmonary blood flow and pressure, leading to pulmonary vascular disease, reversal of shunt, cyanosis, and Eisenmenger syndrome. Aortic valve endocarditis is not typical. Acute rheumatic fever follows streptococcal pharyngitis. Systemic hypertension is unrelated. Left ventricular dilated cardiomyopathy is not the expected complication."
+  },
+  {
+   "q": "Which finding on transthoracic echocardiography indicates a haemodynamically significant atrial septal defect?",
+   "o": [
+    "Right atrial and right ventricular enlargement with increased pulmonary flow",
+    "Isolated left atrial enlargement",
+    "Normal right heart chambers with trivial shunt",
+    "Left ventricular hypertrophy",
+    "Pericardial effusion"
+   ],
+   "a": 0,
+   "e": "A significant ASD causes right atrial and right ventricular volume overload with chamber enlargement and increased flow across the pulmonary valve. Isolated left atrial enlargement suggests mitral disease. Normal chambers with trivial shunt indicate a small or haemodynamically insignificant defect. Left ventricular hypertrophy suggests pressure overload. Pericardial effusion is not a feature of ASD."
+  },
+  {
+   "q": "A 6-year-old with unrepaired ostium secundum ASD presents with a 3/6 systolic murmur. Which finding confirms the diagnosis?",
+   "o": [
+    "Chest X-ray showing cardiomegaly",
+    "ECG showing right bundle branch block",
+    "Echocardiogram showing secundum defect with right atrial enlargement",
+    "Cardiac MRI showing pulmonary hypertension",
+    "Cardiac catheterization showing left-to-right shunt"
+   ],
+   "a": 2,
+   "e": "Echocardiography is the gold standard for diagnosing ASD, visualizing the defect and assessing right heart chamber enlargement. ECG may show incomplete RBBB but is not diagnostic. Chest X-ray shows enlarged pulmonary artery but cannot confirm the defect."
+  },
+  {
+   "q": "In a 4-year-old with large unrepaired ASD, which ECG finding is most characteristic?",
+   "o": [
+    "Left axis deviation",
+    "Right bundle branch block",
+    "P mitrale",
+    "Left ventricular hypertrophy",
+    "ST-segment elevation"
+   ],
+   "a": 1,
+   "e": "Right bundle branch block is a classic ECG finding in ASD due to delayed right ventricular activation from volume overload. P mitrale suggests left atrial enlargement which is less prominent."
+  },
+  {
+   "q": "Which medication is used for symptom management in a symptomatic ASD patient awaiting closure?",
+   "o": [
+    "Digoxin for rate control",
+    "Propranolol for symptom relief",
+    "Furosemide for volume overload",
+    "Spironolactone for edema",
+    "Amiodarone for arrhythmia"
+   ],
+   "a": 2,
+   "e": "Furosemide manages volume overload and pulmonary congestion in symptomatic ASD. Digoxin may be used if heart failure develops but is not first-line for simple volume overload. Antiarrhythmics are for established AF."
+  },
+  {
+   "q": "In an 8-year-old with unrepaired ostium primum ASD, which complication is most specifically associated?",
+   "o": [
+    "Eisenmenger syndrome",
+    "Endocarditis from cleft mitral valve",
+    "Atrial fibrillation",
+    "Right heart failure",
+    "Pulmonary stenosis"
+   ],
+   "a": 1,
+   "e": "Ostium primum ASDs are associated with atrioventricular septal defects and cleft mitral valves, predisposing to bacterial endocarditis. Eisenmenger syndrome is rare in isolated ASDs."
+  },
+  {
+   "q": "A 10-year-old with repaired ASD presents with new-onset shortness of breath. Which is the most likely cause?",
+   "o": [
+    "Residual shunt",
+    "Pulmonary hypertension",
+    "Arrhythmia",
+    "Blood clot",
+    "Pneumonia"
+   ],
+   "a": 0,
+   "e": "Residual shunt through residual defect or device erosion is the most common cause of late symptoms after ASD repair. Pulmonary hypertension may develop if repair was delayed."
+  },
+  {
+   "q": "In a 5-year-old with ASD from a low-resource setting, which factor most influences management decision?",
+   "o": [
+    "Access to echocardiography",
+    "Presence of symptoms",
+    "Size of defect on imaging",
+    "Family preference",
+    "Patient weight"
+   ],
+   "a": 2,
+   "e": "Defect size determined by imaging (echo/cardiac cath) is the primary determinant for intervention. Asymptomatic small defects may be managed expectantly regardless of setting."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define atrial septal defect and state how it differs from patent foramen ovale.",
+   "marks": 5,
+   "answer": "An atrial septal defect is a congenital hole between the atria causing a left-to-right shunt and right-heart volume overload. Patent foramen ovale is a common, usually haemodynamically insignificant interatrial communication in early life and is not equivalent to a significant congenital ASD."
+  },
+  {
+   "q": "Name two types of atrial septal defect and their embryological cause.",
+   "marks": 5,
+   "answer": "Ostium primum ASD results from failure of septum primum to fuse with endocardial cushions. Ostium secundum ASD results from excessive apoptosis and resorption of septum primum or insufficient formation of septum secundum."
+  },
+  {
+   "q": "Describe the typical murmur and pulse findings in an uncomplicated atrial septal defect.",
+   "marks": 5,
+   "answer": "A soft systolic ejection murmur is heard at the upper left sternal edge due to increased pulmonary flow. A wide fixed split second heart sound may be present. Peripheral pulses are usually normal."
+  },
+  {
+   "q": "List three indications for closure of an atrial septal defect.",
+   "marks": 5,
+   "answer": "Evidence of right ventricular volume overload or enlargement, symptomatic exercise intolerance, and pulmonary hypertension or increased pulmonary vascular resistance. Closure is also considered for paradoxical embolism risk after multidisciplinary assessment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of atrial septal defect in children.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Atrial septal defect is a congenital hole between the atria. Ostium primum ASD occurs when septum primum fails to fuse with endocardial cushions. Ostium secundum ASD results from excessive apoptosis and resorption of septum primum or insufficient formation of septum secundum. Patent foramen ovale is common in early life and is not equivalent to haemodynamically significant ASD. **Mechanism (4 marks)** Left atrial pressure exceeds right atrial pressure, producing a left-to-right shunt. This causes volume overload of the right atrium, right ventricle and pulmonary circulation. Chronic pulmonary overcirculation may increase pulmonary vascular resistance over time. **Features (4 marks)** Infants are often asymptomatic. Older children may have poor growth, recurrent respiratory infections and exercise intolerance. Examination may show a soft systolic ejection murmur at the upper left sternal edge and a wide fixed split second heart sound. Right ventricular impulse may be felt at the left sternal edge. **Investigations (4 marks)** Chest X-ray may show cardiomegaly and increased pulmonary vascular markings. Electrocardiogram may show right axis deviation or right bundle branch pattern. Echocardiography confirms defect size, shunt direction, chamber enlargement and pulmonary pressure estimates. **Management (4 marks)** Small asymptomatic defects may be observed with regular review. Significant defects or right-heart enlargement are managed by device closure or surgical closure. Ostium primum defects usually require surgical repair because of associated valve abnormalities. Endocarditis prophylaxis is not routinely required solely for ASD. **Complications (4 marks)** Long-standing left-to-right shunt can cause pulmonary hypertension and eventually Eisenmenger syndrome with right-to-left shunt and cyanosis. Atrial arrhythmias may occur in older patients. Paradoxical embolism can allow venous clots to enter the systemic circulation. Untreated severe defects may lead to right heart failure."
+  }
  ],
  "related": [
-  "Ventricular Septal Defect",
-  "Patent Ductus Arteriosus",
-  "Pulmonary Hypertension",
-  "Eisenmenger Syndrome",
-  "Congenital Atrioventricular Canal Defect"
+  "Ventricular septal defect",
+  "Patent ductus arteriosus",
+  "Congenital heart disease overview",
+  "Eisenmenger syndrome",
+  "Pulmonary hypertension",
+  "Arrhythmia management in congenital heart disease",
+  "Cardiac catheterisation in children",
+  "Cardiac surgery in resource-limited settings"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-02",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

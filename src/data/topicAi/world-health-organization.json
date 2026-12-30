@@ -1,149 +1,481 @@
 {
  "medical": true,
- "title": "World Health Organization Paediatrics Guidelines",
+ "clinicalScope": "The World Health Organization's role in maternal and perinatal health in East African low-resource hospitals.",
+ "title": "World Health Organization in Obstetrics",
  "subject": "Public health",
- "summary": "WHO paediatric guidance focuses on child growth, nutrition, immunisation, and disease control in low‑resource settings. It provides evidence‑based thresholds, diagnostic criteria and management pathways for common childhood illnesses.",
- "aka": [
-  "WHO paediatrics",
-  "WHO child health"
+ "summary": "The World Health Organization is a United Nations agency that sets global health standards. In obstetrics it provides classifications, guidelines and essential medicine lists used to improve maternal care.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Role",
+   "b": "Sets global maternal health standards and classifications."
+  },
+  {
+   "a": "Key tool",
+   "b": "ICD-11 classifies diseases for health records."
+  },
+  {
+   "a": "Medicines",
+   "b": "Essential Medicines List guides obstetric drug stock."
+  },
+  {
+   "a": "Focus",
+   "b": "Reduces maternal mortality in low-resource settings."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "WHO paediatrics refers to the body of evidence‑based recommendations for child health, including growth standards, immunisation schedules and disease control programmes.",
+   "h": "Definition and classification",
+   "p": "The World Health Organization is the United Nations agency responsible for international public health. It publishes classifications and guidelines used in obstetric care.",
    "b": [
-    "WHO growth charts (z‑scores)",
-    "Standardised immunisation schedules",
-    "Disease‑specific diagnostic criteria"
+    "WHO directs and coordinates global health work within the United Nations system.",
+    "ICD-11 is WHO's international classification of diseases for standard coding.",
+    "WHO publishes the Model List of Essential Medicines for maternal health.",
+    "WHO issues clinical guidelines for antenatal, intrapartum and postpartum care.",
+    "WHO defines maternal death as death during pregnancy or within 42 days of termination.",
+    "WHO classifies causes of maternal mortality for surveillance and prevention."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "WHO classifies severity of common paediatric conditions using simple clinical criteria that can be applied without advanced investigations.",
+   "h": "Epidemiology",
+   "p": "Maternal health indicators vary widely between high-income and low-resource settings. WHO tracks these patterns to guide regional policy.",
    "b": [
-    "Severe acute malnutrition (SAM) – weight‑for‑height <70% or MUAC <11.5 cm",
-    "Pneumonia severity – tachypnoea, chest indrawing",
-    "Malaria severity – danger signs such as unconsciousness, vomiting, dehydration"
+    "Most maternal deaths occur in low-resource regions including sub-Saharan Africa.",
+    "Kenya and East Africa face high maternal mortality ratios compared with global averages.",
+    "Limited access to skilled birth attendance increases risk in rural hospitals.",
+    "WHO collects data through national health information systems and surveys.",
+    "Obstetric haemorrhage and infection are leading causes in this region.",
+    "WHO monitors progress toward Sustainable Development Goal targets for maternal health."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, the leading causes of morbidity and mortality are infections, malnutrition and preventable diseases.",
+   "h": "Aetiology and risk factors",
+   "p": "WHO identifies conditions and circumstances that increase maternal risk. These factors shape prevention and treatment priorities.",
    "b": [
-    "Infections – malaria, pneumonia, diarrhoea, HIV",
-    "Malnutrition – protein‑energy malnutrition, micronutrient deficiencies",
-    "Preventable diseases – vaccine‑preventable infections"
+    "Severe anaemia increases risk of death from obstetric haemorrhage.",
+    "Distance from emergency obstetric care delays treatment in rural areas.",
+    "Lack of skilled birth attendants raises risk of unmanaged complications.",
+    "Previous caesarean section increases risk of uterine rupture in labour.",
+    "Hypertensive disorders in pregnancy raise risk of eclampsia and abruption.",
+    "WHO promotes antenatal care to detect and manage these risk factors early."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinical presentation follows WHO symptom checklists, focusing on observable signs that guide immediate management.",
+   "h": "Pathogenesis: how it develops",
+   "p": "WHO frameworks explain how health system gaps lead to poor outcomes. Delays in care are central to maternal deterioration.",
    "b": [
-    "Pneumonia – rapid breathing, chest indrawing, nasal flaring",
-    "Diarrhoea – frequent loose stools, dehydration signs",
-    "SAM – oedema, thin limbs, stunted growth"
+    "Delay one occurs when a woman decides not to seek care promptly.",
+    "Delay two happens when transport to a health facility is unavailable or slow.",
+    "Delay three occurs when the facility lacks staff, drugs or blood for treatment.",
+    "Obstructed labour can cause uterine rupture and catastrophic haemorrhage.",
+    "Untreated severe pre-eclampsia can progress to eclamptic seizures.",
+    "WHO uses the three delays model to target system-level interventions."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "WHO recommends a minimal set of investigations that are feasible in low‑resource settings.",
+   "h": "Pathology and organ changes",
+   "p": "The World Health Organization (WHO) is a United Nations agency that sets global health standards and classifications. It does not describe a disease process or organ change.",
+   "b": [
+    "WHO publishes ICD-11, the international classification used to code diseases and health conditions.",
+    "ICD-11 standardises clinical descriptions and diagnostic requirements worldwide.",
+    "WHO maintains the Model List of Essential Medicines to guide treatment in low-resource settings.",
+    "WHO provides guidance on child growth, nutrition, immunisation, and disease control.",
+    "WHO defines severe acute malnutrition using weight-for-height below 70 percent or MUAC below 11.5 centimetres.",
+    "WHO classifies pulmonary hypertension into five groups based on shared pathophysiology."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "WHO is an organisation, not a clinical condition, so it has no symptoms or signs. Students should know how WHO classifications affect coding and care.",
+   "b": [
+    "ICD-11 codes are used on admission notes, discharge summaries, and mortality statistics.",
+    "Essential Medicines List determines which drugs should be stocked in district hospitals.",
+    "WHO growth charts use z-scores to assess child nutrition.",
+    "WHO pneumonia severity uses tachypnoea and chest indrawing to guide referral.",
+    "WHO malaria severity includes danger signs such as unconsciousness, vomiting, and dehydration.",
+    "WHO pulmonary hypertension groups guide different treatment pathways."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "There is no patient history or physical examination for WHO itself. Clinicians record WHO-defined diagnoses and severity criteria during assessment.",
+   "b": [
+    "Ask about danger signs when assessing a child with possible severe malaria.",
+    "Check for chest indrawing and fast breathing in suspected pneumonia.",
+    "Measure mid-upper arm circumference to screen for severe acute malnutrition.",
+    "Record ICD-11 codes accurately in the patient record.",
+    "Use WHO growth percentiles when documenting child weight and height.",
+    "Classify pulmonary hypertension by WHO group before planning management."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "WHO does not perform investigations. Its classifications and thresholds help clinicians interpret results and decide severity.",
    "t": [
     {
-     "a": "Rapid diagnostic test for malaria",
-     "b": "Detects Plasmodium antigens; a positive result confirms malaria and guides antimalarial therapy"
+     "a": "ICD-11 coding",
+     "b": "Answers which diagnosis code applies; correct coding standardises records and health statistics."
     },
     {
-     "a": "Hemoglobin estimation (point‑of‑care)",
-     "b": "Assesses anaemia; a value <10 g/dL in children indicates need for transfusion or iron therapy"
+     "a": "Mid-upper arm circumference",
+     "b": "Answers malnutrition risk; below 11.5 centimetres indicates severe acute malnutrition."
     },
     {
-     "a": "MUAC measurement",
-     "b": "Identifies moderate (11.5–12.5 cm) or severe (<11.5 cm) malnutrition; guides therapeutic feeding"
+     "a": "Respiratory rate and chest indrawing",
+     "b": "Answers pneumonia severity; indrawing or fast breathing suggests severe disease."
     },
     {
-     "a": "Rapid strep test",
-     "b": "Distinguishes bacterial pharyngitis from viral causes; a positive result justifies antibiotic use"
+     "a": "Presence of danger signs",
+     "b": "Answers malaria severity; unconsciousness, repeated vomiting, or dehydration indicate severe malaria."
+    },
+    {
+     "a": "WHO pulmonary hypertension group",
+     "b": "Answers which pathophysiological group applies; guides different management pathways."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain signs indicate urgent referral or higher mortality risk.",
+   "h": "Differential diagnosis",
+   "p": "WHO is the United Nations agency that directs and coordinates international health within the UN system. In obstetrics and gynaecology it provides global standards for classifying disease, essential medicines and safe maternity care.",
    "b": [
-    "Unconsciousness, seizures, severe dehydration, persistent vomiting, chest indrawing, severe pallor, hypoxaemia"
+    "National ministry of health sets local obstetric policy and drug lists.",
+    "UNICEF supports maternal and child health programmes and immunisation.",
+    "World Bank funds health-system strengthening and hospital infrastructure.",
+    "Professional obstetric societies publish national clinical guidelines.",
+    "Non-governmental organisations run focused reproductive-health projects."
+   ],
+   "t": [
+    {
+     "a": "WHO ICD-11",
+     "b": "Standard codes used to classify and record obstetric diagnoses."
+    },
+    {
+     "a": "WHO Essential Medicines List",
+     "b": "Defines medicines that should be available and affordable in health systems."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide supportive care and monitoring.",
+   "h": "Severity and staging",
+   "p": "WHO does not stage individual obstetric diseases; it classifies health conditions and health-system capacity. Severity is assessed clinically at the bedside.",
    "b": [
-    "Malaria – artemisinin‑based combination therapy; avoid quinine in pregnancy",
-    "Pneumonia – first‑line antibiotics (amoxicillin or cotrimoxazole); oxygen if SpO2 <90%",
-    "SAM – therapeutic feeding (RUTF), zinc, vitamin A, treat infections"
+    "ICD-11 groups conditions by shared pathophysiology and clinical features.",
+    "WHO maternal near-miss criteria identify women who survived severe complications.",
+    "Emergency obstetric care is classified as basic or comprehensive by signal functions.",
+    "Health facilities are referenced by level from community hospital to referral centre."
+   ],
+   "t": [
+    {
+     "a": "WHO maternal near-miss",
+     "b": "Identifies life-threatening obstetric complications that did not cause death."
+    },
+    {
+     "a": "Basic versus comprehensive emergency obstetric care",
+     "b": "Districts need both levels to manage haemorrhage, sepsis and obstructed labour."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular growth monitoring, immunisation, nutrition counselling and community health education are key.",
+   "h": "Management, step by step",
+   "p": "Apply WHO recommendations adapted to national protocols and available resources. Always check the local essential medicines list before prescribing.",
    "b": [
-    "Monthly growth checks using WHO charts",
-    "Routine immunisations per schedule",
-    "Micronutrient supplementation (iron, vitamin A)"
+    "Confirm the diagnosis using WHO or national clinical criteria.",
+    "Assess severity with vital signs, examination and available investigations.",
+    "Refer to a higher-level facility when local capacity is insufficient.",
+    "Give only medicines on the WHO Essential Medicines List where available.",
+    "Document findings, treatment and response using standard WHO terminology."
+   ],
+   "t": [
+    {
+     "a": "WHO ICD-11 code",
+     "b": "Ensures consistent recording, reporting and comparison of obstetric outcomes."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Common misdiagnoses in low‑resource settings.",
+   "h": "Pharmacology of the drugs used",
+   "p": "WHO does not manufacture medicines; it selects essential medicines based on evidence of benefit, safety and cost-effectiveness. Pharmacology depends on the individual drug prescribed.",
    "b": [
-    "Pneumonia vs bronchiolitis – both present with tachypnoea but chest indrawing is more typical of pneumonia",
-    "SAM vs kwashiorkor – oedema present in both but protein‑energy malnutrition is broader"
+    "Mechanism of action varies by drug class such as uterotonic, antibiotic or anticonvulsant.",
+    "Absorption, metabolism and elimination differ between oral, parenteral and rectal routes.",
+    "Adverse effects must be anticipated and monitored in pregnant and postpartum women.",
+    "Contraindications include hypersensitivity and specific obstetric conditions such as uncontrolled hypertension.",
+    "Drug interactions may reduce effectiveness or increase toxicity in labour and postpartum."
+   ],
+   "t": [
+    {
+     "a": "WHO Essential Medicines List",
+     "b": "Guides selection of safe, effective and affordable obstetric medicines."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some tests may give false negatives or positives due to low sensitivity or operator error.",
+   "h": "Complications and red flags",
+   "p": "The World Health Organization (WHO) is a United Nations agency that sets global health standards and supports countries to improve health. In obstetrics and gynaecology, WHO tools classify disease severity, guide safe care, and help clinicians recognise emergencies that need urgent escalation.",
    "b": [
-    "Rapid malaria tests may miss low parasitaemia; confirm with microscopy if available",
-    "MUAC may be inaccurate in oedematous children; use weight‑for‑height instead"
+    "WHO defines maternal death as death during pregnancy or within 42 days of termination from any cause related to or aggravated by pregnancy or its management, not from accidental or incidental causes.",
+    "Severe pre-eclampsia red flags include severe headache, visual symptoms, epigastric pain, hyperreflexia, clonus, and blood pressure of 160/110 mmHg or more.",
+    "Obstructed labour signs include failure of descent despite strong contractions, bandl ring, severe caput, and excessive moulding with fetal distress.",
+    "Sepsis red flags in pregnancy include fever of 38 degrees Celsius or more, foul-smelling lochia, uterine tenderness, tachycardia, and altered consciousness.",
+    "WHO near-miss criteria identify women who survive severe complications such as organ dysfunction, transfusion, or intensive care admission, used to audit quality of maternity care."
    ]
   },
   {
-   "h": "When to seek help",
-   "p": "Urgent referral for life‑threatening conditions.",
+   "h": "Mother, baby and child",
+   "p": "WHO guidance covers care across the life course, including pregnancy, newborn and child health, and management of people with comorbidities such as HIV, kidney disease, or liver disease. Low-resource settings rely on WHO protocols to standardise safe obstetric and gynaecological care.",
    "b": [
-    "Severe dehydration with inability to keep fluids down",
-    "Unconsciousness or seizures",
-    "Severe pallor or hypoxaemia",
-    "Chest indrawing with tachypnoea >50 breaths/min in children <5 years"
+    "Pregnant women with HIV should receive antiretroviral therapy to reduce vertical transmission and improve maternal health.",
+    "Breastfeeding is recommended for infants of mothers on effective antiretroviral treatment, with exclusive breastfeeding for the first six months.",
+    "Newborn danger signs include poor feeding, lethargy, fever of 37.5 degrees Celsius or more, hypothermia, fast breathing, and convulsions.",
+    "Children under five are assessed using WHO growth charts and z-scores; severe acute malnutrition is weight-for-height below 70 percent or mid-upper arm circumference below 115 millimetres.",
+    "Older women may present with gynaecological cancers or prolapse; WHO supports cervical cancer screening and palliative care in low-resource settings.",
+    "Kidney or liver disease in pregnancy increases risks of pre-eclampsia, fetal growth restriction, and medication toxicity; dosing and monitoring must be adjusted."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "WHO prevention strategies include immunisation, screening, and health-system measures to reduce maternal and perinatal mortality. Follow-up after obstetric complications detects recurrence and supports long-term reproductive health.",
+   "b": [
+    "Primary prevention includes folic acid supplementation before conception, rubella immunisation, and skilled attendance at every birth.",
+    "Secondary prevention includes antenatal screening for syphilis, HIV, anaemia, and hypertension, with early treatment to prevent complications.",
+    "Tertiary prevention includes magnesium sulfate for severe pre-eclampsia, blood transfusion for haemorrhage, and rehabilitation after obstetric fistula.",
+    "HPV vaccination prevents cervical cancer; WHO supports screening with visual inspection with acetic acid where cytology is unavailable.",
+    "Postpartum follow-up within six weeks checks blood pressure, lochia, wound healing, contraception needs, and mental health.",
+    "Prognosis improves with skilled birth attendance, emergency obstetric care, and timely referral to higher-level facilities."
+   ],
+   "t": [
+    {
+     "a": "WHO partograph",
+     "b": "Tracks labour progress, fetal heart rate, maternal vital signs, and contractions; alerts clinicians to prolonged or obstructed labour."
+    },
+    {
+     "a": "WHO near-miss audit",
+     "b": "Reviews women who survive life-threatening complications to identify avoidable factors and improve maternity care quality."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Heavy vaginal bleeding",
+  "Severe abdominal pain",
+  "Fever after delivery",
+  "Suspected ectopic pregnancy",
+  "Positive pregnancy test with bleeding"
+ ],
  "faq": [
   {
-   "q": "What is the WHO growth chart z‑score threshold for severe acute malnutrition?",
-   "a": "Weight‑for‑height z‑score <‑3 or MUAC <11.5 cm indicates severe acute malnutrition."
+   "q": "What does WHO stand for?",
+   "a": "World Health Organization."
   },
   {
-   "q": "Which antibiotic is first‑line for uncomplicated pneumonia in children?",
-   "a": "Amoxicillin or cotrimoxazole for 5 days, unless contraindicated."
+   "q": "What is ICD-11?",
+   "a": "WHO's international classification of diseases for global healthcare standardisation."
   },
   {
-   "q": "How often should a child be screened for malaria in endemic areas?",
-   "a": "Monthly screening during peak transmission or if symptomatic; otherwise routine screening is not required."
+   "q": "What is the WHO Model List of Essential Medicines?",
+   "a": "WHO's list of medicines considered essential for a basic health system."
   }
  ],
  "exam": [
-  "A 3‑year‑old presents with cough, rapid breathing and chest indrawing. What is the next best step? — Assess SpO2; if <90% give oxygen; start amoxicillin; refer if danger signs present.",
-  "A child with fever and diarrhoea has a MUAC of 10.8 cm. What is the WHO classification and management? — Moderate acute malnutrition; give therapeutic feeding, zinc, vitamin A, treat infection.",
-  "A 6‑month‑old is brought with a rash and fever. Which vaccine is likely responsible? — Measles vaccine; check for post‑vaccination rash and treat supportive.",
-  "A child with cough and nasal flaring but no chest indrawing. What is the likely diagnosis? — Viral upper respiratory infection; no antibiotics needed.",
-  "A 2‑year‑old with severe pallor and lethargy. What investigation is most urgent? — Point‑of‑care hemoglobin; if <10 g/dL consider transfusion.",
-  "A child with fever and a positive rapid malaria test is started on artemisinin‑based therapy. What is a common adverse effect to monitor? — Liver enzyme elevation; monitor LFTs if available."
+  "What is WHO's role in global health? — Directs and coordinates international health within the United Nations system.",
+  "What is ICD-11 used for? — Standardises disease classification and health reporting worldwide.",
+  "Why is the WHO Essential Medicines List important? — Guides procurement and availability of priority medicines in low-resource settings.",
+  "How does WHO classify pulmonary hypertension? — Five groups based on pathophysiology, clinical presentation, and treatment.",
+  "What does WHO guidance cover for children? — Growth, nutrition, immunisation, and disease control.",
+  "What defines severe acute malnutrition by WHO? — Weight-for-height below 70 percent or MUAC below 11.5 centimetres.",
+  "What are WHO pneumonia danger signs in children? — Tachypnoea and chest indrawing.",
+  "What are WHO malaria danger signs? — Unconsciousness, vomiting, and dehydration.",
+  "How are WHO growth charts expressed? — Using z-scores.",
+  "What is the purpose of WHO immunisation schedules? — Standardised timing of vaccines for disease prevention."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 28-year-old pregnant woman at 34 weeks in a rural East African hospital has severe headache, visual blurring, blood pressure 170/110 mmHg, and 3+ proteinuria. Which WHO classification best fits this presentation?",
+   "o": [
+    "Gestational hypertension",
+    "Mild pre-eclampsia",
+    "Severe pre-eclampsia",
+    "Eclampsia",
+    "Chronic hypertension"
+   ],
+   "a": 2,
+   "e": "Severe pre-eclampsia is diagnosed with severe-range blood pressure or significant symptoms with proteinuria. Eclampsia requires seizures. Gestational hypertension lacks proteinuria and severe features. Mild pre-eclampsia lacks severe-range pressures or symptoms. Chronic hypertension predates pregnancy or persists postpartum."
+  },
+  {
+   "q": "Which ICD-11 chapter contains obstetric conditions such as maternal hypertensive disorders and obstructed labour?",
+   "o": [
+    "Chapter 15",
+    "Chapter 19",
+    "Chapter 22",
+    "Chapter 1",
+    "Chapter 17"
+   ],
+   "a": 1,
+   "e": "ICD-11 Chapter 19 covers pregnancy, childbirth and the puerperium. Chapter 15 covers genitourinary conditions, Chapter 22 external causes, Chapter 1 certain infectious diseases, and Chapter 17 congenital anomalies."
+  },
+  {
+   "q": "A woman in labour has a cervix dilated 6 cm for 6 hours despite strong contractions and intact membranes. Which WHO labour progress definition applies?",
+   "o": [
+    "Normal active phase",
+    "Prolonged active phase",
+    "Arrest of dilation",
+    "Second stage delay",
+    "Obstructed labour"
+   ],
+   "a": 1,
+   "e": "WHO defines prolonged active phase when cervical dilation remains slower than expected after entering active labour. Arrest means no progress over a defined longer period. Second stage delay concerns pushing after full dilation. Obstructed labour involves mechanical blockage despite contractions."
+  },
+  {
+   "q": "Which WHO essential-medicines category includes oxytocin for prevention of postpartum haemorrhage?",
+   "o": [
+    "Antibiotics",
+    "Oxytocics",
+    "Anticonvulsants",
+    "Analgesics",
+    "Antihypertensives"
+   ],
+   "a": 1,
+   "e": "Oxytocin is classified as an oxytocic and is on the WHO Model List of Essential Medicines for uterotonic use. It is not an antibiotic, anticonvulsant, analgesic, or antihypertensive."
+  },
+  {
+   "q": "Which WHO maternal near-miss criterion best describes a woman who survives after transfusion of blood products for severe postpartum haemorrhage?",
+   "o": [
+    "Organ dysfunction",
+    "Life-threatening condition",
+    "Near-miss event",
+    "Maternal death",
+    "Severe maternal outcome"
+   ],
+   "a": 2,
+   "e": "A maternal near-miss is a woman who nearly died from a maternal complication but survived. Transfusion of blood products for severe haemorrhage is a WHO near-miss criterion. Organ dysfunction alone is not sufficient without the near-miss framework."
+  },
+  {
+   "q": "A 26-year-old woman at 34 weeks gestation has severe pre-eclampsia. Which WHO Essential Medicines List drug is recommended for seizure prophylaxis?",
+   "o": [
+    "Magnesium sulfate",
+    "Hydralazine",
+    "Labetalol",
+    "Nifedipine",
+    "Oxytocin"
+   ],
+   "a": 0,
+   "e": "Magnesium sulfate prevents eclamptic seizures in severe pre-eclampsia. Antihypertensives such as hydralazine, labetalol and nifedipine lower blood pressure but do not provide seizure prophylaxis. Oxytocin is used for uterine contraction and postpartum haemorrhage."
+  },
+  {
+   "q": "A 30-year-old woman at 39 weeks has obstructed labour with fetal distress. Which WHO-recommended intervention is definitive?",
+   "o": [
+    "Oxytocin augmentation",
+    "Vacuum delivery",
+    "Caesarean section",
+    "Manual rotation",
+    "Expectant management"
+   ],
+   "a": 2,
+   "e": "Caesarean section is definitive when vaginal delivery is unsafe and fetal compromise requires prompt delivery. Oxytocin augmentation is inappropriate with obstruction and fetal distress. Vacuum delivery and manual rotation may be unsafe in obstructed labour. Expectant management delays necessary delivery."
+  },
+  {
+   "q": "A 28-year-old woman has postpartum haemorrhage with uterine atony. Which WHO Essential Medicines List uterotonic is first-line?",
+   "o": [
+    "Oxytocin",
+    "Ergometrine",
+    "Misoprostol",
+    "Carbetocin",
+    "Methylergometrine"
+   ],
+   "a": 0,
+   "e": "Oxytocin is the first-line uterotonic for uterine atony causing postpartum haemorrhage. Ergometrine and methylergometrine are alternatives but are contraindicated in hypertension and pre-eclampsia. Misoprostol is used when oxytocin is unavailable. Carbetocin is not the standard first-line WHO Essential Medicines choice."
+  },
+  {
+   "q": "A 22-year-old woman requests long-acting reversible contraception. Which WHO Medical Eligibility Criteria category means a method can generally be used?",
+   "o": [
+    "Category 1",
+    "Category 2",
+    "Category 3",
+    "Category 4",
+    "Category 5"
+   ],
+   "a": 0,
+   "e": "WHO Medical Eligibility Criteria Category 1 indicates no restriction for use of the contraceptive method. Category 2 means advantages generally outweigh risks. Category 3 means risks usually outweigh advantages. Category 4 means an unacceptable health risk. Category 5 is not a standard WHO MEC category."
+  },
+  {
+   "q": "A 32-year-old woman has heavy menstrual bleeding and a haemoglobin of 80 g/L. Which WHO classification applies?",
+   "o": [
+    "Mild anaemia",
+    "Moderate anaemia",
+    "Severe anaemia",
+    "Normal haemoglobin",
+    "Transfusion required"
+   ],
+   "a": 1,
+   "e": "WHO classifies haemoglobin 80 g/L in non-pregnant women as moderate anaemia. Mild anaemia is generally 100-109 g/L, while severe anaemia is below 70 g/L. Transfusion is not automatically required at 80 g/L and depends on symptoms and clinical context."
+  },
+  {
+   "q": "A 25-year-old woman at 12 weeks gestation has a positive urine pregnancy test and vaginal bleeding with a closed cervical os. Which WHO-consistent diagnosis is most likely?",
+   "o": [
+    "Inevitable abortion",
+    "Incomplete abortion",
+    "Threatened abortion",
+    "Complete abortion",
+    "Septic abortion"
+   ],
+   "a": 2,
+   "e": "Vaginal bleeding before 20 weeks with a closed cervical os and a viable pregnancy is consistent with threatened abortion. Inevitable abortion has an open os. Incomplete abortion retains some products. Complete abortion has expelled all products. Septic abortion includes infection features."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the World Health Organization Model List of Essential Medicines and how does it support obstetric and gynaecological care in low-resource settings?",
+   "marks": 5,
+   "answer": "The WHO Model List of Essential Medicines identifies priority medicines needed for a basic health system. It guides national procurement and formulary selection. In obstetrics and gynaecology it includes medicines for safe childbirth, postpartum haemorrhage, pre-eclampsia, eclampsia, sepsis, contraception and gynaecological infections. It helps low-resource hospitals stock effective, affordable treatments and standardise care."
+  },
+  {
+   "q": "How does WHO classify pulmonary hypertension and why is this relevant in obstetric practice?",
+   "marks": 5,
+   "answer": "WHO classifies pulmonary hypertension into five groups based on shared pathophysiology, clinical presentation and treatment approaches. Group 1 is pulmonary arterial hypertension. This classification matters in pregnancy because pulmonary hypertension, especially group 1, carries high maternal and fetal risk. It guides risk assessment, counselling, referral and multidisciplinary management."
+  },
+  {
+   "q": "Name two ways WHO growth standards support perinatal and child health in East African hospitals.",
+   "marks": 5,
+   "answer": "WHO growth charts use z-scores to assess newborn and infant growth and nutrition. They standardise immunisation schedules and disease-specific diagnostic criteria. They help identify severe acute malnutrition using weight-for-height below 70 percent or mid-upper arm circumference below 11.5 centimetres. They support early referral and monitoring in low-resource settings."
+  },
+  {
+   "q": "What is ICD-11 and how is it used in obstetrics and gynaecology?",
+   "marks": 5,
+   "answer": "ICD-11 is the World Health Organization's international classification of diseases for global healthcare standardisation. It provides codes and clinical descriptions for obstetric and gynaecological conditions. It standardises diagnosis, morbidity and mortality reporting, health statistics and service planning across hospitals and countries."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the role of the World Health Organization in improving maternal and perinatal health in low-resource East African hospitals.",
+   "marks": 20,
+   "answer": "**Guidelines and norms 5 marks** WHO publishes evidence-based guidelines for antenatal care, intrapartum care, postpartum care, essential newborn care and management of obstetric emergencies. These documents standardise diagnosis and treatment where local resources are limited. They help hospitals develop protocols for pre-eclampsia, eclampsia, postpartum haemorrhage, sepsis, obstructed labour and preterm labour. **Essential medicines and supplies 5 marks** The WHO Model List of Essential Medicines guides national selection, procurement and supply of priority medicines. In obstetrics this includes uterotonics, magnesium sulfate, antibiotics, anticonvulsants and contraceptives. Reliable availability reduces delays in treating haemorrhage, hypertensive disorders and infection. **Classification and data 5 marks** ICD-11 provides standard codes for maternal and perinatal conditions. It enables consistent recording of causes of maternal death, stillbirth and neonatal morbidity. Accurate data support audit, maternal death review, resource allocation and comparison between facilities. **Capacity building and programmes 5 marks** WHO supports training, mentorship, quality improvement and emergency referral systems. It assists ministries in strengthening skilled birth attendance, basic and comprehensive emergency obstetric care, infection prevention and respectful maternity care. These interventions aim to reduce maternal and perinatal mortality."
+  },
+  {
+   "q": "Explain how WHO tools and classifications are applied to the diagnosis and management of severe acute malnutrition in children admitted to low-resource paediatric wards.",
+   "marks": 20,
+   "answer": "**Definition and diagnostic criteria 5 marks** WHO defines severe acute malnutrition using weight-for-height below 70 percent of the median or mid-upper arm circumference below 11.5 centimetres. Bilateral pitting oedema is also a diagnostic criterion. These simple thresholds allow rapid identification in wards without reliable weighing scales or age records. **Assessment and classification 5 marks** Clinical assessment looks for danger signs such as lethargy, unconsciousness, persistent vomiting, inability to drink or breastfeed, convulsions and severe dehydration. Children with appetite and no medical complications are managed as outpatients; those with poor appetite, oedema, infection or danger signs need inpatient care. Weight-for-height z-scores and mid-upper arm circumference guide severity and monitoring. **Investigations 5 marks** Basic investigations include blood glucose, haemoglobin, malaria testing, HIV testing where indicated, and assessment for tuberculosis and other infections. Electrolytes, urine analysis and culture may be used when available. Investigations identify complications that change management, such as hypoglycaemia, anaemia, sepsis and dehydration. **Management 5 marks** WHO management follows staged feeding, starting with low-osmolarity, low-lactose formula in small frequent feeds for stabilisation, followed by catch-up feeding once appetite returns. Treat hypoglycaemia, hypothermia, dehydration, infection and micronutrient deficiencies. Monitor weight, feeding intake, hydration and clinical progress daily. **Complications and prevention 5 marks** Complications include hypoglycaemia, hypothermia, heart failure, severe anaemia, sepsis and electrolyte disturbances. Refeeding too rapidly can cause cardiac failure. Prevention involves immunisation, growth monitoring, nutrition counselling, breastfeeding support, food security and treatment of underlying infections."
+  }
+ ],
+ "related": [
+  "ICD-11",
+  "Essential Medicines List",
+  "Maternal health",
+  "Neonatal health",
+  "Immunisation",
+  "Severe acute malnutrition",
+  "Pneumonia",
+  "Malaria"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-03",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

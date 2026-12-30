@@ -1,176 +1,490 @@
 {
  "medical": true,
- "title": "Cellulitis: Diagnosis, Management, and Complications",
+ "clinicalScope": "Cellulitis in adults and children presenting to East African and other low-resource hospitals",
+ "title": "Cellulitis: clinical reasoning",
  "subject": "Medicine",
- "summary": "Cellulitis is a common bacterial skin infection affecting the dermis and subcutaneous tissue, presenting as a rapidly spreading area of redness, warmth, swelling, and pain. It is crucial to differentiate it from other skin conditions and manage it promptly to prevent severe complications. Clinical diagnosis is key, especially in resource-limited settings.",
- "aka": [],
+ "summary": "Cellulitis is a spreading bacterial infection of the skin and deeper tissue under the skin. It causes a red, warm, swollen and painful area that grows quickly, most often on the lower leg. Bacteria enter through a break in the skin and multiply in the dermis and subcutaneous tissue.",
+ "aka": [
+  "skin and soft tissue infection",
+  "bacterial cellulitis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Beta-haemolytic streptococci and Staphylococcus aureus"
+  },
+  {
+   "a": "Spread",
+   "b": "Bacteria enter through skin breaks such as cuts, ulcers, tinea or insect bites"
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical diagnosis; culture pus or aspirate only if drainage is possible"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral amoxicillin-clavulanate or cephalexin; cover MRSA only if risk factors exist"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Cellulitis is an acute bacterial infection of the dermis and subcutaneous tissue, characterized by localized redness (erythema), warmth, swelling, and tenderness. It typically has poorly demarcated borders and spreads rapidly. Diagnosis is primarily clinical, based on these characteristic signs and symptoms, often without a clear portal of entry.",
+   "h": "Definition and classification",
+   "p": "Cellulitis is an acute spreading bacterial infection of the dermis and subcutaneous tissue without a drainable abscess. It is classified by depth, extent, presence of systemic illness, and whether it is purulent or non-purulent.",
    "b": [
-    "Clinical diagnosis: rapidly spreading erythema, warmth, swelling, and pain.",
-    "Poorly demarcated borders distinguish it from erysipelas (sharply demarcated).",
-    "Commonly affects the lower limbs, but can occur anywhere on the body.",
-    "Systemic symptoms like fever, chills, and malaise may be present, indicating more severe infection."
+    "Involves dermis and subcutaneous tissue, unlike erysipelas which is more superficial with sharp borders",
+    "Non-purulent cellulitis shows redness and swelling without pus or fluctuance",
+    "Purulent cellulitis accompanies an abscess or draining wound",
+    "Classify as uncomplicated if no fever, hypotension, or rapid spread",
+    "Complicated disease has systemic toxicity, lymphangitis, or involvement of face, hand, or genital area",
+    "Distinguish from necrotising fasciitis, deep vein thrombosis, and gout"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Assessing the severity of cellulitis guides management decisions, particularly regarding the need for hospitalization and intravenous antibiotics. A simple classification system helps stratify risk and determine appropriate treatment settings.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Cellulitis is common worldwide and frequent in low-resource settings where skin breaks and limited wound care are common. It is not usually passed directly from person to person; bacteria enter through the patient's own skin.",
    "b": [
-    "Mild: Localized infection without systemic signs of toxicity (e.g., fever, tachycardia) or comorbidities.",
-    "Moderate: Localized infection with systemic signs of toxicity, or significant comorbidities (e.g., diabetes, peripheral vascular disease), or failed oral antibiotic therapy.",
-    "Severe: Systemic signs of toxicity (e.g., hypotension, altered mental status, signs of sepsis), rapidly progressing infection, or immunocompromised state (e.g., HIV, chemotherapy)."
+    "Most common on the lower leg, especially after tinea pedis or minor trauma",
+    "Higher risk with diabetes, peripheral oedema, venous insufficiency, obesity, and lymphoedema",
+    "Skin breaks from ulcers, insect bites, injections, burns, or intertrigo allow entry",
+    "Common in children and adults; recurrent attacks occur after untreated tinea or oedema",
+    "In Kenya and East Africa, limited access to clean water, footwear, and early care increases burden",
+    "Not typically person-to-person; spread is endogenous from skin flora or environmental organisms"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The most common causative organisms are Gram-positive bacteria, particularly streptococci and staphylococci. In low-resource settings, factors like poor hygiene, open wounds, and underlying conditions can increase the risk of infection.",
+   "h": "Aetiology and risk factors",
+   "p": "Most cellulitis is caused by beta-haemolytic streptococci or Staphylococcus aureus entering through disrupted skin. Less common organisms follow bites, water exposure, or immunocompromise.",
    "b": [
-    "Streptococcus pyogenes (Group A Streptococcus): Most common cause, often associated with erysipelas.",
-    "Staphylococcus aureus: Common, especially in cases associated with wounds, abscesses, or MRSA colonization.",
-    "Other streptococci (e.g., Group B Streptococcus): Can cause cellulitis, particularly in diabetics or those with venous insufficiency.",
-    "Gram-negative bacteria (e.g., Pseudomonas aeruginosa, E. coli): More common in immunocompromised patients, those with contaminated wounds, or water exposure.",
-    "Anaerobes: Suspect in deep infections, foul-smelling discharge, or gas in tissues.",
-    "Fungal infections: Less common, but can occur in immunocompromised individuals or specific environmental exposures."
+    "Group A beta-haemolytic streptococcus is a classic cause of non-purulent cellulitis",
+    "Staphylococcus aureus is common in purulent cellulitis and abscess-associated disease",
+    "Community-acquired MRSA should be suspected after prior MRSA, recent hospitalisation, or failed first-line therapy",
+    "Haemophilus influenzae can cause facial cellulitis in unvaccinated children",
+    "Pasteurella species follow cat or dog bites; Erysipelothrix follows fish or meat handling",
+    "Vibrio species occur after saltwater exposure in immunocompromised or cirrhotic patients"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients typically present with a history of rapidly developing skin changes over hours to days. The affected area becomes increasingly painful, warm, red, and swollen. Systemic symptoms may also be present, indicating a more widespread inflammatory response.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Bacteria colonise a skin break, invade the dermis, and spread through loose subcutaneous tissue along fascial planes. The host inflammatory response produces redness, warmth, swelling, and pain.",
    "b": [
-    "Local symptoms: Erythema, warmth, tenderness, swelling, and pain in the affected area.",
-    "Skin changes: May include vesicles, bullae, or pustules, especially in severe cases.",
-    "Systemic symptoms: Fever, chills, malaise, fatigue, headache, and sometimes nausea or vomiting.",
-    "Risk factors: Skin breaks (cuts, abrasions, insect bites), tinea pedis, chronic edema, venous insufficiency, obesity, diabetes, immunosuppression, previous episodes of cellulitis."
+    "Skin barrier disruption from tinea, ulcer, or trauma permits bacterial entry",
+    "Organisms multiply in the dermis and extend into subcutaneous fat",
+    "Neutrophils and complement are recruited, causing local vasodilatation and redness",
+    "Increased vascular permeability leaks fluid into tissue, producing swelling and warmth",
+    "Pain results from tissue stretch and inflammatory mediators stimulating nerves",
+    "Regional lymph nodes may enlarge as they drain infected lymph; fever and raised white cell count indicate systemic response"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are primarily used to assess the severity of the infection, identify potential causative organisms in severe cases, and rule out other conditions. In low-resource settings, clinical assessment often guides initial management due to limited access to advanced diagnostics.",
+   "h": "Pathology and organ changes",
+   "p": "Cellulitis is a bacterial infection of the dermis and subcutaneous tissue. Organisms enter through a break in the skin and spread through loose connective tissue.",
+   "b": [
+    "Gross: red, warm, swollen, tender skin with ill-defined borders over the affected area.",
+    "Microscopic: neutrophils and edema in the dermis and subcutaneous fat with bacterial colonies.",
+    "Organs affected: skin, dermis, subcutaneous tissue; regional lymph nodes may enlarge.",
+    "Portal of entry: cuts, insect bites, ulcers, tinea, or injection sites.",
+    "Lymphatics can become inflamed, causing red streaks and tender regional nodes.",
+    "Deep spread may involve fascia or muscle and progress to abscess or sepsis."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Early cellulitis is a local spreading redness; severe disease causes fever and systemic illness.",
+   "b": [
+    "Stage 1: local erythema, warmth, swelling, pain, and tenderness without systemic signs.",
+    "Stage 2: fever, chills, malaise, and tender regional lymphadenopathy with spreading redness.",
+    "Stage 3: bullae, necrosis, dusky skin, hypotension, or confusion suggest deep or severe infection.",
+    "Borders are poorly defined and redness advances over hours to days.",
+    "Pain and swelling are worst over dependent or mobile parts such as the lower leg.",
+    "Distinguish from abscess: cellulitis is diffuse, while abscess is a localized pus collection."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about skin breaks, previous episodes, diabetes, swelling, and recent travel or insect bites. Examine the whole skin, not only the obvious lesion.",
+   "b": [
+    "History: onset, speed of spread, trauma, ulcers, tinea, prior cellulitis, diabetes, immune status.",
+    "Examination: measure temperature, pulse, blood pressure, and respiratory rate at presentation.",
+    "Inspect for erythema, warmth, swelling, tenderness, blisters, necrosis, and regional lymph nodes.",
+    "Mark the advancing edge of redness with a pen to track spread over time.",
+    "Check pulses and sensation in the affected limb to detect deep or vascular compromise.",
+    "Look for entry points such as toe-web fissures, ulcers, or injection sites."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is mainly clinical; tests exclude sepsis, deep infection, or other causes.",
+   "b": [
+    "Blood culture is positive in only a minority of patients; do not delay treatment waiting for results.",
+    "Aspirate the leading edge only if fluid is present; routine needle aspiration has low yield.",
+    "Mark the redness edge and re-examine every 6 to 12 hours to assess response.",
+    "Ultrasound distinguishes cellulitis from abscess when examination is uncertain.",
+    "Check glucose in all recurrent or atypical cases because diabetes predisposes to infection."
+   ],
    "t": [
     {
-     "a": "Full Blood Count (FBC)",
-     "b": "Answers: Is there evidence of systemic inflammation or infection? What is the patient's baseline hemoglobin? Result: Leukocytosis (raised white blood cell count) with neutrophilia suggests bacterial infection. Anemia may indicate chronic illness or other issues."
+     "a": "Blood culture",
+     "b": "Answers whether bacteria are in the bloodstream. Positive means bacteremia and possible sepsis; negative does not exclude cellulitis."
     },
     {
-     "a": "Erythrocyte Sedimentation Rate (ESR) / C-Reactive Protein (CRP)",
-     "b": "Answers: Is there an inflammatory response? How severe is it? Result: Elevated ESR and CRP indicate inflammation and can help monitor response to treatment. CRP is more acute and sensitive."
+     "a": "C-reactive protein",
+     "b": "Answers whether significant inflammation is present. High levels support infection but are not specific to cellulitis."
     },
     {
-     "a": "Blood cultures (if systemic signs present)",
-     "b": "Answers: Is there bacteremia? What is the causative organism and its antibiotic sensitivity? Result: Positive cultures identify the pathogen, guiding targeted antibiotic therapy. If unavailable, empirical broad-spectrum antibiotics are used."
+     "a": "Wound or aspirate culture",
+     "b": "Answers which organism is present if pus or fluid is obtainable. Positive guides antibiotics; negative is common because bacteria are deep in tissue."
     },
     {
-     "a": "Wound swab/aspirate (if purulent discharge or abscess)",
-     "b": "Answers: What is the local causative organism and its antibiotic sensitivity? Result: Identifies the pathogen from the site of infection, crucial for guiding specific antibiotic choice. If unavailable, empirical treatment based on local epidemiology is necessary."
+     "a": "Blood glucose",
+     "b": "Answers whether undiagnosed diabetes may be a risk factor. Fasting 126 mg/dL or more, or random 200 mg/dL or more, suggests diabetes."
     },
     {
-     "a": "Imaging (e.g., X-ray, Ultrasound) - if suspicion of deep infection, foreign body, or abscess",
-     "b": "Answers: Is there an underlying abscess, osteomyelitis, necrotizing fasciitis, or foreign body? Result: X-ray can show gas in tissues (necrotizing fasciitis) or bone changes (osteomyelitis). Ultrasound can identify fluid collections (abscesses) or differentiate cellulitis from DVT. If unavailable, rely on clinical sign"
+     "a": "Ultrasound",
+     "b": "Answers whether a hidden abscess or fluid collection is present. A fluid-filled cavity suggests abscess needing drainage rather than cellulitis alone."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition of red flags is critical to identify severe infections that require urgent intervention to prevent life-threatening complications. These signs indicate a rapidly worsening condition or a deeper, more aggressive infection.",
+   "h": "Differential diagnosis",
+   "p": "Cellulitis is a spreading bacterial infection of the dermis and subcutaneous tissue. It must be distinguished from other red, swollen skin conditions before antibiotics are started.",
    "b": [
-    "Rapidly spreading erythema, especially with blistering or skin necrosis.",
-    "Pain out of proportion to physical findings (suggests necrotizing fasciitis).",
-    "Systemic toxicity: Fever >38°C or <36°C, tachycardia >90 bpm, tachypnea >20 breaths/min, hypotension (systolic BP <90 mmHg).",
-    "Crepitus on palpation (gas in tissues, suggests necrotizing infection).",
-    "Bullae or hemorrhagic lesions.",
-    "Failure to respond to initial antibiotic therapy.",
-    "Altered mental status or signs of organ dysfunction.",
-    "Complications: Abscess formation, sepsis, necrotizing fasciitis, osteomyelitis, endocarditis, glomerulonephritis (post-streptococcal)."
+    "Abscess: localised pus collection, often fluctuant; needs drainage, not antibiotics alone.",
+    "Necrotising fasciitis: severe pain out of proportion, skin colour change, systemic illness; surgical emergency.",
+    "Deep vein thrombosis: unilateral leg swelling, warmth and tenderness, usually without marked redness.",
+    "Gout: hot red painful joint, often the big toe, with sudden onset and crystal history.",
+    "Contact dermatitis: itchy red rash at exposure site, usually no fever or spreading warmth.",
+    "Stasis dermatitis: bilateral lower leg redness and swelling, linked to venous insufficiency."
+   ],
+   "t": [
+    {
+     "a": "Wound or aspirate culture",
+     "b": "Identifies organism and guides antibiotics if pus or drainage is available."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Management involves appropriate antibiotic therapy, supportive care, and addressing underlying risk factors. The choice of antibiotics depends on the severity of infection, likely pathogens, local resistance patterns, and patient allergies. In low-resource settings, empirical broad-spectrum coverage is often initiated.",
+   "h": "Management, step by step",
+   "p": "Assess severity, mark the red edge, check vital signs and treat pain and fever. Start antibiotics for spreading infection and review response within 48 hours.",
    "b": [
-    "Mild cellulitis (outpatient): Oral antibiotics targeting streptococci and staphylococci. Examples: Amoxicillin/clavulanate, Cloxacillin, or Erythromycin/Clindamycin for penicillin allergy.",
-    "Moderate/Severe cellulitis (inpatient): Intravenous antibiotics. Examples: Cloxacillin, Ceftriaxone, or Vancomycin (if MRSA suspected or severe penicillin allergy).",
-    "Duration of antibiotics: Typically 5-10 days, or until signs of infection resolve for 48-72 hours.",
-    "Supportive care: Elevate the affected limb to reduce swelling, apply cool compresses, analgesia for pain, and good wound care if a portal of entry is identified.",
-    "Abscess management: If an abscess is present (fluctuant, indurated, >5cm), incision and drainage is the primary treatment. Antibiotics are added if there is surrounding cellulitis or systemic illness.",
-    "Address underlying conditions: Manage diabetes, tinea pedis, venous insufficiency, and lymphedema to prevent recurrence."
+    "Mark the leading edge of redness with a pen to track spread or improvement.",
+    "Check temperature, pulse, blood pressure and oxygen saturation at presentation.",
+    "Elevate the affected limb and give analgesia such as paracetamol.",
+    "Obtain culture from pus or aspirate only if drainage is present or infection is severe.",
+    "Start empiric antibiotics covering streptococci and staphylococci according to local policy.",
+    "Review after 48 hours; stop, change or extend treatment based on clinical response and culture."
+   ],
+   "t": [
+    {
+     "a": "Blood culture",
+     "b": "Indicated in sepsis or systemic illness; positive result confirms bacteraemia."
+    },
+    {
+     "a": "C-reactive protein",
+     "b": "Rises with bacterial infection; falling values support treatment response."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up is essential to ensure resolution of infection and to identify and manage risk factors for recurrence. Prevention strategies focus on skin integrity and addressing predisposing conditions.",
+   "h": "Pharmacology of the drugs used",
+   "p": "First-line treatment targets beta-haemolytic streptococci and Staphylococcus aureus. Choice depends on allergy, severity and local resistance patterns.",
    "b": [
-    "Monitor for improvement: Clinical signs (redness, swelling, pain, fever) should improve within 24-48 hours of starting appropriate antibiotics.",
-    "Educate on recurrence: Patients with previous episodes are at higher risk of recurrence.",
-    "Skin care: Maintain good skin hygiene, moisturize dry skin, treat tinea pedis promptly.",
-    "Wound care: Clean and cover any skin breaks to prevent bacterial entry.",
-    "Manage chronic conditions: Optimize control of diabetes, lymphedema, and venous insufficiency.",
-    "Prophylactic antibiotics: Consider for patients with recurrent episodes (e.g., >3-4 episodes per year) or severe underlying lymphedema."
+    "Penicillin: inhibits bacterial cell-wall synthesis; well absorbed orally; renally excreted; hypersensitivity and diarrhoea; avoid in immediate penicillin allergy; monitor rash and anaphylaxis.",
+    "Flucloxacillin: penicillinase-resistant penicillin; cell-wall inhibitor; best on empty stomach; hepatic metabolism; cholestatic jaundice and diarrhoea; avoid in penicillin allergy; monitor liver enzymes.",
+    "Cephalexin: first-generation cephalosporin; cell-wall inhibitor; oral absorption variable; renal excretion; rash and diarrhoea; caution in immediate penicillin allergy; monitor renal function.",
+    "Clindamycin: binds 50S ribosomal subunit; oral absorption good; hepatic metabolism; diarrhoea and pseudomembranous colitis; avoid in severe clindamycin allergy; monitor for severe diarrhoea.",
+    "Vancomycin: inhibits cell-wall synthesis; poor oral absorption; IV for severe infection; renal elimination; red-man syndrome, nephrotoxicity and ototoxicity; avoid if prior severe reaction; monitor trough levels and renal function."
+   ],
+   "t": [
+    {
+     "a": "Penicillin versus clindamycin",
+     "b": "Penicillin is first choice unless allergy; clindamycin covers MRSA and is used in severe penicillin allergy."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions can mimic cellulitis, making accurate differentiation crucial for appropriate management. Careful history and physical examination are key to distinguishing these look-alike conditions.",
+   "h": "Complications and red flags",
+   "p": "Most cellulitis resolves with treatment, but spread can cause sepsis or tissue destruction. Early recognition prevents death and limb loss.",
    "b": [
-    "Erysipelas: More superficial infection, typically caused by Streptococcus pyogenes, with sharply demarcated, raised borders and often affecting the face or lower limbs.",
-    "Deep Vein Thrombosis (DVT): Presents with unilateral leg swelling, warmth, and pain. Absence of significant erythema and presence of pitting edema are clues. Doppler ultrasound is diagnostic.",
-    "Contact Dermatitis: Itchy, erythematous rash, often with vesicles or bullae, usually with a clear exposure history. Less warmth and systemic signs than cellulitis.",
-    "Stasis Dermatitis: Chronic inflammation of the skin on the lower legs due to venous insufficiency, characterized by hyperpigmentation, scaling, and sometimes ulceration. Less acute warmth and pain.",
-    "Abscess: Localized collection of pus, often fluctuant, with surrounding cellulitis. Requires drainage.",
-    "Necrotizing Fasciitis: Severe, rapidly progressive infection of the fascia, characterized by pain out of proportion, crepitus, skin necrosis, and severe systemic toxicity. Surgical emergency.",
-    "Gout/Pseudogout: Acute inflammatory arthritis, typically affecting a single joint, with severe pain, redness, and swelling. Joint aspiration is diagnostic."
+    "Bacteraemia: bacteria enter the bloodstream, causing fever, tachycardia and hypotension.",
+    "Sepsis: organ dysfunction from infection; needs urgent IV antibiotics and fluids.",
+    "Necrotising fasciitis: rapidly spreading deep tissue necrosis; requires emergency surgery.",
+    "Abscess formation: pus collects under the skin; may need incision and drainage.",
+    "Recurrent cellulitis: repeated attacks damage lymphatics and cause chronic swelling.",
+    "Lymphangitis: red streaks spreading toward regional lymph nodes; suggests worsening spread."
+   ],
+   "t": [
+    {
+     "a": "Blood pressure and heart rate",
+     "b": "Falling pressure and rising pulse indicate sepsis and require immediate escalation."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "While investigations are helpful, certain results can be misleading or require careful interpretation, especially in the context of clinical presentation and resource limitations.",
+   "h": "Special groups",
+   "p": "Cellulitis in pregnancy, newborns, children, older adults, kidney or liver disease and HIV needs careful assessment because immune status and organ function affect risk, presentation and treatment choices. In low-resource East African settings, limited diagnostics and delayed care can worsen outcomes in these groups.",
    "b": [
-    "Normal white blood cell count: Does not rule out cellulitis, especially in immunocompromised patients or early stages.",
-    "Negative blood cultures: Common in cellulitis, as bacteremia is not always present. Clinical response to antibiotics is more important.",
-    "Elevated inflammatory markers (ESR/CRP): Non-specific and can be elevated in many inflammatory conditions, not just infection.",
-    "Lack of fever: Some patients, particularly the elderly or immunocompromised, may not mount a febrile response despite severe infection.",
-    "Imaging findings: X-rays may be normal in early necrotizing fasciitis, requiring high clinical suspicion for diagnosis."
+    "Pregnancy: treat promptly to avoid spread to bloodstream or deep tissue; choose drugs safe in pregnancy and avoid those harmful to the fetus.",
+    "Breastfeeding: continue breastfeeding unless the breast lesion makes feeding painful or unsafe; express milk from the affected side if needed.",
+    "Newborns and children: assess feeding, activity and fever carefully; redness may spread faster and systemic signs can be subtle.",
+    "Older people: look for diabetes, poor circulation, leg swelling and breaks in the skin; confusion may be the only sign of severe infection.",
+    "Kidney disease: adjust drug choice and dose according to kidney function; avoid drugs that worsen kidney injury.",
+    "Liver disease: choose drugs with minimal liver toxicity and monitor for bleeding risk if clotting is impaired.",
+    "HIV: assess CD4 count and antiretroviral status; consider unusual organisms and lower threshold for admission and broader cover."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Preventing cellulitis means reducing skin breaks, treating entry points and stopping recurrence. Public health measures focus on hygiene, wound care and early treatment of minor skin infections in the community.",
+   "b": [
+    "Primary prevention: keep skin clean and moisturised, treat athlete's foot, eczema and leg ulcers promptly, and protect skin from injury and insect bites.",
+    "Secondary prevention: treat early redness, warmth or swelling quickly to stop progression to abscess, sepsis or necrotising infection.",
+    "Tertiary prevention: after severe cellulitis, prevent recurrence by managing lymphoedema, venous disease and repeated skin breaks.",
+    "Vaccination: no vaccine specifically prevents cellulitis; routine immunisations reduce infections that can complicate skin disease.",
+    "Screening: no routine screening for cellulitis; inspect high-risk limbs regularly for breaks in the skin and early redness.",
+    "Public health measures: community education on wound cleaning, hand hygiene, foot care in diabetes and early presentation to health facilities."
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Rapidly spreading redness",
+  "High fever or shaking chills",
+  "Confusion or drowsiness",
+  "Fast breathing or fast heart rate",
+  "Low blood pressure or fainting",
+  "New blisters, dark skin or severe pain",
+  "Red streak moving up a limb"
+ ],
  "faq": [
   {
-   "q": "What is the main difference between cellulitis and erysipelas?",
-   "a": "Cellulitis affects the deeper dermis and subcutaneous tissue with poorly demarcated borders, while erysipelas is a more superficial infection of the upper dermis and lymphatic vessels, characterized by sharply demarcated, raised borders."
+   "q": "What is cellulitis?",
+   "a": "A bacterial infection of the dermis and subcutaneous tissue causing spreading redness, warmth, swelling and pain."
   },
   {
-   "q": "When should I suspect MRSA in cellulitis?",
-   "a": "Suspect MRSA in patients with a history of MRSA colonization, recent hospitalization, intravenous drug use, or if the cellulitis is associated with a penetrating injury, purulent discharge, or fails to respond to standard beta-lactam antibiotics."
+   "q": "How is cellulitis different from an abscess?",
+   "a": "Cellulitis is diffuse spreading inflammation without a pus pocket; an abscess is a localized collection of pus that often needs drainage."
   },
   {
-   "q": "What should I do if a patient with cellulitis is not improving on antibiotics?",
-   "a": "Re-evaluate the diagnosis (consider DVT, abscess, necrotizing fasciitis), check for compliance, assess for drug resistance, consider a different antibiotic regimen, or look for an undrained collection or foreign body. Hospitalization and IV antibiotics may be needed."
+   "q": "When should an abscess be drained?",
+   "a": "Drain a small uncomplicated abscess under 5 cm without cellulitis or systemic illness; antibiotics add little if drainage is complete."
+  },
+  {
+   "q": "Why distinguish cellulitis from necrotising fasciitis?",
+   "a": "Necrotising fasciitis is life-threatening, spreads along fascia, causes severe pain out of proportion and needs urgent surgery."
+  },
+  {
+   "q": "What should be documented on examination?",
+   "a": "Mark the edge of redness, measure warmth and swelling, check for pus, blisters, skin breakdown and lymphangitis."
   }
  ],
  "exam": [
-  "A 65-year-old diabetic patient presents with a rapidly spreading, painful red rash on their left lower leg, with associated fever and chills. What are your immediate concerns and how would you prioritize your initial assessment and management steps? — Rule out necrotizing fasciitis and sepsis. Assess ABCs, vital signs, hydration status. Obtain blood cultures and start empirical IV broad-spectrum antibiotics immediately. Elevate the limb. Check for crepitus or pain out of prop",
-  "You are on a ward round in a rural hospital with limited diagnostics. A patient has a 4cm fluctuant, tender swelling on their forearm with surrounding erythema and warmth. What is your most likely diagnosis and primary management? — Most likely a skin abscess with surrounding cellulitis. The primary management is incision and drainage of the abscess. Send a swab for culture if possible, and add antibiotics if there is significant surrounding cellulitis or systemic signs.",
-  "A patient with recurrent cellulitis of the lower leg asks how to prevent future episodes. What advice would you give them? — Emphasize meticulous skin care (moisturizing, treating tinea pedis), managing underlying conditions like lymphedema or venous insufficiency, and prompt treatment of any skin breaks. Consider prophylactic antibiotics in selected cases.",
-  "How would you differentiate cellulitis from a deep vein thrombosis (DVT) in a patient presenting with a swollen, red, and painful leg? — Cellulitis typically has more prominent erythema, warmth, and tenderness, often with systemic signs. DVT usually presents with unilateral swelling, warmth, and pain, but less intense erythema, and often pitting edema. Doppler ultrasound is key for DVT diagnosis, but clinical assessment (e.g., Wells' score) can guide suspicion.",
-  "A patient with known penicillin allergy (anaphylaxis) presents with moderate cellulitis. Which antibiotic choices would be appropriate, and which should be avoided? — Avoid all penicillin-derived antibiotics (e.g., amoxicillin, cloxacillin) and cephalosporins due to cross-reactivity risk. Appropriate choices include clindamycin, vancomycin (for IV), or trimethoprim-sulfamethoxazole (for oral) depending on severity and local resistance patterns.",
-  "What are the 'red flag' signs that would prompt you to consider necrotizing fasciitis rather than simple cellulitis, and what is the immediate management? — Red flags include pain out of proportion to physical findings, crepitus, rapidly spreading erythema with bullae or necrosis, severe systemic toxicity (hypotension, altered mental status), and failure to respond to initial antibiotics. Immediate management is surgical consultation for urgent debridement, broad-spectrum IV ",
-  "Why might a patient with cellulitis have a normal white blood cell count, and how does this impact your clinical decision-making? — A normal WBC count can occur in immunocompromised patients (e.g., HIV, chemotherapy), the elderly, or in the very early stages of infection. It does not rule out cellulitis. Clinical judgment based on the patient's overall presentation, vital signs, and local signs of infection remains paramount for diagnosis and management."
+  "What is the clinical definition of cellulitis? — Bacterial infection of dermis and subcutaneous tissue with spreading redness, warmth, swelling and pain.",
+  "How do you distinguish cellulitis from an abscess? — Cellulitis is diffuse without pus; abscess is a localized fluctuant collection that may need drainage.",
+  "What examination finding suggests necrotising fasciitis rather than cellulitis? — Severe pain out of proportion, skin darkening, blisters, crepitus or systemic toxicity.",
+  "Why mark the leading edge of redness with a pen? — To monitor spread or improvement over time objectively.",
+  "When is incision and drainage the main treatment? — For a small uncomplicated abscess under 5 cm without cellulitis or systemic illness.",
+  "Why are antibiotics added after drainage? — If cellulitis or systemic illness is present around the drained abscess.",
+  "Which patient needs urgent surgical review? — Signs of necrotising fasciitis, sepsis, unstable vital signs or rapidly progressive infection.",
+  "What should be sent for culture when pus is available? — A swab or aspirate from the deepest part of the wound or abscess.",
+  "How do you assess severity at the bedside? — Check temperature, heart rate, respiratory rate, blood pressure and mental status.",
+  "What is the key difference between cellulitis and erysipelas? — Erysipelas is more superficial with a sharply raised border; cellulitis is deeper with a less distinct edge.",
+  "Why avoid a drug in a patient with prior anaphylaxis to penicillin? — Risk of recurrent severe allergic reaction; choose an alternative class.",
+  "What follow-up is needed after starting treatment? — Review within 48 hours to confirm redness is not spreading and symptoms are improving."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has a rapidly spreading warm, tender, erythematous area on the lower leg with indistinct borders and no pus. Which structure is primarily involved?",
+   "o": [
+    "Epidermis only",
+    "Dermis and subcutaneous tissue",
+    "Deep fascia only",
+    "Muscle only",
+    "Bone and marrow"
+   ],
+   "a": 1,
+   "e": "Cellulitis involves the dermis and subcutaneous tissue. Abscess involves pus collection, necrotising fasciitis involves fascia, and myositis involves muscle."
+  },
+  {
+   "q": "A patient with cellulitis has severe pain, dusky skin, and fever. Which feature most strongly suggests necrotising fasciitis rather than simple cellulitis?",
+   "o": [
+    "Pain out of proportion to examination findings",
+    "Indistinct red borders",
+    "Warmth and swelling",
+    "Tenderness to palpation",
+    "Rapidly spreading erythema"
+   ],
+   "a": 0,
+   "e": "Pain out of proportion is a key warning feature of necrotising fasciitis. Simple cellulitis causes tenderness but not typically severe disproportionate pain."
+  },
+  {
+   "q": "A patient has a 3 cm fluctuant indurated abscess with no surrounding cellulitis, normal vital signs, and normal white cell count. What is the main treatment?",
+   "o": [
+    "Incision and drainage only",
+    "Oral antibiotics only",
+    "Intravenous antibiotics only",
+    "Observation only",
+    "Topical antifungal cream"
+   ],
+   "a": 0,
+   "e": "A small uncomplicated abscess without cellulitis or systemic illness is treated mainly by incision and drainage; antibiotics add little. Antibiotics are added if cellulitis or systemic signs are present."
+  },
+  {
+   "q": "A patient with cellulitis reports a prior penicillin reaction with airway swelling and hypotension. Which antibiotic class should be avoided?",
+   "o": [
+    "Penicillins",
+    "Macrolides",
+    "Tetracyclines",
+    "Clindamycin",
+    "Vancomycin"
+   ],
+   "a": 0,
+   "e": "Anaphylaxis to penicillin is a serious immediate hypersensitivity reaction, so penicillins should be avoided. The other listed classes are not penicillin."
+  },
+  {
+   "q": "Which finding best supports a diagnosis of cellulitis over deep vein thrombosis in a swollen red leg?",
+   "o": [
+    "Unilateral calf swelling",
+    "Tenderness along the vein",
+    "Rapidly spreading erythema with warmth and fever",
+    "Pain on dorsiflexion of the foot",
+    "Pitting oedema only"
+   ],
+   "a": 2,
+   "e": "Cellulitis typically shows rapidly spreading erythema, warmth, pain, and often fever. Deep vein thrombosis causes swelling and tenderness but not usually spreading redness with fever."
+  },
+  {
+   "q": "A wound culture from a draining abscess grows Staphylococcus aureus. What is the most appropriate next step if surrounding cellulitis is present?",
+   "o": [
+    "No further treatment",
+    "Drainage already done plus antibiotics for cellulitis",
+    "Antifungal therapy",
+    "Antiviral therapy",
+    "Observation without antibiotics"
+   ],
+   "a": 1,
+   "e": "When cellulitis accompanies a drained abscess, antibiotics are indicated in addition to drainage. Culture results guide antibiotic choice."
+  },
+  {
+   "q": "A patient has a spreading red, warm, swollen lower leg with fever and no pus. What is the first-line management?",
+   "o": [
+    "Incision and drainage",
+    "Oral antibiotics",
+    "Topical antifungal",
+    "Observation only",
+    "Surgical debridement"
+   ],
+   "a": 1,
+   "e": "Cellulitis without abscess is treated with antibiotics; incision and drainage is for abscess, antifungals are not standard, observation is unsafe with fever, and debridement is for necrotising infection."
+  },
+  {
+   "q": "A patient has a 3 cm fluctuant abscess with no surrounding cellulitis and normal vital signs. What is the main treatment?",
+   "o": [
+    "Oral antibiotics alone",
+    "Incision and drainage",
+    "Intravenous antibiotics",
+    "Topical steroids",
+    "No treatment"
+   ],
+   "a": 1,
+   "e": "Small uncomplicated abscess without cellulitis or systemic illness is managed by incision and drainage; antibiotics add little unless cellulitis or systemic signs are present."
+  },
+  {
+   "q": "A patient with cellulitis develops severe pain out of proportion to examination, skin numbness, and fever. What complication is most likely?",
+   "o": [
+    "Necrotising fasciitis",
+    "Lymphangitis",
+    "Abscess formation",
+    "Eczema",
+    "Scarlet fever"
+   ],
+   "a": 0,
+   "e": "Pain out of proportion with numbness suggests necrotising fasciitis; lymphangitis causes red streaks, abscess causes local pus, and eczema or scarlet fever do not fit this acute picture."
+  },
+  {
+   "q": "A patient with cellulitis reports a penicillin allergy that caused anaphylaxis. Which drug class should be avoided for first-line therapy?",
+   "o": [
+    "Penicillins",
+    "Macrolides",
+    "Tetracyclines",
+    "Clindamycin",
+    "Fluoroquinolones"
+   ],
+   "a": 0,
+   "e": "Penicillins must be avoided after anaphylaxis; macrolides, tetracyclines, clindamycin or fluoroquinolones may be considered depending on local guidance and severity."
+  },
+  {
+   "q": "A patient with diabetes and cellulitis of the foot has a deep ulcer probing to bone. What is the key concern?",
+   "o": [
+    "Osteomyelitis",
+    "Simple cellulitis",
+    "Allergic reaction",
+    "Drug rash",
+    "Venous eczema"
+   ],
+   "a": 0,
+   "e": "A diabetic foot ulcer probing to bone raises concern for osteomyelitis; simple cellulitis does not involve bone, and allergy or eczema does not explain a deep ulcer."
+  },
+  {
+   "q": "A patient with cellulitis has a temperature of 38.5°C, heart rate 110, and spreading redness. What does this indicate?",
+   "o": [
+    "Mild local infection",
+    "Systemic illness requiring admission",
+    "Resolved infection",
+    "Allergic cellulitis",
+    "Fungal infection"
+   ],
+   "a": 1,
+   "e": "Fever with tachycardia and spreading cellulitis indicates systemic illness and warrants admission and parenteral antibiotics; it is not mild, resolved, allergic, or fungal."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has a spreading red, warm, painful area on the lower leg with fever. What is the likely diagnosis and which two layers are involved?",
+   "marks": 5,
+   "answer": "Cellulitis. It involves the dermis and subcutaneous tissue. Features include spreading redness, warmth, swelling, pain and fever. Differentiate from abscess, which is a localised pus collection."
+  },
+  {
+   "q": "Name two common bacterial causes of cellulitis.",
+   "marks": 5,
+   "answer": "Staphylococcus aureus and Streptococcus pyogenes are common causes. Other streptococci may also cause cellulitis."
+  },
+  {
+   "q": "A patient has a 3 cm fluctuant abscess with no cellulitis and normal vital signs. What is the main treatment?",
+   "marks": 5,
+   "answer": "Incision and drainage is the main treatment. Open the wound, drain pus and send a swab. Antibiotics add little if there is no cellulitis or systemic illness."
+  },
+  {
+   "q": "A patient with cellulitis reports a penicillin allergy that caused anaphylaxis. What should you avoid and what should you do?",
+   "marks": 5,
+   "answer": "Avoid penicillin and related beta-lactams because of anaphylaxis risk. Choose an alternative antibiotic after checking local guidelines and allergy history."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe cellulitis under the headings causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Cellulitis is most often caused by bacteria, especially Staphylococcus aureus and Streptococcus pyogenes. Entry occurs through breaks in the skin such as cuts, insect bites, ulcers, injection sites or surgical wounds. Risk factors include skin breaks, oedema, diabetes, poor circulation and immunosuppression. **Mechanism (4 marks)** Bacteria enter the dermis and spread through the subcutaneous tissue. The infection triggers inflammation, causing redness, warmth, swelling and pain. Lymphatic involvement may produce red streaks and tender regional lymph nodes. **Clinical features (4 marks)** A rapidly spreading area of redness, warmth, swelling and pain, often with fever. The edge may be indistinct. Regional lymph nodes may be tender. Distinguish from abscess, which is a localised fluctuant pus collection, and from necrotising fasciitis, which causes severe pain out of proportion, skin colour change and systemic illness. **Investigations (4 marks)** Diagnosis is mainly clinical. Send a swab if pus is present. Consider blood culture in severe illness or sepsis. Check glucose if diabetes is suspected. Imaging is not routinely needed unless deep infection or abscess is suspected. **Management (4 marks)** Give an appropriate antibiotic guided by local patterns and allergy status. Elevate the affected limb and provide analgesia. Treat underlying skin breaks and oedema. Review within 24 to 48 hours. Admit for severe infection, systemic illness, failure of oral treatment or unreliable follow-up. Incision and drainage is the main treatment for an abscess under 5 cm without cellulitis or systemic illness; add antibiotics if cellulitis or systemic signs are present. **Complications (4 marks)** Complications include abscess formation, spreading infection, sepsis, bacteraemia, recurrent cellulitis, lymphangitis and tissue damage. Necrotising soft-tissue infection is a surgical emergency."
+  }
  ],
  "related": [
+  "Abscess",
+  "Necrotising fasciitis",
   "Erysipelas",
-  "Necrotizing Fasciitis",
-  "Skin Abscess",
-  "Deep Vein Thrombosis",
   "Sepsis",
-  "Tinea Pedis",
+  "Surgical site infection",
   "Lymphangitis",
-  "Diabetic Foot Infection"
+  "Wound infection",
+  "Human or animal bite infection"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-31",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,162 +1,418 @@
 {
  "medical": true,
+ "clinicalScope": "Oxidative stress and free radical injury in low-resource hospital settings",
  "title": "Free Radicals and Oxidative Stress",
  "subject": "Pathology",
- "summary": "Free radicals are reactive molecules that damage cells, especially lipids, proteins and DNA. Oxidative stress occurs when antioxidant defenses are overwhelmed, leading to tissue injury common in many low‑resource settings.",
+ "summary": "Free radicals are unstable molecules that damage cells by attacking lipids, proteins and DNA. Oxidative stress occurs when the body's antioxidant defenses are overwhelmed, causing tissue injury common in low-resource hospitals.",
  "aka": [
-  "Reactive Oxygen Species",
-  "Oxidative Stress"
+  "Oxidative stress",
+  "Reactive oxygen species injury"
+ ],
+ "glance": [
+  {
+   "a": "Source",
+   "b": "Endogenous metabolism, hypoxia-reoxygenation, infections, toxins"
+  },
+  {
+   "a": "Target",
+   "b": "Lipids, proteins, DNA; membrane integrity is first"
+  },
+  {
+   "a": "Key test",
+   "b": "Lipid peroxidation markers like malondialdehyde"
+  },
+  {
+   "a": "Defence",
+   "b": "Glutathione peroxidase system and antioxidants"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Free radicals are atoms or molecules with unpaired electrons that react with cellular components. Oxidative stress is the imbalance between radical production and antioxidant capacity.",
+   "h": "Definition and classification",
+   "p": "Free radicals are unstable molecules with unpaired electrons that react aggressively with cellular components. Oxidative stress is the imbalance between the production of these reactive species and the body's ability to detoxify them.",
    "b": [
-    "Lipid peroxidation (malondialdehyde rise) indicates membrane damage",
-    "Elevated serum ferritin with low transferrin saturation suggests non‑transferrin‑bound iron driving radicals"
+    "Free radicals are atoms or molecules with unpaired electrons seeking to steal electrons from other molecules.",
+    "Oxidative stress occurs when antioxidant defenses are overwhelmed by the generation of reactive species.",
+    "Lipid peroxidation is the earliest and most characteristic effect of free radical damage on membranes.",
+    "The glutathione peroxidase system is a key enzyme system designed to break down free radicals.",
+    "Vitamin C acts as an antioxidant, protecting the immune system and reducing oxidative reactions.",
+    "Excess iron, as seen in transfusion dependence, generates free radicals and causes organ toxicity."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is gauged by clinical context and laboratory markers rather than a formal stage system.",
+   "h": "Aetiology and risk factors",
+   "p": "Free radicals are generated endogenously during normal metabolism and are increased by various pathological states. In low-resource settings, infections, malnutrition, and iron overload are common contributors to oxidative stress.",
    "b": [
-    "Mild: transient rise in oxidative markers, no organ dysfunction",
-    "Moderate: biochemical evidence + early organ signs (e.g., mild transaminitis)",
-    "Severe: organ failure (e.g., acute liver injury, cardiomyopathy) with high oxidative markers"
+    "Endogenous sources include mitochondrial respiration and the phagocytic killing of microbes.",
+    "Hypoxia followed by reoxygenation, as in shock, generates a burst of free radicals.",
+    "Infections and inflammation stimulate immune cells to produce large amounts of reactive oxygen species.",
+    "Malnutrition, particularly vitamin C deficiency, impairs antioxidant defenses and increases susceptibility.",
+    "Transfusion dependence leads to iron overload, which catalyzes the formation of free radicals.",
+    "Environmental toxins and certain drugs can directly or indirectly promote oxidative damage."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource hospitals the most common precipitants are conditions that generate excess iron or oxygen radicals.",
+   "h": "Pathogenesis step by step",
+   "p": "The process begins with the generation of free radicals, which attack cellular components. This leads to lipid peroxidation, protein damage, and DNA mutations, ultimately causing cell death and organ dysfunction.",
    "b": [
-    "Transfusion‑dependent anemia (sickle cell, thalassaemia) → iron overload",
-    "Severe malaria or severe bacterial sepsis → massive inflammatory ROS",
-    "Acetaminophen overdose → glutathione depletion",
-    "Chronic hepatitis B/C with cirrhosis → impaired antioxidant enzymes",
-    "Herbal remedies containing quinones or high iron content"
+    "Free radicals are generated and attack cellular lipids, causing lipid peroxidation of membranes.",
+    "Lipid peroxidation disrupts membrane integrity, leading to leakage of cellular contents.",
+    "Proteins are damaged, altering their function and promoting the formation of harmful cross-links.",
+    "DNA damage can occur, leading to mutations and impaired cellular replication.",
+    "Cell injury and death result from the cumulative damage to all cellular components.",
+    "Antioxidant deficiency worsens the injury by failing to neutralize the reactive species."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients rarely present with “free radicals” alone; look for organ‑specific signs of oxidative injury.",
+   "h": "Gross morphology",
+   "p": "The gross morphological changes reflect the organs most affected by oxidative stress. In low-resource settings, the heart, liver, and lungs are commonly involved, showing signs of chronic injury.",
    "b": [
-    "Jaundice, right‑upper‑quadrant pain → hepatic oxidative injury",
-    "Dyspnoea, crackles, pink frothy sputum → pulmonary oxidative damage",
-    "Cardiomyopathy, arrhythmia → myocardial lipid peroxidation",
-    "Skin hyperpigmentation, endocrine dysfunction in iron overload"
+    "The heart may show cardiomyopathy with ventricular hypertrophy and fibrosis.",
+    "The liver can become fatty and fibrotic due to chronic oxidative injury.",
+    "The lungs may exhibit pulmonary fibrosis and edema, particularly after hypoxic injury.",
+    "Kidney damage can manifest as glomerulosclerosis and tubular atrophy.",
+    "Generalized tissue atrophy and loss of function are common in chronic oxidative stress.",
+    "Microscopic examination reveals lipid vacuoles, protein aggregates, and DNA damage."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Microscopic morphology",
+   "p": "Free radicals are reactive molecules with unpaired electrons that damage cell membranes, proteins and DNA. Lipid peroxidation is the earliest and most characteristic microscopic effect of free-radical injury.",
+   "b": [
+    "Reactive oxygen species contain unpaired electrons and react rapidly with nearby molecules.",
+    "Lipid peroxidation breaks down membrane lipids and disrupts cell membrane integrity.",
+    "Protein cross-linking and enzyme inactivation occur after membrane injury begins.",
+    "DNA strand breaks and base modifications follow lipid and protein damage.",
+    "Cell swelling and membrane blebbing are early light-microscope signs of injury.",
+    "Necrosis or apoptosis develops when antioxidant defences are overwhelmed."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Oxidative stress causes tissue injury when free-radical production exceeds antioxidant capacity. It contributes to many conditions seen in low-resource hospitals.",
+   "b": [
+    "Reperfusion injury after shock or ischaemia worsens tissue damage through free radicals.",
+    "High-concentration oxygen therapy can generate free radicals and injure lung tissue.",
+    "Repeated blood transfusions cause iron overload and free-radical injury to heart, liver and endocrine organs.",
+    "Vitamin C deficiency reduces collagen formation and weakens antioxidant defence.",
+    "Glutathione peroxidase deficiency leaves cells less able to break down peroxides.",
+    "Oxidative injury contributes to inflammation, ageing and chronic disease progression."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "No single bedside test diagnoses free-radical injury; clinicians infer it from context and laboratory markers. Malondialdehyde reflects lipid peroxidation in tissue.",
+   "b": [
+    "Malondialdehyde assay measures lipid peroxidation products in blood or tissue samples.",
+    "Glutathione peroxidase activity in red cells shows antioxidant defence capacity.",
+    "Serum ferritin and transferrin saturation assess iron overload from repeated transfusions.",
+    "Arterial blood gas and oxygen saturation guide safe oxygen use and avoid hyperoxia.",
+    "Clinical context such as shock, reperfusion or transfusion supports the diagnosis.",
+    "No universal diagnostic threshold exists for oxidative stress in routine practice."
+   ],
    "t": [
     {
-     "a": "Serum malondialdehyde (MDA) or F2‑isoprostanes",
-     "b": "Is oxidative lipid damage present? Elevated levels confirm active lipid peroxidation"
+     "a": "Malondialdehyde",
+     "b": "Answers whether lipid peroxidation is occurring; raised levels indicate free-radical membrane injury."
     },
     {
-     "a": "Serum glutathione (GSH) level",
-     "b": "Is antioxidant reserve depleted? Low GSH supports oxidative stress"
+     "a": "Glutathione peroxidase activity",
+     "b": "Answers whether antioxidant defence is adequate; low activity means reduced peroxide breakdown."
     },
     {
-     "a": "Liver function tests (ALT, AST, bilirubin)",
-     "b": "Is the liver injured by radicals? Disproportionate transaminitis suggests oxidative hepatitis"
+     "a": "Serum ferritin",
+     "b": "Answers whether iron overload is present; high levels predict free-radical organ toxicity."
     },
     {
-     "a": "Echocardiography",
-     "b": "Is there cardiac dysfunction from oxidative damage? Reduced ejection fraction points to myocardial injury"
+     "a": "Oxygen saturation",
+     "b": "Answers whether oxygen therapy is needed; avoid unnecessary high concentrations."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify patients at risk of rapid deterioration.",
+   "h": "Grading and staging",
+   "p": "Free-radical injury is not staged like a tumour; severity is described by the degree of oxidative stress and organ involvement.",
    "b": [
-    "Acute liver failure (INR >1.5, encephalopathy)",
-    "Severe cardiogenic shock from oxidative cardiomyopathy",
-    "Acute respiratory distress syndrome (PaO2/FiO2 <200)",
-    "Multi‑organ failure in severe sepsis with high ROS"
+    "Mild oxidative stress causes reversible cell injury with intact membrane function.",
+    "Moderate stress produces membrane damage, enzyme leakage and early cell death.",
+    "Severe stress causes necrosis, apoptosis and multi-organ dysfunction.",
+    "Iron-overload staging uses organ involvement such as cardiomyopathy or liver fibrosis.",
+    "Treatment intensity rises with organ damage and antioxidant depletion.",
+    "No universally accepted numerical staging system exists for free-radical injury."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, then support antioxidant defenses.",
+   "h": "Complications and prognosis",
+   "p": "Free radicals cause oxidative damage to lipids, proteins, and DNA, overwhelming antioxidant defenses. In low-resource settings, this drives tissue injury in sepsis, trauma, and severe anemia. Chronic injury contributes to organ failure and poor recovery.",
    "b": [
-    "Stop the source: discontinue offending drug (e.g., acetaminophen), limit transfusions, treat infection promptly",
-    "N‑acetylcysteine (NAC) – replenishes glutathione, preferred in acetaminophen toxicity and general oxidative stress",
-    "Iron chelation (deferasirox, deferoxamine) when ferritin >1000 µg/L with organ damage",
-    "High‑dose vitamin C (IV) in sepsis where available – scavenges ROS, avoid in G6PD deficiency",
-    "Supportive organ care: oxygen titration to avoid hyperoxia, diuretics for pulmonary edema, inotropes for cardiac failure"
+    "Lipid peroxidation disrupts cell membranes, causing cell death",
+    "Protein oxidation impairs enzyme function and structural integrity",
+    "DNA damage leads to mutations and impaired tissue repair",
+    "Organ failure (lung, liver, kidney) results from overwhelming injury",
+    "Poor wound healing and increased infection risk in malnourished patients",
+    "Chronic oxidative stress accelerates aging and organ degeneration"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor oxidative markers and organ function; educate on avoidance of excess iron and toxic herbs.",
+   "h": "Treatment principles",
+   "p": "Management focuses on restoring antioxidant defenses and reducing further free radical generation. Supportive care is mainstay; specific antioxidants are adjunctive. Address underlying cause aggressively.",
    "b": [
-    "Quarterly ferritin and LFTs in chronically transfused patients",
-    "Counsel on safe use of traditional medicines",
-    "Vaccinate against hepatitis B to reduce chronic liver oxidative injury",
-    "Encourage balanced diet rich in natural antioxidants (fruits, vegetables)"
+    "Supplement vitamins C and E to boost antioxidant capacity",
+    "Iron chelation in transfusion-dependent patients to limit iron-mediated radicals",
+    "Maintain oxygenation without 100% to avoid free radical potentiation",
+    "Treat underlying sepsis, trauma, or anemia as primary therapy",
+    "Avoid unnecessary high-concentration oxygen in stable patients",
+    "Support nutrition to provide cofactors for endogenous antioxidant systems"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic oxidative injury but have different primary mechanisms.",
+   "h": "Clinical-pathological correlations",
+   "p": "Free radical injury correlates with the severity of the initiating insult and the patient's antioxidant reserve. Pathology shows lipid peroxidation products and protein carbonyls. Clinical signs reflect the organ system affected.",
    "b": [
-    "Ischaemic necrosis – cell death from lack of blood, not excess radicals",
-    "Drug‑induced liver injury – may involve ROS but often immune‑mediated",
-    "Hemolytic anemia – releases free iron but primary problem is red cell destruction"
+    "Burns show extensive epidermal lipid peroxidation and blistering",
+    "Septic shock correlates with plasma malondialdehyde levels",
+    "Sickle cell disease crises involve hemoglobin oxidation and membrane damage",
+    "Post-operative complications link to intraoperative oxidative stress",
+    "Malnutrition reduces glutathione synthesis, worsening injury",
+    "Laboratory findings may show elevated markers of oxidative damage"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory values may be normal early or altered by other factors.",
+   "h": "Exam approach",
+   "p": "Examiners ask about the role of oxidative stress in common low-resource conditions and principles of antioxidant support. Focus on linking clinical scenarios to free radical mechanisms and rational management.",
    "b": [
-    "Normal ferritin in early iron overload; rely on transferrin saturation",
-    "Low MDA in severe malnutrition despite oxidative stress; assess clinical picture"
+    "Link sepsis or trauma to overwhelming free radical generation",
+    "Explain why iron overload increases free radical risk",
+    "Describe vitamin C/E role in collagen synthesis and antioxidant defense",
+    "Identify that 100% oxygen can potentiate free radical damage",
+    "Connect malnutrition to reduced antioxidant capacity",
+    "Outline management: treat cause, support antioxidants, avoid excess oxygen"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Acute liver failure (encephalopathy, INR >1.5)",
-  "Sudden cardiac collapse or severe arrhythmia",
-  "Rapidly worsening respiratory distress (SpO2 <90% despite oxygen)",
-  "Unexplained multi‑organ dysfunction in a patient with known iron overload"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why do transfused patients develop oxidative injury?",
-   "a": "Repeated transfusions raise body iron, creating non‑transferrin‑bound iron that catalyses free‑radical formation."
+   "q": "What are free radicals?",
+   "a": "Reactive molecules that damage cells, especially lipids, proteins and DNA."
   },
   {
-   "q": "Can vitamin C be harmful in oxidative stress?",
-   "a": "In G6PD deficiency it can precipitate haemolysis; otherwise high doses are generally safe and act as an antioxidant."
+   "q": "What is the earliest and most characteristic effect of free radical damage?",
+   "a": "Lipid peroxidation of membrane lipids, disrupting membrane integrity."
   },
   {
-   "q": "Is NAC useful beyond acetaminophen overdose?",
-   "a": "Yes, NAC restores glutathione and is used in sepsis or other settings with depleted antioxidant capacity."
+   "q": "How does oxidative stress relate to tissue injury in low-resource settings?",
+   "a": "Occurs when antioxidant defenses are overwhelmed, leading to tissue injury common in many low-resource settings."
   }
  ],
  "exam": [
-  "A 12‑year‑old with sickle cell disease presents with new‑onset heart failure – what is the most likely oxidative mechanism and immediate management? — Identify iron overload as cause; start iron chelation and supportive cardiac care.",
-  "A patient with severe malaria develops rising transaminases; how do you differentiate oxidative hepatic injury from malaria‑related cholestasis? — Look for lipid peroxidation markers, high ferritin, and treat with antioxidants plus antimalarials.",
-  "In a resource‑limited ward, acetaminophen overdose is suspected but NAC is unavailable – what alternative steps can you take? — Provide supportive care, give high‑dose vitamin C if safe, monitor LFTs and renal function closely.",
-  "How would you explain the role of free radicals in the pathogenesis of acute respiratory distress syndrome? — ROS damage alveolar epithelium, increase permeability, and trigger inflammation leading to edema.",
-  "A transfusion‑dependent thalassaemia patient has ferritin 1500 µg/L but normal liver enzymes – what next? — Screen for early cardiac involvement with echocardiography and consider starting chelation despite normal LFTs.",
-  "Why is hyperoxia avoided in patients with suspected oxidative stress? — Excess oxygen fuels ROS production, worsening lung and brain injury.",
-  "What distinguishes oxidative stress‑related liver injury from viral hepatitis on lab testing? — Oxidative injury shows high MDA/F2‑isoprostanes and low glutathione, while viral hepatitis shows high ALT/AST with viral markers.",
-  "A patient on herbal medicine develops skin hyperpigmentation and endocrine abnormalities – which oxidative process is likely and how do you manage? — Iron‑rich herbs cause free‑iron mediated ROS; stop herb, assess iron studies, and start chelation if indicated."
+  "What are free radicals — reactive molecules that damage cells, especially lipids, proteins and DNA?",
+  "Describe the glutathione peroxidase system — designed to break down free radicals generated from various forms of cell injury.",
+  "Identify the earliest characteristic effect of free radical damage — lipid peroxidation of membrane lipids disrupting membrane integrity.",
+  "Explain the role of vitamin C — required for collagen production and as an antioxidant protecting the immune system.",
+  "Describe the pathway from transfusion dependence to organ toxicity — excess iron intake ferritin rise non-transferrin-bound iron free radical generation heart liver endocrine toxicity.",
+  "What is oxidative stress — when antioxidant defenses are overwhelmed leading to tissue injury?",
+  "How does 100% oxygen potentiate free radical damage — generating free radical damage in settings like shock lung?",
+  "Why is lipid peroxidation considered the earliest effect of free radical damage — disrupting membrane integrity before DNA/protein damage becomes significant?",
+  "Describe the clinical significance of ferritin rise in transfusion-dependent patients — excess iron leading to non-transferrin-bound iron and free radical generation.",
+  "What are the main targets of free radical damage — lipids, proteins and DNA?",
+  "Explain how antioxidant deficiency worsens free-radical injury — antioxidant deficiency and free-radical injury worsen the injury."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe anaemia receives repeated blood transfusions in a low-resource hospital. Years later he develops cardiomyopathy and diabetes. Which mechanism best explains free-radical injury in this setting?",
+   "o": [
+    "Excess iron intake increases ferritin, producing non-transferrin-bound iron that generates free radicals",
+    "Vitamin C deficiency directly causes lipid peroxidation of red cell membranes",
+    "Hypotension during transfusion generates oxidant free radicals in the lung",
+    "Repeated transfusion depletes glutathione peroxidase, stopping all free radical production",
+    "Oxygen therapy alone produces enough free radicals to damage heart and pancreas without iron"
+   ],
+   "a": 0,
+   "e": "Transfusion dependence causes iron overload; ferritin rises and non-transferrin-bound iron generates free radicals that injure heart, liver and endocrine tissue. Vitamin C deficiency does not directly cause membrane lipid peroxidation, hypotension is not the main mechanism here, glutathione peroxidase is not completely stopped, and oxygen alone does not explain the pattern without iron overload."
+  },
+  {
+   "q": "Which molecular structure is injured earliest and most characteristically by free radicals?",
+   "o": [
+    "Membrane lipids through lipid peroxidation",
+    "Nuclear DNA through base modification",
+    "Cytoplasmic proteins through cross-linking",
+    "Mitochondrial DNA through deletion mutations",
+    "Golgi apparatus through glycosylation failure"
+   ],
+   "a": 0,
+   "e": "Lipid peroxidation of membrane lipids is the earliest and most characteristic effect of free radical damage, disrupting membrane integrity before DNA or protein injury becomes significant. The other options occur later or are not the characteristic initial target."
+  },
+  {
+   "q": "A child with severe malnutrition has recurrent infections and poor wound healing. Which antioxidant vitamin is required for collagen production and protects against oxidative injury?",
+   "o": [
+    "Vitamin C",
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin K"
+   ],
+   "a": 0,
+   "e": "Vitamin C is required for collagen production and is an antioxidant that protects the immune system and reduces oxidative reactions. The other vitamins are not required for collagen synthesis in this direct way."
+  },
+  {
+   "q": "A patient is resuscitated with 100% oxygen after prolonged hypotension and later develops acute lung injury. How does oxygen contribute to free-radical damage?",
+   "o": [
+    "High inspired oxygen generates free radicals that potentiate injury initiated by hypotension",
+    "Oxygen directly depletes glutathione peroxidase in the alveolar space",
+    "Oxygen causes lipid peroxidation only after DNA damage has occurred",
+    "Oxygen prevents non-transferrin-bound iron from forming free radicals",
+    "Oxygen has no role in free-radical generation in the lung"
+   ],
+   "a": 0,
+   "e": "Hypotension can initiate injury, as in shock lung, and 100% oxygen potentiates it by generating free radical damage. Oxygen does not directly deplete glutathione peroxidase, lipid peroxidation precedes significant DNA damage, and oxygen does not prevent iron-mediated free radical formation."
+  },
+  {
+   "q": "Which laboratory finding reflects lipid peroxidation from free-radical injury?",
+   "o": [
+    "Increased malondialdehyde",
+    "Decreased serum ferritin",
+    "Increased serum vitamin C",
+    "Prolonged prothrombin time",
+    "Positive Coombs test"
+   ],
+   "a": 0,
+   "e": "Malondialdehyde is a marker of lipid peroxidation. Ferritin rises with iron overload, vitamin C is an antioxidant rather than a peroxidation marker, prothrombin time reflects coagulation factor status, and Coombs test detects antibody-mediated red cell injury."
+  },
+  {
+   "q": "Which clinical scenario best illustrates oxidative stress overwhelming antioxidant defences?",
+   "o": [
+    "Severe infection in a malnourished patient with tissue injury and limited antioxidant reserves",
+    "A healthy adult breathing room air at sea level",
+    "A patient taking a single multivitamin tablet daily",
+    "A newborn with physiological jaundice resolving in one week",
+    "A person with mild dehydration and normal kidney function"
+   ],
+   "a": 0,
+   "e": "Oxidative stress occurs when antioxidant defences are overwhelmed, leading to tissue injury, a risk worsened by malnutrition and infection in low-resource settings. Room air, a multivitamin, resolving physiological jaundice, and mild dehydration do not represent this imbalance."
+  },
+  {
+   "q": "A 28‑year‑old woman with sickle cell disease receives multiple transfusions and now presents with cardiomyopathy. Which therapy best reduces free‑radical mediated organ damage?",
+   "o": [
+    "High‑dose vitamin C",
+    "Deferoxamine chelation",
+    "N‑acetylcysteine infusion",
+    "Beta‑blocker therapy",
+    "Low‑dose aspirin"
+   ],
+   "a": 2,
+   "e": "N‑acetylcysteine replenishes glutathione, directly scavenging free radicals and protecting membranes. Deferoxamine removes iron but does not replace antioxidant capacity. Vitamin C alone is insufficient in iron overload. Beta‑blockers and aspirin do not address oxidative stress."
+  },
+  {
+   "q": "A patient with severe malaria is given 100% oxygen during ventilation and develops worsening pulmonary infiltrates. Which mechanism most explains the injury?",
+   "o": [
+    "Alveolar edema from fluid overload",
+    "Lipid peroxidation of surfactant membranes",
+    "Bacterial superinfection",
+    "Bronchospasm from airway irritation",
+    "Pulmonary embolism"
+   ],
+   "a": 1,
+   "e": "High FiO2 generates reactive oxygen species that cause lipid peroxidation of alveolar membranes, leading to ‘oxygen toxicity’. Fluid overload, infection, bronchospasm, and embolism are unrelated to free‑radical damage."
+  },
+  {
+   "q": "In a low‑resource hospital, a child with severe burns is given topical honey dressings. Which property of honey helps limit free‑radical injury?",
+   "o": [
+    "High osmolarity",
+    "Direct free‑radical scavenging by flavonoids",
+    "Provision of essential fatty acids",
+    "Activation of complement",
+    "Induction of fever"
+   ],
+   "a": 1,
+   "e": "Honey contains flavonoids that act as antioxidants, directly scavenging free radicals and reducing lipid peroxidation. Osmolarity aids debridement but does not neutralize radicals. The other options are not antioxidant mechanisms."
+  },
+  {
+   "q": "A 45‑year‑old man with chronic liver disease develops hepatic encephalopathy after a bout of sepsis. Which laboratory finding best reflects overwhelming oxidative stress?",
+   "o": [
+    "Serum ferritin 150 µg/L",
+    "Plasma malondialdehyde elevated",
+    "Serum albumin 3.5 g/dL",
+    "Serum bilirubin 2 mg/dL",
+    "Serum ammonia 80 µmol/L"
+   ],
+   "a": 1,
+   "e": "Malondialdehyde is a specific by‑product of lipid peroxidation and rises when free‑radical injury exceeds antioxidant capacity. Ferritin, albumin, bilirubin, and ammonia do not directly measure oxidative stress."
+  },
+  {
+   "q": "Which patient group is most likely to benefit from prophylactic antioxidant supplementation to prevent free‑radical damage during surgery?",
+   "o": [
+    "Young athletes undergoing arthroscopy",
+    "Pregnant women undergoing cesarean section",
+    "Patients with sickle cell disease undergoing splenectomy",
+    "Elderly patients undergoing elective hip replacement",
+    "Children with uncomplicated appendicitis"
+   ],
+   "a": 2,
+   "e": "Sickle cell patients have chronic hemolysis and iron overload, predisposing to excess free radicals; peri‑operative antioxidants can mitigate reperfusion injury. The other groups have lower baseline oxidative risk."
+  },
+  {
+   "q": "During treatment of severe malaria, a clinician considers adding a drug that inhibits lipid peroxidation. Which drug fits this description?",
+   "o": [
+    "Quinine",
+    "Artemisinin",
+    "Methylene blue",
+    "N‑acetylcysteine",
+    "Doxycycline"
+   ],
+   "a": 3,
+   "e": "N‑acetylcysteine boosts glutathione and directly inhibits lipid peroxidation, protecting cells from malaria‑related oxidative stress. Quinine and artemisinin are antimalarials without antioxidant action. Methylene blue has redox activity but is not a lipid‑peroxidation inhibitor. Doxycycline is an antibiotic."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define free radicals and state the earliest characteristic effect of free-radical injury on cell membranes.",
+   "marks": 5,
+   "answer": "Free radicals are reactive molecules with unpaired electrons that damage lipids, proteins and DNA. The earliest and most characteristic effect is lipid peroxidation of membrane lipids, which disrupts membrane integrity before significant DNA or protein damage occurs."
+  },
+  {
+   "q": "Name two dietary antioxidants and explain how glutathione peroxidase limits free-radical injury.",
+   "marks": 5,
+   "answer": "Vitamin C and vitamin E are dietary antioxidants. Glutathione peroxidase breaks down free radicals generated during cell injury, reducing oxidative stress and protecting cell structures from damage."
+  },
+  {
+   "q": "Explain how repeated blood transfusions can cause free-radical organ injury.",
+   "marks": 5,
+   "answer": "Transfusion dependence causes excess iron intake, raising ferritin and producing non-transferrin-bound iron. This iron generates free radicals that cause toxicity in the heart, liver and endocrine organs."
+  },
+  {
+   "q": "Describe how 100% oxygen can worsen lung injury after hypotension.",
+   "marks": 5,
+   "answer": "Hypotension initiates lung injury, and 100% oxygen potentiates it by generating free radicals. The resulting oxidative stress damages lung tissue, contributing to shock lung."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss free radicals and oxidative stress in cell injury, including causes, mechanisms, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Free radicals arise from normal metabolism and from cell injury such as hypoxia, inflammation, irradiation and toxins. In low-resource settings, common contributors include severe infection, malnutrition, antioxidant deficiency, shock and repeated blood transfusions causing iron overload. Exposure to high inspired oxygen concentrations can also generate free radicals. **Mechanism (4 marks)** Free radicals are reactive molecules with unpaired electrons. They attack lipids, proteins and DNA. Lipid peroxidation of membrane lipids is the earliest and most characteristic effect, disrupting membrane integrity before major DNA or protein damage. Oxidative stress occurs when antioxidant defences are overwhelmed, leading to progressive tissue injury. **Clinical features (4 marks)** Features depend on the injured organ. Lung injury may cause breathlessness and hypoxaemia after shock or high oxygen therapy. Iron overload from transfusion dependence can cause heart failure, liver dysfunction and endocrine problems. General tissue injury may present with poor wound healing and increased susceptibility to infection. **Investigations (4 marks)** There is no routine bedside test for free radicals. Diagnosis is inferred from the clinical context and organ dysfunction. Laboratory assessment may include iron studies, ferritin, liver function and cardiac assessment. Lipid peroxidation products such as malondialdehyde are measured mainly in research settings. **Management (2 marks)** Treat the underlying cause, correct hypoxia and hypotension carefully, avoid unnecessary high inspired oxygen, provide nutritional support including vitamin C, and manage iron overload in transfusion-dependent patients with appropriate iron-removal therapy when indicated. **Complications (2 marks)** Persistent oxidative stress can cause progressive organ failure, including acute lung injury, cardiac dysfunction, liver injury and endocrine failure. Membrane damage may worsen cell death and delay recovery from critical illness."
+  }
  ],
  "related": [
-  "Iron Overload",
-  "Acetaminophen Toxicity",
-  "Sepsis‑Induced Organ Failure",
-  "Malaria Pathophysiology",
-  "Antioxidant Therapy",
-  "Hepatic Failure",
-  "Cardiomyopathy"
+  "Cell injury",
+  "Oxidative stress",
+  "Lipid peroxidation",
+  "Glutathione peroxidase system",
+  "Vitamin C and collagen",
+  "Transfusion iron overload",
+  "Free radical damage mechanisms",
+  "Antioxidant deficiency"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-31",
+ "kind": "pathology",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

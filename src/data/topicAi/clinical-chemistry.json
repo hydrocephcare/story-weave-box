@@ -1,164 +1,428 @@
 {
  "medical": true,
+ "clinicalScope": "Hypokalaemia in adult patients in East African low-resource hospitals.",
+ "title": "Tietz Textbook of Clinical Chemistry",
  "subject": "Pathology",
- "summary": "Clinical chemistry uses blood and urine tests to assess organ function, diagnose disease, and monitor treatment. It translates laboratory numbers into clinical decisions.",
+ "summary": "Potassium helps nerves and muscles work. Hypokalaemia means blood potassium is below normal, which can cause weakness and heart rhythm problems.",
  "aka": [
-  "Clinical biochemistry",
-  "Laboratory medicine"
+  "Low serum potassium",
+  "Potassium depletion"
+ ],
+ "glance": [
+  {
+   "a": "Normal range",
+   "b": "About 3.5 to 5.0 mmol/L."
+  },
+  {
+   "a": "Main cause",
+   "b": "Loss from gut or kidneys, or low intake."
+  },
+  {
+   "a": "Key test",
+   "b": "Serum potassium and ECG."
+  },
+  {
+   "a": "First step",
+   "b": "Treat cause and replace potassium if severe."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Clinical chemistry is the measurement of chemicals in body fluids to evaluate physiological status and detect pathology.",
+   "h": "Definition and classification",
+   "p": "Hypokalaemia is a serum potassium concentration below the normal reference range. It is classified by severity as mild, moderate or severe.",
    "b": [
-    "Provides quantitative data for diagnosis, prognosis, and therapy monitoring."
-   ],
+    "Mild: serum potassium 3.0 to 3.4 mmol/L.",
+    "Moderate: serum potassium 2.5 to 2.9 mmol/L.",
+    "Severe: serum potassium below 2.5 mmol/L.",
+    "It reflects total body potassium depletion or transcellular shift.",
+    "Common in patients with vomiting, diarrhoea or diuretic use."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Potassium falls when losses exceed intake or when potassium moves into cells. Common causes in low-resource settings include gastrointestinal and renal losses.",
+   "b": [
+    "Prolonged vomiting or diarrhoea causes gut potassium loss.",
+    "Renal losses from diuretics or hyperaldosteronism.",
+    "Low dietary potassium intake.",
+    "Insulin or beta-agonists shift potassium into cells.",
+    "Magnesium deficiency worsens potassium wasting."
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "Low extracellular potassium alters the resting membrane potential of excitable cells. This affects muscle contraction and cardiac electrical activity.",
+   "b": [
+    "Extracellular potassium falls below normal range.",
+    "Cell membrane hyperpolarises in muscle and nerve cells.",
+    "Skeletal muscle weakness and fatigue develop.",
+    "Cardiac repolarisation changes produce ECG abnormalities.",
+    "Severe depletion causes arrhythmias or paralysis."
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Hypokalaemia is a biochemical disorder and has no characteristic gross pathology at autopsy. Organs may show nonspecific changes from severe electrolyte disturbance.",
+   "b": [
+    "No specific gross appearance in heart or skeletal muscle.",
+    "Kidneys may show tubular vacuolisation in chronic depletion.",
+    "Gross findings are not used to diagnose hypokalaemia.",
+    "Histology is not part of routine diagnosis.",
+    "Diagnosis depends on serum potassium measurement."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "Hypokalaemia is a blood electrolyte disorder, not a tissue tumour, so there are no routine microscopic features to examine. Diagnosis depends on measuring serum potassium concentration.",
+   "b": [
+    "Serum potassium is measured from blood; no histology or cytology is used.",
+    "Red cells, white cells and platelets look normal on a blood film.",
+    "Potassium is mainly inside cells; serum level reflects extracellular balance.",
+    "No named microscopic sign or cellular morphology defines hypokalaemia.",
+    "Urinalysis may show glucose if renal potassium wasting is present."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Low serum potassium impairs muscle and nerve function, causing weakness that can progress to paralysis and life-threatening heart rhythm problems. Symptoms often begin in the limbs and may affect breathing or the gut.",
+   "b": [
+    "Muscle weakness, fatigue and cramps, often starting in the legs.",
+    "Reduced or absent tendon reflexes in severe deficiency.",
+    "Constipation or paralytic ileus from smooth muscle hypomotility.",
+    "Palpitations or arrhythmia; severe cases may cause flaccid paralysis.",
+    "Polyuria and nocturia from impaired urine concentrating ability.",
+    "ECG changes include flattened T waves, ST depression and U waves."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Serum potassium confirms hypokalaemia and guides urgency. Further tests identify the cause and detect complications such as arrhythmia or renal loss.",
    "t": [
     {
-     "a": "Reference ranges",
-     "b": "What is normal for a given analyte? Helps identify abnormal values."
+     "a": "Serum potassium",
+     "b": "Answers whether potassium is low. Mild 3.0 to 3.4 mmol/L, moderate 2.5 to 2.9 mmol/L, severe less than 2.5 mmol/L."
+    },
+    {
+     "a": "12-lead ECG",
+     "b": "Answers cardiac risk. Flattened T waves, ST depression, prominent U waves or arrhythmia indicate significant hypokalaemia."
+    },
+    {
+     "a": "Urine potassium",
+     "b": "Answers whether kidneys are wasting potassium. Low suggests extrarenal loss; high suggests renal loss."
+    },
+    {
+     "a": "Serum magnesium and bicarbonate",
+     "b": "Answers associated disturbances. Low magnesium worsens hypokalaemia; alkalosis often accompanies renal potassium wasting."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Many tests have cut‑offs that define mild, moderate, or severe disease (e.g., CK‑MB for myocardial injury, creatinine for renal failure).",
+   "h": "Grading and staging",
+   "p": "Hypokalaemia is graded by serum potassium concentration, not by tumour staging. Severity determines monitoring, treatment setting and urgency of cardiac assessment.",
    "b": [
-    "Use KDIGO stages for eGFR, Child‑Pugh for liver disease, and troponin rise/fall patterns for MI."
+    "Mild: serum potassium 3.0 to 3.4 mmol/L; usually outpatient review and oral replacement.",
+    "Moderate: 2.5 to 2.9 mmol/L; closer monitoring and oral or intravenous replacement as clinically indicated.",
+    "Severe: less than 2.5 mmol/L; urgent treatment, cardiac monitoring and senior review.",
+    "ECG changes or paralysis override the numerical grade and require immediate escalation.",
+    "Repeat potassium after treatment to confirm correction and prevent rebound hyperkalaemia."
+   ]
+  },
+  {
+   "h": "Complications and prognosis",
+   "p": "Low potassium can weaken muscles and disturb the heart rhythm. Severe untreated hypokalaemia may cause paralysis or fatal arrhythmia.",
+   "b": [
+    "Mild hypokalaemia is 3.0 to 3.4 mmol/L and often causes no symptoms.",
+    "Moderate hypokalaemia is 2.5 to 2.9 mmol/L and may cause weakness.",
+    "Severe hypokalaemia is below 2.5 mmol/L and can cause paralysis.",
+    "Low potassium causes flaccid muscle weakness and reduced deep tendon reflexes.",
+    "Electrocardiogram shows flattened T waves, ST depression and prominent U waves.",
+    "Severe hypokalaemia can cause ventricular tachycardia, fibrillation or cardiac arrest."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Treat the cause and replace potassium when low or symptomatic. Oral replacement is preferred if the patient can swallow and the gut works.",
+   "b": [
+    "Give oral potassium chloride for mild to moderate hypokalaemia if swallowing is safe.",
+    "Use intravenous potassium for severe hypokalaemia, ongoing losses or inability to take oral drugs.",
+    "Never give intravenous potassium by direct IV push; dilute and infuse slowly.",
+    "Check serum potassium and electrocardiogram during intravenous replacement.",
+    "Replace magnesium if low because potassium correction may otherwise fail.",
+    "Treat diarrhoea, vomiting or excess aldosterone to prevent recurrence."
+   ]
+  },
+  {
+   "h": "Clinical-pathological correlations",
+   "p": "Potassium mainly lives inside cells, so small serum changes reflect large total-body shifts. Acid-base status moves potassium between cells and blood.",
+   "b": [
+    "Insulin, beta-agonists and alkalosis drive potassium into cells and lower serum potassium.",
+    "Diarrhoea, vomiting, diuretics and renal tubular losses reduce body potassium.",
+    "Low potassium impairs muscle membrane repolarisation causing weakness and cramps.",
+    "Low potassium delays cardiac repolarisation producing U waves and arrhythmia risk.",
+    "Chronic low potassium can cause kidney cysts, interstitial fibrosis and poor urine concentration.",
+    "Hyperaldosteronism causes sodium retention, potassium loss, hypertension and alkalosis."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about weakness, cramps, palpitations, vomiting, diarrhoea and diuretic use. Check pulse, reflexes and power and inspect the electrocardiogram.",
+   "b": [
+    "Confirm hypokalaemia with serum potassium and repeat if haemolysis is suspected.",
+    "Check urea, creatinine, magnesium, bicarbonate, calcium and phosphate.",
+    "Use electrocardiogram to detect flattened T waves, ST depression or U waves.",
+    "Check random urine potassium to distinguish renal from non-renal losses.",
+    "Test for hyperaldosteronism when hypertension and hypokalaemia occur together.",
+    "Look for causes such as diuretics, laxatives, vomiting or refeeding syndrome."
    ],
    "t": [
     {
-     "a": "eGFR calculation",
-     "b": "How well are kidneys filtering? Guides CKD stage and referral."
+     "a": "Serum potassium",
+     "b": "Confirms hypokalaemia; mild 3.0 to 3.4, moderate 2.5 to 2.9, severe below 2.5 mmol/L."
     },
     {
-     "a": "ALT/AST ratio",
-     "b": "Is liver injury hepatocellular or cholestatic? Influences further work‑up."
+     "a": "Electrocardiogram",
+     "b": "Shows flattened T waves, ST depression and prominent U waves in hypokalaemia."
+    },
+    {
+     "a": "Urine potassium",
+     "b": "Low suggests extrarenal loss; high suggests renal loss."
     }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Abnormal results arise from organ injury, metabolic derangement, infection, or drug effect.",
-   "b": [
-    "Elevated creatinine – dehydration, acute tubular necrosis, sepsis, nephrotoxic drugs, malaria‑related AKI.",
-    "High bilirubin – hemolysis, hepatitis, malaria, viral hepatitis B/C, herbal hepatotoxins."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may have nonspecific symptoms (fatigue, nausea) while labs reveal the underlying disorder.",
-   "b": [
-    "A febrile child with low sodium may have dehydration or SIADH; labs clarify."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Select tests that answer a specific clinical question; if unavailable, use bedside alternatives.",
-   "b": [
-    "Prioritise tests that change management."
-   ],
-   "t": [
-    {
-     "a": "Serum electrolytes (Na+, K+, Cl-, HCO3-)",
-     "b": "What is the patient’s fluid‑electrolyte status? Guides replacement or restriction."
-    },
-    {
-     "a": "Serum creatinine & urea",
-     "b": "How is renal function? Determines drug dosing and need for dialysis."
-    },
-    {
-     "a": "Liver function panel (ALT, AST, ALP, GGT, bilirubin)",
-     "b": "What type of liver injury? Directs imaging or viral testing."
-    },
-    {
-     "a": "High‑sensitivity troponin",
-     "b": "Is there myocardial injury? Positive rise/fall confirms acute MI."
-    },
-    {
-     "a": "Point‑of‑care glucose",
-     "b": "Is the patient hypoglycaemic or hyperglycaemic? Immediate treatment needed."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Critical values signal imminent danger and require urgent action.",
-   "b": [
-    "Serum K+ >6.5 mmol/L – risk of ventricular arrhythmia.",
-    "pH <7.20 – severe acidosis, possible shock.",
-    "Troponin >5× URL with chest pain – acute coronary syndrome."
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, then correct the biochemical abnormality and monitor trends.",
-   "b": [
-    "Acute kidney injury – stop nephrotoxins, give isotonic fluids, consider renal replacement if refractory.",
-    "Hyperkalemia – give calcium gluconate (stabilise membrane), insulin‑glucose (shift K+), consider dialysis.",
-    "Elevated bilirubin from malaria – antimalarial therapy, supportive hydration."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Repeat key tests to ensure resolution and adjust long‑term therapy.",
-   "b": [
-    "Check eGFR every 3‑6 months in CKD.",
-    "Monitor liver enzymes after stopping hepatotoxic drugs.",
-    "Re‑measure troponin at 3‑6 h if initial result borderline."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Similar‑appearing lab patterns can mislead clinicians.",
-   "b": [
-    "Elevated AST from muscle injury vs. liver disease.",
-    "High creatine kinase from rhabdomyolysis vs. myocardial infarction."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain conditions mask true pathology.",
-   "b": [
-    "Low serum sodium in hyperglycaemia – correct for glucose.",
-    "Normal creatinine in early AKI – look at urine output and cystatin C."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe electrolyte derangements (K+ >6.5 mmol/L, Na+ <120 mmol/L)",
-  "Acute rise in troponin with chest pain",
-  "Rapidly falling pH (<7.20) or lactate >4 mmol/L"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why are reference ranges different for children?",
-   "a": "Physiological values change with growth; pediatric ranges reflect age‑specific metabolism."
+   "q": "What is clinical chemistry?",
+   "a": "Clinical chemistry uses blood and urine tests to measure substances such as electrolytes, enzymes, lipids, proteins, glucose and bilirubin to assess organ function and guide diagnosis."
   },
   {
-   "q": "Can a normal liver panel rule out hepatitis?",
-   "a": "Early viral hepatitis may have normal enzymes; serology is required for definitive diagnosis."
+   "q": "Why is quality control important?",
+   "a": "Quality control monitors laboratory instruments and methods so results are accurate, reliable and comparable over time and between sites."
   },
   {
-   "q": "What if a test is not available in a low‑resource setting?",
-   "a": "Use clinical signs, bedside glucose, urine dipstick, or point‑of‑care devices as substitutes."
+   "q": "Which sample types are used?",
+   "a": "Blood and urine are the common sample types; some tests require specific tubes, fasting or timed collection."
   }
  ],
  "exam": [
-  "Explain how to interpret a rising and falling high‑sensitivity troponin curve.",
-  "Describe the KDIGO criteria for staging chronic kidney disease using eGFR.",
-  "List the first‑line management steps for severe hyperkalemia."
+  "What does an elevated alkaline phosphatase with raised gamma-glutamyl transferase suggest — biliary obstruction rather than bone disease because GGT confirms hepatobiliary origin.",
+  "What does LDH-1 greater than LDH-2 indicate — cardiac tissue damage because LDH-1 is relatively enriched in heart.",
+  "How are reference ranges defined — lower and upper limits developed by the International Federation of Clinical Chemistry, with values outside suggesting abnormality.",
+  "What does clinical chemistry provide — quantitative data for diagnosis, prognosis and monitoring of treatment response.",
+  "Which analytes are included in routine panels — carbohydrates, lipids, proteins, enzymes, bilirubin, calcium and electrolytes.",
+  "What is the role of clinical chemistry in patient care — translating laboratory numbers into clinical decisions about organ function and disease.",
+  "How should an abnormal enzyme pattern be interpreted — in context with clinical history and other organ-specific tests rather than in isolation.",
+  "What affects test reliability — pre-analytical factors such as sample collection, transport, storage and haemolysis.",
+  "Why must reference intervals be locally validated — populations, analysers and methods vary, so a result must be compared with the laboratory’s own range.",
+  "What is the difference between diagnosis and monitoring — diagnosis identifies disease at presentation, while monitoring tracks response and detects relapse or toxicity.",
+  "When should a result be repeated before acting — if it is unexpected, inconsistent with the clinical picture or a critical value with possible sample error."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with diarrhoea has serum potassium 2.8 mmol/L. Which finding best matches this severity?",
+   "o": [
+    "Mild hypokalaemia",
+    "Moderate hypokalaemia",
+    "Severe hypokalaemia",
+    "Normal potassium",
+    "Hyperkalaemia"
+   ],
+   "a": 1,
+   "e": "Potassium 2.5-2.9 mmol/L is moderate hypokalaemia. Mild is 3.0-3.4 mmol/L. Severe is below 2.5 mmol/L."
+  },
+  {
+   "q": "A patient with vomiting and low potassium develops muscle weakness. Which mechanism explains this?",
+   "o": [
+    "Low potassium hyperpolarises cell membranes",
+    "Low potassium depolarises cell membranes",
+    "Low potassium reduces resting membrane potential",
+    "Low potassium increases sodium influx",
+    "Low potassium blocks calcium channels"
+   ],
+   "a": 2,
+   "e": "Hypokalaemia lowers the resting membrane potential, making cells less excitable and causing weakness. It does not primarily block calcium channels."
+  },
+  {
+   "q": "Which investigation confirms hypokalaemia?",
+   "o": [
+    "Serum potassium measurement",
+    "Urinary sodium",
+    "Liver function tests",
+    "Full blood count",
+    "Blood glucose"
+   ],
+   "a": 0,
+   "e": "Serum potassium directly measures potassium concentration. Other tests do not diagnose hypokalaemia."
+  },
+  {
+   "q": "A patient with hypokalaemia has U waves on ECG. What does this indicate?",
+   "o": [
+    "Low potassium affecting ventricular repolarisation",
+    "High potassium",
+    "Myocardial infarction",
+    "Low calcium",
+    "Low magnesium"
+   ],
+   "a": 0,
+   "e": "U waves are associated with hypokalaemia and reflect abnormal ventricular repolarisation. They are not specific for infarction."
+  },
+  {
+   "q": "A patient on diuretics has potassium 3.2 mmol/L and mild fatigue. How is this classified?",
+   "o": [
+    "Mild hypokalaemia",
+    "Moderate hypokalaemia",
+    "Severe hypokalaemia",
+    "Normal potassium",
+    "Hyperkalaemia"
+   ],
+   "a": 0,
+   "e": "Potassium 3.0-3.4 mmol/L is mild hypokalaemia. Moderate is 2.5-2.9 mmol/L. Severe is below 2.5 mmol/L."
+  },
+  {
+   "q": "Which clinical feature is typical of hypokalaemia?",
+   "o": [
+    "Muscle weakness",
+    "Jaundice",
+    "Rash",
+    "Joint swelling",
+    "Weight gain"
+   ],
+   "a": 0,
+   "e": "Hypokalaemia causes muscle weakness, fatigue and cramps. Jaundice, rash, joint swelling and weight gain are not typical."
+  },
+  {
+   "q": "A patient has serum potassium 2.4 mmol/L with muscle weakness and ECG flattened T waves. Which category fits this value?",
+   "o": [
+    "Mild hypokalaemia",
+    "Moderate hypokalaemia",
+    "Severe hypokalaemia",
+    "Normal potassium",
+    "Hyperkalaemia"
+   ],
+   "a": 2,
+   "e": "Severe hypokalaemia is below 2.5 mmol/L. Mild is 3.0 to 3.4 mmol/L and moderate is 2.5 to 2.9 mmol/L."
+  },
+  {
+   "q": "A patient with vomiting and potassium 2.8 mmol/L needs urgent potassium replacement. Which route is safest for severe hypokalaemia with ECG changes?",
+   "o": [
+    "Intravenous potassium chloride with continuous ECG monitoring",
+    "Oral potassium chloride only",
+    "Subcutaneous potassium",
+    "Intramuscular potassium",
+    "No treatment needed"
+   ],
+   "a": 0,
+   "e": "Severe hypokalaemia with ECG changes requires intravenous potassium under continuous cardiac monitoring to detect arrhythmias. Oral route is too slow in severe symptomatic cases."
+  },
+  {
+   "q": "Which complication is most directly linked to severe hypokalaemia?",
+   "o": [
+    "Ventricular arrhythmias",
+    "Hyperglycaemia",
+    "Jaundice",
+    "Hypercalcaemia",
+    "Leukocytosis"
+   ],
+   "a": 0,
+   "e": "Low potassium alters cardiac repolarisation and can cause ventricular arrhythmias. The other options are not typical direct complications of hypokalaemia."
+  },
+  {
+   "q": "A pregnant woman has potassium 3.2 mmol/L and mild weakness. Which initial management is appropriate?",
+   "o": [
+    "Oral potassium replacement and dietary review",
+    "Intravenous potassium bolus",
+    "No treatment",
+    "Insulin infusion",
+    "Calcium gluconate"
+   ],
+   "a": 0,
+   "e": "Mild hypokalaemia in pregnancy can be managed with oral potassium and dietary review. Intravenous bolus potassium is dangerous and reserved for severe monitored cases."
+  },
+  {
+   "q": "A patient on a thiazide diuretic has potassium 3.1 mmol/L. Which finding supports hypokalaemia?",
+   "o": [
+    "Muscle weakness and flattened T waves",
+    "Jaundice and pruritus",
+    "Bone pain and fractures",
+    "Polyuria and polydipsia",
+    "Rash and joint swelling"
+   ],
+   "a": 0,
+   "e": "Hypokalaemia causes muscle weakness and ECG flattened T waves. Thiazides increase renal potassium loss. The other findings point to different conditions."
+  },
+  {
+   "q": "Which initial test confirms hypokalaemia in a patient with weakness?",
+   "o": [
+    "Serum potassium measurement",
+    "Liver function tests",
+    "Thyroid function tests",
+    "Full blood count",
+    "Urinalysis"
+   ],
+   "a": 0,
+   "e": "Serum potassium directly measures potassium concentration and confirms hypokalaemia. The other tests do not assess potassium status."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has serum potassium 2.8 mmol/L. Classify severity and list three clinical features.",
+   "marks": 5,
+   "answer": "Moderate hypokalaemia (2.5-2.9 mmol/L). Features: muscle weakness, fatigue, muscle cramps. Additional features include constipation and palpitations. Severe cases may cause paralysis or respiratory failure. Confirm with repeat serum potassium and ECG."
+  },
+  {
+   "q": "Name two causes of hypokalaemia due to intracellular shift and two due to renal loss.",
+   "marks": 5,
+   "answer": "Intracellular shift: insulin administration, beta-agonist use. Renal loss: diuretic therapy, primary hyperaldosteronism. Other renal causes include renal tubular acidosis and magnesium depletion. Non-renal losses include vomiting and diarrhoea."
+  },
+  {
+   "q": "Which ECG changes suggest hypokalaemia?",
+   "marks": 5,
+   "answer": "Flattened or inverted T waves, ST-segment depression, prominent U waves, and prolonged QT interval. Severe hypokalaemia may show ST-segment elevation and ventricular arrhythmias. ECG changes correlate poorly with serum level; always check potassium."
+  },
+  {
+   "q": "A patient on furosemide has potassium 3.1 mmol/L and muscle weakness. Outline initial management.",
+   "marks": 5,
+   "answer": "Mild hypokalaemia (3.0-3.4 mmol/L). Review and stop potassium-wasting drugs if possible. Give oral potassium chloride if swallowing is safe and renal function is adequate. Repeat serum potassium after treatment. Use intravenous replacement only for severe symptoms, very low levels, or failed oral route, with cardiac monitoring."
+  },
+  {
+   "q": "How does hypokalaemia impair cardiac repolarisation?",
+   "marks": 5,
+   "answer": "Low extracellular potassium alters the resting membrane potential and delays ventricular repolarisation. This prolongs repolarisation, producing U waves and QT changes. It increases automaticity and re-entry, predisposing to ectopic beats and ventricular tachyarrhythmias, especially with concurrent hypomagnesaemia or digoxin toxicity."
+  },
+  {
+   "q": "Describe safe oral potassium replacement in a conscious patient with normal renal function.",
+   "marks": 5,
+   "answer": "Give potassium chloride tablets or liquid diluted in water with food to reduce gastric irritation. Do not give concentrated solutions undiluted. Check serum potassium and renal function before and after replacement. Avoid in severe renal failure unless supervised. Monitor for hyperkalaemia after treatment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hypokalaemia under the headings: definition and classification, causes, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Definition and classification (4 marks)** Hypokalaemia is a serum potassium concentration below 3.5 mmol/L. Mild is 3.0-3.4 mmol/L, moderate is 2.5-2.9 mmol/L, and severe is below 2.5 mmol/L. Potassium is the main intracellular cation and is essential for resting membrane potential, nerve conduction, and muscle contraction. **Causes (4 marks)** Causes are divided into reduced intake, intracellular shift, gastrointestinal loss, and renal loss. Reduced intake occurs in starvation and anorexia. Intracellular shift follows insulin, beta-agonists, alkalosis, and periodic paralysis. Gastrointestinal loss occurs in vomiting, diarrhoea, and laxative abuse. Renal loss follows diuretics, mineralocorticoid excess, renal tubular acidosis, and magnesium depletion. **Clinical features (4 marks)** Many patients are asymptomatic. Symptoms include muscle weakness, fatigue, cramps, and constipation. Severe hypokalaemia causes flaccid paralysis, hyporeflexia, and respiratory muscle weakness. Cardiac features include palpitations and arrhythmias. ECG shows flattened or inverted T waves, ST depression, prominent U waves, and prolonged QT interval. **Investigations (4 marks)** Measure serum potassium, urea, creatinine, glucose, magnesium, calcium, and phosphate. Perform a 12-lead ECG. Check arterial blood gas for acid-base status. Measure urinary potassium to distinguish renal from non-renal loss when the cause is unclear. Assess blood pressure and look for endocrine causes such as hyperaldosteronism. **Management (4 marks)** Treat the underlying cause. For mild hypokalaemia, give oral potassium chloride with food and review potassium-wasting drugs. For severe symptomatic hypokalaemia, give intravenous potassium chloride with continuous cardiac monitoring and frequent serum potassium checks. Never give intravenous potassium by direct bolus. Correct magnesium deficiency if present. **Complications (4 marks)** Complications include paralytic ileus, rhabdomyolysis, and respiratory failure from diaphragmatic weakness. Cardiac complications include ventricular ectopics, tachycardia, fibrillation, and cardiac arrest. Hypokalaemia increases digoxin toxicity risk. Chronic hypokalaemia can cause nephropathy and impaired urinary concentrating ability."
+  }
  ],
  "related": [
-  "Renal physiology",
-  "Hepatology",
-  "Cardiology biomarkers",
-  "Acid‑base disorders",
-  "Point‑of‑care testing",
-  "Infectious disease laboratory diagnostics"
+  "Electrolytes",
+  "Liver function tests",
+  "Renal function tests",
+  "Lipid profile",
+  "Glucose testing",
+  "Enzyme assays",
+  "Bilirubin metabolism",
+  "Quality control in laboratory medicine"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

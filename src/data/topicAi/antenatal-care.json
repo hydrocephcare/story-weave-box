@@ -1,167 +1,488 @@
 {
  "medical": true,
+ "clinicalScope": "Antenatal care for pregnant women attending routine pregnancy visits in East African low-resource hospitals.",
+ "title": "Antenatal Care in Obstetrics",
  "subject": "Obstetrics & gynaecology",
- "summary": "Antenatal care is systematic health monitoring from conception to labour, aiming to optimise maternal and fetal outcomes, detect complications early, and prepare for safe delivery.",
+ "summary": "Antenatal care is planned supervision of pregnancy from conception until labour to keep mother and baby healthy. It detects and treats problems early, gives preventive treatments, and prepares the family for birth and the newborn.",
  "aka": [
-  "Prenatal care"
+  "Prenatal care",
+  "Maternity care"
+ ],
+ "glance": [
+  {
+   "a": "Purpose",
+   "b": "Detect and manage risks early to improve maternal and fetal outcomes."
+  },
+  {
+   "a": "Timing",
+   "b": "First visit as early as possible, ideally in the first trimester."
+  },
+  {
+   "a": "Contacts",
+   "b": "WHO recommends at least eight contacts for uncomplicated pregnancy."
+  },
+  {
+   "a": "Birth plan",
+   "b": "Made by woman and provider to prepare for birth and complications."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Antenatal care (ANC) is the scheduled series of clinical visits, investigations and education for a pregnant woman from conception until labour onset.",
+   "h": "Definition and classification",
+   "p": "Antenatal care is planned supervision, screening, prevention, and management of health problems during pregnancy to optimise outcomes for mother and child.",
    "b": [
-    "First visit confirms pregnancy by urine hCG or serum β‑hCG and estimates gestational age by LMP or ultrasound."
+    "Routine care is for uncomplicated pregnancies with no identified risk factors.",
+    "Focused care targets women with medical or obstetric risks needing extra visits.",
+    "Care spans from confirmation of pregnancy until the onset of labour.",
+    "It includes history, examination, laboratory tests, counselling, and birth planning.",
+    "Preventive services include iron and folate, tetanus immunisation, and malaria prevention in endemic areas.",
+    "Postnatal preparation and newborn care counselling are part of the final visits."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "All pregnant women should receive antenatal care, with coverage and timing varying by setting and access to services.",
+   "b": [
+    "Women in rural East Africa often present later than the first trimester.",
+    "Limited transport and clinic staffing reduce attendance at all eight contacts.",
+    "Adolescent pregnancies carry higher risk and need focused attention.",
+    "HIV, syphilis, anaemia, and malaria are common conditions screened in the region.",
+    "Early booking improves detection of hypertensive disorders and fetal growth problems.",
+    "Missed visits are linked to late presentation in labour and avoidable complications."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Antenatal care itself is not a disease; risk factors are conditions that make pregnancy higher risk and require more frequent review.",
+   "b": [
+    "Maternal age under eighteen or over thirty-five increases obstetric risk.",
+    "Previous caesarean section or stillbirth requires focused antenatal planning.",
+    "Multiple pregnancy raises risk of anaemia, hypertension, and preterm labour.",
+    "Chronic hypertension or diabetes needs medication review and closer monitoring.",
+    "HIV infection requires antiretroviral therapy and prevention of mother-to-child transmission.",
+    "Sickle cell disease increases risk of painful crisis, infection, and fetal growth restriction."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Antenatal care works by identifying abnormalities early so treatment can prevent progression to serious maternal or fetal illness.",
+   "b": [
+    "Raised blood pressure at a visit prompts urine protein testing for pre-eclampsia.",
+    "Low haemoglobin on blood test leads to iron and folate supplementation.",
+    "Positive syphilis test leads to penicillin treatment to prevent congenital syphilis.",
+    "Positive HIV test leads to antiretrovirals to reduce vertical transmission.",
+    "Symptoms of vaginal bleeding or severe pain trigger urgent review for ectopic pregnancy or abruption.",
+    "Fundal height smaller than expected prompts ultrasound review for fetal growth restriction."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Antenatal care is planned supervision during pregnancy to keep mother and fetus healthy and detect problems early. It is not a disease, so there is no gross or microscopic pathology; it affects the pregnant uterus, placenta, cervix and fetal growth.",
+   "b": [
+    "Uterus enlarges from a pear-sized organ to contain the growing fetus and placenta.",
+    "Placenta supplies oxygen and nutrients and removes fetal wastes.",
+    "Cervix remains closed and firm until labour begins.",
+    "Fetal organs develop through defined stages across the three trimesters.",
+    "Maternal blood volume rises to support the uteroplacental circulation.",
+    "Cardiac output increases to meet maternal and fetal metabolic demands."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Normal pregnancy causes predictable physiological changes that antenatal visits monitor. Danger symptoms must be distinguished from common discomforts.",
+   "b": [
+    "Missed period, nausea, breast tenderness and fatigue are common early features.",
+    "Quickening is felt around 18 to 20 weeks in first pregnancies.",
+    "Abdominal enlargement and fetal movements become evident later.",
+    "Vaginal bleeding, severe headache, visual blurring or reduced fetal movements are danger signs.",
+    "Severe abdominal pain, fever or leaking fluid require urgent review.",
+    "Regular fetal movement after quickening indicates fetal wellbeing."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "The first antenatal visit records menstrual, obstetric, medical and social history to build a birth plan. Examination estimates gestational age and screens for complications.",
+   "b": [
+    "Ask about last menstrual period to calculate expected date of delivery.",
+    "Record gravidity, parity, previous births, miscarriages and complications.",
+    "Screen for hypertension, diabetes, HIV, syphilis, tuberculosis and malaria risk.",
+    "Measure blood pressure, pulse, respiratory rate and temperature at every visit.",
+    "Palpate the abdomen to assess uterine size, lie, presentation and engagement.",
+    "Listen for fetal heart sounds using a Pinard stethoscope or Doppler device."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Routine tests confirm pregnancy, estimate gestational age and detect conditions that affect mother or baby. Results guide referral, prophylaxis and timing of delivery.",
+   "b": [
+    "Confirm pregnancy with urine beta-hCG test and last menstrual period history.",
+    "Measure haemoglobin at booking and repeat if anaemia or symptoms develop.",
+    "Check blood pressure and urine protein at every antenatal contact.",
+    "Offer HIV, syphilis and hepatitis B testing with counselling at first visit.",
+    "Perform ultrasound before 24 weeks to confirm gestational age and placental position.",
+    "Use symphysis-fundal height in centimetres to estimate weeks after 24 weeks."
    ],
    "t": [
     {
-     "a": "Urine hCG test",
-     "b": "Confirms pregnancy; positive indicates gestational sac presence."
+     "a": "Urine pregnancy test",
+     "b": "Answers whether pregnancy is present; positive detects beta-hCG, negative makes pregnancy unlikely."
     },
     {
-     "a": "Transabdominal ultrasound",
-     "b": "Estimates gestational age, confirms viability, detects multiple gestation or early ectopic."
+     "a": "Haemoglobin",
+     "b": "Answers whether anaemia is present; low value indicates anaemia needing iron and folate."
+    },
+    {
+     "a": "Blood pressure",
+     "b": "Answers whether hypertension is present; repeated high readings suggest pre-eclampsia risk."
+    },
+    {
+     "a": "Urine protein",
+     "b": "Answers whether significant proteinuria is present; positive with hypertension suggests pre-eclampsia."
+    },
+    {
+     "a": "HIV, syphilis, hepatitis B tests",
+     "b": "Answers whether maternal infection is present; positive results guide treatment to prevent mother-to-child transmission."
+    },
+    {
+     "a": "Ultrasound scan",
+     "b": "Answers gestational age, fetal number, placental site and major anomalies; early scan best dates pregnancy."
     }
+   ]
+  },
+  {
+   "h": "glance",
+   "p": "Four facts every student must leave with about antenatal care.",
+   "b": [
+    "Purpose: Detect and manage risks to mother and fetus during pregnancy.",
+    "Timing: First visit in the first trimester, at least eight WHO contacts.",
+    "Key tests: Blood pressure, haemoglobin, urine protein, HIV and syphilis.",
+    "Birth plan: Made with the woman to prepare for birth and complications."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Antenatal care is not a disease, so it has no differential diagnosis. It is a planned programme of supervision, screening, prevention and management during pregnancy to optimise maternal and fetal outcomes.",
+   "b": [
+    "Distinguish routine antenatal care from emergency obstetric care for acute problems such as bleeding or severe headache.",
+    "Routine ANC differs from post-abortion care, which manages complications after pregnancy loss before viability.",
+    "ANC is separate from intrapartum care, which begins once labour starts and ends after delivery of the placenta.",
+    "It is not preconception care, which occurs before conception to optimise health before pregnancy.",
+    "ANC is not postnatal care, which starts after birth and covers the mother and newborn for six weeks."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Risk is stratified into low, moderate or high based on maternal history, obstetric history and early findings.",
+   "p": "ANC is not staged by severity. Pregnancy risk is classified as low or high based on maternal and fetal factors, which determines visit frequency and referral needs.",
    "b": [
-    "High‑risk factors: previous pre‑eclampsia, diabetes, HIV, TB, anemia, multiple gestation, maternal age <18 or >35."
+    "Low-risk pregnancy: no current medical or obstetric complication; follow routine eight-contact schedule.",
+    "High-risk pregnancy: conditions such as hypertension, diabetes, multiple gestation, previous stillbirth or severe anaemia need closer monitoring.",
+    "Referral criteria include persistent severe headache, visual disturbance, vaginal bleeding, reduced fetal movements or rupture of membranes before labour.",
+    "Gestational age is estimated from last menstrual period or early ultrasound and guides timing of visits and interventions.",
+    "Parity and gravidity are recorded at booking to identify grand multiparity and previous uterine scar as risk factors."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Complications arise from maternal medical disease, obstetric conditions, infections and socio‑environmental factors.",
+   "h": "Management, step by step",
+   "p": "Book the woman as early as possible, ideally in the first trimester, and create a written birth plan with her and her provider.",
    "b": [
-    "Maternal anemia (iron deficiency, malaria, hookworm).",
-    "Infections: HIV, syphilis, hepatitis B, urinary tract infection, malaria.",
-    "Chronic disease: hypertension, diabetes, sickle cell disease.",
-    "Obstetric: multiple pregnancy, placenta previa, cervical insufficiency."
+    "Confirm pregnancy and estimate gestational age using last menstrual period or early ultrasound where available.",
+    "Perform baseline history and examination including blood pressure, weight, urine protein and haemoglobin estimation.",
+    "Give iron and folic acid, tetanus immunisation and intermittent preventive treatment for malaria in endemic areas.",
+    "Counsel on nutrition, danger signs, facility delivery, breastfeeding and family planning after birth.",
+    "Schedule at least eight contacts: early booking, then regular visits increasing in frequency in the third trimester.",
+    "Refer high-risk women to a higher level of care and prepare for complications using the birth plan."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Most women are asymptomatic; ANC uncovers subtle signs such as hypertension, proteinuria, anemia, or abnormal fetal growth.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Commonly used antenatal medicines include iron, folic acid, tetanus toxoid and intermittent preventive treatment for malaria in endemic areas.",
    "b": [
-    "Elevated blood pressure ≥140/90 mmHg after 20 weeks suggests pre‑eclampsia.",
-    "Hemoglobin <11 g/dL indicates anemia.",
-    "Fundal height discordance >2 cm signals growth restriction or multiple gestation."
+    "Iron treats and prevents iron-deficiency anaemia by supplying iron needed for haemoglobin and fetal red-cell production.",
+    "Folic acid reduces neural tube defects by supporting DNA synthesis and rapid cell division in the developing embryo.",
+    "Tetanus toxoid stimulates protective maternal antibodies that cross the placenta and prevent neonatal tetanus.",
+    "Intermittent preventive treatment clears or suppresses placental malaria parasites, reducing maternal anaemia and low birth weight.",
+    "Monitor haemoglobin, blood pressure and urine protein; watch for gastrointestinal upset with iron and hypersensitivity after immunisation."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are chosen to screen for common maternal and fetal risks, especially in low‑resource settings.",
+   "h": "Complications and red flags",
+   "p": "Antenatal care detects problems early so mother and baby stay healthy. It uses scheduled contacts, screening tests, preventive medicines and a written birth plan.",
+   "b": [
+    "Heavy vaginal bleeding or severe abdominal pain may mean ectopic pregnancy, abruption or placenta praevia; refer urgently.",
+    "Severe headache, visual blurring, epigastric pain or swelling may indicate pre-eclampsia; check blood pressure and urine protein.",
+    "Fever with foul discharge, uterine tenderness or reduced fetal movements needs urgent assessment for infection or fetal compromise.",
+    "Ruptured membranes before labour, regular painful contractions before 37 weeks, or leaking fluid require immediate care.",
+    "A birth plan identifies the facility, transport, emergency contact and danger signs so complications are managed without delay."
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Care supports the pregnant woman, fetus, newborn and family through pregnancy, birth and the early postnatal period. It includes counselling, immunisation and management of existing disease.",
+   "b": [
+    "Pregnancy: confirm pregnancy, estimate due date from last menstrual period or early ultrasound, and screen for anaemia, syphilis and HIV.",
+    "Breastfeeding: counsel on exclusive breastfeeding for six months, good attachment and continued feeding up to two years with complementary foods.",
+    "Newborn: dry, warm, initiate breastfeeding within one hour, give eye prophylaxis and vitamin K, and assess breathing and temperature.",
+    "Children: ensure birth registration, immunisation schedule, growth monitoring and malaria prevention where endemic.",
+    "Older people: not a routine focus of antenatal care; assess any accompanying caregiver for support needs.",
+    "Kidney or liver disease: baseline assessment, specialist referral, medication review and close monitoring for worsening function.",
+    "HIV: offer testing, antiretroviral therapy, prophylaxis and counselling to reduce mother-to-child transmission."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention spans primary, secondary and tertiary measures, with vaccination, screening and community follow-up to improve outcomes.",
+   "b": [
+    "Primary: folic acid before conception, balanced diet, malaria prevention, tetanus immunisation and avoidance of tobacco and alcohol.",
+    "Secondary: regular blood pressure and urine protein checks, anaemia screening, syphilis and HIV testing, and ultrasound for fetal growth.",
+    "Tertiary: treat pre-eclampsia, anaemia, infections and preterm labour; refer for specialist care and prepare for neonatal support.",
+    "Vaccination: tetanus toxoid in pregnancy and routine infant immunisation after birth according to national schedule.",
+    "Screening: haemoglobin, urine protein, blood group, Rhesus status, syphilis, HIV and glucose testing where available.",
+    "Public health: community education, skilled birth attendance, emergency transport, birth preparedness and postnatal visits within 48 hours."
+   ],
    "t": [
     {
-     "a": "Hemoglobin/hematocrit",
-     "b": "Detects anemia; low values require iron/antimalarial therapy."
+     "a": "Eight WHO antenatal contacts",
+     "b": "First in first trimester, then at 20, 26, 30, 34, 36, 38 and 40 weeks; each contact assesses mother and fetus and updates the birth plan."
     },
     {
-     "a": "Blood group and Rh typing",
-     "b": "Identifies Rh‑negative mothers; guides anti‑D immunoglobulin administration."
-    },
-    {
-     "a": "Syphilis serology (RPR/VDRL)",
-     "b": "Screens for congenital syphilis; positive requires penicillin treatment."
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Detects maternal HIV; positive leads to ART to reduce vertical transmission."
-    },
-    {
-     "a": "Urine dipstick for protein & glucose",
-     "b": "Screens for pre‑eclampsia and gestational diabetes; abnormal results trigger further testing."
-    },
-    {
-     "a": "Ultrasound (if available)",
-     "b": "Assesses fetal viability, number, position, and growth; if unavailable, use fundal height and LMP."
+     "a": "Birth plan",
+     "b": "Names chosen facility, transport, emergency contact, danger signs and companion; reduces delay when complications arise."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Certain findings demand urgent referral to prevent maternal or fetal loss.",
-   "b": [
-    "Severe hypertension (≥160/110 mmHg) or sudden rise in BP.",
-    "Heavy vaginal bleeding or abruptio placentae signs.",
-    "Persistent severe abdominal pain with guarding.",
-    "Fetal heart rate absent on Doppler."
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Management combines preventive measures, treatment of identified conditions, and regular monitoring.",
-   "b": [
-    "Iron‑folate supplementation to prevent anemia; folic acid reduces neural‑tube defects.",
-    "Intermittent preventive treatment of malaria (IPTp) with sulfadoxine‑pyrimethamine in endemic areas.",
-    "Tetanus toxoid immunisation (2 doses) to prevent neonatal tetanus.",
-    "Antiretroviral therapy for HIV‑positive mothers to lower transmission risk.",
-    "Low‑dose aspirin for high‑risk pre‑eclampsia (if indicated)."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Scheduled visits every 4 weeks until 28 weeks, every 2 weeks to 36 weeks, then weekly until delivery; each visit repeats key screens and reinforces education.",
-   "b": [
-    "Counselling on nutrition, danger signs, birth planning, and breastfeeding.",
-    "Screen for gestational diabetes at 24‑28 weeks with oral glucose tolerance test where feasible."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Antenatal care is sometimes mistaken for post‑natal care or routine obstetric check‑ups without risk assessment.",
-   "b": [
-    "Post‑natal care focuses on mother and newborn after delivery, not on fetal monitoring.",
-    "Routine obstetric visits without systematic screening miss early detection of complications."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal or abnormal, especially in low‑resource settings.",
-   "b": [
-    "Urine dipstick protein can be false‑negative in dilute urine; confirm with 24‑hour collection if suspicion persists.",
-    "Hemoglobin may appear normal in early iron deficiency; consider ferritin if anemia risk is high."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypertension (≥160/110 mmHg) or sudden rise in blood pressure.",
-  "Heavy vaginal bleeding or signs of placental abruption.",
-  "Severe abdominal pain with guarding or fever.",
-  "Absent fetal movements for >24 hours."
+  "Vaginal bleeding",
+  "Severe headache or blurred vision",
+  "Swelling of face or hands",
+  "Fever",
+  "Reduced or absent fetal movement",
+  "Regular painful contractions before term",
+  "Leakage of fluid from the vagina"
  ],
  "faq": [
   {
-   "q": "Why is iron‑folate given to all pregnant women?",
-   "a": "Pregnancy increases iron demand and folate prevents neural‑tube defects; supplementation reduces anemia and related complications."
+   "q": "When should the first antenatal visit happen?",
+   "a": "As soon as pregnancy is suspected, ideally in the first trimester."
   },
   {
-   "q": "What is the purpose of IPTp in malaria‑endemic areas?",
-   "a": "Intermittent preventive treatment reduces maternal malaria episodes and prevents placental infection, improving birth weight and survival."
+   "q": "How many antenatal contacts does WHO recommend for an uncomplicated pregnancy?",
+   "a": "A minimum of eight contacts."
   },
   {
-   "q": "How often should antenatal visits occur?",
-   "a": "Every 4 weeks until 28 weeks, every 2 weeks to 36 weeks, then weekly until delivery."
+   "q": "What is a birth plan?",
+   "a": "A plan made by the woman and her provider to prepare for birth and possible complications."
   }
  ],
  "exam": [
-  "List five core components of routine antenatal care and explain their clinical importance.",
-  "Describe how you would screen for and manage anemia in a pregnant woman in a low‑resource setting.",
-  "Explain the risk‑based schedule for antenatal visits and how it changes for a high‑risk pregnancy."
+  "What is the purpose of antenatal care? — Planned supervision, screening, prevention and management of problems during pregnancy to optimize outcomes for mother and baby.",
+  "When should the first antenatal visit occur? — As early as possible, ideally within the first trimester.",
+  "How many antenatal contacts does WHO recommend for uncomplicated pregnancy? — A minimum of eight contacts.",
+  "What does antenatal care include? — Risk detection and management, intermittent preventive treatment for malaria, iron and folate, tetanus immunisation and counselling.",
+  "What is a birth plan? — A plan made by the woman and her provider during antenatal care to prepare for birth and complications.",
+  "Why is antenatal care important for all women? — Detects and manages risk, prevents complications, provides immunisation and supplements, and prepares the family for birth and newborn care.",
+  "What topics are commonly tested in antenatal care? — Diagnosis of pregnancy, physiological changes, abortion, preconception care, safe motherhood, birth plan, antenatal care and post-abortion care.",
+  "How is the expected date of delivery estimated? — From the last menstrual period using a standard pregnancy wheel or calculation.",
+  "What are the maternal health pillars? — Antenatal care, skilled care at birth, emergency obstetric care and postnatal care.",
+  "What should be done if a pregnant woman has vaginal bleeding? — Urgent assessment to identify causes such as placenta praevia, abruption or miscarriage.",
+  "Why is tetanus immunisation given in pregnancy? — To prevent neonatal and maternal tetanus.",
+  "What is preconception care? — Care given before pregnancy to optimise health and reduce risks to mother and baby."
+ ],
+ "mcqs": [
+  {
+   "q": "A pregnant woman attends her first antenatal visit at 10 weeks. Which schedule best matches the WHO recommendation for routine antenatal contacts in an uncomplicated pregnancy?",
+   "o": [
+    "One contact per trimester",
+    "Four contacts total",
+    "Eight contacts total",
+    "Weekly until birth",
+    "Monthly until 28 weeks then fortnightly"
+   ],
+   "a": 2,
+   "e": "WHO recommends a minimum of eight antenatal contacts for uncomplicated pregnancies. Fewer contacts do not meet the minimum schedule, and weekly or fixed monthly patterns are not the stated WHO minimum."
+  },
+  {
+   "q": "A woman at 12 weeks asks why antenatal care is important. Which is not a standard purpose of antenatal care?",
+   "o": [
+    "Detect and manage pregnancy risks",
+    "Provide iron and folate supplementation",
+    "Administer tetanus immunisation",
+    "Guarantee a normal vaginal delivery",
+    "Offer birth and complication planning"
+   ],
+   "a": 3,
+   "e": "Antenatal care aims to detect and manage problems and prepare for birth, but it cannot guarantee a specific mode of delivery. The other options are accepted components of routine antenatal care."
+  },
+  {
+   "q": "Which finding best supports a clinical diagnosis of early pregnancy in a woman with amenorrhoea?",
+   "o": [
+    "Breast tenderness",
+    "Positive urine pregnancy test",
+    "Foetal heart heard with Doppler",
+    "Quickening",
+    "Abdominal enlargement"
+   ],
+   "a": 1,
+   "e": "A positive urine pregnancy test is a standard diagnostic indicator of pregnancy. Breast tenderness and quickening are symptoms, foetal heart sounds occur later, and abdominal enlargement is non-specific."
+  },
+  {
+   "q": "A woman’s last menstrual period began on 5 April 2021. Using Naegele’s rule, what is her estimated date of delivery?",
+   "o": [
+    "5 January 2022",
+    "12 January 2022",
+    "1 January 2022",
+    "15 January 2022",
+    "5 February 2022"
+   ],
+   "a": 0,
+   "e": "Naegele’s rule adds one year, subtracts three months, and adds seven days to the first day of the last menstrual period, giving 5 January 2022. The other dates do not follow this calculation."
+  },
+  {
+   "q": "Which component is essential when making a birth plan with a pregnant woman?",
+   "o": [
+    "Choosing the baby’s name",
+    "Identifying a preferred facility and transport for birth",
+    "Prescribing labour analgesia",
+    "Scheduling elective caesarean section",
+    "Deciding fetal sex"
+   ],
+   "a": 1,
+   "e": "A birth plan prepares the woman and family for birth and possible complications, including place of birth and transport. It does not determine fetal sex, require elective caesarean, or involve naming the baby."
+  },
+  {
+   "q": "A primigravida at 20 weeks has no antenatal records. Which investigation is most appropriate at the first contact to screen for syphilis?",
+   "o": [
+    "Venereal Disease Research Laboratory test",
+    "Urinalysis",
+    "Haemoglobin estimation",
+    "Blood grouping",
+    "Ultrasound scan"
+   ],
+   "a": 0,
+   "e": "Syphilis screening in pregnancy is performed with a treponemal or non-treponemal serological test such as VDRL. Urinalysis, haemoglobin, blood grouping and ultrasound do not screen for syphilis."
+  },
+  {
+   "q": "A pregnant woman at 20 weeks asks when her first antenatal visit should ideally have occurred. Which timing is correct?",
+   "o": [
+    "Before conception",
+    "Within the first trimester",
+    "At 12 weeks exactly",
+    "At 16 weeks",
+    "At 20 weeks"
+   ],
+   "a": 1,
+   "e": "The initial antenatal visit should occur as early as possible, ideally within the first trimester. Later first visits miss early screening and preventive interventions."
+  },
+  {
+   "q": "A woman with an uncomplicated pregnancy asks how many antenatal contacts are recommended. What is the minimum number?",
+   "o": [
+    "Four",
+    "Six",
+    "Eight",
+    "Ten",
+    "Twelve"
+   ],
+   "a": 2,
+   "e": "WHO recommends a minimum of eight antenatal contacts for uncomplicated routine pregnancies. Fewer contacts reduce opportunities for screening and birth planning."
+  },
+  {
+   "q": "A woman at 28 weeks has not made a birth plan. What is the main purpose of a birth plan made during antenatal care?",
+   "o": [
+    "To choose the baby's name",
+    "To prepare for birth and complications",
+    "To replace antenatal visits",
+    "To guarantee vaginal delivery",
+    "To select the anaesthetist"
+   ],
+   "a": 1,
+   "e": "A birth plan is made by the woman and her provider to prepare for birth and for complications. It does not replace visits or guarantee a specific mode of delivery."
+  },
+  {
+   "q": "A primigravida at 12 weeks asks which interventions are given during antenatal care. Which is included?",
+   "o": [
+    "Iron and folate",
+    "Oral contraceptive pills",
+    "Routine antibiotics",
+    "Aspirin for all women",
+    "Ergometrine routinely"
+   ],
+   "a": 0,
+   "e": "Antenatal care includes iron and folate, tetanus immunisation, IPTp where indicated, and counselling. Contraceptives, routine antibiotics, aspirin for all, and routine ergometrine are not standard."
+  },
+  {
+   "q": "A woman at 36 weeks has syphilis detected on antenatal screening. What is the key reason to treat now?",
+   "o": [
+    "To treat maternal infection only",
+    "To prevent congenital syphilis in the newborn",
+    "To induce labour immediately",
+    "To avoid caesarean section",
+    "To replace postnatal care"
+   ],
+   "a": 1,
+   "e": "Antenatal detection and treatment of syphilis prevents transmission to the fetus and congenital syphilis. Treatment is not solely for maternal benefit and does not dictate delivery mode."
+  },
+  {
+   "q": "A woman at 8 weeks has vaginal bleeding and a closed cervical os. Which diagnosis fits best?",
+   "o": [
+    "Ectopic pregnancy",
+    "Complete abortion",
+    "Threatened abortion",
+    "Inevitable abortion",
+    "Septic abortion"
+   ],
+   "a": 2,
+   "e": "Vaginal bleeding before 20 weeks with a closed cervical os is a threatened abortion. Open os suggests inevitable or incomplete abortion; products passed suggest complete abortion."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "State five reasons why antenatal care is important for all women.",
+   "marks": 5,
+   "answer": "1. Detects and manages maternal and fetal risk early. 2. Provides preventive care such as iron and folate, tetanus immunisation and intermittent preventive treatment in pregnancy. 3. Confirms pregnancy and estimates the expected date of delivery. 4. Counsels on nutrition, danger signs and birth preparedness. 5. Helps the woman and provider make a birth plan and plan for complications."
+  },
+  {
+   "q": "A woman at 28 weeks has blood pressure 150/100 mmHg on two occasions four hours apart and 2+ proteinuria. Name the condition and state three key features.",
+   "marks": 5,
+   "answer": "Condition: pre-eclampsia. Features: new-onset hypertension after 20 weeks, proteinuria, and may include headache, visual disturbance or epigastric pain. Severe features include severe hypertension, symptoms, impaired liver function, renal insufficiency, low platelets or fetal growth restriction."
+  },
+  {
+   "q": "Name three components of a birth plan made during antenatal care.",
+   "marks": 5,
+   "answer": "1. Chosen place of birth and preferred birth attendant. 2. Arranged transport and funds for delivery and emergency referral. 3. Identified blood donor and decision maker in case of emergency. Other items include companion of choice, items for hospital and care of the newborn."
+  },
+  {
+   "q": "State the WHO recommended minimum number of antenatal contacts for an uncomplicated pregnancy and when the first visit should occur.",
+   "marks": 5,
+   "answer": "Minimum: eight antenatal contacts. First visit: as early as possible, ideally within the first trimester. Additional contacts are scheduled according to gestational age and individual risk."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe antenatal care in a low-resource setting, including its goals, schedule, content of visits, screening and preventive interventions, birth preparedness and common challenges.",
+   "marks": 20,
+   "answer": "**Definition and goals (4 marks)** Antenatal care is the planned supervision, screening, prevention and management of health problems during pregnancy from conception until labour begins. Its goals are to keep the mother and fetus healthy, detect and treat problems early, reduce maternal and perinatal mortality, and prepare the woman and family for birth and newborn care. **Schedule and first visit (4 marks)** The first antenatal visit should occur as early as possible, ideally within the first trimester. The World Health Organization recommends a minimum of eight antenatal contacts for uncomplicated routine pregnancies. Further visits are spaced according to gestational age and individual risk, with more frequent contact if complications arise. **Content of routine visits (5 marks)** Each visit includes history, symptom review, blood pressure, urine protein testing where available, abdominal examination for fetal growth and presentation, and fetal heart assessment after it is audible. Weight, anaemia screening, blood group and Rhesus status, syphilis and HIV testing are offered where services exist. Gestational age is confirmed using last menstrual period and ultrasound when available. **Preventive interventions and counselling (4 marks)** Care includes iron and folate supplementation, tetanus immunisation, intermittent preventive treatment in pregnancy in malaria-endemic areas, and counselling on nutrition, rest, danger signs, hygiene, breastfeeding and family planning after birth. **Birth plan and complications (3 marks)** The woman and provider make a birth plan during antenatal care. It covers place of birth, skilled attendant, transport, emergency funds, companion, blood donor and care of the newborn, and prepares for complications such as haemorrhage, hypertension, infection and obstructed labour. **Challenges in low-resource hospitals (3 marks)** Challenges include late booking, long distances, transport costs, staff shortages, limited laboratory and ultrasound services, drug stock-outs and poor referral systems. Strategies include focused antenatal care, community outreach, task sharing and strengthening emergency referral and blood transfusion services."
+  }
  ],
  "related": [
-  "Pre‑conception counseling",
-  "Gestational diabetes",
-  "Pre‑eclampsia",
-  "Maternal anemia",
-  "Malaria in pregnancy",
-  "HIV in pregnancy",
-  "Birth planning",
-  "Post‑natal care"
+  "Diagnosis of pregnancy",
+  "Physiological changes in pregnancy",
+  "Preconception care",
+  "Birth plan",
+  "Intermittent preventive treatment in pregnancy",
+  "Tetanus immunisation in pregnancy",
+  "Anaemia in pregnancy",
+  "Hypertensive disorders of pregnancy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

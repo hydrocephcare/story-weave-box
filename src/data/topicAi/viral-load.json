@@ -1,120 +1,538 @@
 {
  "medical": true,
- "subject": "Microbiology & immunology",
- "summary": "Viral load quantifies the amount of virus in blood or other fluids, guiding diagnosis, prognosis, and treatment decisions. It is essential for managing chronic infections like HIV and hepatitis B and for assessing response to therapy.",
+ "clinicalScope": "Viral load measurement in adults with HIV or chronic hepatitis B in East African hospitals",
+ "title": "Viral Load in HIV and Hepatitis B",
+ "subject": "Medicine",
+ "summary": "Viral load is the amount of virus in a person's blood, usually reported as copies per millilitre. A high load means active viral replication and greater transmission risk; an undetectable load means treatment is suppressing the virus. It guides when to start treatment, whether treatment is working, and the risk of passing the infection to others.",
  "aka": [
-  "viral quantity",
-  "viral copy number",
+  "HIV RNA level",
   "HBV DNA level",
-  "HIV RNA load"
+  "plasma viral load"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "HIV or hepatitis B virus"
+  },
+  {
+   "a": "Spread",
+   "b": "Blood, sexual contact, mother to child"
+  },
+  {
+   "a": "Key test",
+   "b": "Plasma HIV RNA or serum HBV DNA"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Antiretroviral therapy or nucleos(t)ide analogue"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Viral load measures how many viral particles are present per millilitre of specimen, usually by PCR. It reflects active replication and informs disease activity.",
+   "h": "Definition and classification",
+   "p": "Viral load is the quantity of viral genetic material in blood or other body fluids, measured as copies per millilitre. It indicates how actively the virus is replicating.",
    "b": [
-    "High load = active disease, higher transmission risk",
-    "Low/undetectable load = good treatment response"
+    "HIV viral load is plasma HIV RNA copies per millilitre; HBV viral load is serum HBV DNA copies per millilitre",
+    "A high viral load means active replication and higher transmission risk",
+    "An undetectable viral load means treatment is suppressing viral replication",
+    "Viral load is classified as high, low, suppressed or undetectable based on assay cut-offs",
+    "It is not a diagnosis by itself; it must be interpreted with CD4 count, liver enzymes and clinical status",
+    "Serial measurements show treatment response and detect resistance or adherence failure"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Viruses lack cellular structure; they replicate only inside host cells, producing progeny that can be quantified. Load varies by virus type and host immunity.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "HIV and hepatitis B are common in Kenya and East Africa, especially among young adults and people with multiple sexual partners. Both spread through blood, sexual contact and from mother to child.",
    "b": [
-    "RNA viruses (e.g., HIV) use reverse transcription",
-    "DNA viruses (e.g., HBV) replicate via reverse transcription of an RNA intermediate"
+    "HIV spreads through unprotected sex, contaminated blood, shared needles and mother-to-child transmission",
+    "Hepatitis B spreads through blood, sexual contact, unsafe injections and perinatal exposure",
+    "Risk factors include multiple partners, untreated sexually transmitted infections and health-care needle injuries",
+    "Mother-to-child transmission risk rises with high maternal viral load near delivery",
+    "In Kenya and East Africa, heterosexual transmission is the dominant pattern for both infections",
+    "Health-care workers and infants born to infected mothers are high-risk groups"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Viral replication cycles generate circulating virions that can be transmitted via blood, sexual contact, perinatal routes, or vectors, depending on the virus.",
+   "h": "Cause: the organism and its structure",
+   "p": "HIV is a retrovirus with RNA genetic material and an outer envelope. Hepatitis B is a DNA virus that replicates through an RNA intermediate and also has an envelope.",
    "b": [
-    "High load in blood → greater risk of needle‑stick or transfusion transmission",
-    "High genital load → higher sexual transmission probability"
+    "HIV is an enveloped retrovirus containing two copies of single-stranded RNA",
+    "HBV is an enveloped DNA virus with a partially double-stranded circular genome",
+    "HIV uses reverse transcriptase to convert RNA into DNA after entering a cell",
+    "HBV uses reverse transcriptase to make DNA from an RNA intermediate",
+    "Both viruses target specific human cells: HIV mainly CD4 T lymphocytes, HBV mainly hepatocytes",
+    "Viral structure determines which laboratory assay measures the load"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Viral load correlates with disease severity in chronic infections. In HIV, it predicts progression to AIDS; in hepatitis B, it predicts liver inflammation and risk of cirrhosis.",
+   "h": "Viral life cycle (replication), step by step",
+   "p": "Both viruses attach to host cells, enter, copy their genetic material and release new virus particles. Integration occurs in HIV; HBV can persist as covalently closed circular DNA in the nucleus.",
    "b": [
-    "HIV: >100,000 copies/mL = rapid CD4 decline",
-    "HBV: >20,000 IU/mL with HBeAg = high transmission risk"
+    "Attachment: HIV binds CD4 and CCR5 or CXCR4 receptors; entry inhibitors block this step",
+    "Entry: virus fuses with or enters the host cell; fusion inhibitors block this step",
+    "Genome replication: HIV reverse transcriptase makes DNA from RNA; nucleoside reverse transcriptase inhibitors block this",
+    "Integration: HIV integrase inserts viral DNA into the host chromosome; integrase inhibitors block this",
+    "HBV forms covalently closed circular DNA in the nucleus, allowing long-term persistence",
+    "Assembly and release: new viruses bud from the cell; protease inhibitors block HIV maturation"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Quantitative PCR (real‑time PCR) is the gold standard for measuring viral load. Results guide treatment initiation and monitoring.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Viral load measures virus copies per millilitre of blood or fluid. It rises during active replication and falls when immune control or treatment suppresses the virus.",
    "b": [
-    "Requires calibrated standards for each virus",
-    "Result expressed as copies/mL (HIV) or IU/mL (HBV)"
+    "Virus enters target cells and hijacks host machinery to replicate its genome.",
+    "New virions are released into blood, raising the measurable viral load.",
+    "High replication increases transmission risk and can damage infected organs.",
+    "Effective immune response or antiretroviral therapy lowers viral load.",
+    "Undetectable viral load means treatment is suppressing replication, not necessarily cure.",
+    "Resistant mutants can replicate despite therapy, causing viral load rebound."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Organs affected depend on the virus; HIV targets CD4 lymphocytes, while hepatitis B targets hepatocytes. Changes reflect direct viral injury and immune-mediated inflammation.",
+   "b": [
+    "Lymphoid tissue shows follicular hyperplasia early and depletion late in untreated HIV.",
+    "Liver in chronic hepatitis B shows portal inflammation, hepatocyte necrosis and possible fibrosis.",
+    "Kidneys may develop immune-complex deposition in some chronic viral infections.",
+    "Microscopy may reveal viral inclusions or ground-glass hepatocytes in hepatitis B.",
+    "Persistent replication can progress to cirrhosis or hepatocellular carcinoma in hepatitis B.",
+    "HIV-related immune depletion permits opportunistic infections in multiple organs."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Many patients with high viral load are asymptomatic early. Symptoms appear as immune damage accumulates or organ-specific disease develops.",
+   "b": [
+    "Acute infection may cause fever, sore throat, rash and swollen lymph nodes.",
+    "Chronic high viral load often causes fatigue and weight loss without focal signs.",
+    "HIV progression leads to opportunistic infections when CD4 falls below 200 cells per microlitre.",
+    "Hepatitis B may present with jaundice, right upper quadrant pain or abnormal liver enzymes.",
+    "Undetectable viral load on treatment is associated with fewer clinical complications.",
+    "Transmission risk is highest when viral load is high and untreated."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Focus on acquisition risk, prior testing, treatment adherence and symptoms of organ involvement. Examination looks for signs of chronic infection and its complications.",
+   "b": [
+    "Ask about unprotected sex, needle sharing, blood transfusions and maternal status.",
+    "Record previous viral load results, diagnoses and antiretroviral or antiviral use.",
+    "Check for lymphadenopathy, oral thrush, jaundice and hepatomegaly.",
+    "Assess weight, temperature and signs of opportunistic infection.",
+    "Examine skin for Kaposi-like lesions or rashes only if clinically suggested.",
+    "Document neurological symptoms such as confusion, weakness or peripheral neuropathy."
    ],
    "t": [
     {
-     "a": "Quantitative PCR for HIV RNA",
-     "b": "Is the virus actively replicating? → Detectable >20 copies/mL means active infection; undetectable suggests effective therapy."
+     "a": "Plasma HIV viral load",
+     "b": "Measures HIV RNA copies per millilitre; high means active replication, undetectable means suppression."
     },
     {
-     "a": "HBV DNA PCR",
-     "b": "How high is the viral burden? → >20,000 IU/mL with HBeAg indicates need for antiviral therapy."
+     "a": "HBV DNA viral load",
+     "b": "Quantifies hepatitis B virus DNA; guides treatment decisions and response monitoring."
     },
     {
-     "a": "If PCR unavailable",
-     "b": "What alternative informs viral activity? → Use surrogate markers (ALT, HBeAg, clinical picture) while arranging referral."
+     "a": "CD4 count",
+     "b": "Counts CD4 T cells per microlitre; below 200 indicates severe immune deficiency."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "ALT and AST indicate hepatocellular injury; interpret alongside viral load in hepatitis B."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Therapy aims to suppress viral replication, lower load to undetectable, and prevent complications. Choice of drugs depends on resistance, toxicity, and pregnancy status.",
+   "h": "Investigations and how to read them",
+   "p": "Viral load measures the number of viral RNA or DNA copies per millilitre of blood. It shows how actively a virus is replicating and whether treatment is working.",
    "b": [
-    "HIV: First‑line NNRTI‑based or INSTI‑based regimens suppress load rapidly.",
-    "HBV: Tenofovir or entecavir are preferred for high potency and low resistance."
+    "Collect blood in an EDTA or plasma tube and separate plasma promptly to avoid false results.",
+    "Repeat viral load after three months of treatment to check response.",
+    "A result below the assay lower limit is reported as undetectable, not zero.",
+    "Do not use viral load alone to diagnose acute infection; combine with antibody and antigen tests.",
+    "In low-resource settings use dried blood spots or point-of-care machines when laboratory testing is unavailable."
+   ],
+   "t": [
+    {
+     "a": "HIV plasma RNA viral load",
+     "b": "Answers how much HIV is in blood. Undetectable means treatment is suppressing the virus; a rising or high load means treatment failure or new infection."
+    },
+    {
+     "a": "HBV DNA viral load",
+     "b": "Answers how much hepatitis B virus is in blood. High DNA with raised ALT suggests active disease and may indicate need for treatment."
+    },
+    {
+     "a": "CD4 count",
+     "b": "Answers immune strength in HIV. Below 200 cells per microlitre means high risk of severe infections."
+    },
+    {
+     "a": "HBeAg and anti-HBe",
+     "b": "Answers hepatitis B infectivity. HBeAg positive usually means high viral load and high transmission risk."
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on interpreting viral load thresholds, linking them to treatment decisions, and recognizing when surrogate markers are needed.",
+   "h": "Differential diagnosis",
+   "p": "A high viral load can reflect active replication, treatment failure, poor adherence, drug resistance, or recent infection. The cause must be identified before changing treatment.",
    "b": [
-    "U=U concept applies to HIV: undetectable load = no sexual transmission.",
-    "Positive HBeAg = high HBV load → treat and consider maternal prophylaxis."
+    "Check adherence before labelling treatment failure.",
+    "Review drug interactions and possible resistance.",
+    "Assess symptoms and examine for opportunistic infection.",
+    "Check ALT, AST and fibrosis markers in hepatitis B.",
+    "Repeat viral load to confirm a single unexpected result."
+   ],
+   "t": [
+    {
+     "a": "HIV treatment failure",
+     "b": "Viral load above 1000 copies per millilitre on two occasions despite adherence suggests failing antiretroviral therapy."
+    },
+    {
+     "a": "High HBV DNA with normal ALT and no liver damage; treatment is not usually started yet.",
+     "b": "HBV immune-tolerant phase"
+    },
+    {
+     "a": "High HBV DNA with raised ALT and liver inflammation; antiviral treatment is usually indicated.",
+     "b": "HBV immune-active phase"
+    },
+    {
+     "a": "Very high HIV RNA with negative or evolving antibody tests; repeat testing confirms diagnosis.",
+     "b": "Recent HIV seroconversion"
+    },
+    {
+     "a": "Unexpected low or undetectable load in a known infected patient may reflect poor sample handling or assay issues.",
+     "b": "Laboratory or sample error"
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management depends on the virus, the patient’s immune status, and whether treatment is already being given. The goal is sustained viral suppression.",
+   "b": [
+    "Confirm the diagnosis with the correct antibody, antigen or nucleic acid test.",
+    "Measure baseline viral load, CD4 count for HIV, and liver tests for hepatitis B.",
+    "Start lifelong antiretroviral therapy for all people with HIV, regardless of CD4 count.",
+    "Start hepatitis B antiviral treatment when DNA and ALT thresholds and fibrosis criteria are met.",
+    "Check adherence at every visit and support the patient with pill counts or community follow-up.",
+    "Repeat viral load after three months and then every three to six months to confirm suppression."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antiretrovirals and hepatitis B antivirals block different steps in viral replication. Using several drugs together reduces the chance of resistance.",
+   "b": [
+    "Use at least three active agents for HIV to prevent resistance.",
+    "Hepatitis B treatment is usually long-term; do not stop suddenly.",
+    "Check renal function before and during tenofovir or entecavir.",
+    "Avoid efavirenz in the first trimester where local guidance recommends alternatives.",
+    "Review tuberculosis and other medicines for interactions at every visit."
+   ],
+   "t": [
+    {
+     "a": "Tenofovir",
+     "b": "Nucleotide reverse transcriptase inhibitor used for HIV and hepatitis B. Blocks viral DNA synthesis. Renal excretion; monitor creatinine and phosphate. Avoid with other nephrotoxic drugs. Bone density loss is an important adverse effect."
+    },
+    {
+     "a": "Lamivudine",
+     "b": "Nucleoside reverse transcriptase inhibitor used for HIV and hepatitis B. Blocks reverse transcription. Renal excretion. Resistance emerges readily if used alone. Monitor liver enzymes and blood counts."
+    },
+    {
+     "a": "Efavirenz",
+     "b": "Non-nucleoside reverse transcriptase inhibitor for HIV. Binds reverse transcriptase directly. Hepatic metabolism with a long half-life. Causes rash, dizziness, vivid dreams and psychiatric symptoms. Avoid in pregnancy in some guidelines; check interaction with rifampicin."
+    },
+    {
+     "a": "Entecavir",
+     "b": "Guanosine nucleoside analogue for hepatitis B. Inhibits HBV DNA polymerase. Renal elimination. Resistance risk is higher in prior lamivudine users. Monitor renal function and liver tests."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Viral load measures how much virus is present in blood or body fluids. A high load means active replication, greater transmission risk, and possible treatment failure.",
+   "b": [
+    "High HIV viral load means active replication and higher risk of onward transmission.",
+    "High HBV viral load raises the risk of cirrhosis and hepatocellular carcinoma.",
+    "A rising load during treatment suggests drug resistance or poor adherence.",
+    "Red flags include new fever, weight loss, jaundice, or neurological symptoms.",
+    "Undetectable load usually indicates effective viral suppression.",
+    "Persistent detectable load requires resistance testing and regimen review."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Viral load targets and risks differ by patient group. Pregnancy, breastfeeding, newborns, children, older adults, and organ disease affect interpretation and management.",
+   "b": [
+    "Pregnancy: high HBV or HIV viral load increases mother-to-child transmission risk.",
+    "Breastfeeding: maternal viral suppression lowers transmission through breast milk.",
+    "Newborns: HBV birth dose and infant prophylaxis reduce perinatal infection.",
+    "Children: age-specific viral load thresholds guide ART initiation and monitoring.",
+    "Older people: comorbidities may affect drug metabolism and viral suppression.",
+    "Kidney or liver disease: dose adjustments and closer toxicity monitoring are needed.",
+    "HIV: CD4 count below 200 cells per microlitre indicates high risk of opportunistic infection."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevention aims to stop transmission, detect infection early, and limit complications. Vaccination, screening, and treatment as prevention are central in low-resource settings.",
+   "b": [
+    "Primary prevention: HBV vaccination and safe injection practices prevent new infections.",
+    "Secondary prevention: routine viral load screening detects infection before symptoms appear.",
+    "Tertiary prevention: sustained viral suppression prevents cirrhosis, liver cancer, and AIDS.",
+    "Vaccination: HBV vaccine is given to infants and high-risk adults.",
+    "Screening: antenatal HBV and HIV testing identifies mothers needing intervention.",
+    "Public health: contact tracing, condom promotion, and blood safety reduce community spread."
+   ],
+   "t": [
+    {
+     "a": "HBV DNA viral load",
+     "b": "Quantifies hepatitis B virus copies; guides treatment decisions and response monitoring."
+    },
+    {
+     "a": "HIV plasma viral load",
+     "b": "Measures HIV RNA copies per millilitre; undetectable indicates effective ART."
+    },
+    {
+     "a": "CD4 count",
+     "b": "Counts CD4 T cells per microlitre; below 200 indicates high risk of opportunistic infection."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Acute HIV seroconversion with flu‑like illness and rapidly rising load",
-  "HBV flare with ALT >10× ULN and viral load >10⁶ IU/mL",
-  "Severe immunosuppression (CD4 <200) despite ART"
+  "Fever with new confusion",
+  "Severe headache with stiff neck",
+  "Shortness of breath at rest",
+  "Chest pain",
+  "Persistent vomiting",
+  "New jaundice",
+  "Abdominal swelling"
  ],
  "faq": [
   {
-   "q": "Why is viral load more useful than antibody tests?",
-   "a": "It measures current replication, not past exposure, guiding treatment and infection control."
+   "q": "What is viral load?",
+   "a": "The amount of virus measured in blood or other body fluids."
   },
   {
-   "q": "Can a patient have a high viral load but no symptoms?",
-   "a": "Yes; many chronic infections are asymptomatic until organ damage accumulates."
+   "q": "Why measure viral load?",
+   "a": "To guide diagnosis, prognosis, treatment decisions and response to therapy."
   },
   {
-   "q": "What does an ‘undetectable’ result mean?",
-   "a": "The assay cannot detect virus above its limit; clinically it indicates effective suppression."
+   "q": "What does an undetectable viral load mean?",
+   "a": "Treatment is suppressing viral replication; transmission risk is very low."
   }
  ],
  "exam": [
-  "Explain how viral load guides initiation of antiretroviral therapy in HIV.",
-  "Interpret an HBV DNA result of 50,000 IU/mL with positive HBeAg in a pregnant woman.",
-  "List two alternative strategies when quantitative PCR is unavailable."
+  "What does a high HIV viral load indicate? — Active viral replication and higher transmission risk; assess ART adherence and consider regimen change.",
+  "What does an undetectable HIV viral load mean? — Viral suppression on ART; very low transmission risk; continue current therapy.",
+  "When is HBV treatment considered? — Based on ALT, AST, HBeAg, HBV DNA level and fibrosis assessment.",
+  "What does HBeAg positivity suggest? — High HBV viral load and high transmission risk without prevention.",
+  "How does maternal ART reduce mother-to-child HIV transmission? — Lifelong suppressive ART plus infant prophylaxis lowers transmission to under 2%.",
+  "When is caesarean section used in HBV? — For obstetric reasons or high viral load near delivery.",
+  "Why combine CD4 count with HIV viral load? — CD4 shows immune competence; viral load shows treatment efficacy.",
+  "What CD4 level marks high risk for opportunistic infections? — CD4 below 200 cells per microlitre.",
+  "How do RNA and DNA viruses differ in replication? — RNA viruses such as HIV use reverse transcription; DNA viruses such as HBV replicate through an RNA intermediate.",
+  "What sample is used for plasma HIV viral load? — Blood plasma to measure viral replication and ART efficacy.",
+  "What does rising viral load on treatment suggest? — Possible treatment failure; check adherence and review regimen.",
+  "Why avoid blending HIV and HBV viral load interpretation? — They are distinct viruses with different markers, thresholds and management."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with chronic hepatitis B has a positive HBeAg. What does this indicate about viral load and transmission risk?",
+   "o": [
+    "Low viral load and low transmission risk",
+    "High viral load and high transmission risk",
+    "Viral load cannot be inferred from HBeAg",
+    "Transmission risk is zero if HBeAg is positive",
+    "HBeAg positivity means the patient is cured"
+   ],
+   "a": 1,
+   "e": "Positive HBeAg indicates high HBV viral replication and high transmission risk without prevention. HBeAg does not indicate cure, and transmission risk is not zero."
+  },
+  {
+   "q": "Which test measures the amount of hepatitis B virus in blood and guides the decision to start treatment?",
+   "o": [
+    "HBsAg",
+    "HBeAg",
+    "HBV DNA viral load",
+    "Anti-HBc",
+    "Liver ultrasound"
+   ],
+   "a": 2,
+   "e": "HBV DNA viral load quantifies hepatitis B virus in blood and is a key factor in treatment decisions. HBsAg and HBeAg are markers, not viral load measures."
+  },
+  {
+   "q": "A patient on lifelong antiretroviral therapy has suppressed maternal HIV viral load and the infant receives prophylaxis. What is the approximate effect on mother-to-child transmission?",
+   "o": [
+    "Transmission is eliminated completely",
+    "Transmission is reduced to under 2%",
+    "Transmission increases to above 70%",
+    "Transmission is unaffected by maternal therapy",
+    "Transmission depends only on mode of delivery"
+   ],
+   "a": 1,
+   "e": "Maternal ART with viral suppression plus infant prophylaxis reduces transmission to under 2%. It does not eliminate risk entirely, and mode of delivery is not the only factor."
+  },
+  {
+   "q": "In a person living with HIV, which finding indicates high risk for opportunistic infections?",
+   "o": [
+    "CD4 count below 200 cells per microlitre",
+    "Undetectable HIV viral load",
+    "High CD4 count",
+    "Normal haemoglobin",
+    "Positive HBsAg"
+   ],
+   "a": 0,
+   "e": "CD4 below 200 cells per microlitre indicates severe immune suppression and high opportunistic infection risk. Undetectable viral load reflects treatment success, not high risk."
+  },
+  {
+   "q": "What does a high plasma HIV viral load during ART indicate?",
+   "o": [
+    "Treatment success and viral suppression",
+    "Possible treatment failure or poor adherence",
+    "Cure of HIV infection",
+    "No need for further ART",
+    "Lower transmission risk than undetectable load"
+   ],
+   "a": 1,
+   "e": "High HIV viral load on ART suggests treatment failure, resistance, or poor adherence. Undetectable viral load indicates suppression and lower transmission risk."
+  },
+  {
+   "q": "Which statement best describes the clinical use of viral load in chronic hepatitis B or HIV?",
+   "o": [
+    "It measures liver enzymes only",
+    "It quantifies virus in blood and guides diagnosis, prognosis and treatment response",
+    "It replaces CD4 count in all patients",
+    "It is useful only before treatment starts",
+    "It is the same as antigen testing"
+   ],
+   "a": 1,
+   "e": "Viral load quantifies virus in blood or fluids and guides diagnosis, prognosis and treatment response in HIV and hepatitis B. It does not replace CD4 count or equal antigen testing."
+  },
+  {
+   "q": "A patient with chronic hepatitis B has ALT 80 U/L, HBeAg positive, HBV DNA 20 million IU/mL, and no cirrhosis. What is the next step in management?",
+   "o": [
+    "Observe with repeat ALT in six months",
+    "Start lifelong antiviral therapy",
+    "Perform liver biopsy before any decision",
+    "Refer for immediate liver transplantation",
+    "Give a single course of interferon and stop"
+   ],
+   "a": 1,
+   "e": "Elevated ALT with high HBV DNA indicates active viral replication and treatment is indicated. Observation delays treatment of active disease. Biopsy is not required before starting therapy when non-invasive criteria support treatment. Transplantation is reserved for decompensated cirrhosis or hepatocellular carcinoma. Interferon is not given as a single course and stopped."
+  },
+  {
+   "q": "A pregnant woman with HIV has a viral load of 1000 copies/mL at 36 weeks. She is on lifelong antiretroviral therapy. What is the best approach to delivery?",
+   "o": [
+    "Elective caesarean section for all HIV-positive women",
+    "Vaginal delivery unless obstetric indications or high viral load near delivery",
+    "Delay delivery until viral load is undetectable",
+    "Caesarean section only if CD4 is below 200 cells per microlitre",
+    "Avoid delivery and continue antenatal observation indefinitely"
+   ],
+   "a": 1,
+   "e": "Caesarean section is reserved for obstetric reasons or high viral load near delivery; sustained suppression lowers transmission risk. Delivery should not be delayed solely for virological suppression. CD4 count does not determine mode of delivery. Pregnancy cannot be observed indefinitely."
+  },
+  {
+   "q": "A patient on antiretroviral therapy has a plasma HIV viral load that is no longer undetectable after previous suppression. What does this most likely indicate?",
+   "o": [
+    "Laboratory error only",
+    "Treatment failure requiring adherence review and resistance testing",
+    "Natural clearance of HIV",
+    "Improved immune competence",
+    "Need to stop all antiretrovirals immediately"
+   ],
+   "a": 1,
+   "e": "Loss of virological suppression suggests treatment failure, often from poor adherence or resistance, requiring review and resistance testing. HIV is not naturally cleared. A detectable load does not indicate improved immunity. Antiretrovirals should not be stopped without specialist review."
+  },
+  {
+   "q": "A patient with chronic hepatitis B has HBV DNA 80 million IU/mL and HBeAg positive. What does this combination imply about transmission risk without prevention?",
+   "o": [
+    "Negligible risk",
+    "High risk, above 70%",
+    "Risk only through blood transfusion",
+    "Risk only if ALT is elevated",
+    "No risk if the patient feels well"
+   ],
+   "a": 1,
+   "e": "HBeAg positivity with high HBV DNA indicates high viral replication and transmission risk above 70% without prevention. Transmission is not limited to transfusion, does not require ALT elevation, and can occur even when the patient feels well."
+  },
+  {
+   "q": "A child born to a mother with high hepatitis B viral load near delivery receives appropriate prophylaxis. What is the expected effect of maternal lifelong suppressive therapy plus infant prophylaxis?",
+   "o": [
+    "Transmission risk above 70%",
+    "Transmission risk reduced to under 2%",
+    "No effect on transmission",
+    "Transmission only if breastfeeding",
+    "Transmission prevented only by caesarean section"
+   ],
+   "a": 1,
+   "e": "Lifelong maternal antiretroviral therapy that suppresses viral load, with infant prophylaxis, reduces transmission to under 2%. Without prevention, risk is above 70%. Breastfeeding is not the sole route, and caesarean section is not the only preventive measure."
+  },
+  {
+   "q": "A patient with HIV has CD4 count 150 cells per microlitre and detectable viral load. What is the clinical significance of the CD4 count?",
+   "o": [
+    "Normal immune function",
+    "High risk for opportunistic infections",
+    "Indicates hepatitis B co-infection only",
+    "Requires immediate surgical intervention",
+    "Excludes need for antiretroviral therapy"
+   ],
+   "a": 1,
+   "e": "CD4 below 200 cells per microlitre indicates severe immune compromise and high risk for opportunistic infections. It does not indicate hepatitis B co-infection, require surgery, or exclude antiretroviral therapy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define viral load and state its main clinical use in HIV and hepatitis B.",
+   "marks": 5,
+   "answer": "Viral load is the quantity of viral RNA or DNA copies per millilitre of blood or other body fluid. It measures viral replication, guides the decision to start treatment, assesses response to antiretroviral or antiviral therapy, and estimates transmission risk. A high load indicates active replication; an undetectable load indicates effective suppression."
+  },
+  {
+   "q": "List three factors that increase the risk of mother-to-child transmission of hepatitis B.",
+   "marks": 5,
+   "answer": "Positive maternal HBeAg, high maternal HBV DNA viral load near delivery, and absence of infant prophylaxis. Maternal HIV coinfection with unsuppressed viral load also increases risk. Caesarean section is reserved for obstetric indications or high viral load near delivery."
+  },
+  {
+   "q": "State the CD4 count threshold that indicates high risk for opportunistic infections in HIV.",
+   "marks": 5,
+   "answer": "A CD4 count below 200 cells per microlitre indicates high risk for opportunistic pathogens. Viral load should be interpreted together with CD4 count to assess immune competence and treatment response."
+  },
+  {
+   "q": "Explain why an undetectable HIV viral load matters for transmission risk.",
+   "marks": 5,
+   "answer": "An undetectable viral load means effective antiretroviral suppression of viral replication. Lifelong maternal antiretroviral therapy that suppresses viral load, with infant prophylaxis, reduces transmission to under 2 percent. Sustained suppression markedly lowers the chance of sexual and vertical transmission."
+  },
+  {
+   "q": "Describe how hepatitis B virus replicates and why this matters for viral load measurement.",
+   "marks": 5,
+   "answer": "Hepatitis B is a DNA virus that replicates through an RNA intermediate using reverse transcription. Viral load measures HBV DNA copies in plasma. The result, together with ALT, AST, HBeAg status and fibrosis assessment, guides treatment decisions and prognosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss viral load in HIV and hepatitis B: causes of a high load, mechanism of measurement, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes of a high viral load (5 marks)** A high viral load results from active viral replication. In HIV this occurs with untreated infection, poor adherence to antiretroviral therapy, drug resistance, or recent seroconversion. In hepatitis B it occurs in acute infection, immune-tolerant chronic infection, HBeAg-positive chronic hepatitis, immune escape, or inadequate antiviral therapy. Coinfection and immunosuppression can also raise the load. **Mechanism of measurement (5 marks)** Viral load quantifies viral genetic material in blood or other fluids. HIV assays measure RNA using reverse transcription polymerase chain reaction. Hepatitis B assays measure DNA, noting that the virus replicates through an RNA intermediate. Results are reported as copies per millilitre or international units per millilitre. An undetectable result means the assay found no virus above its lower limit of detection. **Clinical features (5 marks)** A high viral load itself causes no specific physical sign. In HIV it is associated with progressive CD4 decline and, when advanced, weight loss, chronic diarrhoea, oral candidiasis and recurrent infections. In hepatitis B a high load may accompany fatigue, right upper quadrant discomfort, anorexia and jaundice during active hepatitis, but many patients are asymptomatic. **Investigations (5 marks)** Key tests are plasma HIV RNA or HBV DNA viral load, CD4 count in HIV, ALT and AST, HBeAg and anti-HBe, hepatitis B surface antigen and antibody, and fibrosis assessment by ultrasound, transient elastography or biopsy. Testing should be repeated at baseline, after treatment starts, and at regular intervals to confirm suppression or detect failure. **Management (10 marks)** Management aims to suppress viral load to undetectable levels. In HIV this means lifelong combination antiretroviral therapy with adherence support and resistance testing if the load rises. In hepatitis B, treatment indications use ALT, AST, HBeAg status, viral load and fibrosis stage; selected patients receive long-term antiviral therapy. For pregnant women, lifelong maternal antiretroviral therapy that suppresses viral load, with infant prophylaxis, reduces transmission to under 2 percent. Caesarean section is reserved for obstetric reasons or a high viral load near delivery. **Complications (5 marks)** Unsuppressed HIV viral load leads to progressive immunodeficiency, opportunistic infections, malignancies and death. Persistent high HBV DNA increases the risk of cirrhosis, liver failure and hepatocellular carcinoma. A high maternal load raises vertical transmission risk; positive HBeAg indicates high viral load and a transmission chance above 70 percent without prevention."
+  }
  ],
  "related": [
-  "HIV infection",
-  "Hepatitis B virus",
+  "Hepatitis B",
   "Antiretroviral therapy",
-  "Liver fibrosis assessment",
+  "Mother-to-child transmission",
   "CD4 count",
-  "PCR technology",
-  "Maternal‑fetal transmission"
+  "HBeAg",
+  "HBV DNA",
+  "Liver fibrosis"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,165 +1,491 @@
 {
  "medical": true,
- "title": "Germ Cell Tumours",
+ "clinicalScope": "Germ cell tumours arising from totipotent gonadal cells in adolescents and adults, including testicular and ovarian presentations.",
+ "title": "Germ Cell Tumours Pathology",
  "subject": "Pathology",
- "summary": "Germ cell tumours are neoplasms arising from totipotent cells of the gonads or extragonadal sites. They present with a painless testicular mass in young men or ovarian masses in women, and are classified as seminoma or non‑seminomatous types with distinct markers and management.",
+ "summary": "Germ cell tumours are cancers that start from cells that can form many tissue types, usually in the ovaries or testes. They often appear as a painless lump in a young man or an ovarian mass in a woman, and are divided into seminoma and non-seminomatous types.",
  "aka": [
-  "Testicular cancer",
+  "Gonadal germ cell neoplasm",
+  "Testicular germ cell tumour",
   "Ovarian germ cell tumour"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Totipotent primordial germ cells of the gonad."
+  },
+  {
+   "a": "Red flag",
+   "b": "Painless testicular lump in a young man."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Histology plus AFP, beta-hCG and LDH markers."
+  },
+  {
+   "a": "Treatment",
+   "b": "Surgery followed by chemotherapy or radiotherapy by subtype."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Germ cell tumours (GCTs) are malignant or benign neoplasms derived from embryonic germ cells. In low‑resource settings, diagnosis relies on clinical exam and basic tumour markers.",
+   "h": "Definition and classification",
+   "p": "Germ cell tumours are neoplasms arising from totipotent primordial germ cells in the gonads or extragonadal sites. More than 95% of testicular germ cell tumours are seminoma or non-seminomatous germ cell tumours.",
    "b": [
-    "Seminoma and non‑seminomatous germ cell tumours (NSGCT) comprise >95% of testicular GCTs.",
-    "In females, dysgerminoma, yolk‑sac tumour, embryonal carcinoma, choriocarcinoma and mature/immature teratoma are the main types."
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Use the TNM system (AJCC) for testicular GCTs and the FIGO system for ovarian GCTs. Staging guides treatment intensity.",
-   "b": [
-    "Testicular: T1‑T4 (size, invasion), N0‑N1 (retroperitoneal nodes), M0‑M1 (distant spread).",
-    "Ovarian: Stage I (confined), II (pelvic spread), III (peritoneal/lymph node), IV (distant)."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Most GCTs are sporadic; risk factors are environmental and congenital.",
-   "b": [
-    "Undescended testis (cryptorchidism) – highest risk, especially if orchidopexy performed after puberty.",
-    "Family history of testicular cancer.",
-    "Prior GCT (contralateral).",
-    "In low‑resource areas, HIV‑related immunosuppression may increase incidence."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation varies by sex and tumour type, but a painless, hard mass is classic.",
-   "b": [
-    "Young man (15‑35 y): unilateral, firm, non‑tender testicular lump; may have a hydrocele.",
-    "Woman (10‑30 y): abdominal or pelvic mass, often with abdominal pain or menstrual irregularities.",
-    "Systemic symptoms (weight loss, night sweats) suggest metastatic disease."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Prioritise bedside and low‑cost tests; use imaging and markers when available.",
+    "Seminoma: uniform cells resembling primordial germ cells, often with lymphocytic infiltrate.",
+    "Non-seminomatous germ cell tumour: mixed embryonal carcinoma, yolk sac tumour, choriocarcinoma and teratoma.",
+    "Dysgerminoma is the ovarian counterpart of seminoma.",
+    "Mature cystic teratoma contains differentiated tissues such as hair, fat, teeth or bone.",
+    "Immature teratoma contains immature neuroectodermal tissue and behaves aggressively.",
+    "Spermatocytic tumour occurs in older men and rarely metastasises."
+   ],
    "t": [
     {
-     "a": "Scrotal ultrasound",
-     "b": "Is the mass intra‑testicular and solid? → Confirms tumour vs. hydrocele/epididymitis; solid hypoechoic lesion supports GCT."
-    },
-    {
-     "a": "Serum tumour markers (AFP, β‑hCG, LDH)",
-     "b": "Which histologic subtype is likely? → Elevated AFP → non‑seminomatous; β‑hCG ↑ in choriocarcinoma or seminoma; LDH reflects tumour bulk."
-    },
-    {
-     "a": "CT abdomen/pelvis (if available)",
-     "b": "Is there retro‑peritoneal or distant spread? → Guides staging; if unavailable, rely on clinical exam and plain X‑ray for lung mets."
-    },
-    {
-     "a": "Fine‑needle aspiration/biopsy of metastatic node (when surgery not feasible)",
-     "b": "What is the histology? → Confirms NSGCT components; essential before chemotherapy if markers are ambiguous."
-    },
-    {
-     "a": "If imaging unavailable",
-     "b": "What to do? → Use clinical staging (size, palpable nodes) and tumour markers; refer for imaging when possible."
+     "a": "Histopathology",
+     "b": "Confirms subtype and distinguishes seminoma from non-seminomatous tumour."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that demand urgent referral or intervention.",
+   "h": "Epidemiology and risk factors",
+   "p": "Germ cell tumours most often affect young men for testicular disease and adolescents or young women for ovarian disease. Exact incidence figures for Kenya and East Africa are not stated here because reliable population-based data are not available.",
    "b": [
-    "Rapid increase in mass size.",
-    "Acute scrotal pain → possible torsion or haemorrhage.",
-    "Dyspnea or cough → pulmonary metastases.",
-    "Neurological deficits → brain mets."
+    "Testicular germ cell tumours peak between ages 15 and 35 years.",
+    "Ovarian germ cell tumours are more common in adolescents and young adults than epithelial ovarian cancer.",
+    "Undescended testis increases risk of germ cell tumour in the affected testis.",
+    "Family history in a brother or father raises personal risk.",
+    "Intersex conditions with gonadal dysgenesis increase germ cell tumour risk.",
+    "Mature cystic teratoma can occur at any reproductive age and may torsion."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment combines surgery, chemotherapy and surveillance, adapted to resources.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "The tumour comes from a primordial germ cell that fails to mature normally. Germ cell neoplasia in situ is the recognised precursor for most post-pubertal testicular germ cell tumours.",
    "b": [
-    "Radical inguinal orchiectomy – first step for all testicular GCTs; avoids scrotal violation.",
-    "Seminoma stage I: surveillance or single‑agent carboplatin if follow‑up unreliable.",
-    "NSGCT stage I: surveillance or BEP (bleomycin, etoposide, cisplatin) for high‑risk; avoid bleomycin in pulmonary disease.",
-    "Advanced disease: 3‑cycles BEP is standard; if bleomycin contraindicated, use EP (etoposide, cisplatin).",
-    "Ovarian GCTs: fertility‑sparing unilateral salpingo‑oophorectomy for early stage; platinum‑based chemotherapy for advanced disease."
+    "Germ cell neoplasia in situ: malignant germ cells confined to the seminiferous tubule basement membrane.",
+    "Intratubular germ cell neoplasia is an older name for the same lesion.",
+    "Dysgerminoma may arise from gonadoblastoma in a dysgenetic gonad.",
+    "Yolk sac tumour expresses AFP and recapitulates early yolk sac endoderm.",
+    "Choriocarcinoma produces beta-hCG and shows cytotrophoblast and syncytiotrophoblast.",
+    "Teratoma contains derivatives from more than one germ layer."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term monitoring prevents relapse and manages late effects.",
+   "h": "Molecular pathogenesis",
+   "p": "Germ cell tumours arise through genetic and epigenetic changes in primordial germ cells. Isochromosome 12p is the characteristic genetic change in most post-pubertal testicular germ cell tumours.",
    "b": [
-    "Serum AFP, β‑hCG and LDH every 3 months for 2 years, then every 6 months to 5 years.",
-    "Physical exam of contralateral testis at each visit.",
-    "Educate patients on self‑exam; early detection reduces mortality.",
-    "Counsel on fertility preservation before chemotherapy."
+    "Isochromosome 12p leads to increased copies of genes on the short arm of chromosome 12.",
+    "KIT or KRAS mutations are common in seminoma.",
+    "TP53 mutations are more frequent in non-seminomatous germ cell tumours.",
+    "OCT3/4 is a marker of pluripotent germ cells and seminoma.",
+    "PLAP is often positive in seminoma and dysgerminoma.",
+    "AFP and beta-hCG are secreted by non-seminomatous components and guide monitoring."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Differential diagnoses that mimic GCTs.",
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Germ cell tumours arise from totipotent gonadal cells and may occur in testes or ovaries. They are divided into seminoma and non‑seminomatous types.",
    "b": [
-    "Epididymitis – painful, inflamed, often with fever.",
-    "Hydrocele – transilluminates, fluctuant.",
-    "Leydig cell tumour – may produce hormones, often smaller.",
-    "Ovarian epithelial carcinoma – older age, solid‑cystic mass with papillary projections."
+    "Testicular seminoma appears as a homogeneous, pale, lobulated mass; histology shows sheets of uniform cells with clear cytoplasm and central fibrous septa.",
+    "Non‑seminomatous tumours show mixed elements; yolk‑sac tumour contains Schiller‑Duval bodies, embryonal carcinoma shows pleomorphic cells, choriocarcinoma has syncytiotrophoblasts and cytotrophoblasts.",
+    "Mature cystic teratoma (dermoid) contains hair, sebaceous material, teeth or bone; microscopically shows differentiated ectodermal, mesodermal and endodermal tissues.",
+    "Extragonadal germ cell tumours may arise in mediastinum or sacrococcygeal region; grossly present as solid or cystic masses, microscopically similar to gonadal counterparts.",
+    "All germ cell tumours may contain areas of necrosis or hemorrhage, especially after rapid growth."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
+   "h": "Clinical features: local, spread and general",
+   "p": "Patients present with a painless, firm testicular or ovarian mass; systemic signs appear after metastatic spread.",
    "b": [
-    "Normal AFP does not exclude NSGCT (e.g., pure seminoma).",
-    "β‑hCG can be mildly raised in seminoma; high levels (>5,000 IU/L) favour choriocarcinoma.",
-    "LDH is non‑specific; elevation may reflect haemolysis."
+    "Young men (15‑35 y) notice a unilateral, non‑tender testicular lump; size often exceeds 2 cm before detection.",
+    "Women present with an adnexal mass causing abdominal distension or pain; may be associated with menstrual irregularities.",
+    "Local invasion can cause scrotal skin tethering or hydrocele; ovarian tumours may cause bowel obstruction from mass effect.",
+    "Lymphatic spread to retroperitoneal nodes produces back pain or flank fullness.",
+    "Elevated serum markers (AFP, β‑hCG, LDH) correlate with tumour type and burden; high levels suggest non‑seminomatous disease."
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Germ cell tumours disseminate by contiguous growth, lymphatic channels, and hematogenous routes, following predictable patterns.",
+   "b": [
+    "Direct extension from testis infiltrates epididymis, spermatic cord, and scrotal skin; ovarian tumours invade uterus, fallopian tube, and peritoneum.",
+    "Lymphatic drainage follows the testicular vessels to para‑aortic nodes; ovarian drainage follows the infundibulopelvic ligament to para‑aortic and pelvic nodes.",
+    "Blood‑borne spread frequently seeds lungs, liver, and brain; choriocarcinoma especially prone to pulmonary hemorrhagic metastases.",
+    "Retroperitoneal nodal enlargement may cause ureteric obstruction and hydronephrosis.",
+    "Bone metastases are uncommon but may occur in advanced non‑seminomatous disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and tumour markers confirm diagnosis, stage disease and guide therapy. Interpretation follows standard algorithms.",
+   "b": [
+    "Scrotal ultrasound shows a hypoechoic, homogeneous mass for seminoma; heterogeneous echotexture with cystic areas suggests non‑seminomatous tumour.",
+    "Pelvic ultrasound or CT identifies ovarian mass characteristics; solid components with high vascularity raise suspicion for germ cell tumour.",
+    "CT of abdomen and pelvis evaluates retroperitoneal nodes; nodes larger than 1 cm in short axis are considered metastatic.",
+    "Chest X‑ray or CT screens for pulmonary metastases; multiple nodules indicate hematogenous spread.",
+    "Serum AFP elevation points to yolk‑sac tumour or embryonal carcinoma; β‑hCG rise suggests choriocarcinoma or seminoma with syncytiotrophoblasts.",
+    "LDH correlates with tumour bulk and is useful for monitoring response."
+   ],
+   "t": [
+    {
+     "a": "Scrotal ultrasound",
+     "b": "Answers whether a testicular mass is solid and its echogenicity; homogeneous hypoechoic pattern supports seminoma, heterogeneous pattern suggests non‑seminomatous tumour."
+    },
+    {
+     "a": "Serum tumour markers (AFP, β‑hCG, LDH)",
+     "b": "Answers tumour type and burden; AFP positive indicates yolk‑sac or embryonal carcinoma, β‑hCG positive indicates choriocarcinoma or seminoma, LDH reflects overall tumour mass."
+    },
+    {
+     "a": "CT abdomen/pelvis",
+     "b": "Answers extent of lymphatic spread; enlarged para‑aortic nodes >1 cm indicate metastatic disease requiring systemic therapy."
+    },
+    {
+     "a": "Chest imaging",
+     "b": "Answers presence of hematogenous metastases; multiple pulmonary nodules confirm blood‑borne spread, influencing stage and prognosis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A painless testicular lump in a young man is a germ cell tumour until proved otherwise. Ovarian masses may be epithelial, sex-cord stromal or germ-cell in origin.",
+   "b": [
+    "Testicular torsion: sudden severe pain, absent cremasteric reflex, high-riding testis.",
+    "Epididymo-orchitis: painful swelling with fever and urinary symptoms.",
+    "Hydrocele: painless scrotal swelling that transilluminates.",
+    "Spermatocele: painless cystic swelling above and behind testis.",
+    "Inguinal hernia: reducible groin swelling with cough impulse.",
+    "Ovarian mature cystic teratoma: contains hair, fat, teeth or bone and may torsion."
+   ],
+   "t": [
+    {
+     "a": "Testicular ultrasound",
+     "b": "Confirms solid intratesticular mass and excludes torsion or hydrocele."
+    }
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "Testicular germ cell tumours use the TNM system with serum tumour markers AFP, beta-hCG and LDH. Stage defines spread and guides surgery, radiotherapy or drugs.",
+   "b": [
+    "Stage I: tumour confined to testis.",
+    "Stage II: regional lymph node spread.",
+    "Stage III: distant metastases.",
+    "Seminoma: radiosensitive, often treated with radiotherapy.",
+    "NSGCT: less radiosensitive, usually needs combination chemotherapy.",
+    "Marker elevation after orchidectomy indicates residual disease."
+   ],
+   "t": [
+    {
+     "a": "Serum AFP, beta-hCG, LDH",
+     "b": "Raised markers support diagnosis, stage disease and monitor treatment response."
+    }
+   ]
+  },
+  {
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Radical inguinal orchidectomy is the first treatment for a confirmed testicular tumour. Further treatment depends on histology, stage and marker results.",
+   "b": [
+    "Stage I seminoma: surveillance, radiotherapy or single-agent carboplatin.",
+    "Stage I NSGCT: surveillance, retroperitoneal lymph node dissection or chemotherapy.",
+    "Stage II-III: platinum-based combination chemotherapy after orchidectomy.",
+    "Dysgerminoma: surgery plus radiotherapy or chemotherapy if advanced.",
+    "Mature cystic teratoma: surgical removal; chemotherapy is not effective.",
+    "Follow-up: regular examination, imaging and tumour markers for relapse."
+   ]
+  },
+  {
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Cisplatin damages DNA by cross-linking and is nephrotoxic and ototoxic. Etoposide inhibits topoisomerase II and causes myelosuppression.",
+   "b": [
+    "Cisplatin: given with hydration to protect kidneys; monitor renal function and hearing.",
+    "Etoposide: myelosuppression is the main toxicity; monitor blood counts.",
+    "Bleomycin: causes lung fibrosis; avoid high oxygen and monitor lung function.",
+    "Ifosfamide: can injure bladder and brain; mesna protects the bladder.",
+    "Carboplatin: less nephrotoxic than cisplatin but still causes myelosuppression.",
+    "Drug interactions and cumulative toxicity guide repeat treatment cycles."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Germ cell tumours can spread through blood and lymph to distant organs. Rapid growth may cause bleeding, organ blockage, or hormone-related emergencies.",
+   "b": [
+    "Retroperitoneal lymph node spread can compress the ureter and cause kidney swelling or failure.",
+    "Lung metastases may cause cough, breathlessness, or coughing up blood.",
+    "Brain metastases can cause headache, seizures, or focal weakness.",
+    "Choriocarcinoma can cause severe bleeding from the lung or other sites.",
+    "High tumour burden may cause fatigue, weight loss, and anaemia.",
+    "Testicular torsion can present with sudden severe pain and requires urgent surgery."
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "Shows lung masses or nodules; helps stage disease and plan treatment."
+    },
+    {
+     "a": "CT abdomen and pelvis",
+     "b": "Detects retroperitoneal lymph node enlargement and liver spread."
+    },
+    {
+     "a": "AFP and beta-hCG",
+     "b": "Rising markers after treatment suggest persistent or recurrent tumour."
+    }
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "There is no routine screening for germ cell tumours in the general population. Follow-up after treatment uses clinical review, imaging, and tumour markers to detect recurrence early.",
+   "b": [
+    "Examine the remaining testis regularly for new lumps or swelling.",
+    "Check AFP, beta-hCG, and LDH at set intervals after treatment.",
+    "Use chest X-ray and CT scans to monitor for relapse in the lungs or abdomen.",
+    "Most early-stage germ cell tumours have a high cure rate with surgery and chemotherapy.",
+    "Late relapse can occur, so long-term follow-up is important.",
+    "Fertility may be affected; discuss sperm banking before chemotherapy when possible."
+   ],
+   "t": [
+    {
+     "a": "Tumour markers",
+     "b": "AFP and beta-hCG track treatment response; rising levels indicate recurrence."
+    },
+    {
+     "a": "CT scan",
+     "b": "Detects metastatic disease in lymph nodes, lungs, liver, or brain."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden testicular pain or swelling",
-  "Rapid tumour growth",
-  "Respiratory distress suggesting lung metastasis",
-  "Neurological signs indicating brain involvement"
+  "Painless hard testicular lump",
+  "Rapidly enlarging ovarian mass",
+  "Abdominal pain with vomiting",
+  "Vaginal bleeding after menopause",
+  "Breast swelling or nipple discharge in a man",
+  "Back pain with leg weakness",
+  "Coughing blood or severe shortness of breath"
  ],
  "faq": [
   {
-   "q": "Why is an inguinal approach required for orchiectomy?",
-   "a": "It prevents tumour seeding in the scrotal skin and preserves lymphatic drainage patterns for accurate staging."
+   "q": "What is a germ cell tumour?",
+   "a": "A tumour arising from totipotent cells of the gonad or extragonadal sites, such as seminoma, dysgerminoma, yolk-sac tumour or teratoma."
   },
   {
-   "q": "Can a testicular tumour be benign?",
-   "a": "Most solid testicular tumours are malignant; benign lesions (e.g., Leydig cell tumour) are rare and diagnosed histologically."
+   "q": "Which markers are used?",
+   "a": "AFP, beta-hCG and LDH may be considered; CA-125 is nonspecific, especially before menopause."
   },
   {
-   "q": "What is the role of tumour markers after treatment?",
-   "a": "Serial AFP, β‑hCG and LDH detect early relapse before imaging shows disease."
+   "q": "Is a painless testicular lump always cancer?",
+   "a": "It is treated as a germ cell tumour until proved otherwise and needs urgent assessment."
   }
  ],
  "exam": [
-  "A 22‑year‑old man presents with a painless testicular mass; ultrasound shows a solid hypoechoic lesion. What is the next definitive step and why? — Perform radical inguinal orchiectomy to obtain histology and avoid scrotal contamination.",
-  "Serum AFP is markedly elevated but β‑hCG is normal. Which histologic subtype is most likely and what does this mean for chemotherapy? — Non‑seminomatous germ cell tumour, typically requiring BEP regimen.",
-  "A patient with stage I seminoma cannot attend regular follow‑up. Which single‑agent chemotherapy is acceptable and why? — Carboplatin AUC 7, because it offers similar cure rates with less need for intensive surveillance.",
-  "During examination you note a transilluminating scrotal swelling. How does this affect your differential? — Suggests hydrocele, not a tumour; still examine the testis separately.",
-  "A 19‑year‑old woman has an ovarian mass; pathology shows sheets of cells with Schiller‑Duval bodies. What tumour is this and what is the key marker? — Yolk‑sac tumour; AFP is typically elevated.",
-  "You suspect retro‑peritoneal metastasis but CT is unavailable. How do you stage the disease? — Use physical exam for palpable nodes, serum LDH as a bulk marker, and refer for imaging when possible.",
-  "Bleomycin is contraindicated due to pulmonary fibrosis. What alternative regimen can you use for advanced NSGCT? — EP (etoposide + cisplatin) avoids pulmonary toxicity.",
-  "A patient presents with acute scrotal pain and a hard mass. How do you differentiate torsion from tumour urgently? — Perform Doppler ultrasound; torsion shows absent flow, tumour shows normal or increased flow."
+  "A young man has a painless hard testicular lump — what is the presumed diagnosis and next step? — Presumed germ cell tumour until proved otherwise; urgent surgical assessment, ultrasound and tumour markers AFP, beta-hCG and LDH.",
+  "How do you distinguish seminoma from non-seminomatous germ cell tumour? — Histology and marker pattern; seminoma rarely raises AFP, while NSGCT often raises AFP or beta-hCG.",
+  "Why is AFP important in a testicular mass? — AFP elevation supports non-seminomatous germ cell tumour or yolk-sac tumour; seminoma does not typically produce AFP.",
+  "What does a mature cystic teratoma contain? — Mature tissues such as hair, fat, teeth or bone; it can undergo torsion.",
+  "What is the risk after orchidopexy for undescended testis? — Risk is not eliminated, but the testis is easier to examine; later tumours are more often non-seminomatous.",
+  "Which marker is used for gestational trophoblastic disease and some germ cell tumours? — Beta-hCG; it is also a marker of ectopic pregnancy and fetal well-being.",
+  "Why is CA-125 not relied upon alone? — It is nonspecific, especially before menopause.",
+  "What should be checked in a young patient with a suspected germ cell tumour? — AFP, beta-hCG and LDH may be considered; imaging and histology guide management.",
+  "What complication can an ovarian dermoid cause? — Torsion, causing sudden pelvic pain and vomiting.",
+  "What sites can germ cell tumours arise in? — Gonads and extragonadal sites such as mediastinum, retroperitoneum and pineal region.",
+  "What does a painless hard testicular lump in a young man mean? — Germ cell tumour until proved otherwise; do not reassure and discharge.",
+  "How are germ cell tumours classified? — Seminoma and non-seminomatous germ cell tumours, with distinct markers and management."
+ ],
+ "mcqs": [
+  {
+   "q": "A 22-year-old man has a painless hard lump in the right testis. What is the most likely diagnosis?",
+   "o": [
+    "Epididymo-orchitis",
+    "Testicular torsion",
+    "Germ cell tumour",
+    "Hydrocele",
+    "Varicocele"
+   ],
+   "a": 2,
+   "e": "A painless hard testicular lump in a young man is a germ cell tumour until proved otherwise. Epididymo-orchitis is usually painful with swelling, torsion causes acute severe pain, hydrocele is a fluid collection, and varicocele feels like a bag of worms."
+  },
+  {
+   "q": "A 19-year-old woman has an ovarian mass containing hair, fat and teeth. Which tumour type fits this histology?",
+   "o": [
+    "Serous cystadenoma",
+    "Mature cystic teratoma",
+    "Granulosa cell tumour",
+    "Dysgerminoma",
+    "Mucinous cystadenoma"
+   ],
+   "a": 1,
+   "e": "Mature cystic teratoma, also called dermoid cyst, is a germ-cell tumour containing mature tissues such as hair, fat, teeth or bone. Serous and mucinous cystadenomas are epithelial, granulosa cell tumours are sex-cord stromal, and dysgerminoma is solid without these tissues."
+  },
+  {
+   "q": "Which tumour markers may be considered in a younger patient with a suspected ovarian germ cell tumour?",
+   "o": [
+    "CA-125 only",
+    "AFP, beta-hCG and LDH",
+    "CEA and CA 19-9",
+    "PSA and thyroglobulin",
+    "Calcitonin and chromogranin"
+   ],
+   "a": 1,
+   "e": "AFP, beta-hCG and LDH may be considered in younger patients with suspected germ-cell tumours. CA-125 is nonspecific, especially before menopause. The other listed markers are not standard for germ-cell tumours."
+  },
+  {
+   "q": "A man had orchidopexy for an undescended testis in childhood. How does this affect future testicular tumour risk?",
+   "o": [
+    "Risk is eliminated",
+    "Risk remains but the testis is easier to examine",
+    "Risk increases only after age 50",
+    "Only seminoma risk remains",
+    "Only non-seminomatous risk remains"
+   ],
+   "a": 1,
+   "e": "Orchidopexy does not eliminate the risk but makes the testis easy to examine. Tumours after successful orchidopexy are more often non-seminomatous germ cell tumours, but risk is not restricted to one histology or age group."
+  },
+  {
+   "q": "A 30-year-old man has a testicular germ cell tumour with raised AFP. What does this indicate about tumour type?",
+   "o": [
+    "Pure seminoma",
+    "Non-seminomatous germ cell tumour",
+    "Benign Leydig cell tumour",
+    "Metastatic prostate cancer",
+    "Testicular lymphoma"
+   ],
+   "a": 1,
+   "e": "Raised AFP indicates a non-seminomatous germ cell tumour because pure seminoma does not produce AFP. Leydig cell tumours, prostate cancer and lymphoma are not associated with this marker pattern."
+  },
+  {
+   "q": "Which finding best supports a diagnosis of testicular torsion rather than a germ cell tumour?",
+   "o": [
+    "Painless hard testicular lump",
+    "Sudden severe testicular pain with high-lying testis",
+    "Gradual painless enlargement over months",
+    "Raised AFP and beta-hCG",
+    "Normal cremasteric reflex"
+   ],
+   "a": 1,
+   "e": "Testicular torsion presents with sudden severe pain and a high-lying, tender testis with an absent cremasteric reflex. Germ cell tumours are typically painless hard lumps, and marker elevation supports neoplasm rather than torsion."
+  },
+  {
+   "q": "A 22-year-old man has a painless hard left testicular lump for three weeks. What is the most appropriate immediate management?",
+   "o": [
+    "Observation with repeat ultrasound in one month",
+    "Antibiotic therapy for epididymo-orchitis",
+    "Urgent radical inguinal orchidectomy",
+    "Transscrotal biopsy of the lump",
+    "Scrotal sclerotherapy"
+   ],
+   "a": 2,
+   "e": "A painless hard testicular lump in a young man is a germ cell tumour until proved otherwise; urgent radical inguinal orchidectomy is standard. Antibiotics are wrong without infection signs. Biopsy through the scrotum risks tumour spread. Observation delays diagnosis."
+  },
+  {
+   "q": "A 19-year-old woman has a large ovarian mass containing hair, fat and teeth on imaging. Which tumour type is most likely?",
+   "o": [
+    "Serous cystadenoma",
+    "Mature cystic teratoma",
+    "Granulosa cell tumour",
+    "Squamous cell carcinoma",
+    "Endometrioma"
+   ],
+   "a": 1,
+   "e": "Mature cystic teratoma (dermoid) is a germ-cell tumour containing tissues such as hair, fat, teeth or bone. Serous cystadenoma is epithelial. Granulosa cell tumour is sex-cord stromal. Squamous carcinoma and endometrioma do not contain these tissues."
+  },
+  {
+   "q": "Which markers are most useful in a young patient with a suspected ovarian germ cell tumour?",
+   "o": [
+    "CA-125 only",
+    "AFP, beta-hCG and LDH",
+    "TSH and prolactin",
+    "CEA and CA 19-9",
+    "PSA and calcitonin"
+   ],
+   "a": 1,
+   "e": "AFP, beta-hCG and LDH may be considered in younger patients with suspected germ-cell tumours. CA-125 is nonspecific, especially before menopause. The others are not germ-cell tumour markers."
+  },
+  {
+   "q": "A patient with a history of cryptorchidism treated by orchidopexy develops a testicular tumour. Which type is more likely after successful orchidopexy?",
+   "o": [
+    "Seminoma only",
+    "Non-seminomatous germ cell tumour",
+    "Leydig cell tumour",
+    "Sertoli cell tumour",
+    "Lymphoma"
+   ],
+   "a": 1,
+   "e": "Tumours after successful orchidopexy are more often non-seminomatous germ cell tumours. Orchidopexy does not eliminate risk but makes the testis easy to examine. The other options are not the expected pattern."
+  },
+  {
+   "q": "A 16-year-old girl with a dysgerminoma wishes to preserve fertility. Which approach is most appropriate?",
+   "o": [
+    "Total abdominal hysterectomy with bilateral salpingo-oophorectomy",
+    "Unilateral salpingo-oophorectomy preserving uterus and contralateral ovary",
+    "Chemotherapy alone without surgery",
+    "Radiotherapy to the pelvis",
+    "Ovarian cystectomy only"
+   ],
+   "a": 1,
+   "e": "Unilateral salpingo-oophorectomy preserving uterus and contralateral ovary allows fertility preservation in early dysgerminoma. Radical removal removes fertility. Chemotherapy alone or radiotherapy are not the primary surgical choice. Cystectomy is inadequate for malignant germ cell tumour."
+  },
+  {
+   "q": "A patient with a mature cystic teratoma presents with sudden severe unilateral lower abdominal pain and vomiting. What is the most likely complication?",
+   "o": [
+    "Ovarian torsion",
+    "Uterine rupture",
+    "Appendicitis",
+    "Urinary tract infection",
+    "Menstrual irregularity"
+   ],
+   "a": 0,
+   "e": "Mature cystic teratoma can undergo torsion, causing sudden severe unilateral lower abdominal pain and vomiting. Uterine rupture is unrelated. Appendicitis and urinary infection do not arise from the tumour. Menstrual irregularity is not acute pain."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 22-year-old man has a painless hard right testicular lump for three weeks. What is the most likely diagnosis and which two tumour markers should be checked first?",
+   "marks": 5,
+   "answer": "Most likely testicular germ cell tumour. Check alpha-fetoprotein and beta-human chorionic gonadotropin. Lactate dehydrogenase may also be measured. Ultrasound confirms the mass. Radical inguinal orchidectomy gives histology and staging."
+  },
+  {
+   "q": "A 16-year-old girl has a large ovarian mass containing hair, fat and tooth-like material. Name the tumour and its main complication.",
+   "marks": 5,
+   "answer": "Mature cystic teratoma (dermoid cyst), a benign ovarian germ cell tumour. Main complication is torsion causing acute pelvic pain and possible loss of the ovary. Rupture can cause chemical peritonitis."
+  },
+  {
+   "q": "A patient with a testicular seminoma has an elevated beta-human chorionic gonadotropin but normal alpha-fetoprotein. What does this suggest about tumour type and prognosis?",
+   "marks": 5,
+   "answer": "Seminoma can produce beta-human chorionic gonadotropin without alpha-fetoprotein. Elevated beta-human chorionic gonadotropin may identify a subset with different risk stratification. Normal alpha-fetoprotein argues against a non-seminomatous component."
+  },
+  {
+   "q": "Why should a painless testicular lump in a young man be treated as a germ cell tumour until proved otherwise?",
+   "marks": 5,
+   "answer": "Testicular cancer is the commonest cancer in young men and most are germ cell tumours. Delay allows spread. Any firm painless testicular mass warrants urgent ultrasound and referral. Do not reassure or observe."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, management and complications of testicular germ cell tumours.",
+   "marks": 20,
+   "answer": "**Causes and risk factors (4 marks)** Germ cell tumours arise from totipotent germ cells in the gonad. Risk factors include undescended testis, family history, previous testicular germ cell tumour, infertility and Klinefelter syndrome. Orchidopexy reduces but does not remove risk and makes later tumours easier to detect. **Mechanism (4 marks)** Neoplastic germ cells proliferate within the testis, forming a painless firm mass. Seminoma tends to remain localised longer, while non-seminomatous germ cell tumours invade lymphatics and blood vessels earlier. Tumour cells may release alpha-fetoprotein, beta-human chorionic gonadotropin or lactate dehydrogenase into blood. **Clinical features (4 marks)** A young man presents with a painless hard testicular lump, sometimes with heaviness or a dull ache. Acute pain can occur from haemorrhage or torsion. Advanced disease may cause neck mass from lymph nodes, back pain, cough or breathlessness from metastases. **Investigations (4 marks)** Scrotal ultrasound is the first test and shows a solid intratesticular mass. Check alpha-fetoprotein, beta-human chorionic gonadotropin and lactate dehydrogenase before surgery. Chest imaging and CT of abdomen and pelvis stage disease. Inguinal orchidectomy provides histology. **Management (4 marks)** Radical inguinal orchidectomy is the initial treatment. Further management depends on histology and stage and may include surveillance, chemotherapy or radiotherapy. Avoid scrotal incision or biopsy before definitive surgery. **Complications (4 marks)** Complications include loss of the testis, infertility, chemotherapy toxicity, relapse and metastatic spread to lungs, liver, brain or bone. Psychological distress and body image concerns may also occur."
+  }
  ],
  "related": [
-  "Testicular torsion",
-  "Hydrocele",
-  "Leydig cell tumour",
-  "Ovarian epithelial carcinoma",
+  "Testicular cancer",
+  "Ovarian cancer",
+  "Dysgerminoma",
+  "Yolk sac tumour",
   "Choriocarcinoma",
-  "Platinum‑based chemotherapy"
+  "Mature cystic teratoma",
+  "Undescended testis",
+  "Gestational trophoblastic disease"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-03",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

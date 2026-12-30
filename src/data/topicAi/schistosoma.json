@@ -1,128 +1,522 @@
 {
  "medical": true,
+ "clinicalScope": "Schistosomiasis in people exposed to freshwater in East Africa",
+ "title": "Schistosoma and schistosomiasis",
  "subject": "Microbiology & immunology",
- "summary": "Schistosoma are trematode parasites that cause schistosomiasis, a chronic disease with urinary, hepatic or intestinal manifestations. Clinical thinking focuses on exposure, symptom clusters, and targeted diagnostics rather than rote lists.",
+ "summary": "Schistosoma is a flatworm parasite whose larvae enter through skin during contact with infested freshwater. Adult worms live in blood vessels and lay eggs that become trapped in tissues, causing inflammation, fibrosis and organ damage.",
  "aka": [
-  "blood fluke",
+  "schistosomiasis",
   "bilharzia"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Schistosoma trematode flatworm"
+  },
+  {
+   "a": "Spread",
+   "b": "Skin penetration by cercariae in infested freshwater"
+  },
+  {
+   "a": "Key test",
+   "b": "Microscopy for eggs in urine or stool"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Praziquantel"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Schistosoma are blood‑sucking flukes that live in mesenteric or pelvic veins. They are endemic in tropical freshwater habitats and cause a spectrum of disease depending on species.",
+   "h": "Definition and classification",
+   "p": "Schistosoma is a genus of trematode flatworms that cause schistosomiasis, a chronic parasitic disease of blood vessels and organs.",
    "b": [
-    "Trematode, 3‑stage life cycle, human definitive host"
+    "Belongs to phylum Platyhelminthes, class Trematoda, family Schistosomatidae.",
+    "Humans are the definitive host where adult worms sexually reproduce.",
+    "Freshwater snails are the intermediate host where larvae multiply asexually.",
+    "Main human species are S. haematobium, S. mansoni and S. japonicum.",
+    "S. haematobium causes urinary schistosomiasis; S. mansoni causes intestinal and hepatic disease.",
+    "Adult worms live in veins; eggs trapped in tissues drive granulomas and fibrosis."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The adult worms are paired, with a male’s gynecophoral canal housing the female. Eggs are deposited in tissues and excreted in urine or feces.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Infection occurs when cercariae in freshwater penetrate intact skin during wading, swimming or domestic water contact.",
    "b": [
-    "Eggs have characteristic spine or operculum"
+    "People of all ages are at risk; children and adolescents often have the highest intensity.",
+    "Farmers, fishermen, laundry workers and children fetching water are especially exposed.",
+    "Transmission needs freshwater snails, warm temperatures and contamination with urine or stool containing eggs.",
+    "Not spread by person-to-person contact or by drinking contaminated food.",
+    "Endemic across sub-Saharan Africa including Kenya, especially around lakes, rivers and irrigation schemes.",
+    "In Kenya, S. mansoni is common around Lake Victoria and S. haematobium in coastal and inland endemic zones."
+   ]
+  },
+  {
+   "h": "Cause: the organism and its structure",
+   "p": "Schistosomes are dioecious trematodes; adult males have a gynecophoric canal that holds the slender female.",
+   "b": [
+    "Adult worms have a tegument that helps them evade host immune attack.",
+    "Oral and ventral suckers anchor the worm inside blood vessels.",
+    "Eggs have a terminal spine in S. haematobium and a lateral spine in S. mansoni.",
+    "Cercariae are fork-tailed larvae that emerge from snails and penetrate human skin.",
+    "Miracidia hatch from eggs in water and infect specific snail species.",
+    "Adult worms feed on blood and can live for years in human veins."
+   ]
+  },
+  {
+   "h": "Life cycle, step by step",
+   "p": "The parasite alternates sexual reproduction in humans and asexual multiplication in freshwater snails.",
+   "b": [
+    "1. Adult worms in human veins lay eggs; some pass in urine or stool.",
+    "2. Eggs in freshwater release miracidia, which infect specific snail species.",
+    "3. Inside the snail, miracidia become sporocysts and multiply asexually.",
+    "4. Sporocysts produce cercariae, the stage that infects humans by skin penetration.",
+    "5. Cercariae lose tails, become schistosomula and migrate through blood to the liver.",
+    "6. Worms mature, pair and reside in veins; egg deposition causes symptoms and tissue damage.",
+    "7. Praziquantel acts mainly on adult worms and migrating schistosomula."
    ],
    "t": [
     {
-     "a": "Microscopy of stool/urine",
-     "b": "Detects species‑specific eggs; positive indicates active infection"
+     "a": "Urine microscopy",
+     "b": "Detects S. haematobium eggs; terminal spine confirms species."
+    },
+    {
+     "a": "Stool microscopy",
+     "b": "Detects S. mansoni eggs; lateral spine confirms species."
+    },
+    {
+     "a": "Serology",
+     "b": "Antibody exposure test; cannot distinguish current from past infection."
     }
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Snails release cercariae that penetrate skin during freshwater contact. They mature in the host, migrate to veins, mate, and lay eggs.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Freshwater cercariae penetrate intact skin during swimming or wading. They migrate through blood vessels to the liver, mature into adult worms, and lay eggs that lodge in tissues and cause granulomas.",
    "b": [
-    "Freshwater snails (Bulinus, Biomphalaria) are intermediate hosts"
+    "Cercariae penetrate skin during freshwater exposure, causing local itching and a papular rash at entry sites.",
+    "Larvae travel via blood to the portal circulation and mature into adult schistosomes in mesenteric or vesical veins.",
+    "Adult worms lay eggs that embolise to the liver, intestine, bladder or ureters depending on species.",
+    "Eggs trapped in tissue provoke granulomatous inflammation with eosinophils and fibrosis around deposited ova.",
+    "Chronic egg burden causes portal hypertension, bladder wall thickening, ureteric fibrosis or cor pulmonale.",
+    "Repeated exposure sustains worm burden and progressive organ damage despite intermittent symptoms."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Adult worms live in veins and eggs lodge in surrounding organs. Granulomas form around eggs and later fibrosis distorts organ architecture.",
+   "b": [
+    "Gross: thickened bladder wall, sandy patches, ureteric dilatation, and pipestem fibrosis of portal tracts in the liver.",
+    "Microscope: eggs with characteristic spines surrounded by granulomas containing epithelioid cells, giant cells and eosinophils.",
+    "S. haematobium affects bladder and ureters; S. mansoni and S. intercalatum affect intestine, liver and spleen.",
+    "S. japonicum and S. mekongi affect intestine and liver with more intense granulomatous reaction.",
+    "Eggs may reach lungs causing pulmonary granulomas, arteritis and cor pulmonale in heavy infection.",
+    "Calcified ova may persist in tissues after worms die and remain visible on imaging."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Early infection may be asymptomatic or cause itchy papules. Weeks later acute schistosomiasis causes fever and malaise, while chronic disease damages the bladder, intestine or liver.",
+   "b": [
+    "Cercarial dermatitis: itchy papules within hours of freshwater contact, especially on exposed limbs.",
+    "Acute schistosomiasis (Katayama syndrome): fever, cough, diarrhoea, eosinophilia and hepatosplenomegaly four to eight weeks after exposure.",
+    "Chronic intestinal disease: abdominal pain, blood in stool and diarrhoea from S. mansoni or S. japonicum.",
+    "Chronic urinary disease: painless haematuria, terminal haematuria, dysuria and bladder fibrosis from S. haematobium.",
+    "Advanced disease: portal hypertension with splenomegaly, ascites, variceal bleeding or cor pulmonale.",
+    "Genital involvement may cause vaginal bleeding, pelvic pain or infertility in women and painful nodules in men."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about swimming or wetting in endemic freshwater and urinary or bowel symptoms. Examine for rash, organ enlargement and signs of chronic organ damage.",
+   "b": [
+    "History: freshwater exposure in East Africa or other endemic areas, latency before symptoms, haematuria or bloody diarrhoea.",
+    "Examine skin for papular cercarial dermatitis at sites where larvae entered the body.",
+    "Check for fever, tender hepatomegaly and splenomegaly in acute or chronic hepatosplenic disease.",
+    "Look for pallor from chronic blood loss and abdominal distension from ascites in portal hypertension.",
+    "Inspect for suprapubic tenderness and peripheral oedema in advanced urinary or cardiac involvement.",
+    "Ask about previous treatment and repeated exposure because reinfection is common after therapy."
    ],
    "t": [
     {
-     "a": "Snail survey",
-     "b": "Identifies endemic areas; informs control"
+     "a": "Urine microscopy for S. haematobium eggs",
+     "b": "Terminal haematuria supports diagnosis; eggs confirm infection and indicate bladder or ureteric disease."
+    },
+    {
+     "a": "Stool microscopy for S. mansoni eggs",
+     "b": "Blood in stool or diarrhoea with eggs confirms intestinal schistosomiasis and guides treatment."
+    },
+    {
+     "a": "Serology or antigen testing",
+     "b": "Positive antibody supports exposure when eggs are not found, especially in returning travellers or light infection."
+    },
+    {
+     "a": "Ultrasound of bladder, liver or portal vein",
+     "b": "Shows bladder wall thickening, ureteric dilatation, periportal fibrosis or portal hypertension complications."
     }
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Schistosoma haematobium causes urinary schistosomiasis with hematuria and bladder cancer risk; S. mansoni causes intestinal/hepatic disease with portal hypertension.",
+   "h": "Investigations and how to read them",
+   "p": "Schistosoma is a trematode worm whose larvae penetrate skin in fresh water and whose eggs cause organ damage. Tests confirm exposure, identify species, and show organ involvement.",
    "b": [
-    "Hematuria, dysuria, abdominal pain, hepatosplenomegaly"
+    "Fresh urine microscopy for terminal haematuria and S. haematobium eggs; filtration concentrates eggs.",
+    "Fresh stool microscopy for S. mansoni eggs; repeated samples improve yield because egg output varies.",
+    "Serology detects antibody to schistosome antigen; positive means exposure, not necessarily active disease.",
+    "Bladder ultrasound shows wall thickening, calcification, or ureteric dilatation from chronic urinary schistosomiasis.",
+    "Liver ultrasound shows periportal fibrosis or pipe-stem pattern from chronic intestinal schistosomiasis.",
+    "Blood eosinophilia supports acute or early infection but is often absent in chronic disease."
    ],
    "t": [
     {
-     "a": "Ultrasound",
-     "b": "Detects bladder wall thickening or portal hypertension"
+     "a": "Urine microscopy and filtration",
+     "b": "Answers whether S. haematobium eggs are present; eggs seen means active urinary schistosomiasis."
+    },
+    {
+     "a": "Stool microscopy",
+     "b": "Answers whether S. mansoni eggs are present; eggs seen means active intestinal schistosomiasis."
+    },
+    {
+     "a": "Serology",
+     "b": "Answers whether antibodies to schistosome antigen exist; positive indicates exposure, not current infection alone."
+    },
+    {
+     "a": "Renal and bladder ultrasound",
+     "b": "Answers whether chronic urinary disease has caused wall thickening, calcification, or ureteric dilatation."
+    },
+    {
+     "a": "Liver ultrasound",
+     "b": "Answers whether chronic intestinal disease has caused periportal fibrosis or pipe-stem pattern."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Answers whether eosinophilia is present; supports early infection but may be normal later."
     }
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis combines exposure history, egg detection, serology, and imaging. In low‑resource settings, urine dipstick for hematuria and stool microscopy are first steps.",
+   "h": "Differential diagnosis",
+   "p": "Other causes of blood in urine or stool and of liver fibrosis must be considered, especially where schistosomiasis is common. Exposure history and egg detection distinguish schistosomiasis from mimics.",
    "b": [
-    "Urine dipstick hematuria"
-   ],
-   "t": [
-    {
-     "a": "Serology (ELISA)",
-     "b": "Detects antibodies when eggs are not seen; positive suggests exposure"
-    }
+    "Bladder cancer causes painless haematuria; cystoscopy and urine cytology distinguish it from schistosomiasis.",
+    "Urinary tuberculosis causes sterile pyuria and haematuria; urine culture and nucleic acid testing identify it.",
+    "Other intestinal parasites cause diarrhoea and blood; stool microscopy identifies their distinct eggs or cysts.",
+    "Inflammatory bowel disease causes chronic bloody diarrhoea; colonoscopy and histology distinguish it.",
+    "Hepatitis B or C causes liver fibrosis; serology and liver assessment distinguish viral from parasitic fibrosis.",
+    "Renal stones cause flank pain and haematuria; imaging identifies calculi rather than bladder wall changes."
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Praziquantel is the drug of choice; it kills adult worms by disrupting calcium channels. Control relies on snail control, health education, and mass drug administration.",
+   "h": "Management, step by step",
+   "p": "Treat confirmed infection with an effective antischistosomal drug and manage complications such as anaemia or obstruction. Treat contacts only when exposure and infection are likely.",
    "b": [
-    "Praziquantel – single oral dose"
-   ],
-   "t": [
-    {
-     "a": "Drug resistance monitoring",
-     "b": "Track treatment failure; consider alternative regimens"
-    }
+    "Confirm species from urine or stool eggs before treatment whenever possible.",
+    "Give praziquantel as first-line treatment for both S. haematobium and S. mansoni infection.",
+    "Treat all people in high-prevalence communities during mass drug administration programmes.",
+    "Manage anaemia with iron supplementation and treat secondary bacterial infection if present.",
+    "Refer patients with ureteric obstruction, bladder calcification, or advanced liver fibrosis for specialist care.",
+    "Repeat stool or urine microscopy after treatment to confirm cure in individual patients."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that hematuria in a child from endemic area is a red flag for urinary schistosomiasis. In adults, chronic infection can lead to squamous cell carcinoma of the bladder.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Praziquantel is the main drug for schistosomiasis; it damages the parasite tegument and causes paralysis and death. It is generally well tolerated but can cause transient gastrointestinal and neurological effects.",
    "b": [
-    "Urine microscopy is cheap and effective"
+    "Praziquantel increases calcium permeability in schistosome tegument, causing paralysis, vacuolisation, and immune attack.",
+    "It is absorbed after oral dosing, undergoes extensive first-pass hepatic metabolism, and is eliminated mainly in urine.",
+    "Half-life is short, so treatment is usually given as a short course over one day.",
+    "Important adverse effects include abdominal pain, diarrhoea, headache, dizziness, and transient urticaria.",
+    "Avoid in known hypersensitivity; use caution in pregnancy only when benefit outweighs risk.",
+    "Cimetidine and other CYP450 inhibitors may raise praziquantel levels; rifampicin and other inducers may lower them.",
+    "Monitor for symptom resolution and repeat stool or urine microscopy to confirm egg clearance."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Schistosoma mansoni eggs trapped in the liver cause portal fibrosis and raised portal pressure. Schistosoma haematobium eggs damage the bladder and ureters, causing chronic urinary disease and cancer risk.",
+   "b": [
+    "Portal hypertension from presinusoidal fibrosis can cause variceal bleeding and splenomegaly.",
+    "Bladder wall calcification and ureteric fibrosis cause hydronephrosis and chronic kidney damage.",
+    "Chronic blood loss in urine or stool leads to iron-deficiency anaemia.",
+    "Female genital schistosomiasis causes vaginal discharge, pelvic pain, and infertility.",
+    "Red flags: haematemesis, melena, anuria, severe flank pain, or suspected squamous bladder cancer."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Infection severity and treatment safety vary by age, pregnancy, immune status, and organ disease. Praziquantel is generally used across groups when benefits outweigh risks.",
+   "b": [
+    "Pregnancy: treat after first trimester if disease is severe; praziquantel is generally considered acceptable.",
+    "Breastfeeding: praziquantel is compatible; monitor infant for gastrointestinal upset.",
+    "Newborns and children: praziquantel from age four years; heavy infection causes growth delay and anaemia.",
+    "Older people: chronic fibrosis may progress despite treatment; assess liver and kidney function.",
+    "Kidney disease: haematobium-related obstructive uropathy can cause renal impairment; monitor renal function.",
+    "Liver disease: mansoni portal hypertension requires variceal screening and management of complications.",
+    "HIV: co-infection may increase parasite burden and genital shedding; treat schistosomiasis alongside HIV care."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Transmission occurs when cercariae in fresh water penetrate intact skin during swimming, bathing, or washing. Control combines safe water, sanitation, snail reduction, and mass treatment in endemic areas.",
+   "b": [
+    "Primary prevention: avoid contact with infested fresh water; wear protective boots for high-risk occupations.",
+    "Secondary prevention: screen at-risk groups with urine filtration for haematobium or stool Kato-Katz for mansoni.",
+    "Tertiary prevention: treat complications such as variceal bleeding, hydronephrosis, and bladder cancer early.",
+    "Vaccination: no licensed schistosomiasis vaccine is available.",
+    "Public health: provide clean water and sanitation, treat infected people in endemic communities, and reduce snail habitats."
    ],
    "t": [
     {
-     "a": "Cystoscopy",
-     "b": "Confirms bladder lesions; indicates need for oncologic referral"
+     "a": "Urine filtration and sedimentation",
+     "b": "Detects S. haematobium eggs; terminal haematuria supports diagnosis."
+    },
+    {
+     "a": "Stool Kato-Katz thick smear",
+     "b": "Detects S. mansoni eggs; egg count indicates infection intensity."
+    },
+    {
+     "a": "Serology (antibody testing)",
+     "b": "Useful in travellers or light infection; positive result indicates exposure, not necessarily active disease."
+    },
+    {
+     "a": "Liver and renal ultrasound",
+     "b": "Shows portal fibrosis, bladder wall calcification, ureteric dilation, or hydronephrosis."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hematuria, abdominal pain with signs of portal hypertension, or hematuria with palpable bladder mass"
+  "Blood in urine",
+  "Blood in stool",
+  "Severe abdominal pain",
+  "Persistent vomiting",
+  "Signs of liver failure",
+  "Neurological symptoms",
+  "Severe dysuria"
  ],
  "faq": [
   {
-   "q": "Can schistosomiasis be cured?",
-   "a": "Yes, with praziquantel; early treatment prevents long‑term complications."
+   "q": "How is schistosomiasis acquired?",
+   "a": "Larvae penetrate intact skin during contact with contaminated freshwater, such as rivers or lakes."
   },
   {
-   "q": "Why is praziquantel preferred over antimony?",
-   "a": "Praziquantel is oral, has fewer side effects, and is effective against all human schistosome species."
+   "q": "Can it spread from person to person?",
+   "a": "No, it requires freshwater snails as intermediate hosts and does not transmit directly between people."
   },
   {
-   "q": "What is the role of snails?",
-   "a": "Snails are the intermediate host; controlling them reduces transmission."
+   "q": "Which species causes urinary disease?",
+   "a": "Schistosoma haematobium causes urinary schistosomiasis."
   }
  ],
  "exam": [
-  "A 12‑year‑old boy from a rural area presents with painless hematuria; what is the most likely diagnosis and first diagnostic test?",
-  "A patient with chronic abdominal pain and splenomegaly is found to have portal hypertension; which schistosome species is most likely responsible?",
-  "Explain why praziquantel is chosen over other antiparasitic agents for schistosomiasis."
+  "What is the treatment of choice for Schistosoma mansoni? — Praziquantel is the treatment of choice; antimony-based compounds are not standard therapy for this species.",
+  "How is schistosomiasis transmitted? — Cercariae penetrate intact skin during freshwater exposure; it is not acquired by ingestion.",
+  "What distinguishes Schistosoma haematobium from Schistosoma mansoni? — S. haematobium causes urinary tract disease with haematuria; S. mansoni causes intestinal and hepatic disease.",
+  "What diagnostic sample is used for urinary schistosomiasis? — Urine microscopy for terminal-spined eggs, often timed around midday or after exercise.",
+  "What diagnostic sample is used for intestinal schistosomiasis? — Stool microscopy for lateral-spined eggs; concentration methods may be needed in light infections.",
+  "What chronic complication follows Schistosoma mansoni infection? — Egg embolisation to portal veins causes hepatic fibrosis and portal hypertension.",
+  "What chronic complication follows Schistosoma haematobium infection? — Bladder wall fibrosis, calcification, and increased risk of squamous cell carcinoma of the bladder.",
+  "What causes swimmer's itch? — Avian or non-human schistosome cercariae penetrate skin but do not establish human infection.",
+  "Why is praziquantel avoided in early pregnancy? — It is generally avoided in the first trimester unless benefits outweigh risks, per standard guidance.",
+  "What is female genital schistosomiasis? — S. haematobium eggs in genital tissues cause lesions, bleeding, and may mimic sexually transmitted disease.",
+  "What pulmonary complication can occur? — S. mansoni eggs embolise to pulmonary arteries causing granulomas, inflammation, and vascular remodelling.",
+  "What is the relationship between chronic schistosomiasis and Salmonella? — Adult worms may harbor Salmonella in the tegument, contributing to prolonged bacteremia."
+ ],
+ "mcqs": [
+  {
+   "q": "A 12-year-old boy swims daily in a freshwater lake in East Africa and now has blood in his urine. Which species is most likely?",
+   "o": [
+    "Schistosoma haematobium",
+    "Schistosoma mansoni",
+    "Schistosoma japonicum",
+    "Schistosoma mekongi",
+    "Non-human avian schistosomes"
+   ],
+   "a": 0,
+   "e": "S. haematobium causes urinary schistosomiasis with haematuria. S. mansoni mainly causes intestinal and hepatic disease. Avian schistosomes cause swimmer's itch, not urinary infection."
+  },
+  {
+   "q": "A patient with chronic intestinal schistosomiasis develops portal hypertension. What is the main mechanism?",
+   "o": [
+    "Egg embolisation to the liver causing periportal fibrosis",
+    "Direct adult worm invasion of the portal vein",
+    "Acute hepatitis from cercariae",
+    "Bile duct obstruction by adult worms",
+    "Hepatic artery thrombosis"
+   ],
+   "a": 0,
+   "e": "S. mansoni eggs trapped in portal tracts induce granulomas and Symmers pipe-stem fibrosis, raising portal pressure. Adult worms live in veins but do not invade liver parenchyma."
+  },
+  {
+   "q": "Which diagnostic method is standard for detecting Schistosoma haematobium eggs?",
+   "o": [
+    "Microscopic examination of urine",
+    "Sputum culture",
+    "Stool antigen test",
+    "Blood culture",
+    "Skin biopsy"
+   ],
+   "a": 0,
+   "e": "S. haematobium eggs are passed in urine; microscopy of urine, ideally midday, demonstrates terminal-spined eggs. Stool testing suits S. mansoni."
+  },
+  {
+   "q": "A returned traveller has fever, cough and eosinophilia two weeks after swimming in an African river. What does this represent?",
+   "o": [
+    "Acute schistosomiasis (Katayama syndrome)",
+    "Chronic bladder cancer",
+    "Renal calculi",
+    "Pulmonary tuberculosis",
+    "Swimmer's itch only"
+   ],
+   "a": 0,
+   "e": "Katayama syndrome is an acute hypersensitivity syndrome weeks after cercarial exposure, with fever, cough and eosinophilia. Swimmer's itch is immediate and mainly avian."
+  },
+  {
+   "q": "Which chronic complication is specifically associated with S. haematobium?",
+   "o": [
+    "Squamous cell carcinoma of the bladder",
+    "Ureteric fibrosis from S. mansoni",
+    "Portal hypertension from S. haematobium",
+    "Pulmonary hypertension from S. haematobium eggs",
+    "Intestinal obstruction"
+   ],
+   "a": 0,
+   "e": "Chronic S. haematobium infection is linked to squamous cell carcinoma of the bladder. S. mansoni is associated with intestinal and portal disease."
+  },
+  {
+   "q": "A patient has heavy S. mansoni infection with eggs embolising to pulmonary arteries. What pathology results?",
+   "o": [
+    "Granulomatous inflammation and vascular remodelling",
+    "Direct worm invasion of alveoli",
+    "Pleural effusion from hypoalbuminaemia",
+    "Pneumothorax",
+    "Lung abscess"
+   ],
+   "a": 0,
+   "e": "Eggs lodged in pulmonary arterioles provoke granulomas, inflammation and vascular remodelling, potentially causing pulmonary hypertension."
+  },
+  {
+   "q": "A 22-year-old who swims in Lake Victoria develops itchy papules within hours, followed by fever and cough two weeks later. Which mechanism explains acquisition?",
+   "o": [
+    "Ingestion of contaminated food",
+    "Penetration of skin by cercariae",
+    "Inhalation of egg aerosols",
+    "Bite from an infected mosquito",
+    "Transfusion of infected blood"
+   ],
+   "a": 1,
+   "e": "Schistosome cercariae directly penetrate intact skin during freshwater exposure. Food ingestion, mosquito bites, transfusion, and inhalation are not routes of acquisition."
+  },
+  {
+   "q": "A patient with chronic intestinal schistosomiasis presents with haematemesis. Which complication best explains this?",
+   "o": [
+    "Pulmonary arterial hypertension",
+    "Portal hypertension with oesophageal varices",
+    "Urinary bladder carcinoma",
+    "Acute pyelonephritis",
+    "Appendiceal obstruction"
+   ],
+   "a": 1,
+   "e": "Schistosoma mansoni causes hepatic fibrosis and portal hypertension, leading to oesophageal varices and haematemesis. The other options do not typically cause haematemesis in this setting."
+  },
+  {
+   "q": "A 30-year-old with confirmed Schistosoma haematobium infection requires treatment. Which drug is the treatment of choice?",
+   "o": [
+    "Praziquantel",
+    "Antimony-based compound",
+    "Chloroquine",
+    "Metronidazole",
+    "Albendazole"
+   ],
+   "a": 0,
+   "e": "Praziquantel is the treatment of choice for Schistosoma haematobium. Antimony-based compounds are not standard for schistosomiasis, and the others lack schistosomal activity."
+  },
+  {
+   "q": "A pregnant woman in the second trimester has active schistosomiasis. Which management is appropriate?",
+   "o": [
+    "Delay treatment until after delivery",
+    "Treat with praziquantel now",
+    "Treat only if severe anaemia develops",
+    "Use antimony-based therapy",
+    "Repeat stool testing monthly without treatment"
+   ],
+   "a": 1,
+   "e": "Praziquantel can be used in pregnancy, including the second trimester, when infection is active. Delaying treatment or using non-recommended drugs is not appropriate."
+  },
+  {
+   "q": "A child with chronic Schistosoma mansoni infection has hepatosplenomegaly and ascites. Which pathophysiologic process is primarily responsible?",
+   "o": [
+    "Egg embolisation to the brain",
+    "Granulomatous reaction around eggs causing hepatic fibrosis",
+    "Direct worm invasion of the spleen",
+    "Urinary tract obstruction",
+    "Pulmonary egg embolisation"
+   ],
+   "a": 1,
+   "e": "Chronic S. mansoni disease results from granulomatous inflammation around eggs deposited in the liver, causing fibrosis, portal hypertension, and splenomegaly. The other mechanisms do not explain this pattern."
+  },
+  {
+   "q": "A patient with chronic Schistosoma haematobium infection has painless haematuria. Which malignant complication is most associated?",
+   "o": [
+    "Squamous cell carcinoma of the bladder",
+    "Hepatocellular carcinoma",
+    "Renal cell carcinoma",
+    "Cervical carcinoma",
+    "Prostatic adenocarcinoma"
+   ],
+   "a": 0,
+   "e": "Chronic S. haematobium infection is strongly associated with squamous cell carcinoma of the bladder. The other malignancies are not characteristic complications."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 22-year-old who swims in Lake Victoria develops itchy papules within hours of exposure. What is the mechanism of this initial skin reaction?",
+   "marks": 5,
+   "answer": "Schistosome cercariae penetrate intact skin directly. The papules are a local hypersensitivity reaction to invading cercariae, often called swimmer’s itch when caused by non-human schistosomes. Human schistosomes then migrate through the circulation to their target veins."
+  },
+  {
+   "q": "A patient with chronic intestinal schistosomiasis passes blood in stool and has hepatosplenomegaly. Which species is most likely and how do eggs cause liver fibrosis?",
+   "marks": 5,
+   "answer": "Schistosoma mansoni. Adult worms live in mesenteric veins; eggs embolise to the liver portal tracts and induce granulomatous inflammation. Repeated egg deposition causes periportal fibrosis, presinusoidal portal hypertension and splenomegaly."
+  },
+  {
+   "q": "A child with chronic urinary schistosomiasis has terminal haematuria and dysuria. Which species and what is the main long-term complication?",
+   "marks": 5,
+   "answer": "Schistosoma haematobium. Eggs lodge in the vesical and ureteric walls causing chronic inflammation, ulceration and fibrosis. Long-term complications include bladder calcification, ureteric obstruction, hydronephrosis and squamous cell carcinoma of the bladder."
+  },
+  {
+   "q": "Name the first-line drug for all schistosome species and state one key contraindication or caution.",
+   "marks": 5,
+   "answer": "Praziquantel is first-line for Schistosoma mansoni, haematobium and japonicum. Avoid or use caution during pregnancy and breastfeeding unless benefit outweighs risk; do not use in children under four years or in ocular neurocysticercosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe schistosomiasis: causative species, transmission, clinical features, diagnosis, management and complications.",
+   "marks": 20,
+   "answer": "**Causative species and transmission (5 marks)** Schistosomiasis is caused by trematode blood flukes, mainly Schistosoma mansoni, Schistosoma haematobium and Schistosoma japonicum. Freshwater snails release cercariae that penetrate intact skin during swimming or wading in contaminated rivers and lakes. It is not acquired by ingestion. Cercariae become schistosomulae, travel via the circulation and mature in venous plexuses; adult worms lay eggs that cause tissue injury. **Clinical features (5 marks)** Acute katayama fever occurs weeks after exposure with fever, urticaria, cough, diarrhoea and eosinophilia. Chronic intestinal schistosomiasis from S. mansoni causes abdominal pain, blood in stool, hepatosplenomegaly and portal hypertension. Chronic urinary schistosomiasis from S. haematobium causes terminal haematuria, dysuria, bladder wall thickening and ureteric fibrosis. Female genital schistosomiasis may cause vaginal discharge, bleeding and dyspareunia. **Investigations (5 marks)** Diagnosis is by demonstrating eggs in stool for S. mansoni or urine for S. haematobium, often using concentration techniques and repeated sampling. Bladder ultrasound may show wall thickening, calcification or hydronegrosis. Liver ultrasound can show periportal fibrosis. Serology supports diagnosis in travellers or light infections; eosinophilia is common in acute disease. **Management (5 marks)** Praziquantel is the treatment of choice for all major species and is given as a single course; retreatment may be needed if eggs persist. Supportive care treats anaemia, dehydration and secondary infection. Surgery is reserved for complications such as ureteric obstruction or bladder cancer. Health education and safe water reduce reinfection. **Complications (5 marks)** Chronic S. mansoni infection causes portal hypertension, variceal bleeding and cor pulmonale from pulmonary hypertension. S. haematobium causes bladder calcification, renal damage and squamous cell carcinoma of the bladder. Genital disease increases HIV acquisition risk. Chronic infection is associated with prolonged Salmonella bacteraemia."
+  }
  ],
  "related": [
-  "Parasitic infections",
-  "Neglected tropical diseases",
-  "Mass drug administration",
-  "Snail control"
+  "Schistosoma haematobium",
+  "Schistosoma mansoni",
+  "Schistosoma intercalaris",
+  "Schistosoma japonicum",
+  "Schistosoma mekongi",
+  "Praziquantel",
+  "Portal hypertension",
+  "Bladder carcinoma"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

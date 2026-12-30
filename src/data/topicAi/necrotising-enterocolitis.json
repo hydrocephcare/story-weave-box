@@ -1,180 +1,468 @@
 {
  "medical": true,
+ "clinicalScope": "Necrotising enterocolitis in premature and low-birth-weight neonates in East African low-resource hospitals",
  "title": "Necrotising Enterocolitis",
  "subject": "Surgery",
- "summary": "Necrotising enterocolitis (NEC) is an acute inflammatory/ischemic injury of the neonatal intestine that can progress to transmural necrosis, perforation and sepsis. It predominates in preterm, very‑low‑birth‑weight infants, especially after formula feeding.",
+ "summary": "Necrotising enterocolitis is a serious bowel illness in newborn babies where part of the intestine becomes inflamed and dies. Medically, it is an acquired inflammatory and ischaemic disease of the neonatal intestine that can progress to transmural necrosis, perforation and sepsis.",
  "aka": [],
+ "glance": [
+  {
+   "a": "Population",
+   "b": "Premature and very-low-birth-weight neonates"
+  },
+  {
+   "a": "Key test",
+   "b": "Abdominal X-ray showing pneumatosis intestinalis"
+  },
+  {
+   "a": "First step",
+   "b": "Stop feeds, start intravenous fluids and antibiotics"
+  },
+  {
+   "a": "Definitive treatment",
+   "b": "Surgery for perforation or failed medical care"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "NEC is an acquired, inflammatory necrosis of the intestinal wall in newborns. Diagnosis requires compatible clinical signs plus radiographic evidence of intestinal pneumatosis or portal venous gas.",
+   "h": "Definition and classification",
+   "p": "Necrotising enterocolitis is an acquired inflammatory disease of the neonatal intestine that can progress to transmural necrosis, perforation and sepsis. It is the most common acquired gastrointestinal emergency in neonates, especially premature and low-birth-weight infants.",
    "b": [
-    "Radiograph showing intramural air (pneumatosis intestinalis) is pathognomonic",
-    "Portal venous gas or free air indicates perforation"
+    "Medical NEC: bowel inflammation and injury without perforation, managed without surgery",
+    "Surgical NEC: bowel perforation, pneumoperitoneum or failure of medical management requiring operation",
+    "Stage I: suspected NEC with mild systemic and intestinal signs",
+    "Stage II: definite NEC with pneumatosis intestinalis on abdominal X-ray",
+    "Stage III: advanced NEC with perforation, shock or severe sepsis",
+    "Transmural necrosis means death through all layers of the bowel wall"
    ],
    "t": [
     {
-     "a": "Abdominal radiograph (AP)",
-     "b": "Does the infant have pneumatosis intestinalis, portal venous gas, or free air? Positive findings confirm NEC; absence does not exclude early disease."
-    },
-    {
-     "a": "Abdominal ultrasound (if available)",
-     "b": "Can detect bowel wall thickening, reduced perfusion, and early gas before X‑ray changes. Helpful when X‑ray is equivocal."
+     "a": "Abdominal X-ray",
+     "b": "Shows pneumatosis intestinalis or pneumoperitoneum to confirm NEC"
     },
     {
      "a": "Blood culture",
-     "b": "Is there bacteremia? Positive cultures guide antimicrobial choice; negative cultures do not rule out NEC."
+     "b": "Identifies organism causing sepsis in suspected NEC"
     }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Necrotising enterocolitis mainly affects premature and very-low-birth-weight neonates, most often after the start of enteral feeding. It is common in neonatal units in Kenya and other East African low-resource hospitals.",
+   "b": [
+    "Premature infants are the group most affected by necrotising enterocolitis",
+    "Very-low-birth-weight infants have the highest risk of necrotising enterocolitis",
+    "Onset usually occurs after feeding is started, often in the second to third week of life",
+    "Necrotising enterocolitis is common in East African neonatal units caring for preterm babies",
+    "Limited neonatal intensive care resources can delay recognition and treatment in low-resource settings",
+    "Outbreaks may occur in nursery units, suggesting possible person-to-person spread"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The exact cause is multifactorial, involving intestinal immaturity, abnormal microbial colonisation and impaired blood flow. Formula feeding and hypoxic-ischaemic injury increase risk.",
+   "b": [
+    "Prematurity is the strongest risk factor for necrotising enterocolitis",
+    "Very low birth weight increases susceptibility to intestinal injury",
+    "Formula feeding is associated with higher risk than breast milk feeding",
+    "Hypoxic-ischaemic injury reduces intestinal blood flow and predisposes to NEC",
+    "Abnormal intestinal colonisation with bacteria contributes to inflammation",
+    "Impaired intestinal barrier allows bacteria and toxins to enter the bowel wall"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Immature intestine is injured by hypoxia, infection or feeding, triggering dysregulated inflammation. This progresses to mucosal ulceration, transmural necrosis, perforation and sepsis.",
+   "b": [
+    "Intestinal immaturity leaves the bowel vulnerable to injury and poor blood flow",
+    "Hypoperfusion or hypoxia damages the intestinal lining and wall",
+    "Abnormal bacterial colonisation triggers excessive inflammation in the bowel wall",
+    "Inflammation causes mucosal ulceration and then transmural necrosis of the intestine",
+    "Necrosis weakens the wall until perforation releases intestinal contents into the peritoneal cavity",
+    "Perforation causes peritonitis, septicaemia and shock, presenting as abdominal distension and sepsis"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Necrotising enterocolitis is an acute inflammatory injury of the neonatal intestine that can progress to transmural necrosis, perforation and sepsis. It predominantly affects premature and very-low-birth-weight infants.",
+   "b": [
+    "Grossly, the affected bowel segment becomes swollen, dusky, and may have a mottled appearance with areas of necrosis.",
+    "Microscopically, there is transmural inflammation with neutrophil infiltration, mucosal ulceration, and necrosis of the bowel wall.",
+    "The disease primarily affects the distal small intestine and proximal colon, with the ileum and cecum being most common sites.",
+    "Ischaemic injury to the intestinal wall is a key initiating event, often triggered by hypoperfusion in the setting of prematurity.",
+    "The inflammatory response is dysregulated, leading to further tissue damage and a breakdown of the intestinal barrier."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Clinical presentation is non-specific and evolves from feeding intolerance to signs of systemic illness. The hallmark is abdominal distension and bloody stools.",
+   "b": [
+    "Early signs include feeding intolerance, vomiting, and abdominal distension that worsens with feeds.",
+    "A classic sign is the passage of bloody, mucus-filled stools, which may be the first indication of the disease.",
+    "The abdomen is often tender to palpation and may feel board-like if perforation has occurred.",
+    "Systemic signs such as lethargy, temperature instability, and poor perfusion indicate sepsis or worsening disease.",
+    "On examination, the infant may be hypothermic, tachycardic, and have poor capillary refill, suggesting shock."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and physical examination are critical for early diagnosis and guiding management decisions in a neonatal setting.",
+   "b": [
+    "History should focus on the onset of feeding intolerance, the amount and character of feeds, and the timing and appearance of stools.",
+    "Key examination findings include abdominal distension, tenderness, and the presence of blood in the stool.",
+    "Assess the infant's general condition for signs of sepsis, such as lethargy, poor feeding, and temperature instability.",
+    "Check for signs of shock, including tachycardia, hypotension, and delayed capillary refill.",
+    "A rectal examination may reveal blood, but it should be performed with extreme caution to avoid perforation."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "A combination of laboratory tests and imaging is used to confirm the diagnosis, assess the severity of disease, and detect complications.",
+   "b": [
+    "A complete blood count (CBC) may show leukocytosis, anemia, and thrombocytopenia, indicating systemic inflammation and bleeding.",
+    "Blood cultures are essential to identify the presence of sepsis, which is a common and serious complication.",
+    "Serum electrolytes and blood gas analysis help assess for metabolic acidosis and electrolyte imbalances.",
+    "An abdominal X-ray is the key imaging study; it may show dilated loops of bowel, pneumatosis intestinalis, and free air.",
+    "Pneumatosis intestinalis is a pathognomonic sign, appearing as bubbly, lucent streaks in the bowel wall.",
+    "A contrast study may be used to assess for perforation or bowel obstruction in complex cases."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Necrotising enterocolitis is an acquired inflammatory disease of the neonatal intestine causing necrosis of the bowel wall. It mainly affects premature and very-low-birth-weight infants and can progress to perforation and sepsis.",
+   "b": [
+    "Sepsis: systemic infection without bowel-wall gas on abdominal X-ray.",
+    "Spontaneous intestinal perforation: sudden deterioration with free air, usually very preterm.",
+    "Infectious colitis: diarrhoea and blood in stool, no pneumatosis.",
+    "Intestinal malrotation with volvulus: bilious vomiting and acute obstruction.",
+    "Hirschsprung-associated enterocolitis: distension and explosive stools after rectal exam.",
+    "Cow's milk protein allergy: blood in stool in a well infant."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Bell’s staging (modified) is used worldwide; it correlates clinical signs with radiographic findings and guides management intensity.",
+   "p": "Bell staging classifies NEC from suspected disease to advanced necrosis with perforation. Higher stages need more urgent surgical care.",
    "b": [
-    "Stage I (suspected): mild systemic signs, no radiographic changes",
-    "Stage II (definite): pneumatosis intestinalis, mild systemic illness",
-    "Stage III (advanced): portal venous gas, perforation, severe systemic instability"
+    "Stage I: suspected NEC, feeding intolerance, abdominal distension, occult blood.",
+    "Stage II: definite NEC, pneumatosis intestinalis on abdominal X-ray.",
+    "Stage IIIA: advanced NEC, severe illness, no free air.",
+    "Stage IIIB: advanced NEC with pneumoperitoneum from bowel perforation.",
+    "Stage III carries high mortality and often requires laparotomy."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "NEC results from a combination of intestinal immaturity, dysregulated inflammation, abnormal bacterial colonisation, and hypoxic‑ischemic injury.",
+   "h": "Management, step by step",
+   "p": "Stop enteral feeds and start broad-spectrum intravenous antibiotics. Support breathing, circulation and temperature while monitoring for perforation.",
    "b": [
-    "Formula feeding – higher risk than exclusive human milk",
-    "Rapid advancement of feeds or high osmolarity feeds",
-    "Intestinal hypoperfusion (e.g., hypotension, PDA, sepsis)",
-    "Antibiotic‑induced dysbiosis – common in low‑resource settings where broad‑spectrum antibiotics are over‑used",
-    "Co‑existing infections (e.g., HIV‑exposed infants, malaria‑related gut ischemia)"
+    "Stop feeds; insert nasogastric tube for continuous drainage.",
+    "Give intravenous fluids and correct electrolyte and glucose abnormalities.",
+    "Start broad-spectrum intravenous antibiotics covering gram-negative and anaerobic organisms.",
+    "Obtain serial abdominal X-rays to detect pneumatosis or free air.",
+    "Consult paediatric surgery early for perforation, clinical deterioration or failure to improve.",
+    "Restart feeds slowly only after clinical improvement and normal examinations."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The classic presentation is a preterm infant on feeds who develops abdominal distension, feeding intolerance, and systemic signs.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics treat bacterial translocation and sepsis in NEC. Choice depends on local resistance patterns and neonatal safety.",
    "b": [
-    "Sudden feeding intolerance, gastric residuals, or vomiting",
-    "Abdominal distension with visible bowel loops",
-    "Occult or overt blood in stool",
-    "Lethargy, temperature instability, apnea, bradycardia",
-    "Metabolic acidosis and rising CRP"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm NEC, assess severity, and identify complications while being mindful of limited resources.",
+    "Ampicillin: cell-wall inhibitor; poor oral absorption, given intravenously; renally eliminated; hypersensitivity and diarrhoea; avoid in penicillin allergy; monitor renal function and rash.",
+    "Gentamicin: inhibits bacterial protein synthesis; poor oral absorption, given intravenously; renally eliminated; nephrotoxicity, ototoxicity; avoid with other nephrotoxic drugs; monitor renal function and drug levels.",
+    "Metronidazole: damages anaerobic DNA; good oral and intravenous absorption; hepatically metabolised; metallic taste and dark urine; avoid in first trimester pregnancy if possible; monitor liver function and neuropathy."
+   ],
    "t": [
     {
-     "a": "Full blood count",
-     "b": "Is there leukocytosis or neutropenia? Abnormal white cell trends support systemic inflammation."
+     "a": "Ampicillin",
+     "b": "Covers gram-positive organisms; given intravenously in neonates."
     },
     {
-     "a": "Serum electrolytes & blood gas",
-     "b": "Is there metabolic acidosis or electrolyte derangement? Guides fluid resuscitation and need for intensive care."
+     "a": "Gentamicin",
+     "b": "Covers gram-negative organisms; given intravenously; requires level monitoring."
     },
     {
-     "a": "C‑reactive protein (CRP)",
-     "b": "Is CRP rising? Helps differentiate NEC from transient feeding intolerance."
-    },
-    {
-     "a": "Abdominal radiograph (first line)",
-     "b": "Does it show pneumatosis, portal gas, or free air? Determines stage and need for surgery."
-    },
-    {
-     "a": "Abdominal ultrasound (if X‑ray unavailable or equivocal)",
-     "b": "Can it demonstrate bowel wall thickening, absent peristalsis, or early gas? Provides bedside assessment."
+     "a": "Metronidazole",
+     "b": "Covers anaerobes; oral or intravenous; watch for neurological effects."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Early recognition of deterioration prevents mortality.",
+   "h": "Complications and red flags",
+   "p": "Necrotising enterocolitis is bowel-wall inflammation and necrosis in newborns, especially premature infants. It can rapidly progress to perforation, peritonitis and sepsis.",
    "b": [
-    "Rapid abdominal distension with tense abdomen",
-    "Persistent metabolic acidosis despite resuscitation",
-    "Portal venous gas or pneumoperitoneum on imaging",
-    "Signs of shock: hypotension, poor perfusion, lethargy",
-    "Development of short‑bowel syndrome after extensive resection"
+    "Pneumatosis intestinalis means gas in the bowel wall seen on abdominal X-ray.",
+    "Portal venous gas means gas in the liver veins and suggests severe disease.",
+    "Free air under the diaphragm means bowel perforation and is a surgical emergency.",
+    "Abdominal distension, bilious aspirate, blood in stool and temperature instability are red flags.",
+    "Sepsis signs include lethargy, apnoea, poor perfusion and hypotension.",
+    "Complications include intestinal stricture, short bowel syndrome, malabsorption and sepsis."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management follows a stepwise algorithm: bowel rest, broad‑spectrum antibiotics, supportive care, and surgery when perforation or clinical decline occurs.",
+   "h": "Special groups",
+   "p": "NEC mainly affects premature and very-low-birth-weight newborns. Other groups are rarely affected.",
    "b": [
-    "NPO (nil per os) and gastric decompression with a nasogastric tube",
-    "IV fluid resuscitation to maintain perfusion; use isotonic crystalloids, monitor electrolytes",
-    "Broad‑spectrum IV antibiotics covering Gram‑positive, Gram‑negative and anaerobes (e.g., ampicillin + gentamicin + metronidazole) – chosen for neonatal safety and coverage of common gut flora",
-    "Avoid fluoroquinolones and vancomycin unless culture‑directed; they have toxicity concerns in neonates",
-    "Serial abdominal exams and radiographs every 12–24 h",
-    "Surgical consultation early; perform laparotomy or peritoneal drainage if perforation, worsening pneumatosis, or clinical deterioration despite maximal medical therapy"
+    "Pregnancy: NEC does not occur in pregnant people; prematurity risk rises with early delivery.",
+    "Breastfeeding: mother's own milk lowers NEC risk compared with formula feeding.",
+    "Newborns and children: risk is highest in preterm infants under 32 weeks and very low birth weight.",
+    "Older people: NEC is not a disease of older adults.",
+    "Kidney disease: no specific NEC link; fluid and electrolyte balance must be watched.",
+    "Liver disease: no specific NEC link; parenteral nutrition can affect liver function.",
+    "HIV: no specific NEC link; maternal HIV status does not change neonatal NEC risk."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After recovery, focus on nutrition, growth monitoring, and preventing recurrence.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on feeding practices and infection control in preterm infants. Survivors need growth and developmental follow-up.",
    "b": [
-    "Gradual re‑introduction of feeds with human milk whenever possible",
-    "Consider probiotic supplementation (Lactobacillus + Bifidobacterium) if locally available and evidence‑based",
-    "Monitor growth parameters weekly for the first month, then monthly",
-    "Educate caregivers on signs of feeding intolerance and when to seek care"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic NEC in the newborn must be distinguished to avoid inappropriate treatment.",
-   "b": [
-    "Spontaneous intestinal perforation – occurs earlier, usually stage I‑II, no pneumatosis, often single‑site perforation",
-    "Sepsis with gut hypoperfusion – systemic signs present but no intramural gas",
-    "Milk protein allergy – presents with blood‑streaked stool but lacks radiographic gas"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain investigations may be falsely reassuring.",
-   "b": [
-    "Early X‑ray may be normal; rely on clinical suspicion and repeat imaging",
-    "CRP can be normal in the first 12 h of NEC; trend over 24–48 h",
-    "Blood cultures are negative in up to 50 % of NEC cases; do not withhold antibiotics"
+    "Primary prevention: use mother's own milk or donor human milk when available.",
+    "Secondary prevention: start feeds slowly and stop feeds if abdominal signs appear.",
+    "Tertiary prevention: treat strictures and short bowel to prevent malnutrition and liver disease.",
+    "Vaccination: no vaccine prevents NEC; routine infant immunisations prevent sepsis.",
+    "Screening: watch preterm infants for feeding intolerance, distension and blood in stool.",
+    "Public health: promote antenatal care, preterm birth prevention and neonatal infection control."
+   ],
+   "t": [
+    {
+     "a": "Abdominal X-ray",
+     "b": "Shows pneumatosis intestinalis, portal venous gas or free air indicating perforation."
+    },
+    {
+     "a": "Serial abdominal exams",
+     "b": "Track distension, tenderness and discolouration to detect deterioration early."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden abdominal distension with tense abdomen",
-  "Evidence of perforation on imaging",
-  "Rapid cardiovascular collapse or refractory shock",
-  "Persistent metabolic acidosis despite fluids"
+  "bloody stools",
+  "abdominal distension",
+  "bilious vomiting",
+  "lethargy",
+  "temperature instability",
+  "apnoea",
+  "feeding intolerance"
  ],
  "faq": [
   {
-   "q": "Why is human milk protective against NEC?",
-   "a": "It contains immunoglobulins, lactoferrin and beneficial bacteria that promote a healthy gut microbiome and reduce inflammation."
+   "q": "What is necrotising enterocolitis?",
+   "a": "An acute inflammatory and ischaemic injury of the neonatal intestine that can progress to bowel-wall necrosis, perforation and sepsis."
   },
   {
-   "q": "Can NEC occur in term infants?",
-   "a": "Rarely, usually when there are additional risk factors such as congenital heart disease, severe hypoxia, or formula feeding."
+   "q": "Who is most at risk?",
+   "a": "Premature and very-low-birth-weight infants, especially after oral feeding is started."
   },
   {
-   "q": "When is surgery indicated?",
-   "a": "When there is pneumoperitoneum, clinical deterioration despite optimal medical therapy, or localized necrotic bowel identified on imaging."
+   "q": "What is the key imaging finding?",
+   "a": "Pneumatosis intestinalis, meaning gas within the bowel wall, seen on abdominal X-ray."
   }
  ],
  "exam": [
-  "What bedside signs would make you suspect NEC in a preterm infant on feeds? — Abdominal distension, feeding intolerance, bloody stools, lethargy, and systemic instability.",
-  "How does Bell’s stage II differ from stage I, and how does that change management? — Stage II shows radiographic pneumatosis; management escalates to NPO, antibiotics, and close monitoring.",
-  "Why is formula feeding a stronger risk factor than breast milk? — Formula lacks protective immunologic factors and promotes dysbiosis, increasing inflammatory injury.",
-  "A neonate on feeds develops abdominal distension but the first X‑ray is normal. What is your next step? — Continue NPO, start empiric antibiotics, and repeat imaging in 12‑24 h.",
-  "What are the indications for peritoneal drainage versus laparotomy in NEC? — Drainage for unstable infants with perforation when immediate surgery is not feasible; laparotomy for localized necrosis or failure of drainage.",
-  "Explain why broad‑spectrum antibiotics must cover anaerobes in NEC. — Gut flora includes anaerobes that can translocate through necrotic mucosa; omission risks uncontrolled sepsis.",
-  "How would you modify management if the infant is HIV‑exposed and you lack access to IV antibiotics? — Use the most available neonatal‑safe antibiotics, ensure strict aseptic technique, and prioritize early transfer to a higher‑level centre.",
-  "What long‑term complication should you monitor for after surgical NEC? — Short‑bowel syndrome leading to malabsorption and growth failure."
+  "What is the most common acquired gastrointestinal emergency in neonates? — Necrotising enterocolitis, especially in premature and very-low-birth-weight infants.",
+  "What is the typical timing of onset? — Most often after initiation of oral feeding.",
+  "What abdominal X-ray finding supports the diagnosis? — Pneumatosis intestinalis, gas within the bowel wall.",
+  "What complication may follow transmural necrosis? — Bowel perforation leading to peritonitis and sepsis.",
+  "Why is oral feeding stopped when NEC is suspected? — To rest the intestine and reduce the risk of progression to perforation.",
+  "What initial intravenous support is given? — Intravenous fluids and broad-spectrum antibiotics.",
+  "When is surgery indicated? — For perforation, clinical deterioration despite medical treatment, or persistent pneumoperitoneum.",
+  "What long-term problem can follow extensive bowel resection? — Short bowel syndrome with malabsorption.",
+  "How does NEC differ from toxic megacolon in ulcerative colitis? — NEC affects neonates and shows bowel-wall gas; toxic megacolon is colonic dilatation in ulcerative colitis.",
+  "What is a major complication of NEC? — Sepsis."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-week preterm infant develops abdominal distension and bloody stools 5 days after initiation of feeds. Which finding on abdominal X-ray confirms the diagnosis of necrotising enterocolitis?",
+   "o": [
+    "Pneumoperitoneum alone",
+    "Portal venous gas",
+    "Bowel wall thickening >3mm",
+    "Free subdiaphragmatic air",
+    "Multiple pneumatosis intestinalis"
+   ],
+   "a": 4,
+   "e": "Pneumatosis intestinalis (gas within bowel wall) is the hallmark radiographic sign of NEC. Portal venous gas may be present but is not the primary diagnostic finding. Pneumoperitoneum indicates perforation, a complication, not the initial diagnosis."
+  },
+  {
+   "q": "Which clinical sign is most suggestive of impending perforation in a neonate with suspected necrotising enterocolitis?",
+   "o": [
+    "Persistent grunting",
+    "Abdominal wall erythema",
+    "Fixed, board-like abdomen",
+    "Intermittent bilious vomiting",
+    "Sunken fontanelle"
+   ],
+   "a": 2,
+   "e": "A fixed, board-like abdomen indicates peritonitis from perforation. Other signs like grunting suggest respiratory compromise, vomiting is non-specific, and sunken fontanelle indicates dehydration, not acute perforation."
+  },
+  {
+   "q": "In a term neonate presenting with abdominal distension and pneumatosis intestinalis on X-ray, which investigation is most critical to exclude surgical emergencies before initiating medical management?",
+   "o": [
+    "C-reactive protein",
+    "Blood culture",
+    "Abdominal ultrasound",
+    "Electrolytes",
+    "Cranial ultrasound"
+   ],
+   "a": 2,
+   "e": "Abdominal ultrasound can assess bowel wall integrity and detect free intraperitoneal fluid, helping differentiate medical from surgical NEC. Blood culture is for sepsis screening but does not exclude perforation. CRP takes time to rise."
+  },
+  {
+   "q": "Which gas pattern on abdominal X-ray in a neonate strongly suggests necrotising enterocolitis rather than simple gastric distension?",
+   "o": [
+    "Linear gas in stomach only",
+    "Pneumopericardium",
+    "Pneumatosis intestinalis",
+    "Subcutaneous emphysema of chest",
+    "Reticular lung pattern"
+   ],
+   "a": 2,
+   "e": "Pneumatosis intestinalis (intramural gas) is characteristic of NEC. Subcutaneous emphysema may occur with perforation but is not specific. Gas in stomach only is normal physiology in neonates."
+  },
+  {
+   "q": "A neonate with necrotising enterocolitis develops temperature instability and metabolic acidosis. Which laboratory finding best indicates progression to sepsis?",
+   "o": [
+    "WBC count >15,000/mm³",
+    "Platelet count <100,000/mm³",
+    "Blood culture positivity",
+    "Reticulocyte count elevation",
+    "Serum calcium <7 mg/dL"
+   ],
+   "a": 1,
+   "e": "Thrombocytopenia (platelets <100,000) is an early sign of sepsis and gut bacterial translocation in NEC. WBC may be normal or low. Blood culture is definitive but takes time; thrombocytopenia is an immediate red flag."
+  },
+  {
+   "q": "Which finding on abdominal X-ray in a neonate with suspected necrotising enterocolitis indicates pneumatosis intestinalis?",
+   "o": [
+    "Radiolucent areas within bowel wall",
+    "Free air under diaphragm",
+    "Multiple gallstones",
+    "Calcified abdominal mass",
+    "Pulmonary edema"
+   ],
+   "a": 0,
+   "e": "Pneumatosis intestinalis appears as radiolucent (dark) areas within the bowel wall on X-ray. Free subdiaphragmatic air indicates perforation, a different sign. Gallstones and pulmonary edema are unrelated."
+  },
+  {
+   "q": "A preterm infant on day 10 of life develops feeding intolerance, abdominal distension and bloody stools. Abdominal radiograph shows pneumatosis intestinalis. Which initial management step is most appropriate?",
+   "o": [
+    "Continue enteral feeds with close monitoring",
+    "Stop enteral feeds and start intravenous fluids",
+    "Give oral antibiotics immediately",
+    "Perform urgent laparotomy",
+    "Request cranial ultrasound first"
+   ],
+   "a": 1,
+   "e": "Necrotising enterocolitis requires stopping enteral feeds and giving intravenous fluids while awaiting sepsis work-up. Continuing feeds can worsen bowel injury. Surgery is reserved for perforation or deterioration. Cranial ultrasound is not the first step."
+  },
+  {
+   "q": "A neonate with suspected necrotising enterocolitis develops abdominal wall erythema and a palpable abdominal mass. Which complication is most likely?",
+   "o": [
+    "Simple ileus",
+    "Bowel perforation with peritonitis",
+    "Physiological jaundice",
+    "Neonatal hypoglycemia",
+    "Transient tachypnea"
+   ],
+   "a": 1,
+   "e": "Abdominal wall erythema and a mass suggest perforation with peritonitis, a surgical complication. The other options do not explain these local abdominal signs."
+  },
+  {
+   "q": "Which infant is at highest risk of developing necrotising enterocolitis?",
+   "o": [
+    "Term infant born at 40 weeks",
+    "Preterm very-low-birth-weight infant",
+    "Infant with physiological jaundice",
+    "Infant with transient tachypnea",
+    "Infant with mild congenital heart murmur"
+   ],
+   "a": 1,
+   "e": "Necrotising enterocolitis predominantly affects premature very-low-birth-weight infants because of intestinal immaturity and impaired barrier function. The other groups are not the classic high-risk population."
+  },
+  {
+   "q": "A stable preterm infant with suspected necrotising enterocolitis has no perforation on imaging. What is the next step in management?",
+   "o": [
+    "Immediate exploratory laparotomy",
+    "Non-operative management with bowel rest and intravenous antibiotics",
+    "Oral feeding to stimulate bowel recovery",
+    "Observation without any treatment",
+    "Urgent cranial ultrasound"
+   ],
+   "a": 1,
+   "e": "Without perforation, management is conservative: stop feeds, give intravenous fluids and antibiotics, and monitor closely. Surgery is indicated for perforation or clinical deterioration."
+  },
+  {
+   "q": "Which abdominal radiograph finding supports necrotising enterocolitis?",
+   "o": [
+    "Normal bowel gas pattern",
+    "Pneumatosis intestinalis",
+    "Dilated urinary bladder",
+    "Enlarged liver shadow",
+    "Free fluid in the chest only"
+   ],
+   "a": 1,
+   "e": "Pneumatosis intestinalis, gas within the bowel wall, is a characteristic radiographic sign of necrotising enterocolitis. The other findings are not specific to this disease."
+  },
+  {
+   "q": "A neonate with necrotising enterocolitis develops bilious vomiting and a tender distended abdomen. What does this suggest?",
+   "o": [
+    "Resolved disease",
+    "Progressive bowel necrosis or obstruction",
+    "Normal feeding response",
+    "Simple constipation",
+    "Improved perfusion"
+   ],
+   "a": 1,
+   "e": "Bilious vomiting with abdominal distension and tenderness indicates worsening intestinal injury, possible necrosis or obstruction, requiring urgent reassessment and possible surgery."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define necrotising enterocolitis and state the age group most affected.",
+   "marks": 5,
+   "answer": "Necrotising enterocolitis is an acquired inflammatory disease of the neonatal intestine that can progress to transmural necrosis, perforation and sepsis. It mainly affects premature and very-low-birth-weight infants, most often after oral feeding is started."
+  },
+  {
+   "q": "List three abdominal examination findings in necrotising enterocolitis.",
+   "marks": 5,
+   "answer": "Abdominal distension, abdominal tenderness, and a palpable abdominal mass. Other signs include discoloured abdominal wall and visible bowel loops."
+  },
+  {
+   "q": "Name two abdominal X-ray findings that support necrotising enterocolitis.",
+   "marks": 5,
+   "answer": "Pneumatosis intestinalis, which is gas within the bowel wall, and portal venous gas. Free intraperitoneal gas indicates perforation."
+  },
+  {
+   "q": "State two initial management steps for suspected necrotising enterocolitis.",
+   "marks": 5,
+   "answer": "Stop oral feeds and start intravenous fluids. Insert a nasogastric tube for decompression and begin broad-spectrum intravenous antibiotics."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management and complications of necrotising enterocolitis.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Necrotising enterocolitis mainly affects premature and very-low-birth-weight infants. Risk factors include intestinal immaturity, abnormal intestinal colonisation, impaired intestinal barrier, and hypoperfusion or hypoxic-ischaemic injury. It most often occurs when oral feeding is initiated. **Mechanism (4 marks)** Dysregulated inflammation causes mucosal injury that can extend through all layers of the bowel wall. Transmural necrosis may lead to perforation, spillage of intestinal contents, peritonitis and sepsis. **Features (4 marks)** Infants present with feeding intolerance, bilious gastric aspirates, abdominal distension and tenderness. There may be visible bowel loops, abdominal wall discolouration, a palpable mass, lethargy, temperature instability, apnoea and shock. **Investigations (4 marks)** Abdominal X-ray shows pneumatosis intestinalis, portal venous gas, dilated bowel loops or free gas indicating perforation. Blood tests may show sepsis, electrolyte disturbance and metabolic acidosis. Blood and stool cultures may be sent. **Management (4 marks)** Stop oral feeds, insert a nasogastric tube and give intravenous fluids. Start broad-spectrum intravenous antibiotics and provide respiratory and circulatory support as needed. Surgical consultation is required for perforation or clinical deterioration. **Complications (4 marks)** Complications include sepsis, bowel necrosis, perforation, peritonitis, intestinal stricture, poor bowel function and short bowel syndrome. Death can occur in severe cases."
+  }
  ],
  "related": [
-  "Spontaneous intestinal perforation",
-  "Neonatal sepsis",
-  "Prematurity‑related gut immaturity",
-  "Feeding intolerance in preterm infants",
-  "Probiotic use in neonates"
+  "prematurity",
+  "very low birth weight",
+  "pneumatosis intestinalis",
+  "neonatal sepsis",
+  "short bowel syndrome",
+  "abdominal X-ray",
+  "bowel perforation",
+  "enteral feeding"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-07",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

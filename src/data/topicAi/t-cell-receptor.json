@@ -1,132 +1,470 @@
 {
  "medical": true,
+ "clinicalScope": "The T-cell receptor (TCR) is a membrane protein on T lymphocytes that recognizes specific peptide antigens presented by MHC molecules, essential for adaptive immunity.",
+ "title": "T-Cell Receptor Structure and Function",
  "subject": "Microbiology & immunology",
- "summary": "The T‑cell receptor (TCR) is a membrane protein that recognizes peptide antigens presented by MHC molecules, initiating T‑cell activation. Its diversity comes from gene rearrangement, allowing precise immune responses. Clinically, TCR dysfunction underlies many immune disorders.",
- "aka": [],
+ "summary": "T cells use the T-cell receptor (TCR) to detect tiny pieces of germs on infected cells. This allows the body to find and destroy invaders safely.",
+ "aka": [
+  "T-cell antigen receptor"
+ ],
+ "glance": [
+  {
+   "a": "Location",
+   "b": "Found on the surface of T lymphocytes"
+  },
+  {
+   "a": "Structure",
+   "b": "Alpha-beta heterodimer with short cytoplasmic tails"
+  },
+  {
+   "a": "Function",
+   "b": "Recognizes peptide antigens presented by MHC molecules"
+  },
+  {
+   "a": "Key feature",
+   "b": "95% of human TCRs are of the αβ type"
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "TCRs are heterodimers of alpha and beta chains (or gamma/delta in a minority of T cells). They bind peptide‑MHC complexes on antigen‑presenting cells, triggering intracellular signaling that drives proliferation, differentiation, and effector functions.",
+   "h": "Overview and homeostasis",
+   "p": "The T-cell receptor (TCR) is a membrane protein on T lymphocytes that recognizes specific peptide antigens, playing a central role in adaptive immunity and maintaining immune homeostasis.",
    "b": [
-    "Alpha‑beta TCRs dominate adaptive immunity",
-    "Gamma‑delta TCRs are tissue‑resident and respond to non‑classical antigens"
+    "TCR genes rearrange during lymphocyte development to create diverse receptors.",
+    "This diversity allows the immune system to recognize an enormous variety of pathogens.",
+    "The αβ TCR is the most common type, comprising about 95% of human TCRs.",
+    "TCR recognition is highly specific, ensuring the immune system attacks only genuine threats.",
+    "Its short cytoplasmic tails limit intracellular signaling compared to B-cell receptors.",
+    "The TCR complex includes the CD3 proteins, which are essential for signal transduction."
    ],
    "t": [
     {
-     "a": "Flow cytometry for TCR Vβ repertoire",
-     "b": "Assesses clonal expansion; a skewed Vβ usage suggests antigen‑driven proliferation or T‑cell leukemia"
+     "a": "TCR type",
+     "b": "Distinguishes αβ TCRs from γδ TCRs; αβ is the majority"
     },
     {
-     "a": "TCR sequencing",
-     "b": "Identifies somatic rearrangements; useful in diagnosing T‑cell malignancies and monitoring minimal residual disease"
+     "a": "Gene rearrangement",
+     "b": "Occurs in developing lymphocytes to generate receptor diversity"
     }
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "T cells are lymphocytes that develop in the thymus. Gene rearrangement of TCR loci (TCRα, TCRβ, TCRγ, TCRδ) occurs during thymic selection, creating a diverse receptor repertoire capable of recognizing any peptide presented by MHC.",
+   "h": "Normal physiology step by step",
+   "p": "The TCR recognizes peptide antigens presented by major histocompatibility complex (MHC) molecules on the surface of other cells, initiating a cascade of events that leads to an immune response.",
    "b": [
-    "Positive selection favors TCRs that bind self‑MHC with low affinity",
-    "Negative selection eliminates high‑affinity self‑reactive TCRs"
-   ]
-  },
-  {
-   "h": "Transmission and life cycle",
-   "p": "TCRs are not transmitted; they are intrinsic to T cells. Their life cycle follows T‑cell maturation: progenitor → double‑positive thymocyte → single‑positive mature T cell, then peripheral activation upon antigen encounter.",
-   "b": [
-    "No infectious agent involved"
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "Defects in TCR signaling or repertoire lead to immunodeficiency, autoimmunity, or T‑cell leukemias. Superantigens (e.g., TSST‑1) bind outside the peptide groove, cross‑linking MHC II and TCR, causing massive nonspecific activation and cytokine storm.",
-   "b": [
-    "Severe combined immunodeficiency (SCID) – impaired TCR rearrangement",
-    "T‑cell acute lymphoblastic leukemia – TCR locus translocations",
-    "Autoimmune diseases – aberrant TCR specificity"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is guided by immune dysfunction. Laboratory confirmation uses flow cytometry, TCR sequencing, and functional assays (e.g., calcium flux).",
-   "b": [
-    "Low T‑cell counts with normal B cells suggest TCR defect"
+    "The TCR binds to a peptide-MHC complex on an antigen-presenting cell.",
+    "This binding is highly specific, requiring precise fit between the receptor and the complex.",
+    "Upon binding, the TCR complex activates intracellular signaling pathways via CD3 proteins.",
+    "This activation leads to T-cell proliferation, differentiation, and effector function.",
+    "The TCR does not bind to free antigens in the extracellular space.",
+    "It specifically recognizes antigens that are processed and presented by MHC molecules."
    ],
    "t": [
     {
-     "a": "Lymphocyte subset analysis",
-     "b": "Differentiates T‑cell lymphopenia from B‑cell or NK‑cell disorders"
+     "a": "Antigen presentation",
+     "b": "TCR recognizes peptide antigens only when presented by MHC"
     },
     {
-     "a": "TCR excision circle (TREC) assay",
-     "b": "Measures recent thymic emigrants; low TRECs indicate impaired thymic output"
+     "a": "Binding specificity",
+     "b": "Ensures the immune system responds to genuine threats"
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Management focuses on treating underlying cause and providing supportive care. Infections are treated aggressively; immunoglobulin may be given for antibody‑deficient patients. For T‑cell malignancies, chemotherapy or targeted therapy is used.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "The TCR is a heterodimer composed of an α and a β chain, each with variable and constant regions, and it signals through associated CD3 proteins to initiate T-cell activation.",
    "b": [
-    "Antibiotics for opportunistic infections",
-    "Immunoglobulin for hypogammaglobulinemia"
+    "The TCR αβ heterodimer has a structure similar to an immunoglobulin fragment.",
+    "Each chain has a variable (V) region and a constant (C) region.",
+    "The variable regions form the antigen-binding site, determining receptor specificity.",
+    "The cytoplasmic tails of the TCR chains are very short and non-signaling.",
+    "The CD3 proteins (γ, δ, ε, ζ) contain ITAMs that are crucial for signaling.",
+    "Binding of the TCR to its antigen triggers phosphorylation of the ITAMs."
    ],
    "t": [
     {
-     "a": "Allogeneic stem cell transplant",
-     "b": "Restores normal TCR repertoire in severe immunodeficiency or leukemia"
+     "a": "Heterodimer structure",
+     "b": "Alpha and beta chains form the antigen-binding site"
     },
     {
-     "a": "Corticosteroids",
-     "b": "Reduce cytokine storm in superantigen exposure"
+     "a": "Signaling complex",
+     "b": "CD3 proteins transmit the signal from the TCR"
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that TCR diversity is generated by V(D)J recombination. Superantigens bypass the peptide groove, leading to polyclonal T‑cell activation. In low‑resource settings, a simple lymphocyte count and CD4/CD8 ratio can hint at TCR‑related disorders.",
+   "h": "Regulation and feedback",
+   "p": "The immune system uses several mechanisms to regulate TCR signaling, preventing excessive activation and maintaining tolerance to self-antigens, which is critical for preventing autoimmune diseases.",
    "b": [
-    "TSST‑1 causes fever, rash, hypotension; treat with fluids and antibiotics"
+    "Positive selection in the thymus ensures T cells can recognize self-MHC.",
+    "Negative selection eliminates T cells that strongly react to self-antigens.",
+    "Co-stimulatory signals, such as CD28 binding to B7, are required for full activation.",
+    "CTLA-4 is an inhibitory receptor that downregulates T-cell activation.",
+    "Regulatory T cells (Tregs) suppress the activity of other T cells.",
+    "This multi-layered regulation prevents autoimmunity and controls the magnitude of the immune response."
    ],
    "t": [
     {
-     "a": "CD4 count",
-     "b": "Low CD4 indicates T‑cell deficiency; guides prophylaxis"
+     "a": "Thymic selection",
+     "b": "Ensures T cells are self-MHC restricted and self-tolerant"
+    },
+    {
+     "a": "Co-stimulation",
+     "b": "Required for full T-cell activation and prevents anergy"
     }
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "The T-cell receptor sits on T cells and lets them recognize peptide fragments presented by major histocompatibility complex molecules. This links immune surveillance in skin, lungs, gut and blood to defence against infection and cancer.",
+   "b": [
+    "T cells patrol blood and lymph and enter infected or inflamed tissues through adhesion molecules and chemokine signals.",
+    "TCR recognition of peptide-major histocompatibility complex activates helper T cells that support antibody production by B cells.",
+    "Cytotoxic T cells use TCR recognition to kill virus-infected cells and some tumour cells directly.",
+    "Regulatory T cells use TCR signals to restrain immune responses and limit autoimmunity in multiple organs.",
+    "Skin, respiratory and gut mucosa rely on local T-cell responses controlled through TCR antigen recognition.",
+    "Thymic selection shapes the TCR repertoire so T cells respond to foreign peptides while avoiding self-reactivity."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal TCR function depends on gene rearrangement, thymic selection and co-receptor expression. Genetic variation, age and immune status alter the available T-cell repertoire.",
+   "b": [
+    "TCR alpha and beta chain genes rearrange during thymic development to create diverse antigen specificity.",
+    "Positive selection keeps T cells able to bind self-major histocompatibility molecules weakly.",
+    "Negative selection removes strongly self-reactive T cells to reduce autoimmune risk.",
+    "CD4 co-receptor directs recognition of major histocompatibility class II; CD8 directs class I recognition.",
+    "HLA gene variation influences which peptides can be presented and recognized by the TCR.",
+    "Thymic output falls with age, reducing new naive T-cell diversity."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Abnormal TCR signalling or recognition can cause immunodeficiency, autoimmunity or uncontrolled activation. Superantigens bypass normal peptide presentation and trigger massive cytokine release.",
+   "b": [
+    "TCR gene rearrangements are used as clonal markers in T-cell acute lymphoblastic leukaemia and lymphomas.",
+    "Toxic shock syndrome toxin-1 cross-links major histocompatibility class II and TCR outside the antigen groove.",
+    "This superantigen activates many T cells nonspecifically and causes fever, rash, hypotension and organ dysfunction.",
+    "Failure of negative selection can leave autoreactive T cells that attack body tissues.",
+    "Poor TCR diversity after chemotherapy or HIV reduces responses to new pathogens.",
+    "Defective TCR signalling causes severe combined immunodeficiency with absent T-cell function."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "TCR-related disease presents with recurrent infections, autoimmune features, or signs of T-cell malignancy. Toxic shock syndrome toxin-1 causes an acute toxin-mediated illness.",
+   "b": [
+    "Recurrent or severe infections suggest impaired T-cell recognition from low TCR diversity or function.",
+    "Autoimmune disease may follow escape of self-reactive T cells through defective thymic selection.",
+    "T-cell leukaemia or lymphoma shows clonal TCR gene rearrangement on testing.",
+    "Toxic shock syndrome toxin-1 illness causes fever, diffuse rash, low blood pressure and multi-organ dysfunction.",
+    "NK cells lack TCR and kill cells with reduced major histocompatibility class I expression.",
+    "Superantigen exposure can produce widespread inflammation without a conventional antigen-specific response."
+   ],
+   "t": [
+    {
+     "a": "TCR gene rearrangement studies",
+     "b": "Detects clonal T-cell populations in suspected T-cell leukaemia or lymphoma."
+    },
+    {
+     "a": "T-cell subset counts",
+     "b": "Measures CD4 and CD8 T cells to assess cellular immunity in immunodeficiency."
+    },
+    {
+     "a": "HLA typing",
+     "b": "Identifies major histocompatibility variants linked to disease risk or drug reactions."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "The T-cell receptor (TCR) is a surface protein on T cells that binds peptide fragments presented by major histocompatibility complex molecules. Testing TCR genes or proteins helps classify T-cell cancers and study immune recognition.",
+   "b": [
+    "TCR gene rearrangement studies show whether a T-cell population is clonal, supporting T-cell malignancy rather than reactive expansion.",
+    "TCR flow cytometry identifies abnormal T-cell surface phenotypes and missing normal markers in suspected T-cell lymphoma.",
+    "TCR beta chain sequencing measures T-cell diversity after immune suppression, infection, or stem-cell transplant.",
+    "TCR immunohistochemistry stains tissue sections to highlight T-cell infiltrates in biopsies.",
+    "TCR repertoire analysis is a research tool, not a routine ward diagnostic test in most low-resource hospitals."
+   ],
+   "t": [
+    {
+     "a": "TCR gene rearrangement by PCR or next-generation sequencing",
+     "b": "Answers whether T cells are clonal. A dominant rearrangement supports T-cell leukemia or lymphoma; a polyclonal pattern suggests reactive inflammation."
+    },
+    {
+     "a": "TCR flow cytometry on blood or marrow",
+     "b": "Answers the immunophenotype. Aberrant CD expression with TCR positivity supports T-lineage acute lymphoblastic leukemia or T-cell lymphoma."
+    },
+    {
+     "a": "TCR immunohistochemistry on biopsy",
+     "b": "Answers tissue distribution of T cells. Positive staining confirms T-cell presence but does not by itself prove malignancy."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "TCR biology explains how T cells distinguish self from non-self and why some T-cell cancers arise from faulty gene rearrangement. It underpins classification of T-lineage acute lymphoblastic leukemia and certain lymphomas.",
+   "b": [
+    "TCR rearrangement helps separate T-lineage ALL from B-lineage ALL, which changes treatment planning.",
+    "Superantigens such as toxic shock syndrome toxin-1 bind MHC class II and TCR outside the antigen groove, causing massive cytokine release.",
+    "Patients with superantigen illness develop fever, diffuse rash, low blood pressure, and possible multi-organ failure.",
+    "TCR diversity falls after chemotherapy, severe infection, or stem-cell transplant, raising infection risk.",
+    "HLA molecules shape TCR selection in the thymus and influence graft rejection and autoimmune disease risk."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Students often confuse TCR with antibodies or assume all lymphocytes use the same receptor. These errors distort understanding of cell-mediated immunity and lymphoma classification.",
+   "b": [
+    "TCR is on T cells only; B cells use B-cell receptors and immunoglobulins instead.",
+    "NK cells lack TCR and instead kill cells with reduced MHC class I expression.",
+    "TCR recognizes peptide bound to MHC, not free soluble antigen like antibody.",
+    "A positive TCR stain does not prove cancer; reactive T cells also stain positive.",
+    "TCR gene rearrangement testing is not routinely available at district hospitals in East Africa."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners test TCR structure, antigen recognition, superantigen effects, and use of TCR studies in T-cell malignancies. Link mechanism to clinical features and test interpretation.",
+   "b": [
+    "Draw TCR as alpha and beta chains with short cytoplasmic tails linked to CD3 signaling complexes.",
+    "Explain that peptide-MHC binding occurs in the antigen-binding groove, not on free antigen.",
+    "Describe superantigen cross-linking of MHC II and TCR causing cytokine storm and shock.",
+    "Distinguish T-lineage ALL by TCR rearrangement from B-lineage ALL by immunoglobulin rearrangement.",
+    "State that flow cytometry and PCR for TCR are specialized tests often referred to central laboratories."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe rash with fever and hypotension (possible toxic shock syndrome)",
-  "Persistent lymphopenia with recurrent infections"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the difference between TCR and BCR?",
-   "a": "TCR recognizes peptide‑MHC complexes; BCR binds free antigens directly."
+   "q": "What is the T-cell receptor?",
+   "a": "A membrane protein on T cells that recognizes peptide antigens presented by MHC molecules."
   },
   {
-   "q": "Can TCR defects be inherited?",
-   "a": "Yes, mutations in recombination genes (RAG1/2) or TCR loci can cause inherited immunodeficiencies."
+   "q": "Which cells do not express T-cell receptors?",
+   "a": "Natural killer cells do not express T-cell receptors."
   },
   {
-   "q": "Why do superantigens cause such a strong reaction?",
-   "a": "They bind outside the antigen groove, activating many T cells simultaneously, releasing massive cytokines."
+   "q": "What is a superantigen example?",
+   "a": "TSST-1 cross-links MHC class II and T-cell receptor outside the normal antigen groove."
+  },
+  {
+   "q": "What is the most common T-cell receptor type?",
+   "a": "Alpha-beta T-cell receptor, making up about 95 percent of human T-cell receptors."
+  },
+  {
+   "q": "What happens in T-cell acute lymphoblastic leukemia?",
+   "a": "T-cell receptor gene rearrangement occurs as cells exit the thymic medulla, with possible T-cell receptor locus translocations."
   }
  ],
  "exam": [
-  "Explain how V(D)J recombination generates TCR diversity and its clinical significance.",
-  "Describe the pathophysiology of toxic shock syndrome caused by TSST‑1 and outline initial management.",
-  "Differentiate between TCR‑mediated immunodeficiency and B‑cell immunodeficiency based on laboratory findings."
+  "Describe the structure of the alpha-beta T-cell receptor — immunoglobulin-like fragment with very short cytoplasmic tails.",
+  "Compare T-cell receptor and B-cell receptor antigen recognition — T-cell receptor recognizes peptide bound to MHC, B-cell receptor recognizes native antigen.",
+  "Explain why natural killer cells lack T-cell receptors — they respond to absent or altered MHC class I instead of specific peptide antigen.",
+  "Describe how TSST-1 causes toxic shock — cross-links MHC class II and T-cell receptor outside the antigen groove, causing massive cytokine release.",
+  "List clinical features of superantigen-mediated activation — fever, diffuse rash, hypotension, multi-organ dysfunction.",
+  "Explain the role of HLA in T-cell receptor development — influences thymic selection, peripheral tolerance, and immune responses.",
+  "Describe T-cell receptor gene rearrangement — occurs during T-cell maturation as cells exit the thymic medulla.",
+  "Distinguish T-lineage from B-lineage acute lymphoblastic leukemia — based on immunoglobulin and T-cell receptor gene rearrangement and expression.",
+  "Name chromosomal features of pre-T acute lymphoblastic leukemia — diverse aberrations including T-cell receptor locus translocations.",
+  "Explain peripheral tolerance in relation to T-cell receptor — HLA-influenced mechanisms prevent autoreactive T-cell responses."
+ ],
+ "mcqs": [
+  {
+   "q": "A 22-year-old with acute lymphoblastic leukaemia has leukaemic blasts expressing T-cell receptor genes. What does this indicate about the cell lineage?",
+   "o": [
+    "B-lineage ALL",
+    "T-lineage ALL",
+    "Myeloid leukaemia",
+    "NK-cell leukaemia",
+    "Plasma cell leukaemia"
+   ],
+   "a": 1,
+   "e": "TCR gene rearrangement occurs in developing T lymphocytes, so blasts expressing TCR molecules are classified as T-lineage ALL. B-lineage ALL rearranges immunoglobulin genes instead."
+  },
+  {
+   "q": "Which cell type does not express a T-cell receptor?",
+   "o": [
+    "CD4 T cell",
+    "CD8 T cell",
+    "Gamma-delta T cell",
+    "Natural killer cell",
+    "Regulatory T cell"
+   ],
+   "a": 3,
+   "e": "Natural killer cells lack T-cell receptors and instead respond to cells that fail to display MHC class I properly. All listed T-cell subsets express TCRs."
+  },
+  {
+   "q": "A patient with toxic shock syndrome has fever, diffuse rash and hypotension. Which mechanism explains the T-cell activation by TSST-1?",
+   "o": [
+    "TSST-1 binds peptide in the normal antigen groove",
+    "TSST-1 cross-links MHC class II and TCR outside the antigen groove",
+    "TSST-1 directly activates B cells to produce antibody",
+    "TSST-1 blocks MHC class I expression on all nucleated cells",
+    "TSST-1 is a conventional superantigen that activates only CD8 T cells"
+   ],
+   "a": 1,
+   "e": "TSST-1 is a superantigen that binds MHC class II and TCR outside the normal peptide groove, causing polyclonal T-cell activation and cytokine release. It is not restricted to CD8 cells."
+  },
+  {
+   "q": "What structural feature is shared by the alpha-beta T-cell receptor and immunoglobulin fragments?",
+   "o": [
+    "Long cytoplasmic tails for intracellular signalling",
+    "Comparable extracellular antigen-recognition structure with short cytoplasmic tails",
+    "Identical constant region genes",
+    "Direct secretion into serum",
+    "Requirement for MHC class I only"
+   ],
+   "a": 1,
+   "e": "The alpha-beta TCR resembles an immunoglobulin fragment in structure and has very short cytoplasmic tails. It is membrane-bound, not secreted."
+  },
+  {
+   "q": "A 6-year-old with suspected T-cell acute lymphoblastic leukaemia has blasts with T-cell receptor locus translocations. At which stage does TCR gene rearrangement mainly occur?",
+   "o": [
+    "In the bone marrow before thymic entry",
+    "As thymocytes exit the thymic medulla",
+    "In peripheral lymph nodes after antigen exposure",
+    "In the spleen during infection",
+    "In the liver during fetal development"
+   ],
+   "a": 1,
+   "e": "TCR gene rearrangement takes place as T cells exit the thymic medulla. T-ALL may show TCR locus translocations among chromosomal aberrations."
+  },
+  {
+   "q": "Which HLA-related process shapes the T-cell receptor repertoire?",
+   "o": [
+    "HLA molecules have no role in T-cell development",
+    "HLA influences TCR development, peripheral tolerance and responses to environmental agents",
+    "HLA only presents antigen to B cells",
+    "HLA deletes all T cells expressing TCR",
+    "HLA directly encodes the TCR alpha chain"
+   ],
+   "a": 1,
+   "e": "HLA molecules influence T-cell receptor development, peripheral tolerance and immune responses. They do not encode TCR chains or delete all TCR-bearing cells."
+  },
+  {
+   "q": "A child with fever, diffuse erythroderma, hypotension and multi-organ dysfunction after a staphylococcal infection is suspected of toxic shock syndrome. Which toxin causes massive nonspecific T-cell activation by cross-linking MHC class II and the T-cell receptor outside the antigen groove?",
+   "o": [
+    "TSST-1",
+    "Endotoxin",
+    "Streptolysin O",
+    "Coagulase",
+    "Enterotoxin B"
+   ],
+   "a": 0,
+   "e": "TSST-1 is a superantigen that bridges MHC class II and TCR outside the normal groove, causing cytokine storm. Endotoxin acts via Toll-like receptor 4, not TCR cross-linking. Streptolysin O and coagulase are not superantigens. Enterotoxin B can act as a superantigen but TSST-1 is the classic toxin in staphylococcal toxic shock syndrome."
+  },
+  {
+   "q": "Which cell type does not express a T-cell receptor but kills target cells that fail to display MHC class I properly?",
+   "o": [
+    "Natural killer cell",
+    "Cytotoxic T cell",
+    "Helper T cell",
+    "B cell",
+    "Neutrophil"
+   ],
+   "a": 0,
+   "e": "NK cells lack TCR and recognize missing or altered MHC class I through activating and inhibitory receptors. Cytotoxic and helper T cells express TCR. B cells express B-cell receptors. Neutrophils are phagocytes and do not use MHC class I missing-self recognition."
+  },
+  {
+   "q": "A 14-year-old with mediastinal mass and T-lineage acute lymphoblastic leukaemia shows rearrangement of T-cell receptor genes. At which stage of thymocyte development does TCR gene rearrangement occur?",
+   "o": [
+    "As they exit the thymic medulla",
+    "In the bone marrow",
+    "In peripheral blood",
+    "In the lymph node",
+    "In the spleen"
+   ],
+   "a": 0,
+   "e": "TCR gene rearrangement takes place as thymocytes exit the thymic medulla. B-cell receptor rearrangement occurs in bone marrow. Peripheral blood, lymph nodes and spleen are not sites of primary TCR gene rearrangement."
+  },
+  {
+   "q": "Which feature best distinguishes the alpha-beta T-cell receptor from immunoglobulin?",
+   "o": [
+    "Very short cytoplasmic tails",
+    "Secreted soluble form",
+    "Five constant regions",
+    "J chain",
+    "Complement binding"
+   ],
+   "a": 0,
+   "e": "The alpha-beta TCR resembles an immunoglobulin fragment but has very short cytoplasmic tails and is not secreted. Immunoglobulins can be secreted, have multiple constant regions, may associate with J chain and fix complement; TCR does not."
+  },
+  {
+   "q": "A patient with T-cell large granular lymphocyte leukaemia has clonal TCR gene rearrangement. What does clonal TCR rearrangement indicate in a lymphoid malignancy?",
+   "o": [
+    "Clonal expansion of a single T-cell lineage",
+    "Polyclonal reactive T-cell proliferation",
+    "B-cell lineage malignancy",
+    "Normal thymic output",
+    "NK-cell expansion"
+   ],
+   "a": 0,
+   "e": "Clonal TCR gene rearrangement supports a malignant clone derived from one T cell. Polyclonal rearrangement suggests reactive proliferation. B-cell lineage malignancies show immunoglobulin rearrangement. NK cells do not rearrange TCR genes."
+  },
+  {
+   "q": "Which HLA-related process shapes the T-cell receptor repertoire and peripheral tolerance?",
+   "o": [
+    "Positive and negative selection in the thymus",
+    "Antibody class switching",
+    "Complement activation",
+    "Phagocyte opsonization",
+    "MHC class I loss on target cells"
+   ],
+   "a": 0,
+   "e": "HLA molecules present self-peptides during thymic positive and negative selection, shaping the TCR repertoire and establishing peripheral tolerance. Antibody class switching, complement activation and opsonization are unrelated to TCR selection."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the biochemical structure of the alpha-beta T-cell receptor and its signalling limitation.",
+   "marks": 5,
+   "answer": "The alpha-beta TCR resembles an immunoglobulin fragment with variable alpha and beta chains linked by disulphide bonds. It has very short cytoplasmic tails and cannot signal alone. Signal transduction requires association with the CD3 complex, whose ITAM motifs are phosphorylated after antigen binding."
+  },
+  {
+   "q": "Explain how staphylococcal toxic shock syndrome toxin-1 activates T cells.",
+   "marks": 5,
+   "answer": "TSST-1 is a superantigen that binds outside the peptide groove of MHC class II and cross-links it to the V-beta region of the TCR. This activates a large fraction of T cells nonspecifically, causing massive cytokine release, fever, rash, hypotension and multi-organ dysfunction."
+  },
+  {
+   "q": "How does natural killer cell recognition differ from T-cell receptor recognition?",
+   "marks": 5,
+   "answer": "NK cells do not express TCRs. They destroy target cells that fail to display normal MHC class I molecules, using activating and inhibitory receptors rather than antigen-specific TCR recognition."
+  },
+  {
+   "q": "State the relevance of T-cell receptor gene rearrangement to acute lymphoblastic leukaemia classification.",
+   "marks": 5,
+   "answer": "ALL cells rearrange immunoglobulin and TCR genes. T-lineage ALL shows TCR gene rearrangement, including translocations involving TCR loci, allowing classification as B-lineage or T-lineage ALL."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the structure, antigen recognition, development and clinical relevance of the T-cell receptor.",
+   "marks": 20,
+   "answer": "**Structure and composition (5 marks)** The alpha-beta T-cell receptor is the dominant form, found on about 95 percent of human T cells. It resembles an immunoglobulin fragment, consisting of variable alpha and beta chains joined by disulphide bonds. Each chain has variable and constant regions forming an antigen-binding site. The receptor has very short cytoplasmic tails and cannot initiate signalling by itself. It associates with the CD3 complex, whose immunoreceptor tyrosine-based activation motifs transmit signals into the T cell after ligand binding. **Antigen recognition and MHC restriction (5 marks)** The TCR recognises short peptide fragments presented by major histocompatibility complex molecules. Alpha-beta T cells generally recognise peptide bound to MHC class I or class II, with CD8 co-receptor guiding class I recognition and CD4 guiding class II recognition. The antigen must fit within the peptide-binding groove of the MHC molecule. Gamma-delta T cells form a minority population and may recognise non-peptide antigens without classical MHC restriction. **Development and tolerance (5 marks)** TCR genes rearrange during thymic development. Positive selection retains T cells capable of binding self-MHC, while negative selection removes strongly self-reactive clones. Cells expressing rearranged TCR genes leave the thymic medulla. HLA molecules influence TCR development, peripheral tolerance and responses to environmental agents. Failure of tolerance can permit autoimmunity. **Clinical relevance (5 marks)** Superantigens such as TSST-1 bind MHC class II outside the peptide groove and cross-link it to the TCR V-beta region, causing massive nonspecific T-cell activation and cytokine storm with fever, rash, hypotension and multi-organ dysfunction. ALL cells rearrange immunoglobulin and TCR genes, permitting classification into B-lineage or T-lineage ALL. T-lineage ALL may show chromosomal aberrations including translocations involving TCR loci. NK cells lack TCRs and instead respond to loss of MHC class I on target cells."
+  }
  ],
  "related": [
-  "T‑cell activation",
-  "Superantigens",
-  "Immunodeficiency",
-  "T‑cell leukemia",
-  "MHC class II presentation"
+  "MHC class I",
+  "MHC class II",
+  "CD4 T cells",
+  "CD8 T cells",
+  "Natural killer cells",
+  "Toxic shock syndrome",
+  "T-cell acute lymphoblastic leukemia",
+  "Thymic selection"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "physiology",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
