@@ -12,7 +12,7 @@ export default async function handler(req, res) {
       "Sitemap: https://www.ompathstudy.com/image-sitemap.xml","Sitemap: https://www.ompathstudy.com/dental-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/it-sitemap.xml","Sitemap: https://www.ompathstudy.com/business-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/hospitality-sitemap.xml","Sitemap: https://www.ompathstudy.com/social-sitemap.xml",
-      "Sitemap: https://www.ompathstudy.com/science-sitemap.xml","Sitemap: https://www.ompathstudy.com/research-sitemap.xml","Sitemap: https://www.ompathstudy.com/contributed-sitemap.xml",
+      "Sitemap: https://www.ompathstudy.com/science-sitemap.xml","Sitemap: https://www.ompathstudy.com/research-sitemap.xml","Sitemap: https://www.ompathstudy.com/contributed-sitemap.xml","Sitemap: https://www.ompathstudy.com/feed.xml",
       "","User-agent: Google-Extended","Disallow: /","",
       "User-agent: GPTBot","Disallow: /",
       "User-agent: CCBot","Disallow: /","User-agent: ClaudeBot","Disallow: /","User-agent: anthropic-ai","Disallow: /",

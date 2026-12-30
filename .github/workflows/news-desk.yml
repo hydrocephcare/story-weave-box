@@ -58,3 +58,7 @@ jobs:
       - name: Tell search engines about new reports
         if: success()
         run: node scripts/indexnow.mjs --news
+      - name: Tell Google about new pages
+        if: success()
+        continue-on-error: true
+        run: node scripts/google-notify.mjs
