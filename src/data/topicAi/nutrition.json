@@ -454,5 +454,450 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and How to Examine",
+    "p": "When a patient with suspected alcoholic hepatitis presents, the clinician must focus on alcohol exposure, nutritional status and signs of liver decompensation, while also looking for clues that point to other causes of acute hepatitis.",
+    "b": [
+     "Quantity of alcohol: drinks per day, type, binge episodes, and total years of use (>5 years raises risk).",
+     "Pattern of recent intake: any recent increase, abstinence, or withdrawal symptoms.",
+     "Nutritional history: weight loss, appetite, food insecurity, recent diet changes, and signs of protein‑energy malnutrition.",
+     "Associated symptoms: jaundice onset, abdominal pain, nausea, vomiting, fever, altered mental status, pruritus, or peripheral edema.",
+     "Past liver disease: prior episodes of fatty liver, hepatitis B/C status, prior imaging or biopsy results.",
+     "Medication and toxin exposure: over‑the‑counter drugs, herbal remedies, acetaminophen, or industrial solvents.",
+     "Social factors: homelessness, unemployment, stigma, and access to health care."
+    ],
+    "t": [
+     {
+      "a": "General inspection",
+      "b": "Look for scleral icterus, spider angiomas, palmar erythema, and muscle wasting; positive findings suggest chronic liver disease and malnutrition, but cannot differentiate alcoholic from viral hepatitis."
+     },
+     {
+      "a": "Abdominal palpation",
+      "b": "Assess liver size, tenderness, and presence of ascites; a tender, enlarged liver supports acute hepatitis, while a firm, nodular liver suggests cirrhosis; cannot assess fibrosis depth."
+     },
+     {
+      "a": "Fluid wave / shifting dullness",
+      "b": "Detect ascites; a positive fluid wave indicates moderate‑to‑severe portal hypertension, but does not tell the etiology of liver injury."
+     },
+     {
+      "a": "Neurological exam",
+      "b": "Check for asterixis, confusion, or hepatic encephalopathy; positive asterixis indicates encephalopathy severity, but does not differentiate causes of liver injury."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Laboratory and imaging studies confirm alcoholic hepatitis, assess severity, and rule out mimics. When a test is unavailable, use clinical surrogates or point‑of‑care alternatives.",
+    "b": [
+     "Serum AST/ALT ratio >2 with AST < 500 U/L suggests alcoholic injury; ALT is usually lower because of mitochondrial injury.",
+     "Serum bilirubin > 3 mg/dL indicates cholestasis and contributes to Maddrey score.",
+     "Serum gamma‑glutamyl transferase (GGT) often markedly elevated in chronic alcohol use; helps differentiate from viral hepatitis.",
+     "Complete blood count: leukocytosis > 12 × 10⁹/L supports inflammatory component; anemia may reflect chronic disease or folate deficiency.",
+     "Coagulation profile: INR > 1.5 reflects synthetic dysfunction and is part of severity scoring.",
+     "Serum albumin < 3.5 g/dL indicates chronic malnutrition or liver failure; not acute‑phase but useful for prognosis.",
+     "Ultrasound abdomen: bright liver echogenicity, hepatomegaly, and possible ascites; cannot diagnose alcoholic hepatitis but excludes biliary obstruction.",
+     "Maddrey Discriminant Function (MDF): 4.6 × (PT‑control seconds) + serum bilirubin (mg/dL); MDF ≥ 32 predicts high short‑term mortality."
+    ],
+    "t": [
+     {
+      "a": "AST/ALT ratio",
+      "b": "Answers: Is the hepatitis likely alcohol‑related? Ratio > 2 supports alcohol; if ratio < 1 consider viral or drug injury."
+     },
+     {
+      "a": "Maddrey Discriminant Function",
+      "b": "Answers: What is the severity? MDF ≥ 32 indicates severe disease needing steroids or early transplant evaluation."
+     },
+     {
+      "a": "Serum INR",
+      "b": "Answers: How is synthetic function? INR > 1.5 signals impaired clotting factor production and contributes to severity scores."
+     },
+     {
+      "a": "Ultrasound",
+      "b": "Answers: Are there structural complications? Detects ascites, portal vein thrombosis, or biliary dilation; if unavailable, bedside abdominal girth measurement can suggest ascites."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Alcoholic hepatitis is diagnosed when clinical, laboratory and imaging criteria align, and severity is stratified to guide therapy and prognosis.",
+    "b": [
+     "Diagnosis requires: recent heavy alcohol use (> 40 g/day for women, > 60 g/day for men), jaundice, AST > ALT with ratio > 2, and exclusion of other acute hepatitis causes.",
+     "Maddrey Discriminant Function ≥ 32 defines severe alcoholic hepatitis; these patients have > 30 % 28‑day mortality without treatment.",
+     "Model for End‑Stage Liver Disease (MELD) score ≥ 20 also identifies high‑risk patients; calculate using bilirubin, INR, and creatinine.",
+     "Histology (if biopsy performed) shows Mallory‑Denk bodies, neutrophilic infiltrate, and ballooning degeneration; not required for routine diagnosis.",
+     "Nutritional assessment: BMI < 20 kg/m², mid‑arm circumference < 23 cm, or serum pre‑albumin < 15 mg/dL indicates severe protein‑energy malnutrition, worsening prognosis.",
+     "Presence of hepatic encephalopathy (West Haven grade ≥ 2) upgrades severity and mandates intensive monitoring."
+    ]
+   },
+   {
+    "h": "Look‑Alike Conditions",
+    "p": "Several acute liver disorders mimic alcoholic hepatitis; careful attention to history, labs and imaging separates them.",
+    "b": [
+     "Viral hepatitis A/E: recent travel or outbreak, markedly higher ALT than AST, often normal GGT; serology positive for HAV IgM or HEV IgM.",
+     "Drug‑induced liver injury (e.g., acetaminophen): history of overdose, AST/ALT often > 1000 U/L, normal AST/ALT ratio; serum acetaminophen level useful.",
+     "Autoimmune hepatitis: female predominance, ANA or SMA positive, IgG > 1.5 × upper limit, AST/ALT ratio usually < 1; responds to steroids.",
+     "Non‑alcoholic steatohepatitis (NASH): metabolic syndrome, BMI > 30 kg/m², AST/ALT ratio ≈ 1, low GGT; liver biopsy required for certainty."
+    ],
+    "t": [
+     {
+      "a": "Viral hepatitis serology",
+      "b": "Points to viral cause if HAV IgM or HEV IgM positive; negative serology supports alcoholic etiology."
+     },
+     {
+      "a": "Serum acetaminophen level",
+      "b": "Elevated level (> 150 µg/mL at 4 h) indicates toxic injury; normal level argues against drug‑induced hepatitis."
+     },
+     {
+      "a": "Autoimmune markers (ANA, SMA, IgG)",
+      "b": "Positive markers with high IgG suggest autoimmune hepatitis; negative markers favor alcoholic hepatitis."
+     },
+     {
+      "a": "Metabolic risk profile",
+      "b": "Obesity, diabetes, hyperlipidaemia point toward NASH; absence of these risk factors leans toward alcohol‑related disease."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: the person stops drinking, is checked for danger signs, and is given safe food and fluids in small steps. Medical framing: management begins with alcohol cessation, assessment of airway, breathing, circulation, nutrition status, and complications such as withdrawal, infection, and electrolyte disturbance. Definitive treatment includes nutritional rehabilitation, correction of deficiencies, treatment of complications, and referral for severe liver disease.",
+    "b": [
+     "First: stop all alcohol and assess airway, breathing, circulation, consciousness, hydration, and nutrition status. Look for jaundice, ascites, encephalopathy, and bleeding.",
+     "Second: give thiamine before glucose-containing fluids to prevent Wernicke encephalopathy; correct potassium, magnesium, and phosphate before and during feeding.",
+     "Third: start enteral feeding as soon as safe; use oral diet if the patient can swallow and protect the airway, otherwise use a nasogastric tube; avoid parenteral nutrition unless the gut cannot be used.",
+     "Fourth: monitor weight, intake, stool, electrolytes, liver tests, and mental state daily; watch for refeeding syndrome, especially hypophosphataemia.",
+     "Fifth: escalate or refer if there is encephalopathy, refractory ascites, variceal bleeding, kidney injury, sepsis, or Maddrey Discriminant Function 32 or more; consider specialist care for possible corticosteroid decision and transplant assessment.",
+     "Sixth: avoid sedatives that worsen encephalopathy, avoid unnecessary hepatotoxic drugs, and do not give high-protein or high-calorie feeds too fast in severe malnutrition."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: some medicines help, but others can harm a sick liver or worsen confusion, so each drug must be checked. Medical framing: this section covers adverse effects and interactions of drugs commonly used in alcoholic hepatitis and malnutrition, including thiamine, vitamins, electrolytes, and drugs to avoid.",
+    "b": [
+     "Thiamine: rare allergy or anaphylaxis; give slowly and be ready to treat allergic reaction; do not delay thiamine while waiting for glucose testing.",
+     "Multivitamins and minerals: generally safe; excess fat-soluble vitamins can accumulate in liver disease; monitor if long-term supplementation is needed.",
+     "Potassium, magnesium, phosphate replacement: too fast or too much can cause hyperkalaemia, hypermagnesaemia, or ectopic calcification; replace based on measured levels and renal function.",
+     "Benzodiazepines for alcohol withdrawal: can cause respiratory depression and worsen hepatic encephalopathy; use lowest effective dose only in monitored settings and avoid in severe encephalopathy.",
+     "Lactulose: can cause dehydration and electrolyte imbalance from diarrhoea; titrate to two to three soft stools per day and avoid overuse.",
+     "Avoid: non-steroidal anti-inflammatory drugs in cirrhosis or kidney risk, sedatives, and unnecessary hepatotoxic medicines; check all herbal remedies for liver injury."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: a sick liver can bleed, swell with fluid, confuse the brain, or fail completely; early warning signs must trigger urgent help. Medical framing: complications of alcoholic hepatitis and severe malnutrition include hepatic encephalopathy, variceal bleeding, ascites with spontaneous bacterial peritonitis, hepatorenal syndrome, infection, and refeeding syndrome.",
+    "b": [
+     "Hepatic encephalopathy: confusion, reversed sleep pattern, flapping tremor, or coma; escalate immediately, check for infection, constipation, bleeding, or sedatives, and refer for specialist care.",
+     "Upper gastrointestinal bleeding: vomiting blood or black stools from varices or gastritis; treat as emergency, resuscitate, and refer for endoscopy and possible banding or medicines.",
+     "Ascites and spontaneous bacterial peritonitis: abdominal swelling, fever, abdominal pain, or worsening encephalopathy; perform paracentesis and send fluid for cell count and culture; refer urgently.",
+     "Hepatorenal syndrome: falling urine output with rising creatinine in liver failure; escalate immediately for specialist management and possible vasoactive therapy.",
+     "Refeeding syndrome: hypophosphataemia, heart failure, arrhythmia, confusion; slow feeds, correct electrolytes, and monitor closely.",
+     "Infection: fever, rising white cells, or new confusion in a malnourished or cirrhotic patient; treat promptly because sepsis can precipitate liver failure."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: other illnesses such as HIV, tuberculosis, diabetes, pregnancy, or kidney failure change how malnutrition and liver disease look and how they should be treated. Medical framing: comorbidities alter presentation, investigation interpretation, drug choice, and prognosis; each must be assessed and managed alongside the primary problem.",
+    "b": [
+     "HIV: increases risk of malnutrition, infections, and liver toxicity from antiretrovirals or tuberculosis treatment; check status, review medicines, and watch for immune reconstitution or opportunistic disease.",
+     "Tuberculosis: causes weight loss and anorexia that mimic malnutrition; some anti-tuberculosis drugs are hepatotoxic, so monitor liver tests and avoid combining with alcohol.",
+     "Pregnancy: nutritional needs rise; thiamine deficiency can harm mother and fetus; avoid medicines known to harm the fetus and refer early for obstetric and nutritional care.",
+     "Diabetes: illness and feeding changes upset glucose control; monitor blood glucose and adjust diabetes medicines to avoid hypoglycaemia or hyperglycaemia.",
+     "Alcohol: continued drinking worsens liver injury, interacts with sedatives, and reduces food intake; assess at every visit and offer structured support to stop.",
+     "Kidney or liver failure: changes drug dosing, fluid balance, and electrolyte handling; avoid nephrotoxic drugs and adjust treatment to organ function.",
+     "Age extremes: children need growth monitoring and careful refeeding; older adults may hide malnutrition and are more sensitive to sedatives and electrolyte shifts.",
+     "Drugs and herbal remedies: some cause liver injury or interact with treatment; ask specifically about traditional medicines and review all prescriptions."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: children, pregnant people, older adults, people with HIV, and patients in low-resource hospitals need adapted care because their bodies respond differently and resources may be limited. Medical framing: special-group considerations cover dosing safety, monitoring, feeding routes, prevention, and equity of care.",
+    "b": [
+     "Children: use age-appropriate feeding, monitor growth and mid-upper arm circumference, refeed slowly to avoid refeeding syndrome, and involve caregivers in nutrition education.",
+     "Pregnancy: give folic acid and iron as per local policy, ensure thiamine and vitamin A balance (avoid high-dose vitamin A), and manage hyperemesis or alcohol use with specialist input.",
+     "Elderly: screen for sarcopenia and hidden malnutrition, review polypharmacy, avoid sedatives, and set realistic rehabilitation goals with family involvement.",
+     "People with HIV: integrate nutrition support with antiretroviral therapy, treat opportunistic infections, and monitor for drug-related liver or metabolic toxicity.",
+     "Low-resource settings: use locally available, culturally acceptable foods, prioritise oral and enteral routes over parenteral nutrition, train community health workers, and address stigma around alcohol use disorder.",
+     "All groups: provide clear discharge plans, follow-up for weight and liver tests, relapse prevention for alcohol use, and vaccination where indicated."
+    ]
+   }
+  ],
+  "facts": [
+   "Alcoholic hepatitis is a spectrum of liver injury, ranging from simple steatosis to acute inflammation with necrosis.",
+   "The hallmark of alcoholic hepatitis is inflammation, which distinguishes it from simple fatty liver.",
+   "Maddrey Discriminant Function (MDF) = 4 x prothrombin time (seconds prolonged) + serum bilirubin (mg/dL).",
+   "An MDF score of 32 or more indicates a high risk of mortality.",
+   "N-acetylcysteine (NAC) is used for severe alcoholic hepatitis with encephalopathy.",
+   "Nutritional support is the cornerstone of management, with 1.2 to 1.5 g/kg/day of protein.",
+   "Avoidance of oral feeding is a key initial step in patients with severe encephalopathy.",
+   "Hypophosphataemia is the most dangerous electrolyte disturbance during refeeding.",
+   "Alcoholic hepatitis is a diagnosis of exclusion, requiring the exclusion of other causes of acute hepatitis."
+  ],
+  "mnemonics": [
+   {
+    "n": "MADDREY",
+    "t": "Used to grade severity of alcoholic hepatitis. MDF = 4 x PT prolongation + Bilirubin. A score of 32 or more indicates a high risk of death."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What is the first step in the nutritional management of a patient with suspected alcoholic hepatitis?",
+    "a": "Assess the severity of the disease and the patient's mental status. If encephalopathy is present, oral feeding is avoided initially. The goal is to provide adequate calories and protein to support liver regeneration and prevent refeeding syndrome.",
+    "hot": true
+   },
+   {
+    "q": "How does protein-energy malnutrition increase mortality in acute illness?",
+    "a": "It impairs the immune system, reduces the liver's ability to regenerate, and leads to a catabolic state, making the patient more vulnerable to infections and complications."
+   },
+   {
+    "q": "What distinguishes kwashiorkor from marasmus on clinical examination?",
+    "a": "Kwashiorkor is characterized by significant edema and fatty liver, while marasmus presents with severe wasting and muscle loss without edema."
+   },
+   {
+    "q": "Why is oral feeding avoided initially in patients with severe alcoholic hepatitis and encephalopathy?",
+    "a": "To reduce the risk of worsening hepatic encephalopathy by decreasing the production of toxic ammonia from gut protein fermentation.",
+    "hot": true
+   },
+   {
+    "q": "What electrolyte abnormalities are most dangerous during refeeding of a malnourished patient?",
+    "a": "Hypophosphataemia, which can lead to respiratory failure, cardiac arrhythmias, and rhabdomyolysis.",
+    "hot": true
+   },
+   {
+    "q": "How should nutrition be advanced in a patient transitioning from NPO to oral feeds after acute illness?",
+    "a": "Start with small, frequent, low-residue meals and advance the volume and protein content gradually, monitoring for encephalopathy and electrolyte disturbances."
+   },
+   {
+    "q": "What is the role of micronutrient supplementation in recovering from protein-energy malnutrition?",
+    "a": "It is essential to correct specific deficiencies (e.g., iron, folate, zinc) that can occur alongside malnutrition and support overall recovery and immune function."
+   },
+   {
+    "q": "Why is food fortification or supplementation critical in resource-limited settings like East Africa?",
+    "a": "To address widespread micronutrient deficiencies in staple foods and improve the nutritional status of vulnerable populations, such as children and pregnant women."
+   },
+   {
+    "q": "A 25-year-old woman with a history of poor nutrition presents with a fetus showing neural tube defects on ultrasound. Which vitamin deficiency is most implicated?",
+    "a": "Folate deficiency.",
+    "past": true
+   },
+   {
+    "q": "A 56-year-old man requires long-term parenteral nutrition. A PICC line is inserted into the basilic vein near the elbow. As the catheter is advanced, into which venous structure is its tip most likely to pass from the basilic vein?",
+    "a": "The axillary vein.",
+    "past": true
+   },
+   {
+    "q": "Regarding centrally administered parenteral nutrition in a critically ill patient, which statement is NOT generally correct?",
+    "a": "Central venous access is always required for all patients receiving parenteral nutrition.",
+    "past": true
+   },
+   {
+    "q": "A 72-year-old man with progressive cognitive impairment has a history of heavy alcohol use and poor nutrition. Examination shows gait ataxia and bilateral gaze-evoked nystagmus. Family report recent confusion. Most appropriate next step?",
+    "a": "Check serum vitamin B12 and folate levels and consider a trial of supplementation.",
+    "past": true
+   },
+   {
+    "q": "In a community nutrition survey, 60% of children aged 6–23 months consumed foods from at least five of the eight WHO food groups. What does this indicator primarily measure?",
+    "a": "Dietary diversity.",
+    "past": true
+   },
+   {
+    "q": "A malnourished patient is aggressively refed via enteral nutrition and develops acute hypophosphatemia, cardiac arrhythmias, and confusion. What drives this metabolic shift?",
+    "a": "Insulin secretion stimulates cellular uptake of phosphate into muscle and fat cells.",
+    "past": true
+   },
+   {
+    "q": "A critically ill surgical patient with a severe abdominal sepsis is initiated on enteral nutrition via a nasogastric tube. Two days later, he develops abdominal distension, watery diarrhoea, and high gastric residuals. What is the most appropriate management?",
+    "a": "Stop the feeding and reassess the patient. Consider a temporary switch to parenteral nutrition or a trial of a prokinetic agent."
+   },
+   {
+    "q": "A community health project successfully reduces childhood malnutrition by combining agricultural training, clean water provision, and nutrition education. This outcome validates the principle that:",
+    "a": "Nutrition is a complex, multi-sectoral issue that requires interventions addressing food security, water, sanitation, and education.",
+    "past": true
+   },
+   {
+    "q": "A patient receiving total parenteral nutrition develops dermatitis, alopecia, and neurological abnormalities. Analysis reveals a deficiency in a crucial cofactor for carboxylation reactions. Which enzyme is affected?",
+    "a": "Pyruvate carboxylase.",
+    "past": true
+   },
+   {
+    "q": "A patient undergoing total parenteral nutrition develops dry skin, hair loss, and impaired vision in dim light. Which specific fat-soluble vitamin deficiency matches these ocular and integumentary signs?",
+    "a": "Vitamin A deficiency.",
+    "past": true
+   },
+   {
+    "q": "A patient with oropharyngeal cancer cannot swallow, but his gastrointestinal tract is functional. Which feeding route is preferred for long-term nutrition?",
+    "a": "Percutaneous endoscopic gastrostomy (PEG).",
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT a consequence of inadequate nutrition in surgical patients?",
+    "a": "Improved wound healing.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 25-year-old woman with poor nutrition has a fetus with neural tube defects on ultrasound. Which vitamin deficiency is most implicated?",
+    "o": [
+     "Vitamin A",
+     "Vitamin B12",
+     "Vitamin D",
+     "Folate"
+    ],
+    "a": 3,
+    "e": "Folate deficiency in early pregnancy is strongly associated with neural tube defects.",
+    "past": true
+   },
+   {
+    "q": "A PICC line inserted into the basilic vein near the elbow is advanced. Into which venous structure does its tip most likely pass?",
+    "o": [
+     "Cephalic vein",
+     "Brachial vein",
+     "Subclavian vein",
+     "Axillary vein"
+    ],
+    "a": 3,
+    "e": "Blood from the basilic vein drains into the axillary vein as it continues proximally.",
+    "past": true
+   },
+   {
+    "q": "A malnourished patient aggressively refed develops acute hypophosphatemia, arrhythmias, and confusion. What drives this metabolic shift?",
+    "o": [
+     "Excess protein intake",
+     "Insulin surge driving phosphate into cells",
+     "Vitamin D deficiency",
+     "Renal phosphate wasting"
+    ],
+    "a": 1,
+    "e": "Refeeding triggers insulin release, which moves phosphate intracellularly and causes hypophosphataemia.",
+    "past": true
+   },
+   {
+    "q": "A patient receiving total parenteral nutrition develops dermatitis, alopecia, and neurological abnormalities due to a cofactor deficiency for carboxylation reactions. Which enzyme is affected?",
+    "o": [
+     "Glucose-6-phosphatase",
+     "Hexokinase",
+     "Pyruvate carboxylase",
+     "Lactate dehydrogenase"
+    ],
+    "a": 2,
+    "e": "Biotin is a cofactor for carboxylase enzymes such as pyruvate carboxylase.",
+    "past": true
+   },
+   {
+    "q": "A patient on total parenteral nutrition develops dry skin, hair loss, and impaired vision in dim light. Which fat-soluble vitamin deficiency matches these signs?",
+    "o": [
+     "Vitamin E",
+     "Vitamin D",
+     "Vitamin A",
+     "Vitamin K"
+    ],
+    "a": 2,
+    "e": "Vitamin A deficiency causes night blindness and skin and hair changes.",
+    "past": true
+   },
+   {
+    "q": "A patient with oropharyngeal cancer cannot swallow but has a functional gastrointestinal tract. Which feeding route is preferred for long-term nutrition?",
+    "o": [
+     "Gastrostomy",
+     "Nasogastric tube",
+     "Total parenteral nutrition",
+     "Oral nutritional supplements"
+    ],
+    "a": 0,
+    "e": "Enteral feeding via gastrostomy is preferred when the gut works and long-term access is needed.",
+    "past": true
+   },
+   {
+    "q": "A critically ill surgical patient with severe abdominal sepsis is started on enteral nutrition via nasogastric tube. Two days later he has abdominal distension, watery diarrhoea, and high gastric residuals. What is the most appropriate next step?",
+    "o": [
+     "Assess feed tolerance and check for feed intolerance or infection",
+     "Switch to parenteral nutrition immediately",
+     "Increase feed rate",
+     "Stop all nutrition permanently"
+    ],
+    "a": 0,
+    "e": "Feed intolerance should be assessed before stopping enteral nutrition or switching routes.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT a consequence of inadequate nutrition in surgical patients?",
+    "o": [
+     "Impaired wound healing",
+     "Improved immune function",
+     "Increased infection risk",
+     "Muscle wasting"
+    ],
+    "a": 1,
+    "e": "Malnutrition impairs, rather than improves, immune function.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 56-year-old man with chronic heavy alcohol use presents with jaundice, tender hepatomegaly, fever, and malnutrition. He is confused and drowsy. Investigations show bilirubin 120 micromol/L, AST 180 IU/L, ALT 70 IU/L, INR 1.8, and Maddrey Discriminant Function 42.",
+    "qs": [
+     {
+      "q": "What is the likely diagnosis?",
+      "a": "Severe alcoholic hepatitis, defined by acute liver injury from alcohol with jaundice and inflammation, distinguished from simple fatty liver."
+     },
+     {
+      "q": "What does a Maddrey Discriminant Function of 42 indicate?",
+      "a": "A score of 32 or more indicates severe disease with high short-term mortality and may justify specific treatment such as corticosteroids after excluding infection."
+     },
+     {
+      "q": "What is the first step in nutritional management if he has encephalopathy?",
+      "a": "Keep him nil by mouth initially to reduce aspiration risk, then introduce small frequent feeds as consciousness improves, with thiamine before glucose."
+     }
+    ]
+   },
+   {
+    "v": "A 10-month-old child in a rural clinic has oedema, a flaky dermatosis, apathy, and sparse hair. Weight is far below expected for age. Appetite is poor.",
+    "qs": [
+     {
+      "q": "What is the likely form of severe acute malnutrition?",
+      "a": "Kwashiorkor, characterised by oedema and skin changes despite protein-energy malnutrition."
+     },
+     {
+      "q": "How does kwashiorkor differ from marasmus on examination?",
+      "a": "Kwashiorkor presents with oedema and dermatosis; marasmus presents with severe wasting and little or no oedema."
+     },
+     {
+      "q": "Which electrolyte disturbance is most dangerous during initial refeeding?",
+      "a": "Hypophosphataemia, which can cause arrhythmias, confusion, and cardiac failure."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Calling hypokalaemia the hallmark electrolyte problem of refeeding syndrome; hypophosphataemia is the key life-threatening disturbance.",
+   "Starting oral feeds immediately in a drowsy patient with alcoholic hepatitis and encephalopathy without assessing aspiration risk.",
+   "Giving glucose before thiamine in a malnourished or alcoholic patient, which can precipitate Wernicke encephalopathy.",
+   "Assuming all malnourished patients need parenteral nutrition when the gastrointestinal tract is functional.",
+   "Using the Maddrey Discriminant Function without checking for infection, since corticosteroids are contraindicated in uncontrolled sepsis.",
+   "Confusing kwashiorkor with marasmus; oedema is the key distinguishing feature of kwashiorkor.",
+   "Advancing feeds too quickly in severe malnutrition instead of starting small and increasing gradually with monitoring.",
+   "Forgetting routine micronutrient supplementation, especially folate in pregnancy and thiamine in alcohol-related illness."
+  ],
+  "exam": [
+   "What is the first step in the nutritional management of a patient with suspected alcoholic hepatitis? — Assess the severity of the disease and the patient's mental status. If encephalopathy is present, oral feeding is avoided initially. The goal is to provide adequate calories and protein to support liver regeneration and prevent refeeding syndrome.",
+   "How does protein-energy malnutrition increase mortality in acute illness? — It impairs the immune system, reduces the liver's ability to regenerate, and leads to a catabolic state, making the patient more vulnerable to infections and complications.",
+   "What distinguishes kwashiorkor from marasmus on clinical examination? — Kwashiorkor is characterized by significant edema and fatty liver, while marasmus presents with severe wasting and muscle loss without edema.",
+   "Why is oral feeding avoided initially in patients with severe alcoholic hepatitis and encephalopathy? — To reduce the risk of worsening hepatic encephalopathy by decreasing the production of toxic ammonia from gut protein fermentation.",
+   "What electrolyte abnormalities are most dangerous during refeeding of a malnourished patient? — Hypophosphataemia, which can lead to respiratory failure, cardiac arrhythmias, and rhabdomyolysis.",
+   "How should nutrition be advanced in a patient transitioning from NPO to oral feeds after acute illness? — Start with small, frequent, low-residue meals and advance the volume and protein content gradually, monitoring for encephalopathy and electrolyte disturbances.",
+   "What is the role of micronutrient supplementation in recovering from protein-energy malnutrition? — It is essential to correct specific deficiencies (e.g., iron, folate, zinc) that can occur alongside malnutrition and support overall recovery and immune function.",
+   "Why is food fortification or supplementation critical in resource-limited settings like East Africa? — To address widespread micronutrient deficiencies in staple foods and improve the nutritional status of vulnerable populations, such as children and pregnant women.",
+   "A 25-year-old woman with a history of poor nutrition presents with a fetus showing neural tube defects on ultrasound. Which vitamin deficiency is most implicated? — Folate deficiency.",
+   "A 56-year-old man requires long-term parenteral nutrition. A PICC line is inserted into the basilic vein near the elbow. As the catheter is advanced, into which venous structure is its tip most likely to pass from the basilic vein? — The axillary vein.",
+   "Regarding centrally administered parenteral nutrition in a critically ill patient, which statement is NOT generally correct? — Central venous access is always required for all patients receiving parenteral nutrition.",
+   "A 72-year-old man with progressive cognitive impairment has a history of heavy alcohol use and poor nutrition. Examination shows gait ataxia and bilateral gaze-evoked nystagmus. Family report recent confusion. Most appropriate next step? — Check serum vitamin B12 and folate levels and consider a trial of supplementation.",
+   "In a community nutrition survey, 60% of children aged 6–23 months consumed foods from at least five of the eight WHO food groups. What does this indicator primarily measure? — Dietary diversity.",
+   "A malnourished patient is aggressively refed via enteral nutrition and develops acute hypophosphatemia, cardiac arrhythmias, and confusion. What drives this metabolic shift? — Insulin secretion stimulates cellular uptake of phosphate into muscle and fat cells."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-30",
+  "checked": "2026-12-30"
+ }
 }

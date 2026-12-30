@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T04:02:55.723Z",
+  "generatedAt": "2026-12-30T10:18:39.364Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3127,
-    "complete": 708,
-    "incomplete": 2419,
-    "completenessPercent": 22.6,
+    "complete": 758,
+    "incomplete": 2369,
+    "completenessPercent": 24.2,
     "incompleteExamples": [
       {
         "slug": "internal-medicine",
@@ -1824,9 +1824,9 @@
   },
   "localGeneratedSources": {
     "total": 3127,
-    "complete": 624,
-    "incomplete": 2503,
-    "completenessPercent": 20,
+    "complete": 668,
+    "incomplete": 2459,
+    "completenessPercent": 21.4,
     "incompleteExamples": [
       {
         "slug": "clearance",
@@ -3550,61 +3550,11 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 1405,
-    "complete": 706,
-    "incomplete": 699,
-    "completenessPercent": 50.2,
+    "total": 1451,
+    "complete": 756,
+    "incomplete": 695,
+    "completenessPercent": 52.1,
     "incompleteExamples": [
-      {
-        "slug": "placental-development-and-disorders",
-        "name": "Placental Development and Disorders",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:2",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 233,
-          "sections": 7,
-          "weakSections": 2,
-          "examPrompts": 6,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "heart-valve-disease",
-        "name": "Heart Valve Disease",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 380,
-          "sections": 5,
-          "weakSections": 0,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
       {
         "slug": "hiv-antiretroviral-therapy",
         "name": "Hiv Antiretroviral Therapy",
@@ -3624,32 +3574,6 @@
           "teachingWords": 242,
           "sections": 5,
           "weakSections": 1,
-          "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "tenofovir",
-        "name": "Tenofovir",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:2",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 289,
-          "sections": 5,
-          "weakSections": 2,
           "examPrompts": 3,
           "faqs": 3,
           "mcqs": 0,
@@ -4790,12 +4714,85 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "cardiac-electrophysiology",
+        "name": "Cardiac Electrophysiology",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:6",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 399,
+          "sections": 9,
+          "weakSections": 6,
+          "examPrompts": 7,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "internal-medicine-overview",
+        "name": "Internal Medicine Overview",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:6",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 537,
+          "sections": 10,
+          "weakSections": 6,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "brain-death",
+        "name": "Brain Death",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 679,
+          "sections": 10,
+          "weakSections": 5,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4532,
-    "completeRecords": 1414,
-    "incompleteRecords": 3118
+    "publishedTopicRecords": 4578,
+    "completeRecords": 1514,
+    "incompleteRecords": 3064
   }
 }

@@ -1322,16 +1322,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "IV lactulose, aggressive infection control",
-     "problem": "Lactulose is a non-absorbable disaccharide and must never be administered intravenously.",
-     "fix": "Lactulose is strictly for oral or enteral (nasogastric/enema) administration; intravenous use causes severe electrolyte shifts and is fatal."
+     "where": "- 3: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
+     "problem": "Lactulose is never given intravenously; it is a non-absorbable disaccharide that must be administered orally or rectally (enema) to work in the colon.",
+     "fix": "Administer lactulose orally, via nasogastric tube, or as a retention enema."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 66,
-   "lastAttempt": "2026-12-29T22:42:16.948Z"
+   "repairAttempts": 67,
+   "lastAttempt": "2026-12-30T10:22:14.009Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1675,15 +1675,15 @@
     {
      "severity": "high",
      "where": "Question 2 answer",
-     "problem": "Autonomic lability in GBS is termed autonomic instability or dysfunction, not autonomic dysreflexia which specifically refers to spinal cord injuries above T6.",
-     "fix": "Change the answer to autonomic dysfunction."
+     "problem": "Autonomic lability in GBS is called autonomic instability, not autonomic dysreflexia which is a spinal cord injury phenomenon.",
+     "fix": "Change the answer and explanation to reflect autonomic instability or dysfunction rather than autonomic dysreflexia."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 66,
-   "lastAttempt": "2026-12-29T22:40:18.155Z"
+   "repairAttempts": 67,
+   "lastAttempt": "2026-12-30T10:19:55.989Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1724,27 +1724,21 @@
   "headache": {
    "hash": "22407a99b2c3",
    "validated": false,
-   "high": 2,
+   "high": 1,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
      "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
-     "problem": "Cryptococcal meningitis characteristically presents with high, not low, cerebrospinal fluid opening pressure.",
-     "fix": "Cryptococcal meningitis characteristically presents with high cerebrospinal fluid opening pressure."
-    },
-    {
-     "severity": "high",
-     "where": "Red‑flag checklist “SNOOP”",
-     "problem": "The SNOOP mnemonic incorrectly states Onset < 50 y or > 70 y instead of Onset age > 50 years.",
-     "fix": "The SNOOP mnemonic for red-flag headaches includes Onset age > 50 years (or age > 40 in some adaptations), not < 50 years."
+     "problem": "Cryptococcal meningitis characteristically presents with high, not low, cerebrospinal fluid (CSF) opening pressure due to impaired CSF absorption.",
+     "fix": "CSF India‑ink positive, high opening pressure."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 64,
-   "lastAttempt": "2026-12-29T22:41:17.238Z"
+   "repairAttempts": 65,
+   "lastAttempt": "2026-12-30T10:21:02.253Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1864,32 +1858,45 @@
    "hash": "bfa4ca8839d4",
    "validated": false,
    "high": 1,
-   "medium": 0,
+   "medium": 1,
    "issues": [
     {
      "severity": "high",
      "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin drastically reduces protease inhibitor levels; instead, efavirenz is continued or replaced with dolutegravir with a dose double.",
-     "fix": "Continue efavirenz at standard dose or adjust dolutegravir if applicable, rather than switching to a protease-inhibitor which is reduced by rifampicin."
+     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin drastically lowers protease inhibitor levels; instead, efavirenz is continued or switched to dolutegravir with a dose adjustment.",
+     "fix": "Continue efavirenz at 600 mg daily or switch to dolutegravir 50 mg twice daily with rifampicin-based anti-TB treatment."
+    },
+    {
+     "severity": "medium",
+     "where": "What monitoring is essential during the first two months?",
+     "problem": "Pyrazinamide primarily causes hepatotoxicity and hyperuricaemia, not direct renal toxicity.",
+     "fix": "Monitor baseline and follow-up liver function tests and serum uric acid for pyrazinamide toxicity, alongside visual acuity for ethambutol."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 66,
-   "lastAttempt": "2026-12-29T22:44:14.922Z"
+   "repairAttempts": 67,
+   "lastAttempt": "2026-12-30T10:24:37.944Z"
   },
   "geriatrics": {
-   "hash": "21aa8aa855fa",
-   "validated": true,
-   "high": 0,
+   "hash": "6448b046795e",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
+     "problem": "The KDIGO chronic kidney disease staging thresholds and stage definitions are described incorrectly.",
+     "fix": "Renal – eGFR ≥90 is stage 1, 60–89 is stage 2, 45–59 is stage 3a, 30–44 is stage 3b, 15–29 is stage 4, and <15 mL/min/1.73 m² is stage 5."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-29",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 64,
-   "lastAttempt": "2026-12-29T22:43:08.109Z"
+   "at": "2026-12-30",
+   "repairStatus": "held",
+   "repairAttempts": 65,
+   "lastAttempt": "2026-12-30T10:23:27.943Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

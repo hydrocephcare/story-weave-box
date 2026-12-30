@@ -434,5 +434,437 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A patient with a bile problem may notice yellow skin or eyes, pale stools, dark urine, itching, or pain in the right upper abdomen. The clinician asks about these symptoms, their timing, and risk factors such as gallstones, alcohol, infection, or medicines, then examines the abdomen, skin, and eyes for signs of liver or biliary disease.",
+    "b": [
+     "Ask about yellowing of the eyes or skin, dark urine, pale or clay-coloured stools, and generalised itching.",
+     "Ask about right upper abdominal pain: whether it comes after fatty meals, how long it lasts, and if it radiates to the back or right shoulder.",
+     "Ask about fever with pain and jaundice, which may suggest infection of the bile ducts.",
+     "Ask about risk factors: gallstones, obesity, rapid weight loss, pregnancy, alcohol use, hepatitis risk, ulcerative colitis, and medicines such as oral contraceptives.",
+     "Inspect the sclera and skin for jaundice; look for scratch marks from itching and spider naevi or abdominal swelling suggesting chronic liver disease.",
+     "Palpate the right upper abdomen for an enlarged, tender gallbladder (Courvoisier sign suggests painless jaundice with a palpable gallbladder, often from a tumour rather than a stone).",
+     "Check for Murphy sign: ask the patient to breathe in deeply while you press under the right rib cage; pain that stops the breath in is positive and suggests gallbladder inflammation.",
+     "A bedside examination cannot tell whether the blockage is a stone, stricture, or tumour, nor measure the degree of liver injury; imaging and blood tests are needed."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Blood tests show whether the problem is liver cell injury or blocked bile flow, while imaging shows stones, duct dilation, or masses. In low-resource settings, ultrasound is usually the first available test; if it is not available, clinical judgement and liver blood tests guide referral.",
+    "t": [
+     {
+      "a": "Serum bilirubin",
+      "b": "Answers whether bilirubin is raised. Conjugated bilirubin is high in obstruction; unconjugated bilirubin is high in haemolysis or impaired liver uptake. Total bilirubin above the local reference range with pale stools and dark urine suggests cholestasis."
+     },
+     {
+      "a": "Alkaline phosphatase and gamma-glutamyl transferase",
+      "b": "Answers whether bile ducts or bone are involved. Raised alkaline phosphatase with raised gamma-glutamyl transferase points to biliary or liver origin rather than bone disease."
+     },
+     {
+      "a": "Alanine and aspartate aminotransferase",
+      "b": "Answers whether liver cells are injured. Very high levels suggest hepatitis or ischemic injury; modest rises can occur in obstruction."
+     },
+     {
+      "a": "Abdominal ultrasound",
+      "b": "Answers whether gallstones, gallbladder wall thickening, or dilated bile ducts are present. It is the first-line test for suspected biliary disease and is widely available."
+     },
+     {
+      "a": "MRCP or ERCP",
+      "b": "Answers the exact site and cause of duct narrowing or stones. MRCP is non-invasive; ERCP is both diagnostic and therapeutic but carries risks such as pancreatitis."
+     },
+     {
+      "a": "Blood cultures",
+      "b": "Answers whether sepsis from ascending cholangitis is present; take before antibiotics when possible."
+     },
+     {
+      "a": "When ultrasound is unavailable",
+      "b": "Use clinical assessment and liver blood tests; refer to a centre with imaging if obstruction, cholangitis, or cancer is suspected."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Biliary disease is classified by whether the problem is stones, inflammation, infection, obstruction, or tumour. Severity is judged by the presence of fever, shock, kidney injury, altered consciousness, or very high bilirubin, which indicate dangerous infection or liver failure.",
+    "b": [
+     "Biliary colic: intermittent right upper abdominal pain after fatty meals, without fever or persistent tenderness.",
+     "Acute cholecystitis: persistent right upper abdominal pain, fever, and tenderness, often with a positive Murphy sign.",
+     "Ascending cholangitis: fever, jaundice, and right upper abdominal pain; shock and confusion indicate severe disease and need urgent treatment.",
+     "Obstructive jaundice: yellow skin and eyes, dark urine, pale stools, and itching from blocked bile flow.",
+     "Gallstone ileus: a large gallstone erodes into the bowel and blocks the small intestine, causing vomiting and abdominal swelling.",
+     "Primary sclerosing cholangitis: inflammation and scarring of bile ducts causing multiple strictures and dilations, often linked with ulcerative colitis.",
+     "Malignancy: painless jaundice with a palpable gallbladder or a mass on imaging needs urgent assessment for cholangiocarcinoma or pancreatic cancer."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions cause right upper abdominal pain, jaundice, or abnormal liver blood tests. The pattern of pain, fever, stool colour, and imaging helps separate biliary disease from hepatitis, heart failure, or bowel problems.",
+    "t": [
+     {
+      "a": "Acute viral hepatitis",
+      "b": "Points to it: fever, nausea, very high aminotransferases, possible exposure history. Separation: ultrasound usually shows no stones or duct dilation."
+     },
+     {
+      "a": "Right-sided heart failure",
+      "b": "Points to it: leg swelling, raised jugular venous pressure, tender enlarged liver. Separation: jaundice is usually mild and imaging shows no biliary obstruction."
+     },
+     {
+      "a": "Peptic ulcer disease",
+      "b": "Points to it: upper abdominal pain related to meals, no jaundice or pale stools. Separation: liver blood tests and ultrasound are normal."
+     },
+     {
+      "a": "Acute pancreatitis",
+      "b": "Points to it: severe pain radiating to the back, vomiting, high lipase. Separation: may be caused by a gallstone but the main problem is pancreatic inflammation."
+     },
+     {
+      "a": "Non-biliary causes of itching",
+      "b": "Points to it: skin rash, kidney failure, or drug reaction. Separation: no jaundice, dark urine, or pale stools unless liver disease is also present."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "For a patient with suspected biliary obstruction or cholangitis, act quickly to protect the airway, breathing and circulation, start antibiotics early, and relieve the blockage. This section gives the clinical ladder; drug-specific cautions are in the next section.",
+    "b": [
+     "First things first: assess airway, breathing, circulation and mental status. Give oxygen if hypoxic, establish intravenous access, and start fluid resuscitation if shocked. Check blood glucose and send blood cultures before antibiotics if this does not delay treatment.",
+     "Start broad-spectrum intravenous antibiotics covering enteric gram-negative organisms and anaerobes in suspected ascending cholangitis. Review culture results and narrow therapy when sensitivities are known.",
+     "Definitive treatment is biliary decompression, usually by endoscopic retrograde cholangiopancreatography with stone extraction or stenting. Surgery or percutaneous drainage is used when endoscopy is unavailable or unsuccessful.",
+     "Monitor temperature, pulse, blood pressure, urine output, consciousness, bilirubin, alkaline phosphatase, gamma-glutamyl transferase, creatinine and full blood count. Watch for worsening sepsis or renal failure.",
+     "Escalate to intensive care or surgical referral if there is persistent hypotension, altered consciousness, rising creatinine, or failure to improve after decompression and antibiotics."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Medicines used in biliary disease can cause important adverse effects and interactions. Know the main ones and the correct action for each.",
+    "b": [
+     "Broad-spectrum intravenous antibiotics: may cause rash, diarrhoea, kidney injury or Clostridioides difficile infection. Stop or switch if severe diarrhoea, rash or rising creatinine develops.",
+     "Ursodeoxycholic acid: may cause diarrhoea or mild liver-test changes. Review if diarrhoea is severe or liver enzymes rise significantly.",
+     "Avoid opioid analgesia if there is concern about sphincter of Oddi spasm; use paracetamol or non-steroidal anti-inflammatory drugs cautiously, especially with kidney injury or bleeding risk.",
+     "Avoid oestrogen-containing contraceptives and hormone replacement in active cholestasis or recent gallstone disease because they can reduce gallbladder emptying and worsen stasis.",
+     "Check for drug interactions with antiepileptics, tuberculosis treatment and HIV therapy when choosing antibiotics or ursodeoxycholic acid."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Untreated biliary obstruction and cholangitis can progress rapidly. Recognise complications early and escalate before organ failure develops.",
+    "b": [
+     "Ascending cholangitis: infected bile above an obstruction causes fever, jaundice and abdominal pain, and can lead to septic shock.",
+     "Liver abscess: infected biliary debris can seed the liver, causing fever, right upper quadrant pain and sepsis.",
+     "Acute kidney injury: sepsis, dehydration and hepatotoxic drugs can reduce renal perfusion; monitor urine output and creatinine.",
+     "Biliary cirrhosis: long-standing obstruction damages bile ducts and liver parenchyma, leading to portal hypertension and liver failure.",
+     "Gallstone ileus: a large stone erodes into the bowel and causes small-bowel obstruction, with vomiting and abdominal distension.",
+     "Escalate immediately for septic shock, altered consciousness, kidney failure, or failure to improve after biliary drainage and antibiotics."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Common conditions change how biliary disease presents and how it should be treated. Adjust assessment and management for each.",
+    "b": [
+     "HIV: increases risk of opportunistic biliary infections such as cryptosporidiosis and cytomegalovirus, especially with advanced immunosuppression.",
+     "TB: hepatic granulomas or antituberculous drugs can cause cholestatic liver-test abnormalities and interact with other medicines.",
+     "Malnutrition: reduces gallbladder contraction and may worsen fat-soluble vitamin deficiency when bile flow is poor.",
+     "Pregnancy: progesterone relaxes smooth muscle and reduces gallbladder emptying, increasing gallstone risk; ultrasound is preferred and radiation should be avoided.",
+     "Diabetes: increases severity and complications of biliary infection and worsens outcomes after intervention.",
+     "Alcohol: causes pancreatitis and liver injury that can mimic or complicate biliary disease.",
+     "Kidney or liver failure: alters drug choice and dosing, increases bleeding risk, and makes sepsis harder to treat.",
+     "Age extremes: infants may present with poor feeding and pale stools; older adults may have atypical pain and faster progression to sepsis."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Children, pregnant people, older adults, people with HIV and patients in low-resource settings need tailored approaches to diagnosis, treatment and follow-up.",
+    "b": [
+     "Children: biliary atresia presents with persistent jaundice, pale stools and dark urine in the first months of life; urgent surgical referral is needed.",
+     "Pregnancy: use ultrasound first; magnetic resonance cholangiopancreatography may be used if needed, and endoscopic intervention should be performed by experienced teams with obstetric input.",
+     "Elderly: pain may be mild or absent, and sepsis can present as confusion; lower threshold for early imaging and antibiotics.",
+     "People with HIV: assess CD4 count and consider opportunistic biliary infection in cholestatic disease with advanced immunosuppression.",
+     "Low-resource settings: when endoscopic retrograde cholangiopancreatography is unavailable, use ultrasound, early antibiotics, and refer to the nearest centre with surgical or endoscopic capacity.",
+     "Follow-up: repeat liver tests after treatment, ensure stone clearance or stent patency, and counsel on recurrence risk and warning symptoms."
+    ]
+   }
+  ],
+  "facts": [
+   "Bile is about 97 percent water.",
+   "Bile salts, bilirubin, cholesterol, phospholipids and electrolytes are the main solutes.",
+   "Hepatocytes secrete bile continuously into bile canaliculi.",
+   "Cholangiocytes add bicarbonate and water in the bile ducts.",
+   "The gallbladder concentrates bile by absorbing water and electrolytes.",
+   "Cholecystokinin causes gallbladder contraction and sphincter of Oddi relaxation.",
+   "Secretin stimulates ductal bicarbonate and water secretion.",
+   "Most bile salts return to the liver through the portal vein in enterohepatic circulation.",
+   "Ursodeoxycholic acid is used in some cholestatic conditions.",
+   "Pale stools suggest bilirubin is not reaching the gut."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line tuberculosis drugs: rifampicin, isoniazid, pyrazinamide, ethambutol; relevant because typhoid can involve the biliary tract and TB differentials may arise in low-resource settings."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What is bile and what are its two main physiological roles?",
+    "a": "Bile is an alkaline fluid made by hepatocytes that aids fat digestion and excretes waste products such as bilirubin.",
+    "hot": true
+   },
+   {
+    "q": "Describe the pathway of bile from production to release into the duodenum.",
+    "a": "Hepatocytes secrete bile into canaliculi, which drain through intrahepatic ducts to the hepatic duct and common bile duct. Between meals the sphincter of Oddi is closed and bile is diverted to the gallbladder; after a fatty meal it is released into the duodenum.",
+    "hot": true
+   },
+   {
+    "q": "What drives canalicular bile flow?",
+    "a": "Bile salt-dependent flow is driven by conjugated bile salts pumped into canaliculi by the bile salt export pump. Bile salt-independent flow is driven mainly by sodium-potassium ATPase creating an osmotic gradient that draws water into the canaliculus.",
+    "hot": true
+   },
+   {
+    "q": "How is bile modified as it passes through the bile ducts?",
+    "a": "Cholangiocytes add bicarbonate and water, making ductal bile more alkaline. CFTR chloride channels support bicarbonate-rich secretion, and secretin stimulates this response when duodenal acid enters."
+   },
+   {
+    "q": "What happens to bile between meals and after a fatty meal?",
+    "a": "Between meals the sphincter of Oddi stays closed and bile is diverted into the gallbladder, where mucosa absorbs water and electrolytes to concentrate bile up to tenfold. A fatty meal triggers cholecystokinin, causing gallbladder contraction and sphincter relaxation.",
+    "hot": true
+   },
+   {
+    "q": "How do bile salts help fat digestion and absorption?",
+    "a": "Bile salts emulsify dietary fats into small droplets, increasing surface area for pancreatic lipase. They then form micelles that carry fatty acids and monoglycerides to the intestinal brush border for absorption.",
+    "hot": true
+   },
+   {
+    "q": "What is enterohepatic circulation of bile salts?",
+    "a": "Most bile salts are absorbed in the terminal ileum and return to the liver via the portal vein, where hepatocytes re-secret them into bile. A small fraction is lost in faeces and replaced by new synthesis from cholesterol."
+   },
+   {
+    "q": "What clinical sign suggests obstructive jaundice due to bile duct blockage?",
+    "a": "Pale or clay-coloured stools suggest bilirubin is not reaching the gut. Dark urine may also occur because conjugated bilirubin is water soluble and excreted by the kidneys.",
+    "hot": true
+   },
+   {
+    "q": "Why does complete bile duct obstruction reduce urobilinogen in urine and stool?",
+    "a": "Bilirubin cannot reach the intestine, so gut bacteria convert less bilirubin to urobilinogen. Less urobilinogen is reabsorbed and excreted in urine, and stool colour becomes pale."
+   },
+   {
+    "q": "What is the likely diagnosis in a patient with ulcerative colitis, fatigue, pruritus, cholestatic liver tests and MRCP showing multifocal strictures and dilatations of intra- and extrahepatic bile ducts?",
+    "a": "Primary sclerosing cholangitis. It is strongly associated with ulcerative colitis and causes progressive fibrosis and stricturing of the bile ducts.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A patient with ascending cholangitis due to a common bile duct stone is septic and jaundiced. What is the definitive biliary intervention after starting intravenous antibiotics?",
+    "a": "Urgent biliary decompression and stone removal, usually by endoscopic retrograde cholangiopancreatography with sphincterotomy and stenting or stone extraction. Surgery or percutaneous drainage is reserved when endoscopy fails or is unavailable.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A patient with gallstones develops vomiting, abdominal distension, absent flatus, air in the common bile duct and small-bowel fluid levels. What is the most likely complication?",
+    "a": "Gallstone ileus. A large stone erodes through the gallbladder into the duodenum and causes mechanical small-bowel obstruction, usually at the ileum.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old woman with gallstone disease presents with jaundice and right upper quadrant pain and ultrasound shows a dilated common bile duct. Which next step is recommended?",
+    "a": "Magnetic resonance cholangiopancreatography to confirm and locate a common bile duct stone, followed by endoscopic retrograde cholangiopancreatography for stone removal if confirmed.",
+    "past": true
+   },
+   {
+    "q": "A 42-year-old female with BMI 38 undergoes laparoscopic cholecystectomy; intra-operatively the cystic duct is clipped too close to the common bile duct. What is the best immediate action?",
+    "a": "Stop dissection, avoid further attempts to repair if expertise is unavailable, obtain intraoperative cholangiography if possible, and call an experienced hepatobiliary surgeon for immediate or early repair.",
+    "past": true
+   },
+   {
+    "q": "A 58-year-old man with chronic hepatitis C has a 2-cm liver mass; biopsy shows cords of atypical hepatocytes with bile production and no portal tracts. Which feature best predicts malignant potential?",
+    "a": "This describes hepatocellular carcinoma. Features predicting malignant potential include rising alpha-fetoprotein, vascular invasion, tumour size and growth, and cirrhosis severity.",
+    "past": true
+   },
+   {
+    "q": "Bile salts are required for lipid digestion and absorption because they:",
+    "a": "Emulsify fats into small droplets and form micelles that transport lipid digestion products to the intestinal mucosa for absorption.",
+    "past": true
+   },
+   {
+    "q": "A 55-year-old man has severe right upper quadrant pain, fever and jaundice, with a stricture on endoscopic retrograde cholangiopancreatography. What is the first specific therapy?",
+    "a": "Start broad-spectrum intravenous antibiotics and arrange urgent biliary drainage to relieve obstruction and control sepsis.",
+    "past": true
+   },
+   {
+    "q": "A 38-year-old woman has right upper quadrant pain, fever, jaundice and ultrasound shows dilated bile ducts. What is the first specific therapy?",
+    "a": "Intravenous antibiotics covering likely biliary pathogens, followed by urgent biliary decompression, typically endoscopic retrograde cholangiopancreatography.",
+    "past": true
+   },
+   {
+    "q": "Which accessory digestive organ produces bile?",
+    "a": "The liver produces bile; the gallbladder stores and concentrates it but does not produce it.",
+    "past": true
+   },
+   {
+    "q": "A 34-year-old man with ulcerative colitis has a cholestatic liver test pattern and MRCP shows multifocal strictures and dilatations of the bile ducts. What is the most likely diagnosis?",
+    "a": "Primary sclerosing cholangitis, strongly associated with ulcerative colitis.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 45-year-old woman with long-standing ulcerative colitis presents with fatigue and pruritus. Imaging shows diffuse multifocal strictures and dilatations of the intra- and extrahepatic bile ducts. Which condition is most likely?",
+    "o": [
+     "Primary biliary cholangitis",
+     "Primary sclerosing cholangitis",
+     "Choledocholithiasis",
+     "Acute cholangitis"
+    ],
+    "a": 1,
+    "e": "Ulcerative colitis with multifocal strictures and dilatations on imaging is characteristic of primary sclerosing cholangitis.",
+    "past": true
+   },
+   {
+    "q": "A patient with ascending cholangitis due to a common bile duct stone is septic and jaundiced. What is the definitive biliary intervention after starting intravenous antibiotics?",
+    "o": [
+     "Observation",
+     "Percutaneous transhepatic cholangiography",
+     "Open cholecystectomy",
+     "Endoscopic retrograde cholangiopancreatography with stone removal"
+    ],
+    "a": 3,
+    "e": "Endoscopic retrograde cholangiopancreatography relieves obstruction by removing the stone and draining the bile duct, which is definitive treatment in septic obstructive cholangitis.",
+    "past": true
+   },
+   {
+    "q": "A patient with gallstones develops vomiting, abdominal distension, and absent flatus. Plain abdominal radiography shows air in the common bile duct and small-bowel fluid levels. What is the most likely complication?",
+    "o": [
+     "Acute pancreatitis",
+     "Mirizzi syndrome",
+     "Gallstone ileus",
+     "Emphysematous cholecystitis"
+    ],
+    "a": 2,
+    "e": "Gallstone ileus occurs when a gallstone erodes into the duodenum and causes small-bowel obstruction, often with pneumobilia on imaging.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old woman with gallstone disease presents with jaundice and right upper quadrant pain. Ultrasound shows a dilated common bile duct. Which next step is recommended?",
+    "o": [
+     "Laparoscopic cholecystectomy only",
+     "Magnetic resonance cholangiopancreatography",
+     "Oral ursodeoxycholic acid",
+     "Observation with repeat ultrasound in one month"
+    ],
+    "a": 1,
+    "e": "Magnetic resonance cholangiopancreatography defines the level and cause of common bile duct dilatation before definitive intervention.",
+    "past": true
+   },
+   {
+    "q": "A 42-year-old female with a BMI of 38 kg/m² undergoes laparoscopic cholecystectomy; intra-operatively the cystic duct is clipped too close to the common bile duct. What is the best immediate action?",
+    "o": [
+     "Complete the operation and refer later",
+     "Abort and observe",
+     "Place a drain and close",
+     "Convert to open surgery and repair if expertise is available"
+    ],
+    "a": 3,
+    "e": "Immediate recognition and repair by an experienced surgeon reduces long-term biliary stricture and morbidity.",
+    "past": true
+   },
+   {
+    "q": "Bile is important in lipid digestion and absorption because bile salts are required for:",
+    "o": [
+     "Forming micelles",
+     "Activating pancreatic lipase",
+     "Hydrolysing triglycerides",
+     "Absorbing cholesterol into enterocytes directly"
+    ],
+    "a": 0,
+    "e": "Bile salts emulsify fats and form micelles that transport fatty acids and monoglycerides to the enterocyte brush border for absorption.",
+    "past": true
+   },
+   {
+    "q": "A 55-year-old man presents with severe right upper quadrant pain, fever, and jaundice. He has a history of chronic alcohol use and recurrent acute abdominal pain. Endoscopic retrograde cholangiopancreatography shows a filling defect in the common bile duct. What is the most likely diagnosis?",
+    "o": [
+     "Choledocholithiasis with ascending cholangitis",
+     "Acute cholecystitis",
+     "Hepatocellular carcinoma",
+     "Primary biliary cholangitis"
+    ],
+    "a": 0,
+    "e": "Fever, jaundice, right upper quadrant pain and a common bile duct filling defect indicate obstructing stones with ascending cholangitis.",
+    "past": true
+   },
+   {
+    "q": "A 38-year-old woman has right upper quadrant pain, fever, jaundice and ultrasound shows dilated bile ducts. What is the first specific therapy?",
+    "o": [
+     "Intravenous antibiotics only",
+     "Cholecystectomy",
+     "Endoscopic retrograde cholangiopancreatography for biliary drainage",
+     "Ursodeoxycholic acid"
+    ],
+    "a": 2,
+    "e": "Biliary drainage with endoscopic retrograde cholangiopancreatography is the first specific treatment for obstructive cholangitis after resuscitation and antibiotics.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 34-year-old man with ulcerative colitis has a cholestatic liver function pattern and MRCP shows multifocal strictures and dilatations of the bile ducts.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Primary sclerosing cholangitis, strongly associated with ulcerative colitis."
+     },
+     {
+      "q": "Which two symptoms commonly present early?",
+      "a": "Fatigue and pruritus."
+     },
+     {
+      "q": "What imaging finding supports the diagnosis?",
+      "a": "Multifocal strictures and dilatations of intrahepatic and extrahepatic bile ducts on MRCP."
+     }
+    ]
+   },
+   {
+    "v": "A 45-year-old woman with gallstones presents with jaundice, right upper quadrant pain, fever, and a dilated common bile duct on ultrasound.",
+    "qs": [
+     {
+      "q": "What is the likely complication?",
+      "a": "Ascending cholangitis due to common bile duct obstruction by a stone."
+     },
+     {
+      "q": "What is the first specific intervention after antibiotics and resuscitation?",
+      "a": "Endoscopic retrograde cholangiopancreatography to relieve biliary obstruction and drain infected bile."
+     },
+     {
+      "q": "What is Charcot triad?",
+      "a": "Right upper quadrant pain, fever, and jaundice."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing primary sclerosing cholangitis with primary biliary cholangitis; the former is linked to ulcerative colitis and causes multifocal duct strictures.",
+   "Forgetting that obstructive jaundice causes pale stools because bilirubin cannot reach the gut to form stercobilin.",
+   "Assuming all gallbladder pain requires immediate surgery; biliary colic often settles, whereas acute cholecystitis has persistent pain with peritoneal signs.",
+   "Missing gallstone ileus in an elderly patient with small-bowel obstruction and pneumobilia.",
+   "Thinking endoscopic retrograde cholangiopancreatography is only diagnostic; in cholangitis it is therapeutic because it drains the obstructed duct.",
+   "Confusing the sphincter of Oddi with the cystic duct; the sphincter controls bile entry into the duodenum.",
+   "Overlooking that bile salts are essential for micelle formation and fat-soluble vitamin absorption, not for activating pancreatic lipase."
+  ],
+  "exam": [
+   "What is bile and what are its two main physiological roles? — Bile is an alkaline fluid made by hepatocytes that aids fat digestion and excretes waste products such as bilirubin.",
+   "Describe the pathway of bile from production to release into the duodenum. — Hepatocytes secrete bile into canaliculi, which drain through intrahepatic ducts to the hepatic duct and common bile duct. Between meals the sphincter of Oddi is closed and bile is diverted to the gallbladder; after a fatty meal it is released into the duodenum.",
+   "What drives canalicular bile flow? — Bile salt-dependent flow is driven by conjugated bile salts pumped into canaliculi by the bile salt export pump. Bile salt-independent flow is driven mainly by sodium-potassium ATPase creating an osmotic gradient that draws water into the canaliculus.",
+   "How is bile modified as it passes through the bile ducts? — Cholangiocytes add bicarbonate and water, making ductal bile more alkaline. CFTR chloride channels support bicarbonate-rich secretion, and secretin stimulates this response when duodenal acid enters.",
+   "What happens to bile between meals and after a fatty meal? — Between meals the sphincter of Oddi stays closed and bile is diverted into the gallbladder, where mucosa absorbs water and electrolytes to concentrate bile up to tenfold. A fatty meal triggers cholecystokinin, causing gallbladder contraction and sphincter relaxation.",
+   "How do bile salts help fat digestion and absorption? — Bile salts emulsify dietary fats into small droplets, increasing surface area for pancreatic lipase. They then form micelles that carry fatty acids and monoglycerides to the intestinal brush border for absorption.",
+   "What is enterohepatic circulation of bile salts? — Most bile salts are absorbed in the terminal ileum and return to the liver via the portal vein, where hepatocytes re-secret them into bile. A small fraction is lost in faeces and replaced by new synthesis from cholesterol.",
+   "What clinical sign suggests obstructive jaundice due to bile duct blockage? — Pale or clay-coloured stools suggest bilirubin is not reaching the gut. Dark urine may also occur because conjugated bilirubin is water soluble and excreted by the kidneys.",
+   "Why does complete bile duct obstruction reduce urobilinogen in urine and stool? — Bilirubin cannot reach the intestine, so gut bacteria convert less bilirubin to urobilinogen. Less urobilinogen is reabsorbed and excreted in urine, and stool colour becomes pale.",
+   "What is the likely diagnosis in a patient with ulcerative colitis, fatigue, pruritus, cholestatic liver tests and MRCP showing multifocal strictures and dilatations of intra- and extrahepatic bile ducts? — Primary sclerosing cholangitis. It is strongly associated with ulcerative colitis and causes progressive fibrosis and stricturing of the bile ducts.",
+   "A patient with ascending cholangitis due to a common bile duct stone is septic and jaundiced. What is the definitive biliary intervention after starting intravenous antibiotics? — Urgent biliary decompression and stone removal, usually by endoscopic retrograde cholangiopancreatography with sphincterotomy and stenting or stone extraction. Surgery or percutaneous drainage is reserved when endoscopy fails or is unavailable.",
+   "A patient with gallstones develops vomiting, abdominal distension, absent flatus, air in the common bile duct and small-bowel fluid levels. What is the most likely complication? — Gallstone ileus. A large stone erodes through the gallbladder into the duodenum and causes mechanical small-bowel obstruction, usually at the ileum.",
+   "A 45-year-old woman with gallstone disease presents with jaundice and right upper quadrant pain and ultrasound shows a dilated common bile duct. Which next step is recommended? — Magnetic resonance cholangiopancreatography to confirm and locate a common bile duct stone, followed by endoscopic retrograde cholangiopancreatography for stone removal if confirmed.",
+   "A 42-year-old female with BMI 38 undergoes laparoscopic cholecystectomy; intra-operatively the cystic duct is clipped too close to the common bile duct. What is the best immediate action? — Stop dissection, avoid further attempts to repair if expertise is unavailable, obtain intraoperative cholangiography if possible, and call an experienced hepatobiliary surgeon for immediate or early repair."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-30",
+  "checked": "2026-12-30"
+ }
 }
