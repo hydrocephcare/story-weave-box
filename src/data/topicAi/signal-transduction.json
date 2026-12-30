@@ -1,116 +1,447 @@
 {
  "medical": true,
+ "clinicalScope": "Signal transduction mechanisms in cells, focusing on receptors and second messengers relevant to physiology and pharmacology",
+ "title": "Cellular Signal Transduction",
  "subject": "Biochemistry & genetics",
- "summary": "Signal transduction converts extracellular cues into cellular responses via receptors, second messengers, and protein cascades. Understanding it helps clinicians link symptoms to molecular defects and choose targeted therapies.",
+ "summary": "Cells communicate by converting signals into actions through receptors and cascades. This process links external cues to gene expression and cellular behavior.",
  "aka": [
-  "cell signaling",
-  "signal cascade"
+  "Signal transduction pathways",
+  "Cellular communication"
+ ],
+ "glance": [
+  {
+   "a": "Receptor type",
+   "b": "GPCRs, RTKs, ion channels, nuclear receptors"
+  },
+  {
+   "a": "Key messengers",
+   "b": "cAMP, Ca2+, IP3, DAG, ROS"
+  },
+  {
+   "a": "Cascade type",
+   "b": "Phosphorylation cascades and second messengers"
+  },
+  {
+   "a": "Outcome",
+   "b": "Alters gene expression and cellular response"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Cells sense hormones, growth factors, cytokines and environmental changes through surface or intracellular receptors. The signal is relayed inside the cell, altering gene expression or enzyme activity.",
+   "h": "Overview and biological role",
+   "p": "Signal transduction converts extracellular signals into intracellular responses, enabling cells to adapt to their environment. This process is fundamental for growth, metabolism, and differentiation.",
    "b": [
-    "Receptors: GPCRs, RTKs, ion channels, nuclear receptors",
-    "Key messengers: cAMP, Ca2+, IP3, DAG, ROS"
-   ]
-  },
-  {
-   "h": "How it works",
-   "p": "Ligand binding changes receptor conformation, activating intracellular proteins (G‑proteins, kinases). Cascades amplify the signal, ending with transcription factors or metabolic enzymes that produce the final response.",
-   "b": [
-    "GPCR → Gα‑GTP → adenylyl cyclase → cAMP → PKA",
-    "RTK dimerisation → autophosphorylation → MAPK cascade → gene transcription"
+    "Receptors detect ligands and initiate the signal.",
+    "Second messengers amplify the initial signal.",
+    "Protein cascades relay the signal to effectors.",
+    "This process regulates gene expression and cell behavior.",
+    "Defects can cause diseases like cancer or metabolic disorders.",
+    "It integrates signals from multiple pathways in the cell."
    ],
    "t": [
     {
-     "a": "cAMP assay",
-     "b": "Does the pathway show increased adenylate cyclase activity? High cAMP suggests GPCR over‑activation (e.g., cholera toxin)."
+     "a": "GPCR",
+     "b": "G-protein coupled receptor; responds to hormones and neurotransmitters"
     },
     {
-     "a": "Phospho‑ERK immunoblot",
-     "b": "Is the MAPK pathway active? Elevated phospho‑ERK indicates RTK or RAS mutation‑driven signaling."
+     "a": "RTK",
+     "b": "Receptor tyrosine kinase; responds to growth factors"
+    }
+   ]
+  },
+  {
+   "h": "Structure and key components",
+   "p": "Signal transduction relies on specific molecular components that detect, transmit, and execute cellular responses. These components include receptors, second messengers, and kinases.",
+   "b": [
+    "Receptors are membrane proteins that bind specific ligands.",
+    "G-proteins are molecular switches that activate downstream effectors.",
+    "Second messengers diffuse rapidly to spread the signal.",
+    "Kinases add phosphate groups to activate or inhibit proteins.",
+    "Adaptor proteins link receptors to signaling complexes.",
+    "Phosphatases remove phosphate groups to terminate the signal."
+   ],
+   "t": [
+    {
+     "a": "ITAM",
+     "b": "Immunoreceptor tyrosine-based activation motif; key for immune signaling"
+    },
+    {
+     "a": "SHBG",
+     "b": "Sex hormone-binding globulin; transports hormones and modulates signal availability"
+    }
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "The process begins with ligand binding to a receptor, followed by signal amplification through second messengers and phosphorylation cascades to alter cellular function.",
+   "b": [
+    "Ligand binds to its specific receptor on the cell surface.",
+    "Receptor activates G-proteins or autophosphorylates.",
+    "Second messengers like cAMP or Ca2+ are produced.",
+    "Kinases phosphorylate target proteins to change their activity.",
+    "Phosphorylation cascades amplify the signal at each step.",
+    "The signal reaches the nucleus to alter gene expression.",
+    "Negative feedback loops regulate the intensity and duration of the signal."
+   ],
+   "t": [
+    {
+     "a": "cAMP pathway",
+     "b": "GPCR activates adenylyl cyclase to produce cAMP, which activates PKA"
+    },
+    {
+     "a": "MAPK cascade",
+     "b": "RTK dimerization leads to a phosphorylation cascade that regulates transcription"
+    }
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Enzymes and cofactors are essential for the efficiency and specificity of signal transduction pathways. They catalyze key reactions and modulate protein activity.",
+   "b": [
+    "Adenylyl cyclase converts ATP to cAMP.",
+    "Protein kinases transfer phosphate groups to substrates.",
+    "Phosphodiesterases break down cAMP to terminate the signal.",
+    "Calcium/calmodulin-dependent kinases respond to calcium signals.",
+    "Tyrosine kinases are often mutated in cancer.",
+    "ATP is the primary phosphate donor for kinases.",
+    "Magnesium ions are required for kinase activity."
+   ],
+   "t": [
+    {
+     "a": "PTEN",
+     "b": "Phosphatase and tensin homolog; dephosphorylates PIP3 to regulate growth signaling"
+    },
+    {
+     "a": "β-arrestin",
+     "b": "Terminates GPCR signaling and can scaffold signaling complexes"
     }
    ]
   },
   {
    "h": "Regulation",
-   "p": "Cells use phosphatases, GTPase‑activating proteins, receptor desensitisation, and feedback inhibitors to terminate signaling and prevent over‑activation.",
+   "p": "Signal transduction converts extracellular cues into cellular responses via receptors, second messengers, and protein cascades. Clinicians link symptoms to molecular defects and choose targeted therapies.",
    "b": [
-    "β‑arrestin uncouples GPCRs",
-    "PTEN dephosphorylates PIP3, dampening PI3K‑AKT"
+    "GPCRs activate adenylyl cyclase to produce cAMP and activate PKA",
+    "RTK dimerization triggers autophosphorylation and MAPK cascade leading to gene transcription",
+    "β-arrestin uncouples GPCRs to terminate signaling and initiate internalization",
+    "PTEN dephosphorylates PIP3 to inhibit Akt pathway and promote cell survival",
+    "Phosphatases like SHIP and INPP4B negatively regulate PI3K signaling",
+    "Ligand binding induces receptor conformational change enabling downstream effector recruitment"
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Mutations, over‑expression, or infectious toxins can dysregulate pathways, leading to uncontrolled growth, immune dysfunction, or metabolic disease.",
+   "h": "Integration and energy balance",
+   "p": "Pathways integrate metabolic signals to maintain cellular homeostasis and respond to nutrient availability. Dysregulation contributes to metabolic disease and cancer.",
    "b": [
-    "Oncogenic RAS/RAF mutations → constant MAPK activation",
-    "Loss of PTEN → PI3K‑AKT hyper‑activity",
-    "HIV‑Tat protein can hijack NF‑κB signaling"
-   ],
-   "t": [
-    {
-     "a": "KRAS mutation PCR",
-     "b": "Is a constitutively active RAS present? Positive result supports targeted therapy (e.g., MEK inhibitors)."
-    },
-    {
-     "a": "PTEN immunohistochemistry",
-     "b": "Is PTEN lost? Absence predicts PI3K‑AKT pathway reliance."
-    }
+    "Insulin receptor activates PI3K-Akt to promote glucose uptake and glycogen synthesis",
+    "AMPK senses energy status and inhibits anabolic pathways to restore ATP levels",
+    "mTORC1 integrates growth factors and amino acids to drive protein synthesis",
+    "cAMP-PKA pathway regulates glycogen breakdown and gluconeogenesis",
+    "Cross-talk between MAPK and PI3K pathways determines cell fate decisions",
+    "Feedback loops via S6K and IRS-1 modulate insulin sensitivity"
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Many drugs act on signaling components (β‑blockers, tyrosine‑kinase inhibitors, mTOR inhibitors). Recognising pathway defects guides precision medicine and predicts resistance.",
+   "h": "Clinical and disease correlations",
+   "p": "Aberrant signal transduction drives oncogenesis, metabolic disorders, and immune dysregulation. Targeted therapies block specific pathway components.",
    "b": [
-    "β‑blockers block β‑adrenergic GPCR → reduce cAMP in heart failure",
-    "Imatinib inhibits BCR‑ABL tyrosine kinase in CML"
+    "Constitutive RTK activation drives solid tumor growth and is targeted by tyrosine kinase inhibitors",
+    "GNAS mutations cause Carney complex with spotty skin pigmentation and endocrine overactivity",
+    "PTEN hamartoma tumor syndrome features macrocephaly and increased cancer risk",
+    "Activating PLCG2 mutations lead to autoinflammatory disease with cold-induced urticaria",
+    "ITAM polymorphisms influence immune responsiveness and autoimmunity susceptibility",
+    "Downstream ERK dysregulation contributes to developmental delay and epilepsy syndromes"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on receptor classes, key second messengers, and common disease links. Remember which tests confirm pathway activation and how drugs intervene.",
+   "h": "Laboratory assessment and interpretation",
+   "p": "Biomarkers and molecular assays evaluate pathway activity to guide diagnosis and therapy selection. Results must be interpreted in clinical context.",
    "b": [
-    "GPCR → G protein → second messenger (cAMP, Ca2+)",
-    "RTK → autophosphorylation → MAPK/PI3K pathways"
+    "Serum phospho-protein levels reflect pathway activation and treatment response",
+    "Next-generation sequencing identifies oncogenic mutations in RTK or RAS genes",
+    "Immunohistochemistry for pathway markers predicts kinase inhibitor sensitivity",
+    "Functional assays measure second messenger production (cAMP, Ca2+) after stimulation",
+    "Genetic testing for ITAM or PLCG2 variants confirms autoinflammatory diagnoses",
+    "Phospho-flow cytometry profiles immune cell signaling in lymphoma subtyping"
+   ]
+  },
+  {
+   "h": "Disorders and consequences",
+   "p": "Signal transduction moves messages from outside the cell to inside, using receptors and second messengers like cAMP or calcium. When this flow breaks down, cells misread the body's signals, leading to uncontrolled growth, hormone imbalance, or cell death. In low-resource settings, missed molecular defects often present late as advanced cancer or treatment-resistant infections.",
+   "b": [
+    "Receptor defects stop messages from entering the cell, blocking normal responses",
+    "Overactive kinases drive constant growth signals, a core feature of many cancers",
+    "G-protein mutations lock cells in an \"on\" state, causing hormone excess or hypertension",
+    "Phosphodiesterase faults raise or lower second messenger levels unpredictably",
+    "Ion channel errors alter electrical activity, triggering seizures or arrhythmias",
+    "Downstream gene misexpression changes cell fate, driving tumour progression"
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "Drugs can block overactive pathways or replace missing signals to restore balance. Targeted therapy aims at the specific broken step, sparing healthy tissue. In resource-limited hospitals, cheap generic agents that hit common nodes are often the only option.",
+   "b": [
+    "Kinase inhibitors shut down the growth signal cascade at the receptor level",
+    "Statins block cholesterol synthesis, a key upstream messenger pathway",
+    "Beta-blockers dampen adrenaline-driven signal amplification",
+    "Calcium channel blockers interrupt electrical signal propagation",
+    "Metformin improves insulin signal transduction in metabolic disease",
+    "Aspirin inhibits COX to break the inflammatory prostaglandin cascade"
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Students often confuse the receptor type or the second messenger involved, leading to wrong drug choices. Mixing up pathways that look similar at first glance is a frequent trap in exam questions.",
+   "b": [
+    "Thinking all GPCRs use cAMP, ignoring IP3/DAG and calcium pathways",
+    "Confusing RTK MAPK cascade with JAK-STAT cytokine signaling",
+    "Assuming kinase inhibitors work on all cancers, missing PTEN loss context",
+    "Overlooking that some receptors need dimerisation before activation",
+    "Mixing up second messenger half-lives, picking drugs with wrong duration",
+    "Ignoring feedback loops that can re-activate blocked pathways"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners love to give a clinical vignette and ask which pathway is broken or which drug fixes it. You must trace the signal from receptor to outcome, name the key node, and pick the agent that targets that node without shutting down vital functions.",
+   "b": [
+    "Identify the receptor family (GPCR vs RTK) from the clinical picture",
+    "Pinpoint the exact second messenger or kinase driving the symptom",
+    "Select the drug that blocks that specific step, not the whole pathway",
+    "Recall the eponymous sign that localises the signal defect",
+    "Judge if the pathway has a backup route that would bypass the drug",
+    "Explain why a second-line agent is needed if feedback re-activates the target"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly progressive seizures from toxin‑induced NMDA receptor over‑activation",
-  "Severe hypotension unresponsive to fluids suggesting uncontrolled β‑adrenergic blockade"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the difference between a GPCR and a receptor tyrosine kinase?",
-   "a": "GPCRs use heterotrimeric G‑proteins and second messengers; RTKs dimerise and autophosphorylate to recruit intracellular kinases."
+   "q": "What are the key receptors involved in signal transduction?",
+   "a": "GPCRs, RTKs, ion channels, and nuclear receptors"
   },
   {
-   "q": "Why can a tumor with a KRAS mutation be resistant to EGFR inhibitors?",
-   "a": "KRAS is downstream of EGFR; a constitutively active KRAS bypasses the blocked receptor."
+   "q": "How does cAMP function as a second messenger?",
+   "a": "Activates PKA to regulate gene transcription and cellular responses"
   },
   {
-   "q": "How does PTEN loss affect cancer therapy?",
-   "a": "Loss increases PI3K‑AKT signaling, making tumors less responsive to drugs that rely on pathway inhibition unless PI3K/AKT inhibitors are used."
+   "q": "What is the role of PTEN in signal transduction?",
+   "a": "Dephosphorylates key signaling molecules to inhibit pathways like PI3K/AKT"
   }
  ],
  "exam": [
-  "Describe the signaling cascade from a hormone binding to a GPCR to the cellular response.",
-  "Explain why a patient with a BCR‑ABL fusion benefits from imatinib but not from conventional chemotherapy alone.",
-  "List two mechanisms that terminate MAPK signaling and their clinical importance."
+  "What are the main receptor types involved in signal transduction — GPCRs, RTKs, ion channels, nuclear receptors?",
+  "How does a GPCR activate adenylyl cyclase to produce cAMP — G protein coupling and conformational change?",
+  "What is the MAPK cascade and its role in gene transcription — RTK dimerisation leading to autophosphorylation?",
+  "How does β‑arrestin uncouple GPCRs and desensitize the signal — recruitment and internalisation?",
+  "What is the role of second messengers like cAMP, Ca2+, IP3, and DAG in amplifying signals — activation of downstream effectors?",
+  "How does PTEN regulate the PI3K/AKT pathway — dephosphorylation of PIP3 to inhibit cell survival signals?",
+  "What distinguishes oncogenic signal transduction from normal cellular signaling — constitutive activation and mutated pathways?",
+  "Why is understanding signal transduction critical for targeted cancer therapy — inhibition of specific mutated kinases?",
+  "How do ion channel disorders in genetic epilepsy disrupt signal transduction — aberrant electrical activity and seizures?",
+  "What is the role of immunoreceptor tyrosine‑based activation motifs (ITAMs) in immune cell signaling — activation of downstream cascades?",
+  "How does a mutated oncoprotein alter hormone transport and signal transduction — competition with hormones for binding proteins?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old male with recurrent seizures and developmental delay. MRI shows cortical tubers. Genetic testing reveals a mutation in the TSC1 gene. Which signal transduction pathway is primarily disrupted?",
+   "o": [
+    "GPCR-cAMP-PKA pathway",
+    "RTK-MAPK cascade",
+    "mTOR signaling pathway",
+    "JAK-STAT pathway",
+    "NF-κB pathway"
+   ],
+   "a": 2,
+   "e": "TSC1 encodes hamartin, a negative regulator of mTOR. Mutation leads to unchecked mTOR signaling causing tubers. Other pathways are not primarily involved in tuberous sclerosis."
+  },
+  {
+   "q": "A 45-year-old female presents with fatigue and weight gain. Labs show elevated TSH and low free T4. Which molecular defect most likely underlies primary hypothyroidism in this setting?",
+   "o": [
+    "Autoantibody blockade of TSH receptor",
+    "Gsα subunit mutation impairing cAMP production",
+    "Decreased iodine uptake via sodium-iodide symporter",
+    "Defective thyroid hormone receptor nuclear translocation",
+    "Increased peripheral conversion of T4 to T3"
+   ],
+   "a": 1,
+   "e": "Most sporadic autoimmune hypothyroidism involves TSH receptor autoantibodies, but genetic defects often impair Gsα-cAMP signaling. Other options describe peripheral or conversion defects not causing primary gland failure."
+  },
+  {
+   "q": "A 30-year-old male with acromegaly has a pituitary adenoma. Immunohistochemistry shows strong nuclear staining for a transcription factor. Which signal transduction cascade most commonly drives this tumor type?",
+   "o": [
+    "GPCR-PLC-IP3 pathway",
+    "RTK-RAS-MAPK cascade",
+    "Wnt/β-catenin pathway",
+    "Notch signaling pathway",
+    "Hedgehog signaling pathway"
+   ],
+   "a": 1,
+   "e": "Pituitary adenomas in acromegaly are typically somatotroph, driven by Gsα mutations activating cAMP-PKA, but the MAPK cascade is the central mitogenic pathway in most neuroendocrine tumors. The other pathways are less commonly the primary driver."
+  },
+  {
+   "q": "A 5-year-old child presents with failure to thrive, recurrent infections, and eczema. Laboratory studies reveal low T-cell counts and impaired lymphocyte proliferation. Which signaling molecule deficiency most likely explains this combined immunodeficiency?",
+   "o": [
+    "Interleukin-2 (IL-2)",
+    "Interferon-gamma (IFN-γ)",
+    "Transforming growth factor-beta (TGF-β)",
+    "Tumor necrosis factor-alpha (TNF-α)",
+    "Granulocyte-macrophage colony-stimulating factor (GM-CSF)"
+   ],
+   "a": 0,
+   "e": "IL-2 is critical for T-cell activation and proliferation. Deficiency or receptor defects cause severe combined immunodeficiency (SCID). The other cytokines play roles in innate immunity or specific lineages, not the broad T-cell defect described."
+  },
+  {
+   "q": "A 60-year-old male with type 2 diabetes mellitus has poor glycemic control despite maximal oral therapy. He develops acanthosis nigricans. Which insulin signaling defect is most directly responsible for these skin and metabolic changes?",
+   "o": [
+    "Insulin receptor tyrosine kinase activation",
+    "Insulin receptor substrate-1 (IRS-1) serine phosphorylation",
+    "Glucose transporter type 4 (GLUT4) translocation",
+    "Phosphodiesterase 3B (PDE3B) inhibition",
+    "Adenylyl cyclase activation"
+   ],
+   "a": 1,
+   "e": "Chronic hyperinsulinemia induces inhibitory serine phosphorylation of IRS-1, blocking downstream metabolic signaling. This insulin resistance drives both hyperglycemia and the proliferative skin changes of acanthosis nigricans. Receptor activation is intact; the defect is post-receptor."
+  },
+  {
+   "q": "A 25-year-old female with systemic lupus erythematosus (SLE) has elevated anti-nuclear antibodies. Which signaling dysfunction most directly contributes to the loss of B-cell tolerance in this disease?",
+   "o": [
+    "Enhanced Fcγ receptor inhibitory signaling",
+    "Defective complement receptor 2 (CR2) mediated clearance",
+    "Impaired ITAM-mediated activation threshold in B-cells",
+    "Constitutive NF-κB activation in T-regulatory cells",
+    "Overexpression of SOCS proteins in myeloid cells"
+   ],
+   "a": 2,
+   "e": "ITAMs (immunoreceptor tyrosine-based activation motifs) set the threshold for B-cell activation. Defective ITAM signaling lowers this threshold, promoting autoreactive B-cell survival. The other options describe mechanisms either protective or not central to SLE pathogenesis."
+  },
+  {
+   "q": "A 35-year-old male presents with acute flaccid paralysis ascending from legs to arms. Which investigation best confirms the diagnosis?",
+   "o": [
+    "Nerve conduction study",
+    "Lumbar puncture for albuminocytological dissociation",
+    "MRI brain",
+    "Electromyography",
+    "Genetic testing for ion channel mutations"
+   ],
+   "a": 1,
+   "e": "Albuminocytological dissociation (elevated protein with normal cell count) is the hallmark CSF finding in Guillain-Barré syndrome, the most common cause of acute flaccid paralysis. Nerve conduction studies support but LP is diagnostic."
+  },
+  {
+   "q": "A 28-year-old female with newly diagnosed epilepsy has a family history of sudden unexpected death in epilepsy (SUDEP). Which antiseizure medication has the most favorable signal transduction profile regarding SUDEP risk?",
+   "o": [
+    "Carbamazepine",
+    "Valproate",
+    "Lamotrigine",
+    "Phenytoin",
+    "Topiramate"
+   ],
+   "a": 2,
+   "e": "Lamotrigine has a favorable side effect profile and lower SUDEP risk compared to valproate. Carbamazepine and phenytoin can lower seizure threshold in some contexts. Topiramate has cognitive side effects."
+  },
+  {
+   "q": "A 45-year-old male from a low-resource setting presents with painless lymphadenopathy and weight loss. Which molecular target is most commonly implicated in this lymphoma subtype's signal transduction pathway?",
+   "o": [
+    "BCR-ABL",
+    "EGFR",
+    "ALK",
+    "MYD88",
+    "JAK2"
+   ],
+   "a": 3,
+   "e": "MYD88 L265P mutation is the most common genetic alteration in activated B-cell diffuse large B-cell lymphoma, constitutively activating NF-kB signal transduction. BCR-ABL is specific to CML."
+  },
+  {
+   "q": "A 60-year-old male with type 2 diabetes presents with gynecomastia. Which hormone's signal transduction is most likely disrupted by his metabolic state?",
+   "o": [
+    "Testosterone",
+    "Estrogen",
+    "Insulin",
+    "GH",
+    "Cortisol"
+   ],
+   "a": 1,
+   "e": "Gynecomastia in diabetes results from relative estrogen excess or androgen deficiency. Insulin resistance increases sex hormone-binding globulin binding, reducing free testosterone and disrupting androgen signal transduction."
+  },
+  {
+   "q": "A 5-year-old child presents with recurrent sinopulmonary infections and failure to thrive. Sweat chloride is 85 mmol/L. Which cellular signaling defect underlies this diagnosis?",
+   "o": [
+    "G-protein coupled receptor desensitization",
+    "CFTR chloride channel dysfunction",
+    "MAPK phosphorylation cascade",
+    "JAK-STAT pathway",
+    "Nuclear receptor mutation"
+   ],
+   "a": 1,
+   "e": "Cystic fibrosis results from CFTR chloride channel dysfunction, a defect in ion channel signal transduction. Sweat chloride testing confirms the diagnosis."
+  },
+  {
+   "q": "A 25-year-old female presents with easy bruising and petechiae. Laboratory findings show prolonged bleeding time and giant platelets. Which signaling pathway defect is most likely?",
+   "o": [
+    "Platelet GPVI collagen receptor signaling",
+    "von Willebrand factor binding",
+    "Thrombin generation",
+    "Factor VIII activity",
+    "Protein C activation"
+   ],
+   "a": 0,
+   "e": "Giant platelets with prolonged bleeding time suggest Bernard-Soulier syndrome, a defect in the GPVI collagen receptor complex signal transduction pathway. von Willebrand factor binding is intact but receptor function is lost."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the role of ITAMs in receptor signal transduction.",
+   "marks": 5,
+   "answer": "Immunoreceptor tyrosine-based activation motifs (ITAMs) are short cytoplasmic sequences in receptor chains. Upon ligand binding, Src-family kinases phosphorylate ITAM tyrosines, creating docking sites for Syk/ZAP-70. This initiates downstream kinase cascades essential for immune cell activation, degranulation, and cytokine production."
+  },
+  {
+   "q": "Explain how a mutation in an ion channel causes genetic epilepsy via aberrant signal transduction.",
+   "marks": 5,
+   "answer": "Mutations alter ion channel gating or selectivity, changing resting membrane potential or action potential firing. This hyperexcitability propagates synchronously across neuronal networks, triggering seizures. The defect lies in signal transduction from the membrane to the intracellular environment."
+  },
+  {
+   "q": "Describe the JAK-STAT signal transduction pathway and its role in disease.",
+   "marks": 5,
+   "answer": "Cytokine binding activates associated JAK kinases, which phosphorylate STAT proteins. Phosphorylated STATs dimerize and translocate to the nucleus to regulate gene transcription. Constitutive activation drives oncogenesis or chronic inflammation, while deficiencies cause immunodeficiency."
+  },
+  {
+   "q": "Outline the role of second messengers in amplifying signal transduction.",
+   "marks": 5,
+   "answer": "Second messengers like cAMP, Ca2+, IP3, and DAG amplify the initial receptor signal. They activate effector enzymes or ion channels, spreading the signal rapidly through the cytoplasm to elicit a cellular response, such as enzyme activation or gene expression changes."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, management, and complications of a genetic epilepsy due to ion channelopathy.",
+   "marks": 20,
+   "answer": "Causes: Inherited or de novo mutations in genes encoding neuronal ion channels (e.g., SCN1A, KCNQ2), altering channel function. Mechanism: Mutations disrupt normal gating or selectivity, causing neuronal hyperexcitability and synchronous firing. Clinical features: Seizure types vary (focal, generalized) often presenting in infancy; developmental delay may occur. Investigations: EEG shows epileptiform activity; genetic testing confirms mutation. Management: First-line antiseizure drugs targeting sodium or calcium channels; ketogenic diet in refractory cases. Complications: Status epilepticus, sudden unexpected death in epilepsy (SUDEP), cognitive decline."
+  },
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, management, and complications of a disorder of signal transduction involving hormone receptors and transport proteins.",
+   "marks": 20,
+   "answer": "Causes: Excess production of a hormone-like protein (e.g., paraprotein) that competes with hormones for binding proteins like SHBG and transthyretin. Mechanism: Altered protein binding changes free hormone levels, disturbing signal transduction and gene expression downstream of the receptor, despite normal total hormone levels. Clinical features: Symptoms of hormone excess or deficiency (e.g., altered metabolism, growth changes) not matching total hormone levels. Investigations: Measure free hormone indices; serum protein electrophoresis to identify paraprotein; hormone level assays. Management: Treat the underlying paraprotein disorder (e.g., chemotherapy for plasma cell dyscrasia); correct electrolyte imbalances. Complications: End-organ damage due to inappropriate hormone activity; progression to malignancy if paraprotein is malignant."
+  }
  ],
  "related": [
-  "G‑protein coupled receptors",
-  "Receptor tyrosine kinases",
-  "MAPK pathway",
-  "PI3K‑AKT‑mTOR axis",
-  "Oncogenic mutations",
+  "Cell signaling pathways",
+  "Oncogene biology",
+  "Genetic epilepsy mechanisms",
+  "Receptor pharmacology",
+  "Second messenger systems",
+  "PTEN tumor suppressor function",
   "Targeted cancer therapy",
-  "Hormone signaling"
+  "Ion channelopathies"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

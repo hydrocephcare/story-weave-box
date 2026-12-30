@@ -1,127 +1,432 @@
 {
  "medical": true,
+ "clinicalScope": "Shigella infection, a bacterial dysentery, is a major cause of bloody diarrhoea in low-resource settings.",
+ "title": "Shigella (Bacillary Dysentery)",
  "subject": "Microbiology & immunology",
- "summary": "Shigella is a gram‑negative, non‑motile rod that causes dysentery with a very low infectious dose. It invades colonic epithelium, triggers inflammation and bloody stools, and spreads easily in low‑resource settings.",
+ "summary": "Shigella is a gram-negative, non-motile bacillus causing bacillary dysentery. It invades the colonic mucosa, leading to inflammation, fever, and bloody diarrhoea. The infection is transmitted via the faecal-oral route and is highly contagious.",
  "aka": [
+  "Bacillary dysentery",
   "Shigellosis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Gram-negative, non-motile rod"
+  },
+  {
+   "a": "Spread",
+   "b": "Faecal-oral, highly contagious"
+  },
+  {
+   "a": "Key test",
+   "b": "Stool culture for Shigella"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral azithromycin"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Shigella species are small, gram‑negative rods that lack flagella and are highly infectious. A few dozen organisms can produce severe diarrhoea with blood and mucus.",
+   "h": "Classification and overview",
+   "p": "Shigella is a genus of non-motile, gram-negative, facultative anaerobic bacteria belonging to the family Enterobacteriaceae. It is the primary bacterial cause of bacillary dysentery.",
    "b": [
-    "Non‑motile, oxidase‑negative, lactose‑non‑fermenting"
+    "Four species: S. dysenteriae, S. flexneri, S. boydii, S. sonnei.",
+    "S. dysenteriae type 1 causes the most severe disease.",
+    "S. sonnei is the most common cause in many low-resource settings.",
+    "Infection is caused by a very low infectious dose, often 10-100 organisms.",
+    "It is a leading cause of diarrhoea-related morbidity and mortality in children."
+   ],
+   "t": [
+    {
+     "a": "Species",
+     "b": "S. dysenteriae causes Shiga toxin-mediated disease."
+    }
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The bacteria possess a type III secretion system that injects effectors into host cells, causing actin rearrangement and cell death.",
+   "h": "Morphology and structure",
+   "p": "Shigella bacteria are small, non-motile, gram-negative rods. They do not ferment lactose and are oxidase-negative, distinguishing them from other enteric bacteria like E. coli.",
    "b": [
-    "Type III secretion system",
-    "Low ID50 (10–100 CFU)"
+    "Gram-negative, non-motile, oxidase-negative rods.",
+    "Do not ferment lactose on MacConkey agar (colorless colonies).",
+    "S. dysenteriae produces Shiga toxin, a potent exotoxin.",
+    "The bacteria possess a Type III secretion system to invade host cells.",
+    "They are resistant to bile salts and survive passage through the stomach.",
+    "Size is approximately 1-3 µm in length and 0.5 µm in width."
+   ],
+   "t": [
+    {
+     "a": "Lactose fermentation",
+     "b": "Negative, resulting in colorless colonies on MacConkey agar."
+    }
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Spread via the fecal–oral route, contaminated food or water, and person‑to‑person contact. The organism survives poorly outside the host but can persist in contaminated environments.",
+   "h": "Virulence factors",
+   "p": "Virulence is mediated by a combination of invasive mechanisms and potent toxins. The bacteria invade the colonic epithelium, causing cell death and intense inflammation.",
    "b": [
-    "Fecal–oral transmission",
-    "Contaminated food/water"
+    "Type III secretion system injects effectors into host cells.",
+    "Invasion leads to destruction of the epithelial barrier and cell death.",
+    "Shiga toxin (Stx) inhibits protein synthesis, causing cell lysis.",
+    "The toxin is particularly associated with severe disease in S. dysenteriae.",
+    "Inflammatory response causes mucosal ulceration and bloody diarrhoea.",
+    "Adherence factors help the bacteria attach to and invade the intestinal wall."
+   ],
+   "t": [
+    {
+     "a": "Shiga toxin",
+     "b": "Inhibits protein synthesis, leading to cell death and severe disease."
+    }
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "Transmission is primarily faecal-oral, often via contaminated food, water, or direct person-to-person contact. The infection is endemic in low-resource settings with poor sanitation.",
+   "b": [
+    "Faecal-oral route is the main mode of transmission.",
+    "Highly contagious; a small number of bacteria can cause infection.",
+    "Person-to-person spread is common in crowded, unsanitary conditions.",
+    "Contaminated water and food are frequent sources in outbreaks.",
+    "Children under five are the most susceptible and affected group.",
+    "Outbreaks are frequent in settings with poor water and sanitation."
+   ],
+   "t": [
+    {
+     "a": "Transmission",
+     "b": "Faecal-oral, with person-to-person spread being a major driver."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "Shigella invades the colonic epithelium via a Type III secretion system, triggering intense inflammation and tissue damage.",
+   "b": [
+    "Infects via fecal‑oral route; low infectious dose (10–100 CFU) enables rapid spread in crowded settings.",
+    "Intracellular multiplication disrupts the mucosal barrier, causing bloody, mucoid stools.",
+    "Host inflammatory response produces fever, abdominal cramps and stool leukocytes.",
+    "Toxin release (Shiga-like) can lead to haemolytic uraemic syndrome in vulnerable patients.",
+    "Mucosal ulceration on endoscopy appears as aphthous lesions with friable tissue."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Symptoms typically begin acutely with fever and abdominal pain, progressing to characteristic dysentery within 24–48 hours.",
+   "b": [
+    "Tenesmus (rectal tenesmus) is a constant urge to defecate, often passing only small amounts of blood‑stained mucus.",
+    "Fever is usually high (≥38.5°C) and may precede gastrointestinal symptoms by 1–2 days.",
+    "Stool is frequently small-volume, containing blood, pus and mucus; stool cultures grow the organism.",
+    "Dehydration signs include dry mucous membranes, reduced skin turgor and tachycardia.",
+    "Rarely, extra‑intestinal complications such as arthritis or haemolytic uraemic syndrome may appear."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Definitive diagnosis relies on stool microbiology; rapid PCR panels are increasingly available in higher‑resource settings.",
+   "b": [
+    "Stool culture on selective media (e.g., Hektoen enteric) confirms Shigella; colonies are non‑motile, lactose‑non‑fermenting.",
+    "PCR detects Shigella DNA; positive result supports diagnosis even if culture is negative.",
+    "Microscopy of stool may show neutrophils (pyocytes) and red blood cells, consistent with bacillary dysentery.",
+    "Serology is not routine; antibody tests have limited role in acute infection.",
+    "Antimicrobial susceptibility testing guides therapy; resistance to ampicillin and trimethoprim‑sulfamethoxazole is common."
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Antimicrobial therapy shortens illness duration, reduces shedding and prevents complications; rehydration is the cornerstone of supportive care.",
+   "b": [
+    "Avoid antimotility agents (e.g., loperamide) as they may prolong bacterial retention and increase complications.",
+    "Treatment duration is typically 3–5 days; symptom resolution usually occurs within 48 hours of starting therapy.",
+    "Carriers should be treated in institutional outbreaks; stool cultures repeated after completion to confirm eradication."
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Shigella species have developed mechanisms to withstand host defenses and commonly used antibiotics, posing a significant challenge in low-resource settings.",
+   "b": [
+    "Resistance to ampicillin and trimethoprim-sulfamethoxazole is widespread globally",
+    "Emerging extensively drug-resistant (XDR) strains limit treatment options in East Africa",
+    "Plasmid-mediated resistance genes facilitate rapid spread between strains",
+    "High prevalence of reduced susceptibility to ciprofloxacin in many regions",
+    "Azithromycin resistance is increasingly reported, restricting third-line options",
+    "Appropriate antibiotic selection guided by local susceptibility testing is essential"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Control relies on interrupting fecal-oral transmission through water, sanitation, and hygiene measures, complemented by targeted measures for specific risk groups.",
+   "b": [
+    "Improved access to safe water and sanitation is the cornerstone of primary prevention",
+    "Health education promoting handwashing with soap reduces secondary transmission",
+    "Food safety measures, including proper cooking and hand hygiene, prevent outbreaks",
+    "Cholera vaccine provides cross-protection against some Shigella serotypes",
+    "Screening of asymptomatic carriers is not routinely recommended in resource-limited settings",
+    "Isolation of cases and safe disposal of faeces are key public health actions"
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Shigella infection can lead to significant morbidity, particularly in young children, malnourished individuals, and those with underlying HIV infection in low-resource settings.",
+   "b": [
+    "Post-infectious reactive arthritis can occur, especially with Shigella flexneri infection",
+    "Hemolytic uremic syndrome (HUS) is a rare but serious complication",
+    "Dehydration and electrolyte imbalance are common, particularly in children under five",
+    "Prolonged fecal shedding can occur, facilitating further transmission",
+    "Reactive colitis may mimic inflammatory bowel disease clinically",
+    "HIV-coinfected patients experience more severe disease and longer symptom duration"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examinations frequently present Shigella as acute dysentery in returning travelers or patients from endemic regions, requiring recognition of key clinical features and appropriate investigation.",
+   "b": [
+    "Classically presents with acute onset of bloody, mucoid diarrhea with tenesmus",
+    "Stool examination typically shows neutrophils and red blood cells",
+    "Stool culture or PCR confirms diagnosis; culture is gold standard but takes days",
+    "HIV testing should be considered in severe or recurrent cases in endemic areas",
+    "Empiric antibiotic therapy guided by local resistance patterns is often initiated",
+    "Key differentials include amoebiasis, inflammatory bowel disease, and ischemic colitis"
    ],
    "t": [
     {
      "a": "Stool culture",
-     "b": "Positive culture confirms dysentery due to Shigella"
+     "b": "Identifies Shigella species; growth on selective media confirms diagnosis"
     },
     {
-     "a": "PCR for Shigella genes",
-     "b": "Positive PCR supports diagnosis when stool culture is negative or delayed"
+     "a": "Stool PCR",
+     "b": "Rapid detection of Shigella DNA; useful where culture availability is limited"
     }
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "Shigellosis presents as acute dysentery: crampy abdominal pain, fever, tenesmus, and bloody or mucoid stools. Severe cases can lead to dehydration, septic shock, or hemolytic‑uremic syndrome.",
-   "b": [
-    "Bloody/mucoid diarrhoea",
-    "Fever, abdominal cramps",
-    "Severe dehydration"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is high with bloody stools and fever. Confirm with stool culture or PCR. Rule out other causes of dysentery such as amoebiasis and Campylobacter.",
-   "b": [
-    "History of recent travel or food exposure"
-   ],
-   "t": [
-    {
-     "a": "Stool microscopy",
-     "b": "Presence of leukocytes suggests invasive infection"
-    },
-    {
-     "a": "Serology for amoebic dysentery",
-     "b": "Negative serology supports bacterial cause"
-    }
-   ]
-  },
-  {
-   "h": "Treatment and control",
-   "p": "Treat with a first‑line oral or IV antibiotic that penetrates colonic tissue. Supportive care includes rehydration and electrolyte replacement. Avoid antibiotics that increase risk of hemolytic‑uremic syndrome.",
-   "b": [
-    "Oral ciprofloxacin or azithromycin",
-    "IV ceftriaxone if severe"
-   ],
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Elevated LDH or low haptoglobin suggests HUS"
-    },
-    {
-     "a": "Renal function tests",
-     "b": "Rising creatinine indicates HUS or sepsis"
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember the very low infectious dose and the importance of hand hygiene. In low‑resource settings, empiric therapy may be guided by local resistance patterns.",
-   "b": [
-    "Low ID50 makes outbreaks common"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe dehydration, persistent high fever, blood in urine, neurological signs, or signs of septic shock"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can Shigella be transmitted by insects?",
-   "a": "No, transmission is fecal–oral; insects are not a vector."
+   "q": "How is Shigella diagnosed?",
+   "a": "Stool culture, PCR, and examination for neutrophils; no chronic relapsing pattern."
   },
   {
-   "q": "Is vaccination available?",
-   "a": "No licensed vaccine for Shigella is currently available."
+   "q": "What are the key features of Shigella colitis?",
+   "a": "Acute onset, fever, tenesmus, small-volume stools with blood and mucus."
   },
   {
-   "q": "Does it cause chronic disease?",
-   "a": "Shigellosis is usually acute; chronic carriage can occur but is uncommon."
+   "q": "Why is antimotility medication avoided in Shigella infection?",
+   "a": "It can prolong bacterial retention and worsen toxin-mediated colonic damage."
   }
  ],
  "exam": [
-  "Explain why a low infectious dose of Shigella leads to rapid spread in a refugee camp.",
-  "Describe the diagnostic workup for a child with bloody diarrhoea in a rural clinic.",
-  "Outline first‑line treatment for severe Shigella dysentery and justify the choice of antibiotic."
+  "What is the hallmark stool finding that distinguishes Shigella dysentery from other causes of acute diarrhoea? — Small-volume stools containing blood and mucus, often with tenesmus.",
+  "Which feature on stool microscopy supports a diagnosis of Shigella infection? — Neutrophils (pus cells) in the stool sample.",
+  "Why is loperamide generally avoided in patients with Shigella dysentery? — It may prolong colonic retention, increasing the risk of toxin-mediated complications.",
+  "What clinical sign suggests invasive bacterial colitis rather than simple gastroenteritis? — Tenesmus, indicating rectal inflammation and tenesmus.",
+  "Which antibiotic class is typically avoided in Shigella treatment due to resistance patterns in low-resource settings? — Fluoroquinolones, where resistance is common.",
+  "How does Shigella differ from Enteroaggregative E. coli in terms of invasiveness? — Shigella invades colonic epithelium, causing ulceration and bleeding, whereas EAEC typically causes watery diarrhoea without invasion.",
+  "What is the most common mode of transmission for Shigella in low-resource hospital settings? — Fecal–oral spread via contaminated food, water, or fomites.",
+  "Which laboratory finding would prompt consideration of Shigella rather than amoebic dysentery? — Presence of neutrophils in the stool, as amoebiasis typically shows few or no leukocytes.",
+  "What is the recommended duration of antimicrobial therapy for Shigella dysentery in an immunocompetent adult? — Typically 5 days of an appropriate antibiotic, guided by local susceptibility.",
+  "Which complication of Shigella infection is most associated with severe disease and dehydration? — Toxic megacolon, though rare, presents with abdominal distension and systemic toxicity.",
+  "How can Shigella infection be differentiated from intestinal tuberculosis in endemic areas? — Shigella has acute onset with fever and bloody stools, while TB typically has a subacute or chronic course with night sweats and weight loss."
+ ],
+ "mcqs": [
+  {
+   "q": "A 5-year-old child presents with acute onset of fever, abdominal cramps, and passage of 10 small-volume stools per day, each containing blood and mucus. What is the most likely causative organism?",
+   "o": [
+    "Enterotoxigenic Escherichia coli",
+    "Vibrio cholerae",
+    "Shigella species",
+    "Rotavirus",
+    "Amoeba histolytica"
+   ],
+   "a": 2,
+   "e": "Shigella causes bacillary dysentery characterized by acute febrile illness with small-volume stools containing blood and mucus. ETEC causes watery diarrhea without blood. Vibrio cholerae produces painless watery diarrhea. Rotavirus typically affects infants with watery stools. Amoebiasis often has a more indolent onset with less fever."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm the diagnosis of Shigella infection in a patient with bloody diarrhea in a low-resource setting?",
+   "o": [
+    "Rapid antigen test for stool",
+    "Stool culture on selective media",
+    "Blood culture with Gram stain",
+    "Serology for Shigella antibodies",
+    "Stool PCR for viral pathogens"
+   ],
+   "a": 1,
+   "e": "Stool culture on selective media (e.g., Hektoen or MacConkey agar) is the gold standard for confirming Shigella infection. Rapid antigen tests have limited availability. Blood culture is rarely positive. Serology is not useful for acute diagnosis. Stool PCR for viruses does not detect Shigella."
+  },
+  {
+   "q": "A patient with confirmed Shigella infection develops hemolytic uremic syndrome (HUS). Which feature best explains this complication?",
+   "o": [
+    "Shigella produces Shiga toxin similar to EHEC",
+    "Shigella invades colonic epithelium causing mucosal damage",
+    "Shigella causes severe dehydration leading to renal failure",
+    "Shigella infection triggers autoimmune destruction of platelets",
+    "Shigella forms biofilms that obstruct renal vasculature"
+   ],
+   "a": 0,
+   "e": "Some Shigella strains produce Shiga toxin (Stx), which can cause HUS, though this complication is more classically associated with enterohemorrhagic E. coli (EHEC). Shigella invasion of colonic epithelium causes dysentery but HUS is an uncommon complication linked to toxin production."
+  },
+  {
+   "q": "Which clinical feature helps differentiate Shigella dysentery from amoebic dysentery in a patient with bloody diarrhea?",
+   "o": [
+    "Amoeba causes higher fever than Shigella",
+    "Shigella stools contain pus cells while Amoeba stools contain RBCs",
+    "Amoeba infection has acute onset with severe abdominal pain",
+    "Shigella infection typically lacks tenesmus",
+    "Amoeba causes bloody stools without mucus"
+   ],
+   "a": 1,
+   "e": "Shigella infection typically produces stool with neutrophils (pus cells), whereas Amoeba histolytica produces stools with RBCs and few WBCs. Amoeba often has lower fever. Shigella has acute onset with high fever. Both can cause tenesmus. Amoeba stools typically contain abundant mucus."
+  },
+  {
+   "q": "In a patient with Shigella infection, which laboratory finding would you expect to see in the stool specimen?",
+   "o": [
+    "Lactose-fermenting colonies on culture",
+    "Motile bacteria on wet mount",
+    "Neutrophils and RBCs on microscopic examination",
+    "Ova and parasites on routine exam",
+    "Positive stool guaiac test without cells"
+   ],
+   "a": 2,
+   "e": "Stool microscopy in Shigella infection typically reveals neutrophils (pus cells) and red blood cells. Lactose-fermenting colonies suggest E. coli. Motility is not typical of Shigella which is non-motile. Ova-parasite exam is for parasitic infections. Guaiac test detects blood but not specific for Shigella."
+  },
+  {
+   "q": "A traveler returning from East Africa presents with acute bloody diarrhea. Which statement about Shigella infection in this context is correct?",
+   "o": [
+    "Shigella is the most common cause of bloody diarrhea in travelers to East Africa",
+    "Shigella infection typically resolves without antimicrobial therapy in 7-10 days",
+    "Shigella is transmitted primarily through airborne droplets",
+    "Shigella infection causes watery diarrhea without blood",
+    "Shigella has a high infectious dose requiring prolonged exposure"
+   ],
+   "a": 0,
+   "e": "Shigella is a leading cause of bloody diarrhea (dysentery) in travelers to resource-limited regions including East Africa. It has a very low infectious dose (10-100 organisms). Without treatment, symptoms may persist for weeks. Transmission is fecal-oral, not airborne. Shigella causes bloody/mucoid diarrhea, not watery diarrhea."
+  },
+  {
+   "q": "A 32-year-old man from rural Kenya presents with 3 days of bloody diarrhoea, tenesmus, and fever. He is HIV-positive, CD4 count 210 cells/µL. What is the most appropriate initial management?",
+   "o": [
+    "Oral rehydration alone",
+    "Intravenous ceftriaxone",
+    "Oral azithromycin",
+    "Intravenous metronidazole",
+    "Supportive care with antidiarrhoeals"
+   ],
+   "a": 2,
+   "e": "Azithromycin is recommended for Shigella in HIV-positive patients due to higher risk of treatment failure and prolonged shedding with other agents; ceftriaxone is reserved for severe invasive disease or resistance. Oral rehydration is essential but insufficient alone. Antidiarrhoeals are relatively contraindicated."
+  },
+  {
+   "q": "A 5-year-old child presents with acute onset of small-volume stools containing blood and mucus, tenesmus, and fever. Stool microscopy shows neutrophils. Which statement best guides diagnosis?",
+   "o": [
+    "Stool culture is unnecessary if stool leukocytes are present",
+    "PCR is less sensitive than culture for Shigella",
+    "Culture on selective media with subsequent PCR confirmation is standard",
+    "Empirical antibiotics should be started before stool results",
+    "Sigmoidoscopy is required before any stool testing"
+   ],
+   "a": 2,
+   "e": "Stool culture on selective media (e.g., Hektoen enteric) with PCR confirmation is the standard diagnostic approach; PCR is more sensitive and faster. Empirical antibiotics before results is discouraged. Sigmoidoscopy is not required for initial diagnosis."
+  },
+  {
+   "q": "A 28-year-old woman, 8 months pregnant, presents with acute dysentery caused by Shigella. Which complication carries the highest mortality if untreated?",
+   "o": [
+    "Intestinal perforation",
+    "Toxic megacolon",
+    "Disseminated intravascular coagulation",
+    "Reactive arthritis",
+    "Electrolyte imbalance"
+   ],
+   "a": 0,
+   "e": "Intestinal perforation is the most life-threatening complication of Shigella dysentery and carries high mortality if untreated; toxic megacolon is rare with bacillary dysentery. DIC and reactive arthritis are immune-mediated sequelae, not acute fatal complications."
+  },
+  {
+   "q": "A 45-year-old man with alcoholic liver disease presents with acute bloody diarrhoea. Which feature most strongly suggests Shigella infection over other causes of dysentery in this setting?",
+   "o": [
+    "Onset more than 7 days after hospital admission",
+    "Absence of fever",
+    "Stool negative for leukocytes",
+    "Recent travel to a high-income country",
+    "Very low infectious dose with few organisms required"
+   ],
+   "a": 4,
+   "e": "Shigella has a very low infectious dose (ID50 10–100 CFU), meaning few organisms can cause disease; this distinguishes it from many other enteric pathogens. Alcoholic liver disease does not alter this feature. Onset timing, fever absence, and stool leukocyte status are non-specific."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with Shigella dysentery develops persistent bloody stools after 5 days of appropriate antibiotics. What is the most likely explanation?",
+   "o": [
+    "Development of antibiotic-resistant Shigella strain",
+    "Infection with Entamoeba histolytica co-existent",
+    "Post-infectious immune-mediated colitis",
+    "Incomplete stool specimen for microscopy",
+    "Recurrence due to reinfection from household contacts"
+   ],
+   "a": 1,
+   "e": "Persistent symptoms after appropriate antibiotic therapy raise concern for intestinal amebiasis, which can mimic Shigella and is not treated with standard Shigella antibiotics; stool PCR or antigen testing helps differentiate. Antibiotic resistance is possible but less likely without prior exposure history."
+  },
+  {
+   "q": "A 10-year-old child in a refugee camp presents with acute febrile illness, passing small frequent stools with blood and mucus. Which clinical sign would most strongly suggest Shigella rather than cholera?",
+   "o": [
+    "Painless watery diarrhoea",
+    "Rice-water stools",
+    "Severe dehydration with sunken eyes",
+    "Tenesmus and tenesmus-predominant stool",
+    "Absence of fever"
+   ],
+   "a": 3,
+   "e": "Tenesmus (rectal tenesmus) is a hallmark of Shigella dysentery, reflecting rectal inflammation and urge to defecate without passing much stool; cholera presents with painless watery diarrhoea and rice-water stools, tenesmus is absent."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathogenesis of Shigella infection.",
+   "marks": 5,
+   "answer": "Shigella is a gram-negative, non-motile rod that invades the colonic epithelium via a type III secretion system. It multiplies intracellularly, causing cell death and inflammation. The resulting dysentery is bloody and mucoid, with a low infectious dose (10-100 CFU)."
+  },
+  {
+   "q": "What are the key laboratory findings in Shigella dysentery?",
+   "marks": 5,
+   "answer": "Stool culture is definitive. Microscopy shows many leukocytes and red blood cells. PCR is highly sensitive. A stool sample should be collected before antibiotics. In low-resource settings, a presumptive diagnosis is made clinically based on bloody diarrhea with fever."
+  },
+  {
+   "q": "Outline the management of Shigella infection in a low-resource setting.",
+   "marks": 5,
+   "answer": "Primary management is oral rehydration therapy (ORT). Antibiotics are reserved for severe cases or systemic illness. Ciprofloxacin is an alternative. Supportive care is crucial. No vaccine is widely available."
+  },
+  {
+   "q": "What are the major complications of Shigella infection?",
+   "marks": 5,
+   "answer": "The most common complication is dehydration. Severe cases can lead to hemolytic uremic syndrome (HUS), especially in children. Other complications include toxic megacolon, sepsis, and reactive arthritis. In immunocompromised patients, the infection can become chronic and relapsing."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical features, diagnosis, and management of Shigella dysentery.",
+   "marks": 20,
+   "answer": "Bacillary dysentery, caused by Shigella, is a major public health concern in low-resource settings. The disease presents with acute onset of fever, abdominal cramps, and frequent passage of small, bloody, and mucoid stools. The hallmark is tenesmus, a persistent urge to defecate despite an empty bowel. In severe cases, systemic symptoms like malaise and dehydration are prominent. Diagnosis relies on a high index of clinical suspicion. Stool culture remains the gold standard, but in resource-limited settings, a presumptive diagnosis is often made based on the classic presentation. Laboratory confirmation can be achieved through stool leukocyte microscopy or PCR. Management is primarily supportive, focusing on aggressive oral rehydration to prevent dehydration. Antibiotics, such as azithromycin, are indicated for severe cases or those with systemic illness. Complications like hemolytic uremic syndrome and toxic megacolon are rare but life-threatening and require urgent intervention."
+  },
+  {
+   "q": "Explain the pathogenesis of Shigella and its implications for disease transmission and control.",
+   "marks": 20,
+   "answer": "Shigella is a gram-negative, non-motile, oxidase-negative, and lactose-non-fermenting bacillus. Its pathogenesis is unique among enteric pathogens. The bacterium possesses a type III secretion system, a molecular syringe that injects effector proteins directly into host cells. This invasion allows Shigella to multiply within the cytoplasm of colonic epithelial cells, leading to their destruction and the release of bacteria into the submucosa. This invasion triggers a robust inflammatory response, which is responsible for the characteristic bloody diarrhea and tenesmus. The infectious dose is extremely low, typically 10-100 CFU, making it highly transmissible via the fecal-oral route. This low infectious dose, combined with poor sanitation and hygiene, facilitates outbreaks in crowded settings and low-resource communities. Control measures must therefore focus on interrupting the fecal-oral transmission chain through improved sanitation, clean water, and hand hygiene. Antibiotic resistance further complicates management and underscores the need for robust public health interventions."
+  }
  ],
  "related": [
-  "Enteric fever",
-  "Campylobacter jejuni",
-  "E. coli O157:H7",
-  "Amoebic dysentery",
-  "Hemolytic‑uremic syndrome"
+  "HIV and the gut",
+  "Diarrhoea (infectious and non-infectious)",
+  "Alcoholic liver disease",
+  "Hepatitis A",
+  "Hepatitis B",
+  "Hepatitis C",
+  "Cirrhosis",
+  "Liver tumours"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

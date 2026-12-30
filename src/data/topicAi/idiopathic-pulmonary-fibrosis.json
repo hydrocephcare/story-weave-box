@@ -1,165 +1,449 @@
 {
  "medical": true,
+ "clinicalScope": "Idiopathic Pulmonary Fibrosis in adults presenting to low‑resource hospitals",
+ "title": "Idiopathic Pulmonary Fibrosis",
  "subject": "Pathology",
- "summary": "Idiopathic Pulmonary Fibrosis (IPF) is a chronic, progressive interstitial lung disease of unknown cause, characterized by a Usual Interstitial Pneumonia pattern on imaging or biopsy. It presents with insidious dyspnea, dry cough, and basal crackles, leading to respiratory failure over years.",
+ "summary": "IPF is a chronic, progressive scarring of the lung tissue with no known cause. It presents with dry cough, breathlessness and characteristic radiologic and histologic patterns.",
  "aka": [
-  "cryptogenic fibrosing alveolitis"
+  "Cryptogenic fibrosing alveolitis"
+ ],
+ "glance": [
+  {
+   "a": "Age",
+   "b": "Usually >50 years"
+  },
+  {
+   "a": "Sex",
+   "b": "Male predominance"
+  },
+  {
+   "a": "Pattern",
+   "b": "Usual interstitial pneumonia on HRCT"
+  },
+  {
+   "a": "Outcome",
+   "b": "Median survival 3–5 years"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "IPF is defined by a radiologic or histologic Usual Interstitial Pneumonia (UIP) pattern after excluding known causes of interstitial lung disease. Diagnosis relies on clinical context, high‑resolution CT, and sometimes lung biopsy.",
+   "h": "Definition and classification",
+   "p": "IPF is the prototype idiopathic interstitial lung disease, defined by a usual interstitial pneumonia (UIP) pattern without identifiable cause.",
    "b": [
-    "UIP pattern: subpleural, basal honeycombing with traction bronchiectasis",
-    "Exclusion of occupational, drug, and connective‑tissue disease causes"
+    "Idiopathic interstitial lung disease with unknown trigger, excluding occupational or connective‑tissue causes",
+    "Diagnosis requires UIP pattern on high‑resolution CT or surgical lung biopsy",
+    "UIP shows subpleural, basal predominance, honeycombing, and traction bronchiectasis",
+    "Histology reveals patchy fibrosis, fibroblastic foci, and temporal heterogeneity",
+    "Classified as a chronic fibrosing interstitial pneumonia in international guidelines"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "IPF affects older adults worldwide, with modest data from East Africa indicating similar age and sex distribution.",
+   "b": [
+    "Incidence in high‑income countries 3–9 per 100,000 per year; data from Kenya limited but likely lower detection",
+    "Prevalence rises sharply after age 55, peaking in the seventh decade",
+    "Male‑to‑female ratio approximately 2:1 in most series",
+    "Smoking history present in 40–60 % of patients, similar in East African cohorts",
+    "No evidence of person‑to‑person spread; disease is sporadic"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Although termed idiopathic, several exposures and host factors increase the likelihood of developing UIP pattern.",
+   "b": [
+    "Cigarette smoking is the strongest modifiable risk factor, dose‑response relationship observed",
+    "Genetic predisposition: telomerase reverse transcriptase (TERT) and surfactant protein mutations",
+    "Environmental inhalants such as metal dust, wood smoke, and biomass fuel in low‑resource settings",
+    "Gastro‑oesophageal reflux disease contributes to micro‑aspiration and may accelerate fibrosis",
+    "Male sex and increasing age independently raise risk"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Repeated alveolar epithelial injury triggers abnormal repair, leading to progressive fibrosis and clinical decline.",
+   "b": [
+    "Inhaled toxins or micro‑aspiration cause epithelial cell apoptosis and release of profibrotic cytokines",
+    "Activated fibroblasts and myofibroblasts deposit excess collagen in interstitium",
+    "Fibroblastic foci represent active scar formation, correlating with rapid decline in lung function",
+    "Progressive stiffening reduces lung compliance, producing fine end‑inspiratory “velcro” crackles on auscultation",
+    "Reduced gas exchange causes exertional dyspnoea and resting hypoxaemia, measurable as low PaO2 or desaturation on walk test",
+    "Chronic hypoxia leads to pulmonary hypertension and right‑heart strain, evident as peripheral oedema or elevated JVP"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Idiopathic pulmonary fibrosis is a chronic, progressive fibrotic lung disease affecting the interstitium. The hallmark is usual interstitial pneumonia pattern.",
+   "b": [
+    "Gross lungs are firm, rubbery, with a pale, patchy subpleural fibrosis and honey‑comb cystic spaces.",
+    "Microscopy shows temporally heterogeneous fibrosis with fibroblastic foci adjacent to normal lung.",
+    "Fibroblastic foci represent active injury and predict rapid progression.",
+    "Honey‑comb cysts are lined by bronchiolar epithelium and contain mucus.",
+    "Disease is limited to lung; no primary extrapulmonary organ involvement."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with slowly worsening breathlessness and a dry cough. Physical signs reflect restrictive lung disease and chronic hypoxia.",
+   "b": [
+    "Exertional dyspnoea progresses over months to years, limiting daily activities.",
+    "Dry, non‑productive cough is persistent and often nocturnal.",
+    "Fine end‑inspiratory “velcro” crackles heard at bilateral bases.",
+    "Digital clubbing develops in up to half of patients with advanced disease.",
+    "Late cyanosis, peripheral oedema, and right‑sided heart failure (cor pulmonale)."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and exam help differentiate idiopathic pulmonary fibrosis from other interstitial lung diseases.",
+   "b": [
+    "Age over 50, male sex, and current or former smoking are common risk factors.",
+    "Ask about occupational dust exposure, bird handling, and connective‑tissue symptoms to exclude secondary causes.",
+    "Document progressive dyspnoea on exertion and dry cough duration.",
+    "Examine for basal “velcro” crackles that increase with deep inspiration.",
+    "Check for clubbing of the fingers and signs of right‑heart strain such as jugular venous distension."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Key tests confirm the usual interstitial pneumonia pattern, assess severity, and rule out mimics.",
+   "b": [
+    "High‑resolution CT shows basal, subpleural reticulation, traction bronchiectasis, and honey‑comb cysts without significant ground‑glass.",
+    "Pulmonary function tests reveal restrictive defect: forced vital capacity reduced, total lung capacity reduced, and diffusing capacity for carbon monoxide markedly low.",
+    "Serum autoantibodies (ANA, RF, anti‑CCP) are negative, supporting idiopathic nature.",
+    "Six‑minute walk test desaturation below 88 % indicates need for supplemental oxygen.",
+    "Bronchoalveolar lavage is usually non‑diagnostic; cellular profile is not specific for IPF."
    ],
    "t": [
     {
-     "a": "HRCT",
-     "b": "Presence of basal, subpleural reticulation, honeycombing, and traction bronchiectasis confirms diagnosis; absence requires further work‑up or biopsy"
+     "a": "HRCT chest",
+     "b": "Answers pattern of fibrosis; honey‑comb and traction bronchiectasis confirm UIP and often obviate biopsy."
     },
     {
-     "a": "Multidisciplinary discussion",
-     "b": "Agreement strengthens confidence; discordance prompts re‑evaluation of alternative diagnoses"
+     "a": "Spirometry with DLCO",
+     "b": "Answers severity; reduced FVC and markedly low DLCO correlate with poorer prognosis."
     },
     {
-     "a": "Surgical lung biopsy (if needed)",
-     "b": "Positive finding confirms UIP; negative suggests other ILD"
+     "a": "Autoimmune serology panel",
+     "b": "Answers exclusion of connective‑tissue disease; negative results support idiopathic diagnosis."
+    },
+    {
+     "a": "Six‑minute walk test",
+     "b": "Answers functional limitation; desaturation <88 % indicates advanced disease and oxygen requirement."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Idiopathic Pulmonary Fibrosis (IPF) must be distinguished from other interstitial lung diseases that produce a usual interstitial pneumonia pattern.",
+   "b": [
+    "Chronic hypersensitivity pneumonitis – history of antigen exposure, granulomas on biopsy, often improves with antigen avoidance.",
+    "Connective‑tissue disease‑associated ILD – positive ANA, rheumatoid factor, systemic symptoms; may show NSIP pattern on HRCT.",
+    "Asbestosis – occupational asbestos exposure, pleural plaques, lower‑lobe fibrosis with calcified pleural plaques.",
+    "Sarcoidosis – non‑caseating granulomas, bilateral hilar lymphadenopathy, often upper‑lobe predominance.",
+    "Drug‑induced pulmonary fibrosis – history of amiodarone, nitrofurantoin, or chemotherapy; may improve after drug cessation."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by forced vital capacity (FVC) and diffusing capacity (DLCO) trends, plus symptom burden. The GAP index (Gender, Age, Physiology) predicts mortality.",
+   "p": "IPF severity is graded by physiological decline, radiologic extent, and symptom burden to guide transplant referral and palliative planning.",
    "b": [
-    "GAP stage I: low risk, FVC ≥ 75% predicted",
-    "GAP stage III: high risk, FVC < 50% or DLCO < 35%"
+    "GAP index (Gender, Age, Physiology) combines sex, age, FVC %predicted, and DLCO %predicted; higher score predicts mortality.",
+    "FVC decline ≥10 % predicted over 12 months indicates rapid progression and poorer prognosis.",
+    "DLCO decline ≥15 % predicted over 12 months signals worsening gas exchange and higher transplant urgency.",
+    "HRCT extent of honeycombing >30 % of lung fields correlates with advanced disease.",
+    "6‑minute walk distance <250 m or desaturation <88 % predicts increased mortality."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "IPF is idiopathic; however, clinicians must rule out known exposures and systemic diseases before labeling it idiopathic.",
+   "h": "Management, step by step",
+   "p": "Treatment of IPF follows a hierarchy: confirm diagnosis, initiate antifibrotics, address comorbidities, and consider advanced therapies.",
    "b": [
-    "Idiopathic (no identifiable cause) – most common",
-    "Environmental: asbestos, silica, metal dusts",
-    "Drug‑induced: amiodarone, nitrofurantoin",
-    "Connective‑tissue disease: rheumatoid arthritis, systemic sclerosis"
+    "Confirm UIP pattern on HRCT in appropriate clinical context; biopsy only if imaging is atypical.",
+    "Start an antifibrotic (nintedanib or pirfenidone) as soon as diagnosis is secure to slow FVC decline.",
+    "Provide supplemental oxygen when resting SpO₂ <88 % or exertional desaturation occurs.",
+    "Enroll patient in pulmonary rehabilitation to improve exercise capacity and quality of life.",
+    "Screen for gastro‑oesophageal reflux; treat with proton‑pump inhibitor if symptomatic.",
+    "Vaccinate against influenza and pneumococcus; counsel smoking cessation.",
+    "Refer for lung transplantation when GAP stage III, age <70, and no contraindications."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop a dry cough and progressive exertional dyspnea over months to years. Physical exam reveals fine end‑inspiratory crackles and, in advanced disease, digital clubbing.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Two antifibrotic agents are approved for IPF; they act on different pathways to reduce fibroblast activity and extracellular matrix deposition.",
    "b": [
-    "Velcro‑like crackles at lung bases",
-    "Clubbing in 30‑40% of cases",
-    "Cyanosis and cor pulmonale late"
+    "Nintedanib – tyrosine‑kinase inhibitor targeting PDGF, FGFR, VEGFR; oral absorption 80 %, hepatic CYP3A4 metabolism, renal excretion minor, half‑life ~15 h; monitor liver enzymes, diarrhea, bleeding risk; contraindicated in severe hepatic impairment; interacts with strong CYP3A4 inhibitors/inducers.",
+    "Pirfenidone – oral pyridone derivative; inhibits TGF‑β synthesis and fibroblast proliferation; absorbed 80 % with food, metabolised by CYP1A2, renal excretion 80 %; half‑life ~2.5 h; monitor liver enzymes, photosensitivity rash, nausea; contraindicated in severe hepatic impairment; avoid concurrent strong CYP1A2 inhibitors (e.g., fluvoxamine).",
+    "Both drugs – do not combine; monitor baseline and quarterly ALT/AST, consider dose reduction if >3 × ULN; watch for weight loss and fatigue; no dose adjustment needed for mild‑moderate renal impairment."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Tests are chosen to confirm UIP, assess severity, and exclude mimics.",
-   "t": [
-    {
-     "a": "Spirometry (FVC)",
-     "b": "Declining FVC indicates disease progression; stable FVC suggests slower course"
-    },
-    {
-     "a": "DLCO",
-     "b": "Reduced DLCO (<60% predicted) correlates with fibrosis extent and prognosis"
-    },
-    {
-     "a": "Serology (ANA, RF)",
-     "b": "Positive results suggest connective‑tissue disease; negative supports idiopathic label"
-    },
-    {
-     "a": "Bronchoscopy with BAL (if infection suspected)",
-     "b": "Predominantly lymphocytic BAL argues against infection; neutrophilic may suggest acute exacerbation"
-    }
+   "h": "Complications and red flags",
+   "p": "IPF can deteriorate rapidly and cause life‑threatening events. Recognising these warns of urgent intervention or palliative shift.",
+   "b": [
+    "Acute exacerbation: sudden worsening dyspnea, new ground‑glass opacities, high mortality; requires hospital admission and supportive care",
+    "Progressive cor pulmonale: right‑heart failure signs, peripheral edema, elevated jugular venous pressure, indicates advanced disease",
+    "Severe hypoxemia at rest: PaO2 ≤ 55 mmHg or SpO2 ≤ 88 % on room air, mandates supplemental oxygen",
+    "Pulmonary hypertension: systolic pulmonary artery pressure ≥ 50 mmHg on echo, worsens prognosis and may need targeted therapy",
+    "Significant weight loss and cachexia: >5 % body weight loss in 6 months, reflects systemic impact and poor outcome"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can rapidly worsen prognosis and require urgent attention.",
+   "h": "Special groups",
+   "p": "Certain populations need tailored IPF management because of physiological differences or comorbidities.",
    "b": [
-    "Acute exacerbation: sudden dyspnea, new ground‑glass opacities",
-    "Pulmonary hypertension leading to right‑heart failure",
-    "Severe hypoxemia at rest"
+    "Pregnancy: limited data; avoid teratogenic antifibrotics, focus on symptom control and oxygen, consider early delivery if maternal decompensation",
+    "Breastfeeding: discontinue antifibrotics, monitor infant for drug exposure, provide maternal oxygen and pulmonary rehab",
+    "Children and adolescents: IPF rare; diagnosis usually alternative interstitial lung disease, refer to specialist center",
+    "Older adults (>75 years): higher comorbidity burden, assess frailty before transplant or aggressive therapy",
+    "Renal or hepatic impairment: dose‑adjust antifibrotics cautiously, monitor liver enzymes and creatinine regularly",
+    "HIV infection: treat HIV per guidelines, antifibrotics not contraindicated, watch for drug‑drug interactions"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the disease process, support lung function, and address comorbidities. Antifibrotic agents slow decline; other measures improve quality of life.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "While IPF cannot be prevented, modifiable risks and vigilant monitoring improve outcomes and guide timely interventions.",
    "b": [
-    "Antifibrotics (pirfenidone, nintedanib) – inhibit fibroblast activity",
-    "Long‑term oxygen for PaO₂ < 55 mmHg",
-    "Pulmonary rehabilitation to preserve exercise capacity",
-    "Treat gastro‑esophageal reflux to reduce micro‑aspiration",
-    "Vaccinate against influenza and pneumococcus",
-    "Consider lung transplant in eligible patients"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring detects progression and complications early.",
-   "b": [
-    "Clinic review every 3–6 months with spirometry and symptom assessment",
-    "Repeat HRCT only if clinical change suggests alternative diagnosis",
-    "Encourage smoking cessation and avoidance of occupational dust"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several interstitial lung diseases share radiologic features with IPF.",
-   "b": [
-    "Connective‑tissue disease‑associated ILD (e.g., rheumatoid arthritis)",
-    "Asbestosis – similar basal fibrosis but with pleural plaques",
-    "Nonspecific interstitial pneumonia – more uniform ground glass"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain findings may appear normal despite advanced disease or suggest other conditions.",
-   "b": [
-    "Normal DLCO early in disease can give false reassurance",
-    "Mild honeycombing may be missed on low‑resolution CT",
-    "Clubbed fingers absent in up to 60% of early IPF"
+    "Primary prevention: smoking cessation, avoidance of occupational dusts, and control of gastro‑oesophageal reflux to reduce micro‑aspiration",
+    "Secondary prevention: early referral for HRCT when unexplained dyspnea persists, enabling prompt diagnosis before severe fibrosis",
+    "Tertiary prevention: antifibrotic therapy slows FVC decline, regular pulmonary rehab maintains functional capacity",
+    "Vaccinations: annual influenza and pneumococcal vaccines reduce respiratory infections that can trigger exacerbations",
+    "Follow‑up: spirometry and diffusing capacity every 3–6 months; rapid FVC decline >10 % predicts poor survival",
+    "Prognosis: median survival 3–5 years; GAP index (Gender‑Age‑Physiology) stratifies risk, guiding transplant referral"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of breathlessness or new chest pain",
-  "Rapidly rising oxygen requirement or cyanosis",
-  "Signs of right‑heart failure (edema, jugular venous distension)"
+  "Sudden worsening of dyspnea",
+  "New onset fever or chills",
+  "Rapid increase in cough with purulent sputum",
+  "Development of chest pain at rest",
+  "Signs of right‑heart failure such as ankle swelling"
  ],
  "faq": [
   {
-   "q": "Why are steroids not used in IPF?",
-   "a": "Evidence shows they do not improve outcomes and increase infection risk."
+   "q": "What is the hallmark radiologic pattern of IPF?",
+   "a": "Usual interstitial pneumonia pattern with subpleural basal honeycombing and traction bronchiectasis on HRCT."
   },
   {
-   "q": "Can a lung biopsy be avoided?",
-   "a": "Yes, if HRCT shows a definitive UIP pattern in the appropriate clinical setting."
+   "q": "Why are systemic steroids not recommended in IPF?",
+   "a": "They have no proven benefit and increase risk of infection and pneumothorax."
   },
   {
-   "q": "What is the typical prognosis?",
-   "a": "Median survival is 3–5 years after diagnosis, though individual course varies."
+   "q": "When is lung transplantation considered for IPF?",
+   "a": "In patients with progressive disease despite antifibrotics, FVC < 50 % predicted, and acceptable surgical risk."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for IPF and the role of HRCT.",
-  "Describe how the GAP index is calculated and its clinical relevance.",
-  "List three key red‑flag complications of IPF and their urgent management steps."
+  "What is the most sensitive imaging modality for diagnosing IPF? — High‑resolution CT showing UIP pattern; it can confirm diagnosis without biopsy in typical cases.",
+  "Which clinical feature distinguishes IPF from chronic hypersensitivity pneumonitis? — Absence of identifiable antigen exposure and presence of clubbing in IPF.",
+  "Why is a surgical lung biopsy rarely needed in classic IPF? — HRCT already demonstrates UIP; biopsy adds risk without changing management.",
+  "What is the first‑line pharmacologic therapy to slow disease progression in IPF? — Antifibrotic agents (nintedanib or pirfenidone) are recommended.",
+  "How does pulmonary rehabilitation benefit IPF patients? — Improves exercise tolerance, dyspnea, and quality of life without altering disease course.",
+  "What are the typical auscultatory findings in early IPF? — Fine end‑inspiratory “velcro” crackles at lung bases.",
+  "When should supplemental oxygen be initiated in IPF? — When resting SpO₂ falls below 88 % or exertional desaturation occurs.",
+  "What is the typical median survival after IPF diagnosis? — Approximately 3 to 5 years without lung transplantation.",
+  "Which comorbidity should be actively screened for because it worsens IPF outcomes? — Gastro‑oesophageal reflux disease; treat to reduce micro‑aspiration.",
+  "Why is acute exacerbation of IPF a medical emergency? — Rapid respiratory decline, high mortality; requires intensive support and possible high‑dose steroids despite limited evidence."
+ ],
+ "mcqs": [
+  {
+   "q": "A 68‑year‑old male smoker presents with a 9‑month history of dry cough and progressive dyspnoea on exertion. Examination reveals fine end‑inspiratory crackles at the bases and digital clubbing. HRCT shows subpleural basal reticulation, honeycombing and traction bronchiectasis. Which pathophysiological mechanism best explains his disease?",
+   "o": [
+    "Chronic alveolar inflammation leading to granuloma formation",
+    "Repeated cycles of epithelial injury and abnormal fibroblast activation",
+    "Immune complex deposition in the alveolar wall",
+    "Silica particle accumulation triggering fibrosis",
+    "Autoantibody‑mediated endothelial damage"
+   ],
+   "a": 1,
+   "e": "IPF results from repeated epithelial injury with dysregulated fibroblast activity causing progressive fibrosis. Granulomas, immune complexes, silica and autoantibodies describe other diseases."
+  },
+  {
+   "q": "In the same patient, which of the following investigations is most definitive for confirming idiopathic pulmonary fibrosis without the need for surgical lung biopsy?",
+   "o": [
+    "Bronchoalveolar lavage showing lymphocytosis",
+    "Pulmonary function test showing a restrictive pattern",
+    "Serum antinuclear antibody panel",
+    "High‑resolution CT demonstrating a usual interstitial pneumonia pattern",
+    "Six‑minute walk test with desaturation"
+   ],
+   "a": 4,
+   "e": "A HRCT that shows a UIP pattern (subpleural basal reticulation, honeycombing, traction bronchiectasis) is diagnostic in the appropriate clinical context, eliminating the need for biopsy. BAL, PFT, serology and walk test are supportive but not definitive."
+  },
+  {
+   "q": "Which of the following statements about the natural history of idiopathic pulmonary fibrosis is correct?",
+   "o": [
+    "Median survival from diagnosis is about 10 years",
+    "Acute exacerbations occur in less than 5 % of patients per year",
+    "Disease progression is usually halted by corticosteroids",
+    "Lung transplantation is contraindicated in patients over 60 years",
+    "Median survival from diagnosis is about 3–5 years"
+   ],
+   "a": 4,
+   "e": "IPF has a poor prognosis with median survival of 3–5 years. Corticosteroids are ineffective, acute exacerbations are common, and transplantation can be offered to selected patients, including some over 60."
+  },
+  {
+   "q": "A patient with confirmed IPF is started on an antifibrotic agent. Which of the following outcomes is most strongly supported by evidence?",
+   "o": [
+    "Reversal of established honeycombing on HRCT",
+    "Improvement in forced vital capacity by more than 10 % over 12 months",
+    "Slowing of the rate of decline in forced vital capacity",
+    "Cure of the disease within 2 years",
+    "Elimination of the need for supplemental oxygen"
+   ],
+   "a": 2,
+   "e": "Antifibrotics such as nintedanib or pirfenidone have been shown to slow the decline in FVC. They do not reverse fibrosis, cure the disease, or guarantee oxygen independence."
+  },
+  {
+   "q": "Which clinical feature would most strongly argue against a diagnosis of idiopathic pulmonary fibrosis and suggest an alternative interstitial lung disease?",
+   "o": [
+    "Presence of a history of asbestos exposure",
+    "Fine crackles limited to the lung bases",
+    "Digital clubbing",
+    "Progressive dyspnoea over years",
+    "Absence of significant eosinophilia"
+   ],
+   "a": 0,
+   "e": "Asbestos exposure points toward asbestosis, a known cause of interstitial fibrosis, whereas IPF is a diagnosis of exclusion. The other features are typical of IPF."
+  },
+  {
+   "q": "During follow‑up, the patient’s resting SpO₂ falls to 88 % and he develops peripheral cyanosis. Which of the following is the most appropriate next step in management?",
+   "o": [
+    "Increase the dose of his antifibrotic medication",
+    "Start high‑dose systemic corticosteroids",
+    "Prescribe long‑term supplemental oxygen",
+    "Refer for immediate lung transplantation evaluation",
+    "Begin empiric antibiotics for presumed infection"
+   ],
+   "a": 2,
+   "e": "Long‑term supplemental oxygen is indicated for resting hypoxaemia (SpO₂ ≤ 88 %). Antifibrotic dose escalation, steroids, antibiotics, or immediate transplant referral are not first‑line for isolated hypoxaemia."
+  },
+  {
+   "q": "A 68‑year‑old male smoker presents with a 9‑month history of dry cough and progressive dyspnoea. HRCT shows basal subpleural honeycombing and traction bronchiectasis. Which medication is recommended to slow disease progression?",
+   "o": [
+    "Systemic corticosteroids",
+    "Azithromycin",
+    "Pirfenidone",
+    "N‑acetylcysteine",
+    "Methotrexate"
+   ],
+   "a": 2,
+   "e": "Pirfenidone is an antifibrotic approved for idiopathic pulmonary fibrosis and shown to reduce decline in forced vital capacity. Steroids, azithromycin, N‑acetylcysteine and methotrexate have no proven benefit and may cause harm."
+  },
+  {
+   "q": "A 72‑year‑old woman with confirmed IPF develops worsening hypoxaemia at rest. Which intervention is most appropriate to improve survival?",
+   "o": [
+    "Long‑term oral prednisone",
+    "High‑flow nasal cannula oxygen",
+    "Lung transplantation evaluation",
+    "Inhaled bronchodilators",
+    "Pulmonary artery vasodilators"
+   ],
+   "a": 2,
+   "e": "Lung transplantation is the only intervention shown to improve long‑term survival in eligible IPF patients. Long‑term steroids are ineffective, high‑flow oxygen relieves symptoms but does not improve survival, bronchodilators and vasodilators are not indicated."
+  },
+  {
+   "q": "A patient with IPF presents with sudden increase in dyspnoea, fever, and new bilateral ground‑glass opacities on CT. Which complication is most likely?",
+   "o": [
+    "Pulmonary embolism",
+    "Acute exacerbation of IPF",
+    "Pneumocystis pneumonia",
+    "Pleural effusion",
+    "Bronchiectasis infection"
+   ],
+   "a": 1,
+   "e": "Acute exacerbation of IPF presents with rapid respiratory decline, fever, and new ground‑glass changes superimposed on usual interstitial pneumonia. Pulmonary embolism lacks ground‑glass opacities; PCP is uncommon in IPF; pleural effusion and bronchiectasis infection have different imaging patterns."
+  },
+  {
+   "q": "In a low‑resource district hospital, which non‑pharmacologic measure provides the greatest benefit for an IPF patient with mild‑to‑moderate disease?",
+   "o": [
+    "Routine chest physiotherapy",
+    "Pulmonary rehabilitation program",
+    "Prophylactic antibiotics",
+    "Routine bronchoscopy",
+    "High‑dose vitamin D"
+   ],
+   "a": 1,
+   "e": "Pulmonary rehabilitation improves exercise capacity and quality of life in IPF and can be delivered with minimal equipment. Chest physiotherapy, prophylactic antibiotics, bronchoscopy and high‑dose vitamin D have no proven benefit for disease progression."
+  },
+  {
+   "q": "A 55‑year‑old man with early‑stage IPF asks about vaccination. Which vaccine is essential according to current guidelines?",
+   "o": [
+    "Live attenuated influenza vaccine",
+    "Pneumococcal polysaccharide vaccine (PPSV23)",
+    "Varicella vaccine",
+    "Hepatitis B vaccine",
+    "Measles‑mumps‑rubella vaccine"
+   ],
+   "a": 1,
+   "e": "PPSV23 protects against pneumococcal pneumonia, a major cause of morbidity in IPF. Live influenza vaccine is contraindicated; inactivated influenza vaccine is recommended but not listed. Varicella, hepatitis B and MMR are not specifically required for IPF."
+  },
+  {
+   "q": "A 60‑year‑old woman with IPF and gastro‑oesophageal reflux disease is started on an antifibrotic. Which additional therapy is recommended to reduce cough and possible disease progression?",
+   "o": [
+    "Proton‑pump inhibitor",
+    "Systemic beta‑agonist",
+    "Oral corticosteroid burst",
+    "Long‑acting muscarinic antagonist",
+    "Nasal saline irrigation"
+   ],
+   "a": 0,
+   "e": "Proton‑pump inhibitors treat reflux, which can aggravate cough and may contribute to micro‑aspiration in IPF. Beta‑agonists, steroids, muscarinic antagonists and nasal irrigation do not address reflux and have no proven effect on IPF progression."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the characteristic HRCT pattern that allows a confident diagnosis of idiopathic pulmonary fibrosis without surgical lung biopsy?",
+   "marks": 5,
+   "answer": "Subpleural basal reticular opacities with honey‑comb cysts and traction bronchiectasis, sparing of upper zones and absence of significant ground‑glass."
+  },
+  {
+   "q": "List three key clinical features that differentiate idiopathic pulmonary fibrosis from chronic obstructive pulmonary disease in a 65‑year‑old smoker.",
+   "marks": 5,
+   "answer": "Dry, progressive cough; fine end‑inspiratory ‘velcro’ crackles at lung bases; finger clubbing; exertional dyspnoea out of proportion to airflow obstruction."
+  },
+  {
+   "q": "Why are systemic corticosteroids not recommended in the routine management of idiopathic pulmonary fibrosis?",
+   "marks": 5,
+   "answer": "Evidence shows no survival benefit, may increase infection risk, and can worsen outcomes; disease is driven by fibroblast activation, not inflammation."
+  },
+  {
+   "q": "Name two complications of idiopathic pulmonary fibrosis that directly affect prognosis and require specific monitoring.",
+   "marks": 5,
+   "answer": "Acute exacerbation (rapid respiratory decline); development of cor pulmonale (right‑heart failure) indicated by peripheral oedema and elevated JVP."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathogenesis, diagnostic approach, and current management strategies for idiopathic pulmonary fibrosis, highlighting the role of antifibrotic therapy and indications for lung transplantation.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Idiopathic pulmonary fibrosis (IPF) is a chronic, progressive interstitial lung disease of unknown cause. Repetitive micro‑injury to alveolar epithelium in genetically susceptible older smokers triggers abnormal wound healing, fibroblast proliferation, and excess extracellular matrix deposition, leading to the usual interstitial pneumonia (UIP) pattern. **Diagnostic Approach (5 marks)** Diagnosis requires exclusion of known causes of interstitial lung disease and identification of a UIP pattern. Clinical clues include age >50 years, male sex, smoking history, dry cough, exertional dyspnoea, basal “velcro” crackles, and clubbing. High‑resolution CT showing subpleural basal reticulation, honey‑comb cysts, and traction bronchiectasis is diagnostic when typical; lung biopsy is reserved for atypical cases. Pulmonary function tests reveal a restrictive defect with reduced forced vital capacity and diffusing capacity. **Management Strategies (5 marks)** The main goals are to slow functional decline, relieve symptoms, and improve quality of life. Antifibrotic agents—nintedanib and pirfenidone—reduce the rate of forced vital capacity loss and delay exacerbations. Supportive care includes long‑term oxygen for resting hypoxaemia, pulmonary rehabilitation, treatment of gastro‑oesophageal reflux, vaccination against influenza and pneumococcus, and cough suppression. Systemic steroids are not recommended for routine use. **Advanced Therapies (5 marks)** Lung transplantation is the definitive therapy for selected patients with advanced disease (e.g., predicted 5‑year survival <50 %, progressive decline despite antifibrotics, and acceptable comorbidities). Referral is advised when forced vital capacity falls below 50 % predicted, diffusing capacity below 30 % predicted, or when frequent acute exacerbations occur. Post‑transplant care focuses on immunosuppression, infection prophylaxis, and rehabilitation. Overall, early recognition, timely HRCT, initiation of antifibrotics, and appropriate referral for transplantation together improve survival and quality of life in IPF."
+  },
+  {
+   "q": "Explain how idiopathic pulmonary fibrosis differs from other interstitial lung diseases in terms of epidemiology, radiologic features, and therapeutic response, and outline the key elements of palliative care for these patients.",
+   "marks": 20,
+   "answer": "**Epidemiology (4 marks)** IPF predominantly affects men over 50 years, especially current or former smokers, with an incidence of 10‑20 per 100 000. Other interstitial lung diseases (ILDs) such as hypersensitivity pneumonitis or connective‑tissue‑associated ILD have younger onset, female predilection, and clear environmental or autoimmune triggers. **Radiologic Features (4 marks)** IPF shows a UIP pattern: basal, subpleural reticulation, honey‑comb cysts, and traction bronchiectasis, with relative sparing of the lung apex and minimal ground‑glass opacity. In contrast, nonspecific interstitial pneumonia (NSIP) presents with uniform ground‑glass and fine reticulation, while asbestosis shows pleural plaques and lower‑zone fibrosis. **Therapeutic Response (4 marks)** Antifibrotic drugs (nintedanib, pirfenidone) modestly slow decline in IPF and are not effective in most other ILDs, where immunosuppression (e.g., steroids, azathioprine) may be beneficial. Steroids are harmful in IPF and can increase infection risk. **Palliative Care Elements (8 marks)** - Symptom control: low‑dose opioids for refractory dyspnoea, cough suppressants, and anxiolytics as needed. - Oxygen therapy: titrated to maintain SpO₂ ≥ 90 % at rest and during activity. - Pulmonary rehabilitation: improves exercise tolerance and reduces breathlessness. - Advance care planning: discuss goals, code status, and potential need for hospice. - Psychosocial support: counselling for patient and family, addressing anxiety and depression. - Nutritional advice: small, frequent meals to reduce dyspnoea during eating. - End‑of‑life coordination: ensure access to community palliative services and clear communication with the multidisciplinary team. By recognizing these distinctions, clinicians can tailor investigations, choose appropriate disease‑modifying therapy, and provide comprehensive supportive care for patients with IPF."
+  }
  ],
  "related": [
-  "Usual Interstitial Pneumonia",
-  "Connective‑tissue disease associated ILD",
-  "Asbestosis",
-  "Nonspecific Interstitial Pneumonia",
-  "Pulmonary Hypertension",
-  "Lung Transplantation"
+  "Usual interstitial pneumonia histology",
+  "Differential diagnosis of interstitial lung disease",
+  "Pulmonary hypertension secondary to lung disease",
+  "Management of chronic cough in fibrotic lung disease",
+  "Vaccination recommendations for chronic lung disease",
+  "Palliative care approaches in end‑stage respiratory disease"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

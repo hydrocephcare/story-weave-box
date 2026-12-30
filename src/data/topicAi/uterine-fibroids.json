@@ -1,157 +1,445 @@
 {
  "medical": true,
+ "clinicalScope": "Benign monoclonal smooth muscle tumours of the myometrium causing gynaecological symptoms",
  "title": "Uterine Fibroids",
  "subject": "Obstetrics & gynaecology",
- "summary": "Benign smooth‑muscle tumours of the myometrium that cause heavy bleeding, pain and pressure symptoms. Diagnosis is clinical and ultrasound; management ranges from watchful waiting to surgery or medical therapy.",
+ "summary": "Uterine fibroids are benign tumours growing from the womb muscle. They are common in women aged 30–50 and often cause heavy bleeding, pain, or pressure symptoms.",
  "aka": [
-  "leiomyoma",
-  "myoma"
+  "Leiomyomas",
+  "Myomas"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Smooth muscle of the myometrium"
+  },
+  {
+   "a": "Red flag",
+   "b": "Heavy menstrual bleeding or pain"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Pelvic ultrasound scan"
+  },
+  {
+   "a": "First-line treat",
+   "b": "Watchful waiting or medical options"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Uterine fibroids are benign monoclonal tumours of myometrial smooth muscle, often driven by estrogen and progesterone. They are usually diagnosed by pelvic examination and trans‑abdominal or trans‑vaginal ultrasound.",
+   "h": "Definition, types and tissue of origin",
+   "p": "Uterine fibroids are benign monoclonal tumours arising from the smooth muscle cells of the myometrium, the muscular wall of the uterus. They vary in size, number, and location within the uterine wall.",
    "b": [
-    "Common in women 30–40 years; prevalence up to 70% in African women"
+    "Arises from smooth muscle cells of the myometrium",
+    "Benign monoclonal proliferation of myometrial cells",
+    "Variable amounts of extracellular matrix (hyaline, collagen)",
+    "Can be solitary or multiple tumours",
+    "Tissue origin determines classification (submucosal, intramural, subserosal)"
+   ]
+  },
+  {
+   "h": "Who gets it and why",
+   "p": "Fibroids affect women of reproductive age, with peak incidence in the 30s and 40s. Risk increases with nulliparity, early menarche, and obesity; parity and late menopause are protective factors.",
+   "b": [
+    "Common in women aged 30–50 years",
+    "Higher risk with nulliparity (no pregnancies)",
+    "Obesity increases oestrogen exposure",
+    "Early menarche prolongs oestrogen stimulation",
+    "Parity and late menopause reduce risk"
+   ]
+  },
+  {
+   "h": "How it grows",
+   "p": "Fibroid growth is oestrogen-dependent, with oestrogen and progesterone receptors driving clonal expansion. Growth typically slows or regresses after menopause when hormone levels decline.",
+   "b": [
+    "Oestrogen-dependent growth during reproductive years",
+    "Contains oestrogen and progesterone receptors",
+    "Growth slows after menopause due to hormone decline",
+    "Rapid growth may indicate malignant transformation",
+    "Size and number often increase during pregnancy"
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Grossly, fibroids are well-circumscribed, firm, pale-white masses within the myometrium. Microscopically, they show interlacing bundles of uniform smooth muscle cells with abundant collagenous stroma and variable hyaline degeneration.",
+   "b": [
+    "Gross: firm, pale-white, well-circumscribed mass",
+    "Microscopy: interlacing bundles of smooth muscle cells",
+    "Abundant collagenous stroma with variable hyaline change",
+    "Smooth muscle cells show uniform nuclei",
+    "May show cystic degeneration or calcification"
+   ]
+  },
+  {
+   "h": "Clinical features by site",
+   "p": "Uterine fibroids are benign smooth-muscle tumours of the myometrium. Their clinical presentation depends entirely on location within the uterine wall.",
+   "b": [
+    "Submucosal fibroids cause heavy menstrual bleeding and flooding",
+    "Intramural fibroids produce pelvic pressure and bulk symptoms",
+    "Subserosal fibroids may be asymptomatic or cause backache",
+    "Pedunculated subserosal fibroids can twist, causing acute pain",
+    "Fibroids distort the uterine cavity, affecting fertility",
+    "Postmenopausal bleeding may occur if fibroids degenerate"
+   ]
+  },
+  {
+   "h": "Examination of the lump or lesion",
+   "p": "Abdominal and vaginal examination reveals the uterus's size, shape and mobility. Findings correlate with fibroid burden.",
+   "b": [
+    "Bimanual exam feels a firm, irregular, mobile uterine mass",
+    "Uterus may be enlarged to 12 weeks or more size",
+    "Fibroids feel like discrete nodules within the myometrium",
+    "Cervix typically remains mobile and separate from the mass",
+    "Large fibroids may cause bilateral adnexal fullness",
+    "Vaginal inspection may show distorted os or bleeding"
+   ]
+  },
+  {
+   "h": "Features that suggest malignancy",
+   "p": "Rapid growth or postmenopausal presentation raises suspicion for sarcoma. Most uterine masses are benign fibroids, but specific features mandate urgent referral.",
+   "b": [
+    "Rapid enlargement over months suggests malignant transformation",
+    "Fixed mass with loss of uterine mobility indicates invasion",
+    "Severe, unrelenting pain out of proportion to exam",
+    "Palpable adnexal mass or fixed parametrial involvement",
+    "Ultrasound showing heterogeneous, infiltrating tumour pattern",
+    "May be mistaken for leiomyosarcoma, a rare malignant tumour"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and laboratory tests confirm the diagnosis, characterise the fibroids and exclude malignancy. Results guide management decisions.",
+   "b": [
+    "Transvaginal ultrasound confirms diagnosis and fibroid topography",
+    "Hysteroscopy visualises submucosal lesions and guides biopsy",
+    "Serum CA125 may be mildly elevated but is not diagnostic of sarcoma",
+    "MRI reserved for complex cases or pre-surgical planning",
+    "Pap smear excludes cervical pathology as bleeding source",
+    "Baseline Hb assesses anaemia severity before intervention"
    ],
    "t": [
     {
-     "a": "Pelvic ultrasound",
-     "b": "Is the uterus enlarged and are there focal masses? A normal uterus is <10 cm; any focal mass >1 cm suggests a fibroid."
+     "a": "Pelvic ultrasound (transabdominal/transvaginal)",
+     "b": "Answers: Is a uterine mass present? What is its size, number and location? Fibroids appear as well-circumscribed, hypoechoic masses with posterior acoustic shadowing."
     },
     {
-     "a": "Trans‑vaginal ultrasound",
-     "b": "Provides better detail of submucosal or intramural fibroids; detects size, number and location."
+     "a": "MRI pelvis",
+     "b": "Answers: Characterise fibroid type (submucosal, intramural, subserosal) and rule out sarcoma. Shows high signal on T2-weighted images."
     },
     {
-     "a": "MRI",
-     "b": "Used when ultrasound is inconclusive or for pre‑operative planning; shows fibroid composition and relation to cavity."
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "The FIGO system classifies fibroids by location and size, guiding treatment choice.",
-   "b": [
-    "I–IV: submucosal, intramural, subserosal, pedunculated"
-   ],
-   "t": [
-    {
-     "a": "FIGO stage",
-     "b": "Determines whether a fibroid is likely to cause bleeding (I–II) or pressure symptoms (III–IV)."
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Hormonal sensitivity, genetic mutations (MED12), and environmental factors are primary drivers. In low‑resource settings, infections and herbal remedies may influence growth.",
-   "b": [
-    "Use of herbal medicines containing phytoestrogens"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms depend on size and location: heavy menstrual bleeding, dysmenorrhoea, pelvic pressure, infertility, and rarely pain from degeneration.",
-   "b": [
-    "Infertility or recurrent pregnancy loss"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm size, number, and impact on the cavity.",
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Assesses for anemia due to heavy bleeding; normal Hb >12 g/dL in women."
-    },
-    {
-     "a": "Iron studies",
-     "b": "Low ferritin (<12 µg/L) indicates iron deficiency anaemia."
-    },
-    {
-     "a": "Pelvic ultrasound",
-     "b": "Detects fibroid size, number and location."
+     "a": "Complete blood count",
+     "b": "Answers: Is the patient anaemic from menorrhagia? Hemoglobin below 110 g/L indicates iron deficiency requiring supplementation."
     },
     {
      "a": "Endometrial sampling",
-     "b": "If abnormal bleeding persists >6 months or post‑menopausal, rule out hyperplasia or cancer."
+     "b": "Answers: Rule out endometrial pathology in women over 45 or with postmenopausal bleeding. Thin pipette obtains endometrial cells."
+    },
+    {
+     "a": "Uterine artery embolisation candidacy",
+     "b": "Answers: Is fibroid vascular supply suitable for non-surgical treatment? Assess vessel calibre and fibroid proximity to ovaries."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed for severe anaemia, acute pain from torsion or degeneration, or suspicion of malignancy.",
+   "h": "Differential diagnosis",
+   "p": "Uterine fibroids are benign smooth-muscle tumours of the myometrium. They must be distinguished from adenomyosis, endometrial polyps, and early endometrial cancer, which can cause similar bleeding or pain.",
    "b": [
-    "Post‑menopausal bleeding"
+    "Abdominal mass felt above the symphysis in larger fibroids",
+    "Menorrhagia with clots and pressure symptoms",
+    "Bimanual exam may show irregular, firm uterine enlargement",
+    "Ultrasound shows well-circumscribed myometrial masses",
+    "Differentiate from adenomyosis by uterine globular enlargement",
+    "Exclude endometrial pathology in perimenopausal bleeding"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide symptom control and consider definitive therapy based on size, location and patient desire for fertility.",
+   "h": "When to leave it and when to treat it",
+   "p": "Many fibroids are asymptomatic and require no intervention. Treatment is indicated when symptoms affect quality of life or when malignancy is suspected.",
    "b": [
-    "Use of herbal remedies should be discouraged"
+    "Asymptomatic fibroids: expectant management only",
+    "Menorrhagia interfering with daily activities warrants treatment",
+    "Acute pain from red degeneration needs analgesia",
+    "Rapid growth or postmenopausal enlargement raises concern",
+    "Infertility concerns may require surgical intervention",
+    "Anaemia from heavy bleeding requires correction first"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular review of symptoms and repeat ultrasound if growth is suspected. Prevention focuses on modifiable risk factors such as obesity and high estrogen exposure.",
+   "h": "Removal: the operation and its risks",
+   "p": "Surgical options depend on symptom severity, desire for future fertility, and fibroid location. Myomectomy preserves the uterus; hysterectomy removes it.",
    "b": [
-    "Avoid exogenous estrogen unless necessary"
+    "Myomectomy: enucleation of submucosal, intramural or subserosal fibroids",
+    "Hysterectomy: total or subtotal for completed family size",
+    "Laparoscopic approach reduces hospital stay and recovery time",
+    "Uterine artery embolisation: non-surgical option for selected cases",
+    "Risk of hemorrhage during dissection of vascular pedicles",
+    "Possible injury to bladder, ureters or bowel during pelvic surgery"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Differential includes adenomyosis, endometrial polyps, ovarian cysts and uterine sarcoma.",
+   "h": "Medicines, where they have a place",
+   "p": "Medical therapy is often used to control symptoms pre-operatively or as a definitive option for those unsuitable for surgery. It does not remove fibroids but can shrink them.",
    "b": [
-    "Uterine sarcoma – rapid growth and systemic symptoms"
+    "NSAIDs or tranexamic acid for menorrhagia and pain control",
+    "GnRH agonists: temporary shrinkage pre-operatively",
+    "Ulipristal acetate: medical shrinkage for fibroids",
+    "Iron supplementation for anaemia from heavy menstrual loss",
+    "Progestins: may control bleeding but can stimulate growth",
+    "Add-back therapy: oestrogen/progestin to reduce side effects"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Ultrasound may miss small submucosal fibroids; normal Hb can mask chronic bleeding.",
+   "h": "Complications, recurrence and malignant change",
+   "p": "Uterine fibroids are benign monoclonal tumours of the myometrium; malignant transformation to leiomyosarcoma is rare (<1% of fibroids) but carries high mortality. Submucosal fibroids distort the cavity, causing menorrhagia and infertility. Recurrence after myomectomy is common (up to 30% within 5 years) if residual disease remains. Hysteroscopic resection may cause uterine perforation or adhesions (Asherman's syndrome).",
    "b": [
-    "Anaemia may be mild if iron stores are adequate"
+    "Heavy bleeding may lead to iron-deficiency anaemia requiring transfusion",
+    "Submucosal fibroids increase miscarriage and preterm labour risk",
+    "Rapid growth or postmenopausal growth warrants exclusion of sarcoma",
+    "Fibroids degenerating during pregnancy cause acute pain and fever",
+    "Myomectomy recurrence risk is higher with multiple or large fibroids",
+    "Hysterectomy eliminates recurrence but ends fertility potential"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "A 35-year-old woman presents with menorrhagia and pelvic pressure; examination may reveal an enlarged, irregular, firm uterus consistent with fibroids. History should characterise bleeding pattern, pain, and impact on quality of life. Ultrasound is first-line; MRI is reserved for complex cases or surgical planning.",
+   "b": [
+    "Bimanual exam: feel for irregular, firm uterine enlargement",
+    "Ultrasound: identify fibroid number, size, and location (submucosal, intramural, subserosal)",
+    "Pregnancy desire guides choice between myomectomy vs hysterectomy",
+    "Anaemia workup: check ferritin and haemoglobin if menorrhagic",
+    "Postmenopausal bleeding with fibroids requires sarcoma exclusion"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe anaemia (Hb <8 g/dL)",
-  "Sudden severe pelvic pain",
-  "Rapidly enlarging mass",
-  "Post‑menopausal bleeding"
+  "Severe sudden abdominal pain suggesting red degeneration or torsion",
+  "Heavy vaginal bleeding with dizziness or fainting",
+  "Fever with lower abdominal pain suggesting infection",
+  "Inability to pass urine or open bowels suggesting pressure effects"
  ],
  "faq": [
   {
-   "q": "Can fibroids cause infertility?",
-   "a": "Yes, especially submucosal fibroids that distort the cavity or interfere with implantation."
+   "q": "Can uterine fibroids turn into cancer?",
+   "a": "No, they are benign growths. Rarely a leiomyosarcoma may arise, but this is not a transformation of a typical fibroid."
   },
   {
-   "q": "Is surgery always required?",
-   "a": "No, many fibroids are managed conservatively; surgery is reserved for symptomatic or large lesions."
+   "q": "Do fibroids affect fertility?",
+   "a": "It depends on size and location. Submucosal fibroids may interfere with implantation; intramural fibroids may distort the cavity. Many women with fibroids conceive successfully."
   },
   {
-   "q": "Do fibroids increase cancer risk?",
-   "a": "They are benign; however, rapid growth or atypical features warrant evaluation for sarcoma."
+   "q": "Why is MRI not routinely used in low-resource settings?",
+   "a": "Ultrasound is affordable and available. MRI is reserved for complex cases or when surgery is planned and ultrasound findings are unclear."
   }
  ],
  "exam": [
-  "A 32‑year‑old woman presents with heavy bleeding for 3 months. What is the first investigation? — Pelvic ultrasound to assess size and location of fibroids.",
-  "A 45‑year‑old woman with a 10 cm intramural fibroid desires fertility. What is the preferred treatment? — Myomectomy to preserve the uterus.",
-  "A patient has a rapidly enlarging pelvic mass and anaemia. What red flag should prompt urgent referral? — Hb <8 g/dL and sudden pain indicating possible torsion or degeneration.",
-  "Why is a GnRH agonist avoided in a woman with a history of osteoporosis? — It causes bone loss by inducing hypoestrogenism.",
-  "A woman with a submucosal fibroid has normal endometrial sampling. What is the next step? — Repeat trans‑vaginal ultrasound to confirm fibroid location.",
-  "What complication is most likely if a pedunculated fibroid undergoes torsion? — Acute pelvic pain and possible haemoperitoneum."
+  "What is the most common presenting symptom of uterine fibroids? — Heavy menstrual bleeding (menorrhagia) or pelvic pressure and pain",
+  "How do you confirm the diagnosis in a clinic setting? — Pelvic ultrasound; assess size, number and location of fibroids",
+  "What 'red degeneration' means and when it occurs? — Painful swelling of a fibroid during pregnancy due to necrosis; manage supportively",
+  "Which fibroid type is most likely to cause heavy bleeding? — Submucosal fibroids distorting the endometrial cavity",
+  "Why is expectant management often chosen? — Fibroids are benign, often asymptomatic and may shrink after menopause",
+  "What distinguishes fibroids from adenomyosis on ultrasound? — Fibroids are discrete masses; adenomyosis shows diffuse myometrial involvement",
+  "Why are GnRH agonists used short-term? — They shrink fibroids pre-operatively but cause bone loss and menopausal symptoms if used long-term",
+  "What is the role of hysterectomy? — Definitive treatment for symptomatic fibroids when child-bearing is complete",
+  "When is myomectomy preferred over hysterectomy? — When future fertility is desired and fibroids are accessible",
+  "Which symptom warrants urgent review? — Acute severe abdominal pain suggesting degeneration or torsion"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old woman presents with menorrhagia and pelvic pressure. Bimanual examination reveals an enlarged, irregularly shaped, firm uterus. What is the most likely diagnosis?",
+   "o": [
+    "Adenomyosis",
+    "Endometrial polyp",
+    "Uterine fibroid",
+    "Ovarian tumour",
+    "Cervical cancer"
+   ],
+   "a": 2,
+   "e": "The firm, irregularly enlarged uterus is characteristic of a uterine fibroid. Adenomyosis typically causes a symmetrically enlarged, soft uterus. Endometrial polyps and cervical cancer do not typically cause such uterine enlargement."
+  },
+  {
+   "q": "Which investigation is the first-line imaging modality to confirm the diagnosis of uterine fibroids in a low-resource setting?",
+   "o": [
+    "MRI pelvis",
+    "Computed tomography abdomen",
+    "Pelvic ultrasound",
+    "Hysterosalpingography",
+    "Plain X-ray pelvis"
+   ],
+   "a": 2,
+   "e": "Pelvic ultrasound is the recommended first-line investigation to visualise uterine fibroids. It is widely available, even in low-resource settings, and can accurately identify the number, size, and location of fibroids."
+  },
+  {
+   "q": "A fibroid is suspected to be the cause of menorrhagia. Which finding on ultrasound would most strongly suggest fibroids are the source of bleeding?",
+   "o": [
+    "Submucosal fibroid distorting the endometrial cavity",
+    "Intramural fibroid > 5 cm in greatest diameter",
+    "Subserosal fibroid on the uterine serosa",
+    "Multiple fibroids within the myometrium",
+    "Calcified fibroid within the broad ligament"
+   ],
+   "a": 0,
+   "e": "Submucosal fibroids protrude into the endometrial cavity and are the most common cause of menorrhagia associated with fibroids. They directly interfere with endometrial healing and surface area."
+  },
+  {
+   "q": "Which clinical feature would most reliably distinguish uterine fibroids from adenomyosis on bimanual examination?",
+   "o": [
+    "Symmetrical uterine enlargement",
+    "Uterine enlargement with tenderness",
+    "Irregular, irregularly shaped uterine contour",
+    "Fixed uterus to the pelvic side wall",
+    "Uterine enlargement with menorrhagia"
+   ],
+   "a": 2,
+   "e": "Uterine fibroids often present with an irregularly shaped, enlarged uterus on examination. Adenomyosis typically causes a symmetrically enlarged, soft, globular uterus."
+  },
+  {
+   "q": "A 40-year-old woman with known uterine fibroids presents with acute onset of severe unilateral lower abdominal pain and vomiting. What is the most likely complication?",
+   "o": [
+    "Fibroid degeneration",
+    "Torsion of a pedunculated subserosal fibroid",
+    "Malignant transformation",
+    "Uterine perforation",
+    "Endometrial hyperplasia"
+   ],
+   "a": 1,
+   "e": "Acute severe pain in a known fibroid patient suggests torsion of a pedunculated subserosal fibroid, which compromises its blood supply. Fibroid degeneration usually presents with more gradual pain."
+  },
+  {
+   "q": "In the investigation of menorrhagia, when is endometrial sampling (biopsy) recommended in a woman with suspected uterine fibroids?",
+   "o": [
+    "All women over age 35 with menorrhagia",
+    "Women aged 45 or older with menorrhagia",
+    "Women under 45 with regular cycles and menorrhagia",
+    "Women with intermenstrual bleeding only",
+    "Women with menorrhagia and a normal ultrasound"
+   ],
+   "a": 1,
+   "e": "Guidelines recommend endometrial sampling for women aged 45 years or older presenting with menorrhagia to exclude endometrial cancer, regardless of fibroid presence. In younger women, it is reserved for specific risk factors or abnormal ultrasound findings."
+  },
+  {
+   "q": "A 35-year-old woman presents with menorrhagia and pelvic pressure. Ultrasound confirms multiple intramural fibroids. What is the most appropriate initial management?",
+   "o": [
+    "Expectant management with NSAIDs",
+    "Combined oral contraceptive pill",
+    "Levonorgestrel-releasing intrauterine system",
+    "GnRH agonist therapy",
+    "Total hysterectomy"
+   ],
+   "a": 2,
+   "e": "The levonorgestrel-releasing IUS reduces menorrhagia effectively in fibroid patients with normal uterine cavity. NSAIDs provide symptomatic relief but are not definitive. COCP is less effective than LNG-IUS. GnRH agonists are for preoperative shrinking. Hysterectomy is definitive but not first-line."
+  },
+  {
+   "q": "Which finding on clinical examination would strongly suggest uterine fibroids rather than adenomyosis?",
+   "o": [
+    "Uniformly enlarged, tender uterus",
+    "Irregular, firm uterine contour with irregular bleeding",
+    "Uterus fixed and retroverted",
+    "Cervical motion tenderness",
+    "Bilateral adnexal masses"
+   ],
+   "a": 1,
+   "e": "A firm, irregular uterine contour is typical of fibroids. Adenomyosis usually causes a symmetrically enlarged, soft, tender uterus. Cervical motion tenderness and adnexal masses suggest inflammatory or neoplastic pathology, not fibroids."
+  },
+  {
+   "q": "A 42-year-old nulliparous woman with symptomatic fibroids desires future fertility. Which intervention is most appropriate?",
+   "o": [
+    "Myomectomy",
+    "Uterine artery embolization",
+    "Hysterectomy",
+    "LNG-IUS alone",
+    "Expectant management only"
+   ],
+   "a": 0,
+   "e": "Myomectomy removes fibroids while preserving the uterus and fertility. UAE is generally contraceptive-preserving but may affect ovarian reserve and is not first-line for fertility desire. Hysterectomy eliminates fertility. LNG-IUS manages bleeding but does not address subfertility from fibroid distortion."
+  },
+  {
+   "q": "Which complication of uterine fibroids is most likely to present with acute abdominal pain and vaginal bleeding in the second trimester?",
+   "o": [
+    "Red degeneration",
+    "Pedunculated subserosal fibroid torsion",
+    "Acute urinary retention",
+    "Fibroid degeneration during pregnancy",
+    "Iron-deficiency anaemia"
+   ],
+   "a": 0,
+   "e": "Red degeneration is a self-limited infarction of fibroids, classically occurring in the second trimester of pregnancy, presenting with acute onset of pain and sometimes bleeding. Torsion of pedunculated fibroids is rare in pregnancy. Anaemia is a chronic complication, not acute."
+  },
+  {
+   "q": "A 38-year-old woman with menorrhagia due to fibroids has a haemoglobin of 9.5 g/dL. What is the most appropriate first-line medical therapy to correct anaemia prior to definitive treatment?",
+   "o": [
+    "Oral iron supplementation",
+    "Intravenous iron infusion",
+    "High-dose oral tranexamic acid alone",
+    "Combined oral contraceptive pill",
+    "GnRH agonist therapy"
+   ],
+   "a": 0,
+   "e": "Oral iron is the first-line treatment for iron-deficiency anaemia regardless of cause. IV iron is reserved for oral intolerance or severe malabsorption. Tranexamic acid reduces bleeding but does not correct anaemia. COCP and GnRH agonists suppress menstruation and are not primary anaemia correction."
+  },
+  {
+   "q": "In a resource-limited setting, a woman with suspected uterine fibroids presents with heavy menstrual bleeding. Which investigation is most readily available and appropriate as the initial diagnostic step?",
+   "o": [
+    "MRI pelvis",
+    "Computed tomography pelvis",
+    "Saline infusion sonography",
+    "Transabdominal ultrasound",
+    "Diagnostic hysteroscopy"
+   ],
+   "a": 3,
+   "e": "Transabdominal ultrasound is the most accessible, low-cost first-line imaging modality in low-resource settings. It reliably detects fibroids, their number, size and location. MRI and CT are more expensive and not routinely required for initial diagnosis. Saline infusion sonography and hysteroscopy require specialist equipment."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the typical age group and common presenting symptoms of uterine fibroids.",
+   "marks": 5,
+   "answer": "Uterine fibroids are most common in women aged 30–40 years. Common presenting symptoms include menorrhagia (heavy menstrual bleeding), pelvic pressure or pain, and urinary frequency due to bladder compression."
+  },
+  {
+   "q": "Explain how the location of a fibroid influences its clinical features.",
+   "marks": 5,
+   "answer": "Submucosal fibroids typically cause heavy menstrual bleeding and infertility. Subserosal fibroids may cause bulk symptoms such as urinary frequency or constipation. Intramural fibroids can cause menorrhagia or pelvic pain, depending on size."
+  },
+  {
+   "q": "List the key clinical findings on abdominal and speculum examination for a patient with uterine fibroids.",
+   "marks": 5,
+   "answer": "Abdominal examination may reveal an enlarged, irregularly shaped, firm uterus. Speculum examination may show an enlarged uterine cavity; fibroids protruding into the cavity may be visible as smooth masses."
+  },
+  {
+   "q": "Identify the first-line imaging investigation for suspected uterine fibroids in a low-resource setting.",
+   "marks": 5,
+   "answer": "Pelvic ultrasound, preferably transabdominal, is the first-line investigation to confirm the presence, number, and location of fibroids and to exclude other causes of menorrhagia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the factors that determine management and describe the main treatment options for symptomatic uterine fibroids.",
+   "marks": 20,
+   "answer": "**Definition and Epidemiology (4 marks):** Uterine fibroids are benign monoclonal smooth-muscle tumours of the myometrium, most common in women aged 30–40 years. They are oestrogen-responsive and may regress after menopause. **Clinical Features and Indications for Treatment (4 marks):** Symptomatic patients present with menorrhagia, pelvic pain, pressure symptoms, or infertility. Management decisions are guided by symptom severity, fibroid size and location, desire for future fertility, and patient menopausal status. **Medical Management Options (4 marks):** Medical therapy is used for symptom control or pre-operative shrinkage. Combined oral contraceptives regulate bleeding. Tranexamic acid reduces menstrual blood loss. Gonadotropin-releasing hormone agonists induce a temporary menopause, shrinking fibroids, but are limited by side effects and cost. Non-steroidal anti-inflammatory drugs help with pain. **Surgical and Minimally Invasive Options (4 marks):** Hysterectomy is definitive treatment, offered to women who have completed childbearing. Myomectomy removes fibroids while preserving the uterus, suitable for those desiring fertility. Hysteroscopic resection is used for submucosal fibroids. Uterine artery embolisation and magnetic resonance-guided focused ultrasound are alternatives for selected patients wishing to avoid major surgery. **Expectant Management (4 marks):** Asymptomatic fibroids or those in perimenopausal women require no active treatment; regular ultrasound surveillance is advised to monitor for growth or degeneration."
+  }
  ],
  "related": [
-  "Adenomyosis",
-  "Endometrial polyps",
-  "Uterine sarcoma",
-  "Uterine artery embolisation",
-  "Myomectomy",
-  "Hysterectomy"
+  "Abnormal uterine bleeding",
+  "Pelvic mass",
+  "Infertility",
+  "Menopause",
+  "Endometriosis",
+  "Ovarian cysts",
+  "Contraception",
+  "Postpartum hemorrhage"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-08",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

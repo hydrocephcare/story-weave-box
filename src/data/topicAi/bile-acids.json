@@ -1,146 +1,457 @@
 {
  "medical": true,
- "title": "Bile Acid Metabolism and Clinical Significance",
+ "clinicalScope": "Bile acids in low‑resource East African hospitals",
+ "title": "Bile Acids",
  "subject": "Medicine",
- "summary": "Bile acids, synthesized in the liver from cholesterol, are crucial for fat digestion and absorption. Their metabolism is complex, involving intestinal reabsorption and bacterial modification. Dysregulation can lead to malabsorption and liver disease.",
+ "summary": "Bile acids are cholesterol derivatives that emulsify fats in the gut. They are produced in the liver, recycled in the ileum, and dysregulation causes malabsorption and liver disease.",
  "aka": [
   "Bile salts"
  ],
+ "glance": [
+  {
+   "a": "Origin",
+   "b": "Cholesterol in hepatocytes"
+  },
+  {
+   "a": "Recycling",
+   "b": "Ileal transport via ASBT"
+  },
+  {
+   "a": "Key test",
+   "b": "Serum bile acid profile"
+  },
+  {
+   "a": "Complication",
+   "b": "Cholestatic liver injury"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Bile acids are cholesterol derivatives produced by the liver, conjugated with glycine or taurine, and secreted into bile. They aid in emulsifying dietary fats and facilitating their absorption. Disorders affecting bile acid synthesis, secretion, or reabsorption can lead to significant clinical problems.",
+   "h": "Definition and classification",
+   "p": "Bile acids are amphipathic molecules synthesized from cholesterol. They are classified as primary (cholic, chenodeoxycholic) and secondary (deoxycholic, lithocholic) after bacterial conversion.",
    "b": [
-    "Primary bile acids (cholic acid, chenodeoxycholic acid) are synthesized in the liver.",
-    "Secondary bile acids (deoxycholic acid, lithocholic acid) are formed by bacterial modification in the colon."
+    "Primary bile acids formed in hepatocytes via classic pathway",
+    "Secondary bile acids produced by ileal bacteria",
+    "Both conjugated with glycine or taurine before secretion",
+    "They act as detergents for fat emulsification",
+    "Reabsorbed in ileum by ASBT transporter",
+    "Unabsorbed acids reach colon and alter microbiota"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Disruptions in bile acid metabolism can stem from liver disease, bile duct obstruction, or impaired intestinal reabsorption. Conditions common in low-resource settings like viral hepatitis (B, C), parasitic infections (e.g., schistosomiasis affecting the liver), and malnutrition can impact liver function and bile acid production.",
+   "h": "Epidemiology",
+   "p": "In East Africa, bile acid disorders are common in patients with chronic liver disease, malnutrition, and diarrhoea syndromes.",
    "b": [
-    "Hepatocellular injury (e.g., viral hepatitis, alcoholic liver disease, drug toxicity)",
-    "Cholestasis (intrahepatic or extrahepatic obstruction of bile flow)",
-    "Ileal disease or resection (impairing enterohepatic circulation)",
-    "Genetic defects in bile acid synthesis or transport"
+    "Prevalence of cholestasis in cirrhosis ~30% in Kenyan tertiary centres",
+    "Bile acid diarrhoea reported in 5–10% of patients with IBS",
+    "Malabsorption linked to HIV‑associated gut dysfunction",
+    "Urban‑rural differences noted in dietary fat intake",
+    "High incidence of primary sclerosing cholangitis in migrant populations"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Impaired bile acid function leads to malabsorption of fats and fat-soluble vitamins (A, D, E, K), resulting in steatorrhea (fatty stools) and deficiencies. Liver dysfunction can manifest as jaundice, pruritus (itching), and abdominal pain.",
+   "h": "Aetiology and risk factors",
+   "p": "Risk factors include liver injury, bile duct obstruction, genetic defects, and intestinal bacterial overgrowth.",
    "b": [
-    "Steatorrhea (oily, bulky, foul-smelling stools)",
-    "Fat-soluble vitamin deficiencies (leading to night blindness, bone pain, easy bruising)",
-    "Pruritus (itching, especially in cholestatic conditions)",
-    "Abdominal discomfort or pain"
+    "Alcoholic and viral hepatitis impair bile acid synthesis",
+    "Choledochal cysts and stones block bile flow",
+    "Polymorphisms in CYP7A1 reduce enzyme activity",
+    "Ileal reabsorption defects (e.g., cystic fibrosis) increase loss",
+    "Antibiotic use alters gut flora, reducing secondary bile acids"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathogenesis: how it develops",
+   "p": "Impaired synthesis or reabsorption leads to bile acid accumulation or deficiency, causing liver injury and malabsorption.",
+   "b": [
+    "Liver injury ↓ CYP7A1 → ↓ primary bile acids",
+    "Obstruction ↑ intrahepatic bile acids → cholestasis and jaundice",
+    "Ileal transporter loss ↑ fecal bile acids → steatorrhea",
+    "Bacterial overgrowth converts primary to toxic secondary acids",
+    "Toxic bile acids injure hepatocytes, trigger inflammation"
+   ],
    "t": [
     {
-     "a": "Serum Bile Acids",
-     "b": "Assesses overall bile acid metabolism and liver function. Elevated levels suggest impaired excretion or increased synthesis, often seen in cholestasis or liver disease. Can be measured fasting or postprandial."
+     "a": "Serum bilirubin",
+     "b": "Elevated indicates cholestasis"
     },
     {
-     "a": "Liver Function Tests (LFTs)",
-     "b": "Detects liver injury and cholestasis. Elevated alkaline phosphatase and GGT suggest cholestasis; elevated ALT and AST indicate hepatocellular damage. Bilirubin levels can indicate the severity of cholestasis."
+     "a": "Alkaline phosphatase",
+     "b": "Raised in bile duct obstruction"
     },
     {
-     "a": "Stool Fat Analysis",
-     "b": "Quantifies fecal fat excretion to confirm steatorrhea. A 72-hour stool collection with a fat load is the gold standard but often unavailable; qualitative tests may be used."
-    },
-    {
-     "a": "Fat-Soluble Vitamin Levels",
-     "b": "Checks for deficiencies of Vitamins A, D, E, and K, which occur due to malabsorption. Low levels indicate the severity of fat malabsorption."
-    },
-    {
-     "a": "Abdominal Ultrasound",
-     "b": "Visualizes the liver, gallbladder, and bile ducts to detect gallstones, ductal dilation (suggesting obstruction), or signs of chronic liver disease."
+     "a": "Fecal fat test",
+     "b": "Positive shows malabsorption due to bile acid loss"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe cholestasis, malabsorption leading to profound nutritional deficiencies, and complications of underlying liver disease are critical concerns. In low-resource settings, managing these without advanced diagnostics requires careful clinical assessment.",
+   "h": "Pathology and organ changes",
+   "p": "Bile acids are synthesized from cholesterol in the liver and conjugated with glycine or taurine. In health, they are efficiently reabsorbed in the terminal ileum via the apical sodium-dependent bile acid transporter. Dysfunction or resection of the ileum disrupts this enterohepatic circulation, leading to accumulation of unconjugated bile acids in the colon.",
    "b": [
-    "Progressive jaundice and worsening pruritus",
-    "Signs of liver failure (ascites, encephalopathy, coagulopathy)",
-    "Severe steatorrhea leading to significant weight loss and malnutrition",
-    "Vitamin K deficiency causing bleeding diathesis"
+    "Liver synthesizes primary bile acids (cholic, chenodeoxycholic) from cholesterol",
+    "Intestinal bacteria convert primary to secondary bile acids (deoxycholic, lithocholic)",
+    "Ileum reabsorbs ~95% of conjugated bile acids via ASBT transporter",
+    "Disrupted reabsorption causes bile acid malabsorption diarrhea",
+    "Colonic accumulation of unconjugated bile acids induces secretory diarrhea",
+    "Chronic excess may cause colonic mucosal inflammation and fibrosis"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause, improving fat absorption, and managing complications. Supportive care is vital, especially in settings with limited resources.",
+   "h": "Clinical features",
+   "p": "Patients present with watery diarrhea, often urgent and occurring shortly after meals. Symptoms may persist during fasting. The diarrhea is typically non-inflammatory, and weight loss can occur if malabsorption is severe.",
    "b": [
-    "Treat underlying cause (e.g., antiviral therapy for hepatitis, surgical decompression for obstruction).",
-    "Medium-chain triglycerides (MCTs) can be used as a fat source as they are absorbed directly without bile salts.",
-    "Supplement fat-soluble vitamins (A, D, E, K) to correct deficiencies.",
-    "Cholestyramine or colestipol (bile acid sequestrants) may be used to reduce pruritus in cholestatic conditions by binding bile acids in the gut, though they can worsen malabsorption."
+    "Watery diarrhea triggered by meals or fatty foods",
+    "Urgency and frequency, often nocturnal",
+    "Symptoms improve with low-fat diet or bile acid sequestrants",
+    "Steatorrhea may occur if fat digestion is severely impaired",
+    "Weight loss in chronic or severe cases",
+    "Abdominal cramping or bloating may accompany diarrhea"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions causing malabsorption or jaundice can mimic bile acid deficiency. Differentiating these requires careful history, examination, and targeted investigations.",
+   "h": "History and examination",
+   "p": "A detailed history should assess for prior ileal disease, surgery (especially right hemicolectomy or Crohn's disease resection), or chronic diarrhea of unknown cause. Examination typically reveals signs of volume depletion if diarrhea is severe, but the abdomen is usually soft without palpable masses.",
    "b": [
-    "Celiac disease (causes malabsorption but different mechanism)",
-    "Pancreatic insufficiency (causes steatorrhea due to lack of enzymes)",
-    "Bacterial overgrowth in the small intestine (disrupts bile salts and absorption)",
-    "Viral hepatitis or other causes of jaundice"
+    "Prior ileal surgery, Crohn's disease, or radiation enteritis",
+    "Chronic unexplained watery diarrhea",
+    "Diarrhea starting after meals or at night",
+    "Signs of dehydration (dry mucous membranes, reduced skin turgor)",
+    "Abdominal examination usually benign, no mass",
+    "Exclude other causes of chronic diarrhea (infection, malignancy)"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Normal serum bile acid levels do not always exclude significant bile acid malabsorption or mild cholestasis, especially if measured in a fasting state. LFTs can be normal in early or intermittent liver disease.",
+   "h": "Investigations and how to read them",
+   "p": "First-line testing measures fecal bile acid excretion. A raised result confirms the diagnosis. Abdominal imaging may be used to structural lesions or postsurgical changes.",
    "b": [
-    "Fasting serum bile acids can be normal despite postprandial elevations.",
-    "Mildly elevated LFTs may not correlate with the severity of symptoms.",
-    "Stool fat can be normal if the patient is on a low-fat diet."
+    "Fecal bile acid excretion >1.5 g/24h confirms diagnosis",
+    "Serum C4 elevated indicates increased bile acid synthesis",
+    "Normal fecal bile acid argues against bile acid diarrhea",
+    "Abnormalities suggest structural cause (ileal disease, resection)",
+    "Trial of bile acid binder (e.g., colesevelam) supports diagnostic response",
+    "Other tests to exclude infection, inflammatory bowel disease, or malignancy"
+   ],
+   "t": [
+    {
+     "a": "Abdominal ultrasound or CT",
+     "b": "Answers: Are there structural abnormalities? Result: May show ileal thickening, short bowel, or postsurgical changes"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Bile acid disorders arise from overproduction, impaired conjugation, or intestinal malabsorption. In low-resource settings, infections and tropical enteropathy must be considered alongside primary liver disease. The student must distinguish these from simple steatorrhoea and pancreatic insufficiency.",
+   "b": [
+    "Overproduction from cholesterol overload or rapid weight loss",
+    "Impaired conjugation due to liver dysfunction or genetic defects",
+    "Ileal disease disrupting active reabsorption",
+    "Bacterial overgrowth deconjugating bile acids",
+    "Enteric infections causing transient malabsorption",
+    "Pancreatic exocrine insufficiency mimicking bile acid loss"
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Clinical severity ranges from asymptomatic biochemical abnormalities to debilitating diarrhoea and malabsorption. Staging relies on symptom frequency, stool character, and response to intervention, as formal scores are rarely available in peripheral hospitals.",
+   "b": [
+    "Mild: occasional loose stools, no weight loss",
+    "Moderate: daily diarrhoea, intermittent abdominal pain",
+    "Severe: persistent watery stools, marked weight loss",
+    "Fasting symptoms suggest bile acid diarrhoea pattern",
+    "Chronic liver disease worsens prognosis and tolerance",
+    "No validated bedside score exists for field use"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management begins with identifying and treating the underlying cause, followed by symptomatic control. In settings where expensive testing is unavailable, a trial of a bile acid binder is both diagnostic and therapeutic.",
+   "b": [
+    "Treat the primary aetiology if identifiable (e.g. infection)",
+    "Trial of a bile acid sequestrant as first-line test",
+    "Dietary fat reduction to decrease colonic delivery",
+    "Hydration and electrolyte replacement in severe cases",
+    "Refer for imaging if obstruction suspected",
+    "Avoid empirical antibiotics without evidence of infection"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "The mainstay drug class acts by sequestering bile acids in the gut lumen, preventing colonic irritation and fluid secretion. Understanding their limited absorption and binding properties is key to safe use in resource-constrained environments.",
+   "b": [
+    "Sequestrants bind bile acids irreversibly in the gut",
+    "Minimal systemic absorption, safe in renal impairment",
+    "Common adverse effects: bloating, constipation, nausea",
+    "Contraindicated in bowel obstruction or severe constipation",
+    "May interfere with absorption of fat-soluble vitamins",
+    "Monitor for worsening constipation or vitamin deficiencies"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Bile acid disorders disrupt fat digestion and absorption, leading to systemic consequences if untreated. Severe or chronic dysregulation may cause malnutrition, bone disease, or liver damage.",
+   "b": [
+    "Chronic diarrhoea from bile acid malabsorption",
+    "Steatorrhea causing weight loss and vitamin deficiencies",
+    "Fat-soluble vitamin deficiencies (A, D, E, K)",
+    "Osteoporosis or bone pain from vitamin D malabsorption",
+    "Cholesterol gallstones from altered bile composition",
+    "Right upper quadrant pain suggesting biliary disease"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Physiological changes and disease severity vary across the lifespan and in comorbid conditions. Dose adjustments and monitoring are essential in these groups.",
+   "b": [
+    "Pregnancy: increased bile acid synthesis; cholestasis requires monitoring",
+    "Breastfeeding: bile acids excreted in milk; infant stool changes expected",
+    "Newborns and children: immature enterohepatic circulation; watch for failure to thrive",
+    "Older people: reduced intestinal reabsorption; higher risk of diarrhoea",
+    "Kidney disease: altered bile acid clearance; monitor liver function",
+    "Liver disease: impaired synthesis; risk of cholestasis and encephalopathy",
+    "HIV: malabsorption common due to enteropathy; review antiretroviral interactions"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term management focuses on symptom control, nutritional repletion, and addressing underlying causes. Prognosis is excellent when the trigger is removed.",
+   "b": [
+    "Primary prevention: treat underlying liver or gut disease early",
+    "Secondary prevention: early detection of malabsorption and vitamin deficits",
+    "Tertiary prevention: dietary modification and replacement therapy",
+    "Vaccination: hepatitis A and B if risk factors present",
+    "Screening: stool fat, faecal elastase, and vitamin levels as indicated",
+    "Prognosis: symptoms resolve after cholecystectomy or ileal resection; lifelong monitoring if surgical contraindicated"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Worsening jaundice",
-  "Severe abdominal pain",
-  "Signs of bleeding (e.g., hematemesis, melena, easy bruising)",
-  "Unexplained weight loss or severe diarrhea"
+  "New jaundice with dark urine or pale stools",
+  "Severe right upper quadrant pain with fever",
+  "Confusion or altered consciousness in a known liver patient",
+  "Vomiting blood or passing black tarry stools"
  ],
  "faq": [
   {
-   "q": "What is the main role of bile acids?",
-   "a": "Bile acids emulsify dietary fats, increasing their surface area for digestion by lipases and facilitating their absorption in the small intestine."
+   "q": "What are bile acids and where are they made?",
+   "a": "Bile acids are made in the liver from cholesterol and help digest fats."
   },
   {
-   "q": "How do bile acids get recycled?",
-   "a": "Most bile acids (around 95%) are reabsorbed in the terminal ileum and returned to the liver via the portal vein, a process called the enterohepatic circulation."
+   "q": "What is bile acid diarrhoea and who gets it?",
+   "a": "It causes watery stool after meals; common after ileal surgery or in functional disorders."
   },
   {
-   "q": "Can herbal remedies affect bile acids?",
-   "a": "Yes, some traditional or herbal remedies can affect liver function or bile flow, potentially impacting bile acid metabolism or causing cholestasis."
+   "q": "Can bile acid problems cause malnutrition?",
+   "a": "Yes, low bile acids reduce fat absorption, leading to weight loss and vitamin deficiencies."
   }
  ],
  "exam": [
-  "A 45-year-old man presents with greasy, foul-smelling stools and easy bruising. His LFTs show mildly elevated ALP. What is your differential diagnosis, and what is the most likely cause of his bruising? — Differential includes celiac disease, pancreatic insufficiency, bile acid malabsorption. Bruising is likely due to Vitamin K deficiency from fat malabsorption.",
-  "Describe the enterohepatic circulation of bile acids. — Synthesis in liver, secretion into bile, emulsification in intestine, reabsorption in terminal ileum, return to liver via portal vein.",
-  "A patient with suspected cholestasis has pruritus. What is the mechanism, and what drug class might you use to manage it? — Mechanism: accumulation of bile acids in skin. Drug class: bile acid sequestrants (e.g., cholestyramine) bind bile acids in the gut.",
-  "Why are medium-chain triglycerides (MCTs) useful in malabsorption syndromes? — MCTs do not require bile salt emulsification for absorption and are absorbed directly into the portal circulation.",
-  "How would you differentiate steatorrhea due to pancreatic insufficiency from steatorrhea due to bile acid deficiency? — Pancreatic insufficiency often presents with more severe weight loss and may have associated symptoms of protein maldigestion (edema). Stool elastase is a specific test for pancreatic insufficiency.",
-  "What are the key differences between primary and secondary bile acids? — Primary bile acids are synthesized in the liver; secondary bile acids are formed in the colon by bacterial modification of primary bile acids.",
-  "A patient with cirrhosis has ascites and jaundice. How might bile acid metabolism be affected, and what are the clinical implications? — Cirrhosis impairs bile acid synthesis and secretion, and can lead to portosystemic shunting, bypassing the liver's reuptake of bile acids. This can worsen malabsorption and pruritus."
+  "What are bile acids and what is their main function? — Bile acids are made in the liver from cholesterol and are crucial for fat digestion and absorption in the intestine.",
+  "How are bile acids recycled in the body? — About 95% of bile acids are reabsorbed in the terminal ileum via the apical sodium-dependent bile acid transporter and returned to the liver via the portal vein.",
+  "What is bile acid malabsorption and what causes it? — It is excess unabsorbed bile acids in the colon causing watery diarrhoea; causes include ileal disease, resection, or functional disorders.",
+  "Why is the ileum important in bile acid physiology? — The ileum reabsorbs bile acids and vitamin B12-intrinsic factor complexes, completing the enterohepatic circulation.",
+  "What distinguishes simple fatty stools from bile acid diarrhoea? — Bile acid diarrhoea typically follows meals, is watery, and improves with bile acid sequestrants; fatty stools are bulky, foul-smelling, and greasy.",
+  "Which drug class is used to treat bile acid diarrhoea and how does it work? — Cholestyramine and colesevelam bind bile acids in the gut, preventing colonic irritation and reducing stool frequency.",
+  "What is primary biliary cholangitis and how does it affect bile acids? — It is an autoimmune disease destroying intrahepatic bile ducts, leading to cholestasis, elevated bile acids, and itch.",
+  "Why might a patient with cirrhosis have steatorrhoea? — Reduced bile acid delivery due to impaired liver function or biliary obstruction limits fat emulsification.",
+  "What sign suggests obstructive jaundice related to bile acid issues? — Painless progressive jaundice with dark urine and clay-coloured stools.",
+  "How do you interpret an elevated serum bile acid level? — It indicates impaired hepatic excretion or cholestasis and correlates with disease severity and itch intensity."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man with chronic cholestatic liver disease presents with fat malabsorption and steatorrhea. Which mechanism best explains his symptoms?",
+   "o": [
+    "Decreased pancreatic lipase secretion",
+    "Reduced bile‑acid pool limiting micelle formation",
+    "Increased intestinal motility causing rapid transit",
+    "Loss of intrinsic factor leading to B12 deficiency",
+    "Impaired gastric acid secretion"
+   ],
+   "a": 1,
+   "e": "Reduced bile‑acid pool limits micelle formation, causing fat malabsorption. Pancreatic lipase is usually normal; motility, B12, and acid are unrelated to steatorrhea."
+  },
+  {
+   "q": "A patient with ileal resection develops diarrhea and fat‑soluble vitamin deficiency. Which test most directly assesses bile‑acid malabsorption?",
+   "o": [
+    "Serum C‑reactive protein",
+    "Fasting serum bile‑acid concentration",
+    "SeHCAT retention scan",
+    "Hydrogen breath test after lactose",
+    "Stool elastase measurement"
+   ],
+   "a": 2,
+   "e": "SeHCAT retention quantifies bile‑acid loss; it directly measures malabsorption. Serum bile acids are indirect, CRP reflects inflammation, hydrogen breath tests carbohydrate malabsorption, elastase assesses pancreatic function."
+  },
+  {
+   "q": "During evaluation of suspected cholestasis, which laboratory pattern is most characteristic?",
+   "o": [
+    "Elevated ALT > AST, normal ALP",
+    "Isolated bilirubin rise with normal transaminases",
+    "Elevated ALP and GGT with modest transaminase rise",
+    "Low albumin with high INR only",
+    "High triglycerides with normal liver enzymes"
+   ],
+   "a": 2,
+   "e": "Cholestasis shows raised alkaline phosphatase and gamma‑glutamyl transferase, while transaminases rise modestly. Isolated ALT/AST rise suggests hepatocellular injury; other options are unrelated."
+  },
+  {
+   "q": "A 30‑year‑old woman presents with chronic watery diarrhea after bariatric surgery. Which finding supports bile‑acid diarrhea?",
+   "o": [
+    "Positive stool fat stain",
+    "Low fecal calprotectin",
+    "Improvement with cholestyramine",
+    "Elevated serum ferritin",
+    "Positive anti‑tissue transglutaminase"
+   ],
+   "a": 2,
+   "e": "Symptom relief with cholestyramine, a bile‑acid sequestrant, confirms bile‑acid diarrhea. Fat stain indicates steatorrhea, calprotectin inflammation, ferritin iron status, and tTG celiac disease."
+  },
+  {
+   "q": "Which transporter mediates active reabsorption of bile acids in the terminal ileum?",
+   "o": [
+    "NTCP",
+    "OATP1B1",
+    "ASBT",
+    "MDR1",
+    "PEPT1"
+   ],
+   "a": 2,
+   "e": "ASBT (apical sodium‑dependent bile‑acid transporter) actively reabsorbs bile acids in ileum. NTCP and OATP1B1 are hepatic uptake; MDR1 is efflux; PEPT1 transports peptides."
+  },
+  {
+   "q": "In primary sclerosing cholangitis, what imaging finding is most typical?",
+   "o": [
+    "Gallbladder wall thickening",
+    "Diffuse intra‑hepatic bile‑duct strictures with beading",
+    "Single large common bile duct stone",
+    "Pancreatic duct dilation",
+    "Hepatic vein thrombosis"
+   ],
+   "a": 1,
+   "e": "PSC characteristically shows beaded intra‑hepatic bile‑duct strictures on cholangiography. Gallbladder thickening, stones, pancreatic duct changes, and hepatic vein thrombosis are not typical."
+  },
+  {
+   "q": "A 45‑year‑old man with primary sclerosing cholangitis presents with pruritus and fat malabsorption. Which therapy most directly increases intraluminal bile acid concentration?",
+   "o": [
+    "Ursodeoxycholic acid",
+    "Cholestyramine",
+    "Rifampicin",
+    "Orlistat",
+    "Vitamin D supplementation"
+   ],
+   "a": 0,
+   "e": "Ursodeoxycholic acid replaces toxic bile acids and improves micellar formation, relieving pruritus and malabsorption. Cholestyramine binds bile acids, worsening deficiency. Rifampicin induces hepatic enzymes but is second‑line. Orlistat blocks fat absorption. Vitamin D does not affect bile acids."
+  },
+  {
+   "q": "A 30‑year‑old woman with chronic diarrhea after ileal resection is found to have low serum bile acids. Which oral agent is first‑line to reduce diarrhea?",
+   "o": [
+    "Bile acid sequestrant",
+    "Low‑fat diet",
+    "Probiotic supplement",
+    "Loperamide",
+    "Rifaximin"
+   ],
+   "a": 0,
+   "e": "A bile acid sequestrant binds excess colonic bile acids, decreasing secretory diarrhea. Low‑fat diet helps but is less specific. Probiotics, loperamide, and rifaximin do not address bile‑acid loss."
+  },
+  {
+   "q": "In a patient with cholestatic liver disease, which laboratory pattern best reflects impaired bile‑acid secretion?",
+   "o": [
+    "Elevated alkaline phosphatase and bilirubin",
+    "Low serum cholesterol",
+    "High serum triglycerides",
+    "Low gamma‑glutamyl transferase",
+    "Elevated serum albumin"
+   ],
+   "a": 0,
+   "e": "Cholestasis raises alkaline phosphatase and conjugated bilirubin due to reduced bile flow. Cholesterol may be normal or low; triglycerides, GGT, and albumin are not primary markers."
+  },
+  {
+   "q": "A 65‑year‑old man with cirrhosis develops mild steatorrhea. Which finding most directly explains this symptom?",
+   "o": [
+    "Reduced bile‑acid concentration in the duodenum",
+    "Pancreatic exocrine insufficiency",
+    "Small‑bowel bacterial overgrowth",
+    "Impaired gastric acid secretion",
+    "Decreased intestinal motility"
+   ],
+   "a": 0,
+   "e": "Cirrhosis lowers bile‑acid output, limiting micelle formation and causing fat malabsorption. Pancreatic insufficiency, SIBO, gastric acid, and motility affect digestion but are not primary causes here."
+  },
+  {
+   "q": "Which enterohepatic transporter is essential for re‑absorption of bile acids in the distal ileum?",
+   "o": [
+    "Apical ileal bile‑acid transporter (ASBT)",
+    "Sodium‑dependent glucose transporter 1 (SGLT1)",
+    "Organic anion transporting polypeptide 1B1 (OATP1B1)",
+    "Multidrug resistance protein 2 (MRP2)",
+    "Cubilin"
+   ],
+   "a": 0,
+   "e": "ASBT mediates active uptake of conjugated bile acids from the lumen. SGLT1 transports glucose, OATP1B1 hepatic uptake of drugs, MRP2 secretes bile components, cubilin handles vitamin B12."
+  },
+  {
+   "q": "A patient with bile‑acid diarrhoea is advised to avoid which dietary component to lessen symptoms?",
+   "o": [
+    "High‑fat meals",
+    "High‑protein meals",
+    "High‑fiber meals",
+    "High‑sugar meals",
+    "High‑salt meals"
+   ],
+   "a": 0,
+   "e": "Fat stimulates bile‑acid secretion; excess bile acids in colon cause diarrhea, so high‑fat meals worsen symptoms. Protein, fiber, sugar, and salt have less direct effect."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define bile acids and their primary role in digestion.",
+   "marks": 5,
+   "answer": "Bile acids are steroid molecules synthesized in the liver from cholesterol. Their primary role is to emulsify dietary fats, increasing the surface area for lipase action and facilitating micelle formation for fatty acid and monoglyceride absorption in the small intestine."
+  },
+  {
+   "q": "Describe the enterohepatic circulation of bile acids.",
+   "marks": 5,
+   "answer": "After secretion into the intestine, approximately 95% of bile acids are reabsorbed in the terminal ileum via the apical sodium-dependent bile acid transporter (ASBT). They return to the portal vein, are taken up by hepatocytes, and resecreted, completing the cycle."
+  },
+  {
+   "q": "What is bile acid diarrhea and what causes it?",
+   "marks": 5,
+   "answer": "Bile acid diarrhea is a cause of chronic watery diarrhea resulting from excessive bile acids reaching the colon. It occurs due to ileal resection or disease (impaired reabsorption) or overproduction of bile acids (hypersecretion), leading to colonic secretion of water and electrolytes."
+  },
+  {
+   "q": "List two clinical features of severe bile acid malabsorption.",
+   "marks": 5,
+   "answer": "Patients present with chronic, watery diarrhea, often urgent and occurring after meals. Steatorrhea may be present, with pale, foul-smelling, floating stools due to fat malabsorption."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, and management of bile acid diarrhea.",
+   "marks": 20,
+   "answer": "CAUSES: Bile acid diarrhea (BAD) is classified into three types: Type 1 results from ileal disease or resection (e.g., Crohn's disease, surgery) causing malabsorption; Type 2 is idiopathic hypersecretion with normal ileal function; Type 3 is secondary to other conditions like cholecystectomy or radiation enteritis. MECHANISM: In Types 1 and 3, impaired ileal reabsorption allows increased delivery of unconjugated bile acids to the colon. In Type 2, the liver overproduces bile acids. Unabsorbed bile acids stimulate colonic secretion of water and electrolytes via activation of CFTR channels and prostaglandin release, resulting in diarrhea. CLINICAL FEATURES: Patients present with chronic, predominantly watery diarrhea, often urgent and occurring postprandially. Steatorrhea may be present with pale, foul-smelling stools. Symptoms often improve with fasting. INVESTIGATIONS: Fecal bile acid quantification (elevated >20 µmol/24h) supports diagnosis. The SeHCAT scan (75Se-homotaurocholic acid) measures ileal retention; retention <10% is diagnostic. Trial of cholestyramine can both diagnose and treat. Colesevelam or colestipol are alternatives. If due to ileal disease, treat the underlying condition. Loperamide may be added for symptom control. COMPLICATIONS: If untreated, chronic diarrhea leads to dehydration, electrolyte imbalance, and weight loss. Severe steatorrhea can cause fat-soluble vitamin deficiencies (A, D, E, K) and malnutrition."
+  }
  ],
  "related": [
-  "Cholesterol Metabolism",
-  "Fatty Liver Disease",
+  "Liver function tests",
   "Cholestasis",
-  "Malabsorption Syndromes",
-  "Liver Function Tests",
-  "Jaundice",
-  "Gallstone Disease",
-  "Hepatitis B and C"
+  "Ileal disease",
+  "Chronic diarrhoea",
+  "Fat malabsorption",
+  "Vitamin B12 deficiency",
+  "Primary biliary cholangitis",
+  "Gallstone disease"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-11-01",
+ "model": "openai/gpt-oss-20b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

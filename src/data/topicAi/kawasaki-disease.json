@@ -1,168 +1,456 @@
 {
  "medical": true,
- "title": "Kawasaki Disease",
+ "clinicalScope": "Acute medium‑vessel vasculitis in children under five years",
+ "title": "Kawasaki Disease Overview",
  "subject": "Paediatrics",
- "summary": "Acute medium‑vessel vasculitis of early childhood presenting with prolonged fever and mucocutaneous changes, risking coronary artery aneurysms. Diagnosis relies on clinical criteria; early IVIG and aspirin reduce cardiac complications.",
+ "summary": "Kawasaki disease is a feverish illness that mainly affects young children and can damage heart arteries. It is diagnosed by a set of clinical signs and treated promptly to prevent coronary aneurysms.",
  "aka": [
-  "Mucocutaneous Lymph Node Syndrome"
+  "Mucocutaneous lymph node syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Age",
+   "b": "Typically 6 months–5 years"
+  },
+  {
+   "a": "Key sign",
+   "b": "Prolonged fever >5 days with conjunctival injection"
+  },
+  {
+   "a": "Complication",
+   "b": "Coronary artery aneurysm"
+  },
+  {
+   "a": "First‑line",
+   "b": "IVIG plus aspirin"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Kawasaki disease is an acute self‑limited vasculitis of medium‑sized arteries, chiefly affecting children under 5 years. Diagnosis is clinical, requiring fever ≥5 days plus ≥4 of 5 principal features.",
+   "h": "Definition and classification",
+   "p": "Kawasaki disease is an acute, self‑limited vasculitis of medium‑sized arteries, especially the coronary arteries.",
    "b": [
-    "Fever ≥5 days (often >39 °C)",
-    "Bilateral non‑exudative conjunctival injection",
-    "Oral mucosal changes (red cracked lips, strawberry tongue)",
-    "Polymorphous rash (non‑vesicular, non‑target)",
-    "Peripheral extremity changes (erythema, edema, later desquamation)",
-    "Cervical lymphadenopathy ≥1.5 cm, usually unilateral"
+    "Diagnosed when fever lasts ≥5 days plus four of five principal features.",
+    "Principal features: bilateral non‑exudative conjunctivitis, oral mucosal erythema, polymorphous rash, extremity changes, cervical lymphadenopathy ≥1.5 cm.",
+    "Incomplete form occurs with fever and <4 features but with coronary changes on echocardiography.",
+    "Classified as classic, incomplete, or atypical based on clinical completeness.",
+    "It is the leading cause of acquired heart disease in children worldwide."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is gauged by risk of coronary artery involvement and response to initial therapy.",
+   "h": "Epidemiology",
+   "p": "Kawasaki disease shows a marked age and geographic pattern, with highest incidence in East Asia.",
    "b": [
-    "Low risk: age 6 months‑5 years, no extreme lab abnormalities, no IVIG resistance.",
-    "High risk (East Asian or African descent, <6 months, elevated CRP >10 mg/dL, neutrophils >80%, low albumin <3 g/dL).",
-    "IVIG‑resistant: persistent or recrudescent fever ≥36 h after first IVIG dose."
+    "Incidence in Japan ≈300 per 100 000 children <5 years; lower in Europe and North America.",
+    "In Kenya and East Africa reported incidence is 4–6 per 100 000, likely under‑diagnosed.",
+    "Peak age 9–12 months; rare before 3 months and after 5 years.",
+    "Slight male predominance (≈1.5 : 1).",
+    "Seasonal peaks in winter and early spring; no clear infectious transmission."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Exact trigger unknown; likely an abnormal immune response to an infectious agent in genetically susceptible children.",
+   "h": "Aetiology and risk factors",
+   "p": "The exact trigger is unknown, but several environmental and host factors are implicated.",
    "b": [
-    "Infectious precipitants (viral respiratory infections, adenovirus, enterovirus).",
-    "Co‑existing tropical infections (malaria, HIV) may mimic or coexist but are not primary causes.",
-    "Environmental factors (seasonal peaks, crowded settings)."
+    "Suspected infectious trigger (viral or bacterial) causing abnormal immune activation.",
+    "Genetic susceptibility: polymorphisms in ITPKC, CASP3, and FCGR2A increase risk.",
+    "Higher incidence in children of Asian ancestry, suggesting ethnic predisposition.",
+    "Sibling or household clustering supports a shared environmental factor.",
+    "Exposure to tobacco smoke or polluted air may augment inflammatory response.",
+    "Recent vaccination is not causally linked; timing is coincidental."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "A previously well child develops high fever, then sequential mucocutaneous signs. In low‑resource settings, delayed presentation is common.",
+   "h": "Pathogenesis: how it develops",
+   "p": "An abnormal immune response injures the vascular endothelium, leading to coronary complications.",
    "b": [
-    "Day 1‑5: high fever, irritability.",
-    "Day 2‑4: conjunctivitis, oral changes, rash.",
-    "Day 3‑7: extremity edema, later periungual desquamation.",
-    "Possible irritability, abdominal pain, sterile pyuria."
+    "Trigger stimulates innate immunity, releasing cytokines (IL‑1β, IL‑6, TNF‑α) causing fever and systemic inflammation.",
+    "Cytokine surge activates endothelial cells, promoting neutrophil and monocyte adhesion.",
+    "Endothelial damage triggers platelet activation and fibrinoid necrosis of the media.",
+    "Resulting vasculitis produces edema of skin and mucosa, manifesting as conjunctivitis, rash, and extremity changes.",
+    "Coronary artery inflammation leads to aneurysm formation detectable by echocardiography.",
+    "Resolution occurs within weeks, but persistent inflammation may cause late stenosis."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Tests support diagnosis, assess inflammation, and detect coronary involvement; adapt when echocardiography is unavailable.",
+   "h": "Pathology and organ changes",
+   "p": "Kawasaki disease is an acute necrotising vasculitis of medium‑sized arteries, especially the coronary arteries. It begins with endothelial injury and progresses to inflammation and aneurysm formation.",
+   "b": [
+    "Grossly the coronary arteries show focal dilatation and aneurysms, sometimes with thrombus; other medium vessels may be enlarged.",
+    "Microscopically there is pan‑arteritis with neutrophils, mononuclear cells, and later fibrointimal proliferation.",
+    "Inflammation begins in the intima, spreads through the media, and can cause destruction of the internal elastic lamina.",
+    "IgA‑positive plasma cells are frequently seen in the vessel wall and perivascular tissues.",
+    "The disease may involve the skin, mucosa, and lymph nodes, reflecting systemic vasculitis."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The illness presents with a prolonged high fever and a characteristic constellation of mucocutaneous signs that evolve over weeks.",
+   "b": [
+    "Fever ≥5 days, often >39 °C, resistant to usual antipyretics.",
+    "Bilateral non‑exudative conjunctival injection without crusting.",
+    "Oral changes: erythematous cracked lips, strawberry tongue, diffuse erythema of the oropharynx.",
+    "Polymorphous rash, usually non‑vesicular, may be maculopapular or erythema multiforme‑like.",
+    "Peripheral extremity changes: erythema and edema of hands/feet, followed by periungual desquamation after 2 weeks.",
+    "Cervical lymphadenopathy ≥1.5 cm, typically unilateral, with tender nodes."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused paediatric history and systematic exam reveal the diagnostic criteria and help exclude mimics such as scarlet fever or viral exanthems.",
+   "b": [
+    "Ask about fever duration, response to antibiotics, and any recent viral illness.",
+    "Enquire about conjunctival redness, eye discomfort, and visual changes.",
+    "Inspect lips and tongue for cracking, fissuring, or strawberry appearance.",
+    "Examine trunk and limbs for a polymorphous rash and note distribution.",
+    "Palpate neck for a single enlarged lymph node ≥1.5 cm, tender but not fluctuant.",
+    "Check hands and feet for edema, erythema, and later desquamation of fingertips and toes."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging support the clinical diagnosis, assess inflammation, and detect coronary involvement, guiding therapy and follow‑up.",
+   "b": [
+    "Complete blood count: leukocytosis with neutrophil predominance; anemia of chronic disease may be present.",
+    "Erythrocyte sedimentation rate and C‑reactive protein: markedly elevated, reflecting systemic inflammation.",
+    "Urinalysis: sterile pyuria or microscopic hematuria indicating renal involvement.",
+    "Electrocardiogram: may show nonspecific ST‑T changes; monitor for arrhythmias.",
+    "Echocardiography: first‑line cardiac imaging; identifies coronary artery dilatation, aneurysm, or pericardial effusion."
+   ],
    "t": [
     {
-     "a": "Echocardiography",
-     "b": "Detect coronary artery dilation/aneurysm; normal early does not exclude later changes."
+     "a": "CBC",
+     "b": "Answers inflammation and anemia; neutrophil‑dominant leukocytosis supports Kawasaki."
     },
     {
-     "a": "CRP and ESR",
-     "b": "Quantify systemic inflammation; markedly elevated levels suggest higher risk of coronary lesions."
-    },
-    {
-     "a": "Complete blood count",
-     "b": "Look for neutrophilia >80 % and anemia; thrombocytosis >450 ×10⁹/L appears after day 7."
-    },
-    {
-     "a": "Serum albumin",
-     "b": "Low <3 g/dL predicts severe disease."
+     "a": "ESR/CRP",
+     "b": "Answers degree of systemic inflammation; values markedly above normal indicate active disease."
     },
     {
      "a": "Urinalysis",
-     "b": "Sterile pyuria may be present; helps differentiate from urinary infection."
+     "b": "Answers renal involvement; presence of sterile pyuria suggests vasculitic kidney effect."
     },
     {
-     "a": "If echo unavailable: chest X‑ray and clinical monitoring",
-     "b": "Look for cardiomegaly or heart failure signs; arrange referral for later echo."
+     "a": "ECG",
+     "b": "Answers cardiac electrical effect; nonspecific ST‑T changes may precede echo findings."
+    },
+    {
+     "a": "Echocardiogram",
+     "b": "Answers coronary artery status; finding of z‑score ≥2.5 indicates dilatation, ≥5 indicates aneurysm."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition prevents life‑threatening cardiac sequelae.",
+   "h": "Differential diagnosis",
+   "p": "Kawasaki disease must be distinguished from other febrile rashes and vasculitides in children. The key is the combination of prolonged fever and specific mucocutaneous findings.",
    "b": [
-    "Coronary artery aneurysm formation → myocardial ischemia or infarction.",
-    "Myocarditis or pericardial effusion → heart failure.",
-    "Giant aneurysm (>8 mm) → risk of thrombosis.",
-    "Persistent fever after IVIG → consider resistance and add therapy."
+    "Streptococcal or staphylococcal scarlet fever – fever, strawberry tongue, but rash is sand‑paper and no coronary risk",
+    "Measles – cough, coryza, Koplik spots; conjunctivitis present but rash starts at hairline",
+    "Henoch‑Schönlein purpura – palpable purpura on lower limbs, abdominal pain, renal IgA deposition",
+    "Toxic shock syndrome – sudden high fever, diffuse erythema, multi‑organ failure, often associated with tampon or wound",
+    "Systemic juvenile idiopathic arthritis – quotidian fever, arthritis, evanescent rash, but no conjunctival injection or coronary changes"
    ]
   },
   {
-   "h": "Management",
-   "p": "Goal: halt inflammation and protect coronary arteries; start treatment within 10 days of fever onset.",
+   "h": "Severity and staging",
+   "p": "Risk stratification guides intensity of anti‑inflammatory therapy and cardiac monitoring. Age, laboratory inflammation, and early echocardiography are central.",
    "b": [
-    "IVIG 2 g/kg single infusion – immunomodulatory, reduces aneurysm risk.",
-    "Supportive care: antipyretics, fluid balance, monitor for cardiac signs."
+    "Low risk: age 6 months‑5 years, no coronary artery dilation on day 1 echo, normal albumin, platelet <450 ×10⁹/L",
+    "High risk: age <6 months or >5 years, coronary artery Z‑score ≥ 2.5, albumin < 3 g/dL, platelet ≥ 450 ×10⁹/L",
+    "Day‑1 echocardiogram assesses coronary dimensions; Z‑score ≥ 2.5 defines aneurysm",
+    "Repeat echo at week 2 and week 6 to track progression or regression",
+    "Persistent fever > 36 hours after first IVIG dose signals treatment failure, prompting escalation"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term cardiac surveillance is essential.",
+   "h": "Management, step by step",
+   "p": "Early therapy within the first 10 days of fever dramatically reduces coronary aneurysm formation. Treatment follows a defined algorithm.",
    "b": [
-    "Echocardiogram at 2 weeks, 6 weeks, and 6‑12 months.",
-    "Low‑dose aspirin continued until coronary arteries normal.",
-    "Educate caregivers on signs of chest pain, dyspnea, or sudden swelling.",
-    "No proven primary prevention; early treatment of febrile illness may reduce risk."
+    "Confirm diagnosis with ≥5 principal criteria or incomplete disease with supportive labs and echo findings",
+    "Administer single dose intravenous immunoglobulin (IVIG) 2 g/kg as soon as possible",
+    "If fever persists > 36 hours after IVIG, give second IVIG dose or consider infliximab or corticosteroids",
+    "Low‑risk patients receive only one IVIG; high‑risk may receive adjunctive steroids from the start",
+    "Monitor cardiac enzymes, CBC, CRP daily; repeat echocardiography at 2 weeks and 6 weeks"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several pediatric vasculitides and infections share overlapping features.",
+   "h": "Pharmacology of the drugs used",
+   "p": "IVIG and aspirin are the cornerstone agents; adjuncts such as corticosteroids or infliximab are reserved for refractory disease.",
    "b": [
-    "Staphylococcal or streptococcal scarlet fever – rash sand‑paper, strawberry tongue but usually with pharyngitis and no coronary risk.",
-    "Henoch‑Schönlein purpura – palpable purpura on buttocks/legs, abdominal pain, renal involvement; IgA mediated.",
-    "Measles – cough, coryza, conjunctivitis, Koplik spots; fever usually <5 days."
+    "IVIG: pooled IgG; neutralises cytokines, blocks Fc receptors, reduces endothelial activation; distributes intravascularly, half‑life ~21 days, monitor for aseptic meningitis, renal dysfunction, thrombosis; contraindicated in IgA deficiency with antibodies",
+    "Aspirin: irreversible cyclo‑oxygenase‑1 inhibitor; antiplatelet effect via reduced thromboxane A₂; absorbed orally, hepatic metabolism, half‑life 2‑3 hours; watch for gastritis, bleeding, Reye syndrome in viral illness; avoid in severe hepatic failure",
+    "Corticosteroids (prednisone): glucocorticoid receptor agonist; suppresses NF‑κB, reduces cytokine transcription; oral absorption rapid, hepatic metabolism, half‑life 3‑4 hours; adverse effects hyperglycaemia, hypertension, infection; contraindicated in uncontrolled sepsis",
+    "Infliximab: chimeric anti‑TNF‑α monoclonal antibody; binds soluble and membrane TNF‑α, preventing inflammation; IV infusion, hepatic clearance, half‑life ~8 days; risks include infusion reactions, reactivation of latent TB, hepatitis B; screen for TB before use"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain labs may be normal early, giving false reassurance.",
+   "h": "Complications and red flags",
+   "p": "Kawasaki disease can progress to life‑threatening cardiac lesions and systemic organ damage if untreated. Early recognition prevents irreversible sequelae.",
    "b": [
-    "Echocardiogram can be normal in first week; repeat imaging is required.",
-    "CRP may be modestly raised in early disease; trend over days is more informative.",
-    "Platelet count may be normal initially; thrombocytosis appears after day 7."
+    "Coronary artery aneurysm is the most feared complication; risk rises with delayed IVIG beyond 10 days",
+    "Myocarditis or pericarditis may cause heart failure, presenting with tachycardia and hepatomegaly",
+    "Giant aneurysms (>8 mm) predispose to thrombosis and myocardial infarction, requiring anticoagulation",
+    "Peripheral artery stenosis can cause limb ischemia, especially in untreated children",
+    "Persistent fever beyond 10 days despite therapy signals refractory disease and higher cardiac risk"
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Kawasaki disease affects children under five, with no direct maternal transmission, but maternal health influences presentation. Breastfeeding offers modest protection.",
+   "b": [
+    "Incidence peaks at 6‑24 months; rare in neonates, so routine newborn screening is unnecessary",
+    "Breast‑fed infants may have lower incidence, possibly due to immunoglobulin A transfer",
+    "HIV‑infected children have similar clinical criteria but may have atypical rash and require careful infection control",
+    "Children with chronic kidney disease or liver disease present with overlapping lab abnormalities; diagnosis relies on clinical signs",
+    "Elder siblings or caregivers with recent viral illness can be a trigger, but no specific pathogen is proven"
+   ]
+  },
+  {
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "No vaccine prevents Kawasaki disease; primary prevention focuses on early detection. Long‑term cardiac surveillance is essential after acute illness.",
+   "b": [
+    "Public health education about prolonged fever and mucocutaneous changes enables earlier presentation in low‑resource settings",
+    "Secondary prevention: prompt IVIG (within 10 days) and high‑dose aspirin reduce coronary aneurysm rates",
+    "Tertiary care: echocardiography at diagnosis, 2 weeks, 6 weeks, and annually if aneurysms persist",
+    "Patients with resolved aneurysms resume normal activity after 6‑month cardiology clearance",
+    "Long‑term prognosis is excellent when coronary arteries remain normal; persistent aneurysms carry lifelong cardiovascular risk"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Persistent fever >48 h after first IVIG dose",
-  "Signs of heart failure (tachypnea, hepatomegaly, poor perfusion)",
-  "Sudden chest pain or syncope suggesting myocardial ischemia"
+  "Persistent fever >5 days with any classic criteria",
+  "Development of coronary artery aneurysm on echo",
+  "Signs of shock or myocardial dysfunction",
+  "Severe abdominal pain suggesting bowel ischemia",
+  "Rapidly enlarging cervical lymph node"
  ],
  "faq": [
   {
-   "q": "Why is IVIG given before aspirin?",
-   "a": "IVIG targets the underlying vasculitis and reduces aneurysm formation; aspirin is added later for antiplatelet protection."
+   "q": "What are the principal clinical criteria for Kawasaki disease?",
+   "a": "Fever ≥5 days plus four of: bilateral conjunctival injection, oral mucosal changes, polymorphous rash, extremity changes, cervical lymphadenopathy ≥1.5 cm."
   },
   {
-   "q": "Can Kawasaki disease occur in older children?",
-   "a": "It is rare after age 8 but possible; atypical presentations are more common and coronary risk remains."
+   "q": "Why is early treatment important?",
+   "a": "IVIG given within 10 days reduces risk of coronary artery aneurysm from ~25 % to <5 %."
   },
   {
-   "q": "What if echocardiography is not available locally?",
-   "a": "Start IVIG and aspirin based on clinical criteria, arrange transfer for echo within 2 weeks, and monitor for cardiac signs."
+   "q": "What is the most serious cardiac complication?",
+   "a": "Coronary artery aneurysm, which can lead to thrombosis or myocardial infarction."
   }
  ],
  "exam": [
-  "What are the six principal clinical criteria for Kawasaki disease and how many must be present with fever? — Fever ≥5 days plus ≥4 of the five features; the sixth (cervical lymphadenopathy) is optional.",
-  "A 3‑year‑old with 6 days of fever, conjunctivitis, cracked lips, and a polymorphous rash is examined. What is your next immediate step? — Give IVIG 2 g/kg promptly; start high‑dose aspirin after ruling out contraindications.",
-  "How does the presence of low serum albumin influence management? — It identifies a high‑risk patient; consider adjunctive steroids or a second IVIG dose early.",
-  "Explain why a normal echocardiogram on day 4 does not exclude Kawasaki disease. — Coronary changes may develop later; repeat echo at 2 weeks is mandatory.",
-  "Differentiate Kawasaki disease from scarlet fever on the basis of mucosal findings. — Both have strawberry tongue, but scarlet fever has a sand‑paper rash and is associated with a positive throat culture; Kawasaki lacks a pharyngeal exudate and has conjunctival injection without exudate.",
-  "What are the indications for adding corticosteroids to initial therapy? — IVIG resistance, high‑risk laboratory profile, or rapidly progressive coronary dilation.",
-  "A child presents with fever, rash, and sterile pyuria. Which investigation helps confirm Kawasaki disease? — Echocardiography to look for coronary artery changes; urine culture remains negative.",
-  "Why is low‑dose aspirin continued for months after acute illness? — To inhibit platelet aggregation and reduce the risk of thrombosis in residual coronary aneurysms."
+  "What is the minimum duration of fever required for diagnosis — five days or more, regardless of temperature.",
+  "Which laboratory finding supports the diagnosis but is not required — elevated CRP or ESR indicating inflammation.",
+  "How does the rash of Kawasaki disease differ from that of scarlet fever — it is polymorphous, non‑vesicular, and not sand‑paper.",
+  "What peripheral extremity change appears first — erythema and edema of hands and feet, later desquamation.",
+  "What is the typical size threshold for cervical lymphadenopathy in Kawasaki disease — 1.5 cm or larger, usually unilateral.",
+  "Why is high‑dose aspirin avoided after the acute phase — to reduce risk of Reye’s syndrome; low‑dose continued for antiplatelet effect.",
+  "When is IVIG indicated — in any patient meeting criteria within 10 days of fever onset.",
+  "What echocardiographic finding confirms a serious complication — coronary artery aneurysm or ectasia.",
+  "How does Kawasaki disease differ from Henoch‑Schönlein purpura — KD lacks palpable purpura and renal IgA deposition; HSP has purpura and abdominal pain.",
+  "What is the recommended follow‑up after acute treatment — repeat echo at 2 weeks, 6 weeks, and 6‑12 months.",
+  "Which feature would suggest an alternative diagnosis such as toxic shock syndrome — presence of desquamation on palms/soles with hypotension and multi‑organ failure.",
+  "Why is a repeat dose of IVIG considered — persistent fever after 36 hours suggests treatment failure."
+ ],
+ "mcqs": [
+  {
+   "q": "A 3‑year‑old boy from a rural clinic has fever 6 days, bilateral red eyes without discharge, cracked lips, a diffuse non‑vesicular rash, swollen hands and a 2 cm unilateral cervical node. Which finding would most strongly support the diagnosis of Kawasaki disease?",
+   "o": [
+    "Elevated anti‑streptolysin O titre",
+    "Positive blood culture for Staphylococcus aureus",
+    "Coronary artery dilation on echocardiography",
+    "Elevated serum IgE level",
+    "Positive antineutrophil cytoplasmic antibodies"
+   ],
+   "a": 2,
+   "e": "Coronary artery dilation on echo is the key cardiac manifestation of Kawasaki disease. ASO, cultures, IgE and ANCA are unrelated to this vasculitis."
+  },
+  {
+   "q": "Which immunopathologic mechanism is most implicated in the development of coronary artery aneurysms in Kawasaki disease?",
+   "o": [
+    "Immune complex deposition in medium vessels",
+    "T‑cell mediated vasculitis with cytokine storm",
+    "IgE‑mediated hypersensitivity",
+    "Antibody‑dependent cellular cytotoxicity against endothelial cells",
+    "Direct bacterial invasion of the arterial wall"
+   ],
+   "a": 1,
+   "e": "Kawasaki disease involves a cytokine‑driven T‑cell mediated inflammation of medium‑size arteries, leading to aneurysm formation. Immune complexes, IgE, ADCC and bacterial invasion are not primary mechanisms."
+  },
+  {
+   "q": "A child with suspected Kawasaki disease has a complete blood count showing hemoglobin 10 g/dL, platelets 550 ×10⁹/L, and white cells 15 ×10⁹/L. Which laboratory pattern best fits the typical phase of the disease?",
+   "o": [
+    "Low platelets, neutropenia, anemia",
+    "Normal platelets, lymphopenia, eosinophilia",
+    "Thrombocytosis, anemia, neutrophilia",
+    "Thrombocytopenia, leukopenia, polycythemia",
+    "Elevated eosinophils with normal platelets"
+   ],
+   "a": 2,
+   "e": "During the subacute phase Kawasaki disease shows thrombocytosis, anemia of chronic disease, and neutrophilia. The other patterns are not characteristic."
+  },
+  {
+   "q": "In a low‑resource hospital without access to cardiac MRI, which bedside investigation is essential for confirming the most serious complication of Kawasaki disease?",
+   "o": [
+    "Chest X‑ray looking for cardiomegaly",
+    "Electrocardiogram for ST changes",
+    "Echocardiography for coronary artery dimensions",
+    "Pulse oximetry for desaturation",
+    "Abdominal ultrasound for hepatomegaly"
+   ],
+   "a": 2,
+   "e": "Echocardiography is the standard bedside tool to detect coronary artery dilation or aneurysms, the most serious complication. CXR, ECG, pulse oximetry and abdominal US do not reliably assess coronary arteries."
+  },
+  {
+   "q": "Which of the following is the recommended initial therapy to reduce the risk of coronary artery aneurysms in acute Kawasaki disease?",
+   "o": [
+    "High‑dose oral prednisolone",
+    "Intravenous immunoglobulin infusion",
+    "Oral doxycycline for 2 weeks",
+    "Topical corticosteroid eye drops",
+    "Intravenous heparin infusion"
+   ],
+   "a": 1,
+   "e": "A single dose of intravenous immunoglobulin given within 10 days of fever onset markedly lowers aneurysm risk. Steroids, doxycycline, eye drops and heparin are not first‑line."
+  },
+  {
+   "q": "A 7‑month‑old infant presents with fever 5 days, conjunctival injection, erythema of the palms, and a 1 cm cervical node. Which factor places this child at highest risk for treatment‑resistant Kawasaki disease?",
+   "o": [
+    "Age younger than 6 months",
+    "Presence of a rash",
+    "Elevated C‑reactive protein",
+    "Male sex",
+    "History of recent viral infection"
+   ],
+   "a": 0,
+   "e": "Infants younger than 6 months have the highest rates of IVIG resistance and coronary complications. The other features do not independently predict resistance."
+  },
+  {
+   "q": "A 3‑year‑old boy from a rural Kenyan hospital has fever for 6 days, bilateral conjunctival injection, cracked red lips, a polymorphous rash and a 2‑cm unilateral cervical node. What is the most appropriate next step?",
+   "o": [
+    "Start high‑dose oral aspirin alone",
+    "Begin intravenous immunoglobulin (IVIG)",
+    "Observe for another 48 h",
+    "Give oral prednisolone",
+    "Order a skin biopsy"
+   ],
+   "a": 1,
+   "e": "IVIG is the first‑line therapy for Kawasaki disease and must be given promptly to reduce coronary aneurysm risk. Aspirin alone is insufficient, observation delays treatment, steroids are not first line, and biopsy is not required."
+  },
+  {
+   "q": "In the same setting, which laboratory finding most strongly supports the diagnosis of Kawasaki disease?",
+   "o": [
+    "Elevated anti‑streptolysin O titre",
+    "Positive blood culture for Staphylococcus aureus",
+    "Elevated C‑reactive protein",
+    "Low platelet count",
+    "High serum IgE"
+   ],
+   "a": 2,
+   "e": "CRP is consistently raised in Kawasaki disease and helps confirm inflammation. ASO titre and cultures are unrelated, thrombocytosis (high platelets) may appear later, and IgE is not specific."
+  },
+  {
+   "q": "A 4‑month‑old infant presents with incomplete Kawasaki disease (fever, conjunctivitis, erythema of palms). Which adjunctive therapy is recommended if the infant is at high risk for coronary involvement?",
+   "o": [
+    "Add low‑dose oral aspirin",
+    "Add high‑dose oral aspirin",
+    "Add a second dose of IVIG",
+    "Add infliximab",
+    "Add azithromycin"
+   ],
+   "a": 3,
+   "e": "Infliximab is an accepted adjunct for IVIG‑resistant or high‑risk Kawasaki disease, especially in infants. Low‑dose aspirin is routine, not adjunctive; high‑dose aspirin is not recommended; a second IVIG is for resistance, not initial high risk; azithromycin is irrelevant."
+  },
+  {
+   "q": "Which cardiac complication is most feared in untreated Kawasaki disease?",
+   "o": [
+    "Mitral valve prolapse",
+    "Pericardial effusion",
+    "Coronary artery aneurysm",
+    "Atrial septal defect",
+    "Pulmonary hypertension"
+   ],
+   "a": 2,
+   "e": "Coronary artery aneurysm is the hallmark serious complication and can lead to thrombosis or stenosis. The other lesions are not typical sequelae of Kawasaki disease."
+  },
+  {
+   "q": "A child who received IVIG for Kawasaki disease returns 10 days later with fever and worsening rash. What is the most likely explanation?",
+   "o": [
+    "IVIG infusion reaction",
+    "Development of drug‑induced lupus",
+    "IVIG resistance requiring additional therapy",
+    "Secondary bacterial infection",
+    "Allergic reaction to aspirin"
+   ],
+   "a": 2,
+   "e": "Persistent or recurrent fever after initial IVIG indicates resistance and the need for additional treatment. Infusion reactions occur during administration, lupus is rare, bacterial infection would show other signs, and aspirin allergy is uncommon."
+  },
+  {
+   "q": "In a low‑resource hospital without access to IVIG, which alternative management strategy is recommended for a child meeting full Kawasaki criteria?",
+   "o": [
+    "High‑dose oral aspirin alone",
+    "Intravenous methylprednisolone",
+    "Oral prednisolone plus low‑dose aspirin",
+    "Delayed treatment until IVIG becomes available",
+    "Therapeutic plasma exchange"
+   ],
+   "a": 0,
+   "e": "When IVIG is unavailable, high‑dose oral aspirin is the only recommended therapy, though it is less effective. Steroids and plasma exchange are not first‑line without IVIG, and delaying treatment increases cardiac risk."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the five principal clinical criteria required for the diagnosis of Kawasaki disease, and state the fever duration needed.",
+   "marks": 5,
+   "answer": "Fever lasting at least 5 days plus any four of: bilateral non‑exudative conjunctival injection; oral mucosal changes (red cracked lips, strawberry tongue); polymorphous rash; peripheral extremity changes (erythema, edema, later desquamation); cervical lymphadenopathy ≥1.5 cm, usually unilateral."
+  },
+  {
+   "q": "Explain why intravenous immunoglobulin (IVIG) is given within the first 10 days of illness in Kawasaki disease.",
+   "marks": 5,
+   "answer": "IVIG given early neutralises circulating immune complexes, reduces cytokine‑mediated endothelial injury, and markedly lowers the risk of coronary artery aneurysm formation, which is highest when treatment is delayed beyond day 10."
+  },
+  {
+   "q": "Identify two major cardiac complications of untreated Kawasaki disease and describe how they are detected on echocardiography.",
+   "marks": 5,
+   "answer": "Coronary artery aneurysm – seen as focal dilatation >1.5 times normal diameter; coronary artery thrombosis – visualised as intraluminal echogenic material with impaired flow on Doppler."
+  },
+  {
+   "q": "A 3‑year‑old presents with fever, conjunctivitis, and a polymorphous rash. Which laboratory findings support Kawasaki disease and help assess risk of coronary involvement?",
+   "marks": 5,
+   "answer": "Elevated CRP and ESR, thrombocytosis after day 7, hypoalbuminaemia, elevated ALT, and sterile pyuria. High CRP and low albumin correlate with increased aneurysm risk."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathogenesis, clinical presentation, diagnostic work‑up, acute management and potential complications of Kawasaki disease in a low‑resource setting.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Kawasaki disease is an acute medium‑vessel vasculitis of unknown aetiology, likely triggered by an infectious agent in genetically predisposed children. The immune response involves activation of T‑cells, cytokine release (IL‑1, TNF‑α) and IgA‑bearing plasma cells that infiltrate the coronary arterial wall, leading to endothelial damage and aneurysm formation. **Clinical presentation (5 marks)** Typical patients are <5 years old with fever ≥5 days. At least four of the following appear: bilateral non‑exudative conjunctival injection; oral changes (red cracked lips, strawberry tongue); polymorphous rash (non‑vesicular, non‑target); extremity changes (erythema, edema, later desquamation of fingertips); cervical lymphadenopathy ≥1.5 cm, usually unilateral. Irritability and sterile pyuria are common adjuncts. **Diagnostic work‑up (4 marks)** Diagnosis is clinical; In low‑resource hospitals, bedside echocardiography (if available) is used to detect coronary dilatation; otherwise, referral for echo is arranged. In settings without IVIG, plasma exchange or early corticosteroids may be considered, but referral to a centre with IVIG is preferred. **Complications (2 marks)** The most serious complication is coronary artery aneurysm, which can progress to thrombosis, myocardial infarction, or sudden death. Other complications include myocarditis, pericardial effusion, and peripheral artery stenosis. Long‑term follow‑up with serial echocardiograms is essential to monitor aneurysm resolution or progression."
+  },
+  {
+   "q": "Outline the steps a clinician in an East African district hospital should take when a child suspected of Kawasaki disease presents, focusing on diagnosis, immediate treatment, and referral pathways.",
+   "marks": 20,
+   "answer": "**Initial assessment (5 marks)** Take a focused history: fever duration, rash, conjunctivitis, oral changes, extremity swelling, lymph node size. Perform a thorough physical exam noting the five principal criteria and any signs of shock or heart failure. **Laboratory and imaging (5 marks)** Obtain CBC, CRP, ESR, liver enzymes, urine analysis, and blood culture (to exclude sepsis). If a portable ultrasound is available, perform a limited cardiac scan to look for coronary dilatation; if not, arrange urgent referral for formal echocardiography. **Immediate treatment (5 marks)** If ≥4 criteria plus fever ≥5 days are present, give IVIG 2 g/kg as a single infusion (or arrange transfer to a centre that can provide it). Ensure adequate hydration and antipyretics. **Referral and follow‑up (5 marks)** Contact the nearest tertiary paediatric centre for echocardiography within 24 hours and for possible repeat IVIG if fever persists. Educate caregivers about signs of cardiac compromise (chest pain, dyspnoea). Arrange weekly outpatient visits for clinical review and repeat echo at 2 weeks, 6 weeks, and 6 months, adjusting aspirin dose according to echo findings."
+  }
  ],
  "related": [
-  "Henoch‑Schönlein Purpura",
-  "Scarlet Fever",
-  "Acute Rheumatic Fever",
-  "Coronary Artery Aneurysm",
-  "Pediatric Vasculitis",
-  "IVIG Therapy"
+  "Kawasaki disease shock syndrome",
+  "Incomplete (atypical) Kawasaki disease",
+  "IVIG resistance in Kawasaki disease",
+  "Coronary artery aneurysm management",
+  "Aspirin therapy in paediatric vasculitis",
+  "Echocardiography in medium‑vessel vasculitis",
+  "Differential diagnosis of prolonged fever in children"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-05",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,155 +1,428 @@
 {
  "medical": true,
- "title": "Klinefelter Syndrome",
- "subject": "Pathology",
- "summary": "Klinefelter syndrome is a sex‑chromosome disorder (47,XXY) causing primary testicular failure, tall stature, gynecomastia and infertility. Diagnosis relies on karyotype and hormone profile; management is lifelong hormone replacement and psychosocial support.",
+ "clinicalScope": "Klinefelter syndrome in males, including those in low‑resource East African settings",
+ "title": "Klinefelter Syndrome Overview",
+ "subject": "Biochemistry & genetics",
+ "summary": "Klinefelter syndrome is a genetic condition where a male has an extra X chromosome, leading to hormonal and reproductive problems. It is defined by the karyotype 47,XXY and manifests with tall stature, small testes, gynecomastia, and infertility.",
  "aka": [
-  "47,XXY",
-  "XXY syndrome",
-  "Male hypogonadism due to extra X chromosome"
+  "47,XXY syndrome",
+  "XXY male"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Usually de novo nondisjunction, not inherited"
+  },
+  {
+   "a": "Defect",
+   "b": "Extra X chromosome in phenotypic male"
+  },
+  {
+   "a": "Main risk",
+   "b": "Maternal age >35 years"
+  },
+  {
+   "a": "Care",
+   "b": "Hormone replacement, fertility counselling, psychosocial support"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A genetic condition in phenotypic males with one or more extra X chromosomes, most commonly 47,XXY, leading to primary hypogonadism.",
+   "h": "Definition and classification",
+   "p": "Klinefelter syndrome is a sex‑chromosome aneuploidy affecting males. It is classified by karyotype and mosaicism.",
    "b": [
-    "Karyotype showing ≥1 extra X chromosome",
-    "Elevated FSH and LH with low testosterone"
+    "47,XXY is the classic form, representing about 80 % of cases",
+    "Variants include 48,XXXY; 49,XXXXY; and mosaic 46,XY/47,XXY",
+    "All forms present with a phenotypic male and at least one extra X chromosome",
+    "Mosaicism may produce milder endocrine abnormalities",
+    "Classification guides prognosis and counseling, especially regarding fertility potential"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the number of extra X chromosomes and presence of mosaicism; more X chromosomes correlate with greater neurocognitive impact.",
+   "h": "Epidemiology",
+   "p": "Klinefelter syndrome occurs worldwide, with similar prevalence in East Africa. It is under‑diagnosed in low‑resource settings.",
    "b": [
-    "47,XXY – classic phenotype",
-    "48,XXXY / 49,XXXXY – more severe learning and physical findings",
-    "Mosaic 46,XY/47,XXY – milder phenotype"
+    "Incidence is approximately 1 in 500 live‑born males globally",
+    "In Kenya and neighboring countries, prevalence mirrors global rates but detection is <20 % of expected cases",
+    "Most patients are identified in adolescence or adulthood after infertility work‑up",
+    "No ethnic predilection; distribution is uniform across populations",
+    "Higher maternal age increases risk, a factor relevant as childbearing ages rise in urban Kenya"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Result of nondisjunction during meiosis I or II, usually maternal origin; risk rises with maternal age.",
+   "h": "Aetiology and risk factors",
+   "p": "The disorder results from meiotic nondisjunction, with several maternal and paternal contributors.",
    "b": [
-    "Maternal meiotic nondisjunction",
-    "Paternal nondisjunction (rare)",
-    "Post‑zygotic error → mosaicism"
+    "Nondisjunction during maternal meiosis I or II creates a gamete with two X chromosomes",
+    "Advanced maternal age (>35 years) raises nondisjunction probability",
+    "Paternal contribution is rare but possible through sperm aneuploidy",
+    "Environmental exposures have not been proven to increase risk",
+    "Family history is usually negative because most cases are sporadic"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Adolescents and adults present with tall stature, sparse facial/body hair, gynecomastia, small firm testes, infertility and often subtle learning difficulties.",
+   "h": "Pathogenesis: how it develops",
+   "p": "An extra X chromosome disrupts testicular development, hormone balance, and gene expression, producing the clinical picture.",
    "b": [
-    "Height > 2 SD above population mean",
-    "Gynecomastia in > 50 % of cases"
+    "Extra X leads to over‑expression of genes that escape X‑inactivation, impairing Sertoli cell function",
+    "Reduced inhibin B and AMH cause small, firm testes and impaired spermatogenesis",
+    "Low testosterone triggers gynecomastia, reduced facial hair, and decreased muscle mass",
+    "Elevated LH and FSH reflect primary testicular failure, producing high gonadotropin levels on labs",
+    "Tall stature results from delayed epiphyseal closure due to relative estrogen excess"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Confirmatory testing combines chromosome analysis with endocrine studies; in low‑resource settings, clinical clues guide referral for karyotype.",
+   "h": "Pathology and organ changes",
+   "p": "Klinefelter syndrome results from an extra X chromosome in a phenotypic male, most often 47,XXY. The extra chromosome alters testicular development and endocrine function.",
+   "b": [
+    "Testes are small, firm, and fibrotic; seminiferous tubules show hyalinisation and reduced germ cells.",
+    "Leydig cell hyperplasia may be present, leading to variable testosterone output.",
+    "The epididymis and vas deferens are often normal in length but may be atrophic.",
+    "Sertoli cells show decreased inhibin B production, contributing to impaired spermatogenesis.",
+    "Extra X chromosome may cause mild cortical brain changes, sometimes associated with learning difficulties."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients typically present in adolescence or early adulthood with tall stature, gynecomastia, and infertility. Endocrine and psychosocial issues are common.",
+   "b": [
+    "Height often exceeds the 97th percentile for age, with long limbs and narrow hips.",
+    "Gynecomastia occurs in up to 80 % of individuals, usually bilateral and painless.",
+    "Primary testicular failure leads to low sperm count or azoospermia, causing infertility.",
+    "Mild to moderate learning difficulties, especially in language and executive function, are frequent.",
+    "Increased risk of metabolic syndrome, type 2 diabetes, and osteoporosis in adulthood."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history should explore growth, puberty, fertility, and psychosocial concerns. Physical exam confirms characteristic stigmata and assesses endocrine status.",
+   "b": [
+    "History of delayed or incomplete puberty, with small testes and lack of facial hair growth.",
+    "Patient reports difficulty conceiving or never having fathered a child.",
+    "Family history may reveal other sex‑chromosome anomalies or infertility.",
+    "Examination shows tall stature, eunuchoid body habitus, and reduced muscle bulk.",
+    "Palpable, firm testes; often bilateral gynecomastia; sparse facial and body hair."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and cytogenetic tests confirm the diagnosis and evaluate hormonal deficits. Imaging assesses testicular size and bone health when needed.",
+   "b": [
+    "Karyotype (blood lymphocytes) – detects 47,XXY or mosaic variants; confirms diagnosis.",
+    "Serum testosterone – low or inappropriately normal for age indicates gonadal failure.",
+    "LH and FSH – elevated levels reflect primary testicular failure.",
+    "Inhibin B – low levels correlate with impaired spermatogenesis.",
+    "Bone mineral density (DXA) – reduced scores suggest osteoporosis risk; treat accordingly."
+   ],
    "t": [
     {
-     "a": "Karyotype (blood lymphocytes)",
-     "b": "Confirms extra X chromosome; definitive diagnosis"
+     "a": "Karyotype",
+     "b": "Answers chromosomal composition; 47,XXY confirms Klinefelter syndrome."
     },
     {
-     "a": "Serum testosterone, LH, FSH",
-     "b": "Low testosterone with high LH/FSH indicates primary testicular failure"
+     "a": "Serum testosterone",
+     "b": "Answers gonadal androgen output; low or normal‑low confirms hypogonadism."
     },
     {
-     "a": "Bone age X‑ray (if growth delay suspected)",
-     "b": "Assesses skeletal maturation; may be advanced"
+     "a": "LH and FSH",
+     "b": "Answers pituitary response; elevated values indicate primary testicular failure."
     },
     {
-     "a": "Thyroid function tests",
-     "b": "Screen for autoimmune thyroid disease, common comorbidity"
+     "a": "Inhibin B",
+     "b": "Answers Sertoli cell function; low levels support impaired spermatogenesis."
+    },
+    {
+     "a": "DXA scan",
+     "b": "Answers bone health; Z‑score −2.0 or lower indicates osteoporosis risk."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Untreated hypogonadism predisposes to osteoporosis, metabolic syndrome, and psychosocial distress; increased risk of breast cancer and germ cell tumors.",
+   "h": "Differential diagnosis",
+   "p": "Klinefelter syndrome (47,XXY) presents with tall stature, small testes, gynecomastia and infertility. Consider other causes of male hypogonadism and tall stature.",
    "b": [
-    "Fracture from low bone density",
-    "Weight gain, insulin resistance",
-    "Breast mass or testicular tumor"
+    "Primary testicular failure (e.g., mumps orchitis) – normal LH, low testosterone, no extra X chromosome",
+    "Turner mosaicism (45,X/46,XY) – female phenotype, streak gonads, distinct karyotype",
+    "Congenital adrenal hyperplasia – virilized genitalia, electrolyte abnormalities, 21‑hydroxylase deficiency",
+    "Growth hormone excess – acromegaly, enlarged hands/feet, elevated IGF‑1",
+    "Marfan syndrome – arachnodactyly, aortic root dilation, normal sex chromosomes"
+   ],
+   "t": [
+    {
+     "a": "Karyotype analysis",
+     "b": "Confirms presence of an extra X chromosome; 47,XXY confirms diagnosis"
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Replace deficient testosterone, address fertility, monitor comorbidities and provide psychosocial support.",
+   "h": "Severity and staging",
+   "p": "Severity is graded by endocrine function, psychosocial impact and presence of complications such as osteoporosis or metabolic syndrome.",
    "b": [
-    "Testosterone replacement (IM or transdermal) – restores secondary sexual characteristics, improves bone density and mood",
-    "Avoid high‑dose estrogen – worsens gynecomastia and metabolic profile",
-    "Fertility counseling – consider sperm retrieval with ICSI if desired",
-    "Screen thyroid antibodies annually; treat hypothyroidism if present",
-    "Vaccinate against hepatitis B and HPV – higher cancer risk"
+    "Mild: Normal testosterone with occasional gynecomastia, no fertility desire, no comorbidities",
+    "Moderate: Low testosterone requiring replacement, reduced testicular volume, mild osteoporosis, early metabolic changes",
+    "Severe: Persistent hypogonadism despite therapy, infertility, severe osteoporosis, type 2 diabetes or cardiovascular disease"
+   ],
+   "t": [
+    {
+     "a": "Bone mineral density (DEXA)",
+     "b": "T‑score ‑2.5 or lower indicates severe osteopenia/osteoporosis, guiding intensity of hormone therapy"
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular endocrine review, bone health monitoring and psychosocial assessment are essential throughout life.",
+   "h": "Management, step by step",
+   "p": "Goal is to restore androgen levels, support fertility when desired and monitor for associated autoimmune disease.",
    "b": [
-    "Testosterone level check every 6‑12 months",
-    "DEXA scan every 2‑3 years after age 30",
-    "Annual mental health screening"
+    "Confirm diagnosis with karyotype; counsel patient and family about lifelong nature",
+    "Initiate testosterone replacement (intramuscular or transdermal) to achieve adult male levels",
+    "Monitor growth, hemoglobin, lipid profile and blood pressure every 6 months",
+    "Screen for autoimmune thyroid disease annually with TSH; treat hypothyroidism if detected",
+    "Offer fertility counseling; consider sperm retrieval with assisted reproductive techniques if desired"
+   ],
+   "t": [
+    {
+     "a": "Serum testosterone",
+     "b": "Target adult male range 300–1000 ng/dL; guides adequacy of replacement"
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions sharing tall stature or gynecomastia may be misidentified.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Testosterone replacement restores secondary sexual characteristics and bone density; monitoring prevents excess and adverse effects.",
    "b": [
-    "Marfan syndrome – tall but normal gonads",
-    "Primary hypogonadism from Kallmann syndrome – absent puberty, anosmia",
-    "Turner syndrome – female phenotype, 45,X"
+    "Mechanism: binds androgen receptor, promotes transcription of male‑specific genes, suppresses LH/FSH",
+    "Absorption: transdermal gel absorbed through skin; intramuscular ester hydrolyzed to active testosterone",
+    "Metabolism: hepatic 5α‑reduction and aromatization to estradiol; renal excretion of metabolites",
+    "Adverse effects: erythrocytosis, acne, sleep apnea worsening, hepatic enzyme elevation, possible prostate enlargement",
+    "Contraindications: prostate cancer, severe untreated sleep apnea, uncontrolled heart failure",
+    "Interactions: anticoagulants (increase INR), glucocorticoids (enhance fluid retention), CYP3A4 inhibitors may raise levels",
+    "Monitoring: hemoglobin/hematocrit, PSA annually, lipid profile, liver enzymes, blood pressure"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain labs may appear normal early in disease.",
+   "h": "Complications and red flags",
+   "p": "Patients with Klinefelter syndrome are prone to endocrine, metabolic and oncologic problems that require early detection. Recognising these red flags guides timely referral.",
    "b": [
-    "Serum testosterone can be within low‑normal range in early adolescence, masking hypogonadism",
-    "FSH/LH may be only mildly elevated before testicular failure is complete"
+    "Increased risk of type 2 diabetes mellitus; fasting glucose ≥126 mg/dL or HbA1c ≥6.5 % warrants endocrinology review.",
+    "Autoimmune thyroid disease (Hashimoto or Graves); elevated TSH >4.5 mIU/L or suppressed TSH with high free T4 signals need for thyroid replacement or antithyroid therapy.",
+    "Higher incidence of breast cancer; new breast mass or nipple discharge requires mammography and possible biopsy.",
+    "Testicular germ cell tumours present as painless testicular enlargement; ultrasound detection of hypoechoic mass mandates oncologic referral.",
+    "Osteoporosis risk rises after age 30; DXA T‑score ≤‑2.5 indicates need for calcium, vitamin D and bisphosphonate therapy."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management nuances differ for children, pregnant men, older adults and those with co‑existing organ disease or HIV. Tailor counselling and monitoring accordingly.",
+   "b": [
+    "Pre‑pubertal boys: monitor growth, offer testosterone when puberty fails to progress; avoid overtreatment that may impair final height.",
+    "Fertility counselling: discuss sperm extraction with assisted reproduction; success rates lower in mosaic karyotypes.",
+    "HIV‑positive men: screen for opportunistic infections and drug interactions before initiating testosterone therapy.",
+    "Chronic liver disease: adjust testosterone dose; monitor liver enzymes because oral formulations are hepatically metabolised.",
+    "Renal insufficiency: prefer transdermal testosterone; avoid intramuscular preparations that may accumulate."
+   ]
+  },
+  {
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Primary prevention focuses on early diagnosis and lifestyle measures; secondary prevention uses regular screening; tertiary care treats complications. Prognosis improves with multidisciplinary care.",
+   "b": [
+    "Newborn screening for 47,XXY not routine; clinical suspicion based on small testes, hypospadias, or family history prompts karyotype testing.",
+    "Annual metabolic panel and HbA1c detect diabetes early; lifestyle advice reduces cardiovascular risk.",
+    "Every 2‑3 years perform thyroid function tests; treat subclinical hypothyroidism if TSH >10 mIU/L or symptomatic.",
+    "Breast examination every 12 months after age 40; consider annual mammography if family history of breast cancer.",
+    "Bone mineral density assessment every 5 years after age 30;"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Acute testicular pain or swelling – rule out torsion or tumor",
-  "Sudden loss of breast tissue with weight loss – possible malignancy",
-  "Fracture after minimal trauma – evaluate for severe osteoporosis"
+  "Acute testicular pain suggesting torsion",
+  "Severe gynecomastia causing ulceration",
+  "Sudden onset of deep vein thrombosis"
  ],
  "faq": [
   {
-   "q": "Why do patients with Klinefelter syndrome have gynecomastia?",
-   "a": "The excess estrogen from aromatization of peripheral testosterone and relative estrogen excess stimulate breast tissue."
+   "q": "Why do men with Klinefelter syndrome have tall stature?",
+   "a": "Extra X chromosome leads to reduced growth‑plate closure, giving increased height."
   },
   {
-   "q": "Can a man with Klinefelter syndrome father children?",
-   "a": "Natural fertility is rare, but sperm can be retrieved surgically and used with assisted reproductive techniques."
+   "q": "What hormone replacement is first‑line for hypogonadism?",
+   "a": "Testosterone administered via intramuscular or transdermal route."
   },
   {
-   "q": "Is testosterone therapy mandatory for all patients?",
-   "a": "It is recommended for those with symptomatic hypogonadism; asymptomatic men may be monitored, but most benefit from replacement."
+   "q": "Which autoimmune disease is most common in Klinefelter patients?",
+   "a": "Autoimmune thyroid disease, especially Hashimoto thyroiditis."
   }
  ],
  "exam": [
-  "What bedside findings would prompt you to suspect Klinefelter syndrome in a 20‑year‑old male? — Small firm testes, tall stature, sparse facial hair, gynecomastia.",
-  "How does the hormonal profile differentiate primary from secondary hypogonadism? — Primary: high LH/FSH with low testosterone; secondary: low or normal LH/FSH with low testosterone.",
-  "A patient with known Klinefelter syndrome presents with a painless breast lump. What is your next step? — Order ultrasound and refer for surgical assessment; consider breast cancer risk.",
-  "Why is testosterone replacement preferred over estrogen in these patients? — Restores male secondary sex characteristics, improves bone density, and avoids estrogen‑driven breast cancer risk.",
-  "Which comorbidity should be screened annually in Klinefelter patients and why? — Autoimmune thyroid disease; prevalence is higher and untreated hypothyroidism worsens metabolic profile.",
-  "What are the long‑term complications of untreated hypogonadism in Klinefelter syndrome? — Osteoporosis, metabolic syndrome, reduced muscle mass, psychosocial issues, increased breast and germ‑cell tumor risk.",
-  "How would you counsel a teenager with Klinefelter syndrome about fertility? — Explain low natural fertility, discuss sperm retrieval options and assisted reproduction, and address psychosocial concerns."
+  "What cytogenetic finding confirms the diagnosis — 47,XXY karyotype on peripheral blood lymphocytes",
+  "How does the extra X chromosome affect gonadal function — Leads to primary testicular failure with low testosterone and high gonadotropins",
+  "Which physical sign distinguishes Klinefelter from other causes of infertility — Gynecomastia with small firm testes",
+  "Why is testosterone replacement indicated — Restores secondary sexual characteristics, improves bone density, and reduces fatigue",
+  "What monitoring is required after starting testosterone — Check hematocrit, lipid profile, and liver function every 6‑12 months",
+  "How does Klinefelter increase risk of breast cancer — Gynecomastia and estrogen excess promote malignant transformation",
+  "What counseling should be given regarding fertility — Offer sperm retrieval with assisted reproductive techniques",
+  "Why are aromatase inhibitors not first‑line therapy — They do not correct primary testicular failure and have limited evidence",
+  "What distinguishes Klinefelter from Turner syndrome — Male phenotype with XY background, not female",
+  "What is the recommended screening for thyroid disease — Annual TSH measurement, repeat if abnormal"
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old man presents with tall stature, small firm testes, gynecomastia and infertility. Karyotype shows 47,XXY. Which cellular mechanism most directly explains his hypogonadism?",
+   "o": [
+    "Increased aromatase activity converting testosterone to estradiol",
+    "Failure of meiotic sex chromosome pairing leading to germ cell apoptosis",
+    "Overexpression of SHOX gene causing skeletal overgrowth",
+    "Reduced luteinising hormone pulsatility due to pituitary insensitivity",
+    "Defective androgen receptor signaling"
+   ],
+   "a": 1,
+   "e": "The extra X chromosome causes meiotic pairing failure, triggering germ cell apoptosis and primary testicular failure. Aromatase increase explains gynecomastia but not primary hypogonadism. SHOX affects height only. LH pulsatility is secondary. Androgen receptor defects are X‑linked but not the primary mechanism in Klinefelter."
+  },
+  {
+   "q": "A 35‑year‑old male with known Klinefelter syndrome is screened for autoimmune thyroid disease. Which test result would confirm subclinical hypothyroidism?",
+   "o": [
+    "TSH 6.5 mIU/L, free T4 1.2 ng/dL",
+    "TSH 2.0 mIU/L, free T4 0.8 ng/dL",
+    "TSH 8.0 mIU/L, free T4 0.9 ng/dL",
+    "TSH 4.5 mIU/L, free T4 1.5 ng/dL",
+    "TSH 1.0 mIU/L, free T4 0.6 ng/dL"
+   ],
+   "a": 2,
+   "e": "Subclinical hypothyroidism is defined by TSH ≥ 4.5 mIU/L with normal free T4. Option 2 meets this. Option 0 has normal TSH. Option 1 has low‑normal TSH. Option 3 has normal TSH. Option 4 has low free T4, indicating overt hypothyroidism."
+  },
+  {
+   "q": "Which of the following laboratory patterns best distinguishes Klinefelter syndrome from primary testicular failure due to mumps orchitis?",
+   "o": [
+    "Low testosterone, high LH, high FSH",
+    "Low testosterone, low LH, high FSH",
+    "Low testosterone, high LH, low FSH",
+    "Normal testosterone, high LH, high FSH",
+    "Low testosterone, high LH, normal FSH"
+   ],
+   "a": 0,
+   "e": "Both conditions cause primary hypogonadism with low testosterone and elevated gonadotropins, but Klinefelter typically shows a proportionally higher FSH than LH due to Sertoli‑cell loss. Option 0 reflects the classic pattern. Other options mix gonadotropin levels incorrectly."
+  },
+  {
+   "q": "Which chromosomal abnormality is most commonly associated with an increased risk of autoimmune thyroid disease in males?",
+   "o": [
+    "47,XXY",
+    "45,X",
+    "47,XYY",
+    "46,XX/46,XY mosaicism",
+    "48,XXYY"
+   ],
+   "a": 0,
+   "e": "Klinefelter syndrome (47,XXY) is a recognized risk factor for autoimmune thyroid disease. Turner syndrome (45,X) affects females. The other karyotypes have no established association."
+  },
+  {
+   "q": "A 30‑year‑old man with Klinefelter syndrome has a fasting glucose of 112 mg/dL and HbA1c 6.2 %. Which statement is correct regarding his metabolic risk?",
+   "o": [
+    "He meets criteria for type 2 diabetes",
+    "He has impaired fasting glucose but not diabetes",
+    "He has normal glucose metabolism",
+    "He meets criteria for pre‑diabetes based on HbA1c",
+    "He requires immediate insulin therapy"
+   ],
+   "a": 3,
+   "e": "Pre‑diabetes is defined by HbA1c 5.7‑6.4 % or fasting glucose 100‑125 mg/dL. His values place him in the pre‑diabetes range. He does not meet diabetes criteria and does not need insulin."
+  },
+  {
+   "q": "A 28‑year‑old man with tall stature, gynecomastia and small firm testes is diagnosed with 47,XXY Klinefelter syndrome. Which therapy best improves his fertility potential?",
+   "o": [
+    "High‑dose testosterone replacement",
+    "Clomiphene citrate",
+    "Human chorionic gonadotropin alone",
+    "Intracytoplasmic sperm extraction with ICSI",
+    "Estrogen supplementation"
+   ],
+   "a": 3,
+   "e": "Intracytoplasmic sperm extraction with ICSI uses sperm retrieved directly from the testis and achieves pregnancy in many Klinefelter men. Testosterone suppresses gonadotropins, clomiphene and hCG are ineffective alone for spermatogenesis, and estrogen is not indicated."
+  },
+  {
+   "q": "A 42‑year‑old man with Klinefelter syndrome is screened for malignancy. Which cancer has the highest relative risk in this population?",
+   "o": [
+    "Prostate cancer",
+    "Breast cancer",
+    "Testicular germ cell tumor",
+    "Colon cancer",
+    "Lung cancer"
+   ],
+   "a": 1,
+   "e": "Klinefelter syndrome confers a markedly increased risk of breast cancer, up to 20‑fold higher than in typical men. Testicular germ cell tumors are not increased; prostate, colon and lung cancers have no specific elevation."
+  },
+  {
+   "q": "A 19‑year‑old male with mosaic 46,XY/47,XXY presents with mild gynecomastia and normal testosterone. Which counseling point is most accurate regarding his future?",
+   "o": [
+    "He will inevitably develop severe osteoporosis",
+    "He has a normal life expectancy",
+    "He will require lifelong testosterone regardless of symptoms",
+    "He is at high risk for severe intellectual disability",
+    "He should avoid all physical activity to protect bone health"
+   ],
+   "a": 1,
+   "e": "Individuals with Klinefelter syndrome have near‑normal life expectancy when comorbidities are managed. Osteoporosis risk exists but is not inevitable; testosterone is given only if symptomatic or low; severe intellectual disability is uncommon in mosaic forms; exercise is encouraged for bone health."
+  },
+  {
+   "q": "A 30‑year‑old man with Klinefelter syndrome and confirmed primary hypogonadism is evaluated for cardiovascular risk. Which laboratory finding is most predictive of increased risk?",
+   "o": [
+    "Low HDL cholesterol",
+    "Elevated fasting glucose",
+    "High LDL cholesterol",
+    "Elevated triglycerides",
+    "Increased C‑reactive protein"
+   ],
+   "a": 2,
+   "e": "High LDL cholesterol is a strong predictor of atherosclerotic disease and is commonly elevated in hypogonadal men, including those with Klinefelter syndrome. While low HDL and high triglycerides also contribute, LDL is the primary target in guidelines; fasting glucose and CRP are less specific."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common chromosomal karyotype causing Klinefelter syndrome and how does it arise?",
+   "marks": 5,
+   "answer": "The most common karyotype is 47,XXY. It results from nondisjunction during meiosis I or II, most often in the maternal gamete, producing a sperm or egg with an extra X chromosome that fertilises a normal gamete."
+  },
+  {
+   "q": "Name two endocrine disorders that are significantly more prevalent in individuals with Klinefelter syndrome.",
+   "marks": 5,
+   "answer": "Autoimmune hypothyroidism and type 1 diabetes mellitus occur more frequently in men with Klinefelter syndrome, reflecting the general association of sex‑chromosome aneuploidy with autoimmune disease."
+  },
+  {
+   "q": "Which laboratory finding best confirms the diagnosis of Klinefelter syndrome?",
+   "marks": 5,
+   "answer": "A karyotype showing 47,XXY or a mosaic pattern (e.g., 46,XY/47,XXY) on peripheral blood lymphocyte culture confirms the diagnosis."
+  },
+  {
+   "q": "List three clinical features that should raise suspicion of Klinefelter syndrome in a teenage male.",
+   "marks": 5,
+   "answer": "Tall stature, small firm testes, and gynecomastia are classic clues; additional clues include reduced facial hair, learning difficulties, and infertility in adulthood."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation, investigations and management of Klinefelter syndrome, including potential complications.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Klinefelter syndrome is caused by an extra X chromosome in a phenotypic male (47,XXY most common). Nondisjunction during meiosis I or II, usually maternal, leads to a sperm or oocyte with two X chromosomes. The additional X is largely inactivated, but genes escaping X‑inactivation cause gonadal dysgenesis and endocrine disturbance. **Clinical presentation (5 marks)** Typical features appear after puberty: tall height with long limbs, small firm testes, reduced testosterone, gynecomastia, sparse facial/body hair, and infertility. Learning difficulties, especially in language, and psychosocial issues are common. Some patients have mild facial dysmorphism or increased arm span. **Investigations (5 marks)** First‑line: serum testosterone (low), LH and FSH (elevated). Karyotype analysis on peripheral blood confirms 47,XXY or mosaic forms. Additional tests: bone age, pituitary profile, thyroid function, and screening for autoimmune thyroid disease. Scrotal ultrasound assesses testicular size; semen analysis evaluates spermatogenesis. **Management (5 marks)** Hormone replacement with testosterone (intramuscular or transdermal) started at puberty improves virilisation, bone density and psychosocial outcomes. Fertility can be pursued with assisted reproductive techniques (TESE‑ICSI) in selected adults. Educational support, speech therapy and psychological counselling address neurocognitive deficits. Regular monitoring for metabolic syndrome, osteoporosis, and autoimmune thyroid disease is essential. **Complications (optional, included in marks above)** Untreated hypogonadism predisposes to osteoporosis, sarcopenia, anemia, and increased cardiovascular risk. Autoimmune thyroid disease, type 1 diabetes, and breast cancer (rare) occur more often. Infertility remains a major concern; assisted reproduction offers limited success. Overall, early recognition, hormonal therapy, and multidisciplinary support improve quality of life and reduce long‑term morbidity."
+  }
  ],
  "related": [
-  "Turner syndrome",
-  "Marfan syndrome",
-  "Primary hypogonadism",
+  "Hypogonadism",
   "Autoimmune thyroid disease",
-  "Germ cell tumors",
-  "Osteoporosis"
+  "Male infertility",
+  "Gynecomastia",
+  "Testicular cancer risk",
+  "Sperm retrieval techniques",
+  "Bone health in hypogonadism",
+  "Genetic counseling"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-05",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

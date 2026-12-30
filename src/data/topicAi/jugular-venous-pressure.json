@@ -1,161 +1,440 @@
 {
  "medical": true,
+ "clinicalScope": "Assessment of right atrial pressure via internal jugular venous pulsation in hypotensive or dyspnoeic patients",
  "title": "Jugular Venous Pressure",
  "subject": "Medicine",
- "summary": "JVP reflects right atrial pressure and helps differentiate cardiac from non‑cardiac causes of dyspnoea. It is assessed bedside and guides urgent management in low‑resource settings.",
+ "summary": "Plain language: Looking at the neck veins to estimate heart filling pressures. Technical: A bedside estimate of right atrial pressure used to differentiate cardiac from non-cardiac causes of dyspnoea and guide fluid management in hypotensive patients.",
  "aka": [
-  "Central Venous Pressure (CVP)",
-  "Jugular Venous Distension"
+  "Central venous pressure estimate"
+ ],
+ "glance": [
+  {
+   "a": "Clinical use",
+   "b": "Differentiates cardiac vs pulmonary causes of dyspnoea"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "JVP is the visible pulsation of the internal jugular vein, measured as the vertical distance from the sternal angle to the highest point of the jugular pulse, with the patient at 45° elevation.",
+   "h": "Definition and classification",
+   "p": "Jugular Venous Pressure (JVP) is a non-invasive bedside estimate of right atrial pressure derived from the internal jugular venous pulsation. It reflects the filling pressure of the right heart and helps differentiate cardiac from pulmonary causes of dyspnoea.",
    "b": [
-    "Normal JVP < 3–4 cm above sternal angle",
-    "Measured in cm H2O"
+    "Elevated JVP indicates increased right atrial pressure",
+    "JVP has four classical waves: 'a', 'c', 'x', and 'v'",
+    "Absent 'y' descent suggests constrictive pericarditis or cardiac tamponade",
+    "Elevated JVP with clear lungs suggests right heart failure rather than volume overload",
+    "JVP waveform helps differentiate constriction from restriction",
+    "Kussmaul's sign: JVP rises on inspiration, seen in constrictive pericarditis"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "JVP assessment is a fundamental clinical skill used globally, but its clinical significance varies by context. In East Africa, common causes of elevated JVP include untreated hypertension leading to heart failure and chronic lung disease.",
+   "b": [
+    "Elevated JVP common in heart failure patients presenting to hospital",
+    "In East Africa, hypertensive heart disease is a leading cause",
+    "Rheumatic heart disease contributes to elevated JVP in some regions",
+    "Tropical pulmonary hypertension can present with elevated JVP",
+    "JVP assessment useful in resource-limited settings without echocardiography"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Elevated JVP results from any condition that increases right atrial pressure or impedes right ventricular filling. Common aetiologies include structural heart disease, pulmonary pathology, and fluid overload.",
+   "b": [
+    "Left heart failure backs up pressure into the right heart",
+    "Pulmonary hypertension increases right ventricular afterload",
+    "Constrictive pericarditis restricts ventricular filling",
+    "Cardiac tamponade compresses the heart and raises pressure",
+    "Right ventricular infarction impairs filling and raises JVP",
+    "Fluid overload from renal failure or aggressive resuscitation"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Elevated JVP develops when right atrial pressure rises above normal, either due to increased resistance to outflow or impaired ventricular compliance. The waveform changes reflect the underlying pathophysiology.",
+   "b": [
+    "Increased afterload from pulmonary hypertension raises RV pressure",
+    "Pericardial disease restricts diastolic filling",
+    "Right ventricular dilation alters pressure dynamics",
+    "Tricuspid regurgitation produces prominent 'v' waves",
+    "Constrictive pericarditis loses 'y' descent due to trapped pressure",
+    "Fluid overload increases central venous reservoir pressure"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The jugular venous system returns deoxygenated blood from the head and neck to the right atrium. Pathology affecting central venous pressure alters the waveform and height of the jugular venous pulsation, reflecting right atrial and pericardial constraints.",
+   "b": [
+    "Right atrial dilation from volume overload or pulmonary hypertension thickens the venous wall",
+    "Pericardial effusion compresses the right atrium, obliterating the normal 'a' and 'v' waves",
+    "Tricuspid regurgitation produces a prominent 'v' wave during atrial contraction",
+    "Constrictive pericarditis creates a rigid pericardial shell limiting diastolic filling",
+    "Microscopically, venous walls show intimal thickening with fibrous scarring in chronic obstruction",
+    "Acute inflammation presents with endothelial swelling and luminal thrombus formation"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Jugular venous pressure elevation is a sign of raised right atrial pressure, best observed when the patient sits at 45 degrees with the head turned slightly left. The waveform contains 'a', 'x', 'c', 'v' components reflecting cardiac events.",
+   "b": [
+    "Elevated JVP measured > 3 cm above the sternal angle indicates right heart strain",
+    "Loss of 'x' descent suggests constrictive pericarditis or right ventricular failure",
+    "Prominent 'y' descent indicates rapid ventricular filling in restrictive cardiomyopathy",
+    "Abdominal distension may accompany hepatic congestion from elevated central pressure",
+    "Peripheral edema and ascites often coexist with chronic JVP elevation",
+    "Cyanosis may appear if elevated JVP is secondary to severe pulmonary disease"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history should explore cardiac symptoms, respiratory history, and exposure to risk factors like tuberculosis or rheumatic fever. Examination must include JVP assessment and assessment for fluid overload.",
+   "b": [
+    "Ask about orthopnoea, paroxysmal nocturnal dyspnoea, and prior cardiac interventions",
+    "Palpate the liver for size and tenderness suggesting hepatic congestion",
+    "Compare JVP in sitting and supine positions to assess forersistency",
+    "Listen for associated murmurs of tricuspid or pulmonary valve disease",
+    "Check for signs of volume overload: elevated JVP, hepatomegaly, peripheral edema",
+    "Examine neck veins with the patient at 45 degrees, noting waveform morphology"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations aim to identify the cause of JVP elevation and assess right heart function. Bedside assessment guides urgent management decisions.",
+   "b": [
+    "Electrocardiogram: shows right axis deviation, atrial fibrillation, or signs of pulmonary hypertension",
+    "Chest X-ray: cardiomegaly,erraced cardiac borders, or pleural effusions suggest cardiac cause",
+    "Echocardiography: gold standard to assess right ventricular function and valvular pathology",
+    "Blood tests: BNP elevated in heart failure; troponin if acute coronary syndrome suspected",
+    "Right heart catheterisation: directly measures pulmonary artery and wedge pressures",
+    "JVP waveform analysis: 'a' wave prominent in pulmonary stenosis; 'v' wave in tricuspid regurgitation"
    ],
    "t": [
     {
-     "a": "Visual inspection of jugular pulse",
-     "b": "Assesses right atrial pressure; a prominent x‑descent and absent y‑descent suggests tamponade or severe right heart failure"
+     "a": "JVP height",
+     "b": "Answers: Is right atrial pressure elevated? Normal < 3 cm above sternal angle; elevated in right heart failure"
+    },
+    {
+     "a": "BNP level",
+     "b": "Answers: Is there cardiac stretch? > 400 pg/mL supports heart failure diagnosis"
+    },
+    {
+     "a": "Echo RV systolic pressure",
+     "b": "Answers: Estimates pulmonary artery systolic pressure; > 35 mmHg suggests pulmonary hypertension"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Raised jugular venous pressure (JVP) indicates increased right atrial pressure, commonly from right heart strain or fluid overload. It helps differentiate cardiac from non-cardiac causes of dyspnoea in resource‑limited settings.",
+   "b": [
+    "Elevated JVP with clear lungs suggests right heart failure rather than pulmonary oedema",
+    "Paradoxical pulse (pulsus paradoxus) >10 mmHg points to cardiac tamponade or severe asthma",
+    "Elevated JVP without heart failure signs may indicate constrictive pericarditis",
+    "Large v‑wave in JVP indicates tricuspid regurgitation or pulmonary hypertension",
+    "Kussmaul sign (JVP rises on inspiration) suggests constrictive pericarditis or restrictive cardiomyopathy",
+    "Hepatojugular reflux indicates poor right ventricular compliance"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "JVP is staged by height: 0–3 cm = normal; 3–5 cm = mild elevation; 5–7 cm = moderate; >7 cm = severe, indicating significant right‑heart strain or fluid overload.",
+   "p": "JVP height correlates with right atrial pressure; normal is ≤3 cm above sternal angle. Persistent elevation signals haemodynamic compromise requiring urgent assessment.",
    "b": [
-    "Stage correlates with clinical severity and need for urgent intervention"
+    "Normal JVP ≤3 cm H2O measured at 45° head‑up position",
+    "Severe JVP >10 cm H2O indicates significant right atrial pressure elevation",
+    "Elevated JVP with hypotension suggests tamponade or massive pulmonary embolism",
+    "Chronic mild JVP elevation may reflect compensated cor pulmonale or chronic lung disease",
+    "Kussmaul sign indicates fixed right atrial pressure, poor prognostic sign",
+    "Rapid JVP rise with hypotension is an emergency sign"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East Africa, the top causes are:",
+   "h": "Management, step by step",
+   "p": "Initial assessment focuses on airway, breathing, and circulation. JVP guides fluid management: avoid bolus if JVP is elevated and lungs are wet.",
    "b": [
-    "Congestive heart failure (especially rheumatic mitral stenosis leading to pulmonary hypertension)",
-    "Cardiac tamponade (post‑trauma or pericarditis)",
-    "Right‑heart failure from pulmonary embolism or chronic lung disease",
-    "Severe dehydration with compensatory fluid shifts",
-    "Sickle cell crisis with splenic sequestration"
-   ],
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Shows cardiomegaly or pleural effusion; absence of lung infiltrates supports cardiac origin"
-    },
-    {
-     "a": "Echocardiography",
-     "b": "Detects pericardial effusion, ventricular function, and valvular disease; often unavailable, so clinical judgement is key"
-    }
+    "Position patient at 45° to visualise JVP accurately",
+    "Do not give fluid bolus if JVP is elevated and crackles are present",
+    "Treat underlying cause: diuretics for heart failure, antibiotics for infection",
+    "Urgent pericardiocentesis for cardiac tamponade with elevated JVP and hypotension",
+    "Refer for echocardiography to assess right ventricular function and pericardial effusion",
+    "Monitor JVP serially to guide fluid responsiveness and treatment response"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients with raised JVP often report dyspnoea, orthopnoea, or swelling of the neck veins. On examination, the jugular pulse is visible, often with a prominent x‑descent and blunted y‑descent.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs target the underlying cause of JVP elevation. Diuretics reduce preload; inotropes support failing right ventricle; specific agents treat infections or tamponade.",
    "b": [
-    "Muffled heart sounds may accompany tamponade"
+    "Furosemide: loop diuretic acting on Na-K-2Cl cotransporter; increases urinary output; monitor electrolytes and JVP",
+    "Spironolactone: aldosterone antagonist; retains potassium; useful in chronic heart failure with elevated JVP",
+    "Methylprednisolone: corticosteroid for constrictive pericarditis inflammation; taper slowly after JVP normalises",
+    "Broadspectrum antibiotics (e.g., ceftriaxone): for suspected infective pericarditis or endocarditis causing JVP rise",
+    "Aspirin: anti‑inflammatory for pericarditis; avoid if bleeding risk or active infection present",
+    "Monitor JVP, urine output, electrolytes, and renal function after starting any JVP‑targeting drug"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use bedside tools first; advanced tests are adjuncts.",
-   "t": [
-    {
-     "a": "Bedside ultrasound",
-     "b": "Quickly identifies pericardial effusion; useful when echo is unavailable"
-    },
-    {
-     "a": "ECG",
-     "b": "Shows electrical alternans or low voltage in tamponade; arrhythmias in right‑heart strain"
-    },
-    {
-     "a": "Laboratory tests",
-     "b": "CBC for anemia or infection; CRP/ESR for pericarditis; HIV, hepatitis B serology for endemic infections"
-    }
+   "h": "Complications and red flags",
+   "p": "Elevated jugular venous pressure (JVP) indicates right heart strain or fluid overload. In hypotensive patients, giving fluids risks pulmonary oedema. Muffled heart sounds with hypotension and raised JVP signal cardiac tamponade after trauma. Severe elevation with confusion suggests acute cor pulmonale. Rapidly rising JVP with clear lungs warrants urgent exclusion of tension physiology.",
+   "b": [
+    "Elevated JVP with hypotension risks cardiac tamponade or tension physiology",
+    "Giving fluid bolus to hypotensive patient with raised JVP and crackles causes pulmonary oedema",
+    "Beck's triad (hypotension, muffled heart sounds, raised JVP) indicates cardiac tamponade",
+    "Severe JVP elevation with confusion may indicate acute cor pulmonale",
+    "Rapidly rising JVP in clear-lung patient requires exclusion of tension physiology",
+    "Persistent elevation despite diuresis suggests constrictive pericarditis"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Raised JVP with hypotension, muffled heart sounds, and tachycardia is Beck’s triad for cardiac tamponade—an emergency.",
+   "h": "Special groups",
+   "p": "JVP interpretation varies with physiological state and organ disease. Pregnancy increases venous return; newborns have non-palpable JVP. Elderly have stiffer veins; kidney disease causes fluid overload. Liver disease lowers plasma oncotic pressure. HIV patients may have opportunistic cardiac involvement.",
    "b": [
-    "Pulmonary embolism can present with sudden JVP rise and chest pain"
+    "Pregnancy physiologically raises JVP due to increased venous return",
+    "Newborns normally have non-palpable or invisible JVP",
+    "Elderly patients have stiffened venous walls making JVP harder to assess",
+    "Renal failure causes fluid overload with disproportionate JVP elevation",
+    "Liver cirrhosis reduces plasma oncotic pressure contributing to venous engorgement",
+    "HIV patients require exclusion of Kaposi sarcoma or myocarditis"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then support haemodynamics.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "JVP trends guide heart failure management and fluid responsiveness. Primary prevention treats underlying cardiac and pulmonary disease. Secondary prevention uses diuretics and salt restriction. Tertiary prevention avoids fluid overload in chronic disease. Vaccination prevents pulmonary infections driving cor pulmonale.",
    "b": [
-    "If tamponade: urgent pericardiocentesis; avoid fluid bolus which worsens tamponade"
-   ],
-   "t": [
-    {
-     "a": "Diuretics (e.g., furosemide)",
-     "b": "Reduce preload in heart failure; avoid in hypovolaemia"
-    },
-    {
-     "a": "Inotropes (e.g., dobutamine)",
-     "b": "Improve right‑ventricular contractility; use cautiously in tachycardia"
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Monitor JVP serially to gauge response to therapy; educate patients on fluid restriction and adherence to cardiac medications.",
-   "b": [
-    "Regular follow‑up in cardiac clinic"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Jugular venous distension can be mistaken for carotid pulse or thyroid swelling.",
-   "b": [
-    "Carotid pulse is palpable but not visible as a wave; thyroid enlargement is firm and non‑pulsatile"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "In supine patients or with severe obesity, JVP may appear normal despite high right‑atrial pressure.",
-   "b": [
-    "Fluid overload may be masked by peripheral oedema alone"
+    "Primary prevention treats underlying heart and lung disease to prevent JVP rise",
+    "Secondary prevention combines diuretics and sodium restriction for fluid control",
+    "Tertiary prevention avoids aggressive fluid resuscitation in chronic cardiac failure",
+    "Vaccination against influenza and pneumococcus prevents cor pulmonale triggers",
+    "Regular JVP monitoring guides diuretic titration in heart failure",
+    "Prognosis depends on treating the underlying cause promptly"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Cardiac tamponade",
-  "Acute right‑heart failure",
-  "Severe pulmonary embolism"
+  "JVP elevated with hypotension and muffled heart sounds",
+  "JVP elevated with clear breath sounds and no leg swelling",
+  "JVP elevated after recent chest trauma or procedure"
  ],
  "faq": [
   {
-   "q": "Why is JVP measured at 45°?",
-   "a": "This angle aligns the jugular vein with the horizontal plane, allowing accurate vertical distance measurement."
+   "q": "What does a high JVP indicate?",
+   "a": "Right heart strain or fluid overload, common in heart failure or cor pulmonale."
   },
   {
-   "q": "Can I estimate JVP in a lying patient?",
-   "a": "No; the measurement is unreliable unless the patient is semi‑recumbent."
+   "q": "How is JVP assessed in a supine patient?",
+   "a": "Position patient at 45 degrees; measure vertical height from sternal angle to pulsation."
   },
   {
-   "q": "What if I cannot see the jugular pulse?",
-   "a": "Check the external jugular or use ultrasound; absence of a visible pulse may indicate low preload or severe hypotension."
+   "q": "Why is a fluid bolus dangerous in hypotensive patient with high JVP?",
+   "a": "May precipitate pulmonary oedema or cardiac failure."
   }
  ],
  "exam": [
-  "A 35‑year‑old man with sudden chest pain and dyspnoea has a raised JVP, muffled heart sounds, and hypotension — what is the most urgent intervention? — Immediate pericardiocentesis to relieve tamponade.",
-  "In a patient with chronic heart failure, JVP rises to 6 cm. What bedside test would confirm fluid overload if an echocardiogram is unavailable? — Bedside ultrasound to detect pleural effusion and assess ventricular size.",
-  "A patient presents with raised JVP and tachycardia but clear lungs. Which diagnosis is most likely? — Right‑heart failure secondary to pulmonary hypertension or pulmonary embolism.",
-  "You observe a prominent x‑descent and absent y‑descent in the jugular pulse. What does this indicate? — Early ventricular filling is obstructed, suggestive of tamponade or severe right‑heart failure.",
-  "When measuring JVP, why should you avoid a fluid bolus in a hypotensive patient with raised JVP? — It can worsen tamponade by increasing intrapericardial pressure.",
-  "A patient with HIV presents with fever, night sweats, and raised JVP. What infection should you consider? — Tuberculous pericarditis."
+  "What does elevated JVP indicate — key points of a good answer",
+  "How to correctly measure JVP — key points of a good answer",
+  "What Beck's triad signifies — key points of a good answer",
+  "Why is fluid bolus avoided in hypotensive patient with high JVP — key points of a good answer",
+  "Differentiate cardiac from non-cardiac cause of dyspnoea using JVP — key points of a good answer",
+  "Signs of raised JVP on examination — key points of a good answer",
+  "Pathophysiology of absent y‑descent in JVP elevation — key points of a good answer",
+  "JVP assessment in a patient with chronic lung disease — key points of a good answer",
+  "Importance of JVP in guiding urgent management — key points of a good answer",
+  "Common pitfalls in JVP interpretation — key points of a good answer",
+  "Relation between JVP and right atrial pressure — key points of a good answer"
+ ],
+ "mcqs": [
+  {
+   "q": "A hypotensive patient with clear lungs and elevated JVP suggests which mechanism?",
+   "o": [
+    "Left ventricular failure",
+    "Right ventricular failure",
+    "Pulmonary embolism",
+    "Cardiac tamponade",
+    "Anaemia"
+   ],
+   "a": 1,
+   "e": "Elevated JVP with clear lungs indicates right-sided failure, not left ventricular failure which causes crackles. Pulmonary embolism typically shows clear lungs and elevated JVP but is less specific without hypoxia."
+  },
+  {
+   "q": "In a hypotensive patient with elevated JVP and bilateral crackles, what is the commonest wrong first step?",
+   "o": [
+    "Diuretic administration",
+    "Fluid bolus",
+    "Oxygen therapy",
+    "Vasopressors",
+    "Bedside echo"
+   ],
+   "a": 1,
+   "e": "The Fluid Overload Trap: giving a fluid bolus worsens pulmonary oedema. Diuretics or vasopressors are indicated depending on the cause."
+  },
+  {
+   "q": "Jugular venous pressure elevation with muffled heart sounds after chest trauma suggests which condition?",
+   "o": [
+    "Tension pneumothorax",
+    "Cardiac tamponade",
+    "Aortic rupture",
+    "Rib fracture",
+    "Pulmonary contusion"
+   ],
+   "a": 1,
+   "e": "Beck's triad (hypotension, raised JVP, muffled heart sounds) is classic for cardiac tamponade after penetrating trauma. Tension pneumothorax causes tracheal deviation and absent breath sounds."
+  },
+  {
+   "q": "A patient with chronic lung disease, raised JVP and peripheral oedema likely has which entity?",
+   "o": [
+    "Cor pulmonale",
+    "Left heart failure",
+    "Constrictive pericarditis",
+    "Atrial septal defect",
+    "Chronic kidney disease"
+   ],
+   "a": 0,
+   "e": "Chronic lung disease leads to pulmonary hypertension and right heart strain (cor pulmonale). Left heart failure typically causes crackles and elevated left-sided pressures."
+  },
+  {
+   "q": "Assessing JVP with the patient seated at 45 degrees, a prominent 'a' wave suggests which finding?",
+   "o": [
+    "Tricuspid stenosis",
+    "Right ventricular hypertrophy",
+    "Tricuspid regurgitation",
+    "Constrictive pericarditis",
+    "Atrial fibrillation"
+   ],
+   "a": 1,
+   "e": "A prominent 'a' wave indicates increased atrial contraction against a resistant ventricle, seen in right ventricular hypertrophy or pulmonary stenosis. Constrictive pericarditis typically shows prominent 'x' and 'y' descents."
+  },
+  {
+   "q": "In a hypotensive patient with elevated JVP and clear lung fields, which investigation is most appropriate bedside?",
+   "o": [
+    "Chest X-ray",
+    "Bedside echocardiogram",
+    "CT pulmonary angiography",
+    "Cardiac catheterization",
+    "Full blood count"
+   ],
+   "a": 1,
+   "e": "Bedside echo rapidly assesses cardiac function, pericial effusion and right ventricular size. It guides immediate management in undifferentiated hypotension with elevated JVP."
+  },
+  {
+   "q": "A hypotensive patient with elevated JVP and bilateral coarse crackles. What is the commonest wrong first step?",
+   "o": [
+    "Administer a fluid bolus",
+    "Give a diuretic",
+    "Perform pericardiocentesis",
+    "Start vasopressors",
+    "Order a chest X-ray"
+   ],
+   "a": 0,
+   "e": "Giving a fluid bolus worsens pulmonary oedema in fluid-overloaded patients; diuretics or vasopressors are indicated instead."
+  },
+  {
+   "q": "A trauma patient with hypotension, raised JVP and muffled heart sounds. What condition does this represent?",
+   "o": [
+    "Cardiac tamponade",
+    "Tension pneumothorax",
+    "Massive pulmonary embolism",
+    "Right ventricular infarction",
+    "Acute left heart failure"
+   ],
+   "a": 0,
+   "e": "Beck's triad (hypotension, raised JVP, muffled heart sounds) is classic for cardiac tamponade after penetrating chest trauma."
+  },
+  {
+   "q": "In which position should the patient sit to assess JVP?",
+   "o": [
+    "45 degrees",
+    "Supine",
+    "Trendelenburg",
+    "Left lateral decubitus",
+    "Fowler's 60 degrees"
+   ],
+   "a": 0,
+   "e": "The patient should sit at about 45 degrees with the head turned slightly to the left to optimally visualise internal jugular venous pulsation."
+  },
+  {
+   "q": "A patient with chronic lung disease has elevated JVP. What is the most likely underlying mechanism?",
+   "o": [
+    "Left heart failure",
+    "Cor pulmonale causing right heart strain",
+    "Constrictive pericarditis",
+    "Tricuspid regurgitation",
+    "Systemic hypertension"
+   ],
+   "a": 1,
+   "e": "Chronic lung disease leads to pulmonary hypertension and right heart strain (cor pulmonale), raising JVP; left heart failure typically causes crackles, not isolated JVP elevation."
+  },
+  {
+   "q": "A patient with suspected cardiac tamponade has a blood pressure of 80/50 mmHg and elevated JVP. What is the priority finding?",
+   "o": [
+    "Pulsus paradoxus >10 mmHg",
+    "Electrical alternans on ECG",
+    "Hypotension with clear lungs",
+    "Muffled heart sounds with raised JVP",
+    "Tachycardia with wide pulse pressure"
+   ],
+   "a": 3,
+   "e": "The combination of hypotension and raised JVP with muffled heart sounds confirms cardiac tamponade; pulsus paradoxus is not always present."
+  },
+  {
+   "q": "A hypotensive patient with raised JVP and clear lung fields. What is the most likely cause?",
+   "o": [
+    "Tension pneumothorax",
+    "Cardiac tamponade",
+    "Massive pulmonary embolism",
+    "Acute left heart failure",
+    "Septic shock"
+   ],
+   "a": 1,
+   "e": "Hypotension with raised JVP and clear lungs points to obstructive shock; cardiac tamponade classically presents with this triad after trauma or known pericardial disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the mechanism causing elevated jugular venous pressure in cardiac tamponade.",
+   "marks": 5,
+   "answer": "Pericardial fluid increases intrapericardial pressure, preventing right atrial filling and causing venous congestion. Early ventricular filling is impaired, resulting in absent or attenuated y‑descent on JVP tracing."
+  },
+  {
+   "q": "List three clinical features that distinguish cardiac tamponade from simple fluid overload in a hypotensive patient.",
+   "marks": 5,
+   "answer": "Muffled heart sounds, pulsus paradoxus, and electrical alternans on ECG are classic for tamponade; absent in simple fluid overload."
+  },
+  {
+   "q": "Explain why a fluid bolus is dangerous in a hypotensive patient with elevated JVP and basal crackles.",
+   "marks": 5,
+   "answer": "Giving fluid increases right‑atrial pressure further, worsening pulmonary oedema and potentially precipitating acute right‑heart failure in a volume‑overloaded state."
+  },
+  {
+   "q": "Describe the correct patient position and angle for assessing jugular venous pressure at the bedside.",
+   "marks": 5,
+   "answer": "Position the patient at 45 degrees with the head turned slightly to the left; assess the internal jugular vein pulsations from the right side of the neck."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the causes, mechanism, clinical features, investigations, management and complications of cardiac tamponade.",
+   "marks": 20,
+   "answer": "**Causes:** Penetrating chest trauma, iatrogenic (post‑cardiac surgery or central line insertion), ruptured aortic aneurysm, or severe infection (tuberculous pericarditis). In low‑resource settings, tuberculosis is a common aetiology. **Mechanism:** Pericardial fluid or blood accumulates, raising intrapericardial pressure and compressing the right atrium and ventricles. This limits diastolic filling, acutely raising right‑atrial pressure and reducing cardiac output. **Clinical features:** Hypotension, raised jugular venous pressure with absent y‑descent, muffled heart sounds (Beck’s triad), pulsus paradoxus, dyspnoea, and clear lung fields unless concomitant heart failure exists. Electrical alternans may be seen on ECG. **Investigations:** Bedside echocardiography showingersed pericardial effusion withersed right‑atrial collapse during diastole. ECG may show low voltage, electrical alternans, or sinus tachycardia. Chest X‑ray may show an enlarged cardiac silhouette. **Management:** Immediate pericardiocentesis under ultrasound guidance to evacuate fluid and relieve tamponade. Administer IV fluids cautiously only if hypotension persists after drainage. In resource‑limited settings, early transfer to a centre with echocardiography and surgical backup is essential. **Complications:** If untreated, progressive hemodynamic collapse, multi‑organ failure, and death. Recurrence of effusion if the underlying cause (e.g., tuberculosis) is not treated with a full anti‑TB regimen."
+  }
  ],
  "related": [
-  "Right‑Heart Failure",
-  "Cardiac Tamponade",
-  "Pulmonary Embolism",
-  "Congestive Heart Failure"
+  "Heart failure",
+  "Cor pulmonale",
+  "Cardiac tamponade",
+  "Constrictive pericarditis",
+  "Right heart failure",
+  "Fluid overload",
+  "Dyspnoea assessment",
+  "Bedside echocardiography"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-19",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

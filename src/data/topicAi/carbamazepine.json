@@ -1,152 +1,396 @@
 {
  "medical": true,
- "title": "Carbamazepine in Paediatric Practice",
- "subject": "Paediatrics",
- "summary": "Carbamazepine is a sodium‑channel blocker used as an anticonvulsant and mood stabiliser in children. Its efficacy, drug interactions and safety issues are crucial in low‑resource settings.",
+ "clinicalScope": "Carbamazepine use as an anticonvulsant and mood stabiliser in children and adolescents",
+ "title": "Carbamazepine in Paediatrics",
+ "subject": "Pharmacology",
+ "summary": "Carbamazepine is a sodium‑channel blocking drug used to treat seizures and bipolar disorder in children. It works by stabilising neuronal membranes and has important enzyme‑inducing properties that affect many other medicines.",
  "aka": [
   "Tegretol"
  ],
+ "glance": [
+  {
+   "a": "Class",
+   "b": "Sodium‑channel blocker anticonvulsant"
+  },
+  {
+   "a": "Indication",
+   "b": "Partial seizures, generalized tonic‑clonic seizures, acute mania in children"
+  },
+  {
+   "a": "Key risk",
+   "b": "Hyponatraemia, severe skin reactions, bone‑marrow suppression"
+  },
+  {
+   "a": "Interaction",
+   "b": "Strong inducer of CYP3A4, reduces oral contraceptives and many antiretrovirals"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Carbamazepine is an oral anticonvulsant that stabilises neuronal membranes by blocking the inactivated state of voltage‑gated sodium channels. In children it is indicated for focal seizures, generalized tonic‑clonic seizures when other agents fail, and for acute manic episodes in bipolar disorder.",
+   "h": "Drug class and classification",
+   "p": "Carbamazepine belongs to the iminostilbene family of anticonvulsants and is classified as a mood stabiliser in paediatrics.",
    "b": [
-    "Mechanism: use‑dependent sodium channel blockade",
-    "Therapeutic categories: anticonvulsant, mood stabiliser"
+    "It is a member of the dibenzazepine class, structurally related to tricyclic antidepressants",
+    "Classified as a second‑generation antiepileptic with sodium‑channel blocking activity",
+    "Listed under WHO essential medicines for children with epilepsy",
+    "Considered an alternative mood stabiliser when lithium is unsuitable",
+    "Indicated for focal onset seizures with or without secondary generalisation"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The drug itself is not staged, but adverse reactions are graded using the Common Terminology Criteria for Adverse Events (CTCAE). Grade 1–2 skin rash may be observed; Grade 3–4 (e.g., Stevens‑Johnson syndrome) requires immediate cessation.",
+   "h": "Prototypes and structure‑activity relationships",
+   "p": "The core dibenzazepine ring confers sodium‑channel affinity, and small substituents modify potency and metabolism.",
    "b": [
-    "Mild rash – monitor",
-    "Severe rash – stop drug, treat urgently"
+    "Carbamazepine is the prototype dibenzazepine; oxcarbazepine adds a keto group reducing enzyme induction",
+    "The 10,11‑double bond is essential for binding to the inactivated sodium channel state",
+    "Methyl groups at positions 5 and 10 increase lipophilicity and brain penetration",
+    "Removal of the 10,11‑double bond markedly reduces anticonvulsant activity",
+    "Structural analogues such as eslicarbazepine retain sodium‑channel blockade but have slower auto‑induction"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In paediatric patients the need for carbamazepine usually follows failure or contraindication of first‑line agents (phenobarbital, valproate). In low‑resource settings, co‑existing infections (HIV, TB) and herbal medicines increase the risk of drug interactions.",
+   "h": "Mechanism of action",
+   "p": "Carbamazepine stabilises neuronal membranes by preferentially binding to voltage‑gated sodium channels in their inactive state.",
    "b": [
-    "Refractory focal epilepsy",
-    "Acute mania in bipolar disorder",
-    "Sydenham chorea unresponsive to other therapy"
+    "Binding is use‑dependent, so rapidly firing neurons are more inhibited than normal cells",
+    "Reduced repetitive firing limits seizure propagation and dampens manic excitability",
+    "Secondary effects include modest inhibition of glutamate release",
+    "Induction of hepatic enzymes can lower plasma levels of co‑administered drugs",
+    "In rare cases, immune‑mediated hypersensitivity leads to Stevens‑Johnson syndrome"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Therapeutic response is seen as reduced seizure frequency or mood stabilisation within 1–2 weeks. Toxicity may present with dizziness, ataxia, hyponatraemia, or a maculopapular rash that can progress to Stevens‑Johnson syndrome.",
+   "h": "Pharmacokinetics",
+   "p": "Carbamazepine displays auto‑induction, variable oral absorption, and extensive hepatic metabolism, all of which influence paediatric dosing strategies.",
    "b": [
-    "Improved seizure control",
-    "Drowsiness, gait disturbance",
-    "Hyponatraemia – confusion, seizures"
+    "Oral bioavailability is 70‑80 % and is not significantly altered by food",
+    "Peak plasma concentrations occur 4‑8 hours after a single dose",
+    "Auto‑induction reduces steady‑state concentrations by 30‑50 % after 2‑3 weeks",
+    "Metabolised mainly by CYP3A4 to carbamazepine‑10,11‑epoxide, an active metabolite",
+    "Renal excretion accounts for 20‑30 % of unchanged drug and metabolites",
+    "Therapeutic drug monitoring targets 4‑12 µg/mL, guiding dose adjustments in children"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Baseline and follow‑up labs guide safe use and detect toxicity.",
-   "t": [
-    {
-     "a": "Serum sodium",
-     "b": "Detect carbamazepine‑induced hyponatraemia; low Na (<135 mmol/L) suggests SIADH and warrants dose review"
-    },
-    {
-     "a": "Liver function tests (ALT, AST, bilirubin)",
-     "b": "Identify hepatotoxicity; rising enzymes >3× ULN require drug interruption"
-    },
-    {
-     "a": "Full blood count",
-     "b": "Screen for agranulocytosis; neutrophils <1.5 ×10⁹/L demand urgent cessation"
-    },
-    {
-     "a": "Carbamazepine serum level (if available)",
-     "b": "Therapeutic range 4–12 µg/mL; unavailable → rely on clinical response and side‑effects"
-    }
+   "h": "Pharmacodynamics",
+   "p": "Carbamazepine blocks voltage-gated sodium channels in a use-dependent manner, reducing neuronal firing. This stabilises excitable membranes and underlies its anticonvulsant and mood-stabilising effects.",
+   "b": [
+    "Blocks voltage-gated sodium channels in a use-dependent manner",
+    "Reduces sustained neuronal firing and synaptic transmission",
+    "Stabilises excitable membranes to prevent seizure spread",
+    "Active metabolite (carbamazepine-10,11-epoxide) contributes to effects",
+    "Therapeutic effect requires steady-state plasma concentrations",
+    "Enzyme induction alters its own and other drugs' pharmacokinetics"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe cutaneous reactions and hyponatraemia are life‑threatening. In children with HIV or on rifampicin, enzyme induction can lower carbamazepine levels, risking breakthrough seizures.",
+   "h": "Indications and clinical selection",
+   "p": "Carbamazepine is a first-line option for focal seizures and trigeminal neuralgia. It is also used for bipolar disorder maintenance, particularly in regions where lithium access is limited.",
    "b": [
-    "Stevens‑Johnson syndrome or toxic epidermal necrolysis",
-    "Severe hyponatraemia (<125 mmol/L)",
-    "Uncontrolled seizures despite therapy"
+    "First-line for focal (partial) seizures and mixed seizure types",
+    "Effective for trigeminal neuralgia neuropathic pain",
+    "Alternative mood stabiliser for bipolar disorder maintenance",
+    "Preferred when lithium is contraindicated or poorly tolerated",
+    "Used in resource-limited settings as an affordable option",
+    "Not recommended for absence or myoclonic seizure types"
    ]
   },
   {
-   "h": "Management",
-   "p": "Start at low dose, titrate slowly, monitor labs, and avoid interacting drugs. Treat adverse events promptly.",
+   "h": "Contraindications and precautions",
+   "p": "Carbamazepine is contraindicated in patients with known hypersensitivity or a history of blood dyscrasias. Caution is required in patients with cardiac conduction defects or severe hepatic impairment.",
    "b": [
-    "Avoid concomitant strong enzyme inducers (rifampicin, phenobarbital) unless dose is adjusted",
-    "If rash appears, stop carbamazepine and switch to valproate or levetiracetam",
-    "Correct hyponatraemia with fluid restriction and, if severe, hypertonic saline"
+    "Contraindicated in hypersensitivity to carbamazepine or tricyclic antidepressants",
+    "Avoid in patients with a history of bone marrow suppression",
+    "Use cautiously with pre-existing cardiac conduction disease",
+    "Caution in severe hepatic impairment or active liver disease",
+    "Not recommended in patients with porphyria",
+    "Genetic testing for HLA-B*15:02 recommended in certain Asian populations"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Review every 4 weeks for the first 3 months, then every 3 months. Educate caregivers about early rash signs and the importance of adherence.",
+   "h": "Adverse effects and toxicity",
+   "p": "Common adverse effects include dizziness, ataxia, and visual disturbances. Serious toxicity encompasses hyponatraemia, bone marrow suppression, hepatotoxicity, and life-threatening cutaneous reactions such as Stevens-Johnson syndrome.",
    "b": [
-    "Clinical review + sodium, LFTs at each visit",
-    "Counselling on drug interactions (e.g., oral contraceptives, antiretrovirals)",
-    "Vaccination status – ensure no live vaccines within 2 weeks of dose changes"
+    "Common: dizziness, ataxia, diplopia, nausea, and vomiting",
+    "Serious: hyponatraemia due to SIADH-like mechanism",
+    "Serious: bone marrow suppression causing neutropenia or aplasia",
+    "Serious: hepatotoxicity ranging from mild transaminitis to failure",
+    "Serious: severe cutaneous adverse reactions (SJS/TEN)",
+    "Teratogenic: avoid in pregnancy; effective contraception essential"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Carbamazepine can be mistaken for other sodium‑channel blockers or mood stabilisers.",
+   "h": "Interactions",
+   "p": "Carbamazepine is an anticonvulsant and mood stabiliser used in children for epilepsy and bipolar disorder. It blocks voltage-gated sodium channels and induces hepatic enzymes, causing many drug interactions.",
    "b": [
-    "Phenytoin – also enzyme inducer but different seizure spectrum",
-    "Valproic acid – broad‑spectrum anticonvulsant, not a sodium‑channel blocker",
-    "Lamotrigine – similar rash risk but less enzyme induction"
+    "Induces CYP3A4, lowering plasma levels of antiretrovirals and oral contraceptives",
+    "Reduces efficacy of the combined oral contraceptive pill",
+    "Interacts with phenytoin, phenobarbital, and rifampicin",
+    "Increases risk of hyponatraemia when combined with diuretics or SSRIs",
+    "May prolong QT interval when used with other sodium channel blockers",
+    "Antacids and cimetidine can reduce absorption"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Serum levels may be falsely low in patients on rifampicin, leading clinicians to think the drug is ineffective.",
+   "h": "Monitoring and special populations",
+   "p": "Regular monitoring is required due to risk of serious skin reactions, blood disorders, and electrolyte imbalances. Special care is needed in children, adolescents, and those with cardiac conditions.",
    "b": [
-    "Low carbamazepine level with good seizure control – may be adequate for that patient",
-    "Normal sodium despite early hyponatraemia – repeat testing after 24 h"
+    "Monitor blood counts every 3 months for the first year",
+    "Check serum sodium within 1 month of starting or dose change",
+    "Watch for signs of SJS: fever, facial swelling, blistering",
+    "Assess cardiac conduction if using with other sodium channel blockers",
+    "Monitor liver enzymes if history of hepatic disease",
+    "Pregnancy risk: teratogenic; effective contraception essential"
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Enzyme induction by carbamazepine can reduce levels of co-administered drugs, potentially leading to treatment failure. Stewardship involves balancing efficacy with interaction risks.",
+   "b": [
+    "Enzyme induction may cause antiretroviral resistance if doses not adjusted",
+    "Pill failure risk requires additional barrier contraception",
+    "Avoid unnecessary long-term use in viral illnesses",
+    "Stewardship: use shortest effective duration for seizure control",
+    "Monitor for loss of seizure control suggesting enzyme induction",
+    "Educate on risk of stopping abruptly causing status epilepticus"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners frequently ask about carbamazepine's mechanism, interaction profile, and safety in special populations. Be prepared to interpret blood results and recognise rash emergencies.",
+   "b": [
+    "Block inactivated state of voltage-gated sodium channels",
+    "First-line for trigeminal neuralgia and bipolar type 1 maintenance",
+    "HLA-B*15:02 allele strongly predicts SJS risk in some Asian populations",
+    "Hyponatraemia is common; serum Na < 130 mmol/L requires action",
+    "Rash with fever = stop drug immediately; consider SJS",
+    "Lithium levels rise if carbamazepine induces renal clearance"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Stevens‑Johnson syndrome or toxic epidermal necrolysis",
-  "Severe hyponatraemia (<125 mmol/L) with seizures or altered consciousness",
-  "Agranulocytosis (neutrophils <1.5 ×10⁹/L)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is carbamazepine an alternative rather than first‑line in children?",
-   "a": "It has a higher risk of rash, hyponatraemia and many drug interactions, so safer agents are tried first."
+   "q": "Why does carbamazepine interact with the oral contraceptive pill?",
+   "a": "Enzyme induction lowers pill hormone levels, risking contraceptive failure."
   },
   {
-   "q": "Can carbamazepine be used with antiretroviral therapy?",
-   "a": "Yes, but dose may need reduction because protease inhibitors inhibit its metabolism, increasing levels."
+   "q": "What serious skin reaction must be excluded before starting carbamazepine?",
+   "a": "HLA-B*1502 allele testing is recommended in certain ancestries to reduce risk of Stevens-Johnson syndrome."
   },
   {
-   "q": "What should be done if a child develops a mild rash?",
-   "a": "Continue the drug with close monitoring; if the rash spreads or becomes painful, stop carbamazepine immediately."
+   "q": "Why is hyponatraemia a concern with carbamazepine?",
+   "a": "It causes SIADH; monitor sodium, especially in children and the elderly."
   }
  ],
  "exam": [
-  "What bedside clues would make you suspect carbamazepine‑induced hyponatraemia? — Look for confusion, lethargy, seizures, and low serum Na; check recent dose changes.",
-  "A child on carbamazepine presents with a maculopapular rash. How do you decide whether to stop the drug? — Assess rash extent, presence of mucosal involvement, and time since start; stop if severe or progressing.",
-  "How does rifampicin affect carbamazepine therapy in a TB‑co‑infected child? — Rifampicin induces hepatic enzymes, lowering carbamazepine levels; increase dose or switch to a non‑inducing anticonvulsant.",
-  "Explain why carbamazepine reduces oral contraceptive efficacy and how you would counsel a teenage girl. — It induces CYP3A4, increasing estrogen metabolism; advise backup contraception.",
-  "A child on carbamazepine develops low sodium. What is the pathophysiology and immediate management? — Drug‑induced SIADH causes water retention; restrict fluids and correct Na if <125 mmol/L.",
-  "Compare carbamazepine with valproic acid for acute mania in a low‑resource setting. — Carbamazepine is cheaper but interacts with many drugs; valproic acid has broader seizure coverage but is hepatotoxic and teratogenic.",
-  "What laboratory monitoring is essential when starting carbamazepine in a HIV‑positive child on efavirenz? — Baseline and periodic LFTs, sodium, CBC; watch for increased carbamazepine levels due to efavirenz inhibition.",
-  "Describe the steps you would take if a child on carbamazepine presents with fever, sore throat, and neutropenia. — Suspect agranulocytosis; stop drug, start broad‑spectrum antibiotics, arrange hematology review."
+  "What is the main mechanism of action of carbamazepine — blocks voltage-gated sodium channels in an use-dependent manner, stabilising neuronal membranes.",
+  "Name two serious adverse effects of carbamazepine — serious skin reactions including SJS and bone marrow suppression.",
+  "Why should carbamazepine be avoided or used with caution in patients with HIV on antiretrovirals — many drug interactions due to enzyme induction lowering antiretroviral levels.",
+  "What monitoring is required when starting carbamazepine — baseline and regular blood counts, liver function tests, and sodium levels.",
+  "Why is carbamazepine generally avoided in pregnancy — teratogenicity and risk of neural tube defects; valproate is also teratogenic but carbamazepine carries similar risks.",
+  "What HLA allele testing is considered before carbamazepine in certain populations — HLA-B*1502 to reduce risk of severe cutaneous adverse reactions.",
+  "How does carbamazepine interact with the oral contraceptive pill — enzyme induction reduces estrogen and progestogen levels, increasing risk of ovulation.",
+  "What are the common neurological adverse effects of carbamazepine — dizziness, diplopia, and ataxia due to its sodium-channel blocking action.",
+  "In which clinical conditions is carbamazepine a first-line or alternative treatment — alternative for acute mania and maintenance treatment of bipolar disorder.",
+  "What is the significance of the syndrome of inappropriate antidiuretic hormone with carbamazepine — can cause significant hyponatraemia, particularly in children.",
+  "Why should carbamazepine be used cautiously in patients with a history of seizures — it is an anticonvulsant but can lower seizure threshold if levels are subtherapeutic or in overdose."
+ ],
+ "mcqs": [
+  {
+   "q": "A 10-year-old boy with new-onset tonic-clonic seizures is started on carbamazepine. Which adverse effect requires immediate discontinuation?",
+   "o": [
+    "Dizziness and somnolence",
+    "Hyponatraemia",
+    "Stevens-Johnson syndrome",
+    "Diplopia",
+    "Ataxia"
+   ],
+   "a": 2,
+   "e": "Stevens-Johnson syndrome is a life-threatening mucocutaneous reaction requiring immediate stop. Hyponatraemia, dizziness and ataxia are common but not immediate discontinuation risks."
+  },
+  {
+   "q": "Which statement about carbamazepine's mechanism of action is correct?",
+   "o": [
+    "Enhances GABA-A activity",
+    "Blocks voltage-gated sodium channels",
+    "Inhibits T-type calcium channels",
+    "Agonizes benzodiazepine receptors",
+    "Modulates glutamate NMDA receptors"
+   ],
+   "a": 1,
+   "e": "Carbamazepine blocks voltage-gated sodium channels in their inactivated state. The other options describe mechanisms of other anticonvulsants or CNS drugs."
+  },
+  {
+   "q": "A 9-year-old girl on carbamazepine presents with headache, nausea and confusion. Serum sodium is 124 mmol/L. What is the most likely cause?",
+   "o": [
+    "Enzyme induction",
+    "Hyponatraemia due to SIADH",
+    "Bone marrow suppression",
+    "Hepatotoxicity",
+    "Drug interaction with antibiotics"
+   ],
+   "a": 1,
+   "e": "Carbamazepine can cause SIADH leading to hyponatraemia. The other options do not match the typical drug-induced mechanism."
+  },
+  {
+   "q": "A HIV-positive adolescent on carbamazepine and efavirenz develops treatment failure. What is the most likely pharmacologic reason?",
+   "o": [
+    "Carbamazepine induces CYP3A4 lowering efavirenz levels",
+    "Efavirenz induces carbamazepine metabolism",
+    "Both drugs compete for plasma protein binding",
+    "Carbamazepine inhibits efavirenz glucuronidation",
+    "Efavirenz causes carbamazepine resistance"
+   ],
+   "a": 0,
+   "e": "Carbamazepine is a potent enzyme inducer of CYP3A4, which significantly reduces efavirenz plasma concentrations. The other options misrepresent the interaction direction or mechanism."
+  },
+  {
+   "q": "Which clinical feature best distinguishes carbamazepine-induced hyponatraemia from other causes in children?",
+   "o": [
+    "Onset within days of starting drug",
+    "Associated with fluid overload",
+    "Severe headache with seizures",
+    "Presence of rash and fever",
+    "Resistance to fluid restriction"
+   ],
+   "a": 0,
+   "e": "Carbamazepine-induced hyponatraemia often presents early (days to weeks) due to SIADH. The other features suggest alternative diagnoses such as syndrome of inappropriate antidiuretic hormone or electrolyte disturbances."
+  },
+  {
+   "q": "A 7-year-old girl with bipolar disorder is started on carbamazepine. Which baseline investigation is essential before initiation?",
+   "o": [
+    "Serum lithium level",
+    "HLA-B*15:02 genetic testing",
+    "Liver function tests",
+    "Serum valproate level",
+    "Erythrocyte sedimentation rate"
+   ],
+   "a": 1,
+   "e": "HLA-B*15:02 testing is recommended before carbamazepine in certain ancestries due to risk of severe skin reactions. The other options are not standard baseline requirements for carbamazepine initiation."
+  },
+  {
+   "q": "A 12-year-old boy with newly diagnosed tonic-clonic seizures is started on carbamazepine. Which adverse effect requires the most urgent monitoring?",
+   "o": [
+    "Dizziness and somnolence",
+    "Hyponatraemia",
+    "Diplopia",
+    "Ataxia",
+    "Hepatotoxicity"
+   ],
+   "a": 1,
+   "e": "Hyponatraemia is the most common serious adverse effect and can be severe; dizziness, diplopia and ataxia are common but typically less urgent; hepatotoxicity is rare."
+  },
+  {
+   "q": "A 9-year-old girl with bipolar disorder is prescribed carbamazepine. Which statement about its use is correct?",
+   "o": [
+    "It is first-line for paediatric bipolar disorder",
+    "It blocks voltage-gated sodium channels",
+    "It has no drug interactions",
+    "It is safe in pregnancy",
+    "It lowers seizure threshold"
+   ],
+   "a": 1,
+   "e": "Carbamazepine blocks voltage-gated sodium channels; it is not first-line for bipolar disorder, has many interactions, is teratogenic and not recommended in pregnancy."
+  },
+  {
+   "q": "A 5-year-old girl with Sydenham chorea is being considered for carbamazepine. Which statement is true?",
+   "o": [
+    "It is a first-line treatment",
+    "It blocks sodium channels",
+    "It worsens chorea",
+    "It is contraindicated in chorea",
+    "It causes hyperkinesia"
+   ],
+   "a": 1,
+   "e": "Carbamazepine blocks voltage-gated sodium channels and can be used to control Sydenham chorea; it is not first-line but an option for severe cases."
+  },
+  {
+   "q": "A 14-year-old girl with newly diagnosed epilepsy is started on carbamazepine. She is also on combined oral contraceptive pills. What is the most important counselling point?",
+   "o": [
+    "Avoid grapefruit juice",
+    "Use additional contraception",
+    "Take with food only",
+    "Monitor liver enzymes weekly",
+    "Stop if rash occurs"
+   ],
+   "a": 1,
+   "e": "Carbamazepine induces hepatic enzymes and accelerates metabolism of oestrogen and progestogen, so the pill may fail; additional contraception is essential."
+  },
+  {
+   "q": "A 3-year-old child with suspected epilepsy is being evaluated for carbamazepine. Which HLA testing consideration is relevant?",
+   "o": [
+    "HLA-B*1502 testing before start",
+    "HLA-B*5701 testing before start",
+    "No HLA testing needed",
+    "HLA-A*3101 testing mandatory",
+    "HLA-DR testing for efficacy"
+   ],
+   "a": 0,
+   "e": "Ancestry-related HLA-B*1502 testing is recommended before starting carbamazepine in certain populations to reduce risk of serious skin reactions such as SJS/TEN."
+  },
+  {
+   "q": "A 10-year-old boy with epilepsy has been on carbamazepine for six months. He presents with nausea, lethargy and a recent seizure. What is the most likely cause?",
+   "o": [
+    "Carbamazepine toxicity from missed doses",
+    "Hyponatraemia",
+    "Vitamin D deficiency",
+    "Drug interaction with antacids",
+    "Hepatotoxicity"
+   ],
+   "a": 1,
+   "e": "Carbamazepine causes hyponatraemia, often asymptomatic but can present with nausea, lethargy and seizures; checking sodium is the priority."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four adverse effects of carbamazepine relevant in a paediatric setting.",
+   "marks": 5,
+   "answer": "Dizziness, diplopia, ataxia, and hyponatraemia are common. Bone marrow suppression, hepatotoxicity, and serious skin reactions including SJS are rare but serious."
+  },
+  {
+   "q": "Explain why carbamazepine is not a first-line choice for epilepsy in low-resource settings.",
+   "marks": 5,
+   "answer": "Carbamazepine is an enzyme inducer that accelerates the metabolism of many drugs, including antiretrovirals and oral contraceptives, reducing their efficacy. It also has significant drug-drug interactions."
+  },
+  {
+   "q": "Describe the mechanism of action of carbamazepine regarding sodium channels.",
+   "marks": 5,
+   "answer": "Carbamazepine blocks voltage-gated sodium channels by binding to the inactivated state in a use-dependent manner, reducing neuronal firing."
+  },
+  {
+   "q": "Identify two enzyme-inducing anticonvulsants that interact with the oral contraceptive pill.",
+   "marks": 5,
+   "answer": "Carbamazepine and phenytoin are enzyme inducers that lower plasma oestrogen and progestogen levels, increasing the risk of pill failure."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the use of carbamazepine in children, covering its pharmacological class, mechanisms, clinical indications, monitoring requirements, and potential complications.",
+   "marks": 20,
+   "answer": "**Pharmacology and Mechanism** Carbamazepine is a sodium-channel blocker that stabilises neuronal membranes by binding to inactivated voltage-gated sodium channels in a use-dependent manner. It is structurally related to tricyclic antidepressants but functions as an anticonvulsant and mood stabiliser. **Clinical Indications** It is used as an alternative agent in acute mania and for maintenance treatment of bipolar disorder. In epilepsy, it is effective for focal seizures and mixed seizure types, though it is not usually first-line due to interaction potential. It is also used in the management of Sydenham chorea when other agents are unsuitable. **Monitoring and Safety** Baseline and regular blood counts are required due to the risk of bone marrow suppression. Serum sodium must be monitored because hyponatraemia is common and can be severe. Hepatic function should be watched for cholestasis or hepatotoxicity. Skin surveillance is essential to detect early signs of serious cutaneous adverse reactions such as Stevens-Johnson syndrome. **Complications and Interactions** Enzyme induction is the major clinical problem. Carbamazepine induces hepatic CYP enzymes, accelerating the metabolism of co-administered drugs. This includes antiretroviral agents, rendering them less effective, and combined oral contraceptives, increasing the risk of unplanned pregnancy. Ancestry-related HLA-B*15:02 testing is recommended before initiation in certain populations to reduce the risk of severe skin reactions."
+  }
  ],
  "related": [
-  "Phenobarbital",
-  "Valproic acid",
-  "Lamotrigine",
-  "Stevens‑Johnson syndrome",
-  "Hyponatraemia",
-  "Drug‑induced liver injury"
+  "Bipolar disorder in children",
+  "Epilepsy management",
+  "Antiepileptic drug interactions",
+  "Skin adverse drug reactions",
+  "Hyponatraemia assessment",
+  "Lithium therapy",
+  "Valproate use in pregnancy",
+  "Mood stabiliser comparison"
  ],
- "kind": "disease",
+ "kind": "pharmacology",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-02",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,159 +1,396 @@
 {
  "medical": true,
- "title": "Inhaled Corticosteroids in Asthma",
- "subject": "Medicine",
- "summary": "Inhaled corticosteroids (ICS) are the cornerstone of controller therapy for asthma, reducing airway inflammation and exacerbations. In low‑resource settings, selection depends on availability, cost, and local comorbidities. Clinicians must assess inhaler technique, adherence, and monitor for side effects.",
+ "clinicalScope": "Inhaled corticosteroids for chronic asthma management in children and adults in low‑resource hospitals",
+ "title": "Inhaled Corticosteroids Overview",
+ "subject": "Pharmacology",
+ "summary": "Inhaled corticosteroids are medicines you breathe in to calm inflamed airways and prevent asthma attacks. They act locally on airway cells to suppress inflammatory pathways, reducing symptoms and exacerbations in asthma patients.",
  "aka": [
-  "Inhaled Steroids"
+  "Inhaled glucocorticoids"
+ ],
+ "glance": [
+  {
+   "a": "Mechanism",
+   "b": "Suppresses cytokine transcription, decreasing eosinophilic inflammation in bronchial mucosa"
+  },
+  {
+   "a": "Indication",
+   "b": "Controller therapy for persistent asthma of any severity"
+  },
+  {
+   "a": "Benefit",
+   "b": "Reduces frequency of exacerbations and need for oral steroids"
+  },
+  {
+   "a": "Adverse",
+   "b": "Oral thrush, hoarse voice; mitigated by mouth rinsing"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "ICS are anti‑inflammatory agents delivered directly to the lungs. They are prescribed for persistent asthma when symptoms or exacerbations occur despite short‑acting bronchodilators.",
+   "h": "Drug class and classification",
+   "p": "Inhaled corticosteroids belong to the glucocorticoid class and are grouped by potency and particle size for airway deposition.",
    "b": [
-    "Reduce eosinophilic inflammation",
-    "Lower airway hyperresponsiveness",
-    "Decrease exacerbation frequency"
+    "Low‑potency agents are used for mild persistent asthma, while high‑potency agents are reserved for moderate‑to‑severe disease",
+    "Formulations include metered‑dose inhalers, dry‑powder inhalers, and nebulised solutions, each delivering drug to central and peripheral airways",
+    "Particle size <2 µm reaches small bronchi, improving control in severe asthma",
+    "Potency ranking is based on anti‑inflammatory equivalence to systemic cortisol",
+    "Choice in low‑resource settings depends on cost, availability, and ease of use"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Asthma severity is staged by symptom frequency, nighttime awakenings, rescue use, and lung function. The Global Initiative for Asthma (GINA) classifies into intermittent, mild persistent, moderate persistent, and severe persistent.",
+   "h": "Prototypes and structure‑activity relationships",
+   "p": "The prototype molecule is beclomethasone; structural modifications enhance receptor affinity and reduce systemic absorption.",
    "b": [
-    "Intermittent: symptoms <2 days/week",
-    "Mild: symptoms >2 days/week but <1/day",
-    "Moderate: daily symptoms",
-    "Severe: symptoms >1/day or uncontrolled"
+    "Adding a 17‑propionate ester increases lipophilicity, prolonging airway residence time",
+    "Fluorination at C‑9 improves glucocorticoid receptor binding and anti‑inflammatory potency",
+    "Removal of the 21‑hydroxyl group reduces systemic metabolism, limiting adrenal suppression",
+    "Increasing molecular weight favors deposition in larger airways, decreasing oropharyngeal exposure",
+    "These structural changes maintain anti‑inflammatory activity while limiting systemic side effects"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, common triggers include viral infections, indoor biomass smoke, dust, and parasitic infections. HIV and tuberculosis can worsen asthma control.",
+   "h": "Mechanism of action",
+   "p": "Inhaled corticosteroids bind intracellular glucocorticoid receptors, altering gene transcription to dampen airway inflammation.",
    "b": [
-    "Viral upper respiratory infections",
-    "Indoor cooking smoke",
-    "Dust and mold",
-    "Parasitic infections (e.g., schistosomiasis)",
-    "HIV/TB co‑infection"
+    "Complex formation with glucocorticoid response elements suppresses pro‑inflammatory cytokine genes such as IL‑5 and TNF‑α",
+    "Induction of annexin‑1 and IL‑10 promotes anti‑inflammatory pathways and eosinophil apoptosis",
+    "Reduced expression of adhesion molecules limits neutrophil and lymphocyte migration into airway mucosa",
+    "Decreased mucus gland hyperplasia improves airway calibre and reduces cough",
+    "Overall effect restores bronchial smooth‑muscle responsiveness to bronchodilators"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients with uncontrolled asthma present with wheeze, cough, chest tightness, and dyspnea, often worsening at night or early morning.",
+   "h": "Pharmacokinetics",
+   "p": "Absorption, distribution, metabolism and elimination of inhaled corticosteroids are shaped by pulmonary delivery and first‑pass hepatic clearance.",
    "b": [
-    "Wheeze, especially at night",
-    "Cough, dry or productive",
-    "Chest tightness",
-    "Shortness of breath"
+    "Approximately 10‑30 % of the emitted dose reaches the lower airway; the remainder deposits in the oropharynx",
+    "Systemic absorption occurs via pulmonary epithelium and gastrointestinal tract after swallowing, then undergoes hepatic CYP3A4 metabolism",
+    "Active metabolites retain glucocorticoid activity, influencing systemic exposure risk",
+    "Elimination half‑life ranges from 1 to 3 hours for most agents, supporting twice‑daily dosing",
+    "Renal excretion of metabolites is the primary route; renal impairment has minimal impact on dosing"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Spirometry is the gold standard but may be unavailable; peak flow monitoring and symptom diaries are useful alternatives.",
-   "t": [
-    {
-     "a": "Spirometry",
-     "b": "Measures FEV1 and FVC to assess airflow limitation; a reversible drop >12% after bronchodilator indicates asthma"
-    },
-    {
-     "a": "Peak flow meter",
-     "b": "Provides daily baseline; a >20% variation suggests poor control"
-    },
-    {
-     "a": "Blood eosinophils",
-     "b": "Elevated levels (>300/µL) predict better response to high‑dose ICS"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Rule out pneumonia or pneumothorax if acute exacerbation"
-    }
+   "h": "Pharmacodynamics",
+   "p": "Inhaled corticosteroids are anti-inflammatory medicines breathed into the lungs. They reduce airway swelling and mucus in asthma and selected chronic obstructive lung disease.",
+   "b": [
+    "Bind glucocorticoid receptors inside airway cells to switch off inflammatory genes.",
+    "Reduce cytokines, chemokines, and adhesion molecules that drive airway inflammation.",
+    "Decrease eosinophil and mast cell activity in the bronchial mucosa.",
+    "Lower bronchial hyperresponsiveness to triggers such as smoke, dust, and cold air.",
+    "Reduce airway oedema and mucus secretion over days to weeks.",
+    "Have minimal systemic effect when used at recommended inhaled doses."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "ICS can mask infection signs and cause oral thrush, hoarseness, and, rarely, adrenal suppression.",
+   "h": "Indications and clinical selection",
+   "p": "Inhaled corticosteroids are controller medicines for persistent asthma and selected chronic obstructive pulmonary disease. They prevent attacks rather than relieve sudden breathlessness.",
    "b": [
-    "Oral thrush – rinse mouth after inhalation",
-    "Hoarseness – use spacer",
-    "Adrenal suppression – avoid abrupt withdrawal in high doses"
+    "Regular treatment for asthma with daytime symptoms more than twice weekly or night symptoms.",
+    "Indicated after any asthma attack requiring oral steroids or emergency care.",
+    "Used in COPD with frequent exacerbations and raised blood eosinophils.",
+    "Not sufficient alone as rescue treatment during an acute asthma attack.",
+    "Preferred when symptoms persist despite reliever inhaler use alone.",
+    "Choice depends on local availability, cost, and device technique."
    ]
   },
   {
-   "h": "Management",
-   "p": "Start low‑dose beclometasone or budesonide; titrate based on control. Use spacer to improve delivery. Reassess after 2–3 months.",
+   "h": "Contraindications and precautions",
+   "p": "Do not use inhaled corticosteroids to treat an acute severe asthma attack. Use caution with active untreated tuberculosis or untreated fungal infection.",
    "b": [
-    "Use spacer with metered‑dose inhaler",
-    "Re‑evaluate technique and adherence"
-   ],
-   "t": [
-    {
-     "a": "Adherence check",
-     "b": "Ask patient to demonstrate inhaler use; correct technique reduces failure"
-    },
-    {
-     "a": "Symptom diary",
-     "b": "Tracks frequency of rescue use and nighttime symptoms; guides dose adjustment"
-    }
+    "Not a rescue medicine for acute bronchospasm or status asthmaticus.",
+    "Avoid with untreated active pulmonary tuberculosis until therapy starts.",
+    "Use caution in untreated systemic fungal disease.",
+    "Rinse mouth after each dose to reduce oral thrush and hoarseness.",
+    "Use spacer device with metered-dose inhalers to improve lung delivery.",
+    "Check inhaler technique at every visit, especially in children and older adults."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Educate on trigger avoidance, smoking cessation, and vaccination. Provide written asthma action plan.",
+   "h": "Adverse effects and toxicity",
+   "p": "Most side effects are local in the mouth and throat. Serious systemic effects are uncommon at standard inhaled doses.",
    "b": [
-    "Avoid biomass smoke",
-    "Use dust masks",
-    "Vaccinate against influenza and pneumococcus",
-    "Teach inhaler technique"
-   ],
-   "t": [
-    {
-     "a": "Asthma action plan",
-     "b": "Defines daily control level, rescue use, and when to seek urgent care"
-    }
+    "Oral candidiasis causing white patches and soreness in the mouth.",
+    "Hoarse voice or throat irritation from steroid deposition on the vocal cords.",
+    "Rare easy bruising with prolonged high-dose inhaled therapy.",
+    "Possible adrenal suppression only with very high long-term doses.",
+    "Possible reduced bone density with prolonged high-dose use.",
+    "Possible slight growth slowing in children needing high doses long term."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "COPD, viral bronchiolitis, and allergic rhinitis can mimic asthma but differ in age of onset, smoking history, and reversibility.",
+   "h": "Interactions",
+   "p": "Inhaled corticosteroids (ICS) may alter the effect of other inhaled drugs and systemic steroids. Recognise clinically important combinations.",
    "b": [
-    "COPD – older age, smoking history, irreversible airflow limitation",
-    "Bronchiolitis – infants, viral prodrome, diffuse crackles",
-    "Allergic rhinitis – nasal symptoms, no nocturnal wheeze"
+    "Concurrent oral corticosteroids increase systemic glucocorticoid load, raising infection risk and hyperglycaemia",
+    "Bronchodilators (β2‑agonists, anticholinergics) may cause throat irritation; spacing inhalations reduces local irritation",
+    "Rifampicin induces hepatic enzymes, reducing plasma levels of systemic steroids used after oral burst therapy",
+    "Azole antifungals inhibit CYP3A4, potentially increasing systemic absorption of high‑dose fluticasone, causing adrenal suppression",
+    "Live vaccines should be avoided if high‑dose ICS are used chronically because of possible systemic immunosuppression"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Spirometry may be normal in early asthma; peak flow can be affected by effort; eosinophil counts vary with infections.",
+   "h": "Monitoring and special populations",
+   "p": "Regular review ensures efficacy while limiting local and systemic adverse effects, especially in children and pregnant women.",
    "b": [
-    "Normal FEV1 in mild asthma",
-    "Peak flow variability due to patient effort",
-    "Eosinophils low during acute viral infection"
+    "Assess asthma control every 1–3 months using symptom frequency and reliever use; step down if well controlled",
+    "Check inhaler technique and mouth‑rinse habit at each visit to prevent oral candidiasis and dysphonia",
+    "In children under 5, monitor growth velocity; significant deceleration may require dose reduction",
+    "During pregnancy, continue ICS at the lowest effective dose; uncontrolled asthma poses greater fetal risk",
+    "Elderly patients with osteoporosis need bone density monitoring if high‑dose or long‑term ICS are required"
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "ICS resistance is rare; stewardship focuses on appropriate stepwise use and avoiding over‑reliance on short‑acting β2‑agonists.",
+   "b": [
+    "Confirm diagnosis of asthma before initiating long‑term ICS to avoid unnecessary exposure",
+    "Use the lowest effective dose; step‑down is recommended after ≥3 months of good control",
+    "Avoid prescribing SABA‑only regimens in adults; add ICS when ≥2 reliever uses per week",
+    "Educate patients on spacer use to improve lung deposition and reduce waste",
+    "Document adherence; poor technique is a common cause of perceived treatment failure"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect a structured history, focused examination, and targeted investigations to justify starting or adjusting an inhaled corticosteroid.",
+   "b": [
+    "Ask about frequency of wheeze, night symptoms, and reliever use; ≥2 nights/week suggests controller need",
+    "Perform auscultation; diffuse wheeze that improves with bronchodilator supports reversible airway obstruction",
+    "Measure peak expiratory flow or spirometry; ≥12 % improvement after bronchodilator confirms reversibility",
+    "Check inhaler technique; observe mouth‑rinse after use to anticipate local side effects",
+    "Review prior exacerbations requiring oral steroids or emergency visits; ≥2 in past year mandates controller"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe wheeze unresponsive to reliever, cyanosis, stridor, or inability to speak in full sentences"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why use a spacer with a metered‑dose inhaler?",
-   "a": "It reduces oropharyngeal deposition, lowers thrush risk, and improves lung delivery."
+   "q": "When is an inhaled corticosteroid indicated for asthma?",
+   "a": "When symptoms are persistent or there have been two or more exacerbations in the past year, or evidence of eosinophilic inflammation."
   },
   {
-   "q": "Can I stop the inhaler abruptly if I feel better?",
-   "a": "No; sudden withdrawal can precipitate adrenal crisis and loss of control."
+   "q": "What is the main purpose of rinsing the mouth after using an inhaled corticosteroid?",
+   "a": "To reduce the risk of oral candidiasis and hoarseness."
   },
   {
-   "q": "What if spirometry is not available?",
-   "a": "Use peak flow monitoring and symptom diaries to guide therapy."
+   "q": "Why should short‑acting β2‑agonist‑only therapy be avoided in adults?",
+   "a": "Because it does not treat underlying inflammation and increases risk of severe exacerbations."
   }
  ],
  "exam": [
-  "1. A 12‑year‑old boy with intermittent wheeze improves with albuterol. What is the next step? — Start low‑dose inhaled corticosteroid and assess inhaler technique. 2. A patient on high‑dose fluticasone develops hoarseness. What is the likely cause and management? — Oral thrush; advise mouth rinse and use spacer. 3. A child with asthma presents with fever and cough. How do you differentiate infection from exacerbation? — Look for sputum purulence, fever, and lack of bronchodil"
+  "What is the first‑line controller for persistent asthma — inhaled corticosteroid, dose adjusted to severity.",
+  "How does an inhaled corticosteroid reduce asthma exacerbations — by suppressing airway inflammation and eosinophil activity.",
+  "When would you add a long‑acting β2‑agonist to inhaled corticosteroid therapy — if control is not achieved with medium‑dose inhaled corticosteroid alone.",
+  "What inhaler technique step is essential for optimal drug delivery — proper coordination of actuation and inhalation, using a spacer if needed.",
+  "Why is oral candidiasis a common side effect of inhaled corticosteroids — local immunosuppression in the oropharynx; prevent by rinsing.",
+  "In a low‑resource hospital, how do you choose an inhaled corticosteroid — based on availability, cost, and patient ability to use device.",
+  "What contraindication would make you avoid inhaled corticosteroids — active untreated tuberculosis of the lung.",
+  "How often should inhaler technique be reviewed in a stable asthma patient — at each clinic visit or when control changes.",
+  "What vaccination is recommended for patients on inhaled corticosteroids — annual influenza and pneumococcal vaccination.",
+  "When is long‑term oxygen therapy indicated in an asthma patient — when resting PaO2 is 55 mmHg or less, or SaO2 ≤88 %.",
+  "What is the role of smoking cessation in asthma management — removes a trigger, improves response to inhaled corticosteroids.",
+  "How does a written asthma action plan improve outcomes — provides clear steps for escalating therapy and seeking help, reducing severe attacks."
  ],
- "related": [],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-10",
+ "mcqs": [
+  {
+   "q": "A 22‑year‑old woman with persistent asthma uses a short‑acting β2‑agonist only. Which pathophysiologic effect is most directly addressed by adding an inhaled corticosteroid?",
+   "o": [
+    "Bronchial smooth‑muscle relaxation",
+    "Reduction of airway eosinophilic inflammation",
+    "Increased mucociliary clearance",
+    "Bronchodilation via β2‑receptor activation",
+    "Inhibition of leukotriene synthesis"
+   ],
+   "a": 1,
+   "e": "Inhaled corticosteroids suppress eosinophilic airway inflammation, the key driver of chronic asthma. β2‑agonists relax muscle, not inflammation. Leukotriene inhibition is modest and not the primary action. Mucociliary clearance improves indirectly."
+  },
+  {
+   "q": "A 45‑year‑old man with asthma presents with hoarse voice and white patches on the palate after starting inhaled therapy. Which measure will most likely prevent these findings?",
+   "o": [
+    "Switch to a higher‑dose inhaled corticosteroid",
+    "Add a long‑acting β2‑agonist",
+    "Rinse the mouth after each inhalation",
+    "Increase frequency of short‑acting β2‑agonist use",
+    "Use a dry‑powder inhaler without a spacer"
+   ],
+   "a": 2,
+   "e": "Oral thrush and dysphonia result from local steroid deposition; rinsing the mouth removes residual drug. Changing dose or adding LABA does not address local effects. Spacer use helps deposition but rinsing is essential."
+  },
+  {
+   "q": "In a low‑resource clinic, a child with asthma has had two exacerbations requiring oral steroids in the past year. Which laboratory test, if available, would best guide the decision to start an inhaled corticosteroid?",
+   "o": [
+    "Serum IgE level",
+    "Peripheral eosinophil count",
+    "Peak expiratory flow variability",
+    "Chest radiograph",
+    "Arterial blood gas"
+   ],
+   "a": 1,
+   "e": "A peripheral eosinophil count ≥300 µL supports an eosinophilic phenotype that predicts good response to inhaled corticosteroids. IgE is useful for allergy testing, not therapy selection. PEFR variability guides control, not steroid indication."
+  },
+  {
+   "q": "A patient on inhaled corticosteroid therapy complains of a persistent cough. Which of the following is the most appropriate next step?",
+   "o": [
+    "Discontinue the inhaled corticosteroid immediately",
+    "Add a systemic corticosteroid course",
+    "Check inhaler technique and spacer use",
+    "Prescribe an oral antibiotic",
+    "Increase the inhaled corticosteroid dose"
+   ],
+   "a": 2,
+   "e": "Incorrect technique can cause oropharyngeal irritation and cough; correcting technique often resolves symptoms. Stopping therapy removes anti‑inflammatory benefit. Systemic steroids and antibiotics are unnecessary without infection."
+  },
+  {
+   "q": "Which of the following statements about inhaled corticosteroids in asthma is true?",
+   "o": [
+    "They are only indicated after three oral steroid courses per year",
+    "They replace the need for rescue short‑acting β2‑agonists",
+    "They reduce the risk of future exacerbations",
+    "They are contraindicated in smokers",
+    "They increase the risk of pneumonia in all patients"
+   ],
+   "a": 2,
+   "e": "Inhaled corticosteroids lower the frequency and severity of future exacerbations. They do not replace reliever inhalers, are not limited to a specific number of oral courses, and are safe in smokers though efficacy may be reduced. Pneumonia risk is not a general concern in asthma."
+  },
+  {
+   "q": "A 60‑year‑old man with COPD and a history of frequent exacerbations is started on an inhaled corticosteroid. Which clinical feature most strongly predicts a favorable response?",
+   "o": [
+    "Chronic productive cough",
+    "Blood eosinophil count of 350 µL",
+    "Frequent use of short‑acting β2‑agonist",
+    "History of myocardial infarction",
+    "Current smoking"
+   ],
+   "a": 1,
+   "e": "In COPD, a blood eosinophil count ≥300 µL predicts a greater reduction in exacerbations with inhaled corticosteroids. Productive cough and SABA use reflect disease severity but not steroid responsiveness. Smoking and cardiac history do not predict benefit."
+  },
+  {
+   "q": "A 22‑year‑old woman with moderate persistent asthma presents with daily symptoms and uses her salbutamol inhaler 4‑5 times per day. Which step in the WHO/GINA stepwise approach is the most appropriate next action?",
+   "o": [
+    "Add a low‑dose inhaled corticosteroid to her current reliever",
+    "Increase the frequency of short‑acting β2‑agonist use",
+    "Start oral prednisolone for 5 days",
+    "Add a leukotriene receptor antagonist without an inhaled corticosteroid",
+    "Refer for bronchial thermoplasty"
+   ],
+   "a": 0,
+   "e": "Low‑dose inhaled corticosteroid is the first controller for patients using a SABA >2 times/week. Adding it addresses underlying inflammation. Increasing SABA alone does not treat inflammation. Oral steroids are for acute exacerbations, not routine control. Leukotriene antagonists are add‑on, not first line without an inhaled corticosteroid. Bronchial thermoplasty is reserved for severe refractory disease."
+  },
+  {
+   "q": "A 68‑year‑old man with COPD and a history of two exacerbations in the past year is started on an inhaled corticosteroid combined with a long‑acting β2‑agonist. What is the most important precaution to reduce a common local adverse effect?",
+   "o": [
+    "Rinse the mouth after each inhalation",
+    "Avoid using the inhaler before meals",
+    "Take the inhaler on an empty stomach",
+    "Increase the dose if hoarseness develops",
+    "Use a dry powder inhaler instead of a metered‑dose inhaler"
+   ],
+   "a": 0,
+   "e": "Mouth rinsing after inhalation prevents oral candidiasis and hoarseness, the most frequent local side effects of inhaled corticosteroids. Timing with meals does not affect this risk. Increasing dose worsens the problem. Device type does not replace the need for rinsing."
+  },
+  {
+   "q": "In a rural clinic, a child with intermittent asthma is prescribed a short‑acting β2‑agonist as needed. The caregiver asks whether a daily inhaled corticosteroid is necessary. What is the correct response?",
+   "o": [
+    "A daily inhaled corticosteroid is not required unless symptoms occur more than twice weekly",
+    "A daily inhaled corticosteroid should be started immediately to prevent future attacks",
+    "A daily inhaled corticosteroid is only needed if the child has allergic rhinitis",
+    "A daily inhaled corticosteroid is contraindicated in children under 5 years",
+    "A daily inhaled corticosteroid should replace the short‑acting β2‑agonist"
+   ],
+   "a": 0,
+   "e": "Guidelines recommend inhaled corticosteroids only for persistent asthma, defined by symptoms >2 times/week. Intermittent asthma is managed with a reliever alone. Starting a controller unnecessarily exposes the child to side effects. Allergic rhinitis does not alone dictate steroid use. Inhaled corticosteroids are not contraindicated in young children when indicated."
+  },
+  {
+   "q": "A 55‑year‑old woman with severe asthma is on high‑dose inhaled corticosteroid plus long‑acting β2‑agonist but continues to have frequent exacerbations. Which adjunct therapy is recommended before escalating to systemic steroids?",
+   "o": [
+    "Add a long‑acting muscarinic antagonist",
+    "Switch to a different inhaled corticosteroid molecule",
+    "Increase the inhaled corticosteroid dose further",
+    "Add oral theophylline",
+    "Discontinue the inhaled corticosteroid"
+   ],
+   "a": 0,
+   "e": "Adding a long‑acting muscarinic antagonist is the recommended next step for uncontrolled severe asthma on ICS/LABA. Changing the steroid molecule does not address refractory disease. Further increasing inhaled steroid dose yields diminishing returns and higher side‑effect risk. Theophylline is not first‑line due to narrow therapeutic index. Discontinuing the inhaled steroid would worsen control."
+  },
+  {
+   "q": "A pregnant woman in her second trimester with mild persistent asthma is using a low‑dose inhaled corticosteroid. What is the safest counseling point regarding her medication?",
+   "o": [
+    "Continue the inhaled corticosteroid; benefits outweigh potential risks",
+    "Stop the inhaled corticosteroid to avoid fetal exposure",
+    "Switch to oral corticosteroids for better control",
+    "Increase the dose to prevent any symptoms",
+    "Use a nebulised steroid formulation instead"
+   ],
+   "a": 0,
+   "e": "Inhaled corticosteroids are classified as low‑risk in pregnancy; uncontrolled asthma poses greater danger to mother and fetus. Continuation is advised. Stopping the drug risks exacerbations. Oral steroids have higher systemic exposure. Dose escalation is unnecessary for mild disease. Nebulised steroids do not reduce systemic risk."
+  },
+  {
+   "q": "A 40‑year‑old man with asthma presents with hoarse voice and white patches on the tongue after months of inhaled corticosteroid use. Which intervention will most likely resolve these findings?",
+   "o": [
+    "Rinse mouth and use a spacer with each inhalation",
+    "Increase the inhaled corticosteroid dose",
+    "Add a short‑acting β2‑agonist to the regimen",
+    "Switch to a systemic corticosteroid",
+    "Discontinue all inhaled therapy"
+   ],
+   "a": 0,
+   "e": "Mouth rinsing and using a spacer reduce oropharyngeal deposition, preventing thrush and hoarseness. Increasing dose would worsen the problem. Adding a SABA does not treat the local effect. Systemic steroids are unnecessary and have more side effects. Discontinuing inhaled therapy would jeopardize asthma control."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how inhaled corticosteroids reduce asthma exacerbations, and name two common local side effects.",
+   "marks": 5,
+   "answer": "Inhaled corticosteroids bind glucocorticoid receptors in airway epithelium, suppressing cytokine transcription, reducing eosinophilic inflammation and airway hyper‑responsiveness. This lowers frequency and severity of exacerbations. Common local side effects are oral candidiasis and hoarse voice; both improve with mouth rinsing after each dose."
+  },
+  {
+   "q": "When is it appropriate to add a long‑acting β2‑agonist to an inhaled corticosteroid in asthma management?",
+   "marks": 5,
+   "answer": "A long‑acting β2‑agonist is added when a patient remains symptomatic on an inhaled corticosteroid alone, or has two or more moderate exacerbations per year despite good inhaler technique and adherence. The combination improves control while keeping steroid dose low."
+  },
+  {
+   "q": "Describe the key steps in teaching proper inhaler and spacer technique to a patient in a low‑resource setting.",
+   "marks": 5,
+   "answer": "1. Demonstrate correct mouthpiece placement and seal. 2. Inhale slowly, actuate device, then continue slow deep inhalation. 3. Hold breath for 10 seconds. 4. Exhale slowly. 5. Rinse mouth with water to prevent thrush. Use visual aids and repeat until patient can perform independently."
+  },
+  {
+   "q": "List three non‑pharmacological measures that should be included in an asthma discharge plan.",
+   "marks": 5,
+   "answer": "1. Smoking cessation counseling. 2. Identification and avoidance of personal triggers such as dust, smoke, or pets. 3. Provision of a written asthma action plan with clear steps for worsening symptoms."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the role of inhaled corticosteroids in the long‑term management of asthma, covering indications, mechanism of action, monitoring, and potential complications.",
+   "marks": 20,
+   "answer": "**Indications (5 marks)** Inhaled corticosteroids are indicated for all patients with persistent asthma, defined by symptoms more than twice weekly, nighttime awakenings, or reduced peak flow. They are also used after two or more moderate exacerbations in patients previously on short‑acting relievers only. **Mechanism of Action (5 marks)** ICS bind intracellular glucocorticoid receptors, translocate to the nucleus, and inhibit transcription of pro‑inflammatory cytokines (IL‑4, IL‑5, IL‑13). This reduces eosinophil recruitment, mucus hypersecretion, and airway edema, leading to decreased airway hyper‑responsiveness and fewer exacerbations. **Monitoring (5 marks)** Effectiveness is assessed by symptom diary, frequency of reliever use, and peak expiratory flow variability. Spirometry should be repeated after 4–6 weeks of therapy; Adherence is checked by inhaler dose counters and patient interview. **Complications (5 marks)** Local adverse effects include oral candidiasis and dysphonia; these are mitigated by rinsing the mouth after each dose. Systemic effects are rare at low doses but may include adrenal suppression, reduced bone density, and growth retardation in children; therefore the lowest effective dose is used and periodic assessment of growth in paediatrics is recommended."
+  },
+  {
+   "q": "Outline a step‑wise approach to initiating inhaled corticosteroid therapy for an adult patient presenting with acute asthma exacerbation in a low‑resource hospital, including discharge planning.",
+   "marks": 20,
+   "answer": "**Initial Assessment (4 marks)** Assess severity using respiratory rate, oxygen saturation, peak flow, and ability to speak. Give supplemental oxygen to maintain SpO₂ ≥ 94 %. **Acute Management (4 marks)** Administer short‑acting β2‑agonist via metered‑dose inhaler with spacer (or nebuliser if unavailable) every 20 minutes for the first hour. Add systemic corticosteroid orally or intravenously. **Transition to Controller (4 marks)** When symptoms improve and peak flow reaches ≥70 % of predicted, start low‑dose inhaled corticosteroid using the same device as the reliever to simplify technique. Emphasise twice‑daily dosing. **Education and Technique (4 marks)** Demonstrate inhaler and spacer use, have patient repeat steps, and provide a simple illustrated leaflet. Instruct mouth rinsing after each dose to prevent thrush. **Discharge Planning (4 marks)** Provide a written asthma action plan with colour‑coded zones, list of rescue medication, and follow‑up appointment within 1–2 weeks. Counsel on trigger avoidance, smoking cessation, and vaccination (influenza, pneumococcal)."
+  }
+ ],
+ "related": [
+  "Bronchodilator therapy",
+  "Asthma exacerbation management",
+  "Peak flow monitoring",
+  "Spacer devices",
+  "Oral corticosteroid use in asthma",
+  "Vaccination in chronic respiratory disease",
+  "Pulmonary rehabilitation"
+ ],
+ "kind": "pharmacology",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

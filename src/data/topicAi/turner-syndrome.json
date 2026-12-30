@@ -1,166 +1,446 @@
 {
  "medical": true,
- "title": "Turner Syndrome",
+ "clinicalScope": "Turner syndrome in females, especially in low‑resource East African settings",
+ "title": "Turner Syndrome Overview",
  "subject": "Pathology",
- "summary": "Turner syndrome is a chromosomal disorder (45,X or variants) causing short stature, gonadal dysgenesis and multisystem anomalies. Diagnosis relies on karyotype; management is multidisciplinary, focusing on hormone replacement, cardiac surveillance and psychosocial support.",
+ "summary": "Turner syndrome is a chromosomal disorder where a girl has all or part of one X chromosome missing, leading to characteristic physical features and hormonal problems. It is defined by a 45,X karyotype or variants, causing short stature, gonadal failure and associated health risks.",
  "aka": [
   "45,X",
-  "45,XO",
-  "Turner syndrome (mosaic)"
+  "45,XO"
+ ],
+ "glance": [
+  {
+   "a": "Karyotype",
+   "b": "45,X or mosaic variants"
+  },
+  {
+   "a": "Stature",
+   "b": "Short stature, often <150 cm adult"
+  },
+  {
+   "a": "Gonads",
+   "b": "Streak ovaries, hypergonadotropic hypogonadism"
+  },
+  {
+   "a": "Cardiac",
+   "b": "Coarctation of aorta, bicuspid aortic valve"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Turner syndrome is a sex chromosome aneuploidy in phenotypic females, most commonly 45,X. Diagnosis is confirmed by karyotype or chromosomal microarray.",
+   "h": "Definition and classification",
+   "p": "Turner syndrome is a sex chromosome aneuploidy affecting phenotypic females. It is classified by karyotype into classic (45,X) and mosaic forms.",
    "b": [
-    "Full monosomy 45,X accounts for ~50% of cases; the rest are mosaics or structural abnormalities.",
-    "Diagnosis can be made prenatally (chorionic villus sampling, amniocentesis) or postnatally when clinical clues appear."
+    "Classic Turner: 45,X in all cells, most severe phenotype",
+    "Mosaic Turner: 45,X/46,XX or other variants, milder features",
+    "Partial deletions of the short arm of X (Xp) cause similar phenotype",
+    "Isochromosome Xq leads to loss of Xp genes, similar clinical picture",
+    "Phenotype includes short stature, webbed neck, shield chest, gonadal dysgenesis"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Turner syndrome occurs worldwide with similar frequency across ethnic groups, but diagnosis may be delayed in low‑resource settings.",
+   "b": [
+    "Incidence about 1 in 2 500 live female births globally",
+    "In Kenya and East Africa, reported prevalence similar but many remain undiagnosed",
+    "Most cases are sporadic; no familial clustering",
+    "Risk factors are maternal age not associated; occurs after fertilisation error",
+    "Presentation often delayed beyond puberty due to limited screening"
+   ]
+  },
+  {
+   "h": "Genetics and inheritance",
+   "p": "The disorder results from complete or partial loss of one X chromosome, arising from nondisjunction or structural abnormalities during meiosis or early mitosis.",
+   "b": [
+    "45,X results from meiotic nondisjunction or post‑zygotic loss of an X chromosome",
+    "Mosaicism arises from mitotic error after fertilisation, creating two cell lines",
+    "Structural X abnormalities (deletions, isochromosome) remove critical genes on Xp",
+    "Genes escaping X‑inactivation (e.g., SHOX) are dosage‑sensitive, causing short stature",
+    "The condition is not inherited; recurrence risk is low, <1 %"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Loss of X‑linked genes disrupts growth, gonadal development and cardiovascular formation, producing the classic clinical picture.",
+   "b": [
+    "Absence of SHOX gene on Xp reduces chondro‑osteogenic signaling, causing short stature and cubitus valgus",
+    "Loss of ovarian germ cells leads to streak ovaries, low estrogen, high FSH/LH (hypergonadotropic hypogonadism)",
+    "Estrogen deficiency prevents secondary sexual characteristics, causing delayed puberty and amenorrhea",
+    "X‑linked genes involved in cardiac morphogenesis (e.g., TIMP1) are missing, predisposing to coarctation and bicuspid valve",
+    "Reduced estrogen and thyroid autoimmunity increase risk of subclinical hypothyroidism, seen in ~40 %",
+    "Lymphatic maldevelopment causes webbed neck and lymphedema of hands/feet in infancy"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Turner syndrome results from complete or partial loss of one X chromosome (45,X or mosaic). The chromosome defect causes dysgenesis of gonads and multiple somatic anomalies.",
+   "b": [
+    "Streak ovaries appear fibrotic, lacking follicles; microscopically show fibrous tissue replacing normal ovarian parenchyma.",
+    "Short stature stems from haploinsufficiency of SHOX gene in the pseudoautosomal region, causing reduced long‑bone growth.",
+    "Cardiac malformations such as bicuspid aortic valve and coarctation arise from abnormal neural‑crest migration during embryogenesis.",
+    "Renal anomalies (horseshoe or pelvi‑ureteric junction obstruction) reflect disrupted mesenchymal differentiation.",
+    "Neck webbing reflects excess cervical skin and lymphatic dysplasia, visible as a thickened, redundant dermis."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The phenotype combines characteristic physical findings with endocrine and cardiovascular complications that become apparent in childhood and adolescence.",
+   "b": [
+    "Height below the 5th percentile, often with a disproportionate arm‑to‑leg ratio.",
+    "Webbed neck, low posterior hairline, and widely spaced nipples are classic dysmorphic signs.",
+    "Bicuspid aortic valve murmur or hypertension suggests underlying aortic pathology.",
+    "Primary amenorrhea, streak ovaries, and elevated FSH/LH indicate hypergonadotropic hypogonadism.",
+    "Coeliac disease and autoimmune thyroid disease occur in up to 40 % of patients, presenting with fatigue or goitre."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and systematic exam reveal the multisystem nature of Turner syndrome and guide targeted investigations.",
+   "b": [
+    "Ask about growth pattern, puberty onset, and menstrual history; delayed or absent puberty is common.",
+    "Inquire about exertional dyspnoea or leg fatigue, which may signal cardiac outflow obstruction.",
+    "Examine height, arm span, and sitting height; arm span often exceeds height by >5 cm.",
+    "Look for neck webbing, low hairline, shield chest, and widely spaced nipples during physical exam.",
+    "Palpate abdomen for renal masses and auscultate heart for systolic ejection murmur radiating to the back."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging studies confirm the chromosomal defect, assess organ involvement, and detect treatable comorbidities.",
+   "b": [
+    "Karyotype analysis from peripheral blood identifies 45,X or mosaic patterns; confirms diagnosis.",
+    "Serum FSH and LH are markedly elevated, reflecting ovarian failure; estradiol is low.",
+    "Thyroid function tests (TSH, free T4) detect subclinical or overt hypothyroidism; TSH >4.5 mIU/L suggests dysfunction.",
+    "Echocardiography evaluates aortic valve morphology and measures aortic dimensions; aortic diameter >2 cm in a child warrants surveillance.",
+    "Renal ultrasound screens for structural anomalies; hydronephrosis or horseshoe kidney appear as altered renal contour."
    ],
    "t": [
     {
-     "a": "Karyotype / Chromosomal microarray",
-     "b": "Confirms the presence of 45,X or mosaicism; a normal result excludes Turner syndrome."
+     "a": "Karyotype",
+     "b": "Answers chromosomal constitution; 45,X confirms Turner, mosaic patterns may explain milder phenotype."
+    },
+    {
+     "a": "FSH/LH",
+     "b": "Answers gonadal function; values >30 IU/L indicate hypergonadotropic hypogonadism."
+    },
+    {
+     "a": "TSH/Free T4",
+     "b": "Answers thyroid status; TSH >4.5 mIU/L with normal free T4 denotes subclinical hypothyroidism."
+    },
+    {
+     "a": "Echocardiogram",
+     "b": "Answers cardiac anatomy; bicuspid valve or aortic coarctation identified, aortic diameter >2 cm signals risk."
+    },
+    {
+     "a": "Renal ultrasound",
+     "b": "Answers renal structure; detects horseshoe kidney or pelvi‑ureteric junction obstruction, guiding urological follow‑up."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Short stature and primary ovarian failure in a phenotypic female suggest Turner syndrome; other causes must be considered.",
+   "b": [
+    "Constitutional growth delay – normal puberty, bone age matches chronological age.",
+    "Growth hormone deficiency – low IGF‑1, pituitary MRI abnormalities.",
+    "Noonan syndrome – short stature, webbed neck, but normal karyotype and male predominance.",
+    "Müllerian agenesis (Mayer‑Rokitansky‑Küster‑Hauser) – normal stature, absent uterus, normal ovaries.",
+    "Hypothyroidism – may cause growth delay but does not explain gonadal dysgenesis."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is gauged by the extent of chromosomal loss and organ involvement, not by a formal stage system.",
+   "p": "Turner syndrome severity is gauged by karyotype, cardiac involvement, and growth response to therapy.",
    "b": [
-    "Mosaicism often yields milder phenotype (better growth, later puberty).",
-    "Full monosomy carries higher risk of cardiac, renal and endocrine complications."
+    "45,X (monosomy) – highest risk of cardiac anomalies and severe short stature.",
+    "Mosaic 45,X/46,XX – milder phenotype, later puberty possible.",
+    "Presence of bicuspid aortic valve or coarctation – indicates need for cardiology surveillance.",
+    "Height SDS below –2.5 after growth‑hormone trial – defines poor growth response.",
+    "Ovarian failure confirmed by FSH >30 IU/L and estradiol <20 pg/mL – indicates need for hormone replacement."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is nondisjunction during meiosis I or II, producing a gamete lacking a second sex chromosome.",
+   "h": "Management, step by step",
+   "p": "Management combines multidisciplinary monitoring, growth promotion, and hormone replacement, adapted to low‑resource settings.",
    "b": [
-    "Maternal age >35 modestly increases risk of nondisjunction.",
-    "Environmental factors (e.g., radiation) have no proven link."
+    "Confirm karyotype; if unavailable, use clinical criteria and ultrasound for streak ovaries.",
+    "Baseline cardiac echo; refer for surgery if coarctation or severe valve disease.",
+    "monitor height every 3 months.",
+    "Screen thyroid function annually; start levothyroxine if TSH >10 mIU/L or symptomatic hypothyroidism.",
+    "Begin estrogen replacement at age 12–13 years, titrating to adult dose; add cyclic progesterone after 2 years.",
+    "Provide psychosocial support, fertility counseling, and bone‑density monitoring."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Typical features appear in infancy or early childhood and include short stature, webbed neck, low posterior hairline, shield chest, and streak ovaries.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drugs are recombinant growth hormone and estrogen‑progesterone replacement; levothyroxine treats thyroid dysfunction.",
    "b": [
-    "Growth failure: height <5th percentile despite normal nutrition.",
-    "Primary amenorrhea and lack of secondary sexual characteristics after age 13.",
-    "Cardiac: systolic murmur from bicuspid aortic valve or coarctation.",
-    "Renal anomalies (horseshoe kidney) in ~30%."
+    "Recombinant growth hormone: binds GH receptor, activates JAK2‑STAT5 pathway, stimulating IGF‑1 production; subcutaneous absorption rapid, renal clearance, half‑life ~3 hours; monitor IGF‑1, glucose, thyroid; contraindicated in active malignancy.",
+    "Levothyroxine: synthetic T4 converted to T3 intracellularly; oral absorption 70‑80 % with food reduction; hepatic deiodination, renal excretion, half‑life 7 days; monitor TSH, avoid use in untreated adrenal insufficiency.",
+    "Estradiol (oral or transdermal): binds estrogen receptors, promotes uterine and breast development; hepatic first‑pass metabolism, hepatic conjugation, half‑life 12‑24 hours; monitor blood pressure, liver function; contraindicated in active thromboembolism.",
+    "Progesterone (oral micronized): activates progesterone receptors, stabilizes endometrium; hepatic metabolism to inactive metabolites, half‑life 5 hours; monitor for mood changes; contraindicated in active breast cancer.",
+    "Interactions: GH may increase insulin resistance; levothyroxine absorption reduced by calcium, iron; estrogen increases SHBG, may alter levothyroxine dose."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Targeted tests evaluate the multisystem impact and guide management.",
-   "t": [
-    {
-     "a": "Echocardiography",
-     "b": "Detects bicuspid aortic valve, coarctation, or aortic root dilation; abnormal findings require cardiology referral."
-    },
-    {
-     "a": "Renal ultrasound",
-     "b": "Screens for structural anomalies; normal scan reduces risk of urinary obstruction."
-    },
-    {
-     "a": "Thyroid function tests (TSH, free T4)",
-     "b": "Identifies autoimmune thyroid disease; elevated TSH with low free T4 indicates hypothyroidism."
-    },
-    {
-     "a": "Bone age X‑ray (left hand)",
-     "b": "If radiography unavailable, use serial height measurements and growth charts."
-    },
-    {
-     "a": "Lipid profile",
-     "b": "Evaluates cardiovascular risk; dyslipidemia may need statin therapy later."
-    }
+   "h": "Complications and red flags",
+   "p": "Turner syndrome predisposes to several life‑threatening conditions that require early detection. Recognising warning signs prevents irreversible damage.",
+   "b": [
+    "Coarctation of the aorta may present with hypertension upper limbs, weak lower limb pulses; urgent echocardiography required.",
+    "Bicuspid aortic valve can progress to stenosis or regurgitation; new murmur or exertional dyspnoea signals need for valve assessment.",
+    "Autoimmune thyroid disease occurs in ~40%; fatigue, weight gain, cold intolerance indicate hypothyroidism needing hormone replacement.",
+    "Osteoporosis risk rises after estrogen deficiency; recurrent fractures or loss of height suggest bone mineral density testing.",
+    "Renal anomalies (horseshoe kidney, duplication) increase urinary tract infection risk; flank pain or fever warrant renal ultrasound."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be life‑threatening if missed.",
+   "h": "Special groups",
+   "p": "Management must be adapted for pregnancy, lactation, children, older adults and co‑existing organ disease.",
    "b": [
-    "Severe coarctation causing hypertension proximal to the lesion.",
-    "Aortic root dilation → dissection.",
-    "Undiagnosed hypothyroidism → growth failure, cognitive delay.",
-    "Autoimmune disorders (type 1 diabetes, celiac disease)."
+    "Pregnancy: high maternal cardiovascular risk; pre‑conception cardiac MRI and antihypertensive optimisation essential.",
+    "Breastfeeding: estrogen replacement contraindicated; prefer transdermal estradiol if needed, monitor infant growth.",
+    "Children: initiate growth hormone at diagnosis to improve final height; monitor for scoliosis and hearing loss.",
+    "Older adults: screen for cardiovascular disease, osteoporosis, and diabetes; adjust hormone therapy to lowest effective dose.",
+    "Kidney disease: avoid nephrotoxic drugs, monitor blood pressure closely, adjust growth hormone dosing if eGFR <60 mL/min/1.73 m².",
+    "HIV infection: ensure CD4 count >200 before starting estrogen therapy; watch for drug interactions with protease inhibitors."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management is multidisciplinary, addressing hormone deficiency, cardiac lesions, and psychosocial needs.",
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Proactive care reduces morbidity and improves quality of life. Regular surveillance aligns with international guidelines and low‑resource realities.",
    "b": [
-    "Growth hormone (GH) from age 4–6 years to improve final height; start after cardiac lesions are stabilised.",
-    "Estrogen replacement at 12–14 years to induce secondary sexual characteristics and protect bone health.",
-    "Surgical repair of coarctation or valve replacement when indicated.",
-    "Thyroid hormone replacement for hypothyroidism; monitor TSH every 6–12 months.",
-    "Screen for celiac disease, type 1 diabetes and lipid abnormalities; treat per standard guidelines."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Lifelong surveillance is essential.",
-   "b": [
-    "Annual blood pressure and cardiac imaging (echocardiogram every 2–3 years).",
-    "Thyroid function every year.",
-    "Bone density scan after estrogen therapy begins.",
-    "Psychological support and fertility counselling in adolescence."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions sharing short stature or neck webbing can mislead.",
-   "b": [
-    "Noonan syndrome – also has webbed neck but males are affected and has normal chromosomes.",
-    "Russell‑Silver syndrome – intrauterine growth restriction, triangular face, but no gonadal dysgenesis."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain investigations may appear normal despite underlying disease.",
-   "b": [
-    "Mosaic Turner may have a normal karyotype in peripheral blood; consider skin fibroblast analysis if suspicion remains.",
-    "Mild coarctation can be missed on physical exam; always confirm with Doppler echo if blood pressure gradient is >20 mmHg between arms and legs."
+    "Primary prevention: early diagnosis through karyotype testing in girls with short stature or webbed neck; counsel families on genetic implications.",
+    "Secondary prevention: annual blood pressure measurement, echocardiogram every 2‑3 years, thyroid function tests every 12 months.",
+    "Tertiary prevention: treat coarctation surgically or by catheter, replace defective aortic valve, start estrogen replacement at puberty to protect bone.",
+    "Vaccination: give pneumococcal and influenza vaccines; hepatitis B recommended before any transfusion or surgery.",
+    "Screening: bone mineral density scan at age 20, then every 5 years; audiology assessment every 2 years; renal ultrasound at baseline and if symptoms arise.",
+    "Public health: integrate Turner syndrome care into maternal‑child health programs; use task‑sharing for blood pressure and growth monitoring in community clinics."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypertension or chest pain suggesting aortic dissection.",
-  "Acute heart failure signs (dyspnoea, edema).",
-  "Sudden loss of consciousness or stroke symptoms."
+  "Severe chest pain suggesting aortic dissection",
+  "Acute dyspnea or syncope indicating cardiac failure or valve obstruction",
+  "Sudden visual loss from retinal hemorrhage",
+  "Rapidly enlarging neck mass causing airway compromise",
+  "Uncontrolled hypertension with headache or seizures"
  ],
  "faq": [
   {
-   "q": "Why is growth hormone therapy started before estrogen?",
-   "a": "GH maximises linear growth; estrogen accelerates epiphyseal closure, limiting height gain."
+   "q": "Why do girls with Turner syndrome often have short stature?",
+   "a": "Loss of one X chromosome reduces SHOX gene dosage, impairing growth plate development."
   },
   {
-   "q": "Can a girl with Turner syndrome become pregnant?",
-   "a": "Spontaneous pregnancy is rare; assisted reproduction with donor oocytes is possible after cardiac clearance."
+   "q": "What is the most common cause of primary amenorrhea in Turner syndrome?",
+   "a": "Streak ovaries leading to hypergonadotrophic hypogonadism."
   },
   {
-   "q": "Is Turner syndrome inherited?",
-   "a": "Most cases are de novo nondisjunction; recurrence risk is low, but parental karyotyping is advised."
+   "q": "Which autoimmune thyroid condition is most associated with Turner syndrome?",
+   "a": "Hashimoto thyroiditis, often with positive anti‑thyroid peroxidase antibodies."
   }
  ],
  "exam": [
-  "What cardiac investigations are mandatory before starting growth hormone and why? — Echocardiography to rule out coarctation or bicuspid valve, preventing GH‑induced hypertension complications.",
-  "A 14‑year‑old girl with short stature, webbed neck and delayed puberty presents. Which single test confirms the diagnosis? — Karyotype (or chromosomal microarray) demonstrating 45,X or mosaicism.",
-  "How does mosaicism modify prognosis compared with classic 45,X? — Milder phenotype, better growth, later puberty, lower incidence of severe cardiac lesions.",
-  "Explain why estrogen replacement is started after growth hormone therapy. — Early estrogen would close growth plates, reducing final height; GH first optimises stature.",
-  "A patient with Turner syndrome develops hypertension; what is the most likely cause and next step? — Coarctation of the aorta; obtain echocardiography and refer for surgical or catheter‑based repair.",
-  "Which autoimmune disease is most prevalent in Turner syndrome and how is it screened? — Autoimmune thyroid disease; screen with TSH and free T4 annually.",
-  "What counseling should be given regarding fertility? — Natural conception is unlikely; discuss assisted reproduction with donor oocytes after cardiac evaluation.",
-  "Why might a peripheral blood karyotype be normal in a suspected Turner patient? — Mosaicism limited to other tissues; consider fibroblast culture or repeat testing if clinical suspicion persists."
+  "What cardiac lesion is most frequently associated with Turner syndrome? — Bicuspid aortic valve; may progress to stenosis or regurgitation.",
+  "How does the webbed neck arise embryologically? — Lymphatic dysplasia causing cystic hygroma that later fibroses.",
+  "Which growth hormone therapy indication is appropriate? — Initiate when height <‑2 SD after age 4 and growth velocity <4 cm/yr.",
+  "What laboratory pattern confirms hypergonadotrophic hypogonadism? — Elevated FSH and LH with low estradiol.",
+  "Why is estrogen replacement started in adolescence? — To induce secondary sexual characteristics and protect bone density.",
+  "How does Turner syndrome increase risk of aortic dissection? — Congenital aortic root dilation and hypertension predispose to intimal tear.",
+  "What screening test is recommended for renal anomalies? — Renal ultrasound to detect horseshoe or dysplastic kidneys.",
+  "Why are oral contraceptives avoided in some Turner patients? — Increased thrombotic risk if coexisting hypertension or aortic dilation.",
+  "What is the significance of a 45,X karyotype on a peripheral blood sample? — Confirms monosomy X; guides diagnosis and counseling.",
+  "How does mosaicism modify clinical severity? — Presence of a second cell line with a second X can lessen growth failure and gonadal dysfunction.",
+  "What thyroid function test pattern suggests subclinical hypothyroidism? — Elevated TSH with normal free T4.",
+  "Which imaging modality best evaluates aortic root size? — Transthoracic echocardiography; measure diameter at sinus of Valsalva."
+ ],
+ "mcqs": [
+  {
+   "q": "A 13‑year‑old girl presents with short stature, a webbed neck, and delayed breast development. Karyotype shows 45,X. Which mechanism best explains her primary ovarian failure?",
+   "o": [
+    "Failure of meiotic recombination in oocytes",
+    "Absence of a second X chromosome leading to loss of oocyte‑survival genes",
+    "Autoimmune destruction of follicles",
+    "Maternal imprinting defect",
+    "X‑inactivation skewing"
+   ],
+   "a": 1,
+   "e": "The missing second X chromosome eliminates genes that escape X‑inactivation (e.g., POF1B) essential for oocyte survival, causing hypergonadotropic hypogonadism. Autoimmunity is common but not the primary cause; other options are unrelated."
+  },
+  {
+   "q": "In a low‑resource clinic, a girl suspected of Turner syndrome cannot afford a karyotype. Which bedside feature most strongly supports the diagnosis?",
+   "o": [
+    "Coarctation of the aorta on pulse exam",
+    "Bicuspid aortic valve on auscultation",
+    "Streak ovaries on pelvic exam",
+    "Webbed neck with low posterior hairline",
+    "Horseshoe kidney on ultrasound"
+   ],
+   "a": 3,
+   "e": "A webbed neck with low posterior hairline is a classic external sign highly suggestive of Turner syndrome and can be assessed without equipment. Vascular anomalies are common but less specific; streak ovaries require imaging."
+  },
+  {
+   "q": "A 16‑year‑old with Turner syndrome is screened for thyroid disease. Which laboratory pattern indicates subclinical hypothyroidism?",
+   "o": [
+    "TSH 6.5 mU/L, free T4 low",
+    "TSH 6.5 mU/L, free T4 normal",
+    "TSH 2.0 mU/L, free T4 low",
+    "TSH 0.5 mU/L, free T4 high",
+    "TSH 10 mU/L, free T4 high"
+   ],
+   "a": 1,
+   "e": "Subclinical hypothyroidism is defined by elevated TSH (typically >4.5 mU/L) with a normal free T4. Option B fits; other options represent overt hypo‑ or hyperthyroidism or normal function."
+  },
+  {
+   "q": "Which imaging modality is most appropriate to evaluate the common cardiac defect in Turner syndrome when echocardiography is unavailable?",
+   "o": [
+    "Chest X‑ray showing a boot‑shaped heart",
+    "MRI of the thorax",
+    "CT angiography of the aortic arch",
+    "Doppler ultrasound of the femoral arteries",
+    "Electrocardiogram"
+   ],
+   "a": 2,
+   "e": "CT angiography can delineate coarctation of the aorta, the most frequent cardiac lesion in Turner syndrome, when echo is not possible. Chest X‑ray is nonspecific; MRI may be unavailable; Doppler femoral exam detects pulse delay but not anatomy; ECG is not diagnostic."
+  },
+  {
+   "q": "A 12‑year‑old with Turner syndrome has a growth velocity of 3 cm/year despite growth hormone therapy. Which laboratory finding most likely explains the poor response?",
+   "o": [
+    "IGF‑1 level 150 µg/L (normal 200‑400)",
+    "Elevated cortisol 25 µg/dL",
+    "Serum calcium 9.0 mg/dL",
+    "Thyroid peroxidase antibodies positive",
+    "Serum ferritin 300 µg/L"
+   ],
+   "a": 0,
+   "e": "Low IGF‑1 indicates inadequate GH activity and predicts poor growth response. Thyroid autoimmunity can affect growth but IGF‑1 is the direct marker; cortisol, calcium, ferritin are unrelated."
+  },
+  {
+   "q": "Which of the following best describes the typical pattern of gonadotropins in a girl with Turner syndrome after thelarche fails to occur?",
+   "o": [
+    "Low LH, low FSH",
+    "Low LH, high FSH",
+    "High LH, low FSH",
+    "High LH, high FSH",
+    "Normal LH, normal FSH"
+   ],
+   "a": 4,
+   "e": "Turner syndrome causes primary ovarian failure, leading to loss of negative feedback and resulting in both LH and FSH being high (hypergonadotropic hypogonadism). The other patterns represent secondary or normal function."
+  },
+  {
+   "q": "A 13‑year‑old girl with 45,X presents with short stature, streak ovaries and delayed puberty. Which intervention is first‑line to promote growth before estrogen therapy?",
+   "o": [
+    "High‑dose oral estrogen",
+    "Recombinant human growth hormone",
+    "Low‑dose oral testosterone",
+    "Thyroid hormone replacement",
+    "Calcium supplementation"
+   ],
+   "a": 1,
+   "e": "Growth hormone is indicated for Turner girls to improve final height; estrogen is started later for puberty. Testosterone is not used; thyroid hormone only if hypothyroid; calcium alone does not address stature."
+  },
+  {
+   "q": "A 9‑year‑old with Turner syndrome is found to have positive thyroid peroxidase antibodies but normal TSH. What is the appropriate next step?",
+   "o": [
+    "Start levothyroxine immediately",
+    "Observe and repeat TSH in 6 months",
+    "Begin low‑dose methimazole",
+    "Refer for thyroidectomy",
+    "Give iodine supplementation"
+   ],
+   "a": 1,
+   "e": "Subclinical autoimmune thyroid disease is monitored; treatment starts only if TSH rises. Methimazole is for hyperthyroidism; surgery and iodine are not indicated."
+  },
+  {
+   "q": "In a low‑resource district hospital, a Turner girl presents with hypertension and a bicuspid aortic valve on echo. Which management is most urgent?",
+   "o": [
+    "Start ACE inhibitor",
+    "Schedule elective valve replacement",
+    "Begin beta‑blocker only",
+    "Refer for immediate surgical repair",
+    "Observe with annual blood pressure check"
+   ],
+   "a": 0,
+   "e": "Hypertension in Turner patients should be treated promptly, ACE inhibitors are first‑line and reduce cardiovascular risk. Valve surgery is elective unless severe dysfunction; beta‑blocker alone insufficient."
+  },
+  {
+   "q": "A pregnant woman with Turner syndrome (45,X) seeks counseling. Which statement is most accurate regarding her pregnancy risk?",
+   "o": [
+    "She has a 50 % chance of a viable fetus",
+    "Spontaneous miscarriage occurs in >70 % of pregnancies",
+    "She can safely carry to term without cardiac monitoring",
+    "Fetal karyotype will always be normal",
+    "She should be offered pre‑implantation genetic testing for Turner syndrome"
+   ],
+   "a": 1,
+   "e": "Turner women have high miscarriage rates (>70 %) due to uterine and cardiovascular abnormalities; viable pregnancy is rare. Cardiac monitoring is essential; fetal karyotype is unrelated; pre‑implantation testing is not for Turner."
+  },
+  {
+   "q": "A 5‑year‑old with Turner syndrome is found to have a horseshoe kidney on ultrasound. What is the recommended surveillance?",
+   "o": [
+    "Annual renal ultrasound until age 10",
+    "No further follow‑up if blood pressure is normal",
+    "Prophylactic nephrectomy",
+    "Screen for urinary tract infection every 3 months",
+    "Measure serum creatinine monthly"
+   ],
+   "a": 0,
+   "e": "Horseshoe kidney predisposes to obstruction and infection; annual ultrasound monitors for hydronephrosis. Routine labs are not required if renal function is stable; prophylactic surgery is not indicated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common karyotype in Turner syndrome and how does it lead to the characteristic phenotype?",
+   "marks": 5,
+   "answer": "The most common karyotype is 45,X (monosomy X). Absence of a second sex chromosome reduces expression of genes that escape X‑inactivation, causing short stature, streak ovaries, and dysmorphic features such as a webbed neck and shield chest."
+  },
+  {
+   "q": "Name three clinical features that should raise suspicion of Turner syndrome in a pre‑pubertal girl in a low‑resource setting.",
+   "marks": 5,
+   "answer": "Short stature (height <5th percentile), a webbed neck, and a broad, widely spaced nipples or shield chest. Additional clues are low hairline and lymphedema of the hands/feet."
+  },
+  {
+   "q": "Which investigation confirms the diagnosis of Turner syndrome and what is the minimal laboratory requirement in a district hospital?",
+   "marks": 5,
+   "answer": "Cytogenetic analysis (karyotyping) confirms Turner syndrome. In a district hospital the minimal requirement is a peripheral blood sample for chromosome analysis using G‑banding; if unavailable, referral for FISH targeting the X‑centromere is acceptable."
+  },
+  {
+   "q": "Explain why thyroid autoimmunity is common in Turner syndrome and how it should be screened.",
+   "marks": 5,
+   "answer": "X‑chromosome deficiency predisposes to loss of immune‑regulatory genes, increasing anti‑thyroid antibodies. Screening involves measuring TSH and free T4 annually; if TSH is >4.0 mIU/L or antibodies are positive, repeat testing and consider endocrinology referral."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation, investigations and management of Turner syndrome, emphasizing challenges in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Turner syndrome results from complete or partial loss of one X chromosome (45,X or mosaic variants). The missing X leads to haploinsufficiency of genes that escape X‑inactivation, notably SHOX, causing short stature, and genes involved in ovarian development, causing streak ovaries and hypergonadotropic hypogonadism. **Clinical Presentation (5 marks)** Typical features include short stature, webbed neck, low posterior hairline, shield chest with widely spaced nipples, lymphedema of the hands/feet, and delayed or absent puberty. Cardiovascular anomalies (bicuspid aortic valve, coarctation), renal malformations, and hearing loss are common. Autoimmune thyroid disease occurs in ~40 % of patients. **Investigations (5 marks)** First‑line: peripheral blood karyotype (G‑banding). If unavailable, refer for FISH or PCR‑based detection of X‑centromere. Baseline echocardiogram to detect aortic coarctation, renal ultrasound for anomalies, and audiometry. Hormonal profile includes FSH, LH, estradiol, and thyroid function tests. Bone age radiograph assists growth prediction. In low‑resource settings, prioritize karyotype, echocardiogram, and thyroid tests; other imaging can be arranged when possible. **Management (5 marks)** Multidisciplinary care: growth hormone therapy (if available) started before puberty to improve final height; low‑dose estrogen replacement to induce secondary sexual characteristics and protect bone health. Monitor blood pressure and cardiac status regularly. Treat hypothyroidism promptly. Provide psychosocial support and education about fertility options (egg donation, adoption). In settings lacking growth hormone, focus on optimal nutrition, early estrogen therapy, and regular cardiac surveillance. Challenges include limited access to cytogenetics, growth hormone, and specialist cardiology; solutions involve referral networks, use of tele‑medicine for specialist input, and community health‑worker education to recognize early signs."
+  },
+  {
+   "q": "Outline the long‑term complications of Turner syndrome and propose a follow‑up schedule suitable for a district hospital in East Africa.",
+   "marks": 20,
+   "answer": "**Cardiovascular Complications (4 marks)** Bicuspid aortic valve, coarctation, and aortic root dilation increase risk of hypertension, heart failure, and dissection. Annual blood pressure check; echocardiogram every 2–3 years or sooner if symptoms. **Endocrine Complications (4 marks)** Hypothyroidism (autoimmune) and osteoporosis from estrogen deficiency. Check TSH and free T4 yearly; bone mineral density if DXA available, otherwise assess risk factors and ensure calcium/vitamin D intake. **Metabolic and Renal Complications (4 marks)** Increased risk of type 2 diabetes and renal anomalies. Measure fasting glucose every 2 years; perform renal ultrasound once, then monitor renal function (creatinine) annually. **Reproductive and Psychosocial Issues (4 marks)** Infertility due to streak ovaries; provide counseling on assisted reproduction or adoption. Screen for depression and anxiety annually using simple questionnaires; refer to mental‑health services when needed. **Follow‑up Schedule (4 marks)** - Every 6 months: height, weight, blood pressure, puberty assessment, and review of symptoms. - Annually: TSH, free T4, fasting glucose, renal function, and psychosocial screening. - Every 2–3 years: echocardiogram and renal ultrasound. - As needed: growth‑hormone or estrogen therapy review, bone health assessment, and specialist referral. This schedule balances comprehensive care with limited resources, using available laboratory tests and periodic imaging while ensuring early detection of life‑threatening complications."
+  }
  ],
  "related": [
-  "Klinefelter syndrome",
-  "Noonan syndrome",
-  "Congenital heart disease in chromosomal disorders",
+  "Bicuspid aortic valve",
+  "Growth hormone therapy in short stature",
   "Autoimmune thyroid disease",
-  "Growth hormone therapy"
+  "Renal anomalies in genetic syndromes",
+  "Estrogen replacement therapy",
+  "Aortic root dilation and dissection",
+  "Mosaic Turner syndrome"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-03",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

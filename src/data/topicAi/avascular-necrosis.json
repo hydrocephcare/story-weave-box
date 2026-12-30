@@ -1,158 +1,452 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Avascular necrosis (AVN) is death of bone tissue due to loss of blood supply, most often affecting the femoral head. Early recognition and staging guide treatment to preserve joint function.",
+ "clinicalScope": "Avascular necrosis of bone, most often the femoral head, in adults in East African and low-resource hospitals.",
+ "title": "Avascular Necrosis Anatomy",
+ "subject": "Anatomy",
+ "summary": "Avascular necrosis means bone dies because its blood supply stops. It most often affects the femoral head and can lead to joint collapse.",
  "aka": [
   "osteonecrosis",
+  "aseptic necrosis",
   "ischemic bone necrosis"
+ ],
+ "glance": [
+  {
+   "a": "Site",
+   "b": "Most often femoral head; also humeral head."
+  },
+  {
+   "a": "Cause",
+   "b": "Loss of blood supply to bone."
+  },
+  {
+   "a": "Key test",
+   "b": "MRI detects early changes before X-ray."
+  },
+  {
+   "a": "Late stage",
+   "b": "Subchondral collapse and joint destruction."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "AVN is bone death caused by interruption of arterial flow, leading to marrow fat cell death and collapse of subchondral bone.",
+   "h": "Definition and anatomical overview",
+   "p": "Avascular necrosis is death of bone and marrow from loss of blood supply. It most often affects the femoral head.",
    "b": [
-    "Diagnosis requires imaging (MRI > X‑ray) plus clinical history of risk factors."
+    "Bone is living tissue that needs a continuous blood supply to stay alive.",
+    "Without blood, osteocytes and marrow cells die and the bone weakens.",
+    "The femoral head is the most common site, followed by the humeral head.",
+    "Early disease may have normal X-rays while MRI already shows changes.",
+    "Advanced disease causes subchondral collapse, pain, and loss of joint movement.",
+    "Joint collapse can progress to secondary osteoarthritis."
+   ]
+  },
+  {
+   "h": "Embryological development",
+   "p": "The limb skeleton forms from mesoderm through endochondral ossification. The femoral head develops from a cartilaginous model.",
+   "b": [
+    "Limb buds appear in the fourth week from lateral plate mesoderm.",
+    "Mesenchymal cells condense to form a hyaline cartilage model of the femur.",
+    "Primary ossification centres appear in the diaphysis during embryonic life.",
+    "Secondary ossification centres form in the femoral head after birth.",
+    "Articular cartilage remains at the joint surface throughout life.",
+    "Blood vessels invade the cartilage model to replace it with bone."
+   ]
+  },
+  {
+   "h": "Gross anatomy and relations",
+   "p": "The femoral head is the rounded proximal end of the femur inside the acetabulum. It forms the hip joint.",
+   "b": [
+    "The femoral head articulates with the acetabulum of the hip bone.",
+    "The femoral neck connects the head to the shaft at an angle of about 125 degrees.",
+    "The ligamentum teres runs from the acetabular fossa to the fovea on the head.",
+    "The hip joint capsule attaches to the acetabular labrum and femoral neck.",
+    "The retinacular vessels travel along the femoral neck to supply the head.",
+    "The sciatic nerve lies posterior to the hip joint."
+   ]
+  },
+  {
+   "h": "Blood supply",
+   "p": "The femoral head receives blood mainly from the medial femoral circumflex artery. This supply is easily damaged.",
+   "b": [
+    "The medial femoral circumflex artery gives retinacular branches along the femoral neck.",
+    "These branches enter the head through small foramina and supply most of the bone.",
+    "The ligamentum teres artery contributes a small vessel to the head in some people.",
+    "The lateral femoral circumflex artery supplies part of the head through accessory vessels.",
+    "Femoral neck fractures can tear the retinacular vessels and cause avascular necrosis.",
+    "Dislocation of the hip can also disrupt the main blood supply to the head."
+   ]
+  },
+  {
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "Bone is innervated by sensory nerves that carry pain from ischaemia and pressure. Lymphatics drain bone marrow toward regional nodes.",
+   "b": [
+    "Femoral head receives articular branches from the femoral and obturator nerves.",
+    "Humeral head is supplied by branches of the axillary and suprascapular nerves.",
+    "Pain fibres in periosteum signal deep aching pain when marrow pressure rises.",
+    "Lymphatic drainage from the hip follows the femoral and iliac vessel groups.",
+    "Shoulder lymphatics drain mainly to axillary nodes along the humeral vessels.",
+    "Nerve supply does not cause AVN but transmits the characteristic joint pain."
+   ]
+  },
+  {
+   "h": "Histology and microanatomy",
+   "p": "Living bone contains osteocytes in lacunae that depend on blood flow for oxygen and nutrients. Ischaemia kills these cells and leaves empty spaces.",
+   "b": [
+    "Osteocytes sit in lacunae and die within hours to days when blood supply stops.",
+    "Empty lacunae are the microscopic hallmark of avascular bone necrosis.",
+    "Marrow fat cells also undergo ischaemic necrosis in early AVN.",
+    "Repair attempts show new bone formation around dead trabeculae.",
+    "Creeping substitution replaces necrotic trabeculae with viable bone over months.",
+    "Failure of repair leads to microfracture and subchondral collapse."
+   ]
+  },
+  {
+   "h": "Functions and biomechanics",
+   "p": "The femoral and humeral heads form ball-and-socket joints that transmit body weight and arm loads through articular cartilage to bone.",
+   "b": [
+    "Femoral head transmits upper body weight to the acetabulum during standing and walking.",
+    "Humeral head allows shoulder rotation and elevation through its glenoid articulation.",
+    "Articular cartilage distributes load and reduces friction in both joints.",
+    "Subchondral bone supports cartilage and resists compressive forces.",
+    "Loss of blood supply weakens the subchondral plate and risks collapse.",
+    "Collapse changes joint congruence and causes secondary osteoarthritis."
+   ]
+  },
+  {
+   "h": "Applied anatomy and clinical correlations",
+   "p": "AVN is bone death from loss of blood supply, most often in the femoral head after trauma, steroid use or alcohol excess.",
+   "b": [
+    "Femoral neck fracture can disrupt the medial femoral circumflex artery and cause AVN.",
+    "Humeral head AVN may follow proximal humerus fracture or shoulder dislocation.",
+    "Corticosteroids and heavy alcohol use are major non-traumatic risk factors.",
+    "Sickle cell disease causes vaso-occlusion and AVN of femoral or humeral heads.",
+    "Early groin or shoulder pain with limited movement suggests AVN.",
+    "MRI is the most sensitive test; X-ray may be normal in early disease.",
+    "Core decompression helps early disease; joint replacement treats advanced collapse."
    ],
    "t": [
     {
-     "a": "MRI of the affected joint",
-     "b": "Does the bone show a double‑line sign? Positive indicates early AVN before radiographic changes."
+     "a": "Plain X-ray",
+     "b": "Shows sclerosis, cysts, crescent sign or femoral head collapse in later stages."
     },
     {
-     "a": "Plain radiograph",
-     "b": "Is there subchondral lucency or crescent sign? Positive suggests later stage disease."
+     "a": "MRI",
+     "b": "Detects early marrow oedema and necrosis before X-ray changes appear."
+    },
+    {
+     "a": "CT scan",
+     "b": "Defines subchondral fracture and collapse when surgical planning is needed."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The most used system is the Ficat‑Arlet classification, ranging from stage I (MRI only) to stage IV (joint collapse with arthritis).",
+   "h": "glance",
    "b": [
-    "Stage I: normal X‑ray, MRI abnormal.",
-    "Stage II: sclerosis or cysts on X‑ray, no collapse.",
-    "Stage III: subchondral fracture (crescent sign), early collapse.",
-    "Stage IV: secondary osteoarthritis."
+    "Organism: Not applicable; AVN is not an infection.",
+    "Spread: Not applicable; AVN does not spread between people.",
+    "Key test: MRI for early detection; X-ray for late collapse.",
+    "First-line treatment: Core decompression early; total joint replacement advanced."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "AVN results from any condition that blocks blood flow to bone.",
+   "h": "Common injuries and pathology",
+   "p": "Avascular necrosis means bone death from loss of blood supply. It most often affects the femoral head and can follow trauma, steroid use, alcohol excess or sickle cell disease.",
    "b": [
-    "Trauma (femoral neck fracture) – most common acute cause.",
-    "Chronic steroid use – frequent in low‑resource settings for asthma, nephrotic syndrome.",
-    "Alcohol excess – especially binge drinking.",
-    "Sickle cell disease – vaso‑occlusion in marrow.",
-    "HIV infection or antiretroviral therapy.",
-    "Tuberculosis of the hip or femur.",
-    "Malaria‑related sequestration in endemic areas."
+    "Femoral neck fracture disrupts the medial femoral circumflex artery, cutting blood supply to the femoral head.",
+    "Steroid use and heavy alcohol intake cause fat emboli and raised intraosseous pressure, reducing perfusion.",
+    "Sickle cell vaso-occlusion produces repeated bone infarcts, especially in the femoral and humeral heads.",
+    "Bone infarcts cause marrow necrosis, then subchondral collapse and secondary osteoarthritis.",
+    "Disuse and steroid-related AVN may affect both hips; post-traumatic AVN is usually unilateral."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report deep, progressive joint pain that worsens with weight‑bearing and improves with rest, often with limited range of motion.",
+   "h": "Imaging and examination",
+   "p": "Plain X-ray is often normal early, while MRI detects AVN before structural change. Examination shows limited, painful hip rotation and a painful limp or antalgic gait.",
    "b": [
-    "Pain initially intermittent, later constant.",
-    "Crepitus or grinding may appear as collapse occurs."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Imaging is central; labs help identify underlying causes.",
-   "b": [
-    "Blood count, ESR/CRP to rule out infection.",
-    "Lipid profile if steroid‑induced AVN suspected."
+    "MRI is the most sensitive test; it shows low-signal marrow before X-ray changes appear.",
+    "X-ray stage I is normal; stage II shows sclerosis or cysts without collapse.",
+    "Stage III shows subchondral fracture, seen as a crescent sign, with early femoral head collapse.",
+    "Stage IV shows femoral head flattening, acetabular changes and joint-space narrowing.",
+    "Examine passive internal rotation; pain and restriction are early signs of hip joint disease.",
+    "Compare both hips and look for limb shortening or external rotation deformity in advanced collapse."
    ],
    "t": [
     {
-     "a": "Complete blood count",
-     "b": "Is there anemia or leukocytosis? Helps detect sickle cell crisis or infection."
+     "a": "MRI",
+     "b": "Confirms early AVN; abnormal marrow signal with normal X-ray means early disease."
     },
     {
-     "a": "Serum lipid panel",
-     "b": "Elevated triglycerides support steroid‑related AVN pathophysiology."
+     "a": "Plain X-ray",
+     "b": "Shows sclerosis, cysts, crescent sign or collapse; normal film does not exclude early AVN."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unchecked AVN can lead to joint collapse, secondary osteoarthritis, and loss of ambulation.",
+   "h": "Variations and congenital anomalies",
+   "p": "AVN is acquired, not congenital, but anatomy and disease alter risk. The femoral head depends mainly on the medial femoral circumflex artery via retinacular vessels.",
    "b": [
-    "Sudden increase in pain indicating fracture.",
-    "Rapid loss of hip motion suggesting collapse."
+    "The ligamentum teres artery supplies only a small part of the femoral head and cannot maintain it alone.",
+    "Retinacular vessels run along the femoral neck and are easily damaged by femoral neck fractures.",
+    "Children have a metaphyseal epiphyseal artery that regresses with skeletal maturity.",
+    "Sickle cell disease increases AVN risk in the femoral and humeral heads from repeated infarction.",
+    "Lupus and other autoimmune diseases raise AVN risk, often with steroid treatment.",
+    "Discoid or abnormal femoral head shape may alter stress distribution but is not a cause of AVN."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, protect the joint, and consider surgical options when collapse is advanced.",
+   "h": "Exam approach",
+   "p": "Ask about hip or groin pain, limp, trauma, steroids, alcohol and sickle cell disease. Inspect gait, then assess hip range of movement, especially internal rotation, and compare sides.",
    "b": [
-    "Stop steroids if possible; switch to steroid‑sparing agents.",
-    "Limit weight‑bearing and use crutches.",
-    "Bisphosphonates (e.g., alendronate) to reduce bone resorption – avoid in renal failure.",
-    "Core decompression for early stages.",
-    "Total hip arthroplasty for stage III‑IV disease."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular clinical review and imaging every 6‑12 months monitor progression.",
-   "b": [
-    "Encourage smoking cessation and moderate alcohol.",
-    "Manage sickle cell with hydroxyurea to reduce vaso‑occlusion.",
-    "Screen high‑risk patients (steroid users, trauma) early with MRI."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that cause hip pain and limited motion may mimic AVN.",
-   "b": [
-    "Transient osteoporosis of the hip – pain resolves, no collapse.",
-    "Septic arthritis – inflammatory signs, positive joint fluid culture.",
-    "Hip osteoarthritis – joint space narrowing without necrosis."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Early disease may have normal X‑ray, leading to false reassurance.",
-   "b": [
-    "Normal plain film does not exclude AVN; MRI is required if suspicion remains.",
-    "Elevated ESR/CRP may be absent in non‑infectious AVN, so normal values do not rule out disease."
+    "Inspect for antalgic gait, limb shortening and fixed external rotation deformity.",
+    "Palpate for tenderness over the greater trochanter and groin; true joint pain is deep in the groin.",
+    "Test active and passive hip flexion, abduction and internal rotation; pain limits movement early.",
+    "Perform Thomas test to distinguish fixed flexion contracture from hip flexion.",
+    "Check knee and spine to exclude referred pain from lumbar or knee pathology.",
+    "Log roll the hip gently; pain on rotation suggests intra-articular hip disease."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden worsening hip pain with inability to bear weight",
-  "New onset fever with joint pain",
-  "Rapid loss of joint motion"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is MRI preferred over X‑ray in early AVN?",
-   "a": "MRI detects marrow edema and the double‑line sign before any bone changes appear on X‑ray."
+   "q": "What is avascular necrosis?",
+   "a": "Death of bone tissue caused by loss of blood supply, most often affecting the femoral head."
   },
   {
-   "q": "Can AVN heal without surgery?",
-   "a": "In early stages, core decompression and off‑loading may halt progression, but many patients eventually need joint replacement."
+   "q": "Which imaging test is best for early diagnosis?",
+   "a": "MRI is more sensitive than X-ray and detects early changes before X-ray becomes abnormal."
   },
   {
-   "q": "Is alcohol a direct cause of AVN?",
-   "a": "Chronic heavy drinking raises fat emboli risk and impairs blood flow, making it a recognized risk factor."
+   "q": "What are common risk factors?",
+   "a": "Corticosteroid use, excessive alcohol intake, sickle cell disease, trauma such as femoral neck fracture, and chronic immunosuppression."
+  },
+  {
+   "q": "What is the crescent sign?",
+   "a": "A subchondral fracture seen on X-ray indicating early collapse of the bone surface."
+  },
+  {
+   "q": "What is the main treatment for early disease?",
+   "a": "Core decompression may preserve the joint in early stages."
+  },
+  {
+   "q": "What is done for advanced disease?",
+   "a": "Total joint replacement, most often total hip replacement, is used when collapse or severe arthritis is present."
   }
  ],
  "exam": [
-  "Describe the Ficat‑Arlet stages of avascular necrosis and their radiographic features.",
-  "List the three most common causes of AVN and explain the pathophysiologic link for each.",
-  "Explain why a normal plain radiograph does not exclude early AVN and which test you would order next."
+  "What is avascular necrosis? — Death of bone tissue due to loss of blood supply, most often affecting the femoral head.",
+  "Which joint is most commonly affected? — The femoral head, causing groin pain and limited hip movement.",
+  "Which imaging test detects disease earliest? — MRI, because X-ray may be normal in stage I.",
+  "What does stage I show? — Normal X-ray with abnormal MRI.",
+  "What does stage II show? — Sclerosis or cysts on X-ray without collapse.",
+  "What does stage III show? — Subchondral fracture, called the crescent sign, with early collapse.",
+  "What does stage IV show? — Advanced collapse with secondary osteoarthritis on X-ray.",
+  "What are major risk factors? — Corticosteroids, alcohol, sickle cell disease, femoral neck trauma, and chronic immunosuppression.",
+  "What is a typical presentation? — Insidious groin or shoulder pain, worse with weight bearing, with reduced joint movement.",
+  "How is it distinguished from septic arthritis? — AVN is usually insidious without fever or effusion; septic arthritis is acute with fever and a painful swollen joint.",
+  "Why is early diagnosis important? — It allows joint-preserving treatment such as core decompression before collapse.",
+  "When is total hip replacement indicated? — For advanced disease with collapse or disabling osteoarthritis."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with sickle cell disease has severe groin pain and limited hip movement. X-ray is normal. Which investigation best detects early avascular necrosis of the femoral head?",
+   "o": [
+    "CT scan",
+    "MRI",
+    "Bone scan",
+    "Ultrasound",
+    "Plain radiograph"
+   ],
+   "a": 1,
+   "e": "MRI shows marrow infarction before radiographic changes; CT and bone scan are less sensitive early, ultrasound does not image bone marrow, and plain radiographs are normal in stage I."
+  },
+  {
+   "q": "A patient on long-term corticosteroids develops hip pain. X-ray shows a subchondral crescent line without femoral head collapse. Which AVN stage is this?",
+   "o": [
+    "Stage I",
+    "Stage II",
+    "Stage III",
+    "Stage IV",
+    "Stage V"
+   ],
+   "a": 2,
+   "e": "Stage III includes subchondral fracture or crescent sign with early collapse; stage I has normal X-ray, stage II has sclerosis or cysts without collapse, and stage IV has advanced collapse."
+  },
+  {
+   "q": "A 40-year-old woman with systemic lupus erythematosus on steroids has insidious groin pain worse with weight bearing. Which finding supports avascular necrosis rather than septic arthritis?",
+   "o": [
+    "Fever and joint effusion",
+    "Pain out of proportion to examination with normal temperature",
+    "Warm swollen knee with morning stiffness",
+    "Symmetrical small joint swelling",
+    "Acute monoarthritis with leukocytosis"
+   ],
+   "a": 1,
+   "e": "AVN typically causes insidious groin pain without fever or effusion; fever and effusion suggest sepsis, symmetrical small joint swelling suggests rheumatoid disease, and acute monoarthritis suggests crystal or septic arthritis."
+  },
+  {
+   "q": "Which mechanism best explains avascular necrosis of the femoral head?",
+   "o": [
+    "Autoimmune synovial proliferation",
+    "Bacterial seeding of the joint",
+    "Interruption of blood supply causing bone infarction",
+    "Urate crystal deposition",
+    "Ligamentous laxity causing instability"
+   ],
+   "a": 2,
+   "e": "AVN is bone death from loss of blood supply; synovial proliferation occurs in rheumatoid arthritis, seeding in septic arthritis, crystals in gout, and laxity is not a cause of AVN."
+  },
+  {
+   "q": "A patient with AVN has femoral head collapse with acetabular involvement and degenerative changes. Which management is most appropriate?",
+   "o": [
+    "Core decompression",
+    "Observation with analgesia",
+    "Total hip replacement",
+    "Joint aspiration",
+    "Bisphosphonates alone"
+   ],
+   "a": 2,
+   "e": "Total hip replacement is indicated for advanced collapse with arthritis; core decompression is for early precollapse disease, observation for mild symptoms, aspiration for infection, and bisphosphonates are not definitive treatment."
+  },
+  {
+   "q": "Which condition is an important look-alike of avascular necrosis but typically presents with symmetrical small joint inflammation and positive serology?",
+   "o": [
+    "Septic arthritis",
+    "Gout",
+    "Rheumatoid arthritis",
+    "Osteoarthritis",
+    "Fibromyalgia"
+   ],
+   "a": 2,
+   "e": "Rheumatoid arthritis causes symmetrical inflammatory small joint arthritis with serologic markers; AVN causes focal hip or shoulder pain, septic arthritis is acute monoarthritis, gout causes podagra, and osteoarthritis is non-inflammatory."
+  },
+  {
+   "q": "A 34-year-old man with sickle cell disease has insidious groin pain and limited hip internal rotation. X-ray is normal. MRI shows abnormal femoral head signal without collapse. Which stage is this?",
+   "o": [
+    "Stage I",
+    "Stage II",
+    "Stage III",
+    "Stage IV",
+    "Stage V"
+   ],
+   "a": 0,
+   "e": "Stage I is normal X-ray with abnormal MRI and no collapse. Stage II has X-ray sclerosis or cysts without collapse. Stage III shows subchondral fracture or early collapse."
+  },
+  {
+   "q": "A patient on long-term prednisolone develops hip pain. MRI confirms early avascular necrosis without collapse. Which management preserves the joint best at this stage?",
+   "o": [
+    "Total hip replacement",
+    "Core decompression",
+    "Observation only",
+    "Open reduction internal fixation",
+    "Arthrodesis"
+   ],
+   "a": 1,
+   "e": "Core decompression is used for early disease before collapse to reduce pressure and preserve the joint. Total hip replacement is reserved for advanced disease with collapse or severe arthritis."
+  },
+  {
+   "q": "A 55-year-old woman with lupus on chronic steroids has end-stage avascular necrosis with femoral head collapse and severe pain. Which treatment is most appropriate?",
+   "o": [
+    "Core decompression",
+    "Bisphosphonates",
+    "Total hip replacement",
+    "Core decompression plus bisphosphonates",
+    "Continue steroids only"
+   ],
+   "a": 2,
+   "e": "Total hip replacement is indicated for advanced disease with collapse and disabling pain. Core decompression works best before collapse. Bisphosphonates are not definitive treatment."
+  },
+  {
+   "q": "A 28-year-old woman with systemic lupus erythematosus on high-dose steroids presents with hip pain. Which factor most increases her avascular necrosis risk?",
+   "o": [
+    "Young age",
+    "Female sex",
+    "Chronic high-dose steroid use",
+    "SLE alone",
+    "NSAID use"
+   ],
+   "a": 2,
+   "e": "Chronic high-dose corticosteroid use is a major risk factor for avascular necrosis. SLE and female sex may contribute but are less directly causal than steroid exposure."
+  },
+  {
+   "q": "A patient with avascular necrosis of the femoral head has pain out of proportion to examination findings. Which investigation is most sensitive for early detection?",
+   "o": [
+    "Plain X-ray",
+    "CT scan",
+    "MRI",
+    "Bone scan",
+    "Ultrasound"
+   ],
+   "a": 2,
+   "e": "MRI is the most sensitive test for early avascular necrosis and can detect changes before X-ray abnormalities appear. X-ray is often normal in early disease."
+  },
+  {
+   "q": "A 40-year-old man with sickle cell disease has chronic shoulder pain and limited movement. X-ray shows humeral head changes. What is the likely cause?",
+   "o": [
+    "Repeated vaso-occlusive infarction",
+    "Rheumatoid arthritis",
+    "Septic arthritis",
+    "Gout",
+    "Osteoporosis"
+   ],
+   "a": 0,
+   "e": "Repeated vaso-occlusive crises in sickle disease can cause bone infarction and avascular necrosis of the humeral head. Rheumatoid arthritis is usually symmetric, septic arthritis is acute with fever, and gout typically affects the first toe."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 32-year-old man with sickle cell disease presents with severe groin pain and limited hip movement. X-ray is normal. What is the most likely diagnosis and best initial imaging?",
+   "marks": 5,
+   "answer": "Avascular necrosis of the femoral head due to vaso-occlusion. MRI is the best initial imaging because it detects early bone infarction before X-ray changes appear."
+  },
+  {
+   "q": "A patient on long-term corticosteroids develops hip pain. X-ray shows a subchondral crescent line without collapse. What AVN stage is this and what does the crescent sign represent?",
+   "marks": 5,
+   "answer": "Stage III avascular necrosis. The crescent sign represents a subchondral fracture with early collapse of the femoral head."
+  },
+  {
+   "q": "A 45-year-old woman has stage II femoral head AVN. Name two joint-preserving management options and one indication for total hip replacement.",
+   "marks": 5,
+   "answer": "Core decompression and protected weight-bearing with analgesia. Total hip replacement is indicated for advanced disease with femoral head collapse or severe arthritis."
+  },
+  {
+   "q": "A patient with shoulder pain after trauma has normal X-ray but MRI shows humeral head infarction. What is the diagnosis and why is MRI preferred over X-ray early?",
+   "marks": 5,
+   "answer": "Avascular necrosis of the humeral head. MRI detects marrow oedema and infarction early, while X-ray may remain normal until late structural changes occur."
+  },
+  {
+   "q": "List four risk factors for avascular necrosis of the femoral head.",
+   "marks": 5,
+   "answer": "Long-term corticosteroid use, excessive alcohol intake, femoral neck fracture or dislocation, sickle cell disease, and other causes of vascular occlusion or thrombosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe avascular necrosis of the femoral head under the following headings: causes, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Long-term systemic corticosteroid use, excessive alcohol intake, femoral neck fracture or hip dislocation, sickle cell disease and other haemoglobinopathies, coagulopathies, radiation therapy, decompression sickness and chronic immunosuppression. Idiopathic cases also occur. **Pathophysiology (4 marks)** Interruption of the blood supply to the femoral head causes osteocyte and marrow cell death. Repetitive vaso-occlusive crises, fat emboli or thrombosis produce ischaemia. Dead bone undergoes creeping substitution and repair, weakening the subchondral support. **Clinical features (4 marks)** Insidious groin or buttock pain, often worse with weight bearing and relieved by rest. Pain may be referred to the knee. Progressive limp, restricted internal rotation and abduction, and limb shortening occur as collapse develops. **Investigations (4 marks)** Plain X-ray may be normal early and later shows sclerosis, cysts, subchondral crescent sign, femoral head collapse and joint space narrowing. MRI is the most sensitive early investigation and defines staging. CT helps assess collapse when surgery is planned. **Management (4 marks)** Early disease: protected weight-bearing, analgesia and core decompression to reduce pressure and promote revascularisation. Advanced disease with collapse or secondary osteoarthritis: total hip replacement. Treat underlying causes such as sickle cell disease and stop corticosteroids or alcohol where possible. **Complications (4 marks)** Progressive femoral head collapse, severe hip osteoarthritis, chronic pain, limp, limb shortening, fixed flexion deformity and loss of independence. Surgical risks include infection, dislocation, prosthesis loosening and leg-length discrepancy."
+  }
  ],
  "related": [
+  "Femoral neck fracture",
   "Osteoarthritis",
-  "Traumatic hip fracture",
+  "Septic arthritis",
   "Sickle cell disease",
-  "Steroid-induced bone disease",
+  "Corticosteroid therapy",
   "Core decompression",
-  "Total hip arthroplasty"
+  "Total hip replacement",
+  "Humeral head avascular necrosis"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "anatomy",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

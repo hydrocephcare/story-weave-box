@@ -1,163 +1,459 @@
 {
  "medical": true,
+ "clinicalScope": "Bleeding from upper GI tract above the duodenojejunal flexure, requiring urgent assessment and risk stratification",
+ "title": "Upper GI Bleeding",
  "subject": "Medicine",
- "summary": "Upper gastrointestinal bleeding (UGIB) is bleeding proximal to the ligament of Treitz, presenting with hematemesis or melena. Prompt assessment, risk stratification, and targeted therapy reduce mortality.",
+ "summary": "Plain language: Vomiting blood or passing black stool from an upper gut source. Technical: Acute hemorrhage proximal to the ligament of Treitz, presenting as hematemesis, melena, or occult blood, needing urgent resuscitation and endoscopy.",
  "aka": [
-  "UGIB",
-  "Upper GI bleed"
+  "Acute upper GI bleed",
+  "Hematemesis/Melena syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Source",
+   "b": "Proximal to ligament of Treitz"
+  },
+  {
+   "a": "First test",
+   "b": "Endoscopy within 24h"
+  },
+  {
+   "a": "High risk",
+   "b": "Rockall score ≥8 or GBS ≥12"
+  },
+  {
+   "a": "Key cause",
+   "b": "Peptic ulcer disease"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "UGIB is any hemorrhage originating above the ligament of Treitz, identified by vomiting blood, coffee‑ground material, or melena, and confirmed with endoscopy.",
+   "h": "Definition and classification",
+   "p": "Bleeding from the upper gastrointestinal tract, defined as a source proximal to the ligament of Treitz (duodenojejunal flexure). It presents as acute hemorrhage, typically with hematemesis, melena, or occult blood loss, requiring urgent assessment and risk stratification.",
    "b": [
-    "Endoscopy within 24 h is the gold‑standard for diagnosis and source localisation."
-   ],
+    "Bleeding proximal to ligament of Treitz defines UGIB",
+    "Hematemesis indicates upper source with fresh blood",
+    "Melena suggests slow upper bleed, black tarry stool",
+    "Occult blood may present with iron-deficiency anemia",
+    "Forrest classification grades endoscopic stigmata of rebleeding",
+    "Rockall score stratifies mortality risk from 0 to 100+"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "UGIB accounts for emergency admissions worldwide; in East Africa, etiology differs from high-income settings due to infection and vascular burden.",
+   "b": [
+    "Peptic ulcer disease is the most common cause globally",
+    "Variceal bleed common in hepatitis B/C endemic regions",
+    "Incidence rises with age and NSAID use prevalence",
+    "East Africa: varices and ulcer disease share top etiology",
+    "Rural hospitals see more delayed presentations than urban",
+    "Mortality higher in low-resource settings due to delayed care"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Peptic ulcer disease, portal hypertension, and mucosal injury from medications or illness disrupt the gastric or duodenal mucosa, leading to acute hemorrhage.",
+   "b": [
+    "Peptic ulcer: NSAID use and H. pylori infection",
+    "Varices: portal hypertension from chronic liver disease",
+    "Gastric erosions: severe physiological stress (trauma, sepsis)",
+    "Mallory-Weiss tear: retching or vomiting episodes",
+    "Dieulafoy lesion: abnormal submucosal vessel",
+    "Risk factors: age >60, anticoagulants, alcohol abuse"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Mucosal integrity fails when aggressive factors overwhelm defensive barriers, exposing submucosal vessels or causing ulcer crater formation, which then erodes into arterial branches.",
+   "b": [
+    "H. pylori damages gastric mucosa, reducing defense",
+    "NSAIDs inhibit prostaglandin synthesis, impairing mucosal blood flow",
+    "Portal hypertension distends submucosal veins, risking rupture",
+    "Stress erosions form from mucosal ischemia during shock",
+    "Mallory-Weiss tear results from mucosal laceration at gastroesophageal junction",
+    "Bleeding stops spontaneously if clot forms over defect"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "UGIB originates proximal to the ligament of Treitz. Grossly, blood appears bright red (hematemesis) or dark tarry (melena) per rectum. Microscopically, the gastric or duodenal mucosa shows erosion, ulceration, or vascular ectasia; underlying mucosa may show chronic inflammation or architectural distortion from prior injury.",
+   "b": [
+    "Peptic ulcer crater: deep mucosal break with possible penetration into muscularis",
+    "Gastric erosion: superficial mucosal loss exposing submucosal vessels",
+    "Duodenal ulcer: crater often posterior near duodenal bulb",
+    "Mallory-Weiss tear: mucosal laceration at gastroesophageal junction",
+    "Esophageal varices: dilated submucosal veins with thin walls",
+    "Dieulafoy lesion: large tortuous submucosal artery without ulcer"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Presentation depends on bleed severity and upper GI source. Mild bleeds may present only with iron-deficiency anemia found on routine testing. Severe bleats cause hematemesis (vomiting frank blood or coffee-ground material) or melena (black, foul-smelling stool). Shock signs include tachycardia, hypotension, pallor, and oliguria.",
+   "b": [
+    "Hematemesis: vomiting blood, may be bright red or coffee-ground",
+    "Melena: black, tarry stool from digested blood",
+    "Occult blood: positive fecal occult blood test without visible stool change",
+    "Syncope: sudden collapse if massive acute bleed",
+    "Epigastric pain: common with ulcer-related bleeds",
+    "Dizziness/weakness: from hypovolemia and anemia"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History should elicit bleed characteristics, preceding events, and comorbidities. Key historical features include timing relative to meals, alcohol use, NSAID or aspirin use, and history of liver disease. Examination focuses on volume status and source clues.",
+   "b": [
+    "Ask: onset, volume, relation to food or antacids",
+    "Alcohol history: risk for varices and Mallory-Weiss tears",
+    "NSAID/aspirin use: precipitates peptic ulcer bleeds",
+    "Liver disease: risk for portal hypertension varices",
+    "Pulse: tachycardia out of proportion to blood loss early",
+    "Blood pressure: may be normal initially, drop late in shock"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging tests assess severity, anemia, and source. Endoscopy is gold standard for diagnosis and therapy. Risk scores (Rockall, Glasgow-Blatchford) guide urgency. Blood tests check hemoglobin, urea, and clotting. In low-resource settings, bedside hemoglobin and vital signs often drive decisions.",
    "t": [
     {
-     "a": "Nasogastric aspirate",
-     "b": "Does the patient have active upper GI blood? Presence of fresh blood suggests active bleed; clear aspirate does not rule out bleed."
+     "a": "Hemoglobin",
+     "b": "Detects anemia; low indicates ongoing or recent blood loss"
     },
     {
-     "a": "Upper endoscopy",
-     "b": "What is the bleeding source? Visualises lesion, allows classification (e.g., Forrest) and therapeutic intervention."
+     "a": "Urea (BUN)",
+     "b": "Urea elevated suggests upper GI source; ratio > 30:1 predicts ulcer bleed"
+    },
+    {
+     "a": "Fecal occult blood",
+     "b": "Screening test for hidden GI blood; positive supports UGIB diagnosis"
+    },
+    {
+     "a": "Rockall score",
+     "b": "Stratifies mortality risk; age, comorbidity, and shock factors"
+    },
+    {
+     "a": "Glasgow-Blatchford score",
+     "b": "Assesses need for intervention; based on clinical and lab findings"
+    },
+    {
+     "a": "Endoscopy",
+     "b": "Visualizes source; allows biopsy, cautery, or injection therapy"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Upper GI bleeding originates above the ligament of Treitz. Distinguish between bleeding from the oesophagus, stomach, and duodenum based on clinical features and risk factors.",
+   "b": [
+    "Peptic ulcer disease: NSAID or H. pylori related, often epigastric pain history",
+    "Gastric varices: liver cirrhosis, portal hypertension, often massive painless bleed",
+    "Mallory-Weiss tear: retching or vomiting history, mucosal laceration at gastro-oesophageal junction",
+    "Dieulafoy lesion: arterial ectasia without ulcer, rare but severe bleed",
+    "Oesophagitis or malignancy: dysphagia or weight loss may accompany",
+    "Rare causes: aorto-enteric fistula, coagulopathy, or vascular malformations"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Risk is stratified with the Glasgow–Blatchford Score (GBS) and the Rockall score; high scores predict need for intervention and mortality.",
+   "p": "Risk stratification guides urgency of endoscopy and need for critical care. The Rockall score predicts mortality and need for intervention.",
    "b": [
-    "GBS ≥ 12 or Rockall ≥ 8 = high‑risk, urgent endoscopy and possible ICU care."
-   ],
-   "t": [
-    {
-     "a": "Hemoglobin level",
-     "b": "Is the bleed severe? Hb < 8 g/dL (or a drop > 2 g/dL) indicates significant blood loss."
-    },
-    {
-     "a": "Blood pressure & pulse",
-     "b": "Is the patient unstable? Systolic BP < 90 mmHg or tachycardia > 100 bpm signals shock."
-    }
+    "Hemodynamic instability: systolic BP < 90 mmHg or orthostatic drop indicates severe bleed",
+    "Rockall score ≥ 8: high risk of mortality, warrants ICU and urgent endoscopy",
+    "Rockall score 0-2: low risk, outpatient management often safe",
+    "Child-Pugh class C or encephalopathy: variceal bleed high mortality, immediate resuscitation",
+    "Hemoglobin < 8 g/dL or falling trend: transfusion usually indicated",
+    "Urgent endoscopy within 24 hours for all high-risk patients"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Common causes are grouped by lesion type; peptic ulcer disease remains the leading cause worldwide, followed by varices and erosive disease.",
+   "h": "Management, step by step",
+   "p": "Initial resuscitation stabilises the patient; definitive treatment targets the bleeding source. Endoscopy is both diagnostic and therapeutic.",
    "b": [
-    "Peptic ulcer (NSAID use, H. pylori) – most frequent.",
-    "Portal hypertension varices – high mortality, common in hepatitis B/C endemic areas.",
-    "Gastric erosions from severe stress or infection (e.g., malaria, TB).",
-    "Mallory‑Weiss tear after retching – often in alcohol users.",
-    "Dieulafoy lesion – rare but can cause massive bleed."
+    "Secure airway, high-flow oxygen, and large-bore IV access for fluid resuscitation",
+    "Type and cross-match blood; transfuse packed cells if Hb < 8 g/dL or active coronary disease",
+    "Proton pump inhibitor infusion (e.g., omeprazole) reduces re-bleed risk after endoscopic therapy",
+    "Endoscopic therapies: clip application, thermal coagulation, or injection for visible stigmata",
+    "If varices: balloon tamponade as bridge, followed by endoscopic band ligation or sclerotherapy",
+    "Post-endoscopy: continue PPI, monitor vitals, and observe for re-bleed for at least 24 hours"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may have hematemesis, coffee‑ground vomitus, melena, or occult blood with anemia; symptoms can be subtle in chronic liver disease.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs aim to reduce acid, control varices, or reverse coagulopathy. Choices depend on the bleeding source and patient stability.",
    "b": [
-    "Sudden vomiting of bright red blood – active arterial bleed.",
-    "Coffee‑ground material – slower bleed, partially digested blood."
+    "Omeprazole: proton pump inhibitor, irreversibly blocks gastric H+/K+ ATPase, rapid acid suppression",
+    "Metronidazole: if H. pylori associated ulcer, eradicates bacteria, good oral absorption, short half-life",
+    "Octreotide or terlipressin: vasopressin analogues, reduce portal pressure in variceal bleed, short half-life",
+    "Vitamin K: reverses warfarin effect, oral or parenteral, monitoring INR required",
+    "Fresh frozen plasma: replaces clotting factors, used if INR elevated or massive transfusion",
+    "Tranexamic acid: antifibrinolytic, reduces re-bleed if given early within 3 hours of onset"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Initial labs guide resuscitation; endoscopy defines source; imaging is reserved for unstable patients when endoscopy is unavailable.",
+   "h": "Complications and red flags",
+   "p": "Upper GI bleeding can rapidly lead to hypovolemic shock from acute blood loss. Immediate red flags include hemodynamic instability, continued hematemesis or melena, and signs of peritonitis suggesting perforation.",
    "b": [
-    "CBC, coagulation profile, type & crossmatch – assess blood loss and need for transfusion.",
-    "Serum urea/creatinine – high urea suggests upper GI bleed."
-   ],
-   "t": [
-    {
-     "a": "CT angiography",
-     "b": "Can we localise bleeding when endoscopy is not possible? Shows active contrast extravasation; guides embolisation."
-    },
-    {
-     "a": "Liver function tests & viral serology",
-     "b": "Is portal hypertension likely? Abnormal LFTs or positive hepatitis markers raise suspicion for variceal bleed."
-    }
+    "Hemodynamic instability with tachycardia and hypotension",
+    "Continued hematemesis or passage of fresh blood per rectum",
+    "Melena indicating upper GI source with possible anemia",
+    "Signs of peritonitis if perforation has occurred",
+    "Rebleeding within 24 hours in high-risk patients",
+    "Development of acute kidney injury from hypoperfusion"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled hemorrhage can lead to hypovolemic shock, acute kidney injury, and death; re‑bleeding is common within 72 h.",
+   "h": "Special groups",
+   "p": "Management must be tailored in pregnancy, the elderly, and those with chronic organ disease. Pregnancy increases risk from stress erosions; the elderly have higher comorbidity bleeding risk.",
    "b": [
-    "Persistent hypotension despite fluids.",
-    "Drop in hemoglobin > 2 g/dL after initial resuscitation.",
-    "Signs of organ failure (altered mental status, oliguria)."
+    "Pregnancy: stress erosions and varices are main sources",
+    "Elderly: higher mortality from peptic ulcer bleeds",
+    "Kidney disease: increased risk of GI bleeding from anticoagulants",
+    "Liver disease: variceal bleeding from portal hypertension",
+    "HIV: higher risk from mucosal lesions and antiretrovirals",
+    "Breastfeeding: most hemostatic agents are safe, but assess infant exposure"
    ]
   },
   {
-   "h": "Management",
-   "p": "Stabilise the patient, correct coagulopathy, then treat the underlying lesion with endoscopic or pharmacologic therapy.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention targets H. pylori and NSAID risks; secondary prevention uses endoscopic therapy and acid suppression. Prognosis is good with early endoscopy, but rebleeding rates remain significant.",
    "b": [
-    "IV crystalloid bolus, then blood transfusion to maintain Hb > 8 g/dL (or > 7 g/dL in cirrhosis).",
-    "IV proton‑pump inhibitor (PPI) before endoscopy to reduce clot lysis.",
-    "Endoscopic therapy: injection, thermal coagulation, or clips for ulcers; band ligation for varices.",
-    "Octreotide infusion for variceal bleed – reduces portal pressure.",
-    "Avoid NSAIDs and correct H. pylori infection."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "After haemostasis, eradicate H. pylori, optimise acid suppression, and manage portal hypertension to prevent recurrence.",
-   "b": [
-    "Repeat endoscopy in 4–8 weeks for high‑risk ulcer lesions.",
-    "Beta‑blockers for variceal prophylaxis.",
-    "Educate on avoiding NSAIDs and alcohol."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic UGIB can lead to misdiagnosis.",
-   "b": [
-    "Lower GI bleed (e.g., colonic diverticulosis) – usually presents with bright red rectal bleeding, not melena.",
-    "Hematemesis from swallowed blood (epistaxis) – history of nosebleed helps differentiate."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain labs may appear normal despite serious bleed.",
-   "b": [
-    "Serum urea may be normal early in massive bleed, delaying suspicion.",
-    "Coagulation tests can be falsely normal in early liver disease; clinical judgement is essential."
+    "Primary: treat H. pylori, limit NSAID use, avoid aspirin if possible",
+    "Secondary: endoscopic cautery or band ligation for active bleeds",
+    "Tertiary: long-term PPIs and repeat endoscopy at 6-12 months",
+    "Vaccination: no specific vaccine for UGIB causes",
+    "Screening: upper GI endoscopy for high-risk varices in cirrhosis",
+    "Prognosis: mortality 5-10% with treatment, higher in rebleeding"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Persistent vomiting of blood or coffee‑ground material",
-  "Systolic blood pressure < 90 mmHg or heart rate > 120 bpm",
-  "Rapid drop in hemoglobin > 2 g/dL"
+  "vomiting blood or black material",
+  "passing black tarry stools",
+  "dizziness or fainting",
+  "abdominal pain with bleeding",
+  "signs of shock (cold sweat, fast pulse)",
+  "vomiting material that looks like coffee grounds"
  ],
  "faq": [
   {
-   "q": "Why give a PPI before endoscopy?",
-   "a": "It stabilises clots and reduces active bleeding, improving visualisation and outcomes."
+   "q": "What is the most common cause of UGIB in this setting?",
+   "a": "Peptic ulcer disease, often related to NSAID use or H. pylori infection."
   },
   {
-   "q": "When is octreotide indicated?",
-   "a": "For suspected or confirmed variceal bleeding to lower portal pressure."
+   "q": "How is severity assessed in resource-limited settings?",
+   "a": "Using the Glasgow-Blatchford Score (GBS) or Rockall score to identify high-risk patients needing urgent endoscopy."
   },
   {
-   "q": "Can a negative nasogastric aspirate rule out UGIB?",
-   "a": "No; a clear aspirate does not exclude bleeding, especially if the bleed is intermittent."
+   "q": "When should endoscopy be performed?",
+   "a": "Within 24 hours of admission for all stable patients; urgently for those with hemodynamic instability."
   }
  ],
  "exam": [
-  "Explain how the Glasgow–Blatchford Score guides urgent endoscopy in UGIB.",
-  "Describe the endoscopic treatment options for a Forrest Ia ulcer.",
-  "List the first‑line pharmacologic therapy for variceal bleeding and its mechanism."
+  "What is the definition of UGIB? — Bleeding from a source proximal to the ligament of Treitz (duodenojejunal flexure).",
+  "Name the most common cause of UGIB. — Peptic ulcer disease, frequently associated with NSAID use or H. pylori infection.",
+  "How is severity stratified in UGIB? — Using the Glasgow-Blatchford Score (GBS) or Rockall score; GBS ≥ 12 or Rockall ≥ 8 indicates high risk.",
+  "What are the red flag symptoms requiring urgent intervention? — Hematemesis, melena, hemodynamic instability, and signs of shock.",
+  "Why is endoscopic therapy preferred in UGIB? — It allows direct visualization, diagnosis, and therapeutic intervention (e.g., injection, cautery) to control bleeding.",
+  "What distinguishes variceal bleeding from peptic ulcer bleeding? — Variceal bleeding is associated with portal hypertension (often due to hepatitis B/C); peptic ulcer bleeding is related to acid-peptic disease.",
+  "Which drug class is generally avoided or used cautiously in UGIB and why? — Non-steroidal anti-inflammatory drugs (NSAIDs) are avoided as they impair platelet function and can worsen mucosal injury.",
+  "What is the role of proton pump inhibitors (PPIs) in UGIB management? — High-dose IV PPIs are used to reduce gastric acidity, promoting clot stability and re-epithelialization, especially in peptic ulcer-related bleeding.",
+  "Describe the initial resuscitation steps for a patient with UGIB. — Secure airway, establish IV access, obtain blood samples (group and screen), and administer fluid resuscitation as needed."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old man with known cirrhosis presents with hematemesis. Which finding on examination best indicates portal hypertension as the cause?",
+   "o": [
+    "Epigastric tenderness with guarding",
+    "Caput medusae with abdominal wall veins",
+    "Rebound tenderness in the right iliac fossa",
+    "Hypoactive bowel sounds with distension",
+    "Cullen's sign around the umbilicus"
+   ],
+   "a": 1,
+   "e": "Caput medusae indicates portosystemic collateral circulation from portal hypertension. Epigastric guarding suggests peritonitis. Rebound tenderness suggests acute abdomen. Hypoactive sounds indicate ileus. Cullen's sign is periumbilical bruising from ectopic pregnancy or trauma."
+  },
+  {
+   "q": "A 60-year-old woman presents with melena and orthostatic hypotension. Which investigation is the gold standard for diagnosis and source localisation in UGIB?",
+   "o": [
+    "Abdominal ultrasound",
+    "CT scan of the abdomen",
+    "Upper gastrointestinal endoscopy",
+    "Nuclear medicine tagged red cell scan",
+    "Plain abdominal X-ray"
+   ],
+   "a": 2,
+   "e": "Upper GI endoscopy is the gold-standard investigation for UGIB, allowing direct visualisation, biopsy, and therapeutic intervention. Ultrasound and CT are adjuncts. Nuclear scan localises obscure bleeding. Plain X-ray has limited role."
+  },
+  {
+   "q": "A 45-year-old man presents with massive hematemesis following binge drinking. Which condition is the most likely cause?",
+   "o": [
+    "Peptic ulcer disease",
+    "Esophageal varices",
+    "Mallory-Weiss tear",
+    "Gastric cancer",
+    "Dieulafoy lesion"
+   ],
+   "a": 2,
+   "e": "Mallory-Weiss tear classically occurs after retching or vomiting, often in alcohol users, presenting with hematemesis. Peptic ulcer typically has a gnawing epigastric pain history. Varices are painless unless ruptured. Dieulafoy is rare."
+  },
+  {
+   "q": "A 70-year-old man on long-term NSAIDs presents with melena. Which clinical score should be used to stratify risk and guide the need for urgent endoscopy?",
+   "o": [
+    "APACHE II score",
+    "SOFA score",
+    "Rockall score",
+    "Glasgow Coma Scale",
+    "CHA2DS2-VASc score"
+   ],
+   "a": 2,
+   "e": "The Rockall score stratifies UGIB risk based on age, shock, and comorbidity. APACHE II and SOFA are general ICU scores. Glasgow Coma Scale assesses consciousness. CHA2DS2-VASc is for atrial fibrillation stroke risk."
+  },
+  {
+   "q": "A patient with UGIB has a Rockall score of 5. Which statement best reflects the implication of this score?",
+   "o": [
+    "Low risk; discharge home without endoscopy",
+    "Moderate risk; elective endoscopy within 72 hours",
+    "High risk; urgent endoscopy and possible ICU care",
+    "Very high risk; immediate surgical intervention",
+    "Fatal prognosis regardless of treatment"
+   ],
+   "a": 2,
+   "e": "A Rockall score ≥ 8 indicates high risk requiring urgent endoscopy and possible ICU care. A score of 5 indicates moderate risk, warranting early endoscopy but not necessarily ICU admission. The exact threshold for 'high risk' is 8 or more."
+  },
+  {
+   "q": "A 50-year-old man presents with acute onset hematemesis and syncope. Vital signs show tachycardia and hypotension. What is the most appropriate immediate management step?",
+   "o": [
+    "Administer high-dose proton pump inhibitor intravenously and observe",
+    "Resuscitate with blood products and fluids, then proceed to urgent endoscopy",
+    "Order a barium swallow study first",
+    "Perform urgent exploratory laparotomy",
+    "Start oral iron therapy and discharge"
+   ],
+   "a": 1,
+   "e": "The patient is hemodynamically unstable (tachycardia and hypotension), requiring resuscitation with fluids and blood products before endoscopy. High-dose PPIs are adjunctive but not definitive for unstable patients. Barium swallow delays definitive diagnosis. Surgery is not first-line."
+  },
+  {
+   "q": "A 55-year-old man with known cirrhosis presents with hematemesis. What is the most likely source of bleeding?",
+   "o": [
+    "Peptic ulcer disease",
+    "Esophageal varices",
+    "Gastric cancer",
+    "Mallory-Weiss tear",
+    "Dieulafoy lesion"
+   ],
+   "a": 1,
+   "e": "Esophageal varices are the most common cause of UGIB in patients with cirrhosis and portal hypertension. Peptic ulcer is the most common overall cause but less likely in this context. Gastric cancer typically presents insidiously. Mallory-Weiss tears are associated with retching. Dieulafoy lesion is rare."
+  },
+  {
+   "q": "Which scoring system should prompt urgent endoscopy within 24 hours for a patient with UGIB?",
+   "o": [
+    "Rockall score ≥ 8",
+    "Rockall score ≥ 5",
+    "Glasgow-Blatchford score ≥ 12",
+    "Child-Pugh score ≥ 7",
+    "Mallory-Weiss bleeding score"
+   ],
+   "a": 0,
+   "e": "A Rockall score ≥ 8 indicates high risk and warrants urgent endoscopy and possible ICU care. The Glasgow-Blatchford score predicts the need for intervention but does not define high-risk requiring urgent endoscopy in the same way. Child-Pugh assesses liver disease severity."
+  },
+  {
+   "q": "A patient presents with melena and hemodynamic instability. What is the immediate management priority?",
+   "o": [
+    "Administer high-dose proton pump inhibitor",
+    "Resuscitate with blood products and fluids",
+    "Perform urgent colonoscopy",
+    "Order abdominal CT scan",
+    "Schedule elective endoscopy"
+   ],
+   "a": 1,
+   "e": "Immediate resuscitation with blood products and fluids is the priority in hemodynamically unstable patients to restore perfusion. Endoscopy is performed after stabilization. Colonoscopy is for lower GI bleeding. CT is not the immediate priority."
+  },
+  {
+   "q": "A patient with UGIB is found to have an H. pylori infection. What is the appropriate management?",
+   "o": [
+    "Eradicate H. pylori after the acute bleeding episode",
+    "Eradicate H. pylori immediately during admission",
+    "H. pylori treatment is not indicated in UGIB",
+    "Test and treat only if peptic ulcer disease is confirmed",
+    "H. pylori eradication prevents re-bleeding from varices"
+   ],
+   "a": 0,
+   "e": "H. pylori eradication is recommended after the acute bleeding episode has been resolved, as part of definitive treatment for peptic ulcer disease. Eradicating during acute bleeding is not standard. H. pylori is not a cause of variceal bleeding."
+  },
+  {
+   "q": "Which of the following is a recognized complication of untreated UGIB?",
+   "o": [
+    "Chronic kidney disease",
+    "Hypovolemic shock",
+    "Iron deficiency anemia only",
+    "Acute pancreatitis",
+    "Pulmonary embolism"
+   ],
+   "a": 1,
+   "e": "Hypovolemic shock is a direct and life-threatening complication of significant UGIB due to blood loss. Chronic kidney disease may develop later from volume depletion but is not the acute complication. Iron deficiency anemia is a long-term consequence, not the acute emergency."
+  },
+  {
+   "q": "A patient presents with massive hematemesis following an episode of intense retching. Which diagnosis is most likely?",
+   "o": [
+    "Peptic ulcer perforation",
+    "Esophageal variceal bleed",
+    "Mallory-Weiss tear",
+    "Gastric outlet obstruction",
+    "Acute pancreatitis"
+   ],
+   "a": 2,
+   "e": "Mallory-Weiss tear classically presents with hematemesis or melena after an episode of retching or vomiting, often in alcohol users. Peptic ulcer perforation presents with sudden abdominal pain. Variceal bleeds are associated with liver disease, not specifically retching."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four common causes of UGIB in low-resource settings.",
+   "marks": 5,
+   "answer": "Peptic ulcer disease (NSAID use, H. pylori), portal hypertension varices (hepatitis B/C endemic), gastric erosions (severe stress, malaria, TB), and Mallory-Weiss tear (retching, alcohol use)."
+  },
+  {
+   "q": "What is the definition of hematemesis in UGIB?",
+   "marks": 5,
+   "answer": "Hematemesis is the vomiting of blood, which may be fresh red or altered (coffee-ground) depending on the speed of bleeding and gastric emptying time."
+  },
+  {
+   "q": "Describe the clinical significance of melena in UGIB.",
+   "marks": 5,
+   "answer": "Melena is black, tarry stool indicating upper GI bleeding; it results from hemoglobin oxidation as blood passes through the intestine, typically appearing 6-24 hours after onset."
+  },
+  {
+   "q": "What are the Rockall score components used for risk stratification in UGIB?",
+   "marks": 5,
+   "answer": "The Rockall score includes age, shock on admission, comorbidity, and endoscopic findings (varix, stigmata of recent hemorrhage) to predict mortality and need for intervention."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Upper Gastrointestinal Bleeding: Causes, Pathophysiology, and Management.",
+   "marks": 20,
+   "answer": "Epidemiology and Causes: 5 marks Upper GI bleeding (proximal to ligament of Treitz) commonly results from peptic ulcer disease (NSAIDs, H. pylori), portal hypertension varices (hepatitis B/C endemic areas), gastric erosions (severe stress, infection), Mallory-Weiss tears (retching, alcohol), and Dieulafoy lesion. Portal hypertension varices carry high mortality in resource-limited settings. Pathophysiology of Shock: 5 marks Bleeding leads to hypovolemia, triggering compensatory tachycardia, vasoconstriction, and cold extremities. Massive hemorrhage reduces cardiac output, causing hypotension and end-organ hypoperfusion. Replacement of >20% blood volume initiates decompensated shock. Clinical Features and Diagnosis: 5 marks Patients present with hematemesis (vomited blood, fresh or coffee-ground) or melena (black tarry stool). Assessment includes vital signs, hemodynamic stability, and risk stratification using Rockall or GBS scores. Endoscopy within 24 hours is gold standard for source localisation and therapeutic intervention. Management: 5 marks Initial resuscitation with IV fluids and blood transfusion if haemodynamically unstable. Acid-suppressive therapy (PPI) for peptic ulcer sources. Endoscopic therapy (clipping, injection) for active bleeding or stigmata. Emergency endoscopic band ligation for varices; vasoferrin or terlipressin as adjuvant. Surgical referral for failed endoscopic control. Complications: 5 marks Re-bleeding, aspiration pneumonia, acute kidney injury from hypoperfusion, and mortality related to underlying cause (varices vs ulcer). Early endoscopy and risk stratification reduce mortality."
+  }
  ],
  "related": [
   "Peptic ulcer disease",
   "Portal hypertension",
   "Hepatitis B",
+  "Hepatitis C",
   "H. pylori infection",
-  "Coagulopathy in liver disease",
-  "Acute kidney injury"
+  "Mallory-Weiss tear",
+  "Dieulafoy lesion",
+  "Gastrointestinal endoscopy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

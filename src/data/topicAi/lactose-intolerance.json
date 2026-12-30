@@ -1,161 +1,450 @@
 {
  "medical": true,
- "title": "Lactose Intolerance in Children",
- "subject": "Paediatrics",
- "summary": "Lactose intolerance is a common cause of osmotic diarrhoea in older children and adults, caused by insufficient lactase activity. Diagnosis relies on clinical pattern and simple bedside tests, with limited laboratory support in low‑resource settings.",
+ "clinicalScope": "Lactose intolerance due to lactase deficiency in older children and adults in East African low-resource hospitals",
+ "title": "Lactose Intolerance Physiology",
+ "subject": "Physiology",
+ "summary": "Lactose intolerance means the gut cannot digest milk sugar well, causing bloating and watery diarrhoea after dairy. Technically, low lactase enzyme leaves lactose unabsorbed, drawing water into the bowel and feeding gas-producing bacteria.",
  "aka": [
-  "Lactase deficiency",
-  "Primary lactose malabsorption"
+  "Primary lactase deficiency",
+  "Adult-type hypolactasia",
+  "Secondary lactase deficiency"
+ ],
+ "glance": [
+  {
+   "a": "Enzyme defect",
+   "b": "Lactase brush-border deficiency in small intestine"
+  },
+  {
+   "a": "Sugar fate",
+   "b": "Unabsorbed lactose causes osmotic diarrhoea and bacterial gas"
+  },
+  {
+   "a": "Bedside clue",
+   "b": "Symptoms improve when milk is removed from the diet"
+  },
+  {
+   "a": "Main types",
+   "b": "Primary genetic adult loss or secondary loss after gut injury"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Lactose intolerance is the inability to digest lactose due to reduced intestinal lactase activity, leading to osmotic diarrhoea, abdominal pain and gas after ingestion of lactose‑containing foods.",
+   "h": "Overview and homeostasis",
+   "p": "Lactose intolerance is the clinical syndrome caused by insufficient intestinal lactase to digest dietary lactose. It disrupts carbohydrate handling in the small bowel and colon without causing intestinal inflammation.",
    "b": [
-    "Primary (genetic) lactase deficiency – most common in adults, rare in infants fed cow's milk.",
-    "Secondary lactase deficiency – follows intestinal injury (e.g., gastroenteritis, celiac disease, HIV enteropathy)."
+    "Lactase is a brush-border enzyme on small intestinal villi that splits lactose into glucose and galactose.",
+    "Primary lactase deficiency is genetic, common in adults, and rare in infants fed cow's milk.",
+    "Secondary lactase deficiency follows intestinal injury such as gastroenteritis, celiac disease, or HIV enteropathy.",
+    "Unabsorbed lactose remains in the gut lumen and acts as an osmotic agent.",
+    "Colonic bacteria ferment lactose, producing hydrogen, carbon dioxide, and short-chain fatty acids.",
+    "Symptoms include bloating, abdominal cramps, flatulence, and watery diarrhoea after dairy intake."
+   ]
+  },
+  {
+   "h": "Normal physiology step by step",
+   "p": "Dietary lactose is a disaccharide that must be split before absorption across the small intestinal epithelium. Intact lactose cannot be absorbed efficiently by enterocytes.",
+   "b": [
+    "Lactose from milk reaches the small intestine unchanged because salivary and gastric enzymes do not digest it.",
+    "Lactase located on the brush border hydrolyses lactose into glucose and galactose.",
+    "Glucose and galactose are absorbed through enterocyte transporters into the bloodstream.",
+    "When lactase activity is low, lactose passes intact into the colon.",
+    "Colonic bacteria ferment lactose into gas and short-chain fatty acids.",
+    "Unabsorbed lactose holds water in the lumen, producing osmotic diarrhoea."
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "Lactase is encoded by the LCT gene and its expression is controlled by a nearby regulatory region. Reduced enzyme expression leaves substrate in the bowel lumen.",
+   "b": [
+    "The LCT gene produces lactase-phlorizin hydrolase in small intestinal enterocytes.",
+    "LCT expression normally falls after weaning in genetically predisposed people.",
+    "Lactase sits on the apical brush-border membrane of villous enterocytes.",
+    "Hydrolysis breaks the beta-glycosidic bond of lactose into absorbable monosaccharides.",
+    "Unabsorbed lactose increases luminal osmolarity and draws water into the bowel.",
+    "Bacterial fermentation produces gas, causing distension, cramps, and flatulence."
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "Lactase expression is developmentally regulated rather than acutely controlled by meals. Intestinal injury can reduce enzyme supply temporarily or persistently.",
+   "b": [
+    "Lactase activity is high in infancy and declines after weaning in primary adult-type hypolactasia.",
+    "No short-term feedback increases lactase when lactose intake rises.",
+    "Mucosal damage from infection or inflammation reduces lactase-producing villous surface area.",
+    "Enzyme activity may recover as the intestinal lining heals after secondary causes.",
+    "Perianal irritation and itching can occur from acidic stool in lactase-deficient children.",
+    "Symptom severity depends on residual lactase activity, lactose dose, and colonic flora."
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Lactose is a disaccharide found in milk. Undigested lactose reaches the colon, where bacteria ferment it and draw water into the bowel, causing osmotic diarrhoea.",
+   "b": [
+    "Small intestine brush border normally breaks lactose into glucose and galactose for absorption into blood.",
+    "Colonic bacteria ferment unabsorbed lactose, producing hydrogen, carbon dioxide and short-chain fatty acids.",
+    "Fermentation products increase colonic gas and osmotic load, leading to watery diarrhoea and abdominal distension.",
+    "Repeated diarrhoea can cause fluid and electrolyte loss, especially in young children and people with limited access to oral rehydration.",
+    "Perianal skin irritation may occur from acidic stool in children with lactase deficiency.",
+    "Symptoms improve when lactose is removed from the diet and return after lactose reintroduction."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Lactase activity is highest at birth and usually declines after weaning in genetically predisposed populations. Intestinal injury can also reduce lactase temporarily or persistently.",
+   "b": [
+    "Primary lactase deficiency is genetic and common in adults, especially in populations with low historical dairy intake.",
+    "Secondary lactase deficiency follows intestinal mucosal injury such as gastroenteritis, celiac disease or HIV enteropathy.",
+    "Congenital lactase deficiency is rare and presents in infancy with severe diarrhoea after breast or formula milk.",
+    "Lactase expression may recover after the underlying intestinal injury heals, depending on severity and cause.",
+    "Age, ethnicity and gastrointestinal disease influence the likelihood and degree of lactose malabsorption.",
+    "Cow milk intolerance in young children is uncommon except in specific subgroups with acute lactose intolerance."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Insufficient lactase leaves lactose unabsorbed in the small intestine lumen. The unabsorbed sugar exerts an osmotic effect and is fermented by colonic bacteria.",
+   "b": [
+    "Lactase deficiency prevents hydrolysis of lactose into glucose and galactose at the brush border.",
+    "Unabsorbed lactose retains water in the intestinal lumen, producing osmotic diarrhoea that improves with fasting.",
+    "Colonic fermentation of lactose generates hydrogen, methane and short-chain fatty acids.",
+    "Gas production causes bloating, borborygmi, flatulence and crampy abdominal pain.",
+    "Acidic stool can irritate the perianal skin, particularly in children.",
+    "Osmotic diarrhoea stops when lactose intake stops, distinguishing it from secretory diarrhoea."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Symptoms appear after consuming lactose-containing foods and vary with the amount ingested and residual lactase activity. They are gastrointestinal and non-systemic.",
+   "b": [
+    "Abdominal pain and cramping typically occur 30 minutes to two hours after lactose ingestion.",
+    "Bloating, audible bowel sounds and excessive flatus result from bacterial fermentation.",
+    "Watery osmotic diarrhoea develops without fever or blood in the stool.",
+    "Perianal rash and itching may occur in children with acidic stools.",
+    "Mild disease causes occasional bloating; moderate disease causes daily diarrhoea and pain.",
+    "Severe disease causes persistent watery diarrhoea with risk of dehydration, especially in low-resource settings."
    ],
    "t": [
     {
-     "a": "Stool osmotic gap (if lab available)",
-     "b": "Is diarrhoea osmotic? – Gap > 100 mOsm/kg suggests unabsorbed solutes like lactose."
+     "a": "Hydrogen breath test",
+     "b": "Rises in exhaled hydrogen after lactose load indicate bacterial fermentation of unabsorbed lactose."
     },
     {
-     "a": "Trial of lactose‑free diet",
-     "b": "Does symptoms improve? – Symptom resolution within 48 h supports diagnosis when tests are unavailable."
+     "a": "Stool reducing substances",
+     "b": "Positive result suggests unabsorbed carbohydrate in stool, supporting carbohydrate malabsorption."
+    },
+    {
+     "a": "Elimination and rechallenge",
+     "b": "Symptom improvement on lactose-free diet and recurrence after reintroduction supports clinical diagnosis."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by symptom burden and impact on nutrition.",
+   "h": "Investigations and interpretation",
+   "p": "Lactose intolerance means the small intestine lacks enough lactase enzyme to digest lactose, so undigested sugar draws water into the gut and causes diarrhoea. Confirmation uses symptom response to lactose removal and, where available, hydrogen breath testing.",
    "b": [
-    "Mild: occasional bloating, no weight loss.",
-    "Moderate: daily diarrhoea, abdominal pain, possible perianal dermatitis.",
-    "Severe: persistent watery diarrhoea, dehydration, growth faltering."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Identify whether the lactase deficiency is primary, secondary or congenital.",
-   "b": [
-    "Primary genetic lactase non‑persistence – common after age 5 in many African populations.",
-    "Secondary deficiency after acute gastroenteritis (rotavirus, bacterial dysentery).",
-    "Chronic intestinal disease – celiac disease, HIV enteropathy, TB enteritis, schistosomiasis.",
-    "Medication‑induced – prolonged antibiotics, metronidazole."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms appear 30 min–2 h after lactose ingestion and improve with fasting.",
-   "b": [
-    "Osmotic diarrhoea – watery, large volume, no blood.",
-    "Abdominal cramping, bloating, flatulence.",
-    "Perianal rash or itching from frequent stools.",
-    "Failure to thrive in chronic cases."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Use simple bedside tools first; reserve laboratory tests for atypical or severe cases.",
+    "Hydrogen breath test answers whether lactose is malabsorbed; a rise of 20 parts per million or more above baseline after lactose is positive.",
+    "Lactose tolerance blood test answers whether blood glucose rises after lactose; a rise of less than 20 milligrams per decilitre supports intolerance.",
+    "Stool reducing substances answer whether unabsorbed carbohydrate is present; a positive result supports but does not prove lactose intolerance.",
+    "Stool pH answers whether colonic fermentation is occurring; a pH below 5.5 suggests carbohydrate malabsorption.",
+    "Elimination diet answers whether symptoms improve without lactose; clear improvement after two weeks supports the diagnosis.",
+    "Acid stool with perianal irritation in a child suggests lactose malabsorption rather than infection alone."
+   ],
    "t": [
     {
-     "a": "Stool microscopy",
-     "b": "If microscopy unavailable, treat empirically for Giardia in endemic areas."
+     "a": "Hydrogen breath test",
+     "b": "Rise of 20 parts per million or more above baseline after lactose indicates malabsorption."
     },
     {
-     "a": "Serology for celiac disease (tTG IgA) – if lab exists",
-     "b": "Is there an autoimmune cause? – Positive test prompts gluten‑free diet and further work‑up."
+     "a": "Lactose tolerance blood test",
+     "b": "Glucose rise below 20 milligrams per decilitre after lactose supports lactase deficiency."
+    },
+    {
+     "a": "Stool reducing substances",
+     "b": "Positive result indicates unabsorbed carbohydrate in stool."
+    },
+    {
+     "a": "Stool pH",
+     "b": "Below 5.5 suggests colonic fermentation of unabsorbed lactose."
+    },
+    {
+     "a": "Elimination diet",
+     "b": "Symptom improvement after two weeks without lactose supports diagnosis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that require urgent referral.",
+   "h": "Clinical applications",
+   "p": "In East African and low-resource hospitals, adult primary lactase deficiency is common and usually needs no expensive testing. Distinguish it from secondary causes such as persistent diarrhoea, celiac disease or HIV enteropathy.",
    "b": [
-    "Severe dehydration or electrolyte imbalance.",
-    "Weight loss >10 % or growth faltering.",
-    "Persistent blood in stool or fever – suggests IBD or infection.",
-    "Failure to improve after 2 weeks of lactose‑free diet."
+    "Ask about bloating, cramps and watery diarrhoea within 30 minutes to two hours after milk or dairy.",
+    "Note symptom improvement when milk is avoided and recurrence when dairy is reintroduced.",
+    "Check for weight loss, bloody stool or fever; these suggest another diagnosis and need further work-up.",
+    "In children, look for perianal rash and itching associated with acidic stools.",
+    "Treat secondary lactose intolerance by managing the underlying intestinal injury; primary intolerance is lifelong.",
+    "Advise lactose-reduced or fermented dairy such as yoghurt, which many patients tolerate better."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, then provide dietary modification and symptomatic care.",
+   "h": "Common misconceptions",
+   "p": "Lactose intolerance is not cow's milk protein allergy and does not cause anaphylaxis or hives. Most children with acute diarrhoea can continue to tolerate milk except a small subgroup with transient lactase deficiency.",
    "b": [
-    "Lactose‑free or reduced‑lactose diet – remove milk, cheese, yoghurt; use lactose‑free formulas for infants.",
-    "Gradual re‑introduction of small lactose amounts to assess tolerance.",
-    "Oral rehydration solution (ORS) for diarrhoea – maintain hydration without glucose overload.",
-    "Probiotic (Lactobacillus rhamnosus) – may reduce gas and improve stool consistency.",
-    "If secondary cause identified (e.g., Giardia), give appropriate antimicrobial therapy."
+    "Lactose intolerance is enzyme deficiency, not immune allergy to milk protein.",
+    "It does not cause blood or mucus in stool; those features suggest infection or inflammatory bowel disease.",
+    "It does not cause malnutrition directly unless dairy is removed without replacement.",
+    "Most infants fed cow's milk do not have primary lactase deficiency; it is rare before weaning.",
+    "Breath testing is not mandatory; diagnosis can be clinical in low-resource settings.",
+    "Lactose intolerance is not the same as celiac disease, though both can follow intestinal injury."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor growth, nutritional status and symptom recurrence.",
+   "h": "Exam approach",
+   "p": "Present a focused history linking symptoms to dairy intake, then examine for dehydration and signs of alternative diagnoses. Propose a lactose-free trial and name investigations only where available.",
    "b": [
-    "Review weight and height every 4–6 weeks in infants; every 3 months in older children.",
-    "Educate caregivers on hidden lactose sources (medicines, processed foods).",
-    "Encourage calcium‑rich alternatives (leafy greens, fortified juices)."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that produce similar osmotic diarrhoea.",
-   "b": [
-    "Celiac disease – gluten‑triggered villous atrophy; serology and biopsy differentiate.",
-    "Giardiasis – foul‑smelling stools, travel history; stool antigen test.",
-    "Irritable bowel syndrome – pain without objective malabsorption; diagnosis of exclusion."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls in low‑resource settings.",
-   "b": [
-    "Hydrogen breath test may be falsely negative if recent antibiotics suppress gut flora.",
-    "Stool osmotic gap can be normal if mixed secretory‑osmotic diarrhoea is present.",
-    "Serology for celiac disease may be false‑negative in IgA deficiency; consider IgG‑based tests."
+    "Define lactose intolerance as lactase deficiency causing osmotic diarrhoea after lactose ingestion.",
+    "Distinguish primary adult-onset deficiency from secondary deficiency after gastroenteritis or enteropathy.",
+    "Classify diarrhoea as osmotic because it improves with fasting and stops when lactose is withdrawn.",
+    "List red flags: weight loss, blood in stool, fever, nocturnal diarrhoea.",
+    "Plan management: lactose restriction, calcium and vitamin D sources, treat underlying cause if secondary.",
+    "Prepare to explain that yoghurt and hard cheese are often tolerated because lactose is lower."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe dehydration, altered consciousness, or electrolyte disturbance.",
-  "Rapid weight loss or failure to thrive despite diet changes.",
-  "Blood in stool, persistent fever, or signs of systemic infection."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can a breast‑fed infant be lactose intolerant?",
-   "a": "True primary lactase deficiency is rare in infants; secondary intolerance may follow severe gastroenteritis."
+   "q": "What is lactose intolerance?",
+   "a": "Inability to digest lactose due to low lactase enzyme activity, causing osmotic diarrhoea after dairy intake."
   },
   {
-   "q": "Is lactose intolerance the same as a milk allergy?",
-   "a": "No. Lactose intolerance is a digestive enzyme problem; milk allergy is an IgE‑mediated immune reaction."
+   "q": "How does it differ from cow's milk protein allergy?",
+   "a": "Lactose intolerance is an enzyme deficiency causing diarrhoea and bloating; milk allergy is an immune reaction that can cause rash, wheeze or anaphylaxis."
   },
   {
-   "q": "How long should a lactose‑free trial be before concluding intolerance?",
-   "a": "At least 2 weeks of strict avoidance, with symptom resolution, then a supervised re‑challenge."
+   "q": "Can children with diarrhoea continue milk?",
+   "a": "Most children with acute diarrhoea tolerate milk; avoid only if symptoms clearly worsen after lactose or if secondary deficiency is severe."
+  },
+  {
+   "q": "How is it diagnosed in low-resource settings?",
+   "a": "By symptom pattern after dairy and improvement with lactose avoidance; hydrogen breath testing is rarely available."
+  },
+  {
+   "q": "What is the main management?",
+   "a": "Reduce or avoid lactose-containing foods; use lactose-free or fermented dairy if tolerated; treat underlying cause if secondary."
+  },
+  {
+   "q": "When is it secondary?",
+   "a": "After intestinal injury such as gastroenteritis, coeliac disease or HIV enteropathy; may improve as the gut heals."
   }
  ],
  "exam": [
-  "What bedside test would you perform to differentiate lactose intolerance from infectious diarrhoea? — A lactose challenge with observation of symptom onset; if positive, supports intolerance.",
-  "A 7‑year‑old with chronic diarrhoea improves on a lactose‑free diet but has growth faltering. What is your next step? — Investigate secondary causes (e.g., celiac serology, stool for Giardia) before labeling primary intolerance.",
-  "Why is a hydrogen breath test less reliable after recent antibiotic use? — Antibiotics alter colonic flora, reducing hydrogen production and giving false‑negative results.",
-  "Explain why oral rehydration solution is preferred over plain water in a child with osmotic diarrhoea. — ORS provides glucose‑facilitated sodium absorption, preventing electrolyte loss.",
-  "List three hidden sources of lactose that caregivers often miss. — Processed meats (relish), medications (tablet binders), fortified cereals.",
-  "A child presents with perianal rash and watery diarrhoea. How does this clue point toward lactose intolerance? — Frequent loose stools irritate perianal skin; the rash improves when lactose is removed.",
-  "Distinguish secondary lactase deficiency due to Giardia from primary deficiency in terms of management. — Treat Giardia with metronidazole; primary deficiency requires lifelong dietary modification.",
-  "What red‑flag symptom would prompt urgent referral for endoscopic evaluation? — Persistent blood in stool or weight loss >10 % despite dietary changes."
+  "Define lactose intolerance — reduced lactase activity causing undigested lactose to draw water into the bowel and ferment, producing osmotic diarrhoea, bloating and flatulence after dairy.",
+  "Distinguish primary from secondary lactase deficiency — primary is genetic and common in adults; secondary follows intestinal injury such as gastroenteritis, coeliac disease or HIV enteropathy and may reverse as the gut heals.",
+  "Explain why diarrhoea improves with fasting — unabsorbed lactose is an osmotic solute; stopping intake removes the osmotic load and reduces water secretion into the lumen.",
+  "List red flags that suggest another diagnosis — weight loss, blood in stool, nocturnal diarrhoea, fever or severe dehydration warrant assessment for coeliac disease, IBD, infection or other causes.",
+  "Describe the osmotic gap concept — unabsorbed carbohydrates increase stool osmotic pressure, drawing water and causing watery diarrhoea that stops with fasting.",
+  "Name conditions to exclude before attributing chronic diarrhoea to lactose intolerance — coeliac disease, inflammatory bowel disease, giardiasis, carcinoid and anatomic bowel defects.",
+  "Explain perianal irritation in children — unabsorbed lactose increases stool acidity and frequency, causing perianal rash and itching.",
+  "Describe a bedside diagnostic approach — remove lactose from the diet and observe symptom resolution, then reintroduce to confirm recurrence; hydrogen breath testing confirms but is often unavailable.",
+  "State management in low-resource settings — avoid or reduce lactose, use fermented dairy such as yoghurt if tolerated, ensure hydration and treat any underlying intestinal disease.",
+  "Explain why most children with acute diarrhoea can continue milk — lactose intolerance is uncommon in cow-milk-fed children except a small subgroup with acute secondary lactase deficiency.",
+  "Distinguish lactose intolerance from milk allergy — intolerance causes gastrointestinal symptoms only, while allergy involves immune mechanisms and may cause urticaria, wheeze or anaphylaxis.",
+  "Describe severity grading — mild is occasional bloating without weight loss; moderate is daily diarrhoea with abdominal pain and possible perianal dermatitis; severe is persistent watery diarrhoea with dehydration."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old adult develops bloating, abdominal cramps and watery diarrhoea within two hours of drinking milk. Symptoms improve during fasting and recur when milk is reintroduced. Which mechanism best explains this diarrhoea?",
+   "o": [
+    "Secretory diarrhoea from enterotoxin",
+    "Osmotic diarrhoea from unabsorbed lactose",
+    "Inflammatory diarrhoea from mucosal ulceration",
+    "Motility-related diarrhoea from bacterial overgrowth",
+    "Blood loss from intestinal inflammation"
+   ],
+   "a": 1,
+   "e": "Lactose is not absorbed because lactase is deficient, so it remains in the bowel lumen, holds water osmotically and causes diarrhoea that improves with fasting. Secretory diarrhoea does not reliably improve with fasting, and inflammation or blood loss are not typical of lactose intolerance."
+  },
+  {
+   "q": "A 35-year-old has chronic bloating and diarrhoea after dairy. Which bedside test best supports lactose intolerance in a low-resource hospital?",
+   "o": [
+    "Hydrogen breath test",
+    "Stool reducing substances",
+    "Trial of lactose-free diet with symptom resolution",
+    "Serum lactase level",
+    "Small-bowel biopsy"
+   ],
+   "a": 2,
+   "e": "A supervised lactose-free diet trial with symptom recurrence on reintroduction is practical and does not require laboratory equipment. Hydrogen breath testing may be unavailable, stool tests are non-specific, serum lactase is not used, and biopsy is invasive and not first-line."
+  },
+  {
+   "q": "A child recovers from acute gastroenteritis but develops diarrhoea after milk feeds. Which type of lactase deficiency is most likely?",
+   "o": [
+    "Primary congenital lactase deficiency",
+    "Primary adult-type hypolactasia",
+    "Secondary lactase deficiency",
+    "Cow's milk protein allergy",
+    "Infectious diarrhoea persisting from original illness"
+   ],
+   "a": 2,
+   "e": "Intestinal infection can injure the brush border and temporarily reduce lactase activity, causing secondary lactase deficiency after gastroenteritis. Primary adult-type deficiency presents in older children or adults, and allergy involves immune mechanisms rather than lactose malabsorption."
+  },
+  {
+   "q": "Which clinical feature is most suggestive of moderate rather than mild lactose intolerance?",
+   "o": [
+    "Occasional bloating after dairy",
+    "Daily diarrhoea with abdominal pain",
+    "Perianal rash and itching",
+    "Weight loss with fever",
+    "Blood in stool"
+   ],
+   "a": 1,
+   "e": "Moderate disease is defined by daily diarrhoea and abdominal pain; mild disease is occasional bloating without weight loss. Fever and blood suggest infection or inflammation, not uncomplicated lactose intolerance."
+  },
+  {
+   "q": "A patient with suspected lactose intolerance has watery diarrhoea that stops during fasting. Which other cause of osmotic diarrhoea should be excluded before attributing symptoms to lactose?",
+   "o": [
+    "Coeliac disease",
+    "Irritable bowel syndrome",
+    "Gastro-oesophageal reflux",
+    "Peptic ulcer disease",
+    "Diverticulosis"
+   ],
+   "a": 0,
+   "e": "Coeliac disease can cause malabsorption and secondary lactase deficiency and must be excluded. Reflux and peptic ulcer disease do not cause osmotic diarrhoea, and diverticulosis is not a standard alternative cause."
+  },
+  {
+   "q": "Which population has the highest prevalence of primary adult-type lactase deficiency?",
+   "o": [
+    "Northern European adults",
+    "East African adults",
+    "East Asian adults",
+    "South American children",
+    "Middle Eastern infants"
+   ],
+   "a": 2,
+   "e": "Primary adult-type hypolactasia is most common in East Asian adults and less common in Northern European populations. It is rare in infants, and prevalence varies by ancestry rather than being highest in children."
+  },
+  {
+   "q": "A 30-year-old adult has bloating, flatulence and watery diarrhoea within two hours of drinking milk. Symptoms resolve during fasting and recur when milk is reintroduced. What is the most likely mechanism?",
+   "o": [
+    "IgE-mediated milk allergy",
+    "Osmotic diarrhoea from unabsorbed lactose",
+    "Secretory diarrhoea from bacterial toxin",
+    "Inflammatory diarrhoea from mucosal ulceration",
+    "Motility disorder from autonomic neuropathy"
+   ],
+   "a": 1,
+   "e": "Lactose is not absorbed because lactase is deficient, so it remains in the bowel lumen, holds water and is fermented by bacteria. This is an osmotic diarrhoea that improves with fasting. Milk allergy is immune-mediated and usually causes urticaria, wheeze or vomiting; secretory diarrhoea persists during fasting; inflammatory diarrhoea causes blood or pus and systemic features."
+  },
+  {
+   "q": "A 10-year-old child recovering from acute watery diarrhoea now develops bloating and loose stools after cow's milk. Which type of lactase deficiency is most likely?",
+   "o": [
+    "Primary genetic lactase deficiency",
+    "Congenital lactase deficiency",
+    "Secondary lactase deficiency after intestinal injury",
+    "Lactose allergy",
+    "Pancreatic exocrine insufficiency"
+   ],
+   "a": 2,
+   "e": "Secondary lactase deficiency follows mucosal injury such as gastroenteritis and is usually temporary. Primary deficiency is common in adults but rare in young children fed cow's milk. Congenital deficiency presents from birth with severe diarrhoea after first milk feeds. Allergy and pancreatic insufficiency are different entities."
+  },
+  {
+   "q": "A 45-year-old with suspected lactose intolerance asks about long-term risks. Which complication is most directly associated with persistent severe disease?",
+   "o": [
+    "Osteoporosis from calcium avoidance",
+    "Dehydration and electrolyte disturbance",
+    "Small bowel lymphoma",
+    "Protein-losing enteropathy",
+    "Colonic strictures"
+   ],
+   "a": 1,
+   "e": "Persistent watery diarrhoea can cause dehydration and electrolyte disturbance, especially in children and in low-resource settings. Avoiding dairy may reduce calcium intake, but osteoporosis is not a direct complication of lactose intolerance. Lymphoma, protein-losing enteropathy and strictures are not features."
+  },
+  {
+   "q": "A breastfeeding mother reports infant diarrhoea, perianal rash and itching after feeds. Which group should be managed with caution before removing lactose from the diet?",
+   "o": [
+    "Adolescents",
+    "Exclusively breastfed infants",
+    "Elderly patients",
+    "Pregnant women",
+    "Healthcare workers"
+   ],
+   "a": 1,
+   "e": "Breast milk contains lactose and is the main nutrition in infancy; removing it can cause malnutrition. Primary lactase deficiency is rare in infants, so symptoms should be assessed carefully before dietary change. Adolescents, elderly patients and pregnant women can usually reduce lactose safely."
+  },
+  {
+   "q": "In a low-resource hospital with no hydrogen breath test, which bedside approach best supports the diagnosis?",
+   "o": [
+    "Trial of lactose-free diet with symptom recurrence on reintroduction",
+    "Serum lactose level after milk challenge",
+    "Stool pH below 5.5 alone",
+    "Abdominal ultrasound",
+    "Colonoscopy with biopsy"
+   ],
+   "a": 0,
+   "e": "A symptom diary with lactose avoidance followed by rechallenge is practical and relies on the typical pattern. Serum lactose is not a standard diagnostic test. Low stool pH may occur but is not specific and should not be used alone. Ultrasound and colonoscopy do not diagnose lactase deficiency."
+  },
+  {
+   "q": "A 60-year-old with lactose intolerance wants to reduce symptoms while maintaining nutrition. Which dietary measure is most appropriate?",
+   "o": [
+    "Avoid all milk and dairy permanently",
+    "Take lactase enzyme with every meal",
+    "Choose small amounts of lactose with meals and use lactose-free alternatives",
+    "Drink raw milk to increase natural lactase",
+    "Increase fructose intake to replace lactose"
+   ],
+   "a": 2,
+   "e": "Many adults tolerate small amounts of lactose, especially with meals, and lactose-free alternatives provide calcium without symptoms. Complete avoidance is unnecessary and may reduce calcium intake. Lactase supplements are not a standard meal-by-meal treatment in low-resource settings. Raw milk still contains lactose and may carry infection risk."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define lactose intolerance and state the enzyme deficiency responsible.",
+   "marks": 5,
+   "answer": "Lactose intolerance is the inability to digest lactose due to insufficient lactase activity in the small intestinal brush border. Undigested lactose remains in the lumen, draws water by osmosis, and is fermented by colonic bacteria, causing osmotic diarrhoea, bloating and flatulence."
+  },
+  {
+   "q": "Distinguish primary from secondary lactase deficiency.",
+   "marks": 5,
+   "answer": "Primary lactase deficiency is genetic, common in adults, and rare in infants fed cow's milk. Secondary lactase deficiency follows intestinal injury such as gastroenteritis, celiac disease or HIV enteropathy and may be temporary."
+  },
+  {
+   "q": "List three clinical features of lactose intolerance.",
+   "marks": 5,
+   "answer": "Bloating, abdominal pain, watery diarrhoea, flatulence and perianal rash or itching in children. Symptoms typically occur after consuming lactose-containing foods."
+  },
+  {
+   "q": "Name one bedside clue that diarrhoea is osmotic rather than secretory.",
+   "marks": 5,
+   "answer": "Osmotic diarrhoea improves with fasting because the unabsorbed solute is no longer ingested, whereas secretory diarrhoea persists during fasting."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigation, management and complications of lactose intolerance in an adult patient in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Primary lactase deficiency is genetic and most common in adults. Secondary lactase deficiency follows intestinal injury such as gastroenteritis, celiac disease or HIV enteropathy. Congenital lactase deficiency is rare. **Pathophysiology (4 marks)** Lactase normally splits lactose into glucose and galactose in the small intestinal brush border. When lactase is deficient, unabsorbed lactose increases luminal osmotic pressure, retains water, and reaches the colon where bacteria ferment it, producing gas and short-chain fatty acids. **Clinical features (4 marks)** Patients report bloating, abdominal pain, flatulence and watery diarrhoea after lactose intake. Children may develop perianal rash and itching. Severity ranges from occasional bloating without weight loss to persistent watery diarrhoea with dehydration. **Investigations (4 marks)** Diagnosis is mainly clinical, supported by symptom improvement after lactose avoidance and recurrence on reintroduction. In low-resource settings, hydrogen breath testing and lactose tolerance testing are often unavailable; stool reducing substances may be used but are not specific. **Management (4 marks)** Advise reduction or avoidance of lactose-containing milk and dairy according to individual tolerance. Treat the underlying cause in secondary deficiency. Ensure calcium intake from non-dairy sources where available. Oral rehydration is used if dehydration occurs. **Complications (4 marks)** Persistent diarrhoea can cause dehydration and electrolyte disturbance. Chronic avoidance of dairy without adequate substitution may reduce calcium intake and affect bone health. Severe illness is uncommon in adults."
+  }
  ],
  "related": [
-  "Celiac disease",
-  "Giardiasis",
-  "Irritable bowel syndrome",
-  "Secondary malabsorption syndromes",
-  "Nutritional deficiencies in children"
+  "Primary lactase deficiency",
+  "Secondary lactase deficiency",
+  "Osmotic diarrhoea",
+  "Coeliac disease",
+  "Acute gastroenteritis",
+  "HIV enteropathy",
+  "Cow's milk protein allergy",
+  "Inflammatory bowel disease"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-04",
+ "kind": "physiology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

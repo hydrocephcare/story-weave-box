@@ -1,120 +1,412 @@
 {
  "medical": true,
- "title": "Fluid Compartments and Clinical Fluid Management",
+ "clinicalScope": "Physiology of fluid compartments in adults and children in low‑resource hospitals",
+ "title": "Fluid Compartments Physiology",
  "subject": "Physiology",
- "summary": "Explains the distribution of water and electrolytes among body fluid compartments, how they shift in health and disease, and the bedside approach to assessing and managing fluid disorders in low‑resource settings.",
+ "summary": "The body’s water is divided into intracellular and extracellular spaces that exchange fluid by osmotic, hydrostatic and oncotic forces. Understanding these compartments guides assessment and safe fluid therapy in resource‑limited settings.",
  "aka": [
-  "body water compartments",
-  "intracellular vs extracellular fluid"
+  "Body water distribution"
+ ],
+ "glance": [
+  {
+   "a": "Compartments",
+   "b": "ICF ~40%, ECF ~20% of total body water"
+  },
+  {
+   "a": "ECF Subsets",
+   "b": "Plasma ≈5%, interstitial ≈15% of total body water"
+  },
+  {
+   "a": "Key Forces",
+   "b": "Osmotic, hydrostatic, oncotic gradients drive shifts"
+  },
+  {
+   "a": "Regulators",
+   "b": "ADH, RAAS, atrial natriuretic peptide maintain balance"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Total body water is ~60% of body weight, divided into intracellular (≈40%) and extracellular (≈20%) compartments, the latter further split into interstitial and plasma.",
+   "h": "Overview and homeostasis",
+   "p": "Fluid compartments are maintained by tightly regulated forces that keep cellular function stable. Disruption produces edema or dehydration.",
    "b": [
-    "Intracellular fluid (ICF): contains potassium, magnesium, phosphate; high protein content.",
-    "Extracellular fluid (ECF): plasma (≈5% TBW) and interstitial (≈15% TBW).",
-    "Fluid shifts are driven by osmotic, hydrostatic and oncotic forces."
+    "Total body water ≈60% of body weight in adult males, lower in females and children",
+    "ICF contains potassium, magnesium, phosphate; protein concentration high, limiting water movement",
+    "ECF divided into plasma (≈5% TBW) and interstitial (≈15% TBW) spaces",
+    "Capillary hydrostatic pressure pushes fluid into interstitium, opposed by plasma oncotic pressure",
+    "Osmotic gradients across semipermeable membranes move water toward higher solute concentration"
    ]
   },
   {
-   "h": "How it works",
-   "p": "Water moves across cell membranes by osmosis; across capillary walls by Starling forces (hydrostatic pressure pushes out, oncotic pressure pulls in).",
+   "h": "Normal physiology step by step",
+   "p": "Water moves sequentially from plasma to interstitium to cells under normal gradients.",
    "b": [
-    "Osmotic gradient: solute concentration difference.",
-    "Hydrostatic pressure: blood pressure in capillaries.",
-    "Oncotic pressure: plasma proteins, mainly albumin."
+    "Plasma water filtered at the arterial end of capillaries by hydrostatic pressure",
+    "Approximately 15% of filtered fluid remains in plasma; remainder enters interstitium",
+    "Lymphatics return ≈2 L/day of interstitial fluid to circulation, preventing accumulation",
+    "Cell membranes allow water entry via aquaporins following osmotic gradients",
+    "Intracellular volume adjusts rapidly to maintain osmolarity equal to extracellular osmolarity"
    ]
   },
   {
-   "h": "Regulation",
-   "p": "The kidneys, antidiuretic hormone (ADH), and the renin‑angiotensin‑aldosterone system (RAAS) maintain fluid balance and electrolyte composition.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Cell membranes and transport proteins control water and electrolyte fluxes at the molecular level.",
    "b": [
-    "ADH increases water reabsorption in collecting ducts.",
-    "RAAS promotes sodium and water retention, raising plasma volume.",
-    "Aldosterone acts on distal tubule to retain Na⁺ and excrete K⁺."
+    "Aquaporin‑1 in renal proximal tubule and endothelial cells facilitates rapid water movement",
+    "Na⁺/K⁺‑ATPase maintains intracellular potassium high, extracellular sodium high, creating osmotic drive",
+    "Na⁺/Cl⁻ cotransporters in epithelial cells regulate extracellular volume",
+    "Albumin contributes ≈75% of plasma oncotic pressure, limiting plasma filtration",
+    "Cellular volume sensors (e.g., volume‑regulated anion channels) trigger regulatory volume decrease or increase"
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Disturbances arise from loss, excess, or redistribution of fluid, leading to hypo‑ or hypervolemia, edema, or electrolyte imbalance.",
+   "h": "Regulation and feedback",
+   "p": "Hormonal systems sense changes in osmolality and volume, then adjust renal handling of water and sodium.",
    "b": [
-    "Dehydration: ICF loss >5% body weight (e.g., severe diarrhoea, malaria).",
-    "Hypervolemia: plasma expansion (e.g., heart failure, renal failure).",
-    "Third‑spacing: fluid sequestration in peritoneum (e.g., severe sepsis, hypoalbuminaemia)."
+    "ADH released from posterior pituitary when plasma osmolality >295 mOsm/kg, increases water reabsorption in collecting ducts",
+    "RAAS activated by decreased renal perfusion; angiotensin II causes vasoconstriction and aldosterone release",
+    "Aldosterone promotes Na⁺ reabsorption and K⁺ excretion in distal nephron, expanding extracellular volume",
+    "Atrial natriuretic peptide released by atrial stretch reduces Na⁺ reabsorption, increasing urinary water loss",
+    "Baroreceptor unloading in carotid sinus and aortic arch stimulates sympathetic tone, raising capillary hydrostatic pressure"
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Assessing fluid status guides resuscitation, diuresis, and chronic disease management, especially where labs are limited.",
+   "h": "Integration across organ systems",
+   "p": "Fluid compartments link cellular metabolism, cardiovascular dynamics and renal regulation. Shifts between intracellular and extracellular spaces affect blood pressure, tissue perfusion and electrolyte balance.",
    "b": [
-    "History: recent vomiting, diarrhoea, fever, urine output.",
-    "Exam: skin turgor, mucous membranes, jugular venous pressure, peripheral edema, shifting dullness.",
-    "Bedside: measure capillary refill, orthostatic vitals."
+    "Intracellular fluid (ICF) holds ~40% of total body water, rich in potassium, magnesium and phosphate, supporting cellular enzymatic reactions.",
+    "Extracellular fluid (ECF) comprises ~20% of total body water, divided into plasma (~5%) and interstitial (~15%) that nourish tissues.",
+    "Capillary hydrostatic pressure drives fluid out of plasma into interstitium; plasma oncotic pressure (albumin) pulls fluid back, maintaining equilibrium.",
+    "Osmotic gradients across cell membranes move water to equalize solute concentrations, crucial for neuronal and renal function.",
+    "Renin‑angiotensin‑aldosterone system (RAAS) and antidiuretic hormone (ADH) adjust ECF volume, indirectly influencing ICF via osmolar shifts."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Several physiological and environmental variables keep fluid distribution stable. In low‑resource settings, nutrition and infection modify these controls.",
+   "b": [
+    "Serum albumin concentration determines plasma oncotic pressure; hypoalbuminaemia reduces fluid reabsorption, causing edema.",
+    "Sodium intake governs extracellular osmolality; excess sodium expands ECF, pulling water from ICF.",
+    "ADH secretion responds to plasma osmolality and hypovolaemia, concentrating urine and conserving water.",
+    "Capillary permeability increases with inflammation, allowing proteins to leak and disrupting oncotic balance.",
+    "Temperature and fever raise metabolic rate, altering intracellular water content and electrolyte demands."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Disruption of the forces that govern fluid movement leads to compartmental overload or depletion, manifesting as oedema, dehydration or shock.",
+   "b": [
+    "Hypoalbuminaemia lowers oncotic pressure, causing plasma fluid to shift into interstitium, producing peripheral oedema and ascites.",
+    "Severe sodium loss (e.g., diarrhoea) reduces extracellular osmolality, pulling water into ICF and causing cellular swelling and hyponatraemia.",
+    "Heart failure elevates capillary hydrostatic pressure, pushing plasma into interstitial spaces, especially in lungs and lower limbs.",
+    "Sepsis increases capillary permeability, allowing proteins to escape, diminishing oncotic pull and generating third‑spacing.",
+    "ADH excess (SIADH) traps water in ECF, diluting sodium and leading to euvolaemic hyponatraemia with cellular overhydration."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients present with signs that reflect the dominant compartmental shift. bedside assessment focuses on volume status, skin changes and vital signs.",
+   "b": [
+    "Peripheral pitting oedema: gentle pressure leaves a transient indentation as interstitial fluid is displaced.",
+    "Shifting dullness: fluid in the abdomen makes the dependent flank dull while the upper flank remains resonant.",
+    "Dry mucous membranes, decreased skin turgor and tachycardia indicate intravascular volume depletion.",
+    "Jugular venous distension and crackles at lung bases suggest elevated hydrostatic pressure from fluid overload.",
+    "Altered mental status with normal blood pressure may signal cellular overhydration from hyponatraemia."
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Understanding where fluid resides helps interpret laboratory and bedside tests. Each test answers a specific compartmental question and guides therapy.",
+   "b": [
+    "Serum sodium indicates extracellular tonicity; low values suggest water excess or sodium loss.",
+    "Serum potassium reflects intracellular shifts; high values often signal extracellular movement from cells.",
+    "Serum albumin estimates oncotic pressure; <30 g/L predicts reduced plasma water retention.",
+    "Urine sodium concentration distinguishes renal from extrarenal sodium loss; <20 mmol/L suggests extrarenal cause.",
+    "Central venous pressure (if available) estimates intravascular volume; >12 cm H₂O suggests fluid overload."
    ],
    "t": [
     {
-     "a": "Capillary refill time",
-     "b": "Is perfusion adequate? >3 seconds suggests hypoperfusion and possible hypovolaemia."
+     "a": "Serum sodium",
+     "b": "Answers extracellular tonicity; normal 135‑145 mmol/L, low indicates hypotonic state, high indicates hypertonic state."
     },
     {
-     "a": "Orthostatic blood pressure",
-     "b": "Drop ≥20 mmHg systolic on standing indicates volume depletion."
+     "a": "Serum potassium",
+     "b": "Answers intracellular‑extracellular potassium shift; normal 3.5‑5.0 mmol/L, high suggests shift out of cells."
     },
     {
-     "a": "Urine dipstick for specific gravity",
-     "b": "High specific gravity (>1.030) supports dehydration when lab urine osmolality unavailable."
+     "a": "Serum albumin",
+     "b": "Answers plasma oncotic pressure; normal 35‑50 g/L, low reduces plasma water retention."
+    },
+    {
+     "a": "Urine sodium",
+     "b": "Answers renal sodium handling; <20 mmol/L indicates extrarenal loss, >40 mmol/L indicates renal loss."
+    },
+    {
+     "a": "Central venous pressure",
+     "b": "Answers intravascular volume status; 2‑6 cm H₂O normal, >12 cm H₂O suggests overload."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Examiners test integration of physiology with bedside assessment and rational fluid therapy.",
+   "h": "Clinical applications",
+   "p": "Fluid compartment knowledge directs resuscitation, maintenance and de‑resuscitation in low‑resource settings.",
    "b": [
-    "Differentiate hypovolaemia from distributive shock by skin temperature and capillary refill.",
-    "Explain why isotonic crystalloids expand the ECF first, then ICF.",
-    "State the danger of rapid over‑correction of hyponatraemia (osmotic demyelination)."
+    "Hypovolaemic shock: give isotonic crystalloids (0.9% saline or Ringer's lactate) to expand intravascular space rapidly.",
+    "Severe hypo‑albuminaemia with oedema: consider albumin infusion if available; otherwise restrict sodium and give diuretics cautiously.",
+    "Hypernatraemic dehydration: give hypotonic fluids (5% dextrose) slowly to avoid cerebral oedema.",
+    "Acute kidney injury with oliguria: assess urine sodium; low values favour pre‑renal cause, treat with fluids.",
+    "Pulmonary oedema: assess for high intravascular volume; use loop diuretic after careful fluid balance."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Students often mix up compartment percentages or misinterpret lab values, leading to inappropriate fluid choices.",
+   "b": [
+    "Total body water is not 100 % blood; only about 5 % is plasma, 15 % interstitial, 40 % intracellular.",
+    "Serum sodium does not measure total body sodium; it reflects water‑sodium balance in the extracellular space.",
+    "A low serum albumin always means protein loss; it can also result from dilution by excess fluid.",
+    "Urine output alone cannot determine volume status; consider urine sodium and clinical signs.",
+    "Giving hypotonic fluid to a patient with intracellular dehydration worsens cerebral oedema."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners test your ability to link physiology with bedside findings and rational fluid prescribing.",
+   "b": [
+    "State the three main fluid compartments and their approximate proportion of total body water.",
+    "Explain osmotic, hydrostatic and oncotic forces that drive fluid movement between compartments.",
+    "Interpret a serum sodium of 128 mmol/L with urine sodium 70 mmol/L; identify likely cause.",
+    "Describe the step‑wise plan for a patient with septic shock and low central venous pressure.",
+    "Identify the bedside sign that indicates interstitial fluid accumulation (pitting oedema).",
+    "Explain why rapid correction of hypernatraemia can cause cerebral oedema."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Unexplained sudden drop in blood pressure with altered mental status",
-  "Rapidly expanding abdominal girth with tense ascites",
-  "Severe dyspnoea with crackles suggesting pulmonary oedema"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does giving too much normal saline cause hyperchloraemic metabolic acidosis?",
-   "a": "Excess chloride replaces bicarbonate, lowering serum bicarbonate and causing a non‑anion‑gap acidosis."
+   "q": "What is the definition of a crystalloid solution?",
+   "a": "A sterile aqueous solution of electrolytes that freely crosses cell membranes and distributes according to tonicity."
   },
   {
-   "q": "What bedside sign suggests third‑spacing of fluid?",
-   "a": "Shifting dullness on percussion of the abdomen indicates free fluid in the peritoneal cavity."
+   "q": "Which compartment holds about 5 % of total body water?",
+   "a": "Plasma, the liquid component of blood, comprises roughly 5 % of total body water."
   },
   {
-   "q": "When is a colloid preferred over a crystalloid?",
-   "a": "In severe hypoalbuminaemia with oncotic pressure loss, a colloid can temporarily restore plasma oncotic pressure."
+   "q": "What are the two main forces that drive fluid movement between compartments?",
+   "a": "Hydrostatic pressure pushes fluid out of capillaries; oncotic pressure (plasma protein) pulls fluid back in."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with severe malaria presents with a capillary refill of 4 seconds and a BP drop of 25 mmHg on standing — discuss the immediate fluid assessment and resuscitation plan.",
-  "Explain how hypoalbuminaemia in a patient with nephrotic syndrome leads to peripheral oedema — include Starling forces.",
-  "A child with sickle cell disease develops acute chest syndrome and shows rising JVP and crackles — differentiate fluid overload from pulmonary infection and outline management.",
-  "Why is rapid correction of chronic hyponatraemia dangerous, and what rate is considered safe in a low‑resource setting?",
-  "Compare the effects of isotonic saline versus balanced crystalloid (e.g., Ringer's lactate) on serum chloride and acid‑base status.",
-  "In a patient with severe burns, describe the phases of fluid shift and the rationale for using a high‑ratio crystalloid resuscitation formula.",
-  "A patient on chronic diuretics presents with orthostatic hypotension and a urine specific gravity of 1.035 — identify the likely electrolyte disturbance and initial management.",
-  "Discuss how malaria‑induced dehydration can precipitate acute kidney injury and the key bedside investigations to detect early renal compromise."
+  "How does a hypotonic crystalloid distribute after infusion? — It expands the intracellular fluid first, then the extracellular fluid as water moves into cells.",
+  "What bedside sign suggests interstitial edema? — Pitting edema: pressure leaves a transient indentation that fills slowly.",
+  "Which laboratory value best reflects plasma oncotic pressure? — Serum albumin concentration.",
+  "Why is rapid infusion of large‑volume isotonic saline discouraged in severe heart failure? — It raises intravascular volume, increasing hydrostatic pressure and risk of pulmonary edema.",
+  "What distinguishes intracellular from extracellular fluid composition? — ICF is high in potassium, magnesium, phosphate; ECF is high in sodium, chloride, bicarbonate.",
+  "How does ADH affect fluid compartments? — ADH increases water reabsorption in collecting ducts, expanding extracellular volume.",
+  "What is the effect of hypoalbuminaemia on fluid distribution? — Reduced oncotic pressure favors movement of fluid into the interstitial space, causing edema.",
+  "When assessing a patient with suspected hypovolaemia, which physical finding is most reliable? — Flat neck veins with low central venous pressure.",
+  "Why is Ringer’s lactate preferred over normal saline for large resuscitation in trauma? — Its electrolyte composition more closely matches extracellular fluid, reducing hyperchloraemic acidosis.",
+  "How does the Starling equation explain capillary fluid exchange? — Net filtration = hydrostatic pressure difference minus oncotic pressure difference across the capillary wall."
+ ],
+ "mcqs": [
+  {
+   "q": "A 30‑year‑old man with severe burns has a plasma sodium of 138 mmol/L and a serum osmolality of 295 mOsm/kg. Which statement best explains the distribution of the infused 0.9% saline?",
+   "o": [
+    "It remains largely in the extracellular fluid because its tonicity equals plasma",
+    "It rapidly enters the intracellular fluid raising cell volume",
+    "It is taken up by the kidneys before distribution",
+    "It distributes equally between intracellular and extracellular compartments",
+    "It is confined to the vascular space by oncotic pressure"
+   ],
+   "a": 0,
+   "e": "0.9% saline is isotonic to plasma, so it stays in the extracellular compartment. It does not cross cell membranes, unlike hypotonic solutions. Distractors describe hypotonic shift, renal sequestration, equal distribution, and oncotic confinement, which are incorrect."
+  },
+  {
+   "q": "A child with severe diarrhea presents with dry mucous membranes, sunken eyes, and a capillary refill time of 4 seconds. Which fluid shift is primarily responsible for the observed hypovolemia?",
+   "o": [
+    "Loss of plasma water from the intravascular space",
+    "Shift of water from intracellular to extracellular space due to hypernatremia",
+    "Increased lymphatic drainage from the interstitium",
+    "Reduced renal water reabsorption from ADH deficiency",
+    "Translocation of fluid into the peritoneal cavity"
+   ],
+   "a": 0,
+   "e": "Diarrhea causes direct loss of isotonic fluid from the intravascular compartment, producing hypovolemia. Hypernatremia shift, lymph drainage, ADH deficiency, and ascites are not the primary mechanisms here."
+  },
+  {
+   "q": "A patient with nephrotic syndrome has 4 g/dL serum albumin and 3 L peripheral edema. Which force change best accounts for the edema formation?",
+   "o": [
+    "Decreased plasma oncotic pressure",
+    "Increased capillary hydrostatic pressure",
+    "Increased interstitial oncotic pressure",
+    "Decreased interstitial hydrostatic pressure",
+    "Increased lymphatic flow"
+   ],
+   "a": 0,
+   "e": "Low albumin reduces plasma oncotic pressure, allowing fluid to leave capillaries into the interstitium, causing edema. Other options describe mechanisms not dominant in nephrotic edema."
+  },
+  {
+   "q": "During assessment of a suspected ascites, the clinician percusses the right flank while the patient lies supine and notes dullness on the dependent side and resonance on the upper side. What does this finding indicate?",
+   "o": [
+    "Shifting dullness confirming free fluid in the peritoneal cavity",
+    "Fluid wave indicating solid organ enlargement",
+    "Bulging flanks suggesting obesity",
+    "Tenderness over the liver margin",
+    "Absence of fluid in the abdomen"
+   ],
+   "a": 0,
+   "e": "Dullness on the dependent flank with resonance above is classic shifting dullness, indicating free intraperitoneal fluid. Fluid wave, bulging, tenderness, and absence of fluid are unrelated signs."
+  },
+  {
+   "q": "A 45‑year‑old woman receives 1 L of lactated Ringer’s solution intra‑operatively. Which electrolyte change is most likely to be observed immediately after infusion?",
+   "o": [
+    "Mild increase in serum sodium",
+    "Mild increase in serum potassium",
+    "Mild decrease in serum chloride",
+    "Mild increase in serum bicarbonate",
+    "No significant electrolyte change"
+   ],
+   "a": 4,
+   "e": "Lactated Ringer’s contains lactate, metabolized to bicarbonate, causing a mild rise in serum bicarbonate. Sodium and potassium changes are minimal; chloride may fall slightly, not markedly."
+  },
+  {
+   "q": "In a low‑resource clinic, a patient with severe hyponatremia (serum Na 118 mmol/L) is assessed. Which bedside sign best suggests that the hyponatremia is due to excess water rather than sodium loss?",
+   "o": [
+    "Absence of orthostatic hypotension",
+    "Presence of edema",
+    "Low urine specific gravity",
+    "Normal skin turgor",
+    "Diluted serum osmolality"
+   ],
+   "a": 4,
+   "e": "Diluted serum osmolality directly reflects excess water relative to solutes, indicating water overload hyponatremia. Orthostatic changes, edema, urine gravity, and skin turgor are less specific."
+  },
+  {
+   "q": "A 28‑year‑old woman with severe vomiting presents with serum sodium 118 mmol/L, urine osmolality 600 mOsm/kg, and urine sodium 30 mmol/L. Which crystalloid is most appropriate to begin fluid replacement?",
+   "o": [
+    "0.9% saline",
+    "5% dextrose in water",
+    "0.45% saline",
+    "Lactated Ringer’s solution",
+    "Hypertonic 3% saline"
+   ],
+   "a": 2,
+   "e": "0.45% saline is hypotonic relative to plasma and will raise free water without adding excess sodium, suitable for hyponatraemia with ongoing losses. 0.9% saline would worsen sodium deficit; 5% dextrose provides free water but no electrolytes; lactated Ringer’s is isotonic; hypertonic saline is reserved for severe neurologic symptoms."
+  },
+  {
+   "q": "A 65‑year‑old man with chronic kidney disease stage 4 develops pulmonary oedema. Which fluid shift mechanism is primarily responsible for the accumulation of fluid in the interstitium?",
+   "o": [
+    "Increased capillary hydrostatic pressure",
+    "Decreased plasma oncotic pressure",
+    "Increased interstitial oncotic pressure",
+    "Reduced lymphatic drainage",
+    "Elevated intracellular osmolarity"
+   ],
+   "a": 0,
+   "e": "Elevated capillary hydrostatic pressure forces plasma into the interstitial space, producing pulmonary oedema. Decreased plasma oncotic pressure also contributes but is less dominant in acute heart‑failure oedema; the other options are not primary drivers in this scenario."
+  },
+  {
+   "q": "A child with severe diarrhoea in a rural clinic is given 100 mL/kg of Ringer’s lactate over 4 hours. Which complication should be monitored most closely?",
+   "o": [
+    "Hyperkalaemia",
+    "Metabolic alkalosis",
+    "Hypocalcaemia",
+    "Hyponatraemia",
+    "Fluid overload with pulmonary crackles"
+   ],
+   "a": 4,
+   "e": "Rapid large‑volume crystalloid can exceed cardiac reserve, leading to fluid overload and pulmonary crackles. Ringer’s lactate contains potassium but not enough to cause hyperkalaemia; it tends to cause mild metabolic alkalosis, not severe."
+  },
+  {
+   "q": "In a patient with severe burns covering 40% of body surface, which fluid compartment does the initial 20 mL/kg crystalloid resuscitation primarily replace?",
+   "o": [
+    "Intracellular fluid",
+    "Plasma volume",
+    "Interstitial fluid",
+    "Lymphatic fluid",
+    "Cerebrospinal fluid"
+   ],
+   "a": 1,
+   "e": "The first bolus restores intravascular (plasma) volume lost through capillary leak. Subsequent shifts will replenish interstitial and intracellular spaces. The other compartments are not the primary target of the initial resuscitation."
+  },
+  {
+   "q": "A 45‑year‑old man with hypoalbuminaemia (serum albumin 18 g/L) presents with ascites. Which crystalloid, if any, will effectively reduce the ascitic fluid volume?",
+   "o": [
+    "0.9% saline",
+    "5% dextrose in water",
+    "0.45% saline",
+    "Albumin infusion",
+    "No crystalloid will significantly reduce ascites"
+   ],
+   "a": 4,
+   "e": "In hypoalbuminaemia the low plasma oncotic pressure drives fluid into the peritoneal cavity; crystalloids do not correct oncotic deficit, so they will not markedly reduce ascites. Albumin infusion can raise oncotic pressure but is not a crystalloid."
+  },
+  {
+   "q": "A pregnant woman at 34 weeks gestation develops pre‑eclampsia with severe hypertension and oliguria. Which fluid management strategy is safest?",
+   "o": [
+    "Aggressive isotonic saline bolus",
+    "Maintenance 0.9% saline at 2 L/day",
+    "Restricted fluid intake to 1 L/day",
+    "Lactated Ringer’s at 3 L/day",
+    "No fluid; start diuretics"
+   ],
+   "a": 2,
+   "e": "Fluid restriction to about 1 L/day limits pulmonary oedema risk while maintaining perfusion. Aggressive isotonic bolus can precipitate pulmonary oedema; unrestricted maintenance may overload; lactated Ringer’s adds volume; diuretics without addressing volume status are inappropriate."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define crystalloids and describe their distribution between the intracellular and extracellular fluid compartments.",
+   "marks": 5,
+   "answer": "Crystalloids are aqueous solutions of mineral salts that freely cross cell membranes. After intravenous infusion, about one‑third remains in the intravascular space, two‑thirds rapidly equilibrate with the interstitial fluid, and only a minimal amount enters the intracellular fluid unless an osmotic gradient is created."
+  },
+  {
+   "q": "Name and briefly explain two physiological mechanisms that move water between body fluid compartments.",
+   "marks": 5,
+   "answer": "Osmosis moves water toward the compartment with higher solute concentration, driven by differences in plasma osmolality. Starling forces move fluid across capillary walls: hydrostatic pressure pushes fluid out of the vascular space, while oncotic pressure (mainly albumin) pulls fluid back in."
+  },
+  {
+   "q": "List the three major fluid compartments and the approximate percentage of total body water each contains.",
+   "marks": 5,
+   "answer": "Intracellular fluid ≈40 % of total body water, contains most potassium and protein. Interstitial fluid ≈15 % of total body water, surrounds cells and provides nutrient exchange. Plasma (intravascular) ≈5 % of total body water, carries cells, nutrients and hormones."
+  },
+  {
+   "q": "What bedside signs help differentiate hypovolaemic from hypervolaemic states in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Hypovolaemia: tachycardia, low blood pressure, flat neck veins, dry mucous membranes, reduced skin turgor. Hypervolaemia: elevated blood pressure, peripheral oedema, raised jugular venous pressure, crackles at lung bases, weight gain."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical approach to assessing and managing a patient with suspected fluid overload in a low‑resource hospital, covering causes, pathophysiology, bedside assessment, investigations, treatment options and potential complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Common causes include heart failure, renal failure, severe hypoalbuminaemia, liver cirrhosis and excessive crystalloid resuscitation. In low‑resource settings, malaria‑related renal impairment and severe sepsis are frequent precipitants. **Pathophysiology (5 marks)** Fluid overload results from an imbalance between hydrostatic and oncotic forces. Elevated capillary hydrostatic pressure (e.g., heart failure) pushes fluid into the interstitium; reduced plasma oncotic pressure (e.g., hypoalbuminaemia) diminishes re‑absorption. Sodium and water retention via RAAS and ADH exacerbate the volume excess. **Bedside Assessment (4 marks)** Measure blood pressure, pulse, respiratory rate; inspect for peripheral oedema, ascites, pleural effusion. Perform jugular venous pressure assessment (visible neck veins). Auscultate lungs for crackles. Use shifting dullness to detect ascites. Record weight change if scales are available. **Investigations (3 marks)** Basic labs: serum electrolytes, creatinine, albumin, haemoglobin. Urine output monitoring. Chest X‑ray (if available) for pulmonary congestion. Point‑of‑care ultrasound can identify pleural effusion and IVC diameter. **Management (5 marks)** Stop or reduce ongoing fluid administration. Give loop diuretics (e.g., furosemide) intravenously; monitor urine output and electrolytes. If diuretics fail and renal function permits, consider low‑dose albumin infusion to raise oncotic pressure, followed by diuretic. Restrict oral sodium to <2 g/day and fluid to 1–1.5 L/day. Treat underlying cause (e.g., optimise heart failure therapy, manage infection). **Complications (3 marks)** Pulmonary oedema leading to respiratory failure, abdominal compartment syndrome, electrolyte disturbances (hypokalaemia, hyponatraemia), worsening renal function, and increased risk of pressure‑injury skin breakdown."
+  },
+  {
+   "q": "Explain how fluid shifts occur between the intracellular and extracellular compartments in health and disease, and outline the implications for choice of crystalloid solutions in resuscitation.",
+   "marks": 20,
+   "answer": "**Normal Fluid Distribution (5 marks)** Total body water is ~60 % of body weight. Approximately 40 % resides intracellularly, 20 % extracellularly (15 % interstitial, 5 % plasma). Cell membranes are semipermeable; water moves by osmosis to equalise osmolality across compartments. **Physiological Shifts (5 marks)** When plasma osmolality rises (e.g., hypernatremia), water leaves cells, causing cellular dehydration. When plasma osmolality falls (e.g., hyponatraemia), water enters cells, leading to cellular swelling. Hormones modulate these shifts: ADH increases water re‑absorption, concentrating plasma; aldosterone promotes sodium retention, expanding extracellular volume. **Pathological Shifts (4 marks)** In severe hyperglycaemia, glucose draws water from cells, producing polyuria and dehydration. In liver failure, hypoalbuminaemia lowers oncotic pressure, pulling fluid into the interstitium and peritoneum. Sepsis induces capillary leak, allowing plasma proteins and fluid to escape into the third space. **Implications for Crystalloid Choice (4 marks)** Isotonic crystalloids (0.9 % saline, Ringer’s lactate) remain largely in the extracellular space, expanding plasma and interstitial volumes without causing intracellular shifts. Hypotonic solutions (½ % saline) lower plasma osmolality, risking cellular oedema—used only for specific hyponatraemia. Balanced solutions (Ringer’s lactate) contain electrolytes closer to plasma composition, reducing risk of hyperchloraemic acidosis. **Practical Resuscitation Guidance (2 marks)** In hypovolaemic shock, give isotonic crystalloids rapidly to restore intravascular volume. Avoid hypotonic fluids unless a clear indication exists. Monitor serum electrolytes and acid‑base status to adjust fluid type as the clinical picture evolves."
+  }
  ],
  "related": [
-  "Acid‑Base Disorders",
-  "Electrolyte Imbalance",
-  "Renal Physiology",
-  "Shock Pathophysiology",
-  "Fluid Therapy in Sepsis"
+  "Electrolyte physiology",
+  "Acid‑base balance in fluid therapy",
+  "Renin‑angiotensin‑aldosterone system",
+  "Antidiuretic hormone regulation",
+  "Capillary permeability disorders",
+  "Fluid management in sepsis"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-07",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

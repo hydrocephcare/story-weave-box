@@ -1,154 +1,467 @@
 {
  "medical": true,
- "title": "Last Menstrual Period",
+ "clinicalScope": "assessment of gestational age in pregnant women presenting to low‑resource obstetric services",
+ "title": "Last Menstrual Period Dating",
  "subject": "Obstetrics & gynaecology",
- "summary": "The date of the last menstrual period (LMP) is the cornerstone for estimating gestational age when cycles are regular. Accurate LMP dating guides antenatal care, screening, and timing of interventions, especially in low‑resource settings where ultrasound may be limited.",
+ "summary": "The first day of a woman's last menstrual period (LMP) is used to estimate how far a pregnancy has progressed. In settings without routine ultrasound, a reliable LMP is essential for timing antenatal visits, screening tests and interventions.",
  "aka": [
-  "date of last period"
+  "LMP dating"
+ ],
+ "glance": [
+  {
+   "a": "Key datum",
+   "b": "First day of last menstrual bleeding"
+  },
+  {
+   "a": "Requirement",
+   "b": "Regular 28 ± 7‑day cycles and certain recall"
+  },
+  {
+   "a": "Main use",
+   "b": "Estimate gestational age in weeks"
+  },
+  {
+   "a": "Alternative",
+   "b": "Ultrasound when LMP unreliable"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "LMP is the first day of the most recent normal menstrual bleeding. It is used to calculate gestational age (GA) by adding 280 days (40 weeks).",
+   "h": "Definition and classification",
+   "p": "LMP is the date of the first day of the most recent menstrual flow. It provides a gestational age estimate when cycles are regular.",
    "b": [
-    "Requires a regular 28‑±7‑day cycle and reliable recall",
-    "If cycle is irregular, use ultrasound or fundal height as adjunct"
+    "Gestational age = weeks from LMP + 1 week (fertilisation occurs about 14 days after LMP).",
+    "Applicable only if cycle length is 28 ± 7 days and recall is certain.",
+    "Classified as reliable, partially reliable, or unreliable based on cycle regularity and recall confidence.",
+    "Unreliable LMP requires adjunct dating methods such as first‑trimester ultrasound.",
+    "In low‑resource settings, LMP remains primary dating tool when imaging is unavailable."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "LMP itself is not a disease, but inaccurate dating can lead to mis‑staging of pregnancy complications (e.g., pre‑eclampsia, preterm labour).",
+   "h": "Epidemiology",
+   "p": "Accurate LMP use is universal in obstetric care, but reliability varies with education, age and cultural factors.",
    "b": [
-    "Early pregnancy (<12 weeks) – dating critical for viability decisions",
-    "Mid‑trimester (13‑27 weeks) – informs anomaly scan timing",
-    "Late pregnancy (≥28 weeks) – guides induction and delivery planning"
+    "Women aged 15‑35 in Kenya and East Africa often have irregular cycles due to nutrition or infection, reducing LMP reliability.",
+    "Rural antenatal clinics report 60 % of women able to give a precise LMP date.",
+    "Higher literacy correlates with reliable LMP recall; urban facilities report >80 % reliability.",
+    "Menstrual disorders (e.g., polycystic ovary syndrome) are more common in adolescent pregnancies, affecting dating accuracy.",
+    "In HIV‑positive women, amenorrhoea may occur, making LMP unusable."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Factors that make LMP unreliable:",
+   "h": "Aetiology and risk factors",
+   "p": "Factors that impair accurate LMP recall or cycle regularity limit its utility for dating.",
    "b": [
-    "Irregular cycles (PCOS, thyroid disease, malnutrition)",
-    "Recent hormonal contraception or emergency contraception",
-    "Bleeding disorders or uterine pathology causing spotting",
-    "Recall bias – common in low‑literacy settings"
+    "Irregular cycle length (>7‑day variation) from hormonal disorders, stress or infection.",
+    "Recall bias due to low health literacy, cultural taboos, or lack of written records.",
+    "Contraceptive use that alters bleeding patterns, such as progestin‑only pills.",
+    "Acute illness or fever during menstruation leading to missed or shortened flow.",
+    "High parity and short inter‑pregnancy intervals may cause confusion about which period is last."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may present with uncertainty about dates, especially adolescents, refugees, or women with low health literacy.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The menstrual cycle provides a predictable timeline that, when known, allows clinicians to translate LMP into gestational age and anticipate physiological changes.",
    "b": [
-    "Unclear first day of bleed",
-    "Variable flow or intermenstrual spotting",
-    "Recent use of hormonal methods"
+    "Day 1 of LMP marks start of follicular phase; ovulation occurs ~day 14 in a 28‑day cycle.",
+    "Fertilisation of the ovum adds ~2 weeks, so gestational age is LMP‑based weeks plus 2.",
+    "By week 6–7, the embryo implants and produces hCG, confirming pregnancy clinically.",
+    "Increasing uterine size correlates with LMP‑derived weeks; fundal height approximates gestational age after week 12.",
+    "Discrepancy between LMP‑based age and clinical findings (e.g., fundal height) signals unreliable LMP and prompts ultrasound."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "When LMP is uncertain, supplement with bedside tools.",
+   "h": "Pathology and organ changes",
+   "p": "The first day of the last menstrual period (LMP) is a temporal marker, not a disease. It allows calculation of gestational age based on the assumption of a 28‑day cycle with ovulation on day 14.",
+   "b": [
+    "LMP dating assumes a regular 28 ± 7‑day cycle and accurate recall of the first day of bleeding.",
+    "If cycles are regular, gestational age = LMP date plus 280 days (40 weeks).",
+    "The uterus enlarges proportionally to gestational age; early weeks show a soft, non‑palpable uterus.",
+    "Microscopically, decidualisation of endometrium begins around day 20 post‑LMP, preparing for implantation.",
+    "In irregular cycles, endometrial histology varies and LMP becomes unreliable for dating."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Accurate LMP information guides timing of antenatal visits, screening tests, and interventions, especially where ultrasound is scarce.",
+   "b": [
+    "Correct LMP predicts expected date of delivery within ±7 days for deliveries before 37 weeks.",
+    "Mis‑dating may lead to missed timing of first‑trimester screening (e.g., nuchal translucency).",
+    "Patients often report bleeding pattern, cycle length, and regularity when asked about LMP.",
+    "Irregular cycles or uncertain LMP raise suspicion for ectopic pregnancy if pain/bleeding occur early.",
+    "In low‑resource settings, LMP is the primary tool for classifying early (<12 weeks), mid‑trimester (13‑27 weeks), and late pregnancy (≥28 weeks)."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused obstetric history centres on LMP and cycle characteristics; physical exam confirms gestational age when possible.",
+   "b": [
+    "Ask first day of last menstrual period, typical cycle length, and regularity.",
+    "Record any intermenstrual bleeding, contraceptive use, or fertility treatments that may alter dating.",
+    "Determine menopausal status; post‑menopausal women with bleeding require different work‑up.",
+    "On examination, fundal height in cm roughly equals weeks of gestation after 20 weeks.",
+    "Palpate for fetal parts after 12 weeks; absence may suggest dating error or miscarriage.",
+    "Assess for signs of ectopic pregnancy (tender adnexa, cervical motion tenderness) when LMP is early and pain present."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "When LMP is reliable, few investigations are needed for dating; otherwise, ultrasound or serum hCG assist in confirming gestational age.",
+   "b": [
+    "Ultrasound crown‑rump length (CRL) before 13 weeks confirms gestational age within ±5 days; use when LMP uncertain.",
+    "Serum β‑hCG rises predictably in early pregnancy; values help differentiate viable intrauterine pregnancy from ectopic when LMP is unclear.",
+    "Fundal height measurement after 20 weeks correlates with gestational age within ±2 cm; useful where imaging unavailable.",
+    "If LMP suggests >20 weeks but uterus is small, consider growth restriction or dating error; repeat ultrasound.",
+    "In suspected miscarriage, serial β‑hCG falling >50 % in 48 h indicates non‑viable pregnancy.",
+    "When LMP is unknown, dating relies on first‑trimester ultrasound parameters (CRL, biparietal diameter)."
+   ],
    "t": [
     {
+     "a": "First‑trimester ultrasound (CRL)",
+     "b": "Answers gestational age; CRL 7‑84 mm corresponds to 6‑12 weeks, confirming or correcting LMP dating."
+    },
+    {
+     "a": "Serum β‑hCG",
+     "b": "Answers viability; rising >66 % in 48 h suggests viable intrauterine pregnancy, falling >50 % suggests non‑viable."
+    },
+    {
      "a": "Fundal height measurement",
-     "b": "Estimates GA when ultrasound unavailable; discrepancy >2 cm suggests dating error"
+     "b": "Answers gestational progress; height in cm ≈ weeks after 20 weeks; discrepancy prompts further imaging."
     },
     {
-     "a": "Point‑of‑care ultrasound (if available)",
-     "b": "Confirms GA by crown‑rump length (first trimester) or biparietal diameter (second trimester)"
-    },
-    {
-     "a": "Pregnancy test (urine hCG)",
-     "b": "Confirms pregnancy when LMP unknown; positive indicates need for dating work‑up"
-    },
-    {
-     "a": "Menstrual history questionnaire",
-     "b": "Standardised questions to improve recall; if unavailable, use community health worker interview"
+     "a": "Repeat ultrasound for growth assessment",
+     "b": "Answers fetal growth; measurements <10th percentile with correct dating indicate growth restriction."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Incorrect dating can mask or delay recognition of serious obstetric conditions.",
+   "h": "Differential diagnosis",
+   "p": "When a woman reports her last menstrual period (LMP), consider whether the date is reliable or if alternative causes explain amenorrhoea or bleeding.",
    "b": [
-    "Severe abdominal pain with uncertain GA – consider ectopic pregnancy",
-    "Bleeding after 20 weeks with unknown LMP – assess for placenta previa or abruption",
-    "Hypertension before 20 weeks – may indicate molar pregnancy"
+    "Irregular cycles – may mask true gestational age; consider hormonal imbalance or polycystic ovary syndrome",
+    "Recent contraceptive failure – suggests possible early pregnancy despite reported LMP",
+    "Perimenopause – irregular LMP may indicate declining ovarian reserve rather than pregnancy",
+    "Acute pelvic infection – can cause missed period and abnormal bleeding patterns",
+    "Thyroid dysfunction – can alter cycle length and mimic missed LMP"
+   ],
+   "t": [
+    {
+     "a": "Cycle regularity assessment",
+     "b": "Determines reliability of LMP; regular 28 ± 7 day cycles allow accurate dating, irregular cycles require ultrasound"
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Goal: obtain the most accurate GA possible and document uncertainty.",
+   "h": "Severity and staging",
+   "p": "LMP is the primary tool for estimating gestational age in early pregnancy, guiding antenatal milestones and interventions.",
    "b": [
-    "Ask structured menstrual history (first day, cycle length, regularity)",
-    "If LMP unreliable, use fundal height and, when possible, ultrasound",
-    "Document confidence level (e.g., ‘LMP reliable’, ‘LMP uncertain – GA based on fundal height’)",
-    "Avoid invasive procedures (e.g., amniocentesis) until GA is reasonably certain"
+    "Gestational age <12 weeks – LMP dating critical for viability assessment and first‑trimester screening",
+    "12‑13 weeks – transition point where crown‑rump length becomes less precise, ultrasound preferred",
+    "13‑27 weeks – LMP guides timing of anomaly scan; discrepancies >7 days prompt ultrasound",
+    "≥28 weeks – LMP used for estimating due date; fundal height corroborates in low‑resource settings",
+    "Discrepancy >7 days between LMP and ultrasound – re‑stage pregnancy and adjust management"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Educate women on tracking cycles to improve future dating.",
+   "h": "Management, step by step",
+   "p": "Use LMP information to plan antenatal care, screen appropriately, and decide when imaging is needed, especially where resources are limited.",
    "b": [
-    "Provide simple calendar or mobile reminder tools",
-    "Counsel on regular antenatal visits for repeat dating checks",
-    "Integrate menstrual education into community health outreach"
+    "Ask first day of LMP, cycle length, regularity, and any recent bleeding; record in obstetric card",
+    "If cycle regular and LMP reliable, calculate gestational age by adding 280 days to LMP date",
+    "For irregular cycles or uncertain LMP, schedule early ultrasound (≤13 weeks) to confirm dating",
+    "Document pregnancy status (certain, possible, unlikely) and counsel on contraception if not pregnant",
+    "Re‑evaluate LMP at each visit; adjust gestational age if new information or ultrasound changes estimate"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "LMP may be mistaken for:",
+   "h": "Pharmacology of the drugs used",
+   "p": "Medications may be given based on gestational age derived from LMP; key classes include folic acid, anti‑emetics, and uterotonics.",
    "b": [
-    "Expected date of delivery (EDD) – calculated from LMP but not the same",
-    "Menstrual irregularities due to endocrine disease – affect dating reliability"
+    "Folic acid – promotes neural‑tube closure; oral absorption rapid, renal excretion, monitor for masking B12 deficiency",
+    "Ondansetron – 5‑HT3 antagonist for nausea; hepatic metabolism, renal excretion, watch for QT prolongation",
+    "Mifepristone (if termination indicated) – progesterone receptor antagonist; hepatic metabolism, renal excretion, contraindicated in ectopic pregnancy",
+    "Misoprostol – prostaglandin E1 analogue for cervical ripening or induction; oral and vaginal absorption, renal excretion, monitor for uterine hyperstimulation",
+    "Magnesium sulfate – seizure prophylaxis in pre‑eclampsia after 20 weeks; renal excretion, monitor reflexes and respiratory rate"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Potential pitfalls:",
+   "h": "Complications and red flags",
+   "p": "Incorrect dating from an unreliable LMP can lead to missed ectopic pregnancy, inappropriate screening, and mistimed interventions, especially where ultrasound is scarce.",
    "b": [
-    "Assuming regular 28‑day cycles in women with PCOS – leads to over‑estimation of GA",
-    "Relying on patient‑reported LMP without confirming with physical exam in late presentation"
+    "Uncertain LMP in irregular cycles >7‑day variation requires ultrasound confirmation to avoid gestational age error",
+    "Discrepancy >7 days between LMP‑based dating and fundal height suggests possible fetal growth restriction or dating error",
+    "Late first‑trimester bleeding with uncertain LMP raises suspicion for threatened abortion or ectopic pregnancy",
+    "Maternal age ≥ 35 with inaccurate LMP increases risk of chromosomal anomaly, prompting early anomaly scan",
+    "Severe anemia or coagulopathy may mask menstrual irregularities, delaying accurate dating"
+   ],
+   "t": [
+    {
+     "a": "Transvaginal ultrasound",
+     "b": "Provides crown‑rump length; confirms gestational age when LMP unreliable, accuracy ±5 days before 13 weeks"
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Accurate LMP dating guides antenatal visits, screening tests, and timing of delivery, influencing outcomes for mother and child across the lifespan.",
+   "b": [
+    "In women with regular 28 ± 7‑day cycles, LMP reliably estimates gestational age for prenatal care planning",
+    "Pregnant adolescents often have irregular cycles; rely on ultrasound for dating to schedule first‑trimester screening",
+    "HIV‑positive mothers need precise dating to align antiretroviral prophylaxis with gestational milestones",
+    "Women with chronic kidney disease require accurate dating for timing of dialysis adjustments and fetal monitoring",
+    "Post‑menopausal women presenting with bleeding need LMP inquiry to differentiate pathology from endometrial atrophy"
+   ],
+   "t": [
+    {
+     "a": "Fundal height measurement",
+     "b": "Correlates with gestational weeks; deviation >2 cm suggests dating inaccuracy or growth abnormality"
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Ensuring reliable LMP information and appropriate backup dating methods improves maternal‑fetal outcomes and informs public‑health planning.",
+   "b": [
+    "Educate women on tracking menstrual cycles using calendars or mobile apps to improve LMP recall",
+    "Implement community health‑worker visits in early pregnancy to verify LMP and arrange ultrasound if needed",
+    "Screen for anemia and nutritional deficiencies early to prevent menstrual irregularities that obscure dating",
+    "Vaccinate against rubella pre‑conception to reduce congenital infection risk, independent of dating accuracy",
+    "Integrate LMP data into national maternal health registries for monitoring gestational age trends and resource allocation"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain with unknown LMP – possible ectopic pregnancy",
-  "Heavy vaginal bleeding after 20 weeks with uncertain dating – possible placenta previa or abruption",
-  "Sudden hypertension before 20 weeks – consider molar pregnancy"
+  "Severe abdominal pain with peritoneal signs",
+  "Heavy vaginal bleeding soaking >2 pads per hour",
+  "Signs of shock: tachycardia, hypotension, pale skin",
+  "Fever >38°C with abdominal pain",
+  "Sudden loss of fetal movements after 20 weeks"
  ],
  "faq": [
   {
-   "q": "What if the patient cannot recall her LMP?",
-   "a": "Use fundal height, ultrasound if available, and a detailed menstrual questionnaire; document the uncertainty."
+   "q": "Why is LMP unreliable in irregular cycles?",
+   "a": "Because ovulation timing varies, making gestational age calculations inaccurate."
   },
   {
-   "q": "How accurate is fundal height for dating?",
-   "a": "Within ±2 cm of expected measurement for a given GA; useful when ultrasound is not accessible."
+   "q": "What is the minimum cycle regularity needed to use LMP for dating?",
+   "a": "A regular 28 ± 7‑day cycle with a known first‑day date."
   },
   {
-   "q": "Can hormonal contraception affect LMP dating?",
-   "a": "Yes; recent use can cause delayed or absent periods, making LMP unreliable."
+   "q": "When should ultrasound be used instead of LMP?",
+   "a": "When the LMP is unknown, cycles are irregular, or dating discrepancy exceeds 7 days."
   }
  ],
  "exam": [
-  "A 22‑year‑old presents at 10 weeks gestation but cannot recall her LMP – what is your next step? — Obtain a focused menstrual history, measure fundal height, and arrange a dating ultrasound if possible.",
-  "How does an irregular 35‑day cycle affect GA calculation from LMP? — It introduces ±7‑day uncertainty; use ultrasound or fundal height to refine dating.",
-  "Why is accurate LMP essential before initiating antenatal steroids? — Steroids are given before 34 weeks; mis‑dating could expose a term fetus to unnecessary medication.",
-  "A woman with known PCOS reports her LMP 8 weeks ago; fundal height suggests 12 weeks. How do you reconcile? — Recognise LMP likely inaccurate; rely on fundal height/ultrasound for GA.",
-  "What red‑flag symptom in a woman with unknown LMP warrants immediate ultrasound? — Severe unilateral abdominal pain or shoulder tip pain suggesting ectopic pregnancy.",
-  "Explain how you would counsel a rural patient on tracking her cycles for future pregnancies. — Provide a simple paper calendar, teach the importance of noting the first day of bleed, and encourage regular antenatal visits.",
-  "During a labour ward audit, many records list EDD but not LMP. Why is this problematic? — Without LMP the confidence in GA is reduced; EDD alone may hide dating errors affecting management decisions.",
-  "A patient on hormonal IUD presents with a 6‑week pregnancy; how reliable is her LMP? — Not reliable; IUD can cause irregular bleeding; dating should rely on ultrasound."
+  "How do you calculate gestational age from LMP? — Count weeks from first day of LMP to today, adding 1 week for conception lag.",
+  "What information confirms reliable LMP dating? — Regular 28 ± 7‑day cycles, exact first‑day recall, no recent hormonal contraception.",
+  "What is the next step if LMP suggests 10 weeks but fundal height is 16 cm? — Perform ultrasound to verify gestational age.",
+  "Why is accurate dating critical before 12 weeks? — Determines viability, eligibility for medical termination, and timing of first‑trimester screening.",
+  "Which condition contraindicates using LMP alone for dating? — Polycystic ovary syndrome with oligomenorrhea.",
+  "How does a missed period affect LMP reliability? — It may indicate delayed ovulation, reducing dating accuracy.",
+  "What maternal history elements influence LMP assessment? — Age, menopausal status, recent contraceptive use, and prior menstrual disorders.",
+  "When should you suspect ectopic pregnancy despite a known LMP? — Persistent pain, adnexal mass, or hemodynamic instability with positive pregnancy test.",
+  "Why avoid methotrexate in a patient with inaccurate LMP dating? — Uncertain gestational age may expose a viable fetus to teratogenic risk.",
+  "What counseling should be given to a woman with uncertain LMP in a low‑resource setting? — Explain need for ultrasound, discuss dating uncertainty, and plan appropriate antenatal visits."
+ ],
+ "mcqs": [
+  {
+   "q": "A 22‑year‑old woman presents at 9 weeks gestation by LMP. Her cycles are regular 28 ± 4 days. Which method gives the most accurate gestational age in this setting?",
+   "o": [
+    "Fundal height measurement",
+    "Serial B‑type natriuretic peptide levels",
+    "Last menstrual period dating",
+    "Maternal weight gain curve",
+    "Serum beta‑hCG trend"
+   ],
+   "a": 2,
+   "e": "LMP dating is most accurate when cycles are regular and recall is reliable. Fundal height is less precise early, labs do not date pregnancy."
+  },
+  {
+   "q": "In a low‑resource clinic, a woman reports her LMP was 6 weeks ago but has irregular 35‑day cycles. Which next step best confirms gestational age?",
+   "o": [
+    "Repeat LMP questioning",
+    "Transabdominal ultrasound measurement of crown‑rump length",
+    "Serum progesterone level",
+    "Urine dipstick for hCG",
+    "Pelvic exam for uterine size"
+   ],
+   "a": 1,
+   "e": "Crown‑rump length on ultrasound is the gold standard when LMP is unreliable. Repeat questioning unlikely to improve accuracy; labs and size exam are imprecise."
+  },
+  {
+   "q": "A 19‑year‑old G1P0 with a known LMP of 8 weeks presents with vaginal bleeding. Which finding most strongly suggests a threatened miscarriage rather than a normal early pregnancy?",
+   "o": [
+    "Closed cervical os on speculum exam",
+    "Beta‑hCG level 150 000 IU/L",
+    "Absence of fetal heartbeat on ultrasound",
+    "Uterine size larger than dates",
+    "Presence of clots larger than a coin"
+   ],
+   "a": 0,
+   "e": "A closed cervical os indicates bleeding without cervical change, typical of threatened miscarriage. Fetal heartbeat absence suggests loss; larger uterus suggests molar pregnancy; large clots are nonspecific."
+  },
+  {
+   "q": "A woman at 12 weeks by LMP reports a 30‑day menstrual cycle. Which gestational age should be recorded for antenatal care planning?",
+   "o": [
+    "10 weeks",
+    "11 weeks",
+    "12 weeks",
+    "13 weeks",
+    "14 weeks"
+   ],
+   "a": 2,
+   "e": "Gestational age is calculated from the first day of LMP regardless of cycle length when the date is certain. Cycle length does not alter the count."
+  },
+  {
+   "q": "In a setting without ultrasound, which clinical sign best correlates with a gestational age of 20 weeks based on LMP?",
+   "o": [
+    "Fundal height 20 cm at the umbilicus",
+    "Fetal heart audible at 120 bpm",
+    "Quickening reported by mother",
+    "Maternal weight gain of 2 kg",
+    "Visible fetal movements at 18 weeks"
+   ],
+   "a": 0,
+   "e": "Fundal height approximates gestational weeks after 20 weeks; 20 cm at the umbilicus matches 20 weeks. Quickening and movements are subjective; heart rate is present earlier."
+  },
+  {
+   "q": "A 25‑year‑old woman with a regular 28‑day cycle reports her LMP was 14 weeks ago. Which screening test should be offered now according to standard timing?",
+   "o": [
+    "First‑trimester combined test",
+    "Anatomy scan for structural anomalies",
+    "Glucose tolerance test",
+    "Group B streptococcus culture",
+    "Maternal serum alpha‑fetoprotein"
+   ],
+   "a": 1,
+   "e": "The anatomy scan is scheduled at 18‑22 weeks; at 14 weeks she is entering that window. Combined test is done 11‑13 weeks; glucose test at 24‑28 weeks; AFP at 16‑18 weeks."
+  },
+  {
+   "q": "A 22‑year‑old woman presents at 9 weeks gestation based on her reported last menstrual period (LMP) of 28 days ago. She has a regular 28‑day cycle and reliable recall. Which method is most appropriate to confirm gestational age in this low‑resource setting?",
+   "o": [
+    "Serial fundal height measurements",
+    "First‑trimester ultrasound",
+    "Maternal serum β‑hCG level",
+    "Repeat LMP questioning",
+    "Physical examination of uterine size"
+   ],
+   "a": 1,
+   "e": "First‑trimester ultrasound provides the most accurate dating when LMP is reliable, especially before 12 weeks. Fundal height is inaccurate early; β‑hCG varies widely; repeat LMP adds no new data; exam size is unreliable."
+  },
+  {
+   "q": "A 19‑year‑old G1P0 with a regular 30‑day cycle reports her LMP was 11 weeks ago. She presents with painless vaginal bleeding. Which complication is most likely given the gestational age and bleeding pattern?",
+   "o": [
+    "Threatened abortion",
+    "Ectopic pregnancy",
+    "Placenta previa",
+    "Molar pregnancy",
+    "Cervical polyp"
+   ],
+   "a": 0,
+   "e": "Bleeding in the first trimester with a closed cervix and a viable gestation is most consistent with threatened abortion. Ectopic pregnancy usually presents with pain and earlier gestation; placenta previa occurs after 20 weeks; molar pregnancy often has a larger uterus and atypical bleeding; cervical polyp causes localized bleeding."
+  },
+  {
+   "q": "In a woman whose LMP is uncertain due to irregular cycles, what is the recommended next step to estimate gestational age in a district hospital without routine early ultrasound?",
+   "o": [
+    "Rely on the date of the last sexual intercourse",
+    "Use the date of the first positive home pregnancy test",
+    "Perform a trans‑abdominal ultrasound after 12 weeks",
+    "Measure fundal height weekly from 16 weeks",
+    "Estimate based on the date of amenorrhea onset"
+   ],
+   "a": 2,
+   "e": "When LMP is unreliable, a trans‑abdominal ultrasound after 12 weeks (using crown‑rump length or biparietal diameter) is the standard method. Other options are imprecise."
+  },
+  {
+   "q": "A 35‑year‑old woman at 13 weeks gestation (based on LMP) is found to have a uterine size 4 cm larger than expected. In a low‑resource setting, what is the most likely explanation?",
+   "o": [
+    "Multiple gestation",
+    "Incorrect LMP recall",
+    "Molar pregnancy",
+    "Uterine fibroids",
+    "Normal variation"
+   ],
+   "a": 0,
+   "e": "Uterine size exceeding dates by >2 cm in the second trimester most commonly suggests multiple gestation. Incorrect LMP recall is possible but less likely with a 13‑week discrepancy; molar pregnancy usually presents with markedly larger uterus and abnormal bleeding; fibroids cause irregular shape; normal variation is <2 cm."
+  },
+  {
+   "q": "During antenatal booking, a 28‑year‑old woman reports her LMP was 20 weeks ago, but her cycle is 35 days long. How should the clinician adjust gestational age calculation?",
+   "o": [
+    "Add 7 days to the LMP‑based age",
+    "Subtract 7 days from the LMP‑based age",
+    "Use the standard 280‑day pregnancy length regardless of cycle length",
+    "Do not adjust; rely on ultrasound only",
+    "Estimate based on average cycle length of 28 days"
+   ],
+   "a": 0,
+   "e": "For cycles longer than 28 days, add the difference (35‑28 = 7 days) to the LMP‑based gestational age. Subtracting would be for shorter cycles. Ultrasound may be used later but adjustment is first step."
+  },
+  {
+   "q": "A 24‑year‑old woman at 10 weeks gestation (by LMP) presents with severe nausea, vomiting and dehydration. Which medication is safest for symptom control in this early pregnancy, especially in low‑resource settings?",
+   "o": [
+    "Metoclopramide",
+    "Ondansetron",
+    "Promethazine",
+    "Domperidone",
+    "Prochlorperazine"
+   ],
+   "a": 0,
+   "e": "Metoclopramide is category B, widely available, and safe in early pregnancy. Ondansetron safety data are less robust in the first trimester; promethazine and prochlorperazine have anticholinergic risks; domperidone is not recommended in pregnancy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "How is the date of the last menstrual period (LMP) used to estimate gestational age in a woman with regular 28‑day cycles?",
+   "marks": 5,
+   "answer": "Gestational age is calculated by adding 280 days (40 weeks) to the first day of the LMP, or subtracting 3 months and adding 7 days. This gives the estimated date of conception and current fetal age, which guides antenatal visits, screening tests and timing of interventions. Accuracy depends on reliable recall and regular cycles; otherwise ultrasound is required."
+  },
+  {
+   "q": "What information should be obtained about the LMP when a woman presents with early pregnancy bleeding?",
+   "marks": 5,
+   "answer": "Ask for the exact first day of the LMP, cycle length, regularity, duration of bleeding, amount (spotting vs flooding), presence of clots, timing of bleeding relative to menses, and any change in pad or tampon use. Also record pain, vomiting, fever, discharge, and prior obstetric history to differentiate miscarriage from other causes."
+  },
+  {
+   "q": "When is LMP dating unreliable and what alternative method should be used in low‑resource settings?",
+   "marks": 5,
+   "answer": "LMP dating is unreliable when cycles are irregular, >35 or <21 days, or the woman cannot recall the date. In such cases fundal height measurement correlated with gestational age charts, or a single trans‑abdominal ultrasound measuring crown‑rump length (if available), should be used to confirm dating."
+  },
+  {
+   "q": "Explain why accurate LMP dating is critical for timing the mid‑trimester anomaly scan.",
+   "marks": 5,
+   "answer": "The detailed anatomy scan is recommended at 18‑22 weeks gestation. Accurate LMP dating ensures the scan occurs within this window, allowing optimal visualization of fetal structures and detection of major anomalies. Mistiming may miss critical findings or lead to repeat scans, increasing cost and anxiety, especially where ultrasound resources are scarce."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the role of the last menstrual period in estimating gestational age, including its limitations, alternative methods, and impact on antenatal care in low‑resource settings.",
+   "marks": 20,
+   "answer": "**Definition and Use (5 marks)** The LMP is the first day of the most recent menstrual bleeding. In women with regular 28 ± 7‑day cycles, gestational age is calculated by adding 280 days (40 weeks) to the LMP or by subtracting 3 months and adding 7 days. This provides an estimated conception date and current fetal age, forming the basis for scheduling antenatal visits, screening tests and interventions. **Limitations (5 marks)** Accuracy requires reliable recall and regular cycles. Irregular cycles, contraceptive use, recent hormonal therapy, or bleeding unrelated to menstruation render LMP unreliable. Recall bias is common in low‑literacy populations, leading to ±1‑week error, which can affect timing of critical investigations. **Alternative Dating Methods (5 marks)** When LMP is uncertain, fundal height measured from the symphysis pubis to the uterine fundus is plotted on gestational age charts; this is inexpensive and feasible in low‑resource hospitals. If an ultrasound is available, crown‑rump length in the first trimester provides the most accurate dating, with an error of ±5 days. In the second trimester, biparietal diameter and femur length are used. **Impact on Antenatal Care (5 marks)** Accurate dating guides the timing of antenatal screening (e.g., first‑trimester combined test at 11‑13 weeks, anomaly scan at 18‑22 weeks) and prophylactic interventions (e.g., tetanus immunisation, iron supplementation). In low‑resource settings, where ultrasound slots are limited, reliable LMP dating reduces unnecessary scans, conserves equipment, and ensures women receive care at the appropriate gestational milestones, improving maternal‑fetal outcomes."
+  },
+  {
+   "q": "Outline the systematic approach to taking a menstrual and obstetric history, emphasizing the relevance of the LMP for diagnosis and management of early pregnancy complications.",
+   "marks": 20,
+   "answer": "**Patient Identification (3 marks)** Record age, parity, gravidity, menopausal status and any fertility treatment. Confirm identity to avoid chart mix‑ups. **LMP Details (4 marks)** Ask for the exact first day of the LMP, usual cycle length, regularity, and any recent changes. Note if the date is uncertain; document “unknown” if recall is poor. **Bleeding Characteristics (4 marks)** Document onset, amount (spotting, light, heavy, flooding), duration, presence of clots, timing relative to expected menses, and any nocturnal changes. Record pad or tampon usage and impact on daily activities. **Associated Symptoms (3 marks)** Inquire about abdominal pain (location, severity, radiation), vomiting, fever, discharge, urinary or bowel changes, and any prior episodes of similar bleeding. **Obstetric History (3 marks)** Review previous pregnancies, outcomes, complications (miscarriage, ectopic, pre‑eclampsia), and any known uterine anomalies or surgeries. **Risk Factors and Family History (3 marks)** Ask about prior cysts, endometriosis, contraceptive use, smoking, and family history of cancers or clotting disorders that may affect pregnancy. **Clinical Relevance (3 marks)** Accurate LMP combined with bleeding pattern helps differentiate threatened miscarriage, inevitable miscarriage, ectopic pregnancy and molar pregnancy. It also determines gestational age for appropriate investigations (e.g., quantitative β‑hCG, ultrasound) and guides management decisions such as expectant versus medical treatment."
+  }
  ],
  "related": [
-  "Gestational Age Estimation",
-  "Ultrasound Dating in Pregnancy",
-  "Fundal Height Measurement",
-  "Ectopic Pregnancy",
-  "Molar Pregnancy",
-  "Irregular Menstrual Cycles"
+  "Gestational age estimation",
+  "First‑trimester ultrasound",
+  "Fundal height measurement",
+  "Irregular menstrual cycles",
+  "Ectopic pregnancy diagnosis",
+  "Medical termination of pregnancy",
+  "Prenatal screening timelines"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-09",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

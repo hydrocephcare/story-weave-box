@@ -1,159 +1,442 @@
 {
  "medical": true,
- "title": "Prostatitis",
+ "clinicalScope": "Acute bacterial prostatitis in adult men presenting to low‑resource hospitals",
+ "title": "Acute Bacterial Prostatitis",
  "subject": "Pathology",
- "summary": "Prostatitis is inflammation of the prostate, usually bacterial, presenting with perineal pain, fever and urinary symptoms. Diagnosis relies on history, DRE, urine culture and imaging when needed. Management is antibiotics plus supportive care.",
+ "summary": "Acute bacterial prostatitis is a sudden infection of the prostate gland causing fever, painful urination and a tender prostate. It results from bacterial spread into prostatic tissue, most often from the urinary tract, and requires prompt diagnosis and antibiotics.",
  "aka": [
-  "Chronic bacterial prostatitis",
-  "Acute prostatitis"
+  "Prostatic infection"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Enterobacterales (E. coli most common)"
+  },
+  {
+   "a": "Entry",
+   "b": "Ascending urethral route or hematogenous spread"
+  },
+  {
+   "a": "Key test",
+   "b": "Midstream urine culture with >10^5 CFU/mL"
+  },
+  {
+   "a": "First‑line",
+   "b": "Fluoroquinolone for 4‑6 weeks"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Prostatitis is inflammation of the prostate gland, most commonly bacterial. Diagnosis is clinical, supported by urine culture, DRE findings and inflammatory markers.",
+   "h": "Definition and classification",
+   "p": "Acute bacterial prostatitis is an infectious inflammation of the prostate lasting less than one month. It is classified as acute, distinct from chronic bacterial or non‑bacterial forms.",
    "b": [
-    "Acute prostatitis: fever, perineal pain, urinary retention",
-    "Chronic bacterial prostatitis: recurrent UTI, pain, dysuria"
+    "Acute infection produces fever, chills, and systemic toxicity within days.",
+    "Prostate is enlarged, warm, and exquisitely tender on digital rectal examination (DRE).",
+    "Urine may show pyuria and bacteriuria; leukocyte esterase positive.",
+    "Differentiated from chronic bacterial prostatitis by symptom duration <1 month.",
+    "Distinguished from granulomatous prostatitis by lack of granulomas on histology.",
+    "Occurs primarily in men aged 30‑70 years, especially after urinary instrumentation."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Acute bacterial prostatitis is uncommon but more frequent in men with urinary tract abnormalities, especially in low‑resource settings where catheter use is high.",
+   "b": [
+    "Incidence estimated 1–2 per 10,000 male outpatient visits worldwide.",
+    "Higher rates reported in Kenya among men with untreated urinary obstruction.",
+    "Risk peaks in men 40–60 years, correlating with BPH prevalence.",
+    "Urban hospitals report more cases due to increased catheterisation.",
+    "Seasonal variation minimal; cases rise after rainy season due to higher urinary infections.",
+    "Male sex is the sole demographic factor; no known ethnic predilection."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The infection usually originates from the urinary tract, entering the prostate via the prostatic ducts.",
+   "b": [
+    "Escherichia coli accounts for 70‑80% of isolates; other Enterobacterales follow.",
+    "Recent transurethral procedures, catheterisation, or cystoscopy increase entry risk.",
+    "Obstructive lower urinary tract symptoms from BPH create stasis, fostering bacterial growth.",
+    "Diabetes mellitus impairs neutrophil function, predisposing to infection.",
+    "Immunosuppression from HIV or steroids raises susceptibility.",
+    "History of recurrent urinary tract infection predicts acute prostatitis."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Bacteria ascend the urethra, colonise prostatic ducts, provoke inflammation, and produce systemic signs.",
+   "b": [
+    "Ascending bacteria reach prostatic ducts, adhering to urothelial cells via fimbriae.",
+    "Bacterial multiplication triggers neutrophil influx, causing pus formation within the gland.",
+    "Inflammation leads to prostate swelling, compressing the urethra and causing painful voiding.",
+    "Capsular irritation produces perineal and suprapubic pain on DRE.",
+    "Cytokine release (IL‑1, TNF‑α) induces fever, chills, and leukocytosis.",
+    "Bacterial toxins and tissue necrosis may cause urinary retention and elevated PSA."
+   ],
+   "t": [
+    {
+     "a": "Midstream urine culture",
+     "b": "Identifies causative organism; >10^5 CFU/mL confirms infection."
+    },
+    {
+     "a": "Serum PSA",
+     "b": "Mildly elevated in acute inflammation; helps exclude prostate cancer."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acute bacterial prostatitis is inflammation of the prostate gland caused by bacterial infection, most often ascending from the urethra. The prostate enlarges and becomes tender.",
+   "b": [
+    "Grossly the prostate is swollen, firm, and erythematous; on cut surface it may show focal abscesses.",
+    "Microscopically there is neutrophilic infiltrate within glandular stroma and ducts, with necrosis of acini.",
+    "The disease is confined to the prostate but may extend to periprostatic tissue if untreated.",
+    "Common pathogens are Gram‑negative rods such as Escherichia coli, and occasionally Enterococcus species.",
+    "Risk factors include urinary catheterisation, recent urologic instrumentation, and prostatic hyperplasia."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with systemic signs of infection and local pelvic pain, often mimicking urinary obstruction.",
+   "b": [
+    "Fever of 38 °C or higher, chills, and malaise are typical systemic manifestations.",
+    "Perineal or suprapubic pain radiating to the lower back is a hallmark local symptom.",
+    "Dysuria, frequency, and urgency accompany the infection.",
+    "Acute urinary retention may develop due to prostate swelling.",
+    "On digital rectal examination the prostate feels tender, warm, and diffusely enlarged."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and digital rectal examination differentiate acute prostatitis from other lower urinary tract disorders.",
+   "b": [
+    "Ask about recent catheter use, prostate biopsy, or transurethral procedures as possible portals of entry.",
+    "Inquire about prior episodes of urinary tract infection or prostatitis.",
+    "Document onset of fever, pain pattern, and any difficulty initiating urine flow.",
+    "Perform digital rectal exam; note tenderness, firmness, and any fluctuance suggesting abscess.",
+    "Assess for signs of sepsis: tachycardia, hypotension, altered mental status."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging studies confirm infection, identify the organism, and rule out complications such as abscess formation.",
+   "b": [
+    "Urine culture: answers which pathogen is present; growth of ≥10⁴ CFU/mL of a single organism confirms urinary source.",
+    "Prostatic secreture culture obtained by massage: answers presence of organism within prostate; same organism as urine supports ascending infection.",
+    "Complete blood count: answers inflammatory response; leukocytosis with left shift supports bacterial infection.",
+    "Serum C‑reactive protein: answers acute phase reaction; markedly elevated values correlate with severity.",
+    "Transrectal ultrasound: answers presence of prostatic abscess; hypoechoic fluid collections indicate abscess formation."
    ],
    "t": [
     {
      "a": "Urine culture",
-     "b": "Positive culture confirms infection; negative does not exclude non‑bacterial causes"
+     "b": "Identifies causative organism; ≥10⁴ CFU/mL of a single pathogen confirms infection"
     },
     {
-     "a": "ESR/CRP",
-     "b": "Elevated ESR/CRP suggest active inflammation but are non‑specific"
+     "a": "Prostatic secreture culture",
+     "b": "Confirms intraprostatic pathogen; same organism as urine supports ascending route"
     },
     {
-     "a": "Digital rectal examination",
-     "b": "Tender, enlarged prostate indicates acute prostatitis; normal DRE suggests other causes"
+     "a": "CBC with differential",
+     "b": "Leukocytosis with neutrophilia indicates bacterial inflammation"
+    },
+    {
+     "a": "Serum CRP",
+     "b": "Elevated levels correlate with acute inflammation severity"
+    },
+    {
+     "a": "Transrectal ultrasound",
+     "b": "Detects hypoechoic collections; presence indicates prostatic abscess requiring drainage"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Prostatitis is inflammation of the prostate gland. It can be infectious or non‑infectious and mimics many lower urinary‑tract conditions.",
+   "b": [
+    "Acute bacterial prostatitis – fever, chills, perineal pain, tender enlarged prostate on digital rectal exam (DRE).",
+    "Chronic bacterial prostatitis – recurrent urinary symptoms, positive urine culture, prostate tenderness, no systemic signs.",
+    "Chronic prostatitis/chronic pelvic pain syndrome – pelvic pain >3 months, negative cultures, often stress‑related.",
+    "Granulomatous prostatitis – history of BCG therapy or tuberculosis, granulomas on biopsy, may mimic cancer on imaging.",
+    "Non‑infectious causes – urinary reflux, trauma, autoimmune reaction, present with mild discomfort, normal cultures."
+   ],
+   "t": [
+    {
+     "a": "Midstream urine culture",
+     "b": "Identifies bacterial species; >10^4 CFU/mL indicates infection in symptomatic men."
+    },
+    {
+     "a": "Prostate massage urine specimen",
+     "b": "Increases yield for chronic bacterial prostatitis; same culture threshold applies."
+    },
+    {
+     "a": "Transrectal ultrasound",
+     "b": "Shows hypoechoic areas in acute infection; helps exclude abscess."
+    },
+    {
+     "a": "MRI pelvis",
+     "b": "Detects granulomatous lesions or abscess; differentiates cancer from prostatitis."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Acute prostatitis is a medical emergency; chronic forms are managed as recurrent UTI.",
+   "p": "Acute prostatitis is staged by systemic response; chronic forms are graded by symptom duration and impact on quality of life.",
    "b": [
-    "Acute: fever >38.5°C, urinary retention, tender prostate",
-    "Chronic: recurrent UTI, pain, normal DRE or mild tenderness"
-   ],
-   "t": [
-    {
-     "a": "Prostatitis Severity Score (PSS)",
-     "b": "Higher scores guide urgency of intervention"
-    }
+    "Mild acute – fever <38 °C, localized pain, no sepsis; outpatient oral therapy possible.",
+    "Moderate acute – fever ≥38 °C, systemic signs, urinary retention risk; requires IV antibiotics.",
+    "Severe acute – hypotension, altered mental status, organ dysfunction; ICU admission mandatory.",
+    "Chronic bacterial – ≥3 episodes in 6 months, positive cultures, prostate tenderness; impacts fertility.",
+    "Chronic pelvic pain syndrome – pain score ≥4/10 for >3 months, negative cultures, psychosocial burden."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, bacterial infection is predominant, often from E. coli or other enterics. Non‑bacterial causes include TB, schistosomiasis and herbal remedies.",
+   "h": "Management, step by step",
+   "p": "Treat infection promptly, relieve obstruction, and address chronic pain. Tailor approach to resource limits of low‑income settings.",
    "b": [
-    "Herbal or traditional remedies causing irritation"
+    "Obtain urine and prostate massage cultures before antibiotics when feasible; start empiric therapy immediately if septic.",
+    "Give IV fluoroquinolone or third‑generation cephalosporin for severe acute cases; switch to oral when afebrile 48 h.",
+    "Relieve urinary retention with catheterisation; monitor output and remove as soon as voiding returns.",
+    "For chronic bacterial prostatitis, give 4‑6 weeks of oral fluoroquinolone; repeat culture after therapy.",
+    "Manage chronic pelvic pain with pelvic floor physiotherapy, NSAIDs, and alpha‑blocker if voiding obstruction suspected.",
+    "Consider transrectal drainage for prostatic abscess; send pus for culture and adjust antibiotics accordingly."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report perineal or suprapubic pain, dysuria, urinary frequency, fever and sometimes urinary retention.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Fluoroquinolones and third‑generation cephalosporins are first‑line; adjuncts include NSAIDs, alpha‑blockers, and muscle relaxants.",
    "b": [
-    "Chronic: dull pain, recurrent UTIs, mild fever"
+    "Fluoroquinolone – inhibits bacterial DNA gyrase and topoisomerase IV; oral absorption >90 %; renal excretion; half‑life 6‑8 h; watch for tendon rupture, QT prolongation; contraindicated in pregnancy; avoid with strong CYP1A2 inhibitors; monitor renal function and tendon symptoms.",
+    "Third‑generation cephalosporin – binds penicillin‑binding proteins, disrupting cell wall synthesis; IV absorption 100 %; hepatic metabolism minimal; renal elimination; half‑life 1‑2 h; risk of allergic reaction, Clostridioides difficile colitis; contraindicated in severe penicillin allergy; no major drug interactions; monitor renal function and signs of colitis.",
+    "NSAID (ibuprofen) – cyclooxygenase inhibition reduces prostaglandin‑mediated pain; oral absorption rapid; hepatic metabolism; renal excretion; half‑life 2 h; adverse effects gastrointestinal bleeding, renal impairment; contraindicated in active ulcer or severe renal failure; avoid with anticoagulants; monitor hemoglobin and renal function.",
+    "Alpha‑blocker (tamsulosin) – blocks α1‑adrenergic receptors, relaxing prostate smooth muscle; oral absorption 90 %; hepatic metabolism via CYP2D6; renal excretion; half‑life 9 h; side effects dizziness, ejaculatory dysfunction; contraindicated in severe hypotension; interacts with CYP2D6 inhibitors; monitor blood pressure.",
+    "Muscle relaxant (baclofen) – GABA‑B agonist reducing sphincter spasm; oral absorption 70‑80 %; hepatic metabolism; renal excretion; half‑life 3‑4 h; adverse sedation, weakness; contraindicated in severe renal failure; interacts with CNS depressants; monitor sedation level."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use available tests to confirm infection and rule out mimics.",
+   "h": "Complications and red flags",
+   "p": "Acute bacterial prostatitis can progress rapidly to life‑threatening conditions. Recognising warning signs prevents organ damage and sepsis.",
    "b": [
-    "Prostate MRI: if available, for granulomatous disease"
-   ],
-   "t": [
-    {
-     "a": "Urine microscopy",
-     "b": "Pyuria >10/HPF supports prostatitis"
-    },
-    {
-     "a": "Blood culture",
-     "b": "Positive culture suggests severe infection"
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Hydronephrosis indicates obstruction requiring relief"
-    }
+    "Septic shock: hypotension, tachycardia, altered mental status; requires immediate intravenous antibiotics and supportive care",
+    "Prostatic abscess: fluctuating tender mass on DRE, fever; confirmed by transrectal ultrasound, needs drainage",
+    "Chronic pelvic pain syndrome after untreated infection; persistent perineal discomfort for >3 months",
+    "Upper urinary tract obstruction: hydronephrosis on ultrasound due to prostate swelling, risk of renal impairment",
+    "Recurrent bacteremia: positive blood cultures with same uropathogen, indicating inadequate source control"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed for fever >38.5°C, urinary retention, sepsis signs or worsening pain.",
+   "h": "Special groups",
+   "p": "Prostatitis presentation and management vary with age, immune status and co‑morbidities common in low‑resource settings.",
    "b": [
-    "Compartment syndrome: severe perineal pain, swelling"
+    "Pregnancy: prostatitis rare; if present, treat with beta‑lactam safe in pregnancy, avoid fluoroquinolones",
+    "Breastfeeding: prefer amoxicillin or ceftriaxone; avoid drugs excreted in milk at high levels",
+    "Children and adolescents: prostatitis uncommon; consider urinary reflux or congenital anomalies, treat as per adult guidelines if confirmed",
+    "Older men: higher risk of urinary retention and comorbid BPH; monitor bladder emptying and renal function",
+    "HIV or other immunosuppression: increased risk of fungal or TB prostatitis; obtain specific cultures, consider longer therapy"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying infection, relieve obstruction and monitor response.",
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Preventing infection, early detection of recurrence and managing sequelae improve long‑term outcomes, especially where resources are limited.",
    "b": [
-    "Follow-up: repeat urine culture if symptoms persist"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Repeat urine culture after 2–4 weeks; counsel on hygiene, safe sex and avoid irritants.",
-   "b": [
-    "Prompt treatment of UTIs to prevent recurrence"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Other causes of perineal pain and urinary symptoms.",
-   "b": [
-    "Bladder cancer – painless haematuria, older age"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal urine culture does not exclude prostatitis; inflammatory markers can be normal in early disease.",
-   "b": [
-    "ESR/CRP may be normal in mild cases"
+    "Primary prevention: encourage safe sexual practices, treat urethritis promptly, maintain good perineal hygiene",
+    "Secondary prevention: post‑treatment urine culture at 1 week; repeat if symptoms recur",
+    "Tertiary prevention: pelvic floor physiotherapy for chronic pain, address erectile dysfunction with counseling",
+    "Screening: consider prostate ultrasound in men with recurrent UTIs and persistent pain",
+    "Prognosis: acute bacterial prostatitis resolves in most with appropriate antibiotics; chronic forms may persist despite treatment"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever >38.5°C with chills",
-  "Urinary retention",
-  "Sepsis signs (tachycardia, hypotension)"
+  "High fever >38.5 °C with rigors",
+  "Severe perineal pain limiting movement",
+  "Acute urinary retention",
+  "Rapidly rising PSA or sepsis signs",
+  "Altered mental status"
  ],
  "faq": [
   {
-   "q": "What is the most common organism causing prostatitis?",
-   "a": "E. coli is the most frequent cause, followed by other enteric bacteria."
+   "q": "What are the main clinical categories of prostatitis?",
+   "a": "Acute bacterial, chronic bacterial, chronic prostatitis/chronic pelvic pain syndrome, and asymptomatic inflammatory."
   },
   {
-   "q": "Can prostatitis cause infertility?",
-   "a": "Yes, chronic prostatitis can impair sperm quality and motility."
+   "q": "Which organism most commonly causes acute bacterial prostatitis?",
+   "a": "Enterobacterales, especially Escherichia coli."
   },
   {
-   "q": "Is surgery ever needed for prostatitis?",
-   "a": "Surgery is rare; it may be required for abscess drainage or relieving obstruction if medical therapy fails."
+   "q": "What finding on digital rectal exam supports acute prostatitis?",
+   "a": "Tender, swollen prostate with a soft to firm consistency."
   }
  ],
  "exam": [
-  "A 35‑year‑old man presents with perineal pain and fever; DRE shows a tender prostate. What is the first step in management? — Start broad‑spectrum antibiotics and arrange urine culture; consider bladder catheter if retention occurs.",
-  "A patient with chronic prostatitis has recurrent UTIs. Which test would you order to confirm bacterial etiology? — Urine culture; a positive result guides antibiotic choice.",
-  "A 28‑year‑old man has perineal pain but no fever. DRE is normal. What condition should be ruled out? — Benign prostatic hyperplasia; differentiate by gradual urinary symptoms and absence of fever.",
-  "A patient with prostatitis develops sudden urinary retention. What is the immediate intervention? — Insert a urinary catheter to relieve obstruction and prevent bladder damage.",
-  "A man with prostatitis is on fluoroquinolones but develops tendon pain. What is the next step? — Discontinue fluoroquinolone and switch to a non‑fluoroquinolone antibiotic.",
-  "A patient with prostatitis has a negative urine culture. What is the likely explanation? — Intermittent bacterial shedding or non‑bacterial prostatitis; repeat culture or consider other investigations."
+  "What is the first-line empirical antibiotic for acute bacterial prostatitis in a low‑resource setting? — Choose a drug with good prostatic penetration, oral route, and activity against Gram‑negative rods, e.g., fluoroquinolone.",
+  "How do you differentiate acute bacterial prostatitis from acute urinary retention due to BPH? — Presence of systemic signs (fever, chills) and a tender prostate on DRE versus a non‑tender prostate and gradual symptom onset.",
+  "Why are trimethoprim‑sulfamethoxazole regimens avoided in areas with high resistance? — High local resistance rates reduce efficacy and increase risk of treatment failure.",
+  "What urine specimen is required before starting antibiotics? — Midstream clean‑catch sample for culture and sensitivity, obtained after prostate massage if feasible.",
+  "Which imaging modality is useful if an abscess is suspected? — Transrectal ultrasound to identify hypoechoic collections within the gland.",
+  "What is the role of prostate massage in diagnosis? — It may yield expressed prostatic secretions for culture but can worsen pain; use cautiously.",
+  "How does chronic prostatitis/chronic pelvic pain syndrome differ from bacterial forms? — No pathogen isolated, symptoms >3 months, often pain without systemic signs.",
+  "When is surgical drainage indicated? — Large or refractory prostatic abscess not responding to antibiotics, confirmed by imaging.",
+  "Why should NSAIDs be used cautiously in acute prostatitis? — They mask fever and may delay recognition of sepsis.",
+  "What follow‑up is required after completing therapy? — Repeat urine culture, symptom review, and DRE to ensure resolution."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man presents with fever, chills, dysuria, and a painful, tender prostate on digital rectal exam. Urine culture grows Escherichia coli. Which pathophysiologic mechanism best explains his condition?",
+   "o": [
+    "Ascending infection from the urethra",
+    "Hematogenous spread from a distant focus",
+    "Autoimmune reaction to prostatic secretions",
+    "Direct extension from a bladder tumor",
+    "Obstruction of prostatic ducts by calculi"
+   ],
+   "a": 0,
+   "e": "Acute bacterial prostatitis most commonly results from ascending infection of the urethra. Hematogenous spread is typical of gonococcal prostatitis, autoimmune reaction describes nonspecific granulomatous prostatitis, bladder tumor extension and calculi obstruction are not primary mechanisms."
+  },
+  {
+   "q": "A 38‑year‑old man with recurrent urinary symptoms has a PSA of 2.5 ng/mL, a normal digital rectal exam, and a urine culture negative for pathogens. Which investigation is most appropriate to confirm chronic prostatitis/chronic pelvic pain syndrome?",
+   "o": [
+    "Transrectal ultrasound",
+    "Prostate‑specific antigen repeat",
+    "Urodynamic study",
+    "Expressed prostatic secretion analysis for leukocytes",
+    "CT abdomen"
+   ],
+   "a": 3,
+   "e": "Chronic prostatitis/chronic pelvic pain syndrome is diagnosed by demonstrating ≥10 WBC per high‑power field in expressed prostatic secretions after a 4‑week symptom period. Imaging and PSA are not diagnostic; urodynamics are for voiding dysfunction."
+  },
+  {
+   "q": "In a low‑resource hospital, a patient with suspected acute bacterial prostatitis cannot undergo prostate MRI. Which bedside test provides the most reliable information about prostate tenderness?",
+   "o": [
+    "Perineal percussion",
+    "Digital rectal examination",
+    "Transabdominal bladder scan",
+    "Urine dipstick for leukocyte esterase",
+    "Serum CRP measurement"
+   ],
+   "a": 1,
+   "e": "Digital rectal examination directly assesses prostate size, consistency, and tenderness, making it the most reliable bedside tool. Percussion and bladder scan assess other structures; urine dipstick and CRP are nonspecific."
+  },
+  {
+   "q": "Which of the following statements about chronic bacterial prostatitis is correct?",
+   "o": [
+    "It is most often caused by Staphylococcus aureus",
+    "It requires a minimum 4‑week course of fluoroquinolone therapy",
+    "It is diagnosed by a single voided urine culture",
+    "It presents with acute urinary retention in most cases",
+    "It is associated with a high PSA level (>10 ng/mL)"
+   ],
+   "a": 1,
+   "e": "Chronic bacterial prostatitis is treated with a prolonged (≥4 weeks) fluoroquinolone or trimethoprim‑sulfamethoxazole course. Staphylococcus aureus is uncommon; diagnosis needs paired urine and expressed prostatic secretion cultures. Acute retention and markedly high PSA are not typical."
+  },
+  {
+   "q": "A man from a schistosomiasis‑endemic region presents with terminal hematuria, dysuria, and a firm, nodular prostate on DRE. Which organism is most likely responsible for his prostatitis?",
+   "o": [
+    "Schistosoma haematobium",
+    "Schistosoma mansoni",
+    "Mycobacterium tuberculosis",
+    "Neisseria gonorrhoeae",
+    "Enterococcus faecalis"
+   ],
+   "a": 0,
+   "e": "Schistosoma haematobium eggs embed in the bladder and prostate, causing granulomatous inflammation and hematuria. S. mansoni affects the intestine; TB causes granulomas but not terminal hematuria; gonorrhea and enterococcus cause bacterial prostatitis, not granulomatous nodules."
+  },
+  {
+   "q": "A 30‑year‑old man with chronic pelvic pain syndrome (Category III) reports worsening symptoms after a course of antibiotics for presumed prostatitis. Which next step is most evidence‑based?",
+   "o": [
+    "Repeat a 2‑week course of a different fluoroquinolone",
+    "Start an α‑blocker such as tamsulosin",
+    "Prescribe long‑term NSAIDs",
+    "Refer for transrectal ultrasound‑guided prostate biopsy",
+    "Begin a 6‑week course of trimethoprim‑sulfamethoxazole"
+   ],
+   "a": 1,
+   "e": "Chronic pelvic pain syndrome is non‑infective; α‑blockers improve voiding symptoms and pain. Re‑treating with antibiotics is not recommended without proven infection. NSAIDs may help pain but α‑blocker is first‑line. Biopsy is reserved for suspicion of cancer, not pain syndrome. TMP‑SMX without evidence of bacteriuria is inappropriate."
+  },
+  {
+   "q": "In a 68‑year‑old man with acute prostatitis who develops urinary retention, what is the safest method to relieve bladder emptying in a low‑resource setting?",
+   "o": [
+    "Indwelling urethral catheter for 48 h",
+    "Suprapubic catheter placed under ultrasound guidance",
+    "Intermittent straight catheterisation every 4 h",
+    "Immediate transurethral resection of the prostate",
+    "Bladder massage and timed voiding"
+   ],
+   "a": 2,
+   "e": "Intermittent straight catheterisation reduces infection risk compared with indwelling catheters and is feasible with basic supplies. Indwelling catheters increase catheter‑associated UTI risk. Suprapubic catheters need sterile technique and imaging. TURP is not indicated for infection. Bladder massage is ineffective in retention."
+  },
+  {
+   "q": "Which complication is most strongly associated with untreated acute bacterial prostatitis?",
+   "o": [
+    "Prostatic abscess",
+    "Bladder neck obstruction",
+    "Epididymo‑orchitis",
+    "Renal cortical scarring",
+    "Urethral stricture"
+   ],
+   "a": 0,
+   "e": "Untreated acute prostatitis can progress to a localized prostatic abscess, especially in diabetics. Bladder neck obstruction is usually due to BPH. Epididymo‑orchitis may coexist but is not a direct complication. Renal scarring and urethral stricture are unrelated."
+  },
+  {
+   "q": "A 22‑year‑old man from a schistosomiasis‑endemic area presents with painless terminal haematuria and a firm, nodular prostate on DRE. Which investigation best confirms the likely cause?",
+   "o": [
+    "Serum prostate‑specific antigen measurement",
+    "Urine microscopy for Schistosoma haematobium eggs",
+    "Transrectal ultrasound of the prostate",
+    "CT urography",
+    "Prostatic fluid culture"
+   ],
+   "a": 1,
+   "e": "Schistosoma haematobium eggs in urine confirm urinary schistosomiasis, which can involve the prostate and cause nodularity. PSA is not diagnostic. Ultrasound may show lesions but does not identify the parasite. CT is unnecessary. Prostatic fluid culture is irrelevant for a parasitic cause."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the typical clinical features that differentiate acute bacterial prostatitis from chronic prostatitis in a young adult male?",
+   "marks": 5,
+   "answer": "Acute bacterial prostatitis presents with sudden fever, chills, perineal or suprapubic pain, dysuria and a tender, enlarged prostate on digital rectal examination. Symptoms develop over days. Chronic prostatitis (category III) shows recurrent pelvic pain, urinary frequency or urgency, and often no systemic signs; the prostate is usually non‑tender or mildly tender. Duration of symptoms is >3 months for chronic disease. The acute form is associated with bacteriuria; chronic forms often have negative cultures."
+  },
+  {
+   "q": "Which laboratory and imaging investigations are essential to confirm the diagnosis of acute bacterial prostatitis?",
+   "marks": 5,
+   "answer": "Obtain a midstream urine sample for microscopy, culture and sensitivity; a positive culture supports infection. Perform a complete blood count showing leukocytosis, and an elevated C‑reactive protein. If urinary retention or abscess is suspected, a transrectal ultrasound can identify prostatic enlargement or hypoechoic collections. Blood cultures are indicated in febrile patients. No imaging is required for uncomplicated cases."
+  },
+  {
+   "q": "Outline the first‑line antimicrobial management for acute bacterial prostatitis in a low‑resource setting, including route and duration.",
+   "marks": 5,
+   "answer": "Start empiric oral fluoroquinolone (e.g., ciprofloxacin) that achieves prostatic concentrations, after confirming no contraindication. Continue for at least 4 weeks to prevent relapse. If oral intake is impossible, give intravenous third‑generation cephalosporin (e.g., ceftriaxone) until the patient is afebrile, then switch to oral therapy to complete 4 weeks. Adjust based on culture results."
+  },
+  {
+   "q": "Identify two potential complications of untreated acute bacterial prostatitis and explain their pathophysiology.",
+   "marks": 5,
+   "answer": "1. Prostatic abscess – bacterial proliferation leads to localized necrosis and pus formation within the gland, causing persistent pain, fever and possible sepsis. 2. Sepsis – unchecked infection spreads via prostatic venous plexus into the systemic circulation, producing hypotension, organ dysfunction and potentially fatal outcomes."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, pathophysiology, clinical presentation, investigations, management and complications of acute bacterial prostatitis, with emphasis on challenges in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Aetiology (4 marks)** Acute bacterial prostatitis is most commonly caused by Gram‑negative bacilli, especially *Escherichia coli*, which ascend from the urethra or bladder. Other organisms include *Klebsiella*, *Proteus*, and *Enterococcus* species. In immunocompromised patients, *Staphylococcus aureus* or fungal agents may be implicated. **Pathophysiology (4 marks)** Bacterial invasion triggers inflammation of prostatic ducts and acini. Inflammatory edema compresses the prostatic capsule, producing pain and urinary obstruction. The rich venous plexus facilitates rapid systemic spread, predisposing to sepsis and abscess formation. **Clinical Presentation (4 marks)** Patients present with sudden fever, chills, malaise, dysuria, urgency, perineal or suprapubic pain, and a painful, enlarged prostate on digital rectal examination. Acute urinary retention may occur, and the bladder may feel tender on palpation. Symptoms evolve over hours to days. **Investigations (4 marks)** Obtain a midstream urine sample for microscopy, culture and sensitivity; a positive culture confirms the pathogen. CBC typically shows leukocytosis with neutrophilia; CRP is elevated. Blood cultures are indicated in febrile patients. Transrectal ultrasound is reserved for suspected abscess or when the prostate feels fluctuant. In low‑resource settings, reliance on urine culture and clinical exam is common. **Management (4 marks)** Empiric oral fluoroquinolone (e.g., ciprofloxacin) is first‑line because it penetrates the prostate. In patients unable to tolerate oral intake or with severe sepsis, start intravenous third‑generation cephalosporin (e.g., ceftriaxone) until afebrile, then switch to oral therapy. Total duration is at least 4 weeks to prevent relapse. Provide analgesia, antipyretics, and ensure adequate hydration. If a prostatic abscess is identified, percutaneous drainage under ultrasound guidance is required. **Complications (4 marks)** Untreated infection can progress to prostatic abscess, which may rupture and cause perineal cellulitis or sepsis. Systemic spread can lead to septic shock, multi‑organ failure, and death. Chronic prostatitis may develop, causing long‑term pelvic pain and infertility. In low‑resource hospitals, delayed diagnosis and limited imaging increase the risk of these complications."
+  }
  ],
  "related": [
-  "Urinary tract infection",
-  "Benign prostatic hyperplasia",
-  "Epididymo‑orchitis",
-  "Bladder cancer",
-  "Tuberculous prostatitis",
-  "Schistosomal prostatitis",
-  "Antibiotic stewardship",
-  "Sepsis"
+  "Chronic bacterial prostatitis",
+  "Chronic prostatitis/chronic pelvic pain syndrome",
+  "Prostatic abscess",
+  "Urinary tract infection in men",
+  "Transrectal ultrasound of the prostate",
+  "Antibiotic stewardship in low‑resource settings"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-05",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

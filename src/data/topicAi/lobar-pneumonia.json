@@ -1,222 +1,436 @@
 {
  "medical": true,
+ "clinicalScope": "Lobar pneumonia in adult patients presenting with acute consolidation of a lung lobe",
  "title": "Lobar Pneumonia",
- "subject": "Pathology",
- "summary": "Lobar pneumonia is a focal infection that fills an entire lung lobe with exudate, producing a homogeneous opacity on chest X‑ray. It is most often caused by Streptococcus pneumoniae and presents with sudden fever, pleuritic chest pain and rusty sputum. Early recognition and empiric therapy are key in low‑resource settings.",
+ "subject": "Medicine",
+ "summary": "Lobar pneumonia is a clinical and radiological pattern of acute lung inflammation where one or more lung lobes become uniformly filled with inflammatory exudate (red hepatisation). It typically presents with high fever, pleuritic chest pain, and rust-coloured sputum, most commonly caused by Streptococcus pneumoniae in community settings.",
  "aka": [
-  "Pneumonia, lobar",
-  "Pneumonia, lobar consolidation"
+  "Lobar consolidation",
+  "Typical pneumonia"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Streptococcus pneumoniae"
+  },
+  {
+   "a": "Spread",
+   "b": "Droplet inhalation"
+  },
+  {
+   "a": "Key test",
+   "b": "Chest X-ray showing homogeneous lobe opacity"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Amoxicillin or doxycycline"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Lobar pneumonia is a radiological and pathological entity where one or more lung lobes become uniformly consolidated with exudate. Diagnosis is clinical plus a chest radiograph showing a homogeneous opacity with air bronchograms.",
+   "h": "Definition and classification",
+   "p": "Lobar pneumonia describes homogeneous consolidation of an entire lung lobe, typically representing red hepatisation on pathology. It is a pattern of community-acquired pneumonia (CAP) often clinically distinct from bronchopneumonia or interstitial patterns.",
    "b": [
-    "Sudden onset fever >38°C",
-    "Pleuritic chest pain",
-    "Rusty sputum",
-    "Consolidation on auscultation"
+    "Consolidation affects a whole lobe, not just bronchus distributions",
+    "Classified as CAP when acquired outside healthcare settings",
+    "Differentiated from bronchopneumonia by lobe, not patchy distribution",
+    "Can involve multiple lobes simultaneously in severe cases",
+    "Pathologically progresses from red to grey to red hepatisation"
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Lobar pneumonia predominantly affects healthy adults and children, with peak incidence in winter months. Transmission occurs via respiratory droplets from symptomatic or asymptomatic carriers. In East Africa, bacterial pneumonia including lobar patterns remains a leading cause of childhood mortality.",
+   "b": [
+    "Most common in children under 5 and adults over 65",
+    "Transmitted via infectious respiratory droplets",
+    "Seasonal peaks coincide with dry/harmattan periods in East Africa",
+    "Overcrowding and poor ventilation increase transmission risk",
+    "HIV co-infection significantly raises pneumonia risk in Kenya"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Streptococcus pneumoniae is the most common bacterial cause of lobar pneumonia globally. Other organisms include Haemophilus influenzae, Legionella species, and atypical pathogens in specific contexts. Risk factors impair local lung defences or increase exposure.",
+   "b": [
+    "S. pneumoniae causes ~50% of adult lobar pneumonia cases",
+    "Smoking and chronic lung disease are major risk factors",
+    "Recent viral upper respiratory infection predisposes to bacterial invasion",
+    "Alcohol use disorder impairs cough and mucosal clearance",
+    "Asplenia or complement deficiencies increase susceptibility"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Infection begins with inhalation of S. pneumoniae into the alveoli, triggering inflammation and exudate filling the alveolar spaces. This progresses to consolidate the lung lobe, impairing gas exchange and causing clinical signs.",
+   "b": [
+    "Inhalation of droplets deposits bacteria in alveoli",
+    "Bacteria multiply and release toxins causing capillary leak",
+    "Alveolar walls become permeable filling with protein-rich fluid",
+    "Consolidation replaces air, causing decreased breath sounds",
+    "Pleuritic pain results from inflamed pleural surfaces"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Lobar pneumonia is a bacterial infection that fills an entire lung lobe with inflammatory exudate. The process involves lung parenchyma and pleura.",
+   "b": [
+    "Grossly the affected lobe appears solid, red‑brown (red hepatisation) early, then gray‑white (gray hepatisation) after 2‑3 days",
+    "Microscopy shows alveoli filled with neutrophils, fibrin, and red blood cells, preserving bronchial walls",
+    "Pleural surface may show fibrinous inflammation (parapneumonic effusion)",
+    "The infection is confined to one or more anatomic lobes, sparing adjacent lobes",
+    "Typical causative organisms are Streptococcus pneumoniae, Haemophilus influenzae, and atypical bacteria"
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Patients present with abrupt fever, chills, and a cough producing rusty sputum, followed by a predictable sequence of radiologic changes.",
+   "b": [
+    "Prodromal stage: high fever, chills, pleuritic chest pain, tachypnea, and cough lasting 1‑2 days",
+    "Congestion stage (red hepatisation): dense lobar opacity, bronchial breath sounds, egophony, and crackles",
+    "Red‑gray stage (gray hepatisation): opacity persists, bronchial breath sounds remain, fever declines",
+    "Resolution stage: gradual clearing on X‑ray, possible residual fibrosis, and return of normal breath sounds",
+    "Complications include empyema, lung abscess, and bacteremia"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Focused history and bedside exam quickly differentiate lobar pneumonia from other acute chest conditions.",
+   "b": [
+    "Ask about sudden fever, chills, pleuritic pain, and sputum that is rust‑colored or blood‑tinged",
+    "Identify risk factors: smoking, chronic lung disease, recent viral illness, or nursing‑home residence",
+    "Inspect for respiratory distress, use of accessory muscles, and cyanosis",
+    "Palpate for tactile fremitus increased over the involved lobe",
+    "Percuss the lobe: dullness compared with resonant surrounding lung",
+    "Auscultate: bronchial breath sounds, egophony, and fine crackles over the consolidated area"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Chest radiography and basic labs confirm the diagnosis and guide severity assessment, especially where resources are limited.",
+   "b": [
+    "Chest X‑ray: homogeneous lobar opacity with air bronchograms, no significant volume loss; confirms lobar consolidation",
+    "Complete blood count: leukocytosis with neutrophil predominance supports bacterial infection",
+    "Blood culture: indicated if sepsis suspected; positive result identifies causative organism",
+    "Sputum Gram stain: Gram‑positive diplococci suggest Streptococcus pneumoniae"
    ],
    "t": [
     {
      "a": "Chest X‑ray",
-     "b": "Shows homogeneous opacity of a lobe; confirms diagnosis and rules out other causes"
+     "b": "Answers whether lobar consolidation is present; dense opacity with air bronchograms confirms lobar pneumonia"
     },
     {
-     "a": "CBC",
-     "b": "Leukocytosis with neutrophil predominance suggests bacterial infection"
+     "a": "Leukocyte count",
+     "b": "Answers if bacterial infection is likely; neutrophil‑dominant leukocytosis supports diagnosis"
     },
     {
-     "a": "CRP or ESR",
-     "b": "Elevated values support inflammation but are non‑specific"
+     "a": "Blood culture",
+     "b": "Answers causative organism in severe cases; growth of pathogen guides targeted therapy"
     },
     {
      "a": "Sputum Gram stain",
-     "b": "May reveal lancet‑shaped Gram‑positive diplococci, pointing to S. pneumoniae"
+     "b": "Answers likely bacterial species; Gram‑positive lancet‑shaped diplococci point to Streptococcus pneumoniae"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the CURB‑65 score, adapted for low‑resource settings. Staging follows the classic four morphologic phases: congestion, red hepatization, gray hepatization, and resolution.",
+   "h": "Differential diagnosis",
+   "p": "Lobar consolidation on chest X‑ray can be caused by several conditions; the classic picture points to bacterial infection, but other diseases mimic it.",
    "b": [
-    "CURB‑65 ≥2 or confusion, RR>30, BUN>20, low O₂ sat → high mortality risk"
+    "Streptococcus pneumoniae – most common cause; abrupt fever, pleuritic chest pain, rust‑coloured sputum, single‑lobe consolidation.",
+    "Klebsiella pneumoniae – seen in alcoholics or diabetics; thick, currant‑jelly sputum, upper‑lobe predilection.",
+    "Legionella pneumophila – associated with recent travel or water exposure; hyponatraemia, gastrointestinal symptoms, lobar infiltrate.",
+    "Pulmonary tuberculosis – may present as focal consolidation in primary disease; chronic cough, weight loss, night sweats.",
+    "Pulmonary infarction – sudden pleuritic pain, haemoptysis, wedge‑shaped opacity (Hampton’s sign) rather than homogeneous lobe."
    ],
    "t": [
     {
-     "a": "Pulse oximetry",
-     "b": "O₂ sat <90% indicates need for supplemental oxygen"
+     "a": "Chest radiograph",
+     "b": "Shows homogeneous opacity of one lobe with air bronchograms; confirms lobar pattern and excludes pleural effusion."
     },
     {
-     "a": "Respiratory rate",
-     "b": "RR>30 suggests severe disease"
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In adults, the leading pathogen is Streptococcus pneumoniae. Other common organisms in East Africa include Haemophilus influenzae, Klebsiella pneumoniae, and atypical bacteria. Co‑infections with HIV or TB are frequent.",
-   "b": [
-    "S. pneumoniae – classic rust sputum, rapid onset"
-   ],
-   "t": [
-    {
-     "a": "HIV test",
-     "b": "Positive status increases risk of atypical pathogens and complications"
+     "a": "Sputum Gram stain & culture",
+     "b": "Identifies typical Gram‑positive diplococci for pneumococcus; guides targeted antibiotics."
     },
     {
-     "a": "TB screening",
-     "b": "Cavitary lesions or chronic cough may mimic or coexist"
+     "a": "Urinary antigen test for Legionella",
+     "b": "Positive result indicates Legionella aetiology; useful when culture unavailable."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report sudden high fever, pleuritic chest pain, productive cough with rusty sputum, and dyspnea. On examination, there is dullness to percussion, bronchial breath sounds, and egophony over the affected lobe.",
+   "h": "Management, step by step",
+   "p": "Treat the infection promptly, support the patient’s physiology, and monitor for deterioration, especially in low‑resource settings.",
    "b": [
-    "Dullness to percussion",
-    "Bronchial breath sounds",
-    "Egophony (E→A)"
+    "Obtain sputum sample before antibiotics if safely possible; send for Gram stain, culture, and antigen tests.",
+    "Start empiric intravenous β‑lactam covering pneumococcus; adjust when microbiology results return.",
+    "Provide supplemental oxygen to maintain SpO₂ ≥ 94 % (or ≥ 90 % in chronic COPD).",
+    "Ensure adequate hydration; give intravenous fluids if oral intake insufficient.",
+    "Monitor temperature, respiratory rate, heart rate, blood pressure, and mental status every 4 hours; watch for sepsis signs.",
+    "Re‑image chest after 48‑72 hours if no clinical improvement or worsening."
    ],
    "t": [
     {
-     "a": "Percussion",
-     "b": "Dullness indicates consolidation"
-    },
-    {
-     "a": "Auscultation",
-     "b": "Bronchial breath sounds and crackles point to alveolar filling"
+     "a": "CRP or procalcitonin",
+     "b": "Rising levels support bacterial infection; falling trend indicates response to therapy."
     }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are limited by resource availability. Prioritize bedside tests and inexpensive imaging.",
+   "h": "Pharmacology of the drugs used",
+   "p": "First‑line agents are β‑lactam antibiotics that inhibit bacterial cell‑wall synthesis; adjuncts may be needed for atypical organisms.",
    "b": [
-    "Chest X‑ray"
+    "β‑lactam (e.g., amoxicillin‑clavulanate) – binds penicillin‑binding proteins, preventing peptidoglycan cross‑linking; oral absorption good, renal excretion, half‑life ~1 hour; watch for rash, diarrhoea, C. difficile; contraindicated in severe penicillin allergy; interacts with probenecid increasing levels.",
+    "Macrolide (e.g., azithromycin) – blocks 50S ribosomal subunit, inhibiting protein synthesis; excellent tissue penetration, hepatic metabolism, half‑life ~68 hours; adverse effects include QT prolongation, hepatotoxicity; avoid in known prolonged QT or severe liver disease; interacts with drugs metabolised by CYP3A4.",
+    "Fluoroquinolone (e.g., levofloxacin) – inhibits DNA gyrase and topoisomerase IV; oral and IV absorption high, renal elimination, half‑life ~6‑8 hours; watch for tendon rupture, QT prolongation, CNS effects; contraindicated in pregnancy; interacts with antacids reducing absorption."
    ],
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "Confirms lobar consolidation and excludes other pathologies; if unavailable, use portable CXR or clinical diagnosis"
-    },
-    {
-     "a": "CBC",
-     "b": "Leukocytosis with neutrophilia supports bacterial etiology"
+     "a": "Therapeutic drug monitoring",
+     "b": "Not routinely required for β‑lactams or macrolides; consider renal function for dose adjustment."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Watch for respiratory failure, sepsis, empyema, and pleural effusion. In HIV patients, consider TB or fungal infections.",
+   "h": "Complications and red flags",
+   "p": "Recognise early signs of progression to severe disease or secondary problems; act quickly to prevent mortality.",
    "b": [
-    "O₂ sat <90%",
-    "Confusion",
-    "Severe hypotension"
+    "Empyema – pleural fluid becomes purulent; presents with fever, pleuritic pain, decreased breath sounds; requires drainage.",
+    "Lung abscess – cavitary lesion with foul‑smelling sputum; consider anaerobic coverage and possible surgical referral.",
+    "Septic shock – hypotension unresponsive to fluids, altered mental status; initiate aggressive fluid resuscitation and vasopressors.",
+    "Respiratory failure – rising PaCO₂ or falling PaO₂ despite oxygen; may need non‑invasive ventilation or intubation.",
+    "ARDS (acute respiratory distress syndrome) – rapid bilateral infiltrates, severe hypoxaemia; manage with lung‑protective ventilation."
    ],
    "t": [
     {
-     "a": "O₂ sat",
-     "b": "<90% indicates need for oxygen"
-    },
-    {
-     "a": "Blood pressure",
-     "b": "Hypotension suggests septic shock"
+     "a": "Pleural ultrasound",
+     "b": "Detects fluid collection suggestive of empyema; guides thoracentesis."
     }
    ]
   },
   {
-   "h": "Management",
-   "p": "Empiric therapy targets S. pneumoniae with a first‑line β‑lactam or macrolide if β‑lactam allergy. Supportive care includes oxygen, fluids, and monitoring.",
+   "h": "Special groups",
+   "p": "Lobar pneumonia affects all ages, but presentation and management differ in pregnancy, infants, the elderly, and those with organ dysfunction or HIV. Adjust investigations and therapy to protect the host and limit drug toxicity.",
    "b": [
-    "Amoxicillin or co‑amoxiclav",
-    "Azithromycin if β‑lactam allergy",
-    "Oxygen therapy"
-   ],
-   "t": [
-    {
-     "a": "Amoxicillin",
-     "b": "First‑line for pneumococcal pneumonia; chosen for low resistance and availability"
-    },
-    {
-     "a": "Azithromycin",
-     "b": "Used when β‑lactam allergy or in areas with high penicillin resistance"
-    }
+    "Pregnant women: use beta‑lactam antibiotics; avoid macrolide resistance concerns; monitor for pre‑term labor if severe infection.",
+    "Breast‑feeding: penicillin‑based regimens are safe for infant; continue breastfeeding while treating mother.",
+    "Neonates and children: common pathogens include S. pneumoniae and H. influenzae; use age‑appropriate dosing and consider viral co‑infection.",
+    "Older adults: higher mortality; assess for aspiration risk, comorbid COPD, and functional decline; early physiotherapy important.",
+    "Renal or hepatic impairment: adjust dosing of renally cleared antibiotics; avoid hepatotoxic agents if liver disease present.",
+    "HIV infection: CD4 <200 cells/µL increases risk of atypical organisms; ensure broad coverage and consider opportunistic pathogens."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Patients should be reassessed after 48–72 h for clinical improvement. Vaccination with pneumococcal conjugate vaccine and influenza vaccine reduces incidence.",
+   "h": "Prevention and control",
+   "p": "Preventing lobar pneumonia relies on vaccination, reducing exposure, early detection, and optimal care of complications, especially in low‑resource settings.",
    "b": [
-    "Re‑assessment of fever and breath sounds",
-    "Vaccination with PCV and influenza"
-   ],
-   "t": [
-    {
-     "a": "Clinical review",
-     "b": "Improvement in fever and breath sounds indicates response"
-    },
-    {
-     "a": "Vaccination",
-     "b": "Prevents future episodes"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Pneumonia with pleural effusion, pulmonary embolism, and lung abscess can mimic lobar pneumonia.",
-   "b": [
-    "Pulmonary embolism – sudden dyspnea, pleuritic pain, normal auscultation"
-   ],
-   "t": [
-    {
-     "a": "D-dimer",
-     "b": "Elevated in PE; normal in uncomplicated lobar pneumonia"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "In HIV patients, sputum cultures may be negative despite infection. Low CRP can occur in early disease.",
-   "b": [
-    "Negative sputum Gram stain",
-    "Low CRP in early stages"
+    "Primary prevention: pneumococcal conjugate vaccine (PCV13) in infants; pneumococcal polysaccharide vaccine (PPSV23) in adults over 65 or with chronic disease.",
+    "Secondary prevention: prompt treatment of upper respiratory infections; smoking cessation reduces colonisation and aspiration risk.",
+    "Tertiary prevention: chest physiotherapy and incentive spirometry to prevent atelectasis after infection; monitor for empyema.",
+    "Vaccination campaigns: integrate PCV into routine immunisation schedules; use outreach clinics for remote populations.",
+    "Screening: chest radiograph for febrile patients with cough in high‑risk groups; early radiographic detection guides timely antibiotics.",
+    "Public health measures: improve indoor air quality, ensure clean water, and educate on hand hygiene to limit bacterial spread."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Respiratory rate >30",
-  "O₂ sat <90%",
-  "Confusion",
-  "Severe hypotension"
+  "High fever > 39 °C lasting > 48 h",
+  "Increasing shortness of breath or SpO2 < 90 % on room air",
+  "Chest pain worsening with inspiration",
+  "Altered mental status or seizures",
+  "Systolic blood pressure < 90 mmHg"
  ],
  "faq": [
   {
-   "q": "Why is rusty sputum characteristic of lobar pneumonia?",
-   "a": "It reflects necrotic alveolar exudate rich in iron from hemoglobin, typical of bacterial infection."
+   "q": "What is the most common causative organism of lobar pneumonia in adults?",
+   "a": "Streptococcus pneumoniae."
   },
   {
-   "q": "Can lobar pneumonia occur in children?",
-   "a": "Yes, but it is less common; children more often develop bronchopneumonia or interstitial patterns."
+   "q": "Which radiographic feature distinguishes lobar pneumonia from bronchopneumonia?",
+   "a": "Homogeneous consolidation of an entire lobe with air‑bronchograms and minimal volume loss."
   },
   {
-   "q": "What is the role of chest X‑ray in low‑resource settings?",
-   "a": "It confirms consolidation and excludes other causes; portable or bedside film is acceptable when full radiology is unavailable."
+   "q": "What bedside sign suggests pleural effusion complicating lobar pneumonia?",
+   "a": "Dullness to percussion that shifts to the dependent side when the patient rolls."
   }
  ],
  "exam": [
-  "A 65‑year‑old smoker presents with sudden fever and pleuritic chest pain. What is the first empiric antibiotic? — Amoxicillin or co‑amoxiclav for S. pneumoniae; avoid fluoroquinolones due to resistance.",
-  "A patient with lobar pneumonia has O₂ sat 88% on room air. What is the next step? — Provide supplemental oxygen; consider high‑flow or non‑invasive ventilation if saturation does not improve.",
-  "A 45‑year‑old HIV‑positive patient has lobar consolidation on CXR but negative sputum Gram stain. What should you suspect? — Atypical organisms or TB; obtain sputum culture and consider empiric coverage for atypicals.",
-  "Which sign on auscultation is most specific for lobar consolidation? — Bronchial breath sounds with egophony; they indicate alveolar filling.",
-  "What is the CURB‑65 score for a patient with confusion, RR 32, BUN 22, O₂ sat 92%? — Score 3 (confusion, RR>30, BUN>20); indicates high mortality risk.",
-  "Why is azithromycin preferred in β‑lactam allergy? — It covers S. pneumoniae and is safe in renal impairment common in low‑resource settings.",
-  "What complication is indicated by a new pleural effusion on repeat CXR? — Empyema; requires drainage and possibly surgical intervention.",
-  "How does pneumococcal vaccination reduce lobar pneumonia? — It prevents colonization and invasive disease by the most common pathogen."
+  "What is the first investigation for suspected lobar pneumonia? — Obtain a chest X‑ray to confirm lobar consolidation and assess complications.",
+  "Which clinical feature most strongly supports pneumococcal aetiology? — Rust‑coloured sputum with rapid onset of fever and pleuritic chest pain.",
+  "How does the physical exam differ from bronchopneumonia? — Dullness, bronchial breath sounds and egophony over the involved lobe versus scattered crackles.",
+  "What is the appropriate initial antimicrobial for community‑acquired lobar pneumonia in a low‑resource setting? — Empiric penicillin or ampicillin targeting Streptococcus pneumoniae, adjusted for local resistance patterns.",
+  "Why should macrolides be avoided as monotherapy in severe lobar pneumonia? — High rates of macrolide‑resistant Streptococcus pneumoniae can lead to treatment failure.",
+  "When is adjunctive oxygen therapy indicated? — When SpO2 falls below 90 % on room air or respiratory distress is present.",
+  "What complication should be monitored for during the first 48 h? — Development of pleural effusion or empyema indicated by increasing dullness and fever.",
+  "How does smoking history influence prognosis? — Increases risk of pneumococcal infection and may worsen outcomes.",
+  "What is the role of corticosteroids in lobar pneumonia? — Not routinely recommended; may be considered only in refractory septic shock.",
+  "Which laboratory finding supports the diagnosis? — Elevated white‑cell count with neutrophil predominance and raised C‑reactive protein.",
+  "What vaccination can prevent future episodes? — Pneumococcal polysaccharide vaccine for adults over 65 or with comorbidities.",
+  "How to differentiate lobar pneumonia from pulmonary oedema on X‑ray? — Lobar consolidation with air‑bronchograms versus bilateral interstitial infiltrates and Kerley B lines."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 68‑year‑old smoker presents with sudden fever, pleuritic chest pain, rust‑coloured sputum and dullness to percussion over the right middle zone. Chest X‑ray shows homogeneous opacity of the right middle lobe with air‑bronchograms. Which organism is most likely responsible?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Haemophilus influenzae",
+    "Klebsiella pneumoniae",
+    "Staphylococcus aureus",
+    "Legionella pneumophila"
+   ],
+   "a": 0,
+   "e": "Streptococcus pneumoniae is the commonest cause of classic lobar pneumonia in adults, especially smokers, producing rusty sputum and lobar consolidation. Haemophilus and Klebsiella cause bronchopneumonia or necrotising patterns; Staph is associated with post‑influenza or ventilator‑associated pneumonia; Legionella often shows patchy infiltrates and hyponatraemia."
+  },
+  {
+   "q": "Which of the following best describes the pathologic progression of lobar pneumonia during the red hepatisation stage?",
+   "o": [
+    "Alveolar exudate with fibrin and red blood cells, lung appears firm and red",
+    "Alveolar walls thickened by granulation tissue, lung becomes yellow",
+    "Air spaces filled with neutrophils and serous fluid, lung is soft",
+    "Fibrosis replaces normal lung tissue, causing permanent scarring",
+    "Bronchiolar obstruction with mucus plugging and atelectasis"
+   ],
+   "a": 0,
+   "e": "Red hepatisation is the early stage where alveoli are packed with fibrin, neutrophils and red cells, giving a firm, red appearance. Yellow (grey) hepatisation follows with fibrin breakdown. The other options describe later or different processes."
+  },
+  {
+   "q": "During physical examination of a patient with right‑lower‑lobe lobar pneumonia, which finding is most characteristic?",
+   "o": [
+    "Dullness to percussion with increased tactile fremitus",
+    "Hyperresonance with decreased breath sounds",
+    "Bronchial breath sounds with egophony",
+    "Crackles only in the upper zones",
+    "Pleural rub over the entire hemithorax"
+   ],
+   "a": 2,
+   "e": "Bronchial breath sounds with egophony (E to A change) over the consolidated area are classic. Dullness with increased tactile fremitus also occurs but bronchial sounds with egophony are more specific. Hyperresonance suggests air‑filled pathology; crackles are typical of interstitial disease; pleural rub is not a primary feature of lobar pneumonia."
+  },
+  {
+   "q": "Which scoring system is recommended to predict mortality risk in community‑acquired pneumonia and includes age, comorbidities, vital signs, and arterial pH?",
+   "o": [
+    "CURB‑65",
+    "PSI/PORT",
+    "qSOFA",
+    "NEWS2",
+    "APACHE II"
+   ],
+   "a": 1,
+   "e": "The Pneumonia Severity Index (PSI/PORT) incorporates age, comorbidities, vital signs, arterial pH and laboratory values to stratify mortality risk. CURB‑65 uses urea, not pH; qSOFA and NEWS2 are for sepsis and general deterioration; APACHE II is ICU‑specific."
+  },
+  {
+   "q": "A 55‑year‑old man with lobar pneumonia is started on empiric therapy. Which factor most strongly predicts a poor clinical response?",
+   "o": [
+    "Delay of antibiotics beyond 8 hours after presentation",
+    "Presence of pleural effusion on initial X‑ray",
+    "Smoking history of 20 pack‑years",
+    "Age over 50 years",
+    "Diabetes mellitus"
+   ],
+   "a": 0,
+   "e": "Delayed antibiotic administration (>8 hours) is consistently linked to higher mortality and treatment failure in pneumonia. Pleural effusion may indicate severity but is less predictive than timing. Smoking, age, and diabetes are risk factors but not as decisive as early therapy."
+  },
+  {
+   "q": "In the same patient, which clinical sign most strongly suggests pleural effusion complicating lobar pneumonia?",
+   "o": [
+    "Dullness to percussion that shifts when the patient sits up",
+    "Increased tactile fremitus over the affected area",
+    "Bronchial breath sounds heard throughout the zone",
+    "Egophony over the upper lung field",
+    "Crackles that disappear on deep inspiration"
+   ],
+   "a": 0,
+   "e": "Shifting dullness indicates fluid moving to the dependent side, a hallmark of pleural effusion. Increased tactile fremitus and bronchial breath sounds suggest consolidation, not effusion. Egophony occurs over consolidated lung, and crackles that vanish on deep inspiration are not specific for effusion."
+  },
+  {
+   "q": "Which complication is most likely to develop within the first week of untreated lobar pneumonia?",
+   "o": [
+    "Lung abscess",
+    "Empyema",
+    "Pulmonary embolism",
+    "Bronchiectasis",
+    "Pleural thickening"
+   ],
+   "a": 1,
+   "e": "Empyema, the accumulation of pus in the pleural space, commonly follows bacterial pneumonia within days to a week. Lung abscess usually follows aspiration or anaerobic infection, pulmonary embolism is unrelated, bronchiectasis is a chronic sequela, and pleural thickening occurs later."
+  },
+  {
+   "q": "A 55‑year‑old HIV‑positive patient with CD4 count 180 cells/µL presents with lobar pneumonia. Which additional antimicrobial should be added to the standard regimen?",
+   "o": [
+    "Trimethoprim‑sulfamethoxazole",
+    "Rifampicin",
+    "Clindamycin",
+    "Metronidazole",
+    "No additional drug"
+   ],
+   "a": 0,
+   "e": "Trimethoprim‑sulfamethoxazole provides prophylaxis and treatment for Pneumocystis jirovecii, which can coexist with bacterial pneumonia in immunocompromised patients. Rifampicin, clindamycin and metronidazole target other organisms not typical for this presentation, and no extra drug is unnecessary in immunocompetent hosts."
+  },
+  {
+   "q": "During ward rounds, a trainee notes that the patient’s respiratory rate is 28/min, blood pressure 100/60 mmHg, temperature 38.5 °C, and oxygen saturation 88 % on room air. According to the WHO severity criteria for community‑acquired pneumonia, what is the appropriate level of care?",
+   "o": [
+    "Outpatient oral therapy",
+    "Inpatient ward care with oxygen",
+    "Intensive care unit admission",
+    "Home-based intravenous therapy",
+    "Observation only"
+   ],
+   "a": 1,
+   "e": "A respiratory rate ≥30/min, systolic BP <90 mmHg, or SpO₂ <90 % are WHO danger signs indicating need for inpatient care with supplemental oxygen. The patient meets the oxygen criterion, so ward admission with oxygen is indicated. ICU is reserved for respiratory failure or shock, outpatient care is for milder disease, and home IV is not standard in low‑resource settings."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common causative organism of lobar pneumonia in adults and why is it favoured in smokers?",
+   "marks": 5,
+   "answer": "Streptococcus pneumoniae is the most common cause. Its polysaccharide capsule evades phagocytosis, and smoking impairs mucociliary clearance and macrophage function, allowing colonisation and rapid invasion of alveoli."
+  },
+  {
+   "q": "List three key clinical features that suggest lobar pneumonia rather than bronchopneumonia.",
+   "marks": 5,
+   "answer": "1. Sudden onset fever with chills. 2. Productive rust‑coloured sputum. 3. Dullness to percussion and increased tactile fremitus over a single lobe."
+  },
+  {
+   "q": "Which bedside investigation confirms consolidation in a suspected lobar pneumonia and what finding is expected?",
+   "marks": 5,
+   "answer": "Chest percussion and auscultation. Dullness to percussion and bronchial breath sounds with egophony over the affected lobe indicate consolidation."
+  },
+  {
+   "q": "Identify two major complications of untreated lobar pneumonia and a brief preventive measure for each.",
+   "marks": 5,
+   "answer": "1. Empyema – early drainage of pleural fluid if effusion develops. 2. Lung abscess – prompt effective antibiotic therapy and chest physiotherapy to prevent necrosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, pathophysiology, clinical presentation, investigations, management and complications of lobar pneumonia in a low‑resource setting.",
+   "marks": 20,
+   "answer": "**Aetiology (4 marks)** Streptococcus pneumoniae accounts for the majority of cases; other bacteria include Haemophilus influenzae, Staphylococcus aureus and atypical organisms. In HIV‑positive or malnourished patients, Gram‑negative bacilli are more common. **Pathophysiology (4 marks)** Inhaled organisms reach alveoli, multiply, and trigger a neutrophilic exudate. The exudate replaces air, producing red hepatisation (early) and later grey‑white consolidation. The inflammatory process may extend to the pleura, causing pleuritis. **Clinical Presentation (4 marks)** Rapid fever, chills, pleuritic chest pain, and a productive rust‑coloured sputum. Physical exam shows dullness to percussion, increased tactile fremitus, bronchial breath sounds, and egophony over the involved lobe. Tachypnoea and hypoxia are common. **Investigations (4 marks)** Chest X‑ray: homogeneous opacity of a single lobe with air‑bronchograms, no volume loss. Full blood count: leukocytosis with neutrophilia. Sputum Gram stain (if available) may show lancet‑shaped diplococci. Pulse oximetry assesses oxygenation. **Management (4 marks)** Empirical antibiotics: high‑dose amoxicillin or penicillin G where susceptibility is high; replace with a macrolide if penicillin allergy. Give for at least five days and until afebrile for 48 h. Provide supplemental oxygen, hydration, and analgesia. Monitor for clinical deterioration. **Complications (4 marks)** Empyema – pleural fluid collection requiring drainage. Lung abscess – cavitation needing prolonged antibiotics and possible surgical drainage. Respiratory failure – may need non‑invasive ventilation. Early recognition and timely treatment reduce mortality."
+  },
+  {
+   "q": "Explain how you would differentiate lobar pneumonia from heart failure on chest radiograph and bedside examination in a patient from a nursing home in East Africa.",
+   "marks": 20,
+   "answer": "**Radiographic Differentiation (10 marks)** Lobar pneumonia shows a dense, homogeneous opacity confined to one lobe with air‑bronchograms and sharp borders. No cardiomegaly is required. In contrast, heart failure produces bilateral, perihilar “bat‑wing” infiltrates, Kerley B lines, and often an enlarged cardiac silhouette. Pleural effusions in heart failure are usually bilateral and blunted costophrenic angles, whereas a parapneumonic effusion is unilateral. **Bedside Examination (10 marks)** In lobar pneumonia, percussion over the affected area is dull, tactile fremitus is increased, and bronchial breath sounds with egophony are present. In heart failure, lung fields are generally resonant or mildly dull with crackles that are diffuse, tactile fremitus is not increased, and there is peripheral oedema, raised jugular venous pressure, and a displaced apical impulse. The presence of fever and productive rust sputum further supports pneumonia, while orthopnoea and paroxysmal nocturnal dyspnoea point to heart failure."
+  }
+ ],
+ "related": [
+  "Bronchopneumonia",
+  "Pleural effusion",
+  "Empyema",
+  "Community‑acquired pneumonia guidelines",
+  "Chest radiograph interpretation",
+  "Oxygen therapy in acute respiratory failure",
+  "Pneumococcal vaccination"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-09",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
