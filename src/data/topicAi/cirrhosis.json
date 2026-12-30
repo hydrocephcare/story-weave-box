@@ -506,5 +506,534 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "In plain language: cirrhosis means long-term liver injury has replaced healthy liver with scar tissue, so blood cannot flow through easily and the liver cannot do its jobs. The student must find out how long the illness has been present, what caused it, and which complications have appeared, then examine for signs of liver failure, portal hypertension, and fluid overload.",
+    "b": [
+     "Ask about alcohol amount, frequency, and duration; use a non-judgemental, open question.",
+     "Ask about previous jaundice, blood transfusions, injections, tattoos, or unsterile medical care (possible hepatitis B or C).",
+     "Ask about known hepatitis B or C, schistosomiasis exposure, diabetes, obesity, or family history of liver disease.",
+     "Ask about abdominal swelling, ankle swelling, breathlessness, black stools, vomiting blood, confusion, or changed sleep pattern.",
+     "Ask about itching, pale stools, dark urine, right upper quadrant pain, or easy bruising.",
+     "Ask about regular medicines, herbal remedies, and over-the-counter products that can harm the liver.",
+     "Examine for jaundice in the eyes and skin, spider naevi, gynaecomastia, testicular atrophy, and palmar erythema.",
+     "Look for clubbing, cachexia, muscle wasting, and signs of chronic illness.",
+     "Inspect the abdomen for distension, visible veins around the umbilicus (caput medusae), and an enlarged liver or spleen.",
+     "Palpate the liver edge for size, smoothness, nodularity, and tenderness; palpate the spleen below the costal margin.",
+     "Check for shifting dullness: the patient lies flat, you percuss from the midline to the flank; dullness moves to the dependent side when the patient turns, suggesting free fluid.",
+     "Test for a fluid thrill: place one hand on each flank and tap one side; a transmitted impulse suggests moderate-to-large ascites.",
+     "Assess for asterixis: ask the patient to hold arms out with wrists extended; a brief flapping movement suggests hepatic encephalopathy.",
+     "Look for lower-limb oedema, pleural effusion, and signs of variceal bleeding such as pallor or postural dizziness."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "In plain language: blood tests show how well the liver is making protein and clotting factors, scans show the shape of the liver and whether fluid is present, and sampling fluid from the abdomen tells whether infection is present. In low-resource settings, clinical judgement matters when scans or laboratory tests are not available.",
+    "b": [
+     "Full blood count: anaemia, low platelets, or raised white cells may suggest chronic disease, hypersplenism, bleeding, or infection.",
+     "Liver tests: raised bilirubin, ALT, AST, alkaline phosphatase, and gamma-glutamyl transferase show injury or cholestasis but do not by themselves diagnose cirrhosis.",
+     "Albumin: low albumin suggests reduced synthetic function, though it can also fall in malnutrition, kidney disease, or inflammation.",
+     "Prothrombin time or INR: prolonged PT or raised INR suggests poor synthesis of clotting factors; it may correct with vitamin K if deficiency is the cause.",
+     "Ascitic fluid tap: send for cell count, protein, culture, and albumin; calculate serum-ascites albumin gradient (SAAG) as serum albumin minus ascitic albumin.",
+     "SAAG 11 g/L or more: portal hypertension-related ascites, typical of cirrhosis; below 11 g/L suggests other causes such as peritoneal infection or cancer.",
+     "Ascitic fluid neutrophils 250 or more per mm3: diagnostic of spontaneous bacterial peritonitis; start antibiotics without waiting for culture.",
+     "Ultrasound: shows nodular liver surface, splenomegaly, ascites, portal vein diameter, and can suggest portal hypertension; it cannot reliably stage fibrosis.",
+     "Upper gastrointestinal endoscopy: identifies oesophageal or gastric varices and guides bleeding prevention; not needed in every patient at first visit.",
+     "Alpha-fetoprotein and liver ultrasound every six months: surveillance for hepatocellular carcinoma in cirrhosis; a rising alpha-fetoprotein or a new lesion needs further assessment.",
+     "If ultrasound is unavailable: use clinical signs of ascites, splenomegaly, and variceal bleeding to infer portal hypertension.",
+     "If INR cannot be measured: watch for easy bruising, bleeding gums, or prolonged bleeding from cuts as a bedside clue to poor clotting."
+    ],
+    "t": [
+     {
+      "a": "Serum albumin",
+      "b": "Asks whether the liver is making enough protein; low level supports synthetic dysfunction but is not specific."
+     },
+     {
+      "a": "Prothrombin time / INR",
+      "b": "Asks whether clotting factors are being made; prolonged PT or raised INR indicates synthetic dysfunction."
+     },
+     {
+      "a": "Ascitic fluid SAAG",
+      "b": "Asks whether ascites is due to portal hypertension; 11 g/L or more supports cirrhosis-related ascites."
+     },
+     {
+      "a": "Ascitic fluid neutrophil count",
+      "b": "Asks whether spontaneous bacterial peritonitis is present; 250 or more per mm3 is diagnostic."
+     },
+     {
+      "a": "Liver ultrasound",
+      "b": "Asks about liver shape, spleen size, ascites, and portal vein; supports cirrhosis but cannot grade fibrosis reliably."
+     },
+     {
+      "a": "Upper GI endoscopy",
+      "b": "Asks whether varices are present and whether they need treatment to prevent bleeding."
+     },
+     {
+      "a": "Alpha-fetoprotein with ultrasound",
+      "b": "Asks whether hepatocellular carcinoma is developing; done every six months in cirrhosis."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "In plain language: cirrhosis is suspected from the story and examination, supported by blood tests and ultrasound, and confirmed by liver biopsy when the diagnosis is uncertain. Doctors use scores to estimate how severe the disease is and to decide about referral, treatment, and transplant assessment.",
+    "b": [
+     "Diagnosis is clinical when there is a compatible history, signs of chronic liver disease, and imaging showing a nodular liver, ascites, or splenomegaly.",
+     "Liver biopsy is the reference standard but is not required when clinical and imaging evidence is strong; it is used when the cause or diagnosis is unclear.",
+     "Child-Pugh class uses bilirubin, albumin, prothrombin time, ascites, and encephalopathy to grade severity as A, B, or C.",
+     "MELD score uses bilirubin, INR, and creatinine to predict short-term mortality and prioritise transplant assessment.",
+     "Compensated cirrhosis means the liver is scarred but has not yet caused ascites, variceal bleeding, encephalopathy, or jaundice.",
+     "Decompensated cirrhosis means one or more of those complications has occurred and is associated with higher mortality.",
+     "Portal hypertension is inferred from ascites, splenomegaly, low platelets, or varices; measure the hepatic venous pressure gradient only in specialist centres.",
+     "Hepatocellular carcinoma surveillance with ultrasound and alpha-fetoprotein every six months is recommended for all patients with cirrhosis."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "In plain language: several illnesses can cause abdominal swelling, jaundice, or abnormal liver tests, so the clinician must distinguish cirrhosis from other causes of liver and abdominal disease before starting long-term management.",
+    "b": [
+     "Heart failure can cause raised jugular venous pressure, an enlarged tender liver, and ascites; it usually improves with treatment of the heart condition.",
+     "Nephrotic syndrome causes generalised oedema and ascites with low albumin but lacks signs of chronic liver disease or portal hypertension.",
+     "Peritoneal tuberculosis causes ascites, weight loss, and fever; ascitic fluid is usually lymphocytic and SAAG is below 11 g/L.",
+     "Peritoneal cancer causes ascites and a nodular peritoneum; imaging and cytology help separate it from cirrhosis.",
+     "Budd-Chiari syndrome causes acute abdominal pain, hepatomegaly, and ascites; imaging shows hepatic vein obstruction.",
+     "Non-cirrhotic portal fibrosis, including schistosomiasis-related disease, causes portal hypertension with a relatively preserved liver synthetic function."
+    ],
+    "t": [
+     {
+      "a": "Congestive cardiac failure",
+      "b": "Points to it: raised JVP, peripheral oedema, orthopnoea; separate by cardiac examination and response to heart failure treatment."
+     },
+     {
+      "a": "Nephrotic syndrome",
+      "b": "Points to it: heavy proteinuria, generalised oedema, low albumin; separate by urine testing and absence of liver stigmata."
+     },
+     {
+      "a": "Peritoneal tuberculosis",
+      "b": "Points to it: fever, weight loss, lymphocytic ascites, low SAAG; separate by ascitic fluid analysis and response to anti-tuberculosis treatment."
+     },
+     {
+      "a": "Peritoneal malignancy",
+      "b": "Points to it: malignant cells on ascitic cytology, nodular peritoneum on imaging; separate by cytology and histology."
+     },
+     {
+      "a": "Budd-Chiari syndrome",
+      "b": "Points to it: acute painful hepatomegaly and ascites; separate by Doppler ultrasound or venography showing hepatic vein blockage."
+     },
+     {
+      "a": "Non-cirrhotic portal fibrosis",
+      "b": "Points to it: portal hypertension with normal bilirubin and albumin; separate by liver biopsy and cause-specific history such as schistosomiasis."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "In plain words: treat the cause, stop further liver injury, manage complications, and refer early for transplant when the liver can no longer keep the person well. For the student: this is a structured ladder from first contact to definitive care.",
+    "b": [
+     "First things first: confirm cirrhosis and decompensation, assess alcohol use and viral hepatitis status, counsel on complete alcohol abstinence, vaccinate against hepatitis A and B if non-immune, and screen for oesophageal varices and hepatocellular carcinoma.",
+     "Treat the cause: antiviral therapy for chronic hepatitis B or C, stop alcohol, manage metabolic risk factors, and withdraw hepatotoxic or unnecessary medicines.",
+     "Manage portal hypertension: non-selective beta-blockers for primary and secondary prophylaxis of variceal bleeding; endoscopic band ligation for high-risk or bleeding varices; avoid non-steroidal anti-inflammatory drugs because they reduce renal perfusion and can precipitate kidney injury.",
+     "Manage ascites: sodium restriction, diuretics that increase sodium and water excretion, therapeutic paracentesis for tense ascites with albumin replacement after large-volume removal, and antibiotics if infection is suspected.",
+     "Prevent and treat hepatic encephalopathy: identify and correct triggers such as infection, constipation, bleeding, or sedatives; use lactulose to soften stools and reduce ammonia absorption; avoid sedatives and opioids where possible.",
+     "Treat variceal bleeding as an emergency: airway and circulation support, vasoactive drugs to lower portal pressure, endoscopic therapy, antibiotics to prevent infection, and transfusion thresholds guided by haemoglobin and clinical status.",
+     "Refer for liver transplantation assessment in decompensated cirrhosis with refractory complications, rising MELD score, hepatocellular carcinoma within criteria, or poor synthetic function.",
+     "Monitor regularly: clinical review, liver synthetic tests, renal function, electrolytes, surveillance ultrasound and alpha-fetoprotein for hepatocellular carcinoma, and repeat endoscopy as indicated."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "In plain words: medicines used in cirrhosis can cause confusion, kidney problems, low blood pressure, or salt disturbances; knowing what to watch for prevents harm. For the student: match each adverse effect to its mechanism and act early.",
+    "t": [
+     {
+      "a": "Non-selective beta-blockers",
+      "b": "Can cause fatigue, dizziness, bradycardia, hypotension, and bronchospasm. Avoid in asthma or severe peripheral vascular disease; reduce or stop if symptomatic hypotension, heart rate below 55 beats per minute, or worsening kidney function."
+     },
+     {
+      "a": "Diuretics",
+      "b": "Can cause hyponatraemia, hypokalaemia, hypovolaemia, pre-renal kidney injury, and hepatic encephalopathy. Check electrolytes and creatinine regularly; hold diuretics if acute kidney injury or significant electrolyte disturbance develops."
+     },
+     {
+      "a": "Lactulose",
+      "b": "Can cause diarrhoea, abdominal cramps, dehydration, and electrolyte imbalance. Titrate to two to three soft stools daily; reduce dose if diarrhoea is excessive."
+     },
+     {
+      "a": "Vasoactive drugs for variceal bleeding",
+      "b": "Can cause ischaemic complications, bradycardia, or hypotension. Use with caution in ischaemic heart disease and monitor closely."
+     },
+     {
+      "a": "Antibiotics for spontaneous bacterial peritonitis or prophylaxis",
+      "b": "Can cause allergic reactions, Clostridioides difficile infection, and resistance. Choose based on local patterns, review culture results, and avoid unnecessary prolonged courses."
+     },
+     {
+      "a": "Albumin",
+      "b": "Rarely causes fluid overload or allergic reactions. Use after large-volume paracentesis or in selected circulatory dysfunction; monitor for pulmonary oedema."
+     },
+     {
+      "a": "Sedatives and opioids",
+      "b": "Can precipitate or worsen hepatic encephalopathy and respiratory depression. Avoid or use minimal doses in cirrhosis, especially with encephalopathy."
+     },
+     {
+      "a": "Herbal remedies",
+      "b": "May be hepatotoxic or interact with prescribed medicines. Ask specifically about their use and advise caution or avoidance."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "In plain words: some complications need hospital care immediately, while others can be managed in clinic if stable. For the student: recognise red flags and escalate early.",
+    "b": [
+     "Variceal bleeding: vomiting blood or black tarry stools is an emergency. Escalate immediately for resuscitation, endoscopic therapy, and intensive monitoring.",
+     "Spontaneous bacterial peritonitis: abdominal pain, fever, or worsening ascites with ascitic fluid neutrophils 250 or more per cubic millimetre. Admit for intravenous antibiotics and albumin.",
+     "Hepatic encephalopathy: confusion, drowsiness, or coma. Escalate if grade 2 or higher, rapidly progressive, or not responding to lactulose; search for a trigger.",
+     "Hepatorenal syndrome: rising creatinine with oliguria in cirrhosis. This is life-threatening; escalate urgently for specialist care and possible vasoactive therapy with albumin.",
+     "Hepatocellular carcinoma: new abdominal pain, weight loss, or rising alpha-fetoprotein. Refer for imaging and transplant or oncology assessment.",
+     "Refractory ascites: ascites not responding to diuretics or recurring quickly. Consider repeated paracentesis and transplant evaluation.",
+     "Hepatic hydrothorax: breathlessness with pleural effusion. Manage underlying ascites; escalate if respiratory compromise or recurrent large effusions."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "In plain words: other illnesses and circumstances can make cirrhosis harder to diagnose and treat. For the student: adjust assessment and management for each context.",
+    "t": [
+     {
+      "a": "HIV",
+      "b": "Accelerates liver fibrosis in viral hepatitis; co-infection changes prognosis and drug choices. Coordinate antiretroviral and hepatology care; watch for immune reconstitution and drug interactions."
+     },
+     {
+      "a": "Tuberculosis",
+      "b": "Can mimic or complicate liver disease; some anti-tuberculosis medicines are hepatotoxic. Monitor liver tests during treatment and evaluate persistent symptoms thoroughly."
+     },
+     {
+      "a": "Malnutrition",
+      "b": "Common in cirrhosis and worsens outcomes. Encourage adequate protein and energy intake, avoid prolonged fasting, and consider late-evening snacks; do not restrict protein unless encephalopathy is severe and refractory."
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Rare but high risk; portal hypertension and varices can bleed, and some medicines are unsafe. Manage in a multidisciplinary team with obstetric and liver specialists."
+     },
+     {
+      "a": "Diabetes",
+      "b": "Associated with non-alcoholic fatty liver disease and worse fibrosis. Optimise glucose control; some diabetes medicines need dose adjustment or avoidance in significant liver impairment."
+     },
+     {
+      "a": "Drugs and herbal remedies",
+      "b": "Can cause or worsen liver injury and interact with cirrhosis medicines. Review all medicines at every visit and avoid known hepatotoxins."
+     },
+     {
+      "a": "Alcohol",
+      "b": "Continued drinking accelerates decompensation. Offer structured support for abstinence; relapse increases risk of bleeding, encephalopathy, and death."
+     },
+     {
+      "a": "Kidney or liver failure",
+      "b": "Acute kidney injury or acute-on-chronic liver failure changes prognosis and drug handling. Adjust doses, avoid nephrotoxins, and escalate early."
+     },
+     {
+      "a": "Age extremes",
+      "b": "Older adults have less physiological reserve and more comorbidities; children may present with growth failure or specific inherited diseases. Tailor investigations and thresholds to age."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "In plain words: children, pregnant people, older adults, people with HIV, and those in low-resource hospitals need adapted care. For the student: know where standard pathways differ.",
+    "b": [
+     "Children: cirrhosis may present with poor growth, jaundice, or splenomegaly; consider inherited metabolic and biliary diseases. Manage in a paediatric liver centre where available.",
+     "Pregnancy: avoid medicines harmful to the fetus; manage variceal bleeding and ascites with specialist input; delivery planning should account for bleeding risk.",
+     "Elderly: higher risk of frailty, falls, confusion, and drug toxicity. Start low, monitor closely, and involve supportive care early.",
+     "People with HIV: screen for hepatitis B and C; antiretroviral therapy improves outcomes but requires interaction checking with liver medicines.",
+     "Low-resource settings: ultrasound and endoscopy may be unavailable; use clinical signs, basic blood tests, and pragmatic treatment. Prioritise vaccination, alcohol counselling, and referral pathways where they exist."
+    ]
+   }
+  ],
+  "facts": [
+   "Cirrhosis is diffuse hepatic fibrosis with regenerative nodules and architectural distortion.",
+   "Compensated cirrhosis has portal hypertension without ascites, variceal bleeding, encephalopathy, or jaundice.",
+   "Decompensated cirrhosis has one or more of ascites, variceal bleeding, hepatic encephalopathy, or jaundice.",
+   "SAAG of 11 g/L or higher indicates portal-hypertensive ascites.",
+   "Ascitic fluid neutrophil count of 250 cells per mm3 or higher defines spontaneous bacterial peritonitis.",
+   "Child-Pugh class C score is 10 to 15 points.",
+   "MELD score uses bilirubin, INR, and creatinine to predict 3-month mortality.",
+   "Non-selective beta-blockers reduce portal pressure by decreasing cardiac output and splanchnic vasoconstriction.",
+   "Large-volume paracentesis requires albumin replacement to prevent post-paracentesis circulatory dysfunction.",
+   "Hepatic encephalopathy is graded clinically from grade 1 to grade 4.",
+   "Hepatorenal syndrome is functional renal failure in advanced cirrhosis without intrinsic kidney disease.",
+   "Hepatic hydrothorax is usually a right-sided transudative pleural effusion from diaphragmatic defects."
+  ],
+  "mnemonics": [
+   {
+    "n": "Child-Pugh",
+    "t": "Bilirubin, albumin, INR/prothrombin time, ascites, encephalopathy; each scored 1 to 3 to classify A, B, or C."
+   },
+   {
+    "n": "MELD",
+    "t": "Model for End-Stage Liver Disease; uses bilirubin, INR, and creatinine to estimate 3-month mortality and transplant priority."
+   },
+   {
+    "n": "RIPE",
+    "t": "Rifampicin, isoniazid, pyrazinamide, ethambutol; first-line tuberculosis drugs, relevant because TB can mimic or complicate liver disease."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define cirrhosis in plain words and in medical terms.",
+    "a": "Cirrhosis means the liver is scarred throughout, with lumps of regenerating liver tissue and distorted structure. Medically, it is diffuse hepatic fibrosis with regenerative nodules and architectural distortion, causing portal hypertension and possible liver failure.",
+    "hot": true
+   },
+   {
+    "q": "What is the difference between compensated and decompensated cirrhosis?",
+    "a": "Compensated cirrhosis has portal hypertension but no ascites, variceal bleeding, encephalopathy, or jaundice. Decompensated cirrhosis has one or more of these complications.",
+    "hot": true
+   },
+   {
+    "q": "What are the most important causes of cirrhosis in East Africa?",
+    "a": "Chronic hepatitis B and C are leading causes worldwide. In Kenya and East Africa, chronic hepatitis B and schistosomiasis-related portal fibrosis are important regional causes; alcohol and metabolic liver disease also contribute.",
+    "hot": true
+   },
+   {
+    "q": "How does portal hypertension develop in cirrhosis?",
+    "a": "Fibrotic bands and nodules distort liver architecture and compress sinusoids, increasing resistance to portal flow. This raises pressure in the portal venous system and causes portosystemic collaterals, ascites, and splenomegaly.",
+    "hot": true
+   },
+   {
+    "q": "What is SAAG and how is it used to interpret ascites?",
+    "a": "SAAG is serum albumin minus ascitic fluid albumin. A SAAG of 11 g/L or higher indicates portal-hypertensive ascites; below 11 g/L suggests non-portal causes such as peritoneal malignancy or tuberculosis.",
+    "hot": true
+   },
+   {
+    "q": "How is spontaneous bacterial peritonitis diagnosed and which organisms are common?",
+    "a": "Diagnose by ascitic fluid neutrophil count of 250 cells per mm3 or higher on diagnostic paracentesis. Common organisms include Escherichia coli, Klebsiella species, and Streptococcus species.",
+    "hot": true
+   },
+   {
+    "q": "Why are non-selective beta-blockers used in cirrhosis with portal hypertension?",
+    "a": "They reduce cardiac output and cause splanchnic vasoconstriction, lowering portal pressure. This reduces the risk of first variceal bleeding and rebleeding.",
+    "hot": true
+   },
+   {
+    "q": "How is hepatic encephalopathy graded and why does it matter?",
+    "a": "It is graded clinically from grade 1 (mild confusion, altered sleep) to grade 4 (coma). The grade guides urgency of treatment, need for airway protection, and prognosis."
+   },
+   {
+    "q": "What is the pathophysiology of hepatorenal syndrome?",
+    "a": "Severe portal hypertension causes systemic vasodilation, reducing effective arterial blood volume. The kidneys respond with intense vasoconstriction and reduced glomerular filtration, producing functional renal failure without intrinsic kidney damage."
+   },
+   {
+    "q": "How do Child-Pugh and MELD differ?",
+    "a": "Child-Pugh uses bilirubin, albumin, INR or prothrombin time, ascites, and encephalopathy to classify A, B, or C. MELD uses bilirubin, INR, and creatinine to predict short-term mortality and prioritise transplantation."
+   },
+   {
+    "q": "Why is albumin given after large-volume paracentesis?",
+    "a": "Albumin replaces intravascular volume and prevents post-paracentesis circulatory dysfunction, which can cause renal impairment and rapid re-accumulation of ascites."
+   },
+   {
+    "q": "What are the key features of hepatic hydrothorax?",
+    "a": "It is a transudative pleural effusion, usually right-sided, caused by passage of ascitic fluid through diaphragmatic defects. Fluid is low in protein and cells, and patients may have breathlessness without significant ascites."
+   },
+   {
+    "q": "A 68-year-old man with decompensated cirrhosis has a right pleural effusion with protein 20 g/L. What is the mechanism?",
+    "a": "This is hepatic hydrothorax: ascitic fluid passes through diaphragmatic defects into the pleural space, producing a right-sided transudative effusion.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old man with cirrhosis has a right-sided transudative pleural effusion. What is the preferred initial management?",
+    "a": "Treat as hepatic hydrothorax with sodium restriction and diuretics, usually spironolactone with or without furosemide. Large-volume thoracentesis is reserved for severe breathlessness and recurs frequently.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old woman with cirrhosis has easy bruising, elevated INR, and prolonged PT. What is the mechanism?",
+    "a": "The cirrhotic liver synthesises fewer clotting factors, so coagulation takes longer. This reflects synthetic dysfunction and increases bleeding risk.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old woman with primary biliary cirrhosis has severe pruritus. What is a recognised complication?",
+    "a": "Progressive cholestasis can lead to fat-soluble vitamin deficiency, metabolic bone disease, and eventually cirrhosis and liver failure.",
+    "past": true
+   },
+   {
+    "q": "A 38-year-old woman with ulcerative colitis has fatigue, pruritus, and raised alkaline phosphatase. Which feature supports primary sclerosing cholangitis over primary biliary cirrhosis?",
+    "a": "Association with ulcerative colitis and imaging or cholangiography showing multifocal biliary strictures and dilatations supports primary sclerosing cholangitis.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old man with cirrhosis has progressive breathlessness and a right-sided low-protein, low-cell pleural effusion. What is the likely diagnosis?",
+    "a": "Hepatic hydrothorax, a transudative pleural effusion due to cirrhosis and portal hypertension.",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old man with cirrhosis has Child-Pugh score 9. What does this mean?",
+    "a": "A score of 9 is Child-Pugh class B, indicating moderate liver dysfunction. It suggests increased surgical risk and need for close follow-up and complication management.",
+    "past": true
+   },
+   {
+    "q": "What is recommended HCC surveillance in cirrhosis?",
+    "a": "Ultrasound of the liver every 6 months, with or without alpha-fetoprotein, to detect hepatocellular carcinoma early when treatment is possible.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 68-year-old man with decompensated cirrhosis develops a right-sided pleural effusion. Thoracentesis shows pleural fluid protein 20 g/L. Which mechanism best explains this effusion?",
+    "o": [
+     "Movement of ascitic fluid through diaphragmatic defects into the pleural space",
+     "Increased capillary permeability from pleural infection",
+     "Lymphatic obstruction by metastatic cancer",
+     "Low plasma oncotic pressure from nephrotic syndrome"
+    ],
+    "a": 0,
+    "e": "Hepatic hydrothorax is a transudative effusion caused by passage of ascitic fluid through diaphragmatic defects.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old man with cirrhosis develops a right-sided transudative pleural effusion (hepatic hydrothorax). What is the preferred initial management?",
+    "o": [
+     "Large-bore chest tube insertion",
+     "Antibiotic therapy",
+     "Systemic corticosteroids",
+     "Salt restriction and diuretics"
+    ],
+    "a": 3,
+    "e": "Initial management is medical with sodium restriction and diuretics; chest tubes are avoided because of infection and protein loss.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old woman with cirrhosis presents with easy bruising and prolonged bleeding. Laboratory studies show an elevated INR and prolonged PT. Which mechanism best explains these findings in chronic liver disease?",
+    "o": [
+     "Reduced hepatic synthesis of clotting factors",
+     "Vitamin K deficiency from poor diet",
+     "Autoimmune destruction of platelets",
+     "Excess fibrinolysis from kidney failure"
+    ],
+    "a": 0,
+    "e": "The liver synthesises most clotting factors, so synthetic dysfunction raises INR and prolongs PT.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old woman with primary biliary cholangitis presents with severe pruritus. Which of the following is a recognised complication of this disease?",
+    "o": [
+     "Hypertension",
+     "Hyperglycaemia",
+     "Osteoporosis",
+     "Hyperkalaemia"
+    ],
+    "a": 2,
+    "e": "Chronic cholestasis causes fat-soluble vitamin D deficiency and bone disease, including osteoporosis.",
+    "past": true
+   },
+   {
+    "q": "A 38-year-old woman with ulcerative colitis presents with fatigue, pruritus, and elevated alkaline phosphatase. Which feature best supports primary sclerosing cholangitis over primary biliary cholangitis?",
+    "o": [
+     "Positive anti-mitochondrial antibody",
+     "Association with inflammatory bowel disease",
+     "Predominantly affects men over 60",
+     "Presents with isolated unconjugated hyperbilirubinaemia"
+    ],
+    "a": 1,
+    "e": "Primary sclerosing cholangitis is strongly associated with ulcerative colitis, whereas primary biliary cholangitis is associated with anti-mitochondrial antibody.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old man with known liver cirrhosis presents with progressive breathlessness. Chest X-ray reveals a right-sided pleural effusion. Thoracentesis yields a low-protein, low-cell-count fluid. Which of the following is the most likely diagnosis?",
+    "o": [
+     "Spontaneous bacterial pleuritis",
+     "Hepatic hydrothorax",
+     "Tuberculous pleural effusion",
+     "Malignant pleural effusion"
+    ],
+    "a": 1,
+    "e": "A low-protein, low-cell-count transudative effusion in cirrhosis is typical of hepatic hydrothorax.",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old man with known cirrhosis is evaluated for liver transplantation. His Child-Pugh score is 9 (bilirubin 3 mg/dL, albumin 2.8 g/dL, PT 18 seconds, ascites moderate, encephalopathy absent). Which statement is true?",
+    "o": [
+     "Child-Pugh class A",
+     "Child-Pugh class C",
+     "Child-Pugh class B",
+     "Score cannot be determined without MELD"
+    ],
+    "a": 2,
+    "e": "A Child-Pugh score of 7 to 9 is class B, indicating moderate liver dysfunction.",
+    "past": true
+   },
+   {
+    "q": "Recommended surveillance for hepatocellular carcinoma in cirrhosis?",
+    "o": [
+     "Annual chest X-ray and sputum cytology",
+     "No surveillance unless symptoms develop",
+     "Monthly CT abdomen",
+     "Six-monthly ultrasound with or without alpha-fetoprotein"
+    ],
+    "a": 3,
+    "e": "Six-monthly ultrasound, with or without alpha-fetoprotein, is standard surveillance in cirrhosis."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 54-year-old man with known hepatitis B-related cirrhosis brings a three-week history of increasing abdominal girth and ankle swelling. He is drowsy but rousable, with asterixis. Examination shows shifting dullness and a distended abdomen. Paracentesis yields straw-coloured fluid with a neutrophil count of 320 cells per cubic millimetre.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and what is the diagnostic threshold for spontaneous bacterial peritonitis?",
+      "a": "Spontaneous bacterial peritonitis is diagnosed when ascitic fluid contains 250 or more neutrophils per cubic millimetre; this patient meets the threshold."
+     },
+     {
+      "q": "What is the initial antibiotic management and what additional treatment is recommended?",
+      "a": "Start empiric intravenous third-generation cephalosporin therapy and give intravenous albumin to reduce renal impairment and mortality."
+     },
+     {
+      "q": "How would you confirm the diagnosis and guide therapy if culture results are available?",
+      "a": "Send ascitic fluid for cell count, Gram stain and culture, preferably using blood-culture bottles at the bedside, then narrow antibiotics according to sensitivities."
+     }
+    ]
+   },
+   {
+    "v": "A 48-year-old woman with alcohol-related cirrhosis presents with haematemesis. She is pale, tachycardic, and her blood pressure is falling. Nasogastric aspiration returns fresh blood.",
+    "qs": [
+     {
+      "q": "What is the most likely source of bleeding and what is the immediate first step?",
+      "a": "Bleeding oesophageal varices are most likely; begin airway assessment, large-bore intravenous access, resuscitation and urgent endoscopy."
+     },
+     {
+      "q": "Which drug class should be started early and what endoscopic treatment is preferred?",
+      "a": "Start a non-selective beta-blocker or vasoactive agent such as terlipressin where available, and perform endoscopic variceal band ligation."
+     },
+     {
+      "q": "What prophylaxis should be given to prevent infection during acute variceal bleeding?",
+      "a": "Give short-course antibiotic prophylaxis, such as a third-generation cephalosporin or norfloxacin where appropriate, because bacterial infection worsens outcomes."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Calling every tense ascites spontaneous bacterial peritonitis without checking the ascitic neutrophil count.",
+   "Using diagnostic paracentesis only when fever is present; SBP can occur without fever in cirrhosis.",
+   "Recommending routine chest tube insertion for hepatic hydrothorax, which risks infection and protein loss.",
+   "Assuming a normal INR excludes significant synthetic dysfunction in a patient with cirrhosis.",
+   "Forgetting that non-selective beta-blockers may be withheld in refractory ascites, hypotension, or severe asthma.",
+   "Omitting antibiotic prophylaxis during acute variceal bleeding, which increases mortality.",
+   "Using serum albumin alone to assess cirrhosis severity instead of Child-Pugh or MELD components.",
+   "Missing hepatocellular carcinoma surveillance because the patient feels well; screening is six-monthly ultrasound in cirrhosis."
+  ],
+  "exam": [
+   "Define cirrhosis in plain words and in medical terms. — Cirrhosis means the liver is scarred throughout, with lumps of regenerating liver tissue and distorted structure. Medically, it is diffuse hepatic fibrosis with regenerative nodules and architectural distortion, causing portal hypertension and possible liver failure.",
+   "What is the difference between compensated and decompensated cirrhosis? — Compensated cirrhosis has portal hypertension but no ascites, variceal bleeding, encephalopathy, or jaundice. Decompensated cirrhosis has one or more of these complications.",
+   "What are the most important causes of cirrhosis in East Africa? — Chronic hepatitis B and C are leading causes worldwide. In Kenya and East Africa, chronic hepatitis B and schistosomiasis-related portal fibrosis are important regional causes; alcohol and metabolic liver disease also contribute.",
+   "How does portal hypertension develop in cirrhosis? — Fibrotic bands and nodules distort liver architecture and compress sinusoids, increasing resistance to portal flow. This raises pressure in the portal venous system and causes portosystemic collaterals, ascites, and splenomegaly.",
+   "What is SAAG and how is it used to interpret ascites? — SAAG is serum albumin minus ascitic fluid albumin. A SAAG of 11 g/L or higher indicates portal-hypertensive ascites; below 11 g/L suggests non-portal causes such as peritoneal malignancy or tuberculosis.",
+   "How is spontaneous bacterial peritonitis diagnosed and which organisms are common? — Diagnose by ascitic fluid neutrophil count of 250 cells per mm3 or higher on diagnostic paracentesis. Common organisms include Escherichia coli, Klebsiella species, and Streptococcus species.",
+   "Why are non-selective beta-blockers used in cirrhosis with portal hypertension? — They reduce cardiac output and cause splanchnic vasoconstriction, lowering portal pressure. This reduces the risk of first variceal bleeding and rebleeding.",
+   "How is hepatic encephalopathy graded and why does it matter? — It is graded clinically from grade 1 (mild confusion, altered sleep) to grade 4 (coma). The grade guides urgency of treatment, need for airway protection, and prognosis.",
+   "What is the pathophysiology of hepatorenal syndrome? — Severe portal hypertension causes systemic vasodilation, reducing effective arterial blood volume. The kidneys respond with intense vasoconstriction and reduced glomerular filtration, producing functional renal failure without intrinsic kidney damage.",
+   "How do Child-Pugh and MELD differ? — Child-Pugh uses bilirubin, albumin, INR or prothrombin time, ascites, and encephalopathy to classify A, B, or C. MELD uses bilirubin, INR, and creatinine to predict short-term mortality and prioritise transplantation.",
+   "Why is albumin given after large-volume paracentesis? — Albumin replaces intravascular volume and prevents post-paracentesis circulatory dysfunction, which can cause renal impairment and rapid re-accumulation of ascites.",
+   "What are the key features of hepatic hydrothorax? — It is a transudative pleural effusion, usually right-sided, caused by passage of ascitic fluid through diaphragmatic defects. Fluid is low in protein and cells, and patients may have breathlessness without significant ascites.",
+   "A 68-year-old man with decompensated cirrhosis has a right pleural effusion with protein 20 g/L. What is the mechanism? — This is hepatic hydrothorax: ascitic fluid passes through diaphragmatic defects into the pleural space, producing a right-sided transudative effusion.",
+   "A 62-year-old man with cirrhosis has a right-sided transudative pleural effusion. What is the preferred initial management? — Treat as hepatic hydrothorax with sodium restriction and diuretics, usually spironolactone with or without furosemide. Large-volume thoracentesis is reserved for severe breathlessness and recurs frequently."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-30",
+  "checked": "2026-12-30"
+ }
 }

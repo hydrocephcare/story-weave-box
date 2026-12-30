@@ -1322,16 +1322,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "- 3: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
-     "problem": "Lactulose is never given intravenously; it is a non-absorbable disaccharide that must be administered orally or rectally (enema) to work in the colon.",
-     "fix": "Administer lactulose orally, via nasogastric tube, or as a retention enema."
+     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
+     "problem": "Lactulose is not available or formulated for intravenous use and giving it IV would be dangerous.",
+     "fix": "Administer lactulose orally or via nasogastric tube."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 67,
-   "lastAttempt": "2026-12-30T10:22:14.009Z"
+   "repairAttempts": 68,
+   "lastAttempt": "2026-12-30T18:10:56.130Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1674,16 +1674,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Question 2 answer",
-     "problem": "Autonomic lability in GBS is called autonomic instability, not autonomic dysreflexia which is a spinal cord injury phenomenon.",
-     "fix": "Change the answer and explanation to reflect autonomic instability or dysfunction rather than autonomic dysreflexia."
+     "where": "Question 2",
+     "problem": "Autonomic dysreflexia is a specific spinal cord injury phenomenon, whereas GBS causes autonomic instability/dysfunction.",
+     "fix": "Change the answer to autonomic dysfunction."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 67,
-   "lastAttempt": "2026-12-30T10:19:55.989Z"
+   "repairAttempts": 68,
+   "lastAttempt": "2026-12-30T18:08:46.092Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1730,15 +1730,15 @@
     {
      "severity": "high",
      "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
-     "problem": "Cryptococcal meningitis characteristically presents with high, not low, cerebrospinal fluid (CSF) opening pressure due to impaired CSF absorption.",
-     "fix": "CSF India‑ink positive, high opening pressure."
+     "problem": "Cryptococcal meningitis characteristically presents with a high opening pressure, not low opening pressure.",
+     "fix": "Cryptococcal meningitis characteristically presents with a high cerebrospinal fluid opening pressure."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 65,
-   "lastAttempt": "2026-12-30T10:21:02.253Z"
+   "repairAttempts": 66,
+   "lastAttempt": "2026-12-30T18:09:45.312Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1858,26 +1858,20 @@
    "hash": "bfa4ca8839d4",
    "validated": false,
    "high": 1,
-   "medium": 1,
+   "medium": 0,
    "issues": [
     {
      "severity": "high",
      "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin drastically lowers protease inhibitor levels; instead, efavirenz is continued or switched to dolutegravir with a dose adjustment.",
-     "fix": "Continue efavirenz at 600 mg daily or switch to dolutegravir 50 mg twice daily with rifampicin-based anti-TB treatment."
-    },
-    {
-     "severity": "medium",
-     "where": "What monitoring is essential during the first two months?",
-     "problem": "Pyrazinamide primarily causes hepatotoxicity and hyperuricaemia, not direct renal toxicity.",
-     "fix": "Monitor baseline and follow-up liver function tests and serum uric acid for pyrazinamide toxicity, alongside visual acuity for ethambutol."
+     "problem": "Switching from efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin severely reduces protease inhibitor levels; instead, efavirenz is continued or dolutegravir-based ART is adjusted with a double dose.",
+     "fix": "Continue efavirenz or adjust dolutegravir-based ART with a double dose or separate dolutegravir to overcome rifampicin induction."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 67,
-   "lastAttempt": "2026-12-30T10:24:37.944Z"
+   "repairAttempts": 68,
+   "lastAttempt": "2026-12-30T18:13:03.281Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
@@ -1887,16 +1881,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
-     "problem": "The KDIGO chronic kidney disease staging thresholds and stage definitions are described incorrectly.",
-     "fix": "Renal – eGFR ≥90 is stage 1, 60–89 is stage 2, 45–59 is stage 3a, 30–44 is stage 3b, 15–29 is stage 4, and <15 mL/min/1.73 m² is stage 5."
+     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30–59 (stage 2), <30 (stage 3).",
+     "problem": "The staging of CKD based on eGFR values is incorrectly defined according to KDIGO standards.",
+     "fix": "Stage 1 eGFR is ≥90, Stage 2 is 60–89, Stage 3a is 45–59, Stage 3b is 30–44, and Stage 4 is 15–29 mL/min/1.73 m²."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30",
    "repairStatus": "held",
-   "repairAttempts": 65,
-   "lastAttempt": "2026-12-30T10:23:27.943Z"
+   "repairAttempts": 66,
+   "lastAttempt": "2026-12-30T18:11:55.744Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
