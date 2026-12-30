@@ -1,187 +1,455 @@
 {
  "medical": true,
- "title": "Cholangiocarcinoma: Pathology and Clinical Aspects",
+ "clinicalScope": "A malignant tumour of the bile duct epithelium, most common in older adults with chronic biliary inflammation.",
+ "title": "Cholangiocarcinoma Pathology",
  "subject": "Pathology",
- "summary": "Cholangiocarcinoma is a rare but aggressive cancer originating from the bile duct epithelium. It presents with obstructive jaundice and has a poor prognosis, often diagnosed at advanced stages. Key risk factors include primary sclerosing cholangitis and liver fluke infections.",
+ "summary": "Cholangiocarcinoma is a cancer arising from the bile duct lining. It causes obstructive jaundice and is strongly linked to primary sclerosing cholangitis and liver fluke infection in endemic regions.",
  "aka": [
-  "Bile duct cancer",
-  "Klatskin tumour (perihilar)"
+  "Bile duct cancer"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Bile duct epithelium"
+  },
+  {
+   "a": "Red flag",
+   "b": "Painless jaundice"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Imaging and biopsy"
+  },
+  {
+   "a": "Treatment",
+   "b": "Surgery if resectable"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Cholangiocarcinoma is an adenocarcinoma arising from the epithelial cells of the bile ducts. It can be classified by anatomical location as intrahepatic, perihilar (Klatskin tumour), or distal. Diagnosis is often challenging due to its insidious onset and location.",
+   "h": "Definition and classification",
+   "p": "Cholangiocarcinoma is a malignant neoplasm originating from the biliary epithelium. It is classified by anatomical location into intrahepatic, perihilar (Klatskin tumour), and distal subtypes.",
    "b": [
-    "Intrahepatic cholangiocarcinoma: arises within the liver parenchyma, often mistaken for hepatocellular carcinoma.",
-    "Perihilar cholangiocarcinoma (Klatskin tumour): located at the confluence of the right and left hepatic ducts, causing complex biliary obstruction.",
-    "Distal cholangiocarcinoma: found in the common bile duct, often presenting with a palpable gallbladder (Courvoisier sign)."
+    "Arises from biliary epithelium lining bile ducts",
+    "Three main subtypes: intrahepatic, hilar, distal",
+    "Distal tumours often present with Courvoisier's sign",
+    "Hilar tumours (Bismuth type III/IV) invade confluence of ducts",
+    "Intrahepatic subtype may mimic hepatocellular carcinoma",
+    "Classification guides resectability and surgical approach"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging of cholangiocarcinoma is crucial for determining resectability and prognosis. It involves assessing tumour size, lymph node involvement, and distant metastasis. Imaging plays a key role in this assessment.",
+   "h": "Epidemiology and risk factors",
+   "p": "Cholangiocarcinoma occurs worldwide but shows geographic variation. In East Africa, infection with liver flukes (Opisthorchis viverrini, Clonorchis sinensis) and endemic hepatolithiasis are major risk factors. PSC is a strong risk factor globally.",
    "b": [
-    "TNM (Tumour, Node, Metastasis) staging system is used to classify the extent of the disease.",
-    "Resectability is the primary determinant of treatment strategy and prognosis.",
-    "Perihilar tumours are often staged using the Bismuth-Corlette classification for surgical planning, particularly for complex hilar lesions."
+    "Endemic in Southeast Asia and East Africa due to liver flukes",
+    "Primary sclerosing cholangitis is the strongest global risk factor",
+    "Choledochal cysts and hepatolithiasis increase risk",
+    "Higher incidence in older adults (>50 years)",
+    "Male predominance reported in many series"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Several risk factors are associated with the development of cholangiocarcinoma, primarily conditions causing chronic inflammation or irritation of the bile ducts. Unlike hepatocellular carcinoma, it is not linked to hepatitis B or C.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "Cholangiocarcinoma develops through stepwise genetic alterations in biliary epithelial cells. Chronic inflammation from PSC or fluke infection drives dysplasia. Key molecular events include IDH1/2 mutations, FGFR2 fusions, and TP53 alterations.",
    "b": [
-    "Primary sclerosing cholangitis (PSC): a chronic inflammatory disease of the bile ducts, strongly associated with ulcerative colitis.",
-    "Liver flukes: parasitic infections, particularly Opisthorchis viverrini and Clonorchis sinensis, common in Southeast Asia.",
-    "Choledochal cysts: congenital dilations of the bile ducts, increasing the risk of malignant transformation.",
-    "Hepatolithiasis: presence of stones within the intrahepatic bile ducts, leading to chronic inflammation.",
-    "Thorotrast: a radioactive contrast agent used in the past, now recognized as a potent carcinogen."
+    "Chronic PSC or fluke infection causes epithelial dysplasia",
+    "IDH1/2 mutations common in intrahepatic subtype",
+    "FGFR2 gene fusions drive hilar tumour growth",
+    "TP53 mutations associated with worse prognosis",
+    "KRAS mutations found in distal subtype",
+    "Dysplasia-carcinoma sequence over years to decades"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The clinical presentation of cholangiocarcinoma is often non-specific until the disease is advanced, typically manifesting with symptoms related to biliary obstruction. Early symptoms are often subtle.",
+   "h": "Molecular pathogenesis",
+   "p": "The molecular landscape of cholangiocarcinoma is heterogeneous. Intrahepatic tumours frequently harbour IDH1/2 mutations and BAP1 alterations. Hilar tumours are defined by FGFR2 fusions. Distal tumours often have KRAS mutations. These drivers influence targeted therapy options and prognosis.",
    "b": [
-    "Painless obstructive jaundice: the most common presenting symptom, due to bile duct blockage.",
-    "Pruritus (itching): caused by the accumulation of bile salts in the skin.",
-    "Weight loss and anorexia: common systemic symptoms of malignancy.",
-    "Abdominal pain: may occur, but often less prominent than jaundice.",
-    "Dark urine and pale stools: classic signs of obstructive jaundice.",
-    "Courvoisier sign: a palpable, non-tender gallbladder, often seen with distal bile duct obstruction (e.g., distal cholangiocarcinoma or pancreatic head cancer)."
+    "IDH1/2 mutations targetable with enasidenib in IDH-mutant cases",
+    "FGFR2 fusions eligible for pemigatinib or infigratinib",
+    "KRAS G12C inhibitors for selected distal tumours",
+    "TP53 loss associated with aggressive disease",
+    "Notable absence of CTNNB1 mutations seen in HCC",
+    "Molecular profiling guides targeted treatment selection"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the diagnosis, determine the extent of the tumour, assess resectability, and differentiate it from other causes of obstructive jaundice. Availability of advanced imaging may vary in low-resource settings.",
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Cholangiocarcinoma arises from bile duct epithelium, most commonly at the hepatic duct confluence (Klatskin tumour). Grossly, it presents as a firm, irregular mass causing luminal narrowing or wall thickening. Microscopically, it is an adenocarcinoma with glandular formation, often desmoplastic stroma. Tumours are classified as intrahepatic, perihilar, or distal based on anatomical origin.",
+   "b": [
+    "Grossly a firm, irregular mass narrowing the bile duct lumen",
+    "Microscopically adenocarcinoma with glandular structures",
+    "Desmoplastic stromal reaction common in tumour cells",
+    "Intrahepatic tumours form within peripheral bile ducts",
+    "Perihilar tumours at the hepatic duct confluence",
+    "Distal tumours near the ampulla of Vater"
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Patients typically present with painless obstructive jaundice due to bile duct blockage. Local disease causes biliary dilation proximal to the tumour. Systemic symptoms include weight loss and pruritus from bilirubin accumulation. A palpable gallbladder may be felt if the tumour is distal, known as Courvoisier's sign.",
+   "b": [
+    "Painless obstructive jaundice from bile duct blockage",
+    "Pruritus from bilirubin accumulation in skin",
+    "Weight loss and anorexia from cancer cachexia",
+    "Palpable gallbladder (Courvoisier sign) if distal",
+    "Biliary colic if tumour causes intermittent obstruction",
+    "Dark urine and clay-coloured stools from conjugated bilirubin"
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Direct spread invades adjacent liver parenchyma and visceral peritoneum. Lymphatic spread drains to regional perihilar nodes and eventually para-aortic nodes. Haematogenous spread occurs via portal or systemic circulation, with common metastases to lungs, liver, and bone. Distal tumours may implant along the peritoneal surface.",
+   "b": [
+    "Direct invasion into adjacent liver tissue and peritoneum",
+    "Lymphatic spread to perihilar and para-aortic nodes",
+    "Haematogenous metastasis to lungs, liver, or bone",
+    "Peritoneal implantation common with distal tumours",
+    "Vascular invasion enables distant organ colonisation",
+    "Local extension causes biliary tree dilation proximally"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis relies on imaging and biochemical markers. Liver function tests typically show conjugated hyperbilirubinaemia with elevated ALP and GGT. CA 19-9 is often raised but not specific. Definitive diagnosis requires histological confirmation, usually via brushings at ERCP or percutaneous biopsy. Staging uses CT chest/abdomen and MRI cholangiopancreatography to assess resectability.",
+   "b": [
+    "Conjugated hyperbilirubinaemia with elevated ALP and GGT",
+    "CA 19-9 raised but not specific for diagnosis",
+    "AFP normal helps exclude HCC",
+    "ERCP brushings provide histological confirmation",
+    "CT chest/abdomen stages disease and looks for metastases",
+    "MRI cholangiopancreatography maps hilar tumour anatomy"
+   ],
    "t": [
     {
-     "a": "Liver function tests (LFTs)",
-     "b": "To assess biliary obstruction and liver damage. Elevated conjugated bilirubin, alkaline phosphatase, and gamma-glutamyl transferase indicate cholestasis."
+     "a": "Liver function tests",
+     "b": "Show conjugated hyperbilirubinaemia; elevated ALP and GGT indicate biliary obstruction"
     },
     {
-     "a": "Tumour markers (CA 19-9)",
-     "b": "To support the diagnosis and monitor treatment response. CA 19-9 is often significantly raised in cholangiocarcinoma, while Alpha-fetoprotein (AFP) is typically normal (differentiating from HCC)."
+     "a": "CA 19-9",
+     "b": "Often raised in cholangiocarcinoma but not diagnostic alone"
     },
     {
-     "a": "Abdominal ultrasound",
-     "b": "Initial imaging to detect dilated bile ducts, assess for liver masses, and identify a palpable gallbladder. It is widely available and non-invasive."
+     "a": "ERCP with brushings",
+     "b": "Obtains tissue diagnosis from biliary stricture"
     },
     {
-     "a": "CT scan (abdomen and pelvis)",
-     "b": "To define tumour extent, assess for lymph node involvement, vascular invasion, and distant metastases. Crucial for surgical planning."
+     "a": "CT abdomen and chest",
+     "b": "Assesses local invasion and distant metastases"
     },
     {
-     "a": "MRI/MRCP (Magnetic Resonance Cholangiopancreatography)",
-     "b": "Provides detailed imaging of the biliary tree and surrounding structures, superior for evaluating bile duct strictures and extent of tumour involvement. Useful when ERCP is not available or contraindicated."
-    },
-    {
-     "a": "ERCP (Endoscopic Retrograde Cholangiopancreatography)",
-     "b": "To visualize the bile ducts directly, obtain tissue biopsies, and provide biliary drainage (stenting) for palliation or pre-operatively. May be challenging for high hilar obstructions."
-    },
-    {
-     "a": "Percutaneous transhepatic cholangiography (PTC)",
-     "b": "Alternative for biliary drainage and imaging when ERCP is unsuccessful, especially for high hilar lesions. Can also obtain biopsies."
-    },
-    {
-     "a": "Biopsy (endoscopic, percutaneous, or surgical)",
-     "b": "To obtain histological confirmation of malignancy. Essential for definitive diagnosis."
+     "a": "MRI cholangiopancreatography",
+     "b": "Visualises biliary tree anatomy and tumour extent"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Patients with cholangiocarcinoma are at risk of several severe complications, often related to biliary obstruction and advanced malignancy. Early recognition is vital.",
+   "h": "Differential diagnosis",
+   "p": "Cholangiocarcinoma presents with painless obstructive jaundice and a palpable gallbladder (Courvoisier sign), distinguishing it from pancreatic head cancer which typically causes painful jaundice. In low-resource settings, consider liver fluke infestation and benign biliary strictures as mimics. AFP is normal, helping differentiate from HCC.",
    "b": [
-    "Ascending cholangitis: bacterial infection of the bile ducts, presenting with fever, chills, and worsening jaundice; a medical emergency.",
-    "Liver failure: due to extensive tumour burden or prolonged biliary obstruction.",
-    "Cachexia: severe weight loss and muscle wasting due to advanced cancer.",
-    "Coagulopathy: impaired clotting due to vitamin K malabsorption from chronic cholestasis.",
-    "Renal failure: can occur in severe obstructive jaundice (hepatorenal syndrome)."
+    "Painless obstructive jaundice is the hallmark presentation",
+    "Courvoisier sign: palpable gallbladder with jaundice suggests malignant obstruction",
+    "Normal AFP helps exclude hepatocellular carcinoma",
+    "Consider liver fluke infestation (Opisthorchis/Clonorchis) in endemic areas",
+    "Benign biliary strictures can mimic obstructive features",
+    "Pancreatic head cancer usually presents with pain"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of cholangiocarcinoma is complex and depends on the stage of the disease and patient's overall health. Surgical resection offers the only chance of cure, but most cases are unresectable at diagnosis. Palliative care is crucial.",
+   "h": "Grading and staging",
+   "p": "Cholangiocarcinoma is graded by differentiation (well, moderate, poor) and staged using the Bismuth-Corlette system for hilar tumours and TNM for distal disease. Stage dictates resectability: early intrahepatic tumours may be surgically cured, while Bismuth type III/IV are generally unresectable.",
    "b": [
-    "Surgical resection: the primary curative treatment, involving removal of the tumour and surrounding liver tissue or bile ducts. Often requires extensive surgery.",
-    "Biliary drainage: achieved via ERCP stenting or percutaneous transhepatic drainage (PTD) to relieve obstruction, reduce jaundice, and improve quality of life.",
-    "Chemotherapy: typically gemcitabine-based regimens, used for unresectable disease or as adjuvant therapy after surgery to prolong survival.",
-    "Radiotherapy: may be used in selected cases, often as an adjunct to surgery or for palliation.",
-    "Pain management: essential for improving quality of life, often requiring strong analgesics.",
-    "Nutritional support: to combat cachexia and maintain strength."
+    "Grading assesses cellular differentiation (well to poor)",
+    "Bismuth-Corlette system stages hilar tumours types I to IV",
+    "Type I: tumour above hilum, type II: involves confluence",
+    "Type III: involves right hepatic duct, type IV: involves left",
+    "TNM staging applies to distal cholangiocarcinoma",
+    "Resectability decreases significantly at Bismuth type III/IV"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Post-treatment follow-up involves regular imaging and tumour marker monitoring to detect recurrence. Prevention focuses on managing underlying risk factors.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Surgical resection offers the only potential cure, ideally for intrahepatic or early hilar disease. For unresectable or metastatic disease, biliary drainage via stenting relieves jaundice, and gemcitabine-based chemotherapy is the standard systemic treatment. Radiotherapy has a limited role primarily for palliation.",
    "b": [
-    "Regular imaging (CT/MRI) and CA 19-9 monitoring are crucial for detecting recurrence after surgery.",
-    "Surveillance for patients with primary sclerosing cholangitis (PSC) is important due to their high risk.",
-    "Public health measures to control liver fluke infections in endemic areas can reduce incidence."
+    "Surgery is the only curative option for resectable disease",
+    "Biliary stenting relieves obstructive jaundice palliatively",
+    "Gemcitabine-based chemotherapy is first-line systemic treatment",
+    "Radiotherapy is mainly for palliative symptom control",
+    "Liver transplantation considered select centres for hilar disease",
+    "Best supportive care for metastatic/unfit patients"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Cholangiocarcinoma can be mistaken for other conditions causing obstructive jaundice, particularly in settings where advanced imaging and biopsy are limited.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Gemcitabine is a nucleoside analogue antimetabolite that incorporates into DNA and inhibits replication. Cisplatin forms cross-links in DNA. Toxicities include myelosuppression and flu-like symptoms with gemcitabine, and nephrotoxicity with cisplatin. Monitor blood counts and renal function regularly.",
    "b": [
-    "Pancreatic head adenocarcinoma: presents similarly with painless obstructive jaundice and Courvoisier sign, often requiring careful differentiation.",
-    "Ampullary carcinoma: arises from the ampulla of Vater, also causing obstructive jaundice.",
-    "Benign biliary strictures: can mimic cholangiocarcinoma, but lack malignant features on biopsy.",
-    "Hepatocellular carcinoma (HCC): intrahepatic cholangiocarcinoma can be confused with HCC, but HCC is typically associated with hepatitis B/C and elevated AFP.",
-    "Choledocholithiasis: common bile duct stones can cause acute obstructive jaundice, but usually with pain and fever (cholangitis)."
+    "Gemcitabine: antimetabolite incorporated into growing DNA chains",
+    "Cisplatin: forms intra-strand DNA cross-links blocking replication",
+    "Gemcitabine toxicity: myelosuppression and flu-like syndrome",
+    "Cisplatin toxicity: nephrotoxicity and neurotoxicity",
+    "Monitor blood counts and renal function during treatment",
+    "Supportive care includes growth factors and hydration measures"
+   ],
+   "t": [
+    {
+     "a": "Blood counts",
+     "b": "Gemcitabine causes neutropenia; nadir around day 7-10; monitor weekly"
+    },
+    {
+     "a": "Renal function",
+     "b": "Cisplatin nephrotoxicity; monitor creatinine and urine output before each cycle"
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain clinical and laboratory findings can be misleading, potentially delaying accurate diagnosis or misguiding management.",
+   "h": "Complications and oncological emergencies",
+   "p": "Cholangiocarcinoma causes progressive biliary obstruction leading to life-threatening sepsis, liver failure, and metabolic derangements. Early recognition of complications is critical for timely intervention in resource-limited settings.",
    "b": [
-    "Normal CA 19-9: some patients, particularly those who are Lewis antigen negative, may not express CA 19-9, leading to a false negative.",
-    "Elevated CA 19-9 in benign conditions: can be raised in cholangitis, pancreatitis, or cholecystitis, not specific to malignancy.",
-    "Absence of Courvoisier sign: not all distal cholangiocarcinomas present with a palpable gallbladder, especially if the obstruction is incomplete or chronic.",
-    "Negative biopsy: obtaining adequate tissue for diagnosis can be challenging, especially for sclerosing tumours, leading to false negatives."
+    "Obstructive jaundice from hilar or distal duct blockage",
+    "Cholangitis presenting with fever, rigors, and right upper quadrant pain",
+    "Courvoisier's sign: palpable gallbladder with obstructive jaundice",
+    "Weight loss and malnutrition due to malabsorption and cachexia",
+    "Liver failure from extensive biliary tree involvement",
+    "Metastatic spread to lymph nodes, lungs, or peritoneum"
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "Diagnosis relies on imaging and biopsy; prognosis is poor due to late presentation and local invasion. Surveillance focuses on detecting recurrence and managing biliary complications in survivors.",
+   "b": [
+    "CA 19-9 tumour marker raised in most resectable cases",
+    "ERCP with brush cytology or biopsy for tissue confirmation",
+    "CT chest/abdomen for staging local invasion and metastases",
+    "Liver biopsy reserved for indeterminate lesions",
+    "Post-resection surveillance with serial CA 19-9 and imaging",
+    "Median survival less than 12 months with palliative intent"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of jaundice or abdominal pain",
-  "Fever and chills (suggesting cholangitis)",
-  "New onset of severe itching or dark urine",
-  "Significant unexplained weight loss"
+  "New jaundice with fever or confusion",
+  "Sudden severe abdominal pain",
+  "Rapid weight loss or inability to eat"
  ],
  "faq": [
   {
    "q": "Is cholangiocarcinoma linked to hepatitis B or C?",
-   "a": "No, unlike hepatocellular carcinoma, cholangiocarcinoma is not associated with hepatitis B or C viruses. Its risk factors are different, including primary sclerosing cholangitis and liver flukes."
+   "a": "No, it is not linked to hepatitis B or C; AFP is normal, unlike HCC."
   },
   {
-   "q": "What is a Klatskin tumour?",
-   "a": "A Klatskin tumour is a perihilar cholangiocarcinoma, specifically located at the confluence of the right and left hepatic ducts. These tumours are particularly challenging to manage surgically."
+   "q": "What is Courvoisier's sign and what does it indicate?",
+   "a": "A palpable, non-tender gallbladder with jaundice suggests distal biliary obstruction, often from cholangiocarcinoma, rather than gallstones."
   },
   {
-   "q": "Can cholangiocarcinoma be cured?",
-   "a": "Surgical resection offers the only potential for cure, but this is only possible in a minority of patients whose disease is diagnosed at an early, resectable stage. For most, treatment is palliative."
+   "q": "Where does cholangiocarcinoma typically present with obstruction?",
+   "a": "It can present at any level: intrahepatic, perihilar (Klatskin tumour), or distal bile duct."
   }
  ],
  "exam": [
-  "A 55-year-old patient presents with painless jaundice, pruritus, and weight loss. On examination, you palpate a non-tender, distended gallbladder. What is your most likely diagnosis and what initial investigation would you order in a low-resource setting? — Distal cholangiocarcinoma or pancreatic head cancer; initial investigation: abdominal ultrasound to assess for biliary dilation and mass.",
-  "You suspect cholangiocarcinoma in a patient with primary sclerosing cholangitis. What specific tumour marker would you request, and what other common liver cancer should you differentiate it from based on tumour markers? — Request CA 19-9 (expected to be raised). Differentiate from hepatocellular carcinoma (HCC), which typically has elevated AFP and normal CA 19-9.",
-  "A patient with suspected cholangiocarcinoma has high hilar obstruction, making ERCP difficult. What alternative investigation and drainage procedure could be considered, especially if surgical resection is not immediately feasible? — Percutaneous transhepatic cholangiography (PTC) for both imaging and drainage (PTD).",
-  "Discuss the role of biliary drainage in the management of unresectable cholangiocarcinoma. What are its primary goals? — Biliary drainage (via ERCP stenting or PTD) is palliative, aiming to relieve jaundice, reduce pruritus, prevent cholangitis, and improve quality of life, rather than cure the cancer.",
-  "A patient with cholangiocarcinoma undergoes a biopsy, which returns as 'no evidence of malignancy'. How would you interpret this result, and what might be the next step? — A negative biopsy can be misleading due to sampling error, especially in sclerosing tumours. If clinical suspicion remains high, repeat biopsy or consider advanced imaging (MRCP) or surgical exploration if appropriate.",
-  "What are the key differences in risk factors between cholangiocarcinoma and hepatocellular carcinoma (HCC)? Why is this distinction clinically important? — Cholangiocarcinoma is linked to PSC, liver flukes, choledochal cysts; HCC is linked to chronic hepatitis B/C, cirrhosis. This distinction guides initial diagnostic workup, tumour marker interpretation, and surveillance strategies.",
-  "You are managing a patient with advanced cholangiocarcinoma. Beyond chemotherapy, what are crucial aspects of supportive and palliative care you would focus on? — Pain management, nutritional support, managing pruritus, addressing coagulopathy, and psychological support for the patient and family."
+  "What is the typical presentation of a patient with cholangiocarcinoma? — Painless obstructive jaundice, itching, weight loss, and a palpable gallbladder (Courvoisier sign) if the tumour is distal.",
+  "How does cholangiocarcinoma differ from hepatocellular carcinoma (HCC) regarding viral hepatitis and tumour markers? — Cholangiocarcinoma is not linked to hepatitis B or C and has normal AFP, whereas HCC is strongly linked to hepatitis and has elevated AFP.",
+  "Which risk factors predispose to cholangiocarcinoma and which are most relevant in low-resource settings? — Key risk factors include primary sclerosing cholangitis, liver fluke infection (Opisthorchis viverrini, Clonorchis sinensis), choledochal cysts, and hepatolithiasis; liver flukes are highly relevant in East Asia and East Africa.",
+  "What is the significance of CA 19-9 in cholangiocarcinoma? — CA 19-9 is typically raised and used for monitoring disease burden, though it is not diagnostic on its own.",
+  "Describe the Bismuth-Corlette classification and its relevance to hilar cholangiocarcinoma management. — The Bismuth-Corlette classification types I-IV classify hilar tumour extent; type III/IV involve both right and left hepatic ducts, making resection difficult and requiring drainage first.",
+  "What are the treatment options for resectable versus unresectable cholangiocarcinoma? — Resectable disease is treated with surgical resection; unresectable disease is managed with biliary drainage or stenting and gemcitabine-based chemotherapy.",
+  "Why is ERCP with selective cannulation challenging in high biliary obstruction, and what is the alternative? — In Bismuth type III/IV lesions, selective cannulation of intrahepatic ducts is difficult; percutaneous transhepatic biliary drainage is the alternative for decompression.",
+  "What histological subtype is most common in cholangiocarcinoma and where does it arise? — Cholangiocarcinoma arises from bile duct epithelium and the most common subtype is adenocarcinoma; it can be intrahepatic, perihilar, or distal."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old man from rural Uganda presents with painless jaundice, pruritus, and a palpable gallbladder. Imaging shows a hilar mass. Which tumour marker is most likely elevated?",
+   "o": [
+    "Alpha-fetoprotein",
+    "CA 19-9",
+    "Beta-hCG",
+    "Prostate-specific antigen",
+    "CA 125"
+   ],
+   "a": 1,
+   "e": "CA 19-9 is characteristically raised in cholangiocarcinoma, while AFP is normal, helping distinguish it from hepatocellular carcinoma."
+  },
+  {
+   "q": "Which clinical sign, classically described in patients with distal cholangiocarcinoma, indicates malignant biliary obstruction?",
+   "o": [
+    "Grey-Turner's sign",
+    "Courvoisier's sign",
+    "Murphy's sign",
+    "Kocher's sign",
+    "Boas' sign"
+   ],
+   "a": 1,
+   "e": "Courvoisier's sign describes a palpable, non-tender gallbladder in the setting of obstructive jaundice, suggesting a distal malignant cause rather than gallstones."
+  },
+  {
+   "q": "A patient with known primary sclerosing cholangitis undergoes surveillance imaging. Which finding most strongly suggests malignant transformation to cholangiocarcinoma?",
+   "o": [
+    "Diffuse hepatic steatosis",
+    "Focal biliary stricture with upstream dilatation",
+    "Isolated elevation of ALT",
+    "New-onset right upper quadrant pain",
+    "Resolution of pruritus"
+   ],
+   "a": 1,
+   "e": "A new focal biliary stricture with upstream dilatation in a PSC patient is the hallmark imaging feature of cholangiocarcinoma development."
+  },
+  {
+   "q": "In a patient suspected of having cholangiocarcinoma, which investigation is most appropriate to obtain tissue diagnosis when the lesion is peripheral and accessible?",
+   "o": [
+    "Endoscopic ultrasound-guided fine needle aspiration",
+    "Abdominal paracentesis",
+    "Serum AFP level",
+    "Plain abdominal X-ray",
+    "Liver biopsy via fine needle aspiration under ultrasound"
+   ],
+   "a": 0,
+   "e": "EUS-FNA allows histological confirmation with cytology while visualising the lesion and assessing vascular involvement, which is standard for peripheral cholangiocarcinoma."
+  },
+  {
+   "q": "Which imaging finding best characterises a Bismuth type III hilar cholangiocarcinoma?",
+   "o": [
+    "Tumour involving the common hepatic duct only",
+    "Tumour involving the common hepatic duct and one hepatic duct",
+    "Tumour involving the common hepatic duct and both hepatic ducts",
+    "Tumour involving the common bile duct only",
+    "Tumour involving the gallbladder fossa"
+   ],
+   "a": 2,
+   "e": "Bismuth type III involves the common hepatic duct and both right and left hepatic ducts, indicating extensive hilar disease and rendering resection more difficult."
+  },
+  {
+   "q": "A patient presents with obstructive jaundice and pruritus. Imaging reveals a mass in the distal common bile duct. Which statement regarding tumour markers is correct?",
+   "o": [
+    "Alpha-fetoprotein is typically markedly elevated",
+    "CA 19-9 is usually normal",
+    "Alpha-fetoprotein is typically normal",
+    "CA 19-9 is always negative",
+    "Both AFP and CA 19-9 are elevated"
+   ],
+   "a": 2,
+   "e": "In cholangiocarcinoma, AFP remains normal, which helps differentiate it from hepatocellular carcinoma; CA 19-9 is often raised but is not universal."
+  },
+  {
+   "q": "A 58‑year‑old man with primary sclerosing cholangitis presents with painless jaundice and a palpable gallbladder. Which investigation is most appropriate to confirm the diagnosis of cholangiocarcinoma?",
+   "o": [
+    "Serum CA 19‑9",
+    "Abdominal ultrasound",
+    "MRCP",
+    "Serum AFP",
+    "CT abdomen with contrast"
+   ],
+   "a": 2,
+   "e": "MRCP best visualises biliary strictures and tumour location. CA 19‑9 is supportive but not diagnostic. Ultrasound is less sensitive. AFP is normal in cholangiocarcinoma. CT is useful but MRCP provides superior ductal detail."
+  },
+  {
+   "q": "A patient with a Klatskin tumour (Bismuth type IIIa) is considered for surgery. Which of the following is a contraindication to curative resection?",
+   "o": [
+    "Age 70 years",
+    "Portal hypertension",
+    "Resection margin <1 cm",
+    "Hepatic reserve with bilirubin 2 mg/dL",
+    "No evidence of distant metastasis"
+   ],
+   "a": 2,
+   "e": "A margin <1 cm indicates incomplete resection and is a contraindication. Age, portal hypertension, and bilirubin within limits are not absolute contraindications. Absence of metastasis favours surgery."
+  },
+  {
+   "q": "Which chemotherapy regimen is standard for unresectable cholangiocarcinoma in a low‑resource setting?",
+   "o": [
+    "Gemcitabine plus cisplatin",
+    "5‑FU alone",
+    "Capecitabine plus oxaliplatin",
+    "Gemcitabine alone",
+    "Cisplatin alone"
+   ],
+   "a": 0,
+   "e": "Gemcitabine plus cisplatin is the first‑line regimen per current guidelines. Gemcitabine alone is used when cisplatin cannot be given. 5‑FU, capecitabine, or cisplatin alone are not standard first‑line options."
+  },
+  {
+   "q": "A patient with cholangiocarcinoma develops sudden abdominal pain and hypotension. Which complication is most likely?",
+   "o": [
+    "Acute pancreatitis",
+    "Biliary peritonitis",
+    "Portal vein thrombosis",
+    "Bile duct perforation",
+    "Hepatic encephalopathy"
+   ],
+   "a": 3,
+   "e": "Bile duct perforation causes peritonitis with sudden pain and shock. Acute pancreatitis is less common. Portal vein thrombosis presents with ascites. Biliary peritonitis is secondary to perforation. Hepatic encephalopathy is unrelated."
+  },
+  {
+   "q": "In a patient with distal cholangiocarcinoma and a non‑resectable tumour, which palliative procedure is preferred to relieve jaundice?",
+   "o": [
+    "Percutaneous transhepatic biliary drainage",
+    "Endoscopic retrograde cholangiopancreatography with plastic stent",
+    "Surgical bypass with choledochojejunostomy",
+    "Percutaneous cholecystostomy",
+    "Endoscopic ultrasound‑guided biliary drainage"
+   ],
+   "a": 1,
+   "e": "ERCP with plastic stent is the first‑line palliative drainage. Percutaneous drainage is second line. Surgical bypass is reserved for failed endoscopic attempts. Cholecystostomy and EUS‑guided drainage are not first choice."
+  },
+  {
+   "q": "A 45‑year‑old woman with a history of chronic cholangitis presents with weight loss and pruritus. Which tumour marker is most useful in monitoring her disease?",
+   "o": [
+    "AFP",
+    "CEA",
+    "CA 19‑9",
+    "LDH",
+    "PIVKA‑II"
+   ],
+   "a": 2,
+   "e": "CA 19‑9 is the tumour marker most often raised in cholangiocarcinoma and useful for monitoring. AFP is normal. CEA, LDH, and PIVKA‑II are not specific for this tumour."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four risk factors for cholangiocarcinoma.",
+   "marks": 5,
+   "answer": "Primary sclerosing cholangitis, infection with liver flukes (Opisthorchis viverrini and Clonorchis sinensis), choledochal cysts, and hepatolithiasis. Thorotrast exposure is also a recognised risk factor."
+  },
+  {
+   "q": "Describe the typical presentation of a patient with distal cholangiocarcinoma.",
+   "marks": 5,
+   "answer": "Painless obstructive jaundice, generalised itching, weight loss, and a palpable gallbladder (Courvoisier's sign). AFP is normal; CA 19-9 may be elevated."
+  },
+  {
+   "q": "What is the significance of a normal AFP in a patient with suspected cholangiocarcinoma?",
+   "marks": 5,
+   "answer": "A normal AFP helps distinguish cholangiocarcinoma from hepatocellular carcinoma, which is typically associated with elevated AFP. Cholangiocarcinoma is not linked to hepatitis B or C."
+  },
+  {
+   "q": "Outline the initial imaging investigation of choice for suspected hilar cholangiocarcinoma.",
+   "marks": 5,
+   "answer": "MRCP (magnetic resonance cholangiopancreatography) is the preferred initial non-invasive investigation to define the level and extent of biliary obstruction in hilar lesions."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Cholangiocarcinoma: aetiology, pathology, and management.",
+   "marks": 20,
+   "answer": "AETIOLOGY AND PATHOLOGY (6 marks): Cholangiocarcinoma arises from bile duct epithelium and is classified into intrahepatic, perihilar (Klatskin tumour), and distal subtypes. Key risk factors include primary sclerosing cholangitis, chronic infection with liver flukes (Opisthorchis viverrini and Clonorchis sinensis), choledochal cysts, and hepatolithiasis. Thorotrast exposure is a rare historical cause. The tumour is not associated with hepatitis B or C, which distinguishes it from hepatocellular carcinoma. Pathologically, it is an adenocarcinoma of the biliary tree. CA 19-9 is often raised, while AFP remains normal. CLINICAL FEATURES (4 marks): The hallmark presentation is painless obstructive jaundice, particularly when the tumour is distal, where Courvoisier's sign (palpable gallbladder) may be present. Patients generalised itching, weight loss, and occasionally right upper quadrant pain. If the tumour is at the hilum, jaundice may develop more insidiously. INVESTIGATIONS (5 investigations, 5 marks): Initial assessment includes liver function tests to confirm cholestasis. MRCP is the investigation of choice to delineate the anatomy and level of obstruction. CA 19-9 tumour marker aids monitoring. ERCP with brush cytology or biopsy provides histopathological diagnosis. CT chest/abdomen assesses resectability and metastases. MANAGEMENT (5 marks): Treatment depends on resectability. Surgical resection with clear margins offers the only chance of cure, often requiring hepatic resection for hilar tumours. For unresectable disease, biliary drainage (surgical or percutaneous) or endoscopic stenting relieves jaundice. First-line chemotherapy is gemcitabine-based, often combined with cisplatin. Palliative care is integral due to the poor overall prognosis. COMPLICATIONS (5 marks): The most common complication is biliary sepsis (cholangitis) due to obstruction, requiring urgent antibiotic therapy and drainage. Liver failure may develop from prolonged obstruction. Distant metastases, particularly to the lungs and peritoneum, lead to progressive morbidity. Malignant gastric outlet obstruction can occur with distal tumour extension."
+  }
  ],
  "related": [
   "Primary sclerosing cholangitis",
   "Hepatocellular carcinoma",
-  "Pancreatic adenocarcinoma",
-  "Obstructive jaundice",
-  "Biliary strictures",
-  "Liver flukes",
-  "ERCP and PTC",
-  "Courvoisier sign"
+  "Liver fluke infections",
+  "Choledochal cysts",
+  "Biliary atresia",
+  "Pancreatic head cancer",
+  "Gallstone disease",
+  "Erdheim-Chester disease"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-02",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

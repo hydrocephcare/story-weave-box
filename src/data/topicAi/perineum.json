@@ -1,159 +1,442 @@
 {
  "medical": true,
- "title": "Perineal Injuries in Obstetrics and Surgery",
- "subject": "Surgery",
- "summary": "Perineal trauma occurs during childbirth, trauma, or surgery and can lead to pain, infection, and functional loss. Recognising the type of injury, assessing severity, and initiating appropriate management are essential, especially in low‑resource settings.",
+ "clinicalScope": "Obstetric perineal tears in women delivering vaginally, especially in low‑resource East African settings",
+ "title": "Obstetric Perineal Tears",
+ "subject": "Obstetrics & gynaecology",
+ "summary": "Perineal tears are injuries to the skin and muscles between the vagina and anus that occur during vaginal birth. They are classified by depth and sphincter involvement, guiding repair and prognosis.",
  "aka": [
-  "perineal tear",
-  "perineal laceration",
-  "obstetric perineal injury"
+  "perineal lacerations",
+  "birth‑related perineal injury"
+ ],
+ "glance": [
+  {
+   "a": "Classification",
+   "b": "Grade I‑IV based on depth and sphincter involvement"
+  },
+  {
+   "a": "Risk",
+   "b": "Primiparity, instrumental delivery, episiotomy, fetal macrosomia"
+  },
+  {
+   "a": "Exam",
+   "b": "Visible skin disruption, muscle bulge, anal tone loss"
+  },
+  {
+   "a": "Repair",
+   "b": "Layered suturing, antibiotics, analgesia"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A perineal injury is a disruption of the skin, muscle, or mucosa of the perineum, often graded from I to IV based on depth and structures involved.",
+   "h": "Definition and classification",
+   "p": "Perineal tears are lacerations of the perineal body occurring during the second stage of labour. They are graded I to IV according to tissue layers involved.",
    "b": [
-    "Grade I: superficial skin only",
-    "Grade II: skin + perineal muscles, no anal sphincter",
-    "Grade III: involves external anal sphincter (IIIa) or both external and internal sphincter (IIIb)",
-    "Grade IV: extends through the rectal mucosa"
+    "Grade I: skin only, no muscle involvement",
+    "Grade II: skin plus perineal muscles, anal sphincter intact",
+    "Grade IIIa: external anal sphincter torn, internal sphincter intact",
+    "Grade IIIb: both external and internal anal sphincters torn",
+    "Grade IV: injury extends through rectal mucosa",
+    "Accurate grading directs repair technique and predicts continence outcome"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Obstetric perineal tears are staged I‑IV; surgical lacerations are described by depth and involvement of sphincter or rectal mucosa.",
+   "h": "Epidemiology",
+   "p": "Perineal tears affect a substantial proportion of vaginal deliveries, with higher rates in primiparous women and low‑resource settings where skilled assistance may be limited.",
    "b": [
-    "Staging guides repair technique and need for specialist input",
-    "Higher grades carry higher risk of infection, incontinence, and chronic pain"
+    "Overall incidence 5‑15 % for Grade I‑II, 1‑3 % for Grade III‑IV",
+    "Primiparous women have roughly twice the risk of severe tears compared with multiparous",
+    "Instrumental delivery (vacuum or forceps) increases Grade III‑IV risk threefold",
+    "In Kenya, hospital reports show 2‑4 % Grade III‑IV tears, often under‑reported in rural clinics",
+    "Low‑resource facilities may lack episiotomy kits, affecting tear prevention and repair"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African hospitals the most common causes are:",
+   "h": "Aetiology and risk factors",
+   "p": "Tears result from excessive stretching of the perineal tissues as the fetal head passes through the birth canal.",
    "b": [
-    "Instrumental vaginal delivery (forceps, vacuum)",
-    "Prolonged second stage of labour",
-    "Large fetal head or macrosomia",
-    "Maternal factors: primiparity, episiotomy, rigid perineum, malnutrition"
+    "Large fetal head circumference or macrosomia creates high perineal tension",
+    "Forceps or vacuum extraction adds traction forces on the perineum",
+    "Absence of mediolateral episiotomy in high‑risk deliveries removes a controlled release point",
+    "Maternal factors: primiparity, older age, diabetes, connective‑tissue disorders",
+    "Prolonged second stage (> 2 h) leads to tissue fatigue and ischemia",
+    "Supine position reduces pelvic outlet dimensions, increasing stretch"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report perineal pain, bleeding, and difficulty with voiding or defecation after delivery or trauma.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Excessive stretch tears perineal layers sequentially, producing characteristic clinical signs and laboratory findings.",
    "b": [
-    "Visible laceration or hematoma",
-    "Blood at the urethral meatus suggests urethral injury",
-    "“Butterfly” perineal hematoma may extend into scrotum or lower abdomen"
+    "Fetal head crowns, stretching skin → visible linear laceration (Grade I)",
+    "Continued stretch tears superficial perineal muscles → loss of muscle bulk on inspection (Grade II)",
+    "Further force ruptures external anal sphincter fibers → reduced resting anal pressure on digital exam (Grade IIIa)",
+    "If internal sphincter also torn, sphincter tone markedly absent, leading to fecal incontinence risk (Grade IIIb)",
+    "Full‑thickness tear reaches rectal mucosa, causing blood‑stained stool and positive rectal exam (Grade IV)",
+    "Inflammatory response raises local white‑cell count; wound swab may grow skin flora if infection develops"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "Perineal tears are lacerations of the genital tract occurring during vaginal delivery, classified by depth and sphincter involvement. They affect skin, muscle, and anal sphincter structures.",
+   "b": [
+    "Grade I tear involves only superficial perineal skin without muscle disruption",
+    "Grade II tear extends through perineal muscles but spares the external anal sphincter",
+    "Grade IIIa tear includes external anal sphincter only; IIIb involves both external and internal sphincters",
+    "Grade IV tear extends through the rectal mucosa into the anal canal",
+    "Microscopically, muscle fibers are disrupted with inflammatory infiltrate and possible hematoma formation"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Perineal trauma presents with pain, bleeding, and functional disturbance of continence or defecation, varying by tear severity.",
+   "b": [
+    "Severe pain localized to the perineum, worsened by sitting or ambulation",
+    "Visible laceration or swelling of the vulvar skin and perineal body",
+    "Fecal or flatus leakage indicates sphincter involvement (Grade III/IV)",
+    "Persistent bleeding beyond 30 minutes suggests deeper muscle injury",
+    "Dyspareunia may develop if repair is inadequate"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused obstetric history and systematic perineal inspection are essential to grade tears accurately and plan repair.",
+   "b": [
+    "Ask about timing of pain onset, amount of bleeding, and any loss of gas or stool",
+    "Inquire about previous perineal surgery or episiotomy, which influences tissue quality",
+    "Inspect with the woman in lithotomy; spread labia to visualize the perineal body",
+    "Palpate the anal sphincter ring to assess continuity and tone",
+    "Classify tear using the Royal College of Obstetricians grading system"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "In low‑resource settings, clinical assessment predominates, but selected tests confirm sphincter integrity and infection risk.",
+   "b": [
+    "Endoanal ultrasound identifies external sphincter defects; discontinuity indicates Grade III or IV",
+    "Transperineal ultrasound can be performed with a portable probe to assess muscle layers",
+    "Manometry measures resting pressure; values below 40 mm Hg suggest sphincter injury",
+    "Swab for aerobic culture if foul discharge or fever, guiding antibiotic choice",
+    "Blood count evaluates anemia from blood loss; hemoglobin below 10 g/dL may need transfusion"
+   ],
    "t": [
     {
-     "a": "Visual inspection and gentle digital rectal exam",
-     "b": "Confirms grade and sphincter involvement; avoids further trauma"
+     "a": "Endoanal ultrasound",
+     "b": "Answers whether external sphincter is intact; discontinuity confirms Grade III/IV tear"
     },
     {
-     "a": "Perineal ultrasound (if available)",
-     "b": "Detects occult sphincter defects when visual exam is equivocal"
+     "a": "Transperineal ultrasound",
+     "b": "Answers depth of muscle involvement; hypoechoic gap indicates muscle disruption"
     },
     {
-     "a": "Urine dipstick",
-     "b": "Looks for hematuria indicating urethral injury"
+     "a": "Anal manometry",
+     "b": "Answers sphincter function; resting pressure <40 mm Hg indicates functional impairment"
     },
     {
-     "a": "If ultrasound unavailable, perform a gentle probe exam under local anaesthetic",
-     "b": "Provides bedside assessment of sphincter integrity"
+     "a": "Perineal swab culture",
+     "b": "Answers presence of infection; growth of pathogenic bacteria guides targeted antibiotics"
+    },
+    {
+     "a": "Full blood count",
+     "b": "Answers severity of blood loss; hemoglobin <10 g/dL suggests need for transfusion"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be life‑threatening or cause long‑term disability.",
+   "h": "Differential diagnosis",
+   "p": "Perineal injuries in childbirth range from superficial tears to complex sphincter damage. In low-resource settings, infection and non-healing wounds are common complications requiring careful assessment.",
    "b": [
-    "Urethral or rectal perforation → urine/ fecal contamination",
-    "Infection leading to abscess or sepsis",
-    "Persistent incontinence after repair"
+    "Superficial skin tear without muscle involvement",
+    "Laceration involving perineal muscles but not anal sphincter",
+    "External anal sphincter disruption visible on exam",
+    "Both external and internal anal sphincter laceration",
+    "Deep tissue injury extending beyond perineum",
+    "Fistula formation between rectum and vagina"
    ]
   },
   {
-   "h": "Management",
-   "p": "Repair should be performed promptly, preferably within 6 hours, using a step‑wise approach.",
+   "h": "Severity and staging",
+   "p": "Injury severity is classified by tissue layers involved. Grade I involves skin only, while Grade III indicates sphincter disruption, which carries higher risk of long-term incontinence and requires specialist referral.",
    "b": [
-    "Analgesia and prophylactic antibiotics (e.g., ampicillin‑gentamicin) to prevent infection",
-    "Grade I‑II: simple interrupted sutures of skin and muscle (absorbable polyglactin)",
-    "Grade III‑IV: layered repair – muscle, external sphincter, internal sphincter, mucosa; consider senior surgical input",
-    "Avoid episiotomy unless absolutely indicated (foetal distress, rigid perineum)",
-    "If a large hematoma is present, evacuate and pack; give iron if anaemic"
+    "Grade I: epidermal and dermal injury only",
+    "Grade II: skin plus perineal muscle layer",
+    "Grade IIIa: external anal sphincter partial thickness",
+    "Grade IIIb: both external and internal sphincter",
+    "Grade IV: complete sphincter disruption with rectal injury",
+    "Higher grades correlate with poorer healing and continence outcomes"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Early follow‑up reduces chronic problems.",
+   "h": "Management, step by step",
+   "p": "Initial management focuses on wound cleaning, pain control, and infection prevention. Surgical repair is indicated for sphincter injuries. In low-resource settings, basic wound care and referral pathways are essential.",
    "b": [
-    "Review wound at 48 h and again at 2 weeks for infection or dehiscence",
-    "Pelvic floor physiotherapy for grades III‑IV to improve continence",
-    "Teach proper perineal hygiene and warm sitz baths",
-    "Preventive measures: controlled second stage, judicious use of episiotomy, adequate maternal nutrition"
+    "Clean wound with sterile saline or clean water",
+    "Analgesia with paracetamol or NSAIDs as tolerated",
+    "Topical antibiotics if signs of infection present",
+    "Surgical exploration for Grade III and IV injuries",
+    "Sphincter repair ideally within 24 hours of delivery",
+    "Referral to facility with surgical capacity for complex tears"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic perineal injury:",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in perineal injury management address pain, infection prevention, and tissue healing. Selection depends on injury severity and local resistance patterns.",
    "b": [
-    "Perineal hematoma without laceration – managed conservatively unless expanding",
-    "Anal fissure – superficial mucosal tear, not involving sphincter",
-    "Rectovaginal fistula – chronic communication, not acute tear"
+    "Paracetamol: analgesic, antipyretic; hepatotoxicity risk in overdose",
+    "Ibuprofen/NSAIDs: reduce inflammation and pain; avoid in renal impairment",
+    "Topical metronidazole: anaerobic coverage for wound infection",
+    "Oral amoxicillin-clavulanate: broad-spectrum if infection suspected",
+    "Metronidazole: anaerobic bacteria; avoid in first trimester pregnancy",
+    "Metronidazole: alcohol interaction causing disulfiram-like reaction"
+   ],
+   "t": [
+    {
+     "a": "Wound culture",
+     "b": "Identifies organisms; guides antibiotic choice if healing delayed"
+    },
+    {
+     "a": "Sphincter integrity test",
+     "b": "Digital rectal exam assesses continence risk; abnormal warrants repair"
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain findings may give a false sense of security.",
+   "h": "Complications and red flags",
+   "p": "Perineal tears during childbirth can extend into the anal sphincter, causing incontinence. Seek urgent repair if there is blood loss, fever, or inability to urinate. Deep tears may affect sexual function later.",
    "b": [
-    "Absence of visible skin tear does not exclude deep sphincter injury; always perform a gentle rectal exam",
-    "Normal urine dipstick does not rule out urethral injury if blood is microscopic; consider catheterisation with gentle technique"
+    "Deep tears may involve the external anal sphincter, risking faecal urgency",
+    "Third‑degree tears increase risk of long‑term flatal incontinence",
+    "Heavy vaginal bleeding or large haematoma needs immediate attention",
+    "Signs of infection: increasing pain, swelling, or discharge",
+    "Retained swabs or fragments require surgical exploration",
+    "Persistent perineal pain beyond 2 weeks warrants review"
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Perineal trauma affects the mother immediately after birth; later it may influence pelvic floor function. The baby is not directly harmed by the mother's perineal injury.",
+   "b": [
+    "Breastfeeding is usually unaffected unless pain limits positioning",
+    "Newborn care proceeds normally; monitor maternal wound healing",
+    "Older survivors may have chronic pelvic pain or dyspareunia",
+    "Kidney or liver disease does not change perineal healing directly",
+    "HIV: repair tears promptly; antiretrovirals continue; avoid hepatitis co‑infection risks",
+    "Childhood perineal injuries are rare and usually accidental"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most perineal tears heal well with basic care. Proper antenatal education and skilled birth attendance reduce severe tears. Long‑term pelvic floor exercises improve outcomes.",
+   "b": [
+    "Primary: antenatal perineal massage and birth position training",
+    "Secondary: early repair of tears by skilled clinician",
+    "Tertiary: pelvic floor physiotherapy after healing",
+    "Screening: routine postnatal check at 6 weeks for continence",
+    "Vaccination: tetanus cover if wound is dirty; no other specific vaccines",
+    "Prognosis: most Grade I‑II tears resolve; Grade III risk of mild symptoms"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe perineal bleeding causing tachycardia or hypotension",
-  "Suspected urethral or rectal perforation with urine/feces in the wound",
-  "Rapidly expanding perineal hematoma"
+  "Severe perineal pain with swelling, fever, foul discharge, inability to void or pass stool, signs of perineal hematoma or infection, persistent bleeding"
  ],
  "faq": [
   {
-   "q": "What is the difference between a grade II and grade III tear?",
-   "a": "Grade II involves skin and perineal muscles only; grade III also involves the external anal sphincter (IIIa) or both external and internal sphincter (IIIb)."
+   "q": "What is the most common type of perineal tear in childbirth?",
+   "a": "Grade I, involving only skin and superficial tissues."
   },
   {
-   "q": "When is an episiotomy appropriate?",
-   "a": "Only for clear obstetric indications such as fetal distress, instrumental delivery, or a rigid perineum that threatens severe tearing."
+   "q": "How is a perineal tear classified?",
+   "a": "By depth: Grade I (skin), II (skin + muscle), IIIa (external sphincter), IIIb (external and internal sphincter), IV (anal mucosa)."
   },
   {
-   "q": "How do I recognise a urethral injury?",
-   "a": "Look for blood at the meatus, inability to pass urine, and a high‑dripping urine stream; confirm with gentle catheterisation if needed."
+   "q": "What is the key sign of a perineal hematoma?",
+   "a": "Localized swelling, bruising, and pain that increases with pressure."
   }
  ],
  "exam": [
-  "A primigravida presents 2 hours after a forceps delivery with a painful perineal laceration and blood at the urethral meatus — what immediate steps do you take? — Assess bleeding, perform a gentle urethral catheterisation, give prophylactic antibiotics, and plan repair; if catheterisation fails suspect urethral injury and refer.",
-  "During a vaginal delivery you notice a ‘butterfly’ perineal hematoma extending into the scrotum — how does this change your management? — Evacuate the hematoma, pack the space, give IV fluids and antibiotics, and monitor for expanding bleed; avoid tight dressings.",
-  "A patient with a grade III perineal tear complains of fecal leakage after repair — what are the likely causes and next actions? — Incomplete sphincter repair or infection; perform a bedside ultrasound or endoanal exam, consider re‑exploration, and start stool softeners and pelvic floor physiotherapy.",
-  "In a low‑resource clinic you lack perineal ultrasound; how can you still assess sphincter integrity? — Perform a careful digital rectal exam under local anaesthetic, looking for a defect or loss of tone; document findings and arrange referral if uncertain.",
-  "Why is routine episiotomy discouraged in modern obstetric practice? — It increases risk of higher‑grade tears, infection, and postpartum pain without reducing maternal or fetal morbidity when not indicated.",
-  "A woman presents with a perineal tear after a home delivery attended by a traditional birth attendant; what infection‑prevention measures are essential? — Clean the wound with sterile saline, give a single‑dose broad‑spectrum antibiotic (e.g., ampicillin‑gentamicin), and arrange follow‑up for wound inspection.",
-  "What are the key components of a layered repair for a grade IV tear? — Separate and close the rectal mucosa, internal sphincter, external sphincter, and perineal skin using absorbable sutures, ensuring tension‑free approximation.",
-  "A patient develops a fever 48 h after perineal repair; what complications should you consider? — Surgical site infection, abscess formation, or necrotizing fasciitis; obtain wound cultures, start empiric antibiotics, and consider drainage if fluctuant."
+  "What is the first step in managing a Grade II perineal tear? — Assess for bleeding, clean wound, suture skin and muscle layers, provide analgesia.",
+  "How do you differentiate a Grade IIIa tear from a IIIb tear? — Check for external anal sphincter integrity; a IIIb tear involves both external and internal sphincters.",
+  "Why is early mobilization important after perineal repair? — Reduces risk of infection, promotes healing, and prevents constipation.",
+  "What is the contraindication for using episiotomy in low-resource settings? — Lack of sterile instruments or trained staff.",
+  "When should you refer a patient with a perineal tear to a specialist? — If tear is Grade IIIb, IV, or if there is significant bleeding or infection.",
+  "What is the recommended suture material for perineal repair? — Absorbable monofilament, 2-0 or 3-0.",
+  "How do you manage a perineal hematoma that is expanding? — Apply pressure, elevate the pelvis, consider surgical evacuation if not resolving.",
+  "What is the key component of postpartum perineal care? — Hygiene, pain control, and monitoring for infection.",
+  "Why should you avoid using non-sterile instruments for perineal repair? — Risk of introducing infection.",
+  "What is the typical duration of pain after a Grade I tear? — 1-2 days, resolves with analgesia."
+ ],
+ "mcqs": [
+  {
+   "q": "A woman presents with a third-degree perineal tear involving both external and internal anal sphincters. What is the correct classification?",
+   "o": [
+    "Grade I",
+    "Grade II",
+    "Grade IIIa",
+    "Grade IIIb",
+    "Grade IV"
+   ],
+   "a": 4,
+   "e": "Grade IIIb involves both external and internal anal sphincters. Grade I is superficial skin only. Grade II involves skin and perineal muscles without sphincter involvement. Grade IIIa involves only the external sphincter."
+  },
+  {
+   "q": "A primigravida at term develops a third-degree perineal tear during vaginal delivery. Which structure is most likely involved?",
+   "o": [
+    "External anal sphincter only",
+    "Internal anal sphincter only",
+    "Both external and internal anal sphincters",
+    "Levator ani muscle only",
+    "Urethral sphincter"
+   ],
+   "a": 2,
+   "e": "Grade IIIb tears involve both external and internal anal sphincters. Grade IIIa involves only the external sphincter. Isolated injury to one sphincter is less common in severe tears."
+  },
+  {
+   "q": "During examination of a repaired perineal tear, which finding suggests ongoing third-degree injury?",
+   "o": [
+    "Pain on sitting",
+    "Visible gap in skin closure",
+    "Loss of anal gas or liquid control",
+    "Swelling of labia majora",
+    "Bruising of perineum"
+   ],
+   "a": 2,
+   "e": "Loss of control of anal gas or liquid indicates sphincter dysfunction. Pain on sitting and bruising are common early findings. Visible gap suggests wound dehiscence but not necessarily sphincter involvement."
+  },
+  {
+   "q": "A postpartum woman reports perineal pain and difficulty controlling flatus. Which investigation is most appropriate to assess sphincter integrity?",
+   "o": [
+    "Plain abdominal X-ray",
+    "Digital rectal examination",
+    "MRI pelvis",
+    "Ultrasound abdomen",
+    "CT scan pelvis"
+   ],
+   "a": 1,
+   "e": "Digital rectal examination is the bedside assessment of sphincter tone and integrity. MRI pelvis provides detailed imaging but is not first-line. Plain X-ray, ultrasound and CT do not assess sphincter function directly."
+  },
+  {
+   "q": "A woman presents 6 weeks postpartum with perineal pain and a sensation of 'something coming down'. Examination shows a third-degree perineal tear that was inadequately repaired. What is the most likely complication?",
+   "o": [
+    "Stress urinary incontinence",
+    "Fecal incontinence",
+    "Vaginal vault prolapse",
+    "Uterine rupture",
+    "Ovarian cyst"
+   ],
+   "a": 1,
+   "e": "Inadequately repaired third-degree tears involving the anal sphincters are a major cause of postpartum fecal incontinence. Vaginal vault prolapse is associated with pelvic floor weakness but not specifically with untreated sphincter tears."
+  },
+  {
+   "q": "A 28-year-old woman presents with a third-degree perineal tear 2 hours after vaginal delivery in a low-resource setting. Which structure is most likely involved?",
+   "o": [
+    "External anal sphincter only",
+    "Internal anal sphincter only",
+    "Both external and internal anal sphincters",
+    "Levator ani muscle only",
+    "Urethral sphincter"
+   ],
+   "a": 3,
+   "e": "Grade IIIb tears involve both external and internal anal sphincters. Grade IIIa involves only the external sphincter. Options A and B describe incomplete Grade III injuries. The levator ani and urethral sphincter are not the primary structures in this classification."
+  },
+  {
+   "q": "A woman presents with a painful, indurated lump in the perineum 1 week after an episiotomy. What is the most likely diagnosis?",
+   "o": [
+    "Perineal abscess",
+    "Cellulitis",
+    "Hematoma",
+    "Suture granuloma",
+    "Fistula"
+   ],
+   "a": 0,
+   "e": "An abscess presents as a painful, fluctuant or indurated lump with possible fever. Cellulitis typically shows diffuse redness and warmth without a discrete lump. Hematoma usually presents acutely with swelling and bruising. Suture granuloma is a chronic inflammatory reaction to suture material."
+  },
+  {
+   "q": "A patient with chronic constipation presents with a bulge at the vaginal introitus. Which examination finding confirms a diagnosis related to perineal support defects?",
+   "o": [
+    "Bulge reducible with Valsalva, no cough stress incontinence",
+    "Bulge present at rest, no Valsalva change",
+    "Bulge present only during cough stress test",
+    "Bulge with associated urethral prolapse",
+    "Bulge with complete rectal prolapse"
+   ],
+   "a": 0,
+   "e": "A cystocele or rectocele presents as a bulge at the vaginal introitus that reduces on Valsalva. The key finding is reducibility. Options describing bulges at rest or only during cough stress test miss the typical Valsalva-reducing nature of these prolapses."
+  },
+  {
+   "q": "A 35-year-old woman presents with a sensation of 'something coming down' and a visible bulge at the vaginal opening. She reports needing to support the perineum to defecate. What is the most likely diagnosis?",
+   "o": [
+    "Uterine fibroids",
+    "Ovarian cyst",
+    "Cystocele",
+    "Endometriosis",
+    "Pelvic inflammatory disease"
+   ],
+   "a": 2,
+   "e": "The symptoms of pelvic pressure, visible bulge, and need to support the perineum/vagina to pass stool are classic for a cystocele (bladder prolapse) often associated with pelvic floor weakness from childbirth. Uterine fibroids typically cause bulk symptoms. Ovarian cysts cause adnexal masses."
+  },
+  {
+   "q": "A woman with a history of difficult forceps delivery presents with a persistent perineal wound that has not healed after 6 weeks. What is the most appropriate initial investigation?",
+   "o": [
+    "MRI pelvis",
+    "Ultrasound pelvis",
+    "Plain X-ray pelvis",
+    "Clinical examination under anesthesia",
+    "CT scan pelvis"
+   ],
+   "a": 3,
+   "e": "In a patient with a non-healing perineal wound, examination under anesthesia allows direct visualization of the wound, assessment for fistula formation, and evaluation of sphincter integrity. Imaging (US/MRI/CT) is not the first-line investigation for wound healing assessment and may miss small fistulae. Plain X-ray is irrelevant."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the three grades of obstetric perineal tear and the structures involved in each?",
+   "marks": 5,
+   "answer": "Grade I – superficial skin only; Grade II – skin and perineal muscles, sphincter intact; Grade III – external anal sphincter (IIIa) or both external and internal sphincter (IIIb) involved."
+  },
+  {
+   "q": "Describe the ‘turtle sign’ during shoulder dystocia and its clinical implication for perineal management.",
+   "marks": 5,
+   "answer": "The head retracts against the perineum while the anterior shoulder is locked behind the pubic symphysis, creating a bulge resembling a turtle’s head. It signals shoulder dystocia and the need for maneuvers that protect the perineum from excessive stretch."
+  },
+  {
+   "q": "List two key steps in the immediate assessment of a postpartum perineal tear in a low‑resource setting.",
+   "marks": 5,
+   "answer": "1. Visual inspection of vulva, perineal body and anal opening for skin disruption, muscle loss or sphincter loss. 2. Gentle digital rectal exam to assess sphincter integrity and bleeding."
+  },
+  {
+   "q": "What are the two most common complications of untreated third‑degree perineal tears?",
+   "marks": 5,
+   "answer": "Anal incontinence and chronic perineal pain, both affecting quality of life and requiring later surgical repair."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the comprehensive management of a third‑degree perineal tear in a low‑resource obstetric unit, from diagnosis to follow‑up.",
+   "marks": 20,
+   "answer": "**Diagnosis (5 marks)** Identify a deep perineal defect after delivery; inspect for muscle loss, perform a gentle rectal exam, and confirm external sphincter involvement. **Initial Management (5 marks)** Provide analgesia, clean the area with normal saline, and apply broad‑spectrum antibiotics if infection risk is high. Use sterile gloves and local anesthesia. **Surgical Repair (5 marks)** Approximate the torn edges of the vaginal mucosa with absorbable sutures (e.g., 3‑0 polyglactin). Re‑approximate the external anal sphincter in a horizontal mattress pattern, then close the perineal body. Ensure hemostasis. **Post‑operative Care (3 marks)** Advise sit‑z‑burp positioning, stool softeners, and perineal hygiene. Schedule a wound check at 7‑10 days. **Follow‑up and Complication Monitoring (2 marks)** Assess continence, pain and wound healing at 6 weeks; refer for physiotherapy or secondary repair if incontinence persists."
+  },
+  {
+   "q": "Discuss the anatomy, common injuries, clinical features, investigations and management of perineal lichen sclerosus in women, emphasizing relevance to low‑resource settings.",
+   "marks": 20,
+   "answer": "**Anatomy (3 marks)** Lichen sclerosus affects the vulvar skin, especially the labia minora, clitoral hood and perineal body, causing thinning and sclerosis. **Common Injuries (3 marks)** Chronic irritation leads to fissures, dyspareunia and, rarely, squamous cell carcinoma. **Clinical Features (4 marks)** White, porcelain‑like plaques; itching; burning; pain on contact; loss of elasticity; possible ulceration. **Investigations (3 marks)** Clinical diagnosis is primary; biopsy reserved for atypical lesions or suspicion of malignancy. In low‑resource settings, use visual exam and simple dermatoscopy if available. **Management (5 marks)** First‑line: high‑potency topical corticosteroid (e.g., clobetasol) applied nightly for 4 weeks, then taper. Educate on gentle cleansing, avoid irritants, and use emollients. Monitor for response and side effects. **Complications and Follow‑up (2 marks)** Risk of scarring, sexual dysfunction and carcinoma; schedule annual inspection, reinforce adherence to steroid regimen, and refer if lesions persist or change."
+  }
  ],
  "related": [
-  "Obstetric Anal Sphincter Injuries",
-  "Pelvic Floor Dysfunction",
-  "Perineal Hematoma",
-  "Rectovaginal Fistula",
-  "Urethral Trauma",
-  "Post‑partum Hemorrhage"
+  "Perineal tear classification",
+  "Episiotomy technique",
+  "Perineal hematoma management",
+  "Postpartum perineal care",
+  "Anal sphincter injury"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-02",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

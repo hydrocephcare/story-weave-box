@@ -1,168 +1,440 @@
 {
  "medical": true,
+ "clinicalScope": "Alcoholic Liver Disease in chronic alcohol users",
+ "title": "Alcoholic Liver Disease",
  "subject": "Pathology",
- "summary": "Alcoholic liver disease (ALD) encompasses a spectrum of liver injuries caused by chronic alcohol consumption, ranging from steatosis to cirrhosis. It is a major cause of liver-related morbidity and mortality worldwide. Early recognition and cessation of alcohol intake are crucial for prognosis.",
- "aka": [],
+ "summary": "Alcoholic Liver Disease (ALD) covers liver injury from chronic alcohol use, ranging from simple fat accumulation to cirrhosis. It is common in heavy drinkers and a leading cause of liver failure worldwide. Early alcohol cessation is the most effective intervention.",
+ "aka": [
+  "Alcohol-related liver disease"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Spectrum: steatosis, hepatitis, fibrosis, cirrhosis"
+  },
+  {
+   "a": "Key sign",
+   "b": "Asterixis in advanced cases"
+  },
+  {
+   "a": "Lab pattern",
+   "b": "AST:ALT ratio >2:1"
+  },
+  {
+   "a": "Mainstay tx",
+   "b": "Alcohol cessation"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Alcoholic liver disease refers to liver damage resulting from excessive and prolonged alcohol intake. Diagnosis relies on a history of significant alcohol consumption combined with clinical, biochemical, and often histological evidence of liver injury, in the absence of other clear causes.",
+   "h": "Definition and classification",
+   "p": "Alcoholic Liver Disease (ALD) is a spectrum of liver injury from chronic alcohol use, progressing from steatosis to fibrosis and cirrhosis. It is the most common cause of chronic liver disease in heavy drinkers globally.",
    "b": [
-    "Steatosis (fatty liver) is the earliest and most common manifestation, often asymptomatic.",
-    "Alcoholic hepatitis is an acute inflammatory condition, potentially life-threatening.",
-    "Cirrhosis is the end-stage fibrotic process, leading to liver failure and portal hypertension."
+    "Steatosis (fatty change) is the earliest and most common manifestation, often asymptomatic",
+    "Alcoholic hepatitis presents with jaundice, tender hepatomegaly, and fever",
+    "Fibrosis and cirrhosis develop after years of sustained alcohol intake",
+    "Cirrhosis may present with ascites, encephalopathy, and variceal bleeding",
+    "NASH is a distinct entity but alcohol can co-exist or mimic it",
+    "Histology shows steatosis, Mallory-Denk bodies, and inflammation"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The severity of alcoholic liver disease is assessed based on clinical presentation, laboratory findings, and histological changes. For alcoholic hepatitis, prognostic scores like Maddrey Discriminant Function (MDF) or MELD (Model for End-Stage Liver Disease) are used to guide management.",
+   "h": "Epidemiology",
+   "p": "ALD prevalence rises with per capita alcohol consumption; it is a leading cause of liver-related morbidity in regions with high drinking rates. In East Africa, increasing urbanization and changing drinking patterns are raising rates, though under-reporting is common.",
    "b": [
-    "Steatosis is reversible with abstinence.",
-    "Alcoholic hepatitis can range from mild to severe, with high mortality in severe cases.",
-    "Cirrhosis severity is classified by Child-Pugh score (A, B, C) or MELD score, indicating prognosis and transplant urgency."
+    "Peak incidence in 4th-6th decades of life, male predominance",
+    "Urban areas in Kenya show rising prevalence with lifestyle changes",
+    "Rural populations have lower rates but harmful use patterns exist",
+    "Mortality is high where advanced care is unavailable",
+    "Schistosomiasis and hepatitis B/C co-exist, complicating the picture"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause of alcoholic liver disease is chronic, excessive alcohol consumption. The amount and duration of alcohol intake necessary to cause disease vary widely among individuals due to genetic and environmental factors.",
+   "h": "Aetiology and risk factors",
+   "p": "The primary risk factor is chronic, heavy alcohol consumption. Genetic, nutritional, and metabolic factors modify individual susceptibility. The threshold for risk varies by drinking pattern and duration.",
    "b": [
-    "Daily alcohol intake is more hepatotoxic than intermittent heavy drinking.",
-    "Women are generally more susceptible to ALD at lower alcohol consumption levels than men.",
-    "Genetic polymorphisms affecting alcohol metabolism can influence susceptibility.",
-    "Co-existing liver diseases, such as chronic viral hepatitis (B or C), can accelerate ALD progression."
+    "Obesity and malnutrition (especially protein deficiency) accelerate injury",
+    "Genetic variants (e.g., ALDH2, PNPLA3) increase susceptibility",
+    "Hepatitis B/C co-infection accelerates fibrosis progression",
+    "Iron overload may worsen histological damage",
+    "Smoking synergistically increases cancer risk"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The clinical presentation of ALD varies depending on the stage and severity of the disease. Early stages like steatosis are often asymptomatic, while advanced disease presents with signs of liver dysfunction and portal hypertension.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Alcohol metabolism generates toxic intermediates that injure hepatocytes, promote inflammation, and drive fibrosis. Each step links to specific clinical signs and lab abnormalities seen at the bedside.",
    "b": [
-    "Fatigue, weakness, and non-specific abdominal discomfort are common early symptoms.",
-    "Jaundice, fever, right upper quadrant pain, and tender hepatomegaly suggest alcoholic hepatitis.",
-    "Ascites, peripheral edema, encephalopathy, variceal bleeding, and muscle wasting indicate cirrhosis.",
-    "Spider angiomata, palmar erythema, and gynecomastia are signs of chronic liver disease."
+    "Alcohol is metabolized by CYP2E1, producing reactive oxygen species",
+    "Acetaldehyde adducts trigger hepatocyte apoptosis and inflammation",
+    "Steatosis results from impaired fatty acid oxidation and VLDL export",
+    "Hepatocyte death releases enzymes, raising AST and ALT levels",
+    "Fibrosis stems from activated hepatic stellate cells and collagen deposition",
+    "Cirrhosis presents with portal hypertension: ascites, splenomegaly, and varices"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm liver injury, assess its severity, rule out other causes, and identify complications. A thorough history of alcohol intake is paramount.",
+   "h": "Pathology and organ changes",
+   "p": "Alcoholic Liver Disease (ALD) results from chronic alcohol toxicity, progressing from fatty change to inflammation and fibrosis. It primarily affects the liver, with systemic malnutrition common.",
+   "b": [
+    "Grossly, steatosis appears as enlarged yellow liver with diffuse fat",
+    "Microscopically, macrovesicular fatty change distorts hepatocyte nuclei",
+    "Alcoholic hepatitis shows ballooning degeneration and Mallory bodies",
+    "Fibrosis bridges portal areas and progresses to bridging cirrhosis",
+    "Cirrhosis presents nodular surface and disrupted lobular architecture",
+    "Pancreas may show fatty infiltration and interstitial fibrosis"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients often present asymptomatically in early stages; decompensation reveals classic stigmata of chronic liver disease.",
+   "b": [
+    "Right upper quadrant fullness or discomfort from hepatomegaly",
+    "Jaundice from conjugated and unconjugated hyperbilirubinemia",
+    "Spider angiomata on chest, neck, and upper extremities",
+    "Palmar erythema and finger clubbing in advanced disease",
+    "Gynecomastia and testicular atrophy from hypogonadism",
+    "Ascites with shifting dullness due to portal hypertension"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed alcohol history is essential; examination looks for chronic liver disease stigmata and malnutrition.",
+   "b": [
+    "Ask quantity, duration, and pattern of daily alcohol intake",
+    "Screen for concomitant viral hepatitis B or C serology",
+    "Examine for Dupuytren contracture of palmar fascia",
+    "Look for peripheral neuropathy from thiamine deficiency",
+    "Check for signs of chronic infection or TB comorbidity",
+    "Assess nutritional status and look for muscle wasting"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory findings support diagnosis and assess severity; interpretation must consider chronic liver disease baselines.",
+   "b": [
+    "AST:ALT ratio >2 suggests alcoholic etiology",
+    "AST >50 IU/L and ALT <50 IU/L supports ALD pattern",
+    "GGT elevated in >70% of chronic drinkers",
+    "MCV increased due to ethanol effect on red cell metabolism",
+    "Bilirubin elevated in hepatic dysfunction",
+    "INR prolonged indicates synthetic dysfunction"
+   ],
    "t": [
     {
-     "a": "Liver function tests (AST, ALT, GGT, ALP, bilirubin)",
-     "b": "To assess liver injury and function. Elevated AST and ALT indicate hepatocellular damage; AST:ALT ratio >2:1 with raised GGT strongly suggests ALD. Elevated bilirubin indicates impaired excretory function. ALP may be elevated in cholestasis."
+     "a": "AST:ALT ratio",
+     "b": "Question: Alcoholic vs other liver disease? Ratio >2 favours ALD; result interpretation: AST higher than ALT"
     },
     {
-     "a": "Full blood count (FBC)",
-     "b": "To check for anemia (due to GI bleeding or folate deficiency), thrombocytopenia (due to hypersplenism or bone marrow suppression), and leukocytosis (in alcoholic hepatitis)."
+     "a": "GGT",
+     "b": "Question: Alcohol effect? Elevated in >70% chronic drinkers; result: supports ALD if high"
     },
     {
-     "a": "Coagulation profile (PT/INR)",
-     "b": "To assess liver synthetic function. Prolonged PT/INR indicates impaired synthesis of clotting factors, a marker of severe liver dysfunction."
+     "a": "MCV",
+     "b": "Question: Ethanol effect on red cells? Increased in alcohol use; result: macrocytosis present"
     },
     {
-     "a": "Serum albumin",
-     "b": "To assess liver synthetic function. Low albumin indicates chronic liver disease or malnutrition."
+     "a": "INR",
+     "b": "Question: Liver synthetic function? Prolonged in decompensation; result: indicates severity"
     },
     {
-     "a": "Abdominal ultrasound",
-     "b": "To visualize liver size, texture, and detect steatosis, ascites, splenomegaly, and rule out biliary obstruction. In low-resource settings, it's a crucial first-line imaging tool."
-    },
-    {
-     "a": "Liver biopsy",
-     "b": "To confirm diagnosis, assess severity, and rule out other liver diseases, especially when diagnosis is uncertain. Morphologic changes include steatosis, ballooning degeneration, Mallory bodies, neutrophilic infiltration, and fibrosis."
+     "a": "Bilirubin",
+     "b": "Question: Hepatocellular damage? Elevated in jaundice; result: correlates with ALD severity"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Patients with ALD can rapidly decompensate, requiring urgent medical attention. Recognizing these red flags is critical for timely intervention and improving outcomes.",
+   "h": "Differential diagnosis",
+   "p": "Alcoholic liver disease must be distinguished from other chronic liver conditions prevalent in East Africa. Viral hepatitis B and C cause similar chronic injury, while schistosomiasis and sickle-cell hepatopathy are important tropical aetiologies. Non-alcoholic steatohepatitis (NASH) presents with steatosis but without a history of significant alcohol use.",
    "b": [
-    "Acute worsening of jaundice, ascites, or encephalopathy.",
-    "Gastrointestinal bleeding, often from esophageal varices.",
-    "Signs of infection, such as fever, chills, or altered mental status, especially spontaneous bacterial peritonitis.",
-    "Renal dysfunction (hepatorenal syndrome).",
-    "Severe malnutrition and electrolyte imbalances."
+    "Steatosis must be distinguished from NASH, which lacks significant alcohol history",
+    "Viral hepatitis B/C mimics chronic alcoholic liver injury pattern",
+    "Schistosomiasis and sickle-cell hepatopathy are key tropical differentials",
+    "Autoimmune hepatitis can present with chronic hepatitis features",
+    "Wilson disease must be excluded in young patients with liver disease",
+    "Hemochromatosis presents with iron overload and arthropathy"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of ALD focuses on complete alcohol abstinence, nutritional support, and specific treatments for complications. There is no cure for ALD other than liver transplantation for end-stage disease.",
+   "h": "Severity and staging",
+   "p": "The disease spectrum ranges from simple steatosis to fibrosis, cirrhosis, and decompensated liver function. Alcoholic hepatitis represents an acute inflammatory episode on a background of chronic injury. Scoring systems help quantify severity and guide prognosis.",
    "b": [
-    "Complete and sustained alcohol abstinence is the cornerstone of treatment and improves prognosis at all stages.",
-    "Nutritional support, including high-protein, high-calorie diet, and vitamin supplementation (especially thiamine and folate), is vital.",
-    "Corticosteroids (e.g., prednisolone) may be used in severe alcoholic hepatitis (MDF ≥32) to reduce inflammation, but contraindications must be carefully assessed.",
-    "Pentoxifylline is an alternative to corticosteroids in severe alcoholic hepatitis, particularly if corticosteroids are contraindicated, by inhibiting TNF-alpha.",
-    "Management of complications: diuretics for ascites, lactulose/rifaximin for encephalopathy, endoscopic variceal ligation for varices."
+    "Steatosis is earliest stage, often asymptomatic and reversible",
+    "Alcoholic hepatitis features acute inflammation with jaundice",
+    "Mild fibrosis may progress to cirrhosis over decades",
+    "Child-Pugh score quantifies cirrhosis severity and prognosis",
+    "MELD score prioritises patients for liver transplantation",
+    "Alcoholic hepatitis severity assessed using Glasgow score"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long-term follow-up is essential to monitor for disease progression, manage complications, and support continued abstinence. Prevention focuses on public health initiatives and individual counseling.",
+   "h": "Management, step by step",
+   "p": "The cornerstone of all alcoholic liver disease management is complete alcohol cessation. Nutritional support addresses common deficiencies. Specific interventions target complications and severe inflammation, with rehabilitation integral to long-term success.",
    "b": [
-    "Regular monitoring of liver function tests, imaging, and clinical status.",
-    "Screening for hepatocellular carcinoma in cirrhotic patients (ultrasound every 6 months).",
-    "Support groups and psychological counseling are crucial for maintaining abstinence.",
-    "Vaccination against hepatitis A and B, and influenza/pneumococcal vaccines, are recommended."
+    "Complete alcohol cessation is essential for all disease stages",
+    "Thiamine supplementation prevents Wernicke encephalopathy",
+    "Corticosteroids reserved for severe alcoholic hepatitis",
+    "Pentoxifylline may reduce mortality in severe cases",
+    "Manage complications: ascites, encephalopathy, varices",
+    "Rehabilitation and psychosocial support are integral parts of care"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "ALD can mimic or coexist with other liver diseases, making differentiation challenging. A thorough history and specific investigations are key.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management of alcoholic liver disease focuses on addressing acute inflammation, nutritional deficiencies, and complication support. No drugs reverse established cirrhosis, but agents exist to reduce severity of alcoholic hepatitis and support recovery.",
    "b": [
-    "Non-alcoholic fatty liver disease (NAFLD) and non-alcoholic steatohepatitis (NASH), which share similar histological features but lack significant alcohol intake.",
-    "Viral hepatitis (Hepatitis B and C), which can also cause chronic liver inflammation and cirrhosis.",
-    "Drug-induced liver injury, especially from hepatotoxic medications or herbal remedies.",
-    "Autoimmune hepatitis, which can present with acute hepatitis-like symptoms."
+    "Thiamine: water-soluble vitamin, prevents neuropathy",
+    "Corticosteroids: reduce inflammation in severe hepatitis",
+    "Pentoxifylline: TNF-alpha inhibitor, moderate effect",
+    "N-acetylcysteine: antioxidant, used in acute liver failure",
+    "Lactulose: reduces ammonia, treats encephalopathy",
+    "Beta-blockers: prevent variceal bleeding in cirrhosis"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting laboratory and imaging results in ALD requires clinical context, as some findings can be atypical or influenced by other factors.",
+   "h": "Complications and red flags",
+   "p": "Alcoholic liver disease ranges from fatty liver to cirrhosis; decompensation carries high mortality without abstinence. Recognise acute-on-chronic liver failure and variceal bleeding as immediate threats.",
    "b": [
-    "AST and ALT levels may not reflect the extent of liver damage; in severe alcoholic hepatitis, they can be only moderately elevated despite significant injury.",
-    "A 'normal' liver ultrasound does not rule out early steatosis or fibrosis.",
-    "Coagulation parameters can be affected by vitamin K deficiency or disseminated intravascular coagulation, not solely liver synthetic function.",
-    "Absence of typical stigmata of chronic liver disease does not exclude cirrhosis, especially in compensated stages."
+    "Ascites from portal hypertension causes abdominal swelling and shifting dullness",
+    "Varices are enlarged veins that may rupture, causing life‑threatening upper GI bleed",
+    "Hepatic encephalopathy presents as confusion, asterixis, or coma in setting of liver failure",
+    "Jaundice indicates significant hepatocellular dysfunction and poor prognosis",
+    "Coagulopathy with INR >1.5 reflects synthetic dysfunction and bleeding risk",
+    "Hypoglycaemia signals severe liver reserve depletion and metabolic failure"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, breastfeeding, and the neonate require alcohol avoidance; older adults and those with comorbid kidney or liver disease face heightened toxicity. HIV co‑infection accelerates liver damage and complicates management.",
+   "b": [
+    "Pregnant women must abstain completely; alcohol crosses placenta harming fetus",
+    "Breastfeeding mothers should avoid alcohol; infant exposure via milk is unsafe",
+    "Newborns exposed in utero may have growth restriction and developmental delay",
+    "Children of alcoholic parents have increased risk of later alcohol misuse",
+    "Older people have reduced alcohol metabolism; lower tolerance and higher fall risk",
+    "HIV‑positive patients on antiretrovirals need careful drug‑interaction screening"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention targets alcohol misuse; secondary prevention detects early fibrosis; tertiary prevention prevents decompensation. Vaccination and regular monitoring improve outcomes in at‑risk individuals.",
+   "b": [
+    "Primary: population‑level alcohol policies, brief counselling, and education",
+    "Secondary: ultrasound elastography or FibroScan to stage fibrosis annually",
+    "Tertiary: abstinence is the only disease‑modifying intervention; support groups aid sustained cessation",
+    "Vaccinate against hepatitis A and B to prevent super‑infection in cirrhotic livers",
+    "Screening: baseline liver tests, INR, and albumin at diagnosis; repeat every 6–12 months",
+    "Prognosis: Child‑Pugh C or MELD >20 predicts high short‑term mortality without transplant"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden yellowing of skin or eyes (jaundice)",
-  "Swelling in the abdomen or legs (ascites, edema)",
-  "Confusion, disorientation, or drowsiness (encephalopathy)",
-  "Vomiting blood or passing black, tarry stools (GI bleeding)",
-  "Fever with abdominal pain or tenderness"
+  "Confusion or altered consciousness",
+  "Severe abdominal pain or tenderness",
+  "Vomiting blood or passing black tarry stools",
+  "Yellowing of skin or eyes rapidly worsening",
+  "Swelling of abdomen rapidly increasing"
  ],
  "faq": [
   {
    "q": "Can alcoholic liver disease be reversed?",
-   "a": "Yes, early stages like fatty liver (steatosis) are fully reversible with complete alcohol abstinence. Alcoholic hepatitis can also improve, but cirrhosis is generally irreversible, though abstinence can halt progression."
+   "a": "Early stages like fatty liver often improve with alcohol cessation; advanced cirrhosis has limited reversal."
   },
   {
-   "q": "What is the significance of an AST:ALT ratio greater than 2:1?",
-   "a": "An AST:ALT ratio above 2:1, especially with an elevated GGT, is highly suggestive of alcoholic liver disease. This pattern is due to mitochondrial damage by alcohol, releasing more mitochondrial AST, and pyridoxal phosphate deficiency, which reduces ALT synthesis."
+   "q": "Is liver pain typical in alcoholic liver disease?",
+   "a": "Discomfort or fullness in the right upper abdomen is common; sharp pain suggests complication like bleeding or infection."
   },
   {
-   "q": "Why is nutrition so important in ALD?",
-   "a": "Patients with ALD are often malnourished due to poor dietary intake, malabsorption, and altered metabolism. Nutritional support is crucial for liver regeneration, immune function, and overall prognosis, especially in alcoholic hepatitis."
+   "q": "Do all heavy drinkers develop liver disease?",
+   "a": "Not all; genetics, nutrition, and other factors influence individual risk."
   }
  ],
  "exam": [
-  "A 45-year-old male presents with jaundice, fever, and abdominal pain after a binge drinking episode. Outline your initial diagnostic approach and explain the typical biochemical findings you would expect in alcoholic hepatitis.",
-  "Discuss the role of complete alcohol abstinence in the management of alcoholic liver disease, explaining its impact across different stages of the disease.",
-  "Describe the morphological changes seen in the liver in alcoholic liver disease, from steatosis to cirrhosis, and relate these to the clinical manifestations."
+  "What is the typical AST to ALT ratio in alcoholic liver disease and why does it matter? — AST is characteristically greater than ALT; ratio >2 supports the diagnosis but is not pathognomonic, distinguishing it from viral hepatitis where ALT usually predominates",
+  "How does a patient with alcoholic hepatitis typically present and what immediate actions are needed? — Presents with jaundice, fever, right upper quadrant tenderness, and possible encephalopathy; immediate actions include alcohol cessation, nutritional support, and assessing severity using MDD score to guide steroid consideration",
+  "What distinguishes alcoholic cirrhosis from other causes of cirrhosis in examination findings? — History of chronic alcohol use; may have palmar erythema, spider angiomas, and enlarged firm liver; ascites may be present, but jaundice and encephalopathy vary with compensation",
+  "Why is abstinence the cornerstone of treatment and what are the risks of abrupt withdrawal? — Abstinence is essential for survival and liver recovery; abrupt withdrawal in dependent patients risks delirium tremens requiring medical supervision",
+  "What laboratory findings support a diagnosis of alcoholic hepatitis and how is severity assessed? — AST and ALT typically elevated with AST>ALT; bilirubin elevated; severity assessed using MDD score (age, bilirubin, INR) guiding steroid eligibility",
+  "How does alcoholic liver disease progress from steatosis to cirrhosis and what reversible changes occur? — Starts with steatosis (fatty liver), can progress to alcoholic hepatitis with inflammation, then fibrosis and cirrhosis; early steatosis and some fibrosis are reversible with sustained abstinence",
+  "What dietary and nutritional interventions are key in managing alcoholic liver disease? — Correct malnutrition with high-protein, high-carbohydrate diet; thiamine supplementation mandatory before glucose to prevent Wernicke's; alcohol cessation enables nutritional recovery",
+  "Which signs on examination suggest decompensated alcoholic liver disease and warrant urgent review? — Jaundice, ascites with shifting dullness (fluid level changes with position), encephalopathy (confusion, asterixis), and spider angiomas indicate decompensation",
+  "What is the role of steroids in severe alcoholic hepatitis and under what conditions are they contraindicated? — Steroids (e.g., prednisolone) may improve survival in severe cases (MDD score >32) but are contraindicated with active infection, gastrointestinal bleeding, or renal failure",
+  "How can you differentiate alcoholic liver disease from viral hepatitis based on history and labs? — History of significant alcohol use; AST>ALT ratio >2; viral markers negative; may coexist but alcohol history is key distinguishing feature",
+  "What follow-up and monitoring is required after initial treatment of alcoholic hepatitis? — Regular liver function tests, alcohol dependence support, screening for complications like varices and HCC, and repeat assessment of alcohol intake and nutritional status"
  ],
- "related": [
-  "Cirrhosis",
-  "Portal Hypertension",
-  "Alcohol Withdrawal Syndrome",
-  "Non-alcoholic Fatty Liver Disease (NAFLD)",
-  "Hepatitis B",
-  "Hepatitis C",
-  "Hepatorenal Syndrome",
-  "Spontaneous Bacterial Peritonitis"
+ "mcqs": [
+  {
+   "q": "A 45-year-old man presents with jaundice and ascites. He admits to heavy daily alcohol use. Labs show AST 120 U/L, ALT 40 U/L. Which finding best supports alcoholic liver disease?",
+   "o": [
+    "ALT greater than AST",
+    "AST:ALT ratio > 2:1",
+    "ALT > 500 U/L",
+    "AST normal with elevated ALT",
+    "AST:ALT ratio < 1:1"
+   ],
+   "a": 1,
+   "e": "Alcoholic liver disease characteristically shows AST greater than ALT, often with AST:ALT ratio > 1:1, though not pathognomonic. ALT > AST argues against alcoholic etiology."
+  },
+  {
+   "q": "A patient with known alcoholic cirrhosis presents with confusion. Which finding confirms hepatic encephalopathy?",
+   "o": [
+    "Kernig's sign positive",
+    "Flapping tremor of extended hands",
+    "Positive Babinski sign",
+    "Rigidity of neck muscles",
+    "Loss of ankle jerks"
+   ],
+   "a": 1,
+   "e": "Flapping tremor (asterixis) is the classic sign of hepatic encephalopathy. Other signs may be present but asterixis is the key bedside finding."
+  },
+  {
+   "q": "Which investigation is most useful to assess fibrosis stage in alcoholic liver disease?",
+   "o": [
+    "Serum albumin level",
+    "Transient elastography (FibroScan)",
+    "Abdominal X-ray",
+    "Serfered bilirubin",
+    "Peripheral blood smear"
+   ],
+   "a": 1,
+   "e": "Transient elastography non-invasively measures liver stiffness to assess fibrosis/cirrhosis. Serum albumin reflects synthetic function but not fibrosis stage."
+  },
+  {
+   "q": "A patient with alcoholic hepatitis has which typical bilirubin level?",
+   "o": [
+    "< 2 mg/dL",
+    "2-3 mg/dL",
+    "> 5 mg/dL",
+    "10-15 mg/dL",
+    "> 20 mg/dL"
+   ],
+   "a": 2,
+   "e": "Alcoholic hepatitis typically presents with moderate jaundice, often bilirubin > 5 mg/dL. However, the discriminant function uses bilirubin > 5 mg/dL as a severity cutoff."
+  },
+  {
+   "q": "Which nutritional deficiency is most commonly associated with alcoholic liver disease?",
+   "o": [
+    "Vitamin C",
+    "Vitamin B12",
+    "Thiamine (B1)",
+    "Vitamin K",
+    "Folate"
+   ],
+   "a": 2,
+   "e": "Thiamine deficiency is prevalent in alcohol use disorder and can precipitate Wernicke's encephalopathy. Supplementation is mandatory before glucose administration."
+  },
+  {
+   "q": "A patient with decompensated alcoholic cirrhosis has which expected finding?",
+   "o": [
+    "Platelet count 300 x10⁹/L",
+    "INR 0.8",
+    "Serum albumin 45 g/L",
+    "Ascites present",
+    "Hepatic encephalopathy absent"
+   ],
+   "a": 3,
+   "e": "Ascites is a key feature of decompensated cirrhosis due to portal hypertension and hypoalbuminemia. The other options are inconsistent with decompensation."
+  },
+  {
+   "q": "A 45‑year‑old man with chronic alcohol use presents with jaundice, ascites and a history of recent upper‑GI bleeding. Which investigation is most useful to assess the severity of his liver disease?",
+   "o": [
+    "Liver biopsy",
+    "Ultrasound with Doppler",
+    "Child‑Pugh score",
+    "Serum albumin",
+    "Platelet count"
+   ],
+   "a": 2,
+   "e": "The Child‑Pugh score incorporates bilirubin, albumin, INR, ascites and encephalopathy, and is the standard tool for grading severity in alcoholic cirrhosis. The other options provide limited or indirect information."
+  },
+  {
+   "q": "In a patient with alcoholic hepatitis and a serum AST of 250 U/L and ALT of 120 U/L, which statement is true?",
+   "o": [
+    "AST/ALT ratio is <1",
+    "AST/ALT ratio is >2",
+    "AST is always higher than ALT in all liver diseases",
+    "ALT is the best marker of alcohol damage",
+    "AST is normal"
+   ],
+   "a": 1,
+   "e": "In alcoholic hepatitis the AST is usually more than twice the ALT (AST/ALT >2). The other statements are incorrect or too general."
+  },
+  {
+   "q": "A 32‑year‑old woman with HIV on antiretroviral therapy develops ascites. Which antiretroviral class is most likely to contribute to hepatic steatosis?",
+   "o": [
+    "Nucleoside reverse transcriptase inhibitors",
+    "Non‑nucleoside reverse transcriptase inhibitors",
+    "Protease inhibitors",
+    "Integrase inhibitors",
+    "Entry inhibitors"
+   ],
+   "a": 2,
+   "e": "Protease inhibitors are associated with hepatic steatosis and dyslipidaemia. The other classes have a lower risk of fatty liver."
+  },
+  {
+   "q": "Which of the following is the first‑line pharmacologic therapy for alcohol withdrawal in a patient with severe delirium tremens?",
+   "o": [
+    "Benzodiazepines",
+    "Antipsychotics",
+    "Opioids",
+    "Beta‑blockers",
+    "Anticholinergics"
+   ],
+   "a": 0,
+   "e": "Benzodiazepines are the standard treatment for alcohol withdrawal and delirium tremens. Antipsychotics and other agents are not first‑line."
+  },
+  {
+   "q": "Which of the following is a major risk factor for developing hepatocellular carcinoma in patients with alcoholic liver disease?",
+   "o": [
+    "Age >50 years",
+    "BMI <18.5",
+    "Regular exercise",
+    "Low alcohol intake",
+    "Absence of viral hepatitis"
+   ],
+   "a": 0,
+   "e": "Advanced age (>50) is a recognised risk factor for hepatocellular carcinoma in alcoholic liver disease. The other options are protective or irrelevant."
+  }
  ],
+ "saqs": [
+  {
+   "q": "Describe the characteristic liver enzyme pattern in alcoholic liver disease.",
+   "marks": 5,
+   "answer": "AST is typically higher than ALT, often with an AST:ALT ratio greater than 2:1. Gamma-glutamyl transferase (GGT) is usually elevated. Alkaline phosphatase may be normal or mildly elevated."
+  },
+  {
+   "q": "List three clinical features that distinguish alcoholic hepatitis from simple steatosis.",
+   "marks": 5,
+   "answer": "Fever, jaundice, and tender hepatomegaly are common in alcoholic hepatitis but absent in isolated steatosis. Ascites and encephalopathy suggest progression to severe disease."
+  },
+  {
+   "q": "Identify the key investigation to assess fibrosis or cirrhosis in a patient with suspected alcoholic liver disease.",
+   "marks": 5,
+   "answer": "Transient elastography (FibroScan) or liver biopsy are used to stage fibrosis. Blood-based fibrosis scores (e.g., FIB-4) can also guide assessment in resource-limited settings."
+  },
+  {
+   "q": "Describe the management of a patient presenting with alcoholic hepatitis and encephalopathy.",
+   "marks": 5,
+   "answer": "Immediate cessation of alcohol is mandatory. Corticosteroids may be used in severe cases without active infection. Lactulose is given to manage encephalopathy. Nutritional support with thiamine is essential."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Alcoholic Liver Disease: Causes, Mechanism, Features, Investigations, Management and Complications.",
+   "marks": 20,
+   "answer": "**Definition and Epidemiology** Alcoholic liver disease (ALD) results from chronic excessive alcohol consumption. It spectrum ranges from steatosis to cirrhosis. It is prevalent in low-resource settings where harmful use is common. Complete abstinence is the cornerstone of therapy. **Mechanism** Alcohol is metabolised in hepatocytes, generating toxic metabolites and reactive oxygen species. This causes mitochondrial dysfunction, oxidative stress, and inflammation. Nutritional deficiencies, particularly thiamine, worsen cellular damage. **Clinical Features** Early disease is often asymptomatic. Steatosis may cause right upper quadrant discomfort. Alcoholic hepatitis presents with fever, jaundice, tender hepatomegaly, and potentially ascites or encephalopathy. Cirrhosis features include spider naevi, palmar erythema, and signs of portal hypertension. **Investigations** Liver function tests typically show AST > ALT, with GGT elevation. Alkaline phosphatase may be normal. Abdominal ultrasound assesses liver size and ascites. Transient elastography stages fibrosis. Coagulation screen (INR) and albumin gauge synthetic function. **Management** The primary intervention is alcohol cessation. Corticosteroids or pentoxifylline may be used in severe alcoholic hepatitis if infection is excluded. Thiamine and multivitamins correct nutritional deficits. Supportive care manages complications. **Complications** Progressive fibrosis leads to cirrhosis. Decompensated cirrhosis causes variceal bleeding, ascites, hepatic encephalopathy, and renal failure (hepatorenal syndrome). Hepatocellular carcinoma risk is increased in cirrhotic patients."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

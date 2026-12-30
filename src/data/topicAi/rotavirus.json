@@ -1,144 +1,392 @@
 {
  "medical": true,
- "title": "Rotavirus Gastroenteritis",
- "subject": "Paediatrics",
- "summary": "Rotavirus is the leading viral cause of acute diarrhoea in children under five, especially in low‑resource settings. Clinical focus is on recognising dehydration, ruling out bacterial mimics, and providing supportive care while avoiding unnecessary antibiotics.",
+ "clinicalScope": "Rotavirus acute viral gastroenteritis in children under five in low-resource settings",
+ "title": "Essential Paediatrics",
+ "subject": "Microbiology & immunology",
+ "summary": "Plain language: A common stomach bug in babies and toddlers that causes severe watery diarrhoea and vomiting. Technical: A non-enveloped, double-stranded RNA virus that destroys intestinal villi, leading to malabsorption and dehydration, predominantly affecting children 6-24 months in East Africa.",
  "aka": [
-  "Rotavirus",
-  "Rotavirus enteritis"
+  "infantile gastroenteritis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Double-stranded RNA virus, genus Rotavirus"
+  },
+  {
+   "a": "Spread",
+   "b": "Fecal-oral route via contaminated hands, surfaces, and fomites"
+  },
+  {
+   "a": "Key test",
+   "b": "Stool PCR or antigen detection; rotavirus antigen positive"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral rehydration solution; IV fluids if dehydrated"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Rotavirus is a double‑stranded RNA virus of the Reoviridae family. It infects enterocytes, causing villous blunting and secretory diarrhoea. In East Africa, outbreaks are common in the dry season and among children who have not completed the full vaccine series.",
+   "h": "Classification and overview",
+   "p": "Rotavirus is the leading cause of severe acute watery diarrhoea in children under five years, peaking between 6 and 24 months. It spreads rapidly in households and healthcare settings, with almost all children infected by age 5, though reinfections occur.",
    "b": [
-    "Highly contagious; 10–1000 virions can cause infection",
-    "Peak incidence 6–24 months",
-    "Vaccination reduces severity but does not eliminate infection"
+    "Classification: Species A causes >90% of human disease",
+    "Seasonal peaks occur in dry seasons in tropical regions",
+    "Infection induces partial immunity; repeat infections are usually milder",
+    "Case definition: acute watery diarrhoea with vomiting in children 6-24 months",
+    "Differential: distinguish from bacterial dysentery and cholera",
+    "Severity: defined by degree of dehydration (some dehydration, severe dehydration)"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The virus has a triple‑layered capsid and a segmented genome. It is resistant to drying and survives on surfaces for days. The VP4 and VP7 proteins are the main antigens targeted by vaccines."
-  },
-  {
-   "h": "Transmission and life cycle",
-   "p": "Fecal‑oral route dominates; contaminated hands, food, water, and fomites spread the virus. The virus enters the small intestine, replicates in enterocytes, and is shed in stool for up to 10 days.",
+   "h": "Morphology and structure",
+   "p": "The virion is non-enveloped, icosahedral, and approximately 70 nanometers in diameter. It possesses a triple-layered protein capsid that protects the segmented double-stranded RNA genome from environmental degradation.",
    "b": [
-    "Hand hygiene critical",
-    "Water purification reduces spread"
+    "Capsid composed of VP6, VP7, and VP4 structural proteins",
+    "VP7 determines G-serotype and VP4 determines P-serotype",
+    "Non-enveloped structure enables environmental survival for weeks",
+    "Genome consists of 11 segments encoding 6 structural and 6 non-structural proteins",
+    "Stability at room temperature facilitates fomite transmission",
+    "Resistant to many common disinfectants; 2% sodium hypochlorite required"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Acute gastroenteritis characterised by watery diarrhoea, vomiting, fever, and abdominal pain. Dehydration is the main threat. Severe cases may progress to hypovolaemic shock.",
+   "h": "Virulence factors",
+   "p": "Rotavirus causes disease by attaching to and destroying mature enterocytes at the villus tip, particularly in the jejunum and ileum. The NSP4 protein acts as an enterotoxin, inducing fluid secretion and inflammation.",
    "b": [
-    "Dehydration score: WHO 1–4"
+    "VP7 and VP4 mediate attachment to intestinal cell receptors",
+    "NSP4 enterotoxin triggers calcium signaling and fluid secretion",
+    "Villus blunting and crypt hyperplasia observed on histology",
+    "Decreased brush border enzymes cause secondary disaccharidase deficiency",
+    "Inflammation results in increased intestinal permeability",
+    "Host immune response contributes to tissue damage"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical diagnosis is based on history of acute diarrhoea and vomiting in a child <5 years. Laboratory confirmation is optional but useful in outbreaks.",
+   "h": "Transmission and epidemiology",
+   "p": "Transmission occurs via the fecal-oral route through contaminated hands, food, water, and fomites. The virus is highly contagious, and infection can occur with as few as 10-100 viral particles. Peak incidence is in children 6-24 months in low-resource settings.",
    "b": [
-    "Microscopy of stool for ova/parasites"
-   ],
-   "t": [
-    {
-     "a": "Stool ELISA for Rotavirus antigen",
-     "b": "Positive confirms viral etiology; negative does not rule out if clinical picture fits"
-    },
-    {
-     "a": "Rapid antigen test",
-     "b": "Same as ELISA but quicker; useful when ELISA unavailable"
-    },
-    {
-     "a": "Microscopy for bacterial pathogens",
-     "b": "Rule out bacterial causes if fever >38.5°C or bloody stools"
-    }
+    "Shedding begins before symptoms and continues for weeks after recovery",
+    "Transmission amplified in healthcare facilities and daycare centers",
+    "Breastfeeding offers partial protection against severe disease",
+    "Malnutrition and HIV co-infection increase risk of severe outcomes",
+    "Vaccination has reduced hospitalizations but coverage remains variable",
+    "Environmental sanitation improvements reduce but do not eliminate transmission"
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Supportive care is the cornerstone. Oral rehydration solution (ORS) with zinc is first line. Antibiotics are not indicated unless bacterial infection is suspected. Vaccination and hygiene are preventive.",
+   "h": "Pathogenesis and host response",
+   "p": "Rotavirus infects mature enterocytes in the small bowel villi, causing villus blunting and malabsorption. This triggers secretory diarrhea and vomiting as the host attempts to expel the virus.",
    "b": [
-    "ORS with 75 mEq/L sodium",
-    "Zinc 10 mg/day for 10 days"
+    "Virus binds to enterocyte receptors, causing villus atrophy and malabsorption",
+    "Blunted villi reduce nutrient absorption, leading to osmotic diarrhea",
+    "Enterocytes release inflammatory mediators, triggering secretory diarrhea",
+    "Virus spreads via fecal-oral route, infecting new hosts through contaminated hands or objects",
+    "Host immune response includes rotavirus-specific IgA, limiting reinfection severity",
+    "Dehydration signs (sunken eyes, dry mucous membranes) result from ongoing fluid loss"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that rotavirus diarrhoea is usually non‑bloody and resolves within 3–5 days. Dehydration severity guides fluid choice: oral for mild, IV for moderate‑severe. Avoid antibiotics unless dysentery or high fever persists.",
+   "h": "Clinical manifestations",
+   "p": "Symptoms typically begin with fever and vomiting, followed by watery diarrhea. The illness is usually self-limited but can progress to severe dehydration in young infants.",
    "b": [
-    "WHO dehydration grading"
+    "Fever and vomiting precede the onset of watery diarrhea",
+    "Diarrhea is typically non-bloody and occurs 3-8 times daily",
+    "Dehydration may develop rapidly, classified as some or severe based on clinical signs",
+    "Abdominal pain may cause irritability or drawing up of legs",
+    "Febrile seizures can occur in infants with high temperatures",
+    "Most children recover within 3-7 days without specific antiviral therapy"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Bacterial gastroenteritis (e.g., Shigella, Campylobacter), amoebic dysentery, and cholera can mimic rotavirus but usually present with blood or high fever.",
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis is primarily clinical, but laboratory confirmation aids outbreak management. Stool tests detect viral antigens or RNA, while serology identifies specific immune responses.",
    "b": [
-    "Bloody stools → bacterial/amoebic"
+    "Rapid antigen detection in stool is the most common diagnostic test",
+    "PCR provides higher sensitivity and can differentiate strains if needed",
+    "Electrolyte studies typically show hyponatremia and potassium loss from diarrhea",
+    "Blood tests may reveal elevated white cell count if bacterial co-infection is suspected",
+    "Low stool pH suggests carbohydrate malabsorption, though not specific to rotavirus",
+    "Dehydration severity guides the need for rehydration therapy rather than lab confirmation"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Stool microscopy may miss viral pathogens; a negative bacterial culture does not exclude rotavirus. Zinc levels may be normal despite deficiency."
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying dehydration first. Monitor urine output, vital signs, and weight. If the child is unable to take ORS, give isotonic IV fluids. Reassure parents and educate on handwashing.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "There is no specific antiviral treatment; management focuses on rehydration and symptom control. Antibiotics are not indicated unless a bacterial co-infection is proven.",
    "b": [
-    "Check urine output >1 mL/kg/h"
+    "Oral rehydration solution is the cornerstone of therapy for mild to moderate dehydration",
+    "Intravenous fluids are required for severe dehydration or shock",
+    "Zinc supplementation reduces duration and severity of episodes",
+    "Antipyretics like paracetamol manage fever but do not alter viral course",
+    "Antidiarrheal agents are generally avoided in young children",
+    "Breastfeeding should continue during illness to maintain nutrition and immunity"
    ]
   },
   {
-   "h": "Vaccination",
-   "p": "Rotavirus vaccine (monovalent or pentavalent) is given orally at 6, 10, and 14 weeks. In East Africa, coverage is variable; missed doses increase severity.",
+   "h": "Resistance",
+   "p": "Rotavirus spreads via the faecal‑oral route; a small number of viral particles can infect a new host. In low‑resource settings, poor sanitation and close contact amplify transmission among infants.",
    "b": [
-    "Avoid vaccine in children with severe malnutrition or cholera"
+    "Spreads by faecal‑oral route; few viral particles needed to cause infection",
+    "Peak incidence between 6 and 24 months of age",
+    "Most children infected by age 3, repeat infections common but usually milder",
+    "Virus survives briefly in the environment but resists many common disinfectants",
+    "Immunity develops after infection but does not prevent future episodes entirely",
+    "Antibiotics have no effect; resistance to antivirals is not a clinical issue"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention combines vaccination, hygiene and public health measures. In East Africa, rotavirus vaccine is part of the routine immunisation schedule alongside other childhood vaccines.",
+   "b": [
+    "Primary: rotavirus vaccine given at 6 and 10 weeks (or up to 14 weeks depending on schedule)",
+    "Secondary: exclusive breastfeeding and handwashing reduce transmission risk",
+    "Tertiary: early oral rehydration prevents progression to severe dehydration",
+    "Screening not required; diagnosis is clinical based on age and season",
+    "Public health: improve water quality, sanitation and rotavirus surveillance",
+    "Vaccine protects against severe disease; breakthrough infections still occur"
    ]
   },
   {
    "h": "Complications",
-   "p": "Severe dehydration can lead to shock, electrolyte imbalance, and death. Rarely, rotavirus can cause encephalopathy or myocarditis.",
+   "p": "The main threat from rotavirus gastroenteritis is dehydration, which can become severe rapidly in infants. Bacterial co‑infection must be excluded if features suggest sepsis or dysentery.",
    "b": [
-    "Monitor electrolytes in severe cases"
+    "Severe dehydration defined by sunken eyes, dry mouth and inability to drink",
+    "Electrolyte imbalance (hyponatremia, hyperkalemia) may develop if fluids lost excessively",
+    "Febrile seizures can occur secondary to high fever from gastroenteritis",
+    "Dehydration-related mortality rare with prompt oral rehydration therapy",
+    "Hospital admission needed if signs of severe dehydration or persistent vomiting",
+    "No specific antiviral treatment; management is supportive care only"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect you to recognise the classic presentation, assess dehydration severity and know when to withhold antibiotics. Key questions focus on vaccination history, dehydration signs and appropriate fluid choice.",
+   "b": [
+    "Ask about rotavirus vaccine status and age of the child",
+    "Look for dry mucous membranes, sunken fontanelle and reduced urine output",
+    "Use WHO dehydration plan A, B or C to guide fluid volume and speed",
+    "Do not prescribe antibiotics unless bacterial dysentery or sepsis is suspected",
+    "Explain to parents that most children recover with home rehydration",
+    "Key test: stool PCR or antigen detection only if outbreak investigation needed"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Signs of severe dehydration (sunken eyes, lethargy, poor skin turgor, reduced urine output), persistent vomiting preventing ORS, blood in stool, high fever >38.5°C, or any sign of shock"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can rotavirus cause bloody diarrhoea?",
-   "a": "No, bloody stools usually indicate bacterial or amoebic infection."
+   "q": "How does rotavirus spread in hospitals?",
+   "a": "Fecal-oral route via contaminated hands, surfaces, and medical equipment."
   },
   {
-   "q": "Is zinc always needed?",
-   "a": "Yes, zinc reduces duration and severity of diarrhoea in children under five."
+   "q": "What distinguishes rotavirus from bacterial dysentery?",
+   "a": "Rotavirus causes watery diarrhea without blood; bacterial mimics often have visible blood or mucus."
   },
   {
-   "q": "Do we give antibiotics for rotavirus?",
-   "a": "No, antibiotics are not indicated unless bacterial infection is suspected."
+   "q": "Can rotavirus infection occur in previously vaccinated children?",
+   "a": "Yes, but usually milder; vaccination reduces severity but does not prevent all infections."
   }
  ],
  "exam": [
-  "A 12‑month‑old boy presents with 4 days of watery diarrhoea and vomiting. He is lethargic and has sunken eyes. What is the first step in management? — Assess dehydration severity, start ORS, give IV fluids if moderate‑severe.",
-  "A child with rotavirus diarrhoea develops a fever of 39°C. What is the most appropriate next step? — Re‑evaluate for bacterial superinfection; consider stool culture and start antibiotics only if dysentery or persistent fever.",
-  "A 2‑year‑old with rotavirus has a normal stool microscopy. What does this tell you? — Microscopy is not useful for viral detection; rely on clinical picture and antigen tests.",
-  "A child missed the third dose of rotavirus vaccine. What is the likely clinical consequence? — Increased risk of severe diarrhoea and higher mortality in outbreaks.",
-  "Why is zinc supplementation recommended in rotavirus diarrhoea? — Zinc shortens illness duration and reduces relapse rates.",
-  "What is the WHO dehydration grading for a child with 3–4 wet diapers per day? — Mild dehydration (1–5 wet diapers)."
+  "What is the typical age range for peak rotavirus incidence — children 6–24 months?",
+  "How does rotavirus diarrhea differ from cholera stools — watery without blood, cholera is profuse rice-water",
+  "Why are antibiotics not routinely given in rotavirus gastroenteritis — viral cause, no benefit, risk of resistance",
+  "What dehydration signs should prompt IV fluids in a child with rotavirus — sunken eyes, dry mouth, poor skin turgor",
+  "Which stool finding rules out bacterial dysentery in rotavirus — absence of blood and leukocytes",
+  "How does rotavirus vaccination schedule limit doses — first dose by 14 weeks 6 days, complete by 8 months",
+  "What is the WHO clinical classification for severe dehydration in rotavirus — two of: lethargy, sunken eyes, skin pinch goes back >2 seconds",
+  "Why is azithromycin avoided as empirical treatment in suspected rotavirus — ineffective against viruses, promotes resistance",
+  "What differentiates rotavirus from adenovirus gastroenteritis — rotavirus is the leading cause; adenovirus is less common but similar stool",
+  "How should a nurse isolate a rotavirus patient on the ward — contact precautions, hand hygiene with soap and water, not alcohol rub",
+  "What is the mortality risk if severe dehydration from rotavirus is untreated — high risk of death in low-resource settings"
+ ],
+ "mcqs": [
+  {
+   "q": "A 12-month-old presents with acute watery diarrhoea, vomiting, and fever in a low-resource setting. Which finding most strongly suggests rotavirus aetiology?",
+   "o": [
+    "Bloody stools with mucus",
+    "Projectile vomiting without fever",
+    "Watery diarrhoea with vomiting and fever",
+    "Foul-smelling greasy stools",
+    "Hepatomegaly with jaundice"
+   ],
+   "a": 2,
+   "e": "Rotavirus classically presents with watery diarrhoea, vomiting, and low-grade fever. Bloody stools suggest bacterial infection; projectile vomiting suggests pyloric stenosis; greasy stools suggest malabsorption; jaundice suggests hepatitis."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm rotavirus in a child with acute gastroenteritis?",
+   "o": [
+    "Stool culture for Salmonella",
+    "Rapid stool antigen detection test",
+    "Blood culture and sensitivity",
+    "Upper gastrointestinal endoscopy",
+    "Serology for hepatitis A"
+   ],
+   "a": 1,
+   "e": "Rapid stool antigen detection (e.g., ELISA or immunochromatography) is the standard diagnostic test. Stool culture is for bacterial pathogens; endoscopy and serology are not routine for acute viral gastroenteritis."
+  },
+  {
+   "q": "A 9-month-old infant presents with acute watery diarrhoea and signs of moderate dehydration. What is the most important clinical sign to assess dehydration severity?",
+   "o": [
+    "Skin turgor alone",
+    "Capillary refill time alone",
+    "Combined assessment of eyes, mouth, and skin turgor",
+    "Weight measurement alone",
+    "Urine output measurement alone"
+   ],
+   "a": 2,
+   "e": "WHO and standard guidelines recommend a combined assessment of sunken eyes, dry mouth, and skin turgor to classify dehydration severity. No single sign is sufficient."
+  },
+  {
+   "q": "Which clinical feature helps distinguish rotavirus gastroenteritis from bacterial dysentery?",
+   "o": [
+    "High fever exceeding 39°C",
+    "Visible blood and pus in stools",
+    "Watery stools without blood",
+    "Severe abdominal pain",
+    "Rash on extremities"
+   ],
+   "a": 2,
+   "e": "Rotavirus typically causes watery stools without blood or pus. Visible blood and pus suggest bacterial dysentery (e.g., Shigella, Campylobacter). High fever can occur in both but is not distinguishing."
+  },
+  {
+   "q": "A 6-month-old infant presents with acute watery diarrhoea and vomiting. Which finding would suggest a bacterial rather than viral cause?",
+   "o": [
+    "Watery diarrhoea with vomiting",
+    "Bloody stools with high fever",
+    "Low-grade fever and dehydration",
+    "Runny nose and cough",
+    "Mild lethargy"
+   ],
+   "a": 1,
+   "e": "Bloody stools with high fever are red flags for bacterial infection (e.g., Campylobacter, Shigella, E. coli). Watery diarrhoea with vomiting is typical of viral causes like rotavirus."
+  },
+  {
+   "q": "In a child with rotavirus gastroenteritis, which laboratory finding is typically expected?",
+   "o": [
+    "Leukocytosis with left shift",
+    "Thrombocytosis",
+    "Mild hyponatremia with normal potassium",
+    "Eosinophilia",
+    "Markedly elevated CRP"
+   ],
+   "a": 2,
+   "e": "Rotavirus typically causes mild electrolyte disturbances, often hyponatremia and mild hyperkalemia, with normal or only mildly elevated white cell count. Marked leukocytosis or eosinophilia suggests alternative diagnoses."
+  },
+  {
+   "q": "A 9‑month‑old child with rotavirus gastroenteritis is severely dehydrated (capillary refill >3 s, weak pulse). Which fluid and route is recommended?",
+   "o": [
+    "0.9% saline 20 ml/kg IV bolus",
+    "Ringer's lactate 10 ml/kg IV bolus",
+    "5% dextrose 10 ml/kg IV bolus",
+    "Oral rehydration solution 100 ml/kg over 4 h",
+    "Half‑strength ORS 50 ml/kg over 2 h"
+   ],
+   "a": 1,
+   "e": "Ringer's lactate is the preferred isotonic crystalloid for rapid IV rehydration in severe dehydration. Normal saline is acceptable but lactate better matches extracellular fluid composition. Dextrose solutions are hypotonic and not for initial resuscitation. ORS is for mild‑moderate dehydration, not severe shock."
+  },
+  {
+   "q": "Which complication is most commonly associated with severe rotavirus infection in infants?",
+   "o": [
+    "Hemolytic uremic syndrome",
+    "Intussusception",
+    "Septic arthritis",
+    "Acute kidney injury from dehydration",
+    "Meningitis"
+   ],
+   "a": 3,
+   "e": "Severe dehydration can lead to acute kidney injury. Hemolytic uremic syndrome is linked to Shiga‑toxin bacteria, not rotavirus. Intussusception is a rare vaccine‑related event, not a disease complication. Septic arthritis and meningitis are unrelated."
+  },
+  {
+   "q": "A 4‑month‑old who missed the rotavirus vaccine series presents with diarrhoea. What is the best recommendation for future protection?",
+   "o": [
+    "Give a single dose of rotavirus vaccine now",
+    "Start the series at 6 months with the usual schedule",
+    "No further rotavirus vaccination is recommended",
+    "Give the monovalent vaccine at 9 months",
+    "Give the pentavalent vaccine at 12 months"
+   ],
+   "a": 2,
+   "e": "Rotavirus vaccine must be completed by 6 months of age; after that it is contraindicated due to risk of intussusception. No further doses are given."
+  },
+  {
+   "q": "In a child with rotavirus diarrhoea, which laboratory finding best supports the diagnosis?",
+   "o": [
+    "Stool leukocytes present",
+    "Stool culture growing Escherichia coli",
+    "Positive rotavirus antigen test in stool",
+    "Elevated serum amylase",
+    "Blood culture positive for Salmonella"
+   ],
+   "a": 2,
+   "e": "A rapid antigen test detecting rotavirus in stool confirms viral aetiology. Leukocytes and bacterial cultures suggest bacterial infection. Serum amylase and blood cultures are unrelated."
+  },
+  {
+   "q": "A 6‑month‑old with moderate dehydration from rotavirus is being fed. Which feeding recommendation is correct?",
+   "o": [
+    "Continue exclusive breastfeeding and add ORS as needed",
+    "Stop all feeds until diarrhoea resolves",
+    "Introduce solid foods immediately",
+    "Give only formula milk without ORS",
+    "Provide only clear fluids for 24 h"
+   ],
+   "a": 0,
+   "e": "Breast‑feeding should continue; ORS is added to replace losses. Stopping feeds worsens malnutrition. Solids are not needed at 6 months during acute illness. Formula alone does not address electrolyte loss. Clear fluids alone lack necessary electrolytes."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the typical age range and transmission route for rotavirus gastroenteritis in low‑resource settings?",
+   "marks": 5,
+   "answer": "Rotavirus infection peaks between 6 and 24 months of age. It spreads fecal‑orally via the oral‑faecal route; the virus is highly contagious and as few as 10–1000 virions can cause disease. In crowded households and day‑care centres common in low‑resource hospitals, contaminated hands, surfaces and water facilitate rapid spread."
+  },
+  {
+   "q": "List the three most important clinical signs that indicate severe dehydration in a child with rotavirus diarrhoea.",
+   "marks": 5,
+   "answer": "Severe dehydration is suggested by sunken eyes, decreased skin turgor with a prolonged capillary refill (>2 seconds), and a weak or absent peripheral pulse. Additional clues include lethargy, tachycardia and a urine output of less than 1 mL/kg/h."
+  },
+  {
+   "q": "Which investigations are essential to differentiate rotavirus gastroenteritis from bacterial dysentery?",
+   "marks": 5,
+   "answer": "A stool sample for rapid antigen detection of rotavirus confirms viral aetiology. Microscopy and culture for bacterial pathogens, especially Shigella and Salmonella, are performed when blood or mucus is present. Full blood count and C‑reactive protein help identify bacterial infection but are not definitive."
+  },
+  {
+   "q": "Outline the first‑line management steps for a child with moderate dehydration due to rotavirus in a district hospital.",
+   "marks": 5,
+   "answer": "Begin oral rehydration solution (ORS) using the WHO‑recommended 75 mOsm/L formulation, giving 75 mL/kg over 4 hours. If vomiting persists, switch to nasogastric ORS. Continue feeding with age‑appropriate diet. Monitor vitals, urine output and weight. No antibiotics are given unless a bacterial co‑infection is proven."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation, diagnosis and management of rotavirus gastroenteritis in children under five in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Rotavirus infects mature enterocytes of the duodenum and jejunum, causing villous blunting and loss of absorptive surface. Viral NSP4 acts as an enterotoxin, increasing intracellular calcium and stimulating chloride secretion, leading to watery diarrhoea and osmotic loss of electrolytes. **Clinical Presentation (5 marks)** Children present with sudden onset of profuse watery stools, vomiting, low‑grade fever and abdominal cramps. Peak incidence is 6–24 months. Dehydration ranges from mild to severe; signs include sunken eyes, dry mucous membranes, tachycardia and reduced urine output. Fever is usually <38.5 °C. **Diagnosis (5 marks)** Diagnosis is clinical; laboratory confirmation uses a stool rapid antigen test for rotavirus. In low‑resource settings, testing is reserved for outbreaks or when bacterial dysentery is suspected. Microscopy for leukocytes or blood in stool suggests bacterial aetiology. Full blood count and CRP are adjuncts but not diagnostic. **Management (5 marks)** The cornerstone is rehydration. For mild dehydration, give ORS by mouth (75 mL/kg over 4 h). Moderate dehydration requires supervised ORS or nasogastric tube if vomiting persists. Severe dehydration mandates intravenous Ringer's lactate (20 mL/kg bolus, repeat as needed). Continue age‑appropriate feeding; breast‑milk is encouraged. No routine antibiotics. Vaccination with a two‑dose schedule (first dose ≤6 weeks, second by 10 weeks) reduces severity and hospitalisation rates."
+  },
+  {
+   "q": "Explain how rotavirus vaccination programmes impact paediatric diarrhoeal disease burden and outline the challenges of implementation in East African low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Impact on Disease Burden (8 marks)** Rotavirus vaccines (monovalent and pentavalent) reduce severe gastroenteritis hospitalisations by 40‑60 % and mortality by up to 30 % in low‑income settings. By preventing the most severe cases, they lower the need for IV fluids, shorten hospital stays and free scarce resources. Herd immunity also reduces infection rates among unvaccinated children. **Vaccination Schedule (4 marks)** The WHO recommends two oral doses given at 6 weeks and 10 weeks of age, with a third dose optional in some formulations. Doses missed after 6 months can still be administered up to 12 months, but efficacy declines. **Implementation Challenges (8 marks)** Supply chain interruptions lead to stock‑outs, especially in remote clinics. Cold‑chain requirements are difficult where electricity is unreliable; vaccine vial monitors help but do not eliminate risk of potency loss. Awareness gaps among caregivers result in delayed presentation for immunisation. Competing priorities (e.g., measles, polio campaigns) strain health‑worker time. Finally, cultural beliefs about oral vaccines sometimes cause refusal. Addressing these issues requires community education, reliable logistics, integration with existing child‑health visits and support for health‑worker training."
+  }
  ],
  "related": [
-  "Viral enteritis",
-  "Oral rehydration therapy",
-  "Rotavirus vaccination",
-  "Dehydration management",
-  "Bacterial gastroenteritis"
+  "acute watery diarrhea",
+  "dehydration assessment",
+  "bacterial gastroenteritis mimics",
+  "oral rehydration therapy",
+  "childhood vaccination schedule",
+  "nosocomial diarrhea outbreaks",
+  "malnutrition and diarrhea interactions",
+  "shigellosis"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-01",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

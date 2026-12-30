@@ -1,150 +1,391 @@
 {
  "medical": true,
- "title": "Tapeworm Infections",
+ "clinicalScope": "Intestinal tapeworm infection in humans, especially in East Africa",
+ "title": "Clinical Microbiology",
  "subject": "Microbiology & immunology",
- "summary": "Tapeworms are flatworms that live in the small intestine, causing symptoms from mild abdominal discomfort to severe anemia and neurological deficits. Diagnosis relies on stool microscopy and serology, while treatment is anthelmintic therapy with careful monitoring for complications.",
+ "summary": "Tapeworms are ribbon-shaped flatworms that live as adults in the human small intestine. Infection causes abdominal symptoms and can lead to serious complications like neurocysticercosis or B12 deficiency.",
  "aka": [
-  "Taenia spp., Diphyllobothrium latum, Dipylidium caninum"
+  "Tapeworm infection",
+  "Cestode infection"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Taenia solium, Taenia saginata, Diphyllobothrium latum"
+  },
+  {
+   "a": "Spread",
+   "b": "Ingestion of undercooked infected meat or fish"
+  },
+  {
+   "a": "Key test",
+   "b": "Stool microscopy for ova and proglottids"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Single dose praziquantel"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Tapeworms are long, ribbon‑shaped cestodes that attach to the intestinal mucosa. In East Africa, the most common species are Taenia saginata (beef tapeworm) and Taenia solium (pork tapeworm).",
+   "h": "Classification and overview",
+   "p": "Tapeworms are intestinal cestodes that infect humans as definitive hosts. In East Africa, Taenia solium (pork tapeworm) and Taenia saginata (beef tapeworm) are most common, while Diphyllobothrium latum (fish tapeworm) occurs where raw fish is consumed.",
    "b": [
-    "Adult worms live in the small intestine",
-    "They can reach several metres in length",
-    "They release proglottids that contain eggs"
+    "Cestodes are flat, ribbon-like worms with a scolex, neck and segmented strobila",
+    "Taenia solium has hooks on its scolex; Taenia saginata has a smooth scolex",
+    "Diphyllobothrium latum has bothria (grooves) on its scolex",
+    "Adult worms reside entirely in the small intestine lumen",
+    "Length ranges from several metres up to 25 metres",
+    "Infection often asymptomatic but can cause abdominal symptoms"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Taenia spp. have a scolex with hooks and a rostellum, a broad neck, and a strobila of proglottids. Diphyllobothrium latum is longer, with a smooth scolex and no hooks.",
+   "h": "Morphology and structure",
+   "p": "The adult tapeworm body is a syncytial ribbon of proglottids, each containing complete reproductive organs. The scolex at the anterior end bears attachment structures specific to each species.",
    "b": [
-    "Proglottids shed in stool",
-    "Eggs are passed in feces"
+    "Scolex is the anterior attachment organ, species-specific in morphology",
+    "Bothria are suction cups found on Diphyllobothrium latum scolex",
+    "Neck region allows proglottid production by localised growth",
+    "Proglottids are mature segments at the posterior end, gravid proglottids contain eggs",
+    "Each proglottid has both male and female reproductive organs (hermaphroditic)",
+    "Terminal gravid proglottids detach and are passed in stool"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Human ingestion of undercooked beef or pork containing cysticerci leads to adult tapeworms. In T. solium, humans are both definitive and intermediate hosts; pigs are the usual intermediate host.",
+   "h": "Virulence factors",
+   "p": "Tapeworms evade host immunity and exploit the intestinal environment. Key mechanisms include antigenic variation and suppression of host inflammatory responses.",
    "b": [
-    "Cysticerci in meat → adult worm in intestine",
-    "Eggs passed in stool → contaminate food/water",
-    "Intermediate hosts: pigs (T. saginata), cattle (T. saginata), dogs (Dipylidium)"
-   ],
-   "t": [
-    {
-     "a": "Stool microscopy",
-     "b": "Detects proglottids or eggs; positive confirms infection"
-    },
-    {
-     "a": "Serology (ELISA)",
-     "b": "Useful when stool is negative but clinical suspicion high; indicates exposure to antigens"
-    },
-    {
-     "a": "PCR of stool",
-     "b": "Highly sensitive for species identification when available"
-    }
+    "Scolex attachment prevents washout peristalsis in the small intestine",
+    "Gravid proglottids release eggs that survive outside the host",
+    "Antigenic variation of surface glycoproteins aids immune evasion",
+    "Suppression of host Th1 responses reduces inflammation",
+    "Nutrient competition can cause B12 deficiency (fish tapeworm)",
+    "Larval migration (Taenia solium) causes severe extra-intestinal disease"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Most infections are asymptomatic, but complications include abdominal pain, malabsorption, anemia, and in T. solium, neurocysticercosis.",
+   "h": "Transmission and epidemiology",
+   "p": "Transmission occurs via ingestion of infective stages in undercooked meat or fish. Epidemiology is linked to agricultural practices, sanitation and cultural food habits in low-resource settings.",
    "b": [
-    "Chronic abdominal discomfort",
-    "Weight loss",
-    "Malabsorption of fat and fat‑soluble vitamins"
-   ],
-   "t": [
-    {
-     "a": "Complete blood count",
-     "b": "May show macrocytic anemia if D. latum; eosinophilia in some cases"
-    },
-    {
-     "a": "Serum vitamin B12",
-     "b": "Low in D. latum infection due to impaired absorption"
-    }
+    "Taenia solium: ingestion of raw or undercooked pork containing cysticerci",
+    "Taenia saginata: ingestion of raw or undercooked beef containing cysticerci",
+    "Diphyllobothrium latum: ingestion of raw or undercooked freshwater fish containing plerocercoids",
+    "Human cysticercosis results from ingestion of Taenia solium eggs",
+    "Poor sanitation and free-range pig farming increase Taenia solium risk",
+    "Fish tapeworm prevalence linked to consumption of raw fish dishes"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis is primarily stool microscopy; repeat samples increase yield. Serology and PCR are adjuncts when microscopy is negative.",
+   "h": "Pathogenesis and host response",
+   "p": "Tapeworms are segmented flatworms that live as adults in the human small intestine. Humans acquire infection by ingesting undercooked meat containing cysticercus larvae or contaminated water with eggs. The larvae hatch, penetrate the intestinal wall, and migrate to form tissue cysts. Adult worms attach to the mucosa via scolex, absorbing nutrients directly, which can lead to host malnutrition.",
    "b": [
-    "Three stool samples on consecutive days improve sensitivity"
-   ],
-   "t": [
-    {
-     "a": "Stool microscopy",
-     "b": "Detects proglottids or eggs; positive confirms infection"
-    },
-    {
-     "a": "Serology (ELISA)",
-     "b": "Useful when stool is negative but clinical suspicion high; indicates exposure to antigens"
-    },
-    {
-     "a": "PCR of stool",
-     "b": "Highly sensitive for species identification when available"
-    }
+    "Ingestion of cysticercus larvae in undercooked pork or beef initiates infection",
+    "Larvae hatch and penetrate the intestinal mucosa to establish tissue cysts",
+    "Adult worms attach via scolex and absorb host nutrients directly",
+    "Competition for vitamin B12 can cause macrocytic anaemia and dorsal column signs",
+    "Worm burden determines severity of nutritional depletion and symptoms",
+    "Tissue cysts may disseminate to brain, muscle, or eyes causing cysticercosis"
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Praziquantel is first‑line for all tapeworms; albendazole is an alternative. Control focuses on meat inspection, proper cooking, and hygiene.",
-   "t": [
-    {
-     "a": "Praziquantel",
-     "b": "Killing adult worms; avoid in pregnancy if possible"
-    },
-    {
-     "a": "Albendazole",
-     "b": "Alternative when praziquantel unavailable; avoid in pregnancy"
-    }
+   "h": "Clinical manifestations",
+   "p": "Most intestinal tapeworm infections are asymptomatic or cause mild gastrointestinal upset. Symptomatic disease depends on worm burden and location. Neurocysticercosis from larval migration to the brain causes seizures or focal neurological deficits. Visceral involvement may present with masses or organ dysfunction. Chronic infection leads to weight loss and anaemia.",
+   "b": [
+    "Often asymptomatic; incidental finding on stool examination",
+    "Mild abdominal discomfort, nausea, or altered bowel habits",
+    "Weight loss despite adequate food intake due to nutrient competition",
+    "Macrocytic anaemia with neurological signs (fish tapeworm specific)",
+    "Seizures or focal deficits if cysticercosis involves the central nervous system",
+    "Visceral masses or organ dysfunction from disseminated larvae"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that D. latum causes B12 deficiency; T. solium can cause neurocysticercosis. In low‑resource settings, repeat stool exams are essential.",
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis is confirmed by identifying tapeworm segments or eggs in stool. Serology aids in neurocysticercosis detection. Stool microscopy for ova and parasites is the first-line test. Imaging is required for suspected neurocysticercosis. Histology may show characteristic scolex structure in tissue biopsies.",
    "b": [
-    "Repeat stool samples improve detection"
+    "Stool microscopy visualizes proglottids or eggs to confirm species",
+    "Serology (ELISA) detects antibodies for neurocysticercosis diagnosis",
+    "Imaging (CT/MRI) shows vesicular, colloidal, or calcified brain lesions",
+    "Molecular PCR can differentiate species from stool samples",
+    "Eosinophilia may be present but is non-specific",
+    "Biopsy of subcutaneous nodules reveals scolices if cysticercosis suspected"
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "First-line treatment is a single dose of praziquantel, which causes worm paralysis and detachment. Albendazole is an alternative, especially for neurocysticercosis, but requires longer courses and corticosteroid co-administration to reduce inflammation. Treatment failure may require repeat dosing or surgical intervention for complicated cysts.",
+   "b": [
+    "Praziquantel is the drug of choice for adult intestinal tapeworm infection",
+    "Single oral dose achieves cure in the majority of cases",
+    "Albendazole is preferred for neurocysticercosis and larval stages",
+    "Corticosteroids are co-administered with albendazole to mitigate inflammation",
+    "Repeat treatment may be needed if segments persist after therapy",
+    "Surgery indicated for obstructive cysts, ruptured lesions, or neurocysticercosis with hydrocephalus"
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Tapeworms are helminths, not bacteria; anthelmintic resistance is rare but documented with albendazole. Standard treatment remains effective when given fully.",
+   "b": [
+    "Resistance to albendazole is rare but reported in some endemic areas",
+    "Praziquantel is the drug of choice for neurocysticercosis",
+    "Resistance often emerges from incomplete treatment courses",
+    "Re-treatment may be needed if segments persist after therapy",
+    "Resistance patterns are not well studied in low-resource settings",
+    "Monitor stool for expelled worms after treatment"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention focuses on food safety, sanitation, and interrupting the life cycle. Public health efforts target endemic regions with health education.",
+   "b": [
+    "Wash hands thoroughly after handling soil or animals",
+    "Cook pork and fish to safe internal temperatures",
+    "Screen and treat pigs in endemic areas",
+    "Improve sanitation to break fecal-oral transmission",
+    "Health education on hygiene and safe food handling",
+    "Screen travelers returning from endemic regions"
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Complications arise mainly from neurocysticercosis or intestinal obstruction. They are preventable with prompt and complete treatment.",
+   "b": [
+    "Neurocysticercosis causes seizures and intracranial hypertension",
+    "Intestinal obstruction can occur with heavy worm burdens",
+    "Blindness may result from ocular cysticercosis",
+    "Hepatic cysts can develop from Echinococcus species",
+    "Anemia from chronic blood loss is uncommon but possible",
+    "Death is rare but can occur from severe complications"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask about travel history, dietary exposure, and neuro symptoms. Key tests include stool microscopy and imaging for neuro involvement.",
+   "b": [
+    "Ask about raw or undercooked meat exposure",
+    "Stool microscopy identifies eggs or proglottids",
+    "Imaging (CT/MRI) for suspected neurocysticercosis",
+    "Serology supports diagnosis in endemic areas",
+    "Differentiate Taenia solium from Diphyllobothrium",
+    "Management is single-dose praziquantel or albendazole"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe abdominal pain with signs of intestinal obstruction",
-  "Neurological deficits suggestive of neurocysticercosis",
-  "Unexplained anemia with macrocytosis"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can tapeworm infection cause anemia?",
-   "a": "Yes, especially Diphyllobothrium latum can impair vitamin B12 absorption leading to macrocytic anemia."
+   "q": "How is tapeworm infection diagnosed?",
+   "a": "Stool microscopy for ova and parasites, often requiring multiple samples; serology for neurocysticercosis."
   },
   {
-   "q": "What is the best test if stool microscopy is negative but suspicion remains high?",
-   "a": "Serology (ELISA) for tapeworm antigens or PCR of stool if available."
+   "q": "What is the treatment of choice for intestinal tapeworm?",
+   "a": "Praziquantel, a single dose, with follow-up stool examination to confirm clearance."
   },
   {
-   "q": "Is praziquantel safe in pregnancy?",
-   "a": "It is generally avoided in the first trimester; albendazole is preferred if treatment is necessary."
+   "q": "Can tapeworm infection cause vitamin B12 deficiency?",
+   "a": "Yes, fish tapeworm (Diphyllobothrium latum) causes macrocytic anaemia and dorsal column signs due to B12 malabsorption."
   }
  ],
  "exam": [
-  "A 28‑year‑old man presents with chronic abdominal discomfort and weight loss. Stool microscopy is negative. What next? — Repeat stool microscopy on three consecutive days; consider serology if still negative.",
-  "A child in a rural village has seizures and a history of eating pork. What is the most likely diagnosis? — Neurocysticercosis due to Taenia solium; confirm with neuroimaging and serology.",
-  "A patient with macrocytic anemia is found to have low vitamin B12. Which tapeworm is most likely responsible? — Diphyllobothrium latum; explain the mechanism of B12 malabsorption.",
-  "You are treating a patient with a confirmed tapeworm infection in a setting without access to praziquantel. Which drug can you use and why? — Albendazole; it is effective against most tapeworms and safer in pregnancy.",
-  "A patient with a tapeworm infection develops severe abdominal pain and vomiting. What emergency condition must you rule out? — Intestinal obstruction or volvulus; urgent imaging and surgical consult.",
-  "A patient presents with eosinophilia and a history of swimming in a lake. Which tapeworm is most likely? — Dipylidium caninum; explain the life cycle involving dogs.",
-  "You are asked to counsel a community on preventing tapeworm infection. What key points should you emphasize? — Proper cooking of pork and beef, hand hygiene, meat inspection, and avoiding raw fish for D. latum."
+  "How does a patient present with intestinal tapeworm infection? — Abdominal discomfort, weight loss, passage of proglottids in stool or perianal itching, often asymptomatic initially.",
+  "What distinguishes Taenia solium from other tapeworms? — Pork tapeworm can cause neurocysticercosis with seizures and intracranial calcifications; strict food hygiene prevents acquisition.",
+  "Why is niclosamide avoided in neurocysticercosis? — It kills intestinal adults but not larval cysts in the brain, risking inflammatory reactions; praziquantel or albendazole used under imaging guidance.",
+  "What is the role of imaging in neurocysticercosis? — CT or MRI to detect vesicular, colloidal, or calcified cysts; guides antiparasitic drug necessity and antipyretic/steroid co-therapy.",
+  "How is praziquantel dosed and monitored? — Single oral dose based on weight; monitor for abdominal upset, headache; repeat stool exam after 2–4 weeks to verify eradication.",
+  "What stool findings confirm tapeworm infection? — Identification of operculated eggs or motile proglottids; multiple samples increase yield; concentration techniques may be needed.",
+  "Which clinical feature suggests fish tapeworm (Diphyllobothrium latum) infection? — Macrocytic anaemia with subacute combined degeneration of the spinal cord (dorsal column signs) due to B12 malabsorption.",
+  "How does health education prevent tapeworm acquisition in endemic areas? — Proper cooking of meat (especially pork and fish), safe water, handwashing, and avoiding raw or underprocessed animal products.",
+  "What is the public health significance of Taenia solium? — It is a neglected tropical disease causing epilepsy through neurocysticercosis; control involves pig vaccination, meat inspection, and community education."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old fisherman presents with fatigue and a pale, dry tongue. Blood smear shows macrocytosis. Which tapeworm is most likely responsible?",
+   "o": [
+    "Taenia saginata",
+    "Taenia solium",
+    "Diphyllobothrium latum",
+    "Echinococcus granulosus",
+    "Schistosoma mansoni"
+   ],
+   "a": 2,
+   "e": "Diphyllobothrium latum is the fish tapeworm that impairs vitamin B12 absorption, causing macrocytic anaemia. The other options are not associated with B12 deficiency."
+  },
+  {
+   "q": "Which diagnostic test is most specific for detecting adult tapeworms in stool?",
+   "o": [
+    "Ziehl‑Neelsen stain",
+    "Kato‑Katz thick smear",
+    "Microscopic examination of stool for proglottids",
+    "Serum IgG ELISA",
+    "PCR for parasite DNA"
+   ],
+   "a": 2,
+   "e": "Adult tapeworms shed proglottids that are seen on routine stool microscopy. Ziehl‑Neelsen is for acid‑fast bacilli, Kato‑Katz for helminths but not tapeworms, ELISA and PCR are not routinely used."
+  },
+  {
+   "q": "A patient with a confirmed tapeworm infection develops a sudden severe headache and vomiting. The most likely complication is:",
+   "o": [
+    "Intestinal obstruction",
+    "Cerebral cysticercosis",
+    "Hookworm anemia",
+    "Intussusception",
+    "Acute pancreatitis"
+   ],
+   "a": 1,
+   "e": "Taenia solium larvae can reach the brain, causing cysticercosis, which presents with seizures or raised intracranial pressure. The other options are unrelated to this tapeworm."
+  },
+  {
+   "q": "Which of the following is a contraindication to administering praziquantel in a patient with a tapeworm infection?",
+   "o": [
+    "Severe hepatic impairment",
+    "Pregnancy",
+    "Renal failure",
+    "Allergy to sulfonamides",
+    "None of the above"
+   ],
+   "a": 0,
+   "e": "Praziquantel is hepatically metabolised; severe liver disease may increase toxicity. Pregnancy, renal failure, and sulfa allergy are not specific contraindications."
+  },
+  {
+   "q": "A 35‑year‑old woman from a rural area reports intermittent abdominal pain and weight loss. Stool microscopy is negative. Which investigation should be performed next?",
+   "o": [
+    "Abdominal ultrasound",
+    "Serum IgG ELISA for tapeworm",
+    "CT scan of abdomen",
+    "Repeat stool microscopy after 3 days",
+    "Endoscopy"
+   ],
+   "a": 1,
+   "e": "Serum IgG ELISA can detect tapeworm antigens when stool microscopy is negative. Ultrasound, CT, and endoscopy are not first‑line for tapeworm detection."
+  },
+  {
+   "q": "Which symptom is least likely to be caused by a tapeworm infection?",
+   "o": [
+    "Dysphagia",
+    "Dyspepsia",
+    "Anorexia",
+    "Nausea",
+    "Diarrhoea"
+   ],
+   "a": 0,
+   "e": "Dysphagia is not a typical tapeworm symptom; the others can result from intestinal irritation or malabsorption."
+  },
+  {
+   "q": "A 32‑year‑old fisherman from Lake Victoria presents with fatigue, glossitis and loss of vibration sense in the feet. Stool exam shows operculated eggs with an oval shape and an operculum. Which drug is the first‑line treatment?",
+   "o": [
+    "Albendazole",
+    "Mebendazole",
+    "Praziquantel",
+    "Ivermectin",
+    "Nitazoxanide"
+   ],
+   "a": 2,
+   "e": "Praziquantel is the drug of choice for Diphyllobothrium latum. Albendazole and mebendazole have limited efficacy against cestodes. Ivermectin is used for nematodes. Nitazoxanide is not standard for tapeworms."
+  },
+  {
+   "q": "A 45‑year‑old woman with a known Diphyllobothrium latum infection is found to have a serum vitamin B12 level of 120 pmol/L (normal 150‑700). Which clinical finding is most likely to be present?",
+   "o": [
+    "Hyperpigmented skin patches",
+    "Peripheral neuropathy with loss of proprioception",
+    "Acute hemolysis",
+    "Severe pruritus",
+    "Elevated serum ferritin"
+   ],
+   "a": 1,
+   "e": "Vitamin B12 deficiency causes peripheral neuropathy with loss of proprioception due to dorsal column involvement. Hyperpigmentation and pruritus are not typical. Hemolysis and ferritin elevation are unrelated."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with confirmed Taenia saginata infection is asymptomatic. What is the most appropriate management?",
+   "o": [
+    "Immediate praziquantel 5 days course",
+    "Observe without treatment",
+    "Single dose of niclosamide",
+    "Surgical removal of the worm",
+    "High‑dose vitamin B12 supplementation"
+   ],
+   "a": 2,
+   "e": "Niclosamide given as a single dose is recommended for Taenia saginata in settings where praziquantel is unavailable. Observation is not advised because treatment prevents transmission. Surgery is unnecessary. Vitamin B12 is not indicated for beef tapeworm."
+  },
+  {
+   "q": "A child from a rural Tanzanian clinic presents with seizures and a CT scan shows multiple calcified lesions. Serology is positive for Taenia solium antibodies. Which statement best describes the next step?",
+   "o": [
+    "Start high‑dose praziquantel and monitor seizures",
+    "Begin albendazole and give corticosteroids",
+    "Prescribe carbamazepine only, no antiparasitic therapy",
+    "Administer praziquantel and start antiepileptic drugs",
+    "Observe without medication"
+   ],
+   "a": 3,
+   "e": "In neurocysticercosis with calcified lesions, antiparasitic drugs are ineffective; the mainstay is antiepileptic therapy. Praziquantel is not indicated for calcified cysts, and steroids are unnecessary."
+  },
+  {
+   "q": "Which laboratory finding best supports a diagnosis of Diphyllobothrium latum infection in a patient with megaloblastic anemia?",
+   "o": [
+    "Elevated serum folate",
+    "Presence of proglottids in stool",
+    "Low serum ferritin",
+    "Positive stool occult blood test",
+    "Elevated serum IgE"
+   ],
+   "a": 1,
+   "e": "Finding proglottids or characteristic eggs in stool directly confirms Diphyllobothrium infection. Elevated folate does not explain anemia; ferritin and IgE are unrelated; occult blood suggests bleeding, not tapeworm."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common tapeworm causing vitamin B12 deficiency in East African patients, and how does it lead to macrocytic anaemia?",
+   "marks": 5,
+   "answer": "Diphyllobothrium latum is the fish tapeworm most often implicated. The adult worm absorbs large amounts of dietary vitamin B12 in the proximal small intestine, producing a functional deficiency. Reduced B12 impairs DNA synthesis in erythroid precursors, causing megaloblastic changes and macrocytosis. The deficiency also produces dorsal column dysfunction, giving loss of vibration sense and gait ataxia."
+  },
+  {
+   "q": "Describe the stool microscopy findings that confirm a diagnosis of Diphyllobothrium latum infection.",
+   "marks": 5,
+   "answer": "Stool shows broad, flat, ribbon‑like segments (proglottids) with a single row of lateral uterine branches. Eggs are oval, operculated, and have a thick shell. Proglottids may be motile and release eggs when passed."
+  },
+  {
+   "q": "List three key investigations to assess complications of diphyllobothriasis in a low‑resource setting.",
+   "marks": 5,
+   "answer": "1. Complete blood count – looks for macrocytosis and low hemoglobin. 2. Peripheral blood smear – shows macro‑ovalocytes and hypersegmented neutrophils. 3. Neurological exam – tests vibration sense and gait for subclinical B12 deficiency."
+  },
+  {
+   "q": "What is the first‑line anthelmintic for diphyllobothriasis and what precaution is needed after treatment?",
+   "marks": 5,
+   "answer": "After treatment, monitor for worsening anemia or neurological signs, and give oral vitamin B12 supplementation if deficiency is present."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the life cycle of Diphyllobothrium latum and explain how each stage contributes to human infection in low‑resource East African communities.",
+   "marks": 20,
+   "answer": "**Life Cycle Overview – 5 marks** Eggs passed in human feces hatch in freshwater, releasing coracidia that are ingested by copepod crustaceans (first intermediate host). Inside the copepod, the coracidium develops into a procercoid larva. **Second Intermediate Host – 5 marks** Fish (often freshwater species such as Nile perch or tilapia) eat infected copepods. The procercoid migrates into the fish muscle and develops into a plerocercoid (sparganum). Humans acquire infection by eating raw or insufficiently cooked fish containing plerocercoids. **Human Definitive Host – 5 marks** In the human duodenum, the plerocercoid evaginates, attaches via its scolex, and matures into an adult tapeworm. The worm grows up to several metres, producing proglottids that release eggs into feces, completing the cycle. **Contribution to Infection in Low‑Resource Settings – 5 marks** Limited access to refrigeration and cultural practices of eating raw or smoked fish increase exposure. Poor sanitation allows eggs to contaminate water bodies used for fishing, sustaining the cycle. Education on proper cooking and safe water use can interrupt transmission."
+  },
+  {
+   "q": "Discuss the clinical presentation, diagnostic approach, management and potential complications of Diphyllobothrium latum infection in a resource‑limited hospital. Include how you would prioritize investigations and treatment.",
+   "marks": 20,
+   "answer": "**Clinical Presentation – 5 marks** Patients may be asymptomatic or present with vague abdominal discomfort, weight loss, and diarrhoea. The hallmark is macrocytic anaemia with low serum B12, causing fatigue, pallor, and neurological signs such as loss of vibration sense and gait ataxia. **Diagnostic Approach – 5 marks** 1. Stool microscopy for operculated eggs and motile proglottids. 2. Full blood count to detect macrocytosis (MCV > 100 fL) and anaemia. 3. Peripheral smear for macro‑ovalocytes and hypersegmented neutrophils. 4. Simple neurological exam for dorsal column function. In low‑resource settings, these tests are affordable and widely available; serology is rarely needed. Re‑examine stool after two weeks to confirm eradication. **Potential Complications – 5 marks** Untreated B12 deficiency leads to severe megaloblastic anaemia, irreversible neuropathy, and subacute combined degeneration of the spinal cord. Massive worm burden can cause intestinal obstruction or perforation, though rare. Monitoring for worsening anaemia after treatment is essential, as rapid parasite death may unmask severe deficiency."
+  }
  ],
  "related": [
-  "Intestinal parasitosis",
-  "Helminthic infections",
-  "Anemia of chronic disease",
-  "Neurocysticercosis"
+  "Helminth infections",
+  "Neurocysticercosis",
+  "Iron deficiency anaemia",
+  "Vitamin B12 deficiency",
+  "Malnutrition",
+  "Intestinal protozoal infections",
+  "Schistosomiasis",
+  "Soil-transmitted helminthiases"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-05",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
