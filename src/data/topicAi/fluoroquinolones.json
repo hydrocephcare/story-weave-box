@@ -1,148 +1,508 @@
 {
  "medical": true,
+ "clinicalScope": "Fluoroquinolone antibiotics used to treat bacterial infections in adults and children in East African and low-resource hospitals",
+ "title": "Fluoroquinolones: pharmacology and use",
  "subject": "Pharmacology",
- "summary": "Fluoroquinolones are broad‑spectrum, concentration‑dependent antibiotics used when oral therapy is needed or when IV access is limited. They inhibit DNA gyrase and topoisomerase IV, killing bacteria rapidly. Clinicians must weigh efficacy against tendon injury, QT prolongation and resistance.",
+ "summary": "Fluoroquinolones are antibiotics that kill bacteria by stopping DNA copying. They block two bacterial enzymes needed for DNA replication and repair, causing DNA breaks and bacterial death.",
  "aka": [
-  "Ciprofloxacin",
-  "Levofloxacin",
-  "Moxifloxacin"
+  "quinolones"
+ ],
+ "glance": [
+  {
+   "a": "Class",
+   "b": "Broad-spectrum bactericidal antibiotics"
+  },
+  {
+   "a": "Targets",
+   "b": "DNA gyrase and topoisomerase IV"
+  },
+  {
+   "a": "Key caution",
+   "b": "Avoid in pregnancy and children unless clearly indicated"
+  },
+  {
+   "a": "Resistance",
+   "b": "GyrA mutations, efflux pumps, plasmid qnr genes"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Fluoroquinolones are synthetic antibacterial agents that inhibit bacterial DNA replication by targeting DNA gyrase (Gram‑negative) and topoisomerase IV (Gram‑positive). They are prescribed when oral therapy is required or IV access is difficult.",
+   "h": "Definition and classification",
+   "p": "Fluoroquinolones are synthetic antibacterial agents derived from quinolones. They are bactericidal and concentration dependent, with activity that varies by generation and agent.",
    "b": [
-    "Bactericidal, concentration‑dependent",
-    "Excellent oral bioavailability (~100%)",
-    "Good tissue penetration (bone, intracellular)"
+    "First generation: nalidixic acid, mainly urinary tract infections, narrow Gram-negative spectrum",
+    "Second generation: ciprofloxacin, strong Gram-negative activity including Pseudomonas",
+    "Third generation: levofloxacin, broader respiratory Gram-positive and atypical coverage",
+    "Fourth generation: moxifloxacin, enhanced Gram-positive and anaerobic activity, minimal urinary excretion",
+    "Fifth generation: finafloxacin and delafloxacin, extended spectrum against resistant pathogens"
+   ],
+   "t": [
+    {
+     "a": "Minimum inhibitory concentration",
+     "b": "Lowest drug concentration that stops visible bacterial growth; guides susceptibility"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Fluoroquinolones are widely used in hospitals and outpatient settings across East Africa. Resistance is increasing where antibiotics are available without prescription or where treatment courses are incomplete.",
+   "b": [
+    "Used for respiratory, urinary, gastrointestinal, bone and skin infections in adults and selected children",
+    "Common in Kenya and East Africa for typhoid fever and complicated urinary tract infections",
+    "Widespread over-the-counter access drives inappropriate use and resistance",
+    "Hospitalised patients and recent antibiotic exposure increase risk of resistant infection",
+    "Travel to regions with high resistance raises chance of acquiring resistant enteric pathogens",
+    "Local antibiograms should guide empiric choice where available"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Resistance develops through chromosomal mutations and acquired plasmid genes. Host factors determine whether adverse effects or treatment failure occur.",
+   "b": [
+    "GyrA and parC mutations alter target enzymes and reduce drug binding",
+    "Efflux pumps pump drug out of bacterial cells, lowering intracellular concentration",
+    "Plasmid-mediated qnr genes protect DNA gyrase from inhibition",
+    "Use in pregnancy may affect fetal cartilage and is generally avoided",
+    "Use in children may affect joint cartilage unless benefit clearly outweighs risk",
+    "Myasthenia gravis can worsen because fluoroquinolones impair neuromuscular transmission"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The drug enters bacterial cells and blocks enzymes that manage DNA supercoiling. DNA breaks accumulate, replication stops, and the bacterium dies.",
+   "b": [
+    "Drug inhibits DNA gyrase in Gram-negative bacteria, preventing negative supercoiling of DNA",
+    "Drug inhibits topoisomerase IV in Gram-positive bacteria, preventing chromosome separation",
+    "Blocked DNA repair causes double-strand breaks during replication",
+    "Bacterial cell cannot divide and undergoes bactericidal death",
+    "Concentration-dependent killing means higher peak concentrations improve effect",
+    "Resistant mutants survive when drug levels fall below inhibitory concentration"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Fluoroquinolones are antibacterial drugs, not a disease. They act on bacterial enzymes and do not change human organs directly.",
+   "b": [
+    "Target DNA gyrase in Gram-negative bacteria and topoisomerase IV in Gram-positive bacteria.",
+    "Both enzymes are needed to unwind and rewind bacterial DNA during replication and repair.",
+    "Blocking them causes DNA strand breaks and stops bacterial multiplication, giving bactericidal, concentration-dependent killing.",
+    "Ciprofloxacin reaches high levels in urine, gut, bone and intracellular sites.",
+    "Levofloxacin and moxifloxacin penetrate lung tissue well and cover respiratory pathogens.",
+    "No gross or microscopic human organ changes occur from the drug itself."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "This section lists drug effects rather than symptoms of a single illness.",
+   "b": [
+    "Common effects include nausea, diarrhoea and headache.",
+    "Serious effects include tendinitis and tendon rupture, especially with steroids or older age.",
+    "QT interval prolongation can cause dangerous heart rhythm disturbance.",
+    "Central nervous system effects include insomnia, tremor, confusion and seizures.",
+    "Peripheral neuropathy may cause tingling or pain in hands and feet.",
+    "Avoid in pregnancy, breastfeeding, children and myasthenia gravis because of cartilage and neuromuscular risks."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about prior antibiotic use, tendon problems, heart rhythm issues and neurological symptoms.",
+   "b": [
+    "Record current medicines, especially steroids, antiarrhythmics and other QT-prolonging drugs.",
+    "Ask about allergy to ciprofloxacin, levofloxacin or moxifloxacin.",
+    "Examine joints and tendons for pain, swelling or reduced movement.",
+    "Check pulse and look for palpitations or fainting if QT prolongation is suspected.",
+    "Test sensation and strength in hands and feet if neuropathy is reported.",
+    "Confirm pregnancy status and breastfeeding before prescribing."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests guide choice and safety rather than diagnose the drug class.",
+   "b": [
+    "Send culture before starting when possible to match the drug to the organism.",
+    "Check creatinine to decide if dose adjustment is needed.",
+    "Perform ECG if the patient has heart disease or takes QT-prolonging drugs.",
+    "Inspect tendons if the patient reports limb pain during treatment.",
+    "Review pregnancy test or breastfeeding history in women of childbearing age."
+   ],
+   "t": [
+    {
+     "a": "Culture and sensitivity",
+     "b": "Identifies the organism and shows whether the fluoroquinolone is likely to work."
+    },
+    {
+     "a": "Renal function",
+     "b": "Impaired kidney function may require dose adjustment or avoidance."
+    },
+    {
+     "a": "ECG",
+     "b": "A long QT interval means avoid or use with caution because of rhythm risk."
+    },
+    {
+     "a": "Tendon examination",
+     "b": "Pain or swelling suggests tendinopathy; stop the drug and review."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Fluoroquinolones are antibiotics used for many infections, so the differential depends on the suspected syndrome. This section lists common alternatives when a fluoroquinolone is being considered.",
+   "b": [
+    "Typhoid fever: consider salmonella if fluoroquinolone resistance is suspected; use culture to guide therapy.",
+    "Community-acquired pneumonia: distinguish atypical pathogens from typical bacterial causes before choosing a fluoroquinolone.",
+    "Urinary tract infection: separate uncomplicated cystitis from pyelonephritis; fluoroquinolones are not first-line for simple cystitis.",
+    "Skin and soft-tissue infection: exclude abscess requiring drainage; antibiotics alone may fail without source control.",
+    "Infectious diarrhoea: differentiate invasive bacterial dysentery from self-limiting viral or non-invasive causes.",
+    "Bone or joint infection: distinguish osteomyelitis or septic arthritis from cellulitis; fluoroquinolones alone are often inadequate."
+   ],
+   "t": [
+    {
+     "a": "Culture and sensitivity",
+     "b": "Confirms the organism and shows whether the fluoroquinolone is likely to work or resistance is present."
+    }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Use fluoroquinolones for uncomplicated infections or as step‑down therapy after IV antibiotics. In severe sepsis or multi‑organ failure, reserve for specific indications (e.g., Pseudomonas pneumonia)."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Common indications in East Africa: urinary tract infection, lower respiratory tract infection, travel‑related enteric fever, uncomplicated malaria prophylaxis, and step‑down after IV therapy for sepsis.",
+   "p": "Severity guides whether a fluoroquinolone is appropriate and whether parenteral therapy is needed first. Staging is based on the infection being treated, not on the drug itself.",
    "b": [
-    "UTI (non‑pregnant adults)",
-    "Community‑acquired pneumonia",
-    "Travelers’ diarrhea",
-    "Post‑IV therapy for sepsis"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients receive oral tablets or IV infusion. Symptoms of infection improve rapidly. Side effects may appear within hours to days: tendon pain, QT prolongation, GI upset, or neuro‑psychiatric symptoms.",
-   "b": [
-    "Rapid clinical improvement",
-    "Tendon pain/rupture risk (especially with steroids)",
-    "QT prolongation risk (with other QT‑prolonging drugs)"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Baseline investigations before starting a fluoroquinolone are limited in low‑resource settings. If available, check renal function, electrolytes, and ECG.",
-   "t": [
-    {
-     "a": "Serum creatinine",
-     "b": "Assess renal clearance; dose adjustment needed if impaired"
-    },
-    {
-     "a": "Serum electrolytes (K+, Mg2+)",
-     "b": "Hypokalaemia or hypomagnesaemia increases QT risk"
-    },
-    {
-     "a": "ECG",
-     "b": "Detect baseline QT interval; prolongation >500 ms contraindicates use"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Tendon rupture, QT prolongation, seizures, peripheral neuropathy, and drug interactions are major concerns. Watch for signs of tendon pain, palpitations, or neurological changes.",
-   "b": [
-    "Tendon pain or swelling",
-    "Palpitations or syncope",
-    "Seizure activity",
-    "Peripheral numbness"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Start with the most likely pathogen and local resistance patterns. Use oral fluoroquinolone when the patient is afebrile, improving, and can tolerate oral intake. Monitor for side effects and adjust dose if renal function is impaired.",
-   "b": [
-    "Choose agent based on infection site: ciprofloxacin for UTI, levofloxacin for CAP, moxifloxacin for respiratory"
+    "Uncomplicated infection: mild symptoms, no organ dysfunction; oral therapy may be enough if the organism is susceptible.",
+    "Moderate infection: systemic symptoms or local spread; assess need for broader coverage or parenteral start.",
+    "Severe infection: sepsis, shock, organ failure, or deep tissue involvement; start broad-spectrum parenteral antibiotics urgently.",
+    "Pseudomonas infection: higher risk in bronchiectasis, hospital-acquired pneumonia, or neutropenia; use an anti-pseudomonal fluoroquinolone only if susceptible.",
+    "Intracellular infection: organisms such as salmonella may require prolonged therapy and careful follow-up.",
+    "Recurrent or relapsed infection: suggests resistance, inadequate source control, or an underlying anatomical problem."
    ],
    "t": [
     {
-     "a": "Dose adjustment",
-     "b": "Reduce dose if creatinine clearance <30 mL/min; avoid if <10 mL/min"
+     "a": "Sepsis screening",
+     "b": "Identifies organ dysfunction or shock and determines escalation to parenteral therapy and critical care."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑evaluate clinical response after 48–72 h. Stop therapy if no improvement or if side effects develop. Prevent resistance by using narrow‑spectrum agents when possible and completing the full course.",
+   "h": "Management, step by step",
+   "p": "Management starts with confirming that a fluoroquinolone is the right choice, then checking safety before starting treatment. Review response and switch or stop as indicated.",
    "b": [
-    "Clinical reassessment at 48–72 h",
-    "Discontinue if no improvement"
+    "Confirm the likely infection and obtain relevant cultures before starting antibiotics whenever possible.",
+    "Check for contraindications: pregnancy, childhood, myasthenia gravis, and known tendon or QT-prolongation risk.",
+    "Choose the fluoroquinolone matched to the likely organism: ciprofloxacin for gram-negative or pseudomonas, levofloxacin or moxifloxacin for respiratory infections.",
+    "Start parenteral therapy for severe illness, then switch to oral once afebrile, improving, and able to tolerate intake.",
+    "Counsel the patient to report tendon pain, diarrhoea, dizziness, palpitations, or new neurological symptoms.",
+    "Review culture results and narrow or stop therapy; avoid prolonged or repeated courses without clear indication."
+   ],
+   "t": [
+    {
+     "a": "Clinical review",
+     "b": "Checks fever, symptoms, and adverse effects to decide whether to continue, switch, or stop the antibiotic."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other broad‑spectrum oral antibiotics such as macrolides (azithromycin) or trimethoprim‑sulfamethoxazole. Fluoroquinolones differ by mechanism and side‑effect profile.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Fluoroquinolones are bactericidal antibiotics that block bacterial DNA replication. They have excellent oral bioavailability but important safety restrictions.",
    "b": [
-    "Azithromycin – macrolide, different resistance patterns"
+    "Mechanism: inhibit DNA gyrase and topoisomerase IV, causing DNA strand breaks and bacterial death; killing is concentration-dependent.",
+    "Absorption: near-complete oral bioavailability, so oral and intravenous routes are often interchangeable.",
+    "Metabolism: mainly hepatic; elimination is largely renal, so accumulation can occur in kidney impairment.",
+    "Adverse effects: tendinopathy or rupture, QT prolongation, seizures, peripheral neuropathy, and Clostridioides difficile diarrhoea.",
+    "Contraindications: pregnancy, children unless specialist-indicated, and myasthenia gravis because of neuromuscular blockade.",
+    "Interactions: avoid with drugs that prolong QT; antacids, iron, calcium, and multivitamins reduce absorption if taken together.",
+    "Monitoring: renal function, QT interval, tendon symptoms, neurological symptoms, and culture response."
+   ],
+   "t": [
+    {
+     "a": "Ciprofloxacin",
+     "b": "Best for gram-negative infections including Pseudomonas; largely renally excreted."
+    },
+    {
+     "a": "Levofloxacin",
+     "b": "Commonly used for respiratory infections; broader gram-positive coverage than ciprofloxacin."
+    },
+    {
+     "a": "Moxifloxacin",
+     "b": "Strong respiratory and anaerobic activity; not renally excreted, so less urinary use."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Renal impairment may be underestimated if only serum creatinine is checked; urine output and cystatin‑C can provide better assessment. QT prolongation may be masked by electrolyte abnormalities.",
+   "h": "Complications and red flags",
+   "p": "Fluoroquinolones kill bacteria by blocking DNA gyrase and topoisomerase IV, but they can damage human tissues. Watch for tendon rupture, QT prolongation, seizures, peripheral neuropathy, and severe hypersensitivity.",
    "b": [
-    "Serum creatinine alone may miss early renal dysfunction"
+    "Tendon pain or rupture, especially Achilles, increases with steroids, older age, and kidney disease; stop the drug at first pain.",
+    "QT prolongation can cause torsades; avoid with other QT-prolonging drugs and check ECG if risk factors exist.",
+    "Seizures may occur, particularly with high doses, kidney impairment, or prior neurological disease.",
+    "Peripheral neuropathy presents as burning, tingling, or numbness and may persist after stopping.",
+    "Severe skin reactions such as Stevens-Johnson syndrome require immediate withdrawal and urgent care.",
+    "Clostridioides difficile colitis can follow any broad-spectrum antibiotic; suspect with diarrhoea after treatment."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Fluoroquinolones cross the placenta, enter breast milk, and accumulate when kidney function falls. Their safety varies by age, pregnancy, and organ function.",
+   "b": [
+    "Pregnancy: avoid because of possible fetal cartilage damage; use only if no safer option exists.",
+    "Breastfeeding: avoid or stop nursing because the drug passes into milk and may affect the infant.",
+    "Newborns and children: avoid routinely due to cartilage and joint toxicity; reserve for specific infections with expert advice.",
+    "Older people: higher risk of tendon rupture, confusion, falls, and QT prolongation; use lowest necessary course.",
+    "Kidney disease: reduce dose and interval based on creatinine clearance to avoid accumulation and toxicity.",
+    "Liver disease: use with caution; some agents are mainly hepatically cleared and may worsen encephalopathy.",
+    "HIV: check for interactions with antiretrovirals and QT-prolonging medicines before prescribing."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing harm means choosing the right drug, checking for interactions, and reviewing the patient during and after treatment. Resistance limits future options.",
+   "b": [
+    "Primary prevention: use only for proven or strongly suspected susceptible infections; avoid unnecessary broad-spectrum use.",
+    "Secondary prevention: review at 48 to 72 hours, switch to narrow therapy once culture results are available, and stop if not needed.",
+    "Tertiary prevention: monitor tendon, nerve, heart rhythm, and blood sugar during and after treatment; report adverse events.",
+    "Vaccination: no vaccine targets fluoroquinolone use; routine immunisation reduces infections that might otherwise need these drugs.",
+    "Screening: check pregnancy status, kidney function, current medicines, and QT risk before starting.",
+    "Public health: restrict fluoroquinolone use in local guidelines to slow resistance and preserve second-line options."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Tendon rupture",
-  "Severe QT prolongation (syncope, arrhythmia)",
-  "Seizure",
-  "Severe allergic reaction"
+  "Tendon pain or sudden inability to bear weight",
+  "Severe diarrhoea with blood or mucus",
+  "Irregular heartbeat, fainting, or chest pain",
+  "New confusion, tremor, or seizure",
+  "Yellow eyes or skin with dark urine",
+  "Rash with blisters or peeling skin",
+  "Difficulty breathing or swelling of the face"
  ],
  "faq": [
   {
-   "q": "Why avoid fluoroquinolones in children and pregnancy?",
-   "a": "They can damage cartilage and cause fetal malformations; safer alternatives exist."
+   "q": "What do fluoroquinolones treat?",
+   "a": "They treat susceptible bacterial infections such as urinary tract infections, some respiratory infections, intra-abdominal infections, bone and joint infections, and certain diarrhoeal diseases, depending on local resistance patterns."
   },
   {
-   "q": "What is the main resistance mechanism?",
-   "a": "Mutations in gyrA or parC genes reduce drug binding; plasmid‑mediated qnr genes also confer resistance."
+   "q": "Why are they avoided in children and pregnancy?",
+   "a": "They can damage developing cartilage and joints, so they are generally avoided unless no safer effective option exists."
   },
   {
-   "q": "Can I use a fluoroquinolone for malaria prophylaxis?",
-   "a": "Yes, ciprofloxacin or levofloxacin are effective for travelers’ malaria prophylaxis in low‑resource settings."
+   "q": "Can they be taken with food?",
+   "a": "Yes, but avoid dairy products, antacids, iron, calcium, or zinc supplements around the time of dosing because they reduce absorption."
+  },
+  {
+   "q": "What serious side effects should I watch for?",
+   "a": "Tendon rupture, QT prolongation, seizures, peripheral neuropathy, severe diarrhoea, and liver injury."
+  },
+  {
+   "q": "What should I do if I miss a dose?",
+   "a": "Take it as soon as you remember unless it is almost time for the next dose; do not take two doses together."
   }
  ],
  "exam": [
-  "A 35‑year‑old woman with uncomplicated cystitis is afebrile after 48 h of IV ceftriaxone. What is the next best step? — Switch to oral ciprofloxacin if no contraindications; monitor renal function and electrolytes.",
-  "A patient on levofloxacin develops sudden tendon pain in the Achilles tendon. What should you do? — Discontinue the drug, refer for orthopedic assessment, and avoid other tendon‑stress activities.",
-  "A patient on levofloxacin and a macrolide develops QT prolongation. What is the safest management? — Stop one of the QT‑prolonging drugs, correct electrolytes, and consider an alternative antibiotic.",
-  "A 45‑year‑old HIV‑positive patient on antiretroviral therapy presents with a urinary tract infection. Which fluoroquinolone is preferred? — Ciprofloxacin, considering its activity against Gram‑negative organisms and minimal drug‑drug interactions.",
-  "A patient on ciprofloxacin develops a seizure. What is the likely cause and immediate action? — Seizure risk is increased by hypokalaemia; correct electrolytes and discontinue the drug.",
-  "A 30‑year‑old pregnant woman with a urinary tract infection is prescribed a fluoroquinolone. What is the recommended alternative? — Trimethoprim‑sulfamethoxazole or nitrofurantoin, avoiding fluoroquinolones."
+  "What is the mechanism of action of fluoroquinolones? — They inhibit DNA gyrase and topoisomerase IV, preventing DNA replication and repair, causing bactericidal concentration-dependent killing.",
+  "Which fluoroquinolone has no urinary excretion? — Moxifloxacin is eliminated mainly through non-renal routes and is not suitable for urinary tract infections.",
+  "Why are fluoroquinolones avoided in myasthenia gravis? — They can worsen neuromuscular blockade and precipitate severe weakness or respiratory failure.",
+  "What distinguishes ciprofloxacin from levofloxacin and moxifloxacin? — Ciprofloxacin has strong Gram-negative and Pseudomonas activity; levofloxacin is used for respiratory infections; moxifloxacin has poor urinary excretion.",
+  "What are the major adverse effects? — Tendinopathy and rupture, QT prolongation, seizures, peripheral neuropathy, and Clostridioides difficile infection.",
+  "How does resistance develop? — Chromosomal gyrA mutations, efflux pumps, and plasmid-mediated qnr genes reduce drug binding or intracellular accumulation.",
+  "When can a patient switch from intravenous to oral therapy? — Once afebrile, clinically improving, and able to tolerate oral intake, because oral bioavailability is nearly complete.",
+  "What drug interactions are important? — Antacids, iron, calcium, zinc, and multivalent cations reduce absorption; some drugs increase QT prolongation risk.",
+  "Why should fluoroquinolones be used cautiously with corticosteroids? — The combination increases the risk of tendinopathy and tendon rupture.",
+  "What counselling should be given about sunlight? — Photosensitivity can occur; advise sun protection and avoidance of excessive sun exposure.",
+  "What monitoring is needed in patients with cardiac risk? — Assess QT interval and electrolytes before and during treatment in those at risk of arrhythmia.",
+  "How are fluoroquinolones dosed? — Once or twice daily to maximise peak concentration, reflecting concentration-dependent killing."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe pneumonia is started on levofloxacin. Which mechanism best explains its bactericidal activity?",
+   "o": [
+    "Inhibits cell wall synthesis",
+    "Inhibits DNA gyrase and topoisomerase IV",
+    "Inhibits 50S ribosomal subunit",
+    "Inhibits folate synthesis",
+    "Disrupts cell membrane"
+   ],
+   "a": 1,
+   "e": "Fluoroquinolones block DNA gyrase and topoisomerase IV, preventing DNA replication and repair. The other options describe beta-lactams, macrolides, trimethoprim-sulfamethoxazole, and polymyxins."
+  },
+  {
+   "q": "Which feature best describes fluoroquinolone killing?",
+   "o": [
+    "Time-dependent, maximise time above MIC",
+    "Concentration-dependent, maximise peak concentration",
+    "Independent of concentration",
+    "Only effective intravenously",
+    "Requires food for absorption"
+   ],
+   "a": 1,
+   "e": "Fluoroquinolones show concentration-dependent killing, so peak concentration matters. Oral bioavailability is near complete, making oral and IV often equivalent."
+  },
+  {
+   "q": "A patient develops Achilles tendon pain while taking ciprofloxacin and prednisolone. Which adverse effect is most likely?",
+   "o": [
+    "Tendinopathy or tendon rupture",
+    "Peripheral neuropathy",
+    "QT prolongation",
+    "Seizure",
+    "Hepatitis"
+   ],
+   "a": 0,
+   "e": "Fluoroquinolones cause tendinopathy and rupture, risk increased with corticosteroids. QT prolongation, neuropathy, and seizures are separate adverse effects."
+  },
+  {
+   "q": "Which statement about moxifloxacin is correct?",
+   "o": [
+    "Primarily excreted unchanged in urine",
+    "Best for Pseudomonas aeruginosa",
+    "No significant urinary excretion",
+    "Contraindicated in respiratory infection",
+    "Requires dose adjustment in all renal failure"
+   ],
+   "a": 2,
+   "e": "Moxifloxacin is not significantly renally excreted, unlike ciprofloxacin and levofloxacin. It has poor Pseudomonas activity and is used for respiratory infections."
+  },
+  {
+   "q": "Which mechanism explains plasmid-mediated fluoroquinolone resistance?",
+   "o": [
+    "qnr genes protecting DNA gyrase",
+    "Altered penicillin-binding proteins",
+    "Beta-lactamase production",
+    "Methylation of 23S rRNA",
+    "Thickened cell wall"
+   ],
+   "a": 0,
+   "e": "qnr genes encode proteins that protect DNA gyrase and topoisomerase IV from fluoroquinolones. The other mechanisms cause resistance to different antibiotic classes."
+  },
+  {
+   "q": "A patient with myasthenia gravis is prescribed ciprofloxacin. What is the main concern?",
+   "o": [
+    "Worsening neuromuscular blockade",
+    "Severe hypoglycaemia",
+    "Acute liver failure",
+    "Tendon rupture only",
+    "Corneal deposits"
+   ],
+   "a": 0,
+   "e": "Fluoroquinolones can worsen neuromuscular blockade in myasthenia gravis and are generally avoided. Tendon rupture is a separate risk."
+  },
+  {
+   "q": "A patient with community-acquired pneumonia is started on levofloxacin. Which mechanism best explains its bactericidal activity?",
+   "o": [
+    "Inhibits cell wall synthesis",
+    "Inhibits DNA gyrase and topoisomerase IV",
+    "Inhibits ribosomal protein synthesis",
+    "Disrupts cell membrane integrity",
+    "Inhibits folate synthesis"
+   ],
+   "a": 1,
+   "e": "Levofloxacin inhibits DNA gyrase and topoisomerase IV, preventing DNA replication and repair. The other options describe mechanisms of beta-lactams, macrolides, polymyxins, and sulfonamides."
+  },
+  {
+   "q": "Which fluoroquinolone is preferred for a patient with severe renal impairment and pneumonia because it has no significant urinary excretion?",
+   "o": [
+    "Ciprofloxacin",
+    "Levofloxacin",
+    "Moxifloxacin",
+    "Ofloxacin",
+    "Norfloxacin"
+   ],
+   "a": 2,
+   "e": "Moxifloxacin is eliminated mainly by the biliary route and lacks significant urinary excretion. Ciprofloxacin, levofloxacin, ofloxacin, and norfloxacin rely more on renal clearance."
+  },
+  {
+   "q": "A patient on ciprofloxacin develops severe Achilles tendon pain. Which co-prescribed drug most increases this risk?",
+   "o": [
+    "Paracetamol",
+    "Systemic corticosteroid",
+    "Omeprazole",
+    "Metformin",
+    "Amlodipine"
+   ],
+   "a": 1,
+   "e": "Systemic corticosteroids increase fluoroquinolone-associated tendinopathy and rupture risk. The others are not established major risk modifiers for this adverse effect."
+  },
+  {
+   "q": "Which patient should not receive a fluoroquinolone?",
+   "o": [
+    "65-year-old with hypertension",
+    "28-year-old pregnant woman",
+    "50-year-old with diabetes",
+    "40-year-old with gout",
+    "70-year-old with atrial fibrillation"
+   ],
+   "a": 1,
+   "e": "Fluoroquinolones are contraindicated in pregnancy due to potential cartilage toxicity. The other conditions are not absolute contraindications."
+  },
+  {
+   "q": "A child with suspected shigellosis needs oral step-down therapy. Why should a fluoroquinolone be avoided?",
+   "o": [
+    "Poor oral bioavailability",
+    "Risk of cartilage damage",
+    "High cost only",
+    "Ineffective against Shigella",
+    "Causes severe hypoglycaemia"
+   ],
+   "a": 1,
+   "e": "Fluoroquinolones are avoided in children because of the risk of articular cartilage damage. They generally have good oral bioavailability and can be active against Shigella."
+  },
+  {
+   "q": "A patient develops palpitations and syncope while taking moxifloxacin. Which adverse effect is most likely responsible?",
+   "o": [
+    "QT prolongation",
+    "Hepatitis",
+    "Tendinopathy",
+    "Peripheral neuropathy",
+    "Hypoglycaemia"
+   ],
+   "a": 0,
+   "e": "Moxifloxacin can prolong the QT interval, predisposing to torsades de pointes, palpitations, and syncope. The other listed effects do not typically cause this acute rhythm presentation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name two fluoroquinolones and state their main spectrum difference.",
+   "marks": 5,
+   "answer": "Ciprofloxacin covers Gram-negative bacteria including Pseudomonas. Levofloxacin covers respiratory pathogens including Streptococcus pneumoniae. Moxifloxacin has no urinary excretion."
+  },
+  {
+   "q": "State the mechanism of action of fluoroquinolones.",
+   "marks": 5,
+   "answer": "They inhibit DNA gyrase in Gram-negative bacteria and topoisomerase IV in Gram-positive bacteria. This prevents DNA supercoiling and relaxation, causes DNA strand breaks, stops replication and repair, and is bactericidal."
+  },
+  {
+   "q": "List four serious adverse effects of fluoroquinolones.",
+   "marks": 5,
+   "answer": "Tendinopathy or tendon rupture, QT prolongation, seizures, and peripheral neuropathy."
+  },
+  {
+   "q": "Name two groups in whom fluoroquinolones are contraindicated.",
+   "marks": 5,
+   "answer": "Children and pregnant women. They are also avoided in myasthenia gravis because they worsen neuromuscular blockade."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe fluoroquinolones under mechanism, spectrum, clinical use, adverse effects, resistance and precautions.",
+   "marks": 20,
+   "answer": "**Mechanism of action (4 marks)** Fluoroquinolones inhibit DNA gyrase (topoisomerase II) in Gram-negative bacteria and topoisomerase IV in Gram-positive bacteria. This prevents DNA supercoiling and relaxation, produces DNA strand breaks, stops bacterial replication and repair, and causes bactericidal, concentration-dependent killing. Oral bioavailability is near complete, so oral and intravenous routes are often equivalent, with good tissue, bone and intracellular penetration. **Spectrum and examples (4 marks)** Ciprofloxacin has strong Gram-negative activity including Pseudomonas. Levofloxacin is used for respiratory infections including Streptococcus pneumoniae. Moxifloxacin is not excreted in the urine and is used for respiratory and some other infections. **Clinical use (4 marks)** They are used for selected urinary, respiratory, gastrointestinal and bone infections, and may be used as oral step-down therapy once a patient is afebrile, improving and tolerating oral intake. Local resistance patterns should guide choice. **Adverse effects (4 marks)** Important adverse effects include tendinopathy and tendon rupture, risk increased with corticosteroids, QT prolongation, seizures and peripheral neuropathy. They are generally avoided in children, pregnancy and myasthenia gravis. **Resistance and precautions (4 marks)** Resistance arises through gyrA mutations, efflux pumps and plasmid-mediated qnr genes. Use only when indicated, check local susceptibility, avoid in contraindicated groups, and monitor for tendon pain, rhythm disturbance, neurological symptoms and superinfection."
+  }
  ],
  "related": [
-  "Antimicrobial stewardship",
-  "Drug–drug interactions",
-  "Tendon injury",
-  "QT prolongation",
-  "Renal dose adjustment",
-  "Pseudomonas aeruginosa",
-  "Travelers’ diarrhea"
+  "Urinary tract infection",
+  "Community-acquired pneumonia",
+  "Intra-abdominal infection",
+  "Osteomyelitis",
+  "Septic arthritis",
+  "Infective diarrhoea",
+  "Typhoid fever",
+  "Tendinopathy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-03",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,171 +1,498 @@
 {
  "medical": true,
- "title": "Ovarian Cancer",
+ "clinicalScope": "Epithelial ovarian cancer in adult women presenting to East African and low-resource hospitals.",
+ "title": "Ovarian Cancer Pathology",
  "subject": "Pathology",
- "summary": "Ovarian cancer is a malignant epithelial tumour, most often serous cystadenocarcinoma. Diagnosis relies on imaging, tumour markers and histology, and staging follows FIGO. Management combines surgery and platinum‑taxane chemotherapy, adapted to low‑resource settings.",
+ "summary": "Ovarian cancer is a malignant tumour that starts in the ovary and can spread within the abdomen. It most often arises from the surface epithelium, especially the serous type, and is confirmed by histology after imaging and tumour marker testing.",
  "aka": [
   "Epithelial ovarian carcinoma",
-  "Serous ovarian cancer"
+  "Ovarian carcinoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Ovarian surface epithelium, most often serous cells"
+  },
+  {
+   "a": "Red flag",
+   "b": "New persistent abdominal bloating with pelvic or abdominal mass"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Histology showing malignant epithelial cells invading stroma"
+  },
+  {
+   "a": "Treatment",
+   "b": "Cytoreductive surgery followed by platinum-based chemotherapy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A malignant tumour arising from ovarian surface epithelium, most commonly high‑grade serous carcinoma. Diagnosis requires tissue confirmation, usually after imaging identifies a complex adnexal mass.",
+   "h": "Definition and classification",
+   "p": "Ovarian cancer is a malignant neoplasm of the ovary, most commonly epithelial in origin. It is classified by cell of origin into epithelial, sex-cord stromal and germ-cell tumours.",
    "b": [
-    "Complex cystic or solid‑cystic ovarian mass on ultrasound or CT",
-    "Elevated CA‑125 (supports but not diagnostic)",
-    "Histology showing papillary structures with atypia and stromal invasion"
+    "Epithelial tumours arise from ovarian surface epithelium and cause most ovarian cancer deaths.",
+    "Serous carcinoma is the commonest epithelial subtype, followed by endometrioid, clear cell and mucinous carcinoma.",
+    "High-grade serous carcinoma is aggressive and often presents at an advanced FIGO stage.",
+    "Sex-cord stromal tumours come from granulosa or theca cells and may produce hormones.",
+    "Germ-cell tumours arise from primordial germ cells and occur more often in younger women.",
+    "Borderline tumours have atypical proliferation without stromal invasion and carry a better prognosis."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging uses the FIGO system (I‑IV) based on surgical findings of tumour spread.",
+   "h": "Epidemiology and risk factors",
+   "p": "Epithelial ovarian cancer mainly affects women after menopause, though it can occur younger. Risk rises with age, nulliparity, family history and inherited BRCA1 or BRCA2 pathogenic variants.",
    "b": [
-    "Stage I: confined to ovaries",
-    "Stage II: pelvic extension",
-    "Stage III: peritoneal implants or lymph nodes",
-    "Stage IV: distant metastases (e.g., liver, lung)"
+    "Risk increases with age and is highest after menopause.",
+    "Nulliparity and never breastfeeding increase lifetime risk.",
+    "Oral contraceptive use lowers risk with longer duration of use.",
+    "Family history of breast or ovarian cancer suggests inherited susceptibility.",
+    "BRCA1 or BRCA2 pathogenic variants markedly increase ovarian and breast cancer risk.",
+    "Lynch syndrome raises risk through mismatch-repair gene pathogenic variants.",
+    "Endometriosis is linked to endometrioid and clear-cell ovarian carcinoma.",
+    "In Kenya and East Africa, many women present late because imaging and pathology services are limited."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most cases are sporadic; hereditary factors dominate the remainder.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "Many high-grade serous carcinomas may begin in the fimbria of the fallopian tube as serous tubal intraepithelial carcinoma. Other types arise directly from ovarian epithelium or endometriosis.",
    "b": [
-    "BRCA1/2 pathogenic variants – highest risk",
-    "Family history of breast/ovarian cancer",
-    "Nulliparity, early menarche, late menopause",
-    "Endometriosis (clear‑cell subtype)",
-    "Tobacco, obesity – modest risk"
+    "Serous tubal intraepithelial carcinoma shows p53 mutation and Ki-67 proliferation in tubal fimbria.",
+    "High-grade serous carcinoma commonly carries TP53 pathogenic variants and genomic instability.",
+    "Endometrioid carcinoma may arise from endometriosis and often carries ARID1A or PIK3CA mutations.",
+    "Clear-cell carcinoma is associated with endometriosis and frequently shows HNF1B changes.",
+    "Mucinous carcinoma may resemble gastrointestinal tumours and can show KRAS mutations.",
+    "Germ-cell tumours come from primordial germ cells and may show isochromosome 12p.",
+    "Sex-cord stromal tumours arise from sex-cord stroma and may show FOXL2 mutations in adult granulosa tumours."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Symptoms are vague and often late, leading to delayed presentation in low‑resource settings.",
+   "h": "Molecular pathogenesis",
+   "p": "Tumour development results from accumulated genetic changes that disrupt growth control, DNA repair and cell death. These alterations guide diagnosis, prognosis and targeted treatment choices.",
    "b": [
-    "Abdominal distension or bloating",
-    "Early satiety, weight loss",
-    "Pelvic or back pain",
-    "Ascites (fluid accumulation)",
-    "Irregular vaginal bleeding if tumour invades uterus"
-   ]
-  },
-  {
-   "h": "Investigations",
+    "BRCA1 and BRCA2 impair homologous recombination DNA repair and increase cancer risk.",
+    "TP53 mutations are nearly universal in high-grade serous carcinoma.",
+    "BRCAness describes tumours with homologous-repair deficiency without a germline BRCA variant.",
+    "PARP inhibitors exploit defective DNA repair in BRCA-mutated or BRCAness tumours.",
+    "Mismatch-repair deficiency causes microsatellite instability in some endometrioid carcinomas.",
+    "KRAS mutations occur in mucinous and low-grade serous pathways.",
+    "HNF1B alterations are common in clear-cell carcinoma.",
+    "FOXL2 mutations characterise adult granulosa cell tumours."
+   ],
    "t": [
     {
-     "a": "Trans‑abdominal pelvic ultrasound",
-     "b": "Is the mass cystic, solid, or complex? → Complex solid‑cystic lesions raise suspicion for malignancy."
+     "a": "CA-125 blood test",
+     "b": "Supports suspicion but is non-specific and must not diagnose ovarian cancer alone."
     },
     {
-     "a": "Serum CA‑125",
-     "b": "Is the tumour marker elevated? → High CA‑125 supports ovarian cancer but can be raised in benign conditions; a normal result does not exclude disease."
+     "a": "Pelvic ultrasound or CT",
+     "b": "Shows complex cystic or solid-cystic ovarian mass needing further assessment."
     },
     {
-     "a": "CT abdomen/pelvis (if available)",
-     "b": "Is there evidence of spread (peritoneal implants, lymph nodes)? → Guides surgical planning and staging."
+     "a": "Histology",
+     "b": "Confirms malignant epithelial cells with stromal invasion and defines subtype."
     },
     {
-     "a": "Diagnostic paracentesis (if ascites present)",
-     "b": "Are malignant cells present? → Positive cytology upstages to FIGO III/IV."
-    },
-    {
-     "a": "Core needle or laparoscopic biopsy",
-     "b": "What is the histologic subtype? → Determines prognosis and chemotherapy choice."
-    },
-    {
-     "a": "Genetic testing for BRCA1/2 (if feasible)",
-     "b": "Is a pathogenic variant present? → Influences counselling, surveillance and eligibility for PARP inhibitors."
+     "a": "FIGO staging",
+     "b": "Stage I confined to ovaries, II pelvic extension, III peritoneal or nodal spread, IV distant metastases."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from tumour burden and treatment.",
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Ovarian cancer is a malignant epithelial tumour, most often serous cystadenocarcinoma. It arises from the ovary and may involve the fallopian tube, uterus and peritoneum.",
    "b": [
-    "Rapidly enlarging abdomen → bowel obstruction",
-    "Severe ascites → respiratory compromise",
-    "Venous thromboembolism – hypercoagulable state",
-    "Chemotherapy‑induced neutropenia → infection risk"
+    "Gross: unilateral or bilateral solid, cystic or solid-cystic ovarian mass with papillary surface projections.",
+    "Microscopy: papillary structures lined by atypical cells with stromal invasion and high nuclear grade.",
+    "Organs affected: ovaries, fallopian tubes, uterus, omentum and peritoneal cavity.",
+    "Low-resource note: histology confirmation may be limited where pathology services are unavailable."
    ]
   },
   {
-   "h": "Management",
-   "p": "Goal is maximal cytoreduction followed by systemic therapy; adapt to resource limits.",
+   "h": "Clinical features: local, spread and general",
+   "p": "Symptoms are often vague and appear late, causing delayed presentation in many low-resource hospitals.",
    "b": [
-    "Primary debulking surgery (total hysterectomy, bilateral salpingo‑oophorectomy, omentectomy) when operable",
-    "Neoadjuvant platinum‑taxane chemotherapy if tumour unresectable",
-    "Adjuvant carboplatin + paclitaxel for 6 cycles (standard; avoid if severe neuropathy)",
-    "Consider intraperitoneal chemotherapy where expertise exists",
-    "Supportive care: manage ascites (paracentesis), pain, nutrition"
+    "Local: abdominal or pelvic pain, abdominal distension and a palpable pelvic or abdominal mass.",
+    "Spread: urinary frequency or bowel change from bladder or rectal compression.",
+    "General: early satiety, weight loss, fatigue and abdominal swelling from ascites.",
+    "Classic finding: shifting dullness, where fluid moves to the dependent flank making that side dull and the upper side resonant.",
+    "Red flag: persistent bloating with pelvic mass in a postmenopausal woman."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term surveillance detects recurrence; primary prevention focuses on risk reduction.",
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Ovarian cancer spreads by direct extension, lymphatic drainage and haematogenous routes to characteristic sites.",
    "b": [
-    "CA‑125 and clinical exam every 3‑4 months for 2 years, then 6‑monthly",
-    "Ultrasound if CA‑125 rises or symptoms recur",
-    "Risk‑reducing salpingo‑oophorectomy for BRCA carriers after childbearing",
-    "Oral contraceptives reduce risk; counsel on benefits vs. thrombotic risk"
+    "Direct: spreads to uterus, fallopian tubes, bladder, rectum and pelvic peritoneum.",
+    "Lymphatic: drains to pelvic and para-aortic lymph nodes.",
+    "Blood: haematogenous spread to liver, lung and distant peritoneum.",
+    "Usual metastasis sites: omentum, peritoneal implants, liver surface and lungs.",
+    "Low-resource note: staging may rely on clinical and ultrasound findings when CT is unavailable."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other pelvic masses can mimic ovarian cancer.",
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis combines imaging, tumour markers and histology; CA-125 supports but does not confirm cancer.",
    "b": [
-    "Benign ovarian cysts – usually unilocular, thin‑walled, no solid nodules",
-    "Uterine fibroids – arise from uterus, not ovary, and have characteristic shadowing",
-    "Tuberculosis pelvic involvement – may cause adnexal mass with caseating necrosis"
+    "Pelvic ultrasound: identifies complex cystic or solid-cystic ovarian mass; guides further referral.",
+    "CA-125: elevated levels support suspicion but are non-specific and not diagnostic alone.",
+    "CT abdomen and pelvis: shows peritoneal implants, omental caking and lymph node enlargement.",
+    "Histology: papillary structures with atypia and stromal invasion confirm malignant epithelial tumour.",
+    "FIGO staging: Stage I confined to ovaries, Stage II pelvic extension, Stage III peritoneal implants or nodes, Stage IV distant metastases."
+   ],
+   "t": [
+    {
+     "a": "Pelvic ultrasound",
+     "b": "Answers whether an ovarian mass is present; complex cystic or solid-cystic appearance raises suspicion."
+    },
+    {
+     "a": "CA-125",
+     "b": "Answers tumour marker support; elevated but non-specific, not diagnostic alone."
+    },
+    {
+     "a": "CT abdomen and pelvis",
+     "b": "Answers extent of spread; peritoneal implants, omental caking or nodes suggest advanced disease."
+    },
+    {
+     "a": "Histology",
+     "b": "Answers definitive diagnosis; papillary structures with atypia and stromal invasion confirm cancer."
+    },
+    {
+     "a": "FIGO staging",
+     "b": "Answers disease stage; Stage I ovaries only, Stage II pelvis, Stage III peritoneum or nodes, Stage IV distant."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain findings are not specific.",
+   "h": "Differential diagnosis",
+   "p": "Ovarian cancer must be distinguished from benign and other pelvic masses that can mimic its symptoms and imaging. Plain language: a lump in the ovary is not always cancer; many are harmless cysts or growths from nearby organs.",
    "b": [
-    "CA‑125 can be raised in endometriosis, pelvic inflammatory disease, pregnancy",
-    "Normal CA‑125 early in disease – do not rule out cancer"
+    "Serous cystadenoma: benign epithelial ovarian tumour, usually smooth and unilateral.",
+    "Mature cystic teratoma: benign germ-cell tumour, often contains fat or calcifications on imaging.",
+    "Endometrioma: blood-filled cyst from endometriosis, causes chronic pelvic pain.",
+    "Ectopic pregnancy: positive pregnancy test with pain and possible bleeding in reproductive-age women.",
+    "Tubo-ovarian abscess: fever and pelvic tenderness, often after infection.",
+    "Uterine fibroids: solid uterine masses, distinct from ovarian origin on imaging."
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "FIGO staging defines how far ovarian cancer has spread and guides surgery and chemotherapy. Plain language: stage describes whether the tumour is inside the ovary, has spread in the pelvis, reached the abdomen or lymph nodes, or spread to distant organs.",
+   "b": [
+    "Stage I: cancer confined to one or both ovaries, with or without capsular rupture.",
+    "Stage II: tumour involves one or both ovaries with pelvic extension below the pelvic brim.",
+    "Stage III: cancer spreads to the peritoneum outside the pelvis or to retroperitoneal lymph nodes.",
+    "Stage IV: distant metastases, including parenchymal liver metastases or pleural cytology positive for cancer.",
+    "High-grade serous carcinoma is the most common aggressive epithelial subtype.",
+    "Grade reflects cellular differentiation and atypia; high grade grows and spreads faster."
+   ]
+  },
+  {
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment combines maximal safe surgery with platinum-based chemotherapy, usually carboplatin plus paclitaxel. Plain language: surgeons remove as much tumour as possible, then medicines kill remaining cancer cells; radiotherapy is rarely used for ovarian cancer.",
+   "b": [
+    "Stage I: hysterectomy, bilateral salpingo-oophorectomy and staging; chemotherapy for high-risk or high-grade disease.",
+    "Stages II-IV: cytoreductive surgery aiming for no visible residual disease, followed by combination chemotherapy.",
+    "Neoadjuvant chemotherapy may shrink tumour before interval debulking when upfront surgery is not feasible.",
+    "Radiotherapy has limited role and is reserved for selected palliation or rare localised recurrence.",
+    "Multidisciplinary team review guides sequencing and suitability for surgery in low-resource settings.",
+    "Follow-up uses clinical review, imaging and CA-125 trends, recognising CA-125 is non-specific."
+   ]
+  },
+  {
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Platinum agents and taxanes damage cancer cell division through different mechanisms. Plain language: one drug locks cancer DNA so it cannot copy, while the other stops the cell skeleton from breaking down during division.",
+   "b": [
+    "Carboplatin: platinum alkylating-like agent forming DNA crosslinks, causing cell death.",
+    "Carboplatin is renally cleared; cumulative dose can cause dose-limiting myelosuppression, especially thrombocytopenia.",
+    "Paclitaxel: taxane stabilising microtubules and blocking mitotic arrest, leading to apoptosis.",
+    "Paclitaxel is hepatically metabolised and can cause peripheral neuropathy, myelosuppression and hypersensitivity.",
+    "Prevent hypersensitivity with premedication and monitor blood counts, renal function and neuropathy.",
+    "Monitor CA-125 and imaging to assess response and detect recurrence."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Ovarian cancer can cause sudden problems that need urgent hospital care. These include bowel blockage, fluid build-up, blood clots and bleeding from tumour rupture.",
+   "b": [
+    "Malignant bowel obstruction causes cramping pain, vomiting and inability to pass stool or gas.",
+    "Ascites makes the abdomen tense and swollen; shifting dullness means fluid moves to the dependent flank when the patient turns.",
+    "Tumour rupture or bleeding can cause acute abdominal pain and shock from blood loss.",
+    "Venous thromboembolism may present as leg swelling and pain or sudden breathlessness.",
+    "Malignant pleural effusion causes breathlessness and reduced air entry at the lung base.",
+    "Neutropenic sepsis during chemotherapy presents as fever with low neutrophil count."
+   ],
+   "t": [
+    {
+     "a": "Abdominal ultrasound or CT",
+     "b": "Shows ascites, peritoneal deposits, bowel obstruction or liver metastases."
+    },
+    {
+     "a": "Full blood count and C-reactive protein",
+     "b": "Helps detect infection or neutropenia during chemotherapy."
+    }
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "There is no proven population screening test for ovarian cancer in women without symptoms. Follow-up after treatment checks for recurrence using symptoms, examination, CA-125 and imaging. Prognosis depends mainly on FIGO stage at diagnosis.",
+   "b": [
+    "CA-125 is raised in many ovarian cancers but is non-specific and must not be used alone to diagnose.",
+    "Pelvic examination is not an effective screening test in asymptomatic women.",
+    "BRCA1 or BRCA2 pathogenic variants increase lifetime risk of ovarian and breast cancer.",
+    "Pregnancy, breastfeeding and oral contraceptive use are associated with reduced ovarian cancer risk.",
+    "Stage I disease is confined to the ovaries; stage IV means distant metastases such as liver or lung.",
+    "Surveillance typically includes history, examination, CA-125 and imaging at regular intervals after treatment."
+   ],
+   "t": [
+    {
+     "a": "CA-125 blood test",
+     "b": "Supports diagnosis and monitors treatment response or recurrence, but is not diagnostic by itself."
+    },
+    {
+     "a": "CT or ultrasound of pelvis and abdomen",
+     "b": "Detects ovarian masses, ascites, peritoneal spread and distant metastases."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden increase in abdominal girth with pain",
-  "New onset shortness of breath from massive ascites",
-  "Signs of bowel obstruction (vomiting, no stool passage)",
-  "Severe, unrelenting pelvic pain"
+  "New abdominal bloating or swelling that does not go away",
+  "Persistent pelvic or abdominal pain",
+  "Feeling full quickly or unable to eat normally",
+  "Urgent or frequent need to pass urine",
+  "Unexplained weight loss",
+  "Abnormal vaginal bleeding after menopause",
+  "A palpable abdominal or pelvic mass"
  ],
  "faq": [
   {
-   "q": "Why is CA‑125 not a definitive screening test?",
-   "a": "It lacks specificity; many benign conditions raise it, and early cancers may have normal levels."
+   "q": "What is ovarian cancer?",
+   "a": "A malignant tumour of the ovary, most often serous cystadenocarcinoma, an epithelial cancer."
   },
   {
-   "q": "Can ovarian cancer be cured?",
-   "a": "Cure is possible when disease is confined to the ovary (stage I) and complete cytoreduction is achieved."
+   "q": "How is it suspected?",
+   "a": "Persistent bloating, pelvic pain, early satiety, urinary frequency, or an ovarian mass on examination or imaging."
   },
   {
-   "q": "What is the role of BRCA testing in low‑resource settings?",
-   "a": "It guides counselling and eligibility for targeted therapy, but if unavailable, management follows standard protocols."
+   "q": "Is CA-125 enough to diagnose it?",
+   "a": "No. CA-125 is non-specific and supports suspicion but cannot diagnose ovarian cancer alone."
   }
  ],
  "exam": [
-  "What is the next step after finding a complex ovarian mass on ultrasound in a 55‑year‑old woman? — Obtain serum CA‑125 and arrange referral for surgical assessment.",
-  "How does FIGO stage III differ from stage II, and why does it change management? — Stage III indicates peritoneal spread or lymph node involvement, prompting neoadjuvant chemotherapy before surgery.",
-  "A patient with known ovarian cancer presents with new ascites; what does a positive cytology mean? — Upstages disease to FIGO III/IV and confirms need for systemic therapy.",
-  "Why is platinum‑taxane chemotherapy preferred over single‑agent therapy? — Synergistic DNA damage and microtubule inhibition improve response rates and survival.",
-  "In a setting without CT, how would you assess operability? — Use detailed ultrasound, clinical exam for ascites and performance status; consider diagnostic laparoscopy if feasible.",
-  "What red‑flag symptom would prompt urgent referral for possible bowel obstruction? — Persistent vomiting with abdominal distension and inability to pass flatus or stool.",
-  "How would you counsel a BRCA‑positive woman about risk‑reducing surgery? — Explain that bilateral salpingo‑oophorectomy after childbearing reduces ovarian cancer risk by >80 % and also lowers breast cancer risk.",
-  "Why might CA‑125 be normal in early-stage disease, and how does that affect follow‑up? — Small tumour burden may not secrete enough antigen; rely on imaging and clinical exam for surveillance."
+  "What next steps follow a complex ovarian mass in a symptomatic woman? — Urgent pelvic ultrasound, CA-125, and referral to gynaecology or gynaecologic oncology for MDT review.",
+  "Why is CA-125 not used alone to diagnose ovarian cancer? — It is non-specific and can rise in endometriosis, fibroids, pregnancy, infection, and other cancers.",
+  "What distinguishes Stage I from Stage II ovarian cancer? — Stage I is confined to one or both ovaries; Stage II extends to other pelvic structures.",
+  "What does Stage III ovarian cancer mean? — Cancer has spread beyond the pelvis to the peritoneum or regional lymph nodes.",
+  "What does Stage IV ovarian cancer mean? — Distant metastases, such as to the liver parenchyma or lungs.",
+  "Which hereditary factors increase ovarian cancer risk? — Pathogenic BRCA1 or BRCA2 variants and a strong family history of breast or ovarian cancer.",
+  "Which factors lower lifetime ovarian cancer risk? — Breastfeeding and use of combined oral contraceptives are associated with reduced risk.",
+  "Why is pelvic examination not used to screen asymptomatic women? — It is not an effective screening test for ovarian cancer.",
+  "What histology supports malignant epithelial ovarian cancer? — Papillary structures with cellular atypia and stromal invasion, often serous cystadenocarcinoma.",
+  "What are the main treatment components? — Cytoreductive surgery followed by platinum-based chemotherapy, usually with a taxane, adapted to local resources.",
+  "Why might platinum chemotherapy be avoided or delayed? — Severe kidney impairment, poor performance status, or uncontrolled infection may require specialist assessment first.",
+  "What does FIGO staging guide? — It standardises disease extent to guide prognosis and treatment planning."
+ ],
+ "mcqs": [
+  {
+   "q": "A 58-year-old woman has abdominal distension, early satiety and a complex solid-cystic ovarian mass on ultrasound. CA-125 is elevated. Which statement best guides next diagnosis?",
+   "o": [
+    "Start chemotherapy immediately because CA-125 is diagnostic",
+    "Treat as benign because CA-125 is non-specific",
+    "Proceed to histology after imaging and MDT review",
+    "Repeat CA-125 only and discharge if stable",
+    "Refer for breast screening only"
+   ],
+   "a": 2,
+   "e": "Elevated CA-125 supports but does not diagnose ovarian cancer; histology confirms it. CA-125 is non-specific and should not be used alone. Imaging and MDT review precede treatment."
+  },
+  {
+   "q": "Which histology is most consistent with epithelial ovarian cancer?",
+   "o": [
+    "Serous cystadenocarcinoma",
+    "Mature cystic teratoma",
+    "Endometrioma",
+    "Follicular cyst",
+    "Corpus luteum cyst"
+   ],
+   "a": 0,
+   "e": "Serous cystadenocarcinoma is the malignant epithelial tumour described. The others are benign or non-neoplastic ovarian lesions."
+  },
+  {
+   "q": "A patient has tumour confined to both ovaries with no pelvic or peritoneal spread. Which FIGO stage applies?",
+   "o": [
+    "Stage I",
+    "Stage II",
+    "Stage III",
+    "Stage IV",
+    "Cannot be staged"
+   ],
+   "a": 0,
+   "e": "Stage I means disease confined to the ovaries. Stage II requires pelvic extension, Stage III peritoneal implants or nodes, and Stage IV distant metastases."
+  },
+  {
+   "q": "Which finding indicates Stage III ovarian cancer?",
+   "o": [
+    "Tumour limited to one ovary",
+    "Tumour involving the uterus",
+    "Peritoneal implants or pelvic lymph nodes",
+    "Liver parenchymal metastasis",
+    "Normal CA-125"
+   ],
+   "a": 2,
+   "e": "Stage III includes peritoneal implants or lymph node involvement. Liver parenchymal metastasis indicates Stage IV, while uterine involvement suggests Stage II."
+  },
+  {
+   "q": "Which feature makes CA-125 unsuitable as a standalone diagnostic test?",
+   "o": [
+    "It is always normal in ovarian cancer",
+    "It is elevated only in Stage IV",
+    "It is non-specific and can rise in benign conditions",
+    "It replaces histology",
+    "It is only useful in men"
+   ],
+   "a": 2,
+   "e": "CA-125 can be elevated in endometriosis, pregnancy, infection and other cancers, so it supports but does not establish diagnosis. Histology is required."
+  },
+  {
+   "q": "A 62-year-old woman has a pelvic mass, ascites and omental caking. Which examination finding is expected with significant ascites?",
+   "o": [
+    "Dullness at the umbilicus with resonance in both flanks",
+    "Shifting dullness with dull dependent flank and resonant upper flank",
+    "Resonance everywhere",
+    "Dullness only in the right upper quadrant",
+    "No abdominal sign"
+   ],
+   "a": 1,
+   "e": "In shifting dullness, fluid settles dependently, making the dependent flank dull and the upper flank resonant. This supports clinically significant ascites."
+  },
+  {
+   "q": "A 58-year-old woman has a complex solid-cystic ovarian mass, elevated CA-125, ascites and peritoneal implants. What is the most appropriate next step in management?",
+   "o": [
+    "Start empiric antibiotics",
+    "Refer for imaging and multidisciplinary team review",
+    "Perform immediate oophorectomy without histology",
+    "Repeat CA-125 in one month",
+    "Treat with oral contraceptive pills"
+   ],
+   "a": 1,
+   "e": "Suspected ovarian cancer requires imaging and MDT review before treatment. CA-125 alone is not diagnostic. Surgery needs histology confirmation. Antibiotics and oral contraceptives do not treat ovarian cancer."
+  },
+  {
+   "q": "A patient with advanced ovarian cancer is planned for platinum-taxane chemotherapy. Which drug class is the backbone of first-line treatment?",
+   "o": [
+    "Platinum-based agent",
+    "Tamoxifen",
+    "Metronidazole",
+    "Paracetamol",
+    "Oral contraceptive pill"
+   ],
+   "a": 0,
+   "e": "Platinum-based chemotherapy combined with a taxane is standard first-line treatment for ovarian cancer. The other options are not anticancer treatment for this disease."
+  },
+  {
+   "q": "A 45-year-old woman with ovarian cancer asks about a factor that lowers lifetime risk of breast and ovarian cancer. Which history supports reduced risk?",
+   "o": [
+    "Nulliparity",
+    "Breastfeeding",
+    "BRCA1 pathogenic variant",
+    "Early menarche",
+    "Late menopause"
+   ],
+   "a": 1,
+   "e": "Breastfeeding is associated with reduced long-term risk of breast and ovarian cancer. BRCA1 variant and nulliparity increase risk. Early menarche and late menopause increase lifetime ovulation and risk."
+  },
+  {
+   "q": "A woman with ovarian cancer develops severe abdominal distension and shifting dullness. What complication does this suggest?",
+   "o": [
+    "Ascites",
+    "Urinary retention",
+    "Ovarian torsion",
+    "Appendicitis",
+    "Constipation"
+   ],
+   "a": 0,
+   "e": "Shifting dullness occurs because fluid moves to the dependent flank, making that flank dull and the upper flank resonant, indicating ascites. Ovarian torsion causes acute pain, not this sign."
+  },
+  {
+   "q": "A 32-year-old woman with newly diagnosed ovarian cancer wishes to preserve fertility. Which factor most influences management choice?",
+   "o": [
+    "Tumour histology and stage",
+    "Partner's occupation",
+    "Breastfeeding history",
+    "CA-125 level alone",
+    "Blood group"
+   ],
+   "a": 0,
+   "e": "Fertility-sparing surgery depends on tumour histology and stage, especially early-stage disease. CA-125 alone is not diagnostic or sufficient for surgical planning."
+  },
+  {
+   "q": "A patient with ovarian cancer has a strong family history of breast and ovarian cancer. Which inherited condition is most likely?",
+   "o": [
+    "BRCA1 or BRCA2 pathogenic variant",
+    "Iron deficiency anaemia",
+    "Simple ovarian cyst",
+    "Endometriosis without malignancy",
+    "Hypertension"
+   ],
+   "a": 0,
+   "e": "BRCA1 or BRCA2 pathogenic variants are the most likely inherited cause of familial breast and ovarian cancer. The other options are not inherited cancer predisposition syndromes."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 52-year-old woman has increasing abdominal distension, early satiety and a palpable pelvic mass. CA-125 is elevated. List three key investigations to confirm ovarian cancer and state why CA-125 alone is insufficient.",
+   "marks": 5,
+   "answer": "1. Transvaginal or abdominal ultrasound to assess ovarian morphology. 2. Contrast-enhanced CT of abdomen and pelvis to look for peritoneal implants, omental cake and distant metastases. 3. Histopathology from surgery or image-guided biopsy to confirm malignant epithelial tumour. CA-125 is non-specific and rises in endometriosis, pelvic infection, menstruation and other cancers, so it supports but does not diagnose ovarian cancer."
+  },
+  {
+   "q": "Describe the FIGO staging groups for ovarian cancer in one sentence each.",
+   "marks": 5,
+   "answer": "Stage I: tumour confined to one or both ovaries. Stage II: tumour involves one or both ovaries with pelvic extension below the pelvic brim. Stage III: tumour involves one or both ovaries with microscopically or macroscopically confirmed peritoneal implants outside the pelvis or positive retroperitoneal lymph nodes. Stage IV: distant metastasis excluding peritoneal implants, such as liver parenchyma or lung."
+  },
+  {
+   "q": "A patient with advanced ovarian cancer has abdominal distension and shifting dullness. Explain the mechanism of ascites in this setting and name two low-resource-compatible treatments.",
+   "marks": 5,
+   "answer": "Peritoneal implants increase vascular permeability and obstruct lymphatic drainage, causing transudative fluid accumulation in the peritoneal cavity. In shifting dullness, fluid moves to the dependent flank, making that flank dull and the upper flank resonant. Treatments include therapeutic abdominal paracentesis and platinum-based chemotherapy to reduce tumour burden."
+  },
+  {
+   "q": "Name two factors that reduce lifetime ovarian cancer risk and two that increase it.",
+   "marks": 5,
+   "answer": "Protective factors: multiple full-term pregnancies and breastfeeding. Risk factors: BRCA1 or BRCA2 pathogenic variants and family history of breast or ovarian cancer. Additional risk factors include increasing age, nulliparity and endometriosis."
+  },
+  {
+   "q": "A 48-year-old woman presents with a complex cystic-solid ovarian mass, elevated CA-125 and omental caking. Outline the principles of management in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Refer to a gynaecologic oncology multidisciplinary team where available. Perform staging laparotomy with total abdominal hysterectomy, bilateral salpingo-oophorectomy, omentectomy and lymph node assessment, aiming for optimal cytoreduction. Give platinum-based chemotherapy, commonly carboplatin with paclitaxel, adjusted for renal function and toxicity. Provide analgesia, nutrition support and paracentesis for symptomatic ascites."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss ovarian cancer under the headings: causes and risk factors, pathogenesis, clinical features, investigations, staging, management and complications.",
+   "marks": 20,
+   "answer": "**Causes and risk factors (4 marks)** Most ovarian cancers are epithelial, especially high-grade serous carcinoma. Strongest risks are BRCA1 or BRCA2 pathogenic variants and a family history of breast or ovarian cancer. Other risks include increasing age, nulliparity, endometriosis and never having breastfed. Protective factors include multiple pregnancies, breastfeeding and combined oral contraceptive use. **Pathogenesis (3 marks)** Many high-grade serous cancers arise from the fimbria of the fallopian tube and implant on the ovary. Tumour cells invade the ovarian stroma, form papillary structures with atypia, and shed into the peritoneal cavity. Implants on the peritoneum and omentum increase vascular permeability and block lymphatic drainage, producing ascites. **Clinical features (4 marks)** Symptoms are non-specific and often late: progressive abdominal distension, early satiety, pelvic or abdominal pain, urinary frequency and altered bowel habit. Examination may reveal a pelvic or abdominal mass and shifting dullness from ascites, with dullness at the dependent flank and resonance above it. Advanced disease can cause cachexia and breathlessness from pleural effusion. **Investigations (4 marks)** Pelvic ultrasound identifies a complex cystic or solid-cystic ovarian mass. CA-125 is often elevated but is non-specific and must not be used alone for diagnosis. CT of the abdomen and pelvis assesses peritoneal spread, omental caking, lymph nodes and distant metastases. Definitive diagnosis requires histology showing malignant epithelial cells with stromal invasion. **Staging (2 marks)** FIGO staging: Stage I confined to ovaries; Stage II pelvic extension; Stage III peritoneal implants outside the pelvis or positive retroperitoneal lymph nodes; Stage IV distant metastases such as liver parenchyma or lung. **Management (2 marks)** Primary treatment is surgical staging and cytoreduction, usually total abdominal hysterectomy, bilateral salpingo-oophorectomy, omentectomy and lymph node assessment, followed by platinum-based chemotherapy such as carboplatin with paclitaxel. In low-resource settings, prioritise safe surgery, manage anaemia and infection, and use paracentesis for tense ascites. **Complications (1 mark)** Complications include bowel or ureteric obstruction, malignant ascites, pleural effusion, chemotherapy-related myelosuppression and neuropathy, and disease recurrence."
+  }
  ],
  "related": [
-  "Fallopian tube carcinoma",
+  "Fallopian tube cancer",
+  "Primary peritoneal carcinoma",
   "Endometrial cancer",
-  "BRCA‑related hereditary cancer syndromes",
-  "Pelvic inflammatory disease",
-  "Peritoneal carcinomatosis"
+  "Cervical cancer",
+  "BRCA1 and BRCA2 genetic counselling",
+  "Paracentesis for ascites",
+  "Palliative care",
+  "Gynaecologic oncology multidisciplinary team"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-05",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

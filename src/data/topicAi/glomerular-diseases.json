@@ -1,181 +1,527 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Glomerular diseases are disorders of the kidney's filtering units that cause proteinuria, hematuria, or renal failure. Diagnosis relies on urine analysis, blood tests, and kidney biopsy with immunofluorescence or electron microscopy.",
+ "clinicalScope": "Nephrotic syndrome in children in East African low-resource hospitals",
+ "title": "Paediatric Nephrotic Syndrome",
+ "subject": "Paediatrics",
+ "summary": "A child develops puffiness around the eyes and legs because the kidney leaks too much protein into the urine. This is nephrotic syndrome, defined by heavy proteinuria, low blood albumin, high cholesterol and swelling.",
  "aka": [
-  "glomerulopathies",
-  "renal glomerular disease"
+  "Nephrosis",
+  "Nephrotic syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Key feature",
+   "b": "Heavy proteinuria with hypoalbuminaemia and oedema"
+  },
+  {
+   "a": "Common cause",
+   "b": "Minimal change disease in young children"
+  },
+  {
+   "a": "Key test",
+   "b": "Urine dipstick protein and serum albumin"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral prednisolone"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Glomerular diseases affect the glomerular capillary wall, basement membrane, or mesangium, leading to abnormal filtration. Diagnosis starts with urinalysis, then blood chemistry, and is confirmed by kidney biopsy with IF/EM patterns.",
+   "h": "Definition and classification",
+   "p": "Nephrotic syndrome is heavy protein loss in urine causing low albumin and oedema. It is primary when kidney-limited and secondary when due to another disease.",
    "b": [
-    "Proteinuria >3.5 g/24 h = nephrotic range",
-    "Hematuria with red‑cell casts = glomerular bleed",
-    "Low serum complement (C3) suggests immune‑complex disease"
+    "Nephrotic range proteinuria is more than 50 milligrams per kilogram per day in children",
+    "Massive proteinuria lowers plasma albumin and causes generalised oedema",
+    "Primary nephrotic syndrome includes minimal change, focal segmental glomerulosclerosis and membranoproliferative disease",
+    "Secondary causes include infections, drugs and systemic diseases",
+    "Steroid-sensitive nephrotic syndrome responds to prednisolone within four weeks",
+    "Steroid-resistant disease does not respond after four weeks of adequate therapy"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It most commonly affects children aged two to six years, more often boys. It occurs worldwide and is common in East African paediatric wards.",
+   "b": [
+    "Minimal change disease is the commonest cause in children under ten years",
+    "In Kenya and East Africa, infections such as malaria and HIV are important secondary causes",
+    "Low-resource settings often present late because of limited urine testing",
+    "Boys are affected more often than girls in early childhood",
+    "No reliable population figures are available for Kenya",
+    "Siblings rarely share the disease unless a genetic syndrome is present"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Most childhood cases are primary glomerular disease with no clear external cause. Secondary cases follow infection or systemic illness.",
+   "b": [
+    "Minimal change disease accounts for most cases in young children",
+    "Focal segmental glomerulosclerosis is commoner in older children and in steroid-resistant disease",
+    "HIV infection can cause collapsing glomerulopathy",
+    "Malaria and other chronic infections may trigger secondary nephrotic syndrome",
+    "A family history suggests inherited podocyte disease",
+    "Use of non-steroidal drugs or toxins can rarely cause glomerular injury"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Injury to podocytes or the glomerular basement membrane increases permeability to albumin. Albumin loss lowers oncotic pressure, so fluid moves into tissues and causes oedema.",
+   "b": [
+    "Podocyte foot-process effacement widens the filtration barrier and allows albumin into urine",
+    "Low plasma albumin reduces intravascular oncotic pressure",
+    "Fluid shifts into the interstitium, producing periorbital and dependent oedema",
+    "The liver increases lipoprotein synthesis, causing hyperlipidaemia",
+    "Reduced intravascular volume activates the renin-angiotensin-aldosterone system",
+    "Sodium and water retention worsens oedema and may cause hypovolaemic shock"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Glomerular diseases damage the kidney's filtering units, causing proteinuria, haematuria, or renal failure. They affect the glomerulus, a capillary network surrounded by specialised epithelial cells.",
+   "b": [
+    "Podocyte foot process effacement seen on electron microscopy in minimal change disease",
+    "Thickened glomerular basement membrane on light microscopy in Alport syndrome",
+    "Mesangial immune complex deposits on immunofluorescence in post-infectious glomerulonephritis",
+    "Crescent formation in rapidly progressive glomerulonephritis indicating severe injury",
+    "Focal segmental glomerulosclerosis shows scarring of some glomeruli with remaining normal tissue",
+    "Diffuse membranous thickening on light microscopy in membranous nephropathy"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Presentation depends on the degree of protein loss, inflammation, and renal function. Nephrotic syndrome features massive proteinuria and oedema, while nephritic syndrome includes haematuria and hypertension.",
+   "b": [
+    "Massive proteinuria (>3.5 g/day) leads to severe oedema, typically starting in the face and dependent areas",
+    "Hematuria with red cell casts signals active glomerular inflammation and possible renal impairment",
+    "Hypertension is common in rapidly progressive and crescentic glomerulonephritis",
+    "Renal impairment may manifest as reduced urine output, nausea, or failure to thrive in children",
+    "Hypoalbuminaemia from protein loss contributes to low oncotic pressure and oedema formation",
+    "Hyperlipidaemia is a secondary feature of nephrotic syndrome due to increased hepatic lipoprotein production"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history identifies exposure, family history, and symptom chronology. Examination assesses volume status and signs of renal impairment, differentiating nephrotic from nephritic patterns.",
+   "b": [
+    "Ask about recent infections, haemolytic uremic syndrome risk, or family history of renal disease",
+    "Document duration of oedema, weight gain, and any history of anti-GBM antibody exposure",
+    "Examine blood pressure; malignant hypertension may indicate crescentic glomerulonephritis",
+    "Check for pallor suggesting anaemia from renal failure or hemolysis",
+    "Inspect skin for petechiae or purpura indicating vasculitis or platelet dysfunction",
+    "Assess for features of fluid overload such as basal crepitations or raised JVP"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Urine and blood tests screen for glomerular disease; biopsy with immunofluorescence and electron microscopy confirms the specific diagnosis and guides therapy.",
+   "b": [
+    "Spot urine protein-to-creatinine ratio >0.5 suggests significant protein loss",
+    "RBC cast positivity confirms glomerular origin of haematuria",
+    "Low serum C3 with normal C4 points to alternative pathway activation",
+    "Renal biopsy is required for definitive diagnosis in atypical or severe cases",
+    "Hypertension >95th percentile for age warrants nephrology referral"
    ],
    "t": [
     {
-     "a": "Urinalysis",
-     "b": "Is there protein or blood? Detects nephrotic vs. nephritic patterns; dipstick positive for protein >300 mg/dL suggests glomerular leak."
+     "a": "Urine dipstick protein",
+     "b": "Detects proteinuria; 2+ or 3+ suggests glomerular disease needing quantification"
     },
     {
-     "a": "Serum creatinine & eGFR",
-     "b": "How is kidney function? Rising creatinine indicates reduced filtration; guides urgency of referral."
+     "a": "Urinalysis for red cell casts",
+     "b": "Specific for glomerular bleeding; presence indicates intrinsic renal disease"
+    },
+    {
+     "a": "Serum albumin",
+     "b": "Low level supports nephrotic syndrome if proteinuria is heavy"
+    },
+    {
+     "a": "Serum creatinine and eGFR",
+     "b": "Stages chronic kidney disease; reduced eGFR indicates impaired filtration"
+    },
+    {
+     "a": "Complement C3 and C4",
+     "b": "Low C3 suggests immune-complex mediated disease such as post-infectious GN"
     },
     {
      "a": "Kidney biopsy with IF/EM",
-     "b": "What is the histologic pattern? Identifies minimal change, membranous, IgA nephropathy, etc.; essential for targeted therapy."
+     "b": "Definitive diagnosis; immunofluorescence shows immune deposits, EM shows structural changes"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Glomerular disease means injury to the kidney filtering units causing proteinuria, haematuria, or both. In children it may present as nephrotic syndrome or nephritic syndrome.",
+   "b": [
+    "Minimal change disease: nephrotic syndrome, normal complement, common in young children.",
+    "Post‑infectious glomerulonephritis: nephritic syndrome after infection, low C3, red‑cell casts.",
+    "IgA nephropathy: recurrent painless haematuria, often after upper respiratory infection.",
+    "Lupus nephritis: systemic lupus erythematosus with renal involvement, low complement.",
+    "Henoch–Schönlein purpura nephritis: purpura, abdominal pain, arthritis, renal disease.",
+    "Alport syndrome: inherited haematuria with hearing loss or eye changes."
+   ],
+   "t": [
+    {
+     "a": "Urine dipstick and microscopy",
+     "b": "Shows protein, blood, and red‑cell casts pointing to glomerular origin."
+    },
+    {
+     "a": "Serum C3 complement",
+     "b": "Low suggests immune‑complex disease such as post‑infectious glomerulonephritis."
+    },
+    {
+     "a": "Kidney biopsy with immunofluorescence and electron microscopy",
+     "b": "Confirms exact glomerular disease and guides treatment."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Staging uses eGFR (KDIGO) and proteinuria level. Nephrotic syndrome is proteinuria >3.5 g/day; nephritic syndrome adds active urine sediment and impaired GFR.",
+   "p": "Severity is based on kidney function and protein loss. Chronic kidney disease stages use estimated glomerular filtration rate.",
    "b": [
-    "Stage 1: eGFR ≥90 mL/min/1.73 m²",
-    "Stage 2: eGFR 60‑89",
-    "Stage 3a: eGFR 45‑59",
-    "Stage 3b: eGFR 30‑44",
-    "Stage 4: eGFR 15‑29",
-    "Stage 5: eGFR <15 (kidney failure)"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped as primary (idiopathic) or secondary to systemic disease, infection, or drugs. In low‑resource settings, infections are common triggers.",
-   "b": [
-    "Primary minimal change disease (children)",
-    "IgA nephropathy (young adults)",
-    "Membranous nephropathy (adults)",
-    "Lupus nephritis (SLE)",
-    "HIV‑associated nephropathy",
-    "Post‑streptococcal GN",
-    "Malaria‑related GN",
-    "Schistosomiasis‑associated GN",
-    "Herbal nephrotoxins"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may have swelling, frothy urine, hypertension, or acute renal failure. Presentation differs between nephrotic (edema, hypoalbuminemia) and nephritic (hematuria, hypertension) patterns.",
-   "b": [
-    "Periorbital edema in children",
-    "Facial puffiness and ascites in adults",
-    "Dark urine with cola‑colored casts",
-    "Sudden rise in blood pressure"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Beyond basic labs, targeted tests clarify etiology and severity, especially when biopsy is unavailable.",
+    "Stage 1: eGFR 90 or more with normal or increased kidney function.",
+    "Stage 2: eGFR 60 to 89 with mild reduction.",
+    "Stage 3a: eGFR 45 to 59 with mild to moderate reduction.",
+    "Stage 3b: eGFR 30 to 44 with moderate to severe reduction.",
+    "Stage 4: eGFR 15 to 29 with severe reduction.",
+    "Stage 5: eGFR less than 15, kidney failure needing dialysis or transplant."
+   ],
    "t": [
     {
-     "a": "Complement levels (C3, C4)",
-     "b": "Is there immune‑complex activation? Low C3 suggests post‑infectious or lupus GN."
+     "a": "Spot urine protein/creatinine ratio",
+     "b": "Quantifies proteinuria; nephrotic range is 2 or more in children."
     },
     {
-     "a": "Serology for HIV, hepatitis B/C, malaria, schistosomiasis",
-     "b": "Is a secondary infection present? Positive tests direct specific antimicrobial therapy."
-    },
-    {
-     "a": "Anti‑PLA2R antibodies",
-     "b": "Is membranous nephropathy likely? Positive result supports primary membranous disease."
-    },
-    {
-     "a": "If biopsy unavailable, use clinical algorithm (proteinuria + complement + serology) to approximate likely pathology.",
-     "b": "Guides treatment when histology cannot be obtained."
+     "a": "Serum creatinine and eGFR",
+     "b": "Estimates kidney function and assigns chronic kidney disease stage."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from massive protein loss, hypertension, and progressive renal failure.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause, control oedema and hypertension, and monitor kidney function. Refer children with severe disease to paediatric nephrology.",
    "b": [
-    "Rapid rise in creatinine (>30% in 48 h)",
-    "Severe hypoalbuminemia (<2 g/dL) with pulmonary edema",
-    "Uncontrolled hypertension >180/110 mmHg",
-    "Thromboembolic events (deep vein thrombosis)"
+    "Confirm diagnosis with urine tests, complement levels, and biopsy when available.",
+    "Use corticosteroid therapy for minimal change disease under specialist supervision.",
+    "Give diuretics for significant oedema and monitor fluid balance.",
+    "Treat hypertension with an appropriate antihypertensive agent.",
+    "Restrict salt intake and manage fluid intake according to clinical status.",
+    "Treat infections promptly and avoid nephrotoxic medicines."
+   ],
+   "t": [
+    {
+     "a": "Blood pressure measurement",
+     "b": "Detects hypertension needing treatment and guides escalation."
+    },
+    {
+     "a": "Serial urine protein/creatinine ratio",
+     "b": "Monitors response to treatment and relapse."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, control proteinuria, protect renal function, and manage complications. Use drugs with proven benefit and avoid those that worsen kidney injury.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Corticosteroids reduce immune‑mediated glomerular injury. Diuretics reduce fluid overload. Antihypertensives protect the kidney and control blood pressure.",
    "b": [
-    "Corticosteroids for minimal change disease or lupus GN – suppress immune inflammation.",
-    "Calcineurin inhibitors (cyclosporine, tacrolimus) for steroid‑resistant nephrotic syndrome – reduce proteinuria.",
-    "ACE inhibitors or ARBs for all proteinuric patients – lower intraglomerular pressure and protein loss.",
-    "Antimicrobial therapy for identified infections (e.g., antiretrovirals for HIV, praziquantel for schistosomiasis).",
-    "Diuretics for edema – loop diuretics first line; avoid NSAIDs which worsen renal perfusion."
+    "Corticosteroids: suppress inflammation and immune responses; adverse effects include weight gain, hypertension, hyperglycaemia, and infection risk.",
+    "Diuretics: increase sodium and water excretion; adverse effects include electrolyte imbalance and dehydration.",
+    "ACE inhibitors: block angiotensin‑converting enzyme, reducing blood pressure and proteinuria; adverse effects include cough, hyperkalaemia, and hypotension.",
+    "Contraindications: avoid ACE inhibitors in pregnancy and bilateral renal artery stenosis.",
+    "Monitor blood pressure, electrolytes, kidney function, blood glucose, and growth in children."
+   ],
+   "t": [
+    {
+     "a": "Corticosteroid therapy",
+     "b": "First line for minimal change disease; taper slowly to prevent relapse."
+    },
+    {
+     "a": "ACE inhibitor or angiotensin receptor blocker",
+     "b": "Used for persistent proteinuria and hypertension; monitor potassium and creatinine."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of kidney function, proteinuria, blood pressure, and lipid profile reduces long‑term damage.",
+   "h": "Complications and red flags",
+   "p": "Glomerular disease can damage kidney filters and cause serious illness. Watch for signs that the kidneys are failing or blood pressure is dangerously high.",
    "b": [
-    "Check eGFR and urine protein every 3‑6 months",
-    "Control BP <130/80 mmHg",
-    "Statins if LDL >100 mg/dL",
-    "Vaccinate against hepatitis B and pneumococcus"
+    "Massive proteinuria causes low albumin, generalised oedema and high cholesterol (nephrotic syndrome).",
+    "Red-cell casts on urine microscopy show bleeding comes from the glomeruli, not the urinary tract.",
+    "Low serum C3 suggests immune-complex glomerular disease rather than minimal change disease.",
+    "Severe hypertension with headache, vomiting or blurred vision may indicate hypertensive emergency.",
+    "Oliguria, rising creatinine or pulmonary oedema suggest acute kidney injury needing urgent care.",
+    "Persistent gross haematuria with abdominal or joint pain may indicate IgA nephropathy or Henoch-Schonlein purpura."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic glomerular disease can mislead clinicians.",
+   "h": "Mother, baby and child",
+   "p": "Pregnancy can worsen underlying kidney disease and affect the baby. Children commonly present with nephrotic or nephritic syndrome after infection.",
    "b": [
-    "Tubulointerstitial nephritis (no red‑cell casts, eosinophils)",
-    "Orthostatic proteinuria (proteinuria only when upright)",
-    "Urinary tract infection (white‑cell casts, nitrites)"
+    "Pregnancy with active glomerulonephritis raises risk of pre-eclampsia, fetal growth restriction and preterm birth.",
+    "Breastfeeding is usually safe; check that any maternal drug is compatible before advising.",
+    "Newborns with congenital nephrotic syndrome present with massive proteinuria, oedema and infections.",
+    "Children often develop nephrotic syndrome after infection; minimal change disease is common in young children.",
+    "Older people are more likely to have secondary glomerular disease from diabetes, hypertension or infection.",
+    "HIV can cause collapsing glomerulopathy; check HIV status and viral load in unexplained nephrotic syndrome.",
+    "Chronic kidney disease or liver disease changes drug handling and fluid management in glomerular disease."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain labs may appear normal despite serious disease.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing infections and treating chronic illness early can reduce glomerular disease. Regular follow-up detects relapse and progression to kidney failure.",
    "b": [
-    "Serum albumin may be normal early in nephrotic syndrome",
-    "Complement levels can be normal in IgA nephropathy",
-    "Urine dipstick may miss low‑molecular‑weight proteinuria"
+    "Primary prevention: treat streptococcal pharyngitis and skin infections promptly to prevent post-infectious glomerulonephritis.",
+    "Secondary prevention: control blood pressure and blood sugar to slow progression of chronic glomerular disease.",
+    "Tertiary prevention: monitor urine protein, blood pressure and kidney function to detect relapse or failure early.",
+    "Vaccination against preventable infections reduces triggers of immune-complex glomerular disease.",
+    "Screening: urine dipstick and blood pressure checks in high-risk children and adults with family history.",
+    "Public health: clean water, sanitation and early sore-throat treatment lower community rates of post-infectious glomerulonephritis.",
+    "Prognosis varies: minimal change disease often responds well, while crescentic or immune-complex disease may progress to chronic kidney failure."
+   ],
+   "t": [
+    {
+     "a": "Urine dipstick and microscopy",
+     "b": "Detects protein, blood and red-cell casts; casts confirm glomerular bleeding."
+    },
+    {
+     "a": "Serum C3 complement",
+     "b": "Low C3 suggests immune-complex disease; normal C3 fits minimal change disease."
+    },
+    {
+     "a": "Kidney biopsy with immunofluorescence and electron microscopy",
+     "b": "Confirms exact glomerular disease type and guides treatment and prognosis."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of urine output",
-  "Rapid rise in serum creatinine",
-  "Severe swelling with breathing difficulty",
-  "New onset hypertension with headache or visual changes"
+  "Sudden severe abdominal pain",
+  "Inability to pass urine",
+  "Confusion or seizures",
+  "Difficulty breathing",
+  "High fever with rigors",
+  "Severe vomiting preventing fluids"
  ],
  "faq": [
   {
-   "q": "Why does low C3 suggest an immune‑complex glomerulonephritis?",
-   "a": "Immune complexes activate complement, consuming C3; low levels point to diseases like post‑streptococcal GN or lupus nephritis."
+   "q": "Can nephrotic syndrome be cured?",
+   "a": "Many children outgrow it, but some require long-term immunosuppression and monitoring for complications."
   },
   {
-   "q": "Can a patient have nephrotic syndrome without a kidney biopsy?",
-   "a": "Yes, if clinical features (massive proteinuria, hypoalbuminemia, edema) and serology strongly suggest a specific disease, treatment may start while biopsy is arranged."
+   "q": "Is haematuria always serious in children?",
+   "a": "Painless gross haematuria with red cell casts suggests glomerulonephritis and needs urgent assessment."
   },
   {
-   "q": "What is the role of ACE inhibitors in glomerular disease?",
-   "a": "They lower intraglomerular pressure, reduce proteinuria, and slow progression of chronic kidney disease."
+   "q": "What causes the oedema in nephrotic syndrome?",
+   "a": "Massive protein loss lowers plasma oncotic pressure, causing fluid to shift into tissues."
   }
  ],
  "exam": [
-  "Describe how you would differentiate nephrotic from nephritic syndrome using urine findings and clinical signs.",
-  "List the primary causes of adult nephrotic syndrome and the key diagnostic test for each.",
-  "Explain why ACE inhibitors are recommended for all patients with proteinuric glomerular disease."
+  "What is the key urine test to confirm glomerular disease? — Red cell casts indicate glomerular bleeding; proteinuria >1 g/day suggests intrinsic renal disease.",
+  "How do you distinguish nephrotic from nephritic syndrome? — Nephrotic: massive proteinuria, hypoalbuminaemia, oedema; Nephritic: haematuria, red cell casts, hypertension, renal impairment.",
+  "Which glomerulonephritis is most associated with low C3? — Post-streptococcal glomerulonephritis and lupus nephritis; low C3 indicates immune-complex mediated disease.",
+  "Why is ACE inhibitor/ARB used in proteinuric kidney disease? — Reduces intraglomerular pressure and slows progression of renal fibrosis.",
+  "What is the significance of red cell casts in urine? — They indicate active glomerular bleeding and distinguish intrinsic renal disease from ATN or prerenal causes.",
+  "Which drug class is relatively contraindicated in acute glomerulonephritis with oliguria? — NSAIDs, as they can reduce renal blood flow and precipitate renal failure.",
+  "What does selective proteinuria on urine dipstick indicate? — It suggests glomerular origin of protein loss, typically nephrotic-range protein.",
+  "How is nephrotic syndrome managed in resource-limited settings? — Supportive care with albumin, antibiotics for infections, diuretics for refractory oedema, and renal replacement if available.",
+  "What is the most common cause of nephrotic syndrome in children? — Minimal change disease; presents with massive proteinuria and oedema, often steroid-responsive.",
+  "Describe the renal biopsy findings in membranous nephropathy? — Subepithelial immune complex deposits on light microscopy and granular IgG deposits on immunofluorescence.",
+  "Why is blood pressure control critical in chronic glomerular disease? — Hypertension accelerates glomerular sclerosis and progression to kidney failure."
+ ],
+ "mcqs": [
+  {
+   "q": "A 7-year-old child has massive proteinuria, severe oedema, hypoalbuminaemia and hypercholesterolaemia. Urine protein is selective. Which glomerular disease is most likely?",
+   "o": [
+    "Minimal change disease",
+    "Post-streptococcal glomerulonephritis",
+    "IgA nephropathy",
+    "Membranoproliferative glomerulonephritis",
+    "Focal segmental glomerulosclerosis"
+   ],
+   "a": 0,
+   "e": "Massive proteinuria with oedema, hypoalbuminaemia and hypercholesterolaemia defines nephrotic syndrome; selective proteinuria is typical of minimal change disease in children. Red-cell casts and low C3 point to nephritic immune-complex disease instead."
+  },
+  {
+   "q": "A child with nephrotic syndrome has normal serum C3. Which finding would most strongly support minimal change disease on kidney biopsy?",
+   "o": [
+    "Subepithelial humps on electron microscopy",
+    "Granular IgG and C3 on immunofluorescence",
+    "Normal light microscopy with foot-process effacement on electron microscopy",
+    "Mesangial IgA deposits on immunofluorescence",
+    "Linear IgG along the glomerular basement membrane"
+   ],
+   "a": 2,
+   "e": "Minimal change disease shows normal glomeruli on light microscopy and diffuse podocyte foot-process effacement on electron microscopy, with negative immunofluorescence. Immune-complex deposits indicate other diseases."
+  },
+  {
+   "q": "A child presents with haematuria, red-cell casts, hypertension and low serum C3 two weeks after a sore throat. Which mechanism best explains this?",
+   "o": [
+    "Podocyte foot-process effacement from circulating permeability factor",
+    "Deposition of immune complexes in the glomerulus activating complement",
+    "Direct bacterial invasion of the glomerular basement membrane",
+    "IgA deposition triggered by mucosal infection",
+    "T-cell mediated tubular injury"
+   ],
+   "a": 1,
+   "e": "Nephritic features with low C3 after infection suggest post-infectious immune-complex glomerulonephritis. Minimal change disease has normal complement and no red-cell casts."
+  },
+  {
+   "q": "Which urine finding is most specific for glomerular bleeding?",
+   "o": [
+    "Dysmorphic red cells with red-cell casts",
+    "Nitrite-positive urine",
+    "White-cell casts",
+    "Broad waxy casts",
+    "Sterile pyuria"
+   ],
+   "a": 0,
+   "e": "Red-cell casts form in the tubules from glomerular blood and indicate glomerular haematuria. Nitrites and leucocytes suggest urinary tract infection."
+  },
+  {
+   "q": "A child has nephrotic-range proteinuria and serum albumin 20 g/L. Which investigation best quantifies protein loss?",
+   "o": [
+    "Urine dipstick protein",
+    "Spot urine protein/creatinine ratio",
+    "24-hour urine protein collection",
+    "Renal ultrasound",
+    "Serum creatinine"
+   ],
+   "a": 2,
+   "e": "A timed 24-hour urine protein collection quantifies total protein loss and defines nephrotic-range proteinuria. Dipstick and spot ratios are screening tools."
+  },
+  {
+   "q": "A child with nephrotic syndrome develops tense abdominal distension with shifting dullness. What does this sign indicate?",
+   "o": [
+    "Intestinal obstruction",
+    "Free intraperitoneal fluid",
+    "Enlarged liver",
+    "Constipation",
+    "Peritonitis"
+   ],
+   "a": 1,
+   "e": "Shifting dullness occurs when free peritoneal fluid moves to the dependent flank, making that flank dull and the upper flank resonant, indicating ascites."
+  },
+  {
+   "q": "A 6-year-old child has massive proteinuria, severe oedema, serum albumin 18 g/L and normal serum C3. Urine microscopy shows no red-cell casts. What is the most likely diagnosis?",
+   "o": [
+    "Minimal change disease",
+    "Post-streptococcal glomerulonephritis",
+    "IgA nephropathy",
+    "Acute tubular necrosis",
+    "Urinary tract infection"
+   ],
+   "a": 0,
+   "e": "Massive proteinuria, hypoalbuminaemia and oedema with normal C3 and no red-cell casts fit minimal change disease. Post-streptococcal disease typically has low C3 and red-cell casts. IgA nephropathy usually presents with haematuria rather than nephrotic syndrome. Acute tubular necrosis and infection do not cause this pattern."
+  },
+  {
+   "q": "A child with nephrotic syndrome develops fever, tachycardia and a tense abdomen with shifting dullness. What complication should be suspected first?",
+   "o": [
+    "Spontaneous bacterial peritonitis",
+    "Acute kidney injury",
+    "Pulmonary embolism",
+    "Hypertensive crisis",
+    "Diabetic ketoacidosis"
+   ],
+   "a": 0,
+   "e": "Fever with tense ascites and shifting dullness in nephrotic syndrome suggests spontaneous bacterial peritonitis, a known complication due to low immunoglobulins and ascitic fluid. Acute kidney injury may occur but does not explain fever and abdominal signs as directly."
+  },
+  {
+   "q": "A child with nephrotic syndrome has blood pressure 150/100 mmHg, haematuria with red-cell casts and low serum C3. Which feature argues against minimal change disease?",
+   "o": [
+    "Low serum C3",
+    "Massive proteinuria",
+    "Generalised oedema",
+    "Hypoalbuminaemia",
+    "Normal blood pressure"
+   ],
+   "a": 0,
+   "e": "Low serum C3 suggests immune-complex glomerular disease such as post-streptococcal glomerulonephritis, not minimal change disease, which usually has normal complement. Hypertension and red-cell casts also argue against minimal change disease."
+  },
+  {
+   "q": "A child with nephrotic syndrome and severe oedema has oxygen saturation 88% on air and marked respiratory distress. What is the most important immediate consideration?",
+   "o": [
+    "Pulmonary oedema",
+    "Simple pneumonia",
+    "Pleural effusion from tuberculosis",
+    "Asthma",
+    "Anaemia"
+   ],
+   "a": 0,
+   "e": "Severe oedema with hypoxaemia and respiratory distress in nephrotic syndrome suggests pulmonary oedema from fluid overload. This requires urgent assessment and management. The other options do not follow directly from the nephrotic presentation."
+  },
+  {
+   "q": "A 2-year-old child with suspected nephrotic syndrome is being prepared for possible kidney biopsy. Which finding most strongly supports an intrinsic glomerular cause rather than prerenal or postrenal disease?",
+   "o": [
+    "Red-cell casts on urine microscopy",
+    "Isolated glycosuria",
+    "Normal blood pressure",
+    "High urine specific gravity",
+    "Negative dipstick leukocyte esterase"
+   ],
+   "a": 0,
+   "e": "Red-cell casts indicate glomerular bleeding and intrinsic glomerular disease. Glycosuria suggests tubular dysfunction, while blood pressure and urine concentration do not distinguish glomerular from other causes."
+  },
+  {
+   "q": "An adolescent with nephrotic syndrome is sexually active and asks about confidentiality before examination. What is the most appropriate initial action?",
+   "o": [
+    "Explain confidentiality limits and obtain assent before examination",
+    "Examine without consent because the patient is a child",
+    "Refuse examination until a parent arrives",
+    "Share all findings with the school",
+    "Perform biopsy immediately"
+   ],
+   "a": 0,
+   "e": "Adolescents should have confidentiality explained, including limits, and assent obtained before examination. Parental involvement may be appropriate but should not override respectful assent. Biopsy requires separate consent and is not immediate."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 5-year-old child presents with generalised oedema, frothy urine and a serum albumin of 20 g/L. Urine dipstick shows 4+ protein. What is the most likely diagnosis and which two features confirm nephrotic syndrome?",
+   "marks": 5,
+   "answer": "Most likely diagnosis: nephrotic syndrome. Oedema is the typical clinical feature. Red cell casts would suggest nephritic rather than nephrotic disease."
+  },
+  {
+   "q": "A child with nephrotic syndrome has tense ascites and abdominal distension. On examination, percussion shows dullness in the flanks and resonance centrally. What is this sign called and what does it indicate?",
+   "marks": 5,
+   "answer": "This is shifting dullness. It indicates free intraperitoneal fluid, here due to ascites. The fluid falls to the dependent flank, making that flank dull, while the upper flank remains resonant."
+  },
+  {
+   "q": "Name two causes of secondary nephrotic syndrome in children in East Africa.",
+   "marks": 5,
+   "answer": "Malaria and human immunodeficiency virus infection. Other recognised causes include hepatitis B and systemic lupus erythematosus."
+  },
+  {
+   "q": "A child with nephrotic syndrome develops fever, cough and lethargy. What serious complication should be suspected and why are these children at increased risk?",
+   "marks": 5,
+   "answer": "Suspect bacterial infection such as pneumonia or peritonitis. Urinary loss of immunoglobulins and complement causes immune deficiency, increasing susceptibility to encapsulated organisms."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe nephrotic syndrome in children under the following headings: definition and diagnostic criteria, causes, pathophysiology, clinical features, investigations, initial management and complications.",
+   "marks": 20,
+   "answer": "Hyperlipidaemia is commonly present. Urine protein may be selective or non-selective. Red cell casts are not typical and suggest a nephritic process instead. **Causes (4 marks)** The commonest cause in children is minimal change disease. Secondary causes include malaria, human immunodeficiency virus infection, hepatitis B and systemic lupus erythematosus. Inherited and drug-related causes occur less often. **Pathophysiology (4 marks)** Injury to the glomerular filtration barrier increases permeability to albumin, especially loss of negative charge selectivity. Falling plasma oncotic pressure causes fluid to move into the interstitium, producing oedema. Hepatic synthesis of lipoproteins increases, causing hyperlipidaemia. **Clinical features (4 marks)** Generalised oedema begins around the eyes and becomes dependent. Frothy urine reflects heavy proteinuria. Tense ascites and pleural effusion may occur. Children may appear lethargic and have reduced urine output during severe episodes. **Investigations (4 marks)** Urine dipstick shows heavy proteinuria. Spot urine protein to creatinine ratio or 24-hour urine protein quantifies loss. Measure serum albumin, cholesterol, creatinine and complement C3. Renal biopsy with immunofluorescence or electron microscopy is reserved for atypical or steroid-resistant cases. **Initial management (4 marks)** Treat underlying cause where identified. Use corticosteroid therapy for minimal change disease. Restrict salt and manage oedema. Monitor blood pressure, weight, urine output and serum albumin. Avoid unnecessary diuresis if the child is intravascularly depleted. **Complications (4 marks)** Bacterial infections such as pneumonia, peritonitis and cellulitis are common due to urinary immunoglobulin loss. Thromboembolism may occur. Acute kidney injury can follow severe hypovolaemia. Chronic proteinuria may progress to chronic kidney disease."
+  }
  ],
  "related": [
-  "Acute kidney injury",
-  "Chronic kidney disease",
-  "Lupus nephritis",
-  "IgA nephropathy",
-  "Membranous nephropathy",
-  "Minimal change disease",
-  "Hypertension",
-  "Thromboembolism"
+  "Acute Post-Streptococcal Glomerulonephritis",
+  "Minimal Change Disease",
+  "Membranous Nephropathy",
+  "IgA Nephropathy",
+  "Lupus Nephritis",
+  "Renal Biopsy",
+  "Hypertension in Renal Disease",
+  "Nephrotic Syndrome Complications"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
