@@ -49,6 +49,8 @@ on:
         default: "2"
 permissions:
   contents: write
+  statuses: write
+  actions: read
   id-token: write
 concurrency:
   group: topics-daily
@@ -98,24 +100,25 @@ jobs:
         continue-on-error: true
         timeout-minutes: 45
         env:
-          NOTE_MCQ_COUNT: ${{ inputs.mcqs || '6' }}
+          NOTE_MCQ_COUNT: ${{ inputs.mcqs || '8' }}
         run: node scripts/topics/generate-note-banks.mjs mcqs
-      - name: Generate note-based flashcard decks through the AI gateway and save them to Neon
-        id: note_flashcards
-        continue-on-error: true
-        timeout-minutes: 45
-        env:
-          NOTE_FLASHCARD_COUNT: ${{ inputs.flashcards || '3' }}
-        run: node scripts/topics/generate-note-banks.mjs flashcards
       - name: Generate through Supabase, independently review with Gemini, and publish topic pages to Neon
         id: topic_pages
         continue-on-error: true
         env:
           TOPIC_COUNT: ${{ inputs.count }}
-        # fewer in the morning run of the days on which the weekly exams are written, so that there is allowance left for them
+          GH_TOKEN: ${{ github.token }}
+        # The two runs after the allowance starts again have the most to spend. On weekly exam days the first one leaves some, but only while the exams are still to be written.
         run: |
           count="${TOPIC_COUNT:-45}"
-          if [ -z "$TOPIC_COUNT" ] && [ "${{ github.event.schedule }}" = "0 10 * * *" ] && date -u +%u | grep -q '[135]'; then count=20; fi
+          if [ -z "$TOPIC_COUNT" ]; then
+            case "${{ github.event.schedule }}" in "0 10 * * *") count=70;; "0 15 * * *") count=60;; esac
+            if [ "${{ github.event.schedule }}" = "0 10 * * *" ] && date -u +%u | grep -q '[135]'; then
+              written=$(gh run list -w weekly-exams.yml --created "$(date -u +%F)" --status success --json databaseId --jq length || echo 0)
+              if [ "$written" = "0" ]; then count=20; fi
+            fi
+          fi
+          echo "Topics to write in this run: $count"
           node scripts/topics/bulk-fill.mjs "$count" --parallel=3
       - name: Rebuild static topic pages with the new comprehensive AI content
         id: merge_new_topics
@@ -127,6 +130,8 @@ jobs:
         run: node scripts/seo/image-sitemap.mjs
       - name: Save new topic pages immediately
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: node scripts/git/commit-generated.mjs "Daily comprehensive topic pages" public/topics src/data/topicAi public/image-sitemap.xml
       - name: Regenerate and independently review legacy published topics (Groq draft, Gemini-only review)
         id: legacy_review
@@ -172,6 +177,14 @@ jobs:
         env:
           YEAR_UNITS: ${{ inputs.year_units || (github.event.schedule == '0 2 * * *' && '2') || '1' }}
         run: node scripts/topics/generate-year-unit-notes.mjs
+      # Flashcards come last: they are used least.
+      - name: Generate note-based flashcard decks through the AI gateway and save them to Neon
+        id: note_flashcards
+        continue-on-error: true
+        timeout-minutes: 45
+        env:
+          NOTE_FLASHCARD_COUNT: ${{ inputs.flashcards || '1' }}
+        run: node scripts/topics/generate-note-banks.mjs flashcards
       - name: Verify that all six academic years have published content
         id: year_coverage
         continue-on-error: true
@@ -183,6 +196,8 @@ jobs:
         run: node scripts/summaries/fill.mjs ${{ github.event.schedule == '0 2 * * *' && '10' || '5' }} --parallel=2
       - name: Save generated topic and review data
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: node scripts/git/commit-generated.mjs "Daily AI topic and note updates" public/topics src/data/topicAi src/data/pageSummaries.json src/data/contentChecks.json src/data/contentMarks.json public/image-sitemap.xml public/topic-completeness.json
       - name: Report incomplete automation stages
         if: always()

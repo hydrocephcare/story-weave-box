@@ -74,9 +74,26 @@ async function verifyWorkflow(req) {
 }
 
 
+const NOTE_PIECE = 12000;
+const wholeNote = (value) => String(value || "").replace(/\r\n/g, "\n").replace(/!\[[^\]]*\]\([^)]*\)/g, "");
 function cleanStudyNote(value) {
-  return String(value || "").replace(/\r\n/g, "\n").replace(/!\[[^\]]*\]\([^)]*\)/g, "").slice(0, 12000);
+  return wholeNote(value).slice(0, NOTE_PIECE);
 }
+/** How many questions a note can carry: one for about every 500 characters, 40 at most. */
+export const bankGoal = (value) => Math.min(40, Math.round(wholeNote(value).length / 500));
+/** The part of a long note that the questions made so far have not reached yet. */
+export function notePart(value, have = 0) {
+  const text = wholeNote(value);
+  if (text.length <= NOTE_PIECE || !have) return text.slice(0, NOTE_PIECE);
+  const start = Math.min(text.length - NOTE_PIECE, Math.round(text.length * Math.min(1, have / Math.max(1, bankGoal(value)))));
+  const line = text.indexOf("\n", start);
+  return text.slice(line >= 0 && line - start < 400 ? line + 1 : start, start + NOTE_PIECE);
+}
+// what is known about a set (who checked it, when) is kept when a note about topping up is added
+const topUpNote = (old, note, finished) => {
+  let known = {}; try { known = JSON.parse(old || "{}") || {}; } catch { known = {}; }
+  return JSON.stringify({ ...(typeof known === "object" ? known : {}), topped: true, topup_note: note, ...(finished ? { topup: 2 } : {}) });
+};
 function parseNoteMcqs(raw) {
   const text=String(raw||""); const start=text.indexOf("["); const end=text.lastIndexOf("]");
   if(start<0||end<=start)return [];
@@ -121,14 +138,14 @@ const CARD_FOCUS = ["definition, causes and pathophysiology", "clinical features
 /** The fewest usable questions worth saving: 8 for a new set, fewer when only a few were asked for to fill up an existing set. */
 export const fewestMcqs = (asked) => Math.max(Math.ceil(asked * 0.55), Math.min(8, asked - 2));
 async function generateNoteMcqs(article, env, count=16, avoid=[]) {
-  const text=cleanStudyNote(article.content);
+  const text=notePart(article.content,avoid.length);
   const perPiece=Math.max(3,Math.ceil(count/6)), pieces=Array.from({length:Math.ceil(count/perPiece)},(_,i)=>Math.min(perPiece,count-i*perPiece));
   const make=(n,i)=>`Write exactly ${n} challenging single-best-answer MCQs for medical students from this study note. Focus on: ${MCQ_FOCUS[i%MCQ_FOCUS.length]}.
 Most should be short clinical vignettes. Each question must have exactly four plausible options, one best answer, a 0-based correct_answer index, and a concise explanation.
 Do not use all/none of the above. Do not make the correct option conspicuously longer. Use only supported facts; never invent doses or diagnostic criteria.
 Return ONLY a JSON array of objects: {"question":"...","options":["...","...","...","..."],"correct_answer":0,"explanation":"..."}.
 TOPIC: ${article.title} | ${article.category}
-AVOID REPEATING: ${avoid.slice(0,30).map(q=>String(q).slice(0,120)).join("\n")}
+AVOID REPEATING: ${avoid.slice(-40).map(q=>String(q).slice(0,120)).join("\n")}
 SOURCE NOTE:
 ${text}`;
   let questions=await askInPieces(pieces,(n,i)=>askGroqDraft(make(n,i),{env,plain:true,timeoutMs:50000,maxTokens:2200}),parseNoteMcqs);
@@ -393,34 +410,35 @@ ${context}`;
     if (task === "note-mcqs") {
       const candidate = body.article_id
         ? [{ id: String(body.article_id) }]
-        : await getDb().query("SELECT id FROM public.note_mcq_candidates(1)");
+        : body.only==="topup" ? [] : await getDb().query("SELECT id FROM public.note_mcq_candidates(1)");
       // Work through substantial medical articles outside Year-labelled categories too.
       // Put this queue first so repeated daily calls progressively cover the full library.
-      if (!body.article_id) {
-        const extra = await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category !~* '^(stories|test me|news|announcements?|community|contests?)$' AND NOT (a.category ~ '^Year [0-9]') AND length(a.content) BETWEEN 2500 AND 150000 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)' AND a.content !~* '(multiple choice|short answer questions)' AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_reference=a.id::text AND m.deleted_at IS NULL) AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_type='note_generated' AND m.deleted_at IS NULL AND m.published=true AND m.category=a.category AND m.title=left(a.title,80) || ': MCQs') ORDER BY a.created_at ASC LIMIT 1");
+      // A study note that ends with a few questions of its own is still a study note, so only the title decides.
+      if (!body.article_id && body.only!=="topup" && !candidate.length) {
+        const extra = await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category !~* '^(stories|test me|news|announcements?|community|contests?)$' AND length(a.content) BETWEEN 2500 AND 150000 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past|q&a|assessment|\\mcat\\M)' AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_reference=a.id::text AND m.deleted_at IS NULL) AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_type='note_generated' AND m.deleted_at IS NULL AND m.published=true AND m.category=a.category AND m.title=left(a.title,80) || ': MCQs') ORDER BY a.created_at ASC LIMIT 1");
         candidate.push(...extra);
       }
       if (!candidate.length) {
-        const top = body.set_id ? [{ id: String(body.set_id) }] : await getDb().query("SELECT id FROM public.note_mcq_topup_candidates(1)");
+        const top = body.set_id ? [{ id: String(body.set_id) }] : await getDb().query(`SELECT m.id FROM public.mcq_sets m JOIN public.articles a ON a.id::text=m.source_reference AND a.published=true AND a.deleted_at IS NULL WHERE m.source_type='note_generated' AND m.published=true AND m.deleted_at IS NULL AND jsonb_typeof(m.questions)='array' AND coalesce(m.original_notes,'') NOT LIKE '%"topup":2%' AND jsonb_array_length(m.questions)+6<=LEAST(40,round(length(a.content)/500.0)) ORDER BY jsonb_array_length(m.questions),m.created_at LIMIT 1`);
         if (!top.length) return res.status(200).json({ success: true, done: true });
         const sets = await getDb().query("SELECT id,title,category,questions,source_reference,original_notes FROM public.mcq_sets WHERE id=$1::uuid LIMIT 1",[top[0].id]);
         const set=sets[0]; if(!set) return res.status(404).json({error:"MCQ bank not found."});
         const src=await getDb().query("SELECT id,title,category,content,unit_id FROM public.articles WHERE id=$1::uuid LIMIT 1",[set.source_reference]);
         const article=src[0]; if(!article) return res.status(200).json({success:true,status:"no source"});
         const have=Array.isArray(set.questions)?set.questions:[];
-        const needed=Math.max(0,Math.min(20,Math.round(cleanStudyNote(article.content).length/500))-have.length);
-        if(needed<4){await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify({topped:true,topup_note:"already enough"})]);return res.status(200).json({success:true,status:"already enough"});}
+        const needed=Math.max(0,bankGoal(article.content)-have.length);
+        if(needed<4){await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,topUpNote(set.original_notes,"already enough",true)]);return res.status(200).json({success:true,status:"already enough"});}
         let extra;
         try{extra=await generateNoteMcqs(article,aiEnv,Math.min(needed,16),have.map(q=>q.question));}
         catch(error){
           // this set already has its questions: when no good extra ones can be made it is left as it is, so it does not block the sets behind it
           if(!/too few valid|failed independent/i.test(String(error?.message)))throw error;
-          await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify({topped:true,topup_note:"no good extra questions"})]);
+          await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,topUpNote(set.original_notes,"no good extra questions",true)]);
           return res.status(200).json({success:true,status:"left as it is",title:set.title});
         }
         const merged=[...have,...placeNewQuestions(dedupeNoteMcqs(extra.questions,have.map(q=>q.question)),{existing:have})];
-        await getDb().query("UPDATE public.mcq_sets SET questions=$2::jsonb,meta_description=$3,original_notes=$4,unit_id=COALESCE(unit_id,$5::uuid),updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify(merged),`${merged.length} practice MCQs with explanations on ${String(article.title).slice(0,70)}, written from Ompath Study notes.`,JSON.stringify({topped:true,topup_note:"added "+(merged.length-have.length)}),article.unit_id]);
-        return res.status(200).json({success:true,status:"topped up",title:set.title,questions:merged.length});
+        await getDb().query("UPDATE public.mcq_sets SET questions=$2::jsonb,meta_description=$3,original_notes=$4,unit_id=COALESCE(unit_id,$5::uuid),updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify(merged),`${merged.length} practice MCQs with explanations on ${String(article.title).slice(0,70)}, written from Ompath Study notes.`,topUpNote(set.original_notes,"added "+(merged.length-have.length),merged.length-have.length<3),article.unit_id]);
+        return res.status(200).json({success:true,status:"topped up",title:set.title,questions:merged.length,added:merged.length-have.length});
       }
       const rows=await getDb().query("SELECT id,title,category,content,unit_id FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
       const article=rows[0]; if(!article)return res.status(404).json({error:"Published study note not found."});

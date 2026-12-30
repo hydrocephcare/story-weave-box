@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  statuses: write
   id-token: write
 concurrency:
   group: zone-daily
@@ -24,4 +25,6 @@ jobs:
       - name: Generate and independently review today's games through Cloudflare
         run: node scripts/zone/daily.mjs
       - name: Save generated games without rebase conflicts
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: node scripts/git/commit-generated.mjs "New Friend Zone games (daily)" public/data/zone-daily.json

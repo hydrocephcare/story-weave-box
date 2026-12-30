@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import { spawnSync } from "node:child_process";
+import { pushToMain } from "./push-main.mjs";
 const message = process.env.GENERATED_COMMIT_MESSAGE || process.argv[2] || "Automated content update";
 const targets = process.argv.slice(3).filter(Boolean);
 if (!targets.length) throw new Error("Pass one or more generated paths.");
@@ -39,7 +40,7 @@ for (let attempt = 1; attempt <= 5; attempt++) {
   git(["add", "-A", "--", ...targets]);
   if (git(["diff", "--cached", "--quiet"], true).status === 0) { console.log("Generated content is already current on main."); process.exit(0); }
   git(["commit", "-m", message]);
-  if (git(["push", "origin", "HEAD:main"], true).status === 0) { console.log("Generated changes committed to main."); process.exit(0); }
+  if (await pushToMain()) { console.log("Generated changes committed to main."); process.exit(0); }
   console.warn("Push attempt " + attempt + " raced with another main update; retrying from latest main.");
 }
 throw new Error("Could not push generated changes after five retries.");

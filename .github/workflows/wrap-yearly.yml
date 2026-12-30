@@ -11,6 +11,7 @@ permissions:
   contents: write
   id-token: write
   pull-requests: write
+  statuses: write
 jobs:
   wrap:
     runs-on: ubuntu-latest
@@ -37,4 +38,4 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/wraps.json public/wrap; git commit -m "OmpathStudy Wrap $YEAR"
           git pull --rebase origin main
-          git push origin HEAD:main || { git push origin "HEAD:wrap-$YEAR"; gh pr create --base main --head "wrap-$YEAR" --title "OmpathStudy Wrap $YEAR" --body "The film of the year is ready. Merge to publish it."; }
+          node scripts/git/push-main.mjs || { git push origin "HEAD:wrap-$YEAR"; gh pr create --base main --head "wrap-$YEAR" --title "OmpathStudy Wrap $YEAR" --body "The film of the year is ready. Merge to publish it."; }

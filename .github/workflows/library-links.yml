@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  statuses: write
 
 concurrency:
   group: library-links
@@ -24,4 +25,6 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/library/check-links.mjs
-      - run: node scripts/git/commit-generated.mjs "Library link check" public/data/broken-links.json
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/git/commit-generated.mjs "Library link check" public/data/broken-links.json
