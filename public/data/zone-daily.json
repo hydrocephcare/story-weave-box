@@ -1,737 +1,737 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "games": [
   {
-   "id": "2026-12-29-1",
-   "title": "MS Word — HIT100 Course Notes: quick quiz",
+   "id": "2026-12-30-1",
+   "title": "Anatomy Progress Test 2020: quick quiz",
    "game": "quiz",
-   "topic": "MS Word — HIT100 Course Notes",
+   "topic": "Anatomy Progress Test 2020",
    "year": 1,
    "blurb": "Quiz for Year 1 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which feature in MS Word allows you to automatically generate a list of headings with page numbers for a dissertation?",
+     "q": "Which of the following muscles is the primary mover for dorsiflexion of the foot at the ankle joint?",
      "options": [
-      "Track Changes",
-      "Table of Contents",
-      "Mail Merge",
-      "SmartArt"
+      "Gastrocnemius",
+      "Soleus",
+      "Tibialis anterior",
+      "Peroneus longus"
+     ],
+     "correct": 2,
+     "explanation": "The tibialis anterior is the main dorsiflexor of the ankle.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The foramen spinosum transmits which structure into the middle cranial fossa?",
+     "options": [
+      "Middle meningeal artery",
+      "Greater petrosal nerve",
+      "Internal carotid artery",
+      "Lesser petrosal nerve"
+     ],
+     "correct": 0,
+     "explanation": "The middle meningeal artery passes through the foramen spinosum.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which part of the nephron is primarily responsible for the reabsorption of 65% of filtered sodium?",
+     "options": [
+      "Proximal convoluted tubule",
+      "Loop of Henle (descending limb)",
+      "Distal convoluted tubule",
+      "Collecting duct"
+     ],
+     "correct": 0,
+     "explanation": "The proximal convoluted tubule reabsorbs about two‑thirds of filtered sodium.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The arterial supply to the lateral aspect of the thigh is mainly provided by:",
+     "options": [
+      "Deep femoral artery",
+      "Superficial femoral artery",
+      "Obturator artery",
+      "Inferior gluteal artery"
+     ],
+     "correct": 0,
+     "explanation": "The deep femoral (profunda femoris) artery gives perforating branches to the lateral thigh.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which cranial nerve carries parasympathetic fibers to the lacrimal gland?",
+     "options": [
+      "CN III (Oculomotor)",
+      "CN IV (Trochlear)",
+      "CN V1 (Ophthalmic division of trigeminal)",
+      "CN VII (Facial)"
+     ],
+     "correct": 3,
+     "explanation": "The facial nerve (CN VII) via the greater petrosal nerve supplies parasympathetic innervation to the lacrimal gland.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the vertebral column, the intervertebral disc is composed of all the following except:",
+     "options": [
+      "Nucleus pulposus",
+      "Annulus fibrosus",
+      "Cartilaginous endplate",
+      "Ligamentum flavum"
+     ],
+     "correct": 3,
+     "explanation": "The ligamentum flavum is a posterior ligament, not part of the intervertebral disc.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following veins drains the majority of blood from the cerebral hemispheres?",
+     "options": [
+      "Superior sagittal sinus",
+      "Straight sinus",
+      "Transverse sinus",
+      "Sigmoid sinus"
+     ],
+     "correct": 0,
+     "explanation": "The superior sagittal sinus collects venous blood from the cerebral cortex.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The primary lymphatic drainage of the thyroid gland is to which lymph node group?",
+     "options": [
+      "Deep cervical nodes",
+      "Pretracheal nodes",
+      "Paratracheal nodes",
+      "Submandibular nodes"
+     ],
+     "correct": 0,
+     "explanation": "The deep cervical lymph nodes receive most lymph from the thyroid.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following bones forms the posterior wall of the orbit?",
+     "options": [
+      "Zygomatic bone",
+      "Maxilla",
+      "Sphenoid bone",
+      "Frontal bone"
+     ],
+     "correct": 2,
+     "explanation": "The greater wing of the sphenoid contributes to the posterior orbital wall.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The muscle that forms the bulk of the anterior compartment of the thigh and is innervated by the femoral nerve is:",
+     "options": [
+      "Biceps femoris",
+      "Rectus femoris",
+      "Semitendinosus",
+      "Gluteus maximus"
      ],
      "correct": 1,
-     "explanation": "The Table of Contents feature creates a navigable list of headings with page numbers.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "When preparing a clinical case report, which file format should you use to preserve formatting while allowing easy sharing with colleagues?",
-     "options": [
-      "DOCX",
-      "TXT",
-      "RTF",
-      "HTML"
-     ],
-     "correct": 0,
-     "explanation": "DOCX retains all Word formatting and is widely compatible.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "In MS Word, which tool would you use to insert a numbered list of steps for a surgical protocol?",
-     "options": [
-      "Bullets and Numbering",
-      "Find and Replace",
-      "Header & Footer",
-      "Comments"
-     ],
-     "correct": 0,
-     "explanation": "Bullets and Numbering creates ordered or unordered lists.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following is the most appropriate way to cite a journal article in a Word document using the built‑in citation manager?",
-     "options": [
-      "Insert → Picture → From File",
-      "References → Insert Citation → Add New Source",
-      "Review → New Comment",
-      "Layout → Columns"
-     ],
-     "correct": 1,
-     "explanation": "The References tab’s Insert Citation function adds and manages sources.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "A medical student wants to protect a draft of a patient‑care plan from accidental editing. Which Word feature should be applied?",
-     "options": [
-      "Restrict Editing",
-      "Track Changes",
-      "AutoCorrect",
-      "Smart Lookup"
-     ],
-     "correct": 0,
-     "explanation": "Restrict Editing can limit modifications to the document.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which view is best for reviewing the layout of a manuscript that includes figures and tables before final submission?",
-     "options": [
-      "Print Layout",
-      "Web Layout",
-      "Read Mode",
-      "Outline"
-     ],
-     "correct": 0,
-     "explanation": "Print Layout shows the document as it will appear on printed pages.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "When inserting a high‑resolution MRI image into a Word file, which setting ensures the image does not distort the document’s flow?",
-     "options": [
-      "Wrap Text → In Line with Text",
-      "Wrap Text → Square",
-      "Wrap Text → Behind Text",
-      "Wrap Text → Tight"
-     ],
-     "correct": 1,
-     "explanation": "Square wrapping allows text to flow around the image without breaking the line.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "To quickly apply the same heading style to multiple sections of a research paper, you should use:",
-     "options": [
-      "Format Painter",
-      "Find and Replace",
-      "AutoText",
-      "Document Inspector"
-     ],
-     "correct": 0,
-     "explanation": "Format Painter copies formatting from one location to another.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which shortcut key combination inserts a non‑breaking space, useful for keeping \"e.g.\" together in a paragraph?",
-     "options": [
-      "Ctrl + Shift + Space",
-      "Alt + Enter",
-      "Ctrl + Alt + N",
-      "Shift + F3"
-     ],
-     "correct": 0,
-     "explanation": "Ctrl + Shift + Space inserts a non‑breaking space.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "During peer review, a student wants to suggest changes without altering the original text. Which feature should they enable?",
-     "options": [
-      "Track Changes",
-      "Protect Document",
-      "Compare Documents",
-      "Insert Caption"
-     ],
-     "correct": 0,
-     "explanation": "Track Changes records edits while preserving the original content.",
+     "explanation": "Rectus femoris, part of the quadriceps, lies in the anterior thigh and is supplied by the femoral nerve.",
      "ai": true,
      "kind": "mcq"
     }
    ]
   },
   {
-   "id": "2026-12-29-2",
-   "title": "Blood Biochemistry — Notes: quick quiz",
+   "id": "2026-12-30-2",
+   "title": "Mutation and Mutagenesis: quick quiz",
    "game": "quiz",
-   "topic": "Blood Biochemistry — Notes",
+   "topic": "Mutation and Mutagenesis",
    "year": 2,
    "blurb": "Quiz for Year 2 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which plasma protein is primarily responsible for maintaining colloid osmotic pressure?",
+     "q": "Which of the following best describes a point mutation?",
      "options": [
-      "Alpha-1 antitrypsin",
-      "Albumin",
-      "Fibrinogen",
-      "Globulin"
+      "A change that inserts or deletes a whole gene segment",
+      "A substitution of a single nucleotide in the DNA sequence",
+      "A rearrangement of large chromosomal segments",
+      "A duplication of an entire chromosome"
      ],
      "correct": 1,
-     "explanation": "Albumin contributes most to plasma oncotic pressure.",
+     "explanation": "A point mutation involves alteration of a single nucleotide.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "A fasting serum glucose of 7.2 mmol/L in a patient without known diabetes most likely indicates:",
+     "q": "What type of mutagen is ultraviolet (UV) light classified as?",
      "options": [
-      "Diabetes mellitus",
-      "Impaired fasting glucose",
-      "Diabetic ketoacidosis",
-      "Normal variation"
-     ],
-     "correct": 0,
-     "explanation": "A fasting plasma glucose ≥7.0 mmol/L on two separate occasions meets the diagnostic criteria for diabetes mellitus.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which enzyme is most specific for myocardial infarction when measured in serum?",
-     "options": [
-      "Aspartate aminotransferase (AST)",
-      "Lactate dehydrogenase (LDH)",
-      "Creatine kinase-MB (CK‑MB)",
-      "Troponin I"
-     ],
-     "correct": 3,
-     "explanation": "Cardiac troponin I has the highest specificity for myocardial injury.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "The anion gap is calculated as [Na+] + [K+] – ([Cl-] + [HCO3-]). A raised anion gap most commonly suggests:",
-     "options": [
-      "Hyperchloremic metabolic acidosis",
-      "Lactic acidosis",
-      "Respiratory alkalosis",
-      "Hypoalbuminemia"
+      "Chemical mutagen",
+      "Physical mutagen",
+      "Biological mutagen",
+      "Spontaneous mutagen"
      ],
      "correct": 1,
-     "explanation": "Lactic acidosis adds unmeasured anions, increasing the gap.",
+     "explanation": "UV light is a physical agent that induces DNA lesions such as pyrimidine dimers.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which of the following is the most appropriate test to assess iron deficiency anemia?",
+     "q": "Which DNA repair mechanism primarily corrects thymine‑thymine dimers caused by UV exposure?",
      "options": [
-      "Serum ferritin",
-      "Serum iron",
-      "Total iron‑binding capacity (TIBC)",
-      "Transferrin saturation"
-     ],
-     "correct": 0,
-     "explanation": "Serum ferritin reflects stored iron and is the best screening test.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "In a patient with suspected hyperparathyroidism, the most characteristic biochemical pattern is:",
-     "options": [
-      "Low calcium, high phosphate, low PTH",
-      "High calcium, low phosphate, high PTH",
-      "High calcium, high phosphate, low PTH",
-      "Low calcium, low phosphate, high PTH"
+      "Base‑excision repair",
+      "Nucleotide‑excision repair",
+      "Mismatch repair",
+      "Homologous recombination"
      ],
      "correct": 1,
-     "explanation": "Primary hyperparathyroidism causes hypercalcemia, hypophosphatemia, and elevated PTH.",
+     "explanation": "Nucleotide‑excision repair removes bulky lesions like UV‑induced dimers.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which of the following is the gold‑standard method for measuring serum creatinine?",
+     "q": "A bacterial strain becomes resistant to rifampicin due to a single base change in the rpoB gene. This resistance is an example of:",
      "options": [
-      "Jaffe reaction",
-      "Enzymatic assay",
-      "Isotope dilution mass spectrometry (IDMS)",
-      "Colorimetric assay"
+      "Horizontal gene transfer",
+      "Spontaneous mutation",
+      "Transposon insertion",
+      "Plasmid acquisition"
+     ],
+     "correct": 1,
+     "explanation": "A single nucleotide change arising without external DNA is a spontaneous mutation.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following agents is most likely to cause frameshift mutations?",
+     "options": [
+      "Ethyl methanesulfonate (EMS)",
+      "Acridine orange",
+      "Nitrous acid",
+      "UV‑C radiation"
+     ],
+     "correct": 1,
+     "explanation": "Acridine orange intercalates into DNA, causing insertions or deletions that shift the reading frame.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the Ames test, what is the purpose of using a histidine‑requiring strain of Salmonella typhimurium?",
+     "options": [
+      "To detect mutagens that cause DNA cross‑linking",
+      "To select for bacteria that have undergone reverse mutation restoring histidine synthesis",
+      "To measure the rate of bacterial conjugation",
+      "To assess the ability of a compound to inhibit protein synthesis"
+     ],
+     "correct": 1,
+     "explanation": "The test identifies mutagens that cause a reverse mutation allowing growth without histidine.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following best explains why mutagenic chemicals often target guanine bases?",
+     "options": [
+      "Guanine has the lowest hydrogen‑bonding energy",
+      "Guanine is the most abundant base in bacterial genomes",
+      "Guanine’s N7 position is highly nucleophilic and readily alkylated",
+      "Guanine forms triple‑helix structures that attract chemicals"
      ],
      "correct": 2,
-     "explanation": "IDMS provides the most accurate and traceable creatinine measurement.",
+     "explanation": "The N7 atom of guanine is a common site for alkylation by many mutagens.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "A patient presents with a prolonged prothrombin time (PT) but normal activated partial thromboplastin time (aPTT). Which coagulation factor deficiency is most likely?",
+     "q": "Which of the following statements about mutagenesis in viruses is correct?",
      "options": [
-      "Factor VIII",
-      "Factor IX",
-      "Factor VII",
-      "Factor XII"
+      "RNA viruses have lower mutation rates than DNA viruses because RNA polymerases are more accurate",
+      "Retroviral integration always leads to lethal mutations in the host genome",
+      "Segmented RNA viruses can generate new genotypes through reassortment",
+      "DNA viruses cannot undergo antigenic drift"
      ],
      "correct": 2,
-     "explanation": "Factor VII deficiency prolongs PT while aPTT remains normal.",
+     "explanation": "Reassortment of genome segments in segmented RNA viruses creates novel genotypes.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which lipid parameter is the best predictor of cardiovascular risk in most guidelines?",
+     "q": "A patient’s tumor shows a high frequency of microsatellite instability (MSI). Which DNA repair defect is most commonly associated with this finding?",
      "options": [
-      "Total cholesterol",
-      "LDL‑C",
-      "HDL‑C",
-      "Triglycerides"
+      "Defective nucleotide‑excision repair",
+      "Defective mismatch repair",
+      "Defective base‑excision repair",
+      "Defective homologous recombination"
      ],
      "correct": 1,
-     "explanation": "Elevated LDL‑C is the primary target for risk reduction.",
+     "explanation": "MSI results from loss of mismatch repair activity.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "A serum calcium of 2.6 mmol/L with a normal albumin level most likely reflects:",
+     "q": "Which of the following best describes the concept of a ‘mutational hotspot’ in a bacterial genome?",
      "options": [
-      "Hypocalcemia",
-      "Normocalcemia",
-      "Hypercalcemia",
-      "Pseudohypercalcemia"
+      "A region where DNA replication never occurs",
+      "A DNA segment that is highly conserved across species",
+      "A sequence prone to recurrent mutations due to its structure or sequence context",
+      "A locus that is always deleted during bacterial evolution"
      ],
      "correct": 2,
-     "explanation": "Serum calcium >2.55 mmol/L is considered hypercalcemia.",
+     "explanation": "Mutational hotspots are DNA regions that acquire mutations more frequently.",
      "ai": true,
      "kind": "mcq"
     }
    ]
   },
   {
-   "id": "2026-12-29-3",
-   "title": "Histopathology & Cytopathology: case showdown",
+   "id": "2026-12-30-3",
+   "title": "Oncopathology CAT Short Answer: case showdown",
    "game": "case",
-   "topic": "Histopathology & Cytopathology",
+   "topic": "Oncopathology CAT Short Answer",
    "year": 3,
    "blurb": "Case Showdown for Year 3 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A 62‑year‑old man presents with painless hematuria. Cystoscopy reveals a papillary lesion; biopsy shows nests of urothelial cells with pleomorphic nuclei, frequent mitoses and areas of necrosis. What is the most likely diagnosis?",
+     "q": "A 62‑year‑old man presents with painless hematuria and a 3‑cm solid mass on CT of the right kidney. Histology shows nests of clear cells with abundant cytoplasmic lipid and glycogen. What is the most likely diagnosis?",
      "options": [
-      "Papillary urothelial carcinoma, low grade",
-      "Papillary urothelial carcinoma, high grade",
-      "Urothelial papilloma",
-      "Carcinoma in situ"
-     ],
-     "correct": 1,
-     "explanation": "High‑grade papillary urothelial carcinoma shows marked nuclear atypia, high mitotic activity and necrosis.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 45‑year‑old woman presents with a rapidly enlarging thyroid nodule. Fine‑needle aspiration shows clusters of cells with nuclear grooves, intranuclear inclusions and occasional psammoma bodies. Which diagnosis is most likely?",
-     "options": [
-      "Follicular adenoma",
-      "Papillary thyroid carcinoma",
-      "Medullary thyroid carcinoma",
-      "Anaplastic thyroid carcinoma"
-     ],
-     "correct": 1,
-     "explanation": "Nuclear grooves, inclusions and psammoma bodies are classic cytologic features of papillary thyroid carcinoma.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 30‑year‑old man with a history of chronic alcohol use presents with a painful, ulcerated lesion on the lateral tongue. Excisional biopsy shows sheets of large cells with abundant eosinophilic cytoplasm, prominent nucleoli and intercellular bridges. What is the most likely diagnosis?",
-     "options": [
-      "Squamous cell carcinoma, well differentiated",
-      "Adenoid cystic carcinoma",
-      "Mucoepidermoid carcinoma",
-      "Basal cell carcinoma"
-     ],
-     "correct": 0,
-     "explanation": "Well‑differentiated squamous cell carcinoma shows keratinization, intercellular bridges and prominent nucleoli.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 55‑year‑old woman undergoes a breast core needle biopsy for a 2 cm irregular mass. Histology reveals ducts lined by atypical cells with loss of myoepithelial layer, desmoplastic stroma and occasional mitoses. What is the next best step?",
-     "options": [
-      "Recommend wide local excision with sentinel node biopsy",
-      "Observe with annual mammography",
-      "Start neoadjuvant hormonal therapy",
-      "Perform fine‑needle aspiration of the axilla"
-     ],
-     "correct": 0,
-     "explanation": "Invasive ductal carcinoma requires surgical excision and assessment of axillary nodes.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 70‑year‑old man presents with a painless, enlarging mass in the parotid gland. Fine‑needle aspiration shows clusters of uniform cells with granular cytoplasm, round nuclei and occasional intranuclear inclusions. Which entity is most likely?",
-     "options": [
-      "Pleomorphic adenoma",
-      "Warthin tumor",
-      "Mucoepidermoid carcinoma",
+      "Papillary renal cell carcinoma",
+      "Clear cell renal cell carcinoma",
+      "Chromophobe renal cell carcinoma",
       "Oncocytoma"
      ],
-     "correct": 3,
-     "explanation": "Oncocytoma is characterized by abundant granular eosinophilic cytoplasm due to mitochondria.",
+     "correct": 1,
+     "explanation": "Clear cell RCC is characterized by nests of clear cells due to lipid and glycogen accumulation.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 22‑year‑old woman presents with a painless swelling of the left cervical lymph node. Excisional biopsy shows a polymorphous infiltrate with Reed‑Sternberg cells that are CD15 and CD30 positive. What is the most likely diagnosis?",
+     "q": "A 45‑year‑old woman with a family history of breast cancer presents with a 2‑cm firm, mobile breast mass. Core biopsy shows sheets of uniform cells with “salt‑and‑pepper” chromatin and scant cytoplasm. Which immunohistochemical stain would be most helpful to confirm the diagnosis?",
      "options": [
-      "Diffuse large B‑cell lymphoma",
-      "Hodgkin lymphoma, nodular sclerosis type",
-      "Burkitt lymphoma",
-      "Anaplastic large cell lymphoma"
+      "Estrogen receptor (ER)",
+      "Chromogranin A",
+      "S‑100 protein",
+      "Cytokeratin 7"
      ],
      "correct": 1,
-     "explanation": "Reed‑Sternberg cells expressing CD15 and CD30 are diagnostic of classic Hodgkin lymphoma, nodular sclerosis being common in young women.",
+     "explanation": "Neuroendocrine tumors such as carcinoid show chromogranin positivity.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 68‑year‑old man with a history of smoking undergoes bronchoscopy for a persistent cough. Endobronchial biopsy shows nests of malignant cells with keratin pearls and intercellular bridges. Which diagnosis is most appropriate?",
+     "q": "A 70‑year‑old man with a 30‑pack‑year smoking history presents with a 4‑cm ulcerated lesion on the lateral tongue. Biopsy reveals nests of malignant squamous cells with keratin pearls. What is the next best step in management?",
      "options": [
-      "Adenocarcinoma of lung",
-      "Small cell carcinoma",
-      "Squamous cell carcinoma",
-      "Large cell carcinoma"
+      "Observation only",
+      "Wide local excision with neck dissection",
+      "Radiotherapy alone",
+      "Chemotherapy with cisplatin"
      ],
-     "correct": 2,
-     "explanation": "Keratin pearls and intercellular bridges are hallmark features of squamous cell carcinoma of the lung.",
+     "correct": 1,
+     "explanation": "Oral squamous cell carcinoma requires surgical excision with appropriate neck staging.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 35‑year‑old man presents with a painless, enlarging mass in the right testis. Orchiectomy specimen shows sheets of uniform cells with clear cytoplasm, central nuclei and a delicate vascular network. Which tumor is most likely?",
+     "q": "A 55‑year‑old woman presents with abdominal distension and ascites. Cytology of the ascitic fluid shows malignant cells forming papillary structures with psammoma bodies. Which primary tumor is most likely?",
      "options": [
-      "Seminoma",
-      "Embryonal carcinoma",
-      "Leydig cell tumor",
-      "Sertoli cell tumor"
+      "Ovarian serous carcinoma",
+      "Gastric adenocarcinoma",
+      "Pancreatic ductal adenocarcinoma",
+      "Colorectal carcinoma"
      ],
      "correct": 0,
-     "explanation": "Seminoma cells are large, uniform with clear cytoplasm and central nuclei, often arranged in lobules with a delicate vasculature.",
+     "explanation": "Psammoma bodies and papillary architecture are classic for high‑grade serous ovarian carcinoma.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 30‑year‑old man presents with a painless, enlarging mass in the posterior mediastinum. Biopsy shows sheets of small round blue cells positive for CD99 and NKX2.2. What is the most likely diagnosis?",
+     "options": [
+      "Lymphoblastic lymphoma",
+      "Ewing sarcoma/primitive neuroectodermal tumor",
+      "Synovial sarcoma",
+      "Neuroblastoma"
+     ],
+     "correct": 1,
+     "explanation": "CD99 and NKX2.2 positivity in a mediastinal mass is characteristic of Ewing sarcoma/PNET.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 68‑year‑old man with chronic hepatitis B develops a 3‑cm lesion in the right hepatic lobe. Imaging shows arterial phase hyperenhancement with washout in the portal phase. Which histologic subtype is most likely if a biopsy is performed?",
+     "options": [
+      "Hepatocellular carcinoma, trabecular type",
+      "Cholangiocarcinoma, mucinous type",
+      "Hepatocellular carcinoma, steatohepatitic type",
+      "Fibrolamellar carcinoma"
+     ],
+     "correct": 0,
+     "explanation": "Typical imaging features correspond to conventional hepatocellular carcinoma, often trabecular.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 22‑year‑old woman presents with a rapidly enlarging neck mass. Fine‑needle aspiration shows sheets of large atypical lymphoid cells with prominent nucleoli and a high Ki‑67 index. Which genetic abnormality is most commonly associated?",
+     "options": [
+      "t(14;18) BCL2 rearrangement",
+      "t(8;14) MYC translocation",
+      "t(11;14) CCND1 overexpression",
+      "t(9;22) BCR‑ABL fusion"
+     ],
+     "correct": 1,
+     "explanation": "Burkitt lymphoma, common in young adults, is associated with MYC translocation t(8;14).",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 58‑year‑old man with a 20‑year history of ulcerative colitis undergoes colonoscopy revealing a 2‑cm ulcerated lesion in the sigmoid colon. Histology shows dysplastic glands with loss of mucin and nuclear pleomorphism. What is the next best step?",
+     "options": [
+      "Endoscopic mucosal resection",
+      "Total proctocolectomy",
+      "Radiation therapy",
+      "Observation with repeat colonoscopy in 6 months"
+     ],
+     "correct": 1,
+     "explanation": "High‑grade dysplasia or carcinoma in ulcerative colitis warrants total proctocolectomy due to cancer risk.",
      "ai": true,
      "kind": "case"
     }
    ]
   },
   {
-   "id": "2026-12-29-4",
-   "title": "Menstrual Disorders: 30 Clinical: case showdown",
+   "id": "2026-12-30-4",
+   "title": "Occupational and environmental lung diseases 2019-2: case showdown",
    "game": "case",
-   "topic": "Menstrual Disorders: 30 Clinical",
+   "topic": "Occupational and environmental lung diseases 2019-2",
    "year": 4,
    "blurb": "Case Showdown for Year 4 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A 22‑year‑old woman presents with a 6‑month history of menstrual cycles occurring every 45‑50 days, each lasting 4‑5 days with moderate flow. She reports mild acne and recent weight gain. What is the most likely diagnosis?",
+     "q": "A 45‑year‑old male construction worker presents with progressive dyspnoea and a dry cough for 6 months. He reports daily exposure to silica dust and his chest X‑ray shows multiple small nodular opacities in the upper lobes. What is the most likely diagnosis?",
      "options": [
-      "Polycystic ovary syndrome",
-      "Primary ovarian insufficiency",
-      "Thyroid dysfunction",
-      "Hyperprolactinemia"
+      "Silicosis",
+      "Asbestosis",
+      "Coal workers' pneumoconiosis",
+      "Hypersensitivity pneumonitis"
      ],
      "correct": 0,
-     "explanation": "Irregular cycles, hyperandrogenic signs, and weight gain are classic for PCOS.",
+     "explanation": "Silicosis is characterised by upper‑lobe nodular fibrosis after chronic silica exposure.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 30‑year‑old woman complains of heavy menstrual bleeding lasting 9 days with clots, causing anemia (Hb 9.5 g/dL). Pelvic ultrasound shows a 4‑cm intramural fibroid. What is the next best step in management?",
+     "q": "A 38‑year‑old woman who works in a textile factory develops fever, chills, dyspnoea and a non‑productive cough 8 hours after her shift. Physical exam reveals inspiratory crackles. Which test should be performed next to confirm the suspected diagnosis?",
      "options": [
-      "Start combined oral contraceptive pills",
-      "Perform hysteroscopic myomectomy",
-      "Refer for uterine artery embolisation",
-      "Prescribe tranexamic acid during menses"
+      "Serum precipitating antibodies to mould antigens",
+      "High‑resolution CT of the chest",
+      "Bronchoalveolar lavage with lymphocyte count",
+      "Pulmonary function testing with DLCO"
      ],
      "correct": 2,
-     "explanation": "Uterine artery embolisation is effective for symptomatic fibroids causing heavy bleeding.",
+     "explanation": "Bronchoalveolar lavage showing lymphocytosis is the diagnostic test of choice for acute hypersensitivity pneumonitis.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 19‑year‑old university student reports amenorrhea for 4 months after a stressful exam period. Pregnancy test is negative, and thyroid function is normal. Which investigation is most appropriate next?",
+     "q": "A 60‑year‑old former shipyard worker presents with progressive exertional dyspnoea and a dry cough. He has a history of asbestos exposure for 20 years. Chest CT shows pleural plaques and diffuse interstitial fibrosis. What is the most likely diagnosis?",
      "options": [
-      "Serum prolactin level",
-      "Pelvic MRI",
-      "Endometrial biopsy",
-      "Serum LH and FSH"
+      "Idiopathic pulmonary fibrosis",
+      "Asbestosis",
+      "Silicosis",
+      "Sarcoidosis"
      ],
-     "correct": 0,
-     "explanation": "Stress‑related amenorrhea often involves hyperprolactinemia; checking prolactin is the next step.",
+     "correct": 1,
+     "explanation": "Asbestosis presents with pleural plaques and interstitial fibrosis after long‑term asbestos exposure.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 35‑year‑old woman presents with intermenstrual spotting for 3 months. Transvaginal ultrasound shows a 1‑cm endometrial thickness. Which is the most appropriate next investigation?",
+     "q": "A 52‑year‑old male farmer presents with chronic cough, wheeze and episodic dyspnoea that improve when he leaves the farm. Spirometry shows a reversible obstructive pattern. Which occupational lung disease is most likely?",
      "options": [
-      "Endometrial sampling",
-      "Serum CA‑125",
-      "Hysteroscopic evaluation",
-      "Repeat ultrasound in 6 weeks"
+      "Chronic obstructive pulmonary disease",
+      "Occupational asthma",
+      "Bronchiolitis obliterans",
+      "Silicosis"
+     ],
+     "correct": 1,
+     "explanation": "Occupational asthma is characterised by reversible obstruction triggered by workplace exposures.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 28‑year‑old laboratory technician handling organic solvents develops dry cough, dyspnoea and diffuse interstitial infiltrates on chest X‑ray after a 2‑week exposure. Which condition should be considered?",
+     "options": [
+      "Bronchiolitis obliterans organizing pneumonia (BOOP)",
+      "Chemical pneumonitis",
+      "Pulmonary embolism",
+      "Tuberculosis"
+     ],
+     "correct": 1,
+     "explanation": "Acute chemical pneumonitis follows inhalation of irritant organic solvents and presents with interstitial infiltrates.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 55‑year‑old non‑smoker with a 30‑year history of working in a metal‑working shop presents with progressive dyspnoea, dry cough and restrictive pattern on spirometry. HRCT shows diffuse ground‑glass opacities and honey‑comb change. Which diagnosis is most consistent?",
+     "options": [
+      "Silicosis",
+      "Asbestosis",
+      "Hard metal lung disease",
+      "Sarcoidosis"
      ],
      "correct": 2,
-     "explanation": "Hysteroscopy allows direct visualization and targeted biopsy of focal lesions causing spotting.",
+     "explanation": "Hard metal (cobalt‑containing) lung disease causes a restrictive pattern with ground‑glass and honey‑comb changes.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 28‑year‑old woman with a history of migraine with aura reports new onset of painful, prolonged menstrual periods lasting 10 days with clots. She desires future fertility. Which treatment is most suitable?",
+     "q": "A 40‑year‑old male baker presents with fever, chills, dyspnoea and a dry cough 6 hours after work. Chest auscultation reveals fine crackles. Which investigation is most specific for confirming the suspected diagnosis?",
      "options": [
-      "Levonorgestrel‑releasing intrauterine system",
-      "Combined oral contraceptive pills",
-      "Tranexamic acid only during menses",
-      "GnRH agonist therapy"
+      "Serum IgE level",
+      "Bronchial provocation test with wheat flour",
+      "Chest X‑ray",
+      "Sputum culture"
      ],
-     "correct": 0,
-     "explanation": "A levonorgestrel IUS controls heavy bleeding without systemic estrogen, suitable for migraine with aura and fertility preservation.",
+     "correct": 1,
+     "explanation": "A specific bronchial provocation test with the suspected allergen confirms baker's asthma.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 45‑year‑old perimenopausal woman presents with irregular, heavy bleeding and a BMI of 32 kg/m². Endometrial sampling shows simple hyperplasia without atypia. What is the recommended management?",
+     "q": "A 62‑year‑old retired electrician reports progressive dyspnoea and a dry cough. He worked with soldering fumes for 35 years. Pulmonary function tests show a mixed obstructive‑restrictive pattern and a markedly reduced DLCO. What is the most likely diagnosis?",
      "options": [
-      "Progestin‑only oral therapy",
-      "Hysterectomy",
-      "Repeat sampling in 6 months",
-      "High‑dose estrogen therapy"
-     ],
-     "correct": 0,
-     "explanation": "Progestin therapy is first‑line for simple endometrial hyperplasia without atypia.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 16‑year‑old girl presents with primary amenorrhea, normal secondary sexual characteristics, and a 46,XX karyotype. Pelvic MRI reveals a normal uterus and ovaries but absent vagina. What is the most likely diagnosis?",
-     "options": [
-      "Müllerian agenesis (Mayer‑Rokitansky‑Küster‑Hauser syndrome)",
-      "Androgen insensitivity syndrome",
-      "Turner syndrome",
-      "Congenital adrenal hyperplasia"
-     ],
-     "correct": 0,
-     "explanation": "Mayer‑Rokitansky‑Küster‑Hauser syndrome presents with primary amenorrhea and absent vagina despite normal ovaries.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 38‑year‑old woman with a known pituitary macroadenoma on dopamine agonist therapy reports breakthrough bleeding despite regular 28‑day cycles. Which step should be taken next?",
-     "options": [
-      "Increase the dose of dopamine agonist",
-      "Add cyclic oral progestogen therapy",
-      "Switch to surgical removal of the adenoma",
-      "Obtain serum prolactin level"
+      "Chronic obstructive pulmonary disease",
+      "Bronchiolitis obliterans",
+      "Occupational asthma",
+      "Pulmonary fibrosis secondary to metal fume exposure"
      ],
      "correct": 3,
-     "explanation": "Measuring serum prolactin will determine if the current dose is adequate before adjusting therapy.",
+     "explanation": "Chronic inhalation of metal fumes can cause interstitial fibrosis with mixed ventilatory defect and low diffusion capacity.",
      "ai": true,
      "kind": "case"
     }
    ]
   },
   {
-   "id": "2026-12-29-5",
-   "title": "Health Informatics and Electronics: Clinical Revision Guide: drug duel",
+   "id": "2026-12-30-5",
+   "title": "Dermatology: Clinical Revision Guide: drug duel",
    "game": "drug",
-   "topic": "Health Informatics and Electronics: Clinical Revision Guide",
+   "topic": "Dermatology: Clinical Revision Guide",
    "year": 5,
    "blurb": "Drug Duel for Year 5 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which drug class is most commonly used for electronic prescribing decision support alerts to prevent adverse drug interactions in patients taking warfarin?",
+     "q": "Which class of systemic agents is the first-line treatment for moderate to severe plaque psoriasis?",
      "options": [
-      "Macrolide antibiotics",
-      "Proton pump inhibitors",
-      "Selective serotonin reuptake inhibitors",
-      "HMG-CoA reductase inhibitors"
+      "Methotrexate",
+      "Cyclosporine",
+      "Acitretin",
+      "Biologic TNF‑α inhibitors"
      ],
      "correct": 0,
-     "explanation": "Macrolide antibiotics inhibit CYP450 enzymes and can potentiate warfarin, triggering informatics-based interaction alerts.",
+     "explanation": "Methotrexate is the conventional first‑line systemic drug for moderate to severe plaque psoriasis.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "What is the primary mechanism of action of beta-blockers relevant to clinical decision support alerts for bradycardia in health informatics systems?",
+     "q": "What is the primary mechanism of action of topical calcineurin inhibitors such as tacrolimus in atopic dermatitis?",
      "options": [
-      "Blockade of beta-adrenergic receptors",
-      "Inhibition of angiotensin-converting enzyme",
-      "Blockade of L-type calcium channels",
-      "Inhibition of sodium-potassium ATPase"
+      "Inhibition of phosphodiesterase‑4",
+      "Blockade of histamine H1 receptors",
+      "Inhibition of T‑cell activation by preventing IL‑2 transcription",
+      "Stimulation of keratinocyte differentiation"
      ],
-     "correct": 0,
-     "explanation": "Beta-blockers reduce heart rate and contractility by antagonizing beta-adrenergic receptors, which can generate bradycardia alerts in electronic health records.",
+     "correct": 2,
+     "explanation": "Calcineurin inhibitors prevent dephosphorylation of NFAT, thereby reducing IL‑2 transcription and T‑cell activation.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which adverse effect is most characteristically associated with metformin and is frequently monitored through electronic laboratory surveillance in health informatics?",
+     "q": "Which adverse effect is most characteristic of long‑term systemic retinoid therapy (e.g., acitretin) in dermatology?",
      "options": [
-      "Lactic acidosis",
-      "Hypoglycemia",
-      "Hyperkalemia",
-      "Pancreatitis"
-     ],
-     "correct": 0,
-     "explanation": "Metformin carries a boxed warning for lactic acidosis, particularly in renal impairment, which EHR systems flag via eGFR monitoring.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which drug class is most associated with QT prolongation alerts generated by computerized physician order entry systems?",
-     "options": [
-      "Fluoroquinolones",
-      "Penicillins",
-      "Second-generation cephalosporins",
-      "Aminoglycosides"
-     ],
-     "correct": 0,
-     "explanation": "Fluoroquinolones can block cardiac potassium channels and prolong the QT interval, prompting EHR safety alerts.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "What is the mechanism of action of ACE inhibitors that supports their indication for hypertension and heart failure in electronic prescribing guidelines?",
-     "options": [
-      "Inhibition of angiotensin-converting enzyme",
-      "Direct angiotensin II receptor blockade",
-      "Aldosterone receptor antagonism",
-      "Beta-adrenergic receptor blockade"
-     ],
-     "correct": 0,
-     "explanation": "ACE inhibitors prevent conversion of angiotensin I to angiotensin II, reducing vasoconstriction and aldosterone-mediated sodium retention.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which characteristic adverse effect of statins is commonly tracked through electronic health record liver function test surveillance?",
-     "options": [
-      "Hepatotoxicity",
-      "Rhabdomyolysis",
-      "Hyperglycemia",
+      "Nephrotoxicity",
+      "Teratogenicity",
+      "Bone marrow suppression",
       "Peripheral neuropathy"
      ],
-     "correct": 0,
-     "explanation": "Statins can cause transaminase elevations and hepatotoxicity, which informatics systems monitor via serial LFT alerts.",
+     "correct": 1,
+     "explanation": "Systemic retinoids are highly teratogenic and require strict contraception for several years after discontinuation.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which drug class is most likely to trigger hyperkalemia alerts in clinical decision support systems when combined with ACE inhibitors?",
+     "q": "Dapsone is used in the treatment of dermatitis herpetiformis. What is its main pharmacologic action?",
      "options": [
-      "Potassium-sparing diuretics",
-      "Loop diuretics",
-      "Thiazide diuretics",
-      "Carbonic anhydrase inhibitors"
+      "Inhibition of dihydropteroate synthase",
+      "Blocking of voltage‑gated sodium channels",
+      "Inhibition of neutrophil chemotaxis and oxidative burst",
+      "Antagonism of IL‑17 receptors"
      ],
-     "correct": 0,
-     "explanation": "Potassium-sparing diuretics reduce renal potassium excretion, increasing hyperkalemia risk when combined with ACE inhibitors.",
+     "correct": 2,
+     "explanation": "Dapsone reduces neutrophil migration and oxidative burst, which underlies its efficacy in dermatitis herpetiformis.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "What is the primary mechanism of action of warfarin that is relevant to electronic prescribing and INR monitoring alerts?",
+     "q": "Which topical agent is contraindicated in patients with a history of melanoma due to its immunosuppressive properties?",
      "options": [
-      "Inhibition of vitamin K epoxide reductase",
-      "Direct inhibition of thrombin",
-      "Inhibition of factor Xa",
-      "Inhibition of platelet ADP receptors"
+      "Calcipotriol",
+      "Clobetasol propionate",
+      "Pimecrolimus",
+      "Tazarotene"
+     ],
+     "correct": 2,
+     "explanation": "Topical calcineurin inhibitors like pimecrolimus suppress local immunity and are avoided in patients with melanoma.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "What is the primary therapeutic target of the biologic agent dupilumab in atopic dermatitis?",
+     "options": [
+      "IL‑4Rα subunit blocking IL‑4 and IL‑13 signaling",
+      "IL‑17A neutralisation",
+      "TNF‑α inhibition",
+      "IL‑23 p19 subunit inhibition"
      ],
      "correct": 0,
-     "explanation": "Warfarin inhibits vitamin K epoxide reductase, reducing synthesis of clotting factors II, VII, IX, and X, necessitating INR surveillance.",
+     "explanation": "Dupilumab binds the IL‑4Rα subunit, inhibiting both IL‑4 and IL‑13 pathways central to atopic dermatitis.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which drug class is most associated with photosensitivity reactions that can exacerbate lupus erythematosus skin lesions?",
+     "options": [
+      "Sulfonamides",
+      "Fluoroquinolones",
+      "Tetracyclines",
+      "Beta‑blockers"
+     ],
+     "correct": 2,
+     "explanation": "Tetracyclines, especially doxycycline, can cause photosensitivity and may worsen cutaneous lupus.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "In the management of severe acne, isotretinoin exerts its effect primarily by:",
+     "options": [
+      "Inhibiting bacterial protein synthesis",
+      "Reducing sebaceous gland size and sebum production",
+      "Blocking androgen receptors in the skin",
+      "Stimulating epidermal turnover via retinoic acid receptors"
+     ],
+     "correct": 1,
+     "explanation": "Isotretinoin markedly reduces sebaceous gland size and sebum output, addressing the primary pathogenic factor in severe acne.",
      "ai": true,
      "kind": "drug"
     }
    ]
   },
   {
-   "id": "2026-12-29-6",
-   "title": "Therapeutics: drug duel",
+   "id": "2026-12-30-6",
+   "title": "Therapeutics: Clinical Revision Guide: drug duel",
    "game": "drug",
-   "topic": "Therapeutics",
+   "topic": "Therapeutics: Clinical Revision Guide",
    "year": 6,
    "blurb": "Drug Duel for Year 6 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which drug class is most appropriate for acute migraine with aura in a patient without cardiovascular disease?",
+     "q": "Which of the following drug classes exerts its antihypertensive effect primarily by inhibiting the angiotensin‑converting enzyme?",
      "options": [
-      "Triptans",
-      "Ergot alkaloids",
-      "NSAIDs",
-      "Beta-blockers"
+      "Calcium channel blockers",
+      "Angiotensin‑converting enzyme (ACE) inhibitors",
+      "Beta‑adrenergic antagonists",
+      "Thiazide diuretics"
      ],
-     "correct": 0,
-     "explanation": "Triptans are 5-HT1B/1D receptor agonists used for acute migraine treatment.",
+     "correct": 1,
+     "explanation": "ACE inhibitors block conversion of angiotensin I to angiotensin II, reducing vasoconstriction and aldosterone secretion.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "What is the primary mechanism of action of metformin in type 2 diabetes mellitus?",
+     "q": "What is the principal mechanism of action of the antiplatelet drug clopidogrel?",
      "options": [
-      "Inhibits hepatic gluconeogenesis",
-      "Stimulates pancreatic insulin secretion",
-      "Increases intestinal glucose absorption",
-      "Blocks renal glucose reabsorption"
+      "Irreversible inhibition of the P2Y12 ADP receptor on platelets",
+      "Irreversible inhibition of the cyclooxygenase‑1 (COX‑1) enzyme",
+      "Blocking the glycoprotein IIb/IIIa receptor",
+      "Enhancement of nitric oxide release from endothelium"
      ],
      "correct": 0,
-     "explanation": "Metformin primarily reduces hepatic glucose production and improves insulin sensitivity.",
+     "explanation": "Clopidogrel is a pro‑drug that irreversibly inhibits the P2Y12 ADP receptor, preventing platelet aggregation.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which adverse effect is most characteristic of ACE inhibitor therapy?",
+     "q": "Which of the following is a characteristic adverse effect of long‑term therapy with amiodarone?",
      "options": [
-      "Dry cough",
-      "Hyperglycemia",
-      "Bradycardia",
-      "Hypokalemia"
+      "Hypoglycaemia",
+      "Pulmonary fibrosis",
+      "Renal tubular acidosis",
+      "Hyperkalemia"
      ],
-     "correct": 0,
-     "explanation": "ACE inhibitors increase bradykinin, which commonly causes a persistent dry cough.",
+     "correct": 1,
+     "explanation": "Amiodarone can cause dose‑dependent pulmonary toxicity, including interstitial fibrosis.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "A patient on warfarin has an INR of 6.5 with minor bleeding. What is the most appropriate initial management?",
+     "q": "For which condition is the drug class of selective serotonin reuptake inhibitors (SSRIs) most commonly indicated?",
      "options": [
-      "Oral vitamin K and hold warfarin",
-      "Fresh frozen plasma only",
-      "Prothrombin complex concentrate only",
-      "Continue warfarin at reduced dose"
+      "Acute myocardial infarction",
+      "Major depressive disorder",
+      "Chronic obstructive pulmonary disease",
+      "Bacterial meningitis"
      ],
-     "correct": 0,
-     "explanation": "For significantly elevated INR with minor bleeding, hold warfarin and administer oral vitamin K.",
+     "correct": 1,
+     "explanation": "SSRIs increase synaptic serotonin and are first‑line agents for major depressive disorder.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which drug class is first-line for rate control in atrial fibrillation?",
+     "q": "What is the primary pharmacological action of loop diuretics such as furosemide?",
      "options": [
-      "Beta-blockers",
-      "Digoxin",
-      "Amiodarone",
-      "Warfarin"
+      "Inhibition of sodium‑chloride reabsorption in the distal convoluted tubule",
+      "Blockade of the Na⁺/K⁺‑ATPase pump in the proximal tubule",
+      "Inhibition of the Na⁺‑K⁺‑2Cl⁻ cotransporter in the thick ascending limb",
+      "Stimulation of aquaporin‑2 channels in the collecting duct"
      ],
-     "correct": 0,
-     "explanation": "Beta-blockers are commonly used first-line for ventricular rate control in atrial fibrillation.",
+     "correct": 2,
+     "explanation": "Loop diuretics block the Na⁺‑K⁺‑2Cl⁻ cotransporter in the thick ascending limb, producing a potent natriuretic effect.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "What is the mechanism of action of proton pump inhibitors?",
+     "q": "Which drug is a prototypical non‑steroidal anti‑inflammatory drug (NSAID) that selectively inhibits COX‑2?",
      "options": [
-      "Irreversible inhibition of H+/K+ ATPase",
-      "Competitive histamine H2 receptor blockade",
-      "Neutralization of gastric acid",
+      "Ibuprofen",
+      "Aspirin",
+      "Celecoxib",
+      "Diclofenac"
+     ],
+     "correct": 2,
+     "explanation": "Celecoxib is a COX‑2 selective inhibitor, providing anti‑inflammatory effects with reduced gastric toxicity.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "The antiepileptic drug carbamazepine is contraindicated in patients with which of the following conditions?",
+     "options": [
+      "Migraine prophylaxis",
+      "Liver cirrhosis",
+      "Type 2 diabetes mellitus",
+      "Hyperthyroidism"
+     ],
+     "correct": 1,
+     "explanation": "Carbamazepine is hepatotoxic and should be avoided in patients with significant liver disease.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following statements best describes the mechanism of action of proton pump inhibitors (PPIs) such as omeprazole?",
+     "options": [
+      "Competitive antagonism of histamine H2 receptors on parietal cells",
+      "Irreversible inhibition of the H⁺/K⁺‑ATPase enzyme in gastric parietal cells",
+      "Neutralisation of gastric acid by direct chemical reaction",
       "Stimulation of mucosal prostaglandin synthesis"
      ],
-     "correct": 0,
-     "explanation": "PPIs irreversibly block the gastric parietal cell H+/K+ ATPase pump.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which medication is most appropriate for acute opioid overdose with respiratory depression?",
-     "options": [
-      "Naloxone",
-      "Flumazenil",
-      "N-acetylcysteine",
-      "Glucagon"
-     ],
-     "correct": 0,
-     "explanation": "Naloxone is a competitive opioid receptor antagonist used to reverse opioid toxicity.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which adverse effect is most characteristic of HMG-CoA reductase inhibitors (statins)?",
-     "options": [
-      "Myopathy",
-      "Hepatotoxicity",
-      "Pancreatitis",
-      "Rhabdomyolysis"
-     ],
-     "correct": 0,
-     "explanation": "Statins commonly cause muscle-related adverse effects, including myopathy and elevated creatine kinase.",
+     "correct": 1,
+     "explanation": "PPIs covalently bind to and irreversibly inhibit the gastric H⁺/K⁺‑ATPase, suppressing acid secretion.",
      "ai": true,
      "kind": "drug"
     }
