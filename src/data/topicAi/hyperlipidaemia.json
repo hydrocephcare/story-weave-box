@@ -1,213 +1,480 @@
 {
  "medical": true,
+ "clinicalScope": "Abnormally elevated lipids in blood, affecting adults and children in East Africa",
  "title": "Hyperlipidaemia",
  "subject": "Pathology",
- "summary": "Elevated plasma lipids due to altered metabolism or loss of protein. In low‑resource settings, it often signals nephrotic syndrome, infections or malnutrition. Management hinges on treating the underlying cause and lipid‑lowering therapy.",
+ "summary": "High blood fats increase heart attack and stroke risk. Medically, it means too much cholesterol or triglycerides in the blood, often linked to diet, genetics, or kidney disease.",
  "aka": [
-  "High cholesterol",
-  "High triglycerides"
+  "Hyperlipidaemia",
+  "Hyperlipoproteinaemia"
+ ],
+ "glance": [
+  {
+   "a": "Lipids",
+   "b": "Cholesterol, triglycerides, VLDL, LDL, HDL"
+  },
+  {
+   "a": "Risk",
+   "b": "Atherosclerosis, heart attack, stroke"
+  },
+  {
+   "a": "Cause",
+   "b": "Diet, genetics, diabetes, kidney disease"
+  },
+  {
+   "a": "Test",
+   "b": "Fasting lipid profile, non-fasting triglycerides"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hyperlipidaemia is a plasma lipid concentration above the reference range. The most common measures are total cholesterol, LDL‑C, HDL‑C and triglycerides. In resource‑limited settings, a simple lipid panel (total cholesterol and triglycerides) is often used.",
+   "h": "Definition and classification",
+   "p": "Hyperlipidaemia is an abnormally high concentration of lipids in the blood. It is classified by the specific lipid or lipoprotein that is elevated, such as hypercholesterolaemia or hypertriglyceridaemia.",
    "b": [
-    "Total cholesterol ≥5.2 mmol/L (200 mg/dL)",
-    "LDL‑C ≥3.4 mmol/L (130 mg/dL)",
-    "Triglycerides ≥1.7 mmol/L (150 mg/dL)",
-    "HDL‑C <1.0 mmol/L (40 mg/dL) in men, <1.3 mmol/L (50 mg/dL) in women"
+    "It is a disorder of lipid metabolism, not a single disease.",
+    "Primary hyperlipidaemia is inherited, while secondary is caused by other conditions.",
+    "Fasting lipid profile is the standard diagnostic test.",
+    "Total cholesterol is the sum of LDL, HDL and VLDL.",
+    "Triglycerides are a major energy source and a risk factor for pancreatitis."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "The prevalence of hyperlipidaemia is rising in East Africa due to lifestyle changes and urbanisation. It is a major risk factor for cardiovascular disease in the region.",
+   "b": [
+    "Prevalence increases with age and is higher in men than women.",
+    "Urban populations have higher rates than rural populations.",
+    "It is strongly associated with type 2 diabetes and hypertension.",
+    "In Kenya, it contributes significantly to the burden of coronary artery disease.",
+    "Obesity and poor diet are increasing the number of affected individuals."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Risk factors are divided into modifiable and non-modifiable. Modifiable factors include diet, physical inactivity, obesity, smoking, and diabetes. Non-modifiable factors include age, gender, and genetics.",
+   "b": [
+    "Diet high in saturated fats raises LDL cholesterol levels.",
+    "Physical inactivity contributes to higher triglycerides and lower HDL.",
+    "Obesity is linked to insulin resistance and dyslipidaemia.",
+    "Smoking damages blood vessels and lowers protective HDL.",
+    "Genetic disorders like familial hypercholesterolaemia cause very high LDL.",
+    "Chronic kidney disease often leads to secondary hyperlipidaemia."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Excess lipids enter the bloodstream from the diet or are produced by the liver. These lipids are packaged into lipoproteins, which can deposit in arterial walls.",
+   "b": [
+    "High LDL levels lead to fatty streaks in artery walls.",
+    "Macrophages ingest oxidised LDL and become foam cells.",
+    "Foam cells form a fatty streak, the earliest atherosclerotic lesion.",
+    "Plaque builds up over time, narrowing the artery lumen.",
+    "The plaque can rupture, triggering a blood clot and blockage.",
+    "High triglycerides increase the risk of acute pancreatitis."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Hyperlipidaemia means raised cholesterol or triglycerides in blood. Excess lipids deposit in artery walls and other tissues.",
+   "b": [
+    "Gross: yellow-white fatty streaks and fibrous plaques line large and medium arteries, especially aorta and coronaries.",
+    "Microscopic: foam cells are lipid-laden macrophages; smooth muscle proliferation and cholesterol clefts form atherosclerotic plaque.",
+    "Organs affected: arteries, heart, brain, kidneys, pancreas and skin.",
+    "Severe hypertriglyceridaemia can cause eruptive xanthomata on buttocks and extensor surfaces.",
+    "Tendon xanthomata appear over Achilles and extensor tendons in familial hypercholesterolaemia.",
+    "Xanthelasma are yellow cholesterol plaques on eyelids."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most patients have no symptoms until complications develop. Very high triglycerides may cause abdominal pain from pancreatitis.",
+   "b": [
+    "Often asymptomatic; detected on routine lipid testing or after cardiovascular event.",
+    "Ischaemic heart disease presents as chest pain, breathlessness or myocardial infarction.",
+    "Cerebral disease may cause transient ischaemic attack or stroke.",
+    "Pancreatitis causes severe upper abdominal pain radiating to the back, with vomiting.",
+    "Eruptive xanthomata are small yellow-red papules that appear with triglycerides very high.",
+    "Tendon xanthomata are firm nodules over Achilles or hand extensor tendons."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about chest pain, stroke symptoms, pancreatitis, family history and diet. Examine for lipid deposits and cardiovascular signs.",
+   "b": [
+    "History: premature coronary disease, stroke, pancreatitis, diabetes, hypothyroidism, nephrotic syndrome, alcohol use and family lipid history.",
+    "Examine blood pressure, body mass index, pulses, heart sounds and carotid bruits.",
+    "Look for xanthelasma, corneal arcus before age 45, tendon xanthomata and eruptive xanthomata.",
+    "Check abdomen for organomegaly and signs of pancreatitis.",
+    "Assess peripheral pulses for arterial disease.",
+    "Record smoking, physical activity and dietary fat intake."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Fasting lipid profile measures total cholesterol, LDL, HDL and triglycerides. Thresholds guide diagnosis and treatment urgency.",
+   "t": [
+    {
+     "a": "Fasting lipid profile",
+     "b": "Answers whether lipids are raised. Total cholesterol 5.0 or more, LDL 3.0 or more, HDL below 1.0 in men or 1.2 in women, triglycerides 1.7 or more are abnormal."
+    },
+    {
+     "a": "Blood glucose or HbA1c",
+     "b": "Screens for diabetes, a common secondary cause of dyslipidaemia."
+    },
+    {
+     "a": "Thyroid-stimulating hormone",
+     "b": "Excludes hypothyroidism, which raises total and LDL cholesterol."
+    },
+    {
+     "a": "Liver and kidney tests",
+     "b": "Detects liver disease or nephrotic syndrome as secondary causes; nephrotic syndrome shows heavy proteinuria, low albumin and high lipids."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Looks for ischaemic changes or prior infarction in patients with hyperlipidaemia and chest symptoms."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Hyperlipidaemia means raised blood cholesterol or triglycerides. It may be primary or secondary to another disease.",
+   "b": [
+    "Primary familial hypercholesterolaemia: genetic LDL receptor defect causing very high LDL from childhood.",
+    "Secondary causes: hypothyroidism, nephrotic syndrome, chronic kidney disease, diabetes, obesity, alcohol.",
+    "Drug-induced: thiazides, beta-blockers, retinoids, protease inhibitors, some immunosuppressants.",
+    "Cholestatic liver disease: impaired bile excretion raises cholesterol and triglycerides.",
+    "Nephrotic syndrome: urinary protein loss triggers hepatic lipoprotein overproduction.",
+    "Exclude pancreatitis when triglycerides are very high and abdominal pain is present."
    ],
    "t": [
     {
-     "a": "Fasting lipid panel",
-     "b": "Assesses baseline lipid status; abnormal values indicate hyperlipidaemia and guide treatment"
+     "a": "Fasting lipid profile",
+     "b": "Total cholesterol, LDL, HDL and triglycerides; repeat after 8-12 hour fast."
+    },
+    {
+     "a": "TSH and free T4",
+     "b": "Detects hypothyroidism as a reversible cause of raised lipids."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Identifies cholestasis or liver disease contributing to hyperlipidaemia."
+    },
+    {
+     "a": "Urine dipstick and protein:creatinine ratio",
+     "b": "Screens for nephrotic-range proteinuria as a secondary cause."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by LDL‑C levels, reflecting cardiovascular risk. In nephrotic syndrome, the degree of proteinuria correlates with lipid elevation.",
+   "p": "Severity is based on fasting lipid levels and total cardiovascular risk, not lipid values alone.",
    "b": [
-    "Mild: LDL‑C 3.4–4.1 mmol/L",
-    "Moderate: 4.1–4.9 mmol/L",
-    "Severe: >4.9 mmol/L"
+    "Desirable: total cholesterol below 5.0 mmol/L; LDL below 3.0 mmol/L; HDL above 1.0 mmol/L in men.",
+    "Borderline high: total cholesterol 5.0 to 6.4 mmol/L or LDL 3.0 to 4.1 mmol/L.",
+    "High: total cholesterol 6.5 to 7.8 mmol/L or LDL 4.2 to 5.1 mmol/L.",
+    "Very high: total cholesterol 7.8 mmol/L or more or LDL 5.2 mmol/L or more.",
+    "Severe hypertrigidaemia: triglycerides 10.0 mmol/L or more raises pancreatitis risk.",
+    "Very high triglycerides: 17.0 mmol/L or more requires urgent lipid-lowering treatment."
    ],
    "t": [
     {
-     "a": "LDL‑C",
-     "b": "Higher levels predict atherosclerotic risk; thresholds guide statin initiation"
+     "a": "QRISK3 or WHO risk chart",
+     "b": "Estimates 10-year cardiovascular event risk using age, blood pressure, smoking and lipids."
+    },
+    {
+     "a": "ASCVD risk score",
+     "b": "Estimates 10-year risk of atherosclerotic cardiovascular disease in adults."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, secondary causes dominate: nephrotic syndrome, HIV, malaria, schistosomiasis, malnutrition, and herbal remedies. Primary dyslipidaemias are rarer.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause first, then modify lifestyle and add lipid-lowering drugs when indicated.",
    "b": [
-    "Nephrotic syndrome – massive protein loss ↑ lipoprotein synthesis",
-    "HIV infection – viral effects on lipid metabolism",
-    "Malaria – hemolysis and inflammation alter lipids",
-    "Malnutrition – low protein intake reduces lipoprotein clearance",
-    "Herbal remedies – some contain lipid‑raising compounds"
+    "Confirm diagnosis with a repeat fasting lipid profile after dietary and alcohol review.",
+    "Treat secondary causes such as hypothyroidism, diabetes or nephrotic syndrome.",
+    "Advise smoking cessation, regular exercise, weight reduction and reduced saturated fat intake.",
+    "Start a statin for primary prevention when 10-year cardiovascular risk is high.",
+    "Use ezetimibe if statin is not tolerated or LDL target is not reached.",
+    "Refer severe hypertrigidaemia or suspected familial hypercholesterolaemia to a specialist."
    ],
    "t": [
     {
-     "a": "Serum albumin",
-     "b": "Low albumin (<30 g/L) supports nephrotic syndrome as cause"
+     "a": "Liver enzymes",
+     "b": "Check before and after starting statin; significant rise suggests hepatotoxicity."
     },
     {
-     "a": "HIV viral load",
-     "b": "High load correlates with dyslipidaemia"
-    },
-    {
-     "a": "Malaria smear",
-     "b": "Positive smear indicates active infection that may affect lipids"
+     "a": "Creatine kinase",
+     "b": "Check if muscle pain or weakness occurs; rise suggests statin-associated myopathy."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or show signs of underlying disease: oedema, skin changes, or infections. Lipid‑related symptoms are rare.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Statins lower LDL by blocking hepatic cholesterol synthesis; ezetimibe reduces intestinal cholesterol absorption.",
    "b": [
-    "Peripheral oedema – suggests nephrotic syndrome",
-    "Skin xanthomas – chronic hypercholesterolaemia",
-    "Fatigue – non‑specific but common in chronic disease"
+    "Atorvastatin: inhibits HMG-CoA reductase, lowering intrahepatic cholesterol and increasing LDL receptor expression.",
+    "Absorbed orally, extensively metabolised by cytochrome P450 3A4, eliminated mainly in bile.",
+    "Major adverse effects: myalgia, raised transaminases, rare rhabdomyolysis and new-onset diabetes.",
+    "Contraindicated in active liver disease and pregnancy; use caution with heavy alcohol use.",
+    "Interacts with clarithromycin, itraconazole, some calcium-channel blockers and grapefruit juice.",
+    "Monitor liver enzymes, creatine kinase if symptoms, lipid profile and adherence at follow-up."
    ],
    "t": [
     {
-     "a": "Physical exam",
-     "b": "Look for pitting oedema, xanthomas, and signs of infection"
+     "a": "Ezetimibe",
+     "b": "Blocks NPC1L1 in the small intestine, reducing cholesterol absorption; used with or instead of statins."
     }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Baseline labs plus tests for underlying causes. When tests are unavailable, clinical judgment and simple markers guide management.",
-   "t": [
-    {
-     "a": "Serum albumin",
-     "b": "Low levels indicate protein loss; supports nephrotic syndrome diagnosis"
-    },
-    {
-     "a": "Urine dipstick for protein",
-     "b": "Positive result suggests proteinuria; repeat quantitative test if possible"
-    },
-    {
-     "a": "Rapid diagnostic tests for malaria",
-     "b": "Positive result mandates antimalarial therapy, which may improve lipid profile"
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Positive result requires antiretroviral therapy; monitor lipids"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled hyperlipidaemia increases risk of atherosclerosis, pancreatitis, and bleeding in nephrotic syndrome.",
+   "h": "Complications and red flags",
+   "p": "Hyperlipidaemia in clinical practice often signals underlying disease such as nephrotic syndrome or metabolic syndrome. It increases cardiovascular risk and can precipitate acute pancreatitis or thrombotic events.",
    "b": [
-    "Sudden chest pain – possible myocardial infarction",
-    "Abdominal pain – pancreatitis",
-    "Bleeding – due to thrombocytopenia in nephrotic syndrome"
-   ],
-   "t": [
-    {
-     "a": "Platelet count",
-     "b": "Low platelets (<150×10^9/L) raise bleeding risk"
-    }
+    "Severe hypertriglyceridaemia triggers acute pancreatitis",
+    "Elevated LDL promotes premature atherosclerosis and myocardial infarction",
+    "Hyperlipidaemia increases risk of venous and arterial thrombosis",
+    "Pancreatic pain, dyspnoea or neurological deficits are red flags",
+    "Cutaneous xanthomas or tendon xanthomas signal familial forms",
+    "Abdominal pain with vomiting demands urgent lipid assessment"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first. Lipid‑lowering therapy is added when indicated, choosing drugs with minimal renal or hepatic toxicity.",
+   "h": "Special groups",
+   "p": "Management must be tailored to physiological state and comorbidities. Drug choices and targets differ markedly across the lifespan and organ dysfunction.",
    "b": [
-    "Supportive care – salt restriction, diuretics for oedema",
-    "Antimicrobials for infections",
-    "Antiretroviral therapy for HIV"
-   ],
-   "t": [
-    {
-     "a": "Statins",
-     "b": "Lower LDL‑C; chosen for safety in mild renal impairment"
-    },
-    {
-     "a": "Fibrates",
-     "b": "Reduce triglycerides; avoid in severe renal failure"
-    },
-    {
-     "a": "Omega‑3 fatty acids",
-     "b": "Adjunct for very high triglycerides; safe in renal disease"
-    }
+    "Pregnancy: avoid statins; target diet and exercise only",
+    "Breastfeeding: statins considered if benefits outweigh risks",
+    "Newborns and children: primary forms often genetic; diet first",
+    "Older people: assess fall risk and cognitive status before therapy",
+    "Kidney disease: adjust statin dose; avoid fibrates if eGFR <30",
+    "Liver disease: baseline LFTs mandatory; halt if transaminases rise"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular lipid monitoring, repeat proteinuria checks, and lifestyle advice are essential. In low‑resource settings, community education on diet and infection control helps.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Lifestyle modification forms the cornerstone of primary prevention. Secondary prevention targets those with established cardiovascular disease or high calculated risk. Tertiary prevention focuses on event reduction.",
    "b": [
-    "Monthly lipid panel if available",
-    "Quarterly urine protein test",
-    "Counsel on low‑fat, low‑sugar diet"
-   ],
-   "t": [
-    {
-     "a": "Dietary counselling",
-     "b": "Reduces dietary cholesterol and saturated fat intake"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Nephrotic syndrome can mimic primary hyperlipidaemia; infections may transiently raise lipids.",
-   "b": [
-    "Primary hyperlipidaemia – isolated lipid elevation without proteinuria",
-    "Acute infection – temporary lipid changes"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low albumin can falsely lower LDL‑C calculations; infections may mask true lipid levels.",
-   "b": [
-    "Albumin‑dependent LDL calculation – may underestimate LDL in hypoalbuminaemia"
-   ],
-   "t": [
-    {
-     "a": "LDL‑C calculated by Friedewald formula",
-     "b": "Requires triglycerides <4.5 mmol/L; high triglycerides give unreliable LDL"
-    }
+    "Primary: healthy diet, regular exercise, weight control",
+    "Secondary: statin therapy for primary prevention in high risk",
+    "Tertiary: intensive lipid lowering post-cardiovascular event",
+    "Vaccination: influenza and pneumococcal for high-risk groups",
+    "Screening: baseline lipids at age 20, repeat every 5 years",
+    "Prognosis: good with treatment; untreated risks premature CVD"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Acute chest pain",
-  "Severe abdominal pain",
-  "Unexplained bleeding"
+  "Sudden severe chest pain or shortness of breath",
+  "Signs of stroke (facial drooping, arm weakness)",
+  "Sudden swelling of a leg with pain or warmth",
+  "Confusion or slurred speech",
+  "Severe abdominal pain"
  ],
  "faq": [
   {
-   "q": "Can malaria cause hyperlipidaemia?",
-   "a": "Yes, acute malaria can transiently raise triglycerides and lower HDL due to inflammation."
+   "q": "What causes hyperlipidaemia in nephrotic syndrome?",
+   "a": "Loss of lipoproteins in urine and increased liver production."
   },
   {
-   "q": "What is the first drug to start in nephrotic syndrome?",
-   "a": "A statin (e.g., simvastatin) to lower LDL, after confirming renal function is adequate."
+   "q": "Can diet alone control hyperlipidaemia in nephrotic syndrome?",
+   "a": "Usually no; lipid-lowering drugs are often needed alongside treating the kidney disease."
   },
   {
-   "q": "How do you manage hyperlipidaemia when no lipid panel is available?",
-   "a": "Use clinical clues: oedema, skin changes, and basic labs (albumin, creatinine) to infer likely lipid status and treat underlying cause."
+   "q": "Is hyperlipidaemia always present in nephrotic syndrome?",
+   "a": "No, it is common but not universal; depends on the underlying cause."
   }
  ],
  "exam": [
-  "A 28‑year‑old man with oedema and proteinuria has a total cholesterol of 6.5 mmol/L. What is the next step? — Treat the underlying nephrotic syndrome first; start a statin if renal function permits.",
-  "A patient with HIV on antiretroviral therapy presents with triglycerides of 3.0 mmol/L. Which drug is safest? — Fibrate is avoided; consider omega‑3 fatty acids.",
-  "A child with nephrotic syndrome has LDL‑C of 5.0 mmol/L. What is the target after therapy? — Reduce LDL‑C to <3.4 mmol/L.",
-  "An adult with high LDL‑C but normal albumin has no proteinuria. What is the likely diagnosis? — Primary hyperlipidaemia.",
-  "A patient with high triglycerides and abdominal pain is suspected of pancreatitis. What lab confirms it? — Serum amylase/lipase >3× upper limit.",
-  "A patient with nephrotic syndrome develops easy bruising. What is the cause? — Thrombocytopenia due to platelet loss in proteinuria.",
-  "A patient with high cholesterol refuses statins. What alternative is acceptable? — Lifestyle modification and omega‑3 fatty acids.",
-  "A patient with high LDL‑C has a creatinine clearance of 30 mL/min. Which statin is preferred? — Atorvastatin or rosuvastatin at low dose; avoid high‑dose simvastatin."
+  "What is the most common cause of nephrotic syndrome in adults in low-resource settings? — Minimal change disease or focal segmental glomerulosclerosis depending on age.",
+  "How does hyperlipidaemia contribute to thrombosis risk in nephrotic syndrome? — Loss of antithrombin III in urine and increased coagulation factors.",
+  "Which lipid abnormality is most characteristic of nephrotic syndrome and why? — Marked hypercholesterolaemia due to increased LDL production secondary to hypoalbuminaemia.",
+  "Why is anticoagulation considered in nephrotic syndrome with severe hyperlipidaemia? — Loss of antithrombin III in urine increases thrombosis risk.",
+  "What is the key distinguishing feature of minimal change disease compared to other causes of nephrotic syndrome? — Nephrotic-range proteinuria with normal renal function and blood pressure.",
+  "Which statin is generally avoided or used with caution in severe renal impairment associated with nephrotic syndrome? — Atorvastatin requires dose adjustment; avoid simvastatin.",
+  "What is the recommended first-line management for hyperlipidaemia in nephrotic syndrome? — Statins, alongside treating the underlying kidney disease and controlling oedema.",
+  "Why is pneumococcal vaccination important in patients with nephrotic syndrome? — Loss of immunoglobulins in urine increases risk of overwhelming bacterial infections.",
+  "What complication of hyperlipidaemia in nephrotic syndrome is a leading cause of mortality? — Venous thromboembolism.",
+  "How should a patient with nephrotic syndrome and hyperlipidaemia be monitored? — Regular lipid profile, renal function, blood pressure, and assessment for thrombosis."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 9-year-old child has massive selective proteinuria, hypoalbuminaemia, oedema, hyperlipidaemia, normal blood pressure and preserved renal function. What is the most likely underlying glomerular disease?",
+   "o": [
+    "Minimal change disease",
+    "Focal segmental glomerulosclerosis",
+    "Membranous nephropathy",
+    "IgA nephropathy",
+    "Acute post-streptococcal glomerulonephritis"
+   ],
+   "a": 0,
+   "e": "Minimal change disease classically causes nephrotic syndrome in children with selective proteinuria, hypoalbuminaemia, oedema, hyperlipidaemia, normal blood pressure and preserved renal function. The other options typically present with haematuria, hypertension, impaired renal function or non-selective proteinuria."
+  },
+  {
+   "q": "Which mechanism best explains hyperlipidaemia in nephrotic syndrome?",
+   "o": [
+    "Increased hepatic lipoprotein synthesis due to hypoalbuminaemia with reduced lipoprotein lipase activity",
+    "Increased dietary fat absorption from intestinal oedema",
+    "Decreased cholesterol excretion in bile",
+    "Increased lipoprotein production by the kidney",
+    "Reduced lipid intake causing compensatory synthesis"
+   ],
+   "a": 0,
+   "e": "Hypoalbuminaemia stimulates hepatic lipoprotein synthesis while reduced lipoprotein lipase activity decreases lipid clearance, raising LDL and HDL. Dietary absorption, biliary excretion, renal production and reduced intake are not the primary mechanisms."
+  },
+  {
+   "q": "A patient with nephrotic syndrome and hyperlipidaemia develops sudden unilateral leg swelling and pain. What complication is most strongly associated?",
+   "o": [
+    "Venous thrombosis",
+    "Arterial embolism",
+    "Cellulitis",
+    "Renal artery stenosis",
+    "Peripheral neuropathy"
+   ],
+   "a": 0,
+   "e": "Urinary loss of antithrombin and other anticoagulant proteins creates a prothrombotic state, predisposing to venous thrombosis. Arterial embolism, cellulitis, renal artery stenosis and peripheral neuropathy are not characteristic complications of nephrotic hyperlipidaemia."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm nephrotic-range proteinuria in an adult?",
+   "o": [
+    "Urine protein:creatinine ratio",
+    "Random urine dipstick alone",
+    "24-hour urine creatinine only",
+    "Serum creatinine alone",
+    "Renal ultrasound alone"
+   ],
+   "a": 0,
+   "e": "Urine protein:creatinine ratio quantifies proteinuria and supports nephrotic-range proteinuria. Dipstick alone is semi-quantitative, while serum creatinine, 24-hour creatinine alone and ultrasound do not measure protein excretion."
+  },
+  {
+   "q": "A 45-year-old with nephrotic syndrome has total cholesterol 9.0 mmol/L and triglycerides 4.5 mmol/L. Which lipid abnormality is most typical?",
+   "o": [
+    "Elevated LDL and HDL with variable triglycerides",
+    "Isolated low HDL only",
+    "Isolated low LDL only",
+    "Normal total cholesterol with high triglycerides only",
+    "Elevated triglycerides with normal LDL and HDL"
+   ],
+   "a": 0,
+   "e": "Nephrotic syndrome typically raises LDL and HDL due to increased hepatic synthesis, with triglycerides variable. Isolated abnormalities or normal total cholesterol do not match the usual pattern."
+  },
+  {
+   "q": "In a low-resource hospital, hyperlipidaemia found incidentally should prompt evaluation for which underlying condition first?",
+   "o": [
+    "Nephrotic syndrome",
+    "Primary hypertension",
+    "Type 1 diabetes mellitus",
+    "Osteoarthritis",
+    "Iron deficiency anaemia"
+   ],
+   "a": 0,
+   "e": "In low-resource settings, hyperlipidaemia often signals nephrotic syndrome, infections or malnutrition. Nephrotic syndrome is the key underlying condition to evaluate first among the listed options."
+  },
+  {
+   "q": "A 40-year-old with nephrotic syndrome develops sudden left calf pain and swelling. Which mechanism best explains this complication?",
+   "o": [
+    "Hyperlipidaemia directly injures veins",
+    "Urinary loss of antithrombin causes a prothrombotic state",
+    "Oedema compresses the femoral artery",
+    "Statin therapy causes thrombosis",
+    "Hypertension damages venous valves"
+   ],
+   "a": 1,
+   "e": "Nephrotic syndrome causes urinary loss of antithrombin and other anticoagulant proteins, producing venous thrombosis. Hyperlipidaemia, oedema, statins and hypertension do not directly explain acute deep vein thrombosis."
+  },
+  {
+   "q": "A 30-year-old with nephrotic syndrome and total cholesterol 9.0 mmol/L asks about lipid treatment. Which approach is most appropriate initially?",
+   "o": [
+    "Start high-intensity statin immediately",
+    "Treat the underlying glomerular disease and reassess lipids",
+    "Use fibrate as first-line therapy",
+    "Avoid all lipid-lowering drugs",
+    "Start ezetimibe alone"
+   ],
+   "a": 1,
+   "e": "Management hinges on treating the underlying cause; lipid-lowering therapy is considered when indicated after addressing the primary disease. No specific drug or dose is mandated by the syndrome alone."
+  },
+  {
+   "q": "A pregnant woman at 28 weeks has nephrotic syndrome with hyperlipidaemia. Which consideration is most important before starting lipid-lowering therapy?",
+   "o": [
+    "Statins are safe throughout pregnancy",
+    "Avoid statins because of fetal risk",
+    "Fibrates are first-line in pregnancy",
+    "Lipids do not rise in pregnancy",
+    "Delivery must be immediate"
+   ],
+   "a": 1,
+   "e": "Statins are generally avoided in pregnancy because of potential fetal harm. Lipid management in pregnancy requires specialist assessment and is not an indication for immediate delivery."
+  },
+  {
+   "q": "A 50-year-old with nephrotic syndrome has total cholesterol 7.8 mmol/L and LDL 5.2 mmol/L. Which cardiovascular risk statement is correct?",
+   "o": [
+    "Hyperlipidaemia in nephrotic syndrome carries no cardiovascular risk",
+    "Elevated LDL increases atherosclerotic cardiovascular risk",
+    "Only triglycerides matter in nephrotic syndrome",
+    "HDL is always protective regardless of level",
+    "Risk is only relevant after kidney transplant"
+   ],
+   "a": 1,
+   "e": "Elevated LDL cholesterol is associated with increased atherosclerotic cardiovascular risk. Nephrotic hyperlipidaemia is not benign, and risk is not limited to transplant or triglycerides alone."
+  },
+  {
+   "q": "A 12-year-old with nephrotic syndrome develops fever and abdominal pain. Which complication should be suspected first?",
+   "o": [
+    "Hyperlipidaemia pancreatitis",
+    "Spontaneous bacterial peritonitis",
+    "Hypertensive emergency",
+    "Acute tubular necrosis",
+    "Renal vein thrombosis"
+   ],
+   "a": 1,
+   "e": "Nephrotic syndrome predisposes to infection, including spontaneous bacterial peritonitis, which presents with fever and abdominal pain. Prompt antibiotic assessment is required in low-resource settings."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define hyperlipidaemia and list four causes seen in low-resource hospitals.",
+   "marks": 5,
+   "answer": "Hyperlipidaemia means raised plasma cholesterol or triglycerides. Causes include nephrotic syndrome, diabetes mellitus, hypothyroidism, chronic kidney disease, high saturated-fat diet, alcohol use, some medicines and inherited lipid disorders."
+  },
+  {
+   "q": "Name two complications of untreated hyperlipidaemia in nephrotic syndrome.",
+   "marks": 5,
+   "answer": "Premature atherosclerosis and venous thrombosis due to urinary loss of anticoagulant proteins and raised clotting factors."
+  },
+  {
+   "q": "Outline initial management of hyperlipidaemia associated with nephrotic syndrome.",
+   "marks": 5,
+   "answer": "Treat the underlying kidney disease, reduce proteinuria, control blood pressure and oedema, give statin therapy if indicated, and advise diet, exercise and smoking cessation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hyperlipidaemia as a clinical problem in a low-resource hospital: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Hyperlipidaemia means raised plasma cholesterol or triglycerides. Common causes in low-resource hospitals are nephrotic syndrome, diabetes mellitus, hypothyroidism, chronic kidney disease, high saturated-fat intake, excess alcohol, some medicines and inherited lipid disorders. Nephrotic syndrome is an important local cause because heavy proteinuria is common and often detected late. **Mechanism (4 marks)** In nephrotic syndrome, urinary loss of albumin lowers plasma oncotic pressure. The liver responds by increasing lipoprotein synthesis, raising LDL and total cholesterol. Reduced lipoprotein lipase activity and impaired clearance further increase triglycerides. In other causes, dietary intake, reduced hepatic uptake, increased production or defective clearance raises lipids. **Clinical features (4 marks)** Hyperlipidaemia itself usually causes no symptoms. Patients may have features of the underlying disease, such as generalised oedema in nephrotic syndrome, tiredness in hypothyroidism or weight change in diabetes. Severe hypertriglyceridaemia can cause abdominal pain from pancreatitis or eruptive skin lesions. **Investigations (4 marks)** Measure fasting lipid profile: total cholesterol, LDL cholesterol, HDL cholesterol and triglycerides. Check urine dipstick and urine protein-creatinine ratio, serum albumin, creatinine, thyroid-stimulating hormone, blood glucose and liver tests where available. Repeat abnormal results to confirm. **Management (4 marks)** Treat the underlying cause first. In nephrotic syndrome, reduce proteinuria and oedema and control blood pressure. Start a statin when cardiovascular risk is high. Advise a diet low in saturated fat, regular exercise, weight control, smoking cessation and reduced alcohol. Control diabetes and thyroid disease. **Complications (4 marks)** Raised LDL increases risk of atherosclerosis, myocardial infarction and stroke. Severe hypertriglyceridaemia can cause acute pancreatitis. In nephrotic syndrome, urinary loss of anticoagulant proteins plus raised clotting factors increases venous thrombosis risk. Chronic lipid elevation also worsens progressive kidney and cardiovascular damage."
+  }
+ ],
+ "related": [
+  "Nephrotic syndrome",
+  "Minimal change disease",
+  "Focal segmental glomerulosclerosis",
+  "Renal osteodystrophy",
+  "Protein-energy malnutrition",
+  "Infection prevention in renal disease",
+  "Anticoagulation in renal disease",
+  "Statin therapy"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-09",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

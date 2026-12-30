@@ -1,161 +1,476 @@
 {
  "medical": true,
+ "clinicalScope": "Acute aortic emergency involving intimal tear and blood flow into the aortic wall",
+ "title": "Aortic Dissection",
  "subject": "Medicine",
- "summary": "Aortic dissection is a tear in the aortic intima allowing blood to split the media, creating a true and false lumen. Rapid diagnosis and appropriate tiered treatment are critical to prevent death.",
+ "summary": "Aortic dissection is a life-threatening emergency where a tear in the inner aortic layer allows blood to flow between the layers of the aortic wall. It can lead to vessel rupture, organ ischemia, or stroke, requiring rapid diagnosis and treatment.",
  "aka": [
-  "Aortic dissecting aneurysm"
+  "Dissecting aneurysm"
+ ],
+ "glance": [
+  {
+   "a": "Type A",
+   "b": "Involves ascending aorta; surgical emergency"
+  },
+  {
+   "a": "Type B",
+   "b": "Descending aorta only; medical management"
+  },
+  {
+   "a": "Pain",
+   "b": "Sudden tearing, often radiating to back"
+  },
+  {
+   "a": "Signs",
+   "b": "Pulse deficit, BP difference between arms"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A tear in the aortic intima lets blood enter the media, forming a false lumen. Diagnosis relies on imaging that shows the intimal flap and lumen separation.",
+   "h": "Definition and classification",
+   "p": "Aortic dissection is an acute emergency where a intimal tear permits blood to enter the media, creating a false lumen. Classification depends on the extent of involvement.",
    "b": [
-    "CT angiography is the gold‑standard; shows flap, true/false lumen, and extent.",
-    "Trans‑esophageal echo is useful when CT unavailable or patient unstable."
+    "Intimal tear initiates bleeding into aortic media",
+    "False lumen formation separates media from adventitia",
+    "Type A involves ascending aorta; surgical emergency",
+    "Type B involves descending aorta only; medical management",
+    "DeBakey and Stanford are classification systems used"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Aortic dissection occurs most frequently in adults with underlying hypertension. It is a rare but catastrophic cause of acute chest or back pain.",
+   "b": [
+    "Peak incidence in 6th to 7th decade of life",
+    "More common in men than women",
+    "Strong association with untreated hypertension",
+    "Incidence approximately 3 cases per 100,000 population per year",
+    "Higher rates reported in series from East Africa"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The primary mechanism is intimal disruption in a structurally weakened or hypertensive aorta. Multiple medical and genetic factors increase susceptibility.",
+   "b": [
+    "Chronic uncontrolled hypertension is the most common predisposing factor",
+    "Connective tissue disorders such as Marfan syndrome",
+    "Bicuspid aortic valve is a recognised risk factor",
+    "Syphilis and other aortitis can cause medial degeneration",
+    "Trauma, both blunt and iatrogenic, can trigger dissection"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The process begins with an intimal tear, usually at a site of high shear stress or pre-existing weakness. Blood then dissects through the media, creating a false lumen that can compromise coronary or cerebral perfusion.",
+   "b": [
+    "Step 1: Intimal tear at weakened aortic segment",
+    "Step 2: Blood penetrates media, creating false lumen",
+    "Step 3: False lumen propagates distally or proximally",
+    "Step 4: True lumen may compress, reducing coronary flow",
+    "Step 5: Rupture into pericardium or surrounding tissues causes tamponade",
+    "Step 6: End-organ ischemia produces signs such as stroke or limb necrosis"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Aortic dissection begins with an intimal tear, allowing blood to penetrate the media and create a false lumen. This process can compromise aortic branches, rupture into surrounding structures, or extend into visceral arteries.",
+   "b": [
+    "Intimal tear initiates blood entry into aortic media",
+    "Formation of true and false lumens within aortic wall",
+    "Potential rupture into pericardium causing tamponade",
+    "Extension into coronary arteries causing myocardial ischaemia",
+    "Involvement of aortic valve leading to acute regurgitation",
+    "Branch vessel occlusion producing organ ischaemia"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The hallmark is sudden onset severe chest or back pain, often described as tearing or ripping, which may radiate to the abdomen or limbs. Vital sign abnormalities reflect haemodynamic compromise.",
+   "b": [
+    "Sudden severe tearing chest or back pain",
+    "Pulse deficit or blood pressure difference between arms",
+    "Possibly unequal blood pressure in arms",
+    "Mediastinal widening on chest X-ray",
+    "Signs of stroke if carotid involvement",
+    "Signs of visceral ischaemia if mesenteric vessels involved"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Key historical factors include hypertension, connective tissue disorders, and prior cardiac procedures. Examination focuses on cardiovascular and neurological assessment to detect malperfusion.",
+   "b": [
+    "History of systemic hypertension or Marfan syndrome",
+    "Ask about previous cardiac surgery or trauma",
+    "Examine pulses in both arms and legs",
+    "Check for diastolic murmur suggesting aortic regurgitation",
+    "Neurological exam for stroke signs",
+    "Look for signs of peripheral ischaemia"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging confirms the diagnosis and delineates the extent. The gold standard visualises the intimal flap and true/false lumens. Other tests exclude mimics and assess organ involvement.",
+   "b": [
+    "Diagnosis requires imaging showing intimal flap",
+    "Type A involves ascending aorta; demands surgery",
+    "Type B limited to descending aorta; managed medically",
+    "Blood pressure control is cornerstone of medical therapy",
+    "Serial imaging monitors for expansion or re-entry",
+    "Markers of organ malperfusion guide urgency"
    ],
    "t": [
     {
      "a": "CT angiography",
-     "b": "Does the aorta have an intimal flap? → Positive confirms dissection; location defines type."
+     "b": "Visualises intimal flap and true/false lumens; confirms diagnosis if flap seen"
     },
     {
-     "a": "Trans‑esophageal echocardiography",
-     "b": "Can we visualize a flap in the proximal aorta? → Positive supports diagnosis when CT not feasible."
+     "a": "Transoesophageal echocardiography",
+     "b": "Bedside tool; detects aortic regurgitation and intimal flap, especially Type A"
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Is there a widened mediastinum? → Suggestive but not definitive; normal does not rule out dissection."
+     "a": "Chest X-ray",
+     "b": "May show mediastinal widening; useful as initial screen but not definitive"
+    },
+    {
+     "a": "Serum troponin",
+     "b": "May be elevated if coronary arteries involved; helps assess myocardial injury"
+    },
+    {
+     "a": "Serum creatinine",
+     "b": "Assesses renal function; guides contrast use for CT and predicts renal malperfusion risk"
+    },
+    {
+     "a": "ECG",
+     "b": "May show ischaemic changes; helps differentiate from acute coronary syndrome"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Aortic dissection must be excluded in any patient with sudden severe chest or back pain. It mimics other cardiovascular and gastrointestinal emergencies, requiring careful exclusion.",
+   "b": [
+    "Rule out acute myocardial infarction with ECG and troponin",
+    "Exclude pulmonary embolism via CXR and D-dimer if low probability",
+    "Differentiate from ruptured aortic aneurysm by imaging findings",
+    "Consider pericarditis if pain is pleuritic and positional",
+    "Exclude esophageal rupture if vomiting preceded pain",
+    "Distinguish from costochondritis by absence of chest wall tenderness"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The Stanford classification guides therapy: Type A involves the ascending aorta; Type B is confined to the descending aorta.",
+   "p": "Classification depends on anatomical extent and clinical presentation. Type A involves the ascending aorta and is a surgical emergency, whereas Type B involves the descending aorta and is typically managed medically.",
    "b": [
-    "Type A → surgical emergency.",
-    "Type B → medical management unless complications arise."
+    "Type A involves ascending aorta; mortality rises after 48 hours untreated",
+    "Type B involves descending aorta beyond left subclavian artery",
+    "Stanford classification: Type A = surgical, Type B = medical",
+    "DeBakey I extends from ascending to descending aorta",
+    "DeBakey II limited to ascending aorta only",
+    "Immediate complications include rupture, stroke, or organ ischemia"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most dissections arise from chronic hypertension damaging the media; connective‑tissue disorders and other conditions increase risk.",
+   "h": "First steps in an emergency",
+   "p": "Rapid assessment and stabilization are critical. Focus on blood pressure control, pain relief, and immediate imaging to confirm the diagnosis and determine the type.",
    "b": [
-    "Uncontrolled hypertension (most common).",
-    "Marfan syndrome or other connective‑tissue disease.",
-    "Bicuspid aortic valve.",
-    "Syphilitic aortitis (more common in low‑resource settings).",
-    "Trauma, iatrogenic injury, cocaine use."
+    "Obtain 12-lead ECG and bedside echocardiogram if available",
+    "Administer IV labetalol or esmolol to control heart rate and BP",
+    "Avoid sodium nitroprusside without beta-blockade first",
+    "Request urgent CT angiography to confirm diagnosis",
+    "Monitor for signs of malperfusion of limbs or viscera",
+    "Establish large-bore IV access for potential fluid resuscitation"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients describe sudden, severe tearing or ripping chest or back pain, often with radiation to the back, neck, or abdomen. Physical clues may include pulse or blood‑pressure differences between limbs.",
+   "h": "Management, step by step",
+   "p": "Definitive treatment depends on the dissection type. Medical management controls hemodynamics and prevents extension. Surgical intervention is required for Type A dissections and complicated Type B cases.",
    "b": [
-    "Pain onset is abrupt, unlike crescendo angina.",
-    "Unequal arm blood pressures or absent femoral pulses.",
-    "New aortic regurgitation murmur in Type A."
+    "Type A: Emergent surgical repair via sternotomy or endovascular approach",
+    "Type B medical: Strict BP control target < 120/80 mmHg",
+    "First-line antihypertensives: beta-blockers then vasodilators",
+    "Avoid ACE inhibitors or ARBs as initial agents in acute setting",
+    "Continuous cardiac monitoring for arrhythmias and dissection extension",
+    "Long-term beta-blocker therapy mandatory for all survivors"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Imaging confirms the diagnosis; bedside tests help when imaging is delayed.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Aortic dissection management targets blood pressure reduction and heart rate control to decrease shear stress on the aortic wall. First-line agents act rapidly to lower systolic pressure while maintaining organ perfusion.",
    "b": [
-    "Rapid bedside ultrasound can detect pericardial effusion in proximal dissections."
-   ],
-   "t": [
-    {
-     "a": "Blood pressure measurement in both arms",
-     "b": "Is there a >20 mmHg difference? → Suggests involvement of the arch (Type A)."
-    },
-    {
-     "a": "Serum D‑dimer",
-     "b": "Is it markedly elevated? → High sensitivity rule‑out test; normal does not exclude dissection."
-    }
+    "IV labetalol: non-selective beta-blocker with alpha-blocking activity; reduces heart rate and systemic vascular resistance; monitor for bronchospasm in asthmatics",
+    "IV esmolol: ultra-short acting beta-1 selective blocker; context-sensitive half-life ~5 minutes; ideal for rapid titration and quick offset if hypotension occurs",
+    "Nifedipine: calcium channel blocker; used sublingually for acute BP reduction but less preferred than beta-blockers due to reflex tachycardia risk",
+    "Hydralazine: direct arterial vasodilator; often combined with a beta-blocker to prevent reflex tachycardia; monitor for lupus-like syndrome with long-term use",
+    "Nitrates (glyceryl trinitrate): venous dilators; useful adjunct in hypertensive emergencies but avoid as sole agent in dissection as they may reduce coronary perfusion",
+    "Analgesia: IV opioids (morphine or fentanyl) for pain control; pain relief reduces sympathetic drive and catecholamine surge"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be rapidly fatal; early recognition saves lives.",
+   "h": "Complications and red flags",
+   "p": "Aortic dissection carries high mortality if untreated; early recognition of life-threatening extensions is critical. Rupture, organ malperfusion and primary cardiac arrest are the most feared outcomes.",
    "b": [
-    "Cardiac tamponade from rupture into pericardium (Type A).",
-    "Acute aortic regurgitation.",
-    "Organ malperfusion – stroke, renal failure, limb ischemia.",
-    "Rupture into pleural cavity."
+    "Type A dissection: involves ascending aorta; absolute surgical emergency; mortality rises ~1% per hour until repair",
+    "Type B dissection: confined to descending aorta; initially managed medically but watch for malperfusion syndromes of visceral or limb arteries",
+    "Aortic regurgitation: acute severe regurgitation from valve disruption carries dramatically worse prognosis; may present with pulmonary oedema and hypotension",
+    "Malperfusion syndrome: limb ischemia, mesenteric ischemia, or renal failure due to false lumen compression of true lumen branches",
+    "Retrograde cerebral perfusion: stroke from dissection extending into carotid/vertebral arteries; monitor for new neurological deficits",
+    "Pericardial tamponade: rare but fatal if dissection ruptures into pericardium; signs include muffled heart sounds, hypotension, and jugular venous distension"
    ]
   },
   {
-   "h": "Management",
-   "p": "Control blood pressure and shear stress, then definitive therapy based on type.",
+   "h": "Special groups",
+   "p": "Certain populations require modified approaches due to altered physiology, diagnostic challenges or increased procedural risk. Assessment must be individualized.",
    "b": [
-    "IV β‑blocker (e.g., esmolol) first to reduce heart rate <60 bpm.",
-    "Add vasodilator (e.g., nitroprusside) only after β‑blockade to lower systolic <120 mmHg.",
-    "Type A → emergent surgical repair of ascending aorta.",
-    "Type B → intensive‑care medical therapy; endovascular stent if complications."
+    "Pregnancy: dissection risk elevated in third trimester and postpartum; beta-blockers (labetalol) are first-line; avoid ACE inhibitors/ARBs teratogenic; multidisciplinary maternal-fetal team essential",
+    "Breastfeeding: most antihypertensives excreted in minimal amounts; labetalol and nifedipine preferred; monitor infant for sedation or feeding difficulties",
+    "Renal disease: ACE inhibitors/ARBs contraindicated if creatinine >300 µmol/L or eGFR <30 mL/min; prefer calcium channel blockers or beta-blockers; monitor potassium and urea frequently",
+    "Liver cirrhosis: avoid hydralazine due to risk of precipitation of hepatic encephalopathy; beta-blockers used cautiously for portal hypertension but watch for bradycardia",
+    "HIV on antiretrovirals: protease inhibitors (e.g., ritonavir) increase levels of some antihypertensives; check drug interactions; some NNRTIs may affect BP control",
+    "Older people: increased stiffness of aorta; baseline BP may be higher; start low, go slow with titration; orthostatic hypotension risk when using nitrates or alpha-blockers"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term control of blood pressure and surveillance imaging reduce recurrence.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term outcomes depend on dissection type, timely intervention and control of predisposing factors. Lifelong cardiovascular risk factor modification is mandatory after index event.",
    "b": [
-    "Target BP <130/80 mmHg with oral β‑blocker or ARB.",
-    "Serial CT or MRI at 3, 6, and 12 months, then annually.",
-    "Counsel on avoiding heavy lifting and illicit stimulants."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several acute chest conditions mimic dissection.",
-   "b": [
-    "Acute myocardial infarction – crushing chest pain, ST changes.",
-    "Pulmonary embolism – pleuritic pain, tachycardia, hypoxia.",
-    "Pericarditis – sharp pain relieved by leaning forward.",
-    "Aortic aneurysm rupture – similar pain but often hypotensive without flap."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely reassuring.",
-   "b": [
-    "Normal chest X‑ray does not exclude dissection.",
-    "D‑dimer can be normal in early or limited dissections.",
-    "ECG may be normal or show nonspecific changes."
+    "Primary prevention: strict blood pressure control; treat hypertension early; screen for Marfan syndrome (FBN1 gene) and bicuspid aortic valve; address syphilis if endemic",
+    "Secondary prevention: lifelong antihypertensive therapy; annual imaging (CT or TEE) to monitor false lumen size and progression; smoking cessation is mandatory",
+    "Tertiary prevention: Type A repaired surgically; Type B medically managed unless complications arise; surveillance for late aortic aneurysm or re-dissection",
+    "Vaccination: influenza and pneumococcal vaccines recommended due to increased cardiovascular risk and potential for immune compromise from chronic illness",
+    "Screening: first-degree relatives of dissection patients should undergo echocardiographic screening for aortopathy, especially if Marfan or bicuspid valve suspected",
+    "Prognosis: Type A mortality 20-30% even with surgery; Type B medical management 10% mortality at 1 year if well-controlled; survival correlates with false lumen thrombosis and maximal diameter"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden tearing chest or back pain with unequal arm blood pressures",
-  "New murmur of aortic regurgitation",
-  "Loss of pulse or cold limb"
+  "Sudden severe tearing chest or back pain",
+  "Fainting or loss of consciousness",
+  "Signs of stroke or paralysis",
+  "Rapidly worsening shortness of breath",
+  "Pulse difference between arms or legs"
  ],
  "faq": [
   {
-   "q": "Why is blood pressure control more important than pain control?",
-   "a": "Shear stress from high pressure drives the tear; lowering pressure stops propagation, while pain relief alone does not."
+   "q": "What is the most common symptom of aortic dissection?",
+   "a": "Sudden, severe tearing chest or back pain, often radiating to the interscapular region."
   },
   {
-   "q": "Can a dissection heal without surgery?",
-   "a": "Type B dissections often stabilize with medical therapy; Type A usually requires surgery to prevent rupture."
+   "q": "How does aortic dissection differ from a heart attack?",
+   "a": "Heart attack pain is typically pressure-like and related to exertion, while dissection pain is sudden, tearing, and often radiates to the back; dissection may have unequal arm pulses."
   },
   {
-   "q": "What is the role of D‑dimer?",
-   "a": "A high D‑dimer supports the diagnosis, but a normal result cannot rule out a dissection."
+   "q": "Can aortic dissection occur without high blood pressure?",
+   "a": "Yes, though hypertension is a major risk factor, dissection can occur in normotensive patients, especially those with connective tissue disorders like Marfan syndrome."
   }
  ],
  "exam": [
-  "Explain the Stanford classification and its therapeutic implications.",
-  "List the first‑line pharmacologic steps in acute aortic dissection and why β‑blockade precedes vasodilation.",
-  "Describe three red‑flag complications that mandate immediate intervention."
+  "What is the immediate next step in managing a suspected Type A aortic dissection? — Urgent surgical referral and transfer to a cardiac surgery center for emergency intervention.",
+  "How does a Type B aortic dissection differ from a Type A, and what is the primary initial management? — Type B involves the descending aorta only; initial management is blood pressure control with IV antihypertensives and close monitoring, reserving surgery for complications.",
+  "Which class of medications is absolutely contraindicated in acute aortic dissection and why? — Calcium channel blockers or beta-blockers? No, absolute contraindication is fibrinolytic therapy due to risk of catastrophic hemorrhage into the false lumen.",
+  "Describe the mechanism of an aortic dissection. — An intimal tear allows blood to enter the media layer, creating a false lumen that can propagate and compromise branch vessel perfusion.",
+  "What physical sign might suggest aortic dissection during examination? — A difference in blood pressure or pulse between the two arms (pulse deficit).",
+  "Identify two risk factors for sporadic aortic dissection unrelated to hypertension. — Marfan syndrome and bicuspid aortic valve.",
+  "What ECG finding might be present in aortic dissection, and what does it typically rule out? — ECG may show nonspecific ST-T changes; it typically rules out acute myocardial infarction if troponin is normal.",
+  "Why is pain relief important in the initial management of aortic dissection? — Pain relief reduces sympathetic surge and tachycardia, which can worsen the dissection propagation.",
+  "Describe the typical chest X-ray finding in aortic dissection. — Widened mediastinum, often with pleural effusion.",
+  "What is the role of D-dimer in the early exclusion of aortic dissection? — A normal D-dimer has high negative predictive value and can help rule out dissection in low-risk patients, but it is not definitive for diagnosis.",
+  "How does pregnancy affect the risk and management of aortic dissection? — Pregnancy, especially with pre-eclampsia, increases risk; management requires careful BP control and multidisciplinary planning for delivery and surgical timing."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old hypertensive male presents with sudden severe chest pain radiating to the back. BP is 180/110 mmHg in both arms. Which finding would most strongly suggest aortic dissection rather than myocardial infarction?",
+   "o": [
+    "Elevated troponin",
+    "New diastolic murmur",
+    "Pulse deficit in one arm",
+    "ST-segment elevation",
+    "Clear lung bases"
+   ],
+   "a": 2,
+   "e": "A pulse deficit indicates unequal arterial flow from the dissection, a key clinical differentiator. Troponin can be elevated in dissection but is not the distinguishing feature. A new diastolic murmur suggests acute aortic regurgitation which can occur but pulse deficit is more specific for branch vessel involvement."
+  },
+  {
+   "q": "Which investigation is the gold standard for confirming the diagnosis of suspected aortic dissection?",
+   "o": [
+    "Plain chest X-ray",
+    "Transthoracic echocardiography",
+    "CT angiography",
+    "Magnetic resonance angiography",
+    "Transesophageal echocardiography"
+   ],
+   "a": 2,
+   "e": "CT angiography is the recommended first-line imaging modality due to high sensitivity, specificity, and speed. TTE can detect dissection and assess aortic regurgitation but is operator-dependent. TOE is useful intraoperatively or if CT is contraindicated. CXR may show widened mediastinum but is non-specific."
+  },
+  {
+   "q": "A patient with suspected aortic dissection has a blood pressure of 220/130 mmHg. According to standard guidelines, what is the appropriate initial management target?",
+   "o": [
+    "Reduce BP to normal range immediately with oral agents",
+    "Reduce BP to 160/100 mmHg within 24 hours",
+    "Reduce BP to 100-120/80 mmHg urgently",
+    "Reduce BP to 120/80 mmHg within 1 hour",
+    "No BP reduction needed if asymptomatic"
+   ],
+   "a": 3,
+   "e": "The target is to reduce systolic BP to 100-120 mmHg. Rapid reduction is required to prevent extension of the dissection. First-line agents are IV beta-blockers followed by vasodilators if needed. Over-reduction risks organ hypoperfusion."
+  },
+  {
+   "q": "Which of the following is an absolute contraindication to thrombolytic therapy in a patient presenting with acute chest pain?",
+   "o": [
+    "History of hypertension",
+    "Minor fall 3 weeks ago",
+    "Ischemic stroke 5 months ago",
+    "Widened mediastinum on CXR",
+    "Mild dyspnea on exertion"
+   ],
+   "a": 2,
+   "e": "Thrombolytics are absolutely contraindicated if ischemic stroke occurred within the last 6 months. A widened mediastinum suggests dissection, making thrombolytics absolutely contraindicated, but the specific 6-month stroke rule is the tested fact here."
+  },
+  {
+   "q": "A patient with aortic dissection presents with acute severe abdominal pain. Which vascular complication should be suspected?",
+   "o": [
+    "Mesenteric ischemia due to branch vessel occlusion",
+    "Acute cholecystitis",
+    "Pulmonary embolism",
+    "Ruptured abdominal aortic aneurysm",
+    "Pancreatitis"
+   ],
+   "a": 0,
+   "e": "The dissection can extend into the abdominal aorta, occluding visceral branch vessels and causing mesenteric ischemia. This is a life-threatening complication. Abdominal pain out of proportion to exam is a red flag."
+  },
+  {
+   "q": "Which clinical sign classically suggests aortic dissection when present?",
+   "o": [
+    "Unilateral leg swelling",
+    "Pulse deficit or BP difference between arms",
+    "Early satiety",
+    "Clubbing of fingers",
+    "Periorbital edema"
+   ],
+   "a": 1,
+   "e": "A pulse deficit or inter-arm BP difference indicates involvement of branch vessels or unequal flow from the false lumen. This is a major diagnostic criterion. Leg swelling suggests DVT, clubbing is chronic, and periorbital edema has many causes."
+  },
+  {
+   "q": "A 55-year-old hypertensive male presents with sudden severe chest pain radiating to the back. BP is 180/110 mmHg in both arms. Which investigation confirms the diagnosis?",
+   "o": [
+    "Chest X-ray",
+    "ECG",
+    "CT angiography",
+    "Transthoracic echo",
+    "D-dimer"
+   ],
+   "a": 2,
+   "e": "CT angiography is the gold standard for diagnosis. Chest X-ray may show widened mediastinum but is not diagnostic. ECG rules out MI. Echo may show regurgitation but cannot visualize the intimal flap reliably."
+  },
+  {
+   "q": "In a patient with suspected Type B aortic dissection, which is the first-line medical management?",
+   "o": [
+    "Immediate surgery",
+    "Beta-blocker then vasodilator",
+    "Fibrinolytic therapy",
+    "Antiplatelet only",
+    "Observation alone"
+   ],
+   "a": 1,
+   "e": "Beta-blockers reduce dP/dt to decrease shear stress. Vasodilators are added if BP remains elevated. Surgery is reserved for complications. Fibrinolytics are absolutely contraindicated."
+  },
+  {
+   "q": "A patient with aortic dissection presents with sudden loss of pulse in the right hand. What is the most likely mechanism?",
+   "o": [
+    "Thrombosis of the radial artery",
+    "Malperfusion of the right subclavian artery",
+    "Brachial plexus injury",
+    "Complex regional pain syndrome",
+    "Aortic valve insufficiency"
+   ],
+   "a": 1,
+   "e": "The false lumen may compromise flow to branch vessels. Right subclavian artery origin often arises from the true lumen; involvement leads to limb ischemia. Immediate imaging and possible stenting may be required."
+  },
+  {
+   "q": "Which complication of aortic dissection carries the highest short-term mortality?",
+   "o": [
+    "Malignant hypertension",
+    "Acute kidney injury",
+    "Aortic regurgitation",
+    "Pleural effusion",
+    "Mesenteric ischemia"
+   ],
+   "a": 2,
+   "e": "Acute severe aortic regurgitation due to papillary muscle rupture or aortic root disruption is a surgical emergency with very high early mortality if not operated promptly."
+  },
+  {
+   "q": "A pregnant woman at 32 weeks presents with tearing chest pain and BP 150/95 mmHg. Which condition must be excluded?",
+   "o": [
+    "Pulmonary embolism",
+    "Pre-eclampsia",
+    "Gestational diabetes",
+    "Anemia",
+    "Hyperemesis gravidarum"
+   ],
+   "a": 1,
+   "e": "Aortic dissection and pre-eclampsia are exceptions with their own targets in pregnancy. Both can present with hypertension and chest pain, but dissection requires urgent imaging and different management."
+  },
+  {
+   "q": "A patient with known aortic dissection develops acute severe abdominal pain and vomiting. What is the most likely diagnosis?",
+   "o": [
+    "Acute gastroenteritis",
+    "Mesenteric ischemia due to malperfusion",
+    "Peptic ulcer disease",
+    "Acute cholecystitis",
+    "Pancreatitis"
+   ],
+   "a": 1,
+   "e": "Extension of the dissection into the mesenteric arteries compromises gut perfusion. This is a surgical emergency with high mortality if not recognized early."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common predisposing factor for aortic dissection?",
+   "marks": 5,
+   "answer": "Hypertension is the most common predisposing factor for aortic dissection, accounting for the majority of cases."
+  },
+  {
+   "q": "Describe the typical pain characteristics of acute aortic dissection.",
+   "marks": 5,
+   "answer": "The typical pain is sudden onset, severe, tearing or ripping in quality, often located in the chest or upper back and may radiate to the interscapular region or abdomen."
+  },
+  {
+   "q": "What physical sign suggests aortic dissection when there is a difference in blood pressure between the arms?",
+   "marks": 5,
+   "answer": "A blood pressure difference of more than 20 mmHg between the arms suggests aortic dissection, particularly if involving the arch vessels."
+  },
+  {
+   "q": "Identify the key imaging modality used to confirm the diagnosis of aortic dissection.",
+   "marks": 5,
+   "answer": "CT angiography is the key imaging modality used to confirm the diagnosis of aortic dissection, demonstrating the intimal flap and true/false lumens."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, and management of aortic dissection.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Aortic dissection begins with an intimal tear, usually at a site of high shear stress, allowing blood to enter the media layer. This creates a false lumen separated from the true lumen by an intimal flap. The dissection can propagate anterograde or retrograde, compromising coronary, cerebral, or visceral perfusion. **Clinical Features (5 marks)** Patients typically present with abrupt onset of severe, tearing chest or back pain, often radiating to the abdomen or interscapular regions. Vital signs may reveal hypertension, but hypotension signals complications like rupture. Asymmetric pulses or blood pressure differences between arms suggest arch involvement. Neurological deficits may indicate cerebral malperfusion. **Investigations (4 marks)** The diagnosis is confirmed with CT angiography, which visualizes the intimal flap and true/false lumens. Transesophageal echocardiography is useful in unstable patients or to assess aortic regurgitation. MRI is an alternative but slower. Plain chest X-ray may show a widened mediastinum but is not diagnostic. **Management (6 marks)** Type A dissections (involving the ascending aorta) are surgical emergencies requiring prompt cardiopulmonary bypass surgery to replace the torn segment. Type B dissections (distal to the left subclavian artery) are initially managed medically with strict blood pressure control using intravenous beta-blockers and vasodilators to reduce shear stress. Emergency surgery for Type B is reserved for rupture, organ malperfusion, or uncontrolled hypertension. **Complications (4 marks)** Untreated dissection can lead to aortic rupture, pericardial tamponade (particularly Type A), stroke, myocardial infarction, renal failure, and mesenteric ischemia. Death often results from massive hemorrhage or cardiac failure."
+  }
  ],
  "related": [
-  "Aortic aneurysm",
   "Hypertensive emergency",
   "Marfan syndrome",
-  "Syphilitic aortitis",
-  "Acute coronary syndrome",
-  "Pulmonary embolism"
+  "Bicuspid aortic valve",
+  "Stable angina",
+  "Myocardial infarction",
+  "Pulmonary embolism",
+  "Pericarditis",
+  "Costochondritis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

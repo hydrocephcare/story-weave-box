@@ -1,172 +1,549 @@
 {
  "medical": true,
+ "clinicalScope": "Surgical site infections in East African low-resource hospitals",
  "title": "Surgical Site Infections",
  "subject": "Surgery",
- "summary": "Surgical site infections (SSIs) are infections occurring within 30 days of surgery or within 1 year if an implant is present. They range from superficial skin infections to deep organ space infections, each requiring a tailored approach.",
+ "summary": "Surgical site infections are infections in the skin or deeper tissues after an operation. They are a major cause of illness and death in East Africa, often linked to poor hygiene and limited resources.",
  "aka": [
-  "post‑operative wound infection"
+  "Surgical wound infection",
+  "Postoperative infection"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Commonly Staphylococcus aureus and Gram-negative bacteria"
+  },
+  {
+   "a": "Spread",
+   "b": "Through contaminated instruments, air, or patient's own skin flora"
+  },
+  {
+   "a": "Key test",
+   "b": "Wound inspection for redness, warmth, pus, and systemic signs"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Incision and drainage of pus, plus appropriate antibiotics"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "SSIs are defined by the CDC/WHO as infections that occur at the incision site or in the organ/space involved in the procedure. Diagnosis is clinical, supported by microbiology if purulent drainage is present.",
+   "h": "Definition and classification",
+   "p": "A surgical site infection (SSI) is an infection related to an operative procedure, occurring within 30 days of surgery or within 1 year if an implant is present. It is classified by depth and type.",
    "b": [
-    "Superficial incisional SSI: erythema, pain, purulent discharge within 30 days, incision <5 cm",
-    "Deep incisional SSI: pain, purulent drainage, or abscess >5 cm from incision, involving muscle or fascia",
-    "Organ/space SSI: infection in any organ or space manipulated during surgery, with or without wound involvement"
+    "Superficial incisional SSI: infection of skin edges only, with redness, pain, or pus within 30 days.",
+    "Deep incisional SSI: infection of deeper tissue layers, with pain, purulent drainage, or abscess >5 cm from incision.",
+    "Organ space SSI: infection in organs or spaces not normally open to the air, often with fever and systemic signs.",
+    "Diagnosis requires clinical signs plus timing relative to surgery.",
+    "Classification guides the choice of antibiotics and need for further procedures."
    ],
    "t": [
     {
-     "a": "Gram stain of drainage",
-     "b": "Shows presence of bacteria and guides empiric therapy; a positive result confirms infection"
+     "a": "Time cut-off",
+     "b": "Infection within 30 days of surgery, or within 1 year if an implant is present."
     },
+    {
+     "a": "Incisional SSI",
+     "b": "Infection limited to the skin edges, with erythema, pain, or purulent discharge."
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "SSIs are common in East Africa, with rates varying by hospital and procedure. Transmission occurs through contaminated instruments, air, or patient's own skin flora. Risk factors include patient health, procedure type, and hospital conditions.",
+   "b": [
+    "Incidence in East Africa is often higher than in high-income countries due to resource limitations.",
+    "Transmission routes include contaminated surgical instruments, air, and the patient's own skin flora.",
+    "Risk factors include patient comorbidities like diabetes, malnutrition, and anemia.",
+    "Procedure type matters: clean procedures have lower risk than contaminated or dirty ones.",
+    "Hospital factors like hand hygiene, sterilization, and staffing affect infection rates."
+   ],
+   "t": [
+    {
+     "a": "Procedure classification",
+     "b": "Clean procedures have lower risk than contaminated or dirty ones."
+    },
+    {
+     "a": "Transmission",
+     "b": "Occurs through contaminated instruments, air, or patient's own skin flora."
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Common pathogens include Staphylococcus aureus and Gram-negative bacteria. Risk factors are patient-related, procedure-related, and hospital-related, all contributing to the likelihood of infection.",
+   "b": [
+    "Common pathogens: Staphylococcus aureus, Streptococcus, and Gram-negative bacteria like E. coli.",
+    "Patient risk factors: diabetes, obesity, smoking, malnutrition, and immunosuppression.",
+    "Procedure risk factors: longer duration, emergency surgery, and contaminated wounds.",
+    "Hospital risk factors: poor hand hygiene, inadequate sterilization, and overcrowding.",
+    "Risk increases with poor blood flow to the wound and poor surgical technique."
+   ],
+   "t": [
+    {
+     "a": "Common pathogen",
+     "b": "Staphylococcus aureus is the most frequent cause of SSI."
+    },
+    {
+     "a": "Procedure risk",
+     "b": "Longer surgery duration and emergency procedures increase infection risk."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Pathogenesis involves bacterial entry, colonization, and immune response. If the immune system is overwhelmed, infection develops, leading to inflammation and clinical signs.",
+   "b": [
+    "Bacteria enter through contaminated instruments, air, or the patient's own skin flora.",
+    "Colonization occurs if bacteria adhere to tissues and multiply.",
+    "The immune response causes inflammation, leading to redness, warmth, and pain.",
+    "If the immune response is insufficient, pus forms and systemic signs may appear.",
+    "Clinical signs develop as the infection progresses from local to systemic."
+   ],
+   "t": [
+    {
+     "a": "Inflammation",
+     "b": "Redness, warmth, and pain result from the immune response to bacteria."
+    },
+    {
+     "a": "Pus formation",
+     "b": "Occurs when the immune response is overwhelmed and bacteria multiply."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "A surgical site infection (SSI) is an infection occurring within 30 days of surgery (or within 1 year if an implant is present), ranging from superficial skin involvement to deep organ-space infection. Grossly, the wound shows erythema, purulent exudate, and necrosis; microscopically, there is acute inflammation with neutrophils, fibrin, and possible bacterial colonies.",
+   "b": [
+    "Superficial incisional SSI limited to skin and subcutaneous tissue with erythema and purulent discharge within 30 days",
+    "Deep incisional SSI involving fascial layers, presenting as wound dehiscence, abscess, or persistent pain after closure",
+    "Organ/space SSI affecting deep soft tissues, organs, or spaces (e.g., peritoneum, mediastinum) with intra-abdominal pus or fluid collections",
+    "Microscopic appearance shows dense neutrophilic infiltrate, necrosis, and bacterial colonies within tissue",
+    "Healing may be complicated by wound dehiscence, scar formation, or chronic non-healing if infection persists",
+    "Risk factors include contamination, operative duration, and patient comorbidities impairing wound healing"
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Early SSI presents with local signs of inflammation; progression may involve systemic illness. The clinical course is staged by wound depth and systemic involvement, guiding intervention urgency.",
+   "b": [
+    "Superficial SSI: erythema, warmth, pain, and purulent drainage at the incision within 30 days of surgery",
+    "Deep incisional SSI: wound dehiscence, fascial disruption, abscess formation, or persistent fever beyond early postoperative period",
+    "Organ/space SSI: unexplained fever, leukocytosis, or drain output suggesting deep organ infection after abdominal or thoracic surgery",
+    "Systemic features include tachycardia, hypotension, and sepsis if infection spreads beyond the wound",
+    "Staging uses wound depth (superficial vs deep vs organ/space) and systemic inflammatory response criteria",
+    "Late presentations (>30 days) suggest prosthetic joint infection or remote abscess formation"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history should elicit operative details, wound care, and early symptoms. Examination must systematically assess the wound and look for systemic sepsis, differentiating SSI from sterile complications like seroma or dehiscence.",
+   "b": [
+    "History: type of surgery, operative duration, wound drains, suture material, and postoperative wound care compliance",
+    "Examine wound for redness, swelling, separation of edges, and purulent discharge character and amount",
+    "Assess for systemic sepsis: temperature, heart rate, blood pressure, and oxygen saturation",
+    "Differentiate SSI from sterile seroma (fluid collection without infection) or wound dehiscence (mechanical opening)",
+    "Palpate for fluctuance indicating abscess formation deep to the wound edge",
+    "Check for associated risk factors: diabetes, obesity, smoking, immunosuppression, or wound contamination"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging investigations confirm infection, assess severity, and guide source control. Results are interpreted alongside clinical findings and wound characteristics.",
+   "b": [
+    "Wound culture: identifies causative organism and guides targeted antibiotic therapy; obtain before antibiotics if possible",
+    "Full blood count: leukocytosis (>10×10⁹/L) or left shift supports bacterial infection; normal count does not exclude SSI",
+    "C-reactive protein: rises within 6–8 hours of infection; trend more useful than single value for monitoring response",
+    "Imaging (ultrasound or CT): detects deep abscess, fluid collections, or fascial dehiscence not visible on wound inspection",
+    "Blood cultures: indicated if systemic sepsis or fever without localizing wound signs; positive result confirms bacteremia",
+    "Histopathology: biopsy shows acute inflammation and bacterial organisms when diagnosis is uncertain or malignancy excluded"
+   ],
+   "t": [
+    {
+     "a": "Wound culture",
+     "b": "Identifies organism and antibiotic sensitivity; positive result grows pathogenic bacteria from wound swab"
+    },
+    {
+     "a": "C-reactive protein",
+     "b": "Rises within 6–8 hours of infection; a rising trend indicates ongoing infection; falling trend suggests treatment response"
+    },
+    {
+     "a": "Full blood count",
+     "b": "Leukocytosis or left shift supports bacterial infection; normal count does not exclude SSI"
+    },
+    {
+     "a": "Ultrasound/CT",
+     "b": "Detects deep abscess, fluid collections, or fascial dehiscence; guides need for surgical drainage"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A surgical site infection presents with wound redness, warmth, pain, and purulent discharge, typically within 30 days of surgery. Deep organ space infections may lack external signs and require imaging for diagnosis.",
+   "b": [
+    "Superficial incisional SSI: limited to skin and subcutaneous tissue with erythema and purulent drainage.",
+    "Deep incisional SSI: involves deep soft tissues, presents with wound dehiscence, abscess formation, or fascial disruption.",
+    "Organism-specific considerations: Staphylococcus aureus and Streptococcus species common; gram-negative and anaerobic organisms in contaminated cases.",
+    "Non-infectious mimics: wound dehiscence, seroma, haematoma, and foreign body reaction may present with similar swelling or discharge.",
+    "Systemic sepsis consideration: fever, tachycardia, and wound deterioration suggest deep infection or systemic involvement requiring urgent assessment."
+   ],
+   "t": [
+    {
+     "a": "Wound culture and swab",
+     "b": "Identifies causative organism; growth of >10^5 CFU/mL significant, polymicrobial growth suggests contamination."
+    },
+    {
+     "a": "Imaging (ultrasound/CT)",
+     "b": "Evaluates deep organ space involvement; fluid collection or abscess visible, guides need for intervention."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "The cornerstone of SSI management is surgical drainage of any abscess or collection, combined with appropriate antibiotic therapy for spreading infection or systemic illness.",
+   "b": [
+    "Wound exploration and drainage: open the incision, evacuate pus, and obtain tissue/culture samples before initiating antibiotics.",
+    "Debridement of devitalized tissue: remove necrotic wound edges and foreign material to promote healing.",
+    "Antibiotic therapy: empirical IV antibiotics covering Staphylococcus and Streptococcus, adjusted based on culture sensitivity results.",
+    "Wound care: moist wound dressings, regular monitoring, and removal of sutures or staples if deep infection is suspected.",
+    "Adjunctive measures: control of modifiable risk factors (glycaemia, nutrition), removal of unnecessary drains or catheters.",
+    "Reoperation consideration: if infection persists, extends, or patient deteriorates despite initial intervention."
+   ],
+   "t": [
+    {
+     "a": "Laboratory markers (WBC, CRP)",
+     "b": "Monitor trend; rising CRP or WBC may indicate worsening infection despite antibiotics."
+    },
+    {
+     "a": "Clinical reassessment",
+     "b": "Daily wound inspection for improvement or progression; new fever or spreading erythema warrants escalation."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotic selection for SSI targets common pathogens while considering local resistance patterns and patient factors; drainage remains the primary treatment.",
+   "b": [
+    "Co-amoxiclav: beta-lactam/beta-lactamase inhibitor; covers Streptococcus and susceptible Staphylococcus, including some penicillin-resistant strains.",
+    "Cefazolin: first-generation cephalosporin; prophylaxis and treatment of methicillin-susceptible Staphylococcus aureus (MSSA) infections.",
+    "Clindamycin: protein synthesis inhibitor; alternative for penicillin-allergic patients or when anaerobic coverage is needed.",
+    "Metronidazole: anaerobic bacterium killer; used in combination for polymicrobial or anaerobic SSI, especially intra-abdominal cases.",
+    "Fluoroquinolones (e.g., ciprofloxacin): DNA gyrase inhibitor; reserved for gram-negative coverage or specific surgical prophylaxis contexts.",
+    "Linezolid: oxazolidinone; active against MRSA and VRE, used for severe or resistant SSI when other options exhausted."
+   ],
+   "t": [
     {
      "a": "Culture and sensitivity",
-     "b": "Identifies organism and antibiotic susceptibilities; informs definitive therapy"
+     "b": "Guides targeted therapy; narrow-spectrum agent preferred once organism identified to reduce resistance selection pressure."
     },
     {
-     "a": "White cell count",
-     "b": "Elevated WCC suggests systemic infection; normal WCC does not rule out SSI"
-    },
-    {
-     "a": "CRP/ESR",
-     "b": "Raised levels support inflammatory process; useful for monitoring response"
+     "a": "Therapeutic drug monitoring",
+     "b": "Not routinely required for first-line SSI agents, but assess renal/hepatic function for dose adjustment in resource-limited settings."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "SSIs are staged by depth and organ involvement, which dictates treatment intensity and prognosis.",
+   "h": "Complications and red flags",
+   "p": "Untreated or inadequately managed SSI can progress to life-threatening sepsis, deep tissue involvement, or implant failure; early recognition is critical.",
    "b": [
-    "Superficial incisional – local care, possible oral antibiotics",
-    "Deep incisional – surgical drainage, IV antibiotics",
-    "Organ/space – surgical drainage, prolonged IV antibiotics, possible re‑operation"
+    "Deep organ space infection: abscess formation within the surgical cavity, may present with fever and wound deterioration without external signs.",
+    "Wound dehiscence: separation of sutured layers, may expose underlying tissues and increase infection risk.",
+    "Sepsis syndrome: fever, tachycardia, hypotension, and altered mental status require immediate resuscitation and broad-spectrum antibiotics.",
+    "Necrotizing fasciitis: rapidly spreading soft tissue infection with severe pain, crepitus, and skin changes; surgical emergency.",
+    "Implant loss: hardware infection may require removal if infection persists or recurs after antibiotic therapy.",
+    "Chronic non-healing wound: persistent discharge, sinus formation, or granulation tissue may indicate ongoing infection or foreign body reaction."
    ],
    "t": [
     {
-     "a": "CDC SSI grading",
-     "b": "Defines superficial, deep, organ/space; guides management and reporting"
+     "a": "Systemic inflammatory response",
+     "b": "SIRS criteria (temperature >38°C or <36°C, HR >90, RR >20, WBC >12 or <4) trigger sepsis screening and escalation."
+    },
+    {
+     "a": "Imaging for complication detection",
+     "b": "CT or ultrasound identifies abscess, fluid collection, or fascial disruption not apparent on clinical examination alone."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, common predisposing factors include poor asepsis, malnutrition, HIV, and delayed wound healing.",
+   "h": "Special groups",
+   "p": "Surgical site infections pose unique risks in vulnerable populations, requiring tailored assessment and management to balance infection control with underlying health needs.",
    "b": [
-    "Contamination during surgery – dirty or contaminated procedures",
-    "Poor perfusion – malnutrition, anemia, HIV",
-    "Delayed wound healing – malnutrition, diabetes, TB",
-    "Post‑operative factors – prolonged catheter use, inadequate wound care"
+    "Pregnancy: physiological immune changes increase infection risk; fetal safety guides antibiotic choice and timing of interventions.",
+    "Breastfeeding: infection may disrupt lactation; advise on continued feeding or temporary cessation based on antibiotic safety and wound care.",
+    "Newborns and children: immature immune systems and smaller body reserves make early recognition and aggressive management critical.",
+    "Older people: reduced immune reserve, poorer wound healing, and higher comorbidity burden increase SSI rates and complication risk.",
+    "Kidney disease: impaired drug clearance necessitates dose adjustment of antibiotics; monitor renal function closely during treatment.",
+    "Liver disease: altered protein synthesis and coagulation affect wound healing and antibiotic metabolism; assess synthetic function before prescribing."
    ],
    "t": [
     {
-     "a": "HIV viral load",
-     "b": "High VL increases SSI risk; indicates need for ART optimization"
-    },
-    {
-     "a": "Blood glucose",
-     "b": "Hyperglycaemia (>10 mmol/L) impairs wound healing; monitor and control"
+     "a": "Wound swab culture",
+     "b": "Identifies causative organism; guide targeted antibiotic therapy rather than empirical broad-spectrum use where possible."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients with SSIs typically report pain, redness, warmth, and sometimes purulent drainage. Systemic signs may include fever and malaise.",
+   "h": "Prevention and control",
+   "p": "A bundled approach from preoperative skin preparation to postoperative wound care is the most effective strategy to reduce SSI rates in any surgical setting.",
    "b": [
-    "Deep SSI may present with delayed wound healing, sinus tracts, or organ dysfunction"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm diagnosis, identify organisms, and guide therapy. In low‑resource settings, prioritize bedside tests and simple cultures.",
-   "b": [
-    "Imaging (ultrasound, CT) if organ space infection suspected"
+    "Primary prevention: administer appropriate prophylactic antibiotics within 60 minutes before incision; remove within 24 hours to limit resistance.",
+    "Primary prevention: perform surgical site antisepsis with alcohol-based agents; allow adequate drying time before draping.",
+    "Secondary prevention: enforce strict hand hygiene and sterile technique; ensure operating theatre ventilation meets recommended standards.",
+    "Secondary prevention: maintain normothermia and normoglycaemia intraoperatively; these modifiable factors significantly lower infection rates.",
+    "Tertiary prevention: early detection of SSI signs; prompt wound opening and drainage if abscess formation is suspected to prevent deep organ involvement.",
+    "Vaccination and public health: ensure patients are up-to-date on indicated vaccines preoperatively; implement surveillance audits to track SSI trends and guide quality improvement."
    ],
    "t": [
     {
-     "a": "Ultrasound",
-     "b": "Detects fluid collections or abscesses; useful when CT unavailable"
+     "a": "Surgical Safety Checklist",
+     "b": "Confirms antibiotic timing, site antisepsis, and team communication before skin incision; a core bundle element for SSI reduction."
     },
     {
-     "a": "Plain X‑ray",
-     "b": "Shows foreign bodies or hardware complications"
+     "a": "Wound classification (clean, clean-contaminated, contaminated, dirty)",
+     "b": "Guides antibiotic prophylaxis decisions; dirty or contaminated wounds receive broader coverage than clean procedures."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Complications include sepsis, organ failure, and spread to distant sites. Red flags warrant urgent intervention.",
-   "b": [
-    "Delayed healing or sinus tract formation"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Management follows a stepwise approach: source control, antibiotics, and supportive care.",
-   "b": [
-    "Monitor for drug interactions, especially in HIV patients on ART"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Early mobilisation, wound inspection, and patient education reduce SSI risk. Prevention relies on peri‑operative protocols.",
-   "b": [
-    "Hand hygiene and aseptic technique for all staff"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "SSIs can mimic cellulitis, hematoma, seroma, or dehiscence.",
-   "b": [
-    "Dehiscence – wound separation without infection"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some tests may be falsely normal or abnormal in low‑resource settings.",
-   "b": [
-    "Culture may be negative if antibiotics started early or if anaerobes are present"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sepsis (persistent fever, hypotension, tachycardia), respiratory distress, renal failure, spreading infection, or any sign of systemic compromise"
+  "Fever above 38.5°C with wound redness or pain",
+  "Rapid swelling, spreading redness, or pus discharge",
+  "New inability to move limb or severe abdominal pain"
  ],
  "faq": [
   {
-   "q": "What is the most common organism causing SSIs in East Africa?",
-   "a": "Staphylococcus aureus, including MRSA, and gram‑negative rods such as E. coli and Klebsiella."
+   "q": "What is the main treatment for a surgical wound with pus?",
+   "a": "Opening the wound for drainage is the mainstay; antibiotics are added for spreading infection or systemic illness."
   },
   {
-   "q": "Can a superficial SSI be treated with oral antibiotics only?",
-   "a": "Yes, if the infection is uncomplicated, local care plus a short course of oral antibiotics is adequate."
+   "q": "How soon after surgery can a surgical site infection appear?",
+   "a": "Within 30 days for superficial wounds; within 1 year if an implant is present."
   },
   {
-   "q": "Why is chlorhexidine preferred for skin antisepsis?",
-   "a": "It has broad‑spectrum activity, residual effect, and is effective against biofilms, reducing SSI rates."
+   "q": "Can a surgical site infection occur without pus?",
+   "a": "Yes; present with redness, warmth, pain, and swelling without discharge, treated with antibiotics and wound care."
   }
  ],
  "exam": [
-  "What is the first step in managing a patient with a suspected deep incisional SSI? — Identify source, arrange surgical drainage, and start empiric broad‑spectrum IV antibiotics.",
-  "How would you differentiate a superficial SSI from a cellulitis? — Look for a defined incision with local signs versus diffuse skin redness without a wound.",
-  "Why is peri‑operative antibiotic prophylaxis given within 60 minutes of incision? — To ensure adequate tissue concentrations at the time of bacterial contamination.",
-  "What is the role of glycaemic control in preventing SSIs? — Hyperglycaemia impairs neutrophil function and collagen synthesis, increasing infection risk.",
-  "When is it appropriate to use oral antibiotics for an SSI? — For uncomplicated superficial incisional infections with no systemic signs.",
-  "Why should you avoid nephrotoxic antibiotics in a patient with renal impairment? — They can worsen kidney function and increase mortality in SSI patients.",
-  "What is the significance of a negative Gram stain in a purulent wound? — It does not rule out infection; culture and clinical assessment remain essential."
+  "What is the single most important intervention for a surgical wound with purulent discharge? — Incision and drainage is the mainstay of treatment.",
+  "How do you distinguish a superficial from a deep incisional SSI on clinical examination? — Superficial SSI involves redness and discharge from the skin edge; deep SSI involves deep tissue pain, purulent drainage from deep stab wound, or palpable abscess.",
+  "Why are routine prophylactic antibiotics typically stopped within 24 hours after clean surgery? — To reduce resistance and avoid unnecessary side effects; guidelines recommend single-dose or 24-hour prophylaxis.",
+  "Which clinical sign specifically indicates that an SSI has progressed to cellulitis? — Spreading redness (erythema) beyond the wound margins with warmth and tenderness.",
+  "What is the recommended duration of antibiotic treatment for an uncomplicated superficial SSI without systemic symptoms? — Usually 5–7 days after adequate drainage, guided by culture results.",
+  "How does the WHO classify a wound as 'clean-contaminated' and why does this matter for SSI risk? — A clean-contaminated wound has entry into the respiratory, gastrointestinal, or genitourinary tracts under controlled conditions; this classification dictates stricter antibiotic prophylaxis.",
+  "Which patient factor most significantly increases the risk of developing a surgical site infection? — Poor nutritional status and uncontrolled diabetes mellitus significantly impair wound healing and increase infection risk.",
+  "What is the correct action if a deep incisional SSI is suspected with signs of abscess formation? — Urgent surgical review for possible exploration, drainage, and culture-directed antibiotics."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient develops erythema and purulent discharge from a clean abdominal incision on day 10 after appendicectomy. There is no fever. Which classification best fits this infection?",
+   "o": [
+    "Superficial incisional surgical site infection",
+    "Deep incisional surgical site infection",
+    "Organ-space surgical site infection",
+    "Wound dehiscence without infection",
+    "Surgical wound haematoma"
+   ],
+   "a": 0,
+   "e": "Infection within 30 days involving skin and subcutaneous tissue with purulent discharge is a superficial incisional SSI. Deep incisional SSI involves fascia and muscle, while organ-space SSI involves an internal cavity. Dehiscence and haematoma are separate wound complications."
+  },
+  {
+   "q": "A patient has fever and a tender fluctuant collection beneath a midline laparotomy wound on day 18. Which investigation is most useful to guide antibiotic choice?",
+   "o": [
+    "Wound swab from the surface",
+    "Pus culture after opening the wound",
+    "Blood culture only",
+    "Urinalysis",
+    "Chest X-ray"
+   ],
+   "a": 1,
+   "e": "Pus obtained after opening the wound provides the most reliable culture for guiding antibiotics. Surface swabs may reflect colonisation rather than true infection. Blood cultures are useful only if bacteraemia is suspected."
+  },
+  {
+   "q": "Which feature most strongly suggests deep incisional SSI rather than superficial incisional SSI?",
+   "o": [
+    "Redness limited to the skin edges",
+    "Purulent discharge from the skin incision",
+    "Pain and purulent drainage from the deep fascial layer",
+    "Serous discharge without fever",
+    "Warmth around the suture line"
+   ],
+   "a": 2,
+   "e": "Deep incisional SSI involves deep soft tissues such as fascia and muscle, with pain or purulent drainage from that layer. Superficial SSI is confined to skin and subcutaneous tissue. Serous discharge alone is not diagnostic."
+  },
+  {
+   "q": "A patient with an infected wound has spreading cellulitis and fever. What is the first priority in management?",
+   "o": [
+    "Start oral antibiotics only",
+    "Open the wound and drain pus",
+    "Apply a dry dressing and observe",
+    "Remove all sutures immediately",
+    "Order a CT scan before any treatment"
+   ],
+   "a": 1,
+   "e": "The mainstay of treatment for SSI with pus is drainage by opening the wound. Antibiotics are added for spreading cellulitis or systemic illness but do not replace drainage. Observation or delayed treatment risks progression."
+  },
+  {
+   "q": "Which patient factor increases the risk of surgical site infection?",
+   "o": [
+    "Well-controlled blood glucose",
+    "Poor tissue perfusion",
+    "Short operative duration",
+    "Normal nutritional status",
+    "Clean wound classification"
+   ],
+   "a": 1,
+   "e": "Poor perfusion impairs local immune defence and antibiotic delivery, raising SSI risk. Comorbidity and contamination also increase risk. Good glycaemic control, adequate nutrition and shorter clean operations lower risk."
+  },
+  {
+   "q": "A patient had insertion of a prosthetic hip joint and now has wound pain and discharge 8 months after surgery. Which statement about timing is correct?",
+   "o": [
+    "SSI cannot occur after 30 days",
+    "SSI can occur within one year when an implant is present",
+    "SSI is defined only by fever within 14 days",
+    "Late discharge is always a suture reaction",
+    "Implants do not affect SSI definition"
+   ],
+   "a": 1,
+   "e": "SSI is defined within 30 days of surgery, or within one year if an implant is present. Late pain and discharge after prosthetic insertion may represent an implant-related SSI. Fever is not required for diagnosis."
+  },
+  {
+   "q": "A 45‑year‑old woman in a rural hospital presents 5 days after an abdominal hysterectomy with increasing incision pain, erythema, and purulent drainage. She is afebrile and vitals are stable. What is the most appropriate next step?",
+   "o": [
+    "Start oral amoxicillin‑clavulanate",
+    "Obtain wound cultures and open the incision for drainage",
+    "Observe and schedule a follow‑up in 48 h",
+    "Switch to intravenous cefazolin alone",
+    "Apply a sterile dressing and continue current care"
+   ],
+   "a": 1,
+   "e": "Opening the wound for drainage and obtaining cultures addresses the pus source, which is the primary treatment for a purulent SSI. Oral antibiotics alone are insufficient; observation risks progression; cefazolin alone lacks anaerobic coverage; a dressing without drainage does not treat the infection."
+  },
+  {
+   "q": "A 60‑year‑old man with diabetes undergoes a clean‑contaminated colorectal resection. On postoperative day 3 he develops fever, wound erythema, and a tender induration extending >5 cm from the incision. Which classification best describes his infection?",
+   "o": [
+    "Superficial incisional SSI",
+    "Deep incisional SSI",
+    "Organ/space SSI",
+    "Unrelated postoperative fever",
+    "Surgical wound dehiscence"
+   ],
+   "a": 1,
+   "e": "The infection involves deeper tissues beyond the skin and subcutis and extends >5 cm from the incision, fitting the definition of a deep incisional SSI. Superficial SSI is limited to skin/subcutis; organ/space involves body cavities; dehiscence is separation without infection."
+  },
+  {
+   "q": "In a low‑resource district hospital, which single peri‑operative measure has the greatest proven impact on reducing SSI rates?",
+   "o": [
+    "Pre‑operative chlorhexidine shower",
+    "Intra‑operative wound irrigation with saline",
+    "Maintaining normothermia during surgery",
+    "Administering a single dose of prophylactic cefazolin within 60 min of incision",
+    "Using wound edge protectors"
+   ],
+   "a": 3,
+   "e": "A single dose of prophylactic cefazolin given within 60 min of incision is the most effective, evidence‑based measure to lower SSI risk. Chlorhexidine showers and saline irrigation have modest benefit; normothermia is important but less impactful alone; wound protectors are not routinely available."
+  },
+  {
+   "q": "A 30‑year‑old male with a contaminated leg fracture develops a deep SSI with pus. He is allergic to penicillin. Which empirical IV antibiotic regimen is most appropriate while awaiting cultures?",
+   "o": [
+    "Ceftriaxone plus metronidazole",
+    "Vancomycin plus piperacillin‑tazobactam",
+    "Clindamycin plus gentamicin",
+    "Meropenem alone",
+    "Ciprofloxacin plus clindamycin"
+   ],
+   "a": 2,
+   "e": "Clindamycin provides gram‑positive and anaerobic coverage; gentamicin adds gram‑negative activity, suitable for a penicillin‑allergic patient. Vancomycin plus piperacillin‑tazobactam includes beta‑lactams; ceftriaxone and ciprofloxacin are not optimal for anaerobes."
+  },
+  {
+   "q": "A 70‑year‑old woman with a prosthetic joint infection presents with a superficial SSI that does not involve the prosthesis. What is the recommended management?",
+   "o": [
+    "Remove the prosthesis and start long‑term antibiotics",
+    "Debride the wound, obtain cultures, and give a short course of oral antibiotics",
+    "Observe only, as prosthesis is not involved",
+    "Perform a one‑stage exchange of the prosthesis",
+    "Give only topical antiseptic dressings"
+   ],
+   "a": 1,
+   "e": "When the prosthesis is not involved, wound debridement, culture, and a short course of oral antibiotics are sufficient. Prosthesis removal or exchange is reserved for deep or organ/space infections involving the implant."
+  },
+  {
+   "q": "A 22‑year‑old trainee in a regional hospital is preparing a postoperative checklist. Which item is essential to include for SSI prevention according to WHO guidelines?",
+   "o": [
+    "Routine postoperative wound irrigation with antibiotic solution",
+    "Hair removal with a razor before incision",
+    "Maintaining intra‑operative blood glucose <180 mg/dL",
+    "Applying povidone‑iodine to the skin after closure",
+    "Administering prophylactic antibiotics within 60 min before incision"
+   ],
+   "a": 4,
+   "e": "WHO guidelines mandate prophylactic antibiotics administered within 60 min before incision. Razor hair removal increases SSI risk; glucose control is important but not a checklist item for all surgeries; postoperative irrigation and post‑closure povidone‑iodine are not standard recommendations."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define a surgical site infection and state the two time limits used for diagnosis.",
+   "marks": 5,
+   "answer": "A surgical site infection is an infection related to an operative procedure. It occurs within 30 days of surgery, or within one year if an implant is present."
+  },
+  {
+   "q": "List four clinical features of a surgical site infection.",
+   "marks": 5,
+   "answer": "Redness around the wound. Warmth over the wound. Pain or tenderness at the site. Purulent discharge from the wound."
+  },
+  {
+   "q": "State the mainstay of treatment for a surgical site infection with pus and when antibiotics are added.",
+   "marks": 5,
+   "answer": "Open the wound and drain the pus. Send wound cultures. Add antibiotics when there is spreading cellulitis or systemic illness."
+  },
+  {
+   "q": "Name three patient or wound factors that increase the risk of surgical site infection.",
+   "marks": 5,
+   "answer": "Wound contamination. Poor tissue perfusion. Patient comorbidity such as diabetes or immunosuppression."
+  },
+  {
+   "q": "Describe the difference between superficial incisional and deep incisional surgical site infection.",
+   "marks": 5,
+   "answer": "Superficial incisional SSI involves skin and subcutaneous tissue at the incision within 30 days. Deep incisional SSI involves deep soft tissues, such as fascia and muscle, and may present with abscess or deep purulent drainage."
+  },
+  {
+   "q": "Name two preventive measures for surgical site infection.",
+   "marks": 5,
+   "answer": "Use the Surgical Safety Checklist. Follow WHO guidelines for prevention of surgical site infection."
+  },
+  {
+   "q": "List three possible complications of an untreated surgical site infection.",
+   "marks": 5,
+   "answer": "Wound dehiscence. Abscess formation. Sepsis or systemic infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management and complications of surgical site infection.",
+   "marks": 20,
+   "answer": "**Causes and risk factors (4 marks)** Surgical site infections are caused by bacteria introduced during an operative procedure. Risk rises with wound contamination, poor tissue perfusion, and patient comorbidity such as diabetes, obesity, or immunosuppression. Prolonged operation time and poor skin preparation also increase risk. **Mechanism (4 marks)** Organisms contaminate the incision at the time of surgery and multiply in devitalised tissue or haematoma. Local immune defences are overwhelmed, leading to inflammation, tissue breakdown, and pus formation. Infection may remain superficial or spread to deep soft tissue and organ spaces. **Clinical features (4 marks)** Features include redness, warmth, pain, and purulent discharge from the wound. Deep infection may cause abscess, wound dehiscence, or systemic signs such as fever and tachycardia. Diagnosis is based on appearance and timing after surgery. **Investigations (4 marks)** Obtain wound cultures from discharge or drained pus before antibiotics when possible. Use clinical assessment to distinguish superficial from deep infection. Imaging may be needed if deep organ space infection is suspected. **Management (4 marks)** The mainstay of treatment for infection with pus is drainage by opening the wound. Send cultures and start antibiotics for spreading cellulitis or systemic illness. Debride necrotic tissue if present and support wound healing. **Complications (4 marks)** Complications include wound dehiscence, abscess formation, deep tissue infection, sepsis, delayed healing, and increased hospital stay. Implant infection may require removal of the device."
+  }
  ],
  "related": [
-  "Wound Care",
-  "Infection Control",
-  "Antibiotic Stewardship",
-  "Peri‑operative Care",
-  "Sepsis Management",
-  "Post‑operative Pain Management",
-  "Hand Hygiene",
-  "Surgical Antibiotic Prophylaxis"
+  "Wound healing and dehiscence",
+  "Antimicrobial resistance",
+  "Postoperative care",
+  "Critical care monitoring",
+  "Infection control practices",
+  "Diabetes and surgery",
+  "Nutrition in surgical recovery",
+  "Surgical safety checklist"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-09",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

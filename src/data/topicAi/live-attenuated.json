@@ -1,118 +1,396 @@
 {
  "medical": true,
+ "clinicalScope": "Live attenuated vaccines used worldwide, including low‑resource settings, to prevent infectious diseases such as tuberculosis, yellow fever and typhoid",
+ "title": "Live Attenuated Vaccines Overview",
  "subject": "Microbiology & immunology",
- "summary": "Live attenuated vaccines use weakened organisms that can replicate, inducing strong, long‑lasting immunity but pose risks in immunocompromised patients. They are key in many childhood schedules, yet contraindicated in pregnancy and primary immunodeficiencies.",
+ "summary": "Live attenuated vaccines contain weakened pathogens that can replicate and stimulate strong, durable immunity. They are essential tools for preventing diseases like BCG tuberculosis, yellow fever and oral typhoid in many low‑resource hospitals.",
  "aka": [
-  "Live attenuated vaccine",
-  "LAIV"
+  "Live‑virus vaccine",
+  "Attenuated vaccine"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Weakened strain of the target pathogen"
+  },
+  {
+   "a": "Replication",
+   "b": "Limited in vivo replication induces cellular and humoral immunity"
+  },
+  {
+   "a": "Key test",
+   "b": "Seroconversion or specific antibody titre confirms response"
+  },
+  {
+   "a": "Contraindication",
+   "b": "Severe immunodeficiency, pregnancy, active infection"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Live attenuated vaccines contain organisms that have been weakened so they can replicate only briefly, mimicking natural infection and stimulating robust cellular and humoral responses.",
+   "h": "Classification and overview",
+   "p": "Live attenuated vaccines are categorized by the pathogen they contain and the disease they prevent. They are distinguished from inactivated and subunit vaccines by their ability to replicate briefly after administration.",
    "b": [
-    "Strong, durable immunity",
-    "Requires replication for antigen presentation",
-    "Risk of disease in immunocompromised"
+    "BCG uses live attenuated Mycobacterium bovis to protect against severe forms of tuberculosis in children",
+    "Yellow fever 17D strain is a live attenuated flavivirus providing lifelong immunity after a single dose",
+    "Oral Typhoid (Ty21a) uses a live attenuated Salmonella Typhi strain for mucosal immunity",
+    "Live attenuated vaccines stimulate both CD4+ and CD8+ T‑cell responses and high‑affinity antibodies",
+    "They are typically given via intradermal, subcutaneous, oral or intranasal routes depending on the pathogen"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The pathogen is genetically or chemically altered to reduce virulence while preserving immunogenic antigens. Replication is limited to a few cycles.",
+   "h": "Morphology and structure",
+   "p": "The vaccine contains whole organisms that have been genetically or chemically weakened so they cannot cause disease in immunocompetent hosts.",
    "b": [
-    "Replicates in host but not enough to cause disease",
-    "Preserves key surface proteins for immune recognition"
+    "Attenuation reduces virulence genes while preserving antigenic surface proteins",
+    "The organisms retain native capsular, membrane and nucleic acid structures for authentic antigen presentation",
+    "BCG bacilli appear as acid‑fast rods on Ziehl‑Neelsen stain, similar to wild‑type M. bovis",
+    "Yellow fever 17D particles are 40‑60 nm spherical flavivirus particles with envelope glycoproteins E and prM",
+    "Ty21a bacteria are non‑motile, gram‑negative rods lacking the Vi capsule, allowing intestinal colonisation without systemic spread"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "After administration, the attenuated organism infects mucosal or skin sites, replicates locally, and is cleared by the immune system. No onward transmission occurs.",
+   "h": "Virulence factors",
+   "p": "Attenuation removes or weakens key virulence determinants, preventing disease while keeping immunogenic epitopes intact.",
    "b": [
-    "Local replication",
-    "No secondary spread"
+    "BCG lacks the ESX‑1 secretion system, reducing intracellular escape and necrosis",
+    "Yellow fever 17D has mutations in the NS5 polymerase that lower replication efficiency in human cells",
+    "Ty21a lacks the Vi polysaccharide capsule, decreasing invasive potential but preserving flagellar antigens",
+    "Remaining surface antigens such as LPS O‑antigen (Ty21a) and envelope proteins (Yellow fever) drive protective immunity",
+    "Residual virulence is sufficient to activate innate pattern‑recognition receptors, enhancing adaptive priming"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "In healthy hosts, the vaccine may cause mild, self‑limited symptoms (e.g., nasal congestion with LAIV). In immunocompromised hosts, it can lead to full‑blown disease.",
+   "h": "Transmission and epidemiology",
+   "p": "Live attenuated vaccines are administered deliberately; they are not transmitted person‑to‑person, but shedding can occur in rare cases.",
    "b": [
-    "Mild local symptoms in healthy",
-    "Severe disease in immunodeficient or pregnant"
+    "BCG is given intradermally to newborns; occasional local ulceration may shed bacilli for weeks",
+    "Oral Typhoid can be excreted in stool for up to 7 days, requiring hygiene precautions in immunocompromised contacts",
+    "Yellow fever vaccine virus may be detected in blood for 10 days, but transmission to contacts is exceedingly rare",
+    "Vaccination coverage in low‑resource African settings relies on cold‑chain maintenance and single‑dose schedules for yellow fever",
+    "Contraindication in HIV‑positive children with CD4 % < 25 % prevents vaccine‑derived disease in high‑prevalence regions"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical recognition of vaccine‑related symptoms is usually sufficient. If severe disease is suspected, PCR or viral culture confirms the attenuated strain.",
+   "h": "Pathogenesis and host response",
+   "p": "Live attenuated vaccines contain weakened pathogens that replicate briefly, stimulating robust adaptive immunity without causing disease in healthy hosts. In immunocompromised individuals, however, replication may proceed unchecked, leading to vaccine-strain infection.",
    "b": [
-    "PCR for viral genome",
-    "Culture for replication"
+    "Pathogen enters via skin or mucosa and is phagocytosed by antigen-presenting cells",
+    "Weakened strain replicates slowly, presenting antigens to CD4+ and CD8+ T-cells",
+    "Robust T-cell response generates memory cells for long-term protection",
+    "Mild local reactivity (fever, injection site swelling) indicates immune activation",
+    "In immunocompromised hosts, uncontrolled replication can cause disseminated disease",
+    "Herd immunity reduces community transmission of both wild-type and vaccine strains"
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Treat underlying disease with supportive care. Antivirals (acyclovir/valacyclovir) are used if severe disease occurs. Prevention relies on contraindication in high‑risk groups.",
+   "h": "Clinical manifestations",
+   "p": "Most healthy vaccinees experience mild, self-limited symptoms reflecting immune activation. Severe disease only occurs in severely immunocompromised patients where the vaccine strain behaves like the wild pathogen.",
    "b": [
-    "Supportive care",
-    "Antivirals for severe cases"
+    "Low-grade fever and malaise within 1-2 weeks of vaccination",
+    "Localized lymphadenopathy at injection site or draining lymph nodes",
+    "Transient rash may appear, especially with measles or yellow fever vaccines",
+    "Severe disseminated infection presents as pneumonitis or encephalitis in AIDS patients",
+    "Ocular involvement can occur with attenuated rubella vaccine strain",
+    "Neurological symptoms rare but reported with neurotropic vaccine strains"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that live attenuated vaccines are contraindicated in primary immunodeficiency, pregnancy, and severe immunosuppression. They provide lifelong immunity after a single dose in many cases.",
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis relies on distinguishing vaccine-strain infection from wild-type disease, primarily through molecular typing of isolated organisms.",
    "b": [
-    "Contraindicated in immunocompromised",
-    "Single dose often sufficient"
+    "Isolate organism from blood, CSF, or lesion in suspected vaccine failure",
+    "PCR or sequencing differentiates vaccine strain from wild-type genotype",
+    "High viral/bacterial load with vaccine genotype indicates replication",
+    "Serology shows rising antibody titres confirming immune response",
+    "Culture on selective media confirms viability of administered strain",
+    "HIV patients should have CD4 count checked; if <200 cells/µL, vaccine contraindicated"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Inactivated vaccines (cannot replicate) and subunit vaccines (only antigens).",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Management is primarily supportive for mild reactions; specific antivirals or antibiotics treat severe vaccine-strain disease based on the pathogen involved.",
    "b": [
-    "Inactivated: no replication",
-    "Subunit: only proteins"
+    "No specific antiviral for most live vaccine reactions; treat symptoms only",
+    "Cidofovir or immunoglobulin considered for severe vaccine-strain infections",
+    "Antibiotic sensitivity testing guides treatment of bacterial vaccine strains",
+    "Trimethoprim-sulfamethoxazole for severe disseminated BCG infection",
+    "Ribavirin used for severe live-attenuated measles vaccine complications",
+    "Immunoglobulin therapy may be effective for certain viral vaccine failures"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "PCR may detect vaccine RNA long after inoculation, potentially confusing with wild‑type infection. Clinical context is essential.",
+   "h": "Resistance",
+   "p": "Live attenuated vaccines use weakened pathogens that replicate briefly, inducing strong immunity but risking disease in immunocompromised hosts. In low-resource settings, maintaining the cold chain is critical to prevent loss of potency.",
    "b": [
-    "PCR positivity may persist",
-    "Clinical correlation needed"
+    "Replicates briefly to induce strong, long-lasting immunity",
+    "Cold chain failure rapidly reduces vaccine potency",
+    "Risk of vaccine-strain disease in severely immunocompromised patients",
+    "Stability requires consistent refrigeration from manufacture to administration",
+    "Some formulations (e.g., oral typhoid) more heat-stable than injectable types",
+    "BCG given at birth; oral polio no longer routine in many high-income settings"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention combines vaccination, vector control, and hygiene. In East Africa, BCG at birth and measles/rubella campaigns target children; oral cholera vaccine used in outbreak response; vector control remains core for arboviral diseases.",
+   "b": [
+    "BCG given at birth to protect against severe childhood tuberculosis",
+    "Measles-rubella vaccine campaigns target children 9-15 months",
+    "Oral cholera vaccine used in outbreak response in endemic zones",
+    "Vector control: removing breeding sites and using insecticides",
+    "Personal protection: bed nets and repellents for malaria/arboviruses",
+    "Safe water and sanitation reduce faecal-oral disease transmission"
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Complications arise from vaccine strain replication or disease breakthrough. In immunocompromised patients, disseminated BCG disease is fatal without prompt treatment. Measles complications include encephalitis and severe pneumonia.",
+   "b": [
+    "Disseminated BCG disease in HIV-infected or severely immunocompromised children",
+    "Measles complications: encephalitis, severe pneumonia, diarrhoea",
+    "Subacute sclerosing panencephalitis (SSPE) rare late neurological complication",
+    "Yellow fever vaccine-associated viscerotropic disease rare but fatal",
+    "Oral typhoid vaccine generally safe; no serious long-term sequelae",
+    "Arboviral disease complications: dengue haemorrhagic fever, severe dengue"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask about indications, contraindications, and cold-chain issues. You must name the vaccine, the target group, and the key risk. Always link the vaccine to the disease it prevents and the population at risk.",
+   "b": [
+    "BCG indicated at birth in high-tuberculosis burden settings",
+    "Contraindicated in HIV with CD4 <15% or severe immunodeficiency",
+    "Oral polio contraindicated in immunocompromised contacts",
+    "Measles vaccine given at 9 months; second dose at 15 months",
+    "Cold chain breach: vaccine loses potency; replace if exposed to heat",
+    "Examiner likely asks: 'Which vaccine for a HIV-exposed infant?'"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe respiratory distress after LAIV",
-  "High fever >40°C with rash after varicella vaccine",
-  "Any worsening symptoms in immunocompromised patients"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
+   "q": "What is the live attenuated vaccine for tuberculosis?",
+   "a": "BCG (Calmette-Guérin) given intradermally for high-risk groups"
+  },
+  {
+   "q": "Name two live attenuated vaccines used in childhood schedules.",
+   "a": "MMR and varicella vaccines given subcutaneously"
+  },
+  {
    "q": "Why are live attenuated vaccines contraindicated in pregnancy?",
-   "a": "The weakened pathogen can cross the placenta and cause fetal infection, as seen with rubella vaccine."
-  },
-  {
-   "q": "Can a live attenuated vaccine revert to a virulent form?",
-   "a": "Rarely; genetic stability is engineered, but theoretical risk exists, especially in immunocompromised hosts."
-  },
-  {
-   "q": "What is the advantage of a single‑dose live attenuated vaccine?",
-   "a": "It induces long‑lasting immunity with minimal exposure, improving compliance and reducing cost."
+   "a": "Risk of foetal infection from the weakened organism"
   }
  ],
  "exam": [
-  "Explain why live attenuated vaccines are contraindicated in patients with selective IgA deficiency.",
-  "Describe the diagnostic approach if a patient develops severe disease after receiving a live attenuated varicella vaccine."
+  "What is the live attenuated vaccine for tuberculosis — BCG given intradermally to high-risk groups?",
+  "Which live attenuated vaccine requires a single dose and confers long-lasting immunity — 17D yellow fever vaccine?",
+  "What live attenuated vaccine is given orally and can be administered to children over 6 years — Typhoid vaccine (Typhim Vi)?",
+  "Why are live attenuated vaccines contraindicated in primary immunodeficiency — risk of vaccine-strain infection?",
+  "What live attenuated vaccine is given intramuscularly and can be given to children older than 2 years — Typhoid polysaccharide vaccine (Vivotif)?",
+  "What live attenuated vaccine is used as an intravesical treatment for high-risk bladder cancer — BCG?",
+  "Which live attenuated vaccine is administered via intradermal injection and is the best treatment for high-risk disease — BCG?",
+  "What live attenuated vaccine is given subcutaneously and is part of routine childhood immunization — MMR vaccine?",
+  "Why is live attenuated 17D vaccine contraindicated in pregnancy — risk of foetal infection?",
+  "What live attenuated vaccine uses a weakened form of the pathogen that replicates poorly — BCG vaccine?",
+  "Which live attenuated vaccine is given intradermally and is used for tuberculosis prevention — BCG?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever and weight loss. Which live attenuated vaccine is contraindicated?",
+   "o": [
+    "MMR",
+    "Yellow fever",
+    "IPV",
+    "Hepatitis B",
+    "Tdap"
+   ],
+   "a": 1,
+   "e": "Yellow fever vaccine is contraindicated in HIV-positive patients due to risk of vaccine-strain viscerotropic disease. MMR is also contraindicated but not listed. IPV, Hep B, and Tdap are safe."
+  },
+  {
+   "q": "A 5-year-old child with suspected typhoid fever in a low-resource setting. Which investigation is most appropriate?",
+   "o": [
+    "Blood culture",
+    "Stool culture",
+    "Widal test",
+    "Urinalysis",
+    "PCR only"
+   ],
+   "a": 0,
+   "e": "Blood culture remains the gold standard for diagnosis, especially in early illness. Stool culture has lower sensitivity. Widal test lacks reliability. Urinalysis and PCR alone are not first-line."
+  },
+  {
+   "q": "A traveller returning from rural Kenya presents with fever 10 days after arrival. Which live attenuated vaccine should have been administered pre-travel?",
+   "o": [
+    "BCG",
+    "Typhoid oral live attenuated",
+    "Influenza",
+    "Hepatitis A",
+    "Rabies"
+   ],
+   "a": 1,
+   "e": "The oral live attenuated typhoid vaccine (Typhim Vi) is recommended for travellers to endemic areas. BCG is given in infancy. The others are not live attenuated travel vaccines."
+  },
+  {
+   "q": "A 2-month-old infant presents with BCG-itis at the injection site. Which statement is correct?",
+   "o": [
+    "It indicates vaccine failure and requires antibiotics",
+    "It is a common expected local reaction",
+    "It is contraindication for future vaccines",
+    "It signifies HIV infection",
+    "It requires immediate BCG re-vaccination"
+   ],
+   "a": 3,
+   "e": "BCG-itis with lymphadenitis in a 2-month-old strongly suggests undiagnosed HIV infection. It is not a routine expected reaction and warrants HIV testing. Antibiotics are not the primary management."
+  },
+  {
+   "q": "A patient with suspected visceral leishmaniasis in East Africa. Which diagnostic finding confirms the disease?",
+   "o": [
+    "Positive serology only",
+    "Amastigotes in bone marrow aspirate",
+    "Skin test conversion",
+    "Rapid antigen test",
+    "Elevated IgE"
+   ],
+   "a": 1,
+   "e": "Demonstration of amastigotes (Leishman-Donovan bodies) in bone marrow or spleen aspirate is the definitive diagnostic method. Serology supports but does not confirm active disease alone."
+  },
+  {
+   "q": "A 4-year-old non-immunised child presents with measles-like rash and Koplik spots. Which live attenuated vaccine prevents this?",
+   "o": [
+    "MMR",
+    "Yellow fever",
+    "OPV",
+    "BCG",
+    "Varicella only"
+   ],
+   "a": 0,
+   "e": "The MMR vaccine (live attenuated) prevents measles. Koplik spots are pathognomonic for measles. Yellow fever and OPV are unrelated. BCG prevents tuberculosis. Varicella vaccine targets chickenpox."
+  },
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever and oral thrush. Which live attenuated vaccine is absolutely contraindicated?",
+   "o": [
+    "MMR",
+    "Influenza (inactivated)",
+    "Hepatitis B",
+    "IPV",
+    "Tetanus toxoid"
+   ],
+   "a": 0,
+   "e": "MMR and other live vaccines are contraindicated in severe immunosuppression like HIV. Inactivated vaccines are safe. IPV is inactivated. Tetanus toxoid is a subunit vaccine."
+  },
+  {
+   "q": "A 5-year-old child with acute febrile illness in a rural East African setting. Which vaccine provides protection against typhoid fever and can be administered orally?",
+   "o": [
+    "Vi polysaccharide injection",
+    "Ty21a oral live attenuated",
+    "BCG",
+    "Yellow fever",
+    "Hepatitis A"
+   ],
+   "a": 1,
+   "e": "Ty21a is the oral live attenuated typhoid vaccine approved for children over 6 years. Vi polysaccharide is injected and not live attenuated. BCG is for tuberculosis."
+  },
+  {
+   "q": "A traveler returning from Uganda presents with jaundice and fever. Which live attenuated vaccine might provide cross-protection or is indicated?",
+   "o": [
+    "Yellow fever vaccine",
+    "BCG",
+    "MMR",
+    "Typhoid Vi polysaccharide",
+    "Rabies vaccine"
+   ],
+   "a": 0,
+   "e": "Yellow fever vaccine is a live attenuated vaccine required for travel to endemic zones like Uganda. It does not cross-protect against viral hepatitis but is the indicated vaccine for risk areas."
+  },
+  {
+   "q": "A 2-month-old infant presents with disseminated BCG infection. This represents a complication of which clinical scenario?",
+   "o": [
+    "Premature infant receiving BCG at birth",
+    "Term infant with intact immunity",
+    "Infant receiving inactivated polio vaccine",
+    "Child with allergic reaction to vaccines",
+    "Adult with latent TB"
+   ],
+   "a": 0,
+   "e": "Disseminated BCG disease is a rare but serious complication in premature or immunocompromised infants. It occurs due to the live attenuated nature of the BCG vaccine strain."
+  },
+  {
+   "q": "A patient with primary immunodeficiency is found to have received a live attenuated vaccine. Which complication is most likely?",
+   "o": [
+    "Modified vaccine strain infection",
+    "Immediate anaphylaxis",
+    "Serum sickness",
+    "Erythema multiforme",
+    "Guillain-Barré syndrome"
+   ],
+   "a": 0,
+   "e": "In primary immunodeficiency, live attenuated vaccines can replicate uncontrolled causing modified vaccine strain infection. Anaphylaxis is allergic, not specific to live vaccines."
+  },
+  {
+   "q": "A 40-year-old woman with rheumatoid arthritis on methotrexine therapy requires travel vaccination. Which live attenuated vaccine should be avoided?",
+   "o": [
+    "Yellow fever",
+    "Inactivated polio",
+    "Hepatitis A inactivated",
+    "Typhoid Vi polysaccharide",
+    "Influenza inactivated"
+   ],
+   "a": 0,
+   "e": "Live vaccines like yellow fever are contraindicated on immunosuppressive therapy. The other options are inactivated or subunit vaccines and are safe."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the mechanism of action of live attenuated vaccines.",
+   "marks": 5,
+   "answer": "Live attenuated vaccines contain a weakened strain of the pathogen that can replicate in the host without causing disease in immunocompetent individuals. Replication induces a strong, long-lasting immune response mimicking natural infection, generating robust humoral and cellular immunity. However, replication poses a risk of disease in severely immunocompromised patients."
+  },
+  {
+   "q": "List four contraindications for live attenuated vaccines.",
+   "marks": 5,
+   "answer": "Live attenuated vaccines are contraindicated in pregnancy, primary immunodeficiencies (e.g., HIV/AIDS with low CD4 count), recipients of high-dose immunosuppressive therapy, and individuals with a history of anaphylaxis to a vaccine component."
+  },
+  {
+   "q": "Explain the risk of BCG infection in a Year 4 clinical student living with HIV in a low-resource setting.",
+   "marks": 5,
+   "answer": "BCG, a live attenuated vaccine, replicates poorly but can cause disseminated BCG disease in immunocompromised hosts. In a student with uncontrolled HIV, BCG administration risks overwhelming infection. Skin testing or IGRA is preferred for tuberculosis detection in this population."
+  },
+  {
+   "q": "Describe the clinical features of typhoid fever in a patient from a low-resource East African hospital.",
+   "marks": 5,
+   "answer": "Typhoid fever presents with sustained fever, headache, relative bradycardia, and abdominal pain. Constipation is common in children; diarrhea may occur in adults. A rose-colored maculopapular rash appears on the trunk in some cases. Without treatment, complications include intestinal perforation and hemorrhage."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the use of live attenuated vaccines in low-resource settings, focusing on typhoid and BCG.",
+   "marks": 20,
+   "answer": "Causes and Indications: Live attenuated vaccines use weakened pathogens to induce strong, durable immunity. The oral Ty21a vaccine and injectable Vi polysaccharide vaccine prevent typhoid fever, a major cause of febrile illness in East Africa. BCG vaccination at birth protects against severe childhood tuberculosis, a leading cause of mortality in the region. Mechanism and Features: These vaccines replicate subclinically, presenting antigens to induce both antibody and T-cell responses. BCG is instilled intravesically for high-risk bladder cancer. Typhoid vaccines induce mucosal and systemic immunity. Live vaccines are contraindicated in pregnancy and severe immunodeficiency due to replication risk. Investigations: Diagnosis of typhoid relies on blood culture in the first week, stool culture, or bone marrow culture. Widal test supports diagnosis but has variable specificity. BCG complications are investigated with blood cultures and imaging if disseminated disease is suspected. Management: Typhoid is treated with azithromycin or fluoroquinolones based on local resistance patterns. BCG intravesical therapy induces an immune response against bladder cancer cells. Supportive care and hydration are essential. In HIV-positive patients, antiretroviral therapy reduces vaccine-related risks. Complications: Untreated typhoid leads to intestinal perforation, hemorrhage, and death. BCG complications include disseminated infection, especially in immunocompromised patients, requiring antituberculous treatment. Vaccine-associated paralytic polio is a rare risk with oral polio vaccine in under-immunized populations."
+  }
  ],
  "related": [
-  "Inactivated vaccines",
-  "Subunit vaccines",
-  "Immunocompromised patients",
-  "Pregnancy and vaccination",
-  "Antiviral therapy"
+  "Tuberculosis",
+  "Yellow fever",
+  "Typhoid fever",
+  "Intravesical therapy",
+  "Immunocompromised host infections",
+  "Childhood immunisation schedule",
+  "Vaccine contraindications",
+  "BCG vaccine reactions"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

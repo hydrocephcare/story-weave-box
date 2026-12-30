@@ -1,152 +1,396 @@
 {
  "medical": true,
+ "clinicalScope": "Empiric antibiotic management of severe community-acquired pneumonia in adult patients presenting with fever and cough in East African hospitals.",
+ "title": "Essential Pharmacology",
  "subject": "Pharmacology",
- "summary": "Practical approach to choosing and using medicines for common conditions in East African hospitals, focusing on clinical reasoning, drug selection, safety and alternatives when tests are unavailable.",
+ "summary": "Plain language: When a very sick patient has fever and cough, we check if pneumonia is likely and give antibiotics right away to stop the infection from worsening. Technical: Empiric antibiotic therapy for severe community-acquired pneumonia based on local pathogen prevalence and resistance patterns.",
  "aka": [
-  "Drug therapy",
-  "Medical management"
+  "Antibiotic management",
+  "Pneumonia pharmacotherapy"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Streptococcus pneumoniae, Gram-negatives common in East Africa"
+  },
+  {
+   "a": "Key test",
+   "b": "Chest X-ray showing consolidation; blood cultures if severe"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Amoxicillin; adjust for local resistance patterns"
+  },
+  {
+   "a": "Severity trigger",
+   "b": "Oxygen saturation <90% or inability to swallow"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Pharmacological management means selecting the right drug, dose and duration to treat the identified disease while considering patient factors and resource limits.",
+   "h": "Drug class and classification",
+   "p": "Empiric antibiotic therapy targets bacterial pathogens causing severe community-acquired pneumonia, balancing coverage against likely organisms and local resistance patterns.",
    "b": [
-    "Identify the underlying condition first – drugs treat disease, not symptoms alone.",
-    "Use clinical criteria when laboratory confirmation is not possible."
+    "Beta-lactams inhibit cell wall synthesis in Gram-positive and some Gram-negative organisms",
+    "Macrolides and doxycycline provide atypical pathogen coverage (Legionella, Mycoplasma)",
+    "Respiratory fluoroquinolones offer broad coverage with good lung penetration",
+    "Beta-lactam/beta-lactamase combinations overcome common resistance mechanisms",
+    "Aminoglycosides reserved for severe Gram-negative sepsis when other options limited",
+    "Combination therapy considered in severe cases or high mortality risk"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity guides drug choice (e.g., oral vs. injectable) and need for adjunctive therapy.",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "Prototype agents represent key structural classes that define the spectrum and pharmacokinetic properties of their drug class.",
    "b": [
-    "Mild disease – often oral agents, outpatient follow‑up.",
-    "Moderate to severe – consider parenteral therapy, possible ICU referral."
+    "Penicillin G structure: benzothiazole ring fused to thiazolidine; beta-lactam core essential for activity",
+    "Amoxicillin: aminopenicillin with improved oral absorption versus penicillin G",
+    "Erythromycin macrolide: 14-membered lactone ring with cladinose sugar for ribosomal binding",
+    "Azithromycin: 15-membered ring with N-methylation enhancing tissue distribution and half-life",
+    "Levofloxacin: fluoroquinolone with keto group at C-3 improving Gram-negative potency",
+    "Moxifloxacin: broad-spectrum fluoroquinolone with activity against anaerobes"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, common infectious and non‑infectious causes dictate the drug list.",
+   "h": "Mechanism of action",
+   "p": "Antimicrobial agents kill or inhibit bacteria through specific molecular targets, with selection guided by likely pathogens and resistance patterns.",
    "b": [
-    "Bacterial infections – streptococci, Staphylococcus aureus, Gram‑negatives.",
-    "Malaria, HIV‑related opportunistic infections, TB, hepatitis B.",
-    "Non‑communicable: hypertension, diabetes, heart failure, asthma."
+    "Penicillins bind penicillin-binding proteins inhibiting transpeptidation blocking cell wall cross-linking",
+    "Cephalosporins similar PBP inhibition but with broader spectrum due to side-chain variations",
+    "Macrolides bind 50S ribosomal subunit blocking translocation inhibiting protein synthesis",
+    "Fluoroquinolones inhibit DNA gyrase and topoisomerase IV preventing DNA replication",
+    "Aminoglycosides bind 30S ribosomal subunit causing misreading and mRNA disruption",
+    "Combination synergy: beta-lactams enhance aminoglycoside uptake via membrane potential"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with syndrome‑specific signs; the clinician must link these to likely aetiologies before prescribing.",
+   "h": "Pharmacokinetics",
+   "p": "Drug absorption, distribution, metabolism and excretion determine dosing frequency and route, especially important with organ impairment or altered physiology.",
    "b": [
-    "Fever + cough → consider pneumonia → start empiric antibiotics.",
-    "Dyspnoea + peripheral oedema → heart failure → diuretics + ACE‑inhibitor."
+    "Amoxicillin: good oral absorption; peak plasma 1-2 hours; renal excretion unchanged, adjust in CKD",
+    "Azithromycin: extensive tissue distribution; long half-life allows once-daily dosing; hepatic metabolism",
+    "Levofloxacin: good oral and IV bioavailability; minimal hepatic metabolism; renal excretion primary route",
+    "Doxycycline: good oral absorption; binds calcium; avoid in pregnancy; hepatic excretion",
+    "Ceftriaxone: extensive tissue penetration; biliary excretion; caution in severe hepatic impairment",
+    "Protein binding varies: high binding reduces free drug but prolongs half-life; low binding allows easier adjustment"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use tests that answer a therapeutic question; when unavailable, rely on validated clinical algorithms.",
-   "t": [
-    {
-     "a": "Rapid malaria test",
-     "b": "Is malaria the cause of fever? Positive → treat with ACT; negative → look for bacterial infection."
-    },
-    {
-     "a": "Sputum Gram stain (if microscopy available)",
-     "b": "Which bacterial group is likely? Guides choice of first‑line antibiotic."
-    },
-    {
-     "a": "Blood pressure measurement",
-     "b": "Is hypertension present? Determines need for antihypertensives."
-    },
-    {
-     "a": "Serum creatinine (if lab present)",
-     "b": "Renal function for drug dosing; if unavailable, use clinical signs of renal failure."
-    }
+   "h": "Pharmacodynamics",
+   "p": "Pharmacodynamics describes what a drug does to the body, including receptor binding, enzyme inhibition, and resulting physiological effects. Understanding mechanism helps predict benefit and harm.",
+   "b": [
+    "Agonists activate receptors to produce a measurable cellular response.",
+    "Antagonists block receptors without producing their own effect.",
+    "Partial agonists produce a submaximal response even at full receptor occupancy.",
+    "Enzyme inhibitors reduce substrate conversion and lower product formation.",
+    "Drug effect often depends on concentration at the site of action.",
+    "Therapeutic index compares the dose causing toxicity with the effective dose."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Recognise drug‑related emergencies and disease complications that require urgent escalation.",
+   "h": "Indications and clinical selection",
+   "p": "Choose a drug only after identifying the likely condition and matching the medicine to the patient’s severity and local availability. Clinical criteria may guide treatment when laboratory confirmation is unavailable.",
    "b": [
-    "Anaphylaxis after drug administration – stop drug, give epinephrine.",
-    "Severe hypoglycaemia on sulfonylureas – give glucose.",
-    "Acute kidney injury on nephrotoxic drugs – stop offending agent, refer."
+    "Match drug spectrum to the most likely causative organism or disease mechanism.",
+    "Use oral therapy for mild disease when the patient can swallow and absorb.",
+    "Select parenteral drugs for severe illness, vomiting, or poor gut absorption.",
+    "Review renal and hepatic function before choosing dose interval or agent.",
+    "Prefer narrow-spectrum agents when the pathogen is known to limit resistance.",
+    "Check local formulary and national guidelines before first-line selection."
    ]
   },
   {
-   "h": "Management",
-   "p": "Choose drugs based on efficacy, safety, cost, availability and local resistance patterns.",
+   "h": "Contraindications and precautions",
+   "p": "A contraindication means the drug should not be used because the risk outweighs benefit. Precautions require closer monitoring, dose adjustment, or alternative selection.",
    "b": [
-    "First‑line antibiotics: amoxicillin for community‑acquired pneumonia; replace with ceftriaxone if severe or penicillin‑allergic.",
-    "Antimalarials: artemisinin‑based combination therapy (ACT) for confirmed malaria; avoid monotherapy to prevent resistance.",
-    "Hypertension: thiazide diuretic as initial agent; add ACE‑inhibitor if proteinuria or heart failure.",
-    "Heart failure: furosemide for fluid overload, spironolactone for mortality benefit; avoid NSAIDs which worsen congestion.",
-    "Asthma: inhaled short‑acting β2‑agonist for acute relief, inhaled corticosteroid for control; avoid oral steroids unless severe exacerbation."
+    "Avoid drugs with prior anaphylaxis or severe hypersensitivity to the same class.",
+    "Use caution in pregnancy when the drug crosses the placenta and may harm the fetus.",
+    "Reduce dose or avoid in severe renal impairment if the drug is renally cleared.",
+    "Avoid hepatotoxic drugs in active liver disease unless no safer option exists.",
+    "Check for drug interactions before adding a new medicine to current therapy.",
+    "Use caution in elderly patients because of altered organ reserve and polypharmacy."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Arrange review to assess response, adverse effects and need for therapy adjustment; incorporate preventive measures.",
+   "h": "Adverse effects and toxicity",
+   "p": "Adverse effects are unintended responses at normal doses, while toxicity usually results from excessive dose or accumulation. Early recognition allows stopping the drug or giving an antidote.",
    "b": [
-    "Re‑evaluate fever after 48 h of antibiotics; switch if no improvement.",
-    "Check blood pressure weekly until controlled.",
-    "Vaccinate against influenza and pneumococcus in chronic lung disease."
+    "Allergic reactions may present as rash, wheeze, or hypotension after exposure.",
+    "Gastrointestinal upset such as nausea or diarrhoea is common with oral drugs.",
+    "Nephrotoxicity may show as reduced urine output or rising creatinine.",
+    "Hepatotoxicity may cause nausea, right upper quadrant pain, or jaundice.",
+    "Hypoglycaemia causes sweating, tremor, confusion, and may progress to coma.",
+    "Stop the offending drug and provide supportive care or specific antidote if available."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguish pharmacological management from purely supportive care or surgical intervention.",
+   "h": "Interactions",
+   "p": "Drug‑drug and drug‑disease interactions modify efficacy and safety of antibiotics used for community‑acquired pneumonia in low‑resource settings.",
    "b": [
-    "Fluid resuscitation alone does not treat bacterial sepsis – antibiotics are essential.",
-    "Analgesia for pain does not replace antitubercular therapy in TB meningitis."
+    "Concurrent rifampicin reduces serum levels of macrolides by inducing hepatic enzymes, risking treatment failure.",
+    "Co‑administration of aminoglycosides with loop diuretics increases ototoxicity risk; monitor hearing and renal function.",
+    "Non‑steroidal anti‑inflammatory drugs may mask fever, delaying recognition of therapeutic failure.",
+    "Beta‑blockers can blunt tachycardia caused by sepsis, obscuring severity assessment.",
+    "Alcohol use potentiates hepatotoxicity of fluoroquinolones; advise abstinence during therapy."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Be aware of false‑negative or non‑specific findings that may affect drug choice.",
+   "h": "Monitoring and special populations",
+   "p": "Regular clinical and laboratory checks ensure safe antibiotic use, especially in children, pregnant women, the elderly and those with renal impairment.",
    "b": [
-    "Negative malaria rapid test in low‑parasitaemia – consider repeat test or microscopy.",
-    "Normal white‑cell count does not exclude bacterial infection in immunocompromised patients."
+    "Baseline creatinine guides dose adjustment for aminoglycosides; repeat after 48 hours to avoid nephrotoxicity.",
+    "In pregnancy, prefer macrolides over tetracyclines; avoid fluoroquinolones due to fetal cartilage concerns.",
+    "Pediatric dosing uses weight‑based calculations; watch for ototoxicity with prolonged aminoglycoside courses.",
+    "Elderly patients often have reduced clearance; reduce dose of renally excreted drugs and monitor for confusion.",
+    "HIV‑positive patients on protease inhibitors may require increased macrolide dose due to CYP3A4 inhibition."
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Antibiotic stewardship reduces resistance emergence while maintaining effective treatment of community‑acquired pneumonia in resource‑limited hospitals.",
+   "b": [
+    "Use local antibiogram to select narrow‑spectrum agents; avoid empiric broad‑spectrum therapy when not indicated.",
+    "Limit antibiotic duration to five days for uncomplicated cases, provided clinical stability is achieved.",
+    "De‑escalate from combination therapy to monotherapy once pathogen identified or patient improves.",
+    "Avoid routine use of fluoroquinolones; reserve for documented resistant Gram‑negative infection.",
+    "Educate nurses and pharmacists on correct documentation of allergies to prevent unnecessary broad‑spectrum use."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect systematic assessment of pharmacological management, focusing on drug choice, dosing rationale, monitoring and stewardship principles.",
+   "b": [
+    "Identify the most likely pathogen and select first‑line amoxicillin; justify choice based on local susceptibility patterns.",
+    "Explain why macrolide addition is indicated for atypical coverage in patients with comorbid asthma.",
+    "Describe monitoring parameters (temperature, respiratory rate, renal function) that signal treatment success or failure.",
+    "Discuss how pregnancy alters drug selection and dosing for pneumonia antibiotics.",
+    "Outline steps for stewardship: narrow spectrum, shortest effective duration, and documentation of clinical response."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapid deterioration despite therapy (e.g., worsening respiratory distress, shock).",
-  "Signs of severe drug reaction (e.g., Stevens‑Johnson syndrome, toxic epidermal necrolysis).",
-  "Unexplained organ failure after starting a new medication."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What if the recommended drug is out of stock?",
-   "a": "Use the next drug in the same class with proven efficacy and similar safety, guided by local formulary and resistance data."
+   "q": "What first-line antibiotic treats community-acquired pneumonia in low-resource settings?",
+   "a": "Amoxicillin; if severe, add doxycycline or a macrolide if available."
   },
   {
-   "q": "How to choose an antibiotic without culture results?",
-   "a": "Apply local empiric guidelines based on syndrome, severity and known resistance patterns."
+   "q": "How should a patient with heart failure and peripheral oedema be managed?",
+   "a": "Start a loop diuretic; add an ACE inhibitor if blood pressure allows."
   },
   {
-   "q": "When is it safe to switch from IV to oral therapy?",
-   "a": "When the patient is clinically stable, can tolerate oral intake, and the infection is responding."
+   "q": "What should be done if a patient develops acute kidney injury after a nephrotoxic drug?",
+   "a": "Stop the offending agent immediately and refer to a higher facility."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with cough, fever and pleuritic chest pain in a rural hospital – which antibiotic regimen would you start and why? — Choose amoxicillin for typical CAP; add macrolide if atypical features; justify based on coverage and local resistance.",
-  "You receive a positive malaria rapid test in a patient with severe anaemia – what is your next step and rationale? — Start ACT promptly; address anaemia with transfusion if needed; explain urgency to prevent cerebral malaria.",
-  "A pregnant woman presents with hypertension 160/110 mmHg – which antihypertensive is appropriate and why? — Use labetalol (or methyldopa) because they are safe in pregnancy; avoid ACE‑inhibitors.",
-  "A child with asthma receives repeated short‑acting β2‑agonist doses but remains wheezy – what medication should you add and why? — Add inhaled corticosteroid for anti‑inflammatory control; explain steroid benefit over increasing β2‑agonist.",
-  "A patient on streptomycin develops ototoxicity – how do you modify therapy and what monitoring is required? — Stop streptomycin, switch to gentamicin if needed with renal monitoring; counsel on hearing assessment.",
-  "You suspect TB meningitis but CSF analysis is unavailable – what empiric drugs do you give and why? — Start rifampicin, isoniazid, pyrazinamide, ethambutol plus dexamethasone; cover mycobacteria and reduce inflammation.",
-  "A diabetic patient on sulfonylurea presents with hypoglycaemia – what immediate treatment is indicated? — Give oral glucose or IV dextrose; explain mechanism of sulfonylurea‑induced excess insulin.",
-  "During a malaria outbreak, a patient refuses ACT due to herbal belief – how do you address this? — Discuss evidence, potential harm of monotherapy, and integrate safe traditional practices if possible."
+  "What first-line antibiotic for community-acquired pneumonia — amoxicillin; if severe, add doxycycline or a macrolide if available?",
+  "How to manage heart failure with peripheral oedema — start a loop diuretic; add an ACE inhibitor if blood pressure allows?",
+  "What to do for acute kidney injury from nephrotoxic drugs — stop the offending agent immediately and refer to a higher facility?",
+  "Which drug class is avoided in severe asthma exacerbations — beta-blockers; they may worsen bronchospasm.",
+  "Why is aspirin avoided in children with viral infections — risk of Reye’s syndrome; use paracetamol or ibuprofen instead.",
+  "What is the first-line treatment for severe malaria — artemisinin-based combination therapy; avoid monotherapy to prevent resistance.",
+  "How to manage anaphylaxis after drug administration — stop the drug immediately; inject epinephrine intramuscularly.",
+  "What sign indicates worsening heart failure — increasing peripheral oedema and basal crackles on chest auscultation?",
+  "Which antibiotic is first-line for streptococcal pharyngitis — penicillin V; if allergic, use azithromycin.",
+  "What is the recommended first-line therapy for uncomplicated hypertension — a thiazide diuretic or calcium channel blocker per local guidelines.",
+  "How to manage a patient with suspected TB and HIV co-infection — start antiretroviral therapy after intensive phase of anti-TB treatment to reduce immune reconstitution inflammatory syndrome risk."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever, cough and difficulty breathing. Chest X-ray shows bilateral infiltrates. Which first-line antibiotic is recommended for community-acquired pneumonia in this setting?",
+   "o": [
+    "Doxycycline",
+    "Amoxicillin",
+    "Ceftriaxone",
+    "Azithromycin",
+    "Co-trimoxazole"
+   ],
+   "a": 1,
+   "e": "Amoxicillin is first-line for typical community-acquired pneumonia according to BNF and local guidelines. Doxycycline is second-line. Ceftriaxone reserved for severe cases. Azithromycin used for atypical pathogens. Co-trimoxazole is for PCP prophylaxis, not typical pneumonia."
+  },
+  {
+   "q": "A 45-year-old woman presents with dyspnoea, peripheral oedema and elevated JVP. Bedside echo shows reduced ejection fraction. Which drug class is the evidence-based first-line therapy to reduce mortality?",
+   "o": [
+    "Loop diuretics only",
+    "ACE-inhibitor + beta-blocker",
+    "Calcium channel blockers",
+    "Digoxin monotherapy",
+    "Aldosterone antagonist only"
+   ],
+   "a": 1,
+   "e": "ACE-inhibitor plus beta-blocker reduces mortality in heart failure with reduced ejection fraction. Loop diuretics relieve symptoms but do not reduce mortality. Calcium channel blockers are generally avoided. Digoxin is for rate control or symptomatic failure. Aldosterone antagonist added later if symptomatic."
+  },
+  {
+   "q": "A 25-year-old man with known epilepsy presents with a generalized tonic-clonic seizure lasting 5 minutes. He is unconscious. What is the immediate first-line pharmacological management?",
+   "o": [
+    "Intramuscular diazepam",
+    "Oral phenytoin",
+    "Intravenous lorazepam",
+    "Buccal midazolam",
+    "Rectal paraldehyde"
+   ],
+   "a": 2,
+   "e": "Intravenous lorazepam is the WHO and BNF first-line for status epilepticus. Intramuscular diazepam is an alternative but less preferred. Buccal midazolam is used if IV access difficult. Phenytoin is second-line after seizure control. Rectal paraldehyde is obsolete."
+  },
+  {
+   "q": "A 60-year-old man with type 2 diabetes presents with confusion, sweating and palpitations. Blood glucose is 2.8 mmol/L. He is conscious and able to swallow. What is the immediate management?",
+   "o": [
+    "Intramuscular glucagon",
+    "Intravenous dextrose 50%",
+    "Oral glucose gel or sugary drink",
+    "Subcutaneous insulin",
+    "Observation only"
+   ],
+   "a": 2,
+   "e": "Oral glucose or sugary drink is first-line for conscious hypoglycaemia. IV dextrose 50% reserved for unconscious patients or if oral fails. Intramuscular glucagon used if no IV access. Insulin would worsen hypoglycaemia."
+  },
+  {
+   "q": "A 5-year-old child presents with acute onset of high fever, cough and difficult breathing. Chest indrawing is present. Oxygen saturation is 92% on room air. Which classification and management is correct?",
+   "o": [
+    "Severe pneumonia, refer urgently",
+    "Moderate pneumonia, amoxicillin and oxygen",
+    "Mild pneumonia, observe only",
+    "Very severe pneumonia, IV antibiotics",
+    "No pneumonia, viral infection"
+   ],
+   "a": 1,
+   "e": "Chest indrawing classifies as moderate pneumonia in children. Amoxicillin is first-line antibiotic. Oxygen given if saturations <90%. Severe pneumonia defined by inability to drink, lethargy or severe respiratory distress. Very severe pneumonia requires referral and IV antibiotics."
+  },
+  {
+   "q": "A 30-year-old woman presents with fever, joint pain and a maculopapular rash starting on the trunk. She is 8 weeks pregnant. Which infection must be excluded and what is the primary concern?",
+   "o": [
+    "Rubella - risk of congenital rubella syndrome",
+    "Zika - risk of microcephaly",
+    "HIV - risk of mother-to-child transmission",
+    "Syphilis - risk of fetal death",
+    "Malaria - risk of severe anaemia"
+   ],
+   "a": 0,
+   "e": "Rubella infection in early pregnancy causes congenital rubella syndrome with deafness, cataracts and heart defects. Zika causes microcephaly but rash is less typical. HIV and syphilis are screened routinely. Malaria causes fever but not this rash pattern. Pregnancy exclusion is first step."
+  },
+  {
+   "q": "A 45‑year‑old man with HIV presents with persistent cough, weight loss and night sweats. Sputum microscopy is unavailable. Which oral regimen is most appropriate for presumptive pulmonary TB in this setting?",
+   "o": [
+    "Rifampicin alone",
+    "Isoniazid plus ethambutol",
+    "Rifampicin, isoniazid, pyrazinamide, ethambutol",
+    "Streptomycin monotherapy",
+    "Levofloxacin plus ethambutol"
+   ],
+   "a": 2,
+   "e": "The four‑drug regimen (rifampicin, isoniazid, pyrazinamide, ethambutol) is first‑line for active TB when diagnosis is clinical. Isoniazid alone risks resistance; streptomycin is injectable; levofloxacin is second‑line."
+  },
+  {
+   "q": "A 30‑year‑old woman with severe malaria develops hypoglycaemia after quinine infusion. What is the immediate pharmacological management?",
+   "o": [
+    "Administer 50 % dextrose intravenously",
+    "Give subcutaneous insulin",
+    "Increase quinine dose",
+    "Start oral glucose tablets",
+    "Give intramuscular glucagon"
+   ],
+   "a": 0,
+   "e": "IV 50 % dextrose rapidly corrects quinine‑induced hypoglycaemia. Insulin worsens low glucose; oral tablets are too slow; glucagon is less effective without hepatic glycogen."
+  },
+  {
+   "q": "A 68‑year‑old man with chronic heart failure presents with worsening dyspnoea and peripheral oedema. Which oral drug should be added to his regimen to improve mortality?",
+   "o": [
+    "Furosemide",
+    "Spironolactone",
+    "Hydralazine",
+    "Nifedipine",
+    "Digoxin"
+   ],
+   "a": 1,
+   "e": "Spironolactone, an aldosterone antagonist, reduces mortality in systolic heart failure. Furosemide relieves symptoms only; hydralazine and nifedipine are vasodilators without mortality benefit; digoxin does not improve survival."
+  },
+  {
+   "q": "A 22‑year‑old pregnant woman in her second trimester is diagnosed with severe bacterial pneumonia. Which antibiotic is safest and effective for empiric therapy?",
+   "o": [
+    "Ceftriaxone",
+    "Azithromycin",
+    "Levofloxacin",
+    "Gentamicin",
+    "Clindamycin"
+   ],
+   "a": 0,
+   "e": "Ceftriaxone is category B, safe in pregnancy and covers typical pneumonia pathogens. Azithromycin is also safe but less reliable for severe disease; fluoroquinolones and aminoglycosides are contraindicated."
+  },
+  {
+   "q": "A 55‑year‑old diabetic on sulfonylurea presents with confusion and a random glucose of 1.8 mmol/L. Which intervention is most appropriate?",
+   "o": [
+    "Oral glucose gel",
+    "IV 5 % dextrose infusion",
+    "IV 50 % dextrose bolus",
+    "Intramuscular glucagon injection",
+    "Increase sulfonylurea dose"
+   ],
+   "a": 2,
+   "e": "IV 50 % dextrose bolus rapidly raises glucose in severe hypoglycaemia. Oral gel is too slow; 5 % dextrose requires larger volume; glucagon is less effective if glycogen stores are depleted; increasing sulfonylurea worsens the problem."
+  },
+  {
+   "q": "A 40‑year‑old man with community‑acquired pneumonia is allergic to penicillin (rash). Which oral antibiotic is the best alternative?",
+   "o": [
+    "Cefuroxime",
+    "Azithromycin",
+    "Levofloxacin",
+    "Moxifloxacin",
+    "Clarithromycin"
+   ],
+   "a": 1,
+   "e": "Azithromycin provides coverage for typical and atypical organisms and is safe in penicillin allergy. Cefuroxime may cross‑react; fluoroquinolones are reserved for resistant cases; clarithromycin offers similar coverage but azithromycin has simpler dosing."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four first-line antibiotics for community-acquired pneumonia in East African hospitals.",
+   "marks": 5,
+   "answer": "Amoxicillin is first-line for typical pneumonia. Doxycycline is an alternative for mild disease or penicillin allergy. Co-trimoxazole covers atypical organisms in mild cases. Ceftriaxone is reserved for severe or hospitalized patients."
+  },
+  {
+   "q": "Describe the immediate management of a patient developing anaphylaxis after an intramuscular injection.",
+   "marks": 5,
+   "answer": "Stop the suspected drug immediately. Call for help. Ensure a patent airway and high-flow oxygen. Monitor vital signs and be prepared to give a second dose after 5–15 minutes if symptoms persist."
+  },
+  {
+   "q": "Outline the management of severe hypoglycaemia in a patient on sulfonylurea therapy.",
+   "marks": 5,
+   "answer": "Give oral glucose or sugary drink if the patient is conscious and able to swallow. Transfer to a facility for observation and cause investigation."
+  },
+  {
+   "q": "Describe the key steps in managing acute kidney injury caused by a nephrotoxic drug.",
+   "marks": 5,
+   "answer": "Immediately stop the offending nephrotoxic agent. Ensure adequate hydration with isotonic fluids if the patient is euvolemic. Monitor urine output and serum creatinine. Refer to a higher facility for dialysis if indicated, and avoid further nephrotoxins."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Pharmacological management of community-acquired pneumonia in a resource-limited setting.",
+   "marks": 20,
+   "answer": "**Definition and Diagnosis (5 marks)** Community-acquired pneumonia (CAP) is an acute infection of the lung parenchyma in a patient not recently hospitalized. Diagnosis is based on acute onset of fever, cough, and signs of consolidation on chest examination, often supported by chest radiography where available. **Causes and Mechanism (5 marks)** The most common bacterial causes are Streptococcus pneumoniae, Haemophilus influenzae, and Gram-negative organisms. Viral causes include influenza and RSV. In HIV-positive patients, atypical organisms such as Pneumocystis jirovecii must be considered. The infection triggers an inflammatory response filling alveoli with exudate, impairing gas exchange. **Investigations and Red Flags (5 marks)** Key investigations include a full blood count, C-reactive protein, and sputum Gram stain/culture if available. Pulse oximetry is essential; severe disease is defined by oxygen saturation below 90% on room air. Red flags include respiratory rate over 30, inability to oral feed, and confusion in the elderly. Adjunctive care includes adequate oral fluids, antipyretics, and oxygen therapy to maintain saturation above 94%. **Complications (5 marks)** Potential complications include respiratory failure requiring ventilation, empyema, and pleural effusion. Rarely, septic shock may develop. Early recognition and appropriate antibiotic selection reduce mortality, especially in patients with comorbidities or delayed presentation."
+  }
  ],
  "related": [
-  "Antibiotic Stewardship",
-  "Infectious Disease Syndromes",
-  "Heart Failure Pharmacotherapy",
-  "Asthma Management",
-  "Hypertension Guidelines",
-  "Malaria Treatment Protocols"
+  "Pneumonia Management",
+  "Heart Failure Pharmacology",
+  "Acute Kidney Injury",
+  "Malaria Treatment",
+  "Anaphylaxis Management",
+  "Asthma Exacerbation",
+  "Streptococcal Pharyngitis",
+  "Hypertension Treatment"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-11",
+ "kind": "pharmacology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

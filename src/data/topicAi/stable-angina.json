@@ -1,169 +1,456 @@
 {
  "medical": true,
+ "clinicalScope": "Predictable exertional chest pain due to fixed coronary narrowing in adults",
+ "title": "Stable Angina",
  "subject": "Medicine",
- "summary": "Stable angina is predictable chest pain triggered by exertion or stress due to fixed coronary artery narrowing. It reflects myocardial oxygen demand exceeding supply. Management focuses on symptom control, risk factor modification, and preventing progression to acute events.",
+ "summary": "Plain: Chest pain on exertion that stops with rest. Technical: Recurrent chest pain from myocardial oxygen demand exceeding supply due to fixed coronary artery stenosis, without myocardial necrosis.",
  "aka": [
-  "Stable Ischemic Heart Disease",
-  "Predictable Angina"
+  "Angina pectoris"
+ ],
+ "glance": [
+  {
+   "a": "Trigger",
+   "b": "Exertion or stress"
+  },
+  {
+   "a": "Relief",
+   "b": "Rest or GTN"
+  },
+  {
+   "a": "ECG",
+   "b": "Usually normal between episodes"
+  },
+  {
+   "a": "Troponin",
+   "b": "Normal or minimally elevated"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Stable angina presents as chest discomfort that is reproducible with exertion or emotional stress and relieved by rest or nitroglycerin. Diagnosis is clinical, supported by ECG changes during symptoms and evidence of coronary stenosis >70% on imaging.",
+   "h": "Definition and classification",
+   "p": "Stable angina is recurrent chest pain triggered by exertion or stress, relieved by rest, due to fixed coronary artery narrowing. It is a chronic manifestation of ischaemic heart disease, distinct from unstable angina and myocardial infarction.",
    "b": [
-    "Chest pain reproducible with activity",
-    "Relief with rest or nitro",
-    "ECG ST‑segment depression during pain"
+    "Fixed stenosis >70% causes exertional symptoms",
+    "Prinzmetal angina is vasospastic and occurs at rest",
+    "Classified by Canadian Cardiovascular Society grades",
+    "Symptoms predictable with activity level",
+    "Rest pain suggests unstable angina or infarction",
+    "Diabetes may mask typical symptoms"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Predominantly affects adults with risk factors; prevalence rises with age and metabolic syndrome. In Kenya and East Africa, urbanisation and increasing diabetes/hypertension drive rising rates, though underdiagnosed in rural areas.",
+   "b": [
+    "Peak incidence in 5th-7th decade",
+    "Higher prevalence in urban vs rural Kenya",
+    "Strong link with hypertension and diabetes",
+    "Male predominance in many populations",
+    "Tobacco use is a major modifiable risk"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Fixed luminal narrowing from atherosclerotic plaque build-up, often on a background of endothelial dysfunction. In low-resource settings, untreated infections and limited healthcare access compound traditional risks.",
+   "b": [
+    "Atherosclerosis with plaque rupture/erosion",
+    "Hypertension damages arterial endothelium",
+    "Hyperlipidaemia promotes plaque formation",
+    "Smoking induces vasospasm and thrombosis",
+    "Diabetes accelerates macrovascular disease",
+    "Family history of premature CAD"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Stepwise sequence from risk factor exposure to myocardial ischaemia: endothelial injury, plaque formation, luminal narrowing, and symptom onset when demand exceeds supply.",
+   "b": [
+    "Endothelial dysfunction initiates plaque formation",
+    "Lipid accumulation forms fatty streak",
+    "Smooth muscle migration creates fibrous cap",
+    "Stenosis >70% limits flow at peak stress",
+    "Myocardial oxygen demand exceeds supply",
+    "Transmural ischaemia causes chest pain"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Stable angina results from fixed narrowing of coronary arteries due to atherosclerotic plaque buildup. Grossly, plaques appear as yellowish lipid-rich lesions with fibrous caps. Microscopically, there is intimal thickening, smooth muscle cell proliferation, and accumulation of foam cells within the vessel wall.",
+   "b": [
+    "Fixed narrowing from atherosclerotic plaque within coronary arteries",
+    "Grossly: yellowish lipid-rich plaques with fibrous caps",
+    "Microscopically: intimal thickening and smooth muscle proliferation",
+    "Accumulation of foam cells within the arterial intima",
+    "Reduced luminal diameter limits myocardial blood flow",
+    "Plaque stability determines symptom predictability"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Stable angina presents as reproducible chest discomfort triggered by exertion or emotional stress, relieved by rest or nitrates. Pain typically radiates to the left arm, neck, or jaw. Associated symptoms may include shortness of breath, diaphoresis, or nausea.",
+   "b": [
+    "Reproducible chest pain triggered by exertion or stress",
+    "Pain relieved by rest or sublingual nitrate",
+    "Radiates to left arm, neck, or jaw",
+    "May associate with shortness of breath or diaphoresis",
+    "Symptoms predictable and consistent over time",
+    "No new ECG changes during pain-free intervals"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History should elicit characteristic chest pain pattern, triggers, duration, and relief factors. Risk factor assessment includes hypertension, diabetes, smoking, and family history. Examination may reveal signs of chronic ischemia or cardiovascular risk factors.",
+   "b": [
+    "Characteristic exertional chest pain with consistent pattern",
+    "Assess risk factors: hypertension, diabetes, smoking",
+    "Family history of premature coronary disease",
+    "Examination: check for peripheral pulses and bruits",
+    "Blood pressure and heart rate assessment",
+    "Look for signs of heart failure if decompensated"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigation aims to confirm coronary artery disease, assess stenosis severity, and risk stratify. Key tests include ECG, cardiac enzymes, and imaging. Interpretation relies on established thresholds and patterns.",
+   "b": [
+    "ECG: may show ST depression or T-wave inversion during episodes",
+    "Troponin: typically normal in stable angina",
+    "Exercise tolerance test: induces symptoms with monitoring",
+    "Coronary angiography: >70% stenosis confirms significant disease",
+    "Stress imaging: identifies ischaemic regions",
+    "Lipids: elevated LDL supports atherosclerotic risk"
    ],
    "t": [
     {
-     "a": "Exercise ECG",
-     "b": "Does exercise provoke ischemic ECG changes? A positive test confirms inducible ischemia."
+     "a": "ECG",
+     "b": "ST depression or T-wave inversion suggests myocardial ischaemia; normal rules out acute injury"
     },
     {
-     "a": "Coronary angiography",
-     "b": "Shows fixed stenosis >70%? Confirms anatomical substrate."
+     "a": "Troponin",
+     "b": "Normal rules out myocardial necrosis; elevated suggests acute MI"
     },
     {
-     "a": "CT coronary angiography",
-     "b": "Non‑invasive alternative when angiography unavailable; identifies stenosis and plaque burden."
+     "a": "Exercise test",
+     "b": "Induces symptoms; positive if ECG changes or symptoms at low workload"
+    },
+    {
+     "a": "Angiography",
+     "b": ">70% stenosis confirms significant coronary artery disease"
+    },
+    {
+     "a": "Lipid profile",
+     "b": "Elevated LDL supports atherosclerotic aetiology; target <3 mmol/L"
+    },
+    {
+     "a": "Stress imaging",
+     "b": "Perfusion defects indicate ischaemic territory and severity"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Stable angina must be distinguished from other causes of chest pain. Exertional chest pain suggests cardiac origin; pain at rest or with minimal effort suggests unstable angina or myocardial infarction; pleuritic pain with breathing suggests pulmonary causes; epigastric burning suggests gastro-oesophageal reflux; and pain with coughing suggests musculoskeletal origin.",
+   "b": [
+    "Exertional chest pain relieved by rest suggests stable angina",
+    "Pain at rest or with minimal effort suggests unstable angina or infarction",
+    "Pleuritic pain worsened by breathing suggests pulmonary embolism or pleurisy",
+    "Epigastric burning unrelated to exertion suggests reflux",
+    "Pain reproduced by chest wall palpation suggests musculoskeletal pain",
+    "Pain radiating to left arm, neck, or jaw suggests cardiac ischaemia"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by the Canadian Cardiovascular Society (CCS) grading: I (minimal exertion) to IV (pain at rest). Staging guides therapy intensity.",
+   "p": "Stable angina is classified by frequency, trigger, and functional limitation. The Canadian Cardiovascular Society grading system assesses symptom severity. Class I: ordinary physical activity; Class II: less than ordinary activity; Class III: less than walking 100 metres; Class IV: any physical activity or symptoms at rest.",
    "b": [
-    "CCS I: slight exertion",
-    "CCS II: moderate exertion",
-    "CCS III: severe exertion",
-    "CCS IV: rest pain"
+    "CCS Class I: symptoms with ordinary physical activity",
+    "CCS Class II: symptoms with less than ordinary activity",
+    "CCS Class III: symptoms walking less than 100 metres",
+    "CCS Class IV: symptoms at rest or with minimal activity",
+    "NYHA classification often used alongside for functional status",
+    "Frequent episodes (>2 per week) indicate higher risk"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is atherosclerotic plaque causing fixed coronary narrowing. Other causes include coronary spasm, microvascular disease, and, in low‑resource settings, infections like HIV or TB that accelerate atherosclerosis.",
+   "h": "Management, step by step",
+   "p": "Management of stable angina combines lifestyle measures, symptom control, and risk factor reduction to prevent myocardial infarction. First-line therapy addresses oxygen supply-demand imbalance. All patients should receive aspirin and a statin regardless of symptom severity. Beta-blockers or calcium-channel blockers control symptoms. Lifestyle modification is essential for long-term outcome.",
    "b": [
-    "Atherosclerosis >70% stenosis",
-    "Coronary spasm (Prinzmetal)",
-    "Microvascular dysfunction",
-    "HIV, TB, malaria, rheumatic heart disease"
+    "High-intensity statin to lower LDL and stabilize plaques",
+    "Beta-blocker or calcium-channel blocker for symptom control",
+    "Smoking cessation is the single most effective lifestyle change",
+    "Blood pressure control to <140/90 mmHg if hypertensive",
+    "Diabetes optimisation with target HbA1c <7% if diabetic"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients describe a pressure or tightness in the chest, often radiating to arm or jaw, triggered by exertion or stress and relieved by rest or nitroglycerin. Symptoms are predictable and reproducible.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs for stable angina target myocardial oxygen demand and coronary supply. First-line agents reduce symptoms and improve exercise tolerance. Secondary prevention drugs address underlying atherosclerosis and thrombotic risk. Adverse effects and contraindications must be checked before starting therapy, especially in resource-limited settings where alternatives may be limited.",
    "b": [
-    "Chest pressure with exertion",
-    "Radiation to left arm/jaw",
-    "Relief with rest or nitro"
+    "Beta-blockers: reduce heart rate and contractility, decreasing oxygen demand; mechanism is blockade of beta-1 adrenergic receptors; important adverse effects include bradycardia, fatigue, and bronchospasm in asthmatics; contraindicated in severe bradycardia, heart block, and uncontrolled asthma; monitor heart rate and blood pressure",
+    "Calcium-channel blockers (dihydropyridines): dilate coronary arteries and reduce afterload; examples are amlodipine and nifedipine; important adverse effects include peripheral oedema and headache; contraindicated in severe hypotension; monitor blood pressure and swelling",
+    "Nitrates (sublingual or oral): rapidly relieve acute symptoms by venodilation reducing preload; mechanism is nitric oxide donation causing vasodilation; important adverse effects include headache and hypotension; contraindicated with erectile dysfunction drugs (sildenafil) due to risk of fatal hypotension; monitor blood pressure",
+    "Ranolazine: late sodium current inhibitor; used for refractory angina when beta-blockers are insufficient; important adverse effects include QT prolongation and dizziness; monitor ECG and liver function",
+    "Aspirin: irreversible cyclooxygenase inhibition; prevents platelet aggregation; important adverse effects include gastrointestinal bleeding; contraindicated in active ulcer disease and haemophilia; monitor for bleeding",
+    "Statins (e.g., atorvastatin): HMG-CoA reductase inhibition; pleiotropic effects on plaque stabilization; important adverse effects include myopathy and elevated liver enzymes; monitor CK and LFTs"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations confirm ischemia and identify the coronary anatomy. When tests are unavailable, a detailed history and symptom reproducibility guide management.",
-   "t": [
-    {
-     "a": "Rest ECG",
-     "b": "Normal or non‑specific changes"
-    },
-    {
-     "a": "Exercise ECG",
-     "b": "ST‑depression >1mm or angina"
-    },
-    {
-     "a": "Coronary angiography",
-     "b": ">70% indicates need for revascularisation"
-    },
-    {
-     "a": "CT coronary angiography",
-     "b": "Useful where angiography not available"
-    }
+   "h": "Complications and red flags",
+   "p": "Stable angina is predictable chest pain from fixed coronary narrowing when heart work rises. It can progress to acute coronary syndrome or sudden death.",
+   "b": [
+    "Unstable angina: new pain at rest, pain with less effort, or more frequent and longer attacks.",
+    "Myocardial infarction: prolonged crushing pain, sweating, nausea, possible collapse or cardiac arrest.",
+    "Heart failure: breathlessness, leg swelling, raised jugular venous pressure from pump failure.",
+    "Ventricular arrhythmias: palpitations, dizziness or sudden loss of consciousness from scarred myocardium.",
+    "Sudden cardiac death: unexpected death from lethal rhythm, often the first presentation.",
+    "Red flags: pain at rest, lasting over 15 minutes, or not relieved by glyceryl trinitrate."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed if pain occurs at rest, is prolonged, or is accompanied by dyspnea, diaphoresis, or syncope. Complications include myocardial infarction, heart failure, and arrhythmia.",
+   "h": "Special groups",
+   "p": "Pregnancy increases cardiac workload and may unmask angina. Older people and those with kidney, liver or HIV disease need careful drug choices and comorbidity management.",
    "b": [
-    "Pain at rest",
-    "Pain >15 min",
-    "Accompanying dyspnea or diaphoresis",
-    "Syncope"
+    "Pregnancy: angina is rare; assess for congenital or acquired heart disease before treatment.",
+    "Breastfeeding: avoid medicines that pass into milk unless benefit clearly outweighs risk.",
+    "Newborns and children: stable angina does not occur; chest pain needs other causes sought.",
+    "Older people: atypical pain, breathlessness or confusion may be the only symptoms.",
+    "Kidney disease: higher bleeding and drug toxicity risk; adjust doses and contrast use.",
+    "Liver disease: altered drug metabolism; avoid hepatotoxic agents and monitor closely.",
+    "HIV: antiretrovirals interact with antianginal drugs and raise cardiovascular risk."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying atherosclerosis, control symptoms with nitrates and beta‑blockers, and use antiplatelet therapy. Revascularisation is considered for CCS III–IV or refractory symptoms.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention stops disease starting; secondary prevention stops events in established disease; tertiary prevention limits disability after events. Prognosis depends on risk factor control and treatment adherence.",
    "b": [
-    "Lifestyle modification",
-    "Antiplatelet (aspirin)",
-    "Beta‑blocker",
-    "Nitrate",
-    "Statin",
-    "Revascularisation (PCI/CABG)"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular review of symptoms, medication adherence, and risk factor control. Encourage smoking cessation, diet, exercise, and blood pressure/lipid management.",
-   "b": [
-    "Annual risk assessment",
-    "Medication review",
-    "Lifestyle counselling"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Stable angina can mimic gastro‑esophageal reflux, musculoskeletal pain, and panic attacks. Distinguishing features are reproducibility with exertion and relief by rest.",
-   "b": [
-    "Musculoskeletal chest pain",
-    "Panic disorder"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal resting ECG does not exclude ischemia; exercise testing may be negative in microvascular disease. Low‑grade troponin rise can be missed if not measured serially.",
-   "b": [
-    "Resting ECG normal",
-    "Exercise test negative in microvascular disease",
-    "Serial troponin needed"
+    "Primary prevention: stop tobacco, control blood pressure, treat diabetes, be active, eat less salt and saturated fat.",
+    "Secondary prevention: antiplatelet therapy, statin, blood pressure control, angina medicines, cardiac rehabilitation.",
+    "Tertiary prevention: early re-assessment after events, symptom monitoring, support to return to usual activity.",
+    "Vaccination: influenza and pneumococcal vaccines reduce infection-triggered cardiac stress.",
+    "Screening: check blood pressure, lipids, glucose and smoking status in adults at cardiovascular risk.",
+    "Public health: tobacco taxation, salt reduction, safe walking spaces and primary care follow-up programmes.",
+    "Follow-up: review symptoms, medicines, side effects and risk factors every three to six months.",
+    "Prognosis: good with risk factor control; poor with continued smoking, uncontrolled hypertension or diabetes."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Pain at rest",
-  "Pain lasting >15 minutes",
-  "Accompanying dyspnea or diaphoresis",
-  "Syncope"
+  "New chest pain at rest",
+  "Chest pain lasting >15 minutes",
+  "Pain radiating to left arm or jaw",
+  "Shortness of breath at rest",
+  "Dizziness or fainting"
  ],
  "faq": [
   {
-   "q": "Can stable angina be cured?",
-   "a": "The underlying atherosclerosis cannot be cured, but symptoms can be controlled and progression halted with treatment."
+   "q": "Can stable angina occur without exertion?",
+   "a": "Typically triggered by exertion or stress; new rest pain suggests unstable angina."
   },
   {
-   "q": "Why are beta‑blockers used?",
-   "a": "They reduce heart rate and contractility, lowering oxygen demand and preventing angina."
+   "q": "How is stable angina diagnosed in resource-limited settings?",
+   "a": "Based on history of exertional chest pain, ECG changes, and response to rest or nitrates."
   },
   {
-   "q": "Is nitroglycerin safe in low‑resource settings?",
-   "a": "Yes, but monitor for hypotension; if unavailable, consider sublingual nitro or oral nitrate alternatives."
+   "q": "Is exercise testing safe for all stable angina patients?",
+   "a": "Yes, but start with low workload; stop if chest pain, significant ECG changes, or dyspnea occur."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of fixed coronary stenosis and why it causes exertional chest pain.",
-  "Describe the Canadian Cardiovascular Society grading and its impact on treatment decisions.",
-  "Outline the first‑line pharmacologic therapy for stable angina and justify each drug class."
+  "What is the key feature distinguishing stable from unstable angina? — Stable angina is predictable, exertional chest pain relieved by rest or nitrates; unstable angina is new, rest-onset, or worsening pattern.",
+  "Why is aspirin recommended for stable angina? — It inhibits platelet aggregation, reducing risk of thrombus formation on ruptured plaques.",
+  "What ECG finding supports the diagnosis of stable angina? — ST-segment depression or T-wave inversion during symptoms, often normal at rest.",
+  "Why is beta-blocker a first-line drug for stable angina? — It reduces heart rate and myocardial oxygen demand, prolonging symptom-free exercise time.",
+  "What does a positive exercise test indicate in stable angina? — Development of symptoms and ST-segment changes at a low workload, indicating inducible ischemia.",
+  "How should nitrates be used for acute stable angina episodes? — Sublingual administration at onset of pain; repeat after 5 minutes if unresolved, seek help if 3 doses fail.",
+  "What lifestyle modification is most impactful for reducing stable angina frequency? — Smoking cessation, as smoking acutely increases coronary vasoconstriction and oxygen demand.",
+  "Why is statin therapy initiated in stable angina? — To lower LDL, stabilize atherosclerotic plaques, and reduce future cardiovascular event risk.",
+  "What symptom pattern suggests progression to acute coronary syndrome in a known stable angina patient? — New rest pain, increased frequency, longer duration, or failure of usual nitrate relief.",
+  "How does hypertension management relate to stable angina? — Control reduces myocardial oxygen demand and slows atherosclerotic progression.",
+  "What is the role of calcium channel blockers in stable angina? — Alternative for patients intolerant of beta-blockers to relieve symptoms via coronary vasodilation and rate control."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old man reports chest pressure brought on by walking uphill that resolves with rest. Which feature best confirms stable angina?",
+   "o": [
+    "Pain occurs at rest",
+    "Pain lasts >20 minutes",
+    "Pain is triggered by exertion",
+    "Pain is relieved by nitroglycerin",
+    "Pain is associated with fever"
+   ],
+   "a": 2,
+   "e": "Stable angina is defined by predictable chest pain triggered by exertion or stress due to fixed coronary narrowing. Pain at rest suggests unstable angina or infarction. Duration >20 minutes or fever are not typical features."
+  },
+  {
+   "q": "Which finding on resting ECG supports a diagnosis of stable angina in a symptomatic patient?",
+   "o": [
+    "ST-segment elevation",
+    "Pathological Q waves",
+    "ST-segment depression at rest",
+    "T-wave inversion at rest",
+    "Normal resting ECG"
+   ],
+   "a": 4,
+   "e": "A normal resting ECG is common in stable angina because ischaemia occurs only with exertion. ST changes at rest suggest prior infarction or ongoing unstable disease. Q waves indicate established scar tissue."
+  },
+  {
+   "q": "A patient with stable angina undergoes stress testing. Which result indicates a positive test for ischaemia?",
+   "o": [
+    "No change in symptoms or ECG",
+    "Transient ST-segment elevation",
+    "Transient ST-segment depression",
+    "New right bundle branch block",
+    "Sustained ventricular tachycardia"
+   ],
+   "a": 2,
+   "e": "Transient ST-segment depression ≥0.1 mV is the standard ECG criterion for ischaemia during stress. ST elevation suggests Prinzmetal variant or acute injury. Bundle branch block and VT are unrelated to typical ischaemic criteria."
+  },
+  {
+   "q": "Which non-invasive imaging modality is most appropriate to assess myocardial viability in a patient with stable angina and prior infarction?",
+   "o": [
+    "Resting echocardiography",
+    "Stress echocardiography",
+    "Myocardial perfusion scintigraphy",
+    "Cardiac CT for calcium scoring",
+    "Cardiac MRI late gadolinium enhancement"
+   ],
+   "a": 4,
+   "e": "Cardiac MRI with late gadolinium enhancement provides the most accurate assessment of scar tissue and viable myocardium. Perfusion scintigraphy shows blood flow but not tissue viability. Calcium scoring assesses plaque burden, not viability."
+  },
+  {
+   "q": "In a patient with stable angina, which serum biomarker would you expect to be normal between episodes?",
+   "o": [
+    "Troponin I",
+    "CK-MB",
+    "Myoglobin",
+    "B-type natriuretic peptide",
+    "Lactate dehydrogenase"
+   ],
+   "a": 0,
+   "e": "Troponin I is the standard biomarker for myocardial necrosis. In stable angina without infarction, troponin remains normal between episodes. BNP may be elevated if heart failure coexists. The other markers are not standard for acute coronary evaluation."
+  },
+  {
+   "q": "Which finding on coronary angiography confirms the diagnosis of stable angina as the cause of symptoms?",
+   "o": [
+    "<50% stenosis in a major coronary artery",
+    ">70% stenosis in a major coronary artery with matching symptoms",
+    "Any stenosis with positive stress test",
+    "Total occlusion of a coronary artery",
+    "Normal coronary arteries"
+   ],
+   "a": 1,
+   "e": "Stable angina is caused by fixed coronary narrowing, typically >70% occlusion of a major artery, producing symptoms with exertion. Total occlusion usually presents as infarction. Normal arteries suggest alternative diagnoses like vasospasm."
+  },
+  {
+   "q": "A 58‑year‑old man with known stable angina reports chest pain after climbing two flights of stairs. Which medication is first‑line for long‑term symptom control?",
+   "o": [
+    "Beta‑blocker",
+    "Calcium‑channel blocker",
+    "Long‑acting nitrate",
+    "Aspirin",
+    "Statin"
+   ],
+   "a": 0,
+   "e": "Beta‑blockers reduce myocardial oxygen demand and are first‑line for chronic stable angina. Calcium‑channel blockers and nitrates are second‑line; aspirin and statin are for risk reduction, not primary symptom control."
+  },
+  {
+   "q": "A 62‑year‑old woman with stable angina and asthma needs anti‑anginal therapy. Which drug is most appropriate?",
+   "o": [
+    "Non‑selective beta‑blocker",
+    "Selective beta‑1 blocker",
+    "Dihydropyridine calcium‑channel blocker",
+    "Long‑acting nitrate",
+    "Ranolazine"
+   ],
+   "a": 1,
+   "e": "Selective beta‑1 blockers (e.g., metoprolol) are safer in asthma than non‑selective agents. Dihydropyridines control symptoms but beta‑blockers are preferred first‑line; ranolazine is third‑line."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with stable angina cannot afford daily nitrates. Which lifestyle intervention provides the greatest risk reduction?",
+   "o": [
+    "Low‑salt diet",
+    "Regular aerobic exercise",
+    "Weight loss of 5 kg",
+    "Smoking cessation",
+    "Moderate alcohol intake"
+   ],
+   "a": 3,
+   "e": "Smoking cessation yields the largest relative risk reduction for cardiovascular events. Exercise, weight loss, and diet are beneficial but have smaller impact; low‑salt diet and alcohol moderation are less critical."
+  },
+  {
+   "q": "Which of the following is a typical feature distinguishing stable angina from unstable angina?",
+   "o": [
+    "Pain at rest lasting >20 min",
+    "Pain precipitated by exertion and relieved by rest",
+    "New onset pain within 24 h",
+    "Pain with dynamic ECG ST‑segment depression",
+    "Pain radiating to the jaw"
+   ],
+   "a": 1,
+   "e": "Stable angina pain is predictable, triggered by exertion, and relieved by rest or nitroglycerin. Unstable angina presents at rest, new onset, or worsening pattern."
+  },
+  {
+   "q": "A 55‑year‑old patient with stable angina is evaluated for revascularisation. Which finding most strongly indicates need for coronary angiography?",
+   "o": [
+    "Positive exercise stress test with 1 mm ST‑segment depression",
+    "Persistent angina despite optimal medical therapy",
+    "Elevated LDL cholesterol",
+    "Family history of premature coronary disease",
+    "Controlled hypertension"
+   ],
+   "a": 1,
+   "e": "Persistent angina despite optimal medical therapy signals refractory disease and prompts angiography. A positive stress test guides testing but alone does not mandate revascularisation; other options are risk factors, not indications."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define stable angina and state the coronary artery stenosis threshold for symptom production.",
+   "marks": 5,
+   "answer": "Stable angina is predictable chest pain triggered by exertion or stress due to fixed coronary artery narrowing, reflecting myocardial oxygen demand exceeding supply. Critical stenosis for symptom production is >70% arterial occlusion."
+  },
+  {
+   "q": "List three modifiable risk factors for stable angina and one non-modifiable risk factor.",
+   "marks": 5,
+   "answer": "Modifiable risk factors: smoking, hypertension, dyslipidaemia. Non-modifiable risk factor: increasing age."
+  },
+  {
+   "q": "Describe the typical ECG finding during an episode of stable angina.",
+   "marks": 5,
+   "answer": "The ECG is typically normal during stable angina. ST-segment depression or T-wave inversion may appear if ischemia is present, but often the resting ECG is non-diagnostic."
+  },
+  {
+   "q": "Name the first-line drug class for symptom relief in stable angina and its mechanism.",
+   "marks": 5,
+   "answer": "First-line for symptom relief is a beta-blocker or calcium-channel blocker. They reduce myocardial oxygen demand by decreasing heart rate and contractility or causing vasodilation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Stable Angina: Definition, Pathophysiology, Clinical Features, Investigations, Management, and Complications.",
+   "marks": 20,
+   "answer": "**Definition and Epidemiology (4 marks):** Stable angina is predictable chest pain triggered by exertion or stress due to fixed coronary artery stenosis. It reflects an imbalance between myocardial oxygen demand and supply. It is the most common clinical manifestation of chronic ischemic heart disease, typically affecting older adults with risk factor exposure. **Pathophysiology (4 marks):** The culprit lesion is a fixed atherosclerotic plaque, usually >70% luminal occlusion, causing supply-demand mismatch during increased workload. Myocardial ischemia occurs when coronary flow reserve is exhausted. Endothelial dysfunction, smooth muscle proliferation, and thrombus formation on ruptured plaques drive the narrowing. Sympathetic activation and increased contractility precipitate symptoms. **Clinical Features (4 marks):** Chest pain is typically retrosternal, provoked by exertion or emotion, and relieved by rest within minutes. It may radiate to the left arm, neck, or jaw. Nausea or dyspnea can accompany pain. The pain is pressure-like, not pleuritic. Physical examination is usually normal between episodes; no rubs or gallops are heard unless coexistent heart failure exists. **Investigations (4 marks):** Diagnosis is confirmed by history and risk factor assessment. ECG may show ST depression or T-wave inversion during episodes. Exercise tolerance testing evaluates functional capacity. Corononary CT angiography or invasive coronary angiography visualizes stenosis severity. Stress echocardiography assesses wall motion abnormalities. Cardiac biomarkers are normal, excluding infarction. **Management (4 marks):** Lifestyle modification is cornerstone: smoking cessation, diet, and exercise. First-line pharmacotherapy includes beta-blockers or calcium-channel blockers for symptom control. Antiplatelet therapy (aspirin) and statins are mandatory for secondary prevention. If symptoms persist, ranolazine or ivabradine may be added. Revascularization (PCI or CABG) is indicated for significant stenosis, refractory symptoms, or high-risk anatomy. **Complications (2 marks):** Untreated or poorly controlled stable angina can progress to unstable angina or acute myocardial infarction. Chronic ischemia may lead to left ventricular dysfunction, heart failure, or silent ischemia. Increased risk of arrhythmias and sudden cardiac death exists in high-risk patients."
+  }
  ],
  "related": [
-  "Atherosclerosis",
-  "Coronary Artery Disease",
-  "Myocardial Infarction",
-  "Beta‑blocker Pharmacology",
-  "Risk Factor Modification"
+  "Coronary artery disease",
+  "Myocardial infarction",
+  "Heart failure",
+  "Hypertension",
+  "Diabetes mellitus",
+  "Dyslipidemia",
+  "Smoking cessation",
+  "Antiplatelet therapy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,156 +1,524 @@
 {
  "medical": true,
+ "clinicalScope": "Congenital umbilical hernia in infants and acquired umbilical hernia in adults in low-resource settings.",
  "title": "Umbilical Hernia",
  "subject": "Surgery",
- "summary": "Umbilical hernia is a protrusion of intra‑abdominal contents through a defect at the umbilicus. In low‑resource settings it may be congenital or acquired from chronic pressure, and complications include incarceration and strangulation.",
+ "summary": "An umbilical hernia is a bulge of abdominal contents through a weak spot in the belly button. It is common in infants and can occur in adults, especially with increased abdominal pressure.",
  "aka": [
-  "Omphalocele (different)",
-  "Umbilical protrusion"
+  "Navel hernia",
+  "Belly button hernia"
+ ],
+ "glance": [
+  {
+   "a": "Age group",
+   "b": "Most common in infants; acquired in adults."
+  },
+  {
+   "a": "Key sign",
+   "b": "Soft, reducible swelling at the umbilicus."
+  },
+  {
+   "a": "Complication",
+   "b": "Strangulation or incarceration is a surgical emergency."
+  },
+  {
+   "a": "Treatment",
+   "b": "Watchful waiting for children; surgery for adults."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A defect in the fascial layer at the umbilicus allowing peritoneal sac or bowel to bulge. Diagnosis is clinical: a soft, reducible swelling that enlarges with coughing or standing and disappears when supine.",
+   "h": "Definition and classification",
+   "p": "An umbilical hernia is a protrusion of intra-abdominal contents through a defect at the umbilicus. It can be congenital, present at birth, or acquired, developing later in life.",
    "b": [
-    "Soft, round swelling at umbilicus",
-    "Reduces with gentle pressure",
-    "Increases with intra‑abdominal pressure"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is judged by size of defect, reducibility and presence of complications.",
-   "b": [
-    "Stage I: Small (<2 cm), reducible, no symptoms",
-    "Stage II: Moderate (2–4 cm) or intermittent incarceration",
-    "Stage III: Large (>4 cm), non‑reducible, signs of strangulation"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Most umbilical hernias in East Africa are congenital (failure of fascial closure) or acquired from chronic intra‑abdominal pressure.",
-   "b": [
-    "Congenital fascial defect (infancy)",
-    "Pregnancy‑related pressure in women",
-    "Ascites from liver disease, TB peritonitis, nephrotic syndrome",
-    "Chronic cough (TB, COPD)",
-    "Heavy lifting, malnutrition, repeated herbal poultices"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients notice a painless bulge at the umbilicus that may become tender if incarcerated. In children it is often asymptomatic; adults may report discomfort, nausea or vomiting if bowel is trapped.",
-   "b": [
-    "Visible/ palpable mass",
-    "Reducible in early disease",
-    "Pain, vomiting if incarcerated",
-    "Skin changes if chronic tension"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Imaging is limited; rely on bedside assessment and selective ultrasound.",
+    "Congenital umbilical hernia results from incomplete closure of the umbilical ring during fetal development.",
+    "Acquired umbilical hernia develops from increased intra-abdominal pressure in adults, often due to obesity, pregnancy, or chronic cough.",
+    "Small congenital hernias (<2 cm) are often self-correcting by age 2 to 3 years.",
+    "Large or symptomatic hernias in adults usually require surgical repair.",
+    "A 'Littre's hernia' is a Meckel's diverticulum present within the hernia sac.",
+    "Complications include incarceration (cannot be reduced) and strangulation (blood supply is cut off)."
+   ],
    "t": [
     {
-     "a": "Focused abdominal ultrasound",
-     "b": "Confirms sac contents and checks for bowel wall thickening; a non‑vascular, thickened loop suggests strangulation"
+     "a": "Physical exam",
+     "b": "Soft, round swelling at the umbilicus that reduces with gentle pressure."
     },
     {
-     "a": "Plain abdominal X‑ray (if available)",
-     "b": "Looks for air‑fluid levels indicating obstruction when incarceration suspected"
-    },
-    {
-     "a": "Clinical assessment of reducibility",
-     "b": "Answers whether the hernia is currently incarcerated; inability to reduce = urgent surgery"
+     "a": "Red flag",
+     "b": "Pain, redness, or inability to reduce the hernia suggests strangulation."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from loss of blood supply or obstruction.",
+   "h": "Epidemiology",
+   "p": "Congenital umbilical hernias are very common in infants, affecting up to 30% of all infants. Acquired hernias are more prevalent in adults, particularly in low-resource settings where malnutrition and obesity are common.",
    "b": [
-    "Irreducible mass",
-    "Severe localized pain",
-    "Vomiting, obstipation",
-    "Skin ulceration or cellulitis",
-    "Signs of sepsis"
+    "Congenital umbilical hernias are the most common abdominal wall defect in newborns.",
+    "They are more frequent in premature infants and those of African descent.",
+    "Acquired hernias are more common in adults, especially women during pregnancy.",
+    "In low-resource settings, malnutrition and chronic cough contribute to acquired hernias.",
+    "The prevalence of umbilical hernias in East Africa is higher than in high-income countries.",
+    "Incarceration is more likely in adults than in children due to larger defects."
+   ],
+   "t": [
+    {
+     "a": "Risk factor",
+     "b": "Family history increases the risk of congenital umbilical hernia."
+    },
+    {
+     "a": "Demographic",
+     "b": "Higher incidence is seen in populations with higher rates of malnutrition."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat underlying pressure, then repair. In children <2 years many close spontaneously; surgery is indicated for large, symptomatic or complicated hernias.",
+   "h": "Surgical anatomy",
+   "p": "The umbilicus is formed from the fused median umbilical ligament and the two medial umbilical ligaments. The hernia sac protrudes through the umbilical ring, which is normally a small defect.",
    "b": [
-    "Conservative: weight control, treat ascites (diuretics, paracentesis), manage chronic cough (TB therapy, bronchodilators)",
-    "Surgical: open primary fascial closure with non‑absorbable sutures; mesh reserved for large defects (>4 cm) when resources allow",
-    "Antibiotic prophylaxis (cefazolin) before incision to prevent wound infection; avoid prolonged antibiotics"
+    "The umbilicus is a scar formed from the fused median umbilical ligament.",
+    "The hernia sac contains peritoneum and may include omentum or other abdominal organs.",
+    "The blood supply to the hernia sac comes from the superior and inferior epigastric arteries.",
+    "The umbilical ring is a potential site for herniation, normally a small aperture.",
+    "In congenital hernias, the defect is larger and may contain vitellointestinal remnants.",
+    "In acquired hernias, the ring is stretched or weakened by chronic pressure."
+   ],
+   "t": [
+    {
+     "a": "Landmark",
+     "b": "The umbilicus is the site of the hernia defect."
+    },
+    {
+     "a": "Contents",
+     "b": "The hernia sac contains peritoneum and may contain omentum or bowel."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Post‑operative wound care and monitoring for recurrence. Preventive measures focus on reducing intra‑abdominal pressure.",
+   "h": "Aetiology and risk factors",
+   "p": "Congenital umbilical hernias are caused by incomplete closure of the umbilical ring during fetal development. Acquired hernias result from increased intra-abdominal pressure and weakening of the abdominal wall.",
    "b": [
-    "Inspect incision at 1 week and 4 weeks",
-    "Educate on avoiding heavy lifting for 6 weeks",
-    "Treat underlying liver disease, TB, constipation"
+    "Congenital hernias are caused by incomplete closure of the umbilical ring during fetal life.",
+    "Acquired hernias are caused by increased intra-abdominal pressure from chronic cough, obesity, or pregnancy.",
+    "Premature infants have a higher risk of developing congenital umbilical hernias.",
+    "Family history is a significant risk factor for congenital umbilical hernias.",
+    "In low-resource settings, malnutrition can contribute to acquired umbilical hernias.",
+    "Conditions like ascites or chronic constipation can also lead to acquired hernias."
+   ],
+   "t": [
+    {
+     "a": "Risk factor",
+     "b": "Chronic cough or straining increases the risk of acquired hernias."
+    },
+    {
+     "a": "Congenital cause",
+     "b": "Incomplete closure of the umbilical ring is the primary cause."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguish from other umbilical lesions.",
+   "h": "Pathogenesis: how it develops",
+   "p": "A defect at the umbilicus allows abdominal contents to protrude under raised pressure. The bulge may enlarge and become painful if contents are trapped.",
    "b": [
-    "Omphalocele – covered by peritoneum and skin, presents at birth with other anomalies",
-    "Umbilical granuloma – small red moist nodule, no protruding sac",
-    "Littre’s hernia – contains Meckel’s diverticulum, rare"
+    "Congenital failure of umbilical ring closure leaves a fascial defect at the umbilicus.",
+    "Chronic raised intra-abdominal pressure, such as ascites or obesity, widens the defect.",
+    "Omentum or small bowel passes through the defect and forms a subcutaneous swelling.",
+    "Swelling increases on coughing, crying, or straining and decreases when lying flat.",
+    "If the neck tightens, contents become incarcerated and cannot be reduced.",
+    "Strangulation cuts blood supply, causing bowel ischemia, perforation, and peritonitis."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Clinical signs may be subtle; imaging may miss early strangulation.",
+   "h": "Pathology and organ changes",
+   "p": "The hernia sac contains peritoneum and usually omentum or small bowel. The defect is in the linea alba at the umbilicus.",
    "b": [
-    "A reducible hernia can still have compromised bowel if edema present – assess pain and skin colour",
-    "Ultrasound may show fluid but not vascular compromise; clinical judgment overrides"
+    "Gross: skin-covered sac at the umbilicus containing omentum or loops of small bowel.",
+    "Microscopy: compressed peritoneum, stretched fibrous tissue, and possible bowel wall congestion.",
+    "Organs affected: abdominal wall, peritoneum, omentum, and small intestine.",
+    "Incarceration causes bowel wall edema and venous congestion at the hernia neck.",
+    "Strangulation leads to transmural ischemia, gangrene, and possible perforation.",
+    "Repeated inflammation may cause adhesions between sac contents and the sac wall."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most umbilical hernias are painless and reducible. Pain, tenderness, or a firm irreducible lump suggests complications.",
+   "b": [
+    "Soft round or oval swelling at the umbilicus that reduces with gentle pressure.",
+    "Swelling becomes larger on coughing, crying, straining, or standing.",
+    "Adult acquired hernias may be associated with ascites, obesity, or pregnancy.",
+    "Incarceration presents as a tender, irreducible lump with overlying skin redness.",
+    "Strangulation causes severe pain, vomiting, constipation, and signs of peritonitis.",
+    "Children often have asymptomatic congenital hernias that close spontaneously by age four."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about onset, reducibility, pain, vomiting, constipation, and risk factors for raised abdominal pressure. Inspect and palpate the umbilicus in lying and standing positions.",
+   "b": [
+    "Note age at onset, congenital versus acquired presentation, and previous incarceration.",
+    "Ask about cough, constipation, ascites, pregnancy, obesity, and heavy lifting.",
+    "Inspect for a midline umbilical bulge that increases with raised intra-abdominal pressure.",
+    "Palpate the defect edges, assess reducibility, tenderness, and skin changes.",
+    "A cough impulse felt through the swelling confirms a hernia.",
+    "Check for peritonism, distension, absent bowel sounds, and signs of strangulation."
+   ],
+   "t": [
+    {
+     "a": "Bedside reduction attempt",
+     "b": "Confirms reducibility; failure suggests incarceration or strangulation."
+    },
+    {
+     "a": "Ultrasound",
+     "b": "Shows sac contents and bowel perfusion when examination is unclear."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and clinical assessment confirm the diagnosis and rule out complications in low-resource settings.",
+   "b": [
+    "Clinical exam: a soft, round swelling at the umbilicus that reduces on gentle pressure and increases with coughing or straining.",
+    "Ultrasound: first-line imaging; confirms hernia contents and rules out strangulation or associated ascites.",
+    "Plain X-ray: only if obstruction or perforation is suspected; may show bowel loops within the hernia sac.",
+    "Blood tests: raised WBC or CRP suggest incarceration or strangulation; baseline for surgical fitness.",
+    "Trial of reduction: if the hernia reduces spontaneously, it is reducible and generally safe to observe."
+   ],
+   "t": [
+    {
+     "a": "Ultrasound",
+     "b": "Answers: \"Is there a defect and what contents are present?\" Result: Sac-like structure with bowel or omentum, no blood flow on Doppler if viable."
+    },
+    {
+     "a": "Blood counts",
+     "b": "Answers: \"Is there inflammation or infection?\" Result: Leukocytosis or elevated CRP indicates complications."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Other abdominal wall swellings must be excluded clinically; hernias have a reducible component and cough impulse.",
+   "b": [
+    "Laparocoele: swelling at a previous surgical scar, often non-reducible, no cough impulse.",
+    "Lipoma: soft, fluctuant mass deep to the skin, separate from the umbilicus, transilluminates.",
+    "Gastrointestinal tumour: deep abdominal mass, not reducible, associated with change in bowel habits or weight loss.",
+    "Epidermal cyst: firm, mobile nodule with central punctum, usually painful if infected.",
+    "Umbilical granuloma: small, moist, pinkish tissue in neonates, does not reduce."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Classification depends on size, reducibility, and presence of symptoms or complications.",
+   "b": [
+    "Stage I: Small (<2 cm), reducible, asymptomatic; observe or truss if bothersome.",
+    "Stage II: Moderate (2–4 cm) or intermittently reducible; risk of incarceration increases, consider surgical referral.",
+    "Stage III: Large (>4 cm), irreducible, or symptomatic; high risk of strangulation, urgent surgical evaluation needed.",
+    "Incarcerated: Reducible with difficulty; bowel or omentum trapped, risk of compromised blood supply.",
+    "Strangulated: Irreducible with signs of bowel obstruction or peritonitis; surgical emergency."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Expectant management for small, reducible hernias; surgery indicated for symptomatic, large, or complicated cases.",
+   "b": [
+    "Expectant management: reassurance, truss for comfort, review if symptoms develop or hernia enlarges.",
+    "Elective herniorrhaphy: tension-free repair with mesh where available; day-case or short-stay in low-resource settings.",
+    "Emergency surgery: required for strangulation or obstruction; resection of necrotic bowel if present, exteriorisation if needed.",
+    "Post-operative care: early mobilisation, wound care, watch for wound infection or recurrence.",
+    "Congenital umbilical hernia in infants: often closes spontaneously by age 2–3 years; refer if persists beyond 4–5 years or is large.",
+    "Referral trigger: irreducible, painful, or signs of strangulation; any hernia in an infant >1 year or adult >2 cm."
+   ]
+  },
+  {
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "An umbilical hernia is a protrusion of abdominal contents through a defect at the umbilicus. Surgery is offered when the hernia is painful, enlarging, incarcerated or strangulated, or when strangulation is suspected.",
+   "b": [
+    "Indications: incarceration, strangulation, pain, enlargement, skin thinning, or failure to reduce in adults.",
+    "Elective repair: hernia sac excised or reduced, fascial defect closed with non-absorbable suture, mesh used for large defects if available.",
+    "Emergency operation for strangulation: release constricting ring, inspect bowel, resect non-viable bowel, then repair if contamination allows.",
+    "Structures at risk: bowel, omentum, inferior epigastric vessels, and skin over a thin hernia sac.",
+    "Aftercare: early mobilisation, wound care, avoid heavy lifting and straining, review for recurrence or wound infection."
+   ],
+   "t": [
+    {
+     "a": "Physical examination",
+     "b": "Confirms reducible swelling at umbilicus that increases with coughing or straining."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support anaesthesia and pain control around hernia repair; no drug treats the hernia defect itself.",
+   "b": [
+    "Lidocaine: local anaesthetic blocking sodium channels; amide metabolised in the liver; causes metallic taste, tinnitus, seizures at high levels; avoid in severe heart block; monitor consciousness and heart rhythm.",
+    "Paracetamol: reduces prostaglandin synthesis centrally; absorbed orally, metabolised in the liver, excreted by kidneys; rare rash or liver injury; avoid in severe liver disease; monitor liver function with prolonged use.",
+    "Ibuprofen: inhibits cyclo-oxygenase, reducing prostaglandins; absorbed orally, metabolised in the liver, excreted by kidneys; causes dyspepsia, bleeding, kidney injury; avoid in active ulcer, severe kidney disease, late pregnancy; monitor renal function and bleeding.",
+    "Spinal bupivacaine: blocks nerve conduction in the subarachnoid space; amide anaesthetic metabolised in the liver; causes hypotension, bradycardia, rare cardiac toxicity; avoid in severe hypovolaemia or infection at the site; monitor blood pressure and heart rate."
+   ],
+   "t": [
+    {
+     "a": "Local anaesthetic infiltration",
+     "b": "Numbs the incision and reduces immediate postoperative pain."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Most umbilical hernias are harmless, but trapped bowel can become gangrenous and life-threatening.",
+   "b": [
+    "Incarceration: hernia contents cannot be reduced and may cause pain, nausea, vomiting, or obstruction.",
+    "Strangulation: blood supply to trapped bowel is cut off, causing severe pain, tenderness, redness, fever, and possible perforation.",
+    "Red flags: irreducible painful swelling, skin redness or ulceration, fever, vomiting, absent bowel sounds, or peritonism.",
+    "Recurrence: hernia returns after repair, more likely with infection, obesity, chronic cough, ascites, or technical failure.",
+    "Wound complications: infection, seroma, haematoma, or chronic pain at the repair site."
+   ],
+   "t": [
+    {
+     "a": "Strangulation signs",
+     "b": "Indicate ischaemic bowel and require urgent surgical assessment and operation."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, extremes of age, organ disease and HIV change risk and timing of repair.",
+   "b": [
+    "Pregnancy: repair is usually deferred until after delivery unless strangulation occurs, because of fetal and surgical risk.",
+    "Breastfeeding: compatible with surgery when maternal condition allows; avoid medicines that sedate the infant.",
+    "Newborns and children: congenital umbilical hernias often close spontaneously by age four to five years; operate if painful, enlarging, incarcerated, or still present after age four to five years.",
+    "Older people: higher risk of incarceration, strangulation, wound complications, and recurrence due to weaker tissues and comorbidity.",
+    "Kidney disease: increased bleeding and infection risk; avoid nephrotoxic analgesics and adjust renally cleared drugs.",
+    "Liver disease: ascites raises recurrence risk; coagulopathy and low albumin increase bleeding and poor wound healing.",
+    "HIV: operate when clinically stable; optimise nutrition and antiretroviral therapy and monitor closely for wound infection."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain with a non‑reducible umbilical mass",
-  "Vomiting, inability to pass stool or flatus",
-  "Fever, tachycardia, or signs of sepsis"
+  "Pain, tenderness or vomiting in a reducible hernia suggesting strangulation",
+  "Firm irreducible swelling at the umbilicus with signs of peritonitis",
+  "Hernia that cannot be reduced manually"
  ],
  "faq": [
   {
-   "q": "Do all umbilical hernias need surgery?",
-   "a": "No; infants under 2 years often close spontaneously, but surgery is required for large, symptomatic, or complicated hernias."
+   "q": "Can an umbilical hernia become dangerous?",
+   "a": "Yes, it can become incarcerated or strangulated, cutting off blood supply to bowel, requiring emergency surgery."
   },
   {
-   "q": "Can an umbilical hernia become cancerous?",
-   "a": "No, but chronic irritation can lead to skin ulceration or infection."
+   "q": "Is surgery always needed for an umbilical hernia?",
+   "a": "No, many small congenital hernias close spontaneously by age 2–3 years; surgery is reserved for large, persistent or symptomatic hernias."
   },
   {
-   "q": "Why is mesh sometimes avoided?",
-   "a": "In low‑resource settings mesh may be unavailable, expensive, or increase infection risk in contaminated fields."
+   "q": "What increases the risk of an umbilical hernia in adults?",
+   "a": "Conditions that raise intra‑abdominal pressure such as ascites, chronic cough, obesity or multiple pregnancies."
   }
  ],
  "exam": [
-  "A 3‑month‑old infant presents with a 1 cm umbilical swelling that reduces easily – what is the next step? — Observe and reassure; most close by 2 years, schedule follow‑up.",
-  "An adult with ascites from hepatitis B develops a 5 cm umbilical bulge that is non‑reducible and painful – what is the immediate management? — Treat as incarcerated hernia; arrange urgent surgical repair after stabilising ascites.",
-  "During examination you note a soft, reducible umbilical mass but the patient reports intermittent vomiting – what does this suggest? — Possible intermittent incarceration; plan elective repair and investigate for obstruction.",
-  "What distinguishes an umbilical hernia from an omphalo‑celiac defect on physical exam? — Omphalocele is covered by a membrane and associated with other anomalies; umbilical hernia has a fascial defect with skin intact.",
-  "Why is cefazolin preferred for prophylaxis before umbilical hernia repair in a low‑resource hospital? — It covers common skin flora, is inexpensive, and has low resistance rates.",
-  "A patient with sickle cell disease presents with an umbilical hernia; what extra precaution is needed? — Ensure adequate hydration and avoid hypoxia to prevent vaso‑occlusive crisis peri‑operatively.",
-  "If ultrasound is unavailable, how can you assess for strangulation? — Rely on clinical signs: irreducibility, severe pain, skin discoloration, systemic toxicity.",
-  "What postoperative advice reduces recurrence risk? — Advise weight control, treat chronic cough, avoid heavy lifting for at least 6 weeks, and ensure wound hygiene."
+  "What is the typical presentation of an umbilical hernia in a newborn? — A soft, reducible swelling at the umbilicus that may increase with crying or straining.",
+  "How does an acquired umbilical hernia differ from a congenital one in adults? — Acquired hernias result from raised abdominal pressure (e.g., ascites) rather than a developmental defect.",
+  "What clinical features suggest strangulation of an umbilical hernia? — Pain, tenderness, erythema, vomiting and an irreducible, tender swelling.",
+  "Why is observation preferred for small congenital umbilical hernias in infants? — Most close spontaneously by age 2–3 years, avoiding unnecessary surgery.",
+  "What is the significance of a palpable thrill or bowel sounds over the swelling? — It indicates bowel content within the hernia sac and the need for reduction attempts.",
+  "How would you examine a patient to confirm the hernia is reducible? — Gently push the swelling back into the abdomen; if it reduces, it is classified as reducible.",
+  "What reassurance can be given to a parent about a newborn’s umbilical hernia? — It is usually harmless and often closes on its own; keep the area clean.",
+  "In a patient with ascites, how does an umbilical hernia relate to the underlying condition? — The hernia may develop as a result of increased intra‑abdominal pressure from the ascites.",
+  "What are the danger signs that would prompt immediate surgical referral? — Incarceration, strangulation, or failure of the hernia to reduce.",
+  "Describe the anatomical boundaries of an umbilical hernia defect. — A defect in the umbilical ring through which abdominal contents protrude, often palpable as a soft swelling.",
+  "What postoperative advice is essential after umbilical hernia repair? — Keep the wound dry, monitor for infection, and avoid heavy lifting for 4–6 weeks."
+ ],
+ "mcqs": [
+  {
+   "q": "A 2-year-old child presents with a reducible umbilical swelling. What is the most likely diagnosis?",
+   "o": [
+    "Incisional hernia",
+    "Inguinal hernia",
+    "Umbilical hernia",
+    "Epigastric hernia",
+    "Diaphragmatic hernia"
+   ],
+   "a": 2,
+   "e": "Umbilical hernias are common in children and present as a reducible swelling at the umbilicus. Incisional hernias occur at surgical sites. Inguinal hernias are located in the groin."
+  },
+  {
+   "q": "Which finding on examination suggests an umbilical hernia is at risk of strangulation?",
+   "o": [
+    "The swelling is soft and reducible",
+    "The swelling becomes firm and tender",
+    "The swelling transilluminates",
+    "The swelling is painless and reducible",
+    "The swelling is located in the groin"
+   ],
+   "a": 1,
+   "e": "A firm, tender swelling suggests incarceration or strangulation. A soft, reducible hernia is typically not strangulated. Transillumination is seen in hydroceles. Groin swellings are typically inguinal hernias."
+  },
+  {
+   "q": "In a patient with an umbilical hernia and ascites, which investigation best determines the cause of the ascites?",
+   "o": [
+    "Plain abdominal X-ray",
+    "Ultrasound abdomen",
+    "CT scan of the abdomen",
+    "Diagnostic abdominal paracentesis",
+    "Liver function tests"
+   ],
+   "a": 3,
+   "e": "Paracentesis analyzes fluid to determine the cause of ascites (e.g., transudate vs. exudate, infection). Imaging identifies the source but fluid analysis is diagnostic. X-ray and LFTs are non-specific for ascites etiology."
+  },
+  {
+   "q": "A 35-year-old woman with an umbilical hernia reports nausea and vomiting. What complication should be suspected?",
+   "o": [
+    "Obstruction",
+    "Strangulation",
+    "Erosion",
+    "Fistula",
+    "Malignant transformation"
+   ],
+   "a": 1,
+   "e": "Nausea and vomiting with an umbilical hernia suggest bowel obstruction due to incarceration. Strangulation is a surgical emergency involving compromised blood supply, often presenting with severe pain and peritoneal signs."
+  },
+  {
+   "q": "Which clinical sign differentiates an umbilical hernia from an epigastric hernia?",
+   "o": [
+    "Location at the umbilicus",
+    "Reducibility with pressure",
+    "Presence of a palpable mass",
+    "Association with ascites",
+    "Pain on palpation"
+   ],
+   "a": 0,
+   "e": "An umbilical hernia is located at the umbilicus. An epigastric hernia is located in the epigastrium, just below the sternum. Both may be reducible, but location is the key distinguishing feature."
+  },
+  {
+   "q": "In a low-resource setting, an umbilical hernia is found in an infant. Which associated feature is most characteristic of congenital hypothyroidism (cretinism)?",
+   "o": [
+    "Umbilical hernia",
+    "Large tongue",
+    "Prolonged jaundice",
+    "Growth failure",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Cretinism features include umbilical hernia, large tongue (macroglossia), prolonged jaundice, and growth failure. All listed options are characteristic features of congenital hypothyroidism."
+  },
+  {
+   "q": "A 28-year-old woman presents with a reducible umbilical swelling. What is the most appropriate initial management?",
+   "o": [
+    "Immediate surgical repair",
+    "Observation with truss support",
+    "Tight abdominal binding",
+    "Exploratory laparotomy",
+    "Referral for elective herniorrhaphy"
+   ],
+   "a": 4,
+   "e": "Elective herniorrhaphy is indicated for symptomatic or enlarging umbilical hernias. Observation is acceptable for small, asymptomatic congenital hernias in children, but adult hernias generally require surgical repair due to risk of complications. A truss does not cure the defect."
+  },
+  {
+   "q": "A 5-year-old child presents with a large, non-reducible umbilical swelling. What is the most likely complication?",
+   "o": [
+    "Obstruction only",
+    "Strangulation only",
+    "Obstruction or strangulation",
+    "Malignant transformation",
+    "Bowel perforation"
+   ],
+   "a": 2,
+   "e": "Both obstruction and strangulation are recognized complications of non-reducible umbilical hernias. Strangulation is a surgical emergency. The risk increases with size and duration of symptoms."
+  },
+  {
+   "q": "A pregnant woman with severe anemia presents with a newly developed umbilical swelling. What is the most likely underlying mechanism?",
+   "o": [
+    "Congenital defect",
+    "Increased intra-abdominal pressure",
+    "Inguinal canal weakness",
+    "Previous surgery scar",
+    "Lymphatic obstruction"
+   ],
+   "a": 1,
+   "e": "The swelling is acquired due to raised intra-abdominal pressure from ascites or pregnancy. In low-resource settings, chronic malnutrition and ascites are common contributing factors."
+  },
+  {
+   "q": "A 35-year-old man with cirrhosis presents with an umbilical hernia. What is the most important perioperative consideration?",
+   "o": [
+    "Prophylactic antibiotics",
+    "Correction of coagulopathy",
+    "Elective repair regardless of symptoms",
+    "Avoidance of general anesthesia",
+    "Suture repair only"
+   ],
+   "a": 1,
+   "e": "Correction of coagulopathy is essential before elective surgery in cirrhotic patients to reduce bleeding risk. Umbilical hernias in cirrhosis are often large and may require complex repair."
+  },
+  {
+   "q": "A 2-month-old infant presents with a reducible umbilical hernia. What advice should be given to the mother?",
+   "o": [
+    "Apply abdominal binder continuously",
+    "Tape a coin over the hernia",
+    "Perform daily massage to reduce it",
+    "Expect spontaneous closure by age 1-2 years",
+    "Immediate surgical referral"
+   ],
+   "a": 3,
+   "e": "Most congenital umbilical hernias in infants close spontaneously by 1-2 years of age. No treatment is needed unless the hernia is large, non-reducible, or presents after age 4-5 years."
+  },
+  {
+   "q": "A patient presents with an umbilical hernia and signs of peritonitis. What is the most appropriate immediate action?",
+   "o": [
+    "Administer analgesics and observe",
+    "Reduce the hernia and admit",
+    "Emergency surgical exploration",
+    "Order CT scan",
+    "Prescribe laxatives"
+   ],
+   "a": 2,
+   "e": "Signs of peritonitis suggest strangulation or perforation, which is a surgical emergency. The hernia should not be reduced if strangulation is suspected, and the patient requires immediate laparotomy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four clinical features of an umbilical hernia in a child.",
+   "marks": 5,
+   "answer": "A soft, round swelling at the umbilicus that reduces on gentle pressure and increases with intra-abdominal pressure. It may be congenital or acquired from chronic raised abdominal pressure. Complications include incarceration and strangulation. In low-resource settings, chronic ascites or persistent cough are common contributing factors."
+  },
+  {
+   "q": "Describe the mechanism of umbilical hernia formation in an adult with ascites.",
+   "marks": 5,
+   "answer": "Increased intra-abdominal pressure from ascites forces abdominal contents through a congenital or acquired defect at the umbilicus. The defect may widen over time due to repeated pressure, leading to a visible swelling that reduces when the patient lies down."
+  },
+  {
+   "q": "What are the indications for surgical repair of an umbilical hernia in a low-resource setting?",
+   "marks": 5,
+   "answer": "Surgical repair is indicated for symptomatic hernias, those at risk of incarceration or strangulation, or hernias causing obstruction. In asymptomatic small hernias, observation is acceptable, but patients must be counselled on signs of complications and referred urgently if they develop."
+  },
+  {
+   "q": "Outline the immediate management of a strangulated umbilical hernia presenting in a district hospital.",
+   "marks": 5,
+   "answer": "Immediate resuscitation with IV fluids and broad-spectrum antibiotics covering gut flora. Urgent surgical exploration is required to assess bowel viability. If viable, reduce the hernia and close the defect; if necrotic, resect the bowel and perform an anastomosis or exteriorisation as needed."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Umbilical Hernia: Causes, Pathophysiology, Clinical Features, Investigations, Management and Complications.",
+   "marks": 20,
+   "answer": "Definition and Epidemiology (6 marks) An umbilical hernia is a protrusion of intra-abdominal contents through a defect at the umbilicus. In low-resource settings it may be congenital or acquired from chronic pressure (ascites, chronic cough, constipation). It is common in infants and adults. Etiology and Pathophysiology (6 marks) Congenital defects result from failure of the umbilical ring to close after birth. Acquired hernias develop when repeated raised intra-abdominal pressure overwhelms the abdominal wall. In adults, ascites is the most common cause; in children, persistent crying or coughing may contribute. Clinical Features (4 marks) A soft, round, non-tender swelling at the umbilicus. It reduces on gentle pressure and increases with Valsalva or standing. The overlying skin is usually normal unless complications exist. Associated features may include a distended abdomen if due to ascites. Investigations (2 marks) Clinical diagnosis is usually sufficient. Imaging (ultrasound or X-ray) is reserved for doubtful cases, suspected strangulation, or to evaluate underlying ascites. Blood tests may show leucocytosis if strangulation is present. Management (4 marks) Asymptomatic small hernias (Stage I) may be observed. Surgical repair is indicated for symptomatic hernias, those >2 cm, or those at risk of complications. In low-resource settings, repair may be delayed if the patient is fit for anaesthesia. Elective hernioplasty or herniorrhaphy is performed under local or general anaesthesia. Complications (2 marks) The main complications are incarceration and strangulation, presenting with pain, nausea, vomiting, and a non-reducible, tender swelling. Strangulation can lead to bowel ischaemia and perforation if not treated urgently."
+  }
  ],
  "related": [
   "Inguinal hernia",
   "Incisional hernia",
-  "Omphalocele",
-  "Abdominal wall infection",
-  "Ascites management",
-  "Tuberculous peritonitis"
+  "Bowel obstruction",
+  "Ascites",
+  "Peritonitis",
+  "Strangulated hernia",
+  "Meckel's diverticulum",
+  "Congenital hypothyroidism"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-06",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

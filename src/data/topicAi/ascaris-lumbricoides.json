@@ -1,128 +1,407 @@
 {
  "medical": true,
+ "clinicalScope": "Ascaris lumbricoides infection in children and adults in low‑resource East African settings",
+ "title": "Ascariasis Overview",
  "subject": "Microbiology & immunology",
- "summary": "Ascaris lumbricoides is a large intestinal roundworm that spreads via contaminated food or soil. It can cause intestinal blockage, lung migration, and anemia. Diagnosis relies on stool eggs and clinical clues, and treatment is with albendazole or mebendazole.",
+ "summary": "Ascaris lumbricoides is a large intestinal roundworm transmitted by ingesting embryonated eggs. It causes intestinal obstruction, pulmonary migration symptoms, and eosinophilia. The parasite is diagnosed by stool microscopy and managed with benzimidazole therapy.",
  "aka": [
-  "Roundworm",
-  "Ascariasis"
+  "Large roundworm",
+  "Human ascarid"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Large intestinal nematode, 15‑35 cm adult"
+  },
+  {
+   "a": "Spread",
+   "b": "Ingestion of embryonated eggs from contaminated soil or food"
+  },
+  {
+   "a": "Key test",
+   "b": "Stool microscopy showing characteristic oval eggs with thick shell"
+  },
+  {
+   "a": "First‑line",
+   "b": "Albendazole single dose, high cure rate"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "A soil‑transmitted helminth, Ascaris lumbricoides is the largest human roundworm, often found in tropical and subtropical regions. It thrives in warm, moist soils contaminated with human feces.",
+   "h": "Classification and overview",
+   "p": "Ascaris lumbricoides belongs to the phylum Nematoda, class Secernentea, and is the most prevalent human helminth worldwide, especially in tropical low‑resource regions.",
    "b": [
-    "Largest human intestinal nematode",
-    "Common in low‑resource settings"
+    "Soil‑transmitted helminth causing chronic intestinal infection in children and adults",
+    "Life cycle requires embryonation in warm, moist soil before becoming infective",
+    "High prevalence where sanitation is poor and raw vegetables are consumed unwashed",
+    "Adults reside in the jejunum and ileum, producing up to 200 000 eggs per day",
+    "Clinical spectrum ranges from asymptomatic carriage to bowel obstruction and Löffler’s syndrome"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The adult worm is up to 35 cm long, with a thick cuticle and a prominent buccal capsule. Eggs are oval, 50–70 µm, and contain a larval stage that can survive in soil for years.",
+   "h": "Morphology and structure",
+   "p": "Adult worms are cylindrical, tapered at both ends, and covered by a multilayered cuticle; eggs are distinctive and aid diagnosis.",
    "b": [
-    "Eggs 50–70 µm, thick shell",
-    "Larvae develop in soil"
-   ],
-   "t": [
-    {
-     "a": "Microscopy",
-     "b": "Identify oval eggs with bipolar plugs; confirms infection"
-    }
+    "Adult male 15‑30 cm, female up to 35 cm, creamy‑white, with a prominent esophagus",
+    "Female uterus contains thousands of eggs; each egg 50‑70 µm long, 30‑35 µm wide, thick mammillated shell",
+    "Eggs are embryonated after 2‑3 weeks in soil, containing a developing larva",
+    "Cuticle consists of collagen fibers providing resistance to host digestive enzymes",
+    "Mouth has three lips and a muscular pharynx for ingesting intestinal contents"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Infection occurs when eggs are ingested from contaminated food, water, or soil. Eggs hatch in the intestine, larvae penetrate the gut wall, migrate to the lungs, ascend the trachea, and are swallowed back to the gut to mature.",
+   "h": "Virulence factors",
+   "p": "Pathogenicity derives from mechanical obstruction, tissue migration, and host immune responses to larval antigens.",
    "b": [
-    "Ingestion of eggs",
-    "Lung migration (Löffler’s syndrome)"
+    "Larval migration through pulmonary capillaries triggers eosinophilic pneumonitis (Löffler’s syndrome)",
+    "Adult worms cause mechanical blockage, leading to colicky pain, vomiting, and possible perforation",
+    "Secreted proteases facilitate tissue penetration during lung phase",
+    "Surface antigens provoke IgE‑mediated hypersensitivity, causing wheeze and cough",
+    "Chronic blood loss from mucosal abrasion can produce iron‑deficiency anemia"
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "Infection spreads via fecal‑oral route; eggs survive in warm, humid environments and are highly resistant to desiccation.",
+   "b": [
+    "Eggs deposited in feces become infective after 2‑3 weeks in soil with adequate moisture and temperature 25‑30 °C",
+    "Children playing barefoot in contaminated soil are at highest risk of ingesting eggs",
+    "Prevalence exceeds 30 % in many East African rural districts lacking latrines",
+    "Mass deworming campaigns with albendazole reduce community worm burden and transmission",
+    "Improved sanitation, hand‑washing, and washing vegetables break the transmission cycle"
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "Ascaris lumbricoides eggs are ingested and hatch in the small intestine; larvae penetrate the intestinal wall, migrate through the portal circulation to the lungs, ascend the bronchial tree, and are swallowed back to the gut, eliciting eosinophilia and tissue inflammation.",
+   "b": [
+    "Egg ingestion initiates infection via fecally contaminated food or water",
+    "Larval penetration of intestinal mucosa triggers local inflammation and eosinophilia",
+    "Lung migration causes transient pulmonary infiltrates and Löffler’s syndrome",
+    "Alveolar inflammation produces cough, wheeze, and blood-tinged sputum",
+    "Larvae ascend bronchial tree and are re‑swallowed to re‑establish intestinal infection",
+    "Adult worms in the gut compete for nutrients, causing protein‑deficiency anemia"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Symptoms depend on worm burden and migration phase; heavy infections present with abdominal discomfort, obstructive symptoms, and nutritional deficits, while light infections may be asymptomatic or cause mild respiratory irritation.",
+   "b": [
+    "Abdominal pain or distension from worm burden or partial obstruction",
+    "Nausea, vomiting, or loss of appetite due to gut irritation",
+    "Cough, wheeze, or dyspnea during pulmonary migration phase",
+    "Eosinophilia on differential count suggests tissue invasion",
+    "Visible worms in stool or vomit indicate heavy infestation",
+    "Growth retardation in children from chronic nutrient competition"
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Definitive diagnosis rests on demonstrating Ascaris eggs in stool; eosinophilia and imaging support the clinical picture but are not diagnostic on their own.",
+   "b": [
+    "Stool microscopy for ova and parasites is the gold standard test",
+    "Ascaris eggs are oval, thick‑shell, 50–70 µm, and often contain a developing larva",
+    "Kato‑Katz thick smear quantifies egg count per gram of stool",
+    "Eosinophilia >5% or absolute eosinophil count >500/µL supports diagnosis",
+    "Chest X‑ray may show migratory infiltrates during lung phase",
+    "Serology is rarely needed and not available in most low‑resource settings"
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Single‑dose albendazole or mebendazole clears intestinal worms; albendazole is preferred for its broader spectrum and better tissue penetration, but mebendazole remains effective and cheaper in resource‑limited settings.",
+   "b": [
+    "Both drugs act by inhibiting microtubule polymerization in the worm",
+    "Re‑treatment is not routinely required unless reinfection is suspected",
+    "Adjunctive corticosteroids may be used for severe Löffler’s syndrome",
+    "Practice strict hand‑washing and sanitation to prevent reinfection"
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Ascaris lumbricoides is the largest human intestinal nematode. It has no human-to-human drug resistance; reinfection comes from ingesting eggs in contaminated soil.",
+   "b": [
+    "No confirmed anthelmintic resistance in Ascaris from standard mass drug administration programmes.",
+    "Repeated albendazole or mebendazole use may reduce cure rates in some settings but is not true resistance.",
+    "Eggs survive for years in moist soil because of a thick protective shell.",
+    "Reinfection is common where sanitation and handwashing remain poor.",
+    "Treat all household members together to reduce re-exposure and continued transmission.",
+    "Check stool after treatment only if symptoms persist or reinfection is suspected."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Ascariasis spreads by swallowing food, water or hands contaminated with human faeces containing eggs. Primary prevention stops ingestion; secondary prevention finds and treats infection early; tertiary prevention avoids complications such as bowel obstruction.",
+   "b": [
+    "Primary: use latrines, wash hands with soap, and cook or peel food grown in soil.",
+    "Secondary: screen high-risk groups with stool microscopy and treat positive cases promptly.",
+    "Tertiary: manage obstruction early with nil by mouth, fluids and urgent surgical review if needed.",
+    "Vaccination: no licensed Ascaris vaccine exists.",
+    "Public health: mass deworming in school-age children reduces community egg load.",
+    "Improve water supply, sanitation and waste disposal in low-resource hospitals and communities."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Heavy worm burdens can block the intestine or migrate into the biliary tree, causing severe abdominal illness. Children are at greatest risk because their bowel lumen is narrower.",
+   "b": [
+    "Intestinal obstruction causes colicky pain, vomiting, distension and absent bowel sounds.",
+    "Biliary migration may cause cholangitis, obstructive jaundice or acute pancreatitis.",
+    "Worms may enter the appendix, liver or pancreatic duct and trigger local inflammation.",
+    "Lung migration produces cough, wheeze and transient infiltrates known as Löffler syndrome.",
+    "Heavy chronic infection can contribute to malnutrition and iron-deficiency anaemia.",
+    "Rarely, worms cause perforation or intussusception requiring emergency surgery."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about travel, soil exposure, passing worms and respiratory symptoms. Examine the abdomen for distension, tenderness and visible peristalsis.",
+   "b": [
+    "Organism: Ascaris lumbricoides, largest human intestinal roundworm.",
+    "Spread: faecal-oral via eggs in contaminated soil, food or water.",
+    "Key test: stool microscopy showing fertilised or unfertilised eggs.",
+    "First-line treatment: albendazole or mebendazole; praziquantel does not treat Ascaris.",
+    "Classic finding: passing a live worm in stool or vomit after anthelmintic treatment.",
+    "Examiner focus: describe ingestion-to-lung-to-gut life cycle and pulmonary Löffler syndrome."
    ],
    "t": [
     {
      "a": "Stool microscopy",
-     "b": "Eggs may be intermittent, repeat testing improves yield"
-    }
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "Ascariasis can be asymptomatic or cause abdominal pain, malnutrition, intestinal obstruction, and pulmonary symptoms during larval migration. Severe cases may lead to perforation or death.",
-   "b": [
-    "Intestinal obstruction",
-    "Lung migration (cough, wheeze)",
-    "Anemia from blood loss"
-   ],
-   "t": [
+     "b": "Detects characteristic oval eggs; confirms intestinal infection but not larval lung stage."
+    },
     {
-     "a": "Clinical presentation",
-     "b": "Severity graded by symptom intensity and imaging"
-    }
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Diagnosis is clinical plus laboratory confirmation. Stool microscopy is the gold standard; serology is not routinely used. Imaging (X‑ray, ultrasound) helps assess obstruction.",
-   "b": [
-    "Stool microscopy"
-   ],
-   "t": [
+     "a": "Full blood count",
+     "b": "May show eosinophilia during pulmonary migration or anaemia in heavy chronic infection."
+    },
     {
-     "a": "Stool microscopy",
-     "b": "Negative does not rule out; repeat 3 times"
-    }
-   ]
-  },
-  {
-   "h": "Treatment and control",
-   "p": "First‑line therapy is albendazole or mebendazole, chosen for efficacy and low toxicity. Supportive care includes hydration, pain control, and monitoring for complications. Mass deworming and sanitation reduce transmission.",
-   "b": [
-    "Albendazole or mebendazole"
-   ],
-   "t": [
-    {
-     "a": "Albendazole",
-     "b": "Avoid in pregnancy; monitor for hepatotoxicity"
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember the life cycle: ingestion → intestinal larva → lung migration → cough (Löffler’s syndrome) → re‑ingestion. Key diagnostic test is stool microscopy; repeat if initial negative. Treatment is albendazole; avoid praziquantel as it is ineffective.",
-   "b": [
-    "Life cycle: ingestion → lung migration → re‑ingestion"
-   ],
-   "t": [
-    {
-     "a": "Stool microscopy",
-     "b": "Positive eggs = definitive diagnosis"
+     "a": "Chest X-ray",
+     "b": "Shows transient patchy infiltrates during Löffler syndrome; normal between episodes."
     }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe abdominal pain with vomiting (possible obstruction), persistent cough with wheeze, signs of anemia or shock"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can Ascaris cause death?",
-   "a": "Yes, if intestinal obstruction or perforation occurs, or severe pulmonary involvement leads to respiratory failure."
+   "q": "How is Ascaris lumbricoides transmitted?",
+   "a": "Ingestion of embryonated eggs from contaminated food, water or soil."
   },
   {
-   "q": "Is it contagious?",
-   "a": "Only via ingestion of eggs; direct person‑to‑person spread is rare."
+   "q": "What is the classic pulmonary manifestation?",
+   "a": "Transient eosinophilic pneumonitis (Löffler’s syndrome) with cough and wheeze during larval lung migration."
   },
   {
-   "q": "Do children need treatment?",
-   "a": "Yes, especially in endemic areas; mass deworming programs target school‑aged children."
+   "q": "How is the infection diagnosed?",
+   "a": "Microscopic identification of characteristic oval eggs with thick shell in a stool sample."
   }
  ],
  "exam": [
-  "Describe the life cycle of Ascaris lumbricoides and explain how it leads to pulmonary symptoms.",
-  "What is the first‑line drug for ascariasis and why is it preferred over praziquantel?",
-  "A 5‑year‑old presents with abdominal pain and cough. Stool microscopy is negative on the first test. What is your next step?"
+  "What is the life cycle of Ascaris lumbricoides and how does it produce pulmonary symptoms? — Ingestion of eggs → hatch in duodenum → larvae penetrate gut wall → migrate via portal circulation to lungs → mature in alveoli, ascend bronchially, are swallowed; lung passage causes eosinophilic pneumonitis.",
+  "Which clinical feature distinguishes ascariasis from hookworm infection? — Presence of large adult worms causing intestinal obstruction; stool shows larger eggs (50‑70 µm) without anemia‑related iron deficiency.",
+  "Why is albendazole preferred as first‑line therapy over praziquantel for ascariasis? — Albendazole has high efficacy against nematodes, single‑dose regimen, and is WHO‑recommended; praziquantel is ineffective against Ascaris.",
+  "A child presents with abdominal pain, vomiting and a palpable mobile mass in the right abdomen. What is the most likely complication? — Intestinal obstruction by a bolus of adult Ascaris worms.",
+  "During a routine exam you note eosinophilia and a dry cough in a school‑aged child from a rural area. What should you suspect? — Pulmonary phase of Ascaris infection (Löffler’s syndrome).",
+  "What stool finding confirms ascariasis? — Oval eggs 50‑70 µm with thick, mammillated shell and a flattened bipolar plug.",
+  "How does poor sanitation contribute to the epidemiology of Ascaris lumbricoides? — Contaminated soil and food allow egg survival; lack of deworming programs sustains transmission cycles.",
+  "What preventive measure most effectively reduces community transmission? — Regular mass deworming combined with health education on hand‑washing and food hygiene.",
+  "In a patient with suspected ascariasis, which laboratory test is least useful? — Serology; diagnosis relies on stool microscopy rather than antibody detection.",
+  "What is the key reason for intestinal obstruction in heavy Ascaris infection? — Mass of adult worms forming a bolus that blocks the lumen, especially in narrow ileal segments."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 5-year-old presents with abdominal pain and cough. Stool microscopy reveals Ascaris lumbricoides eggs. What is the most likely explanation for the cough?",
+   "o": [
+    "Löffler's syndrome due to larval migration through the lungs",
+    "Allergic reaction to adult worms in the intestine",
+    "Secondary bacterial pneumonia from soil contamination",
+    "Drug-induced bronchospasm from anthelmintic treatment",
+    "Gastroesophageal reflux secondary to intestinal obstruction"
+   ],
+   "a": 0,
+   "e": "Larval migration through the pulmonary parenchyma triggers eosinophilic pneumonitis (Löffler's syndrome), causing cough and wheeze. The other options do not match the pathophysiology of Ascaris lung migration."
+  },
+  {
+   "q": "Which investigation is essential to confirm Ascaris lumbricoides infection in a patient with abdominal symptoms?",
+   "o": [
+    "Stool microscopy for ova and parasites",
+    "Serum IgE level",
+    "Abdominal ultrasound showing worm burden",
+    "Complete blood count with differential",
+    "Chest X-ray showing pulmonary infiltrates"
+   ],
+   "a": 0,
+   "e": "Stool microscopy demonstrating characteristic Ascaris eggs with thick shells is the gold standard for diagnosis. The other tests may support but cannot confirm the infection."
+  },
+  {
+   "q": "A patient with heavy Ascaris lumbricoides infection presents with intestinal obstruction. Which clinical sign would you expect to find on examination?",
+   "o": [
+    "Intermittent colicky abdominal pain with distension",
+    "Fixed abdominal mass palpable in the epigastrium",
+    "Generalized peritonitis with rigid abdomen",
+    "Jaundice with hepatomegaly",
+    "Fluid wave shifting from side to side"
+   ],
+   "a": 0,
+   "e": "Heavy worm burden can cause intestinal obstruction presenting with colicky pain and distension. The other signs suggest different pathologies such as surgical abdomen or liver disease."
+  },
+  {
+   "q": "Which anthelmintic drug is first-line for Ascaris lumbricoides infection according to current guidelines?",
+   "o": [
+    "Albendazole",
+    "Praziquantel",
+    "Ivermectin",
+    "Diethylcarbamazine",
+    "Mebendazole resistance is universal"
+   ],
+   "a": 0,
+   "e": "Albendazole is the recommended first-line treatment. Praziquantel is ineffective against nematodes, and ivermectin is not the preferred agent for intestinal ascariasis."
+  },
+  {
+   "q": "In a resource-limited setting, a stool sample is examined for Ascaris lumbricoides. Which feature of the egg is characteristic under the microscope?",
+   "o": [
+    "Thick, mammillated shell with visible protoplasm",
+    "Thin, smooth shell with no color",
+    "Fertile eggs contain a developing embryo immediately",
+    "Eggs are small (less than 20 µm) and oval",
+    "Eggs are rod-shaped with striations"
+   ],
+   "a": 0,
+   "e": "Ascaris eggs have a thick, mammillated (bumpy) outer shell and are typically 50–70 µm in size. The other descriptions do not match the morphology of Ascaris eggs."
+  },
+  {
+   "q": "A patient with ascariasis presents with anemia. What is the primary mechanism of anemia in Ascaris lumbricoides infection?",
+   "o": [
+    "Chronic blood loss from adult worms attaching to the intestinal mucosa",
+    "Hemolysis due to immune complex deposition",
+    "Impaired iron absorption from gut inflammation",
+    "Bone marrow suppression by larval migration",
+    "Nutritional deficiency solely from dietary lack"
+   ],
+   "a": 0,
+   "e": "Adult Ascaris worms can cause mucosal damage and chronic blood loss, leading to iron-deficiency anemia. The other mechanisms are not characteristic of ascariasis."
+  },
+  {
+   "q": "A 6-year-old child passes a 20 cm live worm after eating unwashed vegetables. Stool microscopy shows thick-shelled eggs. Which drug is first-line treatment?",
+   "o": [
+    "Albendazole",
+    "Praziquantel",
+    "Ivermectin",
+    "Metronidazole",
+    "Doxycycline"
+   ],
+   "a": 0,
+   "e": "Albendazole is first-line for Ascaris lumbricoides. Praziquantel is for trematodes and cestodes, ivermectin is not first-line, metronidazole is for protozoa, doxycycline targets Wolbachia in filarial worms."
+  },
+  {
+   "q": "A child with heavy Ascaris infection develops bilious vomiting and a distended abdomen. What is the most likely complication?",
+   "o": [
+    "Intestinal obstruction",
+    "Appendicitis",
+    "Perforation",
+    "Intussusception",
+    "Pneumonia"
+   ],
+   "a": 0,
+   "e": "A heavy worm burden can cause intestinal obstruction, especially in children. Appendicitis and intussusception are less typical, perforation is uncommon, and pneumonia occurs during larval lung migration rather than with this presentation."
+  },
+  {
+   "q": "A pregnant woman in the second trimester has asymptomatic Ascaris eggs on stool microscopy. Which management is appropriate?",
+   "o": [
+    "Defer treatment until after delivery",
+    "Treat with albendazole now",
+    "Treat with mebendazole now",
+    "Treat with praziquantel now",
+    "Repeat stool in one week"
+   ],
+   "a": 0,
+   "e": "In pregnancy, asymptomatic infection is usually deferred until after delivery because safety data are limited. Albendazole and mebendazole are not routinely given in asymptomatic pregnancy, praziquantel is not for Ascaris, and repeat stool adds no benefit."
+  },
+  {
+   "q": "A patient with heavy Ascaris infection has fever, cough, wheeze and transient pulmonary infiltrates during larval migration. What is this pulmonary syndrome called?",
+   "o": [
+    "Löffler syndrome",
+    "Tropical pulmonary eosinophilia",
+    "Pneumocystis pneumonia",
+    "Aspiration pneumonia",
+    "Bronchiectasis"
+   ],
+   "a": 0,
+   "e": "Larval migration through the lungs causes Löffler syndrome, with cough, wheeze, eosinophilia and transient infiltrates. Tropical pulmonary eosinophilia is linked to filarial exposure, and the other options are unrelated."
+  },
+  {
+   "q": "A 4-year-old with heavy Ascaris infection has abdominal pain and vomiting. Plain X-ray shows a whorled soft-tissue mass in the right upper quadrant. What is the best next step?",
+   "o": [
+    "Give albendazole",
+    "Insert nasogastric tube and nil by mouth",
+    "Perform laparotomy",
+    "Give praziquantel",
+    "Request CT scan"
+   ],
+   "a": 1,
+   "e": "Suspected intestinal obstruction warrants nil by mouth and nasogastric decompression before considering surgery. Albendazole may worsen obstruction by causing worm migration, praziquantel is not for Ascaris, and CT is not the immediate priority."
+  },
+  {
+   "q": "A schoolchild has mild abdominal discomfort and Ascaris eggs on stool microscopy with no obstruction or pulmonary symptoms. What is the best management?",
+   "o": [
+    "Treat with albendazole",
+    "Observe without treatment",
+    "Treat with praziquantel",
+    "Admit for surgery",
+    "Repeat stool weekly"
+   ],
+   "a": 0,
+   "e": "Confirmed intestinal ascariasis should be treated with albendazole to reduce worm burden and prevent complications. Observation risks progression, praziquantel is not for Ascaris, surgery is only for complications, and repeat stool is unnecessary."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the life cycle of Ascaris lumbricoides and explain how it leads to pulmonary symptoms.",
+   "marks": 5,
+   "answer": "Ingestion of embryonated eggs from contaminated soil releases larvae that penetrate the intestinal wall, migrate via the portal circulation to the lungs, penetrate alveoli, ascend the trachea, and are swallowed. This lung migration causes eosinophilic alveolitis, resulting in Löffler’s syndrome with cough, wheeze, and eosinophilia."
+  },
+  {
+   "q": "What is the first-line drug for ascariasis and why is it preferred over praziquantel?",
+   "marks": 5,
+   "answer": "Albendazole is first-line. It selectively inhibits microtubule polymerization in the worm, causing paralysis and death. Praziquantel is ineffective against Ascaris as it targets schistosomes and other trematodes by increasing membrane permeability, not nematodes."
+  },
+  {
+   "q": "A 5-year-old presents with abdominal pain and cough. Stool microscopy is positive for Ascaris eggs. What are the two most likely clinical diagnoses?",
+   "marks": 5,
+   "answer": "The two most likely diagnoses are intestinal ascariasis causing abdominal pain and Löffler’s syndrome (pulmonary eosinophilia) from larval lung migration, explaining the cough."
+  },
+  {
+   "q": "Outline the public health measures for control of Ascaris lumbricoides in low-resource settings.",
+   "marks": 5,
+   "answer": "Control relies on improving sanitation to prevent soil contamination, health education on handwashing and food hygiene, and periodic mass drug administration with albendazole or mebendazole in at-risk communities."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical features, diagnosis, and management of Ascariasis including complications.",
+   "marks": 20,
+   "answer": "**Organism and Transmission (4 marks)** Ascaris lumbricoides is the largest human intestinal nematode. Transmission occurs via ingestion of embryonated eggs from contaminated soil or food; skin penetration is not involved. **Life Cycle and Pulmonary Phase (4 marks)** Eggs hatch in the small intestine; larvae penetrate the wall, migrate via the portal and systemic circulation to the lungs, penetrate alveoli, ascend the trachea, and are swallowed. This causes Löffler’s syndrome: cough, wheeze, and peripheral eosinophilia. **Clinical Features (4 marks)** Intestinal infection may be asymptomatic or cause abdominal pain, nausea, and vomiting. Heavy worm burden can lead to intestinal obstruction, especially intussusception or biliary tract obstruction. Pulmonary symptoms occur during migration. **Diagnosis (4 marks)** Definitive diagnosis is demonstrated by demonstrating Ascaris eggs in stool microscopy. Eggs are large (50–70 µm) with a thick, mamillated shell. Serology or imaging (chest X-ray showing migratory infiltrates, ultrasound showing worms) may support the diagnosis. These drugs inhibit microtubule polymerization, causing worm paralysis and expulsion. Praziquantel is not effective. Intestinal obstruction may require surgical intervention. Supportive care includes antiemetics and fluid replacement. **Complications (4 marks)** Complications include intestinal obstruction, perforation, appendicitis, biliary tract obstruction, and malnutrition. Pulmonary complications are usually self-limiting but can cause respiratory distress."
+  }
+ ],
+ "related": [
+  "Hookworm infection",
+  "Trichuris trichiura",
+  "Strongyloides stercoralis",
+  "Enterobius vermicularis",
+  "Löffler’s syndrome",
+  "Soil‑transmitted helminth control programs",
+  "Eosinophilia in parasitic infections",
+  "Nutritional anemia in helminthiasis"
+ ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,164 +1,454 @@
 {
  "medical": true,
- "title": "Haemorrhoids",
- "subject": "Surgery",
- "summary": "Haemorrhoids are enlarged anal cushions that may bleed, thrombose or prolapse. Diagnosis is clinical, staging uses the Goligher system, and management ranges from lifestyle measures to surgery.",
+ "clinicalScope": "Symptomatic haemorrhoids in adults presenting to surgical wards and clinics in East African low-resource hospitals.",
+ "title": "Bailey & Love's Short Practice of Surgery",
+ "summary": "Haemorrhoids are swollen normal vascular cushions in the anal canal that bleed, itch or slip down. Technically they are symptomatic enlargement or prolapse of the internal and external anal cushions.",
  "aka": [
-  "piles",
-  "anal varices"
+  "Piles"
+ ],
+ "glance": [
+  {
+   "a": "Type",
+   "b": "Internal above dentate line; external below it"
+  },
+  {
+   "a": "Classic sign",
+   "b": "Painless bright red bleeding after defecation"
+  },
+  {
+   "a": "Key exam",
+   "b": "Proctoscopy confirms internal haemorrhoids"
+  },
+  {
+   "a": "First step",
+   "b": "High-fibre diet, fluids and treat constipation"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Symptomatic enlargement and distal displacement of the anal vascular cushions. Diagnosis is made by history of painless bright‑red bleeding and visual inspection or proctoscopy.",
+   "h": "Definition and classification",
+   "p": "Haemorrhoids are symptomatic enlargement or downward displacement of the normal vascular cushions of the anal canal. They are classified by position relative to the dentate line.",
    "b": [
-    "Bright red per‑rectal bleed, no melena",
-    "Visible prolapse on straining",
-    "Tender perianal swelling suggests thrombosis"
+    "Internal haemorrhoids arise above the dentate line and are covered by columnar epithelium.",
+    "External haemorrhoids arise below the dentate line and are covered by skin.",
+    "Mixed haemorrhoids have both internal and external components.",
+    "Internal haemorrhoids are graded I to IV by degree of prolapse and reducibility.",
+    "Grade I bleed but do not prolapse; Grade IV are permanently prolapsed and irreducible.",
+    "Thrombosed external haemorrhoids cause a painful perianal lump."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Goligher classification grades internal haemorrhoids by degree of prolapse and reducibility.",
+   "h": "Epidemiology",
+   "p": "Haemorrhoids are common in adults of both sexes and increase with age. Exact population figures for Kenya and East Africa are not reliably established.",
    "b": [
-    "Grade I: no prolapse",
-    "Grade II: prolapse on straining, reduces spontaneously",
-    "Grade III: prolapse on straining, reduces manually",
-    "Grade IV: prolapse, cannot be reduced"
+    "About five percent of the general population in Western series report symptomatic haemorrhoids.",
+    "They are uncommon before adulthood and become more frequent with increasing age.",
+    "Pregnancy raises risk because of venous stasis and increased intra-abdominal pressure.",
+    "Chronic constipation and prolonged straining on the toilet are major local risk factors.",
+    "Obesity and heavy manual lifting increase intra-abdominal pressure and cushion displacement.",
+    "Portal hypertension can engorge anal collaterals but is not the usual cause."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Factors that raise intra‑abdominal pressure or impair venous return cause cushion engorgement.",
+   "h": "Surgical anatomy",
+   "p": "The anal canal lies between the rectum and the anal verge, with the dentate line marking the embryological and functional boundary. Internal cushions drain to the portal system; external cushions drain to the systemic circulation.",
    "b": [
-    "Chronic constipation and low‑fibre diet",
-    "Prolonged straining on the toilet",
-    "Pregnancy and obesity",
-    "Portal hypertension (e.g., cirrhosis, schistosomiasis)",
-    "Heavy lifting, chronic cough"
+    "The dentate line is the junction where columnar anal canal mucosa meets perianal skin.",
+    "Above the dentate line, visceral innervation is poor and pain is dull or absent.",
+    "Below the dentate line, somatic innervation makes pain sharp and well localised.",
+    "Internal haemorrhoids drain via superior rectal veins into the inferior mesenteric and portal veins.",
+    "External haemorrhoids drain via inferior rectal veins into the internal pudendal and systemic veins.",
+    "The anorectal ring is palpable on digital rectal examination and marks the upper anal canal."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients usually notice painless bright red bleeding, itching, or a prolapsing mass that may be painful if thrombosed.",
+   "h": "Aetiology and risk factors",
+   "p": "Chronic straining raises anal canal pressure, engorges the cushions and weakens their connective tissue support. The cushions then enlarge, bleed or prolapse.",
    "b": [
-    "Bleeding with bowel movements",
-    "Itching or irritation from mucus discharge",
-    "Painful lump if external thrombosis",
-    "Feeling of incomplete evacuation"
+    "Chronic constipation with hard stools causes repeated straining during defecation.",
+    "A low-fibre diet produces small, hard stools and longer toilet time.",
+    "Pregnancy increases pelvic venous pressure and progesterone-related venous relaxation.",
+    "Obesity raises intra-abdominal pressure and predisposes to cushion prolapse.",
+    "Heavy lifting and prolonged sitting increase venous congestion in the anal plexus.",
+    "Ageing weakens the supporting connective tissue of the anal cushions."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathogenesis: how it develops",
+   "p": "Haemorrhoids develop from chronic straining and raised intra-abdominal pressure engorging the anal cushions, reducing venous return. Over time, supporting connective tissue stretches and weakens with age, allowing cushions to slide down (prolapse).",
+   "b": [
+    "Straining raises anal canal pressure, engorging vascular cushions",
+    "Reduced venous return keeps cushions dilated and swollen",
+    "Ageing stretches supporting connective tissue, weakening anchorage",
+    "Prolapse occurs when cushions slide down through the anal verge",
+    "Pregnancy adds venous stasis and increased pelvic pressure",
+    "Low-fibre diet and constipation increase intermittent high pressures"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Grossly, haemorrhoids appear as enlarged, engorged vascular cushions in the anal canal. Internal haemorrhoids are above the dentate line and covered by mucosa; external haemorrhoids are below the line and covered by skin. Microscopically, there is dilated venous sinusoids, smooth muscle, and connective tissue.",
+   "b": [
+    "Internal haemorrhoids: above dentate line, covered by mucosa",
+    "External haemorrhoids: below dentate line, covered by skin",
+    "Gross appearance: enlarged, engorged vascular cushions",
+    "Microscopy: dilated venous sinusoids with smooth muscle",
+    "Connective tissue degeneration and fibrosis with chronicity",
+    "Three main cushions: right lateral, left lateral, and anterior"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients typically present with painless bright red rectal bleeding, itching, or a feeling of incomplete evacuation. Large or thrombosed haemorrhoids cause pain and swelling. Symptoms worsen with straining or sitting.",
+   "b": [
+    "Painless bright red bleeding per rectum, especially with stool",
+    "Itching (pruritus ani) from mucus discharge or irritation",
+    "Feeling of incomplete evacuation or tenesmus",
+    "Palpable lump if external haemorrhoid or thrombosed",
+    "Pain with large or thrombosed external haemorrhoids",
+    "Mucus discharge staining underwear"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History should ask about constipation, straining, toilet habits, diet, pregnancy, and lifting. Examination includes inspection of the perianal area and a digital rectal exam to feel for internal haemorrhoids, fissures, or masses. Anoscopy visualises the cushions.",
+   "b": [
+    "Ask about constipation, straining, toilet habits, and diet",
+    "Query pregnancy, obesity, and heavy lifting history",
+    "Inspect perianal area for skin tags, excoriation, or swelling",
+    "Digital rectal exam: feel for internal haemorrhoids or masses",
+    "Anoscopy: visualise cushions and rule out other pathology",
+    "Look for signs of anaemia from chronic bleeding"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis of haemorrhoids is usually clinical. Investigations are reserved for ruling out other causes or assessing severity. In low-resource settings, examine the patient first; avoid unnecessary tests unless bleeding is heavy or anaemia is present.",
+   "b": [
+    "Inspect perianal area for external swellings or thrombosed veins",
+    "Digital rectal exam feels for internal swellings above the anorectal ring",
+    "Faecal occult blood test positive suggests significant bleeding",
+    "Hb < 11 g/dL in a bleeding patient warrants investigation for anaemia",
+    "Anoscopy visualises internal haemorrhoids and rules out rectal cancer",
+    "Routine imaging or colonoscopy not needed unless red flags present"
+   ],
    "t": [
     {
-     "a": "Proctoscopy / anoscopy",
-     "b": "Confirms internal haemorrhoids, grades prolapse, rules out fissure or tumour"
+     "a": "Faecal occult blood test",
+     "b": "Answers: Is there hidden blood? Positive = blood in stool; Negative = no hidden blood detected"
     },
     {
-     "a": "Digital rectal examination",
-     "b": "Assesses external haemorrhoids, skin tags, and sphincter tone"
-    },
-    {
-     "a": "Flexible sigmoidoscopy (if bleeding atypical or >50 y)",
-     "b": "Excludes proximal colonic pathology such as cancer or inflammatory disease"
-    },
-    {
-     "a": "CBC",
-     "b": "Detects anemia from chronic blood loss; if unavailable, assess clinical pallor and fatigue"
+     "a": "Hb level",
+     "b": "Answers: Is the patient anaemic? Hb < 11 g/dL = anaemia; Hb 11-13 g/dL = borderline; Hb > 13 g/dL = normal"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications are uncommon but can be serious.",
+   "h": "Differential diagnosis",
+   "p": "Many anal and rectal conditions mimic haemorrhoids. Exclude cancer, fissures and infection before labelling symptoms as haemorrhoids. In low-resource settings, tuberculosis and sexually transmitted infections must be considered in the differential.",
    "b": [
-    "Severe anemia (Hb < 8 g/dL)",
-    "Thrombosed external haemorrhoid with increasing pain",
-    "Persistent bleeding despite conservative therapy",
-    "Signs of portal hypertension or rectal cancer"
+    "Anal fissure: painful tearing, associated with hard stool",
+    "Anal cancer: progressive painless bleeding, weight loss",
+    "Colorectal cancer: change in bowel habit, anaemia, age > 50",
+    "Perianal abscess: hot, swollen, painful lump with fever",
+    "Pruritus ani: itch without visible swelling, often fungal or hygiene related",
+    "Rectal prolapse: visible mass protruding, reduces spontaneously or with pressure"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat underlying cause, provide symptomatic relief, and consider surgery for high‑grade disease or failure of conservative care.",
+   "h": "Severity and staging",
+   "p": "Haemorrhoids are graded by how far they prolapse and how much they bother the patient. Grade I bleeds but does not prolapse. Grade II prolapses on straining but reduces spontaneously. Grade III prolapses and requires manual reduction. Grade IV remains permanently prolapsed and irreducible.",
    "b": [
-    "High‑fiber diet (≥25 g/day) and adequate hydration",
-    "Stool softeners (e.g., docusate) to avoid straining",
-    "Topical agents: witch‑hazel, lidocaine for pain/itch",
-    "Sitz baths 10‑15 min after defecation",
-    "Rubber band ligation for Grade II‑III internal disease",
-    "Excisional hemorrhoidectomy for Grade IV or recurrent disease",
-    "Avoid NSAIDs in active bleeding; prefer acetaminophen for pain"
+    "Grade I: small cushions, no prolapse, may bleed",
+    "Grade II: prolapse on defecation, reduce spontaneously",
+    "Grade III: prolapse, must be pushed back manually",
+    "Grade IV: permanently prolapsed, cannot be reduced",
+    "Thrombosed external haemorrhoid: sudden severe pain, blue-black swelling",
+    "Bleeding severity: bright red blood, usually on toilet paper or in pan"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Re‑evaluate after 4‑6 weeks of conservative therapy; schedule surgical review if symptoms persist or worsen.",
+   "h": "Management, step by step",
+   "p": "First-line management is conservative: fibre, fluids and avoiding straining. If symptoms persist, office-based or surgical options exist. In low-resource settings, simple measures are tried first; refer if no improvement after 2 weeks or if complications arise.",
    "b": [
-    "Re‑assess bleeding, prolapse, and pain",
-    "Re‑inforce diet, fluid, and bowel habits",
-    "Screen for portal hypertension in patients with liver disease"
+    "Drink 2-3 litres water daily unless fluid restricted",
+    "Avoid prolonged sitting on the toilet (< 10 minutes)",
+    "Sitz baths 15 minutes twice daily relieve symptoms",
+    "Topical hydrocortisone 1% or lidocaine ointment for pain/itch",
+    "Refer for rubber band ligation if Grade II-III and conservative fails",
+    "Haemorrhoidectomy for Grade IV or recurrent/thrombosed external haemorrhoids"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that cause per‑rectal bleeding or perianal lumps.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Haemorrhoidectomy removes symptomatic internal haemorrhoids when conservative treatment fails or when large prolapsing haemorrhoids cause bleeding, pain or hygiene problems. It is done under anaesthesia and followed by wound care and stool softening.",
    "b": [
-    "Anal fissure – painful tear, posterior midline, sharp pain",
-    "Rectal prolapse – full‑thickness circumferential prolapse",
-    "Perianal abscess – tender, fluctuant, systemic signs",
-    "Colorectal cancer – occult bleeding, weight loss, mass"
+    "Indications: grade III-IV internal haemorrhoids, thrombosed external haemorrhoids not settling, or persistent bleeding despite fibre and fluids.",
+    "Main options: excisional haemorrhoidectomy (Milligan-Morgan open or Ferguson closed), stapled haemorrhoidopexy for circumferential prolapse, rubber band ligation for grade II-III internal haemorrhoids.",
+    "Steps: anaesthetise, identify haemorrhoidal columns, excise or staple above the dentate line, control bleeding with diathermy or sutures, leave open or close the wound.",
+    "Structures at risk: anal sphincters (risk of incontinence), dentate line and anal mucosa, inferior haemorrhoidal vessels and nerves.",
+    "Aftercare: analgesia, warm sitz baths, high-fibre diet and fluids, avoid straining, review for bleeding, urinary retention or infection.",
+    "Comparison: excisional haemorrhoidectomy has lower recurrence but more early pain; stapled haemorrhoidopexy causes less pain but higher prolapse recurrence."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some investigations may appear normal despite significant disease.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs treat symptoms and support healing; none shrink established haemorrhoids permanently. Local agents reduce discomfort and inflammation, while oral agents soften stool to prevent straining.",
    "b": [
-    "Proctoscopy can miss small internal haemorrhoids if bowel not fully emptied",
-    "CBC may be normal in early chronic blood loss"
+    "Local corticosteroids: reduce inflammation and itching; short courses only to avoid skin thinning and contact dermatitis.",
+    "Local anaesthetics such as lidocaine: block sodium channels to numb pain; brief use to avoid allergy and methemoglobinemia.",
+    "Bulk laxatives such as ispaghula: absorb water and increase stool bulk; must be taken with plenty of fluid to avoid obstruction.",
+    "Osmotic laxatives such as lactulose: draw water into the colon, soften stool; may cause bloating, flatulence and diarrhoea.",
+    "Stimulant laxatives such as senna: increase colonic motility; short-term use to avoid electrolyte disturbance and dependence.",
+    "Analgesics such as paracetamol: central pain relief; avoid in severe liver disease; monitor liver function with prolonged use."
+   ],
+   "t": [
+    {
+     "a": "Stool consistency and frequency",
+     "b": "answers whether bowel regimen is effective; soft formed stool passed without straining is the target."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Most haemorrhoids are benign, but bleeding can be significant and prolapse can strangulate. Rectal bleeding must not be assumed to be haemorrhoids without excluding cancer.",
+   "b": [
+    "Bleeding: usually painless bright red blood on paper or in the toilet; severe or repeated bleeding can cause anaemia.",
+    "Thrombosis: painful firm perianal lump, often after straining; may ulcerate and bleed.",
+    "Prolapse and strangulation: haemorrhoid protrudes and cannot be reduced, becoming very painful and swollen.",
+    "Infection: rare after surgery; fever, increasing pain, pus or spreading redness around the wound.",
+    "Urinary retention: inability to pass urine after anal surgery, especially in older men or after spinal anaesthesia.",
+    "Red flag: change in bowel habit, weight loss, anaemia, dark blood mixed with stool, or a rectal mass requires urgent assessment for colorectal cancer."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management must be adjusted in pregnancy, breastfeeding, children, older people, kidney or liver disease and HIV. Avoid treatments that harm the fetus, infant or diseased organ.",
+   "b": [
+    "Pregnancy: first-line fibre, fluids and avoiding straining; local treatments only if needed; haemorrhoids often improve after delivery.",
+    "Breastfeeding: use topical agents with minimal systemic absorption; avoid systemic drugs unless clearly indicated.",
+    "Newborns and children: rare; assess for constipation, fissure or other causes before labelling as haemorrhoids.",
+    "Older people: higher risk of bleeding, anaemia, incontinence and urinary retention after surgery; review medicines and comorbidities.",
+    "Kidney disease: avoid magnesium-containing laxatives; monitor electrolytes with osmotic or stimulant laxatives.",
+    "Liver disease and portal hypertension: bleeding may be severe; distinguish haemorrhoidal bleeding from variceal or coagulopathy-related bleeding; HIV: immune suppression worsens perianal infection and warts; exclude other causes before attributing symptoms to haemorrhoids."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Bleeding causing dizziness or fainting",
-  "Rapidly enlarging painful perianal mass",
-  "Signs of infection: fever, increasing redness",
-  "New onset anemia"
+  "Heavy rectal bleeding with dizziness or fainting",
+  "Severe anal pain with fever or inability to pass stool",
+  "Prolapse that cannot be pushed back in"
  ],
  "faq": [
   {
-   "q": "Why is bright red blood a clue to haemorrhoids?",
-   "a": "Bleeding from the distal anal canal is not digested, so it appears bright red and stains the stool or toilet paper."
+   "q": "Are haemorrhoids cancer?",
+   "a": "No, but rectal bleeding needs exclusion of cancer, especially in older patients or those with weight loss."
   },
   {
-   "q": "Can a low‑fiber diet cause haemorrhoids?",
-   "a": "Yes; hard stools increase straining, raising intra‑abdominal pressure and engorging the cushions."
+   "q": "Can haemorrhoids be prevented?",
+   "a": "Yes, by eating a high-fibre diet, drinking plenty of water, and avoiding prolonged straining on the toilet."
   },
   {
-   "q": "When is surgery indicated?",
-   "a": "For Grade IV disease, recurrent bleeding after ligation, or symptomatic external thrombosed haemorrhoids that do not resolve."
+   "q": "Why is surgery rarely needed?",
+   "a": "Most haemorrhoids improve with diet, hygiene, and simple procedures; surgery is reserved for large, prolapsing, or thrombosed haemorrhoids."
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer presents with painless bright red bleeding for 3 months; what is your next diagnostic step and why? — Perform proctoscopy to grade haemorrhoids and exclude fissure or tumour.",
-  "How does portal hypertension contribute to haemorrhoids and what extra investigation is warranted? — Increased portal pressure enlarges perianal collaterals; obtain ultrasound Doppler of portal system if liver disease suspected.",
-  "A patient with Grade III internal haemorrhoids refuses surgery; which office‑based treatment is appropriate and what are its contraindications? — Rubber band ligation; avoid if thrombosed external disease or anticoagulated with high bleeding risk.",
-  "Explain why stool softeners are preferred over bulk‑forming agents in acute haemorrhoid flare‑up. — Softeners reduce straining without increasing stool bulk that could worsen prolapse.",
-  "What feature distinguishes a thrombosed external haemorrhoid from an anal fissure on examination? — A tender, bluish perianal nodule versus a linear ulcer with spasm of the internal sphincter.",
-  "During a ward round you note a patient with chronic constipation, obesity, and bright red bleeding; what lifestyle advice would you give and what is the physiological rationale? — Increase fibre to ≥25 g/day, drink ≥2 L water, avoid prolonged toilet sitting; fibre softens stool and reduces intra‑abdominal pressure.",
-  "A patient with known cirrhosis presents with new perianal bleeding; how does management differ? — Assess for portal hypertension‑related varices, consider beta‑blocker therapy, and prioritize endoscopic surveillance of the oesophagus.",
-  "Why are NSAIDs avoided in a patient with active haemorrhoidal bleeding? — NSAIDs impair platelet function and can exacerbate mucosal bleeding."
+  "What is the key clinical feature that distinguishes internal from external haemorrhoids? — Internal haemorrhoids are usually painless and may bleed or prolapse; external haemorrhoids are painful, especially if thrombosed.",
+  "Why should a digital rectal examination be performed in all suspected haemorrhoid cases? — To exclude rectal cancer, assess tone, and feel for internal haemorrhoids or masses.",
+  "Which finding on examination suggests a thrombosed external haemorrhoid? — A tender, bluish-purple swelling at the anal verge.",
+  "Why is oral fibre supplementation often preferred over laxatives as first-line management? — It addresses the underlying cause (constipation) with fewer side effects and better long-term compliance.",
+  "What warning sign in a haemorrhoid patient should prompt urgent exclusion of colorectal cancer? — New-onset rectal bleeding in a patient over 40 years, or bleeding with a change in bowel habit or weight loss.",
+  "Why are haemorrhoids considered a clinical diagnosis and not usually requiring investigation? — Typical symptoms and examination findings are sufficient; investigation is only if red-flag symptoms or atypical presentation.",
+  "What is the significance of the dentate line in the assessment of haemorrhoids? — Internal haemorrhoids arise above the dentate line and are insensitive to pain; external haemorrhoids arise below it and are sensitive to pain.",
+  "Why should patients with haemorrhoids avoid prolonged sitting on the toilet? — It increases venous pressure in the anal canal, promoting engorgement and progression of symptoms.",
+  "In a patient with portal hypertension, why might haemorrhoidal bleeding be particularly severe? — Portosystemic collateral engorgement increases venous pressure and bleed risk.",
+  "What proctoscopic finding confirms the diagnosis of internal haemorrhoids? — Visible cushions that bleed on contact and may reduce spontaneously or require reduction.",
+  "Why is a high-fibre diet the cornerstone of long-term management? — It softens stool, reduces straining, and decreases intra-abdominal pressure, preventing recurrence."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old male presents with painless bright red blood per rectum. What is the most likely clinical diagnosis?",
+   "o": [
+    "Internal haemorrhoids",
+    "External haemorrhoids",
+    "Anal fissure",
+    "Colorectal cancer",
+    "Inflammatory bowel disease"
+   ],
+   "a": 0,
+   "e": "Internal haemorrhoids typically present with painless bright red bleeding due to enlargement of the anal cushions. External haemorrhoids are painful. Anal fissures cause painful bleeding. Colorectal cancer often presents with altered bowel habits or anaemia. IBD typically has associated systemic symptoms."
+  },
+  {
+   "q": "Which predisposing factor most directly contributes to the pathophysiology of haemorrhoids?",
+   "o": [
+    "Low-fibre diet",
+    "Portal hypertension",
+    "Obesity",
+    "Pregnancy",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "All listed factors are established predisposing factors. Constipation and straining increase intra-abdominal pressure, obesity and pregnancy add venous pressure, and portal hypertension engorges the vascular cushions similar to oesophageal varices."
+  },
+  {
+   "q": "A patient presents with a painful, swollen perianal lump. What is the most likely diagnosis?",
+   "o": [
+    "Internal haemorrhoids",
+    "Thrombosed external haemorrhoid",
+    "Anal abscess",
+    "Fistula-in-ano",
+    "Skin tag"
+   ],
+   "a": 1,
+   "e": "A painful, swollen perianal lump is characteristic of a thrombosed external haemorrhoid, where a clot forms in the inferior haemorrhoidal plexus. Internal haemorrhoids are typically painless. An abscess is hot and very tender. A fistula may have discharge. A skin tag is usually painless."
+  },
+  {
+   "q": "Which investigation is most appropriate to exclude colorectal cancer in a patient with haemorrhoid-like symptoms?",
+   "o": [
+    "Routine colonoscopy",
+    "Abdominal ultrasound",
+    "Rigid sigmoidoscopy",
+    "CT scan of pelvis",
+    "Barium enema"
+   ],
+   "a": 0,
+   "e": "Routine colonoscopy is the gold standard to exclude colorectal cancer, especially in patients over 50 or with alarm symptoms. Rigid sigmoidoscopy visualises the lower bowel but misses proximal lesions. The other options are not first-line for cancer exclusion in this context."
+  },
+  {
+   "q": "A 60-year-old male with haemorrhoids reports a feeling of incomplete evacuation and a protruding mass that reduces spontaneously. What is the most likely grade of haemorrhoid?",
+   "o": [
+    "Grade I",
+    "Grade II",
+    "Grade III",
+    "Grade IV",
+    "Grade 0"
+   ],
+   "a": 1,
+   "e": "Grade II haemorrhoids prolapse on straining but reduce spontaneously. Grade I do not prolapse. Grade III prolapse require manual reduction. Grade IV are irreducible. The description of spontaneous reduction fits Grade II."
+  },
+  {
+   "q": "A 35-year-old male presents with painless bright red blood per rectum. What is the most likely diagnosis?",
+   "o": [
+    "Internal haemorrhoids",
+    "External haemorrhoids",
+    "Anal fissure",
+    "Colorectal cancer",
+    "Inflammatory bowel disease"
+   ],
+   "a": 0,
+   "e": "Internal haemorrhoids are the most common cause of painless bright red rectal bleeding due to rupture of engorged vascular cushions. External haemorrhoids usually cause pain. Anal fissures cause painful bleeding. Colorectal cancer often presents with altered bowel habits or anaemia."
+  },
+  {
+   "q": "A patient complains of a painful lump at the anus. On examination, a tender, bluish swelling is found below the dentate line. What is the most likely diagnosis?",
+   "o": [
+    "Thrombosed external haemorrhoid",
+    "Internal haemorrhoid",
+    "Perianal abscess",
+    "Anal fistula",
+    "Skin tag"
+   ],
+   "a": 0,
+   "e": "A tender, bluish swelling below the dentate line is characteristic of a thrombosed external haemorrhoid. Perianal abscesses are usually hot, fluctuant, and higher. Internal haemorrhoids are typically painless unless prolapsed and strangulated."
+  },
+  {
+   "q": "Which of the following is the first-line conservative management for symptomatic grade II internal haemorrhoids?",
+   "o": [
+    "High-fibre diet and increased fluid intake",
+    "Rubber band ligation",
+    "Haemorrhoidectomy",
+    "Sclerotherapy",
+    "Topical nitrates"
+   ],
+   "a": 0,
+   "e": "Increasing dietary fibre and fluid intake softens stool and reduces straining, addressing the underlying pathophysiology. Rubber band ligation is a definitive treatment for grade II/III haemorrhoids when conservative measures fail. Haemorrhoidectomy is reserved for grade IV or refractory cases."
+  },
+  {
+   "q": "A patient with suspected haemorrhoids requires investigation to exclude other pathology. Which investigation is most appropriate?",
+   "o": [
+    "Colonoscopy",
+    "Flexible sigmoidoscopy",
+    "Barium enema",
+    "CT scan abdomen",
+    "Digital rectal examination only"
+   ],
+   "a": 1,
+   "e": "Flexible sigmoidoscopy or colonoscopy is required to exclude colorectal cancer, especially in patients over 40 or with alarm symptoms. Digital rectal examination alone is insufficient for excluding proximal pathology. Barium enema is less preferred than endoscopy."
+  },
+  {
+   "q": "Which complication of haemorrhoids requires urgent surgical referral?",
+   "o": [
+    "Painless bleeding",
+    "Prolapse reducible manually",
+    "Strangulated prolapse",
+    "Itching (pruritus ani)",
+    "Mucus discharge"
+   ],
+   "a": 2,
+   "e": "A strangulated prolapse where the haemorrhoid cannot be reduced manually is a surgical emergency due to risk of necrosis and gangrene. Painless bleeding and itching are common and usually managed conservatively. Reducible prolapse can be managed expectantly or with outpatient procedures."
+  },
+  {
+   "q": "A pregnant woman in her third trimester presents with haemorrhoidal symptoms. Which advice is most appropriate?",
+   "o": [
+    "Start oral phenylephrine",
+    "Use high-fibre diet and sitz baths",
+    "Refer for immediate haemorrhoidectomy",
+    "Apply topical aspirin",
+    "Avoid all fluids to reduce swelling"
+   ],
+   "a": 1,
+   "e": "First-line management in pregnancy is conservative: high-fibre diet, increased fluids, and sitz baths to promote comfort and soften stools. Oral phenylephrine and topical aspirin are not standard first-line. Surgery is avoided in the third trimester unless absolutely necessary."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four predisposing factors for haemorrhoids.",
+   "marks": 5,
+   "answer": "Constipation and straining increase intra-abdominal pressure. A low-fibre diet contributes to hard stools. Pregnancy causes venous stasis and pressure. Prolonged sitting on the toilet adds to venous congestion."
+  },
+  {
+   "q": "Describe the typical clinical features of internal haemorrhoids.",
+   "marks": 5,
+   "answer": "Internal haemorrhoids are usually painless. The main symptom is painless bright red rectal bleeding, often on toilet paper or in the bowl. Mucus discharge may occur. A feeling of incomplete evacuation or a protruding mass after defecation suggests prolapse."
+  },
+  {
+   "q": "What clinical sign differentiates a thrombosed external haemorrhoid from a simple external haemorrhoid?",
+   "marks": 5,
+   "answer": "A thrombosed external haemorrhoid presents as a sudden, painful, bluish-purple swelling at the anal verge. A non-thrombosed external haemorrhoid is typically a soft, painless or mildly tender swelling."
+  },
+  {
+   "q": "List three warning symptoms in a patient with haemorrhoids that require urgent exclusion of colorectal cancer.",
+   "marks": 5,
+   "answer": "Age over 50 with new onset bleeding. Change in bowel habit lasting more than six weeks. Unexplained weight loss or anaemia. Family history of colorectal cancer."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Haemorrhoids",
+   "marks": 20,
+   "answer": "**Definition and Pathophysiology (5 marks)** Haemorrhoids are symptomatic enlargement or displacement of the normal vascular cushions of the anal canal. The anal cushions are supported by connective tissue. Chronic straining and raised intra-abdominal pressure engorge the cushions and reduce venous return. With age, the supporting tissue stretches and weakens, allowing the cushions to slide down (prolapse). Predisposing factors include constipation, a low-fibre diet, prolonged straining, prolonged sitting on the toilet, pregnancy, obesity, and heavy lifting. **Clinical Features (5 marks)** Internal haemorrhoids are typically painless. The hallmark symptom is painless bright red rectal bleeding, often noticed on toilet paper or in the bowl. Mucus discharge and a feeling of incomplete evacuation are common. Prolapse may occur, which can reduce spontaneously or require manual reduction. External haemorrhoids present as swellings at the anal verge; if thrombosed, they cause sudden pain and a bluish-purple discoloration. **Investigations (5 marks)** History and examination are usually sufficient for diagnosis. Digital rectal examination assesses for internal haemorrhoids, masses, or malignancy. Anoscopy visualises the internal cushions. In patients over 50 or with alarm features, flexible sigmoidoscopy or colonoscopy is required to exclude colorectal cancer, which can present as haemorrhoid-like symptoms. **Management (5 marks)** First-line management is conservative: increase dietary fibre, use stool softeners, ensure adequate hydration, and avoid prolonged straining on the toilet. Topical anaesthetics or corticosteroids may relieve symptoms. For persistent or Grade III/IV haemorrhoids, outpatient procedures such as rubber band ligation, sclerotherapy, or infrared coagulation are effective. Haemorrhoidectomy is reserved for severe cases or when other treatments fail."
+  }
  ],
  "related": [
   "Anal fissure",
-  "Rectal prolapse",
-  "Portal hypertension",
+  "Perianal abscess",
   "Colorectal cancer",
-  "Perianal abscess"
+  "Irritable bowel syndrome",
+  "Chronic constipation",
+  "Portal hypertension",
+  "Liver cirrhosis",
+  "Anorectal malignancy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-06",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

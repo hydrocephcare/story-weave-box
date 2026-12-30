@@ -1,165 +1,486 @@
 {
  "medical": true,
- "title": "Developmental Milestones in Paediatrics",
+ "clinicalScope": "Developmental milestones and delay in children aged 0 to 11 years in East African low-resource hospitals.",
+ "title": "Developmental Milestones Paediatrics",
  "subject": "Paediatrics",
- "summary": "Assessing developmental progress helps identify delays early. Clinicians use age‑appropriate milestones, consider local conditions, and choose investigations that are available. Management focuses on treating underlying causes and supporting families.",
+ "summary": "Developmental milestones are the skills most children reach by certain ages, such as sitting, walking, talking, and playing. Delay means a child is significantly behind in one or more areas, which may signal an underlying condition needing assessment and support.",
  "aka": [
-  "Developmental Assessment",
-  "Milestone Evaluation"
+  "Child development",
+  "Developmental delay",
+  "Milestone assessment"
+ ],
+ "glance": [
+  {
+   "a": "Domains",
+   "b": "Gross motor, fine motor, language, social, and cognitive skills."
+  },
+  {
+   "a": "Red flag",
+   "b": "No independent sitting by 6 months or no words by 12 months."
+  },
+  {
+   "a": "Assessment",
+   "b": "Compare age-appropriate milestones against local norms and available tools."
+  },
+  {
+   "a": "Management",
+   "b": "Treat underlying causes and support the child and family."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Developmental milestones are age‑specific skills in motor, language, social and cognitive domains. Diagnosis is clinical, based on history and observation, with the WHO or CDC charts as reference.",
+   "h": "Definition and classification",
+   "p": "Developmental milestones are age-related skills children usually achieve in motor, language, social, and cognitive domains. Delay is significant lag behind expected age in one or more domains.",
    "b": [
-    "Motor: sitting, standing, walking",
-    "Language: babble, first words",
-    "Social: eye contact, smile",
-    "Cognitive: object permanence, problem solving"
+    "Gross motor includes sitting, standing, walking, running, and jumping.",
+    "Fine motor covers grasping, transferring objects, drawing, and self-feeding.",
+    "Language includes babbling, first words, phrases, and following commands.",
+    "Social milestones are eye contact, social smile, play, and peer interaction.",
+    "Cognitive milestones include object permanence, problem solving, and school readiness.",
+    "Mild delay affects one to two domains below two standard deviations.",
+    "Moderate delay affects three domains or more than two standard deviations in one domain.",
+    "Severe delay is global delay or more than four standard deviations below the mean."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Delays are staged by the number of domains affected and the degree of lag. A 2‑SD delay in a domain is considered significant.",
+   "h": "Epidemiology",
+   "p": "Developmental delay affects infants and young children worldwide, with higher burden where perinatal care, nutrition, and infection control are limited. In Kenya and East Africa, common contributors include birth asphyxia, low birth weight, malaria, meningitis, HIV, tuberculosis, and malnutrition.",
    "b": [
-    "Mild: 1–2 domains delayed <2 SD",
-    "Moderate: 3 domains or >2 SD in one domain",
-    "Severe: global delay or >4 SD"
+    "Children born preterm or with low birth weight are at increased risk.",
+    "Perinatal asphyxia is an important cause in facility deliveries.",
+    "Congenital infections such as HIV and syphilis can impair development.",
+    "Cerebral malaria and bacterial meningitis may cause lasting neurological injury.",
+    "Protein-energy malnutrition and micronutrient deficits delay milestones.",
+    "Lead and pesticide exposure are environmental risks in some communities.",
+    "Community-based screening identifies more cases than hospital records alone."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, common causes include perinatal hypoxia, infections, malnutrition, and congenital anomalies. Socio‑economic factors also play a role.",
+   "h": "Aetiology and risk factors",
+   "p": "Causes are divided into perinatal, infectious, nutritional, genetic, congenital, environmental, and social categories. Multiple risks often coexist in low-resource settings.",
    "b": [
-    "Perinatal complications (asphyxia, low birth weight)",
-    "Infections (HIV, malaria, TB, meningitis)",
-    "Malnutrition (protein‑energy, micronutrient)",
-    "Congenital syndromes (trisomy 21, spina bifida)",
-    "Environmental toxins (lead, pesticides)"
+    "Birth asphyxia can cause hypoxic-ischaemic brain injury.",
+    "Preterm birth and low birth weight increase neurological vulnerability.",
+    "Meningitis, encephalitis, and cerebral malaria damage the developing brain.",
+    "Congenital syndromes such as trisomy 21 and spina bifida affect development.",
+    "Severe malnutrition and iodine or iron deficiency impair cognition and motor skills.",
+    "Maternal alcohol or drug use in pregnancy is a preventable risk.",
+    "Lack of stimulation and neglect reduce language and social progress."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Parents report delays in expected skills. Clinicians observe the child’s performance against age norms, noting any asymmetry or regression.",
+   "h": "Pathogenesis: how it develops",
+   "p": "An insult to the developing brain or body disrupts the sequence of skill acquisition, producing observable delay in age-expected milestones. The timing and severity of the insult determine which domains are affected.",
    "b": [
-    "Motor lag: cannot sit independently at 6 months",
-    "Language lag: no single words by 12 months",
-    "Social lag: no eye contact by 9 months",
-    "Cognitive lag: fails to recognize familiar faces by 18 months"
+    "Perinatal asphyxia reduces oxygen to the brain, causing neuronal injury and motor delay.",
+    "Recurrent malaria or meningitis causes inflammation and neuronal loss, leading to regression or plateau.",
+    "Iron deficiency reduces oxygen transport and neurotransmitter production, causing fatigue and poor learning.",
+    "Protein-energy malnutrition limits brain growth, resulting in stunted cognitive and motor progress.",
+    "Congenital malformations disrupt normal neural pathways, producing domain-specific delays.",
+    "Environmental toxins interfere with synapse formation and myelination, reducing processing speed.",
+    "Delayed milestone achievement prompts history, examination, and available investigations to find the cause."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "Developmental delay results from disrupted brain growth and synaptic formation rather than structural brain malformation. Grossly, the brain may show atrophy or delayed myelination; microscopically, there is reduced neuronal density and impaired synaptogenesis in the frontal and temporal lobes. Affected organs include the central nervous system (brain, cerebellum) and, secondarily, musculoskeletal structures due to disuse.",
+   "b": [
+    "Brain growth interruption before age 2 years causes global delay",
+    "Frontal lobe involvement impairs executive function and motor planning",
+    "Temporal lobe delay affects language and memory formation",
+    "Cerebellar hypoplasia presents as ataxia and gait instability",
+    "Reduced synapse formation limits skill acquisition capacity",
+    "Secondary muscle atrophy from prolonged immobility"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children present with failure to achieve age‑appropriate milestones across motor, language, social, and cognitive domains. The pattern of delay helps distinguish global delay from specific deficits. Features are often subtle initially and recognised when caregivers compare the child to peers.",
+   "b": [
+    "Cannot sit unsupported by 8 months indicates motor delay",
+    "No single words by 15 months suggests language delay",
+    "No response to name by 12 months flags social impairment",
+    "Problem solving lag: cannot copy a circle by 3 years",
+    "Social withdrawal or lack of eye contact by 2 years",
+    "Regression of previously acquired skills warrants urgent review"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed perinatal and postnatal history is essential, including birth weight, complications, and early feeding issues. The clinical examination focuses on observing the child's interaction, tone, and milestone achievement in a structured play setting. Developmental screening tools adapted for local context should be used at every well‑child visit.",
+   "b": [
+    "Birth history: asphyxia, prematurity, or low birth weight",
+    "Feeding difficulties in infancy may indicate neurological insult",
+    "Family history of similar delays or consanguinity",
+    "Examine tone: hypertonia or hypotonia localises lesion",
+    "Gross motor: observe sitting, standing, walking attempts",
+    "Language: assess babble, word use, and comprehension"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations aim to identify the underlying cause rather than confirm delay itself. Basic screening includes metabolic and genetic tests; imaging is reserved for focal signs or regression. Results must be interpreted against age‑adjusted reference ranges available locally.",
+   "b": [
+    "Metabolic screen requested if hypotonia and failure to thrive",
+    "Imaging only if focal neurological signs or regression present",
+    "Lead level if exposure risk (pesticides, batteries)",
+    "Chromosomal analysis considered if dysmorphic features",
+    "Thyroid function if growth velocity is slow",
+    "Result interpretation must use age‑specific cut‑offs"
+   ],
    "t": [
     {
-     "a": "Full blood count",
-     "b": "Detects anaemia, infection, or malaria – anaemia can delay development"
+     "a": "Developmental screening tool (e.g. ASQ)",
+     "b": "Answers: is the child meeting age milestones? Result: pass/fail prompts further assessment"
     },
     {
-     "a": "Serum ferritin",
-     "b": "Assesses iron stores – iron deficiency causes cognitive delay"
+     "a": "Cranial ultrasound (infants)",
+     "b": "Answers: structural brain abnormalities? Result: abnormal if ventriculomegaly or cysts seen"
     },
     {
-     "a": "HIV rapid test",
-     "b": "Identifies HIV infection, a common cause of neurodevelopmental delay"
+     "a": "MRI brain (where available)",
+     "b": "Answers: white matter injury, atrophy, malformations? Result: correlates with specific delay type"
     },
     {
-     "a": "Neuroimaging (if available)",
-     "b": "Rules out structural brain lesions such as hydrocephalus"
+     "a": "Blood lead level",
+     "b": "Answers: environmental toxin exposure? Result: >5 µg/dL warrants removal source"
     },
     {
-     "a": "EEG (if available)",
-     "b": "Detects epilepsy, which can impair development"
+     "a": "Basic metabolic panel",
+     "b": "Answers: organ dysfunction causing delay? Result: abnormal if electrolytes or glucose deranged"
+    },
+    {
+     "a": "Genetic testing (where feasible)",
+     "b": "Answers: syndromic cause? Result: identifies specific syndrome for management"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent referral is needed if there is regression, seizures, severe microcephaly, or signs of severe malnutrition.",
+   "h": "Differential diagnosis",
+   "p": "A 10-month-old failing milestones triggers assessment of global versus specific delay. In low-resource settings, common causes include perinatal complications, infections (malaria, TB, meningitis), and malnutrition. Always consider congenital syndromes and environmental toxins.",
    "b": [
-    "Regression of previously acquired skills",
-    "New onset seizures",
-    "Microcephaly <2.5th percentile",
-    "Failure to thrive with weight <5th percentile"
+    "Global delay: multiple domains affected, suggests syndromic or severe global cause.",
+    "Motor delay: cannot sit by 8 months or walk by 18 months; assess tone and reflexes.",
+    "Language delay: no babble by 9 months or no words by 18 months; hearing must be excluded.",
+    "Social delay: no eye contact or social smile by 3 months; autism spectrum consideration.",
+    "Cognitive delay: poor problem solving; consider metabolic or genetic disorders.",
+    "Mixed delay: combination of motor and language; common with malnutrition."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat underlying causes, provide supportive care, and involve multidisciplinary teams. Early intervention improves outcomes.",
+   "h": "Severity and staging",
+   "p": "Delay is quantified by number of domains affected and deviation from norms. In resource-limited settings, adjusted milestones account for nutrition and infection burden. Standard cut-offs use two standard deviations (SD) from mean.",
    "b": [
-    "Treat infections promptly (antibiotics, antimalarials)",
-    "Correct anaemia (iron supplementation)",
-    "Nutritional support (high‑protein diet, vitamin A)",
-    "Referral to physiotherapy for motor delay",
-    "Speech therapy for language delay"
+    "Mild delay: 1–2 domains below expected, each <2 SD.",
+    "Moderate delay: 3 domains affected or >2 SD in one domain.",
+    "Severe delay: global involvement or >4 SD in any domain.",
+    "Regressive loss: loss of attained skills; urgent neurology referral needed.",
+    "Prematurity adjustment: subtract weeks from gestational age up to 2 years.",
+    "Cultural factors: some behaviours may differ; compare with local norms."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular developmental surveillance at well‑child visits. Prevention focuses on maternal health, nutrition, and infection control.",
+   "h": "Management, step by step",
+   "p": "Management targets the underlying cause and supports development. Family-centred care is essential; parents need education and support. Available investigations guide therapy; empirical treatment may be started while awaiting results.",
    "b": [
-    "Vaccination schedule adherence",
-    "Maternal antenatal care",
-    "Breastfeeding promotion",
-    "Screening for congenital infections"
+    "Treat identified cause: antibiotics for infections, supplements for malnutrition.",
+    "Early intervention: physiotherapy, speech therapy, occupational therapy.",
+    "Educate parents on stimulation: play, reading, responsive interaction.",
+    "Refer to specialist: neurology, developmental paediatrics if available.",
+    "Monitor growth: catch-up growth often improves outcomes.",
+    "Follow-up: regular assessment every 3–6 months to track progress."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Developmental delay can be mistaken for intellectual disability or autism spectrum disorder. Early signs differ: delay is global, autism shows social communication deficits.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management addresses specific aetiologies such as seizures, infections, or nutritional deficiencies. Drug choices depend on availability and local resistance patterns. Always monitor for efficacy and adverse effects.",
    "b": [
-    "Intellectual disability: persistent delay beyond 2 SD",
-    "Autism: early social withdrawal, repetitive behaviours"
+    "Iron supplementation: oral ferrous sulfate corrects anaemia; improves energy and cognition.",
+    "Antimalarials (artemisinin-based): treat malaria; rapid clearance of parasitaemia.",
+    "Antibiotics (ceftriaxone): empirical for bacterial meningitis; covers common organisms.",
+    "Anticonvulsants (phenobarbitone): control seizures; monitor sedation and rash.",
+    "Vitamin A: high dose treats xerophthalmia; supports immune function.",
+    "Zinc supplementation: short course for diarrhoea; aids growth and immunity."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Low haemoglobin may be normal in malaria endemic areas; iron deficiency may be masked by inflammation.",
+   "h": "Complications and red flags",
+   "p": "Global developmental delay affects learning, behaviour and independence. Look for red flags such as loss of skills, seizures or failure to thrive, which need urgent assessment.",
    "b": [
-    "CRP elevation can raise ferritin falsely",
-    "Malaria parasitemia may coexist with anaemia"
+    "Vision or hearing loss may mimic delay; screen with age-appropriate tests",
+    "Seizures or abnormal movements signal neurological injury; investigate urgently",
+    "Severe malnutrition compounds delay and worsens outcome",
+    "Loss of previously acquired milestones is a red flag for regression",
+    "Behavioural problems or autism spectrum features may coexist",
+    "Family stress and caregiver burnout are common complications"
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Prenatal care and early stimulation shape outcomes. Breastfeeding supports nutrition and bonding; newborns need early milestone checks. Children require ongoing assessment, especially with chronic illness or HIV.",
+   "b": [
+    "Antenatal infections like HIV or malaria increase risk",
+    "Exclusive breastfeeding for 6 months supports growth",
+    "Newborns should achieve primitive reflexes and alertness",
+    "Children walk independently by 18 months; later needs review",
+    "Adolescents need transition planning and sexuality education",
+    "Kidney or liver disease may cause developmental impairment"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early identification and family support improve prognosis. Primary prevention targets modifiable risks; secondary uses surveillance; tertiary manages established disability with rehabilitation.",
+   "b": [
+    "Promote responsive caregiving and early learning activities",
+    "Screen at 9, 18 and 30 months using available tools",
+    "Vaccinate fully; prevent infections that cause delay",
+    "Physical, occupational and speech therapy improve function",
+    "Prognosis varies; early intervention predicts better outcome",
+    "Coordinate with community health workers for ongoing support"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe regression",
-  "New seizures",
-  "Microcephaly",
-  "Failure to thrive with weight <5th percentile"
+  "No social smile by 3 months",
+  "No head control by 4 months",
+  "No sitting independently by 9 months",
+  "No single words by 18 months",
+  "No walking independently by 18 months",
+  "Loss of any previously acquired skill at any age",
+  "No eye contact or response to name by 9 months"
  ],
  "faq": [
   {
-   "q": "What age is the first milestone for sitting independently?",
-   "a": "Around 6 months"
+   "q": "What are developmental milestones?",
+   "a": "Skills most children achieve by certain ages in movement, speech, play, and social interaction."
   },
   {
-   "q": "Which infection is most common in East Africa that can cause neurodevelopmental delay?",
-   "a": "Malaria and HIV"
+   "q": "Which domains are assessed?",
+   "a": "Gross motor, fine motor, language, social-emotional, and cognitive development."
   },
   {
-   "q": "How often should developmental screening be done in low‑resource settings?",
-   "a": "At every well‑child visit, ideally 6, 9, 12, 18, 24 months"
+   "q": "When should a delay be investigated?",
+   "a": "When a milestone is missed by a wide margin, several domains are affected, or skills are lost."
+  },
+  {
+   "q": "What should be done if a delay is suspected?",
+   "a": "Refer for developmental assessment, hearing and vision testing, and early intervention services."
   }
  ],
  "exam": [
-  "A 10‑month‑old infant cannot sit unsupported. What is the most likely cause? — Consider perinatal hypoxia, infection, malnutrition; rule out congenital anomaly.",
-  "During a ward round you notice a child with delayed language but normal motor skills. What next? — Focus on hearing screen, speech therapy referral, rule out autism.",
-  "A child presents with regression of walking after 2 years. What red flag should prompt urgent referral? — New seizures or microcephaly.",
-  "You have limited access to neuroimaging. How do you assess for structural brain lesions? — Detailed history, physical exam, consider referral to higher centre.",
-  "An infant has microcephaly and severe motor delay. Which infection should you screen for? — Congenital TORCH infections, especially CMV.",
-  "A child with developmental delay is on iron supplements but still anaemic. What could explain this? — Inflammation raising ferritin, malaria, or malabsorption."
+  "Define developmental delay — failure to reach expected milestones in one or more domains by the usual age",
+  "List the five developmental domains — gross motor, fine motor, language, social-emotional, cognitive",
+  "Give normal motor milestones — head control by 4 months, sitting independently by 6–8 months, walking independently by 12–18 months",
+  "Give normal language milestones — babbling by 6–9 months, single words by 12–15 months, two-word phrases by 24 months",
+  "Give normal social milestones — social smile by 6–8 weeks, stranger anxiety around 9 months",
+  "Describe how to take a developmental history — ask about age at each milestone, regression, and parental concerns",
+  "Describe the examination — observe play, posture, tone, eye contact, and interaction with caregiver",
+  "List common causes — perinatal asphyxia, low birth weight, infections such as meningitis, malnutrition, congenital syndromes, toxins such as lead",
+  "Outline initial investigations — hearing and vision assessment, thyroid function, karyotype if dysmorphic, neuroimaging if indicated",
+  "Explain management — treat underlying cause, early stimulation, physiotherapy, speech therapy, family support",
+  "Distinguish delay from regression — regression means loss of acquired skills and suggests neurological or metabolic disease",
+  "Describe red flags — no head control by 4 months, no sitting by 9 months, no words by 18 months, no walking by 18 months, any skill loss"
+ ],
+ "mcqs": [
+  {
+   "q": "A 10-month-old infant cannot sit independently. What is the most likely underlying cause in a low-resource setting?",
+   "o": [
+    "Hypothyroidism",
+    "Cerebral palsy",
+    "Severe acute malnutrition",
+    "Autism spectrum disorder",
+    "Rickets"
+   ],
+   "a": 2,
+   "e": "Severe acute malnutrition is the most common cause of global developmental delay in low-resource settings. Hypothyroidism and cerebral palsy are less common. Autism and rickets typically present with different primary features."
+  },
+  {
+   "q": "A 2-year-old child has no words. What is the expected milestone for this age?",
+   "o": [
+    "Combine two words",
+    "Use >50 words",
+    "Follow two-step commands",
+    "Name three objects",
+    "Use sentences of >3 words"
+   ],
+   "a": 1,
+   "e": "By 2 years, children typically use >50 words and combine two words. Combining two words is a 30-month milestone. Naming three objects and following two-step commands are typically achieved later."
+  },
+  {
+   "q": "A 5-year-old child cannot throw a ball overhand. What milestone is typically achieved by age 4?",
+   "o": [
+    "Hops on one foot",
+    "Copies a square",
+    "Throws a ball overhand",
+    "Draws a person with body",
+    "Uses the toilet independently"
+   ],
+   "a": 2,
+   "e": "Throwing a ball overhand typically emerges around 3-4 years. Hopping on one foot is usually achieved by 4-5 years. Copying a square and drawing a person with body are 5-6 year milestones."
+  },
+  {
+   "q": "A 6-year-old child cannot copy a cross. What is the likely developmental level?",
+   "o": [
+    "3-4 years",
+    "5-6 years",
+    "7-8 years",
+    "9-10 years",
+    "11-12 years"
+   ],
+   "a": 0,
+   "e": "Copying a cross is a 3-4 year milestone. Inability to copy a cross at 6 years suggests a significant motor delay. Copying a triangle and square are 5-6 year milestones."
+  },
+  {
+   "q": "A 9-year-old child cannot dress independently. What milestone is typically achieved by age 7?",
+   "o": [
+    "Ties shoelaces",
+    "Buttons clothes",
+    "Dresses/undresses independently",
+    "Manages zipper",
+    "Handwashes independently"
+   ],
+   "a": 2,
+   "e": "Dressing independently is typically achieved by 5-6 years. Tying shoelaces and managing zippers are 7-8 year milestones. Handwashing independently is usually mastered by 7-8 years."
+  },
+  {
+   "q": "A 12-year-old adolescent cannot use the toilet independently. What milestone is typically achieved by age 5?",
+   "o": [
+    "Toilet training",
+    "Night dryness",
+    "Menstruation management",
+    "Puberty changes",
+    "Growth spurt"
+   ],
+   "a": 0,
+   "e": "Independent toileting is a 3-5 year milestone. Nighttime dryness typically follows bladder control. Puberty and growth spurts are adolescent milestones unrelated to toileting independence."
+  },
+  {
+   "q": "A 10-month-old infant cannot sit independently and has no babble. Which domain is primarily delayed?",
+   "o": [
+    "Gross motor",
+    "Fine motor",
+    "Expressive language",
+    "Social",
+    "Cognitive"
+   ],
+   "a": 0,
+   "e": "Independent sitting by 6 months is a gross motor milestone; failure at 10 months indicates gross motor delay. Language delay is defined by absent single words at 12 months, not absent babble alone."
+  },
+  {
+   "q": "A 2-year-old has no single words and poor eye contact. Which is the most likely first cause group?",
+   "o": [
+    "Perinatal complications",
+    "Infections",
+    "Malnutrition",
+    "Congenital syndromes",
+    "Environmental toxins"
+   ],
+   "a": 0,
+   "e": "Perinatal complications such as asphyxia and low birth weight are the most likely first cause group. Infections, malnutrition, syndromes and toxins are important but listed after perinatal causes."
+  },
+  {
+   "q": "A child shows delay in three developmental domains. How is severity staged?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Profound",
+    "Normal"
+   ],
+   "a": 1,
+   "e": "Delay in three or more domains is moderate severity. Mild is one to two domains under two standard deviations; severe is global delay or greater than four standard deviations."
+  },
+  {
+   "q": "A 9-month-old has not achieved object permanence. Which cognitive milestone is delayed?",
+   "o": [
+    "Object permanence",
+    "Problem solving",
+    "Babble",
+    "First words",
+    "Eye contact"
+   ],
+   "a": 0,
+   "e": "Object permanence is the cognitive milestone of knowing hidden objects still exist. Babble and first words are language; eye contact is social."
+  },
+  {
+   "q": "A 6-year-old cannot hop on one foot. Which late childhood milestone is delayed?",
+   "o": [
+    "Gross motor",
+    "Fine motor",
+    "Expressive language",
+    "Social",
+    "Cognitive"
+   ],
+   "a": 0,
+   "e": "Hopping on one foot is a gross motor milestone expected in late childhood. Fine motor involves drawing and writing; language and social milestones differ."
+  },
+  {
+   "q": "A 7-year-old has delayed milestones and suspected lead exposure. Which management step is key?",
+   "o": [
+    "Treat underlying cause",
+    "Give vitamins only",
+    "Observe for six months",
+    "Start antiretrovirals",
+    "Refer for surgery"
+   ],
+   "a": 0,
+   "e": "Management focuses on treating underlying causes such as toxin exposure and supporting families. Vitamins, observation, antiretrovirals and surgery are not first-line without specific indications."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline the motor milestones expected in a typically developing 6-month-old infant.",
+   "marks": 5,
+   "answer": "A 6-month-old infant should be able to sit with support and briefly without hands. When prone, the infant lifts the head and chest using extended elbows (propped on forearms). Rolling from supine to prone and vice versa typically occurs by 6 months."
+  },
+  {
+   "q": "List three key social milestones expected by 12 months of age.",
+   "marks": 5,
+   "answer": "By 12 months, an infant typically responds to their own name, uses gestures such as waving goodbye, and exhibits stranger anxiety or wariness with unfamiliar caregivers."
+  },
+  {
+   "q": "Describe the language milestones expected in a 2-year-old child.",
+   "marks": 5,
+   "answer": "A 2-year-old typically uses at least 50 single words and combines two words into simple phrases (e.g., 'more milk'). The child follows simple one-step commands and points to body parts when named."
+  },
+  {
+   "q": "Identify four risk factors for developmental delay in a 10-month-old infant presenting with poor weight gain and no eye contact.",
+   "marks": 5,
+   "answer": "Risk factors include perinatal complications (asphyxia, prematurity), chronic infections (HIV, malaria, TB), malnutrition (protein-energy deficiency), and congenital syndromes (e.g., Down syndrome)."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the developmental milestones in late childhood (6 to 11 years), including key domains and red flags for delay.",
+   "marks": 20,
+   "answer": "Motor Development (6 marks): By age 6, children can hop on one foot and copy a triangle. By age 9, they master skipping and tying shoelaces. By age 11, complex motor skills like handwriting and riding a bicycle emerge. Red flags include inability to walk by 18 months, failure to jump by 3 years, or loss of previously acquired motor skills. Language and Communication (6 marks): By age 6, children use complex sentences and tell stories. By age 9, they understand multi-step commands and read age-appropriate text. By age 11, they grasp metaphors and abstract language. Red flags include inability to speak in two-word phrases by age 2, unclear speech beyond age 3, or social withdrawal due to communication difficulties. Cognitive and Academic (4 marks): School-age children develop logical thinking and problem-solving skills. By age 6, they count to 10 and name colors. By age 9, they perform addition and subtraction. By age 11, they understand time concepts and use a dictionary. Academic red flags include specific learning disabilities (dyslexia, dyscalculia) or intellectual disability indicated by persistent failure to grasp age-appropriate concepts. Social and Emotional (4 marks): Children develop peer relationships and understand rules. By age 6, they take turns and show empathy. By age 9, they form close friendships and negotiate conflicts. By age 11, they seek independence from parents and experience early puberty-related emotional changes. Red flags include persistent inability to make friends, excessive aggression, or extreme withdrawal. Investigation and Management (4 marks): Assessment involves structured milestone checklists, developmental screening tools, and history taking. Investigations are guided by suspected causes (e.g., genetic testing for syndromic features, neuroimaging for motor delay). Management includes early intervention therapies (physiotherapy, speech therapy), educational support, and addressing underlying medical conditions. Family counseling and community health worker support are essential in low-resource settings."
+  },
+  {
+   "q": "Outline the causes, mechanism, features, investigations, management, and complications of global developmental delay in a child presenting in a low-resource setting.",
+   "marks": 20,
+   "answer": "Causes (4 marks): The most common causes in low-resource settings are perinatal complications (birth asphyxia, prematurity), infectious diseases (HIV, malaria, tuberculosis, meningitis), malnutrition (protein-energy deficiency, micronutrient deficiencies such as iodine and iron), and congenital anomalies (e.g., Down syndrome, spina bifida). Environmental toxins like lead poisoning are increasingly recognized. Mechanism (3 marks): Global developmental delay results from disrupted brain development or function due to genetic, prenatal, perinatal, or postnatal insults. The mechanism varies by cause, involving structural brain abnormalities, neuronal injury from hypoxia-ischemia, chronic inflammation from infection, or nutrient deprivation affecting myelination and synaptogenesis. Features (4 marks): Presents with lag across multiple domains: motor (cannot sit by 8 months, no walking by 18 months), language (no words by 18 months, poor comprehension), social (no eye contact, limited interaction), and cognitive (failure to explore environment, lack of cause-effect understanding). Features may include seizures, microcephaly, or dysmorphic features depending on the etiology. Investigations (3 marks): History and examination are prioritized. Investigations include developmental screening tools, basic blood tests (CBC, electrolytes, lead level if available), thyroid function tests, and neuroimaging (CT or MRI where available). Genetic counseling and screening for infections (HIV, syphilis) are indicated. Management (4 marks): Management focuses on treating the underlying cause (e.g., antiretrovirals for HIV, antimalarials for malaria, nutritional rehabilitation). Early intervention is critical: physiotherapy for motor milestones, speech and language therapy, and educational support. Family counseling and community health worker involvement support the child's development. In low-resource settings, task-shifting to nurses and community workers is essential. Complications (6 marks): Complications include academic underachievement, social isolation, increased risk of behavioral problems (ADHD, autism spectrum features), and dependence on caregivers. Severe delay may lead to institutionalization. Secondary complications include malnutrition from feeding difficulties, recurrent infections due to poor mobility, and increased mortality in resource-poor settings. Long-term outcomes vary by etiology, but early intervention significantly improves functional outcomes and quality of life."
+  }
  ],
  "related": [
-  "Neurodevelopmental Disorders",
-  "Early Intervention Services",
-  "Maternal Nutrition",
-  "Infectious Causes of Delirium",
-  "Growth Monitoring",
-  "Screening for Autism",
-  "Physical Therapy in Pediatrics"
+  "Cerebral palsy",
+  "Autism spectrum disorder",
+  "Intellectual disability",
+  "Down syndrome",
+  "Hearing impairment",
+  "Newborn jaundice",
+  "Early childhood nutrition",
+  "Immunisation schedule"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-06",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

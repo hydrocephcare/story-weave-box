@@ -1,184 +1,479 @@
 {
  "medical": true,
+ "clinicalScope": "Fibrotic narrowing of the urethra causing obstructive urinary symptoms in males",
  "title": "Urethral Stricture",
  "subject": "Surgery",
- "summary": "Urethral stricture is scar‑induced narrowing of the urethra that impedes urine flow. In low‑resource settings it often follows infection, trauma or surgery. Diagnosis relies on history, exam and simple imaging; treatment ranges from dilatation to urethroplasty.",
+ "summary": "A urethral stricture is a scar-induced narrowing of the urethra that blocks urine flow. It commonly affects men and is a frequent cause of urinary retention and recurrent infections in East Africa.",
  "aka": [
-  "Urethral stenosis",
-  "Urethral narrowing"
+  "Urethral stricture disease"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Fibrotic narrowing blocking urine flow"
+  },
+  {
+   "a": "Main cause",
+   "b": "Infection or trauma in East Africa"
+  },
+  {
+   "a": "Key sign",
+   "b": "Weak, split urinary stream"
+  },
+  {
+   "a": "Main risk",
+   "b": "Urinary retention and infection"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A urethral stricture is fibrosis of the urethral epithelium and surrounding corpus spongiosum, producing a narrowing that resists antegrade urine flow. In East Africa, common causes are traumatic injury, post‑operative scarring, and infections such as schistosomiasis or HIV‑associated urethritis.",
+   "h": "Definition and classification",
+   "p": "A urethral stricture is a fibrotic narrowing of the urethral lumen causing obstructive voiding symptoms. They are classified as anterior (bulbar) or posterior (penile/membranous) based on location.",
    "b": [
-    "Fibrosis of urethral wall + spongiosum",
-    "Narrowing leads to obstructive symptoms"
+    "Fibrosis replaces normal urethral epithelium and corpus spongiosum",
+    "Anterior strictures occur in the bulbar urethra (most common)",
+    "Posterior strictures involve the penile or membranous urethra",
+    "Classification guides treatment choice and prognosis",
+    "Short strictures (<2cm) have better surgical outcomes",
+    "Recurrent strictures may need urethroplasty or diversion"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Urethral strictures are more common in males and prevalence varies by region. In East Africa, infectious and iatrogenic causes dominate the patient profile.",
+   "b": [
+    "More common in males, peak incidence 30-50 years",
+    "East Africa: high incidence from chronic infection",
+    "Sexually transmitted infections are a major risk factor",
+    "Catheterisation and instrumentation are common iatrogenic causes",
+    "Rural hospitals see more trauma-related strictures",
+    "Exact prevalence figures vary by study setting"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Strictures result from injury to the urethral mucosa triggering a fibrotic healing response. Common causes in East Africa include infection and trauma.",
+   "b": [
+    "Sexually transmitted infections (e.g. chlamydia, gonorrhoea)",
+    "Pelvic fracture with urethral disruption",
+    "Catheterisation or instrumentation injury",
+    "Previous urethral surgery or catheter use",
+    "Lichen sclerosus et atrophicus (BXO) is a non-infectious cause",
+    "Unknown aetiology in a minority of cases"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Mucosal injury triggers inflammation and a dysregulated wound healing response. Fibrosis contracts, narrowing the lumen and obstructing urine flow.",
+   "b": [
+    "Urethral trauma or infection damages the epithelium",
+    "Inflammatory cells infiltrate the submucosa",
+    "Fibroblasts proliferate and deposit collagen",
+    "Collagen contraction narrows the urethral lumen",
+    "Obstructive symptoms appear as lumen decreases",
+    "Complete obstruction may develop if stricture is severe"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "A urethral stricture is fibrosis (scarring) of the urethral epithelium and the surrounding corpus spongiosum, producing a narrowing that causes resistance to the antegrade flow of urine. Grossly, the urethral wall shows circumferential fibrosis, smooth muscle atrophy, and luminal narrowing. Microscopically, there is dense collagen deposition, chronic inflammatory cell infiltration, and replacement of normal urothelium and corpus spongiosum by fibrous tissue.",
+   "b": [
+    "Fibrosis replaces normal urethral epithelium and corpus spongiosum",
+    "Circumferential scarring narrows the urethral lumen",
+    "Chronic inflammation and collagen deposition are hallmarks",
+    "Loss of smooth muscle contributes to obstruction",
+    "Fibrous tissue may extend into surrounding pelvic structures",
+    "Repeated injury triggers progressive fibrotic remodeling"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with lower urinary tract symptoms due to obstructed urine flow. The stricture may be congenital or acquired, and the location (posterior vs anterior) influences symptom pattern and treatment options.",
+   "b": [
+    "Slow, weak urinary stream is the most common presenting complaint",
+    "Straining to void or incomplete bladder emptying occurs",
+    "Intermittent spraying or splitting of the urine stream may be seen",
+    "Palpable bladder after voiding suggests significant obstruction",
+    "Recurrent urinary tract infections can develop secondary to stasis",
+    "Blood at the urethral meatus may indicate trauma or malignancy"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed history of prior instrumentation, trauma, infection, or sexually transmitted disease is essential. Abdominal and genital examination localises the stricture and assesses for complications such as bladder distension or meatal pathology.",
+   "b": [
+    "Ask about prior urethral catheterisation, instrumentation, or surgery",
+    "Document any history of pelvic fracture or straddle injury",
+    "Enquire about sexually transmitted infections or balanitis",
+    "Examine the abdomen for a palpable distended bladder",
+    "Inspect the meatus for discharge, meatal stenosis, or blood",
+    "Palpate the perineum for tenderness or induration suggesting stricture"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigation aims to confirm the diagnosis, determine the location and length of the stricture, and exclude urethral cancer. Imaging and endoscopic findings guide management decisions.",
+   "b": [
+    "Urethrogram (retrograde or voiding) shows the site and length of the narrowing",
+    "A filling defect or abrupt cutoff on urethrogram indicates a stricture",
+    "Cystoscopy visualises the stricture, rules out cancer, and allows biopsy",
+    "Flow rate measurement documents functional obstruction; reduced values support diagnosis",
+    "Ultrasound bladder scan post-void assesses residual urine volume",
+    "Urine culture excludes infection before considering endoscopic intervention"
    ],
    "t": [
     {
-     "a": "History of dysuria, weak stream, post‑void dribble",
-     "b": "Does the patient have obstructive voiding symptoms? A positive history suggests a stricture."
+     "a": "Urethrogram",
+     "b": "Answers: where and how long is the stricture? Result: filling defect or abrupt cutoff confirms diagnosis"
     },
     {
-     "a": "Digital rectal exam (DRE)",
-     "b": "Can you feel a hard, irregular bladder base or a palpable urethral stricture? A hard bladder base indicates obstruction."
+     "a": "Cystoscopy",
+     "b": "Answers: is the stricture benign or malignant? Result: visual stricture with possible biopsy"
     },
     {
-     "a": "Voiding cystourethrogram (VCUG)",
-     "b": "Shows the site and length of narrowing; a contrast leak or delayed flow confirms a stricture."
+     "a": "Flow rate",
+     "b": "Answers: is there objective obstruction? Result: reduced ml/s supports stricture diagnosis"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A urethral stricture is scarring of the urethra and its surrounding spongy tissue that narrows the urine channel and blocks forward urine flow. It must be separated from other causes of poor stream, straining, retention or urinary infection in men.",
+   "b": [
+    "Benign prostatic hyperplasia causes weak stream and retention in older men without urethral scarring.",
+    "Bladder neck obstruction gives similar voiding symptoms but the narrowing is at the bladder outlet.",
+    "Urethral stones cause pain and interrupted stream and may be felt at the meatus.",
+    "Urethral carcinoma presents with a stricture-like picture plus bleeding or a mass.",
+    "Neurogenic bladder causes retention with normal urethral caliber on imaging.",
+    "Urethritis causes burning and discharge but not fixed narrowing."
+   ],
+   "t": [
+    {
+     "a": "Retrograde urethrogram",
+     "b": "Shows the site, length and severity of the urethral narrowing."
     },
     {
-     "a": "Urethroscopy",
-     "b": "Direct visualization of the stricture; useful when imaging is unavailable."
+     "a": "Uroflowmetry",
+     "b": "Confirms low flow rate and a plateau or staccato pattern typical of obstruction."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Strictures are staged by length and location. The most widely used system is the American Urological Association (AUA) grading: Grade I (≤2 cm), Grade II (2–5 cm), Grade III (>5 cm).",
+   "p": "Severity is judged by symptoms, flow rate, post-void residual urine and stricture length on imaging. Short bulbar strictures are easier to treat than long pan-urethral or recurrent strictures.",
    "b": [
-    "Grade I – short, distal",
-    "Grade II – moderate length",
-    "Grade III – long, proximal"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings the leading causes are:",
-   "b": [
-    "Traumatic injury (e.g., straddle injuries, catheterisation complications)",
-    "Post‑operative scarring (cystoscopy, TURP)",
-    "Infections (schistosomiasis, HIV‑related urethritis, bacterial UTI)",
-    "Herbal or traditional remedies causing local inflammation"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report a weak, intermittent stream, straining to void, post‑void dribble, and sometimes urinary retention. Pain is uncommon unless infection or bladder distension occurs.",
-   "b": [
-    "Weak, intermittent stream",
-    "Post‑void dribble",
-    "Urinary retention in severe cases"
+    "Mild: reduced stream with little residual urine and no infection.",
+    "Moderate: straining, incomplete emptying and raised post-void residual urine.",
+    "Severe: acute retention, recurrent infection, stones or bladder damage.",
+    "Short stricture: under two centimetres, often managed with dilatation.",
+    "Long stricture: over two centimetres, more likely to need surgery.",
+    "Recurrent stricture: returns after treatment and carries a worse prognosis."
    ],
    "t": [
     {
-     "a": "Urine dipstick",
-     "b": "Rule out infection; a positive nitrite or leukocyte esterase suggests concurrent UTI."
-    },
-    {
-     "a": "Serum creatinine",
-     "b": "Elevated levels indicate chronic obstruction leading to renal impairment."
+     "a": "Post-void residual ultrasound",
+     "b": "Measures urine left in the bladder after voiding; high values indicate significant obstruction."
     }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use the simplest tests available; if advanced imaging is lacking, rely on clinical exam and bedside ultrasound.",
-   "t": [
-    {
-     "a": "VCUG",
-     "b": "Shows site, length, and severity of narrowing."
-    },
-    {
-     "a": "Urethroscopy",
-     "b": "Direct assessment of the stricture; useful when VCUG is unavailable."
-    },
-    {
-     "a": "Ultrasound of kidneys and bladder",
-     "b": "Detect hydronephrosis and bladder wall thickness."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed if the patient has acute urinary retention, fever, or signs of sepsis. Complications include recurrent UTIs, bladder stones, and renal failure.",
+   "h": "Management, step by step",
+   "p": "Treatment depends on symptoms, stricture length, cause and available resources. Start with the least invasive option and escalate if it fails or complications arise.",
    "b": [
-    "Acute retention",
-    "Fever or chills",
-    "Renal dysfunction (elevated creatinine)"
+    "Observe asymptomatic short strictures with normal flow and no infection.",
+    "Urethral dilatation widens the stricture temporarily using graduated instruments.",
+    "Optical internal urethrotomy cuts the scar under direct vision and is used for short strictures.",
+    "Urethroplasty removes or grafts the scarred segment and gives the best lasting cure.",
+    "Suprapubic catheter drains the bladder when acute retention cannot be relieved.",
+    "Treat urinary infection with antibiotics guided by local sensitivity patterns."
    ],
    "t": [
     {
-     "a": "Urine culture",
-     "b": "Positive culture indicates infection; treat before definitive surgery."
-    },
-    {
-     "a": "Serum creatinine",
-     "b": "A rise >0.3 mg/dL in 48 h suggests acute kidney injury."
+     "a": "Cystoscopy",
+     "b": "Confirms stricture location and excludes associated bladder pathology."
     }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then relieve obstruction. In low‑resource settings, options are limited to urethral dilatation, internal urethrotomy, or simple urethroplasty if facilities allow.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs are adjuncts: antibiotics treat infection and analgesics ease pain during procedures. No drug reverses urethral fibrosis.",
    "b": [
-    "Treat infection with appropriate antibiotics"
+    "Ciprofloxacin blocks bacterial DNA gyrase, stopping DNA replication and cell division.",
+    "It is absorbed orally, metabolised in the liver and eliminated mainly by the kidneys.",
+    "Adverse effects include nausea, diarrhoea, tendon pain and QT prolongation.",
+    "Avoid in pregnancy, in tendon disease and with known quinolone allergy.",
+    "Interacts with theophylline and warfarin, raising their levels and toxicity risk.",
+    "Monitor renal function, tendon symptoms and signs of Clostridioides difficile colitis."
    ],
    "t": [
     {
-     "a": "Dilatation",
-     "b": "Alleviates obstruction; repeat if recurrence."
-    },
-    {
-     "a": "Internal urethrotomy",
-     "b": "Incision of the scar; success higher for short strictures."
-    },
-    {
-     "a": "Urethroplasty",
-     "b": "Preferred for long or recurrent strictures; requires surgical expertise."
+     "a": "Paracetamol",
+     "b": "Reduces pain by inhibiting central prostaglandin synthesis; safe when liver is normal."
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Patients should be reviewed at 3, 6, and 12 months post‑treatment. Prevention focuses on aseptic catheterisation and prompt treatment of urethral infections.",
+   "h": "Complications and red flags",
+   "p": "Urethral stricture causes progressive urinary obstruction and carries risks of bladder damage, infection, and sexual dysfunction. Red flags include acute urinary retention, sepsis, or new-onset erectile dysfunction.",
    "b": [
-    "Regular follow‑up cystoscopy if possible"
-   ],
-   "t": [
-    {
-     "a": "Repeat VCUG",
-     "b": "At 6 months to assess patency."
-    },
-    {
-     "a": "Urine dipstick",
-     "b": "Every visit to detect infection early."
-    }
+    "Urinary retention may require catheterisation or surgical intervention",
+    "Recurrent urinary tract infections due to incomplete bladder emptying",
+    "Erectile dysfunction occurs in 30 to 60 percent of cases",
+    "Bladder stones can form secondary to stasis and obstruction",
+    "Urethral rupture may occur during instrumentation or trauma",
+    "Proximal strictures carry higher risk of bladder decompensation"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management must be tailored to physiological state and comorbidities to avoid worsening obstruction or impairing healing.",
+   "b": [
+    "Pregnancy: rare but stricture may worsen as uterus compresses urethra",
+    "Breastfeeding: safe to proceed with treatment; avoid medications that suppress lactation",
+    "Newborns and children: congenital strictures often present as meatal stenosis or posterior urethral valves",
+    "Older people: comorbidities like BPH may mask or mimic stricture symptoms",
+    "Kidney disease: obstruction risks renal function decline; monitor creatinine",
+    "Liver disease: coagulopathy increases risk of bleeding during urethral procedures",
+    "HIV: higher incidence of sexually acquired strictures; screen for other STIs"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term outcome depends on stricture location, length, and aetiology; urological follow-up is mandatory to detect recurrence.",
+   "b": [
+    "Primary prevention: safe sexual practices and prompt treatment of urethritis",
+    "Secondary prevention: clean intermittent catheterisation technique if required",
+    "Tertiary prevention: regular urodynamic surveillance after surgical repair",
+    "Vaccination: HPV vaccine may reduce infection-related stricture risk",
+    "Screening: annual urinary flow rate and post-void residual in high-risk groups",
+    "Prognosis: recurrence rates up to 50 percent after urethrotomy; longer strictures have worse outcomes"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Acute urinary retention with inability to pass urine",
-  "Fever or chills suggesting infection",
-  "Elevated serum creatinine indicating renal impairment"
+  "Inability to pass urine with a distended, painful bladder",
+  "Visible blood at the urethral meatus",
+  "Fever and rigors with urinary symptoms"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of urethral stricture in East Africa?",
-   "a": "Traumatic injury and infections such as schistosomiasis and HIV‑related urethritis are the leading causes."
+   "q": "What is a urethral stricture?",
+   "a": "Fibrosis (scarring) causing narrowing of the urethra, blocking urine flow."
   },
   {
-   "q": "How do you differentiate a stricture from BPH at the bedside?",
-   "a": "A hard, irregular bladder base on DRE and a palpable stricture on urethroscopy suggest a stricture; BPH usually has a smooth, enlarged prostate."
+   "q": "What causes a urethral stricture?",
+   "a": "Trauma, infection, instrumentation, or lichen sclerosus; commonest in East Africa is iatrogenic or infectious."
   },
   {
-   "q": "Why is antibiotic therapy important before surgery?",
-   "a": "It eradicates infection, reducing the risk of postoperative wound infection and stricture recurrence."
+   "q": "How is a urethral stricture diagnosed?",
+   "a": "History of obstructive voiding; confirmed by urethroscopy or retrograde urethrogram."
   }
  ],
  "exam": [
-  "What is the first investigation you would order in a patient with suspected urethral stricture? — PVR by bladder scan to confirm obstruction.",
-  "Which treatment is preferred for a short, distal stricture? — Internal urethrotomy, as it has a high success rate for short lesions.",
-  "How would you manage a patient who cannot afford a VCUG? — Use urethroscopy or repeat dilatation and clinical follow‑up.",
-  "What red flag would prompt urgent catheterisation? — Acute urinary retention with a palpable, tense bladder.",
-  "Why should you treat infection before definitive surgery? — Infection increases the risk of wound healing problems and stricture recurrence.",
-  "How do you differentiate a urethral stricture from a bladder neck contracture? — Location on VCUG or urethroscopy; bladder neck contracture is proximal to the bladder outlet.",
-  "What is the most common complication of untreated urethral stricture? — Chronic obstruction leading to hydronephrosis and renal failure."
+  "How do you examine a patient with suspected urethral stricture? — Look for a distended painful bladder; palpate the perineum for tenderness or a stricture; perform a digital rectal exam to assess prostate size and consistency; urine dipstick for blood or infection; post-void residual volume by ultrasound if available.",
+  "What distinguishes a urethral stricture from BPH obstruction? — Stricture usually has a shorter history of progressive symptoms; digital rectal exam typically shows a normal-sized prostate; urine flow rate pattern may differ; imaging may show a localized narrowing versus diffuse bladder neck obstruction.",
+  "Why is a retrograde urethrogram the gold standard investigation? — It visualizes the exact location, length, and complexity of the stricture; distinguishes anterior from posterior strictures; essential before planning surgical repair.",
+  "When would you attempt urethral dilation versus surgical repair? — Dilation is for short, soft strictures or as a temporary measure; surgical repair (urethroplasty) is for long, recurrent, or complex strictures; choice depends on stricture length and location.",
+  "Which antibiotic covers typical urinary pathogens pre-operatively? — Co-amoxiclav or a fluoroquinolone if no resistance; avoid if allergy; cover against Enterococcus if severe.",
+  "Why is strict glycemic control important in diabetic patients with urethral stricture? — Reduces risk of recurrent infection and poor wound healing after intervention.",
+  "What are the long-term complications of untreated urethral stricture? — Urinary retention, recurrent UTIs, bladder calculi, renal impairment from obstruction, and meatal stenosis.",
+  "Describe the role of lichen sclerosus in causation. — A chronic sclerosing skin disease causing progressive urethral narrowing; usually involves the glans and prepuce; requires early dermatological input and careful surgical planning."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man presents with a 3-month history of a weak urinary stream and spraying of urine. He reports no history of trauma. Which of the following is the most common cause of this condition in young men in low-resource settings?",
+   "o": [
+    "Benign prostatic hyperplasia",
+    "Urethral stricture disease",
+    "Bladder neck contracture",
+    "Prostate cancer",
+    "Neurogenic bladder"
+   ],
+   "a": 1,
+   "e": "Urethral stricture disease is the most common cause of obstructive urinary symptoms in young men, particularly in low-resource settings where infectious and inflammatory aetiologies are prevalent. BPH typically presents in older men."
+  },
+  {
+   "q": "During examination of a patient suspected of having a urethral stricture, which finding would most strongly suggest the diagnosis?",
+   "o": [
+    "Suprapubic tenderness with bladder distension",
+    "Palpable cord-like stricture on urethral meatal examination",
+    "Blood at the urethral meatus without trauma",
+    "Perineal ecchymosis",
+    "Urinary incontinence on Valsalva"
+   ],
+   "a": 1,
+   "e": "A palpable cord-like stricture at the urethral meatus is a classic clinical sign of a urethral stricture. The other options suggest different pathologies: suprapubic tenderness suggests retention; blood at meatus suggests injury; perineal ecchymosis suggests trauma; incontinence suggests neurogenic or sphincteric causes."
+  },
+  {
+   "q": "Which investigation is the gold standard for confirming the diagnosis and determining the location and length of a urethral stricture?",
+   "o": [
+    "Routine urinalysis and culture",
+    "Ultrasound bladder scan post-void",
+    "Urethrography (retrograde or voiding)",
+    "Cystoscopy alone",
+    "Serum PSA estimation"
+   ],
+   "a": 2,
+   "e": "Urethrography (retrograde or voiding) is the gold standard imaging investigation for urethral strictures, providing detailed anatomical information. Cystoscopy is essential for direct visualisation but urethrography defines the extent. Urinalysis and PSA are supportive but not diagnostic."
+  },
+  {
+   "q": "A patient presents with a history of pelvic fracture trauma 6 weeks ago followed by progressive difficulty in passing urine. Which type of urethral injury is most likely?",
+   "o": [
+    "Bladder rupture",
+    "Urethral stricture due to scarring",
+    "Urethral diverticulum",
+    "Neurogenic bladder",
+    "Bladder neck injury"
+   ],
+   "a": 1,
+   "e": "Pelvic fractures can cause urethral disruption, and the subsequent formation of a stricture due to scarring is a well-known delayed complication. Bladder rupture typically presents with immediate haematuria and perineal swelling. Neurogenic bladder would have a different history."
+  },
+  {
+   "q": "In a patient with a urethral stricture, which of the following complications carries the highest morbidity if left untreated?",
+   "o": [
+    "Urinary tract infection",
+    "Bladder calculi",
+    "Chronic kidney disease",
+    "Erectile dysfunction",
+    "Stress urinary incontinence"
+   ],
+   "a": 2,
+   "e": "Chronic urinary outflow obstruction from a stricture can lead to bladder decompensation and hydronephrosis, ultimately causing chronic kidney disease. While infections and stones are common, renal impairment represents the most significant long-term morbidity."
+  },
+  {
+   "q": "A 40-year-old uncircumcised man presents with progressive phimosis, white atrophic patches on the glans, and a history of recurrent urinary tract infections. Which condition is most likely?",
+   "o": [
+    "Urethral stricture",
+    "Lichen sclerosus et atrophicus (BXO)",
+    "Balanitis thrush",
+    "Psoriatic dermatitis",
+    "Contact dermatitis"
+   ],
+   "a": 1,
+   "e": "Lichen sclerosus et atrophicus (BXO) classically presents with progressive phimosis, white sclerotic patches on the glans, and recurrent UTIs. It is a significant cause of urethral stricture. The other options do not typically feature this specific combination of white atrophic patches and progressive phimosis."
+  },
+  {
+   "q": "A 35-year-old man presents with a 3-month history of a weak urinary stream and spraying. He reports a previous urethral injury 5 years ago. What is the most likely cause of his urethral stricture?",
+   "o": [
+    "Benign prostatic hyperplasia",
+    "Lichen sclerosus et atrophicus",
+    "Previous urethral injury",
+    "Prostate cancer",
+    "Bladder neck contracture"
+   ],
+   "a": 2,
+   "e": "Urethral stricture is most commonly caused by trauma or instrumentation. A remote history of urethral injury is a classic aetiology. BPH causes bladder outlet obstruction, not typically a primary stricture. Lichen sclerosus is a cause but less common than trauma in this context."
+  },
+  {
+   "q": "Which clinical feature most strongly suggests a urethral stricture rather than BPH in a middle-aged man?",
+   "o": [
+    "Spraying of the urine stream",
+    "Nocturia and urgency",
+    "Decreased force of stream only",
+    "Feeling of incomplete bladder emptying",
+    "Pain on urination"
+   ],
+   "a": 0,
+   "e": "Spraying or splitting of the stream is a hallmark of a distal urethral stricture. BPH typically causes a gradual decrease in stream force without spraying. Nocturia and urgency are more typical of BPH or overactive bladder."
+  },
+  {
+   "q": "A patient with a urethral stricture presents with recurrent urinary tract infections. What is the underlying mechanism?",
+   "o": [
+    "Urinary retention leading to stasis",
+    "Neurogenic bladder dysfunction",
+    "Bladder stone formation",
+    "Ureteric obstruction",
+    "Erectile dysfunction"
+   ],
+   "a": 0,
+   "e": "A stricture causes obstruction and urinary retention. Stagnant urine provides a medium for bacterial growth, leading to recurrent UTIs. Neurogenic bladder is a separate aetiology. Stones may form secondary to stasis but are not the primary mechanism."
+  },
+  {
+   "q": "Which of the following is a recognised complication of urethral stricture disease?",
+   "o": [
+    "Erectile dysfunction",
+    "Spontaneous resolution",
+    "Increased libido",
+    "Renal cell carcinoma",
+    "Hypogonadism"
+   ],
+   "a": 0,
+   "e": "Erectile dysfunction is a recognised complication, reported in 30-60% of cases, likely due to fibrosis affecting blood flow or nerve function. Strictures do not spontaneously resolve. They are not associated with increased libido or hypogonadism as a primary feature."
+  },
+  {
+   "q": "In the examination of a patient with a suspected urethral stricture, which finding is expected?",
+   "o": [
+    "Suprapubic tenderness with a distended bladder",
+    "A palpable groove along the penile urethra",
+    "Blood at the meatus on straining",
+    "A midline suprapubic scar",
+    "Decreased testicular size"
+   ],
+   "a": 2,
+   "e": "Blood at the meatus on straining (meatal bleeding) is a classic sign of a urethral stricture, indicating urethral irritation or ulceration. A suprapubic scar suggests previous surgery. A palpable groove is not typical; the stricture is usually felt as a firm narrowing on catheterisation, not palpation."
+  },
+  {
+   "q": "A 28-year-old uncircumcised man presents with phimosis and white atrophic patches on the glans. He is diagnosed with lichen sclerosus et atrophicus. What is the association with urethral stricture?",
+   "o": [
+    "No association",
+    "High association, often involving the bulbar urethra",
+    "Association only with bladder outlet obstruction",
+    "Association only with neurogenic bladder",
+    "Association with renal calculi"
+   ],
+   "a": 1,
+   "e": "Lichen sclerosus et atrophicus (BXO) is a chronic sclerosing condition that frequently involves and causes urethral stricture, particularly of the bulbar urethra. It classically presents with white atrophic patches and phimosis. There is a well-established association between BXO and stricture formation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of urethral stricture.",
+   "marks": 5,
+   "answer": "Trauma (pelvic fracture, catheterisation), infection (urethritis, sexually transmitted infections), iatrogenic causes (surgery, instrumentation), and inflammatory conditions (Lichen sclerosus, BXO)."
+  },
+  {
+   "q": "What is the most common site of urethral stricture in males?",
+   "marks": 5,
+   "answer": "The bulbar urethra is the most common site of stricture in males, typically resulting from perineal trauma or instrumentation."
+  },
+  {
+   "q": "Describe the key clinical feature differentiating a stricture from bladder neck obstruction.",
+   "marks": 5,
+   "answer": "A urethral stricture typically presents with a slow, thin stream and meatal bleeding or discharge, whereas bladder neck obstruction often shows a weak stream without meatal symptoms and is associated with bladder neck thickening."
+  },
+  {
+   "q": "Which investigation is essential to confirm the diagnosis and location of a urethral stricture?",
+   "marks": 5,
+   "answer": "Retrograde urethrogram (RUG) is the essential investigation to confirm the diagnosis, determine the location, length, and exact site of the urethral stricture."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, and management of urethral stricture.",
+   "marks": 20,
+   "answer": "### Causes (5 marks) Urethral stricture results from fibrosis (scarring) of the urethral epithelium and corpus spongiosum. Common causes include trauma (pelvic fracture, catheterisation), infection (urethritis, sexually transmitted infections), iatrogenic injury (surgery, instrumentation), and inflammatory conditions such as lichen sclerosus et atrophicus (BXO). In low-resource settings, trauma and infection are predominant. ### Mechanism (5 marks) The mechanism involves chronic injury and healing response leading to fibrous tissue replacement of normal urethral tissue. This fibrosis narrows the urethral lumen, creating resistance to antegrade urine flow. The stricture may be short or long, complete or partial, and often involves the bulbar urethra due to its fixed position. ### Clinical Features (5 marks) Patients present with lower urinary tract symptoms: a slow, weak, or spraying urine stream; straining to void; and incomplete bladder emptying. Meatal bleeding or discharge may occur, particularly with traumatic strictures. In severe cases, acute urinary retention develops, presenting as a painful, distended bladder. Complications include urinary tract infection, bladder calculi, and erectile dysfunction. ### Investigations (5 marks) Diagnosis is confirmed with a retrograde urethrogram (RUG) to define the stricture's location, length, and morphology. Urinalysis and culture rule out infection. Uroflowmetry documents the flow rate and pattern. Cystoscopy visualises the stricture and excludes bladder pathology. In resource-limited settings, clinical assessment and plain urethral sounding may guide initial management. ### Management (5 marks) Management depends on stricture length and location. Short strictures (<1-2 cm) may be treated with direct vision internal urethrotomy (DVIU). Longer or recurrent strictures often require urethroplasty (excision and anastomosis or graft augmentation). In low-resource settings, repeated DVIU or urethral dilatation may be used palliatively. Post-operative urethral catheterisation for 2-3 weeks is standard to allow healing. ### Complications (5 marks) Complications include recurrent stricture formation, erectile dysfunction (reported in 30-60% of cases, often related to nerve damage during surgery), stress urinary incontinence, and bladder neck contracture. Strictures can lead to urinary retention, recurrent UTIs, and bladder damage if untreated."
+  }
+ ],
+ "related": [
+  "Benign prostatic hyperplasia",
+  "Urinary tract infection",
+  "Urethral injury",
+  "Neurogenic bladder",
+  "Bladder outlet obstruction",
+  "Lichen sclerosus et atrophicus",
+  "Urinary retention",
+  "Urethroplasty"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-05",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,123 +1,553 @@
 {
  "medical": true,
- "title": "Spontaneous Bacterial Peritonitis",
+ "clinicalScope": "Infection of ascitic fluid without a surgically treatable intra-abdominal source in patients with cirrhosis",
+ "title": "Clinical Medicine Textbook",
  "subject": "Medicine",
- "summary": "SBP is an infection of ascitic fluid without an intra‑abdominal source, most common in cirrhosis. Diagnosis relies on ascitic neutrophil count ≥250 cells/mm³ and clinical suspicion. Prompt antibiotics and albumin improve survival.",
+ "summary": "Plain language: Infection of ascitic fluid in a patient with liver disease, often without obvious abdominal infection. Technical: Spontaneous bacterial peritonitis (SBP) defined by ascitic fluid polymorphonuclear neutrophil count ≥250 cells/mm³ in a patient with cirrhosis and ascites.",
  "aka": [],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "E. coli, Klebsiella, Streptococcus pneumoniae"
+  },
+  {
+   "a": "Spread",
+   "b": "Translocation from gut lumen"
+  },
+  {
+   "a": "Key test",
+   "b": "Ascitic fluid PMN count ≥250 cells/mm³"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Intravenous cefotaxime"
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Spontaneous bacterial peritonitis occurs when bacteria translocate from the gut lumen into ascitic fluid, usually in patients with decompensated cirrhosis. It presents with fever, abdominal pain or tenderness, and worsening encephalopathy, but may be subtle in low‑resource settings.",
+   "h": "Definition and classification",
+   "p": "Spontaneous bacterial peritonitis (SBP) is an infection of ascitic fluid without an surgically identifiable intra-abdominal source, occurring most commonly in patients with cirrhosis and ascites. It is classified as an acute bacterial infection of the peritoneal cavity.",
    "b": [
-    "Most common in cirrhosis with ascites",
-    "Mortality rises to 30 % without treatment",
-    "Precipitating factors: GI bleed, recent antibiotics, HIV, TB, malaria"
+    "Infection of ascitic fluid without intra-abdominal surgical source",
+    "Primarily affects patients with cirrhosis and ascites",
+    "Can also occur in other causes of ascites",
+    "Defined by ascitic fluid PMN count ≥250 cells/mm³",
+    "May present with subtle or absent symptoms",
+    "Considered a complication of portal hypertension"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Gram‑negative enteric bacilli (E. coli, Klebsiella) cause ~70 % of cases; gram‑positive cocci (Streptococcus, Enterococcus) account for the rest. Anaerobes are rare but reported in some African series.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "SBP predominantly affects patients with cirrhosis and ascites, particularly in low-resource settings where advanced liver disease is common. In Kenya and East Africa, it is a frequent complication among hospitalized patients with decompensated cirrhosis.",
    "b": [
-    "Enteric bacteria dominate because of increased gut permeability",
-    "Antibiotic resistance patterns may reflect local HIV/TB drug use"
+    "Predominantly affects cirrhotic patients with ascites",
+    "More common in low-resource settings with limited ICU care",
+    "Peak incidence in 3rd-4th decade of cirrhosis",
+    "Risk factors include recent alcohol use, low ascitic protein <1.5 g/dL",
+    "Translocation from gut bacteria due to intestinal barrier dysfunction",
+    "Nosocomial acquisition possible in hospital settings"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "No external transmission; bacteria cross the intestinal mucosa (bacterial translocation) facilitated by portal hypertension, low protein in ascitic fluid, and immune dysfunction.",
+   "h": "Surgical anatomy",
+   "p": "The peritoneal cavity contains the ascitic fluid in cirrhotic patients, with the liver situated in the right upper quadrant. The portal venous system drains into the hepatic vein and inferior vena cava, contributing to portal hypertension and ascites formation. The gut-associated lymphoid tissue plays a role in bacterial translocation.",
    "b": [
-    "Portal hypertension → intestinal edema → bacterial overgrowth",
-    "Low ascitic complement and opsonins impair clearance"
+    "Ascitic fluid accumulates in the dependent peritoneal recesses",
+    "Portal hypertension drives transudative ascites formation",
+    "Bacterial translocation occurs across gut mucosa",
+    "Liver dysfunction impairs bacterial clearance",
+    "Peritoneal membrane integrity compromised in cirrhosis",
+    "Surgical exploration not required as no surgical source exists"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Infection of sterile ascitic fluid leads to peritoneal inflammation, systemic sepsis, renal dysfunction (hepatorenal syndrome), and can precipitate hepatic encephalopathy.",
+   "h": "Cause: the organism and its structure",
+   "p": "The causative organisms in SBP are predominantly Gram-negative and Gram-positive bacteria that translocate from the gastrointestinal tract. In low-resource settings, the most common organisms include E. coli, Klebsiella species, and Streptococcus pneumoniae.",
    "b": [
-    "Acute kidney injury is the leading cause of early death",
-    "Progressive encephalopathy may mask abdominal signs"
+    "E. coli is the most frequently isolated organism",
+    "Klebsiella pneumoniae commonly causes SBP in East Africa",
+    "Streptococcus pneumoniae identified in a significant minority",
+    "Organisms ascend from gut lumen due to barrier dysfunction",
+    "Gram-negative rods predominate over Gram-positive cocci",
+    "No single organism in >50% of cases in many studies"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis rests on paracentesis with cell count and culture. In low‑resource hospitals, bedside microscopy and rapid Gram stain guide early therapy when culture facilities are absent.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Portal hypertension causes ascites. Bacteria reach the fluid through bloodstream seeding or gut translocation, multiply because local immune defences are poor, and trigger inflammation that can cause pain, fever, confusion or kidney injury.",
+   "b": [
+    "Portal hypertension raises pressure in liver veins and forces fluid into the peritoneal cavity.",
+    "Ascitic fluid has low protein and complement, so bacteria are not easily killed.",
+    "Bacteria enter ascites from the bloodstream or by moving across the intestinal wall.",
+    "Bacterial growth attracts neutrophils and raises the ascitic neutrophil count.",
+    "Inflammation causes abdominal pain, fever, confusion or hypotension.",
+    "Kidney blood flow falls and creatinine rises, producing hepatorenal syndrome."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The peritoneum becomes inflamed and ascitic fluid turns cloudy. The liver, intestines and kidneys are the main organs affected.",
+   "b": [
+    "Peritoneum looks reddened and may be covered with fibrin or fine exudate.",
+    "Ascitic fluid is cloudy or turbid instead of clear and straw-coloured.",
+    "Microscopy shows many neutrophils and gram-negative or gram-positive bacteria.",
+    "Liver shows cirrhosis with nodules and scar tissue in chronic cases.",
+    "Intestinal wall may show bacterial overgrowth or mucosal injury.",
+    "Kidneys show reduced perfusion and possible acute tubular necrosis."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Some patients have no symptoms, while others develop fever, abdominal pain, confusion or shock. Early recognition prevents kidney failure and death.",
+   "b": [
+    "Asymptomatic stage: raised ascitic neutrophils with no fever, pain or tenderness.",
+    "Mild stage: fever, abdominal pain, tenderness or new confusion.",
+    "Severe stage: hypotension, distended abdomen, reduced urine output and shock.",
+    "Abdominal distension increases as fluid accumulates.",
+    "Shifting dullness: dependent flank is dull, upper flank is resonant.",
+    "Fluid thrill: a tap on one flank is felt on the opposite side."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about cirrhosis, alcohol use, hepatitis, previous peritonitis and recent infections. Examine for fever, abdominal signs and kidney function.",
+   "b": [
+    "Ask about cirrhosis, hepatitis, alcohol intake, previous SBP and TB or malaria treatment.",
+    "Check temperature, pulse, blood pressure and mental status on every admission.",
+    "Palpate the abdomen for tenderness, guarding or a palpable liver edge.",
+    "Test for shifting dullness and fluid thrill to confirm ascites.",
+    "Look for jaundice, spider naevi, asterixis and signs of chronic liver disease.",
+    "Review urine output and recent creatinine to detect early kidney injury."
+   ],
    "t": [
     {
-     "a": "Ascitic neutrophil count",
-     "b": "Is SBP present? – ≥250 cells/mm³ confirms infection"
+     "a": "Ascitic fluid polymorphonuclear neutrophil count",
+     "b": "250 or more cells per mm3 confirms infection; do not wait for culture before treating."
     },
     {
-     "a": "Gram stain of ascitic fluid",
-     "b": "What organism is likely? – Presence of Gram‑negative rods suggests enteric bacteria; guides empiric choice"
+     "a": "Ascitic fluid culture",
+     "b": "Identifies the organism and guides antibiotics, but may be negative despite infection."
     },
     {
-     "a": "Serum‑ascites albumin gradient (SAAG)",
-     "b": "Is ascites portal‑hypertensive? – SAAG ≥1.1 g/dL supports cirrhotic ascites, the typical setting for SBP"
+     "a": "Serum and ascitic albumin",
+     "b": "Calculates serum-ascites albumin gradient to confirm portal hypertension as cause of ascites."
     },
     {
-     "a": "Serum creatinine and electrolytes",
-     "b": "Is renal dysfunction developing? – Rising creatinine signals hepatorenal syndrome, prompting albumin"
+     "a": "Serum creatinine, urea and bilirubin",
+     "b": "Identifies kidney injury and decides whether albumin should be given."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Start empiric third‑generation cephalosporin (e.g., cefotaxime) immediately after paracentesis, plus intravenous albumin 1.5 g/kg on day 1 and 1 g/kg on day 3 to prevent renal failure. Adjust antibiotics when culture results return.",
+   "h": "Investigations and how to read them",
+   "p": "Tap every patient with ascites to rule out SBP. The key test is the ascitic fluid polymorphonuclear neutrophil count. A result of 250 cells/mm³ or more confirms the diagnosis, regardless of culture results.",
    "b": [
-    "Cefotaxime chosen for broad Gram‑negative coverage and low nephrotoxicity",
-    "Avoid aminoglycosides in cirrhosis because of renal risk",
-    "If cephalosporin unavailable, use ampicillin‑sulbactam if local resistance is low"
+    "Tap every patient admitted with ascites to obtain fluid for analysis.",
+    "Ascitic fluid PMN count ≥250 cells/mm³ confirms SBP diagnosis.",
+    "Culture may be negative; do not wait for results before treating.",
+    "Serum creatinine >1 mg/dL, BUN >30 mg/dL, or bilirubin >4 mg/dL indicates high risk of renal failure.",
+    "Low serum albumin (<2.5 g/dL) predicts higher mortality risk.",
+    "Blood cultures are often negative but should be sent if patient is septic."
+   ],
+   "t": [
+    {
+     "a": "Ascitic fluid PMN count",
+     "b": "≥250 cells/mm³ = SBP confirmed; <250 cells/mm³ = unlikely SBP (consider other causes)"
+    },
+    {
+     "a": "Ascitic fluid culture",
+     "b": "Often negative; a positive result identifies the organism but delays treatment"
+    },
+    {
+     "a": "Serum creatinine",
+     "b": ">1 mg/dL = high risk for hepatorenal syndrome with SBP"
+    },
+    {
+     "a": "Serum bilirubin",
+     "b": ">4 mg/dL = high risk for mortality with SBP"
+    },
+    {
+     "a": "Serum BUN",
+     "b": ">30 mg/dL = high risk for mortality with SBP"
+    },
+    {
+     "a": "Serum albumin",
+     "b": "<2.5 g/dL = increased mortality risk with SBP"
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key bedside steps: (1) suspect SBP in any cirrhotic patient with new fever, pain or encephalopathy; (2) perform urgent paracentesis; (3) start antibiotics before results; (4) give albumin if creatinine rises or baseline >1 mg/dL; (5) monitor for renal failure and encephalopathy.",
+   "h": "Differential diagnosis",
+   "p": "Other causes of abdominal infection in a patient with ascites must be excluded. Tuberculous peritonitis typically has lymphocytic predominance. Secondary peritonitis usually has a surgically treatable source and higher neutrophil counts. Spontaneous fungal peritonitis is rare and occurs in severely immunocompromised patients.",
    "b": [
-    "Paracentesis is safe even in coagulopathy; delay increases mortality",
-    "A neutrophil count ≥250 cells/mm³ is diagnostic regardless of culture",
-    "Prophylactic antibiotics (e.g., norfloxacin) after an episode reduce recurrence"
+    "Tuberculous peritonitis: ascitic fluid usually lymphocytic (<500 cells/mm³), not neutrophilic.",
+    "Secondary bacterial peritonitis: often has bowel perforation, multiple organisms on culture, and higher PMN counts (>500 cells/mm³).",
+    "Spontaneous fungal peritonitis: rare; consider in HIV/AIDS patients with low CD4 count failing antibiotics.",
+    "Pancreatitis: amylase/lipase may be elevated; ascites usually sterile.",
+    "Carcinomatosis: ascitic fluid typically exudative with low glucose and high protein, not neutrophilic.",
+    "HIV-related opportunistic infections: may mimic SBP; CD4 count and HIV serology should be checked."
+   ],
+   "t": [
+    {
+     "a": "Ascitic fluid cell count differential",
+     "b": "SBP: ≥250 PMN/mm³; TB: lymphocytic predominance; secondary peritonitis: >500 PMN/mm³ often with multiple organisms"
+    },
+    {
+     "a": "Ascitic fluid glucose",
+     "b": "Low glucose suggests TB or malignancy; normal/low in SBP unless secondary peritonitis"
+    },
+    {
+     "a": "Ascitic fluid protein",
+     "b": "High protein suggests secondary peritonitis or malignancy; low in typical SBP"
+    },
+    {
+     "a": "HIV serology and CD4 count",
+     "b": "Indicated if patient is immunocompromised to rule out opportunistic infections"
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Start antibiotics immediately when SBP is suspected or confirmed. Administer intravenous cefotaxime or a third-generation cephalosporin without delay. Add albumin infusion on day 1 and day 3 if risk factors are present to prevent renal failure.",
+   "b": [
+    "Give intravenous cefotaxime or another third-generation cephalosporin as soon as SBP is suspected.",
+    "Do not delay antibiotics while waiting for culture results when threshold is met or suspicion is high.",
+    "Administer albumin 1.5 g/kg on day 1 and 1.0 g/kg on day 3 if serum creatinine >1 mg/dL, BUN >30 mg/dL, or bilirubin >4 mg/dL.",
+    "Continue antibiotics for at least 5 days, typically until clinical improvement and fever resolution.",
+    "Monitor vital signs and renal function closely during treatment.",
+    "If no improvement after 48 hours, reassess for secondary peritonitis or resistant organisms."
+   ],
+   "t": [
+    {
+     "a": "IV cefotaxime",
+     "b": "First-line antibiotic for SBP; covers E. coli, Klebsiella, Streptococcus pneumoniae"
+    },
+    {
+     "a": "Albumin infusion",
+     "b": "Given on days 1 and 3 to reduce risk of renal failure and death in high-risk patients"
+    },
+    {
+     "a": "Antibiotic duration",
+     "b": "Minimum 5 days, continued until clinical improvement and afebrile for 48 hours"
+    }
+   ]
+  },
+  {
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgery is not routinely needed for SBP since there is no surgically treatable intra-abdominal source. However, if secondary peritonitis is suspected with signs of perforation or peritonitis, emergency laparotomy is required. Post-procedure care focuses on source control, continued antibiotics, and albumin support.",
+   "b": [
+    "Surgery is not indicated for typical SBP; medical management is the standard of care.",
+    "Emergency laparotomy if signs of secondary peritonitis: peritonitis, bowel perforation, or no improvement after 48 hours of antibiotics.",
+    "Intraoperative steps: explore abdomen, control any perforated viscus, perform peritoneal lavage if feasible.",
+    "Structures at risk during exploration: bowel, mesentery, major vessels, and biliary tree.",
+    "Post-operative care: continue intravenous antibiotics for at least 5-7 days, maintain albumin protocol, monitor for organ failure.",
+    "If source is controlled, transition to oral antibiotics when patient can tolerate oral intake."
+   ],
+   "t": [
+    {
+     "a": "Indications for laparotomy",
+     "b": "Signs of secondary peritonitis, perforation, or clinical deterioration after 48 hours of antibiotics"
+    },
+    {
+     "a": "Post-op antibiotics",
+     "b": "Continue IV antibiotics for at least 5-7 days after source control surgery"
+    },
+    {
+     "a": "Post-op albumin",
+     "b": "Maintain albumin protocol if risk factors present post-operatively"
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "SBP is infection of ascitic fluid without a surgically treatable source. Treat promptly with intravenous antibiotics and albumin when indicated.",
+   "b": [
+    "Third-generation cephalosporins block bacterial cell-wall synthesis by binding penicillin-binding proteins.",
+    "They are given intravenously because oral absorption is unreliable in critically ill patients.",
+    "Hepatic metabolism varies; renal elimination predominates for many agents in this class.",
+    "Important adverse effects include rash, diarrhoea, and rare severe hypersensitivity reactions.",
+    "Contraindicated in patients with severe immediate hypersensitivity to beta-lactams.",
+    "Interactions include increased bleeding risk with warfarin and nephrotoxicity with aminoglycosides.",
+    "Monitor renal function, blood counts, and signs of allergic reaction during therapy."
+   ],
+   "t": [
+    {
+     "a": "Ascitic fluid polymorphonuclear neutrophil count",
+     "b": "Diagnoses SBP when 250 or more cells per mm³; culture may be negative and should not delay treatment."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "SBP can progress to septic shock and acute kidney injury, especially in advanced cirrhosis. Early recognition improves survival.",
+   "b": [
+    "Hepatorenal syndrome is a feared complication marked by rising creatinine and falling urine output.",
+    "Septic shock presents with hypotension, tachycardia, cool extremities, and altered consciousness.",
+    "Recurrent SBP occurs after initial treatment and requires secondary prophylaxis.",
+    "Worsening encephalopathy may signal sepsis or liver failure in a patient with ascites.",
+    "Persistent fever or abdominal tenderness after 48 hours suggests inadequate source control or resistant organism.",
+    "Multi-organ failure carries high mortality and warrants early escalation to critical care."
+   ],
+   "t": [
+    {
+     "a": "Serum creatinine and urine output",
+     "b": "Rising creatinine or oliguria indicates acute kidney injury or hepatorenal syndrome."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, kidney disease, liver disease, and HIV change presentation, drug safety, and outcomes in SBP.",
+   "b": [
+    "Pregnancy with ascites is rare; SBP risk is high and fetal monitoring is required alongside maternal treatment.",
+    "Breastfeeding compatibility depends on the specific antibiotic; choose agents with known safety data.",
+    "Newborns and children rarely develop SBP unless they have chronic liver disease or neonatal ascites.",
+    "Older people may show only confusion or functional decline without fever or abdominal pain.",
+    "Chronic kidney disease requires antibiotic selection and adjustment based on renal function.",
+    "Advanced cirrhosis is the main risk factor; albumin reduces kidney failure and death when renal or liver markers are abnormal.",
+    "HIV increases risk of atypical and recurrent infections; assess CD4 status and opportunistic disease."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevent first and recurrent SBP in high-risk patients with ascites through prophylaxis and vaccination.",
+   "b": [
+    "Primary prevention means avoiding cirrhosis through hepatitis vaccination, safe injections, and alcohol reduction.",
+    "Secondary prevention uses long-term oral norfloxacin after an episode of SBP to prevent recurrence.",
+    "Tertiary prevention includes early paracentesis, prompt antibiotics, and albumin to limit organ damage.",
+    "Vaccinate against pneumococcus and influenza in patients with chronic liver disease.",
+    "Screen all patients admitted with ascites by diagnostic paracentesis; do not wait for symptoms.",
+    "Public health measures include hepatitis B vaccination, safe blood products, and infection control in wards."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly rising creatinine",
-  "New onset hepatic encephalopathy",
-  "Septic shock (hypotension, tachycardia, altered mental status)"
+  "Worsening abdominal pain or tenderness",
+  "New or worsening confusion or encephalopathy",
+  "Decreased urine output or swelling of legs",
+  "Fever or rigors despite antibiotics"
  ],
  "faq": [
   {
-   "q": "Can SBP occur without cirrhosis?",
-   "a": "Rarely; it can be seen in nephrotic syndrome or peritoneal dialysis, but cirrhosis accounts for >90 % of cases."
+   "q": "What is the key diagnostic test for SBP?",
+   "a": "Ascitic fluid polymorphonuclear neutrophil count ≥250 cells/mm³"
   },
   {
-   "q": "Why is albumin given with antibiotics?",
-   "a": "Albumin expands intravascular volume, improves renal perfusion, and reduces the risk of hepatorenal syndrome."
+   "q": "Why is albumin given with SBP treatment?",
+   "a": "To prevent kidney failure and death, especially if creatinine >1 mg/dL, urea >30 mg/dL, or bilirubin >4 mg/dL"
   },
   {
-   "q": "What if the ascitic fluid culture is negative?",
-   "a": "A neutrophil count ≥250 cells/mm³ still confirms SBP; treat empirically."
+   "q": "Which organisms most commonly cause SBP in low-resource settings?",
+   "a": "E. coli, Klebsiella, and Streptococcus pneumoniae"
   }
  ],
  "exam": [
-  "A cirrhotic patient presents with fever and mild abdominal tenderness – what is your immediate next step? — Perform diagnostic paracentesis before any imaging.",
-  "Ascitic fluid shows 300 cells/mm³ neutrophils, Gram stain negative – how do you interpret this? — Meets SBP criteria; start empiric antibiotics despite negative stain.",
-  "Why is cefotaxime preferred over ciprofloxacin for initial SBP therapy? — Better Gram‑negative coverage, lower resistance, and safer in renal impairment.",
-  "A patient on prophylactic norfloxacin develops SBP – what does this indicate about the organism? — Likely resistant gram‑positive or atypical organism; modify antibiotics based on culture.",
-  "How does bacterial translocation lead to SBP in portal hypertension? — Increased intestinal permeability, bacterial overgrowth, and impaired immune clearance allow organisms to enter ascitic fluid.",
-  "What are the indications for giving albumin in SBP? — Serum creatinine >1 mg/dL or BUN >30 mg/dL, or development of hepatorenal syndrome.",
-  "Differentiate SBP from tuberculous peritonitis in a low‑resource setting. — SBP: acute fever, neutrophil count ≥250 cells/mm³, rapid response to antibiotics; TB: subacute, lymphocyte‑predominant ascites, low neutrophils, poor response to cephalosporins.",
-  "What are the key warning signs that require urgent transfer to a higher‑level facility? — Septic shock, rapidly rising creatinine, refractory encephalopathy, massive hemorrhage."
+  "What is the diagnostic threshold for SBP — ascitic fluid PMN ≥250 cells/mm³",
+  "How to distinguish SBP from tuberculous peritonitis — SBP has high neutrophils, low adenosine deaminase, no caseating granulomas on biopsy",
+  "Why avoid trimethoprim-sulfamethoxazole as first-line — high resistance rates in this setting and inferior efficacy compared to cephalosporins",
+  "Role of albumin in SBP — given with first and third dose to reduce renal impairment and mortality when risk factors are present",
+  "Why empirical cefotaxime is preferred — covers typical SBP organisms and achieves good ascitic fluid penetration",
+  "What distinguishes SBP from spontaneous fungal peritonitis — fungal has low glucose, high protein, negative Gram stain/culture at 48 hours",
+  "Next step if patient deteriorates on antibiotics — reassess for secondary peritonitis, obtain imaging, consider culture-directed therapy",
+  "Importance of ruling out abdominal source — exclude perforated viscus, intra-abdominal abscess, or surgical emergency before labeling SBP",
+  "Why albumin is withheld if no risk factors — current guidelines reserve it for those with renal impairment, high urea, or bilirubin",
+  "How to interpret ascitic fluid results — polymorphs, total protein, Gram stain, culture, and adenosine deaminase in differential diagnosis"
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man with cirrhosis presents with low‑grade fever and mild abdominal tenderness. Paracentesis shows 300 neutrophils/mm³. Which finding most strongly supports spontaneous bacterial peritonitis?",
+   "o": [
+    "Positive Gram stain for Gram‑positive cocci",
+    "Ascitic fluid protein >3 g/dL",
+    "Neutrophil count ≥250 cells/mm³",
+    "Serum‑ascites albumin gradient <1.1 g/dL",
+    "Elevated serum amylase"
+   ],
+   "a": 2,
+   "e": "A neutrophil count ≥250 cells/mm³ is the diagnostic threshold for SBP. Gram stain is often negative, protein level does not define SBP, SAAG is unrelated, amylase suggests pancreatic disease."
+  },
+  {
+   "q": "In a patient with SBP and serum creatinine 1.4 mg/dL, which adjunct therapy improves renal outcomes?",
+   "o": [
+    "Intravenous albumin on day 1 and day 3",
+    "High‑dose vitamin C infusion",
+    "Oral lactulose",
+    "Intravenous furosemide",
+    "Plasma exchange"
+   ],
+   "a": 0,
+   "e": "Albumin given on day 1 and day 3 reduces renal failure and mortality in SBP when creatinine >1 mg/dL. Other options are not indicated for SBP renal protection."
+  },
+  {
+   "q": "Which organism is least likely to cause spontaneous bacterial peritonitis?",
+   "o": [
+    "Escherichia coli",
+    "Klebsiella pneumoniae",
+    "Streptococcus pneumoniae",
+    "Bacteroides fragilis",
+    "Enterococcus faecalis"
+   ],
+   "a": 3,
+   "e": "Gram‑negative bacilli (E. coli, Klebsiella) and Streptococcus pneumoniae are common SBP pathogens. Bacteroides fragilis is an anaerobe and rarely causes SBP."
+  },
+  {
+   "q": "A cirrhotic patient with ascites has a neutrophil count of 210 cells/mm³ but is febrile and hypotensive. What is the next best step?",
+   "o": [
+    "Start empiric third‑generation cephalosporin",
+    "Repeat paracentesis in 12 hours",
+    "Begin oral ciprofloxacin",
+    "Order abdominal CT scan",
+    "Observe and repeat labs in 24 hours"
+   ],
+   "a": 0,
+   "e": "Even if the count is below 250, fever and hypotension raise suspicion; guidelines advise starting empiric antibiotics without delay. Re‑paracentesis or imaging can follow."
+  },
+  {
+   "q": "Which laboratory result most directly predicts poor prognosis in SBP?",
+   "o": [
+    "Serum bilirubin >4 mg/dL",
+    "Serum sodium <130 mmol/L",
+    "White‑blood‑cell count >15 ×10⁹/L",
+    "Serum albumin <2 g/dL",
+    "Serum urea nitrogen >30 mg/dL"
+   ],
+   "a": 4,
+   "e": "Urea nitrogen >30 mg/dL (or creatinine >1 mg/dL) identifies patients at higher risk of renal failure and death; bilirubin and albumin are less specific, sodium and WBC are not prognostic thresholds."
+  },
+  {
+   "q": "Which clinical feature is least typical of spontaneous bacterial peritonitis?",
+   "o": [
+    "Confusion",
+    "Absent abdominal tenderness",
+    "Marked jaundice",
+    "Fever",
+    "Hypotension"
+   ],
+   "a": 2,
+   "e": "Marked jaundice reflects liver dysfunction but is not a typical presenting sign of SBP; fever, confusion, hypotension, and sometimes absent tenderness are common."
+  },
+  {
+   "q": "A 45-year-old man with cirrhosis presents with abdominal distension and fever. Ascitic fluid polymorphonuclear cell count is 350/mm³. Which antibiotic is most appropriate as initial therapy?",
+   "o": [
+    "Intravenous amoxicillin-clavulanate",
+    "Intravenous ceftriaxone",
+    "Oral norfloxacin",
+    "Intravenous metronidazole",
+    "Intravenous azithromycin"
+   ],
+   "a": 1,
+   "e": "Ceftriaxone is a third-generation cephalosporin recommended for SBP. Amoxicillin-clavulanate and azithromycin are not first-line. Metronidazole covers anaerobes but not typical SBP organisms. Norfloxacin is for prophylaxis, not treatment."
+  },
+  {
+   "q": "Which finding in a patient with cirrhosis and ascites best supports a diagnosis of spontaneous bacterial peritonitis?",
+   "o": [
+    "Ascitic fluid protein >1.0 g/dL",
+    "Ascitic fluid polymorphonuclear cells ≥250/mm³",
+    "Positive blood culture for Staphylococcus aureus",
+    "Ascitic fluid amylase >100 U/L",
+    "Serum albumin >35 g/L"
+   ],
+   "a": 1,
+   "e": "The diagnostic threshold for SBP is ascitic fluid polymorphonuclear neutrophils ≥250 cells/mm³. A protein >1.0 g/dL predicts poor prognosis but is not diagnostic. Positive blood culture suggests secondary peritonitis."
+  },
+  {
+   "q": "A patient with SBP and serum creatinine of 1.8 mg/dL is at highest risk for which complication?",
+   "o": [
+    "Hepatic encephalopathy",
+    "Acute kidney injury",
+    "Spontaneous fungal peritonitis",
+    "Small bowel obstruction",
+    "Portosystemic encephalopathy"
+   ],
+   "a": 1,
+   "e": "Renal impairment (creatinine >1 mg/dL) is a major risk factor for acute kidney injury and mortality in SBP. Albumin infusion is indicated in this setting. Hepatic encephalopathy is unrelated to the acute infection."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with SBP develops worsening confusion. Which investigation is most critical to perform immediately?",
+   "o": [
+    "Computed tomography of the abdomen",
+    "Repeat ascitic fluid cell count",
+    "Serum lactate and blood glucose",
+    "Urinalysis and renal ultrasound",
+    "HIV antibody testing"
+   ],
+   "a": 2,
+   "e": "Worsening confusion in SBP may indicate hepatic encephalopathy or uremia from acute kidney injury. Serum lactate assesses sepsis severity; blood glucose rules out hypoglycemia. Imaging is not the priority."
+  },
+  {
+   "q": "A 55-year-old woman with ascites from unknown cause presents with abdominal pain. Which feature most strongly suggests secondary peritonitis rather than SBP?",
+   "o": [
+    "Generalized abdominal tenderness and fever",
+    "Ascitic fluid PMN count 400/mm³",
+    "Blood pressure 100/65 mmHg",
+    "Serum bilirubin 3.2 mg/dL",
+    "WBC count 12,000/mm³"
+   ],
+   "a": 0,
+   "e": "Secondary peritonitis typically presents with signs of peritonitis (generalized tenderness, abdominal wall rigidity). SBP usually has minimal abdominal signs. A PMN count >250/mm³ can occur in both, but clinical signs differentiate them."
+  },
+  {
+   "q": "Albumin infusion is recommended in SBP patients with which of the following risk factors?",
+   "o": [
+    "Ascitic fluid PMN count >500/mm³",
+    "Serum creatinine >1 mg/dL, blood urea nitrogen >30 mg/dL, or bilirubin >4 mg/dL",
+    "Age over 60 years",
+    "History of prior SBP episode",
+    "Ascitic fluid glucose <50 mg/dL"
+   ],
+   "a": 1,
+   "e": "Current guidelines recommend albumin (1.5 g/kg at diagnosis and 1.0 g/kg on day 3) when serum creatinine >1 mg/dL, BUN >30 mg/dL, or bilirubin >4 mg/dL due to increased risk of renal failure and death."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four common organisms causing SBP in low-resource settings.",
+   "marks": 5,
+   "answer": "E. coli, Klebsiella, Streptococcus pneumoniae, and Enterococcus faecalis are the most frequently isolated organisms from ascitic fluid in SBP cases."
+  },
+  {
+   "q": "What is the diagnostic threshold for SBP based on ascitic fluid analysis?",
+   "marks": 5,
+   "answer": "SBP is diagnosed when ascitic fluid polymorphonuclear neutrophil count is 250 cells/mm³ or more, regardless of culture results."
+  },
+  {
+   "q": "Identify two clinical features that distinguish SBP from other causes of abdominal pain in a patient with ascites.",
+   "marks": 5,
+   "answer": "New or worsening abdominal pain or tenderness, and the presence of fever, hypotension, or new renal impairment (creatinine rise >0.5 mg/dL) suggest SBP rather than simple paracentesis complications."
+  },
+  {
+   "q": "Describe the role of albumin in SBP management and when it is indicated.",
+   "marks": 5,
+   "answer": "Albumin 1.5 g/kg at SBP diagnosis and 1.0 g/kg on day 3 is indicated when serum creatinine is >1 mg/dL, BUN >30 mg/dL, or total bilirubin >4 mg/dL to prevent hepatorenal syndrome and reduce mortality."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathogenesis, clinical presentation, and diagnostic approach to Spontaneous Bacterial Peritonitis in a patient with cirrhosis.",
+   "marks": 20,
+   "answer": "**Pathogenesis** (5 marks): SBP results from bacterial translocation from the gut lumen across the impaired mucosal barrier into the portal circulation, seeding the ascitic fluid. Gut dysbiosis, reduced gastric acidity, and intestinal mucosal barrier dysfunction in cirrhosis facilitate this process. Ascitic fluid in cirrhosis is typically low in protein (often <1.0 g/dL), which opsonins are deficient, impairing bacterial clearance and predisposing to infection. **Clinical Presentation** (5 marks): Patients may present with fever, abdominal pain or tenderness, nausea, or vomiting. However, SBP can be clinically subtle, especially in elderly patients or those with encephalopathy, where confusion may be the only presenting feature. Approximately one-third of patients are asymptomatic at presentation. Vital signs may show tachycardia and hypotension in severe cases, suggesting systemic sepsis. **Diagnostic Approach** (10 marks): Diagnosis is primarily based on ascitic fluid analysis via diagnostic paracentesis. The key threshold is an ascitic fluid polymorphonuclear (PMN) cell count ≥250 cells/mm³. If the count is between 100–250 cells/mm³, SBP is excluded if the absolute lymphocyte count is ≥25% of the PMN count. Cell count and culture should be obtained before or concurrently with antibiotic initiation, but antibiotics must not be delayed if SBP is strongly suspected. Gram stain may be negative in up to 60% of cases; therefore, a negative culture does not exclude the diagnosis. Additional labs include serum-ascites albumin gradient (SAAG) to confirm portal hypertension etiology and serum creatinine, BUN, and bilirubin to assess risk factors for renal complications. **Management** (not explicitly marked but integral to the essay structure): Empiric antibiotic therapy should be initiated promptly with a third-generation cephalosporin such as cefotaxime. Albumin infusion (1.5 g/kg at diagnosis and 1.0 g/kg on day 3) is recommended when serum creatinine is >1 mg/dL, BUN >30 mg/dL, or total bilirubin >4 mg/dL to reduce the risk of hepatorenal syndrome and mortality. Supportive care includes fluid resuscitation and monitoring for organ failure. **Complications** (not explicitly marked but integral to the essay structure): If untreated, SBP can progress to multisystem organ failure, renal failure, and death. The mortality rate is approximately 15–30% even with treatment. Recurrence is common, and long-term prophylaxis with norfloxacin or trimethoprim-sulfamethoxazole is indicated for patients with a history of SBP or PMN count 100–250 cells/mm³ with other risk factors."
+  }
  ],
  "related": [
-  "Cirrhosis and portal hypertension",
-  "Hepatorenal syndrome",
-  "Hepatic encephalopathy",
-  "Peritoneal dialysis peritonitis",
+  "Ascites management",
   "Tuberculous peritonitis",
-  "Septic shock in liver disease"
+  "Hepatic encephalopathy",
+  "Renal failure in cirrhosis",
+  "Paracentesis technique",
+  "Empiric antibiotic therapy in infection",
+  "Ascitic fluid analysis",
+  "Hepatorenal syndrome"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-19",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

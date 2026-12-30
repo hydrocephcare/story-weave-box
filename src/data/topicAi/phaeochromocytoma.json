@@ -1,169 +1,495 @@
 {
  "medical": true,
+ "clinicalScope": "Phaeochromocytoma is a catecholamine-secreting tumour of adrenal medulla chromaffin cells in adults and children.",
+ "title": "Phaeochromocytoma",
  "subject": "Medicine",
- "summary": "Phaeochromocytoma is a catecholamine‑secreting tumour of adrenal medullary chromaffin cells. It causes episodic hypertension and the classic 5 Ps, and can be life‑threatening if untreated.",
+ "summary": "A tumour in the adrenal medulla releases excess adrenaline and noradrenaline, causing sudden attacks of headache, sweating, palpitations and high blood pressure. Technically, it is a neuroendocrine tumour of chromaffin cells that can be sporadic or inherited and may occur outside the adrenal glands.",
  "aka": [
-  "Pheochromocytoma"
+  "Pheochromocytoma",
+  "Chromaffin cell tumour",
+  "Paraganglioma when extra-adrenal"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Adrenal medulla chromaffin cells."
+  },
+  {
+   "a": "Red flag",
+   "b": "Paroxysmal headache, sweating, palpitations with hypertension."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "24-hour urinary metanephrines and catecholamines."
+  },
+  {
+   "a": "Treatment",
+   "b": "Alpha-blockade first, then beta-blockade, then adrenalectomy."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A tumour of adrenal medulla chromaffin cells that releases excess norepinephrine, epinephrine and dopamine. Diagnosis rests on biochemical proof of catecholamine excess plus imaging.",
+   "h": "Definition and classification",
+   "p": "Phaeochromocytoma is a catecholamine-secreting tumour arising from chromaffin cells of the adrenal medulla. Extra-adrenal tumours are called paragangliomas.",
    "b": [
-    "Gold standard: 24‑h urinary catecholamines + metanephrines",
-    "Sensitive screen: plasma free metanephrines"
+    "Secretes noradrenaline and adrenaline, causing episodic or sustained hypertension.",
+    "Most tumours are benign; about ten percent are malignant.",
+    "About ten percent occur outside the adrenal glands.",
+    "About ten percent are bilateral, more often in inherited syndromes.",
+    "About ten percent are familial, linked to MEN2, VHL, NF1 and SDH genes.",
+    "Classified as sporadic or syndromic, and adrenal or extra-adrenal."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Phaeochromocytoma is rare and occurs in men and women, usually in early to middle adulthood. It may present at any age, including childhood in familial cases.",
+   "b": [
+    "Accounts for less than one percent of patients with hypertension.",
+    "Presents most often between ages thirty and fifty years.",
+    "No clear geographical spread; risk is genetic rather than environmental.",
+    "Kenya and East Africa: exact incidence is uncertain because biochemical testing is limited.",
+    "Likely underdiagnosed in low-resource hospitals where metanephrine assays are unavailable.",
+    "Family history of early tumours or multiple endocrine disease raises suspicion."
+   ]
+  },
+  {
+   "h": "Normal hormone and metabolic control",
+   "p": "The adrenal medulla releases noradrenaline and adrenaline directly into the blood in response to sympathetic nervous system activation. These hormones increase heart rate, blood pressure and glucose availability.",
+   "b": [
+    "Sympathetic preganglionic fibres stimulate chromaffin cells to release catecholamines.",
+    "Noradrenaline causes vasoconstriction and raises blood pressure through alpha receptors.",
+    "Adrenaline increases cardiac output and mobilises glucose through beta receptors.",
+    "Negative feedback occurs through reduced sympathetic outflow after blood pressure rises.",
+    "The hypothalamus and brainstem coordinate cardiovascular and metabolic responses.",
+    "A tumour releases catecholamines autonomously, without normal neural control."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Most phaeochromocytomas arise sporadically, but a substantial proportion are caused by inherited cancer-predisposing gene mutations. Family history is the strongest identifiable risk factor.",
+   "b": [
+    "Sporadic tumours have no known environmental or lifestyle cause.",
+    "RET mutations cause multiple endocrine neoplasia type two.",
+    "VHL mutations cause von Hippel-Lindau disease with adrenal and other tumours.",
+    "NF1 mutations cause neurofibromatosis type one with phaeochromocytoma risk.",
+    "SDHB, SDHD and related genes increase risk of extra-adrenal and malignant tumours.",
+    "Young age, bilateral disease or family history suggests an inherited syndrome."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A tumour arises from adrenal medulla chromaffin cells and secretes excess catecholamines. These hormones raise blood pressure and heart rate, causing episodic symptoms.",
+   "b": [
+    "Genetic mutation in chromaffin cells causes uncontrolled catecholamine production.",
+    "Noradrenaline and adrenaline enter the bloodstream in bursts.",
+    "Catecholamines bind alpha and beta receptors on blood vessels and heart.",
+    "Vasoconstriction raises systolic and diastolic blood pressure.",
+    "Increased cardiac output causes palpitations and sweating.",
+    "Paroxysms may be triggered by posture change, pressure or stress."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The tumour is usually a single adrenal mass, occasionally bilateral or extra-adrenal. Microscopy shows nests of chromaffin cells called Zellballen.",
+   "b": [
+    "Gross: well-circumscribed brown adrenal medulla tumour, often less than 5 centimetres.",
+    "Microscopy: nests of chromaffin cells (Zellballen) separated by sustentacular cells.",
+    "Primary organ affected: adrenal medulla; extra-adrenal sites include organ of Zuckerkandl.",
+    "Malignant tumours show invasion or distant metastases, not just local growth.",
+    "Chronic catecholamine excess can cause left ventricular hypertrophy.",
+    "Repeated hypertensive surges may damage kidneys and retinal vessels."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Classic presentation is episodic headache, sweating and palpitations with paroxysmal hypertension. This is known as the five Ps.",
+   "b": [
+    "Palpitations from tachycardia during catecholamine surges.",
+    "Perspiration, often profuse, during attacks.",
+    "Pallor from peripheral vasoconstriction.",
+    "Painful headache, typically throbbing and episodic.",
+    "Pressure: paroxysmal or sustained severe hypertension.",
+    "Rule of 10s: ten percent bilateral, malignant, extra-adrenal or familial."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about episodic attacks, triggers, family cancer history and medication use. Measure blood pressure in both arms and lying and standing.",
+   "b": [
+    "Headache, sweating and palpitations occurring in discrete attacks.",
+    "Triggers include posture change, abdominal pressure, anaesthesia or stress.",
+    "Family history of medullary thyroid cancer, retinal tumours or neurofibromatosis.",
+    "Blood pressure may be normal between attacks or persistently high.",
+    "Tachycardia and sweating may be seen during an attack.",
+    "Look for neurofibromata if NF1 is suspected."
    ],
    "t": [
     {
-     "a": "24‑h urinary catecholamines & metanephrines",
-     "b": "Does the patient have sustained catecholamine excess? Elevated levels confirm biochemical diagnosis."
+     "a": "24-hour urinary metanephrines and catecholamines",
+     "b": "Gold standard; markedly raised values confirm catecholamine excess."
     },
     {
      "a": "Plasma free metanephrines",
-     "b": "Is there a rapid, sensitive screen for excess catecholamines? High levels strongly suggest PCC; normal result makes disease unlikely."
+     "b": "Sensitive screening test; false positives can occur with stress or some drugs."
     },
     {
-     "a": "CT or MRI of abdomen",
-     "b": "Where is the tumour located? Shows adrenal mass; MRI better for extra‑adrenal lesions."
+     "a": "Adrenal CT or MRI",
+     "b": "Localises the tumour; MRI preferred if radiation must be avoided."
     },
     {
-     "a": "123I‑MIBG scan",
-     "b": "Is the lesion functionally active or extra‑adrenal? Detects catecholamine‑avid tissue when CT/MRI equivocal."
-    },
-    {
-     "a": "Genetic testing (RET, VHL, NF1, SDHx)",
-     "b": "Is there an inherited syndrome? Guides family screening and surgical planning."
+     "a": "MIBG scan",
+     "b": "Confirms functional neuroendocrine tissue and finds extra-adrenal disease."
     }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "A phaeochromocytoma is a tumour of adrenal medulla chromaffin cells that secretes catecholamines. Confirm biochemical excess before imaging to avoid missing extra-adrenal disease.",
+   "b": [
+    "Measure 24-hour urinary free metanephrines and catecholamines; elevated levels support catecholamine excess.",
+    "Plasma free metanephrines are highly sensitive screening; very high levels make the diagnosis likely.",
+    "CT or MRI of adrenals localises the tumour; size and heterogeneity suggest but do not prove malignancy.",
+    "MIBG scan identifies functional catecholamine-secreting tissue and extra-adrenal or metastatic lesions.",
+    "Genetic testing for MEN2, VHL and NF1 is advised in young patients, bilateral tumours or family history.",
+    "Avoid beta-blockade before alpha-blockade; unopposed alpha stimulation can precipitate hypertensive crisis."
+   ],
+   "t": [
+    {
+     "a": "24-hour urinary metanephrines",
+     "b": "Answers whether catecholamine secretion is excessive; elevated urinary metanephrines confirm biochemical diagnosis."
+    },
+    {
+     "a": "Plasma free metanephrines",
+     "b": "Answers whether screening is positive; markedly elevated levels support phaeochromocytoma, mild elevation may be false positive."
+    },
+    {
+     "a": "Adrenal CT or MRI",
+     "b": "Answers tumour location and size; a discrete adrenal mass supports localised disease, but imaging cannot exclude malignancy."
+    },
+    {
+     "a": "MIBG scan",
+     "b": "Answers whether tumour tissue is functional and whether extra-adrenal or metastatic disease is present; uptake confirms functional neuroendocrine tissue."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Paroxysmal hypertension with sweating and palpitations has many mimics. Distinguish phaeochromocytoma from other causes of episodic adrenergic symptoms before committing to surgery.",
+   "b": [
+    "Essential hypertension causes sustained rather than paroxysmal high blood pressure and lacks sweating and pallor attacks.",
+    "Anxiety attacks cause palpitations and sweating but rarely severe sustained hypertension or pallor.",
+    "Hyperthyroidism causes tachycardia, sweating and weight loss but blood pressure is usually normal or systolic high only.",
+    "Carcinoid syndrome causes flushing and diarrhoea, not the pallor and hypertension typical of phaeochromocytoma.",
+    "Pheochromocytoma crisis may mimic hypertensive emergency, aortic dissection or acute coronary syndrome.",
+    "Medication or stimulant use, including cocaine and decongestants, can reproduce adrenergic episodes."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Staging follows the TNM system for adrenal tumours; malignancy is defined by metastasis, not size alone. The ‘Rule of 10%’ helps estimate risk of bilateral, extra‑adrenal, familial or malignant disease.",
+   "p": "Severity reflects blood pressure control and organ damage; staging reflects local spread and metastases. There is no reliable histological predictor of malignancy.",
    "b": [
-    "T1–T2: confined to adrenal gland",
-    "T3–T4: invasion of surrounding structures",
-    "M1: distant metastases (lung, bone, liver)"
+    "Mild disease: episodic symptoms with blood pressure between attacks and no target-organ damage.",
+    "Severe disease: sustained hypertensive crisis, pulmonary oedema, arrhythmia, myocardial ischaemia or encephalopathy.",
+    "Localised disease: tumour confined to one or both adrenal glands without invasion of adjacent organs.",
+    "Regional spread: tumour invades surrounding tissues or regional lymph nodes.",
+    "Distant disease: metastases, classically to liver, lung, bone or lymph nodes; extra-adrenal tumours may be malignant.",
+    "Malignancy is defined by metastatic deposits, not by tumour appearance alone."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most are sporadic, but hereditary syndromes are common enough to test for.",
+   "h": "Management, step by step",
+   "p": "Prepare the patient medically before any intervention because sudden tumour manipulation can release a lethal catecholamine surge. Definitive treatment is surgical removal after adequate alpha-blockade.",
    "b": [
-    "Sporadic adrenal tumour (≈90%)",
-    "MEN2A/2B (RET mutation)",
-    "Von Hippel‑Lindau (VHL)",
-    "Neurofibromatosis type 1 (NF1)",
-    "SDHx mutations (paraganglioma‑type PCC)"
+    "Start alpha-blockade first, commonly phenoxybenzamine, to expand blood volume and control blood pressure.",
+    "Add beta-blockade only after alpha-blockade is established to control tachycardia; beta-blockade first causes unopposed alpha stimulation.",
+    "Give high salt and fluid intake during alpha-blockade to prevent post-operative hypotension from sudden volume expansion.",
+    "Operate after blood pressure and heart rate are stable; laparoscopic adrenalectomy is preferred for localised tumours.",
+    "Monitor blood pressure continuously during surgery and treat intraoperative hypertensive surges and hypotension promptly.",
+    "Arrange lifelong follow-up for bilateral, familial or malignant disease, including metanephrine testing and imaging."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Classic episodic triad of headache, sweating and palpitations, often with paroxysmal hypertension. The 5 Ps help recall the full picture.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Alpha-blockade is mandatory before any beta-blocker to prevent unopposed alpha-mediated hypertensive crisis. Phenoxybenzamine is the prototypical non-selective alpha-blocker used preoperatively.",
    "b": [
-    "Palpitations, Perspiration, Pallor, Pain (headache), Pressure (hypertension)",
-    "Sustained or labile hypertension",
-    "Hyperglycaemia from catecholamine‑induced insulin inhibition"
+    "Phenoxybenzamine is a non-selective, irreversible alpha-adrenergic antagonist that blocks both alpha-1 and alpha-2 receptors",
+    "It is given preoperatively to expand blood volume and lower blood pressure prior to tumour resection",
+    "Metoprolol or other selective beta-1 blockers are added only after adequate alpha-blockade has been achieved",
+    "Beta-blockers alone are contraindicated preoperatively as they can precipitate fatal hypertensive crisis",
+    "Monitor heart rate, blood pressure, and orthostatic symptoms closely during alpha-blockade titration",
+    "Watch for first-dose hypotension and reflex tachycardia when initiating alpha-blocker therapy"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Biochemistry first, then localisation. In low‑resource settings, plasma metanephrines may be unavailable; a 24‑h urine collection is the fallback.",
+   "h": "Complications and red flags",
+   "p": "Untreated phaeochromocytoma carries high mortality from hypertensive emergencies, arrhythmias, and metabolic crises. Post-operative hypotension is a recognised risk after tumour removal.",
    "b": [
-    "If catecholamine tests unavailable, treat presumptively with alpha‑blockade before surgery."
-   ],
-   "t": [
-    {
-     "a": "Urine catecholamines (if plasma unavailable)",
-     "b": "Can we still confirm excess catecholamines? Elevated levels support diagnosis."
-    },
-    {
-     "a": "Bedside capillary glucose",
-     "b": "Is the patient hyperglycaemic from catecholamine effect? Guides peri‑operative glucose management."
-    }
+    "Paroxysmal hypertension can trigger acute cerebrovascular events such as haemorrhagic stroke",
+    "Cardiac arrhythmias including atrial fibrillation and ventricular tachycardia are common complications",
+    "Metabolic derangements such as hyperglycaemia due to catecholamine-induced glycogenolysis",
+    "Post-resection hypotension may occur as catecholamine levels fall abruptly after tumour excision",
+    "Malignant disease spreads via lymphatics or bloodstream and requires long-term surveillance",
+    "Uncontrolled blood pressure during surgery can lead to intraoperative haemorrhage and organ damage"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled catecholamine surges can precipitate hypertensive crises, arrhythmias, myocardial infarction, stroke, or pulmonary oedema.",
+   "h": "Special groups",
+   "p": "Management considerations vary significantly in pregnancy, the elderly, and those with comorbidities. Genetic counselling is essential for familial forms.",
    "b": [
-    "Sudden severe headache with visual changes → possible intracranial bleed",
-    "Chest pain with tachyarrhythmia → risk of MI",
-    "Pulmonary oedema from acute left‑ventricular failure"
+    "Pregnancy requires multidisciplinary care; alpha-blockade may be used but foetal monitoring is mandatory",
+    "Elderly patients are more sensitive to alpha-blocker-induced orthostatic hypotension and falls",
+    "Patients with chronic kidney disease may have exaggerated blood pressure responses to alpha-blockers",
+    "Breastfeeding mothers on alpha-blockers should monitor infant for sedation or feeding difficulties",
+    "HIV-positive patients on antiretrovirals must check for drug interactions with alpha-adrenergic agents",
+    "Familial forms (MEN2, VHL, NF1) warrant genetic testing of first-degree relatives"
    ]
   },
   {
-   "h": "Management",
-   "p": "Control catecholamine effects before tumour removal. Alpha‑blockade first, then beta‑blockade, then definitive surgery.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most sporadic cases are not preventable, but familial cases benefit from genetic screening and lifelong surveillance. Surgical cure is the norm for benign disease.",
    "b": [
-    "Non‑selective irreversible α‑blocker (e.g., phenoxybenzamine) to prevent vasoconstriction",
-    "Selective β‑blocker only after adequate α‑blockade to control tachycardia",
-    "Laparoscopic adrenalectomy for most adrenal lesions; open surgery for large or invasive tumours",
-    "Avoid β‑blockade alone – can cause unopposed α‑stimulation and crisis"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Lifelong surveillance because recurrence or new tumours can appear, especially in hereditary cases.",
-   "b": [
-    "Annual plasma metanephrines or 24‑h urine for 10 years, then every 2–3 years",
-    "Genetic counselling for patients with MEN2, VHL, NF1, SDHx",
-    "Blood pressure monitoring; treat residual hypertension"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Other causes of paroxysmal hypertension or the 5 Ps.",
-   "b": [
-    "Hyperthyroidism (palpitations, sweating)",
-    "Anxiety/panic attack (headache, tachycardia)",
-    "Carcinoid syndrome (flushing, diarrhoea)",
-    "Acute coronary syndrome (chest pain, sweating)"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain conditions can cause false‑positive or false‑negative catecholamine tests.",
-   "b": [
-    "Stress, severe pain, or certain drugs (tricyclic antidepressants, labetalol) raise catecholamines → false positive",
-    "Improper urine collection (incomplete 24 h) → false negative",
-    "Renal failure reduces clearance of metanephrines → may exaggerate levels"
+    "Primary prevention is not possible for sporadic phaeochromocytoma; focus is on early detection in high-risk families",
+    "Secondary prevention involves regular 24-hour urinary metanephrines and imaging for mutation carriers",
+    "Tertiary prevention requires long-term blood pressure control and surveillance for recurrence",
+    "Annual biochemical screening is recommended for carriers of MEN2, VHL, or NF1 gene mutations",
+    "Surgical resection offers excellent prognosis for benign tumours with >95% cure rate",
+    "Malignant disease requires lifelong monitoring for metastases and symptom management"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe headache with visual loss",
-  "Chest pain with rapid heartbeat",
-  "Sudden rise in blood pressure >180/120 mmHg"
+  "Severe sudden headache with confusion or chest pain",
+  "Very high blood pressure not controlled by tablets",
+  "Fast heart rate with dizziness or fainting",
+  "Signs of organ damage: confusion, shortness of breath, or kidney failure"
  ],
  "faq": [
   {
-   "q": "Why must alpha‑blockade precede beta‑blockade?",
-   "a": "Alpha blockade prevents vasoconstriction; giving beta‑blockade first leaves unopposed alpha activity, risking hypertensive crisis."
+   "q": "Can phaeochromocytoma be cured?",
+   "a": "Yes, if the tumour is removed surgically after proper preparation with alpha-blockers."
   },
   {
-   "q": "Can a normal plasma metanephrine rule out PCC?",
-   "a": "A normal result makes PCC unlikely, but rare false negatives occur if the tumour is small or intermittent."
+   "q": "Why must beta-blockers be avoided initially?",
+   "a": "Giving beta-blockers before alpha-blockade can cause unopposed alpha stimulation leading to dangerous hypertensive crisis."
   },
   {
-   "q": "Is surgery curative for malignant PCC?",
-   "a": "Surgery removes the primary tumour, but metastatic disease may need additional therapies (e.g., MIBG therapy, chemotherapy)."
+   "q": "Is this condition hereditary?",
+   "a": "About 10% of cases are familial, associated with MEN2, VHL or NF1 genes; family screening is recommended."
   }
  ],
  "exam": [
-  "Explain the diagnostic algorithm for a patient with episodic hypertension and the 5 Ps.",
-  "Describe the pharmacologic preparation for pheochromocytoma surgery and why the order of drugs matters.",
-  "List the hereditary syndromes associated with pheochromocytoma and the implications for family screening."
+  "What is the most important initial step in managing a suspected phaeochromocytoma before surgery? — Initiate alpha-blockade (e.g., phenoxybenzamine) to control blood pressure and prevent hypertensive crisis.",
+  "Which feature best distinguishes phaeochromocytoma from essential hypertension? — Episodic symptoms of headache, sweating and palpitations, often paroxysmal in nature.",
+  "Why is plasma metanephrine measurement preferred over simple plasma catecholamine measurement for screening? — It is more sensitive and specific for detecting catecholamine-secreting tumours.",
+  "What imaging is required after biochemical confirmation of phaeochromocytoma? — CT or MRI of the adrenals to localise the tumour and look for extra-adrenal disease.",
+  "Which scan can confirm functional tissue and detect extra-adrenal lesions if adrenal imaging is negative? — MIBG scan.",
+  "Why should beta-blockers never be started before alpha-blockade in phaeochromocytoma? — Unopposed alpha-receptor stimulation can precipitate a life-threatening hypertensive crisis.",
+  "What are the classic clinical features of phaeochromocytoma? — The 5 Ps: palpitations, perspiration, pallor, headache and hypertensive episodes (often paroxysmal).",
+  "What is the 'rule of 10s' in phaeochromocytoma and what does it represent? — 10% bilateral, 10% malignant, 10% extra-adrenal, 10% familial (associated with MEN2, VHL, NF1).",
+  "Describe the recommended surgical timing after biochemical control is achieved. — Surgery is performed once blood pressure is controlled and heart rate is stabilised on alpha-blockade, typically after 7-14 days of preparation.",
+  "What precaution must be taken when examining a patient with suspected phaeochromocytoma? — Avoid palpating the abdomen or stimulating the tumour to prevent catecholamine release and hypertensive spike.",
+  "If a patient presents with severe hypertension and a palpable abdominal mass, what should be the immediate next step? — Request 24-hour urinary catecholamines and metanephrines to rule out phaeochromocytoma."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32‑year‑old woman from a rural clinic presents with episodic pounding headache, profuse sweating and palpitations that resolve after a few minutes. Her blood pressure spikes to 210/120 mmHg during attacks. Which test is the most sensitive initial screening for her suspected tumour?",
+   "o": [
+    "24‑hour urinary catecholamines",
+    "Plasma free metanephrines",
+    "Abdominal ultrasound",
+    "Serum cortisol",
+    "Electrolytes"
+   ],
+   "a": 1,
+   "e": "Plasma free metanephrines have the highest sensitivity for detecting catecholamine‑secreting tumours. Urinary catecholamines are gold standard for confirmation but less sensitive. Ultrasound cannot reliably detect adrenal lesions. Serum cortisol screens for Cushing, not pheochromocytoma. Electrolytes are unrelated."
+  },
+  {
+   "q": "A 45‑year‑old man with known MEN2A undergoes imaging that shows a 4‑cm adrenal mass. Which of the following is the safest first step before surgical removal?",
+   "o": [
+    "Start propranolol",
+    "Start phenoxybenzamine",
+    "Give intravenous nitroprusside",
+    "Begin oral hydralazine",
+    "Administer high‑dose steroids"
+   ],
+   "a": 1,
+   "e": "Alpha‑blockade with phenoxybenzamine is required before any beta‑blocker or surgery to prevent hypertensive crisis. Propranolol alone would cause unopposed alpha activity. Nitroprusside is for acute crisis, not pre‑operative preparation. Hydralazine is not adequate for catecholamine excess. Steroids are irrelevant."
+  },
+  {
+   "q": "A patient’s 24‑hour urinary collection shows elevated normetanephrine and metanephrine levels. Which imaging modality should be used next to locate the tumour?",
+   "o": [
+    "CT of the abdomen with contrast",
+    "MRI of the brain",
+    "Chest X‑ray",
+    "Bone scan",
+    "Doppler ultrasound of the kidneys"
+   ],
+   "a": 0,
+   "e": "Contrast‑enhanced CT of the abdomen is the first‑line localisation study for adrenal pheochromocytoma. MRI is an alternative if CT is contraindicated. Brain CT, chest X‑ray, bone scan and renal Doppler do not locate adrenal lesions."
+  },
+  {
+   "q": "During pre‑operative preparation, a patient develops severe tachycardia after adequate alpha‑blockade. Which medication is appropriate to add?",
+   "o": [
+    "Atenolol",
+    "Furosemide",
+    "Lisinopril",
+    "Spironolactone",
+    "Carvedilol"
+   ],
+   "a": 0,
+   "e": "A selective beta‑1 blocker such as atenolol can be added after adequate alpha‑blockade to control tachycardia. Furosemide, lisinopril and spironolactone affect volume or renin‑angiotensin system, not heart rate. Carvedilol blocks both alpha and beta and is not used before full alpha blockade."
+  },
+  {
+   "q": "Which of the following statements about the classic \"5 Ps\" of pheochromocytoma is correct?",
+   "o": [
+    "Pallor is caused by chronic anemia",
+    "Perspiration occurs only during sleep",
+    "Palpitations are due to bradycardia",
+    "Pain refers to abdominal discomfort",
+    "Pressure denotes hypertension, often paroxysmal"
+   ],
+   "a": 4,
+   "e": "\"Pressure\" in the 5 Ps refers to hypertension, typically paroxysmal. Pallor results from vasoconstriction, not anemia. Perspiration occurs during attacks, not limited to sleep. Palpitations are due to tachycardia, not bradycardia. Pain usually means headache, not abdominal pain."
+  },
+  {
+   "q": "A 28‑year‑old patient with a confirmed adrenal pheochromocytoma undergoes MIBG scintigraphy. What is the primary purpose of this test?",
+   "o": [
+    "To measure plasma catecholamine levels",
+    "To assess tumour functionality and detect extra‑adrenal disease",
+    "To evaluate renal function before surgery",
+    "To replace CT for tumour localisation",
+    "To monitor blood pressure response to alpha‑blockade"
+   ],
+   "a": 1,
+   "e": "MIBG scintigraphy demonstrates functional catecholamine‑producing tissue and can identify extra‑adrenal or metastatic lesions. It does not measure plasma catecholamines, assess renal function, replace CT for localisation, or monitor blood pressure response."
+  },
+  {
+   "q": "A patient has episodic headache, sweating, palpitations and paroxysmal hypertension. Which investigation is the gold standard for confirming phaeochromocytoma?",
+   "o": [
+    "Plasma metanephrines",
+    "24-hour urinary catecholamines and metanephrines",
+    "Adrenal CT scan",
+    "MIBG scan",
+    "Plasma renin activity"
+   ],
+   "a": 1,
+   "e": "24-hour urinary catecholamines and metanephrines is the gold standard. Plasma metanephrines are sensitive for screening. CT localises the tumour but does not confirm biochemical secretion. MIBG detects functional extra-adrenal tissue. Renin is not diagnostic."
+  },
+  {
+   "q": "A patient with phaeochromocytoma is scheduled for adrenalectomy. Which drug class must be started first before any beta-blocker?",
+   "o": [
+    "Beta-blocker",
+    "Alpha-blocker",
+    "Calcium-channel blocker",
+    "ACE inhibitor",
+    "Diuretic"
+   ],
+   "a": 1,
+   "e": "Alpha-blockade must be started first to control catecholamine-mediated vasoconstriction. Starting a beta-blocker first leaves alpha stimulation unopposed and can precipitate a hypertensive crisis."
+  },
+  {
+   "q": "A patient on alpha-blockade develops tachycardia. A beta-blocker is now considered. What is the essential prerequisite before starting it?",
+   "o": [
+    "Adequate alpha-blockade has been achieved",
+    "Normal serum potassium",
+    "Normal thyroid function",
+    "Completed surgery",
+    "Intravenous fluids only"
+   ],
+   "a": 0,
+   "e": "Beta-blockers are added only after adequate alpha-blockade to avoid unopposed alpha-adrenergic stimulation and severe hypertension. The other options are not prerequisites."
+  },
+  {
+   "q": "During tumour manipulation at surgery, the patient develops a sudden severe hypertensive crisis. What is the immediate priority?",
+   "o": [
+    "Rapid alpha-adrenergic blockade",
+    "Immediate beta-blocker",
+    "Large-volume fluid restriction",
+    "Wait for spontaneous resolution",
+    "Administer a diuretic"
+   ],
+   "a": 0,
+   "e": "Intraoperative hypertensive crisis is treated with rapid alpha-adrenergic blockade. Beta-blockade without alpha-blockade is dangerous. Fluid restriction and diuretics are not the immediate priority."
+  },
+  {
+   "q": "Which feature is part of the classic 5 Ps of phaeochromocytoma?",
+   "o": [
+    "Palpitations",
+    "Polyuria",
+    "Pruritus",
+    "Pigmentation",
+    "Pallor only without sweating"
+   ],
+   "a": 0,
+   "e": "Palpitations is one of the 5 Ps: palpitations, perspiration, pallor, pain (headache), and pressure (hypertension). Polyuria, pruritus and pigmentation are not part of this classic grouping."
+  },
+  {
+   "q": "A patient with phaeochromocytoma has a family history of medullary thyroid carcinoma. Which syndrome is most likely associated?",
+   "o": [
+    "MEN2",
+    "VHL",
+    "NF1",
+    "MEN1",
+    "No syndrome"
+   ],
+   "a": 0,
+   "e": "MEN2 is associated with phaeochromocytoma and medullary thyroid carcinoma. VHL and NF1 are also familial associations but do not classically include medullary thyroid carcinoma. MEN1 is not the typical association."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the classic clinical features of phaeochromocytoma.",
+   "marks": 5,
+   "answer": "The five cardinal features are palpitations, perspiration, pallor, headache, and hypertension (often paroxysmal). Additional features may include tremor, anxiety, and weight loss."
+  },
+  {
+   "q": "Describe the diagnostic investigations for suspected phaeochromocytoma.",
+   "marks": 5,
+   "answer": "Plasma or 24-hour urinary metanephrines are the sensitive screening tests. Elevated levels confirm the diagnosis. CT or MRI of the adrenals localises the tumour. MIBG scan identifies extra-adrenal or metastatic disease."
+  },
+  {
+   "q": "Explain why alpha-blockade must precede beta-blockade in phaeochromocytoma management.",
+   "marks": 5,
+   "answer": "Unopposed alpha stimulation causes severe hypertension. Alpha-blockers (phenoxybenzamine) are given first to control blood pressure; beta-blockers are added only after alpha-blockade is established."
+  },
+  {
+   "q": "Outline the surgical management and postoperative care for phaeochromocytoma.",
+   "marks": 5,
+   "answer": "After adequate alpha-blockade, tumour resection is performed. Postoperatively, blood pressure and heart rate are monitored for hypotension or hypertensive crises. Alpha-blockade is continued after surgery until haemodynamics stabilise."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, diagnosis, and management of phaeochromocytoma.",
+   "marks": 20,
+   "answer": "Epidemiology and Causes: Phaeochromocytoma is a catecholamine-secreting tumour of adrenal medulla chromaffin cells. Approximately 10% are bilateral, 10% malignant, 10% extra-adrenal (paragangliomas), and 10% familial, associated with MEN2, VHL, and NF1 syndromes. Clinical Features: The classic presentation includes episodic headache, sweating, and palpitations (the 5 Ps: palpitations, perspiration, pallor, pain/headache, pressure/hypertension). Hypertension is often paroxysmal but may be sustained. Other features include tremor, anxiety, and weight loss. Diagnosis: The gold standard is elevated 24-hour urinary metanephrines or plasma free metanephrines for screening. Imaging with CT or MRI of the adrenals localises the tumour; MIBG scan detects extra-adrenal functional tissue. Management: Alpha-blockade with phenoxybenzamine is mandatory first to control blood pressure and prevent intraoperative hypertensive crisis. Beta-blockers are added only after adequate alpha-blockade. Definitive treatment is surgical resection of the tumour. Postoperatively, alpha-blockade is continued until haemodynamics stabilise. Complications include intraoperative hypertensive crisis, postoperative hypotension, and tumour recurrence, particularly in familial syndromes. Genetic counselling and family screening are recommended for all patients, especially those with bilateral or extra-adrenal tumours."
+  },
+  {
+   "q": "Describe the pathophysiology and diagnostic approach to phaeochromocytoma, including the role of imaging and genetic testing.",
+   "marks": 20,
+   "answer": "Pathophysiology: Phaeochromocytoma arises from chromaffin cells of the adrenal medulla, producing excess catecholamines (noradrenaline, adrenaline, dopamine). This causes sustained or paroxysmal hypertension via alpha-1 adrenergic receptor stimulation, and tachycardia via beta-1 stimulation. Clinical Features: Patients typically present with the triad of headache, sweating, and palpitations. Hypertension may be severe and paroxysmal, leading to end-organ damage if untreated. Diagnosis: Initial screening relies on plasma free metanephrines or 24-hour urinary metanephrines, which have high sensitivity. Imaging is performed with CT or MRI of the adrenals to identify an adrenal mass. For localisation of extra-adrenal paragangliomas or metastatic disease, MIBG scintigraphy is used. Anatomical imaging (CT/MRI) is also used to assess tumour size and invasion. Genetic Testing: All patients should undergo genetic testing for MEN2, VHL, and NF1 mutations, as approximately 10% are familial. Identification of a mutation alters surgical planning (e.g., bilateral adrenalectomy consideration) and mandates screening of family members. Management: The cornerstone of management is preoperative alpha-blockade with phenoxybenzamine to expand intravascular volume and control blood pressure. Beta-blockers are introduced only after alpha-blockade is established to avoid unopposed alpha stimulation and hypertensive crisis. Definitive treatment is surgical excision. Laparoscopic adrenalectomy is standard for unilateral adrenal tumours. Postoperative care involves monitoring for hypotension or hypertension and continuing alpha-blockade until stable. Long-term follow-up includes biochemical testing for recurrence and ongoing genetic surveillance for familial cases."
+  }
  ],
  "related": [
-  "Hypertension, secondary",
+  "Adrenal incidentaloma",
+  "Hypertension",
   "MEN2 syndrome",
-  "Von Hippel‑Lindau disease",
+  "Von Hippel-Lindau disease",
   "Neurofibromatosis type 1",
-  "Paraganglioma",
-  "MIBG therapy"
+  "Pheochromocytoma crisis",
+  "Alpha-blocker therapy",
+  "MIBG scintigraphy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

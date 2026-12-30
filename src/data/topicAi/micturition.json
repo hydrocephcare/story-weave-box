@@ -1,122 +1,427 @@
 {
  "medical": true,
+ "clinicalScope": "Micturition physiology in adults and children in East African and low-resource hospitals.",
+ "title": "Physiology of Micturition",
  "subject": "Physiology",
- "summary": "Micturition is the process of expelling urine from the bladder, involving coordinated muscle contractions and relaxations. It is a reflex controlled by the spinal cord, but modulated by higher brain centers. Dysfunction can lead to incontinence or retention.",
+ "summary": "Micturition is the controlled release of urine from the bladder. It relies on coordinated relaxation of the bladder outlet and contraction of the bladder muscle, coordinated by spinal reflexes and the brain.",
  "aka": [
-  "Urination",
-  "Voiding"
+  "urination",
+  "voiding"
+ ],
+ "glance": [
+  {
+   "a": "Bladder muscle",
+   "b": "Detrusor contracts to expel urine."
+  },
+  {
+   "a": "Outlet control",
+   "b": "Internal and external sphincters relax during voiding."
+  },
+  {
+   "a": "Spinal reflex",
+   "b": "Sacral reflex coordinates bladder and sphincter activity."
+  },
+  {
+   "a": "Brain control",
+   "b": "Cortex and brainstem can start or delay micturition."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Micturition is the physiological process by which the urinary bladder empties when it becomes filled. It is a complex reflex involving both involuntary autonomic control and voluntary somatic control, allowing for conscious regulation of when and where urination occurs. Understanding this process is crucial for diagnosing and managing various urinary disorders.",
+   "h": "Overview and homeostasis",
+   "p": "Micturition empties the bladder at socially appropriate times while storing urine safely between voids. It balances bladder filling pressure with outlet resistance to protect the upper urinary tract.",
    "b": [
-    "The bladder stores urine until a suitable time for expulsion.",
-    "The process involves contraction of the detrusor muscle and relaxation of urethral sphincters.",
-    "Both the nervous system and muscle function are essential for proper micturition."
+    "The bladder stores urine at low pressure until a socially appropriate voiding time.",
+    "The detrusor muscle relaxes during filling and contracts during emptying.",
+    "The internal urethral sphincter is smooth muscle under autonomic control.",
+    "The external urethral sphincter is skeletal muscle under voluntary somatic control.",
+    "Micturition prevents urinary stasis and reduces the risk of ascending infection.",
+    "Coordination between bladder and sphincter protects the kidneys from high bladder pressure."
    ]
   },
   {
-   "h": "How it works",
-   "p": "The micturition reflex is primarily a spinal cord-mediated process, controlled by autonomic and somatic nerves. As the bladder fills, stretch receptors in its wall send signals to the sacral spinal cord. This initiates a reflex arc that, if unopposed, leads to bladder contraction and sphincter relaxation.",
+   "h": "Normal physiology step by step",
+   "p": "Urine produced by the kidneys flows continuously into the bladder, which gradually stretches as volume rises. Stretch receptors in the bladder wall signal the sacral spinal cord to initiate the micturition reflex when voiding is appropriate.",
    "b": [
-    "Bladder filling activates stretch receptors in the detrusor muscle.",
-    "Afferent signals travel via pelvic nerves to the sacral spinal cord (S2-S4).",
-    "Parasympathetic efferent fibers (pelvic nerves) stimulate detrusor contraction.",
-    "Sympathetic efferent fibers (hypogastric nerves) inhibit detrusor contraction and stimulate internal urethral sphincter contraction during filling.",
-    "Somatic efferent fibers (pudendal nerve) control the external urethral sphincter, allowing voluntary control."
+    "Ureters deliver urine into the bladder in small periodic spurts.",
+    "Bladder wall stretch receptors detect increasing volume during filling.",
+    "Afferent pelvic nerve signals travel to the sacral spinal cord.",
+    "The pontine micturition centre coordinates relaxation of the outlet and bladder contraction.",
+    "The external sphincter relaxes voluntarily to permit urine flow.",
+    "Abdominal pressure can assist voiding but is not normally required."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "While the basic micturition reflex is spinal, higher brain centers exert significant control, allowing for voluntary initiation or inhibition of urination. This supraspinal control ensures social continence and proper bladder emptying.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Stretch of the bladder wall activates sensory nerves that trigger spinal reflex pathways. Parasympathetic stimulation causes detrusor contraction, while sympathetic and somatic pathways maintain continence during filling.",
    "b": [
-    "The pontine micturition center (PMC) in the brainstem coordinates detrusor contraction and sphincter relaxation.",
-    "Cerebral cortex provides voluntary control, overriding the reflex until a convenient time.",
-    "Loss of supraspinal inhibition can lead to neurogenic bladder and urinary frequency."
+    "Detrusor smooth muscle contains muscarinic M3 receptors that mediate contraction.",
+    "Parasympathetic pelvic nerves release acetylcholine to activate M3 receptors.",
+    "Sympathetic hypogastric nerves activate beta-3 receptors to relax the detrusor during filling.",
+    "Alpha-1 receptors in the bladder neck and prostate maintain outlet closure during storage.",
+    "Pudendal nerve activity keeps the external sphincter contracted to prevent leakage.",
+    "Stretch receptors fire more rapidly as bladder volume approaches capacity."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Dysfunction in any part of the micturition pathway can lead to problems with urine storage or emptying. These issues can range from minor inconvenience to severe health risks, such as kidney damage from chronic retention.",
+   "h": "Regulation and feedback",
+   "p": "The micturition reflex is a spinal autonomic reflex modulated by higher centres in the brainstem and cortex. Feedback from bladder stretch and outlet pressure determines whether the bladder stores or empties urine.",
    "b": [
-    "Urinary tract infections (UTIs) can cause painful micturition (dysuria) and frequency.",
-    "Pelvic organ prolapse, like a cystocele, can prevent complete bladder emptying in women.",
-    "Neurological conditions can disrupt nerve signals, leading to incontinence or retention.",
-    "Obstruction, such as an enlarged prostate, can impede urine flow."
+    "The sacral micturition reflex coordinates detrusor contraction with sphincter relaxation.",
+    "The pontine micturition centre integrates bladder and sphincter activity during voiding.",
+    "The cerebral cortex provides conscious control over the timing of micturition.",
+    "Increased bladder wall tension increases afferent firing and the urge to void.",
+    "Sympathetic activity dominates during bladder filling to maintain low pressure and continence.",
+    "Parasympathetic activity dominates during voiding to contract the detrusor and empty the bladder."
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Micturition coordinates the urinary, nervous, and musculoskeletal systems. The bladder stores urine formed by the kidneys, while the pelvic floor and urethral sphincters provide voluntary control. Neurological pathways from the brain and spinal cord integrate sensory signals and motor output to initiate voiding.",
+   "b": [
+    "Renal blood flow sets the urine volume entering the bladder",
+    "Detrusor muscle contracts while sphincters relax to empty the bladder",
+    "Pelvic floor muscles support the bladder and assist continence",
+    "Spinal micturition reflex coordinates contraction and relaxation",
+    "Brain centres (pons, cortex) modulate the spinal reflex arc",
+    "Urethral pressure must fall below bladder pressure to initiate flow"
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal micturition depends on bladder capacity, neurological integrity, and outlet resistance. Physiological states and pathologies can alter these parameters, leading to storage or emptying dysfunction.",
+   "b": [
+    "Bladder capacity increases with age and training",
+    "Estrogen deficiency thins urethral mucosa and reduces support",
+    "Neurogenic bladder arises from spinal cord or peripheral nerve injury",
+    "Obstructive uropathy increases bladder wall pressure and thickness",
+    "Diuretics and caffeine increase urine production and urgency",
+    "Constipation mechanically compresses the urethra and bladder neck"
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathophysiology of micturition disorders involves detrusor overactivity, underactivity, or outlet obstruction. These mechanisms disrupt the coordination between bladder storage and emptying, often resulting in incontinence or retention.",
+   "b": [
+    "Detrusor overactivity causes urgency and frequency of micturition",
+    "Detrusor underactivity leads to incomplete emptying and retention",
+    "Outlet obstruction raises bladder pressure and risks reflux",
+    "Neurogenic dysfunction disrupts coordination between sphincter and detrusor",
+    "Bladder outlet obstruction may result from benign prostatic enlargement",
+    "Chronic retention stretches the bladder and reduces compliance"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients present with symptoms reflecting the underlying micturition disturbance. History and examination localise the cause, while urine testing identifies infection or blood.",
+   "b": [
+    "Urgency is a sudden, compelling need to pass urine",
+    "Frequency of micturition occurs more than 8 times per 24 hours",
+    "Nocturia wakes the patient from sleep to void",
+    "Dysuria presents as pain or burning on micturition",
+    "Hesitancy and weak stream suggest outlet obstruction",
+    "Post-micturition dribble indicates incomplete emptying"
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Micturition is the coordinated emptying of urine from the bladder through the urethra, controlled by spinal reflexes and higher brain centres. Testing checks bladder capacity, residual urine, and whether infection or obstruction is present.",
+   "b": [
+    "Post-void residual ultrasound measures urine left after voiding; 250 or more millilitres suggests incomplete emptying or outlet obstruction.",
+    "Urinalysis detects nitrite and leukocyte esterase; positive results support urinary tract infection and guide further culture.",
+    "Urine culture identifies the organism and its sensitivities; significant growth confirms infection and directs antibiotic choice.",
+    "Uroflowmetry records flow rate and voided volume; low flow with high residual suggests bladder outlet obstruction or detrusor underactivity.",
+    "Bladder diary tracks frequency, volume, and urgency over days; it distinguishes polyuria from frequency and small bladder capacity.",
+    "Cystometry measures bladder pressure during filling and voiding; it identifies detrusor overactivity or poor compliance."
    ],
    "t": [
     {
+     "a": "Post-void residual ultrasound",
+     "b": "Answers how much urine remains after voiding; 250 or more millilitres means incomplete emptying."
+    },
+    {
      "a": "Urinalysis",
-     "b": "Answers: Is there an infection or other abnormalities in the urine? Result: Presence of white cells and bacteria suggests a urinary tract infection (UTI)."
+     "b": "Answers whether infection is likely; nitrite or leukocyte esterase positive supports urinary tract infection."
     },
     {
-     "a": "Post-void residual volume (PVR)",
-     "b": "Answers: How much urine remains in the bladder after voiding? Result: High PVR indicates incomplete bladder emptying, suggesting obstruction or bladder muscle weakness."
+     "a": "Urine culture",
+     "b": "Answers which organism is present and its antibiotic sensitivities; significant colony growth confirms infection."
     },
     {
-     "a": "Urodynamic studies",
-     "b": "Answers: How well does the bladder store and empty urine? Result: Can identify detrusor overactivity, sphincter dysfunction, or bladder outlet obstruction."
+     "a": "Uroflowmetry",
+     "b": "Answers whether voiding is obstructed; low flow rate with high post-void residual suggests outlet obstruction."
+    },
+    {
+     "a": "Bladder diary",
+     "b": "Answers whether symptoms are due to high urine volume or frequent small voids; guides diagnosis of polyuria versus overactive bladder."
+    },
+    {
+     "a": "Cystometry",
+     "b": "Answers whether bladder muscle contracts involuntarily or poorly; pressure-volume curves show detrusor overactivity or low compliance."
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Understanding micturition is vital for diagnosing and managing common clinical conditions. Symptoms like painful micturition, urinary frequency, and incontinence are frequent presentations in primary care and specialized clinics.",
+   "h": "Clinical applications",
+   "p": "Normal micturition requires intact spinal reflexes, autonomic and somatic nerves, and conscious control. Disease or injury can disrupt storage, emptying, or both, causing incontinence, retention, or infection.",
    "b": [
-    "Painful micturition (dysuria) with fever suggests a urinary tract infection, common in children like Wairimu.",
-    "Increased frequency of micturition can be due to bladder congestion or neurogenic bladder.",
-    "Micturition syncope is a type of vasovagal syncope triggered by the act of urination.",
-    "Cystocele, from pelvic support relaxation, can cause incomplete bladder emptying and urinary symptoms."
+    "Spinal cord injury above the sacral micturition centre causes reflex bladder with loss of voluntary control and risk of high bladder pressures.",
+    "Sacral cord or cauda equina lesions cause flaccid bladder with overflow incontinence and large post-void residual volumes.",
+    "Benign prostatic enlargement obstructs the urethra, causing hesitancy, weak stream, nocturia, and incomplete emptying in older men.",
+    "Diabetes with autonomic neuropathy impairs bladder sensation and detrusor contraction, leading to retention and recurrent urinary tract infection.",
+    "Urinary retention can precipitate acute kidney injury and hydronephrosis; relieve with catheterisation and investigate cause.",
+    "In low-resource settings, clean intermittent catheterisation reduces catheter-associated infection compared with indwelling catheters."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "For exams, focus on the neural pathways and the interplay between voluntary and involuntary control. Be prepared to explain how different pathologies affect the micturition reflex.",
+   "h": "Common misconceptions",
+   "p": "Students often confuse frequency with polyuria or assume all urinary symptoms mean infection. Obstruction and neurological causes must be excluded before labelling symptoms as infection or overactive bladder.",
    "b": [
-    "Remember the sacral spinal cord (S2-S4) as the primary reflex center.",
-    "Differentiate between sympathetic (storage) and parasympathetic (voiding) roles.",
-    "Understand how supraspinal centers modulate the basic reflex."
+    "Frequency means passing urine often; polyuria means abnormally large total daily urine volume; they are not the same.",
+    "Painful micturition without fever or white cells may be urethritis or stones, not always urinary tract infection.",
+    "Post-void dribble in men can be normal urethral pooling, not necessarily prostate disease or infection.",
+    "A small post-void residual does not exclude detrusor overactivity; storage symptoms can coexist with normal emptying.",
+    "Not all incontinence is due to bladder muscle weakness; urethral sphincter incompetence and fistula also leak urine.",
+    "Nocturia in older adults may result from reduced bladder capacity, heart failure, or sleep disturbance, not only prostate enlargement."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about stream, hesitancy, straining, frequency, urgency, nocturia, and leakage. Examine abdomen for a palpable bladder and perform neurological assessment of the lower limbs and perineum.",
+   "b": [
+    "Measure post-void residual by ultrasound or catheter; 250 or more millilitres indicates significant retention requiring further management.",
+    "Palpate suprapubic area for a dull, globular bladder; percussion dullness suggests urinary retention.",
+    "Test bulbocavernosus reflex and anal tone to assess sacral cord integrity in suspected cauda equina or conus lesion.",
+    "Ask about fluid intake and caffeine; excess intake can mimic polyuria or overactive bladder without disease.",
+    "Distinguish stress leakage on cough or effort from urge leakage preceded by sudden strong desire to void.",
+    "Check for costovertebral angle tenderness and fever to differentiate lower urinary tract infection from pyelonephritis."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden inability to urinate (acute urinary retention)",
-  "Severe pain during urination accompanied by fever and chills",
-  "Blood in the urine (hematuria)",
-  "New onset of incontinence or significant changes in urination patterns"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the detrusor muscle?",
-   "a": "The detrusor muscle is the smooth muscle forming the wall of the urinary bladder. Its contraction expels urine during micturition."
+   "q": "What is micturition?",
+   "a": "Micturition is the process of expelling urine from the bladder through coordinated contraction of the detrusor muscle and relaxation of the urethral sphincters."
   },
   {
-   "q": "What is the difference between the internal and external urethral sphincters?",
-   "a": "The internal sphincter is involuntary smooth muscle, while the external sphincter is voluntary skeletal muscle, allowing conscious control over urination."
+   "q": "How is micturition controlled?",
+   "a": "It is a spinal reflex modulated by higher brain centres that allow voluntary initiation and inhibition of voiding."
   },
   {
-   "q": "Why do pregnant women experience increased urinary frequency?",
-   "a": "Increased frequency is common in early pregnancy due to hormonal changes and uterine pressure on the bladder. It can return late in pregnancy when the fetal head descends."
+   "q": "What is post-micturition dribble?",
+   "a": "Post-micturition dribble is leakage of urine immediately after finishing voiding, often due to urine retained in the urethra."
   }
  ],
  "exam": [
-  "Describe the neural pathways involved in the micturition reflex, distinguishing between the storage and voiding phases.",
-  "A patient presents with urinary incontinence. Discuss the potential physiological mechanisms that could be disrupted.",
-  "Explain how higher brain centers modulate the basic spinal micturition reflex and the clinical implications of their dysfunction."
+  "Describe the micturition reflex — bladder stretch receptors signal the sacral spinal cord, causing detrusor contraction and internal sphincter relaxation, with pontine and cortical control.",
+  "Distinguish the internal and external urethral sphincters — the internal sphincter is smooth muscle under autonomic control; the external sphincter is skeletal muscle under somatic control.",
+  "Explain the role of the pontine micturition centre — it coordinates detrusor contraction with external sphincter relaxation during voiding.",
+  "Describe the phases of micturition — storage phase involves detrusor relaxation and sphincter contraction; voiding phase involves detrusor contraction and sphincter relaxation.",
+  "What causes urinary frequency in pregnancy — increased bladder pressure from the growing uterus and increased glomerular filtration rate.",
+  "Why does frequency return late in pregnancy — descent of the presenting part increases direct pressure on the bladder.",
+  "Describe obstructive voiding symptoms — straining, weak or slow stream, hesitancy, intermittency, incomplete emptying, terminal dribbling, post-micturition dribble.",
+  "What suggests urinary tract infection in a child with painful micturition — dysuria with fever, lower abdominal pain, and white cells and bacteria on urine testing.",
+  "How does the bladder store urine at low pressure — the detrusor remains relaxed while the internal and external sphincters stay contracted.",
+  "What happens during bladder filling — stretch receptors gradually fire, creating increasing urge to void until a socially appropriate time.",
+  "Describe the neural pathway for voluntary voiding — cortical signals travel via the pontine centre to the sacral cord to permit detrusor contraction and sphincter relaxation.",
+  "What is the role of the external urethral sphincter in continence — it provides voluntary tonic compression of the urethra to prevent leakage between voids."
+ ],
+ "mcqs": [
+  {
+   "q": "A 4-year-old child has lower abdominal pain, painful micturition and low-grade fever. Which finding in the urine most supports urinary tract infection?",
+   "o": [
+    "White cells and bacteria",
+    "Red cells only",
+    "Glucose",
+    "Protein only",
+    "Ketones"
+   ],
+   "a": 0,
+   "e": "White cells and bacteria indicate infection. Red cells alone are not specific. Glucose and protein do not diagnose UTI."
+  },
+  {
+   "q": "Which spinal cord segment contains the micturition reflex centre?",
+   "o": [
+    "S2-S4",
+    "C1-C4",
+    "T6-T10",
+    "L1-L3",
+    "S1 only"
+   ],
+   "a": 0,
+   "e": "The sacral micturition centre is in S2-S4. Cervical, thoracic and upper lumbar segments do not contain this reflex centre."
+  },
+  {
+   "q": "A man has slow weak stream, hesitancy, intermittency and post-micturition dribble. What do these symptoms indicate?",
+   "o": [
+    "Obstructive voiding",
+    "Overactive bladder",
+    "Stress incontinence",
+    "Polyuria",
+    "Nocturnal enuresis"
+   ],
+   "a": 0,
+   "e": "These are obstructive voiding symptoms. Overactive bladder causes urgency and frequency. Stress incontinence leaks with effort."
+  },
+  {
+   "q": "Which nerve carries parasympathetic fibres that cause detrusor contraction during micturition?",
+   "o": [
+    "Pelvic nerve",
+    "Pudendal nerve",
+    "Hypogastric nerve",
+    "Sciatic nerve",
+    "Femoral nerve"
+   ],
+   "a": 0,
+   "e": "Pelvic nerve parasympathetic fibres contract detrusor. Pudendal controls external sphincter. Hypogastric is sympathetic."
+  },
+  {
+   "q": "In pregnancy, early frequency of micturition is mainly caused by what?",
+   "o": [
+    "Uterine congestion and pressure on bladder",
+    "Increased urine output only",
+    "Bladder infection",
+    "Ureteric stones",
+    "Diabetes mellitus"
+   ],
+   "a": 0,
+   "e": "Early pregnancy frequency results from congestion and pressure on the bladder. Infection, stones and diabetes are not the main normal cause."
+  },
+  {
+   "q": "A patient cannot initiate voiding despite a full bladder and has no sensation to pass urine. Which problem is most likely?",
+   "o": [
+    "Bladder sensory or motor pathway disruption",
+    "Simple anxiety",
+    "Excess fluid intake",
+    "Normal variant",
+    "Urinary frequency"
+   ],
+   "a": 0,
+   "e": "Loss of sensation and inability to void suggests neural pathway disruption. Anxiety and fluid intake do not abolish sensation."
+  },
+  {
+   "q": "A 4-year-old girl presents with painful micturition and low-grade fever. What is the most likely diagnosis?",
+   "o": [
+    "Bladder cancer",
+    "Neurogenic bladder",
+    "Urinary tract infection",
+    "Urethral stricture",
+    "Pelvic inflammatory disease"
+   ],
+   "a": 2,
+   "e": "Painful micturition with fever is classic for a urinary tract infection in children. The other options do not typically present with this acute infectious presentation."
+  },
+  {
+   "q": "Which finding on urinalysis confirms the diagnosis of urinary tract infection in this child?",
+   "o": [
+    "Ketone bodies",
+    "Proteinuria",
+    "Leukocyte esterase and nitrites",
+    "Glucose",
+    "Blood"
+   ],
+   "a": 2,
+   "e": "Leukocyte esterase and nitrites in urine are the standard laboratory markers for urinary tract infection. The other constituents are non-specific or indicate other pathologies."
+  },
+  {
+   "q": "What is the recommended first-line management for an uncomplicated urinary tract infection in a child presenting to a low-resource setting?",
+   "o": [
+    "Intravenous antibiotics",
+    "Observation only",
+    "Oral antibiotics",
+    "Catheterisation",
+    "Surgery"
+   ],
+   "a": 2,
+   "e": "Oral antibiotics are the standard first-line treatment for uncomplicated urinary tract infections. Intravenous therapy is reserved for severe cases or complications."
+  },
+  {
+   "q": "Which complication of untreated urinary tract infection is most concerning in a young child?",
+   "o": [
+    "Renal scarring and chronic kidney disease",
+    "Bladder rupture",
+    "Urethral fistula",
+    "Testicular torsion",
+    "Prostate abscess"
+   ],
+   "a": 0,
+   "e": "Renal scarring and subsequent chronic kidney disease are the most significant long-term complications of untreated urinary tract infections in children. The other options are rare or anatomically implausible."
+  },
+  {
+   "q": "A 25-year-old pregnant woman complains of frequency of micturition. What physiological change is primarily responsible for this symptom?",
+   "o": [
+    "Decreased glomerular filtration rate",
+    "Ureteral peristalsis slowing",
+    "Pressure from the gravid uterus on the bladder",
+    "Loss of bladder sensation",
+    "Urinary tract infection"
+   ],
+   "a": 2,
+   "e": "Frequency of micturition in pregnancy is primarily due to mechanical pressure from the enlarging uterus on the bladder. The other options are not the main physiological drivers of this common symptom."
+  },
+  {
+   "q": "During a clinical examination of a patient with suspected urinary retention, which finding is expected?",
+   "o": [
+    "Suprapubic tenderness with a palpable bladder",
+    "Painless swelling in the groin",
+    "Decreased abdominal girth",
+    "Clear urine leakage per rectum",
+    "Normal bladder on percussion"
+   ],
+   "a": 0,
+   "e": "In urinary retention, the bladder becomes distended and can be palpated as a firm mass in the suprapubic area, often with tenderness. The other findings describe different clinical scenarios."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the normal micturition reflex and the role of higher centres.",
+   "marks": 5,
+   "answer": "Stretch receptors in the bladder wall detect filling and send signals via pelvic nerves to the sacral spinal cord. Parasympathetic output contracts the detrusor muscle while the internal urethral sphincter relaxes. The pontine micturition centre coordinates this reflex. Higher cortical centres allow voluntary control by relaxing or contracting the external urethral sphincter and deciding when to void."
+  },
+  {
+   "q": "List four causes of urinary retention and one clinical sign of each.",
+   "marks": 5,
+   "answer": "Benign prostatic hyperplasia causes a weak stream and hesitancy. Urethral stricture causes a thin spraying stream and straining. Bladder stones cause intermittent stream and terminal dribbling. Spinal cord injury causes overflow dribbling and loss of sensation. Drugs with anticholinergic effects cause hesitancy and incomplete emptying."
+  },
+  {
+   "q": "Define post-micturition dribble and state two common causes.",
+   "marks": 5,
+   "answer": "Post-micturition dribble is leakage of urine immediately after finishing voiding. It may result from weakness of the bulbospongiosus muscle or from urethral diverticulum. In men it can also follow benign prostatic hyperplasia with residual urine."
+  },
+  {
+   "q": "A patient has frequency, urgency and dysuria with fever. State the likely diagnosis and two key investigations.",
+   "marks": 5,
+   "answer": "This suggests acute urinary tract infection, possibly pyelonephritis if fever is present. Perform urine dipstick for leucocytes and nitrites. Send midstream urine for microscopy, culture and sensitivity to guide treatment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the physiology of micturition, including neural control, phases of bladder filling and emptying, and common disorders of voiding.",
+   "marks": 20,
+   "answer": "**Normal anatomy and bladder function (5 marks)** The urinary bladder stores urine until socially convenient voiding. The detrusor muscle forms the bladder wall. The internal urethral sphincter is smooth muscle under autonomic control. The external urethral sphincter is skeletal muscle under voluntary control. Stretch receptors in the bladder wall signal filling through pelvic afferents to the sacral spinal cord. **Phases of micturition (5 marks)** During filling, the detrusor remains relaxed while the internal and external sphincters stay contracted. As volume rises, stretch receptors initiate the micturition reflex. At voiding, parasympathetic fibres contract the detrusor and the internal sphincter relaxes. The external sphincter relaxes under somatic control, allowing urine to pass. **Neural control (5 marks)** The sacral micturition centre coordinates the basic reflex. The pontine micturition centre synchronises detrusor contraction with sphincter relaxation. Higher centres in the cerebral cortex provide voluntary initiation and inhibition of voiding. Spinal cord lesions above the sacral centre can cause reflex bladder dysfunction. **Disorders of voiding (5 marks)** Urinary retention means inability to empty the bladder and may be obstructive or neurogenic. Overflow incontinence occurs when the bladder overfills and leaks. Frequency is passing urine often with normal volumes. Urgency is a sudden strong desire to void. Dysuria is painful micturition. Post-micturition dribble is leakage after voiding. Nocturia is waking at night to pass urine."
+  }
  ],
  "related": [
-  "Urinary Tract Infection",
-  "Neurogenic Bladder",
-  "Urinary Incontinence",
-  "Urinary Retention",
-  "Autonomic Nervous System",
-  "Pelvic Organ Prolapse",
-  "Kidney Physiology",
-  "Vasovagal Syncope"
+  "Urinary bladder anatomy",
+  "Detrusor muscle",
+  "Urethral sphincters",
+  "Sacral micturition centre",
+  "Pontine micturition centre",
+  "Urinary tract infection",
+  "Urinary retention",
+  "Post-micturition dribble"
  ],
  "kind": "physiology",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

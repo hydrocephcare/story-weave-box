@@ -1,172 +1,462 @@
 {
  "medical": true,
+ "clinicalScope": "Macrocytic anaemia in adults, especially East African low-resource settings",
  "title": "Macrocytic Anaemia",
  "subject": "Medicine",
- "summary": "Macrocytic anaemia is defined by an MCV >100 fL and includes megaloblastic and non‑megaloblastic causes. In low‑resource settings, vitamin B12 and folate deficiencies, alcohol, and certain infections are common.",
+ "summary": "Macrocytic anaemia means red cells are larger than normal, usually with MCV above 100 fL. It results from impaired DNA synthesis or rapid red-cell production. Megaloblastic anaemia is the common vitamin B12 or folate deficiency type and may cause nerve damage if untreated.",
  "aka": [
   "Megaloblastic anaemia",
-  "Large‑cell anaemia"
+  "Macrocytosis"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "MCV above 100 fL with haemoglobin below the normal adult range"
+  },
+  {
+   "a": "Common cause",
+   "b": "Vitamin B12 or folate deficiency impairing DNA synthesis"
+  },
+  {
+   "a": "Key sign",
+   "b": "Hypersegmented neutrophils and megaloblasts in the marrow"
+  },
+  {
+   "a": "Danger sign",
+   "b": "Extensor plantar reflexes with absent ankle reflexes suggest subacute combined degeneration"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A haemoglobin concentration below the age‑ and sex‑adjusted normal with a mean corpuscular volume (MCV) greater than 100 fL defines macrocytic anaemia. Peripheral smear shows macro‑ovalocytes; hypersegmented neutrophils suggest a megaloblastic aetiology.",
+   "h": "Definition and classification",
+   "p": "Macrocytic anaemia is anaemia with mean corpuscular volume above 100 fL. It is divided into megaloblastic and non-megaloblastic types.",
    "b": [
-    "MCV >100 fL",
-    "Macro‑ovalocytes on smear",
-    "Hypersegmented neutrophils → megaloblastic"
+    "Megaloblastic anaemia shows impaired DNA synthesis with large immature red-cell precursors called megaloblasts.",
+    "Non-megaloblastic macrocytosis occurs with increased reticulocytes, liver disease, alcohol, hypothyroidism, or bone marrow disorders.",
+    "MCV above 100 fL defines macrocytosis in adults using automated cell counters.",
+    "Hypersegmented neutrophils, with five or more nuclear lobes, support megaloblastic anaemia.",
+    "Mixed deficiencies of vitamin B12 and folate can occur together in poor diets.",
+    "Myelodysplastic syndromes cause macrocytosis with abnormal neutrophils and platelets."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by haemoglobin: mild (10–12 g/dL), moderate (8–9.9 g/dL), severe (<8 g/dL). Staging guides urgency of transfusion and need for inpatient care.",
+   "h": "Epidemiology",
+   "p": "Macrocytic anaemia is common worldwide and especially frequent where diets lack animal foods or green vegetables. In East Africa it is often linked to malnutrition, parasitic infection, and chronic illness.",
    "b": [
-    "Mild 10–12 g/dL",
-    "Moderate 8–9.9 g/dL",
-    "Severe <8 g/dL"
+    "Adults with poor dietary intake, pregnancy, and chronic disease are most at risk.",
+    "Fish tapeworm infestation can consume vitamin B12 and cause deficiency in some lake regions.",
+    "Kenya and East Africa see frequent folate deficiency in diets low in leafy vegetables.",
+    "Alcohol misuse and chronic infections increase non-megaloblastic macrocytosis.",
+    "Older adults and people with gastric disease have higher vitamin B12 deficiency rates.",
+    "No reliable prevalence figure is available for Kenya; do not invent one."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African and other low‑resource hospitals the commonest causes are nutritional deficiencies, alcohol, and infections that impair absorption or increase demand.",
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are vitamin B12 or folate deficiency, drugs that block DNA synthesis, and marrow disorders. Pernicious anaemia is autoimmune loss of intrinsic factor needed for B12 absorption.",
    "b": [
-    "Vitamin B12 deficiency – pernicious anaemia, fish tapeworm (Diphyllobothrium latum), malabsorption (HIV, TB enteritis)",
-    "Folate deficiency – poor diet, chronic alcoholism, antiepileptic drugs",
-    "Alcohol excess – direct marrow toxicity, folate loss",
-    "Drugs interfering with DNA synthesis – methotrexate, zidovudine, chloramphenicol",
-    "Bone‑marrow failure – myelodysplastic syndromes, aplastic anaemia",
-    "Hemolysis with reticulocytosis – sickle cell crisis, malaria"
+    "Vitamin B12 deficiency from poor intake, malabsorption, or fish tapeworm infestation.",
+    "Folate deficiency from poor diet, pregnancy, haemolysis, or increased cell turnover.",
+    "Pernicious anaemia causes intrinsic factor deficiency and impaired terminal ileum B12 uptake.",
+    "Some medicines that interfere with DNA synthesis produce macrocytosis.",
+    "Bone marrow disorders including myelodysplastic syndromes cause macrocytic anaemia.",
+    "Alcohol and liver disease enlarge red cells without megaloblastic change."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with fatigue, dyspnoea on exertion, tachycardia and pallor. B12 deficiency adds peripheral neuropathy (paresthesiae, loss of vibration, extensor plantar response) and cognitive change.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Vitamin B12 or folate deficiency blocks DNA synthesis, so red-cell precursors cannot divide normally and become large megaloblasts. Ineffective marrow production causes anaemia, while B12 deficiency also damages nerves.",
    "b": [
-    "Fatigue, dyspnoea, tachycardia",
-    "Pallor, glossitis",
-    "Neuropathy, dorsal column signs in B12 deficiency"
+    "Deficient B12 or folate reduces thymidine synthesis needed for DNA replication.",
+    "Erythroblasts grow large but nuclei remain immature, forming megaloblasts in marrow.",
+    "Large megaloblasts are destroyed in the marrow, causing ineffective erythropoiesis.",
+    "Peripheral blood shows macrocytes and hypersegmented neutrophils.",
+    "B12 deficiency damages dorsal and lateral spinal cord tracts, causing subacute combined degeneration.",
+    "Neurological signs include absent ankle jerks and extensor plantar responses."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "Megaloblastic anaemia shows large, immature erythroblasts and hypersegmented neutrophils in the bone marrow due to defective DNA synthesis. Non-megaloblastic causes feature increased reticulocyte size without nuclear changes. The bone marrow is hypercellular. Neurological damage in B12 deficiency involves subacute combined degeneration of the spinal cord, affecting dorsal columns and corticospinal tracts.",
+   "b": [
+    "Bone marrow shows megaloblastic erythroid hyperplasia with nuclear-cytoplasmic asynchrony",
+    "Peripheral blood has macro-oval erythrocytes and hypersegmented neutrophils (6+ lobes)",
+    "Vitamin B12 deficiency causes dorsal column and corticospinal tract degeneration",
+    "Folate deficiency spares neurological tissue but causes identical blood changes",
+    "Non-megaloblastic macrocytosis lacks nuclear maturation defects in marrow",
+    "Liver may show steatosis from ineffective erythropoiesis and turnover"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with anaemia symptoms (fatigue, breathlessness) and may have neurological deficits or glossitis. Neurological signs develop insidiously and can precede anaemia. The combination of macrocytosis with neuropathy or cognitive change prompts B12 investigation.",
+   "b": [
+    "Anaemia fatigue, pallor, tachycardia on exertion",
+    "Glossitis with smooth, red tongue and mucosal ulceration",
+    "Subacute combined degeneration: extensor plantar response and absent ankle reflexes",
+    "Sensory ataxia from dorsal column involvement (vestibular areflexia)",
+    "Cognitive impairment or memory loss in severe deficiency",
+    "Jaundice may be present from ineffective erythropoiesis"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Elicit diet, alcohol use, gastric surgery history, and medications (metformin, proton pump inhibitors). Examine for anaemia signs, neurological deficits, and mucosal changes. Ataxia and extensor plantar responses are key prompts for B12 deficiency in endemic areas.",
+   "b": [
+    "Dietary history: vegetarian, vegan, or poor intake in resource-limited settings",
+    "Gastric surgery or chronic gastritis affecting intrinsic factor production",
+    "Alcohol excess interfering with folate metabolism and storage",
+    "Medication review: metformin, PPIs, anticonvulsants as risk factors",
+    "Neurological exam: test reflexes, plantar response, proprioception",
+    "Mouth examination: glossitis, angular stomatitis, or pale mucosa"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Full blood count shows macrocytosis (MCV >100 fL) and anaemia. Peripheral smear confirms macro-oval cells and hypersegmented neutrophils. Vitamin levels and intrinsic factor antibodies confirm aetiology and guide replacement strategy.",
+   "b": [
+    "Serum B12 <200 pg/mL indicates deficiency anaemia",
+    "MCV >100 fL defines macrocytosis threshold",
+    "Neutrophil hypersegmentation (6+ lobes) is a morphological hallmark",
+    "Reticulocyte production index <3 suggests production failure",
+    "Schilling test (historical): corrected by intrinsic factor indicates pernicious anaemia",
+    "Lactate dehydrogenase: elevated from ineffective erythropoiesis"
+   ],
    "t": [
     {
-     "a": "Full blood count with MCV",
-     "b": "Confirms macrocytosis and severity of anaemia"
-    },
-    {
-     "a": "Peripheral blood smear",
-     "b": "Identifies macro‑ovalocytes, hypersegmented neutrophils → megaloblastic"
-    },
-    {
-     "a": "Serum B12",
-     "b": "Low B12 confirms deficiency; if unavailable, treat empirically when clinical picture fits"
-    },
-    {
-     "a": "Serum folate",
-     "b": "Low folate points to folate deficiency; useful when B12 is normal"
-    },
-    {
-     "a": "Reticulocyte count",
-     "b": "Elevated retics suggest haemolysis or marrow recovery; low retics indicate production problem"
-    },
-    {
-     "a": "Schilling test (if available)",
-     "b": "Distinguishes pernicious anaemia (corrected with intrinsic factor) from malabsorption"
-    },
-    {
-     "a": "Liver function tests & alcohol screen",
-     "b": "Detect alcohol‑related macrocytosis"
-    },
-    {
-     "a": "HIV/TB screening",
-     "b": "Identify infections causing malabsorption or marrow suppression"
+     "a": "Intrinsic factor antibodies",
+     "b": "Positive in pernicious anaemia; distinguishes autoimmune cause from dietary"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unrecognised B12 deficiency can lead to irreversible subacute combined degeneration. Severe anaemia (<8 g/dL) risks cardiac failure. Untreated folate deficiency in pregnancy causes neural‑tube defects.",
+   "h": "Differential diagnosis",
+   "p": "Macrocytic anaemia (MCV >100 fL) presents with large red cells. Megaloblastic causes feature impaired DNA synthesis; non-megaloblastic causes feature increased reticulocytes or bone marrow disorders. In low-resource settings, nutritional deficiency and parasitic infection are common.",
    "b": [
-    "Neurological deterioration",
-    "Heart failure from severe anaemia",
-    "Neural‑tube defects in pregnancy"
+    "B12 deficiency: neurological signs (extensor plantar, absent reflexes)",
+    "Folate deficiency: anaemia without neuropathy, common in pregnancy",
+    "MDS: dysplastic neutrophils and platelets, often in older patients",
+    "Reticulocytosis: young red cells larger, seen in haemolysis or blood loss",
+    "Fish tapeworm: B12 deficiency from dietary interference",
+    "Alcohol excess: macrocytosis without anaemia, often with other liver signs"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide supportive therapy. Vitamin replacement must precede carbohydrate loads to avoid precipitating neuro‑injury.",
+   "h": "Severity and staging",
+   "p": "Severity is based on haemoglobin concentration and symptoms of anaemia or neurological damage. Neurological deterioration indicates severe disease requiring urgent treatment. Haemoglobin thresholds define mild, moderate and severe anaemia.",
    "b": [
-    "Alcohol‑related – abstinence, folate supplementation, nutritional rehab",
-    "Drug‑induced – stop offending drug, consider alternative therapy",
-    "Severe anaemia – transfuse packed RBCs if symptomatic or Hb <7 g/dL"
+    "Mild anaemia: Hb 10.0-11.9 g/dL in adults",
+    "Moderate anaemia: Hb 8.0-9.9 g/dL",
+    "Severe anaemia: Hb <8.0 g/dL",
+    "Neurological severity: extensor plantar response or absent reflexes",
+    "Subacute combined degeneration: spinal cord signs with B12 deficiency",
+    "Folate deficiency: no neurological signs, anaemia only"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑check haemoglobin and MCV after 4–6 weeks of therapy. In endemic areas, screen high‑risk groups (vegetarians, HIV patients) and provide dietary education.",
+   "h": "Management, step by step",
+   "p": "Correct the underlying deficiency before addressing anaemia. Replace the deficient vitamin first; avoid rapid carbohydrate loads which can precipitate neurological deterioration in B12 deficiency. Investigate cause of deficiency.",
    "b": [
-    "Repeat CBC and B12/folate after treatment",
-    "Educate on fortified foods, animal‑source protein",
-    "Treat helminth infections (Diphyllobothrium) with praziquantel"
+    "Confirm low B12 or folate with serum levels",
+    "Treat B12 deficiency with intramuscular injection initially",
+    "Give oral folic acid for folate deficiency or pregnancy",
+    "Replace vitamin before high-carbohydrate meals if B12 deficient",
+    "Investigate dietary intake, malabsorption or parasitic cause",
+    "Monitor haemoglobin rise and neurological recovery over weeks"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Macrocytic anaemia can be mistaken for normocytic anaemia with high MCV due to reticulocytosis, or for sideroblastic anaemia which shows dimorphic cells.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Vitamin B12 and folic acid are the main agents. B12 is a cofactor for methionine synthase and methylmalonyl-CoA mutase. Folic acid is a precursor for thymidylate synthesis. Both support DNA replication in red cell precursors.",
    "b": [
-    "Reticulocytosis – high MCV but normal B12/folate",
-    "Sideroblastic anaemia – ringed sideroblasts, iron overload"
+    "Mechanism: B12 as cofactor for methylation reactions; folate as thymidylate precursor",
+    "Absorption: B12 requires intrinsic factor; folate absorbed via reduced folate carrier",
+    "Metabolism: B12 stored in liver; folate converted to active methylfolate",
+    "Elimination: B12 enterohepatic recycling; folate excreted in urine",
+    "Half-life: B12 years; folate days to weeks",
+    "Adverse effects: anaphylaxis with injection, masking B12 deficiency with folate",
+    "Contraindications: none for replacement if deficiency proven",
+    "Interactions: folate masks haematological B12 signs, delaying neurological diagnosis",
+    "Monitor: haemoglobin, MCV, neurological symptoms, serum levels"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Serum B12 may be normal in early deficiency; functional tests (methylmalonic acid) are unavailable in many settings. Folate levels can be falsely low after recent meals.",
+   "h": "Complications and red flags",
+   "p": "Macrocytic anaemia with neurological signs indicates B12 deficiency; untreated, it causes permanent subacute combined degeneration of the spinal cord. Rapid folate replacement without correcting B12 can precipitate neurological deterioration.",
    "b": [
-    "Normal B12 with neurological signs → consider functional deficiency",
-    "Low folate after alcohol binge → transient"
+    "Subacute combined degeneration may become irreversible after 6 months of deficiency",
+    "Severe anaemia can precipitate high-output cardiac failure",
+    "Neurological damage presents with extensor plantar responses and absent reflexes",
+    "Pregnancy-related anaemia increases risk of preterm delivery and low birth weight",
+    "Megaloblastic anaemia increases risk of gastric carcinoma in pernicious anaemia",
+    "Iatrogenic neurological worsening can occur if folate is given before B12 repletion"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Clinical presentation and management vary by physiological state and comorbidity; special attention is needed in pregnancy, infancy, and chronic disease.",
+   "b": [
+    "Pregnancy increases demand; deficiency causes neural tube defects and anaemia",
+    "Breastfeeding infants are at risk if mother is deficient or vegetarian",
+    "Newborns of deficient mothers may present with failure to thrive and developmental delay",
+    "Children may show growth retardation and behavioural changes",
+    "Older people have reduced absorption; neurological signs are often mistaken for dementia",
+    "Kidney and liver disease impair vitamin storage and increase deficiency risk",
+    "HIV patients on antiretrovirals may have accelerated deficiency due to malabsorption"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Addressing the underlying cause and ensuring adequate intake are key; prognosis is excellent with early treatment but delayed treatment risks permanent deficits.",
+   "b": [
+    "Primary prevention: balanced diet with animal-source foods; food fortification programmes",
+    "Secondary prevention: treat underlying cause; lifelong B12 injections for pernicious anaemia",
+    "Tertiary prevention: physiotherapy and vocational support for established neurological deficits",
+    "Vaccination: not applicable; focus on nutritional and infection control measures",
+    "Screening: high-risk groups (vegetarians, elderly, HIV) should have periodic B12 and folate",
+    "Prognosis: full recovery if treated within 6 months; irreversible damage if neuropathy persists beyond 1 year"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of limb sensation or gait instability",
-  "Chest pain or severe dyspnoea with anaemia",
-  "New onset heart failure signs"
+  "Worsening confusion or gait difficulty",
+  "New numbness or weakness in limbs",
+  "Severe shortness of breath or chest pain"
  ],
  "faq": [
   {
-   "q": "Why give folate before B12?",
-   "a": "Folate can correct the anaemia but does not treat the neurological damage of B12 deficiency, so B12 must be replaced first."
+   "q": "What is the most common cause of macrocytic anaemia in low-resource settings?",
+   "a": "Vitamin B12 deficiency due to dietary insufficiency or malabsorption."
   },
   {
-   "q": "Can malaria cause macrocytosis?",
-   "a": "Severe malaria can cause reticulocytosis, raising MCV, but true macrocytic anaemia is usually due to nutritional or drug causes."
+   "q": "How does B12 deficiency differ from folate deficiency?",
+   "a": "B12 causes neurological damage (numbness, gait problems); folate does not."
   },
   {
-   "q": "Is a peripheral smear essential?",
-   "a": "Yes, it helps differentiate megaloblastic from non‑megaloblastic causes and detects hypersegmented neutrophils."
+   "q": "Can macrocytic anaemia occur without anaemia symptoms?",
+   "a": "Yes, neurological signs may appear before anaemia develops."
   }
  ],
  "exam": [
-  "A 32‑year‑old HIV‑positive woman presents with fatigue, glossitis and MCV 112 fL. What is your next diagnostic step — order serum B12 and folate, because deficiency is most likely in this setting.",
-  "A patient with known alcohol dependence has MCV 108 fL but normal B12 and folate. Which cause should you consider first — alcohol‑related folate loss and direct marrow toxicity.",
-  "You see a patient with macrocytic anaemia and a positive Schilling test after intrinsic factor. What does this indicate — pernicious anaemia; treat with lifelong B12 injections.",
-  "A child from a rural area has macrocytosis, abdominal pain and recent fish consumption. Which infection is relevant — Diphyllobothrium latum tapeworm causing B12 deficiency.",
-  "During a ward round you encounter severe macrocytic anaemia (Hb 6.5 g/dL) with tachycardia. What immediate management is required — give oxygen, monitor vitals and arrange urgent packed RBC transfusion.",
-  "Explain why giving high‑dose folic acid alone to a B12‑deficient patient can be dangerous — it may correct the anaemia while neurological injury progresses, leading to irreversible damage.",
-  "A patient on zidovudine develops macrocytosis. How should you modify therapy — assess need for the drug, consider dose reduction or switch, and supplement folate if needed.",
-  "What red‑flag symptom would prompt urgent neuro‑imaging in a macrocytic anaemia patient — new onset gait ataxia or progressive weakness suggesting spinal cord involvement."
+  "What is the key feature distinguishing B12 deficiency from folate deficiency? — B12 causes neurological damage (extensor plantars, absent reflexes) while folate does not.",
+  "Which medicine commonly causes macrocytic anaemia and should be stopped? — Methotrexate and other antifolate drugs impair DNA synthesis.",
+  "Why is the Schilling test no longer routinely used? — It has been replaced by measuring serum B12 and assessing for pernicious anaemia antibodies.",
+  "What bone marrow finding confirms megaloblastic anaemia? — Hypersegmented neutrophils and megaloblasts.",
+  "How does a patient with B12 deficiency present on examination? — Loss of vibration and proprioception, extensor plantar responses, and absent reflexes.",
+  "Why must B12 be replaced before giving carbohydrates? — Rapid carbohydrate load without B12 can precipitate subacute combined degeneration.",
+  "What is the role of folate supplementation in macrocytic anaemia? — Corrects the anaemia but does not prevent or reverse neurological damage from B12 deficiency.",
+  "Which tropical infection can cause macrocytic anaemia with neurological signs? — Fish tapeworm (Diphyllobothrium latum) infection."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man presents with fatigue and pallor. His MCV is 115 fL. Peripheral blood smear shows hypersegmented neutrophils. He has no neurological symptoms. What is the most likely mechanism causing his anaemia?",
+   "o": [
+    "Impaired DNA synthesis due to folate deficiency",
+    "Increased reticulocyte production",
+    "Bone marrow fibrosis",
+    "Hemolysis",
+    "Direct bone marrow failure"
+   ],
+   "a": 0,
+   "e": "The patient has macrocytic anaemia with hypersegmented neutrophils, a hallmark of megaloblastic anaemia. This is caused by impaired DNA synthesis, which can be due to folate deficiency or vitamin B12 deficiency."
+  },
+  {
+   "q": "A 60-year-old woman presents with fatigue, pallor, and a positive Schilling test. Her neurological examination is normal. What is the most likely diagnosis?",
+   "o": [
+    "Pernicious anaemia",
+    "Myelodysplastic syndrome",
+    "Folate deficiency",
+    "Hemolytic anaemia",
+    "Thalassaemia major"
+   ],
+   "a": 0,
+   "e": "A positive Schilling test indicates malabsorption of vitamin B12. In the absence of neurological signs, the most common cause is pernicious anaemia, an autoimmune condition where intrinsic factor is absent."
+  },
+  {
+   "q": "A 30-year-old man presents with fatigue and pallor. His MCV is 110 fL. He has a history of chronic alcohol use. What is the most likely diagnosis?",
+   "o": [
+    "Alcohol-induced macrocytosis",
+    "Folate deficiency",
+    "Myelodysplastic syndrome",
+    "Hemolytic anaemia",
+    "Thalassaemia minor"
+   ],
+   "a": 0,
+   "e": "Chronic alcohol use is a common cause of non-megaloblastic macrocytosis. It impairs folate absorption and metabolism, leading to macrocytosis without the characteristic hypersegmented neutrophils seen in megaloblastic anaemia."
+  },
+  {
+   "q": "A 50-year-old man presents with macrocytic anaemia and a positive Coombs test. What is the most likely diagnosis?",
+   "o": [
+    "Autoimmune haemolytic anaemia",
+    "Pernicious anaemia",
+    "Folate deficiency",
+    "Myelodysplastic syndrome",
+    "Alcohol-induced macrocytosis"
+   ],
+   "a": 0,
+   "e": "A positive Coombs test indicates autoimmune haemolytic anaemia. This is a non-megaloblastic macrocytic anaemia caused by the destruction of red blood cells by antibodies, leading to increased reticulocytes."
+  },
+  {
+   "q": "A 35-year-old woman presents with macrocytic anaemia and a history of pregnancy. What is the most likely diagnosis?",
+   "o": [
+    "Folate deficiency",
+    "Pernicious anaemia",
+    "Myelodysplastic syndrome",
+    "Hemolytic anaemia",
+    "Alcohol-induced macrocytosis"
+   ],
+   "a": 0,
+   "e": "Pregnancy is a common cause of folate deficiency due to increased demand. This leads to megaloblastic macrocytic anaemia, which is treated with oral folic acid."
+  },
+  {
+   "q": "A 65-year-old man presents with macrocytic anaemia and a normal neurological examination. His serum B12 level is 150 pg/mL and serum folate level is 3 ng/mL. What is the most likely diagnosis?",
+   "o": [
+    "Pernicious anaemia",
+    "Folate deficiency",
+    "Myelodysplastic syndrome",
+    "Alcohol-induced macrocytosis",
+    "Autoimmune haemolytic anaemia"
+   ],
+   "a": 1,
+   "e": "The patient has low serum folate levels, which is the direct cause of megaloblastic macrocytic anaemia. Pernicious anaemia is ruled out by the normal B12 level. The other options are less likely."
+  },
+  {
+   "q": "A 55-year-old patient from rural Kenya presents with fatigue, glossitis, and extensor plantar responses. Hb 9.2 g/dL, MCV 112 fL. Which is the most appropriate initial investigation?",
+   "o": [
+    "Serum ferritin",
+    "Reticulocyte count",
+    "Serum B12 level",
+    "Hb electrophoresis",
+    "Stool microscopy"
+   ],
+   "a": 2,
+   "e": "MCV >100 fL indicates macrocytic anaemia; neurological signs (extensor plantar) point to B12 deficiency. Serum ferritin assesses iron stores, not indicated here. Reticulocyte count is low in megaloblastic anaemia. Hb electrophoresis diagnoses thalassaemia. Stool microscopy is for parasitic infection."
+  },
+  {
+   "q": "A patient with B12 deficiency anaemia and neurological symptoms is started on oral folic acid alone. What is the most likely complication?",
+   "o": [
+    "Worsening neuropathy",
+    "Iron overload",
+    "Hyperkalemia",
+    "Severe anemia",
+    "Liver failure"
+   ],
+   "a": 0,
+   "e": "Giving folic acid without replacing B12 can mask haematological improvement while neurological damage progresses, potentially worsening neuropathy. Iron overload, hyperkalemia, liver failure are not typical complications of folic acid monotherapy in B12 deficiency."
+  },
+  {
+   "q": "A 40-year-old HIV patient on ART presents with macrocytic anaemia. Which antiretroviral drug is most likely responsible?",
+   "o": [
+    "Nevirapine",
+    "Stavudine",
+    "Efavirenz",
+    "Lopinavir",
+    "Tenofovir"
+   ],
+   "a": 1,
+   "e": "Stavudine (d4T) is a nucleoside reverse transcriptase inhibitor associated with mitochondrial toxicity and macrocytic anaemia. Nevirapine and efavirenz are not typically associated. Lopinavir/ritonavir and tenofovir have different side-effect profiles."
+  },
+  {
+   "q": "A patient with macrocytic anaemia and neurological signs has a normal Schilling test. What does this suggest?",
+   "o": [
+    "Pernicious anaemia",
+    "Dietary B12 deficiency",
+    "Fish tapeworm infection",
+    "MDS",
+    "Reticulocytosis"
+   ],
+   "a": 2,
+   "e": "A normal Schilling test rules out pernicious anaemia (where it would be abnormal due to lack of intrinsic factor). Fish tapeworm infection (broadfish tapeworm) causes B12 deficiency with a Schilling test that corrects with intrinsic factor. Dietary deficiency usually has normal Schilling test."
+  },
+  {
+   "q": "A patient with macrocytic anaemia (MCV 105 fL) and no neurological signs is found to have low serum folate. What is the recommended treatment?",
+   "o": [
+    "Intramuscular B12",
+    "High-dose oral folic acid",
+    "Blood transfusion",
+    "Iron supplementation",
+    "Observation only"
+   ],
+   "a": 1,
+   "e": "Oral folic acid is the standard treatment for folate deficiency anaemia. Intramuscular B12 is for B12 deficiency. Blood transfusion is reserved for severe symptomatic anaemia. Iron supplementation is for microcytic anaemia."
+  },
+  {
+   "q": "A patient with suspected B12 deficiency from a low-resource setting is being prepared for treatment. Which sign would you expect to find on neurological examination?",
+   "o": [
+    "Loss of joint position sense",
+    "Wrist drop",
+    "Foot drop",
+    "Knee jerk hyperreflexia",
+    "Tongue fasciculations"
+   ],
+   "a": 0,
+   "e": "Subacute combined degeneration of the spinal cord in B12 deficiency primarily affects the dorsal columns, leading to loss of joint position and vibration sense (often tested at the joints). Wrist drop and foot drop are peripheral nerve/motor patterns. Knee jerk hyperreflexia may occur but loss of position sense is the hallmark dorsal column sign."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three megaloblastic causes of macrocytic anaemia.",
+   "marks": 5,
+   "answer": "Vitamin B12 deficiency, folate deficiency, and certain medications interfering with DNA synthesis such as methotrexate or trimethoprim."
+  },
+  {
+   "q": "Describe the peripheral blood film findings in megaloblastic anaemia.",
+   "marks": 5,
+   "answer": "Megaloblastic anaemia shows macro-ovalocytes, hypersegmented neutrophils (usually 5 or more lobes), and bright red macrocytes. Platelets may be large and few."
+  },
+  {
+   "q": "What are the key features of subacute combined degeneration of the cord in B12 deficiency?",
+   "marks": 5,
+   "answer": "Subacute combined degeneration features dorsal column signs (loss of vibration and proprioception), extensor plantar response, and absent or reduced deep tendon reflexes, often with spinal cord atrophy on imaging."
+  },
+  {
+   "q": "Outline the diagnostic approach to a patient with macrocytic anaemia and neurological signs in a low-resource setting.",
+   "marks": 5,
+   "answer": "Assess vitamin B12 and folate levels. If B12 is low, treat with intramuscular hydroxocobalamin. If folate is low, give oral folic acid. Exclude HIV and parasitic infections causing malabsorption."
+  },
+  {
+   "q": "Explain the mechanism of macrocytosis in non-megaloblastic causes.",
+   "marks": 5,
+   "answer": "Non-megaloblastic macrocytosis arises from reticulocytosis (young red cells are larger) or from bone marrow disorders like myelodysplastic syndromes where dysplastic cells are enlarged."
+  },
+  {
+   "q": "Describe the Schilling test principle and its relevance to pernicious anaemia.",
+   "marks": 5,
+   "answer": "The Schilling test measures B12 absorption. A positive test corrects with intrinsic factor, indicating pernicious anaemia due to autoimmune gastric atrophy and lack of intrinsic factor."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Megaloblastic macrocytic anaemia: causes, pathophysiology, clinical features, investigations, and management.",
+   "marks": 20,
+   "answer": "**Definition and Pathophysiology (6 marks)** Megaloblastic macrocytic anaemia results from impaired DNA synthesis during erythropoiesis, leading to large, immature red cell precursors (megaloblasts) in the bone marrow and hypersegmented neutrophils in peripheral blood. The MCV is typically greater than 100 fL. **Causes (5 marks)** The two main causes are vitamin B12 and folate deficiency. B12 deficiency may result from pernicious anaemia (autoimmune gastric atrophy), dietary insufficiency (common in vegans), or malabsorption (fish tapeworm, Crohn’s disease, gastric surgery). Folate deficiency arises from poor diet, alcohol excess, malabsorption, or increased demand (pregnancy, haemolysis). **Clinical Features (4 marks)** Patients present with anaemia symptoms (fatigue, dyspnoea). B12 deficiency classically causes neurological signs: dorsal column dysfunction (loss of vibration and proprioception), extensor plantar response (Babinski), and absent reflexes (subacute combined degeneration). Folate deficiency typically lacks neurological features. Glossitis and jaundice may occur due to ineffective erythropoiesis. **Investigations (3 marks)** Blood film shows macro-ovalocytes and hypersegmented neutrophils (neutrophils with 5 or more lobes). Reticulocyte count is low. Serum B12 and folate levels confirm the deficiency. Lactate dehydrogenase (LDH) and indirect bilirubin are elevated due to intramedullary haematopoiesis. Peripheral smear may show poikilocytosis. **Management (5 marks)** The deficient vitamin must be replaced before carbohydrate loads to prevent precipitation of neurological deterioration in B12 deficiency. Dietary counselling and addressing the underlying cause (e.g., HIV care, safe water) are essential. Monitor haemoglobin response after 2 weeks."
+  },
+  {
+   "q": "Non-megaloblastic macrocytic anaemia: mechanisms, differential diagnosis, and clinical approach in low-resource settings.",
+   "marks": 20,
+   "answer": "**Definition and Mechanism (5 marks)** Non-megaloblastic macrocytic anaemia presents with an elevated MCV (>100 fL) but without the morphological features of megaloblastic change. The mechanism is either reticulocytosis (young red cells are larger) or bone marrow dysplasia where cells are abnormally large. **Reticulocytosis (5 marks)** Conditions with increased red cell destruction or loss cause reticulocytosis. The peripheral blood film shows polychromasia and occasional macro-ovalocytes. Common causes include haemolytic anaemias (G6PD deficiency, sickle cell disease), recent blood loss, or recovery from iron deficiency. Reticulocyte count is elevated (>3% or corrected reticulocyte count >2%). **Myelodysplastic Syndromes (5 marks)** MDS is a clonal bone marrow disorder with dysplasia in one or more lineages. Macrocytosis is common, often accompanied by cytopenias, neutropenia, or thrombocytopenia. The blood film may show hypogranular neutrophils, platelet abnormalities, and dysplastic red cells. Diagnosis requires bone marrow biopsy and cytogenetic testing. MDS predominantly affects older adults. **Clinical Approach in Low-Resource Settings (5 marks)** In settings where MDS is rare and nutritional deficiencies are common, first exclude megaloblastic causes by checking serum B12 and folate. Treat any identified deficiency. If the MCV remains high and the reticulocyte count is low without clear nutritional cause, consider chronic infection (HIV, tuberculosis) or occult haemolysis. Refer for bone marrow examination if cytopenias persist and no treatable cause is found. Avoid unnecessary hydroxyurea unless MDS with excess blasts is confirmed."
+  }
  ],
  "related": [
-  "Microcytic Anaemia",
-  "Pernicious Anaemia",
-  "Folate Deficiency",
-  "Alcohol‑Related Haematology",
-  "Myelodysplastic Syndromes",
-  "Subacute Combined Degeneration"
+  "Nutritional anaemias",
+  "Megaloblastic anaemia",
+  "Pernicious anaemia",
+  "Myelodysplastic syndromes",
+  "Vitamin B12 deficiency",
+  "Folate deficiency",
+  "Subacute combined degeneration",
+  "Fish tapeworm infection"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-04",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

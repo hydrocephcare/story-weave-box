@@ -1,182 +1,459 @@
 {
  "medical": true,
- "subject": "Paediatrics",
- "summary": "Protein‑energy malnutrition (PEM) is a spectrum of undernutrition in children caused by insufficient protein and/or energy intake. It presents as wasting, oedema, or a combination, and is staged by severity using WHO growth standards.",
+ "clinicalScope": "Protein-energy malnutrition in children aged six months to five years in East African low-resource hospitals.",
+ "title": "Protein-Energy Malnutrition",
+ "subject": "Medicine",
+ "summary": "Protein-energy malnutrition means the body does not get enough protein and energy to grow and stay healthy. Medically, it is inadequate protein and/or energy intake causing wasting, oedema, immune suppression and organ dysfunction.",
  "aka": [
-  "Marasmus",
-  "Kwashiorkor"
+  "Protein-calorie malnutrition",
+  "Protein malnutrition",
+  "Nutritional marasmus",
+  "Nutritional kwashiorkor"
+ ],
+ "glance": [
+  {
+   "a": "Entity",
+   "b": "Inadequate protein and energy intake causing wasting or oedema."
+  },
+  {
+   "a": "Key forms",
+   "b": "Marasmus without oedema; kwashiorkor with bilateral pitting oedema."
+  },
+  {
+   "a": "Key test",
+   "b": "Weight-for-height z-score below minus three or mid-upper arm circumference below 115 millimetres."
+  },
+  {
+   "a": "First step",
+   "b": "Treat infection and correct electrolytes before structured nutritional rehabilitation."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "PEM is a systemic condition of inadequate protein and/or energy intake leading to loss of lean tissue, impaired immunity and, in severe forms, oedema. Diagnosis relies on anthropometry and clinical signs.",
+   "h": "Definition and classification",
+   "p": "Protein-energy malnutrition is inadequate protein and energy intake causing tissue wasting, with or without oedema. It is classified by severity and the presence of nutritional oedema.",
    "b": [
-    "Weight‑for‑height Z‑score (WHZ) < ‑3 = severe acute malnutrition (SAM)",
-    "WHZ between ‑3 and ‑2 = moderate acute malnutrition (MAM)",
-    "Presence of bilateral pitting oedema = kwashiorkor or oedematous SAM"
-   ],
+    "Marasmus is severe wasting of fat and muscle without nutritional oedema.",
+    "Kwashiorkor is severe malnutrition with bilateral pitting oedema, skin changes and hair changes.",
+    "Marasmic kwashiorkor combines severe wasting with bilateral pitting oedema.",
+    "Severe acute malnutrition includes marasmus, kwashiorkor and marasmic kwashiorkor.",
+    "Moderate acute malnutrition is moderate wasting without severe oedema.",
+    "Global acute malnutrition is the combined prevalence of severe and moderate acute malnutrition."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It mainly affects young children in settings with food insecurity, infection and poor access to health care. It is common in rural East Africa, including Kenya.",
+   "b": [
+    "Children aged six months to five years are most affected because growth needs are high.",
+    "Poverty, drought, food insecurity and poor sanitation increase risk.",
+    "High prevalence occurs in rural and peri-urban areas of Kenya and East Africa.",
+    "Severe acute malnutrition contributes substantially to under-five mortality.",
+    "Recurrent infection worsens malnutrition and malnutrition worsens infection.",
+    "Boys and girls are affected similarly, with social factors influencing care-seeking."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The primary cause is insufficient intake of protein and energy relative to need. Infection and poor care amplify the deficit.",
+   "b": [
+    "Inadequate dietary intake from food shortage or poor infant feeding practices.",
+    "Recurrent or chronic infection such as diarrhoea, measles, tuberculosis or HIV.",
+    "Poor breastfeeding, early weaning and diluted or contaminated complementary feeds.",
+    "Large families, short birth intervals and maternal malnutrition reduce child reserves.",
+    "Parasitic infestation and intestinal worm burden increase nutrient loss.",
+    "Food insecurity from drought, conflict or poverty limits household availability."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Reduced intake creates an energy deficit, so the body breaks down fat and muscle. Continued deficit causes organ dysfunction, immune failure and, in kwashiorkor, fluid retention.",
+   "b": [
+    "Energy shortage causes glycogen depletion, then fat and muscle breakdown for gluconeogenesis.",
+    "Muscle wasting produces visible loss of subcutaneous fat and temporal wasting.",
+    "Protein deficiency lowers plasma albumin and other transport proteins.",
+    "Low oncotic pressure contributes to bilateral pitting oedema in kwashiorkor.",
+    "Immune cell and antibody production fall, increasing infection severity.",
+    "Fatty liver develops from impaired lipoprotein synthesis and export."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Protein-energy malnutrition means the body receives too little protein and energy to maintain tissues and function. It causes loss of fat and muscle, organ shrinkage, and fatty change in the liver.",
+   "b": [
+    "Gross: severe loss of subcutaneous fat and skeletal muscle, especially buttocks, thighs and upper arms.",
+    "Liver is enlarged and pale yellow from fatty change; heart muscle may be thin.",
+    "Microscopy: small atrophic muscle fibres, hepatocyte fat vacuoles, reduced gut villus height.",
+    "Skin shows thinning, flaky dermatosis and hair becomes sparse, dull and easily plucked.",
+    "Organs affected: skeletal muscle, adipose tissue, liver, heart, intestine and immune organs.",
+    "Thymus and lymph nodes shrink, reducing lymphocyte numbers and immune defence."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children present with failure to thrive, irritability and apathy. Marasmus shows severe wasting without oedema; kwashiorkor shows bilateral pitting oedema with skin and hair changes.",
+   "b": [
+    "Marasmus: marked wasting, old-person face, visible ribs, no nutritional oedema.",
+    "Kwashiorkor: bilateral pitting oedema starting in feet, then legs and face.",
+    "Hair is sparse, thin, easily plucked and may be discoloured.",
+    "Skin has flaky, peeling dermatosis, especially in pressure and flexural areas.",
+    "Abdomen may be distended from fatty liver and weak abdominal muscles.",
+    "Patient is apathetic, anorexic and has frequent or severe infections."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about food intake, illness, infections, weaning and social circumstances. Measure weight, height or length, mid-upper arm circumference and look for oedema.",
+   "b": [
+    "History: duration of poor intake, recent infections, diarrhoea, measles and feeding practices.",
+    "Examination: check for bilateral pitting oedema by pressing over the shins.",
+    "Measure mid-upper arm circumference to grade acute malnutrition in children.",
+    "Assess appetite: ability to eat ready-to-use therapeutic food predicts outcome.",
+    "Look for signs of infection, dehydration, vitamin deficiency and dehydration.",
+    "Record temperature, pulse, respiratory rate and oxygen saturation at presentation."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm severity, identify infection and detect electrolyte problems before feeding. Results guide admission, feeding speed and treatment.",
    "t": [
     {
-     "a": "Weight and height measurement",
-     "b": "Is the child wasted? WHZ < ‑2 confirms acute malnutrition; the exact cut‑off defines severity."
+     "a": "Weight for height or length",
+     "b": "Answers how severe wasting is. Below -3 z-scores indicates severe acute malnutrition."
     },
     {
-     "a": "Mid‑upper arm circumference (MUAC)",
-     "b": "Screening tool for SAM; MUAC < 115 mm indicates SAM, 115‑125 mm indicates MAM."
+     "a": "Mid-upper arm circumference",
+     "b": "Answers acute malnutrition risk. Below 115 mm indicates severe acute malnutrition in children 6-59 months."
     },
     {
-     "a": "Clinical exam for oedema",
-     "b": "Detects kwashiorkor; pitting oedema in both feet confirms oedematous PEM."
+     "a": "Blood glucose",
+     "b": "Answers whether hypoglycaemia is present. Below 3 mmol/L requires immediate treatment."
+    },
+    {
+     "a": "Haemoglobin",
+     "b": "Answers whether anaemia coexists. Low values are common but interpret with infection."
+    },
+    {
+     "a": "HIV test",
+     "b": "Answers whether HIV contributes to malnutrition. Positive result changes management and follow-up."
+    },
+    {
+     "a": "Malaria test",
+     "b": "Answers whether malaria is present. Positive result requires antimalarial treatment."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Protein-energy malnutrition (PEM) presents with growth failure, wasting, and oedema; it must be distinguished from chronic infections, endocrine disorders, and other causes of failure to thrive.",
+   "b": [
+    "Differentiate marasmus from kwashiorkor by presence or absence of bilateral pitting oedema",
+    "Rule out chronic suppurative infections causing secondary malnutrition",
+    "Exclude congenital heart disease or chronic lung disease as cause of failure to thrive",
+    "Distinguish endocrine causes (e.g., hypothyroidism) from nutritional aetiology",
+    "Separate non-organic failure to thrive from organic PEM on clinical grounds",
+    "Consider metabolic disorders presenting with growth retardation in infancy"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "WHO uses WHZ, MUAC and oedema to stage PEM into severe (SAM), moderate (MAM) and global acute malnutrition (GAM).",
+   "p": "PEM severity is classified by weight-for-age, mid-upper arm circumference, and presence of nutritional oedema according to WHO and MUAC criteria.",
    "b": [
-    "SAM: WHZ < ‑3 or MUAC < 115 mm or oedema present",
-    "MAM: WHZ between ‑3 and ‑2 or MUAC 115‑125 mm, no oedema",
-    "GAM = SAM + MAM"
+    "SAM defined by weight-for-height below -3 z-score or MUAC < 115 mm or oedema presence",
+    "MAM defined by weight-for-height between -2 and -3 z-score or MUAC 115-124 mm",
+    "GAM combines SAM and MAM; global acute malnutrition includes both categories",
+    "Oedema presence automatically upgrades classification to SAM regardless of other measures",
+    "Mid-upper arm circumference measured on left arm at midpoint between acromion and olecranon",
+    "Weight-for-age, length-for-age z-scores plotted on WHO growth standards"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings the most common drivers are food insecurity, repeated infections and socioeconomic factors.",
+   "h": "Management, step by step",
+   "p": "Management follows a structured protocol prioritising infection control, gradual nutritional rehabilitation, and electrolyte stabilisation to prevent refeeding syndrome.",
    "b": [
-    "Inadequate dietary intake (low protein, high carbohydrate staples)",
-    "Repeated diarrhoea or gastroenteritis (e.g., rotavirus, bacterial dysentery)",
-    "HIV infection or exposure",
-    "Tuberculosis",
-    "Malaria with chronic anaemia",
-    "Chronic helminth infection (e.g., hookworm, schistosomiasis)",
-    "Maternal malnutrition and early weaning"
+    "Initial assessment includes full history, examination, and baseline investigations (CBC, electrolytes, LFTs)",
+    "Treat all infections empirically before aggressive nutritional repletion",
+    "Start refeeding with 75-100 kcal/kg/day increasing slowly over first week",
+    "Supplement with micronutrients: vitamin A, B-complex, folic acid, zinc, iron as indicated",
+    "Monitor weight, oedema, clinical progress, and biochemical parameters daily initially",
+    "Avoid rapid calorie introduction in SAM patients due to refeeding syndrome risk"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation varies with the phenotype. Marasmus shows severe wasting, while kwashiorkor shows oedema, hair changes and dermatoses.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug therapy in PEM targets infection control, micronutrient repletion, and complication management; no drugs directly treat the malnutrition itself.",
    "b": [
-    "Weight loss, loss of subcutaneous fat, thin limbs (marasmus)",
-    "Bilateral pitting oedema, fatty liver, hair that is thin, brittle, or depigmented (kwashiorkor)",
-    "Irritability, lethargy, hypothermia",
-    "Frequent infections, delayed wound healing"
+    "Broad-spectrum antibiotics cover common pathogens; choose based on local resistance patterns",
+    "Antipyretics (paracetamol) manage fever; avoid NSAIDs if renal impairment present",
+    "Antimalarials prescribed if malaria endemic; confirm diagnosis where rapid testing available",
+    "Rehydration solutions (ORS) for mild dehydration; IV fluids if shock or severe dehydration",
+    "Antiemetics (ondansetron) if vomiting compromises oral intake or refeeding tolerance",
+    "Iron supplementation initiated after acute phase when infection controlled and appetite improves"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm severity, identify treatable causes and monitor complications; many can be done with limited resources.",
+   "h": "Complications and red flags",
+   "p": "Protein energy malnutrition means the body lacks enough energy and protein to maintain tissues and fight illness. It can progress to severe wasting or nutritional oedema and increases the risk of death from infection.",
+   "b": [
+    "Refeeding syndrome causes dangerous electrolyte shifts, especially low phosphate, when feeding starts too quickly after starvation.",
+    "Severe wasting with loss of subcutaneous fat and muscle indicates marasmus and high mortality risk.",
+    "Bilateral pitting oedema with skin and hair changes suggests kwashiorkor and needs urgent care.",
+    "Persistent fever, fast breathing, lethargy or unconsciousness signals severe infection and is a red flag.",
+    "Uncontrolled diarrhoea and vomiting worsen dehydration and electrolyte loss and can be fatal.",
+    "Hepatomegaly from fatty liver may occur in kwashiorkor and supports severe malnutrition."
+   ],
    "t": [
     {
-     "a": "Full blood count",
-     "b": "Is there anaemia or infection? Low haemoglobin suggests iron deficiency or chronic disease; leukocytosis may indicate infection."
-    },
-    {
-     "a": "Serum albumin (if available)",
-     "b": "Is hypoalbuminaemia present? Low albumin supports kwashiorkor but may be normal in marasmus; interpret with clinical picture."
-    },
-    {
-     "a": "Stool microscopy",
-     "b": "Is there intestinal parasite infection? Presence of ova/cysts guides anti‑helminth therapy."
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Is HIV contributing? Positive result prompts ART and tailored nutrition."
-    },
-    {
-     "a": "Rapid malaria test",
-     "b": "Is malaria active? Positive result requires antimalarial treatment."
-    },
-    {
-     "a": "If labs unavailable: clinical assessment + MUAC/WHZ",
-     "b": "Use anthropometry and exam to stage PEM and start treatment."
+     "a": "Weight for height or mid-upper arm circumference",
+     "b": "Classifies acute malnutrition as moderate or severe and guides admission for therapeutic feeding."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be rapidly fatal; recognise them early.",
+   "h": "Special groups",
+   "p": "Some groups need adapted assessment and feeding because their reserves, metabolism or clinical risks differ. Pregnancy, breastfeeding, newborns, children, older people, kidney disease, liver disease and HIV all change the approach.",
    "b": [
-    "Severe hypoglycaemia (lethargy, seizures)",
-    "Severe electrolyte imbalance (especially hypokalaemia, metabolic acidosis)",
-    "Pneumonia or sepsis",
-    "Heart failure from massive oedema",
-    "Refeeding syndrome when nutrition is introduced too quickly"
+    "Pregnancy raises protein and energy needs; malnutrition increases risks of low birth weight, anaemia and poor maternal recovery.",
+    "Breastfeeding mothers need extra energy and protein; poor intake reduces milk volume and infant growth.",
+    "Newborns depend on maternal nutrition and early breastfeeding; low birth weight raises infection and mortality risk.",
+    "Children under five are most affected; measure weight for height and mid-upper arm circumference to classify severity.",
+    "Older people may have reduced appetite, chewing problems and chronic disease, masking malnutrition until complications occur.",
+    "Kidney disease requires careful protein and electrolyte management during nutritional rehabilitation.",
+    "Liver disease impairs protein synthesis and worsens oedema; feeding must be introduced cautiously.",
+    "HIV increases energy needs and infection risk; antiretroviral treatment and nutritional support improve outcomes."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, then provide safe nutritional rehabilitation and monitor for complications.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention addresses food security, infection control and care of vulnerable groups. Follow-up monitors weight gain, recovery from complications and return to normal feeding.",
    "b": [
-    "Transition phase: start ready‑to‑use therapeutic food (RUTF) for SAM or fortified blended flours for MAM; provide 150‑200 kcal/kg/day in SAM, 100‑130 kcal/kg/day in MAM.",
-    "Avoid rapid high‑protein feeds in kwashiorkor until oedema stabilises; avoid high‑sugar feeds in marasmus to prevent re‑feeding hypoglycaemia."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term care focuses on growth monitoring, infection control and food security.",
-   "b": [
-    "Weekly weight checks during rehabilitation, then monthly for 6 months.",
-    "Vaccination updates, especially measles and pneumococcal.",
-    "Nutrition education for caregivers, promotion of exclusive breastfeeding for 6 months, timely complementary feeding.",
-    "Community‑based management of acute malnutrition (CMAM) to detect early cases."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "b": [
-    "Congenital heart disease causing failure‑to‑thrive – distinguished by cardiac murmur, hepatomegaly, and cyanosis.",
-    "Cystic fibrosis – chronic respiratory symptoms, salty skin, positive sweat test.",
-    "Chronic renal disease – oedema with hypertension and abnormal urine."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "b": [
-    "Serum albumin may be normal in marasmus despite severe malnutrition; rely on clinical signs.",
-    "MUAC can be misleading in oedematous children; use WHZ or presence of oedema.",
-    "Rapid tests for malaria may be false‑negative in low parasitaemia; consider microscopy if suspicion remains."
+    "Primary prevention improves household food security, breastfeeding, complementary feeding and maternal nutrition before malnutrition starts.",
+    "Secondary prevention uses routine growth monitoring and mid-upper arm circumference screening to detect early wasting or oedema.",
+    "Tertiary prevention provides structured nutritional rehabilitation, treats infection and prevents relapse after discharge.",
+    "Vaccination against measles and other infections reduces illness that can trigger or worsen malnutrition.",
+    "Public health measures include clean water, sanitation, deworming, antenatal care and community nutrition programmes.",
+    "Follow-up checks weight, oedema, appetite and infection resolution until growth resumes and nutritional status stabilises.",
+    "Prognosis improves with early treatment, infection control and sustained feeding support; severe oedema or delayed care increases mortality."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypoglycaemia or seizures",
-  "Signs of sepsis (fever, tachypnoea, lethargy)",
-  "Rapidly increasing oedema or respiratory distress"
+  "Loss of consciousness or seizures",
+  "Inability to swallow or drink",
+  "Difficulty breathing or severe respiratory distress",
+  "High fever with stiff neck or confusion"
  ],
  "faq": [
   {
-   "q": "Why does kwashiorkor have oedema while marasmus does not?",
-   "a": "Low plasma albumin reduces oncotic pressure, allowing fluid to leak into interstitial spaces; marasmus has overall protein loss but retains oncotic balance."
+   "q": "What is the main difference between marasmus and kwashiorkor?",
+   "a": "Marasmus features severe wasting without oedema, while kwashiorkor features bilateral pitting oedema with skin and hair changes."
   },
   {
-   "q": "Can a child with SAM be fed normal formula?",
-   "a": "No; normal formula is too low in energy and protein and can precipitate re‑feeding syndrome. Use therapeutic foods designed for high caloric density."
+   "q": "Why is rapid feeding dangerous in severe malnutrition?",
+   "a": "It can trigger refeeding syndrome, causing dangerous shifts in fluids and electrolytes, particularly hypophosphatemia."
   },
   {
-   "q": "When is it safe to give iron supplements?",
-   "a": "Only after oedema has resolved and the child is in the rehabilitation phase; iron can worsen infection risk if given during acute phase."
+   "q": "What is the primary goal of initial management in protein-energy malnutrition?",
+   "a": "The primary goal is to treat any existing infection and correct electrolyte abnormalities before starting nutritional rehabilitation."
   }
  ],
  "exam": [
-  "A 2‑year‑old presents with bilateral pitting oedema and a weight‑for‑height Z‑score of ‑2.5. What is the diagnosis and immediate management? — Identify oedematous SAM; start stabilisation (dextrose, treat infection, give vitamin A) before therapeutic feeds.",
-  "During a ward round you see a child with severe wasting but no oedema, MUAC 110 mm, and a recent episode of diarrhoea. What investigations are essential and why? — MUAC confirms SAM; obtain full blood count, malaria test, HIV test, and stool microscopy to find treatable causes.",
-  "A child with SAM develops sudden tachycardia and low blood pressure after 24 h of RUTF. What complication should you suspect and how do you manage it? — Re‑feeding syndrome; check electrolytes, give potassium and magnesium, reduce feed volume.",
-  "Explain how you would differentiate kwashiorkor from chronic heart failure in a child with oedema. — Look for cardiac murmur, hepatomegaly, cyanosis, and assess WHZ; kwashiorkor has normal cardiac exam and low albumin.",
-  "Why is cotrimoxazole prophylaxis recommended in HIV‑exposed children with PEM? — Reduces risk of opportunistic bacterial infections that are common in immunosuppressed malnourished children.",
-  "A mother reports that her child eats only maize porridge. What are the likely nutritional deficiencies and how do they contribute to PEM? — Low protein and essential amino acids cause loss of lean tissue; lack of vitamin A and zinc impairs immunity, worsening infection risk.",
-  "During community screening you can only measure MUAC. How do you stage PEM and decide on referral? — MUAC < 115 mm = SAM → refer for inpatient care; 115‑125 mm = MAM → manage with outpatient therapeutic foods.",
-  "What are the red‑flag signs that require urgent transfer to a higher‑level facility? — Severe hypoglycaemia, sepsis, respiratory distress from massive oedema, refractory electrolyte imbalance."
+  "What are the key clinical features that distinguish kwashiorkor from marasmus? — Bilateral pitting oedema, skin hyperpigmentation/dermatitis, and hair changes in kwashiorkor versus severe muscle and fat wasting without oedema in marasmus.",
+  "Why should refeeding be introduced gradually in severe malnutrition? — To prevent refeeding syndrome, a potentially fatal shift in fluids and electrolytes, especially phosphate, caused by sudden metabolic changes.",
+  "What is the most important initial step in managing a child with severe acute malnutrition? — Treat underlying infections and correct electrolyte imbalances before initiating nutritional rehabilitation.",
+  "How is severe acute malnutrition (SAM) classified? — SAM is classified as severe wasting (weight-for-height < -3 SD or mid-upper arm circumference < 115 mm) or kwashiorkor (presence of bilateral pitting oedema).",
+  "Which antibiotic is commonly avoided or used with caution in malnutrition and why? — Cotrimoxazole should be used with caution or avoided in HIV-positive malnourished children due to risk of severe adverse reactions.",
+  "What nutritional rehabilitation principle is critical during the catch-up phase? — Provide a diet gradually increasing in energy and protein while closely monitoring weight and clinical progress to avoid refeeding syndrome.",
+  "Describe the characteristic skin and hair changes seen in kwashiorkor. — Skin may show depigmentation, peeling, or dermatitis; hair may become sparse, easily pluckable, or have a 'flag sign' with easily removable hair shafts.",
+  "What is the significance of mid-upper arm circumference (MUAC) in malnutrition screening? — MUAC < 115 mm in children 6-59 months indicates severe acute malnutrition, and MUAC < 125 mm indicates moderate acute malnutrition.",
+  "Why is potassium and magnesium supplementation often required in the initial management of severe malnutrition? — These electrolytes are frequently depleted and can cause cardiac arrhythmias or seizures if not corrected.",
+  "What are the common causes of protein-energy malnutrition in low-resource settings? — Inadequate dietary intake of protein and calories, frequent infections increasing metabolic demand, and poor maternal nutrition.",
+  "How does protein-energy malnutrition affect the immune system? — It impairs both cell-mediated and humoral immunity, leading to increased susceptibility to infections such as pneumonia and diarrhea.",
+  "What warning sign in a malnourished child suggests imminent clinical deterioration and requires immediate intervention? — Development of hypothermia (core temperature < 35.5°C) indicates severe decompensation and requires urgent warming and care."
+ ],
+ "mcqs": [
+  {
+   "q": "A 2-year-old with marasmus presents with severe wasting. Which feature best distinguishes it from kwashiorkor?",
+   "o": [
+    "Presence of bilateral pitting oedema",
+    "Absence of characteristic nutritional oedema",
+    "Moon facies and buffalo hump",
+    "Hyperkeratosis of the scalp",
+    "Hepatomegaly with ascites"
+   ],
+   "a": 1,
+   "e": "Marasmus features severe wasting without oedema, while kwashiorkor is defined by bilateral pitting oedema; option 1 is the defining distinguishing feature"
+  },
+  {
+   "q": "A 3-year-old with kwashiorkor found to have fatty liver on ultrasound. Which pathophysiological mechanism underlies this finding?",
+   "o": [
+    "Excessive glycogen synthesis from protein deficiency",
+    "Impaired very-low-density lipoprotein secretion due to apolipoprotein deficiency",
+    "Uncontrolled lipolysis causing ketoacidosis",
+    "Autoimmune destruction of hepatocytes",
+    "Increased biliary excretion of bilirubin"
+   ],
+   "a": 1,
+   "e": "Kwashiorkor involves fatty liver from impaired VLDL secretion secondary to apolipoprotein synthesis failure; option 1 is correct, others describe unrelated mechanisms"
+  },
+  {
+   "q": "A 4-year-old with suspected severe acute malnutrition requires assessment of nutritional status. Which measurement is the gold standard for diagnosis?",
+   "o": [
+    "Mid-upper arm circumference alone",
+    "Weight-for-height Z-score",
+    "Height-for-age Z-score",
+    "Head circumference percentile",
+    "Body mass index"
+   ],
+   "a": 1,
+   "e": "Weight-for-height Z-score is the internationally recognized standard for acute malnutrition diagnosis; option 1 is for screening, option 3 indicates chronic malnutrition"
+  },
+  {
+   "q": "A 5-year-old with marasmus admitted to hospital develops confusion and seizures. Which metabolic complication should be considered first?",
+   "o": [
+    "Refeeding syndrome due to rapid nutritional rehabilitation",
+    "Hyperglycaemia from stress response",
+    "Hypothermia from adipose depletion",
+    "Metabolic alkalosis from vomiting",
+    "Hypernatraemia from dehydration"
+   ],
+   "a": 0,
+   "e": "Refeeding syndrome risk is high in marasmus patients starting feeds; refeeding can cause fatal electrolyte shifts, particularly hypophosphataemia; option 1 is correct"
+  },
+  {
+   "q": "A 2-year-old with kwashiorkor presents with bilateral pitting oedema of the feet. Where does the fluid accumulate in shifting dullness on examination?",
+   "o": [
+    "The fluid falls to the dependent flank, making that flank dull and the upper flank resonant",
+    "The fluid rises to the superior abdomen, making it dull",
+    "The fluid collects in the scrotum only",
+    "The fluid is generalised and cannot be detected by percussion",
+    "The fluid causes generalised abdominal distension without dullness"
+   ],
+   "a": 0,
+   "e": "In shifting dullness, ascitic fluid gravitates to the dependent flank on lying down, causing that flank to become dull while the upper flank is resonant; option 1 describes this exactly"
+  },
+  {
+   "q": "A 2-year-old child has severe wasting with loss of subcutaneous fat and muscle but no bilateral pitting oedema. What is the correct classification?",
+   "o": [
+    "Kwashiorkor",
+    "Marasmus",
+    "Marasmic kwashiorkor",
+    "Moderate acute malnutrition",
+    "Obesity"
+   ],
+   "a": 1,
+   "e": "Marasmus is severe wasting without nutritional oedema. Kwashiorkor requires bilateral pitting oedema. Marasmic kwashiorkor combines wasting with oedema. Moderate acute malnutrition is less severe wasting without oedema."
+  },
+  {
+   "q": "A child with severe acute malnutrition and bilateral pitting oedema has lethargy, cold hands, and a weak pulse. What is the most likely complication?",
+   "o": [
+    "Refeeding syndrome",
+    "Hypoglycaemia",
+    "Hyperkalaemia",
+    "Hypertension",
+    "Diabetes insipidus"
+   ],
+   "a": 1,
+   "e": "Lethargy, cold extremities and weak pulse in severe acute malnutrition suggest hypoglycaemia. Refe­eding syndrome occurs after feeding starts, not before. Hypertension and diabetes insipidus are not typical early complications."
+  },
+  {
+   "q": "A child with severe acute malnutrition has diarrhoea and signs of dehydration. What is the safest initial fluid approach?",
+   "o": [
+    "Rapid intravenous normal saline bolus",
+    "Standard oral rehydration solution volume",
+    "Reduced-sodium oral rehydration solution",
+    "Intravenous 5% dextrose only",
+    "No fluids until feeding starts"
+   ],
+   "a": 2,
+   "e": "Children with severe acute malnutrition are easily overloaded by standard fluids. Reduced-sodium oral rehydration solution is preferred because of high intracellular sodium and risk of heart failure. Rapid boluses can cause pulmonary oedema."
+  },
+  {
+   "q": "A child with severe acute malnutrition develops respiratory distress, a rising pulse, and a enlarging liver soon after starting feeds. What is the likely cause?",
+   "o": [
+    "Refeeding syndrome",
+    "Overfeeding with fluid overload",
+    "Cow's milk protein allergy",
+    "Viral bronchiolitis",
+    "Tuberculosis"
+   ],
+   "a": 1,
+   "e": "Rapid or excessive feeding can cause fluid overload with respiratory distress, tachycardia and hepatomegaly. Refe­ding syndrome is mainly electrolyte disturbance, especially phosphate, and usually appears later. Allergy and infection do not fit this timing."
+  },
+  {
+   "q": "A 6-month-old exclusively breastfed infant presents with severe wasting and no oedema. Which feature supports marasmus rather than kwashiorkor?",
+   "o": [
+    "Bilateral pitting oedema",
+    "Hair that is thin and easily plucked",
+    "Severe muscle wasting without oedema",
+    "Fatty liver on ultrasound",
+    "Generalised skin depigmentation"
+   ],
+   "a": 2,
+   "e": "Marasmus is defined by severe wasting without nutritional oedema. Bilateral pitting oedema defines kwashiorkor. Hair and skin changes and fatty liver are more typical of kwashiorkor."
+  },
+  {
+   "q": "A child with severe acute malnutrition has anorexia, persistent vomiting, and severe diarrhoea despite initial stabilisation. What is the next priority?",
+   "o": [
+    "Start high-protein diet immediately",
+    "Treat infection and correct electrolyte abnormalities",
+    "Give intravenous antibiotics only",
+    "Discharge with supplements",
+    "Wait for appetite to return before any treatment"
+   ],
+   "a": 1,
+   "e": "After stabilisation, severe acute malnutrition management includes treating infection and correcting electrolyte abnormalities before aggressive feeding. Immediate high-protein diets can provoke refeeding problems. Discharge is unsafe with ongoing vomiting and diarrhoea."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define severe acute malnutrition and list the two main clinical forms.",
+   "marks": 5,
+   "answer": "Severe acute malnutrition is severe wasting or bilateral pitting oedema in a child aged 6 months to 5 years. The two main forms are marasmus, with severe loss of fat and muscle and no oedema, and kwashiorkor, with bilateral pitting oedema, skin and hair changes, and often fatty liver."
+  },
+  {
+   "q": "List four clinical features of kwashiorkor.",
+   "marks": 5,
+   "answer": "Bilateral pitting oedema, apathy or irritability, sparse or easily pluckable hair, and flaky or depigmented skin. Other features include hepatomegaly from fatty liver and a moon face."
+  },
+  {
+   "q": "Why is rapid feeding dangerous in severe protein-energy malnutrition?",
+   "marks": 5,
+   "answer": "Rapid feeding can cause refeeding syndrome. Sudden carbohydrate load shifts electrolytes into cells, causing low phosphate, low potassium and low magnesium, which may lead to cardiac arrhythmias, respiratory failure and death."
+  },
+  {
+   "q": "Name two key investigations in a child with suspected severe acute malnutrition.",
+   "marks": 5,
+   "answer": "Measure weight for height or mid-upper arm circumference to grade severity. Check blood glucose because hypoglycaemia is common and dangerous. Test for malaria and HIV and assess for other infections."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of protein-energy malnutrition in children.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Protein-energy malnutrition results from inadequate energy and protein intake relative to need. Common drivers include food insecurity, poor breastfeeding, recurrent infections such as diarrhoea and measles, and limited access to health care. In low-resource East African settings, poverty and seasonal food shortages increase risk. **Pathophysiology (4 marks)** Inadequate protein and energy reduce synthesis of transport proteins and immune mediators. Fat and muscle stores are depleted. In kwashiorkor, metabolic stress and oxidative injury contribute to capillary leak and bilateral pitting oedema. Fatty liver occurs from impaired lipoprotein synthesis and export. **Clinical features (4 marks)** Marasmus shows severe wasting, loss of subcutaneous fat and muscle, and no oedema. Kwashiorkor shows bilateral pitting oedema, apathy, sparse hair, skin changes and hepatomegaly. Both forms have immune suppression and high infection risk. **Investigations (4 marks)** Assess weight for height or mid-upper arm circumference. Check blood glucose, test for malaria and HIV, and look for other infections. Measure haemoglobin and electrolytes where available. **Management (4 marks)** Treat hypoglycaemia and infection, correct electrolyte abnormalities, and begin structured nutritional rehabilitation. Avoid rapid feeding because of refeeding syndrome. Provide careful feeding, micronutrient support and monitoring. **Complications (4 marks)** Complications include severe infection, hypoglycaemia, hypothermia, cardiac failure, refeeding syndrome and increased mortality. Dehydration and electrolyte disturbance may also occur."
+  }
  ],
  "related": [
-  "Micronutrient deficiencies",
-  "HIV infection in children",
-  "Tuberculosis and malnutrition",
-  "Community‑based management of acute malnutrition",
-  "Refeeding syndrome",
-  "Vitamin A deficiency"
+  "Marasmus",
+  "Kwashiorkor",
+  "Refeeding Syndrome",
+  "Infection Management in Malnutrition",
+  "MUAC Measurement",
+  "Nutritional Rehabilitation",
+  "Micronutrient Deficiencies",
+  "Pediatric Diarrhea"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-19",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

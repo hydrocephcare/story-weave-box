@@ -1,180 +1,435 @@
 {
  "medical": true,
- "title": "Chronic Myeloid Leukemia",
+ "clinicalScope": "Chronic myeloid leukemia, a myeloproliferative neoplasm affecting adults",
+ "title": "Pathology of CML",
  "subject": "Pathology",
- "summary": "Chronic Myeloid Leukemia (CML) is a clonal myeloproliferative disorder driven by the BCR‑ABL fusion gene from the Philadelphia chromosome. It presents with progressive leukocytosis, splenomegaly and constitutional symptoms, and is diagnosed by cytogenetics or PCR. Management hinges on tyrosine‑kinase inhibitors and monitoring disease phase.",
+ "summary": "Chronic myeloid leukemia is a clonal myeloproliferative neoplasm driven by the BCR-ABL fusion gene from the Philadelphia chromosome. It presents with progressive leukocytosis, splenomegaly, and constitutional symptoms, and is diagnosed by cytogenetics or PCR.",
  "aka": [
-  "Chronic Myelogenous Leukemia",
-  "Philadelphia chromosome leukemia"
+  "Chronic myelogenous leukemia"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Myeloid progenitor cell"
+  },
+  {
+   "a": "Red flag",
+   "b": "Splenomegaly with leukocytosis"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "BCR-ABL1 PCR or cytogenetics"
+  },
+  {
+   "a": "Treatment",
+   "b": "Tyrosine kinase inhibitor therapy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "CML is a clonal expansion of myeloid progenitors caused by the BCR‑ABL1 fusion gene (t(9;22)(q34;q11)). Diagnosis requires demonstration of the Philadelphia chromosome by karyotype or BCR‑ABL1 by PCR/RT‑PCR.",
+   "h": "Definition and classification",
+   "p": "Chronic myeloid leukemia is a clonal myeloproliferative neoplasm characterized by the presence of the Philadelphia chromosome and BCR-ABL1 fusion gene. It is classified into chronic phase, accelerated phase, and blast crisis based on blast percentage and basophil count.",
    "b": [
-    "BCR‑ABL1 positivity confirms CML",
-    "Leukocyte count usually >100 ×10⁹/L with left‑shifted differential"
-   ],
-   "t": [
-    {
-     "a": "Peripheral blood smear",
-     "b": "Does the blood show marked leukocytosis with myelocytes, metamyelocytes and basophilia? → Confirms myeloid proliferation; helps differentiate from leukemoid reaction."
-    },
-    {
-     "a": "Bone marrow aspirate & trephine",
-     "b": "Is cellularity >90% with granulocytic hyperplasia and <5% blasts? → Supports chronic phase; >10% blasts suggests accelerated/blast phase."
-    },
-    {
-     "a": "Cytogenetics (karyotype) or FISH for BCR‑ABL1",
-     "b": "Is the Philadelphia chromosome present? → Diagnostic; if unavailable, proceed to PCR if possible; otherwise treat as presumptive CML based on clinical picture."
-    },
-    {
-     "a": "Quantitative PCR for BCR‑ABL1 transcript",
-     "b": "What is the baseline transcript level? → Baseline for monitoring response to TKIs; if PCR unavailable, use clinical and hematologic response."
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "CML is staged by disease phase: chronic, accelerated, or blast crisis. Phase is defined by blast percentage, basophils, platelet count and cytogenetic evolution.",
-   "b": [
-    "Chronic phase: <10% blasts, <20% basophils, platelets 100‑1000 ×10⁹/L",
-    "Accelerated phase: 10‑19% blasts or 20‑29% basophils or new clonal cytogenetic abnormalities",
+    "Arises from a pluripotent hematopoietic stem cell",
+    "Defined by BCR-ABL1 positivity confirming diagnosis",
+    "Chronic phase: <10% blasts, <20% basophils, platelets 100-1000 ×10⁹/L",
+    "Accelerated phase: 10-19% blasts or 20-29% basophils or new clonal cytogenetic abnormalities",
     "Blast crisis: ≥20% blasts in blood or marrow or extramedullary blast proliferation"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is the BCR‑ABL1 fusion from the Philadelphia chromosome. In low‑resource settings, consider co‑existing infections that can mimic leukocytosis.",
+   "h": "Epidemiology and risk factors",
+   "p": "CML predominantly affects adults, with a slight male predominance, and incidence is relatively stable worldwide. In East Africa, CML represents a small proportion of adult leukemias but is increasingly recognized. No definitive environmental risk factors have been established.",
    "b": [
-    "t(9;22)(q34;q11) producing BCR‑ABL1 (primary driver)",
-    "Concurrent infections (e.g., malaria, HIV) may cause leukocytosis but lack BCR‑ABL1"
+    "Peak incidence in adults aged 40-60 years",
+    "Slight male predominance (male:female ratio ~1.5:1)",
+    "Incidence in East Africa: approximately 1-2 cases per 100,000 adults annually",
+    "No established environmental or lifestyle risk factors",
+    "Associated with increasing age, no strong geographic variation"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often notice fatigue, weight loss, night sweats and early satiety from splenomegaly. Physical exam may reveal a massive, non‑tender spleen and mild bruising.",
+   "h": "Cell of origin, markers and cytogenetics",
+   "p": "The neoplastic cell is a myeloid progenitor that acquires the Philadelphia chromosome through reciprocal translocation t(9;22)(q34;q11). Key markers include BCR-ABL1 fusion transcript and surface/CD markers.",
    "b": [
-    "Fatigue, anorexia, weight loss",
-    "Splenomegaly (palpable >5 cm below costal margin)",
-    "Mild anemia, thrombocytosis or thrombocytopenia",
-    "Basophilia and eosinophilia on CBC"
+    "Cell of origin: Myeloid progenitor cell",
+    "Key translocation: t(9;22) producing Philadelphia chromosome",
+    "BCR-ABL1 fusion gene results in constitutive tyrosine kinase activity",
+    "Positive markers: CD34+, CD33+, CD117+ (myeloid lineage)",
+    "Negative markers: BCR-ABL1 transcript detectable by PCR in >95% of cases",
+    "Additional mutations: ASXL1, EZH2, or TP53 may emerge in advanced phases"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Focus on confirming the BCR‑ABL1 clone, assessing disease phase, and ruling out mimics when advanced tests are unavailable.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Pathogenesis begins with the t(9;22) translocation creating BCR-ABL1, which drives uncontrolled myeloid proliferation. This leads to leukocytosis, splenomegaly from extramedullary hematopoiesis, and eventual blast transformation.",
+   "b": [
+    "Step 1: t(9;22) translocation creates BCR-ABL1 fusion gene",
+    "Step 2: BCR-ABL1 protein has constitutive tyrosine kinase activity",
+    "Step 3: Uncontrolled proliferation of myeloid progenitor cells",
+    "Step 4: Leukocytosis >100 ×10⁹/L with left-shifted differential",
+    "Step 5: Splenomegaly from extramedullary hematopoiesis and congestion",
+    "Step 6: Blast crisis transformation with accumulation of blasts ≥20%"
+   ]
+  },
+  {
+   "h": "Pathology: blood film, marrow and node",
+   "p": "CML is a clonal myeloproliferative disorder driven by the BCR-ABL fusion gene from the Philadelphia chromosome (t(9;22)). It presents with hypercellular marrow and peripheral blood abnormalities.",
+   "b": [
+    "Peripheral blood film shows leukoerythroblastic picture with teardrop cells",
+    "Marrow biopsy reveals hypercellularity with increased granulocytic precursors",
+    "Granulocytic hyperplasia extends from mature to immature forms",
+    "Erythroid and megakaryocytic lineages may be suppressed",
+    "Lymph nodes are typically not enlarged unless extramedullary disease",
+    "Splenomegaly is common due to extramedullary haematopoiesis"
+   ]
+  },
+  {
+   "h": "Clinical features: marrow failure and infiltration",
+   "p": "Patients present with features of marrow infiltration and constitutional symptoms reflecting the underlying clonal disorder.",
+   "b": [
+    "Fatigue and pallor from anaemia due to marrow infiltration",
+    "Recurrent infections from neutropenia despite high WBC count",
+    "Easy bruising or bleeding from thrombocytopenia",
+    "Splenomegaly palpable below costal margin in most cases",
+    "Bone pain from marrow expansion and cortical thinning",
+    "Weight loss and night sweats as constitutional B symptoms"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and molecular investigations confirm the diagnosis, define disease phase and guide monitoring.",
+   "b": [
+    "BCR-ABL1 is the diagnostic hallmark present in >95% of CML cases",
+    "Splenomegaly size correlates with disease burden and blood count",
+    "Basophilia >20% suggests accelerated phase",
+    "Blasts ≥20% in blood or marrow indicates blast crisis",
+    "Platelets <100 ×10⁹/L may indicate accelerated or blast phase",
+    "Serum uric acid may be elevated from rapid cell turnover"
+   ],
    "t": [
     {
-     "a": "Complete blood count with differential",
-     "b": "Is there marked leukocytosis with left shift and basophilia? → Supports CML; if CBC unavailable, rely on clinical splenomegaly and symptoms."
+     "a": "Peripheral blood film",
+     "b": "Shows leukoerythroblastic picture, teardrop cells and immature granulocytes"
     },
     {
-     "a": "Serum chemistry (U&E, LDH)",
-     "b": "Are LDH and uric acid elevated? → Indicates high cell turnover; helps monitor for tumor lysis if therapy started."
+     "a": "Cytogenetics / FISH",
+     "b": "Detects Philadelphia chromosome t(9;22) or BCR-ABL1 fusion"
     },
     {
-     "a": "Peripheral smear review",
-     "b": "Do we see myelocytes, metamyelocytes, basophils? → Differentiates CML from leukemoid reaction."
+     "a": "BCR-ABL1 PCR",
+     "b": "Quantifies fusion gene transcripts"
     },
     {
-     "a": "FISH for BCR‑ABL1 (if PCR not available)",
-     "b": "Is the Philadelphia chromosome detected? → Diagnostic; if unavailable, treat empirically and arrange referral."
+     "a": "Blood count",
+     "b": "Leukocytosis often >100 ×10⁹/L with left shift"
     },
     {
-     "a": "Quantitative BCR‑ABL1 PCR (baseline)",
-     "b": "What is the transcript level (IS %)? → Baseline for response monitoring; if unavailable, use hematologic response."
+     "a": "Baseline liver and renal function",
+     "b": "Assess organ function before starting therapy"
+    },
+    {
+     "a": "Bone marrow biopsy",
+     "b": "Confirms hypercellularity and blast percentage"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Progression to accelerated phase or blast crisis is life‑threatening and requires urgent therapy change.",
+   "h": "Differential diagnosis",
+   "p": "Other causes of marked leukocytosis and splenomegaly must be excluded before confirming CML.",
    "b": [
-    "Rapid rise in blasts (>10%)",
-    "New cytogenetic abnormalities",
-    "Severe anemia or thrombocytopenia with bleeding",
-    "Hyperuricemia or renal failure after starting therapy"
+    "Polycythaemia vera excluded by JAK2 mutation and normal BCR-ABL1",
+    "Essential thrombocythaemia excluded by JAK2 mutation and normal BCR-ABL1",
+    "Secondary leukocytosis from infection, inflammation or malignancy lacks BCR-ABL1",
+    "Myelodysplastic syndromes feature cytopenias and dysplasia, not marked leukocytosis",
+    "Acute leukemias present with blast percentage >20% and different immunophenotype",
+    "Hypereosinophilic syndrome ruled out by FIP1L1-PDGFRA testing if eosinophilia prominent"
    ]
   },
   {
-   "h": "Management",
-   "p": "First‑line therapy is a BCR‑ABL1 tyrosine‑kinase inhibitor (TKI). Supportive care includes cytoreduction if leukocyte count is very high and management of cytopenias.",
+   "h": "Staging and risk groups",
+   "p": "CML staging is based on blast percentage and risk stratification using Sokal and Hasford scores, which estimate treatment response and survival. These scores incorporate age, spleen size, blast count, and basophil percentage to place patients into low, intermediate, or high risk groups, directly influencing the choice of tyrosine kinase inhibitor and monitoring intensity.",
    "b": [
-    "Start a second‑generation TKI (e.g., dasatinib, nilotinib) when affordable; imatinib remains standard where cost is limiting.",
-    "Hydroxyurea can be used temporarily to lower WBC >200 ×10⁹/L before TKI is available.",
-    "Avoid drugs that increase bleeding risk (e.g., NSAIDs) when thrombocytopenic.",
-    "Monitor CBC, liver function, and BCR‑ABL1 PCR every 3 months."
+    "Blast percentage defines disease phase: chronic (<10% blasts), accelerated (10-19% blasts or 20-29% basophils), blast crisis (>=20% blasts)",
+    "Sokal score uses age, spleen size, blast count, and basophils to predict 3-year survival and transformation risk",
+    "Hasford score adds prior treatment and sex to refine risk group assignment",
+    "Low-risk patients typically have better molecular response rates and longer survival on first-line TKI",
+    "High-risk or accelerated phase often requires treatment intensification or allogeneic stem cell transplant consideration",
+    "Spleen size on palpation or imaging is a key physical finding influencing score and prognosis"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of hematologic response and molecular response guides therapy adjustment. Vaccination and infection prophylaxis are important in immunosuppressed phases.",
+   "h": "Management by risk group",
+   "p": "Treatment is primarily tyrosine kinase inhibitor therapy, with allogeneic transplant reserved for resistant or advanced disease. Response-guided therapy allows treatment discontinuation in deep molecular responders, but monitoring for resistance mutations is mandatory throughout treatment.",
    "b": [
-    "CBC every month until stable, then every 3 months.",
-    "BCR‑ABL1 PCR every 3 months; aim for ≤0.1% IS (major molecular response).",
-    "Screen for hepatitis B before TKI; vaccinate if negative.",
-    "Educate patient on adherence; missed doses lead to resistance."
+    "First-line TKI is imatinib, with dasatinib or nilotinib for intolerant or high-risk patients",
+    "Treatment response is monitored by quantitative BCR-ABL1 PCR every 3 months in first year",
+    "Major molecular response (BCR-ABL1 <=0.1%) is the target for treatment continuation",
+    "Loss of molecular response or rising BCR-ABL1 indicates possible kinase domain mutation",
+    "Allogeneic stem cell transplant is considered for failure of two TKIs or blast transformation",
+    "Adherence is critical; missed doses lead to resistance and treatment failure"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that cause leukocytosis and splenomegaly can mimic CML.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Tyrosine kinase inhibitors block the ATP-binding site of the BCR-ABL fusion protein, inhibiting constitutive tyrosine kinase signaling that drives leukemic cell proliferation. These oral agents have good bioavailability but variable half-lives, requiring daily dosing and monitoring for cytopenias and hepatic transaminase elevation.",
    "b": [
-    "Leukemoid reaction (infection, malaria) – lacks BCR‑ABL1 and basophilia is minimal.",
-    "Polycythemia vera – elevated red cell mass, JAK2 mutation.",
-    "Acute leukemia – >20% blasts, no chronic phase features."
+    "Imatinib competitively inhibits BCR-ABL ATP-binding site, suppressing leukemic clone growth",
+    "Dasatinib and nilotinim are second-generation TKIs with higher potency and broader kinase inhibition",
+    "Characteristic toxicity includes fluid retention, pleural effusion, and myelosuppression for second-generation agents",
+    "Cardiac toxicity (QT prolongation, reduced ejection fraction) is class-specific and requires baseline and serial monitoring",
+    "Resistance often arises from BCR-ABL kinase domain mutations; switching TKI type can overcome many mutations",
+    "Drug interactions with strong CYP3A4 inhibitors or inducers alter plasma concentrations and efficacy"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain laboratory patterns may be deceptive in low‑resource settings.",
+   "h": "Complications and oncological emergencies",
+   "p": "CML itself rarely presents as an acute emergency, but transformation to blast crisis or acute complications of treatment require urgent intervention. Splenic rupture from massive splenomegaly and tumor lysis syndrome in high burden disease are recognized risks, particularly in resource-limited settings where access to intensive care is delayed.",
    "b": [
-    "Basophilia may be missed on manual differential, leading to under‑recognition of CML.",
-    "Transient leukocytosis from malaria can be mistaken for CML if PCR not performed.",
-    "FISH may be falsely negative if probe quality is poor; repeat or use PCR if suspicion remains."
+    "Blast crisis presents with fever, bleeding, or organ failure due to replacement of marrow by blasts",
+    "Splenic rupture risk increases with massive splenomegaly; imaging or clinical deterioration warrants urgent assessment",
+    "Tumor lysis syndrome is uncommon in CML but can occur with very high WBC counts and dehydration",
+    "Imatinib can cause fluid retention, pleural effusions, and peripheral edema requiring diuretic management",
+    "Transfusion support may be needed for treatment-related cytopenias or blast crisis marrow failure",
+    "Infection risk is heightened during treatment; prophylactic antibiotics are not routinely recommended"
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "CML screening relies on detecting the Philadelphia chromosome or BCR-ABL1 transcript in blood or bone marrow. Follow-up uses molecular response to guide tyrosine-kinase inhibitor dose adjustments. Prognosis is excellent with treatment, but resistance or blast crisis carries poor outlook.",
+   "b": [
+    "BCR-ABL1 PCR is the primary screening test for CML in blood or marrow",
+    "Splenomegaly on exam supports suspicion; confirm with cytogenetics or PCR",
+    "Molecular response (MR) measured by PCR guides TKI dose adjustments",
+    "Complete molecular response (CMR) indicates deep molecular remission",
+    "Treatment-free remission (TFR) may be attempted after sustained CMR",
+    "Loss of CMR or rising BCR-ABL1 signals disease relapse or resistance"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden increase in blasts or severe bleeding",
-  "Rapidly enlarging spleen causing abdominal pain",
-  "Signs of tumor lysis syndrome (oliguria, hyperuricemia, electrolyte disturbances)"
+  "Sudden severe left upper quadrant pain",
+  "New confusion or extreme fatigue",
+  "Fever above 38.5°C with shaking chills"
  ],
  "faq": [
   {
-   "q": "Why is basophilia important in CML?",
-   "a": "Basophilia is a hallmark of the BCR‑ABL1 clone and helps differentiate CML from reactive leukocytosis."
+   "q": "What is the main genetic abnormality in CML?",
+   "a": "The Philadelphia chromosome resulting from t(9;22) translocation creating BCR-ABL fusion gene."
   },
   {
-   "q": "Can CML be cured without a transplant?",
-   "a": "Long‑term remission is achievable with TKIs, but cure usually requires allogeneic stem‑cell transplant in blast crisis."
+   "q": "How is CML distinguished from reactive leukocytosis?",
+   "a": "CML shows BCR-ABL1 positivity and very high WBC count; reactive causes lack BCR-ABL and usually have lower counts."
   },
   {
-   "q": "What if the patient cannot afford a TKI?",
-   "a": "Imatinib is the cheapest WHO‑essential TKI; seek government or NGO programs, and use hydroxyurea temporarily while arranging access."
+   "q": "Why is interferon-alpha no longer first-line for CML?",
+   "a": "Tyrosine-kinase inhibitors are more effective with fewer side effects; interferon is reserved for TKI-resistant cases."
   }
  ],
  "exam": [
-  "A 35‑year‑old farmer presents with fatigue and a palpable spleen. CBC shows WBC 180 ×10⁹/L, basophils 8%. What is your next diagnostic step and why? — Order peripheral smear and BCR‑ABL1 testing; smear confirms left‑shift, BCR‑ABL1 confirms CML.",
-  "You start imatinib in a patient with chronic‑phase CML. After 3 months the BCR‑ABL1 transcript is 5% IS. How do you interpret this result? — Indicates suboptimal molecular response; consider dose escalation or switch to a second‑generation TKI.",
-  "A patient on dasatinib develops a sudden drop in platelets to 30 ×10⁹/L with mucosal bleeding. What is the most likely cause and immediate management? — TKI‑induced thrombocytopenia; hold dasatinib, transfuse platelets if bleeding, and reassess before restarting.",
-  "How does CML differ from a leukemoid reaction caused by severe malaria? — CML has BCR‑ABL1 positivity, basophilia, and chronic splenomegaly; leukemoid reaction lacks the fusion gene and basophilia is minimal.",
-  "What are the criteria that define accelerated phase CML? — 10‑19% blasts, 20‑29% basophils, new cytogenetic abnormalities, or persistent thrombocytopenia despite therapy.",
-  "A patient in blast crisis requires urgent therapy. Which treatment option is preferred and why? — Combine a second‑generation TKI with induction‑type chemotherapy; the goal is rapid cytoreduction before possible transplant.",
-  "Why is hydroxyurea used only as a bridge therapy in CML? — It quickly lowers WBC but does not target BCR‑ABL1; long‑term control requires TKIs.",
-  "What infection prophylaxis is recommended for a CML patient on a TKI with neutropenia? — Vaccinate against hepatitis B, give pneumococcal vaccine, and consider TMP‑SMX for Pneumocystis if CD4‑like counts are low."
+  "What is the defining genetic marker of CML? — Presence of Philadelphia chromosome t(9;22) producing BCR-ABL fusion gene detectable by cytogenetics or PCR.",
+  "How does CML present clinically? — Progressive leukocytosis, splenomegaly, fatigue, weight loss, and night sweats.",
+  "What are the criteria for accelerated phase CML? — 10-19% blasts in blood/marrow, 20-29% basophils, or new clonal cytogenetic abnormalities.",
+  "Why is imatinib preferred over chemotherapy for CML? — It specifically inhibits the BCR-ABL tyrosine kinase, targeting the driver mutation with fewer side effects.",
+  "What distinguishes blast crisis from chronic phase CML? — Blast crisis has ≥20% blasts in blood or marrow or extramedullary blast proliferation.",
+  "How is CML monitoring performed during TKI therapy? — Regular BCR-ABL1 PCR levels and blood counts to detect molecular resistance or relapse.",
+  "What are the common comorbidities in low-resource settings affecting CML management? — Concurrent malaria, HIV, or tuberculosis may complicate treatment and require integrated care.",
+  "What is the role of allogeneic stem cell transplant in modern CML? — Reserved for TKI-resistant disease or blast crisis when other options fail.",
+  "Describe the Philadelphia chromosome and its clinical significance. — Result of t(9;22) translocation fusing BCR and ABL genes, present in >95% of CML cases driving uncontrolled myeloid proliferation.",
+  "What follow-up is needed after CML diagnosis? — Regular hematology review, BCR-ABL monitoring, spleen size assessment, and infection prophylaxis as needed."
+ ],
+ "mcqs": [
+  {
+   "q": "A 48-year-old man has fatigue, weight loss, and a firm mass below the left costal margin. Blood count shows marked leukocytosis with many immature granulocytes. Which genetic abnormality confirms chronic myeloid leukemia?",
+   "o": [
+    "t(8;14)",
+    "t(9;22)",
+    "t(15;17)",
+    "t(11;14)",
+    "t(14;18)"
+   ],
+   "a": 1,
+   "e": "t(9;22) forms the Philadelphia chromosome and BCR-ABL1 fusion gene, diagnostic of CML. The other translocations are associated with different hematologic malignancies."
+  },
+  {
+   "q": "A patient with suspected CML has 15 percent blasts in peripheral blood. Which disease phase does this indicate?",
+   "o": [
+    "Chronic phase",
+    "Accelerated phase",
+    "Blast crisis",
+    "Reactive leukocytosis",
+    "Aplastic crisis"
+   ],
+   "a": 1,
+   "e": "Accelerated phase is defined by 10 to 19 percent blasts. Chronic phase has fewer than 10 percent blasts, while blast crisis requires 20 percent or more blasts."
+  },
+  {
+   "q": "Which test is most sensitive for detecting low-level BCR-ABL1 disease after treatment?",
+   "o": [
+    "Peripheral blood smear",
+    "Bone marrow aspirate",
+    "Conventional karyotyping",
+    "Quantitative PCR",
+    "Serum lactate dehydrogenase"
+   ],
+   "a": 3,
+   "e": "Quantitative PCR detects very low BCR-ABL1 transcript levels and is used to monitor treatment response. Karyotyping and microscopy are less sensitive."
+  },
+  {
+   "q": "A 50-year-old woman with CML has marked splenomegaly and 25 percent basophils on differential count. Which phase is indicated?",
+   "o": [
+    "Chronic phase",
+    "Accelerated phase",
+    "Blast crisis",
+    "Iron deficiency",
+    "Chronic infection"
+   ],
+   "a": 1,
+   "e": "Twenty to 29 percent basophils meets accelerated-phase criteria. Blast crisis requires 20 percent or more blasts, not basophils."
+  },
+  {
+   "q": "Which feature best supports CML rather than infection-related leukocytosis in a low-resource setting?",
+   "o": [
+    "Fever",
+    "Presence of BCR-ABL1",
+    "Left shift",
+    "Splenic friction rub",
+    "High C-reactive protein"
+   ],
+   "a": 1,
+   "e": "BCR-ABL1 is specific for CML. Fever, left shift, and high C-reactive protein can occur in infection, and splenic friction rub is not a standard diagnostic feature."
+  },
+  {
+   "q": "Which examination finding is expected in a patient with CML and marked splenomegaly?",
+   "o": [
+    "Liver edge palpable at the right costal margin",
+    "Spleen palpable below the left costal margin",
+    "Dullness in the right upper quadrant",
+    "Tenderness in the left iliac fossa",
+    "Pulsatile mass in the epigastrium"
+   ],
+   "a": 1,
+   "e": "CML commonly causes splenomegaly, felt as a spleen edge below the left costal margin. The other findings are not characteristic of splenic enlargement."
+  },
+  {
+   "q": "A 35-year-old man presents with fatigue, weight loss and splenomegaly. Labs show WBC 220×10⁹/L with left shift. What is the single most important diagnostic test to confirm CML?",
+   "o": [
+    "Peripheral blood smear",
+    "Bone marrow biopsy",
+    "Cytogenetics for BCR-ABL",
+    "Serum ferritin",
+    "HIV test"
+   ],
+   "a": 2,
+   "e": "Cytogenetics or PCR for BCR-ABL1 confirms the diagnosis. Peripheral smear shows basophilia but cannot confirm. Bone marrow is invasive and not first-line for diagnosis."
+  },
+  {
+   "q": "First-line therapy for chronic phase CML in a resource-limited setting should prioritize which agent?",
+   "o": [
+    "Imatinib",
+    "Hydroxyurea",
+    "Interferon-alpha",
+    "Cytarabine",
+    "Asparaginase"
+   ],
+   "a": 0,
+   "e": "Imatinib is the standard first-line TKI. Hydroxyurea is for rapid cytoreduction only. Interferon is second-line. Cytarabine is for AML."
+  },
+  {
+   "q": "A patient on imatinib develops progressive splenomegaly and WBC 350×10⁹/L after 18 months. What is the most likely complication?",
+   "o": [
+    "Blast crisis",
+    "Accelerated phase",
+    "Imatinib resistance",
+    "Drug-induced liver failure",
+    "Myelofibrosis"
+   ],
+   "a": 2,
+   "e": "Resistance is defined by disease progression on therapy. Blast crisis requires ≥20% blasts. This scenario suggests resistance without blast transformation."
+  },
+  {
+   "q": "Which finding supports a diagnosis of accelerated phase CML rather than chronic phase?",
+   "o": [
+    "Basophils 15%",
+    "Blasts 5%",
+    "Platelets 80×10⁹/L",
+    "WBC 120×10⁹/L",
+    "Hb 9 g/dL"
+   ],
+   "a": 0,
+   "e": "Accelerated phase requires ≥10% basophils, ≥20% basophils, or ≥10% blasts. 15% basophils meets this criterion."
+  },
+  {
+   "q": "A pregnant woman with newly diagnosed CML requests treatment. Which TKI is considered safest?",
+   "o": [
+    "Imatinib",
+    "Dasatinib",
+    "Nilotinib",
+    "Bosutinib",
+    "Ponatinib"
+   ],
+   "a": 0,
+   "e": "Imatinib has the most pregnancy safety data. Dasatinib and nilotinib have limited data. Bosutinib and ponatinib are not recommended."
+  },
+  {
+   "q": "A CML patient presents with fever, bite marks and bleeding gums. What is the most likely cause?",
+   "o": [
+    "BCR-ABL1 kinase activation",
+    "Secondary AML transformation",
+    "Infection due to neutropenia",
+    "Imatinib side effect",
+    "Splenic rupture"
+   ],
+   "a": 2,
+   "e": "High WBC with left shift can mask neutropenia. Fever and bleeding suggest infection or transformation. Neutropenia must be excluded before attributing to treatment."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the cytogenetic abnormality that defines chronic myeloid leukemia and state the fusion gene produced.",
+   "marks": 5,
+   "answer": "Reciprocal translocation between chromosomes 9 and 22, t(9;22)(q34;q11), forms the Philadelphia chromosome. It creates the BCR-ABL1 fusion gene, which encodes a constitutively active tyrosine kinase driving uncontrolled myeloid proliferation."
+  },
+  {
+   "q": "List four clinical features of chronic myeloid leukemia.",
+   "marks": 5,
+   "answer": "Fatigue, anorexia, weight loss, abdominal fullness from splenomegaly, night sweats, early satiety, and left upper quadrant discomfort."
+  },
+  {
+   "q": "State the blast percentage in peripheral blood or bone marrow that defines blast crisis in chronic myeloid leukemia.",
+   "marks": 5,
+   "answer": "Blast crisis is defined by 20 percent or more blasts in peripheral blood or bone marrow, or extramedullary blast proliferation."
+  },
+  {
+   "q": "Name the drug class used as first-line targeted therapy for chronic myeloid leukemia.",
+   "marks": 5,
+   "answer": "Tyrosine-kinase inhibitors, which block the BCR-ABL1 fusion protein and reduce leukemic clone expansion."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss chronic myeloid leukemia under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Chronic myeloid leukemia is a clonal myeloproliferative neoplasm. The primary driver is the acquired reciprocal translocation t(9;22)(q34;q11), producing the Philadelphia chromosome. No consistent inherited or environmental cause is established. Infections such as malaria or HIV may cause leukocytosis but lack BCR-ABL1 and do not define CML. **Mechanism (4 marks)** The translocation fuses BCR on chromosome 22 with ABL1 on chromosome 9. The BCR-ABL1 fusion protein has constitutive tyrosine-kinase activity, activating downstream signalling pathways that promote proliferation, survival and reduced apoptosis of myeloid cells, with impaired maturation. **Clinical features (4 marks)** Patients present with fatigue, anorexia, weight loss, night sweats and early satiety. Examination commonly reveals marked splenomegaly, sometimes hepatomegaly. Pallor and bleeding may occur. Leukocyte count is usually high with a left shift. **Investigations (4 marks)** Full blood count shows leukocytosis, often above 100 times 10 to the power 9 per litre, with left-shifted granulocytes. Blood film shows immature myeloid cells. Cytogenetics demonstrates the Philadelphia chromosome. Reverse transcriptase polymerase chain reaction detects BCR-ABL1 transcripts and confirms the diagnosis. **Management (4 marks)** Treatment is with a tyrosine-kinase inhibitor. Patients are monitored with blood counts and quantitative BCR-ABL1 PCR to assess response. Allogeneic stem-cell transplantation is considered in selected advanced or resistant disease. Supportive care manages cytopenias and symptoms. **Complications (4 marks)** Disease may progress from chronic phase to accelerated phase and then blast crisis. Blast crisis is defined by 20 percent or more blasts in blood or marrow or extramedullary blast proliferation. Other complications include massive splenomegaly, bleeding, infections and transformation to acute leukemia."
+  }
  ],
  "related": [
-  "Philadelphia chromosome",
-  "Tyrosine‑kinase inhibitors",
   "Acute myeloid leukemia",
   "Myeloproliferative neoplasms",
-  "Leukemoid reaction",
-  "Stem‑cell transplantation"
+  "Iron deficiency anemia",
+  "HIV-associated malignancies",
+  "Malaria complications"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

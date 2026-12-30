@@ -1,162 +1,474 @@
 {
  "medical": true,
+ "clinicalScope": "Megaloblastic anaemia in adults and children in East African low-resource hospitals.",
+ "title": "Megaloblastic Anaemia",
  "subject": "Medicine",
- "summary": "Megaloblastic anaemia is a macrocytic anaemia caused by impaired DNA synthesis, most often due to vitamin B12 or folate deficiency. It presents with large, immature red cells and can cause neurological damage if B12 is lacking.",
+ "summary": "Megaloblastic anaemia means the body makes unusually large, immature red blood cells because DNA cannot be made properly. It is usually caused by vitamin B12 or folate deficiency and shows macrocytosis and hypersegmented neutrophils on blood tests.",
  "aka": [
-  "Macrocytic anaemia",
-  "Megaloblastic macrocytosis"
+  "Megaloblastic macrocytic anaemia",
+  "Vitamin B12 or folate deficiency anaemia"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Vitamin B12 or folate deficiency impairing DNA synthesis."
+  },
+  {
+   "a": "Key test",
+   "b": "Full blood count and blood film showing macrocytosis and hypersegmented neutrophils."
+  },
+  {
+   "a": "Confirm",
+   "b": "Low serum vitamin B12 or red-cell folate; raised methylmalonic acid in B12 deficiency."
+  },
+  {
+   "a": "Treatment",
+   "b": "Replace the deficient vitamin; treat the underlying cause."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Megaloblastic anaemia is defined by a mean corpuscular volume (MCV) >100 fL and bone‑marrow findings of large, immature erythroid precursors with nuclear‑cytoplasmic asynchrony.",
+   "h": "Definition and classification",
+   "p": "Megaloblastic anaemia is a macrocytic anaemia caused by impaired DNA synthesis in blood cell precursors. It produces large immature red-cell precursors called megaloblasts in the marrow and hypersegmented neutrophils in blood.",
    "b": [
-    "Diagnostic criteria: MCV >100 fL, hypersegmented neutrophils, low serum B12 or folate, or elevated homocysteine/methylmalonic acid."
+    "Classified by deficient vitamin: vitamin B12 deficiency or folate deficiency.",
+    "Both cause macrocytic anaemia; only B12 deficiency causes neurological damage.",
+    "Macrocytic means mean corpuscular volume is above the laboratory reference range.",
+    "Non-megaloblastic macrocytosis occurs in liver disease, alcohol use, hypothyroidism and reticulocytosis.",
+    "Megaloblastic changes affect red cells, white cells and platelets because all divide rapidly."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It affects people with poor dietary intake, malabsorption or increased demand for vitamin B12 or folate. It is common where diets lack animal-source foods or fresh green vegetables.",
+   "b": [
+    "Vitamin B12 is found mainly in animal-source foods; folate is found in green vegetables and legumes.",
+    "Risk is higher in pregnancy, infancy, old age and chronic intestinal disease.",
+    "In Kenya and East Africa, dietary deficiency is common where maize-based diets dominate and animal foods are scarce.",
+    "Folate deficiency is common in pregnancy because fetal growth raises folate demand.",
+    "No prevalence figures are included because reliable local data are not certain."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are inadequate intake, malabsorption, increased requirement or drugs that interfere with DNA synthesis. Chronic blood loss can unmask folate deficiency.",
+   "b": [
+    "Vitamin B12 deficiency from strict vegetarian diet, gastric atrophy, ileal disease or resection.",
+    "Folate deficiency from poor intake, overcooked vegetables, pregnancy, haemolysis or chronic diarrhoea.",
+    "Malabsorption after small-bowel surgery or in untreated coeliac disease.",
+    "Drugs such as anticonvulsants, methotrexate and some antimicrobials interfere with folate metabolism.",
+    "Helicobacter pylori gastritis and chronic intestinal infection reduce absorption in low-resource settings."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Vitamin B12 and folate are needed to make thymidine for DNA synthesis. Without them, nuclear maturation lags behind cytoplasmic growth, producing megaloblasts.",
+   "b": [
+    "Deficient vitamin reduces thymidine synthesis, slowing DNA replication in erythroblasts.",
+    "Nuclei remain immature while cytoplasm continues to grow, creating large megaloblasts.",
+    "Ineffective erythropoiesis destroys many precursors in the marrow, causing anaemia.",
+    "Neutrophils show hypersegmentation because nuclear division is impaired.",
+    "In B12 deficiency, myelin synthesis fails, causing subacute combined degeneration and neurological signs."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Megaloblastic anaemia results from defective DNA synthesis, most often due to vitamin B12 or folate deficiency. The bone marrow shows large, immature precursors (megaloblasts) and the peripheral blood shows macrocytosis.",
+   "b": [
+    "Bone marrow appears hypercellular with megaloblasts having open chromatin and delayed nuclear‑cytoplasmic maturation.",
+    "Erythroid precursors are oversized (8‑12 µm) with nuclear‑cytoplasmic asynchrony.",
+    "Giant, hypersegmented neutrophils appear in peripheral smear, reflecting impaired nuclear division.",
+    "Gastric mucosa may show atrophic changes in pernicious anaemia, the common B12 cause.",
+    "Liver may accumulate fat in severe folate deficiency, but organ damage is secondary to haematologic failure."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with symptoms of anaemia together with signs specific to the underlying deficiency, especially neurologic deficits in B12 deficiency.",
+   "b": [
+    "Fatigue, dyspnoea on exertion and pallor reflect reduced oxygen‑carrying capacity.",
+    "Glossitis and angular cheilitis are common mucosal manifestations of folate deficiency.",
+    "Paresthesiae, gait instability and loss of proprioception indicate subacute combined degeneration in B12 deficiency.",
+    "Mild jaundice may appear from ineffective erythropoiesis and haemolysis of abnormal red cells.",
+    "Elevated serum lactate dehydrogenase occurs due to intramedullary red‑cell destruction."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history identifies dietary, gastrointestinal and medication factors; examination looks for anaemic and neurologic signs.",
+   "b": [
+    "Ask about vegetarian diet, chronic alcoholism, malabsorption or prior gastrectomy as risk factors for B12 deficiency.",
+    "Inquire about folate‑rich food intake, antiepileptic use or pregnancy, which increase folate demand.",
+    "Inspect for pallor of conjunctivae, nail bed and tongue; note any smooth, beefy‑red tongue.",
+    "Test proprioception with heel‑to‑shin; assess gait for ataxia, especially in B12 deficiency.",
+    "Check for peripheral neuropathy using light touch and vibration; look for hyperreflexia and Babinski sign."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory tests confirm macrocytosis, identify the deficient vitamin and exclude other causes of macrocytic anaemia.",
+   "b": [
+    "Complete blood count shows mean corpuscular volume 110 fL or greater, with low haemoglobin.",
+    "Peripheral smear reveals macrocytes and hypersegmented neutrophils (≥5 lobes).",
+    "Serum vitamin B12 <150 pmol/L supports B12 deficiency; borderline values need functional tests.",
+    "Serum folate <10 nmol/L indicates folate deficiency; normal B12 with low folate confirms isolated folate cause.",
+    "Plasma methylmalonic acid >0.4 µmol/L is elevated only in B12 deficiency, not folate deficiency.",
+    "Homocysteine >15 µmol/L rises in both B12 and folate deficiency; used when other tests are equivocal."
    ],
    "t": [
     {
-     "a": "Complete blood count (CBC)",
-     "b": "Does the patient have macrocytosis? → MCV >100 fL confirms macrocytic anaemia; normal MCV argues against megaloblastic cause."
+     "a": "Complete blood count",
+     "b": "Answers macrocytosis and anaemia severity; macrocytosis (MCV ≥ 110 fL) points to megaloblastic process."
     },
     {
-     "a": "Peripheral smear",
-     "b": "Are red cells macro‑oval and neutrophils hypersegmented? → Presence supports megaloblastic process; absence suggests other macrocytoses."
+     "a": "Peripheral blood film",
+     "b": "Answers cell morphology; presence of macrocytes and hypersegmented neutrophils confirms megaloblastic change."
     },
     {
-     "a": "Serum B12 and folate",
-     "b": "Is there a deficiency? → Low B12 or folate confirms the most common cause; normal levels require further work‑up."
+     "a": "Serum B12",
+     "b": "Answers vitamin B12 status; low level (<150 pmol/L) confirms B12‑related megaloblastic anaemia."
     },
     {
-     "a": "Serum homocysteine & methylmalonic acid (MMA)",
-     "b": "Is MMA elevated? → Elevated MMA points to B12 deficiency; isolated homocysteine rise suggests folate deficiency."
+     "a": "Serum folate",
+     "b": "Answers folate status; low level (<10 nmol/L) confirms folate‑related megaloblastic anaemia."
+    },
+    {
+     "a": "Methylmalonic acid",
+     "b": "Answers functional B12 deficiency; elevation (>0.4 µmol/L) distinguishes B12 from folate deficiency."
+    },
+    {
+     "a": "Homocysteine",
+     "b": "Answers combined deficiency; elevation (>15 µmol/L) occurs in both B12 and folate deficiency, supporting a megaloblastic picture."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Megaloblastic anaemia is a macrocytic anaemia caused by impaired DNA synthesis. Common causes are vitamin B12 deficiency, folate deficiency and drugs that block folate metabolism.",
+   "b": [
+    "Vitamin B12 deficiency – often due to pernicious anaemia, malabsorption or strict vegetarian diet; presents with neurological signs and raised methylmalonic acid",
+    "Folate deficiency – inadequate intake, malabsorption or increased demand; no neurological involvement, normal methylmalonic acid",
+    "Drug‑induced megaloblastosis – methotrexate, antimetabolites, anticonvulsants; reversible on withdrawal",
+    "Hypothyroidism – can cause macrocytosis but lacks hypersegmented neutrophils; check TSH",
+    "Alcohol excess – macrocytosis without megaloblasts; liver function tests abnormal"
+   ],
+   "t": [
+    {
+     "a": "Serum B12",
+     "b": "Distinguishes B12 deficiency (<150 pmol/L) from other causes; low level confirms diagnosis"
+    },
+    {
+     "a": "Serum folate",
+     "b": "Low folate (<7 nmol/L) indicates folate deficiency; normal in B12 deficiency"
+    },
+    {
+     "a": "Methylmalonic acid",
+     "b": "Elevated in B12 deficiency only; helps avoid masking by folate supplementation"
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by haemoglobin level and presence of neurological signs.",
+   "p": "Severity is graded by haemoglobin level and presence of neurological impairment. Staging guides urgency of treatment and need for transfusion.",
    "b": [
-    "Mild: Hb 10‑12 g/dL, no neuro signs.",
-    "Moderate: Hb 8‑9.9 g/dL, possible mild neuropathy.",
-    "Severe: Hb <8 g/dL or overt subacute combined degeneration."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Deficiencies of vitamin B12 and folate dominate, but many conditions in low‑resource settings can precipitate them.",
-   "b": [
-    "Dietary B12 deficiency (veganism, poverty).",
-    "Folate deficiency (poor diet, alcoholism, pregnancy).",
-    "Malabsorption: tropical sprue, celiac, chronic diarrhoea, intestinal parasites.",
-    "Medication: methotrexate, antiepileptics, trimethoprim.",
-    "Infections: HIV, TB, chronic malaria causing malnutrition.",
-    "Autoimmune pernicious anaemia (anti‑intrinsic factor)."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients develop fatigue, pallor, dyspnoea, and glossitis; B12 deficiency adds paresthesiae, gait disturbance, and memory loss.",
-   "b": [
-    "Macro‑ovalocytes on smear, hypersegmented neutrophils.",
-    "Elevated LDH and indirect bilirubin from intramedullary haemolysis."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Targeted tests confirm macrocytosis, identify the specific nutrient lacking, and look for reversible causes.",
-   "b": [
-    "If vitamin levels unavailable, use homocysteine/MMA as surrogates."
+    "Mild – Hb 10‑12 g/dL, no neuro signs; outpatient oral therapy appropriate",
+    "Moderate – Hb 8‑9 g/dL, mild peripheral neuropathy; start parenteral replacement, monitor closely",
+    "Severe – Hb < 8 g/dL or symptomatic anaemia; consider blood transfusion before definitive therapy",
+    "Neurological stage – presence of gait ataxia, paresthesia or cognitive change mandates urgent intramuscular B12",
+    "Refractory – Hb fails to rise after 2 weeks of adequate therapy; reassess compliance, malabsorption or concurrent iron deficiency"
    ],
    "t": [
     {
-     "a": "Serum iron studies",
-     "b": "Is iron deficiency co‑existing? → Low ferritin suggests mixed anaemia; normal ferritin supports pure megaloblastic picture."
-    },
-    {
-     "a": "Bone‑marrow aspirate (rare)",
-     "b": "Is marrow hypercellular with megaloblasts? → Confirms ineffective erythropoiesis when peripheral tests inconclusive."
+     "a": "Hb threshold",
+     "b": "Guides need for transfusion; <8 g/dL usually warrants red cell transfusion in symptomatic patients"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Untreated B12 deficiency can cause irreversible neurological injury; severe anaemia may precipitate cardiac failure.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying deficiency promptly, correct anaemia, and prevent irreversible neurological damage. In low‑resource settings, use intramuscular injections when oral absorption is uncertain.",
    "b": [
-    "Progressive gait ataxia, loss of vibration sense.",
-    "Chest pain, tachycardia, signs of heart failure."
+    "Confirm deficiency with laboratory tests before starting therapy whenever possible",
+    "Treat severe anaemia with packed red cells if haemodynamic instability or Hb < 8 g/dL with symptoms",
+    "Address reversible causes: stop offending drugs, treat hypothyroidism, counsel on diet and alcohol reduction",
+    "Monitor Hb, reticulocyte count at 7‑10 days, and neurological status; adjust frequency of B12 injections accordingly"
    ]
   },
   {
-   "h": "Management",
-   "p": "Replace the deficient nutrient, treat underlying cause, and monitor response.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Cyanocobalamin replaces deficient vitamin B12; folic acid restores folate stores. Both act as co‑enzymes in one‑carbon metabolism.",
    "b": [
-    "Parenteral cyanocobalamin for B12 deficiency (preferred when absorption uncertain).",
-    "Oral folic acid for folate deficiency after excluding B12 deficiency.",
-    "Treat malabsorption (e.g., anti‑TB therapy, deworming).",
-    "Avoid folate alone if B12 deficiency is possible – it may mask neurological deterioration."
+    "Cyanocobalamin – co‑factor for methylmalonyl‑CoA mutase and methionine synthase; absorbed passively 1 % sublingually, otherwise via intrinsic factor in ileum",
+    "Half‑life of intramuscular cyanocobalamin is approximately 400 days; renal excretion of excess; no hepatic metabolism",
+    "Adverse effects – rare hypersensitivity, injection site pain; high doses may cause acneiform rash",
+    "Contra‑indications – known hypersensitivity to cobalamin preparations; caution in Leber’s optic neuropathy without B12 deficiency",
+    "Interactions – metformin and proton‑pump inhibitors may lower serum B12; folic acid supplementation can mask haematologic signs of B12 deficiency"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Re‑check CBC and vitamin levels after 2‑4 weeks; educate on diet and address malabsorption.",
+   "h": "Complications and red flags",
+   "p": "Megaloblastic anaemia can cause severe anaemia and, in vitamin B12 deficiency, progressive nervous system damage. Untreated B12 deficiency may lead to irreversible neurological problems.",
    "b": [
-    "Ensure dietary sources: meat, eggs for B12; leafy greens, legumes for folate.",
-    "Provide supplementation in pregnancy, chronic alcoholism, or after bariatric surgery."
+    "Severe anaemia causes breathlessness at rest, chest pain, or heart failure.",
+    "B12 deficiency causes numbness, tingling, unsteady walking, and memory changes.",
+    "Folate treatment can improve blood counts while B12 nerve damage worsens.",
+    "Red flags include confusion, falls, chest pain, and new neurological signs.",
+    "Glossitis and mouth ulcers may occur with severe deficiency.",
+    "Check methylmalonic acid to distinguish B12 from folate deficiency."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other macrocytic anaemias share large red cells but differ in pathophysiology.",
+   "h": "Special groups",
+   "p": "Pregnancy increases folate and vitamin B12 needs, so deficiency can harm both mother and baby. Breastfed infants of deficient mothers and young children are also at risk.",
    "b": [
-    "Alcoholic macrocytosis – no hypersegmented neutrophils, normal B12/folate.",
-    "Reticulocytosis – increased retic count, recent haemorrhage.",
-    "Myelodysplastic syndrome – dysplastic cells, often older patients, may need bone‑marrow biopsy."
+    "Pregnancy: deficiency raises neural tube defect risk and may cause anaemia.",
+    "Breastfeeding: maternal B12 deficiency can cause infant developmental delay.",
+    "Newborns and children: poor growth, developmental delay, and macrocytic anaemia.",
+    "Older people: poor intake and reduced absorption increase deficiency risk.",
+    "Kidney disease: anaemia may be multifactorial; check B12 and folate.",
+    "Liver disease: macrocytosis can occur without megaloblastic anaemia.",
+    "HIV: malabsorption and medicines can cause B12 or folate deficiency."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain labs may appear normal despite deficiency.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention relies on adequate dietary intake and treating the cause of deficiency. Most patients recover fully with replacement, unless neurological damage is advanced.",
    "b": [
-    "Serum B12 can be borderline normal in early deficiency; rely on MMA.",
-    "Folate levels may be normal if recent supplementation; assess dietary history.",
-    "MCV may be normal in mixed iron‑deficiency and megaloblastic anaemia."
+    "Primary prevention: eat foods rich in folate and vitamin B12 or use supplements.",
+    "Secondary prevention: screen high-risk groups such as pregnant women and older adults.",
+    "Tertiary prevention: early replacement prevents irreversible nerve damage.",
+    "Vaccination: no vaccine prevents megaloblastic anaemia.",
+    "Screening: check full blood count and blood film in symptomatic or high-risk patients.",
+    "Follow-up: repeat blood count after treatment to confirm rising reticulocytes and normal MCV.",
+    "Prognosis: blood abnormalities reverse with treatment; neurological recovery depends on duration and severity."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of balance or severe numbness",
-  "Chest pain or rapid heart rate with severe anaemia",
-  "New onset confusion or memory loss"
+  "Severe shortness of breath at rest",
+  "Chest pain or palpitations",
+  "Fainting or near fainting",
+  "Confusion or memory loss",
+  "Numbness or tingling in hands or feet",
+  "Unsteady walking or difficulty with balance",
+  "Very pale skin with rapid heartbeat"
  ],
  "faq": [
   {
-   "q": "Why give B12 before folate if both are low?",
-   "a": "B12 deficiency can cause irreversible nerve damage; folate alone may improve blood counts while masking neurological decline."
+   "q": "What is megaloblastic anaemia?",
+   "a": "A macrocytic anaemia caused by impaired DNA synthesis, producing large immature red-cell precursors and hypersegmented neutrophils."
   },
   {
-   "q": "Can a normal MCV rule out megaloblastic anaemia?",
-   "a": "No; mixed iron deficiency can lower MCV, so look at smear and vitamin tests."
+   "q": "What are the common causes?",
+   "a": "Vitamin B12 deficiency and folate deficiency; B12 deficiency may also cause neurological damage."
   },
   {
-   "q": "Is oral B12 ever adequate?",
-   "a": "Yes, in patients with intact absorption; parenteral route is preferred when malabsorption or severe neurological signs exist."
+   "q": "Why should folate not be given alone if B12 deficiency is possible?",
+   "a": "Folate can correct the blood count while neurological damage from B12 deficiency continues to progress."
   }
  ],
  "exam": [
-  "Explain how you would differentiate B12 deficiency from folate deficiency using laboratory tests.",
-  "List the three most common causes of megaloblastic anaemia in a low‑resource setting and the key clinical clues for each.",
-  "Describe the neurological complications of untreated B12 deficiency and why early treatment matters."
+  "What does megaloblastic anaemia mean? — Impaired DNA synthesis causes macrocytic anaemia with megaloblasts in bone marrow and hypersegmented neutrophils in blood.",
+  "Which vitamins are most commonly deficient? — Vitamin B12 and folate.",
+  "How does B12 deficiency differ from folate deficiency? — B12 deficiency causes neurological symptoms and raised methylmalonic acid; folate deficiency does not.",
+  "What blood-film clue supports the diagnosis? — Hypersegmented neutrophils and macro-ovalocytes.",
+  "Why is serum B12 sometimes misleading? — It can be normal in tissue deficiency; methylmalonic acid and homocysteine help confirm.",
+  "Why avoid folate alone in suspected B12 deficiency? — It improves anaemia while neurological damage progresses.",
+  "What neurological signs suggest B12 deficiency? — Numbness, tingling, unsteady gait, and loss of vibration or position sense.",
+  "What is the shape of red cells often seen? — Macro-ovalocytes.",
+  "Which cells show hypersegmentation? — Neutrophils with five or more nuclear lobes.",
+  "What is a key differential for macrocytosis without megaloblastic change? — Liver disease, hypothyroidism, alcohol, or reticulocytosis.",
+  "What should be checked before treating? — Confirm B12 and folate status and look for malabsorption or dietary deficiency.",
+  "What is a common cause of B12 deficiency in low-resource settings? — Poor dietary intake of animal-source foods."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old woman presents with fatigue, glossitis, and peripheral neuropathy. Hb 9.2 g/dL, MCV 112 fL. Peripheral blood film shows macro-ovalocytes and hypersegmented neutrophils. Which single finding most reliably differentiates B12 deficiency from folate deficiency?",
+   "o": [
+    "Serum folate level",
+    "Serum B12 level",
+    "Reticulocyte count after supplementation",
+    "Methylmalonic acid level",
+    "Serum homocysteine level"
+   ],
+   "a": 3,
+   "e": "Methylmalonic acid is elevated in B12 deficiency but normal in folate deficiency. Homocysteine is elevated in both. Serum folate is low in folate deficiency but can be normal in B12 deficiency. Reticulocyte count responds to both."
+  },
+  {
+   "q": "A 45-year-old man from a rural area admits to eating mostly maize and beans. Hb 8.5 g/dL, MCV 108 fL. Film shows macro-ovalocytes. Which investigation result would most strongly suggest nutritional B12 deficiency rather than folate deficiency?",
+   "o": [
+    "Low serum ferritin",
+    "High serum B12",
+    "Low serum B12 with high methylmalonic acid",
+    "High serum folate",
+    "Low red cell distribution width"
+   ],
+   "a": 2,
+   "e": "Low B12 with high methylmalonic acid confirms B12 deficiency. Folate deficiency does not raise methylmalonic acid. Low ferritin suggests iron deficiency. High folate does not differentiate the two."
+  },
+  {
+   "q": "A patient with suspected megaloblastic anaemia has a haemoglobin of 7.0 g/dL and MCV of 105 fL. Which single investigation is most critical before initiating treatment to prevent neurological deterioration?",
+   "o": [
+    "Serum B12 level",
+    "Serum folate level",
+    "Reticulocyte count",
+    "Peripheral blood film",
+    "Methylmalonic acid level"
+   ],
+   "a": 0,
+   "e": "Serum B12 must be measured before treatment. Giving folate alone can correct the anaemia while allowing B12-related neurological damage to progress unchecked. Methylmalonic acid supports the diagnosis but B12 level guides immediate management."
+  },
+  {
+   "q": "A 50-year-old woman with pernicious anaemia presents with subacute combined degeneration of the spinal cord. Which haematological finding is most characteristic of the underlying megaloblastic process?",
+   "o": [
+    "Microcytic hypochromic red cells",
+    "Normocytic anaemia with anisocytosis",
+    "Hypersegmented neutrophils on blood film",
+    "Platelet agglutination",
+    "Reticulocytosis without treatment"
+   ],
+   "a": 2,
+   "e": "Hypersegmented neutrophils (typically 3-5 lobes) are a hallmark of megaloblastic anaemia. Microcytosis suggests iron deficiency. Normocytic anaemia is seen in chronic disease. Reticulocytosis occurs after effective treatment."
+  },
+  {
+   "q": "A ward round identifies a patient with macrocytic anaemia (MCV 104 fL), hypersegmented neutrophils, and glossitis. Which combination of findings would most reliably confirm megaloblastic anaemia due to B12 deficiency in a low-resource setting?",
+   "o": [
+    "Low serum B12 and elevated methylmalonic acid",
+    "Low serum folate and normal methylmalonic acid",
+    "High serum B12 and low methylmalonic acid",
+    "Low reticulocyte count and low platelet count",
+    "High serum iron and high ferritin"
+   ],
+   "a": 0,
+   "e": "Low B12 with elevated methylmalonic acid is the most specific biochemical confirmation. Folate studies help exclude concurrent deficiency. Reticulocyte count and platelet count are non-specific. Iron studies are irrelevant to megaloblastic anaemia."
+  },
+  {
+   "q": "A patient with macrocytic anaemia and hypersegmented neutrophils has low serum vitamin B12 and normal folate. Which vitamin should be given first to treat the anaemia?",
+   "o": [
+    "Folic acid",
+    "Vitamin B12",
+    "Iron",
+    "Vitamin C",
+    "Vitamin D"
+   ],
+   "a": 1,
+   "e": "Vitamin B12 corrects the underlying deficiency. Giving folic acid alone can improve blood counts while neurological damage continues."
+  },
+  {
+   "q": "A patient with vitamin B12 deficiency and severe neurological symptoms is being treated. Which route is preferred for initial replacement?",
+   "o": [
+    "Oral tablets",
+    "Intramuscular injection",
+    "Intravenous infusion",
+    "Subcutaneous injection",
+    "Topical application"
+   ],
+   "a": 1,
+   "e": "Intramuscular replacement ensures reliable absorption when neurological disease is present. Oral dosing may be inadequate in severe deficiency or malabsorption."
+  },
+  {
+   "q": "A patient with folate deficiency and macrocytic anaemia is treated with folic acid. Which serious condition must be excluded before starting treatment?",
+   "o": [
+    "Iron deficiency",
+    "Vitamin B12 deficiency",
+    "Thalassaemia",
+    "Sickle cell disease",
+    "Chronic kidney disease"
+   ],
+   "a": 1,
+   "e": "Folate can correct the anaemia of vitamin B12 deficiency while allowing progressive neurological damage. Vitamin B12 status should be checked first."
+  },
+  {
+   "q": "A pregnant woman has megaloblastic anaemia due to folate deficiency. Which complication is most directly linked to maternal folate deficiency in the fetus?",
+   "o": [
+    "Neural tube defect",
+    "Congenital heart defect",
+    "Limb reduction defect",
+    "Renal agenesis",
+    "Cleft palate"
+   ],
+   "a": 0,
+   "e": "Folate deficiency in pregnancy increases the risk of neural tube defects. Other listed defects are not the classic association."
+  },
+  {
+   "q": "A patient with megaloblastic anaemia develops severe pancytopenia. Which complication is most likely?",
+   "o": [
+    "Increased bleeding and infection risk",
+    "Hypertension",
+    "Hyperglycaemia",
+    "Hypocalcaemia",
+    "Hyperkalaemia"
+   ],
+   "a": 0,
+   "e": "Pancytopenia means low red cells, white cells and platelets, causing anaemia, infection risk and bleeding. The other options are not direct complications."
+  },
+  {
+   "q": "A patient with suspected megaloblastic anaemia has a blood film showing macro-ovalocytes and neutrophils with six or more nuclear lobes. Which finding supports the diagnosis?",
+   "o": [
+    "Hypersegmented neutrophils",
+    "Sickle cells",
+    "Spherocytes",
+    "Burr cells",
+    "Target cells"
+   ],
+   "a": 0,
+   "e": "Hypersegmented neutrophils are a characteristic peripheral blood feature of megaloblastic anaemia. The other red-cell shapes point to different disorders."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathophysiological mechanism of megaloblastic anaemia.",
+   "marks": 5,
+   "answer": "Megaloblastic anaemia results from impaired DNA synthesis, leading to abnormal nuclear maturation of haematopoietic cells. This causes large, immature red cell precursors (megaloblasts) in the bone marrow and hypersegmented neutrophils in the peripheral blood. The defect is due to deficiency of vitamin B12 or folate, which are essential cofactors for DNA synthesis."
+  },
+  {
+   "q": "How does folate supplementation mask B12 deficiency?",
+   "marks": 5,
+   "answer": "Folate supplementation corrects the haematologic abnormalities of megaloblastic anaemia by improving DNA synthesis in erythroid precursors. However, it does not address the neurological damage caused by B12 deficiency, as folate cannot cross the blood-brain barrier. This allows the underlying B12 deficiency to progress unchecked, potentially leading to irreversible neurological complications."
+  },
+  {
+   "q": "List three key clinical features that differentiate B12 deficiency from folate deficiency.",
+   "marks": 5,
+   "answer": "1. Neurological signs (e.g., peripheral neuropathy, subacute combined degeneration of the spinal cord) are present in B12 deficiency but not in folate deficiency. 2. Elevated methylmalonic acid is a specific marker for B12 deficiency. 3. B12 deficiency may present with glossitis, whereas folate deficiency is more likely to cause angular stomatitis."
+  },
+  {
+   "q": "What is the most common cause of megaloblastic anaemia in a low-resource setting?",
+   "marks": 5,
+   "answer": "The most common cause is nutritional deficiency, specifically folate deficiency due to poor dietary intake or malabsorption. In many low-resource settings, folate deficiency is more prevalent than B12 deficiency due to limited access to animal-source foods and fortified foods. However, B12 deficiency can occur due to pernicious anaemia or intestinal parasites."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, and management of megaloblastic anaemia.",
+   "marks": 20,
+   "answer": "### Causes Megaloblastic anaemia is caused by deficiencies in vitamin B12 or folate, which are essential for DNA synthesis. Common causes include: - **Nutritional deficiency**: Poor dietary intake of B12 (rare in vegetarians) or folate (common in malnutrition, alcoholism, or poor diet). - **Malabsorption**: Atrophic gastritis (pernicious anaemia), celiac disease, or intestinal parasites (e.g., Giardia). - **Drugs**: Methotrexate, phenytoin, or zidovudine. ### Clinical Features The clinical presentation includes: - **Haematologic**: Macrocytic anaemia (MCV > 100 fL), hypersegmented neutrophils, and megaloblasts on bone marrow biopsy. - **Neurologic**: B12 deficiency may cause peripheral neuropathy, subacute combined degeneration of the spinal cord, or cognitive changes. - **Other**: Glossitis, angular stomatitis, and fatigue. ### Investigations Key investigations include: - **Full blood count (FBC)**: Macrocytosis and hypersegmented neutrophils. - **Serum B12 and folate levels**: To confirm deficiency. - **Methylmalonic acid and homocysteine**: Elevated in B12 deficiency. - **Bone marrow biopsy**: Shows megaloblasts and ineffective erythropoiesis. ### Management Management involves: - **Replacement therapy**: B12 or folate supplementation, depending on the deficiency. - **Address underlying cause**: Treat malabsorption or nutritional deficiency. - **Neurologic monitoring**: In B12 deficiency, neurological symptoms may require prolonged B12 therapy."
+  },
+  {
+   "q": "Explain the approach to diagnosing and managing a patient with macrocytosis and anaemia in a low-resource hospital.",
+   "marks": 20,
+   "answer": "### Approach to Diagnosis 1. **History and Examination**: Assess for symptoms of anaemia (fatigue, pallor), dietary habits, alcohol use, and neurological symptoms. Examine for glossitis, angular stomatitis, or signs of malnutrition. 2. **Initial Investigations**: - **FBC**: Confirm macrocytosis (MCV > 100 fL) and anaemia (Hb < 12 g/dL in women, < 13 g/dL in men). - **Blood film**: Look for hypersegmented neutrophils and macrocytes. - **Serum B12 and folate**: If available, to identify deficiency. 3. **Further Investigations** (if resources allow): - **Methylmalonic acid and homocysteine**: To differentiate B12 from folate deficiency. - **Bone marrow biopsy**: To confirm megaloblasts (if diagnosis is unclear). ### Management 1. **Initial Treatment**: - **Folate supplementation**: If folate deficiency is suspected (e.g., poor diet, alcoholism). - **B12 supplementation**: If B12 deficiency is confirmed or suspected (e.g., neurological symptoms, pernicious anaemia). 2. **Address Underlying Causes**: - Improve dietary intake of B12 and folate. - Treat malabsorption (e.g., celiac disease, parasites). 3. **Follow-up**: Monitor haematologic response and neurological status."
+  }
  ],
  "related": [
-  "Iron‑deficiency anaemia",
-  "Pernicious anaemia",
-  "Myelodysplastic syndromes",
-  "Hemolytic anaemia",
-  "Nutritional deficiencies",
-  "Chronic kidney disease anaemia"
+  "Full blood count and blood film",
+  "Vitamin B12 deficiency",
+  "Folate deficiency",
+  "Approach to anaemia",
+  "Iron deficiency anaemia",
+  "Haemolytic anaemia",
+  "Malabsorption",
+  "Nutritional anaemias"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

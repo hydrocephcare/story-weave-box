@@ -1,118 +1,425 @@
 {
  "medical": true,
+ "clinicalScope": "RAAS regulation of blood pressure and fluid balance in adults",
+ "title": "Renin Angiotensin Aldosterone",
  "subject": "Physiology",
- "summary": "The RAAS links kidney perfusion to systemic blood pressure and fluid balance. It adjusts vascular tone, sodium reabsorption, and aldosterone release to maintain circulatory homeostasis.",
+ "summary": "The Renin-Angiotensin-Aldosterone System (RAAS) is a hormone system that regulates blood pressure and fluid balance. It is activated when kidney perfusion drops, leading to sodium and water retention to restore volume.",
  "aka": [
-  "RAAS",
-  "Renin‑Angiotensin‑Aldosterone System"
+  "RAAS"
+ ],
+ "glance": [
+  {
+   "a": "Trigger",
+   "b": "Low kidney perfusion or low sodium delivery"
+  },
+  {
+   "a": "Angiotensin",
+   "b": "Angiotensin I converted by ACE to Angiotensin II"
+  },
+  {
+   "a": "Aldosterone",
+   "b": "Acts on distal nephron to retain sodium and water"
+  },
+  {
+   "a": "Feedback",
+   "b": "High blood pressure suppresses renin release"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "When renal perfusion falls, the kidneys launch a hormonal cascade that raises blood pressure and conserves salt and water.",
+   "h": "Overview and homeostasis",
+   "p": "RAAS is activated when kidney perfusion falls, triggering a cascade to retain salt and water and raise blood pressure. This system maintains long-term blood pressure and volume balance.",
    "b": [
-    "Key organs: juxtaglomerular cells, liver, lungs, adrenal cortex",
-    "Main hormones: renin, angiotensin I & II, aldosterone"
+    "Renin released by juxtaglomerular cells when renal perfusion drops",
+    "Renin converts liver-made angiotensinogen to angiotensin I",
+    "Angiotensin I converted to active angiotensin II by angiotensin-converting enzyme (ACE)",
+    "Angiotensin II causes vasoconstriction and stimulates aldosterone release",
+    "Aldosterone acts on distal convoluted tubule to retain sodium and water",
+    "System suppressed when blood pressure rises and renal perfusion improves"
    ]
   },
   {
-   "h": "How it works",
-   "p": "Low stretch of the afferent arteriole → juxtaglomerular cells release renin → renin cleaves hepatic angiotensinogen to angiotensin I → ACE in lung endothelium converts to angiotensin II → angiotensin II causes vasoconstriction and stimulates aldosterone release from the adrenal zona glomerulosa.",
+   "h": "Normal physiology step by step",
+   "p": "Stepwise activation of RAAS restores effective arterial volume. Each step is tightly regulated to avoid over-activation.",
    "b": [
-    "Angiotensin II raises systemic vascular resistance",
-    "Aldosterone increases Na⁺ reabsorption in the distal tubule and collecting duct"
+    "1. Renin release triggered by decreased sodium delivery to macula densa",
+    "2. Renin cleaves angiotensinogen to form angiotensin I in blood",
+    "3. ACE in lung and kidney converts angiotensin I to angiotensin II",
+    "4. Angiotensin II binds AT1 receptors on blood vessels causing vasoconstriction",
+    "5. Angiotensin II stimulates adrenal cortex to secrete aldosterone",
+    "6. Aldosterone increases ENaC activity in collecting duct to retain Na+"
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "Angiotensin II and aldosterone act on specific receptors to alter ion transport and vascular tone. Molecular pathways integrate with sympathetic tone and baroreceptor feedback.",
+   "b": [
+    "Angiotensin II type 1 (AT1) receptor mediates vasoconstriction and aldosterone release",
+    "NADPH oxidase generates reactive oxygen species in response to angiotensin II",
+    "Aldosterone binds mineralocorticoid receptor (MR) in principal cells",
+    "MR activation increases serum- and glucocorticoid-regulated kinase (SGK1)",
+    "ENaC channels open, increasing sodium reabsorption and potassium secretion",
+    "Angiotensin II also stimulates thirst and ADH release via central pathways"
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "RAAS activity is finely tuned by pressure, sodium, and volume sensors to maintain homeostasis. Over-activation contributes to target organ damage.",
+   "b": [
+    "Baroreceptors in carotid sinus and aorta detect pressure changes",
+    "Increased arterial pressure inhibits renin release from juxtaglomerular cells",
+    "Sodium delivery to macula densa inversely regulates renin secretion",
+    "Atrial natriuretic peptide (ANP) opposes aldosterone action on collecting duct",
+    "Prostacyclin and nitric oxide counterbalance angiotensin II vasoconstriction",
+    "Chronic RAAS activation leads to vascular remodeling and fibrosis"
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "The renin-angiotensin-aldosterone system (RAAS) links kidney perfusion, vascular tone, and electrolyte balance. It integrates with the sympathetic nervous system and atrial natriuretic peptide to regulate blood pressure and fluid volume across the body.",
+   "b": [
+    "Kidney senses low perfusion and releases renin into bloodstream",
+    "Renin converts angiotensinogen to angiotensin I in circulation",
+    "Angiotensin-converting enzyme (ACE) transforms angiotensin I to potent angiotensin II",
+    "Angiotensin II causes widespread vasoconstriction and raises blood pressure",
+    "Angiotensin II stimulates adrenal cortex to secrete aldosterone from glands",
+    "Aldosterone acts on kidney distal tubules to retain sodium and water"
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "RAAS activation is normally triggered by reduced kidney blood flow or sodium loss. Its activity is finely tuned by volume status, sodium concentration, and competing hormonal signals to maintain homeostasis.",
+   "b": [
+    "Low renal perfusion pressure or sodium delivery triggers renin release",
+    "Sympathetic nervous system activation stimulates renin secretion",
+    "High sodium intake suppresses renin release via volume expansion",
+    "Atrial natriuretic peptide opposes aldosterone-driven sodium retention",
+    "Potassium levels influence aldosterone secretion from adrenal glands",
+    "ACE inhibitors block conversion, directly lowering system activity"
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathological RAAS activation occurs when kidney perfusion is chronically reduced or when feedback loops are disrupted. This leads to sustained vasoconstriction, sodium retention, and remodeling of vascular and cardiac tissue.",
+   "b": [
+    "Renal artery stenosis physically blocks blood flow, triggering renin excess",
+    "Chronic kidney disease damages tubules, losing sodium and activating RAAS",
+    "Primary hyperaldosteronism causes aldosterone-secreting adrenal adenoma",
+    "Excess angiotensin II drives vascular fibrosis and stiffening",
+    "Sustained aldosterone excess promotes potassium excretion and hypertension",
+    "Feedback failure allows system to remain activated despite volume expansion"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "RAAS-driven hypertension and fluid overload present with signs of volume excess and end-organ damage. Students should recognise the classic triad of high blood pressure, edema, and hypokalemia when appropriate.",
+   "b": [
+    "Sustained high blood pressure from vasoconstriction and volume expansion",
+    "Peripheral edema from sodium and water retention",
+    "Hypokalemia from aldosterone-driven potassium loss in urine",
+    "Left ventricular hypertrophy from chronic afterload increase",
+    "Retinopathy from chronic hypertensive damage to retinal vessels",
+    "Metabolic alkalosis can develop from prolonged potassium loss"
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "The RAAS is activated when renal perfusion falls; tests measure its components to assess volume status and end-organ damage. Interpretation links biochemical results to clinical signs like oedema or hypoperfusion.",
+   "b": [
+    "Plasma renin activity: low in volume overload, high in hypovolaemia or renal artery stenosis",
+    "Serum aldosterone: elevated when RAAS is activated, suppressed by volume expansion",
+    "Serum creatinine: rises if renal hypoperfusion causes acute kidney injury",
+    "Electrolytes: hyponatraemia from volume overload, hyperkalaemia if on ACE-I/ARB or renal failure",
+    "Blood urea nitrogen: disproportionately elevated in pre-renal azotaemia versus intrinsic renal disease",
+    "Urinalysis: proteinuria suggests renal parenchymal disease; haematuria raises suspicion of vasculitis or stones"
    ],
    "t": [
     {
      "a": "Plasma renin activity",
-     "b": "Is renin over‑ or under‑produced? High renin suggests volume depletion or renal artery stenosis; low renin points to primary hyperaldosteronism."
+     "b": "Measures renin enzyme activity; high result indicates renal hypoperfusion or renal artery stenosis, low result suggests volume overload"
     },
     {
      "a": "Serum aldosterone",
-     "b": "Is aldosterone excess present? Elevated aldosterone with low renin indicates primary hyperaldosteronism; both high suggests secondary causes."
-    }
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Negative feedback from blood pressure, sodium load, and atrial natriuretic peptide (ANP) dampens renin release; sympathetic nerves and β‑1 stimulation increase it.",
-   "b": [
-    "High Na⁺ → decreased renin",
-    "Low BP → increased sympathetic tone → ↑ renin"
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Both excess and deficiency of RAAS cause disease. Over‑activation leads to hypertension, heart failure, and chronic kidney disease; under‑activation causes hypotension and salt‑wasting.",
-   "b": [
-    "Primary hyperaldosteronism: adrenal adenoma or hyperplasia → resistant hypertension, hypokalemia",
-    "Renovascular hypertension: renal artery stenosis → high renin, secondary hypertension",
-    "ACE inhibitor intolerance: angio‑edema, cough"
-   ],
-   "t": [
-    {
-     "a": "Renal artery Doppler",
-     "b": "Is there stenosis? Detects >70% narrowing; if unavailable, use CT angiography or captopril renography."
+     "b": "High in primary hyperaldosteronism or activated RAAS; low when volume expanded suppresses the system"
     },
     {
-     "a": "Serum potassium",
-     "b": "Is hypokalemia present? Low K⁺ supports aldosterone excess; normal K⁺ does not rule it out."
+     "a": "Serum creatinine",
+     "b": "Rises when renal perfusion falls; indicates acute kidney injury from hypoperfusion or chronic kidney disease"
+    },
+    {
+     "a": "Serum electrolytes",
+     "b": "Hyponatraemia suggests volume overload; hyperkalaemia warns of ACE-I/ARB effect or renal failure"
+    },
+    {
+     "a": "Blood urea nitrogen",
+     "b": "Disproportionately high BUN:creatinine ratio points to pre-renal causes from low effective arterial volume"
+    },
+    {
+     "a": "Urinalysis",
+     "b": "Proteinuria indicates renal parenchymal disease; microscopic haematuria warrants exclusion of glomerulonephritis or stones"
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "RAAS manipulation is central to treating hypertension, heart failure, and proteinuric kidney disease. Understanding its physiology guides drug choice and monitoring.",
+   "h": "Clinical applications",
+   "p": "RAAS activation is central to heart failure, chronic kidney disease and hypertension; guiding therapy with ACE‑I/ARB or mineralocorticoid receptor antagonists depends on interpreting these tests.",
    "b": [
-    "ACE inhibitors block conversion of Ang I → Ang II, lowering BP and reducing proteinuria",
-    "ARBs block Ang II receptors, useful when ACE inhibitors cause cough",
-    "Mineralocorticoid receptor antagonists block aldosterone effects, sparing K⁺"
+    "ACE‑I/ARB prescribed when renin and aldosterone are elevated to block the pathway and reduce afterload",
+    "Mineralocorticoid receptor antagonist added in symptomatic heart failure with reduced ejection fraction when potassium is monitored",
+    "Volume depletion from diuretics raises renin; re‑assess electrolytes and creatinine before dose adjustment",
+    "Renal artery stenosis may present with rising creatinine after ACE‑I; consider imaging if bilateral disease suspected",
+    "Primary hyperaldosteronism suspected when aldosterone is high and renin is low; confirm with saline suppression test",
+    "Post‑transplant monitoring checks renin and allograft function to differentiate rejection from calcineurin inhibitor toxicity"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on the cascade steps, feedback loops, and how each drug class intervenes.",
+   "h": "Common misconceptions",
+   "p": "Students often think RAAS is always “high” in hypertension; in reality it is inappropriately normal or low in volume‑dependent hypertension and high only in renovascular or primary aldosteronism.",
    "b": [
-    "Renin ↑ → angiotensin I → ACE → angiotensin II → AT1 receptor → vasoconstriction + aldosterone",
-    "Primary hyperaldosteronism: high aldosterone, low renin, hypertension, hypokalemia",
-    "ACE‑I contraindicated in pregnancy; monitor creatinine and K⁺ after start"
+    "RAAS activation is not present in all hypertension; volume-dependent hypertension suppresses renin",
+    "High blood pressure does not always mean high renin; low renin with high aldosterone suggests primary aldosteronism",
+    "ACE‑I/ARB can raise creatinine modestly; a rise >30% warrants review, not automatic discontinuation",
+    "Potassium is usually normal unless renal function is impaired or potassium‑sparing drugs are combined",
+    "Supine and standing renin helps differentiate orthostatic from chronic activation; not routine in every clinic visit",
+    "Aldosterone escape can occur on long‑term ACE‑I, requiring dose adjustment or addition of an MRA"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners frequently ask you to interpret a set of results in a clinical vignette; link the biochemical profile to the likely diagnosis and the next management step.",
+   "b": [
+    "Identify whether renin is high, normal, or low before interpreting aldosterone; this localises the problem",
+    "Match the electrolyte abnormality to the likely drug or disease: hyperkalaemia + ACE‑I = consider dose reduction",
+    "Use the BUN:creatinine ratio to distinguish pre‑renal from intrinsic renal causes in a hypovolumed patient",
+    "Recognise that proteinuria with elevated renin points to intrinsic renal disease driving RAAS activation",
+    "Structure answers: test result → physiological meaning → clinical diagnosis → immediate action",
+    "In low‑resource settings, a bedside urine dipstick for protein and blood guides further investigation before expensive imaging"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe hypertensive emergency (BP >180/120 with end‑organ damage)",
-  "Sudden onset of refractory hypokalemia causing arrhythmia",
-  "Acute renal artery occlusion presenting with flank pain and anuria"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does ACE inhibition lower proteinuria?",
-   "a": "Angiotensin II constricts efferent arterioles, raising glomerular pressure; ACE‑I dilates them, reducing pressure and protein leak."
+   "q": "What triggers renin release from the juxtaglomerular apparatus?",
+   "a": "Decreased renal perfusion pressure, sodium chloride delivery to macula densa, and sympathetic activation."
   },
   {
-   "q": "Can low renin cause hypertension?",
-   "a": "Yes, primary hyperaldosteronism suppresses renin while aldosterone drives sodium retention and high BP."
+   "q": "How does angiotensin II increase blood pressure?",
+   "a": "By causing vasoconstriction and stimulating aldosterone secretion, which promotes sodium and water retention."
   },
   {
-   "q": "What is the role of ANP in RAAS?",
-   "a": "ANP released from atria inhibits renin release and opposes aldosterone, promoting natriuresis."
+   "q": "Why are ACE inhibitors and ARBs preferred in proteinuric kidney disease?",
+   "a": "They block intrarenal RAAS activation, reducing proteinuria and slowing kidney damage progression."
   }
  ],
  "exam": [
-  "Explain how renal artery stenosis leads to secondary hypertension and which lab values you would expect.",
-  "Describe the mechanism by which ACE inhibitors improve outcomes in diabetic nephropathy.",
-  "List the clinical clues that differentiate primary from secondary hyperaldosteronism."
+  "What triggers renin release — and why does it occur in heart failure? — Renin release is triggered by decreased renal perfusion pressure, low sodium chloride at the macula densa, and sympathetic activation; in heart failure, decreased cardiac output reduces renal perfusion, activating RAAS to retain salt and water.",
+  "How does angiotensin II raise blood pressure — and what are its two main actions? — Angiotensin II raises blood pressure by causing vasoconstriction and stimulating aldosterone secretion, which increases sodium and water reabsorption.",
+  "Why are ACE inhibitors and ARBs used in chronic kidney disease with proteinuria? — They block intrarenal RAAS activation, reducing proteinuria and slowing progression of kidney damage.",
+  "What is the role of aldosterone in volume regulation? — Aldosterone promotes sodium and water reabsorption in the distal nephron, expanding intravascular volume when renal perfusion is low.",
+  "How does the RAAS interact with the sympathetic nervous system in hypertension? — Chronic sympathetic activation increases renin release; RAAS activation further increases sympathetic tone, creating a vicious cycle of vasoconstriction and sodium retention.",
+  "What is the effect of ACE inhibition on bradykinin and why does this cause cough? — ACE inhibition reduces bradykinin degradation, leading to accumulation in the airways and a dry cough in some patients.",
+  "Why is hyperkalemia a concern with potassium-sparing diuretics and MRAs? — These drugs reduce aldosterone action, decreasing potassium excretion and raising serum potassium levels.",
+  "Describe the renin-angiotensin-aldosterone system as a feedback loop for blood pressure — Renin release is triggered by low renal perfusion; angiotensin II causes vasoconstriction and aldosterone release; increased volume suppresses renin, completing the loop.",
+  "What distinguishes primary hyperaldosteronism from essential hypertension? — Primary hyperaldosteronism features aldosterone excess independent of renin, with low renin levels, hypokalemia, and treatment-resistant hypertension.",
+  "Why is volume status assessment critical before starting RAAS blockers? — In hypovolemic states, RAAS blockers can cause excessive hypotension and renal dysfunction by blocking compensatory vasoconstriction.",
+  "How does dietary sodium affect RAAS activity? — High sodium intake suppresses renin release, lowering angiotensin II and aldosterone, while low sodium intake activates the system to conserve salt."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old man with uncontrolled hypertension presents with new-onset headache and blurred vision. Fundoscopy shows grade 3 hypertensive retinopathy. What is the most appropriate immediate investigation?",
+   "o": [
+    "Serum creatinine",
+    "Urinalysis for protein",
+    "Fundus fluorescein angiography",
+    "CT scan of the brain",
+    "24-hour urinary metanephrines"
+   ],
+   "a": 0,
+   "e": "Grade 3 retinopathy indicates severe hypertension requiring urgent blood pressure assessment. Serum creatinine is the cornerstone investigation to evaluate end-organ damage and baseline renal function before initiating or adjusting therapy."
+  },
+  {
+   "q": "A 45-year-old woman presents with progressive swelling of the legs and frothy urine. Blood pressure is 145/95 mmHg. Laboratory findings show serum albumin 22 g/L and urine protein excretion 4.2 g/day. Which investigation best confirms the renal diagnosis?",
+   "o": [
+    "Serum creatinine",
+    "Renal ultrasound",
+    "24-hour urine protein",
+    "Serum anti-GBM antibodies",
+    "Complement C3 and C4 levels"
+   ],
+   "a": 2,
+   "e": "Nephrotic-range proteinuria (>3.5 g/day) with hypoalbuminemia confirms nephrotic syndrome. While 24-hour urine protein quantifies loss, the clinical picture of edema, hypoalbuminemia, and proteinuria establishes the diagnosis; renal biopsy may follow if etiology is unclear."
+  },
+  {
+   "q": "A 60-year-old man with known chronic kidney disease presents with worsening edema and hypertension. Renal ultrasound shows bilateral small kidneys. Which finding best differentiates acute-on-chronic kidney disease from acute glomerulonephritis?",
+   "o": [
+    "Presence of hypertension",
+    "Urinalysis showing hematuria and muddy brown casts",
+    "Serum potassium of 5.8 mmol/L",
+    "History of oliguria for 3 days",
+    "Blood urea nitrogen > 20 mmol/L"
+   ],
+   "a": 1,
+   "e": "Acute glomerulonephritis typically presents with hematuria, proteinuria, and muddy brown granular casts on urinalysis, distinguishing it from the chronic picture of small kidneys and minimal sediment in CKD."
+  },
+  {
+   "q": "A 50-year-old woman with long-standing hypertension is found to have a serum potassium of 5.6 mmol/L. She is currently on hydrochlorothiazide. Which additional medication most likely contributes to her hyperkalemia?",
+   "o": [
+    "Amlodipine",
+    "Spironolactone",
+    "Hydralazine",
+    "Methyldopa",
+    "Labetalol"
+   ],
+   "a": 1,
+   "e": "Spironolactone is a potassium-sparing diuretic that blocks aldosterone action at the distal nephron. Its addition to thiazide therapy commonly causes hyperkalemia, especially in patients with reduced renal function or concurrent ACE-I/ARB use."
+  },
+  {
+   "q": "A 58-year-old man presents with acute kidney injury following initiation of a new medication for hypertension. He reports poor intake and vomiting for 2 days. Current medications include lisinopril and furosemide. Which finding most directly suggests renin-angiotensin-aldosterone system activation as a contributing factor?",
+   "o": [
+    "Elevated serum sodium",
+    "Low serum renin with low aldosterone",
+    "High serum renin with high aldosterone",
+    "Metabolic alkalosis",
+    "Urine osmolality > serum osmolality"
+   ],
+   "a": 2,
+   "e": "Hypovolemia from vomiting and poor intake activates the RAAS, leading to increased renin and subsequent aldosterone secretion, promoting sodium and water retention and worsening kidney injury. Low renin would suggest a different etiology."
+  },
+  {
+   "q": "A 62-year-old man with resistant hypertension has a plasma renin activity of 1.2 ng/mL/hr (low) and an aldosterone level of 5 ng/dL (low). Which subtype of hypertension does this pattern most likely represent?",
+   "o": [
+    "Primary hyperaldosteronism",
+    "Renovascular hypertension",
+    "Liddle syndrome",
+    "Essential (primary) hypertension",
+    "Cushing's syndrome"
+   ],
+   "a": 3,
+   "e": "Low plasma renin activity with low aldosterone is characteristic of essential (primary) hypertension, where the renin-angiotensin-aldosterone system is inappropriately suppressed. This pattern helps differentiate it from secondary causes like renovascular disease, which typically show elevated renin."
+  },
+  {
+   "q": "A 55-year-old man with hypertension and proteinuria presents with worsening edema. Which RAAS-targeted therapy reduces intraglomerular pressure and proteinuria?",
+   "o": [
+    "Thiazide diuretic",
+    "Beta-blocker",
+    "ACE inhibitor",
+    "Calcium channel blocker",
+    "Loop diuretic"
+   ],
+   "a": 2,
+   "e": "ACE inhibitors reduce intraglomerular pressure via efferent arteriole dilation, decreasing proteinuria. Beta-blockers and calcium channel blockers do not directly reduce intraglomerular pressure. Thiazides and loop diuretics promote natriuresis but do not target RAAS-mediated glomerular hypertension."
+  },
+  {
+   "q": "In a patient with suspected primary hyperaldosteronism, which finding best distinguishes it from essential hypertension?",
+   "o": [
+    "Hypokalemia",
+    "Hypernatremia",
+    "Low plasma renin activity",
+    "Suppressed aldosterone",
+    "Metabolic alkalosis"
+   ],
+   "a": 2,
+   "e": "Primary hyperaldosteronism features low plasma renin activity due to autonomous aldosterone secretion. Hypokalemia and metabolic alkalosis are common consequences but not distinguishing. Hypernatremia is uncommon; sodium is usually normal."
+  },
+  {
+   "q": "A 60-year-old woman with heart failure and reduced ejection fraction is started on an MR antagonist. Which complication requires close monitoring?",
+   "o": [
+    "Hyperkalemia",
+    "Hypotension",
+    "Acute kidney injury",
+    "Hypernatremia",
+    "Bradycardia"
+   ],
+   "a": 0,
+   "e": "MR antagonists (spironolactone/eplerenone) reduce mortality in heart failure but raise serum potassium. Hyperkalemia is the most common and serious adverse effect, especially with renal impairment or concurrent potassium-sparing agents."
+  },
+  {
+   "q": "A patient with cirrhosis and ascites has low effective arterial blood volume. Which RAAS component is most activated?",
+   "o": [
+    "Renin",
+    "Angiotensin II",
+    "Aldosterone",
+    "ACE",
+    "Atrial natriuretic peptide"
+   ],
+   "a": 0,
+   "e": "Decreased effective arterial volume in cirrhosis stimulates renal renin release, activating the entire RAAS cascade. This drives sodium and water retention to expand volume, despite high total body sodium."
+  },
+  {
+   "q": "Which clinical scenario best illustrates inappropriate activation of RAAS without volume depletion?",
+   "o": [
+    "Renal artery stenosis",
+    "Liddle syndrome",
+    "Cushing syndrome",
+    "Primary hyperaldosteronism",
+    "Obstructive sleep apnea"
+   ],
+   "a": 3,
+   "e": "Primary hyperaldosteronism involves autonomous aldosterone secretion independent of renin or volume status. Renal artery stenosis activates RAAS secondary to renal hypoperfusion. Liddle syndrome mimics hyperaldosteronism but with low renin."
+  },
+  {
+   "q": "A hypertensive patient with chronic kidney disease and albuminuria is prescribed an ACE inhibitor. What is the primary renoprotective mechanism?",
+   "o": [
+    "Decreased intraglomerular pressure",
+    "Increased renin release",
+    "Enhanced sodium excretion",
+    "Reduced sympathetic tone",
+    "Lowered systemic vascular resistance"
+   ],
+   "a": 0,
+   "e": "ACE inhibitors dilate the efferent arteriole more than the afferent, lowering intraglomerular capillary pressure. This reduces filtration stress and slows CKD progression. Systemic hypotension is not the main renal benefit."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the four main components of the RAAS and their primary actions.",
+   "marks": 5,
+   "answer": "Renin from juxtaglomerular cells converts angiotensinogen to angiotensin I. Angiotensin-converting enzyme (ACE) converts angiotensin I to angiotensin II. Angiotensin II causes vasoconstriction and stimulates aldosterone release. Aldosterone promotes sodium and water reabsorption in the distal nephron."
+  },
+  {
+   "q": "Describe the effect of volume depletion on renin release and subsequent blood pressure.",
+   "marks": 5,
+   "answer": "Volume depletion sensed by the kidney increases renin release. Renin activates the RAAS cascade, producing angiotensin II, which causes vasoconstriction and aldosterone secretion. Aldosterone restores volume by retaining sodium and water, thereby raising blood pressure."
+  },
+  {
+   "q": "Explain how ACE inhibitors lower blood pressure.",
+   "marks": 5,
+   "answer": "ACE inhibitors block the conversion of angiotensin I to angiotensin II. This reduces vasoconstriction and lowers aldosterone secretion. The result is decreased peripheral resistance and reduced sodium and water retention, lowering blood pressure."
+  },
+  {
+   "q": "State two clinical features that distinguish primary hyperaldosteronism from essential hypertension.",
+   "marks": 5,
+   "answer": "Primary hyperaldosteronism often presents with hypokalemia and metabolic alkalosis, which are uncommon in essential hypertension. Blood pressure may be disproportionately high for the degree of volume expansion."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the Renin-Angiotensin-Aldosterone System (RAAS) from renin release to its physiological effects, and outline its role in hypertension and heart failure management.",
+   "marks": 20,
+   "answer": "**Renin Release and Angiotensin Formation (6 marks)** Renin is released from juxtaglomerular cells in response to decreased renal perfusion, sympathetic stimulation, or decreased sodium delivery to the macula densa. Renin converts circulating angiotensinogen to angiotensin I. Angiotensin-converting enzyme (ACE), primarily in the pulmonary circulation, converts angiotensin I to the active peptide angiotensin II. **Vasoconstriction and Aldosterone Stimulation (6 marks)** Angiotensin II is a potent vasoconstrictor, increasing peripheral resistance and raising blood pressure. It also stimulates the adrenal cortex to secrete aldosterone. Angiotensin II enhances sympathetic nervous system activity and promotes renal sodium and water retention. **Fluid and Electrolyte Balance (4 marks)** Aldosterone acts on the distal convoluted tubule and collecting duct to increase sodium reabsorption and potassium excretion. This expands intravascular volume and can lead to hypertension if chronically activated. In heart failure, this mechanism contributes to fluid overload and pulmonary congestion. **Pathological Activation and Therapeutic Targets (4 marks)** In hypertension, inappropriate RAAS activation contributes to vascular remodeling and end-organ damage. In heart failure, neurohormonal activation drives disease progression. ACE inhibitors and ARBs block angiotensin II effects, improving survival by reducing afterload and preventing remodeling. Mineralocorticoid receptor antagonists (MRAs) further counter aldosterone-mediated fibrosis and volume overload."
+  }
  ],
  "related": [
-  "Sympathetic nervous system",
-  "Atrial natriuretic peptide",
   "Hypertension",
   "Heart failure",
   "Chronic kidney disease",
-  "Diuretic therapy"
+  "Primary hyperaldosteronism",
+  "Acute kidney injury",
+  "Electrolyte disorders",
+  "Critical care fluid resuscitation",
+  "Edema assessment"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

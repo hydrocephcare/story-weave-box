@@ -1,173 +1,418 @@
 {
  "medical": true,
+ "clinicalScope": "Adrenergic receptors mediate sympathetic nervous system responses in physiology and pharmacology",
  "title": "Adrenergic Receptors",
  "subject": "Physiology",
- "summary": "Adrenergic receptors mediate sympathetic responses. Understanding their subtypes, distribution, and clinical implications helps diagnose and manage conditions like hypertension, asthma, and cardiac arrhythmias, especially in low‑resource settings.",
+ "summary": "Adrenergic receptors are G-protein-coupled receptors that mediate sympathetic nervous system effects. They are classified into alpha and beta subtypes, each with distinct physiological roles in cardiovascular, respiratory, and metabolic regulation.",
  "aka": [
-  "α‑adrenergic receptors",
-  "β‑adrenergic receptors",
-  "adrenergic system"
+  "Adrenoceptors"
+ ],
+ "glance": [
+  {
+   "a": "Subtypes",
+   "b": "Alpha and beta mediate sympathetic responses"
+  },
+  {
+   "a": "Alpha-1",
+   "b": "Vasoconstriction and smooth muscle contraction"
+  },
+  {
+   "a": "Alpha-2",
+   "b": "Presynaptic inhibition of norepinephrine"
+  },
+  {
+   "a": "Beta-1",
+   "b": "Cardiac chronotropy and inotropy"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Adrenergic receptors are G‑protein coupled receptors activated by catecholamines (norepinephrine, epinephrine). They are divided into alpha (α1, α2) and beta (β1, β2, β3) subtypes, each with distinct tissue distribution and physiological roles.",
+   "h": "Overview and homeostasis",
+   "p": "Adrenergic receptors maintain autonomic balance by translating sympathetic tone into effector responses. They are the primary mediators of the fight-or-flight response and regulate vascular tone, heart rate, and metabolic rate.",
    "b": [
-    "α1: vasoconstriction, smooth muscle contraction",
-    "α2: presynaptic inhibition of norepinephrine release",
-    "β1: cardiac chronotropy and inotropy",
-    "β2: bronchodilation, vasodilation",
-    "β3: lipolysis, thermogenesis"
+    "Alpha-1 mediates vasoconstriction in skin and splanchnic beds",
+    "Alpha-2 inhibits norepinephrine release via presynaptic feedback",
+    "Beta-1 increases heart rate and contractility in cardiac tissue",
+    "Beta-2 causes bronchodilation and vasodilation in skeletal muscle",
+    "Beta-3 stimulates lipolysis and thermogenesis in adipose tissue",
+    "Receptor distribution determines organ-specific sympathetic effects"
    ]
   },
   {
-   "h": "How it works",
-   "p": "Binding of catecholamines activates Gq (α1) or Gi (α2) or Gs (β) pathways, leading to changes in intracellular calcium, cAMP, and downstream effectors. The net effect depends on receptor subtype and tissue.",
+   "h": "Normal physiology step by step",
+   "p": "Sympathetic nerve release of norepinephrine activates adrenergic receptors on target cells. Ligand binding induces conformational change, G-protein activation, and second messenger cascades producing rapid physiological adjustments.",
    "b": [
-    "α1 → PLC → IP3 → Ca2+ release → contraction",
-    "α2 → Gi → ↓cAMP → reduced neurotransmitter release",
-    "β1/β2 → Gs → ↑cAMP → PKA activation → functional changes"
+    "Norepinephrine binds both alpha and beta adrenergic receptors",
+    "Alpha-1 activation increases intracellular calcium in smooth muscle",
+    "Beta-1 coupling to Gs stimulates adenylyl cyclase and cAMP production",
+    "Beta-2 activation relaxes bronchial smooth muscle via cAMP",
+    "Receptor desensitization occurs via phosphorylation and beta-arrestin binding",
+    "Physiological response magnitude depends on receptor subtype and tissue"
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "Adrenergic receptors signal through trimeric G-proteins to effect intracellular pathways. Subtype-specific coupling determines whether cAMP, calcium, or other second messengers are produced, shaping the cellular response to sympathetic stimulation.",
+   "b": [
+    "Alpha-1 couples to Gq activating phospholipase C and IP3",
+    "Alpha-2 couples to Gi inhibiting adenylyl cyclase and reducing cAMP",
+    "Beta receptors couple to Gs stimulating adenylyl cyclase and cAMP elevation",
+    "Receptor phosphorylation by GRKs promotes beta-arrestin recruitment",
+    "Downregulation occurs with chronic agonist exposure reducing receptor number",
+    "Ligand bias can bias signaling toward G-protein or arrestin pathways"
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "Receptor activity is tightly regulated by desensitization, internalization, and circulating catecholamine levels. Feedback mechanisms maintain autonomic homeostasis and prevent excessive sympathetic drive.",
+   "b": [
+    "Alpha-2 autoreceptors provide negative feedback on norepinephrine release",
+    "Chronic beta-agonist use causes receptor downregulation and tolerance",
+    "Renin-angiotensin system interacts with adrenergic vasoconstriction",
+    "Baroreceptor reflexes modulate sympathetic outflow to receptors",
+    "Genetic polymorphisms affect receptor function and drug response",
+    "Pharmacological blockade can reset receptor-mediated tone in hypertension"
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Adrenergic receptors are G-protein-coupled receptors that let adrenaline and noradrenaline change heart, blood vessel, airway, bladder and metabolic activity. This coordinates the body's response to stress, posture and exercise.",
+   "b": [
+    "Alpha-1 receptors cause vasoconstriction in skin and gut, raising blood pressure and reducing peripheral blood flow.",
+    "Alpha-1 receptors contract bladder neck and prostate smooth muscle, affecting urine flow in men.",
+    "Beta-1 receptors increase heart rate, contraction strength and conduction through the AV node.",
+    "Beta-2 receptors relax bronchial smooth muscle and dilate blood vessels in skeletal muscle and liver.",
+    "Beta-3 receptors stimulate fat breakdown and heat production in brown adipose tissue.",
+    "Alpha-2 receptors reduce noradrenaline release from nerves and lower sympathetic outflow from the brainstem."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Receptor number and sensitivity change with hormones, illness, drugs and long-term exposure to catecholamines. These changes alter heart rate, blood pressure and airway tone.",
+   "b": [
+    "Thyroid hormone increases beta-receptor density, causing tachycardia and tremor in thyrotoxicosis.",
+    "Long-term high catecholamine levels down-regulate receptors, reducing response to stress and drugs.",
+    "Ageing reduces beta-receptor responsiveness, blunting heart rate and blood pressure responses.",
+    "Low oxygen and acidosis alter receptor signalling and vascular tone in critically ill patients.",
+    "Chronic beta-blocker use increases receptor number, so stopping suddenly can cause rebound tachycardia.",
+    "Genetic differences change receptor structure and affect blood pressure and asthma treatment response."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Abnormal receptor stimulation or blocking disturbs cardiovascular, respiratory and urinary control. This can produce hypertension, bronchospasm, shock or urinary retention.",
+   "b": [
+    "Excess alpha-1 stimulation causes severe vasoconstriction, high blood pressure and reduced organ blood flow.",
+    "Alpha-2 stimulation lowers sympathetic output, causing low blood pressure, slow heart rate and sedation.",
+    "Beta-1 overstimulation causes fast heart rate, palpitations, arrhythmias and high-output heart strain.",
+    "Beta-2 overstimulation causes tremor, low potassium and widened pulse pressure.",
+    "Alpha-1 blockade relaxes bladder neck and prostate, improving urine flow but causing postural dizziness.",
+    "Beta-1 blockade slows the heart and can worsen heart failure or trigger bronchospasm in susceptible people."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Signs depend on which receptor is affected and whether activity is increased or blocked. A focused history and examination identify the likely receptor problem.",
+   "b": [
+    "Fast heart rate, tremor, sweating and anxiety suggest excess beta-1 and beta-2 activity.",
+    "Slow heart rate, low blood pressure and drowsiness suggest alpha-2 activity or beta-1 blockade.",
+    "Postural dizziness and nasal stuffiness suggest alpha-1 blockade.",
+    "Difficulty passing urine with a full bladder suggests alpha-1 excess at the bladder neck.",
+    "Wheeze and chest tightness suggest unopposed alpha-1 activity or beta-2 blockade.",
+    "Check blood pressure, heart rate, respiratory rate and urine flow to localise the receptor problem."
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Adrenergic receptors are G-protein-coupled receptors that bind adrenaline and noradrenaline to produce sympathetic effects. Testing usually means observing the clinical response to an agonist or blocker rather than measuring receptors directly.",
+   "b": [
+    "Measure blood pressure and heart rate before and after giving an alpha-1 blocker to assess vascular alpha-1 tone.",
+    "Observe pupil dilation after applying an alpha-1 agonist to test iris radial muscle sympathetic function.",
+    "Check heart rate response to atropine to infer vagal tone versus beta-1 sympathetic drive.",
+    "Assess bronchospasm improvement after a beta-2 agonist to confirm reversible beta-2 mediated airway tone.",
+    "Monitor blood glucose after adrenaline to detect beta-2 mediated glycogenolysis and metabolic response.",
+    "Document tremor and anxiety after adrenaline to identify peripheral beta-2 adrenergic stimulation."
    ],
    "t": [
     {
-     "a": "Serum catecholamine level",
-     "b": "Assesses sympathetic overactivity; high in pheochromocytoma – indicates need for alpha blockade before surgery"
+     "a": "Blood pressure response to alpha-1 blocker",
+     "b": "Answers whether vascular tone is alpha-1 mediated; a significant fall confirms alpha-1 vasoconstriction."
     },
     {
-     "a": "Blood pressure response to phenylephrine",
-     "b": "Tests α1 function; exaggerated response suggests receptor upregulation"
-    }
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Receptor density and sensitivity are modulated by chronic catecholamine exposure, drugs, and disease states. Down‑regulation occurs with prolonged agonist exposure; up‑regulation with chronic blockade.",
-   "b": [
-    "β‑blocker therapy → β‑receptor up‑regulation",
-    "α‑blocker therapy → α‑receptor up‑regulation"
-   ],
-   "t": [
-    {
-     "a": "Heart rate variability",
-     "b": "Reflects autonomic balance; low HRV indicates sympathetic dominance"
-    }
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Dysfunction can arise from genetic mutations, receptor over‑expression, or drug interactions, leading to hypertension, arrhythmias, bronchospasm, or heart failure.",
-   "b": [
-    "Pheochromocytoma – excess catecholamines",
-    "Familial hyperaldosteronism – α‑adrenergic overactivity",
-    "β‑blocker overdose – bradycardia, hypotension"
-   ],
-   "t": [
-    {
-     "a": "Electrocardiogram",
-     "b": "Detects tachyarrhythmias or conduction blocks caused by adrenergic excess or blockade"
-    }
-   ]
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "Clinicians use adrenergic drugs to treat hypertension, asthma, heart failure, and shock. Knowledge of receptor distribution guides drug choice and anticipates side effects.",
-   "b": [
-    "α1 blockers (doxazosin) → lower BP, relieve BPH symptoms",
-    "β2 agonists (salbutamol) → bronchodilation in asthma",
-    "β1 blockers (metoprolol) → reduce myocardial oxygen demand"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure monitoring",
-     "b": "Evaluates response to α‑blockers; target 10–15 mmHg reduction"
+     "a": "Heart rate response to beta-1 blocker",
+     "b": "Answers whether tachycardia is beta-1 mediated; a marked slowing confirms cardiac beta-1 drive."
     },
     {
-     "a": "Spirometry",
-     "b": "Assesses bronchodilator response in asthma; improvement >12% indicates β2 efficacy"
+     "a": "Pupil response to alpha-1 agonist",
+     "b": "Answers iris radial muscle function; dilation confirms intact alpha-1 sympathetic innervation."
+    },
+    {
+     "a": "Peak expiratory flow after beta-2 agonist",
+     "b": "Answers reversible airway obstruction; significant improvement confirms beta-2 bronchial smooth muscle tone."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that β‑blockers worsen asthma but are lifesaving in myocardial infarction. α‑blockers must be started before β‑blockers to avoid unopposed α stimulation.",
+   "h": "Clinical applications",
+   "p": "Alpha-1 agonists raise blood pressure by vasoconstriction and are used in shock when fluids fail. Alpha-2 agonists reduce sympathetic outflow and treat hypertension and opioid withdrawal. Beta-1 blockers reduce heart rate and contractility in angina, heart failure and arrhythmias. Beta-2 agonists relax bronchial smooth muscle in asthma and COPD.",
    "b": [
-    "Start α‑blocker 1–2 weeks before β‑blocker in pheochromocytoma"
-   ],
-   "t": [
-    {
-     "a": "Patient with hypertension and tachycardia",
-     "b": "Ask about family history of pheochromocytoma; check plasma metanephrines"
-    }
+    "Use alpha-1 agonists for hypotension caused by vasodilation, especially spinal or septic shock in low-resource theatres.",
+    "Use alpha-2 agonists to lower blood pressure by decreasing central sympathetic outflow.",
+    "Use beta-1 blockers after myocardial infarction to reduce oxygen demand and prevent arrhythmia.",
+    "Use beta-2 agonists for acute asthma bronchospasm because they relax airway smooth muscle rapidly.",
+    "Combine alpha and beta blockade only with specialist supervision because unopposed alpha stimulation can cause severe hypertension.",
+    "Avoid non-selective beta blockers in asthma because beta-2 blockade can precipitate life-threatening bronchospasm."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "α‑adrenergic effects can mimic vasopressor use; β‑adrenergic effects can resemble catecholamine‑induced tachycardia. Distinguish by receptor subtype and clinical context.",
+   "h": "Common misconceptions",
+   "p": "Adrenergic receptors are not all the same; subtype and location determine the clinical effect. Blocking one subtype can leave another unopposed and cause dangerous effects.",
    "b": [
-    "α‑agonist (phenylephrine) vs. β‑agonist (isoproterenol)"
-   ],
-   "t": [
-    {
-     "a": "Orthostatic hypotension",
-     "b": "Often due to α2‑mediated sympathetic withdrawal; treat with midodrine (α1 agonist)"
-    }
+    "Alpha-1 blockade causes vasodilation and postural hypotension, not bradycardia as the primary effect.",
+    "Beta-1 blockade slows the heart but does not directly dilate bronchi; it may worsen asthma via beta-2 blockade.",
+    "Alpha-2 agonists lower blood pressure centrally, not by direct vascular relaxation like alpha-1 blockers.",
+    "Adrenaline acts on both alpha and beta receptors, causing vasoconstriction, bronchodilation and increased cardiac output.",
+    "Beta-2 agonists can cause tachycardia and tremor because high doses also stimulate beta-1 receptors in the heart.",
+    "Not all hypotension responds to fluids; alpha-1 mediated vasodilation requires a vasopressor, not more fluid alone."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Low catecholamine levels may occur in adrenal insufficiency; normal BP may mask severe α‑adrenergic dysfunction in early pheochromocytoma.",
+   "h": "Exam approach",
+   "p": "Examiners expect you to name receptor subtypes, their main effects, and the drugs that target them. Link mechanism to bedside signs and drug choice.",
    "b": [
-    "Serum cortisol low → consider adrenal crisis"
-   ],
-   "t": [
-    {
-     "a": "Urine metanephrines",
-     "b": "False negatives in patients on MAO inhibitors; repeat after drug washout"
-    }
+    "Draw a table of alpha-1, alpha-2, beta-1 and beta-2 receptors with location and clinical effect.",
+    "State which receptor mediates tachycardia, vasoconstriction, bronchodilation and uterine relaxation.",
+    "Explain why beta-1 blockers are avoided in asthma and heart block.",
+    "Describe the signs of adrenaline overdose: hypertension, tachycardia, tremor and angina.",
+    "Link alpha-1 receptor density in bladder neck and prostate to urinary retention with alpha-1 agonists.",
+    "Practise answering why a patient on a non-selective beta blocker may develop severe bronchospasm."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Hypertensive crisis with chest pain or neurological deficits",
-  "Severe bronchospasm unresponsive to β2 agonists",
-  "Unexplained tachycardia with palpitations and sweating"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why do β‑blockers worsen asthma?",
-   "a": "They block β2 receptors on bronchial smooth muscle, preventing bronchodilation."
+   "q": "What are adrenergic receptors?",
+   "a": "G-protein-coupled receptors that bind adrenaline and noradrenaline to mediate sympathetic effects."
   },
   {
-   "q": "What is the first step in managing pheochromocytoma?",
-   "a": "Start an α‑blocker to control hypertension before any β‑blocker."
+   "q": "What are the main receptor subtypes?",
+   "a": "Alpha-1, alpha-2, beta-1, beta-2, and beta-3."
   },
   {
-   "q": "How does α2‑receptor activation affect norepinephrine release?",
-   "a": "It inhibits further release, providing a negative feedback loop."
+   "q": "Where are beta-1 receptors mainly found?",
+   "a": "Primarily in the heart, where they increase heart rate and contractility."
   }
  ],
  "exam": [
-  "A 55‑year‑old man with hypertension and palpitations is started on a β‑blocker and develops severe bronchospasm. — Explain the mechanism and immediate management.",
-  "A 30‑year‑old woman with episodic headaches and sweating has a plasma metanephrine level of 500 ng/mL (normal <200). What is the next step? — Discuss diagnostic confirmation and pre‑operative preparation.",
-  "A patient with heart failure is on a β1‑blocker but develops worsening dyspnoea. What alternative therapy could be considered? — Consider β2‑agonist or α‑blocker use and rationale.",
-  "During a septic shock, a patient receives norepinephrine. Which receptor subtype is primarily responsible for the rise in MAP? — α1‑mediated vasoconstriction.",
-  "A child with asthma is prescribed a β2‑agonist but shows no improvement. What could explain this? — Receptor desensitization or β2‑blocker use.",
-  "A 45‑year‑old man with BPH is started on doxazosin. What side effect should you monitor? — Orthostatic hypotension due to α1 blockade.",
-  "A patient with chronic hypertension is on an α‑blocker and develops tachycardia. What is the likely mechanism? — Unopposed β‑adrenergic activity due to α‑blockade.",
-  "A patient with suspected pheochromocytoma has a normal urine catecholamine test but a high plasma metanephrine. What does this suggest? — The need for plasma over urine testing in certain scenarios."
+  "Describe alpha-1 receptor effects — vasoconstriction and smooth muscle contraction in blood vessels, bladder neck, and prostate.",
+  "Describe alpha-2 receptor effects — presynaptic inhibition of noradrenaline release and reduced sympathetic outflow.",
+  "Describe beta-1 receptor effects — increased heart rate, contractility, and conduction in the heart.",
+  "Describe beta-2 receptor effects — bronchodilation and vasodilation in skeletal muscle and liver glycogenolysis.",
+  "Describe beta-3 receptor effects — lipolysis in adipose tissue and thermogenesis in brown adipose tissue.",
+  "Explain why non-selective beta-blockers can worsen asthma — beta-2 blockade causes bronchoconstriction.",
+  "Explain why beta-1 selective blockers are preferred in patients with airway disease — they spare beta-2 receptors in the lungs.",
+  "Explain why alpha-2 agonists reduce blood pressure — they decrease central sympathetic outflow and noradrenaline release.",
+  "Explain why alpha-1 blockers cause first-dose hypotension — sudden vasodilation and pooling of blood in veins.",
+  "Explain how thyroid hormone increases adrenergic sensitivity — it increases beta-adrenergic receptor density and causes tachycardia.",
+  "Explain the role of beta-3 receptors in brown adipose tissue — noradrenaline binding triggers thermogenesis and heat production.",
+  "Distinguish alpha and beta receptor signaling — alpha receptors mainly use Gq or Gi proteins, while beta receptors mainly use Gs proteins to increase cyclic AMP."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man presents with urinary retention. On examination, his prostate is firm and non-tender. Which receptor subtype is the primary target for the alpha-1 adrenergic agonist used to relieve his retention?",
+   "o": [
+    "α1A",
+    "α1B",
+    "α1D",
+    "α2A",
+    "β1"
+   ],
+   "a": 0,
+   "e": "The prostatic stroma, bladder neck, and prostatic urethra are rich in alpha-1A receptors. Alpha-1 agonists (e.g., phenylephrine) cause contraction of these tissues, relieving the obstruction. Alpha-1B and D are more vascular. Alpha-2 and β1 are not the primary targets for this."
+  },
+  {
+   "q": "A patient with known Graves' disease presents with new-onset palpitations and shortness of breath. Which receptor subtype is most responsible for the increased heart rate and contractility observed in this patient?",
+   "o": [
+    "α1",
+    "α2",
+    "β1",
+    "β2",
+    "β3"
+   ],
+   "a": 2,
+   "e": "Thyroid hormone upregulates β1-adrenergic receptors in the heart, increasing heart rate, contractility, and the risk of atrial arrhythmias. α1 and α2 mediate vasoconstriction and presynaptic inhibition. β2 is more peripheral. β3 is in brown fat."
+  },
+  {
+   "q": "A 30-year-old woman presents with a 3-month history of heat intolerance, weight loss, and palpitations. Her thyroid-stimulating hormone (TSH) is undetectable, and her free thyroxine (FT4) is elevated. Which receptor subtype is the primary target for the beta-blocker propranolol used to treat her symptoms?",
+   "o": [
+    "α1",
+    "α2",
+    "β1",
+    "β2",
+    "β3"
+   ],
+   "a": 2,
+   "e": "Propranolol is a non-selective beta-blocker that primarily blocks β1 receptors in the heart, reducing heart rate and contractility. It also blocks β2 receptors. It does not block α1 or α2 receptors."
+  },
+  {
+   "q": "A patient with severe asthma is prescribed a bronchodilator. The drug acts by stimulating beta-2 adrenergic receptors on bronchial smooth muscle, causing relaxation. Which intracellular signaling pathway is primarily activated by this receptor?",
+   "o": [
+    "cAMP/PKA pathway",
+    "cGMP pathway",
+    "IP3/DAG pathway",
+    "PLC pathway",
+    "Rho-kinase pathway"
+   ],
+   "a": 0,
+   "e": "Beta-2 adrenergic receptors are GPCRs that activate the Gs protein, leading to increased intracellular cAMP and activation of Protein Kinase A (PKA). This pathway causes smooth muscle relaxation. The other pathways are associated with different receptor types."
+  },
+  {
+   "q": "A patient with a history of hypertension is started on an alpha-1 blocker. Which of the following is the most likely side effect to occur immediately after the first dose?",
+   "o": [
+    "Bradycardia",
+    "Orthostatic hypotension",
+    "Bronchospasm",
+    "Tachycardia",
+    "Weight gain"
+   ],
+   "a": 1,
+   "e": "Alpha-1 blockers cause vasodilation, particularly in the veins, leading to a rapid drop in blood pressure upon standing (orthostatic hypotension). This is the most common and immediate side effect. Bradycardia is associated with beta-blockers. The others are not typical."
+  },
+  {
+   "q": "A patient with a suspected pheochromocytoma is given phentolamine, an alpha-1 and alpha-2 blocker. Which receptor subtype is primarily responsible for the drug's ability to prevent the release of norepinephrine from sympathetic nerve terminals?",
+   "o": [
+    "α1",
+    "α2",
+    "β1",
+    "β2",
+    "β3"
+   ],
+   "a": 1,
+   "e": "Phentolamine blocks presynaptic alpha-2 adrenergic receptors, which normally provide negative feedback to inhibit norepinephrine release. Blocking these receptors leads to a surge in norepinephrine release, which can be used to diagnose pheochromocytoma. It also blocks postsynaptic alpha-1 receptors."
+  },
+  {
+   "q": "A 65-year-old man with BPH presents with weak urinary stream and nocturia. Which adrenergic receptor subtype mediates smooth muscle contraction in the prostate and bladder neck?",
+   "o": [
+    "Alpha-1",
+    "Alpha-2",
+    "Beta-1",
+    "Beta-2",
+    "Beta-3"
+   ],
+   "a": 0,
+   "e": "Alpha-1 receptors on the prostatic stroma, bladder neck and prostatic urethra mediate dynamic obstruction in BPH. Beta receptors are not primarily responsible for this contractile effect."
+  },
+  {
+   "q": "A patient in septic shock has warm extremities and bounding pulses. Which adrenergic receptor mechanism is primarily responsible for this vasodilation?",
+   "o": [
+    "Alpha-1 overstimulation",
+    "Alpha-2 presynaptic inhibition",
+    "Beta-2 mediated vasodilation",
+    "Beta-1 cardiac stimulation",
+    "Muscarinic receptor activation"
+   ],
+   "a": 2,
+   "e": "Beta-2 receptor activation causes cutaneous and splanchnic vasodilation in sepsis. Alpha-1 mediated vasoconstriction would maintain peripheral resistance."
+  },
+  {
+   "q": "A 45-year-old woman with Graves' disease reports palpitations and heat intolerance. How does thyroid hormone excess relate to adrenergic receptors?",
+   "o": [
+    "Decreases beta receptor density",
+    "Increases beta receptor density",
+    "Blocks alpha-1 receptors",
+    "Decreases norepinephrine release",
+    "Has no effect on adrenergic receptors"
+   ],
+   "a": 1,
+   "e": "Thyroid hormone upregulates beta-adrenergic receptor density, amplifying sympathetic effects. This explains the tachycardia and heat intolerance in thyrotoxicosis."
+  },
+  {
+   "q": "A patient with acute asthma exacerbation receives inhaled beta-2 agonist. Which effect explains the bronchodilation?",
+   "o": [
+    "Alpha-1 mediated smooth muscle relaxation",
+    "Alpha-2 mediated inhibition",
+    "Beta-2 receptor activation",
+    "Beta-1 cardiac effect",
+    "Muscarinic antagonism"
+   ],
+   "a": 2,
+   "e": "Beta-2 adrenergic receptors on bronchial smooth muscle mediate relaxation and bronchodilation. Alpha and beta-1 receptors do not cause bronchodilation."
+  },
+  {
+   "q": "A hypertensive patient is started on an alpha-1 blocker. Which clinical effect is expected?",
+   "o": [
+    "Decreased heart rate",
+    "Reduced peripheral vascular resistance",
+    "Increased venous return",
+    "Decreased cardiac output",
+    "Reduced renin release"
+   ],
+   "a": 1,
+   "e": "Alpha-1 blockade reduces arterial vasoconstriction, lowering total peripheral resistance. Baroreceptor reflex may increase heart rate but the primary effect is reduced afterload."
+  },
+  {
+   "q": "A patient with pheochromocytoma presents with paroxysmal hypertension. Which adrenergic receptor mediates the intense vasoconstriction?",
+   "o": [
+    "Alpha-1",
+    "Alpha-2",
+    "Beta-1",
+    "Beta-2",
+    "Beta-3"
+   ],
+   "a": 0,
+   "e": "Alpha-1 receptor activation on vascular smooth muscle causes profound vasoconstriction in pheochromocytoma. Beta receptors mediate tachycardia and metabolic effects."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the distribution and function of α1-adrenergic receptors in the lower urinary tract.",
+   "marks": 5,
+   "answer": "α1-adrenergic receptors are densely expressed in the prostatic stroma, bladder neck, and prostatic urethra. Their activation causes smooth muscle contraction, leading to outlet obstruction and increased urethral resistance. This dynamic component contributes significantly to bladder outlet obstruction in benign prostatic hyperplasia, requiring increased detrusor pressure to void."
+  },
+  {
+   "q": "Explain the role of β1-adrenergic receptors in the cardiovascular effects of thyroid storm.",
+   "marks": 5,
+   "answer": "Thyroid hormone upregulates β1-adrenergic receptor density in the myocardium. In thyroid storm, this leads to increased cardiac sensitivity to catecholamines, resulting in tachycardia, increased stroke volume, and potential atrial ectopy or high-output heart failure."
+  },
+  {
+   "q": "Describe the mechanism of action of β-blockers in managing tachycardia associated with thyrotoxicosis.",
+   "marks": 5,
+   "answer": "β-blockers competitively antagonize β1-adrenergic receptors in the heart, blocking the effects of excess thyroid hormone-mediated catecholamine stimulation. This reduces heart rate, decreases sympathetic outflow, and alleviates symptoms like palpitations and tremors."
+  },
+  {
+   "q": "Outline the clinical features of a patient presenting with an adrenal medulla tumor secreting catecholamines.",
+   "marks": 5,
+   "answer": "The classic presentation includes paroxysmal hypertension, severe headaches, and sweating. These symptoms result from excessive norepinephrine and epinephrine release stimulating α and β adrenergic receptors, causing vasoconstriction, tachycardia, and anxiety."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, and management of a patient with suspected phaeochromocytoma presenting in a low-resource setting.",
+   "marks": 20,
+   "answer": "### Pathophysiology (5 marks) Phaeochromocytoma is a neuroendocrine tumor of the adrenal medulla that secretes excessive catecholamines (noradrenaline and adrenaline). This overstimulation of α-adrenergic receptors causes profound vasoconstriction and hypertension, while β-receptor stimulation leads to tachycardia and palpitations. The excess hormone originates from chromaffin cells within the tumor. ### Clinical Features (5 marks) Patients typically present with paroxysmal episodes of severe headache, sweating, and palpitations. Between episodes, persistent hypertension is common. In low-resource settings, these episodes may be mistaken for severe malaria or psychiatric crises. Orthostatic hypotension may also occur due to exaggerated vasoconstriction. ### Investigations (5 marks) The diagnostic cornerstone is urinary vanillylmandelic acid (VMA) or metanephrines, which are elevated in >90% of cases. Plasma free metanephrines are more sensitive. In settings without these tests, a trial of alpha-blocker therapy with blood pressure monitoring can support the suspicion, though imaging (CT or ultrasound) is required for localization. ### Management (5 marks) Management requires alpha-adrenergic blockade first to control blood pressure and prevent intraoperative crisis. Phenoxybenzamine is the standard non-selective alpha-blocker. Once alpha-blocked, beta-blockers may be added cautiously to control heart rate. Surgical resection is the definitive cure. In low-resource settings, preoperative stabilization for 7-14 days is essential to avoid fatal hypertensive crises during anesthesia. ### Complications (5 marks) If untreated, sustained hypertension leads to end-organ damage, including left ventricular hypertrophy, retinal hemorrhage, and intracranial hemorrhage. Acute crises can precipitate myocardial infarction, aortic dissection, or hypertensive encephalopathy. Postoperative hypokalemia and hypotension may occur if alpha-blockade is excessive."
+  }
  ],
  "related": [
+  "Sympathetic nervous system",
+  "Catecholamines",
+  "G-protein-coupled receptors",
+  "Beta-blockers",
+  "Alpha-blockers",
   "Hypertension",
   "Asthma",
-  "Heart failure",
-  "Pheochromocytoma",
-  "Beta‑blocker toxicity",
-  "Alpha‑blocker therapy",
-  "Sympathetic nervous system",
-  "Receptor pharmacology"
+  "Brown adipose tissue"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-04",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
