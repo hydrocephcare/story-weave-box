@@ -8,7 +8,7 @@ const CONTENT = [
   /^public\/(topics|pictures|data|wrap)\//,
   /^src\/data\//,
   /^public\/(image-sitemap\.xml|topic-completeness\.json)$/,
-  /^scripts\/pictures\/covers-refused\.json$/,
+  /^scripts\/pictures\/topic-tried\.json$/,
   /^package-lock\.json$/,
 ];
 

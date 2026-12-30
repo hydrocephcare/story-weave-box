@@ -11,6 +11,8 @@ describe("picture register", () => {
     const seen = new Set(reserved), twice: string[] = [];
     for (const kind of kinds) for (const refs of Object.values(JSON.parse(fs.readFileSync(`public/pictures/${kind}.json`, "utf8"))) as string[][])
       for (const ref of refs) { const file = ref.slice(2); if (seen.has(file)) twice.push(file); seen.add(file); }
+    for (const f of fs.readdirSync("public/pictures/more")) for (const refs of Object.values(JSON.parse(fs.readFileSync(`public/pictures/more/${f}`, "utf8"))) as string[][])
+      for (const ref of refs) { const file = ref.slice(2); if (seen.has(file)) twice.push(file); seen.add(file); }
     expect(twice).toEqual([]);
   });
 

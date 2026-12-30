@@ -13,7 +13,7 @@ export default function StoryMore({ id, category }: { id: string; category?: str
   useEffect(() => {
     let live = true;
     (async () => {
-      const base = () => supabase.from("stories").select("id,title,slug,category,cover_image_url,reading_time_minutes").neq("category", "Health news").eq("published", true).is("deleted_at", null).neq("id", id);
+      const base = () => supabase.from("stories").select("id,title,slug,category,cover_image_url,reading_time_minutes").not("category", "in", '("Health news","Health questions")').eq("published", true).is("deleted_at", null).neq("id", id);
       let list: Row[] = [];
       if (category && category !== "Uncategorized") { const r = await base().eq("category", category).order("created_at", { ascending: false }).limit(3); list = (r.data ?? []) as Row[]; }
       if (list.length < 3) { const r = await base().order("created_at", { ascending: false }).limit(6); const more = ((r.data ?? []) as Row[]).filter((x) => !list.some((y) => y.id === x.id)); list = [...list, ...more].slice(0, 3); }

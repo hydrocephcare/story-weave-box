@@ -66,6 +66,7 @@ export default function AppMe() {
       ]} />
       <AppList title="More" rows={[
         { to: "/news", label: "Health news", icon: Newspaper },
+        { to: "/questions", label: "Health questions", icon: MessageSquare },
         { to: "/stories", label: "Student stories", icon: Users },
         { label: "Share the app", icon: Share2, onClick: () => tellApp("share", { title: "OmpathStudy", text: "Medical notes, MCQs and past papers on your phone:", url: "https://www.ompathstudy.com/download-app" }) },
         { to: "/contact", label: "Send us a message", icon: MessageSquare },

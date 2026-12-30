@@ -14,7 +14,7 @@ import FinalistBadge from "@/components/FinalistBadge";
 import { authorFromTags, photoFromTags, uniFromTags } from "@/lib/storyAuthor";
 import { readSaved } from "@/lib/storyExtras";
 import { Bookmark } from "lucide-react";
-import { NEWS_CATEGORY } from "@/lib/news";
+import { NOT_STORIES } from "@/lib/news";
 import SectionTabs from "@/components/news/SectionTabs";
 
 interface Story {
@@ -142,7 +142,7 @@ export default function Stories() {
   const load = useCallback(() => {
     supabase.from("stories")
       .select("id,title,slug,category,created_at,cover_image_url,meta_description,reading_time_minutes,tags")
-      .neq("category", NEWS_CATEGORY).eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(300)
+      .not("category", "in", NOT_STORIES).eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(300)
       .then(({ data }) => { setStories((data ?? []) as unknown as Story[]); setLoading(false); });
   }, []);
   useEffect(load, [load]);

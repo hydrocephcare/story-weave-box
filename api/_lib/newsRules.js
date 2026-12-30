@@ -1,5 +1,5 @@
 // What a report must pass before it may appear. The desk learns from other sites that something happened; the article is our own.
-import { SECTIONS } from "./newsHtml.js";
+import { isSection } from "./newsHtml.js";
 
 export const MIN_WORDS = 850;
 const words = (t) => String(t || "").toLowerCase().replace(/<[^>]+>/g, " ").replace(/(\d)[,\s](?=\d{3}\b)/g, "$1").match(/[\p{L}\p{N}%.]+/gu)?.map((w) => w.replace(/^\.+|\.+$/g, "")).filter(Boolean) || [];
@@ -12,7 +12,7 @@ export function numbersIn(text) {
 const WORDS = "zero one two three four five six seven eight nine ten eleven twelve".split(" ");
 /** How long a report has to be. A short source gives a short report: a writer who has to fill 850 words from 300 makes things up. */
 export function wordsNeeded(sources, section) {
-  if (!sources?.length || section === "training" || section === "health") return MIN_WORDS;
+  if (!sources?.length || section === "training" || section === "health" || section === "question") return MIN_WORDS;
   return Math.max(480, Math.min(MIN_WORDS, Math.round(sources.reduce((n, s) => n + wordCount(s.text || ""), 0) * 0.7) + 300));
 }
 /** Figures in the news part of a report that none of the sources contains. */
@@ -165,6 +165,13 @@ export function swapSentences(report, list, words, drop, sources) {
   return r;
 }
 
+/** The parts that every answer to a question has, beside the teaching part: heading, words, what is said when it is missing, how it is written. */
+export const QUESTION_PARTS = [
+  ["When to see a doctor", 90, 'A section headed "When to see a doctor" is needed.', "a short line, then a list of the danger signs that need a hospital at once, then when an ordinary visit is enough"],
+  ["Common questions", 160, 'A section headed "Common questions" with at least three questions is needed.', "four related questions people also ask, each on one line as **Question?** followed at once by its answer of one to three sentences; a blank line between them"],
+];
+const hasPart = (body, heading) => { const part = String(body).split(/^## /m).find((p) => p.toLowerCase().startsWith(heading.toLowerCase())); return Boolean(part) && (heading !== "Common questions" || (part.match(/^\*\*[^*\n]+\?\*\*[ \t]*\S/gm) || []).length >= 3); };
+
 /** Whole parts that are missing, so that they can be written on their own and added. */
 export function missingParts(report, sources) {
   const out = [], body = String(report.body || ""), students = /^## For medical students/m.test(body) || report.section === "training";
@@ -172,6 +179,7 @@ export function missingParts(report, sources) {
   const heads = (body.match(/^## /gm) || []).length + (students ? 0 : 1);
   const n = Math.max(Math.ceil(short / 200), 5 - heads, 0);
   if (n) out.push({ kind: "more", count: Math.min(n, 4), words: 230 });
+  if (report.section === "question") for (const [heading, words, , how] of QUESTION_PARTS) if (!hasPart(body, heading)) out.push({ kind: "named", heading, words, how });
   if (!students) out.push({ kind: "students", count: 1, words: 320 });
   return out;
 }
@@ -185,9 +193,12 @@ export function problemsWith(report, sources) {
   const out = [];
   const body = String(report.body || "");
   const n = wordCount(body);
-  if (!report.title || report.title.length < 25 || report.title.length > 110) out.push("The title must be 25 to 110 characters long.");
+  const question = report.section === "question";
+  if (question && !/^[A-Z].{8,}\?$/.test(report.title || "")) out.push("The title must be the question.");
+  if (question) for (const [heading, , missing] of QUESTION_PARTS) if (!hasPart(body, heading)) out.push(missing);
+  if (!report.title || report.title.length < (question ? 10 : 25) || report.title.length > 110) out.push("The title must be 25 to 110 characters long.");
   if (!report.summary || report.summary.length < 90 || report.summary.length > 260) out.push("The summary must be 90 to 260 characters long.");
-  if (!SECTIONS[report.section]) out.push("The section is missing.");
+  if (!isSection(report.section)) out.push("The section is missing.");
   const least = wordsNeeded(sources, report.section);
   if (n < least) out.push(`The article has ${n} words; at least ${least} are needed.`);
   if ((body.match(/^## /gm) || []).length < 5) out.push("At least five headed sections are needed.");
@@ -204,7 +215,7 @@ export function problemsWith(report, sources) {
     const thisYear = String(new Date().getFullYear());
     const missing = unsupportedNumbers(report, sources.map((s) => `${s.title || ""}\n${s.text || ""}\n${s.date || ""}`).join("\n")).filter((n) => n !== thisYear);
     if (missing.length) out.push(`These figures are in no source: ${missing.slice(0, 12).join(", ")}. Remove them or use the figure in the source.`);
-    if (report.section !== "training" && report.section !== "health") {
+    if (!["training", "health", "question"].includes(report.section)) {
       const text = sources.map((s) => `${s.name || ""}\n${s.title || ""}\n${s.text || ""}\n${s.date || ""}`).join("\n");
       const names = unsupportedNames(report, text), small = unsupportedSmallFigures(report, text);
       if (names.length) out.push(`No source has these names: ${names.slice(0, 15).join(", ")}. Take out every statement that depends on them.`);

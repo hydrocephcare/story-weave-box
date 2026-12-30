@@ -245,7 +245,8 @@ docs.forEach((d, idx) => {
   for (const m of d.text.matchAll(/!\[([^\]]*)\]\(([^)\s]+)\)/g)) {
     const alt = m[1].replace(/\s+/g, " ").trim();
     if (!alt || /^(page \d+|image|figure|img)\b/i.test(alt) || /logo|icon|avatar/i.test(m[2])) continue;
-    const ctx = `${alt} ${stripMd(d.text.slice(m.index + m[0].length, m.index + m[0].length + 240))}`;
+    // Only its own caption says what a picture shows. The text that follows often names other subjects in passing.
+    const ctx = alt;
     const found = new Set();
     gramsOf(tokens(ctx), (g) => { const t = topicByKey.get(g); if (t) found.add(t.slug); });
     for (const slug of found) { const list = images.get(slug); if (list.length < 8 && !list.some((x) => x.u === m[2])) list.push({ u: m[2], a: alt.slice(0, 140), d: idx }); }

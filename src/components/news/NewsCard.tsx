@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import StoryCoverArt from "@/components/StoryCoverArt";
-import { SECTIONS, labelOf, newsAge, newsPath, type News } from "@/lib/news";
+import { labelOf, newsAge, newsPath, type News } from "@/lib/news";
 
 /** A Commons picture at the size of the card, from our own copy (functions/api/pic.js). Other pictures are used as they are. */
 export const pictureAt = (url: string, width: 330 | 500 | 960) => {
@@ -11,7 +11,7 @@ export const pictureAt = (url: string, width: 330 | 500 | 960) => {
 export function NewsPicture({ item, className = "", eager = false, width = 500 }: { item: News; className?: string; eager?: boolean; width?: 330 | 500 | 960 }) {
   return item.cover_image_url
     ? <img src={pictureAt(item.cover_image_url, width)} onError={(e) => { const full = item.cover_image_url!; if (e.currentTarget.src !== full) e.currentTarget.src = full; }} alt="" decoding="async" loading={eager ? "eager" : "lazy"} className={`bg-muted object-cover ${className}`} />
-    : <StoryCoverArt title={item.title} label={SECTIONS[item.info.section]} className={className} />;
+    : <StoryCoverArt title={item.title} label={labelOf(item)} className={className} />;
 }
 
 export function NewsMeta({ item, className = "" }: { item: News; className?: string }) {

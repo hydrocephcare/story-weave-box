@@ -5,6 +5,7 @@ import { SOURCES } from "./sources.mjs";
 import { pageText, countDay, feedOnPage, isAbout, pickEvents, readFeed } from "./pick.mjs";
 import { findPictures } from "./pictures.mjs";
 import { maintenanceRequest } from "../topics/maintenance-client.mjs";
+import { writeReport } from "./write.mjs";
 import { stage } from "../workflows/outcome.mjs";
 
 const look = process.argv.includes("--look");
@@ -57,36 +58,15 @@ const remember = () => { fs.mkdirSync(".cache", { recursive: true }); fs.writeFi
 
 async function publish(job, used) {
   const { sources } = job;
-  let { report, problems } = job.report ? { report: job.report, problems: [] }
-    : await maintenanceRequest("news-draft", { title: job.title, kind: job.kind, section: job.section, sources });
-  // Missing parts are written on their own; anything else is corrected in the text.
-  const short = (list) => list.some((p) => /words; at least|headed sections|"For medical students"/.test(p));
-  let reworded = 0;
-  const step = () => problems.some((p) => /^Too close/.test(p)) ? maintenanceRequest("news-reword", { report, sources, last: ++reworded > 1 })
-    : short(problems) && report.body ? maintenanceRequest("news-grow", { kind: job.kind, report, sources })
-    : maintenanceRequest("news-draft", { title: job.title, kind: job.kind, section: job.section, sources, ...(report.body ? { report, issues: problems } : {}) });
-  const mend = async () => { for (let round = 0; problems.length && round < 5; round++) ({ report, problems } = await step()); };
-  await mend();
-  if (problems.length) throw new Error(`held: ${problems.join(" ")}`);
-  job.report = report; job.ready = true;
-  let review = await maintenanceRequest("news-check", { report, sources });
-  job.ready = false;
-  if (!review.important && !job.kind && (!relaxed || job.alone)) throw new Error("held: the reviewer judged it not significant enough");
-  if (review.issues.length) {
-    ({ report, problems } = await maintenanceRequest("news-draft", { kind: job.kind, section: job.section, report, issues: review.issues, sources }));
-    await mend();
-    if (problems.length) throw new Error(`held: ${problems.join(" ")}`);
-    review = await maintenanceRequest("news-check", { report, sources });
-    if (review.issues.length) throw new Error(`held: ${review.issues[0]}`);
-  }
+  const report = await writeReport(job, { accept: (review) => { if (!review.important && !job.kind && (!relaxed || job.alone)) throw new Error("held: the reviewer judged it not significant enough"); } });
   const pictures = await findPictures([...job.pictures, ...ALWAYS], used);
   if (!pictures.length) throw new Error("Picture search timeout: a report is never published without a picture.");
   return maintenanceRequest("news-save", { report, sources, event: job.event, topics: job.topics, pictures });
 }
 
 const run = stage(guideRun ? "Study and career guides" : "Health news desk");
-const { reports: known = [] } = look && !process.env.GITHUB_ACTIONS ? {} : await maintenanceRequest("news-known").catch((e) => { if (look) return {}; throw e; });
-const used = new Set(known.flatMap((k) => k.pictures || []));
+const { reports: known = [], pictures: shown = [] } = look && !process.env.GITHUB_ACTIONS ? {} : await maintenanceRequest("news-known").catch((e) => { if (look) return {}; throw e; });
+const used = new Set([...shown, ...known.flatMap((k) => k.pictures || [])]);
 let jobs = [], room = 1, relaxed = false, guidesLeft = 0;
 
 /** The next health explainer whose official pages can be read. They fill quiet hours, so that a day does not depend on how much happened. */

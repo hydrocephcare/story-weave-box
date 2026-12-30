@@ -29,6 +29,7 @@ const COMPANY = [
   { to: "/contact", label: "Contact us" },
   { to: "/download-app", label: "Get the app" },
   { to: "/news", label: "Health news" },
+  { to: "/questions", label: "Common health questions" },
   { to: "/stories", label: "Student stories" },
   { to: "/wrap", label: "OmpathStudy Wrap" },
   { to: "/research", label: "Research Hub" },

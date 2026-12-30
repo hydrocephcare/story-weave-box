@@ -2,7 +2,15 @@
 // (section, key points, sources, event, topics, pictures) is kept in its tags, so no database change is needed.
 
 export const NEWS_CATEGORY = "Health news";
+/** Answers to common questions: laid out like the news, on their own page (/questions) and never in a list of news or stories. */
+export const QUESTIONS_CATEGORY = "Health questions";
+export const QUESTION_GROUPS = { signs: "Signs and symptoms", what: "Causes and meaning", treat: "Treatment and first aid", prevent: "Prevention", body: "Normal values" };
+/** The categories that are not stories written by students. */
+export const DESK_CATEGORIES = [NEWS_CATEGORY, QUESTIONS_CATEGORY];
 export const SECTIONS = { kenya: "Kenya", africa: "Africa", world: "World", health: "Health guides", training: "Medical training" };
+
+/** A section a report may carry. "question" is not shown among the sections of the news. */
+export const isSection = (s) => s === "question" || Object.hasOwn(SECTIONS, s ?? "");
 
 const esc = (v) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const inline = (text) => esc(text)
@@ -53,7 +61,8 @@ export function readReport(file) {
 const pack = (name, ...parts) => `${name}:${parts.map((p) => encodeURIComponent(String(p ?? ""))).join("|")}`;
 export function newsTags(r) {
   return [
-    "news", `section:${SECTIONS[r.section] ? r.section : "world"}`,
+    "news", `section:${isSection(r.section) ? r.section : "world"}`,
+    ...(QUESTION_GROUPS[r.group] ? [`ask:${r.group}`] : []), ...(r.about ? [`about:${r.about}`] : []),
     ...(r.event ? [`event:${r.event}`] : []),
     ...r.key.map((k) => pack("key", k)),
     ...r.sources.map((s) => pack("source", s.name, s.url)),
@@ -70,7 +79,9 @@ export function readNewsTags(tags) {
   const all = (name) => list.filter((t) => t.startsWith(name + ":")).map((t) => t.slice(name.length + 1).split("|").map((x) => { try { return decodeURIComponent(x); } catch { return x; } }));
   const section = all("section")[0]?.[0];
   return {
-    section: SECTIONS[section] ? section : "world",
+    section: isSection(section) ? section : "world",
+    group: all("ask")[0]?.[0] || "",
+    about: all("about")[0]?.[0] || "",
     event: all("event")[0]?.[0] || "",
     updated: all("updated")[0]?.[0] || "",
     key: all("key").map(([k]) => k),
@@ -87,7 +98,7 @@ export const readingMinutes = (html) => Math.max(1, Math.round(String(html).repl
 export function toStoryRow(r) {
   const content = toHtml(r.body);
   return {
-    title: r.title, slug: r.slug, content, category: NEWS_CATEGORY, published: true,
+    title: r.title, slug: r.slug, content, category: r.section === "question" ? QUESTIONS_CATEGORY : NEWS_CATEGORY, published: true,
     meta_title: r.title.length <= 60 ? r.title : null, meta_description: r.summary,
     cover_image_url: r.pictures?.[0]?.url || null, og_image_url: r.pictures?.[0]?.url || null,
     reading_time_minutes: readingMinutes(content), tags: newsTags(r),

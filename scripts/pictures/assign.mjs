@@ -20,6 +20,8 @@ const reserved = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/pic
 for (const f of reserved) take(f);
 for (const r of Object.values(reg)) for (const k of Object.keys(r)) { r[k] = r[k].filter((x) => !reserved.has(x.slice(2))); if (!r[k].length) delete r[k]; }
 for (const r of Object.values(reg)) for (const refs of Object.values(r)) for (const x of refs) take(x.slice(2));
+// the further pictures of topic pages (topic-pictures.mjs)
+const MORE = path.join(OUT, "more"); for (const f of fs.existsSync(MORE) ? fs.readdirSync(MORE) : []) for (const refs of Object.values(JSON.parse(fs.readFileSync(path.join(MORE, f), "utf8")))) for (const x of refs) take(x.slice(2));
 for (const c of Object.values(JSON.parse(fs.readFileSync(path.join(ROOT, "docs/unit-image-credits.json"), "utf8")))) usedSeries.add(series(c.file.replace(/^File:/, "").replace(/ /g, "_")));
 
 const ix = buildIndex(bank);

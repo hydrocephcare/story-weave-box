@@ -4,7 +4,7 @@ import { ArrowRight, BookOpen, BookMarked, Minus, CalendarDays, ClipboardList, C
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { useSiteSearch } from "@/hooks/useSiteSearch";
 import { groupSiteHits, type SiteHit } from "@/lib/siteSearch";
-import { logSearch } from "@/lib/search";
+import { trackEngagement } from "@/lib/analytics";
 import Highlight from "@/components/Highlight";
 import { HitIcon } from "@/components/HitIcon";
 import { OPEN_SEARCH_EVENT } from "@/lib/searchEvents";
@@ -111,7 +111,8 @@ export default function SearchPalette() {
     const term = q.trim();
     if (term) {
       try { localStorage.setItem(RECENT_KEY, JSON.stringify([term, ...readRecent().filter((r) => r !== term)].slice(0, 6))); } catch { /* storage blocked */ }
-      void logSearch(term, hits.length, { type: hit.kind, id: hit.key });
+      // a short phrase of plain words only: nothing that could be a name with a number, an address or a sentence about oneself
+      if (/^[\p{L}][\p{L}' -]{2,49}$/u.test(term) && term.split(/\s+/).length <= 5) void trackEngagement("search", { query: term, results_count: hits.length });
     }
     setOpen(false); setQ("");
     navigate(hit.href);

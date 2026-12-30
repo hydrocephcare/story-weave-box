@@ -12,7 +12,7 @@ export async function wrapFigures(db, year) {
     db`SELECT substring(category from '^Year [1-6]') y, count(*)::int sets, sum(CASE WHEN jsonb_typeof(questions)='array' THEN jsonb_array_length(questions) ELSE 0 END)::int q FROM public.mcq_sets WHERE published AND deleted_at IS NULL AND created_at < ${to} GROUP BY 1 ORDER BY 1`,
     db`SELECT extract(month from created_at AT TIME ZONE 'Africa/Nairobi')::int m, sum(CASE WHEN jsonb_typeof(questions)='array' THEN jsonb_array_length(questions) ELSE 0 END)::int q FROM public.mcq_sets WHERE published AND deleted_at IS NULL AND created_at >= ${from} AND created_at < ${to} GROUP BY 1 ORDER BY 2 DESC LIMIT 1`,
     db`SELECT (SELECT count(*)::int FROM public.flashcard_sets WHERE published AND deleted_at IS NULL) decks, (SELECT count(*)::int FROM public.essays WHERE published AND deleted_at IS NULL) essays, (SELECT count(*)::int FROM public.stories WHERE published AND deleted_at IS NULL AND category = 'Health news' AND created_at >= ${from} AND created_at < ${to}) news`,
-    db`SELECT created_at FROM public.stories WHERE published AND deleted_at IS NULL AND category <> 'Health news' AND created_at >= ${from} AND created_at < ${to} ORDER BY created_at LIMIT 1`,
+    db`SELECT created_at FROM public.stories WHERE published AND deleted_at IS NULL AND category NOT IN ('Health news', 'Health questions') AND created_at >= ${from} AND created_at < ${to} ORDER BY created_at LIMIT 1`,
   ]);
   if (!first[0]) return { year, notes: 0 };
   const busiest = [...notes].sort((a, b) => b.n - a.n)[0], n = (x) => x.toLocaleString("en-GB");
