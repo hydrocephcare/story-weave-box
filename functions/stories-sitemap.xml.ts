@@ -18,7 +18,7 @@ export const onRequestGet = async ({ env }: Context): Promise<Response> => {
   try {
     const rows = await neon(env.DATABASE_URL)`SELECT id,title,slug,category,created_at,cover_image_url
       FROM public.stories
-      WHERE published = true AND deleted_at IS NULL AND password_protected = false
+      WHERE category <> 'Health questions' AND published = true AND deleted_at IS NULL AND password_protected = false
         AND (scheduled_at IS NULL OR scheduled_at <= now())
       ORDER BY created_at DESC LIMIT 10000`;
 

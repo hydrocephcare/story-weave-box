@@ -12,7 +12,7 @@ const ROOTS = ["/", "/blog", "/practice", "/papers", "/me"];
 const NAMES: Record<string, string> = { "/blog": "Notes", "/practice": "Practice", "/papers": "Past papers", "/me": "Me" };
 const PARENT = { home: "/", notes: "/blog", practice: "/practice", papers: "/papers", me: "/me", "": "/" } as const;
 const SECTION: [RegExp, string][] = [
-  [/^\/mcqs/, "MCQs"], [/^\/flashcards/, "Flashcards"], [/^\/topics?/, "Topics"], [/^\/news/, "Health news"], [/^\/stories/, "Stories"], [/^\/exams/, "Timed exams"],
+  [/^\/mcqs/, "MCQs"], [/^\/flashcards/, "Flashcards"], [/^\/topics?/, "Topics"], [/^\/news/, "Health news"], [/^\/questions/, "Health questions"], [/^\/stories/, "Stories"], [/^\/exams/, "Timed exams"],
   [/^\/clinical/, "Clinical"], [/^\/pharmacology/, "Pharmacology"], [/^\/contribute$/, "Upload a paper"], [/^\/my-uploads/, "My uploads"], [/^\/contributed/, "Past paper"], [/^\/login/, "Sign in"],
   [/^\/daily/, "Daily"], [/^\/(friend-zone|zone|games)/, "Friend Zone"], [/^\/account/, "Account"], [/^\/admin/, "Admin"], [/^\/wrap/, "Wrap"], [/^\/year/, "Your year"],
 ];

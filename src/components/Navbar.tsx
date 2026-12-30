@@ -1,7 +1,7 @@
 import { openReadingTools } from "@/components/AccessibilityTools";
 import { useTrack, type Track } from "@/lib/courseTrack";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Accessibility, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, Newspaper, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload } from "lucide-react";
+import { Accessibility, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, Newspaper, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload, CircleHelp } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import ThemeToggle from "./ThemeToggle";
@@ -81,6 +81,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
   ];
   const more: Leaf[] = [
     { to: "/news", label: "Health news", icon: Newspaper, children: [{ to: "/news", label: "Latest" }, { to: "/news?section=kenya", label: "Kenya" }, { to: "/news?section=training", label: "Medical training" }] },
+    { to: "/questions", label: "Health questions", icon: CircleHelp, children: [{ to: "/questions", label: "All questions" }, { to: "/questions?about=signs", label: "Symptoms" }, { to: "/questions?about=treat", label: "Treatment" }] },
     { to: "/stories", label: "Student stories", icon: PenLine },
     { to: "/research", label: "Research Hub", icon: FlaskConical },
     { to: "/contests", label: "Mega Contest", icon: Trophy },
@@ -95,7 +96,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
 }
 
 const PRIMARY = [
-  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" }, { to: "/news", label: "News" },
+  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" }, { to: "/news", label: "News" }, { to: "/questions", label: "Questions" },
 ];
 
 /** One flat panel instead of four dropdowns with fly-out submenus: every destination is visible at once. */

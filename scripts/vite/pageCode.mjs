@@ -6,6 +6,8 @@ export const PAGE_CODE = [
   ["^/topics$", ["src/pages/TopicsIndex.tsx"]],
   ["^/news$", ["src/pages/News.tsx"]],
   ["^/news/[^/]+$", ["src/pages/NewsRead.tsx"]],
+  ["^/questions$", ["src/pages/Questions.tsx"]],
+  ["^/questions/[^/]+$", ["src/pages/NewsRead.tsx"]],
   ["^/blog$", ["src/pages/Blog.tsx"]],
   ["^/blog/[^/]+$", ["src/pages/BlogPost.tsx"]],
   ["^/stories$", ["src/pages/Stories.tsx"]],

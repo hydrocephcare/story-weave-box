@@ -21,6 +21,7 @@ const WORKFLOW_REFS = new Set([
   "hydrocephcare/story-weave-box/.github/workflows/topics-daily.yml@refs/heads/main",
   "hydrocephcare/story-weave-box/.github/workflows/zone-daily.yml@refs/heads/main",
   "hydrocephcare/story-weave-box/.github/workflows/news-desk.yml@refs/heads/main",
+  "hydrocephcare/story-weave-box/.github/workflows/questions-desk.yml@refs/heads/main",
 ]);
 const jwks = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
 const databaseUrl = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
@@ -212,6 +213,14 @@ export default async function handler(req, res) {
       if (result) return res.status(result.status).json(result.data);
     }
 
+    if (task === "demand") {
+      // Totals only: which topic pages were opened and what was searched for. Neither says who.
+      const [views, searches] = await Promise.all([
+        getDb()`SELECT substr(path, 8) AS slug, sum(views)::int AS n FROM public.site_page_daily WHERE path LIKE '/topic/%' AND day > current_date - 60 GROUP BY 1 ORDER BY 2 DESC LIMIT 2000`,
+        getDb()`SELECT query, sum(searches)::int AS n, sum(zero_results)::int AS nothing FROM public.site_search_daily WHERE day > current_date - 60 GROUP BY 1 ORDER BY 2 DESC LIMIT 1000`,
+      ]);
+      return res.status(200).json({ success: true, views, searches });
+    }
     if (task === "year-coverage") {
       // Canonical unit ownership is authoritative; legacy category labels are a fallback.
       const rows = await getDb()`SELECT ay.year_number,

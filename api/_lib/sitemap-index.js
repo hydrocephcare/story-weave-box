@@ -8,7 +8,7 @@ export default async function handler(req, res) {
       "Disallow: /contests/*/register","Disallow: /contests/*/lobby","Disallow: /contests/*/round/","Disallow: /contests/*/progress","Disallow: /contests/*/certificate/",
       "Disallow: /*?file=","Disallow: /*&file=","Disallow: /*?write=","Disallow: /*?tab=","Disallow: /*?trim=","Disallow: /login","Disallow: /search","Disallow: /auth/",
       "Sitemap: https://www.ompathstudy.com/sitemap.xml","Sitemap: https://www.ompathstudy.com/topics-sitemap.xml","Sitemap: https://www.ompathstudy.com/library-sitemap.xml",
-      "Sitemap: https://www.ompathstudy.com/stories-sitemap.xml","Sitemap: https://www.ompathstudy.com/news-sitemap.xml",
+      "Sitemap: https://www.ompathstudy.com/stories-sitemap.xml","Sitemap: https://www.ompathstudy.com/news-sitemap.xml","Sitemap: https://www.ompathstudy.com/questions-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/image-sitemap.xml","Sitemap: https://www.ompathstudy.com/dental-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/it-sitemap.xml","Sitemap: https://www.ompathstudy.com/business-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/hospitality-sitemap.xml","Sitemap: https://www.ompathstudy.com/social-sitemap.xml",
@@ -37,6 +37,9 @@ ${sections.map((file) => `  <sitemap>\n    <loc>https://www.ompathstudy.com/site
   </sitemap>
   <sitemap>
     <loc>https://www.ompathstudy.com/news-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.ompathstudy.com/questions-sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://www.ompathstudy.com/library-sitemap.xml</loc>

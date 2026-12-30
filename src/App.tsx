@@ -18,6 +18,7 @@ const StoryRead = lazy(() => import("./pages/StoryRead"));
 const ShareYourStory = lazy(() => import("./pages/ShareYourStory"));
 const WrapPage = lazy(() => import("./pages/WrapPage"));
 const News = lazy(() => import("./pages/News"));
+const Questions = lazy(() => import("./pages/Questions"));
 const NewsRead = lazy(() => import("./pages/NewsRead"));
 import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
@@ -422,6 +423,8 @@ const AnimatedRoutes = () => {
             <Route path="/wrap/:year" element={<WrapPage />} />
             <Route path="/news" element={<News />} />
             <Route path="/news/:slug" element={<NewsRead />} />
+            <Route path="/questions" element={<Questions />} />
+            <Route path="/questions/:slug" element={<NewsRead questions />} />
             <Route path="/stories" element={<Stories />} />
             <Route path="/stories/:id" element={<StoryRead />} />
             <Route path="/share-your-story" element={<ShareYourStory />} />

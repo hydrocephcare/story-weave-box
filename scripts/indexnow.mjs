@@ -6,7 +6,7 @@ const all = process.argv.includes("--all");
 const since = Date.now() - 2 * 86_400_000;
 const get = async (u) => { const r = await fetch(u, { headers: { "user-agent": "OmpathIndexNow/1.0" } }); if (!r.ok) throw new Error(u + " " + r.status); return r.text(); };
 // "--news" sends only the newest health reports, straight after they are published
-const index = process.argv.includes("--news") ? `<loc>https://${HOST}/stories-sitemap.xml</loc>` : await get(`https://${HOST}/sitemap.xml`);
+const index = process.argv.includes("--news") ? `<loc>https://${HOST}/stories-sitemap.xml</loc><loc>https://${HOST}/questions-sitemap.xml</loc>` : await get(`https://${HOST}/sitemap.xml`);
 const maps = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const urls = new Set();
 for (const m of maps) {

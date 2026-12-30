@@ -1,0 +1,48 @@
+name: Common health questions
+on:
+  schedule:
+    # Up to three answers a run and ten a day. The first runs come after the free AI allowance refills (08:00 UTC).
+    - cron: "40 8 * * *"
+    - cron: "40 11 * * *"
+    - cron: "40 15 * * *"
+    - cron: "40 20 * * *"
+  workflow_dispatch:
+    inputs:
+      what:
+        description: What to do
+        type: choice
+        options: [answer, look]
+        default: answer
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: questions-desk
+  cancel-in-progress: false
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Answers that wait for the medical reader
+        uses: actions/cache@v4
+        with:
+          path: .cache/questions-desk.json
+          key: questions-desk-${{ github.run_id }}
+          restore-keys: questions-desk-
+      - name: Choose, write and check
+        env:
+          WHAT: ${{ inputs.what || 'answer' }}
+        run: |
+          if [ "$WHAT" = look ]; then node scripts/questions/desk.mjs --look; else node scripts/questions/desk.mjs; fi
+      - name: Tell search engines about new answers
+        if: success() && inputs.what != 'look'
+        run: node scripts/indexnow.mjs --news
+      - name: Tell Google about new pages
+        if: success() && inputs.what != 'look'
+        continue-on-error: true
+        run: node scripts/google-notify.mjs

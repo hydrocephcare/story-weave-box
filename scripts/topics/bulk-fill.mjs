@@ -9,6 +9,7 @@ import { generateReviewedTopicPage } from "../../supabase/functions/_shared/topi
 import { maintenanceRequest } from "./maintenance-client.mjs";
 import { stage } from "../workflows/outcome.mjs";
 import { REPORT_TOPICS } from "../../src/lib/reportTopics.js";
+import { wantedTopics } from "./wanted.mjs";
 
 const DIR = "src/data/topicAi";
 const COUNT = Number(process.argv.find((a) => /^\d+$/.test(a)) || 150);
@@ -21,9 +22,14 @@ if (!inGitHubActions && (!env.GEMINI_API_KEYS || !env.GROQ_API_KEYS)) throw new 
 fs.mkdirSync(DIR, { recursive: true });
 
 const index = JSON.parse(fs.readFileSync("public/topics/index.json", "utf8"));
-// Order of work: the subjects most people look for, then short pages readers can already open, then new pages; the most used first in each group.
+// Order of work: what readers searched for, the subjects the public reads about, then short pages readers can already open, then new pages. In each group the most looked up come first.
+let asked = {};
+if (inGitHubActions) try { asked = await maintenanceRequest("demand"); } catch (e) { console.log("What readers looked up is not available now:", String(e?.message || e).slice(0, 120)); }
+const world = fs.existsSync("src/data/topicDemand.json") ? JSON.parse(fs.readFileSync("src/data/topicDemand.json", "utf8")).views : {};
+const { score, missing } = wantedTopics(index, asked, world);
+const want = (t) => score.get(t.s) ?? 0;
 const live = new Set();
-const group = (t) => (REPORT_TOPICS.has(t.s) ? 0 : live.has(t.s) ? 1 : 2);
+const group = (t) => (want(t) >= 15 ? -1 : REPORT_TOPICS.has(t.s) ? 0 : live.has(t.s) ? 1 : 2);
 const todo = index.filter((t) => {
   const file = path.join(DIR, `${t.s}.json`);
   const staticFile = path.join("public/topics", `${t.s}.json`);
@@ -32,11 +38,17 @@ const todo = index.filter((t) => {
   if (localPage?.medical === false || staticPage?.ai?.medical === false) return false;
   if ((localPage ?? staticPage?.ai)?.sections?.length) live.add(t.s);
   return !isComprehensiveTopicPage(localPage) && !isComprehensiveTopicPage(staticPage?.ai);
-}).sort((a, b) => group(a) - group(b) || (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).filter((t, i) => i < COUNT * 4);
+}).sort((a, b) => group(a) - group(b) || want(b) - want(a) || (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).filter((t, i) => i < COUNT * 4);
 // A topic that failed must not block the queue for good: each run starts at another place among the most wanted topics.
 const turn = Number(process.env.GITHUB_RUN_NUMBER || 0) % 4;
+const searched = todo.splice(0, todo.filter((t) => want(t) >= 15).length); // these are always first
 todo.push(...todo.splice(0, turn * COUNT));
+todo.unshift(...searched);
 todo.length = Math.min(todo.length, COUNT);
+// searches that found nothing get a page of their own, a few in each run, before everything else
+const fresh = missing.filter((m) => !fs.existsSync(path.join("public/topics", `${m.slug}.json`)) && !fs.existsSync(path.join(DIR, `${m.slug}.json`))).slice(0, 5);
+todo.unshift(...fresh.map((m) => ({ s: m.slug, n: m.name, asked: true })));
+if (fresh.length) console.log("Searched for and not on the site yet:", fresh.map((m) => m.name).join(", "));
 console.log(`${todo.length} new or thin/unverified topics to write, ${PAR} at a time`);
 const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(t.snip ?? []).map((s) => s.t), p.summary, ...(p.sections ?? []).flatMap((s) => [s.h, ...(s.b ?? [])]), ...(p.exam ?? [])].filter(Boolean).join("\n").slice(0, 5000);
 
@@ -50,7 +62,7 @@ async function worker() {
   while (next < todo.length) {
     const it = todo[next++];
     try {
-      const t = JSON.parse(fs.readFileSync(path.join("public/topics", `${it.s}.json`), "utf8"));
+      const t = it.asked ? { n: it.n, c: "Medicine" } : JSON.parse(fs.readFileSync(path.join("public/topics", `${it.s}.json`), "utf8"));
       const existing = fs.existsSync(path.join(DIR, `${it.s}.json`)) ? JSON.parse(fs.readFileSync(path.join(DIR, `${it.s}.json`), "utf8")) : {};
       let page = null;
       let lastError = "AI provider returned no page";

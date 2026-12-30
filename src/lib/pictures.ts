@@ -57,6 +57,11 @@ export async function pictureCredit(kind: PictureKind, id: string): Promise<Pict
 /** Credits are split into 16 small files so a page downloads only a little. */
 export const shard = (key: string) => { let h = 0; for (const c of key) h = (h * 31 + c.charCodeAt(0)) >>> 0; return (h % 16).toString(16); };
 
+/** The register holds the cover of a topic. Its other pictures are in 16 small files, so that lists of topics do not download them. */
+async function moreTopicPictures(slug: string): Promise<string[]> {
+  try { const r = await fetch(`/pictures/more/topic-${shard(slug)}.json`); return r.ok ? ((await r.json()) as Register)[slug] ?? [] : []; } catch { return []; }
+}
+
 export type OwnPicture = Picture & PictureCredit;
 /** Every picture one item owns, with its caption, author and licence: the first is the cover, the others illustrate the text. */
 export function useOwnPictures(kind: PictureKind, id: string | null | undefined): OwnPicture[] {
@@ -65,7 +70,7 @@ export function useOwnPictures(kind: PictureKind, id: string | null | undefined)
     let on = true;
     setPics([]);
     if (id) void load(kind).then(async (reg) => {
-      const refs = reg[pictureKey(kind, id)] ?? [];
+      const refs = [...(reg[pictureKey(kind, id)] ?? []), ...(kind === "topic" ? await moreTopicPictures(id) : [])];
       if (!refs.length) return;
       const credits = await pictureCredit(kind, id);
       if (on) setPics(refs.flatMap((r, i) => { const p = readPicture(r); return p ? [{ ...p, credit: credits[i]?.credit ?? "", licence: credits[i]?.licence ?? "", caption: credits[i]?.caption ?? "" }] : []; }));

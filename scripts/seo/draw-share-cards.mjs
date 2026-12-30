@@ -42,8 +42,11 @@ for (const [, subject] of SUBJECT_PICS) for (const [key, kind] of Object.entries
   const title = { notes: `${label(subject)} notes`, mcqs: `${label(subject)} MCQs`, flashcards: `${label(subject)} flashcards`, topics: label(subject), essays: `${label(subject)} written questions` }[key];
   jobs.push([`${key}-${subject}`, { kind, title, image: uri(`/unit-img/${subject}.jpg`), fit: "cover" }]);
 }
+// "--only=health-questions" draws only the cards with those words in their name and leaves the others as they are
+const only = process.argv.find((x) => x.startsWith("--only="))?.slice(7);
+if (only) jobs.splice(0, jobs.length, ...jobs.filter(([name]) => name.includes(only)));
 const keep = new Set(jobs.map(([name]) => `${name}.jpg`));
-for (const file of fs.readdirSync(OUT)) if (!keep.has(file)) fs.unlinkSync(`${OUT}/${file}`);
+if (!only) for (const file of fs.readdirSync(OUT)) if (!keep.has(file)) fs.unlinkSync(`${OUT}/${file}`);
 let next = 0;
 await Promise.all([0].map(async () => { while (next < jobs.length) await draw(...jobs[next++]); }));
 execFileSync("python", ["-c", "import sys,glob,os\nfrom PIL import Image\nfor f in glob.glob(sys.argv[1]+'/*.png'): Image.open(f).convert('RGB').save(os.path.join(sys.argv[2],os.path.basename(f)[:-4]+'.jpg'),quality=82,optimize=True,progressive=True)", RAW, OUT], { stdio: "inherit" });

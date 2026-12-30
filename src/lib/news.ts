@@ -1,15 +1,17 @@
 // Health reports and guides on the stories site. They share the stories table; see api/_lib/newsHtml.js for how they are written down.
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
-import { NEWS_CATEGORY, SECTIONS, readNewsTags } from "../../api/_lib/newsHtml.js";
+import { DESK_CATEGORIES, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS, readNewsTags } from "../../api/_lib/newsHtml.js";
 
-export { NEWS_CATEGORY, SECTIONS };
+export { DESK_CATEGORIES, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS };
+/** For a list of student stories: leaves out everything the health desk writes. */
+export const NOT_STORIES = `(${DESK_CATEGORIES.map((c) => `"${c}"`).join(",")})`;
 export type SectionKey = "kenya" | "africa" | "world" | "health" | "training";
 export type NewsRow = { id: string; title: string; slug: string; content?: string; category: string; created_at: string; cover_image_url: string | null; meta_title?: string | null; meta_description: string | null; reading_time_minutes: number | null; tags: string[] | null };
-export type NewsInfo = { section: SectionKey; event: string; updated: string; key: string[]; sources: { name: string; url: string }[]; pictures: { url: string; caption: string; credit: string; page: string }[]; topics: string[]; auto: boolean };
+export type NewsInfo = { section: SectionKey | "question"; group: string; about: string; event: string; updated: string; key: string[]; sources: { name: string; url: string }[]; pictures: { url: string; caption: string; credit: string; page: string }[]; topics: string[]; auto: boolean };
 export type News = NewsRow & { info: NewsInfo };
 
-export const newsPath = (n: { slug: string }) => `/news/${n.slug}`;
+export const newsPath = (n: { slug: string; category?: string | null }) => `/${n.category === QUESTIONS_CATEGORY ? "questions" : "news"}/${n.slug}`;
 export const isNews = (row: { category?: string | null }) => row.category === NEWS_CATEGORY;
 export const newsDate = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
@@ -26,10 +28,10 @@ const LIST = "id,title,slug,category,created_at,cover_image_url,meta_description
 // Local preview only: the first articles are shown before they are put on the live site. This branch is not part of the built site.
 const preview = async (): Promise<NewsRow[]> => (import.meta.env.DEV ? ((await import("@/data/newsLaunch.json")).default as unknown as NewsRow[]) : []);
 
-export async function loadNews(limit = 200): Promise<News[]> {
+export async function loadNews(limit = 200, category = NEWS_CATEGORY): Promise<News[]> {
   const [live, local] = await Promise.all([
-    supabase.from("stories").select(LIST).eq("category", NEWS_CATEGORY).eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(limit).then(({ data }) => (data ?? []) as unknown as NewsRow[], () => [] as NewsRow[]),
-    preview(),
+    supabase.from("stories").select(LIST).eq("category", category).eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(limit).then(({ data }) => (data ?? []) as unknown as NewsRow[], () => [] as NewsRow[]),
+    category === NEWS_CATEGORY ? preview() : [],
   ]);
   const have = new Set(live.map((r) => r.slug));
   return read([...live, ...local.filter((r) => !have.has(r.slug))]).sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at)).slice(0, limit);
@@ -39,7 +41,7 @@ const PLACES = "Kenya|Uganda|Tanzania|Rwanda|Burundi|South Sudan|Sudan|Ethiopia|
 /** The country a report is about, when its title names one. South Sudan comes before Sudan. */
 export const placeOf = (n: Pick<News, "title" | "info">) => (n.info.section === "kenya" ? "Kenya" : ["africa", "world"].includes(n.info.section) ? PLACES.find((p) => p !== "Kenya" && new RegExp(`\\b${p}\\b`).test(n.title)) ?? "" : "");
 /** The word shown on a report: its country, or else its section. */
-export const labelOf = (n: Pick<News, "title" | "info">) => placeOf(n) || (n.info.section === "training" ? "Careers" : SECTIONS[n.info.section]);
+export const labelOf = (n: Pick<News, "title" | "info">) => placeOf(n) || (n.info.section === "question" ? (QUESTION_GROUPS as Record<string, string>)[n.info.group] ?? "Health questions" : n.info.section === "training" ? "Careers" : SECTIONS[n.info.section]);
 
 const newestFirst = (rows: News[]) => [...new Map(rows.map((r) => [r.id, r])).values()].sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at));
 export const PAGE = 18;
@@ -81,8 +83,8 @@ export async function loadReport(slug: string): Promise<News | null> {
   return read(data ? [data as unknown as NewsRow] : (await preview()).filter((r) => r.slug === slug))[0] ?? null;
 }
 
-export function useNews(limit?: number) {
+export function useNews(limit?: number, category = NEWS_CATEGORY) {
   const [news, setNews] = useState<News[] | null>(null);
-  useEffect(() => { let on = true; void loadNews(limit).then((n) => { if (on) setNews(n); }); return () => { on = false; }; }, [limit]);
+  useEffect(() => { let on = true; void loadNews(limit, category).then((n) => { if (on) setNews(n); }); return () => { on = false; }; }, [limit, category]);
   return news;
 }

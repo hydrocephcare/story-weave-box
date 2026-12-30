@@ -1,5 +1,6 @@
 import { wrapPage } from "./_lib/wrapPage.js";
-import { NEWS_CATEGORY, newsListPage, newsPage } from "./_lib/newsPages.js";
+import { NEWS_CATEGORY, QUESTIONS_CATEGORY, newsListPage, newsPage, questionsListPage } from "./_lib/newsPages.js";
+import { readNewsTags } from "../api/_lib/newsHtml.js";
 import mainOgMeta from "../api/og-meta.ts";
 import { neon } from "@neondatabase/serverless";
 import ensureUser from "../api/_lib/ensureUser.js";
@@ -34,7 +35,7 @@ async function rows(env: StoriesEnv, sqlText: string, params: unknown[] = []): P
   }
 }
 function documentHtml(title:string,description:string,canonical:string,body:string,image?:string,schema?:unknown) {
-  const picture = image || ORIGIN+"/api/note-card?"+new URLSearchParams({ title: title.split(" | ")[0].slice(0,110), kind: canonical.includes("/news") ? "Health news" : "Stories" });
+  const picture = image || ORIGIN+"/api/note-card?"+new URLSearchParams({ title: title.split(" | ")[0].slice(0,110), kind: canonical.includes("/questions") ? "Health questions" : canonical.includes("/news") ? "Health news" : "Stories" });
   const imageTag = '<meta property="og:image" content="'+escapeHtml(picture)+'"><meta name="twitter:image" content="'+escapeHtml(picture)+'">';
   const schemaJson = schema ? (JSON.stringify(schema) || "{}").replace(/</g,"\\u003c") : "";
   const schemaTag = schema ? '<script type="application/ld+json">'+schemaJson+'</script>' : "";
@@ -62,7 +63,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   if (host === OLD_STORIES_HOST && (request.method === "GET" || request.method === "HEAD") && !path.startsWith("/api/")) {
     return new Response(null, { status: 301, headers: { location: ORIGIN + (path === "/" ? "/stories" : path) + url.search, "cache-control": "public, max-age=86400" } });
   }
-  const storyPath = path === "/wrap" || path.startsWith("/wrap/") || path === "/news" || path.startsWith("/news/") || path === "/stories" || path.startsWith("/stories/") || path === "/finalists" || path === "/share-your-story" || path.startsWith("/share-your-story/");
+  const storyPath = path === "/wrap" || path.startsWith("/wrap/") || path === "/news" || path.startsWith("/news/") || path === "/questions" || path.startsWith("/questions/") || path === "/stories" || path.startsWith("/stories/") || path === "/finalists" || path === "/share-your-story" || path.startsWith("/share-your-story/");
 
   // Google sign-in started in the Android app comes back here in the phone's browser. Only the app can finish it, so nothing of the site is loaded:
   // it would try the one-time key itself and use it up.
@@ -147,16 +148,20 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
     if (!page) return new Response(documentHtml("Page not found | OmpathStudy", "There is no Wrap for this year.", ORIGIN + path, "<h1>Page not found</h1><p><a href='/wrap'>The newest Wrap</a></p>"), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex" } });
     return new Response(documentHtml(page.title, page.description, page.canonical, page.body, page.image, page.schema), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } });
   }
-  if (path === "/news" || path.startsWith("/news/")) {
-    const list = await rows(context.env, `SELECT id,title,slug,category,created_at,meta_description,cover_image_url,tags FROM public.stories WHERE category = $1 AND published = true AND deleted_at IS NULL ORDER BY created_at DESC LIMIT 200`, [NEWS_CATEGORY]);
+  if (path === "/news" || path.startsWith("/news/") || path === "/questions" || path.startsWith("/questions/")) {
+    const asked = path.startsWith("/questions"), home = asked ? "/questions" : "/news", category = asked ? QUESTIONS_CATEGORY : NEWS_CATEGORY;
+    const list = await rows(context.env, `SELECT id,title,slug,category,created_at,meta_description,cover_image_url,tags FROM public.stories WHERE category = $1 AND published = true AND deleted_at IS NULL ORDER BY created_at DESC LIMIT ${asked ? 2000 : 200}`, [category]);
     if (list === null) return context.next();
     const send = (page: any, status = 200) => new Response(documentHtml(page.title, page.description, page.canonical, page.body, page.image, page.schema), { status, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=60, s-maxage=300", "x-content-type-options": "nosniff" } });
-    if (path.startsWith("/news/")) {
-      const slug = decodeURIComponent(path.slice("/news/".length));
-      const report = (await rows(context.env, `SELECT id,title,slug,content,category,created_at,cover_image_url,meta_title,meta_description,tags FROM public.stories WHERE slug = $1 AND category = $2 AND published = true AND deleted_at IS NULL LIMIT 1`, [slug, NEWS_CATEGORY]))?.[0];
-      if (!report) return new Response(documentHtml("Article not found | OmpathStudy", "This article could not be found.", ORIGIN + path, "<h1>Article not found</h1><p><a href='/news'>All health news</a></p>"), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex" } });
-      return send(newsPage(report, list.filter((r) => r.slug !== report.slug).slice(0, 6)));
+    if (path.startsWith(home + "/")) {
+      const slug = decodeURIComponent(path.slice(home.length + 1));
+      const report = (await rows(context.env, `SELECT id,title,slug,content,category,created_at,cover_image_url,meta_title,meta_description,tags FROM public.stories WHERE slug = $1 AND category = $2 AND published = true AND deleted_at IS NULL LIMIT 1`, [slug, category]))?.[0];
+      if (!report) return new Response(documentHtml("Article not found | OmpathStudy", "This article could not be found.", ORIGIN + path, "<h1>Article not found</h1><p><a href='" + home + "'>" + (asked ? "All health questions" : "All health news") + "</a></p>"), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex" } });
+      const others = list.filter((r) => r.slug !== report.slug), subject = asked ? readNewsTags(report.tags)?.about : "";
+      // answers about the same illness come first
+      return send(newsPage(report, [...others.filter((r) => subject && readNewsTags(r.tags)?.about === subject), ...others].filter((r, i, a) => a.indexOf(r) === i).slice(0, asked ? 10 : 6)));
     }
+    if (asked) return send(questionsListPage(list, url.searchParams.get("about") || ""));
     const page = newsListPage(list, url.searchParams.get("section") || "");
     page.body += "</main>";
     return send(page);
@@ -175,6 +180,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
     }
     const story = found[0];
     if (!story) return new Response(documentHtml("Story not found | OmpathStudy","This story could not be found.",ORIGIN+path,"<h1>Story not found</h1><p>The story may have been removed or is no longer published.</p>"),{status:404,headers:{"content-type":"text/html; charset=utf-8","x-robots-tag":"noindex"}});
+    if (story.category === QUESTIONS_CATEGORY && story.slug) return new Response(null, { status: 301, headers: { location: ORIGIN + "/questions/" + story.slug } });
     if (story.category === NEWS_CATEGORY && story.slug) return new Response(null, { status: 301, headers: { location: ORIGIN + "/news/" + story.slug } });
     const text = plainText(story.content || "");
     const description = String(story.meta_description || text.slice(0,160) || "Read an original story on Stories.").slice(0,160);
@@ -191,7 +197,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
     return new Response(documentHtml(title,description,ORIGIN+path,body),{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=60"}});
   }
   const recent = await rows(context.env, `SELECT id,title,slug,category,created_at,meta_description,cover_image_url,content FROM public.stories
-    WHERE category <> 'Health news' AND published = true AND deleted_at IS NULL AND password_protected = false
+    WHERE category NOT IN ('Health news', 'Health questions') AND published = true AND deleted_at IS NULL AND password_protected = false
       AND (scheduled_at IS NULL OR scheduled_at <= now())
     ORDER BY created_at DESC LIMIT 20`);
   if (recent === null) return context.next();

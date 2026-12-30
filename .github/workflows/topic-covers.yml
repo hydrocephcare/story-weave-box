@@ -1,38 +1,41 @@
-name: Topic cover pictures
-
-# Every night, from what is left of the free picture allowance in its last hour (23:00 to 00:00 UTC, 2 to 3 am in Kenya).
-# Timed runs start late on busy days, so there are three chances; the script waits for the hour or leaves.
+name: Topic pictures
 on:
   schedule:
-    - cron: "35 21 * * *"
-    - cron: "20 22 * * *"
-    - cron: "0 23 * * *"
+    # Real, openly licensed pictures for the topic pages, the most looked-up topics first. Needs no AI allowance, so any hour will do.
+    - cron: "30 1 * * *"
+    - cron: "30 12 * * *"
   workflow_dispatch:
     inputs:
       count:
-        description: How many to make now
-        default: "5"
+        description: "How many topics to look for"
+        required: false
+        default: "1200"
 
 permissions:
   contents: write
   statuses: write
-  id-token: write
 
 concurrency:
   group: topic-covers
   cancel-in-progress: false
 
 jobs:
-  covers:
+  pictures:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --no-save --no-package-lock --ignore-scripts=false --prefix /tmp/sharp sharp@0.33.5 && mkdir -p node_modules && cp -r /tmp/sharp/node_modules/. node_modules/
-      - run: node scripts/pictures/covers.mjs --count=${{ inputs.count || '20' }} ${{ github.event_name == 'workflow_dispatch' && '--now' || '' }}
-      - env:
+      - name: Refresh what people look up (once a month)
+        continue-on-error: true
+        run: node scripts/topics/demand.mjs
+      - name: Find pictures
+        run: node scripts/pictures/topic-pictures.mjs --count=${{ inputs.count || '500' }} --minutes=110
+      - name: Save them
+        env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/git/commit-generated.mjs "New topic cover pictures" public/pictures scripts/pictures/covers-refused.json
+        run: node scripts/git/commit-generated.mjs "New pictures for topic pages" public/pictures scripts/pictures/topic-tried.json src/data/topicDemand.json

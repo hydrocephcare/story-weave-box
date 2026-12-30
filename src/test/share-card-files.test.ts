@@ -30,7 +30,7 @@ describe("share pictures are finished files", () => {
     for (const [, subject] of SUBJECT_PICS) for (const kind of Object.keys(SUBJECT_KINDS)) expect(fs.existsSync(`public/share/card/${kind}-${subject}.jpg`), `${kind}-${subject}`).toBe(true);
   });
   it("answers every kind of page with a picture", async () => {
-    for (const kind of ["Anki", "MCQs", "Flashcards", "Exam", "Exams", "Past papers", "Full Examination Paper", "Upload", "Written questions", "Clinical", "Pharmacology", "Books", "Games", "Research", "App", "Health news", "Stories", "Student story", "Timetable", "Course outline", "Topic", "Notes", "Contest", "Coming soon", "System", "Ompath Study", ""]) {
+    for (const kind of ["Anki", "MCQs", "Flashcards", "Exam", "Exams", "Past papers", "Full Examination Paper", "Upload", "Written questions", "Clinical", "Pharmacology", "Books", "Games", "Research", "App", "Health news", "Health questions", "Stories", "Student story", "Timetable", "Course outline", "Topic", "Notes", "Contest", "Coming soon", "System", "Ompath Study", ""]) {
       const r = await card({ title: "Something new", kind });
       expect([r.status, r.type, r.from.includes("/share/card/")], kind).toEqual([200, "image/jpeg", true]);
     }

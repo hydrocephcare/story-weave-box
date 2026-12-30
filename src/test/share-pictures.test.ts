@@ -6,7 +6,7 @@ import { tidyCaption } from "@/components/OwnFigure";
 
 describe("real pictures on share cards", () => {
   it("has a screen in the site for every kind of page", () => {
-    const kinds = ["Anki", "MCQs", "Flashcards", "Exam", "Exams", "Past papers", "Full Examination Paper", "Upload", "Written questions", "Clinical", "Pharmacology", "Books", "Games", "Friend Zone", "Research", "App", "Health news", "Student stories", "Timetable", "Course outline", "Topic", "Notes", "Revision", "Home", "Ompath Study", ""];
+    const kinds = ["Anki", "MCQs", "Flashcards", "Exam", "Exams", "Past papers", "Full Examination Paper", "Upload", "Written questions", "Clinical", "Pharmacology", "Books", "Games", "Friend Zone", "Research", "App", "Health news", "Health questions", "Student stories", "Timetable", "Course outline", "Topic", "Notes", "Revision", "Home", "Ompath Study", ""];
     for (const kind of kinds) expect(fs.existsSync(`public${screenFor(kind).file}`), kind).toBe(true);
     expect(screenFor("Anki")).toEqual({ file: "/share/anki.jpg", frame: "laptop" });
     expect(screenFor("Past papers").file).toBe("/share/papers.jpg");

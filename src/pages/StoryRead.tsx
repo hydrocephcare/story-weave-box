@@ -1,5 +1,5 @@
 import { shareCard } from "@/lib/seo";
-import { NEWS_CATEGORY } from "@/lib/news";
+import { DESK_CATEGORIES, newsPath } from "@/lib/news";
 import { useState, useEffect, useRef } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
 import { Loader2, ArrowLeft, Clock, BookOpen, Share2 } from "lucide-react";
@@ -99,7 +99,7 @@ export default function StoryRead() {
     void load().then(({ data, failed: broke }) => {
         if (!on) return;
         setFailed(broke);
-        if (data?.category === NEWS_CATEGORY && data.slug) { navigate(`/news/${data.slug}`, { replace: true }); return; }
+        if (data?.slug && DESK_CATEGORIES.includes(data.category)) { navigate(newsPath(data as { slug: string; category: string }), { replace: true }); return; }
         setStory(data);
         setLoading(false);
         if (data) {
