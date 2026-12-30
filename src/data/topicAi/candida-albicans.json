@@ -1,123 +1,418 @@
 {
  "medical": true,
+ "clinicalScope": "Candida albicans infection in patients in East African and other low-resource hospitals.",
+ "title": "Candida albicans microbiology",
  "subject": "Microbiology & immunology",
- "summary": "Candida albicans is an opportunistic yeast, commonly a commensal in humans. It can cause candidiasis, a fungal infection, especially in immunocompromised individuals or when normal flora is disrupted. Infections range from superficial to life-threatening systemic disease.",
- "aka": [],
+ "summary": "Candida albicans is a yeast that normally lives harmlessly on skin and mucous membranes. It can cause infection when natural barriers break down or immunity falls, ranging from mild surface disease to serious bloodstream infection.",
+ "aka": [
+  "Candidiasis",
+  "Thrush",
+  "Moniliasis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Candida albicans, an opportunistic dimorphic yeast."
+  },
+  {
+   "a": "Spread",
+   "b": "Endogenous from skin and gut flora; person-to-person contact possible."
+  },
+  {
+   "a": "Key test",
+   "b": "Gram stain and culture from the infected site."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Antifungal therapy guided by site and severity."
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Candida albicans is a dimorphic fungus, meaning it can grow as both a yeast and a filamentous form (pseudohyphae and true hyphae). It is a common commensal organism, residing harmlessly on the skin, in the gastrointestinal tract, and in the female genital tract of many healthy individuals. However, under certain conditions, it can become pathogenic, leading to a range of infections collectively known as candidiasis. These infections are particularly prevalent in individuals with weakened immune systems or those experiencing disruptions to their normal microbial flora."
-  },
-  {
-   "h": "Features of the organism",
-   "p": "Candida albicans is a eukaryotic microorganism belonging to the kingdom Fungi. Its ability to switch between yeast and hyphal forms is crucial for its pathogenicity, with hyphal forms often associated with tissue invasion.",
+   "h": "Classification and overview",
+   "p": "Candida albicans is an opportunistic fungus that causes candidiasis when host defences are weakened.",
    "b": [
-    "Dimorphic fungus: exists as budding yeast cells and filamentous pseudohyphae/hyphae.",
-    "Opportunistic pathogen: causes disease when host defenses are compromised.",
-    "Normal commensal: commonly found on mucous membranes and skin.",
-    "Forms biofilms: contributes to resistance to antifungal agents and host immune responses.",
-    "Produces various virulence factors: includes adhesins, invasins, and hydrolytic enzymes."
+    "It is classified as a yeast in the fungal kingdom and family Saccharomycetaceae.",
+    "It normally lives as a commensal on skin, mouth, gut and female genital tract.",
+    "Disease occurs after antibiotics, diabetes, pregnancy, immunosuppression or broken skin barriers.",
+    "Infections range from superficial thrush to invasive bloodstream disease.",
+    "It is not a bacterium and does not respond to antibacterial drugs.",
+    "Low-resource settings see more disease where HIV, diabetes and broad antibiotics are common."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Candida albicans is primarily an endogenous pathogen, meaning infections typically arise from the organism already present within the host. It is not usually transmitted from person to person in the same way as many bacterial or viral infections, though nosocomial transmission can occur.",
+   "h": "Morphology and structure",
+   "p": "The organism appears as oval budding yeast cells and can grow filaments called pseudohyphae.",
    "b": [
-    "Endogenous source: infection originates from the patient's own commensal Candida.",
-    "No specific 'life cycle' for transmission; it's an opportunistic overgrowth.",
-    "Risk factors include broad-spectrum antibiotic use, immunosuppression, and indwelling medical devices."
+    "Yeast cells reproduce by budding, forming chains attached at narrow necks.",
+    "Pseudohyphae are elongated yeast cells joined end to end.",
+    "True hyphae are parallel-walled tubular filaments that invade tissue.",
+    "Gram stain shows Gram-positive budding yeasts and pseudohyphae.",
+    "On blood agar it forms cream colonies with a yeasty smell within 24 to 48 hours.",
+    "Chromogenic agar can help distinguish Candida species by colony colour."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Candidiasis can manifest in various forms, from superficial mucocutaneous infections to severe, disseminated systemic disease. The severity depends largely on the host's immune status and the site of infection. Clinicians must consider the patient's underlying conditions when evaluating candidiasis.",
+   "h": "Virulence factors",
+   "p": "Candida albicans causes disease by sticking to surfaces, changing shape and forming protective biofilms.",
    "b": [
-    "Oral candidiasis (thrush): white, creamy patches on oral mucosa, often seen in infants, denture wearers, and immunocompromised patients (e.g., HIV, steroid inhaler use).",
-    "Vulvovaginal candidiasis: 'cottage cheese' discharge, pruritus, erythema; common after antibiotic use or in pregnancy.",
-    "Cutaneous candidiasis: intertrigo in skin folds, diaper rash; presents as erythematous patches with satellite lesions.",
-    "Esophageal candidiasis: painful swallowing (odynophagia), often indicative of significant immunosuppression (e.g., HIV/AIDS).",
-    "Invasive candidiasis: bloodstream infections (candidemia), endocarditis, peritonitis, meningitis, osteomyelitis; life-threatening, especially in critically ill or neutropenic patients.",
-    "Chronic mucocutaneous candidiasis: persistent, severe candidal infections of skin, nails, and mucous membranes due to specific immune defects."
+    "Adhesins let yeast cells bind to epithelial and endothelial cells.",
+    "Phenotypic switching lets it change colony form to evade immune attack.",
+    "Secreted proteases and phospholipases damage host cell membranes.",
+    "Hyphae penetrate epithelial barriers and invade deeper tissues.",
+    "Biofilms on catheters and dentums resist antifungals and host defences.",
+    "It can survive inside phagocytes and escape killing."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis of candidiasis relies on clinical presentation combined with laboratory confirmation. The approach varies depending on the suspected site of infection. For superficial infections, direct microscopy is often sufficient, while invasive candidiasis requires culture and sometimes molecular methods.",
+   "h": "Transmission and epidemiology",
+   "p": "Most infection comes from the patient's own flora, but spread between people can occur.",
+   "b": [
+    "It spreads by contact with colonised skin, hands, mouth or vaginal secretions.",
+    "Healthcare workers' hands and contaminated devices can transmit it in wards.",
+    "Endogenous overgrowth follows disruption of normal bacterial flora.",
+    "Risk rises with broad antibiotics, corticosteroids, diabetes and HIV.",
+    "Neonates, older adults and critically ill patients are especially vulnerable.",
+    "Invasive disease is more common in intensive care and low-resource hospitals."
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "Candida albicans is a yeast that normally lives harmlessly on skin and mucous membranes. When barriers break or immunity falls, it invades tissue and causes infection.",
+   "b": [
+    "Commensal yeast on skin, mouth, gut and vagina becomes pathogenic when normal flora or immunity is disrupted.",
+    "Buds and forms pseudohyphae and hyphae that invade epithelial surfaces and trigger inflammation.",
+    "Biofilms on catheters and dentules protect yeast from antifungals and host defences.",
+    "Neutrophils and cell-mediated immunity control spread; defects allow invasive disease.",
+    "Antibiotics remove competing bacteria, diabetes raises tissue glucose, and steroids blunt immune killing.",
+    "Invasion causes white plaques, pustules, or bloodstream seeding with organ abscesses."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Infection may stay on the surface or enter the bloodstream and spread to organs. Local signs depend on the site involved.",
+   "b": [
+    "Oral thrush: white plaques on tongue and buccal mucosa that leave a red raw base when wiped.",
+    "Vulvovaginal candidiasis: itching, thick white discharge, and vulval redness without a strong odour.",
+    "Intertrigo: red moist rash with satellite pustules in skin folds such as under breasts.",
+    "Oesophageal candidiasis: painful swallowing and food sticking, common in advanced HIV.",
+    "Candidemia: fever and sepsis signs; yeast may seed eyes, kidneys, heart valves or brain.",
+    "Chronic mucocutaneous candidiasis: persistent skin and nail infection with T-cell defects."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Samples are examined directly and cultured to identify yeast and guide treatment. Culture growth must be matched to the patient’s illness.",
+   "b": [
+    "KOH wet mount of scrapings shows budding yeast and pseudohyphae supporting candidiasis.",
+    "Gram stain of blood or pus shows Gram-positive budding yeast; culture confirms species.",
+    "Blood cultures are positive in candidemia; repeat sets improve detection of intermittent fungemia.",
+    "Non-sterile site growth may be colonisation and needs clinical correlation to be significant.",
+    "Beta-D-glucan can support invasive infection but is not specific to Candida alone.",
+    "Susceptibility testing guides azole or echinocandin choice when resistance is suspected."
+   ],
    "t": [
     {
-     "a": "KOH wet mount (skin, vaginal, oral scrapings)",
-     "b": "To visualize yeast and pseudohyphae directly. Positive result (presence of budding yeast and pseudohyphae) supports diagnosis of superficial candidiasis. If unavailable, clinical suspicion and response to empirical treatment may guide management, especially in low-resource settings."
+     "a": "KOH wet mount",
+     "b": "Shows budding yeast and pseudohyphae; supports active mucosal candidiasis."
     },
     {
-     "a": "Fungal culture (blood, urine, tissue biopsy, CSF)",
-     "b": "To isolate and identify Candida species and perform antifungal susceptibility testing for invasive infections. Positive culture confirms Candida infection and guides specific treatment. If unavailable, consider empirical broad-spectrum antifungals based on clinical context and risk factors."
+     "a": "Culture",
+     "b": "Identifies Candida species from sterile or clinical sites; growth context determines significance."
     },
     {
-     "a": "Gram stain (blood, CSF, other sterile fluids)",
-     "b": "To rapidly detect yeast cells. Can provide early indication of fungal infection before culture results are available. Presence of Gram-positive budding yeast cells suggests Candida. If unavailable, rely on clinical picture and other available tests."
+     "a": "Blood culture",
+     "b": "Confirms candidemia; positive results require urgent antifungal treatment."
     },
     {
-     "a": "(1,3)-β-D-glucan assay",
-     "b": "To detect a component of the fungal cell wall in serum, indicating invasive fungal infection. Elevated levels suggest invasive candidiasis or other invasive fungal infections. Not specific to Candida albicans. If unavailable, rely more heavily on cultures and clinical signs."
+     "a": "Beta-D-glucan",
+     "b": "Supports invasive fungal infection; positive result is not specific to Candida."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Treatment of candidiasis depends on the site and severity of infection, as well as the patient's immune status. Antifungal medications are the mainstay, but addressing underlying predisposing factors is crucial for successful management and prevention of recurrence. Clinicians must select appropriate agents based on local resistance patterns and drug availability.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Antifungals target fungal cell membranes or cell walls. Choice depends on infection site, severity and local resistance.",
    "b": [
-    "Superficial candidiasis: topical azoles (e.g., clotrimazole, miconazole) or nystatin for oral/vaginal/cutaneous infections.",
-    "Esophageal candidiasis: oral fluconazole is typically first-line.",
-    "Invasive candidiasis: echinocandins (e.g., caspofungin, micafungin) are often preferred for initial therapy in critically ill patients due to broad spectrum and good safety profile.",
-    "Alternative for invasive candidiasis: fluconazole (if susceptible and patient is stable), or amphotericin B formulations for severe or resistant cases.",
-    "Remove predisposing factors: discontinue unnecessary antibiotics, remove central venous catheters, control hyperglycemia, optimize immunosuppression.",
-    "Prophylaxis: sometimes used in high-risk patients (e.g., neutropenic patients, organ transplant recipients) with fluconazole or other antifungals."
+    "Topical nystatin or clotrimazole treats uncomplicated oral and vulvovaginal candidiasis.",
+    "Fluconazole is first-line for most mucosal and non-severe invasive Candida infections.",
+    "Echinocandins such as micafungin are preferred for critically ill patients with candidemia.",
+    "Azoles inhibit ergosterol synthesis; echinocandins block beta-glucan in the fungal cell wall.",
+    "Remove central catheters when possible because biofilm makes eradication difficult.",
+    "Control diabetes and stop unnecessary broad-spectrum antibiotics to reduce recurrence."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "When considering Candida albicans, always think about the host's immune status and predisposing factors. The clinical presentation often guides the initial diagnosis, but laboratory confirmation is key, especially for invasive disease. Remember the dimorphic nature and its role in pathogenicity.",
+   "h": "Resistance",
+   "p": "Candida albicans can survive antifungal treatment, especially after repeated exposure or long-term catheter use. Resistance means the fungus keeps growing despite standard therapy.",
    "b": [
-    "Immunocompromised patients (HIV, chemotherapy, steroids) are at high risk for all forms of candidiasis.",
-    "Broad-spectrum antibiotics disrupt normal flora, allowing Candida overgrowth.",
-    "Pseudohyphae and budding yeast on microscopy are characteristic of Candida.",
-    "Candidemia is a serious bloodstream infection requiring prompt systemic antifungal therapy.",
-    "Oral thrush in an adult without obvious cause (e.g., steroid inhaler) should prompt HIV testing."
+    "Biofilm on catheters and dentures protects yeast from antifungals and host defences.",
+    "Prior azole exposure selects resistant Candida species and strains.",
+    "Non-albicans Candida often shows higher fluconazole resistance than C. albicans.",
+    "Resistance is confirmed by culture and sensitivity testing, not by symptoms alone.",
+    "Switch treatment based on culture results and local antifungal guidance.",
+    "Hand hygiene and device care reduce spread of resistant strains."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention focuses on limiting overgrowth and spread in hospitals and communities. Screening is not routine for healthy people.",
+   "b": [
+    "Primary: control diabetes, avoid unnecessary antibiotics, practise good skin and oral hygiene.",
+    "Secondary: early culture of high-risk patients and prompt removal of unnecessary catheters.",
+    "Tertiary: complete effective treatment and manage underlying immune suppression.",
+    "No vaccine is available for Candida albicans.",
+    "Screen high-risk groups such as very low birth weight neonates and intensive care patients.",
+    "Public health: sterilise equipment, isolate infectious patients, and train staff in hand hygiene."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Invasive Candida infection can spread through blood and damage multiple organs. Untreated disease may be fatal.",
+   "b": [
+    "Candidemia can seed the kidneys, heart, eyes, brain and bones.",
+    "Endophthalmitis may cause vision loss if not detected early.",
+    "Candida endocarditis damages heart valves and may require surgery.",
+    "Oesophageal candidiasis causes painful swallowing and poor nutrition.",
+    "Chronic mucocutaneous candidiasis leads to persistent skin and nail disease.",
+    "Invasive infection in neonates carries high mortality without urgent care."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about antibiotics, diabetes, HIV, catheters and recent hospitalisation. Examine skin, mouth, nails and genital mucosa.",
+   "b": [
+    "Look for white plaques that leave a red base when scraped off.",
+    "Check for red, moist skin folds with satellite lesions.",
+    "Ask about painful swallowing or vaginal itching and discharge.",
+    "Send swabs, blood cultures or tissue samples for microscopy and culture.",
+    "Start antifungals after cultures in severe or invasive disease.",
+    "Explain results simply and check adherence to follow-up care."
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Is Candida albicans always harmful?",
-   "a": "No, Candida albicans is a common commensal organism found in many healthy individuals without causing any problems. It only becomes harmful when conditions allow it to overgrow or invade tissues, leading to infection."
+   "q": "What is Candida albicans?",
+   "a": "An opportunistic yeast that normally lives on skin and mucous membranes and can cause infection when host defenses are disrupted."
   },
   {
-   "q": "Can Candida albicans be sexually transmitted?",
-   "a": "While vulvovaginal candidiasis is not typically classified as a sexually transmitted infection (STI), it can sometimes be passed between partners during sexual activity. However, it's more commonly due to an imbalance in the vaginal flora."
+   "q": "What are common clinical forms?",
+   "a": "Oral thrush, vulvovaginal candidiasis, cutaneous candidiasis, oesophageal candidiasis, and invasive candidiasis."
   },
   {
-   "q": "Why is Candida albicans more common in people with HIV?",
-   "a": "People with HIV have weakened immune systems, particularly a reduced number of CD4+ T cells. This compromises their ability to control fungal growth, making them highly susceptible to recurrent and severe candidiasis, especially oral and esophageal forms."
+   "q": "Who is at increased risk?",
+   "a": "People with diabetes, pregnancy, recent antibiotics, immunosuppression, indwelling devices, or critical illness."
   }
  ],
  "exam": [
-  "A 45-year-old patient with poorly controlled diabetes presents with white, creamy patches on their tongue that scrape off, revealing erythematous mucosa. What is the most likely causative organism, and what are two key predisposing factors ",
-  "Describe the different clinical manifestations of Candida albicans infection, ranging from superficial to invasive disease, and outline the general principles of treatment for each category.",
-  "A patient receiving broad-spectrum antibiotics for a bacterial infection develops new onset fever and chills. Blood cultures are drawn, and yeast cells are seen on Gram stain. What is the most likely diagnosis, and what immediate management"
+  "Describe the morphology of Candida albicans — Budding yeast cells with pseudohyphae and true hyphae; dimorphic fungus.",
+  "How does Candida albicans cause disease — Opportunistic overgrowth when normal flora is disrupted or immunity is compromised; forms biofilms and produces virulence factors.",
+  "What are the risk factors for vulvovaginal candidiasis — Pregnancy, diabetes, antibiotic use, immunosuppression; sometimes no trigger is identified.",
+  "How is oral thrush diagnosed clinically — White plaques on oral mucosa that can be wiped away, leaving an erythematous base.",
+  "What distinguishes invasive candidiasis from superficial infection — Positive blood culture or tissue involvement with systemic signs such as fever and organ dysfunction.",
+  "Why are indwelling central lines a concern — Biofilm formation on devices promotes persistent candidemia and catheter-related infection.",
+  "What specimen is used for suspected oesophageal candidiasis — Endoscopy with biopsy or brushings; empiric treatment may be considered in severe immunosuppression.",
+  "How does Candida albicans differ from bacteria — It is a eukaryotic fungus, so antibacterial drugs have no effect.",
+  "What is a key complication of untreated invasive candidiasis — Dissemination to organs such as the kidneys, eyes, or central nervous system.",
+  "When should antifungal therapy be reconsidered — Persistent cultures, clinical deterioration, or drug toxicity requires reassessment and specialist input."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with HIV and oral white plaques that can be scraped off, leaving erythematous mucosa, is most likely infected by which organism?",
+   "o": [
+    "Candida albicans",
+    "Herpes simplex virus",
+    "Cytomegalovirus",
+    "Treponema pallidum",
+    "Human papillomavirus"
+   ],
+   "a": 0,
+   "e": "Candida albicans is a commensal yeast causing pseudomembranous oral candidiasis with removable white plaques. Herpes causes painful vesicles, CMV causes ulceration, syphilis causes painless chancres or mucous patches, and HPV causes warty lesions."
+  },
+  {
+   "q": "Which feature of Candida albicans helps it invade tissue and resist host clearance?",
+   "o": [
+    "Production of hyphae and pseudohyphae",
+    "Formation of a thick polysaccharide capsule",
+    "Intracellular survival within erythrocytes",
+    "Spore formation in the bloodstream",
+    "Acid-fast cell wall"
+   ],
+   "a": 0,
+   "e": "Candida albicans grows as yeast and forms hyphae or pseudohyphae, aiding adhesion and tissue invasion. It lacks a polysaccharide capsule, does not infect erythrocytes, does not form bloodstream spores, and is not acid-fast."
+  },
+  {
+   "q": "A 70-year-old with diabetes has red, sore angular cracks at the mouth corners. Which diagnosis fits best?",
+   "o": [
+    "Angular cheilitis due to Candida",
+    "Herpes labialis",
+    "Impetigo",
+    "Allergic contact dermatitis",
+    "Actinic cheilitis"
+   ],
+   "a": 0,
+   "e": "Candida-associated angular cheilitis presents with erythema and fissuring at the mouth angles, common in diabetes and denture wearers. Herpes presents as grouped vesicles, impetigo as honey-crusted lesions, allergy as itchy eczema, and actinic cheilitis as chronic sun-related change."
+  },
+  {
+   "q": "Which patient is at highest risk for invasive Candida bloodstream infection?",
+   "o": [
+    "Premature neonate with a central venous catheter",
+    "Healthy adult with athlete's foot",
+    "Pregnant woman with vulvovaginal candidiasis",
+    "Adult with uncomplicated oral thrush",
+    "Child with tinea corporis"
+   ],
+   "a": 0,
+   "e": "Invasive candidiasis risk is increased by central venous catheters, prematurity, critical illness, and broad-spectrum antibiotics. Superficial Candida infections in otherwise healthy people rarely progress to bloodstream infection."
+  },
+  {
+   "q": "Which laboratory finding supports a diagnosis of Candida bloodstream infection?",
+   "o": [
+    "Growth of yeast from blood culture",
+    "Positive urine dipstick for leukocyte esterase",
+    "Elevated serum amylase",
+    "Positive sputum acid-fast stain",
+    "Low CD4 count alone"
+   ],
+   "a": 0,
+   "e": "Blood culture growing Candida establishes invasive candidiasis when clinically relevant. Leukocyte esterase suggests urinary inflammation, amylase suggests pancreatic or salivary disease, acid-fast stain suggests mycobacteria, and low CD4 count indicates risk but does not diagnose Candida."
+  },
+  {
+   "q": "Which statement about vaginal Candida albicans infection is correct?",
+   "o": [
+    "It commonly causes thick white discharge with itching and external dysuria",
+    "It is a sexually transmitted infection requiring routine partner treatment",
+    "It always causes green-yellow frothy discharge",
+    "It is diagnosed by finding clue cells on wet mount",
+    "It causes cervical motion tenderness"
+   ],
+   "a": 0,
+   "e": "Vulvovaginal candidiasis typically causes thick white discharge, itching, vulvovaginal irritation, and external dysuria. Partner treatment is not routine. Frothy discharge suggests trichomonas, clue cells suggest bacterial vaginosis, and cervical motion tenderness suggests pelvic inflammatory disease."
+  },
+  {
+   "q": "A patient on broad-spectrum antibiotics develops white plaques on the tongue that can be scraped off, leaving an erythematous base. What is the most likely diagnosis?",
+   "o": [
+    "Oral candidiasis",
+    "Oral hairy leukoplakia",
+    "Lichen planus",
+    "Herpes simplex",
+    "Carcinoma"
+   ],
+   "a": 0,
+   "e": "White scrapable plaques with erythematous base after antibiotics indicate oral candidiasis. Hairy leukoplakia cannot be scraped off. Lichen planus shows reticulate white patches. Herpes causes vesicles. Carcinoma is not linked to antibiotics."
+  },
+  {
+   "q": "A patient with severe neutropenia and persistent fever despite broad-spectrum antibiotics develops bloodstream infection with Candida albicans. Which class of antifungal is preferred for initial treatment?",
+   "o": [
+    "Echinocandin",
+    "Azole",
+    "Polyene",
+    "Flucytosine",
+    "Griseofulvin"
+   ],
+   "a": 0,
+   "e": "Echinocandins are preferred for candidemia in critically ill or neutropenic patients because of broad activity and safety. Azoles may be used later depending on susceptibility. Polyene is an alternative. Flucytosine is not monotherapy. Griseofulvin does not treat Candida."
+  },
+  {
+   "q": "A patient with candidemia develops new confusion and a fixed dilated pupil. CT shows multiple ring-enhancing brain lesions. What is the most likely complication?",
+   "o": [
+    "Candidal meningitis",
+    "Candida brain abscess",
+    "Endophthalmitis",
+    "Endocarditis",
+    "Osteomyelitis"
+   ],
+   "a": 1,
+   "e": "Ring-enhancing brain lesions with neurological signs indicate Candida brain abscess from hematogenous spread. Meningitis typically causes meningeal signs. Endophthalmitis affects the eye. Endocarditis affects valves. Osteomyelitis affects bone."
+  },
+  {
+   "q": "A pregnant woman at 20 weeks has vulval itching and thick white discharge. Which treatment is appropriate?",
+   "o": [
+    "Topical imidazole",
+    "Oral fluconazole",
+    "Oral ketoconazole",
+    "Intravenous amphotericin",
+    "No treatment"
+   ],
+   "a": 0,
+   "e": "Topical imidazole is appropriate for vulvovaginal candidiasis in pregnancy. Oral azoles are generally avoided, especially in the first trimester, due to fetal risk. Intravenous therapy is for systemic disease. Asymptomatic carriage does not require treatment."
+  },
+  {
+   "q": "A patient with a central venous catheter and total parenteral nutrition develops Candida albicans bloodstream infection. What is an important management step?",
+   "o": [
+    "Remove the catheter",
+    "Continue the catheter",
+    "Switch antibiotics only",
+    "Give probiotics",
+    "Stop parenteral nutrition only"
+   ],
+   "a": 0,
+   "e": "Catheter removal is important in catheter-associated candidemia when feasible, because biofilms on catheters persist. Antibiotics do not treat fungi. Probiotics are not treatment. Stopping nutrition alone does not remove the source."
+  },
+  {
+   "q": "A patient with HIV and oral candidiasis is being assessed. Which finding most strongly indicates advanced immunodeficiency?",
+   "o": [
+    "CD4 count below 200 cells per microlitre",
+    "Oral white plaques",
+    "Temperature 38 degrees Celsius",
+    "Weight loss of 2 kilograms",
+    "Cough for 2 weeks"
+   ],
+   "a": 0,
+   "e": "A CD4 count below 200 cells per microlitre indicates severe immunodeficiency and AIDS-defining risk. Oral plaques can occur with less severe immune suppression. Fever, weight loss and cough are non-specific."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name two normal body sites where Candida albicans is a commensal and two host factors that allow it to cause disease.",
+   "marks": 5,
+   "answer": "Commensal sites: skin, gastrointestinal tract, female genital tract. Predisposing factors: pregnancy, diabetes mellitus, recent broad-spectrum antibiotics, immunosuppression, indwelling catheters, neutropenia, extremes of age."
+  },
+  {
+   "q": "A patient on broad-spectrum antibiotics develops white plaques on the tongue and buccal mucosa that leave a red bleeding surface when wiped. Name the likely diagnosis and the organism.",
+   "marks": 5,
+   "answer": "Diagnosis: oral candidiasis (oral thrush). Organism: Candida albicans. The plaques are adherent and wiping reveals erythema, sometimes with pinpoint bleeding."
+  },
+  {
+   "q": "A patient with a central venous catheter and persistent fever despite antibiotics develops blood cultures growing yeast. What is the likely diagnosis and two key management steps?",
+   "marks": 5,
+   "answer": "Diagnosis: Candida bloodstream infection (candidemia), often catheter-related. Management: remove the catheter if feasible and start appropriate systemic antifungal therapy after microbiology advice; send repeat cultures to document clearance."
+  },
+  {
+   "q": "List three clinical forms of candidiasis and one risk factor for each.",
+   "marks": 5,
+   "answer": "Oral thrush: inhaled corticosteroids or antibiotics. Vulvovaginal candidiasis: pregnancy or diabetes. Oesophageal candidiasis: HIV or other immunosuppression. Candidemia: central venous catheter or neutropenia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe Candida albicans under the headings: organism and transmission, pathogenesis and risk factors, clinical features, investigations, management and prevention, and complications.",
+   "marks": 20,
+   "answer": "**Organism and transmission (4 marks)** Candida albicans is a dimorphic yeast that grows as budding yeast cells and as pseudohyphae or true hyphae. It is a normal commensal of the skin, mouth, gastrointestinal tract and female genital tract. It is not primarily transmitted from person to person; infection usually arises from the patient’s own flora when barriers or immunity fail. In hospital, spread can occur via contaminated hands or devices. **Pathogenesis and risk factors (4 marks)** Disease occurs when local or systemic defences are disrupted. Risk factors include broad-spectrum antibiotics, diabetes mellitus, pregnancy, immunosuppression such as HIV, neutropenia, indwelling central venous catheters, broad-spectrum antibiotics, intensive care admission, extremes of age and broad-spectrum antibiotics. Candida forms biofilms on catheters and mucosal surfaces, which protect it from host defences and antifungal agents. **Clinical features (4 marks)** Oropharyngeal candidiasis shows white plaques on the tongue and buccal mucosa that wipe off to leave a red, sometimes bleeding surface. Oesophageal candidiasis causes painful swallowing and retrosternal pain. Vulvovaginal candidiasis causes itching, soreness, redness and a thick white discharge. Cutaneous candidiasis causes red, moist, itchy skin folds, often with satellite pustules. Candidemia causes fever and may seed the eyes, kidneys, heart or brain. **Investigations (4 marks)** Diagnosis is often clinical. Confirmation uses microscopy with potassium hydroxide to show budding yeast and pseudohyphae, culture on appropriate media, and germ-tube testing for Candida albicans. Blood cultures are taken for suspected candidemia. Oesophageal disease may require endoscopy with biopsy. Repeat blood cultures document clearance. **Management and prevention (4 marks)** Local disease is treated with topical antifungal agents; severe or oesophageal disease and candidemia require systemic antifungal therapy guided by local protocols and susceptibility results. Remove indwelling catheters when feasible. Control diabetes, avoid unnecessary broad-spectrum antibiotics, practise hand hygiene and use careful catheter care to prevent infection. **Complications (4 marks)** Oesophageal candidiasis can cause poor oral intake and weight loss. Candidemia may lead to disseminated infection involving the eyes, kidneys, heart or central nervous system. Invasive candidiasis in critically ill or neutropenic patients is associated with severe illness and death. Recurrent vulvovaginal candidiasis can cause persistent discomfort."
+  }
  ],
  "related": [
-  "Candidiasis",
-  "Fungal infections",
-  "Opportunistic infections",
+  "Oral candidiasis",
+  "Vulvovaginal candidiasis",
+  "Invasive candidiasis",
+  "Candidemia",
   "Immunosuppression",
-  "Antifungal drugs",
-  "Microbial flora",
-  "HIV/AIDS",
-  "Diabetes mellitus"
+  "Diabetes mellitus",
+  "Antibiotic-associated infection",
+  "Central line-associated bloodstream infection"
  ],
  "kind": "microbe",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

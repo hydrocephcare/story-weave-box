@@ -1,166 +1,517 @@
 {
  "medical": true,
- "title": "Hirsutism",
- "subject": "Biochemistry & genetics",
- "summary": "Excess terminal hair growth in women reflects androgen excess or increased hair‑follicle sensitivity. Understanding the hormonal pathways, common tropical causes, and limited investigations guides focused management.",
+ "clinicalScope": "Hirsutism in women of reproductive age in East African low-resource hospitals",
+ "title": "Hirsutism Obstetrics and Gynaecology",
+ "subject": "Obstetrics & gynaecology",
+ "summary": "Hirsutism means excess coarse dark hair in women in male-pattern areas such as the face, chest and back. It usually signals androgen excess, most often from polycystic ovary syndrome, and needs history, examination and targeted hormone tests.",
  "aka": [
-  "Excess facial/body hair",
-  "Androgenic hirsutism"
+  "Excess terminal hair growth in women",
+  "Male-pattern hair growth in women"
+ ],
+ "glance": [
+  {
+   "a": "Main cause",
+   "b": "Polycystic ovary syndrome in most women"
+  },
+  {
+   "a": "Key test",
+   "b": "Serum total testosterone with early morning sample"
+  },
+  {
+   "a": "Red flag",
+   "b": "Rapid onset or virilisation suggests an androgen-secreting tumour"
+  },
+  {
+   "a": "First-line care",
+   "b": "Combined oral contraceptive plus cosmetic hair removal"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Hirsutism is the development of coarse, pigmented hair in a male pattern distribution in women. It signals an imbalance in androgen production or action and often co‑exists with acne and menstrual disturbance.",
+   "h": "Definition and classification",
+   "p": "Hirsutism is excess terminal hair growth in women in androgen-dependent male-pattern areas. It is classified as mild, moderate or severe using a visual hair-growth scoring chart, and as idiopathic when no cause is found.",
    "b": [
-    "Prevalence 5‑10 % in women of reproductive age.",
-    "Distinguish from normal pubic/axillary hair."
+    "Terminal hair is coarse, dark and longer than vellus hair, which is fine and pale.",
+    "Male-pattern areas include upper lip, chin, chest, upper back, lower abdomen and inner thighs.",
+    "Normal pubic and axillary hair alone does not count as hirsutism.",
+    "A scoring chart assigns 0 to 4 for each of nine body areas; total score grades severity.",
+    "Mild score is low, moderate is intermediate, severe is high on the same chart.",
+    "Idiopathic hirsutism means normal ovulation, normal androgens and no identifiable cause."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Hair follicles convert vellus to terminal hair under the influence of dihydrotestosterone (DHT), produced from testosterone by 5α‑reductase. Enzyme activity, androgen receptor density, and local co‑factors determine the response.",
+   "h": "Epidemiology",
+   "p": "Hirsutism is common in women of reproductive age and is most often linked to polycystic ovary syndrome. Exact community prevalence in Kenya and East Africa is not firmly established.",
    "b": [
-    "Testosterone → 5α‑reductase → DHT (potent androgen).",
-    "Androgen receptors on dermal papilla cells mediate growth."
+    "Affects women after puberty and before menopause, rarely before puberty or after menopause.",
+    "Polycystic ovary syndrome accounts for most cases in reproductive-age women.",
+    "Obesity and insulin resistance increase likelihood and severity.",
+    "Family history of polycystic ovary syndrome or type 2 diabetes raises risk.",
+    "Some East African populations may have lower baseline scores on visual hair charts.",
+    "Reliable Kenyan or East African prevalence figures are not available."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "The hypothalamic‑pituitary‑ovarian (HPO) axis controls ovarian androgen output; the adrenal cortex (zona reticularis) contributes ~20 % of circulating testosterone. SHBG binds testosterone, limiting free hormone.",
+   "h": "Aetiology and risk factors",
+   "p": "Most hirsutism arises from ovarian or adrenal androgen excess, or increased hair-follicle sensitivity to normal androgens. Drugs and rare tumours are important secondary causes.",
    "b": [
-    "GnRH → LH/FSH → ovarian theca cells → testosterone.",
-    "ACTH → adrenal DHEA‑S → peripheral conversion to testosterone.",
-    "Low SHBG ↑ free testosterone."
+    "Polycystic ovary syndrome is the commonest cause and usually causes oligomenorrhoea and acne.",
+    "Idiopathic hirsutism has normal cycles and normal androgen levels.",
+    "Congenital adrenal hyperplasia can cause hirsutism, especially with early puberty signs.",
+    "Cushing syndrome causes central obesity, facial plethora and proximal muscle weakness.",
+    "Androgen-secreting ovarian or adrenal tumours cause rapid virilisation and very high androgens.",
+    "Valproate and some other medicines can induce hirsutism.",
+    "Obesity increases free testosterone by lowering sex hormone-binding globulin."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Hirsutism arises from (1) excess androgen production, (2) increased peripheral conversion, or (3) heightened follicular sensitivity. In low‑resource settings, infectious and endocrine disorders are frequent culprits.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Androgens stimulate hair follicles to change from fine vellus hair to coarse terminal hair in male-pattern areas. The sequence runs from increased androgen production or sensitivity to visible hair growth.",
    "b": [
-    "Polycystic ovary syndrome (PCOS) – most common, 60‑80 % of cases.",
-    "Adrenal hyperplasia or adenoma – rare but important.",
-    "Cushing syndrome – cortisol excess with androgen spill‑over.",
-    "Congenital adrenal hyperplasia (21‑hydroxylase deficiency) – presents in adolescence.",
-    "HIV‑associated adrenal insufficiency or medication‑induced androgen excess.",
-    "Malaria or severe infections can transiently raise adrenal androgens.",
-    "Herbal remedies containing phyto‑androgens."
-   ]
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "Beyond cosmetic concern, hirsutism signals metabolic risk (insulin resistance, dyslipidaemia) and fertility issues. Early identification allows treatment of underlying endocrine disease and prevention of long‑term complications.",
-   "b": [
-    "Screen for insulin resistance (fasting glucose, BMI).",
-    "Assess menstrual pattern – oligomenorrhoea suggests PCOS.",
-    "Check blood pressure – hypertension may accompany adrenal disease."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "When a test is unavailable, rely on clinical scoring (Ferriman‑Gallwey ≥ 8) and basic labs (glucose, blood pressure).",
+    "Ovarian theca cells make excess testosterone under luteinising hormone stimulation in polycystic ovary syndrome.",
+    "Testosterone converts to dihydrotestosterone by 5-alpha-reductase in the skin.",
+    "Dihydrotestosterone binds androgen receptors in hair follicles.",
+    "Follicles on the face, chest and back enlarge and produce darker, longer terminal hair.",
+    "Raised luteinising hormone with normal or raised follicle-stimulating hormone supports polycystic ovary syndrome.",
+    "Low sex hormone-binding globulin in obesity raises free testosterone and worsens hair growth."
+   ],
    "t": [
     {
      "a": "Serum total testosterone",
-     "b": "Is androgen production elevated? > 2 nmol/L supports ovarian source."
+     "b": "Confirms androgen excess; very high levels suggest tumour rather than polycystic ovary syndrome."
     },
     {
-     "a": "Free testosterone or calculated free androgen index",
-     "b": "Helps when SHBG is low; high free testosterone confirms excess bio‑active androgen."
+     "a": "Early morning 17-hydroxyprogesterone",
+     "b": "Screens for non-classic congenital adrenal hyperplasia; high levels need ACTH stimulation testing."
     },
     {
-     "a": "DHEAS",
-     "b": "Elevated (> 10 µmol/L) points to adrenal origin."
-    },
-    {
-     "a": "17‑hydroxyprogesterone (early morning)",
-     "b": "> 10 nmol/L suggests non‑classic congenital adrenal hyperplasia."
-    },
-    {
-     "a": "Pelvic ultrasound (if available)",
-     "b": "Detects polycystic ovaries; absence does not exclude PCOS."
-    },
-    {
-     "a": "Fasting glucose / HbA1c",
-     "b": "Identifies insulin resistance; treat to improve hirsutism."
+     "a": "Pelvic ultrasound",
+     "b": "Shows polycystic ovarian morphology but is not required for diagnosis in all guidelines."
     }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying endocrine disorder first; then address hair growth and associated metabolic risk.",
+   "h": "Pathology and organ changes",
+   "p": "Hirsutism is excess terminal hair in women in androgen-dependent areas. It results from androgen action on hair follicles, most often from polycystic ovary syndrome.",
    "b": [
-    "Weight loss (5‑10 % body weight) improves insulin sensitivity and reduces ovarian androgen output.",
-    "Combined oral contraceptives (ethinylestradiol + progestin) increase SHBG, lowering free testosterone – first‑line when no contraindication.",
-    "Spironolactone (anti‑androgen) added if COCs insufficient – avoid in pregnancy.",
-    "Metformin for insulin resistance – improves menstrual regularity and may reduce hirsutism.",
-    "Low‑dose topical eflornithine (if available) blocks hair‑follicle enzyme; safe in pregnancy.",
-    "Laser or electrolysis for cosmetic removal – consider cost and access."
+    "Ovaries may be enlarged with multiple small peripheral follicles and thickened stroma on ultrasound.",
+    "Hair follicles show increased terminal hairs replacing vellus hairs on the face, chest, back and lower abdomen.",
+    "Adrenal cortex may show hyperplasia or rare androgen-secreting tumour.",
+    "Pituitary may show gonadotrophin disturbance with raised LH relative to FSH.",
+    "Skin shows increased sebum production and acne from androgen stimulation of sebaceous glands.",
+    "Endometrium may show unopposed oestrogen effect from chronic anovulation."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic hirsutous hair patterns but have different pathophysiology.",
+   "h": "Clinical features",
+   "p": "The patient notices coarse dark hair in male-pattern areas. Menstrual cycles may be irregular or absent.",
    "b": [
-    "Hypertrichosis – generalized excess hair, not androgen‑dependent.",
-    "Androgenic alopecia – hair loss, opposite pattern."
+    "Coarse terminal hair on upper lip, chin, sideburns, chest, upper back and lower abdomen.",
+    "Oligomenorrhoea or amenorrhoea from ovulatory dysfunction.",
+    "Acne and seborrhoea on face, chest and upper back.",
+    "Androgenetic alopecia with frontal hairline recession and vertex thinning.",
+    "Clitoromegaly and deepening voice suggest severe androgen excess.",
+    "Rapid onset or virilisation raises suspicion of an androgen-secreting tumour."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
+   "h": "History and examination",
+   "p": "Ask about onset, progression, menstrual pattern, fertility, drugs and symptoms of cortisol or thyroid excess. Examine hair distribution and look for endocrine signs.",
    "b": [
-    "Low SHBG in obesity can mask high total testosterone; check free testosterone.",
-    "Mildly elevated DHEAS may be physiological in pregnancy."
+    "Record age at onset, speed of progression, ethnicity and family history of hirsutism.",
+    "Ask about oligomenorrhoea, amenorrhoea, infertility, acne and scalp hair loss.",
+    "Review medications including anabolic steroids, danazol and some antiepileptics.",
+    "Inspect for central obesity, striae, acanthosis nigricans and signs of thyroid disease.",
+    "Check breasts for galactorrhoea suggesting prolactin excess.",
+    "Use a visual scoring chart to grade hair growth from chin to lower abdomen."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points examiners love.",
+   "h": "Investigations and how to read them",
+   "p": "First confirm hyperandrogenism and exclude pregnancy, thyroid disease and prolactin excess. Then assess ovarian and adrenal sources.",
+   "t": [
+    {
+     "a": "Serum total testosterone",
+     "b": "Answers whether androgen excess is present. 2.0 nmol/L or more supports hirsutism; 5.0 nmol/L or more suggests tumour."
+    },
+    {
+     "a": "Serum prolactin",
+     "b": "Answers whether prolactin excess contributes to menstrual disturbance. Raised prolactin suggests pituitary cause."
+    },
+    {
+     "a": "Thyroid-stimulating hormone",
+     "b": "Answers whether thyroid dysfunction causes oligomenorrhoea. Abnormal TSH requires thyroid management."
+    },
+    {
+     "a": "Pelvic ultrasound",
+     "b": "Answers whether ovaries are polycystic. Multiple peripheral follicles with increased stroma support polycystic ovary syndrome."
+    },
+    {
+     "a": "Early morning 17-hydroxyprogesterone",
+     "b": "Answers whether congenital adrenal hyperplasia is present. 30 nmol/L or more suggests non-classic adrenal hyperplasia."
+    },
+    {
+     "a": "Dexamethasone suppression test",
+     "b": "Answers whether androgens suppress with dexamethasone. Suppression suggests adrenal source; no suppression suggests ovarian source."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Hirsutism means excess terminal hair in a male pattern in women, usually from androgen excess or increased follicle sensitivity. It is not normal pubic or axillary hair growth.",
    "b": [
-    "Ferriman‑Gallwey score ≥ 8 defines hirsutism.",
-    "PCOS diagnosis requires two of three: oligo‑amenorrhoea, polycystic ovaries, hyperandrogenism.",
-    "Cushing syndrome presents with hirsutism plus centripetal obesity, striae, hypertension."
+    "Polycystic ovary syndrome: common cause, often with oligomenorrhoea, acne and infertility.",
+    "Idiopathic hirsutism: normal androgen levels and regular cycles, no other cause found.",
+    "Non-classic congenital adrenal hyperplasia: androgen excess, may resemble PCOS, check 17-hydroxyprogesterone.",
+    "Cushing syndrome: central obesity, striae, hypertension and high cortisol suggest this rare cause.",
+    "Androgen-secreting tumour: rapid virilisation, very high testosterone, clitoromegaly or deep voice.",
+    "Medication-induced hirsutism: review phenytoin, minoxidil, cyclosporine and anabolic steroids."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity is graded by the extent and density of male-pattern hair growth using a visual scoring system. Higher scores indicate more widespread terminal hair.",
+   "b": [
+    "Use the modified Ferriman-Gallwey score to grade hirsutism from 0 to 4 in nine body areas.",
+    "Score 8 or more generally indicates hirsutism in most populations.",
+    "Mild: score below 8 with minimal cosmetic concern.",
+    "Moderate: score 8 to 15 with visible chest, abdominal or back hair.",
+    "Severe: score above 15 or rapid virilisation with clitoromegaly or voice deepening.",
+    "Virilisation suggests tumour or Cushing syndrome and needs urgent endocrine referral."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "First exclude pregnancy and identify the cause with history, examination and targeted hormone tests. Treat the underlying disorder and offer cosmetic hair removal.",
+   "b": [
+    "Check pregnancy status before starting hormonal treatment in women of reproductive age.",
+    "Measure serum testosterone, prolactin and TSH; add 17-hydroxyprogesterone if congenital adrenal hyperplasia is suspected.",
+    "Treat polycystic ovary syndrome with lifestyle advice and combined oral contraceptive pills when appropriate.",
+    "Add an anti-androgen such as cyproterone acetate or spironolactone if cosmetic response is inadequate after six months.",
+    "Offer local hair removal with shaving, waxing, depilatory creams or laser therapy where available.",
+    "Refer urgently for rapidly progressive hirsutism, virilisation or very high testosterone levels."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Combined oral contraceptive pills suppress ovarian androgen production and raise sex hormone-binding globulin. Anti-androgens block androgen action at the hair follicle.",
+   "b": [
+    "Combined oral contraceptive pill: suppresses LH and FSH, lowers free testosterone, improves cycle and hirsutism.",
+    "Cyproterone acetate: progestin with strong anti-androgen activity, competes with androgen at receptors.",
+    "Spironolactone: aldosterone antagonist with weak anti-androgen effects, reduces sebum and hair growth.",
+    "Metformin: improves insulin sensitivity in PCOS, may reduce androgen levels indirectly.",
+    "Eflornithine cream: inhibits ornithine decarboxylase, slows facial hair growth locally.",
+    "Gonadotropin-releasing hormone analogues: suppress pituitary gonadotropins and ovarian steroid production in severe cases."
+   ],
+   "t": [
+    {
+     "a": "Serum testosterone",
+     "b": "Confirms hyperandrogenism; very high levels suggest tumour or Cushing syndrome."
+    },
+    {
+     "a": "17-hydroxyprogesterone",
+     "b": "Screens for non-classic congenital adrenal hyperplasia; elevated levels need ACTH stimulation testing."
+    },
+    {
+     "a": "Prolactin and TSH",
+     "b": "Excludes prolactinoma and thyroid disease as causes of menstrual irregularity."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Hirsutism means excess terminal hair in women in male-pattern areas, usually from androgen excess. It can signal serious endocrine disease and causes psychological distress.",
+   "b": [
+    "Rapid virilisation, clitoromegaly, deep voice or muscle wasting suggests an androgen-secreting tumour and needs urgent referral.",
+    "Severe hirsutism with oligomenorrhoea and infertility often indicates polycystic ovary syndrome.",
+    "Cushing syndrome signs include central obesity, purple striae, hypertension and easy bruising.",
+    "Congenital adrenal hyperplasia may present at puberty with hirsutism, amenorrhoea and salt-wasting in infants.",
+    "Hyperprolactinaemia causes galactorrhoea, amenorrhoea and sometimes hirsutism; check prolactin.",
+    "Chronic anxiety, depression and social withdrawal are common and should be assessed."
+   ],
+   "t": [
+    {
+     "a": "Serum total testosterone",
+     "b": "Above the local upper reference limit supports hyperandrogenism; very high levels suggest tumour."
+    },
+    {
+     "a": "17-hydroxyprogesterone",
+     "b": "Elevated in the morning suggests non-classic congenital adrenal hyperplasia."
+    },
+    {
+     "a": "Prolactin",
+     "b": "High prolactin with galactorrhoea or amenorrhoea points to prolactin excess or pituitary disease."
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Hirsutism affects women of reproductive age and can complicate pregnancy and family planning. It is not a disease of newborns or older men.",
+   "b": [
+    "In pregnancy, anti-androgen drugs are stopped because they can feminise a male fetus.",
+    "Cosmetic hair removal is generally safe during pregnancy and breastfeeding.",
+    "PCOS-related hirsutism increases risks of gestational diabetes, hypertension and preterm birth.",
+    "Newborn girls with congenital adrenal hyperplasia may have ambiguous genitalia and salt-wasting.",
+    "Children with precocious puberty show early pubic hair, accelerated growth and advanced bone age.",
+    "Older women with new hirsutism need evaluation for ovarian or adrenal tumours.",
+    "HIV itself does not cause hirsutism; some antiretrovirals cause fat redistribution that may mimic androgen excess."
+   ],
+   "t": [
+    {
+     "a": "Pelvic ultrasound",
+     "b": "Polycystic ovarian morphology supports PCOS but is not diagnostic alone."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most hirsutism cannot be prevented, but early treatment limits progression and improves quality of life. There is no vaccine.",
+   "b": [
+    "Primary prevention: maintain healthy weight and treat PCOS early to reduce androgen excess.",
+    "Secondary prevention: review every 3-6 months to assess hair growth, menstrual cycles and metabolic health.",
+    "Tertiary prevention: treat anxiety and depression and offer cosmetic options such as laser therapy.",
+    "No vaccination prevents hirsutism or its endocrine causes.",
+    "Screening: check blood pressure, weight, glucose and lipids regularly in women with PCOS.",
+    "Public health: educate communities that excess facial hair is a medical sign, not poor hygiene, to reduce stigma.",
+    "Prognosis is good with treatment; hair improvement takes at least 6 months because hair cycles are slow."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapid onset of severe virilisation (deepening voice, clitoromegaly) – suggests adrenal tumour.",
-  "New hypertension with hirsutism – evaluate for Cushing or adrenal hyperplasia."
+  "Rapid virilisation",
+  "Deepening voice",
+  "Clitoromegaly",
+  "Sudden onset hirsutism",
+  "Palpable pelvic or abdominal mass",
+  "Severe acne with scarring",
+  "Signs of Cushing syndrome"
  ],
  "faq": [
   {
-   "q": "Why does weight loss improve hirsutism?",
-   "a": "It reduces insulin levels, decreasing ovarian androgen production and increasing SHBG."
+   "q": "What is hirsutism?",
+   "a": "Excess terminal hair growth in women in a male pattern, such as upper lip, chin, chest, back and lower abdomen."
   },
   {
-   "q": "Can men have hirsutism?",
-   "a": "Men normally have terminal hair; excessive facial/body hair is not termed hirsutism but may indicate androgen excess."
+   "q": "What is the most common cause?",
+   "a": "Polycystic ovary syndrome, especially when associated with oligomenorrhoea, acne and obesity."
   },
   {
-   "q": "Is a high Ferriman‑Gallwey score alone diagnostic?",
-   "a": "No – it indicates phenotype; biochemical testing is needed to find the cause."
+   "q": "When are hormones measured?",
+   "a": "When hirsutism is severe, progressive, rapid or accompanied by virilisation, oligomenorrhoea or galactorrhoea."
   }
  ],
  "exam": [
-  "A 24‑year‑old woman with oligomenorrhoea and Ferriman‑Gallwey 12 – what is your next diagnostic step? — Order serum total testosterone and DHEAS to differentiate ovarian vs adrenal source.",
-  "How does combined oral contraceptive therapy reduce hirsutism? — Increases SHBG, lowers free testosterone, and suppresses LH‑driven ovarian androgen production.",
-  "A patient on spironolactone becomes pregnant – what should you do? — Stop spironolactone immediately; counsel on contraception before starting anti‑androgen therapy.",
-  "Explain why a low‑dose metformin can improve hirsutism in PCOS. — Improves insulin sensitivity, lowers insulin‑stimulated ovarian androgen synthesis.",
-  "What feature distinguishes adrenal virilising tumour from PCOS? — Rapid onset, severe virilisation, markedly elevated DHEAS (> 15 µmol/L) and possible hypertension.",
-  "In a rural clinic without hormone assays, how would you screen for androgen excess? — Use Ferriman‑Gallwey scoring, assess menstrual pattern, BMI, and blood pressure; treat empirically with COCs if no contraindication.",
-  "Why is hypertrichosis not classified as hirsutism? — Because hair growth is diffuse and not androgen‑dependent.",
-  "A woman with hirsutism has normal testosterone but elevated 17‑hydroxyprogesterone – what is the likely diagnosis? — Non‑classic congenital adrenal hyperplasia."
+  "How do you distinguish hirsutism from hypertrichosis? — Hirsutism is excess terminal hair in androgen-dependent areas in women; hypertrichosis is increased hair anywhere not necessarily androgen dependent.",
+  "What initial history and examination should be performed? — Ask about onset, progression, menstrual pattern, virilisation, medications and family history; examine hair distribution, BMI, thyroid, breasts for galactorrhoea and abdomen and pelvis.",
+  "Which blood tests are first-line in low-resource settings? — Serum total testosterone and prolactin; add thyroid-stimulating hormone if thyroid symptoms are present.",
+  "What testosterone level suggests an androgen-secreting tumour? — 250 or more nanograms per decilitre, equivalent to 8.7 or more nanomoles per litre.",
+  "How is polycystic ovary syndrome diagnosed clinically? — Oligomenorrhoea or amenorrhoea, clinical or biochemical hyperandrogenism, and exclusion of other causes; ultrasound may show polycystic ovaries.",
+  "Why is dexamethasone suppression testing used? — To screen for Cushing syndrome when there are central obesity, striae, hypertension, proximal weakness or rapid hirsutism progression.",
+  "When should imaging be requested? — For testosterone 250 or more nanograms per decilitre, rapid virilisation, or suspected ovarian or adrenal tumour; ultrasound pelvis first, then CT adrenal if indicated.",
+  "Why avoid combined hormonal contraception in a woman with migraine with aura? — It increases stroke risk; use progestogen-only methods or non-hormonal anti-androgen options where available.",
+  "What is the role of mechanical hair removal? — Shaving, waxing, depilatory creams or laser reduce visible hair but do not correct the endocrine cause.",
+  "When should referral to endocrinology or gynaecology be sought? — For testosterone 250 or more nanograms per decilitre, rapid virilisation, treatment failure, infertility or suspected tumour."
+ ],
+ "mcqs": [
+  {
+   "q": "A 27-year-old woman has six months of oligomenorrhoea, acne and coarse dark hair on the chin and lower abdomen. Serum testosterone is 3.5 nmol/L with reference range below 2.0 nmol/L. Which mechanism best explains excess terminal hair growth?",
+   "o": [
+    "Testosterone converted by 5-alpha-reductase to dihydrotestosterone acting on hair follicles",
+    "Prolactin directly stimulating hair follicles",
+    "Thyroid hormone increasing hair follicle sensitivity",
+    "Cortisol converting vellus hair to terminal hair",
+    "Insulin suppressing androgen production"
+   ],
+   "a": 0,
+   "e": "Testosterone is converted to dihydrotestosterone, a potent androgen that acts on hair follicles to produce terminal hair. Prolactin, thyroid hormone and cortisol do not directly cause this pattern, and insulin does not suppress androgen production."
+  },
+  {
+   "q": "A woman with hirsutism and irregular periods has normal thyroid function and no galactorrhoea. Which initial serum hormone measurement is most useful to confirm androgen excess?",
+   "o": [
+    "Total serum testosterone",
+    "Serum prolactin",
+    "Serum TSH",
+    "Serum aldosterone",
+    "Serum cortisol"
+   ],
+   "a": 0,
+   "e": "Total serum testosterone is the initial useful measurement for biochemical hyperandrogenism. Prolactin and TSH assess other causes of menstrual disturbance, while aldosterone and cortisol are not first-line tests for hirsutism."
+  },
+  {
+   "q": "Which examination finding supports a diagnosis of polycystic ovary syndrome in a woman with hirsutism?",
+   "o": [
+    "Obesity with central fat distribution",
+    "Galactorrhoea",
+    "Pallor",
+    "Jaundice",
+    "Lymphadenopathy"
+   ],
+   "a": 0,
+   "e": "Central obesity is associated with polycystic ovary syndrome and insulin resistance. Galactorrhoea suggests prolactin excess, while pallor, jaundice and lymphadenopathy are not typical features of this syndrome."
+  },
+  {
+   "q": "A patient has marked hirsutism, rapid onset over three months, and a palpable abdominal mass. Which condition is most concerning?",
+   "o": [
+    "Androgen-secreting ovarian tumour",
+    "Polycystic ovary syndrome",
+    "Non-classical congenital adrenal hyperplasia",
+    "Hypothyroidism",
+    "Cushing disease"
+   ],
+   "a": 0,
+   "e": "Rapidly progressive hirsutism with a pelvic or abdominal mass raises concern for an androgen-secreting ovarian tumour. Polycystic ovary syndrome usually has gradual onset, and the other options do not typically present with a mass."
+  },
+  {
+   "q": "Which ultrasound finding supports polycystic ovary syndrome in a woman with hirsutism and oligomenorrhoea?",
+   "o": [
+    "Polycystic ovarian morphology",
+    "Normal ovarian volume",
+    "Single dominant cyst",
+    "Simple para-ovarian cyst",
+    "Absent ovaries"
+   ],
+   "a": 0,
+   "e": "Polycystic ovarian morphology on ultrasound supports the diagnosis when combined with clinical and biochemical hyperandrogenism. A single dominant cyst, para-ovarian cyst or absent ovaries does not support this diagnosis."
+  },
+  {
+   "q": "A woman with hirsutism has central obesity, facial plethora, proximal muscle weakness and irregular periods. Which endocrine condition should be considered?",
+   "o": [
+    "Cushing syndrome",
+    "Polycystic ovary syndrome",
+    "Hypothyroidism",
+    "Hyperprolactinaemia",
+    "Primary aldosteronism"
+   ],
+   "a": 0,
+   "e": "Central obesity, facial plethora, proximal muscle weakness and menstrual irregularity suggest hypercortisolism. Polycystic ovary syndrome does not typically cause facial plethora or proximal myopathy, and the other options do not explain this cluster."
+  },
+  {
+   "q": "A 27-year-old woman has oligomenorrhoea, hirsutism and acne for six months. Serum testosterone is 3.5 nmol/L with reference less than 2.0 nmol/L. Which is the most likely diagnosis?",
+   "o": [
+    "Cushing syndrome",
+    "Polycystic ovary syndrome",
+    "Prolactinoma",
+    "Hypothyroidism",
+    "Congenital adrenal hyperplasia"
+   ],
+   "a": 1,
+   "e": "Oligomenorrhoea, hirsutism, acne and testosterone above the reference range fit polycystic ovary syndrome. Cushing syndrome would need additional features such as central obesity and striae. Prolactinoma typically causes galactorrhoea. Hypothyroidism causes menstrual change but not marked hirsutism. Congenital adrenal hyperplasia is less likely without virilisation or early onset."
+  },
+  {
+   "q": "A patient with polycystic ovary syndrome and hirsutism requests combined oral contraceptive pills. Which finding is a contraindication to combined hormonal contraception?",
+   "o": [
+    "Body mass index 28 kg/m2",
+    "Age 32 years",
+    "Migraine with aura",
+    "Mild acne",
+    "Family history of diabetes"
+   ],
+   "a": 2,
+   "e": "Migraine with aura is a contraindication because of increased stroke risk with estrogen-containing pills. Raised BMI, age over 35 without other risk factors, acne and family history of diabetes are not absolute contraindications."
+  },
+  {
+   "q": "A woman with hirsutism has a testosterone level of 8 nmol/L and a rapidly progressive onset over three months. Which condition should be suspected most strongly?",
+   "o": [
+    "Polycystic ovary syndrome",
+    "Androgen-secreting tumour",
+    "Hypothyroidism",
+    "Cushing syndrome",
+    "Nonclassic congenital adrenal hyperplasia"
+   ],
+   "a": 1,
+   "e": "A markedly raised testosterone with rapid onset suggests an androgen-secreting tumour. Polycystic ovary syndrome usually has gradual onset and lower testosterone elevations. Hypothyroidism does not cause marked hyperandrogenism. Cushing syndrome requires characteristic features. Nonclassic congenital adrenal hyperplasia usually has gradual onset."
+  },
+  {
+   "q": "Which examination finding should be specifically assessed when evaluating a woman with hirsutism?",
+   "o": [
+    "Galactorrhoea",
+    "Clubbing",
+    "Koilonychia",
+    "Pitting oedema",
+    "Tender lymph nodes"
+   ],
+   "a": 0,
+   "e": "Galactorrhoea suggests prolactin excess, which can cause menstrual disturbance and hirsutism. Clubbing, koilonychia, pitting oedema and tender lymph nodes are not part of routine hirsutism assessment."
+  },
+  {
+   "q": "A 16-year-old girl has hirsutism and primary amenorrhoea. Which special consideration is most important?",
+   "o": [
+    "Start combined oral contraceptive pills immediately",
+    "Assess for disorders of sex development",
+    "Measure fasting glucose only",
+    "Advise weight loss alone",
+    "Refer for ovarian drilling"
+   ],
+   "a": 1,
+   "e": "Primary amenorrhoea with hirsutism in an adolescent requires assessment for disorders of sex development and other causes of androgen excess. Combined pills should not be started before diagnosis. Glucose measurement and weight advice are not sufficient alone. Ovarian drilling is not first-line management."
+  },
+  {
+   "q": "A woman with polycystic ovary syndrome and hirsutism is planning pregnancy. Which management is appropriate before conception?",
+   "o": [
+    "Continue combined oral contraceptive pills",
+    "Stop combined oral contraceptive pills and use folic acid",
+    "Start metformin for all patients",
+    "Start spironolactone",
+    "Advise against pregnancy permanently"
+   ],
+   "a": 1,
+   "e": "Combined oral contraceptive pills should be stopped before conception, and folic acid should be started. Metformin is not indicated for all patients. Spironolactone is teratogenic and must be avoided. Pregnancy is not contraindicated solely because of polycystic ovary syndrome."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the primary hormonal abnormality in polycystic ovary syndrome that leads to hirsutism?",
+   "marks": 5,
+   "answer": "In PCOS the ovaries produce excess androgen, mainly testosterone, often with an elevated LH to FSH ratio; this excess drives terminal hair growth."
+  },
+  {
+   "q": "Which clinical scoring system is used to quantify hirsutism and what score indicates abnormal hair growth?",
+   "marks": 5,
+   "answer": "The Ferriman‑Gallwey score assesses nine body sites; a total of 8 or more points is considered abnormal in most ethnic groups."
+  },
+  {
+   "q": "Name two non‑PCOS endocrine disorders that can present with hirsutism and a key distinguishing feature for each.",
+   "marks": 5,
+   "answer": "Congenital adrenal hyperplasia – often presents with elevated 17‑hydroxyprogesterone; Cushing syndrome – shows central obesity, striae, and cortisol excess."
+  },
+  {
+   "q": "What first‑line investigations should be ordered for a woman with new‑onset hirsutism in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Serum total testosterone, 17‑hydroxyprogesterone, TSH, prolactin, fasting glucose, and pelvic ultrasound if available."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the approach to a woman presenting with hirsutism in a low‑resource East African hospital, covering causes, pathophysiology, clinical features, investigations and management.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Identify common etiologies: PCOS (most frequent), congenital adrenal hyperplasia, adrenal tumours, Cushing syndrome, thyroid disease, medication‑induced androgen excess. Exclude physiological hair patterns. **Pathophysiology (5 marks)** Androgen excess (testosterone, DHEAS) is converted by 5α‑reductase to dihydrotestosterone, which binds hair‑follicle receptors, prolonging the anagen phase and producing terminal hair. **Clinical Features (3 marks)** Excess terminal hair in androgen‑dependent areas (upper lip, chin, chest, abdomen, back). May accompany oligomenorrhoea, acne, obesity, acanthosis nigricans, or signs of cortisol excess. **Investigations (4 marks)** In low‑resource settings prioritize: serum total testosterone, 17‑hydroxyprogesterone, TSH, prolactin, fasting glucose, and a basic pelvic ultrasound if possible. Use Ferriman‑Gallwey score to document severity. **Management (3 marks)** Address underlying cause: lifestyle modification for PCOS, glucocorticoids for congenital adrenal hyperplasia, surgery for adrenal tumour. Offer combined oral contraceptives to suppress ovarian androgen production and provide menstrual regulation. Provide patient education on hair‑removal techniques (shaving, plucking) and psychosocial support."
+  },
+  {
+   "q": "Explain how limited resources influence the diagnostic work‑up and treatment choices for hirsutism, and propose practical strategies to optimise care in such settings.",
+   "marks": 20,
+   "answer": "**Resource Constraints (5 marks)** Limited laboratory panels, imaging, and specialist referrals restrict comprehensive endocrine testing; cost and availability of hormonal assays are major barriers. **Adapted Diagnostic Work‑up (5 marks)** Use a stepwise algorithm: start with clinical scoring and basic labs (testosterone, TSH, fasting glucose). Reserve 17‑hydroxyprogesterone for patients with ambiguous findings or family history of adrenal disease. Ultrasound only if pelvic pathology is suspected. **Treatment Prioritisation (5 marks)** First‑line therapy should be inexpensive and widely available: lifestyle modification (weight loss, diet, exercise) for PCOS; low‑dose combined oral contraceptives for menstrual regulation and androgen suppression. If contraceptives are contraindicated, consider metformin for insulin resistance. **Practical Strategies (5 marks)** Train nurses to perform Ferriman‑Gallwey scoring and basic counselling. Use generic oral contraceptives rather than brand names. Establish referral pathways for suspected tumours. Provide patient‑led hair‑removal education using locally available tools (wax, razors)."
+  }
  ],
  "related": [
   "Polycystic ovary syndrome",
+  "Hyperandrogenism",
+  "Oligomenorrhoea",
+  "Amenorrhoea",
+  "Infertility",
   "Cushing syndrome",
   "Congenital adrenal hyperplasia",
-  "Adrenal tumour",
-  "Insulin resistance",
-  "Androgen receptor sensitivity"
+  "Androgen-secreting tumour"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-03",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

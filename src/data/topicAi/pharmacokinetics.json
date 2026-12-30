@@ -1,151 +1,423 @@
 {
  "medical": true,
- "title": "Pharmacokinetics for Clinicians",
+ "clinicalScope": "Pharmacokinetics in adult patients in East African and other low-resource hospitals.",
+ "title": "Pharmacokinetics Study Page",
  "subject": "Pharmacology",
- "summary": "Pharmacokinetics describes how the body absorbs, distributes, metabolises and excretes drugs. Understanding each step guides dosing, drug choice and monitoring, especially where tests are limited.",
+ "summary": "Pharmacokinetics is what the body does to a drug. It covers absorption, distribution, metabolism and excretion. These steps determine how much drug reaches its target and how long it stays there.",
  "aka": [
-  "ADME"
+  "ADME",
+  "Drug disposition"
+ ],
+ "glance": [
+  {
+   "a": "Absorption",
+   "b": "Drug entry into the bloodstream from the site of administration."
+  },
+  {
+   "a": "Distribution",
+   "b": "Movement of drug from blood into body tissues and fluids."
+  },
+  {
+   "a": "Metabolism",
+   "b": "Chemical alteration of drug, mainly in the liver."
+  },
+  {
+   "a": "Excretion",
+   "b": "Removal of drug from the body, mainly by the kidneys."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Pharmacokinetics (PK) is the study of the time‑course of a drug in the body: absorption, distribution, metabolism and excretion (ADME). It is not a disease to diagnose, but a framework to interpret drug levels and clinical response.",
+   "h": "Drug class and classification",
+   "p": "Drugs are grouped by how the body handles them and by their therapeutic effect.",
    "b": [
-    "Absorption – how quickly and how much drug reaches systemic circulation.",
-    "Distribution – movement from blood to tissues; influenced by protein binding and tissue affinity.",
-    "Metabolism – biotransformation, mainly in liver, via CYP enzymes.",
-    "Excretion – removal, primarily renal, sometimes biliary."
+    "Absorption classifies drugs by route such as oral, intravenous or intramuscular.",
+    "Distribution classifies drugs by lipid solubility and plasma protein binding.",
+    "Metabolism classifies drugs by liver enzyme pathways such as oxidation or conjugation.",
+    "Excretion classifies drugs by renal clearance or biliary elimination.",
+    "Therapeutic class groups drugs by effect such as antibiotic or antihypertensive."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Variations in PK arise from patient factors, disease states and drug interactions.",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "Prototype drugs show the typical pharmacokinetic features of their class.",
    "b": [
-    "Age: neonates have immature metabolism; elderly have reduced renal clearance.",
-    "Malnutrition or hypoalbuminaemia → lower protein binding, higher free drug.",
-    "Renal failure → reduced excretion of renally cleared drugs.",
-    "Hepatic disease (e.g., hepatitis B, cirrhosis) → slower metabolism.",
-    "Concurrent CYP inducers (rifampicin, carbamazepine) or inhibitors (ritonavir, cobicistat).",
-    "Herbal remedies (e.g., St. John’s wort) that induce CYP3A4."
+    "Penicillin G shows poor oral absorption due to acid destruction in the stomach.",
+    "Morphine shows high first-pass metabolism after oral dosing.",
+    "Warfarin shows high plasma protein binding and a narrow therapeutic range.",
+    "Gentamicin shows poor oral absorption and is given parenterally for systemic infection.",
+    "Diazepam shows high lipid solubility and rapid entry into the brain."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinically, abnormal PK shows up as unexpected drug efficacy or toxicity.",
+   "h": "Mechanism of action",
+   "p": "Pharmacokinetics does not describe drug action at the target; it describes drug movement.",
    "b": [
-    "Sub‑therapeutic response despite correct dosing → poor absorption or rapid metabolism.",
-    "Adverse effects at standard dose → reduced clearance or drug‑drug interaction.",
-    "Fluctuating drug levels in chronic therapy → erratic adherence or variable organ function."
+    "Absorption depends on drug solubility, surface area and blood flow at the site.",
+    "Distribution depends on blood flow, capillary permeability and tissue binding.",
+    "Metabolism changes lipid-soluble drugs into more water-soluble compounds.",
+    "Excretion removes unchanged drug or metabolites through urine or bile.",
+    "Half-life is the time for plasma concentration to fall by half."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pharmacokinetics",
+   "p": "The four phases are absorption, distribution, metabolism and excretion.",
+   "b": [
+    "Oral absorption varies with food, gastric pH and gut motility in individual patients.",
+    "Inflamed meninges increase drug penetration into the cerebrospinal fluid.",
+    "Liver disease can reduce metabolism and raise drug toxicity risk.",
+    "Kidney disease reduces excretion and may require dose adjustment or longer intervals.",
+    "Enzyme inducers speed metabolism and lower drug levels; inhibitors slow it and raise levels."
+   ],
    "t": [
     {
-     "a": "Therapeutic drug monitoring (TDM) level",
-     "b": "Is the drug concentration within the therapeutic window? – Guides dose adjustment; if unavailable, use clinical response and renal/hepatic function tests."
+     "a": "Plasma drug level",
+     "b": "Measures concentration to guide dosing when the drug has a narrow therapeutic range."
     },
     {
-     "a": "Serum creatinine & eGFR",
-     "b": "What is renal clearance? – Determines need to reduce dose of renally cleared drugs; if lab not available, use urine output and creatinine dipstick trends."
-    },
-    {
-     "a": "Liver function tests (ALT, AST, bilirubin)",
-     "b": "How well is hepatic metabolism likely? – High enzymes suggest induction; elevated bilirubin may signal cholestasis affecting excretion."
-    },
-    {
-     "a": "Albumin level",
-     "b": "What proportion of drug is protein‑bound? – Low albumin raises free drug, increasing toxicity risk."
-    },
-    {
-     "a": "Medication history (including OTC and herbal)",
-     "b": "Are there interacting agents? – Identifies CYP inhibitors/inducers that alter PK."
+     "a": "Creatinine clearance",
+     "b": "Estimates kidney function to adjust doses of renally cleared drugs."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Failure to recognise PK alterations can lead to severe toxicity or treatment failure.",
+   "h": "Pharmacodynamics",
+   "p": "Pharmacodynamics is what a drug does to the body, including receptor binding, signal transduction and dose-response effects. It explains therapeutic action and toxicity risk.",
    "b": [
-    "Acute kidney injury while on aminoglycosides → ototoxicity.",
-    "Hepatic failure with high‑dose paracetamol → fulminant liver injury.",
-    "Ritonavir boosting of protease inhibitors in TB co‑infection without dose adjustment → supratherapeutic levels and cardiac toxicity."
+    "Agonists activate receptors; antagonists block them without producing an effect.",
+    "Partial agonists produce a submaximal response even at full receptor occupancy.",
+    "The therapeutic window is the dose range between efficacy and unacceptable toxicity.",
+    "Dose-response curves show potency as the concentration needed for half-maximal effect.",
+    "Signal transduction converts receptor binding into cellular responses such as enzyme activation or ion channel opening.",
+    "Drug-receptor affinity determines how tightly a drug binds; efficacy determines the maximum response produced."
    ]
   },
   {
-   "h": "Management",
-   "p": "Adjust drug choice or dose based on the identified PK abnormality; monitor clinically and with TDM where possible.",
+   "h": "Indications and clinical selection",
+   "p": "Pharmacokinetic principles guide drug choice and dosing based on absorption, distribution, metabolism and excretion. They are especially important when laboratory monitoring is limited.",
    "b": [
-    "If renal clearance <30 mL/min, halve dose or extend interval for drugs like gentamicin, vancomycin.",
-    "For CYP3A4 inhibition (ritonavir, cobicistat), avoid co‑administered drugs metabolised by the same pathway (e.g., certain statins).",
-    "When absorption is unreliable (vomiting, diarrhoea), use parenteral route or drugs with good oral bioavailability.",
-    "In hypoalbuminaemia, prefer drugs with low protein binding or monitor free drug levels."
+    "Choose oral drugs when absorption is reliable and the patient can swallow safely.",
+    "Use intravenous drugs when rapid onset or complete bioavailability is required.",
+    "Adjust doses in renal impairment because reduced excretion raises drug exposure and toxicity risk.",
+    "Consider hepatic metabolism when selecting drugs extensively cleared by the liver.",
+    "Account for protein binding when only the unbound drug is active and displacement can increase effect.",
+    "Select drugs with predictable pharmacokinetics where therapeutic drug monitoring is unavailable."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑assess organ function and drug levels after any change in clinical status.",
+   "h": "Contraindications and precautions",
+   "p": "Avoid or modify drugs when pharmacokinetic factors make toxicity likely or when the drug can worsen organ dysfunction.",
    "b": [
-    "Repeat TDM after dose adjustment or when new interacting drug started.",
-    "Educate patients on avoiding herbal supplements that induce CYP enzymes.",
-    "Document renal and hepatic function trends in the chart for future prescribing."
+    "Avoid renally excreted drugs in severe renal impairment unless dose is reduced and monitored.",
+    "Use caution in hepatic impairment for drugs with extensive first-pass metabolism.",
+    "Avoid drugs with narrow therapeutic windows when monitoring cannot be performed.",
+    "Exercise caution in pregnancy because placental transfer exposes the fetus to active drug.",
+    "Use caution in elderly patients due to reduced renal clearance and altered body composition.",
+    "Avoid drugs in known hypersensitivity regardless of pharmacokinetic profile."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Pharmacodynamics – the study of what the drug does to the body (effect, mechanism, dose‑response). PK and PD together determine overall drug response.",
+   "h": "Adverse effects and toxicity",
+   "p": "Toxicity often results from excessive drug exposure caused by impaired excretion, metabolism or drug interactions. Recognition depends on knowing expected pharmacokinetic behaviour.",
    "b": [
-    "PK = ADME; PD = receptor binding, efficacy, potency."
+    "Accumulation occurs when excretion is slower than dosing, raising steady-state concentrations.",
+    "Enzyme inhibition increases levels of co-administered drugs metabolised by the same pathway.",
+    "Enzyme induction lowers drug levels and may cause treatment failure.",
+    "Drug displacement from plasma proteins transiently increases free, active drug concentration.",
+    "Therapeutic drug monitoring guides dosing for drugs with narrow therapeutic windows.",
+    "Signs of toxicity vary by drug and may include nausea, confusion, arrhythmia or organ injury."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory values may not reflect the active drug fraction.",
+   "h": "Interactions",
+   "p": "Pharmacokinetic interactions change how much drug reaches the body or how quickly it is removed. This can raise toxicity or reduce effect.",
    "b": [
-    "Total drug concentration can appear therapeutic while free drug is toxic in hypoalbuminaemia.",
-    "Serum creatinine may be normal in early renal injury; urine output and electrolytes give a fuller picture."
+    "Enzyme inducers speed metabolism of other drugs, lowering their blood concentration and effect.",
+    "Enzyme inhibitors slow metabolism, raising blood concentration and risk of toxicity.",
+    "Drugs competing for plasma protein binding can displace each other and increase free active drug.",
+    "One drug can alter another drug's absorption by changing gut pH or motility.",
+    "Renal drugs that share secretion pathways can reduce each other's excretion and raise levels.",
+    "Induction may take days to develop; inhibition can begin after the first dose."
+   ]
+  },
+  {
+   "h": "Monitoring and special populations",
+   "p": "Monitoring checks whether drug levels stay within the range that works without harm. Kidney or liver disease, pregnancy, age and obesity change drug handling.",
+   "b": [
+    "Measure trough levels before the next dose for drugs with narrow therapeutic ranges.",
+    "Check renal function before and during drugs cleared by the kidneys.",
+    "Check liver enzymes when hepatotoxic drugs are used long term.",
+    "Reduced kidney clearance raises drug levels and toxicity risk.",
+    "Reduced liver metabolism prolongs drug action and increases adverse effects.",
+    "Pregnancy increases plasma volume and renal blood flow, often lowering drug concentration.",
+    "Older adults often have lower kidney function and lean mass, altering distribution and clearance.",
+    "Obesity changes volume of distribution for fat-soluble versus water-soluble drugs."
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Stewardship means choosing the right drug, dose and duration to protect future patients. Poor exposure can select resistant organisms.",
+   "b": [
+    "Subtherapeutic doses allow microbes to survive and develop resistance.",
+    "Use narrow-spectrum drugs when the pathogen is known.",
+    "Do not extend courses beyond the needed duration without indication.",
+    "Review therapy after culture results and stop unnecessary drugs.",
+    "Avoid duplicate drugs with the same mechanism.",
+    "Follow local antimicrobial guidelines based on resistance patterns.",
+    "Teach patients to complete the prescribed course.",
+    "Document indication, dose and review date for every prescription."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask how absorption, distribution, metabolism and excretion change drug effect. Link patient factors to dose and monitoring.",
+   "b": [
+    "Define pharmacokinetics as what the body does to the drug.",
+    "List absorption, distribution, metabolism and excretion as the four phases.",
+    "Explain how liver disease reduces first-pass metabolism and raises bioavailability.",
+    "Explain how kidney failure reduces excretion and raises drug levels.",
+    "Describe enzyme induction as lower drug effect and inhibition as higher toxicity risk.",
+    "Connect protein binding displacement to increased free drug and effect."
+   ],
+   "t": [
+    {
+     "a": "Trough level",
+     "b": "Lowest blood concentration before next dose; guides dose adjustment."
+    },
+    {
+     "a": "Peak level",
+     "b": "Highest blood concentration after dose; checks efficacy and toxicity."
+    },
+    {
+     "a": "Renal function test",
+     "b": "Estimates clearance; lower clearance means lower dose or longer interval."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly rising creatinine while on nephrotoxic drugs",
-  "Signs of drug‑induced organ failure (e.g., jaundice, arrhythmia) despite therapeutic dosing",
-  "Severe unexplained bleeding after starting a CYP inhibitor"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does ritonavir boost other protease inhibitors?",
-   "a": "At low doses ritonavir strongly inhibits CYP3A4, slowing metabolism of co‑administered protease inhibitors and raising their plasma levels."
+   "q": "What is pharmacokinetics?",
+   "a": "What the body does to a drug: absorption, distribution, metabolism and excretion."
   },
   {
-   "q": "Can I rely on a single drug level for dosing?",
-   "a": "One level gives a snapshot; combine with timing of dose, renal/hepatic function and clinical response for safe adjustment."
+   "q": "How does pharmacokinetics differ from pharmacodynamics?",
+   "a": "Pharmacokinetics describes drug movement through the body; pharmacodynamics describes what the drug does to the body."
   },
   {
-   "q": "What if TDM is unavailable?",
-   "a": "Use surrogate markers (e.g., symptom control, organ function tests) and adjust dose conservatively, watching for toxicity."
+   "q": "Why does pharmacokinetics matter in low-resource hospitals?",
+   "a": "It guides drug choice, dosing and monitoring when laboratory tests are limited."
   }
  ],
  "exam": [
-  "A patient with TB on rifampicin develops loss of seizure control on carbamazepine — what PK principle explains this and how should you manage it? — Recognise rifampicin is a CYP3A4 inducer, lowers carbamazepine levels; increase carbamazepine dose or switch to a non‑induced antiepileptic.",
-  "You start high‑dose paracetamol in a malnourished patient with low albumin; what PK concern arises and what monitoring is needed? — Reduced protein binding raises free drug; monitor liver enzymes and avoid exceeding 4 g/day.",
-  "A child with malaria receives quinine intravenously; renal function is unknown. Which PK parameter is most critical to watch and why? — Renal excretion of quinine metabolites; monitor urine output and signs of nephrotoxicity, adjust dose if renal failure emerges.",
-  "Why is dose adjustment of aminoglycosides required in patients with acute kidney injury? — Aminoglycosides are cleared renally; impaired clearance leads to accumulation and ototoxicity; use TDM or extend dosing interval.",
-  "Explain why a patient on warfarin develops a sudden rise in INR after starting an herbal supplement. — The supplement likely inhibits CYP2C9, reducing warfarin metabolism; check INR more frequently and hold or reduce warfarin dose.",
-  "In a patient with cirrhosis, why might a standard dose of a CYP3A4‑metabolised antiretroviral cause toxicity? — Decreased hepatic metabolism raises plasma levels; consider dose reduction or alternative drug not reliant on CYP3A4.",
-  "How does hypoalbuminaemia alter the interpretation of total drug concentrations? — Total level may appear therapeutic while free (active) fraction is high; assess free drug if available or monitor for toxicity.",
-  "When is it appropriate to switch from oral to parenteral therapy based on PK considerations? — Unreliable absorption (vomiting, diarrhoea, gut oedema) or need for rapid therapeutic levels; choose a drug with good IV formulation."
+  "Define absorption — how quickly and how much drug reaches systemic circulation.",
+  "Define distribution — movement of drug from blood into tissues, affected by blood flow, protein binding and barriers such as the blood-brain barrier.",
+  "Define metabolism — chemical alteration of a drug, mainly in the liver, often to make it easier to excrete.",
+  "Define excretion — removal of drug from the body, mainly by the kidneys or in bile.",
+  "What is enzyme induction — increased production of drug-metabolising enzymes, which can lower the effect of co-administered drugs.",
+  "What is enzyme inhibition — reduced activity of drug-metabolising enzymes, which can raise drug levels and toxicity.",
+  "How does renal impairment affect drug clearance — reduced excretion can raise drug levels and require dose adjustment or drug avoidance.",
+  "Why avoid certain drugs in pregnancy — pharmacokinetic changes and potential fetal harm require careful drug selection.",
+  "What distinguishes pharmacokinetics from pharmacodynamics — body's effect on drug versus drug's effect on body.",
+  "How does inflammation affect cerebrospinal fluid penetration — inflamed meninges can increase drug entry into cerebrospinal fluid."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe malnutrition and low serum albumin receives a highly protein-bound drug. Which pharmacokinetic parameter is most likely increased compared with a well-nourished patient?",
+   "o": [
+    "Volume of distribution",
+    "Renal clearance",
+    "Hepatic extraction ratio",
+    "Oral bioavailability",
+    "Half-life"
+   ],
+   "a": 0,
+   "e": "Low albumin raises free drug fraction, allowing more drug to leave plasma and enter tissues, increasing volume of distribution. Renal clearance, hepatic extraction, oral bioavailability and half-life are not directly increased by hypoalbuminaemia alone."
+  },
+  {
+   "q": "A patient with chronic kidney disease has reduced glomerular filtration. Which pharmacokinetic process is most directly impaired?",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion",
+    "Bioavailability"
+   ],
+   "a": 3,
+   "e": "Reduced glomerular filtration directly impairs renal excretion of drugs and metabolites. Absorption, distribution, metabolism and bioavailability are not primarily determined by glomerular filtration."
+  },
+  {
+   "q": "An enzyme inducer is started with a drug that is extensively metabolised by hepatic cytochrome P450. What is the expected pharmacokinetic effect?",
+   "o": [
+    "Increased drug clearance",
+    "Decreased drug clearance",
+    "Increased oral bioavailability",
+    "Decreased volume of distribution",
+    "Increased protein binding"
+   ],
+   "a": 0,
+   "e": "Enzyme induction increases hepatic metabolism and therefore drug clearance, lowering plasma concentrations. It does not primarily increase bioavailability, reduce volume of distribution or increase protein binding."
+  },
+  {
+   "q": "A drug penetrates cerebrospinal fluid much better when the meninges are inflamed. Which pharmacokinetic process explains this change?",
+   "o": [
+    "Distribution",
+    "Absorption",
+    "Metabolism",
+    "Excretion",
+    "Bioavailability"
+   ],
+   "a": 0,
+   "e": "Inflammation alters blood-brain barrier permeability, changing movement of drug from blood into cerebrospinal fluid, which is distribution. Absorption, metabolism, excretion and bioavailability are not the primary processes involved."
+  },
+  {
+   "q": "A patient with liver disease has reduced hepatic blood flow. For a high-extraction-ratio drug given orally, what is the expected effect?",
+   "o": [
+    "Increased oral bioavailability",
+    "Decreased oral bioavailability",
+    "No change in bioavailability",
+    "Increased renal excretion",
+    "Decreased volume of distribution"
+   ],
+   "a": 0,
+   "e": "Reduced hepatic blood flow lowers first-pass extraction of a high-extraction drug, increasing oral bioavailability. It does not primarily decrease bioavailability, increase renal excretion or reduce volume of distribution."
+  },
+  {
+   "q": "Which statement best defines pharmacokinetics?",
+   "o": [
+    "What the body does to the drug",
+    "What the drug does to the body",
+    "The study of adverse drug reactions",
+    "The measurement of drug receptor affinity",
+    "The calculation of therapeutic index"
+   ],
+   "a": 0,
+   "e": "Pharmacokinetics describes absorption, distribution, metabolism and excretion of drugs by the body. Pharmacodynamics describes what the drug does to the body, including receptor effects."
+  },
+  {
+   "q": "A patient with severe malaria and impaired consciousness is started on an intravenous drug that penetrates cerebrospinal fluid better when meninges are inflamed. Which pharmacokinetic process best describes this movement from blood into cerebrospinal fluid?",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion",
+    "Bioavailability"
+   ],
+   "a": 1,
+   "e": "Distribution is movement of drug from blood into tissues and body fluids such as cerebrospinal fluid. Absorption is entry into systemic circulation, metabolism is chemical alteration, excretion is removal from the body, and bioavailability is the fraction reaching circulation unchanged."
+  },
+  {
+   "q": "An elderly patient with reduced renal function is prescribed a renally cleared antibiotic. Which pharmacokinetic parameter is most directly affected?",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion",
+    "Bioavailability"
+   ],
+   "a": 3,
+   "e": "Excretion, especially renal clearance, is reduced when kidney function declines. Absorption, distribution and metabolism are not the primary process described by renal drug removal."
+  },
+  {
+   "q": "A patient taking an enzyme-inducing antiepileptic starts combined hormonal contraception. Which pharmacokinetic interaction explains reduced contraceptive effectiveness?",
+   "o": [
+    "Increased absorption",
+    "Increased distribution",
+    "Increased metabolism",
+    "Decreased excretion",
+    "Decreased bioavailability"
+   ],
+   "a": 2,
+   "e": "Enzyme induction increases hepatic metabolism of contraceptive hormones, lowering their concentration. Absorption, distribution and excretion are not the main mechanism of this interaction."
+  },
+  {
+   "q": "A patient with liver failure is prescribed a drug with extensive first-pass metabolism. Which pharmacokinetic change is expected?",
+   "o": [
+    "Decreased absorption",
+    "Decreased distribution",
+    "Increased bioavailability",
+    "Increased renal excretion",
+    "Decreased protein binding"
+   ],
+   "a": 2,
+   "e": "Impaired hepatic first-pass metabolism allows more drug to reach systemic circulation, increasing bioavailability. Absorption, distribution and renal excretion are not the primary change."
+  },
+  {
+   "q": "A patient with low serum albumin is prescribed a highly protein-bound acidic drug. Which pharmacokinetic change is most likely?",
+   "o": [
+    "Increased free drug concentration",
+    "Decreased absorption",
+    "Increased metabolism",
+    "Increased excretion",
+    "Decreased volume of distribution"
+   ],
+   "a": 0,
+   "e": "Low albumin reduces binding sites, increasing the unbound or free drug concentration and potentially increasing effect or toxicity. Absorption, metabolism and excretion are not the primary change."
+  },
+  {
+   "q": "A patient with septic shock has reduced tissue perfusion and is given an oral drug. Which pharmacokinetic process may be reduced?",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion",
+    "Bioavailability"
+   ],
+   "a": 0,
+   "e": "Reduced gastrointestinal perfusion can decrease oral drug absorption into systemic circulation. Distribution, metabolism and excretion are separate pharmacokinetic processes."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define pharmacokinetics and list its four main processes.",
+   "marks": 5,
+   "answer": "Pharmacokinetics is what the body does to a drug. Its four main processes are absorption, distribution, metabolism and excretion. Absorption is movement of drug from the site of administration into the bloodstream. Distribution is movement of drug from blood into tissues. Metabolism is chemical alteration of drug, mainly in the liver. Excretion is removal of drug and metabolites from the body, mainly by the kidneys."
+  },
+  {
+   "q": "State two factors that reduce oral drug absorption in a patient with severe vomiting and dehydration.",
+   "marks": 5,
+   "answer": "Reduced gastrointestinal blood flow from dehydration slows drug uptake. Severe vomiting may expel the drug before absorption is complete. Both lower the amount of drug reaching systemic circulation and can reduce therapeutic effect."
+  },
+  {
+   "q": "Explain why a highly protein-bound drug may cause toxicity in a patient with hypoalbuminaemia.",
+   "marks": 5,
+   "answer": "Hypoalbuminaemia lowers plasma albumin concentration. A highly protein-bound drug has less binding site available, increasing the free active drug fraction. The unbound drug can distribute to tissues and exert greater effect, raising the risk of toxicity even at a standard total drug concentration."
+  },
+  {
+   "q": "Describe how renal impairment affects drug excretion and one way to adjust prescribing.",
+   "marks": 5,
+   "answer": "Renal impairment lowers glomerular filtration and tubular secretion, decreasing drug and metabolite clearance. Drug accumulates in the body, increasing half-life and toxicity risk. Prescribing can be adjusted by reducing the dose or extending the dosing interval based on renal function and local protocol."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss absorption, distribution, metabolism and excretion and how each affects prescribing in low-resource hospitals.",
+   "marks": 20,
+   "answer": "**Absorption (5 marks)** Absorption is how quickly and how much drug reaches the systemic circulation after administration. Oral absorption depends on drug formulation, gastrointestinal blood flow, gastric acidity and presence of food or vomiting. In low-resource settings, limited intravenous access may make oral drugs preferable, but severe vomiting, diarrhoea or dehydration can reduce absorption and require parenteral routes when available. **Distribution (5 marks)** Distribution is movement of drug from blood into tissues. It depends on blood flow, tissue permeability, plasma protein binding and disease states such as inflammation or oedema. Inflamed meninges increase central nervous system penetration of some drugs. Low albumin increases free drug concentration for highly protein-bound drugs, raising effect and toxicity risk. **Metabolism (5 marks)** Metabolism is chemical alteration of drugs, mainly in the liver. Enzyme induction increases metabolism and lowers drug levels; enzyme inhibition decreases metabolism and raises levels. Liver disease reduces metabolic capacity. Drug interactions through enzyme induction or inhibition require dose adjustment and close monitoring. **Excretion (5 marks)** Excretion is removal of drug and metabolites, mainly by the kidneys. Renal impairment reduces clearance and prolongs half-life, causing accumulation and toxicity. Where creatinine testing is unavailable, clinical assessment of urine output, oedema and dehydration guides dosing. Redose during major blood loss or prolonged procedures only when indicated by the drug's pharmacokinetics and local protocol. **Application (5 marks)** Understanding pharmacokinetics guides drug choice, dose, route and monitoring. In settings with limited laboratory tests, prescribers rely on clinical signs of response and toxicity. Safe prescribing requires checking renal and hepatic status, drug interactions, protein binding and adherence before administering treatment."
+  }
  ],
  "related": [
   "Pharmacodynamics",
-  "Therapeutic drug monitoring",
-  "Drug interactions",
-  "Renal dosing adjustments",
-  "Hepatic metabolism",
-  "Protein binding"
+  "Absorption",
+  "Distribution",
+  "Metabolism",
+  "Excretion",
+  "Enzyme induction",
+  "Enzyme inhibition",
+  "Renal clearance"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-01",
+ "kind": "pharmacology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

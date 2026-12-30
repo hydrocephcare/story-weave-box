@@ -1,588 +1,431 @@
 {
  "medical": true,
+ "clinicalScope": "Blood group antigens and Rh status in patients of all ages, especially relevant in low‑resource East African hospitals",
+ "title": "Blood Group Physiology",
  "subject": "Physiology",
- "summary": "Blood groups are surface antigens on red cells that determine compatibility for transfusion and pregnancy. They arise from carbohydrate or protein differences encoded by ABO and Rh genes. Clinicians use group knowledge to prevent hemolysis and manage immune-mediated disease.",
+ "summary": "Blood groups are inherited surface antigens on red cells that determine transfusion compatibility and pregnancy risk. They arise from ABO and Rh gene variants and involve naturally occurring IgM antibodies that do not cross the placenta.",
  "aka": [
   "ABO system",
-  "Rh factor",
-  "blood type"
+  "Rh system"
+ ],
+ "glance": [
+  {
+   "a": "Antigens",
+   "b": "Carbohydrate (ABO) or protein (Rh) markers on red cells"
+  },
+  {
+   "a": "Inheritance",
+   "b": "Codominant ABO, dominant Rh D"
+  },
+  {
+   "a": "Antibodies",
+   "b": "Naturally occurring IgM anti‑A or anti‑B, no placental transfer"
+  },
+  {
+   "a": "Clinical use",
+   "b": "Guide transfusion, prevent hemolytic disease of the newborn"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "The ABO system classifies red cells as A, B, AB or O based on the presence of A and B antigens; the Rh system adds D antigen positivity or negativity.",
+   "h": "Overview and homeostasis",
+   "p": "Blood group antigens are stable components of the red cell membrane that do not change during the lifespan of the cell. They contribute to immune recognition but not to oxygen transport.",
    "b": [
-    "Antigens are inherited codominantly",
-    "Naturally occurring anti‑A or anti‑B IgM antibodies develop early in life"
+    "ABO antigens are carbohydrate chains attached to glycolipids; Rh antigens are integral membrane proteins",
+    "ABO genes reside on chromosome 9q34, Rh genes on chromosome 1p34‑p36",
+    "Each individual expresses two ABO alleles and either D positive or D negative Rh status",
+    "Naturally occurring anti‑A or anti‑B IgM antibodies arise from environmental exposure to bacterial antigens",
+    "These antibodies are low‑affinity, activate complement, and cause intravascular hemolysis if incompatible blood is transfused"
    ]
   },
   {
-   "h": "How it works",
-   "p": "A and B antigens are carbohydrate chains added to the H antigen by specific glycosyltransferases. Rh D is a membrane protein that transports ions.",
+   "h": "Normal physiology step by step",
+   "p": "Red cell production incorporates ABO and Rh antigens during erythropoiesis; the antigens persist unchanged as the cell circulates.",
    "b": [
-    "ABO genes on chromosome 9, Rh genes on chromosome 1",
-    "Antibodies are IgM and do not cross the placenta"
+    "Hematopoietic stem cells differentiate into erythroblasts in bone marrow",
+    "ABO glycosyltransferases add specific sugars to H antigen, forming A or B antigens",
+    "Rh protein complex is inserted into the membrane during reticulocyte maturation",
+    "Mature erythrocytes display the antigen pattern throughout their 120‑day lifespan",
+    "Absence of antigen (e.g., O or Rh‑negative) leaves corresponding natural antibody unbound in plasma"
    ]
   },
   {
-   "h": "Regulation",
-   "p": "Expression of ABO enzymes is tissue‑specific; Rh D expression is regulated during erythropoiesis. No hormonal control is needed for antigen presence.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Antigen expression depends on enzyme activity encoded by ABO alleles and on the presence of RhD protein subunits.",
    "b": [
-    "Gene dosage influences antigen density",
-    "No known acute up‑ or down‑regulation"
+    "A allele encodes N‑acetylgalactosaminyltransferase, converting H antigen to A antigen",
+    "B allele encodes galactosyltransferase, converting H antigen to B antigen",
+    "O allele lacks functional transferase, leaving H antigen unmodified",
+    "RhD protein forms part of a multi‑protein complex that maintains membrane integrity and ion transport",
+    "IgM anti‑A/B binds carbohydrate epitopes, activates C1q and the classical complement cascade"
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Incompatible transfusion or pregnancy can trigger immune hemolysis. Auto‑ or allo‑antibodies may form after sensitisation (transfusion, pregnancy, transplantation).",
+   "h": "Regulation and feedback",
+   "p": "Blood group expression is genetically fixed; regulation occurs at the transcriptional level of ABO and Rh genes, not by physiological feedback.",
    "b": [
-    "Acute hemolytic transfusion reaction: fever, flank pain, dark urine",
-    "Hemolytic disease of the newborn (HDN): maternal anti‑D IgG crosses placenta"
+    "ABO promoter activity varies with allele-specific transcription factors, but once expressed remains constant",
+    "Rh gene dosage influences antigen density; D‑positive heterozygotes have fewer D sites than homozygotes",
+    "No known hormonal or metabolic signals up‑regulate or down‑regulate antigen expression in mature cells",
+    "Maternal IgG anti‑D can cross placenta, causing hemolytic disease of the newborn if fetus is D‑positive",
+    "Clinical practice uses group‑and‑save or cross‑match to anticipate antigen‑antibody incompatibility before transfusion"
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Correct matching prevents life‑threatening hemolysis. Certain groups influence disease risk (e.g., severe malaria in O, thrombosis in non‑O).",
+   "h": "Integration across organ systems",
+   "p": "Blood groups are inherited red-cell surface antigens that determine transfusion and pregnancy compatibility. Immune reactions can damage red cells, kidneys and other organs.",
    "b": [
-    "ABO incompatibility → intravascular hemolysis",
-    "Rh‑negative mother with Rh‑positive fetus → HDN",
-    "Group O higher risk of peptic ulcer disease"
+    "ABO antigens are carbohydrate structures encoded by genes on chromosome 9 and inherited codominantly.",
+    "Rh antigens are protein structures encoded by genes on chromosome 1, with D antigen being most clinically important.",
+    "Naturally occurring anti-A or anti-B IgM antibodies appear early in life and do not cross the placenta.",
+    "IgG anti-D can cross the placenta and cause haemolytic disease of the fetus and newborn.",
+    "Incompatible transfusion triggers acute intravascular haemolysis, releasing haemoglobin that can injure kidneys.",
+    "Compatible blood group and crossmatch prevent haemolysis in bleeding, surgery and obstetric emergencies."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Antigen expression depends on inherited genes and can vary with gene dosage and certain acquired states. Compatibility testing guides safe transfusion.",
+   "b": [
+    "ABO and Rh genes are inherited codominantly, so both parental alleles may express antigen.",
+    "Gene dosage influences antigen density on red cells.",
+    "ABO antigens may be weakly expressed in some neonates and older adults.",
+    "Acquired conditions such as leukaemia can alter red-cell antigen expression.",
+    "ABO grouping uses reagent anti-A and anti-B sera to detect antigens on red cells.",
+    "Rh typing detects D antigen; weak D testing may be needed when reaction is unclear."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Antibody binding to incompatible red-cell antigens causes complement activation, haemolysis and inflammation. Severe reactions can cause shock and kidney injury.",
+   "b": [
+    "ABO-incompatible transfusion causes IgM-mediated acute intravascular haemolysis with complement activation.",
+    "Haemoglobin released from lysed red cells can cause renal tubular injury and acute kidney injury.",
+    "Rh-positive fetal red cells entering an Rh-negative mother can sensitise her to produce IgG anti-D.",
+    "In later pregnancies, maternal IgG anti-D crosses the placenta and destroys fetal Rh-positive red cells.",
+    "Haemolysis raises unconjugated bilirubin, causing jaundice and possible kernicterus in newborns.",
+    "Direct Coombs test detects antibody or complement coating red cells in immune haemolysis."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Transfusion reactions present with fever, pain and dark urine; haemolytic disease presents with jaundice and anaemia in the newborn.",
+   "b": [
+    "Acute haemolytic transfusion reaction causes fever, chills, flank pain and dark or red urine.",
+    "Severe reactions may cause hypotension, bleeding from disseminated intravascular coagulation and renal failure.",
+    "Haemolytic disease of the newborn causes jaundice, anaemia, hepatosplenomegaly and, in severe cases, hydrops fetalis.",
+    "Maternal Rh sensitization is usually asymptomatic in the mother but endangers future Rh-positive pregnancies.",
+    "Delayed haemolytic transfusion reaction presents days later with falling haemoglobin, jaundice and dark urine.",
+    "Blood group and crossmatch are required before transfusion in significant bleeding or suspected haemorrhage."
    ],
    "t": [
     {
-     "a": "ABO typing (forward and reverse)",
-     "b": "Confirms patient’s antigen profile and detects unexpected antibodies; mismatched result means risk of hemolysis"
+     "a": "ABO and Rh grouping",
+     "b": "Identifies red-cell antigens to select compatible donor blood and prevent transfusion reactions."
     },
     {
-     "a": "Rh typing",
-     "b": "Identifies D antigen status; negative result in a pregnant woman triggers anti‑D prophylaxis"
+     "a": "Antibody screen and crossmatch",
+     "b": "Detects unexpected antibodies and confirms donor-recipient compatibility before transfusion."
     },
     {
      "a": "Direct Coombs test",
-     "b": "Detects antibodies bound to patient’s red cells; positive in immune hemolysis or HDN"
+     "b": "Shows antibody or complement on red cells, supporting immune haemolysis such as haemolytic disease of the newborn."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on compatibility principles, transfusion reactions, and prevention of HDN.",
+   "h": "Investigations and interpretation",
+   "p": "Blood groups are red-cell surface antigens that decide whether donated blood is safe for a patient. Testing prevents transfusion reactions and haemolytic disease of the newborn.",
    "b": [
-    "Always perform both forward and reverse ABO typing",
-    "Give anti‑D IgG to Rh‑negative mothers within 72 h of delivery",
-    "If cross‑match unavailable, use O‑negative blood for emergency"
+    "ABO and Rh typing identifies the patient's blood group before transfusion or pregnancy care.",
+    "Group and screen detects unexpected antibodies that could cause haemolysis.",
+    "Crossmatch mixes patient serum with donor red cells to confirm compatibility.",
+    "Direct Coombs test detects antibody or complement coating red cells in immune haemolysis.",
+    "Indirect Coombs test finds free antibodies in serum, important in antenatal screening.",
+    "Haemoglobin and full blood count show anaemia severity when bleeding or haemolysis is suspected."
+   ],
+   "t": [
+    {
+     "a": "ABO and Rh typing",
+     "b": "Answers which blood group the patient has; result names A, B, AB or O and Rh positive or negative."
+    },
+    {
+     "a": "Group and screen",
+     "b": "Answers whether unexpected red-cell antibodies are present; positive result requires antibody identification before blood issue."
+    },
+    {
+     "a": "Crossmatch",
+     "b": "Answers whether donor blood is compatible; incompatible mix causes agglutination or haemolysis."
+    },
+    {
+     "a": "Direct Coombs test",
+     "b": "Answers whether red cells are coated with antibody or complement; positive result supports immune haemolysis."
+    },
+    {
+     "a": "Indirect Coombs test",
+     "b": "Answers whether free antibodies circulate in serum; positive result warns of risk to fetus or transfusion recipient."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Knowing the blood group guides safe transfusion and care of pregnant women with Rh incompatibility. Mismatched blood can destroy red cells and cause shock or kidney injury.",
+   "b": [
+    "Give ABO-identical or compatible red cells in acute bleeding or severe anaemia.",
+    "Use group-and-save when transfusion may be needed but is not urgent.",
+    "Give Rh immunoglobulin to Rh-negative mothers after sensitising events to prevent antibody formation.",
+    "Check maternal and cord blood groups and direct Coombs in newborn jaundice from suspected haemolysis.",
+    "Treat acute haemolytic transfusion reaction by stopping the transfusion and supporting circulation.",
+    "Keep blood-group results available during emergency surgery and obstetric haemorrhage in low-resource hospitals."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Students often think group O can receive any blood or that Rh status matters only in transfusion. These errors can cause dangerous incompatibility.",
+   "b": [
+    "Group O patients can receive only group O red cells, although O is the universal red-cell donor.",
+    "AB patients can receive red cells from any ABO group but are universal plasma donors.",
+    "Anti-A and anti-B are usually IgM and do not cross the placenta; anti-D is IgG and can.",
+    "Rh-negative status does not harm the mother; it risks future Rh-positive pregnancies after sensitisation.",
+    "A positive crossmatch means the unit must not be transfused, not that it can be given slowly.",
+    "Blood group does not change with illness, pregnancy or diet."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask about antigen inheritance, antibody type, compatibility and haemolytic disease of the newborn. State the group, antibody risk and correct blood product clearly.",
+   "b": [
+    "Name the ABO group, Rh type and likely naturally occurring antibodies for each group.",
+    "Explain why group O red cells are used in emergencies when the group is unknown.",
+    "Describe how Rh immunoglobulin prevents sensitisation in Rh-negative mothers.",
+    "Distinguish direct Coombs (cell-bound antibody) from indirect Coombs (free serum antibody).",
+    "List fever, flank pain and dark urine as signs of acute haemolytic transfusion reaction.",
+    "State that incompatible ABO transfusion causes intravascular haemolysis and must be stopped immediately."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden dark urine, back pain, or hypotension after transfusion; newborn jaundice with anemia; unexplained hemolysis"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why can O‑negative blood be given to anyone in an emergency?",
-   "a": "It lacks A, B, and D antigens, so no pre‑formed antibodies in the recipient will react."
+   "q": "What are blood groups?",
+   "a": "Blood groups are inherited red-cell surface antigens, mainly ABO and Rh, that determine transfusion and pregnancy compatibility."
   },
   {
-   "q": "What causes hemolytic disease of the newborn?",
-   "a": "Maternal IgG anti‑D (or anti‑A/B) crosses the placenta and destroys fetal red cells."
+   "q": "How are ABO antibodies formed?",
+   "a": "Naturally occurring anti-A or anti-B IgM antibodies develop early in life and do not cross the placenta."
   },
   {
-   "q": "Can a person change their blood group?",
-   "a": "No, ABO and Rh are genetically fixed; only acquired antibodies can change serology."
+   "q": "Why check maternal and baby blood groups?",
+   "a": "To identify ABO or Rh incompatibility and immune haemolysis using the direct Coombs test."
   }
  ],
  "exam": [
-  "Explain the steps of ABO and Rh typing and why reverse typing is essential.",
-  "Describe the pathophysiology and prevention of hemolytic disease of the newborn.",
-  "List the clinical signs of an acute hemolytic transfusion reaction and immediate management."
+  "Describe the ABO blood group system — antigens are inherited codominantly; ABO genes are on chromosome 9; anti-A and anti-B IgM antibodies develop early and do not cross the placenta.",
+  "Explain Rh inheritance — Rh genes are on chromosome 1; Rh status matters for transfusion and pregnancy.",
+  "What does blood group AB mean clinically — patients with blood group AB are less likely to have naturally occurring anti-A or anti-B antibodies.",
+  "How do you prepare blood for a patient with significant bleeding — check blood group and crossmatch before transfusion.",
+  "What tests are needed in pregnancy-related bleeding — haemoglobin, blood group and Rhesus, HIV, syphilis, urinalysis, malaria and hepatitis B where indicated, plus group-and-save or crossmatch.",
+  "What initial resuscitation is needed for haemorrhage — IV access, fluids, blood group and crossmatch, transfuse if shocked.",
+  "How is immune haemolysis in a newborn assessed — maternal and baby ABO and Rh groups and the direct Coombs test.",
+  "What are signs of an acute hemolytic transfusion reaction — fever and flank pain.",
+  "Why is blood group knowledge important in low-resource hospitals — it prevents hemolysis and guides safe transfusion when resources are limited.",
+  "What is the role of group-and-save — it reserves compatible blood for anticipated bleeding without full crossmatch."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient receives group A red cells despite having group O blood. Within minutes they develop fever, chills and flank pain. Which mechanism best explains this acute hemolytic transfusion reaction?",
+   "o": [
+    "Preformed IgM anti-A antibodies bind donor red cells and activate complement",
+    "Donor IgG antibodies cross-react with recipient red cells",
+    "Rh D antigen causes delayed extravascular hemolysis",
+    "Complement deficiency prevents red cell destruction",
+    "Patient plasma lacks anti-A antibodies"
+   ],
+   "a": 0,
+   "e": "Group O plasma contains preformed anti-A IgM, which binds donor A antigens and activates complement, causing intravascular hemolysis. Rh causes delayed reactions, not immediate. IgG donor antibodies are not the main mechanism in ABO mismatch."
+  },
+  {
+   "q": "Which statement about ABO inheritance and antibodies is correct?",
+   "o": [
+    "ABO antigens are inherited codominantly and anti-A or anti-B are naturally occurring IgM",
+    "ABO antigens are recessive and antibodies are IgG",
+    "Only group O people have naturally occurring antibodies",
+    "Anti-A and anti-B cross the placenta readily",
+    "Gene dosage has no effect on antigen density"
+   ],
+   "a": 0,
+   "e": "A and B alleles are codominant, so AB expresses both antigens. Naturally occurring antibodies are IgM and generally do not cross the placenta. Gene dosage can influence antigen density."
+  },
+  {
+   "q": "A pregnant woman with antepartum bleeding needs preparation for possible transfusion. Which testing is most appropriate?",
+   "o": [
+    "Blood group, Rh status and group-and-save or crossmatch",
+    "Only hemoglobin and malaria smear",
+    "Only blood group without Rh status",
+    "Only direct Coombs test on the mother",
+    "No testing unless shock develops"
+   ],
+   "a": 0,
+   "e": "Knowing ABO and Rh status enables safe, rapid transfusion if hemorrhage worsens. Group-and-save or crossmatch prepares compatible blood. Direct Coombs is for immune hemolysis workup, not routine pre-transfusion preparation."
+  },
+  {
+   "q": "A newborn has jaundice and anemia. Mother is group O Rh-negative and baby is group A Rh-positive. Which test best demonstrates immune-mediated hemolysis?",
+   "o": [
+    "Direct Coombs test on the baby's red cells",
+    "Indirect Coombs test on the mother only",
+    "Blood group of the father only",
+    "Rh status of the mother only",
+    "ABO group of the mother only"
+   ],
+   "a": 0,
+   "e": "The direct Coombs test detects antibody or complement bound to the baby's red cells, confirming immune hemolysis in ABO or Rh incompatibility. Maternal indirect Coombs detects circulating antibody but does not prove fetal red cell sensitization."
+  },
+  {
+   "q": "Which feature is most typical of an acute hemolytic transfusion reaction?",
+   "o": [
+    "Fever and flank pain during or shortly after transfusion",
+    "Isolated mild itching without vital-sign changes",
+    "Delayed jaundice appearing after two weeks",
+    "Purely urticarial rash with normal hemoglobin",
+    "Painless hematuria only after discharge"
+   ],
+   "a": 0,
+   "e": "Acute hemolytic reactions classically cause fever, chills, flank or back pain, and may cause hypotension or bleeding from complement activation. Urticaria alone suggests a mild allergic reaction, and delayed jaundice suggests a delayed reaction."
+  },
+  {
+   "q": "A trauma patient has significant bleeding. What is the immediate laboratory step before transfusion?",
+   "o": [
+    "Blood group and crossmatch",
+    "Only hemoglobin estimation",
+    "Only clotting profile",
+    "Only blood sugar",
+    "Only HIV testing"
+   ],
+   "a": 0,
+   "e": "Significant bleeding requires ABO and Rh grouping with crossmatch to provide compatible red cells and prevent hemolytic transfusion reactions. Other tests support resuscitation but do not replace compatibility testing."
+  },
+  {
+   "q": "A patient with blood group O negative requires urgent transfusion and group-specific blood is not yet available. Which blood component is safest to give first in an adult?",
+   "o": [
+    "Group O positive red cells",
+    "Group O negative red cells",
+    "Group AB negative red cells",
+    "Group A negative red cells",
+    "Group B negative red cells"
+   ],
+   "a": 1,
+   "e": "Group O negative red cells lack A, B and Rh D antigens and are the standard emergency choice when the patient's group is unknown or O negative. Group O positive can sensitise Rh-negative patients, especially females of childbearing age. Group AB red cells carry both A and B antigens and risk haemolysis in group O recipients."
+  },
+  {
+   "q": "A pregnant woman at 28 weeks is Rh D negative and her baby is Rh D positive. Which intervention prevents Rh alloimmunisation?",
+   "o": [
+    "Anti-D immunoglobulin to the mother",
+    "Oral iron to the mother",
+    "Immediate delivery",
+    "Neonatal phototherapy",
+    "Maternal blood transfusion"
+   ],
+   "a": 0,
+   "e": "Anti-D immunoglobulin given to an Rh D-negative mother prevents formation of anti-D antibodies after exposure to Rh D-positive fetal red cells. It does not treat established haemolysis. Delivery, phototherapy or transfusion are not primary prevention of alloimmunisation."
+  },
+  {
+   "q": "During a transfusion the patient develops fever, chills, flank pain and dark urine. What is the most likely cause?",
+   "o": [
+    "Acute haemolytic transfusion reaction",
+    "Allergic reaction",
+    "Transfusion-associated circulatory overload",
+    "Febrile non-haemolytic reaction",
+    "Hypotensive reaction"
+   ],
+   "a": 0,
+   "e": "Fever with flank pain and dark urine indicates intravascular haemolysis from ABO-incompatible transfusion. Stop the transfusion and send clerical and clotting samples. Allergic reactions cause itching or urticaria without haemoglobinuria; overload causes respiratory distress."
+  },
+  {
+   "q": "A newborn has jaundice, anaemia and a positive direct Coombs test. Mother is blood group O and baby is blood group A. What is the mechanism?",
+   "o": [
+    "Maternal IgG anti-A crosses the placenta",
+    "Maternal IgM anti-A crosses the placenta",
+    "Fetal IgM anti-A attacks maternal cells",
+    "Rh D incompatibility",
+    "ABO incompatibility cannot cause haemolysis"
+   ],
+   "a": 0,
+   "e": "IgG anti-A antibodies from an O mother cross the placenta and coat fetal A antigen-positive red cells, causing immune haemolysis. IgM antibodies do not cross the placenta. Rh D incompatibility requires an Rh D-positive fetus and Rh D-negative sensitised mother."
+  },
+  {
+   "q": "A trauma patient has severe bleeding and the laboratory cannot complete crossmatch before blood is needed. What should be given immediately?",
+   "o": [
+    "Group O negative red cells",
+    "Group-specific uncrossmatched blood",
+    "Whole blood from any donor",
+    "Platelets only",
+    "Crystalloid only until crossmatch complete"
+   ],
+   "a": 0,
+   "e": "In life-threatening haemorrhage, group O negative red cells are the safest immediate option when crossmatch is unavailable. Group-specific blood requires the patient's group to be known. Any-donor whole blood risks fatal ABO haemolysis."
+  },
+  {
+   "q": "Which blood group has both A and B antigens on red cells and no anti-A or anti-B in serum?",
+   "o": [
+    "AB",
+    "O",
+    "A",
+    "B",
+    "Rh D negative"
+   ],
+   "a": 0,
+   "e": "Group AB red cells express both A and B antigens, and the serum normally lacks anti-A and anti-B. Group O lacks A and B but has both antibodies. Groups A and B express one antigen and have the opposite antibody."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define blood group antigens and state where the ABO and Rh genes are located.",
+   "marks": 5,
+   "answer": "Blood groups are inherited red-cell surface antigens encoded by genes. ABO genes are on chromosome 9; Rh genes are on chromosome 1. Antigens arise from carbohydrate or protein differences. ABO antigens are inherited codominantly."
+  },
+  {
+   "q": "Describe naturally occurring ABO antibodies and their placental transfer.",
+   "marks": 5,
+   "answer": "Anti-A or anti-B IgM antibodies develop early in life without exposure. They are naturally occurring. IgM antibodies do not cross the placenta."
+  },
+  {
+   "q": "List three clinical features of an acute haemolytic transfusion reaction.",
+   "marks": 5,
+   "answer": "Fever, flank pain, and haemolysis may occur. Other features include hypotension, haemoglobinuria, bleeding, and renal impairment."
+  },
+  {
+   "q": "State two laboratory checks needed before transfusion in a patient with significant bleeding.",
+   "marks": 5,
+   "answer": "Perform blood grouping and crossmatch. Check haemoglobin and full blood count to guide transfusion."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the ABO and Rhesus blood group systems, their clinical importance in transfusion and pregnancy, and how incompatibility is detected and managed.",
+   "marks": 20,
+   "answer": "**Blood group antigens and inheritance (5 marks)** Blood groups are surface antigens on red cells that determine compatibility for transfusion and pregnancy. They arise from carbohydrate or protein differences encoded by ABO and Rh genes. ABO genes are on chromosome 9 and Rh genes are on chromosome 1. ABO antigens are inherited codominantly. Gene dosage influences antigen density. There is no known acute up- or down-regulation. **Antibodies and compatibility (5 marks)** Naturally occurring anti-A or anti-B IgM antibodies develop early in life. IgM antibodies do not cross the placenta. Patients with blood group AB are less likely to be affected by naturally occurring antibodies against A or B. Compatibility prevents haemolysis during transfusion and pregnancy. **Clinical features of incompatibility (5 marks)** Acute haemolytic transfusion reaction causes fever and flank pain. Haemolysis may lead to hypotension, haemoglobinuria, bleeding, and renal impairment. In pregnancy, ABO or Rh incompatibility can cause immune haemolysis in the baby. Splenomegaly is a later effect in haemolytic disease. **Investigations (5 marks)** Check maternal and baby blood groups for ABO and rhesus. Perform the direct Coombs test to look for immune haemolysis. Use blood group and crossmatch if significant bleeding is present. In pregnancy-related bleeding or suspected haemorrhage, check blood group, Rh status, and group-and-save or crossmatch. **Management and complications (5 marks)** Resuscitate with IV access and fluids; transfuse if shocked. Give compatible blood after crossmatch. Manage haemolytic disease of the newborn according to severity. Complications include acute haemolysis, renal failure, severe anaemia, and hydrops fetalis."
+  }
  ],
  "related": [
-  "Transfusion medicine",
-  "Hemolytic anemia",
-  "Coombs test",
-  "Maternal‑fetal blood group incompatibility",
-  "Malaria and blood groups",
-  "Thrombosis risk and ABO"
+  "ABO blood group system",
+  "Rh blood group system",
+  "Blood transfusion",
+  "Acute hemolytic transfusion reaction",
+  "Haemolytic disease of the newborn",
+  "Direct Coombs test",
+  "Group and save",
+  "Crossmatch"
  ],
  "kind": "physiology",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "b": [
-     "Key history questions include: previous transfusions (reactions?), previous pregnancies (complications, previous babies with jaundice?), known blood group, any history of bleeding disorders, current symptoms (fever, chills, flank pain, dyspnoea, rash, itching, jaundice, pallor, fatigue).",
-     "Ask about any recent travel or exposure to malaria.",
-     "Inquire about family history of blood disorders or jaundice.",
-     "Ask about medications, including herbal remedies, which can sometimes affect blood counts or cause haemolysis."
-    ],
-    "t": [
-     {
-      "a": "General Inspection",
-      "b": "Observe for pallor (anaemia), jaundice (haemolysis), dyspnoea, or distress. Assess hydration status."
-     },
-     {
-      "a": "Vital Signs",
-      "b": "Check temperature (fever in transfusion reaction), heart rate (tachycardia), blood pressure (hypotension in severe reaction), respiratory rate (tachypnoea)."
-     },
-     {
-      "a": "Abdominal Examination",
-      "b": "Palpate for hepatosplenomegaly, which can occur in haemolytic disease or chronic haemolysis. Assess for ascites."
-     },
-     {
-      "a": "Skin Examination",
-      "b": "Look for rashes, urticaria, or petechiae, which can indicate an allergic or acute haemolytic reaction. Examine for jaundice."
-     },
-     {
-      "a": "Bedside Test Limitations",
-      "b": "Bedside tests cannot determine specific antibody titres, differentiate between auto- and allo-antibodies, or definitively diagnose the cause of haemolysis without laboratory confirmation."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "t": [
-     {
-      "a": "Full Blood Count (FBC)",
-      "b": "Answers: Presence and severity of anaemia (low Hb, low Hct), reticulocyte count (high in response to haemolysis, low in bone marrow failure), platelet count (can be low in some haemolytic conditions or transfusion reactions)."
-     },
-     {
-      "a": "Blood Film (Peripheral Smear)",
-      "b": "Answers: Morphological clues to haemolysis. Look for spherocytes (hereditary spherocytosis, autoimmune haemolytic anaemia), schistocytes (microangiopathic haemolytic anaemia, DIC), polychromasia (immature red cells indicating marrow response)."
-     },
-     {
-      "a": "Reticulocyte Count",
-      "b": "Answers: Bone marrow's ability to respond to anaemia. High count (>2-3%) indicates peripheral destruction (haemolysis); low count (<1%) suggests marrow suppression or failure."
-     },
-     {
-      "a": "Direct Antiglobulin Test (DAT) / Direct Coombs Test",
-      "b": "Answers: Whether red blood cells are coated with antibodies or complement. Positive DAT indicates immune-mediated haemolysis (autoimmune, alloimmune like HDN, drug-induced)."
-     },
-     {
-      "a": "Indirect Antiglobulin Test (IAT) / Indirect Coombs Test",
-      "b": "Answers: Presence of antibodies in serum that can bind to red cells. Used in cross-matching and identifying allo-antibodies in patients with suspected transfusion reactions or HDN."
-     },
-     {
-      "a": "Blood Group Genotyping (ABO/Rh)",
-      "b": "Answers: Patient's and donor's ABO and RhD status. Essential for transfusion compatibility. Forward typing (patient RBCs + known antisera) and reverse typing (patient serum + known RBCs) must match."
-     },
-     {
-      "a": "Antibody Screen",
-      "b": "Answers: Presence of clinically significant unexpected antibodies in patient serum. A positive screen requires identification of the antibody and cross-matching against antigen-negative units."
-     },
-     {
-      "a": "Bilirubin Levels (Total and Direct)",
-      "b": "Answers: Degree of jaundice and whether it is predominantly unconjugated (haemolysis) or conjugated (liver/biliary issue). High unconjugated bilirubin is key in neonatal jaundice."
-     },
-     {
-      "a": "LDH and Haptoglobin",
-      "b": "Answers: Markers of haemolysis. Lactate dehydrogenase (LDH) is released from lysed RBCs (elevated). Haptoglobin binds free haemoglobin; low or absent haptoglobin indicates significant intravascular haemolysis."
-     },
-     {
-      "a": "Unavailable Test Management",
-      "b": "If specific antibody identification is unavailable, use antigen-negative units for the most common antibodies (e.g., Kell, Duffy, Kidd). For emergency transfusions, O-negative RBCs are used, especially if ABO/Rh status is unknown or incompatible."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "b": [
-     "Acute Haemolytic Transfusion Reaction (AHTR): Typically due to ABO incompatibility. Rapid onset of fever, chills, flank pain, hypotension, haemoglobinuria, DIC. Severity ranges from mild symptoms to life-threatening shock.",
-     "Delayed Haemolytic Transfusion Reaction (DHTR): Usually occurs 3-21 days post-transfusion. Milder symptoms: fever, mild jaundice, falling Hb, positive DAT. Caused by secondary immune response to non-ABO antibodies.",
-     "Haemolytic Disease of the Newborn (HDN): Caused by maternal antibodies crossing the placenta and destroying fetal RBCs. Severity depends on antibody titre, IgG vs IgM, fetal antigen exposure, and gestational age. Can range from mild anaemia/jaundice to hydrops fetalis and intrauterine fetal demise.",
-     "Autoimmune Haemolytic Anaemia (AIHA): Classified by thermal range of autoantibody. Cold agglutinin disease (IgM) typically causes acrocyanosis and haemolysis in cooler extremities. Warm antibody AIHA (IgG) causes more generalised haemolysis. Severity varies widely.",
-     "Drug-Induced Haemolytic Anaemia: Severity depends on the drug and mechanism. Some drugs cause antibody production against the drug-RBC complex, others cause direct RBC damage. Can be acute or chronic."
-    ]
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Acute Haemolytic Transfusion Reaction (AHTR)",
-      "b": "Points to it: Fever, chills, flank pain, dark urine, hypotension, DIC shortly after transfusion. Mechanism: ABO incompatibility (most common), other alloantibodies, clerical errors."
-     },
-     {
-      "a": "Sepsis/Septic Shock",
-      "b": "How to separate: Sepsis may present with fever and hypotension, but usually lacks haemoglobinuria and flank pain directly related to transfusion. Blood cultures are key. DAT is negative in uncomplicated sepsis."
-     },
-     {
-      "a": "Haemolytic Disease of the Newborn (HDN)",
-      "b": "Points to it: Neonatal jaundice, pallor, hepatosplenomegaly, positive DAT in infant, maternal antibodies against fetal RBC antigens (e.g., anti-D, anti-A, anti-B)."
-     },
-     {
-      "a": "Autoimmune Haemolytic Anaemia (AIHA)",
-      "b": "Points to it: Chronic or acute anaemia, jaundice, splenomegaly, positive DAT. History of autoimmune disease or new medications."
-     },
-     {
-      "a": "G6PD Deficiency (during oxidant stress)",
-      "b": "Points to it: Acute haemolytic anaemia triggered by oxidant drugs, fava beans, or infection. Blood film may show bite cells. DAT is negative."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Management of blood group-related issues, particularly transfusion reactions and haemolytic disease of the newborn (HDN), requires a systematic approach focusing on immediate stabilization, definitive treatment, and prevention of recurrence. The principles are universal, but resource limitations in low-resource settings necessitate careful prioritization and adaptation.",
-    "b": [
-     "Immediate management of suspected acute haemolytic transfusion reaction (AHTR): Stop the transfusion immediately. Maintain IV access with normal saline. Assess vital signs and urine output. Send blood bag, tubing, and patient samples (blood, urine) to the lab for investigation.",
-     "Management of HDN: For mild jaundice within 24 hours, phototherapy is the first-line treatment. For severe jaundice or signs of anaemia/heart failure, exchange transfusion may be required to remove bilirubin and antibody-coated red cells. Identify the causative antibodies (e.g., anti-D, anti-A, anti-B).",
-     "Prevention of HDN: Administer anti-D immunoglobulin (e.g., RhoGAM) to Rh-negative mothers at 28 weeks gestation and within 72 hours of delivery of an Rh-positive infant, or after any potential sensitizing event (miscarriage, amniocentesis).",
-     "Blood product selection: Ensure ABO and Rh compatibility for all transfusions. In emergencies where cross-matching is delayed, O-negative red cells are the universal donor for red cells, and AB plasma/platelets are universal donors for plasma/platelets. Avoid using group O red cells for group A, B, or AB recipients due to potential for pre-existing anti-A or anti-B antibodies.",
-     "Escalation and referral: Severe AHTR or severe HDN requiring exchange transfusion necessitates immediate transfer to a centre with blood bank facilities and critical care support. Persistent jaundice or anaemia in neonates requires paediatric specialist review."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "b": [
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]"
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]"
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]"
-    ]
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]"
-    ]
-   },
-   {
-    "h": "Exam",
-    "t": [
-     {
-      "a": "A 30-year-old Rh-negative woman delivers a healthy baby. What prophylactic treatment should she receive and when?",
-      "b": "Administer anti-D immunoglobulin (e.g., RhoGAM) at 28 weeks gestation and within 72 hours of delivery if the infant is Rh-positive."
-     },
-     {
-      "a": "Describe the mechanism of haemolytic disease of the newborn in an ABO-incompatible pregnancy where the mother is group O",
-      "b": "Group O mothers can produce IgG anti-A antibodies which cross the placenta and bind to the infant's A antigens on red blood cells, causing haemolysis."
-     },
-     {
-      "a": "What are the immediate steps if a patient develops fever, rigors, and flank pain during a blood transfusion?",
-      "b": "Stop the transfusion immediately, maintain IV access with normal saline, assess vital signs, and send blood bag and patient samples for urgent investigation."
-     },
-     {
-      "a": "A patient requires an urgent blood transfusion but cross-matching is delayed. Which blood group is the universal donor f",
-      "b": "Group O negative red blood cells. They lack A, B, and Rh D antigens, minimizing the risk of an acute haemolytic transfusion reaction from pre-formed antibodies."
-     },
-     {
-      "a": "What is kernicterus, and how is it related to neonatal jaundice?",
-      "b": "Kernicterus is severe hyperbilirubinaemia causing irreversible brain damage. It occurs when unconjugated bilirubin crosses the blood-brain barrier, particularly in neonates with immature conjugation systems."
-     },
-     {
-      "a": "List three factors that can complicate the management of blood group-related issues in a patient with advanced HIV.",
-      "b": "Altered immune response, potential for opportunistic infections, and risk of alloimmunization due to potential for atypical antibody production or response."
-     },
-     {
-      "a": "How does malnutrition affect the management of a patient with suspected haemolytic transfusion reaction?",
-      "b": "Malnutrition can impair immune function and protein synthesis, potentially affecting antibody titres or the body's ability to recover from haemolysis and anaemia."
-     },
-     {
-      "a": "What is the role of phototherapy in managing neonatal jaundice?",
-      "b": "Phototherapy converts unconjugated bilirubin into water-soluble isomers that can be excreted, reducing serum bilirubin levels and the risk of kernicterus."
-     },
-     {
-      "a": "Why is reverse ABO typing essential in blood grouping?",
-      "b": "Reverse typing confirms the presence of expected anti-A and anti-B antibodies in the serum, which helps identify true red cell antigens and detect discrepancies or weak subgroups."
-     },
-     {
-      "a": "A patient with known sickle cell disease requires a blood transfusion. What additional precautions should be taken regar",
-      "b": "Extended antigen matching (beyond ABO/Rh) may be necessary to prevent alloimmunization, as these patients receive frequent transfusions and are at higher risk of developing antibodies to other red cell antigens."
-     },
-     {
-      "a": "Discuss the challenges of blood transfusion services in a low-resource setting.",
-      "b": "Limited availability of blood products, lack of advanced testing (antibody identification, phenotyping), insufficient cold chain storage, and limited access to critical care for managing transfusion reactions."
-     },
-     {
-      "a": "What is the significance of the Duffy blood group antigen in relation to malaria?",
-      "b": "Absence of the Duffy antigen (Fy(a-b-)) confers resistance to Plasmodium vivax malaria, as the parasite cannot enter red blood cells lacking this antigen."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "ABO blood groups: A, B, AB, O",
-   "Rh blood groups: D positive, D negative",
-   "Anti-A and Anti-B antibodies are naturally occurring IgM",
-   "Anti-D antibodies are acquired (alloantibodies), typically IgG",
-   "Group O mothers can produce IgG anti-A and anti-B",
-   "ABO incompatibility can cause intravascular haemolysis",
-   "Rh(D) incompatibility can cause extravascular haemolysis in HDN",
-   "Forward typing detects red cell antigens; reverse typing detects plasma antibodies",
-   "Cross-matching checks compatibility between donor red cells and recipient plasma",
-   "Anti-D immunoglobulin (e.g., RhoGAM) given to Rh-negative mothers"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Explain the principles of forward and reverse ABO blood grouping and why both are essential.",
-    "a": "Forward typing uses known anti-A and anti-B sera to detect A and B antigens on the patient's red cells. Reverse typing uses known A and B red cells to detect anti-A and anti-B antibodies in the patient's plasma. Both are essential because forward typing confirms the patient's red cell type, while reverse typing confirms the expected antibodies. Discrepancies indicate potential issues like weak subgroups, recent transfusion, or antibody problems.",
-    "hot": true
-   },
-   {
-    "q": "Describe the pathophysiology and prevention of Haemolytic Disease of the Newborn (HDN).",
-    "a": "HDN occurs when maternal antibodies against fetal red cell antigens cross the placenta, causing fetal red cell destruction. Most commonly, Rh-negative mother with Rh-positive fetus (anti-D) or Group O mother with non-Group O fetus (IgG anti-A/anti-B). Prevention involves identifying at-risk pregnancies, monitoring antibody titres, and administering anti-D immunoglobulin to Rh-negative mothers.",
-    "hot": true
-   },
-   {
-    "q": "List the clinical signs of an acute haemolytic transfusion reaction and immediate management.",
-    "a": "Signs include fever, chills, rigors, flank pain, back pain, hypotension, dyspnoea, and dark urine (haemoglobinuria). Immediate management: STOP the transfusion, maintain IV access, assess airway/breathing/circulation, collect blood/urine samples for investigation, and administer IV fluids and diuretics if needed.",
-    "hot": true
-   },
-   {
-    "q": "Which blood group system is associated with resistance to Plasmodium vivax malaria?",
-    "a": "The Duffy blood group system. Individuals lacking the Duffy antigen (Fy(a-b-)) are resistant to infection by Plasmodium vivax, as the parasite uses the Duffy antigen as a receptor to enter red blood cells.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which blood group system is the second most important after ABO in transfusion medicine?",
-    "a": "The Rhesus (Rh) blood group system, particularly the D antigen. Its importance stems from the potential to form potent IgG alloantibodies (anti-D) after exposure, leading to severe haemolytic transfusion reactions and HDN.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A donor is screened for malaria. Which blood group antigen absence confers natural resistance to Plasmodium vivax?",
-    "a": "The Duffy antigen. Absence of the Duffy antigen (phenotype Fy(a-b-)) prevents Plasmodium vivax from entering red blood cells, conferring natural resistance.",
-    "past": true
-   },
-   {
-    "q": "A newborn develops severe jaundice and pallor on the second day of life. The mother has blood group O, and the infant has blood group A. What is the most likely underlying mechanism?",
-    "a": "Haemolytic Disease of the Newborn due to ABO incompatibility. Group O mothers produce IgG anti-A antibodies which can cross the placenta and haemolyse the infant's A red blood cells, causing jaundice and anaemia.",
-    "past": true
-   },
-   {
-    "q": "The presence or absence of which specific antigen primarily defines the Rhesus (Rh) blood group system?",
-    "a": "The D antigen. Individuals are classified as Rh-positive if they have the D antigen and Rh-negative if they lack it.",
-    "past": true
-   },
-   {
-    "q": "During blood group testing, a patient's blood sample shows agglutination when mixed with both anti-A and anti-B antibodies. What is the blood type?",
-    "a": "Blood group AB. This indicates the presence of both A and B antigens on the red blood cells.",
-    "past": true
-   },
-   {
-    "q": "A hospital blood bank is cataloging inventory to ensure adequate supplies for common phenotypes resulting from the combination of the ABO and Rh systems. How many distinct blood groups are formed by incorporating both systems?",
-    "a": "Eight distinct blood groups: A+, A-, B+, B-, AB+, AB-, O+, O-. This is calculated by combining the 4 ABO groups with the 2 Rh(D) types.",
-    "past": true
-   },
-   {
-    "q": "Who discovered the ABO human blood groups in 1901, proving that blood clumping is an immunological reaction?",
-    "a": "Karl Landsteiner. His work established that mixing blood from different individuals could cause clumping (agglutination) due to specific antibodies and antigens, forming the basis of blood transfusion compatibility.",
-    "past": true
-   },
-   {
-    "q": "Discuss the principles of blood group compatibility, including the ABO and Rh systems, and their implications for transfusion practice, covering universal donor/recipient concepts, contraindications, cross-matching, and complications.",
-    "a": "Compatibility relies on matching ABO and Rh(D) antigens on donor red cells with antibodies in recipient plasma. Group O negative red cells are universal donors for ABO/Rh(D) as they lack A, B, and D antigens. Group AB positive recipients are universal plasma donors. Contraindications include transfusing incompatible red cells (causing haemolysis) or Rh-positive red cells to Rh-negative females of childbearing potential. Cross-matching is vital to detect unexpected antibodies. Complications include haemolytic transfusion reactions and alloimmunisation.",
-    "past": true
-   },
-   {
-    "q": "What is the significance of the Duffy antigen in transfusion medicine and infectious disease?",
-    "a": "The Duffy antigen (Fy) is important in transfusion compatibility, with antibodies (anti-FyA, anti-FyB) causing haemolytic reactions. Crucially, its absence (Fy(a-b-)) confers resistance to Plasmodium vivax malaria, as the parasite requires the Duffy antigen to invade red blood cells."
-   },
-   {
-    "q": "A patient has a positive cross-match. What does this mean, and what are the next steps?",
-    "a": "A positive cross-match means agglutination occurred between donor red cells and recipient plasma, indicating incompatibility. The next steps are to identify the specific antibody causing the reaction (usually via antibody identification panel) and select compatible donor red cells lacking the corresponding antigen."
-   },
-   {
-    "q": "Why are O-negative red blood cells considered the universal donor?",
-    "a": "O-negative red blood cells are universal donors because they lack the A and B antigens of the ABO system and the D antigen of the Rh system. Therefore, they are least likely to be agglutinated by antibodies in the recipient's plasma."
-   },
-   {
-    "q": "Why are AB-positive individuals considered universal recipients for red blood cells?",
-    "a": "AB-positive individuals are universal recipients for red blood cells because their plasma lacks anti-A, anti-B, and anti-D antibodies. Thus, they can receive red blood cells of any ABO and Rh(D) type without immediate agglutination."
-   },
-   {
-    "q": "What is alloimmunisation, and how can it be prevented?",
-    "a": "Alloimmunisation is the process where a person develops antibodies against foreign antigens (e.g., red cell antigens) after exposure, typically through transfusion or pregnancy. Prevention involves careful blood product matching (especially ABO/RhD), using antigen-negative units for known alloimmunised patients, and administering prophylactic anti-D immunoglobulin to Rh-negative women."
-   },
-   {
-    "q": "How does gene dosage affect red blood cell antigen expression?",
-    "a": "Gene dosage refers to the number of copies of a gene present. Individuals homozygous for a gene (e.g., expressing two copies of the gene for the D antigen) typically have a higher density of that antigen on their red blood cells compared to heterozygotes (one copy). This can affect antibody detection and transfusion reactions."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30-year-old Rh-negative woman delivers an Rh-positive baby. She has no history of transfusion or previous pregnancies. What is the primary intervention to prevent alloimmunisation?",
-    "o": [
-     "Administer anti-A immunoglobulin",
-     "Transfuse the infant with Rh-positive red cells",
-     "Administer anti-D immunoglobulin within 72 hours of delivery",
-     "Monitor maternal antibody titres weekly"
-    ],
-    "a": 2,
-    "e": "Anti-D immunoglobulin binds to and neutralises any fetal Rh-positive red cells that may have entered the mother's circulation, preventing her from forming anti-D antibodies."
-   },
-   {
-    "q": "A patient presents with fever, chills, and dark urine shortly after receiving a blood transfusion. Which of the following is the MOST likely diagnosis?",
-    "o": [
-     "Acute haemolytic transfusion reaction",
-     "Allergic transfusion reaction",
-     "Febrile non-haemolytic transfusion reaction",
-     "Transfusion-associated circulatory overload"
-    ],
-    "a": 0,
-    "e": "The combination of fever, chills, and dark urine (haemoglobinuria) is classic for an acute haemolytic transfusion reaction, usually due to ABO incompatibility."
-   },
-   {
-    "q": "Which of the following antibody types is MOST likely to cross the placenta and cause Haemolytic Disease of the Newborn?",
-    "o": [
-     "IgM anti-A",
-     "IgG anti-K",
-     "IgM anti-B",
-     "IgG anti-D"
-    ],
-    "a": 3,
-    "e": "IgG antibodies, such as anti-D, have a smaller molecular structure that allows them to cross the placental barrier, while IgM antibodies generally do not."
-   },
-   {
-    "q": "A patient's red blood cells react with anti-A serum but not with anti-B serum. Their plasma contains anti-B but not anti-A antibodies. What is this patient's ABO blood group?",
-    "o": [
-     "A",
-     "B",
-     "AB",
-     "O"
-    ],
-    "a": 0,
-    "e": "The red cells have the A antigen (react with anti-A), and the plasma has anti-B antibodies, consistent with blood group A."
-   },
-   {
-    "q": "In low-resource settings, if a cross-match is unavailable for an emergency transfusion, which blood type is typically used for adults?",
-    "o": [
-     "AB positive",
-     "O positive",
-     "O negative",
-     "A negative"
-    ],
-    "a": 2,
-    "e": "O negative red blood cells are considered the safest universal donor in emergencies when compatibility testing cannot be performed, as they lack A, B, and D antigens."
-   },
-   {
-    "q": "Which blood group antigen absence confers natural resistance to Plasmodium vivax malaria?",
-    "o": [
-     "D antigen",
-     "Kell antigen",
-     "ABO antigens",
-     "Duffy antigen"
-    ],
-    "a": 3,
-    "e": "Individuals lacking the Duffy antigen (Fy(a-b-)) are resistant to Plasmodium vivax infection because the parasite uses this antigen as a receptor to enter red blood cells.",
-    "past": true
-   },
-   {
-    "q": "A newborn is jaundiced and anaemic. The mother is blood group O negative, and the infant is blood group A positive. What is the most likely cause?",
-    "o": [
-     "ABO incompatibility",
-     "Rh(D) incompatibility",
-     "Minor blood group incompatibility",
-     "Physiological jaundice"
-    ],
-    "a": 1,
-    "e": "Rh(D) incompatibility is the classic cause of severe HDN when an Rh-negative mother carries an Rh-positive infant, leading to maternal IgG anti-D production against fetal red cells.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is a key difference between ABO and RhD antibodies?",
-    "o": [
-     "ABO antibodies are typically IgM, RhD antibodies are acquired IgG",
-     "ABO antibodies are acquired, RhD antibodies are naturally occurring",
-     "ABO antibodies are typically IgG, RhD antibodies are IgM",
-     "ABO antibodies do not cross the placenta, RhD antibodies do"
-    ],
-    "a": 0,
-    "e": "Naturally occurring anti-A and anti-B are usually IgM, while anti-D antibodies are typically acquired IgG, formed after exposure, and can cross the placenta."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 25-year-old woman, gravida 3 para 2, presents at 30 weeks gestation. Her antenatal screening shows she is Rh-negative and has a positive antibody screen with anti-D titre of 1:128. Her previous two children were Rh-positive and required neonatal phototherapy for jaundice.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Haemolytic Disease of the Newborn (HDN) due to Rh(D) incompatibility."
-     },
-     {
-      "q": "What is the significance of the anti-D titre of 1:128?",
-      "a": "A high titre (e.g., >1:16 or 1:32 depending on lab) indicates significant maternal antibody levels, suggesting a high risk of severe fetal anaemia and potential hydrops fetalis."
-     },
-     {
-      "q": "What are the next steps in management?",
-      "a": "Serial ultrasound monitoring for fetal well-being (middle cerebral artery Doppler for anaemia assessment), potential intrauterine fetal blood transfusion if anaemia is severe, and planning for early delivery or immediate neonatal intervention (phototherapy, exchange transfusion) after birth."
-     }
-    ]
-   },
-   {
-    "v": "A 45-year-old man with a history of sickle cell disease requires an urgent blood transfusion due to a vaso-occlusive crisis. The blood bank has O negative red cells readily available, but other types require time for cross-matching. He is known to be blood group A positive.",
-    "qs": [
-     {
-      "q": "Can O negative red cells be transfused to this patient in an emergency?",
-      "a": "Yes, O negative red cells can be transfused in an emergency. While the patient is A positive, O negative lacks A, B, and D antigens, making it the safest universal donor choice when immediate compatibility testing is not feasible."
-     },
-     {
-      "q": "What are the risks of transfusing O negative red cells to an A positive patient?",
-      "a": "The primary risk is that the patient's plasma contains anti-B antibodies (due to being blood group A) which could react with any residual B antigens if the donor unit were AB. However, O negative units lack A and B antigens, so the main risk is avoided. The patient also has anti-D antibodies if they are truly A positive and have been sensitised, but O negative units lack D antigen, so this is also avoided. The main concern is the lack of A antigen on donor cells, which is less immunogenic than B or D."
-     },
-     {
-      "q": "What should be done once the immediate crisis is managed?",
-      "a": "Once the patient is stable, the blood bank should proceed with full ABO and Rh typing and antibody screening to identify compatible blood for subsequent transfusions. Antigen-matched units may be considered if the patient is known to have antibodies against other minor blood group antigens."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing naturally occurring IgM antibodies (ABO) with acquired IgG antibodies (RhD, Kell, etc.) and their placental transfer properties.",
-   "Underestimating the risk of ABO incompatibility in HDN, especially from Group O mothers who can produce IgG anti-A/anti-B.",
-   "Assuming all Group O mothers are low risk for HDN; IgG anti-A/anti-B can cause significant haemolysis.",
-   "Forgetting that Rh-negative status in women of childbearing potential requires careful consideration for all transfusions, not just during pregnancy.",
-   "Not performing both forward and reverse grouping, leading to potential errors if discrepancies exist (e.g., weak subgroups, rouleaux, recent transfusion).",
-   "Believing O negative blood is universally safe for all recipients without considering potential minor antibody incompatibilities or the need for antigen-matched units in chronically transfused patients.",
-   "Failing to stop the transfusion immediately when an acute haemolytic reaction is suspected.",
-   "Not understanding that RhD antibodies are typically IgG and are responsible for most severe RhD-related HDN and transfusion reactions."
-  ],
-  "exam": [
-   "Explain the principles of forward and reverse ABO blood grouping and why both are essential. — Forward typing uses known anti-A and anti-B sera to detect A and B antigens on the patient's red cells. Reverse typing uses known A and B red cells to detect anti-A and anti-B antibodies in the patient's plasma. Both are essential because forward typing confirms the patient's red cell type, while reverse typing confirms the expected antibodies. Discrepancies indicate potential issues like weak subgroups, recent transfusion, or antibody problems.",
-   "Describe the pathophysiology and prevention of Haemolytic Disease of the Newborn (HDN). — HDN occurs when maternal antibodies against fetal red cell antigens cross the placenta, causing fetal red cell destruction. Most commonly, Rh-negative mother with Rh-positive fetus (anti-D) or Group O mother with non-Group O fetus (IgG anti-A/anti-B). Prevention involves identifying at-risk pregnancies, monitoring antibody titres, and administering anti-D immunoglobulin to Rh-negative mothers.",
-   "List the clinical signs of an acute haemolytic transfusion reaction and immediate management. — Signs include fever, chills, rigors, flank pain, back pain, hypotension, dyspnoea, and dark urine (haemoglobinuria). Immediate management: STOP the transfusion, maintain IV access, assess airway/breathing/circulation, collect blood/urine samples for investigation, and administer IV fluids and diuretics if needed.",
-   "Which blood group system is associated with resistance to Plasmodium vivax malaria? — The Duffy blood group system. Individuals lacking the Duffy antigen (Fy(a-b-)) are resistant to infection by Plasmodium vivax, as the parasite uses the Duffy antigen as a receptor to enter red blood cells.",
-   "Which blood group system is the second most important after ABO in transfusion medicine? — The Rhesus (Rh) blood group system, particularly the D antigen. Its importance stems from the potential to form potent IgG alloantibodies (anti-D) after exposure, leading to severe haemolytic transfusion reactions and HDN.",
-   "A donor is screened for malaria. Which blood group antigen absence confers natural resistance to Plasmodium vivax? — The Duffy antigen. Absence of the Duffy antigen (phenotype Fy(a-b-)) prevents Plasmodium vivax from entering red blood cells, conferring natural resistance.",
-   "A newborn develops severe jaundice and pallor on the second day of life. The mother has blood group O, and the infant has blood group A. What is the most likely underlying mechanism? — Haemolytic Disease of the Newborn due to ABO incompatibility. Group O mothers produce IgG anti-A antibodies which can cross the placenta and haemolyse the infant's A red blood cells, causing jaundice and anaemia.",
-   "The presence or absence of which specific antigen primarily defines the Rhesus (Rh) blood group system? — The D antigen. Individuals are classified as Rh-positive if they have the D antigen and Rh-negative if they lack it.",
-   "During blood group testing, a patient's blood sample shows agglutination when mixed with both anti-A and anti-B antibodies. What is the blood type? — Blood group AB. This indicates the presence of both A and B antigens on the red blood cells.",
-   "A hospital blood bank is cataloging inventory to ensure adequate supplies for common phenotypes resulting from the combination of the ABO and Rh systems. How many distinct blood groups are formed by incorporating both systems? — Eight distinct blood groups: A+, A-, B+, B-, AB+, AB-, O+, O-. This is calculated by combining the 4 ABO groups with the 2 Rh(D) types.",
-   "Who discovered the ABO human blood groups in 1901, proving that blood clumping is an immunological reaction? — Karl Landsteiner. His work established that mixing blood from different individuals could cause clumping (agglutination) due to specific antibodies and antigens, forming the basis of blood transfusion compatibility.",
-   "Discuss the principles of blood group compatibility, including the ABO and Rh systems, and their implications for transfusion practice, covering universal donor/recipient concepts, contraindications, cross-matching, and complications. — Compatibility relies on matching ABO and Rh(D) antigens on donor red cells with antibodies in recipient plasma. Group O negative red cells are universal donors for ABO/Rh(D) as they lack A, B, and D antigens. Group AB positive recipients are universal plasma donors. Contraindications include transfusing incompatible red cells (causing haemolysis) or Rh-positive red cells to Rh-negative females of childbearing potential. Cross-matching is vital to detect unexpected antibodies. Complications include haemolytic transfusion reactions and alloimmunisation.",
-   "What is the significance of the Duffy antigen in transfusion medicine and infectious disease? — The Duffy antigen (Fy) is important in transfusion compatibility, with antibodies (anti-FyA, anti-FyB) causing haemolytic reactions. Crucially, its absence (Fy(a-b-)) confers resistance to Plasmodium vivax malaria, as the parasite requires the Duffy antigen to invade red blood cells.",
-   "A patient has a positive cross-match. What does this mean, and what are the next steps? — A positive cross-match means agglutination occurred between donor red cells and recipient plasma, indicating incompatibility. The next steps are to identify the specific antibody causing the reaction (usually via antibody identification panel) and select compatible donor red cells lacking the corresponding antigen."
-  ],
-  "model": "gemini-2.5-flash-lite",
-  "generatedAt": "2026-11-13",
-  "checked": "2026-11-13"
- }
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

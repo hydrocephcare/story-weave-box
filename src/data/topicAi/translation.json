@@ -1,138 +1,458 @@
 {
  "medical": true,
+ "clinicalScope": "Translation in human cells, relevant to all patients in East African and low-resource hospitals.",
+ "title": "Translation: protein synthesis",
  "subject": "Biochemistry & genetics",
- "summary": "Translation is the ribosomal synthesis of proteins from mRNA, linking genetic information to functional molecules. It is central to cell function and disease when errors or viral hijacking occur.",
+ "summary": "Translation is how cells turn messenger RNA into proteins. Ribosomes read mRNA codons and link amino acids carried by transfer RNA to build a polypeptide chain.",
  "aka": [
-  "Protein synthesis",
-  "Ribosomal translation"
+  "protein synthesis",
+  "ribosomal translation"
+ ],
+ "glance": [
+  {
+   "a": "Template",
+   "b": "messenger RNA carries codons from DNA to the ribosome."
+  },
+  {
+   "a": "Amino acid carrier",
+   "b": "transfer RNA matches each codon with its amino acid."
+  },
+  {
+   "a": "Machine",
+   "b": "ribosome has large and small subunits made of rRNA and proteins."
+  },
+  {
+   "a": "Energy",
+   "b": "GTP powers initiation, elongation and termination steps."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Translation converts the nucleotide sequence of mRNA into a polypeptide chain using ribosomes, tRNAs, and amino acids. It is the final step of gene expression, producing the proteins that carry out cellular functions.",
+   "h": "Overview and biological role",
+   "p": "Translation converts the nucleotide sequence of mRNA into the amino acid sequence of a protein. It links genetic information to enzymes, structural proteins and other functional molecules.",
    "b": [
-    "mRNA provides the template",
-    "tRNA brings amino acids",
-    "ribosome catalyzes peptide bonds"
+    "mRNA is exported from the nucleus to the cytoplasm before translation begins.",
+    "Ribosomes read mRNA in the 5 prime to 3 prime direction, one codon at a time.",
+    "Each codon specifies one amino acid or a stop signal.",
+    "The genetic code is degenerate, so several codons can encode the same amino acid.",
+    "Some amino acids are modified after translation, such as hydroxylation of proline in collagen.",
+    "Errors in translation can produce nonfunctional proteins and contribute to inherited or acquired disease."
    ]
   },
   {
-   "h": "How it works",
-   "p": "The ribosome reads mRNA codons in the 5’→3’ direction. Each codon is matched by a tRNA anticodon, delivering the correct amino acid to the growing polypeptide. Peptide bonds form at the peptidyl (P) and exit (E) sites.",
+   "h": "Structure and key components",
+   "p": "The cytosolic ribosome consists of a large and a small subunit, each built from ribosomal RNA and proteins. Transfer RNAs have an anticodon loop and an amino acid attachment site.",
    "b": [
-    "Initiation: start codon AUG, initiator tRNA",
-    "Elongation: codon‑anticodon pairing, peptide bond formation",
-    "Termination: stop codon UAA/UAG/UGA, release factor"
-   ],
-   "t": [
-    {
-     "a": "Ribosomal RNA (rRNA)",
-     "b": "Shows ribosome structure and catalytic sites; abnormal rRNA can cause ribosomopathies."
-    },
-    {
-     "a": "tRNA aminoacylation assay",
-     "b": "Assesses tRNA charging; low charging indicates amino acid deficiency or enzyme defect."
-    },
-    {
-     "a": "Polysome profiling",
-     "b": "Detects global translation rates; shifts indicate translational stress."
-    }
+    "Small ribosomal subunit binds mRNA and helps position the start codon.",
+    "Large ribosomal subunit contains the peptidyl transferase centre that forms peptide bonds.",
+    "Transfer RNA carries a specific amino acid at its 3 prime end.",
+    "The anticodon on tRNA base-pairs with the complementary codon on mRNA.",
+    "Three tRNA binding sites exist: A site for incoming tRNA, P site for peptidyl-tRNA, E site for exiting tRNA.",
+    "Messenger RNA contains a 5 prime untranslated region, coding sequence and 3 prime untranslated region."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Initiation assembles the ribosome at the start codon. Elongation adds amino acids one by one. Termination releases the finished polypeptide.",
+   "b": [
+    "Initiation: small subunit, initiator tRNA and mRNA form the initiation complex at the AUG start codon.",
+    "Elongation: incoming aminoacyl-tRNA enters the A site when its anticodon matches the mRNA codon.",
+    "Peptidyl transferase joins the new amino acid to the growing chain and shifts the tRNA to the P site.",
+    "Translocation moves the ribosome one codon along the mRNA toward the 3 prime end.",
+    "Elongation repeats until a stop codon enters the A site.",
+    "Termination: release factors recognise the stop codon, the polypeptide is released and the ribosome dissociates."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Aminoacyl-tRNA synthetases attach the correct amino acid to its tRNA. Ribosomal RNA catalyses peptide bond formation. GTP provides energy through translation factors.",
+   "b": [
+    "Aminoacyl-tRNA synthetase activates an amino acid using ATP before attaching it to tRNA.",
+    "Each amino acid usually has at least one dedicated synthetase enzyme.",
+    "Peptidyl transferase activity resides in the large subunit ribosomal RNA, making the ribosome a ribozyme.",
+    "Initiation factors help assemble the ribosome and locate the start codon.",
+    "Elongation factors use GTP to deliver aminoacyl-tRNA and move the ribosome along mRNA.",
+    "Release factors recognise stop codons and trigger hydrolysis of the polypeptide from tRNA."
    ]
   },
   {
    "h": "Regulation",
-   "p": "Translation is tightly controlled at initiation, elongation, and termination. Key regulators include eIFs, eEFs, and microRNAs. Stress conditions alter initiation factor phosphorylation to reduce global protein synthesis while allowing selective translation.",
+   "p": "Translation turns messenger RNA into protein using ribosomes, transfer RNA and initiation, elongation and termination factors. Control at these steps changes how much protein a cell makes without changing the DNA code.",
    "b": [
-    "eIF2α phosphorylation reduces initiation",
-    "mTOR pathway modulates cap‑dependent translation",
-    "miRNAs bind 3’UTR to block ribosome access"
+    "Initiation begins when the small ribosomal subunit binds mRNA and the initiator tRNA carrying methionine at the start codon.",
+    "Elongation adds amino acids one by one as tRNAs match codons and the ribosome forms peptide bonds.",
+    "Termination occurs at stop codons, releasing the finished protein and recycling the ribosome.",
+    "Initiation factors control the rate-limiting step and respond to cell stress, hormones and nutrient availability.",
+    "Post-translational modifications such as phosphorylation or glycosylation change protein location, activity or stability after synthesis.",
+    "Some amino acids in the final protein are not encoded directly but are added or altered after translation."
+   ]
+  },
+  {
+   "h": "Integration and energy balance",
+   "p": "Translation consumes large amounts of ATP and GTP, so cells match protein production to energy supply and nutrient status. Amino acid scarcity or low energy slows initiation to conserve resources.",
+   "b": [
+    "Each peptide bond requires energy from charged tRNA formation and GTP-driven ribosome movement.",
+    "The mTOR pathway senses amino acids, growth factors and energy to increase or decrease translation initiation.",
+    "AMP-activated protein kinase reduces translation when cellular ATP is low, preserving energy for survival.",
+    "Ribosome biogenesis in the nucleolus expands when cells need rapid growth and protein production.",
+    "Uncharged tRNA during amino acid shortage triggers stress pathways that selectively reduce global protein synthesis.",
+    "Cells balance structural proteins, enzymes and secreted proteins according to immediate metabolic demand."
+   ]
+  },
+  {
+   "h": "Clinical and disease correlations",
+   "p": "Errors in translation or its hijacking by viruses cause inherited disease, infection and cancer. Some antibiotics work by selectively blocking bacterial translation while sparing human ribosomes.",
+   "b": [
+    "Ribosomal RNA or protein gene mutations can cause inherited bone marrow failure with anaemia and congenital anomalies.",
+    "Viruses use host ribosomes to translate viral RNA into structural proteins, enzymes and surface antigens.",
+    "Hepatitis B translation produces HBsAg, HBeAg, core protein and polymerase from viral RNA templates.",
+    "Tetracyclines and macrolides bind bacterial ribosomal subunits and inhibit protein synthesis in susceptible organisms.",
+    "Mutations in tRNA synthetases can impair amino acid charging and cause neurological or mitochondrial disease.",
+    "Cancer cells often increase translation to support rapid proliferation and tumour growth."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Direct measurement of translation is not routine in low-resource wards; clinicians infer protein synthesis problems from organ function and specific markers. Viral antigen and antibody tests reveal active translation-driven infection.",
+   "b": [
+    "Serum albumin reflects liver synthetic protein production but falls with inflammation, malnutrition and renal loss.",
+    "HBsAg indicates current hepatitis B infection and results from translated viral surface protein.",
+    "HBeAg suggests active viral replication and higher infectivity when detected in serum.",
+    "Anti-HBs indicates immunity after resolved infection or successful vaccination.",
+    "Polyribosome profiling and puromycin incorporation measure translation in research, not routine care.",
+    "Interpret results with clinical context because low albumin alone does not prove a translation defect."
    ],
    "t": [
     {
-     "a": "Western blot for phospho‑eIF2α",
-     "b": "High levels indicate stress‑induced translational repression."
+     "a": "Serum albumin",
+     "b": "Assesses liver synthetic function; low levels occur in liver disease, inflammation, malnutrition and nephrotic syndrome."
     },
     {
-     "a": "Polysome‑to‑monosome ratio",
-     "b": "Lower ratio suggests global translation inhibition."
+     "a": "HBsAg",
+     "b": "Detects translated hepatitis B surface antigen; positive means current infection."
+    },
+    {
+     "a": "HBeAg",
+     "b": "Marker of viral replication and infectivity; often positive in active hepatitis B."
+    },
+    {
+     "a": "Anti-HBs",
+     "b": "Detects antibody to surface antigen; indicates immunity from vaccination or past infection."
     }
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Defects in translation can arise from mutations in ribosomal proteins, rRNA, tRNA synthetases, or initiation factors. Viral infections hijack the host ribosome. Errors lead to misfolded proteins, ribosomopathies, or uncontrolled protein synthesis in cancer.",
+   "h": "Disorders and consequences",
+   "p": "Translation turns messenger RNA into proteins using ribosomes, transfer RNA and amino acids. Errors can produce nonfunctional proteins or allow viruses to hijack host machinery.",
    "b": [
-    "Ribosomopathies: Diamond‑Blackfan anemia, 5q‑deletion syndrome"
+    "Mutations in ribosomal RNA or proteins can impair ribosome assembly and reduce global protein synthesis.",
+    "Defective translation initiation factors cause inherited disorders with poor growth and neurological features.",
+    "Viral infections hijack host ribosomes to make viral proteins such as HBsAg, HBeAg, core and polymerase.",
+    "Post-translational modifications add chemical groups after translation and are not part of the primary amino acid sequence.",
+    "Antibiotics that bind bacterial ribosomes can block translation and treat susceptible infections.",
+    "Impaired translation reduces production of structural proteins, enzymes, hormones and transport molecules."
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "Many antibiotics exploit differences between bacterial and human ribosomes to stop bacterial protein synthesis. Viral replication also depends on host translation machinery.",
+   "b": [
+    "Macrolides bind the 50S ribosomal subunit and block peptide chain elongation in bacteria.",
+    "Tetracyclines bind the 30S subunit and prevent aminoacyl-tRNA entry into the A site.",
+    "Aminoglycosides bind the 30S subunit and cause misreading of the mRNA code.",
+    "Antiviral treatment may target viral polymerases or proteases rather than host ribosomes directly.",
+    "Ribosome-targeting drugs can cause mitochondrial toxicity because mitochondria resemble bacteria.",
+    "Use culture and sensitivity results to choose the correct ribosome-targeting antibiotic."
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Students often confuse transcription with translation or assume all RNA is translated into protein. Noncoding RNAs have structural and regulatory roles.",
+   "b": [
+    "Transcription makes RNA from DNA in the nucleus; translation makes protein from mRNA in the cytoplasm.",
+    "Not every RNA is messenger RNA; transfer and ribosomal RNA are not translated into protein.",
+    "The genetic code is degenerate because several codons can specify the same amino acid.",
+    "Wobble pairing allows flexible base pairing between the third codon base and the tRNA anticodon.",
+    "Aminoacyl-tRNA synthetases attach the correct amino acid to its cognate tRNA before translation.",
+    "Post-translational modification occurs after the polypeptide chain is released from the ribosome."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Explain initiation, elongation and termination, then name the site of action of major antibiotic classes. Connect ribosome defects to inherited disease and viral protein production.",
+   "b": [
+    "Draw a cytosolic ribosome and label the large subunit, small subunit, mRNA path and tRNA sites.",
+    "State that AUG codes for methionine and usually serves as the start codon.",
+    "Name UAA, UAG and UGA as stop codons that do not encode amino acids.",
+    "Explain that release factors recognise stop codons and trigger polypeptide release.",
+    "Compare bacterial 70S ribosomes with human 80S ribosomes to justify selective antibiotic toxicity.",
+    "Describe how a frameshift mutation alters every downstream codon and often creates a premature stop."
    ],
    "t": [
     {
-     "a": "SDS‑PAGE of ribosomal proteins",
-     "b": "Detects abnormal protein composition."
+     "a": "Polysomnography",
+     "b": "not applicable to translation; included only as a distractor in exam-style lists"
     },
     {
-     "a": "Sequencing of rRNA genes",
-     "b": "Identifies pathogenic mutations."
+     "a": "Liver function tests",
+     "b": "may rise when viral hepatitis increases production of viral and host proteins"
+    },
+    {
+     "a": "Hepatitis B surface antigen",
+     "b": "detects HBsAg, a viral protein made by host cell translation machinery"
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Translation errors cause inherited bone marrow failure, developmental disorders, and cancer. Viral translation mechanisms are targets for antiviral drugs. Understanding translation informs treatment of ribosomopathies and protein‑folding diseases.",
+   "h": "glance",
+   "p": "Key facts for ward rounds and written exams.",
    "b": [
-    "Cancer: overactive mTOR increases translation"
-   ],
-   "t": [
-    {
-     "a": "mTOR inhibitor assay",
-     "b": "Shows sensitivity of tumor cells to translation blockade."
-    },
-    {
-     "a": "Protein aggregation test (e.g., Congo red)",
-     "b": "Detects misfolded proteins in neurodegenerative disease."
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember the triplet codon rule, the wobble base‑pairing, and the three stages of translation. Be prepared to explain how viral RNA genomes use translation differently and how translational control is altered in disease.",
-   "b": [
-    "Triplet codon read‑through",
-    "Wobble base pairing allows G‑U",
-    "Initiation is rate‑limiting"
+    "Inheritance: varies by gene; many ribosomal disorders are autosomal recessive",
+    "Defect: ribosomal structure, initiation factors or tRNA charging",
+    "Main risk: reduced protein synthesis, growth failure or viral hijacking",
+    "Care: supportive treatment, infection control and targeted antimicrobials"
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What causes ribosomopathies?",
-   "a": "Mutations in ribosomal proteins, rRNA, or translation factors disrupt ribosome function, leading to bone marrow failure and developmental defects."
+   "q": "What is translation?",
+   "a": "Ribosomes use mRNA as a template to assemble amino acids into proteins in the cytoplasm."
   },
   {
-   "q": "How do viruses use host translation?",
-   "a": "Positive‑sense RNA viruses act directly as mRNA; negative‑sense viruses must synthesize mRNA before translation. Some viruses encode their own ribosomal proteins."
+   "q": "Where does translation occur?",
+   "a": "On cytosolic ribosomes, including free ribosomes and those bound to the rough endoplasmic reticulum."
   },
   {
-   "q": "Why is translation a drug target?",
-   "a": "Inhibiting translation can stop rapidly dividing cells or viral replication, making it a strategy for cancer and antiviral therapies."
+   "q": "Why is the genetic code degenerate?",
+   "a": "Multiple codons can specify the same amino acid, reducing the impact of some point mutations."
   }
  ],
  "exam": [
-  "Explain the role of initiation factors in cap‑dependent translation and how their dysregulation contributes to cancer.",
-  "Describe how a positive‑sense RNA virus exploits the host ribosome and why this makes it a rapid replicator.",
-  "Outline the diagnostic steps for a patient with suspected ribosomopathy, including key laboratory tests."
+  "Describe the steps of translation — initiation, elongation, termination, and ribosome recycling.",
+  "Explain the role of tRNA — carries amino acids and matches anticodon to mRNA codon.",
+  "State permitted wobble base-pairing — first anticodon base can pair flexibly with third codon base.",
+  "Explain post-translational modification — amino acids can be modified after the primary chain is formed.",
+  "Describe ribosome structure — large and small subunits with mRNA and tRNA binding sites.",
+  "Explain why some antibiotics target bacterial ribosomes — differences from human ribosomes allow selective toxicity.",
+  "Describe viral hijacking of translation — host ribosomes make viral proteins and polyproteins.",
+  "Explain how HBsAg and HBeAg are produced — host cell translation of viral mRNA.",
+  "Distinguish transcription from translation — DNA to RNA in nucleus versus RNA to protein in cytoplasm.",
+  "Explain signal peptide function — directs nascent protein to rough endoplasmic reticulum.",
+  "Describe effects of translation errors — misfolded or nonfunctional proteins can cause disease.",
+  "Explain degeneracy clinical relevance — silent mutations may not change the amino acid sequence."
+ ],
+ "mcqs": [
+  {
+   "q": "A 24-year-old man with chronic hepatitis B has a precore mutation that prevents HBeAg production. Which viral protein is translated directly from subgenomic mRNA by host ribosomes in infected hepatocytes?",
+   "o": [
+    "HBsAg",
+    "HBcAg",
+    "HBeAg",
+    "DNA polymerase",
+    "Reverse transcriptase"
+   ],
+   "a": 0,
+   "e": "HBsAg is a viral protein made by host-cell translation of viral mRNA. HBeAg is not produced in precore mutants, and the polymerase/reverse transcriptase are not the best answer for a directly translated structural viral protein in this context."
+  },
+  {
+   "q": "Which feature of the genetic code means that more than one codon can specify the same amino acid?",
+   "o": [
+    "Degeneracy",
+    "Wobble",
+    "Nonsense",
+    "Frameshift",
+    "Splicing"
+   ],
+   "a": 0,
+   "e": "Degeneracy means multiple codons encode the same amino acid. Wobble refers to flexible third-base pairing between codon and anticodon, not the existence of synonymous codons."
+  },
+  {
+   "q": "A cytosolic ribosome has two subunits. Which site holds the growing polypeptide chain during elongation?",
+   "o": [
+    "P site",
+    "A site",
+    "E site",
+    "mRNA channel",
+    "tRNA acceptor stem"
+   ],
+   "a": 0,
+   "e": "The peptidyl site holds the tRNA carrying the growing polypeptide chain. The aminoacyl site accepts the incoming aminoacyl-tRNA, and the exit site releases deacylated tRNA."
+  },
+  {
+   "q": "Which amino acid modification occurs after translation is complete and is not part of the primary protein sequence?",
+   "o": [
+    "Hydroxylation of proline in collagen",
+    "Methionine as initiator amino acid",
+    "Peptide bond formation between amino acids",
+    "Codon recognition by anticodon",
+    "mRNA capping"
+   ],
+   "a": 0,
+   "e": "Proline hydroxylation is a post-translational modification in collagen. The other options occur during translation initiation/elongation or are RNA processing steps."
+  },
+  {
+   "q": "A patient has impaired nucleotide function. Which is not a recognized role of nucleotides in humans?",
+   "o": [
+    "Energy currency as ATP",
+    "Building blocks of DNA and RNA",
+    "Signalling as cyclic AMP",
+    "Cofactor as NAD+",
+    "Oxygen transport by haemoglobin"
+   ],
+   "a": 4,
+   "e": "ATP, nucleic acids, cyclic AMP and NAD+ are established nucleotide roles. Oxygen transport is performed by haemoglobin, a protein, not a nucleotide function."
+  },
+  {
+   "q": "Which base-pairing is permitted at the wobble position between codon and anticodon?",
+   "o": [
+    "G-U",
+    "A-C",
+    "G-A",
+    "U-G only in first codon position",
+    "C-U"
+   ],
+   "a": 0,
+   "e": "G-U wobble pairing is permitted at the third codon position. The other pairings are not standard accepted wobble interactions."
+  },
+  {
+   "q": "A 6-year-old child presents with severe anemia, hepatosplenomegaly, and failure to thrive. Laboratory tests reveal a hemoglobin of 6 g/dL, elevated reticulocyte count, and a positive Coombs test. A bone marrow biopsy shows erythroid hyperplasia. Which of the following is the most likely underlying genetic defect?",
+   "o": [
+    "Defective mRNA splicing",
+    "Defective mRNA export",
+    "Defective mRNA translation initiation",
+    "Defective mRNA degradation",
+    "Defective mRNA capping"
+   ],
+   "a": 2,
+   "e": "The clinical presentation is classic for beta-thalassemia major. The disease is caused by a defect in the synthesis of beta-globin chains, which is a result of a mutation in the beta-globin gene. This gene encodes mRNA, and the mutation can affect the mRNA's ability to be translated. The most common molecular defect in beta-thalassemia is a mutation that impairs the translation of the mRNA, such as a point mutation in the initiation codon or a frameshift that disrupts the reading frame. This leads to a severe reduction in functional beta-globin protein. A. Defective mRNA splicing is a cause of beta-thalassemia intermedia, but the severe phenotype and Coombs test positivity suggest a more profound defect in protein synthesis. B. Defective mRNA export is not a typical cause of beta-thalassemia. D. Defective mRNA degradation would lead to a deficiency of the mRNA, not the protein, and would"
+  },
+  {
+   "q": "A 30-year-old woman presents with a history of recurrent infections, particularly with encapsulated bacteria. She has a history of a splenectomy. Which of the following is the most likely underlying molecular mechanism for her condition?",
+   "o": [
+    "A point mutation causing a premature stop codon",
+    "A mutation affecting the mRNA 5' cap structure",
+    "A mutation affecting the mRNA poly-A tail",
+    "A mutation affecting the mRNA secondary structure",
+    "A mutation affecting the mRNA 3' UTR"
+   ],
+   "a": 0,
+   "e": "The patient's history of recurrent infections, especially with encapsulated bacteria, and a splenectomy is highly suggestive of a defect in the production of the terminal complement component, C3. This is a classic presentation of C3 deficiency. C3 deficiency is an autosomal recessive disorder caused by mutations in the C3 gene. The most common molecular defect is a point mutation that creates a premature stop codon in the mRNA. This leads to a truncated, non-functional C3 protein. A. A point mutation causing a premature stop codon is the correct answer. B. A mutation affecting the mRNA 5' cap structure would affect the translation of many mRNAs, not just C3, and would present with a more global defect. C. A mutation affecting the mRNA poly-A tail would also affect many mRNAs. D. A mutation affecting the mRNA secondary structure is not a known cause of C3 deficiency. E. A mutation affect"
+  },
+  {
+   "q": "A 45-year-old man with a history of chronic myeloid leukemia (CML) in chronic phase presents with fatigue and pallor. His hemoglobin is 8.5 g/dL, and his white blood cell count is 150,000/µL with a high percentage of immature blasts. A bone marrow biopsy confirms blast crisis. Which of the following is the most likely molecular mechanism driving this progression?",
+   "o": [
+    "A mutation in the mRNA export machinery",
+    "A mutation in the mRNA 5' cap structure",
+    "A mutation in the mRNA poly-A tail",
+    "A mutation in the mRNA secondary structure",
+    "A mutation in the mRNA 3' UTR"
+   ],
+   "a": 0,
+   "e": "The progression of CML from chronic phase to blast crisis is often driven by additional genetic mutations. A common secondary mutation is the acquisition of a mutation in the BCR-ABL gene's mRNA, which can affect its translation. For example, a mutation in the BCR-ABL mRNA's 5' untranslated region (5' UTR) can create a new upstream start codon, leading to increased translation of the oncoprotein. A. A mutation in the mRNA export machinery is a plausible mechanism for increased oncogene expression. B. A mutation in the mRNA 5' cap structure would typically reduce translation, not increase it. C. A mutation in the mRNA poly-A tail would reduce mRNA stability and translation. D. A mutation in the mRNA secondary structure is not a typical mechanism for blast crisis. E. A mutation in the mRNA 3' UTR could affect mRNA stability, but a mutation in the mRNA export machinery is a more direct and "
+  },
+  {
+   "q": "A 10-year-old boy presents with severe diarrhea and failure to thrive. Stool analysis shows steatorrhea. A biopsy of the small intestine reveals villous atrophy. Which of the following is the most likely underlying molecular mechanism for his condition?",
+   "o": [
+    "A mutation in the mRNA export machinery",
+    "A mutation in the mRNA 5' cap structure",
+    "A mutation in the mRNA poly-A tail",
+    "A mutation in the mRNA secondary structure",
+    "A mutation in the mRNA 3' UTR"
+   ],
+   "a": 0,
+   "e": "The clinical presentation of steatorrhea and villous atrophy is classic for celiac disease. The disease is caused by an immune response to gluten, which triggers an inflammatory cascade. The primary molecular defect is not a mutation in the mRNA of the intestinal cells, but rather an abnormal immune response. However, the question asks for the most likely underlying molecular mechanism. The most common genetic risk factor for celiac disease is a variant in the HLA-DQ2 or HLA-DQ8 genes, which are involved in antigen presentation. This is not a defect in mRNA processing or translation. A. A mutation in the mRNA export machinery is not a known cause of celiac disease. B. A mutation in the mRNA 5' cap structure is not a known cause. C. A mutation in the mRNA poly-A tail is not a known cause. D. A mutation in the mRNA secondary structure is not a known cause. E. A mutation in the mRNA 3' UTR "
+  },
+  {
+   "q": "A 25-year-old woman presents with a history of recurrent infections, particularly with encapsulated bacteria. She has a history of a splenectomy. Which of the following is the most likely underlying molecular mechanism for her condition?",
+   "o": [
+    "A mutation in the mRNA export machinery",
+    "A mutation in the mRNA 5' cap structure",
+    "A mutation in the mRNA poly-A tail",
+    "A mutation in the mRNA secondary structure",
+    "A mutation in the mRNA 3' UTR"
+   ],
+   "a": 0,
+   "e": "The patient's history of recurrent infections, especially with encapsulated bacteria, and a splenectomy is highly suggestive of a defect in the production of the terminal complement component, C3. This is a classic presentation of C3 deficiency. C3 deficiency is an autosomal recessive disorder caused by mutations in the C3 gene. The most common molecular defect is a point mutation that creates a premature stop codon in the mRNA. This leads to a truncated, non-functional C3 protein. A. A point mutation causing a premature stop codon is the correct answer. B. A mutation affecting the mRNA 5' cap structure would affect the translation of many mRNAs, not just C3, and would present with a more global defect. C. A mutation affecting the mRNA poly-A tail would also affect many mRNAs. D. A mutation affecting the mRNA secondary structure is not a known cause of C3 deficiency. E. A mutation affect"
+  },
+  {
+   "q": "A 45-year-old man with a history of chronic myeloid leukemia (CML) in chronic phase presents with fatigue and pallor. His hemoglobin is 8.5 g/dL, and his white blood cell count is 150,000/µL with a high percentage of immature blasts. A bone marrow biopsy confirms blast crisis. Which of the following is the most likely molecular mechanism driving this progression?",
+   "o": [
+    "A mutation in the mRNA export machinery",
+    "A mutation in the mRNA 5' cap structure",
+    "A mutation in the mRNA poly-A tail",
+    "A mutation in the mRNA secondary structure",
+    "A mutation in the mRNA 3' UTR"
+   ],
+   "a": 0,
+   "e": "The progression of CML from chronic phase to blast crisis is often driven by additional genetic mutations. A common secondary mutation is the acquisition of a mutation in the BCR-ABL gene's mRNA, which can affect its translation. For example, a mutation in the BCR-ABL mRNA's 5' untranslated region (5' UTR) can create a new upstream start codon, leading to increased translation of the oncoprotein. A. A mutation in the mRNA export machinery is a plausible mechanism for increased oncogene expression. B. A mutation in the mRNA 5' cap structure would typically reduce translation, not increase it. C. A mutation in the mRNA poly-A tail would reduce mRNA stability and translation. D. A mutation in the mRNA secondary structure is not a typical mechanism for blast crisis. E. A mutation in the mRNA 3' UTR could affect mRNA stability, but a mutation in the mRNA export machinery is a more direct and "
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the three main stages of translation in protein synthesis.",
+   "marks": 5,
+   "answer": "Initiation: the small ribosomal subunit binds mRNA at the start codon and an initiator tRNA carrying methionine attaches. Elongation: aminoacyl-tRNAs enter the A site, peptide bonds form between amino acids, and the ribosome moves along the mRNA. Termination: a stop codon enters the A site, release factors bind, and the completed polypeptide and mRNA are released."
+  },
+  {
+   "q": "Explain why the genetic code is described as degenerate and state one permitted wobble base pairing.",
+   "marks": 5,
+   "answer": "Degenerate means most amino acids are encoded by more than one codon, so several codons specify the same amino acid. Permitted wobble pairings include G with U, allowing one tRNA anticodon to recognise more than one codon for the same amino acid."
+  },
+  {
+   "q": "Name two post-translational modifications and state their effect on protein function.",
+   "marks": 5,
+   "answer": "Phosphorylation adds a phosphate group to serine, threonine or tyrosine, often switching enzyme activity on or off. Glycosylation adds carbohydrate groups, which can aid protein folding, stability and cell recognition."
+  },
+  {
+   "q": "Outline how hepatitis B virus uses host cell translation machinery to produce viral proteins.",
+   "marks": 5,
+   "answer": "Viral mRNA is transported to the host cytoplasm. Host ribosomes translate viral mRNA into long polyproteins that are cleaved into HBsAg, HBeAg, core protein and polymerase. Host tRNAs supply amino acids and host enzymes catalyse peptide bond formation."
+  },
+  {
+   "q": "Describe how aminoacyl-tRNA synthetases ensure accuracy during translation.",
+   "marks": 5,
+   "answer": "Each synthetase attaches only its cognate amino acid to the correct tRNA. It checks the amino acid and tRNA anticodon before forming the aminoacyl-tRNA, preventing incorrect amino acids entering the growing polypeptide chain."
+  },
+  {
+   "q": "State four functions of nucleotides in humans, with one example each.",
+   "marks": 5,
+   "answer": "Energy storage: ATP powers cellular work. Genetic information: DNA and RNA carry hereditary code. Cellular signalling: cyclic AMP acts as a second messenger. Enzyme cofactors: NAD+ carries electrons in redox reactions."
+  },
+  {
+   "q": "Outline the structure and function of a cytosolic ribosome.",
+   "marks": 5,
+   "answer": "A cytosolic ribosome has a large and small subunit made of ribosomal RNA and proteins. The small subunit binds mRNA, while the large subunit catalyses peptide bond formation. Three tRNA binding sites, A, P and E, coordinate amino acid delivery during translation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss translation in health and disease, including mechanisms, regulation, clinical consequences of errors and therapeutic applications.",
+   "marks": 20,
+   "answer": "**Causes and normal mechanism (5 marks)** Translation begins when mRNA leaves the nucleus and binds the small ribosomal subunit in the cytoplasm. An initiator tRNA carrying methionine pairs with the start codon. During elongation, aminoacyl-tRNAs enter the ribosome, peptide bonds form between adjacent amino acids, and the ribosome moves along the mRNA. Termination occurs at a stop codon, releasing the completed polypeptide. Post-translational modifications such as phosphorylation and glycosylation then adjust protein activity and destination. **Regulation and accuracy (5 marks)** Cells control translation through initiation factors, availability of charged tRNAs and signalling pathways that respond to nutrients and stress. Aminoacyl-tRNA synthetases match each amino acid to its correct tRNA, while ribosomal proofreading reduces mismatches. Degeneracy of the genetic code means several codons can encode one amino acid, reducing the impact of some base changes. **Clinical features of defective translation (5 marks)** Errors can produce absent, truncated or misfolded proteins. Inherited defects in translation factors may cause developmental delay, muscle weakness or metabolic disease. Viral infection can hijack host ribosomes to make viral proteins such as hepatitis B surface antigen and core protein, contributing to liver inflammation and cancer. Antibiotic resistance may arise when bacterial ribosomes are altered so drugs no longer bind. **Investigations (5 marks)** Clinical assessment identifies organ-specific features such as jaundice in viral hepatitis or weakness in muscle disease. Liver function tests and viral serology detect hepatitis B infection and viral protein production. Muscle biopsy or genetic testing may reveal translation-related disorders. Ribosome profiling and sequencing can study translation in research settings. **Management and complications (5 marks)** Management depends on the cause: antiviral therapy suppresses viral replication and reduces viral protein load, while supportive care and physiotherapy help genetic muscle disorders. Avoiding unnecessary antibiotics limits resistance. Complications include chronic liver disease, cirrhosis, hepatocellular carcinoma, progressive disability and severe metabolic decompensation."
+  }
  ],
  "related": [
-  "Ribosome structure",
-  "mRNA processing",
-  "tRNA aminoacylation",
+  "Transcription",
+  "Genetic code",
+  "tRNA",
+  "Ribosome",
+  "Post-translational modification",
   "Protein folding",
-  "Viral replication",
-  "mTOR signaling",
-  "Ribosomopathies"
+  "Rough endoplasmic reticulum",
+  "Antibiotic mechanisms"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

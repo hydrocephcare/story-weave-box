@@ -1,135 +1,210 @@
 {
  "medical": true,
- "title": "Transfer RNA (tRNA)",
+ "clinicalScope": "tRNA function in protein synthesis for medical students in East African and low-resource hospitals.",
+ "title": "Transfer RNA and Translation",
  "subject": "Biochemistry & genetics",
- "summary": "tRNA translates mRNA codons into amino acids during protein synthesis. It carries specific amino acids, recognizes codons via anticodons, and is charged by aminoacyl‑tRNA synthetases. Defects cause metabolic and neuro‑developmental disorders.",
+ "summary": "tRNA is a small RNA molecule that carries amino acids to the ribosome during protein synthesis. It reads messenger RNA codons through its anticodon and delivers the correct amino acid to build a polypeptide chain.",
  "aka": [
-  "Transfer RNA",
-  "tRNA"
+  "transfer RNA",
+  "soluble RNA",
+  "sRNA"
+ ],
+ "glance": [
+  {
+   "a": "Role",
+   "b": "Carries amino acids to the ribosome during translation."
+  },
+  {
+   "a": "Charging",
+   "b": "Aminoacyl-tRNA synthetases attach amino acids to tRNA using ATP."
+  },
+  {
+   "a": "Reading",
+   "b": "Anticodon base-pairs with mRNA codon at the ribosomal A-site."
+  },
+  {
+   "a": "Clinical",
+   "b": "Defects can cause metabolic and neurodevelopmental disorders."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "tRNA is a small RNA that bridges the genetic code and protein synthesis. Each tRNA has a variable loop, an anticodon loop, and a CCA‑3′ end that accepts an amino acid.",
+   "h": "Overview and biological role",
+   "p": "tRNA translates mRNA codons into amino acids during protein synthesis. It links the genetic code to the growing polypeptide chain.",
    "b": [
-    "RNA length ~70–90 nt",
-    "Anticodon matches mRNA codon",
-    "CCA tail for amino‑acylation"
+    "tRNA is a small RNA molecule, about 70 to 90 nucleotides long.",
+    "Each tRNA carries one specific amino acid to the ribosome.",
+    "The anticodon loop base-pairs with the complementary mRNA codon.",
+    "This ensures the correct amino acid sequence in the protein.",
+    "tRNA defects can cause metabolic and neurodevelopmental disorders.",
+    "In low-resource settings, clinical suspicion may precede genetic confirmation."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Aminoacyl‑tRNA synthetases attach the correct amino acid to the 3′‑CCA end of tRNA. The charged tRNA enters the ribosome A‑site, pairs its anticodon with the mRNA codon, and the peptidyl transferase centre links the amino acid to the growing peptide.",
+   "h": "Structure and key components",
+   "p": "Mature tRNA folds into a cloverleaf secondary structure and an L-shaped tertiary structure. Key regions bind amino acids and recognize codons.",
    "b": [
-    "Initiator fMet‑tRNA enters P‑site first",
-    "Elongation tRNAs enter A‑site",
-    "Peptide bond forms in P‑site"
-   ],
-   "t": [
-    {
-     "a": "PCR of tRNA genes",
-     "b": "Detects mutations causing disease"
-    },
-    {
-     "a": "Western blot for aminoacyl‑tRNA synthetase",
-     "b": "Assesses enzyme expression in patient samples"
-    }
+    "The acceptor stem ends in a CCA sequence where the amino acid attaches.",
+    "The anticodon loop contains the triplet that recognizes the mRNA codon.",
+    "The T loop helps tRNA bind to the ribosome.",
+    "The D loop contributes to correct folding and aminoacyl-tRNA synthetase recognition.",
+    "Modified bases such as pseudouridine and inosine improve codon recognition.",
+    "The variable loop differs in length between tRNA classes."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Translation begins with amino acid activation and ends with polypeptide release. tRNA moves through ribosomal sites as the chain elongates.",
+   "b": [
+    "Aminoacyl-tRNA synthetase attaches the correct amino acid to its tRNA using ATP.",
+    "The charged tRNA enters the ribosomal A-site guided by elongation factors and GTP.",
+    "The anticodon base-pairs with the mRNA codon in the A-site.",
+    "Peptidyl transferase transfers the growing chain to the new amino acid.",
+    "The ribosome shifts one codon, moving tRNAs through P and E sites.",
+    "The uncharged tRNA exits from the E-site."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Aminoacyl-tRNA synthetases charge tRNA with high fidelity. Each enzyme recognizes one amino acid and its cognate tRNAs.",
+   "b": [
+    "Aminoacyl-tRNA synthetases esterify amino acids to their specific tRNA.",
+    "ATP provides energy to form aminoacyl-adenylate intermediates.",
+    "Magnesium ions stabilize tRNA structure and support synthetase activity.",
+    "Elongation factors deliver aminoacyl-tRNA to the ribosome in a GTP-dependent step.",
+    "Peptidyl transferase activity resides in the large ribosomal subunit.",
+    "Editing domains in some synthetases remove incorrectly attached amino acids."
    ]
   },
   {
    "h": "Regulation",
-   "p": "tRNA levels are controlled by transcription, processing, and degradation. Stress or nutrient deprivation can alter tRNA abundance and modify codon usage bias.",
+   "p": "tRNA is transcribed by RNA polymerase III and processed before it can carry amino acids. Aminoacyl-tRNA synthetases attach the correct amino acid to the matching tRNA using ATP.",
    "b": [
-    "Transcription by RNA polymerase III",
-    "Processing by RNase P and Z",
-    "Stability via methylation"
+    "RNA polymerase III transcribes tRNA genes; transcription is regulated by promoter elements and transcription factors.",
+    "5' end processing removes extra nucleotides and 3' end processing adds the CCA tail needed for amino-acylation.",
+    "Many tRNAs contain modified bases such as pseudouridine and inosine that affect folding and codon recognition.",
+    "Aminoacyl-tRNA synthetases proofread amino acid attachment and hydrolyse incorrectly charged tRNA.",
+    "Uncharged tRNA can activate the integrated stress response through GCN2 kinase when amino acids are scarce.",
+    "Mature tRNA is exported from nucleus to cytoplasm and recycled after delivering its amino acid."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Mutations in tRNA genes or in aminoacyl‑tRNA synthetases lead to metabolic disorders, neuro‑developmental delay, and mitochondrial disease.",
+   "h": "Integration and energy balance",
+   "p": "Charged tRNAs deliver amino acids to the ribosome so mRNA can be translated into polypeptide chains. Each aminoacylation reaction consumes ATP, linking protein synthesis to cellular energy status.",
    "b": [
-    "Leigh syndrome (tRNA^Leu(UUR) mutation)",
-    "Sideroblastic anaemia (tRNA^Ser(UCN) defect)",
-    "Cerebellar ataxia (tRNA^Gln)"
+    "Initiator methionyl-tRNA enters the ribosomal P-site; subsequent aminoacyl-tRNAs enter the A-site guided by elongation factors and GTP.",
+    "The anticodon loop base-pairs with the mRNA codon in the A-site to select the correct amino acid for the growing chain.",
+    "Peptidyl transferase activity of the large ribosomal subunit joins amino acids and releases uncharged tRNA from the E-site.",
+    "Aminoacyl-tRNA synthetase activity consumes one ATP per amino acid attached, forming AMP and pyrophosphate.",
+    "Amino acid scarcity increases uncharged tRNA, activating GCN2 and reducing global translation while increasing stress genes.",
+    "Mitochondrial tRNAs support translation of respiratory-chain proteins, linking tRNA function to ATP production."
+   ]
+  },
+  {
+   "h": "Clinical and disease correlations",
+   "p": "Variants in tRNA genes or aminoacyl-tRNA synthetases can impair protein synthesis and cause inherited neurological, metabolic, or mitochondrial disease. Autoantibodies against synthetases occur in some inflammatory muscle diseases.",
+   "b": [
+    "Mitochondrial tRNA mutations cause maternally inherited mitochondrial disorders with muscle weakness, seizures, or lactic acidosis.",
+    "Cytoplasmic tRNA synthetase defects are linked to recessive neurodevelopmental disorders and Charcot-Marie-Tooth disease.",
+    "Anti-histidyl-tRNA synthetase (Jo-1) antibodies are associated with antisynthetase syndrome, causing myositis and interstitial lung disease.",
+    "Defective tRNA modification can lead to mitochondrial encephalopathy or neurodevelopmental delay.",
+    "tRNA fragments may contribute to neurodegeneration and stress responses in some disease models.",
+    "Some cancers show altered tRNA expression that supports increased protein synthesis and tumour growth."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "There is no routine blood test for tRNA itself; diagnosis depends on clinical features, genetic testing, and antibody assays. Muscle biopsy may show ragged-red fibres in mitochondrial disease.",
+   "b": [
+    "Next-generation sequencing of nuclear or mitochondrial DNA identifies pathogenic tRNA or synthetase variants.",
+    "Serum creatine kinase is often raised in inflammatory myopathy associated with antisynthetase antibodies.",
+    "Anti-Jo-1 and other antisynthetase antibodies support antisynthetase syndrome when clinical features fit.",
+    "Lactate may be elevated in mitochondrial disease but is non-specific and must be interpreted with the clinical picture.",
+    "Muscle biopsy histology can show ragged-red fibres or cytochrome-c oxidase-negative fibres in mitochondrial disorders.",
+    "Pulmonary function tests and high-resolution CT assess interstitial lung disease in antisynthetase syndrome."
    ],
    "t": [
     {
-     "a": "MRI brain",
-     "b": "Shows basal ganglia hyperintensity in Leigh syndrome"
+     "a": "tRNA or synthetase gene sequencing",
+     "b": "Confirms a genetic diagnosis; pathogenic variants explain inherited metabolic or neurological disease."
     },
     {
-     "a": "Blood smear",
-     "b": "Ringed sideroblasts indicate tRNA‑related sideroblastic anaemia"
+     "a": "Anti-Jo-1 antibody",
+     "b": "Supports antisynthetase syndrome; interpret with myositis, fever, mechanic's hands, or lung disease."
+    },
+    {
+     "a": "Serum creatine kinase",
+     "b": "Raised in muscle damage; degree does not by itself diagnose a tRNA disorder."
+    },
+    {
+     "a": "Blood lactate",
+     "b": "May be raised in mitochondrial disease; non-specific and requires clinical correlation."
+    },
+    {
+     "a": "Muscle biopsy",
+     "b": "Shows ragged-red fibres or COX-negative fibres suggestive of mitochondrial disease."
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "In low‑resource settings, tRNA‑related disorders may present as unexplained failure to thrive, developmental delay, or recurrent infections. Diagnosis relies on clinical suspicion and basic labs.",
+   "h": "Disorders and consequences",
+   "p": "Transfer RNA (tRNA) is a small RNA molecule that carries amino acids to the ribosome during protein synthesis. Defects in tRNA charging or structure can impair protein production and cause inherited metabolic and neurodevelopmental disease.",
    "b": [
-    "Elevated lactate in blood or CSF"
+    "Aminoacyl-tRNA synthetases attach the correct amino acid to the matching tRNA using ATP.",
+    "The anticodon loop base-pairs with the mRNA codon in the ribosomal A-site.",
+    "Initiator fMet-tRNA enters the ribosomal P-site directly.",
+    "Mutations in mitochondrial tRNA genes can cause maternally inherited multisystem disease.",
+    "Defective tRNA processing may cause neurodevelopmental delay, lactic acidosis, or muscle weakness.",
+    "tRNA synthetase autoantibodies occur in some idiopathic inflammatory myopathies."
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "There is no treatment that directly replaces faulty tRNA. Care targets the downstream effects of impaired protein synthesis and organ involvement.",
+   "b": [
+    "Genetic counselling explains maternal inheritance for mitochondrial tRNA mutations.",
+    "Monitor lactate, creatine kinase, and organ function in suspected mitochondrial disease.",
+    "Avoid valproate in suspected mitochondrial polymerase or tRNA disorders.",
+    "Supportive care includes physiotherapy, nutrition, and seizure management.",
+    "Immunosuppression treats myositis associated with anti-synthetase antibodies.",
+    "Family screening identifies at-risk relatives in inherited tRNA disorders."
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Students often confuse tRNA with mRNA or rRNA, and misplace initiator tRNA entry into the ribosome.",
+   "b": [
+    "tRNA carries amino acids; mRNA carries the code; rRNA forms the ribosome.",
+    "Initiator fMet-tRNA enters the P-site, not the A-site.",
+    "Aminoacyl-tRNA synthetases charge tRNA; ribosomes do not attach amino acids.",
+    "Anti-Jo-1 targets histidyl-tRNA synthetase, not tRNA itself.",
+    "Not all tRNA diseases are mitochondrial; nuclear synthetase defects also occur.",
+    "tRNA length is about 70 to 90 nucleotides, not hundreds of bases."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Explain tRNA structure and function, then link defects to inherited disease and autoantibody associations.",
+   "b": [
+    "Draw cloverleaf tRNA showing anticodon loop, acceptor stem, and CCA tail.",
+    "State that aminoacyl-tRNA synthetases use ATP to charge tRNA.",
+    "Describe codon-anticodon pairing in the ribosomal A-site during elongation.",
+    "Link mitochondrial tRNA mutations to maternal inheritance and multisystem disease.",
+    "Associate anti-synthetase antibodies with inflammatory myopathy and interstitial lung disease.",
+    "Distinguish translation from transcription and replication in written answers."
    ],
    "t": [
     {
-     "a": "Serum lactate",
-     "b": "High lactate suggests mitochondrial dysfunction"
+     "a": "Aminoacyl-tRNA synthetase activity",
+     "b": "Confirms correct charging of tRNA with its amino acid."
     },
     {
-     "a": "Urine organic acids",
-     "b": "Detects specific metabolic blocks"
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember the key steps: aminoacylation, anticodon‑codon pairing, ribosomal sites (A, P, E). In exams, focus on enzyme defects and their clinical syndromes.",
-   "b": [
-    "Aminoacyl‑tRNA synthetase defects cause multisystem disease"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "tRNA is distinct from mRNA (messenger) and rRNA (ribosomal). It is not a transporter protein.",
-   "b": [
-    "mRNA – carries code to ribosome"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low tRNA levels may be masked by compensatory upregulation of other tRNAs; enzyme assays can be falsely normal if the mutation affects regulation rather than activity.",
-   "b": [
-    "Enzyme activity may appear normal in heterozygotes"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat underlying metabolic defect if identified; supportive care includes nutritional support, antioxidants, and avoiding metabolic stressors. Monitor growth, neurodevelopment, and organ function.",
-   "b": [
-    "High‑calorie diet"
-   ]
-  },
-  {
-   "h": "When to seek help",
-   "p": "Urgent referral if patient shows acute neurological decline, lactic acidosis, or multi‑organ failure.",
-   "b": [
-    "Severe lactic acidosis"
-   ]
-  },
-  {
-   "h": "FAQ",
-   "t": [
-    {
-     "a": "What is the role of initiator tRNA?",
-     "b": "It delivers formyl‑methionine to start protein synthesis"
+     "a": "Anti-Jo-1 antibody",
+     "b": "Positive result supports anti-synthetase-associated myositis."
     },
     {
-     "a": "How is tRNA charged?",
-     "b": "Aminoacyl‑tRNA synthetases esterify amino acids to tRNA"
-    },
-    {
-     "a": "Can tRNA mutations cause cancer?",
-     "b": "Rarely, via mitochondrial dysfunction leading to oxidative stress"
+     "a": "Mitochondrial tRNA gene testing",
+     "b": "Identifies maternally inherited mutations causing multisystem disease."
     }
    ]
   }
@@ -137,24 +212,232 @@
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the role of initiator tRNA?",
-   "a": "It delivers formyl‑methionine to start protein synthesis"
+   "q": "What is tRNA?",
+   "a": "Transfer RNA is a small RNA that carries a specific amino acid to the ribosome and matches its anticodon to the mRNA codon during translation."
   },
   {
    "q": "How is tRNA charged?",
-   "a": "Aminoacyl‑tRNA synthetases esterify amino acids to tRNA"
+   "a": "Aminoacyl-tRNA synthetases attach the correct amino acid to the 3' CCA end of its cognate tRNA using ATP."
   },
   {
-   "q": "Can tRNA mutations cause cancer?",
-   "a": "Rarely, via mitochondrial dysfunction leading to oxidative stress"
+   "q": "What happens if tRNA charging is defective?",
+   "a": "Protein synthesis is impaired, which can cause inherited metabolic and neurodevelopmental disorders."
   }
  ],
  "exam": [
-  "1. A 3‑year‑old presents with failure to thrive and lactic acidosis. What enzyme defect should you suspect? — Look for tRNA^Leu(UUR) mutation causing Leigh syndrome; check MRI and lactate. 2. Which step in translation involves the A‑site of the ribosome? — Entry of elongator tRNA carrying the next amino acid. 3. A patient has a missense mutation in the gene for methionyl‑tRNA synthetase. What clinical features are likely? — Neuro‑developmental delay, hypotonia, possible catar"
+  "Describe the structure and function of tRNA — cloverleaf secondary structure with anticodon loop, amino acid acceptor stem ending in CCA, and D and T loops; carries amino acids to the ribosome during translation.",
+  "How does an amino acid become attached to tRNA? — aminoacyl-tRNA synthetase activates the amino acid with ATP and transfers it to the 3' CCA end of the matching tRNA.",
+  "Where does the initiator fMet-tRNA enter the bacterial ribosome? — directly into the P-site during initiation; subsequent aminoacyl-tRNAs enter the A-site.",
+  "What is the role of the anticodon? — it base-pairs with the complementary mRNA codon in the ribosomal A-site to ensure the correct amino acid is added.",
+  "Which molecules deliver aminoacyl-tRNA to the ribosome? — elongation factors bind GTP and aminoacyl-tRNA and bring it to the A-site.",
+  "What is the clinical relevance of aminoacyl-tRNA synthetase defects? — mutations can impair protein synthesis and cause inherited metabolic or neurodevelopmental disease; some are associated with autoimmune myositis antibodies.",
+  "How does tRNA differ from mRNA and rRNA? — mRNA carries the code, rRNA forms the ribosome, and tRNA acts as the adaptor that translates codons into amino acids.",
+  "Why is the CCA tail important? — it is the site where the amino acid is covalently attached by the aminoacyl-tRNA synthetase.",
+  "What occurs during codon-anticodon recognition? — correct base pairing between tRNA anticodon and mRNA codon in the A-site selects the next amino acid for the growing chain.",
+  "Name one disease mechanism linked to abnormal tRNA biology — mitochondrial tRNA mutations can reduce mitochondrial protein synthesis and cause multisystem mitochondrial disease.",
+  "How are aminoacyl-tRNA synthetases relevant to autoimmunity? — specific synthetases such as histidyl-tRNA synthetase can be targeted by autoantibodies in inflammatory muscle disease.",
+  "What is the approximate length of a typical tRNA? — about 70 to 90 nucleotides."
  ],
- "related": [],
- "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-03",
+ "mcqs": [
+  {
+   "q": "A patient has a defect in an enzyme that attaches an amino acid to its corresponding tRNA. Which enzyme is defective?",
+   "o": [
+    "Aminoacyl-tRNA synthetase",
+    "Peptidyl transferase",
+    "RNA polymerase",
+    "Reverse transcriptase",
+    "DNA ligase"
+   ],
+   "a": 0,
+   "e": "Aminoacyl-tRNA synthetases esterify amino acids to their specific tRNAs. Peptidyl transferase forms peptide bonds; RNA polymerase transcribes RNA; reverse transcriptase makes DNA from RNA; DNA ligase joins DNA strands."
+  },
+  {
+   "q": "During translation elongation, where does an aminoacyl-tRNA first bind on the ribosome?",
+   "o": [
+    "A-site",
+    "P-site",
+    "E-site",
+    "Exit tunnel",
+    "Small subunit only"
+   ],
+   "a": 0,
+   "e": "Aminoacyl-tRNA enters the ribosomal A-site guided by elongation factors in a GTP-dependent process. The P-site holds the growing peptide chain; the E-site releases deacylated tRNA."
+  },
+  {
+   "q": "Which tRNA enters the ribosome through the P-site during initiation?",
+   "o": [
+    "Initiator fMet-tRNA",
+    "Elongator Met-tRNA",
+    "Lys-tRNA",
+    "Stop tRNA",
+    "Any charged tRNA"
+   ],
+   "a": 0,
+   "e": "Initiator fMet-tRNA enters through the P-site; subsequent aminoacyl-tRNAs enter the A-site. There is no tRNA for stop codons."
+  },
+  {
+   "q": "A child with a mitochondrial tRNA synthetase mutation presents with neurological features. What is the main role of tRNA in protein synthesis?",
+   "o": [
+    "Translates mRNA codons into amino acids",
+    "Synthesises mRNA from DNA",
+    "Replicates mitochondrial DNA",
+    "Splices pre-mRNA",
+    "Degrades misfolded proteins"
+   ],
+   "a": 0,
+   "e": "tRNA carries specific amino acids and recognises mRNA codons via its anticodon during translation. It does not synthesise or replicate nucleic acids or splice RNA."
+  },
+  {
+   "q": "Which feature of tRNA is required for charging by its synthetase?",
+   "o": [
+    "CCA tail at the 3-prime end",
+    "Poly-A tail",
+    "5-prime cap",
+    "Intron",
+    "Promoter"
+   ],
+   "a": 0,
+   "e": "The CCA tail at the 3-prime end is the site of amino-acylation. Poly-A tails and 5-prime caps are mRNA features; introns and promoters are DNA/pre-mRNA features."
+  },
+  {
+   "q": "Which clinical group of disorders can result from defects in tRNA or aminoacyl-tRNA synthetase function?",
+   "o": [
+    "Metabolic and neuro-developmental disorders",
+    "Acute bacterial meningitis",
+    "Iron-deficiency anaemia",
+    "Hypertension",
+    "Osteoarthritis"
+   ],
+   "a": 0,
+   "e": "Defects in tRNA machinery impair protein synthesis and cause metabolic and neuro-developmental disorders. The other options are not primary tRNA-synthetase disorders."
+  },
+  {
+   "q": "A child with a mitochondrial tRNA mutation presents with progressive muscle weakness and lactic acidosis. Which process is directly impaired by defective tRNA charging?",
+   "o": [
+    "DNA transcription",
+    "Amino acid attachment to tRNA",
+    "mRNA splicing",
+    "Protein glycosylation",
+    "Lipid beta-oxidation"
+   ],
+   "a": 1,
+   "e": "Aminoacyl-tRNA synthetases attach amino acids to tRNA; defects impair translation. The distractors are unrelated nucleic acid or metabolic processes."
+  },
+  {
+   "q": "A patient with anti-Jo-1 antibodies has inflammatory myopathy and interstitial lung disease. Which enzyme is targeted by this autoantibody?",
+   "o": [
+    "Histidyl-tRNA synthetase",
+    "Alanyl-tRNA synthetase",
+    "Phenylalanyl-tRNA synthetase",
+    "Ribosomal RNA polymerase",
+    "DNA ligase"
+   ],
+   "a": 0,
+   "e": "Jo-1 is autoantibody to histidyl-tRNA synthetase. The other synthetases are not the Jo-1 target, and the last two are not aminoacyl-tRNA synthetases."
+  },
+  {
+   "q": "In bacterial translation, where does the initiator formyl-methionyl-tRNA first bind on the ribosome?",
+   "o": [
+    "A site",
+    "P site",
+    "E site",
+    "Exit tunnel",
+    "mRNA cap"
+   ],
+   "a": 1,
+   "e": "Initiator fMet-tRNA enters the P site directly; subsequent aminoacyl-tRNAs enter the A site. The E site holds deacylated tRNA before exit."
+  },
+  {
+   "q": "A neonate with a tRNA synthetase defect has severe neurological impairment and failure to thrive. Which clinical category best fits tRNA-related disorders?",
+   "o": [
+    "Metabolic and neurodevelopmental disorders",
+    "Autoimmune haemolytic anaemia",
+    "Isolated congenital heart block",
+    "Primary adrenal insufficiency",
+    "Benign neonatal skin rash"
+   ],
+   "a": 0,
+   "e": "Defective tRNA function disrupts protein synthesis and causes metabolic and neurodevelopmental disease. The other options are not characteristic tRNA disorder categories."
+  },
+  {
+   "q": "Which feature of tRNA allows recognition of the correct mRNA codon during translation?",
+   "o": [
+    "CCA tail",
+    "Anticodon loop",
+    "5-methylcytosine base",
+    "Intronic sequence",
+    "Poly-A tail"
+   ],
+   "a": 1,
+   "e": "The anticodon loop base-pairs with the mRNA codon in the ribosomal A site. The CCA tail is for amino-acid attachment, not codon recognition."
+  },
+  {
+   "q": "A clinician explains that aminoacyl-tRNA delivery to the ribosome requires GTP hydrolysis. Which factor mediates this step?",
+   "o": [
+    "Elongation factor Tu",
+    "Initiation factor 2",
+    "Release factor 1",
+    "RNA polymerase sigma factor",
+    "DNA gyrase"
+   ],
+   "a": 0,
+   "e": "Elongation factor Tu binds aminoacyl-tRNA and delivers it to the A site in a GTP-dependent manner. The other factors act in initiation, termination, transcription, or DNA topology."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how aminoacyl‑tRNA synthetases ensure the fidelity of protein synthesis.",
+   "marks": 5,
+   "answer": "Aminoacyl‑tRNA synthetases bind a specific amino acid and its cognate tRNA. They activate the amino acid with ATP, forming aminoacyl‑AMP, then transfer it to the tRNA’s 3′‑CCA tail. Proofreading domains hydrolyze mis‑charged intermediates, preventing incorrect amino acids from entering the ribosome. This two‑step activation and editing guarantees that each codon is translated with the correct amino acid, preserving protein sequence integrity."
+  },
+  {
+   "q": "Describe the role of the anticodon loop during translation elongation.",
+   "marks": 5,
+   "answer": "The anticodon loop contains three nucleotides that base‑pair with the complementary mRNA codon positioned in the ribosomal A‑site. Correct pairing aligns the attached amino acid for peptide‑bond formation. Mismatch triggers rejection by elongation factors, ensuring only cognate aa‑tRNA proceeds, which maintains translational accuracy."
+  },
+  {
+   "q": "What laboratory test can identify a defect in mitochondrial tRNA that leads to MELAS syndrome?",
+   "marks": 5,
+   "answer": "Sequencing of mitochondrial DNA from blood or muscle detects point mutations in mitochondrial tRNA genes, most commonly the m.3243A>G mutation in the tRNA^Leu(UUR) gene. This molecular test confirms the genetic basis of MELAS."
+  },
+  {
+   "q": "Outline the clinical features that suggest a patient has an inherited aminoacyl‑tRNA synthetase deficiency.",
+   "marks": 5,
+   "answer": "Patients often present in infancy or early childhood with progressive neuro‑developmental delay, hypotonia, seizures, and sometimes peripheral neuropathy. Laboratory may show elevated lactate, abnormal amino‑acid profiles, and MRI with cerebral atrophy. The phenotype varies with the specific synthetase gene involved."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation, diagnostic approach, management, and potential complications of aminoacyl‑tRNA synthetase deficiency disorders.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Aminoacyl‑tRNA synthetase deficiencies impair charging of tRNA with its cognate amino acid, leading to accumulation of uncharged tRNA and stalled ribosomes. This triggers the integrated stress response, causing cellular apoptosis, especially in high‑energy tissues such as brain and muscle. **Clinical Presentation (5 marks)** Typical features include early‑onset developmental delay, hypotonia, seizures, and progressive motor weakness. Some patients develop peripheral neuropathy, ataxia, or respiratory insufficiency. Laboratory may reveal elevated lactate, abnormal amino‑acid levels, and sometimes liver enzyme elevation. **Diagnostic Approach (5 marks)** First, obtain a detailed family history and perform neuro‑developmental assessment. MRI often shows cerebral atrophy or white‑matter changes. Biochemical screening includes serum lactate and amino‑acid profiling. Definitive diagnosis requires genetic testing: next‑generation sequencing panels or whole‑exome sequencing to identify pathogenic variants in aminoacyl‑tRNA synthetase genes. Functional studies, such as measuring aminoacylation activity in fibroblasts, can confirm pathogenicity. **Management (3 marks)** Management is supportive: physiotherapy for motor deficits, antiepileptic drugs for seizures, and nutritional optimization to reduce metabolic stress. Experimental therapies include supplementation with the cognate amino acid (e.g., leucine for leucyl‑tRNA synthetase deficiency) and chaperone molecules, though evidence remains limited. **Complications (2 marks)** Complications include progressive respiratory failure requiring ventilatory support, severe feeding difficulties leading to malnutrition, and secondary infections due to immobility. Early multidisciplinary care can mitigate morbidity."
+  },
+  {
+   "q": "Explain the mechanisms by which tRNA molecules participate in translation, and describe how defects in tRNA processing can lead to disease.",
+   "marks": 20,
+   "answer": "**tRNA Structure and Function (4 marks)** tRNA is a ~70‑90‑nt RNA with a cloverleaf secondary structure and L‑shaped tertiary form. It carries a specific amino acid at its 3′‑CCA tail and contains an anticodon loop that pairs with mRNA codons. **Aminoacylation (4 marks)** Aminoacyl‑tRNA synthetases activate an amino acid with ATP, forming aminoacyl‑AMP, then transfer it to the tRNA’s 3′‑OH. Proofreading domains hydrolyze mis‑charged tRNA, ensuring fidelity. **Ribosomal Entry (4 marks)** Initiator fMet‑tRNA enters the ribosomal P‑site during initiation. During elongation, aminoacyl‑tRNA binds the A‑site, codon‑anticodon pairing aligns the amino acid, and peptide‑bond formation transfers the nascent chain to the P‑site. Translocation moves the deacylated tRNA to the E‑site for exit. **tRNA Processing Defects (4 marks)** Primary transcripts (pre‑tRNA) require 5′‑leader removal, 3′‑trailer trimming, intron splicing, and addition of the CCA tail. Mutations in RNase P, splicing endonuclease, or CCA‑adding enzyme cause accumulation of immature tRNA, reducing functional tRNA pools. This leads to translational slowdown, activation of stress pathways, and cell death, particularly in neurons. **Disease Examples (4 marks)** MELAS syndrome results from a point mutation in mitochondrial tRNA^Leu(UUR), impairing oxidative phosphorylation and causing stroke‑like episodes, lactic acidosis, and myopathy. Congenital sideroblastic anemia can arise from mutations in mitochondrial tRNA^Ser, disrupting heme synthesis. Both illustrate how defective tRNA impairs organ‑specific metabolism."
+  }
+ ],
+ "related": [
+  "Translation",
+  "Ribosome",
+  "Aminoacyl-tRNA synthetase",
+  "Genetic code",
+  "Mitochondrial disease",
+  "Inflammatory myopathy",
+  "Antisynthetase syndrome",
+  "mRNA"
+ ],
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

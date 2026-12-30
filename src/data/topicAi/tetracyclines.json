@@ -1,146 +1,415 @@
 {
  "medical": true,
+ "clinicalScope": "Tetracycline antibiotics used for bacterial infections in adults and children in East African and low-resource hospitals",
+ "title": "Tetracyclines Pharmacology",
  "subject": "Pharmacology",
- "summary": "Tetracyclines are broad‑spectrum bacteriostatic antibiotics that bind the 30S ribosome. In East African hospitals they are essential for atypical infections, rickettsioses, and as part of H. pylori regimens, but require careful use in pregnancy, children, and renal impairment.",
+ "summary": "Tetracyclines are antibiotics that stop bacteria from growing by blocking protein production. They bind the 30S part of the bacterial ribosome and prevent amino acids being added to the growing protein chain.",
  "aka": [
-  "Tetracycline class",
   "Doxycycline",
-  "Tigecycline",
-  "Oxytetracycline"
+  "Oxytetracycline",
+  "Tetracycline",
+  "Tigecycline"
+ ],
+ "glance": [
+  {
+   "a": "Class",
+   "b": "Broad-spectrum bacteriostatic antibiotics"
+  },
+  {
+   "a": "Target",
+   "b": "30S ribosomal subunit blocking tRNA binding"
+  },
+  {
+   "a": "Key caution",
+   "b": "Avoid in pregnancy and children under eight years"
+  },
+  {
+   "a": "Interaction",
+   "b": "Chelates calcium, iron and magnesium; separate from dairy and antacids"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Tetracyclines are a group of synthetic antibiotics that inhibit bacterial protein synthesis by reversibly binding the 30S ribosomal subunit, preventing tRNA attachment.",
+   "h": "Drug class and classification",
+   "p": "Tetracyclines are broad-spectrum bacteriostatic antibiotics derived from Streptomyces or made semi-synthetically. They are grouped by generation and lipid solubility.",
    "b": [
-    "Bacteriostatic activity against Gram‑positive, Gram‑negative, intracellular, and atypical organisms",
-    "Effective in settings where culture facilities are limited"
+    "First generation includes tetracycline, oxytetracycline and chlortetracycline.",
+    "Second generation includes doxycycline and minocycline with better absorption.",
+    "Tigecycline is a glycylcycline related to tetracyclines for resistant infections.",
+    "They cover many Gram-positive and Gram-negative bacteria plus atypical organisms.",
+    "Activity includes rickettsiae, chlamydiae, mycoplasmas and spirochaetes.",
+    "Resistance occurs through efflux pumps or ribosomal protection genes."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Clinical need for tetracyclines arises from infections that are common in tropical, low‑resource hospitals.",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "Tetracycline is the parent compound; doxycycline and minocycline are more lipid-soluble derivatives. Tigecycline adds a bulky side chain to overcome common resistance.",
    "b": [
-    "Rickettsial diseases (e.g., African tick‑bite fever, scrub typhus)",
-    "Chlamydia trachomatis (urogenital infection, trachoma)",
-    "Borrelia burgdorferi (Lyme disease, rare but travel‑related)",
-    "Helicobacter pylori (part of bismuth‑based quadruple therapy)",
-    "Malaria prophylaxis in areas with chloroquine resistance"
+    "Tetracycline has four fused rings with multiple hydroxyl and methyl groups.",
+    "Doxycycline has better oral absorption and longer half-life than tetracycline.",
+    "Minocycline penetrates tissues and cerebrospinal fluid more effectively.",
+    "Tigecycline resists tetracycline-specific efflux and ribosomal protection.",
+    "Acidic conditions can degrade tetracycline and cause kidney injury.",
+    "Lipid solubility increases intracellular and tissue concentrations."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients needing tetracyclines typically present with fever, rash, or organ‑specific symptoms depending on the underlying infection.",
+   "h": "Mechanism of action",
+   "p": "Tetracyclines bind reversibly to the 30S ribosomal subunit of bacteria. This blocks aminoacyl-tRNA from entering the acceptor site and stops protein chain elongation.",
    "b": [
-    "Fever + eschar → suspect rickettsiosis",
-    "Genital discharge + dysuria → consider chlamydia",
-    "Epigastric pain + dyspepsia → think H. pylori gastritis"
+    "Binding is reversible and mainly bacteriostatic at usual doses.",
+    "They prevent tRNA docking at the A site of the 30S subunit.",
+    "Bacterial protein synthesis stops, halting growth and replication.",
+    "Human cells are less affected because they use 80S ribosomes.",
+    "Doxycycline also suppresses Wolbachia bacteria inside filarial worms.",
+    "This reduces worm reproduction and inflammation in onchocerciasis and lymphatic filariasis."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pharmacokinetics",
+   "p": "Absorption varies widely; food, dairy and divalent cations reduce uptake. Doxycycline is absorbed well even with food and is safe in renal failure.",
+   "b": [
+    "Oral absorption is reduced by calcium, magnesium, aluminium and iron.",
+    "Doxycycline is absorbed well with food and has high bioavailability.",
+    "Minocycline reaches high concentrations in tissues and cerebrospinal fluid.",
+    "Most tetracyclines are excreted by the kidney and need dose adjustment.",
+    "Doxycycline is cleared mainly by the liver and faeces.",
+    "Tetracyclines cross the placenta and deposit in fetal bones and teeth."
+   ]
+  },
+  {
+   "h": "Pharmacodynamics",
+   "p": "Tetracyclines bind reversibly to the bacterial 30S ribosomal subunit, blocking aminoacyl-tRNA attachment to the mRNA-ribosome complex and preventing peptide-chain elongation. This is primarily bacteriostatic, though high concentrations can be bactericidal against some organisms.",
+   "b": [
+    "Reversible binding to the 30S subunit stops tRNA delivery and halts protein synthesis.",
+    "Activity is mainly bacteriostatic; bactericidal effect occurs only at high concentrations.",
+    "Broad-spectrum activity covers many Gram-positive and Gram-negative bacteria.",
+    "Effective against intracellular organisms such as Rickettsia, Chlamydia and Mycoplasma.",
+    "Doxycycline also targets Wolbachia endosymbionts in filarial worms, reducing worm fertility.",
+    "Activity depends on adequate drug concentration at the infection site and bacterial susceptibility."
+   ]
+  },
+  {
+   "h": "Indications and clinical selection",
+   "p": "Tetracyclines treat infections caused by susceptible atypical and intracellular organisms and are used for certain spirochaetal and rickettsial diseases. Doxycycline is also used for malaria prophylaxis and as part of combination therapy for some resistant infections.",
+   "b": [
+    "Treatment of cholera and other Vibrio infections where local susceptibility supports use.",
+    "Management of rickettsial infections such as tick typhus and scrub typhus.",
+    "Therapy for Chlamydia trachomatis infections including lymphogranuloma venereum.",
+    "Treatment of atypical pneumonia caused by Mycoplasma pneumoniae.",
+    "Adjunct therapy for severe falciparum malaria in combination with an artemisinin-based regimen.",
+    "Malaria prophylaxis in non-immune travellers to endemic areas."
+   ]
+  },
+  {
+   "h": "Contraindications and precautions",
+   "p": "Tetracyclines are avoided in pregnancy and in young children because they deposit in growing bone and teeth and cause permanent discolouration. Caution is needed in significant renal impairment, except doxycycline, which is safer because it is mainly eliminated by non-renal routes.",
+   "b": [
+    "Avoid in pregnancy due to fetal tooth discolouration and possible inhibition of bone growth.",
+    "Avoid in children under eight years because of permanent yellow-grey tooth staining.",
+    "Use with caution in severe renal impairment; doxycycline is preferred if a tetracycline is essential.",
+    "Avoid concurrent use with oral retinoids due to increased risk of raised intracranial pressure.",
+    "Separate administration from antacids, calcium, iron and dairy because chelation reduces absorption.",
+    "Advise sun protection because photosensitivity reactions can occur during treatment."
+   ]
+  },
+  {
+   "h": "Adverse effects and toxicity",
+   "p": "Common adverse effects include gastrointestinal upset, oesophageal irritation and photosensitivity. Rare but important toxicities are permanent tooth discolouration, inhibition of bone growth and benign intracranial hypertension.",
+   "b": [
+    "Photosensitivity causing exaggerated sunburn; advise avoidance of strong sun and use of protection.",
+    "Oesophageal ulceration and pain; instruct patients to swallow tablets with plenty of water and remain upright.",
+    "Permanent yellow-grey discolouration of teeth and possible enamel hypoplasia in developing dentition.",
+    "Transient inhibition of longitudinal bone growth in children and the fetus.",
+    "Benign intracranial hypertension presenting with headache and visual disturbances; stop the drug if suspected.",
+    "Gastrointestinal effects such as nausea, vomiting and diarrhoea are common but usually mild."
+   ]
+  },
+  {
+   "h": "Interactions",
+   "p": "Tetracyclines chelate divalent cations and interact with many drugs and supplements. Avoid concurrent use with antacids, iron, calcium, magnesium, and aluminum salts.",
+   "b": [
+    "Chelation reduces absorption of tetracyclines and the cations; give 2 hours apart.",
+    "Antacids containing aluminum or magnesium delay drug release; avoid same day.",
+    "Iron supplements bind tetracyclines; separate by 2 hours.",
+    "Calcium‑rich foods or dairy products impair absorption; recommend 2 hours gap.",
+    "Avoid tetracyclines with fluoroquinolones in children to reduce risk of joint toxicity."
+   ]
+  },
+  {
+   "h": "Monitoring and special populations",
+   "p": "Patients on tetracyclines require monitoring for photosensitivity, renal function, and pregnancy status. Special groups include children, pregnant women, and renal impairment.",
+   "b": [
+    "Check renal function before starting in patients with eGFR <30 mL/min; adjust dose if needed.",
+    "Avoid in children <8 years to prevent teeth discoloration and bone growth inhibition.",
+    "Contraindicated in pregnancy due to fetal tooth staining and bone effects.",
+    "Monitor for signs of pseudotumour cerebri in patients with headache or visual changes.",
+    "Use caution in patients on antacids; ensure adequate spacing to maintain absorption."
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Tetracyclines remain effective against many atypical organisms but resistance is rising. Stewardship focuses on appropriate indication and duration.",
+   "b": [
+    "Use doxycycline for Chlamydia, Lyme disease, and rickettsial infections; avoid in MRSA unless no alternatives.",
+    "Limit duration to 7–14 days for uncomplicated infections to reduce resistance.",
+    "Avoid use in patients with known resistance patterns, e.g., doxycycline-resistant Mycoplasma pneumoniae.",
+    "Prescribe only when culture or clinical indication justifies use; avoid empirical broad coverage.",
+    "Educate patients on adherence to prevent sub‑therapeutic levels that drive resistance."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners assess knowledge of indications, contraindications, interactions, and monitoring. Focus on key clinical scenarios and safety.",
+   "b": [
+    "Identify correct use of doxycycline for Lyme disease and explain why not for pneumonia.",
+    "Explain why tetracyclines are contraindicated in pregnancy and children under 8.",
+    "Describe the interaction with antacids and how to manage it.",
+    "Outline monitoring steps for a patient with renal impairment on doxycycline.",
+    "Discuss signs of pseudotumour cerebri and appropriate investigation."
+   ],
    "t": [
     {
-     "a": "Rapid diagnostic test for rickettsia (if available)",
-     "b": "Confirms or excludes rickettsial infection; a positive result justifies doxycycline"
+     "a": "History of present illness",
+     "b": "Elicits exposure to tick, rash, or travel; determines need for doxycycline."
     },
     {
-     "a": "PCR or culture for Chlamydia (often unavailable)",
-     "b": "Positive test guides targeted therapy; if unavailable, treat empirically based on syndrome"
+     "a": "Physical exam",
+     "b": "Look for photosensitivity rash, oral ulcers, or signs of pseudotumour cerebri."
     },
     {
-     "a": "Urea breath test or stool antigen for H. pylori (may be absent)",
-     "b": "Positive test supports quadruple therapy; if unavailable, use empiric regimen in dyspeptic patients"
-    },
-    {
-     "a": "Basic labs: CBC, renal function",
-     "b": "Detect anemia, leukocytosis, or renal impairment that may affect drug choice"
+     "a": "Lab tests",
+     "b": "Renal function, CBC, and pregnancy test guide dosing and safety."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "While generally safe, tetracyclines can cause serious adverse events that require prompt action.",
-   "b": [
-    "Severe photosensitivity leading to burns",
-    "Acute intracranial hypertension (pseudotumour cerebri)",
-    "Esophageal ulceration from pill lodging"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Choose the appropriate tetracycline, give it with correct administration advice, and monitor for toxicity.",
-   "b": [
-    "Avoid in pregnancy, lactation, and children <8 y because of teeth/bone deposition.",
-    "Give with plenty of water, remain upright for 30 min, and separate from dairy/iron to prevent chelation.",
-    "If doxycycline unavailable, use oxytetracycline (IV) for severe rickettsial disease, but monitor renal function."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑evaluate clinical response within 48–72 h; educate patients on sun protection and drug‑food interactions.",
-   "b": [
-    "Improvement in fever/rash → continue full course.",
-    "Persistent symptoms → reassess diagnosis, consider resistance or alternative pathogen.",
-    "Vaccination (e.g., typhoid) and vector control reduce need for tetracyclines in endemic areas."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Other broad‑spectrum agents that are bactericidal rather than bacteriostatic.",
-   "b": [
-    "Macrolides (azithromycin) – similar coverage for atypicals but not effective against rickettsiae.",
-    "Fluoroquinolones – have better Gram‑negative coverage but higher risk of tendon rupture."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain laboratory findings may appear normal despite serious infection.",
-   "b": [
-    "Normal white cell count in early rickettsial disease; rely on clinical picture.",
-    "Negative rapid test for H. pylori does not rule out infection in low‑sensitivity settings."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly progressive rash with hypotension (possible severe rickettsial sepsis)",
-  "Severe headache, visual changes, or vomiting on doxycycline (suggests intracranial hypertension)",
-  "Persistent vomiting preventing oral intake"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can I give doxycycline to a pregnant woman?",
-   "a": "No; tetracyclines cross the placenta and cause fetal tooth and bone abnormalities."
+   "q": "What are tetracyclines used for?",
+   "a": "Atypical pneumonia, chlamydia, Lyme disease, rickettsial infections, acne, malaria prophylaxis and some MRSA skin infections."
   },
   {
-   "q": "Why is doxycycline preferred over other tetracyclines in renal failure?",
-   "a": "Doxycycline is primarily excreted via the gut, so dose adjustment is not needed in most renal impairment."
+   "q": "Who should not take tetracyclines?",
+   "a": "Pregnant people and children under eight years because of permanent tooth discolouration and effects on bone growth."
   },
   {
-   "q": "What should I tell a patient about sun exposure?",
-   "a": "Avoid direct sunlight, wear protective clothing and sunscreen; photosensitivity can cause severe burns."
+   "q": "What should be avoided while taking tetracyclines?",
+   "a": "Dairy products, antacids and iron supplements because they chelate the drug and reduce absorption."
+  },
+  {
+   "q": "What are important adverse effects?",
+   "a": "Photosensitivity, oesophageal irritation or ulceration and raised intracranial pressure."
   }
  ],
  "exam": [
-  "What is the first‑line oral antibiotic for suspected African tick‑bite fever and why? — Doxycycline because it rapidly penetrates intracellular rickettsiae and is cheap and widely available.",
-  "A 6‑year‑old presents with fever and a maculopapular rash; the clinician considers doxycycline. What is the key safety concern? — Tetracyclines cause permanent tooth discoloration; avoid in children <8 y.",
-  "Explain how you would modify H. pylori therapy if the local laboratory cannot test for clarithromycin resistance. — Use bismuth‑based quadruple therapy (PPI + bismuth + metronidazole + tetracycline) which bypasses macrolide resistance.",
-  "A patient on doxycycline develops severe headache and visual blurring. What complication should you suspect and what is the immediate step? — Pseudotumour cerebri; stop the drug and arrange urgent neuro‑imaging.",
-  "Why must doxycycline be taken with water and an upright posture? — To prevent esophageal irritation and ulceration caused by pill adherence.",
-  "In a setting without PCR, how would you decide to start doxycycline for chlamydial conjunctivitis? — Diagnose clinically (purulent discharge, follicular conjunctiva) and treat empirically; lack of test does not delay therapy.",
-  "Compare doxycycline with azithromycin for treating scrub typhus in a pregnant patient. — Doxycycline is contraindicated in pregnancy; azithromycin is safer despite slightly lower efficacy.",
-  "What are the main reasons tetracyclines are avoided in patients with severe renal failure? — Accumulation of older tetracyclines can cause neurotoxicity; doxycycline is an exception because it is hepatically cleared."
+  "How do tetracyclines work? — They bind reversibly to the 30S ribosomal subunit and block tRNA binding, preventing protein elongation and causing bacteriostatic effect.",
+  "Which infections are treated with tetracyclines? — Atypical pneumonia, chlamydia, Lyme disease, rickettsial infections, acne, malaria prophylaxis and selected MRSA skin infections.",
+  "Why are tetracyclines avoided in pregnancy? — They cross the placenta and can cause permanent fetal tooth discolouration and impaired bone growth.",
+  "Why are tetracyclines avoided in children under eight? — They chelate calcium in developing teeth and bone, causing permanent yellow-grey tooth staining and possible growth effects.",
+  "Which tetracycline may be used in renal failure? — Doxycycline, because it is mainly eliminated by the biliary route rather than the kidneys.",
+  "What should patients avoid while taking tetracyclines? — Dairy, antacids and iron supplements, which chelate divalent cations and reduce drug absorption.",
+  "What adverse effects are important? — Photosensitivity, oesophageal ulceration and pseudotumour cerebri presenting as headache with visual changes.",
+  "What is the role of doxycycline in filariasis? — It targets Wolbachia bacteria inside filarial worms, reducing worm fertility and inflammation.",
+  "What is a key caution with tetracyclines in sunlight? — Advise sun protection because photosensitivity can cause exaggerated sunburn reactions.",
+  "How should tetracyclines be taken to reduce oesophageal injury? — With a full glass of water and the patient should remain upright for at least thirty minutes after swallowing."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old with atypical pneumonia is prescribed doxycycline. What is its mechanism of action?",
+   "o": [
+    "Inhibits cell wall synthesis",
+    "Binds the 30S ribosomal subunit and blocks tRNA binding",
+    "Inhibits DNA gyrase",
+    "Disrupts the cell membrane",
+    "Inhibits folate synthesis"
+   ],
+   "a": 1,
+   "e": "Doxycycline binds the 30S ribosomal subunit reversibly, preventing tRNA binding to mRNA and halting protein elongation. The other options describe beta-lactams, fluoroquinolones, polymyxins, and sulfonamides."
+  },
+  {
+   "q": "A patient taking doxycycline develops severe sunburn after brief exposure. Which adverse effect explains this?",
+   "o": [
+    "Hepatotoxicity",
+    "Photosensitivity",
+    "Nephrotoxicity",
+    "Ototoxicity",
+    "Hemolysis"
+   ],
+   "a": 1,
+   "e": "Tetracyclines cause photosensitivity, leading to exaggerated sunburn reactions. The other listed toxicities are not characteristic adverse effects of this class."
+  },
+  {
+   "q": "A child aged six years needs treatment for cholera. Why should tetracyclines be avoided?",
+   "o": [
+    "They cause kernicterus",
+    "They cause permanent teeth discoloration and affect bone growth",
+    "They are ineffective against Vibrio cholerae",
+    "They cause severe hypoglycemia",
+    "They are contraindicated in renal failure"
+   ],
+   "a": 1,
+   "e": "Tetracyclines chelate calcium and deposit in growing teeth and bones, causing permanent discoloration and growth effects in children under eight years. Kernicterus is associated with sulfonamides in neonates."
+  },
+  {
+   "q": "A patient takes doxycycline with milk and antacids. What interaction reduces absorption?",
+   "o": [
+    "Induction of hepatic enzymes",
+    "Cheation of divalent cations by tetracyclines",
+    "Increased renal excretion",
+    "Delayed gastric emptying",
+    "Competitive protein binding"
+   ],
+   "a": 1,
+   "e": "Tetracyclines chelate calcium, magnesium, aluminum, and iron in dairy products, antacids, and supplements, forming insoluble complexes that reduce oral absorption."
+  },
+  {
+   "q": "A pregnant woman at 20 weeks needs treatment for chlamydia. Why is doxycycline avoided?",
+   "o": [
+    "It causes fetal limb reduction defects",
+    "It crosses the placenta and can discolor fetal teeth and affect bone",
+    "It causes fetal hypoglycemia",
+    "It is teratogenic in the first trimester only",
+    "It increases miscarriage risk"
+   ],
+   "a": 1,
+   "e": "Tetracyclines cross the placenta, chelate fetal calcium, and can cause permanent teeth discoloration and impaired bone growth. They are avoided throughout pregnancy unless no safer alternative exists."
+  },
+  {
+   "q": "A patient on doxycycline develops severe headache, blurred vision, and papilledema. Which rare adverse effect is suggested?",
+   "o": [
+    "Pseudotumor cerebri",
+    "Serotonin syndrome",
+    "Optic neuritis",
+    "Cerebral hemorrhage",
+    "Hypertensive emergency"
+   ],
+   "a": 0,
+   "e": "Tetracyclines can cause benign intracranial hypertension, also called pseudotumor cerebri, presenting with headache, visual changes, and papilledema. The other options are not characteristic tetracycline toxicities."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 20 weeks has uncomplicated falciparum malaria. Which tetracycline is safest to add to artemisinin-based combination therapy?",
+   "o": [
+    "Doxycycline",
+    "Tetracycline",
+    "Minocycline",
+    "Tigecycline",
+    "None of the above"
+   ],
+   "a": 4,
+   "e": "Tetracyclines are avoided in pregnancy because they cross the placenta and can cause fetal teeth discoloration and impaired bone growth; doxycycline is not an exception."
+  },
+  {
+   "q": "A 7-year-old with cholera needs doxycycline. What is the main reason to avoid tetracyclines in children under 8 years?",
+   "o": [
+    "Permanent teeth discoloration and impaired bone growth",
+    "High risk of anaphylaxis",
+    "Rapid development of resistance",
+    "Severe hypoglycaemia",
+    "Increased risk of Reye syndrome"
+   ],
+   "a": 0,
+   "e": "Tetracyclines chelate calcium in developing teeth and bone, causing yellow-brown discoloration and growth effects; the other options are not characteristic."
+  },
+  {
+   "q": "A patient on doxycycline for rickettsiosis develops severe retrosternal pain on swallowing. What is the most likely complication?",
+   "o": [
+    "Oesophageal ulceration",
+    "Acute pancreatitis",
+    "Peptic ulcer perforation",
+    "Gastric erosions",
+    "Mallory-Weiss tear"
+   ],
+   "a": 0,
+   "e": "Doxycycline can cause pill-induced oesophagitis and ulceration, especially if taken without enough water or before lying down; pancreatitis and perforation are not typical."
+  },
+  {
+   "q": "A patient with severe community-acquired pneumonia is prescribed doxycycline. Which food or drug should be avoided around the time of dosing because it chelates the drug?",
+   "o": [
+    "Calcium-containing antacids",
+    "Paracetamol",
+    "Omeprazole",
+    "Oral rehydration salts",
+    "Vitamin C"
+   ],
+   "a": 0,
+   "e": "Divalent cations such as calcium, magnesium, aluminium and iron bind tetracyclines and reduce absorption; antacids and dairy are key examples."
+  },
+  {
+   "q": "A patient on long-term doxycycline develops headache, blurred vision and pulsatile tinnitus. Which rare adverse effect is suggested?",
+   "o": [
+    "Pseudotumour cerebri",
+    "Cerebral haemorrhage",
+    "Optic neuritis",
+    "Meningitis",
+    "Hypoglycaemia"
+   ],
+   "a": 0,
+   "e": "Tetracyclines can cause benign intracranial hypertension with raised intracranial pressure symptoms; papilloedema may be present on examination."
+  },
+  {
+   "q": "A patient with severe sepsis and multi-organ failure is being considered for tigecycline. Which warning is most important?",
+   "o": [
+    "Increased mortality in severe infections, especially ventilator-associated pneumonia",
+    "High risk of hypoglycaemia",
+    "Frequent severe bradycardia",
+    "Mandatory dose reduction in renal failure",
+    "Contraindicated in pregnancy only"
+   ],
+   "a": 0,
+   "e": "Tigecycline carries an FDA warning for increased all-cause mortality in serious infections; it is not primarily renally cleared and pregnancy is not the key issue here."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 22-year-old with atypical pneumonia is prescribed doxycycline. State its mechanism of action and two counselling points about food and administration.",
+   "marks": 5,
+   "answer": "Binds reversibly to the 30S ribosomal subunit and blocks tRNA binding to mRNA, preventing protein elongation. Take with a full glass of water and remain upright after swallowing to reduce oesophageal irritation. Avoid dairy products, antacids and iron supplements around the time of dosing because they chelate the drug and reduce absorption."
+  },
+  {
+   "q": "A pregnant woman at 20 weeks needs treatment for chlamydia. Explain why tetracyclines should be avoided and name one safe alternative class.",
+   "marks": 5,
+   "answer": "Tetracyclines cross the placenta, chelate calcium in developing teeth and bone, and cause permanent yellow-grey-brown tooth discoloration and impaired bone growth. They are contraindicated in pregnancy. A macrolide such as azithromycin or erythromycin is a standard alternative for chlamydia in pregnancy."
+  },
+  {
+   "q": "List three clinical situations where doxycycline is useful in a low-resource East African hospital.",
+   "marks": 5,
+   "answer": "Treatment of cholera as an adjunct to rehydration. Treatment of rickettsial infections such as tick typhus. Prophylaxis for malaria in non-immune travellers. It is also used for atypical pneumonia, chlamydial infection, Lyme disease and some soft-tissue infections."
+  },
+  {
+   "q": "A 10-year-old with acute otitis media is prescribed a tetracycline. State two reasons this is inappropriate and one age-related toxicity.",
+   "marks": 5,
+   "answer": "Tetracyclines bind calcium in growing teeth and bone, causing permanent tooth discoloration and enamel hypoplasia, and may impair longitudinal bone growth. They are generally avoided in children under eight years. The key age-related toxicity is permanent yellow-brown discoloration of deciduous and permanent teeth."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss tetracyclines under the headings: pharmacology, clinical uses, contraindications and cautions, adverse effects, and drug interactions.",
+   "marks": 20,
+   "answer": "**Pharmacology (4 marks)** Tetracyclines are broad-spectrum bacteriostatic antibiotics. Examples include doxycycline, oxytetracycline and tigecycline. They bind reversibly to the 30S ribosomal subunit and block aminoacyl-tRNA binding to the mRNA-ribosome complex, preventing elongation of the peptide chain. Doxycycline is well absorbed orally and has good tissue penetration. Some tetracyclines also target Wolbachia endosymbionts in filarial worms, reducing worm fertility and inflammation. **Clinical uses (4 marks)** They treat atypical pneumonia, chlamydial infections, Lyme disease, rickettsial infections and acne. Doxycycline is used for malaria prophylaxis and as adjunctive therapy for cholera. In low-resource East African settings it is valuable for rickettsial diseases and sexually transmitted infections where first-line agents are unavailable or resistance is common. **Contraindications and cautions (4 marks)** Avoid in pregnancy because of fetal tooth and bone effects. Avoid in children under eight years because of permanent tooth discoloration and possible bone growth effects. Use with caution in significant renal impairment; doxycycline is relatively safer than other tetracyclines but still requires care. Avoid in patients with a history of hypersensitivity to tetracyclines. **Adverse effects (4 marks)** Photosensitivity is common; patients should avoid excessive sun exposure. Oesophageal ulceration and irritation can occur, especially if tablets are taken without adequate fluid or before lying down. Tooth discoloration and enamel hypoplasia occur in developing teeth. Rarely, tetracyclines cause benign intracranial hypertension, presenting with headache and visual disturbance. **Drug interactions (4 marks)** Divalent and trivalent cations such as calcium, magnesium, aluminium and iron chelate tetracyclines. Avoid concurrent dairy products, antacids and iron supplements. Tetracyclines may reduce the effectiveness of oral contraceptives through gastrointestinal disturbance. They can enhance the anticoagulant effect of warfarin and increase the risk of bleeding. Methotrexate toxicity may be increased when given together."
+  }
  ],
  "related": [
   "Macrolides",
+  "Penicillins",
   "Fluoroquinolones",
-  "Rickettsial diseases",
-  "Chlamydia infections",
-  "Helicobacter pylori eradication",
-  "Drug‑food interactions"
+  "Atypical pneumonia",
+  "Chlamydia",
+  "Lyme disease",
+  "Rickettsial infections",
+  "Acne vulgaris"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-28",
+ "kind": "pharmacology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

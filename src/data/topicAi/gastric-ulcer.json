@@ -1,172 +1,505 @@
 {
  "medical": true,
- "title": "Gastric Ulcer",
+ "clinicalScope": "Gastric ulcer in adults presenting to East African hospitals",
+ "title": "Gastric ulcer medicine",
  "subject": "Medicine",
- "summary": "A mucosal defect in the stomach lining, often due to H. pylori or NSAIDs, presenting with epigastric pain that worsens with meals. Diagnosis relies on endoscopy with biopsies; management focuses on acid suppression, eradication therapy, and addressing precipitating factors.",
+ "summary": "A gastric ulcer is a sore in the stomach lining that causes upper abdominal pain, often worse after eating. Technically it is a mucosal defect through the muscularis mucosae, most often from Helicobacter pylori infection or NSAID use. Diagnosis is by gastroscopy with biopsies to exclude cancer.",
  "aka": [
-  "Peptic ulcer disease – gastric type",
-  "Gastric erosive disease"
+  "peptic ulcer of the stomach",
+  "gastric peptic ulcer"
+ ],
+ "glance": [
+  {
+   "a": "Main causes",
+   "b": "Helicobacter pylori infection and NSAID use"
+  },
+  {
+   "a": "Key test",
+   "b": "Gastroscopy with multiple biopsies from ulcer margins"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Acid suppression plus H. pylori eradication when present"
+  },
+  {
+   "a": "Red flag",
+   "b": "Weight loss, anaemia, or older age suggesting malignancy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A gastric ulcer is a full‑thickness breach of the gastric mucosa extending into the submucosa or deeper. Endoscopy with at least six biopsies from the margin is mandatory to rule out malignancy and to test for H. pylori.",
+   "h": "Definition and classification",
+   "p": "A gastric ulcer is a break in the stomach lining extending through the muscularis mucosae. It is one form of peptic ulcer disease, the other being duodenal ulcer.",
+   "b": [
+    "Mucosal defect in the stomach, usually in the antrum or lesser curvature.",
+    "Classified as acute (shallow) or chronic (deep with fibrous base).",
+    "Benign ulcers have smooth margins; malignant ulcers have irregular raised edges.",
+    "Pain classically worsens after meals, unlike duodenal ulcer pain.",
+    "Must always be biopsied because gastric ulcer can harbour cancer.",
+    "Distinct from erosive gastritis, which does not penetrate muscularis mucosae."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Gastric ulcers occur worldwide and are common in adults with H. pylori infection or regular NSAID use. In Kenya and East Africa, H. pylori prevalence is high, making it an important cause.",
+   "b": [
+    "More frequent in middle-aged and older adults than in children.",
+    "H. pylori infection acquired in childhood persists into adulthood.",
+    "Regular NSAID use increases risk, especially in older patients.",
+    "Smoking and alcohol use are associated with higher ulcer frequency.",
+    "High H. pylori burden in East Africa keeps gastric ulcer common.",
+    "Exact local incidence figures are not reliably available."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The two main causes are Helicobacter pylori infection and non-steroidal anti-inflammatory drug use. Other factors weaken mucosal defence or increase acid exposure.",
+   "b": [
+    "H. pylori colonises the gastric antrum and causes chronic inflammation.",
+    "NSAIDs reduce protective prostaglandins and mucus bicarbonate secretion.",
+    "Smoking impairs mucosal blood flow and delays ulcer healing.",
+    "Severe illness or major burns can cause stress-related mucosal injury.",
+    "Older age and comorbid disease raise risk of NSAID-induced ulcer.",
+    "Alcohol may irritate the mucosa but is not an independent major cause."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "H. pylori or NSAIDs damage the mucosal barrier, allowing acid and pepsin to injure deeper layers. The resulting defect produces pain and may bleed or perforate.",
+   "b": [
+    "H. pylori urease neutralises local acid and triggers chronic gastritis.",
+    "Inflammatory cytokines reduce mucus and bicarbonate secretion.",
+    "NSAIDs block cyclo-oxygenase, lowering protective prostaglandins.",
+    "Acid and pepsin digest the exposed lamina propria and muscularis mucosae.",
+    "Epigastric pain occurs, often after meals when acid is present.",
+    "Bleeding causes melena or haematemesis; perforation causes peritonitis."
+   ],
    "t": [
     {
-     "a": "Upper GI endoscopy",
-     "b": "Is there a mucosal defect >5 mm with a clean base? A positive finding confirms ulcer."
+     "a": "Gastroscopy with biopsy",
+     "b": "Confirms ulcer and excludes malignancy"
     },
     {
-     "a": "Rapid urease test",
-     "b": "Detects H. pylori in biopsy. Positive indicates infection needing eradication."
+     "a": "Urea breath test or stool antigen",
+     "b": "Detects active H. pylori infection"
     },
     {
-     "a": "Histology for H. pylori and dysplasia",
-     "b": "Confirms infection and screens for premalignant changes."
+     "a": "Full blood count",
+     "b": "Shows anaemia from chronic blood loss"
+    }
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Untreated ulcers can bleed, perforate, or obstruct the gastric outlet. Each complication changes management and may require urgent care.",
+   "b": [
+    "Bleeding presents as melena, haematemesis, or hypotension.",
+    "Perforation causes sudden severe pain and peritonism.",
+    "Gastric outlet obstruction causes recurrent vomiting and weight loss.",
+    "Scarring can narrow the pylorus and delay gastric emptying.",
+    "Malignant change must be excluded in every gastric ulcer.",
+    "Chronic blood loss may lead to iron deficiency anaemia."
+   ]
+  },
+  {
+   "h": "Investigations",
+   "p": "Gastroscopy is the gold standard and allows biopsy and haemostasis. Non-invasive tests establish H. pylori status when endoscopy is unavailable.",
+   "b": [
+    "Gastroscopy with at least six biopsies from ulcer margins is required.",
+    "Urea breath test confirms active H. pylori after treatment.",
+    "Stool antigen test is an alternative when breath testing is unavailable.",
+    "Full blood count assesses anaemia from ulcer bleeding.",
+    "Blood urea and creatinine guide fluid resuscitation in bleeding.",
+    "Abdominal X-ray shows free gas under the diaphragm if perforated."
+   ],
+   "t": [
+    {
+     "a": "Gastroscopy",
+     "b": "Visualises ulcer and obtains histology"
     },
     {
-     "a": "Helicobacter stool antigen",
-     "b": "Non‑invasive test for H. pylori; useful when endoscopy unavailable."
+     "a": "Urea breath test",
+     "b": "Positive means active H. pylori infection"
     },
     {
-     "a": "Serum gastrin",
-     "b": "Elevated in Zollinger‑Ellison syndrome; helps differentiate acid‑hypersecretion causes."
+     "a": "Stool antigen",
+     "b": "Positive means active H. pylori infection"
+    },
+    {
+     "a": "Full blood count",
+     "b": "Low haemoglobin indicates chronic blood loss"
+    },
+    {
+     "a": "Abdominal X-ray",
+     "b": "Free subdiaphragmatic gas indicates perforation"
+    }
+   ]
+  },
+  {
+   "h": "Management rationale",
+   "p": "Treatment removes the cause, suppresses acid, and protects the mucosa. Endoscopic therapy is added for active bleeding or high-risk stigmata.",
+   "b": [
+    "Eradicate H. pylori with combination antibiotic and acid therapy.",
+    "Stop NSAIDs whenever possible and substitute safer analgesia.",
+    "Use proton pump inhibitors to raise gastric pH and promote healing.",
+    "Endoscopic adrenaline injection or clips treat bleeding ulcers.",
+    "Surgery is reserved for perforation or uncontrolled bleeding.",
+    "Follow-up gastroscopy confirms gastric ulcer healing and excludes cancer."
+   ]
+  },
+  {
+   "h": "Pharmacology",
+   "p": "Acid suppression and eradication therapy are the mainstays. Drug choice depends on local resistance and availability in low-resource settings.",
+   "b": [
+    "Proton pump inhibitors irreversibly block gastric H+/K+ ATPase.",
+    "H. pylori eradication uses two antibiotics plus a proton pump inhibitor.",
+    "Antacids give rapid but short-lived symptom relief.",
+    "Misoprostol protects mucosa in patients who must continue NSAIDs.",
+    "Avoid NSAIDs in patients with prior ulcer or bleeding.",
+    "Test for H. pylori before long-term NSAID therapy where possible."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Older adults, people with HIV, and patients on corticosteroids need tailored assessment. Malignancy risk and drug interactions shape management.",
+   "b": [
+    "Older patients may have painless ulcers presenting with bleeding.",
+    "HIV can alter the differential diagnosis of gastric ulcer.",
+    "Corticosteroids increase ulcer risk, especially with NSAIDs.",
+    "Pregnant patients need acid suppression with fetal safety in mind.",
+    "Gastric ulcer in younger patients warrants biopsy to exclude cancer.",
+    "Low-resource settings may limit endoscopy and culture facilities."
+   ]
+  },
+  {
+   "h": "Follow-up and prevention",
+   "p": "Healing should be confirmed and recurrence prevented. H. pylori eradication reduces relapse, and NSAID use should be reviewed regularly.",
+   "b": [
+    "Repeat gastroscopy after treatment to confirm gastric ulcer healing.",
+    "Repeat urea breath test to confirm H. pylori eradication.",
+    "Avoid NSAIDs or co-prescribe acid suppression in high-risk patients.",
+    "Treat H. pylori to reduce recurrence and complications.",
+    "Counsel patients to stop smoking and limit alcohol.",
+    "Monitor for anaemia in patients with prior bleeding ulcers."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "A gastric ulcer is a break in the stomach lining that extends through the muscularis mucosae into deeper layers. It occurs in the stomach, most often along the lesser curvature.",
+   "b": [
+    "Gross: a round or oval crater with a punched-out edge, usually on the lesser curvature of the stomach.",
+    "Microscopic: ulcer base shows fibrinopurulent exudate, granulation tissue, chronic inflammatory infiltrate and fibrosis.",
+    "Organs affected: stomach mucosa, submucosa and muscularis propria; nearby pancreas may be involved in posterior penetrating ulcers.",
+    "Cause: loss of mucosal defence from Helicobacter pylori infection or NSAID use, with acid and pepsin digesting the exposed wall.",
+    "Complication risk: bleeding from eroded vessels, perforation into the peritoneal cavity, or gastric outlet obstruction from scarring.",
+    "Gastric ulcers must always be biopsied because they can look identical to early gastric cancer."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A gastric ulcer is a break in the stomach lining that causes upper abdominal pain, often after eating. Confirming the cause matters because treatment differs for infection, medicines, and cancer.",
+   "b": [
+    "Duodenal ulcer: pain often eases with food and wakes the patient at night.",
+    "Gastritis: diffuse upper abdominal discomfort without a discrete ulcer crater.",
+    "Gastric cancer: weight loss, anaemia, older age, or an ulcer that does not heal.",
+    "Gastro-oesophageal reflux disease: burning behind the breastbone, worse when lying flat.",
+    "Biliary colic: severe right upper abdominal pain after fatty meals.",
+    "Acute pancreatitis: severe pain radiating to the back with vomiting."
+   ],
+   "t": [
+    {
+     "a": "Upper GI endoscopy with biopsies",
+     "b": "Shows the ulcer and excludes malignancy; multiple biopsies from gastric ulcer margins are required."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by ulcer size, depth, and complications. The Burch–Watson system classifies ulcers as superficial, penetrating, or perforating. Endoscopic staging (UICC) guides treatment urgency.",
+   "p": "Severity is judged by complications and bleeding risk rather than ulcer size alone. Endoscopic findings guide urgent treatment and prognosis.",
+   "b": [
+    "Uncomplicated: local pain without bleeding, perforation, or obstruction.",
+    "Bleeding: haematemesis or melaena; requires urgent assessment and possible endoscopy.",
+    "Perforation: sudden severe pain with a rigid abdomen; surgical emergency.",
+    "Gastric outlet obstruction: persistent vomiting and inability to keep food down.",
+    "Malignant change: suspected in older patients with weight loss or a non-healing ulcer."
+   ],
    "t": [
     {
-     "a": "Ulcer diameter",
-     "b": ">2 cm indicates high risk of bleeding or perforation."
-    },
-    {
-     "a": "Depth of invasion",
-     "b": "Into muscularis propria or beyond signals perforation risk."
+     "a": "Rockall score",
+     "b": "Predicts risk of re-bleeding and death after upper gastrointestinal bleeding."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, the top causes are H. pylori infection and NSAID/aspirin use. Other contributors include HIV, TB, schistosomiasis, and herbal remedies.",
+   "h": "Management, step by step",
+   "p": "Treat the cause, reduce acid, and manage complications promptly. In low-resource settings, endoscopy may be limited, so history and examination guide early decisions.",
    "b": [
-    "Helicobacter pylori infection (70‑80% of gastric ulcers)",
-    "Non‑steroidal anti‑inflammatory drugs (NSAIDs)",
-    "Aspirin",
-    "Glucocorticoids (especially with steroids + NSAIDs)",
-    "HIV infection (increases ulcer frequency and severity)",
-    "Tuberculosis of the stomach",
-    "Schistosomiasis (rare but possible)",
-    "Herbal preparations containing irritants"
+    "Check airway, breathing, circulation; insert intravenous access and send blood tests.",
+    "Stop non-steroidal anti-inflammatory drugs if the patient is taking them.",
+    "Start acid suppression with a proton pump inhibitor.",
+    "Test for Helicobacter pylori and give eradication therapy if positive.",
+    "Arrange urgent endoscopy for bleeding, perforation, obstruction, or suspected cancer.",
+    "Refer for surgery if perforation, uncontrolled bleeding, or obstruction occurs."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report burning epigastric pain that worsens after meals and may be relieved by antacids. Dyspepsia, nausea, and early satiety are common. In severe cases, haematemesis or melena appears.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Acid suppression promotes ulcer healing, while eradication removes Helicobacter pylori. Antacids give rapid but short-lived symptom relief.",
    "b": [
-    "Epigastric burning pain, worse with food",
-    "Nausea, vomiting",
-    "Early satiety",
-    "Occasional haematemesis or melena"
+    "Proton pump inhibitor: blocks gastric acid secretion; absorbed orally, metabolised in the liver.",
+    "Headache, diarrhoea, nausea, abdominal pain; rare low magnesium with long use.",
+    "Avoid with known hypersensitivity; caution with interacting medicines such as clopidogrel.",
+    "Monitor response, symptoms, and signs of bleeding or recurrence.",
+    "Amoxicillin: inhibits bacterial cell wall synthesis; absorbed orally, largely renally excreted.",
+    "Rash, diarrhoea, nausea; avoid in penicillin allergy.",
+    "Clarithromycin: blocks bacterial protein synthesis; metabolised by liver enzymes.",
+    "Taste disturbance, nausea, diarrhoea; interacts with many liver-metabolised drugs.",
+    "Metronidazole: damages bacterial DNA; absorbed orally, metabolised in the liver.",
+    "Metallic taste, nausea, dark urine; avoid alcohol during treatment."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "The cornerstone is endoscopy. When unavailable, a combination of clinical scoring (e.g., Glasgow-Blatchford) and non‑invasive H. pylori tests guides management.",
-   "t": [
-    {
-     "a": "Glasgow-Blatchford score",
-     "b": "Predicts need for transfusion or endoscopic intervention; a score ≥1 warrants urgent review."
-    },
-    {
-     "a": "BUN/Creatinine ratio",
-     "b": "A ratio >30 suggests upper GI bleeding."
-    },
-    {
-     "a": "Hemoglobin",
-     "b": "Drop >2 g/dL indicates significant bleeding."
-    },
-    {
-     "a": "Platelet count",
-     "b": "Low platelets may worsen bleeding risk."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Bleeding, perforation, obstruction, and gastric cancer are life‑threatening complications. Watch for sudden severe pain, vomiting blood, or peritonitis signs.",
+   "h": "Complications and red flags",
+   "p": "A gastric ulcer is a break in the stomach lining that can bleed, perforate, or narrow the outlet. In a gastric ulcer, biopsy is required to exclude malignancy.",
    "b": [
-    "Sudden severe epigastric pain with rigidity",
-    "Vomiting blood (hematemesis)",
-    "Melena",
-    "Abdominal distension with rebound tenderness"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide acid suppression, and eradicate H. pylori. In emergencies, resuscitate, control bleeding, and consider surgery if perforation occurs.",
-   "b": [
-    "Stop NSAIDs/aspirin",
-    "Start proton pump inhibitor (PPI) therapy",
-    "Give H. pylori eradication regimen (PPI + clarithromycin + amoxicillin/metronidazole)",
-    "Administer octreotide if bleeding is massive",
-    "Resuscitate with IV fluids and blood if needed",
-    "Surgical consultation for perforation or uncontrolled bleeding"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Repeat endoscopy 6–8 weeks after therapy to confirm healing. Reinforce avoidance of NSAIDs, alcohol, and smoking. Educate on early symptom recognition.",
-   "b": [
-    "Endoscopy at 6–8 weeks post‑treatment",
-    "Avoid NSAIDs and alcohol",
-    "Vaccinate against hepatitis B",
-    "Counsel on smoking cessation"
+    "Bleeding: vomiting blood or passing black tarry stools indicates upper gastrointestinal bleeding and needs urgent care.",
+    "Perforation: sudden severe abdominal pain with a rigid board-like abdomen means stomach contents have leaked into the peritoneal cavity.",
+    "Gastric outlet obstruction: persistent vomiting, early satiety, and visible gastric peristalsis suggest scarring has narrowed the pylorus.",
+    "Malignancy: weight loss, anaemia, older age, or an ulcer on the lesser curve raises concern for gastric cancer; biopsy confirms.",
+    "Red flags: age over 55, unintentional weight loss, dysphagia, persistent vomiting, anaemia, or a palpable mass require urgent endoscopy."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe epigastric pain with rigidity",
-  "Vomiting blood or coffee‑ground emesis",
-  "Persistent haematemesis or melena",
-  "Signs of shock (tachycardia, hypotension)"
+  "Vomiting blood",
+  "Passing black tarry stools",
+  "Sudden severe abdominal pain",
+  "Persistent vomiting",
+  "Unintentional weight loss",
+  "Difficulty swallowing",
+  "Feeling faint or dizzy"
  ],
  "faq": [
   {
-   "q": "Why does pain worsen after meals in gastric ulcer?",
-   "a": "Food increases gastric acid secretion, irritating the ulcerated mucosa."
+   "q": "What is a gastric ulcer?",
+   "a": "A break in the stomach lining, often from H. pylori or NSAIDs, causing upper abdominal pain that may worsen after eating."
   },
   {
-   "q": "Can a gastric ulcer heal without treatment?",
-   "a": "Small, superficial ulcers may heal spontaneously, but most require acid suppression and H. pylori eradication."
+   "q": "How is it diagnosed?",
+   "a": "Upper gastrointestinal endoscopy with multiple biopsies from the ulcer margins to exclude malignancy and test for H. pylori."
   },
   {
-   "q": "What is the first step if a patient is on a PPI and still has ulcer symptoms?",
-   "a": "Check compliance, consider increasing dose, and test for H. pylori; if negative, evaluate for other causes like NSAIDs or malignancy."
+   "q": "Can it be cured?",
+   "a": "Yes, most heal with acid suppression, eradication of H. pylori when present, and stopping NSAIDs if possible."
   }
  ],
  "exam": [
-  "A 35‑year‑old woman on long‑term ibuprofen presents with epigastric pain that worsens after meals. What is the most appropriate next step? — Stop ibuprofen, start a PPI, and test for H. pylori.",
-  "A patient with a gastric ulcer shows sudden severe pain and vomiting blood. What is the immediate management? — Resuscitate with IV fluids, give a PPI, and arrange urgent endoscopy; consider surgery if perforation is suspected.",
-  "A 50‑year‑old HIV‑positive patient has a gastric ulcer. Which factor increases her risk of complications? — Low CD4 count and concurrent steroid use.",
-  "A gastric ulcer biopsy shows intestinal metaplasia. What is the clinical significance? — Indicates premalignant change; requires surveillance endoscopy.",
-  "A patient on a PPI has a negative rapid urease test but persistent symptoms. What explains the false negative? — PPI therapy suppresses H. pylori activity, reducing test sensitivity.",
-  "A patient presents with epigastric pain and early satiety. Endoscopy shows a 3‑cm ulcer in the body. What is the most concerning complication? — Risk of gastric cancer due to chronic ulceration and atrophic gastritis."
+  "What is the gold standard investigation for a suspected gastric ulcer? — Upper gastrointestinal endoscopy with multiple biopsies from the ulcer margins.",
+  "Why must every gastric ulcer be biopsied? — To exclude gastric malignancy.",
+  "How does pain timing relate to meals? — Pain worsening after meals suggests gastric ulcer; pain improving with meals suggests duodenal ulcer, but this is not reliable enough to diagnose location.",
+  "What are the two most common causes? — Helicobacter pylori infection and NSAID use.",
+  "What is the first-line management? — Acid suppression, eradication therapy for H. pylori, and stopping NSAIDs when possible.",
+  "What warning signs require urgent care? — Vomiting blood, black tarry stools, sudden severe abdominal pain, persistent vomiting, weight loss, difficulty swallowing, or feeling faint.",
+  "Why are corticosteroids relevant? — They increase the risk of gastric ulcer and can mask symptoms.",
+  "How does HIV alter the differential diagnosis? — It broadens the differential to include infections and malignancies that can mimic ulcer disease.",
+  "What should follow-up endoscopy confirm? — Healing of the gastric ulcer and exclusion of malignancy.",
+  "What lifestyle factor should be addressed? — Smoking cessation, as smoking delays healing and increases recurrence."
+ ],
+ "mcqs": [
+  {
+   "q": "A 58-year-old man has epigastric pain that begins within 30 minutes of eating and worsens after meals. Which mechanism best explains this pattern in gastric ulcer?",
+   "o": [
+    "Food increases acid contact with the mucosal defect",
+    "Food neutralises acid and relieves pain",
+    "Pain improves when the stomach empties",
+    "Pain is caused by gastric outlet obstruction",
+    "Pain is referred from the pancreas"
+   ],
+   "a": 0,
+   "e": "In gastric ulcer, food contacts the ulcer and increases acid exposure, worsening pain. Duodenal ulcer pain often improves with food because food buffers acid. Gastric outlet obstruction causes vomiting and early satiety, not this pattern. Pancreatic pain radiates to the back."
+  },
+  {
+   "q": "A patient with suspected gastric ulcer has a negative stool antigen test. Which investigation remains the gold standard for diagnosis and exclusion of malignancy?",
+   "o": [
+    "Barium swallow",
+    "Upper GI endoscopy with multiple biopsies from ulcer margins",
+    "Abdominal ultrasound",
+    "CT abdomen",
+    "Serial serum gastrin measurements"
+   ],
+   "a": 1,
+   "e": "Gastroscopy allows direct visualisation and biopsy of gastric ulcer margins to exclude malignancy. Barium swallow is less sensitive and cannot biopsy. Ultrasound and CT do not assess the mucosal lesion directly. Serum gastrin is not a diagnostic test for ulcer."
+  },
+  {
+   "q": "Which feature on endoscopy most strongly suggests a gastric ulcer is malignant rather than benign?",
+   "o": [
+    "Ulcer smaller than 1 cm",
+    "Smooth regular ulcer base with flat margins",
+    "Raised irregular rolled margins with an irregular base",
+    "Ulcer located on the lesser curvature",
+    "Ulcer that bleeds on contact"
+   ],
+   "a": 2,
+   "e": "Malignant gastric ulcers often have raised, irregular, rolled margins and an irregular base. Benign ulcers usually have smooth regular margins. Location and size alone do not establish malignancy. Bleeding can occur in benign ulcers."
+  },
+  {
+   "q": "A 45-year-old woman takes long-term glucocorticoids and develops epigastric pain after meals. Which adverse effect of glucocorticoids is relevant to this presentation?",
+   "o": [
+    "Hyperglycaemia",
+    "Gastric ulceration",
+    "Hypertension",
+    "Infection",
+    "Osteoporosis"
+   ],
+   "a": 1,
+   "e": "Glucocorticoids increase the risk of gastric ulceration, especially with NSAIDs. Hyperglycaemia, hypertension, infection and osteoporosis are other adverse effects but do not directly explain postprandial epigastric pain."
+  },
+  {
+   "q": "A gastric ulcer biopsy shows chronic inflammation but no malignancy. Which organism is the most likely underlying cause?",
+   "o": [
+    "Helicobacter pylori",
+    "Escherichia coli",
+    "Candida albicans",
+    "Cytomegalovirus",
+    "Mycobacterium tuberculosis"
+   ],
+   "a": 0,
+   "e": "Helicobacter pylori is the most common infective cause of gastric ulcer. Candida and cytomegalovirus typically occur in severe immunosuppression. Tuberculosis and Escherichia coli are not typical causes of gastric ulcer."
+  },
+  {
+   "q": "A patient with a gastric ulcer has melena and a pulse of 110 beats per minute. Which initial assessment is most important?",
+   "o": [
+    "Measure blood pressure and assess haemodynamic stability",
+    "Request an urgent colonoscopy",
+    "Start oral iron therapy",
+    "Arrange an elective barium meal",
+    "Check thyroid function"
+   ],
+   "a": 0,
+   "e": "Upper gastrointestinal bleeding requires immediate assessment of blood pressure, pulse and perfusion to guide resuscitation. Colonoscopy is for lower gastrointestinal bleeding. Oral iron and barium meal are not initial steps. Thyroid function is unrelated."
+  },
+  {
+   "q": "A 58-year-old man has epigastric pain that worsens after meals and a gastric ulcer on endoscopy. Which management is mandatory before labelling it benign?",
+   "o": [
+    "Trial of acid suppression",
+    "Multiple biopsies from ulcer margins",
+    "Barium swallow",
+    "Serum gastrin",
+    "Abdominal ultrasound"
+   ],
+   "a": 1,
+   "e": "Gastric ulcers must be biopsied to exclude malignancy; acid trial, barium studies, gastrin and ultrasound do not establish histology."
+  },
+  {
+   "q": "A patient with a gastric ulcer tests positive for H. pylori and takes regular NSAIDs. What is the key management step?",
+   "o": [
+    "Antacids only",
+    "Eradicate H. pylori and stop NSAIDs if possible",
+    "Refer immediately for surgery",
+    "Start corticosteroids",
+    "Avoid endoscopy"
+   ],
+   "a": 1,
+   "e": "Treat H. pylori and remove the NSAID trigger; corticosteroids worsen ulcers and surgery is reserved for complications."
+  },
+  {
+   "q": "A patient with a gastric ulcer develops sudden severe generalised peritonitis. What is the likely complication?",
+   "o": [
+    "Perforation",
+    "Gastric outlet obstruction",
+    "Malignancy",
+    "Iron deficiency",
+    "Reflux oesophagitis"
+   ],
+   "a": 0,
+   "e": "Sudden peritonitis indicates perforation; obstruction causes vomiting, malignancy is found on biopsy, and the others do not cause peritonitis."
+  },
+  {
+   "q": "A pregnant woman with a gastric ulcer needs acid suppression. Which class is preferred?",
+   "o": [
+    "NSAIDs",
+    "Antacids or acid suppression considered safe in pregnancy",
+    "High-dose corticosteroids",
+    "Surgical vagotomy",
+    "No treatment"
+   ],
+   "a": 1,
+   "e": "Use pregnancy-compatible acid suppression; NSAIDs and corticosteroids can harm ulcer and pregnancy, and surgery is not first line."
+  },
+  {
+   "q": "An elderly patient on long-term corticosteroids develops gastric ulcer pain. What is the main concern?",
+   "o": [
+    "Masked symptoms and increased bleeding or perforation risk",
+    "Improved ulcer healing",
+    "Reduced acid secretion",
+    "No special concern",
+    "Spontaneous cure"
+   ],
+   "a": 0,
+   "e": "Corticosteroids increase ulcer risk and may mask peritonitis; they do not heal ulcers or reduce acid reliably."
+  },
+  {
+   "q": "A gastric ulcer patient vomits undigested food and feels early fullness. What complication is suggested?",
+   "o": [
+    "Gastric outlet obstruction",
+    "Perforation",
+    "Bleeding",
+    "Malignant transformation only",
+    "Functional dyspepsia"
+   ],
+   "a": 0,
+   "e": "Post-prandial vomiting of undigested food suggests outlet obstruction from scarring or tumour; perforation causes peritonitis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 58-year-old man has epigastric pain that worsens after meals and weight loss. Name two most likely causes of gastric ulcer.",
+   "marks": 5,
+   "answer": "Helicobacter pylori infection and non-steroidal anti-inflammatory drug use. Less likely causes include severe physiological stress and malignancy."
+  },
+  {
+   "q": "Why must every gastric ulcer be biopsied at endoscopy?",
+   "marks": 5,
+   "answer": "To exclude gastric cancer, which can mimic a benign ulcer visually. Multiple biopsies from the ulcer margins increase diagnostic yield."
+  },
+  {
+   "q": "Name one investigation that confirms active Helicobacter pylori infection after treatment.",
+   "marks": 5,
+   "answer": "Urea breath test or stool antigen test. Serology is not suitable because antibodies may remain positive after eradication."
+  },
+  {
+   "q": "List two serious complications of gastric ulcer.",
+   "marks": 5,
+   "answer": "Upper gastrointestinal bleeding and perforation. Gastric outlet obstruction and penetration into adjacent organs can also occur."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss gastric ulcer under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** The commonest causes are Helicobacter pylori infection and non-steroidal anti-inflammatory drug use. Other causes include severe physiological stress, malignancy, and rare conditions such as Zollinger-Ellison syndrome. In low-resource settings, NSAIDs may be obtained without prescription and used for chronic musculoskeletal pain. **Mechanism (4 marks)** Helicobacter pylori damages the mucosal barrier and increases acid exposure. NSAIDs inhibit prostaglandin synthesis, reducing mucus and bicarbonate secretion and mucosal blood flow. The balance between aggressive factors and mucosal defence is lost, producing a mucosal defect in the stomach. **Clinical features (4 marks)** Patients typically report epigastric pain that worsens after meals, sometimes with nausea, bloating, early satiety, or weight loss. Pain that improves with food suggests duodenal ulcer rather than gastric ulcer. Alarm features include anaemia, melena, vomiting, and a palpable epigastric mass. **Investigations (4 marks)** Upper gastrointestinal endoscopy with multiple biopsies from the ulcer margins is the gold standard and is mandatory to exclude malignancy. Testing for Helicobacter pylori can use urea breath test, stool antigen test, or biopsy-based histology and rapid urease testing. **Management (4 marks)** Eradicate Helicobacter pylori with combination therapy when present. Stop non-steroidal anti-inflammatory drugs if possible. Use acid suppression to promote healing. Provide nutritional support and treat complications promptly. Follow-up endoscopy confirms gastric ulcer healing. **Complications (4 marks)** Upper gastrointestinal bleeding may present with melena or haematemesis. Perforation causes sudden severe pain and peritonitis. Gastric outlet obstruction causes persistent vomiting and inability to tolerate oral intake. Penetration into adjacent organs causes deep, persistent pain."
+  }
  ],
  "related": [
+  "Duodenal ulcer",
   "Helicobacter pylori infection",
-  "NSAID‑induced gastritis",
-  "Zollinger‑Ellison syndrome",
+  "NSAID-induced gastropathy",
+  "Upper gastrointestinal endoscopy",
   "Gastric cancer",
-  "Peptic ulcer disease – duodenal ulcer",
-  "Gastric mucosal atrophy",
-  "Upper GI bleeding",
-  "Perforated peptic ulcer"
+  "Dyspepsia",
+  "Gastro-oesophageal reflux disease",
+  "Zollinger-Ellison syndrome"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-02",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
