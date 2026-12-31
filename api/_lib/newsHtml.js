@@ -61,7 +61,7 @@ export function readReport(file) {
   return report;
 }
 
-const pack = (name, ...parts) => `${name}:${parts.map((p) => encodeURIComponent(String(p ?? ""))).join("|")}`;
+export const pack = (name, ...parts) => `${name}:${parts.map((p) => encodeURIComponent(String(p ?? ""))).join("|")}`;
 export function newsTags(r) {
   return [
     "news", `section:${isSection(r.section) ? r.section : "world"}`,

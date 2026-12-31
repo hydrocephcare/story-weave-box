@@ -47,6 +47,11 @@ jobs:
             look) node scripts/news/desk.mjs --look ;;
             *) node scripts/news/desk.mjs ;;
           esac
+      - name: Better pictures for articles whose picture does not fit
+        if: always() && inputs.what != 'look'
+        continue-on-error: true
+        timeout-minutes: 6
+        run: node scripts/news/repicture.mjs
       - name: Finish papers that students added
         if: always()
         continue-on-error: true
