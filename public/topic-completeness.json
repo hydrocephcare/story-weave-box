@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T00:57:39.990Z",
+  "generatedAt": "2026-12-31T02:47:44.470Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3129,
-    "complete": 874,
-    "incomplete": 2255,
-    "completenessPercent": 27.9,
+    "complete": 883,
+    "incomplete": 2246,
+    "completenessPercent": 28.2,
     "incompleteExamples": [
       {
         "slug": "internal-medicine",
@@ -1329,6 +1329,46 @@
         }
       },
       {
+        "slug": "menorrhagia",
+        "name": "Menorrhagia",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_3_useful_faqs",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "not_a_medical_topic_page",
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "summary_too_short",
+          "fewer_than_9_teaching_sections",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_3_useful_faqs",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 422,
+          "sections": 8,
+          "weakSections": 5,
+          "examPrompts": 8,
+          "faqs": 2,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "constrictive-pericarditis",
         "name": "Constrictive Pericarditis",
         "publishedReady": false,
@@ -1429,46 +1469,6 @@
           "weakSections": 4,
           "examPrompts": 6,
           "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "menorrhagia",
-        "name": "Menorrhagia",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_3_useful_faqs",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "not_a_medical_topic_page",
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "summary_too_short",
-          "fewer_than_9_teaching_sections",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_3_useful_faqs",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 422,
-          "sections": 8,
-          "weakSections": 5,
-          "examPrompts": 8,
-          "faqs": 2,
           "mcqs": 0,
           "saqs": 0,
           "essays": 0
@@ -1735,42 +1735,6 @@
         }
       },
       {
-        "slug": "aortic-regurgitation",
-        "name": "Aortic Regurgitation",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:2",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:2",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 598,
-          "sections": 10,
-          "weakSections": 2,
-          "examPrompts": 6,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "coarctation-of-the-aorta",
         "name": "Coarctation of the Aorta",
         "publishedReady": false,
@@ -1839,14 +1803,52 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "neisseria-gonorrhoeae",
+        "name": "Neisseria Gonorrhoeae",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:4",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:4",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 399,
+          "sections": 7,
+          "weakSections": 4,
+          "examPrompts": 3,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
     "total": 3129,
-    "complete": 765,
-    "incomplete": 2364,
-    "completenessPercent": 24.4,
+    "complete": 773,
+    "incomplete": 2356,
+    "completenessPercent": 24.7,
     "incompleteExamples": [
       {
         "slug": "clearance",
@@ -3402,6 +3404,46 @@
         }
       },
       {
+        "slug": "menorrhagia",
+        "name": "Menorrhagia",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_3_useful_faqs",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "not_a_medical_topic_page",
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "summary_too_short",
+          "fewer_than_9_teaching_sections",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_3_useful_faqs",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 422,
+          "sections": 8,
+          "weakSections": 5,
+          "examPrompts": 8,
+          "faqs": 2,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "constrictive-pericarditis",
         "name": "Constrictive Pericarditis",
         "publishedReady": false,
@@ -3508,46 +3550,6 @@
         }
       },
       {
-        "slug": "menorrhagia",
-        "name": "Menorrhagia",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_3_useful_faqs",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "not_a_medical_topic_page",
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "summary_too_short",
-          "fewer_than_9_teaching_sections",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_3_useful_faqs",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 422,
-          "sections": 8,
-          "weakSections": 5,
-          "examPrompts": 8,
-          "faqs": 2,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "right-lower-quadrant",
         "name": "Right Lower Quadrant",
         "publishedReady": false,
@@ -3592,10 +3594,10 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 1555,
-    "complete": 872,
-    "incomplete": 683,
-    "completenessPercent": 56.1,
+    "total": 1563,
+    "complete": 881,
+    "incomplete": 682,
+    "completenessPercent": 56.4,
     "incompleteExamples": [
       {
         "slug": "ultrasound-scan",
@@ -4831,8 +4833,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4684,
-    "completeRecords": 1746,
-    "incompleteRecords": 2938
+    "publishedTopicRecords": 4692,
+    "completeRecords": 1764,
+    "incompleteRecords": 2928
   }
 }
