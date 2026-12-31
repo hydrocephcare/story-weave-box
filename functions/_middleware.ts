@@ -93,7 +93,7 @@ export const onRequest = async (context: PagesContext): Promise<Response> => {
   for (const h of ["content-length", "content-encoding", "etag"]) headers.delete(h);
   return new Response(rehome(await made.text(), here), { status: made.status, statusText: made.statusText, headers });
 };
-const BOT = /(bot|crawl|spider|google|bing|yandex|baidu|facebookexternalhit|whatsapp|telegram|discord|slack|linkedin|twitter|openseo-audit|ompathstudymonitor|inspectiontool)/i;
+const BOT = /(bot|crawl|spider|google|bing|yandex|baidu|facebookexternalhit|whatsapp|telegram|discord|slack|linkedin|twitter|openseo-audit|ompathstudymonitor|inspectiontool|(?:chatgpt|claude|perplexity|mistralai)-user)/i;
 
 const answer = async (context:PagesContext, here: ReturnType<typeof siteAsked> = null):Promise<Response> => {
   const request = context.request;

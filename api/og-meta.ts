@@ -166,6 +166,7 @@ function isCrawler(userAgent: string | null): boolean {
   if (!ua) return false;
   return (
     ua.includes("bot") ||
+    /(?:chatgpt|claude|perplexity|mistralai)-user/.test(ua) || // an assistant opening the page for a person who asked
     ua.includes("crawl") ||
     ua.includes("spider") ||
     ua.includes("openseo-audit") ||
