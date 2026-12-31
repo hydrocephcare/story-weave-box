@@ -9,7 +9,7 @@ import { plainName } from "../topics/wanted.mjs";
 import { stage } from "../workflows/outcome.mjs";
 import { bestLabel, labelParts, labelUrl } from "../../src/health/medicines.js";
 import { currentIllnesses, readLive, properName, readReviews, readSuggestions, subjectsNow } from "./live.mjs";
-import { inSentence, inTurns, questionKey, rankQuestions, readMedline, readTrends } from "./pick.mjs";
+import { askedFor, inSentence, inTurns, questionKey, rankQuestions, readMedline, readTrends } from "./pick.mjs";
 
 const look = process.argv.includes("--look");
 const MOST = Number(process.env.QUESTIONS_PER_RUN || 3), DAY_LIMIT = Number(process.env.QUESTIONS_PER_DAY || 12), DAY = 86_400_000;
@@ -96,8 +96,9 @@ const [live, wiki, asked, ...trends] = await Promise.all([
 const byViews = topics.filter((t) => views[t.s]).sort((a, b) => views[b.s] - views[a.s]).map((t) => t.n);
 const plainAsk = rankQuestions({ common, topics, views, wiki, known: [], held: {} }).map((x) => x.about);
 const current = currentIllnesses({ ...live, headlines: news.filter((n) => Date.now() - n.time < 10 * DAY).map((n) => n.title), names: plainAsk });
-const suggested = await readSuggestions(subjectsNow(current, [...new Set([...byViews.map(plainName).filter((n) => plainAsk.includes(n)), ...plainAsk])].slice(0, 220)), (n) => properName(inSentence(n)));
-const list = inTurns(rankQuestions({ common, topics, views, wiki, searches: asked.searches ?? [], trends: trends.flat(), known, held: memory.held, current, suggested, nameOf: properName }));
+const wanted = askedFor(asked.searches ?? [], [...plainAsk, ...topics.map((t) => t.n)]);
+const suggested = await readSuggestions([...wanted, ...subjectsNow(current, [...new Set([...byViews.map(plainName).filter((n) => plainAsk.includes(n)), ...plainAsk])].slice(0, 220))], (n) => properName(inSentence(n)));
+const list = inTurns(rankQuestions({ common, topics, views, wiki, searches: asked.searches ?? [], trends: trends.flat(), known, held: memory.held, current, suggested, wanted, nameOf: properName }));
 note(`In the news now: ${[...current].sort((a, b) => b[1].weight - a[1].weight).slice(0, 10).map(([n]) => n).join(", ") || "nothing"}. Google suggested ${suggested.length} questions.`);
 const today = known.filter((k) => Date.now() - k.time < DAY).length, room = Math.max(0, Math.min(MOST, DAY_LIMIT - today));
 note(`${known.length} questions are answered, ${today} of them in the last 24 hours. ${list.length} are waiting. Reading figures for ${Object.keys(wiki).length} subjects; ${trends.flat().length} lines from Google's list of today.`);

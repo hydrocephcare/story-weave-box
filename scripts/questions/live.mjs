@@ -35,7 +35,7 @@ export function currentIllnesses({ who = [], ecdc = [], top = new Map(), headlin
 }
 
 // Not questions for a health page: files, other sites, jokes, other places, and anything that asks how to harm.
-const NO = /\b(pdf|ppt|slideshare|ncbi|statpearls|quizlet|reddit|quora|youtube|wikipedia|webmd|medscape|geeky|osmosis|amboss|uptodate|images?|pictures?|photos?|video|meme|joke|song|movie|series|game|crossword|hindi|urdu|tamil|tagalog|marathi|bengali|near me|price|cost|buy|for sale|jobs?|salary|dogs?|cats?|horses?|cattle|goats?|poultry|chickens?|pigs?|fake|suicide|kill|overdose|poison someone|abort\w*|mcqs?|icd|code|nursing care plan|essay|assignment|celebrit\w*|trump|20\d\d)\b/i;
+const NO = /\b(pdf|ppt|slideshare|ncbi|statpearls|quizlet|reddit|quora|youtube|wikipedia|webmd|medscape|geeky|osmosis|amboss|uptodate|images?|pictures?|photos?|video|meme|joke|song|movie|series|game|crossword|hindi|urdu|tamil|tagalog|marathi|bengali|near me|price|cost|buy|for sale|jobs?|salary|dogs?|cats?|horses?|cattle|goats?|poultry|chickens?|pigs?|fake|suicide|kill|overdose|poison someone|abort\w*|mcqs?|icd|code|nursing care plan|essay|assignment|celebrit\w*|stroke order|in japanese|kanji|spell\w*|pronounce\w*|meaning of name|trump|20\d\d)\b/i;
 const START = /^(what|why|how|can|could|is|are|does|do|when|who|which|should|will)\b/;
 const MEDIC = /\b(managed|pathophysiology|classified|classification|diagnosed|first-line|differential|investigations?|mechanism|complications|staging|criteria|interpret\w*|histology|aetiology|prognosis|pathogenesis|difference between)\b/i;
 

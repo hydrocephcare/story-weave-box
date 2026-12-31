@@ -7,9 +7,13 @@ import { SYMPTOMS, urgency } from "@/health/triage.js";
 import { CHECKS, resultOf } from "@/health/wellbeing.js";
 import { HEALTH_PAGES } from "@/health/pages.js";
 import { HEALTH_PATHS, healthText } from "@/health/serverText.js";
+import { KNOWN, outbreaksFrom, readTitle } from "@/health/outbreaks.js";
+import { wordsToKeep } from "@/pages/Questions";
+import { calendar, plan, visitDay } from "@/health/vaccines.js";
+import { WRITERS, ahead, waitTurn } from "../../scripts/workflows/wait-turn.mjs";
 import { PAGE_META, isKnownPath } from "@/lib/pageMeta";
 import { currentIllnesses, outbreakName, readEcdc, readTopArticles, readWho, subjectsNow, suggestionToQuestion } from "../../scripts/questions/live.mjs";
-import { inTurns, questionKey, rankQuestions } from "../../scripts/questions/pick.mjs";
+import { askedFor, inTurns, questionKey, rankQuestions } from "../../scripts/questions/pick.mjs";
 import { translate } from "../../scripts/questions/kiswahili.mjs";
 import { kiswahiliRow, partProblem, partsOf, portion } from "../../api/_lib/kiswahili.js";
 import { missingParts, problemsWith } from "../../api/_lib/newsRules.js";
@@ -112,5 +116,55 @@ describe("Kiswahili", () => {
     const request = async (task: string) => task === "news-sw-draft" ? (round++ ? { lines: { 1: "sawa" }, problems: {}, next: null } : { lines: { 0: "a", 1: "b", 2: "c" }, problems: { 1: "It is missing." }, next: null }) : { better: { 2: "bora" }, unsure: [], read: 3, next: null };
     expect(await translate("x", request as never)).toEqual({ 0: "a", 1: "sawa", 2: "bora" });
     await expect(translate("x", (async (t: string) => (t === "news-sw-draft" ? { lines: { 0: "a" }, problems: {}, next: null } : { better: {}, unsure: [0], read: 1, next: null })) as never)).rejects.toThrow(/held/);
+  });
+});
+
+describe("outbreaks and asking", () => {
+  const who = (Title: string, PublicationDate: string, UrlName = "2026-DON1") => ({ Title, PublicationDate, UrlName }), now = Date.parse("2026-12-31");
+  it("reads the illness and the place out of a WHO title", () => {
+    const place = (t: string) => { const r = readTitle(t)!; return [r.id, r.place]; };
+    expect(place("Mpox clade Ia-Germany")).toEqual(["mpox", "Germany"]); expect(place("Circulating vaccine-derived poliovirus type 1 \u2013 Syrian Arab Republic")).toEqual(["polio", "Syrian Arab Republic"]);
+    expect(place("Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda")).toEqual(["ebola", "Democratic Republic of the Congo and Uganda"]); expect(place("Arboviral diseases (chikungunya, dengue, Zika) - Global")).toEqual(["arbovirus", "Global"]);
+    expect(readTitle("WHO\u2019s Global Public Health Intelligence Activities \u2013 2025")).toBeNull();
+  });
+  it("puts Kenya first, joins the reports of one illness and drops old ones", () => {
+    const list = outbreaksFrom({ value: [who("Nipah virus infection-India", "2026-12-19T00:00:00Z"), who("Ebola disease - Democratic Republic of the Congo", "2026-12-18T00:00:00Z"), who("Ebola disease - Democratic Republic of the Congo, Kenya and Nigeria", "2026-11-20T00:00:00Z"), who("Cholera - Sudan", "2026-06-01T00:00:00Z"), who("Measles - Mali", "2026-12-01T00:00:00Z", "../x")] }, now);
+    expect(list.map((o: { id: string }) => o.id)).toEqual(["ebola", "nipah"]); expect(list[0]).toMatchObject({ kenya: true, at: "2026-12-18T00:00:00.000Z", places: ["Democratic Republic of the Congo", "Kenya", "Nigeria"] });
+    const page = healthText("/outbreaks", list)!; expect(page.html).toContain("18 December 2026"); expect(page.html).toContain("/topic/ebola"); expect(page.schema).toHaveLength(1);
+    expect(outbreaksFrom(null as never)).toEqual([]); for (const k of KNOWN) for (const t of [k.name, k.spread, k.signs, k.safe]) expect(t.filter(Boolean), k.id).toHaveLength(2);
+  });
+  it("answers what a reader looked for and did not find", () => {
+    const searches = [{ query: "causes swollen knee", n: 1, nothing: 1 }, { query: "asthma", n: 9, nothing: 0 }, { query: "which formula used estimate gfr clinically cockcroft gault", n: 1, nothing: 1 }];
+    const wanted = askedFor(searches, ["Asthma"]); expect(wanted).toEqual(["swollen knee"]);
+    const suggested = [{ q: "Why is my swollen knee hot?", group: "what", about: "swollen knee", place: 0 }], base = { common: [], topics: [], searches, suggested };
+    expect(rankQuestions(base)).toHaveLength(0); expect(rankQuestions({ ...base, wanted })[0].about).toBe("swollen knee");
+  });
+  it("keeps only the subject of a question somebody asks", () => {
+    expect(wordsToKeep("What causes a swollen knee?")).toBe("causes swollen knee"); expect(wordsToKeep("call me on 0712345678")).toBe("call"); expect(wordsToKeep("my name is Jane and I have had pain in my back since last week")).toBe("");
+  });
+});
+
+describe("the AI server", () => {
+  it("lets in every job that writes", () => {
+    const gate = fs.readFileSync("supabase/functions/ompath-ai/index.ts", "utf8");
+    for (const f of [...WRITERS, "news-desk.yml"]) expect(gate, f).toContain(`/workflows/${f}@refs/heads/main`);
+  });
+});
+
+describe("vaccines and turns", () => {
+  it("puts every visit on its day and gives only what the county gives", () => {
+    expect([visitDay("2026-01-31", [6, 0]), visitDay("2026-08-31", [0, 6]), visitDay("2026-01-31", [0, 9])]).toEqual(["2026-03-14", "2027-02-28", "2026-10-31"]);
+    const names = (c: string) => plan("2026-01-01", c, "2026-02-20").flatMap((v: { give: string[][] }) => v.give.map((g) => g[0])).join();
+    expect(names("")).not.toMatch(/Malaria|Yellow/); expect(names("Kisumu").match(/Malaria/g)).toHaveLength(4); expect(names("Turkana")).toContain("Yellow fever");
+    const file = calendar(plan("2026-01-01", "", "2026-02-20"), "Vaccines"); expect(file).toContain("DTSTART;VALUE=DATE:20260312"); expect(file).not.toContain("20260212T");
+  });
+  it("lets the AI jobs run one after the other", async () => {
+    const run = (id: number, f: string, status = "in_progress") => ({ id, name: f, status, path: `.github/workflows/${f}` });
+    expect(ahead([run(1, "topics-daily.yml"), run(2, "news-desk.yml"), run(3, "zone-daily.yml", "completed"), run(9, "blogs-polish.yml")], "5").map((r: { id: number }) => r.id)).toEqual([1]);
+    let n = 0; const busy = { id: "5", sleep: async () => {}, say: () => {} };
+    expect(await waitTurn({ ...busy, most: 40, list: async () => (n++ < 2 ? [run(1, "topics-daily.yml")] : []) })).toBe(4);
+    expect(await waitTurn({ ...busy, most: 6, list: async () => [run(1, "topics-daily.yml")] })).toBe(6);
+    expect(await waitTurn({ ...busy, most: 6, list: async () => { throw new Error("x"); } })).toBe(0);
+    for (const f of WRITERS) expect(fs.readFileSync(`.github/workflows/${f}`, "utf8"), f).toContain("wait-turn.mjs");
   });
 });

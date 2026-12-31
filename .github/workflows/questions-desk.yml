@@ -3,9 +3,9 @@ on:
   schedule:
     # Up to three answers a run and twelve a day. The first runs come after the free AI allowance refills (08:00 UTC).
     - cron: "40 8 * * *"
-    - cron: "40 11 * * *"
-    - cron: "40 15 * * *"
-    - cron: "40 20 * * *"
+    - cron: "50 12 * * *"
+    - cron: "50 17 * * *"
+    - cron: "0 5 * * *"
   workflow_dispatch:
     inputs:
       what:
@@ -14,6 +14,7 @@ on:
         options: [answer, look]
         default: answer
 permissions:
+  actions: read
   contents: read
   id-token: write
 concurrency:
@@ -22,12 +23,16 @@ concurrency:
 jobs:
   desk:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Wait for the other AI jobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/workflows/wait-turn.mjs --most=40
       - name: Answers that wait for the medical reader
         uses: actions/cache@v4
         with:

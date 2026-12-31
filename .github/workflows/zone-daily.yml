@@ -2,9 +2,10 @@ name: New Friend Zone games every day
 on:
   schedule:
     # 07:00 East Africa Time, after the daily topic and note pipeline.
-    - cron: "0 4 * * *"
+    - cron: "30 4 * * *"
   workflow_dispatch:
 permissions:
+  actions: read
   contents: write
   statuses: write
   id-token: write
@@ -14,7 +15,7 @@ concurrency:
 jobs:
   games:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,6 +23,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Wait for the other AI jobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/workflows/wait-turn.mjs --most=20
       - name: Generate and independently review today's games through Cloudflare
         run: node scripts/zone/daily.mjs
       - name: Save generated games without rebase conflicts

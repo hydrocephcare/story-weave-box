@@ -4,10 +4,14 @@ import { ChevronRight, Search } from "lucide-react";
 import AskBoard from "@/components/health/AskBoard";
 import ContactBox from "@/components/health/ContactBox";
 import { KISWAHILI_CATEGORY, KISWAHILI_GROUPS, QUESTIONS_CATEGORY, QUESTION_GROUPS, newsPath, useNews, type News } from "@/lib/news";
+import { trackEngagement } from "@/lib/analytics";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 const STEP = 12;
+const SMALL = new Set("a an the is are was do does did can could should would will i you my your me we it its what why how when who which where of in on at to for from and or if with about have has get there tell please".split(" "));
+/** What is kept of a typed question: the subject in at most five words, letters only. Nothing personal and no sentence. */
+export const wordsToKeep = (typed: string) => { const w = typed.toLowerCase().split(/[^\p{L}'-]+/u).filter((x) => x.length > 1 && !SMALL.has(x)); const t = w.join(" "); return w.length && w.length <= 5 && t.length >= 3 && t.length <= 50 ? t : ""; };
 const plain = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 /** The answers whose question, summary or subject has every word that was typed. */
 export function matching(list: News[], typed: string) {
@@ -15,9 +19,9 @@ export function matching(list: News[], typed: string) {
   return words.length ? list.filter((n) => { const t = plain(`${n.title} ${n.meta_description ?? ""} ${n.info.about}`); return words.every((w) => t.includes(w)); }) : list;
 }
 const TEXT = {
-  en: { home: "/questions", title: "Common health questions answered", big: "What do you want to know?", lead: "Clear answers to what patients, students and clinicians ask most, with the sources of each one.", find: "Type a symptom, a disease, a medicine or a test", kinds: "Kinds of questions", all: "All", none: "Nothing here yet.", miss: (q: string) => `No answer matches \u201c${q}\u201d.`, look: "Look in the medical topics", more: "Show more questions", list: "All questions", about: "Asked lately", foot: "These answers are for information and study. They do not replace advice from a health worker who knows you. In an emergency, go to the nearest hospital.",
+  en: { home: "/questions", title: "Common health questions answered", big: "What do you want to know?", lead: "Clear answers to what patients, students and clinicians ask most, with the sources of each one.", find: "Type a symptom, a disease, a medicine or a test", kinds: "Kinds of questions", all: "All", none: "Nothing here yet.", ask: "Ask this question", asked: "Thank you. Your question is on our list.", miss: (q: string) => `No answer matches \u201c${q}\u201d.`, look: "Look in the medical topics", more: "Show more questions", list: "All questions", about: "Asked lately", foot: "These answers are for information and study. They do not replace advice from a health worker who knows you. In an emergency, go to the nearest hospital.",
     description: "Clear answers to the health questions people ask most: symptoms, causes, treatment, normal values and when to see a doctor, with the sources of each answer." },
-  sw: { home: "/maswali", title: "Maswali ya afya na majibu yake", big: "Ungependa kujua nini?", lead: "Majibu ya wazi kwa maswali ya afya yanayoulizwa zaidi, pamoja na vyanzo vyake.", find: "Andika dalili, ugonjwa, dawa au kipimo", kinds: "Aina za maswali", all: "Yote", none: "Bado hakuna kitu hapa.", miss: (q: string) => `Hakuna jibu la \u201c${q}\u201d.`, look: "Soma maswali kwa Kiingereza", more: "Onyesha maswali zaidi", list: "Maswali yote", about: "Yaliyoulizwa karibuni", foot: "Majibu haya ni ya maelezo na masomo. Hayabadilishi ushauri wa mhudumu wa afya anayekujua. Kwa dharura, nenda hospitali iliyo karibu.",
+  sw: { home: "/maswali", title: "Maswali ya afya na majibu yake", big: "Ungependa kujua nini?", lead: "Majibu ya wazi kwa maswali ya afya yanayoulizwa zaidi, pamoja na vyanzo vyake.", find: "Andika dalili, ugonjwa, dawa au kipimo", kinds: "Aina za maswali", all: "Yote", none: "Bado hakuna kitu hapa.", ask: "Uliza swali hili", asked: "Asante. Swali lako liko kwenye orodha yetu.", miss: (q: string) => `Hakuna jibu la \u201c${q}\u201d.`, look: "Soma maswali kwa Kiingereza", more: "Onyesha maswali zaidi", list: "Maswali yote", about: "Yaliyoulizwa karibuni", foot: "Majibu haya ni ya maelezo na masomo. Hayabadilishi ushauri wa mhudumu wa afya anayekujua. Kwa dharura, nenda hospitali iliyo karibu.",
     description: "Majibu ya wazi kwa Kiswahili kuhusu dalili, sababu, matibabu, dawa, vipimo na wakati wa kumwona daktari." },
 };
 
@@ -27,7 +31,8 @@ export default function Questions({ swahili = false }: { swahili?: boolean }) {
   const asked = params.get("about") ?? "", group = asked in GROUPS ? asked : "";
   const all = useNews(1000, swahili ? KISWAHILI_CATEGORY : QUESTIONS_CATEGORY);
   const [typed, setTyped] = useState("");
-  const [shown, setShown] = useState(STEP);
+  const [shown, setShown] = useState(STEP), [sent, setSent] = useState("");
+  const keep = wordsToKeep(typed);
   useEffect(() => { setShown(STEP); }, [group, typed]);
   useEffect(() => { updateMetaTags({ title: `${group ? `${swahili ? "Maswali ya afya" : "Health questions"}: ${GROUPS[group]}` : t.title} | OmpathStudy`, description: t.description, url: `${SITE_URL}${t.home}${group ? `?about=${group}` : ""}`, type: "website" }); }, [group, t, GROUPS, swahili]);
   const list = useMemo(() => matching((all ?? []).filter((n) => !group || n.info.group === group), typed), [all, group, typed]);
@@ -59,7 +64,7 @@ export default function Questions({ swahili = false }: { swahili?: boolean }) {
       <div className="mx-auto max-w-6xl px-5 pt-7 sm:pt-10">
         {group !== "medics" && groups.length > 1 && <nav aria-label={t.kinds} className="-mx-5 mb-7 flex gap-6 overflow-x-auto px-5 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0">{["", ...groups].map((g) => <Link key={g} to={g ? `${t.home}?about=${g}` : t.home} replace aria-current={group === g ? "true" : undefined} className={cn("whitespace-nowrap border-b-[3px] pb-1.5 text-lg font-bold", group === g ? "border-primary" : "border-transparent text-foreground/60 hover:text-foreground")}>{g ? GROUPS[g] : t.all}</Link>)}</nav>}
         {!all ? <div aria-hidden className="space-y-4">{[0, 1, 2, 3, 4].map((i) => <div key={i} className="h-16 animate-pulse rounded-lg bg-muted" />)}</div>
-          : !list.length ? <p className="py-12 text-lg text-muted-foreground">{typed.trim() ? t.miss(typed.trim()) : t.none} <Link to={swahili ? "/questions" : "/topics"} className="font-bold text-primary hover:underline">{t.look}</Link></p>
+          : !list.length ? <div className="py-10 text-lg"><p>{typed.trim() ? t.miss(typed.trim()) : t.none}</p><div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3">{keep && (sent === keep ? <p role="status" className="font-bold">{t.asked}</p> : <button type="button" onClick={() => { setSent(keep); void trackEngagement("search", { query: keep, results_count: 0 }); }} className="h-12 rounded-full bg-primary px-7 text-base font-bold text-primary-foreground">{t.ask}</button>)}<Link to={swahili ? "/questions" : "/topics"} className="font-bold text-primary hover:underline">{t.look}</Link></div></div>
           : <AskBoard items={list.slice(0, shown)} />}
         {list.length > shown && <button type="button" onClick={() => setShown((n) => n + STEP)} className="mt-8 h-12 rounded-full bg-primary px-7 text-base font-bold text-primary-foreground">{t.more}</button>}
         {!typed.trim() && list.length > STEP && (

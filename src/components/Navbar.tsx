@@ -1,7 +1,7 @@
 import { openReadingTools } from "@/components/AccessibilityTools";
 import { useTrack, type Track } from "@/lib/courseTrack";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Accessibility, Calculator, HeartPulse, Phone, Siren, Smile, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, Newspaper, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload, CircleHelp } from "lucide-react";
+import { Accessibility, Calculator, ClipboardList, Globe2, Syringe, HeartPulse, Phone, Siren, Smile, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, Newspaper, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload, CircleHelp } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import ThemeToggle from "./ThemeToggle";
@@ -85,7 +85,10 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
     { to: "/first-aid", label: "First aid", icon: Siren },
     { to: "/medicines", label: "Medicines", icon: Pill },
     { to: "/health-calculators", label: "Health calculators", icon: Calculator },
+    { to: "/vaccines", label: "Child vaccines", icon: Syringe },
     { to: "/wellbeing", label: "Mind and mood", icon: Smile },
+    { to: "/outbreaks", label: "Outbreaks now", icon: Globe2 },
+    { to: "/visit-plan", label: "Get ready for a visit", icon: ClipboardList },
     { to: "/get-help", label: "Get help", icon: Phone },
   ] });
   const more: Leaf[] = [

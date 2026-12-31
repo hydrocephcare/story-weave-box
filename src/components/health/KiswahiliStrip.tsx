@@ -2,7 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import { translated, setLang, useLang } from "@/health/lang";
 
 /** Pages with their own Kiswahili text. */
-const OWN = /^\/(health|symptom-checker|first-aid|medicines|health-calculators|wellbeing|get-help|how-we-write|maswali)(\/|$)/;
+const OWN = /^\/(health|symptom-checker|first-aid|medicines|health-calculators|vaccines|outbreaks|visit-plan|wellbeing|get-help|how-we-write|maswali)(\/|$)/;
 export const hasKiswahili = (path: string) => OWN.test(path);
 
 /** Shown under the menu on English pages while Kiswahili is chosen: one tap reads the page in Kiswahili. */

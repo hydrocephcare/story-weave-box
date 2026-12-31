@@ -48,8 +48,19 @@ export function healthTrends(titles, names) {
 }
 export const readTrends = (xml) => [...String(xml).matchAll(/<item>[\s\S]*?<title>([\s\S]*?)<\/title>([\s\S]*?)<\/item>/g)].flatMap((m) => [m[1], ...[...m[2].matchAll(/<ht:news_item_title>([\s\S]*?)<\/ht:news_item_title>/g)].map((x) => x[1])]).map((x) => x.replace(/&apos;|&#39;/g, "'").replace(/&amp;/g, "&").trim());
 
+/** Subjects readers looked for on the site and found nothing about, most asked first. Only words that can name a subject, never a sentence. */
+export function askedFor(searches, names, most = 4) {
+  const have = new Set(names.map(plainName)), out = new Map();
+  for (const s of searches) {
+    const k = subjectOf(s.query);
+    if (Number(s.nothing || 0) < 1 || have.has(k) || !/^[a-z][a-z' -]{3,40}$/.test(k) || k.split(" ").length > 4) continue;
+    out.set(k, (out.get(k) ?? 0) + Number(s.nothing));
+  }
+  return [...out].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, most).map(([k]) => k);
+}
+
 /** All questions not answered yet, best first: { q, group, about, event, score }. */
-export function rankQuestions({ common, topics, views = {}, wiki = {}, searches = [], trends = [], known = [], held = {}, current = new Map(), suggested = [], nameOf = (n) => n }) {
+export function rankQuestions({ common, topics, views = {}, wiki = {}, searches = [], trends = [], known = [], held = {}, current = new Map(), suggested = [], wanted = [], nameOf = (n) => n }) {
   const answered = new Set(known.map((k) => questionKey(k.title))), perSubject = new Map();
   const side = (x) => `${x.about}${x.group === "medics" ? "|medics" : ""}`;
   for (const k of known) if (k.about) perSubject.set(side(k), (perSubject.get(side(k)) ?? 0) + 1);
@@ -70,7 +81,7 @@ export function rankQuestions({ common, topics, views = {}, wiki = {}, searches 
     const key = questionKey(x.q);
     if (!key || answered.has(key) || seen.has(key) || held[key]) continue;
     seen.add(key);
-    const score = Math.log10(1 + Math.max(x.read, current.has(x.about) ? 3000 : 0)) * x.weight + (current.get(x.about)?.weight ?? 0) + (asked.has(x.about) ? 0.6 + 0.3 * Math.log2(1 + asked.get(x.about)) : 0) + (hot.has(x.about) ? 1.2 : 0);
+    const score = Math.log10(1 + Math.max(x.read, current.has(x.about) || wanted.includes(x.about) ? 3000 : 0)) * x.weight + (current.get(x.about)?.weight ?? 0) + (asked.has(x.about) ? 0.6 + 0.3 * Math.log2(1 + asked.get(x.about)) : 0) + (hot.has(x.about) ? 1.2 : 0);
     // read by almost nobody and asked by nobody: not a common question
     if (score < 2.8) continue;
     out.push({ q: x.q, group: x.group, about: x.about, ...(x.source ? { source: x.source } : {}), ...(x.pages ? { pages: x.pages } : {}), ...(x.label ? { label: x.label } : {}), ...(current.get(x.about)?.url ? { alert: current.get(x.about).url } : {}), event: key.replace(/ /g, "-"), score: Math.round(score * 1000) / 1000 });

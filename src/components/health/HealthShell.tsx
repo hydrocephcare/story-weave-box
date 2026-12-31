@@ -23,7 +23,7 @@ export default function HealthShell({ path, title, lead, about, meta, crumb, con
   const head = meta ?? PAGE_META[path];
   const pageTitle = head?.title, description = head?.description;
   useEffect(() => { if (pageTitle) updateMetaTags({ title: pageTitle, description: description ?? "", url: `${SITE_URL}${path}`, type: "website" }); }, [pageTitle, description, path]);
-  const others = HEALTH_PAGES.filter((p) => p.to !== path && p.to !== "/health").slice(0, 8);
+  const others = HEALTH_PAGES.filter((p) => p.to !== path && p.to !== "/health").slice(0, 10);
   return (
     <div lang={lang} className="mx-auto max-w-6xl px-5 pb-14 pt-6 sm:pt-9">
       <div className="flex flex-wrap items-center justify-between gap-3">
