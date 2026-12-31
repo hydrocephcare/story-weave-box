@@ -76,7 +76,7 @@ export const isPrivatePath = (path) => PRIVATE_PATHS.some((p) => path === p || p
 
 const LEAF = "[^/]+";
 const KNOWN = [
-  /^\/symptom-checker$/, // forwarded to /symptoms
+  "symptom-checker", // forwarded to /symptoms
   `course/(?:${HEALTH_COURSES.map((c) => c.slug).join("|")})`,
   "", "ai", "flashcards", "mcqs", "exams", "essays", "blog", "papers", "contests", "stories", "news", "friend-zone", "finalists", "share-your-story", "about", "timetable", "timetable-2026", "library", "dental", "research",
   "year-4/semester-one-exam-hub", "exam-challenge", "year-[1-4]-library", "library/.+", "(?:dental|it|business|hospitality|social|science)/.+", "it", "business", "hospitality", "social", "science", "research/.+", `timetable/${LEAF}`, `course-outlines/${LEAF}`, "year/[1-6]", `year/[1-6]/unit/${LEAF}`,
