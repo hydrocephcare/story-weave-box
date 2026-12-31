@@ -64,6 +64,7 @@ ${VOICE}
 - Speak to the reader as "you". Write for someone with no medical training who may be worried: honest, kind, never frightening.
 - Never name a dose of a prescription medicine, never tell the reader to start, stop or change one, and never promise a cure.
 - General teaching may use accepted medical knowledge (WHO, Kenya Ministry of Health), but every figure must be in the sources.
+- Counts of cases or deaths belong here only when the question needs them. Each one names its country and its date ("By 18 December 2026, ...").
 
 LENGTH: ${needed + 100} to ${needed + 450} words in "body".
 
@@ -91,6 +92,7 @@ ${VOICE}
 - The reader knows basic medicine: use the proper terms and explain only the uncommon ones. Follow WHO and Kenya Ministry of Health practice, and say where practice in a small hospital differs from a large one.
 - Name drug classes and drugs, but no doses: write that doses follow the national guideline.
 - General teaching may use accepted medical knowledge, but every figure in the text must be in the sources.
+- Counts of cases or deaths belong here only when the question needs them. Each one names its country and its date ("By 18 December 2026, ...").
 
 LENGTH: ${needed + 150} to ${needed + 550} words in "body".
 
