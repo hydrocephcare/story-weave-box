@@ -16,11 +16,19 @@ export async function translate(slug, request = maintenanceRequest) {
   }
   const left = Object.entries(problems);
   if (left.length) throw new Error(`held: part ${left[0][0]}: ${left[0][1]}`);
-  let changed = 0, read = 0; const unsure = [];
-  for (let from = 0; from !== null;) { const r = await request("news-sw-check", { slug, from, lines }); Object.assign(lines, r.better); changed += Object.keys(r.better).length + r.unsure.length; unsure.push(...r.unsure); read += r.read; from = r.next; }
-  if (unsure.length) throw new Error(`held: ${unsure.length} parts could not be corrected.`);
-  if (changed > read * 0.4) throw new Error(`held: ${changed} of ${read} parts were wrong.`);
-  return lines;
+  // read, corrected, and read again until a reading finds almost nothing: only then is it good enough to publish
+  let last = "";
+  for (let reading = 0; reading < 3; reading++) {
+    let changed = 0, read = 0; const unsure = [];
+    for (let from = 0; from !== null;) {
+      const r = await request("news-sw-check", { slug, from, lines });
+      for (const [i, t] of Object.entries(r.better)) if (t !== lines[i]) { lines[i] = t; changed++; }
+      unsure.push(...r.unsure); read += r.read; from = r.next;
+    }
+    if (!unsure.length && changed <= Math.max(1, read * 0.12)) return lines;
+    last = unsure.length ? `${unsure.length} parts could not be corrected.` : `${changed} of ${read} parts were still wrong at reading ${reading + 1}.`;
+  }
+  throw new Error(`held: ${last}`);
 }
 
 if (process.argv[1]?.replace(/\\/g, "/").endsWith("questions/kiswahili.mjs")) {

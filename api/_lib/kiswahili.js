@@ -75,7 +75,7 @@ ${list.map((i) => `${i} EN: ${items[i]}\n${i} SW: ${clean(lines[i])}`).join("\n"
   const parsed = extractJson(answer.text);
   if (!parsed || !Array.isArray(parsed.wrong)) return { status: 503, data: { error: "The review could not be read; timeout or busy provider." } };
   const better = {}, unsure = [];
-  for (const x of parsed.wrong) { const i = Number(x?.n); if (!list.includes(i)) continue; const t = clean(x.better); if (partProblem(items[i], t)) unsure.push(i); else better[i] = t; }
+  for (const x of parsed.wrong) { const i = Number(x?.n); if (!list.includes(i)) continue; const t = clean(x.better); if (t === clean(lines[i])) continue; if (partProblem(items[i], t)) unsure.push(i); else better[i] = t; }
   const last = (list.at(-1) ?? items.length) + 1;
   return { status: 200, data: { better, unsure, read: list.length, next: last >= items.length ? null : last } };
 }

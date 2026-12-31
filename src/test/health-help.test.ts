@@ -115,6 +115,7 @@ describe("Kiswahili", () => {
     let round = 0;
     const request = async (task: string) => task === "news-sw-draft" ? (round++ ? { lines: { 1: "sawa" }, problems: {}, next: null } : { lines: { 0: "a", 1: "b", 2: "c" }, problems: { 1: "It is missing." }, next: null }) : { better: { 2: "bora" }, unsure: [], read: 3, next: null };
     expect(await translate("x", request as never)).toEqual({ 0: "a", 1: "sawa", 2: "bora" });
+    let k = 0; await expect(translate("x", (async (t: string) => (t === "news-sw-draft" ? { lines: { 0: "a", 1: "b", 2: "c" }, problems: {}, next: null } : { better: { 0: `a${k++}`, 1: `b${k}` }, unsure: [], read: 3, next: null })) as never)).rejects.toThrow(/held: 2 of 3/);
     await expect(translate("x", (async (t: string) => (t === "news-sw-draft" ? { lines: { 0: "a" }, problems: {}, next: null } : { better: {}, unsure: [0], read: 1, next: null })) as never)).rejects.toThrow(/held/);
   });
 });
