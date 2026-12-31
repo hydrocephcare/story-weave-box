@@ -1,7 +1,7 @@
 // Writes, checks and saves a health report. The runner in GitHub (scripts/news/desk.mjs) finds the event and reads the sources; the
 // steps here are separate requests, so each stays inside the time a request may take.
 import { askGroqDraft, askGeminiReview, extractJson } from "../../supabase/functions/_shared/topicAi.js";
-import { DESK_CATEGORIES, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS, headingId, isSection, readNewsTags, toStoryRow } from "./newsHtml.js";
+import { DESK_CATEGORIES, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS, headingId, isSection, pack, readNewsTags, toStoryRow } from "./newsHtml.js";
 import { kiswahiliTask } from "./kiswahili.js";
 import { closeSentences, missingParts, problemsWith, reorderLists, repair, swapSentences, wordCount, wordsNeeded } from "./newsRules.js";
 
@@ -275,6 +275,22 @@ export async function saveReport(body, db) {
   return { status: 200, data: { saved: true, slug: saved[0]?.slug || slug } };
 }
 
+/** Another first picture for one article: one of its own that fits better, or a new one that no other article shows. */
+export async function changePicture(body, db) {
+  const slug = clip(body.slug, 200), url = String(body.picture?.url || "");
+  if (!slug || !/^https:\/\/upload\.wikimedia\.org\//.test(url)) return { status: 400, data: { error: "An article and an openly licensed picture are needed." } };
+  const [row] = await db`SELECT id, tags FROM public.stories WHERE slug = ${slug} AND deleted_at IS NULL AND category = ANY(${DESK_CATEGORIES}) LIMIT 1`;
+  if (!row) return { status: 404, data: { error: "There is no such article." } };
+  const tags = row.tags || [], own = readNewsTags(tags)?.pictures || [], mine = own.find((p) => p.url === url);
+  if (!mine && (await usedPictures(db)).includes(url)) return { status: 200, data: { skipped: "Another article shows this picture." } };
+  const picture = mine || { url, caption: clip(body.picture.caption, 160), credit: clip(body.picture.credit, 100), page: clip(body.picture.page, 300) };
+  if (!picture.credit) return { status: 422, data: { error: "A picture needs its credit." } };
+  // the old first picture goes, unless the new one was in the article already: then the unfit one is dropped too
+  const next = [...tags.filter((x) => !x.startsWith("picture:")), ...[picture, ...own.slice(1).filter((p) => p.url !== url)].map((p) => pack("picture", p.url, p.caption, p.credit, p.page))];
+  await db`UPDATE public.stories SET tags = ${next}, cover_image_url = ${url}, og_image_url = ${url} WHERE id = ${row.id}`;
+  return { status: 200, data: { saved: true } };
+}
+
 /** Articles written and checked by hand and kept with the code (scripts/news/launch). Only that file is published, never text from the request; one that is already there is left alone. */
 export async function publishLaunch(db, rows) {
   const known = await db`SELECT slug FROM public.stories WHERE slug = ANY(${rows.map((r) => r.slug)})`;
@@ -299,5 +315,6 @@ export async function newsTask(task, body, { db, env, launch = [] }) {
   if (task.startsWith("news-sw-")) return kiswahiliTask(task, body, { db, env });
   if (task === "news-launch") return publishLaunch(db(), launch);
   if (task === "news-save") return saveReport(body, db());
+  if (task === "news-picture") return changePicture(body, db());
   return null;
 }
