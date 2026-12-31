@@ -1,7 +1,7 @@
 name: Common health questions
 on:
   schedule:
-    # Up to three answers a run and ten a day. The first runs come after the free AI allowance refills (08:00 UTC).
+    # Up to three answers a run and twelve a day. The first runs come after the free AI allowance refills (08:00 UTC).
     - cron: "40 8 * * *"
     - cron: "40 11 * * *"
     - cron: "40 15 * * *"
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   desk:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -39,6 +39,9 @@ jobs:
           WHAT: ${{ inputs.what || 'answer' }}
         run: |
           if [ "$WHAT" = look ]; then node scripts/questions/desk.mjs --look; else node scripts/questions/desk.mjs; fi
+      - name: Kiswahili versions
+        if: success() && inputs.what != 'look'
+        run: node scripts/questions/kiswahili.mjs
       - name: Tell search engines about new answers
         if: success() && inputs.what != 'look'
         run: node scripts/indexnow.mjs --news

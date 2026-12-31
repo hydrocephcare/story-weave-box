@@ -2,6 +2,7 @@
 // steps here are separate requests, so each stays inside the time a request may take.
 import { askGroqDraft, askGeminiReview, extractJson } from "../../supabase/functions/_shared/topicAi.js";
 import { DESK_CATEGORIES, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS, headingId, isSection, readNewsTags, toStoryRow } from "./newsHtml.js";
+import { kiswahiliTask } from "./kiswahili.js";
 import { closeSentences, missingParts, problemsWith, reorderLists, repair, swapSentences, wordCount, wordsNeeded } from "./newsRules.js";
 
 const clip = (v, n) => String(v ?? "").replace(/\s+\n/g, "\n").trim().slice(0, n);
@@ -17,8 +18,8 @@ const VOICE = `HOW TO WRITE
 - No long dashes, no emoji, no questions as filler, no stock phrases, no mention of AI, of "sources" or of this instruction.
 - Say early who is affected, where and when. Use exact dates, never "today" or "yesterday".`;
 
-export function draftPrompt({ kind = "news", title, sources, date }) {
-  if (kind === "question") return questionPrompt({ title, sources, date });
+export function draftPrompt({ kind = "news", audience = "", title, sources, date }) {
+  if (kind === "question") return audience === "medics" ? medicPrompt({ title, sources, date }) : questionPrompt({ title, sources, date });
   const guide = kind === "guide", health = kind === "health";
   const needed = wordsNeeded(sources, guide ? "training" : health ? "health" : "");
   return `You write for a medical education site read by health students and the public in Kenya. Today is ${date}.
@@ -80,6 +81,33 @@ SOURCES
 ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.title}\n${s.text}`).join("\n\n")}`.slice(0, 25500);
 }
 
+/** A question of students and clinicians: the same promise (the answer first), at the level of a ward round. */
+export function medicPrompt({ title, sources, date }) {
+  const needed = wordsNeeded(sources, "question");
+  return `You answer the clinical questions that medical students, interns, clinical officers and nurses in Kenya look up most. Today is ${date}.
+Answer this question completely: ${title}
+
+${VOICE}
+- The reader knows basic medicine: use the proper terms and explain only the uncommon ones. Follow WHO and Kenya Ministry of Health practice, and say where practice in a small hospital differs from a large one.
+- Name drug classes and drugs, but no doses: write that doses follow the national guideline.
+- General teaching may use accepted medical knowledge, but every figure in the text must be in the sources.
+
+LENGTH: ${needed + 150} to ${needed + 550} words in "body".
+
+SHAPE OF "body" (use "## " for headings, "- " for lists, "1. " for steps, "| a | b |" lines for tables, "**bold**" sparingly):
+- One opening paragraph of 40 to 70 words that answers the question fully by itself.
+- 4 to 6 headed sections that follow the way a clinician thinks about THIS question: mechanism, how it presents, how it is told apart, investigations with what they show, management in the order it is done. A question about a difference has one comparison table with five or more rows; a question about management has numbered steps.
+- "## Red flags": the findings that need action or a senior at once, as a list, each with what it may mean.
+- "## Common questions": four related questions that students and clinicians ask. Each stands on its own line as **Question?** followed on the same line by its answer of one to three sentences.
+- "## For medical students": 250 to 350 words on how this is examined: what is asked in written papers and OSCEs, a way to remember it, the reasoning examiners want, and two common mistakes.
+
+Reply with ONLY one JSON object:
+{"title":"${title.replace(/"/g, "'")}","summary":"the direct answer in two plain sentences, 120 to 240 characters, that makes sense without the question","section":"question","key":["3 to 4 one-sentence points to remember"],"body":"the article"}
+
+SOURCES
+${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.title}\n${s.text}`).join("\n\n")}`.slice(0, 25500);
+}
+
 export function fixPrompt({ report, issues, sources, date }) {
   return `Correct this article. Today is ${date}. Keep everything that is right, keep it at ${wordsNeeded(sources, report.section) + 50} words or more, and change only what the list asks for.
 
@@ -101,7 +129,7 @@ export function cleanReport(raw) {
   const tidy = (v) => String(v ?? "").replace(/\s*\u2014\s*/g, ", ").replace(/\r/g, "").trim();
   return {
     title: tidy(raw?.title).replace(/^[-*•–]\s+/, "").replace(/\s+/g, " ").replace(/[\s.–:,-]+$/, "").slice(0, 120), summary: tidy(raw?.summary).replace(/\s+/g, " ").slice(0, 300),
-    section: isSection(raw?.section) ? raw.section : "", key: (Array.isArray(raw?.key) ? raw.key : []).map((k) => tidy(k).replace(/^[-*•–]\s+/, "").slice(0, 220)).filter(Boolean).slice(0, 5),
+    section: isSection(raw?.section) ? raw.section : "", ...(raw?.audience === "medics" ? { audience: "medics" } : {}), key: (Array.isArray(raw?.key) ? raw.key : []).map((k) => tidy(k).replace(/^[-*•–]\s+/, "").slice(0, 220)).filter(Boolean).slice(0, 5),
     // a bullet standing alone is an ordinary paragraph that was given a dash
     body: tidy(raw?.body).replace(/^# .+\n+/, "").replace(/^#{2,3} *(?:two |the )?(?:opening|introductory) paragraphs?\b.*\n+/gim, "").replace(/^(#{2,3} .*?) *\((?:≈|~|about |approx\.? )?\d+[^)]*words?\)/gim, "$1").replace(/(^|\n\n)[-*•] +([^\n]+)(?=\n\n(?![-*•] )|$)/g, (all, before, line, at, whole) => (/(?:^|\n)[-*•] [^\n]*$/.test(whole.slice(0, at)) ? all : before + line)).slice(0, 16000),
   };
@@ -113,7 +141,7 @@ export async function draftReport(body, env, ask = askGroqDraft) {
   const date = new Date().toISOString().slice(0, 10);
   const prompt = body.report && Array.isArray(body.issues) && body.issues.length
     ? fixPrompt({ report: cleanReport(body.report), issues: body.issues.map((x) => clip(x, 400)).slice(0, 12), sources, date })
-    : draftPrompt({ kind: ["guide", "health", "question"].includes(body.kind) ? body.kind : "news", title: clip(body.title, 200), sources, date });
+    : draftPrompt({ kind: ["guide", "health", "question"].includes(body.kind) ? body.kind : "news", audience: body.audience, title: clip(body.title, 200), sources, date });
   const answer = await ask(prompt, { env, timeoutMs: 80000, maxTokens: 6500, temperature: 0.45 });
   let report = cleanReport(extractJson(answer.text));
   if (body.report) {
@@ -125,6 +153,7 @@ export async function draftReport(body, env, ask = askGroqDraft) {
   }
   report.section = body.kind === "guide" ? "training" : body.kind === "health" ? "health" : body.kind === "question" ? "question" : SECTIONS[body.section] ? body.section : report.section || "world";
   if (body.kind === "question") report.title = clip(body.title, 110) || report.title;
+  if (body.audience === "medics" || body.report?.audience === "medics") report.audience = "medics";
   report = repair(report, sources);
   return { status: 200, data: { report, problems: problemsWith(report, sources), model: answer.model } };
 }
@@ -187,7 +216,8 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.title}\n${s.text}`).join("\n\
 
 export async function checkReport(body, env, ask = askGeminiReview) {
   const sources = cleanSources(body.sources), report = cleanReport(body.report);
-  const question = report.section === "question" ? `This page answers the question "${report.title}". Also flag it if the first paragraph does not answer that question directly, if a danger sign that needs urgent care is missing from "When to see a doctor", or if a reader could be harmed by treating at home what needs a clinic.\n` : "";
+  const question = report.section === "question" && report.audience === "medics" ? `This page answers the clinical question "${report.title}" for medical students and clinicians. Also flag it if the first paragraph does not answer it directly, if the management is out of order, outdated or against WHO or Kenya Ministry of Health practice, or if a finding that needs urgent action is missing from "Red flags".\n`
+    : report.section === "question" ? `This page answers the question "${report.title}". Also flag it if the first paragraph does not answer that question directly, if a danger sign that needs urgent care is missing from "When to see a doctor", or if a reader could be harmed by treating at home what needs a clinic.\n` : "";
   const prompt = `${question}You are the medical editor of a health education site in Kenya. Check this article against its sources and against accepted medical knowledge (WHO, Kenya Ministry of Health).
 Today is ${new Date().toISOString().slice(0, 10)}. Dates up to today are in the past, and recent events may be newer than what you know: judge them by the sources. The year and every point named in the title must be the ones the sources give, and a list the article says it reports must be the list in the sources.
 Flag only real errors: a statement about the event that the sources do not support or that contradicts them; a wrong date, place or figure; wrong or unsafe medical teaching; advice that could harm; alarm that the facts do not justify; a claim about a person, organisation, programme or official response that the sources do not make, even a likely one.
@@ -207,7 +237,7 @@ ${sources.map((s) => `${s.name}\n${s.text}`).join("\n\n")}`.slice(0, 25500);
 
 export async function knownReports(db, categories = [NEWS_CATEGORY], limit = 400) {
   const rows = await db`SELECT id, slug, title, created_at, tags, cover_image_url FROM public.stories WHERE deleted_at IS NULL AND category = ANY(${categories}) ORDER BY created_at DESC LIMIT ${limit}`;
-  return rows.map((r) => { const n = readNewsTags(r.tags) || {}; return { slug: r.slug, title: r.title, time: Date.parse(r.created_at), event: n.event || "", about: n.about || "", pictures: (n.pictures || []).map((p) => p.url) }; });
+  return rows.map((r) => { const n = readNewsTags(r.tags) || {}; return { slug: r.slug, title: r.title, time: Date.parse(r.created_at), event: n.event || "", about: n.about || "", group: n.group || "", pictures: (n.pictures || []).map((p) => p.url) }; });
 }
 
 /** Every picture that a report or an answer already shows, so that none is shown twice. */
@@ -258,11 +288,12 @@ export async function publishLaunch(db, rows) {
 
 export async function newsTask(task, body, { db, env, launch = [] }) {
   if (task === "news-known") { const [reports, pictures] = await Promise.all([knownReports(db()), usedPictures(db())]); return { status: 200, data: { reports, pictures } }; }
-  if (task === "news-questions") { const [questions, pictures] = await Promise.all([knownReports(db(), [QUESTIONS_CATEGORY], 5000), usedPictures(db())]); return { status: 200, data: { questions, pictures } }; }
+  if (task === "news-questions") { const [questions, pictures, news] = await Promise.all([knownReports(db(), [QUESTIONS_CATEGORY], 5000), usedPictures(db()), knownReports(db(), [NEWS_CATEGORY], 60)]); return { status: 200, data: { questions, pictures, news: news.map((n) => ({ title: n.title, time: n.time })) } }; }
   if (task === "news-draft") return draftReport(body, env);
   if (task === "news-reword") return rewordReport(body, env);
   if (task === "news-grow") return growReport(body, env);
   if (task === "news-check") return checkReport(body, env);
+  if (task.startsWith("news-sw-")) return kiswahiliTask(task, body, { db, env });
   if (task === "news-launch") return publishLaunch(db(), launch);
   if (task === "news-save") return saveReport(body, db());
   return null;

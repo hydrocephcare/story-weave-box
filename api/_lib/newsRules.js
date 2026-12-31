@@ -170,6 +170,12 @@ export const QUESTION_PARTS = [
   ["When to see a doctor", 90, 'A section headed "When to see a doctor" is needed.', "a short line, then a list of the danger signs that need a hospital at once, then when an ordinary visit is enough"],
   ["Common questions", 160, 'A section headed "Common questions" with at least three questions is needed.', "four related questions people also ask, each on one line as **Question?** followed at once by its answer of one to three sentences; a blank line between them"],
 ];
+/** An answer for clinicians and students says when to act fast instead of when to see a doctor. */
+export const MEDIC_PARTS = [
+  ["Red flags", 90, 'A section headed "Red flags" is needed.', "a short line, then a list of the findings that need action or a senior at once, each with what it may mean"],
+  QUESTION_PARTS[1],
+];
+export const partsOfAnswer = (report) => (report.audience === "medics" ? MEDIC_PARTS : QUESTION_PARTS);
 const hasPart = (body, heading) => { const part = String(body).split(/^## /m).find((p) => p.toLowerCase().startsWith(heading.toLowerCase())); return Boolean(part) && (heading !== "Common questions" || (part.match(/^\*\*[^*\n]+\?\*\*[ \t]*\S/gm) || []).length >= 3); };
 
 /** Whole parts that are missing, so that they can be written on their own and added. */
@@ -179,7 +185,7 @@ export function missingParts(report, sources) {
   const heads = (body.match(/^## /gm) || []).length + (students ? 0 : 1);
   const n = Math.max(Math.ceil(short / 200), 5 - heads, 0);
   if (n) out.push({ kind: "more", count: Math.min(n, 4), words: 230 });
-  if (report.section === "question") for (const [heading, words, , how] of QUESTION_PARTS) if (!hasPart(body, heading)) out.push({ kind: "named", heading, words, how });
+  if (report.section === "question") for (const [heading, words, , how] of partsOfAnswer(report)) if (!hasPart(body, heading)) out.push({ kind: "named", heading, words, how });
   if (!students) out.push({ kind: "students", count: 1, words: 320 });
   return out;
 }
@@ -195,7 +201,7 @@ export function problemsWith(report, sources) {
   const n = wordCount(body);
   const question = report.section === "question";
   if (question && !/^[A-Z].{8,}\?$/.test(report.title || "")) out.push("The title must be the question.");
-  if (question) for (const [heading, , missing] of QUESTION_PARTS) if (!hasPart(body, heading)) out.push(missing);
+  if (question) for (const [heading, , missing] of partsOfAnswer(report)) if (!hasPart(body, heading)) out.push(missing);
   if (!report.title || report.title.length < (question ? 10 : 25) || report.title.length > 110) out.push("The title must be 25 to 110 characters long.");
   if (!report.summary || report.summary.length < 90 || report.summary.length > 260) out.push("The summary must be 90 to 260 characters long.");
   if (!isSection(report.section)) out.push("The section is missing.");

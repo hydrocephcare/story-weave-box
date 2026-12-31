@@ -19,6 +19,15 @@ const ShareYourStory = lazy(() => import("./pages/ShareYourStory"));
 const WrapPage = lazy(() => import("./pages/WrapPage"));
 const News = lazy(() => import("./pages/News"));
 const Questions = lazy(() => import("./pages/Questions"));
+const HealthHub = lazy(() => import("./pages/health/HealthHub"));
+const SymptomChecker = lazy(() => import("./pages/health/SymptomChecker"));
+const FirstAid = lazy(() => import("./pages/health/FirstAid"));
+const Medicines = lazy(() => import("./pages/health/Medicines"));
+const HealthCalculators = lazy(() => import("./pages/health/HealthCalculators"));
+const Wellbeing = lazy(() => import("./pages/health/Wellbeing"));
+const GetHelp = lazy(() => import("./pages/health/GetHelp"));
+const HowWeWrite = lazy(() => import("./pages/health/HowWeWrite"));
+const MedicinePage = lazy(() => import("./pages/health/Medicines").then((m) => ({ default: m.MedicinePage })));
 const NewsRead = lazy(() => import("./pages/NewsRead"));
 import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
@@ -37,6 +46,7 @@ import PurchaseResume from "@/components/PurchaseResume";
 import { Loader2 } from "lucide-react";
 import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import LearnerProfileGate from "@/components/LearnerProfileGate";
+import KiswahiliStrip from "@/components/health/KiswahiliStrip";
 import AccessibilityTools from "@/components/AccessibilityTools";
 import PageQualityMonitor from "@/components/PageQualityMonitor";
 import { AdminRoute, SignedInRoute, StudentRoute } from "@/components/AccessRoute";
@@ -424,7 +434,18 @@ const AnimatedRoutes = () => {
             <Route path="/news" element={<News />} />
             <Route path="/news/:slug" element={<NewsRead />} />
             <Route path="/questions" element={<Questions />} />
+            <Route path="/health" element={<HealthHub />} />
+            <Route path="/symptom-checker" element={<SymptomChecker />} />
+            <Route path="/first-aid" element={<FirstAid />} />
+            <Route path="/medicines" element={<Medicines />} />
+            <Route path="/health-calculators" element={<HealthCalculators />} />
+            <Route path="/wellbeing" element={<Wellbeing />} />
+            <Route path="/get-help" element={<GetHelp />} />
+            <Route path="/how-we-write" element={<HowWeWrite />} />
+            <Route path="/medicines/:slug" element={<MedicinePage />} />
             <Route path="/questions/:slug" element={<NewsRead questions />} />
+            <Route path="/maswali" element={<Questions swahili />} />
+            <Route path="/maswali/:slug" element={<NewsRead questions swahili />} />
             <Route path="/stories" element={<Stories />} />
             <Route path="/stories/:id" element={<StoryRead />} />
             <Route path="/share-your-story" element={<ShareYourStory />} />
@@ -513,6 +534,7 @@ const App = () => {
             <AIGate />
             <AIPill />
             {inApp ? <Suspense fallback={<div className="h-14 bg-[hsl(174,62%,22%)]" />}><AppFrame /></Suspense> : <Navbar />}
+            <KiswahiliStrip />
             {!inApp && <DailyReminder />}
             <AnimatedRoutes />
             <AdminCopilotGate />

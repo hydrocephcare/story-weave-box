@@ -6,6 +6,7 @@ import SaveTopicButton from "@/components/SaveTopicButton";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
 import MyNotesBox from "@/components/MyNotesBox";
 import BooksForPage from "@/components/BooksForPage";
+import ContactBox from "@/components/health/ContactBox";
 import SponsorLine from "@/components/SponsorLine";
 import AdSlot from "@/components/AdSlot";
 import StudyTools from "@/components/StudyTools";
@@ -121,7 +122,7 @@ function Disclaimer({ disease }: { disease: boolean }) {
   return (
     <p className="flex gap-2.5 text-[14.5px] leading-relaxed text-muted-foreground" role="note">
       <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
-      <span><strong className="font-semibold text-foreground/80">For learning, not medical advice.</strong> {disease ? "If you think you or someone you know may have this condition, please see a doctor or health worker. In an emergency, go to the nearest hospital." : "Always check against your lecturers' notes and your textbooks."}</span>
+      <span><strong className="font-semibold text-foreground/80">For learning, not medical advice.</strong> {disease ? "If you think you or someone you know may have this condition, please see a doctor or health worker. In an emergency, go to the nearest hospital." : "Always check against your lecturers' notes and your textbooks."} <Link to="/get-help" className="font-bold text-primary hover:underline">Need to talk to someone?</Link></span>
     </p>
   );
 }
@@ -730,6 +731,7 @@ export default function TopicPage() {
               </div>
             </div>
 
+            <ContactBox about={name} className="mt-14 sm:mt-20" />
             <BooksForPage text={`${name} ${summary}`} className="mt-14 sm:mt-20" />
             <AdSlot />
             <footer className="mt-14 pt-2 text-sm leading-relaxed text-muted-foreground">

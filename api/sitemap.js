@@ -58,7 +58,7 @@ async function extraSitemap(req, res, mode, env = {}) {
     try {
       rows = await neon(databaseUrl)`SELECT id,title,slug,created_at,cover_image_url
         FROM public.stories
-        WHERE category <> 'Health questions' AND published = true AND deleted_at IS NULL AND password_protected = false
+        WHERE category NOT IN ('Health questions', 'Maswali ya afya') AND published = true AND deleted_at IS NULL AND password_protected = false
           AND (scheduled_at IS NULL OR scheduled_at <= now())
         ORDER BY created_at DESC LIMIT 10000`;
     } catch (error) {

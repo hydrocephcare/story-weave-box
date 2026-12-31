@@ -1,7 +1,7 @@
 import { openReadingTools } from "@/components/AccessibilityTools";
 import { useTrack, type Track } from "@/lib/courseTrack";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Accessibility, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, Newspaper, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload, CircleHelp } from "lucide-react";
+import { Accessibility, Calculator, HeartPulse, Phone, Siren, Smile, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, Newspaper, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload, CircleHelp } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import ThemeToggle from "./ThemeToggle";
@@ -79,9 +79,18 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
       { to: "/revision-pack", label: "Revision pack", icon: BookMarked },
     ] },
   ];
+  groups.push({ label: "Health", items: [
+    { to: "/health", label: "Health for everyone", icon: HeartPulse },
+    { to: "/symptom-checker", label: "Symptom checker", icon: Stethoscope },
+    { to: "/first-aid", label: "First aid", icon: Siren },
+    { to: "/medicines", label: "Medicines", icon: Pill },
+    { to: "/health-calculators", label: "Health calculators", icon: Calculator },
+    { to: "/wellbeing", label: "Mind and mood", icon: Smile },
+    { to: "/get-help", label: "Get help", icon: Phone },
+  ] });
   const more: Leaf[] = [
     { to: "/news", label: "Health news", icon: Newspaper, children: [{ to: "/news", label: "Latest" }, { to: "/news?section=kenya", label: "Kenya" }, { to: "/news?section=training", label: "Medical training" }] },
-    { to: "/questions", label: "Health questions", icon: CircleHelp, children: [{ to: "/questions", label: "All questions" }, { to: "/questions?about=signs", label: "Symptoms" }, { to: "/questions?about=treat", label: "Treatment" }] },
+    { to: "/questions", label: "Health questions", icon: CircleHelp, children: [{ to: "/questions", label: "All questions" }, { to: "/questions?about=signs", label: "Symptoms" }, { to: "/questions?about=medics", label: "For medics" }, { to: "/maswali", label: "Kiswahili" }] },
     { to: "/stories", label: "Student stories", icon: PenLine },
     { to: "/research", label: "Research Hub", icon: FlaskConical },
     { to: "/contests", label: "Mega Contest", icon: Trophy },
@@ -117,7 +126,7 @@ function MegaMenu({ groups, isActive }: { groups: Group[]; isActive: (to: string
       </button>
       {open && (
         <div className="absolute right-0 top-full z-50 pt-2">
-          <div role="menu" className="grid w-[min(860px,92vw)] grid-cols-4 gap-x-6 gap-y-5 rounded-2xl border border-white/10 bg-[hsl(174,62%,16%)] p-6 shadow-2xl">
+          <div role="menu" className="grid w-[min(1020px,92vw)] grid-cols-5 gap-x-6 gap-y-5 rounded-2xl border border-white/10 bg-[hsl(174,62%,16%)] p-6 shadow-2xl">
             {groups.map((g) => (
               <div key={g.label}>
                 <p className="mb-2 text-[11px] font-bold text-[#5eead4]">{g.label}</p>

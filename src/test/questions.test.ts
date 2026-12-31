@@ -14,12 +14,12 @@ const none = { common: [], topics, wiki: {}, known: [], views: { asthma: 90000, 
 
 describe("choosing the question", () => {
   it("has a ready list where every line is a real question of a known kind, asked once", () => {
-    for (const c of common) { expect(c.q, c.q).toMatch(/^(What|How|Why|Which|Where|Can|Is|Are|When)\b.{6,}\?$/); expect(Object.keys(QUESTION_GROUPS), c.q).toContain(c.group); expect(c.q.length).toBeLessThan(90); }
+    for (const c of common) { expect(c.q, c.q).toMatch(/^(What|How|Why|Which|Where|Can|Is|Are|When|Who)\b.{6,}\?$/); expect(Object.keys(QUESTION_GROUPS), c.q).toContain(c.group); expect(c.q.length).toBeLessThan(90); }
     expect(new Set(common.map((c) => questionKey(c.q))).size).toBe(common.length);
   });
   it("asks about illnesses people read about, and never about organs, lectures or rare names", () => {
     const list = rankQuestions(none).map((x: { q: string }) => x.q);
-    expect(list).toEqual(["What are the symptoms of asthma?", "What causes asthma?", "What is asthma?"]);
+    expect(list).toEqual(["What are the symptoms of asthma?", "How is asthma managed?", "What causes asthma?", "What is the pathophysiology of asthma?", "What is asthma?", "How is asthma diagnosed?"]);
   });
   it("answers a question once, however it is worded", () => {
     expect(questionKey("What are the signs of asthma?")).toBe(questionKey("What are the symptoms of asthma?"));

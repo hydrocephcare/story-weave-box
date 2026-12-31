@@ -44,6 +44,15 @@ const rank = (title: string, q: string, terms: string[]) => {
 // ---------- site pages ----------
 interface PageDef { title: string; href: string; words: string }
 const PAGES: PageDef[] = [
+  { title: "Health for everyone", href: "/health", words: "health help symptoms sick afya msaada public patient" },
+  { title: "Symptom checker", href: "/symptom-checker", words: "symptom checker fever headache cough pain diarrhoea dalili homa hospital sick" },
+  { title: "First aid", href: "/first-aid", words: "first aid emergency choking burn bleeding cpr snake bite poison seizure huduma ya kwanza dharura" },
+  { title: "Medicines and interaction checker", href: "/medicines", words: "medicine medicines drug interaction side effects dawa tablets pharmacy together" },
+  { title: "Health calculators", href: "/health-calculators", words: "calculator bmi weight blood pressure sugar glucose due date pregnancy ovulation period heart rate calories" },
+  { title: "Mind and mood check", href: "/wellbeing", words: "depression anxiety stress mental health phq gad mood counselling therapy afya ya akili" },
+  { title: "Get help and emergency numbers", href: "/get-help", words: "help emergency numbers ambulance consultant consultation contact talk hospital near me whatsapp" },
+  { title: "Common health questions", href: "/questions", words: "health questions answers maswali" },
+  { title: "How we write and check", href: "/how-we-write", words: "editorial policy review sources accuracy" },
   { title: "My dashboard", href: "/dashboard", words: "dashboard progress goal streak overview home my revision saved notes" },
   { title: "Study map — every system, every discipline", href: "/study-map", words: "study map connected learning anatomy histology embryology physiology pathology pharmacology system cardiovascular respiratory" },
   { title: "Clinical reasoning simulator — ward-round cases", href: "/clinical", words: "clinical simulator ward round cases history examination differential diagnosis consultant emergency psychiatry medicine surgery paediatrics obstetrics" },
