@@ -6,7 +6,7 @@ import SaveTopicButton from "@/components/SaveTopicButton";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
 import MyNotesBox from "@/components/MyNotesBox";
 import BooksForPage from "@/components/BooksForPage";
-import ContactBox from "@/components/health/ContactBox";
+import ContactBox, { ContactLine } from "@/components/health/ContactBox";
 import HealthNow from "@/components/health/HealthNow";
 import SponsorLine from "@/components/SponsorLine";
 import AdSlot from "@/components/AdSlot";
@@ -20,17 +20,15 @@ import NoteComments from "@/components/NoteComments";
 import { cleanTitle } from "@/components/NoteRow";
 import RelatedReading, { type Related } from "@/components/RelatedReading";
 import ReadingDone from "@/components/ReadingDone";
-import TopicPractice, { McqList, sortWritten, tidyMcqs, topicEssays, topicMcqs, type PracticeEssay, type PracticeMcq } from "@/components/TopicPractice";
+import TopicPractice, { sortWritten, topicEssays, topicMcqs, type PracticeEssay, type PracticeMcq } from "@/components/TopicPractice";
 import OutlineLine from "@/components/OutlineLine";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { Check, ClipboardCheck, Link2, Share2, ChevronDown, ChevronRight, Info, RefreshCw, Sparkles, X, Zap, Printer, ThumbsUp, ThumbsDown, Lock } from "lucide-react";
+import { Check, ClipboardCheck, Link2, Share2, ChevronDown, ChevronRight, Info, RefreshCw, Sparkles, X, Printer, ThumbsUp, ThumbsDown } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { aiPaused, looksLikeBot } from "@/lib/topicWriter";
-import { useAccess } from "@/lib/access";
-import { useFeatures } from "@/lib/features";
 import { openSubscribePrompt } from "@/lib/subscribe-prompt";
-import { DOMAIN_STYLE, imageCaption, type DeepNotes, rememberTopic, slugFromName, topicPath, useTopicIndex, useTopicPage, type TopicIndexItem, type TopicQuestion } from "@/lib/topics";
+import { DOMAIN_STYLE, imageCaption, rememberTopic, slugFromName, topicPath, useTopicIndex, useTopicPage, type TopicIndexItem, type TopicQuestion } from "@/lib/topics";
 import { Answer } from "@/components/ai/AnswerText";
 import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
@@ -46,6 +44,7 @@ const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replac
 
 /** One section of the article: a large serif heading and text that flows. No boxes, no rules, no colour bars: space and type do the work. */
 const TopicStart = lazy(() => import("@/components/topics/TopicStart"));
+const Latest = lazy(() => import("@/components/health/Latest"));
 const TopicHealth = lazy(() => import("@/components/health/TopicHealth"));
 
 function Section({ id, title, children, first, deep }: { id: string; title: string; children: ReactNode; first?: boolean; deep?: boolean }) {
@@ -175,108 +174,6 @@ function DrillMode({ slug, items, onClose }: { slug: string; items: { q: string;
   );
 }
 
-const DEEP_BAND = "rounded-3xl border border-primary/20 bg-primary/5 p-5 sm:p-7";
-
-/** Deep exam notes are generated and independently checked by the scheduled content pipeline. */
-function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; deep: DeepNotes | null; canRead: boolean }) {
-  const [drill, setDrill] = useState(false);
-  const deepReady = Boolean(deep?.checked) && (deep?.sections?.length ?? 0) >= 5 && (deep?.vivas?.length ?? 0) >= 8 && (deep?.exam?.length ?? 0) >= 8;
-  const unlock = () => openSubscribePrompt("Deep exam notes are a Pro feature: bedside examination step by step, how to read every test, a management ladder, numbers and mnemonics to memorise, 15 or more viva questions with answers, MCQs and cases, with the questions most likely to be asked marked.");
-  if (!deepReady && !canRead) {
-    return (
-      <section id="deep-start" data-deep="1" className={DEEP_BAND}>
-        <p className="inline-flex items-center gap-1.5 text-xs font-bold text-primary"><Lock className="h-3.5 w-3.5" aria-hidden /> Pro · Deep exam notes</p>
-        <h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">Go deeper on {name}</h2>
-        <p className="mt-2 max-w-[60ch] text-[17px] leading-relaxed text-foreground/80">The revision notes stay free. Pro adds the exam layer: the bedside examination step by step, how to read each test, a management ladder, numbers to memorise, 15+ viva questions with answers (the most likely ones marked), MCQs and two cases.</p>
-        <button type="button" onClick={unlock} className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-base font-bold text-primary-foreground shadow-sm hover:opacity-95"><Sparkles className="h-4 w-4" aria-hidden /> See Pro</button>
-      </section>
-    );
-  }
-  // nothing is shown in place of notes that are not there yet
-  if (!deep || !deepReady) return null;
-  // pages saved before the answer letters were dealt by the site are evened out as they are shown (a fair page is shown as saved)
-  const deepMcqs = tidyMcqs(deep.mcqs ?? []);
-  const vivas: { q: string; a: string; hot?: boolean; past?: boolean }[] = deep.vivas?.length ? deep.vivas : deep.exam.map((t) => { const i = t.search(/\?\s[—–]\s/); return i > 0 ? { q: t.slice(0, i + 1), a: t.slice(i + 1).replace(/^\s[—–]\s/, "") } : { q: t, a: "" }; });
-  const counts: [number, string][] = [[vivas.length, "viva questions"], [deep.mcqs?.length ?? 0, "MCQs"], [deep.cases?.length ?? 0, "cases"], [deep.facts?.length ?? 0, "numbers to memorise"]];
-  const shown = canRead ? deep.sections : deep.sections.slice(0, 1);
-  return (
-    <div>
-      <div className="no-print mb-8 flex flex-wrap items-center gap-2">
-        {counts.filter(([n]) => n > 0).map(([n, l]) => <span key={l} className="rounded-full border border-border bg-muted/40 px-3.5 py-1.5 text-sm font-semibold"><strong className="font-extrabold text-primary">{n}</strong> {l}</span>)}
-        {canRead && vivas.some((v) => v.a) && !drill && <button type="button" onClick={() => setDrill(true)} className="ml-auto inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2 text-sm font-bold text-primary-foreground shadow-sm hover:opacity-95"><Zap className="h-4 w-4" aria-hidden /> Drill me</button>}
-      </div>
-
-      {canRead && drill && <DrillMode slug={slug} items={vivas.filter((v) => v.a)} onClose={() => setDrill(false)} />}
-      {canRead && ((deep.facts?.length ?? 0) > 0 || (deep.mnemonics?.length ?? 0) > 0) && (
-        <section id="deep-memorise" data-deep="1" className={`${DEEP_BAND} mb-10 grid gap-6 sm:grid-cols-2`}>
-          {(deep.facts?.length ?? 0) > 0 && (
-            <div>
-              <h2 className="font-serif text-xl font-bold">Numbers to memorise</h2>
-              <ul className="mt-3 space-y-2 text-[16px] leading-snug">{deep.facts!.map((f) => <li key={f} className="flex gap-2"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />{f}</li>)}</ul>
-            </div>
-          )}
-          {(deep.mnemonics?.length ?? 0) > 0 && (
-            <div>
-              <h2 className="font-serif text-xl font-bold">Memory aids</h2>
-              <ul className="mt-3 space-y-3 text-[16px] leading-snug">{deep.mnemonics!.map((m) => <li key={m.n}><span className="font-extrabold text-primary">{m.n}</span><br />{m.t}</li>)}</ul>
-            </div>
-          )}
-        </section>
-      )}
-      {shown.map((x, i) => (
-        <Section key={`${x.h}-${i}`} id={`deep-${anchor(x.h)}`} title={x.h} first={i === 0} deep>
-          {x.p && <Paras text={x.p} self={slug} />}
-          {x.t && x.t.length > 0 && <TestTable rows={x.t} />}
-          {x.b && x.b.length > 0 && <Bullets items={x.b} self={slug} />}
-        </Section>
-      ))}
-      {canRead ? (
-        <>
-          {vivas.length > 0 && (
-            <Section id="deep-exam" title="Viva questions with answers" deep>
-              <ol className="space-y-6">{vivas.map((v, i) => <ExaminerQuestion key={v.q} n={i + 1} q={v.q} a={v.a} hot={v.hot} past={v.past} />)}</ol>
-            </Section>
-          )}
-          {(deep.mcqs?.length ?? 0) > 0 && (
-            <Section id="deep-mcqs" title="Test yourself: MCQs" deep>
-              <McqList mcqs={deepMcqs} topic={name} />
-            </Section>
-          )}
-          {(deep.cases?.length ?? 0) > 0 && (
-            <Section id="deep-cases" title="Clinical cases" deep>
-              <div className="space-y-8">
-                {deep.cases!.map((c, k) => (
-                  <article key={k} className="rounded-2xl border border-border bg-card p-5">
-                    <p className="text-xs font-bold text-muted-foreground">Case {k + 1}</p>
-                    <p className="mt-1.5 text-[17px] leading-relaxed text-foreground">{c.v}</p>
-                    <ol className="mt-4 space-y-5">{c.qs.map((x, i) => <ExaminerQuestion key={x.q} n={i + 1} q={x.q} a={x.a} />)}</ol>
-                  </article>
-                ))}
-              </div>
-            </Section>
-          )}
-          {(deep.mistakes?.length ?? 0) > 0 && (
-            <Section id="deep-mistakes" title="Common mistakes that cost marks" deep>
-              <Bullets items={deep.mistakes!} self={slug} />
-            </Section>
-          )}
-          <p className="mt-10 text-sm text-muted-foreground">Prepared for study and revision. Confirm clinical recommendations against your lecture notes, current Kenya MoH guidance and local protocols.</p>
-        </>
-      ) : (
-        <section id="deep-locked" data-deep="1" className={`${DEEP_BAND} mt-10`}>
-          <p className="inline-flex items-center gap-1.5 text-xs font-bold text-primary"><Lock className="h-3.5 w-3.5" aria-hidden /> Pro</p>
-          <h2 className="mt-1 font-serif text-2xl font-bold">The rest of the deep notes</h2>
-          <ul className="mt-3 space-y-1.5 text-[17px] text-foreground/80">
-            {deep.sections.slice(1).map((x) => <li key={x.h} className="flex items-start gap-2"><Lock className="mt-1.5 h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-hidden />{x.h}</li>)}
-            {counts.filter(([n]) => n > 0).map(([n, l]) => <li key={l} className="flex items-start gap-2"><Lock className="mt-1.5 h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-hidden />{n} {l}</li>)}
-          </ul>
-          <button type="button" onClick={unlock} className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-base font-bold text-primary-foreground shadow-sm hover:opacity-95"><Sparkles className="h-4 w-4" aria-hidden /> Unlock with Pro</button>
-        </section>
-      )}
-    </div>
-  );
-}
-
 /** "Was this page helpful?": one vote per visitor; pages students vote down are listed for the admin to rewrite. */
 function HelpfulVote({ slug }: { slug: string }) {
   const key = `ompath_vote_${slug}`;
@@ -327,43 +224,32 @@ function Writing({ slug, name }: { slug: string; name: string }) {
   return <div className="space-y-7"><Suspense fallback={null}><TopicStart slug={slug} name={name} /></Suspense><div role="status" aria-label={`Loading ${name}`} className="h-1.5 overflow-hidden rounded-full bg-primary/15"><div className="topic-bar h-full w-1/3 rounded-full bg-primary" /></div></div>;
 }
 
-/** /topic/<slug>: a plain, readable article about one subject (definition first), with the library's notes and questions underneath. */
-/** One examiner question: the question is shown, the answer waits behind a button so the student tries first. Old pages give "question? — answer" in one line; new deep notes give them separately. */
-function ExaminerQuestion({ n, text, q, a, hot, past }: { n: number; text?: string; q?: string; a?: string; hot?: boolean; past?: boolean }) {
-  const [open, setOpen] = useState(false);
-  let question = q ?? "";
-  let answer = a ?? "";
-  if (q === undefined) {
-    const t = text ?? "";
-    // the answer starts after the dash that follows the question mark; with no question mark, after the last dash
-    const afterQ = t.search(/\?\s[—–]\s/);
-    const dashes = [...t.matchAll(/\s[—–]\s/g)];
-    const cut = afterQ > 0 ? afterQ + 1 : dashes.length ? (dashes[dashes.length - 1].index ?? -1) : -1;
-    question = cut > 0 ? t.slice(0, cut).trim() : t.trim();
-    answer = cut > 0 ? t.slice(cut).replace(/^\s[—–]\s/, "").trim() : "";
-  }
+const Bar = ({ className }: { className: string }) => <div className={cn("rounded bg-foreground/10", className)} />;
+/** The same page, before its words arrive: header, contents and paragraphs stand where they will be, so nothing jumps. */
+function TopicLoading({ slug, name }: { slug: string; name: string }) {
   return (
-    <li className="flex gap-4">
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary">{n}</span>
-      <div className="min-w-0 flex-1">
-        {(hot || past) && (
-          <p className="mb-1 flex flex-wrap gap-1.5">
-            {hot && <span className="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-700 dark:text-amber-300">Most likely</span>}
-            {past && <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-extrabold text-emerald-700 dark:text-emerald-300">Asked in a past paper</span>}
-          </p>
-        )}
-        <p className="text-[19px] font-semibold leading-[1.6] text-foreground">{question}</p>
-        {answer && (
-          <>
-            <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-1.5 text-sm font-bold text-emerald-700 transition-colors hover:bg-emerald-500/20 dark:text-emerald-300">{open ? "Hide answer" : "Show answer"}</button>
-            {open && <p className="mt-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3 text-[17px] leading-[1.7] text-foreground/90">{answer}</p>}
-          </>
-        )}
+    <main className="pb-24 lg:pb-20" aria-busy="true">
+      <header className="bg-[hsl(var(--ink))] text-white">
+        <div className="mx-auto max-w-6xl px-5 pb-10 pt-6 sm:pt-8 lg:pb-14">
+          <nav aria-label="Breadcrumb" className="text-sm text-white/70"><Link to="/topics" className="hover:text-white hover:underline">Topics</Link></nav>
+          <h1 className="mt-3 text-balance font-serif text-[2.6rem] font-bold leading-[1.04] tracking-tight [overflow-wrap:anywhere] sm:text-6xl">{name}</h1>
+          <div className="mt-6 max-w-3xl animate-pulse space-y-3 motion-reduce:animate-none" aria-hidden><div className="h-5 rounded bg-white/15" /><div className="h-5 w-11/12 rounded bg-white/15" /><div className="h-5 w-3/5 rounded bg-white/15" /></div>
+          <div className="mt-7 flex animate-pulse gap-2.5 motion-reduce:animate-none" aria-hidden><div className="h-11 w-36 rounded-lg bg-white/15" /><div className="h-11 w-28 rounded-lg bg-white/10" /></div>
+        </div>
+      </header>
+      <div className="mx-auto max-w-6xl px-5 pt-8 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-14">
+        <div className="hidden animate-pulse space-y-5 pt-2 motion-reduce:animate-none lg:block" aria-hidden>{["w-4/5", "w-3/5", "w-11/12", "w-1/2", "w-3/4", "w-2/3", "w-4/5"].map((w, i) => <Bar key={i} className={cn("h-4", w)} />)}</div>
+        <div className="min-w-0 space-y-10">
+          <span role="status" className="sr-only">Loading {name}</span>
+          <Suspense fallback={null}><TopicStart slug={slug} name={name} /></Suspense>
+          {["w-1/2", "w-2/5", "w-3/5"].map((w) => <div key={w} className="animate-pulse space-y-3.5 motion-reduce:animate-none" aria-hidden><Bar className={cn("mb-5 h-8", w)} /><Bar className="h-4" /><Bar className="h-4 w-11/12" /><Bar className="h-4 w-full" /><Bar className="h-4 w-2/3" /></div>)}
+        </div>
       </div>
-    </li>
+    </main>
   );
 }
 
+/** /topic/<slug>: a plain, readable article about one subject (definition first), with the library's notes and questions underneath. */
 export default function TopicPage() {
   const { slug = "" } = useParams();
   const [shared, setShared] = useState("");
@@ -373,11 +259,6 @@ export default function TopicPage() {
   const { isAdmin } = useAuth();
   const [adminMsg, setAdminMsg] = useState("");
   const [showFresh, setShowFresh] = useState(false);
-  const [view, setView] = useState<"revision" | "deep">("revision");
-  useEffect(() => { setView("revision"); }, [slug]);
-  const deep = page?.deep ?? null;
-  const access = useAccess();
-  const canRead = useFeatures(isAdmin || access.hasPass).can("deepNotes");
   useEffect(() => { if (!fresh) return; setShowFresh(true); const t = setTimeout(() => setShowFresh(false), 9000); return () => clearTimeout(t); }, [fresh]);
   useEffect(() => { document.body.classList.add("has-toc-bar"); return () => document.body.classList.remove("has-toc-bar"); }, []);
   useEffect(() => { if (topic || page) rememberTopic(slug, topic?.n ?? name); }, [slug, topic, page]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -421,12 +302,7 @@ export default function TopicPage() {
 
   if (redirectTo) return <Navigate to={redirectTo.startsWith("/") ? redirectTo : topicPath(redirectTo)} replace />;
 
-  if (phase === "loading") return (
-    <main className="mx-auto max-w-5xl px-5 py-10 lg:py-14">
-      <h1 className="mb-7 font-serif text-3xl font-bold leading-tight sm:text-5xl">{name}</h1>
-      <Writing slug={slug} name={name} />
-    </main>
-  );
+  if (phase === "loading") return <TopicLoading slug={slug} name={name} />;
 
   if (!topic && !page) {
     const useful = phase !== "limit" && phase !== "rejected";
@@ -471,10 +347,7 @@ export default function TopicPage() {
     ...(topic?.src ?? []).map((x) => ({ to: x.u, title: cleanTitle(x.t), detail: [x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
     ...related.slice(0, 8).map((r) => ({ to: topicPath(r.s), title: r.n, detail: "Topic page", kind: "topic" as const, id: r.s })),
   ];
-  const toc = view === "deep" && deep ? (canRead
-    ? [...deep.sections.map((x) => ({ id: `deep-${anchor(x.h)}`, t: x.h })), ...(deep.facts?.length ? [{ id: "deep-memorise", t: "Numbers to memorise" }] : []), ...(deep.vivas?.length || deep.exam.length ? [{ id: "deep-exam", t: "Viva questions" }] : []), ...(deep.mcqs?.length ? [{ id: "deep-mcqs", t: "MCQs" }] : []), ...(deep.cases?.length ? [{ id: "deep-cases", t: "Cases" }] : [])]
-    : [...deep.sections.slice(0, 1).map((x) => ({ id: `deep-${anchor(x.h)}`, t: x.h })), { id: "deep-locked", t: "Pro: the rest" }]
-  ) : [
+  const toc = [
     ...aiSections.map((s) => ({ id: anchor(s.h), t: s.h })),
     ...(topic?.sec?.length ? [{ id: "notes-say", t: "In our notes" }] : []),
     ...(practice.length ? [{ id: "mcqs", t: "MCQs" }] : []),
@@ -577,20 +450,11 @@ export default function TopicPage() {
             )}
           </div>
 
-          <div className={cn("mt-2", view === "deep" && "deep-view")}>
+          <div className={"mt-2"}>
             {page && (
-              <div className="no-print mb-8 flex flex-wrap items-end gap-x-7 gap-y-2 border-b border-border">
-                <div role="tablist" aria-label="Which notes" className="flex gap-7">
-                  {([["revision", "Revision notes"], ["deep", "Deep exam notes"]] as const).map(([k, l]) => (
-                    <button key={k} type="button" role="tab" aria-selected={view === k} onClick={() => setView(k)} className={cn("-mb-px inline-flex items-center gap-1.5 border-b-[3px] pb-2.5 text-[16px] font-bold outline-none transition-colors focus-visible:text-primary", view === k ? "border-primary text-foreground" : "border-transparent text-muted-foreground hover:text-foreground")}>{k === "deep" && <Zap className="h-4 w-4" aria-hidden />}{l}</button>
-                  ))}
-                </div>
-                <button type="button" onClick={() => window.print()} className="mb-2.5 ml-auto inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-primary"><Printer className="h-4 w-4" aria-hidden /> Print or save as PDF</button>
-              </div>
+              <div className="no-print mb-6 flex justify-end"><button type="button" onClick={() => window.print()} className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-primary"><Printer className="h-4 w-4" aria-hidden /> Print or save as PDF</button></div>
             )}
-            {view === "deep" && page && <DeepView slug={slug} name={name} deep={deep} canRead={canRead} />}
-
-            {page?.unchecked && view !== "deep" && <p role="note" className="mb-8 border-l-[3px] border-amber-500 pl-4 text-[17px] leading-relaxed text-foreground/85">Check doses and treatment with your textbook or national guideline before you use them.</p>}
+            {page?.unchecked && <p role="note" className="mb-8 border-l-[3px] border-amber-500 pl-4 text-[17px] leading-relaxed text-foreground/85">Check doses and treatment with your textbook or national guideline before you use them.</p>}
 
             {aiSections.map((s, i) => (
               <div key={`${s.h}-${i}`} data-teaches>
@@ -600,7 +464,7 @@ export default function TopicPage() {
                   {s.b && s.b.length > 0 && <Bullets items={s.b} self={slug} />}
                 </Section>
                 {figureAfter(i) && <OwnFigure picture={figureAfter(i)!} title={`${name}: ${s.h}`} className="mt-8" />}
-                {i === Math.floor((aiSections.length - 1) / 2) && <div className="mt-12"><Disclaimer disease={isDisease} /></div>}
+                {i === Math.floor((aiSections.length - 1) / 2) && <><div className="mt-12"><Disclaimer disease={isDisease} /></div>{aiSections.length > 3 && <ContactLine about={name} />}</>}
                 {/* the warning signs come right after the treatment, where a worried reader needs them */}
                 {i === seekAfter && page?.whenToSeekHelp && page.whenToSeekHelp.length > 0 && (
                   <section id="seek-help" className="mt-14 scroll-mt-28 sm:mt-20">
@@ -676,6 +540,8 @@ export default function TopicPage() {
               </Section>
             )}
 
+            <Suspense fallback={null}><Latest names={[name, ...aka]} about={name} className="mt-16 sm:mt-20" heading="font-serif text-[1.7rem] font-bold leading-tight sm:text-[2.1rem]" /></Suspense>
+            <Suspense fallback={null}><TopicHealth slug={slug} name={name} className="mt-14" /></Suspense>
             <RelatedReading items={reading} here={name} about={{ title: name, course: subject }} className="mt-16 sm:mt-20" />
             <ReadingDone title={name} course={subject} selector=".topic-article [data-teaches]" linked={reading} questions={practice.length} enabled={Boolean(page) && !coming} />
             {page && <HelpfulVote slug={slug} />}
@@ -696,7 +562,6 @@ export default function TopicPage() {
               </div>
             </div>
 
-            <Suspense fallback={null}><TopicHealth slug={slug} name={name} className="mt-14" /></Suspense>
             <ContactBox about={name} className="mt-14 sm:mt-20" />
             <BooksForPage text={`${name} ${summary}`} className="mt-14 sm:mt-20" />
             <AdSlot />

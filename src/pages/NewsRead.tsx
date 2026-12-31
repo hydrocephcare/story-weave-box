@@ -2,13 +2,13 @@ import { Fragment, useEffect, useMemo, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { ChevronRight, ExternalLink } from "lucide-react";
 import DOMPurify from "dompurify";
-import ContactBox from "@/components/health/ContactBox";
+import ContactBox, { ContactLine } from "@/components/health/ContactBox";
 import { openSite } from "@/lib/here";
 import ShareButtons from "@/components/ShareButtons";
 import { StoryComments } from "@/components/StorySocial";
 import { NewsPicture, NewsRow, NewsTile } from "@/components/news/NewsCard";
 import { useScrollSpy } from "@/hooks/useScrollSpy";
-import { KISWAHILI_CATEGORY, NEWS_CATEGORY, QUESTIONS_CATEGORY, SECTIONS, labelOf, loadReport, loadTwin, newsDate, newsPath, useNews, type News } from "@/lib/news";
+import { KISWAHILI_CATEGORY, NEWS_CATEGORY, QUESTIONS_CATEGORY, SECTIONS, labelOf, knownReport, loadReport, loadTwin, newsDate, newsPath, useNews, type News } from "@/lib/news";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 
 const nameOf = (slug: string) => { const t = slug.replace(/-/g, " ").replace(/\bhiv\b/gi, "HIV").replace(/\baids\b/gi, "AIDS"); return t[0].toUpperCase() + t.slice(1); };
@@ -45,7 +45,10 @@ export default function NewsRead({ questions = false, swahili = false }: { quest
   const heads = parts.filter((p) => p.title);
   const spy = useScrollSpy(heads.map((h) => h.id));
 
-  if (report === undefined) return <div className="mx-auto max-w-[1180px] px-6 py-16 sm:px-10"><div className="h-12 max-w-3xl animate-pulse rounded-lg bg-muted" /><div className="mt-6 aspect-[2/1] animate-pulse rounded-xl bg-muted" /></div>;
+  if (report === undefined) { const seen = knownReport(slug); return (
+    <div className="site-health"><div className="mx-auto max-w-[1180px] px-5 pt-6 sm:px-8 sm:pt-9" aria-busy="true"><p className="text-base text-muted-foreground">{questions ? t("Health questions", "Maswali ya afya") : "Health news"}</p>
+      {seen ? <><h1 className="hx mt-4 max-w-4xl text-balance text-[2rem] leading-[1.1] sm:text-[2.9rem]">{seen.title}</h1><p className="mt-4 max-w-3xl text-[1.125rem] leading-relaxed text-foreground/75 sm:text-[1.25rem]">{seen.meta_description}</p><NewsPicture item={seen} eager width={960} className="mt-8 aspect-[4/3] w-full rounded-3xl sm:aspect-[21/9]" /></> : <><div className="mt-4 h-12 max-w-3xl animate-pulse rounded-lg bg-muted" /><div className="mt-8 aspect-[4/3] animate-pulse rounded-3xl bg-muted sm:aspect-[21/9]" /></>}
+      <div aria-hidden className="mt-10 max-w-[46rem] animate-pulse space-y-4 pb-24"><div className="h-5 rounded bg-muted" /><div className="h-5 w-11/12 rounded bg-muted" /><div className="h-5 w-4/5 rounded bg-muted" /></div></div></div>); }
   if (!report) return <Navigate to={home} replace />;
   if (report.category !== category) return <Navigate to={newsPath(report)} replace />;
 
@@ -67,7 +70,7 @@ export default function NewsRead({ questions = false, swahili = false }: { quest
           <ShareButtons url={url} title={report.title} variant="full" />
         </div>
         <figure>
-          <NewsPicture item={report} eager className="aspect-[4/3] w-full rounded-3xl sm:aspect-[21/9]" />
+          <NewsPicture item={report} eager width={960} className="aspect-[4/3] w-full rounded-3xl sm:aspect-[21/9]" />
           {hero && <figcaption className="mt-2 text-[15px] leading-snug text-muted-foreground">{hero.caption} <a href={hero.page || hero.url} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">Picture: {hero.credit}</a></figcaption>}
         </figure>
       </header>
@@ -83,7 +86,7 @@ export default function NewsRead({ questions = false, swahili = false }: { quest
           <div className="news-body">
             {parts.map((p) => {
               const n = heads.indexOf(p), i = at.indexOf(n);
-              return <Fragment key={p.id}><section dangerouslySetInnerHTML={{ __html: p.html }} />{n >= 0 && i >= 0 && inner[i] && <Figure picture={inner[i]} />}</Fragment>;
+              return <Fragment key={p.id}><section dangerouslySetInnerHTML={{ __html: p.html }} />{n >= 0 && i >= 0 && inner[i] && <Figure picture={inner[i]} />}{!swahili && heads.length > 3 && n === Math.ceil(heads.length / 2) && <ContactLine about="this" />}</Fragment>;
             })}
           </div>
 

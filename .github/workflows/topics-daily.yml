@@ -18,10 +18,6 @@ on:
         description: "How many legacy topic pages to regenerate with Groq and independently review with Gemini"
         required: false
         default: "5"
-      deep:
-        description: "How many live topic pages to receive deep exam notes"
-        required: false
-        default: "5"
       check:
         description: "How many library notes to cross-check"
         required: false
@@ -135,20 +131,7 @@ jobs:
         env:
           TOPIC_REVIEW_COUNT: ${{ inputs.review || (github.event.schedule == '0 2 * * *' && '4') || '3' }}
         run: node scripts/topics/review-database-pages.mjs
-      - name: Generate comprehensive deep exam notes for live topic pages
-        id: live_deep
-        continue-on-error: true
-        timeout-minutes: 60
-        env:
-          TOPIC_DEEP_DB_COUNT: ${{ inputs.deep || (github.event.schedule == '0 2 * * *' && '4') || '3' }}
-          TOPIC_DEEP_DB_PARALLEL: "2"
-        run: node scripts/topics/deep-fill-database.mjs
-      - name: Fill the static topic corpus deep-note queue
-        id: static_deep
-        continue-on-error: true
-        timeout-minutes: 45
-        run: node scripts/topics/deep-fill.mjs ${{ inputs.deep || (github.event.schedule == '0 2 * * *' && '4') || '3' }}
-      - name: Merge generated deep exam notes into the static topic pages
+      - name: Merge reviewed topics into the static topic pages
         id: merge_deep
         continue-on-error: true
         run: node scripts/topics/build-topics.mjs --fresh
@@ -200,8 +183,6 @@ jobs:
           REBUILD: ${{ steps.rebuild.outcome }}
           TOPICS: ${{ steps.topic_pages.outcome }}
           LEGACY_REVIEW: ${{ steps.legacy_review.outcome }}
-          LIVE_DEEP: ${{ steps.live_deep.outcome }}
-          STATIC_DEEP: ${{ steps.static_deep.outcome }}
           NOTE_CHECK: ${{ steps.note_check.outcome }}
           YEAR_UNITS: ${{ steps.year_units.outcome }}
           YEAR_COVERAGE: ${{ steps.year_coverage.outcome }}

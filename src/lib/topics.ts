@@ -1,6 +1,5 @@
 // Topic pages: /topic/<slug> gathers everything the site teaches about one subject (a disease, a bone, a process) onto one page.
 // The files are built from the notes, MCQs and essays by scripts/topics/build-topics.mjs and served from /topics/.
-import { isGuest } from "@/lib/signedInFlag";
 import { keep, recall } from "@/lib/savedYear";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
@@ -288,20 +287,30 @@ export type TopicPhase = "loading" | "ready" | "writing" | "unavailable" | "fail
 const deslug = (slug: string) => decodeURIComponent(slug).replace(/-/g, " ").replace(/\b([a-z])/g, (m) => m.toUpperCase());
 export const slugFromName = (name: string) => name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
+/** A finger or pointer on a link to a topic: its text is asked for before the page opens. */
+const warmed = new Set<string>();
+if (typeof document !== "undefined") for (const event of ["pointerover", "touchstart", "focusin"]) document.addEventListener(event, (e) => {
+  const slug = /^\/topic\/([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec((e.target as Element | null)?.closest?.("a[href]")?.getAttribute("href") ?? "")?.[1];
+  if (!slug || warmed.has(slug) || warmed.size > 40) return;
+  warmed.add(slug); // the browser keeps the answer for a minute (Cache-Control in functions/api/site-data.js)
+  void fetch(`/api/site-data?topic=${slug}`).catch(() => undefined);
+  void import("@/pages/TopicPage").catch(() => undefined);
+}, { passive: true, capture: true });
+
 export async function loadStoredPage(slug: string): Promise<AiPage | null> {
   const page = await fetchStoredPage(slug);
   if (page) { void keep(`topic:${slug}`, page); return page; }
   return navigator.onLine === false ? recall<AiPage>(`topic:${slug}`) : null; // opened before, on this phone
 }
 async function fetchStoredPage(slug: string): Promise<AiPage | null> {
-  // Guests always get the public page, so they need not wait for the sign-in check (5 seconds and more on a slow line).
-  if (isGuest() && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) && typeof fetch === "function") {
+  // The page is the same for everyone, so nobody waits for the sign-in check (5 seconds and more on a slow line).
+  if (/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) && typeof fetch === "function") {
     try {
       const url = `/api/site-data?topic=${encodeURIComponent(slug)}`;
       // index.html asks for the text of a topic page before the app itself has arrived
       const early = (window as unknown as { __early?: { u: string; r: Promise<Response | null> } }).__early;
       if (early) delete (window as unknown as { __early?: unknown }).__early;
-      const response = (early?.u === url ? await early.r : null) ?? await fetch(url);
+      const response = (early?.u === url ? await early.r : null) ?? await fetch(url, { signal: AbortSignal.timeout(6000) });
       const rows = response.ok ? ((await response.json()) as { rows?: { content?: AiPage; reviewed?: boolean }[] }).rows : null;
       if (Array.isArray(rows)) return rows[0]?.content ? { ...rows[0].content, reviewed: Boolean(rows[0].reviewed) } : null;
     } catch { /* the usual way still works */ }
@@ -472,12 +481,18 @@ export function useTopicPage(slug: string) {
       // These reads are independent: start the canonical lookup, static
       // topic payload and saved article together instead of serialising three
       // network round-trips before the page can render.
-      const [target, t, stored] = await Promise.all([
-        resolveTopicSlug(slug),
+      const resolving = resolveTopicSlug(slug);
+      const [t, stored] = await Promise.all([
         loadTopic(slug),
-        // a finished page is shown the moment it arrives; the index and the extras join it afterwards
-        loadStoredPage(slug).then((s) => { if (on && isComprehensiveTopicPage(s)) { setPage(s); setPhase("ready"); } return s; }),
+        // the text is shown the moment it arrives; the extras join it afterwards
+        loadStoredPage(slug).then((s) => { const p = isComprehensiveTopicPage(s) ? s : draftPage(s); if (on && p) { setPage(p); setPhase("ready"); } return s; }),
       ]);
+      if (!on) return;
+      // Nothing here waits for the list of all topics (400 KB): on a slow line that alone took longer than the page itself.
+      const early = isComprehensiveTopicPage(stored) ? stored : isComprehensiveTopicPage(t?.ai) ? t!.ai : draftPage(stored, t?.ai);
+      if (t) setTopic(t);
+      if (early) { setPage(early); setPhase("ready"); }
+      const target = await resolving;
       if (!on) return;
       if (target && target !== slug && allowTopicRedirect(slug, target)) { setRedirectTo(target); return; }
       if (!target && localAlias && localAlias !== slug && allowTopicRedirect(slug, localAlias)) { setRedirectTo(localAlias); return; }

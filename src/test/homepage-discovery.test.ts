@@ -6,7 +6,7 @@ describe("homepage study-tool discovery", () => {
     const home = fs.readFileSync("src/pages/Index.tsx", "utf8"), rest = fs.readFileSync("src/components/Navbar.tsx", "utf8") + fs.readFileSync("src/components/SiteFooter.tsx", "utf8") + fs.readFileSync("src/components/HomeLatest.tsx", "utf8");
     for (const path of ["/blog", "/mcqs", "/papers", "/exams", "/topics", "/clinical"]) expect(home).toContain(`["${path}"`);
     for (const path of ["/games", "/contests", "/new-notes", "/recent", "/stories"]) expect(rest).toContain(`"${path}"`);
-    for (const gone of ["HomeHealth", "HomeQuestions", "ContestPromo", "FriendZoneTeaser"]) expect(home).not.toContain(gone);
+    for (const gone of ["HomeQuestions", "ContestPromo", "FriendZoneTeaser"]) expect(home).not.toContain(gone);
     expect(home).toContain("<HomeNews />");
   });
 

@@ -17,6 +17,8 @@ const QuestionOfTheDay = lazy(() => import("@/components/QuestionOfTheDay"));
 const HomeLatest = lazy(() => import("@/components/HomeLatest"));
 const HomeExams = lazy(() => import("@/components/HomeExams"));
 const HomeNews = lazy(() => import("@/components/HomeNews"));
+const HomeHealth = lazy(() => import("@/components/HomeMore").then((m) => ({ default: m.HomeHealth })));
+const HomeStories = lazy(() => import("@/components/HomeMore").then((m) => ({ default: m.HomeStories })));
 
 /** Defer lower-page modules so they do not compete with the homepage's first render. */
 function DeferredHomeSection({ children, minHeight = 80 }: { children: ReactNode; minHeight?: number }) {
@@ -43,7 +45,7 @@ function DeferredHomeSection({ children, minHeight = 80 }: { children: ReactNode
 const TOOLS = [
   ["/blog", "Study notes", "Every unit, year by year"], ["/mcqs", "MCQ banks", "An explanation on every answer"], ["/papers", "Past papers", "CATs and end-of-semester exams"],
   ["/exams", "Timed exams", "Sit a full paper against the clock"], ["/topics", "Topics A to Z", "One page for each condition or drug"], ["/clinical", "Clinical cases", "Patients, OSCE stations and images"],
-  ["/pharmacology", "Pharmacology", "Drug cards and a drug quiz"], ["/revision-planner", "Revision planner", "A day-by-day plan to your exam"], ["/performance", "My progress", "Your strong and weak units"],
+  ["/pharmacology", "Pharmacology", "Drug cards and a drug quiz"], ["/essays", "Essay questions", "Model answers, one tap away"], ["/must-knows", "Must-knows", "The facts examiners come back to"], ["/flashcards", "Flashcards", "Short decks for every unit"], ["/revision-planner", "Revision planner", "A day-by-day plan to your exam"], ["/performance", "My progress", "Your strong and weak units"],
 ] as const;
 
 const YEARS = [1, 2, 3, 4, 5, 6];
@@ -125,6 +127,8 @@ export default function Index() {
         <ul className="mt-7 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">{[{ slug: "", name: "Medicine", to: `/year/${year}` }, { slug: "", name: "Dentistry", to: "/dental" }, ...HEALTH_COURSES.map((c) => ({ slug: c.slug, name: c.name, to: `/course/${c.slug}` }))].map((c) => <li key={c.to}><Link to={c.to} className="group flex h-full min-h-20 items-center justify-between gap-3 rounded-2xl bg-muted px-5 py-4 text-[1.0625rem] font-bold leading-snug transition-colors hover:bg-primary hover:text-primary-foreground sm:text-lg">{c.name}<ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1 group-hover:text-current max-sm:hidden" aria-hidden /></Link></li>)}</ul>
       </section>
 
+      <DeferredHomeSection minHeight={420}><HomeNews /></DeferredHomeSection>
+
       <section className={cn(WRAP, "pt-14 sm:pt-24")} aria-labelledby="home-units">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
           <h2 id="home-units" className={H2}>Pick up your unit</h2>
@@ -158,8 +162,6 @@ export default function Index() {
         </div>
       </section>
 
-      <DeferredHomeSection minHeight={420}><HomeNews /></DeferredHomeSection>
-
       <section className={cn(WRAP, "pt-16 sm:pt-28")} aria-labelledby="exam-season">
         <div className="overflow-hidden rounded-[2rem] bg-[hsl(var(--ink))] text-white lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
           <div className="p-7 sm:p-14">
@@ -184,8 +186,12 @@ export default function Index() {
 
       <DeferredHomeSection minHeight={420}><HomeLatest year={year} /></DeferredHomeSection>
 
+      <DeferredHomeSection minHeight={600}><HomeHealth /></DeferredHomeSection>
+
+      <DeferredHomeSection minHeight={300}><HomeStories /></DeferredHomeSection>
+
       <section className="mt-20 hx-soft sm:mt-32" aria-label="Our other sites"><div className={cn(WRAP, "grid gap-12 py-16 sm:py-24 md:grid-cols-2 md:gap-20")}>
-        {([["/health", "Not a health student?", "Check a symptom, a medicine or a test result, and read health news in plain words.", "OmpathStudy Health"], ["/courses", "Studying something else?", "Past papers with answers for IT, business, hospitality, social sciences, science and engineering.", "Other courses"]] as const).map(([to, h, text, go]) => <div key={to}><h2 className={H2}>{h}</h2><p className="mt-4 max-w-md text-lg leading-relaxed text-foreground/70">{text}</p><Link to={to} className="mt-7 inline-flex h-14 items-center gap-2.5 rounded-full bg-primary px-8 text-lg font-bold text-primary-foreground hover:bg-primary/90">{go}<ArrowRight className="h-5 w-5" aria-hidden /></Link></div>)}
+        {([["/health", "Not a health student?", "Check a symptom, a medicine or a test result, and read health news.", "OmpathStudy Health"], ["/courses", "Studying something else?", "Past papers with answers for IT, business, hospitality, social sciences, science and engineering.", "Other courses"]] as const).map(([to, h, text, go]) => <div key={to}><h2 className={H2}>{h}</h2><p className="mt-4 max-w-md text-lg leading-relaxed text-foreground/70">{text}</p><Link to={to} className="mt-7 inline-flex h-14 items-center gap-2.5 rounded-full bg-primary px-8 text-lg font-bold text-primary-foreground hover:bg-primary/90">{go}<ArrowRight className="h-5 w-5" aria-hidden /></Link></div>)}
       </div></section>
     </div>
   );

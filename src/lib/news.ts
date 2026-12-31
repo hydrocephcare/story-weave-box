@@ -93,7 +93,23 @@ export function useFeed(section = "", place = "") {
   return { list: mine ? state.list : null, end: !next && !failed, failed, more };
 }
 
-export async function loadReport(slug: string): Promise<News | null> {
+/** One report, asked for once in a visit. A link that is pointed at or touched loads its report before the click, so the next page opens at once. */
+const reports = new Map<string, Promise<News | null>>();
+export function loadReport(slug: string): Promise<News | null> {
+  const have = reports.get(slug); if (have) return have;
+  const got = fetchReport(slug); reports.set(slug, got);
+  void got.then((r) => { if (!r) reports.delete(slug); }, () => reports.delete(slug));
+  if (reports.size > 40) reports.delete(reports.keys().next().value as string);
+  return got;
+}
+/** What the lists on this visit already know about a report: its title, summary and picture, to show while the text comes. */
+export const knownReport = (slug: string): News | undefined => { for (const k of kept.values()) { const n = k.list?.find((x) => x.slug === slug); if (n) return n; } return undefined; };
+if (typeof document !== "undefined") for (const event of ["pointerover", "touchstart", "focusin"]) document.addEventListener(event, (e) => {
+  const link = (e.target as Element | null)?.closest?.("a[href]"), slug = link && /^\/(?:news|questions|maswali)\/([a-z0-9-]+)$/.exec(link.getAttribute("href") ?? "")?.[1];
+  if (slug) void loadReport(slug).catch(() => undefined);
+}, { passive: true, capture: true });
+
+async function fetchReport(slug: string): Promise<News | null> {
   const { data } = await supabase.from("stories").select(`${LIST},content,meta_title`).eq("slug", slug).eq("published", true).is("deleted_at", null).maybeSingle().then((r) => r, () => ({ data: null }));
   return read(data ? [data as unknown as NewsRow] : (await preview()).filter((r) => r.slug === slug))[0] ?? null;
 }
@@ -106,8 +122,20 @@ export async function loadTwin(slug: string, of = ""): Promise<string> {
   return found ? `/${of ? "questions" : "maswali"}/${found}` : "";
 }
 
-export function useNews(limit?: number, category = NEWS_CATEGORY) {
-  const [news, setNews] = useState<News[] | null>(null);
-  useEffect(() => { let on = true; void loadNews(limit, category).then((n) => { if (on) setNews(n); }); return () => { on = false; }; }, [limit, category]);
+type Kept = { at: number; limit: number; list: News[] | null; asked: Promise<News[]> };
+/** The lists of this visit, one for each kind. A page that needs fewer items than are here waits for nothing. */
+const kept = new Map<string, Kept>();
+const FRESH = 5 * 60_000;
+function newsOnce(limit: number, category: string): Kept {
+  const have = kept.get(category);
+  if (have && have.limit >= limit && Date.now() - have.at < FRESH) return have;
+  const next: Kept = { at: Date.now(), limit, list: null, asked: loadNews(limit, category) };
+  void next.asked.then((l) => { next.list = l; if (!l.length) kept.delete(category); }, () => kept.delete(category));
+  kept.set(category, next);
+  return next;
+}
+export function useNews(limit = 200, category = NEWS_CATEGORY) {
+  const [news, setNews] = useState<News[] | null>(() => kept.get(category)?.list?.slice(0, limit) ?? null);
+  useEffect(() => { let on = true; void newsOnce(limit, category).asked.then((n) => { if (on) setNews(n.slice(0, limit)); }, () => { if (on) setNews((n) => n ?? []); }); return () => { on = false; }; }, [limit, category]);
   return news;
 }

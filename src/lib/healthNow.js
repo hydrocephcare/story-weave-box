@@ -23,3 +23,13 @@ let asked = null;
 /** The WHO list, asked for once in a visit. */
 export const outbreaksNow = () => (asked ??= readOutbreaks(9000).catch(() => { asked = null; return []; }));
 export const currentFor = async (names, news) => pickNow(names, news, await outbreaksNow());
+
+// Words that are too general to follow in the news, but that are the name of an illness when they stand in a title
+const NAMED = new Set(["stroke", "constipation", "food poisoning"]);
+/** Our own articles and answers that name one of these subjects in the title, newest first. Every new article joins the right pages by itself; no AI is asked. */
+export function articlesOn(names, list, skip = "") {
+  const words = [...new Set(names.flatMap((n) => [...namesOf(n), ...[...NAMED].filter((w) => wordIn(String(n), w))]))];
+  if (!words.length) return [];
+  // "ulcer" also finds "ulcers", and "wound infection" does not find "infection"
+  return list.filter((x) => { const t = x.title.replace(/heat ?stroke/gi, ""); return x.slug !== skip && words.some((w) => wordIn(t, w) || (w.length > 4 && wordIn(t, `${w}s`))); });
+}

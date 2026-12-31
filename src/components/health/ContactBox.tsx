@@ -26,3 +26,8 @@ export default function ContactBox({ about, className, wide = false }: { about?:
     </aside>
   );
 }
+
+/** The same offer in the middle of an article, in one quiet row between two sections. */
+export function ContactLine({ about, className }: { about: string; className?: string }) {
+  return <aside aria-label="Questions about this page" className={cn("my-10 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 border-y hx-line py-5 print:hidden", className)}><p className="max-w-sm text-base leading-snug"><strong className="block text-[1.0625rem]">Something not clear?</strong>Ask our student consultant about {about}.</p><ContactButtons about={about} /></aside>;
+}

@@ -18,7 +18,6 @@ const GROUPS: AdminNavGroup[] = [
     tab("route:/admin/drafts", "AI notes to approve", Sparkles),
     tab("route:/admin/paper-fixes", "Written papers (AI)", FileText),
     tab("route:/admin/comments", "Comments", Bell),
-    tab("route:/admin/thin-topics", "Deep exam notes", Layers),
     tab("route:/admin/content-checks", "Content checks", Check),
     tab("route:/admin/monetise", "Monetise", Wallet),
     tab("route:/admin/study-system", "Study system", BookOpen),
