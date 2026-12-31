@@ -329,7 +329,7 @@ ${lm ? `    <lastmod>${lm}</lastmod>
 
     // Public contest briefings (only in the all/contests sitemap, never duplicated into every section)
     for (const contest of (contests || []) as any[]) {
-      if (!includeContests || !contest.slug) continue;
+      if (!includeContests || !contest.slug || /sample|demo/i.test(contest.slug)) continue;
       const path = `/contests/${contest.slug}/briefing`;
       if (emittedPaths.has(path) || EXCLUDED_PATHS.has(path)) continue;
       emittedPaths.add(path);

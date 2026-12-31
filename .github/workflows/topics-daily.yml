@@ -8,15 +8,6 @@ on:
     - cron: "0 20 * * *"
     # the last hour before the free daily allowances start again: what the day left over is used here
     - cron: "50 22 * * *"
-  # Use workflow_dispatch after a controlled Cloudflare release; scheduled runs keep publishing daily.
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/topics-daily.yml'
-      - 'scripts/topics/**'
-      - 'scripts/workflows/**'
-      - 'api/_lib/topicMaintenance.js'
-      - 'api/neon-functions.js'
   workflow_dispatch:
     inputs:
       count:
