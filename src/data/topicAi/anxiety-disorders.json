@@ -1,191 +1,470 @@
 {
  "medical": true,
+ "clinicalScope": "Generalized Anxiety Disorder (GAD) in adults",
+ "title": "Generalized Anxiety Disorder (GAD)",
  "subject": "Psychiatry",
- "summary": "Anxiety disorders are common, often presenting with excessive worry, panic attacks, or phobic avoidance. Diagnosis relies on DSM‑5 criteria, ruling out medical causes, and assessing severity. Management combines CBT, pharmacotherapy, and addressing comorbidities.",
+ "summary": "GAD is a chronic condition marked by persistent, excessive worry that is hard to control and causes significant distress. It is the most common anxiety disorder and is diagnosed when worry lasts for six months or more and causes impairment.",
  "aka": [
-  "Panic Disorder",
-  "Social Anxiety",
-  "Specific Phobia"
+  "Generalised Anxiety Disorder",
+  "Chronic Anxiety"
+ ],
+ "glance": [
+  {
+   "a": "Core feature",
+   "b": "Excessive, uncontrollable worry lasting 6+ months"
+  },
+  {
+   "a": "Key sign",
+   "b": "Restlessness, fatigue, irritability, muscle tension"
+  },
+  {
+   "a": "Diagnosis",
+   "b": "DSM-5 criteria: worry + 3 somatic symptoms"
+  },
+  {
+   "a": "First-line",
+   "b": "Selective serotonin reuptake inhibitors (SSRIs)"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Anxiety disorders are mental illnesses marked by excessive fear or anxiety that interferes with daily life. DSM‑5 requires symptoms for at least 6 months, not better explained by another condition, and causing distress or impairment.",
+   "h": "Definition and classification",
+   "p": "Generalized Anxiety Disorder (GAD) is a chronic psychiatric condition characterized by persistent, excessive, and difficult-to-control worry about multiple events or activities. It is one of the most common anxiety disorders and is diagnosed when these symptoms cause significant distress or impairment.",
    "b": [
-    "Generalized Anxiety Disorder: excessive worry >6 months",
-    "Panic Disorder: recurrent unexpected panic attacks",
-    "Social Anxiety Disorder: marked fear of social situations",
-    "Specific Phobia: intense fear of a specific object or situation"
+    "Worry is excessive, persistent, and difficult to control.",
+    "Worry is about multiple events or activities, not just one.",
+    "It must be present for at least six months.",
+    "It causes significant distress or impairment in functioning.",
+    "It is not better explained by another mental disorder.",
+    "It is not caused by a substance or medical condition."
+   ],
+   "t": [
+    {
+     "a": "DSM-5 criteria",
+     "b": "Worry + 3+ somatic symptoms for 6+ months"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Anxiety disorders are the most common group of psychiatric conditions globally, with GAD being the most prevalent. The condition affects people of all ages, genders, and socioeconomic backgrounds. In East Africa, the exact prevalence is not well-documented, but anxiety disorders are a leading cause of psychiatric morbidity.",
+   "b": [
+    "GAD is the most common anxiety disorder.",
+    "It affects people of all ages, genders, and backgrounds.",
+    "Anxiety disorders are the most common group of psychiatric conditions.",
+    "In East Africa, exact prevalence is not well-documented.",
+    "It is a leading cause of psychiatric morbidity in the region.",
+    "Women are more frequently affected than men."
+   ],
+   "t": [
+    {
+     "a": "Prevalence",
+     "b": "Lifetime prevalence is approximately 5-6%"
+    }
+   ]
+  },
+  {
+   "h": "Biological, psychological and social causes",
+   "p": "The etiology of GAD is multifactorial, involving a complex interplay of genetic predisposition, neurobiological abnormalities, psychological vulnerabilities, and social stressors. Dysregulation of the brain's fear circuitry and neurotransmitter systems, particularly serotonin and GABA, plays a central role.",
+   "b": [
+    "Genetic predisposition increases the risk of developing GAD.",
+    "Neurotransmitter imbalances, especially low serotonin, are implicated.",
+    "Abnormalities in the amygdala and prefrontal cortex are observed.",
+    "Childhood trauma or adverse experiences are significant risk factors.",
+    "Chronic stress and life events can trigger or worsen symptoms.",
+    "Personality traits like neuroticism are associated with higher risk."
+   ],
+   "t": [
+    {
+     "a": "Neurobiology",
+     "b": "Involves dysregulation of serotonin and GABA systems"
+    }
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The hallmark of GAD is excessive, uncontrollable worry about everyday life events. This worry is accompanied by a constellation of somatic symptoms, including restlessness, fatigue, difficulty concentrating, irritability, muscle tension, and sleep disturbance. The symptoms are persistent and cause significant distress.",
+   "b": [
+    "Core symptom is excessive, uncontrollable worry.",
+    "Worry is about multiple events or activities.",
+    "Restlessness or feeling keyed up or on edge.",
+    "Fatigue or feeling easily tired.",
+    "Difficulty concentrating or mind going blank.",
+    "Irritability or being easily annoyed.",
+    "Muscle tension or aches and pains.",
+    "Sleep disturbance, such as difficulty falling or staying asleep."
+   ],
+   "t": [
+    {
+     "a": "Somatic symptoms",
+     "b": "Restlessness, fatigue, irritability, muscle tension, sleep problems"
+    }
+   ]
+  },
+  {
+   "h": "Mental state examination and risk assessment",
+   "p": "Anxiety disorders involve excessive, persistent worry or fear that is difficult to control and interferes with daily life. The mental state examination assesses the patient's current mood, affect, thought content, and insight, while risk assessment identifies suicidal ideation, self-harm, or inability to care for oneself.",
+   "b": [
+    "Excessive worry present most days for at least six months",
+    "Difficulty controlling the worry or anxiety",
+    "Associated symptoms: restlessness, fatigue, concentration problems, irritability, muscle tension, or sleep disturbance",
+    "Physical examination should rule out hyperthyroidism or cardiac causes",
+    "Assess for safety: suicidal ideation, self-harm risk, or severe functional impairment",
+    "Evaluate impact on work, study, relationships, and self-care ability"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations aim to exclude medical causes of anxiety (e.g., thyrotoxicosis, pheochromocytoma, substance use) rather than diagnose the primary anxiety disorder. Interpretation relies on excluding abnormal findings that better explain the symptoms.",
+   "b": [
+    "Thyroid function tests: rule out hyperthyroidism as cause of anxiety",
+    "Full blood count: check for anemia or infection mimicking anxiety",
+    "Electrolytes: low potassium or calcium can cause palpitations and tremor",
+    "Liver function tests: assess organ health before starting pharmacotherapy",
+    "Urine toxicology: screen for cocaine, amphetamines, or cannabis use",
+    "ECG: rule out arrhythmia or ischaemia in patients with palpitations"
    ],
    "t": [
     {
      "a": "Thyroid function tests",
-     "b": "Rule out hyperthyroidism as a medical cause of anxiety; high T4/T3 or low TSH suggests thyroid disease."
+     "b": "Rule out hyperthyroidism; TSH low or normal, T4 high suggests thyrotoxicosis mimicking anxiety"
     },
     {
-     "a": "Cortisol level",
-     "b": "Exclude Cushing’s syndrome or adrenal insufficiency; abnormal cortisol indicates endocrine disorder."
+     "a": "Urine toxicology",
+     "b": "Screen for substance-induced anxiety; positive suggests drug cause"
     },
     {
-     "a": "Screening for substance use",
-     "b": "Identify alcohol or drug withdrawal that can mimic anxiety."
+     "a": "ECG",
+     "b": "Rule out cardiac arrhythmia or ischaemia; normal reduces cardiac cause"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "The differential includes medical conditions causing sympathetic overactivity, other psychiatric disorders, and substance-induced anxiety. Exclusion of these is essential before confirming an anxiety disorder diagnosis.",
+   "b": [
+    "Generalised anxiety disorder vs. adjustment disorder with anxious mood",
+    "Panic disorder vs. cardiac arrhythmia or respiratory disease",
+    "Specific phobia vs. normal fear response that is disproportionate",
+    "Post-traumatic stress disorder vs. anxiety following trauma exposure",
+    "Obsessive-compulsive disorder vs. generalised worry with rituals",
+    "Substance-induced anxiety vs. primary anxiety disorder"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is gauged by the Generalized Anxiety Disorder 7‑item scale or Panic Disorder Severity Scale. Staging informs treatment intensity: mild (self‑management), moderate (CBT + medication), severe (intensive CBT, SSRIs, or SNRIs).",
+   "p": "Severity is determined by the degree of functional impairment, frequency of symptoms, and presence of safety risks. Staging guides treatment intensity and prognosis, with mild cases often responding to low-intensity interventions and severe cases requiring specialist care.",
    "b": [
-    "Mild: <10 on GAD‑7",
-    "Moderate: 10‑14",
-    "Severe: >14"
+    "Mild: Worry is manageable, minimal functional impairment, no safety risk",
+    "Moderate: Significant worry, noticeable interference with work or relationships",
+    "Severe: Debilitating anxiety, marked functional impairment, possible safety concerns",
+    "Assess using validated tools: GAD-7 score guides severity categorisation",
+    "Duration matters: persistent >6 months suggests generalised anxiety disorder",
+    "Staging: watchful waiting for mild; CBT or medication for moderate-severe"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Primary causes are genetic predisposition, early life stress, and neurochemical imbalance. Secondary causes include medical conditions common in low‑resource settings such as hypothyroidism, HIV, TB, malaria, and chronic pain.",
+   "h": "Management, step by step",
+   "p": "Anxiety disorders are treated with talking therapy first, then medicines if symptoms are severe or therapy fails. Rule out medical causes before starting treatment.",
    "b": [
-    "Genetic vulnerability",
-    "Early trauma or neglect",
-    "Hypothyroidism",
-    "HIV infection",
-    "Chronic infections (TB, malaria)",
-    "Sickle cell pain crises",
-    "Rheumatic heart disease"
+    "Confirm DSM-5 criteria: excessive anxiety most days for more than six months with impaired function.",
+    "Screen for thyroid disease, caffeine, stimulants, alcohol withdrawal and other medical causes.",
+    "Start cognitive behavioural therapy as first-line treatment for most anxiety disorders.",
+    "Use selective serotonin reuptake inhibitor if symptoms are severe or psychotherapy is unavailable or ineffective.",
+    "Review response after four to six weeks; adjust dose, switch class or refer to psychiatry if no improvement.",
+    "Treat coexisting depression, substance use or trauma-related disorders at the same time."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Selective serotonin reuptake inhibitors are first-line medicines for anxiety disorders. Tricyclic antidepressants are an alternative when SSRIs are unsuitable.",
+   "b": [
+    "SSRI: blocks serotonin reuptake, increasing synaptic serotonin; oral absorption variable, liver metabolism, renal elimination.",
+    "SSRI adverse effects: nausea, insomnia, sexual dysfunction, agitation and increased bleeding risk.",
+    "SSRI contraindicated with monoamine oxidase inhibitors; avoid combining with other serotonergic drugs.",
+    "Monitor SSRI for suicidal thoughts in young adults, serotonin syndrome and hyponatraemia.",
+    "TCA: blocks serotonin and noradrenaline reuptake; oral absorption, liver metabolism, renal elimination.",
+    "TCA adverse effects: dry mouth, constipation, urinary retention, sedation, orthostatic hypotension and cardiac toxicity.",
+    "TCA contraindicated after recent heart attack, in heart block and with monoamine oxidase inhibitors.",
+    "Monitor TCA with ECG in older people and watch for overdose toxicity."
    ],
    "t": [
     {
-     "a": "Hemoglobin",
-     "b": "Anemia can worsen anxiety; low Hb suggests chronic disease."
-    },
-    {
-     "a": "CRP/ESR",
-     "b": "Elevated inflammatory markers may indicate infection or rheumatic disease."
+     "a": "SSRI versus TCA",
+     "b": "SSRIs are safer in overdose and better tolerated; TCAs have more anticholinergic and cardiac effects."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report excessive worry, restlessness, muscle tension, sleep disturbance, and avoidance. Panic attacks manifest as chest pain, palpitations, dizziness, and fear of dying. Social anxiety involves fear of judgment and avoidance of social settings.",
+   "h": "Complications and red flags",
+   "p": "Untreated anxiety can cause depression, substance misuse and poor quality of life. Some presentations need urgent care.",
    "b": [
-    "Worry about future events",
-    "Panic attacks with autonomic symptoms",
-    "Avoidance of social interactions",
-    "Somatic complaints"
+    "Persistent avoidance leads to social isolation, missed education or work and relationship breakdown.",
+    "Anxiety often coexists with major depression and increases risk of alcohol or drug misuse.",
+    "Chronic anxiety may worsen hypertension, asthma, irritable bowel syndrome and chronic pain.",
+    "Red flag: suicidal intent, plan or previous attempt requires same-day urgent psychiatric assessment.",
+    "Red flag: sudden severe chest pain, breathlessness or fainting needs urgent medical assessment to exclude organic causes.",
+    "Red flag: new confusion, fever or rapid heartbeat may indicate medical illness rather than anxiety."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations focus on excluding medical mimics and assessing comorbidity. In low‑resource settings, basic labs and clinical history are key.",
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Low Hb or elevated WBC suggests underlying disease."
-    },
-    {
-     "a": "Basic metabolic panel",
-     "b": "Abnormal electrolytes can cause anxiety symptoms."
-    },
-    {
-     "a": "Urine pregnancy test",
-     "b": "Positive test requires obstetric referral."
-    },
-    {
-     "a": "Screening for depression",
-     "b": "Positive screen indicates need for combined therapy."
-    }
+   "h": "Special groups",
+   "p": "Treatment choices change in pregnancy, breastfeeding, children, older people and organ disease. HIV and substance use also affect care.",
+   "b": [
+    "Pregnancy: discuss risks and benefits of medicines; untreated severe anxiety can harm mother and baby.",
+    "Breastfeeding: choose medicines with the lowest infant exposure and monitor the baby for sedation or poor feeding.",
+    "Children and adolescents: use psychotherapy first; medicines only under specialist supervision.",
+    "Older people: start lower doses, watch for falls, confusion, hyponatraemia and drug interactions.",
+    "Kidney disease: adjust renally cleared medicines and monitor for accumulation and adverse effects.",
+    "Liver disease: avoid or reduce hepatotoxic medicines and monitor liver enzymes and encephalopathy.",
+    "HIV: check for interactions with antiretrovirals and treat opportunistic illness or substance use first."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent red flags include chest pain, shortness of breath, sudden loss of consciousness, or suicidal ideation. Complications of untreated anxiety include depression, substance misuse, and cardiovascular strain.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Anxiety disorders are chronic conditions requiring long-term management. Early identification and treatment reduce disability and improve quality of life. Most patients benefit from a combination of therapy and medication, with many achieving full recovery or significant symptom control.",
    "b": [
-    "Chest pain with exertion",
-    "Unexplained dyspnea",
-    "Suicidal thoughts",
-    "Chronic insomnia leading to hypertension"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat underlying causes first. Then provide CBT, psychoeducation, and pharmacotherapy. SSRIs or SNRIs are first‑line; benzodiazepines are reserved for acute relief.",
-   "b": [
-    "CBT: exposure, cognitive restructuring"
-   ],
-   "t": [
-    {
-     "a": "SSRIs (e.g., sertraline, fluoxetine)",
-     "b": "Improves neurotransmitter balance."
-    },
-    {
-     "a": "SNRIs (e.g., venlafaxine)",
-     "b": "Increases norepinephrine and serotonin."
-    },
-    {
-     "a": "Benzodiazepines (short‑term)",
-     "b": "Acts on GABA receptors."
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular review every 4–6 weeks to assess symptom change and side effects. Prevention focuses on stress management, sleep hygiene, and early detection of comorbid conditions.",
-   "b": [
-    "Schedule follow‑up visits"
-   ],
-   "t": [
-    {
-     "a": "GAD‑7 score",
-     "b": "Decrease indicates improvement."
-    },
-    {
-     "a": "Medication adherence check",
-     "b": "Non‑adherence leads to relapse."
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Anxiety disorders can mimic depression, substance withdrawal, thyroid disease, and cardiac arrhythmias. Distinguishing features include the presence of excessive worry and the temporal pattern of symptoms.",
-   "b": [
-    "Cardiac arrhythmia: palpitations with ECG changes"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal thyroid tests can occur in subclinical disease; low cortisol may be due to stress rather than adrenal failure. In low‑resource settings, limited lab availability can delay diagnosis.",
-   "b": [
-    "Stress can lower cortisol temporarily"
+    "Psychoeducation about triggers and early warning signs for patients and families",
+    "Secondary prevention: brief screening using validated tools (e.g. GAD-7) in primary care and antenatal clinics",
+    "Tertiary prevention: relapse prevention plans and ongoing psychosocial support after acute treatment",
+    "Vaccination not indicated; focus on reducing stress and promoting healthy coping strategies",
+    "Regular follow-up every 3-6 months after symptom remission to monitor for recurrence",
+    "Prognosis: full recovery possible; many experience intermittent symptoms requiring periodic booster therapy"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Chest pain with exertion",
-  "Sudden loss of consciousness",
-  "Severe suicidal ideation"
+  "Thoughts of self-harm or suicide",
+  "Inability to eat, drink, or care for self",
+  "Sudden severe chest pain or breathing difficulty",
+  "Confusion or disorientation with agitation"
  ],
  "faq": [
   {
-   "q": "Can anxiety be caused by a medical condition?",
-   "a": "Yes, thyroid disorders, electrolyte imbalances, infections, and chronic diseases can trigger anxiety."
+   "q": "How is Generalized Anxiety Disorder diagnosed?",
+   "a": "Excessive worry most days for >6 months, difficult to control, plus three+ symptoms like restlessness or fatigue."
   },
   {
-   "q": "What is the first‑line drug for panic disorder?",
-   "a": "SSRIs or SNRIs are first‑line; benzodiazepines are used short‑term for acute relief."
+   "q": "What distinguishes a panic attack from other conditions?",
+   "a": "Sudden surge of intense fear peaking within minutes, with physical symptoms like palpitations, trembling, or shortness of breath."
   },
   {
-   "q": "How do I differentiate panic attacks from heart attack?",
-   "a": "Panic attacks lack exertional precipitant, have rapid onset, and are relieved by breathing techniques; cardiac tests rule out myocardial ischemia."
+   "q": "When should anxiety be re-assessed as a medical condition?",
+   "a": "If onset is sudden, if there are physical signs like weight loss or tremor, or if it does not respond to standard talking therapies."
   }
  ],
  "exam": [
-  "Explain the DSM‑5 criteria for generalized anxiety disorder and how you would rule out medical causes.",
-  "Describe the pharmacologic rationale for choosing an SSRI over a benzodiazepine in a patient with panic disorder.",
-  "Outline a low‑resource management plan for a child presenting with social anxiety disorder."
+  "How do you differentiate Generalized Anxiety Disorder from panic disorder? — Generalized Anxiety Disorder features persistent excessive worry >6 months with difficulty controlling the worry, while panic disorder features recurrent unexpected panic attacks with persistent concern about future attacks.",
+  "Which red flags would prompt urgent medical review in a patient presenting with anxiety? — Thoughts of self-harm, inability to self-care, medical causes like thyrotoxicosis, or substance-induced symptoms.",
+  "Why are benzodiazepines generally avoided as first-line treatment for anxiety disorders? — Risk of dependence, tolerance, and sedation; guidelines recommend CBT or SSRIs as first-line.",
+  "What features suggest an anxiety disorder rather than a normal stress response? — Symptoms are excessive, persistent (>6 months), difficult to control, and interfere with daily functioning or relationships.",
+  "How would you assess severity and functional impairment in a patient with suspected anxiety disorder? — Using clinical interview to evaluate impact on education, work, relationships, and self-care; validated screening tools may support assessment.",
+  "Which medical conditions must be ruled out when investigating new-onset anxiety? — Hyperthyroidism, pheochromocytoma, cardiac arrhythmias, and substance use or withdrawal.",
+  "What is the role of psychoeducation in managing anxiety disorders? — Explaining the nature of anxiety, normalizing symptoms, and encouraging engagement with treatment and self-management strategies.",
+  "How does cognitive behavioural therapy work for anxiety, and when is it indicated? — CBT helps identify and challenge unhelpful thoughts and behaviours; indicated for most anxiety disorders as first-line psychological intervention.",
+  "What safety behaviours maintain anxiety, and how do you help a patient reduce them? — Safety behaviours (e.g., avoidance, reassurance-seeking) prevent habituation; gradual exposure with support helps reduce them.",
+  "How do you manage a patient with anxiety and comorbid depression? — Treat both conditions concurrently, prioritize based on severity, and use therapies effective for both like CBT or appropriate antidepressants."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 22-year-old refugee presents with 6 months of excessive worry, restlessness, and difficulty concentrating. Physical exam reveals tremor and sweating. Which investigation is most appropriate to rule out a medical mimic?",
+   "o": [
+    "Thyroid function tests",
+    "Non-contrast CT head",
+    "Serum cortisol",
+    "ECG",
+    "Hepatitis serology"
+   ],
+   "a": 0,
+   "e": "Thyroid dysfunction commonly presents with anxiety symptoms; TFTs are the essential screening test. Other options are not first-line for this presentation."
+  },
+  {
+   "q": "A 19-year-old student reports sudden unexpected panic attacks with palpitations and fear of dying. She avoids lectures. What is the most likely diagnosis?",
+   "o": [
+    "Generalized anxiety disorder",
+    "Panic disorder",
+    "Social anxiety disorder",
+    "Adjustment disorder",
+    "Bipolar disorder"
+   ],
+   "a": 1,
+   "e": "Panic disorder is defined by recurrent unexpected panic attacks followed by persistent concern or behavioral change. Social anxiety fear is performance/social situations only."
+  },
+  {
+   "q": "A 25-year-old man with known panic disorder presents to the emergency department with acute shortness of breath and chest pain. ECG is normal. What is the most appropriate initial management?",
+   "o": [
+    "Oxygen therapy",
+    "Sublingual lorazepam",
+    "Aspirin and nitroglycerin",
+    "Chest X-ray",
+    "Admission for monitoring"
+   ],
+   "a": 1,
+   "e": "Sublingual benzodiazepine is first-line for acute panic symptoms with minimal cardiopulmonary risk. Aspirin/NTG is for suspected acute coronary syndrome."
+  },
+  {
+   "q": "A 30-year-old woman fears public speaking and avoids all social gatherings. She reports intense fear of scrutiny. Which scale is most useful for screening severity?",
+   "o": [
+    "GAD-7",
+    "PHQ-9",
+    "Hamilton Anxiety Rating Scale",
+    "Beck Depression Inventory",
+    "Mini-Mental State Examination"
+   ],
+   "a": 2,
+   "e": "Hamilton Anxiety Rating Scale is a clinician-administered tool to quantify anxiety severity. GAD-7 screens for generalized anxiety; PHQ-9 screens depression."
+  },
+  {
+   "q": "A 16-year-old girl with 3 months of excessive worry about school performance, muscle tension, and sleep disturbance. Symptoms are present most days. What is the minimum duration required for generalized anxiety disorder diagnosis?",
+   "o": [
+    "1 month",
+    "3 months",
+    "6 months",
+    "12 months",
+    "2 years"
+   ],
+   "a": 2,
+   "e": "Generalized anxiety disorder criteria require excessive worry occurring more days than not for at least 6 months. Shorter durations suggest other or adjustment disorders."
+  },
+  {
+   "q": "A 40-year-old man with long-standing anxiety reports sudden episodes of palpitations, sweating, and a sense of impending doom lasting minutes. He worries about having another attack. Which feature confirms panic disorder?",
+   "o": [
+    "Expected triggers",
+    "Unexpected occurrence",
+    "Generalized worry only",
+    "Obsessive thoughts",
+    "Mood elevation"
+   ],
+   "a": 1,
+   "e": "Panic disorder requires recurrent unexpected panic attacks (not cued by specific situations). Expected triggers suggest specific phobia or social anxiety."
+  },
+  {
+   "q": "A 28-year-old woman presents with 6 months of excessive worry, restlessness, and difficulty concentrating. She reports trouble sleeping and muscle tension. Which investigation is most appropriate to rule out a medical cause before diagnosing Generalized Anxiety Disorder?",
+   "o": [
+    "Thyroid function tests",
+    "Non-contrast CT brain",
+    "Serum cortisol",
+    "ECG",
+    "Urine toxicology screen"
+   ],
+   "a": 0,
+   "e": "Thyroid dysfunction is a common medical mimic of anxiety disorders; TFTs are first-line to rule out hyper- or hypothyroidism. Brain imaging is not routine for isolated anxiety without focal signs. Cortisol testing is for Cushing's or Addison's, not first-line. ECG and toxicology screen are not standard initial investigations for GAD."
+  },
+  {
+   "q": "A 35-year-old man experiences sudden unexpected panic attacks with palpitations, sweating, and fear of dying. He has not been in situations that trigger the attacks. Which first-line pharmacotherapy is recommended for Panic Disorder according to current guidelines?",
+   "o": [
+    "Sertraline",
+    "Lorazepam PRN",
+    "Propranolol",
+    "Olanzapine",
+    "Amitriptyline"
+   ],
+   "a": 0,
+   "e": "SSRIs like sertraline are first-line for Panic Disorder due to efficacy and safety. Lorazepam is a benzodiazepine used short-term or as adjunct, not first-line due to dependence risk. Propranolol may help somatic symptoms but does not treat core panic. Antipsychotics and TCAs are not first-line choices."
+  },
+  {
+   "q": "A 16-year-old student avoids school and social events due to intense fear of being judged or embarrassed. Which diagnosis best fits this clinical picture?",
+   "o": [
+    "Generalized Anxiety Disorder",
+    "Social Anxiety Disorder",
+    "Specific Phobia",
+    "Post-Traumatic Stress Disorder",
+    "Obsessive-Compulsive Disorder"
+   ],
+   "a": 1,
+   "e": "The fear is specifically about scrutiny and embarrassment in social situations, which defines Social Anxiety Disorder. GAD involves pervasive worry not restricted to social performance. Specific phobia is focused on an object or situation. PTSD requires trauma exposure. OCD involves obsessions and compulsions."
+  },
+  {
+   "q": "A patient with long-standing untreated Generalized Anxiety Disorder is at increased risk of which complication?",
+   "o": [
+    "Type 2 diabetes mellitus",
+    "Ischemic heart disease",
+    "Chronic kidney disease",
+    "Osteoporosis",
+    "Liver cirrhosis"
+   ],
+   "a": 1,
+   "e": "Chronic anxiety and stress are associated with increased cardiovascular risk, including ischemic heart disease. The link with diabetes, kidney disease, or liver cirrhosis is not a recognized primary complication of anxiety disorders alone."
+  },
+  {
+   "q": "A 40-year-old woman with Generalized Anxiety Disorder is pregnant. Which intervention is safest for managing her anxiety during pregnancy?",
+   "o": [
+    "Clonazepam",
+    "Fluoxetine",
+    "Sertraline",
+    "Venlafaxine",
+    "Buspirone"
+   ],
+   "a": 2,
+   "e": "Sertraline, an SSRI, is considered safe in pregnancy and is a first-line option for anxiety in pregnant women. Clonazepam is a benzodiazepine associated with fetal risks. Venlafaxine (SNRI) requires careful risk-benefit assessment. Buspirone may be used but has slower onset and less evidence in pregnancy."
+  },
+  {
+   "q": "In a low-resource hospital setting, a patient presents with anxiety symptoms. Which action is most appropriate as initial management?",
+   "o": [
+    "Referral to psychiatrist for inpatient admission",
+    "Prescribe high-dose benzodiazepine",
+    "Provide psychoeducation and basic coping strategies",
+    "Order brain MRI",
+    "Start electroconvulsive therapy"
+   ],
+   "a": 2,
+   "e": "In low-resource settings, initial management focuses on psychoeducation, reassurance, and basic coping strategies. Benzodiazepines carry dependence risk and should not be high-dose first-line. Brain MRI is not routinely indicated without focal neurological signs. Inpatient referral and ECT are reserved for severe or refractory cases."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four diagnostic features of Generalized Anxiety Disorder according to DSM-5 criteria.",
+   "marks": 5,
+   "answer": "Excessive worry occurring more days than not for at least six months; difficulty controlling the worry; associated symptoms including restlessness, fatigue, concentration problems, irritability, muscle tension, or sleep disturbance; significant distress or impairment in social, occupational, or other important areas of functioning."
+  },
+  {
+   "q": "Describe the key differences between a panic attack and a panic disorder.",
+   "marks": 5,
+   "answer": "A panic attack is an abrupt surge of intense fear or discomfort that peaks within minutes, occurring either unexpectedly or cued by specific triggers. Panic disorder is characterized by recurrent unexpected panic attacks followed by at least one month of persistent concern about additional attacks, worry about their consequences, or significant behavioral change related to the attacks."
+  },
+  {
+   "q": "Identify three common physical symptoms that may accompany anxiety disorders and help differentiate them from medical mimics.",
+   "marks": 5,
+   "answer": "Palpitations or accelerated heart rate, sweating, and trembling or shaking. These autonomic symptoms, when present without an underlying medical cause, support an anxiety disorder diagnosis after medical exclusion."
+  },
+  {
+   "q": "Outline the first-line psychological and pharmacological management strategies for Generalized Anxiety Disorder.",
+   "marks": 5,
+   "answer": "First-line psychological treatment is Cognitive Behavioral Therapy (CBT), specifically targeting worry and avoidance behaviors. First-line pharmacological options include an SSRI (e.g., escitalopram or sertraline) or a SNRI (e.g., venlafaxine); benzodiazepines are reserved for short-term or treatment-resistant cases due to dependence risk."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Generalized Anxiety Disorder: definition, etiology, clinical features, investigation, management, and complications.",
+   "marks": 20,
+   "answer": "Definition and Diagnosis (4 marks): Generalized Anxiety Disorder is characterized by excessive anxiety and worry occurring more days than not for at least six months, about a number of events or activities. The worry is difficult to control and is associated with at least three of the following six symptoms: restlessness, easy fatigue, difficulty concentrating, irritability, muscle tension, and sleep disturbance. The symptoms cause clinically significant distress or impairment in social, occupational, or other important areas of functioning and are not attributable to the physiological effects of a substance or another medical condition. Etiology (4 marks): The exact etiology is multifactorial, involving a complex interplay of genetic predisposition, neurobiological factors (including dysregulation of neurotransmitters such as serotonin and gamma-aminobutyric acid), and environmental stressors. Personality traits and a history of significant life trauma may increase risk. Clinical Features (4 marks): Primary feature is persistent, excessive worry that is difficult to control. Physical symptoms include autonomic arousal (palpitations, sweating, tremor), muscle tension, and gastrointestinal complaints. Cognitive symptoms involve difficulty concentrating, irritability, and sleep disturbance. Symptoms must be persistent (at least six months) and cause significant functional impairment. Investigation (3 marks): Investigation is primarily clinical; laboratory tests are directed at ruling out medical mimics such as hyperthyroidism, pheochromocytoma, cardiac arrhythmias, and substance-induced anxiety. Thyroid function tests, ECG, and urine toxicology may be performed based on history. No laboratory test diagnoses Generalized Anxiety Disorder. Management (4 marks): First-line psychological intervention is Cognitive Behavioral Therapy, which targets worry patterns and avoidance behaviors. First-line pharmacological treatment consists of an SSRI or SNRI, initiated at low dose and titrated slowly. Benzodiazepines may be used for short-term relief of severe acute symptoms but are not recommended for long-term use due to risks of tolerance and dependence. Pregabalin is a second-line option. Complications (3 marks): If untreated, Generalized Anxiety Disorder is associated with reduced quality of life, impaired occupational and academic functioning, increased risk of substance use disorders, and higher rates of depression and suicide ideation. Chronic anxiety may also contribute to cardiovascular strain and increased healthcare utilization."
+  },
+  {
+   "q": "Panic Disorder: definition, clinical features, differential diagnosis, investigation, and management.",
+   "marks": 20,
+   "answer": "Definition and Diagnosis (4 marks): Panic Disorder is characterized by recurrent unexpected panic attacks. A panic attack is an abrupt surge of intense fear or intense discomfort that reaches a peak within minutes and includes four (or more) of a specified list of thirteen physical and cognitive symptoms. Following the attacks, there is at least one month of persistent concern about additional attacks, worry about their implications, or significant maladaptive change in behavior related to the attacks. The disturbance is not attributable to the physiological effects of a substance or another medical condition. Clinical Features (4 marks): Panic attacks onset abruptly and peak within minutes. Common symptoms include palpitations, pounding heart, or accelerated heart rate; sweating; trembling or shaking; sensations of shortness of breath or smothering; feelings of choking; chest pain or discomfort; nausea or abdominal distress; feeling dizzy, unsteady, lightheaded, or faint; chills or heat paresthesias; derealization or depersonalization; fear of losing control or going crazy; and fear of dying. The experience is often described as a 'heart attack' or 'losing one's mind.' Differential Diagnosis (4 marks): Key differentials include Cardiac arrhythmias (e.g., atrial fibrillation, ventricular tachycardia), which may present with palpitations and anxiety-like symptoms; Hyperthyroidism, which can cause tremor, palpitations, and anxiety; Pheochromocytoma, causing paroxysmal hypertension and tachycardia; Substance-induced anxiety (e.g., caffeine, cocaine, alcohol withdrawal); and Medical conditions such as pulmonary embolism or mitral valve prolapse. Investigation (3 marks): Investigation aims to exclude organic causes. Electrocardiogram (ECG) to assess for arrhythmia; thyroid function tests (TSH, free T4); echocardiogram if structural heart disease is suspected; and urine or blood toxicology screening. Routine laboratory studies may be guided by clinical history. Management (4 marks): First-line psychological treatment is Cognitive Behavioral Therapy, specifically interoceptive exposure and cognitive restructuring to reduce fear of bodily sensations. First-line pharmacological treatment includes SSRIs (e.g., paroxetine, sertraline) or SNRIs (e.g., venlafaxine). Benzodiazepines may be used for rapid symptom control in the short term but carry risks of dependence. CBT has demonstrated long-term efficacy in reducing attack frequency and preventing relapse. Complications (2 marks): Untreated Panic Disorder can lead to agoraphobia, significant impairment in daily functioning, frequent healthcare utilization, and increased risk of developing Major Depressive Disorder. Suicide risk is elevated compared to the general population."
+  }
+ ],
+ "related": [
+  "Generalized Anxiety Disorder",
+  "Panic Disorder",
+  "Phobias",
+  "Social Anxiety Disorder",
+  "Post-Traumatic Stress Disorder",
+  "Obsessive-Compulsive Disorder",
+  "Hypothyroidism",
+  "Depressive Disorders"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,0 +1,475 @@
+{
+ "medical": true,
+ "clinicalScope": "Insulin therapy for type 1 and type 2 diabetes mellitus in adults",
+ "title": "Insulin Therapy in Diabetes",
+ "subject": "Medicine",
+ "summary": "Insulin therapy replaces or supplements the body's own insulin to control blood glucose in diabetes mellitus. It is essential for type 1 diabetes and used in type 2 diabetes when other measures fail. The goal is to mimic normal insulin action and prevent acute and chronic complications.",
+ "aka": [
+  "Insulin treatment",
+  "Diabetes insulin therapy"
+ ],
+ "glance": [
+  {
+   "a": "Indication",
+   "b": "Type 1 diabetes; Type 2 insulin failure"
+  },
+  {
+   "a": "Route",
+   "b": "Subcutaneous injection; insulin pump"
+  },
+  {
+   "a": "Monitoring",
+   "b": "Blood glucose before injection; HbA1c every 3 months"
+  },
+  {
+   "a": "Key risk",
+   "b": "Hypoglycaemia if dose too high or missed food"
+  }
+ ],
+ "sections": [
+  {
+   "h": "Definition and classification",
+   "p": "Insulin therapy provides exogenous insulin to lower blood glucose in diabetes mellitus. It is classified by onset, peak, and duration of action, or by source (human, analogue).",
+   "b": [
+    "Rapid-acting insulin starts working within 15 minutes and peaks at 1 hour",
+    "Short-acting insulin begins in 30 minutes and peaks at 2-3 hours",
+    "Intermediate-acting insulin peaks 2-4 hours after injection",
+    "Long-acting insulin provides steady basal coverage with minimal peak",
+    "Pre-mixed combinations cover both basal and mealtime glucose needs",
+    "Insulin type selection depends on meal patterns and glucose profiles"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Diabetes mellitus affects over 400 million adults worldwide, with rising prevalence in East Africa. Type 1 diabetes usually presents in childhood or adolescence; type 2 diabetes risk increases with age and weight.",
+   "b": [
+    "Type 1 diabetes accounts for 5-10% of all diabetes cases globally",
+    "Type 2 diabetes prevalence in Kenya is estimated at 5-10% of adults",
+    "Urbanisation and diet changes drive the increasing type 2 burden",
+    "Access to insulin remains limited in many low-resource settings",
+    "Type 1 requires insulin from diagnosis; type 2 may need it later"
+   ]
+  },
+  {
+   "h": "Normal hormone and metabolic control",
+   "p": "Normally, the pancreas secretes insulin in response to rising blood glucose after meals. Insulin signals cells to take up glucose and inhibits glucose production by the liver. Glucagon has the opposite effect, raising glucose when levels are low.",
+   "b": [
+    "Beta cells in the islets of Langerhans sense blood glucose rise",
+    "Insulin binds to cell surface receptors triggering glucose uptake",
+    "Liver glycogen is broken down and glucose released between meals",
+    "Glucagon secretion stops when insulin is high, preventing excess glucose production",
+    "Feedback loop keeps blood glucose within a tight normal range",
+    "In diabetes this feedback loop is broken or insufficient"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Type 1 diabetes results from autoimmune destruction of pancreatic beta cells. Type 2 diabetes arises from a combination of insulin resistance and relative insulin deficiency. Risk factors include genetics, obesity, physical inactivity, and age.",
+   "b": [
+    "Type 1 cause is autoimmune; genetic and environmental triggers involved",
+    "Type 2 strongly linked to excess body weight and central obesity",
+    "Family history increases risk for both type 1 and type 2",
+    "Physical inactivity and poor diet are major modifiable risk factors",
+    "Age over 45 years increases type 2 diabetes risk",
+    "Ethnicity influences susceptibility; South Asian and African populations at higher risk"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Insulin is a hormone made by the pancreas that lets cells take up glucose from blood. In diabetes, too little insulin or insulin resistance raises blood glucose and causes symptoms.",
+   "b": [
+    "Pancreatic beta cells fail or insulin action falls, so blood glucose rises above normal.",
+    "Glucose passes into urine when blood glucose exceeds the renal threshold.",
+    "Water follows glucose into urine, causing increased urine output and thirst.",
+    "Cells cannot use glucose well, so the body breaks down fat for energy.",
+    "Fat breakdown produces ketones, which can make blood acidic.",
+    "High glucose damages blood vessels and nerves over time."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Diabetes mainly affects small and medium blood vessels and the nerves they supply. Long-standing high glucose causes thickening of basement membranes and tissue injury.",
+   "b": [
+    "Pancreatic islets show fewer beta cells in type 1 diabetes.",
+    "Kidneys show thickened glomerular basement membranes and nodular sclerosis.",
+    "Retina develops microaneurysms, new vessels, and possible retinal detachment.",
+    "Peripheral nerves show segmental demyelination and axon loss.",
+    "Large arteries develop atherosclerosis in the heart, brain, and legs."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Common symptoms come from high blood glucose and fluid loss. Severe insulin deficiency can cause dehydration and acid build-up in the blood.",
+   "b": [
+    "Passing urine often, especially at night, with increased thirst and fluid intake.",
+    "Weight loss despite eating more, due to calorie loss in urine.",
+    "Blurred vision from lens swelling caused by high glucose.",
+    "Recurrent skin or urinary infections and poor wound healing.",
+    "Numbness, tingling, or burning pain in the feet.",
+    "Deep fast breathing, fruity breath, vomiting, and confusion in ketoacidosis."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about symptom onset, weight change, infections, and previous glucose tests. Examine hydration, weight, blood pressure, feet, and nerves.",
+   "b": [
+    "Duration of thirst, urination, weight loss, and any blurred vision.",
+    "Family history of diabetes and any gestational diabetes in pregnancy.",
+    "Check for dry mouth, low blood pressure, and fast heart rate.",
+    "Inspect feet for ulcers, calluses, and absent pulses.",
+    "Test light touch, vibration, and ankle reflexes in both feet.",
+    "Look for acanthosis nigricans, especially in insulin resistance."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Insulin therapy monitoring requires specific laboratory and bedside assessments to gauge glycaemic control and safety. These tests guide dose adjustments and detect complications early.",
+   "b": [
+    "Fasting plasma glucose: target 4-7 mmol/L before meals; >11 mmol/L indicates poor control",
+    "HbA1c: reflects average glucose over 2-3 months; goal <7% for most adults",
+    "Random blood glucose: >11.1 mmol/L with symptoms confirms diabetes diagnosis",
+    "Ketone bodies (blood or urine): positive result signals risk of DKA; immediate action required",
+    "Serum creatinine: estimates kidney function; insulin dosing must adjust if eGFR <60 mL/min",
+    "Lipid profile: total cholesterol and triglycerides; high values increase cardiovascular risk"
+   ],
+   "t": [
+    {
+     "a": "Fasting plasma glucose",
+     "b": "Answers: Is glucose controlled before meals? Result >11 mmol/L means poor control"
+    },
+    {
+     "a": "HbA1c",
+     "b": "Answers: What was average glucose over past 2-3 months? Goal <7% for most adults"
+    },
+    {
+     "a": "Ketone bodies",
+     "b": "Answers: Is there risk of DKA? Positive blood/urine ketones need urgent assessment"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "When insulin is required, the cause of hyperglycaemia must be clarified to select the correct therapy. Many conditions mimic or complicate diabetes.",
+   "b": [
+    "Type 1 diabetes: absolute insulin deficiency; often young presentation; ketosis-prone",
+    "Type 2 diabetes: insulin resistance with relative deficiency; adult onset; often overweight",
+    "Secondary diabetes: pancreatic disease, hemochromatosis, or drug-induced (steroids, antipsychotics)",
+    "Maturity-onset diabetes of the young (MODY): genetic form; strong family history; young age",
+    "Latent autoimmune diabetes in adults (LADA): slow onset Type 1; adult presentation; positive antibodies",
+    "Gestational diabetes: glucose intolerance first recognised in pregnancy; resolves post-partum"
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Insulin therapy intensity depends on the severity of hyperglycaemia and presence of acute complications. Staging helps determine inpatient versus outpatient management.",
+   "b": [
+    "Mild hyperglycaemia: random glucose 7.8-11.0 mmol/L; may be managed with lifestyle and oral agents",
+    "Moderate hyperglycaemia: random glucose 11.1-13.9 mmol/L; often requires initiation of insulin",
+    "Severe hyperglycaemia: random glucose ≥14.0 mmol/L; insulin therapy almost always indicated",
+    "Diabetic ketoacidosis (DKA): blood glucose >11.1 mmol/L plus ketonaemia >3.0 mmol/L or venous pH <7.30; emergency",
+    "Hyperosmolar hyperglycaemic state (HHS): glucose >13.9 mmol/L, osmolarity >320 mOsm/L, minimal ketosis; high mortality",
+    "Outpatient insulin: basal-bolus regimen for stable patients; inpatient for unstable or newly diagnosed"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Insulin therapy aims to restore normoglycaemia while avoiding hypoglycaemia. The approach varies by setting and patient stability.",
+   "b": [
+    "Start with basal insulin once daily if fasting glucose persistently >7.0 mmol/L",
+    "Add prandial (bolus) insulin before main meals if post-meal glucose exceeds target",
+    "Titrate dose every 3 days based on self-monitored blood glucose results",
+    "Adjust for renal impairment: reduce dose if eGFR <60 mL/min; avoid if eGFR <30 mL/min",
+    "Address insulin resistance: ensure adequate carbohydrate intake and physical activity",
+    "Manage side effects: watch for hypoglycaemia, weight gain, and injection site reactions",
+    "Transition to oral agents when type 2 diabetes is stable and HbA1c <7.5% on low insulin dose"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Insulin therapy replaces or supplements the body's insulin to allow glucose uptake. Different insulin types vary in onset, peak, and duration to match physiological needs and lifestyle.",
+   "b": [
+    "Rapid-acting insulin mimics post-meal secretion and lowers glucose within 15-30 minutes",
+    "Short-acting insulin peaks 2-4 hours after injection and covers basal needs between meals",
+    "Intermediate-acting insulin provides background coverage for 12-16 hours with a pronounced peak at 4-12 hours",
+    "Long-acting insulin offers steady basal coverage for 20-24 hours with minimal peak activity",
+    "Adverse effects include hypoglycemia, weight gain, and injection site reactions such as lipodystrophy",
+    "Contraindicated in hypoglycemia; use caution with renal impairment, hepatic disease, and alcohol use"
+   ],
+   "t": [
+    {
+     "a": "Blood glucose monitoring",
+     "b": "Finger-prick or continuous glucose monitoring; target ranges individualized but generally 4-10 mmol/L before meals and 5-10 mmol/L at bedtime"
+    },
+    {
+     "a": "HbA1c",
+     "b": "Reflects average glucose over 2-3 months; goal typically <7% but individualized based on life expectancy and risk of hypoglycemia"
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Insulin therapy aims to normalize glucose while avoiding acute and chronic complications. Hypoglycemia is the most immediate danger; poor control drives long-term damage.",
+   "b": [
+    "Hypoglycemia defined as blood glucose below 4 mmol/L; symptoms include sweating, tremor, palpitations, and confusion",
+    "Severe hypoglycemia requires carbohydrate or glucagon; unconscious patients need intravenous glucose or intramuscular glucagon",
+    "Diabetic ketoacidosis presents with hyperglycemia, ketonuria, and metabolic acidosis; triggered by infection, missed doses, or stress",
+    "Hyperosmolar hyperglycemic state features extreme hyperglycemia above 33 mmol/L with dehydration and altered consciousness; mortality high without intensive care",
+    "Long-term risks include retinopathy, nephropathy, neuropathy, and cardiovascular disease from chronic hyperglycemia",
+    "Lipodystrophy at injection sites alters insulin absorption; rotate sites and avoid repeated use of same area"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Insulin needs and risks vary by physiology and comorbidities. Dosing must be individualized and monitored closely in these groups.",
+   "b": [
+    "Pregnancy: insulin is safe and preferred; glucose targets tighten to protect fetus; some oral agents avoided due to fetal risk",
+    "Breastfeeding: insulin compatible; frequent feeding helps maintain stable glucose; monitor for hypoglycemia in infant",
+    "Newborns and children: neonatal hypoglycemia screened if mother diabetic; pediatric dosing weight-based; growth and development monitored",
+    "Older people: increased hypoglycemia risk; start low, go slow; consider simpler regimens; assess cognition and independence",
+    "Kidney disease: insulin clearance reduced; lower doses; monitor for prolonged action and hypoglycemia",
+    "HIV: lipodystrophy syndrome may affect absorption; drug interactions with antiretrovirals possible; monitor glucose regularly"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Good glucose control, regular review, and complication screening improve outcomes. Lifestyle and education are as important as medication.",
+   "b": [
+    "Primary prevention: maintain healthy weight, physical activity, and diet to reduce type 2 diabetes onset; screen high-risk adults annually",
+    "Secondary prevention: detect early complications; annual eye exam, foot check, urine albumin, and blood pressure measurement",
+    "Tertiary prevention: prevent progression in established disease; tight glucose control, statin therapy, smoking cessation, and foot care",
+    "Vaccination: influenza, pneumococcal, hepatitis B recommended for all diabetic patients; timing coordinated with glucose control",
+    "Follow-up: clinic review every 3-6 months; adjust therapy based on HbA1c, glucose logs, and symptoms; educate on sick-day rules",
+    "Prognosis: with good control life expectancy near normal; complications reduce quality and length of survival; early intervention key"
+   ]
+  }
+ ],
+ "whenToSeekHelp": [
+  "Blood glucose below 50 mg/dL or above 300 mg/dL with symptoms",
+  "Confusion, seizures or loss of consciousness",
+  "Breathlessness, fruity breath or severe dehydration"
+ ],
+ "faq": [
+  {
+   "q": "Can insulin be stopped if blood sugar normalises?",
+   "a": "No, always follow the prescribed regimen and seek advice before changing doses."
+  },
+  {
+   "q": "What should be done if a dose of insulin is missed?",
+   "a": "Take it as soon as remembered; if near the next dose, skip it and resume the regular schedule."
+  },
+  {
+   "q": "Is it safe to use the same syringe for different insulin types?",
+   "a": "Only if specifically instructed; otherwise use separate syringes to avoid dosing errors."
+  }
+ ],
+ "exam": [
+  "How would you distinguish between DKA and HHS — key points of a good answer",
+  "Which insulin type is first-line for newly diagnosed Type 2 diabetes — and why avoided in DKA",
+  "A patient on basal-bolus regimen develops hypoglycaemia at night — what to assess and modify",
+  "Why are sliding-scale insulin regimens generally discouraged in clinical practice — key points",
+  "A patient with Type 1 diabetes presents with Kussmaul breathing — what emergency action is required",
+  "What clinical sign differentiates gastroparesis from simple nausea in a diabetic patient",
+  "How should insulin be stored in a setting with unreliable electricity — practical advice",
+  "A patient on insulin develops a lump at injection site — what condition is this and how to manage",
+  "Why is weight gain a common concern with insulin therapy in Type 2 diabetes — key points",
+  "Describe the steps to teach a patient correct insulin injection technique — essential steps",
+  "A pregnant woman with pre-existing diabetes requires insulin — what target HbA1c is advised"
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old with type 2 diabetes presents with 3 days of polyuria, nausea and Kussmaul breathing. Blood glucose 28 mmol/L, pH 7.22. Which finding confirms the diagnosis?",
+   "o": [
+    "Urine dipstick negative for ketones",
+    "Serum bicarbonate 22 mmol/L",
+    "Blood ketones 1.8 mmol/L",
+    "Urine osmolality 300 mOsm/kg",
+    "Serum lactate 5.0 mmol/L"
+   ],
+   "a": 2,
+   "e": "Blood ketones above the laboratory upper limit of normal confirm DKA. The other options either rule out ketosis, are normal/insufficient, or indicate a different metabolic derangement."
+  },
+  {
+   "q": "A previously well 30-year-old with type 1 diabetes reports one week of vomiting and reduced insulin intake. Pulse 110/min, BP 95/60 mmHg. Which sign differentiates this from simple gastroenteritis?",
+   "o": [
+    "Dry mucous membranes",
+    "Orthostatic hypotension",
+    "Fruity breath odor",
+    "Generalized abdominal tenderness",
+    "Hepatomegaly"
+   ],
+   "a": 1,
+   "e": "Orthostatic hypotension indicates volume depletion from insulin omission and osmotic diuresis. The other signs are non-specific or absent in typical DKA presentation."
+  },
+  {
+   "q": "Which investigation is essential before initiating insulin therapy in a patient with suspected DKA and unknown renal function?",
+   "o": [
+    "Serum creatinine and eGFR",
+    "Urinalysis for glucose",
+    "Serum potassium level",
+    "Arterial blood gas",
+    "C-peptide level"
+   ],
+   "a": 0,
+   "e": "Renal function dictates insulin clearance and dosing. The other investigations are important but do not directly alter insulin safety in the same way."
+  },
+  {
+   "q": "A patient on insulin therapy develops sudden confusion, diaphoresis, and tremor. Blood glucose is 2.8 mmol/L. Which action is most appropriate first step?",
+   "o": [
+    "Administer oral glucose if conscious",
+    "Give intramuscular glucagon",
+    "Start intravenous dextrose 50%",
+    "Obtain a brain CT scan",
+    "Withhold the next scheduled insulin dose"
+   ],
+   "a": 0,
+   "e": "If the patient is conscious and able to swallow, oral glucose is the fastest and safest route. The other options are for unconscious patients or are not immediate first steps."
+  },
+  {
+   "q": "A 60-year-old with type 2 diabetes on basal-bolus insulin develops progressive visual disturbances. Which complication should be excluded first?",
+   "o": [
+    "Background diabetic retinopathy",
+    "Cataract formation",
+    "Insulin-induced hypoglycemia",
+    "Glaucoma",
+    "Macular edema"
+   ],
+   "a": 0,
+   "e": "New visual symptoms in a diabetic require urgent assessment for retinopathy. The other options are either chronic changes or unrelated to acute insulin therapy."
+  },
+  {
+   "q": "Which clinical feature best distinguishes hyperosmolar hyperglycemic state from diabetic ketoacidosis in a patient with type 2 diabetes?",
+   "o": [
+    "Absence of ketonuria",
+    "Severe dehydration and altered consciousness",
+    "Blood glucose usually below 20 mmol/L",
+    "Presence of abdominal pain",
+    "Younger age at presentation"
+   ],
+   "a": 1,
+   "e": "HHS typically presents with profound dehydration, hyperosmolality and reduced consciousness, whereas DKA features ketosis and more often abdominal pain. The other options are either features of DKA or incorrect distinctions."
+  },
+  {
+   "q": "A 55-year-old Type 2 diabetic presents with nausea, vomiting, and Kussmaul breathing. Blood glucose 28 mmol/L, pH 7.22. What is the most appropriate initial insulin regimen?",
+   "o": [
+    "Continuous intravenous infusion",
+    "Subcutaneous rapid-acting insulin",
+    "Intramuscular regular insulin",
+    "Oral hypoglycaemic agents",
+    "Glucagon injection"
+   ],
+   "a": 0,
+   "e": "IV insulin infusion is standard for DKA/HHS to allow precise glucose control and rapid correction. Subcutaneous insulin has unpredictable absorption in dehydration. Oral agents are contraindicated in acute metabolic decompensation."
+  },
+  {
+   "q": "Which insulin type is most suitable for a Type 2 diabetic patient with recurrent hypoglycaemia who requires basal coverage?",
+   "o": [
+    "Regular human insulin",
+    "NPH insulin",
+    "Glargine insulin",
+    "Lispro insulin",
+    "Glulisine insulin"
+   ],
+   "a": 2,
+   "e": "Glargine provides a steady basal level with minimal peak action, reducing hypoglycaemia risk. NPH has a pronounced peak increasing hypoglycaemia risk. Rapid-acting insulins are for mealtime coverage."
+  },
+  {
+   "q": "A diabetic patient on insulin therapy develops a painless, rapidly enlarging swelling at an injection site. What is the most likely diagnosis?",
+   "o": [
+    "Lipohypertrophy",
+    "Lipoatrophy",
+    "Abscess",
+    "Cellulitis",
+    "Insulinoma"
+   ],
+   "a": 0,
+   "e": "Lipohypertrophy is a painless subcutaneous fat lump caused by repeated insulin injections at the same site. It interferes with insulin absorption. Lipoatrophy is rare now with modern insulins and presents as skin depressions."
+  },
+  {
+   "q": "In a resource-limited setting, a Type 1 diabetic presents with vomiting and lethargy. Blood glucose is high, but urine ketones are negative. What is the most likely diagnosis?",
+   "o": [
+    "Type 1 diabetes ketoacidosis",
+    "Type 2 diabetes hyperosmolar state",
+    "Insulin omission",
+    "Renal glycosuria",
+    "Lactic acidosis"
+   ],
+   "a": 3,
+   "e": "Negative ketones with hyperglycaemia in a known Type 1 diabetic strongly suggests insulin omission rather than ketoacidosis. Hyperosmolar state typically has very high glucose and minimal ketosis, but history guides distinction."
+  },
+  {
+   "q": "Which clinical scenario requires immediate transition from subcutaneous to intravenous insulin therapy?",
+   "o": [
+    "Mild hyperglycaemia oral intake tolerated",
+    "Pre-operative fasting",
+    "Nausea with vomiting and dehydration",
+    "Stable Type 2 diabetes on diet",
+    "Mild wound infection"
+   ],
+   "a": 2,
+   "e": "Nausea and vomiting impair subcutaneous insulin absorption, making glucose control unpredictable. IV insulin ensures reliable delivery and monitoring in acute metabolic stress."
+  },
+  {
+   "q": "A pregnant woman with pre-existing Type 1 diabetes is started on insulin therapy. Which insulin type is generally avoided due to potential fetal risk?",
+   "o": [
+    "Insulin glargine",
+    "Insulin detemir",
+    "Insulin lispro",
+    "Insulin regular",
+    "Insulin NPH"
+   ],
+   "a": 0,
+   "e": "Insulin glargine (long-acting analogue) has limited long-term fetal safety data and was historically avoided in pregnancy. Insulin regular and NPH are older human insulins with established safety profiles in pregnancy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four clinical features of insulin deficiency in a previously well patient presenting with hyperglycaemia.",
+   "marks": 5,
+   "answer": "Polyuria from osmotic diuresis, polydipsia from dehydration, weight loss from catabolism, and blurred vision from lens osmotic changes. Tachycardia may signal volume depletion."
+  },
+  {
+   "q": "Describe the three main pathophysiological mechanisms causing ketoacidosis in insulin deficiency.",
+   "marks": 5,
+   "answer": "Unopposed glucagon drives hepatic gluconeogenesis and glycogenolysis; unrestricted lipolysis releases free fatty acids; hepatic conversion of fatty acids to ketone bodies causes metabolic acidosis."
+  },
+  {
+   "q": "Identify three red-flag signs requiring immediate escalation in a patient on insulin therapy.",
+   "marks": 5,
+   "answer": "Loss of consciousness or seizures suggesting severe hypoglycaemia; rapid breathing (Kussmaul) indicating ketoacidosis; and focal neurological deficits suggesting stroke."
+  },
+  {
+   "q": "Outline the immediate steps to manage a conscious patient with suspected insulin omission and mild symptoms.",
+   "marks": 5,
+   "answer": "Check capillary blood glucose; recheck in 15 minutes; if above 4 mmol/L resume basal insulin and advise a carbohydrate-containing meal."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Insulin Therapy in Type 2 Diabetes: Initiation, Titration and Safety.",
+   "marks": 20,
+   "answer": "**Indications and Initiation (6 marks)** Insulin is initiated when HbA1c exceeds 7.5% despite maximal oral agents, or if catabolic features (weight loss, ketosis) are present. In resource-limited settings, a basal-only regimen (e.g. insulin glargine) is preferred at first to simplify dosing and reduce hypoglycaemia risk. **Mechanism and Pharmacokinetics (4 marks)** Exogenous insulin replaces or supplements endogenous hormone, facilitating glucose uptake in muscle and adipose tissue and inhibiting hepatic gluconeogenesis. Basal analogues provide stable 24-hour coverage; rapid-acting analogues cover meal-related spikes. Understanding peak and duration guides timing to avoid overlap and stacking. **Monitoring and Adjustment (5 marks)** Fasting and pre-meal glucose values guide basal dose changes; post-prandial readings inform mealtime insulin adjustments. Target fasting glucose is 4–7 mmol/L; target post-prandial is 5–10 mmol/L. **Safety and Complications (5 marks)** The most immediate risk is hypoglycaemia, prevented by consistent meal timing and dose adjustments during illness or exercise. Lipohypertrophy at injection sites impairs absorption; rotate sites systematically. Ketoacidosis must be ruled out if glucose is very high with symptoms; manage with fluid, electrolyte replacement and insulin infusion if severe."
+  }
+ ],
+ "related": [
+  "Type 1 Diabetes Mellitus",
+  "Type 2 Diabetes Mellitus",
+  "Diabetic Ketoacidosis",
+  "Hyperosmolar Hyperglycaemic State",
+  "Hypoglycaemia Management",
+  "Insulin Administration Techniques",
+  "Diabetes in Pregnancy",
+  "Primary Care Diabetes Follow-up"
+ ],
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
+}

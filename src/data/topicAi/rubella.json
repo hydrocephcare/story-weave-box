@@ -1,164 +1,482 @@
 {
  "medical": true,
- "title": "Rubella Infection in Children",
+ "clinicalScope": "Rubella in children and pregnant women in East Africa",
+ "title": "Paediatrics Rubella",
  "subject": "Paediatrics",
- "summary": "Rubella is a mild viral exanthem that can cause serious congenital defects if acquired in pregnancy. Diagnosis relies on clinical features and serology, while management is supportive and focused on prevention through vaccination.",
+ "summary": "Rubella is a mild viral exanthem (red rash) that typically affects children and young adults. If acquired during early pregnancy, it can cause serious congenital defects known as Congenital Rubella Syndrome. Prevention relies on vaccination, as there is no specific antiviral treatment.",
  "aka": [
   "German measles",
-  "3-day measles"
+  "Three-day measles"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Rubella virus, a single-stranded RNA virus"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets from coughs or sneezes"
+  },
+  {
+   "a": "Key test",
+   "b": "IgM antibody detection or rising IgG titres"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Supportive care; rest and fever control"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Rubella is an acute, self‑limiting infection caused by the rubella virus, a togavirus transmitted by respiratory droplets.",
+   "h": "Definition and classification",
+   "p": "Rubella is a notifiable acute viral exanthematous illness characterized by a mild fever and rash. It is classified as a mild childhood disease but is significant for its teratogenic potential in pregnancy.",
    "b": [
-    "Clinical case definition: fever <38.5 °C, maculopapular rash lasting 3 days, posterior auricular and occipital lymphadenopathy.",
-    "Laboratory confirmation: rubella IgM positive or a four‑fold rise in IgG in paired sera."
+    "Incubation period is typically 14 to 21 days after exposure",
+    "Rash is maculopapular and starts on the face then spreads downwards",
+    "Postauricular and occipital lymph nodes are typically tender and enlarged",
+    "Symptoms are often mild; up to 50% of infections are asymptomatic",
+    "Rubella is distinguished from measles by the absence of Koplik spots",
+    "Illness typically resolves in 3 to 5 days without specific treatment"
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Rubella spreads globally, but vaccination programs have dramatically reduced incidence in many settings. In low-resource areas like East Africa, susceptibility remains higher among older children and adults.",
+   "b": [
+    "Transmitted via respiratory droplets from nasal or throat secretions",
+    "Humans are the only natural host; infection confers lifelong immunity",
+    "Risk factors include lack of vaccination and crowded living conditions",
+    "In Kenya and East Africa, seroprevalence studies show many young adults remain susceptible",
+    "Outbreaks occur in settings with low immunization coverage",
+    "Congenital Rubella Syndrome risk is highest if infection occurs in the first trimester"
+   ]
+  },
+  {
+   "h": "Cause: the organism and its structure",
+   "p": "Rubella is caused by Rubella virus, the sole member of the Rubivirus genus within the Togaviridae family. It is an enveloped, single-stranded, positive-sense RNA virus.",
+   "b": [
+    "Virus measures approximately 70 nanometers in diameter",
+    "Envelope contains glycoproteins E1 and E2 essential for cell entry",
+    "Genome is approximately 9.5 kilobases of positive-sense RNA",
+    "Virus is relatively unstable in the environment and does not survive long outside the host",
+    "Classification: Family Togaviridae, Genus Rubivirus, Species Rubella virus"
+   ]
+  },
+  {
+   "h": "Viral life cycle (replication), step by step",
+   "p": "Rubella virus enters host cells, replicates its genome, assembles new virions, and releases them to infect other cells. Understanding each step aids in grasping antiviral targets.",
+   "b": [
+    "Attachment: E1/E2 glycoproteins bind to CD46 receptors on susceptible cells",
+    "Entry: Virus-receptor complex is endocytosed into the host cell",
+    "Replication: Positive-sense RNA serves directly as mRNA for viral protein synthesis",
+    "Assembly: New viral capsids form in the cytoplasm with budding through the plasma membrane",
+    "Release: Enveloped virions are released by budding, causing cell damage",
+    "Drug class: Entry inhibitors and fusion blockers can prevent initial infection"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Rubella virus enters through the respiratory tract and spreads through the blood to skin and lymph nodes. In pregnancy it crosses the placenta and can damage the developing fetus.",
+   "b": [
+    "Inhaled droplets infect the nasopharynx and multiply in local lymphoid tissue.",
+    "Viraemia spreads virus to skin, lymph nodes and other organs.",
+    "Immune response produces the rash, fever and lymphadenopathy.",
+    "Virus crosses the placenta and infects fetal tissues.",
+    "Fetal infection causes cell death and abnormal organ development.",
+    "Congenital rubella syndrome presents with deafness, cataracts, heart defects or developmental delay."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acquired rubella causes mild inflammation in lymphoid tissue and skin. Congenital infection causes widespread fetal tissue damage and scarring.",
+   "b": [
+    "Lymph nodes show follicular hyperplasia with pale germinal centres.",
+    "Skin shows mild perivascular lymphocytic infiltration.",
+    "Fetal brain shows calcifications, neuronal loss and gliosis.",
+    "Fetal eye shows cataracts and retinal pigment changes.",
+    "Fetal heart shows persistent ductus arteriosus or pulmonary artery stenosis.",
+    "Fetal liver shows inflammation and possible fibrosis."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Acquired rubella is usually a mild fever and rash illness. Congenital rubella syndrome causes permanent birth defects when infection occurs in early pregnancy.",
+   "b": [
+    "Incubation is 14 to 21 days before symptoms begin.",
+    "Prodrome includes low-grade fever, malaise and mild conjunctivitis.",
+    "Rash starts on the face and spreads down the body over one day.",
+    "Rash fades in about three days without staining or peeling.",
+    "Postauricular and occipital lymph nodes are enlarged and tender.",
+    "Joint pain and swelling may occur, especially in adolescent and adult women.",
+    "Congenital infection may cause deafness, cataract, heart defect and intellectual disability."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about immunisation status, pregnancy exposure and contact with rash illness. Examine for rash, lymph nodes and congenital defects.",
+   "b": [
+    "Ask about fever, rash, sore throat, cough and painful joints.",
+    "Record immunisation history and any rubella-containing vaccine doses.",
+    "Ask about pregnancy or possible exposure during the first trimester.",
+    "Inspect the whole body for a pink maculopapular rash starting on the face.",
+    "Palpate behind the ears and at the back of the head for enlarged nodes.",
+    "Examine the eyes for cataract and the heart for murmurs in suspected congenital cases."
    ],
    "t": [
     {
-     "a": "Rubella IgM serology",
-     "b": "Detects recent infection; a positive result confirms diagnosis in the acute phase."
+     "a": "Rubella-specific IgM serology",
+     "b": "Positive IgM indicates recent or current rubella infection."
     },
     {
-     "a": "Rubella IgG serology (paired samples)",
-     "b": "Shows seroconversion; a four‑fold rise confirms recent infection when IgM unavailable."
+     "a": "Rubella IgG serology",
+     "b": "Positive IgG shows immunity from past infection or vaccination."
     },
     {
-     "a": "RT‑PCR on throat swab or urine",
-     "b": "Detects viral RNA; useful in outbreak settings or when serology is equivocal."
+     "a": "RT-PCR from throat or urine",
+     "b": "Detects rubella virus RNA and confirms acute infection."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Rubella is usually mild (stage 1). Severe disease is rare but may occur in immunocompromised children or in congenital rubella syndrome (CRS).",
+   "h": "Investigations and how to read them",
+   "p": "Rubella is usually diagnosed clinically, but laboratory tests confirm infection and exclude other causes of fever and rash. Testing is especially important in pregnancy because of congenital risk.",
    "b": [
-    "Stage 1: uncomplicated exanthem with low‑grade fever.",
-    "Stage 2: arthralgia, thrombocytopenia, or encephalitis (very rare).",
-    "Stage 3: congenital rubella syndrome – multi‑system disease in neonates."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Rubella virus infection acquired via respiratory droplets; outbreaks are common in settings with low vaccination coverage.",
-   "b": [
-    "Community outbreak in schools or clinics (most common).",
-    "Nosocomial spread in crowded wards.",
-    "Maternal infection during pregnancy leading to CRS."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "The child typically presents with a brief fever, tender posterior auricular/occipital lymph nodes, followed by a pink maculopapular rash that starts on the face and spreads downward over three days.",
-   "b": [
-    "Mild conjunctivitis without copious discharge.",
-    "Occasional mild arthralgia in older children.",
-    "Rare complications: encephalitis, thrombocytopenia."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "In low‑resource settings, rely on clinical picture and basic serology; advanced tests may be unavailable.",
+    "Serum rubella IgM: answers recent infection; positive IgM indicates acute or recent rubella infection.",
+    "Serum rubella IgG: answers immunity; positive IgG indicates past infection or vaccine protection.",
+    "IgG avidity testing: answers timing of infection; low avidity suggests recent primary infection.",
+    "RT-PCR from throat swab or urine: answers viral presence; positive result confirms acute rubella.",
+    "Full blood count: answers cause of mild illness; may show lymphocytosis or mild leukopenia.",
+    "Pregnancy ultrasound: answers fetal effect; looks for congenital rubella syndrome features such as cataract, heart defect or deafness."
+   ],
    "t": [
     {
-     "a": "Rubella IgM rapid test",
-     "b": "Confirms recent infection; if unavailable, treat as probable case based on clinical criteria."
+     "a": "Rubella IgM",
+     "b": "Recent infection; positive means acute or recent rubella."
     },
     {
-     "a": "Complete blood count",
-     "b": "Detects thrombocytopenia; a low platelet count may signal severe disease."
+     "a": "Rubella IgG",
+     "b": "Immunity; positive means past infection or vaccination."
     },
     {
-     "a": "Ultrasound of fetal brain (if pregnant mother)",
-     "b": "Screens for CRS‑related anomalies when serology is positive."
+     "a": "IgG avidity",
+     "b": "Timing; low avidity suggests recent primary infection."
+    },
+    {
+     "a": "RT-PCR",
+     "b": "Virus detection; positive confirms acute rubella."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Mild illness pattern; may show lymphocytosis or leukopenia."
+    },
+    {
+     "a": "Antenatal ultrasound",
+     "b": "Fetal effect; checks for cataract, cardiac defect or deafness."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications are uncommon but must be recognised promptly.",
+   "h": "Differential diagnosis",
+   "p": "Many viral illnesses cause fever with a maculopapular rash, so rubella must be distinguished from measles, scarlet fever and other exanthems. The history, rash timing and associated features guide the diagnosis.",
    "b": [
-    "Encephalitis – altered consciousness, seizures.",
-    "Severe thrombocytopenia – petechiae, bleeding.",
-    "Congenital rubella syndrome – cataracts, deafness, cardiac defects."
+    "Measles: higher fever, cough, coryza, conjunctivitis, Koplik spots, rash starts on face and spreads down.",
+    "Scarlet fever: sandpaper rash, strawberry tongue, sore throat, caused by group A streptococcus.",
+    "Enterovirus infection: fever with rash, often hand-foot-mouth lesions or herpangina in children.",
+    "Infectious mononucleosis: fever, sore throat, lymphadenopathy, fatigue, atypical lymphocytes on blood film.",
+    "Drug eruption: recent new medication, morbilliform rash, no prodrome or lymphadenopathy typical of rubella.",
+    "Roseola infantum: high fever for three days followed by rash as fever settles, common under two years."
    ]
   },
   {
-   "h": "Management",
-   "p": "No specific antiviral therapy; care is supportive and preventive.",
+   "h": "Management, step by step",
+   "p": "Most children need only supportive care because rubella is usually mild and self-limiting. The key public health step is to prevent infection in pregnant women and congenital rubella syndrome.",
    "b": [
-    "Fever control with paracetamol; avoid aspirin in children.",
-    "Hydration and rest; monitor for bleeding or neurological change.",
-    "Educate caregivers on isolation for 7 days from rash onset.",
-    "Vaccination of susceptible contacts with measles‑rubella (MR) vaccine after 6 weeks of illness resolution."
+    "Isolate the child from pregnant women and unvaccinated people until the rash has resolved.",
+    "Give paracetamol for fever or discomfort; avoid aspirin in children because of Reye syndrome risk.",
+    "Encourage oral fluids and normal feeding to prevent dehydration during the febrile illness.",
+    "Check rubella immunity in all pregnant contacts; offer postnatal vaccination to non-immune women.",
+    "Report suspected rubella to the district health office for outbreak surveillance and vaccination response.",
+    "Refer any infant with cataract, heart defect or deafness born to a mother with rubella in pregnancy for congenital rubella syndrome assessment."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Ensure complete recovery and prevent future outbreaks.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No antiviral treatment is recommended for routine rubella; paracetamol is the main symptomatic drug. Rubella-containing vaccine prevents infection and is part of routine childhood immunisation.",
    "b": [
-    "Re‑examine after 1 week to confirm rash resolution and absence of complications.",
-    "Screen pregnant women for rubella immunity; give MR vaccine to non‑immune women after delivery.",
-    "Maintain high community vaccination coverage (≥95 %)."
+    "Paracetamol mechanism: inhibits prostaglandin synthesis in the central nervous system, reducing fever and pain.",
+    "Paracetamol pharmacokinetics: absorbed orally, metabolised mainly in the liver, eliminated renally.",
+    "Paracetamol adverse effects: rare rash or hypersensitivity; overdose causes severe liver injury.",
+    "Paracetamol contraindications: severe liver disease; caution with chronic alcohol use or malnutrition.",
+    "Paracetamol interactions: enzyme-inducing medicines increase toxic metabolite; avoid other paracetamol products.",
+    "Monitoring: watch for ongoing fever, rash, poor feeding or signs of liver injury after overdose."
+   ],
+   "t": [
+    {
+     "a": "Paracetamol",
+     "b": "Analgesic and antipyretic; central prostaglandin inhibition; oral; hepatic metabolism; renal elimination; hepatotoxicity in overdose; avoid in severe liver disease; monitor liver function and clinical response."
+    },
+    {
+     "a": "Rubella vaccine",
+     "b": "Live attenuated virus; induces protective immunity; given as measles-rubella in the schedule; contraindicated in pregnancy and severe immunodeficiency; monitor for fever or mild rash after immunisation."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several exanthematous illnesses mimic rubella.",
+   "h": "Complications and red flags",
+   "p": "Rubella is a mild viral illness, but maternal infection in early pregnancy causes severe fetal damage. Red flags include any rash with fever in a pregnant woman or a child with birth defects.",
    "b": [
-    "Measles – higher fever, Koplik spots, cough, coryza.",
-    "Scarlet fever – sandpaper rash, strawberry tongue, positive strep test.",
-    "Roseola (HHV‑6) – rash appears after fever resolves, typically in infants."
+    "Congenital rubella syndrome affects >90% of infants if mother infected in first trimester",
+    "Deafness, cataracts, and heart defects are classic triad features",
+    "Postnatal rubella causes thrombocytopenia and encephalitis rarely",
+    "Arthralgia and arthritis are common in adult women, often bilateral",
+    "Subacute sclerosing panencephalitis is a very rare late complication",
+    "Isolation is needed until 7 days after rash appears to prevent spread"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Serology may be falsely negative early or cross‑react with other togaviruses.",
+   "h": "Mother, baby and child",
+   "p": "Rubella virus crosses the placenta and disrupts fetal organ development, with timing determining severity. Infants with congenital syndrome shed virus for months; older children and adults have milder, self-limiting illness.",
    "b": [
-    "IgM may be negative if drawn <5 days after rash; repeat testing after 7 days.",
-    "Vaccination within the past month can produce transient IgM positivity."
+    "Pregnancy: first-trimester infection causes congenital rubella syndrome in up to 90% of cases",
+    "Breastfeeding: safe; virus not transmitted via breast milk",
+    "Newborns: congenital syndrome includes sensorineural deafness, cataracts, and patent ductus arteriosus",
+    "Children: typically present with low-grade fever and pink rash, fully recover",
+    "Older people: arthralgia more common in women than men, usually resolves without chronic damage",
+    "HIV: immunocompromised patients may have prolonged viremia and atypical presentations"
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Rubella is preventable with live-attenuated vaccine given as part of routine childhood immunisation. Herd immunity protects pregnant women and those unable to be vaccinated.",
+   "b": [
+    "Primary: routine MMR or MR vaccine at 9 months and 15 months in schedule",
+    "Secondary: post-exposure prophylaxis not available; rely on vaccination status",
+    "Tertiary: manage complications of congenital syndrome with multidisciplinary care",
+    "Vaccination: avoid in pregnancy; wait 1 month after dose before conceiving",
+    "Screening: test immune status of women planning pregnancy; offer vaccination if non-immune",
+    "Public health: surveillance for congenital rubella syndrome; outbreak response with ring vaccination"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Signs of encephalitis (confusion, seizures).",
-  "Severe bleeding or platelet count <50 × 10⁹/L.",
-  "Suspected congenital rubella in a newborn."
+  "fever >38.5°C lasting >3 days",
+  "rash with conjunctivitis or joint swelling",
+  "any pregnant woman exposed to rubella",
+  "signs of encephalitis or severe illness"
  ],
  "faq": [
   {
-   "q": "Is rubella dangerous for the child?",
-   "a": "In most children it is mild and self‑limiting; danger lies mainly in pregnant women and rare complications."
+   "q": "Is rubella dangerous for the mother?",
+   "a": "Usually mild with low fever and rash; serious complications are rare."
   },
   {
-   "q": "Can I give aspirin for fever?",
-   "a": "No; use paracetamol to avoid risk of Reye’s syndrome."
+   "q": "Can rubella occur in adults?",
+   "a": "Yes; adult infection may cause more joint symptoms but rash and fever remain typical."
   },
   {
-   "q": "When is the MR vaccine given in Kenya?",
-   "a": "At 9 months in targeted areas, often together with yellow‑fever vaccine."
+   "q": "Is rubella reportable?",
+   "a": "Yes; suspected cases must be notified to public health authorities immediately."
   }
  ],
  "exam": [
-  "What clinical features differentiate rubella from measles? — Look for low fever, posterior auricular nodes, and a 3‑day rash without cough or Koplik spots.",
-  "A child presents with fever, rash, and thrombocytopenia. How do you confirm rubella? — Perform rubella IgM; if unavailable, treat as probable rubella and repeat serology after 7 days.",
-  "Why is aspirin contraindicated in a child with rubella? — It increases risk of Reye’s syndrome, a potentially fatal hepatic encephalopathy.",
-  "A pregnant woman reports a rash 2 weeks ago. What is your next step? — Test for rubella IgM/IgG; if positive, arrange fetal ultrasound and counsel on CRS risk.",
-  "In a low‑resource ward without serology, how would you manage a suspected rubella outbreak? — Isolate cases, provide supportive care, and vaccinate susceptible contacts after the outbreak resolves.",
-  "What are the red‑flag signs that require urgent referral? — Encephalitis, severe thrombocytopenia, or bleeding, and suspicion of CRS in a newborn.",
-  "Explain why the MR vaccine is preferred over separate measles and rubella vaccines in Kenya. — Combined schedule reduces visits, improves coverage, and aligns with the national immunisation program.",
-  "How does congenital rubella syndrome present at birth? — Cataracts, sensorineural deafness, cardiac defects (e.g., PDA), and growth retardation."
+  "What is the clinical case definition of rubella? — Fever <38.5°C, maculopapular rash lasting 3 days, and posterior auricular or occipital lymphadenopathy",
+  "How is rubella distinguished from measles? — Rubella has milder fever, shorter rash, and prominent postauricular lymphadenopathy; measles has Koplik spots and higher fever",
+  "Why is rubella virus avoided in pregnancy? — It causes congenital rubella syndrome with deafness, cataracts, and heart defects",
+  "What is the role of serology in diagnosis? — IgM detection confirms recent infection; IgG indicates immunity or past infection",
+  "Which vaccine is used for prevention? — Measles-rubella (MR) vaccine given in childhood immunisation schedules",
+  "What infection control precautions are needed? — Airborne precautions for suspected cases until rubella is excluded",
+  "Why is rubella included in the EPI schedule? — To prevent congenital rubella syndrome and reduce community transmission",
+  "What are the congenital defects of CRS? — Sensorineural deafness, cataracts, heart defects, and growth retardation",
+  "How is rubella managed? — Supportive care; antipyretics for fever; no specific antiviral",
+  "When should a pregnant woman be offered termination? — If rubella is confirmed in the first trimester, discuss options per local guidelines",
+  "What is the public health response to an outbreak? — Immunisation campaigns targeting susceptible groups and contact tracing"
  ],
- "related": [
-  "Measles",
-  "Scarlet fever",
-  "Congenital rubella syndrome",
-  "Vaccination schedule",
-  "Viral exanthems"
+ "mcqs": [
+  {
+   "q": "A 5-year-old child presents with low-grade fever and a maculopapular rash. Which feature confirms rubella diagnosis?",
+   "o": [
+    "Koplik spots on buccal mucosa",
+    "Posterior auricular lymphadenopathy",
+    "Strawberry tongue",
+    "Sandpaper rash",
+    "Filiform papillae"
+   ],
+   "a": 1,
+   "e": "Posterior auricular and occipital lymphadenopathy is a hallmark sign of rubella. Koplik spots are pathognomonic for measles. Strawberry tongue and sandpaper rash are features of scarlet fever."
+  },
+  {
+   "q": "A pregnant woman in her first trimester contracts rubella. Which congenital syndrome is most likely?",
+   "o": [
+    "Congenital rubella syndrome",
+    "Congenital cytomegalovirus",
+    "Congenital syphilis",
+    "Neural tube defect",
+    "Hydrocephalus"
+   ],
+   "a": 0,
+   "e": "Congenital rubella syndrome results from maternal rubella infection in early pregnancy. It features sensorineural deafness, cataracts, and heart defects (patent ductus arteriosus). Other TORCH infections have different presentations."
+  },
+  {
+   "q": "In a low-resource setting, which investigation is most useful to confirm rubella infection?",
+   "o": [
+    "Blood culture for Streptococcus",
+    "Rubella-specific IgM serology",
+    "Chest X-ray",
+    "Stool PCR",
+    "Urine microscopy"
+   ],
+   "a": 1,
+   "e": "Rubella-specific IgM serology confirms recent infection. Blood culture is for bacterial pathogens. Rubella is viral; stool/urine tests are not standard diagnostic tools."
+  },
+  {
+   "q": "A child with rubella develops high fever and cough. Which complication should be excluded?",
+   "o": [
+    "Acute encephalitis",
+    "Bacterial pneumonia",
+    "Kawasaki disease",
+    "Rheumatic fever",
+    "Acute glomerulonephritis"
+   ],
+   "a": 1,
+   "e": "Bacterial pneumonia is a recognized complication of rubella, presenting with high fever and respiratory symptoms. Encephalitis is rare but reported. The other options are not typical rubella complications."
+  },
+  {
+   "q": "Rubella rash typically lasts how many days and what is the fever pattern?",
+   "o": [
+    "2 days, high fever",
+    "3 days, fever <38.5°C",
+    "5 days, intermittent fever",
+    "1 week, rigors",
+    "Rash without fever"
+   ],
+   "a": 1,
+   "e": "Classic clinical case definition: fever <38.5°C and maculopapular rash lasting 3 days. High fever suggests alternative diagnosis such as measles or bacterial infection."
+  },
+  {
+   "q": "Rubella vaccination is included in which Kenyan immunization schedule for child protection?",
+   "o": [
+    "BCG at birth",
+    "Yellow fever at 9 months",
+    "Measles-rubella in targeted areas",
+    "OPV at 6 weeks",
+    "DPT at 14 weeks"
+   ],
+   "a": 2,
+   "e": "In the Kenyan schedule, yellow fever is given at 9 months with measles-rubella in targeted areas. BCG, OPV, and DPT are given at different ages as part of routine EPI."
+  },
+  {
+   "q": "A 5-year-old girl presents with a 3-day history of fever and maculopapular rash. Examination reveals tender postauricular lymphadenopathy. Which complication is most specifically associated with congenital rubella syndrome?",
+   "o": [
+    "Sensorineural hearing loss",
+    "Acute glomerulonephritis",
+    "Transverse myelitis",
+    "Acute disseminated encephalomyelitis",
+    "Kawasaki disease"
+   ],
+   "a": 0,
+   "e": "Congenital rubella syndrome classically includes sensorineural deafness, cataracts, and cardiac defects. Acute glomerulonephritis, transverse myelitis, and ADEM are not typical complications of rubella infection. Kawasaki disease is a distinct vasculitis."
+  },
+  {
+   "q": "A 28-year-old pregnant woman in her first trimester presents with a morbilliform rash and low-grade fever. Which finding would most strongly suggest a diagnosis of rubella?",
+   "o": [
+    "Sandpaper rash with strawberry tongue",
+    "Generalized lymphadenopathy involving postauricular nodes",
+    "Generalized urticaria with angioedema",
+    "Erythema marginatum with joint swelling",
+    "Petechial rash on soft palate with exudative pharyngitis"
+   ],
+   "a": 1,
+   "e": "Postauricular and occipital lymphadenopathy is a hallmark sign of rubella infection. Sandpaper rash suggests scarlet fever; urticaria suggests allergy; erythema marginatum suggests rheumatic fever; petechiae on palate suggest streptococcal infection."
+  },
+  {
+   "q": "In a resource-limited setting, a newborn is diagnosed with congenital rubella syndrome. Which feature would most reliably distinguish this from other congenital infections?",
+   "o": [
+    "Generalized petechiae at birth",
+    "Cataracts and sensorineural deafness",
+    "Hepatosplenomegaly with jaundice",
+    "Generalized pustular rash",
+    "Perioral vesicles with satellite lesions"
+   ],
+   "a": 1,
+   "e": "The triad of cataracts, sensorineural deafness, and cardiac defects is pathognomonic for congenital rubella syndrome. Generalized petechiae and hepatosplenomegaly are more typical of TORCH infections like syphilis or CMV. Pustular rash suggests neonatal sepsis."
+  },
+  {
+   "q": "A 6-month-old infant presents with fever and rash. The mother reports no vaccination history. Which statement regarding rubella vaccination in this setting is correct?",
+   "o": [
+    "Yellow fever vaccine is given at 9 months alongside measles-rubella in all areas",
+    "Rubella vaccine is contraindicated in HIV-exposed infants",
+    "Rubella vaccine should be delayed until 12 months if BCG was given at birth",
+    "Measles-rubella vaccine is given at 9 months in targeted areas with yellow fever vaccine",
+    "Oral polio vaccine provides cross-protection against rubella"
+   ],
+   "a": 3,
+   "e": "In the Kenyan schedule and similar low-resource settings, yellow fever and measles-rubella vaccines are given at 9 months in targeted areas. Rubella vaccine is live-attenuated and not contraindicated in HIV-exposed infants on ART. BCG and measles-rubella can be given simultaneously."
+  },
+  {
+   "q": "A 4-year-old boy with congenital rubella syndrome presents with progressive visual impairment. Which ocular finding is most specifically associated with this condition?",
+   "o": [
+    "Buphthalmos and corneal clouding",
+    "Retinal detachment and vitreous hemorrhage",
+    "Congenital cataracts and glaucoma",
+    "Optic nerve hypoplasia and nystagmus",
+    "Macular degeneration and drusen"
+   ],
+   "a": 2,
+   "e": "Congenital rubella syndrome commonly causes congenital cataracts and glaucoma, which can lead to visual impairment. Buphthalmos is associated with primary congenital glaucoma. Retinal detachment and optic nerve hypoplasia are not typical features of rubella syndrome."
+  },
+  {
+   "q": "A pregnant woman accidentally received rubella vaccine in the first trimester. Which is the most appropriate management?",
+   "o": [
+    "Immediate termination of pregnancy is mandatory",
+    "Administer immunoglobulin and continue pregnancy",
+    "No specific intervention needed; continue routine antenatal care",
+    "Start maternal antiviral therapy with acyclovir",
+    "Perform amniocentesis to confirm fetal infection"
+   ],
+   "a": 2,
+   "e": "Rubella vaccine is a live-attenuated vaccine, but congenital rubella syndrome following vaccination is extremely rare. No specific antiviral treatment or immunoglobulin is recommended. The risk to the fetus is theoretical; routine antenatal care continues with anomaly scanning."
+  }
  ],
+ "saqs": [
+  {
+   "q": "A 2-year-old child has low-grade fever, a maculopapular rash lasting 3 days, and tender posterior auricular lymphadenopathy. What is the likely diagnosis and how is it confirmed?",
+   "marks": 5,
+   "answer": "Likely rubella. Confirmation is by rubella-specific IgM serology or a fourfold rise in rubella IgG between acute and convalescent samples. PCR can detect viral RNA. Clinical diagnosis alone is unreliable because the rash resembles other viral exanthems."
+  },
+  {
+   "q": "A pregnant woman in the first trimester is exposed to rubella. What is the main fetal risk and how is congenital rubella syndrome prevented?",
+   "marks": 5,
+   "answer": "First-trimester infection can cause congenital rubella syndrome with deafness, cataracts, cardiac defects and developmental delay. Prevention is through routine rubella-containing vaccination before pregnancy and high population coverage; there is no specific treatment once infection occurs."
+  },
+  {
+   "q": "List four classic features of congenital rubella syndrome.",
+   "marks": 5,
+   "answer": "Sensorineural deafness, cataract or congenital glaucoma, patent ductus arteriosus or pulmonary artery stenosis, and microcephaly with intellectual disability. Other features include purpura, hepatosplenomegaly and developmental delay."
+  },
+  {
+   "q": "A child with rubella is seen in a low-resource paediatric ward. What is the appropriate management?",
+   "marks": 5,
+   "answer": "Supportive care only: antipyretics for fever, fluids and nutrition, and monitoring for complications. Isolate the child from pregnant women and infants. No antiviral treatment exists. Advise immunisation after recovery and ensure contacts are vaccinated."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe rubella under the headings: cause and transmission, clinical features, congenital rubella syndrome, diagnosis, management and prevention, and complications.",
+   "marks": 20,
+   "answer": "**Cause and transmission (4 marks)** Rubella is caused by the rubella virus, a togavirus. It spreads by respiratory droplets and direct contact with nasopharyngeal secretions. Humans are the only reservoir. The virus is contagious from about one week before the rash appears until about one week after onset. In East African and low-resource settings, crowding and incomplete immunisation coverage sustain transmission. **Clinical features (4 marks)** Rubella is usually a mild viral illness in children. After an incubation period of about 14 to 21 days, a low-grade fever below 38.5 degrees Celsius develops, followed by a pink maculopapular rash that starts on the face and spreads to the trunk and limbs, lasting about three days. Tender enlargement of posterior auricular, occipital and cervical lymph nodes is common. Joint pain may occur, especially in older children and adults. Many infections are subclinical. **Congenital rubella syndrome (4 marks)** Infection in early pregnancy, especially the first trimester, can cross the placenta and damage developing fetal organs. The risk of congenital rubella syndrome is highest before 16 weeks. Features include sensorineural deafness, eye defects such as cataract and congenital glaucoma, heart defects such as patent ductus arteriosus and pulmonary artery stenosis, microcephaly, intellectual disability, low birth weight, purpura, hepatosplenomegaly and developmental delay. Infection later in pregnancy is less likely to cause major malformations. **Diagnosis (4 marks)** Diagnosis is suggested by the rash, lymphadenopathy and exposure history. Confirmation uses rubella-specific IgM serology or a fourfold rise in rubella IgG between acute and convalescent serum samples. Reverse transcription PCR can detect rubella RNA in throat swabs, urine or nasopharyngeal specimens. In congenital rubella syndrome, persistent rubella IgG beyond six to twelve months or detection of viral RNA supports the diagnosis. **Management and prevention (4 marks)** Management is supportive: antipyretics for fever, adequate fluids and nutrition, and observation for complications. There is no specific antiviral treatment. Isolate infected children from pregnant women and infants. Prevention relies on routine rubella-containing immunisation, often given as measles-rubella vaccine at nine months in targeted areas, with high coverage to protect pregnant women indirectly. Vaccinate women of childbearing age before pregnancy; rubella-containing vaccine is not given during pregnancy. **Complications (4 marks)** In children, complications are uncommon but include arthralgia, thrombocytopenia and rare encephalitis. In adults, arthritis is more frequent. The major complication is congenital rubella syndrome after maternal infection in early pregnancy, causing deafness, blindness, heart disease and neurodevelopmental impairment. Congenital rubella syndrome also causes long-term educational and social burden in low-resource settings."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

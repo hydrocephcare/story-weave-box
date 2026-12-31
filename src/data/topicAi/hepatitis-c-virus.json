@@ -1,122 +1,502 @@
 {
  "medical": true,
+ "clinicalScope": "Chronic hepatitis C virus infection in adults and children, a major cause of liver cirrhosis and hepatocellular carcinoma in East Africa",
+ "title": "Hepatitis C Virus (HCV) - Microbiology & Immunology",
  "subject": "Microbiology & immunology",
- "summary": "Hepatitis C virus (HCV) is an enveloped, single‑stranded RNA virus that infects hepatocytes. It causes a mostly non‑cytopathic, chronic liver disease that progresses from inflammation to fibrosis, cirrhosis, and hepatocellular carcinoma.",
+ "summary": "Hepatitis C is a blood-borne virus that infects liver cells and causes chronic inflammation, often without symptoms, leading to cirrhosis and liver cancer. Medically, it is an enveloped, single-stranded RNA virus with high genetic variability that persists via immune-mediated liver injury.",
  "aka": [
-  "Hepatitis C"
+  "Hep C",
+  "Non-A, non-B hepatitis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Enveloped, single-stranded RNA virus"
+  },
+  {
+   "a": "Spread",
+   "b": "Blood-to-blood contact, unsafe injections"
+  },
+  {
+   "a": "Key test",
+   "b": "Anti-HCV antibody + HCV RNA PCR"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Direct-acting antiviral (DAA) regimen"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "HCV belongs to the Flaviviridae family (genus Hepacivirus). It replicates in the cytoplasm of liver cells and evades immunity by blocking interferon signalling.",
+   "h": "Definition and classification",
+   "p": "Hepatitis C virus (HCV) is a hepatotropic, enveloped, single-stranded RNA virus belonging to the Flaviviridae family. It causes a spectrum of liver disease ranging from acute, often asymptomatic, infection to chronic hepatitis, cirrhosis, and hepatocellular carcinoma.",
    "b": [
-    "RNA virus, ~9.6 kb genome",
-    "Enveloped, lipoprotein‑rich particles",
-    "High genetic variability (7 genotypes)"
-   ]
-  },
-  {
-   "h": "Features of the organism",
-   "p": "The virus uses CD81, SR‑B1 and claudin‑1 on hepatocytes for entry. Its NS5A protein interferes with JAK‑STAT pathways, limiting interferon‑stimulated gene activation.",
-   "b": [
-    "Non‑cytopathic – liver injury is immune‑mediated",
-    "Rapid mutation → resistance to monotherapy"
-   ]
-  },
-  {
-   "h": "Transmission and life cycle",
-   "p": "HCV spreads mainly through blood. After entry, the RNA is translated into a polyprotein, cleaved by viral proteases, and assembled into infectious virions that are released with lipids.",
-   "b": [
-    "Percutaneous exposure (IV drug use, unsafe injections)",
-    "Blood transfusion before 1992 screening",
-    "Needle‑stick injuries, tattooing with non‑sterile equipment"
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "Acute infection is often silent; 75‑85 % become chronic. Chronic HCV leads to progressive fibrosis, cirrhosis, and hepatocellular carcinoma (HCC). Extra‑hepatic manifestations include mixed cryoglobulinemia and renal disease.",
-   "b": [
-    "Acute hepatitis: mild ALT rise, jaundice in <20 %",
-    "Chronic hepatitis: persistent ALT elevation, fibrosis on imaging/biopsy",
-    "Complications: decompensated cirrhosis, HCC, portal hypertension"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Combine serology for antibodies with nucleic‑acid testing for viral RNA. Staging uses liver elastography or biopsy and the METAVIR score (F0‑F4).",
-   "b": [
-    "Anti‑HCV antibody: screening, may be positive in resolved infection",
-    "HCV RNA PCR: confirms active infection, quantifies viral load",
-    "Genotype testing: guides treatment duration"
+    "Classified as a Flavivirus, related to Dengue and Zika viruses.",
+    "Genotypes 1-6 are recognized, with genotype 1 dominant in East Africa.",
+    "The virus is non-cytopathic; liver injury is mediated by the host immune response.",
+    "Chronic infection is defined as HCV RNA positivity for 6 months or more.",
+    "It is the leading cause of cryptogenic cirrhosis in many regions."
    ],
    "t": [
     {
-     "a": "Anti‑HCV antibody",
-     "b": "Does the patient have prior exposure? Positive indicates exposure; must be followed by RNA test to confirm active infection"
-    },
-    {
-     "a": "HCV RNA PCR",
-     "b": "Is there active viral replication? Detectable RNA confirms current infection; undetectable after treatment indicates cure (SVR)"
-    },
-    {
-     "a": "Liver elastography (FibroScan)",
-     "b": "What is the degree of fibrosis? Stiffness >12 kPa suggests cirrhosis (F4); guides urgency of treatment and surveillance for HCC"
+     "a": "Genotype",
+     "b": "Determines treatment regimen choice and response"
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Direct‑acting antivirals (DAAs) target NS3/4A protease, NS5A, and NS5B polymerase, achieving >95 % cure rates. Treat all chronic patients regardless of stage, with priority to those with advanced fibrosis.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Transmission is primarily blood-borne, with percutaneous exposure being the main route. In low-resource settings, unsafe injections and medical procedures are major drivers. The prevalence varies, with higher rates in certain high-risk groups.",
    "b": [
-    "DAA regimens (e.g., NS5A inhibitor + NS5B polymerase inhibitor) – chosen for high efficacy, oral dosing, minimal side‑effects",
-    "Avoid interferon‑based therapy – poor tolerance, low SVR",
-    "Monitor ALT, bilirubin, and HCV RNA at end of treatment and 12 weeks post‑treatment"
+    "Percutaneous exposure to infected blood is the primary mode of transmission.",
+    "Shared needles and syringes in healthcare settings are a major risk factor.",
+    "Historical blood transfusions before 1992 screening introduced a significant risk.",
+    "Tattooing and body piercing with non-sterile equipment are additional risks.",
+    "Sexual transmission is possible but less efficient than blood-borne spread.",
+    "In East Africa, the prevalence is estimated between 1.5% and 3%."
+   ],
+   "t": [
+    {
+     "a": "Risk group",
+     "b": "Healthcare workers and people with history of transfusion"
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams and clinical reasoning.",
+   "h": "Cause: the organism and its structure",
+   "p": "HCV is a small, enveloped RNA virus with a positive-sense, single-stranded genome. Its structure includes a lipid envelope derived from host cell membranes, surrounded by a nucleocapsid core protein, and a single envelope glycoprotein.",
    "b": [
-    "HCV is non‑cytopathic; liver injury is immune‑mediated",
-    "Positive anti‑HCV + detectable RNA = active infection",
-    "DAA therapy cures >95 % without interferon"
+    "The genome is approximately 9.6 kilobases of positive-sense RNA.",
+    "It is an enveloped virus with a lipid bilayer derived from host membranes.",
+    "The core protein forms the nucleocapsid that encloses the viral RNA.",
+    "The envelope contains a single surface glycoprotein, E1 and E2.",
+    "The virus has high genetic variability due to its RNA-dependent RNA polymerase.",
+    "This variability allows it to evade the immune system."
+   ],
+   "t": [
+    {
+     "a": "Genome type",
+     "b": "Positive-sense, single-stranded RNA"
+    }
+   ]
+  },
+  {
+   "h": "Viral life cycle (replication), step by step",
+   "p": "The HCV life cycle begins with attachment to hepatocytes via specific receptors, followed by entry into the cell. The viral RNA is then released into the cytoplasm and translated into a polyprotein. This polyprotein is cleaved into structural and non-structural proteins, which then replicate the viral genome and assemble new virions.",
+   "b": [
+    "Attachment occurs via the E2 glycoprotein binding to CD81 and SR-BI receptors.",
+    "Entry is mediated by clathrin-mediated endocytosis and membrane fusion.",
+    "The viral RNA is released into the cytoplasm and translated into a polyprotein.",
+    "The polyprotein is cleaved by host and viral proteases into individual proteins.",
+    "The NS5B RNA-dependent RNA polymerase replicates the viral genome.",
+    "New virions assemble at the endoplasmic reticulum and are released.",
+    "Direct-acting antivirals (DAAs) target the NS3/4A protease, NS5A, and NS5B polymerase."
+   ],
+   "t": [
+    {
+     "a": "Replication step",
+     "b": "NS5B polymerase synthesizes new viral RNA strands"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Hepatitis C virus (HCV) is a bloodborne RNA virus that infects hepatocytes. Its non‑cytopathic nature means liver damage results from the host immune response rather than direct viral killing. Over decades, chronic inflammation drives fibrosis and cirrhosis.",
+   "b": [
+    "Viral entry occurs via CD81 and scavenger receptor on hepatocytes",
+    "HCV RNA is released into cytoplasm and translated into a single polyprotein",
+    "Host CD4+ and CD8+ T cells mount a response that fails to clear the virus",
+    "Persistent infection leads to ongoing immune activation and hepatocyte injury",
+    "Elevated ALT and AST reflect ongoing hepatocellular inflammation",
+    "Fibrosis stage correlates with degree of collagen deposition on biopsy"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Grossly, the liver may appear enlarged, firm, and nodular in advanced disease. Microscopically, portal inflammation, interface hepatitis, and steatosis are seen early; later, bridging fibrosis and regenerative nodules characterize cirrhosis.",
+   "b": [
+    "Portal tracts show lymphocytic infiltration and plasma cells",
+    "Interface hepatitis features interface zone between inflammation and hepatocytes",
+    "Steatosis appears as macrovesicular droplets in hepatocytes",
+    "Fibrosis progresses from portal to bridging and then micronodular patterns",
+    "Regenerative nodules are surrounded by fibrous septa in cirrhosis",
+    "Hepatocellular carcinoma arises in cirrhotic livers, often well‑differentiated"
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Acute HCV infection is often asymptomatic; jaundice occurs in less than 20% of cases. The majority progress to chronic infection, which may remain silent for years until decompensated cirrhosis or HCC develops.",
+   "b": [
+    "Acute phase: mild flu-like illness, rarely jaundice",
+    "Chronic phase: fatigue, right upper quadrant discomfort, anorexia",
+    "Advanced cirrhosis: ascites, peripheral oedema, spider angiomata",
+    "Hepatic encephalopathy presents as confusion, asterixis, or coma",
+    "Jaundice and pruritus indicate biliary obstruction or severe liver failure",
+    "HCC may present with weight loss, early satiety, or right shoulder pain"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history should explore blood exposure, injection drug use, transfusions before 1992, and occupational needle‑stick injuries. Examination looks for chronic liver disease stigmata and systemic signs of complications.",
+   "b": [
+    "Ask about IV drug use, tattoos, and needlestick incidents",
+    "Document duration of risk factors and prior liver tests",
+    "Look for palmar erythema, spider naevi, and gynecomastia",
+    "Check for caput medusae and shifting dullness if ascites present",
+    "Examine for peripheral neuropathy if cryoglobulinaemia suspected",
+    "Assess for encephalopathy using asterixis and level of consciousness"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Hepatitis C virus (HCV) infection is diagnosed by detecting antibodies and viral RNA. In low-resource settings, rapid antibody tests screen for past or present infection; positive results require confirmatory HCV RNA (PCR) to confirm active viremia and genotype.",
+   "b": [
+    "Anti-HCV positive means past or present infection; cannot distinguish acute from chronic",
+    "HCV RNA detects active viremia; result is either detected or not detected",
+    "Genotype testing identifies viral type; genotype 1 and 3 are most common in East Africa",
+    "Liver function tests: ALT/AST may be normal in chronic infection despite significant fibrosis",
+    "FibroScan or ultrasound elastography measures liver stiffness; higher kPa indicates advanced fibrosis or cirrhosis",
+    "HIV co-testing is essential; HIV-HCV coinfection accelerates liver disease progression"
+   ],
+   "t": [
+    {
+     "a": "Anti-HCV antibody test",
+     "b": "Answers: \"Is there past or present HCV exposure?\" Positive = exposure; Negative = no exposure. Window period up to 2 months after infection."
+    },
+    {
+     "a": "HCV RNA (PCR) test",
+     "b": "Answers: \"Is there active viral replication?\" Detected = active infection; Not detected = cleared infection or false positive antibody."
+    },
+    {
+     "a": "HCV genotype test",
+     "b": "Answers: \"Which viral genotype is present?\" Guides treatment duration and drug selection; genotypes 1, 2, 3, 4, 5, 6 exist."
+    },
+    {
+     "a": "ALT/AST levels",
+     "b": "Answers: \"Are liver enzymes elevated?\" May be normal in chronic HCV; isolated ALT rise is common; trend matters more than single value."
+    },
+    {
+     "a": "Liver stiffness measurement (FibroScan)",
+     "b": "Answers: \"How much fibrosis or cirrhosis is present?\" Stiffness > 12 kPa suggests cirrhosis; guides need for surveillance."
+    },
+    {
+     "a": "HIV co-infection test",
+     "b": "Answers: \"Is HIV present?\" Coinfection changes treatment urgency and monitoring; WHO recommends test-and-treat for all."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Right upper quadrant discomfort and fatigue in an at-risk patient may mimic other chronic liver diseases. Excluding viral hepatitis types A, B, and E, alcoholic liver disease, non-alcoholic fatty liver disease, and autoimmune hepatitis requires specific serology and imaging.",
+   "b": [
+    "Hepatitis A virus (HAV): transmitted faecally-oral; acute self-limiting; anti-HAV IgM positive; no chronic infection",
+    "Hepatitis B virus (HBV): transmitted blood/sexual; chronic possible; HBsAg positive; different serology panel required",
+    "Alcoholic liver disease: history of heavy alcohol use; AST:ALT ratio > 2:1; often with malnutrition signs",
+    "Non-alcoholic fatty liver disease (NAFLD): associated with metabolic syndrome; ultrasound shows hepatic steatosis; no viral markers",
+    "Autoimmune hepatitis: young women; positive anti-nuclear antibody (ANA) or anti-smooth muscle antibody (SMA); may have globulin elevation",
+    "Hepatitis E virus (HEV): outbreak-related; pregnant women high risk; anti-HEV IgM positive; usually acute and self-limiting"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "The goal of HCV treatment is to achieve a sustained virological response (SVR), defined as undetectable HCV RNA 12 weeks after stopping therapy, which correlates with cure and reduced liver complications. Treatment is now pan-genotypic with direct-acting antivirals (DAAs).",
+   "b": [
+    "All adults with chronic HCV infection should be offered curative antiviral therapy regardless of fibrosis stage",
+    "Direct-acting antivirals (DAAs): sofosbuvir/ledipasvir or sofosbuvir/daclatasvir are pan-genotypic regimens",
+    "Treatment duration is typically 8-12 weeks depending on genotype and prior treatment history",
+    "Patients co-infected with HIV should start antiretroviral therapy (ART) and HCV treatment; timing depends on clinical status",
+    "Decompensated cirrhosis (Child-Pugh C) requires specialist referral before DAA initiation due to risk of hepatic decompensation",
+    "Post-treatment: monitor HCV RNA at 12 weeks (SVR confirmation); lifelong surveillance for hepatocellular carcinoma in cirrhotic patients"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Modern HCV treatment uses direct-acting antivirals that target viral non-structural proteins, achieving cure rates >95% with short treatment courses. These drugs have high barriers to resistance when used in combination.",
+   "b": [
+    "Sofosbuvir: nucleotide analogue polymerase inhibitor; incorporated into viral RNA chain causing chain termination",
+    "Ledipasvir: NS5A inhibitor; binds viral NS5A protein blocking viral replication complex formation",
+    "Daclatasvir: NS5A inhibitor; similar mechanism to ledipasvir; binds NS5A protein with high affinity",
+    "Common adverse effects: fatigue headache; serious events rare; discontinuation due to adverse events uncommon",
+    "Contraindications: active decompensated cirrhosis (Child-Pugh C) for some regimens; severe renal impairment requires dose adjustment",
+    "Drug interactions: strong CYP3A4 inducers (rifampin carbamazepine) reduce DAA levels; co-administration with HIV protease inhibitors requires caution",
+    "Monitoring: HCV RNA at baseline and end of treatment; liver function tests at start and during treatment; renal function if using specific regimens"
+   ],
+   "t": [
+    {
+     "a": "Sofosbuvir/ledipasvir",
+     "b": "Mechanism: polymerase inhibition (sofosbuvir) plus NS5A blockade (ledipasvir); PK: oral absorption high; metabolised liver; half-life ~0.4 day; monitor HCV RNA and LFTs"
+    },
+    {
+     "a": "Sofosbuvir/daclatasvir",
+     "b": "Mechanism: polymerase inhibition plus NS5A inhibition; PK: oral; half-life daclatasvir ~12-24h; contraindicated with strong CYP3A4 inducers; monitor for fatigue and headache"
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Hepatitis C is a blood-borne RNA virus causing mostly non-cytopathic, immune-mediated chronic liver disease. Most infected persons develop chronic infection, progressing silently over decades to fibrosis, cirrhosis, and hepatocellular carcinoma. Clinical decline often presents de novo in low-resource settings where advanced disease is common at diagnosis.",
+   "b": [
+    "Cirrhosis develops in 15-30% of chronically infected adults after 20-30 years",
+    "Hepatocellular carcinoma risk increases 17-25 fold with cirrhosis",
+    "Decompensated cirrhosis signs: ascites, encephalopathy, variceal bleeding",
+    "Extrahepatic manifestations: cryoglobulinemia, glomerulonephritis, lichen planus",
+    "Liver transplant indication: refractory complications or HCC within criteria",
+    "Post-treatment surveillance: lifelong HCC screening for cirrhotic patients"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Clinical management requires adjustment for host factors that alter drug metabolism, disease progression, or vertical transmission risk. In low-resource settings, access to specialised care further stratifies risk.",
+   "b": [
+    "Pregnancy: safe direct-acting antivirals available; treat after delivery if possible",
+    "Breastfeeding: no viral transmission via milk; antiviral traces minimal",
+    "Newborns/children: screen if mother HCV RNA positive; treat only if chronic after age 3 years",
+    "Older people: higher baseline fibrosis; assess comorbidities before therapy",
+    "Kidney disease: dose-adjust some antivirals; avoid ribavirin if severe impairment",
+    "Liver disease: Child-Pugh score guides antiviral eligibility and monitoring",
+    "HIV co-infection: treat both simultaneously; DAAs highly effective with ART"
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "No vaccine exists; prevention relies on interrupting blood-borne transmission and identifying undiagnosed infection. Public health efforts focus on safe injection practices, screening high-risk groups, and treating infected persons to reduce community viral load.",
+   "b": [
+    "Primary: sterile needles, safe injection practices, infection control in clinics",
+    "Secondary: blood screening (RNA or anti-HCV) since 1992 in all units",
+    "Tertiary: treat all chronic infected persons to prevent cirrhosis and HCC",
+    "Harm reduction: needle exchange, opioid substitution therapy",
+    "Healthcare workers: post-exposure prophylaxis with DAA regimens",
+    "Screening: one-time opt-out test for adults 18-79; risk-based repeat testing"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Signs of decompensated cirrhosis: ascites, encephalopathy, variceal bleeding",
-  "Acute liver failure: INR >1.5, encephalopathy, jaundice",
-  "Sudden worsening of ALT/AST >10 × ULN with coagulopathy"
+  "New confusion or disorientation",
+  "Vomiting blood or black tarry stool",
+  "Yellowing of skin or eyes rapidly worsening",
+  "Severe abdominal pain or tenderness"
  ],
  "faq": [
   {
-   "q": "Can hepatitis C be transmitted sexually?",
-   "a": "Rarely; risk increases with HIV co‑infection or traumatic sexual practices."
+   "q": "Can Hepatitis C be cured?",
+   "a": "Yes, direct-acting antiviral therapy achieves cure rates exceeding 90% in most patients."
   },
   {
-   "q": "Why is a liver biopsy still sometimes needed?",
-   "a": "When non‑invasive tests are inconclusive for fibrosis stage or to assess co‑existing liver disease."
+   "q": "Is breastfeeding safe for HCV-positive mothers?",
+   "a": "Yes, transmission through breast milk is rare; however, avoid breastfeeding if nipples are cracked or bleeding."
   },
   {
-   "q": "Is there a vaccine for HCV?",
-   "a": "No, high genetic variability has prevented vaccine development."
+   "q": "Can HCV infection resolve on its own?",
+   "a": "Approximately 15-25% of infected persons clear the virus spontaneously within six months without treatment."
   }
  ],
  "exam": [
-  "Explain why HCV causes chronic liver disease despite being non‑cytopathic.",
-  "List the diagnostic algorithm for confirming chronic HCV infection and staging fibrosis.",
-  "Describe the rationale for using DAAs over interferon‑based regimens."
+  "What is the primary mode of HCV transmission in low-resource settings? — Percutaneous exposure via unsafe injections, blood transfusion before 1992, or non-sterile tattooing equipment.",
+  "How does HCV differ from HBV regarding liver cell damage? — HCV is predominantly non-cytopathic; liver injury is immune-mediated rather than direct viral destruction.",
+  "Why are interferon-based regimens no longer first-line for chronic HCV? — Direct-acting antivirals offer higher cure rates with shorter duration and fewer side effects.",
+  "What extrahepatic manifestation is strongly associated with HCV infection? — Mixed cryoglobulinemia, often presenting with purpura, arthralgia, and glomerulonephritis.",
+  "Which genotype is most common globally and in East Africa, influencing treatment duration? — Genotype 3 is prevalent in many regions, but genotype 1 is also common; genotype mapping guides therapy.",
+  "What is the significance of a positive HCV antibody test? — It indicates past or present infection; confirmatory RNA testing is required to determine active infection and guide treatment.",
+  "Why is ribavirin still included in some HCV regimens? — It enhances antiviral efficacy and reduces the risk of relapse, particularly in genotype 3 infection.",
+  "What monitoring is essential during HCV direct-acting antiviral therapy? — Baseline and follow-up viral load to confirm sustained virologic response and assess for treatment failure.",
+  "How does HCV-related cirrhosis increase hepatocellular carcinoma risk? — Chronic inflammation, fibrosis, and regenerative nodules create a microenvironment conducive to malignant transformation.",
+  "What is the recommended timing for HCC surveillance in HCV patients with cirrhosis? — Ultrasound every six months, with or without alpha-fetoprotein, based on regional guidelines."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32‑year‑old man in a rural clinic presents after a needle‑stick injury; 2 weeks later he has mild ALT rise but no jaundice. Which test best confirms chronic HCV infection?",
+   "o": [
+    "Anti‑HCV antibody ELISA",
+    "HCV core antigen assay",
+    "Quantitative HCV RNA PCR",
+    "Liver biopsy",
+    "Ultrasound elastography"
+   ],
+   "a": 2,
+   "e": "Quantitative HCV RNA PCR detects active viral replication and confirms chronic infection. Anti‑HCV may be positive from past exposure; core antigen is less sensitive; biopsy assesses damage; elastography evaluates fibrosis."
+  },
+  {
+   "q": "Which of the following statements about HCV pathogenesis is false?",
+   "o": [
+    "The virus directly lyses hepatocytes",
+    "Liver injury is mainly immune‑mediated",
+    "HCV has high genetic variability",
+    "Infection is usually non‑cytopathic",
+    "Chronic infection can lead to hepatocellular carcinoma"
+   ],
+   "a": 0,
+   "e": "HCV does not directly lyse hepatocytes; injury is immune‑mediated. The other statements are true regarding variability, non‑cytopathic nature, and long‑term risks."
+  },
+  {
+   "q": "In an East African hospital, a patient with chronic HCV has a transient elastography reading of 13 kPa. What stage of liver disease does this represent?",
+   "o": [
+    "No fibrosis",
+    "Significant fibrosis (F2)",
+    "Advanced fibrosis (F3)",
+    "Cirrhosis (F4)",
+    "Acute hepatitis"
+   ],
+   "a": 3,
+   "e": "A reading ≥12.5 kPa corresponds to cirrhosis (F4). Lower thresholds define significant or advanced fibrosis; acute hepatitis does not use elastography staging."
+  },
+  {
+   "q": "Which route is NOT a recognized mode of HCV transmission?",
+   "o": [
+    "Sharing contaminated needles",
+    "Blood transfusion before 1992 screening",
+    "Unprotected sexual intercourse in monogamous couples",
+    "Mother‑to‑child via breast milk",
+    "Occupational needle‑stick injury"
+   ],
+   "a": 2,
+   "e": "Unprotected sex in monogamous couples carries very low risk and is not a primary transmission route. The other options are established transmission pathways."
+  },
+  {
+   "q": "A patient screened positive for anti‑HCV antibodies but has an undetectable HCV RNA PCR. Which interpretation is correct?",
+   "o": [
+    "Acute infection in the window period",
+    "Chronic infection with low‑level viremia",
+    "Resolved infection or successful treatment",
+    "Laboratory error; repeat PCR needed",
+    "Coinfection with hepatitis B"
+   ],
+   "a": 2,
+   "e": "Undetectable RNA with positive antibody indicates resolved infection or successful antiviral therapy. Acute infection would show detectable RNA; low‑level viremia would still be detectable."
+  },
+  {
+   "q": "Which genotype is most prevalent in East Africa and influences treatment length?",
+   "o": [
+    "Genotype 2",
+    "Genotype 3",
+    "Genotype 4",
+    "Genotype 5",
+    "Genotype 6"
+   ],
+   "a": 2,
+   "e": "Genotype 4 is the dominant HCV genotype in East Africa, often requiring longer treatment courses. The other genotypes are less common in this region."
+  },
+  {
+   "q": "A 35-year-old IV drug user presents with fatigue and mild jaundice. HCV RNA is positive. Which statement best guides initial management?",
+   "o": [
+    "Start immediate direct-acting antiviral therapy",
+    "Wait for spontaneous viral clearance",
+    "Treat only if ALT is >500 U/L",
+    "Test for HIV coinfection before any treatment",
+    "Perform liver biopsy before considering therapy"
+   ],
+   "a": 0,
+   "e": "Current guidelines recommend treating all chronic HCV patients regardless of ALT levels. Spontaneous clearance occurs in <25%. HIV coinfection does not preclude HCV treatment. Biopsy is not required before DAA initiation."
+  },
+  {
+   "q": "Which feature best distinguishes HCV from HBV regarding viral pathogenesis?",
+   "o": [
+    "HCV causes direct cytopathic damage to hepatocytes",
+    "HBV integrates into host genome more frequently",
+    "HCV injury is predominantly immune-mediated",
+    "HBV has higher genetic variability than HCV",
+    "Both viruses cause identical liver pathology"
+   ],
+   "a": 2,
+   "e": "HCV is non-cytopathic; liver injury results from immune responses. HBV frequently integrates into host DNA. HCV has 7 genotypes but HBV has higher antigenic variability. Pathology differs significantly between the two viruses."
+  },
+  {
+   "q": "A patient with chronic HCV infection presents with new-onset confusion and asterixis. What complication should be suspected?",
+   "o": [
+    "Hepatocellular carcinoma",
+    "Spontaneous bacterial peritonitis",
+    "Hepatic encephalopathy",
+    "Portosystemic encephalopathy type 2",
+    "Refractory ascites"
+   ],
+   "a": 2,
+   "e": "Confusion with asterixis in a cirrhotic patient indicates hepatic encephalopathy. This is a common complication of advanced HCV-related cirrhosis. HCC typically presents with pain or weight loss. SBP presents with abdominal pain and fever."
+  },
+  {
+   "q": "In a resource-limited setting, a pregnant woman with chronic HCV asks about breastfeeding. What is the recommended guidance?",
+   "o": [
+    "Avoid breastfeeding entirely due to high transmission risk",
+    "Breastfeeding is safe if viral load is undetectable",
+    "Avoid breastfeeding only if cracked nipples are present",
+    "Formula feeding is mandatory for all HCV-infected mothers",
+    "Breastfeeding transmits HCV in >50% of cases"
+   ],
+   "a": 2,
+   "e": "Current evidence suggests HCV transmission through breast milk is rare. The main risk is from cracked or bleeding nipples. Exclusive breastfeeding is acceptable with proper care. Formula is not mandatory if nipples are intact."
+  },
+  {
+   "q": "Which extrahepatic manifestation is most strongly associated with HCV infection?",
+   "o": [
+    "Palmar erythema",
+    "Type II mixed cryoglobulinemia",
+    "Spider angiomata",
+    "Plantar fasciitis",
+    "Erythema nodosum"
+   ],
+   "a": 1,
+   "e": "HCV is strongly associated with mixed cryoglobulinemia, particularly type II. This immune complex-mediated condition can cause vasculitis, arthralgia, and renal disease. Palmar erythema and spider angiomata are more associated with liver disease generally."
+  },
+  {
+   "q": "A patient coinfected with HCV and HIV presents for care. Which statement about management is correct?",
+   "o": [
+    "HCV treatment is contraindicated in HIV-coinfected patients",
+    "HIV medications must be stopped before starting HCV therapy",
+    "DAAs are safe and effective with antiretrovirals",
+    "Only interferon-based therapy should be used",
+    "HIV coinfection always requires treatment deferral"
+   ],
+   "a": 2,
+   "e": "Direct-acting antivirals have excellent safety profiles with HIV antiretrovirals. Drug interactions exist but can be managed. Guidelines recommend treating both infections. Interferon is rarely used now due to side effects and lower efficacy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three risk factors for HCV transmission in low-resource settings.",
+   "marks": 5,
+   "answer": "Unsafe injection practices, reuse of needles/syringes, and traditional practices involving skin penetration (e.g., scarification, tattooing). Blood transfusion without screening is also a major risk."
+  },
+  {
+   "q": "Describe the natural history of HCV infection from acute to chronic stages.",
+   "marks": 5,
+   "answer": "Acute HCV infection is often asymptomatic with mild ALT elevation. In >75% of cases, infection becomes chronic. Chronic HCV progresses slowly over decades from steatosis and inflammation to fibrosis, cirrhosis, and hepatocellular carcinoma."
+  },
+  {
+   "q": "What is the significance of anti-HCV antibody positivity in a patient with chronic liver disease?",
+   "marks": 5,
+   "answer": "Anti-HCV antibody indicates past or current infection. It does not distinguish between acute and chronic infection or cure status. Confirmation of active viremia requires HCV RNA testing. A positive antibody with negative RNA means resolved infection."
+  },
+  {
+   "q": "Explain why HCV is considered a non-cytopathic virus.",
+   "marks": 5,
+   "answer": "HCV does not directly kill hepatocytes. Liver damage results from the host immune response, particularly T-cell mediated immunity targeting infected cells, and from viral proteins triggering inflammatory cascades."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathogenesis, clinical features, and management of chronic Hepatitis C virus infection.",
+   "marks": 20,
+   "answer": "Pathogenesis (10 marks): HCV is a non-cytopathic, enveloped single-stranded RNA virus that primarily infects hepatocytes. Liver injury is immune-mediated, not direct viral cytotoxicity. The virus evades immunity through high genetic variability (7 genotypes, >100 subtypes) and inhibition of JAK-STAT signalling, blocking interferon action. Chronic infection persists due to viral persistence and T-cell exhaustion. Clinical features (5 marks): Most acute infections are asymptomatic. When symptomatic, it presents as mild hepatitis with jaundice in <20%. Chronic infection is often silent for decades. Symptoms of decompensated cirrhosis (ascites, variceal bleeding, encephalopathy) appear late. Extrahepatic manifestations include cryoglobulinemia and lymphoproliferative disorders. Investigations (3 marks): Diagnosis requires anti-HCV antibody screening, followed by HCV RNA PCR to confirm active infection. Genotyping is essential for treatment selection. Liver fibrosis assessment (FibroScan or biopsy) stages disease. ALT may be normal in chronic disease. Management (2 marks): Direct-acting antiviral (DAA) regimens achieve >95% cure rates regardless of genotype or cirrhosis status. Treatment is oral, short-duration (8-12 weeks), and recommended for all chronic HCV patients. No vaccine exists. Complications (0 marks): Cirrhosis develops in ~20% after 20-30 years. HCC risk is increased, especially in cirrhotic patients. Decompensated liver disease may require transplantation."
+  }
  ],
  "related": [
-  "Hepatitis B virus",
-  "Hepatitis A virus",
+  "Hepatitis A",
+  "Hepatitis B",
+  "Alcoholic liver disease",
+  "Non-alcoholic fatty liver disease",
   "Hepatocellular carcinoma",
-  "Liver cirrhosis",
-  "Blood‑borne infections",
-  "Direct‑acting antivirals"
+  "Cirrhosis",
+  "HIV co-infection",
+  "Liver transplantation"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "disease",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

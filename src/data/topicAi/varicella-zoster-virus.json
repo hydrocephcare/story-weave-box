@@ -1,126 +1,411 @@
 {
  "medical": true,
+ "clinicalScope": "Varicella-Zoster Virus infection in immunocompromised and low-resource settings",
+ "title": "VZV Microbiology",
  "subject": "Microbiology & immunology",
- "summary": "Varicella‑zoster virus (VZV) is a DNA poxvirus that causes primary varicella (chickenpox) and re‑activation zoster (shingles). It spreads via respiratory droplets and skin lesions, and latency resides in dorsal‑root ganglia.",
+ "summary": "VZV is a human herpesvirus causing primary varicella (chickenpox) and reactivation herpes zoster (shingles). After acute infection, it establishes latency in dorsal root ganglia and can reactivate decades later, particularly with immunosuppression.",
  "aka": [
-  "Human herpesvirus 3",
-  "Chickenpox virus"
+  "Chickenpox virus",
+  "Herpes zoster virus"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Human herpesvirus type 3 (HHV-3)"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets and direct contact with lesions"
+  },
+  {
+   "a": "Key test",
+   "b": "PCR from vesicle fluid or vesicle swab"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Acyclovir within 72 hours of rash onset"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "VZV is a large, enveloped double‑stranded DNA virus in the Herpesviridae family. After primary infection it establishes lifelong latency in sensory ganglia, reactivating when cell‑mediated immunity wanes.",
+   "h": "Classification and overview",
+   "p": "VZV is a ubiquitous human herpesvirus with two distinct clinical syndromes: primary infection manifests as varicella (chickenpox), while reactivation from latency causes herpes zoster (shingles). It is endemic worldwide, with nearly universal infection by adulthood in tropical regions and lower lifetime incidence in temperate climates.",
    "b": [
-    "DNA virus, 125 kb genome",
-    "Enveloped, icosahedral capsid",
-    "Latency in dorsal‑root and cranial ganglia"
+    "Classified as Human Herpesvirus 3 (HHV-3)",
+    "Enveloped DNA virus with icosahedral capsid",
+    "Two clinical entities: varicella (primary) and zoster (reactivation)",
+    "Latency established in dorsal root and cranial nerve ganglia",
+    "Global distribution with higher attack rates in children in tropical zones"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The virion contains a core with linear DNA, surrounded by a proteinaceous tegument and a lipid envelope studded with glycoproteins that mediate entry into respiratory epithelium.",
+   "h": "Morphology and structure",
+   "p": "VZV is a large enveloped double-stranded DNA virus belonging to the Alphaherpesvirinae subfamily. The virion measures approximately 180-200 nm, featuring a proteinaceous capsid surrounded by a lipid bilayer studded with glycoproteins essential for cell entry and cell-to-cell spread.",
    "b": [
-    "Glycoprotein E (gE) essential for cell‑to‑cell spread",
-    "Tegument proteins inhibit interferon response"
+    "Linear double-stranded DNA genome of approximately 125 kilobases",
+    "Envelope contains glycoproteins gE, gI, gC, and gB",
+    "Capsid symmetry is icosahedral with T=16 lattice",
+    "Virion size ranges 180-200 nanometers in diameter",
+    "Glycoprotein E (gE) is essential for neuroinvasion and spread"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Inhalation of aerosolised droplets or contact with vesicular fluid spreads VZV. After replication in the nasopharynx, it disseminates via bloodstream to skin. Latency follows neuronal transport to ganglia.",
+   "h": "Virulence factors",
+   "p": "VZV employs several glycoproteins and enzymatic activities to facilitate entry, egress, and immune evasion. The viral glycoprotein E (gE) and I (gI) complex mediates cell-to-cell spread without exposure to neutralizing antibodies, while viral protein kinase (ORF47) phosphorylates host and viral proteins to modulate immune responses.",
    "b": [
-    "Contagious 1–2 days before rash",
-    "Incubation 10‑21 days"
+    "Glycoprotein E/I complex enables cell-to-cell spread",
+    "Viral protein kinase ORF47 inhibits MHC class I presentation",
+    "Immediate-early protein 63 (IE63) suppresses interferon signaling",
+    "Glycoprotein C (gC) binds complement component C3b",
+    "Thymidine kinase (TK) phosphorylates aciclovir for activation"
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "VZV is highly contagious, spreading efficiently via respiratory droplets and aerosolized particle dissemination during the prodromal phase and through direct contact with vesicle fluid. The basic reproduction number (R0) in susceptible populations ranges from 10 to 12, making it one of the most transmissible human pathogens.",
+   "b": [
+    "Airborne transmission via respiratory droplets is primary route",
+    "Direct contact with vesicle fluid is highly infectious",
+    "Aerosolized virus can remain viable in air for short periods",
+    "Incubation period averages 14 days (range 10-21 days)",
+    "R0 estimated 10-12 in fully susceptible populations"
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "Varicella-zoster virus is a double-stranded DNA herpesvirus that causes chickenpox after first infection and shingles after reactivation. It enters through the respiratory tract or skin, spreads through blood and nerves, then hides in dorsal-root and cranial ganglia where antibodies keep it controlled.",
+   "b": [
+    "Inhaled droplets or direct vesicle fluid infect the upper respiratory mucosa and conjunctiva.",
+    "Primary viraemia seeds skin, liver, spleen and sensory ganglia before the rash appears.",
+    "Cell-mediated immunity limits viral spread; antibody alone does not prevent reactivation.",
+    "Virus travels down sensory nerves to skin, causing a painful vesicular rash in one dermatome.",
+    "Latent virus persists for life in ganglia without causing inflammation while dormant.",
+    "Weakening immunity from age, HIV, malnutrition or chemotherapy permits reactivation as shingles."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Chickenpox begins with fever and malaise followed by an itchy rash that crops in waves and crusts over. Shingles causes a painful, one-sided vesicular rash confined to a single dermatome, often in older adults or immunocompromised patients.",
+   "b": [
+    "Chickenpox rash starts on the trunk and face, then spreads centripetally to limbs.",
+    "Lesions show macules, papules, vesicles and crusts at the same time, described as a stellate pattern.",
+    "Fever and tiredness precede the rash by one to two days in most children.",
+    "Shingles pain may begin before the rash and is felt along one sensory nerve distribution.",
+    "Ophthalmic zoster involves the forehead and nose and can threaten vision.",
+    "Disseminated zoster with many lesions outside one dermatome suggests severe immune suppression."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis is usually clinical from the typical rash. Laboratory tests confirm uncertain cases, especially in pregnant women, newborns and immunocompromised patients.",
+   "b": [
+    "Viral PCR from vesicle swab or crust is the most sensitive confirmatory test.",
+    "A positive PCR detects VZV DNA and supports active infection.",
+    "Direct fluorescent antibody on lesion scrapings gives a rapid result where PCR is unavailable.",
+    "IgM appears during primary infection and indicates recent varicella.",
+    "IgG shows past infection or vaccine-induced immunity and predicts protection.",
+    "A Tzanck smear shows multinucleated giant cells but cannot distinguish VZV from herpes simplex."
    ],
    "t": [
     {
-     "a": "PCR of lesion fluid",
-     "b": "Is the rash caused by VZV? Positive PCR confirms VZV DNA, especially when clinical picture is atypical."
+     "a": "VZV PCR from vesicle fluid",
+     "b": "Confirms active infection; positive means viral DNA present."
     },
     {
-     "a": "Serology (IgM/IgG)",
-     "b": "Has the patient had prior exposure? IgM indicates recent infection; IgG shows past infection or vaccination."
+     "a": "VZV IgG serology",
+     "b": "Shows immunity from past infection or vaccination; negative means susceptible."
+    },
+    {
+     "a": "VZV IgM serology",
+     "b": "Suggests recent primary infection when positive."
     }
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Primary infection produces varicella (diffuse vesicular rash, fever). Reactivation yields herpes zoster, a painful, dermatomal vesicular eruption that can lead to post‑herpetic neuralgia.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Antivirals reduce viral replication and are most effective when started early. Supportive care includes fever control, itch relief and preventing bacterial skin infection.",
    "b": [
-    "Varicella: mild in children, severe in immunocompromised or adults",
-    "Zoster: risk ↑ with age >50, HIV, malignancy, steroids"
+    "Acyclovir is the first-line antiviral for varicella and zoster in many low-resource settings.",
+    "Valaciclovir and famciclovir have better oral absorption and need fewer daily doses.",
+    "Start treatment within 72 hours of rash onset for greatest benefit in shingles.",
+    "Intravenous aciclovir is used for severe disease, disseminated zoster or immunocompromised patients.",
+    "Resistance is rare but linked to thymidine kinase or DNA polymerase mutations, reducing aciclovir activity.",
+    "Keep skin clean, trim nails and treat secondary bacterial infection if pustules or spreading redness occur."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical picture is usually sufficient, but laboratory confirmation is needed for atypical presentations, immunocompromised hosts, or when differentiating from HSV or drug eruptions.",
+   "h": "Resistance",
+   "p": "Varicella-zoster virus (VZV) is a DNA virus; antiviral resistance is uncommon but significant in immunocompromised hosts. Resistance emerges primarily through viral thymidine kinase (TK) mutations, reducing phosphorylation of aciclovir and related drugs. High-level resistance occurs with sequential TK and DNA polymerase mutations, often in AIDS or transplant patients on long-term therapy.",
    "b": [
-    "Typical vesicular rash in successive crops",
-    "Dermatomal distribution for zoster"
+    "TK mutations block aciclovir phosphorylation, the first activation step.",
+    "Ganciclovir is ineffective against wild-type VZV due to lack of activation.",
+    "Polymerase mutations (e.g., UL30) confer cross-resistance to multiple agents.",
+    "Resistance is rare in immunocompetent hosts receiving short-course therapy.",
+    "Monitor viral load or clinical response in immunocompromised patients on prophylaxis.",
+    "Foscarnet or cidofovir used for aciclovir-resistant VZV under specialist guidance."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention relies on vaccination, infection control, and targeted prophylaxis. VZV is highly contagious via respiratory droplets and direct contact with lesions. Public health measures aim to reduce transmission in households, hospitals, and communities, especially protecting vulnerable groups.",
+   "b": [
+    "Routine childhood varicella vaccination provides long-term immunity.",
+    "Healthcare workers without immunity should receive two-dose vaccine schedule.",
+    "Post-exposure prophylaxis with varicella-zoster immune globulin (VZIG) for high-risk contacts.",
+    "VZIG most effective when given within 96 hours of exposure to prevent severe disease.",
+    "Isolate infected patients until all lesions crusted over in hospital settings.",
+    "Screen pregnant women and immunocompromised contacts for VZV immunity status."
    ],
    "t": [
     {
-     "a": "Tzanck smear",
-     "b": "If unavailable, rely on clinical pattern and PCR when possible."
-    },
-    {
-     "a": "Direct fluorescent antibody (DFA) of lesion",
-     "b": "Does the sample contain VZV antigen? Positive DFA confirms VZV quickly."
+     "a": "VZV IgG serology",
+     "b": "Positive result indicates past infection or vaccination and presumed immunity; negative result indicates susceptibility and need for vaccination or prophylaxis."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Antiviral therapy targets viral DNA polymerase. Early treatment (<72 h) reduces complications. Vaccination provides primary and booster immunity, crucial in low‑resource settings.",
+   "h": "Complications",
+   "p": "Complications arise from viral dissemination, secondary bacterial infection, or immune-mediated damage. Risk is highest in neonates, pregnant adults, and immunocompromised individuals. Prompt recognition and treatment reduce mortality and long-term sequelae.",
    "b": [
-    "Acyclovir, valacyclovir, famciclovir – inhibit viral DNA synthesis",
-    "Avoid steroids alone; they worsen viral replication",
-    "Varicella vaccine (live‑attenuated) for children; Shingles vaccine (recombinant) for adults >50"
+    "Herpes zoster ophthalmicus can cause permanent corneal scarring and vision loss.",
+    "Post-herpetic neuralgia persists >90 days and is more common in older adults.",
+    "Neonatal varicella is severe if mother has rash around delivery (high risk of congenital varicella syndrome).",
+    "Pneumonitis is a major cause of VZV mortality in immunocompromised hosts.",
+    "Encephalitis occurs rarely but has significant morbidity; MRI may show temporal lobe involvement.",
+    "Secondary bacterial superinfection of skin lesions with Staphylococcus or Streptococcus."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on the clinical timeline, latency, and risk factors for reactivation. Know how to differentiate varicella from measles, rubella, and HSV, and the indications for antiviral therapy.",
+   "h": "Exam approach",
+   "p": "Examiners expect you to recognise VZV presentations, interpret key investigations, and outline safe management. Focus on the classic dermatomal rash distribution, appropriate antiviral timing, and red flags requiring urgent referral or hospital admission.",
    "b": [
-    "Contagious period precedes rash",
-    "Post‑herpetic neuralgia risk factors: age >60, severe acute pain",
-    "Immunocompromised patients need IV acyclovir"
+    "Herpes zoster diagnosis is clinical: unilateral vesicular rash in a dermatome with pain preceding rash.",
+    "Tzank smear of vesicle fluid shows multinucleated giant cells if rapid microscopy is needed.",
+    "Start aciclovir within 72 hours of rash onset to reduce duration and complication risk.",
+    "Ask about vaccination status, exposure history, and immunocompromising conditions in history."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly spreading rash with fever in an immunocompromised adult",
-  "Zoster involving the eye (herpes zoster ophthalmicus)",
-  "Neurologic signs (meningitis, encephalitis) after rash"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can adults get chickenpox?",
-   "a": "Yes; adults often have more severe disease and higher complication rates."
+   "q": "What is varicella-zoster virus?",
+   "a": "A double-stranded DNA herpesvirus that causes chickenpox after primary infection and shingles after reactivation."
   },
   {
-   "q": "Why does shingles cause pain before the rash appears?",
-   "a": "Viral replication in the sensory ganglion irritates nerves, producing prodromal neuropathic pain."
+   "q": "Where does the virus remain latent?",
+   "a": "In dorsal-root and cranial nerve ganglia after primary infection."
   },
   {
-   "q": "Is the varicella vaccine safe in pregnancy?",
-   "a": "No; it is a live vaccine and is contraindicated during pregnancy."
+   "q": "How is it transmitted?",
+   "a": "Through respiratory droplets and direct contact with vesicle fluid."
+  },
+  {
+   "q": "What causes reactivation?",
+   "a": "Declining cell-mediated immunity from ageing, stress, illness, or immunosuppression."
+  },
+  {
+   "q": "What is postherpetic neuralgia?",
+   "a": "Persistent neuropathic pain in the affected dermatome after rash healing."
   }
  ],
  "exam": [
-  "Describe the pathogenesis of VZV latency and reactivation.",
-  "List the clinical features that differentiate varicella from herpes simplex infection.",
-  "Explain the indications for antiviral therapy in herpes zoster."
+  "Describe VZV structure — enveloped double-stranded DNA virus with icosahedral capsid and glycoprotein E important for cell-to-cell spread",
+  "Explain primary infection — respiratory droplet or contact exposure causes chickenpox with widespread vesicular rash",
+  "Explain latency — virus travels along sensory nerves to dorsal-root and cranial ganglia and remains dormant",
+  "Describe reactivation — declining cell-mediated immunity allows herpes zoster with painful unilateral dermatomal rash",
+  "Distinguish chickenpox from shingles — chickenpox is generalised and primary; shingles is unilateral and reactivation",
+  "Name complications — pneumonia, encephalitis, cerebellitis, postherpetic neuralgia, disseminated disease in immunosuppression",
+  "State congenital risk — maternal infection in early pregnancy can cause fetal varicella syndrome with skin scarring, limb hypoplasia, eye and brain defects",
+  "State perinatal risk — maternal rash around delivery can cause severe neonatal varicella",
+  "Explain laboratory confirmation — PCR or direct fluorescent antibody testing of vesicle scrapings or swabs",
+  "Explain antiviral resistance — thymidine kinase or DNA polymerase mutations can reduce aciclovir susceptibility",
+  "Explain why aspirin is avoided in chickenpox — association with Reye syndrome",
+  "Explain live vaccine caution — avoid in pregnancy and severe immunosuppression because of risk of vaccine-strain disease"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with a vesicular rash and fever. Which VZV feature confirms the diagnosis?",
+   "o": [
+    "Tzanck smear showing multinucleated giant cells",
+    "Positive PCR from vesicle fluid",
+    "Rising IgM titre",
+    "Direct fluorescent antibody on skin",
+    "VZV culture from blood"
+   ],
+   "a": 1,
+   "e": "PCR from vesicle fluid is the gold standard for acute diagnosis. Tzanck smear is non-specific. DFA on skin has lower sensitivity. Culture is slow. IgM rise requires paired sera."
+  },
+  {
+   "q": "A 40-year-old presents with unilateral vesicular rash dermatomal distribution and severe pain. Which sign distinguishes zoster from herpes simplex?",
+   "o": [
+    "Rash confined to one dermatome",
+    "Clear vesicles",
+    "Pain preceding rash",
+    "Central umbilication",
+    "Satellite lesions"
+   ],
+   "a": 0,
+   "e": "Zoster classically follows a single dermatome. Herpes simplex can occur anywhere, often with satellite lesions or no dermatomal restriction. Pain can occur in both."
+  },
+  {
+   "q": "A patient with suspected VZV meningoencephalitis has a CSF opening pressure of 28 cm H2O. Which finding supports the diagnosis?",
+   "o": [
+    "Lymphocytic pleocytosis with elevated protein",
+    "Neutrophilic predominance",
+    "Low glucose < 2.5 mmol/L",
+    "Positive blood culture",
+    "RBC count > 500/µL"
+   ],
+   "a": 0,
+   "e": "VZV meningoencephalitis typically shows lymphocytic pleocytosis and elevated protein. Neutrophilia suggests bacterial. Low glucose is typical of TB or bacterial. RBC count suggests traumatic tap."
+  },
+  {
+   "q": "A 50-year-old with zoster ophthalmicus has a skin rash on the V1 distribution. Which investigation is most appropriate to assess for ocular involvement?",
+   "o": [
+    "Slit-lamp examination by ophthalmology",
+    "Serology for VZV IgG",
+    "Chest X-ray",
+    "Full blood count",
+    "Urinalysis"
+   ],
+   "a": 0,
+   "e": "Ocular involvement requires direct ophthalmological assessment with slit-lamp. Systemic serology does not guide acute ocular management. Other tests are irrelevant."
+  },
+  {
+   "q": "A renal transplant recipient on immunosuppressants develops a vesicular rash. Which VZV complication is most concerning?",
+   "o": [
+    "Disseminated visceral disease",
+    "Localized dermatomal rash",
+    "Post-herpetic neuralgia",
+    "Mild conjunctivitis",
+    "Self-limited mucositis"
+   ],
+   "a": 0,
+   "e": "Immunosuppressed patients are at risk of disseminated VZV affecting liver, lungs, CNS. Localized rash and post-herpetic neuralgia are less acute threats. Conjunctivitis and mucositis are uncommon presentations."
+  },
+  {
+   "q": "A patient with HIV and a vesicular rash has a CD4 count of 180 cells/µL. Which statement about VZV is correct?",
+   "o": [
+    "Prophylaxis with aciclovir is recommended if CD4 < 200 cells/µL",
+    "VZV vaccine is contraindicated at any CD4 count",
+    "Rash always indicates AIDS-defining illness",
+    "Immunosuppression reduces viral latency",
+    "Transmission occurs only via vesicular fluid"
+   ],
+   "a": 0,
+   "e": "WHO recommends VZV prophylaxis with aciclovir for HIV patients with CD4 counts < 200 cells/µL. Vaccine is contraindicated as it is live-attenuated. Rash does not always meet AIDS-defining criteria. Transmission also occurs via respiratory droplets."
+  },
+  {
+   "q": "A 32-year-old HIV-positive patient presents with a vesicular rash and fever. Which diagnostic test is most appropriate to confirm acute varicella-zoster virus infection?",
+   "o": [
+    "Blood culture for bacterial superinfection",
+    "CSF opening pressure measurement",
+    "PCR detection of viral DNA in vesicle fluid",
+    "Serology for IgM antibodies only",
+    "Chest X-ray for pneumonia screening"
+   ],
+   "a": 2,
+   "e": "PCR of vesicle fluid directly detects viral DNA and is the gold standard for acute diagnosis. Serology is supportive but slower. Blood culture and X-ray are irrelevant to VZV confirmation."
+  },
+  {
+   "q": "A 60-year-old patient with herpes zoster develops new confusion and focal seizures. Which complication should be excluded first?",
+   "o": [
+    "Simple herpes zoster without CNS involvement",
+    "Bacterial meningitis from skin flora",
+    "Varicella-zoster virus meningoencephalitis",
+    "Community-acquired pneumonia",
+    "Deep vein thrombosis"
+   ],
+   "a": 2,
+   "e": "CNS involvement presents with altered mental status and seizures. VZV meningoencephalitis must be excluded with lumbar puncture and PCR. Bacterial meningitis is less likely without neutrophilic predominance."
+  },
+  {
+   "q": "A 5-year-old unvaccinated child presents with fever and generalized pruritic vesicular rash. Which statement regarding isolation is correct?",
+   "o": [
+    "The child may return to school once fever resolves",
+    "Contact precautions are sufficient",
+    "Airborne and contact precautions are required until lesions crust",
+    "No isolation needed if lesions are covered",
+    "Isolation only if immunocompromised"
+   ],
+   "a": 2,
+   "e": "Varicella is highly contagious via respiratory droplets and direct contact. Airborne and contact precautions are mandated until all lesions have crusted over. Return to school requires full crusting."
+  },
+  {
+   "q": "A 70-year-old patient with herpes zoster and severe neuropathic pain affecting the face is being evaluated for antiviral therapy. Which factor most influences treatment outcome?",
+   "o": [
+    "Duration of symptoms before treatment initiation",
+    "Patient's baseline renal function only",
+    "Type of antipyretic used",
+    "History of allergic rhinitis",
+    "Body mass index"
+   ],
+   "a": 0,
+   "e": "Early antiviral therapy within 72 hours of rash onset significantly reduces acute pain and complication risk. Delayed treatment is associated with higher rates of post-herpetic neuralgia."
+  },
+  {
+   "q": "A patient with suspected varicella-zoster virus infection presents with fever and headache. Which clinical sign would suggest meningeal irritation?",
+   "o": [
+    "Positive Homan's sign",
+    "Positive Kernig's sign",
+    "Jaundice and right upper quadrant pain",
+    "Perioral circumoral swelling",
+    "Clubbing of fingers"
+   ],
+   "a": 1,
+   "e": "Kernig's sign indicates meningeal irritation, consistent with VZV meningoencephalitis. Homan's sign is for deep vein thrombosis. The other options are unrelated to CNS inflammation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the latency and reactivation mechanism of Varicella-Zoster Virus.",
+   "marks": 5,
+   "answer": "Following primary infection (chickenpox), VZV becomes latent in dorsal root and cranial nerve ganglia. Reactivation, often due to ageing or immunosuppression, produces herpes zoster (shingles) with vesicular dermatomal rash and potential post-herpetic neuralgia."
+  },
+  {
+   "q": "List three clinical features of herpes zoster affecting the trigeminal nerve.",
+   "marks": 5,
+   "answer": "Unilateral vesicular rash in V1-V3 distribution, severe burning pain, and risk of ocular involvement (keratitis, uveitis) with potential visual loss if untreated."
+  },
+  {
+   "q": "Outline the diagnostic approach for suspected VZV meningoencephalitis in a febrile patient with rash.",
+   "marks": 5,
+   "answer": "Diagnosis is confirmed by PCR of CSF for VZV DNA. MRI may show temporal lobe swelling. Elevated CSF protein with lymphocytic pleocytosis supports the diagnosis; viral culture takes longer."
+  },
+  {
+   "q": "Describe the management of herpes zoster in a 65-year-old immunocompetent patient.",
+   "marks": 5,
+   "answer": "Early oral antiviral therapy (e.g., aciclovir or valaciclovir within 72 hours of rash onset) reduces severity and duration. Analgesics address neuropathic pain; topical agents soothe lesions. No routine antibiotics unless secondary bacterial infection is proven."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Varicella-Zoster Virus infection: causes, mechanism, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "Causes and Mechanism: VZV is a human herpesvirus causing primary varicella (chickenpox) via respiratory droplets or direct contact with lesions. After replication, virus establishes lifelong latency in dorsal root and cranial nerve ganglia. Reactivation later causes herpes zoster (shingles). Clinical Features: Varicella presents as generalized pruritic vesicular rash on an erythematous base, fever, and malaise, more severe in adults. Herpes zoster features unilateral, dermatomal vesicular rash with intense burning pain, preceded by prodromal paresthesia. Disseminated zoster occurs in immunocompromised hosts. Investigations: Diagnosis of varicella is usually clinical. VZV PCR from vesicle fluid, CSF, or blood confirms atypical or severe cases. Direct fluorescent antibody testing of scrapings is rapid. Serology (IgM/IgG) aids in ambiguous cases. Management: Varicella in healthy children is supportive; antivirals (aciclovir) are reserved for high-risk groups (pregnant, immunocompromised, severe). Herpes zoster requires early oral antivirals (within 72 hours) to reduce acute pain and duration. Analgesics and gabapentinoids manage neuropathic pain. Topical antivirals have limited role. Complications: Varicella complications include bacterial superinfection, pneumonia (especially in adults), encephalitis, and congenital varicella syndrome if maternal infection occurs in early pregnancy. Herpes zoster complications include post-herpetic neuralgia, ocular involvement (keratitis, uveitis, retinal necrosis), disseminated disease in immunocompromised, and stroke risk. Prevention: Live-attenuated vaccine prevents varicella; recombinant zoster vaccine (RZV) prevents herpes zoster and its complications in older adults."
+  }
  ],
  "related": [
-  "Herpes simplex virus",
-  "Measles virus",
-  "Rubella virus",
-  "Human immunodeficiency virus (HIV)",
-  "Post‑herpetic neuralgia",
-  "Live‑attenuated vaccines"
+  "Chickenpox",
+  "Herpes zoster",
+  "Postherpetic neuralgia",
+  "Congenital varicella syndrome",
+  "Neonatal varicella",
+  "VZV encephalitis",
+  "VZV vaccine",
+  "Antiviral resistance"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

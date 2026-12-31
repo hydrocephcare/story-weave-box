@@ -1,206 +1,475 @@
 {
  "medical": true,
+ "clinicalScope": "Renal stones in adults and adolescents presenting to low‑resource hospitals in East Africa",
+ "title": "Renal Calculi",
  "subject": "Medicine",
- "summary": "Renal stones are crystalline deposits in the kidney that can cause sudden, severe pain and urinary symptoms. Diagnosis relies on imaging and urine analysis, while management balances pain control, hydration, and addressing underlying metabolic causes.",
+ "summary": "Kidney stones are solid deposits that form in the urinary tract and cause sudden flank pain, hematuria and obstruction. They result from supersaturation of urine with stone‑forming salts and are classified by composition and size.",
  "aka": [
   "Nephrolithiasis",
-  "Kidney stones"
+  "Urolithiasis"
+ ],
+ "glance": [
+  {
+   "a": "Composition",
+   "b": "Calcium oxalate most common; others include uric acid, struvite, cystine"
+  },
+  {
+   "a": "Size",
+   "b": "Stones <5 mm often pass spontaneously; >5 mm usually need intervention"
+  },
+  {
+   "a": "Risk",
+   "b": "Dehydration, high dietary oxalate, hypercalciuria, infection"
+  },
+  {
+   "a": "First‑line",
+   "b": "Adequate hydration and analgesia; metabolic evaluation for recurrence"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Renal stones are mineral aggregates that form within the renal collecting system. Diagnosis is confirmed by non‑contrast CT, ultrasound, or plain X‑ray, and urine microscopy shows crystals.",
+   "h": "Definition and classification",
+   "p": "Renal stones are crystalline aggregates that develop within the kidney or urinary tract. They are grouped by chemical makeup and by size.",
    "b": [
-    "Stone size, location, composition"
+    "Calcium‑oxalate stones account for about 70 % of cases in East Africa, presenting as hard, birefringent crystals.",
+    "Uric acid stones are radiolucent, form in acidic urine, and are common in patients with gout or high purine intake.",
+    "Struvite stones arise from urease‑producing bacteria, appear as staghorn casts, and indicate chronic infection.",
+    "Cystine stones are rare, occur in hereditary cystinuria, and produce hexagonal crystals on microscopy.",
+    "Stones ≤5 mm often pass without surgery; 5‑10 mm may require lithotripsy; >10 mm usually need percutaneous or open removal."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Kidney stones affect both sexes but show regional patterns linked to climate and diet. Data from Kenya illustrate the local burden.",
+   "b": [
+    "Incidence rises with age, peaking in the fourth decade; males are 1.5‑2 times more affected than females.",
+    "Hot, dry climates of East Africa increase dehydration risk, raising stone prevalence compared with temperate regions.",
+    "Urban areas report higher rates due to processed foods rich in sodium and animal protein.",
+    "Hospital records in Kenya show roughly 12 % of urology admissions are for renal colic, reflecting limited preventive care.",
+    "Women of reproductive age may develop stones during pregnancy because of urinary stasis and altered calcium handling."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Multiple metabolic, infectious and anatomical factors predispose to stone formation. Identifying them guides prevention.",
+   "b": [
+    "Low fluid intake (<1.5 L/day) concentrates urine, promoting supersaturation of calcium and oxalate salts.",
+    "High dietary oxalate (spinach, tea) and low calcium intake increase intestinal oxalate absorption.",
+    "Hypercalciuria from primary hyperparathyroidism or excessive vitamin D raises calcium stone risk.",
+    "Urease‑producing urinary infections (Proteus, Klebsiella) split urea, alkalinise urine and precipitate struvite.",
+    "Obesity and metabolic syndrome raise urinary calcium, uric acid and reduce citrate, a natural inhibitor of crystallisation.",
+    "Anatomical obstruction such as ureteropelvic junction narrowing or neurogenic bladder creates stasis, favouring stone growth."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Stone formation follows a cascade from supersaturation to crystal aggregation, obstruction and clinical presentation.",
+   "b": [
+    "Supersaturation of urine with calcium‑oxalate or uric acid leads to nucleation of microscopic crystals.",
+    "Inadequate inhibitors (citrate, magnesium) allow crystals to grow and aggregate into microliths.",
+    "Microliths adhere to renal papillae; epithelial injury releases matrix proteins that cement larger stones.",
+    "Stones enlarge, causing ureteric obstruction; pressure builds, producing flank pain radiating to the groin (renal colic).",
+    "Obstruction impairs drainage, leading to hydronephrosis visible as fluid shifting to dependent flank on percussion.",
+    "Stasis and mucosal irritation cause hematuria; urine analysis shows red cells, possible crystals, and pH consistent with stone type."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Renal stones are solid crystalline concretions that form within the kidney parenchyma or collecting system. Grossly they appear as yellowish or brownish gritty masses. Microscopically, composition varies: calcium oxalate shows envelope-shaped crystals, calcium phosphate shows Randall's plaques, uric acid shows rhomboid crystals, and struvite (infection stones) shows magnesium ammonium phosphate. The kidney shows chronic inflammation, tubular injury, and possible calyceal distortion.",
+   "b": [
+    "Calcium oxalate stones are the most common type worldwide",
+    "Uric acid stones form in acidic urine (pH < 5.5)",
+    "Struvite stones form with urease-producing infections",
+    "Cystine stones occur in autosomal recessive disorder",
+    "Stones can obstruct the ureter causing colicky pain",
+    "Chronic obstruction leads to renal atrophy and hydronephrosis"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Renal colic presents as sudden, severe flank pain that may radiate to the groin. Nausea and vomiting are common due to shared autonomic pathways. Hematuria is present in most cases. Pain typically comes in waves as the stone moves. Fever suggests possible infection complication.",
+   "b": [
+    "Sudden severe unilateral flank pain",
+    "Pain radiates to lower abdomen or groin",
+    "Nausea and vomiting frequently accompany",
+    "Visible or microscopic blood in urine",
+    "Restlessness and inability to find comfortable position",
+    "Fever indicates possible sepsis requiring urgent care"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Key historical factors include previous stone episodes, family history, dietary habits, fluid intake, and medications. Examination may be normal between episodes. During an attack, tenderness may be present in the flank. Costovertebral angle tenderness suggests upper urinary tract involvement. A palpable bladder may indicate urinary retention.",
+   "b": [
+    "Ask about previous stone episodes and family history",
+    "Document dietary habits and fluid intake history",
+    "Examine for flank tenderness and costovertebral angle pain",
+    "Check for suprapubic tenderness suggesting bladder involvement",
+    "Look for signs of dehydration or prior surgical scars",
+    "Assess neurological status if pain is atypical"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging is first-line for diagnosis. Non-contrast CT is the gold standard, detecting >95% of stones. Ultrasound is useful where radiation is a concern. Urine analysis helps identify composition and infection. Blood tests assess metabolic risk factors.",
+   "b": [
+    "Non-contrast CT is preferred for definitive diagnosis",
+    "Ultrasound first in young patients and pregnancy",
+    "Urinalysis should be performed on all patients",
+    "Blood tests guide metabolic evaluation",
+    "Stone analysis after passage or surgery determines type",
+    "Imaging follow-up monitors treatment success"
    ],
    "t": [
     {
-     "a": "Non‑contrast CT",
-     "b": "Detects stones >1 mm; shows size, location, obstruction; high sensitivity"
+     "a": "Non-contrast CT scan",
+     "b": "Detects stone presence, location, size, and urinary obstruction; stone appears as hyperdense focus"
     },
     {
-     "a": "Ultrasound",
-     "b": "First‑line in pregnancy or radiation avoidance; detects hydronephrosis and large stones"
+     "a": "Urinalysis",
+     "b": "Checks for blood, infection, and crystal type; microscopic haematuria is common"
     },
     {
-     "a": "Urine microscopy",
-     "b": "Identifies crystal type (e.g., calcium oxalate, uric acid) and guides metabolic workup"
+     "a": "Blood urea and creatinine",
+     "b": "Assesses renal function and obstruction severity; elevated levels suggest significant blockage"
+    },
+    {
+     "a": "Serum electrolytes and uric acid",
+     "b": "Identifies metabolic abnormalities contributing to stone formation"
+    },
+    {
+     "a": "Plain abdominal X-ray",
+     "b": "Detects radio-opaque stones (calcium); useful as initial screening"
+    },
+    {
+     "a": "Ultrasound kidney-ureter-bladder",
+     "b": "Visualises hydronephrosis and stone in settings avoiding radiation"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Renal stones present with sudden, severe flank pain; diagnosis requires differentiation from other acute abdominal and urological conditions.",
+   "b": [
+    "Ureteric colic versus gastroenteritis: pain colicky, radiation to groin versus diffuse abdominal pain with nausea",
+    "Appendicitis versus renal colic: migration of pain, rebound tenderness versus renal angle tenderness",
+    "Diverticulitis versus stone disease: left iliac fossa pain, fever versus unilateral flank pain, haematuria",
+    "Pancreatitis versus renal colic: epigastric radiation, elevated amylase/lipase versus renal origin pain",
+    "Aortic aneurysm versus renal colic: pulsatile mass, back pain versus visceral colic",
+    "Gynaecological causes versus renal stones: menstrual history, speculum examination needed"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by pain intensity, obstruction, infection, and renal function. The R.E.N.A.L. nephrolithiasis score helps predict treatment success.",
+   "p": "Severity is assessed by pain intensity, duration, infection signs, and anatomical factors; there is no formal TNM staging for uncomplicated renal stones.",
    "b": [
-    "Size >10 mm, obstruction, infection = high risk"
+    "Mild: first episode, tolerable pain, no fever, normal vital signs",
+    "Moderate: persistent pain >24 hours, nausea/vomiting, mild distress",
+    "Severe: intractable pain, hemodynamic instability, signs of sepsis",
+    "Complicated: fever, chills, rigors, immunocompromise, urinary obstruction with renal impairment",
+    "Imaging: non-contrast CT gold standard; plain X-ray KUB for radio-opaque stones only",
+    "Urine: microscopy for blood, culture if fever or infection suspected"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management follows a pathway of assessment, analgesia, observation, and intervention based on stone characteristics and patient factors.",
+   "b": [
+    "Analgesia: NSAIDs first-line; if contraindicated, opioids or paracetamol",
+    "Hydration: encourage oral fluids if tolerating; avoid forced diuresis in obstructed system",
+    "Medical expulsive therapy: alpha-blockers (tamsulosin) may facilitate passage in distal stones",
+    "Expectant management: small stones (<5mm) often pass spontaneously within 4 weeks",
+    "Intervention: URSL or SWL for large, proximal, or symptomatic stones; PCN if sepsis or obstruction with renal failure",
+    "Recurrence prevention: metabolic workup, hydration, diet modification, treat underlying cause"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in renal colic and stone management act on smooth muscle, pain pathways, or infection; choices depend on patient comorbidity and stone type.",
+   "b": [
+    "NSAIDs (e.g. diclofenac): inhibit cyclooxygenase reducing prostaglandins; mechanism relieves colicky pain",
+    "Pharmacokinetics: oral absorption variable; metabolised liver; excreted kidney; half-life 1-3 hours",
+    "Adverse effects: GI ulceration, renal impairment, bleeding risk; contraindicated in CKD, heart failure, asthma",
+    "Alpha-blockers (e.g. tamsulosin): alpha-1A selective antagonist; relaxes ureteral smooth muscle",
+    "Pharmacokinetics: good oral absorption; minimal metabolism; excreted urine; half-life 12-16 hours",
+    "Adverse effects: dizziness, ejaculation disturbance, hypotension; contraindicated in severe liver disease",
+    "Opioids (e.g. morphine): mu-opioid receptor agonist; potent analgesia for severe colic",
+    "Pharmacokinetics: variable oral absorption; metabolised liver; excreted faeces/urine; half-life 2-4 hours",
+    "Adverse effects: respiratory depression, constipation, nausea; contraindicated in head injury, severe COPD",
+    "Antibiotics (e.g. ceftriaxzoin if resistant): cover Gram-negative organisms; used if fever or sepsis present",
+    "Adverse effects: allergic reaction, C. difficile; monitor renal function and culture results"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Renal stones can progress to life‑threatening conditions if not recognised promptly. Recognise signs that demand urgent referral or intervention.",
+   "b": [
+    "Obstructive uropathy causing flank pain, anuria or oliguria signals possible urinary blockage and renal impairment",
+    "Acute pyelonephritis with fever, chills, and costovertebral angle tenderness indicates infection superimposed on obstruction",
+    "Sepsis signs—tachycardia, hypotension, altered mental status—require immediate intravenous antibiotics and source control",
+    "Persistent hematuria or drop in hemoglobin suggests bleeding from stone or tumor; evaluate urgently",
+    "Progressive renal insufficiency with rising creatinine (>250 or more) mandates imaging and possible decompression"
    ],
    "t": [
     {
-     "a": "R.E.N.A.L. score",
-     "b": "Predicts likelihood of spontaneous passage; higher scores suggest surgical intervention"
+     "a": "Non‑contrast CT KUB",
+     "b": "Detects stone size, location, and density; density >1000 Hounsfield units predicts hardness and need for lithotripsy"
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Metabolic disorders dominate; dietary factors and infections also contribute, especially in low‑resource settings.",
+   "h": "Special groups",
+   "p": "Certain populations need adapted assessment and management of renal calculi. Consider physiological changes and comorbidities.",
    "b": [
-    "Hypercalciuria (primary hyperparathyroidism, thiazide use)",
-    "Hyperoxaluria (celiac disease, enteric hyperabsorption)",
-    "Uric acid stones (hyperuricosuria, low urine pH)",
-    "Infections (struvite, cysteine)"
-   ],
-   "t": [
-    {
-     "a": "Serum calcium",
-     "b": "Elevated in primary hyperparathyroidism; indicates hypercalciuria risk"
-    },
-    {
-     "a": "Urine pH",
-     "b": "Low pH favors uric acid stones; high pH favors struvite"
-    }
+    "Pregnancy: avoid ionising radiation; use ultrasound first, reserve MRI without gadolinium for unclear cases",
+    "Breastfeeding: analgesics limited to paracetamol; avoid NSAIDs that may affect milk production",
+    "Children: stones often metabolic; obtain 24‑hour urine calcium, oxalate, citrate; encourage high fluid intake",
+    "Older adults: reduced renal reserve; monitor creatinine closely and adjust hydration targets",
+    "Chronic kidney disease: avoid nephrotoxic contrast; consider metabolic causes and stone composition",
+    "HIV infection: higher risk of infection‑related stones; ensure prophylactic antibiotics if invasive procedures planned"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often report sudden, colicky flank pain radiating to groin, hematuria, nausea, and sometimes fever if infection is present.",
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Long‑term strategies reduce recurrence and preserve kidney function. Follow‑up focuses on metabolic evaluation and imaging.",
    "b": [
-    "Pain starts abruptly, worsens with movement"
-   ],
-   "t": [
-    {
-     "a": "Hematuria",
-     "b": "Confirms urinary tract involvement; microscopic or gross"
-    }
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Beyond imaging, metabolic panels guide prevention. In low‑resource settings, basic tests suffice.",
-   "b": [
-    "Serum electrolytes, calcium, uric acid"
-   ],
-   "t": [
-    {
-     "a": "Serum calcium",
-     "b": "Detects hypercalcemia; high values suggest hypercalciuria"
-    },
-    {
-     "a": "Serum uric acid",
-     "b": "High levels raise risk of uric acid stones"
-    },
-    {
-     "a": "Urine pH",
-     "b": "Low pH indicates uric acid stone risk; high pH indicates struvite"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed for obstruction, infection, or impaired renal function. Complications include sepsis, renal failure, and chronic pain.",
-   "b": [
-    "Severe pain unrelieved by analgesia",
-    "Fever or chills",
-    "Reduced urine output"
-   ],
-   "t": [
-    {
-     "a": "Urine culture",
-     "b": "Detects infection; guides antibiotic choice"
-    }
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat pain, ensure hydration, and correct the underlying metabolic cause. Surgical options are reserved for large or obstructing stones.",
-   "b": [
-    "Analgesia with NSAIDs or opioids"
-   ],
-   "t": [
-    {
-     "a": "NSAIDs",
-     "b": "Reduce pain and inflammation; avoid in renal impairment"
-    },
-    {
-     "a": "Alpha‑blockers",
-     "b": "Facilitate passage of stones 5–10 mm; avoid in severe renal failure"
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of urine chemistry, dietary counseling, and adequate fluid intake reduce recurrence.",
-   "b": [
-    "Maintain 2–3 L/day water intake"
-   ],
-   "t": [
-    {
-     "a": "24‑hour urine collection",
-     "b": "Measures volume, calcium, oxalate, citrate; guides therapy"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Renal colic can mimic musculoskeletal pain, appendicitis, or ectopic pregnancy.",
-   "b": [
-    "Flank pain from muscle strain",
-    "Acute appendicitis"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Look for costovertebral angle tenderness vs. peritoneal signs"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low urine volume can mask hypercalciuria; normal serum calcium may coexist with high urinary calcium.",
-   "b": [
-    "Serum calcium normal, urine calcium high"
-   ],
-   "t": [
-    {
-     "a": "Urine calcium/creatinine ratio",
-     "b": "Detects hypercalciuria even when serum calcium is normal"
-    }
+    "Primary prevention: maintain urine output >2 L/day, limit sodium <2 g/day, and ensure dietary calcium 1000 mg/day",
+    "Secondary prevention: 24‑hour urine testing; prescribe potassium citrate for hypocitraturia, thiazide diuretic for hypercalciuria",
+    "Tertiary prevention: after obstructive episode, schedule repeat ultrasound at 6 weeks and again at 12 months",
+    "Vaccination: ensure tetanus booster if invasive urological procedures are performed",
+    "Public health: community education on adequate hydration, especially in hot climates, and safe use of over‑the‑counter analgesics"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe pain not relieved by analgesia",
-  "Fever or chills",
-  "Reduced urine output",
-  "Signs of sepsis"
+  "Sudden severe flank pain with hemodynamic instability",
+  "Persistent vomiting preventing oral intake",
+  "Fever >38°C with flank pain suggesting infection",
+  "Anuria or oliguria indicating obstruction",
+  "Signs of sepsis such as altered mental status"
  ],
  "faq": [
   {
-   "q": "Can a kidney stone be asymptomatic?",
-   "a": "Yes, many stones are small and pass without pain, or are discovered incidentally on imaging."
+   "q": "What is the most common type of renal stone in East Africa?",
+   "a": "Calcium oxalate stones, often linked to low fluid intake and dietary oxalate."
   },
   {
-   "q": "What dietary changes help prevent stones?",
-   "a": "Increase fluid intake, limit sodium and animal protein, moderate oxalate foods, and avoid excessive vitamin C."
+   "q": "Why is a non‑contrast CT scan preferred for diagnosis?",
+   "a": "It detects stones >2 mm with high sensitivity and avoids contrast‑induced nephropathy."
   },
   {
-   "q": "When is surgery indicated?",
-   "a": "Stones >10 mm, persistent obstruction, infection, or failure of conservative measures."
+   "q": "When is surgical intervention indicated?",
+   "a": "When stones are >2 cm, cause obstruction, infection, or fail conservative management."
   }
  ],
  "exam": [
-  "Explain how hypercalciuria leads to calcium oxalate stone formation and how you would investigate it.",
-  "Describe the management steps for a patient with a 7 mm ureteric stone presenting with colicky pain and hematuria.",
-  "Outline the R.E.N.A.L. nephrolithiasis score and its clinical implications."
+  "What initial analgesic strategy should be used for acute renal colic — NSAID (e.g., ibuprofen) unless contraindicated, titrated to pain control; avoid opioids if possible",
+  "What imaging modality confirms diagnosis and guides management — Non‑contrast CT of abdomen and pelvis, provides size, location, density",
+  "Which metabolic abnormality should be screened for in recurrent calcium stones — Hypercalciuria; obtain 24‑hour urine calcium",
+  "What dietary advice reduces recurrence of calcium oxalate stones — Increase fluid intake to >2 L/day, limit oxalate‑rich foods, maintain normal calcium intake",
+  "How does a ureteric stone >5 mm typically present on physical exam — Flank tenderness, possible costovertebral angle tenderness, no abdominal rigidity",
+  "Why is thiazide diuretic avoided in patients with hyponatremia — It can worsen sodium loss and precipitate volume depletion",
+  "What distinguishes a struvite stone from calcium stones on imaging — Often radiopaque with staghorn shape, associated with infection, higher density on CT",
+  "When is extracorporeal shock wave lithotripsy appropriate — Stones 5‑20 mm, located in renal pelvis or upper ureter, no obstruction or infection",
+  "What is the role of potassium citrate in stone prevention — Alkalinises urine, reduces calcium oxalate crystallisation, used in hypocitraturia",
+  "How does primary hyperparathyroidism contribute to stone formation — Increases serum calcium, leading to hypercalciuria and calcium‑based stones",
+  "What sign indicates possible obstructive uropathy on physical exam — Dullness to percussion over the flank with shifting to dependent side when patient turns",
+  "Why is immediate decompression required in obstructive pyelonephritis — Prevents sepsis and renal loss; relieve obstruction with stent or nephrostomy"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man presents with first episode of renal colic. Which finding on non-contrast CT confirms the diagnosis?",
+   "o": [
+    "Stone opacity > 5 Hounsfield units",
+    "Stone opacity < 5 Hounsfield units",
+    "Stone opacity > 1000 Hounsfield units",
+    "Stone opacity < 100 Hounsfield units",
+    "Stone opacity exactly 50 Hounsfield units"
+   ],
+   "a": 0,
+   "e": "Stones radiopaque on plain film typically have attenuation > 5 HU on non-contrast CT. Non-opaque stones (uric acid, cystine) have lower attenuation. Threshold > 5 HU reliably detects most stones."
+  },
+  {
+   "q": "A patient with suspected renal colic has microscopic haematuria. What is the most appropriate next investigation?",
+   "o": [
+    "Renal ultrasound",
+    "Non-contrast CT KUB",
+    "IVU (intravenous urography)",
+    "Plain abdominal X-ray",
+    "MRI pelvis"
+   ],
+   "a": 1,
+   "e": "Non-contrast CT KUB is the gold standard for diagnosis, detecting stones and complications. Ultrasound is operator-dependent and limited by bowel gas. IVU is reserved for specific cases."
+  },
+  {
+   "q": "A 45-year-old woman with recurrent renal stones has hypercalciuria. Which finding would suggest primary hyperparathyroidism as the cause?",
+   "o": [
+    "Low serum PTH with hypercalcaemia",
+    "Elevated serum PTH with hypercalcaemia",
+    "Low serum calcium with elevated PTH",
+    "Normal serum calcium with low PTH",
+    "Undetectable serum PTH"
+   ],
+   "a": 1,
+   "e": "In primary hyperparathyroidism, PTH is inappropriately high or normal despite hypercalcaemia. This distinguishes it from renal stone disease with hypercalciuria alone."
+  },
+  {
+   "q": "A patient presents with renal colic and fever. Which complication must be excluded urgently?",
+   "o": [
+    "Ureteric stricture",
+    "Acute pyelonephritis",
+    "Asymptomatic bacteriuria",
+    "Nephrolithiasis",
+    "Ureteric calculus"
+   ],
+   "a": 1,
+   "e": "Renal colic with fever suggests urinary tract infection with obstruction (urosepsis). This is a urological emergency requiring immediate decompression and antibiotics."
+  },
+  {
+   "q": "A stone analysis shows calcium oxalate monohydrate. Which dietary modification is most appropriate?",
+   "o": [
+    "Increase sodium intake",
+    "Reduce animal protein and oxalate-rich foods",
+    "Increase fluid restriction",
+    "Start high-dose vitamin C supplements",
+    "Avoid all dairy products"
+   ],
+   "a": 1,
+   "e": "Reducing animal protein and oxalate-rich foods (spinach, rhubarb, nuts) decreases calcium oxalate stone formation. High sodium increases urinary calcium excretion."
+  },
+  {
+   "q": "A 50-year-old man with a 2 cm lower pole renal stone and normal renal function. What is the first-line management?",
+   "o": [
+    "Extracorporeal shock wave lithotripsy (ESWL)",
+    "Ureteroscopy with laser lithotripsy",
+    "Percutaneous nephrolithotomy (PCNL)",
+    "Open surgical removal",
+    "Medical expulsive therapy alone"
+   ],
+   "a": 0,
+   "e": "For lower pole stones 1-2 cm with normal anatomy, ESWL is first-line. PCNL is reserved for larger stones (>2 cm) or failed ESWL. Ureteroscopy is for distal stones."
+  },
+  {
+   "q": "A 35-year-old man presents with first-time renal colic. Which finding on urinalysis most strongly suggests an infectious cause?",
+   "o": [
+    "Microscopic haematuria",
+    "Proteinuria 2+",
+    "Pyuria (>5 WBC/HPF)",
+    "Bilirubin positive",
+    "Glucose positive"
+   ],
+   "a": 2,
+   "e": "Pyuria indicates white blood cells in urine, strongly suggesting infection or inflammation. Haematuria is common in both renal colic and infection. Proteinuria, bilirubin and glucose are not typical features of infectious colic."
+  },
+  {
+   "q": "A patient with a known renal stone develops fever, rigors and hypotension. What is the most likely complication?",
+   "o": [
+    "Ureteric obstruction",
+    "Acute tubular necrosis",
+    "Sepsis",
+    "Renal artery thrombosis",
+    "Stone fragmentation"
+   ],
+   "a": 2,
+   "e": "Fever and hypotension with a renal stone indicate urosepsis, a urological emergency. Obstruction may be present but the vital sign changes point to sepsis. ATN, thrombosis and fragmentation do not typically cause this acute presentation."
+  },
+  {
+   "q": "A 50-year-old woman with recurrent calcium oxalate renal stones is found to have hypercalcaemia. Which investigation is most appropriate next?",
+   "o": [
+    "24-hour urinary calcium",
+    "Serum PTH level",
+    "Renal ultrasound",
+    "CT KUB",
+    "Bone scan"
+   ],
+   "a": 1,
+   "e": "Hypercalcaemia with renal stones warrants exclusion of primary hyperparathyroidism. Serum PTH is the key test; it is inappropriately high in hyperparathyroidism. Urinary calcium quantifies stone risk but does not identify the cause of hypercalcaemia."
+  },
+  {
+   "q": "A pregnant woman at 28 weeks presents with right renal colic. Which imaging is safest for foetal assessment?",
+   "o": [
+    "Non-contrast CT KUB",
+    "IVU (IV urography)",
+    "Ultrasound KUB",
+    "MRI pelvis",
+    "Plain abdominal X-ray"
+   ],
+   "a": 2,
+   "e": "Ultrasound is the first-line imaging in pregnancy as it uses no ionising radiation. CT and IVU involve radiation harmful to the foetus. MRI is safe but not routinely required for initial stone assessment."
+  },
+  {
+   "q": "A patient with a solitary renal stone and recurrent urinary tract infections is found to have a structural abnormality. Which anomaly is most commonly associated with stone formation?",
+   "o": [
+    "Pelvic kidney",
+    "Crossed fused renal ectopia",
+    "Ureteropelvic junction obstruction",
+    "Simple cyst",
+    "Horseshoe kidney"
+   ],
+   "a": 3,
+   "e": "Ureteropelvic junction (UPJ) obstruction impedes urine flow, causing stasis and stone formation. Pelvic kidney, crossed fused ectopia, simple cysts and horseshoe kidney are anatomical variants but less commonly the primary cause of obstructive stasis."
+  },
+  {
+   "q": "A 40-year-old man with a renal stone and a history of gout presents with an acute flare. Which medication is contraindicated during the acute gouty episode?",
+   "o": [
+    "Allopurinol",
+    "Colchicine",
+    "Indomethacin",
+    "Ibuprofen",
+    "Probenecid"
+   ],
+   "a": 4,
+   "e": "Probenecid increases uric acid excretion and can worsen acute gout by raising uric acid levels in the joint. Allopurinol, colchicine and NSAIDs are used for acute gout or chronic management. Probenecid is avoided during acute flares."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four risk factors for calcium oxalate renal stone formation in a low-resource setting.",
+   "marks": 5,
+   "answer": "Dehydration from inadequate fluid intake, high dietary oxalate (e.g., dark leafy greens), low dietary calcium, and hypercalcaemia secondary to primary hyperparathyroidism or chronic vitamin D excess."
+  },
+  {
+   "q": "Describe the typical pain pattern and associated symptoms of a renal colic episode.",
+   "marks": 5,
+   "answer": "Sudden, severe colicky pain in the loin radiating to the groin or testis, accompanied by nausea, vomiting, and microscopic haematuria. The patient is restless and unable to find a comfortable position."
+  },
+  {
+   "q": "Outline the essential investigations for a patient presenting with suspected renal colic.",
+   "marks": 5,
+   "answer": "Urinalysis for blood, protein, and infection; basic biochemistry for serum calcium, electrolytes, and creatinine; and non-contrast CT KUB as the gold-standard imaging to confirm stone presence, size, and location."
+  },
+  {
+   "q": "Name three red-flag features in a patient with renal stones that warrant urgent urological referral.",
+   "marks": 5,
+   "answer": "Unrelenting pain uncontrolled by analgesia, signs of sepsis (fever, rigors) suggesting pyelonephritis, bilateral renal obstruction, or a solitary functioning kidney with obstruction."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, and management of renal stones in a low-resource setting.",
+   "marks": 20,
+   "answer": "Causes and Mechanism: Renal stones form when urine becomes supersaturated with stone-forming salts (calcium, oxalate, uric acid) or lacks inhibitors of crystallization. In low-resource settings, dehydration from limited water intake, dietary habits (high oxalate foods, low calcium), and untreated hyperparathyroidism are common precipitating factors. Infection-related stones (struvite) occur with chronic urinary stasis and infection with urea-splitting organisms. Clinical Features: Patients typically present with abrupt-onset, severe colicky loin pain radiating to the groin, often with nausea, vomiting, and microscopic haematuria. Fever and rigors indicate complicated UTI/pyelonephritis, a urological emergency. Investigations: Urinalysis to detect blood, infection, and crystals; serum biochemistry to assess calcium, electrolytes, and renal function; and non-contrast CT KUB is the gold standard for confirming stone presence, size, and location. Plain abdominal X-ray may be used where CT is unavailable, but it detects only radio-opaque stones. Management: Initial management focuses on analgesia (NSAIDs or opioids), adequate hydration, and antiemetics. Observation is appropriate for small, asymptomatic stones. For symptomatic or obstructing stones, intervention includes extracorporeal shock wave lithotripsy (if available), ureteroscopy, or percutaneous nephrolithotomy. In settings with limited resources, urological referral for stenting or surgery is required for complicated cases. Complications: These include urinary tract infection sepsis, ureteric stricture, renal damage from obstruction, and loss of kidney function if bilateral obstruction occurs in a solitary kidney."
+  }
  ],
  "related": [
-  "Urinary tract infections",
-  "Metabolic bone disease",
-  "Hypertension",
-  "Diabetes mellitus"
+  "Hyperparathyroidism",
+  "Urinary tract infection",
+  "Nephrolithiasis metabolic evaluation",
+  "Extracorporeal shock wave lithotripsy",
+  "Ureteroscopy",
+  "Percutaneous nephrolithotomy",
+  "Fluid therapy in low‑resource settings"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

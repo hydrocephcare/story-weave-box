@@ -1,140 +1,400 @@
 {
  "medical": true,
- "title": "Virology in Low-Resource Settings",
+ "clinicalScope": "Rabies virus infection of the central nervous system, universally fatal once symptoms appear, affecting all populations but highlighted in low-resource settings with dog bite exposure.",
+ "title": "Medical Virology",
  "subject": "Microbiology & immunology",
- "summary": "Clinically focused virology for East African wards: recognise common viral infections, use limited diagnostics, and apply first‑line treatments while avoiding drug interactions and toxicity.",
+ "summary": "Plain: Rabies is a deadly brain infection spread by animal bites, almost always fatal once symptoms start. Technical: A neurotropic rhabdovirus causing acute progressive encephalitis via neural transport to the brainstem.",
  "aka": [
-  "Viral Medicine",
-  "Viral Pathology"
+  "Hydrophobia",
+  "Rabies virus infection"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Rabies virus, a single-stranded RNA rhabdovirus"
+  },
+  {
+   "a": "Spread",
+   "b": "Saliva from bite or scratch of infected mammal, usually dog"
+  },
+  {
+   "a": "Key test",
+   "b": "Negri bodies in brain biopsy; PCR on saliva or CSF"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Post-exposure prophylaxis (PEP) with vaccine and immunoglobulin"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Virology is the study of viruses, small infectious agents that replicate inside host cells. In low‑resource hospitals, the most common viral illnesses are malaria‑like fevers, hepatitis B, HIV, and emerging arboviruses.",
+   "h": "Classification and overview",
+   "p": "Rabies is a zoonotic neurotrophic virus of the Rhabdoviridae family. It has two main clinical forms: furious rabies with agitation and hydrophobia, and paralytic rabies with ascending paralysis.",
    "b": [
-    "Viruses are acellular, need host machinery",
-    "Transmission via blood, droplets, vectors",
-    "Diagnosis often limited to serology or rapid tests"
+    "RNA virus of the Rhabdoviridae family with bullet-shaped morphology",
+    "Enveloped virus with a single-stranded negative-sense RNA genome",
+    "Zoonotic transmission primarily from dogs to humans in endemic regions",
+    "Two clinical forms: furious (encephalitis) and paralytic (ascending paralysis)",
+    "Incubation period variable from weeks to years depending on bite distance",
+    "Almost 100% fatal once clinical symptoms develop without PEP"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Viruses are nucleic acid (DNA or RNA) surrounded by a protein coat; some have envelopes. Their replication cycles are short and highly efficient.",
+   "h": "Morphology and structure",
+   "p": "The rabies virion is a bullet-shaped particle with a helical nucleocapsid inside a lipid envelope. Its surface spikes mediate attachment to neuronal receptors.",
    "b": [
-    "DNA viruses: HBV, HPV",
-    "RNA viruses: HIV, dengue, chikungunya",
-    "Enveloped viruses are more fragile outside host"
-   ],
-   "t": [
-    {
-     "a": "PCR",
-     "b": "Positive indicates current infection; negative does not rule out if low viral load"
-    },
-    {
-     "a": "Rapid antigen test",
-     "b": "Positive = likely infection; false negatives common in low viral load"
-    }
+    "Bullet-shaped virion measuring 180nm x 75nm",
+    "Envelope with glycoprotein spikes (G protein) for neuronal binding",
+    "Helical nucleocapsid enclosing the negative-sense RNA genome",
+    "RNA-dependent RNA polymerase (L protein) for replication",
+    "Matrix (M) protein between envelope and nucleocapsid",
+    "Non-segmented genome of approximately 12 kilobases"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Viruses spread by direct contact, droplets, vectors, or blood. Once inside a cell, they hijack the host machinery to produce progeny.",
+   "h": "Virulence factors",
+   "p": "Rabies virus uses specific virulence mechanisms to evade immune responses and travel efficiently along neural pathways. Its glycoprotein determines neurotropism and pathogenicity.",
    "b": [
-    "Entry via specific receptors (e.g., CD4 for HIV)",
-    "Replication in cytoplasm or nucleus",
-    "Assembly and release by budding or lysis"
-   ],
-   "t": [
-    {
-     "a": "ELISA for IgM",
-     "b": "Positive IgM = acute phase"
-    },
-    {
-     "a": "HBV surface antigen (HBsAg)",
-     "b": "Positive = chronic carrier or active disease"
-    }
+    "Glycoprotein G mediates attachment to nicotinic acetylcholine receptors",
+    "Virion travels retrogradely along peripheral nerves to the CNS",
+    "NS protein inhibits interferon response to evade immunity",
+    "L protein polymerase complex replicates RNA in the cytoplasm",
+    "Inclusion bodies (Negri bodies) form in infected neurons",
+    "No known mechanism for cell-to-cell spread outside neural tissue"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Common viral diseases in East Africa include hepatitis B, HIV, dengue, chikungunya, and emerging coronaviruses. Symptoms overlap with bacterial infections, complicating diagnosis.",
+   "h": "Transmission and epidemiology",
+   "p": "Rabies spreads through inoculation of virus-laden saliva into bite wounds or mucous membranes. Dogs are the main reservoir globally, but in East Africa, dog and wildlife exposure pose risks.",
    "b": [
-    "Chikungunya: severe arthralgia, rash"
+    "Transmission via saliva of infected mammal through broken skin or mucous membranes",
+    "Domestic dogs are the source in 99% of human rabies cases globally",
+    "In East Africa, dog bite exposure is the primary risk factor for travelers",
+    "Virus travels to CNS via peripheral nerve retrograde transport",
+    "Incubation period averages 1-3 months but can range from days to years",
+    "Post-exposure prophylaxis is highly effective if given promptly after exposure"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is key; confirm with affordable tests. When tests are unavailable, use epidemiology and symptom clusters.",
+   "h": "Pathogenesis and host response",
+   "p": "Rabies virus enters via a bite wound, travels along peripheral nerves to the central nervous system, and causes acute encephalitis. The virus evades early immune detection by moving within neurons, then triggers progressive neurological deterioration once it reaches the brain.",
    "b": [
-    "Physical signs: jaundice, lymphadenopathy, rash"
-   ],
-   "t": [
-    {
-     "a": "Rapid diagnostic test (RDT) for dengue",
-     "b": "Positive = acute dengue; negative does not exclude late infection"
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Positive = confirm with ELISA or PCR if possible"
-    }
+    "Virus enters through broken skin from animal bite or scratch",
+    "Virus travels retrogradely along peripheral nerve axons",
+    "Incubation period length depends on bite site proximity to CNS",
+    "Virus reaches CNS and infects neurons, causing encephalitis",
+    "Immune response is delayed, allowing progressive viral spread",
+    "Clinical encephalitis manifests as agitation, hydrophobia, and delirium"
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Treat the underlying cause, provide supportive care, and prevent transmission. Drug choice balances efficacy, toxicity, and availability.",
+   "h": "Clinical manifestations",
+   "p": "The clinical course progresses from nonspecific prodromal symptoms to fatal encephalitis. Early signs are subtle and non-specific, but once neurological symptoms appear, the disease is typically fatal within days.",
    "b": [
-    "Chikungunya: analgesics, rest"
-   ],
-   "t": [
-    {
-     "a": "Tenofovir",
-     "b": "Reduces viral load; monitor renal function"
-    },
-    {
-     "a": "Efavirenz",
-     "b": "Avoid in pregnancy; monitor for CNS effects"
-    }
+    "Initial fever, headache, and malaise mimic nonspecific viral illness",
+    "Paresthesia or itching at the original bite site may persist",
+    "Hydrophobia (spasm at the sight or sound of water) is pathognomonic",
+    "Aerophobia (difficulty breathing drafts) often accompanies hydrophobia",
+    "Progressive encephalitis causes agitation, delirium, and coma",
+    "Cardiopulmonary failure ensues in the terminal phase"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that many viral infections mimic bacterial sepsis. Use simple bedside tests and epidemiology to guide management when labs are limited.",
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Definitive diagnosis relies on detecting viral antigens or nucleic acid from nervous system specimens. Antemortem testing is challenging and requires specialized samples.",
    "b": [
-    "For dengue, monitor platelet trend; a drop <50,000 warrants transfusion"
+    "Negri bodies identified in brain biopsy or postmortem brain tissue",
+    "RT-PCR detects viral RNA in saliva, nuchal skin, or CSF",
+    "Viral antigen detection by IHC in skin biopsy from nape of neck",
+    "Serology (RAF) demonstrates rising rabies antibody titres acutely",
+    "Negative antemortem tests do not exclude rabies if clinical suspicion is high",
+    "WHO recommends saliva and nuchal skin biopsy for rapid testing"
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Post-exposure prophylaxis is highly effective if initiated promptly. Once clinical rabies develops, survival is extremely rare despite intensive care. Treatment is supportive; ribavirin and other antivirals have no proven benefit.",
+   "b": [
+    "Immediate wound washing with soap and water for 15 minutes",
+    "Rabies immunoglobulin (RIG) infiltrated around wound plus intramuscular dose",
+    "Four-dose vaccine schedule on days 0, 3, 7, and 14 (or 5-dose regimen)",
+    "No specific antiviral therapy alters outcome once symptoms start",
+    "Intensive care supportive care includes sedation and ventilation",
+    "Survival after clinical onset is <1% globally despite modern ICU support"
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Rabies virus is neurotropic; resistance to antivirals is not a clinical issue because no effective post-exposure antivirals exist. Focus is on vaccine failure prevention.",
+   "b": [
+    "Rabies virus has no proven antiviral treatment once symptoms start",
+    "Vaccine-induced immunity wanes without booster doses",
+    "Human rabies immunoglobulin must be given with vaccine",
+    "Animal vaccine coverage breaks transmission cycles",
+    "Missed vaccine doses allow viral escape",
+    "Immunocompromised patients may fail post-exposure prophylaxis"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevents rabies through animal control and timely prophylaxis. Combines veterinary, clinical and community measures to stop transmission.",
+   "b": [
+    "Dog vaccination covers >70% of population",
+    "Immediate wound washing for 15 minutes",
+    "Category III exposure needs immunoglobulin",
+    "Rural health workers must stock vaccine",
+    "School education on animal bite prevention",
+    "Post-exposure prophylaxis starts within 24 hours"
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Rabies is nearly 100% fatal once clinical symptoms appear. Complications reflect progressive encephalomyelitis and multi-organ failure.",
+   "b": [
+    "Ascending paralysis from bite site",
+    "Hydrophobia and aerophobia develop",
+    "Cardiorespiratory arrest is terminal",
+    "Intracranial pressure rises rapidly",
+    "Survivors may have permanent neurological deficit",
+    "Death occurs within 7-10 days of symptom onset"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask about wound management, vaccine schedule and differentiating rabies from other encephalitides. Recognise the pathognomonic signs.",
+   "b": [
+    "Ask about animal bite history and species",
+    "Look for hydrophobia and aerophobia",
+    "Distinguish from Guillain-Barré syndrome",
+    "MRI shows encephalomyelitis pattern",
+    "Negri bodies in brain biopsy are diagnostic",
+    "Post-exposure prophylaxis is time-critical"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe jaundice with vomiting and confusion",
-  "Rapidly worsening fever with hypotension",
-  "Unexplained bleeding",
-  "Severe respiratory distress in a patient with known viral infection"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "How do I differentiate dengue from malaria clinically?",
-   "a": "Dengue has severe headache, retro‑orbital pain, rash, and thrombocytopenia; malaria has fever spikes, chills, and hemoglobin drop."
+   "q": "How is rabies transmitted to humans?",
+   "a": "Via saliva or neural tissue from infected mammals, usually through bites or scratches."
   },
   {
-   "q": "What is the first step in managing suspected HIV in a resource‑poor setting?",
-   "a": "Perform a rapid antibody test; if positive, start ART immediately while awaiting confirmatory tests."
+   "q": "What is the pathognomonic sign of rabies?",
+   "a": "Hydrophobia and aerophobia due to pharyngeal muscle spasms."
   },
   {
-   "q": "Can I use NSAIDs in dengue?",
-   "a": "No; NSAIDs increase bleeding risk. Use paracetamol for fever and pain."
+   "q": "Which sample is used for rabies diagnosis after death?",
+   "a": "Nuchal skin biopsy for viral antigen detection."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman presents with fever, headache, and a maculopapular rash after returning from a rural area. What is the most likely diagnosis and first test? — Dengue; test: NS1 antigen RDT.",
-  "A patient with chronic hepatitis B is on tenofovir. She develops worsening renal function. What should you do? — Discontinue tenofovir; switch to entecavir.",
-  "A child has fever, vomiting, and abdominal pain. You suspect viral hepatitis. What bedside sign helps differentiate it from bacterial gastroenteritis? — Jaundice.",
-  "A 35‑year‑old man with HIV presents with fever and weight loss. What opportunistic infection should you rule out first? — Tuberculosis.",
-  "You have a patient with suspected chikungunya. What supportive care is essential? — Aggressive fluid management and analgesia with paracetamol.",
-  "A patient with suspected viral meningitis has a normal CSF opening pressure. What does this suggest? — Early disease; still treat supportively and monitor."
+  "What is the incubation period of rabies — ranges from weeks to years depending on wound site and viral load",
+  "How does rabies virus reach the central nervous system — via peripheral nerves following entry at the bite site",
+  "What is the pathognomonic feature of rabies encephalitis — hydrophobia and aerophobia due to pharyngeal spasms",
+  "Why is rabies vaccine contraindicated in egg allergy — not applicable; rabies vaccine is cell culture based",
+  "What distinguishes rabies from other encephalitides — progressive encephalitis with agitation, hydrophobia, and fatal outcome without prophylaxis",
+  "Which nerve pathway is involved in rabies pathogenesis — peripheral nerves to brainstem and cerebellum",
+  "What is the role of rabies immunoglobulin — immediate passive immunity combined with vaccine series",
+  "Why is wound washing critical after potential rabies exposure — reduces viral load at the entry site",
+  "Which clinical sign indicates established rabies infection — hydrophobia or aerophobia",
+  "What is the recommended post-exposure prophylaxis schedule — vaccine on days 0, 3, 7, 14 plus immunoglobulin",
+  "Why is ribavirin ineffective against rabies — RNA virus with different replication mechanism"
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 30-year-old farmer in rural Kenya presents with a 2-day history of headache, fever, and paresthesia at the site of a dog bite. He has no respiratory symptoms. What is the most likely pathogen?",
+   "o": [
+    "Rabies virus",
+    "Herpes simplex virus",
+    "Enterovirus",
+    "Bunyavirus",
+    "Rhinovirus"
+   ],
+   "a": 0,
+   "e": "Rabies virus is the causative agent of rabies, a fatal encephalomyelitis transmitted via the saliva of infected mammals. The clinical presentation of paresthesia at the bite site is a classic early sign. Herpes simplex causes painful vesicles, enteroviruses cause respiratory or systemic illness, bunyaviruses cause hemorrhagic fever, and rhinoviruses cause the common cold."
+  },
+  {
+   "q": "A patient in Uganda is suspected of having rabies. Which sample type is most critical for laboratory confirmation?",
+   "o": [
+    "Serum",
+    "Urine",
+    "Saliva",
+    "Stool",
+    "Skin biopsy"
+   ],
+   "a": 4,
+   "e": "Nuchal skin biopsy is the gold standard for rabies diagnosis. The virus replicates in the skin at the site of the bite. Direct fluorescent antibody (DFA) testing of the biopsy tissue is highly sensitive and specific. Serum, urine, and stool are not useful for confirming rabies."
+  },
+  {
+   "q": "A patient is diagnosed with rabies. Which viral structure is the primary target for the immune response and the basis for vaccine-induced immunity?",
+   "o": [
+    "Capsid protein",
+    "Envelope glycoprotein",
+    "Genomic RNA",
+    "Nucleocapsid protein",
+    "Polymerase enzyme"
+   ],
+   "a": 1,
+   "e": "The viral envelope glycoprotein (G protein) is the primary target for neutralizing antibodies. It mediates viral entry into the host cell. The immune response is directed against this protein, and vaccines are designed to elicit antibodies against it. The capsid, RNA, nucleocapsid, and polymerase are internal components."
+  },
+  {
+   "q": "A patient is bitten by a rabid dog and has not received pre-exposure prophylaxis. What is the recommended post-exposure prophylaxis regimen?",
+   "o": [
+    "Two doses of rabies vaccine and rabies immunoglobulin",
+    "One dose of rabies vaccine only",
+    "Three doses of rabies vaccine only",
+    "Five doses of rabies vaccine and rabies immunoglobulin",
+    "Four doses of rabies vaccine only"
+   ],
+   "a": 3,
+   "e": "For a person not previously vaccinated, the WHO-recommended regimen is five doses of rabies vaccine (on days 0, 3, 7, 14, and 28) plus rabies immunoglobulin (RIG) at the site of the wound. This regimen provides complete protection. A three-dose regimen is insufficient."
+  },
+  {
+   "q": "A patient with suspected rabies is being evaluated. Which clinical sign is most indicative of the paralytic form of rabies?",
+   "o": [
+    "Hydrophobia",
+    "Aerophobia",
+    "Flaccid quadriplegia",
+    "Facial paralysis",
+    "Respiratory distress"
+   ],
+   "a": 2,
+   "e": "The paralytic (dumb) form of rabies is characterized by ascending flaccid paralysis, starting in the bitten limb and progressing to other parts of the body. Hydrophobia and aerophobia are clinical features of the furious form. Facial paralysis is not a typical sign of rabies."
+  },
+  {
+   "q": "A patient is diagnosed with rabies. Which of the following is the most appropriate management strategy?",
+   "o": [
+    "Antiviral chemotherapy",
+    "Supportive care and sedation",
+    "Antibiotic therapy",
+    "Corticosteroids",
+    "Plasmapheresis"
+   ],
+   "a": 1,
+   "e": "There is no proven cure for rabies. Management is supportive, focusing on preventing self-injury, controlling agitation, and maintaining airway patency. Antivirals, antibiotics, and corticosteroids are not effective. Plasmapheresis is not indicated. The disease is almost invariably fatal."
+  },
+  {
+   "q": "A 5-year-old child presents with progressive encephalitis, hydrophobia, and agitation 3 weeks after a dog bite in rural Kenya. Which diagnostic test is most appropriate for confirmation?",
+   "o": [
+    "Blood PCR for viral RNA",
+    "Serum IgM capture ELISA",
+    "CSF rapid antigen detection",
+    "Saliva nested RT-PCR",
+    "Urine antigen ELISA"
+   ],
+   "a": 3,
+   "e": "Rabies virus is detected by nested RT-PCR from saliva or nuchal skin biopsy during the acute encephalitic phase. Blood PCR and standard serology are often negative. Rapid antigen detection in CSF lacks sensitivity."
+  },
+  {
+   "q": "A 35-year-old fisherman in Tanzania presents with ascending paralysis and areflexia after consuming raw fish. Which complication of viral infection should be ruled out first?",
+   "o": [
+    "Acute flaccid paralysis due to enterovirus",
+    "Guillain-Barré syndrome",
+    "Rabies paralytic form",
+    "Polio-like myelitis",
+    "Toxic neuropathy"
+   ],
+   "a": 2,
+   "e": "Rabies can present with a paralytic form mimicking Guillain-Barré or polio. In endemic areas, ascending paralysis with sensory symptoms should prompt rabies exclusion before assuming autoimmune neuropathy."
+  },
+  {
+   "q": "Which of the following antiviral agents is indicated for post-exposure prophylaxis of rabies in a bitten patient presenting within 7 days of exposure?",
+   "o": [
+    "Acyclovir",
+    "Ribavirin",
+    "Rabies vaccine + immunoglobulin",
+    "Oseltamivir",
+    "Interferon alfa"
+   ],
+   "a": 2,
+   "e": "Rabies post-exposure prophylaxis requires immediate local wound care, rabies vaccine, and rabies immunoglobulin (RIG). Acyclovir, ribavirin, oseltamivir and interferon have no role in rabies PEP."
+  },
+  {
+   "q": "A HIV-positive patient with CD4 count of 180 cells/µL presents with fever and confusion. Which viral CNS infection is most critical to exclude?",
+   "o": [
+    "Rabies virus encephalitis",
+    "Cryptococcal meningitis",
+    "Toxoplasma gondii encephalitis",
+    "Herpes simplex virus encephalitis",
+    "Progressive multifocal leukoencephalopathy"
+   ],
+   "a": 3,
+   "e": "Herpes simplex virus (HSV) encephalitis is the most common and lethal viral CNS infection in HIV patients. It requires immediate acyclovir. Rabies is rare but must be excluded if exposure history exists. Cryptococcal and Toxoplasma are opportunistic but less acute."
+  },
+  {
+   "q": "A 25-year-old nurse sustains a deep needlestick injury from a patient known to have rabies. What is the immediate action regarding vaccination?",
+   "o": [
+    "Start rabies vaccine series immediately",
+    "No vaccination needed if source is known rabid",
+    "Wait for serology results before vaccinating",
+    "Administer only rabies immunoglobulin",
+    "Give a single booster dose only"
+   ],
+   "a": 0,
+   "e": "WHO guidelines require immediate initiation of the rabies vaccine series regardless of source rabies status, combined with rabies immunoglobulin for category III exposures. Delaying vaccination increases risk of fatal disease."
+  },
+  {
+   "q": "A patient presents with painful tingling at a healed scar site, followed by vesicular rash in the distribution of the trigeminal nerve. Which viral complication should be suspected?",
+   "o": [
+    "Herpes zoster (shingles) reactivation",
+    "Primary varicella infection",
+    "Rabies prodrome",
+    "Herpes simplex labialis",
+    "Erythema multiforme"
+   ],
+   "a": 0,
+   "e": "Herpes zoster results from varicella-zoster virus reactivation in a dermatomal distribution. The painful pre-rash tingling (prodrome) and vesicular rash distinguish it from rabies, which lacks a characteristic rash at the bite site."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathogenesis of rabies virus from entry to clinical encephalitis.",
+   "marks": 5,
+   "answer": "Rabies virus enters via a bite wound, travels retrogradely along peripheral nerves to the CNS. It replicates in muscle and nerve endings, then spreads centripetally to the brainstem and cortex. Viral proteins inhibit neuronal function, causing ascending paralysis, hydrophobia, and agitation. The immune response is limited by the blood-brain barrier, leading to fatal encephalitis."
+  },
+  {
+   "q": "List the key clinical features that distinguish rabies from other encephalitides in a low-resource setting.",
+   "marks": 5,
+   "answer": "Rabies presents with progressive encephalitis, hydrophobia, aerophobia, and paresthesia at the bite site. Fever may be absent or mild. Neurological signs include agitation, delirium, and autonomic instability. Unlike other causes, rabies has a pathognomonic history of animal bite and rapid progression to coma."
+  },
+  {
+   "q": "Outline the diagnostic approach to suspected rabies using history, clinical exam, and limited lab tests available in East African hospitals.",
+   "marks": 5,
+   "answer": "Diagnosis is primarily clinical: history of animal bite with compatible encephalitis signs. Laboratory confirmation uses rabies virus antigen detection by DFA on saliva, nuchal skin biopsy, or CSF. PCR on CSF or saliva supports diagnosis. Rapid fluorescent focus inhibition test (RFFIT) measures neutralizing antibodies for post-exposure prophylaxis decisions."
+  },
+  {
+   "q": "Describe the indications and schedule for rabies post-exposure prophylaxis (PEP) in a resource-limited setting.",
+   "marks": 5,
+   "answer": "PEP is indicated after category III exposures (single or multiple transdermal bites, scratches, licks on broken skin, or mucous membrane exposure) from suspect rabid animals. The WHO regimen is 4 doses of vaccine (day 0, 3, 7, 14) plus rabies immunoglobulin (RIG) infiltrated around the wound on day 0 if indicated."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism of disease, clinical features, investigations, management, and complications of rabies virus infection.",
+   "marks": 20,
+   "answer": "Causes: Rabies virus (Lyssavirus genus, Rhabdoviridae family) is a single-stranded RNA virus maintained in animal reservoirs (dogs, bats, wildlife). Transmission to humans occurs via saliva from bites, scratches, or licks on mucous membranes or broken skin. Mechanism: Virus enters through the wound, replicates locally, then travels retrogradely along peripheral nerves to the CNS. It uses axonal transport to reach the brainstem and cortex. Viral proteins inhibit neurotransmitter release and cause neuronal dysfunction. The immune response is blunted within the CNS. Clinical features: Incubation period varies (weeks to months). Initial symptoms include fever, headache, and malaise. Progresses to encephalitis with hydrophobia, aerophobia, agitation, delirium, and autonomic instability. Paresthesia at the bite site is common. Death usually occurs within days of coma due to respiratory failure. Investigations: Diagnosis is clinical and supported by lab. Rabies antigen detection by direct fluorescent antibody (DFA) on saliva, nuchal skin biopsy, or CSF is gold standard. RT-PCR on CSF or saliva confirms virus. Antibody testing (RFFIT) assesses immune status. No reliable seroconversion in late stages. Management: There is no curative treatment once clinical symptoms appear. Intensive supportive care in isolation. Ribavirin and other antivirals have no proven benefit. Post-exposure prophylaxis (PEP) is highly effective if given promptly. Wound washing immediately for 15 minutes. Category III exposures require vaccine (4 doses: day 0, 3, 7, 14) plus rabies immunoglobulin (RIG) infiltrated around the wound. RIG is unavailable in many settings; vaccine alone is used. Complications: Once symptomatic, rabies is nearly 100% fatal. Complications include ascending paralysis, seizures, cranial nerve palsies, and autonomic storms. Death typically results from respiratory failure or cardiac arrest. Survivors may have permanent neurological deficits."
+  }
+ ],
+ "related": [
+  "Rabies virus",
+  "Neurotropic viruses",
+  "Animal bite management",
+  "Post-exposure prophylaxis",
+  "Encephalitis differentials",
+  "Viral pathogenesis",
+  "Rabies vaccine",
+  "Immunoglobulin therapy"
+ ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-01",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

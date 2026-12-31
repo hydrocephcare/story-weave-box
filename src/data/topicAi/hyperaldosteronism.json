@@ -1,164 +1,416 @@
 {
  "medical": true,
- "title": "Primary Hyperaldosteronism (Conn's Syndrome)",
+ "clinicalScope": "Hyperaldosteronism in adults presenting with hypertension and hypokalaemia in East African and other low-resource hospitals",
+ "title": "Hyperaldosteronism Pathology",
  "subject": "Pathology",
- "summary": "Primary hyperaldosteronism is a condition of excessive aldosterone production, leading to hypertension and hypokalaemia. It is often caused by an adrenal adenoma or bilateral adrenal hyperplasia. Early diagnosis is crucial to prevent cardiovascular complications.",
+ "summary": "Too much aldosterone makes the body hold salt and lose potassium, causing high blood pressure and low potassium. Technically, it is autonomous or renin-driven adrenal aldosterone excess with hypertension, hypokalaemia and metabolic alkalosis.",
  "aka": [
-  "Conn's Syndrome",
-  "Primary Aldosteronism"
+  "Conn syndrome",
+  "Primary aldosteronism"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Adrenal adenoma or bilateral adrenal hyperplasia in primary disease"
+  },
+  {
+   "a": "Key screen",
+   "b": "High aldosterone with suppressed renin and high aldosterone-to-renin ratio"
+  },
+  {
+   "a": "Classic labs",
+   "b": "Hypokalaemia, metabolic alkalosis, often high-normal sodium"
+  },
+  {
+   "a": "Definitive treatment",
+   "b": "Adrenalectomy for adenoma; mineralocorticoid blockade for hyperplasia"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Primary hyperaldosteronism is characterized by autonomous overproduction of aldosterone from the adrenal glands, independent of the renin-angiotensin system. This leads to sodium retention, potassium excretion, and hydrogen ion excretion, resulting in hypertension, hypokalaemia, and metabolic alkalosis. Secondary hyperaldosteronism, in contrast, involves high aldosterone levels driven by elevated renin, often due to conditions like renal artery stenosis or heart failure.",
+   "h": "Definition and classification",
+   "p": "Hyperaldosteronism is excess aldosterone production from the adrenal zona glomerulosa. It is classified by whether renin is suppressed or raised.",
    "b": [
-    "Primary: Aldosterone excess with suppressed renin.",
-    "Secondary: Aldosterone excess with elevated renin."
+    "Primary hyperaldosteronism: autonomous adrenal aldosterone excess with suppressed plasma renin activity.",
+    "Secondary hyperaldosteronism: aldosterone rise driven by high renin from renal hypoperfusion, heart failure or cirrhosis.",
+    "Aldosterone causes sodium retention, potassium and hydrogen ion loss in the distal nephron.",
+    "Typical findings are hypertension, hypokalaemia, metabolic alkalosis and usually no oedema.",
+    "Primary disease is commonly due to adrenal adenoma or bilateral adrenal hyperplasia.",
+    "Secondary disease is never an autonomous adrenal tumour; it reflects another driver of renin release."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The severity of primary hyperaldosteronism is primarily assessed by the degree of hypertension and hypokalaemia, and the presence of target organ damage. While there isn't a formal staging system like for cancers, the impact on cardiovascular health is a key indicator of severity.",
+   "h": "Aetiology and risk factors",
+   "p": "Primary disease arises within the adrenal gland, whereas secondary disease is a systemic response to reduced effective arterial volume.",
    "b": [
-    "Mild: Asymptomatic hypertension, minimal hypokalaemia.",
-    "Moderate: Resistant hypertension, symptomatic hypokalaemia (weakness, cramps, polyuria).",
-    "Severe: Long-standing resistant hypertension with evidence of cardiovascular or renal damage."
+    "Adrenal aldosterone-producing adenoma is the commonest cause of primary hyperaldosteronism.",
+    "Bilateral adrenal hyperplasia causes most remaining primary cases.",
+    "Renal artery stenosis lowers renal perfusion and raises renin, causing secondary hyperaldosteronism.",
+    "Chronic heart failure and cirrhosis activate the renin-angiotensin-aldosterone system through reduced effective circulating volume.",
+    "Malignant hypertension can raise renin and aldosterone secondarily.",
+    "Familial hyperaldosteronism is rare and should be suspected in young patients with early hypertension and hypokalaemia."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The majority of primary hyperaldosteronism cases are due to benign adrenal conditions. Understanding the underlying cause is critical for guiding treatment.",
+   "h": "Pathogenesis step by step",
+   "p": "Excess aldosterone acts on mineralocorticoid receptors in the distal nephron to increase sodium reabsorption and potassium and hydrogen secretion.",
    "b": [
-    "Adrenal adenoma (Conn's adenoma): Accounts for about 70% of cases, typically unilateral.",
-    "Bilateral idiopathic adrenal hyperplasia: Responsible for about 30% of cases, involving both adrenal glands.",
-    "Unilateral adrenal hyperplasia: Less common, involving one adrenal gland.",
-    "Adrenocortical carcinoma: Rare, but important to exclude.",
-    "Familial hyperaldosteronism: Genetic forms, less common but important for family screening."
+    "Aldosterone binds mineralocorticoid receptors in distal convoluted tubule and collecting duct principal cells.",
+    "Sodium reabsorption expands extracellular volume and raises blood pressure, causing hypertension.",
+    "Increased sodium delivery to the collecting duct enhances potassium secretion, producing hypokalaemia.",
+    "Hydrogen ion secretion causes metabolic alkalosis, often with low urinary chloride.",
+    "Volume expansion suppresses renin in primary hyperaldosteronism, giving a low renin level.",
+    "Hypokalaemia causes muscle weakness, cramps, polyuria and may impair urine concentrating ability."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients with primary hyperaldosteronism often present with symptoms related to hypertension and hypokalaemia. The absence of oedema is a key distinguishing feature from other causes of hypertension.",
+   "h": "Gross morphology",
+   "p": "The adrenal glands show either a discrete tumour or diffuse enlargement depending on the underlying cause.",
    "b": [
-    "Hypertension: Often resistant to standard antihypertensive medications.",
-    "Hypokalaemia: Can cause muscle weakness, fatigue, muscle cramps, paraesthesias, and polyuria.",
-    "Metabolic alkalosis: Due to increased hydrogen ion excretion.",
-    "No oedema: Unlike other conditions causing fluid retention and hypertension."
+    "Aldosterone-producing adenoma is a solitary, well-circumscribed, yellow-brown adrenal cortical nodule, usually under 3 centimetres.",
+    "The contralateral adrenal gland is often normal or slightly atrophied from suppressed renin-angiotensin stimulation.",
+    "Bilateral adrenal hyperplasia shows symmetric enlargement of both adrenal glands with thickened cortex.",
+    "Hyperplasia may contain microscopic nodules but lacks a single dominant mass.",
+    "Adrenal cortical carcinoma is rare, usually large, invasive and not a typical cause of Conn syndrome.",
+    "Secondary hyperaldosteronism usually has normal adrenal gross morphology because the stimulus is systemic."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Diagnosis involves a multi-step approach, starting with screening tests and progressing to confirmatory and localization studies. In low-resource settings, initial biochemical tests are crucial, and imaging may be limited.",
+   "h": "Microscopic morphology",
+   "p": "Adrenal cortical adenomas show uniform cells with abundant eosinophilic cytoplasm and round nuclei, often with clear cell change. Bilateral hyperplasia displays enlarged zona glomerulosa cells with increased mitotic activity.",
+   "b": [
+    "Adenoma cells have round nuclei and eosinophilic cytoplasm",
+    "Hyperplasia shows enlarged zona glomerulosa cells",
+    "Clear cell change indicates lipid accumulation",
+    "Mitotic figures may be present but are few",
+    "Nuclear atypia is typically mild or absent",
+    "Capsule is usually thin and incomplete"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Primary hyperaldosteronism presents with hypertension that is often resistant to multiple drugs, hypokalaemia causing muscle weakness and cramps, and polyuria from renal potassium wasting. Metabolic alkalosis is common.",
+   "b": [
+    "Resistant hypertension despite three or more drugs",
+    "Hypokalaemia causing muscle weakness and cramps",
+    "Polyuria and polydipsia from renal potassium loss",
+    "Metabolic alkalosis on arterial blood gas",
+    "Edema is typically absent despite high aldosterone",
+    "No orthostatic hypotension unless severe"
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "The cornerstone is measuring the aldosterone-renin ratio. A ratio of 30 or more, with elevated aldosterone and suppressed renin, confirms primary hyperaldosteronism. CT localises the adenoma; adrenal venous sampling differentiates unilateral from bilateral disease.",
+   "b": [
+    "Aldosterone:renin ratio 30 or more suggests primary",
+    "Elevated aldosterone with suppressed renin confirms",
+    "CT adrenal shows adenoma or bilateral hyperplasia",
+    "Adrenal venous sampling localises unilateral disease",
+    "Salt loading test suppresses aldosterone in normal",
+    "Potassium correction before testing is essential"
+   ],
    "t": [
     {
-     "a": "Serum potassium",
-     "b": "To screen for hypokalaemia. A low potassium level (below 3.5 mmol/L) in a hypertensive patient not on diuretics strongly suggests primary hyperaldosteronism. If unavailable, look for clinical signs of hypokalaemia like muscle weakness."
+     "a": "Aldosterone level",
+     "b": "High in primary; low in secondary"
     },
     {
-     "a": "Serum aldosterone and plasma renin activity (PRA)",
-     "b": "To establish the aldosterone-to-renin ratio (ARR). An elevated aldosterone level combined with a suppressed renin level, and an ARR of 30 or more, strongly suggests primary hyperaldosteronism. If PRA is unavailable, a high aldosterone with clinical suspicion is a strong indicator."
+     "a": "Plasma renin activity",
+     "b": "Suppressed in primary; elevated in secondary"
     },
     {
-     "a": "CT scan of the adrenals",
-     "b": "To localize an adrenal adenoma or identify hyperplasia. This helps differentiate between unilateral and bilateral disease. If CT is unavailable, clinical suspicion and biochemical confirmation may guide empirical treatment or referral."
-    },
-    {
-     "a": "Adrenal venous sampling (AVS)",
-     "b": "Considered the gold standard for lateralizing aldosterone production in cases where imaging is inconclusive or if surgery is planned. It helps distinguish between unilateral adenoma and bilateral hyperplasia. This is often unavailable in low-resource settings and may require referral."
+     "a": "Aldosterone:renin ratio",
+     "b": "30 or more indicates primary hyperaldosteronism"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Untreated primary hyperaldosteronism can lead to significant cardiovascular and renal complications due to chronic hypertension and hypokalaemia.",
+   "h": "Grading and staging",
+   "p": "Adrenal adenomas are not formally staged like carcinomas; management depends on size, unilateral versus bilateral pathology, and surgical candidacy. The Weiss system predicts adenoma versus carcinoma, but Conn's syndrome is benign.",
    "b": [
-    "Resistant hypertension: Increases risk of stroke, myocardial infarction, and heart failure.",
-    "Cardiac remodelling: Left ventricular hypertrophy and fibrosis.",
-    "Renal damage: Proteinuria and chronic kidney disease.",
-    "Arrhythmias: Due to severe hypokalaemia, potentially life-threatening."
+    "Size greater than 10 mm favours adenoma over hyperplasia",
+    "Unilateral adenoma treated with unilateral adrenalectomy",
+    "Bilateral hyperplasia managed medically with spironolactone",
+    "Weiss score predicts malignant potential if atypia present",
+    "Recurrence risk after adenoma removal is low",
+    "Long-term blood pressure control required regardless of treatment"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment depends on the underlying cause. The goal is to normalize blood pressure and potassium levels, and prevent target organ damage.",
+   "h": "Complications and prognosis",
+   "p": "Untreated primary hyperaldosteronism carries significant cardiovascular and renal risk. Early diagnosis and control of blood pressure and potassium improve long-term outcomes.",
    "b": [
-    "Unilateral adrenal adenoma: Laparoscopic adrenalectomy is the preferred treatment, offering a potential cure for hypertension and hypokalaemia.",
-    "Bilateral adrenal hyperplasia: Medical management with mineralocorticoid receptor antagonists (MRAs) like spironolactone is the mainstay. Eplerenone is an alternative if spironolactone causes side effects (e.g., gynaecomastia).",
-    "Lifestyle modifications: Sodium restriction, regular exercise, and maintaining a healthy weight are important adjuncts to medical or surgical therapy."
+    "Resistant hypertension persists despite three or more antihypertensive agents.",
+    "Hypokalaemia may cause muscle weakness, palpitations, or life-threatening arrhythmias.",
+    "Left ventricular hypertrophy develops from chronic volume overload and hypertension.",
+    "Chronic kidney disease risk rises due to sustained high blood pressure and volume expansion.",
+    "Stroke risk increases from poorly controlled hypertension and endothelial damage."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring is essential to ensure treatment effectiveness and detect any recurrence or complications. Prevention focuses on early diagnosis and appropriate management.",
+   "h": "Treatment principles",
+   "p": "Management depends on the subtype. Primary disease often requires adrenal-directed therapy; secondary disease targets the underlying renin-driven cause.",
    "b": [
-    "Post-adrenalectomy: Monitor blood pressure and potassium levels closely, as some patients may still require antihypertensive medication.",
-    "Medical management: Regular monitoring of blood pressure, serum potassium, and renal function is crucial to adjust MRA dosage and manage side effects.",
-    "Screening: Consider screening for primary hyperaldosteronism in patients with resistant hypertension, spontaneous hypokalaemia, or a family history of early-onset hypertension or stroke."
+    "Adrenal adenoma: unilateral laparoscopic adrenalectomy offers potential cure.",
+    "Bilateral adrenal hyperplasia: medical therapy with mineralocorticoid receptor antagonists is first-line.",
+    "Spironolactone or eplerenone corrects hypokalaemia and lowers blood pressure.",
+    "Secondary hyperaldosteronism: treat the primary condition (e.g., renal artery revascularisation, heart failure optimisation).",
+    "Potassium supplementation if levels remain low despite antagonist therapy."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "It is important to differentiate primary hyperaldosteronism from other conditions that can cause hypertension and hypokalaemia, as management strategies differ significantly.",
+   "h": "Clinical-pathological correlations",
+   "p": "The hallmark laboratory pattern of autonomous aldosterone excess distinguishes primary from secondary disease. Imaging and functional studies localise the adenoma.",
    "b": [
-    "Secondary hyperaldosteronism: Characterized by elevated renin levels (e.g., renal artery stenosis, heart failure, cirrhosis).",
-    "Diuretic-induced hypokalaemia: Common cause of hypokalaemia, but usually with normal or elevated renin.",
-    "Cushing's syndrome: Can cause hypertension and hypokalaemia, but also presents with other features like central obesity, moon facies, and striae.",
-    "Liddle's syndrome: A genetic disorder causing hypertension and hypokalaemia, but with suppressed renin and aldosterone."
+    "Elevated aldosterone with suppressed renin confirms primary hyperaldosteronism.",
+    "Aldosterone:renin ratio greater than 30 has high diagnostic accuracy.",
+    "CT adrenal shows unilateral nodule in most adenoma cases; bilateral hyperplasia appears symmetrically enlarged.",
+    "Adrenal venous sampling lateralises disease when CT is inconclusive or bilateral disease is suspected.",
+    "Hypokalaemia out of proportion to hypertension severity suggests mineralocorticoid excess."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Several factors can influence biochemical test results, leading to misinterpretation. Awareness of these can prevent diagnostic errors.",
+   "h": "Exam approach",
+   "p": "Examiners frequently test the ability to interpret the aldosterone-renin ratio and to differentiate primary from secondary causes. History of resistant hypertension is a key clue.",
    "b": [
-    "Medications: Beta-blockers can suppress renin, ACE inhibitors and ARBs can increase renin, and diuretics can increase both renin and aldosterone, affecting the ARR.",
-    "Dietary sodium intake: High sodium intake can suppress aldosterone, while low sodium can stimulate it.",
-    "Postural changes: Aldosterone and renin levels vary with posture, so samples should ideally be taken after a period of recumbency.",
-    "Renal impairment: Can affect potassium and renin levels, complicating interpretation."
+    "Ask about blood pressure control: resistant hypertension raises suspicion.",
+    "Examine for hypokalaemia signs: muscle weakness, tingling, or palpitations.",
+    "Interpret aldosterone:renin ratio: ratio >30 suggests primary; low ratio suggests secondary.",
+    "Order CT adrenal: unilateral nodule indicates possible adenoma; bilateral changes suggest hyperplasia.",
+    "Consider adrenal venous sampling to lateralise unilateral disease before surgery.",
+    "Recheck electrolytes and blood pressure after initiating spironolactone."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden onset of severe muscle weakness or paralysis",
-  "Irregular heartbeat or palpitations",
-  "Persistent or worsening severe headache with high blood pressure",
-  "Signs of stroke (e.g., facial droop, arm weakness, speech difficulty)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is oedema typically absent in primary hyperaldosteronism?",
-   "a": "Despite sodium retention, the initial fluid expansion leads to a 'aldosterone escape' phenomenon, where increased renal blood flow and natriuretic peptides promote sodium and water excretion, preventing significant oedema."
+   "q": "What is the key lab finding to suspect primary hyperaldosteronism?",
+   "a": "Elevated aldosterone with suppressed renin and an aldosterone:renin ratio of 30 or more."
   },
   {
-   "q": "Can primary hyperaldosteronism be cured?",
-   "a": "Yes, if caused by a unilateral adrenal adenoma, surgical removal (adrenalectomy) can cure the condition in many patients, normalizing blood pressure and potassium levels."
+   "q": "Why is hypokalaemia common in primary hyperaldosteronism?",
+   "a": "Excess aldosterone increases potassium excretion by the kidneys, leading to low serum potassium."
   },
   {
-   "q": "Why is the aldosterone-to-renin ratio (ARR) important?",
-   "a": "The ARR helps distinguish primary hyperaldosteronism (high aldosterone, low renin, thus high ratio) from secondary hyperaldosteronism (high aldosterone, high renin, thus normal or slightly elevated ratio) and essential hypertension."
+   "q": "How does secondary hyperaldosteronism differ from primary in renin levels?",
+   "a": "Secondary hyperaldosteronism features elevated renin due to an underlying cause like renal artery stenosis or heart failure."
   }
  ],
  "exam": [
-  "A 45-year-old patient presents with resistant hypertension and muscle weakness. Initial labs show hypokalaemia. What is your immediate diagnostic suspicion and what is the crucial next biochemical test you would order? — Primary hyperaldosteronism; Aldosterone-to-renin ratio (ARR) to differentiate from other causes of hypokalaemic hypertension.",
-  "You suspect primary hyperaldosteronism in a patient in a low-resource setting where adrenal venous sampling is unavailable. How would you proceed with management if a CT scan shows a unilateral adrenal mass? — If CT shows a clear unilateral adenoma and biochemical tests strongly support primary hyperaldosteronism, consider laparoscopic adrenalectomy if surgical expertise is available, or initiate spironolactone if surgery is not feasible or the diagnosis is less certain.",
-  "A patient with confirmed primary hyperaldosteronism due to bilateral adrenal hyperplasia is started on spironolactone. What are the key parameters you would monitor during follow-up and why? — Blood pressure (for hypertension control), serum potassium (for hypokalaemia correction and hyperkalaemia risk), and renal function (creatinine, eGFR for kidney protection and drug safety).",
-  "Distinguish between primary and secondary hyperaldosteronism based on pathophysiology and key laboratory findings. — Primary: Autonomous aldosterone production, suppressed renin. Secondary: Aldosterone excess driven by elevated renin (e.g., renal artery stenosis, heart failure).",
-  "A patient on an ACE inhibitor presents with suspected primary hyperaldosteronism. How might this medication affect your diagnostic interpretation of the aldosterone-to-renin ratio? — ACE inhibitors can increase renin levels, potentially lowering the ARR and masking primary hyperaldosteronism. The medication should ideally be withdrawn for several weeks before testing, or alternative diagnostic approaches considered.",
-  "What are the major cardiovascular complications of untreated primary hyperaldosteronism, and how do they arise? — Resistant hypertension leading to left ventricular hypertrophy, increased risk of stroke, myocardial infarction, and heart failure. Hypokalaemia can cause arrhythmias and contribute to renal damage.",
-  "Why is it important to exclude adrenal carcinoma in a patient with an adrenal mass and features of hyperaldosteronism? What features might suggest malignancy? — Adrenal carcinoma is rare but aggressive. Features suggesting malignancy include large size (>4-6 cm), irregular borders, heterogeneous enhancement on imaging, rapid growth, and local invasion.",
-  "A patient with primary hyperaldosteronism due to an adenoma undergoes adrenalectomy. What immediate post-operative complications should you anticipate and monitor for? — Post-operative hypotension (due to sudden withdrawal of aldosterone), hyperkalaemia (due to suppression of the remaining adrenal gland or transient hypoaldosteronism), and persistent hypertension (if the hypertension was not solely due to the adenoma)."
+  "What is the initial biochemical screening test for primary hyperaldosteronism — and what result confirms the diagnosis? — Elevated aldosterone:renin ratio of 30 or more, confirmed by elevated aldosterone and suppressed renin on repeat testing.",
+  "Which adrenal abnormality is the most common cause of primary hyperaldosteronism, and what is the typical imaging finding? — Adrenal adenoma, typically a unilateral solitary nodule detected on CT scan.",
+  "Why is spironolactone a preferred first-line medical treatment for primary hyperaldosteronism? — It is an aldosterone receptor antagonist that blocks the effects of excess aldosterone on sodium and potassium handling.",
+  "What clinical feature distinguishes primary from secondary hyperaldosteronism at the bedside? — Primary presents with hypertension and hypokalaemia without edema; secondary often includes signs of the underlying cause (e.g., heart failure, renal impairment).",
+  "In a patient with primary hyperaldosteronism and an adrenal adenoma, what is the definitive management? — Surgical adrenalectomy (laparoscopic adrenalectomy) offers potential cure if the adenoma is unilateral and non-invasive.",
+  "Which class of antihypertensives should generally be avoided or used with caution in primary hyperaldosteronism and why? — Non-selective beta-blockers may mask tachycardia but are not first-line; the focus is on mineralocorticoid receptor antagonists like spironolactone or eplerenone.",
+  "What electrolyte and acid-base abnormality typifies primary hyperaldosteronism, and what does it reflect? — Hypokalaemia and metabolic alkalosis reflecting renal potassium wasting and hydrogen ion shift.",
+  "Describe the typical blood pressure pattern in primary hyperaldosteronism. — Often severe, resistant to standard antihypertensives, and may be associated with hypokalaemia-induced symptoms rather than fluid overload.",
+  "What is the role of adrenal venous sampling in the workup of primary hyperaldosteronism? — It localizes the source of aldosterone excess (unilateral vs bilateral) to guide surgical vs medical management decisions.",
+  "If a patient with suspected primary hyperaldosteronism has normal renal function but persistent hypokalaemia, what should be requested? — Plasma aldosterone and plasma renin activity measurements to calculate the aldosterone:renin ratio.",
+  "Name a common cause of secondary hyperaldosteronism seen in low-resource settings. — Renal artery stenosis or chronic kidney disease activating the renin-angiotensin-aldosterone system."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old with resistant hypertension and hypokalaemia has an aldosterone:renin ratio of 45. What is the most likely diagnosis?",
+   "o": [
+    "Primary hyperaldosteronism",
+    "Secondary hyperaldosteronism due to heart failure",
+    "Cushing's syndrome",
+    "Pheochromocytoma",
+    "Renal artery stenosis"
+   ],
+   "a": 0,
+   "e": "The aldosterone:renin ratio >30 strongly suggests primary hyperaldosteronism; secondary causes have elevated renin. Cushing's and pheochromocytoma do not typically cause this ratio pattern. Renal artery stenosis elevates renin."
+  },
+  {
+   "q": "Which finding best distinguishes primary from secondary hyperaldosteronism?",
+   "o": [
+    "Aldosterone level alone",
+    "Renin level alone",
+    "Aldosterone:renin ratio",
+    "Serum potassium only",
+    "Blood pressure severity"
+   ],
+   "a": 2,
+   "e": "The aldosterone:renin ratio combines both hormones; primary has high aldosterone with suppressed renin, secondary has high aldosterone with high renin. Renin alone or aldosterone alone cannot differentiate."
+  },
+  {
+   "q": "A patient with primary hyperaldosteronism presents with hypertension and hypokalaemia. Which sign is most characteristic?",
+   "o": [
+    "Peripheral edema",
+    "Muscle weakness and cramps",
+    "Weight loss",
+    "Hyperglycaemia",
+    "Jaundice"
+   ],
+   "a": 1,
+   "e": "Hypokalaemia from aldosterone excess causes skeletal muscle weakness and cramps; edema is typically absent as sodium retention occurs without significant volume expansion in primary disease."
+  },
+  {
+   "q": "In a resource-limited setting, which investigation is most appropriate to confirm primary hyperaldosteronism?",
+   "o": [
+    "Adrenal CT scan alone",
+    "24-hour urinary aldosterone",
+    "Aldosterone:renin ratio with plasma renin",
+    "Saline infusion test",
+    "Genetic testing for familial forms"
+   ],
+   "a": 2,
+   "e": "The aldosterone:renin ratio is the recommended first-line screening test; it requires simultaneous plasma aldosterone and renin measurement, feasible in most laboratories. CT alone cannot distinguish adenoma from hyperplasia."
+  },
+  {
+   "q": "Which finding would suggest secondary rather than primary hyperaldosteronism?",
+   "o": [
+    "Suppressed plasma renin activity",
+    "Aldosterone:renin ratio >30",
+    "Elevated plasma renin activity",
+    "Hypokalaemia with hypertension",
+    "Metabolic alkalosis"
+   ],
+   "a": 2,
+   "e": "Secondary hyperaldosteronism is driven by high renin (e.g., renal artery stenosis, heart failure); primary has suppressed renin. The other options occur in both types."
+  },
+  {
+   "q": "A patient with primary hyperaldosteronism found to have an adrenal adenoma on CT would most appropriately be managed with?",
+   "o": [
+    "Spironolactone alone",
+    "Surgical adenectomy",
+    "Hydrochlorothiazide",
+    "Fludrocortisone",
+    "Observation only"
+   ],
+   "a": 1,
+   "e": "Surgical removal of a unilateral adenoma is curative; medical therapy with mineralocorticoid receptor antagonists is reserved for bilateral disease or unoperable patients."
+  },
+  {
+   "q": "A 45-year-old with resistant hypertension and hypokalaemia has an aldosterone:renin ratio of 45. What is the most appropriate next diagnostic step?",
+   "o": [
+    "Abdominal ultrasound",
+    "Adrenal CT scan",
+    "24-hour urinary metanephrines",
+    "Serum cortisol",
+    "Renal artery Doppler"
+   ],
+   "a": 1,
+   "e": "The ratio strongly suggests primary hyperaldosteronism; adrenal CT identifies adenoma or hyperplasia. Doppler assesses renal artery stenosis (secondary cause)."
+  },
+  {
+   "q": "Which medication is the first-line medical treatment for primary hyperaldosteronism in a patient unsuitable for surgery?",
+   "o": [
+    "Hydrochlorothiazide",
+    "Spironolactone",
+    "Amiloride",
+    "Losartan",
+    "Hydralazine"
+   ],
+   "a": 1,
+   "e": "Spironolactone is an aldosterone antagonist; amiloride is second-line. Thiazides, ARBs and hydralazine do not block aldosterone action."
+  },
+  {
+   "q": "A patient with primary hyperaldosteronism presents with muscle weakness. Which electrolyte abnormality primarily contributes to this symptom?",
+   "o": [
+    "Hyponatremia",
+    "Hyperkalemia",
+    "Hypokalemia",
+    "Metabolic acidosis",
+    "Hypernatremia"
+   ],
+   "a": 2,
+   "e": "Hypokalemia impairs skeletal muscle function; hyperkalemia causes cardiac conduction issues, not typical weakness here."
+  },
+  {
+   "q": "In which clinical scenario would you suspect secondary hyperaldosteronism rather than primary disease?",
+   "o": [
+    "Young woman with incidental adrenal mass",
+    "Patient with heart failure and peripheral oedema",
+    "Hypertensive patient with spontaneous hypokalaemia",
+    "Patient with Conn's syndrome adenoma",
+    "Normotensive patient with low renin"
+   ],
+   "a": 1,
+   "e": "Heart failure activates the renin-angiotensin-aldosterone system secondarily; primary disease features low renin and autonomous aldosterone."
+  },
+  {
+   "q": "Which finding on examination would most reliably suggest hyperaldosteronism in a hypertensive patient?",
+   "o": [
+    "Pitting edema of the legs",
+    "Muscle cramps and weakness",
+    "Caput medusae",
+    "Jaundice",
+    "Clubbing"
+   ],
+   "a": 1,
+   "e": "Hypokalaemia from aldosterone excess causes muscle symptoms; edema is uncommon as sodium retention is typically volume-expanded but not oedematous without cardiac failure."
+  },
+  {
+   "q": "A patient with primary hyperaldosteronism found to have a unilateral adenoma on CT scan is counseled regarding definitive management. What is the recommended treatment?",
+   "o": [
+    "Lifelong spironolactone",
+    "Adrenal venous sampling only",
+    "Surgical adenectomy",
+    "Low-sodium diet alone",
+    "Observation with serial CT"
+   ],
+   "a": 2,
+   "e": "Unilateral adenoma is potentially curable by surgical removal; medical therapy is reserved for bilateral disease or surgical candidates."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three biochemical features that distinguish primary from secondary hyperaldosteronism.",
+   "marks": 5,
+   "answer": "Primary: low plasma renin activity, high aldosterone:renin ratio (>30). Secondary: elevated renin, normal ratio. Both share hypokalemia, metabolic alkalosis, and hypertension."
+  },
+  {
+   "q": "Describe the clinical significance of hypokalemia in primary hyperaldosteronism.",
+   "marks": 5,
+   "answer": "Hypokalemia causes muscle weakness, cramps, and polyuria. Severe cases may present with paralysis or cardiac arrhythmias. It results from aldosterone-driven potassium excretion in the distal nephron."
+  },
+  {
+   "q": "Outline the stepwise investigation of a patient with suspected primary hyperaldosteronism found to have an adrenal mass on CT.",
+   "marks": 5,
+   "answer": "1. Confirm biochemical diagnosis with aldosterone and renin measurements. 2. Perform adrenal venous sampling to lateralize the lesion. 3. Offer surgical adrenalectomy for unilateral adenoma; medical management with mineralocorticoid receptor antagonists for bilateral disease or surgical candidates."
+  },
+  {
+   "q": "Explain why edema is typically absent in primary hyperaldosteronism despite sodium retention.",
+   "marks": 5,
+   "answer": "Sodium and water retention are largely offset by increased renal water excretion secondary to volume expansion and the absence of significant plasma volume expansion, preventing clinical edema formation."
+  },
+  {
+   "q": "Describe the role of adrenal venous sampling in the management of primary hyperaldosteronism.",
+   "marks": 5,
+   "answer": "Adrenal venous sampling localizes the source of aldosterone excess (unilateral vs bilateral) when CT is indeterminate, guiding the decision between unilateral adrenalectomy and medical therapy with spironolactone."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Primary hyperaldosteronism (Conn's syndrome): causes, mechanism, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "Definition and Causes Primary hyperaldosteronism results from autonomous aldosterone secretion, most commonly from an adrenal adenoma (70%) or bilateral adrenal hyperplasia. This occurs independent of renin regulation, contrasting with secondary causes driven by renal hypoperfusion. Mechanism Excess aldosterone acts on renal distal tubules to increase sodium reabsorption and potassium excretion, expanding plasma volume and causing hypertension. The resulting volume expansion suppresses renin, creating a low renin-high aldosterone state characteristic of the primary form. Clinical Features Patients typically present with resistant hypertension and spontaneous hypokalemia. Hypokalemia manifests as muscle weakness, cramps, and polyuria. Metabolic alkalosis is common. Notably, clinical edema is usually absent despite sodium retention. Investigations Diagnosis requires an elevated aldosterone level with a suppressed renin activity, yielding an aldosterone:renin ratio >30. Confirmatory testing includes the saline infusion test or captopril challenge. Adrenal CT identifies structural lesions; adrenal venous sampling differentiates unilateral from bilateral disease. Management Unilateral adenoma is treated with laparoscopic adrenalectomy, which often normalizes blood pressure and potassium. Bilateral hyperplasia or inoperable patients are managed with mineralocorticoid receptor antagonists such as spironolactone or eplerenone. Lifestyle modification and potassium supplementation support medical therapy. Complications Long-term uncontrolled hypertension and hypokalemia increase risk of cardiovascular events, cerebrovascular accident, and renal impairment. Persistent hypokalemia may cause muscle breakdown and cardiac arrhythmias."
+  }
  ],
  "related": [
-  "Essential Hypertension",
-  "Hypokalaemia",
-  "Renal Artery Stenosis",
-  "Cushing's Syndrome",
-  "Adrenal Adenoma",
-  "Metabolic Alkalosis",
-  "Mineralocorticoid Receptor Antagonists",
-  "Adrenalectomy"
+  "Primary hyperaldosteronism",
+  "Secondary hyperaldosteronism",
+  "Chronic kidney disease",
+  "Renal artery stenosis",
+  "Heart failure",
+  "Adrenal incidentaloma",
+  "Hypertension",
+  "Hypokalaemia"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-02",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

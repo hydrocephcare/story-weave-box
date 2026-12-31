@@ -1,171 +1,412 @@
 {
  "medical": true,
+ "clinicalScope": "Autoimmunity: immune system attacks self-tissue; Year 4 students in East Africa",
+ "title": "Pathology Autoimmunity",
  "subject": "Pathology",
- "summary": "Autoimmunity is a breakdown of self‑tolerance that leads to immune attack on body tissues. Clinicians diagnose it by clinical patterns, specific antibodies, and exclusion of mimics. Management balances immunosuppression with infection risk.",
+ "summary": "Autoimmunity is a breakdown of self-tolerance causing the immune system to attack the body's own tissues. Clinicians diagnose it through clinical patterns, specific autoantibodies, and excluding mimics.",
  "aka": [
   "Autoimmune disease",
-  "Autoimmune disorder"
+  "Loss of self-tolerance"
+ ],
+ "glance": [
+  {
+   "a": "Entity",
+   "b": "Immune attack on self-tissues"
+  },
+  {
+   "a": "Key test",
+   "b": "ANA or organ-specific antibodies"
+  },
+  {
+   "a": "First step",
+   "b": "Exclude infections and mimics"
+  },
+  {
+   "a": "Drug choice",
+   "b": "Depends on organ involvement"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Autoimmunity occurs when the immune system fails to distinguish self from non‑self, attacking host tissues. Diagnosis combines clinical features, serology, imaging, and sometimes biopsy.",
+   "h": "Definition and classification",
+   "p": "Autoimmunity occurs when the immune system loses self-tolerance and attacks body tissues. It is classified as organ-specific (e.g., thyroid) or systemic (e.g., lupus).",
    "b": [
-    "Clinical patterns (e.g., rash + arthritis)",
-    "Autoantibody panels (ANA, RF, anti‑dsDNA)",
-    "Imaging (ultrasound, MRI)",
-    "Histology (lymphoid infiltrates)"
-   ],
+    "Autoimmunity results from failure of central or peripheral tolerance mechanisms.",
+    "Organ-specific diseases target a single tissue or organ system.",
+    "Systemic diseases produce multi-organ involvement and widespread autoantibodies.",
+    "Classification guides treatment choice and prognosis prediction.",
+    "Common examples include thyroiditis, rheumatoid arthritis, and SLE."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Autoimmunity arises from a combination of genetic susceptibility and environmental triggers. In low-resource settings, endemic infections and drugs frequently unmask underlying autoimmunity.",
+   "b": [
+    "Strong genetic predisposition, especially HLA class II alleles.",
+    "Molecular mimicry from endemic infections like malaria or HIV.",
+    "Drug-induced autoimmunity from procainamide or hydralazine.",
+    "Female predominance, especially in childbearing age groups.",
+    "Environmental factors such as sunlight, silica exposure, and smoking."
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "Loss of self-tolerance initiates adaptive immune activation against self-antigens. Each step links to a clinical sign or lab finding for bedside recognition.",
+   "b": [
+    "1. Genetic susceptibility permits autoreactive T-cell survival in thymus.",
+    "2. Peripheral activation by infection or danger signals breaks anergy.",
+    "3. Autoreactive B cells produce organ-specific autoantibodies.",
+    "4. Immune complexes deposit in vessels, causing inflammation.",
+    "5. Tissue damage releases more auto-antigens, amplifying the response.",
+    "6. Clinical signs emerge: rash, arthritis, or end-organ failure."
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Autoimmune diseases show nonspecific inflammatory changes grossly, but organ-specific patterns help diagnosis. Biopsy findings are often required to confirm tissue injury.",
+   "b": [
+    "Grossly, affected organs may show swelling, erythema, or fibrosis.",
+    "Lupus: pleural effusions, pericardial effusion, or adenopathy.",
+    "Rheumatoid arthritis: synovial hypertrophy and erosions.",
+    "Biopsy typically reveals lymphocytic infiltrates and fibrosis.",
+    "Gross appearance alone is insufficient for definitive diagnosis."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "Autoimmune tissue injury shows immune cells attacking self structures. The pattern depends on the target organ and antibody class involved.",
+   "b": [
+    "Lymphoid infiltrates of T cells and plasma cells surround damaged tissue.",
+    "Immune complexes deposit in vessel walls and glomerular basement membranes.",
+    "Complement activation attracts neutrophils and causes tissue necrosis.",
+    "Granulomas may form in chronic organ-specific autoimmune disease.",
+    "Villous atrophy occurs when autoantibodies target intestinal epithelial cells.",
+    "Fibrosis replaces functional parenchyma after repeated inflammation."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Autoimmunity causes organ-specific or systemic symptoms depending on the target tissue. Common patterns include rash with joint pain, fatigue, and low-grade fever.",
+   "b": [
+    "Malar rash over cheeks and nose suggests systemic lupus erythematosus.",
+    "Symmetric small-joint swelling and morning stiffness suggest rheumatoid arthritis.",
+    "Diffuse goitre, eye signs, and tremor suggest Graves disease.",
+    "Oral ulcers, hair loss, and serositis occur in systemic lupus.",
+    "Raynaud phenomenon shows colour changes in fingers with cold exposure.",
+    "Chronic fatigue and weight change may precede organ-specific signs."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis combines clinical patterns, autoantibody testing, and exclusion of mimics. Organ biopsy may confirm tissue-specific immune injury.",
    "t": [
     {
-     "a": "ANA",
-     "b": "Screen for systemic autoimmunity; positive in many connective tissue diseases; low titre may be normal."
+     "a": "Antinuclear antibody",
+     "b": "Positive suggests systemic autoimmune disease; titre and pattern guide further testing."
     },
     {
-     "a": "Anti‑dsDNA",
-     "b": "Specific for SLE; high titres correlate with disease activity."
+     "a": "Rheumatoid factor",
+     "b": "Positive supports rheumatoid arthritis but occurs in other conditions and healthy people."
     },
     {
-     "a": "RF",
-     "b": "Suggests RA; not specific, can be positive in infections."
+     "a": "Anti-double stranded DNA",
+     "b": "High titre supports systemic lupus and may correlate with renal activity."
     },
     {
-     "a": "Anti‑CCP",
-     "b": "Highly specific for RA; predicts erosive disease."
+     "a": "TSH receptor antibody",
+     "b": "Positive confirms Graves disease and explains thyroid stimulation."
     },
     {
-     "a": "Thyroid peroxidase antibody",
-     "b": "Diagnostic for Hashimoto thyroiditis; indicates autoimmune thyroiditis."
+     "a": "Erythrocyte sedimentation rate",
+     "b": "Raised value indicates inflammation but is not specific to autoimmunity."
+    },
+    {
+     "a": "Organ biopsy",
+     "b": "Shows lymphoid infiltrates, immune deposits, or granulomas depending on disease."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by organ involvement and functional impairment. Standard systems include the SLEDAI for lupus and the DAS28 for RA.",
+   "h": "Grading and staging",
+   "p": "There is no universal staging system for autoimmunity; activity is scored per disease. Scores guide immunosuppression intensity and monitoring frequency.",
    "b": [
-    "SLEDAI score 0‑10 mild, 11‑20 moderate, >20 severe"
+    "SLEDAI 0-10 indicates mild systemic lupus activity.",
+    "SLEDAI 11-20 indicates moderate to severe activity.",
+    "DAS28 measures rheumatoid arthritis joint activity using tender and swollen joints.",
+    "Higher scores usually prompt escalation of corticosteroids or steroid-sparing agents.",
+    "Low scores support tapering therapy while watching for relapse.",
+    "Organ involvement, such as nephritis, overrides general activity scores."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Autoimmunity arises from genetic susceptibility, environmental triggers, infections, and hormonal factors. In low‑resource settings, infections such as HIV, TB, malaria, and schistosomiasis can precipitate or mimic autoimmune disease.",
+   "h": "Complications and prognosis",
+   "p": "Autoimmunity involves immune attack on self-tissues; severe disease can cause organ failure or life-threatening crisis. Early recognition and treatment improve survival, but relapses are common without strict adherence.",
    "b": [
-    "Genetic predisposition (HLA‑DRB1, CTLA‑4 variants)",
-    "Infections (HIV, TB, malaria, schistosomiasis)",
-    "Hormonal changes (pregnancy, menopause)",
-    "Environmental toxins (herbal remedies)",
-    "Molecular mimicry from vaccines or pathogens"
+    "Lupus nephritis may progress to end-stage renal disease requiring dialysis or transplant.",
+    "Cardiac involvement includes pericarditis, myocarditis, or accelerated atherosclerosis.",
+    "Neurological syndromes such as seizures or psychosis may indicate severe central nervous system disease.",
+    "Pregnancy complications include flares, preterm birth, and neonatal lupus with congenital heart block.",
+    "Malignancy risk is modestly increased, particularly lymphoma associated with chronic immune dysregulation."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation varies by organ. Common features include fatigue, fever, rash, arthralgia, and organ‑specific signs such as thyroid enlargement or renal dysfunction.",
+   "h": "Treatment principles",
+   "p": "First-line therapy targets symptom control and organ protection; second-line agents modulate the overactive immune response. Treatment duration depends on disease severity and organ involvement.",
    "b": [
-    "Renal pain, hematuria"
+    "Hydroxychloroquine is the cornerstone agent for most autoimmune connective tissue diseases.",
+    "Corticosteroids provide rapid symptom control but are tapered to the lowest effective dose to minimise toxicity.",
+    "Immunosuppressants such as azathioprine or mycophenolate are used for organ-threatening disease.",
+    "Biologics like belimumab target specific pathways in refractory systemic lupus erythematosus.",
+    "Non-steroidal anti-inflammatory drugs address musculoskeletal pain and inflammation as adjunctive therapy."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations confirm the diagnosis, assess severity, and guide treatment. They should be chosen based on availability and clinical urgency.",
+   "h": "Clinical-pathological correlations",
+   "p": "Autoantibodies reflect the underlying immune dysregulation and often correlate with disease activity and specific organ involvement. Clinical patterns guide which antibody panels to request.",
    "b": [
-    "Biopsy – when diagnosis remains uncertain"
-   ],
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Detect anemia, leukopenia, or thrombocytopenia; indicates marrow involvement or chronic disease."
-    },
-    {
-     "a": "ESR/CRP",
-     "b": "Non‑specific markers of inflammation; rising levels suggest active disease."
-    },
-    {
-     "a": "Urinalysis",
-     "b": "Proteinuria or haematuria points to lupus nephritis or other glomerulonephritis."
-    },
-    {
-     "a": "Thyroid ultrasound",
-     "b": "Shows hypoechoic, heterogeneous parenchyma in Hashimoto thyroiditis."
-    },
-    {
-     "a": "Kidney biopsy",
-     "b": "Confirms lupus nephritis class; guides immunosuppressive intensity."
-    }
+    "Anti-nuclear antibody (ANA) is sensitive but non-specific; a positive result warrants further disease-specific testing.",
+    "Anti-dsDNA antibodies correlate with lupus disease activity and renal involvement.",
+    "Anti-Smith antibody is highly specific for systemic lupus erythematosus and supports the diagnosis.",
+    "Rheumatoid factor and anti-CCP antibodies distinguish rheumatoid arthritis from other arthritides.",
+    "Anti-neutrophil cytoplasmic antibodies (ANCA) are associated with vasculitis syndromes such as granulomatosis with polyangiitis."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Autoimmune diseases can rapidly progress to organ failure, severe infections, or thrombotic events. Early recognition of red flags is vital.",
+   "h": "Exam approach",
+   "p": "Examiners expect you to recognise classic clinical patterns, interpret key investigations, and outline safe management. In low-resource settings, focus on accessible tests and recognising red flags requiring referral.",
    "b": [
-    "Infections due to immunosuppression"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treatment targets the underlying immune dysregulation while minimizing infection risk. First‑line agents are chosen for efficacy, safety, and availability.",
-   "b": [
-    "Monitoring – regular labs, imaging, and clinical review"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow‑up detects flares early and monitors drug toxicity. Prevention focuses on infection control and lifestyle measures.",
-   "b": [
-    "Patient education on recognising flare signs"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several infectious and metabolic conditions mimic autoimmune disease. Differentiation relies on specific tests and clinical context.",
-   "b": [
-    "Malignancies (lymphoma can present with lymphadenopathy and fever)"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal or abnormal due to technical issues or disease stage. Clinicians must interpret results in context.",
-   "b": [
-    "CRP may be normal in low‑grade inflammation"
+    "Take a structured history: symptom duration, organ involvement, drug triggers, family history of autoimmunity, and exposure to endemic infections.",
+    "Examine for malar rash, oral ulcers, synovitis, and signs of organomegaly or peripheral neuropathy.",
+    "Order ANA as a screening test; a positive result triggers organ-specific antibody panels.",
+    "Use clinical scoring systems (e.g., SLEDAI) to quantify disease activity and guide treatment intensity.",
+    "Be alert for disease mimics: infections, malignancy, and drug-induced autoimmunity must be excluded before labelling a case idiopathic.",
+    "In resource-limited settings, basic urinalysis and blood counts are essential to detect renal or haematological involvement early."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Acute renal failure",
-  "Pulmonary haemorrhage",
-  "Severe anaemia or thrombocytopenia",
-  "Rapidly progressive arthritis",
-  "Uncontrolled hypertension in lupus nephritis"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the most common autoimmune disease worldwide?",
-   "a": "Rheumatoid arthritis and systemic lupus erythematosus are among the most common, but prevalence varies by region."
+   "q": "What is the most common autoantibody in suspected autoimmunity?",
+   "a": "Antinuclear antibody (ANA) is the most common screening test."
   },
   {
-   "q": "Can infections trigger autoimmunity?",
-   "a": "Yes, infections such as HIV, TB, malaria, and schistosomiasis can initiate or exacerbate autoimmune responses."
+   "q": "How does molecular mimicry trigger autoimmunity?",
+   "a": "Immune response to a pathogen antigen cross-reacts with structurally similar self-antigens."
   },
   {
-   "q": "Why are biologics used cautiously in low‑resource settings?",
-   "a": "They increase infection risk and require monitoring that may be unavailable; therefore, their use is limited to severe, refractory cases."
+   "q": "Why is a careful drug history essential in autoimmunity?",
+   "a": "Certain medications can induce autoimmunity or exacerbate existing disease."
   }
  ],
  "exam": [
-  "Describe the diagnostic criteria for systemic lupus erythematosus and explain how you would differentiate it from infectious causes of fever and rash.",
-  "Explain the rationale for using hydroxychloroquine in systemic lupus erythematosus and discuss its safety profile in patients with hepatitis B.",
-  "Outline a management plan for a patient with newly diagnosed rheumatoid arthritis who is HIV positive and living in a rural setting."
+  "What clinical pattern suggests systemic autoimmunity — key features on examination and typical autoantibody profile?",
+  "How does a clinician distinguish autoimmune from infectious mimic in a febrile patient — relevant investigations and exclusion criteria?",
+  "Why is aspirin avoided in certain autoimmune conditions — mechanism and safer alternative?",
+  "What does a positive anti-dsDNA antibody indicate — disease specificity and clinical correlation?",
+  "How is disease activity quantified in systemic lupus erythematosus — scoring system and interpretation?",
+  "Which organ involvement in autoimmune disease carries highest mortality — clinical priorities?",
+  "What is the significance of a high-titer ANA with negative specific antibodies — diagnostic approach?",
+  "How does HIV-related immune dysregulation unmask autoimmunity — clinical context and management?",
+  "What cutaneous feature distinguishes subacute cutaneous lupus from other photosensitive rashes — examination finding?",
+  "Why is malaria endemic region exposure relevant in autoimmune workup — epidemiological link and differential?",
+  "How does a clinician interpret a positive rheumatoid factor in an elderly patient — specificity and false positives?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 25-year-old female presents with fatigue, malar rash, and arthralgia. Which autoantibody is most specific for diagnosis?",
+   "o": [
+    "Anti-nuclear antibody (ANA)",
+    "Rheumatoid factor (RF)",
+    "Anti-dsDNA antibody",
+    "Anti-Smith antibody",
+    "Anti-SSA/Ro antibody"
+   ],
+   "a": 2,
+   "e": "Anti-dsDNA is highly specific for SLE and correlates with disease activity. ANA screens for autoimmunity but is non-specific. RF is for rheumatoid arthritis. Anti-Smith is specific but less sensitive than anti-dsDNA. Anti-SSA/Ro is seen in SLE and Sjögren's."
+  },
+  {
+   "q": "A 30-year-old female with a diffuse goitre, ophthalmopathy, and a thyroid bruit. Which finding confirms Graves' disease?",
+   "o": [
+    "Elevated TSH",
+    "Low T4 with high TSH",
+    "Positive TSH-receptor antibodies",
+    "Radioactive iodine uptake scan showing hot nodule",
+    "Thyroid peroxidase antibodies"
+   ],
+   "a": 2,
+   "e": "Positive TSH-receptor antibodies confirm Graves' disease. Low T4 with high TSH indicates primary hypothyroidism. Radioactive iodine uptake scan showing hot nodule suggests toxic adenoma. TPO antibodies are associated with Hashimoto's thyroiditis."
+  },
+  {
+   "q": "A patient with suspected systemic lupus erythematosus has a positive ANA test. What is the next most specific investigation?",
+   "o": [
+    "Anti-dsDNA antibody",
+    "Anti-Smith antibody",
+    "Rheumatoid factor",
+    "Complement C3 and C4 levels",
+    "Anti-SSA/Ro antibody"
+   ],
+   "a": 0,
+   "e": "Anti-dsDNA antibody is the most specific serological marker for SLE and correlates with disease activity, especially lupus nephritis. Anti-Smith is specific but less sensitive. RF is for rheumatoid arthritis. Complement levels may be low in active disease but are non-specific."
+  },
+  {
+   "q": "A 28-year-old female presents with symmetric polyarthritis and morning stiffness. Which autoantibody is most commonly associated?",
+   "o": [
+    "Anti-dsDNA",
+    "Anti-Smith",
+    "Rheumatoid factor (RF)",
+    "Anti-SSA/Ro",
+    "Anti-Scl-70"
+   ],
+   "a": 2,
+   "e": "Rheumatoid factor (RF) is the most commonly associated autoantibody with symmetric polyarthritis and morning stiffness in rheumatoid arthritis. Anti-dsDNA and Anti-Smith are specific for SLE. Anti-Scl-70 is associated with systemic sclerosis."
+  },
+  {
+   "q": "A patient with suspected autoimmune disease has the following investigations: Hb 9.5 g/dL, WBC 3.2 x10^9/L, Platelets 85 x10^9/L. Which feature suggests active systemic lupus erythematosus?",
+   "o": [
+    "Leukocytosis",
+    "Thrombocytosis",
+    "Normocytic anaemia",
+    "Autoimmune haemolytic anaemia",
+    "Eosinophilia"
+   ],
+   "a": 3,
+   "e": "Autoimmune haemolytic anaemia (AIHA) is a recognized manifestation of active SLE, causing haemolytic anaemia. Leukocytosis and thrombocytosis are not typical. Normocytic anaemia can occur in many chronic diseases. Eosinophilia is not a feature of SLE."
+  },
+  {
+   "q": "A patient with long-standing rheumatoid arthritis presents with dry eyes and dry mouth. Which autoantibody would support a diagnosis of Sjögren's syndrome?",
+   "o": [
+    "Anti-dsDNA",
+    "Rheumatoid factor (RF)",
+    "Anti-SSA/Ro (Sjogren's-specified antigen)",
+    "Anti-Scl-70",
+    "Anti-Jo-1"
+   ],
+   "a": 2,
+   "e": "Anti-SSA/Ro antibody is strongly associated with Sjögren's syndrome and supports the diagnosis when clinical features of dry eyes and dry mouth are present. Anti-dsDNA is for SLE. Anti-Scl-70 is for systemic sclerosis. Anti-Jo-1 is associated with polymyositis."
+  },
+  {
+   "q": "A 28-year-old female presents with symmetric polyarthritis and malar rash. Which autoantibody is most specific for diagnosis?",
+   "o": [
+    "Anti-nuclear antibody (ANA)",
+    "Rheumatoid factor (RF)",
+    "Anti-dsDNA antibody",
+    "Anti-Smith antibody",
+    "Anti-SSA/Ro antibody"
+   ],
+   "a": 2,
+   "e": "Anti-dsDNA is highly specific for SLE and correlates with disease activity. Anti-Smith is specific but less sensitive. ANA is sensitive but non-specific. RF and Anti-SSA are seen in other conditions."
+  },
+  {
+   "q": "A 35-year-old male from a malaria-endemic region presents with joint pain and skin rash. Which condition should be excluded first?",
+   "o": [
+    "Systemic lupus erythematosus",
+    "Rheumatoid arthritis",
+    "Undifferentiated connective tissue disease",
+    "Reactive arthritis",
+    "Malaria-triggered autoimmunity"
+   ],
+   "a": 4,
+   "e": "In low-resource settings, malaria can unmask or trigger autoimmunity. SLE must be excluded first given the joint and skin involvement. Reactive arthritis typically follows infection but has distinct features."
+  },
+  {
+   "q": "A patient on long-term antimalarials develops visual disturbances. Which complication should be screened for?",
+   "o": [
+    "Chloroquine retinopathy",
+    "Hydroxychloroquine retinopathy",
+    "Corneal deposits",
+    "Cataracts",
+    "Optic neuritis"
+   ],
+   "a": 1,
+   "e": "Hydroxychloroquine can cause retinopathy with long-term use. Regular ophthalmological screening is recommended. Corneal deposits are usually benign and do not threaten vision."
+  },
+  {
+   "q": "A 40-year-old female with known SLE becomes pregnant. Which statement is correct?",
+   "o": [
+    "Pregnancy is contraindicated in all SLE patients",
+    "Risk is highest if anti-dsDNA is negative",
+    "Most pregnancies are successful with close monitoring",
+    "Delivery should always be by caesarean section",
+    "Breastfeeding is unsafe"
+   ],
+   "a": 2,
+   "e": "Many SLE patients have successful pregnancies with multidisciplinary care. Flares are more common in the postpartum period. Delivery mode depends on obstetric indications, not SLE alone."
+  },
+  {
+   "q": "A patient presents with painful subcutaneous nodules on the shins and arthritis. Which condition fits this presentation?",
+   "o": [
+    "Lupus erythematosus",
+    "Rheumatoid arthritis",
+    "Erythema nodosum",
+    "Gout",
+    "Sweet syndrome"
+   ],
+   "a": 2,
+   "e": "Erythema nodosum presents as tender subcutaneous nodules, often on the shins, and can be associated with arthritis. Lupus nodules are typically painless. Gout has acute monoarthritis."
+  },
+  {
+   "q": "A 50-year-old male with chronic arthritis and positive rheumatoid factor. Which finding suggests secondary Sjögren's syndrome?",
+   "o": [
+    "Dry eyes and dry mouth with salivary gland swelling",
+    "Photosensitive rash and fever",
+    "Raynaud's phenomenon and sclerodactyly",
+    "Heliotrope rash and Gottron's papules",
+    "Muscle weakness and elevated CK"
+   ],
+   "a": 0,
+   "e": "Sjögren's syndrome classically features dry eyes and dry mouth (sicca symptoms), often with parotid gland enlargement. The other options describe dermatomyositis, systemic sclerosis, lupus, and inflammatory myopathy respectively."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the role of CD5+ B cells in neonatal autoimmunity and molecular mimicry.",
+   "marks": 5,
+   "answer": "Neonatal B cells predominantly express CD5, making them prone to autoimmunity. Molecular mimicry occurs when immune responses to pathogens cross-react with self-antigens, triggering autoimmune disease. This mechanism links endemic infections to autoimmunity unmasking in low-resource settings."
+  },
+  {
+   "q": "List three diagnostic investigations for a suspected autoimmune case and their purpose.",
+   "marks": 5,
+   "answer": "Autoantibody panels (ANA, RF, anti-dsDNA) detect specific antibodies against self-antigens. Imaging (ultrasound, MRI) visualizes organ involvement and structural changes. Histology with lymphoid infiltrates confirms tissue-level autoimmune pathology."
+  },
+  {
+   "q": "Explain how HIV and malaria can unmask autoimmunity in endemic regions.",
+   "marks": 5,
+   "answer": "HIV causes immune dysregulation that can precipitate or worsen autoimmune conditions. Malaria's repeated immune stimulation may break self-tolerance, triggering autoimmunity in susceptible individuals. Both conditions require careful history taking to identify risk factors."
+  },
+  {
+   "q": "Outline the diagnostic criteria and severity staging for Systemic Lupus Erythematosus.",
+   "marks": 5,
+   "answer": "SLE diagnosis relies on clinical patterns (rash, arthritis) plus autoantibody panels (ANA, anti-dsDNA). Severity is staged using the SLEDAI score: 0-10 indicates mild disease, while 11-20 represents moderate severity requiring active management."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management, and complications of autoimmunity.",
+   "marks": 20,
+   "answer": "**Definition and Diagnosis** (6 marks): Autoimmunity is a breakdown of self-tolerance leading to immune attack on body tissues. Clinicians diagnose it by clinical patterns (e.g., rash + arthritis), specific autoantibody panels (ANA, RF, anti-dsDNA), imaging, and histology showing lymphoid infiltrates. **Causes and Mechanisms** (6 marks): Autoimmunity arises from loss of self-tolerance, triggered by molecular mimicry where immune responses to pathogens cross-react with self-antigens. Endemic infections like malaria and HIV in low-resource settings can unmask autoimmunity through repeated immune stimulation or immune dysregulation. Genetic predisposition and environmental factors also contribute. **Clinical Features** (4 marks): Features vary by organ involvement but commonly include rash, arthritis, renal disease, and neurological symptoms. Systemic presentation may feature fatigue, fever, and multi-organ failure. Organ-specific diseases present with targeted signs like goitre in Graves' disease. **Investigations** (2 marks): Diagnosis requires autoantibody panels (ANA, RF, anti-dsDNA) and organ-specific tests. Imaging (ultrasound, MRI) assesses structural changes. Histology confirms lymphoid infiltrates. Severity scoring tools like SLEDAI quantify disease activity. **Management and Complications** (2 marks): Management balances immunosuppression with infection risk, using corticosteroids, antimalarials, and targeted biologics. Complications include organ damage, increased infection susceptibility, and treatment side effects. Regular monitoring is essential for optimal outcomes."
+  }
  ],
  "related": [
-  "Rheumatoid arthritis",
-  "Systemic lupus erythematosus",
-  "Hashimoto thyroiditis",
-  "Lupus nephritis",
-  "Autoimmune hepatitis",
-  "Autoimmune hemolytic anemia",
-  "Thyroid autoimmunity"
+  "Systemic Lupus Erythematosus",
+  "Rheumatoid Arthritis",
+  "Sjögren Syndrome",
+  "Scleroderma",
+  "Ankylosing Spondylitis",
+  "Autoimmune Hepatitis",
+  "Autoimmune Thyroid Disease",
+  "Vasculitis"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

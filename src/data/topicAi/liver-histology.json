@@ -1,447 +1,404 @@
 {
  "medical": true,
- "summary": "Liver histology is the microscopic study of liver tissue, crucial for diagnosing and understanding liver diseases. It reveals structural changes in hepatocytes, bile ducts, and blood vessels, guiding clinical management. This detailed examination helps identify the cause and severity of liver injury.",
+ "clinicalScope": "Study of liver tissue architecture and patterns of injury in low-resource settings",
+ "title": "Liver Histology",
+ "subject": "Pathology",
+ "summary": "Plain language: The liver's tiny structure shows how disease damages cells and ducts. Technical: Microscopic architecture of hepatocytes, bile ducts, sinusoids, and stroma, reflecting aetiology and guiding management.",
  "aka": [
-  "Hepatic histology",
-  "Liver biopsy interpretation"
+  "Microscopic liver anatomy",
+  "Liver tissue pathology"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not applicable for general histology"
+  },
+  {
+   "a": "Spread",
+   "b": "Not applicable for general histology"
+  },
+  {
+   "a": "Key test",
+   "b": "H&E staining pattern assessment"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Not applicable for general histology"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Liver histology involves examining liver tissue under a microscope, typically obtained via biopsy. This allows clinicians to identify specific patterns of injury, inflammation, and fibrosis that are characteristic of various liver diseases. Understanding these microscopic changes is fundamental for accurate diagnosis, prognosis, and treatment planning, moving beyond just abnormal lab values to the underlying pathology."
+   "h": "Definition and anatomical overview",
+   "p": "Liver histology examines the microscopic structure of hepatic parenchyma and stroma to diagnose disease and assess injury severity. It reveals patterns of cell death, inflammation, and fibrosis that correlate with clinical presentation.",
+   "b": [
+    "Hepatocytes are arranged in plates separated by sinusoids, the liver's microcirculatory units",
+    "Sinusoids are fenestrated endothelial channels where portal blood mixes with arterial blood",
+    "Kupffer cells line sinusoids as fixed macrophages of the reticuloendothelial system",
+    "Stellate cells reside in the space of Disse and store vitamin A, becoming fibrogenic after injury",
+    "Portal triads contain a branch of hepatic artery, portal vein, and bile duct within connective tissue",
+    "Bile canaliculi are intercellular channels that collect bile for ductal transport"
+   ]
   },
   {
-   "h": "Location and structure",
-   "p": "The liver's functional unit is often described as the hepatic lobule, a hexagonal structure with a central vein and portal triads at its corners. Alternatively, the hepatic acinus emphasizes blood flow and metabolic zonation. Key cellular components include:",
+   "h": "Embryological development",
+   "p": "The liver develops from the endodermal foregut and surrounding mesenchyme during the third week of gestation. This ontogeny determines the adult lobular architecture and regenerative capacity seen in histology.",
    "b": [
-    "**Hepatocytes:** The main parenchymal cells, arranged in plates, performing most metabolic functions.",
-    "**Sinusoids:** Capillaries lined by fenestrated endothelial cells, where blood from portal vein and hepatic artery mixes.",
-    "**Kupffer cells:** Specialized macrophages within sinusoids, part of the reticuloendothelial system.",
-    "**Stellate cells (Ito cells):** Located in the space of Disse, store vitamin A and become fibrogenic in injury.",
-    "**Portal triad:** Consists of a branch of the hepatic artery, portal vein, and bile duct, surrounded by connective tissue."
+    "Liver bud forms from ventral foregut endoderm at day 21-28 of embryogenesis",
+    "Bud grows into septum transversum mesenchyme, forming the hepatic diverticulum",
+    "Hepatocytes differentiate and organize into plates around portal triads by week 8",
+    "Bud undergoes rotation and ventral mesentery incorporation, establishing adult orientation",
+    "Bud divides into right and left lobes via transverse septum formation",
+    "Regenerative capacity arises from residual hepatocyte pools and oval cell populations"
+   ]
+  },
+  {
+   "h": "Gross anatomy and relations",
+   "p": "Gross anatomy describes the liver's external surface, lobes, and relationships with adjacent organs. Histology correlates these macroscopic features with microscopic architecture and functional units.",
+   "b": [
+    "Liver has four lobes (right, left, caudate, quadrate) defined by surface anatomy and fissures",
+    "Visceral surface relates to gallbladder fossa, diaphragm, and right kidney inferiorly",
+    "Anterior surface is smooth and covered by visceral peritoneum except at bare area",
+    "Posterior surface contacts the right adrenal gland, inferior vena cava, and duodenum",
+    "Microscopic lobules are hexagonal units centred on a central vein, surrounded by portal triads",
+    "Histology reveals portal triads at corners and central veins at the lobule centre"
    ]
   },
   {
    "h": "Blood supply",
-   "p": "The liver has a dual blood supply, essential for its function and vulnerability to injury. Blood flows from the portal triads through the sinusoids to the central vein.",
+   "p": "The liver receives dual blood supply from the hepatic artery and portal vein. Histology demonstrates how this mixing supports metabolic and synthetic functions, and how vascular changes indicate disease.",
    "b": [
-    "**Hepatic artery:** Supplies oxygenated blood (25-30% of total flow) to hepatocytes and bile ducts.",
-    "**Portal vein:** Carries nutrient-rich, deoxygenated blood (70-75% of total flow) from the GI tract, spleen, and pancreas.",
-    "**Sinusoids:** Where arterial and portal venous blood mix, allowing exchange with hepatocytes.",
-    "**Central vein:** Collects blood from sinusoids, draining into hepatic veins and then the inferior vena cava."
+    "Hepatic artery supplies oxygenated blood comprising 25-30% of total hepatic flow",
+    "Portal vein delivers nutrient-rich, deoxygenated blood comprising 70-75% of total hepatic flow",
+    "Blood mixes in sinusoids to provide hepatocytes with oxygen and nutrients simultaneously",
+    "Portal triads contain terminal branches of hepatic artery, portal vein, and bile duct",
+    "Sinusoidal endothelial fenestrations allow direct hepatocyte exposure to circulating blood",
+    "Vascular congestion or obliteration on histology reflects cardiac failure or portal hypertension"
    ]
   },
   {
-   "h": "Nerve supply",
-   "p": "The liver receives both sympathetic and parasympathetic innervation, primarily from the celiac plexus and vagus nerve, respectively. These nerves regulate blood flow, bile secretion, and metabolic activity, though their direct histological appearance is less prominent than the vascular structures.",
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "The liver receives dual blood supply and rich innervation, crucial for its metabolic and defensive roles. Lymphatic drainage follows venous patterns to nodal basins.",
    "b": [
-    "Sympathetic nerves cause vasoconstriction and inhibit bile flow.",
-    "Parasympathetic nerves promote vasodilation and stimulate bile secretion."
+    "Hepatic plexus supplies sympathetic and parasympathetic fibers to the liver surface.",
+    "Visceral afferents travel with the hepatic veins to the diaphragm.",
+    "Lymphatics drain via right and left hepatic nodes into celiac and porta hepatis nodes.",
+    "Gallbladder lymph drains to cystic and pericholedochal nodes.",
+    "Portal triad lymphatics connect to hepatic capsule and subcapsular sinuses.",
+    "Surgical ligation of nodes risks afferent limb leak and abscess formation."
    ]
   },
   {
-   "h": "Function",
-   "p": "The liver's diverse functions are directly supported by its unique histological architecture. Hepatocytes are metabolic powerhouses, while other cells contribute to immunity and structural integrity.",
+   "h": "Histology and microanatomy",
+   "p": "Liver architecture consists of functional units arranged around vascular channels, essential for secretion and filtration. Pathology alters these patterns predictably.",
    "b": [
-    "**Metabolism:** Processing carbohydrates, fats, and proteins (e.g., gluconeogenesis, cholesterol synthesis).",
-    "**Detoxification:** Metabolizing drugs, toxins, and waste products (e.g., ammonia to urea).",
-    "**Synthesis:** Producing plasma proteins (albumin, clotting factors), bile, and hormones.",
-    "**Storage:** Storing glycogen, vitamins (A, D, B12), and iron.",
-    "**Immunity:** Kupffer cells phagocytose pathogens and cellular debris."
+    "Hepatocytes form plates one cell thick around sinusoids, facing basal laminae.",
+    "Kupffer cells line sinusoids and phagocytose aged RBCs and microbes.",
+    "Stellate cells reside in space of Disse and store vitamin A droplets.",
+    "Bile canaliculi are tight junctions between hepatocytes for bile flow.",
+    "Portal triads contain terminal branches of artery, vein, and bile duct.",
+    "Ductular reactions indicate chronic injury and progenitor cell activation."
    ]
   },
   {
-   "h": "Clinical relevance and injuries",
-   "p": "Histological examination is critical for diagnosing liver diseases, identifying specific patterns of injury, and assessing severity. Different insults lead to distinct microscopic changes, guiding clinical decisions.",
+   "h": "Functions and biomechanics",
+   "p": "The liver integrates biochemical transformation, filtration, and secretion through its microcirculatory design. Functional reserve permits adaptation to injury or resection.",
    "b": [
-    "**Zonal necrosis:** Damage concentrated in specific areas of the lobule (e.g., centrilobular in ischemia, midzonal in yellow fever).",
-    "**Inflammation:** Presence and type of inflammatory cells (lymphocytes, neutrophils, eosinophils) indicate different etiologies.",
-    "**Steatosis:** Accumulation of fat within hepatocytes, seen in alcoholic and non-alcoholic fatty liver disease.",
-    "**Fibrosis/Cirrhosis:** Excessive collagen deposition, leading to scarring and architectural distortion, a common end-stage of chronic liver injury.",
-    "**Councilman bodies:** Eosinophilic, shrunken, apoptotic hepatocytes, characteristic of viral hepatitis and drug-induced liver injury.",
-    "**Midzonal necrosis:** Necrosis primarily affecting hepatocytes in the middle zone of the hepatic acinus, notably seen in yellow fever and some toxic injuries, indicating specific patterns of damage.",
-    "**Cholestasis:** Impaired bile flow, histologically seen as bile plugs in canaliculi and bile duct proliferation."
+    "Bile production flows from canaliculi into ducts, aiding fat digestion.",
+    "Phagocytosis by Kupffer cells clears circulating pathogens and debris.",
+    "Glycogen storage and gluconeogenesis regulate blood glucose levels.",
+    "Synthesis of clotting factors depends on vitamin K and hepatic synthetic function.",
+    "Albumin production maintains oncotic pressure and drug binding capacity.",
+    "Regenerative capacity allows up to 70% resection with functional recovery."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "When interpreting liver histology, focus on identifying the primary cell type affected, the pattern of injury, and the presence of fibrosis. These elements collectively point towards a diagnosis and help predict prognosis.",
+   "h": "Applied anatomy and clinical correlations",
+   "p": "Understanding liver topography and histology guides interpretation of imaging, labs, and procedural risks. Low-resource settings face distinct etiologies and diagnostic constraints.",
    "b": [
-    "Recognize the components of a portal triad: hepatic artery, portal vein, bile duct.",
-    "Differentiate between acute (inflammation, necrosis) and chronic (fibrosis, cirrhosis) injury patterns.",
-    "Identify Councilman bodies as a sign of hepatocyte apoptosis, often in viral hepatitis.",
-    "Understand that midzonal necrosis suggests specific toxic or infectious causes like yellow fever.",
-    "Correlate histological findings with clinical history and laboratory results for a complete picture."
+    "Right upper quadrant tenderness Murphy's sign suggests acute cholecystitis.",
+    "Palpable liver edge below costal margin indicates hepatomegaly or congestion.",
+    "Spider angiomas reflect estrogen metabolism and portosystemic shunting.",
+    "Jaundice arises from unconjugated or conjugated bilirubin accumulation.",
+    "Ascites results from portal hypertension and hypoalbuminemia.",
+    "Biopsy confirms etiology; safest route is percutaneous under ultrasound guidance."
+   ]
+  },
+  {
+   "h": "Common injuries and pathology",
+   "p": "Cholestasis describes impaired bile flow, causing pigment accumulation within hepatocytes and bile canaliculi. It may result from obstruction, drugs, or systemic illness. In low-resource settings, viral hepatitis and biliary obstruction are common causes.",
+   "b": [
+    "Hepatocyte ballooning and swelling with disrupted canaliculi",
+    "Pigmented bile plugs within hepatocytes and periportal areas",
+    "Inflammation ranging from mild to severe lobular activity",
+    "Fibrosis bridging portal tracts or central veins",
+    "Eosinophilic Councilman bodies representing apoptotic hepatocytes",
+    "Mallory-Denk bodies in steatohepatitic change"
+   ]
+  },
+  {
+   "h": "Imaging and examination",
+   "p": "Imaging and clinical examination localize the cause of cholestasis and assess liver architecture. Right upper quadrant examination and ultrasound are first steps in all settings.",
+   "b": [
+    "Ultrasound shows dilated intrahepatic or extrahepatic bile ducts",
+    "Hepatomegaly or shrunken liver on palpation",
+    "Jaundice darkens sclera and urine, pruritus from bile salts",
+    "Asterixis indicates hepatic encephalopathy",
+    "Palmar erythema and spider angiomata in chronic disease",
+    "Caput medusae suggests portal hypertension"
+   ]
+  },
+  {
+   "h": "Variations and congenital anomalies",
+   "p": "Congenital and anatomical variations may mimic or predispose to cholestasis. Awareness prevents misinterpretation of imaging and guides surgical planning.",
+   "b": [
+    "Biliary atresia presents with persistent neonatal jaundice",
+    "Caroli disease features saccular dilatation of intrahepatic ducts",
+    "Choledochal cysts appear as intra-abdominal cystic masses",
+    "Polysplenia syndrome associates with biliary anomalies",
+    "Abnormal pancreaticobiliary junction may cause reflux",
+    "Congenital hepatic fibrosis links to autosomal recessive disease"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "A structured approach differentiates intrahepatic from extrahepatic cholestasis and identifies severity. History, examination, and targeted investigations direct management.",
+   "b": [
+    "Urine bilirubin positive in conjugated hyperbilirubinaemia",
+    "Alkaline phosphatase rises with biliary obstruction",
+    "Gamma-glutamyl transferase corroborates cholestasis",
+    "Liver biopsy confirms histology and staging",
+    "MRCP visualises biliary tree without radiation",
+    "ERCP allows biopsy and stenting if needed"
+   ],
+   "t": [
+    {
+     "a": "Ultrasound",
+     "b": "Dilated ducts suggest obstruction; normal ducts suggest intrahepatic cause"
+    },
+    {
+     "a": "LFTs",
+     "b": "Raised ALP and GGT with conjugated bilirubin confirms cholestasis pattern"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is liver histology preferred over blood tests for some liver conditions?",
-   "a": "While blood tests indicate liver function and injury, histology provides direct visualization of tissue damage, inflammation, fibrosis, and specific disease patterns, which is crucial for definitive diagnosis and staging, especially in chronic diseases."
+   "q": "What is liver histology?",
+   "a": "Microscopic examination of liver tissue to assess hepatocytes, bile ducts, sinusoids, and connective tissue."
   },
   {
-   "q": "What is the significance of fibrosis in liver histology?",
-   "a": "Fibrosis is the accumulation of scar tissue, indicating chronic liver injury. Its severity (staging) is critical for prognosis, as advanced fibrosis (cirrhosis) can lead to liver failure and portal hypertension. Histology is the gold standard for staging fibrosis."
+   "q": "Why is liver histology important in low-resource settings?",
+   "a": "It helps identify the cause and severity of liver injury when advanced tests are unavailable."
   },
   {
-   "q": "Can liver histology be normal in a patient with liver disease?",
-   "a": "Rarely, early or patchy disease might be missed if the biopsy sample is not representative. However, significant liver disease usually presents with discernible histological changes. Clinical correlation is always vital."
+   "q": "What are portal triads?",
+   "a": "Groups containing a hepatic artery branch, portal vein branch, and bile duct surrounded by connective tissue."
   }
  ],
  "exam": [
-  "A patient presents with elevated liver enzymes and jaundice. Describe the key histological features you would look for to differentiate between acute viral hepatitis and drug-induced liver injury.",
-  "Explain how the presence and distribution of fibrosis on a liver biopsy can help stage chronic liver disease and predict patient outcomes.",
-  "Discuss the clinical significance of finding Councilman bodies and midzonal necrosis in a liver biopsy specimen."
+  "Describe normal liver histology — hepatocytes in plates, fenestrated sinusoids, Kupffer cells, stellate cells in space of Disse, portal triads with hepatic artery, portal vein, and bile duct",
+  "Explain blood supply — hepatic artery gives oxygenated blood, portal vein gives nutrient-rich blood, both mix in sinusoids",
+  "Describe cholestasis histology — bile pigment accumulates in hepatocytes and canaliculi, may show bile plugs",
+  "Describe Councilman bodies — eosinophilic shrunken hepatocytes indicating apoptotic cell death",
+  "Describe midzonal necrosis — hepatocyte death concentrated around central veins in the middle of liver lobules",
+  "Distinguish acute from chronic hepatitis — acute shows lobular inflammation and hepatocyte injury, chronic shows portal inflammation and fibrosis",
+  "Explain why stellate cells matter — they store vitamin A and become fibrogenic after liver injury",
+  "Describe sinusoidal lining — fenestrated endothelial cells allow exchange between blood and hepatocytes",
+  "Explain how histology guides management — identifies cause and severity of liver injury to direct treatment",
+  "Describe portal tract changes — inflammation or fibrosis around portal triads suggests chronic biliary or vascular disease",
+  "Distinguish necrosis from apoptosis — necrosis is cell swelling and rupture, apoptosis is shrinkage with Councilman body formation",
+  "Explain sampling limitation — a biopsy samples a small area and may miss patchy disease"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with chronic hepatitis B presents with jaundice and pruritus. Liver biopsy shows bile plugs in hepatocytes and dilated bile canaliculi. What is the most likely histological diagnosis?",
+   "o": [
+    "Acute viral hepatitis",
+    "Alcoholic steatohepatitis",
+    "Primary biliary cholangitis",
+    "Drug-induced liver injury",
+    "Hemochromatosis"
+   ],
+   "a": 2,
+   "e": "Bile plugs and dilated canaliculi are hallmark features of cholestasis. Acute hepatitis shows ballooning degeneration and Councilman bodies. Alcoholic hepatitis shows steatosis and Mallory bodies. Hemochromatosis shows iron deposition."
+  },
+  {
+   "q": "A 45-year-old woman from a rural area presents with right upper quadrant pain and dark urine. She reports consuming home-brewed fermented milk. Biopsy shows ballooning degeneration of hepatocytes with Mallory-Denk bodies. What is the most likely diagnosis?",
+   "o": [
+    "Hemochromatosis",
+    "Non-alcoholic steatohepatitis",
+    "Alcoholic steatohepatitis",
+    "Primary sclerosing cholangitis",
+    "Wilson disease"
+   ],
+   "a": 2,
+   "e": "Mallory-Denk bodies are characteristic of alcoholic steatohepatitis. NASH typically has steatosis with ballooning but less prominent Mallory bodies. The history of fermented milk suggests alcohol exposure."
+  },
+  {
+   "q": "A 50-year-old man with known HIV presents with new-onset jaundice. Liver biopsy shows eosinophilic hyaline inclusion bodies (Councilman bodies) in hepatocytes. What does this finding indicate?",
+   "o": [
+    "Acute hepatocellular necrosis",
+    "Chronic viral hepatitis",
+    "Immune-mediated cholestasis",
+    "Viral inclusion body hepatitis",
+    "Drug toxicity"
+   ],
+   "a": 0,
+   "e": "Councilman bodies are eosinophilic degeneration of hepatocytes, classically seen in acute viral hepatitis showing viral cytopathic effect. They are not specific for drug toxicity or chronic disease."
+  },
+  {
+   "q": "A 60-year-old man with chronic alcoholism presents with ascites and confusion. Liver biopsy shows steatosis, ballooning degeneration, and perivenular fibrosis. What is the most likely diagnosis?",
+   "o": [
+    "Hemochromatosis",
+    "Non-alcoholic fatty liver disease",
+    "Alcoholic steatohepatitis",
+    "Acute viral hepatitis",
+    "Wilson disease"
+   ],
+   "a": 2,
+   "e": "Alcoholic steatohepatitis characteristically shows steatosis, ballooning degeneration, and perivenular (zone 3) fibrosis. NASH has similar features but typically with less alcohol history and different fibrosis distribution."
+  },
+  {
+   "q": "A liver biopsy from a patient with chronic schistosomiasis shows portal fibrosis with concentric 'onion-skin' pattern and granulomas containing eggs. What is the most likely diagnosis?",
+   "o": [
+    "Laennec cirrhosis",
+    "Schistosomal fibrosis",
+    "Primary biliary cholangitis",
+    "Alcoholic cirrhosis",
+    "Hemochromatosis-related fibrosis"
+   ],
+   "a": 1,
+   "e": "Schistosomal fibrosis shows portal fibrosis with concentric 'onion-skin' pattern secondary to egg deposition and granulomatous inflammation. Laennec cirrhosis is post-necrotic with septa bridging zones 1 and 3."
+  },
+  {
+   "q": "A 35-year-old HIV-positive patient from rural Tanzania presents with jaundice and pruritus. Liver biopsy shows bile plugs and Councilman bodies. Which feature best distinguishes viral hepatitis from other causes of chronic liver disease in this setting?",
+   "o": [
+    "Eosinophilic Councilman bodies",
+    "Mallory-Denk bodies",
+    "Hepatocytic ballooning",
+    "Periportal fibrosis",
+    "Steatosis with Mallory bodies"
+   ],
+   "a": 0,
+   "e": "Councilman bodies are eosinophilic degeneration of hepatocytes seen in acute viral hepatitis. Mallory-Denk bodies indicate alcoholic or NASH-related injury. Ballooning is typical of steatohepatitis. Periportal fibrosis suggests chronic cholestasis or biliary disease. Steatosis is common in metabolic disease."
+  },
+  {
+   "q": "A 45-year-old woman from rural Uganda presents with jaundice and ascites. Liver biopsy shows ground-glass hepatocytes with intranuclear inclusions. Which viral etiology is most likely?",
+   "o": [
+    "Hepatitis A virus",
+    "Hepatitis B virus",
+    "Hepatitis C virus",
+    "Hepatitis D virus",
+    "Hepatitis E virus"
+   ],
+   "a": 1,
+   "e": "Hepatitis B virus infection produces ground-glass hepatocytes due to HBsAg accumulation. Hepatitis A and E cause acute self-limited disease without ground-glass change. Hepatitis C typically shows steatosis or fibrosis. Hepatitis D requires HBV co-infection but does not produce ground-glass hepatocytes independently."
+  },
+  {
+   "q": "A 50-year-old man from rural Kenya presents with progressive jaundice and pruritus. Liver biopsy shows bile duct proliferation and portal inflammation. Which condition is the most likely diagnosis?",
+   "o": [
+    "Alcoholic hepatitis",
+    "Primary biliary cholangitis",
+    "Primary sclerosing cholangitis",
+    "Drug-induced liver injury",
+    "Hemochromatosis"
+   ],
+   "a": 2,
+   "e": "Primary sclerosing cholangitis features bile duct proliferation and portal inflammation. Alcoholic hepatitis shows steatosis and neutrophilic infiltration. Primary biliary cholangitis typically affects middle-aged women and has antimitochondrial antibodies. Drug-induced injury has a clear temporal relationship. Hemochromatosis shows iron deposition."
+  },
+  {
+   "q": "A 28-year-old pregnant woman from rural Tanzania presents with jaundice in the third trimester. Liver biopsy shows microvesicular steatosis and ballooning degeneration. Which complication is most specifically associated with this presentation?",
+   "o": [
+    "Acute liver failure",
+    "Chronic cirrhosis",
+    "Hepatocellular carcinoma",
+    "Portal hypertension",
+    "Biliary obstruction"
+   ],
+   "a": 0,
+   "e": "Microvesicular steatosis with ballooning in pregnancy is characteristic of acute fatty liver of pregnancy, which can progress to acute liver failure. This is a medical emergency requiring delivery. Chronic cirrhosis develops over years. Hepatocellular carcinoma is a late complication of chronic disease. Portal hypertension is a consequence of established cirrhosis."
+  },
+  {
+   "q": "A 60-year-old man from rural Uganda with known hepatitis B infection presents with worsening jaundice. Liver biopsy shows midzonal necrosis and Councilman bodies. Which statement regarding management is correct?",
+   "o": [
+    "Immediate antiviral therapy is mandatory",
+    "Corticosteroids are first-line treatment",
+    "Supportive care is mainstay; antivirals reserved for chronic infection",
+    "Liver transplantation is indicated immediately",
+    "Observation without intervention is contraindicated"
+   ],
+   "a": 2,
+   "e": "Midzonal necrosis with Councilman bodies represents acute hepatitis, often self-limiting. Supportive care is mainstay. Antiviral therapy is indicated for chronic hepatitis B infection, not acute episodes unless fulminant. Corticosteroids are not recommended. Transplantation is reserved for acute liver failure or chronic end-stage disease."
+  },
+  {
+   "q": "A 40-year-old woman from rural Tanzania presents with jaundice and right upper quadrant pain. Liver biopsy shows neutrophilic infiltration and steatosis. Which is the most likely etiology in this clinical context?",
+   "o": [
+    "Alcoholic hepatitis",
+    "Viral hepatitis B",
+    "Viral hepatitis C",
+    "Autoimmune hepatitis",
+    "Hemochromatosis"
+   ],
+   "a": 0,
+   "e": "Alcoholic hepatitis characteristically shows neutrophilic infiltration and steatosis, often with Mallory-Denk bodies. Viral hepatitis typically shows lymphocytic infiltration. Autoimmune hepatitis has interface hepatitis and plasma cells. Hemochromatosis shows iron deposition. The neutrophilic predominance is key for alcoholic etiology."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the histological features of acute viral hepatitis.",
+   "marks": 5,
+   "answer": "Hepatocyte ballooning degeneration with Councilman bodies (eosinophilic single-cell necrosis). Midzonal necrosis predominates. Portal inflammation with lymphocytes and plasma cells. Fibrin thrombi in central veins (Duckett syndrome). Kupffer cell hyperplasia. Bile duct proliferation may be seen."
+  },
+  {
+   "q": "What are the key histological features of alcoholic liver disease?",
+   "marks": 5,
+   "answer": "Steatosis (macrovesicular fat accumulation). Mallory-Denk bodies (eosinophilic cytoplasmic inclusions). Perivenular fibrosis (chicken-wire pattern). Lymphocytic infiltration at portal tracts. Alcoholic hepatitis shows neutrophilic infiltration and ballooning degeneration."
+  },
+  {
+   "q": "List the histological features of biliary atresia in infants.",
+   "marks": 5,
+   "answer": "Portal fibrosis with obliteration of bile ducts. Inflammatory cell infiltrate. Bile plugs in portal tracts. Fibrosis extending into portal areas. Regeneratory nodules may be present in chronic stages."
+  },
+  {
+   "q": "Describe the histology of hepatic amyloidosis.",
+   "marks": 5,
+   "answer": "Deposition of amorphous eosinophilic material in portal tracts and sinusoids. Periodic acid-Schiff (PAS) positive, diastase-resistant. Hepatocyte atrophy and distortion. Perivascular and periportal distribution. Congo red shows apple-green birefringence."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, histological features, investigations, management and complications of chronic viral hepatitis B.",
+   "marks": 20,
+   "answer": "**Etiology and Transmission (4 marks):** Chronic hepatitis B virus (HBV) infection caused by hepadnavirus. Transmitted perinatally, via blood, sexual contact, or needle-stick injuries. High risk of chronicity in infants (<5% clearance) versus adults (95% clearance). **Pathogenesis and Mechanism (4 marks):** Viral replication in hepatocytes causes cytopathic effect and immune-mediated hepatocyte destruction. HBeAg seroconversion often marks transition to lower replication phase. Integration of viral DNA promotes hepatocellular carcinoma. **Histological Features (4 marks):** Interface hepatitis (piecemeal necrosis) bridging necrosis. Lymphoplasmacytic infiltration. Ground-glass hepatocytes due to HBcAg accumulation. Fibrosis stage correlates with disease activity. **Investigations and Diagnosis (4 marks):** HBsAg, anti-HBc total and IgM, HBeAg, anti-HBe, HBV DNA viral load. Liver biopsy for staging (Ishak score). FibroScan/transient elastography for fibrosis assessment. **Management (2 marks):** Antiviral therapy: Tenofovir or Entecavir for HBeAg-positive/negative chronic infection. Interferon-alpha for selected patients. Treatment aims to suppress replication, seroconvert HBeAg, and prevent cirrhosis. **Complications (2 marks):** Cirrhosis development, hepatocellular carcinoma (HCC) surveillance every 6 months with ultrasound and AFP. Decompensated liver failure. Reactivation during immunosuppression."
+  },
+  {
+   "q": "Discuss the causes, mechanism, histological features, investigations, management and complications of cirrhosis.",
+   "marks": 20,
+   "answer": "**Etiology and Global Patterns (4 marks):** Diffuse hepatic fibrosis with nodular regeneration. Common causes worldwide: chronic viral hepatitis (B and C), alcoholic liver disease, and non-alcoholic fatty liver disease (NAFLD). In East Africa, hepatitis B and C, and schistosomiasis are major contributors. **Pathogenesis and Mechanism (4 marks):** Repeated hepatocyte injury triggers fibrogenic response. Stellate cells (Ito cells) activated by cytokines and oxidative stress. Excess collagen deposition disrupts sinusoidal architecture. Portal hypertension results from increased resistance to portal flow and splanchnic vasodilation. **Histological Features (4 marks):** Bridging fibrosis connecting portal areas or central veins. Nodular regeneration of hepatocytes. Architectural distortion. Portal inflammation may be present depending on etiology. Iron or copper deposition if metabolic disease. **Investigations and Diagnosis (4 marks):** Clinical assessment of portal hypertension (ascites, varices). Liver biopsy showing Laennec stage 4 cirrhosis. Non-invasive fibrosis scores (APRI, FIB-4). Imaging: ultrasound showing nodular liver, splenomegaly, portal vein thrombosis. Endoscopy for varices. **Management (2 marks):** Treat underlying etiology: antivirals for hepatitis, alcohol cessation, weight loss for NAFLD. Complication prophylaxis: beta-blockers for primary variceal prophylaxis, non-selective beta-blockers plus endoscopic band ligation. Diuretics for ascites. Vaccination against HAV/HBV. **Complications (2 marks):** Ascites, spontaneous bacterial peritonitis (SBP), hepatic encephalopathy, variceal hemorrhage, hepatorenal syndrome, and increased risk of HCC. Surveillance for HCC every 6 months with ultrasound and AFP is mandatory."
+  }
  ],
  "related": [
-  "Liver Anatomy",
-  "Liver Physiology",
-  "Viral Hepatitis",
+  "Hepatitis",
   "Cirrhosis",
-  "Non-alcoholic Fatty Liver Disease (NAFLD)",
-  "Drug-Induced Liver Injury",
-  "Portal Hypertension",
-  "Liver Biopsy"
+  "Cholestasis",
+  "Liver biopsy",
+  "Hepatocellular carcinoma",
+  "Portal hypertension",
+  "Fatty liver disease",
+  "Wilson disease"
  ],
  "kind": "anatomy",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect a focused history and perform a systematic abdominal examination to identify liver pathology and its complications.",
-    "b": [
-     "History: onset, duration, alcohol use, medication/ herbal intake, viral exposure, jaundice, pruritus, weight change, abdominal pain, ascites, encephalopathy, prior liver disease",
-     "Inspection: hepatomegaly, splenomegaly, jaundice, spider naevi, palmar erythema",
-     "Palpation: liver edge, tenderness, splenic tip",
-     "Percussion: dullness over liver, shifting dullness for ascites",
-     "Auscultation: absent bowel sounds in massive ascites, splenic bruit in portal hypertension"
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use laboratory and imaging studies to confirm liver injury, quantify severity, and guide management. When resources are limited, prioritize the most informative tests."
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Apply established criteria to classify liver disease, stage fibrosis, and gauge severity to inform prognosis and treatment.",
-    "b": [
-     "Cirrhosis: histology shows bridging fibrosis, regenerative nodules; clinical signs include ascites, encephalopathy, variceal bleeding.",
-     "Fibrosis staging (METAVIR): F0 no fibrosis; F1 periportal; F2 perisinusoidal; F3 bridging; F4 cirrhosis.",
-     "Severity scores: Child‑Pugh (Bilirubin, albumin, INR, ascites, encephalopathy) and MELD (bilirubin, INR, creatinine) predict mortality."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Differentiate liver disorders that mimic each other clinically and histologically.",
-    "t": [
-     {
-      "a": "Non‑alcoholic fatty liver disease (NAFLD)",
-      "b": "Fatty change in hepatocytes; differentiate from alcoholic steatohepatitis by history of alcohol use and presence of Mallory bodies."
-     },
-     {
-      "a": "Autoimmune hepatitis",
-      "b": "Interface hepatitis with plasma cells; positive ANA, SMA, or LKM antibodies help distinguish from viral hepatitis."
-     },
-     {
-      "a": "Drug‑induced liver injury",
-      "b": "Often shows eosinophilic infiltrate and cholestasis; review medication history to rule out."
-     },
-     {
-      "a": "Hemochromatosis",
-      "b": "Iron deposition in hepatocytes; elevated ferritin and transferrin saturation differentiate from other causes of hepatomegaly."
-     },
-     {
-      "a": "Wilson disease",
-      "b": "Kayser‑Fleischer rings, low ceruloplasmin, and hepatic copper accumulation distinguish from other chronic liver diseases."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach to a patient with abnormal liver histology ensures that reversible causes are treated, complications are prevented, and referral is timely.",
-    "b": [
-     "1. Stabilise: assess airway, breathing, circulation; correct hypoglycaemia and coagulopathy with IV dextrose and vitamin K if INR >1.5.",
-     "2. Identify and remove precipitating insults: stop hepatotoxic drugs, counsel alcohol abstinence, treat viral hepatitis with appropriate antivirals.",
-     "3. Initiate disease‑specific therapy: start nucleos(t)ide analogues for HBV, direct‑acting antivirals for HCV, steroids for autoimmune hepatitis, chelation for Wilson disease.",
-     "4. Supportive care: give albumin for large‑volume ascites, diuretics (spironolactone + furosemide) for fluid overload, lactulose for hepatic encephalopathy.",
-     "5. Monitor: daily mental status, weekly liver panel, INR, bilirubin, and abdominal girth; ultrasound for portal vein flow if portal hypertension suspected.",
-     "6. Escalate: refer for transplant evaluation if MELD ≥15, refractory encephalopathy, variceal bleed, or progressive jaundice despite therapy.",
-     "7. Long‑term: vaccinate against HAV/HBV, advise low‑salt diet, ensure regular surveillance ultrasound for hepatocellular carcinoma every 6 months."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects of the main drug classes used in liver disease and practical steps to mitigate them.",
-    "b": [
-     "Nucleos(t)ide analogues (e.g., tenofovir, entecavir): can cause renal tubular dysfunction; monitor serum creatinine and phosphate, switch to tenofovir alafenamide if nephrotoxicity appears.",
-     "Direct‑acting antivirals for HCV: rare severe rash and drug‑drug interactions with CYP3A4 inducers; review concomitant meds and hold interacting agents.",
-     "Azathioprine: myelosuppression; check TPMT activity before start, monitor full blood count weekly for first month.",
-     "Penicillamine (Wilson disease): can cause bone marrow suppression and nephritis; obtain baseline CBC and urinalysis, repeat monthly.",
-     "Beta‑blockers for portal hypertension: may precipitate hypotension in cirrhotics with refractory ascites; start low dose, monitor blood pressure and heart rate."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise the major complications of chronic liver disease and the thresholds that trigger higher‑level care.",
-    "b": [
-     "Ascites with refractory fluid (>5 L/week despite maximal diuretics) – refer for large‑volume paracentesis and consider TIPS.",
-     "Variceal bleed with haemodynamic instability or ongoing transfusion requirement – call gastro‑enterology for urgent endoscopy and consider balloon tamponade.",
-     "Hepatic encephalopathy grade III–IV – start IV lactulose, consider rifaximin, and admit to high‑dependency unit.",
-     "Spontaneous bacterial peritonitis (ascitic neutrophils ≥250 cells/µL) – give cefotaxime or ceftriaxone and albumin 1.5 g/kg day 1 then 1 g/kg day 3.",
-     "Acute kidney injury with serum creatinine rise ≥0.3 mg/dL in 48 h – stop nephrotoxic drugs, give albumin, consider hepatorenal syndrome protocol.",
-     "MELD score ≥15 or rapid bilirubin rise >5 mg/dL in 2 weeks – refer for transplant assessment."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions that modify presentation, laboratory interpretation, or therapeutic choices in liver disease.",
-    "b": [
-     "HIV co‑infection: faster fibrosis progression; CD4 <200 cells/µL raises risk of opportunistic liver infections; avoid protease inhibitors that inhibit CYP3A4 with certain antivirals.",
-     "Tuberculosis treatment (rifampicin) induces hepatic enzymes, reducing levels of direct‑acting antivirals; monitor viral load closely.",
-     "Malnutrition: low albumin may exaggerate ascites; supplement with high‑protein oral nutrition and consider enteral feeding.",
-     "Pregnancy: avoid teratogenic drugs (e.g., ribavirin); use interferon‑free regimens for HCV when necessary, monitor fetal growth.",
-     "Diabetes: steroids worsen hyperglycaemia; use insulin sliding scale and monitor for ketoacidosis.",
-     "Herbal remedies (e.g., kava, traditional concoctions): often hepatotoxic; obtain a thorough medication history and discontinue.",
-     "Alcohol use: synergistic injury with viral hepatitis; provide brief intervention, consider acamprosate, and refer for addiction services.",
-     "Renal failure: dose‑adjust renally cleared antivirals; avoid nephrotoxic NSAIDs and contrast agents."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for vulnerable populations when managing liver histology findings.",
-    "b": [
-     "Children: dosing based on weight; prioritize vaccination; avoid steroids unless autoimmune hepatitis is severe; monitor growth parameters.",
-     "Pregnant women: use interferon‑free HCV regimens only after first trimester; treat HBV with tenofovir; avoid teratogenic agents; monitor liver enzymes each trimester.",
-     "Elderly (>70 years): higher risk of drug toxicity; start beta‑blockers and diuretics at low dose; assess frailty before transplant referral.",
-     "People with HIV: coordinate antiretroviral regimen with hepatitis therapy; screen for drug‑drug interactions; vaccinate against HAV/HBV.",
-     "Low‑resource settings: use point‑of‑care ultrasound for ascites, rely on APRI/FIB‑4 scores when FibroScan unavailable, prioritize generic antivirals, and use oral lactulose for encephalopathy."
-    ]
-   }
-  ],
-  "facts": [
-   "Hepatic lobule diameter ≈ 1 cm; central vein at centre, portal triad at periphery",
-   "Portal tract contains hepatic artery (≈ 25% flow), portal vein (≈ 75% flow) and bile duct in 1:2:3 ratio",
-   "Sinusoidal endothelial fenestrations 100‑200 nm allow plasma‑protein exchange",
-   "Space of Disse width ≤ 0.5 µm; contains stellate cells storing > 80 % body vitamin A",
-   "Kupffer cells phagocytose > 10⁶ bacteria/day; increase in chronic hepatitis",
-   "Fibrosis staging (METAVIR): F0‑F4, with F2 indicating bridging fibrosis",
-   "Ballooning degeneration defined as hepatocyte swelling > 2 × normal size with rarefied cytoplasm",
-   "Councilman bodies are eosinophilic apoptotic hepatocytes, typical of acute viral hepatitis"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What does the term “centrilobular” refer to in liver histology?",
-    "a": "The area surrounding the central vein of a hepatic lobule, also called zone 3, receiving the least oxygenated blood.",
-    "hot": true
-   },
-   {
-    "q": "Define ballooning degeneration and its clinical significance.",
-    "a": "Swollen hepatocytes with rarefied cytoplasm; indicates severe hepatocellular injury seen in steatohepatitis and viral hepatitis.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate Mallory bodies from Councilman bodies on H&E?",
-    "a": "Mallory bodies are eosinophilic, tangled cytoplasmic aggregates of keratin filaments in alcoholic hepatitis; Councilman bodies are rounded eosinophilic apoptotic cells in acute viral hepatitis.",
-    "hot": true
-   },
-   {
-    "q": "What histological finding is described by eosinophilic cytokeratin inclusions within hepatocytes?",
-    "a": "Mallory‑Denk bodies, characteristic of alcoholic liver disease and non‑alcoholic steatohepatitis.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which zone of the hepatic lobule is most vulnerable to hypoxic injury and why?",
-    "a": "Zone 3 (centrilobular) because it receives blood after mixing of portal and arterial flow, thus lowest oxygen tension."
-   },
-   {
-    "q": "What is the significance of finding fibrosis in the portal tracts versus perisinusoidal areas?",
-    "a": "Portal fibrosis suggests chronic cholestatic disease; perisinusoidal (pericellular) fibrosis is typical of steatohepatitis and progresses to bridging fibrosis."
-   },
-   {
-    "q": "Explain why a liver biopsy is avoided in patients with INR > 1.5 or platelets < 50 × 10⁹/L.",
-    "a": "Coagulopathy raises risk of uncontrolled bleeding; alternative non‑invasive fibrosis tests are preferred."
-   },
-   {
-    "q": "How would you distinguish acute viral hepatitis from alcoholic hepatitis on biopsy?",
-    "a": "Acute viral hepatitis shows Councilman bodies, lobular necrosis, minimal steatosis; alcoholic hepatitis shows Mallory bodies, neutrophilic infiltrate, macrovesicular steatosis.",
-    "past": true
-   },
-   {
-    "q": "What bedside test helps assess chronic liver disease severity when imaging is unavailable?",
-    "a": "Palmar erythema, spider nevi, and asterixis; they indicate portal hypertension and hepatic encephalopathy but cannot stage fibrosis."
-   },
-   {
-    "q": "When is the serum‑ascites albumin gradient (SAAG) useful and what cut‑off defines portal hypertension?",
-    "a": "SAAG ≥ 1.1 g/dL indicates portal hypertension; used when ascitic fluid analysis is possible."
-   },
-   {
-    "q": "Why is it important to note the distribution of fibrosis (portal vs bridging) on biopsy?",
-    "a": "It determines stage and prognosis; bridging fibrosis (F3) predicts higher risk of cirrhosis and decompensation."
-   },
-   {
-    "q": "What are the histological hallmarks of non‑alcoholic steatohepatitis (NASH)?",
-    "a": "Macrovesicular steatosis, ballooning degeneration, lobular inflammation, and pericellular fibrosis (zone 3)."
-   },
-   {
-    "q": "How does HIV infection alter liver histology findings?",
-    "a": "Higher prevalence of mixed viral hepatitis, accelerated fibrosis, and atypical granulomas; biopsy may show co‑infection changes."
-   },
-   {
-    "q": "What is the role of iron staining (Prussian blue) in liver biopsy?",
-    "a": "Detects hemosiderin deposition; helps diagnose hemochromatosis when > 1 % hepatocytes are iron‑positive."
-   },
-   {
-    "q": "What does a “ground‑glass” hepatocyte indicate?",
-    "a": "Diffuse cytoplasmic eosinophilia due to hepatitis B surface antigen accumulation; seen in chronic HBV infection."
-   },
-   {
-    "q": "In a patient with suspected drug‑induced liver injury, what histological pattern is most common?",
-    "a": "Mixed portal and lobular inflammation with eosinophils and focal necrosis; may show cholestasis."
-   },
-   {
-    "q": "Why is it essential to sample at least 2 cm of liver tissue with ≥ 11 portal tracts?",
-    "a": "Ensures adequate representation for fibrosis staging and reduces sampling error."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old man with chronic alcohol use presents with jaundice. Biopsy shows eosinophilic cytoplasmic inclusions, neutrophils, and ballooning. Which finding best explains these inclusions?",
-    "o": [
-     "Fatty change",
-     "Councilman bodies",
-     "Ground‑glass hepatocytes",
-     "Mallory bodies"
-    ],
-    "a": 3,
-    "e": "Mallory bodies are characteristic of alcoholic hepatitis and appear as eosinophilic cytoplasmic inclusions.",
-    "past": true
-   },
-   {
-    "q": "Which hepatic zone is most susceptible to acetaminophen toxicity?",
-    "o": [
-     "Zone 1 (periportal)",
-     "Zone 2 (mid‑zonal)",
-     "Zone 3 (centrilobular)",
-     "All zones equally"
-    ],
-    "a": 2,
-    "e": "Acetaminophen is metabolized to a toxic metabolite that accumulates in zone 3 where CYP enzymes are highest."
-   },
-   {
-    "q": "A patient with chronic hepatitis C has a biopsy showing pericellular fibrosis around central veins but no portal fibrosis. What stage does this correspond to in METAVIR?",
-    "o": [
-     "F1",
-     "F4",
-     "F3",
-     "F2"
-    ],
-    "a": 3,
-    "e": "Pericellular (zone 3) fibrosis without bridging is METAVIR F2 (moderate fibrosis)."
-   },
-   {
-    "q": "Which of the following is NOT a typical feature of acute viral hepatitis on biopsy?",
-    "o": [
-     "Councilman bodies",
-     "Mallory bodies",
-     "Massive lobular necrosis",
-     "Kupffer cell hyperplasia"
-    ],
-    "a": 1,
-    "e": "Mallory bodies are associated with alcoholic liver disease, not acute viral hepatitis.",
-    "past": true
-   },
-   {
-    "q": "In a low‑resource setting without elastography, which serum marker panel is most useful for estimating fibrosis?",
-    "o": [
-     "AST/ALT ratio, platelet count, INR",
-     "Serum bilirubin, albumin, PT",
-     "Alpha‑fetoprotein, CA‑19‑9, CEA",
-     "Serum iron, ferritin, transferrin saturation"
-    ],
-    "a": 0,
-    "e": "AST/ALT ratio, platelet count, and INR form the APRI score, useful for fibrosis estimation."
-   },
-   {
-    "q": "Which histological change indicates early cirrhosis?",
-    "o": [
-     "Mallory bodies",
-     "Macrovesicular steatosis",
-     "Bridging fibrosis",
-     "Portal inflammation"
-    ],
-    "a": 2,
-    "e": "Bridging fibrosis (fibrous septa linking portal tracts) marks the transition to early cirrhosis."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 52‑year‑old male, chronic alcoholic, presents with right upper quadrant pain, jaundice, AST = 210 U/L, ALT = 85 U/L, AST/ALT ≈ 2.5. Ultrasound shows coarse liver texture. Liver biopsy is performed.",
-    "qs": [
-     {
-      "q": "What key histological features would you expect?",
-      "a": "Mallory bodies, neutrophilic lobular infiltrate, macrovesicular steatosis, ballooning degeneration, and pericellular fibrosis."
-     },
-     {
-      "q": "How does the AST/ALT ratio help differentiate alcoholic from viral hepatitis?",
-      "a": "A ratio > 2 strongly suggests alcoholic hepatitis, whereas viral hepatitis usually has a ratio ≈ 1."
-     },
-     {
-      "q": "What is the next management step after confirming alcoholic hepatitis?",
-      "a": "Initiate abstinence counseling, assess severity (Maddrey’s Discriminant Function), and consider steroids if DF > 32, while monitoring for infection."
-     }
-    ]
-   },
-   {
-    "v": "A 30‑year‑old woman presents with fatigue, mild jaundice, and a history of recent hepatitis B exposure. Labs: HBsAg positive, ALT = 350 U/L, AST = 300 U/L. Biopsy shows ground‑glass hepatocytes and mild portal inflammation.",
-    "qs": [
-     {
-      "q": "What does the presence of ground‑glass hepatocytes indicate?",
-      "a": "Chronic hepatitis B infection with accumulation of hepatitis B surface antigen in the cytoplasm."
-     },
-     {
-      "q": "Which histological finding would suggest progression to cirrhosis?",
-      "a": "Bridging fibrosis connecting portal tracts and central veins."
-     },
-     {
-      "q": "If elastography is unavailable, which non‑invasive test can help assess fibrosis?",
-      "a": "Calculate APRI using AST and platelet count; an APRI > 1.0 suggests significant fibrosis."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing Mallory bodies with Councilman bodies; they have different etiologies and appearances.",
-   "Stating that fibrosis always starts in the portal tract; early pericellular (zone 3) fibrosis is common in NASH.",
-   "Using AST/ALT ratio alone to diagnose alcoholic hepatitis without clinical context.",
-   "Reporting fibrosis stage without mentioning the scoring system used (METAVIR, Ishak).",
-   "Assuming a normal platelet count rules out significant fibrosis; thrombocytopenia may be absent early.",
-   "Describing ballooning as fatty change; ballooning reflects cell injury, not simple steatosis."
-  ],
-  "exam": [
-   "What does the term “centrilobular” refer to in liver histology? — The area surrounding the central vein of a hepatic lobule, also called zone 3, receiving the least oxygenated blood.",
-   "Define ballooning degeneration and its clinical significance. — Swollen hepatocytes with rarefied cytoplasm; indicates severe hepatocellular injury seen in steatohepatitis and viral hepatitis.",
-   "How do you differentiate Mallory bodies from Councilman bodies on H&E? — Mallory bodies are eosinophilic, tangled cytoplasmic aggregates of keratin filaments in alcoholic hepatitis; Councilman bodies are rounded eosinophilic apoptotic cells in acute viral hepatitis.",
-   "What histological finding is described by eosinophilic cytokeratin inclusions within hepatocytes? — Mallory‑Denk bodies, characteristic of alcoholic liver disease and non‑alcoholic steatohepatitis.",
-   "Which zone of the hepatic lobule is most vulnerable to hypoxic injury and why? — Zone 3 (centrilobular) because it receives blood after mixing of portal and arterial flow, thus lowest oxygen tension.",
-   "What is the significance of finding fibrosis in the portal tracts versus perisinusoidal areas? — Portal fibrosis suggests chronic cholestatic disease; perisinusoidal (pericellular) fibrosis is typical of steatohepatitis and progresses to bridging fibrosis.",
-   "Explain why a liver biopsy is avoided in patients with INR > 1.5 or platelets < 50 × 10⁹/L. — Coagulopathy raises risk of uncontrolled bleeding; alternative non‑invasive fibrosis tests are preferred.",
-   "How would you distinguish acute viral hepatitis from alcoholic hepatitis on biopsy? — Acute viral hepatitis shows Councilman bodies, lobular necrosis, minimal steatosis; alcoholic hepatitis shows Mallory bodies, neutrophilic infiltrate, macrovesicular steatosis.",
-   "What bedside test helps assess chronic liver disease severity when imaging is unavailable? — Palmar erythema, spider nevi, and asterixis; they indicate portal hypertension and hepatic encephalopathy but cannot stage fibrosis.",
-   "When is the serum‑ascites albumin gradient (SAAG) useful and what cut‑off defines portal hypertension? — SAAG ≥ 1.1 g/dL indicates portal hypertension; used when ascitic fluid analysis is possible.",
-   "Why is it important to note the distribution of fibrosis (portal vs bridging) on biopsy? — It determines stage and prognosis; bridging fibrosis (F3) predicts higher risk of cirrhosis and decompensation.",
-   "What are the histological hallmarks of non‑alcoholic steatohepatitis (NASH)? — Macrovesicular steatosis, ballooning degeneration, lobular inflammation, and pericellular fibrosis (zone 3).",
-   "How does HIV infection alter liver histology findings? — Higher prevalence of mixed viral hepatitis, accelerated fibrosis, and atypical granulomas; biopsy may show co‑infection changes.",
-   "What is the role of iron staining (Prussian blue) in liver biopsy? — Detects hemosiderin deposition; helps diagnose hemochromatosis when > 1 % hepatocytes are iron‑positive."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-07",
-  "checked": "2026-11-07"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

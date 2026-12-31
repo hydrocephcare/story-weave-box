@@ -1,91 +1,405 @@
 {
  "medical": true,
- "title": "Aflatoxin Toxicity and Liver Disease",
+ "clinicalScope": "Aflatoxin poisoning from contaminated food in low-resource settings, causing acute liver failure and hepatocellular carcinoma",
+ "title": "Aflatoxicology Essentials",
  "subject": "Microbiology & immunology",
- "summary": "Aflatoxins are toxic metabolites produced by certain Aspergillus fungi, commonly found in improperly stored crops in warm, humid climates. Exposure, particularly to Aflatoxin B1, is a significant risk factor for hepatocellular carcinoma, especially in individuals with chronic hepatitis B infection. Clinical presentation often involves liver damage.",
- "aka": [],
+ "summary": "Aflatoxins are poisonous compounds made by Aspergillus fungi that grow on stored crops. They cause acute liver damage and are a major risk factor for liver cancer, especially in people with hepatitis B.",
+ "aka": [
+  "Aflatoxicosis",
+  "Aflatoxin contamination"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Aspergillus flavus and Aspergillus parasiticus"
+  },
+  {
+   "a": "Spread",
+   "b": "Ingestion of contaminated food staples"
+  },
+  {
+   "a": "Key test",
+   "b": "AFB1-albumin adduct levels"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Supportive care, charcoal, N-acetylcysteine"
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Aflatoxins are mycotoxins produced by specific strains of fungi, primarily *Aspergillus flavus* and *Aspergillus parasiticus*. These toxins contaminate staple foods like maize, peanuts, and other oilseeds, especially in regions with high humidity and inadequate storage facilities. Chronic exposure to aflatoxins, particularly Aflatoxin B1, is a major public health concern due to its potent hepatocarcinogenic properties, significantly increasing the risk of hepatocellular carcinoma (HCC)."
-  },
-  {
-   "h": "Features of the organism",
-   "p": "The primary producers of aflatoxins are filamentous fungi belonging to the genus *Aspergillus*. These fungi thrive in warm, humid conditions and can contaminate crops both in the field and during storage. Different types of aflatoxins exist, with B1, B2, G1, and G2 being the most common. Aflatoxin B1 is the most potent and frequently implicated in human disease.",
+   "h": "Classification and overview",
+   "p": "Aflatoxins are secondary metabolites of Aspergillus fungi, primarily B1, B2, G1, G2, and M1, with B1 being the most toxic and hepatocarcinogenic. In low-resource settings, chronic exposure through staple foods like maize and groundnuts drives liver disease burden.",
    "b": [
-    "Produced by: *Aspergillus flavus* (most common), *A. parasiticus*, *A. pseudotamarii*, *A. nomius*.",
-    "Affected crops: Corn, peanuts, tobacco, oilseeds, dried fruits, cotton seeds, rice, pepper.",
-    "Aflatoxin B1 and B2 exhibit blue fluorescence under UV light.",
-    "Aflatoxin G1 and G2 exhibit green fluorescence under UV light.",
-    "Aflatoxin M1 is a hydroxylated metabolite of AFB1, found in milk, urine, and tissues of animals fed contaminated feed; it is approximately 10 times less toxic than AFB1."
+    "Classified by fungal species: Aspergillus flavus, A. parasiticus, A. pseudotamarii, A. nomius",
+    "B1 is the most potent hepatocarcinogen, causing p53 codon 249 mutations",
+    "B2 and G1/G2 have lower toxicity but contribute to overall exposure",
+    "M1 is the hydroxylated metabolite found in milk of exposed animals",
+    "Regulated as unavoidable contaminants in foodstuffs by international standards",
+    "Acute poisoning presents with fulminant hepatic failure; chronic exposure causes cirrhosis and HCC"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Aflatoxin exposure occurs primarily through the ingestion of contaminated food. The fungi produce aflatoxins as secondary metabolites when environmental conditions are favorable, such as high moisture content and temperature in stored crops. There is no direct person-to-person transmission of aflatoxins or the fungi that produce them. The 'life cycle' in terms of human exposure is linked to agricultural practices and food storage."
-  },
-  {
-   "h": "Disease it causes",
-   "p": "The most significant long-term health effect of chronic aflatoxin exposure is hepatocellular carcinoma (HCC). Acute high-dose exposure can lead to acute hepatic necrosis, but this is less common. The risk of HCC is dramatically amplified in individuals co-infected with chronic hepatitis B virus (HBV).",
+   "h": "Morphology and structure",
+   "p": "Aflatoxins are chemically stable difuranocoumarin derivatives that resist degradation during cooking and processing. Their molecular structure features a cyclopentane ring (B1/B2) or xanthone ring (G1/G2) enabling DNA adduct formation.",
    "b": [
-    "Hepatocellular Carcinoma (HCC): Aflatoxin B1 causes a characteristic codon 249 p53 mutation, leading to loss of tumor suppressor function.",
-    "Chronic Hepatitis: Aflatoxin exposure can contribute to chronic liver inflammation and fibrosis.",
-    "Acute Aflatoxicosis: Rare, but high-dose exposure can cause acute liver failure, jaundice, abdominal pain, vomiting, and even death.",
-    "Immunosuppression: Aflatoxins can impair immune function, increasing susceptibility to infections."
+    "B1 structure: cyclopentane E-ring enabling potent DNA binding",
+    "B2 structure: similar to B1 but with lower carcinogenic potential",
+    "G1 structure: xanthone ring system, less absorbed than B1",
+    "G2 structure: analogous to G1 with reduced toxicity",
+    "M1 is a hydroxylated metabolite, less toxic but a biomarker of exposure",
+    "Structural stability allows persistence in stored grains and nuts"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis of aflatoxin exposure is challenging in low-resource settings as direct measurement of aflatoxins or their metabolites often requires specialized laboratory equipment. Clinical suspicion is key, especially in patients presenting with liver disease in endemic areas. Diagnosis of HCC relies on imaging and biopsy.",
-   "t": [
-    {
-     "a": "Urine Aflatoxin M1 (AFM1) or Aflatoxin-Albumin Adducts",
-     "b": "Answers: Is there recent or chronic aflatoxin exposure? Means: Elevated levels indicate recent or ongoing exposure. This test is often unavailable in low-resource settings."
-    },
-    {
-     "a": "Liver Function Tests (LFTs)",
-     "b": "Answers: Is there liver damage? Means: Elevated ALT, AST, bilirubin, and reduced albumin can indicate liver injury or dysfunction. These are non-specific but widely available."
-    },
-    {
-     "a": "Abdominal Ultrasound",
-     "b": "Answers: Are there signs of chronic liver disease (cirrhosis) or focal liver lesions (HCC)? Means: Nodular liver, ascites, or a mass lesion suggests advanced liver disease or HCC. This is a first-line imaging modality in many settings."
-    },
-    {
-     "a": "Alpha-fetoprotein (AFP)",
-     "b": "Answers: Is there a tumor marker for HCC? Means: Elevated AFP can suggest HCC, but it is not specific and can be elevated in other liver conditions. Useful for screening and monitoring."
-    },
-    {
-     "a": "Liver Biopsy",
-     "b": "Answers: What is the definitive diagnosis of liver pathology, including HCC? Means: Histopathological examination can confirm HCC and assess the degree of liver damage. This is the gold standard for diagnosis but is invasive."
-    }
-   ]
-  },
-  {
-   "h": "Treatment and control",
-   "p": "There is no specific antidote for aflatoxin poisoning. Treatment is primarily supportive. The most effective strategies focus on prevention of exposure. For diagnosed HCC, treatment options depend on the stage of the disease and may include surgery, local ablation, or systemic therapies, though these are often limited in low-resource settings.",
+   "h": "Virulence factors",
+   "p": "The toxicity of aflatoxins arises from their ability to form reactive epoxide intermediates that bind to nucleic acids and proteins. Aspergillus species produce these metabolites as secondary metabolites under conditions of stress and nutrient deprivation.",
    "b": [
-    "Prevention: Improve food storage practices to reduce fungal growth (e.g., drying crops adequately, using hermetic storage).",
-    "Dietary Diversification: Reduce reliance on potentially contaminated staple foods.",
-    "Surveillance: Regular screening for HCC in high-risk populations (e.g., those with chronic HBV infection and high aflatoxin exposure).",
-    "Hepatitis B Vaccination: Crucial for reducing the synergistic risk of HCC from co-exposure to HBV and aflatoxins.",
-    "Supportive Care: For acute aflatoxicosis, manage liver failure symptoms, fluid balance, and nutritional support."
+    "B1 forms a reactive epoxide that binds hepatic DNA at guanine residues",
+    "Epoxide formation is the key virulence mechanism causing mutagenicity",
+    "p53 codon 249 mutation is the hallmark genetic damage from B1",
+    "Aspergillus growth is favoured by warm, humid storage conditions",
+    "Fungal invasion of crops occurs pre-harvest and during improper storage",
+    "Synergy with hepatitis B virus: HBV integration promotes aflatoxin-induced carcinogenesis"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "When considering aflatoxin exposure, always think about the broader context of liver disease in low-resource settings, particularly the interplay with viral hepatitis and the challenges of diagnosis and management."
+   "h": "Transmission and epidemiology",
+   "p": "Humans ingest aflatoxins primarily through contaminated staple foods, especially in regions with poor storage infrastructure. The toxin is not destroyed by normal cooking methods, leading to chronic low-dose exposure in at-risk populations.",
+   "b": [
+    "Primary route: ingestion of contaminated maize, groundnuts, and tree nuts",
+    "Geographic hotspots: Sub-Saharan Africa, Southeast Asia, and Central America",
+    "Chronic exposure affects children, causing growth stunting and immune suppression",
+    "Acute outbreaks occur during famine or humanitarian crises",
+    "HBV co-infection dramatically increases HCC risk from aflatoxin exposure",
+    "Post-harvest interventions: drying, sorting, and chemical detoxification reduce risk"
+   ]
   },
   {
-   "h": "When to seek help",
-   "p": "Seek urgent medical care for any signs of acute liver failure or rapidly worsening liver disease."
+   "h": "Pathogenesis and host response",
+   "p": "Aflatoxin B1, produced by Aspergillus fungi, is ingested or inhaled. It is bioactivated in the liver by cytochrome P450 to a reactive epoxide that binds DNA, causing the characteristic p53 codon 249 mutation. Repeated injury and regeneration drive dysplastic progression to hepatocellular carcinoma.",
+   "b": [
+    "Ingestion of AFB1-contaminated maize or groundnuts initiates exposure",
+    "Hepatic cytochrome P450 bioactivates AFB1 to a DNA-reactive epoxide",
+    "Epoxide forms the hallmark p53 codon 249 mutation in hepatocytes",
+    "Chronic aflatoxin exposure synergises with hepatitis B to increase HCC risk",
+    "Mutated hepatocytes undergo dysplastic change and malignant transformation",
+    "Impaired liver synthetic function leads to coagulopathy and ascites"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Aflatoxin toxicity presents as acute liver failure or chronic carcinogenic change. Acute poisoning features rapid jaundice, encephalopathy, and fatal hemorrhage. Chronic exposure drives insidious HCC development, often in patients with underlying hepatitis B or cirrhosis.",
+   "b": [
+    "Acute aflatoxicosis causes sudden jaundice and hepatic encephalopathy",
+    "Fatal hemorrhage from coagulopathy is a hallmark of acute toxicity",
+    "Chronic low-dose exposure silently promotes HCC development",
+    "HCC often presents as right upper quadrant mass or ascites",
+    "Portal hypertension signs (spider angiomas, palmar erythema) may appear",
+    "Weight loss and anorexia signal advanced disease"
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis relies on detecting aflatoxin metabolites or the p53 mutation. Urine and milk M1 levels indicate recent exposure. p53 mutation testing confirms genotoxic damage. Liver function tests show synthetic dysfunction; coagulation studies reveal severity.",
+   "b": [
+    "Urinary aflatoxin M1 confirms recent ingestion of contaminated food",
+    "Breast milk M1 screening assesses infant exposure risk",
+    "Serum aflatoxin-albumin adducts mark cumulative burden",
+    "ALT/AST may be normal in chronic low-dose exposure",
+    "INR > 1.5 indicates significant synthetic dysfunction",
+    "p53 codon 249 mutation detected in tissue confirms aflatoxin-induced carcinogenesis"
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "There is no specific antidote for aflatoxin poisoning; management is supportive. Acute severe cases may benefit from activated charcoal and silymarin. HCC treatment follows standard oncology protocols, but prognosis is poor if aflatoxin-induced p53 mutation is present.",
+   "b": [
+    "Activated charcoal binds aflatoxin in the gut if given early",
+    "Silymarin may support liver regeneration as adjunctive care",
+    "Vitamin K corrects coagulopathy from impaired synthesis",
+    "Fresh frozen plasma for life-threatening bleeding",
+    "HCC management: resection, transplantation, or systemic therapy",
+    "No specific antiviral; treat complicating hepatitis B if present"
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Aflatoxin is a fungal toxin, not an infection, so antimicrobial resistance does not apply. The relevant issue is toxin stability and continued exposure despite cooking or storage.",
+   "b": [
+    "Aflatoxin B1 is heat stable; normal cooking does not destroy it in maize or groundnuts.",
+    "Aflatoxin M1 survives pasteurisation and can remain in milk from exposed animals.",
+    "Fungal growth may continue in damp stored grain even after harvest.",
+    "Visible mould does not reliably indicate toxin level; clean-looking grain can be contaminated.",
+    "No antibiotic or antifungal treatment reverses aflatoxin liver injury once it has occurred."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Primary prevention stops exposure to contaminated food. Secondary prevention finds early liver damage in exposed people. Tertiary prevention limits progression of established liver disease.",
+   "b": [
+    "Primary: dry maize and groundnuts promptly and store them dry, cool and airtight to stop Aspergillus growth.",
+    "Primary: sort out mouldy, damaged or discoloured grains before milling or sale.",
+    "Primary: do not feed contaminated crop residues to dairy animals to reduce aflatoxin M1 in milk.",
+    "Secondary: screen people with chronic hepatitis B for liver cancer using ultrasound and alpha-fetoprotein at set intervals.",
+    "Tertiary: manage cirrhosis with variceal screening, low-salt diet and treatment of complications.",
+    "Public health: enforce maximum permitted aflatoxin levels in staple foods and monitor markets where resources allow."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Aflatoxin causes acute liver injury and, with long-term exposure, hepatocellular carcinoma. It also worsens outcomes in malnourished children and people with hepatitis B.",
+   "b": [
+    "Acute aflatoxicosis causes severe hepatitis, jaundice, abdominal pain, bleeding tendency and death.",
+    "Chronic exposure causes liver fibrosis and cirrhosis over years.",
+    "Aflatoxin B1 causes a p53 codon 249 mutation that drives hepatocellular carcinoma.",
+    "Hepatitis B plus aflatoxin raises liver cancer risk far more than either factor alone.",
+    "Liver cancer leads to weight loss, ascites, variceal bleeding, jaundice and hepatic encephalopathy.",
+    "Malnutrition and low protein intake increase susceptibility to aflatoxin toxicity."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about staple-food storage, mouldy maize or groundnuts, hepatitis B status and alcohol use. Look for jaundice, hepatomegaly, ascites and signs of chronic liver disease.",
+   "b": [
+    "Inspect for jaundice, spider naevi, gynecomastia and caput medusae.",
+    "Palpate for an enlarged, firm or nodular liver and spleen.",
+    "Percuss for shifting dullness and test for a fluid thrill if ascites is present.",
+    "Ask about right upper quadrant pain, early satiety, weight loss and dark urine.",
+    "Check hepatitis B serology, liver enzymes, bilirubin, INR and alpha-fetoprotein.",
+    "Order liver ultrasound; refer for CT or biopsy if a focal lesion or raised alpha-fetoprotein is found."
+   ]
   }
  ],
  "whenToSeekHelp": [],
- "faq": [],
- "exam": [],
- "related": [],
+ "faq": [
+  {
+   "q": "What are the main crops contaminated with aflatoxins?",
+   "a": "Corn, peanuts, tobacco, oilseeds, dried fruits, cotton seeds, rice, and pepper."
+  },
+  {
+   "q": "How do aflatoxins cause liver damage?",
+   "a": "Aflatoxin B1 causes a characteristic codon 249 p53 mutation, leading to dysplastic nodules and carcinoma through repeated injury and regeneration."
+  },
+  {
+   "q": "What is the role of hepatitis B in aflatoxin-related liver cancer?",
+   "a": "Chronic hepatitis B increases HCC risk about 200-fold; HBV can cause HCC even without cirrhosis, and synergises with aflatoxin exposure."
+  }
+ ],
+ "exam": [
+  "What is the characteristic mutation caused by aflatoxin B1 in liver cells —",
+  "How does chronic hepatitis B synergise with aflatoxin exposure to increase HCC risk —",
+  "Which food commodities are most commonly implicated in aflatoxin contamination —",
+  "Describe the fluorescence patterns of aflatoxin B1, G1, G2, and M1 under UV light —",
+  "What is the significance of the p53 codon 249 mutation in aflatoxin-induced hepatocellular carcinoma —",
+  "Name the Aspergillus species most frequently producing aflatoxins and two other species capable of production —",
+  "What are the main risk factors for primary liver cancer in low-resource settings —",
+  "Explain the pathogenesis from chronic injury to carcinoma in aflatoxin-exposed patients —",
+  "Why is avoiding chronic hepatitis B vaccination important in aflatoxin-prone regions —",
+  "What laboratory or imaging findings suggest aflatoxin-related liver disease —",
+  "How does aflatoxin B1 differ from hepatitis C in the stepwise development of HCC —",
+  "Which clotting factors are most likely deficient in early aflatoxin-induced liver dysfunction —"
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old man from rural Kenya with chronic hepatitis B presents with jaundice and ascites. Imaging shows a 4 cm liver mass. Which investigation is most critical for confirming the diagnosis?",
+   "o": [
+    "Serum alpha-fetoprotein level",
+    "Abdominal ultrasound",
+    "Liver biopsy",
+    "Hepatitis C antibody test",
+    "Serum aflatoxin B1 level"
+   ],
+   "a": 0,
+   "e": "AFP is the standard initial serum marker for HCC screening and diagnosis in endemic areas. Ultrasound is imaging but AFP guides biopsy. Biopsy is invasive. HCV serology is less relevant given known HBV. Aflatoxin levels are research tools, not routine diagnostics."
+  },
+  {
+   "q": "Aflatoxin B1 is most strongly associated with which specific p53 mutation in hepatocellular carcinoma?",
+   "o": [
+    "Codon 12 mutation",
+    "Codon 17 mutation",
+    "Codon 249 mutation",
+    "Codon 273 mutation",
+    "Codon 46 mutation"
+   ],
+   "a": 2,
+   "e": "Aflatoxin B1 uniquely causes a G to T transversion at codon 249 of the p53 tumor suppressor gene. This mutation is a hallmark of aflatoxin-associated HCC and is rarely seen in other etiologies."
+  },
+  {
+   "q": "A 40-year-old woman from Tanzania with known cirrhosis presents for follow-up. Which finding most strongly suggests development of hepatocellular carcinoma rather than decompensation of underlying liver disease?",
+   "o": [
+    "New onset ascites",
+    "Progressive jaundice",
+    "Right upper quadrant mass on palpation",
+    "Worsening encephalopathy",
+    "New spider angiomata"
+   ],
+   "a": 2,
+   "e": "A new RUQ mass in a cirrhatic patient is the hallmark presentation of HCC. Ascites, jaundice, encephalopathy and spider angiomata are features of decompensated cirrhosis and do not specifically indicate carcinoma."
+  },
+  {
+   "q": "Which food commodity is the most common vehicle for aflatoxin contamination in East African settings, posing a significant risk factor for HCC?",
+   "o": [
+    "Wheat flour",
+    "Maize",
+    "Rice",
+    "Sorghum",
+    "Milk"
+   ],
+   "a": 1,
+   "e": "Maize is the staple crop most frequently contaminated with aflatoxins in East Africa due to humid storage conditions. Peanuts are also highly susceptible but maize is the primary dietary exposure in the region."
+  },
+  {
+   "q": "Aflatoxin contamination of foodstuffs is favored by which combination of environmental conditions?",
+   "o": [
+    "High humidity and warm temperatures during storage",
+    "Low humidity and cold temperatures",
+    "High altitude and dry conditions",
+    "Anaerobic fermentation",
+    "UV light exposure"
+   ],
+   "a": 0,
+   "e": "Aspergillus fungi thrive in high humidity and warm temperatures, conditions prevalent in tropical storage facilities. These conditions promote fungal growth and toxin production in stored grains and nuts."
+  },
+  {
+   "q": "A patient with HCC related to aflatoxin exposure most likely has which underlying molecular pathogenesis?",
+   "o": [
+    "Viral integration into hepatocyte DNA",
+    "Chronic alcohol toxicity",
+    "Aflatoxin-induced p53 mutation",
+    "Autoimmune hepatocyte destruction",
+    "Iron overload in hepatocytes"
+   ],
+   "a": 2,
+   "e": "The defining feature of aflatoxin-associated HCC is the codon 249 p53 mutation caused by aflatoxin B1 exposure. This genetic alteration drives malignant transformation distinct from viral or alcohol-related carcinogenesis."
+  },
+  {
+   "q": "A 45-year-old farmer in East Africa presents with weight loss, right upper quadrant pain and jaundice. Ultrasound shows a large liver mass. He regularly eats stored maize and groundnuts. Which toxin is most strongly linked to this tumour?",
+   "o": [
+    "Aflatoxin B1",
+    "Cyanogenic glycoside",
+    "Botulinum toxin",
+    "Ergotamine",
+    "Tetrodotoxin"
+   ],
+   "a": 0,
+   "e": "Aflatoxin B1 from Aspergillus flavus contaminating stored maize and groundnuts causes hepatocellular carcinoma, classically with p53 codon 249 mutation. Cyanogenic glycosides occur in poorly processed cassava. Botulinum toxin causes paralysis. Ergotamine causes vasoconstriction. Tetrodotoxin causes neurotoxicity from pufferfish."
+  },
+  {
+   "q": "Which fungus most commonly produces aflatoxin B1?",
+   "o": [
+    "Aspergillus flavus",
+    "Aspergillus niger",
+    "Candida albicans",
+    "Cryptococcus neoformans",
+    "Mucor species"
+   ],
+   "a": 0,
+   "e": "Aspergillus flavus is the most common producer of aflatoxin B1. Aspergillus niger mainly causes otomycosis and invasive disease. Candida albicans causes thrush and invasive candidiasis. Cryptococcus neoformans causes meningitis. Mucor causes mucormycosis."
+  },
+  {
+   "q": "A patient with chronic hepatitis B and long-term aflatoxin exposure develops hepatocellular carcinoma. Which mutation is characteristic of aflatoxin B1 carcinogenesis?",
+   "o": [
+    "p53 codon 249 mutation",
+    "BRCA1 mutation",
+    "EGFR exon 19 deletion",
+    "KRAS codon 12 mutation",
+    "BCR-ABL translocation"
+   ],
+   "a": 0,
+   "e": "Aflatoxin B1 causes a characteristic p53 codon 249 mutation in hepatocellular carcinoma. BRCA1 is linked to breast and ovarian cancer. EGFR exon 19 deletion occurs in lung adenocarcinoma. KRAS codon 12 occurs in colorectal and pancreatic cancers. BCR-ABL occurs in chronic myeloid leukaemia."
+  },
+  {
+   "q": "Which aflatoxin is the hydroxylated metabolite found in milk and animal tissues and is about ten times less toxic than aflatoxin B1?",
+   "o": [
+    "Aflatoxin M1",
+    "Aflatoxin B2",
+    "Aflatoxin G1",
+    "Aflatoxin G2",
+    "Aflatoxin B1"
+   ],
+   "a": 0,
+   "e": "Aflatoxin M1 is the hydroxylated metabolite of AFB1 found in milk, urine and animal tissues and is about ten times less toxic than AFB1. B2, G1 and G2 are other aflatoxin types. B1 is the parent potent hepatotoxin."
+  },
+  {
+   "q": "A 50-year-old with cirrhosis from chronic hepatitis B develops hepatocellular carcinoma. Which factor most strongly multiplies the risk when combined with chronic hepatitis B?",
+   "o": [
+    "Aflatoxin B1 exposure",
+    "Cyanogenic glycoside exposure",
+    "Alcohol use alone",
+    "NAFLD alone",
+    "Iron overload alone"
+   ],
+   "a": 0,
+   "e": "Chronic hepatitis B plus aflatoxin B1 exposure markedly increases hepatocellular carcinoma risk. Cyanogenic glycosides are cassava toxins. Alcohol, NAFLD and iron overload are independent risk factors but the classic synergistic pair is hepatitis B and aflatoxin B1."
+  },
+  {
+   "q": "Which clinical feature is most suggestive of hepatocellular carcinoma in a patient with known cirrhosis?",
+   "o": [
+    "New right upper quadrant pain with weight loss",
+    "Painless jaundice with Courvoisier sign",
+    "Haematemesis with melena",
+    "Flank dullness that shifts with patient position",
+    "Right lower quadrant tenderness with rebound"
+   ],
+   "a": 0,
+   "e": "New right upper quadrant pain with weight loss suggests hepatocellular carcinoma in cirrhosis. Painless jaundice with a palpable gallbladder suggests biliary obstruction. Haematemesis suggests variceal bleeding. Shifting dullness indicates ascites. Right lower quadrant tenderness suggests appendicitis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the main crops contaminated with aflatoxins and which Aspergillus species produce them?",
+   "marks": 5,
+   "answer": "Aflatoxins are produced mainly by Aspergillus flavus and A. parasiticus. Contaminated crops include corn, peanuts, tobacco, oilseeds, dried fruits, cotton seeds, rice, and pepper."
+  },
+  {
+   "q": "Describe the aflatoxin B1-induced mutation in the p53 gene and its significance in hepatocarcinogenesis.",
+   "marks": 5,
+   "answer": "Aflatoxin B1 causes a characteristic mutation at codon 249 of the p53 tumor suppressor gene. This mutation is a key molecular event in the development of hepatocellular carcinoma, particularly in regions with high aflatoxin exposure and chronic hepatitis B infection."
+  },
+  {
+   "q": "List the risk factors for hepatocellular carcinoma in the context of aflatoxin exposure.",
+   "marks": 5,
+   "answer": "Major risk factors include chronic hepatitis B infection, hepatitis C infection, cirrhosis from any cause, alcohol use, aflatoxin B1 exposure through contaminated maize and groundnuts, and metabolic conditions like NAFLD/NASH and haemochromatosis."
+  },
+  {
+   "q": "What is the role of aflatoxin B1 in the pathogenesis of liver cancer?",
+   "marks": 5,
+   "answer": "Aflatoxin B1 induces DNA damage and specific p53 mutations, leading to dysplastic nodules. Combined with chronic injury, viral integration, and repeated regeneration, these events progress to carcinoma. The toxin is a potent hepatocarcinogen especially in malnourished individuals."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical features, investigations, and management of aflatoxin-induced hepatotoxicity and hepatocellular carcinoma.",
+   "marks": 20,
+   "answer": "Introduction and Etiology (4 marks): Aflatoxins are toxic metabolites produced by Aspergillus flavus and A. parasiticus, commonly contaminating maize, peanuts, and other crops in warm, humid regions. Chronic exposure, especially with hepatitis B virus infection, dramatically increases hepatocellular carcinoma risk via the p53 codon 249 mutation. Clinical features (4 marks): Acute aflatoxicosis presents with vomiting, abdominal pain, hemorrhaging, and fulminant liver failure. Chronic exposure leads to cirrhosis, hepatomegaly, and eventually HCC. Early HCC may be asymptomatic; later signs include weight loss, early satiety, and jaundice. Investigations (4 marks): Liver function tests show hepatocellular pattern; AFP is elevated in HCC. Imaging (ultrasound/CT/MRI) detects masses. Urine or milk aflatoxin assays confirm exposure. p53 mutation analysis supports diagnosis. Management (4 marks): Acute management is supportive care; activated charcoal may be used if recent ingestion. Specific antidotes are unavailable. For HCC: surgical resection if localized, liver transplantation for selected patients, or transarterial chemoembolization. Prevention focuses on proper grain storage, humidity control, and sorting contaminated lots. Intermittent screening with AFP and ultrasound is recommended in high-risk areas. Complications (2 marks): Liver failure, variceal bleeding, metastatic spread, and death. Malnutrition worsens outcomes. Surveillance reduces mortality."
+  },
+  {
+   "q": "Explain the mechanism by which aflatoxin B1 contributes to carcinogenesis and describe the interaction with hepatitis B virus in regions like East Africa.",
+   "marks": 20,
+   "answer": "Mechanism of Carcinogenesis (8 marks): Aflatoxin B1 is metabolized in the liver by cytochrome P450 enzymes to a reactive epoxide that forms DNA adducts, primarily at the p53 gene codon 249. This G to T transversion produces a mutant p53 protein that loses tumor-suppressor function. Repeated cycles of injury, regeneration, and mutagenic exposure drive dysplastic nodule formation. Interaction with Hepatitis B (8 marks): In East Africa and similar regions, chronic hepatitis B virus infection is highly prevalent. HBV integration into the host genome promotes genomic instability and provides a proliferative signal. The synergistic effect of aflatoxin-induced mutations and HBV-driven proliferation increases HCC incidence up to 60-fold compared to either factor alone. This interaction explains the high HCC rates in young adults without cirrhosis in these regions. Public health implications include the need for combined interventions: aflatoxin reduction in food supplies and hepatitis B vaccination programs."
+  }
+ ],
+ "related": [
+  "Hepatitis B",
+  "Hepatocellular carcinoma",
+  "Aspergillus infection",
+  "Cirrhosis",
+  "Food safety",
+  "p53 mutation",
+  "Chronic liver disease",
+  "Nutritional hepatitis"
+ ],
  "kind": "microbe",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-31",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,188 +1,473 @@
 {
  "medical": true,
- "summary": "Liver disease encompasses a spectrum of conditions leading to impaired liver function, ranging from acute inflammation to chronic scarring (cirrhosis). It can result from various causes, impacting metabolism, detoxification, and protein synthesis. Early recognition and management are crucial to prevent progression and life-threatening complications.",
+ "clinicalScope": "Chronic liver disease and cirrhosis in adults, especially low-resource settings",
+ "title": "Clinical Medicine of Liver Disease",
+ "subject": "Medicine",
+ "summary": "Plain: The liver performs vital metabolic and detoxification functions. Technical: A spectrum of conditions from acute inflammation to irreversible scarring (cirrhosis) causing liver failure.",
  "aka": [
-  "Hepatic dysfunction",
-  "Liver failure"
+  "Hepatic disease",
+  "Jaundice (symptom)"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Spectrum from acute hepatitis to cirrhosis"
+  },
+  {
+   "a": "Key sign",
+   "b": "Jaundice, ascites, encephalopathy"
+  },
+  {
+   "a": "Main cause",
+   "b": "Viral hepatitis B/C, alcohol"
+  },
+  {
+   "a": "Staging tool",
+   "b": "Child-Pugh and MELD scores"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Liver disease refers to any condition that damages the liver and impairs its ability to function. Diagnosis often involves a combination of clinical history, physical examination, blood tests, and imaging studies to identify the specific type and extent of liver damage.",
+   "h": "Definition and classification",
+   "p": "Liver disease ranges from acute, often reversible injury, to chronic conditions with persistent damage over months or years. Chronic progression leads to fibrosis and potentially irreversible cirrhosis, disrupting liver structure and function.",
    "b": [
-    "Acute liver disease: Rapid onset of liver injury, often reversible if the cause is removed.",
-    "Chronic liver disease: Persistent inflammation and damage over months or years, leading to fibrosis and potentially cirrhosis.",
-    "Cirrhosis: Irreversible scarring of the liver, disrupting its structure and function, leading to liver failure."
+    "Acute: Rapid onset, often reversible if cause removed",
+    "Chronic: Persistent inflammation over months or years",
+    "Fibrosis: Scarring that may progress silently",
+    "Cirrhosis: Irreversible scarring, nodular liver surface",
+    "Child-Pugh: Scores A, B, C based on five clinical features",
+    "Decompensated: Development of ascites, encephalopathy, or varices"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Assessing the severity of liver disease helps guide prognosis and treatment decisions, especially for chronic conditions. Staging systems quantify the degree of liver dysfunction and predict outcomes.",
+   "h": "Epidemiology",
+   "p": "Liver disease is a major global health burden, with significant variation by region. In East Africa, viral hepatitis B and C are leading causes of chronic liver disease and cirrhosis, compounded by high alcohol use and limited screening programmes.",
    "b": [
-    "Child-Pugh Score: Classifies cirrhosis severity based on bilirubin, albumin, INR, ascites, and encephalopathy (Classes A, B, C).",
-    "MELD (Model for End-Stage Liver Disease) Score: Predicts short-term mortality in patients with advanced liver disease, used for liver transplant allocation. It incorporates bilirubin, creatinine, and INR.",
-    "Fibrosis staging: Biopsy or non-invasive tests (e.g., elastography) grade the amount of scarring (F0-F4, with F4 being cirrhosis)."
+    "Major cause of morbidity and mortality worldwide",
+    "Hepatitis B and C endemic in many East African regions",
+    "Alcohol-related liver disease rising with changing consumption patterns",
+    "Limited access to antiviral therapy and screening services",
+    "Higher incidence in adults aged 30-50 years",
+    "Co-infection with HIV common in key populations"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Liver disease has diverse etiologies, with some being more prevalent globally or in specific regions. Identifying the underlying cause is paramount for effective management.",
+   "h": "Aetiology and risk factors",
+   "p": "The development of liver disease is multifactorial, involving genetic predisposition, environmental exposures, and lifestyle factors. In low-resource settings, infectious agents and harmful substance use are the predominant drivers of chronic pathology.",
    "b": [
-    "Viral Hepatitis: Hepatitis B and C are major causes of chronic liver disease and cirrhosis worldwide, especially in low-resource settings.",
-    "Alcoholic Liver Disease (ALD): Caused by excessive alcohol consumption, ranging from fatty liver to alcoholic hepatitis and cirrhosis.",
-    "Non-alcoholic Fatty Liver Disease (NAFLD) / Non-alcoholic Steatohepatitis (NASH): Associated with metabolic syndrome, obesity, and type 2 diabetes.",
-    "Drug-induced Liver Injury (DILI): Caused by medications, herbal remedies, or toxins (e.g., paracetamol overdose, traditional herbal concoctions).",
-    "Autoimmune Liver Diseases: Autoimmune hepatitis, primary biliary cholangitis, primary sclerosing cholangitis.",
-    "Genetic/Metabolic Disorders: Hemochromatosis (iron overload), Wilson's disease (copper overload), Alpha-1 antitrypsin deficiency (leads to liver disease and emphysema, especially in young patients with family history).",
-    "Parasitic Infections: Schistosomiasis (bilharzia) can cause periportal fibrosis and portal hypertension, common in endemic tropical regions."
+    "Viral hepatitis B: Blood-borne and mother-to-child transmission",
+    "Viral hepatitis C: Blood-borne exposures, unsafe injections",
+    "Alcohol: Excessive consumption causes ALD spectrum",
+    "Non-alcoholic fatty liver disease: Linked to obesity and metabolic syndrome",
+    "Aflatoxin: Contaminated foodstuffs, risk factor for hepatocellular carcinoma",
+    "Hereditary haemochromatosis: Iron overload, rare but significant"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The presentation of liver disease varies from asymptomatic to severe, life-threatening complications. Chronic liver disease often develops insidiously, with symptoms appearing late.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Liver injury initiates a reparative response that, if chronic, leads to fibrotic scarring and architectural distortion. Persistent inflammation activates hepatic stellate cells, depositing extracellular matrix and progressing from simple steatosis to cirrhosis and end-stage liver disease.",
    "b": [
-    "Fatigue, weakness, and malaise are common early symptoms.",
-    "Jaundice (yellowing of skin and eyes) indicates impaired bilirubin metabolism.",
-    "Ascites (fluid accumulation in the abdomen) and peripheral edema (swelling in legs) due to portal hypertension and low albumin.",
-    "Hepatic encephalopathy: Confusion, disorientation, asterixis (flapping tremor) due to accumulation of toxins like ammonia.",
-    "Gastrointestinal bleeding: Often from esophageal varices, a complication of portal hypertension.",
-    "Pruritus (itching) due to bile salt accumulation.",
-    "Stigmata of chronic liver disease: Spider angiomata, palmar erythema, gynecomastia, testicular atrophy, and loss of body hair (rather than hirsutism)."
+    "Initial injury: Hepatocyte damage from virus, toxin, or metabolic stress",
+    "Inflammation: Immune cell infiltration and cytokine release",
+    "Fibrosis activation: Hepatic stellate cell proliferation and matrix deposition",
+    "Architectural distortion: Bridging fibrosis, nodule formation",
+    "Portal hypertension: Increased resistance to hepatic blood flow",
+    "Decompensation: Ascites, variceal bleeding, hepatic encephalopathy"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to assess liver function, identify the cause, and determine the extent of damage. In low-resource settings, clinical assessment and basic laboratory tests are crucial when advanced imaging is unavailable.",
+   "h": "Pathology and organ changes",
+   "p": "Liver disease involves damage to the hepatocytes, the liver's main functional cells, leading to inflammation, cell death, and regeneration. Over time, fibrous scar tissue replaces healthy architecture, distorting the organ's shape and impairing blood flow.",
+   "b": [
+    "Hepatocyte swelling and ballooning from injury or toxin exposure",
+    "Necrosis of hepatocytes releasing enzymes into the bloodstream",
+    "Fibrosis: excess collagen deposition between hepatocytes",
+    "Cirrhosis: nodular regeneration surrounded by fibrous septa",
+    "Distorted hepatic architecture compressing portal triads",
+    "Portal hypertension from increased resistance to flow"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Systemic signs of liver dysfunction appear as the organ fails to metabolize substances, produce clotting factors, and maintain oncotic pressure. These features often develop insidiously in chronic disease.",
+   "b": [
+    "Jaundice: yellow discoloration of skin and sclera from bilirubin buildup",
+    "Spider angiomas: spider-like vessels on the chest and arms",
+    "Palmar erythema: reddening of the palms",
+    "Ascites: abdominal swelling from fluid accumulation",
+    "Peripheral edema: swelling of legs and ankles",
+    "Easy bruising and bleeding from reduced clotting factor production"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history identifies exposure to risk factors, while the physical examination reveals stigmata of chronic liver disease. In low-resource settings, a focused assessment is key to narrowing the aetiology.",
+   "b": [
+    "Ask about alcohol intake, viral hepatitis risk factors, and occupational chemical exposure",
+    "enquire for prior blood transfusions or traditional medicine use",
+    "Inspect for jaundice, palmar erythema, and spider angiomas",
+    "Auscultate the abdomen for bruits suggesting portal hypertension",
+    "Check for shifting dullness indicating new ascites",
+    "Examine for stigmata of chronic liver disease (gynecomastia, testicular atrophy)"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging tests confirm the diagnosis, assess severity, and guide management. Interpretation relies on established thresholds and patterns of abnormalities.",
+   "b": [
+    "ALT/AST: liver enzyme levels; elevated in active inflammation or necrosis",
+    "Bilirubin: total and direct; raised in conjugated hyperbilirubinaemia",
+    "INR: clotting times; prolonged in synthetic dysfunction",
+    "Albumin: synthetic function marker; low in chronic disease",
+    "Platelet count: low in portal hypertension from splenic sequestration",
+    "FibroScan/elastography: non-invasive measure of liver stiffness; higher kPa indicates advanced fibrosis"
+   ],
    "t": [
     {
-     "a": "Liver Function Tests (LFTs) (AST, ALT, ALP, GGT, Bilirubin, Albumin)",
-     "b": "To assess liver cell integrity (AST, ALT), cholestasis (ALP, GGT), and synthetic function (Bilirubin, Albumin). Elevated AST/ALT indicates hepatocellular injury; elevated ALP/GGT suggests cholestasis; low albumin and high bilirubin indicate impaired synthetic function."
+     "a": "Bilirubin",
+     "b": "Answers: Is there jaundice? Result: Raised total bilirubin with high direct fraction confirms obstructive or severe hepatocellular disease"
     },
     {
-     "a": "Full Blood Count (FBC)",
-     "b": "To check for anemia, thrombocytopenia (due to hypersplenism), and macrocytosis. Macrocytosis is common in liver disease; alcoholic liver disease typically causes non-megaloblastic macrocytosis, while some other liver diseases may be associated with megaloblastic macrocytosis (e.g., due to folate deficiency)."
+     "a": "INR",
+     "b": "Answers: Is synthetic function impaired? Result: INR greater than 1.5 indicates deficient clotting factor production"
     },
     {
-     "a": "Coagulation Profile (INR, PT)",
-     "b": "To assess the liver's synthetic function of clotting factors. Prolonged INR/PT indicates severe liver dysfunction and increased bleeding risk."
+     "a": "Platelets",
+     "b": "Answers: Is there portal hypertension? Result: Count less than 150 suggests splenic enlargement and portal hypertension"
     },
     {
-     "a": "Viral Hepatitis Serology (Hep B, C)",
-     "b": "To identify viral causes. Positive markers (e.g., HBsAg, anti-HCV) indicate current or past infection."
-    },
-    {
-     "a": "Autoantibody Panel (ANA, ASMA, LKM-1, AMA)",
-     "b": "To screen for autoimmune liver diseases. Positive antibodies suggest an autoimmune etiology."
-    },
-    {
-     "a": "Serum Ferritin, Transferrin Saturation, Ceruloplasmin, Alpha-1 Antitrypsin",
-     "b": "To screen for genetic causes like hemochromatosis, Wilson's disease, and Alpha-1 antitrypsin deficiency. Abnormal levels warrant further specific testing."
-    },
-    {
-     "a": "Abdominal Ultrasound",
-     "b": "To visualize liver size, texture, presence of fatty infiltration, masses, bile duct dilation, and signs of portal hypertension (e.g., ascites, splenomegaly, varices). It is often the first-line imaging due to availability."
-    },
-    {
-     "a": "Liver Biopsy",
-     "b": "To confirm diagnosis, assess inflammation, fibrosis, and specific pathology when other tests are inconclusive. It is the gold standard for fibrosis staging but is invasive."
+     "a": "FibroScan",
+     "b": "Answers: What is the fibrosis stage? Result: Stiffness value in kPa; greater than 12.5 suggests cirrhosis (F4)"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Patients with liver disease, especially chronic forms, are at risk for severe, life-threatening complications that require urgent medical attention.",
+   "h": "Differential diagnosis",
+   "p": "Liver disease presents with jaundice, ascites, or encephalopathy; in low-resource settings, common causes include viral hepatitis, alcohol, and schistosomiasis. Distinguish acute from chronic based on duration and progression.",
    "b": [
-    "Acute Liver Failure: Rapid onset of severe liver dysfunction in a previously healthy liver, often with encephalopathy and coagulopathy.",
-    "Variceal Hemorrhage: Bleeding from enlarged veins (varices) in the esophagus or stomach due to portal hypertension, a medical emergency.",
-    "Hepatic Encephalopathy: Worsening brain function due to the liver's inability to remove toxins, leading to confusion, coma.",
-    "Spontaneous Bacterial Peritonitis (SBP): Infection of ascitic fluid without an obvious source, common in cirrhosis.",
-    "Hepatorenal Syndrome: Progressive kidney failure in patients with advanced liver disease, often triggered by SBP or GI bleeding.",
-    "Hepatocellular Carcinoma (HCC): Primary liver cancer, a common complication of cirrhosis, requiring regular screening."
+    "Jaundice suggests hepatocellular or obstructive pathology; assess stool colour and urine darkening",
+    "Ascites with shifting dullness indicates portal hypertension; fluid level changes with position",
+    "Encephalopathy ranges from confusion to coma; grade using asterixis or response to stimuli",
+    "Palpate liver edge for size and tenderness; chronic disease may cause shrunken liver",
+    "Spider angiomas on chest/face suggest chronic liver disease; indicate oestrogen excess",
+    "Palmar erythema and clubbing are chronic disease signs; exclude cardiac or other causes"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause, preventing further liver damage, and managing complications. Drug adjustments are often necessary due to altered metabolism.",
+   "h": "Severity and staging",
+   "p": "Child-Pugh and MELD scores quantify cirrhosis severity and transplant priority; fibrosis staging grades scarring from F0 (normal) to F4 (cirrhosis).",
    "b": [
-    "Treat the underlying cause: Antiviral therapy for hepatitis B/C, alcohol abstinence for ALD, weight loss for NAFLD/NASH, immunosuppression for autoimmune hepatitis.",
-    "Manage ascites: Sodium restriction, diuretics (e.g., spironolactone, furosemide).",
-    "Manage hepatic encephalopathy: Lactulose (to reduce ammonia absorption), rifaximin (to reduce ammonia-producing gut bacteria).",
-    "Prevent variceal bleeding: Non-selective beta-blockers (e.g., propranolol), endoscopic variceal ligation.",
-    "Nutritional support: Address malnutrition common in chronic liver disease; avoid excessive protein if encephalopathy is severe.",
-    "Drug adjustments: Many drugs are metabolized by the liver. Doses of renally excreted drugs also need adjustment if hepatorenal syndrome develops. For example, the duration of action of procaine is increased in liver disease, requiring careful dosing. Always consider drug interact"
+    "Child-Pugh A: score 5-6, compensated; B: 7-9, decompensated; C: 10-15, severe",
+    "MELD score >15 predicts high short-term mortality; used for transplant allocation",
+    "Fibrosis F0-F1: minimal scarring; F2-F3: bridging fibrosis; F4: cirrhosis",
+    "Ultrasound liver size: small shrunken liver suggests chronic disease; large nodular suggests cirrhosis",
+    "Platelet count <100 x109/L suggests portal hypertension; splenomegaly confirms",
+    "Varices on endoscopy indicate high-risk bleeding; screen if platelets low or ascites present"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is essential for monitoring disease progression, screening for complications, and reinforcing preventive measures. Prevention strategies are key to reducing the global burden of liver disease.",
+   "h": "Management, step by step",
+   "p": "Management targets the aetiology, prevents complications, and supports function; in resource-limited settings, focus on affordable, evidence-based interventions.",
    "b": [
-    "Regular clinical assessment and laboratory monitoring (LFTs, FBC, INR) to track liver function.",
-    "Screening for HCC with abdominal ultrasound every 6 months in cirrhotic patients.",
-    "Vaccinations: Hepatitis A and B vaccines for at-risk individuals, influenza, and pneumococcal vaccines for all patients with chronic liver disease.",
-    "Lifestyle modifications: Avoid alcohol, maintain a healthy weight, balanced diet, and regular exercise.",
-    "Avoidance of hepatotoxic drugs and herbal remedies without medical supervision."
+    "Treat viral hepatitis with antivirals; hepatitis B: tenofovir or entecavir; hepatitis C: direct-acting antivirals",
+    "Alcohol cessation is essential in alcoholic liver disease; offer support and rehabilitation",
+    "Beta-blockers (e.g., propranolol) reduce variceal bleed risk in portal hypertension",
+    "Spironolactone first-line for ascites; add furosemide if unresponsive; monitor electrolytes",
+    "Antibiotics (e.g., norfloxacin) for spontaneous bacterial peritonitis prophylaxis in high-risk ascites",
+    "Lactulose for hepatic encephalopathy; aim for 2-3 soft stools daily; reduce if diarrhoea"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions can mimic symptoms of liver disease, making accurate diagnosis crucial.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs in liver disease require dose adjustment and careful monitoring due to altered pharmacokinetics; many are metabolised by the liver and accumulate in failure.",
    "b": [
-    "Hemolytic anemia: Can cause jaundice due to increased bilirubin production, but LFTs (AST, ALT, ALP) are typically normal.",
-    "Biliary obstruction (e.g., gallstones, pancreatic cancer): Presents with jaundice and elevated ALP/GGT, but imaging shows dilated bile ducts.",
-    "Heart failure: Can cause fluid retention (ascites, edema) and elevated LFTs (congestion), but primary cardiac dysfunction is evident.",
-    "Drug-induced cholestasis: Certain medications can cause jaundice and elevated ALP/GGT without primary liver cell damage."
+    "Lactulose: non-absorbable disaccharide; acts as osmotic laxative; ferments colonic bacteria to lower pH",
+    "Mechanism: traps ammonia in gut lumen; absorbed ammonia converted to ammonium and excreted in stool",
+    "Adverse effects: bloating, flatulence, diarrhoea; electrolyte disturbances with over-use",
+    "Monitor: stool frequency and consistency; aim for 2-3 soft motions per day",
+    "Propranolol: non-selective beta-blocker; reduces portal pressure by decreasing cardiac output and splanchnic flow",
+    "Pharmacokinetics: oral absorption; extensive first-pass metabolism; halve dose in Child-Pugh C",
+    "Adverse effects: bradycardia, hypotension, fatigue; contraindicated in asthma or severe COPD",
+    "Monitor: heart rate and blood pressure; pause if systolic <90 mmHg or heart rate <50 bpm",
+    "Spironolactone: aldosterone antagonist; promotes sodium and water excretion while retaining potassium",
+    "Pharmacokinetics: well absorbed; metabolised in liver; active metabolites accumulate in failure",
+    "Adverse effects: gynaecomastia, hyperkalaemia, renal impairment; monitor potassium >5.0 mmol/L",
+    "Monitor: potassium and renal function within 48-72 hours of starting or dose change",
+    "Norfloxacin: fluoroquinolone antibiotic; used for SBP prophylaxis; poor oral bioavailability",
+    "Mechanism: inhibits bacterial DNA gyrase; covers Gram-negative organisms including resistant strains",
+    "Adverse effects: photosensitivity, tendon toxicity, C. difficile risk; resistance emerges with prolonged use",
+    "Monitor: stop if fever, abdominal pain, or C. difficile symptoms; resistance patterns locally"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting liver function tests and clinical signs requires careful consideration, as some results can be misleading or not fully reflect the severity of liver damage.",
+   "h": "Complications and red flags",
+   "p": "Liver failure disrupts protein production and clotting, causing life-threatening bleeding, encephalopathy, and multi-organ collapse. Rapid deterioration or new confusion requires immediate assessment.",
    "b": [
-    "Normal LFTs in advanced cirrhosis: In end-stage cirrhosis, the liver may have minimal inflammation, leading to near-normal AST/ALT despite severe scarring and synthetic dysfunction.",
-    "Jaundice without liver disease: Conditions like Gilbert's syndrome or severe hemolysis can cause elevated bilirubin without significant liver pathology.",
-    "Macrocytosis: While common in liver disease, it can also be due to other causes like vitamin B12 or folate deficiency (megaloblastic) or hypothyroidism (non-megaloblastic).",
-    "Elevated AST/ALT in non-hepatic conditions: Muscle injury (rhabdomyolysis), myocardial infarction, or hemolysis can elevate AST."
+    "Spontaneous bacterial peritonitis presents with fever and abdominal pain in ascites, requiring urgent antibiotics",
+    "Esophageal varices cause painless massive hematemesis; look for sentinel bleeds or coffee-ground vomit",
+    "Hepatic encephalopathy features confusion, asterixis, or coma; grade using neurology assessment",
+    "Refractory ascites resists diuretics; consider large-volume paracentesis or TIPS referral",
+    "Coagulopathy with INR >1.5 or platelets <50 signals high bleeding risk during procedures",
+    "Jaundice with pruritus indicates biliary obstruction or severe hepatocellular damage"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, immunosuppression, and advanced age alter drug metabolism and complication risks. Tailor management to organ function and infection status.",
+   "b": [
+    "Pregnancy: prioritize safe agents like lactulose; avoid valproate and high-dose diuretics",
+    "Breastfeeding: most antivirals and lactulose are compatible; counsel on infant monitoring",
+    "Newborns/infants: congenital causes require pediatric hepatology; watch for failure to thrive and coagulopathy",
+    "Older people: increased sensitivity to sedatives; assess fall risk with encephalopathy",
+    "Kidney disease: adjust diuretics and antibiotics for reduced clearance; monitor creatinine closely",
+    "HIV coinfection: antiretroviral therapy must not interact with hepatotoxic drugs; screen for hepatitis"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention targets viral hepatitis and alcohol harm; secondary aims to halt fibrosis; tertiary manages cirrhosis complications. Vaccination and lifestyle modification are cornerstone.",
+   "b": [
+    "Primary: hepatitis B vaccination; harm reduction for alcohol; safe injection practices",
+    "Secondary: treat chronic hepatitis B/C to prevent cirrhosis; monitor fibrosis non-invasively",
+    "Tertiary: screen varices endoscopically; prevent SBP with norfloxacin in high-risk ascites",
+    "Vaccination: hepatitis A and B for at-risk groups; annual influenza; pneumococcal as indicated",
+    "Screening: ultrasound every 6 months for cirrhosis; alpha-fetoprotein every 6-12 months",
+    "Prognosis: Child-Pugh A has best survival; transplant eligibility depends on MELD score and comorbidities"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of severe abdominal pain or swelling",
-  "Yellowing of skin or eyes (jaundice) that worsens rapidly",
-  "Confusion, disorientation, or difficulty staying awake",
-  "Vomiting blood or passing black, tarry stools",
-  "New or worsening fever with abdominal pain",
-  "Sudden, unexplained weight loss or severe fatigue"
+  "confusion or drowsiness",
+  "vomiting blood or black tarry stool",
+  "rapidly swelling abdomen with pain",
+  "yellow skin or eyes worsening",
+  "fever with liver area pain"
  ],
  "faq": [
   {
    "q": "Can liver disease be cured?",
-   "a": "It depends on the cause. Acute liver disease can often be cured if the underlying cause is removed. Chronic liver disease, especially cirrhosis, is often irreversible, but progression can be halted or slowed with treatment."
+   "a": "Early acute cases from treatable causes (viral, alcohol) can fully recover. Chronic disease damage is often irreversible, but progression can be slowed with treatment and lifestyle changes."
   },
   {
-   "q": "Is fatty liver disease serious?",
-   "a": "Simple fatty liver (steatosis) is often benign, but it can progress to inflammation (NASH), which can lead to fibrosis, cirrhosis, and liver failure if not managed."
+   "q": "Why is the abdomen swollen in liver disease?",
+   "a": "Swelling results from fluid accumulation (ascites) due to high portal pressure and low blood protein levels, not fat or gas."
   },
   {
-   "q": "How does alcohol damage the liver?",
-   "a": "Alcohol is metabolized in the liver, producing toxic byproducts that cause inflammation, fat accumulation, and eventually scarring (fibrosis and cirrhosis) over time with excessive consumption."
+   "q": "Is liver disease contagious?",
+   "a": "No, but viral hepatitis types B and C spread through blood or body fluids; vaccination and safe practices prevent infection."
   }
  ],
  "exam": [
-  "A 45-year-old presents with jaundice, ascites, and confusion. Outline your diagnostic approach, including key investigations and their interpretation, to determine the cause and severity of his liver disease.",
-  "Discuss the major complications of cirrhosis and explain the pathophysiology behind two of them, detailing their clinical presentation and initial management strategies.",
-  "Compare and contrast the causes and clinical features of acute versus chronic liver failure, emphasizing the prognostic indicators for each."
+  "What is the first step in assessing a patient with suspected cirrhosis? — Assess severity using Child-Pugh or MELD score to guide urgency and treatment intensity.",
+  "How do you distinguish ascites from simple obesity on examination? — Ascites causes shifting dullness: fluid moves to the dependent flank when the patient lies down, making that flank dull and the upper flank resonant.",
+  "Why is alcohol avoided in all forms of chronic liver disease? — Alcohol accelerates fibrosis, interacts dangerously with medications, and worsens encephalopathy and malnutrition.",
+  "What does a high INR indicate in liver disease? — High INR reflects impaired synthetic function of the liver, increasing bleeding risk and guiding transfusion or vitamin K decisions.",
+  "Which viral hepatitis is most commonly associated with chronic disease and cirrhosis in this setting? — Hepatitis B and C are the leading causes; chronic infection leads to progressive scarring over years.",
+  "What is the key difference between acute and chronic liver disease? — Acute liver disease has rapid onset and may be reversible if the cause is removed; chronic disease persists over months/years leading to fibrosis and cirrhosis.",
+  "Why is encephalopathy a critical sign in advanced liver disease? — It signals liver failure affecting brain function due to toxin buildup (e.g., ammonia), requiring immediate assessment and treatment.",
+  "What dietary modification is essential for a patient with ascites and low albumin? — Sodium restriction is mandatory to reduce fluid retention; protein intake should be adequate but not excessive.",
+  "How is the cause of liver disease investigated in a low-resource setting? — History for alcohol, risk factors for viral hepatitis; basic labs (LFTs, clotting); ultrasound to assess liver size and portal vein."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with chronic Hepatitis B presents with confusion and asterixis. Which finding confirms hepatic encephalopathy?",
+   "o": [
+    "Abnormal liver enzymes",
+    "Prolonged prothrombin time",
+    "Flapping tremor on finger extension",
+    "Spider angiomata on chest",
+    "Palmar erythema"
+   ],
+   "a": 2,
+   "e": "Flapping tremor on finger extension is the classic sign of hepatic encephalopathy. Prolonged PT indicates liver dysfunction but is not the encephalopathy sign. Abnormal enzymes, spider angiomata, and palmar erythema are chronic liver stigmata."
+  },
+  {
+   "q": "A patient with known cirrhosis has an abdominal girth increase. Shifting dullness to percussion is positive. What does this sign indicate?",
+   "o": [
+    "Liver capsule stretching",
+    "Free intra-abdominal fluid",
+    "Omental adhesions",
+    "Solid organ enlargement",
+    "Peritoneal fibrosis"
+   ],
+   "a": 1,
+   "e": "Shifting dullness indicates free intra-abdominal fluid. The fluid falls to the dependent flank on lying down, making that flank dull and the upper flank resonant. It is not due to liver capsule stretching or solid organ enlargement."
+  },
+  {
+   "q": "A 50-year-old woman with decompensated cirrhosis has total bilirubin 3.5 mg/dL, albumin 28 g/L, INR 1.8, mild ascites, and no encephalopathy. What is her Child-Pugh class?",
+   "o": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Child-Turcotte-Pugh A",
+    "Child-Turcotte-Pugh D"
+   ],
+   "a": 1,
+   "e": "Score 5-6 = Class A. This patient scores 2 (bilirubin) + 3 (albumin) + 2 (INR) + 1 (ascites) + 0 (encephalopathy) = 8 points, which is Class B (7-9). Class C is 10-15 points."
+  },
+  {
+   "q": "A patient with suspected liver disease has an INR of 1.7. What does this indicate regarding synthetic function?",
+   "o": [
+    "Severe synthetic dysfunction",
+    "Moderate synthetic dysfunction",
+    "Mild synthetic dysfunction",
+    "Renal failure",
+    "Vitamin K deficiency alone"
+   ],
+   "a": 2,
+   "e": "INR 1.7 indicates mild synthetic dysfunction (normal ~1.0). INR 1.5-2.5 is typically mild-moderate. Severe synthetic dysfunction is usually INR > 2.5 or 3.0 depending on guideline. It does not confirm renal failure or that vitamin K deficiency is the sole cause."
+  },
+  {
+   "q": "A patient with advanced cirrhosis undergoes paracentesis. Ascitic fluid shows a polymorphonuclear leukocyte count of 350 cells/mm³. What is the most likely diagnosis?",
+   "o": [
+    "Spontaneous bacterial peritonitis",
+    "Tuberculous peritonitis",
+    "Pancreatic ascites",
+    "Portal vein thrombosis",
+    "Hepatocellular carcinoma"
+   ],
+   "a": 0,
+   "e": "Ascitic fluid PMN count ≥ 250 cells/mm³ meets the diagnostic threshold for spontaneous bacterial peritonitis. The other options have different typical fluid findings or clinical contexts."
+  },
+  {
+   "q": "A patient with chronic Hepatitis C infection has a FibroScan result showing a liver stiffness measurement of 25 kPa. What does this indicate?",
+   "o": [
+    "Significant fibrosis/cirrhosis",
+    "Simple steatosis",
+    "Acute hepatitis",
+    "Normal liver architecture",
+    "Biliary obstruction"
+   ],
+   "a": 0,
+   "e": "A liver stiffness measurement of 25 kPa is consistent with significant fibrosis or cirrhosis (typically ≥ 20-25 kPa depending on the cutoff used). It does not indicate simple steatosis, acute hepatitis, normal architecture, or biliary obstruction."
+  },
+  {
+   "q": "A 55-year-old man with known cirrhosis presents with confusion and asterixis. Which intervention is most appropriate for initial management?",
+   "o": [
+    "Lactulose enema",
+    "Oral vancomycin",
+    "Intravenous metronidazole",
+    "Rifaximin tablet",
+    "Zinc supplementation"
+   ],
+   "a": 0,
+   "e": "Lactulose reduces blood ammonia by acidifying colonic contents and promoting ammonia excretion. Rectal administration acts faster in encephalopathy. Vancomycin and metronidazole are not first-line. Rifaximin is an add-on for recurrent cases. Zinc is adjunctive but not acute management."
+  },
+  {
+   "q": "A patient with decompensated cirrhosis and refractory ascites is being evaluated for large-volume paracentesis. Which parameter mandates concurrent albumin infusion?",
+   "o": [
+    "Ascites volume > 5 litres",
+    "Serum albumin < 25 g/L",
+    "INR > 1.5",
+    "Blood pressure < 90 mmHg",
+    "WBC count > 10 x10^9/L"
+   ],
+   "a": 1,
+   "e": "Large-volume paracentesis (>5L) requires albumin 6-8% (6-8 g/L) if serum albumin is < 25 g/L to prevent paracentesis-induced circulatory dysfunction. INR and BP are risk factors but do not mandate albumin by guidelines."
+  },
+  {
+   "q": "A 45-year-old woman with chronic hepatitis C presents with easy bruising and spider angiomata. Which finding confirms portal hypertension?",
+   "o": [
+    "Platelet count < 150 x10^9/L",
+    "Splenomegaly on ultrasound",
+    "Ascites on examination",
+    "Oesophageal varices on endoscopy",
+    "Caput medusae sign"
+   ],
+   "a": 3,
+   "e": "Oesophageal varices directly evidence portal hypertension. Low platelets and splenomegaly suggest its presence but are indirect. Ascites and caput medusae can occur without portal hypertension in other conditions."
+  },
+  {
+   "q": "A patient with cirrhosis and small ascites develops sudden right-sided pleuritic chest pain and shortness of breath. What is the most likely complication?",
+   "o": [
+    "Spontaneous bacterial peritonitis",
+    "Hepatorenal syndrome",
+    "Hepatopulmonary syndrome",
+    "Tension pneumothorax",
+    "Transudative pleural effusion rupture"
+   ],
+   "a": 4,
+   "e": "Rapid rupture of a transudative pleural effusion causes acute pleural symptoms. SBP presents with fever and abdominal signs. HRS involves renal failure without acute chest pain. Hepatopulmonary syndrome causes gradual dyspnoea."
+  },
+  {
+   "q": "A 60-year-old man with decompensated cirrhosis and Child-Pugh C is admitted with fever and abdominal distension. Which investigation should be performed immediately?",
+   "o": [
+    "Abdominal ultrasound",
+    "Blood cultures and ascitic fluid cell count and protein",
+    "CT scan of abdomen",
+    "Endoscopy",
+    "Liver function tests"
+   ],
+   "a": 1,
+   "e": "SPontaneous bacterial peritonitis (SBP) is a medical emergency. Ascitic fluid analysis (cell count, protein, Gram stain/culture) is the immediate diagnostic test. Blood cultures are also essential. Imaging and endoscopy are not first-line."
+  },
+  {
+   "q": "A patient with chronic liver disease and coagulopathy (INR 1.8) requires an urgent central line for vasopressor administration. Which factor carries the highest bleeding risk at the insertion site?",
+   "o": [
+    "INR > 1.5 alone",
+    "Platelet count < 50 x10^9/L",
+    "Anatomical distortion from ascites",
+    "Use of the internal jugular vein",
+    "Lack of ultrasound guidance"
+   ],
+   "a": 1,
+   "e": "Platelet count < 50 x10^9/L is the strongest independent risk factor for bleeding complications at central venous catheter insertion. INR elevation alone is less predictive if platelets are adequate. Ultrasound guidance reduces but does not eliminate risk from low platelets."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the pathophysiological mechanism by which chronic hepatitis B leads to cirrhosis",
+   "marks": 5,
+   "answer": "HBV integrates into hepatocyte DNA, producing viral proteins that trigger immune‑mediated cytotoxic T‑cell injury. Repeated necro‑inflammatory episodes stimulate hepatic stellate cell activation, collagen deposition and bridging fibrosis. Over years, fibrous septa replace normal parenchyma, forming regenerative nodules and disrupting vascular architecture, resulting in cirrhosis."
+  },
+  {
+   "q": "List three clinical signs that suggest decompensated cirrhosis and indicate the underlying physiologic change",
+   "marks": 5,
+   "answer": "1. Ascites – fluid accumulation from portal hypertension and hypoalbuminaemia. 2. Asterixis – flapping tremor due to impaired cerebral metabolism from ammonia. 3. Spider nevi – dilated capillaries from elevated estrogen levels secondary to reduced hepatic clearance."
+  },
+  {
+   "q": "What laboratory thresholds define Child‑Pugh class C cirrhosis",
+   "marks": 5,
+   "answer": "Bilirubin 50 µmol/L or more, albumin less than 20 g/L, INR greater than 2.3, presence of refractory ascites, and grade III–IV hepatic encephalopathy."
+  },
+  {
+   "q": "Describe two non‑invasive methods for staging liver fibrosis and their principle",
+   "marks": 5,
+   "answer": "1. Transient elastography – uses a shear wave generated by a probe; wave speed correlates with tissue stiffness, higher speed indicates advanced fibrosis. 2. Serum fibrosis panel (e.g., APRI) – combines AST level and platelet count; elevated AST and low platelets reflect portal hypertension and fibrosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, pathogenesis, clinical features, investigations, management and complications of alcoholic liver disease in low‑resource settings",
+   "marks": 20,
+   "answer": "**Aetiology (4 marks)** Alcoholic liver disease (ALD) results from chronic intake of ethanol exceeding 40 g/day for men and 20 g/day for women. In East African hospitals, unregulated local brews and binge drinking are common contributors. **Pathogenesis (4 marks)** Ethanol is metabolised to acetaldehyde, a toxic intermediate that forms protein adducts, generates oxidative stress and impairs mitochondrial function. Repeated injury activates hepatic stellate cells, leading to collagen deposition (steatosis → alcoholic hepatitis → fibrosis → cirrhosis). Nutritional deficiency and gut‑derived endotoxin further amplify inflammation. **Clinical Features (4 marks)** Early disease shows hepatomegaly and mild jaundice. Alcoholic hepatitis presents with fever, tender hepatomegaly, scleral icterus and a high AST:ALT ratio (≥2) with both enzymes <500 U/L. Chronic ALD progresses to ascites, spider nevi, palmar erythema, muscle wasting and hepatic encephalopathy. **Investigations (4 marks)** - Liver function tests: elevated bilirubin, low albumin, prolonged INR. - AST and ALT: AST typically 2–3 times ALT, both <500 U/L. - Full blood count: macrocytosis, thrombocytopenia. - Ultrasound: fatty infiltration, coarse echotexture, splenomegaly, portal vein dilation. - Non‑invasive fibrosis score (e.g., APRI) when biopsy unavailable. - Viral serology to exclude hepatitis B/C co‑infection. **Management (4 marks)** - Absolute abstinence; brief counselling, community support groups, and where possible, pharmacologic aid (e.g., baclofen) avoiding unavailable agents. - Nutritional rehabilitation with high‑protein, high‑calorie diet; - Evaluate for transplant eligibility; in low‑resource settings, prioritize those with MELD < 15 and strong social support. **Complications (4 marks)** - Portal hypertension leading to variceal bleeding, splenomegaly and hypersplenism. - Hepatocellular carcinoma, screened by ultrasound every six months. - Acute‑on‑chronic liver failure precipitated by infection or continued drinking. - Coagulopathy and renal dysfunction (hepatorenal syndrome). Overall, early detection, sustained abstinence and supportive care are essential to reduce mortality in resource‑limited environments."
+  },
+  {
+   "q": "Outline the diagnostic approach and management of a patient presenting with acute liver failure in a district hospital, including indications for referral",
+   "marks": 20,
+   "answer": "**Initial Assessment (4 marks)** Obtain rapid history: recent drug ingestion (paracetamol, traditional medicines), viral exposure, toxin exposure, and alcohol use. Perform focused exam for encephalopathy grade, jaundice, asterixis and signs of coagulopathy (bleeding). Record vital signs and urine output. **Laboratory Work‑up (4 marks)** - Full liver panel: bilirubin, ALT, AST, alkaline phosphatase, GGT. - Coagulation profile: INR; INR ≥ 2.0 suggests severe synthetic failure. - Serum ammonia (if available) to gauge encephalopathy risk. - Viral serology: hepatitis A IgM, hepatitis B surface antigen, hepatitis C antibody. - Metabolic screen: serum acetaminophen level (if within 24 h), serum lactate, glucose. - Renal function: creatinine, electrolytes. - Blood cultures if febrile. **Imaging (3 marks)** Bedside ultrasound to assess liver size, exclude biliary obstruction, detect ascites and evaluate portal vein flow. **Specific Diagnosis (3 marks)** Identify cause: acetaminophen toxicity (high level), acute viral hepatitis (positive IgM), autoimmune hepatitis (autoantibodies if feasible), or ischemic injury (hypotension history). In many low‑resource settings, a presumptive diagnosis is made based on history and basic labs. **Management (4 marks)** - Stabilise airway, breathing, circulation; intubate if encephalopathy grade III–IV. - Correct coagulopathy with fresh frozen plasma if invasive procedures required. - Maintain normoglycaemia; give dextrose 5 % infusion if glucose < 4 mmol/L. - Manage cerebral oedema: raise head of bed 30°, avoid hyperventilation, consider mannitol 0.5 g/kg if signs of raised intracranial pressure. - Treat infections promptly with broad‑spectrum antibiotics. - Monitor fluid balance; avoid fluid overload. **Indications for Referral (2 marks)** - INR ≥ 2.0 or worsening coagulopathy. - Grade III–IV encephalopathy. - Persistent metabolic acidosis or renal failure (creatinine ≥ 2 mg/dL). - Uncontrolled intracranial hypertension. - Need for liver transplantation evaluation. **Transfer Planning (3 marks)** Stabilise airway, secure IV access, start N‑acetylcysteine, correct hypoglycaemia, document all investigations and treatments, and arrange rapid transport with a receiving centre capable of intensive care and transplant services. Overall, prompt recognition, early N‑acetylcysteine, supportive care and timely referral are critical to improve survival in acute liver failure within district hospitals."
+  }
  ],
  "related": [
+  "Viral Hepatitis",
   "Cirrhosis",
-  "Hepatitis B",
-  "Hepatitis C",
-  "Alcoholic Liver Disease",
-  "Non-alcoholic Fatty Liver Disease",
-  "Portal Hypertension",
+  "Ascites",
   "Hepatic Encephalopathy",
-  "Jaundice"
+  "Child-Pugh Score",
+  "MELD Score",
+  "Alcoholic Liver Disease",
+  "Hepatocellular Carcinoma"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,167 +1,492 @@
 {
  "medical": true,
+ "clinicalScope": "Acid-base disorders in clinical practice",
+ "title": "Acid-Base Disorders: Pathology",
  "subject": "Pathology",
- "summary": "Acid‑base disorders are disturbances in blood pH caused by excess acid or loss of base. Clinicians must identify the primary disorder, assess compensation, and treat the underlying cause.",
+ "summary": "Acid-base disorders are abnormal body pH levels that disturb normal function. Clinically, they are disturbances in blood pH caused by excess acid or loss of base. Clinicians must identify the primary disorder, assess compensation, and treat the underlying cause.",
  "aka": [
-  "ABG disorders",
-  "pH imbalance",
-  "acid‑base imbalance"
+  "Acidemia",
+  "Alkalemia",
+  "Metabolic Acidosis",
+  "Metabolic Alkalosis",
+  "Respiratory Acidosis",
+  "Respiratory Alkalosis"
+ ],
+ "glance": [
+  {
+   "a": "Primary disorder",
+   "b": "Identify the primary acid-base disorder first"
+  },
+  {
+   "a": "Compensation",
+   "b": "Assess compensation to identify mixed disorders"
+  },
+  {
+   "a": "Treatment",
+   "b": "Treat the underlying cause, not just the pH"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Blood pH is tightly regulated (7.35‑7.45). A disorder is diagnosed by arterial blood gas (ABG) showing pH, PaCO₂, and HCO₃⁻ that do not fit normal compensation.",
+   "h": "Definition and classification",
+   "p": "Acid-base disorders are abnormalities in the body’s hydrogen ion concentration that disturb the normal pH range (7.35-7.45). If the measured response is outside the expected range, consider a second primary acid-base disorder.",
    "b": [
-    "pH < 7.35 = acidemia; pH > 7.45 = alkalemia",
-    "Primary disorder: the variable that is out of proportion to the others"
-   ],
+    "Acidemia is defined as a blood pH of 7.35 or less.",
+    "Alkalemia is defined as a blood pH of 7.45 or more.",
+    "The primary disorder is the variable that is out of proportion to the others.",
+    "Severity is classified as mild, moderate, or severe based on pH and clinical signs.",
+    "Mixed disorders occur when two primary disorders coexist, requiring careful analysis of all values.",
+    "Distinguish acidaemia from alkalaemia and identify the primary acid-base disorder."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Acid-base disorders are common in hospitalised patients, especially in low-resource settings where infectious diseases, malnutrition, and chronic conditions are prevalent. The pattern in Kenya and East Africa reflects these underlying health challenges.",
+   "b": [
+    "Acid-base disorders are common in hospitalised patients, especially in low-resource settings.",
+    "The pattern in Kenya and East Africa reflects infectious diseases, malnutrition, and chronic conditions.",
+    "Metabolic acidosis is frequently seen in severe malaria, sepsis, and diabetic ketoacidosis.",
+    "Respiratory disorders like COPD and pneumonia contribute significantly to respiratory acidosis.",
+    "Metabolic alkalosis is often associated with vomiting, diuretic use, and hyperaldosteronism.",
+    "Respiratory alkalosis is common in hyperventilation syndromes, pregnancy, and pulmonary embolism."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The causes of acid-base disorders are diverse, ranging from respiratory to metabolic origins. Risk factors include chronic lung diseases, renal dysfunction, gastrointestinal losses, and toxin exposure. In low-resource settings, infections and malnutrition are major contributors.",
+   "b": [
+    "Respiratory acidosis is caused by hypoventilation from COPD, opioid overdose, or severe asthma.",
+    "Respiratory alkalosis is caused by hyperventilation from anxiety, hypoxia, or pulmonary embolism.",
+    "Metabolic acidosis is caused by lactic acidosis, renal failure, or ingestion of acidic substances.",
+    "Metabolic alkalosis is caused by vomiting, diuretic use, or excessive bicarbonate administration.",
+    "Risk factors include chronic lung diseases, renal dysfunction, and gastrointestinal losses.",
+    "In low-resource settings, infections and malnutrition are major contributors to acid-base disturbances."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The pathogenesis involves an imbalance between acid production and elimination. Respiratory disorders alter CO2 levels, while metabolic disorders affect bicarbonate and other buffers. The body attempts to compensate, but mixed disorders can overwhelm these mechanisms.",
+   "b": [
+    "Respiratory acidosis develops when alveolar hypoventilation leads to CO2 retention and acidemia.",
+    "Respiratory alkalosis develops when alveolar hyperventilation leads to CO2 loss and alkalemia.",
+    "Metabolic acidosis develops when there is an excess of fixed acids or loss of bicarbonate.",
+    "Metabolic alkalosis develops when there is a loss of acid or gain of bicarbonate.",
+    "Compensation occurs via renal or respiratory adjustments to normalize pH.",
+    "Mixed disorders occur when two primary disorders coexist, complicating interpretation."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acid-base disorders are disturbances in blood pH caused by excess acid or loss of base. They affect the lungs, kidneys, brain, heart and blood vessels.",
+   "b": [
+    "Respiratory acidosis: hypoventilation raises arterial carbon dioxide, acidifying blood and dilating cerebral vessels.",
+    "Respiratory alkalosis: hyperventilation lowers carbon dioxide, alkalinising blood and constricting cerebral vessels.",
+    "Metabolic acidosis: excess acid or bicarbonate loss lowers pH, causing deep rapid breathing and possible organ hypoperfusion.",
+    "Metabolic alkalosis: excess bicarbonate or acid loss raises pH, reducing ventilation and potentially causing arrhythmias.",
+    "Compensation: kidneys retain or excrete bicarbonate; lungs adjust ventilation to restore pH toward 7.35-7.45.",
+    "Organs affected: brain causes confusion or coma, heart causes arrhythmia, lungs drive respiratory compensation."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms depend on the primary disorder and its severity. Severe pH changes can cause shock, coma or death.",
+   "b": [
+    "Respiratory acidosis: drowsiness, confusion, headache, breathlessness, reduced respiratory effort.",
+    "Respiratory alkalosis: light-headedness, tingling fingers or around mouth, cramps, palpitations, anxiety.",
+    "Metabolic acidosis: deep rapid breathing, nausea, vomiting, fatigue, confusion, low blood pressure in severe cases.",
+    "Metabolic alkalosis: muscle twitching, cramps, weakness, confusion, slow breathing, irregular heartbeat.",
+    "Mild pH 7.30-7.34 or 7.46-7.49 usually causes few symptoms.",
+    "Severe pH below 7.20 or above 7.55 can cause hypotension, coma, seizures or cardiac arrest."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about breathing, drug use, vomiting, diarrhoea, kidney disease and diabetes. Examine respiration, consciousness and fluid status.",
+   "b": [
+    "Respiratory rate and depth: slow shallow breathing suggests hypoventilation; fast deep breathing suggests compensation or primary respiratory alkalosis.",
+    "Neurological examination: drowsiness, confusion, tremor or coma indicates severe acid-base disturbance.",
+    "Cardiovascular examination: hypotension, weak pulses or arrhythmia may accompany severe acidosis or alkalosis.",
+    "Fluid status: dry mucous membranes and poor skin turgor suggest dehydration from vomiting or diarrhoea.",
+    "Drug history: opioids, sedatives or aspirin can cause respiratory or metabolic acid-base disorders.",
+    "Past history: COPD, asthma, renal failure, diabetes and severe infection are important risk factors."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Arterial blood gas with electrolytes identifies the primary disorder and compensation. Calculate anion gap to classify metabolic acidosis.",
    "t": [
     {
-     "a": "Arterial blood gas",
-     "b": "What is the primary acid‑base disturbance? – Determines pH, PaCO₂, HCO₃⁻ and whether compensation is appropriate"
+     "a": "Arterial blood gas pH",
+     "b": "Answers whether blood is acidaemic or alkalaemic. pH below 7.35 is acidaemia; pH above 7.45 is alkalaemia."
     },
     {
-     "a": "Serum electrolytes (Na⁺, Cl⁻, HCO₃⁻)",
-     "b": "Is there an anion‑gap metabolic acidosis? – Calculates AG = Na – (Cl + HCO₃); >12 mEq/L suggests unmeasured acids"
+     "a": "Arterial carbon dioxide pressure",
+     "b": "Answers whether the lungs are the primary cause. High carbon dioxide causes respiratory acidosis; low carbon dioxide causes respiratory alkalosis."
+    },
+    {
+     "a": "Bicarbonate concentration",
+     "b": "Answers whether the kidneys or metabolism are the primary cause. Low bicarbonate suggests metabolic acidosis; high bicarbonate suggests metabolic alkalosis."
+    },
+    {
+     "a": "Serum electrolytes and anion gap",
+     "b": "Answers the type of metabolic acidosis. Anion gap equals sodium minus chloride plus bicarbonate. A raised anion gap indicates unmeasured acids such as lactate or ketones."
+    },
+    {
+     "a": "Expected compensation",
+     "b": "Answers whether a second disorder is present. If the measured response is outside the expected range, consider a second primary acid-base disorder."
+    },
+    {
+     "a": "Blood glucose and ketones",
+     "b": "Answers whether diabetic ketoacidosis is present. High glucose with ketones supports diabetic ketoacidosis as a cause of metabolic acidosis."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acid-base disorders alter blood hydrogen ion concentration and pH outside 7.35-7.45. Identify the primary disturbance before treating compensation.",
+   "b": [
+    "Respiratory acidosis: hypoventilation raises PaCO2, seen in COPD, opioid overdose, severe asthma, chest injury.",
+    "Respiratory alkalosis: hyperventilation lowers PaCO2, seen in pain, anxiety, hypoxia, fever, early salicylate toxicity.",
+    "Metabolic acidosis: low bicarbonate from lactic acidosis, renal failure, diarrhoea, ketoacidosis, toxins.",
+    "Metabolic alkalosis: high bicarbonate from vomiting, diuretics, alkali intake, hypokalaemia.",
+    "Mixed disorders: more than one primary process, check expected compensation to detect.",
+    "Compensation only: pH normal with abnormal PaCO2 or bicarbonate, no primary disorder."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by pH deviation and the presence of organ dysfunction.",
+   "p": "Classify by pH and clinical signs to guide urgency. Severe derangement needs immediate airway and breathing support.",
    "b": [
-    "Mild: pH 7.30‑7.34 or 7.46‑7.49, no shock",
-    "Moderate: pH 7.20‑7.29 or 7.50‑7.55, tachypnea, altered mental status",
-    "Severe: pH < 7.20 or > 7.55, hypotension, coma"
+    "Mild: pH 7.30-7.34 or 7.46-7.49, no shock, usually stable.",
+    "Moderate: pH 7.20-7.29 or 7.50-7.55, tachypnea, altered mental status.",
+    "Severe: pH below 7.20 or above 7.55, hypotension, coma, risk of arrhythmia.",
+    "Acidaemia: pH below 7.35. Alkalaemia: pH above 7.45.",
+    "Compensation: expected change in the other variable, never overcorrects pH fully.",
+    "Anion gap: sodium minus chloride minus bicarbonate; high gap suggests unmeasured acids."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Identify the category (respiratory vs metabolic) then narrow to common etiologies, especially those seen in low‑resource settings.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause first; bicarbonate only for severe metabolic acidosis with pH below 7.1 after confirmation.",
    "b": [
-    "Respiratory acidosis – hypoventilation (COPD, opioid overdose, severe asthma)",
-    "Respiratory alkalosis – hyperventilation (pain, sepsis, high altitude, malaria fever)",
-    "High‑anion‑gap metabolic acidosis – diabetic ketoacidosis, sepsis, lactic acidosis, renal failure, toxic ingestions, severe malaria, TB meningitis",
-    "Normal‑anion‑gap metabolic acidosis – diarrhoea, renal tubular acidosis, excessive bicarbonate loss (drainage), chronic diarrhoea from cholera",
-    "Metabolic alkalosis – vomiting, nasogastric suction, diuretic overuse, antacid abuse, hyperaldosteronism"
+    "Check airway, breathing, circulation; give oxygen if hypoxaemic and monitor cardiac rhythm.",
+    "Correct dehydration, electrolytes, and glucose before focusing on pH.",
+    "Treat cause: fluids for shock, insulin for ketoacidosis, dialysis for renal failure or toxins.",
+    "Give bicarbonate only for severe metabolic acidosis pH below 7.1 after cause confirmed.",
+    "Ventilate or support breathing for respiratory failure causing acidosis or alkalosis.",
+    "Recheck arterial blood gas and electrolytes after each intervention to avoid overcorrection."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Symptoms reflect pH and the underlying disease.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Sodium bicarbonate is the main alkalinising drug; use cautiously because it can worsen hypokalaemia and cause alkalosis.",
    "b": [
-    "Acidemia: headache, nausea, Kussmaul breathing, lethargy, arrhythmias",
-    "Alkalemia: paresthesias, tetany, seizures, shallow rapid breathing"
+    "Sodium bicarbonate: mechanism raises plasma bicarbonate and buffers hydrogen ions.",
+    "Absorption: given intravenously in acute care; oral absorption variable and slow.",
+    "Metabolism: converted to carbon dioxide and water, exhaled by the lungs.",
+    "Elimination: renal excretion of excess bicarbonate; half-life short in clinical effect.",
+    "Adverse effects: metabolic alkalosis, hypokalaemia, hypernatraemia, tissue hypoxia.",
+    "Contraindications: severe metabolic or respiratory alkalosis, untreated hypokalaemia.",
+    "Interactions: increases elimination of weak acid drugs, reduces absorption of weak acids.",
+    "Monitor: arterial pH, bicarbonate, potassium, sodium, calcium, and clinical response."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Beyond ABG, targeted tests clarify the cause and assess organ impact.",
+   "h": "Complications and red flags",
+   "p": "Acid-base disorders are disturbances in blood pH caused by excess acid or loss of base. Severe pH changes can depress the heart and brain and must be treated urgently.",
    "b": [
-    "Serum lactate – distinguishes lactic acidosis",
-    "Blood glucose – screens for DKA",
-    "Renal function – evaluates uremic acidosis",
-    "Urine ketones – confirms ketoacidosis"
+    "pH below 7.20 or above 7.55 is severe acid-base disorder and can cause hypotension, coma, or cardiac arrest.",
+    "Red flags include altered consciousness, severe breathlessness, chest pain, seizures, or persistent vomiting.",
+    "Untreated metabolic acidosis can worsen shock, reduce heart contractility, and cause dangerous heart rhythms.",
+    "Respiratory alkalosis from hyperventilation may cause tingling in hands and around the mouth, carpal spasm, and faintness.",
+    "Mixed disorders occur when more than one primary process is present and compensation alone does not explain the results.",
+    "Check expected compensation; if the measured response is outside the expected range, suspect a second primary disorder."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, newborns, children, older people, and people with kidney, liver, or HIV disease need tailored assessment because normal values and compensation differ.",
+   "b": [
+    "Pregnancy causes a mild respiratory alkalosis with lower normal bicarbonate; arterial pH remains near 7.40.",
+    "Newborns and children have faster respiratory rates and different baseline bicarbonate; interpret values using age-specific ranges.",
+    "Older people may have blunted respiratory compensation and reduced kidney reserve, making mixed disorders more likely.",
+    "Chronic kidney disease reduces acid excretion and bicarbonate regeneration, commonly causing high anion gap metabolic acidosis.",
+    "Liver disease can cause respiratory alkalosis from hyperventilation and metabolic alkalosis from vomiting or diuretics.",
+    "HIV-related infections and medicines can cause lactic acidosis or renal tubular acidosis; review drug history carefully."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on avoiding the causes of acid-base disturbance and early detection in high-risk patients. Follow-up repeats blood gases and electrolytes until pH and the underlying cause improve.",
+   "b": [
+    "Primary prevention: manage diabetes, kidney disease, and lung disease; avoid toxin exposure and medication overdose.",
+    "Secondary prevention: check electrolytes and blood gases early in patients with vomiting, diarrhoea, sepsis, or breathing difficulty.",
+    "Tertiary prevention: treat the underlying cause, correct dehydration and electrolytes, and monitor for recurrence after discharge.",
+    "Vaccination is not specific to acid-base disorders but prevents infections such as pneumonia that can trigger respiratory failure.",
+    "Screening is not routine; test patients with risk factors or symptoms suggesting acid-base disturbance.",
+    "Public health measures include clean water, sanitation, sepsis care, and access to oxygen and basic laboratory testing."
    ],
    "t": [
     {
-     "a": "Serum lactate",
-     "b": "Is lactic acidosis present? – Elevated >2 mmol/L supports tissue hypoxia or sepsis"
+     "a": "Arterial blood gas with electrolytes",
+     "b": "Confirms pH, PaCO2, and bicarbonate; identifies primary disorder and whether compensation matches expected values."
     },
     {
-     "a": "Blood glucose",
-     "b": "Is hyperglycaemia driving metabolic acidosis? – >250 mg/dL suggests DKA"
-    },
-    {
-     "a": "Serum creatinine/BUN",
-     "b": "Is renal failure contributing? – High values indicate reduced acid excretion"
-    },
-    {
-     "a": "Urine ketones",
-     "b": "Are ketones present? – Positive dipstick supports ketoacidosis"
+     "a": "Anion gap calculation",
+     "b": "Sodium minus chloride minus bicarbonate; high gap suggests lactic acidosis, kidney failure, or toxin; normal gap suggests diarrhoea or renal tubular loss."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Uncorrected severe disorders can cause rapid deterioration.",
-   "b": [
-    "Severe acidemia (<7.20) → cardiovascular collapse, arrhythmias",
-    "Severe alkalemia (>7.55) → seizures, decreased cerebral blood flow",
-    "Persistent high anion gap despite treatment → ongoing toxin exposure or sepsis"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then correct the pH if life‑threatening.",
-   "b": [
-    "Ventilatory support for respiratory acidosis (intubation, adjust ventilator settings)",
-    "Treat sepsis, DKA, or toxin exposure promptly",
-    "IV sodium bicarbonate only for pH < 7.10 or severe hyperkalemia",
-    "Potassium replacement when correcting acidosis to avoid hypokalaemia"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Re‑check ABG after interventions and address chronic risk factors.",
-   "b": [
-    "Daily ABG or venous bicarbonate until stable",
-    "Educate patients on medication adherence (e.g., insulin, antiretrovirals)",
-    "Vaccinate against infections that precipitate acidosis (influenza, pneumococcus)"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic acid‑base disturbances.",
-   "b": [
-    "Sepsis‑induced hyperventilation vs primary respiratory alkalosis",
-    "Renal tubular acidosis vs diarrhoeal loss of bicarbonate"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
-   "b": [
-    "Mixed disorders can mask pH change; always calculate expected compensation",
-    "Low albumin lowers the anion gap – adjust AG = AG + (2.5 – albumin g/dL)",
-    "Peripheral venous blood gases may underestimate PaCO₂"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe acidemia or alkalemia with altered consciousness",
-  "Rapidly falling blood pressure or shock",
-  "New onset seizures or arrhythmias"
+  "pH below 7.20",
+  "pH above 7.55",
+  "altered mental status",
+  "hypotension",
+  "severe shortness of breath",
+  "chest pain",
+  "confusion"
  ],
  "faq": [
   {
-   "q": "Why is the anion gap useful?",
-   "a": "It separates metabolic acidosis caused by added acids from that caused by bicarbonate loss."
+   "q": "What is the normal arterial blood pH range?",
+   "a": "7.35 to 7.45."
   },
   {
-   "q": "Can a patient have both respiratory and metabolic disorders?",
-   "a": "Yes; mixed disorders are common and identified when compensation does not match the primary disturbance."
+   "q": "How do you tell acidaemia from alkalemia?",
+   "a": "pH below 7.35 is acidaemia; pH above 7.45 is alkalemia."
   },
   {
-   "q": "When is sodium bicarbonate indicated?",
-   "a": "Only when pH is <7.10, severe hyperkalaemia, or specific toxin ingestion; otherwise it may worsen intracellular acidosis."
+   "q": "When is bicarbonate given for metabolic acidosis?",
+   "a": "Only for severe metabolic acidosis with pH below 7.1 after confirming the cause and treating the underlying problem."
+  },
+  {
+   "q": "What does compensation mean?",
+   "a": "The body’s response that moves pH toward normal without fully correcting it."
+  },
+  {
+   "q": "Why calculate the anion gap?",
+   "a": "It helps classify metabolic acidosis and guides the search for the cause."
+  },
+  {
+   "q": "Can a patient have more than one primary acid-base disorder?",
+   "a": "Yes; mixed disorders occur when more than one primary process is present."
   }
  ],
  "exam": [
-  "Interpret an ABG showing pH 7.25, PaCO₂ 50 mmHg, HCO₃⁻ 22 mEq/L – identify the primary disorder and compensation.",
-  "Calculate the anion gap for Na⁺ 140, Cl⁻ 100, HCO₃⁻ 12, albumin 3 g/dL – state the type of metabolic acidosis.",
-  "List three common causes of high‑anion‑gap metabolic acidosis in a low‑resource setting."
+  "A patient has pH 7.28, PaCO2 55 mmHg, bicarbonate 28 mmol/L — identify the primary disorder and state whether compensation is present — primary respiratory acidosis with partial metabolic compensation because bicarbonate is raised but pH remains acidaemic",
+  "A patient has pH 7.50, PaCO2 30 mmHg, bicarbonate 22 mmol/L — identify the disorder — primary respiratory alkalosis with partial renal compensation because bicarbonate is low but pH remains alkalaemic",
+  "A patient has pH 7.20, PaCO2 35 mmHg, bicarbonate 12 mmol/L — calculate the anion gap if sodium is 140 and chloride is 100 — anion gap is 28, indicating high anion gap metabolic acidosis",
+  "A patient with diarrhoea has pH 7.30, bicarbonate 14, chloride 110, sodium 140 — what is the likely cause — normal anion gap metabolic acidosis from bicarbonate loss",
+  "A patient with opioid overdose has slow breathing and pH 7.25 — what is the mechanism — respiratory acidosis from hypoventilation causing carbon dioxide retention",
+  "A patient with aspirin overdose has pH 7.52 — what disorder is expected — mixed respiratory alkalosis from direct respiratory centre stimulation and metabolic acidosis from salicylate accumulation",
+  "A patient with vomiting has pH 7.49, bicarbonate 34 — what is the cause — metabolic alkalosis from loss of gastric acid and volume contraction",
+  "A patient with severe asthma has pH 7.32 and PaCO2 50 — what does this indicate — respiratory acidosis from air trapping and hypoventilation during severe exacerbation",
+  "A patient has pH 7.18, bicarbonate 6, PaCO2 20 — is compensation appropriate — expected PaCO2 is about 24 using Winter’s formula, so a concurrent respiratory alkalosis may be present",
+  "A patient with chronic kidney disease has pH 7.30 and bicarbonate 16 — what is the mechanism — reduced acid excretion and ammonium production causing normal or high anion gap metabolic acidosis",
+  "A patient with pH 7.22 and shock is being considered for bicarbonate — when is it indicated — generally only for severe metabolic acidosis with pH below 7.1 after treating the cause",
+  "A patient has pH 7.48, PaCO2 48, bicarbonate 34 — identify the disorder — primary metabolic alkalosis with respiratory compensation because hypoventilation raises PaCO2 but pH remains alkalaemic"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe asthma has pH 7.28, PaCO2 65 mmHg, bicarbonate 24 mmol/L. What is the primary disorder?",
+   "o": [
+    "Respiratory acidosis",
+    "Metabolic acidosis",
+    "Respiratory alkalosis",
+    "Metabolic alkalosis",
+    "Mixed disorder"
+   ],
+   "a": 0,
+   "e": "Low pH with high PaCO2 and normal bicarbonate indicates acute respiratory acidosis from hypoventilation. Bicarbonate has not yet risen, so there is no renal compensation or metabolic component."
+  },
+  {
+   "q": "A patient with persistent vomiting has pH 7.50, PaCO2 48 mmHg, bicarbonate 32 mmol/L. What is the primary disorder?",
+   "o": [
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Metabolic acidosis",
+    "Respiratory alkalosis",
+    "Mixed disorder"
+   ],
+   "a": 0,
+   "e": "High pH with high bicarbonate indicates metabolic alkalosis from loss of gastric acid. The raised PaCO2 is hypoventilation compensation, not a primary respiratory disorder."
+  },
+  {
+   "q": "A patient with diabetic ketoacidosis has pH 7.18, bicarbonate 10 mmol/L, PaCO2 22 mmHg. Expected PaCO2 using Winter's formula is 1.5 times bicarbonate plus 8, plus or minus 2. Is compensation appropriate?",
+   "o": [
+    "Yes",
+    "No, inadequate",
+    "No, excessive",
+    "Cannot tell",
+    "Mixed disorder"
+   ],
+   "a": 0,
+   "e": "Expected PaCO2 is 1.5 times 10 plus 8, equals 23, range 21 to 25. Measured 22 falls within range, so respiratory compensation is appropriate."
+  },
+  {
+   "q": "Which finding supports a raised anion gap metabolic acidosis rather than a normal anion gap metabolic acidosis?",
+   "o": [
+    "High lactate",
+    "Normal lactate with high chloride",
+    "Diarrhoea",
+    "Renal tubular acidosis",
+    "Pancreatic fistula"
+   ],
+   "a": 0,
+   "e": "High lactate adds unmeasured anions and raises the anion gap. Diarrhoea, renal tubular acidosis and pancreatic fistula cause bicarbonate loss with a normal anion gap."
+  },
+  {
+   "q": "A patient has pH 7.32, PaCO2 55 mmHg, bicarbonate 30 mmol/L. What does this indicate?",
+   "o": [
+    "Chronic respiratory acidosis with metabolic compensation",
+    "Acute respiratory acidosis",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis",
+    "Mixed disorder"
+   ],
+   "a": 0,
+   "e": "Low pH, high PaCO2 and high bicarbonate indicate chronic respiratory acidosis with renal bicarbonate retention. Acute respiratory acidosis would show little bicarbonate rise."
+  },
+  {
+   "q": "A patient has pH 7.48, PaCO2 30 mmHg, bicarbonate 18 mmol/L. What is the primary disorder?",
+   "o": [
+    "Metabolic acidosis",
+    "Respiratory alkalosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Mixed disorder"
+   ],
+   "a": 0,
+   "e": "High pH with low bicarbonate indicates primary metabolic acidosis. The low PaCO2 is hyperventilation compensation, not a primary respiratory alkalosis."
+  },
+  {
+   "q": "A patient with severe diarrhoea has pH 7.28, bicarbonate 14 mmol/L, and PaCO2 30 mmHg. What is the primary disorder and expected compensation?",
+   "o": [
+    "Metabolic acidosis with appropriate respiratory compensation",
+    "Metabolic acidosis with inadequate respiratory compensation",
+    "Respiratory alkalosis with metabolic compensation",
+    "Mixed metabolic acidosis and respiratory alkalosis",
+    "Normal acid-base status"
+   ],
+   "a": 0,
+   "e": "Low pH and low bicarbonate indicate primary metabolic acidosis. Expected PaCO2 equals 1.5 times bicarbonate plus 8, approximately 29 mmHg, matching the measured value. Diarrhoea causes bicarbonate loss. Respiratory alkalosis would show low PaCO2 as the primary abnormality."
+  },
+  {
+   "q": "A patient with opioid overdose has pH 7.30, PaCO2 65 mmHg, and bicarbonate 28 mmol/L. Which finding supports acute rather than chronic respiratory acidosis?",
+   "o": [
+    "Bicarbonate within 1 mmol/L of expected acute compensation",
+    "Bicarbonate elevated by 4 mmol/L per 10 mmHg PaCO2 rise",
+    "pH above 7.35",
+    "PaCO2 below 50 mmHg",
+    "Presence of hypoxaemia alone"
+   ],
+   "a": 0,
+   "e": "In acute respiratory acidosis, bicarbonate rises about 1 mmol/L for each 10 mmHg increase in PaCO2. A rise of 4 mmol/L per 10 mmHg suggests chronic compensation. Opioid hypoventilation causes CO2 retention and acidaemia."
+  },
+  {
+   "q": "A patient with severe metabolic acidosis has pH 7.08 and shock. What is the initial management priority?",
+   "o": [
+    "Give sodium bicarbonate immediately",
+    "Treat the underlying cause and restore perfusion",
+    "Start dialysis urgently",
+    "Administer oxygen only",
+    "Give intravenous fluids without checking electrolytes"
+   ],
+   "a": 1,
+   "e": "Bicarbonate is reserved for severe acidosis after cause confirmation and is not a substitute for treating shock, hypoxia, sepsis, renal failure, or toxin exposure. Restoring perfusion and treating the cause take priority. Dialysis is considered for refractory cases or specific toxins."
+  },
+  {
+   "q": "A pregnant patient presents with vomiting and pH 7.50, bicarbonate 32 mmol/L, PaCO2 45 mmHg. What is the likely disorder?",
+   "o": [
+    "Metabolic alkalosis from gastric acid loss",
+    "Respiratory alkalosis from pregnancy",
+    "Respiratory acidosis",
+    "Mixed disorder",
+    "Normal physiology"
+   ],
+   "a": 0,
+   "e": "High pH with high bicarbonate indicates primary metabolic alkalosis. Repeated vomiting loses hydrogen ions and chloride, causing contraction alkalosis. Pregnancy usually causes mild respiratory alkalosis with low PaCO2, not high bicarbonate."
+  },
+  {
+   "q": "A patient with diabetic ketoacidosis has pH 7.20, bicarbonate 10 mmol/L, and potassium 5.6 mmol/L. Before insulin, what electrolyte management is essential?",
+   "o": [
+    "Give potassium immediately",
+    "Check renal function and start potassium when levels fall below treatment threshold",
+    "Withhold all potassium",
+    "Give sodium bicarbonate routinely",
+    "Start insulin without electrolyte checks"
+   ],
+   "a": 1,
+   "e": "Insulin drives potassium into cells and can cause hypokalaemia even when initial levels are high. Renal function and serial potassium checks guide replacement. Bicarbonate is not routine unless severe acidosis meets criteria."
+  },
+  {
+   "q": "A patient with chronic obstructive pulmonary disease has pH 7.32, PaCO2 55 mmHg, and bicarbonate 30 mmol/L. How should oxygen be administered?",
+   "o": [
+    "High-flow oxygen to normalise oxygen saturation",
+    "Controlled low-flow oxygen targeting appropriate saturation",
+    "No oxygen therapy",
+    "Oxygen only if unconscious",
+    "Oxygen with bicarbonate"
+   ],
+   "a": 1,
+   "e": "Controlled oxygen avoids worsening CO2 retention in chronic hypercapnia. Target saturation is guided by local protocol and arterial blood gases. High-flow oxygen can suppress hypoxic drive and worsen acidosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has pH 7.28, PaCO2 55 mmHg, bicarbonate 28 mmol/L. Identify the primary disorder and state whether compensation is appropriate.",
+   "marks": 5,
+   "answer": "Primary respiratory acidaemia because pH is low and PaCO2 is high. Expected bicarbonate rise is about 1 mmol/L for each 10 mmHg rise in PaCO2 above 40 mmHg. A rise of 8 mmol/L suggests an additional metabolic alkalosis or inappropriate compensation."
+  },
+  {
+   "q": "A patient has pH 7.30, PaCO2 35 mmHg, bicarbonate 16 mmol/L. Calculate the anion gap if sodium is 140 mmol/L and chloride is 100 mmol/L.",
+   "marks": 5,
+   "answer": "Anion gap equals sodium minus chloride minus bicarbonate: 140 minus 100 minus 16 equals 24 mmol/L. This is a high anion gap metabolic acidosis. Common causes include lactic acidosis, ketoacidosis, renal failure and toxin ingestion."
+  },
+  {
+   "q": "A patient with severe vomiting has pH 7.50, PaCO2 45 mmHg, bicarbonate 32 mmol/L. Name the disorder and two expected clinical features.",
+   "marks": 5,
+   "answer": "Metabolic alkalosis from loss of gastric acid. Expected features include muscle twitching or cramps and confusion or reduced consciousness. Hypokalaemia and paradoxical aciduria may also occur if volume depletion persists."
+  },
+  {
+   "q": "A patient with diabetic ketoacidosis has pH 7.12 and bicarbonate 8 mmol/L. State when bicarbonate infusion is indicated and the main initial treatment.",
+   "marks": 5,
+   "answer": "Give bicarbonate only for severe metabolic acidosis with pH below 7.1 after confirming the cause. Main initial treatment is intravenous fluids and insulin to correct hyperglycaemia and ketosis, with potassium replacement guided by monitoring."
+  },
+  {
+   "q": "A patient has pH 7.48, PaCO2 30 mmHg, bicarbonate 22 mmol/L. Identify the disorder and two causes common in low-resource hospitals.",
+   "marks": 5,
+   "answer": "Respiratory alkalosis from primary hyperventilation with low PaCO2. Common causes include severe pneumonia, sepsis, anaemia, pain, anxiety and high altitude. Treat the underlying condition rather than the blood gas alone."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the approach to a patient with a suspected acid-base disorder, including classification, compensation, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Definition and normal range (4 marks)** Normal arterial pH is 7.35 to 7.45. Acidemia means pH below 7.35 and alkalaemia means pH above 7.45. Acidosis is a process that tends to lower pH, while alkalosis is a process that tends to raise pH. The primary disorder is identified by whether pH moves in the same direction as PaCO2 or bicarbonate. **Classification and common causes (4 marks)** Respiratory acidosis results from hypoventilation and raised PaCO2, seen in opioid overdose, severe asthma, COPD and chest wall weakness. Respiratory alkalosis results from hyperventilation and low PaCO2, seen in pneumonia, sepsis, pain, anxiety and high altitude. Metabolic acidosis results from acid gain or bicarbonate loss, seen in diarrhoea, renal failure, lactic acidosis and ketoacidosis. Metabolic alkalosis results from acid loss or bicarbonate gain, seen in prolonged vomiting and diuretic use. **Assessment of compensation (4 marks)** In respiratory acidosis, bicarbonate rises by about 1 mmol/L for each 10 mmHg rise in PaCO2 in acute states and about 4 mmol/L in chronic states. In respiratory alkalosis, bicarbonate falls by about 2 mmol/L for each 10 mmHg fall in PaCO2 acutely and about 5 mmol/L chronically. In metabolic acidosis, expected PaCO2 equals 1.5 times bicarbonate plus 8, plus or minus 2. In metabolic alkalosis, expected PaCO2 equals 0.7 times bicarbonate plus 20, plus or minus 5. If the measured value is outside the expected range, a second primary disorder is present. **Investigations (4 marks)** Measure arterial pH, PaCO2 and bicarbonate. Calculate anion gap as sodium minus chloride minus bicarbonate. A raised anion gap suggests lactic acidosis, ketoacidosis, renal failure or toxin. A normal anion gap metabolic acidosis suggests diarrhoea or renal tubular acidosis. Check electrolytes, glucose, renal function and oxygen saturation. Look for infection, dehydration and toxin exposure. **Management (2 marks)** Treat the underlying cause first. Give oxygen and support ventilation for respiratory failure. Correct dehydration and electrolyte abnormalities. Give bicarbonate only for severe metabolic acidosis with pH below 7.1 after confirming the cause. Monitor pH, electrolytes and clinical response frequently. **Complications (2 marks)** Untreated severe acidaemia can cause arrhythmias, reduced cardiac contractility, hypotension and coma. Severe alkalaemia can cause seizures, tetany, arrhythmias and reduced cerebral blood flow. Rapid over-correction with bicarbonate can cause alkalosis, hypokalaemia and tissue hypoxia."
+  }
  ],
  "related": [
-  "Respiratory physiology",
-  "Renal tubular acidosis",
-  "Diabetic ketoacidosis",
-  "Sepsis and lactic acidosis",
-  "Electrolyte disorders",
-  "Ventilator management"
+  "Arterial blood gas interpretation",
+  "Anion gap",
+  "Respiratory acidosis",
+  "Respiratory alkalosis",
+  "Metabolic acidosis",
+  "Metabolic alkalosis",
+  "Compensation in acid-base disorders",
+  "Winter's formula"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }
