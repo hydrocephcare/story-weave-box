@@ -1,123 +1,483 @@
 {
  "medical": true,
- "subject": "Microbiology & immunology",
- "summary": "Bronchoalveolar lavage (BAL) samples cells and fluid from the distal airways, allowing direct microbiologic and immunologic analysis of lung disease. It guides diagnosis of infections, interstitial lung disorders, and malignancy, especially when imaging is non‑specific.",
+ "clinicalScope": "Bronchoalveolar lavage (BAL) is a diagnostic procedure used to obtain lower respiratory tract samples for analysis of alveolar cells, fluid, and microorganisms, primarily in patients with diffuse lung disease or suspected infection.",
+ "title": "Bronchoalveolar Lavage",
+ "subject": "Medicine",
+ "summary": "Bronchoalveolar lavage (BAL) is a procedure where saline is instilled into a segment of the lung and then suctioned back to collect cells and fluid for analysis. It is used to diagnose diffuse lung diseases, infections, and malignancies when imaging or clinical assessment is inconclusive. The recovered sample allows quantitative cell counting, microbiologic culture, PCR, and cytologic examination.",
  "aka": [
-  "Bronchoalveolar wash"
+  "lung wash"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not organism-specific; used for cell and fluid analysis"
+  },
+  {
+   "a": "Spread",
+   "b": "N/A; diagnostic procedure, not infectious spread"
+  },
+  {
+   "a": "Key test",
+   "b": "Cell differential: macrophages >60%, lymphocytes indicate sarcoid or HP"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "N/A; diagnostic, not therapeutic"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "BAL is performed during bronchoscopy by instilling sterile saline into a subsegmental bronchus and retrieving the fluid. The sample reflects the cellular and microbial environment of the alveoli.",
+   "h": "Definition and classification",
+   "p": "Bronchoalveolar lavage (BAL) is an invasive diagnostic procedure instilling and retrieving saline from a bronchopulmonary segment to obtain lower respiratory tract cells and fluid. It is classified by technique: bronchoscopic (with visualization) versus non-bronchoscopic (blind) lavage, and by specimen type: cellular (cytology) versus acellular (fluid) analysis.",
    "b": [
-    "Provides quantitative cell counts (macrophages, neutrophils, lymphocytes, eosinophils).",
-    "Enables culture, PCR, antigen detection, and cytology."
-   ]
-  },
-  {
-   "h": "Features of the organism",
-   "p": "BAL does not describe a single organism; it is a diagnostic tool that can detect bacteria, fungi, viruses, and parasites directly from the lung.",
-   "b": [
-    "Cellular patterns (e.g., lymphocytosis) suggest specific interstitial diseases.",
-    "Microbial identification guides targeted therapy."
-   ]
-  },
-  {
-   "h": "Transmission and life cycle",
-   "p": "Not applicable – BAL is a sampling technique, not a pathogen."
-  },
-  {
-   "h": "Disease it causes",
-   "p": "BAL itself is safe; complications are rare and include transient hypoxia, bleeding, or bronchospasm.",
-   "b": [
-    "Risk higher in patients with severe hypoxemia or coagulopathy."
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Interpretation of BAL combines cellular differential, microbiology, and cytology to narrow the differential diagnosis.",
-   "b": [
-    "Lymphocytosis (>20%) points to sarcoidosis or hypersensitivity pneumonitis.",
-    "Neutrophil predominance (>50%) suggests bacterial pneumonia or acute lung injury.",
-    "Eosinophilia (>5%) indicates eosinophilic pneumonia or parasitic infection."
+    "BAL washes segmental airspace to collect alveolar lining fluid and cells",
+    "Cellular BAL includes quantitative differential cell counts",
+    "Non-bronchoscopic BAL is blind, used when bronchoscopy unavailable",
+    "Cell counts differentiate inflammatory, infectious, and neoplastic processes",
+    "Lymphocytosis suggests sarcoidosis or hypersensitivity pneumonitis",
+    "Neutrophilia suggests infection or acute lung injury"
    ],
    "t": [
     {
-     "a": "Cell differential count",
-     "b": "What type of inflammatory pattern is present? Guides toward interstitial vs. infectious etiologies."
+     "a": "Cell differential",
+     "b": "Macrophages normally >60%; lymphocytosis supports sarcoidosis or HP; neutrophilia suggests infection"
     },
     {
-     "a": "Gram stain & culture",
-     "b": "Is a bacterial pathogen present? Positive growth confirms infection; negative does not exclude atypical organisms."
-    },
-    {
-     "a": "Gomori methenamine silver (GMS) stain",
-     "b": "Are Pneumocystis jirovecii cysts seen? Positive result diagnoses PCP, especially in HIV or immunosuppressed patients."
-    },
-    {
-     "a": "PCR for viral DNA/RNA",
-     "b": "Is a viral pathogen (e.g., CMV, HSV) present? Positive PCR supports viral pneumonitis when other tests are negative."
-    },
-    {
-     "a": "Cytology",
-     "b": "Are malignant cells present? Detects primary lung cancer or metastases when imaging is inconclusive."
+     "a": "Microscopy",
+     "b": "Gram stain, fungal stain, or AFB stain identifies organisms if present"
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Management follows the identified cause; BAL results direct antimicrobial choice, immunosuppression, or oncologic therapy.",
+   "h": "Epidemiology",
+   "p": "BAL is performed globally whenever diffuse parenchymal lung disease is suspected and imaging is non‑diagnostic. In East Africa, BAL is used to evaluate suspected tuberculosis, fungal infections (e.g., aspergillosis), and sarcoidosis in HIV‑positive and HIV‑negative patients. The procedure carries risk in resource‑limited settings without bronchoscopy support.",
    "b": [
-    "Bacterial infection → empiric β‑lactam ± macrolide, then narrow based on culture.",
-    "Pneumocystis jirovecii → high‑dose trimethoprim‑sulfamethoxazole; adjunct steroids if PaO2 <70 mmHg.",
-    "Sarcoidosis with lymphocytosis → systemic corticosteroids; consider steroid‑sparing agents if chronic.",
-    "Hypersensitivity pneumonitis → antigen avoidance, corticosteroids for severe disease."
+    "BAL indicated for diffuse interstitial lung disease when HRCT non‑diagnostic",
+    "East Africa: high yield for TB and endemic fungal diagnostics",
+    "HIV prevalence increases BAL use for PCP and atypical infections",
+    "Non‑bronchoscopic BAL used in peripheral hospitals without scopes",
+    "Bronchoscopic BAL requires trained pulmonologist and sterile equipment",
+    "Repeat BAL not routinely needed unless initial result non‑diagnostic"
+   ],
+   "t": [
+    {
+     "a": "Indication",
+     "b": "Diffuse lung disease with inconclusive imaging; TB, fungal, sarcoid screening in endemic areas"
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams and clinical reasoning.",
+   "h": "Aetiology and risk factors",
+   "p": "The indication for BAL arises from clinical scenarios where lower airway diagnosis is needed. Common aetiologies identified via BAL include infectious organisms (mycobacteria, fungi, viruses) and non‑inflammatory conditions (sarcoidosis, autoimmune lung disease). Risk factors prompting BAL are structural lung disease, immunosuppression, and persistent unexplained dyspnea or infiltrates.",
    "b": [
-    "BAL lymphocytosis >20% = sarcoidosis or HP; differentiate by exposure history and CD4/CD8 ratio.",
-    "GMS‑positive cysts in BAL = Pneumocystis pneumonia, common in HIV, transplant, steroids.",
-    "Neutrophil‑rich BAL with positive culture = typical bacterial pneumonia; consider anaerobes in aspiration."
+    "Sarcoidosis: CD4+ T‑cell mediated granulomatous inflammation",
+    "Hypersensitivity pneumonitis: immune response to organic antigens",
+    "Tuberculosis: mycobacterial infection, acid‑fast stain positive",
+    "Invasive aspergillosis: filamentous fungus in immunocompromised hosts",
+    "Immunosuppression (HIV, transplant) increases pathogen yield",
+    "Occupational exposures (birds, farming) risk hypersensitivity pneumonitis"
+   ],
+   "t": [
+    {
+     "a": "Organism identified",
+     "b": "Stain/PCR result guides anti‑TB or antifungal therapy"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "BAL is performed when clinical suspicion for diffuse lung disease persists despite imaging. Instilled saline dissolves alveolar surfactant and dislodges cells from the alveolar wall and lumen. Retrieval yields cellular material whose composition reflects the underlying pathology: macrophage predominance in health, lymphocytosis in granulomatous or immune‑mediated disease, neutrophilia in acute infection or injury.",
+   "b": [
+    "Saline instillation loosens alveolar epithelial cells and surfactant layer",
+    "Retrieved fluid contains macrophages, lymphocytes, neutrophils, eosinophils",
+    "Macrophage count normally dominates (>60% of nucleated cells)",
+    "Lymphocytosis (>20%) suggests sarcoidosis or hypersensitivity pneumonitis",
+    "Neutrophilia (>60%) suggests bacterial pneumonia or acute injury",
+    "Eosinophilia raises drug reaction or eosinophilic pneumonia consideration"
+   ],
+   "t": [
+    {
+     "a": "Cell type predominance",
+     "b": "Guides differential: lymphocytic vs neutrophilic vs eosinophilic patterns"
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Bronchoalveolar lavage (BAL) samples cells and fluid from the distal airways, allowing direct analysis of lung disease. It reveals alveolar inflammation and helps differentiate between infectious, interstitial, and neoplastic processes.",
+   "b": [
+    "Alveolar macrophages dominate normal lavage fluid",
+    "Lymphocytosis suggests sarcoidosis or hypersensitivity pneumonitis",
+    "Neutrophilia indicates bacterial pneumonia or acute inflammation",
+    "Eosinophilia points to eosinophilic pneumonia or drug reaction",
+    "Fibroblastic proliferation indicates organizing pneumonia pattern",
+    "Tissue biopsy may be needed if cytology is non‑diagnostic"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with respiratory symptoms that often fail to respond to standard antibiotics. Symptoms depend on the underlying process but typically involve the lungs primarily.",
+   "b": [
+    "Dyspnoea on exertion or at rest in chronic cases",
+    "Non‑productive cough lasting weeks to months",
+    "Fever may be present in infectious aetiologies",
+    "Weight loss suggests malignancy or chronic infection",
+    "Basal crackles or reduced air entry on auscultation",
+    "Clubbing may develop in chronic interstitial disease"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed occupational and environmental history is essential, as many aetiologies are linked to exposures. Systemic review should exclude connective tissue disease or drug triggers.",
+   "b": [
+    "Ask about farming, bird exposure, or chemical fumes",
+    "Query recent travel or tuberculosis contact",
+    "Review medication list for possible drug-induced lung injury",
+    "Assess for systemic symptoms like joint pain or rash",
+    "Examine for signs of chronic hypoxia or cor pulmonale",
+    "Look for rash or oral ulcers suggesting autoimmune cause"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "BAL fluid analysis is the cornerstone investigation, supplemented by imaging and serology. Interpretation relies on cell differentials and microbiological studies.",
+   "b": [
+    "Total cell count: normal <200,000 cells/mL",
+    "Macrophages should be >80% of nucleated cells",
+    "Lymphocytosis: >20% or >15% with CD4/CD8 ratio <1",
+    "Neutrophilia: >60% suggests bacterial infection",
+    "Eosinophilia: >5% suggests eosinophilic processes",
+    "Microbiology: Gram stain, PCR, culture for TB and fungi"
+   ],
+   "t": [
+    {
+     "a": "BAL cell differential",
+     "b": "Lymphocytosis supports sarcoidosis or HP; neutrophils indicate infection; eosinophils suggest drug reaction or eosinophilic pneumonia"
+    },
+    {
+     "a": "Microbiology stains/PCR",
+     "b": "Identifies organisms; AFB for TB, fungal PCR, viral PCR as indicated"
+    },
+    {
+     "a": "CD4/CD8 ratio",
+     "b": "Low ratio (<1) favors sarcoidosis; high ratio favors HP or infection"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Bronchoalveolar lavage (BAL) is used to investigate diffuse lung disease when imaging is non‑specific. It differentiates inflammatory, infectious, and neoplastic processes by analysing cellular and biochemical profiles from the distal airways.",
+   "b": [
+    "Lymphocytosis suggests sarcoidosis or hypersensitivity pneumonitis",
+    "Neutrophilia points to bacterial pneumonia or acute inflammation",
+    "Eosinophilia indicates eosinophilic pneumonia or drug reaction",
+    "Mixed cell picture can occur in tuberculosis or fungal infections",
+    "Rarely, malignant cells suggest primary or metastatic lung cancer",
+    "Blood contamination yields high squamous cell and neutrophil counts"
+   ],
+   "t": [
+    {
+     "a": "Cell differential",
+     "b": "Lymphocytosis >20% supports sarcoidosis or HP; neutrophils >70% suggests infection; eosinophils >5% indicate eosinophilic processes"
+    }
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "BAL cellularity and microbiology help assess disease severity and guide staging in interstitial lung disease. Quantitative cell counts and pathogen detection define prognosis and treatment urgency.",
+   "b": [
+    "Total cell count >150x10⁶/L indicates significant inflammation",
+    "Lymphocyte percentage >20% suggests sarcoidosis or chronic hypersensitivity pneumonitis",
+    "Neutrophil predominance may signal severe infection or acute lung injury",
+    "Eosinophil count >5% warrants exclusion of drug reaction or eosinophilic granulomatosis with polyangiitis",
+    "Microbiology results (PCR, culture) determine if active infection requires urgent therapy",
+    "Abnormal cytology or high protein may indicate alveolar proteinosis or malignancy"
+   ],
+   "t": [
+    {
+     "a": "BAL fluid protein",
+     "b": ">30 g/L suggests alveolar proteinosis; lower levels in typical ILD"
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "BAL findings direct targeted management. If infection is confirmed, antimicrobial therapy is started; if an inflammatory cause is likely, immunosuppression or further imaging may be required.",
+   "b": [
+    "If bacterial pathogen identified, initiate appropriate antibiotics based on sensitivity",
+    "If mycobacteria suspected, start empirical anti-tuberculosis treatment while awaiting culture",
+    "If fungal elements seen, begin antifungals and request specific staining",
+    "For lymphocytic BAL without clear cause, repeat HRCT and consider surgical biopsy",
+    "If eosinophilia present, review drug history and consider stopping offending agent",
+    "Supportive care includes oxygen, physiotherapy, and treatment of underlying condition"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "BAL-directed therapy relies on drug classes that target the likely aetiology. Choices depend on organism or inflammatory pathway identified from lavage cellularity and stains.",
+   "b": [
+    "First-line antituberculosis drugs (isoniazid, rifampicin, pyrazinamide, ethambutol): inhibit bacterial cell wall synthesis; good tissue penetration; hepatotoxicity monitored via LFTs; rifampicin induces CYP450 interactions",
+    "broad-spectrum antibiotics (e.g., ceftriaxquinolone): cover atypical and typical bacteria; beta-lactam or protein synthesis inhibition; monitor renal function for nephrotoxicity",
+    "Antifungals (e.g., fluconazole or amphotericin B): ergosterol synthesis inhibition; amphotericin B nephrotoxic; fluconazole oral absorption variable; monitor hepatic enzymes",
+    "Corticosteroids (prednisone): suppress inflammation; mechanism via glucocorticoid receptor; metabolism hepatic; monitor blood glucose, blood pressure, and infection risk",
+    "Antifibrotics (pirfenidone, nintedanib): slow interstitial lung disease progression; pirfenidone metabolism hepatic, photosensitivity; nintedanib CYP3A4 interactions; monitor GI intolerance",
+    "Supportive mucolytics (e.g., N‑acetylcysteine): antioxidant; oral absorption; monitor for bronchospasm in asthmatics"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Bronchoalveolar lavage samples cells and fluid from the distal airways to help diagnose lung disease. Serious complications are uncommon but can be life-threatening.",
+   "b": [
+    "Bleeding may occur, especially with low platelets or anticoagulants; monitor for coughing blood or falling oxygen.",
+    "Pneumothorax can follow airway injury; sudden breathlessness and reduced breath sounds are red flags.",
+    "Hypoxaemia may develop during or after the procedure; continuous pulse oximetry is required.",
+    "Fever after lavage may indicate procedure-related infection or airway irritation.",
+    "Bronchospasm can occur in reactive airways; wheeze and chest tightness need prompt treatment.",
+    "Airway obstruction from secretions or oedema may require suction and oxygen support."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Patient factors alter the risk and timing of bronchoalveolar lavage. Decisions should balance diagnostic need against procedural safety.",
+   "b": [
+    "Pregnancy: perform only when benefits clearly outweigh risks; use minimal sedation and monitor oxygen closely.",
+    "Breastfeeding: procedure is generally compatible; discuss any sedative exposure with the care team.",
+    "Newborns and children: use specialist paediatric anaesthesia and appropriately sized equipment.",
+    "Older people: higher risk of hypoxaemia and arrhythmia; assess cardiac and respiratory reserve first.",
+    "Kidney disease: correct coagulation problems and review anticoagulants before the procedure.",
+    "Liver disease: assess clotting function and portal hypertension-related bleeding risk before lavage.",
+    "HIV: BAL is often needed to diagnose Pneumocystis pneumonia and other opportunistic lung infections."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on reducing procedural harm and acting on the underlying diagnosis. Follow-up depends on the condition found on lavage.",
+   "b": [
+    "Primary prevention: assess coagulation, oxygen status and airway risk before scheduling lavage.",
+    "Secondary prevention: monitor oxygen and breathing during and after the procedure to detect complications early.",
+    "Tertiary prevention: treat the diagnosed infection, inflammation or malignancy to prevent progression.",
+    "Vaccination: no vaccine is specific to bronchoalveolar lavage itself.",
+    "Screening: not applicable; BAL is a diagnostic test, not a population screening tool.",
+    "Public health: safe bronchoscopy practice reduces cross-infection in low-resource hospitals."
+   ],
+   "t": [
+    {
+     "a": "Post-procedure oxygen saturation",
+     "b": "Falling saturation after BAL suggests bleeding, pneumothorax or airway obstruction and needs urgent review."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypoxemia (SpO2 <85% on room air) after BAL",
-  "Massive hemoptysis or uncontrolled bleeding",
-  "Rapid respiratory deterioration despite therapy"
+  "Worsening shortness of breath",
+  "Fever with productive cough",
+  "Confusion or drowsiness"
  ],
  "faq": [
   {
-   "q": "Can BAL replace a lung biopsy?",
-   "a": "BAL can provide a diagnosis in many infections and interstitial diseases, but tissue biopsy is needed when cellular patterns are non‑diagnostic or malignancy is suspected."
+   "q": "What does BAL diagnose?",
+   "a": "Infections, interstitial lung disease, sarcoidosis, and malignancy when imaging is unclear."
   },
   {
-   "q": "What if culture facilities are unavailable?",
-   "a": "Send the sample for PCR or antigen testing, which are less dependent on culture; if none are possible, treat empirically based on clinical picture."
+   "q": "Is BAL painful?",
+   "a": "Mild discomfort; local anaesthetic and sedation are used."
   },
   {
-   "q": "Why is the CD4/CD8 ratio useful?",
-   "a": "A high ratio (>3.5) supports sarcoidosis, while a low ratio (<1) favors hypersensitivity pneumonitis."
+   "q": "How are results interpreted?",
+   "a": "Cell counts, microbiology, and cytology guide diagnosis; lymphocytosis suggests sarcoid or hypersensitivity pneumonitis."
   }
  ],
  "exam": [
-  "Explain how BAL cell differentials help differentiate sarcoidosis from hypersensitivity pneumonitis.",
-  "List the microbiologic stains and tests performed on BAL fluid to diagnose Pneumocystis jirovecii pneumonia.",
-  "Describe the immediate complications of BAL and the steps to manage them."
+  "What is the role of BAL in suspected PCP? — Indicated when initial investigations are inconclusive; used for RT-PCR or microscopy on induced sputum or BAL fluid.",
+  "How does BAL lymphocytosis support a diagnosis of sarcoidosis? — Lymphocytosis, particularly CD4/CD8 ratio >3.5, supports sarcoidosis in the right clinical context.",
+  "What organisms can BAL reliably detect? — Mycobacteria, fungi, Pneumocystis jirovecii, and viral agents; culture and PCR depend on clinical suspicion.",
+  "When is transbronchial biopsy preferred over BAL? — When HRCT is non-diagnostic and a tissue diagnosis is needed for interstitial lung disease.",
+  "Why is bronchoalveolar lavage considered the gold standard for PCP diagnosis? — It provides direct access to alveolar spaces for sensitive microscopy and PCR.",
+  "What cellular components are quantified in a BAL differential? — Macrophages, neutrophils, lymphocytes, and eosinophils; proportions guide etiological classification.",
+  "How should a BAL sample be handled for microbiology? — Sent for Gram stain, fungal culture, mycobacterial culture, and PCR as indicated by clinical context.",
+  "What findings in BAL fluid suggest hypersensitivity pneumonitis? — Lymphocytosis, often with a CD4/CD8 ratio <1, in the appropriate exposure history.",
+  "When is BAL avoided or delayed? — In unstable haemodynamics, severe coagulopathy, or uncorrected severe hypoxaemia requiring intubation.",
+  "Describe the technique and purpose of BAL in interstitial lung disease workup. — Instillation of saline into a segment, retrieval for cell analysis; helps distinguish inflammatory from fibrotic patterns.",
+  "What are the risks of BAL in a resource-limited setting? — Bleeding, infection, and hypoxaemia; minimise with careful patient selection and basic monitoring."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old farmer presents with progressive dyspnoea and dry cough. HRCT shows diffuse ground-glass opacities. Bronchoalveolar lavage reveals lymphocytosis >25%. Which diagnosis is most likely?",
+   "o": [
+    "Tuberculosis",
+    "Sarcoidosis",
+    "Community-acquired pneumonia",
+    "Lung cancer",
+    "Pulmonary oedema"
+   ],
+   "a": 1,
+   "e": "Lymphocytosis >25% on BAL strongly suggests sarcoidosis or hypersensitivity pneumonitis. Tuberculosis typically shows neutrophilia or mixed cells. Pneumonia usually shows neutrophilia. Lung cancer and pulmonary oedema are not associated with this lymphocytic pattern."
+  },
+  {
+   "q": "A 45-year-old HIV-positive patient with fever and cough. Sputum smear is negative. Which specimen is the gold standard for PCP diagnosis when initial tests are inconclusive?",
+   "o": [
+    "Sputum culture",
+    "Induced sputum or BAL",
+    "Chest X-ray alone",
+    "Serology",
+    "Arterial blood gas"
+   ],
+   "a": 1,
+   "e": "Induced sputum or BAL is recommended for PCP diagnosis when initial investigations are inconclusive. Sputum culture is not the standard. Chest X-ray alone is insufficient for microbiological confirmation. Serology and ABG are not diagnostic tests for PCP."
+  },
+  {
+   "q": "Which statement regarding BAL fluid analysis in interstitial lung disease is correct?",
+   "o": [
+    "BAL is non-invasive and performed at bedside without sedation",
+    "BAL lymphocytosis >25% supports diagnosis of sarcoidosis or HP",
+    "BAL neutrophilia is typical of sarcoidosis",
+    "BAL eosinophilia rules out hypersensitivity pneumonitis",
+    "BAL cell counts are not useful in ILD work-up"
+   ],
+   "a": 1,
+   "e": "BAL lymphocytosis >25% is a recognised feature supporting the diagnosis of sarcoidosis and hypersensitivity pneumonitis. BAL is minimally invasive, often performed with local anaesthesia. Neutrophilia is not typical of sarcoidosis. Eosinophilia can be seen in some ILDs and does not rule out HP. Cell counts are very useful in ILD investigation."
+  },
+  {
+   "q": "A patient with suspected interstitial lung disease undergoes BAL. Results show 45% macrophages, 30% lymphocytes, 15% neutrophils, and 5% eosinophils. What is the most likely interpretation?",
+   "o": [
+    "Acute bacterial pneumonia",
+    "Sarcoidosis",
+    "Eosinophilic pneumonia",
+    "Pulmonary haemorrhage",
+    "Normal finding"
+   ],
+   "a": 1,
+   "e": "A lymphocyte-predominant pattern (lymphocytes >25%) is characteristic of sarcoidosis and hypersensitivity pneumonitis. Bacterial pneumonia typically shows neutrophil predominance. Eosinophilic pneumonia would show >25% eosinophils. Pulmonary haemorrhage often shows neutrophilia and red blood cells. This cell distribution is not normal."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with suspected PCP has a negative rapid test. Which is the most appropriate next investigation?",
+   "o": [
+    "Repeat chest X-ray in 2 weeks",
+    "Induced sputum or BAL for PCR/microscopy",
+    "Empiric antibiotics only",
+    "CT scan of the chest",
+    "Pulmonary function tests"
+   ],
+   "a": 1,
+   "e": "When initial investigations are inconclusive, induced sputum or BAL should be used for PCP diagnosis using stains or PCR. Repeat CXR delays diagnosis. Empiric antibiotics cover bacteria, not PCP. CT scan and PFTs are not first-line diagnostic tests for PCP confirmation."
+  },
+  {
+   "q": "Which finding on BAL fluid microscopy would most strongly suggest a diagnosis of hypersensitivity pneumonitis rather than sarcoidosis?",
+   "o": [
+    "Lymphocytosis >25%",
+    "Neutrophilia >50%",
+    "Eosinophilia >25%",
+    "Granulomas on cytology",
+    "Abundant hemosiderin-laden macrophages"
+   ],
+   "a": 2,
+   "e": "Eosinophilia >25% on BAL is a recognised feature that can help differentiate hypersensitivity pneumonitis from sarcoidosis. Both sarcoidosis and HP can show lymphocytosis. Granulomas are typical of sarcoidosis, not typically seen on BAL cytology. Hemosiderin-laden macrophages suggest alveolar haemorrhage. Neutrophilia suggests infection or acute process."
+  },
+  {
+   "q": "A 35-year-old HIV-negative patient presents with progressive dyspnoea and dry cough. HRCT shows diffuse interstitial infiltrates. BAL fluid shows lymphocytosis (45%). Which diagnosis is most likely?",
+   "o": [
+    "Tuberculosis",
+    "Community-acquired pneumonia",
+    "Hypersensitivity pneumonitis",
+    "Lung cancer",
+    "Pulmonary edema"
+   ],
+   "a": 2,
+   "e": "Lymphocytosis >20% in BAL strongly supports interstitial lung disease, especially hypersensitivity pneumonitis. Tuberculosis typically shows neutrophilia or mixed cells. Pneumonia typically shows neutrophilia. Lung cancer and edema do not typically present with isolated lymphocytosis."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with suspected PCP has a negative initial rapid test. Which specimen is most appropriate for confirmatory diagnosis?",
+   "o": [
+    "Serum creatinine",
+    "Induced sputum",
+    "Peripheral blood smear",
+    "Stool sample",
+    "Urine pregnancy test"
+   ],
+   "a": 1,
+   "e": "Induced sputum or BAL may be needed for PCP diagnosis if initial investigations are inconclusive. Serum, blood smear, stool, and urine are not standard specimens for PCP confirmation."
+  },
+  {
+   "q": "A patient undergoing BAL for suspected sarcoidosis shows lymphocytosis. What is the typical lymphocyte percentage that supports this diagnosis?",
+   "o": [
+    "<5%",
+    "5-10%",
+    "15-20%",
+    ">20%",
+    ">50%"
+   ],
+   "a": 3,
+   "e": "BAL lymphocytosis is typically defined as >20% lymphocytes. A count of 5-10% is non-specific. <5% makes sarcoidosis unlikely. The >20% threshold is a well-established criterion."
+  },
+  {
+   "q": "A patient with suspected hypersensitivity pneumonitis undergoes BAL. Which finding is most characteristic?",
+   "o": [
+    "Neutrophilia >70%",
+    "Eosinophilia >25%",
+    "Lymphocytosis >20%",
+    "Macrophage predominance <10%",
+    "Absence of cells"
+   ],
+   "a": 2,
+   "e": "Lymphocytosis >20% is a characteristic BAL finding in hypersensitivity pneumonitis. Neutrophilia suggests infection. Eosinophilia >25% suggests eosinophilic pneumonia. Macrophage predominance is normal in healthy controls."
+  },
+  {
+   "q": "A 45-year-old farmer presents with breathlessness and fever. BAL is performed. Which finding would suggest an infectious rather than an inflammatory etiology?",
+   "o": [
+    "Lymphocytosis predominance",
+    "Neutrophilia predominance",
+    "Pure macrophage population",
+    "Mixed lymphocyte and macrophage population",
+    "Eosinophil predominance"
+   ],
+   "a": 1,
+   "e": "Neutrophilia predominance in BAL fluid is suggestive of bacterial infection or acute inflammation. Lymphocytosis predominance is more characteristic of sarcoidosis or hypersensitivity pneumonitis. A pure macrophage population is seen in healthy individuals or some interstitial lung diseases."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define bronchoalveolar lavage and state its main diagnostic purpose.",
+   "marks": 5,
+   "answer": "Bronchoalveolar lavage instills sterile saline into a distal airway segment via bronchoscope and aspirates it. It recovers cells and fluid for microbiologic, immunologic and cytologic analysis. It helps diagnose infection, interstitial lung disease and malignancy when imaging is non-specific."
+  },
+  {
+   "q": "Name three laboratory analyses possible on bronchoalveolar lavage fluid.",
+   "marks": 5,
+   "answer": "Differential cell count including macrophages, neutrophils, lymphocytes and eosinophils; microbiologic culture; PCR or antigen detection; cytology for malignant cells."
+  },
+  {
+   "q": "Give one indication for bronchoalveolar lavage in suspected Pneumocystis pneumonia.",
+   "marks": 5,
+   "answer": "When induced sputum or initial respiratory testing is inconclusive and the patient has immune suppression with hypoxaemia and diffuse infiltrates."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe bronchoalveolar lavage: technique, diagnostic uses, interpretation, safety and role in low-resource settings.",
+   "marks": 20,
+   "answer": "**Definition and technique (4 marks)** Bronchoalveolar lavage is a bronchoscopic procedure in which sterile saline is instilled into a selected distal airway segment and gently aspirated. The returned fluid contains cells, secretions and particulate material from alveoli and bronchioles. It is performed through a flexible bronchoscope under local anaesthesia with sedation, or rigid bronchoscopy under anaesthesia when required. **Diagnostic uses (5 marks)** BAL guides diagnosis of pneumonia including Pneumocystis pneumonia when induced sputum is inconclusive, tuberculosis and other infections through culture, smear, PCR and antigen testing. It evaluates interstitial lung disease such as sarcoidosis and hypersensitivity pneumonitis, where lymphocytosis may support the diagnosis. It also aids cytologic assessment for malignancy when imaging is non-specific. **Interpretation (4 marks)** Results include differential cell counts of macrophages, neutrophils, lymphocytes and eosinophils. Lymphocytosis supports sarcoidosis or hypersensitivity pneumonitis. Neutrophilia may indicate infection or alveolar haemorrhage. Eosinophilia suggests drug reaction, parasitic disease or eosinophilic pneumonia. Microbiologic studies identify organisms and guide treatment. **Safety and complications (3 marks)** Complications include transient hypoxaemia, fever, bleeding, bronchospasm and rare pneumothorax. Patients are monitored for oxygen saturation and respiratory distress during and after the procedure. Anticoagulants are reviewed beforehand where services allow. **Role in low-resource settings (4 marks)** BAL is invasive and requires bronchoscopy, trained operators, suction, oxygen and laboratory support. It is reserved for cases where less invasive tests such as induced sputum, chest imaging and smear microscopy are insufficient. Where available, it improves diagnostic accuracy and reduces unnecessary empirical treatment."
+  }
  ],
  "related": [
+  "Sarcoidosis",
+  "Hypersensitivity pneumonitis",
+  "Pneumocystis jirovecii pneumonia",
+  "Interstitial lung disease",
+  "Transbronchial biopsy",
+  "High-resolution computed tomography",
   "Bronchoscopy",
-  "Transbronchial lung biopsy",
-  "High‑resolution CT of the chest",
-  "Pulmonary alveolar proteinosis",
-  "Acute respiratory distress syndrome",
-  "HIV‑associated opportunistic infections"
+  "Lymphocytic interstitial pneumonia"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

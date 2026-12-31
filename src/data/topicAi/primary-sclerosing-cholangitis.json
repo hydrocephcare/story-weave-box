@@ -1,170 +1,464 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Primary sclerosing cholangitis is a chronic, immune‑mediated disease of the intra‑ and extra‑hepatic bile ducts that leads to progressive fibrosis and beading on imaging. It is strongly linked to ulcerative colitis and presents with cholestatic liver enzyme elevation and pruritus.",
+ "clinicalScope": "A chronic fibro-inflammatory disease of the bile ducts, often linked to ulcerative colitis, leading to progressive liver damage.",
+ "title": "Primary Sclerosing Cholangitis",
+ "subject": "Medicine",
+ "summary": "Plain language: A long-term illness causing inflammation and scarring of the bile ducts inside and outside the liver, often found with colitis. Technical: A chronic cholestatic disorder characterized by progressive obliterative fibrosis and segmental dilation of both intrahepatic and extrahepatic bile ducts, frequently associated with inflammatory bowel disease.",
  "aka": [],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Autoimmune/idiopathic, not infectious"
+  },
+  {
+   "a": "Spread",
+   "b": "Not contagious; familial clustering occurs"
+  },
+  {
+   "a": "Key test",
+   "b": "MRCP showing beaded strictures"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Ursodeoxycholic acid for biochemical improvement"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "PSC is defined by chronic inflammation, obliterative fibrosis, and segmental dilation of bile ducts, producing a characteristic beaded appearance on cholangiography. Diagnosis requires a cholestatic pattern of liver enzymes, imaging evidence of ductal irregularity, and exclusion of other cholestatic diseases.",
+   "h": "Definition and classification",
+   "p": "Primary sclerosing cholangitis is a chronic fibro-inflammatory disease of the intrahepatic and extrahepatic bile ducts, often associated with ulcerative colitis. It progresses to biliary stricturing, cirrhosis, and increased risk of cholangiocarcinoma.",
    "b": [
-    "Cholestatic liver enzymes (↑ALP, ↑γ‑GT)",
-    "Beaded ducts on MRCP or ERCP"
+    "A chronic cholestatic disorder of unknown exact cause",
+    "Associated strongly with ulcerative colitis in most cases",
+    "Can present as isolated small-duct PSC",
+    "Classified by duct involvement: large-duct or small-duct",
+    "Progresses to cirrhosis in a significant minority",
+    "Not a vascular or neoplastic primary disease"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "PSC occurs worldwide but shows geographic and demographic variation; it is more common in Northern Europe and North America. In East Africa, it is less frequently reported but under-recognized.",
+   "b": [
+    "More common in Northern Europe and North America",
+    "Slight male predominance (M:F ~2:1)",
+    "Often diagnosed in 3rd to 5th decades of life",
+    "Strong association with ulcerative colitis (70% of PSC patients)",
+    "Rare in pure African cohorts without IBD association",
+    "Under-diagnosed in low-resource settings due to limited MRCP access"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The exact cause is unknown, but a combination of genetic susceptibility and environmental triggers is implicated. Immune dysregulation against biliary antigens in the setting of mucosal barrier breakdown is a leading hypothesis.",
+   "b": [
+    "Strong genetic link to HLA class II haplotypes",
+    "Almost universal association with ulcerative colitis",
+    "p-ANCA positivity in ~65-80% of cases",
+    "Smoking appears protective against PSC development",
+    "Family clustering suggests polygenic inheritance",
+    "Environmental triggers may include infections or toxins"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The disease begins with immune-mediated injury to the biliary epithelium, leading to inflammation, fibrosis, and eventual stricture formation. This obstructs bile flow, causing cholestasis and progressive liver damage.",
+   "b": [
+    "Initial immune attack on biliary epithelial cells",
+    "Release of profibrogenic cytokines (TGF-β, IL-13)",
+    "Obliterative fibrosis narrows the bile duct lumen",
+    "Segmental dilation occurs proximal to strictures",
+    "Progressive cholestasis elevates alkaline phosphatase and GGT",
+    "Stasis promotes bacterial overgrowth and cholangitis episodes"
+   ]
+  },
+  {
+   "h": "Clinical presentation",
+   "p": "Patients typically present with fatigue, itching, and jaundice due to progressive cholestasis. The onset is often insidious, and symptoms may precede diagnosis of associated ulcerative colitis.",
+   "b": [
+    "Fatigue is the most common presenting symptom",
+    "Generalised pruritus from bile salt deposition",
+    "Jaundice indicates advancing biliary obstruction",
+    "Right upper quadrant discomfort or fullness",
+    "Xanthomas may develop in severe cholestasis",
+    "Associated colitis may be asymptomatic or cause diarrhea"
+   ]
+  },
+  {
+   "h": "Examination and investigation",
+   "p": "Diagnosis relies on imaging demonstrating characteristic biliary changes, supported by laboratory findings and histological correlation. MRCP is the gold standard non-invasive test.",
+   "b": [
+    "MRCP shows multifocal strictures and dilatations ('beading')",
+    "ERCP with brushings if cytology needed for strictures",
+    "Liver biochemistry: raised alkaline phosphatase and GGT",
+    "p-ANCA supports diagnosis but is not confirmatory",
+    "Liver biopsy shows concentric fibrosis and obliterative phlebitis",
+    "ERCP carries risk of post-procedural pancreatitis"
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Conditions that mimic PSC on imaging or laboratory grounds must be excluded to avoid mismanagement. A structured differential is essential before labelling a case.",
+   "b": [
+    "IgG4-related sclerosing cholangitis (responds to steroids)",
+    "Primary biliary cholangitis (anti-mitochondrial antibody positive)",
+    "AIDS-related cholangiopathy (OIs in immunocompromised)",
+    "Cryptogenic organizing pneumonia (can mimic beading)",
+    "Hilar cholangiocarcinoma (must exclude malignancy)",
+    "Drug-induced liver injury from agents like mitotane"
+   ]
+  },
+  {
+   "h": "Management and monitoring",
+   "p": "There is no cure; management focuses on symptom control, complication prevention, and surveillance for malignancy. Referral to a hepatologist is mandatory. Ursodeoxycholic acid is used to improve biochemistry.",
+   "b": [
+    "Lifestyle: avoid alcohol, maintain nutrition",
+    "Surveillance colonoscopy every 1-2 years if UC present",
+    "Annual CA19-9 and MRCP for cholangiocarcinoma screening",
+    "ERCP for stenting in symptomatic dominant strictures",
+    "Liver transplantation for end-stage cirrhosis with good survival"
+   ]
+  },
+  {
+   "h": "Complications and special groups",
+   "p": "PSC carries risks of biliary sepsis, malnutrition, and cholangiocarcinoma. Patients with concomitant ulcerative colitis have increased colorectal cancer risk. Pregnancy is generally well-tolerated but requires close monitoring.",
+   "b": [
+    "Cholangitis presents with fever, RUQ pain, jaundice",
+    "Increased risk of cholangiocarcinoma (lifelong surveillance needed)",
+    "Osteoporosis and fat-soluble vitamin deficiencies",
+    "Portal hypertension may develop with cirrhosis",
+    "Pregnancy outcomes generally favorable with monitoring",
+    "Children with PSC need growth and puberty assessment"
+   ]
+  },
+  {
+   "h": "Follow-up and prevention",
+   "p": "Long-term follow-up is required to monitor liver function, detect complications early, and adjust surveillance intervals. There are no proven primary prevention strategies due to the idiopathic nature.",
+   "b": [
+    "Regular liver biochemistry every 3-6 months",
+    "Repeat MRCP if symptoms change or new strictures",
+    "Colorectal cancer surveillance per IBD guidelines",
+    "Vaccinations hepatitis A & B if liver function impaired",
+    "Avoid hepatotoxic drugs where possible",
+    "Stop smoking to reduce associated cancer risk"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Primary sclerosing cholangitis is a chronic fibro-inflammatory disease affecting both intrahepatic and extrahepatic bile ducts, leading to progressive obliterative fibrosis and segmental dilation. Grossly, the ducts show irregular strictures and saccular dilatations causing the characteristic \"beading\" appearance. Microscopically, there is lymphoplasmacytic infiltration, fibrosis, and concentric obliterative changes of the bile duct epithelium.",
+   "b": [
+    "Fibro-inflammatory disease of intrahepatic and extrahepatic bile ducts",
+    "Progressive obliterative fibrosis and segmental dilation of ducts",
+    "Grossly: irregular strictures and saccular dilatations causing \"beading\"",
+    "Microscopically: lymphoplasmacytic infiltration and concentric fibrosis",
+    "Epithelial changes include obliteration and irregular regeneration",
+    "Associated with inflammatory bowel disease, particularly ulcerative colitis"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients typically present with progressive fatigue, pruritus, and jaundice due to cholestasis. Signs of chronic liver disease may appear later. The disease course is variable, with periods of stability punctuated by acute exacerbations often triggered by infection.",
+   "b": [
+    "Progressive fatigue and pruritus are common early symptoms",
+    "Jaundice results from impaired bile flow and cholestasis",
+    "Signs of chronic liver disease may develop in advanced disease",
+    "Variable course with acute exacerbations often linked to infection",
+    "Associated ulcerative colitis may present with bloody diarrhea",
+    "Hepatomegaly may be present; later signs include ascites or encephalopathy"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed history should enquire about inflammatory bowel disease symptoms, prior abdominal surgeries, and family history of liver disease. Examination may reveal features of chronic liver disease, pruritic skin changes, and right upper quadrant discomfort. Systemic symptoms may be subtle initially.",
+   "b": [
+    "Enquire about inflammatory bowel disease symptoms and diarrhea",
+    "Prior abdominal surgeries or endoscopic procedures history",
+    "Family history of primary sclerosing cholangitis or liver disease",
+    "Examination for pruritic skin excoriations and chronic liver signs",
+    "Right upper quadrant examination may reveal hepatomegaly or tenderness",
+    "Systemic symptoms like fatigue may precede objective signs"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory findings typically show elevated alkaline phosphatase and gamma-glutamyl transferase, reflecting cholestasis. Liver function tests may vary. Imaging is key for diagnosis. The table below details the interpretation of key tests.",
+   "b": [
+    "Elevated alkaline phosphatase and GGT suggest cholestasis pattern",
+    "MRCP shows characteristic multifocal strictures and dilatations \"beading\"",
+    "p-ANCA positive in approximately 70% of patients",
+    "CA19-9 elevation raises suspicion for cholangiocarcinoma",
+    "Liver biopsy shows fibrosis and obliterative cholangitis if diagnosis uncertain",
+    "Associated ulcerative colitis requires colonoscopic surveillance"
    ],
    "t": [
     {
-     "a": "Serum alkaline phosphatase",
-     "b": "Is the patient cholestatic? ↑ALP suggests cholestasis."
+     "a": "Alkaline phosphatase",
+     "b": "Question: Is there cholestasis? Result: Elevated levels (>2.5x ULN) support diagnosis"
     },
     {
-     "a": "Serum γ‑GT",
-     "b": "Confirms cholestasis; ↑γ‑GT supports bile duct injury."
+     "a": "Gamma-glutamyl transferase",
+     "b": "Question: Supports cholestasis pattern? Result: Elevated, often proportionate to ALP"
     },
     {
      "a": "MRCP",
-     "b": "Shows beaded ducts; confirms PSC when combined with labs."
+     "b": "Question: Bile duct anatomy? Result: Multifocal strictures and dilatations \"beading\" pattern diagnostic"
     },
     {
-     "a": "Autoimmune serology (ANA, ASMA)",
-     "b": "Rules out autoimmune hepatitis; negative in most PSC."
+     "a": "p-ANCA",
+     "b": "Question: Associated autoimmune feature? Result: Positive in ~70%, supports but not diagnostic"
     },
     {
-     "a": "Hepatitis serology (HBV, HCV)",
-     "b": "Excludes viral hepatitis as cause of cholestasis."
+     "a": "Liver biopsy",
+     "b": "Question: Histological confirmation? Result: Fibrosis and obliterative cholangitis confirms diagnosis"
+    },
+    {
+     "a": "CA19-9",
+     "b": "Question: Exclude cholangiocarcinoma? Result: Elevated levels warrant urgent imaging"
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The Mayo Risk Score and the Mayo Clinic staging system stratify prognosis based on bilirubin, albumin, INR, and variceal bleeding history. Early stages have normal bilirubin; advanced stages show cirrhosis and portal hypertension.",
+   "p": "Disease severity is assessed by liver biochemistry, imaging findings, and clinical decompensation; there is no universally accepted histologic staging system for PSC.",
    "b": [
-    "Mayo Risk Score (bilirubin, albumin, INR, varices)"
+    "Risk of progression correlates with alkaline phosphatase levels persistently above 1.5 times upper limit normal",
+    "Imaging surveillance with MRCP every 1-2 years detects new strictures or dilatations",
+    "Liver biopsy may show florid duct lesions but does not reliably predict clinical course",
+    "Patients with associated ulcerative colitis require colonoscopic surveillance every 1-3 years",
+    "Development of cirrhosis manifests as ascites, encephalopathy, or variceal bleeding",
+    "Cholangiocarcinoma risk warrants surveillance with CA19-9 and periodic cross-sectional imaging"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "PSC’s exact cause is unknown, but it is considered an autoimmune process often triggered by gut‑liver axis dysregulation. The strongest association is with ulcerative colitis.",
+   "h": "Management, step by step",
+   "p": "Management is supportive and directed at complications; there is no disease-modifying therapy that alters the natural history of PSC.",
    "b": [
-    "Ulcerative colitis (70% of PSC)",
-    "Autoimmune dysregulation",
-    "Possible bacterial translocation from gut"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report fatigue, pruritus, and jaundice. Physical exam may reveal scleral icterus, hepatomegaly, and signs of portal hypertension. Extra‑intestinal manifestations include uveitis and inflammatory arthritis.",
-   "b": [
-    "Chronic fatigue",
-    "Pruritus",
-    "Jaundice"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "A stepwise work‑up confirms cholestasis, excludes mimics, and assesses liver damage. In low‑resource settings, basic biochemistry and ultrasound can guide further testing.",
-   "t": [
-    {
-     "a": "Serum bilirubin",
-     "b": "Is the patient jaundiced? ↑Total bilirubin indicates cholestasis."
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Detects biliary dilation and liver parenchyma; useful when MRCP unavailable."
-    },
-    {
-     "a": "Serum albumin",
-     "b": "Assesses synthetic function; low albumin predicts cirrhosis."
-    },
-    {
-     "a": "INR",
-     "b": "Evaluates clotting; prolonged INR suggests advanced liver disease."
-    },
-    {
-     "a": "Endoscopic retrograde cholangiopancreatography (ERCP)",
-     "b": "Provides definitive ductal imaging and allows therapeutic intervention if needed."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "PSC can progress to cirrhosis, portal hypertension, cholangiocarcinoma, and liver failure. Sudden worsening of jaundice, ascites, or encephalopathy warrants urgent care.",
-   "b": [
-    "Rapid rise in bilirubin",
-    "New ascites",
-    "Encephalopathy"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "No disease‑modifying therapy exists; management focuses on treating associated ulcerative colitis, preventing complications, and monitoring for cholangiocarcinoma. Ursodeoxycholic acid may improve liver enzymes but does not alter prognosis.",
-   "b": [
-    "Ursodeoxycholic acid (improves ALP)",
-    "Infliximab or azathioprine for active UC",
-    "Endoscopic dilation for symptomatic strictures",
-    "Regular surveillance colonoscopy for UC"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Patients require yearly liver function tests, imaging, and colonoscopy. Lifestyle measures include avoiding hepatotoxic drugs and maintaining a healthy diet.",
-   "b": [
-    "Annual LFTs",
-    "MRCP every 1–2 years",
-    "Colonoscopy every 1–2 years"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Other cholestatic liver diseases such as primary biliary cholangitis, drug‑induced cholestasis, and viral hepatitis can mimic PSC.",
-   "b": [
-    "Primary biliary cholangitis (anti‑M2 antibodies)",
-    "Drug‑induced cholestasis (e.g., amoxicillin‑clavulanate)",
-    "Hepatitis B/C"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Serum ALP can be elevated in bone disease; γ‑GT may be normal in early PSC. Imaging may miss early ductal changes if low‑resolution modalities are used.",
-   "b": [
-    "Bone disease ↑ALP",
-    "Early PSC may have normal γ‑GT"
+    "Fat-soluble vitamin deficiencies should be corrected with oral supplementation as needed",
+    "Endoscopic dilation or stenting addresses symptomatic biliary strictures when feasible",
+    "Liver transplantation is indicated for decompensated cirrhosis or intractable complications",
+    "Antibiotic treatment is reserved for acute cholangitis with fever, rigors, and rising bilirubin"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden increase in jaundice",
-  "New ascites",
-  "Altered mental status",
-  "Unexplained weight loss"
+  "Worsening jaundice or confusion",
+  "New abdominal pain or fever",
+  "Signs of gastrointestinal bleeding",
+  "Rapidly worsening liver function"
  ],
  "faq": [
   {
-   "q": "Is PSC inherited?",
-   "a": "Most cases are sporadic; a small percentage may have a family history, but no clear inheritance pattern."
+   "q": "Is PSC linked to inflammatory bowel disease?",
+   "a": "Yes, about 70% of PSC patients have ulcerative colitis, and about 4% of ulcerative colitis patients have PSC."
   },
   {
-   "q": "Can PSC be cured?",
-   "a": "There is no cure; treatment focuses on managing complications and monitoring for cancer."
+   "q": "What does PSC do to the bile ducts?",
+   "a": "It causes progressive inflammation, fibrosis, and segmental dilation leading to multifocal strictures and the characteristic 'beaded' appearance on imaging."
   },
   {
-   "q": "Does PSC always cause liver failure?",
-   "a": "Many patients remain asymptomatic for years; only a subset progress to cirrhosis or liver failure."
+   "q": "Can PSC turn into cancer?",
+   "a": "Yes, PSC increases the risk of cholangiocarcinoma and colorectal cancer, requiring regular surveillance."
   }
  ],
  "exam": [
-  "Explain why ulcerative colitis is the most common associated disease with PSC.",
-  "Describe the imaging findings that differentiate PSC from primary biliary cholangitis.",
-  "Outline the surveillance strategy for cholangiocarcinoma in a patient with PSC."
+  "What is the key histological and imaging feature of PSC? — Inflammation, obliterative fibrosis, and segmental dilation of both intrahepatic and extrahepatic bile ducts with multifocal strictures and dilatations ('beading') on MRCP",
+  "Which demographic and IBD association is characteristic of PSC? — Typically presents in 3rd-5th decades, M:F 2:1, and is strongly associated with ulcerative colitis (70% of PSC patients have UC)",
+  "Why is ursodeoxycholic acid not routinely recommended for PSC? — Current guidelines do not support its use as it has not shown benefit in altering disease progression",
+  "What cancer surveillance is required for PSC patients? — Regular surveillance for cholangiocarcinoma and colorectal cancer, especially in those with associated ulcerative colitis",
+  "How does PSC present clinically? — Progressive fatigue, pruritus, and jaundice, with signs of chronic liver disease developing over time",
+  "What laboratory finding is most characteristic of PSC? — Elevated alkaline phosphatase, often with isolated cholestatic pattern",
+  "Which non-invasive test is preferred for initial evaluation of PSC? — MRCP is the imaging modality of choice to demonstrate characteristic beading and strictures",
+  "What is the role of p-ANCA in PSC diagnosis? — p-ANCA may be present in a subset of patients but is not diagnostic and should not be used as a standalone diagnostic test",
+  "What is the mainstay of management for PSC? — Specialist-led care focusing on surveillance, management of complications, and liver transplantation for end-stage disease",
+  "How does PSC differ from other causes of chronic liver disease? — Its hallmark is the combination of multifocal biliary strictures and dilatations ('beading') without an obstructive cause like stones",
+  "What is the prognosis for PSC? — A chronic progressive disease that may lead to cirrhosis and liver failure, with variable course and risk of biliary complications"
  ],
- "related": [
-  "Ulcerative colitis",
-  "Primary biliary cholangitis",
-  "Cholangiocarcinoma",
-  "Autoimmune hepatitis",
-  "Portal hypertension"
+ "mcqs": [
+  {
+   "q": "A 32-year-old man with ulcerative colitis presents with progressive fatigue and pruritus. Labs show elevated alkaline phosphatase. MRCP reveals multifocal strictures and dilatations. What is the most likely diagnosis?",
+   "o": [
+    "Primary biliary cholangitis",
+    "Primary sclerosing cholangitis",
+    "Autoimmune hepatitis",
+    "Choledocholithiasis",
+    "Hepatitis C infection"
+   ],
+   "a": 1,
+   "e": "PSC is a fibro-inflammatory disease of both intrahepatic and extrahepatic bile ducts, classically associated with ulcerative colitis. MRCP shows the characteristic 'beaded' pattern of strictures and dilatations. Alkaline phosphatase is typically the most elevated liver enzyme."
+  },
+  {
+   "q": "Which extraintestinal feature is most strongly associated with primary sclerosing cholangitis?",
+   "o": [
+    "Primary biliary cholangitis overlap",
+    "Inflammatory bowel disease",
+    "Systemic lupus erythematosus",
+    "Sjögren's syndrome",
+    "Rheumatoid arthritis"
+   ],
+   "a": 1,
+   "e": "Approximately 70% of PSC patients have associated ulcerative colitis, and about 4% of ulcerative colitis patients have PSC. This strong association makes IBD the most significant extraintestinal feature."
+  },
+  {
+   "q": "A patient with known primary sclerosing cholangitis presents with new-onset right upper quadrant pain. Which investigation is most appropriate to assess for cholangiocarcinoma?",
+   "o": [
+    "Serum ALT and AST",
+    "CA 19-9 tumor marker",
+    "Abdominal ultrasound",
+    "Liver biopsy",
+    "ERCP with biopsy"
+   ],
+   "a": 1,
+   "e": "CA 19-9 is the most useful tumor marker for cholangiocarcinoma surveillance in PSC patients. While ERCP with biopsy is definitive, non-invasive tumor marker monitoring is the initial recommended step."
+  },
+  {
+   "q": "Laboratory findings in primary sclerosing cholangitis typically show which pattern of enzyme elevation?",
+   "o": [
+    "Predominantly ALT and AST elevation",
+    "Isolated bilirubin elevation",
+    "Predominantly alkaline phosphatase and GGT elevation",
+    "Marked transaminitis with normal alk phos",
+    "Elevated amylase and lipase"
+   ],
+   "a": 2,
+   "e": "PSC characteristically presents with elevation of alkaline phosphatase and gamma-glutamyl transferase (GGT), reflecting cholestasis. Transaminases may be mildly elevated but are not the dominant pattern."
+  },
+  {
+   "q": "A 35-year-old woman with primary sclerosing cholangitis presents with jaundice. Which finding on MRCP would suggest malignant transformation?",
+   "o": [
+    "Uniform biliary dilation",
+    "Single dominant stricture",
+    "Beaded appearance with multiple strictures",
+    "Calcium deposits in bile ducts",
+    "Portal vein thrombosis"
+   ],
+   "a": 1,
+   "e": "A single dominant stricture within the biliary tree is the most common radiologic feature associated with cholangiocarcinoma development in PSC patients, warranting biopsy."
+  },
+  {
+   "q": "Which extraintestinal manifestation commonly coexists with primary sclerosing cholangitis and may precede liver disease diagnosis?",
+   "o": [
+    "Psoriatic arthritis",
+    "Inflammatory bowel disease",
+    "Systemic sclerosis",
+    "Dermatomyositis",
+    "Vasculitis"
+   ],
+   "a": 1,
+   "e": "Ulcerative colitis is present in approximately 70% of PSC patients and may precede the diagnosis of primary sclerosing cholangitis by years. This association is stronger than any other extraintestinal manifestation."
+  },
+  {
+   "q": "A 35-year-old man with ulcerative colitis presents with pruritus and jaundice. MRCP shows multifocal strictures and dilatations. Which feature is most characteristic of this condition?",
+   "o": [
+    "Diffuse hepatic steatosis on ultrasound",
+    "Isolated elevation of ALT >3x ULN",
+    "Characteristic 'beading' of bile ducts",
+    "Gallbladder wall thickening >4mm",
+    "Pancreatic duct calcifications"
+   ],
+   "a": 2,
+   "e": "PSC characteristically causes multifocal strictures and dilatations of the bile ducts, producing a 'bearded' or 'beading' appearance on MRCP. Diffuse steatosis, isolated ALT elevation, gallbladder thickening, or pancreatic calcifications are not typical features."
+  },
+  {
+   "q": "Which extraintestinal manifestation is most strongly associated with Primary Sclerosing Cholangitis?",
+   "o": [
+    "Rheumatoid arthritis",
+    "Primary biliary cholangitis overlap",
+    "Ulcerative colitis",
+    "Systemic lupus erythematosus",
+    "Sjögren's syndrome"
+   ],
+   "a": 2,
+   "e": "Approximately 70% of PSC patients have associated ulcerative colitis, making it the strongest associated extraintestinal manifestation. The other options are not characteristically linked to PSC."
+  },
+  {
+   "q": "A patient with known PSC presents with right upper quadrant pain and fever. Which complication should be urgently excluded?",
+   "o": [
+    "Hepatic encephalopathy",
+    "Cholangiocarcinoma",
+    "Acute cholecystitis",
+    "Portal vein thrombosis",
+    "Hepatorenal syndrome"
+   ],
+   "a": 1,
+   "e": "PSC carries a significantly increased risk of cholangiocarcinoma. New-onset RUQ pain and fever in a PSC patient warrants urgent exclusion of this complication. The other options are less likely acute presentations in this context."
+  },
+  {
+   "q": "A 40-year-old woman with PSC and ulcerative colitis is being counselled on cancer surveillance. Which statement is correct?",
+   "o": [
+    "Annual colonoscopy is not required if PSC is present",
+    "Cholangiocarcinoma surveillance with CA 19-9 alone is sufficient",
+    "Surveillance colonoscopy every 1-2 years is recommended",
+    "PSC protects against colorectal cancer",
+    "Surveillance should stop after age 50"
+   ],
+   "a": 2,
+   "e": "Patients with PSC and associated ulcerative colitis require more frequent colonoscopic surveillance (typically every 1-2 years) due to increased colorectal cancer risk. CA 19-9 is not sufficient for cholangiocarcinoma surveillance, and PSC increases—not protects against—colorectal cancer risk."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with PSC presents with jaundice and pruritus. Which investigation is most appropriate as an initial diagnostic tool?",
+   "o": [
+    "Liver biopsy",
+    "Abdominal ultrasound",
+    "ERCP",
+    "CT scan of abdomen",
+    "Magnetic resonance cholangiopancreatography"
+   ],
+   "a": 1,
+   "e": "Abdominal ultrasound is the most appropriate initial investigation in resource-limited settings. It can assess liver size, biliary dilation, and gallstones. ERCP is invasive and carries risks; CT is less sensitive for biliary tree detail; liver biopsy is not first-line for diagnosis. MRCP is ideal but may be unavailable."
+  },
+  {
+   "q": "A patient with PSC and associated ulcerative colitis presents with bloody diarrhea. Which statement regarding management is correct?",
+   "o": [
+    "PSC symptoms will improve immediately with UC treatment",
+    "The colitis is likely unrelated to PSC",
+    "Increased colorectal cancer surveillance is required",
+    "Azathioprine should be stopped immediately",
+    "Liver transplant is the only treatment"
+   ],
+   "a": 2,
+   "e": "The presence of PSC in a patient with ulcerative colitis warrants increased colorectal cancer surveillance, as these patients have a higher risk. Treating the UC may improve PSC symptoms but not immediately. The colitis is directly related to PSC in most cases. Azathioprine use requires monitoring but is not contraindicated solely."
+  }
  ],
+ "saqs": [
+  {
+   "q": "Describe the characteristic MRCP findings in Primary Sclerosing Cholangitis.",
+   "marks": 5,
+   "answer": "MRCP typically shows multifocal irregular strictures and dilatations of the intrahepatic and extrahepatic bile ducts. This creates a characteristic 'beaded' or 'string of beads' appearance due to alternating narrowings and widenings."
+  },
+  {
+   "q": "What is the most significant associated condition with Primary Sclerosing Cholangitis and what cancer risk does it confer?",
+   "marks": 5,
+   "answer": "Primary Sclerosing Cholangitis is strongly associated with Ulcerative Colitis, affecting approximately 70% of PSC patients. This association significantly increases the lifetime risk of developing colorectal cancer, necessitating regular colonoscopic surveillance."
+  },
+  {
+   "q": "List three clinical features that help differentiate Primary Sclerosing Cholangitis from other chronic liver diseases.",
+   "marks": 5,
+   "answer": "Key features include progressive fatigue, pruritus, and jaundice. Patients often have associated ulcerative colitis. Laboratory findings typically show elevated alkaline phosphatase with disproportionately normal transaminases."
+  },
+  {
+   "q": "Outline the recommended surveillance strategy for a patient with Primary Sclerosing Cholangitis and associated Ulcerative Colitis.",
+   "marks": 5,
+   "answer": "Patients require regular colonoscopic surveillance every 1-2 years to detect dysplasia or early colorectal cancer, given the markedly increased cancer risk in this patient group. Liver surveillance for cholangiocarcinoma with MRCP or ultrasound is also recommended."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Primary Sclerosing Cholangitis: Causes, Mechanism, Clinical Features, Investigations, Management and Complications.",
+   "marks": 20,
+   "answer": "Epidemiology and Causes (4 marks): Primary Sclerosing Cholangitis is a chronic fibro-inflammatory disease affecting both intrahepatic and extrahepatic bile ducts. It has a strong association with Ulcerative Colitis, present in approximately 70% of patients. The condition typically presents in the 3rd to 5th decades of life with a male predominance (M:F ratio of 2:1). The exact aetiology is unknown, but immune-mediated mechanisms triggered by environmental factors in genetically susceptible individuals are postulated. Pathogenesis (4 marks): The disease process involves progressive inflammation and obliterative fibrosis of the biliary tree. This leads to segmental dilation and irregular stricturing of the bile ducts. On imaging, this produces the characteristic multifocal strictures and dilatations described as a 'beaded' appearance. The fibrotic obstruction impairs bile flow, resulting in cholestasis. Clinical Features and Investigations (4 marks): Patients typically present with progressive fatigue, pruritus, and jaundice. Signs of chronic liver disease may develop as the disease progresses to cirrhosis. Laboratory investigations typically reveal elevated alkaline phosphatase, often with disproportionately normal aminotransferases. The diagnosis is confirmed non-invasively using Magnetic Resonance Cholangiopancreatography (MRCP), which visualises the characteristic beaded pattern of strictures and dilatations. Serum p-ANCA may be positive but is not diagnostic. Management and Complications (8 marks): Management is specialist-led and focuses on surveillance and complication avoidance. Patients require lifelong monitoring for cholangiocarcinoma and colorectal cancer (in those with associated colitis). Ursodeoxycholic acid may be used in some cases, but its routine benefit is debated. Complications include progressive cirrhosis, portal hypertension, and an increased risk of cholangiocarcinoma and gallbladder cancer. Liver transplantation is the definitive treatment for end-stage liver disease or intractable complications, with generally good post-transplant survival, although recurrence in the graft is possible."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

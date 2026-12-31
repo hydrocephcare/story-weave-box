@@ -1,168 +1,398 @@
 {
  "medical": true,
- "title": "Right Ventricular Pathology and Dysfunction",
- "subject": "Pathology",
- "summary": "The right ventricle is a thin-walled, compliant chamber uniquely sensitive to afterload changes and dependent on preload. Pathology arises from left-sided heart disease, pulmonary vascular disorders, intrinsic infarction, or cardiomyopathy, presenting as systemic venous congestion.",
- "aka": [
-  "RV dysfunction",
-  "Cor pulmonale",
-  "Right heart failure"
+ "clinicalScope": "The right ventricle pumps deoxygenated blood into the pulmonary artery; a thin-walled chamber vulnerable to pressure overload.",
+ "title": "Right Ventricle Anatomy",
+ "subject": "Anatomy",
+ "summary": "The right ventricle is a crescent-shaped chamber that pumps deoxygenated blood into the pulmonary artery. Its thin wall makes it sensitive to pressure changes from pulmonary hypertension or left heart disease.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Chamber shape",
+   "b": "Crescent-shaped with thin free wall"
+  },
+  {
+   "a": "Primary pump",
+   "b": "Deoxygenated blood to pulmonary artery"
+  },
+  {
+   "a": "Wall thickness",
+   "b": "Thin, adapts to low resistance"
+  },
+  {
+   "a": "Key vulnerability",
+   "b": "Pressure overload from pulmonary disease"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Right ventricular (RV) pathology encompasses structural, ischaemic, or functional failure of the right ventricle to pump venous return through the pulmonary circulation at normal central venous pressures. Diagnosis is clinical and echocardiographic.",
+   "h": "Definition and anatomical overview",
+   "p": "The right ventricle is the lower right chamber of the heart that receives deoxygenated blood from the right atrium and pumps it into the pulmonary artery. Its thin, crescent-shaped wall is adapted to low-pressure circulation but becomes strained under pressure overload.",
    "b": [
-    "Crescent-shaped chamber with a thin free wall adapted to low pulmonary vascular resistance.",
-    "Cannot tolerate acute rises in afterload, which trigger rapid dilatation and contractile failure.",
-    "Diagnosis rests on signs of systemic congestion plus objective evidence of RV enlargement or dysfunction."
+    "Crescent shape formed by trabeculae carneae and moderator band",
+    "Thin free wall makes it sensitive to afterload changes",
+    "Receives blood from tricuspid valve and delivers to pulmonary artery",
+    "Relies heavily on preload for effective ejection",
+    "Clinical clue: peripheral oedema signals RV failure",
+    "Echocardiography shows RV dilatation when afterload increases"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging follows functional impairment and the degree of hemodynamic collapse.",
+   "h": "Embryological development",
+   "p": "The heart tube loops during the 4th week of gestation, forming the primitive ventricle which later septates into left and right components. The right ventricle develops from the truncus arteriosus and conus cordis regions, incorporating the inflow and outflow tracts.",
    "b": [
-    "Compensated RV strain: Elevated RV systolic pressure without overt clinical congestion.",
-    "Decompensated RV failure: Systemic venous congestion with peripheral oedema, hepatomegaly, and elevated jugular venous pressure (JVP).",
-    "Cardiogenic shock from RV failure: Hypotension, oliguria, and cool peripheries due to reduced left ventricular filling from ventricular interdependence."
+    "Heart tube loops by day 22 of gestation",
+    "Septation completes by week 8 forming RV and LV",
+    "Outflow tract septation separates pulmonary from aortic flow",
+    "Abnormal septation causes congenital shunts",
+    "Down syndrome frequently has RV outflow tract defects",
+    "Ebstein's anomaly displaces tricuspid valve into RV"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Pathology is predominantly secondary to left-sided heart disease, followed by pulmonary vascular and intrinsic RV diseases.",
+   "h": "Gross anatomy and relations",
+   "p": "The right ventricle occupies the front (anterior) part of the heart base, sitting anterior to the left ventricle. It forms a significant portion of the heart's sternocostal surface and sits posterior to the sternum. Key relations include the right atrium inferiorly, the left ventricle laterally, and the pulmonary artery anteriorly.",
    "b": [
-    "Left heart failure: Secondary pulmonary venous hypertension from rheumatic heart disease, dilated cardiomyopathy, or hypertensive heart disease.",
-    "Pulmonary parenchymal and vascular disease: Cor pulmonale from chronic obstructive pulmonary disease, post-tuberculosis fibrosis, or pulmonary schistosomiasis.",
-    "Right ventricular myocardial infarction: Typically caused by right coronary artery occlusion in inferior wall infarcts.",
-    "Infective endocarditis: Tricuspid valve involvement in intravenous drug use or septic thrombophlebitis.",
-    "Arrhythmogenic right ventricular cardiomyopathy: Fibrofatty replacement of RV myocardium predisposing to ventricular arrhythmias."
+    "Forms anterior heart border on chest X-ray",
+    "Anterior to left ventricle, posterior to sternum",
+    "Inferiorly adjacent to right atrium via tricuspid annulus",
+    "Posteriorly related to left ventricle and LV outflow tract",
+    "Moderator band transmits conduction from septal to apical regions",
+    "Tricuspid valve separates RV from right atrium"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Bedside examination demonstrates systemic venous congestion alongside pulmonary hypertension signs, often without pulmonary crackles.",
+   "h": "Blood supply",
+   "p": "The right ventricle receives its arterial supply primarily from the right coronary artery in most people, which runs in the atrioventricular groove. Venous drainage occurs via the small and great cardiac veins into the coronary sinus. Thebesian veins drain directly into the right atrium.",
    "b": [
-    "Elevated JVP, often with prominent 'v' waves if tricuspid regurgitation is present.",
-    "Pulsatile, tender hepatomegaly and ascites with shifting dullness.",
-    "Bilateral pitting pedal oedema extending proximally up the lower limbs.",
-    "Left parasternal heave signifying right ventricular hypertrophy or enlargement.",
-    "Accentuated pulmonary component of the second heart sound (loud P2) and pansystolic murmur of tricuspid regurgitation."
+    "Right coronary artery supplies most RV myocardium",
+    "Circumflex artery may supply lateral RV in some",
+    "Venous drainage into coronary sinus and right atrium",
+    "Thebesian veins drain directly into RV cavity",
+    "Ischemia causes RV dysfunction and elevated JVP",
+    "Pulmonary hypertension increases RV wall stress and oxygen demand"
    ]
   },
   {
-   "h": "Investigations",
-   "t": [
-    {
-     "a": "Electrocardiogram (standard and right-sided leads)",
-     "b": "Identifies right ventricular strain or infarction; right-sided leads (V4R) confirm RV involvement during acute inferior myocardial infarction."
-    },
-    {
-     "a": "Transthoracic echocardiogram",
-     "b": "Assesses RV size, tricuspid annular plane systolic excursion, and pulmonary artery systolic pressure; distinguishes pure RV disease from secondary left-sided failure."
-    },
-    {
-     "a": "Bedside chest ultrasound / focused echo",
-     "b": "Answers if RV is dilated when formal echo is unavailable; evaluates inferior vena cava plethora and lack of respiratory collapse."
-    },
-    {
-     "a": "Posteroanterior (PA) chest X-ray",
-     "b": "Detects cardiomegaly and pulmonary disease; the RV is anterior so it does not form a lateral heart border on PA film."
-    },
-    {
-     "a": "Serum troponin and BNP / NT-proBNP",
-     "b": "Quantifies myocardial necrosis and ventricular wall stress; BNP confirms ventricular strain even if echocardiography is delayed."
-    }
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "The right ventricle receives sympathetic and parasympathetic innervation from the cardiac plexus, modulating contractility and heart rate. Lymphatic drainage follows the coronary veins and drains into the mediastinal and pulmonary hilar nodes.",
+   "b": [
+    "Right ventricle supplied by cardiac plexus sympathetic fibers",
+    "Parasympathetic input via vagus nerve to modulate tone",
+    "Lymph drains into mediastinal and hilar nodes",
+    "Coronary venous drainage accompanies lymphatic flow",
+    "Innervation sensitive to ischemia and stretch",
+    "Lymphatic spread possible in right ventricular infarction"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Recognising early hemodynamic collapse prevents fatal outcomes.",
+   "h": "Histology and microanatomy",
+   "p": "The right ventricular wall is thinner than the left, composed of a single layer of myocardium with a subendocardial fibrous skeleton. Its trabeculae carneae are fewer and coarser than the left ventricle, reflecting its low-pressure adaptation.",
    "b": [
-    "Profound hypotension following nitrates or diuretics due to extreme preload sensitivity.",
-    "Ventricular interdependence: Dilated RV shifts the interventricular septum leftward, restricting left ventricular filling and dropping cardiac output.",
-    "Malignant ventricular arrhythmias triggered by fibrofatty infiltration or ischaemia.",
-    "Hepatosplenomegaly progressing to hepatic congestion and acute coagulopathy."
+    "Thinner wall than left ventricle, low-pressure chamber",
+    "Single layer of myocardium with fibrous skeleton",
+    "Fewer, coarser trabeculae carneae than left ventricle",
+    "Subendocardial Purkinje network for conduction",
+    "Endocardium smooth, lined by endothelium",
+    "Microarchitecture adapted to volume overload tolerance"
    ]
   },
   {
-   "h": "Management",
-   "p": "Prioritise hemodynamic stability by maintaining adequate preload while avoiding volume overload; target the underlying driver.",
+   "h": "Functions and biomechanics",
+   "p": "The right ventricle pumps deoxygenated blood into the low-resistance pulmonary circulation. Its crescent shape and thin free wall allow significant volume expansion during inspiration, but it is exquisitely sensitive to afterload increases from pulmonary hypertension.",
    "b": [
-    "Optimise preload: Judicious intravenous normal saline challenges in isolated RV infarction; avoid overfilling which worsens septal shift.",
-    "Careful decongestion: Loop diuretics (e.g., furosemide) for systemic congestion; avoid overdiuresis to prevent precipitous drops in stroke volume.",
-    "Inotropic support: Dobutamine or adrenaline to restore RV contractility and maintain systemic perfusion pressure.",
-    "Afterload reduction: Oxygen to reverse hypoxic pulmonary vasoconstriction; specific pulmonary vasodilators only for confirmed pulmonary arterial hypertension.",
-    "Avoid vasodilators: Nitrates and ACE inhibitors are strictly avoided in acute RV strain/infarction due to fatal preload collapse."
+    "Pumps deoxygenated blood into pulmonary artery",
+    "Crescent shape allows volume expansion on inspiration",
+    "Thin free wall makes it afterload-sensitive",
+    "Dependent on preload from venous return",
+    "Septum shifts left during inspiration reducing LV output",
+    "Failure causes systemic venous congestion and edema"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long-term monitoring centres on treating the primary respiratory or valvular etiology.",
+   "h": "Applied anatomy and clinical correlations",
+   "p": "In low-resource settings, right ventricular failure commonly stems from pulmonary hypertension, chronic lung disease, or acute cor pulmonale. Bedside assessment of jugular venous pressure and hepatomegaly detects systemic congestion. Echocardiography with right ventricular strain indices guides acute management.",
    "b": [
-    "Secondary prevention of rheumatic heart disease with regular intramuscular benzathine penicillin.",
-    "Early diagnosis and treatment of tuberculosis and schistosomiasis to halt irreversible pulmonary fibrosis and vascular remodeling.",
-    "Periodic assessment of jugular venous pressure, weight changes, and renal function on diuretics."
+    "Common cause: pulmonary hypertension from lung disease",
+    "Bedside: elevated JVP and hepatomegaly signify failure",
+    "Echocardiography assesses RV size and function",
+    "Right ventricular strain on ECG indicates stress",
+    "Troponin rise suggests acute infarction",
+    "Diuretics and oxygen are mainstay of acute management"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Differentiating isolated RV failure from conditions mimicking systemic congestion is essential for proper management.",
+   "h": "Common injuries and pathology",
+   "p": "The right ventricle pumps deoxygenated blood into the pulmonary circulation. It is a thin-walled chamber adapted to low pressure, making it vulnerable to volume and pressure overload from left heart disease, pulmonary hypertension, or intrinsic infarction.",
    "b": [
-    "Constrictive pericarditis: Presents with elevated JVP and ascites, but characterized by pericardial knock and calcification without primary RV dilatation.",
-    "Liver cirrhosis: Features ascites and peripheral oedema, but JVP is completely flat or normal.",
-    "Severe bilateral deep vein thrombosis: Lower limb swelling without raised JVP or hepatomegaly.",
-    "Nephrotic syndrome: Severe generalized oedema with normal JVP, proteinuria, and preserved RV anatomy."
+    "Inferior myocardial infarction often extends to the right ventricle, causing hypotension that worsens with fluid administration",
+    "Chronic pulmonary hypertension remodels the RV, leading to dilation, failure, and peripheral oedema",
+    "Acute RV failure presents with raised JVP, clear lung fields, and systemic venous congestion out of proportion to lung findings",
+    "Tricuspid regurgitation causes a holosystolic murmur at the left lower sternal edge, often functional from RV dilation",
+    "RV infarction shows ST elevation in right-sided leads (V4R) and may require cautious fluid resuscitation",
+    "Cardiomyopathy (ischaemic or idiopathic) primarily dilates the RV, reducing pulmonary artery systolic pressure"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in investigation interpretation can cause misdiagnosis.",
+   "h": "Imaging and examination",
+   "p": "Bedside echocardiography is the cornerstone for assessing RV size, function, and pericardial effusion. Plain chest X-ray may shower a prominent pulmonary artery segment or enlarged cardiac silhouette.",
    "b": [
-    "PA chest radiograph: Severe RV enlargement may push the left ventricle posterolaterally, giving a false appearance of left ventricular enlargement.",
-    "Serum transaminases: High elevation from passive hepatic congestion ('shock liver') can be misattributed to acute viral or toxic hepatitis.",
-    "Electrocardiogram in cor pulmonale: Chronic RV hypertrophy can cause poor R-wave progression in anterior leads, mimicking anterior myocardial infarction."
+    "Transthoracic echo shows RV dilatation if the RV dimension exceeds the left ventricle dimension in the apical 4-chamber view",
+    "Tricuspid annular plane systolic excursion (TAPSE) less than 16 mm indicates RV systolic dysfunction",
+    "Right ventricular fractional area change (RV FAC) less than 35% confirms systolic impairment",
+    "Chest X-ray mayer a 'pristine' or oligemic lung field in massive PE, contrasting with pulmonary oedema",
+    "ECG may show right axis deviation, incomplete RBBB, or S1Q3T3 pattern suggesting pulmonary hypertension",
+    "Cardiac MRI is the gold standard for RV mass and function quantification in stable patients"
+   ]
+  },
+  {
+   "h": "Variations and congenital anomalies",
+   "p": "Congenital RV abnormalities often coexist with other cardiac defects and may present in infancy or be discovered incidentally in adults.",
+   "b": [
+    "Tetralogy of Fallot includes RV outflow tract obstruction (pulmonary stenosis) and ventricular septal defect",
+    "Ebstein's anomaly displaces the tricuspid valve apically, causing a small RV and right atrial enlargement",
+    "Cor triatriatum dexter is a rare congenital partition of the right atrium, obstructing venous return to the RV",
+    "Persistent left superior vena cava may drain into the coronary sinus, altering RV venous anatomy",
+    "Isolated RV non-compaction is a myocardial trabeculation disorder predisposing to arrhythmia and heart failure",
+    "Corrected transposition of the great arteries (L-TGA) usually involves an intact ventricular septum and RV morphology"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "A structured examination focuses on signs of venous congestion, RV size, and associated left heart pathology. Always compare right-sided and left-sided findings to detect biventricular involvement.",
+   "b": [
+    "Inspect for peripheral oedema, hepatomegaly, and ascites suggesting systemic venous congestion",
+    "Palpate the JVP; a prominent 'a' wave may indicate tricuspid stenosis or RV pressure overload",
+    "Auscultate for a loud P2 component of S2, suggesting pulmonary hypertension; listen for tricuspid regurgitation murmur",
+    "Check for hepatomegaly with a tender, pulsatile liver suggesting RV failure",
+    "Perform right-sided ECG leads (V4R) in any patient with inferior ST elevation or unexplained hypotension",
+    "Summarise findings using the 'REVERSE' mnemonic: Right heart failure, Elevated JVP, Venous oedema, ECHO findings, Right axis/S1Q3T3, Systemic congestion"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Systolic blood pressure below 90 mmHg with signs of peripheral hypoperfusion",
-  "Syncope or pre-syncope in a patient with suspected pulmonary hypertension",
-  "Rapidly rising jugular venous pressure accompanied by severe oliguria",
-  "Sudden worsening of dyspnoea with new right-sided chest pain"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does the right ventricle not form a heart border on a normal PA chest X-ray?",
-   "a": "The right ventricle is an anterior structure lying directly behind the sternum; the right border is formed by the right atrium and the left border by the left ventricle."
+   "q": "What are the key features of acute right ventricular infarction?",
+   "a": "Hypotension, clear lung fields, elevated JVP, and ECG changes in right-sided leads (V4R)."
   },
   {
-   "q": "Why are nitrates contraindicated in acute right ventricular myocardial infarction?",
-   "a": "The ischaemic right ventricle is extraordinarily preload-dependent; nitrates induce venous dilation and drop preload, causing sudden cardiac output collapse and shock."
+   "q": "How does chronic pulmonary hypertension affect the right ventricle?",
+   "a": "It causes RV dilation, tricuspid regurgitation, and eventually right heart failure with peripheral oedema."
   },
   {
-   "q": "What is the mechanism of arrhythmogenic right ventricular cardiomyopathy (ARVC)?",
-   "a": "Mutations in desmosomal proteins cause progressive myocyte detachment and apoptosis, leading to fibrofatty replacement of RV myocardium and re-entrant ventricular tachycardias."
+   "q": "What bedside sign suggests significant right ventricular enlargement?",
+   "a": "A prominent hepatojugular reflux and elevated jugular venous pressure."
   }
  ],
  "exam": [
-  "A patient with an inferior STEMI develops severe hypotension after one sublingual nitrate. What happened and what is the immediate management? — Nitrate venodilation caused severe RV preload reduction in concomitant RV infarction; manage by immediately stopping nitrates, elevating legs, and giving an intravenous fluid challenge.",
-  "Why does a heavily dilated right ventricle cause a drop in left ventricular stroke volume? — Ventricular interdependence: the thin-walled RV dilates against the shared pericardial space, shifting the interventricular septum into the LV cavity, impairing LV diastolic filling.",
-  "On a PA chest radiograph, which cardiac chamber forms the left cardiac border, and how does RV enlargement alter this? — The left ventricle forms the border; massive RV enlargement rotates the heart posteriorly and leftward, displacing the LV and mimicking LV cardiomegaly.",
-  "A young patient presents with ascites and raised JVP. How do you distinguish RV failure from constrictive pericarditis at the bedside? — Look for Kussmaul sign and a pericardial knock in constrictive pericarditis; a loud P2, tricuspid regurgitation murmur, or parasternal heave favours RV failure.",
-  "How does untreated pulmonary schistosomiasis cause RV failure? — Schistosoma eggs embolize to pulmonary arterioles, inciting granulomatous inflammation, vascular remodeling, obliteration of the pulmonary vascular bed, and severe pulmonary arterial hypertension.",
-  "Why must diuretics be used with extreme caution in pure cor pulmonale? — The right ventricle relies on a high filling pressure to overcome elevated pulmonary vascular resistance; excessive diuresis drops preload and precipitates circulatory collapse.",
-  "What specific lead should you request on an ECG if you suspect right ventricular involvement, and what is diagnostic? — Request right-sided lead V4R; ST-segment elevation of 1 mm or more in V4R confirms acute RV infarction."
+  "What ECG finding localises an inferior myocardial infarction to involve the right ventricle —",
+  "ST-segment elevation in V4R with reciprocal changes in inferior leads —",
+  "Why is nitroglycerin avoided in right ventricular infarction —",
+  "Describe the hemodynamic effect of inspiration on a dilated right ventricle —",
+  "What echocardiographic finding confirms right ventricular dilatation —",
+  "How does tricuspid regurgitation relate to pulmonary hypertension —",
+  "What ECG sign indicates right ventricular strain in the absence of infarction —",
+  "Why is the right coronary artery critical in right ventricular anatomy —",
+  "Describe the jugular venous pressure pattern in isolated right heart failure —",
+  "What chest sign differentiates constrictive pericarditis from restrictive cardiomyopathy —",
+  "List two causes of acute right ventricular failure besides infarction —",
+  "Explain the pathophysiology of the 'paradoxical pulse' in cardiac tamponade —"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with inferior MI develops elevated JVP and peripheral oedema. Which finding on ECG suggests right ventricular involvement?",
+   "o": [
+    "ST elevation in V1",
+    "ST elevation in V4R",
+    "T wave inversion in II, III, aVF",
+    "Q waves in V5-V6",
+    "ST depression in aVL"
+   ],
+   "a": 1,
+   "e": "Right ventricular infarction often presents with ST elevation in the right precordial lead V4R. Leads V1 and aVL may show reciprocal changes, but V4R is the hallmark for RV involvement."
+  },
+  {
+   "q": "Which investigation is the cornerstone for assessing right ventricular size and function in acute settings?",
+   "o": [
+    "Chest X-ray",
+    "12-lead ECG",
+    "Transthoracic echocardiogram",
+    "Cardiac MRI",
+    "Cardiac catheterisation"
+   ],
+   "a": 2,
+   "e": "Transthoracic echocardiogram is the first-line, bedside tool to visualise right ventricular dilatation, wall motion, and estimate pulmonary artery systolic pressure."
+  },
+  {
+   "q": "A patient presents with acute dyspnoea and signs of systemic venous congestion. Which biomarker is most specifically associated with right ventricular strain?",
+   "o": [
+    "Troponin I",
+    "B-type natriuretic peptide (BNP)",
+    "C-reactive protein",
+    "Myoglobin",
+    "Lactate dehydrogenase"
+   ],
+   "a": 1,
+   "e": "BNP is released in response to ventricular wall stretch. In right ventricular pressure overload, BNP levels rise and correlate with severity of RV dysfunction."
+  },
+  {
+   "q": "In a patient with suspected pulmonary embolism, which finding on bedside echocardiography most strongly suggests right ventricular dysfunction?",
+   "o": [
+    "Left ventricular ejection fraction <40%",
+    "Tricuspid annular plane systolic excursion (TAPSE) <17 mm",
+    "Mitral valve prolapse",
+    "Aortic root diameter >40 mm",
+    "Pericardial effusion >20 mm"
+   ],
+   "a": 1,
+   "e": "TAPSE measures right ventricular systolic function. A value less than 17 mm indicates impaired RV contraction and is a validated sign of acute cor pulmonale."
+  },
+  {
+   "q": "Which clinical sign, characterised by distension of the neck veins with inspiration, suggests elevated right atrial pressure?",
+   "o": [
+    "Kussmaul sign",
+    "Pulsus paradoxus",
+    "Capillary refill time >3 seconds",
+    "Peripheral cyanosis",
+    "Cool clammy skin"
+   ],
+   "a": 0,
+   "e": "Kussmaul sign is paradoxical rise in JVP during inspiration, indicating restricted right ventricular filling and elevated right atrial pressure, seen in constrictive pericarditis and severe RV failure."
+  },
+  {
+   "q": "A patient with chronic lung disease has a loud P2 and right ventricular heave. Which finding confirms pulmonary hypertension as the cause of right ventricular hypertrophy?",
+   "o": [
+    "Right axis deviation on ECG",
+    "Dilated main pulmonary artery >30 mm on CXR",
+    "Elevated jugular venous pressure >8 cm",
+    "Right ventricular systolic pressure >50 mmHg on echo",
+    "Peripheral oedema resolving with diuretics"
+   ],
+   "a": 3,
+   "e": "Estimating right ventricular systolic pressure from tricuspid regurgitation velocity on echocardiography is the standard method to quantify pulmonary hypertension and confirm the load causing RV hypertrophy."
+  },
+  {
+   "q": "A 55-year-old male with known severe pulmonary hypertension presents with worsening peripheral oedema and elevated JVP. Echocardiogram shows right ventricle dilatation. Which finding best indicates acute right ventricular failure requiring urgent intervention?",
+   "o": [
+    "Newonset atrial fibrillation with rapid ventricular response",
+    "Paradoxical septal motion during inspiration",
+    "Left ventricular ejection fraction of 45%",
+    "Troponin I elevation >3 times upper limit normal",
+    "Serum BNP level below 100 pg/mL"
+   ],
+   "a": 3,
+   "e": "Troponin elevation indicates myocardial necrosis from acute RV strain. Paradoxical septal motion (D-shaped LV) is a sign of chronic pressure overload. AF increases RV workload but is not the primary failure sign. Low LV EF suggests biventricular failure. Low BNP argues against RV strain."
+  },
+  {
+   "q": "In a patient with acute cor pulmonale secondary to severe COPD exacerbation, which finding on physical examination is most specific for right ventricular dysfunction?",
+   "o": [
+    "Basilar crackles and decreased breath sounds",
+    "Pitting edema of the ankles and sacrum",
+    "Hepatomegaly with tender liver edge",
+    "Elevated jugular venous pressure with prominent a waves",
+    "Systolic murmur at the left sternal border"
+   ],
+   "a": 3,
+   "e": "Prominent a waves in JVP indicate RV pressure overload and dysfunction. Peripheral edema and hepatomegaly are signs of chronic congestion. Basilar crackles suggest left heart disease. A murmur suggests valvular pathology."
+  },
+  {
+   "q": "A 40-year-old female with known systemic lupus erythematosus presents with acute dyspnea and hemoptysis. CT pulmonary angiogram shows multiple filling defects in the pulmonary arteries. Which of the following is the most appropriate initial management?",
+   "o": [
+    "Immediate surgical embolectomy",
+    "Inferior vena cava filter placement alone",
+    "Low molecular weight anticoagulation without thrombolysis",
+    "Systemic thrombolysis followed by anticoagulation",
+    "Observation with serial D-dimer monitoring"
+   ],
+   "a": 2,
+   "e": "Anticoagulation is the cornerstone of PE management. Thrombolysis is reserved for massive PE with hemodynamic instability. Surgical embolectomy is a rescue option. IVC filters are for anticoagulation contraindications. Observation is inappropriate with confirmed clots."
+  },
+  {
+   "q": "A 60-year-old male with acute inferior ST-elevation myocardial infarction develops hypotension and jugular venous distension. Echocardiogram reveals right ventricle dilatation with hypokinesis. Which intervention is most likely to improve hemodynamics?",
+   "o": [
+    "Aggressive fluid resuscitation with 2L normal saline",
+    "Immediate administration of intravenous milrinone",
+    "Right heart catheterization for pulmonary artery pressure monitoring",
+    "Ventricular pacing at 120 beats per minute",
+    "High-flow nasal oxygen without hemodynamic support"
+   ],
+   "a": 1,
+   "e": "Aggressive fluids can precipitate acute RV failure by increasing afterload. Milrinone is an inodilator that reduces RV afterload. Pacing may be used for bradyarrhythmias but not as initial therapy. High-flow oxygen alone does not address the mechanical problem."
+  },
+  {
+   "q": "In a resource-limited setting, a patient presents with signs of right heart failure (raised JVP, peripheral edema, hepatomegaly). Which investigation is most critical to initiate before referring to a higher center?",
+   "o": [
+    "Cardiac magnetic resonance imaging",
+    "Chest X-ray with assessment of cardiac silhouette",
+    "Serum electrolytes and renal function tests",
+    "Electrocardiogram with right-sided leads (V4R)",
+    "Pulmonary function tests with spirometry"
+   ],
+   "a": 3,
+   "e": "ECG with V4R lead localizes acute RV infarction, which changes acute management. CXR showserothorax but not specific RV function. Labs assess comorbidities. MRI is unavailable in low-resource settings. Spirometry assesses lung disease but not acute RV status."
+  },
+  {
+   "q": "A 35-year-old female with known Eisenmenger syndrome presents with exertional dyspnea and cyanosis. She is found to have severe pulmonary hypertension and right ventricle hypertrophy on echocardiography. Which of the following is the most important advice regarding contraception?",
+   "o": [
+    "Combined oral contraceptive pills are safe if blood pressure is normal",
+    "Progestin-only implants are contraindicated due to thrombosis risk",
+    "Barrier methods only are required, hormonal methods are safe",
+    "Intrauterine devices are first-line due to low hormone exposure",
+    "Sterilization is unnecessary as pregnancy is well-tolerated"
+   ],
+   "a": 1,
+   "e": "Combined oral contraceptives increase thrombosis risk and can acutely decompensate Eisenmenger physiology. Progestin-only methods are preferred. Barrier methods alone are less effective. IUDs are generally safe but not first-line for this specific counseling point. Pregnancy carries high maternal mortality."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of acute right ventricular failure in a low-resource hospital setting.",
+   "marks": 5,
+   "answer": "Acute right ventricular failure commonly results from acute pulmonary embolism, massive myocardial infarction involving the right ventricle, decompensated pulmonary hypertension, and severe left ventricular failure causing biventricular congestion."
+  },
+  {
+   "q": "Describe the key ECG finding suggesting acute right ventricular strain.",
+   "marks": 5,
+   "answer": "Prominent R wave and deep S wave in lead V4R (right precordial lead) indicates acute right ventricular strain, often seen in acute pulmonary embolism or right ventricular infarction."
+  },
+  {
+   "q": "Identify three clinical signs of right ventricular failure at the bedside.",
+   "marks": 5,
+   "answer": "Clinical signs include elevated jugular venous pressure, peripheral pitting oedema, and hepatomegaly with tender liver suggesting systemic venous congestion."
+  },
+  {
+   "q": "What is the significance of a paradoxical pulse in right ventricular pathology?",
+   "marks": 5,
+   "answer": "A paradoxical pulse (drop >10 mmHg in systolic pressure during inspiration) indicates significant cardiac tamponade or severe respiratory-induced interventricular septal shift, often compromising left ventricular output."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, and management of acute right ventricular failure in a low-resource setting.",
+   "marks": 20,
+   "answer": "Pathophysiology: The right ventricle is a thin-walled, compliant chamber adapted to low pulmonary vascular resistance. Failure typically arises from acute overload due to pulmonary embolism, massive right ventricular infarction, or decompensated pulmonary hypertension. The ventricle dilates, contractility falls, and systemic venous pressure rises. Clinical features: Patients present with systemic venous congestion: elevated jugular venous pressure, peripheral oedema, ascites, and hepatomegaly. Tachycardia and hypotension may occur if forward flow is compromised. Signs of hypoxia or respiratory distress suggest underlying pulmonary cause. Investigations: Bedside echocardiography shows right ventricular dilatation, hypokinesis, anderssoners to the interventricular septum. ECG may show right axis deviation, ST elevation in right-sided leads (V4R), or T-wave inversion. Troponin and BNP are often elevated. Management: Immediate steps include supplemental oxygen, diuretics for volume overload, and treating the underlying cause. For acute pulmonary embolism, anticoagulation is key; for right ventricular infarction, avoid positive pressure ventilation that decreases preload and monitor hemodynamics closely. Inotropes are used cautiously. Low-resource settings rely on clinical assessment, basic ECG, and available imaging. Complications: Persistent right ventricular failure leads to biventricular failure, multi-organ hypoperfusion, and increased mortality. Chronic pressure overload causes right ventricular hypertrophy and eventual failure, contributing to cor pulmonale in endemic lung diseases."
+  }
  ],
  "related": [
-  "Cor Pulmonale",
-  "Tricuspid Regurgitation",
-  "Pulmonary Embolism",
-  "Arrhythmogenic Right Ventricular Cardiomyopathy",
-  "Inferior Wall Myocardial Infarction",
-  "Rheumatic Heart Disease"
+  "Pulmonary hypertension",
+  "Left ventricular failure",
+  "Pericardial disease",
+  "Cardiomyopathy",
+  "Cor pulmonale",
+  "Acute cor pulmonale",
+  "Tricuspid regurgitation",
+  "Venous thromboembolism"
  ],
- "kind": "disease",
- "model": "gemini-3.8-flash",
- "generatedAt": "2026-10-16",
+ "kind": "anatomy",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,166 +1,474 @@
 {
  "medical": true,
- "title": "Hydrocele",
+ "clinicalScope": "A collection of serous fluid between the layers of the tunica vaginalis causing a painless scrotal swelling, most common in adult males and in filariasis-endemic regions of East Africa.",
+ "title": "Hydrocele Surgery",
  "subject": "Surgery",
- "summary": "A hydrocele is a fluid collection between the tunica vaginalis layers, usually painless and non‑acute. In low‑resource settings, filariasis and secondary causes are common. Diagnosis is clinical, with ultrasound if available.",
+ "summary": "A hydrocele is a fluid-filled sac around the testis. It is the commonest cause of a painless scrotal swelling in men. In adults, it usually results from defective fluid absorption; in the tropics, filariasis is a major cause.",
  "aka": [
-  "Tunica vaginalis cyst",
-  "Scrotal fluid collection"
+  "Scrotal swelling - hydrocele",
+  "Hydatid cyst of the tunica vaginalis"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Fluid between tunica vaginalis layers"
+  },
+  {
+   "a": "Common cause",
+   "b": "Defective absorption in adults"
+  },
+  {
+   "a": "Tropical cause",
+   "b": "Wuchereria bancrofti filariasis"
+  },
+  {
+   "a": "Key feature",
+   "b": "Painless, transilluminates"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hydrocele is serous fluid between the visceral and parietal tunica vaginalis. It is the most common cause of a painless scrotal swelling in adults.",
+   "h": "Definition and classification",
+   "p": "A hydrocele is a collection of serous fluid between the parietal and visceral layers of the tunica vaginalis. It is classified as communicating (patent processus vaginalis, fluid changes with position) or non-communicating (fluid trapped, does not change with position).",
    "b": [
-    "Painless, non‑acute swelling",
-    "Usually unilateral",
-    "May be congenital or acquired"
+    "A hydrocele is a fluid-filled sac around the testis",
+    "Communicating type varies in size through the day",
+    "Non-communicating type is fixed in size",
+    "Commonest cause in adults is defective absorption",
+    "In newborns, it results from patent processus vaginalis",
+    "Transillumination is positive when light passes through the swelling"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Hydrocele is the commonest cause of a painless scrotal swelling in adult males. In East Africa, filariasis due to Wuchereria bancrofti is a leading cause, especially in rural areas with poor sanitation. Congenital hydrocele occurs in approximately 1% of newborns and usually resolves by age 1 year.",
+   "b": [
+    "Commonest cause of painless scrotal swelling in men",
+    "Filariasis (Wuchereria bancrofti) is a major cause in East Africa",
+    "Congenital hydrocele affects ~1% of newborns",
+    "Resolves spontaneously by age 1 year in most infants",
+    "Delay in presentation common due to embarrassment",
+    "Rural populations have higher incidence of filarial hydrocele"
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The tunica vaginalis has two layers: the parietal layer lining the abdominal cavity and the visceral layer covering the testis. The processus vaginalis is a peritoneal remnant that may remain patent, allowing communication between the scrotum and peritoneal cavity. Blood supply comes from the spermatic cord vessels; lymph drains to the para-aortic nodes.",
+   "b": [
+    "Tunica vaginalis has parietal and visceral layers",
+    "Processus vaginalis is the peritoneal remnant",
+    "Communicating hydrocele has patent processus vaginalis",
+    "Blood supply from spermatic cord vessels",
+    "Lymph drains to para-aortic nodes",
+    "Relations: lies anterior to testis and epididymis"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Hydrocele formation results from an imbalance between fluid production and absorption. Primary (idiopathic) hydrocele is common in adults due to defective absorption. Secondary hydrocele results from infection (epididymo-orchitis), trauma, tumour, or surgery. In filariasis-endemic regions, Wuchereria bancrofti infection causes lymphatic obstruction and chylocele formation.",
+   "b": [
+    "Primary hydrocele: defective fluid absorption",
+    "Secondary hydrocele: infection or trauma",
+    "Filariasis (Wuchereria bancrofti) causes lymphatic obstruction",
+    "Chylocele: chyle fluid fills the sac in filariasis",
+    "Tumour or surgery can cause secondary hydrocele",
+    "Risk factors: age, filarial exposure, previous scrotal injury"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A hydrocele develops when fluid accumulates in the potential space between the parietal and visceral layers of the tunica vaginalis. This process can result from excessive fluid production, defective absorption, or lymphatic obstruction.",
+   "b": [
+    "Excessive fluid production occurs secondary to infection, trauma, tumour, or post-surgical inflammation",
+    "Defective absorption is the primary mechanism in idiopathic adult-onset hydroceles",
+    "Lymphatic obstruction from filariasis (Wuchereria bancrofti) causes chylous fluid accumulation in tropical regions",
+    "Patent processus vaginalis allows peritoneal fluid to communicate with the scrotum in congenital cases",
+    "Fluid accumulation leads to gradual scrotal enlargement and a feeling of heaviness",
+    "The processus vaginalis may remain patent, permitting transillumination of the swelling"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Pathologically, a hydrocele is characterised by a sterile serous fluid collection within the tunica vaginalis. The tunica vaginalis layers may show reactive changes depending on the aetiology.",
+   "b": [
+    "Grossly, the tunica vaginalis contains clear or pale yellow serous fluid, often in large volume",
+    "The visceral layer covers the testis, while the parietal layer lines the scrotal wall",
+    "Microscopically, the mesothelium may show reactive hyperplasia or inflammation depending on aetiology",
+    "In filarial aetiology, chylous fluid contains triglycerides and lymphocytes",
+    "Congenital hydrocelis show processus vaginalis patency with peritoneal lining",
+    "Secondary hydroceles may show fibrous thickening from prior infection or surgery"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Clinically, a hydrocele presents as a painless scrotal swelling. The key distinguishing feature is transillumination and the absence of associated pain or systemic symptoms.",
+   "b": [
+    "Swelling is fluctuant and transilluminates brightly when a light is shone through the scrotum",
+    "The swelling is separate from the testis on palpation, allowing separate finger-to-tip examination",
+    "Congenital hydroceles may resolve spontaneously within the first year of life",
+    "Adult-onset hydroceles are typically painless and non-tender on examination",
+    "Size may vary through the day, particularly in communicating hydroceles due to posture changes",
+    "Epididymitis must be excluded as it presents with pain, erythema, and systemic symptoms"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history and focused examination are essential to differentiate hydrocele from hernia, tumour, or infection. Key elements help determine the aetiology and appropriate management.",
+   "b": [
+    "Ask about onset, progression, and whether the swelling changes with position or Valsalva manoeuvre",
+    "Inquire about prior scrotal surgery, infection, trauma, or filarial exposure history",
+    "Examine the scrotum systematically noting size, skin changes, and transillumination quality",
+    "Perform a separate finger examination of the testis and epididymis to exclude underlying pathology",
+    "Check for indirect hernia by assessing for cough impulse and bowel sounds in the scrotum",
+    "Transillumination is positive in hydrocele and negative in solid masses or incarcerated hernia"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "A hydrocele is a collection of serous fluid between the parietal and visceral layers of the tunica vaginalis. Diagnosis is mainly clinical, with ultrasound used when the testis cannot be felt.",
+   "b": [
+    "Transillumination: shine a light through the scrotum; a hydrocele glows red because fluid transmits light, while a solid mass does not.",
+    "Palpation above the swelling: you can usually feel the spermatic cord separately above a hydrocele, but not above an inguinoscrotal hernia.",
+    "Scrotal ultrasound: confirms fluid around the testis and shows whether the testis is normal when it cannot be palpated.",
+    "Urine microscopy and culture: checks for urinary infection if epididymo-orchitis is suspected as a cause.",
+    "Blood test for filariasis: detects Wuchereria bancrofti antigen or microfilariae in endemic areas where lymphatic blockage may cause hydrocele."
    ],
    "t": [
     {
-     "a": "Scrotal examination",
-     "b": "Is the swelling reducible? A non‑communicating hydrocele does not reduce; a communicating one changes with posture."
+     "a": "Transillumination",
+     "b": "Answers whether the swelling is fluid-filled; bright red glow means fluid, dull or dark shadow suggests solid tissue or blood."
     },
     {
-     "a": "Scrotal ultrasound (if available)",
-     "b": "Shows anechoic fluid with thin septa; distinguishes hydrocele from hernia or tumor."
+     "a": "Palpation above the swelling",
+     "b": "Answers whether a hernia is present; a normal cord felt above the swelling supports hydrocele, inability to feel the cord suggests hernia."
     },
     {
-     "a": "Blood tests (if filariasis suspected)",
-     "b": "WBC count, eosinophils, filarial antigen or microfilariae on night‑time smear."
+     "a": "Scrotal ultrasound",
+     "b": "Answers whether fluid surrounds a normal testis; anechoic fluid around the testis confirms hydrocele, a solid intratesticular lesion suggests tumour."
+    },
+    {
+     "a": "Urine microscopy and culture",
+     "b": "Answers whether infection is present; white cells or bacteria suggest epididymo-orchitis as a secondary cause."
+    },
+    {
+     "a": "Blood test for filariasis",
+     "b": "Answers whether Wuchereria bancrofti infection is present; antigen or microfilariae support filarial hydrocele in endemic regions."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A painless scrotal swelling must be distinguished from conditions that can look similar but need different treatment.",
+   "b": [
+    "Inguinoscrotal hernia: bowel or omentum in the scrotum; you cannot feel the spermatic cord separately above the swelling and it may reduce.",
+    "Epididymo-orchitis: painful tender swelling with fever and urinary symptoms; transillumination is usually dull.",
+    "Testicular tumour: firm irregular intratesticular lump, usually painless; ultrasound is needed to exclude cancer.",
+    "Varicocele: bag of worms above the testis, often worse on standing and may cause a dull ache.",
+    "Spermatocele: painless cyst arising from the epididymis, separate from the testis and transilluminates.",
+    "Torsion of the testis: sudden severe pain with a high-riding tender testis; a surgical emergency not confused with chronic hydrocele."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Hydrocele is usually classified by size and effect on testis: small, moderate, large. Large hydroceles (>5 cm) may cause discomfort or impair spermatogenesis.",
+   "p": "Hydroceles are graded by size and symptoms rather than a formal cancer-style staging system.",
    "b": [
-    "Small: <3 cm",
-    "Moderate: 3–5 cm",
-    "Large: >5 cm"
+    "Small: fluid barely surrounds the testis; testis is easily palpable and there are no symptoms.",
+    "Moderate: noticeable scrotal enlargement; testis may be difficult to palpate but the patient is comfortable.",
+    "Large: gross scrotal swelling; testis cannot be felt, walking or wearing clothes may be uncomfortable.",
+    "Communicating: size changes through the day as fluid moves through a patent processus vaginalis; common in children.",
+    "Non-communicating: size stays constant; the common adult type from fluid imbalance or inflammation.",
+    "Secondary: caused by infection, tumour, trauma or torsion; treat the underlying disease as well as the hydrocele."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, filariasis is the leading acquired cause. Others include infection, trauma, surgery, radiotherapy, and idiopathic primary hydrocele.",
+   "h": "Management, step by step",
+   "p": "Asymptomatic hydroceles can be observed; symptomatic or enlarging ones are usually treated surgically.",
    "b": [
-    "Filariasis (Wuchereria bancrofti) – chyle‑filled (chylocele)",
-    "Secondary to epididymo‑orchitis, trauma, surgery, radiotherapy"
+    "Reassure and observe small painless hydroceles; review if they enlarge or become uncomfortable.",
+    "Treat underlying infection, tumour, torsion or trauma before considering surgery for a secondary hydrocele.",
+    "Hydrocelectomy: excise or evert and plicate the tunica vaginalis sac through a scrotal incision; definitive treatment.",
+    "Aspiration and sclerotherapy: temporary option for unfit patients; fluid often recurs and infection can occur.",
+    "Postoperative care: scrotal support, analgesia, wound review, and advise to report fever, severe pain or increasing swelling.",
+    "Follow-up after surgery: check for recurrence, haematoma, infection and injury to the testis or epididymis."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "A smooth, non‑tender, fluctuant scrotal mass that may increase with standing and decrease when lying supine. No systemic signs unless secondary infection.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgical intervention is indicated for large, symptomatic, or communicating hydroceles, or when malignancy is suspected. The procedure is typically a hydrocelectomy with eversion of the tunica vaginalis to prevent recurrence.",
    "b": [
-    "Painless swelling",
-    "Fluctuant, non‑tender",
-    "Reduces with lying down if communicating"
+    "Indications: large size, discomfort, communicating type, or suspected cancer",
+    "Anaesthesia: regional (spinal/epidural) or general as required",
+    "Incision: midline scrotal or inguinal based on size and anatomy",
+    "Dissection: careful separation of the hydrocele sac from the testis and epididymis",
+    "Excision: removal of the sac and eversion of the tunica vaginalis",
+    "Closure: scrotal layers repaired in layers with drains optional"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Clinical exam is key; imaging and labs are adjuncts when available.",
-   "t": [
-    {
-     "a": "Scrotal ultrasound",
-     "b": "Confirms fluid collection, rules out hernia or tumor; shows septations."
-    },
-    {
-     "a": "Filariasis antigen test",
-     "b": "Positive in active infection; guides anti‑filarial therapy."
-    },
-    {
-     "a": "CBC with differential",
-     "b": "Eosinophilia suggests filariasis; leukocytosis indicates infection."
-    }
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management is primarily for underlying causes such as infection or filariasis; definitive hydrocele requires surgery. Antibiotics target the specific aetiology; diuretics are not standard for hydrocele resolution.",
+   "b": [
+    "Antibiotics: doxycycline or ceftriaxone for epididymo-orchitis",
+    "Antifilarials: ivermectin or albendazole for filariasis-related hydrocele",
+    "Analgesics: simple analgesics for post-operative pain",
+    "Steroids: not indicated for isolated hydrocele management",
+    "Monitoring: watch for allergic reactions or treatment failure"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent signs include sudden pain, swelling, fever, or signs of infection. Complications can be testicular atrophy, infertility, or, rarely, malignant transformation.",
+   "h": "Complications and red flags",
+   "p": "Post-operative complications are uncommon but include recurrence, infection, and injury to scrotal structures. Red flags warrant urgent review to exclude malignancy or bowel injury.",
    "b": [
-    "Acute pain or fever – consider infection or torsion",
-    "Large hydrocele – risk of testicular atrophy",
-    "Chylocele – risk of lymphedema"
+    "Recurrence: possible if tunica vaginalis not everted or adequate excision",
+    "Infection: wound infection or scrotal sepsis",
+    "Hematoma: scrotal bruising or collection",
+    "Testicular injury: damage to vas deferens or vessels",
+    "Malignancy: exclude testicular cancer in new-onset hydrocele",
+    "Bowel injury: rare with inguinal approach, watch for bleeding"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat underlying cause first. Symptomatic hydroceles are managed with aspiration or surgery; filarial hydroceles require anti‑filarial drugs.",
+   "h": "Special groups",
+   "p": "Management considerations vary by patient age, comorbidities, and physiological state. Special attention is needed for fertility, infection risk, and anaesthetic safety.",
    "b": [
-    "Anti‑filarial therapy (diethylcarbamazine) – reduces fluid production"
-   ],
-   "t": [
-    {
-     "a": "Aspiration",
-     "b": "Used for small, symptomatic hydroceles; repeat if fluid re‑accumulates."
-    },
-    {
-     "a": "Sclerotherapy (e.g., doxycycline)",
-     "b": "Less invasive than surgery; effective for small to moderate hydroceles."
-    },
-    {
-     "a": "Surgical excision (hydrocelectomy)",
-     "b": "Preferred for large, persistent, or complicated hydroceles; involves stripping the sac and preserving the testis."
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Monitor for recurrence, testicular function, and signs of filariasis. Prevention focuses on vector control and early treatment of filarial infection.",
-   "b": [
-    "Regular scrotal exam",
-    "Annual filariasis screening in endemic areas"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Inguinal hernia, epididymitis, testicular tumor, varicocele.",
-   "b": [
-    "Hernia – reducible, may have cough impulse"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Ultrasound may miss a small communicating hydrocele; filarial antigen can be negative early in infection.",
-   "b": [
-    "Small fluid pockets may be overlooked"
+    "Pregnancy: hydrocele does not affect pregnancy; surgery delayed unless urgent",
+    "Breastfeeding: safe to proceed with surgery if required",
+    "Newborns: congenital hydrocele often resolves spontaneously by 1 year",
+    "Children: primary hydrocele common; observe unless persistent beyond 2 years",
+    "Older people: higher index of suspicion for malignancy; thorough examination",
+    "Kidney/liver disease: adjust anaesthesia and analgesic choices accordingly",
+    "HIV: increased risk of filariasis and infection; screen accordingly"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden scrotal pain",
-  "Fever or signs of infection",
-  "Rapid increase in size",
-  "Any testicular tenderness"
+  "Sudden severe scrotal pain or swelling",
+  "Fever with scrotal swelling",
+  "Skin changes over the swelling",
+  "Swelling that does not reduce when lying down"
  ],
  "faq": [
   {
-   "q": "Can a hydrocele become cancerous?",
-   "a": "The fluid itself is benign; however, a large hydrocele can mask a testicular tumour, so any change in size or pain warrants evaluation."
+   "q": "What is a hydrocele?",
+   "a": "A collection of serous fluid between the parietal and visceral layers of the tunica vaginalis, the commonest cause of a painless scrotal swelling in men."
   },
   {
-   "q": "Is aspiration safe in all cases?",
-   "a": "It is safe for small, uncomplicated hydroceles but has a high recurrence rate; surgery is preferred for large or recurrent cases."
+   "q": "What causes a hydrocele in low-resource settings?",
+   "a": "In the tropics, filariasis (Wuchereria bancrofti) is a common cause; elsewhere, idiopathic primary hydrocele is most frequent."
   },
   {
-   "q": "What if ultrasound is not available?",
-   "a": "Rely on clinical exam: a non‑tender, fluctuant, non‑reducible swelling that changes with posture suggests hydrocele; consider empirical treatment if filariasis is suspected."
+   "q": "Can a hydrocele be cancer?",
+   "a": "A hydrocele is usually benign, but any new scrotal swelling in older men must be examined to exclude testicular cancer."
   }
  ],
  "exam": [
-  "1. A 35‑year‑old man presents with a painless, enlarging scrotal swelling that reduces when he lies down. What is the most likely diagnosis and first step in management? — Hydrocele; perform scrotal ultrasound if available, otherwise consider aspiration or surgical referral.",
-  "2. In a filariasis endemic area, a patient has a chylous scrotal fluid collection. What drug should you start and why? — Diethylcarbamazine; it kills microfilariae and reduces fluid production.",
-  "3. A 28‑year‑old man has a large, non‑reducible scrotal mass. What sign distinguishes it from an inguinal hernia? — Absence of cough impulse and lack of reducibility.",
-  "4. A patient with a hydrocele develops sudden pain and fever. What is the urgent differential and immediate action? — Infection or testicular torsion; urgent scrotal exploration or incision and drainage.",
-  "5. Why is sclerotherapy with doxycycline preferred over surgery in some settings? — It is less invasive, can be done bedside, and avoids anesthesia risks in low‑resource hospitals.",
-  "6. A hydrocele recurs after aspiration. What is the next best step? — Surgical hydrocelectomy to remove the sac and prevent recurrence.",
-  "7. How can you differentiate a hydrocele from a varicocele on exam? — Hydrocele is fluctuant and non‑tender; varicocele is a cord‑like, often tender, “bag‑of‑peanuts” swelling.",
-  "8. What laboratory finding would support filarial etiology in a hydrocele? — Eosinophilia or positive filarial antigen test."
+  "How do you examine a scrotal swelling to distinguish a hydrocele from a testis tumour? — Transilluminate the swelling; a hydrocele lights up evenly, while a solid tumour does not. Also feel for a distinct mass separate from the testis.",
+  "What is the commonest cause of a painless scrotal swelling in adult men in low-resource hospitals? — Idiopathic primary hydrocele due to defective absorption of fluid.",
+  "Why should filariasis be considered in a patient with a hydrocele from East Africa? — Wuchereria bancrofti infection causes lymphatic obstruction leading to chylocele or hydrocele formation.",
+  "What is the key clinical feature that distinguishes a communicating from a non-communicating hydrocele? — A communicating hydrocele varies in size through the day or with posture and may reduce; a non-communicating one is fixed in size.",
+  "What is the recommended management for a symptomatic hydrocele? — If conservative measures fail, surgical excision (hydrocelectomy) is the definitive treatment.",
+  "Why is observation the first step for an asymptomatic hydrocele? — Many hydroceles resolve spontaneously; intervention is only needed if the swelling causes discomfort or cosmetic concern.",
+  "What should you ask about when taking a history of a scrotal swelling? — Onset, duration, pain, fever, trauma, previous surgery, and travel history to exclude filariasis.",
+  "How do you document the size of a scrotal swelling objectively? — Measure the circumference or describe the maximum diameter in centimetres.",
+  "What is the danger of misdiagnosing a testicular tumour as a hydrocele? — Delayed diagnosis of cancer reduces treatment success; every new scrotal swelling must be excluded for malignancy first.",
+  "What finding on examination suggests a hernia rather than a hydrocele? — A swelling that extends into the groin and reduces when lying down suggests an inguinal hernia.",
+  "Why should you avoid prescribing drugs for a simple hydrocele? — No drugs cure a hydrocele; treatment is surgical if needed, and drugs may delay appropriate management."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man has a painless scrotal swelling that transilluminates brightly. The testis cannot be felt separately. What is the most likely diagnosis?",
+   "o": [
+    "Inguinal hernia",
+    "Hydrocele",
+    "Epididymal cyst",
+    "Varicocele",
+    "Testicular tumour"
+   ],
+   "a": 1,
+   "e": "Bright transillumination and an impalpable testis indicate fluid around the testis. A hernia is usually reducible and does not transilluminate brightly. An epididymal cyst is separate from the testis. A varicocele feels like a bag of worms. A tumour is usually solid."
+  },
+  {
+   "q": "A newborn has a painless scrotal swelling present at birth that transilluminates. What is the most likely underlying cause?",
+   "o": [
+    "Patent processus vaginalis",
+    "Inguinal hernia",
+    "Testicular torsion",
+    "Epididymitis",
+    "Varicocele"
+   ],
+   "a": 0,
+   "e": "A congenital hydrocele results from a patent processus vaginalis allowing peritoneal fluid into the scrotum. A hernia contains bowel. Torsion is painful. Epididymitis is rare in newborns. Varicocele is uncommon before puberty."
+  },
+  {
+   "q": "A man in a filariasis-endemic area has a hydrocele with milky fluid. What mechanism best explains this?",
+   "o": [
+    "Excessive fluid production",
+    "Defective absorption",
+    "Lymphatic obstruction with chyle",
+    "Testicular tumour",
+    "Trauma"
+   ],
+   "a": 2,
+   "e": "Filariasis blocks lymphatic drainage, allowing chyle to enter the sac (chylocele). Excessive production occurs with inflammation or tumour. Defective absorption causes idiopathic hydrocele. Tumour and trauma are secondary causes."
+  },
+  {
+   "q": "A hydrocele that changes in size during the day and reduces when lying down is best described as?",
+   "o": [
+    "Non-communicating",
+    "Communicating",
+    "Encysted",
+    "Secondary",
+    "Infected"
+   ],
+   "a": 1,
+   "e": "A communicating hydrocele has a patent processus vaginalis, so fluid moves with posture and size varies. A non-communicating hydrocele is fixed. Encysted refers to location. Secondary and infected describe cause, not communication."
+  },
+  {
+   "q": "Which finding on examination supports hydrocele rather than inguinal hernia?",
+   "o": [
+    "Swelling reducible with pressure",
+    "Cough impulse present",
+    "Bowel felt within swelling",
+    "Testis not separate from swelling",
+    "Pain on coughing"
+   ],
+   "a": 3,
+   "e": "In hydrocele the testis cannot be felt separately because fluid surrounds it. Reducibility, cough impulse and bowel suggest hernia. Pain is not typical of simple hydrocele."
+  },
+  {
+   "q": "A 60-year-old man has a painless hydrocele and a hard irregular testicular mass is palpable through the fluid. What is the most important next step?",
+   "o": [
+    "Reassure and observe",
+    "Scrotal ultrasound",
+    "Antibiotic therapy",
+    "Hydrocelectomy",
+    "Aspiration only"
+   ],
+   "a": 1,
+   "e": "A solid testicular mass with hydrocele may indicate tumour; ultrasound defines the mass. Observation risks missing cancer. Antibiotics treat infection. Surgery without diagnosis is inappropriate. Aspiration alone is not definitive."
+  },
+  {
+   "q": "A 35-year-old man presents with a painless scrotal swelling. Examination reveals a transilluminating, non-reducible mass. What is the most likely diagnosis?",
+   "o": [
+    "Epididymo-orchitis",
+    "Inguinal hernia",
+    "Varicocele",
+    "Hydrocele",
+    "Testicular tumour"
+   ],
+   "a": 3,
+   "e": "Hydrocele is a fluid collection in the tunica vaginalis causing transillumination and non-reducibility. Epididymo-orchitis is tender and indurated. Hernia reduces in the groin. Varicocele is a bag of worms above the testis. Testicular tumour is hard and non-transilluminating."
+  },
+  {
+   "q": "In a patient with a hydrocele secondary to filariasis in a low-resource setting, what is the most likely cause?",
+   "o": [
+    "Epididymitis",
+    "Tumour",
+    "Wuchereria bancrofti infection",
+    "Trauma",
+    "Idiopathic causes"
+   ],
+   "a": 2,
+   "e": "Filariasis due to Wuchereria bancrofti is a common cause of hydrocele in tropical regions. The parasite obstructs lymphatic drainage, leading to chylocele or serous hydrocele formation."
+  },
+  {
+   "q": "A hydrocele is defined as a collection of serous fluid between which two layers?",
+   "o": [
+    "Parietal and visceral layers of the tunica albuginea",
+    "Parietal and visceral layers of the tunica vaginalis",
+    "Visceral and parietal layers of the scrotal skin",
+    "Parietal and visceral layers of the spermatic fascia",
+    "Visceral and parietal layers of the tunica albuginea"
+   ],
+   "a": 1,
+   "e": "A hydrocele is a collection of serous fluid between the parietal and visceral layers of the tunica vaginalis. The other options describe incorrect anatomical planes."
+  },
+  {
+   "q": "A communicating hydrocele differs from a non-communicating hydrocele in that it",
+   "o": [
+    "Is always present at birth",
+    "Varies in size throughout the day due to communication with the peritoneal cavity",
+    "Is hard and non-transilluminating",
+    "Associated with testicular pain",
+    "Does not transilluminate"
+   ],
+   "a": 1,
+   "e": "A communicating hydrocele has an open processus vaginalis allowing fluid to pass between the scrotum and peritoneum, causing size variation. A non-communicating hydrocele is closed and stable in size."
+  },
+  {
+   "q": "A 60-year-old man presents with a newly developed hydrocele. Which investigation is most appropriate to exclude an underlying cause?",
+   "o": [
+    "Scrotal ultrasound",
+    "Routine urinalysis",
+    "Serum PSA only",
+    "HIV test",
+    "CT scan of abdomen"
+   ],
+   "a": 0,
+   "e": "Scrotal ultrasound is the investigation of choice to exclude testicular tumour or other pathology. PSA is for prostate cancer screening. Urinalysis is not routinely required unless infection is suspected."
+  },
+  {
+   "q": "In a patient with a hydrocele who develops sudden scrotal pain and erythema, what is the most likely complication?",
+   "o": [
+    "Testicular torsion",
+    "Fournier's gangrene",
+    "Epididymo-orchitis",
+    "Hernia incarceration",
+    "Spermatocele"
+   ],
+   "a": 2,
+   "e": "Sudden pain and erythema in a hydrocele suggest superimposed epididymo-orchitis. Torsion presents with a hard, non-transilluminating testis. Fournier's gangrene is a severe necrotising fasciitis with systemic sepsis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four mechanisms causing hydrocele formation.",
+   "marks": 5,
+   "answer": "Excessive fluid production secondary to infection, torsion, trauma, tumour, or radiotherapy. Defective absorption as primary idiopathic hydrocele. Interference with lymphatic drainage due to filariasis (Wuchereria bancrofti). Congenital hydrocele from patent processus vaginalis in newborns."
+  },
+  {
+   "q": "Describe the clinical features differentiating a communicating from a non-communicating hydrocele.",
+   "marks": 5,
+   "answer": "A non-communicating hydrocele is impalpable or non-reducible and does not change size with posture. A communicating hydrocele varies in size throughout the day, often increasing with Valsalva manoeuvre, and may be reducible if a patent processus vaginalis is present."
+  },
+  {
+   "q": "Outline the investigation of choice for a suspected hydrocele in a low-resource setting.",
+   "marks": 5,
+   "answer": "Clinical examination is primary. Transillumination is characteristic: the swelling transilluminates brilliantly due to serous fluid. Ultrasound is reserved for diagnostic doubt, differentiating from hernia or tumour, or assessing testicular pathology."
+  },
+  {
+   "q": "Describe the management of a large, symptomatic hydrocele in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Management is surgical: hydrocelectomy via a scrotal or inguinal approach. In filarial aetiary, diethylcarbamazine may be given pre-operatively. Aspiration alone is discouraged due to high recurrence risk and infection risk. Post-operatively, support with scrotal support and analgesia is advised."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Pathophysiology, clinical features, and management of hydrocele.",
+   "marks": 20,
+   "answer": "**Definition and Mechanisms** A hydrocele is a collection of serous fluid between the parietal and visceral layers of the tunica vaginalis. It forms via four mechanisms: excessive fluid production (secondary to infection, trauma, tumour, or radiotherapy), defective absorption (primary idiopathic hydrocele the commonest in adults), interference with lymphatic drainage (filariasis due to Wuchereria bancrofti in tropical regions, which may produce a chylocele), and congenital persistence of the processus vaginalis. hydroceles accumulate significantly more. **Clinical Features** The hallmark is a painless, non-acute scrotal swelling. On examination, the swelling is transilluminant due to the fluid content. A non-communicating hydrocele is impalpable at the testis and does not reduce. A communicating hydrocele varies in size during the day, often increasing with Valsalva, and may be reducible if a patent processus vaginalis is present. Delayed presentation is common due to embarrassment or misdiagnosis as epididymitis. **Investigations** Diagnosis is clinical. Transillumination confirms the fluid nature. Ultrasound is used selectively to differentiate from inguinal hernia, differentiate a solid tumour, or assess testicular integrity if diagnosis is uncertain. In filarial endemic areas, blood film for microfilariae may be requested. **Management** Asymptomatic small hydroceles require no treatment. Symptomatic or large hydroceles are managed surgically via hydrocelectomy, either via a scrotal or inguinal approach. Aspiration is avoided due to recurrence and infection risk. In filarial aetiology, diethylcarbamazine may be given pre-operatively. Post-operatively, scrotal support and analgesia are advised. Recurrence is possible if the processus vaginalis is not adequately managed. **Complications** Complications are infrequent but include infection, recurrence of the hydrocele, and injury to the testis or vas deferens during surgery. Large chronic hydroceles may cause skin changes or discomfort. Filarial hydroceles may coexist with lymphoedema of the limb."
+  }
+ ],
+ "related": [
+  "Inguinal hernia",
+  "Testicular tumour",
+  "Epididymo-orchitis",
+  "Filariasis",
+  "Scrotal abscess",
+  "Varicocele",
+  "Spermatocele",
+  "Fournier's gangrene"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-05",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
