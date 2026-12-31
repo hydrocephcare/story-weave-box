@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 type Row = Record<string, string & number>;
 type Block = { kind: string; text?: string; title?: string; items?: string[]; rows?: Row[] };
 type Study = { to: string; name: string; clue: string; tests: string; plan: string; topic: string };
-export type Article = { path: string; kind: string; name: string; title: string; description: string; lead: string; level: number; ids: string[]; sections: { id: string; h: string; blocks: Block[] }[]; faq: { q: string; a: string }[]; sources: { name: string; url: string }[]; related: { to: string; name: string }[]; topic?: string; study: Study[]; glance: [string, string][]; likely?: { name: string; topic: string }[]; condition?: { id: string; name: string; topic: string } | null; crumb: { to: string; label: string } };
+export type Article = { path: string; kind: string; name: string; title: string; description: string; lead: string; level: number; ids: string[]; sections: { id: string; h: string; blocks: Block[] }[]; faq: { q: string; a: string }[]; sources: { name: string; url: string }[]; related: { to: string; name: string }[]; topic?: string; study: Study[]; glance: [string, string][]; now?: string[]; likely?: { name: string; topic: string }[]; condition?: { id: string; name: string; topic: string } | null; crumb: { to: string; label: string } };
 
 export const LEVEL = ["bg-[#e3f3ea] text-[#0f5132] dark:bg-[#12372a] dark:text-[#a7e3c4]", "bg-[#e2f1f4] text-[#0b4a58] dark:bg-[#113640] dark:text-[#a5dbe8]", "bg-[#fdeeda] text-[#7a4300] dark:bg-[#402a10] dark:text-[#f6cf96]", "bg-[#fbe4e1] text-[#8c1d18] dark:bg-[#481a17] dark:text-[#f8bdb7]"];
 /** How soon care is needed, in two or three words. */
@@ -111,7 +111,7 @@ export default function HealthArticle({ page }: { page: Article }) {
       <nav aria-label="On this page" className="sticky top-16 z-20 mt-2 border-b hx-line bg-background"><ul className={cn(wrap, "flex gap-6 overflow-x-auto [scrollbar-width:none]")}>{jumps.map(([id, l]) => <li key={id} className="shrink-0"><a href={`#${id}`} className="flex h-12 items-center text-[0.9375rem] font-bold text-foreground/75 hover:text-primary">{l}</a></li>)}</ul></nav>
       <div className={cn(wrap, "grid gap-x-16 gap-y-12 py-9 lg:grid-cols-[minmax(0,1fr)_17.5rem]")}>
         <article className="min-w-0">
-          <HealthNow names={page.condition ? [page.condition.name] : (page.likely ?? []).map((c) => c.name)} />
+          <HealthNow names={page.condition ? [page.condition.name] : page.now ?? []} />
           <div className="space-y-12">
             {student && <StudyView page={page} />}
             {parts.map((s) => <section key={s.id} id={s.id} className="scroll-mt-32"><h2 className={h}>{s.h}</h2><div className="mt-4 space-y-4 text-[1.0625rem] leading-[1.7] text-foreground/90">{s.blocks.map((b, i) => b.kind === "causes" ? <Finder key={page.path} ids={page.ids} rows={b.rows!} /> : s.id === "causes" ? null : <Draw key={i} b={b} used={used} />)}</div></section>)}

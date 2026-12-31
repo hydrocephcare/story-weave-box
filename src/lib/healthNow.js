@@ -12,7 +12,9 @@ const wordIn = (text, name) => new RegExp(`(?<![\\w-])${name.replace(/[.*+?^${}(
 export function pickNow(names, news, outbreaks, now = Date.now()) {
   if (!names.length) return outbreaks.slice(0, 4).map((o) => ({ title: `${o.name[0]}${o.places.length ? `: ${o.places.slice(0, 2).join(", ")}` : ""}`, at: o.at, to: `/outbreaks#${o.id}`, who: true }));
   const words = names.flatMap(namesOf); if (!words.length) return [];
-  const about = (t) => words.some((w) => wordIn(t, w)), fresh = (at) => now - Date.parse(at) < DAYS * 86_400_000;
+  // bird flu and pig flu carry the word influenza, but they are not the flu that a reader with a cough has
+  const animal = (t) => /\bH\d+N\d+\b|avian|bird flu|swine|zoonotic/i.test(t), wantsAnimal = words.some((w) => animal(w));
+  const about = (t) => words.some((w) => wordIn(t, w) && (wantsAnimal || !/^(flu|influenza)$/.test(w) || !animal(t))), fresh = (at) => now - Date.parse(at) < DAYS * 86_400_000;
   const who = outbreaks.flatMap((o) => o.reports.filter((r) => about(r.title)).slice(0, 1).map((r) => ({ title: r.title, at: r.at, to: r.url, who: true })));
   const own = news.filter((n) => about(n.title) && fresh(n.created_at) && !["health", "training"].includes(n.info?.section)).map((n) => ({ title: n.title, at: n.created_at, to: `/news/${n.slug}`, who: false }));
   return [...own.slice(0, 2), ...who.slice(0, 2)].sort((a, b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, 3);
