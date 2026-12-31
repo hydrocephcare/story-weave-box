@@ -4,7 +4,7 @@ import { keep, recall } from "@/lib/savedYear";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
-import { type PartialPage, writeTopicPage, topicWriteStatus, looksLikeBot, clearAiWriteCooldown } from "@/lib/topicWriter";
+import { type PartialPage, writeTopicPage, topicWriteStatus, clearAiWriteCooldown } from "@/lib/topicWriter";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
 import { addressOf } from "@/lib/hosts.js";
@@ -596,28 +596,4 @@ export function useTopicPage(slug: string) {
   const retry = useCallback(() => { clearRejected(slug); clearAiWriteCooldown(); setAttempt((a) => a + 1); }, [slug]);
   const writing = asking;
   return { topic, page, phase, fresh, redirectTo, retry, writing, coming, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
-}
-
-/**
- * Writes the deep exam notes for a topic, once. The writer is shown the revision page, so it adds what is missing and does not repeat it; the notes are
- * saved with the page and every later reader gets them without any AI call. Returns the notes, or why it failed.
- */
-export async function writeDeepNotes(slug: string, name: string, category: string, base: AiPage, past: string[] = []): Promise<{ deep: DeepNotes } | { error: "busy" | "failed" | "bot" }> {
-  if (looksLikeBot()) return { error: "bot" };
-  try {
-    const digest = { summary: base.summary, subject: base.subject, sections: base.sections.map((x) => ({ h: x.h, p: x.p, b: (x.b ?? []).slice(0, 4) })), exam: base.exam ?? [] };
-    const { data: sessionData } = await supabase.auth.getSession();
-    const token = sessionData.session?.access_token;
-    if (!token) return { error: "failed" };
-    const r = await fetch("/api/topic-write", {
-      method: "POST",
-      headers: { "content-type": "application/json", Authorization: `Bearer ${token}` },
-      body: JSON.stringify({ mode: "deep", slug, name, category, base: digest, past: past.slice(0, 12) }),
-    });
-    const j = (await r.json().catch(() => null)) as { status?: string; deep?: DeepNotes; saved?: boolean } | null;
-    if (j?.status === "published" && j.deep && j.saved === true) {
-      return { deep: j.deep };
-    }
-    return { error: r.status === 429 || r.status === 402 || r.status === 503 || j?.status === "busy" || j?.status === "limit" ? "busy" : "failed" };
-  } catch { return { error: "failed" }; }
 }

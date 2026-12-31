@@ -10,10 +10,17 @@ describe("topic-page resilience and review presentation", () => {
 
   it("offers a quick answer during both loading and generation states", () => {
     const page = fs.readFileSync("src/pages/TopicPage.tsx", "utf8");
-    expect(page).toContain('if (phase === "loading") return (');
-    expect(page.match(/<Writing slug=\{slug\} name=\{name\} \/>/g)).toHaveLength(3); // loading, waiting, and waiting on a page that has some material
+    expect(page).toContain('if (phase === "loading") return <TopicLoading slug={slug} name={name} />');
+    expect(page.match(/<Writing slug=\{slug\} name=\{name\} \/>/g)).toHaveLength(2); // waiting, and waiting on a page that has some material
     expect(page).toContain("<TopicStart slug={slug} name={name} />");
     expect(fs.readFileSync("src/components/topics/TopicStart.tsx", "utf8")).toContain("How is it treated?");
+  });
+
+  it("shows the words before the list of all topics has arrived", () => {
+    const loader = fs.readFileSync("src/lib/topics.ts", "utf8");
+    const shown = loader.indexOf("if (early) { setPage(early)"), waits = loader.indexOf("await resolving");
+    expect(shown).toBeGreaterThan(0);
+    expect(waits).toBeGreaterThan(shown);
   });
 
   it("does not expose the AI provider or clinician-review disclaimer in the topic badge", () => {
