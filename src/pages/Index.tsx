@@ -1,3 +1,4 @@
+import { HEALTH_COURSES } from "@/lib/courses.js";
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ArrowRight, CloudUpload, Search } from "lucide-react";
@@ -85,12 +86,12 @@ export default function Index() {
   return (
     <div className="min-h-dvh bg-background">
       <section className="bg-[hsl(var(--ink))] text-white">
-        <div className="mx-auto grid max-w-[1280px] gap-12 px-5 pb-14 pt-12 sm:pb-24 sm:pt-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-center lg:gap-20">
+        <div className="mx-auto grid max-w-[1280px] grid-cols-1 gap-12 px-5 pb-14 pt-12 sm:pb-24 sm:pt-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-center lg:gap-20">
           <div>
             <h1 className="hx text-[3rem] leading-[1.02] sm:text-[5rem] sm:leading-[0.98]">
               Learn it.<br />Practise it.<br /><span className="text-[hsl(var(--highlight))]">Remember it.</span>
             </h1>
-            <p className="mt-6 max-w-lg text-xl leading-relaxed text-white/75">Notes, question banks, past papers and flashcards for medical students, sorted by your year and unit.</p>
+            <p className="mt-6 max-w-lg text-xl leading-relaxed text-white/75">Notes, question banks, past papers and flashcards for medicine, nursing, clinical medicine, pharmacy, laboratory and every other health course.</p>
             <form
               onSubmit={(event) => {
                 event.preventDefault();
@@ -99,9 +100,9 @@ export default function Index() {
               role="search"
               className="mt-9 flex h-[4.5rem] max-w-xl items-center rounded-full bg-white focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
             >
-              <Search className="ml-7 h-6 w-6 shrink-0 text-slate-500" aria-hidden />
-              <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a topic, drug or question" aria-label="Search learning resources" className="h-full min-w-0 flex-1 bg-transparent px-4 text-lg text-slate-900 placeholder:text-slate-500 focus:outline-none" />
-              <button type="submit" className="mr-2 h-14 rounded-full bg-[hsl(var(--highlight))] px-7 text-base font-bold text-slate-900 hover:brightness-105">Search</button>
+              <Search className="ml-5 sm:ml-7 h-6 w-6 shrink-0 text-slate-500" aria-hidden />
+              <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a topic, drug or question" aria-label="Search learning resources" className="h-full min-w-0 flex-1 bg-transparent px-3 text-base sm:px-4 sm:text-lg text-slate-900 placeholder:text-slate-500 focus:outline-none" />
+              <button type="submit" className="mr-2 h-14 rounded-full bg-[hsl(var(--highlight))] px-5 sm:px-7 text-base font-bold text-slate-900 hover:brightness-105">Search</button>
             </form>
             {haveCounts && (
               <dl className="mt-8 flex flex-wrap gap-x-9 gap-y-3">
@@ -117,6 +118,11 @@ export default function Index() {
             </div>
           </div>
         </div>
+      </section>
+
+      <section className={cn(WRAP, "pt-12 sm:pt-20")} aria-labelledby="home-course">
+        <h2 id="home-course" className={H2}>What are you studying?</h2>
+        <ul className="mt-7 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">{[{ slug: "", name: "Medicine", to: `/year/${year}` }, { slug: "", name: "Dentistry", to: "/dental" }, ...HEALTH_COURSES.map((c) => ({ slug: c.slug, name: c.name, to: `/course/${c.slug}` }))].map((c) => <li key={c.to}><Link to={c.to} className="group flex h-full min-h-20 items-center justify-between gap-3 rounded-2xl bg-muted px-5 py-4 text-[1.0625rem] font-bold leading-snug transition-colors hover:bg-primary hover:text-primary-foreground sm:text-lg">{c.name}<ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1 group-hover:text-current max-sm:hidden" aria-hidden /></Link></li>)}</ul>
       </section>
 
       <section className={cn(WRAP, "pt-14 sm:pt-24")} aria-labelledby="home-units">
@@ -179,7 +185,7 @@ export default function Index() {
       <DeferredHomeSection minHeight={420}><HomeLatest year={year} /></DeferredHomeSection>
 
       <section className="mt-20 hx-soft sm:mt-32" aria-label="Our other sites"><div className={cn(WRAP, "grid gap-12 py-16 sm:py-24 md:grid-cols-2 md:gap-20")}>
-        {([["/health", "Not a medical student?", "Check a symptom, a medicine or a test result, and read health news in plain words.", "OmpathStudy Health"], ["/courses", "Studying something else?", "Past papers with answers for IT, business, hospitality, social sciences, science and engineering.", "Other courses"]] as const).map(([to, h, text, go]) => <div key={to}><h2 className={H2}>{h}</h2><p className="mt-4 max-w-md text-lg leading-relaxed text-foreground/70">{text}</p><Link to={to} className="mt-7 inline-flex h-14 items-center gap-2.5 rounded-full bg-primary px-8 text-lg font-bold text-primary-foreground hover:bg-primary/90">{go}<ArrowRight className="h-5 w-5" aria-hidden /></Link></div>)}
+        {([["/health", "Not a health student?", "Check a symptom, a medicine or a test result, and read health news in plain words.", "OmpathStudy Health"], ["/courses", "Studying something else?", "Past papers with answers for IT, business, hospitality, social sciences, science and engineering.", "Other courses"]] as const).map(([to, h, text, go]) => <div key={to}><h2 className={H2}>{h}</h2><p className="mt-4 max-w-md text-lg leading-relaxed text-foreground/70">{text}</p><Link to={to} className="mt-7 inline-flex h-14 items-center gap-2.5 rounded-full bg-primary px-8 text-lg font-bold text-primary-foreground hover:bg-primary/90">{go}<ArrowRight className="h-5 w-5" aria-hidden /></Link></div>)}
       </div></section>
     </div>
   );

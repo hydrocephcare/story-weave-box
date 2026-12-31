@@ -45,9 +45,10 @@ ${guide ? `- Two opening paragraphs that answer the reader's question at once.
 - "## What this means for you" with practical advice for a reader in any country: who is at risk, who is not, and what to do. Say honestly how small the risk is outside the area.
 - "## For medical students" with 250 to 350 words of accurate exam-level teaching on the condition or issue: cause, spread, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO practice.
 Choose the wording of the other headings to fit this story, so that no two articles look the same.`}
+Word most headings as the questions people type into a search engine ("Who is most at risk?"), and answer each one in its first sentence.
 
 Reply with ONLY one JSON object:
-{"title":"specific headline, 45 to 95 characters, with the place and the subject a reader would search for","summary":"two sentences, 120 to 240 characters","section":"kenya, africa, world or training","key":["3 to 4 one-sentence points, each with a fact"],"body":"the article"}
+{"title":"${health ? "clear title, 40 to 60 characters, that starts with the name of the condition. It is read in every country, so never put a country in it" : "specific headline, 45 to 95 characters, with the place and the subject a reader would search for"}","summary":"two sentences, 120 to 240 characters","section":"kenya, africa, world or training","key":["3 to 4 one-sentence points, each with a fact"],"body":"the article"}
 
 SOURCES
 ${sources.map((s, i) => `[${i + 1}] ${s.name}${s.date ? `, ${s.date}` : ""}\n${s.title}\n${s.text}`).join("\n\n")}`.slice(0, 25500);

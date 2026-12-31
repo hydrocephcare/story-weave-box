@@ -1,12 +1,13 @@
 import { topicIndexable, topicTitle } from "@/lib/topicMeta";
 import "@/styles/topic-editorial.css";
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { Suspense, lazy, useEffect, useMemo, useState, type ReactNode } from "react";
 import { useReadLog } from "@/lib/readLog";
 import SaveTopicButton from "@/components/SaveTopicButton";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
 import MyNotesBox from "@/components/MyNotesBox";
 import BooksForPage from "@/components/BooksForPage";
 import ContactBox from "@/components/health/ContactBox";
+import HealthNow from "@/components/health/HealthNow";
 import SponsorLine from "@/components/SponsorLine";
 import AdSlot from "@/components/AdSlot";
 import StudyTools from "@/components/StudyTools";
@@ -30,7 +31,6 @@ import { useAccess } from "@/lib/access";
 import { useFeatures } from "@/lib/features";
 import { openSubscribePrompt } from "@/lib/subscribe-prompt";
 import { DOMAIN_STYLE, imageCaption, type DeepNotes, rememberTopic, slugFromName, topicPath, useTopicIndex, useTopicPage, type TopicIndexItem, type TopicQuestion } from "@/lib/topics";
-import { useWebMedia } from "@/lib/webMedia";
 import { Answer } from "@/components/ai/AnswerText";
 import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
@@ -45,6 +45,9 @@ const darkButton = "inline-flex items-center gap-2 rounded-lg border border-whit
 const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 /** One section of the article: a large serif heading and text that flows. No boxes, no rules, no colour bars: space and type do the work. */
+const TopicStart = lazy(() => import("@/components/topics/TopicStart"));
+const TopicHealth = lazy(() => import("@/components/health/TopicHealth"));
+
 function Section({ id, title, children, first, deep }: { id: string; title: string; children: ReactNode; first?: boolean; deep?: boolean }) {
   return (
     <section id={id} data-deep={deep ? "1" : undefined} className={cn("topic-section scroll-mt-28", first ? "pt-1" : "mt-12 sm:mt-14")}>
@@ -319,22 +322,9 @@ function Coming({ headings, busy, retry }: { headings: string[]; busy: boolean; 
   );
 }
 
-function Writing({ name }: { name: string }) {
-  const media = useWebMedia(name);
-  return (
-    <div role="status" aria-live="polite" aria-label={`Loading ${name}`} className="space-y-8">
-      {media?.extract && (
-        <section className="rounded-2xl border border-border bg-card p-4 sm:p-5" aria-label={`Quick answer about ${name}`}>
-          <h2 className="font-serif text-lg font-bold">Quick answer</h2>
-          <p className="mt-2 text-[15px] leading-relaxed text-foreground/85">{media.extract}</p>
-          <p className="mt-2 text-xs text-muted-foreground">A short introduction.</p>
-        </section>
-      )}
-      {[0, 1, 2].map((i) => (
-        <div key={i} aria-hidden><div className="h-1 w-12 rounded-full bg-primary/40" /><div className="mt-4 h-8 w-2/5 animate-pulse rounded bg-foreground/10" /><div className="mt-5 space-y-3"><div className="h-4 w-full animate-pulse rounded bg-foreground/10" /><div className="h-4 w-11/12 animate-pulse rounded bg-foreground/10" /><div className="h-4 w-4/5 animate-pulse rounded bg-foreground/10" /></div></div>
-      ))}
-    </div>
-  );
+/** While the notes are on their way: the short answers the site already has, and one thin moving line instead of empty grey boxes. */
+function Writing({ slug, name }: { slug: string; name: string }) {
+  return <div className="space-y-7"><Suspense fallback={null}><TopicStart slug={slug} name={name} /></Suspense><div role="status" aria-label={`Loading ${name}`} className="h-1.5 overflow-hidden rounded-full bg-primary/15"><div className="topic-bar h-full w-1/3 rounded-full bg-primary" /></div></div>;
 }
 
 /** /topic/<slug>: a plain, readable article about one subject (definition first), with the library's notes and questions underneath. */
@@ -432,41 +422,30 @@ export default function TopicPage() {
   if (redirectTo) return <Navigate to={redirectTo.startsWith("/") ? redirectTo : topicPath(redirectTo)} replace />;
 
   if (phase === "loading") return (
-    <main className="mx-auto max-w-6xl px-5 py-10 lg:py-14">
-      <h1 className="font-serif text-3xl font-bold text-foreground sm:text-4xl">{name}</h1>
-      <div className="mt-3 flex flex-wrap items-center gap-3">
-        <p className="text-sm text-muted-foreground">Opening the notes and questions.</p>
-        <button type="button" onClick={() => openAI(`Give me a concise clinical overview of ${name}, including its definition, key features and the most important examination points.`)} className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2 text-sm font-bold text-foreground hover:bg-primary/15">
-          <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
-        </button>
-      </div>
-      <div className="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-        <div className="h-56 animate-pulse rounded-2xl bg-muted/60" />
-        <div className="h-56 animate-pulse rounded-2xl bg-muted/60" />
-      </div>
+    <main className="mx-auto max-w-5xl px-5 py-10 lg:py-14">
+      <h1 className="mb-7 font-serif text-3xl font-bold leading-tight sm:text-5xl">{name}</h1>
+      <Writing slug={slug} name={name} />
     </main>
   );
 
   if (!topic && !page) {
+    const useful = phase !== "limit" && phase !== "rejected";
     return (
-      <main className="mx-auto max-w-xl px-5 py-16">
+      <main className={cn("mx-auto px-5 py-10 lg:py-14", useful ? "max-w-5xl" : "max-w-xl")}>
         <Helmet><title>{name} | Ompath Study</title><meta name="robots" content="noindex" /></Helmet>
-        {phase === "writing" && (
-          <div className="space-y-6">
-            <div className="flex flex-wrap items-start justify-between gap-4">
-              <div className="max-w-3xl">
-                <h1 className="font-serif text-2xl font-bold sm:text-3xl">{name}</h1>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">Start with the short answer and the notes below.</p>
+        {useful && (
+          <div className="space-y-7">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <h1 className="font-serif text-3xl font-bold leading-tight sm:text-5xl">{name}</h1>
+              <div className="flex flex-wrap gap-2.5">
+                {phase !== "writing" && <button type="button" onClick={retry} className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" aria-hidden /> Try again</button>}
+                <button type="button" onClick={() => openAI(`Give me a quick, clinically accurate overview of ${name} for a health student. Explain the definition, mechanism, key clinical features, initial investigations and first-line management in concise steps.`)} className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-5 py-2.5 font-bold hover:bg-primary/15"><Sparkles className="h-4 w-4 text-primary" aria-hidden /> Ask about it</button>
               </div>
-              <button type="button" onClick={() => openAI(`Give me a quick, clinically accurate MBChB-level overview of ${name}. Explain the definition, mechanism, key clinical features, initial investigations and first-line management in concise steps.`)} className="inline-flex shrink-0 items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2.5 text-sm font-bold text-foreground hover:bg-primary/15">
-                <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
-              </button>
             </div>
-            <Writing name={name} />
-            <div className="grid gap-6 lg:grid-cols-2">
-              <LibrarySearchHits query={name} />
-              <NotesAbout name={name} />
-            </div>
+            {phase === "writing" ? <Writing slug={slug} name={name} /> : <Suspense fallback={null}><TopicStart slug={slug} name={name} /></Suspense>}
+            <LibrarySearchHits query={name} />
+            <NotesAbout name={name} />
+            <DidYouMean query={name} className="text-left" />
           </div>
         )}
         {phase === "limit" && (
@@ -476,23 +455,7 @@ export default function TopicPage() {
             <button type="button" onClick={() => openSubscribePrompt("Open as many topics as you like.")} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">View plans</button>
           </div>
         )}
-        {phase === "busy" && (
-          <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">{name} is not open just now</h1>
-            <p className="mt-2 text-sm text-muted-foreground">Please try again in a little while. These notes cover it meanwhile.</p>
-            <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" /> Try again</button>
-          </div>
-        )}
         {phase === "rejected" && <div className="text-center"><h1 className="font-serif text-2xl font-bold">“{name}” is not on Ompath Study</h1><p className="mt-2 text-sm text-muted-foreground">We only cover medicine and health: diseases, anatomy, physiology, pathology, microbiology, pharmacology, and reproductive and public health.</p><DidYouMean query={name} className="mt-6 text-left" /><button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-primary px-4 py-2 text-sm font-bold text-primary hover:bg-primary/5">This is a medical term? Try again</button></div>}
-        {(phase === "failed" || phase === "unavailable" || phase === "missing") && (
-          <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">{name} is not open just now</h1>
-            <p className="mt-2 text-sm text-muted-foreground">Please come back a little later. The rest of the site has notes and questions for you meanwhile.</p>
-            <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" /> Try again</button>
-          </div>
-        )}
-        {(phase === "busy" || phase === "failed" || phase === "unavailable" || phase === "missing") && <DidYouMean query={name} className="mt-8 text-left" />}
-        {(phase === "busy" || phase === "failed" || phase === "unavailable" || phase === "missing") && <NotesAbout name={name} />}
         <p className="mt-6 flex justify-center gap-2"><Link to={`/search?q=${encodeURIComponent(name)}`} className="rounded-lg border border-border px-4 py-2 text-sm font-bold">Search for “{name}”</Link><Link to="/topics" className="rounded-lg border border-border px-4 py-2 text-sm font-bold">All topics</Link></p>
       </main>
     );
@@ -597,11 +560,13 @@ export default function TopicPage() {
               <ul className="mt-3 space-y-2.5">{page!.glance!.map((g) => <li key={g.a} className="flex gap-3 text-[1.0625rem] leading-relaxed"><span className="mt-[0.7rem] h-2 w-2 shrink-0 rounded-full bg-[hsl(var(--highlight))]" aria-hidden /><span><strong>{g.a}:</strong> {g.b}</span></li>)}</ul>
             </section>
           )}
+          {isDisease && <HealthNow names={[name]} className="mb-6" />}
           <OutlineLine title={name} className="mb-5" />
           {(summary || aiSections.length > 0) && <StudyTools className="mb-6" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((x) => [x.h, x.p, ...(x.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} />}
           <Contents items={toc} className="mb-10" />
           <div className="topic-content-start space-y-4">
-            {writing && !coming && <Writing name={name} />}
+            {writing && !coming && <Writing slug={slug} name={name} />}
+            {!writing && !page && <Suspense fallback={null}><TopicStart slug={slug} name={name} /></Suspense>}
             {coming && <p role="note" className="border-b border-border pb-4 text-base text-muted-foreground">Check doses and treatment with your textbook or national guideline before you use them.</p>}
             {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !topic?.sec?.length && (
               <div className="py-6">
@@ -731,6 +696,7 @@ export default function TopicPage() {
               </div>
             </div>
 
+            <Suspense fallback={null}><TopicHealth slug={slug} name={name} className="mt-14" /></Suspense>
             <ContactBox about={name} className="mt-14 sm:mt-20" />
             <BooksForPage text={`${name} ${summary}`} className="mt-14 sm:mt-20" />
             <AdSlot />

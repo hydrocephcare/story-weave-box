@@ -129,7 +129,7 @@ describe("pages for search engines", () => {
     expect((p.schema[0] as { "@type": string })["@type"]).toBe("NewsArticle");
   });
   it("lists a section and only the last two days in the news sitemap", () => {
-    expect(newsListPage([row], "africa").body).not.toContain("/news/cholera-isiolo");
+    expect(newsListPage([row], "health").body).not.toContain("/news/cholera-isiolo");
     expect(newsListPage([row], "kenya").body).toContain("/news/cholera-isiolo");
     expect(newsSitemap([row], now)).toContain("<news:title>"); expect(newsSitemap([row], now + 3 * 86_400_000)).not.toContain("<news:title>");
   });

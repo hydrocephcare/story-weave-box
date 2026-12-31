@@ -1,8 +1,9 @@
 import { neon } from "@neondatabase/serverless";
+import { HEALTH_COURSES } from "../src/lib/courses.js";
 
 // New study pages plus every contributed past paper, so each one can be found in search.
 const SITE = "https://www.ompathstudy.com";
-const PAGES = ["/exam-revision", "/contribute", "/anki-card-maker", "/anki-card-maker/blog", "/anki-for-medical-students"];
+const PAGES = [...HEALTH_COURSES.map((c) => `/course/${c.slug}`), "/exam-revision", "/contribute", "/anki-card-maker", "/anki-card-maker/blog", "/anki-for-medical-students"];
 const esc = (v) => String(v).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 export async function onRequest() {

@@ -4,7 +4,7 @@ const LIMIT = 20;
 export default async function assist(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ error: "POST only" });
-  const ip = String(req.headers["cf-connecting-ip"] || req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "unknown";
+  const ip = String(req.headers["x-forwarded-for"] || req.headers["cf-connecting-ip"] || "").split(",")[0].trim() || "unknown";
   const now = Date.now();
   const mine = (hits.get(ip) || []).filter((t) => now - t < 3_600_000);
   if (mine.length >= LIMIT) return res.status(429).json({ error: "You have used the helper a lot this hour. Please try again a little later." });
@@ -13,7 +13,7 @@ export default async function assist(req, res) {
   try {
     const response = await fetch("https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai", {
       method: "POST",
-      headers: { "Content-Type": "application/json", apikey: "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP" },
+      headers: { "Content-Type": "application/json", apikey: "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP", "x-ompath-guest-ip": ip.slice(0, 80) },
       body: JSON.stringify({ task: "public_assist", ...body }),
       signal: AbortSignal.timeout(55000),
     });

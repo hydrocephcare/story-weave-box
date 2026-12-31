@@ -1,56 +1,58 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { ArrowRight, Search } from "lucide-react";
-import HealthShell, { EmergencyBar, More, Part } from "@/components/health/HealthShell";
-import { NewsPicture } from "@/components/news/NewsCard";
+import { Activity, Baby, Brain, Calculator, FlaskConical, HeartPulse, MapPin, Phone, Pill, Siren, Stethoscope } from "lucide-react";
+import AskBox from "@/components/health/AskBox";
+import ContactBox from "@/components/health/ContactBox";
+import { CountryPick, More, Part, wrap } from "@/components/health/HealthShell";
+import { useNearby } from "@/components/health/NearYou";
+import { NewsPicture, NewsRow, NewsTile } from "@/components/news/NewsCard";
+import { useCountry } from "@/health/country";
+import { TOGETHER_LIST } from "@/health/signPages.js";
 import { HEALTH_PAGES } from "@/health/pages.js";
-import { LABS } from "@/health/labs.js";
-import { MEDICINES } from "@/health/medicines.js";
-import { FIRST_AID } from "@/health/firstAid.js";
-import { SYMPTOMS } from "@/health/triage.js";
-import { QUESTIONS_CATEGORY, newsAge, newsPath, useNews, type News } from "@/lib/news";
+import { whereTo } from "@/lib/healthFind";
+import { QUESTIONS_CATEGORY, isFrom, labelOf, newsAge, newsPath, useNews, type News } from "@/lib/news";
+import { PAGE_META } from "@/lib/pageMeta";
+import { SITE_URL, updateMetaTags } from "@/lib/seo";
+import { cn } from "@/lib/utils";
 
-type Hit = { to: string; name: string; kind: string };
-const FIXED: Hit[] = [
-  ...SYMPTOMS.map((s) => ({ to: `/symptom-checker?for=${s.id}`, name: s.name[0], kind: "Symptom" })), ...FIRST_AID.map((f) => ({ to: `/first-aid#${f.id}`, name: f.name[0], kind: "First aid" })),
-  ...MEDICINES.map((m) => ({ to: `/medicines/${m.slug}`, name: m.name, kind: "Medicine" })), ...(LABS as unknown as { id: string; name: string[] }[]).map((l) => ({ to: `/lab-results?test=${l.id}`, name: l.name[0], kind: "Test result" })),
-  ...HEALTH_PAGES.filter((p) => p.to !== "/health").map((p) => ({ to: p.to, name: p.name[0], kind: "Page" })),
-];
-/** Everything on the health site whose name has all the typed words; names that begin with them come first. */
-export function findHealth(typed: string, answers: Pick<News, "title" | "slug" | "category">[] = []): Hit[] {
-  const words = typed.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
-  if (!words.length || words.join("").length < 2) return [];
-  const all = [...FIXED, ...answers.map((n) => ({ to: newsPath(n), name: n.title, kind: "Answer" }))];
-  return all.filter((h) => words.every((w) => h.name.toLowerCase().includes(w))).sort((a, b) => Number(b.name.toLowerCase().startsWith(words[0])) - Number(a.name.toLowerCase().startsWith(words[0]))).slice(0, 7);
-}
+const TOOLS = [["/conditions", Stethoscope], ["/lab-results", FlaskConical], ["/health-calculators", Calculator], ["/vaccines", Baby], ["/wellbeing", Brain], ["/outbreaks", Activity], ["/get-help", Phone], ["/visit-plan", HeartPulse]] as const;
+const TRY = ["Yellow tongue, high fever, painful gums", "Ibuprofen", "Low haemoglobin", "Rash on both cheeks"];
 
-function Find({ answers }: { answers: News[] }) {
-  const [q, setQ] = useState(""), go = useNavigate();
-  const hits = useMemo(() => findHealth(q, answers), [q, answers]);
+const tile = "rounded-3xl";
+/** What is spreading, seen from the reader's country. */
+function AlertsTile({ className }: { className?: string }) {
+  const c = useCountry(), near = useNearby(), first = near?.[0];
   return (
-    <form role="search" className="relative max-w-3xl" onSubmit={(e) => { e.preventDefault(); if (hits[0]) go(hits[0].to); else if (q.trim()) go(`/questions?q=${encodeURIComponent(q.trim())}`); }}>
-      <label className="flex h-[4.75rem] items-center gap-4 rounded-full bg-background px-7 shadow-[0_24px_60px_-24px_rgb(6_40_38/0.35)] ring-primary focus-within:ring-2 sm:h-[5.5rem] sm:px-9"><Search className="h-7 w-7 shrink-0 text-primary" aria-hidden /><span className="sr-only">Search health</span><input type="search" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} placeholder="A symptom, medicine or test" className="h-full min-w-0 flex-1 bg-transparent text-xl outline-none placeholder:text-foreground/50 sm:text-2xl" /></label>
-      {hits.length > 0 && <ul className="absolute inset-x-0 top-full z-20 mt-3 overflow-hidden rounded-[2rem] bg-popover py-3 shadow-[0_30px_80px_-20px_rgb(0_0_0/0.35)]">{hits.map((h) => <li key={h.kind + h.to}><Link to={h.to} className="flex items-baseline justify-between gap-5 px-8 py-3.5 text-lg font-semibold hover:bg-muted">{h.name}<span className="shrink-0 text-base font-normal text-muted-foreground">{h.kind}</span></Link></li>)}</ul>}
-    </form>
+    <section aria-label="Outbreaks near you" className={cn(tile, "flex flex-col bg-[#fdeeda] px-6 py-6 text-[#4a2a00] dark:bg-[#3a280f] dark:text-[#f8ddb4]", className)}>
+      <div className="flex flex-wrap items-center justify-between gap-3"><p className="flex items-center gap-1.5 text-[0.9375rem] font-bold"><MapPin className="h-4 w-4" aria-hidden />Outbreaks near you</p><CountryPick label="Your country" /></div>
+      {first ? <><Link to={`/outbreaks#${first.id}`} className="group mt-5 block"><h2 className="hx text-[1.5rem] leading-tight group-hover:underline">{first.ring === 0 ? `${first.name[0]}: the latest for ${c.name}` : `${first.name[0]}${first.where.length ? `: ${first.where.slice(0, 2).join(", ")}` : ""}`}</h2>{first.known && <p className="mt-1.5 max-w-xl text-[0.9375rem] leading-snug opacity-85">{first.known.safe[0]}</p>}</Link>
+        <ul className="mt-5 divide-y divide-current/15 border-t border-current/15">{near!.slice(1, 4).map((o) => <li key={o.id}><Link to={`/outbreaks#${o.id}`} className="flex flex-wrap items-baseline justify-between gap-x-4 py-2.5 text-[0.9375rem] hover:underline"><span className="font-bold">{o.name[0]}</span><span className="opacity-80">{o.where.slice(0, 2).join(", ") || newsAge(o.at)}</span></Link></li>)}</ul></>
+        : <Link to="/outbreaks" className="mt-5 block"><h2 className="hx text-[1.5rem] leading-tight">What is spreading now</h2><p className="mt-1.5 text-[0.9375rem]">Where it is, the signs, and how to stay safe.</p></Link>}
+    </section>
   );
 }
 
-/** The front of the health site: one question, one search, then the few things people come for. */
+/** The front of the health site: one box that takes anything, and around it the things people come to do. */
 export default function HealthHub() {
-  const answers = useNews(400, QUESTIONS_CATEGORY), news = useNews(4);
-  const [lead, ...rest] = news ?? [];
-  const tools = ["/lab-results", "/health-calculators", "/medicines", "/vaccines", "/outbreaks", "/wellbeing"].map((to) => HEALTH_PAGES.find((p) => p.to === to)!);
+  const answers = useNews(400, QUESTIONS_CATEGORY), news = useNews(60), go = useNavigate(), c = useCountry();
+  useEffect(() => { const m = PAGE_META["/health"]; updateMetaTags({ title: m.title, description: m.description, url: `${SITE_URL}/health`, type: "website" }); }, []);
+  const ask = (t: string) => { const w = whereTo(t, answers ?? []); go(w.to, { state: w.state }); };
+  // the reader's own country first, then the rest of the world; guides are not news
+  const list = useMemo(() => { const all = (news ?? []).filter((n) => ["kenya", "africa", "world"].includes(n.info.section)), own = c.name ? all.filter((n) => isFrom(n, c.name)).slice(0, 2) : []; return [...own, ...all.filter((n) => !own.includes(n))]; }, [news, c.name]), [lead, ...rest] = list;
   return (
-    <HealthShell path="/health" about="my health" title="How can we help you today?" hero={<><Find answers={answers ?? []} /><p className="mt-9 flex max-w-4xl flex-wrap gap-x-7 gap-y-3 text-xl">{SYMPTOMS.slice(0, 7).map((s) => <Link key={s.id} to={`/symptom-checker?for=${s.id}`} className="font-semibold text-foreground/75 underline decoration-primary/40 decoration-2 underline-offset-[7px] hover:text-primary">{s.name[0]}</Link>)}</p></>}>
-      <Part>
-        <div className="grid items-center gap-12 lg:grid-cols-[1fr_1fr] lg:gap-24">
-          <div><h2 className="hx text-[2.4rem] leading-[1.06] sm:text-[4rem]">Hospital, clinic or home?</h2><p className="mt-5 max-w-xl text-xl leading-relaxed text-foreground/70">Answer two short steps about what you feel. You see how soon you need care, and what helps until then.</p><Link to="/symptom-checker" className="mt-9 inline-flex h-16 items-center gap-3 rounded-full bg-primary px-9 text-xl font-bold text-primary-foreground hover:bg-primary/90">Check a symptom<ArrowRight className="h-5 w-5" aria-hidden /></Link></div>
-          <EmergencyBar className="sm:block sm:py-14 [&>div+div]:sm:mt-9" />
-        </div>
-      </Part>
-      {(answers?.length ?? 0) > 3 && <Part soft title="People are asking" side={<More to="/questions">All questions</More>}><ul>{answers!.slice(0, 5).map((n) => <li key={n.id} className="border-t hx-line last:border-b"><Link to={newsPath(n)} className="group grid gap-x-14 gap-y-3 py-8 lg:grid-cols-[1.1fr_1fr_auto] lg:items-center"><h3 className="hx text-[1.6rem] leading-tight group-hover:text-primary sm:text-[2rem]">{n.title}</h3><p className="line-clamp-2 text-lg leading-relaxed text-foreground/65">{n.meta_description}</p><ArrowRight className="hidden h-7 w-7 text-primary transition-transform group-hover:translate-x-2 lg:block" aria-hidden /></Link></li>)}</ul></Part>}
-      <Part title="Work it out"><ul className="grid gap-x-16 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">{tools.map((p) => <li key={p.to}><Link to={p.to} className="group block"><h3 className="hx text-[1.75rem] leading-tight group-hover:text-primary">{p.name[0]}</h3><p className="mt-2.5 text-lg leading-relaxed text-foreground/65">{p.short[0]}</p></Link></li>)}</ul></Part>
-      {lead && <Part soft title="In the news" side={<More to="/news">All news</More>}><div className="grid gap-12 lg:grid-cols-[1.5fr_1fr] lg:gap-16"><Link to={newsPath(lead)} className="group block"><NewsPicture item={lead} width={960} className="aspect-[16/10] w-full rounded-[2rem]" /><h3 className="hx mt-7 text-[1.8rem] leading-[1.15] group-hover:text-primary sm:text-[2.6rem]">{lead.title}</h3><p className="mt-3 text-lg text-foreground/60">{newsAge(lead.created_at)}</p></Link><ul className="space-y-10">{rest.map((n) => <li key={n.id}><Link to={newsPath(n)} className="group block"><h3 className="hx text-[1.45rem] leading-snug group-hover:text-primary">{n.title}</h3><p className="mt-2 text-base text-foreground/60">{newsAge(n.created_at)}</p></Link></li>)}</ul></div></Part>}
-    </HealthShell>
+    <div className="site-health">
+      <div className={cn(wrap, "grid grid-cols-2 gap-3 pt-3 sm:gap-4 sm:pt-6 lg:grid-cols-12")}>
+        <header className={cn(tile, "col-span-2 flex flex-col site-ink justify-between gap-7 px-6 py-8 sm:px-9 sm:py-10 lg:col-span-8 lg:min-h-[25rem]")}><div><h1 className="hx max-w-xl text-[2.2rem] leading-[1.05] sm:text-[3.3rem]">Tell us what you feel.</h1><p className="mt-3 max-w-lg text-[1.0625rem] leading-relaxed text-white/75 sm:text-[1.15rem]">Or type a medicine, a test result or a question. You get a straight answer, and how soon to act.</p></div><div><AskBox onAsk={ask} action="Search" label="Search health" placeholder="fever and headache" className="max-w-none text-foreground" /><p className="mt-4 flex flex-wrap gap-2 text-[0.9375rem]">{TRY.map((t, i) => <button key={t} type="button" onClick={() => ask(t)} className={cn("rounded-full bg-white/10 px-3.5 py-1.5 font-semibold text-white/90 hover:bg-white/20", i === 3 && "max-sm:hidden")}>{t}</button>)}</p></div></header>
+        {lead ? <Link to={newsPath(lead)} className={cn(tile, "group relative col-span-2 flex min-h-[17rem] items-end overflow-hidden bg-[hsl(var(--ink))] text-white max-lg:order-last lg:col-span-4")}><NewsPicture item={lead} eager width={960} className="absolute inset-0 h-full w-full transition-transform duration-700 group-hover:scale-105" /><span aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent" /><span className="relative p-6"><span className="text-[0.875rem] font-semibold text-white/85">{labelOf(lead)}, {newsAge(lead.created_at)}</span><span className="hx mt-1.5 block text-[1.3rem] leading-snug group-hover:underline">{lead.title}</span></span></Link> : <div aria-hidden className={cn(tile, "col-span-2 min-h-[17rem] animate-pulse bg-muted max-lg:order-last lg:col-span-4")} />}
+        <AlertsTile className="col-span-2 lg:col-span-6" />
+        <Link to="/medicines" className={cn(tile, "group flex flex-col justify-between gap-6 bg-primary px-5 py-6 text-primary-foreground sm:px-6 lg:col-span-3")}><Pill className="h-7 w-7" strokeWidth={1.8} aria-hidden /><span><span className="hx block text-[1.2rem] leading-tight group-hover:underline sm:text-[1.5rem]">Can I take these together?</span><span className="mt-1.5 block text-[0.9375rem] leading-snug opacity-90">Check two or more medicines</span></span></Link>
+        <div className={cn(tile, "flex flex-col justify-between gap-6 bg-[#b3261e] px-5 py-6 text-white sm:px-6 lg:col-span-3")}><Siren className="h-7 w-7" strokeWidth={1.8} aria-hidden /><div><a href={`tel:${c.ambulance}`} className="hx block text-[2.2rem] leading-none hover:underline sm:text-[2.75rem]"><span className="sr-only">Call an ambulance: </span>{c.ambulance}</a><p className="mt-2 text-[0.9375rem] leading-snug text-white/90">Ambulance{c.id ? `, ${c.name}` : ""}</p><Link to="/first-aid" className="mt-2 inline-block text-[0.9375rem] font-bold underline underline-offset-4">First aid</Link></div></div>
+      </div>
+      <Part><ul className="grid grid-cols-2 gap-x-8 gap-y-7 lg:grid-cols-4">{TOOLS.map(([to, Icon]) => { const p = HEALTH_PAGES.find((x) => x.to === to)!; return <li key={to}><Link to={to} className="group block sm:flex sm:gap-3.5"><Icon className="h-6 w-6 shrink-0 text-primary sm:mt-0.5" strokeWidth={1.8} aria-hidden /><span className="max-sm:mt-2 max-sm:block"><span className="block font-bold leading-snug group-hover:text-primary group-hover:underline">{p.name[0]}</span><span className="mt-0.5 block text-[0.9375rem] leading-snug text-foreground/65">{p.short[0]}</span></span></Link></li>; })}</ul></Part>
+      <Part soft title="Symptoms people look up together" side={<More to="/symptoms">All symptoms</More>}><ul className="flex flex-wrap gap-2.5">{TOGETHER_LIST.filter((_, i) => i % 4 === 0).slice(0, 18).map((t, i) => <li key={t.to} className={cn(i > 9 && "max-sm:hidden")}><Link to={t.to} className="block rounded-full bg-background px-4 py-2 text-[0.9375rem] font-semibold ring-1 ring-foreground/10 hover:text-primary hover:ring-primary">{t.name}</Link></li>)}</ul></Part>
+      {rest.length > 2 && <Part title="Health news" side={<More to="/news">All news</More>}><div className="hidden gap-x-7 gap-y-9 sm:grid sm:grid-cols-2 lg:grid-cols-4">{rest.slice(0, 4).map((n) => <NewsTile key={n.id} item={n} />)}</div><div className="divide-y divide-foreground/10 sm:hidden">{rest.slice(0, 4).map((n) => <NewsRow key={n.id} item={n} />)}</div></Part>}
+      {(answers?.length ?? 0) > 3 && <Part soft title="People are asking" side={<More to="/questions">All questions</More>}><ul className="grid gap-x-12 sm:grid-cols-2">{answers!.slice(0, 8).map((n) => <li key={n.id} className="border-t hx-line py-3.5"><Link to={newsPath(n)} className="group block"><h3 className="font-bold leading-snug group-hover:text-primary group-hover:underline">{n.title}</h3><p className="mt-1 line-clamp-2 text-[0.9375rem] leading-relaxed text-foreground/65">{n.meta_description}</p></Link></li>)}</ul></Part>}
+      <ContactBox about="my health" wide />
+    </div>
   );
 }

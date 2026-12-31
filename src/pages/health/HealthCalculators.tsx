@@ -25,9 +25,9 @@ const num = (s: string, lo: number, hi: number) => { const v = Number(s); return
 const day = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "long", year: "numeric" });
 
 type FieldProps = { label: string; unit?: string; value: string; set: (v: string) => void };
-const Num = ({ label, unit, value, set }: FieldProps) => <label className="block min-w-0 text-lg font-bold">{label}{unit && <span className="font-normal text-foreground/60"> ({unit})</span>}<input type="number" inputMode="decimal" min={0} value={value} onChange={(e) => set(e.target.value)} className={cn(field, "h-20 text-[2rem] font-semibold")} /></label>;
-const Day = ({ label, value, set }: FieldProps) => <label className="block min-w-0 text-lg font-bold">{label}<input type="date" max={today()} value={value} onChange={(e) => set(e.target.value)} className={field} /></label>;
-const Pick = ({ label, value, set, options }: FieldProps & { options: [string, string][] }) => <label className="block min-w-0 text-lg font-bold">{label}<select value={value} onChange={(e) => set(e.target.value)} className={field}>{options.map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></label>;
+const Num = ({ label, unit, value, set }: FieldProps) => <label className="block min-w-0 text-base font-bold">{label}{unit && <span className="font-normal text-foreground/60"> ({unit})</span>}<input type="number" inputMode="decimal" min={0} value={value} onChange={(e) => set(e.target.value)} className={cn(field, "h-12 text-[1.35rem] font-semibold")} /></label>;
+const Day = ({ label, value, set }: FieldProps) => <label className="block min-w-0 text-base font-bold">{label}<input type="date" max={today()} value={value} onChange={(e) => set(e.target.value)} className={field} /></label>;
+const Pick = ({ label, value, set, options }: FieldProps & { options: [string, string][] }) => <label className="block min-w-0 text-base font-bold">{label}<select value={value} onChange={(e) => set(e.target.value)} className={field}>{options.map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></label>;
 type Answer = { tone?: Tone; big?: string; title: string; text: ReactNode } | null;
 
 /** What each calculator is called, and the question it answers. */
@@ -57,13 +57,13 @@ export default function HealthCalculators() {
   const [fields, work] = made[id], a = work();
   return (
     <HealthShell path="/health-calculators" about="my health numbers" title="Know your numbers" lead="For adults. Nothing is saved or sent.">
-      <div className={cn(wrap, "pb-20 pt-10 sm:pb-32")}>
-        <div role="tablist" aria-label="Calculators" className="-mx-6 flex gap-2 overflow-x-auto px-6 pb-3 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0">{CALCULATORS.map(([k, l]) => <button key={k} type="button" role="tab" aria-selected={k === id} onClick={() => go(`#${k}`, { replace: true })} className={cn("h-12 shrink-0 rounded-full px-6 text-lg font-bold transition-colors", k === id ? "bg-primary text-primary-foreground" : "bg-foreground/[0.06] hover:bg-foreground/[0.1]")}>{l}</button>)}</div>
-        <div role="tabpanel" className="mt-14 grid gap-12 lg:grid-cols-2 lg:gap-20">
-          <div><h2 className="hx text-[2.2rem] leading-[1.08] sm:text-[3.25rem]">{question}</h2><div className="mt-10 grid content-start gap-6 sm:grid-cols-2">{fields}</div></div>
-          <div aria-live="polite" className={cn("flex min-h-[20rem] flex-col justify-center rounded-[2rem] px-8 py-12 text-white transition-colors sm:px-12", a?.tone ? TONES[a.tone] : "bg-[hsl(var(--ink))]")}>{a ? <><p className="hx text-[2.6rem] leading-[1.02] sm:text-[4.25rem]">{a.big}</p><p className="mt-4 text-2xl font-bold">{a.title}</p><p className="mt-4 text-xl leading-relaxed text-white/90">{a.text}</p></> : <p className="hx text-[1.9rem] leading-tight text-white/80">Your answer appears here.</p>}</div>
+      <div className={cn(wrap, "pb-10 pt-6 sm:pb-16")}>
+        <div role="tablist" aria-label="Calculators" className="-mx-6 flex gap-2 overflow-x-auto px-6 pb-3 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0">{CALCULATORS.map(([k, l]) => <button key={k} type="button" role="tab" aria-selected={k === id} onClick={() => go(`#${k}`, { replace: true })} className={cn("h-12 shrink-0 rounded-lg px-6 text-base font-bold transition-colors", k === id ? "bg-primary text-primary-foreground" : "bg-foreground/[0.06] hover:bg-foreground/[0.1]")}>{l}</button>)}</div>
+        <div role="tabpanel" className="mt-9 grid gap-8 lg:grid-cols-2 lg:gap-10">
+          <div><h2 className="hx text-[1.35rem] leading-[1.08] sm:text-[1.75rem]">{question}</h2><div className="mt-6 grid content-start gap-6 sm:grid-cols-2">{fields}</div></div>
+          <div aria-live="polite" className={cn("flex min-h-[20rem] flex-col justify-center rounded-xl px-5 py-8 text-white transition-colors sm:px-8", a?.tone ? TONES[a.tone] : "bg-[hsl(var(--ink))]")}>{a ? <><p className="hx text-[1.6rem] leading-[1.02] sm:text-[2.1rem]">{a.big}</p><p className="mt-4 text-lg font-bold">{a.title}</p><p className="mt-4 text-[1.0625rem] leading-relaxed text-white/90">{a.text}</p></> : <p className="hx text-[1.35rem] leading-tight text-white/80">Your answer appears here.</p>}</div>
         </div>
-        <p className="mt-16 text-base text-foreground/55">Limits follow WHO, the NHS and the US CDC. Daily energy uses the Mifflin-St Jeor equation.</p>
+        <p className="mt-8 text-base text-foreground/55">Limits follow WHO, the NHS and the US CDC. Daily energy uses the Mifflin-St Jeor equation.</p>
       </div>
     </HealthShell>
   );

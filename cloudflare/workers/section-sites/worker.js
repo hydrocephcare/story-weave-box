@@ -8,6 +8,7 @@ export default {
     if (url.protocol === "http:") { url.protocol = "https:"; return Response.redirect(url.toString(), 301); }
     const headers = new Headers(request.headers);
     headers.set("x-ompath-site", site);
+    headers.set("x-ompath-visitor", request.headers.get("cf-connecting-ip") || "");
     const answer = await fetch(ORIGIN + url.pathname + url.search, { method: request.method, headers, body: request.method === "GET" || request.method === "HEAD" ? undefined : request.body, redirect: "manual" });
     const to = answer.headers.get("location");
     if (!to || !to.startsWith(ORIGIN)) return answer;

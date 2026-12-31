@@ -10,6 +10,9 @@ import { maintenanceRequest } from "./maintenance-client.mjs";
 import { stage } from "../workflows/outcome.mjs";
 import { REPORT_TOPICS } from "../../src/lib/reportTopics.js";
 import { wantedTopics } from "./wanted.mjs";
+import { subjectKey } from "../../src/lib/subjects.js";
+import { coveredBy } from "../../src/health/covered.js";
+import { readOutbreaks } from "../../src/health/outbreaks.js";
 
 const DIR = "src/data/topicAi";
 const COUNT = Number(process.argv.find((a) => /^\d+$/.test(a)) || 150);
@@ -29,6 +32,9 @@ const world = fs.existsSync("src/data/topicDemand.json") ? JSON.parse(fs.readFil
 const { score, missing } = wantedTopics(index, asked, world);
 const want = (t) => score.get(t.s) ?? 0;
 const live = new Set();
+// a symptom or a medicine that has its page on the health site is not written a second time, and neither is a subject we have under another spelling
+const keys = new Set(index.flatMap((t) => [subjectKey(t.n), subjectKey(t.s.replace(/-/g, " "))]));
+const spared = [];
 const group = (t) => (want(t) >= 15 ? -1 : REPORT_TOPICS.has(t.s) ? 0 : live.has(t.s) ? 1 : 2);
 const todo = index.filter((t) => {
   const file = path.join(DIR, `${t.s}.json`);
@@ -37,7 +43,9 @@ const todo = index.filter((t) => {
   const localPage = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
   if (localPage?.medical === false || staticPage?.ai?.medical === false) return false;
   if ((localPage ?? staticPage?.ai)?.sections?.length) live.add(t.s);
-  return !isComprehensiveTopicPage(localPage) && !isComprehensiveTopicPage(staticPage?.ai);
+  if (isComprehensiveTopicPage(localPage) || isComprehensiveTopicPage(staticPage?.ai)) return false;
+  if (!live.has(t.s) && coveredBy(t.n)) { spared.push(t.n); return false; }
+  return true;
 }).sort((a, b) => group(a) - group(b) || want(b) - want(a) || (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).filter((t, i) => i < COUNT * 4);
 // A topic that failed must not block the queue for good: each run starts at another place among the most wanted topics.
 const turn = Number(process.env.GITHUB_RUN_NUMBER || 0) % 4;
@@ -46,8 +54,14 @@ todo.push(...todo.splice(0, turn * COUNT));
 todo.unshift(...searched);
 todo.length = Math.min(todo.length, COUNT);
 // searches that found nothing get a page of their own, a few in each run, before everything else
-const fresh = missing.filter((m) => !fs.existsSync(path.join("public/topics", `${m.slug}.json`)) && !fs.existsSync(path.join(DIR, `${m.slug}.json`))).slice(0, 5);
+const fresh = missing.filter((m) => { if (keys.has(subjectKey(m.name)) || coveredBy(m.name)) { spared.push(m.name); return false; } return true; }).filter((m) => !fs.existsSync(path.join("public/topics", `${m.slug}.json`)) && !fs.existsSync(path.join(DIR, `${m.slug}.json`))).slice(0, 5);
 todo.unshift(...fresh.map((m) => ({ s: m.slug, n: m.name, asked: true })));
+// An illness that WHO reports now must have its topic. When it is there already, the page itself shows the new reports, so no AI is spent on it.
+const outbreaks = await readOutbreaks().catch((e) => { console.log("The WHO list is not available now:", String(e?.message || e).slice(0, 120)); return []; });
+const unexplained = outbreaks.filter((o) => !o.known && o.name[0].length < 60 && !keys.has(subjectKey(o.name[0])) && !index.some((t) => o.name[0].toLowerCase().includes(t.n.toLowerCase()) && t.n.length > 6) && !todo.some((t) => subjectKey(t.n) === subjectKey(o.name[0]))).slice(0, 2);
+todo.unshift(...unexplained.map((o) => ({ s: o.id, n: o.name[0], asked: true })));
+if (outbreaks.length) console.log(`${outbreaks.length} outbreaks reported by WHO now, ${unexplained.length} without a topic${unexplained.length ? `: ${unexplained.map((o) => o.name[0]).join(", ")}` : ""}`);
+if (spared.length) console.log(`Already covered by another page, so not written again (${spared.length}):`, spared.slice(0, 30).join(", "));
 if (fresh.length) console.log("Searched for and not on the site yet:", fresh.map((m) => m.name).join(", "));
 console.log(`${todo.length} new or thin/unverified topics to write, ${PAR} at a time`);
 const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(t.snip ?? []).map((s) => s.t), p.summary, ...(p.sections ?? []).flatMap((s) => [s.h, ...(s.b ?? [])]), ...(p.exam ?? [])].filter(Boolean).join("\n").slice(0, 5000);
@@ -81,7 +95,7 @@ async function worker() {
         } catch (e) {
           lastError = e instanceof Error ? e.message : String(e);
           // Someone else is writing this page. Asking again at once cannot help: go to the next topic.
-          if (/already_generating/.test(lastError)) break;
+          if (/already_generating|same_subject_as/.test(lastError)) break;
           if (/AI_BUSY|\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|daily_cap/i.test(lastError)) {
             if (!/daily_cap/i.test(lastError) && pauses < PAUSES) {
               if (Date.now() >= resumeAt) { pauses++; resumeAt = Date.now() + 70_000; console.log(`AI busy, pause ${pauses} of ${PAUSES}: ${lastError.slice(0, 200)}`); }

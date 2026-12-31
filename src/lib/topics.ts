@@ -8,6 +8,7 @@ import { buildBlogPath } from "@/lib/store";
 import { type PartialPage, writeTopicPage, topicWriteStatus, looksLikeBot, clearAiWriteCooldown } from "@/lib/topicWriter";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
+import { addressOf } from "@/lib/hosts.js";
 
 export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number; /** words the page itself teaches */ w?: number }
 export interface TopicSource { t: string; u: string; k: "note" | "article"; y: number | null; n: string; m: number }
@@ -349,6 +350,7 @@ async function askServer(slug: string, name: string, category: string, context: 
     addToTopicIndex({ s: finalSlug, n: finalName, c: category || (r.page as { subject?: string }).subject });
     if (finalSlug !== slug) { try { const m = JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>; m[slug] = finalSlug; localStorage.setItem("ompath_topic_alias", JSON.stringify(m)); } catch { /* ignore */ } return { status: "published", page: r.page, redirect: finalSlug }; }
     return { status: "published", page: r.page }; }
+  if (r.status === "covered") { window.location.replace(addressOf(r.to)); return { status: "generating" }; }
   if (r.status === "rejected") { markRejected(slug); return { status: "rejected" }; }
   if (r.status === "limit") return { status: "limit" };
   if (r.status === "busy") return { status: "busy" };
@@ -484,6 +486,13 @@ export function useTopicPage(slug: string) {
       }
       const have = isComprehensiveTopicPage(stored) ? stored : isComprehensiveTopicPage(t?.ai) ? t.ai : null;
       if (have) { setPage(have); setPhase("ready"); return; }
+
+      // a symptom or a medicine has its page on the health site already: nothing is written a second time
+      if (!stored && !t) {
+        const covered = (await import("@/health/covered.js")).coveredBy(deslug(slug));
+        if (!on) return;
+        if (covered) { window.location.replace(addressOf(covered.to)); return; }
+      }
 
       const draft = draftPage(stored, t?.ai);
       if (draft) setPage(draft);

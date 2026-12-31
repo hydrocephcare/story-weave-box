@@ -1,0 +1,25 @@
+// Every country, by region, with the other words by which a headline names it. Used to find the health news of any country in the world.
+const W = {
+  africa: ["Africa", "Algeria Algerian|Angola Angolan|Benin Beninese|Botswana|Burkina_Faso Burkinabe|Burundi Burundian|Cameroon Cameroonian|Cape_Verde Cabo_Verde|Central_African_Republic|Chad Chadian|Comoros|DR_Congo Democratic_Republic_of_the_Congo Congolese DRC|Congo_Republic Brazzaville|Djibouti|Egypt Egyptian|Equatorial_Guinea|Eritrea Eritrean|Eswatini Swaziland|Ethiopia Ethiopian|Gabon|Gambia|Ghana Ghanaian|Guinea-Bissau|Guinea|Ivory_Coast Côte_d'Ivoire|Kenya Kenyan Nairobi Mombasa Kisumu|Lesotho|Liberia Liberian|Libya Libyan|Madagascar|Malawi Malawian|Mali Malian|Mauritania|Mauritius|Morocco Moroccan|Mozambique Mozambican|Namibia Namibian|Nigeria Nigerian Lagos|Niger|Rwanda Rwandan|São_Tomé_and_Príncipe|Senegal Senegalese|Seychelles|Sierra_Leone|Somalia Somali|South_Africa South_African|South_Sudan South_Sudanese|Sudan Sudanese|Tanzania Tanzanian|Togo|Tunisia Tunisian|Uganda Ugandan|Zambia Zambian|Zimbabwe Zimbabwean"],
+  americas: ["Americas", "Antigua_and_Barbuda|Argentina Argentine|Bahamas|Barbados|Belize|Bolivia Bolivian|Brazil Brazilian|Canada Canadian|Chile Chilean|Colombia Colombian|Costa_Rica|Cuba Cuban|Dominica|Dominican_Republic|Ecuador|El_Salvador|Grenada|Guatemala|Guyana|Haiti Haitian|Honduras|Jamaica Jamaican|Mexico Mexican|Nicaragua|Panama|Paraguay|Peru Peruvian|Saint_Kitts_and_Nevis|Saint_Lucia|Saint_Vincent_and_the_Grenadines|Suriname|Trinidad_and_Tobago|United_States U.S. US USA American CDC FDA NIH California Texas Florida New_York Boston|Uruguay|Venezuela Venezuelan"],
+  asia: ["Asia", "Afghanistan Afghan|Bangladesh Bangladeshi|Bhutan|Brunei|Cambodia Cambodian|China Chinese Hong_Kong|India Indian Gujarat Kerala Delhi Mumbai|Indonesia Indonesian|Japan Japanese|Kazakhstan|Kyrgyzstan|Laos|Malaysia Malaysian|Maldives|Mongolia|Myanmar|Nepal Nepali|North_Korea|Pakistan Pakistani|Philippines Filipino|Singapore|South_Korea South_Korean|Sri_Lanka|Taiwan|Tajikistan|Thailand Thai|Timor-Leste|Turkmenistan|Uzbekistan|Vietnam Vietnamese"],
+  europe: ["Europe", "Albania|Andorra|Armenia|Austria|Azerbaijan|Belarus|Belgium Belgian|Bosnia_and_Herzegovina|Bulgaria|Croatia|Cyprus|Czechia Czech|Denmark Danish|Estonia|Finland Finnish|France French|Georgia|Germany German|Greece Greek|Hungary|Iceland|Ireland Irish|Italy Italian|Kosovo|Latvia|Liechtenstein|Lithuania|Luxembourg|Malta|Moldova|Monaco|Montenegro|Netherlands Dutch|North_Macedonia|Norway Norwegian|Poland Polish|Portugal Portuguese|Romania|Russia Russian|San_Marino|Serbia|Slovakia|Slovenia|Spain Spanish|Sweden Swedish|Switzerland Swiss|Ukraine Ukrainian|United_Kingdom UK U.K. Britain British England Scotland Wales NHS London Leicestershire"],
+  "middle-east": ["Middle East", "Bahrain|Iran Iranian|Iraq Iraqi|Israel Israeli|Jordan|Kuwait|Lebanon Lebanese|Oman|Palestine Gaza Palestinian West_Bank|Qatar|Saudi_Arabia Saudi|Syria Syrian|Turkey Türkiye Turkish|United_Arab_Emirates UAE Dubai|Yemen Yemeni"],
+  oceania: ["Oceania", "Australia Australian|Fiji|Kiribati|Marshall_Islands|Micronesia|Nauru|New_Zealand|Palau|Papua_New_Guinea|Samoa|Solomon_Islands|Tonga|Tuvalu|Vanuatu"],
+};
+export const REGIONS = Object.fromEntries(Object.entries(W).map(([id, [name]]) => [id, name]));
+/** { name, region, words } of every country, by name. */
+export const PLACES = Object.entries(W).flatMap(([region, [, list]]) => list.split("|").map((l) => { const words = l.split(" ").map((x) => x.replace(/_/g, " ")); return { name: words[0], region, words }; })).sort((a, b) => a.name.localeCompare(b.name));
+const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), find = (w) => new RegExp(`(?<![\\w.-])${esc(w)}(?![\\w-])`);
+// longer names first, so that "South Sudan" is not Sudan and "Guinea-Bissau" is not Guinea
+const FIND = PLACES.flatMap((p) => p.words.map((w) => ({ p, w, re: find(w) }))).sort((a, b) => b.w.length - a.w.length);
+/** The countries a headline names, the first named first. */
+export function placesIn(text) {
+  let rest = String(text); const got = new Map();
+  for (const { p, w, re } of FIND) { const m = re.exec(rest); if (!m) continue; if (!got.has(p.name) || got.get(p.name).at > m.index) got.set(p.name, { p, at: m.index }); rest = rest.replace(new RegExp(re.source, "g"), (x) => "\u0000".repeat(x.length)); void w; }
+  return [...got.values()].sort((a, b) => a.at - b.at).map((x) => x.p);
+}
+export const placeNamed = (name) => PLACES.find((p) => p.name.toLowerCase() === String(name).toLowerCase());
+const REGION_WORDS = { africa: /\bAfrican?\b|\bSahel\b/, americas: /\bAmericas\b|\bLatin America|\bCaribbean\b/, asia: /\bAsian?\b/, europe: /\bEurope(an)?\b|\bEU\b/, "middle-east": /\bMiddle East/, oceania: /\bPacific islands?\b/ };
+/** The region ids a headline belongs to. */
+export const regionsIn = (text) => [...new Set([...placesIn(text).map((p) => p.region), ...Object.keys(REGION_WORDS).filter((r) => REGION_WORDS[r].test(text))])];

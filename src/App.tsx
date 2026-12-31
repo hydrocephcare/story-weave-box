@@ -20,8 +20,12 @@ const WrapPage = lazy(() => import("./pages/WrapPage"));
 const News = lazy(() => import("./pages/News"));
 const Questions = lazy(() => import("./pages/Questions"));
 const CoursesHome = lazy(() => import("./pages/CoursesHome"));
+const CoursePapers = lazy(() => import("./pages/CoursePapers"));
 const HealthHub = lazy(() => import("./pages/health/HealthHub"));
-const SymptomChecker = lazy(() => import("./pages/health/SymptomChecker"));
+const Symptoms = lazy(() => import("./pages/health/Symptoms"));
+const SymptomPage = lazy(() => import("./pages/health/Symptoms").then((m) => ({ default: m.SymptomPage })));
+const Conditions = lazy(() => import("./pages/health/Conditions"));
+const ConditionPage = lazy(() => import("./pages/health/Conditions").then((m) => ({ default: m.ConditionPage })));
 const FirstAid = lazy(() => import("./pages/health/FirstAid"));
 const Medicines = lazy(() => import("./pages/health/Medicines"));
 const HealthCalculators = lazy(() => import("./pages/health/HealthCalculators"));
@@ -270,7 +274,7 @@ const RouteLoader = () => {
       {!takingTooLong ? (
         <>
           <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
-          <p className="text-sm text-muted-foreground">Loading your study page…</p>
+          <p className="text-sm text-muted-foreground">Loading…</p>
         </>
       ) : (
         <div role="status" className="max-w-sm">
@@ -299,6 +303,7 @@ const AnimatedRoutes = () => {
           <Routes location={location}>
             <Route path="/" element={inApp ? <AppHome /> : hereSite === "health" ? <HealthHub /> : hereSite === "courses" ? <CoursesHome /> : <Index />} />
             <Route path="/courses" element={<CoursesHome />} />
+            <Route path="/course/:course" element={<CoursePapers />} />
             {/* the Android app's own tabs; on the web they lead to the matching pages */}
             <Route path="/practice" element={inApp ? <AppPractice /> : <Navigate to="/mcqs" replace />} />
             <Route path="/me" element={inApp ? <AppMe /> : <Navigate to="/account" replace />} />
@@ -445,7 +450,11 @@ const AnimatedRoutes = () => {
             <Route path="/news/:slug" element={<NewsRead />} />
             <Route path="/questions" element={<Questions />} />
             <Route path="/health" element={<HealthHub />} />
-            <Route path="/symptom-checker" element={<SymptomChecker />} />
+            <Route path="/symptom-checker" element={<Symptoms />} />
+            <Route path="/symptoms" element={<Symptoms />} />
+            <Route path="/symptoms/:slug" element={<SymptomPage />} />
+            <Route path="/conditions" element={<Conditions />} />
+            <Route path="/conditions/:slug" element={<ConditionPage />} />
             <Route path="/first-aid" element={<FirstAid />} />
             <Route path="/medicines" element={<Medicines />} />
             <Route path="/health-calculators" element={<HealthCalculators />} />

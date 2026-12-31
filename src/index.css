@@ -837,5 +837,14 @@ body[data-scroll-locked] [data-floating-helper] { display: none !important; }
 .dark .hx-soft { background: hsl(0 0% 100% / 0.045); }
 .hx-line { border-color: hsl(195 20% 11% / 0.1); }
 .dark .hx-line { border-color: hsl(0 0% 100% / 0.12); }
+/* The dark opening of a health page: text and quiet surfaces turn light by themselves, and a light box inside it keeps dark text. */
+.site-ink { --foreground: 0 0% 100%; background: hsl(var(--ink)); color: #fff; }
+.site-ink .bg-background { --foreground: 220 20% 18%; color: hsl(var(--foreground)); }
+.dark .site-ink { background: hsl(194 26% 17%); }
+.dark .site-ink .bg-background { --foreground: 210 15% 88%; }
 .site-health .news-body h2, .site-health .news-body h3 { font-family: Poppins, "Source Sans 3", system-ui, sans-serif; font-weight: 600; letter-spacing: -0.025em; }
 @media print { .site-frame { display: none; } }
+
+@keyframes topic-bar { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+.topic-bar { animation: topic-bar 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .topic-bar { animation: none; } }

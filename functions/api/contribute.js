@@ -3,6 +3,7 @@ import { neon } from "@neondatabase/serverless";
 import { createRemoteJWKSet, jwtVerify } from "jose";
 import { tidyPaper } from "../../api/_lib/paperTidy.js";
 import { guessUnit, assessContribution, sketchOf, similarity, textHash, slugify } from "../../api/_lib/paperIngest.js";
+import { courseBySlug, guessCourse, isCourse } from "../../src/lib/courses.js";
 import { estimateFigures } from "../../api/_lib/paperFigures.js";
 
 // Contributed past papers. The browser reads the text out of the PDF or Word file and sends only that text, so the
@@ -40,7 +41,7 @@ async function ensureTable(sql) {
       submitter_hash text,
       created_at timestamptz NOT NULL DEFAULT now()
     )`;
-    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS tidy_tries integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text, ADD COLUMN IF NOT EXISTS restore_token text, ADD COLUMN IF NOT EXISTS user_id uuid`;
+    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS course text NOT NULL DEFAULT 'medicine', ADD COLUMN IF NOT EXISTS tidy_tries integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text, ADD COLUMN IF NOT EXISTS restore_token text, ADD COLUMN IF NOT EXISTS user_id uuid`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_pages (slug text NOT NULL, n integer NOT NULL, image_b64 text NOT NULL, PRIMARY KEY (slug, n))`;
     await sql`ALTER TABLE public.contributed_pages ADD COLUMN IF NOT EXISTS url text`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_unlocks (ip_hash text NOT NULL, code text NOT NULL, created_at timestamptz NOT NULL DEFAULT now())`;
@@ -92,15 +93,18 @@ export async function onRequest({ request }) {
     try {
       const slug = url.searchParams.get("slug");
       if (slug) {
-        const rows = await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at,content,tidy,mcq_path,page_count FROM public.contributed_papers WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
+        const rows = await sql`SELECT slug,title,course,unit,year,university,assessment,exam_year,kind,question_count,created_at,content,tidy,mcq_path,page_count FROM public.contributed_papers WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
         if (!rows[0]) return json({ error: "Paper not found." }, 404);
         const pages = (await sql`SELECT n,url FROM public.contributed_pages WHERE slug = ${slug} ORDER BY n`).map((x) => ({ n: Number(x.n), src: x.url || `/api/contribute?page=${encodeURIComponent(slug)}&n=${x.n}` }));
         return json({ paper: { ...rows[0], pages } }, 200, { "Cache-Control": "public, max-age=30" });
       }
       const year = Number(url.searchParams.get("year")) || null;
-      const rows = year
-        ? await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at,mcq_path FROM public.contributed_papers WHERE status = 'published' AND year = ${year} ORDER BY created_at DESC LIMIT 400`
-        : await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at,mcq_path FROM public.contributed_papers WHERE status = 'published' ORDER BY created_at DESC LIMIT 400`;
+      const course = String(url.searchParams.get("course") || "");
+      const rows = isCourse(course)
+        ? await sql`SELECT slug,title,course,unit,year,university,assessment,exam_year,kind,question_count,created_at,mcq_path FROM public.contributed_papers WHERE status = 'published' AND course = ${course} ORDER BY created_at DESC LIMIT 400`
+        : year
+        ? await sql`SELECT slug,title,course,unit,year,university,assessment,exam_year,kind,question_count,created_at,mcq_path FROM public.contributed_papers WHERE status = 'published' AND course = 'medicine' AND year = ${year} ORDER BY created_at DESC LIMIT 400`
+        : await sql`SELECT slug,title,course,unit,year,university,assessment,exam_year,kind,question_count,created_at,mcq_path FROM public.contributed_papers WHERE status = 'published' AND course = 'medicine' ORDER BY created_at DESC LIMIT 400`;
       return json({ papers: rows }, 200, { "Cache-Control": "public, max-age=30, s-maxage=120, stale-while-revalidate=600" });
     } catch { return json({ error: "Could not load papers." }, 503); }
   }
@@ -126,6 +130,7 @@ export async function onRequest({ request }) {
   if (!decision.ok) return json({ status: "declined", error: decision.reason }, 422);
   const chosen = String(body?.university || "").trim().slice(0, 80);
   if (chosen) decision.university = chosen;
+  const course = isCourse(body?.course) ? body.course : guessCourse(decision.content, String(body?.fileName || ""));
 
   const who = await digest(request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "");
   try {
@@ -148,10 +153,10 @@ export async function onRequest({ request }) {
       return json({ status: "dry-run-ok", slug, filedAs: { unit: decision.unit, year: decision.year, assessment: decision.assessment, examYear: decision.examYear, university: decision.university, kind: decision.kind, questions: decision.questions } });
     }
     const pageToken = crypto.randomUUID();
-    await sql`INSERT INTO public.contributed_papers (slug,title,unit,year,university,assessment,exam_year,kind,question_count,content,text_hash,sketch,status,submitter_hash,page_token,user_id)
-      VALUES (${slug},${decision.title},${decision.unit},${decision.year},${decision.university},${decision.assessment},${decision.examYear},${decision.kind},${decision.questions},${decision.content},${hash},${JSON.stringify(sketch)}::jsonb,'published',${who},${pageToken},${user})`;
+    await sql`INSERT INTO public.contributed_papers (slug,title,unit,year,university,assessment,exam_year,kind,question_count,content,text_hash,sketch,status,submitter_hash,page_token,user_id,course)
+      VALUES (${slug},${decision.title},${decision.unit},${decision.year},${decision.university},${decision.assessment},${decision.examYear},${decision.kind},${decision.questions},${decision.content},${hash},${JSON.stringify(sketch)}::jsonb,'published',${who},${pageToken},${user},${course})`;
     return json({
-      status: "published", slug, pageToken, title: decision.title, filedAs: { unit: decision.unit, year: decision.year, assessment: decision.assessment, examYear: decision.examYear, university: decision.university, kind: decision.kind, questions: decision.questions },
+      status: "published", slug, pageToken, title: decision.title, filedAs: { course, unit: decision.unit, year: decision.year, assessment: decision.assessment, examYear: decision.examYear, university: decision.university, kind: decision.kind, questions: decision.questions },
     }, 201);
   } catch (error) {
     if (/duplicate key|unique/i.test(String(error?.message))) return json({ status: "duplicate", error: "This paper is already on the site." }, 409);
@@ -199,7 +204,9 @@ async function tidyAction(sql, body, request, again = false) {
   }
   const shortUni = (university || "").match(/\(([^)]+)\)/)?.[1] || university || "";
   const label = [shortUni, unit && !UNIT_FALLBACK.test(unit) ? unit : "", paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
-  const category = year ? `Year ${year}: ${unit}` : unit;
+  // the years of the library are those of medicine, so a paper of another course is filed under its own name
+  const course = courseBySlug(paper.course) ?? courseBySlug("medicine");
+  const category = course.slug !== "medicine" ? `${course.name}: ${unit}` : year ? `Year ${year}: ${unit}` : unit;
   const setSlug = `${slugify(label)}-${slug.slice(-6)}`;
   const essaySlug = `${slugify(label)}-written-${slug.slice(-6)}`;
   const questions = tidy.mcqs.map((q) => ({ question: cleanText(q.q), options: q.options.map(cleanText), correct_answer: q.correct, explanation: cleanText(q.explanation) }));
@@ -285,7 +292,7 @@ async function restoreToken(sql, slug) {
 const MKU_UNIT_YEAR = { "Paediatrics and Child Health": 4, "General Surgery": 4, "Obstetrics and Gynaecology": 4 };
 async function refileAction(sql, body) {
   const slug = String(body?.slug || "").slice(0, 120);
-  const rows = await sql`SELECT unit,year,university,mcq_set_id,content,title,assessment,exam_year FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
+  const rows = await sql`SELECT course,unit,year,university,mcq_set_id,content,title,assessment,exam_year FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
   const paper = rows[0];
   if (!paper) return json({ error: "Paper not found." }, 404);
   // read the unit again with the current rules, then place MKU units in their teaching year
@@ -298,7 +305,7 @@ async function refileAction(sql, body) {
   if (paper.mcq_set_id) {
     const shortUni = (paper.university || "").match(/\(([^)]+)\)/)?.[1] || paper.university || "";
     const label = [shortUni, unit, paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
-    await sql`UPDATE public.mcq_sets SET category = ${year ? "Year " + year + ": " + unit : unit}, title = regexp_replace(title, '^.* · ', ${label + " · "}), updated_at = now() WHERE id = ${paper.mcq_set_id}`;
+    await sql`UPDATE public.mcq_sets SET category = ${paper.course && paper.course !== "medicine" ? `${courseBySlug(paper.course)?.name ?? "Other courses"}: ${unit}` : year ? "Year " + year + ": " + unit : unit}, title = regexp_replace(title, '^.* · ', ${label + " · "}), updated_at = now() WHERE id = ${paper.mcq_set_id}`;
   }
   return json({ status: "refiled", unit, year });
 }

@@ -19,7 +19,7 @@ describe("search details of fixed pages", () => {
     const routes = [...fs.readFileSync("src/App.tsx", "utf8").matchAll(/<Route\s[^>]*?path="(\/[^"]*)"/g)].map((m) => m[1]);
     expect(routes.length).toBeGreaterThan(100);
     for (const r of routes) {
-      const sample = r.replace(":yearNumber", "3").replace(":questionNumber", "2").replace(":year", "year-1").replace(/\/\*$/, "/part").replace(/:\w+/g, "sample");
+      const sample = r.replace("/course/:course", "/course/nursing").replace(":yearNumber", "3").replace(":questionNumber", "2").replace(":year", "year-1").replace(/\/\*$/, "/part").replace(/:\w+/g, "sample");
       expect(isKnownPath(sample), sample).toBe(true);
     }
     for (const bad of ["/this-page-does-not-exist", "/wp-login.php", "/year/9", "/blog/a/b/c", "/dashboards"]) expect(isKnownPath(bad), bad).toBe(false);

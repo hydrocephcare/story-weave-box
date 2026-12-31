@@ -6,8 +6,11 @@ import type { ReactElement } from "react";
 const story = (i: number, category = "Health news") => ({ id: `${category}${i}`, slug: `s-${i}`, title: `Story number ${i}`, category, created_at: "2026-12-30T08:00:00Z", cover_image_url: i === 2 ? "https://x.test/1.jpg" : `https://x.test/${i}.jpg`, meta_description: `Summary ${i}`, reading_time_minutes: 4, info: { section: category === "Health news" ? "world" : "question", group: "what", about: "asthma", event: "", updated: "", key: [], sources: [], pictures: [], topics: [] } });
 vi.mock("@/lib/news", async (real) => ({ ...(await real() as object), useNews: (n = 9, c = "Health news") => Array.from({ length: Math.min(n, 9) }, (_, i) => story(i + 1, c)) }));
 
-import HealthHub, { findHealth } from "@/pages/health/HealthHub";
-import SymptomChecker from "@/pages/health/SymptomChecker";
+import HealthHub from "@/pages/health/HealthHub";
+import { findHealth, findPages } from "@/lib/healthFind";
+import Symptoms, { SymptomPage } from "@/pages/health/Symptoms";
+import Conditions, { ConditionPage } from "@/pages/health/Conditions";
+import CoursePapers from "@/pages/CoursePapers";
 import FirstAid from "@/pages/health/FirstAid";
 import Medicines, { MedicinePage } from "@/pages/health/Medicines";
 import HealthCalculators from "@/pages/health/HealthCalculators";
@@ -25,11 +28,11 @@ import { HealthFooter, HealthHeader } from "@/components/health/HealthFrame";
 import { CoursesFooter, CoursesHeader } from "@/components/CoursesFrame";
 import { setCountry } from "@/health/country";
 
-const show = (page: ReactElement, at = "/x", path = "*") => render(<MemoryRouter initialEntries={[at]}><Routes><Route path={path} element={page} /></Routes></MemoryRouter>);
+const show = (page: ReactElement, at: string | { pathname: string; state: unknown } = "/x", path = "*") => render(<MemoryRouter initialEntries={[at]}><Routes><Route path={path} element={page} /></Routes></MemoryRouter>);
 beforeEach(() => { window.scrollTo = vi.fn() as never; Element.prototype.scrollIntoView = vi.fn(); vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ value: [{ Title: "Cholera - Chad", PublicationDate: new Date().toISOString(), UrlName: "x" }], results: [] }), { status: 200 }))); act(() => setCountry("GB")); });
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); vi.useRealTimers(); });
 
-const PAGES: [string, ReactElement][] = [["HealthHub", <HealthHub />], ["SymptomChecker", <SymptomChecker />], ["FirstAid", <FirstAid />], ["Medicines", <Medicines />], ["HealthCalculators", <HealthCalculators />], ["LabResults", <LabResults />], ["Vaccines", <Vaccines />], ["Outbreaks", <Outbreaks />], ["VisitPlan", <VisitPlan />], ["Wellbeing", <Wellbeing />], ["GetHelp", <GetHelp />], ["HowWeWrite", <HowWeWrite />], ["Questions", <Questions />], ["CoursesHome", <CoursesHome />]];
+const PAGES: [string, ReactElement][] = [["HealthHub", <HealthHub />], ["Symptoms", <Symptoms />], ["Conditions", <Conditions />], ["FirstAid", <FirstAid />], ["Medicines", <Medicines />], ["HealthCalculators", <HealthCalculators />], ["LabResults", <LabResults />], ["Vaccines", <Vaccines />], ["Outbreaks", <Outbreaks />], ["VisitPlan", <VisitPlan />], ["Wellbeing", <Wellbeing />], ["GetHelp", <GetHelp />], ["HowWeWrite", <HowWeWrite />], ["Questions", <Questions />], ["CoursesHome", <CoursesHome />]];
 
 describe("the health site for the whole world", () => {
   it.each(PAGES)("%s has one main heading, in English, and no other country's numbers", async (name, page) => {
@@ -46,16 +49,20 @@ describe("the health site for the whole world", () => {
     expect(document.querySelector('a[href="tel:911"]')).toBeTruthy(); expect(document.body.textContent).not.toContain("Kenya Master");
   });
   it("finds symptoms, medicines, tests and answers", () => {
-    expect(findHealth("fever")[0]).toMatchObject({ kind: "Symptom" }); expect(findHealth("warf")[0]).toMatchObject({ to: "/medicines/warfarin" }); expect(findHealth("x")).toEqual([]);
+    expect(findHealth("fever")[0]).toMatchObject({ to: "/symptoms/fever", kind: "Symptom" }); expect(findHealth("warf")[0]).toMatchObject({ to: "/medicines/warfarin" }); expect(findHealth("x")).toEqual([]);
     expect(findHealth("story number", [story(3, "Health questions") as never])).toHaveLength(1);
   });
   it("sends a danger sign straight to hospital, and a clear answer home", () => {
-    show(<SymptomChecker />, "/symptom-checker?for=fever");
-    fireEvent.click(screen.getAllByRole("checkbox")[0]); fireEvent.click(screen.getByText("Show what to do"));
-    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Go to hospital now"); expect(document.querySelector('a[href="tel:112"], a[href="tel:999"]')).toBeTruthy();
-    cleanup(); show(<SymptomChecker />, "/symptom-checker?for=fever");
-    fireEvent.click(screen.getByText("None of these")); fireEvent.click(screen.getByText("None of these"));
-    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("You can start with care at home");
+    show(<Symptoms />, { pathname: "/symptoms", state: { ids: ["fever", "neck"] } }); expect(document.body.textContent).toMatch(/Go to hospital now|emergency/i); expect(document.body.textContent).toContain("Meningitis");
+    cleanup(); show(<Symptoms />, { pathname: "/symptoms", state: { ids: ["runny", "sneeze"] } }); expect(document.body.textContent).toMatch(/cold/i);
+  });
+  it("explains a symptom and a condition with question headings, and points to the study notes", () => {
+    show(<SymptomPage />, "/symptoms/fever", "/symptoms/:slug"); expect(screen.getAllByRole("heading", { level: 2 }).filter((h) => h.textContent!.endsWith("?")).length).toBeGreaterThan(4);
+    cleanup(); show(<ConditionPage />, "/conditions/lupus", "/conditions/:slug"); expect(document.querySelector('a[href*="/topic/"]')).toBeTruthy();
+  });
+  it("gives every health course its page, with an empty shelf that asks for papers", async () => {
+    show(<CoursePapers />, "/course/nursing", "/course/:course"); await act(async () => { await Promise.resolve(); await Promise.resolve(); });
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Nursing"); expect(document.querySelector('a[href="/contribute?course=nursing"]')).toBeTruthy();
   });
   it("asks one mood question at a time and offers help at once", () => {
     show(<Wellbeing />); fireEvent.click(screen.getAllByRole("button")[0]);
@@ -76,10 +83,10 @@ describe("the health site for the whole world", () => {
   });
   it("shows a medicine with what it must not be taken with", async () => {
     show(<MedicinePage />, "/medicines/warfarin", "/medicines/:slug"); await act(async () => { await Promise.resolve(); });
-    expect(screen.getByRole("heading", { level: 1 }).textContent).toMatch(/warfarin/i); expect(screen.getAllByText("Dangerous with").length).toBeGreaterThan(0);
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toMatch(/warfarin/i); expect(document.body.textContent).toContain("What should not be taken with warfarin?");
   });
   it("has a header and a footer that lead to every tool and back to the study site", () => {
-    show(<><HealthHeader /><HealthFooter /></>); for (const p of ["/symptom-checker", "/news", "/questions", "/medicines", "/first-aid", "/outbreaks", "/get-help", "/courses", "/maswali"]) expect(document.querySelector(`a[href="${p}"]`), p).toBeTruthy();
+    show(<><HealthHeader /><HealthFooter /></>); for (const p of ["/symptoms", "/conditions", "/news", "/questions", "/medicines", "/first-aid", "/outbreaks", "/get-help", "/courses", "/maswali"]) expect(document.querySelector(`a[href="${p}"]`), p).toBeTruthy();
     expect(document.querySelector('a[href="https://www.ompathstudy.com/"]')).toBeTruthy(); cleanup(); show(<><CoursesHeader /><CoursesFooter /></>, "/it/papers"); expect(document.querySelector('[aria-current="page"]')!.textContent).toBe("IT");
   });
 });

@@ -1,14 +1,14 @@
-// OmpathStudy is one app shown at three addresses, one for each kind of reader: medical students (the main site), the public (health and news), and
+// OmpathStudy is one app shown at three addresses, one for each kind of reader: students of every health course (the main site), the public (health and news), and
 // students of other courses. Leading medical sites divide by reader in the same way; study tools always stay together on the main site.
 // Plain JavaScript: the browser, the Cloudflare functions and the scripts all read this file, so a page has the same home everywhere.
 export const MAIN = "https://www.ompathstudy.com";
 /** `home` is the page shown at the front of the site. */
 export const SITES = {
-  health: { host: "health.ompathstudy.com", name: "Health", home: "/health", paths: ["/health", "/symptom-checker", "/first-aid", "/medicines", "/health-calculators", "/lab-results", "/vaccines", "/outbreaks", "/visit-plan", "/wellbeing", "/get-help", "/how-we-write", "/questions", "/maswali", "/news"] },
-  // past papers of everything that is not medicine or dentistry
+  health: { host: "health.ompathstudy.com", name: "Health", home: "/health", paths: ["/health", "/symptoms", "/conditions", "/symptom-checker", "/first-aid", "/medicines", "/health-calculators", "/lab-results", "/vaccines", "/outbreaks", "/visit-plan", "/wellbeing", "/get-help", "/how-we-write", "/questions", "/maswali", "/news"] },
+  // past papers of everything that is not a health course: nursing, pharmacy and the others study on the main site, beside medicine
   courses: { host: "courses.ompathstudy.com", name: "Courses", home: "/courses", paths: ["/courses", "/it", "/business", "/hospitality", "/social", "/science"] },
 };
-const FILE = /\.[a-z0-9]{2,5}$/i, COURSE_MAP = /^\/(it|business|hospitality|social|science)-sitemap[a-z-]*\.xml$/;
+const FILE = /\.[a-z0-9]{2,5}$/i, COURSE_MAP = /^\/(courses|it|business|hospitality|social|science)-sitemap[a-z-]*\.xml$/;
 const plain = (path) => { const p = String(path).split(/[?#]/)[0].replace(/\/+$/, ""); return p || "/"; };
 /** The site a page belongs to: health, courses or study. */
 export function siteOf(path) {

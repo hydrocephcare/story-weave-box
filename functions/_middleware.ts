@@ -63,6 +63,7 @@ const moved = (location: string) => new Response(null, { status: 301, headers: {
 
 export const onRequest = async (context: PagesContext): Promise<Response> => {
   const request = context.request, url = new URL(request.url), here = siteAsked(request);
+  if (url.pathname.replace(/\/$/, "") === "/symptom-checker") return moved((here ? addressOf("/symptoms") : "/symptoms") + url.search);
   const reads = request.method === "GET" || request.method === "HEAD";
   if (!here || !reads || url.pathname.startsWith("/api/")) return answer(context);
   // the Android app shows every page inside the main address
@@ -72,7 +73,7 @@ export const onRequest = async (context: PagesContext): Promise<Response> => {
   }
   if (url.pathname === "/stories-sitemap.xml") { const made = await storiesMap(context as never); return made.ok ? xmlAnswer(onlyHere(await made.text(), here), made) : made; }
   if (here === "study") {
-    if (/^\/(it|business|hospitality|social|science)-sitemap/.test(url.pathname)) return moved(addressOf(url.pathname));
+    if (/^\/(courses|it|business|hospitality|social|science)-sitemap/.test(url.pathname)) return moved(addressOf(url.pathname));
     if (url.pathname === "/questions-sitemap.xml") return moved(`https://${SITES.health.host}/questions-sitemap.xml`);
     if (url.pathname === "/news-sitemap.xml") return moved(`https://${SITES.health.host}/news-sitemap.xml`);
   } else {
@@ -81,7 +82,7 @@ export const onRequest = async (context: PagesContext): Promise<Response> => {
       return new Response(`${rules.replace(/^Sitemap:.*\n?/gm, "").trimEnd()}\n\nSitemap: ${site}/sitemap.xml\n`, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });
     }
     if (url.pathname === "/sitemap.xml") {
-      const files = here === "health" ? ["questions-sitemap.xml", "stories-sitemap.xml", "news-sitemap.xml"] : ["it", "business", "hospitality", "social", "science"].map((s) => `${s}-sitemap.xml`);
+      const files = here === "health" ? ["questions-sitemap.xml", "stories-sitemap.xml", "news-sitemap.xml"] : ["courses", "it", "business", "hospitality", "social", "science"].map((s) => `${s}-sitemap.xml`);
       return xmlAnswer(`<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${files.map((f) => `<sitemap><loc>https://${SITES[here].host}/${f}</loc></sitemap>`).join("")}</sitemapindex>`, new Response(null));
     }
   }
@@ -207,9 +208,10 @@ const answer = async (context:PagesContext, here: ReturnType<typeof siteAsked> =
       return send(newsPage(report, [...others.filter((r) => subject && readNewsTags(r.tags)?.about === subject), ...others].filter((r, i, a) => a.indexOf(r) === i).slice(0, asked ? 10 : 6)));
     }
     if (asked) return send(questionsListPage(list, url.searchParams.get("about") || "", swahili));
-    const page = newsListPage(list, url.searchParams.get("section") || "");
+    const page = newsListPage(list, url.searchParams.get("section") || "", url.searchParams.get("region") || url.searchParams.get("place") || "");
     page.body += "</main>";
-    return send(page);
+    const listed = send(page); if (page.empty) listed.headers.set("x-robots-tag", "noindex, follow");
+    return listed;
   }
   if (path.startsWith("/stories/")) {
     const param = decodeURIComponent(path.slice("/stories/".length));

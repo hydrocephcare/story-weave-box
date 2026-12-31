@@ -2,7 +2,8 @@ import { useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
-import { getTrack, isManualTrack, setTrack, trackFromCourse } from "@/lib/courseTrack";
+import { getTrack, isManualTrack, setHealthCourse, setTrack, trackFromCourse } from "@/lib/courseTrack";
+import { HEALTH_COURSES } from "@/lib/courses.js";
 import { sectionFromPath } from "@/lib/sections";
 
 /**
@@ -22,7 +23,7 @@ export default function TrackWatcher() {
       void (async () => {
         try {
           const { data } = await (supabase as any).from("profiles").select("course").eq("user_id", user.id).maybeSingle();
-          if (on && data?.course) setTrack(trackFromCourse(data.course));
+          if (on && data?.course) { setTrack(trackFromCourse(data.course)); setHealthCourse(HEALTH_COURSES.find((c) => c.find.test(data.course))?.slug ?? ""); }
           else if (on && sectionFromPath(pathname) && !data?.course) setTrack(sectionFromPath(pathname)!.slug as never);
         } catch { /* keep what is known */ }
       })();
