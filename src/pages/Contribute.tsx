@@ -78,7 +78,6 @@ export default function Contribute() {
           <select id="uni" value={university} onChange={(e) => setUniversity(e.target.value)} className="mt-1.5 h-12 w-full rounded-xl border border-border bg-card px-3 text-base">
             <option value="">Read it from the paper</option>
             {UNIVERSITIES.map((u) => <option key={u} value={u}>{u}</option>)}
-            <option value="">Not sure / other</option>
           </select></div>
           </div>
           {drop}
