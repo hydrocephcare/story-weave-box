@@ -3,6 +3,7 @@ import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, canonicalYear4SpecialtyName, canonicalizeYear4Unit, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
 import { askGroqDraft, askGeminiReview } from "../../supabase/functions/_shared/topicAi.js";
+import { setAddress } from "./setAddress.js";
 import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
@@ -329,7 +330,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
     const title = "Year " + group.unit.yearNumber + ": " + group.unit.name + " Image Spot Exam - " + date;
     const category = "Spot Exam: Year " + group.unit.yearNumber + ": " + group.unit.name;
-    const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 65) + "-" + randomHex();
+    const slug = setAddress(title, randomHex());
     let generationKey = "spot:" + isoWeekKey() + ":" + group.unit.id;
     if (force) generationKey += ":manual:" + randomHex();
     const sourceArticleIds = [...group.articleIds];
@@ -585,7 +586,7 @@ export default async function handler(req, res) {
       const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
       const title = "Weekly Year " + group.unit.yearNumber + ": " + unit + " Exam - " + date;
       const category = "Weekly Exam: Year " + group.unit.yearNumber + ": " + unit;
-      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 65) + "-" + randomHex();
+      const slug = setAddress(title, randomHex());
       let generationKey = "weekly:" + isoWeekKey() + ":" + group.unit.id;
       if (force) generationKey += ":manual:" + randomHex();
       const sourceArticleIds = group.articles.map((x) => x.id);

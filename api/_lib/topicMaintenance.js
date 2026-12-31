@@ -1,3 +1,4 @@
+import { numberTitle, setAddress } from "./setAddress.js";
 import { neon } from "@neondatabase/serverless";
 import { createRemoteJWKSet, jwtVerify } from "jose";
 import { pickSubject } from "../../supabase/functions/_shared/topicParts.js";
@@ -453,8 +454,9 @@ ${context}`;
       const article=rows[0]; if(!article)return res.status(404).json({error:"Published study note not found."});
       const questionsResult=await generateNoteMcqs(article,aiEnv,Math.max(10,Math.min(20,Math.round(cleanStudyNote(article.content).length/500))));
       const title=`${cleanTopicTitle(article.title)}: MCQs`;
-      const slug=`${title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70)}-${String(article.id).replace(/-/g,"").slice(0,8)}`;
+      const slug=setAddress(title,article.id);
       await getDb().query("INSERT INTO public.mcq_sets(title,slug,category,questions,published,source_reference,source_type,meta_description,original_notes,unit_id,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,$8::uuid,now())",[title,slug,article.category,JSON.stringify(questionsResult.questions),String(article.id),`${questionsResult.questions.length} practice MCQs with explanations on ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`,JSON.stringify({type:"note_mcqs",article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_provider:questionsResult.review.provider||"gemini",review_model:questionsResult.review.model||null,reviewed_at:questionsResult.review.at||new Date().toISOString()}),article.unit_id]);
+      await numberTitle(getDb(),"mcq_sets",slug,title,article.category);
       return res.status(200).json({success:true,title:article.title,questions:questionsResult.questions.length,reviewed:true,reviewProvider:questionsResult.review.provider||"gemini"});
     }
 
@@ -484,9 +486,9 @@ ${context}`;
         return res.status(200).json({success:true,title:article.title,cards:mergedCards.length,added:addedCards,upgraded:true});
       }
       const title=`${cleanTopicTitle(article.title)}: Flashcards`;
-      const base=title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70);
-      const slug=`${base}-${String(article.id).replace(/-/g,"").slice(0,8)}`;
+      const slug=setAddress(title,article.id);
       await getDb().query("INSERT INTO public.flashcard_sets(title,slug,category,cards,published,source_reference,source_type,meta_description,original_notes,unit_id,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,$8::uuid,now())",[title,slug,article.category,JSON.stringify(cards),String(article.id),description,meta,article.unit_id]);
+      await numberTitle(getDb(),"flashcard_sets",slug,title,article.category);
       return res.status(200).json({success:true,title:article.title,cards:cards.length,reviewed:true,reviewProvider:cardsResult.review.provider||"gemini"});
     }
 

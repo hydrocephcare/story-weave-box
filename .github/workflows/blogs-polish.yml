@@ -6,9 +6,6 @@ on:
     - cron: "30 6 * * *"
     - cron: "0 14 * * *"
     - cron: "10 19 * * *"
-  workflow_run:
-    workflows: ["Daily topic pages and AI overviews"]
-    types: [completed]
   workflow_dispatch:
     inputs:
       count:
@@ -28,7 +25,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   polish:
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
