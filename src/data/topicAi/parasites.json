@@ -409,5 +409,516 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A patient with a possible parasitic infection may have fever, diarrhoea, abdominal pain, skin rash, or organ swelling. The history should explore travel, water and food exposure, animal contact, previous treatment, and pregnancy status. Examination looks for fever, anaemia, organ enlargement, and skin lesions. A bedside examination cannot identify the parasite or its species.",
+    "b": [
+     "Ask about recent travel to malaria, leishmaniasis, or schistosomiasis-endemic areas and dates of return.",
+     "Ask about swimming or wetting in fresh water, eating raw vegetables or undercooked meat, and drinking untreated water.",
+     "Ask about fever pattern, chills, rigors, sweating, diarrhoea, dysentery, abdominal pain, cough, or skin itch.",
+     "Ask about previous antiparasitic treatment, adherence, and whether symptoms recurred after apparent recovery.",
+     "Ask about pregnancy, breastfeeding, HIV status, immunosuppression, and age, because these change risk and treatment choices.",
+     "Check temperature, pulse, respiratory rate, blood pressure, oxygen saturation, and level of consciousness.",
+     "Look for pallor, jaundice, dehydration, rash, oedema, lymphadenopathy, and hepatosplenomegaly.",
+     "Palpate the liver and spleen gently; note size below the costal margin, tenderness, and edge texture.",
+     "A bedside examination cannot tell you the parasite species, parasitaemia, or whether cysts are present in tissue."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Tests are chosen according to the suspected parasite and syndrome. Blood films diagnose malaria and microfilariae; stool microscopy detects cysts, ova, and trophozoites; serology and antigen tests support amoebiasis, schistosomiasis, and leishmaniasis; bone marrow or tissue aspirates find amastigotes in visceral leishmaniasis. Results must be interpreted with the clinical context because a negative test does not exclude infection.",
+    "t": [
+     {
+      "a": "Thick and thin blood film for malaria parasites",
+      "b": "Answers whether malaria parasites are present and identifies species. Thin film helps speciation and parasitaemia; thick film is more sensitive. A negative result does not exclude malaria; repeat every 12 to 24 hours if suspicion remains high."
+     },
+     {
+      "a": "Rapid diagnostic test for malaria antigen",
+      "b": "Answers whether Plasmodium antigens are present quickly. Positive supports malaria; negative does not exclude low-density or non-falciparum infection. Confirm with microscopy where possible."
+     },
+     {
+      "a": "Stool microscopy for ova, cysts, and trophozoites",
+      "b": "Answers whether intestinal parasites are present. Fresh warm stool is needed for motile trophozoites. Multiple samples increase yield because excretion is intermittent."
+     },
+     {
+      "a": "Serology or antigen test for Entamoeba histolytica",
+      "b": "Answers whether invasive amoebiasis is likely. Positive supports infection but cannot distinguish current from past disease; negative does not exclude acute colitis."
+     },
+     {
+      "a": "Serology for schistosomiasis",
+      "b": "Answers whether exposure to Schistosoma has occurred. Positive indicates antibody response, not necessarily active infection; egg detection in urine or stool confirms active disease."
+     },
+     {
+      "a": "Bone marrow aspirate for amastigotes",
+      "b": "Answers whether Leishmania donovani is present in suspected visceral leishmaniasis. Intracellular amastigotes within macrophages confirm the diagnosis; serology may be negative in HIV co-infection."
+     },
+     {
+      "a": "Full blood count and blood smear",
+      "b": "Answers whether anaemia, thrombocytopenia, or eosinophilia is present. Eosinophilia suggests tissue-invasive helminths; pancytopenia suggests visceral leishmaniasis or severe malaria."
+     },
+     {
+      "a": "Liver and renal function tests",
+      "b": "Answers whether organ dysfunction is present before or during treatment. Abnormal results may affect drug choice and monitoring."
+     },
+     {
+      "a": "Urine filtration or sedimentation for Schistosoma haematobium eggs",
+      "b": "Answers whether urinary schistosomiasis is active. Eggs confirm infection; absence does not exclude light infection."
+     },
+     {
+      "a": "Skin snip for microfilariae",
+      "b": "Answers whether Onchocerca volvulus microfilariae are present in suspected onchocerciasis. Positive supports diagnosis; negative does not exclude low-burden infection."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Severity is judged by organ dysfunction, parasite burden, and host factors rather than by a single universal staging system. Uncomplicated malaria has fever and asexual parasitaemia without danger signs. Severe malaria includes impaired consciousness, severe anaemia, respiratory distress, shock, renal failure, or high parasitaemia. Visceral leishmaniasis is staged clinically by fever, weight loss, hepatosplenomegaly, and pancytopenia, with confirmation by parasite detection.",
+    "b": [
+     "Uncomplicated malaria: fever or history of fever with asexual Plasmodium parasitaemia and no danger signs.",
+     "Severe malaria: impaired consciousness or coma, prostration, repeated convulsions, respiratory distress, circulatory shock, pulmonary oedema, abnormal bleeding, jaundice with vital organ dysfunction, haemoglobinuria, renal impairment, or severe anaemia.",
+     "Severe anaemia: haemoglobin below the local transfusion threshold, often 70 g/L or less in children with malaria, adjusted for local guidelines.",
+     "High parasitaemia: a proportion of infected red cells above the local severe malaria threshold, commonly 5 percent or more in some guidelines; verify local cut-off.",
+     "Cerebral malaria: unarousable coma not explained by other causes, with Plasmodium falciparum parasitaemia.",
+     "Visceral leishmaniasis: prolonged fever, weight loss, hepatosplenomegaly, pancytopenia, and confirmed amastigotes or positive tissue-based test.",
+     "Chronic intestinal parasitism: persistent diarrhoea, malabsorption, growth failure in children, or iron-deficiency anaemia from blood loss.",
+     "A negative bedside or basic test does not exclude severe disease; treat empirically when suspicion is high and delay is dangerous."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Many infections cause fever, diarrhoea, anaemia, or organ enlargement and can be mistaken for parasitic disease. The distinguishing features are exposure history, timing, laboratory findings, and response to treatment. Confirmation requires the appropriate specimen test rather than clinical impression alone.",
+    "t": [
+     {
+      "a": "Viral or bacterial gastroenteritis",
+      "b": "Points to acute diarrhoea with vomiting, short incubation, and outbreaks. Separate by stool microscopy showing no ova, cysts, or trophozoites and by negative parasite tests."
+     },
+     {
+      "a": "Inflammatory bowel disease",
+      "b": "Points to chronic bloody diarrhoea, weight loss, and extra-intestinal features. Separate by endoscopy, histology, and absence of parasites on repeated stool tests."
+     },
+     {
+      "a": "Typhoid or paratyphoid fever",
+      "b": "Points to prolonged fever, relative bradycardia, and abdominal symptoms. Separate by blood or stool culture for Salmonella and negative malaria films."
+     },
+     {
+      "a": "Bacteraemia or sepsis",
+      "b": "Points to fever with hypotension, organ dysfunction, and positive blood cultures. Separate by culture results and lack of parasite on blood film."
+     },
+     {
+      "a": "Iron-deficiency anaemia from dietary causes",
+      "b": "Points to pallor and microcytosis without eosinophilia. Separate by dietary history, response to iron, and absence of hookworm ova or blood loss."
+     },
+     {
+      "a": "Tuberculosis or lymphoma",
+      "b": "Points to prolonged fever, weight loss, and hepatosplenomegaly. Separate by imaging, biopsy, and negative parasite tests."
+     },
+     {
+      "a": "Acute hepatitis",
+      "b": "Points to fever, jaundice, and right upper quadrant pain. Separate by liver enzymes, viral serology, and absence of parasite-specific findings."
+     }
+    ]
+   },
+   {
+    "h": "Exam approach",
+    "p": "Questions often test life-cycle stages, relapse mechanisms, severe disease definitions, and test interpretation. Use the clinical vignette to identify exposure, parasite, and syndrome before choosing investigation or treatment. Distinguish uncomplicated from severe malaria, blood-stage from liver-stage treatment, and antibody positivity from active infection.",
+    "b": [
+     "For recurrent fever every 48 hours after travel, suspect Plasmodium vivax or ovale and ask about previous episodes and hypnozoite treatment.",
+     "For fever, hepatosplenomegaly, and pancytopenia in an endemic area, suspect visceral leishmaniasis and choose bone marrow aspirate if serology is negative.",
+     "For a patient with cerebral malaria, prioritise intravenous artesunate and manage coma, seizures, hypoglycaemia, and fluid balance.",
+     "For diarrhoea with dysentery, distinguish Entamoeba histolytica from bacterial causes by fresh stool microscopy and antigen testing.",
+     "For soil-transmitted helminths, remember infection spreads through contaminated soil, not person-to-person contact alone.",
+     "For a negative serology in HIV co-infection, do not rely on serology alone; use tissue or bone marrow specimen for parasite detection.",
+     "For antimalarial resistance, define it as parasite multiplication despite adequate drug exposure and adherence, not as treatment failure from vomiting or poor absorption.",
+     "For prevention, combine vector control, safe water, sanitation, food hygiene, and mass drug administration where appropriate."
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "In plain words: first check how sick the patient is, treat any immediate danger, then identify the parasite and give the right medicine, watching for problems and referring when needed. For the student: this is a severity-first ladder. Confirm the parasite before treating when possible, but do not delay lifesaving treatment in severe malaria or sepsis. Name drug classes and reasons; avoid drugs that harm the fetus or worsen the specific infection.",
+    "b": [
+     "Check airway, breathing, circulation, consciousness, and blood glucose; treat shock, convulsions, or respiratory distress immediately.",
+     "Send the correct specimen: thick and thin blood films for malaria, stool ova and cysts for intestinal parasites, bone marrow or aspirate for leishmaniasis, urine for schistosome eggs.",
+     "Start definitive treatment only after species identification unless the patient is severely ill and malaria is likely.",
+     "Use artemisinin-based combination therapy for uncomplicated falciparum malaria because it clears parasites rapidly and reduces transmission.",
+     "Use intravenous artesunate for severe malaria because it acts faster and has better survival than quinine; add primaquine after the acute phase for vivax or ovale to kill dormant liver hypnozoites and prevent relapse.",
+     "Use metronidazole or tinidazole for invasive amoebiasis and giardiasis; add a luminal agent such as paromomycin after tissue invasion has settled to clear cysts.",
+     "Use albendazole or mebendazole for soil-transmitted helminths because they are broad-spectrum, safe, and effective in mass treatment.",
+     "Use praziquantel for schistosomiasis and most tapeworms because it damages the parasite tegument and causes paralysis.",
+     "Avoid primaquine and other oxidant drugs in G6PD deficiency unless the risk has been assessed, because they can trigger severe haemolysis.",
+     "Avoid doxycycline in pregnancy and young children; avoid tetracyclines because of tooth and bone effects.",
+     "Monitor consciousness, respiratory rate, urine output, haemoglobin, and parasite count; escalate to intensive care or referral if severe malaria, organ failure, persistent vomiting, or neurological signs develop."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "In plain words: know the common harms of each antiparasitic drug and what to do if they appear. For the student: adverse effects range from mild gut upset to life-threatening haemolysis or severe skin reactions; interactions can make treatment fail or become toxic.",
+    "b": [
+     "Artemisinin derivatives: nausea, vomiting, dizziness, rare delayed haemolysis; stop and review if severe rash or dark urine develops.",
+     "Quinine: cinchonism with tinnitus, hearing loss, blurred vision, nausea, and hypoglycaemia; monitor blood glucose and stop if severe toxicity.",
+     "Primaquine: haemolysis in G6PD deficiency, methaemoglobinaemia, abdominal pain; check G6PD status where available and stop if jaundice or dark urine appears.",
+     "Metronidazole: metallic taste, nausea, dark urine, rare peripheral neuropathy or seizures; avoid alcohol during and for 48 hours after treatment because of a disulfiram-like reaction.",
+     "Praziquantel: abdominal pain, diarrhoea, dizziness, transient itching or urticaria as dying parasites release antigens; usually self-limiting.",
+     "Albendazole or mebendazole: mild abdominal pain, diarrhoea, transient liver enzyme rise; avoid in first trimester of pregnancy unless benefit outweighs risk.",
+     "Pyrimethamine-sulfadoxine: rash, Stevens-Johnson syndrome, bone marrow suppression; avoid in sulfa allergy and monitor blood counts in prolonged use.",
+     "Diethylcarbamazine: fever, headache, joint pain, and worsening lymphangitis as microfilariae die; give antihistamines or steroids as needed and do not confuse with new infection.",
+     "Drug interactions: rifampicin and some antiepileptics reduce artemisinin levels; ritonavir may increase or decrease levels depending on the regimen; review concurrent medicines.",
+     "Toxicity monitoring: watch for haemolysis, jaundice, renal failure, severe rash, neurological signs, and blood count changes; escalate early if organ toxicity is suspected."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "In plain words: some parasite infections damage organs, cause severe anaemia, affect the brain, or return after treatment; know the warning signs and when to get specialist help. For the student: complications arise from parasite burden, host response, delayed treatment, or drug resistance.",
+    "b": [
+     "Severe malaria: impaired consciousness, repeated convulsions, severe anaemia, respiratory distress, shock, or kidney injury; escalate immediately to intensive care and give parenteral artesunate.",
+     "Cerebral malaria: coma with P. falciparum parasitaemia after excluding other causes; high mortality, needs urgent referral and supportive care.",
+     "Relapsing malaria: P. vivax and P. ovale hypnozoites reactivate in the liver weeks to months later; treat with primaquine after G6PD assessment to prevent further relapses.",
+     "Amoebic liver abscess: fever, right upper quadrant pain, tender liver; treat with metronidazole followed by a luminal agent; drain only if large, at risk of rupture, or no response.",
+     "Intestinal obstruction or biliary obstruction: heavy Ascaris burden, especially in children; may need surgical referral if conservative management fails.",
+     "Chronic schistosomiasis: portal hypertension, bladder squamous carcinoma, or genital lesions; refer for specialist management and long-term follow-up.",
+     "Visceral leishmaniasis: fever, weight loss, massive splenomegaly, pancytopenia; high mortality without treatment and high relapse risk in HIV co-infection.",
+     "Strongyloides hyperinfection: disseminated larvae in immunosuppressed patients, especially after steroids; treat urgently with ivermectin and avoid corticosteroids unless essential.",
+     "Neurocysticercosis: seizures, raised intracranial pressure, or focal deficits; manage with anthelmintics plus steroids and antiepileptics, with neurosurgical referral for hydrocephalus or large cysts.",
+     "Escalate or refer for any patient with altered consciousness, respiratory failure, shock, uncontrolled bleeding, persistent high parasitaemia, treatment failure, or pregnancy with severe disease."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "In plain words: other illnesses, pregnancy, poor nutrition, and certain medicines can change how a parasite infection looks and how it should be treated. For the student: these factors alter immune control, drug safety, test interpretation, and outcomes.",
+    "b": [
+     "HIV: increases severity and relapse of leishmaniasis, toxoplasmosis, strongyloidiasis, and malaria; CD4 count guides suspicion for opportunistic parasites and affects drug choices.",
+     "Tuberculosis: shared risk factors in low-resource settings; rifampicin can lower artemisinin concentrations and may contribute to treatment failure or relapse.",
+     "Malnutrition: worsens anaemia, growth failure, and immune response to helminths; treat the parasite and provide nutritional support.",
+     "Pregnancy: malaria causes maternal anaemia, low birth weight, and stillbirth; avoid doxycycline and use artemisinin-based combinations after the first trimester when indicated, with specialist input in the first trimester.",
+     "Diabetes: increases risk of severe infections and poor wound healing; monitor glucose closely during febrile illness and treatment.",
+     "Drugs and herbal remedies: corticosteroids can trigger strongyloides hyperinfection; herbal products may interact with antimalarials or delay effective treatment.",
+     "Alcohol: avoid with metronidazole because of a disulfiram-like reaction; also worsens nutrition and liver function in chronic parasitic disease.",
+     "Kidney failure: severe malaria can cause acute kidney injury; adjust or avoid renally cleared drugs and monitor fluid balance and urine output.",
+     "Liver failure: schistosomiasis and amoebiasis can affect the liver; avoid hepatotoxic drugs and monitor liver function when possible.",
+     "Age extremes: young children have higher risk of severe malaria, anaemia, and dehydration; older adults may have atypical presentation and less tolerance of severe disease."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "In plain words: children, pregnant women, older adults, people with HIV, and patients in low-resource hospitals need adjusted assessment and treatment. For the student: drug safety, dosing considerations, and diagnostic limits differ in these groups.",
+    "b": [
+     "Children: higher risk of severe malaria, anaemia, and dehydration; use weight-based principles, avoid doxycycline under eight years, and check for hypoglycaemia frequently.",
+     "Pregnancy: malaria is more severe and dangerous to the fetus; use artemisinin-based combination therapy in the second and third trimesters, manage first trimester with specialist guidance, and avoid primaquine unless clearly indicated.",
+     "Elderly: may present without classic fever cycles; higher risk of complications from dehydration, renal impairment, and polypharmacy interactions.",
+     "People with HIV: suspect disseminated strongyloides, cerebral toxoplasmosis, and atypical leishmaniasis; check CD4 count and coordinate antiretroviral and antiparasitic treatment.",
+     "Low-resource settings: microscopy may be the only available test; use rapid diagnostic tests for malaria when available, treat presumptively when delay is dangerous, and prioritise safe water, sanitation, and mass deworming.",
+     "Follow-up: repeat blood films after malaria treatment to confirm clearance, check stool after helminth treatment if symptoms persist, and re-evaluate leishmaniasis patients for relapse, especially with HIV.",
+     "Prevention: insecticide-treated nets and indoor residual spraying for malaria, safe water and handwashing for intestinal protozoa, footwear and sanitation for hookworm and strongyloides, and snail control or avoiding freshwater exposure for schistosomiasis."
+    ]
+   }
+  ],
+  "facts": [
+   "Malaria is caused by Plasmodium species transmitted by female Anopheles mosquitoes.",
+   "P. falciparum causes the most severe malaria and can be fatal without prompt treatment.",
+   "P. vivax and P. ovale form dormant liver hypnozoites that cause relapse weeks to months later.",
+   "Severe malaria includes impaired consciousness, severe anaemia, renal failure, jaundice, shock, or bleeding.",
+   "Intravenous artesunate is preferred over quinine for severe malaria because it acts faster and has better survival.",
+   "Primaquine kills hypnozoites but must not be given without G6PD testing because it can cause severe haemolysis.",
+   "Visceral leishmaniasis causes fever, weight loss, hepatosplenomegaly, and pancytopenia.",
+   "Bone marrow or splenic aspirate showing intracellular amastigotes in macrophages confirms visceral leishmaniasis.",
+   "Schistosoma eggs trapped in tissues cause granulomatous inflammation and fibrosis of liver, bladder, or intestine.",
+   "Soil-transmitted helminths spread when larvae or eggs in contaminated soil penetrate the skin or are swallowed.",
+   "Entamoeba histolytica trophozoites with ingested red blood cells suggest invasive amoebiasis rather than luminal carriage.",
+   "Giardia lamblia trophozoites have two nuclei and an adhesive disc and cause malabsorptive diarrhoea."
+  ],
+  "mnemonics": [
+   {
+    "n": "FAST",
+    "t": "Fever, Anaemia, Splenomegaly, Thrombocytopenia: key features suggesting malaria in a febrile returning traveller or endemic-area patient."
+   },
+   {
+    "n": "DAMN",
+    "t": "Deficiency, Autoimmune, Metabolic, Neoplastic: a broad differential framework when pancytopenia is found, including leishmaniasis and malaria."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define malaria and name the species that infect humans.",
+    "a": "Malaria is a febrile illness caused by Plasmodium parasites, which are protozoa transmitted by female Anopheles mosquitoes. The human species are P. falciparum, P. vivax, P. ovale, P. malariae, and P. knowlesi.",
+    "hot": true
+   },
+   {
+    "q": "Why does P. vivax relapse after the blood-stage infection has been treated?",
+    "a": "P. vivax forms dormant hypnozoites in liver cells. These can reactivate weeks to months later and release new merozoites into the blood, causing a recurrent febrile illness.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which Plasmodium species is most associated with parasitaemia above 5 percent and severe disease?",
+    "a": "P. falciparum is most associated with high parasitaemia and severe malaria because it infects red cells of all ages and causes cytoadherence, sequestration, and organ dysfunction.",
+    "hot": true
+   },
+   {
+    "q": "Why is intravenous artesunate preferred over quinine for severe malaria?",
+    "a": "Artesunate clears parasites faster, is easier to give, and is associated with lower mortality than quinine. Quinine requires frequent dosing, has more hypoglycaemia and cinchonism, and needs careful glucose monitoring.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How do you confirm malaria in a low-resource hospital?",
+    "a": "Examine thick and thin blood smears for parasites; thick smears are more sensitive for detection and thin smears help speciate and quantify parasitaemia. A malaria rapid diagnostic test can be used when microscopy is unavailable, but a negative test does not exclude malaria in a high-risk patient.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What distinguishes Entamoeba histolytica from other intestinal protozoa?",
+    "a": "E. histolytica invades the intestinal wall and can cause dysentery with blood and mucus; trophozoites may contain ingested red blood cells. Non-pathogenic Entamoeba dispar looks identical but does not ingest red cells or cause disease.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How do soil-transmitted helminths spread?",
+    "a": "Eggs or larvae contaminate soil through infected faeces. Hookworm and Strongyloides larvae penetrate intact skin, while Ascaris and Trichuris eggs are swallowed with contaminated food, water, or hands.",
+    "past": true
+   },
+   {
+    "q": "When should you suspect cerebral toxoplasmosis in a patient with HIV?",
+    "a": "Suspect it in advanced HIV with low CD4 count, new headache, confusion, seizures, or focal weakness, especially with multiple ring-enhancing brain lesions on imaging. Toxoplasma serology is less useful than clinical-radiological response to treatment.",
+    "past": true
+   },
+   {
+    "q": "What does Cryptococcus cause in advanced HIV, and how is it diagnosed?",
+    "a": "Cryptococcus neoformans causes subacute meningitis with headache, fever, neck stiffness, and altered consciousness. Diagnosis is supported by cryptococcal antigen in blood or cerebrospinal fluid and by India ink or culture of cerebrospinal fluid.",
+    "past": true
+   },
+   {
+    "q": "A patient with visceral leishmaniasis and HIV has fever and pancytopenia but negative serology. Which specimen is most likely to yield parasites?",
+    "a": "Bone marrow aspirate is most likely to show intracellular amastigotes within macrophages. Splenic aspirate is more sensitive but riskier; serology can be falsely negative in HIV co-infection.",
+    "past": true
+   },
+   {
+    "q": "Describe the primary mode of transmission of Plasmodium.",
+    "a": "Plasmodium is transmitted when an infected female Anopheles mosquito injects sporozoites into human skin during a blood meal. The parasites then travel to the liver before infecting red blood cells.",
+    "past": true
+   },
+   {
+    "q": "A patient treated with an artemisinin-based combination continues to have multiplying parasites despite adherence. What is antimalarial drug resistance?",
+    "a": "Antimalarial drug resistance is the ability of a parasite strain to survive and multiply despite the administration of a drug in doses equal to or higher than the usual recommended dose, with normal drug access to the parasite.",
+    "past": true
+   },
+   {
+    "q": "Name a parasite that enters through intact skin and one that does not.",
+    "a": "Hookworm larvae penetrate intact skin from contaminated soil. Ascaris is acquired by swallowing embryonated eggs and does not enter through the skin.",
+    "past": true
+   },
+   {
+    "q": "Which filarial parasite is transmitted by Chrysops deer flies in West and Central Africa?",
+    "a": "Loa loa, the African eye worm, is transmitted by Chrysops deer flies and causes loiasis, with Calabar swellings and occasional subconjunctival worm migration.",
+    "past": true
+   },
+   {
+    "q": "A stool sample shows trophozoites with a single nucleus and a central karyosome. Which parasite is this?",
+    "a": "This appearance is typical of Entamoeba histolytica/dispar trophozoites; a single nucleus with a small central karyosome and finely granular cytoplasm is characteristic of Entamoeba species.",
+    "past": true
+   },
+   {
+    "q": "What unique feature distinguishes Schistosoma cercariae from other trematode cercariae?",
+    "a": "Schistosoma cercariae have a forked tail, called a furcocercous tail, which helps them swim and penetrate human skin after release from freshwater snails.",
+    "past": true
+   },
+   {
+    "q": "A farmer who eats raw aquatic vegetation has biliary pain. Where does Fasciola excyst after ingestion?",
+    "a": "Fasciola metacercariae excyst in the duodenum, then the juvenile flukes penetrate the intestinal wall, cross the peritoneal cavity, and migrate through the liver parenchyma to the bile ducts.",
+    "past": true
+   },
+   {
+    "q": "How do you tell severe malaria from uncomplicated malaria at the bedside?",
+    "a": "Uncomplicated malaria causes fever, chills, headache, and vomiting without organ dysfunction. Severe malaria is suggested by impaired consciousness, prostration, severe anaemia, respiratory distress, shock, bleeding, jaundice, or renal failure."
+   },
+   {
+    "q": "Why is primaquine avoided before G6PD status is known?",
+    "a": "Primaquine can trigger severe intravascular haemolysis in people with G6PD deficiency because it increases oxidative stress in red cells that cannot protect themselves."
+   },
+   {
+    "q": "What complication should you fear in a patient with Strongyloides who is started on high-dose corticosteroids?",
+    "a": "Corticosteroids can trigger Strongyloides hyperinfection, with larvae spreading to the lungs and other organs, causing severe diarrhoea, bleeding, pneumonia, sepsis, and death."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 30-year-old woman has fever, chills and sweating recurring every 48 hours after travel to Southeast Asia. Blood smear confirms Plasmodium vivax. Which stage causes relapse?",
+    "o": [
+     "Hypnozoites in the liver",
+     "Gametocytes in blood",
+     "Schizonts in red cells",
+     "Oocysts in the mosquito"
+    ],
+    "a": 0,
+    "e": "P. vivax forms dormant liver hypnozoites that reactivate and cause relapse.",
+    "past": true
+   },
+   {
+    "q": "A 28-year-old man from an endemic area has fever, hepatosplenomegaly and pancytopenia. Bone marrow shows intracellular amastigotes in macrophages. Which parasite is most likely?",
+    "o": [
+     "Plasmodium falciparum",
+     "Leishmania donovani",
+     "Trypanosoma brucei",
+     "Toxoplasma gondii"
+    ],
+    "a": 1,
+    "e": "Visceral leishmaniasis caused by Leishmania donovani presents with fever, hepatosplenomegaly, pancytopenia and amastigotes in macrophages.",
+    "past": true
+   },
+   {
+    "q": "A patient with visceral leishmaniasis and HIV co-infection has fever and pancytopenia with negative serology. Which specimen is most likely to yield parasites?",
+    "o": [
+     "Stool sample",
+     "Peripheral blood smear",
+     "Bone marrow aspirate",
+     "Urine sediment"
+    ],
+    "a": 2,
+    "e": "Bone marrow aspirate has the highest yield for amastigotes, especially when serology is negative in HIV co-infection.",
+    "past": true
+   },
+   {
+    "q": "A patient treated with an artemisinin-based combination for uncomplicated malaria continues to have parasite multiplication despite adherence and absorption. Which definition best describes this?",
+    "o": [
+     "Relapse from liver hypnozoites",
+     "Treatment failure due to vomiting",
+     "Reinfection from a new mosquito bite",
+     "Antimalarial drug resistance"
+    ],
+    "a": 3,
+    "e": "Continued parasite multiplication despite adequate drug exposure defines antimalarial drug resistance.",
+    "past": true
+   },
+   {
+    "q": "All of the following parasites enter the human body by piercing the skin EXCEPT:",
+    "o": [
+     "Hookworm",
+     "Ascaris lumbricoides",
+     "Schistosoma species",
+     "Strongyloides stercoralis"
+    ],
+    "a": 1,
+    "e": "Ascaris is acquired by ingesting embryonated eggs from contaminated food, water or soil.",
+    "past": true
+   },
+   {
+    "q": "A deer fly of the genus Chrysops transmits which filarial parasite in West and Central Africa?",
+    "o": [
+     "Onchocerca volvulus",
+     "Wuchereria bancrofti",
+     "Loa loa",
+     "Brugia malayi"
+    ],
+    "a": 2,
+    "e": "Chrysops deer flies transmit Loa loa, causing African eye worm.",
+    "past": true
+   },
+   {
+    "q": "A patient with chronic diarrhoea has stool trophozoites with a single nucleus and central karyosome. Which parasite is this?",
+    "o": [
+     "Trichomonas vaginalis",
+     "Giardia lamblia",
+     "Cryptosporidium parvum",
+     "Entamoeba histolytica"
+    ],
+    "a": 3,
+    "e": "Entamoeba histolytica trophozoites typically show a single nucleus with a central karyosome.",
+    "past": true
+   },
+   {
+    "q": "A farmer who eats raw aquatic vegetation has biliary pain. Where does the ingested parasite excyst immediately?",
+    "o": [
+     "Duodenum",
+     "Stomach",
+     "Ileum",
+     "Colon"
+    ],
+    "a": 0,
+    "e": "Fasciola metacercariae excyst in the duodenum before migrating to the bile ducts."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 24-year-old man returns from Jizan with fever, headache and chills. Blood smear confirms Plasmodium falciparum.",
+    "qs": [
+     {
+      "q": "What is the primary mode of transmission of Plasmodium falciparum?",
+      "a": "It is transmitted by the bite of an infected female Anopheles mosquito injecting sporozoites."
+     },
+     {
+      "q": "Why is intravenous artesunate preferred over quinine for severe malaria?",
+      "a": "Artesunate acts faster, reduces mortality and is better tolerated than quinine."
+     },
+     {
+      "q": "Which complication should be urgently excluded in this patient?",
+      "a": "Cerebral malaria, defined by unarousable coma not explained by other causes."
+     }
+    ]
+   },
+   {
+    "v": "A 24-year-old student swims in a freshwater lake and later develops hepatosplenic complications.",
+    "qs": [
+     {
+      "q": "Which parasite is suggested by freshwater exposure and hepatosplenic disease?",
+      "a": "Schistosoma species, acquired when cercariae penetrate the skin in contaminated freshwater."
+     },
+     {
+      "q": "What distinguishes schistosome cercariae from other typical trematode cercariae?",
+      "a": "Schistosome cercariae have a forked tail, unlike the non-forked tails of many other trematodes."
+     },
+     {
+      "q": "Which organ is most commonly damaged by Schistosoma mansoni eggs?",
+      "a": "The liver and intestinal wall, where eggs cause granulomatous inflammation and fibrosis."
+     }
+    ]
+   },
+   {
+    "v": "A 28-year-old man with fever, hepatosplenomegaly and pancytopenia has bone marrow amastigotes in macrophages.",
+    "qs": [
+     {
+      "q": "What is the diagnosis?",
+      "a": "Visceral leishmaniasis, also called kala-azar, caused by Leishmania donovani."
+     },
+     {
+      "q": "How is it transmitted?",
+      "a": "By the bite of infected female phlebotomine sandflies."
+     },
+     {
+      "q": "Why may serology be negative in a patient with HIV co-infection?",
+      "a": "HIV-related immunosuppression can reduce antibody production, lowering serological sensitivity."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing Plasmodium vivax relapse with falciparum recrudescence; vivax relapse comes from dormant liver hypnozoites.",
+   "Assuming a negative malaria smear excludes malaria; repeat smears may be needed in early or low-density infection.",
+   "Using quinine alone for severe malaria when intravenous artesunate is available and preferred.",
+   "Treating Entamoeba histolytica and Giardia lamblia identically; they require different drugs and management.",
+   "Forgetting that soil-transmitted helminths spread through ingestion of eggs or skin penetration by larvae.",
+   "Missing cerebral malaria in a febrile patient with altered consciousness after travel to an endemic area.",
+   "Giving primaquine without checking for G6PD deficiency because it can cause severe haemolysis.",
+   "Assuming all diarrhoea after freshwater exposure is bacterial; consider schistosomiasis and other waterborne parasites."
+  ],
+  "exam": [
+   "Define malaria and name the species that infect humans. — Malaria is a febrile illness caused by Plasmodium parasites, which are protozoa transmitted by female Anopheles mosquitoes. The human species are P. falciparum, P. vivax, P. ovale, P. malariae, and P. knowlesi.",
+   "Why does P. vivax relapse after the blood-stage infection has been treated? — P. vivax forms dormant hypnozoites in liver cells. These can reactivate weeks to months later and release new merozoites into the blood, causing a recurrent febrile illness.",
+   "Which Plasmodium species is most associated with parasitaemia above 5 percent and severe disease? — P. falciparum is most associated with high parasitaemia and severe malaria because it infects red cells of all ages and causes cytoadherence, sequestration, and organ dysfunction.",
+   "Why is intravenous artesunate preferred over quinine for severe malaria? — Artesunate clears parasites faster, is easier to give, and is associated with lower mortality than quinine. Quinine requires frequent dosing, has more hypoglycaemia and cinchonism, and needs careful glucose monitoring.",
+   "How do you confirm malaria in a low-resource hospital? — Examine thick and thin blood smears for parasites; thick smears are more sensitive for detection and thin smears help speciate and quantify parasitaemia. A malaria rapid diagnostic test can be used when microscopy is unavailable, but a negative test does not exclude malaria in a high-risk patient.",
+   "What distinguishes Entamoeba histolytica from other intestinal protozoa? — E. histolytica invades the intestinal wall and can cause dysentery with blood and mucus; trophozoites may contain ingested red blood cells. Non-pathogenic Entamoeba dispar looks identical but does not ingest red cells or cause disease.",
+   "How do soil-transmitted helminths spread? — Eggs or larvae contaminate soil through infected faeces. Hookworm and Strongyloides larvae penetrate intact skin, while Ascaris and Trichuris eggs are swallowed with contaminated food, water, or hands.",
+   "When should you suspect cerebral toxoplasmosis in a patient with HIV? — Suspect it in advanced HIV with low CD4 count, new headache, confusion, seizures, or focal weakness, especially with multiple ring-enhancing brain lesions on imaging. Toxoplasma serology is less useful than clinical-radiological response to treatment.",
+   "What does Cryptococcus cause in advanced HIV, and how is it diagnosed? — Cryptococcus neoformans causes subacute meningitis with headache, fever, neck stiffness, and altered consciousness. Diagnosis is supported by cryptococcal antigen in blood or cerebrospinal fluid and by India ink or culture of cerebrospinal fluid.",
+   "A patient with visceral leishmaniasis and HIV has fever and pancytopenia but negative serology. Which specimen is most likely to yield parasites? — Bone marrow aspirate is most likely to show intracellular amastigotes within macrophages. Splenic aspirate is more sensitive but riskier; serology can be falsely negative in HIV co-infection.",
+   "Describe the primary mode of transmission of Plasmodium. — Plasmodium is transmitted when an infected female Anopheles mosquito injects sporozoites into human skin during a blood meal. The parasites then travel to the liver before infecting red blood cells.",
+   "A patient treated with an artemisinin-based combination continues to have multiplying parasites despite adherence. What is antimalarial drug resistance? — Antimalarial drug resistance is the ability of a parasite strain to survive and multiply despite the administration of a drug in doses equal to or higher than the usual recommended dose, with normal drug access to the parasite.",
+   "Name a parasite that enters through intact skin and one that does not. — Hookworm larvae penetrate intact skin from contaminated soil. Ascaris is acquired by swallowing embryonated eggs and does not enter through the skin.",
+   "Which filarial parasite is transmitted by Chrysops deer flies in West and Central Africa? — Loa loa, the African eye worm, is transmitted by Chrysops deer flies and causes loiasis, with Calabar swellings and occasional subconjunctival worm migration."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-31",
+  "checked": "2026-12-31"
+ }
 }

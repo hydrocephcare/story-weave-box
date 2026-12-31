@@ -1322,16 +1322,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Uremic encephalopathy | Improves with dialysis; no asterixis",
-     "problem": "Uremic encephalopathy commonly presents with asterixis, contrary to the table claim.",
-     "fix": "Uremic encephalopathy can feature asterixis, myoclonus, and focal signs, improving with dialysis."
+     "where": "IV lactulose, aggressive infection control",
+     "problem": "Lactulose is never administered intravenously; it is a non-absorbable disaccharide that must be given orally or rectally (via enema or nasogastric tube).",
+     "fix": "Nasogastric or rectal lactulose, aggressive infection control."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "repairStatus": "held",
-   "repairAttempts": 70,
-   "lastAttempt": "2026-12-30T23:39:06.291Z"
+   "repairAttempts": 71,
+   "lastAttempt": "2026-12-31T10:04:39.106Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1667,23 +1667,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20d05da1c367",
-   "validated": false,
-   "high": 1,
+   "hash": "473704553189",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 2 answer",
-     "problem": "Autonomic lability in GBS is called autonomic instability, not autonomic dysreflexia which is a specific spinal cord injury phenomenon.",
-     "fix": "Change the answer and explanation to autonomic instability rather than autonomic dysreflexia."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-30",
-   "repairStatus": "held",
-   "repairAttempts": 70,
-   "lastAttempt": "2026-12-30T23:37:24.093Z"
+   "at": "2026-12-31",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 71,
+   "lastAttempt": "2026-12-31T10:02:54.736Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1722,23 +1715,16 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "22407a99b2c3",
-   "validated": false,
-   "high": 1,
+   "hash": "d514e6e9739c",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "CSF India‑ink positive, low opening pressure",
-     "problem": "Cryptococcal meningitis is characterized by a high opening pressure, not a low one.",
-     "fix": "CSF India‑ink positive, high opening pressure."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-30",
-   "repairStatus": "held",
-   "repairAttempts": 68,
-   "lastAttempt": "2026-12-30T23:38:25.894Z"
+   "at": "2026-12-31",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 69,
+   "lastAttempt": "2026-12-31T10:03:40.143Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1855,35 +1841,35 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "bfa4ca8839d4",
+   "hash": "2d22785b19bd",
+   "validated": true,
+   "high": 0,
+   "medium": 0,
+   "issues": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-31",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 71,
+   "lastAttempt": "2026-12-31T10:07:07.084Z"
+  },
+  "geriatrics": {
+   "hash": "6448b046795e",
    "validated": false,
    "high": 1,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
-     "where": "Clinical case, Question 2",
-     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin severely reduces protease inhibitor levels; current guidelines prefer dolutegravir-based ART (with adjusted dosing) or maintaining/adjusting efavirenz.",
-     "fix": "Switch efavirenz-based regimen to a dolutegravir-based regimen with twice-daily dosing or keep efavirenz, as rifampicin decreases protease inhibitor concentrations."
+     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3).",
+     "problem": "The staging of CKD based on eGFR is incorrectly defined according to KDIGO standards.",
+     "fix": "Stage 1 is eGFR ≥90, Stage 2 is 60-89, Stage 3a is 45-59, Stage 3b is 30-44, and Stage 4 is 15-29 mL/min/1.73 m²."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "repairStatus": "held",
-   "repairAttempts": 70,
-   "lastAttempt": "2026-12-30T23:41:02.886Z"
-  },
-  "geriatrics": {
-   "hash": "8bfdfb6149b1",
-   "validated": true,
-   "high": 0,
-   "medium": 0,
-   "issues": [],
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-30",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 68,
-   "lastAttempt": "2026-12-30T23:39:50.548Z"
+   "repairAttempts": 69,
+   "lastAttempt": "2026-12-31T10:05:40.025Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
