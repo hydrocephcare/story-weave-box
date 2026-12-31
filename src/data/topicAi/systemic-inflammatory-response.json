@@ -1,157 +1,505 @@
 {
  "medical": true,
- "title": "Systemic Inflammatory Response",
+ "clinicalScope": "Systemic inflammatory response syndrome in adult patients in East African low-resource hospitals.",
+ "title": "Systemic Inflammatory Response Syndrome",
  "subject": "Medicine",
- "summary": "A clinical syndrome of organ dysfunction triggered by infection or non‑infectious insults. Recognise it early, treat the cause, and support organ systems to prevent shock.",
+ "summary": "Systemic inflammatory response syndrome means the whole body is inflamed, often from infection, injury, burns or pancreatitis. It is diagnosed when at least two of four criteria are present: abnormal temperature, fast heart rate, fast breathing, or abnormal white cell count. It can progress to organ failure and shock if untreated.",
  "aka": [
   "SIRS"
  ],
+ "glance": [
+  {
+   "a": "Triggers",
+   "b": "Infection, trauma, burns, pancreatitis or other tissue injury."
+  },
+  {
+   "a": "Diagnosis",
+   "b": "Two or more SIRS criteria at the bedside."
+  },
+  {
+   "a": "Key test",
+   "b": "Full blood count, temperature, pulse, respiratory rate."
+  },
+  {
+   "a": "First step",
+   "b": "Find and treat the cause, support oxygen and circulation."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Systemic Inflammatory Response is defined by two or more of the following: temperature >38°C or <36°C, heart rate >90/min, respiratory rate >20/min or PaCO₂ <32 mmHg, white cell count >12 000/µL, <4 000/µL, or >10% immature neutrophils.",
+   "h": "Definition and classification",
+   "p": "Systemic inflammatory response syndrome is a whole-body inflammatory state caused by infection or non-infectious insults such as trauma, burns or pancreatitis. It requires at least two of four criteria.",
    "b": [
-    "Requires at least two criteria to be met",
-    "Does not distinguish infection from other causes"
-   ],
+    "Temperature 38 degrees Celsius or more, or below 36 degrees Celsius.",
+    "Heart rate more than 90 beats per minute.",
+    "Respiratory rate more than 20 breaths per minute, or PaCO2 below 4.3 kPa.",
+    "White cell count 12,000 or more per cubic millimetre, below 4,000 per cubic millimetre, or more than 10 percent bands.",
+    "At least two criteria must be present.",
+    "Infection is one trigger; non-infectious causes also qualify."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Any acutely ill adult can develop systemic inflammatory response syndrome, especially after severe infection, trauma, burns or pancreatitis. It is common where severe infections and limited critical care overlap.",
+   "b": [
+    "Severe bacterial, malaria, typhoid and other infections are frequent triggers in East Africa.",
+    "Trauma from road traffic injuries is a major non-infectious cause.",
+    "Burns and pancreatitis also drive cases in district hospitals.",
+    "Risk is higher where early recognition and organ support are limited.",
+    "No reliable incidence figure is available for Kenya; do not quote one.",
+    "It occurs across all ages but is more dangerous in older adults and those with comorbidity."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Common causes include severe infection, trauma, burns, pancreatitis and other major tissue injury. Risk rises with delayed treatment and limited organ support.",
+   "b": [
+    "Bacterial sepsis, severe malaria, typhoid and other systemic infections.",
+    "Major trauma, burns and extensive soft-tissue injury.",
+    "Acute pancreatitis and other sterile inflammatory conditions.",
+    "Immune suppression, extremes of age and chronic disease increase risk.",
+    "Delayed source control or antibiotics worsen the response.",
+    "Poor access to oxygen, fluids and monitoring raises deterioration risk."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A trigger causes immune cells to release cytokines such as TNF-alpha, IL-1 and IL-6, producing fever, tachycardia and tachypnoea. Unchecked inflammation can cause hypotension, organ dysfunction and shock.",
+   "b": [
+    "Macrophages release TNF-alpha, IL-1 and IL-6 after tissue injury or infection.",
+    "Cytokines reset the hypothalamic temperature set point, causing fever or hypothermia.",
+    "Inflammatory mediators increase heart rate to more than 90 beats per minute.",
+    "Respiratory drive rises, giving a rate above 20 breaths per minute.",
+    "White cell count rises above 12,000 per cubic millimetre or falls below 4,000 per cubic millimetre.",
+    "Persistent inflammation can lower blood pressure and impair organ perfusion."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Systemic inflammatory response syndrome is a whole-body inflammatory state caused by infection or non-infectious insults such as trauma, burns or pancreatitis. Cytokines including TNF-alpha, IL-1 and IL-6 drive widespread endothelial activation and acute-phase reactant release.",
+   "b": [
+    "Gross: organs may appear congested and swollen; severe cases show petechiae or ecchymoses on skin and serosal surfaces.",
+    "Microscopic: neutrophil margination, endothelial swelling, microthrombi and fibrin deposition in small vessels.",
+    "Lungs: diffuse alveolar damage, hyaline membranes and pulmonary oedema.",
+    "Kidneys: acute tubular necrosis and reduced perfusion from hypotension.",
+    "Brain: cerebral oedema and altered consciousness from cytokine-mediated blood-brain barrier disruption.",
+    "Heart: myocardial depression with reduced contractility and distributive shock."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The patient has fever or low temperature, fast heart rate, fast breathing and abnormal white cell count. At least two criteria must be present to make the diagnosis.",
+   "b": [
+    "Temperature 38 degrees Celsius or higher, or below 36 degrees Celsius.",
+    "Heart rate more than 90 beats per minute.",
+    "Respiratory rate more than 20 breaths per minute, or PaCO2 below 4.3 kPa.",
+    "White cell count 12,000 or more per cubic millimetre, below 4,000 per cubic millimetre, or more than 10 percent bands.",
+    "Mental status changes, oliguria, mottled skin or hypotension suggest progression to organ dysfunction.",
+    "Persistent inflammation may cause weight loss, anaemia and rarely secondary amyloidosis."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about infection source, recent trauma, surgery, burns, pancreatitis or immunosuppression. Examine temperature, pulse, blood pressure, respiratory rate, mental status, skin and perfusion.",
+   "b": [
+    "Measure temperature, pulse, blood pressure, respiratory rate and oxygen saturation at every review.",
+    "Check capillary refill, limb warmth, skin colour, rash, petechiae and jaundice.",
+    "Assess consciousness using AVPU or Glasgow Coma Scale and look for new confusion.",
+    "Inspect chest, abdomen, wounds, catheters and possible infection sites.",
+    "Document urine output and ask about reduced passing of urine.",
+    "Identify the trigger: pneumonia, urinary infection, intra-abdominal sepsis, meningitis or non-infectious cause."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests identify infection, organ dysfunction and severity. Results guide escalation and treatment.",
    "t": [
     {
      "a": "Full blood count",
-     "b": "Assess white cell count and differential – leukocytosis or leukopenia with left shift indicates systemic inflammation"
+     "b": "Answers whether white cells are abnormal. Leukocytosis 12,000 or more per cubic millimetre, leukopenia below 4,000 per cubic millimetre, or more than 10 percent bands supports SIRS; anaemia may be normocytic."
     },
     {
      "a": "C-reactive protein",
-     "b": "Elevated CRP supports ongoing inflammation but is non‑specific"
+     "b": "Answers whether acute-phase inflammation is present. Markedly raised levels support systemic inflammation but do not prove infection."
     },
     {
      "a": "Blood cultures",
-     "b": "Identify bacterial source; negative cultures do not exclude SIRS"
+     "b": "Answers whether bacteraemia is present. Positive culture confirms sepsis; negative culture does not exclude SIRS or sepsis."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Rule out pneumonia or pleural effusion as infection source"
+     "a": "Urea, creatinine and electrolytes",
+     "b": "Answers whether kidney perfusion is impaired. Rising creatinine or oliguria indicates organ dysfunction."
+    },
+    {
+     "a": "Lactate",
+     "b": "Answers whether tissue hypoperfusion exists. Lactate 2 mmol/L or higher suggests shock risk; 4 mmol/L or higher indicates severe hypoperfusion."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Answers whether pneumonia or pulmonary oedema is present. Consolidation supports infection; bilateral opacities may indicate acute respiratory distress syndrome."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Systemic inflammatory response means two or more SIRS criteria from infection or non-infectious insult. Sepsis is infection plus organ dysfunction; septic shock adds hypotension needing vasopressors and high lactate.",
+   "b": [
+    "Infection: pneumonia, urinary infection, intra-abdominal sepsis, meningitis, malaria, typhoid fever.",
+    "Non-infection: pancreatitis, burns, trauma, major surgery, thromboembolism, drug reaction.",
+    "Distinguish by source, fever pattern, rash, exposure and organ findings.",
+    "SIRS without infection still needs source search and organ assessment.",
+    "Malaria and typhoid are key causes in East Africa; test locally available causes first."
+   ],
+   "t": [
+    {
+     "a": "Blood cultures",
+     "b": "Identify organism; positive supports sepsis, negative does not exclude it."
+    },
+    {
+     "a": "Malaria rapid test or smear",
+     "b": "Positive confirms malaria; negative makes it less likely in endemic areas."
+    },
+    {
+     "a": "Lactate",
+     "b": "2 mmol/L or more signals tissue hypoperfusion and higher risk."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the Sequential Organ Failure Assessment (SOFA) score. A score ≥2 in any organ system suggests significant organ dysfunction.",
+   "p": "SIRS is two or more criteria. Sepsis is suspected or confirmed infection with acute organ dysfunction. Septic shock is sepsis with persisting hypotension and lactate 2 mmol/L or more despite fluids.",
    "b": [
-    "SOFA includes respiratory, coagulation, liver, cardiovascular, CNS, renal parameters"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, infections dominate: malaria, typhoid, tuberculosis, bacterial meningitis, septicemia from HIV‑related infections, and schistosomiasis. Non‑infectious causes include severe trauma, burns, pancreatitis, and drug reactions.",
-   "b": [
-    "Drug hypersensitivity"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may appear febrile, tachycardic, tachypnoeic, hypotensive, and confused. Skin may be warm, mottled, or petechial. Respiratory distress and oliguria are common signs of organ compromise.",
-   "b": [
-    "Oliguria (<0.5 mL/kg/h)"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Prioritise bedside tests; send samples for culture and basic biochemistry. When advanced tests are unavailable, clinical judgment and simple markers guide management.",
+    "SIRS criteria: temperature 38 Celsius or more or 36 Celsius or less, heart rate 90 or more, respiratory rate 20 or more, white cells 12,000 or more or 4,000 or less.",
+    "Two or more criteria define SIRS; infection plus organ dysfunction defines sepsis.",
+    "Organ dysfunction includes low urine output, altered consciousness, rising creatinine or falling platelets.",
+    "Septic shock needs vasopressors to keep mean arterial pressure 65 mmHg or more and lactate 2 mmol/L or more.",
+    "Early recognition prevents progression to multi-organ failure and death."
+   ],
    "t": [
     {
-     "a": "Peripheral blood smear",
-     "b": "Detect malaria parasites or schistocytes in severe infections"
+     "a": "qSOFA",
+     "b": "Respiratory rate 22 or more, altered mentation, systolic blood pressure 100 mmHg or less; two or more predicts poor outcome."
     },
     {
-     "a": "Urine dipstick",
-     "b": "Identify proteinuria or haematuria indicating renal involvement"
-    },
-    {
-     "a": "Serum creatinine",
-     "b": "Assess renal function; rising levels predict acute kidney injury"
-    },
-    {
-     "a": "Lactate",
-     "b": "Elevated lactate (>2 mmol/L) signals tissue hypoxia and predicts mortality"
+     "a": "SOFA score",
+     "b": "Scores respiratory, coagulation, liver, cardiovascular, kidney and brain; rise of 2 or more indicates organ dysfunction."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe hypotension, persistent tachycardia, oliguria, altered consciousness, and rising lactate are red flags for septic shock and multi‑organ failure.",
+   "h": "Management, step by step",
+   "p": "Start ABC assessment and oxygen if needed. Obtain cultures, then give broad-spectrum antibiotics within one hour when sepsis is suspected. Give fluids, monitor response, and escalate if shock persists.",
    "b": [
-    "Secondary amyloidosis in chronic cases"
+    "Airway, breathing, circulation; give oxygen to keep saturation 94 percent or more unless target differs.",
+    "Take blood cultures and other specimens before antibiotics if it causes no delay.",
+    "Start broad-spectrum intravenous antibiotics within one hour for suspected sepsis.",
+    "Give intravenous crystalloid bolus for hypotension or lactate 4 mmol/L or more, reassessing after each bolus.",
+    "Start norepinephrine if hypotension persists after fluids; target mean arterial pressure 65 mmHg or more.",
+    "Find and control source: drain abscess, remove infected lines, treat malaria or typhoid as appropriate."
+   ],
+   "t": [
+    {
+     "a": "Lactate",
+     "b": "2 mmol/L or more indicates hypoperfusion; 4 mmol/L or more guides urgent fluids and escalation."
+    },
+    {
+     "a": "Urine output",
+     "b": "Less than 0.5 ml/kg/hour signals kidney hypoperfusion and need for review."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first (antibiotics, antimalarials, antitubercular therapy). Support organ systems with fluids, vasopressors, oxygen, and renal replacement if needed. Avoid nephrotoxic drugs and monitor for bleeding.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics kill or stop bacteria; vasopressors constrict vessels to raise pressure; crystalloids replace circulating volume. Choice depends on likely source, local resistance and patient factors.",
    "b": [
-    "Early dialysis if oliguria persists"
+    "Broad-spectrum antibiotics: inhibit cell wall, protein synthesis or DNA depending on class; given intravenously for rapid effect.",
+    "Adverse effects include rash, diarrhoea, kidney injury and rarely anaphylaxis; check allergy history before first dose.",
+    "Norepinephrine acts on alpha and beta receptors to increase vascular tone and cardiac output; given by continuous infusion.",
+    "Adverse effects include limb ischemia, arrhythmia and high blood pressure; monitor blood pressure and perfusion continuously.",
+    "Crystalloid distributes into extracellular space and is eliminated by kidneys; watch for fluid overload and pulmonary oedema."
+   ],
+   "t": [
+    {
+     "a": "Antibiotic class",
+     "b": "Matches likely organism and source; de-escalate once cultures and sensitivities are available."
+    },
+    {
+     "a": "Vasopressor",
+     "b": "Used only after adequate fluids when hypotension persists; requires close monitoring."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor vital signs, organ function, and laboratory markers daily. Prevent recurrence by treating infections early, improving sanitation, and ensuring vaccination coverage.",
+   "h": "Complications and red flags",
+   "p": "Systemic inflammatory response means the whole body is inflamed, often from infection or injury. It can progress to organ failure and shock if untreated.",
    "b": [
-    "Prompt treatment of urinary tract infections"
+    "SIRS criteria: temperature above 38 or below 36, pulse above 90, breathing above 20, white cells above 12 or below 4, or bands above 10 percent.",
+    "Two or more criteria define SIRS; suspected or proven infection makes it sepsis.",
+    "Organ dysfunction red flags: falling urine output, confusion, rising lactate, low oxygen, low blood pressure.",
+    "Septic shock: hypotension needing vasopressors despite fluids, with lactate above 2.",
+    "ARDS, acute kidney injury, liver injury, coagulopathy and ileus are common complications.",
+    "Persistent inflammation can cause weight loss, anaemia and secondary amyloidosis."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "SIRS can mimic non‑infectious inflammatory conditions such as pancreatitis, autoimmune flare, or severe trauma. Distinguish by identifying the source and using specific markers.",
+   "h": "Special groups",
+   "p": "Some patients need altered thresholds and closer monitoring because their response may be blunted or exaggerated.",
    "b": [
-    "Drug reaction"
+    "Pregnancy: baseline pulse and breathing are higher; use obstetric early warning scores and treat sepsis as an emergency.",
+    "Breastfeeding: continue unless the mother is too ill; choose antibiotics compatible with infant feeding.",
+    "Newborns and children: temperature may be normal or low; look for lethargy, poor feeding, fast breathing and delayed capillary refill.",
+    "Older people: fever may be absent; confusion or falls can be the only sign of sepsis.",
+    "Kidney disease: adjust drug doses by renal function and monitor urine output and electrolytes closely.",
+    "Liver disease: coagulopathy and encephalopathy worsen prognosis; avoid hepatotoxic drugs when possible.",
+    "HIV: low CD4 count blunts fever and leukocytosis; suspect opportunistic infection and start broad cover early."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "In malaria, parasitemia may be low yet severe inflammation persists. In HIV, CD4 counts can be normal despite high viral load. CRP may be normal in early sepsis.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing infection and recognising deterioration early reduce progression to shock and death. Follow-up checks organ recovery.",
    "b": [
-    "False‑negative cultures in low‑volume samples"
+    "Primary prevention: hand hygiene, clean water, safe injections, wound care and early treatment of infections.",
+    "Secondary prevention: routine vital-sign monitoring on wards to detect SIRS criteria before shock develops.",
+    "Tertiary prevention: early goal-directed therapy, source control, organ support and rehabilitation after critical illness.",
+    "Vaccination: give influenza, pneumococcal and other schedule vaccines according to national programmes.",
+    "Screening: screen high-risk patients for sepsis on admission and after procedures or catheter insertion.",
+    "Public health: sanitation, immunisation, infection control and antibiotic stewardship lower community and hospital burden.",
+    "Prognosis depends on speed of recognition, source control and organ support; delayed treatment raises mortality."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Septic shock",
-  "Acute respiratory distress syndrome",
-  "Acute kidney injury",
-  "Coagulopathy"
+  "Fever with confusion",
+  "Fast breathing or shortness of breath",
+  "Low blood pressure or feeling faint",
+  "Rash with purple spots",
+  "Reduced urine output",
+  "Severe abdominal pain",
+  "Chest pain"
  ],
  "faq": [
   {
-   "q": "Why is a temperature of 36°C considered abnormal in SIRS?",
-   "a": "Both fever >38°C and hypothermia <36°C are criteria because hypothermia indicates severe systemic inflammation and poorer prognosis."
+   "q": "What is systemic inflammatory response syndrome?",
+   "a": "A body-wide inflammatory state with at least two of fever or low temperature, fast heart rate, fast breathing, and abnormal white cell count."
   },
   {
-   "q": "What is the first drug to give in suspected bacterial sepsis in a low‑resource setting?",
-   "a": "A broad‑spectrum intravenous antibiotic such as ceftriaxone or ampicillin plus gentamicin, chosen for coverage of common gram‑negative and gram‑positive organisms."
+   "q": "Is SIRS always caused by infection?",
+   "a": "No. It can also follow trauma, burns, pancreatitis, or other non-infectious insults."
   },
   {
-   "q": "How do you manage a patient with SIRS but no obvious source?",
-   "a": "Obtain cultures, start empiric antibiotics, give fluids, monitor organ function, and repeat investigations to locate the source."
+   "q": "How does sepsis differ from SIRS?",
+   "a": "Sepsis is SIRS plus suspected or proven infection leading to organ dysfunction."
   }
  ],
  "exam": [
-  "A 28‑year‑old man presents with fever, tachycardia, and oliguria. What is the next best step? — Obtain blood cultures, start empiric antibiotics, and give IV fluids to prevent shock.",
-  "In a patient with SIRS, which organ dysfunction score predicts mortality? — SOFA score ≥2 in any system.",
-  "A patient with SIRS has a lactate of 3.5 mmol/L. What does this indicate? — Tissue hypoxia and higher mortality risk, prompting aggressive resuscitation.",
-  "Which of the following is NOT a SIRS criterion? — Hypotension (SBP <90 mmHg) is not a criterion.",
-  "When should norepinephrine be started in septic shock? — When MAP <65 mmHg despite adequate fluid resuscitation.",
-  "Why is a low white cell count still compatible with SIRS? — Leukopenia (<4 000/µL) is one of the criteria, reflecting severe systemic inflammation."
+  "What are the four SIRS criteria? — Fever or hypothermia, tachycardia, tachypnoea, leukocytosis or leukopenia; at least two must be present.",
+  "How do you distinguish SIRS from sepsis? — Sepsis requires suspected or proven infection plus organ dysfunction beyond SIRS criteria.",
+  "What vital signs suggest systemic inflammatory response? — Fever or low temperature, fast pulse, fast breathing, low blood pressure, altered mental status.",
+  "Which examination findings support severe sepsis? — Cool mottled skin, delayed capillary refill, oliguria, confusion, hypotension.",
+  "Why is early recognition important in low-resource settings? — Delays increase progression to septic shock and death; prompt fluids and antibiotics improve outcomes.",
+  "What initial investigations are useful? — Full blood count, blood cultures, urea and electrolytes, lactate if available, urine output monitoring.",
+  "Which conditions can mimic SIRS without infection? — Pancreatitis, burns, major trauma, thromboembolism, drug reactions.",
+  "What does relative bradycardia suggest in fever? — It may occur in typhoid fever despite systemic inflammation from cytokine release.",
+  "How is organ dysfunction assessed? — Mental status, urine output, oxygen saturation, blood pressure, lactate, creatinine, bilirubin.",
+  "What is the next step if a patient meets SIRS criteria and has infection? — Start sepsis pathway: cultures, antibiotics, oxygen, intravenous fluids, monitor closely.",
+  "When should a patient be escalated to higher care? — Hypotension unresponsive to fluids, new organ failure, altered consciousness, rising lactate.",
+  "How does persistent inflammation cause chronic problems? — Cytokines and acute-phase reactants drive weight loss, anaemia and, rarely, secondary amyloidosis."
+ ],
+ "mcqs": [
+  {
+   "q": "A 34-year-old man with fever, pulse 110/min, respiratory rate 24/min, and white cell count 18,000/mm3 meets how many SIRS criteria?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "a": 2,
+   "e": "Fever, tachycardia, tachypnoea and leukocytosis are present, so four criteria are met. Hypotension is not a SIRS criterion."
+  },
+  {
+   "q": "Which finding best supports sepsis rather than SIRS alone?",
+   "o": [
+    "Temperature 39°C",
+    "Pulse 105/min",
+    "Respiratory rate 22/min",
+    "New confusion with infection",
+    "White cell count 12,000/mm3"
+   ],
+   "a": 3,
+   "e": "Sepsis requires suspected or confirmed infection plus organ dysfunction; new confusion suggests organ dysfunction. The other options are SIRS criteria alone."
+  },
+  {
+   "q": "A patient has fever and tachycardia but normal respiratory rate and white cell count. What is the correct interpretation?",
+   "o": [
+    "Sepsis",
+    "SIRS",
+    "Septic shock",
+    "Not SIRS",
+    "Organ failure"
+   ],
+   "a": 3,
+   "e": "SIRS requires at least two criteria; only fever and tachycardia are present, so this does not meet SIRS. Shock and organ failure are not shown."
+  },
+  {
+   "q": "Which investigation best assesses the systemic inflammatory response in this setting?",
+   "o": [
+    "Blood culture",
+    "Full blood count",
+    "Chest X-ray",
+    "Urinalysis",
+    "Blood glucose"
+   ],
+   "a": 1,
+   "e": "Full blood count shows leukocytosis or leukopenia and anaemia, reflecting systemic inflammation. The others identify sources or complications rather than the response itself."
+  },
+  {
+   "q": "Which pattern on full blood count is typical of an acute bacterial infection?",
+   "o": [
+    "Lymphocytosis",
+    "Neutrophilia",
+    "Eosinophilia",
+    "Thrombocytosis",
+    "Anaemia only"
+   ],
+   "a": 1,
+   "e": "Marked neutrophil leukocytosis is typical of acute bacterial infection. Lymphocytosis and eosinophilia suggest other causes."
+  },
+  {
+   "q": "A patient with infection, hypotension and oliguria has which syndrome?",
+   "o": [
+    "SIRS",
+    "Sepsis",
+    "Septic shock",
+    "Systemic amyloidosis",
+    "Meningococcemia"
+   ],
+   "a": 2,
+   "e": "Infection with hypotension and organ dysfunction indicates septic shock. SIRS and sepsis do not require hypotension, and amyloidosis is chronic."
+  },
+  {
+   "q": "A patient has fever 39°C, pulse 120/min, respiratory rate 24/min, and white cell count 18,000/mm³. How many SIRS criteria are met?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "a": 3,
+   "e": "Fever, tachycardia, tachypnoea and leukocytosis all meet SIRS criteria, so four criteria are present. Fewer than four misses one or more abnormal vital signs or the white cell count."
+  },
+  {
+   "q": "A patient with suspected sepsis has blood pressure 85/55 mmHg despite adequate intravenous fluids. What is the next priority?",
+   "o": [
+    "Observe for one hour",
+    "Start vasopressor support",
+    "Give oral antipyretic",
+    "Await culture results",
+    "Discharge home"
+   ],
+   "a": 1,
+   "e": "Persistent hypotension after fluids indicates septic shock and requires vasopressor support to restore perfusion. Observation, antipyretics, awaiting cultures or discharge delay life-saving treatment."
+  },
+  {
+   "q": "Which finding indicates organ dysfunction in a patient with systemic inflammatory response?",
+   "o": [
+    "Mild fever",
+    "Oliguria",
+    "Slight tachycardia",
+    "Warm skin",
+    "Normal appetite"
+   ],
+   "a": 1,
+   "e": "Oliguria suggests renal hypoperfusion or acute kidney injury, a form of organ dysfunction. Fever, tachycardia, warm skin and normal appetite alone do not define organ failure."
+  },
+  {
+   "q": "A pregnant patient in a low-resource hospital meets SIRS criteria and has a urinary tract infection. What should be prioritised?",
+   "o": [
+    "Delay treatment until after delivery",
+    "Start prompt antibiotics and treat the source",
+    "Give only antipyretics",
+    "Avoid fluids because of pregnancy",
+    "Observe without investigations"
+   ],
+   "a": 1,
+   "e": "Prompt antibiotics and source control protect both mother and fetus. Delaying treatment, using antipyretics alone, avoiding fluids or observing without assessment risks sepsis progression."
+  },
+  {
+   "q": "A child with fever, tachycardia and tachypnoea has altered consciousness. What does this suggest?",
+   "o": [
+    "Mild viral illness",
+    "Possible sepsis with organ dysfunction",
+    "Simple dehydration",
+    "Allergic reaction",
+    "Normal childhood variation"
+   ],
+   "a": 1,
+   "e": "Altered consciousness with SIRS criteria suggests possible sepsis and neurologic organ dysfunction, requiring urgent assessment. Mild viral illness, dehydration, allergy or normal variation do not explain this combination."
+  },
+  {
+   "q": "A patient with systemic inflammatory response develops diffuse petechiae and hypotension. What condition should be suspected?",
+   "o": [
+    "Uncomplicated urinary infection",
+    "Meningococcemia or severe sepsis",
+    "Simple viral rash",
+    "Drug-induced dry skin",
+    "Benign heat rash"
+   ],
+   "a": 1,
+   "e": "Petechiae with hypotension suggest meningococcemia or severe sepsis with possible shock. Uncomplicated urinary infection, viral rash, dry skin or heat rash do not typically cause hypotension."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four SIRS criteria and the minimum number required for diagnosis.",
+   "marks": 5,
+   "answer": "SIRS criteria: Core temperature >38°C or <36°C; heart rate >90 bpm; respiratory rate >20/min or PaCO2 <32 mmHg; WBC >12,000 or <4,000 or >10% bands. At least two criteria must be present."
+  },
+  {
+   "q": "Describe the pathophysiological mechanism linking cytokine release to relative bradycardia in systemic inflammatory response.",
+   "marks": 5,
+   "answer": "Pyrogen release (TNF-alpha, IL-1, IL-6) from infected macrophages acts on the hypothalamus to reset the thermostat upward; however, prostaglandin inhibition and vasodilation often blunt the expected tachycardia, resulting in relative bradycardia despite fever."
+  },
+  {
+   "q": "Identify three early clinical features that distinguish systemic inflammatory response from simple sepsis in a resource-limited setting.",
+   "marks": 5,
+   "answer": "Early features include sustained fever or hypothermia, tachycardia out of proportion to fever, and tachypnoea with normal oxygen saturation; absence of organ dysfunction helps differentiate from established sepsis."
+  },
+  {
+   "q": "Outline the stepwise investigation plan for a febrile patient suspected of having systemic inflammatory response in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Step 1: Full blood count to assess leukocytosis or leukopenia. Step 2: C-reactive protein or ESR for inflammation. Step 3: Malaria rapid test and blood film. Step 4: Blood culture if available. Step 5: Chest X-ray to exclude pneumonia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management, and complications of systemic inflammatory response syndrome.",
+   "marks": 20,
+   "answer": "### Causes (5 marks) Systemic inflammatory response syndrome (SIRS) is triggered by infectious agents (bacteria, viruses, fungi, parasites) or non-infectious insults (trauma, burns, pancreatitis, ischemia-reperfusion). In low-resource settings, malaria, typhoid, and endemic bacterial sepsis are common precipitants. ### Mechanism (5 marks) The innate immune response releases pyrogenic cytokines (TNF-α, IL-1, IL-6) from activated macrophages. These act on the hypothalamus to induce fever, stimulate the coagulation cascade, and increase vascular permeability. Unchecked, the cytokine storm causes endothelial damage and organ dysfunction. ### Clinical Features (5 marks) Core features include temperature dysregulation (fever or hypothermia), tachycardia, tachypnoea, and leucocytosis or leucopenia. Patients may present with relative bradycardia, altered mental status, warm vasodilated skin, or cool mottled extremities depending on disease severity. ### Investigations (3 marks) Assess with full blood count (normocytic anemia, neutrophilia), C-reactive protein, blood cultures, malaria rapid test, and chest X-ray. Lactate and renal/hepatic function studies help gauge organ involvement. ### Management (3 marks) Identify and treat the underlying cause (antimalarials, antibiotics, supportive care). Administer intravenous fluids for hypotension, oxygen for hypoxia, and antipyretics for comfort. Source control is essential if a focus exists. Avoid unnecessary corticosteroids. ### Complications (2 marks) Progressive SIRS may evolve to sepsis with organ dysfunction, and ultimately septic shock characterized by refractory hypotension despite fluid resuscitation. Long-term sequelae include post-sepsis weakness, cognitive impairment, and secondary amyloidosis from chronic inflammation."
+  }
  ],
  "related": [
   "Sepsis",
-  "Septic Shock",
-  "Malaria",
-  "Typhoid Fever",
-  "Tuberculosis",
-  "Pancreatitis",
-  "Drug‑induced SIRS",
-  "Acute Kidney Injury"
+  "Septic shock",
+  "SIRS criteria",
+  "Cytokine release syndrome",
+  "Acute phase response",
+  "Secondary amyloidosis",
+  "Relative bradycardia",
+  "Organ dysfunction"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,222 +1,496 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Left ventricular hypertrophy (LVH) is the thickening of the left ventricular wall due to chronic pressure or volume overload. It alters myocardial structure, reduces compliance, and predisposes to arrhythmias and heart failure.",
- "aka": [],
+ "clinicalScope": "Left ventricular hypertrophy in adults in East African low-resource hospitals.",
+ "title": "Left Ventricular Hypertrophy",
+ "subject": "Medicine",
+ "summary": "The heart's main pumping chamber wall becomes thicker than normal. This means the left ventricular muscle mass increases because the chamber works against long-term pressure or volume overload.",
+ "aka": [
+  "concentric left ventricular hypertrophy",
+  "eccentric left ventricular hypertrophy"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Thickened left ventricular wall from chronic pressure or volume overload."
+  },
+  {
+   "a": "Main cause",
+   "b": "Long-standing systemic hypertension."
+  },
+  {
+   "a": "Key test",
+   "b": "Echocardiography showing increased left ventricular mass."
+  },
+  {
+   "a": "Risk",
+   "b": "Heart failure, arrhythmia, and reduced coronary reserve."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "LVH is defined by increased left ventricular mass or wall thickness on imaging or ECG. Diagnosis combines clinical context, imaging, and ECG criteria.",
+   "h": "Definition and classification",
+   "p": "Left ventricular hypertrophy is thickening of the left ventricular wall from chronic pressure or volume overload. It increases left ventricular mass and reduces chamber compliance.",
    "b": [
-    "Increased LV mass >115 g/m² (men) or >95 g/m² (women) on echo or MRI"
+    "Concentric hypertrophy: wall thickens with normal chamber size, usually from pressure overload such as hypertension.",
+    "Eccentric hypertrophy: chamber dilates with wall thickening, usually from volume overload such as mitral regurgitation.",
+    "Mild stage: wall thickness 12 to 13 millimetres.",
+    "Moderate stage: wall thickness 14 to 15 millimetres.",
+    "Severe stage: wall thickness greater than 15 millimetres."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Adults with long-standing hypertension are most affected. It is common where blood pressure control is limited.",
+   "b": [
+    "Seen most often in adults with untreated or poorly controlled systemic hypertension.",
+    "More frequent in populations with high salt intake, obesity, and limited access to antihypertensive care.",
+    "Common in Kenya and East Africa because hypertension is underdiagnosed and undertreated.",
+    "Often found incidentally during echocardiography for suspected heart failure or stroke.",
+    "Risk rises with age, male sex, diabetes, and chronic kidney disease.",
+    "No person-to-person spread; it is a structural cardiac response to overload."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Chronic pressure or volume overload makes the left ventricle remodel. Hypertension is the commonest cause.",
+   "b": [
+    "Systemic hypertension, primary or secondary, is the most likely cause.",
+    "Aortic stenosis creates pressure overload during ventricular ejection.",
+    "Mitral or aortic regurgitation causes volume overload and chamber dilation.",
+    "Hypertrophic cardiomyopathy is a genetic cause not due to overload.",
+    "Chronic severe anaemia increases cardiac output and volume load.",
+    "Risk factors include older age, male sex, diabetes, obesity, smoking, and chronic kidney disease."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Overload raises wall stress, triggering cardiomyocyte growth and fibrosis. The ventricle thickens but becomes stiffer.",
+   "b": [
+    "Pressure overload increases afterload, so sarcomeres add in parallel and the wall thickens.",
+    "Volume overload increases preload, so sarcomeres add in series and the chamber dilates.",
+    "Increased wall thickness raises oxygen demand while coronary reserve does not rise proportionately.",
+    "Reduced compliance raises left atrial pressure, which can cause exertional dyspnoea.",
+    "Fibrosis and disarray create re-entry circuits, predisposing to ventricular arrhythmias.",
+    "Eventually the ventricle dilates and systolic function falls, causing clinical heart failure."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Left ventricular hypertrophy means the left ventricle wall thickens because it works against higher pressure or volume. The left ventricle is affected; the atrium may enlarge secondarily.",
+   "b": [
+    "Gross: left ventricular wall is thickened and the chamber may dilate in later stages.",
+    "Microscopy: cardiomyocytes enlarge in width; interstitial fibrosis replaces normal muscle.",
+    "Organs affected: heart, especially left ventricle; left atrium may enlarge over time.",
+    "Pressure overload causes concentric hypertrophy; volume overload causes eccentric hypertrophy.",
+    "Thickened muscle becomes stiff, so the ventricle fills poorly during diastole.",
+    "Reduced coronary reserve relative to muscle mass can cause subendocardial ischaemia."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Many patients have no symptoms early. Later symptoms come from heart failure, angina or arrhythmia.",
+   "b": [
+    "Exertional dyspnoea from raised left ventricular filling pressures.",
+    "Orthopnoea and paroxysmal nocturnal dyspnoea indicate left heart failure.",
+    "Angina from increased oxygen demand and reduced coronary reserve.",
+    "Palpitations or syncope from atrial or ventricular arrhythmias.",
+    "Fatigue and reduced exercise tolerance as cardiac output falls.",
+    "Severe disease may present with acute pulmonary oedema."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about hypertension, chest pain, breathlessness and palpitations. Look for signs of volume and pressure overload.",
+   "b": [
+    "History: long-standing hypertension, aortic valve disease, mitral regurgitation, chronic anaemia or kidney disease.",
+    "Examination: forceful, sustained apex beat displaced downward and outward.",
+    "Fourth heart sound from a stiff, poorly compliant left ventricle.",
+    "Ejection systolic murmur if aortic stenosis coexists; soft S2 if severe.",
+    "Signs of left heart failure: basal crackles, raised jugular venous pressure, peripheral oedema.",
+    "Check blood pressure in both arms and look for signs of underlying cause."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm hypertrophy, find the cause and detect complications.",
+   "b": [
+    "ECG voltage criteria: deep S in V1 plus tall R in V5 or V6, or combined amplitude 35 mm or more.",
+    "Echo severity: wall thickness 12–13 mm mild, 14–15 mm moderate, above 15 mm severe.",
+    "LV mass index thresholds: men above 115 g/m², women above 95 g/m².",
+    "Look for aortic stenosis, mitral regurgitation, hypertension and chronic anaemia as causes.",
+    "BNP or NT-proBNP raised supports heart failure but is not specific for LVH."
+   ],
+   "t": [
+    {
+     "a": "ECG",
+     "b": "Answers: is there electrical evidence of LVH? Deep S in V1 plus tall R in V5 or V6, or sum 35 mm or more, suggests LVH; may show strain or atrial fibrillation."
+    },
+    {
+     "a": "Transthoracic echocardiogram",
+     "b": "Answers: is LV mass increased and what is the cause? LV mass index above 115 g/m² in men or 95 g/m² in women confirms LVH; measures wall thickness, valve function and ejection fraction."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Answers: is the heart enlarged or is there pulmonary congestion? Shows cardiomegaly, prominent left atrial or ventricular silhouette, and upper lobe vessel redistribution or pulmonary oedema."
+    },
+    {
+     "a": "Blood tests",
+     "b": "Answers: what caused the hypertrophy and is there organ damage? Urea and electrolytes, glucose, lipid profile and haemoglobin identify hypertension, diabetes, kidney disease or anaemia; BNP supports heart failure."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "LVH is thickened left ventricular muscle, most often from long-standing high blood pressure. It must be separated from other causes of thickened heart muscle or ECG voltage changes.",
+   "b": [
+    "Hypertension: commonest cause; ECG voltage criteria plus strain pattern.",
+    "Aortic stenosis: pressure overload; harsh ejection systolic murmur at right upper sternal border radiating to carotids.",
+    "Hypertrophic cardiomyopathy: genetic asymmetric septal thickening; dynamic outflow murmur, family history.",
+    "Athlete's heart: physiological adaptation; voltage criteria without strain, normal diastolic function.",
+    "Aortic regurgitation: volume overload; early diastolic murmur at left lower sternal border.",
+    "Amyloid or infiltrative disease: low ECG voltage despite thick walls on imaging."
    ],
    "t": [
     {
      "a": "Echocardiography",
-     "b": "Measures wall thickness and mass; a value above normal indicates LVH and helps stage severity."
+     "b": "Confirms wall thickness and mass; distinguishes concentric from asymmetric hypertrophy."
     },
     {
-     "a": "ECG (Sokolow-Lyon, Cornell voltage)",
-     "b": "Detects voltage criteria for LVH; positive findings support but are less sensitive than imaging."
-    },
-    {
-     "a": "Cardiac MRI",
-     "b": "Gold standard for mass measurement; used when echo is inconclusive or for precise staging."
+     "a": "ECG",
+     "b": "Sokolow-Lyon or Cornell criteria support LVH; strain pattern suggests pressure overload."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "LVH is staged by wall thickness and mass, correlating with risk of complications.",
+   "p": "LVH severity is graded by left ventricular wall thickness on echocardiography or cardiac MRI. Greater thickness implies higher risk of heart failure, arrhythmia and death.",
    "b": [
-    "Stage I: mild (wall thickness 12–13 mm)",
-    "Stage II: moderate (14–15 mm)",
-    "Stage III: severe (>15 mm)"
+    "Mild: wall thickness 12 to 13 mm.",
+    "Moderate: wall thickness 14 to 15 mm.",
+    "Severe: wall thickness greater than 15 mm.",
+    "Presence of strain pattern or diastolic dysfunction raises prognostic stage.",
+    "Regression with treatment lowers cardiovascular risk."
    ],
    "t": [
     {
      "a": "Wall thickness measurement",
-     "b": "Determines stage; higher thickness predicts arrhythmia risk."
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "The most common drivers are chronic pressure overload from hypertension and aortic stenosis, followed by volume overload from valvular regurgitation.",
-   "b": [
-    "Hypertension (primary or secondary)",
-    "Aortic stenosis",
-    "Mitral regurgitation",
-    "Chronic anemia"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure",
-     "b": "Elevated systolic pressure indicates pressure overload; treat to reduce LVH."
+     "b": "12 to 13 mm mild, 14 to 15 mm moderate, greater than 15 mm severe."
     },
     {
-     "a": "Echocardiography valve assessment",
-     "b": "Identifies valvular lesions causing volume or pressure overload."
+     "a": "Indexed LV mass",
+     "b": "Greater than 115 g/m2 men or 95 g/m2 women confirms LVH."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or present with exertional dyspnea, chest pain, palpitations, or syncope.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause, usually hypertension, and assess for heart failure or ischaemia. Regression of hypertrophy reduces long-term cardiovascular events.",
    "b": [
-    "Exertional dyspnea",
-    "Chest pain (angina)",
-    "Palpitations or arrhythmias",
-    "Syncope"
+    "Measure blood pressure in both arms and confirm target-organ damage with ECG, echo and urine albumin.",
+    "Start lifestyle measures: salt reduction, weight control, regular exercise and alcohol restriction.",
+    "Use antihypertensive therapy to lower blood pressure to guideline target; ACE inhibitors or ARBs are preferred when tolerated.",
+    "Add calcium channel blocker or thiazide-like diuretic if blood pressure remains above target.",
+    "Refer for valve intervention in severe aortic stenosis or significant mitral regurgitation with symptoms or dysfunction.",
+    "Arrange annual clinical review, repeat echocardiography and ambulatory or home blood pressure monitoring."
    ],
    "t": [
     {
-     "a": "Holter monitor",
-     "b": "Detects arrhythmias; presence of atrial fibrillation or ventricular ectopy suggests advanced LVH."
-    }
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm LVH, assess cause, and evaluate complications.",
-   "t": [
+     "a": "ACE inhibitor or ARB",
+     "b": "Promotes regression of LVH; monitor renal function and potassium."
+    },
     {
      "a": "Echocardiography",
-     "b": "Measures wall thickness, mass, and valve function; identifies cause and severity."
+     "b": "Repeated to track wall thickness, mass and diastolic function."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antihypertensive drugs reduce pressure overload and encourage regression of left ventricular hypertrophy. Choice depends on comorbidities, tolerance and local availability.",
+   "b": [
+    "ACE inhibitor: blocks angiotensin-converting enzyme, reducing angiotensin II and aldosterone; absorbed orally, metabolised mainly in liver, renally eliminated; cough, angioedema, hyperkalaemia, acute kidney injury; contraindicated in pregnancy and bilateral renal artery stenosis; increases potassium with potassium-sparing diuretics or supplements; monitor blood pressure, creati"
+   ],
+   "t": [
+    {
+     "a": "ARB",
+     "b": "Blocks angiotensin II type 1 receptor; similar benefits with less cough; avoid in pregnancy; monitor renal function and potassium."
     },
+    {
+     "a": "Calcium channel blocker",
+     "b": "Blocks L-type calcium channels in vascular smooth muscle; causes peripheral oedema, flushing, headache; avoid in severe heart failure with reduced ejection fraction; monitor blood pressure and ankle oedema."
+    },
+    {
+     "a": "Thiazide-like diuretic",
+     "b": "Inhibits sodium chloride reabsorption in distal tubule; causes hypokalaemia, hyperglycaemia, hyperuricaemia; caution with gout; monitor electrolytes and blood pressure."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Left ventricular hypertrophy means the left ventricle wall thickens because the heart works against long-term pressure or volume overload. It can progress to heart failure, dangerous heart rhythms, angina and sudden death.",
+   "b": [
+    "Heart failure: stiff ventricle fills poorly, causing breathlessness, leg swelling and fatigue.",
+    "Arrhythmia: scarred thick muscle can trigger atrial fibrillation or ventricular tachycardia.",
+    "Angina: thick muscle needs more oxygen but coronary supply may not keep up.",
+    "Sudden cardiac death: risk rises with severe hypertrophy and abnormal blood pressure response.",
+    "Red flag: new chest pain, fainting, severe breathlessness or palpitations needs urgent review."
+   ],
+   "t": [
     {
      "a": "ECG",
-     "b": "Shows voltage criteria and arrhythmia patterns; helps rule out other causes."
+     "b": "Deep S in V1 or tall R in V5 with left axis deviation suggests LVH; confirm with echo."
     },
     {
-     "a": "BNP/NT-proBNP",
-     "b": "Elevated levels indicate myocardial strain and risk of heart failure."
-    },
-    {
-     "a": "Chest X-ray",
-     "b": "May show cardiomegaly and pulmonary congestion."
-    },
-    {
-     "a": "Laboratory panel (renal function, electrolytes, hemoglobin)",
-     "b": "Assesses comorbidities that can worsen LVH or mask symptoms."
+     "a": "Echocardiography",
+     "b": "Wall thickness over 15 mm or LV mass above sex-specific cut-off confirms LVH."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "LVH can lead to heart failure, arrhythmias, sudden cardiac death, and ischemia.",
+   "h": "Special groups",
+   "p": "LVH itself is not inherited, but causes such as hypertension and aortic valve disease may need tailored care in pregnancy, childhood, older age, kidney disease, liver disease and HIV.",
    "b": [
-    "Heart failure",
-    "Atrial fibrillation",
-    "Ventricular arrhythmias",
-    "Sudden cardiac death"
-   ],
-   "t": [
-    {
-     "a": "Echocardiography diastolic function",
-     "b": "Reduced relaxation predicts heart failure risk."
-    },
-    {
-     "a": "Holter monitor",
-     "b": "Detects ventricular ectopy; frequent ectopy raises sudden death risk."
-    }
+    "Pregnancy: increased blood volume can unmask hypertension-related LVH; monitor blood pressure and symptoms.",
+    "Breastfeeding: most antihypertensives are compatible; check individual drug safety before prescribing.",
+    "Newborns and children: look for congenital aortic valve disease or coarctation as a cause of LVH.",
+    "Older people: isolated systolic hypertension commonly causes LVH; assess frailty and postural drops.",
+    "Kidney disease: fluid overload and hypertension worsen LVH; track creatinine and electrolytes.",
+    "Liver disease: low albumin and fluid retention can mimic heart failure; assess volume status carefully.",
+    "HIV: antiretroviral-related hypertension and cardiomyopathy may contribute; review medications."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat underlying cause, control blood pressure, and use drugs that reduce afterload and improve diastolic function.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Controlling blood pressure and treating valve disease can prevent or reverse LVH. Regular follow-up tracks progression to heart failure or arrhythmia.",
    "b": [
-    "Lifestyle: salt restriction, weight control, exercise"
-   ],
-   "t": [
-    {
-     "a": "ACE inhibitor/ARB",
-     "b": "Reduces afterload, slows LVH regression, and improves survival."
-    },
-    {
-     "a": "Beta‑blocker",
-     "b": "Controls heart rate, reduces myocardial oxygen demand, and prevents arrhythmias."
-    },
-    {
-     "a": "Diuretic",
-     "b": "Relieves congestion in heart failure; avoid if renal function is poor."
-    },
-    {
-     "a": "Statin",
-     "b": "Used if dyslipidemia present; reduces atherosclerotic risk."
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of blood pressure, ECG, and echocardiography is essential to track regression and detect complications.",
-   "b": [
-    "Annual BP check",
-    "Annual ECG",
-    "Every 2–3 years echo or MRI"
-   ],
-   "t": [
-    {
-     "a": "BP control",
-     "b": "Maintaining target BP slows LVH progression."
-    },
-    {
-     "a": "ECG monitoring",
-     "b": "Detects new arrhythmias early."
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "LVH can be mistaken for left ventricular dilation or hypertrophic cardiomyopathy.",
-   "b": [
-    "Left ventricular dilation (volume overload)",
-    "Hypertrophic cardiomyopathy (myocardial hypertrophy with obstruction)"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "ECG voltage criteria may be normal in obese patients or high in athletes; imaging is needed for confirmation.",
-   "b": [
-    "Athlete’s heart can mimic LVH on ECG",
-    "Obesity can mask ECG voltage"
+    "Primary prevention: treat hypertension, reduce salt, maintain healthy weight and exercise regularly.",
+    "Secondary prevention: echo surveillance in hypertension, aortic stenosis or mitral regurgitation to detect LVH early.",
+    "Tertiary prevention: heart failure therapy, rhythm control and blood pressure optimisation to prevent complications.",
+    "Vaccination: influenza and pneumococcal vaccines reduce infection-triggered heart failure decompensation.",
+    "Screening: blood pressure checks at every clinic visit; ECG or echo for persistent hypertension or murmur.",
+    "Public health: salt reduction, tobacco control and accessible primary care lower population LVH burden.",
+    "Prognosis: worse with severe hypertrophy, uncontrolled blood pressure, heart failure or malignant arrhythmias."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden chest pain or shortness of breath",
-  "Unexplained syncope",
-  "New or worsening palpitations",
-  "Rapidly worsening dyspnea"
+  "chest pain lasting more than a few minutes",
+  "severe shortness of breath at rest",
+  "fainting or near fainting",
+  "palpitations with dizziness",
+  "coughing up pink frothy sputum",
+  "sudden weakness or numbness on one side",
+  "new confusion or difficulty speaking"
  ],
  "faq": [
   {
-   "q": "Can LVH be reversed?",
-   "a": "Yes, with treatment of the underlying cause and blood pressure control, LV mass can regress."
+   "q": "What is left ventricular hypertrophy?",
+   "a": "Thickening of the left ventricular wall caused by long-term pressure or volume overload, which makes the ventricle stiffer and more likely to fail or develop rhythm problems."
   },
   {
-   "q": "Is LVH always symptomatic?",
-   "a": "Many patients are asymptomatic; symptoms appear when complications develop."
+   "q": "What is the most common cause?",
+   "a": "Long-standing high blood pressure, either primary or secondary."
   },
   {
-   "q": "What is the most common cause of LVH?",
-   "a": "Hypertension is the leading cause worldwide."
+   "q": "How is it diagnosed?",
+   "a": "Echocardiography or cardiac MRI showing increased left ventricular mass, with ECG clues such as deep S waves in V1 and left axis deviation."
   }
  ],
  "exam": [
-  "Explain how chronic hypertension leads to LVH and its clinical consequences.",
-  "Describe the diagnostic criteria for LVH on ECG and echocardiography.",
-  "Outline the first‑line pharmacologic treatment for LVH secondary to hypertension and justify its use."
+  "What does left ventricular hypertrophy mean — thickening of the left ventricular wall from chronic pressure or volume overload, leading to reduced compliance and risk of arrhythmia and heart failure",
+  "What echocardiographic mass cut-offs define LVH — more than 115 grams per square metre in men and more than 95 grams per square metre in women",
+  "How is severity staged by wall thickness — mild 12 to 13 millimetres, moderate 14 to 15 millimetres, severe more than 15 millimetres",
+  "Which ECG finding supports LVH — deep S waves in V1, often with left axis deviation",
+  "What are the three most common causes — hypertension, aortic stenosis, and mitral regurgitation",
+  "Why does hypertension cause LVH — chronic pressure overload makes the left ventricle thicken to eject against higher resistance",
+  "Why is LVH clinically important — it reduces filling, causes angina from supply-demand mismatch, and predisposes to atrial fibrillation and heart failure",
+  "What happens in acute severe aortic regurgitation — there is no time for compensatory hypertrophy and dilatation, so heart failure features dominate",
+  "Which congenital condition classically shows cyanosis with left axis deviation and LVH — tricuspid atresia",
+  "When should a patient with LVH seek urgent care — chest pain, severe breathlessness, fainting, or signs of stroke"
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old male with long-standing hypertension presents with dyspnoea. Echocardiography shows LV wall thickness of 16mm. According to current guidelines, which stage of LVH does this represent?",
+   "o": [
+    "Stage I mild",
+    "Stage II moderate",
+    "Stage III severe",
+    "Physiological adaptation",
+    "Inadequate data"
+   ],
+   "a": 2,
+   "e": "Stage III is defined as LV wall thickness >15 mm. Stage I is 12-13 mm and Stage II is 14-15 mm. The finding of 16 mm exceeds all pathological stages."
+  },
+  {
+   "q": "Which ECG finding is most characteristic of left ventricular hypertrophy in a patient with systemic hypertension?",
+   "o": [
+    "Deep S waves in V1",
+    "Tall R waves in V5-V6",
+    "ST-segment elevation in II, III, aVF",
+    "Pathological Q waves in V1-V2",
+    "Left bundle branch block pattern"
+   ],
+   "a": 0,
+   "e": "Deep S waves in V1 (S-wave depth ≥10mm) are a major ECG criterion for LVH. Tall R waves in lateral leads are secondary. ST elevation and Q waves suggest ischaemia, not pure LVH."
+  },
+  {
+   "q": "A 45-year-old female with severe aortic stenosis found on auscultation presents for evaluation. Which investigation is the gold standard for confirming the diagnosis of left ventricular hypertrophy?",
+   "o": [
+    "Chest X-ray",
+    "12-lead ECG",
+    "Transthoracic echocardiography",
+    "Cardiac MRI",
+    "Cardiac catheterisation"
+   ],
+   "a": 2,
+   "e": "TTE is the gold standard for diagnosing LVH, allowing direct measurement of LV wall mass and thickness. ECG has high sensitivity but low specificity. Cardiac MRI is reference standard but not first-line."
+  },
+  {
+   "q": "In a patient with mitral regurgitation, which ECG finding would most strongly suggest the presence of significant left ventricular hypertrophy?",
+   "o": [
+    "Right axis deviation",
+    "Sinus bradycardia",
+    "Left axis deviation with deep S1",
+    "Atrial fibrillation with rapid ventricular response",
+    "Peaked T waves in III and aVF"
+   ],
+   "a": 2,
+   "e": "Left axis deviation with deep S1 (V1) suggests LVH. Right axis deviation suggests RVH or pulmonary disease. Peaked T waves suggest hyperkalaemia or acute ischaemia."
+  },
+  {
+   "q": "Which of the following statements regarding the diagnosis of left ventricular hypertrophy is correct according to current guidelines?",
+   "o": [
+    "LVH is diagnosed when ECG voltage exceeds 30 mm in any limb lead",
+    "LV mass index >115 g/m² in men confirms the diagnosis",
+    "Chest X-ray showing cardiomegaly is sufficient for diagnosis",
+    "ECG voltage criteria alone are diagnostic of LVH",
+    "MRI is required for all patients with suspected LVH"
+   ],
+   "a": 1,
+   "e": "LV mass index >115 g/m² (men) or >95 g/m² (women) by echocardiography or MRI is the diagnostic threshold. ECG voltage criteria have high sensitivity but low specificity and cannot alone confirm the diagnosis."
+  },
+  {
+   "q": "A 58-year-old man with longstanding hypertension has ECG deep S waves in V1 and left axis deviation. What is the most likely finding?",
+   "o": [
+    "Left ventricular hypertrophy",
+    "Right ventricular hypertrophy",
+    "Left bundle branch block",
+    "Right bundle branch block",
+    "Atrial fibrillation"
+   ],
+   "a": 0,
+   "e": "Deep S waves in V1 with left axis deviation indicate left ventricular hypertrophy. Right ventricular hypertrophy causes right axis deviation. Bundle branch blocks produce characteristic QRS widening patterns. Atrial fibrillation shows absent P waves with irregularly irregular rhythm."
+  },
+  {
+   "q": "A patient with severe aortic stenosis develops exertional syncope. Which complication of left ventricular hypertrophy best explains this?",
+   "o": [
+    "Reduced coronary perfusion during exertion",
+    "Pulmonary embolism",
+    "Aortic dissection",
+    "Atrial flutter",
+    "Ventricular septal defect"
+   ],
+   "a": 0,
+   "e": "LVH increases myocardial oxygen demand while reducing subendocardial perfusion, causing exertional syncope. Pulmonary embolism and aortic dissection are not direct complications. Atrial flutter and VSD are not typical consequences of LVH in aortic stenosis."
+  },
+  {
+   "q": "A pregnant woman with chronic hypertension and echocardiographic LVH needs antihypertensive therapy. Which drug class should be avoided?",
+   "o": [
+    "ACE inhibitors",
+    "Labetalol",
+    "Nifedipine",
+    "Methyldopa",
+    "Hydralazine"
+   ],
+   "a": 0,
+   "e": "ACE inhibitors are teratogenic and must be avoided in pregnancy. Labetalol, nifedipine, methyldopa and hydralazine are accepted options for hypertension in pregnancy."
+  },
+  {
+   "q": "A patient with LVH from longstanding hypertension presents with palpitations and an irregularly irregular pulse. What is the most likely arrhythmia?",
+   "o": [
+    "Atrial fibrillation",
+    "Ventricular tachycardia",
+    "Supraventricular tachycardia",
+    "Complete heart block",
+    "Sinus bradycardia"
+   ],
+   "a": 0,
+   "e": "LVH causes atrial stretch and predisposes to atrial fibrillation, which produces an irregularly irregular pulse. Ventricular tachycardia is usually regular. SVT is typically regular with sudden onset. Complete heart block causes bradycardia. Sinus bradycardia is a slow regular rhythm."
+  },
+  {
+   "q": "A 65-year-old with hypertension and LVH has angina despite normal coronary arteries. What mechanism explains the angina?",
+   "o": [
+    "Inadequate coronary blood flow relative to hypertrophied myocardium",
+    "Coronary artery spasm",
+    "Pulmonary embolism",
+    "Aortic dissection",
+    "Pericarditis"
+   ],
+   "a": 0,
+   "e": "LVH increases myocardial mass and oxygen demand while capillary density does not increase proportionately, causing supply-demand mismatch and angina. Spasm, embolism, dissection and pericarditis are not the typical mechanism in LVH with normal coronaries."
+  },
+  {
+   "q": "Which finding on echocardiography defines left ventricular hypertrophy?",
+   "o": [
+    "Increased left ventricular mass index",
+    "Dilated left atrium",
+    "Reduced ejection fraction",
+    "Vegetation on aortic valve",
+    "Pericardial effusion"
+   ],
+   "a": 0,
+   "e": "LVH is defined by increased left ventricular mass index above sex-specific thresholds. Left atrial dilation, reduced ejection fraction, vegetations and pericardial effusion are separate findings and do not define LVH."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define left ventricular hypertrophy and state the echocardiographic diagnostic thresholds for men and women.",
+   "marks": 5,
+   "answer": "Left ventricular hypertrophy is chronic thickening of the left ventricular wall from pressure or volume overload. Diagnosis requires increased left ventricular mass greater than 115 grams per square metre in men or greater than 95 grams per square metre in women on echocardiography or cardiac MRI."
+  },
+  {
+   "q": "List four common causes of left ventricular hypertrophy.",
+   "marks": 5,
+   "answer": "Hypertension, aortic stenosis, mitral regurgitation, chronic severe anaemia, hypertrophic cardiomyopathy, and athletic training."
+  },
+  {
+   "q": "Describe three clinical features of left ventricular hypertrophy.",
+   "marks": 5,
+   "answer": "Exertional dyspnoea, angina from inadequate coronary perfusion relative to muscle mass, palpitations from arrhythmia, and a sustained apex beat with a fourth heart sound."
+  },
+  {
+   "q": "Name two complications of untreated left ventricular hypertrophy.",
+   "marks": 5,
+   "answer": "Heart failure with preserved ejection fraction and atrial fibrillation; also sudden cardiac death and ischaemic heart disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss left ventricular hypertrophy under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** The commonest cause is systemic hypertension. Other causes include aortic stenosis, chronic mitral regurgitation, hypertrophic cardiomyopathy, chronic severe anaemia and physiological athletic adaptation. In low-resource settings, uncontrolled hypertension and valvular disease after rheumatic fever are frequent. **Mechanism (4 marks)** Chronic pressure or volume overload makes cardiomyocytes hypertrophy to maintain wall stress. The ventricle thickens, chamber compliance falls, diastolic filling worsens, subendocardial ischaemia develops, and fibrosis and arrhythmia risk increase. **Clinical features (4 marks)** Patients may be asymptomatic early. Later there is exertional dyspnoea, angina, palpitations and reduced exercise tolerance. Examination shows a sustained apex beat, a fourth heart sound, and sometimes an aortic ejection murmur if stenosis is present. **Investigations (4 marks)** Electrocardiography shows deep S waves in V1, tall R waves in V5 or V6, left axis deviation and strain. Echocardiography measures wall thickness and mass; diagnosis is mass greater than 115 grams per square metre in men or greater than 95 grams per square metre in women. Chest X-ray may show cardiomegaly. **Management (4 marks)** Treat the underlying cause: control blood pressure, replace or repair a stenotic or regurgitant valve, treat anaemia, and advise appropriate exercise. Avoid excessive isometric strain in severe symptomatic disease. Follow-up echocardiography monitors progression. **Complications (4 marks)** Complications include heart failure with preserved ejection fraction, atrial fibrillation, angina, ventricular arrhythmias, sudden cardiac death and increased cardiovascular mortality."
+  }
  ],
  "related": [
   "Hypertension",
   "Aortic stenosis",
-  "Heart failure",
-  "Hypertrophic cardiomyopathy",
-  "Rheumatic heart disease"
+  "Mitral regurgitation",
+  "Heart failure with preserved ejection fraction",
+  "Atrial fibrillation",
+  "Tricuspid atresia",
+  "Chronic anaemia",
+  "Aortic regurgitation"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

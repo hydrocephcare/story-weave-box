@@ -1,182 +1,500 @@
 {
  "medical": true,
- "title": "Osteomalacia: Causes, Presentation, and Management",
+ "clinicalScope": "Osteomalacia in adults in East African and other low-resource hospitals",
+ "title": "Osteomalacia",
  "subject": "Medicine",
- "summary": "Osteomalacia is a metabolic bone disease characterized by inadequate mineralization of mature bone, leading to soft bones. It is distinct from osteoporosis, where bones are porous and brittle. Common causes include vitamin D deficiency and aluminum accumulation, particularly relevant in low-resource settings.",
- "aka": [],
+ "summary": "Osteomalacia means bones become soft because mature bone is not properly mineralised. It happens when calcium and phosphate cannot be laid down into bone matrix, usually from vitamin D deficiency or poor absorption. It causes bone pain, tenderness and fractures, and is different from osteoporosis, where bone is porous and brittle.",
+ "aka": [
+  "Adult rickets",
+  "Osteopenia due to defective mineralisation"
+ ],
+ "glance": [
+  {
+   "a": "Core defect",
+   "b": "Inadequate mineralisation of mature bone matrix"
+  },
+  {
+   "a": "Main cause",
+   "b": "Vitamin D deficiency with poor calcium and phosphate absorption"
+  },
+  {
+   "a": "Key test",
+   "b": "Low 25-hydroxyvitamin D with raised alkaline phosphatase"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Vitamin D replacement plus calcium if intake is low"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Osteomalacia is a disorder of bone metabolism resulting from defective mineralization of the bone matrix. Unlike osteoporosis, where bone mass is reduced but mineralization is normal, osteomalacia involves the failure of new bone to mineralize properly, leading to soft, weakened bones that are prone to bowing and fracture. Diagnosis is primarily clinical and biochemical, supported by imaging.",
+   "h": "Definition and classification",
+   "p": "Osteomalacia is inadequate mineralisation of mature bone, producing soft bones. It is a metabolic bone disease distinct from osteoporosis.",
    "b": [
-    "Inadequate mineralization of mature bone.",
-    "Characterized by soft bones, in contrast to the porous and brittle bones of osteoporosis.",
-    "Often presents with bone pain, muscle weakness, and pathological fractures."
+    "Mineralisation is the deposition of calcium phosphate crystals into osteoid bone matrix.",
+    "In osteomalacia, osteoid is produced but not mineralised, so bone remains soft.",
+    "It affects the adult skeleton after growth plates have closed.",
+    "In children the same defect before plate closure is called rickets.",
+    "It may be classified by cause: nutritional, malabsorption, renal, drug-related or inherited.",
+    "Osteoporosis differs because bone quantity is low but mineralisation is normal."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The severity of osteomalacia is typically assessed by the degree of bone pain, muscle weakness, and the presence and extent of skeletal deformities or fractures. There isn't a universally accepted formal staging system, but severity correlates with the duration and magnitude of the underlying mineral deficiency.",
+   "h": "Epidemiology",
+   "p": "It occurs where vitamin D intake or sunlight exposure is insufficient, especially with low dietary calcium. It is common in East African low-resource settings.",
    "b": [
-    "Mild: Asymptomatic or mild bone pain, normal gait.",
-    "Moderate: Significant bone pain, muscle weakness (e.g., waddling gait), early skeletal deformities.",
-    "Severe: Debilitating pain, profound muscle weakness, multiple pathological fractures, severe skeletal deformities (e.g., bowing of long bones, kyphosis)."
+    "Adults with poor dietary calcium and limited vitamin D are most at risk.",
+    "People with dark skin need more sunlight to make vitamin D in the skin.",
+    "It occurs in Kenya and East Africa where maize-based diets are low in calcium and vitamin D.",
+    "Pregnant and breastfeeding women are at higher risk because of fetal calcium demand.",
+    "Older adults and housebound patients have reduced skin vitamin D production.",
+    "No exact East African prevalence figure is given in standard sources."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The most common cause of osteomalacia globally, especially in low-resource settings, is severe vitamin D deficiency. Other causes include disorders of phosphate metabolism and, less commonly, aluminum accumulation.",
+   "h": "Normal hormone and metabolic control",
+   "p": "Vitamin D, parathyroid hormone and calcium keep bone mineralisation and blood calcium stable. Negative feedback prevents high calcium.",
    "b": [
-    "Vitamin D deficiency: Inadequate sunlight exposure, dietary deficiency, malabsorption (e.g., chronic pancreatitis, celiac disease, short bowel syndrome, bariatric surgery), chronic kidney disease, liver disease, certain anticonvulsants.",
-    "Phosphate deficiency: Renal phosphate wasting (e.g., X-linked hypophosphatemia, Fanconi syndrome), chronic antacid use (aluminum-containing).",
-    "Aluminum accumulation: Particularly in patients with chronic kidney disease on dialysis, where aluminum toxicity can directly impair bone mineralization.",
-    "Other rare causes: Tumour-induced osteomalacia (TIO), hypophosphatasia."
+    "Skin makes cholecalciferol from sunlight; liver converts it to 25-hydroxyvitamin D.",
+    "Kidneys convert 25-hydroxyvitamin D to active 1,25-dihydroxyvitamin D using parathyroid hormone.",
+    "Active vitamin D increases intestinal calcium and phosphate absorption.",
+    "Low blood calcium stimulates parathyroid hormone release from the parathyroid glands.",
+    "Parathyroid hormone raises blood calcium by acting on bone, kidney and intestine.",
+    "Rising blood calcium turns off parathyroid hormone secretion by negative feedback."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients with osteomalacia often present with diffuse, aching bone pain, particularly in the hips, pelvis, and lower back. Muscle weakness, especially proximal muscle weakness, can lead to a waddling gait and difficulty rising from a chair. Pathological fractures are common, even with minimal trauma.",
+   "h": "Aetiology and risk factors",
+   "p": "The commonest cause worldwide is vitamin D deficiency, often with low calcium intake. Other causes impair vitamin D activation or mineral supply.",
    "b": [
-    "Bone pain: Diffuse, aching, often worse with weight-bearing, commonly affecting hips, pelvis, spine.",
-    "Muscle weakness: Proximal muscle weakness, leading to a waddling gait, difficulty climbing stairs or rising from a chair.",
-    "Skeletal deformities: Bowing of long bones (especially legs), kyphosis, pelvic deformities (in severe, chronic cases).",
-    "Pathological fractures: Fractures occurring with minimal or no trauma, particularly in ribs, vertebrae, and long bones.",
-    "Looser's zones (pseudofractures): Radiographic findings of unmineralized osteoid seams, often symmetrical."
+    "Vitamin D deficiency from poor diet and little sunlight is the leading cause.",
+    "Fat malabsorption reduces uptake of fat-soluble vitamin D.",
+    "Chronic kidney disease reduces activation of vitamin D to its hormonal form.",
+    "Aluminium accumulation, for example from contaminated phosphate binders, impairs mineralisation.",
+    "Antiepileptic drugs such as phenytoin increase vitamin D breakdown.",
+    "Rare inherited disorders affect vitamin D receptors or phosphate handling."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the diagnosis, assess severity, and identify the underlying cause. In low-resource settings, initial focus is on readily available biochemical tests.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Osteomalacia means adult bone is made but not properly mineralised, so it stays soft. Low calcium or phosphate, often from vitamin D shortage, triggers parathyroid hormone rise and bone resorption.",
+   "b": [
+    "Vitamin D deficiency lowers gut calcium and phosphate absorption, causing hypocalcaemia.",
+    "Low calcium raises parathyroid hormone, which pulls calcium from bone.",
+    "Bone matrix forms but calcium phosphate is not deposited, leaving osteoid seams wide.",
+    "Soft bone bends or fractures, causing bone pain and proximal muscle weakness.",
+    "Chronic kidney disease or phosphate loss can also cause inadequate mineralisation.",
+    "Aluminium accumulation from contaminated dialysis fluid or antacids can block mineralisation."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Bone is the main organ affected; parathyroid glands may enlarge from chronic stimulation. No primary change occurs in muscle, though weakness is common.",
+   "b": [
+    "Gross: bones are soft, may bend, and fracture with minor trauma.",
+    "Microscope: wide unmineralised osteoid seams surround mineralised bone cores.",
+    "Mineralisation front is delayed; bone volume may be normal or increased.",
+    "Parathyroid glands show secondary hyperplasia from long-term stimulation.",
+    "Looser zones are pseudofractures with radiolucent lines through cortical bone.",
+    "No primary inflammation or infection is present in affected bone."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients complain of dull bone pain, often in the back, pelvis and legs, and feel weak getting up from chairs or climbing stairs. Deformity and fractures may develop late.",
+   "b": [
+    "Bone pain is dull, aching and worse at night or with weight bearing.",
+    "Proximal muscle weakness makes rising from a squat difficult.",
+    "Bone tenderness is present over the shins, ribs or spine.",
+    "Kyphosis or scoliosis may develop from vertebral compression.",
+    "Pathological fractures occur with minimal trauma.",
+    "Waddling gait may appear from hip and thigh weakness."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about diet, sunlight exposure, malabsorption, kidney disease, dialysis and aluminium-containing antacids. Examine for bone tenderness, proximal weakness and skeletal deformity.",
+   "b": [
+    "Dietary history: low dairy, fish or fortified foods increases risk.",
+    "Sunlight exposure: limited outdoor time reduces skin vitamin D synthesis.",
+    "Malabsorption: chronic diarrhoea or prior bowel surgery suggests deficiency.",
+    "Renal history: dialysis or chronic kidney disease raises risk.",
+    "Drug history: antacids or phosphate binders may contain aluminium.",
+    "Examination: check for bony tenderness, proximal muscle power, gait and spinal curvature."
+   ],
    "t": [
     {
-     "a": "Serum Calcium",
-     "b": "To assess calcium levels. Often low or low-normal in vitamin D deficiency osteomalacia; may be high in primary hyperparathyroidism (a differential)."
+     "a": "Serum 25-hydroxyvitamin D",
+     "b": "Confirms vitamin D deficiency; low levels support osteomalacia."
     },
     {
-     "a": "Serum Phosphate",
-     "b": "To assess phosphate levels. Often low due to impaired absorption or renal wasting."
+     "a": "Serum calcium, phosphate, alkaline phosphatase",
+     "b": "Low calcium or phosphate with high alkaline phosphatase fits osteomalacia."
     },
     {
-     "a": "Serum Alkaline Phosphatase (ALP)",
-     "b": "To assess bone turnover. Typically elevated due to increased osteoblastic activity attempting to mineralize bone."
+     "a": "Parathyroid hormone",
+     "b": "High PTH indicates secondary hyperparathyroidism from vitamin D deficiency."
     },
     {
-     "a": "Serum 25-hydroxyvitamin D (25(OH)D)",
-     "b": "To assess vitamin D status. Low levels confirm vitamin D deficiency. May not be readily available in all low-resource settings; clinical suspicion and response to empirical treatment may guide management."
-    },
-    {
-     "a": "Serum Parathyroid Hormone (PTH)",
-     "b": "To assess parathyroid gland activity. Often elevated (secondary hyperparathyroidism) in response to low calcium and vitamin D, attempting to normalize calcium levels."
-    },
-    {
-     "a": "Urine Calcium and Phosphate",
-     "b": "To assess renal handling of these minerals. Low urine calcium suggests vitamin D deficiency; high urine phosphate suggests renal phosphate wasting."
-    },
-    {
-     "a": "Plain Radiographs (X-rays)",
-     "b": "To look for characteristic skeletal changes. May show reduced bone density, cortical thinning, bowing deformities, and Looser's zones (pseudofractures) which are pathognomonic."
-    },
-    {
-     "a": "Bone Biopsy (with double tetracycline labeling)",
-     "b": "Gold standard for definitive diagnosis, showing increased unmineralized osteoid seams. Often not available in low-resource settings and reserved for atypical or complex cases."
+     "a": "X-ray pelvis or spine",
+     "b": "Shows Looser zones, osteopenia or fractures; bone density may look normal."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Untreated osteomalacia can lead to significant morbidity and mortality. Clinicians must be vigilant for acute complications such as fractures and severe hypocalcemia.",
+   "h": "Investigations and how to read them",
+   "p": "Osteomalacia means inadequate mineralization of mature bone, causing soft bones. Tests confirm low mineralization and find the cause, such as vitamin D deficiency or aluminum exposure.",
    "b": [
-    "Pathological fractures: Increased risk of fractures from minimal trauma, leading to pain, immobility, and potential for surgical intervention.",
-    "Severe muscle weakness: Can lead to falls, reduced mobility, and increased dependence.",
-    "Hypocalcemic tetany: In severe vitamin D deficiency, acute drops in calcium can cause muscle spasms, paresthesias, and seizures.",
-    "Skeletal deformities: Permanent bowing of long bones, kyphosis, and pelvic deformities can cause chronic pain and functional impairment.",
-    "Respiratory compromise: Severe kyphosis can restrict lung expansion."
+    "Serum calcium: answers whether calcium is low; low or low-normal supports osteomalacia.",
+    "Serum phosphate: answers whether phosphate is low; low phosphate impairs mineralization.",
+    "Alkaline phosphatase: answers whether bone turnover is high; raised enzyme supports osteomalacia.",
+    "25-hydroxyvitamin D: answers vitamin D status; low level confirms deficiency.",
+    "Parathyroid hormone: answers secondary hyperparathyroidism; raised PTH fits vitamin D deficiency.",
+    "Bone biopsy: answers mineralization directly; wide unmineralized osteoid confirms osteomalacia."
+   ],
+   "t": [
+    {
+     "a": "Serum calcium",
+     "b": "Answers if calcium is low; low or low-normal supports osteomalacia."
+    },
+    {
+     "a": "Serum phosphate",
+     "b": "Answers if phosphate is low; low phosphate impairs mineralization."
+    },
+    {
+     "a": "Alkaline phosphatase",
+     "b": "Answers if bone turnover is high; raised enzyme supports osteomalacia."
+    },
+    {
+     "a": "25-hydroxyvitamin D",
+     "b": "Answers vitamin D status; low level confirms deficiency."
+    },
+    {
+     "a": "Parathyroid hormone",
+     "b": "Answers secondary hyperparathyroidism; raised PTH fits vitamin D deficiency."
+    },
+    {
+     "a": "Bone biopsy",
+     "b": "Answers mineralization directly; wide unmineralized osteoid confirms osteomalacia."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause, primarily by repleting deficient minerals, and providing supportive care for symptoms and complications. The approach varies based on the identified etiology.",
+   "h": "Differential diagnosis",
+   "p": "Soft bones and bone pain can also occur in other bone and mineral disorders. Distinguish osteomalacia by its defective mineralization rather than bone loss.",
    "b": [
-    "Vitamin D deficiency: High-dose vitamin D supplementation (e.g., cholecalciferol or ergocalciferol) followed by maintenance doses. Calcium supplementation is often co-administered.",
-    "Phosphate deficiency: Oral phosphate supplementation, often with active vitamin D metabolites (e.g., calcitriol) in renal phosphate wasting.",
-    "Aluminum accumulation: Removal of aluminum source (e.g., stopping aluminum-containing antacids or phosphate binders), chelation therapy (e.g., deferoxamine) in severe cases.",
-    "Pain management: Analgesics as needed for bone pain.",
-    "Physical therapy: To improve muscle strength and mobility, and prevent further deformities.",
-    "Surgical intervention: For severe deformities or non-union fractures."
+    "Osteoporosis: bones are porous and brittle, not soft; mineralization is normal.",
+    "Rickets: defective mineralization at growth plates in children; osteomalacia is in adults.",
+    "Chronic kidney disease: causes renal osteodystrophy with mixed bone disease.",
+    "Primary hyperparathyroidism: high calcium with high PTH, unlike secondary hyperparathyroidism.",
+    "Multiple myeloma: bone pain with lytic lesions and possible anemia or renal failure.",
+    "Osteogenic sarcoma: localized painful mass with aggressive imaging, not diffuse soft bone."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is crucial to monitor treatment response, adjust dosages, and prevent recurrence. Prevention strategies focus on adequate vitamin D intake and sunlight exposure.",
+   "h": "Severity and staging",
+   "p": "No universal staging system exists for osteomalacia. Severity is judged by symptoms, biochemistry, and fracture or deformity burden.",
    "b": [
-    "Monitor symptoms: Assess improvement in bone pain and muscle weakness.",
-    "Monitor biochemical markers: Periodically check serum calcium, phosphate, ALP, 25(OH)D, and PTH to ensure normalization.",
-    "Dietary advice: Encourage foods rich in vitamin D (e.g., fatty fish, fortified foods) and calcium.",
-    "Sunlight exposure: Advise safe, regular sun exposure, especially in regions with high prevalence of vitamin D deficiency.",
-    "Address underlying conditions: Manage malabsorption syndromes, chronic kidney disease, or other predisposing factors.",
-    "Patient education: Emphasize adherence to supplementation and lifestyle modifications."
+    "Mild: biochemical abnormalities with minimal bone pain and no deformity.",
+    "Moderate: persistent bone pain, proximal muscle weakness, and raised alkaline phosphatase.",
+    "Severe: deformities, pseudofractures, or pathologic fractures with marked disability.",
+    "Monitoring: repeat calcium, phosphate, alkaline phosphatase, PTH, and vitamin D after treatment.",
+    "Response: falling alkaline phosphatase and rising phosphate indicate improving mineralization."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Osteomalacia is frequently confused with osteoporosis due to similar presentations of bone pain and fractures. However, their underlying pathologies and radiographic features differ significantly.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause and replace deficient minerals. Avoid aluminum-containing phosphate binders where possible.",
    "b": [
-    "Osteoporosis: Characterized by reduced bone mass and density, but normal mineralization. Bones are brittle and porous. Radiographs show generalized osteopenia without Looser's zones. Biochemical markers are usually normal.",
-    "Fibromyalgia: Presents with widespread musculoskeletal pain, but typically without objective signs of bone disease, muscle weakness, or abnormal biochemical markers.",
-    "Metastatic bone disease: Can cause bone pain and fractures, but usually associated with a primary malignancy and distinct radiographic features (lytic or blastic lesions)."
+    "Vitamin D replacement: correct deficiency with oral vitamin D according to local protocol.",
+    "Calcium supplementation: give if dietary intake or serum calcium is low.",
+    "Treat malabsorption: manage underlying gut disease causing fat-soluble vitamin loss.",
+    "Review medications: stop aluminum-containing phosphate binders in renal patients.",
+    "Treat kidney disease: manage chronic kidney disease and secondary hyperparathyroidism.",
+    "Follow-up: recheck biochemistry and symptoms until mineralization normalizes."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting laboratory and imaging results requires careful consideration, as certain factors can lead to misleading findings or mask the true extent of the disease.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Plain language: vitamin D and calcium help the body harden soft bones. Technical framing: osteomalacia from vitamin D deficiency is treated with cholecalciferol or ergocalciferol plus calcium; active vitamin D analogues are used when renal conversion is impaired.",
    "b": [
-    "Normal calcium and phosphate: Early or mild osteomalacia, or effective compensatory mechanisms (e.g., secondary hyperparathyroidism) can maintain normal serum calcium and phosphate, masking the underlying issue.",
-    "Normal ALP: In some cases of hypophosphatemic osteomalacia, ALP may not be significantly elevated.",
-    "Low 25(OH)D in chronic kidney disease: While low 25(OH)D is common, the primary issue may be impaired activation to 1,25(OH)2D, requiring active vitamin D metabolites for treatment.",
-    "Radiographs: Early osteomalacia may not show obvious changes, and Looser's zones can be subtle or mistaken for stress fractures."
+    "Cholecalciferol: converted in liver to 25-hydroxyvitamin D, then kidney to active 1,25-dihydroxyvitamin D; increases gut calcium and phosphate absorption.",
+    "Ergocalciferol: similar activation pathway; fat-soluble, stored in liver and adipose tissue, eliminated slowly.",
+    "Calcium salts: absorbed in small intestine, vitamin D dependent; excess excreted by kidneys; monitor for hypercalcaemia and kidney stones.",
+    "Calcitriol: active vitamin D hormone; acts directly on gut, bone and kidney; used when renal 1-alpha hydroxylation is impaired.",
+    "Hypercalcaemia, hypercalciuria, kidney stones, nausea and constipation are key adverse effects.",
+    "Contraindicated in hypercalcaemia, severe kidney impairment unless specialist advised, and vitamin D toxicity.",
+    "Thiazides raise calcium; phenytoin, carbamazepine and rifampicin increase vitamin D breakdown; monitor calcium and phosphate during treatment."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Plain language: untreated soft bones can break easily and cause severe bone pain and deformity. Technical framing: chronic osteomalacia leads to fractures, pseudofractures, proximal myopathy and deformity; red flags include new back pain, inability to walk and signs of hypocalcaemia.",
+   "b": [
+    "Looser zones: radiolucent lines at fracture sites, often painful, indicate severe undermineralised bone.",
+    "Pathological fractures of ribs, pelvis and long bones may occur with minimal trauma.",
+    "Proximal muscle weakness causes difficulty rising from chairs or climbing stairs.",
+    "Severe deformity such as kyphosis or bowed legs can develop in long-standing disease.",
+    "Hypocalcaemic tetany: carpopedal spasm, perioral numbness and seizures require urgent calcium correction.",
+    "New severe bone pain, sudden inability to bear weight or neurological symptoms are emergency red flags."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Plain language: pregnancy, childhood and kidney disease change how vitamin D and calcium are handled. Technical framing: fetal skeletal demand rises in pregnancy; children get rickets rather than osteomalacia; kidney disease impairs activation of vitamin D.",
+   "b": [
+    "Pregnancy: increased fetal calcium demand can unmask deficiency; supplementation prevents maternal osteomalacia and congenital rickets.",
+    "Breastfeeding: exclusively breastfed infants with dark skin or low sunlight need vitamin D supplementation.",
+    "Newborns and children: deficiency causes rickets with growth failure, craniotabes and bowing, not adult osteomalacia.",
+    "Older people: reduced skin synthesis, poor intake and falls increase risk; check calcium and phosphate before replacement.",
+    "Kidney disease: impaired 1-alpha hydroxylation causes low active vitamin D; use calcitriol under specialist care.",
+    "Liver disease: reduced 25-hydroxylation lowers 25-hydroxyvitamin D; assess liver function before attributing low levels to diet alone.",
+    "HIV: some antiretrovirals alter vitamin D metabolism and bone mineral density; review medications and monitor bone health."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Plain language: sunlight, diet and treating gut disease prevent soft bones; blood tests show whether treatment is working. Technical framing: primary prevention targets sunlight and nutrition; secondary prevention uses serum 25-hydroxyvitamin D, calcium, phosphate and alkaline phosphatase; tertiary prevention prevents fractures and deformity.",
+   "b": [
+    "Primary prevention: adequate sunlight exposure and dietary vitamin D and calcium where available.",
+    "Secondary prevention: screen high-risk groups such as malabsorption, chronic kidney disease and dark skin with limited sun.",
+    "Tertiary prevention: treat underlying cause, prevent falls and correct deformity to avoid disability.",
+    "Vaccination: no vaccine prevents osteomalacia; immunisation reduces infections that worsen malnutrition.",
+    "Public health: food fortification, antenatal supplementation and safe sunlight advice reduce community burden.",
+    "Follow-up: repeat serum calcium, phosphate, alkaline phosphatase and 25-hydroxyvitamin D until normal, then periodically.",
+    "Prognosis: bone pain and biochemistry improve within weeks to months; skeletal deformity may persist if treatment is delayed."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of severe bone pain or inability to bear weight",
-  "New or worsening muscle weakness, especially if it affects breathing or swallowing",
-  "Signs of hypocalcemic tetany (e.g., muscle cramps, spasms, numbness/tingling around the mouth or in the fingers)",
-  "Any new fracture after minimal trauma"
+  "new bone pain with weakness",
+  "fracture after minor fall",
+  "muscle spasms or tingling",
+  "worsening deformity",
+  "difficulty walking"
  ],
  "faq": [
   {
-   "q": "What is the main difference between osteomalacia and osteoporosis?",
-   "a": "Osteomalacia involves inadequate mineralization of new bone, leading to soft bones, whereas osteoporosis is characterized by reduced bone mass and density, making bones porous and brittle, but with normal mineralization."
+   "q": "What is osteomalacia?",
+   "a": "Inadequate mineralization of mature bone causing soft bones."
   },
   {
-   "q": "Can osteomalacia be cured?",
-   "a": "Yes, osteomalacia is often curable by addressing the underlying cause, most commonly through vitamin D and calcium supplementation for deficiency, or by managing other metabolic disorders."
+   "q": "How does it differ from osteoporosis?",
+   "a": "Osteomalacia bones are soft; osteoporosis bones are porous and brittle."
   },
   {
-   "q": "Why is vitamin D so important for bone health?",
-   "a": "Vitamin D is crucial for the absorption of calcium and phosphate from the gut. Without adequate vitamin D, these minerals cannot be properly absorbed and deposited into the bone matrix, leading to defective mineralization."
+   "q": "What are common causes in low-resource settings?",
+   "a": "Vitamin D deficiency and aluminum accumulation."
   }
  ],
  "exam": [
-  "A 45-year-old woman from a rural village presents with diffuse bone pain, difficulty walking, and a waddling gait. Her initial labs show low serum calcium, low phosphate, and elevated ALP. What is your most likely diagnosis and what further investigation would you prioritize, considering resource limitations? — Most likely osteomalacia due to vitamin D deficiency. Prioritize serum 25-hydroxyvitamin D if available; if not, consider empirical treatment with high-dose vitamin D ",
-  "You suspect osteomalacia in a patient with chronic kidney disease on dialysis. What specific cause of osteomalacia should you consider in this context, and how would your management differ from typical vitamin D deficiency? — Consider aluminum accumulation. Management would involve checking serum aluminum levels, stopping aluminum-containing phosphate binders, and potentially chelation therapy, in addition to active vitamin D metabolites (calcitriol) rather than native vitami",
-  "A patient with known osteomalacia due to malabsorption syndrome is not responding to oral vitamin D supplementation. What could be the reason, and what would be your next step? — The malabsorption itself may be preventing adequate absorption of oral vitamin D. Next step would be to consider parenteral (intramuscular) vitamin D supplementation or higher doses of active vitamin D metabolites.",
-  "Describe the characteristic radiographic findings of osteomalacia and explain why they are important for diagnosis. — Radiographs may show reduced bone density, cortical thinning, bowing deformities, and pathognomonic Looser's zones (pseudofractures). These findings, especially Looser's zones, help differentiate osteomalacia from osteoporosis and other bone disorders.",
-  "A patient with osteomalacia develops acute muscle spasms and paresthesias. What is the immediate concern, and how would you manage it? — The immediate concern is hypocalcemic tetany. Management involves urgent intravenous calcium gluconate administration, followed by addressing the underlying cause of hypocalcemia.",
-  "How would you counsel a patient in a low-resource setting on preventing osteomalacia after successful treatment? — Counsel on adequate sunlight exposure (e.g., 10-15 minutes daily on exposed skin), dietary intake of vitamin D-rich foods (if available, like fatty fish or fortified foods), and consistent adherence to maintenance vitamin D and calcium supplementation, especially if underlying risk factors persist."
+  "What is the definition of osteomalacia? — Inadequate mineralization of mature bone leading to soft bones.",
+  "How does osteomalacia differ from osteoporosis? — Osteomalacia bones are soft; osteoporosis bones are porous and brittle.",
+  "What causes osteomalacia? — Vitamin D deficiency and aluminum accumulation.",
+  "How does vitamin D deficiency lead to osteomalacia? — Reduced calcium-phosphate absorption causes secondary hyperparathyroidism and poor mineralization.",
+  "Which history questions help? — Ask about fractures, bone pain, and kidney stones.",
+  "What examination finding may be present? — Bony tenderness or fractures.",
+  "What metabolic effects of hypercalcaemia are relevant? — Kidney stones and bone demineralisation.",
+  "What metabolic effects of hypocalcaemia are relevant? — Tetany and osteomalacia.",
+  "What is the role of bone in calcium homeostasis? — Bone is a reservoir of calcium regulated by PTH and vitamin D.",
+  "Why is excess PTH harmful? — It causes bone loss.",
+  "What should be checked routinely? — Routine labs with targeted replacement of micronutrient deficiencies."
+ ],
+ "mcqs": [
+  {
+   "q": "A 52-year-old woman in a low-resource hospital has progressive bone pain, proximal muscle weakness and multiple rib fractures. Serum calcium is normal, phosphate is low, alkaline phosphatase is raised and 25-hydroxyvitamin D is low. Which process best explains her bone disease?",
+   "o": [
+    "Increased bone resorption with normal mineralization",
+    "Inadequate mineralization of mature bone",
+    "Excessive parathyroid hormone causing bone porosity",
+    "Aluminum deposition causing marrow fibrosis",
+    "Autoimmune destruction of osteoblasts"
+   ],
+   "a": 1,
+   "e": "Osteomalacia is inadequate mineralization of mature bone, causing soft bones. Osteoporosis causes porous brittle bone without defective mineralization. Aluminum causes adynamic bone disease, not osteomalacia."
+  },
+  {
+   "q": "A patient with chronic fat malabsorption develops bone pain and tenderness. Which deficiency most directly causes osteomalacia in this setting?",
+   "o": [
+    "Vitamin B12",
+    "Vitamin D",
+    "Iron",
+    "Folate",
+    "Vitamin C"
+   ],
+   "a": 1,
+   "e": "Vitamin D deficiency reduces calcium and phosphate absorption, leading to secondary hyperparathyroidism and osteomalacia. B12, iron and folate deficiencies cause anaemia or neuropathy, not defective bone mineralization."
+  },
+  {
+   "q": "Which laboratory pattern is most consistent with vitamin D deficiency osteomalacia?",
+   "o": [
+    "High calcium, high phosphate, low alkaline phosphatase",
+    "Low calcium, low phosphate, raised alkaline phosphatase",
+    "High calcium, low phosphate, normal alkaline phosphatase",
+    "Low calcium, high phosphate, low alkaline phosphatase",
+    "Normal calcium, normal phosphate, normal alkaline phosphatase"
+   ],
+   "a": 1,
+   "e": "Vitamin D deficiency lowers calcium and phosphate absorption and raises alkaline phosphatase from increased bone turnover. High calcium suggests hyperparathyroidism or malignancy; low alkaline phosphatase argues against osteomalacia."
+  },
+  {
+   "q": "A patient with osteomalacia has numbness and tingling around the mouth and carpopedal spasm after blood pressure cuff inflation. Which electrolyte disturbance best explains these features?",
+   "o": [
+    "Hypercalcaemia",
+    "Hypocalcaemia",
+    "Hyperphosphataemia",
+    "Hypomagnesaemia",
+    "Hyperkalaemia"
+   ],
+   "a": 1,
+   "e": "Hypocalcaemia causes perioral paraesthesia and carpopedal spasm, including spasm induced by cuff inflation. Hypercalcaemia causes stones, polyuria and bone demineralisation, not tetany."
+  },
+  {
+   "q": "A child with vitamin D deficiency has bony deformities, while an adult with the same deficiency has bone pain without deformity. Which term describes the adult condition?",
+   "o": [
+    "Osteoporosis",
+    "Osteomalacia",
+    "Rickets",
+    "Osteopetrosis",
+    "Paget disease"
+   ],
+   "a": 1,
+   "e": "Defective mineralization of mature bone in adults is osteomalacia; in children with growing bone it is rickets. Osteoporosis is porous brittle bone, not defective mineralization."
+  },
+  {
+   "q": "Which clinical feature most strongly supports osteomalacia rather than osteoporosis?",
+   "o": [
+    "Vertebral compression fracture after minor trauma",
+    "Generalized bone tenderness with proximal muscle weakness",
+    "Distal radius fracture after a fall",
+    "Height loss with kyphosis",
+    "Hip fracture in an elderly woman"
+   ],
+   "a": 1,
+   "e": "Osteomalacia causes soft bones with bone tenderness and proximal muscle weakness. Osteoporosis causes porous brittle bone and fragility fractures such as vertebral, wrist or hip fractures."
+  },
+  {
+   "q": "A 52-year-old woman with chronic kidney disease on long-term aluminium-containing phosphate binders presents with progressive bone pain and proximal muscle weakness. Biochemistry shows hypocalcaemia, raised phosphate, raised alkaline phosphatase and low 25-hydroxyvitamin D. Which management step is most important?",
+   "o": [
+    "Start high-dose oral calcium supplements",
+    "Stop aluminium-containing phosphate binders",
+    "Begin intravenous bisphosphonate therapy",
+    "Start calcitriol alone",
+    "Advise bed rest and avoid weight-bearing"
+   ],
+   "a": 1,
+   "e": "Aluminium accumulation impairs bone mineralisation and is a key cause in renal failure; removing the aluminium source is central. Calcium alone does not correct aluminium toxicity, bisphosphonates are not first-line, calcitriol alone does not remove aluminium, and immobility worsens bone loss."
+  },
+  {
+   "q": "A 28-year-old pregnant woman in a low-resource setting has dietary calcium deficiency, bone pain and biochemical osteomalacia. Which special-group consideration guides management?",
+   "o": [
+    "Avoid all vitamin D because it harms the fetus",
+    "Treat maternal deficiency to protect fetal bone development",
+    "Use aluminium hydroxide as phosphate binder",
+    "Restrict sunlight exposure completely",
+    "Delay treatment until after delivery"
+   ],
+   "a": 1,
+   "e": "Maternal vitamin D or calcium deficiency can affect fetal skeletal mineralisation, so treatment in pregnancy is important. Avoiding all vitamin D is incorrect, aluminium is not a treatment, complete sunlight restriction worsens deficiency, and delaying treatment risks maternal and fetal bone health."
+  },
+  {
+   "q": "A patient with treated osteomalacia develops confusion, nausea, polyuria and constipation. Which complication is most likely?",
+   "o": [
+    "Hypocalcaemic tetany",
+    "Hypercalcaemia from excessive vitamin D or calcium replacement",
+    "Renal tubular acidosis",
+    "Adynamic bone disease from aluminium",
+    "Vitamin D deficiency progression"
+   ],
+   "a": 1,
+   "e": "Over-replacement with vitamin D or calcium can cause hypercalcaemia, producing confusion, nausea, polyuria and constipation. Hypocalcaemia causes tetany, not these symptoms; renal tubular acidosis and adynamic bone disease do not match this acute picture."
+  },
+  {
+   "q": "A 45-year-old man with osteomalacia from fat malabsorption has persistent bone pain despite standard therapy. Which clinical application is most appropriate next?",
+   "o": [
+    "Increase sun exposure only",
+    "Assess adherence and treat the underlying malabsorption",
+    "Start high-dose corticosteroids",
+    "Switch to bisphosphonates as monotherapy",
+    "Advise complete immobilisation"
+   ],
+   "a": 1,
+   "e": "Persistent disease suggests poor adherence or untreated malabsorption, which limits vitamin D and calcium absorption. Sunlight alone may not suffice, corticosteroids are not treatment, bisphosphonates are not monotherapy, and immobilisation worsens bone health."
+  },
+  {
+   "q": "A 60-year-old woman with osteomalacia has bony tenderness and a recent vertebral fracture. Which examination finding supports osteomalacia rather than simple osteoporosis?",
+   "o": [
+    "Generalised bony tenderness with proximal muscle weakness",
+    "Isolated joint swelling",
+    "Unilateral leg swelling",
+    "Warm erythematous skin over the spine",
+    "Painless deformity only"
+   ],
+   "a": 0,
+   "e": "Osteomalacia commonly causes generalised bone tenderness and proximal muscle weakness due to defective mineralisation. Osteoporosis is often painless until fracture; joint swelling, unilateral leg swelling and warm erythema suggest other pathology."
+  },
+  {
+   "q": "A child with nutritional rickets, the paediatric equivalent of osteomalacia, has delayed walking and wrist widening. Which management principle applies to both conditions?",
+   "o": [
+    "Correct vitamin D and calcium deficiency",
+    "Use aluminium-containing binders",
+    "Prescribe bed rest",
+    "Avoid all dairy products",
+    "Start systemic corticosteroids"
+   ],
+   "a": 0,
+   "e": "Both rickets and osteomalacia result from inadequate mineralisation due to vitamin D or calcium deficiency, so correcting the deficiency is central. Aluminium binders worsen bone disease, bed rest is harmful, dairy restriction reduces calcium, and corticosteroids are not standard treatment."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define osteomalacia and state how it differs from osteoporosis.",
+   "marks": 5,
+   "answer": "Osteomalacia is inadequate mineralization of mature bone, producing soft bones. Osteoporosis is reduced bone mass with porous, brittle bones. Osteomalacia affects mineralization; osteoporosis affects bone quantity."
+  },
+  {
+   "q": "List four causes of osteomalacia relevant to East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "Vitamin D deficiency from poor dietary intake or limited sunlight exposure; fat malabsorption causing vitamin D malabsorption; chronic kidney disease causing mineral imbalance; aluminium accumulation from contaminated phosphate binders or dialysis fluids."
+  },
+  {
+   "q": "Name three clinical features of osteomalacia.",
+   "marks": 5,
+   "answer": "Bone pain; proximal muscle weakness causing difficulty rising from a chair or climbing stairs; bony tenderness; fractures with minimal trauma; skeletal deformity."
+  },
+  {
+   "q": "State three key investigations used to diagnose osteomalacia.",
+   "marks": 5,
+   "answer": "Serum calcium, phosphate and alkaline phosphatase; 25-hydroxyvitamin D level; parathyroid hormone level; bone biopsy showing wide unmineralized osteoid seams if diagnosis is uncertain."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss osteomalacia under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Vitamin D deficiency from poor dietary intake, limited sunlight exposure or fat malabsorption; chronic kidney disease causing disturbed calcium-phosphate metabolism; aluminium accumulation from contaminated phosphate binders or dialysis fluids; rare inherited disorders of vitamin D metabolism. **Mechanism (4 marks)** Vitamin D deficiency reduces intestinal calcium and phosphate absorption. Low serum calcium stimulates parathyroid hormone, increasing bone turnover. New osteoid is laid down but cannot be mineralized because calcium and phosphate are insufficient, producing soft bones with wide unmineralized osteoid seams. **Clinical features (4 marks)** Bone pain, especially in the lower back, pelvis and legs; proximal muscle weakness causing difficulty rising from a chair, climbing stairs or standing from squatting; bony tenderness on palpation; fractures after minor trauma; skeletal deformity such as bowing of the legs; waddling gait. **Investigations (4 marks)** Blood tests show low or low-normal calcium, low phosphate, raised alkaline phosphatase, low 25-hydroxyvitamin D and raised parathyroid hormone. X-rays may show Looser zones, which are narrow radiolucent lines through bone. Bone biopsy demonstrates wide unmineralized osteoid seams and is used when the diagnosis is uncertain. **Management (2 marks)** Treat the underlying cause. Replace vitamin D and calcium according to local guidelines. In fat malabsorption, treat the primary disease. In chronic kidney disease, manage calcium, phosphate and parathyroid hormone. Avoid aluminium-containing phosphate binders. **Complications (2 marks)** Persistent bone pain and disability; pathological fractures; progressive skeletal deformity; secondary hyperparathyroidism; worsening renal osteodystrophy in chronic kidney disease."
+  }
  ],
  "related": [
   "Rickets",
   "Osteoporosis",
-  "Vitamin D Deficiency",
-  "Hypocalcemia",
-  "Secondary Hyperparathyroidism",
-  "Malabsorption Syndromes",
-  "Chronic Kidney Disease",
-  "Bone Fractures"
+  "Vitamin D deficiency",
+  "Secondary hyperparathyroidism",
+  "Chronic kidney disease",
+  "Fat malabsorption",
+  "Aluminum toxicity",
+  "Hypocalcaemia"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-07",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-30",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-30",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

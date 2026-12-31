@@ -1,161 +1,451 @@
 {
  "medical": true,
+ "clinicalScope": "Fibroadenoma, a benign breast tumour occurring mainly in young women.",
+ "title": "Fibroadenoma Pathology",
  "subject": "Pathology",
- "summary": "Fibroadenoma is the most common benign breast tumor, occurring in young women. It is a biphasic lesion of stromal and epithelial proliferation that is hormone‑responsive and usually harmless.",
+ "summary": "A fibroadenoma is a benign breast lump that feels firm, smooth and moves easily under the skin. It is made of breast gland tissue and supporting stroma, often driven by MED12 gene changes, and is common in women in their twenties and thirties.",
  "aka": [
-  "breast mouse",
-  "fibro‑adenoma"
+  "breast mouse"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Intralobular breast stroma and epithelium."
+  },
+  {
+   "a": "Red flag",
+   "b": "Rapid enlargement or a hard fixed mass after age 35."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Core needle biopsy showing biphasic stromal and epithelial proliferation."
+  },
+  {
+   "a": "Treatment",
+   "b": "Observation; excision if large, growing or causing concern."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A fibroadenoma is a well‑circumscribed, mobile breast mass composed of proliferating intralobular stroma and ductal epithelium. Diagnosis relies on clinical exam, imaging, and core needle biopsy when needed.",
+   "h": "Definition, types and tissue of origin",
+   "p": "A fibroadenoma is the most common benign tumour of the female breast. It is a biphasic neoplasm arising from intralobular stroma with associated epithelial proliferation.",
    "b": [
-    "Benign, biphasic tumor",
-    "Most common in women 15‑35 years",
-    "MED12 mutation in ~2/3 of cases"
+    "Most common benign breast tumour, especially in women under 30.",
+    "Arises from intralobular stroma with epithelial and stromal components.",
+    "Two thirds carry MED12 gene mutations.",
+    "Simple fibroadenoma is uniform and does not increase cancer risk.",
+    "Complex fibroadenoma shows sclerosing adenosis, epithelial calcifications or papillary change.",
+    "Juvenile fibroadenoma occurs in adolescents and may grow rapidly."
+   ]
+  },
+  {
+   "h": "Who gets it and why",
+   "p": "Fibroadenomas occur most often in women of reproductive age, particularly in their twenties and thirties. They are hormonally responsive and may enlarge during pregnancy.",
+   "b": [
+    "Most frequent in women aged 20 to 30 years.",
+    "Often multiple and may affect both breasts.",
+    "Oestrogen and progesterone stimulate growth.",
+    "Enlarges during pregnancy and may shrink after menopause.",
+    "Less commonly presents in older women as an imaging finding rather than a lump.",
+    "Rare in children but juvenile forms occur in adolescents."
+   ]
+  },
+  {
+   "h": "How it grows",
+   "p": "The tumour expands slowly as a discrete nodule within breast tissue. It remains well circumscribed and does not invade surrounding structures.",
+   "b": [
+    "Grows as a well-circumscribed, non-invasive mass.",
+    "Stroma and epithelium proliferate together under hormonal influence.",
+    "May increase in size during pregnancy or with oral contraceptive use.",
+    "Often shrinks after menopause as hormone levels fall.",
+    "Remains stable for years in many women.",
+    "Does not metastasise or spread to distant organs."
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Grossly, the lesion is a firm, rubbery, mobile, well-circumscribed breast mass. Microscopically, it shows proliferation of both stromal and epithelial elements within the breast.",
+   "b": [
+    "Gross: well-circumscribed, firm, rubbery, mobile mass often called a breast mouse.",
+    "Cut surface is white, firm and whorled without capsule.",
+    "Microscope: biphasic proliferation of stroma and ductal epithelium.",
+    "Simple type has uniform slit-like spaces and bland cells.",
+    "Complex type may show sclerosing adenosis, calcifications or papillary structures.",
+    "Affected organ is the breast only."
+   ]
+  },
+  {
+   "h": "Clinical features by site",
+   "p": "A fibroadenoma is a benign breast tumour made of glandular and connective tissue. It is most common in women under 30 and often feels like a firm, smooth, mobile lump.",
+   "b": [
+    "Breast: painless, firm, rubbery, well-circumscribed lump that moves freely under the skin, often called a breast mouse.",
+    "Breast: may be single or multiple and bilateral, usually in the upper outer quadrant.",
+    "Breast: may enlarge during pregnancy and shrink after menopause because it is hormonally responsive.",
+    "Older women: may present as a mammographic density or calcification rather than a palpable lump.",
+    "Axilla: fibroadenomas do not arise in the axilla; a lump there suggests another diagnosis."
+   ]
+  },
+  {
+   "h": "Examination of the lump or lesion",
+   "p": "Inspect both breasts with arms at the sides and raised, then palpate systematically with the flat of the fingers. Note size, borders, consistency, mobility, fixation to skin or chest wall, and any skin or nipple changes.",
+   "b": [
+    "Lump is smooth, firm, rubbery and well circumscribed with distinct edges.",
+    "Lump moves freely under the skin and is not fixed to deeper tissues or chest wall.",
+    "Skin over the lump is normal without dimpling, tethering, ulceration or peau d'orange.",
+    "Nipple is not inverted and there is no bloody or spontaneous discharge.",
+    "Regional axillary lymph nodes are not enlarged; no ipsilateral axillary mass."
+   ]
+  },
+  {
+   "h": "Features that suggest malignancy",
+   "p": "Urgent referral is needed when a breast lump shows worrying features because it may be breast carcinoma, including invasive ductal carcinoma.",
+   "b": [
+    "Size: new lump that is growing rapidly or becoming progressively larger.",
+    "Depth: lump fixed to skin, pectoral fascia or chest wall rather than freely mobile.",
+    "Growth: rapid enlargement over weeks to months, especially after menopause.",
+    "Pain: new persistent pain in one breast or localized tenderness around a lump.",
+    "Fixity: skin tethering, nipple retraction, dimpling or ulceration over the lump.",
+    "Imaging signs: irregular spiculated mass, microcalcifications, architectural distortion or axillary lymphadenopathy.",
+    "Malignant tumour it may be mistaken for: invasive ductal carcinoma of the breast."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Triple assessment combines clinical examination, imaging and tissue sampling to confirm a benign diagnosis and exclude cancer.",
+   "b": [
+    "Use triple assessment: examination, imaging and biopsy together before labelling a lump benign.",
+    "Ultrasound is preferred in women under 35 because dense breast tissue limits mammography.",
+    "Core biopsy is preferred over fine needle aspiration when tissue architecture is needed.",
+    "A well-circumscribed oval solid mass on ultrasound supports fibroadenoma.",
+    "Irregular margins, spiculation, microcalcifications or axillary nodes require urgent breast clinic referral.",
+    "Histology showing stromal and epithelial proliferation without atypia confirms fibroadenoma."
    ],
    "t": [
     {
-     "a": "Physical examination",
-     "b": "Is the lump firm, rubbery, mobile, and painless? Confirms typical fibroadenoma feel."
+     "a": "Clinical breast examination",
+     "b": "Answers whether a discrete lump exists and whether it is mobile, fixed or associated with skin or nodal changes."
     },
     {
-     "a": "Ultrasound",
-     "b": "Shows a well‑defined, hypoechoic, homogeneous mass with smooth borders. Helps differentiate from cysts or malignancy."
+     "a": "Ultrasound for women under 35",
+     "b": "Answers whether the lump is solid or cystic; fibroadenoma appears as a well-circumscribed oval solid mass with gentle margins."
     },
     {
-     "a": "Mammography (if >30 y)",
-     "b": "May reveal a dense, well‑circumscribed mass; calcifications are uncommon. Absence of spiculated margins supports benign nature."
+     "a": "Mammography for women over 35 or when ultrasound is unclear",
+     "b": "Answers whether there are suspicious calcifications or architectural distortion; fibroadenoma usually shows a round or oval opacity with smooth borders."
     },
     {
      "a": "Core needle biopsy",
-     "b": "Confirms biphasic histology and excludes phyllodes tumor. If unavailable, refer for excisional biopsy if suspicion persists."
+     "b": "Answers the histology; fibroadenoma shows proliferation of stroma and epithelium without atypia, while phyllodes tumour shows leaf-like architecture."
+    },
+    {
+     "a": "Fine needle aspiration",
+     "b": "Answers cytology when core biopsy is unavailable; benign epithelial and stromal clusters support fibroadenoma but cannot exclude phyllodes tumour reliably."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Benign fibroadenomas are not staged; however, size (>5 cm) and rapid growth raise concern for phyllodes tumor or atypia, prompting more aggressive work‑up.",
+   "h": "Differential diagnosis",
+   "p": "A fibroadenoma is a benign breast tumour made of stroma and epithelium. It feels firm, rubbery, smooth and mobile, often called a breast mouse.",
    "b": [
-    "Small (<2 cm) – routine follow‑up",
-    "Large (>5 cm) or rapid growth – consider excision"
+    "Breast cyst: smooth, round, fluid-filled lump that may change size with the menstrual cycle and feel softer than fibroadenoma.",
+    "Fibrocystic changes: multiple tender nodular areas, often bilateral and worse before periods, without a single discrete mass.",
+    "Phyllodes tumour: fibroepithelial tumour that grows faster and becomes much larger than a fibroadenoma, rare but important to exclude.",
+    "Breast cancer: hard, irregular, fixed mass, sometimes with skin dimpling, nipple retraction or bloody discharge; more likely over age 35.",
+    "Breast abscess: painful, red, warm, fluctuant lump, often during lactation, unlike the painless rubbery fibroadenoma.",
+    "Fat necrosis: firm lump after breast trauma or surgery, may be tender and sometimes attached to skin or deeper tissue."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Fibroadenoma arises from hormonal stimulation of intralobular stroma, with genetic contribution from MED12 mutations. No infectious cause, but endocrine disorders can influence growth.",
+   "h": "When to leave it and when to treat it",
+   "p": "Small, typical fibroadenomas in young women can be observed without surgery. Treatment is chosen when the diagnosis is uncertain, the lump grows, or it causes symptoms.",
    "b": [
-    "Estrogen excess (puberty, pregnancy)",
-    "MED12 somatic mutation",
-    "Family history of benign breast disease"
+    "Reassure and observe if under 30, painless, mobile, well circumscribed, stable on ultrasound and biopsy or cytology is benign.",
+    "Watch with clinical examination and ultrasound every six to twelve months if the lump is small and the patient accepts observation.",
+    "Remove if it enlarges rapidly, becomes painful, exceeds about three centimetres, or the patient requests removal.",
+    "Remove if imaging or biopsy is atypical, cannot exclude phyllodes tumour or cancer, or the patient is over 35 with a new solid lump.",
+    "Remove during pregnancy only if it grows quickly, causes pain, or diagnostic uncertainty remains; otherwise observe.",
+    "Do not remove solely because of anxiety without explaining natural history, options and possible scarring."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Young women notice a painless, firm, mobile lump that may enlarge during menses, pregnancy, or hormone therapy and shrink after menopause.",
+   "h": "Removal: the operation and its risks",
+   "p": "Excision removes the lump through a small breast incision, often under local or general anaesthetic. It gives tissue for histology and relieves symptoms or anxiety.",
    "b": [
-    "Usually solitary; can be multiple or bilateral",
-    "No skin changes, nipple discharge, or systemic symptoms"
+    "Indications: diagnostic uncertainty, rapid growth, size over about three centimetres, pain, patient preference, or inability to exclude phyllodes tumour.",
+    "Options: lumpectomy or excisional biopsy; vacuum-assisted removal may be used for small suitable lesions where available.",
+    "Main steps: mark the lump, infiltrate local anaesthetic if used, make a periareolar or inframammary incision, dissect the mass with its capsule, send for histology and close in layers.",
+    "Structures at risk: nearby breast ducts and lobules, sensory skin nerves, underlying pectoral fascia and muscle, and small cutaneous vessels.",
+    "Risks: bleeding, haematoma, infection, wound dehiscence, scar formation, change in breast shape, and possible recurrence or new fibroadenoma.",
+    "Histology confirms benign fibroadenoma and excludes phyllodes tumour or carcinoma; margins are usually not a concern for benign disease."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Imaging and tissue sampling guide management, especially when size or growth pattern is atypical.",
-   "t": [
-    {
-     "a": "Ultrasound",
-     "b": "Distinguishes solid from cystic; typical fibroadenoma appears well‑circumscribed. If unavailable, clinical exam guides decision."
-    },
-    {
-     "a": "Mammography",
-     "b": "Used in women >30 y to assess density; lack of spiculated margins supports benignity."
-    },
-    {
-     "a": "Core needle biopsy",
-     "b": "Provides definitive histology; required if imaging is indeterminate or lesion >3 cm."
-    }
+   "h": "Medicines, where they have a place",
+   "p": "No medicine cures fibroadenoma. Drugs are only used for pain, infection around a procedure, or hormonal symptoms in special situations.",
+   "b": [
+    "Paracetamol or ibuprofen may be used for breast pain; no drug shrinks or removes a fibroadenoma.",
+    "Oral contraceptives are not treatment and may make a hormonally responsive lump larger; discuss before starting in a patient with a growing lump.",
+    "Tamoxifen or other anti-oestrogens are not standard treatment for fibroadenoma and are reserved for breast cancer or high-risk prevention.",
+    "Antibiotics such as amoxicillin or metronidazole are given only if infection or abscess develops after biopsy or excision.",
+    "Topical or oral hormones have no role in routine management and should not be prescribed to make the lump disappear.",
+    "Review medicines in pregnancy because many drugs cross the placenta and surgery is preferred if treatment becomes necessary."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Although benign, certain features suggest malignancy or a phyllodes tumor that can become aggressive.",
+   "h": "Complications, recurrence and malignant change",
+   "p": "A fibroadenoma is a benign breast tumour that does not spread outside the breast. Rarely, it can grow very large or change into a phyllodes tumour.",
    "b": [
-    "Rapid increase in size over weeks",
-    "Hard, fixed, or irregular borders",
-    "Skin dimpling, nipple retraction, or ulceration"
+    "Most fibroadenomas stay stable; some shrink after menopause because they are hormonally responsive.",
+    "Large fibroadenomas can distort breast shape or cause anxiety but do not invade skin or muscle.",
+    "Malignant change inside a fibroadenoma is rare; a rapidly growing lump needs biopsy to exclude phyllodes tumour or carcinoma.",
+    "Simple excision is curative; local recurrence after complete removal is uncommon.",
+    "New lump in the same breast after excision should be assessed as a fresh lesion, not assumed to be recurrence."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment is individualized: observation for small stable lesions, surgical excision for large, symptomatic, or atypical masses.",
+   "h": "Exam approach",
+   "p": "Inspect both breasts with arms at the sides and raised, then palpate systematically using the flat of the fingers. A fibroadenoma is typically a firm, smooth, well-circumscribed, mobile lump in a young woman.",
    "b": [
-    "Observation with 6‑month ultrasound if <2 cm and stable",
-    "Excisional biopsy or vacuum‑assisted removal for >3 cm or growing lesions",
-    "Avoid unnecessary wide excision to preserve breast tissue"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular breast self‑examination and periodic imaging keep track of any change. No proven preventive drugs; hormonal balance is key.",
-   "b": [
-    "Self‑exam every 3 months for young women",
-    "Ultrasound annually if multiple fibroadenomas",
-    "Counsel on avoiding unnecessary hormonal supplements"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several other breast lesions mimic fibroadenoma clinically and radiologically.",
-   "b": [
-    "Phyllodes tumor – larger, more cellular stroma, may recur",
-    "Breast cyst – fluid‑filled, transilluminates, changes with aspiration",
-    "Fibrocystic change – diffuse tenderness, multiple cysts"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Imaging and pathology can be deceptive if not interpreted in context.",
-   "b": [
-    "Ultrasound may miss small areas of stromal atypia, leading to under‑diagnosis of phyllodes tumor",
-    "Core biopsy sampling error can underestimate cellularity"
+    "Ask about age, lump duration, growth rate, pain, pregnancy, oral contraceptive use and family history of breast cancer.",
+    "Palpate in vertical strips covering the whole breast, tail and axilla; note size, consistency, mobility, skin fixation and nipple discharge.",
+    "Check axillary and supraclavicular lymph nodes; fibroadenomas are not associated with enlarged nodes.",
+    "Document lump quadrant, clock position, distance from nipple and whether it moves with breast tissue or chest wall.",
+    "Offer ultrasound for women under 35 and mammography plus ultrasound for women over 35; biopsy only if features are atypical.",
+    "Explain that a breast mouse is benign, discuss observation versus excision, and arrange follow-up if the lump grows or changes."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly enlarging breast mass",
-  "Fixed or hard lesion",
-  "Skin changes, nipple retraction, or discharge"
+  "Rapid increase in size",
+  "Hard fixed mass",
+  "Skin dimpling or nipple retraction",
+  "Bloody nipple discharge",
+  "New lump after age 40",
+  "Axillary lymph node enlargement",
+  "Breast pain with redness and fever"
  ],
  "faq": [
   {
-   "q": "Do fibroadenomas increase breast cancer risk?",
-   "a": "Simple fibroadenomas do not raise risk; complex fibroadenomas slightly increase risk (≈1.5‑2×)."
+   "q": "What is a fibroadenoma?",
+   "a": "A benign breast tumour made of stroma and epithelium, common in young women, usually painless, firm, rubbery and mobile."
   },
   {
-   "q": "Can a fibroadenoma disappear on its own?",
-   "a": "Yes, especially after menopause; hormonal decline can cause involution."
+   "q": "Does it turn into cancer?",
+   "a": "It is not cancer and does not become cancer; complex features may slightly change risk but simple fibroadenoma is benign."
   },
   {
-   "q": "Is surgery always required?",
-   "a": "No. Small, stable lesions are safely observed; surgery is reserved for symptomatic or atypical cases."
+   "q": "Will it go away on its own?",
+   "a": "Many stay stable, some shrink after menopause, and a few may resolve without treatment."
   }
  ],
  "exam": [
-  "Describe the clinical features that distinguish a fibroadenoma from a phyllodes tumor.",
-  "Explain the role of MED12 mutations in fibroadenoma pathogenesis.",
-  "Outline the imaging findings that support a benign fibroadenoma and when a biopsy is indicated."
+  "What is the most common benign breast tumour in young women? — Fibroadenoma, arising from intralobular stroma, common in the 20s and 30s.",
+  "How does a fibroadenoma typically feel on examination? — Well circumscribed, firm, rubbery, mobile, smooth-bordered mass, often called breast mouse.",
+  "What hormonal effect is expected? — Grows during pregnancy and shrinks after menopause.",
+  "How does ultrasound usually appear? — Well circumscribed, oval, smooth borders, often multiple and bilateral.",
+  "How is it distinguished from phyllodes tumour? — Phyllodes is less common, tends to be larger and grows faster; fibroadenoma is smaller and stable.",
+  "What gene mutation is often found? — MED12 mutations are present in about two thirds of fibroadenomas and also in phyllodes tumours.",
+  "When is biopsy needed? — If diagnosis is uncertain, the mass is growing rapidly, fixed, hard, or the patient is older with new lump.",
+  "Why avoid routine excision in a classic young case? — It is benign, may shrink, and surgery leaves scar tissue; excision is for diagnostic doubt or symptoms.",
+  "What should prompt urgent review? — Rapid enlargement, skin or nipple changes, bloody discharge, axillary nodes, or new lump after age 40.",
+  "How is it categorised in proliferative breast disease? — Proliferative disease without atypia.",
+  "What is the role of mammography in a young woman? — Limited because dense breast tissue reduces sensitivity; ultrasound is preferred."
+ ],
+ "mcqs": [
+  {
+   "q": "A 24-year-old woman has a painless, firm, rubbery, mobile breast mass with smooth borders that has remained stable for six months. Which is the most likely diagnosis?",
+   "o": [
+    "Fibroadenoma",
+    "Phyllodes tumor",
+    "Intraductal papilloma",
+    "Fibrocystic change",
+    "Breast carcinoma"
+   ],
+   "a": 0,
+   "e": "Fibroadenoma is the most common benign breast tumour in young women and classically presents as a painless, mobile, well-circumscribed mass. Phyllodes tumors are less common and often larger. Carcinoma is typically hard, fixed and irregular."
+  },
+  {
+   "q": "A 28-year-old woman reports that her breast lump enlarges during pregnancy and becomes smaller after menopause. What feature of fibroadenoma explains this?",
+   "o": [
+    "Hormonal responsiveness",
+    "High mitotic rate",
+    "Malignant transformation",
+    "Rapid necrosis",
+    "Infection"
+   ],
+   "a": 0,
+   "e": "Fibroadenomas are hormonally responsive and may grow during pregnancy and shrink after menopause. They are benign and do not have a high mitotic rate or malignant transformation as a defining feature."
+  },
+  {
+   "q": "Which genetic alteration is found in about two-thirds of fibroadenomas?",
+   "o": [
+    "MED12 mutation",
+    "BRCA1 mutation",
+    "HER2 amplification",
+    "KRAS mutation",
+    "TP53 mutation"
+   ],
+   "a": 0,
+   "e": "About two-thirds of fibroadenomas carry MED12 mutations. BRCA1, HER2, KRAS and TP53 alterations are not the characteristic driver of fibroadenoma."
+  },
+  {
+   "q": "A 26-year-old woman has a mobile breast mass. Ultrasound shows a well-circumscribed, oval, hypoechoic lesion. What is the next best step?",
+   "o": [
+    "Clinical follow-up",
+    "Mastectomy",
+    "Core biopsy immediately",
+    "Tamoxifen",
+    "Radiotherapy"
+   ],
+   "a": 0,
+   "e": "A young woman with a classic ultrasound appearance of fibroadenoma can be managed with clinical follow-up. Surgery, chemotherapy or radiotherapy is not indicated for an uncomplicated fibroadenoma."
+  },
+  {
+   "q": "In an older woman, how is a fibroadenoma most often detected?",
+   "o": [
+    "Mammographic density or calcifications",
+    "Painful nipple discharge",
+    "Fixed hard axillary mass",
+    "Skin dimpling",
+    "Bloody discharge"
+   ],
+   "a": 0,
+   "e": "In older women fibroadenomas are often found as mammographic densities or calcifications rather than palpable lumps. Fixed masses, skin dimpling and bloody discharge suggest malignancy."
+  },
+  {
+   "q": "A 22-year-old woman has multiple bilateral mobile breast lumps. What is the most likely diagnosis?",
+   "o": [
+    "Fibroadenoma",
+    "Breast abscess",
+    "Mastitis",
+    "Intraductal papilloma",
+    "Carcinoma"
+   ],
+   "a": 0,
+   "e": "Fibroadenomas are often multiple and bilateral and are common in young women. Abscess and mastitis cause pain and inflammation, while carcinoma is usually solitary and fixed."
+  },
+  {
+   "q": "A 24-year-old woman has a painless, firm, mobile, well-circumscribed breast lump that has been stable for one year. Ultrasound shows a smooth oval mass. What is the most appropriate initial management?",
+   "o": [
+    "Immediate excision biopsy",
+    "Fine-needle aspiration cytology",
+    "Clinical examination and ultrasound follow-up",
+    "Mammography",
+    "Tamoxifen therapy"
+   ],
+   "a": 2,
+   "e": "A classic young fibroadenoma can be managed with clinical and ultrasound surveillance; excision is reserved for growth, patient anxiety, or diagnostic uncertainty. FNA cytology is not first-line for a typical lesion, mammography is less useful in dense young breasts, and tamoxifen is not used."
+  },
+  {
+   "q": "A 28-year-old woman with a known fibroadenoma is pregnant. The lump has enlarged. What explains this change?",
+   "o": [
+    "Malignant transformation",
+    "Hormonal responsiveness of fibroadenoma",
+    "Development of phyllodes tumor",
+    "Mastitis",
+    "Breast cyst infection"
+   ],
+   "a": 1,
+   "e": "Fibroadenomas are hormonally responsive and may enlarge during pregnancy. Enlargement alone does not indicate malignancy or phyllodes tumor, and there is no evidence of infection."
+  },
+  {
+   "q": "A 32-year-old woman requests removal of a 3 cm fibroadenoma. Which factor most strongly supports surgical excision rather than observation?",
+   "o": [
+    "Patient age under 35",
+    "Lump is painful",
+    "Rapid growth or diagnostic uncertainty",
+    "Bilateral multiple lumps",
+    "Family history of breast cancer alone"
+   ],
+   "a": 2,
+   "e": "Excision is indicated for rapid growth, large size relative to breast, persistent symptoms, or diagnostic uncertainty. Age, bilaterality, or family history alone do not mandate removal."
+  },
+  {
+   "q": "A 26-year-old woman has a mobile breast lump consistent with fibroadenoma. Which feature most strongly argues against phyllodes tumor?",
+   "o": [
+    "Small size under 3 cm",
+    "Rapid enlargement",
+    "Age over 40",
+    "Multiple bilateral lumps",
+    "Painless consistency"
+   ],
+   "a": 0,
+   "e": "Phyllodes tumors are typically larger, often grow rapidly, and occur in older women; a small, stable, mobile lump in a young woman fits fibroadenoma. Rapid enlargement and older age favor phyllodes tumor."
+  },
+  {
+   "q": "A 38-year-old woman has a new firm breast lump. Mammography shows a well-circumscribed density. Which statement about fibroadenoma in this age group is correct?",
+   "o": [
+    "It is rare after age 35",
+    "It usually presents as calcifications only",
+    "It may be found as a mammographic density or calcification",
+    "It always requires excision",
+    "It is more common than carcinoma at this age"
+   ],
+   "a": 2,
+   "e": "In older women fibroadenomas may be detected as mammographic densities or calcifications rather than palpable lumps. They are not rare after 35, excision is not automatic, and carcinoma must still be excluded."
+  },
+  {
+   "q": "A 22-year-old woman has multiple bilateral breast lumps consistent with fibroadenomas. What is the most appropriate counseling?",
+   "o": [
+    "All lumps must be removed immediately",
+    "Reassure and observe unless a lump grows or causes concern",
+    "Start hormonal therapy",
+    "Perform mastectomy",
+    "Lumps indicate breast cancer"
+   ],
+   "a": 1,
+   "e": "Multiple bilateral fibroadenomas are common and benign. Observation is appropriate with review if any lump enlarges, becomes painful, or causes anxiety; removal is not routine."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 24-year-old woman presents with a painless, firm, mobile breast lump. What is the most likely diagnosis and what are three typical clinical features?",
+   "marks": 5,
+   "answer": "Fibroadenoma. Typical features: painless lump, firm and rubbery consistency, mobile well-circumscribed mass often described as a breast mouse. It is common in women under 30, may be multiple or bilateral, and can enlarge during pregnancy."
+  },
+  {
+   "q": "Name two investigations used to assess a breast lump in a woman under 30 and state which is usually preferred first.",
+   "marks": 5,
+   "answer": "Breast ultrasound is usually preferred first in women under 30 because dense breast tissue limits mammography. Diagnostic mammography may be added if ultrasound is inconclusive or if there are concerning features. Fine needle aspiration or core biopsy may be used when the diagnosis remains uncertain."
+  },
+  {
+   "q": "How does fibroadenoma typically respond to hormonal changes across a woman's life?",
+   "marks": 5,
+   "answer": "Fibroadenoma is hormonally responsive. It often enlarges during pregnancy and may shrink after menopause. In older women it may present as a mammographic density or calcification rather than a palpable lump."
+  },
+  {
+   "q": "A 28-year-old woman has a 2 cm mobile breast lump confirmed as fibroadenoma on core biopsy. She is asymptomatic. What is appropriate initial management in a low-resource setting?",
+   "marks": 5,
+   "answer": "Reassure the patient that the lesion is benign. Offer clinical follow-up to confirm stability rather than immediate excision. Excision is considered if the lump grows, becomes painful, causes anxiety, or the diagnosis is uncertain. Document size and examine regularly."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss fibroadenoma of the breast under the following headings: causes and pathogenesis, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes and pathogenesis (4 marks)** Fibroadenoma is the most common benign tumour of the female breast and arises from intralobular stroma. It is biphasic, containing both stromal and epithelial components. About two thirds carry MED12 mutations. It is hormonally responsive, often enlarging in pregnancy and shrinking after menopause. It is most frequent in women in their 20s and 30s and may be multiple or bilateral. **Clinical features (4 marks)** It presents as a painless, firm, rubbery, mobile, well-circumscribed breast lump with smooth borders, sometimes called a breast mouse. The mass is usually stable and does not fix to skin or chest wall. Nipple discharge, skin retraction, or axillary lymphadenopathy are not typical and should prompt assessment for other pathology. **Investigations (4 marks)** Triple assessment is used: clinical examination, imaging, and pathology. In women under 30, breast ultrasound is usually the first imaging test because dense tissue reduces mammographic accuracy. Mammography may be added if needed. Core needle biopsy provides definitive histology when the diagnosis is uncertain or the lump is atypical. **Management (4 marks)** Asymptomatic fibroadenomas with classic features and confirmed benign histology can be managed with reassurance and clinical follow-up to document stability. Excision is offered for growth, pain, diagnostic uncertainty, or significant patient anxiety. In low-resource settings, avoid unnecessary surgery and prioritise biopsy for suspicious or changing lumps. **Complications (4 marks)** True fibroadenoma does not become malignant and does not spread to lymph nodes. Rare complications include discomfort, rapid enlargement, or diagnostic confusion with phyllodes tumour, especially if the lump is large or growing quickly. A complex fibroadenoma may be associated with a very small long-term breast cancer risk, but simple fibroadenoma is not considered a premalignant lesion."
+  }
  ],
  "related": [
-  "Phyllodes tumor",
+  "Phyllodes tumour",
   "Breast cyst",
-  "Fibrocystic breast disease",
-  "Mammographic density",
-  "Breast cancer risk factors",
-  "Hormone‑responsive breast lesions"
+  "Breast carcinoma",
+  "Fibrocystic changes",
+  "Intraductal papilloma",
+  "Mastitis",
+  "Breast ultrasound",
+  "Triple assessment"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
