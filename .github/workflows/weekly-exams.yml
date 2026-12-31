@@ -37,6 +37,7 @@ on:
         default: ""
 
 permissions:
+  actions: read
   contents: read
   id-token: write
 
@@ -47,8 +48,13 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the other AI jobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/workflows/wait-turn.mjs --most=20
       - name: Generate weekly written and image spot papers
         shell: bash
         env:

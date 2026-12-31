@@ -3,6 +3,7 @@ import { PAGE_META, isKnownPath, isPrivatePath, searchTitle } from "../src/lib/p
 import { cleanNote, leadSentence } from "../src/lib/noteClean.js";
 import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
 import { healthText } from "../src/health/serverText.js";
+import { readOutbreaks } from "../src/health/outbreaks.js";
 import { ANKI_FAQ } from "../src/lib/ankiFaq.js";
 import { subjectPicture } from "../src/lib/sharePictures.js";
 
@@ -1227,7 +1228,8 @@ export default async function handler(req: Request): Promise<Response> {
       if (own?.schema) schemaJson = JSON.stringify([...own.schema, JSON.parse(schemaJson)]);
       if (pathKey === "/papers") bodyExtra += await buildLiveIndexLinks("papers");
     } else if (healthText(normalizedPath)) {
-      const page = healthText(normalizedPath)!, known = PAGE_META[normalizedPath];
+      const live = normalizedPath === "/outbreaks" ? await readOutbreaks(5000).catch(() => []) : [];
+      const page = healthText(normalizedPath, live)!, known = PAGE_META[normalizedPath];
       title = known?.title ?? page.title ?? title;
       description = known?.description ?? page.description ?? description;
       schemaJson = JSON.stringify([{ "@context": "https://schema.org", "@type": "MedicalWebPage", name: title, description, url: absoluteUrl, inLanguage: "en", audience: { "@type": "PeopleAudience", audienceType: "Patient" }, isPartOf: { "@type": "WebSite", name: "OmpathStudy", url: origin } }, ...(page.schema ?? [])]);

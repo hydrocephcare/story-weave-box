@@ -26,6 +26,9 @@ const Medicines = lazy(() => import("./pages/health/Medicines"));
 const HealthCalculators = lazy(() => import("./pages/health/HealthCalculators"));
 const Wellbeing = lazy(() => import("./pages/health/Wellbeing"));
 const GetHelp = lazy(() => import("./pages/health/GetHelp"));
+const Outbreaks = lazy(() => import("./pages/health/Outbreaks"));
+const Vaccines = lazy(() => import("./pages/health/Vaccines"));
+const VisitPlan = lazy(() => import("./pages/health/VisitPlan"));
 const HowWeWrite = lazy(() => import("./pages/health/HowWeWrite"));
 const MedicinePage = lazy(() => import("./pages/health/Medicines").then((m) => ({ default: m.MedicinePage })));
 const NewsRead = lazy(() => import("./pages/NewsRead"));
@@ -441,6 +444,9 @@ const AnimatedRoutes = () => {
             <Route path="/health-calculators" element={<HealthCalculators />} />
             <Route path="/wellbeing" element={<Wellbeing />} />
             <Route path="/get-help" element={<GetHelp />} />
+            <Route path="/vaccines" element={<Vaccines />} />
+            <Route path="/outbreaks" element={<Outbreaks />} />
+            <Route path="/visit-plan" element={<VisitPlan />} />
             <Route path="/how-we-write" element={<HowWeWrite />} />
             <Route path="/medicines/:slug" element={<MedicinePage />} />
             <Route path="/questions/:slug" element={<NewsRead questions />} />
