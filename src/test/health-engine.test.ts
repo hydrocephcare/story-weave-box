@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import { readSigns, SIGNS } from "@/health/signs.js";
 import { CONDITIONS } from "@/health/conditions.js";
 import { SIGN_PAGES, howSoon, rank } from "@/health/think.js";
-import { CONDITION_PAGES, conditionPage, linked, symptomPage } from "@/health/signPages.js";
+import { conditionPage } from "@/health/conditionPage.js";
+import { CONDITION_PAGES, linked, symptomPage } from "@/health/signPages.js";
 import { MED_FACTS, describeMedicine, medicineTitle } from "@/health/medFacts.js";
 import { MEDICINES } from "@/health/medicines.js";
 import { cardOf, drugPage } from "@/health/drugLink.js";
@@ -11,7 +12,7 @@ import { authorityOf, nearby } from "@/health/nearby.js";
 import { HEALTH_PATHS, healthText } from "@/health/serverText.js";
 import { placeNamed, placesIn, regionsIn } from "@/lib/world.js";
 import { newsHead } from "@/lib/newsHead.js";
-import { pickNow } from "@/lib/healthNow.js";
+import { articlesOn, pickNow } from "@/lib/healthNow.js";
 import { subjectKey } from "@/lib/subjects.js";
 import { COURSES, HEALTH_COURSES, guessCourse } from "@/lib/courses.js";
 import { siteOf } from "@/lib/hosts.js";
@@ -40,6 +41,19 @@ describe("one page for one subject", () => {
       expect(seen.has(p.title), p.title).toBe(false); seen.add(p.title);
     }
     for (const m of MEDICINES) expect(MED_FACTS[m.slug], m.slug).toBeTruthy();
+  });
+  it("gives every condition a full article for everybody, in the order readers ask", () => {
+    for (const c of CONDITION_PAGES as { slug: string }[]) {
+      const p = conditionPage(c.slug)!, words = p.sections.flatMap((s) => s.blocks.flatMap((b) => [(b as { text?: string }).text ?? "", ...((b as { items?: string[] }).items ?? [])])).join(" ").split(/\s+/).length;
+      expect(words, c.slug).toBeGreaterThan(300); expect(p.faq.length, c.slug).toBeGreaterThan(0); expect(p.sections.map((s) => s.id).slice(0, 6), c.slug).toEqual(["what", "symptoms", "causes", "risk", "tests", "treatment"]);
+      for (const f of p.faq) { expect(f.q.endsWith("?"), f.q).toBe(true); expect(f.a.length, f.q).toBeGreaterThan(30); }
+      for (const s of p.sections) for (const b of s.blocks) if ((b as { items?: string[] }).items) expect((b as { items: string[] }).items.every((x) => x.trim().length > 3), `${c.slug} ${s.id}`).toBe(true);
+      expect(healthText(`/conditions/${c.slug}`)!.html, c.slug).not.toMatch(/undefined|For students/);
+    }
+  });
+  it("brings news and answers to the pages they are about, and to no others", () => {
+    const list = ["What are the first signs of a stroke?", "Cholera spreads in Chad", "Heat stroke warning", "New dengue vaccine"].map((title, i) => ({ title, slug: `a${i}` }));
+    expect(articlesOn(["Dengue fever"], list).map((x) => x.slug)).toEqual(["a3"]); expect(articlesOn(["Stroke"], list).map((x) => x.slug)).toEqual(["a0"]); expect(articlesOn(["Fever"], list)).toEqual([]);
   });
   it("links only to pages that exist", () => {
     const real = new Set([...HEALTH_PATHS, "/questions", "/news", "/topics", "/maswali"]);

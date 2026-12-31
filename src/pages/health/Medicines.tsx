@@ -1,15 +1,13 @@
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ExternalLink, GraduationCap, Search, TriangleAlert, X } from "lucide-react";
-import { Asked, Glance, ReaderSwitch, Side, Words } from "@/components/health/HealthArticle";
+import { ExternalLink, Search, X } from "lucide-react";
+import { ContactLine } from "@/components/health/ContactBox";
+import { Asked, InShort, Notice, ReadMore, ReportFrame, Side, Words } from "@/components/health/HealthArticle";
+import Latest from "@/components/health/Latest";
 import HealthShell, { More, Part, h2, wrap } from "@/components/health/HealthShell";
 import { cardOf } from "@/health/drugLink.js";
-import { useReader } from "@/health/reader";
-import { addressOf } from "@/lib/hosts.js";
-import type { PDrug } from "@/pharm/types";
 import { MED_FACTS, describeMedicine, medicineFaq, medicineTitle } from "@/health/medFacts.js";
 import { MEDICINES, bestLabel, knownDanger, labelParts, labelUrl, mentions } from "@/health/medicines.js";
-import { QUESTIONS_CATEGORY, newsPath, useNews } from "@/lib/news";
 import { cn } from "@/lib/utils";
 
 type Medicine = (typeof MEDICINES)[number];
@@ -97,20 +95,6 @@ export default function Medicines() {
 }
 
 /** The card of the pharmacology library, shown on the same page. It is read only when a student asks for it. */
-function ForStudents({ m, f }: { m: Medicine; f: Facts }) {
-  const id = cardOf(m), [card, setCard] = useState<PDrug | null>(null);
-  useEffect(() => { let on = true; setCard(null); if (id) void import("@/pharm").then((p) => { if (on) setCard(p.pdrugById(id) ?? null); }); return () => { on = false; }; }, [id]);
-  const rows: [string, string | string[]][] = card ? [["Mechanism", card.mech], ["Adverse effects", card.ae], ["Avoid or take care", card.caution], ["Kidney, liver, pregnancy, children", card.special], ["Dose for teaching", card.dose]] : [["How it works", f.how], ["Serious effects", f.serious]];
-  return (
-    <section id="study" className="scroll-mt-32 rounded-2xl border-2 border-primary/60 px-5 py-6 sm:px-7">
-      <h2 className={h2}>For students: {card ? card.name : m.name}</h2><p className="mt-1 text-base text-foreground/70">{card ? `${card.cls}. ${card.why}` : `${f.kind}.`}</p>
-      <dl className="mt-4 divide-y divide-foreground/10">{rows.map(([k, v]) => <div key={k} className="grid gap-x-7 gap-y-1 py-3 text-base leading-relaxed sm:grid-cols-[11rem_1fr]"><dt className="font-bold text-primary">{k}</dt><dd>{Array.isArray(v) ? <ul className="list-disc space-y-0.5 pl-5">{v.map((x) => <li key={x}>{x}</li>)}</ul> : v}</dd></div>)}</dl>
-      <div className="mt-4 flex flex-wrap gap-3"><a href={addressOf(id ? `/pharmacology/drug/${id}` : "/pharmacology?tab=practice")} className="inline-flex h-11 items-center gap-2 rounded-lg bg-primary px-5 font-bold text-primary-foreground hover:bg-primary/90"><GraduationCap className="h-4 w-4" aria-hidden />{id ? "Test me on it" : "Practise pharmacology"}</a><a href={addressOf("/pharmacology?tab=conditions")} className="inline-flex h-11 items-center rounded-lg bg-foreground/[0.07] px-5 font-bold hover:bg-foreground/[0.12]">Drugs by condition</a></div>
-      <p className="mt-3 text-[0.875rem] text-foreground/60">For study only. Follow your national guideline and hospital formulary.</p>
-    </section>
-  );
-}
-
 const HEADS: Record<string, string> = { "Used for": "What the label says it is for", "Do not take it if": "Who should not take it", "Side effects": "Side effects listed for health workers", "Pregnancy and breastfeeding": "Pregnancy, in the words of the label" };
 export function MedicinePage() {
   const { slug = "" } = useParams();
@@ -118,38 +102,35 @@ export function MedicinePage() {
   const [label, setLabel] = useState<Label | null | undefined>(undefined);
   const [failed, setFailed] = useState(false);
   useEffect(() => { let on = true; setLabel(undefined); setFailed(false); if (m) loadLabel(m).then((l) => { if (on) setLabel(l); }, () => { if (on) { setFailed(true); setLabel(null); } }); return () => { on = false; }; }, [m]);
-  const answers = useNews(600, QUESTIONS_CATEGORY), student = useReader() === "student";
   if (!m) return <HealthShell path="/medicines" title="Medicine not found"><div className={cn(wrap, "py-10")}><More to="/medicines">All medicines</More></div></HealthShell>;
-  const f = factsOf(m), small = m.name[0].toLowerCase() + m.name.slice(1), used = new Set([`/medicines/${m.slug}`]), own = (answers ?? []).filter((n) => n.title.toLowerCase().includes(m.name.toLowerCase().split(" ")[0])).slice(0, 4), parts = label ? labelParts(label) : [];
+  const f = factsOf(m), small = m.name[0].toLowerCase() + m.name.slice(1), used = new Set([`/medicines/${m.slug}`]), parts = label ? labelParts(label) : [];
   const clash = MEDICINES.filter((o) => knownDanger(m, o)), year = String(label?.effective_time ?? "").slice(0, 4), same = MEDICINES.filter((o) => o !== m && factsOf(o).kind === f.kind).slice(0, 6), others = MEDICINES.filter((o) => o !== m && o.group === m.group && !same.includes(o)).slice(0, same.length ? 5 : 8);
   // medicines that share the same danger stand in one row
   const dangers = [...new Set<string>(clash.map((o) => String(knownDanger(m, o))))].map((why) => ({ why, with: clash.filter((o) => knownDanger(m, o) === why) }));
-  const tabs = [...(student ? [["study", "For students"]] : []), ["uses", "Uses"], ["side-effects", "Side effects"], ["warnings", "Before you take it"], ...(clash.length ? [["interactions", "Interactions"]] : []), ["pregnancy", "Pregnancy"], ["questions", "Common questions"], ["label", "Official label"]];
-  const text = "mt-3 text-[1.0625rem] leading-[1.7] text-foreground/90", section = "scroll-mt-32";
+  const card = cardOf(m), P = ({ children }: { children: string }) => <p><Words used={used}>{children}</Words></p>, more = [...same, ...others].slice(0, 7);
+  const parts2: { id: string; h: string; body: ReactNode }[] = [
+    { id: "uses", h: `What is ${small} used for?`, body: <P>{`${m.use}. ${f.how}`}</P> },
+    { id: "side-effects", h: `What are the side effects of ${small}?`, body: <><p>Common side effects are:</p><ul>{f.common.map((x) => <li key={x}><Words used={used}>{x}</Words></li>)}</ul><div className="mt-6 border-l-[3px] border-[#b3261e] pl-5"><p className="font-bold text-[#b3261e] dark:text-[#f8a9a1]">Get help at once for</p><ul className="mt-2">{f.serious.map((x) => <li key={x}>{x}</li>)}</ul></div></> },
+    { id: "warnings", h: `What should I know before I take ${small}?`, body: <ul>{f.know.map((x) => <li key={x}><Words used={used}>{x}</Words></li>)}</ul> },
+    ...(clash.length ? [{ id: "interactions", h: `What should not be taken with ${small}?`, body: <div className="news-table"><table><thead><tr><th>Medicine</th><th>Why</th></tr></thead><tbody>{dangers.map((d) => <tr key={d.why}><td className="font-bold">{d.with.map((o, k) => <span key={o.slug}>{k > 0 && ", "}<Link to={`/medicines/${o.slug}`} className="text-primary hover:underline">{o.name}</Link></span>)}</td><td>{d.why}</td></tr>)}</tbody></table></div> }] : []),
+    { id: "check", h: "Can I take it with my other medicines?", body: <><p>Add what else you take.</p><div className="mt-4 text-base"><Checker key={m.slug} first={m} /></div></> },
+    { id: "pregnancy", h: `Can I take ${small} in pregnancy or while breastfeeding?`, body: <p>{f.mother}</p> },
+    { id: "questions", h: "Common questions", body: <Asked list={medicineFaq(m)} used={used} /> },
+    { id: "label", h: "What does the official label say?", body: <>
+      {label === undefined && <p>Reading the official label{"\u2026"}</p>}
+      {parts.length > 0 && <><p className="text-base text-foreground/65">US label{year ? `, ${year}` : ""}, written for health workers. {label?.set_id && <a href={`https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${label.set_id}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-bold text-primary hover:underline">Read the whole label<ExternalLink className="h-3.5 w-3.5" aria-hidden /></a>}</p><div className="mt-3 divide-y divide-foreground/10 border-y hx-line">{parts.map((p) => <details key={p.h}><summary className="cursor-pointer py-3 text-[1.0625rem] font-bold marker:text-primary">{HEADS[p.h] ?? p.h}</summary><p className="pb-4 text-base leading-relaxed text-foreground/85">{p.t}</p></details>)}</div></>}
+      {label === null && <p>{failed ? "The label could not be loaded. Check your connection and open the page again." : "This medicine is not sold in the United States, so there is no US label. Read the leaflet in the packet and ask your pharmacist."}</p>}</> },
+  ];
+  const middle = Math.ceil(parts2.length / 2) - 1;
   return (
-    <HealthShell hero={<ReaderSwitch />} side={<Glance rows={[["Kind", f.kind], ["Brand names", f.brands || "Sold under its own name"], ["US name", m.us[0].toUpperCase() + m.us.slice(1)], ["Pregnancy", f.mother]]} />} path={`/medicines/${m.slug}`} about={m.name} here={m.name} crumb={{ to: "/medicines", label: "Medicines" }} meta={{ title: medicineTitle(m), description: describeMedicine(m) }} title={m.name} lead={`${m.use}. ${f.how}`}>
-      <nav aria-label="On this page" className="sticky top-16 z-20 mt-2 border-b hx-line bg-background"><ul className={cn(wrap, "flex gap-6 overflow-x-auto [scrollbar-width:none]")}>{tabs.map(([id, l]) => <li key={id} className="shrink-0"><a href={`#${id}`} className="flex h-12 items-center text-[0.9375rem] font-bold text-foreground/75 hover:text-primary">{l}</a></li>)}</ul></nav>
-      <div className={cn(wrap, "grid gap-x-16 gap-y-10 py-9 lg:grid-cols-[minmax(0,1fr)_18.5rem]")}>
-        <div className="min-w-0 space-y-10">
-          {student && <ForStudents m={m} f={f} />}
-          <section id="uses" className={section}><h2 className={h2}>What is {small} used for?</h2><p className={text}><Words used={used}>{`${m.use}. ${f.how}`}</Words></p></section>
-          <section id="side-effects" className={section}><h2 className={h2}>What are the side effects of {small}?</h2><div className="mt-4 grid gap-4 md:grid-cols-2"><div className="rounded-xl hx-soft px-5 py-4"><h3 className="font-bold">Common</h3><ul className="mt-2 list-disc space-y-1.5 pl-5 text-base marker:text-primary">{f.common.map((x) => <li key={x}><Words used={used}>{x}</Words></li>)}</ul></div><div className="rounded-xl bg-[#fbe4e1] px-5 py-4 text-[#6f1712] dark:bg-[#481a17] dark:text-[#fbd3cf]"><h3 className="flex items-center gap-2 font-bold"><TriangleAlert className="h-4 w-4" aria-hidden />Get help at once</h3><ul className="mt-2 list-disc space-y-1.5 pl-5 text-base">{f.serious.map((x) => <li key={x}>{x}</li>)}</ul></div></div></section>
-          <section id="warnings" className={section}><h2 className={h2}>What should I know before I take {small}?</h2><ul className="mt-3 list-disc space-y-2 pl-5 text-[1.0625rem] leading-relaxed marker:text-primary">{f.know.map((x) => <li key={x}><Words used={used}>{x}</Words></li>)}</ul></section>
-          {clash.length > 0 && <section id="interactions" className={section}><h2 className={h2}>What should not be taken with {small}?</h2><div className="mt-4 overflow-hidden rounded-xl border hx-line">{dangers.map((d, i) => <div key={d.why} className={cn("grid gap-x-6 gap-y-1 px-5 py-3.5 text-base sm:grid-cols-[1fr_1.1fr]", i > 0 && "border-t hx-line")}><p className="font-bold leading-snug">{d.with.map((o, k) => <span key={o.slug}>{k > 0 && ", "}<Link to={`/medicines/${o.slug}`} className="text-primary hover:underline">{o.name}</Link></span>)}</p><p className="leading-snug">{d.why}</p></div>)}</div></section>}
-          <section id="pregnancy" className={section}><h2 className={h2}>Can I take {small} in pregnancy or while breastfeeding?</h2><p className={text}>{f.mother}</p></section>
-          <section id="questions" className={section}><h2 className={h2}>Common questions</h2><div className="mt-3"><Asked list={medicineFaq(m)} used={used} /></div>{own.length > 0 && <ul className="mt-4 space-y-2">{own.map((n) => <li key={n.id}><Link to={newsPath(n)} className="font-bold text-primary hover:underline">{n.title}</Link></li>)}</ul>}</section>
-          <section id="label" className={section}><h2 className={h2}>What does the official label say?</h2>
-            {label === undefined && <p className={text}>Reading the official label{"\u2026"}</p>}
-            {parts.length > 0 && <><p className="mt-1.5 text-[0.9375rem] text-foreground/65">US label{year ? `, ${year}` : ""}, written for health workers. {label?.set_id && <a href={`https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${label.set_id}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-bold text-primary hover:underline">Read the whole label<ExternalLink className="h-3.5 w-3.5" aria-hidden /></a>}</p><div className="mt-3 divide-y divide-foreground/10 border-y hx-line">{parts.map((p) => <details key={p.h}><summary className="cursor-pointer py-3 font-bold marker:text-primary">{HEADS[p.h] ?? p.h}</summary><p className="pb-4 text-base leading-relaxed text-foreground/85">{p.t}</p></details>)}</div></>}
-            {label === null && <p className={text}>{failed ? "The label could not be loaded. Check your connection and open the page again." : "This medicine is not sold in the United States, so there is no US label. Read the leaflet in the packet and ask your pharmacist."}</p>}</section>
-        </div>
-        <aside className="space-y-9 lg:sticky lg:top-36 lg:self-start">
-          <Side title="Check it with another"><p className="mb-3">Add what else you take.</p><Checker key={m.slug} first={m} /></Side>
-          {same.length > 0 && <Side title="Same kind"><ul className="space-y-1.5">{same.map((o) => <li key={o.slug}><Link to={`/medicines/${o.slug}`} className="text-primary hover:underline">{o.name}</Link></li>)}</ul></Side>}
-          <Side title={`More: ${m.group.toLowerCase()}`}><ul className="space-y-1.5">{others.map((o) => <li key={o.slug}><Link to={`/medicines/${o.slug}`} className="text-primary hover:underline">{o.name}</Link></li>)}</ul></Side>
-          <p className="text-[0.875rem] leading-relaxed text-foreground/60">For information. Your doctor or pharmacist knows you and your other medicines. Never stop a prescribed medicine because of this page.</p>
-        </aside>
-      </div>
-    </HealthShell>
+    <ReportFrame path={`/medicines/${m.slug}`} crumb={{ to: "/medicines", label: "Medicines" }} title={m.name} lead={`${m.use}. ${f.how}`} meta={{ title: medicineTitle(m), description: describeMedicine(m) }} words={600} heads={parts2} about={m.name}
+      side={more.length > 0 && <Side title="Similar medicines"><ul className="space-y-2">{more.map((o) => <li key={o.slug}><Link to={`/medicines/${o.slug}`} className="leading-snug hover:text-primary hover:underline">{o.name}</Link></li>)}</ul></Side>}
+      foot={<Latest names={[m.name]} about={small} />}>
+      <InShort items={[`Kind: ${f.kind}.`, f.brands ? `Brand names: ${f.brands}.` : "", m.us !== m.name.toLowerCase() ? `US name: ${m.us}.` : "", `Pregnancy: ${f.mother}`].filter(Boolean).map((x) => x.replace(/\.\.$/, "."))} />
+      <div className="news-body">{parts2.map((s, i) => <Fragment key={s.id}><section id={s.id} className="scroll-mt-24"><h2 className={i ? undefined : "!mt-0"}>{s.h}</h2>{s.body}</section>{i === middle && <ContactLine about={m.name} />}</Fragment>)}</div>
+      {card && <ReadMore to={`/pharmacology/drug/${card}`} name={small} text="The drug card on OmpathStudy: how it works, who should not take it, and practice questions" />}
+      <Notice sources={[]} />
+      <p className="mt-4 text-base text-muted-foreground">Never stop a prescribed medicine because of this page.</p>
+    </ReportFrame>
   );
 }

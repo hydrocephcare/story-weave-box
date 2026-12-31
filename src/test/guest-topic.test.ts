@@ -7,14 +7,14 @@ import { loadStoredPage } from "@/lib/topics";
 
 afterEach(() => { vi.unstubAllGlobals(); localStorage.clear(); rpc.mockClear(); });
 
-it("gives a guest the public page without the sign-in check, and members their own", async () => {
+it("gives everyone the public page without waiting for the sign-in check", async () => {
   const get = vi.fn(async () => new Response(JSON.stringify({ rows: [{ content: { title: "Public" }, reviewed: false }] })));
   vi.stubGlobal("fetch", get);
   expect(await loadStoredPage("malaria")).toMatchObject({ title: "Public", reviewed: false });
   expect(rpc).not.toHaveBeenCalled();
   rememberSignedIn(true);
-  expect(await loadStoredPage("malaria")).toMatchObject({ title: "From the account" });
-  expect(get).toHaveBeenCalledTimes(1);
+  expect(await loadStoredPage("malaria")).toMatchObject({ title: "Public" });
+  expect(rpc).not.toHaveBeenCalled();
 });
 it("asks the usual way when the quick one fails", async () => {
   vi.stubGlobal("fetch", vi.fn(async () => new Response("{}", { status: 503 })));

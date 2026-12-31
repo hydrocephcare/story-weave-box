@@ -19,8 +19,8 @@ describe("subscription master switch", () => {
   it("is off by default: every feature free, no Reveal price", async () => {
     await loadSubscriptionMode(true);
     expect(subscriptionsOn()).toBe(false);
-    expect(tierOf("deepNotes", { proFeatures: {} })).toBe("free");
-    expect(featureAllowed("deepNotes", { proFeatures: {} }, false)).toBe(true);
+    expect(tierOf("aiEssayPractice", { proFeatures: {} })).toBe("free");
+    expect(featureAllowed("aiEssayPractice", { proFeatures: {} }, false)).toBe(true);
     const s = await loadPaymentSettings(true);
     expect(s.revealPrice).toBe(0);
     expect(ai.FREE_DAILY_QUESTIONS).toBeGreaterThan(1_000_000);
@@ -33,9 +33,9 @@ describe("subscription master switch", () => {
     expect(store.get("reveal_price_kes")).toBe("5");
     expect(store.get("paywall_free_ratio")).toBe("0.25");
     expect(JSON.parse(store.get("access_plans") || "[]").map((p: { price: number }) => p.price)).toEqual([150]);
-    expect(tierOf("deepNotes", { proFeatures: {} })).toBe("pro");
-    expect(featureAllowed("deepNotes", { proFeatures: {} }, false)).toBe(false);
-    expect(featureAllowed("deepNotes", { proFeatures: {} }, true)).toBe(true);
+    expect(tierOf("aiEssayPractice", { proFeatures: {} })).toBe("pro");
+    expect(featureAllowed("aiEssayPractice", { proFeatures: {} }, false)).toBe(false);
+    expect(featureAllowed("aiEssayPractice", { proFeatures: {} }, true)).toBe(true);
     expect(featureAllowed("essays", { proFeatures: {} }, false)).toBe(true);   // essays were always free
     const s = await loadPaymentSettings(true);
     expect(s.revealPrice).toBe(5);
@@ -48,7 +48,7 @@ describe("subscription master switch", () => {
   it("switching off again makes everything free", async () => {
     await setSubscriptionMode(true, true);
     await setSubscriptionMode(false);
-    expect(featureAllowed("deepNotes", { proFeatures: {} }, false)).toBe(true);
+    expect(featureAllowed("aiEssayPractice", { proFeatures: {} }, false)).toBe(true);
     expect((await loadPaymentSettings(true)).revealPrice).toBe(0);
     expect(ai.FREE_DAILY_QUESTIONS).toBeGreaterThan(1_000_000);
   });

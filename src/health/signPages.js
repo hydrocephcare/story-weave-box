@@ -4,30 +4,24 @@ import { CONDITIONS } from "./conditions.js";
 import { SIGN_CARE } from "./signCare.js";
 import { CONDITION_SOURCE, SIGN_SOURCE, medline } from "./sources.js";
 import { signOf } from "./signs.js";
-import { SIGN_PAGES, SOON, answerOf, calm, howLikely, howSoon, listOf, lookAlikes, lower, rank, shortList, signPage, tellApart } from "./think.js";
+import { SIGN_PAGES, SOON, answerOf, calm, howLikely, howSoon, listOf, lower, rank, shortList, signPage, tellApart } from "./think.js";
 
 export const shortName = (id) => signOf[id].say;
-const cap = (t) => t.replace(/^./, (x) => x.toUpperCase());
-const titleCase = (t) => t.split(" ").map((w, i) => (i && /^(and|or|of|the|in|on|to|for|with|a|an|by|vs|at|from|when|you|down)$/.test(w) ? w : w.replace(/^\(?[a-z]/, (x) => x.toUpperCase()))).join(" ");
-const fit = (...list) => list.find((t) => t.length <= 62) ?? list.at(-1).slice(0, 62);
+export const cap = (t) => t.replace(/^./, (x) => x.toUpperCase());
+export const titleCase = (t) => t.split(" ").map((w, i) => (i && /^(and|or|of|the|in|on|to|for|with|a|an|by|vs|at|from|when|you|down)$/.test(w) ? w : w.replace(/^\(?[a-z]/, (x) => x.toUpperCase()))).join(" ");
+export const fit = (...list) => list.find((t) => t.length <= 62) ?? list.at(-1).slice(0, 62);
 const TITLES = { jaundice: "Jaundice (Yellow Eyes or Skin)", spin: "Vertigo", palpit: "Heart Palpitations", yellowtongue: "Yellow Tongue" };
-const brand = (t) => (t.length <= 46 ? `${t} | OmpathStudy` : t);
+export const brand = (t) => (t.length <= 46 ? `${t} | OmpathStudy` : t);
 /** A description of at most 155 letters that ends with a whole sentence or word. */
-const describe = (t) => { if (t.length <= 155) return t; const s = t.slice(0, 155), dot = s.lastIndexOf(". "); return dot > 90 ? s.slice(0, dot + 1) : `${s.slice(0, 152).replace(/\s+\S*$/, "").replace(/[,;:]$/, "")}.`; };
+export const describe = (t) => { if (t.length <= 155) return t; const s = t.slice(0, 155), dot = s.lastIndexOf(". "); return dot > 90 ? s.slice(0, dot + 1) : `${s.slice(0, 152).replace(/\s+\S*$/, "").replace(/[,;:]$/, "")}.`; };
 const plural = (ids) => ids.length > 1 || /s$/.test(shortName(ids[0])) && !/(ness|loss)$/.test(shortName(ids[0]));
 const p = (text) => ({ kind: "p", text }), ul = (items) => ({ kind: "ul", items }), ol = (items) => ({ kind: "ol", items });
-const HOW = ["", "Rarely", "Sometimes", "Often", "Usually", "Nearly always"];
 export const conditionPath = (c) => `/conditions/${c.slug}`;
 export const topicPathOf = (c) => (c.topic ? `/topic/${c.topic}` : "");
 /** Conditions with a page of their own. "Cancer" is only a reminder in the lists. */
 export const CONDITION_PAGES = CONDITIONS.filter((c) => c.id !== "growth");
-const COMMON_WORDS = ["", "rare", "uncommon", "fairly common", "common", "very common", "one of the most common illnesses there is"];
 
 const comboWords = (name, likely) => { const n = likely.slice(0, 3).map((x) => calm(x.c)); return [`${cap(name)} together: causes such as ${listOf(n)}, how to tell them apart, and when to get care.`, `${cap(name)}: causes such as ${listOf(n.slice(0, 2))}, how to tell them apart, and when to get care.`, `${cap(name)}: the likely causes, how to tell them apart, and when to get care.`].find((t) => t.length <= 155) ?? ""; };
-/** "Angina is the heart short of blood": the first words of a definition name the thing. */
-const define = (c, name, is) => (/^(A|An|The) /.test(c.what) ? `${cap(name)} ${is} ${c.what[0].toLowerCase()}${c.what.slice(1)}` : `${cap(name)}: ${c.what[0].toLowerCase()}${c.what.slice(1)}`);
-/** The same causes as a student needs them: what separates each one, how it is confirmed, what is done, and the full study page. */
-const studyRows = (list) => list.filter((c) => c.id !== "growth").map((c) => ({ to: conditionPath(c), name: c.name, clue: c.clue, tests: c.tests, plan: c.plan, topic: topicPathOf(c) }));
 /** { path, name, title, description, lead, level, ids, sections, faq, sources, related } of a symptom, or of symptoms that come together. */
 export function symptomPage(slug) {
   const page = signPage(slug); if (!page) return null;
@@ -35,14 +29,14 @@ export function symptomPage(slug) {
   const short = shortList(ids, [], one ? 8 : 6), miss = short.miss;
   // the page of one sign also names every cause that nearly always brings it, however rare
   const likely = one ? rank(ids).filter((x, i) => i < 3 || x.share > 0.03 || x.c.signs[ids[0]] >= 4).slice(0, 9) : short.likely, first = likely[0], together = one ? "" : " together";
-  const causes = { kind: "causes", rows: likely.map((x, i) => ({ to: x.c.id === "growth" ? "" : conditionPath(x.c), name: x.c.name, what: x.c.what, clue: x.c.clue, soon: SOON[x.c.level].short, level: x.c.level, fit: howLikely(x.share, i === 0) })) };
+  const causes = { kind: "causes", rows: likely.map((x, i) => ({ to: x.c.id === "growth" ? "" : conditionPath(x.c), name: x.c.name, what: x.c.what, clue: x.c.clue, plan: x.c.plan, soon: SOON[x.c.level].short, level: x.c.level, fit: howLikely(x.share, i === 0) })) };
   const danger = [...new Set([...miss.map((x) => x.c), ...likely.map((x) => x.c)].filter((c) => c.level >= 2))].slice(0, 5);
   const red = ["Trouble breathing, chest pain or blue lips", "Confusion, fainting, a fit, or being very hard to wake", "A stiff neck, or a rash that does not fade when you press a glass on it", "Weakness on one side, or trouble speaking"];
   // what the first causes bring that the others do not
   const apart = likely.slice(0, 4).flatMap((x) => { const other = likely.find((o) => o !== x)?.c, only = other ? tellApart(x.c, other).filter((k) => !ids.includes(k)) : []; return only.length ? [`${cap(calm(x.c))} usually also brings ${listOf(only.map(shortName))}.`] : []; });
   const sections = [
     ...(one ? [{ id: "what", h: /^(fever|butterfly|chills|jaundice|spin|panic|hives)$/.test(main.id) ? `What ${are} ${main.id === "butterfly" ? "a " : ""}${name}?` : `What ${are === "are" ? "do" : "does"} ${name} mean?`, blocks: [p(main.about), ...(SIGN_CARE[main.id] ? [p(`How long does it last? ${SIGN_CARE[main.id].long}`)] : [])] }] : [{ id: "meaning", h: `What does it mean to have ${name}${together}?`, blocks: [p(answerOf(ids)), ul(ids.map((id) => `${cap(shortName(id))}: ${signOf[id].about}`))] }]),
-    { id: "causes", h: one ? `What causes ${main.id === "butterfly" ? "a " : ""}${name}?` : `What are the possible causes?`, blocks: [p(`The cause that fits ${one ? "most often" : "all the signs best"} comes first, with what usually gives it away.`), causes] },
+    { id: "causes", h: one ? `What causes ${main.id === "butterfly" ? "a " : ""}${name}?` : `What are the possible causes?`, blocks: [p(`The cause that fits ${one ? "most often" : "all the signs best"} comes first, with what gives it away and what is done about it.`), causes] },
     ...(apart.length > 1 ? [{ id: "difference", h: `How can you tell the causes apart?`, blocks: [ul(apart)] }] : []),
     { id: "care", h: `What can you do at home?`, blocks: [ol([...new Set(ids.flatMap((id) => (SIGN_CARE[id]?.help ?? []).slice(0, one ? 6 : 3)))].slice(0, 8)), ...(s.level > 1 ? [p(`These steps help while you arrange care. They do not replace it: ${s.level === 3 ? "this needs an emergency department now" : "a health worker should look at this today"}.`)] : [])] },
     { id: "doctor", h: `When should you see a doctor?`, blocks: [p(`${SOON[s.level].title}. ${SOON[s.level].text}`), { kind: "urgent", title: "Go to hospital now if there is", items: [...ids.filter((id) => signOf[id].danger).map((id) => signOf[id].name), ...red].slice(0, 5) }, ...(danger.length ? [p("Causes that a health worker must rule out:"), ul(danger.map((c) => `${cap(calm(c))}: ${c.clue}`))] : [])] },
@@ -60,34 +54,7 @@ export function symptomPage(slug) {
   const T = (one && TITLES[main.id]) || titleCase(name), tail = ids.includes("butterfly") && one ? "What It Looks Like, Causes, Treatment" : one ? "Causes, Treatment, When to Worry" : "Causes and What to Do";
   const title = brand(fit(`${T}: ${tail}`, `${T}: Causes and Treatment`, `${T}: Causes`, T));
   const lead = one ? `${main.about} ${likely.length > 1 ? `The most common causes are ${listOf(likely.slice(0, 3).map((x) => calm(x.c)))}.` : ""}`.trim() : answerOf(ids);
-  return { path: `/symptoms/${page.slug}`, kind: "symptom", name: cap(name), title, description: describe(one ? `${main.about} See the causes, what helps at home, and when to see a doctor.` : comboWords(name, likely)), lead, level: s.level, ids, sections, faq, sources, related, study: studyRows(likely.slice(0, 7).map((x) => x.c)), glance: [["Most often", cap(listOf(likely.slice(0, 2).map((x) => calm(x.c))))], ...(one && SIGN_CARE[main.id] ? [["How long", SIGN_CARE[main.id].long]] : []), ...(SIGN_CARE[main.id]?.help?.[0] ? [["First step", SIGN_CARE[main.id].help[0]]] : [])], likely: likely.map((x) => x.c), now: likely.filter((x) => ids.every((id) => (x.c.signs[id] ?? 0) >= 3)).map((x) => x.c.name), crumb: { to: "/symptoms", label: "Symptoms" } };
-}
-
-/** The page of a condition, for the public. The study page of the same subject is on the main site. */
-export function conditionPage(slug) {
-  const c = CONDITION_PAGES.find((x) => x.slug === slug); if (!c) return null;
-  const name = calm(c), signs = Object.entries(c.signs).filter(([id]) => !signOf[id].risk).sort((a, b) => b[1] - a[1]), risks = Object.entries(c.signs).filter(([id, w]) => signOf[id].risk && w > 1), like = lookAlikes(c);
-  const top = signs.filter(([, w]) => w >= 4).slice(0, 5).map(([id]) => shortName(id)), warn = signs.filter(([id]) => signOf[id].danger);
-  const many = /s$/.test(name) && !/(itis|osis|ness|ess|us|aids|diabetes|pancreas|measles|herpes|scabies|syphilis|sis)$/i.test(name), is = many ? "are" : "is", have = many ? "have" : "has";
-  const help = [...new Set(signs.slice(0, 3).flatMap(([id]) => (SIGN_CARE[id]?.help ?? []).slice(0, 2)))].slice(0, 5);
-  const seen = signs.filter(([id]) => signPage(signOf[id].slug));
-  const sections = [
-    { id: "what", h: `What ${is} ${name}?`, blocks: [p(`${define(c, name, is)} ${many ? "They are" : "It is"} ${COMMON_WORDS[c.common]}.`), p(c.clue)] },
-    { id: "symptoms", h: `What are the symptoms of ${name}?`, blocks: [p(`${top.length ? `The main ones are ${listOf(top)}.` : ""} Not everybody has all of them.`.trim()), { kind: "signs", rows: seen.map(([id, w]) => ({ to: `/symptoms/${signOf[id].slug}`, name: signOf[id].name, how: HOW[w], w })) }] },
-    ...(risks.length ? [{ id: "risk", h: `Who is more likely to get ${many ? "them" : "it"}?`, blocks: [ul(risks.map(([id]) => ({ malariaarea: "People who live in, or have just visited, a malaria area", pregnant: "Pregnant women", smoker: "People who smoke", child: "Children under 5", older: "People over 60", unsafe: "People who had unsafe food or water, or live with someone who is ill", sex: "People with a new partner, or who have sex without a condom", effort: "People who notice it with effort, such as climbing stairs", injury: "People who had an injury or lifted something heavy" })[id]))] }] : []),
-    { id: "tests", h: `How ${is} ${name} diagnosed?`, blocks: [p(c.tests)] },
-    { id: "treatment", h: `How ${is} ${name} treated?`, blocks: [p(c.plan), ...(c.level < 2 && help.length ? [p("What helps meanwhile:"), ul(help)] : [])] },
-    ...(like.length ? [{ id: "alike", h: `What can be mistaken for ${name}?`, blocks: [{ kind: "alike", rows: like.map(({ o, both }) => ({ to: o.id === "growth" ? "" : conditionPath(o), name: o.name, both: cap(listOf(both.slice(0, 3).map(shortName))), other: tellApart(o, c).length ? cap(listOf(tellApart(o, c).map(shortName))) : o.clue })) }] }] : []),
-    { id: "doctor", h: `When should you see a doctor?`, blocks: [p(`${SOON[c.level].title}. ${SOON[c.level].text}`), { kind: "urgent", title: "Go to hospital now if there is", items: [...warn.map(([id]) => signOf[id].name), "Trouble breathing or chest pain", "Confusion, fainting or a fit", "Vomiting everything, or no urine for 8 hours"].slice(0, 5) }] },
-  ];
-  const faq = [
-    { q: `What are the first signs of ${name}?`, a: `${top.length ? `${cap(listOf(top.slice(0, 3)))}. ` : ""}${c.clue}` },
-    { q: `Can ${name} go away without treatment?`, a: c.level === 0 ? `Usually yes. ${c.plan}` : c.level === 1 ? `Do not count on it. A test or an examination should decide. ${c.plan}` : `No. ${SOON[c.level].title}. ${c.plan}` },
-    { q: `Which test shows ${name}?`, a: c.tests },
-  ];
-  const T = titleCase(c.name), short = titleCase(name);
-  const sources = [CONDITION_SOURCE[c.id], ...signs.slice(0, 2).map(([id]) => SIGN_SOURCE[id])].filter((x, i, l) => x && l.indexOf(x) === i).map(medline);
-  return { path: conditionPath(c), kind: "condition", name: c.name, title: brand(fit(`${T}: Symptoms, Causes, Treatment`, `${short}: Symptoms, Causes, Treatment`, `${short}: Symptoms and Treatment`, `${short}: Symptoms`)), description: describe(`${define(c, name, is)} ${top.length ? `Main symptoms: ${listOf(top.slice(0, 3))}. ` : ""}See the tests, the treatment and when to get care.`), lead: `${define(c, name, is)} ${c.clue}`, level: c.level, study: studyRows([c]), glance: [["How common", cap(COMMON_WORDS[c.common])], ["Test", c.tests], ["Treatment", c.plan]], ids: signs.slice(0, 4).map(([id]) => id), sections, faq, sources, topic: topicPathOf(c), related: like.filter((x) => x.o.id !== "growth").map(({ o }) => ({ to: conditionPath(o), name: o.name })), condition: c, crumb: { to: "/conditions", label: "Conditions" } };
+  return { path: `/symptoms/${page.slug}`, kind: "symptom", name: cap(name), title, description: describe(one ? `${main.about} See the causes, what helps at home, and when to see a doctor.` : comboWords(name, likely)), lead, level: s.level, ids, sections, faq, sources, related, key: [...(likely.length > 1 ? [`Most often it is ${listOf(likely.slice(0, 3).map((x) => calm(x.c)))}.`] : []), ...(one && SIGN_CARE[main.id] ? [SIGN_CARE[main.id].long] : []), ...(SIGN_CARE[main.id]?.help?.[0] ? [`First step: ${SIGN_CARE[main.id].help[0].replace(/^./, (x) => x.toLowerCase()).replace(/\.?$/, ".")}`] : []), `${SOON[s.level].title}.`], names: [name], likely: likely.map((x) => x.c), now: likely.filter((x) => ids.every((id) => (x.c.signs[id] ?? 0) >= 3)).map((x) => x.c.name), crumb: { to: "/symptoms", label: "Symptoms" } };
 }
 
 // ---------------------------------------------------------------- links inside the text

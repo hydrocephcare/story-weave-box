@@ -10,7 +10,7 @@ export default function TopicHealth({ slug, name, className = "" }: { slug: stri
   return (
     <Link to={page.to} className={`${className} group flex items-center gap-4 rounded-2xl bg-primary/[0.08] p-5 sm:p-6`}>
       <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground"><Icon className="h-6 w-6" aria-hidden /></span>
-      <span className="min-w-0 flex-1"><span className="block text-lg font-bold leading-snug group-hover:underline">{page.name} in plain words</span><span className="mt-0.5 block text-base leading-snug text-muted-foreground">{page.kind === "medicine" ? "Side effects, what not to take with it, and questions patients ask." : "What it feels like, what to do at home and when to get care. Good for explaining it to a patient."}</span></span>
+      <span className="min-w-0 flex-1"><span className="block text-lg font-bold leading-snug group-hover:underline">{page.name}: the page for patients and families</span><span className="mt-0.5 block text-base leading-snug text-muted-foreground">{page.kind === "medicine" ? "Side effects, what not to take with it, and questions patients ask." : "What it feels like, what to do at home and when to get care."}</span></span>
       <ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" aria-hidden />
     </Link>
   );

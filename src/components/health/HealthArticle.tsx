@@ -1,22 +1,25 @@
-import { useMemo, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useMemo, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check, ChevronDown, ExternalLink, GraduationCap, Search, TriangleAlert, User } from "lucide-react";
-import HealthShell, { wrap } from "@/components/health/HealthShell";
+import { BookOpen, ChevronDown, ChevronRight, ExternalLink } from "lucide-react";
+import ContactBox, { ContactLine } from "@/components/health/ContactBox";
 import HealthNow from "@/components/health/HealthNow";
-import { conditionPath, linked, shortName } from "@/health/signPages.js";
-import { SOON, howSoon, nextSign, rank } from "@/health/think.js";
-import { setReader, useReader } from "@/health/reader";
+import { Next, wrap } from "@/components/health/HealthShell";
+import Latest from "@/components/health/Latest";
+import ShareButtons from "@/components/ShareButtons";
+import { conditionPath, linked } from "@/health/signPages.js";
+import { useHealthPictures, type HealthPicture } from "@/health/pictures";
+import { SOON } from "@/health/think.js";
+import { useScrollSpy } from "@/hooks/useScrollSpy";
 import { addressOf } from "@/lib/hosts.js";
+import { updateMetaTags } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 type Row = Record<string, string & number>;
 type Block = { kind: string; text?: string; title?: string; items?: string[]; rows?: Row[] };
-type Study = { to: string; name: string; clue: string; tests: string; plan: string; topic: string };
-export type Article = { path: string; kind: string; name: string; title: string; description: string; lead: string; level: number; ids: string[]; sections: { id: string; h: string; blocks: Block[] }[]; faq: { q: string; a: string }[]; sources: { name: string; url: string }[]; related: { to: string; name: string }[]; topic?: string; study: Study[]; glance: [string, string][]; now?: string[]; likely?: { name: string; topic: string }[]; condition?: { id: string; name: string; topic: string } | null; crumb: { to: string; label: string } };
+export type Article = { path: string; kind: string; name: string; short?: string; title: string; description: string; lead: string; level: number; ids: string[]; key: string[]; names: string[]; sections: { id: string; h: string; blocks: Block[] }[]; faq: { q: string; a: string }[]; sources: { name: string; url: string }[]; related: { to: string; name: string }[]; topic?: string; now?: string[]; likely?: { id: string; name: string; topic: string; slug: string }[]; condition?: { id: string; name: string; topic: string } | null; crumb: { to: string; label: string } };
 
-export const LEVEL = ["bg-[#e3f3ea] text-[#0f5132] dark:bg-[#12372a] dark:text-[#a7e3c4]", "bg-[#e2f1f4] text-[#0b4a58] dark:bg-[#113640] dark:text-[#a5dbe8]", "bg-[#fdeeda] text-[#7a4300] dark:bg-[#402a10] dark:text-[#f6cf96]", "bg-[#fbe4e1] text-[#8c1d18] dark:bg-[#481a17] dark:text-[#f8bdb7]"];
-/** How soon care is needed, in two or three words. */
-export const Soon = ({ level, className }: { level: number; className?: string }) => <span className={cn("inline-flex shrink-0 items-center whitespace-nowrap rounded-md px-2.5 py-1 text-[0.8125rem] font-bold", LEVEL[level], className)}>{SOON[level].short}</span>;
+/** How soon care is needed, in two or three words. Only an emergency has a colour. */
+export const Soon = ({ level, className }: { level: number; className?: string }) => <span className={cn("inline-flex shrink-0 items-center whitespace-nowrap text-[0.875rem] font-bold", level === 3 ? "text-[#b3261e] dark:text-[#f8a9a1]" : "text-foreground/60", className)}>{SOON[level].short}</span>;
 
 const textLink = "font-medium text-primary underline decoration-primary/35 underline-offset-[3px] hover:decoration-primary";
 /** Text in which each disease or symptom that has a page is a link, the first time it is named. */
@@ -26,106 +29,88 @@ export function Words({ children, used }: { children: string; used: Set<string> 
 
 function Draw({ b, used }: { b: Block; used: Set<string> }) {
   if (b.kind === "p") return <p><Words used={used}>{b.text!}</Words></p>;
-  if (b.kind === "ul") return <ul className="list-disc space-y-2.5 pl-5 marker:text-primary">{b.items!.map((x) => <li key={x} className="pl-1"><Words used={used}>{x}</Words></li>)}</ul>;
-  if (b.kind === "ol") return <ol className="grid gap-3 sm:grid-cols-2">{b.items!.map((x, i) => <li key={x} className="flex gap-3 rounded-xl hx-soft px-4 py-3.5 text-base leading-snug"><span className="hx mt-px text-primary">{i + 1}</span><span><Words used={used}>{x}</Words></span></li>)}</ol>;
-  if (b.kind === "urgent") return <div className="rounded-xl bg-[#fbe4e1] px-5 py-5 text-[#6f1712] dark:bg-[#481a17] dark:text-[#fbd3cf]"><p className="flex items-center gap-2 font-bold"><TriangleAlert className="h-5 w-5" aria-hidden />{b.title}</p><ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-base">{b.items!.map((x) => <li key={x}>{x}</li>)}</ul></div>;
-  if (b.kind === "signs") return (
-    <ul className="grid gap-x-10 sm:grid-cols-2">{b.rows!.map((r) => <li key={r.name} className="flex items-center justify-between gap-4 border-b hx-line py-2.5 text-base"><Link to={r.to} className="font-medium text-primary hover:underline">{r.name}</Link><span className="flex shrink-0 items-center gap-2.5 text-[0.875rem] text-foreground/65">{r.how}<span className="flex gap-0.5" aria-hidden>{[1, 2, 3, 4, 5].map((n) => <i key={n} className={cn("h-1.5 w-2.5 rounded-sm", n <= r.w ? "bg-primary" : "bg-foreground/10")} />)}</span></span></li>)}</ul>
-  );
-  if (b.kind === "alike") return (
-    <div className="overflow-x-auto rounded-xl border hx-line"><table className="w-full min-w-[34rem] text-left text-base"><thead className="hx-soft text-[0.875rem]"><tr>{["Condition", "What is the same", "What points to it instead"].map((h) => <th key={h} className="px-5 py-3 font-bold">{h}</th>)}</tr></thead><tbody>{b.rows!.map((r) => <tr key={r.name} className="border-t hx-line align-top"><td className="px-5 py-3.5 font-bold">{r.to ? <Link to={r.to} className="text-primary hover:underline">{r.name}</Link> : r.name}</td><td className="px-5 py-3.5">{r.both}</td><td className="px-5 py-3.5">{r.other}</td></tr>)}</tbody></table></div>
-  );
+  if (b.kind === "ul" || b.kind === "ol") { const List = b.kind; return <List>{b.items!.map((x) => <li key={x}><Words used={used}>{x}</Words></li>)}</List>; }
+  if (b.kind === "urgent") return <div className="mt-6 border-l-[3px] border-[#b3261e] pl-5"><p className="font-bold text-[#b3261e] dark:text-[#f8a9a1]">{b.title}</p><ul className="mt-2">{b.items!.map((x) => <li key={x}>{x}</li>)}</ul></div>;
+  if (b.kind === "signs") return <ul className="mt-5 !list-none !pl-0 sm:columns-2 sm:gap-x-10">{b.rows!.map((r) => <li key={r.name} className="!mt-0 flex break-inside-avoid items-baseline justify-between gap-4 border-b hx-line py-2.5 text-[1.0625rem] leading-snug"><Link to={r.to} className="font-semibold text-primary hover:underline">{r.name}</Link><span className="shrink-0 text-base text-foreground/60">{r.how}</span></li>)}</ul>;
+  if (b.kind === "alike") return <div className="news-table"><table><thead><tr>{["Condition", "What is the same", "What points to it instead"].map((h) => <th key={h}>{h}</th>)}</tr></thead><tbody>{b.rows!.map((r) => <tr key={r.name}><td className="font-bold">{r.to ? <Link to={r.to} className="text-primary hover:underline">{r.name}</Link> : r.name}</td><td>{r.both}</td><td>{r.other}</td></tr>)}</tbody></table></div>;
+  if (b.kind === "causes") return <div className="mt-6">{b.rows!.map((r) => (
+    <section key={r.name} className="border-t hx-line py-6">
+      <h3 className="!mt-0 !mb-2">{r.to ? <Link to={r.to} className="hover:text-primary hover:underline">{r.name}</Link> : r.name}</h3>
+      <p>{r.what} {r.clue}</p>
+      <p className="!mt-3"><strong>What is done:</strong> {r.plan}</p>
+      {r.to && <Link to={r.to} className="mt-3 inline-flex items-center gap-1 text-base font-bold text-primary hover:underline">Read about {r.name}<ChevronRight className="h-4 w-4" aria-hidden /></Link>}
+    </section>))}</div>;
   return null;
 }
 
-/** One card of the side column. */
-export const Side = ({ title, children }: { title: string; children: ReactNode }) => <section className="border-t-[3px] border-primary pt-4"><h2 className="hx text-lg">{title}</h2><div className="mt-2.5 text-base leading-relaxed">{children}</div></section>;
+/** One part of the side column. */
+export const Side = ({ title, children }: { title: string; children: ReactNode }) => <section className="border-t border-border pt-5"><h2 className="text-lg font-bold">{title}</h2><div className="mt-2.5 text-base leading-relaxed">{children}</div></section>;
 /** Questions people ask next, each with its answer in reach. The answers are in the page from the start, for readers and search engines. */
 export function Asked({ list, used = new Set() }: { list: { q: string; a: string }[]; used?: Set<string> }) {
-  return <div className="divide-y divide-foreground/10 border-y hx-line">{list.map((f, i) => <details key={f.q} open={i === 0} className="group py-1"><summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-3.5 text-[1.0625rem] font-bold hover:text-primary [&::-webkit-details-marker]:hidden"><h3>{f.q}</h3><ChevronDown className="h-5 w-5 shrink-0 text-primary transition-transform group-open:rotate-180" aria-hidden /></summary><p className="pb-5 pr-8 text-[1.0625rem] leading-relaxed text-foreground/85"><Words used={used}>{f.a}</Words></p></details>)}</div>;
+  return <div className="divide-y divide-foreground/10 border-y hx-line">{list.map((f, i) => <details key={f.q} open={i === 0} className="group py-1"><summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-3.5 text-[1.0625rem] font-bold hover:text-primary [&::-webkit-details-marker]:hidden"><h3 className="!m-0 !text-[1.125rem] !leading-snug">{f.q}</h3><ChevronDown className="h-5 w-5 shrink-0 text-primary transition-transform group-open:rotate-180" aria-hidden /></summary><p className="pb-5 pr-8 text-[1.0625rem] leading-relaxed text-foreground/85"><Words used={used}>{f.a}</Words></p></details>)}</div>;
+}
+/** The way to the full study notes of the same subject. The Back button returns to the same place on this page. */
+export const ReadMore = ({ to, name, text = "The full notes on OmpathStudy, with pictures and practice questions" }: { to: string; name: string; text?: string }) => <a href={addressOf(to)} className="group my-10 flex items-center gap-4 rounded-2xl hx-soft px-5 py-5 no-underline sm:px-7"><BookOpen className="h-6 w-6 shrink-0 text-primary" aria-hidden /><span className="min-w-0 flex-1"><span className="hx block text-[1.125rem] leading-snug group-hover:text-primary sm:text-[1.25rem]">Read more on {name}</span><span className="mt-0.5 block text-base leading-snug text-foreground/65">{text}</span></span><ChevronRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" aria-hidden /></a>;
+
+function Figure({ picture, cover = false }: { picture: HealthPicture; cover?: boolean }) {
+  return <figure className={cover ? undefined : "my-9"}><img src={picture.src} srcSet={picture.srcSet} sizes={cover ? "(min-width: 1180px) 1116px, 100vw" : "(min-width: 1024px) 736px, 100vw"} alt={picture.caption} loading={cover ? "eager" : "lazy"} decoding="async" className={cn("w-full bg-muted object-cover", cover ? "aspect-[4/3] rounded-3xl sm:aspect-[21/9]" : "max-h-[30rem] rounded-[2rem]")} /><figcaption className="mt-2 text-[15px] leading-snug text-muted-foreground">{picture.caption} <a href={picture.page} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">Picture: {picture.credit}</a></figcaption></figure>;
 }
 
-/** One page for two readers: plain words, or the words of the ward. The choice is kept for every page. */
-export function ReaderSwitch({ className }: { className?: string }) {
-  const student = useReader() === "student";
-  return <div role="group" aria-label="Who is reading" className={cn("inline-flex rounded-full bg-white/10 p-1 text-[0.9375rem] font-bold", className)}>{([["plain", "Plain words", User], ["student", "For students", GraduationCap]] as const).map(([id, label, Icon]) => <button key={id} type="button" aria-pressed={(id === "student") === student} onClick={() => setReader(id)} className={cn("inline-flex h-9 items-center gap-2 rounded-full px-4 transition-colors", (id === "student") === student ? "bg-white text-[hsl(var(--ink))]" : "text-white/80 hover:text-white")}><Icon className="h-4 w-4" aria-hidden />{label}</button>)}</div>;
-}
-
-const GAUGE = ["#5fd0a5", "#6cc7dc", "#f3b45c", "#f27c70"];
-/** The few facts most readers came for, beside the title. */
-export function Glance({ level, rows }: { level?: number; rows: [string, string][] }) {
+/** The frame that every article of the health site shares with the question pages: title, short facts, text with the contents beside it. */
+export function ReportFrame({ path, crumb, title, lead, meta, words, cover, side, heads, children, foot, about }: { path: string; crumb: { to: string; label: string }; title: string; lead: string; meta: { title: string; description: string }; words: number; cover?: HealthPicture; side?: ReactNode; heads: { id: string; h: string }[]; children: ReactNode; foot?: ReactNode; about: string }) {
+  const spy = useScrollSpy(heads.map((h) => h.id)), url = addressOf(path);
+  useEffect(() => { updateMetaTags({ title: meta.title, description: meta.description, url, type: "article" }); }, [meta.title, meta.description, url]);
   return (
-    <div className="rounded-2xl bg-white/[0.08] px-5 py-5">
-      {level !== undefined && <div className="pb-4"><p className="hx text-[1.2rem] leading-tight" style={{ color: GAUGE[level] }}>{SOON[level].short}</p><div className="mt-2.5 grid grid-cols-4 gap-1" aria-hidden>{GAUGE.map((c, i) => <span key={c} className="h-1.5 rounded-full" style={{ background: i <= level ? GAUGE[level] : "rgb(255 255 255 / 0.16)" }} />)}</div></div>}
-      <dl className="divide-y divide-white/10">{rows.map(([k, v]) => <div key={k} className="grid grid-cols-[6.25rem_1fr] gap-3 py-2.5 text-[0.9375rem] leading-snug first:pt-0 last:pb-0"><dt className="text-white/60">{k}</dt><dd className="line-clamp-4 font-semibold">{v}</dd></div>)}</dl>
-    </div>
-  );
-}
-
-type Hit = { c: { id: string; name: string; slug: string; what: string; clue: string; level: number }; share: number };
-/** The causes, which the reader can narrow down: each sign that is ticked moves the ones that fit to the top. */
-function Finder({ ids, rows }: { ids: string[]; rows: Row[] }) {
-  const [on, setOn] = useState<string[]>([]);
-  const ask = useMemo(() => { const got: string[] = []; for (let i = 0; i < 9; i++) { const s = nextSign(ids, [], got); if (!s) break; got.push(s.id); } return got; }, [ids]);
-  const list = useMemo(() => { const all = rank([...ids, ...on]) as Hit[], names = rows.map((r) => r.name as string), kept = on.length ? all.slice(0, 5) : names.map((n) => all.find((x) => x.c.name === n)).filter((x): x is Hit => Boolean(x)), top = kept[0]?.share || 1; return kept.map((x) => ({ ...x, part: Math.max(0.05, Math.sqrt(x.share / top)) })); }, [ids, on, rows]);
-  const soon = howSoon([...ids, ...on]);
-  return (
-    <div>
-      {ask.length > 1 && <div className="rounded-2xl hx-soft px-5 py-5"><p className="text-base font-bold">What else is there? Tick it, and the list below re-orders.</p><div className="mt-3 flex flex-wrap gap-2">{ask.map((id) => { const yes = on.includes(id); return <button key={id} type="button" aria-pressed={yes} onClick={() => setOn((l) => (yes ? l.filter((x) => x !== id) : [...l, id]))} className={cn("inline-flex h-10 items-center gap-2 rounded-full border px-4 text-[0.9375rem] font-semibold transition-colors first-letter:uppercase", yes ? "border-primary bg-primary text-primary-foreground" : "hx-line bg-background hover:border-primary")}>{yes && <Check className="h-4 w-4" aria-hidden />}<span className="first-letter:uppercase">{shortName(id)}</span></button>; })}</div>{on.length > 0 && <p aria-live="polite" className="mt-4 flex flex-wrap items-center gap-3 text-base"><Soon level={soon.level} />{SOON[soon.level].title}.</p>}</div>}
-      <ol className="mt-2">{list.map((x, i) => (
-        <li key={x.c.id} className="grid grid-cols-[2rem_1fr] gap-x-3 border-b hx-line py-5 sm:grid-cols-[2.75rem_1fr]">
-          <span className={cn("hx text-[1.5rem] leading-none", i ? "text-foreground/30" : "text-primary")}>{i + 1}</span>
-          <div><div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-2"><h3 className="hx text-[1.15rem] leading-snug">{x.c.id === "growth" ? x.c.name : <Link to={conditionPath(x.c)} className="hover:text-primary hover:underline">{x.c.name}</Link>}</h3><Soon level={x.c.level} /></div>
-            <div className="mt-2.5 h-1 rounded-full bg-foreground/[0.08]" aria-hidden><div className="h-full rounded-full bg-primary transition-[width] duration-500" style={{ width: `${Math.round(x.part * 100)}%` }} /></div>
-            <p className="mt-3 text-base leading-relaxed"><span className="text-foreground/65">{x.c.what}</span> {x.c.clue}</p></div>
-        </li>))}</ol>
-    </div>
-  );
-}
-
-/** What a student needs beside the plain page. It comes from the same facts, and the long notes stay on their one page on the study site. */
-function StudyView({ page }: { page: Article }) {
-  return (
-    <section id="study" className="scroll-mt-32 rounded-2xl border-2 border-primary/60 px-5 py-6 sm:px-7">
-      <h2 className="hx text-[1.5rem] leading-tight">{page.kind === "symptom" ? "Differential diagnosis" : "In clinical words"}</h2>
-      <div className="mt-3 divide-y divide-foreground/10">{page.study.map((c) => (
-        <div key={c.name} className="py-4 text-base leading-relaxed">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-5 gap-y-1"><h3 className="font-bold">{c.name}</h3>{c.topic && <a href={addressOf(c.topic)} className="inline-flex items-center gap-1.5 text-[0.9375rem] font-bold text-primary hover:underline"><GraduationCap className="h-4 w-4" aria-hidden />Notes and MCQs</a>}</div>
-          <dl className="mt-1.5 grid gap-x-7 gap-y-1.5 sm:grid-cols-3">{[["Points to it", c.clue], ["Investigations", c.tests], ["Management", c.plan]].map(([k, v]) => <div key={k}><dt className="text-[0.875rem] font-bold text-primary">{k}</dt><dd className="leading-snug">{v}</dd></div>)}</dl>
-        </div>))}</div>
-    </section>
-  );
-}
-
-const JUMPS: Record<string, string> = { what: "Meaning", meaning: "Meaning", causes: "Find the cause", difference: "Telling them apart", care: "At home", doctor: "When to see a doctor", tests: "Tests", symptoms: "Symptoms", risk: "Who gets it", treatment: "Treatment", alike: "Look-alikes" };
-/** The page of a symptom or a condition: the answer and the facts first, then the causes to narrow down, then each question with its own heading. */
-export default function HealthArticle({ page }: { page: Article }) {
-  const used = useMemo(() => new Set([page.path]), [page.path]), student = useReader() === "student";
-  used.clear(); used.add(page.path);
-  // the first section only repeats the opening of the page, so the causes come first for the reader
-  const parts = page.kind === "symptom" ? [...page.sections].sort((a, b) => Number(b.id === "causes") - Number(a.id === "causes")) : page.sections;
-  const jumps = [...(student ? [["study", page.kind === "symptom" ? "Differential" : "In clinical words"]] : []), ...parts.map((s) => [s.id, JUMPS[s.id] ?? s.h]), ["questions", "Questions"]];
-  const h = "hx text-[1.5rem] leading-tight sm:text-[1.7rem]";
-  return (
-    <HealthShell path={page.path} about={page.name} crumb={page.crumb} here={page.name} meta={{ title: page.title, description: page.description }} title={page.name} lead={page.lead} hero={<ReaderSwitch />} side={<Glance level={page.level} rows={page.glance} />}>
-      <nav aria-label="On this page" className="sticky top-16 z-20 mt-2 border-b hx-line bg-background"><ul className={cn(wrap, "flex gap-6 overflow-x-auto [scrollbar-width:none]")}>{jumps.map(([id, l]) => <li key={id} className="shrink-0"><a href={`#${id}`} className="flex h-12 items-center text-[0.9375rem] font-bold text-foreground/75 hover:text-primary">{l}</a></li>)}</ul></nav>
-      <div className={cn(wrap, "grid gap-x-16 gap-y-12 py-9 lg:grid-cols-[minmax(0,1fr)_17.5rem]")}>
-        <article className="min-w-0">
-          <HealthNow names={page.condition ? [page.condition.name] : page.now ?? []} />
-          <div className="space-y-12">
-            {student && <StudyView page={page} />}
-            {parts.map((s) => <section key={s.id} id={s.id} className="scroll-mt-32"><h2 className={h}>{s.h}</h2><div className="mt-4 space-y-4 text-[1.0625rem] leading-[1.7] text-foreground/90">{s.blocks.map((b, i) => b.kind === "causes" ? <Finder key={page.path} ids={page.ids} rows={b.rows!} /> : s.id === "causes" ? null : <Draw key={i} b={b} used={used} />)}</div></section>)}
-            <section id="questions" className="scroll-mt-32"><h2 className={cn(h, "mb-4")}>Common questions</h2><Asked list={page.faq} used={used} /></section>
-            <section><h2 className="hx text-lg">Sources</h2><ul className="mt-2.5 space-y-1.5 text-[0.9375rem]">{page.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-baseline gap-1.5 text-primary hover:underline">{s.name}<ExternalLink className="h-3.5 w-3.5 self-center" aria-hidden /></a></li>)}</ul><p className="mt-3 text-[0.9375rem] text-foreground/65">For information. It does not replace a health worker who can examine you. <Link to="/how-we-write" className={textLink}>How we write and check</Link></p></section>
-          </div>
-        </article>
-        <aside className="space-y-9 lg:sticky lg:top-32 lg:self-start">
-          {page.topic && <a href={addressOf(page.topic)} className="group block rounded-2xl bg-primary px-5 py-5 text-primary-foreground"><GraduationCap className="h-6 w-6" aria-hidden /><span className="hx mt-3 block text-lg leading-snug">Study it in full</span><span className="mt-1 block text-[0.9375rem] leading-snug opacity-90">Notes, exam points and MCQs on OmpathStudy</span></a>}
-          <Side title="More than one symptom?"><p>Type them all and see what fits best.</p><Link to="/symptoms" state={{ ids: page.kind === "symptom" ? page.ids : [] }} className="mt-4 inline-flex h-11 items-center gap-2 rounded-lg bg-foreground/[0.07] px-5 font-bold hover:bg-foreground/[0.12]"><Search className="h-4 w-4" aria-hidden />Check my symptoms</Link></Side>
-          {page.related.length > 0 && <Side title={page.kind === "symptom" ? "Searched together" : "Similar conditions"}><ul className="space-y-2">{page.related.slice(0, 7).map((r) => <li key={r.to}><Link to={r.to} className="leading-snug text-primary hover:underline">{r.name}</Link></li>)}</ul></Side>}
-          <Link to="/get-help" className="flex items-center justify-between rounded-lg border hx-line px-4 py-3 text-base font-bold hover:border-primary">Emergency numbers<ArrowRight className="h-4 w-4 text-primary" aria-hidden /></Link>
-        </aside>
+    <article className="site-health">
+      <header className={cn(wrap, "pt-6 sm:pt-9")}>
+        <nav aria-label="You are here" className="flex flex-wrap items-center gap-1 text-base text-muted-foreground"><Link to="/health" className="hover:text-primary">Health</Link><ChevronRight className="h-4 w-4" aria-hidden /><Link to={crumb.to} className="font-bold text-primary hover:underline">{crumb.label}</Link></nav>
+        <h1 className="hx mt-4 max-w-4xl text-balance text-[2.1rem] leading-[1.08] sm:text-[3.2rem]">{title}</h1>
+        <p className="mt-4 max-w-3xl text-[1.125rem] leading-relaxed text-foreground/75 sm:text-[1.25rem]">{lead}</p>
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 pb-6"><p className="text-base text-muted-foreground"><strong className="text-foreground">OmpathStudy</strong><span aria-hidden> · </span>{Math.max(2, Math.round(words / 200))} min read<span aria-hidden> · </span><Link to="/how-we-write" className="font-bold text-primary hover:underline">How we check</Link></p><ShareButtons url={url} title={title} variant="full" /></div>
+        {cover ? <Figure picture={cover} cover /> : <hr className="hx-line" />}
+      </header>
+      <div className={cn(wrap, "pt-9 sm:pt-12 lg:grid lg:grid-cols-[minmax(0,46rem)_18rem] lg:justify-between lg:gap-16")}>
+        <div className="min-w-0">{children}<ContactBox about={about} className="mt-12" /></div>
+        <aside className="hidden lg:block print:hidden"><div className="sticky top-24 max-h-[calc(100dvh-7rem)] space-y-7 overflow-y-auto pb-4 [scrollbar-width:thin]">
+          <nav aria-label="On this page"><p className="text-lg font-bold">On this page</p><ul className="mt-2 border-l border-border">{heads.map((h) => <li key={h.id}><a href={`#${h.id}`} aria-current={spy.active === h.id ? "location" : undefined} className={cn("-ml-px block border-l-[3px] py-1.5 pl-3.5 text-base leading-snug", spy.active === h.id ? "border-primary font-bold text-primary" : "border-transparent text-foreground/75 hover:text-foreground")}>{h.h}</a></li>)}</ul></nav>
+          {side}
+        </div></aside>
       </div>
-    </HealthShell>
+      {foot && <div className={cn(wrap, "pt-14")}>{foot}</div>}
+      <div className="mt-14"><Next path={path} /></div>
+    </article>
+  );
+}
+export const InShort = ({ items }: { items: string[] }) => <section aria-label="In short" className="site-ink mb-10 rounded-3xl px-6 py-7 sm:px-9"><h2 className="hx text-[1.35rem]">In short</h2><ul className="mt-3 list-disc space-y-2.5 pl-5 marker:text-[#7fe3d3]">{items.map((k) => <li key={k} className="text-[1.0625rem] leading-relaxed">{k}</li>)}</ul></section>;
+export const Notice = ({ sources }: { sources: { name: string; url: string }[] }) => (
+  <>{sources.length > 0 && <section className="mt-12"><h2 className="hx text-[1.5rem]">Where the facts come from</h2><ul className="mt-3 space-y-2">{sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-1.5 text-[1.0625rem] text-primary hover:underline">{s.name}<ExternalLink className="mt-1.5 h-3.5 w-3.5 shrink-0" aria-hidden /></a></li>)}</ul></section>}
+    <p className="mt-8 border-l-[3px] border-primary pl-4 text-base leading-relaxed text-muted-foreground">This page is information. It does not replace a health worker who can examine you.</p></>
+);
+
+/** The page of a symptom or a condition, laid out like our question pages: the answer first, then every question with its own heading. */
+export default function HealthArticle({ page }: { page: Article }) {
+  const used = useMemo(() => new Set([page.path]), [page.path]), symptom = page.kind === "symptom";
+  used.clear(); used.add(page.path);
+  const pictures = useHealthPictures(page), [cover, ...inner] = pictures, n = page.sections.length, middle = Math.ceil(n / 2) - 1, name = page.short ?? page.name[0].toLowerCase() + page.name.slice(1);
+  // the pictures stand after the second section and further down, never beside the consultant
+  const after = inner.slice(0, 2).map((_, i) => (i ? Math.min(n - 1, middle + 2) : 1));
+  const heads = [...page.sections.map((s) => ({ id: s.id, h: s.h })), { id: "questions", h: "Common questions" }];
+  const words = JSON.stringify([page.sections, page.faq]).split(/\s+/).length;
+  return (
+    <ReportFrame path={page.path} crumb={page.crumb} title={page.name} lead={page.lead} meta={page} words={words} cover={cover} heads={heads} about={name}
+      side={<>{page.related.length > 0 && <Side title={symptom ? "Searched together" : "Similar conditions"}><ul className="space-y-2">{page.related.slice(0, 6).map((r) => <li key={r.to}><Link to={r.to} className="leading-snug hover:text-primary hover:underline">{r.name}</Link></li>)}</ul></Side>}{symptom && <Side title="More than one symptom?"><Link to="/symptoms" state={{ ids: page.ids }} className="font-bold text-primary hover:underline">Check them together</Link></Side>}</>}
+      foot={<Latest names={page.names} about={name} />}>
+      <InShort items={page.key} />
+      <HealthNow names={page.condition ? [page.condition.name] : page.now ?? []} />
+      <div className="news-body">
+        {page.sections.map((s, i) => <Fragment key={s.id}><section id={s.id} className="scroll-mt-24"><h2 className={i ? undefined : "!mt-0"}>{s.h}</h2>{s.blocks.map((b, k) => <Draw key={k} b={b} used={used} />)}</section>
+          {after.includes(i) && inner[after.indexOf(i)] && <Figure picture={inner[after.indexOf(i)]} />}
+          {i === middle && <ContactLine about={name} />}
+          {s.id === "treatment" && page.topic && <ReadMore to={page.topic} name={name} />}</Fragment>)}
+        <section id="questions" className="scroll-mt-24"><h2>Common questions</h2><Asked list={page.faq} used={used} /></section>
+      </div>
+      {symptom && (page.likely ?? []).some((c) => c.topic) && <section className="mt-12"><h2 className="hx text-[1.5rem]">Read more on the causes</h2><ul className="mt-3 divide-y divide-border border-y border-border">{page.likely!.filter((c) => c.topic).slice(0, 5).map((c) => <li key={c.id} className="flex flex-wrap items-center justify-between gap-x-5 gap-y-1 py-3.5"><Link to={conditionPath(c)} className="text-lg font-bold hover:text-primary">{c.name}</Link><a href={addressOf(`/topic/${c.topic}`)} className="inline-flex items-center gap-0.5 text-base font-semibold text-primary hover:underline">OmpathStudy notes<ChevronRight className="h-4 w-4" aria-hidden /></a></li>)}</ul></section>}
+      <Notice sources={page.sources} />
+    </ReportFrame>
   );
 }

@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 /** The times (UTC) of the jobs that matter every day, and the smaller amounts a replacement run asks for. */
 export const DAILY = {
   "questions-desk.yml": { at: ["05:00", "08:40", "12:50", "17:50"], inputs: { what: "answer" } },
-  "topics-daily.yml": { at: ["02:00", "10:00", "15:00", "20:00"], inputs: { count: "50", review: "3", deep: "3", check: "5", mcqs: "8", flashcards: "1", year_units: "1" } },
+  "topics-daily.yml": { at: ["02:00", "10:00", "15:00", "20:00"], inputs: { count: "50", review: "3", check: "5", mcqs: "8", flashcards: "1", year_units: "1" } },
   "blogs-polish.yml": { at: ["06:30", "14:00", "19:10"], inputs: { count: "40" } },
 };
 const MINUTE = 60_000, LATE = 75 * MINUTE, TOO_OLD = 300 * MINUTE;

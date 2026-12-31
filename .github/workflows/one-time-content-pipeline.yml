@@ -113,7 +113,6 @@ jobs:
             await dispatchAndWait("topics-daily.yml", {
               count: "4",
               review: "4",
-              deep: "4",
               check: "4",
               mcqs: "15",
               flashcards: "15",
