@@ -90,9 +90,9 @@ function within<T>(promise: Promise<T>, ms: number, fallback: T): Promise<T> {
   ]).finally(() => clearTimeout(timer!));
 }
 
-async function getJson<T>(url: string): Promise<T> {
+async function getJson<T>(url: string, ms = 4000): Promise<T> {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 4000);
+  const timer = setTimeout(() => controller.abort(), ms);
   try {
     const r = await fetch(url, { signal: controller.signal });
     if (!r.ok) throw new Error(String(r.status));
@@ -118,7 +118,7 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
     indexLoadedAt = Date.now();
     let request: Promise<TopicIndexItem[]>;
     request = (async () => {
-      const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+      const loaded = await getJson<TopicIndexItem[]>("/topics/index.json", 25_000).catch(() => [] as TopicIndexItem[]);
       const built = Array.isArray(loaded) ? loaded : [];
 
       // Refresh the live catalogue in the background. New Neon-published pages
@@ -182,7 +182,7 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
   if (!key) return null;
   // The alias map and live/static topic index are independent reads; fetch
   // them together so canonical resolution does not add two serial waits.
-  const [aliases, index] = await Promise.all([loadTopicAliases(), loadTopicIndex()]);
+  const [aliases, index] = await Promise.all([loadTopicAliases(), within(loadTopicIndex(), 4000, [])]); // a slow phone line must not hold the page
   const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
   const stripRepeatedAcronym = (slug: string) => {
     const parts = slug.split("-");
@@ -249,7 +249,13 @@ export async function findPublishedTopicArticle(input: string): Promise<{ id: st
 
 export function useTopicIndex(): TopicIndexItem[] | null {
   const [items, setItems] = useState<TopicIndexItem[] | null>(null);
-  useEffect(() => { let on = true; void loadTopicIndex().then((i) => on && setItems(i)); return () => { on = false; }; }, []);
+  useEffect(() => {
+    let on = true, timer: ReturnType<typeof setTimeout>;
+    // an empty list means it did not arrive: the page keeps waiting and asks again instead of saying that nothing was found
+    const read = (n = 0) => void loadTopicIndex(n > 0).then((i) => { if (!on) return; if (i.length || n >= 4) setItems(i); else timer = setTimeout(() => read(n + 1), 2000 * (n + 1)); });
+    read();
+    return () => { on = false; clearTimeout(timer); };
+  }, []);
   return items;
 }
 

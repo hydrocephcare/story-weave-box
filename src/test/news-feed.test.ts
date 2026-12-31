@@ -20,6 +20,7 @@ describe("news feed", () => {
   it("asks for a card-sized picture and leaves other addresses alone", () => {
     expect(pictureAt("https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/U%2C_2025_%2801%29.jpg/1280px-U%2C_2025_%2801%29.jpg", 500)).toBe("/api/pic?w=500&f=4%2F49%2FU%2C_2025_(01).jpg");
     expect(pictureAt("https://x.org/a.jpg", 500)).toBe("https://x.org/a.jpg");
+    expect(pictureAt("https://upload.wikimedia.org/wikipedia/commons/8/8f/India_%281%29.jpg", 500)).toBe("/api/pic?w=500&f=8%2F8f%2FIndia_(1).jpg");
   });
   it("refuses anything that is not a Commons picture", async () => {
     for (const q of ["w=500&f=../../etc/passwd", "w=9999&f=4/49/a.jpg", "w=500&f=http://x/a.jpg"]) expect((await onRequestGet({ request: new Request("https://s.test/api/pic?" + q), waitUntil: () => undefined } as never)).status).toBe(404);
