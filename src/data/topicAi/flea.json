@@ -1,123 +1,417 @@
 {
  "medical": true,
+ "clinicalScope": "Fleas as vectors of murine typhus and plague in low-resource settings",
+ "title": "Microbiology & Immunology",
  "subject": "Microbiology & immunology",
- "summary": "Fleas are blood‑feeding ectoparasites that transmit serious bacterial infections such as plague and murine typhus. Understanding their life cycle helps break transmission in low‑resource settings.",
+ "summary": "Fleas are blood-feeding ectoparasites that transmit pathogens to humans. Their medical importance lies in vectoring murine typhus and bubonic plague, particularly in East African and other low-resource hospital settings.",
  "aka": [
   "Siphonaptera",
-  "flea vector"
+  "Jiggers (Tunga penetrans)"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Xenopsylla cheopis, Ctenocephalides, Pulex irritans, Tunga penetrans"
+  },
+  {
+   "a": "Spread",
+   "b": "Vector-borne transmission of Rickettsia typhi, Yersinia pestis"
+  },
+  {
+   "a": "Key test",
+   "b": "Serology or PCR from eschar/biopsy for typhus; blood culture for plague"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Doxycycline for typhus; streptomycin or gentamicin for plague"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Fleas are small, wingless insects that live on mammals and birds. They bite to obtain blood and can move quickly between hosts, making them efficient disease vectors.",
+   "h": "Classification and overview",
+   "p": "Fleas are obligate blood-feeding insects that serve as vectors for several human pathogens. Their medical significance derives from transmitting Rickettsia typhi (murine typhus) and Yersinia pestis (bubonic plague), particularly where sanitation and vector control are limited.",
    "b": [
-    "Order: Siphonaptera",
-    "Key genera: Xenopsylla, Ctenocephalides, Pulex, Tunga"
+    "Order Siphonaptera: over 2,500 described species worldwide",
+    "Xenopsylla cheopis: primary vector of plague and murine typhus",
+    "Ctenocephalides felis/canis: cat and dog fleas, source of Bartonella henselae",
+    "Pulex irritans: human flea, causes allergic dermatitis and secondary infection",
+    "Tunga penetrans: jigger flea, gravid female burrows into skin of feet",
+    "Flea-borne pathogens endemic in tropical and subtropical regions"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Adult fleas have laterally compressed bodies, strong hind legs for jumping, and piercing‑sucking mouthparts. Larvae lack legs and feed on organic debris, not blood.",
+   "h": "Morphology and structure",
+   "p": "Fleas have a laterally compressed body covered in backward-directed spines and setae. They lack wings but possess powerful hind legs adapted for jumping. The exoskeleton provides desiccation resistance, essential for survival in environmental habitats between hosts.",
    "b": [
-    "Eggs ~0.5 mm, laid on host or in host environment",
-    "Larvae develop in dark, humid debris",
-    "Pupae in silken cocoons; emergence triggered by temperature, CO₂, vibrations"
+    "Body flattened side-to-back: adaptation for moving through hair or feathers",
+    "Posterior legs enlarged: jump distances up to 50 times body length",
+    "Sclerotized mouthparts: adapted for piercing skin and blood-feeding",
+    "Spines and setae: point backward, aid attachment to host",
+    "No wings: obligate parasites, dispersal via host movement",
+    "Complete metamorphosis: egg, larva, pupa, adult stages"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Females lay eggs in the host’s environment; eggs hatch into larvae that consume organic matter and flea feces containing partially digested blood. Pupation occurs in a cocoon; adults emerge and seek a host for a blood meal.",
+   "h": "Virulence factors",
+   "p": "Fleas transmit pathogens through bite inoculation and contaminated feces. Key virulence mechanisms involve pathogen survival within the flea vector and host immune evasion. Pathogens block or disrupt flea midgut barriers to facilitate transmission to new hosts.",
    "b": [
-    "Egg → larva (5‑10 days, temperature dependent)",
-    "Larva → pupa (4‑12 days)",
-    "Pupa → adult (1‑2 days after stimulus)",
-    "Adults live 2‑3 weeks, longer in cool climates"
+    "Rickettsia typhi: survives and replicates in flea midgut epithelium",
+    "Yersinia pestis: blocks proventriculus, causing regurgitation during blood-feeding",
+    "Pathogen-laden feces deposited on skin: entry through scratch or mucous membrane",
+    "Salivary anticoagulants: facilitate blood-feeding, may transmit infection",
+    "Host inflammatory response: causes pruritus, secondary bacterial superinfection",
+    "Flea life cycle duration: temperature-dependent, faster transmission in warm climates"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Fleas act as mechanical or biological vectors for several zoonoses. The most clinically important are plague (Yersinia pestis) and murine typhus (Rickettsia typhi). They also transmit Bartonella henselae, Dipylidium caninum, and cause allergic dermatitis.",
+   "h": "Transmission and epidemiology",
+   "p": "Fleas acquire pathogens from reservoir animals and transmit to humans through biting or fecal contamination. Endemic in areas with rodent infestations, poor housing, and limited vector control. Human infection occurs incidentally when fleas infest living spaces or when handling infected animals.",
    "b": [
-    "Plague: flea bite → inoculation of Y. pestis; presents as bubonic, septicemic, or pneumonic forms",
-    "Murine typhus: R. typhi transmitted via flea feces; fever, rash, headache",
-    "Bartonella henselae: cat‑scratch disease; flea serves as reservoir in cats"
+    "Murine typhus (Rickettsia typhi): rodent reservoir, flea vector cycle maintained in nature",
+    "Bubonic plague (Yersinia pestis): rat reservoir, Oriental rat flea (X. cheopis) primary vector",
+    "Transmission to humans: bite, contamination of bite wound or conjunctiva with flea feces",
+    "Endemic regions: sub-Saharan Africa, South America, Southeast Asia urban slums",
+    "Risk factors: overcrowding, poor sanitation, rodent infestations, seasonal rainfall",
+    "Incubation period: typhus 6-14 days, plague 2-6 days after infectious bite"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is guided by exposure history, vector presence, and compatible syndrome. Laboratory confirmation varies by pathogen.",
+   "h": "Pathogenesis and host response",
+   "p": "A flea is a wingless blood-sucking insect whose bite injects saliva into skin. Saliva proteins trigger local inflammation and, in sensitised hosts, IgE-mediated itch and wheals.",
    "b": [
-    "Plague: Gram stain of bubo aspirate, culture, rapid antigen test, PCR",
-    "Murine typhus: Serology (IgM/IgG rise), PCR on blood",
-    "Bartonella: Serology or PCR from lymph node tissue"
+    "Adult flea takes a blood meal and injects anticoagulant saliva into the dermis.",
+    "Saliva antigens activate mast cells, releasing histamine and causing wheal and flare.",
+    "Repeated bites cause sensitisation and papular urticaria with intense itching.",
+    "Scratching breaks skin, permitting secondary bacterial infection such as impetigo.",
+    "Flea faeces scratched into skin can transmit Rickettsia typhi causing murine typhus.",
+    "Infested animals serve as reservoirs; fleas move between hosts and humans."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Most flea bites cause small itchy red bumps, often in clusters on exposed skin. Heavy infestation or allergy can produce widespread papules and secondary infection.",
+   "b": [
+    "Bites appear as grouped erythematous papules, commonly on lower legs and ankles.",
+    "Papular urticaria shows crops of itchy wheals that persist for days.",
+    "Linear bite clusters may follow clothing lines or skin folds.",
+    "Tunga penetrans causes a white nodule with a central black punctum on the foot.",
+    "Secondary infection presents as crusted impetigo or painful cellulitis.",
+    "Severe allergy may cause generalised urticaria or rarely anaphylaxis."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis is usually clinical from bite morphology and exposure history. Laboratory tests are used mainly to identify secondary infection or specific flea-borne disease.",
+   "b": [
+    "Inspect skin for grouped papules, wheals, or a burrowed jigger with central punctum.",
+    "Identify the flea or flea dirt to confirm vector exposure.",
+    "Skin swab culture guides treatment if impetigo or cellulitis is suspected.",
+    "Blood tests are not needed for uncomplicated flea bite reactions.",
+    "Serology supports diagnosis of murine typhus or plague when systemic illness occurs.",
+    "Eosinophilia may occur with heavy or chronic infestation."
    ],
    "t": [
     {
-     "a": "Bubo aspirate Gram stain",
-     "b": "Does the sample show bipolar‑staining gram‑negative rods? Positive suggests Y. pestis; start plague therapy."
+     "a": "Skin swab culture",
+     "b": "Identifies causative organism and guides antibiotic choice in secondary infection."
     },
     {
-     "a": "Rickettsial serology (IgM/IgG)",
-     "b": "Is there a four‑fold rise in titer? Confirms murine typhus; initiate doxycycline."
+     "a": "Serology for Rickettsia typhi",
+     "b": "Fourfold titre rise confirms recent murine typhus infection."
     },
     {
-     "a": "PCR for Bartonella from lymph node",
-     "b": "Is Bartonella DNA detected? Supports cat‑scratch disease; treat with azithromycin."
+     "a": "Blood eosinophil count",
+     "b": "Supports chronic or heavy infestation but is nonspecific."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Management targets the pathogen first, then the flea infestation. Antibiotics are chosen for efficacy, oral availability, and safety in pregnancy and children.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Uncomplicated bites need symptomatic relief only; secondary bacterial infection requires antibiotics based on local resistance patterns. Remove embedded Tunga penetrans intact and disinfect the site.",
    "b": [
-    "Plague: streptomycin or gentamicin; alternatives ciprofloxacin or doxycycline if aminoglycosides unavailable",
-    "Bartonella henselae: azithromycin; doxycycline if severe"
+    "Oral antihistamines reduce itch from histamine-mediated wheals.",
+    "Topical corticosteroids reduce local inflammation but avoid on infected skin.",
+    "Clean and cover excoriated lesions to prevent bacterial superinfection.",
+    "Extract Tunga penetrans whole under sterile technique; leaving fragments causes granuloma.",
+    "Treat impetigo with topical or oral antibiotics according to local guidelines.",
+    "Prevent recurrence by treating infested animals and improving household hygiene."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams and clinical practice.",
+   "h": "Resistance",
+   "p": "Flea-borne pathogens have evolved mechanisms to evade host immune responses and antimicrobial drugs, complicating treatment in low-resource settings. Understanding resistance patterns is critical for selecting effective therapy.",
    "b": [
-    "Oriental rat flea (Xenopsylla cheopis) = classic plague vector",
-    "Flea feces, not bite, often transmit Rickettsia typhi",
-    "Control: environmental cleaning, insecticide‑treated bedding, host treatment with topical flea products"
+    "Xenopsylla cheopis vectors develop insecticide resistance to pyrethroids",
+    "Rickettsia typhi shows intrinsic resistance to many common antibiotics",
+    "Plague Yersinia pestis acquires plasmid-mediated streptomycin resistance",
+    "Flea saliva contains immunomodulatory proteins that dampen host immunity",
+    "Biofilm formation on flea midgut blocks pathogen transmission blocking",
+    "Repeated antibiotic exposure selects for resistant bacterial subpopulations"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Effective control requires integrated approaches targeting flea vectors, animal reservoirs, and human behaviour to interrupt disease transmission cycles.",
+   "b": [
+    "Primary: Environmental sanitation and flea population reduction",
+    "Secondary: Early case detection and prompt antimicrobial treatment",
+    "Tertiary: Disability limitation and rehabilitation of chronic complications",
+    "Vaccination: No human flea-borne disease vaccines currently licensed",
+    "Screening: Serology for typhus in febrile patients with eschar exposure",
+    "Public health: Rodent control, flea bite prevention education, insecticide-treated nets"
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Untreated or severe flea-borne infections can progress to life-threatening multisystem involvement, particularly in malnourished or immunocompromised patients.",
+   "b": [
+    "Murine typhus: Pneumonia, hepatitis, and meningoencephalitis in severe cases",
+    "Bubonic plague: Septicaemic spread and disseminated intravascular coagulation",
+    "Tungiasis: Secondary bacterial infection and ulceration from jigger fleas",
+    "Allergic dermatitis: Chronic pruritus and secondary impetigo from Pulex irritans",
+    "Flea-borne rickettsioses: End-organ damage if treatment delayed beyond 8 days",
+    "Lymphadenopathy: Persistent and may mimic malignant lymphadenopathy"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners frequently present flea-associated syndromes and expect students to recognise vector exposure, interpret key investigations, and initiate appropriate therapy.",
+   "b": [
+    "Identify eschar as pathognomonic for flea-borne rickettsial infection",
+    "Recall flea life cycle: eggs in debris, larvae feed on adult flea faeces",
+    "First-line doxycycline for both murine typhus and bubonic plague",
+    "Serology (IgG/IgM) confirms typhus but has delayed antibody response",
+    "Chest X-ray may show infiltrates in typhus pneumonia complicating course",
+    "Exposure history: sleeping on floor, rodent contact, rural residence"
+   ],
+   "t": [
+    {
+     "a": "Flea identification",
+     "b": "Xenopsylla cheopis vector for plague and murine typhus; Ctenocephalides for Bartonella and tapeworms"
+    },
+    {
+     "a": "Rash distribution",
+     "b": "Murine typhus: macular rash starting on trunk, sparing palms/soles; epidemic typhus: more generalised"
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "High fever with painful swollen lymph nodes after flea exposure (possible plague)",
-  "Sudden onset fever, rash, and headache in a patient with rodent/flea contact (murine typhus)",
-  "Severe abdominal pain and vomiting in a child with flea‑infested pets (possible intestinal tapeworm complications)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can a flea bite directly transmit plague?",
-   "a": "Yes; Y. pestis multiplies in the flea’s foregut and is regurgitated into the bite wound."
+   "q": "How do fleas transmit murine typhus and plague?",
+   "a": "Fleas acquire rickettsia or yersinia from infected rodents; infected flea feces rubbed into bite wound or mucous membranes transmits disease."
   },
   {
-   "q": "Why is doxycycline preferred for murine typhus?",
-   "a": "It is highly effective, inexpensive, and works in both adults and children."
+   "q": "What is the key diagnostic feature of flea-borne murine typhus?",
+   "a": "Sudden high fever, headache, and a maculopapular rash that often spares the palms and soles, sometimes with an eschar at the bite site."
   },
   {
-   "q": "What environmental measures reduce flea‑borne disease?",
-   "a": "Regular vacuuming, washing bedding at high temperature, and treating pets with approved flea control products."
+   "q": "Which flea species is the main vector for plague in East Africa?",
+   "a": "Xenopsylla cheopis, the rat flea, which transmits Yersinia pestis to humans via bite or contaminated feces."
   }
  ],
  "exam": [
-  "Explain the flea life cycle and why interrupting the larval stage is crucial for control.",
-  "Describe the clinical presentation and diagnostic steps for bubonic plague transmitted by Xenopsylla cheopis.",
-  "List the first‑line antibiotic regimens for plague and murine typhus and justify their selection."
+  "What is the typical clinical presentation of murine typhus acquired via flea bite — key features to recognise? — Sudden high fever, severe headache, myalgia, and a non-pruritic maculopapular rash that often spares palms and soles; an eschar may be present at the bite site.",
+  "Which flea species is the primary vector for plague transmission to humans in East African settings and why? — Xenopsylla cheopis, the rat flea, because it readily bites humans and transmits Yersinia pestis via infected flea feces entering the bite wound or mucous membranes.",
+  "Why is streptomycin or gentamicin preferred over doxycycline as first-line treatment for severe plague in resource-limited settings? — Streptomycin and gentamicin achieve high tissue concentrations in plague and are effective in patients who cannot tolerate doxycycline; doxycycline is an alternative but not first choice for severe disease.",
+  "Describe the life cycle stage at which flea larvae must feed on blood to develop successfully and the source of that blood. — Larvae must feed on partly digested blood meal regurgitated from adult fleas or their feces; this is essential for larval development from egg to pupa.",
+  "What cutaneous condition is caused by Tunga penetrans and how does the gravid female present in the skin? — Tunga penetrans ('jigger') causes intense inflammation; the gravid female burrows into the skin, typically on the feet, forming a visible black dot and discharging eggs.",
+  "How does murine typhus differ from epidemic typhus in terms of vector and reservoir? — Murine typhus is transmitted by fleas (Xenopsylla cheopis) with rats as the main reservoir; epidemic typhus is louse-borne with humans as the reservoir.",
+  "What diagnostic test is most useful for confirming acute murine typhus in the first week of illness and why? — IgM immunofluorescence assay or PCR on acute-phase blood; antibodies rise later, so early PCR or seroconversion in paired sera is key.",
+  "Which sign differentiates bubonic plague from other causes of acute febrile illness with lymphadenopathy in endemic areas? — Painful, tender, fluctuant inguinal or axillary lymphadenopathy (bubo) with overlying skin changes, distinct from lymphadenitis from other infections.",
+  "Why is avoidance of corticosteroids recommended in the management of suspected typhus in low-resource hospitals? — Corticosteroids may worsen outcomes in rickettsial infections by suppressing the immune response; supportive care and appropriate antibiotics are the mainstay.",
+  "What is the recommended duration of antibiotic therapy for uncomplicated murine typhus and how is response monitored? — Doxycycline for 7 days; clinical improvement within 24-48 hours and defervescence confirm adequate treatment.",
+  "Describe the public health measure to control flea-borne disease transmission in households with rodent infestations. — Rodent control, flea insecticide treatment of premises, and use of repellents or protective clothing to prevent flea bites."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old man presents with a 3-day history of high fever, severe headache, and a maculopapular rash that started on his trunk and spread to his limbs. He reports sleeping in a crowded, poorly ventilated room with several stray cats. Which flea species is the most likely vector for the causative organism?",
+   "o": [
+    "Ctenocephalides canis",
+    "Ctenocephalides felis",
+    "Pulex irritans",
+    "Xenopsylla cheopis",
+    "Tunga penetrans"
+   ],
+   "a": 1,
+   "e": "Ctenocephalides felis is the cat flea, the primary vector for Rickettsia typhi (murine typhus) and Bartonella henselae (cat scratch disease). C. canis is the dog flea. P. irritans is the human flea. X. cheopis is the oriental rat flea, the primary vector for Yersinia pestis (plague). T. penetrans is the jigger flea."
+  },
+  {
+   "q": "A 7-year-old child presents with a pruritic, erythematous papule on the forearm. The lesion has a central black eschar. The child has a pet dog that was recently infested with fleas. Which organism is most likely responsible for this presentation?",
+   "o": [
+    "Francisella tularensis",
+    "Rickettsia typhi",
+    "Yersinia pestis",
+    "Bartonella henselae",
+    "Bacillus anthracis"
+   ],
+   "a": 3,
+   "e": "Bartonella henselae is the causative agent of cat scratch disease, which classically presents with a papule and an eschar at the inoculation site. F. tularensis causes tularemia, which can present with an ulceroglandular form. R. typhi causes murine typhus. Y. pestis causes plague. B. anthracis causes anthrax."
+  },
+  {
+   "q": "A 35-year-old woman presents with a 2-week history of fever, chills, and a non-pruritic, macular rash that has now evolved into a maculopapular rash. She lives in a slum area with poor sanitation. Which flea species is the most likely vector for the causative organism?",
+   "o": [
+    "Ctenocephalides canis",
+    "Pulex irritans",
+    "Xenopsylla cheopis",
+    "Tunga penetrans",
+    "Ctenocephalides felis"
+   ],
+   "a": 1,
+   "e": "Pulex irritans is the human flea, which is the primary vector for Rickettsia typhi (murine typhus). C. canis and C. felis are cat and dog fleas, respectively. X. cheopis is the oriental rat flea, the vector for plague. T. penetrans is the jigger flea."
+  },
+  {
+   "q": "A 45-year-old man presents with a painful, swollen inguinal lymph node. He has a history of flea bites on his legs. Which organism is most likely responsible for this presentation?",
+   "o": [
+    "Yersinia pestis",
+    "Rickettsia typhi",
+    "Bartonella henselae",
+    "Francisella tularensis",
+    "Plasmodium falciparum"
+   ],
+   "a": 2,
+   "e": "Bartonella henselae is the causative agent of cat scratch disease, which classically presents with a tender, swollen lymph node (lymphadenopathy) at the site of inoculation or regional lymph nodes. Y. pestis causes bubonic plague, which presents with tender, swollen lymph nodes (buboes). R. typhi causes murine typhus, which does not typically cause lymphadenopathy."
+  },
+  {
+   "q": "A 10-year-old child presents with a 2-week history of fever, abdominal pain, and diarrhea. A stool sample is sent for ova and parasite examination. Which flea species is the most likely vector for the causative organism?",
+   "o": [
+    "Ctenocephalides canis",
+    "Pulex irritans",
+    "Xenopsylla cheopis",
+    "Tunga penetrans",
+    "Ctenocephalides felis"
+   ],
+   "a": 4,
+   "e": "Ctenocephalides felis is the cat flea, which is an intermediate host for the tapeworms Dipylidium caninum and Hymenolepis diminuta. The larval fleas ingest the tapeworm eggs, and the adult flea can transmit the infection to a new host when it bites. P. irritans is the human flea. X. cheopis is the oriental rat flea. T. penetrans is the jigger flea."
+  },
+  {
+   "q": "A 30-year-old man presents with a painful, swollen toe. On examination, a small, black, embedded object is visible in the dermis of the toe. The patient reports that he walked barefoot in a grassy area. Which flea species is responsible for this presentation?",
+   "o": [
+    "Ctenocephalides canis",
+    "Pulex irritans",
+    "Xenopsylla cheopis",
+    "Tunga penetrans",
+    "Ctenocephalides felis"
+   ],
+   "a": 3,
+   "e": "Tunga penetrans is the jigger flea, also known as the chigoe flea. The gravid female burrows into the skin, usually of the feet, and deposits eggs in the dermis. This causes a painful, swollen lesion. P. irritans is the human flea. X. cheopis is the oriental rat flea. C. canis and C. felis are cat and dog fleas, respectively."
+  },
+  {
+   "q": "A 35-year-old traveler returns from rural Kenya with 2 weeks of high fever, headache, and a maculopapular rash. Exam reveals an eschar on the ankle. Which flea-borne disease is most likely?",
+   "o": [
+    "Lymphatic filariasis",
+    "Murine typhus",
+    "Onchocerciasis",
+    "Visceral leishmaniasis",
+    "Yellow fever"
+   ],
+   "a": 1,
+   "e": "Murine typhus (Rickettsia typhi) classically presents with abrupt high fever, headache, and maculopapular rash, often with an eschar at the bite site. Lymphatic filariasis causes lymphoedema, not acute fever with eschar. Onchocerciasis causes skin nodules and eye disease. Visceral leishmaniasis features fever and organomegaly without rash. Yellow fever causes jaundice and haemorrhage."
+  },
+  {
+   "q": "Which flea species is the primary vector for endemic (murine) typhus in East Africa?",
+   "o": [
+    "Pulex irritans",
+    "Ctenocephalides canis",
+    "Xenopsylla cheopis",
+    "Tunga penetrans",
+    "Pulex simulans"
+   ],
+   "a": 2,
+   "e": "Xenopsylla cheopis, the rat flea, is the principal vector of Rickettsia typhi, the cause of murine typhus. Pulex irritans is the human flea and causes allergic dermatitis but not typhus. Ctenocephalides species are cat/dog fleas. Tunga penetrans causes tungiasis."
+  },
+  {
+   "q": "A 5-year-old child in a slum settlement presents with fever, lymphadenopathy, and a non-healing ulcer on the foot. What is the most likely flea-related complication?",
+   "o": [
+    "Cutaneous larva migrans",
+    "Tungiasis with secondary infection",
+    "Buruli ulcer",
+    "Leprosy reaction",
+    "Dengue coagulopathy"
+   ],
+   "a": 1,
+   "e": "Tunga penetrans (jigger) burrows into the skin, usually the feet, causing a painful ulceration and secondary bacterial infection. Cutaneous larva migrans is caused by animal hookworms. Buruli ulcer is Mycobacterium ulcerans. Leprosy presents with anaesthetic patches."
+  },
+  {
+   "q": "A patient with murine typhus presents with fever and rash. Which finding would most strongly support this diagnosis?",
+   "o": [
+    "Positive Widal test",
+    "Four-fold rise in Rickettsia typhi IgG on convalescent serum",
+    "Peripheral eosinophilia >1500/mm³",
+    "Hyperglycemia >11 mmol/L",
+    "Pulmonary infiltrates on chest X-ray"
+   ],
+   "a": 1,
+   "e": "A four-fold rise in specific IgG antibodies between acute and convalescent phase serum is the serological standard for confirming murine typhus. Widal test is for typhoid fever. Eosinophilia suggests parasitic infection. Hyperglycemia and pulmonary infiltrates are non-specific."
+  },
+  {
+   "q": "Which statement accurately describes the life cycle requirement for flea larvae to develop into pupae?",
+   "o": [
+    "Larvae feed exclusively on adult flea blood meals",
+    "Larvae require partly digested blood meal regurgitated from adults or their feces",
+    "Larvae are free-living predators of other insects",
+    "Larvae require soil pH >7.5 to survive",
+    "Larvae metamorphose immediately after hatching"
+   ],
+   "a": 1,
+   "e": "Flea larvae cannot successfully develop feeding only on general organic debris; they must consume partly digested blood meal regurgitated from adult fleas or present in adult flea feces. This specific nutritional requirement is essential for larval-pupal transformation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the life cycle of Xenopsylla cheopis emphasizing the nutritional requirement of the larval stage",
+   "marks": 5,
+   "answer": "Eggs are laid in host bedding or dust and fall off the adult. Larvae hatch and live in the debris; they cannot develop on pure organic matter alone. They must ingest partially digested blood or flea feces containing blood proteins to obtain essential nutrients. After several molts they spin a silken cocoon and pupate for 4‑12 days (average 7‑8). The adult emerges, seeks a warm‑blooded host and feeds within minutes. Temperature and host cues influence the duration of each stage."
+  },
+  {
+   "q": "What clinical syndrome is most commonly associated with flea bites in East African hospitals and how is it diagnosed?",
+   "marks": 5,
+   "answer": "Allergic flea dermatitis is the common syndrome. Patients present with pruritic papules or urticarial plaques on exposed skin, often with excoriations. Diagnosis is clinical, based on history of flea exposure and typical lesions; skin scrapings are negative for parasites. A skin biopsy may show a perivascular lymphocytic infiltrate with eosinophils, confirming a hypersensitivity reaction."
+  },
+  {
+   "q": "Explain why flea control is essential in preventing plague outbreaks in low‑resource settings",
+   "marks": 5,
+   "answer": "Plague is transmitted by Xenopsylla cheopis carrying Yersinia pestus. Fleas acquire the bacteria from infected rodents and inoculate humans during a blood meal. Controlling fleas reduces the vector‑host contact, breaking the transmission cycle. In low‑resource hospitals, rodent control, insecticide‑treated bedding, and regular flea combing of patients and staff lower the risk of sudden plague clusters."
+  },
+  {
+   "q": "List two zoonotic pathogens transmitted by fleas and a key preventive measure for each",
+   "marks": 5,
+   "answer": "Rickettsia typhi – murine typhi; prevent by rodent control and use of insecticide‑treated clothing. Bartonella henselae – cat‑scratch disease; prevent by regular flea treatment of cats and avoiding flea bites on humans."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the medical importance of fleas, covering vector‑borne diseases, life cycle, clinical manifestations of flea bites, investigations and management strategies (20 marks)",
+   "marks": 20,
+   "answer": "**Vector‑borne diseases (5 marks)** Fleas transmit several zoonoses. Xenopsylla cheopis is the principal vector of Yersinia pestis, causing bubonic plague; it also spreads Rickettsia typhi, the agent of murine typhus. Ctenocephalides felis and C. canis transmit Bartonella henselae (cat‑scratch disease) and serve as intermediate hosts for Dipylidium caninum and Hymenolepis diminuta. Awareness of these agents guides surveillance in endemic regions. **Life cycle and control points (5 marks)** Eggs are deposited in host bedding or surrounding dust and fall to the floor. Larvae develop in the debris, requiring partially digested blood or flea feces for nutrition. After several molts they spin a silken cocoon and pupate for 4‑12 days (average 7‑8). Adults emerge, seek a warm‑blooded host and feed within minutes. Interrupting any stage—environmental cleaning, dust removal, insecticide application to bedding, and regular host grooming—reduces flea populations. **Clinical manifestations of flea bites (4 marks)** The most frequent presentation is allergic flea dermatitis: pruritic papules, urticarial plaques, and excoriations on exposed areas. In severe hypersensitivity, bullae may form. Tunga penetrans (jigger) burrows into the foot, causing a painful nodule with a central punctum and secondary infection. Human flea (Pulex irritans) can provoke chronic allergic dermatitis. **Investigations (3 marks)** Diagnosis of flea‑borne disease is clinical, supported by exposure history. Skin scrapings are negative for parasites; a skin biopsy shows perivascular lymphocytes with eosinophils. Serology (IgM/IgG) confirms Rickettsia typhi or Bartonella infection. Blood cultures identify Yersinia pestis during plague outbreaks. Flea identification from collected specimens uses morphological keys. **Management and complications (3 marks)** Treat allergic dermatitis with topical corticosteroids and antihistamines; severe cases may need short oral steroids. Secondary bacterial infection requires appropriate antibiotics. Plague demands immediate parenteral streptomycin or gentamicin; murine typhus responds to doxycycline. Preventive measures include environmental de‑infestation, regular flea treatment of pets, rodent control, and use of insecticide‑treated bed nets in endemic hospitals. Complications include septicemia from plague, chronic skin scarring, and secondary cellulitis from jigger burrows."
+  },
+  {
+   "q": "Explain the role of fleas in the epidemiology of murine typhus and outline a comprehensive control programme suitable for a low‑resource East African hospital (20 marks)",
+   "marks": 20,
+   "answer": "**Epidemiology of murine typhus (6 marks)** Murine typhus is caused by Rickettsia typhi, transmitted primarily by Xenopsylla cheopis. Infected rodents harbour the bacteria; fleas acquire it while feeding on rodent blood. The organism multiplies in the flea’s gut and is excreted in feces. Humans become infected when flea feces are scratched into skin abrasions or inhaled as aerosolised particles. Outbreaks peak in warm, humid seasons when flea reproduction is rapid. Hospital staff and patients are at risk in overcrowded wards with poor sanitation and rodent infestation. **Surveillance (3 marks)** Implement passive case detection: record febrile patients with rash and a history of flea exposure. Conduct periodic flea trapping in wards and surrounding community to assess infestation levels. Use serology (IgM) for confirmation during suspected clusters. **Environmental control (5 marks)** 1. Reduce rodent harbourage: seal cracks, store food in rodent‑proof containers, and maintain clean waste disposal. 2. Apply residual insecticide (e.g., pyrethroid powder) to bedding, floor cracks and perimeters of patient rooms. 3. Perform weekly vacuuming of bedding and dust to remove eggs and larvae. 4. Use low‑cost flea traps (sticky cards with attractant) to monitor adult populations. **Host‑directed measures (3 marks)** Provide all patients and staff with long‑sleeved clothing and insecticide‑treated socks where feasible. Encourage regular bathing and use of mild soap to remove flea debris. Treat domestic animals in the hospital compound with affordable topical flea powders. Educate clinicians to consider typhus in any undifferentiated fever with rash and flea exposure. **Education and sustainability (1 mark)** Conduct brief training sessions for ward cleaners, nurses and community health workers on flea identification, safe insecticide handling and the importance of rodent control. Provide illustrated posters in local languages. **Monitoring and evaluation (0 marks – implicit)** Record flea counts before and after interventions; track incidence of murine typhus cases quarterly to assess programme impact. Adjust insecticide rotation to prevent resistance. **Overall impact (0 marks – implicit)** A coordinated programme reduces flea burden, interrupts Rickettsia transmission, lowers febrile illness rates, and improves overall ward hygiene, aligning with the resource constraints of East African hospitals."
+  }
  ],
  "related": [
-  "Rodent control",
-  "Rickettsial diseases",
-  "Yersinia pestis",
+  "Typhus (Rickettsia)",
+  "Tularemia (Francisella tularensis)",
   "Bubonic plague",
-  "Vector‑borne disease surveillance",
-  "Insecticide resistance"
+  "Murine typhus",
+  "Epidemic typhus",
+  "Cat scratch disease (Bartonella henselae)",
+  "Dipylidium caninum infection",
+  "Hymenolepis diminuta infection"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

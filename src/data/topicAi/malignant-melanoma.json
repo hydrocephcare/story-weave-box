@@ -1,166 +1,446 @@
 {
  "medical": true,
- "title": "Malignant Melanoma",
- "subject": "Surgery",
- "summary": "Malignant melanoma is a skin cancer arising from melanocytes. Diagnosis relies on clinical ABCDE criteria and histology; staging follows the AJCC system. Management is surgical excision with appropriate margins, supplemented by adjuvant therapy when indicated.",
+ "clinicalScope": "Malignant melanoma, a skin tumour in young adults and fair-skinned populations",
+ "title": "Malignant Melanoma Surgery",
+ "summary": "Melanoma is a malignant skin tumour from melanocytes. It often presents as a changing pigmented lesion; early excision saves lives.",
  "aka": [
-  "Skin melanoma"
+  "Melanoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Melanocytes in epidermis"
+  },
+  {
+   "a": "Red flag",
+   "b": "Change in size, shape or colour"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Excisional biopsy histology"
+  },
+  {
+   "a": "Treatment",
+   "b": "Surgical excision with margins"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A malignant proliferation of melanocytes that can arise anywhere pigmented skin is present. Diagnosis is clinical (ABCDE) plus confirmatory biopsy with histopathology.",
+   "h": "Definition and classification",
+   "p": "Melanoma is a malignant neoplasm of melanocytes, the pigment-producing cells derived from the neural crest. It is classified by clinical and histological features into four main subtypes based on growth pattern and location.",
    "b": [
-    "Asymmetry, Border irregularity, Color variation, Diameter >6 mm, Evolution over time",
-    "Excisional or incisional biopsy with 1‑2 mm margins for histology"
+    "Arises from melanocytes in the basal layer of epidermis",
+    "Four main subtypes: superficial spreading, nodular, lentigo maligna, acral lentiginous",
+    "Superficial spreading is most common, often on trunk in fair-skinned",
+    "Nodular grows vertically faster and presents as a raised lump",
+    "Lentigo maligna occurs on sun-damaged face in older patients",
+    "Acral lentiginous affects palms, soles and nail units in all skin types"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging uses the AJCC 8th edition TNM system, incorporating tumor thickness (Breslow), ulceration, and nodal/metastatic spread.",
+   "h": "Epidemiology and risk factors",
+   "p": "Melanoma incidence rises with UV exposure and fair skin phenotype. In East Africa, it is less common than in Europe but occurs, often on non-sun-exposed sites.",
    "b": [
-    "T1: ≤1 mm, T2: 1.01‑2 mm, T3: 2.01‑4 mm, T4: >4 mm; each subdivided by ulceration",
-    "N0‑N3 based on number and size of nodal metastases",
-    "M0‑M1 based on distant metastasis (skin, lung, brain, liver, bone)"
+    "Higher incidence in fair-skinned populations living near equator",
+    "East Africa: lower overall rate but rising awareness of cutaneous types",
+    "Major risk: intense intermittent UV exposure and sunburn history",
+    "Personal or family history of melanoma increases future risk",
+    "Many East African cases present on palms, soles or mucosal surfaces",
+    "Immunosuppression and genetic pigmentation disorders are additional risks"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most melanomas are sporadic, driven by UV‑induced DNA damage; hereditary syndromes are less common but important in low‑resource settings.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "Melanoma often arises from a pre-existing melanocytic naevus, but can de novo. Stepwise genetic changes in melanocytes drive malignant transformation.",
    "b": [
-    "Chronic intense UV exposure, especially intermittent sunburns in childhood",
-    "Fair skin (Fitzpatrick I‑II), light hair/eyes, many nevi",
-    "Familial atypical mole syndrome (CDKN2A mutation)",
-    "Immunosuppression (HIV, organ transplant)",
-    "Chronic arsenic exposure from contaminated water"
+    "Arises from melanocytes, often from a changing naevus or de novo",
+    "Common precursor: dysplastic naevus or atypical mole",
+    "Key mutations: BRAF V600E in ~50% of cutaneous melanomas",
+    "CDKN2A tumour suppressor inactivation promotes progression",
+    "Loss of p16 and p15 cell-cycle inhibitors drives vertical growth",
+    "Melanocytic naevus to melanoma sequence involves UV-induced DNA damage"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients notice a new or changing pigmented lesion, often on sun‑exposed sites. Lesions may bleed, itch, or ulcerate.",
+   "h": "Molecular pathogenesis",
+   "p": "Melanomagenesis is driven by specific genetic alterations that disrupt melanocyte growth control. These alterations are targets for modern therapy.",
    "b": [
-    "Rapid growth or change in colour/shape",
-    "Elevation or nodularity",
-    "Ulceration or bleeding",
-    "Regional lymphadenopathy if nodal spread"
+    "BRAF V600E mutation activates MAPK pathway driving cell proliferation",
+    "NRAS mutations found in ~15-20% of cutaneous melanomas",
+    "KIT mutations more common in acral and mucosal subtypes",
+    "TP53 mutations occur in chronic sun-damaged skin melanomas",
+    "Gene expression profiling distinguishes subtypes and predicts behaviour",
+    "Targeted therapies inhibit BRAF and MEK for V600E mutant tumours"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations confirm diagnosis, assess depth, and look for spread.",
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Malignant melanoma is a skin tumour from melanocytes. Grossly it presents as a pigmented macule or nodule with irregular borders and variable colour. Microscopically, nests of atypical melanocytes invade the dermis; depth of invasion (Clark level) and mitotic rate determine prognosis.",
+   "b": [
+    "Grossly a pigmented macule, patch or nodule with irregular borders",
+    "Colour varies from tan to black, sometimes amelanotic (pink/red)",
+    "Microscopic nests of atypical melanocytes in the epidermis (radial growth phase)",
+    "Invasion into the dermis defines vertical growth phase",
+    "Mitotic rate and Clark level depth predict metastatic risk",
+    "Common sites: skin of trunk, limbs; rare: mucosal, ocular, acral"
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Local lesions may be flat or raised; spread involves regional nodes and distant organs. General symptoms are late and indicate advanced disease.",
+   "b": [
+    "Asymmetrical pigmented lesion, often changing in size or colour",
+    "ABCDE criteria: Asymmetry, Border irregularity, Colour variegation",
+    "Diameter >6 mm or 'E'volving change raises suspicion",
+    "Local ulceration or bleeding may occur",
+    "Regional lymph node enlargement suggests spread",
+    "Systemic symptoms (fatigue, weight loss) indicate advanced disease"
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Melanoma spreads locally by direct extension, via lymphatics to nodes, and through blood to distant sites. The pattern depends on subtype and thickness.",
+   "b": [
+    "Direct extension into surrounding skin and subcutaneous tissue",
+    "Lymphatic spread drains to regional lymph node basins",
+    "Bloodstream metastasis most often to lung, liver, brain, skin",
+    "Satellite nodules may appear around the primary lesion",
+    "In-transit metastasis occurs in lymphatics between primary and node",
+    "Common visceral sites: lung (cough/shortness), liver (jaundice), brain (neurological)"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Histopathology is mandatory for diagnosis; imaging and labs stage disease and monitor response. Results guide surgical margins and adjuvant therapy.",
+   "b": [
+    "Clinical ABCDE assessment guides biopsy decision",
+    "Histopathology reports Breslow depth and Clark level",
+    "Imaging used selectively based on symptoms and stage",
+    "Lactate dehydrogenase (LDH) is a prognostic marker, not a screening test"
+   ],
    "t": [
     {
-     "a": "Excisional biopsy with 1‑2 mm margin",
-     "b": "Provides definitive histology and Breslow thickness; if unavailable, punch biopsy of most suspicious area is acceptable"
-    },
-    {
-     "a": "Dermatoscopy",
-     "b": "Helps differentiate benign from malignant lesions; not definitive"
-    },
-    {
-     "a": "Sentinel lymph node biopsy (SLNB)",
-     "b": "Answers whether microscopic nodal metastasis exists; indicated for tumors ≥0.8 mm thickness or any ulcerated lesion"
-    },
-    {
-     "a": "Ultrasound of regional nodes",
-     "b": "Detects clinically palpable nodes when SLNB not feasible"
-    },
-    {
-     "a": "CT chest/abdomen/pelvis or MRI brain",
-     "b": "Staging for distant metastasis when high‑risk features present; if imaging unavailable, rely on clinical exam and plain X‑ray"
+     "a": "Serum LDH",
+     "b": "Elevated LDH correlates with higher tumour burden and poorer prognosis in advanced disease"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from local invasion or metastasis.",
+   "h": "Differential diagnosis",
+   "p": "Malignant melanoma must be distinguished from benign melanocytic naevi and other pigmented skin lesions. In low-resource settings, consider Kaposi sarcoma and acral lentiginous melanoma mimics. Always exclude metastatic disease from other primaries.",
    "b": [
-    "Rapid ulceration or bleeding → risk of infection and anemia",
-    "Fixed, enlarging regional lymph node → nodal metastasis",
-    "New neurologic symptoms → brain metastasis",
-    "Unexplained weight loss or night sweats → systemic spread"
+    "Asymmetry and irregular border suggest melanoma rather than benign naevi",
+    "Color variegation including blue, black, and brown hues differentiates melanoma",
+    "Diameter >6 mm or rapid growth warrants excision and histology",
+    "Evolution (change in size, shape, or symptoms) is a key red flag sign",
+    "Palpable lymph nodes may indicate regional metastasis",
+    "Ulceration or bleeding signals higher risk disease"
    ]
   },
   {
-   "h": "Management",
-   "p": "Primary treatment is surgical excision with margins based on thickness; adjuvant therapy follows high‑risk pathology.",
+   "h": "Grading and staging",
+   "p": "Staging uses the AJCC TNM system. Stage 0 is in situ; higher stages indicate increasing depth and spread. Staging dictates surgical margins, lymph node assessment, and need for adjuvant therapy.",
    "b": [
-    "Wide local excision: 1 cm margin for ≤1 mm, 1‑2 cm for 1‑2 mm, 2 cm for >2 mm Breslow",
-    "SLNB for staging when indicated; therapeutic node dissection if positive",
-    "Adjuvant immunotherapy (e.g., anti‑PD‑1) for stage III/IV disease; avoided in severe autoimmune disease",
-    "Targeted therapy (BRAF/MEK inhibitors) only if BRAF V600 mutation present; not used without mutation testing",
-    "Supportive care: wound care, pain control, psychosocial support"
+    "Stage 0 (Tis): melanoma confined to epidermis, no invasion",
+    "Stage I: tumour ≤2 mm thick with or without ulceration",
+    "Stage II: tumour >2 mm thick without ulceration or any thickness with ulceration",
+    "Stage III: regional lymph node metastasis or in-transit metastases",
+    "Stage IV: distant metastases to skin, lymph nodes, lungs, or organs",
+    "Ulceration upstages the tumour regardless of thickness"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term surveillance reduces mortality; prevention focuses on UV protection.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment is stage-dependent. Early stages require wide local excision. Advanced disease may need lymph node dissection, radiotherapy for symptomatic metastases, and systemic therapy with targeted agents or immunotherapy.",
    "b": [
-    "Clinical skin exam every 3‑6 months for 2 years, then annually",
-    "Patient self‑examination and education on ABCDE",
-    "Sun‑avoidance measures: sunscreen SPF 30+, protective clothing, avoid midday sun",
-    "Vaccination against HPV does not affect melanoma but overall skin health"
+    "Stage 0 and I: excision with 1‑cm clinical margins",
+    "Stage II: wide excision with 2‑cm margins and sentinel node biopsy",
+    "Stage III: complete lymph node dissection plus adjuvant immunotherapy",
+    "Stage IV: systemic therapy with targeted agents or immunotherapy",
+    "Radiotherapy for symptomatic brain or bone metastases",
+    "Palliative care for unresectable Stage IV disease"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other pigmented lesions can mimic melanoma.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Systemic therapy for melanoma uses immunotherapy and targeted molecular inhibitors. Drug choice depends on BRAF mutation status. Monitor for immune-related adverse events and organ toxicity.",
    "b": [
-    "Benign nevus (regular border, uniform colour)",
-    "Seborrheic keratosis (stuck‑on appearance, keratin plugs)",
-    "Pigmented basal cell carcinoma (pearly border, telangiectasia)",
-    "Kaposi sarcoma (vascular lesions in HIV, violaceous colour)"
+    "BRAF inhibitors (vemurafenib, dabrafenib) block mutated BRAF kinase",
+    "MEK inhibitors (trametinib, cobimetinib) block downstream MEK pathway",
+    "Immune checkpoint inhibitors (pembrolizumab, nivolumab) block PD-1/PD-L1 interaction",
+    "Characteristic toxicity: immune-related colitis, hepatitis, dermatitis",
+    "Monitor liver enzymes, thyroid function, and skin reactions regularly",
+    "Radiographic response may occur after initial tumour flare"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain findings may give false reassurance.",
+   "h": "Complications and oncological emergencies",
+   "p": "Malignant melanoma can spread through lymphatics and blood to distant organs, causing serious illness and death. Early recognition of spread guides urgent referral and treatment.",
    "b": [
-    "A thin biopsy (partial thickness) may underestimate Breslow depth; full‑thickness excision needed",
-    "Absence of palpable nodes does not exclude microscopic metastasis; SLNB required for high‑risk lesions",
-    "Dermatoscopic patterns can be atypical in dark‑skinned patients, leading to missed diagnosis"
+    "Local recurrence can occur at the excision site if margins are inadequate or tumour is incompletely removed.",
+    "Satellite or in-transit metastases appear as nodules in skin or lymphatics between the primary site and regional lymph nodes.",
+    "Regional lymph node metastasis presents as firm, enlarged, often painless nodes in the drainage basin of the primary lesion.",
+    "Distant metastases commonly involve lung, liver, brain, bone and skin, causing cough, jaundice, seizures, bone pain or new skin deposits.",
+    "Brain metastasis may cause headache, nausea, vomiting, focal weakness, seizures or altered consciousness from raised intracranial pressure.",
+    "Spinal cord compression from vertebral metastases causes back pain, limb weakness, numbness, bladder or bowel dysfunction and needs urgent assessment."
+   ],
+   "t": [
+    {
+     "a": "CT chest, abdomen and pelvis",
+     "b": "Detects lung, liver, adrenal or nodal metastases; contrast enhancement helps define lesions."
+    },
+    {
+     "a": "MRI brain with contrast",
+     "b": "Identifies brain metastases; ring-enhancing lesions suggest metastatic deposits."
+    },
+    {
+     "a": "MRI whole spine",
+     "b": "Detects vertebral or epidural metastases causing cord compression; urgent if neurological signs exist."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly enlarging or bleeding lesion",
-  "New fixed lymphadenopathy",
-  "Neurologic change suggesting brain metastasis",
-  "Severe anemia from chronic tumor bleeding"
+  "Change in size or colour of a spot",
+  "New mole appearing after age 40",
+  "Sore that does not heal within 4 weeks",
+  "Bleeding or ulceration of a skin lesion"
  ],
  "faq": [
   {
-   "q": "Why is Breslow thickness more important than Clark level?",
-   "a": "Breslow directly measures tumour depth in mm, correlating better with survival and guiding surgical margins."
+   "q": "Can melanoma occur in people with dark skin?",
+   "a": "Yes, though less common; it often appears on palms, soles, or under nails"
   },
   {
-   "q": "Can a punch biopsy replace an excisional biopsy?",
-   "a": "Only if excision is not feasible; it may underestimate depth, so a later wide excision is still required."
+   "q": "Is melanoma hereditary?",
+   "a": "Risk increases with family history; genetic counselling may be advised for multiple affected relatives"
   },
   {
-   "q": "When is sentinel lymph node biopsy indicated?",
-   "a": "For tumours ≥0.8 mm thickness or any ulcerated lesion, regardless of clinical node status."
+   "q": "Can melanoma be cured if found early?",
+   "a": "Yes, surgical excision of thin melanomas often results in cure"
+  },
+  {
+   "q": "Does sun exposure always cause melanoma?",
+   "a": "Not always; genetic factors and sunburn history play major roles"
+  },
+  {
+   "q": "What does the ABCDE rule assess?",
+   "a": "Asymmetry, Border irregularity, Colour variation, Diameter >6 mm, and Evolution over time to identify suspicious lesions"
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer presents with a 7 mm irregular pigmented lesion on the forearm that has grown over 3 months – what is your next step? — Perform an excisional biopsy with 1‑2 mm margins to obtain histology and Breslow thickness.",
-  "Histology shows a 2.3 mm thick, ulcerated melanoma – what margin do you use for definitive excision? — A 2 cm peripheral margin is recommended for Breslow >2 mm.",
-  "The same patient has a 1 cm firm, non‑mobile axillary node – how do you stage and manage? — Perform sentinel lymph node biopsy; if positive, proceed to therapeutic node dissection and consider adjuvant immunotherapy.",
-  "A patient with known stage III melanoma is found to have a BRAF V600E mutation – which systemic therapy is appropriate and why? — Offer combined BRAF and MEK inhibitors; they target the driver mutation and improve survival.",
-  "In a low‑resource clinic, dermatoscopy is unavailable – how can you still assess suspicious lesions? — Rely on careful ABCDE clinical assessment and perform an excisional or punch biopsy of the most concerning area.",
-  "A patient on chronic steroids for asthma develops a new pigmented lesion – how does immunosuppression affect your suspicion? — Immunosuppression raises melanoma risk and may accelerate progression; maintain a low threshold for biopsy.",
-  "During follow‑up, the patient reports new headaches and visual changes – what is the likely complication and next investigation? — Suspect brain metastasis; obtain MRI brain if available, otherwise refer for CT scan.",
-  "Why is anti‑PD‑1 therapy avoided in patients with active autoimmune disease? — Checkpoint inhibition can exacerbate autoimmunity, leading to severe flares."
+  "What is the single most important clinical feature to assess when examining a pigmented lesion? — Look for change over time (Evolution) and the ABCDE features, especially asymmetry and border irregularity",
+  "How is a suspected melanoma definitively diagnosed? — Excisional biopsy with 1-2 mm clinical margins is the gold standard; avoid shave biopsy of suspicious lesions",
+  "What AJCC TNM stage grouping carries the best prognosis and why? — Stage I (T1a/b N0 M0) because tumour thickness is ≤2 mm with no ulceration or lymph node involvement",
+  "Why is wide local excision with 1-2 cm margins performed after biopsy confirmation? — To achieve clear surgical margins and reduce local recurrence risk based on tumour thickness",
+  "Which lymph node basin is primarily drained by a lateral trunk melanoma and why? — The ipsilateral axillary nodes due to fascial plane drainage patterns",
+  "What clinical sign indicates possible in-transit metastasis and how is it detected? — Palpable firm nodules in the dermis between the primary site and regional nodes, detected on examination",
+  "Why is sentinel lymph node biopsy offered for melanomas ≥1 mm thick? — To accurately stage the axilla and guide adjuvant therapy decisions",
+  "What adjuvant therapy is recommended for stage III melanoma with positive nodes? — Immune checkpoint inhibitors or targeted therapy based on BRAF status",
+  "How does nodular melanoma differ clinically from superficial spreading melanoma? — Nodular presents as a rapidly growing dome-shaped nodule, often without a radial growth phase",
+  "What follow-up schedule is recommended for patients after curative excision of stage I melanoma? — Clinical skin examination every 6-12 months for 5 years with patient education on self-examination",
+  "Which absolute contraindication exists for surgical excision of a suspected melanoma? — None; biopsy should be performed first, but excising without tissue diagnosis is avoided"
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man with fair skin and a history of multiple sunburns presents with a new, rapidly enlarging, pigmented lesion on his back. It is irregular in shape, has uneven shades of brown and black, and is larger than 6 mm. What is the most likely diagnosis?",
+   "o": [
+    "Basal cell carcinoma",
+    "Squamous cell carcinoma",
+    "Malignant melanoma",
+    "Keratoacanthoma",
+    "Seborrheic keratosis"
+   ],
+   "a": 2,
+   "e": "The clinical presentation fits the ABCDE criteria for malignant melanoma: Asymmetry, irregular Border, Color variation, Diameter >6 mm, and Evolution. Basal cell carcinoma, squamous cell carcinoma, and keratoacanthoma are not typically pigmented and lack the color variation. Seborrheic keratosis is benign and usually has a smooth, warty surface."
+  },
+  {
+   "q": "A 30-year-old woman presents with a new, pigmented lesion on her lower leg. It is a flat, evenly colored brown patch. A biopsy confirms a melanoma in situ. What is the next step in management?",
+   "o": [
+    "Wide local excision with 1 cm margins",
+    "Wide local excision with 2 cm margins",
+    "Mohs micrographic surgery",
+    "Observation and serial photography",
+    "Radiation therapy"
+   ],
+   "a": 1,
+   "e": "For melanoma in situ, wide local excision with 2 cm margins is the standard of care. This is because the disease is confined to the epidermis and dermis, and a 2 cm margin ensures complete removal. Mohs surgery is not indicated. Observation is inappropriate, and radiation therapy is not a primary treatment."
+  },
+  {
+   "q": "A 60-year-old man with a history of a melanoma on his back is found to have a solitary, firm, nontender lymph node in the right axilla. A core needle biopsy confirms metastatic melanoma. What is the most appropriate next step?",
+   "o": [
+    "Observation and serial imaging",
+    "Sentinel lymph node biopsy",
+    "Wide local excision of the axillary node",
+    "Systemic chemotherapy",
+    "Radiation therapy to the node"
+   ],
+   "a": 1,
+   "e": "The presence of a solitary, clinically palpable lymph node with metastatic melanoma indicates regional nodal disease. The standard of care is a sentinel lymph node biopsy to stage the nodal basin. This determines the extent of disease and guides further management, such as completion lymphadenectomy or systemic therapy."
+  },
+  {
+   "q": "A patient with a known melanoma undergoes a whole-body FDG-PET scan. The scan shows intense uptake in a solitary lung nodule. What is the most likely interpretation of this finding?",
+   "o": [
+    "A benign granuloma",
+    "A metastatic deposit",
+    "A post-inflammatory scar",
+    "A normal variant",
+    "A primary lung cancer"
+   ],
+   "a": 1,
+   "e": "FDG-PET is highly sensitive for detecting metabolically active metastases. A solitary lung nodule with intense uptake is highly suggestive of a metastatic deposit from the known melanoma. Benign granulomas, post-inflammatory scars, and normal variants typically show low or no uptake. While a primary lung cancer is possible, the patient's known melanoma makes metastasis the most likely explanation."
+  },
+  {
+   "q": "A patient with a primary melanoma on the back undergoes surgical excision with a 1 cm margin. The final pathology report shows the tumor was 5 mm thick with ulceration. What is the next step in management?",
+   "o": [
+    "No further treatment is required",
+    "Adjuvant immunotherapy",
+    "Adjuvant targeted therapy",
+    "Radiation therapy to the site",
+    "Completion lymphadenectomy"
+   ],
+   "a": 1,
+   "e": "A primary melanoma with a thickness of 5 mm and ulceration is classified as T3b, which is a high-risk feature. The standard of care is adjuvant immunotherapy (e.g., pembrolizumab or nivolumab) to reduce the risk of recurrence. No further treatment is not indicated, and radiation therapy is not a standard adjuvant treatment."
+  },
+  {
+   "q": "A patient with a history of melanoma presents with a new, firm, nontender lymph node in the groin. A core needle biopsy confirms metastatic melanoma. What is the most appropriate next step?",
+   "o": [
+    "Observation and serial imaging",
+    "Sentinel lymph node biopsy",
+    "Wide local excision of the node",
+    "Systemic chemotherapy",
+    "Radiation therapy to the node"
+   ],
+   "a": 3,
+   "e": "The presence of a clinically palpable, metastatic lymph node in the groin indicates stage III disease. The standard of care is completion lymphadenectomy (CLND) to remove all lymph nodes in the basin. Sentinel lymph node biopsy is not performed after a positive CLND. Adjuvant systemic therapy is also indicated."
+  },
+  {
+   "q": "A 45-year-old man presents with a changing pigmented lesion on his right calf. Biopsy confirms malignant melanoma. Which factor is the strongest predictor of sentinel lymph node metastasis?",
+   "o": [
+    "Lesion diameter >6 mm",
+    "Clark level IV invasion",
+    "Ulceration of the epidermis",
+    "Mitotic rate >1/mm²",
+    "Patient age >50 years"
+   ],
+   "a": 3,
+   "e": "Mitotic rate is an independent predictor of metastasis regardless of thickness. Lesion diameter is an ABCDE criterion but not the strongest metastasis predictor. Clark level relates to depth but mitotic rate carries higher prognostic weight. Ulceration upstages but mitotic rate is the key histological factor."
+  },
+  {
+   "q": "A 30-year-old woman with a newly diagnosed 1.2 mm thick melanoma on her back asks about sentinel lymph node biopsy. Which statement is correct?",
+   "o": [
+    "SLNB is mandatory for all melanomas",
+    "SLNB is offered for melanomas >1 mm or with adverse features",
+    "SLNB is only for melanomas >2 mm",
+    "SLNB is contraindicated if ulceration is present",
+    "SLNB is unnecessary if the lesion is nodular"
+   ],
+   "a": 1,
+   "e": "Current guidelines offer SLNB for melanomas ≥1 mm or <1 mm with ulceration/mitotic rate ≥1/mm². It is not mandatory for all cases. Ulceration actually indicates SLNB consideration, not contraindication. Nodular subtype still requires staging assessment."
+  },
+  {
+   "q": "A patient with stage IIIB melanoma (positive sentinel node) completed wide local excision. Adjuvant therapy with which agent has shown survival benefit?",
+   "o": [
+    "Imiquimod 5% cream",
+    "Intralesional BCG",
+    "Pembrolizumab",
+    "Topical 5-fluorouracil",
+    "Intralesional interferon-alpha"
+   ],
+   "a": 2,
+   "e": "Pembrolizumab (anti-PD-1) is approved adjuvant therapy for stage IIB-IIC and stage III melanoma. Imiquimod and 5-FU are for superficial skin lesions. BCG is for bladder cancer/melanoma in situ. Interferon-alpha has role but pembrolizumab is preferred current option with better tolerance."
+  },
+  {
+   "q": "A 55-year-old man with melanoma on his right forearm is being seen in a low-resource setting. Which clinical sign would most urgently warrant immediate referral for possible nodal involvement?",
+   "o": [
+    "Palpable hard lymph node in the axilla",
+    "New satellite lesions within 2 cm of primary",
+    "Hyper pigmentation of the ipsilateral hand",
+    "Warmth and redness over the primary",
+    "Painless enlargement of the liver"
+   ],
+   "a": 0,
+   "e": "A palpable hard lymph node suggests regional nodal metastasis and requires urgent staging. Satellite lesions indicate local recurrence/microsatellites but are less urgent than nodal disease. Hepatomegaly suggests distant metastasis, not the most urgent nodal sign. Inflammatory signs suggest infection, not melanoma progression."
+  },
+  {
+   "q": "A patient with acral lentiginous melanoma on the sole of the foot is being discussed for wide local excision. What is the recommended margin for invasive melanoma in situ?",
+   "o": [
+    "0.5 cm",
+    "1 cm",
+    "2 cm",
+    "0.5-1 cm depending on site",
+    "No margin needed if in situ"
+   ],
+   "a": 1,
+   "e": "Current guidelines recommend 1 cm clinical margin for invasive melanoma. For melanoma in situ, 0.5 cm margin is standard. The question specifies invasive melanoma, so 1 cm is correct. Margins are based on final pathology thickness, not initial clinical estimate."
+  },
+  {
+   "q": "A 25-year-old pregnant woman is found to have a 0.8 mm thick melanoma on her back. Which management principle is correct?",
+   "o": [
+    "Melanoma cannot be excised in pregnancy",
+    "Excision should be delayed until postpartum",
+    "Wide local excision can be performed with safe anaesthetic techniques",
+    "Sentinel lymph node biopsy is contraindicated",
+    "Only topical treatment is advised"
+   ],
+   "a": 2,
+   "e": "Melanoma excision is safe during pregnancy with appropriate precautions. Delaying excision risks progression. Sentinel lymph node biopsy can be considered if indicated based on final pathology. The main concern is physiological changes, not contraindication to surgery."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four predisposing factors for cutaneous malignant melanoma.",
+   "marks": 5,
+   "answer": "Fair skin, light hair and eyes (Fitzpatrick I-II); chronic UV radiation exposure and sunburns; multiple atypical naevi; family history of melanoma."
+  },
+  {
+   "q": "Describe the ABCDE criteria used to identify suspicious pigmented lesions.",
+   "marks": 5,
+   "answer": "Asymmetry, Border irregularity, Colour variation (multiple shades), Diameter greater than 6 mm, and Evolution (change over time)."
+  },
+  {
+   "q": "Outline the initial diagnostic procedure for a suspected malignant melanoma.",
+   "marks": 5,
+   "answer": "Excisional biopsy with 1-2 mm clinical margins is the gold standard; incisional biopsy is acceptable for large lesions but must avoid transecting the lesion."
+  },
+  {
+   "q": "State the AJCC TNM staging criteria for cutaneous melanoma.",
+   "marks": 5,
+   "answer": "T describes tumour thickness (Breslow mm) and ulceration; N assesses regional lymph node involvement; M indicates distant metastases; stage grouping combines T, N and M."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, and management of malignant melanoma.",
+   "marks": 20,
+   "answer": "**Causes and Mechanism** Chronic ultraviolet radiation exposure induces DNA damage in melanocytes, leading to malignant transformation. Genetic factors such as CDKN2A mutations and phenotypic factors like fair skin, blue eyes, and numerous naevi further increase risk. **Clinical Features** Lesions often present as new or changing pigmented lesions. The ABCDE criteria (Asymmetry, Border irregularity, Colour variation, Diameter >6 mm, Evolution) aid detection. Superficial spreading melanoma is most common; nodular melanoma presents as a rapidly growing dome-shaped nodule. **Investigations** Excisional biopsy with 1-2 mm margins confirms diagnosis. Histology reports Breslow thickness and Clark level. Immunohistochemistry (S100, HMB-45, Melan-A) supports diagnosis. Imaging (CT chest/abdomen, brain MRI) is staged based on AJCC guidelines for thicker lesions. **Management** Surgical excision with margins tailored to thickness (1 cm for ≤1 mm, 2 cm for >1 mm) is primary treatment. Sentinel lymph node biopsy is indicated for tumours ≥1 mm or ulcerated. Adjuvant therapy with immune checkpoint inhibitors or targeted agents (BRAF/MEK inhibitors) is used in high-risk or metastatic disease. **Complications** Local recurrence, in-transit metastases, distant metastases to skin, lung, liver, brain, and gastrointestinal tract. Death results from metastatic disease; prognosis is strongly correlated with Breslow thickness at diagnosis."
+  },
+  {
+   "q": "Explain the diagnostic challenges of malignant melanoma in low-resource settings and outline appropriate management steps.",
+   "marks": 20,
+   "answer": "**Diagnostic Challenges** Limited access to dermatoscopy and histopathology services often leads to delayed presentation and misdiagnosis as benign naevi or other skin conditions. Patients may present with advanced disease due to lack of awareness and screening programmes. **Clinical Assessment** Thorough visual inspection and documentation of lesion changes are essential. Use the ABCDE criteria clinically where dermoscopy is unavailable. Referral centres should prioritize lesions with rapid change or ulceration. **Investigations and Staging** Where excisional biopsy is possible, send for histopathology with thickness measurement. Imaging for staging (chest X-ray, liver ultrasound) should be guided by local resources but follow AJCC criteria. Sentinel node biopsy may be unavailable; clinical nodal examination is vital. **Management** Referral for wide local excision with appropriate margins is the cornerstone. Where adjuvant therapies are indicated, refer to tertiary centres. Palliative care and pain management are important where curative options are limited. Patient education on sun protection and self-examination is critical for early detection."
+  }
  ],
  "related": [
+  "Skin cancer",
+  "Squamous cell carcinoma",
   "Basal cell carcinoma",
-  "Squamous cell carcinoma of the skin",
-  "Lymph node assessment",
-  "Immunotherapy in oncology",
-  "Dermatologic surgery"
+  "Dermatology",
+  "Oncology",
+  "Palliative care",
+  "Plastic surgery",
+  "Radiotherapy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-09",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

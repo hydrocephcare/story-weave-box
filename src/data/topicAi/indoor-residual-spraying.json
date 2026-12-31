@@ -1,112 +1,399 @@
 {
  "medical": true,
- "subject": "Public health",
- "summary": "Indoor Residual Spraying (IRS) applies long‑lasting insecticides to walls where malaria vectors rest, cutting transmission. It complements bed nets and chemoprophylaxis, especially in low‑resource settings.",
- "aka": [],
+ "clinicalScope": "Indoor residual spraying for malaria prevention in East African and low-resource hospitals.",
+ "title": "Indoor Residual Spraying",
+ "subject": "Microbiology & immunology",
+ "summary": "Indoor residual spraying coats inside walls with long-lasting insecticide to kill malaria-carrying mosquitoes. Technically, it targets endophilic Anopheles vectors that rest indoors after feeding, reducing Plasmodium transmission.",
+ "aka": [
+  "residual house spraying"
+ ],
+ "glance": [
+  {
+   "a": "Target",
+   "b": "Endophilic indoor-resting Anopheles mosquitoes."
+  },
+  {
+   "a": "Action",
+   "b": "Long-lasting insecticide on interior walls kills resting vectors."
+  },
+  {
+   "a": "Key test",
+   "b": "Entomological monitoring of mosquito density and insecticide susceptibility."
+  },
+  {
+   "a": "First-line prevention",
+   "b": "IRS combined with insecticide-treated nets and chemoprophylaxis."
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "IRS targets endophilic mosquitoes that rest on walls after feeding. By killing them on contact, it reduces human–vector contact and malaria incidence.",
+   "h": "Classification and overview",
+   "p": "Indoor residual spraying applies residual insecticide to interior walls and ceilings where malaria vectors rest. It is a vector-control intervention, not a treatment for infected patients.",
    "b": [
-    "Long‑lasting insecticides",
-    "Applied to interior walls and surfaces"
+    "Targets endophilic Anopheles mosquitoes that rest indoors after blood feeding.",
+    "Reduces mosquito lifespan and density, interrupting Plasmodium transmission cycle.",
+    "Complements insecticide-treated nets and chemoprophylaxis in malaria-endemic regions.",
+    "Most useful in areas with stable, indoor transmission and suitable wall surfaces.",
+    "Requires reapplication when insecticide residual activity declines or walls are replastered.",
+    "Does not protect against outdoor-biting or outdoor-resting vector populations."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Anopheles mosquitoes, the primary malaria vectors, are endophilic and endophagic, making them susceptible to IRS.",
+   "h": "Morphology and structure",
+   "p": "The relevant vector is the adult female Anopheles mosquito, which takes blood meals to develop eggs. Its resting behaviour determines where insecticide deposits act.",
    "b": [
-    "Rest on walls post‑feeding",
-    "Feeding indoors"
+    "Adult females have slender bodies, long legs, and scaled wings with distinct spot patterns.",
+    "Rest indoors on walls, ceilings, and eaves after feeding, contacting sprayed surfaces.",
+    "Insecticide adheres to porous wall surfaces and remains biologically active for weeks to months.",
+    "Non-porous or frequently replastered walls lose residual insecticide more quickly.",
+    "Spray coverage must reach resting sites, not merely living or sleeping spaces.",
+    "Only blood-fed females can acquire and transmit Plasmodium parasites."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Mosquitoes bite humans, ingest parasites, and after a 10‑14 day extrinsic incubation period, become infectious. IRS interrupts this cycle by killing mosquitoes before they can transmit.",
+   "h": "Virulence factors",
+   "p": "This section concerns vector behaviour rather than microbial toxins; endophily is the key transmission-enhancing trait. Plasmodium virulence is separate from spraying mechanics.",
    "b": [
-    "Endophilic resting",
-    "Extrinsic incubation"
+    "Endophily means preference for resting inside houses after blood feeding.",
+    "Anthropophily means preference for feeding on humans rather than animals.",
+    "Nocturnal feeding coincides with human sleeping hours and net use.",
+    "Plasmodium sporozoites develop in the mosquito salivary glands during extrinsic incubation.",
+    "Long mosquito survival allows parasites to complete development and become infectious.",
+    "Insecticide resistance in vectors reduces IRS effectiveness and transmission control."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Malaria, caused by Plasmodium spp., remains a leading cause of morbidity and mortality in many low‑resource regions.",
+   "h": "Transmission and epidemiology",
+   "p": "Malaria spreads when infectious female Anopheles mosquitoes inject Plasmodium sporozoites during blood feeding. IRS lowers transmission by shortening vector survival indoors.",
    "b": [
-    "P. falciparum, P. vivax",
-    "High mortality in children and pregnant women"
+    "Indoor residual spraying is prioritized in high-transmission, low-resource settings such as parts of East Africa.",
+    "Coverage of most households in a zone provides community-level protection beyond sprayed homes.",
+    "Resistance to pyrethroids, organochlorines, organophosphates, or carbamates undermines control.",
+    "Replastering, painting, or washing walls removes insecticide and shortens protection.",
+    "IRS works best when vector species rest indoors and are susceptible to the chosen insecticide.",
+    "Outbreaks may prompt targeted IRS in affected villages or displacement settlements."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion plus rapid diagnostic tests (RDTs) or microscopy confirm malaria. IRS does not diagnose but reduces prevalence.",
-   "t": [
-    {
-     "a": "Microscopy",
-     "b": "Detects parasites; confirms species and parasitemia level; high specificity"
-    },
-    {
-     "a": "Rapid Diagnostic Test",
-     "b": "Quick detection of HRP2 or pLDH antigens; useful where microscopy unavailable; may miss low parasitemia"
-    }
+   "h": "Pathogenesis and host response",
+   "p": "Indoor residual spraying (IRS) applies long-lasting insecticides to interior walls to kill malaria vectors that rest there after blood-feeding, breaking the transmission cycle from mosquito to human. This intervention targets the endophilic resting behaviour of vectors, reducing human-vector contact and interrupting the extrinsic incubation period of Plasmodium parasites.",
+   "b": [
+    "Vector rests on sprayed walls after blood-feeding",
+    "Insecticide kills vector before it can transmit parasites",
+    "Reduces human-vector contact indoors during night",
+    "Interrupts Plasmodium extrinsic incubation in mosquito",
+    "Protects all household members regardless of net use",
+    "Effectiveness declines as insecticide resistance emerges"
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "IRS is a vector control strategy, not a treatment. It is combined with insecticide‑treated nets and antimalarial drugs for patients.",
+   "h": "Clinical manifestations",
+   "p": "IRS is a preventive vector-control intervention and does not cause clinical disease in humans; however, its success directly reduces malaria incidence, severity, and mortality, particularly in children under five and pregnant women in endemic regions.",
    "b": [
-    "Long‑lasting pyrethroids or organophosphates",
-    "Targeted to walls",
-    "Requires community acceptance"
-   ],
-   "t": [
-    {
-     "a": "Insecticide resistance testing",
-     "b": "Determines if local mosquitoes are susceptible; informs choice of insecticide"
-    },
-    {
-     "a": "Coverage assessment",
-     "b": "Measures % of houses sprayed; low coverage limits impact"
-    }
+    "Reduces malaria incidence in sprayed communities",
+    "Lowers severe malaria admissions to hospital",
+    "Protects pregnant women from adverse outcomes",
+    "Decreases parasite prevalence in children under five",
+    "Indirect protection via reduced transmission",
+    "No direct adverse effects from the spraying itself"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "IRS is most effective against endophilic vectors; its success depends on high coverage and proper application. Resistance surveillance is essential.",
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Laboratory diagnosis of malaria relies on detecting parasites or their components in patient blood; IRS effectiveness is monitored through entomological inoculation rates and vector infection rates, not patient laboratory results.",
    "b": [
-    "IRS + ITNs = synergistic effect",
-    "Resistance to pyrethroids is rising; switch to organophosphates if needed"
+    "Rapid diagnostic test detects malaria antigens",
+    "Blood smear confirms species and parasitaemia",
+    "Threshold: 200 or more parasites per microlitre defines severe disease",
+    "PCR species identification guides targeted treatment",
+    "IRS monitored by vector infection rate surveys",
+    "No laboratory test measures IRS coverage or impact"
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "IRS reduces malaria transmission but does not treat active infection; artemisinin-based combination therapy (ACT) remains first-line for confirmed malaria, with drug choice guided by parasite species and local resistance patterns.",
+   "b": [
+    "ACT is first-line for uncomplicated P. falciparum",
+    "Artemisinin clears parasites rapidly",
+    "Partner drug eliminates residual parasites",
+    "Pyrimethamine-sulphadoxine for intermittent preventive treatment in pregnancy",
+    "Artemisinin resistance threatens treatment efficacy",
+    "Treatment failure requires switching to alternative ACT"
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Insecticide resistance threatens the effectiveness of IRS, driven by vector behavioural and metabolic adaptations. This section addresses how resistance develops and its impact on malaria control.",
+   "b": [
+    "Pyrethroid resistance arises from kdr mutations in voltage-gated sodium channels",
+    "Metabolic resistance via cytochrome P450 overproduction breaks down insecticides faster",
+    "Behavioural avoidance: vectors shift feeding outdoors or earlier in the evening",
+    "Cross-resistance to multiple chemical classes reduces treatment options",
+    "Resistance monitoring via WHO bioassays detects early failure of IRS campaigns",
+    "Rotation of insecticide classes delays resistance spread in vector populations"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "IRS remains a cornerstone of malaria vector control, especially where bed net coverage is incomplete. This section outlines how IRS fits into broader public health strategies.",
+   "b": [
+    "Primary prevention: IRS reduces vector density and human-vector contact indoors",
+    "Secondary prevention: Reactive IRS campaigns target foci after case clusters appear",
+    "Tertiary prevention: IRS prevents transmission in high-risk groups like pregnant women",
+    "Combined use with ITNs achieves greater vector knockdown than either method alone",
+    "WHO recommends pyrethroid-PBO combinations to overcome pyrethroid resistance",
+    "Operational challenges include community acceptance, house entry, and re-spraying frequency"
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "While IRS targets vectors rather than patients, programme implementation can cause adverse events. This section outlines risks associated with IRS use.",
+   "b": [
+    "Acute respiratory irritation from insecticide aerosols during application",
+    "Dermatitis or allergic reactions in occupants of sprayed houses",
+    "Environmental contamination of water sources if spraying is poorly managed",
+    "Development of insecticide resistance in non-target arthropod species",
+    "Community resistance or refusal undermines coverage and effectiveness",
+    "Indirect effect: reduced malaria incidence lowers anaemia and severe disease burden"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners frequently ask about IRS mechanisms, resistance patterns, and its role in integrated vector management. This section provides focused preparation points.",
+   "b": [
+    "Define IRS: long-lasting insecticide application to interior walls and surfaces",
+    "Key resistance mechanism: kdr mutations confer pyrethroid tolerance in Anopheles",
+    "Explain why IRS targets endophilic vectors that rest indoors post-feeding",
+    "Compare IRS with ITNs: IRS provides room protection; ITNs offer personal protection",
+    "First-line insecticide class for IRS: pyrethroids, with PBO co-formulations for resistance",
+    "Examiners often test: impact of IRS on malaria incidence in children under five"
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the main advantage of IRS over bed nets?",
-   "a": "IRS kills mosquitoes that rest on walls, reducing overall vector density, while nets only protect individuals during sleep."
+   "q": "What is indoor residual spraying?",
+   "a": "Spraying long-lasting insecticides on interior walls to kill malaria vectors that rest there after blood-feeding."
   },
   {
-   "q": "Can IRS be used in all climates?",
-   "a": "IRS is effective where vectors rest indoors; in very hot or humid climates, wall adhesion may be reduced, requiring alternative strategies."
+   "q": "What are the main challenges of IRS?",
+   "a": "Insecticide resistance, community acceptance, and the requirement for regular re-application every 6-12 months depending on the product."
   },
   {
-   "q": "How often should IRS be repeated?",
-   "a": "Typically every 6–12 months, depending on insecticide residual life and local transmission intensity."
+   "q": "How does IRS complement other vector control methods?",
+   "a": "IRS works alongside insecticide-treated nets and chemoprophylaxis to reduce transmission in high-risk areas, especially where net usage is low."
   }
  ],
  "exam": [
-  "Explain how IRS reduces malaria transmission and why it is complementary to bed nets.",
-  "Describe the criteria for selecting an insecticide for IRS in a region with known pyrethroid resistance.",
-  "Outline the steps to evaluate IRS coverage and effectiveness in a community."
+  "What is indoor residual spraying — application of long-lasting insecticides to interior walls and surfaces where malaria vectors rest after blood-feeding?",
+  "How does IRS interrupt malaria transmission — by killing endophilic vectors that rest indoors after feeding, thereby reducing human-vector contact?",
+  "What are the main limitations of IRS — insecticide resistance, need for re-application every 6-12 months, and community acceptance challenges?",
+  "Why is IRS particularly targeted at endophilic vectors — because these vectors rest indoors after blood-feeding, making them susceptible to wall deposits?",
+  "What insecticides are commonly used in IRS — pyrethroids (e.g., deltamethrin, permethrin) and historically DDT, selected based on local resistance patterns?",
+  "How does IRS differ from insecticide-treated nets — IRS treats walls and surfaces; nets provide personal protection while sleeping, and both are needed for optimal control?",
+  "What is the significance of the WHO's 80% coverage target for IRS — achieving this threshold is required for significant impact on vector populations and transmission reduction?",
+  "Why might IRS be less effective in some settings — due to exophilic vectors that rest outdoors, poor wall conditions, or insufficient community compliance?",
+  "How should IRS be integrated with other interventions — as part of a comprehensive vector control strategy alongside ITNs, larval source management, and case management?",
+  "What are the environmental and safety considerations for IRS — careful handling of insecticides to protect spray operators and residents, and minimizing non-target ecological impact?",
+  "Describe the process of an IRS campaign — planning, community mobilization, spraying of all eligible structures, and post-spraying monitoring for impact and resistance."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old woman in a rural Kenyan clinic reports fever and chills. Her household has recently installed indoor residual spraying (IRS) with a pyrethroid. Which statement best describes IRS effectiveness against malaria vectors?",
+   "o": [
+    "IRS targets exophilic mosquitoes that rest outdoors",
+    "IRS is ineffective against endophilic vectors",
+    "IRS reduces indoor resting mosquito populations",
+    "IRS only works if combined with bed nets",
+    "IRS eliminates all malaria transmission"
+   ],
+   "a": 2,
+   "e": "IRS applies long‑lasting insecticides to interior walls where endophilic Anopheles mosquitoes rest, thereby reducing indoor mosquito populations. It is not effective against exophilic species and does not eliminate transmission alone."
+  },
+  {
+   "q": "During a malaria outbreak in a low‑resource hospital, the health team decides to use IRS. Which insecticide class is most commonly chosen for rapid knockdown?",
+   "o": [
+    "Organophosphates",
+    "Carbamates",
+    "Pyrethroids",
+    "DDT",
+    "Neonicotinoids"
+   ],
+   "a": 3,
+   "e": "Pyrethroids are preferred for IRS during outbreaks because they provide rapid knockdown of mosquitoes. DDT is also used but is less common due to resistance concerns."
+  },
+  {
+   "q": "A patient presents with fever and splenomegaly in an area where IRS has been implemented. Which laboratory test is most appropriate to confirm malaria?",
+   "o": [
+    "Peripheral blood smear",
+    "Rapid diagnostic test (RDT)",
+    "Serology for malaria antibodies",
+    "PCR for Plasmodium DNA",
+    "Urine antigen test"
+   ],
+   "a": 0,
+   "e": "A peripheral blood smear remains the gold standard for malaria diagnosis, especially in low‑resource settings where IRS may reduce but not eliminate transmission."
+  },
+  {
+   "q": "In a community where IRS has been applied, a sudden rise in malaria cases occurs. Which investigation would best assess IRS effectiveness?",
+   "o": [
+    "Mosquito density count in households",
+    "Seroprevalence survey of residents",
+    "Entomological inoculation rate (EIR) measurement",
+    "Household income survey",
+    "Bed net usage questionnaire"
+   ],
+   "a": 2,
+   "e": "EIR measurement evaluates the number of infectious bites per person and directly reflects IRS impact on transmission. Mosquito density counts are useful but do not measure infection rates."
+  },
+  {
+   "q": "A health worker observes that IRS-treated walls are still effective after 12 months. Which property of the insecticide explains this durability?",
+   "o": [
+    "High volatility",
+    "Rapid degradation",
+    "Long‑lasting residual activity",
+    "Low toxicity to humans",
+    "High cost"
+   ],
+   "a": 2,
+   "e": "Long‑lasting residual activity allows the insecticide to remain effective on walls for many months, providing sustained protection."
+  },
+  {
+   "q": "Which of the following is a major challenge when implementing IRS in low‑resource hospitals?",
+   "o": [
+    "High cost of insecticide-treated nets",
+    "Difficulty in maintaining indoor temperature",
+    "Community acceptance and coverage",
+    "Availability of rapid diagnostic tests",
+    "Access to antimalarial drugs"
+   ],
+   "a": 2,
+   "e": "Community acceptance and achieving high coverage are critical challenges for IRS success; without widespread participation, IRS effectiveness is limited."
+  },
+  {
+   "q": "A 5-year-old child presents with fever and vomiting in a malaria-endemic region. Which vector control strategy is most effective for reducing transmission when vectors are endophilic and rest indoors after blood-feeding?",
+   "o": [
+    "Mass drug administration with artemisinin",
+    "Indoor residual spraying with long-lasting insecticides",
+    "Environmental management to drain standing water",
+    "Distribution of oral rehydration salts",
+    "Personal use of mosquito repellent creams"
+   ],
+   "a": 1,
+   "e": "Indoor residual spraying targets endophilic vectors that rest on walls after feeding. Mass drug administration treats disease but does not prevent transmission. Environmental management targets larvae, not adult resting vectors. Repellents offer personal protection but are not population-level interventions."
+  },
+  {
+   "q": "In the context of indoor residual spraying (IRS) for malaria control, which insecticide class is most commonly used in low-resource settings due to its efficacy and residual action?",
+   "o": [
+    "Organophosphates",
+    "Pyrethroids",
+    "Carbamates",
+    "Neonicotinoids",
+    "Organochlorines"
+   ],
+   "a": 1,
+   "e": "Pyrethroids are the WHO-recommended class for IRS in most settings due to high efficacy and acceptable safety. Organophosphates and carbamates are alternatives but less commonly first-line. Neonicotinoids are not standard for IRS. Organochlorines like DDT are used in specific resistance contexts."
+  },
+  {
+   "q": "A patient completes treatment for Plasmodium falciparum malaria but returns 6 weeks later with recurrent fever. Which complication should be considered, and what is the recommended course of action regarding indoor residual spraying?",
+   "o": [
+    "Hepatic relapse; repeat IRS is unnecessary as immunity develops",
+    "Gametocyte carriage; IRS should be intensified immediately",
+    "Drug-resistant recrudescence; IRS must be combined with new insecticide class",
+    "Chronic anemia; IRS has no role in management",
+    "Blackwater fever; IRS should be stopped to reduce toxicity"
+   ],
+   "a": 2,
+   "e": "Recrudescence indicates parasite survival despite treatment, requiring combination with vector control using a different insecticide class to overcome resistance. Hepatic relapse is typical of P. vivax, not falciparum. IRS intensity alone does not treat active infection."
+  },
+  {
+   "q": "Which population group derives the greatest protective benefit from indoor residual spraying in endemic areas, and why?",
+   "o": [
+    "Adult men, due to higher outdoor exposure",
+    "Pregnant women and children under 5, due to highest mortality risk",
+    "Travelers, due to lack of prior immunity",
+    "Livestock owners, due to animal vector contact",
+    "Elderly, due to comorbidities alone"
+   ],
+   "a": 1,
+   "e": "Pregnant women and children under 5 experience the highest malaria mortality and severe disease rates. IRS reduces vector density and human-vector contact, directly protecting these vulnerable groups. Adult men and travelers have lower baseline risk in stable endemic areas."
+  },
+  {
+   "q": "A clinic in a high-transmission area implements indoor residual spraying but observes persistent malaria cases. Which factor most likely explains treatment failure despite vector control?",
+   "o": [
+    "Insecticide resistance in vector population",
+    "Patient non-adherence to antipyretics",
+    "Over-diagnosis by rapid diagnostic tests",
+    "Exclusive reliance on IRS without bed nets",
+    "Seasonal variation in rainfall only"
+   ],
+   "a": 0,
+   "e": "Insecticide resistance reduces IRS efficacy, allowing vectors to survive and transmit. Non-adherence affects treatment, not vector control. RDTs improve diagnosis accuracy. IRS works best as part of integrated vector management, not exclusively."
+  },
+  {
+   "q": "Which clinical feature best indicates that a patient's malaria was acquired from an endophilic vector vector that rests indoors after feeding, supporting the justification for indoor residual spraying in the area?",
+   "o": [
+    "History of night-time fever with no outdoor exposure",
+    "Symptoms onset immediately after swimming in lakes",
+    "Presence of jaundice and dark urine",
+    "Joint pain and rash without fever",
+    "Chronic cough and weight loss"
+   ],
+   "a": 0,
+   "e": "Endophilic vectors bite and rest indoors, typically at night. Night-time fever without outdoor exposure aligns with this transmission pattern. Swimming exposure suggests exophilic or environmental vectors. Jaundice and joint pain are not specific to malaria transmission mode."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define indoor residual spraying and state the type of mosquito it targets best.",
+   "marks": 5,
+   "answer": "Indoor residual spraying applies long-lasting insecticide to interior walls and surfaces where mosquitoes rest after feeding. It works best against endophilic vectors that rest indoors. It reduces malaria transmission by killing vectors before they bite again."
+  },
+  {
+   "q": "Name two insecticide classes used for indoor residual spraying and one limitation.",
+   "marks": 5,
+   "answer": "DDT and pyrethroids are used. Limitations include insecticide resistance in mosquitoes, the need for repeated application, and poor coverage if walls are not sprayed thoroughly."
+  },
+  {
+   "q": "Explain how indoor residual spraying complements insecticide-treated nets.",
+   "marks": 5,
+   "answer": "Nets protect people sleeping under them, while spraying kills mosquitoes resting on walls after feeding. Together they reduce indoor biting and vector survival, lowering malaria transmission more than either method alone."
+  },
+  {
+   "q": "State two operational challenges of indoor residual spraying in low-resource hospitals' catchment areas.",
+   "marks": 5,
+   "answer": "Challenges include maintaining high household coverage, insecticide resistance, cost of repeat spraying, community acceptance, and difficulty reaching all eligible structures before transmission seasons."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss indoor residual spraying as a technique for control of vector-borne diseases in East African low-resource settings.",
+   "marks": 20,
+   "answer": "**Definition and target vector (5 marks)** Indoor residual spraying means applying a long-lasting insecticide to interior walls, ceilings and other indoor surfaces where mosquitoes rest after taking a blood meal. It is most effective against endophilic vectors, especially Anopheles mosquitoes that enter houses and rest indoors. By killing these mosquitoes before they survive the extrinsic incubation period, spraying interrupts malaria transmission. **Mechanism of action (5 marks)** Mosquitoes pick up insecticide when they land on sprayed surfaces. The insecticide acts on the nervous system, causing knockdown and death. Because malaria parasites need time to develop inside the mosquito, killing vectors early prevents infectious bites and reduces community transmission. **Features and application (5 marks)** Spraying covers walls and surfaces up to a defined height and is repeated at intervals depending on the insecticide and surface type. It complements long-lasting insecticidal nets and chemoprophylaxis. High household coverage is required for community-level impact, and spraying is often targeted to high-transmission or outbreak-prone areas. **Challenges and limitations (5 marks)** Major challenges include insecticide resistance, the cost and logistics of repeat rounds, community acceptance, and maintaining coverage in dispersed or mobile populations. Spraying does not replace diagnosis and treatment of malaria, and it must be integrated with other vector-control measures."
+  }
  ],
  "related": [
-  "Malaria control",
-  "Insecticide‑treated bed nets",
-  "Vector resistance",
-  "Community health education",
-  "Public health surveillance"
+  "Malaria",
+  "Vector control",
+  "Insecticide-treated nets",
+  "Larval source management",
+  "Antimalarial drug prophylaxis",
+  "Plasmodium falciparum",
+  "Plasmodium vivax",
+  "Endophilic mosquitoes"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

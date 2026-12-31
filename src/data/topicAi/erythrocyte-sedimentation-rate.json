@@ -1,170 +1,441 @@
 {
  "medical": true,
+ "clinicalScope": "Erythrocyte sedimentation rate as a nonspecific inflammation marker in adult patients in East African low-resource hospitals",
  "title": "Erythrocyte Sedimentation Rate",
  "subject": "Medicine",
- "summary": "Erythrocyte sedimentation rate measures the distance red blood cells fall in anticoagulated whole blood over one hour. It serves as an indirect marker of systemic inflammation driven by asymmetric plasma proteins like fibrinogen. It is highly sensitive but non-specific.",
+ "summary": "ESR is a simple blood test that shows how quickly red cells settle in a tube over one hour. Faster settling suggests inflammation somewhere in the body. It does not diagnose a specific disease and must be interpreted with the clinical picture and other tests.",
  "aka": [
-  "Sed rate",
+  "sedimentation rate",
+  "sed rate",
   "Westergren sedimentation rate"
+ ],
+ "glance": [
+  {
+   "a": "What it measures",
+   "b": "Distance red cells fall in anticoagulated blood in one hour"
+  },
+  {
+   "a": "Main driver",
+   "b": "Plasma proteins such as fibrinogen make red cells clump and settle faster"
+  },
+  {
+   "a": "Key use",
+   "b": "Nonspecific marker of inflammation, not a standalone diagnosis"
+  },
+  {
+   "a": "Limit",
+   "b": "Highly sensitive but nonspecific; interpret with history, examination and other tests"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "ESR is an indirect measure of the acute-phase response. Normally, negative surface charges (zeta potential) keep erythrocytes apart. In inflammatory states, asymmetric acute-phase proteins (chiefly fibrinogen and immunoglobulins) neutralize these charges, promoting stacking into rouleaux that fall faster through plasma.",
+   "h": "Definition and classification",
+   "p": "ESR measures the millimetres that red blood cells fall in anticoagulated whole blood during one hour. It is reported as a nonspecific acute-phase marker of inflammation.",
    "b": [
-    "Reference range for men: age divided by 2 in mm/hour",
-    "Reference range for women: (age plus 10) divided by 2 in mm/hour",
-    "Measured in anticoagulated blood left vertical for 60 minutes",
-    "Westergren method is the gold standard clinical reference"
+    "Performed using anticoagulated blood, most often by the Westergren method",
+    "Result is the millimetre height of clear plasma above the red cell column after one hour",
+    "Classified as normal, mildly raised, moderately raised or markedly raised",
+    "Highly sensitive for inflammation but nonspecific for any single disease",
+    "A raised ESR means inflammation is likely but does not identify its cause",
+    "A normal ESR does not exclude serious infection or inflammation"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Clinicians interpret the magnitude of ESR elevation to narrow down broad diagnostic categories.",
+   "h": "Epidemiology",
+   "p": "ESR is requested for adults and children with suspected infection, autoimmune disease or malignancy. It is widely available in Kenyan and East African hospitals where CRP may be less accessible.",
    "b": [
-    "Normal to mildly elevated (below 50 mm/hour): non-specific, seen in localized infection, obesity, or advanced age",
-    "Moderately elevated (50 to 99 mm/hour): common in systemic infections, active autoimmune diseases, and localized malignancies",
-    "Markedly elevated (100 mm/hour or more): strongly indicates tuberculosis, occult deep-seated bacterial infection, multiple myeloma, or systemic vasculitis"
+    "Used across all ages, with reference values varying by age and sex",
+    "Commonly ordered for fever, joint pain, unexplained weight loss or anaemia",
+    "Frequently used in low-resource settings because it needs only a basic laboratory",
+    "Pattern in Kenya and East Africa mirrors local burden of infections and inflammatory conditions",
+    "No single East African prevalence figure for raised ESR is certain from standard sources",
+    "Request rates rise during outbreaks of febrile illness such as malaria or typhoid"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In resource-limited and tropical settings, infectious and clonal hematologic etiologies must be considered before primary autoimmune diseases.",
+   "h": "Aetiology and risk factors",
+   "p": "A raised ESR results from increased plasma acute-phase proteins, especially fibrinogen, which promote red cell rouleaux formation. Anaemia, pregnancy and older age also raise ESR independently of inflammation.",
    "b": [
-    "Chronic infections: pulmonary or extrapulmonary tuberculosis, visceral leishmaniasis, infective endocarditis, and chronic osteomyelitis",
-    "HIV-associated conditions: advanced HIV infection itself or concurrent opportunistic infections (though typically normal or mildly elevated in PCP)",
-    "Malignancies: multiple myeloma, lymphoma, and metastatic solid tumors (e.g., renal cell carcinoma)",
-    "Rheumatologic and vasculitic disease: giant cell arteritis, polymyalgia rheumatica, systemic lupus erythematosus, and rheumatoid arthritis",
-    "Acute rheumatic fever: major laboratory criteria when presenting with carditis, arthritis, or chorea",
-    "Physiologic states: pregnancy (typically elevated) and advanced age"
+    "Infections including bacterial, tuberculosis, malaria and other endemic East African infections",
+    "Autoimmune conditions such as rheumatoid arthritis and systemic lupus erythematosus",
+    "Tissue injury, malignancy and chronic kidney disease",
+    "Pregnancy raises ESR through increased fibrinogen and plasma volume",
+    "Older age and female sex are associated with higher reference ranges",
+    "Anaemia raises ESR because fewer red cells slow downward displacement of plasma"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "ESR is a laboratory test rather than a clinical entity; patients present with the underlying condition driving the inflammation.",
+   "h": "Pathogenesis: how it develops",
    "b": [
-    "Prolonged fever, drenching night sweats, and profound weight loss (tuberculosis, lymphoma)",
-    "Bone pain and pathological fractures in elderly patients (multiple myeloma)",
-    "New-onset unilateral temporal headache, scalp tenderness, or visual disturbances in patients over 50 (giant cell arteritis)",
-    "Migratory large-joint polyarthritis with chorea or carditis (acute rheumatic fever)",
-    "Severe morning joint stiffness persisting over 30 minutes (rheumatoid arthritis)"
+    "Inflammation triggers liver production of fibrinogen and other asymmetric plasma proteins",
+    "These proteins reduce negative charge on red cells and promote rouleaux stacks",
+    "Rouleaux are heavier and sediment faster through plasma under gravity",
+    "The falling red cells leave a clear plasma layer measured in millimetres",
+    "Anaemia increases the distance fallen because fewer cells occupy the column",
+    "The result reflects the balance of pro-inflammatory proteins and red cell count"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "ESR is a non-specific marker of systemic inflammation driven by asymmetric plasma proteins such as fibrinogen. It reflects the rate at which red blood cells settle in anticoagulated blood over one hour.",
+   "b": [
+    "Grossly, plasma proteins like fibrinogen increase during inflammation, causing red cells to aggregate and settle faster.",
+    "Microscopically, increased fibrinogen and globulins alter red cell surface charge, promoting rouleaux formation.",
+    "The liver is the primary source of acute-phase proteins that drive ESR elevation.",
+    "No specific organ structural change defines ESR; it is a functional laboratory finding.",
+    "Elevated ESR indicates underlying pathology such as infection, autoimmunity, or malignancy.",
+    "ESR does not localise the disease; it only signals that an inflammatory process is active."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "An elevated ESR suggests an underlying inflammatory, infectious, or neoplastic process but is not diagnostic on its own.",
+   "b": [
+    "Systemic symptoms such as fever, night sweats, or weight loss often accompany a raised ESR.",
+    "Joint swelling or morning stiffness may be present in inflammatory arthropathies associated with high ESR.",
+    "Skin rashes or mucosal ulcers may signal connective tissue disease driving the elevation.",
+    "Respiratory symptoms like cough or dyspnoea may indicate underlying infection or interstitial lung disease.",
+    "Neurological deficits may occur if inflammation affects the central nervous system.",
+    "Many patients are asymptomatic and the ESR is found incidentally during routine testing."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed history and targeted examination are essential to identify the cause of an elevated ESR.",
+   "b": [
+    "Ask about duration of symptoms, prior infections, travel history, and exposure to tuberculosis.",
+    "Review medication list, as drugs like methyldopa can artefactually raise ESR.",
+    "Examine for joint swelling, rash, lymphadenopathy, and signs of chronic infection.",
+    "Check for features of connective tissue disease such as malar rash or oral ulcers.",
+    "Assess for signs of malignancy such as lymphadenopathy, hepatosplenomegaly, or bone pain.",
+    "Perform a focused systemic examination looking for source of inflammation."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "ESR is a non-specific screening test; abnormal results require correlation with clinical findings and other laboratory data.",
+   "b": [
+    "Correlate ESR with CRP; if both are markedly elevated, infectious aetiology is more likely.",
+    "Isolated ESR elevation with normal CRP may indicate chronic or occult inflammation.",
+    "Review peripheral smear for anaemia or abnormal cells suggesting myeloma or lymphoma.",
+    "Consider ESR trend rather than single value for monitoring disease activity or treatment response.",
+    "Remember ESR is non-specific; always investigate the clinical context before labelling a diagnosis."
+   ],
    "t": [
     {
-     "a": "Full blood count with peripheral film",
-     "b": "Rules out severe anemia which falsely elevates ESR; detects rouleaux, leukocytosis, or leukemic blasts."
+     "a": "ESR (Westergren method)",
+     "b": "Measures inflammation; raised in infection, autoimmunity, malignancy. Normal varies by age and sex; men: age/2 mm/h, women: (age+10)/2 mm/h."
     },
     {
-     "a": "C-reactive protein (CRP)",
-     "b": "Determines acute versus chronic inflammation; CRP rises and normalizes faster than ESR."
+     "a": "Full blood count",
+     "b": "Anaemia of chronic disease is common; leucocytosis suggests active infection."
     },
     {
-     "a": "Serum protein electrophoresis",
-     "b": "Detects monoclonal paraprotein bands driving extreme rouleaux formation in multiple myeloma."
-    },
-    {
-     "a": "Sputum smear microscopy or GeneXpert",
-     "b": "Identifies Mycobacterium tuberculosis in patients with unexplained markedy high ESR and cough."
-    },
-    {
-     "a": "Urinalysis and renal function tests",
-     "b": "Identifies proteinuria or Bence-Jones protein; rules out nephrotic syndrome or chronic kidney disease elevating ESR."
-    },
-    {
-     "a": "Blood cultures",
-     "b": "Identifies endovascular or occult bacteremia prior to starting empiric antimicrobials."
+     "a": "Specific disease markers (e.g., RF, ANA, HIV test)",
+     "b": "Positive RF or ANA supports autoimmune aetiology; HIV test excludes immunosuppression."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "An isolated abnormal ESR never causes direct tissue injury, but extreme elevations or specific clinical contexts require emergency action to prevent death or permanent disability.",
+   "h": "Differential diagnosis",
+   "p": "ESR is a non-specific marker of inflammation raised in many conditions. It is useful to monitor disease activity when combined with clinical findings and other inflammatory markers.",
    "b": [
-    "Sudden vision loss with high ESR: urgent temporal arteritis treatment needed to protect sight",
-    "ESR of 100 mm/hour or more with back pain: urgent evaluation for tuberculous spondylodiscitis (Pott disease) or myeloma spinal cord compression",
-    "High ESR with fever and murmur: requires urgent echocardiogram and blood cultures for infective endocarditis"
+    "Markedly elevated in giant cell arteritis and polymyalgia rheumatica",
+    "Moderately raised in rheumatoid arthritis and systemic lupus erythematosus",
+    "Non-specifically raised in chronic infections such as tuberculosis",
+    "May be normal in early viral infections despite clinical illness",
+    "Raised in metastatic cancer and multiple myeloma due to paraproteins",
+    "Falsely low in polycythaemia and severe anaemia"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses entirely on identifying and treating the underlying disease. Never treat an isolated elevated ESR with non-steroidal anti-inflammatory drugs or steroids without an established etiology.",
+   "h": "Severity and staging",
+   "p": "ESR alone does not define disease severity; it supports clinical assessment of inflammation. Very high values suggest extensive tissue destruction or malignancy.",
    "b": [
-    "Anti-tuberculous therapy: initiated when diagnostic criteria for active tuberculosis are met",
-    "Systemic corticosteroids: initiated promptly if giant cell arteritis is suspected, avoiding delay for biopsy to prevent irreversible blindness",
-    "Targeted antimicrobials: guided by blood cultures for osteomyelitis or infective endocarditis",
-    "Supportive hydration: in multiple myeloma to reduce renal light-chain precipitation and manage hypercalcemia",
-    "Antiretroviral therapy: instituted appropriately for underlying HIV infection once acute opportunists are stabilized"
+    "ESR > 100 mm/h strongly suggests underlying malignancy or giant cell arteritis",
+    "Values 50-100 mm/h indicate moderate inflammatory activity",
+    "CRP is often more sensitive for acute bacterial severity",
+    "Persistent elevation despite treatment may indicate treatment failure",
+    "Rapid fall after therapy initiation suggests effective intervention",
+    "Extremely elevated ESR with weight loss raises suspicion of TB or cancer"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "ESR changes slowly because fibrinogen has a biological half-life of several days to weeks.",
+   "h": "Management, step by step",
+   "p": "ESR is a monitoring tool; management targets the underlying cause. Treat the diagnosed condition rather than the ESR value alone.",
    "b": [
-    "Do not repeat ESR daily or within 48 hours; it reflects past, not immediate, inflammation",
-    "Use CRP for monitoring rapid responses to treatment in acute bacterial infections",
-    "Recheck ESR every 2 to 4 weeks when monitoring chronic conditions like giant cell arteritis or osteomyelitis",
-    "Falling ESR alongside clinical improvement confirms effective suppression of the primary driver"
+    "Identify and treat the primary inflammatory or infectious cause",
+    "Repeat ESR after 4-6 weeks to assess treatment response",
+    "Corticosteroids reduce ESR in giant cell arteritis and polymyalgia rheumatica",
+    "Antibiotics directed at the specific organism for bacterial infections",
+    "Disease-modifying antirheumatic drugs for autoimmune conditions",
+    "Address anaemia or polycythaemia if contributing to factitious ESR"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Clinicians frequently confuse the clinical roles and performance characteristics of acute-phase reactants.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug selection depends on the aetiology of the elevated ESR; no drugs target ESR directly. Anti-inflammatory and antimicrobial agents address the underlying drivers.",
    "b": [
-    "C-reactive protein (CRP): CRP responds within 6 hours and clears rapidly; ESR rises over 24 to 48 hours and persists for weeks",
-    "Procalcitonin: specific for invasive bacterial infection; ESR and CRP can be elevated in both bacterial and viral infections",
-    "Plasma viscosity: independent of red cell factors and shapes; useful when severe anemia or hemoglobinopathies distort ESR"
+    "Corticosteroids: inhibit phospholipase A2, reduce capillary permeability; half-life 2-4 hours; monitor glucose, BP, infection risk",
+    "NSAIDs: inhibit cyclooxygenase-1 and -2; half-life 2-6 hours; avoid in renal impairment, GI bleed risk",
+    "DMARDs (e.g. methotrexate): inhibit dihydrofolate reductase; half-life 3-10 hours; monitor LFTs, renal function, bone marrow",
+    "Antibiotics (e.g. doxycycline, co-trimoxazole): bactericidal or bacteriostatic; variable half-lives; monitor resistance, allergic reactions",
+    "Biologics (e.g. anti-TNF): block tumour necrosis factor; half-life varies; monitor for TB reactivation, serious infections",
+    "Analgesics (e.g. paracetamol): analgesic and antipyretic; half-life 2 hours; hepatotoxicity risk in overdose"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Both hematologic anomalies and physical factors can create falsely high or falsely low values.",
+   "h": "Complications and red flags",
+   "p": "ESR is a non-specific marker that may rise in many inflammatory conditions; it does not diagnose disease alone. Markedly elevated ESR with specific symptoms warrants urgent assessment for underlying malignancy, giant cell arteritis, or severe infection.",
    "b": [
-    "Severe anemia falsely raises ESR by decreasing internal resistance to settling erythrocytes",
-    "Polycythemia falsely lowers ESR because high hematocrit impedes downward cell movement",
-    "Sickle cell anemia and spherocytosis falsely lower ESR because abnormal cell shapes prevent rouleaux formation",
-    "Pregnancy is typically associated with elevated ESR due to physiological rise in fibrinogen",
-    "Tilted sedimentation tubes or warm ambient room temperatures falsely accelerate erythrocyte settling",
-    "Normal or mildly elevated in PCP despite significant pulmonary disease"
+    "Markedly elevated ESR may mask underlying occult malignancy",
+    "New headache with temporal artery tenderness suggests giant cell arteritis",
+    "ESR > 100 mm/h in elderly patient warrants cancer workup",
+    "Persistent elevation without clear cause requires specialist review",
+    "Raised ESR with joint swelling may indicate septic arthritis",
+    "Very high ESR can occur in severe connective tissue disease flares"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "ESR interpretation varies by age, sex, and physiological state; pregnancy, anaemia, and infection alter baseline values. Always correlate with clinical picture and other inflammatory markers in these groups.",
+   "b": [
+    "Pregnancy naturally elevates ESR due to physiological plasma changes",
+    "Newborns and young children have lower baseline ESR values",
+    "Older adults may have ESR elevation from benign age-related changes",
+    "Renal disease can cause falsely low ESR due to anaemia",
+    "Liver cirrhosis may elevate ESR secondary to chronic inflammation",
+    "HIV patients may have persistently raised ESR from chronic immune activation"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "ESR is useful for monitoring disease activity and treatment response; it should not be used as a standalone screening tool. Regular review guides long-term management and detects relapse early.",
+   "b": [
+    "Primary prevention targets underlying inflammatory conditions",
+    "Secondary prevention uses ESR to monitor treatment response",
+    "Tertiary prevention focuses on preventing organ damage from chronic inflammation",
+    "Vaccination reduces infection-related ESR spikes",
+    "Screening for giant cell arteritis in patients with new headache",
+    "Prognosis depends on identifying and treating the underlying cause"
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "High fever with chills and flank pain",
+  "Inability to pass urine or blood in urine",
+  "Confusion or reduced consciousness"
+ ],
  "faq": [
   {
-   "q": "Can ESR distinguish between bacterial and viral meningitis?",
-   "a": "No. Elevations of CRP, ESR, and procalcitonin can occur in both and must not be used alone to direct antimicrobial decisions."
+   "q": "What does a high ESR indicate?",
+   "a": "A high ESR is a non-specific marker of inflammation, infection, or tissue damage."
   },
   {
-   "q": "Why is ESR almost zero in sickle cell anemia?",
-   "a": "Sickled erythrocytes are mechanically rigid and cannot physically stack into rouleaux, preventing accelerated sedimentation even during severe systemic inflammation."
+   "q": "Can ESR diagnose specific diseases?",
+   "a": "No, ESR alone cannot diagnose a specific disease; it supports clinical suspicion alongside other findings."
   },
   {
-   "q": "How does extreme anemia affect the interpretation of ESR?",
-   "a": "Anemia reduces the crowded cell effect in the tube, allowing cells to fall faster and producing a falsely high ESR."
+   "q": "Why is ESR useful in low-resource settings?",
+   "a": "It is a simple, cheap test that reflects the degree of inflammation when specialized tests are unavailable."
   }
  ],
  "exam": [
-  "A 72-year-old with headache has an ESR of 98 mm/hour; what is your immediate action? — Initiate high-dose systemic corticosteroids immediately before scheduling a temporal artery biopsy to prevent ischemic optic neuropathy and permanent blindness.",
-  "Why does a patient with high-grade fever and sickle cell disease have an ESR of 2 mm/hour? — Sickled erythrocytes cannot form rouleaux due to their altered membrane shape and rigidity, causing a falsely low ESR despite marked inflammation.",
-  "Why prefer CRP over ESR when monitoring antibiotic response in acute bacterial osteomyelitis? — CRP has a much shorter half-life and normalizes within days of successful therapy, whereas ESR remains elevated for weeks after inflammation resolves.",
-  "A patient with active pulmonary tuberculosis has severe microcytic anemia and an ESR of 115 mm/hour; how do you interpret this? — The marked elevation may be partly artifactual due to reduced hematocrit, although tuberculosis itself is a classic cause of ESR exceeding 100 mm/hour.",
-  "Why is ESR physiologically elevated in a healthy third-trimester pregnant woman? — Pregnancy induces a physiological rise in plasma fibrinogen, which neutralizes the erythrocyte negative surface charge and accelerates rouleaux formation.",
-  "In a patient with suspected Pneumocystis jirovecii pneumonia, what do you expect the ESR to show? — The ESR is typically normal or only mildly elevated in PCP, unlike the marked elevations seen in bacterial pneumonia or tuberculosis.",
-  "What non-inflammatory technical errors can falsely increase the Westergren ESR? — Tilting the Westergren tube away from vertical, high ambient laboratory temperature, and prolonged duration before reading the tube."
+  "What does a markedly elevated ESR suggest in a patient with fever — Key points: strongly suggests significant inflammation or infection; non-specific; supports but does not confirm diagnosis; must correlate with clinical findings and other labs.",
+  "How is ESR used to monitor response to treatment in chronic inflammatory conditions — Key points: serial ESR measurements track disease activity; a declining trend indicates response; rising trend may suggest relapse or treatment failure.",
+  "What conditions commonly cause an elevated ESR in East African hospitals — Key points: infections (tuberculosis, malaria, HIV-associated), connective tissue diseases, renal disease, and malignancies; parasitic infestations also raise ESR.",
+  "Why is ESR non-specific — Key points: depends on acute-phase proteins like fibrinogen and immunoglobulins; affected by age, sex, anemia, and albumin levels; not organ-specific.",
+  "How does anemia affect ESR interpretation — Key points: anemia typically increases ESR due to reduced red cell mass; must adjust clinical interpretation; do not treat ESR in isolation.",
+  "What is the expected ESR range in elderly patients — Key points: reference ranges increase with age; a ‘normal’ ESR in an older adult may still indicate inflammation; age-specific cut-offs apply.",
+  "How does ESR differ from CRP in acute infection — Key points: CRP rises and falls faster; ESR is slower to change; CRP is more specific for acute bacterial inflammation.",
+  "What iatrogenic factor can falsely elevate ESR — Key points: improper anticoagulant use or clotting in the sample tube; ensure correct mixing and handling.",
+  "In a patient with ESR 85 mm/h and no symptoms — Key points: investigate underlying cause; correlation with symptoms, signs, and other investigations is mandatory; do not ignore clinical context.",
+  "Why is ESR particularly valuable in resource-limited settings — Key points: requires minimal equipment; widely available; useful where advanced diagnostics like CRP or imaging are inaccessible.",
+  "What pitfalls exist in ESR testing — Key points: falsely low in polycythemia; falsely high in severe anemia; sample must be tested within 2 hours; tube position affects result."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever and weight loss. ESR is markedly elevated. Which statement best explains the ESR result?",
+   "o": [
+    "ESR is typically normal in HIV infection regardless of CD4 count",
+    "ESR elevation indicates active opportunistic infection or malignancy",
+    "ESR is falsely elevated due to anemia of chronic disease only",
+    "ESR correlates inversely with procalcitonin in HIV patients",
+    "ESR elevation rules out tuberculosis in this setting"
+   ],
+   "a": 1,
+   "e": "ESR is a non-specific marker of inflammation; marked elevation in an HIV patient suggests an active process such as infection or cancer, whereas it is typically normal or only mildly elevated in uncomplicated PCP."
+  },
+  {
+   "q": "Which of the following conditions is most likely to cause a disproportionately elevated ESR relative to CRP in a patient with suspected rheumatologic disease?",
+   "o": [
+    "Systemic lupus erythematosus",
+    "Polyarteritis nodosa",
+    "Rheumatoid arthritis",
+    "Giant cell arteritis",
+    "Sjögren's syndrome"
+   ],
+   "a": 1,
+   "e": "Polyarteritis nodosa typically shows markedly elevated ESR with only mild CRP elevation, unlike granulomatous or autoimmune conditions where both markers usually rise proportionally."
+  },
+  {
+   "q": "A patient from a low-resource setting presents with prolonged fever, night sweats, and lymphadenopathy. ESR is 85 mm/hr. Which investigation is most critical to establish diagnosis?",
+   "o": [
+    "Blood culture and sensitivity",
+    "HIV serology",
+    "Tuberculin skin test or IGRA",
+    "Serum procalcitonin",
+    "C-reactive protein level"
+   ],
+   "a": 2,
+   "e": "In this clinical context with markedly elevated ESR, tuberculosis must be excluded as a leading cause; HIV co-infection is also common and impacts diagnostic approach."
+  },
+  {
+   "q": "Which statement regarding ESR interpretation in tropical febrile illnesses is correct?",
+   "o": [
+    "ESR may be markedly elevated in bacterial co-infection alongside malaria",
+    "ESR is typically normal in malaria regardless of severity",
+    "ESR elevation correlates directly with parasite density in all malaria species",
+    "ESR is the preferred test to differentiate viral from bacterial etiology",
+    "ESR elevation excludes dengue fever diagnosis"
+   ],
+   "a": 0,
+   "e": "ESR is non-specific and can be elevated in bacterial infections occurring alongside malaria; it is not a reliable standalone differentiator of etiology in tropical settings."
+  },
+  {
+   "q": "A 50-year-old patient with untreated HIV presents with ESR 110 mm/hr. Which finding would most strongly suggest tuberculosis rather than HIV-associated immune reconstitution inflammatory syndrome?",
+   "o": [
+    "Absence of fever for less than two weeks",
+    "Positive cryptococcal antigen test",
+    "Upper lobe cavitary lesion on chest X-ray",
+    "Marked neutrophilia on CBC",
+    "Elevated serum lactate dehydrogenase"
+   ],
+   "a": 2,
+   "e": "Upper lobe cavitary lesion is a classic radiographic feature of pulmonary tuberculosis; IRIS typically occurs after ART initiation and does not produce such cavitary changes."
+  },
+  {
+   "q": "In a patient with suspected visceral leishmaniasis, which statement about ESR is most accurate?",
+   "o": [
+    "ESR is typically normal due to parasite evasion of inflammation",
+    "ESR elevation correlates directly with parasite load and is a useful monitoring tool",
+    "ESR is markedly elevated only in post-kala-azar dermal leishmaniasis",
+    "ESR has no diagnostic value as it is always below 20 mm/hr",
+    "ESR elevation rules out concurrent bacterial infection"
+   ],
+   "a": 1,
+   "e": "In visceral leishmaniasis, ESR is typically elevated and correlates with disease burden; serial measurements can help monitor treatment response, though it is non-specific."
+  },
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever and weight loss. ESR is markedly elevated. Which finding best supports a diagnosis of TB over other chronic infections?",
+   "o": [
+    "Positive Mantoux test",
+    "Negative blood culture",
+    "Low albumin with high ESR",
+    "Peripheral eosinophilia",
+    "Negative HIV test"
+   ],
+   "a": 2,
+   "e": "Low albumin (hypoalbuminemia) is a well-known negative acute-phase reactant; its presence alongside markedly elevated ESR supports chronic inflammation like TB. Other options are either non-specific or incorrect."
+  },
+  {
+   "q": "In a patient with suspected rheumatic fever, which ESR threshold suggests active disease when combined with other Jones criteria?",
+   "o": [
+    "Less than 20 mm/hr",
+    "20-29 mm/hr",
+    "30-49 mm/hr",
+    "50-70 mm/hr",
+    "70 mm/hr or more"
+   ],
+   "a": 3,
+   "e": "An ESR of 50 mm/hr or greater is one of the major Jones criteria for active rheumatic fever. Lower thresholds are not sufficient as standalone major criteria."
+  },
+  {
+   "q": "Which statement about ESR interpretation in low-resource settings is correct?",
+   "o": [
+    "ESR is unaffected by malnutrition",
+    "ESR correlates directly with infection severity",
+    "Pregnancy and anemia falsely elevate ESR",
+    "ESR replaces CRP in TB diagnosis",
+    "Thalassemia trait lowers ESR significantly"
+   ],
+   "a": 2,
+   "e": "Iron-deficiency anemia and chronic disease elevate ESR; thalassemia trait does not significantly lower it. Pregnancy is a well-known physiological cause of ESR elevation."
+  },
+  {
+   "q": "A patient with suspected endocarditis has a normal ESR. Which statement best guides further investigation?",
+   "o": [
+    "ESR is 100% sensitive for endocarditis",
+    "Normal ESR reliably excludes endocarditis",
+    "ESR may be normal in early infection or antibiotic-treated patients",
+    "Repeat ESR in 48 hours always becomes elevated",
+    "ESR is the gold standard for diagnosis"
+   ],
+   "a": 2,
+   "e": "ESR can be normal in early endocarditis, in patients already on antibiotics, or with prosthetic valves. It has high sensitivity but not 100%; clinical suspicion must guide further testing."
+  },
+  {
+   "q": "In a febrile infant in a low-resource setting, a very high ESR is most useful for which purpose?",
+   "o": [
+    "Confirming viral etiology",
+    "Ruling out bacterial sepsis",
+    "Diagnosing malaria specifically",
+    "Monitoring hydration status",
+    "Replacing blood culture need"
+   ],
+   "a": 1,
+   "e": "ESR is non-specific but very high values in a febrile infant raise concern for serious bacterial infection, supporting the need for sepsis workup. It does not rule out sepsis nor diagnose malaria."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of a markedly elevated ESR in a low-resource setting.",
+   "marks": 5,
+   "answer": "1. Tuberculosis (especially pelvic and renal) triggers chronic inflammation via cytokines. 2. Malaria causes acute phase response and anaemia, raising ESR. 3. Rheumatic fever and other connective tissue disorders drive polyclonal gammaglobulin elevation. 4. Chronic infections such as HIV/AIDS or visceral leishmaniasis sustain high ESR."
+  },
+  {
+   "q": "Explain why ESR is non-specific and how CRP improves diagnostic confidence.",
+   "marks": 5,
+   "answer": "ESR measures red cell fall influenced by fibrinogen and immunoglobulins but lags behind acute changes. CRP rises and falls rapidly with acute inflammation, offering better early detection and monitoring of infection response, though both lack pathogen-specificity."
+  },
+  {
+   "q": "Describe the clinical features that suggest a diagnosis of giant cell arteritis in a patient with a high ESR.",
+   "marks": 5,
+   "answer": "New onset headache, scalp tenderness, jaw claudication on chewing, and visual disturbances such as blurred vision or amaurosis fugax. Temporal artery biopsy confirms the diagnosis; urgent high-dose glucocorticoids prevent permanent vision loss."
+  },
+  {
+   "q": "Outline the steps to interpret an ESR result in a 65-year-old man from a rural area presenting with fever and weight loss.",
+   "marks": 5,
+   "answer": "1. Correct for age: expected upper limit is approximately age/2 mm/h (e.g., 32 mm/h for age 64). 2. Review full blood count for anaemia or leucocytosis. 3. Request CRP and procalcitonin to assess acute vs chronic inflammation. 4. Correlate with clinical picture to identify underlying infection, malignancy, or autoimmune disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the mechanism, clinical features, investigations, and management of an elevated ESR in a patient suspected of having tuberculosis in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Pathophysiology and Mechanism (6 marks)** The ESR is an indirect marker of systemic inflammation driven by acute-phase proteins, predominantly fibrinogen and immunoglobulins. In tuberculosis, Mycobacterium tuberculosis antigens activate macrophages and T-cells, releasing cytokines (TNF-α, IL-1, IL-6) that stimulate hepatic production of fibrinogen. Increased fibrinogen causes red blood cells to aggregate and fall faster in anticoagulated blood over one hour. **Clinical Features (4 marks)** Patients often present insidiously with low-grade fever, night sweats, and progressive weight loss. A chronic cough, haemoptysis, or chest pain may indicate pulmonary involvement. Extrapulmonary TB (e.g., lymph node, renal, or meningeal) produces site-specific signs. A markedly elevated ESR, often > 70 mm/h, supports the diagnosis when combined with constitutional symptoms. **Investigations (5 marks)** Chest X-ray may show apical infiltrates or cavitation. Sputum smear microscopy and GeneXpert MTB/RIF are first-line for pulmonary TB. ESR and CRP are non-specific but typically very high. HIV testing is essential. Biopsy or fine-needle aspiration may be required for extrapulmonary disease. Laboratory findings may include anaemia of chronic disease and mild leucocytosis. **Management (5 marks)** Standard WHO-recommended short-course chemotherapy with a four-drug regimen (isoniazid, rifampicin, pyrazinamide, ethambutol) for 6 months, followed by continuation phase. Directly Observed Treatment (DOT) improves adherence and prevents resistance. Corticosteroids are added for TB meningitis or severe immune reconstitution inflammatory syndrome. Infection control measures are vital in ward settings. **Complications (5 marks)** Untreated or drug-resistant TB causes progressive organ damage, respiratory failure, and death. Complications include bronchiectasis, constrictive pericarditis (if cardiac involvement), and neurological deficits from TB meningitis. HIV co-infection increases morbidity; immune reconstitution inflammatory syndrome (IRIS) may occur after antiretroviral therapy initiation."
+  }
  ],
  "related": [
   "C-Reactive Protein",
-  "Multiple Myeloma",
-  "Giant Cell Arteritis",
+  "Procalcitonin",
+  "Complete Blood Count",
+  "Acute Phase Response",
   "Tuberculosis",
-  "Acute Rheumatic Fever",
-  "Anemia of Chronic Disease"
+  "Malaria",
+  "HIV Medicine",
+  "Renal Disease"
  ],
  "kind": "disease",
- "model": "gemini-3.8-flash",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }
