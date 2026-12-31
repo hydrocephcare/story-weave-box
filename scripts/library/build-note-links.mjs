@@ -24,6 +24,8 @@ try {
   for (const d of drugs) if (/[\/+]/.test(d.name)) d.terms = d.terms.filter((t) => !(alone.has(t) && alone.get(t) !== d.id));
   const usable = drugs.filter((d) => d.terms.length);
   fs.writeFileSync(path.join(root, "src/data/drugIndex.json"), JSON.stringify(usable));
+  // the same list as a plain module: the server builder and Node read it without a JSON import
+  fs.writeFileSync(path.join(root, "src/data/drugNames.js"), `// Made by scripts/library/build-note-links.mjs from the drug cards. Do not edit.\nexport default ${JSON.stringify(usable)};\n`);
 
   const notes = JSON.parse(read("src/data/staticNotes.json"));
   const byDrug = {}, byNote = {};
