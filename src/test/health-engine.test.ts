@@ -95,3 +95,11 @@ describe("every health course", () => {
     expect(guessCourse("Unit: x", "BPharm_cat.pdf")).toBe("pharmacy"); expect(guessCourse("Paediatrics CAT 1. A nurse calls you")).toBe("medicine");
   });
 });
+
+describe("the server build", () => {
+  it("has no JSON import attributes in shared code: the builder of the live site cannot read them", async () => {
+    const fs = await import("node:fs"), path = await import("node:path");
+    const files = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? (e.name === "test" || e.name === "node_modules" ? [] : files(path.join(d, e.name))) : /\.(js|ts|tsx|mjs)$/.test(e.name) ? [path.join(d, e.name)] : []));
+    expect(["src", "api", "functions"].flatMap(files).filter((f) => /from\s+["'][^"']+\.json["']\s+(with|assert)\s*\{/.test(fs.readFileSync(f, "utf8")))).toEqual([]);
+  });
+});

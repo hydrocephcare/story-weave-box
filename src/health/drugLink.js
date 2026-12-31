@@ -1,6 +1,6 @@
 // One medicine, two pages: plain words and the interaction check on the health site, the drug card and its questions in the pharmacology library.
 // This file knows which card belongs to which medicine, so that neither side writes again what the other already has.
-import DRUGS from "../data/drugIndex.json" with { type: "json" };
+import DRUGS from "../data/drugNames.js";
 import { MEDICINES } from "./medicines.js";
 
 const low = (s) => String(s).toLowerCase().trim();
