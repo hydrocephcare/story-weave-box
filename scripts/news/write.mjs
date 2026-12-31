@@ -3,7 +3,7 @@ import { maintenanceRequest } from "../topics/maintenance-client.mjs";
 
 /** Resolves to the finished report. Sets job.ready while a report that passed every rule waits for the medical reader. `accept` may refuse a review. */
 export async function writeReport(job, { accept = () => {}, request = maintenanceRequest } = {}) {
-  const { sources } = job, base = { title: job.title, kind: job.kind, section: job.section, sources };
+  const { sources } = job, base = { title: job.title, kind: job.kind, section: job.section, ...(job.audience ? { audience: job.audience } : {}), sources };
   let { report, problems } = job.report ? { report: job.report, problems: [] } : await request("news-draft", base);
   // Missing parts are written on their own; anything else is corrected in the text.
   const short = (list) => list.some((p) => /words; at least|headed sections|section headed|"For medical students"/.test(p));

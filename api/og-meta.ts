@@ -2,6 +2,7 @@ import { topicIndexable, topicTitle } from "../src/lib/topicMeta.js";
 import { PAGE_META, isKnownPath, isPrivatePath, searchTitle } from "../src/lib/pageMeta.js";
 import { cleanNote, leadSentence } from "../src/lib/noteClean.js";
 import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
+import { healthText } from "../src/health/serverText.js";
 import { ANKI_FAQ } from "../src/lib/ankiFaq.js";
 import { subjectPicture } from "../src/lib/sharePictures.js";
 
@@ -1131,7 +1132,7 @@ export default async function handler(req: Request): Promise<Response> {
   // Query parameters are deliberately preserved for app behaviour and excluded from canonical URLs.
   const requestedPath = originalPath.split("?")[0];
   const normalizedPath = requestedPath.length > 1 ? requestedPath.replace(/\/+$/, "") : "/";
-  if (isCrawler(ua) && !isKnownPath(normalizedPath)) {
+  if (isCrawler(ua) && (!isKnownPath(normalizedPath) || (normalizedPath.startsWith("/medicines/") && !healthText(normalizedPath)))) {
     // no page answers this address: a copy of the home page here would be indexed as a duplicate
     const missing = buildHtml({ title: "Page not found | Ompath Study", description: "There is no page at this address. Use the links below to find notes, questions and past papers.", url: `https://www.ompathstudy.com${normalizedPath}`, ogImage: OG_FALLBACK_IMAGE });
     return new Response(missing.replace("</title>", '</title><meta name="robots" content="noindex,follow" />'), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex, follow", "cache-control": "public, max-age=300" } });
@@ -1225,6 +1226,13 @@ export default async function handler(req: Request): Promise<Response> {
       if (own?.body) bodyExtra = `<section>${own.body}</section>${bodyExtra}`;
       if (own?.schema) schemaJson = JSON.stringify([...own.schema, JSON.parse(schemaJson)]);
       if (pathKey === "/papers") bodyExtra += await buildLiveIndexLinks("papers");
+    } else if (healthText(normalizedPath)) {
+      const page = healthText(normalizedPath)!, known = PAGE_META[normalizedPath];
+      title = known?.title ?? page.title ?? title;
+      description = known?.description ?? page.description ?? description;
+      schemaJson = JSON.stringify([{ "@context": "https://schema.org", "@type": "MedicalWebPage", name: title, description, url: absoluteUrl, inLanguage: "en", audience: { "@type": "PeopleAudience", audienceType: "Patient" }, isPartOf: { "@type": "WebSite", name: "OmpathStudy", url: origin } }, ...(page.schema ?? [])]);
+      bodyExtra = page.html;
+      ogImage = cardUrl(title.split(" | ")[0], "", "Health help");
     } else if (PAGE_META[normalizedPath]) {
       const known = PAGE_META[normalizedPath];
       title = known.title;

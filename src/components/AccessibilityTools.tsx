@@ -1,4 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { hasKiswahili } from "@/components/health/KiswahiliStrip";
+import { setLang, translated, useLang } from "@/health/lang";
 import { Accessibility, Languages, Minus, Plus, RotateCcw, Square, Volume2, X } from "lucide-react";
 
 /**
@@ -12,7 +15,7 @@ const KEY = "ompath_a11y";
 /** Opens the panel from the menu and the footer: on a phone there is no floating tab, because it covers the text. */
 export const openReadingTools = () => window.dispatchEvent(new CustomEvent("ompath:reading-tools"));
 
-const LANGS: [string, string][] = [["sw", "Kiswahili"], ["fr", "Français"], ["ar", "العربية"], ["es", "Español"], ["pt", "Português"], ["hi", "हिन्दी"], ["zh-CN", "中文"], ["am", "አማርኛ"], ["ha", "Hausa"], ["yo", "Yorùbá"], ["ig", "Igbo"], ["zu", "isiZulu"], ["de", "Deutsch"], ["ru", "Русский"], ["bn", "বাংলা"], ["ur", "اردو"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"], ["fil", "Filipino"]];
+const LANGS: [string, string][] = [["fr", "Français"], ["ar", "العربية"], ["es", "Español"], ["pt", "Português"], ["hi", "हिन्दी"], ["zh-CN", "中文"], ["am", "አማርኛ"], ["ha", "Hausa"], ["yo", "Yorùbá"], ["ig", "Igbo"], ["zu", "isiZulu"], ["de", "Deutsch"], ["ru", "Русский"], ["bn", "বাংলা"], ["ur", "اردو"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"], ["fil", "Filipino"]];
 
 function load(): Prefs {
   try { return { ...DEFAULTS, ...(JSON.parse(localStorage.getItem(KEY) ?? "{}") as Partial<Prefs>) }; } catch { return DEFAULTS; }
@@ -31,6 +34,7 @@ function apply(p: Prefs) {
 
 export default function AccessibilityTools() {
   const [open, setOpen] = useState(false);
+  const lang = useLang(), { pathname } = useLocation();
   const [prefs, setPrefs] = useState<Prefs>(load);
   const [speaking, setSpeaking] = useState(false);
   const panel = useRef<HTMLDivElement>(null);
@@ -108,6 +112,15 @@ export default function AccessibilityTools() {
 
           <div className="mt-3 space-y-3">
             <div>
+              <p className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold text-muted-foreground"><Languages className="h-3.5 w-3.5" /> Language / Lugha</p>
+              <div className="grid grid-cols-2 gap-2" role="group" aria-label="Language / Lugha">
+                <button type="button" lang="en" aria-pressed={lang === "en"} className={`${btn} ${lang === "en" ? on : ""}`} onClick={() => setLang("en")}>English</button>
+                <button type="button" lang="sw" aria-pressed={lang === "sw"} className={`${btn} ${lang === "sw" ? on : ""}`} onClick={() => setLang("sw")}>Kiswahili</button>
+              </div>
+              {lang === "sw" && <p lang="sw" className="mt-2 text-sm leading-snug"><Link to="/health" onClick={() => setOpen(false)} className="font-bold text-primary hover:underline">Kurasa za afya kwa Kiswahili</Link>. {hasKiswahili(pathname) ? "Ukurasa huu uko kwa Kiswahili." : <a href={translated("sw")} target="_blank" rel="noopener noreferrer" className="font-bold text-primary hover:underline">Tafsiri ukurasa huu</a>}</p>}
+            </div>
+
+            <div>
               <p className="mb-1.5 text-xs font-semibold text-muted-foreground">Text size · {prefs.size}%</p>
               <div className="grid grid-cols-3 gap-2">
                 <button type="button" className={btn} onClick={() => set("size", Math.max(80, prefs.size - 10))} aria-label="Smaller text"><Minus className="h-3.5 w-3.5" /> A</button>
@@ -147,7 +160,7 @@ export default function AccessibilityTools() {
             )}
 
             <div>
-              <label className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold text-muted-foreground" htmlFor="a11y-lang"><Languages className="h-3.5 w-3.5" /> Translate this page</label>
+              <label className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold text-muted-foreground" htmlFor="a11y-lang"><Languages className="h-3.5 w-3.5" /> Other languages</label>
               <select id="a11y-lang" defaultValue="" onChange={(e) => { translate(e.target.value); e.target.value = ""; }} className="min-h-9 w-full rounded-lg border border-border bg-background px-2 text-xs font-semibold">
                 <option value="" disabled>Choose a language…</option>
                 {LANGS.map(([c, n]) => <option key={c} value={c}>{n}</option>)}

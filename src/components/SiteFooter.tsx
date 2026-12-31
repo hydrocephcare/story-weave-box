@@ -28,6 +28,7 @@ const COMPANY = [
   { to: "/partners", label: "Partners" },
   { to: "/contact", label: "Contact us" },
   { to: "/download-app", label: "Get the app" },
+  { to: "/how-we-write", label: "How we write and check" },
   { to: "/news", label: "Health news" },
   { to: "/questions", label: "Common health questions" },
   { to: "/stories", label: "Student stories" },

@@ -23,6 +23,8 @@ const HomeLatest = lazy(() => import("@/components/HomeLatest"));
 const HomeExams = lazy(() => import("@/components/HomeExams"));
 const HomeWrap = lazy(() => import("@/components/HomeWrap"));
 const HomeNews = lazy(() => import("@/components/HomeNews"));
+const HomeQuestions = lazy(() => import("@/components/HomeQuestions"));
+const HomeHealth = lazy(() => import("@/components/HomeHealth"));
 const HomeStories = lazy(() => import("@/components/HomeStories"));
 const ContestPromo = lazy(() => import("@/components/ContestPromo"));
 const FriendZoneTeaser = lazy(() => import("@/components/FriendZoneTeaser"));
@@ -201,6 +203,8 @@ export default function Index() {
       <DeferredHomeSection minHeight={0}><HomeWrap /></DeferredHomeSection>
       <DeferredHomeSection minHeight={420}><HomeLatest year={year} /></DeferredHomeSection>
       <DeferredHomeSection minHeight={0}><HomeNews /></DeferredHomeSection>
+      <DeferredHomeSection minHeight={420}><HomeHealth /></DeferredHomeSection>
+      <DeferredHomeSection minHeight={0}><HomeQuestions /></DeferredHomeSection>
 
       <section className="mx-auto mt-14 max-w-6xl px-5 sm:mt-20" aria-labelledby="exam-season">
         <div className="overflow-hidden rounded-2xl bg-[hsl(var(--ink))] text-white lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">

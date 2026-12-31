@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Accessibility, BarChart3, BellRing, Bookmark, CalendarDays, CloudUpload, CreditCard, Download, Info, LayoutDashboard, LogOut, MessageSquare, Moon, Newspaper, RotateCcw, Share2, ShieldCheck, Trash2, Users } from "lucide-react";
+import { Accessibility, BarChart3, BellRing, Bookmark, CalendarDays, CloudUpload, CreditCard, Download, Info, LayoutDashboard, LogOut, MessageSquare, Moon, Newspaper, RotateCcw, Share2, ShieldCheck, Stethoscope, Trash2, Users } from "lucide-react";
 import { useTheme } from "next-themes";
 import AppList from "./AppList";
 import { Switch } from "@/components/ui/switch";
@@ -66,6 +66,7 @@ export default function AppMe() {
       ]} />
       <AppList title="More" rows={[
         { to: "/news", label: "Health news", icon: Newspaper },
+        { to: "/health", label: "Health help", icon: Stethoscope },
         { to: "/questions", label: "Health questions", icon: MessageSquare },
         { to: "/stories", label: "Student stories", icon: Users },
         { label: "Share the app", icon: Share2, onClick: () => tellApp("share", { title: "OmpathStudy", text: "Medical notes, MCQs and past papers on your phone:", url: "https://www.ompathstudy.com/download-app" }) },

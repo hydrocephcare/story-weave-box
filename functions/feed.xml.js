@@ -7,7 +7,7 @@ export const onRequestGet = async ({ env }) => {
   try {
     const sql = neon(env.DATABASE_URL);
     const [stories, topics, mcqs] = await Promise.all([
-      sql`SELECT CASE category WHEN 'Health news' THEN '/news/' WHEN 'Health questions' THEN '/questions/' ELSE '/stories/' END || slug AS path, title, meta_description AS summary, created_at AS at
+      sql`SELECT CASE category WHEN 'Health news' THEN '/news/' WHEN 'Health questions' THEN '/questions/' WHEN 'Maswali ya afya' THEN '/maswali/' ELSE '/stories/' END || slug AS path, title, meta_description AS summary, created_at AS at
         FROM public.stories WHERE published = true AND deleted_at IS NULL AND password_protected = false AND slug IS NOT NULL
         AND (scheduled_at IS NULL OR scheduled_at <= now()) ORDER BY created_at DESC LIMIT 60`,
       // a topic page is written out with the next build of the site, so it is listed two hours after it was checked

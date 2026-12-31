@@ -4,9 +4,12 @@
 export const NEWS_CATEGORY = "Health news";
 /** Answers to common questions: laid out like the news, on their own page (/questions) and never in a list of news or stories. */
 export const QUESTIONS_CATEGORY = "Health questions";
-export const QUESTION_GROUPS = { signs: "Signs and symptoms", what: "Causes and meaning", treat: "Treatment and first aid", prevent: "Prevention", body: "Normal values" };
+export const QUESTION_GROUPS = { signs: "Signs and symptoms", what: "Causes and meaning", treat: "Treatment and first aid", prevent: "Prevention", body: "Normal values", meds: "Medicines", tests: "Tests and results", medics: "For medics" };
+/** The same answers in Kiswahili, at /maswali. */
+export const KISWAHILI_CATEGORY = "Maswali ya afya";
+export const KISWAHILI_GROUPS = { signs: "Dalili", what: "Sababu na maana", treat: "Matibabu na huduma ya kwanza", prevent: "Kinga", body: "Viwango vya kawaida", meds: "Dawa", tests: "Vipimo" };
 /** The categories that are not stories written by students. */
-export const DESK_CATEGORIES = [NEWS_CATEGORY, QUESTIONS_CATEGORY];
+export const DESK_CATEGORIES = [NEWS_CATEGORY, QUESTIONS_CATEGORY, KISWAHILI_CATEGORY];
 export const SECTIONS = { kenya: "Kenya", africa: "Africa", world: "World", health: "Health guides", training: "Medical training" };
 
 /** A section a report may carry. "question" is not shown among the sections of the news. */
@@ -83,6 +86,7 @@ export function readNewsTags(tags) {
     group: all("ask")[0]?.[0] || "",
     about: all("about")[0]?.[0] || "",
     event: all("event")[0]?.[0] || "",
+    of: all("of")[0]?.[0] || "",
     updated: all("updated")[0]?.[0] || "",
     key: all("key").map(([k]) => k),
     sources: all("source").map(([name, url]) => ({ name, url: https(url) })).filter((s) => s.url),

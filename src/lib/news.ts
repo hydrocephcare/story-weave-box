@@ -1,17 +1,17 @@
 // Health reports and guides on the stories site. They share the stories table; see api/_lib/newsHtml.js for how they are written down.
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
-import { DESK_CATEGORIES, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS, readNewsTags } from "../../api/_lib/newsHtml.js";
+import { DESK_CATEGORIES, KISWAHILI_CATEGORY, KISWAHILI_GROUPS, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS, readNewsTags } from "../../api/_lib/newsHtml.js";
 
-export { DESK_CATEGORIES, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS };
+export { DESK_CATEGORIES, KISWAHILI_CATEGORY, KISWAHILI_GROUPS, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS };
 /** For a list of student stories: leaves out everything the health desk writes. */
 export const NOT_STORIES = `(${DESK_CATEGORIES.map((c) => `"${c}"`).join(",")})`;
 export type SectionKey = "kenya" | "africa" | "world" | "health" | "training";
 export type NewsRow = { id: string; title: string; slug: string; content?: string; category: string; created_at: string; cover_image_url: string | null; meta_title?: string | null; meta_description: string | null; reading_time_minutes: number | null; tags: string[] | null };
-export type NewsInfo = { section: SectionKey | "question"; group: string; about: string; event: string; updated: string; key: string[]; sources: { name: string; url: string }[]; pictures: { url: string; caption: string; credit: string; page: string }[]; topics: string[]; auto: boolean };
+export type NewsInfo = { section: SectionKey | "question"; group: string; about: string; event: string; of?: string; updated: string; key: string[]; sources: { name: string; url: string }[]; pictures: { url: string; caption: string; credit: string; page: string }[]; topics: string[]; auto: boolean };
 export type News = NewsRow & { info: NewsInfo };
 
-export const newsPath = (n: { slug: string; category?: string | null }) => `/${n.category === QUESTIONS_CATEGORY ? "questions" : "news"}/${n.slug}`;
+export const newsPath = (n: { slug: string; category?: string | null }) => `/${n.category === QUESTIONS_CATEGORY ? "questions" : n.category === KISWAHILI_CATEGORY ? "maswali" : "news"}/${n.slug}`;
 export const isNews = (row: { category?: string | null }) => row.category === NEWS_CATEGORY;
 export const newsDate = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
@@ -41,7 +41,7 @@ const PLACES = "Kenya|Uganda|Tanzania|Rwanda|Burundi|South Sudan|Sudan|Ethiopia|
 /** The country a report is about, when its title names one. South Sudan comes before Sudan. */
 export const placeOf = (n: Pick<News, "title" | "info">) => (n.info.section === "kenya" ? "Kenya" : ["africa", "world"].includes(n.info.section) ? PLACES.find((p) => p !== "Kenya" && new RegExp(`\\b${p}\\b`).test(n.title)) ?? "" : "");
 /** The word shown on a report: its country, or else its section. */
-export const labelOf = (n: Pick<News, "title" | "info">) => placeOf(n) || (n.info.section === "question" ? (QUESTION_GROUPS as Record<string, string>)[n.info.group] ?? "Health questions" : n.info.section === "training" ? "Careers" : SECTIONS[n.info.section]);
+export const labelOf = (n: Pick<News, "title" | "info"> & { category?: string }) => placeOf(n) || (n.category === KISWAHILI_CATEGORY ? (KISWAHILI_GROUPS as Record<string, string>)[n.info.group] ?? "Maswali ya afya" : n.info.section === "question" ? (QUESTION_GROUPS as Record<string, string>)[n.info.group] ?? "Health questions" : n.info.section === "training" ? "Careers" : SECTIONS[n.info.section]);
 
 const newestFirst = (rows: News[]) => [...new Map(rows.map((r) => [r.id, r])).values()].sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at));
 export const PAGE = 18;
@@ -81,6 +81,14 @@ export function useFeed(tag: string) {
 export async function loadReport(slug: string): Promise<News | null> {
   const { data } = await supabase.from("stories").select(`${LIST},content,meta_title`).eq("slug", slug).eq("published", true).is("deleted_at", null).maybeSingle().then((r) => r, () => ({ data: null }));
   return read(data ? [data as unknown as NewsRow] : (await preview()).filter((r) => r.slug === slug))[0] ?? null;
+}
+
+/** The same answer in the other language, when there is one: from English to Kiswahili or back. */
+export async function loadTwin(slug: string, of = ""): Promise<string> {
+  const q = supabase.from("stories").select("slug").eq("published", true).is("deleted_at", null);
+  const { data } = await (of ? q.eq("category", QUESTIONS_CATEGORY).eq("slug", of) : q.eq("category", KISWAHILI_CATEGORY).contains("tags", [`of:${slug}`])).limit(1).then((r) => r, () => ({ data: null }));
+  const found = (data as { slug: string }[] | null)?.[0]?.slug;
+  return found ? `/${of ? "questions" : "maswali"}/${found}` : "";
 }
 
 export function useNews(limit?: number, category = NEWS_CATEGORY) {
