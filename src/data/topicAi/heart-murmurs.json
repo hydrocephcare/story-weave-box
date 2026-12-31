@@ -1,173 +1,464 @@
 {
  "medical": true,
+ "clinicalScope": "Heart murmur detection in a patient with possible rheumatic heart disease in East Africa",
+ "title": "Heart Murmurs",
  "subject": "Medicine",
- "summary": "Heart murmurs are sounds from turbulent blood flow across valves or vessels. They guide clinicians to suspect structural, infectious, or functional cardiac disease. Evaluation integrates history, exam, and targeted tests.",
+ "summary": "A heart murmur is an extra or unusual sound heard during a heartbeat, caused by turbulent blood flow. In clinical practice, it often signals underlying structural heart disease such as valve disease or congenital defects.",
  "aka": [
-  "cardiac murmur"
+  "Cardiac murmur"
+ ],
+ "glance": [
+  {
+   "a": "Timing",
+   "b": "Systolic, diastolic or continuous based on cardiac cycle phase"
+  },
+  {
+   "a": "Pitch",
+   "b": "High-pitched (regurgitant) or low-pitched (stenotic)"
+  },
+  {
+   "a": "Location",
+   "b": "Best heard at specific valve areas (aortic, pulmonary, mitral, tricuspid)"
+  },
+  {
+   "a": "Associated signs",
+   "b": "Thrill, displaced apex, hepatomegaly or peripheral oedema"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A heart murmur is an audible or palpable sound from abnormal blood flow. Diagnosis starts with a focused history, auscultation, and assessment of timing, quality, and radiation.",
+   "h": "Definition and classification",
+   "p": "A heart murmur is an extra sound heard during auscultation, resulting from turbulent blood flow across cardiac valves or vessels. Classification depends on timing (systolic, diastolic, continuous), intensity (Grade I-VI), and associated physical findings.",
    "b": [
-    "Timing (systolic, diastolic, continuous)",
-    "Quality (harsh, blowing, soft)",
-    "Radiation (to neck, back, axilla)",
-    "Associated signs (e.g., thrill, displaced apex)"
+    "Systolic murmurs occur during ventricular contraction and ejection",
+    "Diastolic murmurs occur during ventricular filling and relaxation",
+    "Continuous murmurs span both systole and diastole",
+    "Grade I is very faint, Grade VI audible without stethoscope contact",
+    "Radiation describes where sound travels (e.g., to carotids in aortic stenosis)"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Heart murmurs are common clinical findings; prevalence varies by underlying cause. In East Africa, rheumatic heart disease remains a leading cause of significant murmurs in young adults. Innocent murmurs are frequent in children and pregnant women.",
+   "b": [
+    "Rheumatic heart disease is the most common acquired valvular disease in Kenya",
+    "Peak incidence occurs in children aged 5-15 years after streptococcal infection",
+    "Innocent murmurs affect up to 50% of healthy children",
+    "Pregnancy increases blood volume, causing functional flow murmurs",
+    "Rheumatic fever incidence has declined but remains endemic in low-resource settings"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Heart murmurs arise from structural abnormalities, functional states, or pathological processes affecting blood flow. Common aetiologies include valvular disease, congenital shunts, and systemic conditions affecting cardiac function.",
+   "b": [
+    "Rheumatic fever from group A streptococcus causes valve damage and scarring",
+    "Congenital bicuspid aortic valve is a common structural cause",
+    "Innocent murmurs result from normal flow in thin-chested individuals",
+    "Hypertension and anaemia cause functional flow murmurs",
+    "Endocarditis infects damaged valves, causing new murmurs"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Murmur development begins with a trigger that alters normal blood flow dynamics, creating turbulence audible as a murmur. The sequence links structural or functional changes to audible findings and clinical signs.",
+   "b": [
+    "Valve leaflet thickening or fusion from rheumatic disease narrows the orifice",
+    "Pressure gradient builds across the stenotic valve during ejection",
+    "Turbulent flow generates the audible murmur heard on auscultation",
+    "Regurgitation occurs when valves fail to close competently",
+    "Left ventricular hypertrophy may develop as a compensatory response to pressure overload"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Rheumatic fever triggers an autoimmune response against cardiac tissue, primarily the mitral and aortic valves. Gross pathology shows verrucous vegetations and commissural fusion; microscopy reveals fibrinoid necrosis and Aschoff bodies with lymphocytes and Anitschkow cells in the myocardium.",
+   "b": [
+    "Autoimmune attack on mitral and aortic valve leaflets after group A streptococcus infection",
+    "Gross: verrucous vegetations, thickened leaflets, and fused commissures",
+    "Microscopy: fibrinoid necrosis and Aschoff nodules in the myocardium",
+    "Chronic scarring leads to valve stenosis or regurgitation",
+    "Left atrial and ventricular dilation from volume or pressure overload",
+    "Right heart failure develops in advanced rheumatic heart disease"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with new or changing heart murmurs, often accompanied by systemic signs of inflammation. The auscultatory findings depend on whether the lesion is primarily stenosis or regurgitation, and severity correlates with functional class.",
+   "b": [
+    "Mid-systolic click followed by late systolic murmur suggests mitral valve prolapse",
+    "Diastolic rumble at apex indicates rheumatic mitral stenosis",
+    "Early diastolic decrescendo murmur at left sternal edge suggests aortic regurgitation",
+    "Thrill felt at the apex or left sternal border signals high-flow lesions",
+    "Opening snap heard after S2 in severe mitral stenosis",
+    "Pulmonary hypertension signs (loud P2, right ventricular heave) in advanced disease"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed history must seek prior episodes of acute rheumatic fever, sore throats, or known heart disease. The cardiovascular examination focuses on identifying the murmur type, its anatomical location, and signs of heart failure or systemic embolism.",
+   "b": [
+    "Document childhood history of migratory polyarthritis or erythema nodosum",
+    "Ask about previous episodes of fever, chorea, or subcutaneous nodules",
+    "Examine for signs of heart failure: elevated JVP, basal crackles, hepatomegaly",
+    "Check for embolic signs: retinal hemorrhages, splinter hemorrhages, or stroke symptoms",
+    "Apex beat assessment: displaced or hyperdynamic in volume overload states",
+    "Peripheral edema and ascites indicate right-sided failure or constrictive physiology"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm the diagnosis of rheumatic heart disease, assess valve morphology, and estimate severity. Echocardiography is the cornerstone for diagnosis and grading; laboratory markers indicate activity or chronicity.",
+   "b": [
+    "Blood cultures negative; focus on serology and imaging",
+    "Echocardiography shows valve morphology: thickened, restricted, or leaking",
+    "Doppler-derived mean gradient >40 mmHg indicates severe mitral stenosis",
+    "Regurgitant jet area >40% of left atrium suggests severe aortic regurgitation",
+    "Prophylactic penicillin prevents recurrent rheumatic episodes",
+    "Long-term secondary prophylaxis required for at least 10 years or until age 40"
+   ],
+   "t": [
+    {
+     "a": "Echocardiography (2D and Doppler)",
+     "b": "Confirms valve thickening, restricted motion, or regurgitation; quantifies jet velocity and valve area"
+    },
+    {
+     "a": "CRP and ESR",
+     "b": "Markers of active inflammation; elevated in acute rheumatic carditis"
+    },
+    {
+     "a": "Anti-streptolysin O (ASO) titre",
+     "b": "Evidence of recent group A streptococcal infection"
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows cardiomegaly, pulmonary congestion, or pleural effusions"
+    },
+    {
+     "a": "ECG",
+     "b": "Identifies atrial fibrillation, left ventricular hypertrophy, or prolonged PR interval"
+    },
+    {
+     "a": "Cardiac MRI",
+     "b": "Assesses myocardial fibrosis and systolic function in complex cases"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Heart murmurs are abnormal sounds from turbulent blood flow across valves or vessels. In low-resource settings, the most common causes are rheumatic heart disease and infective endocarditis, but functional flow murmurs and anaemia-related flow are also frequent.",
+   "b": [
+    "Aortic stenosis: systolic ejection murmur radiating to carotids",
+    "Mitral regurgitation: holosystolic murmur at apex radiating to axilla",
+    "Rheumatic mitral stenosis: diastolic rumble at apex with opening snap",
+    "Infective endocarditis: new murmur with fever, splinter haemorrhages",
+    "Anaemia flow murmur: high-pitched systolic, changes with position",
+    "Physiological flow murmur: early systolic, innocent in young patients"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by intensity, impact on symptoms, and hemodynamic significance. Staging follows valve-specific guidelines (e.g., NYHA for heart failure, ACC/AHA for valve disease).",
+   "p": "Murmur severity is graded I to VI; functional significance depends on valve structure and symptoms. Rheumatic heart disease is staged using the ACC/AHA classification from asymptomatic to severe symptomatic disease.",
    "b": [
-    "Grade I–IV intensity",
-    "NYHA I–IV functional class",
-    "ACC/AHA stage A–D for valve disease"
+    "Grade I: very soft, barely audible; Grade VI: loudest, palpable thrill",
+    "Rheumatic mitral stenosis: mild (NYHA I), moderate (NYHA II), severe (NYHA III-IV)",
+    "Aortic stenosis: asymptomatic stage A, symptomatic stage B or C",
+    "NYHA class I: no symptoms, class IV: symptoms at rest",
+    "ACC/AHA valve disease stage A: at risk, D: severe symptomatic",
+    "Echocardiography: valve area <1.5 cm² severe mitral stenosis"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes range from benign functional murmurs to serious structural lesions. In low‑resource settings, rheumatic heart disease, infective endocarditis, and congenital defects are common.",
+   "h": "Management, step by step",
+   "p": "Management targets the underlying cause, controls symptoms, and prevents complications. In low-resource settings, penicillin for streptococcal prophylaxis and referral for valve surgery are key strategies when facilities allow.",
    "b": [
-    "Functional (flow, anemia, hyperthyroidism)",
-    "Congenital (ASD, VSD, PDA)",
-    "Acquired (rheumatic, infective endocarditis, ischemic, hypertensive)",
-    "Infections (HIV, TB, malaria, schistosomiasis)"
+    "Rheumatic fever: penicillin kills streptococlli; long-term prophylaxis prevents recurrence",
+    "Infective endocarditis: blood cultures before antibiotics; surgical valve replacement if heart failure or embolism",
+    "Anaemia: treat underlying cause (iron, malaria); murmur often resolves",
+    "Heart failure: diuretics for symptom relief; afterload reducers if appropriate",
+    "Asymptomatic severe valve disease: regular echocardiography surveillance",
+    "Referral for valve repair/replacement when intervention thresholds met"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or present with dyspnea, chest pain, syncope, or heart failure. Murmur characteristics often hint at the underlying lesion.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in murmur management target infection, inflammation, or heart failure. Penicillin and diuretics are the most commonly encountered agents in this context.",
    "b": [
-    "Systolic ejection murmur → aortic/mitral stenosis",
-    "Diastolic rumble → mitral/tricuspid regurgitation",
-    "Continuous machine‑like murmur → PDA",
-    "Holosystolic harsh murmur → VSD"
+    "Penicillin V: bactericidal; inhibits cell wall synthesis; good oral absorption; 80% renally eliminated; half-life 30-60 min; adverse: anaphylaxis, C. difficile",
+    "Procaine penicillin: intramuscular; depot formation; used for benzathine prophylaxis dosing; adverse: pain at injection site",
+    "Furosemide: loop diuretic; inhibits Na-K-2Cl cotransporter in thick ascending limb; rapid onset; half-life 1-2 h; adverse: electrolyte loss, ototoxicity",
+    "Spironolactone: aldosterone antagonist; competes at mineralocorticoid receptor; half-life 1.5 h; adverse: hyperkalaemia, gynaecomastia",
+    "Monitor: renal function and electrolytes with diuretics; antibiotic sensitivities before endocarditis treatment"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Tests are chosen to answer specific clinical questions. When resources are limited, prioritize bedside tools and simple imaging.",
-   "t": [
-    {
-     "a": "Doppler echocardiography",
-     "b": "Normal gradients, no regurgitation; abnormal gradients or regurgitant jets indicate valve disease"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Enlarged cardiac silhouette or pulmonary edema suggests heart failure"
-    },
-    {
-     "a": "Blood cultures",
-     "b": "Positive culture confirms infective endocarditis; negative does not rule it out"
-    },
-    {
-     "a": "CBC & ESR/CRP",
-     "b": "Elevated ESR/CRP supports infective or rheumatic processes"
-    },
-    {
-     "a": "Point‑of‑care ultrasound (POCUS)",
-     "b": "Normal wall motion and no effusion reduce urgency; abnormal findings need urgent care"
-    }
+   "h": "Complications and red flags",
+   "p": "Heart murmurs may indicate structural heart disease requiring urgent assessment. In low-resource settings, red flags include signs of heart failure, infective endocarditis, or rheumatic fever progression.",
+   "b": [
+    "New or worsening breathlessness on exertion signals heart failure",
+    "Fever with new murmur suggests infective endocarditis",
+    "Joint pain with murmur may indicate acute rheumatic carditis",
+    "Syncope or dizziness may reflect severe stenosis or regurgitation",
+    "Palpable precordial thrill indicates high-velocity turbulent flow",
+    "Hepatomegaly or ascites implies advanced cardiac decompensation"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain features predict rapid deterioration or life‑threatening complications. Prompt recognition can save lives.",
+   "h": "Special groups",
+   "p": "Management must be tailored to physiological and pathological states affecting cardiac output and drug metabolism.",
    "b": [
-    "Unexplained fever, new murmur, or embolic phenomena → endocarditis",
-    "Rapidly increasing murmur intensity or new heart failure signs → severe valve dysfunction",
-    "New conduction block or arrhythmia → potential for sudden death"
+    "Pregnancy increases cardiac output; prosthetic valves require specialist review",
+    "Breastfeeding mothers can take most cardiac medications with monitoring",
+    "Newborns with murmurs need exclusion of congenital heart disease",
+    "Children: innocent murmurs common; pathological murmurs need echocardiography",
+    "Older people: calcific aortic stenosis prevalent; assess frailty before intervention",
+    "Kidney disease: contrast avoidance; adjust drug doses for diuretics",
+    "Liver disease: coagulopathy risk during invasive cardiac procedures",
+    "HIV: increased risk of cardiomyopathy and accelerated valve disease"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then support cardiac function. Drug choices consider efficacy, safety, and local availability.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term management focuses on preventing progression, detecting complications early, and improving quality of life through structured follow-up.",
    "b": [
-    "Antibiotics for endocarditis (e.g., vancomycin + ceftriaxone)",
-    "Diuretics for heart failure (e.g., loop diuretics)",
-    "Afterload reducers (ACE inhibitors) for regurgitant lesions",
-    "Beta‑blockers for tachycardia or arrhythmia"
-   ],
-   "t": [
-    {
-     "a": "Antibiotic selection",
-     "b": "Avoid nephrotoxic agents if renal function is impaired"
-    },
-    {
-     "a": "Diuretic therapy",
-     "b": "Monitor electrolytes and renal function"
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring detects progression. Prevention focuses on treating risk factors and early disease.",
-   "b": [
-    "Annual echocardiography for rheumatic heart disease",
-    "Vaccination against pneumococcus and influenza",
-    "Early treatment of streptococcal pharyngitis"
-   ],
-   "t": [
-    {
-     "a": "Echocardiographic surveillance",
-     "b": "Stable parameters suggest no progression; worsening requires intervention"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Some non‑cardiac conditions mimic murmurs or produce similar symptoms.",
-   "b": [
-    "Hypertrophic cardiomyopathy vs. aortic stenosis",
-    "Pulmonary embolism vs. pulmonary hypertension",
-    "Anemia vs. high‑output murmur"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may give false normals or abnormalities, especially in resource‑limited settings.",
-   "b": [
-    "Low‑grade murmurs may be missed on auscultation",
-    "Echocardiography may underestimate regurgitation if image quality is poor",
-    "Blood cultures can be negative in early endocarditis"
+    "Primary prevention: treat streptococcal pharyngitis to prevent rheumatic fever",
+    "Secondary prophylaxis: monthly penicillin for established rheumatic heart disease",
+    "Tertiary prevention: surgical referral for severe symptomatic valve disease",
+    "Vaccination: influenza and pneumococcal to reduce cardiac decompensation risk",
+    "Screening: auscultation at antenatal, school health, and HIV clinics",
+    "Prognosis: depends on aetiology; rheumatic disease can be stabilized with penicillin",
+    "Follow-up: clinical review every 6-12 months; echo if symptoms change",
+    "Public health: improve sanitation and housing to reduce rheumatic fever burden"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Unexplained fever with new murmur",
-  "Sudden worsening dyspnea or chest pain",
-  "Syncope or near‑syncope",
-  "New heart failure signs",
-  "Signs of embolism (e.g., limb pain, neurological deficits)"
+  "New shortness of breath at rest",
+  "Chest pain or pressure",
+  "Fainting or severe dizziness",
+  "Sudden swelling of legs or abdomen"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of a systolic ejection murmur in adults?",
-   "a": "Aortic stenosis, often due to calcification or rheumatic disease."
+   "q": "Can a heart murmur go away on its own?",
+   "a": "Some innocent murmurs fade with growth; pathological murmurs usually need treatment and do not resolve spontaneously."
   },
   {
-   "q": "Can a murmur be normal in a healthy child?",
-   "a": "Yes, functional murmurs from increased flow are common and usually benign."
+   "q": "Is every heart murmur a sign of heart disease?",
+   "a": "No, many are 'innocent' flows heard in healthy hearts, especially in thin or athletic patients, and are harmless."
   },
   {
-   "q": "When is surgery indicated for a murmur?",
-   "a": "When the murmur reflects severe valve dysfunction with symptoms or evidence of heart failure."
+   "q": "What causes the 'whooshing' sound in a murmur?",
+   "a": "Turbulent blood flow through a narrowed or leaking valve, or across an abnormal vessel, creates the audible vibration."
   }
  ],
  "exam": [
-  "Describe the approach to a patient with a new systolic murmur and explain how you would differentiate aortic stenosis from hypertrophic cardiomyopathy.",
-  "Explain why blood cultures are essential in suspected infective endocarditis and how you would manage a patient with a negative culture but high clinical suspicion."
+  "What does the timing of a murmur tell you about valve disease? — Systolic murmurs suggest outflow obstruction or regurgitation; diastolic murmurs indicate stenosis or regurgitation; continuous murmurs point to patent ductus arteriosus or arteriovenous fistulas.",
+  "How do you distinguish aortic stenosis from mitral regurgitation on examination? — Aortic stenosis radiates to the carotids and is best heard at the right upper sternal border; mitral regurgitation radiates to the axilla and is best heard at the apex.",
+  "Why is bed rest and antibiotics recommended for acute rheumatic fever? — To reduce cardiac inflammation and prevent further rheumatic carditis episodes that damage valves.",
+  "What feature on ECG suggests left ventricular hypertrophy in aortic stenosis? — Deep S wave in V1 and tall R wave in V5-V6 (strain pattern).",
+  "Why is digoxin generally avoided in pure systolic heart failure without atrial fibrillation? — It increases oxygen demand and has not shown mortality benefit in current guidelines for HFrEF.",
+  "What is the significance of a loud S2 in a patient with a murmur? — A loud or split S2 can indicate pulmonary hypertension or aortic stenosis, respectively, helping localize the lesion.",
+  "How do you assess severity of a murmur at the bedside? — Using grade, timing, radiation, and associated signs like a thrill or signs of heart failure; echocardiography confirms the diagnosis.",
+  "What does a machinery-like continuous murmur suggest? — Patent ductus arteriosus, especially if machinery sound is heard in the left infraclavicular area.",
+  "Why is penicillin essential in rheumatic heart disease? — It eradicates streptococcal infection and prevents recurrent carditis that accelerates valve destruction.",
+  "When should you refer a patient with a heart murmur for echocardiography? — Whenever a structural lesion is suspected, before valve intervention, or if there are signs of heart failure or syncope."
+ ],
+ "mcqs": [
+  {
+   "q": "A 7-year-old child presents with a 2-week history of fever, joint pain, and a new heart murmur. Which clinical finding is most specific for acute rheumatic carditis?",
+   "o": [
+    "Pericardial friction rub",
+    "New systolic murmur",
+    "Migratory polyarthritis",
+    "Subcutaneous nodules",
+    "Erythema marginatum"
+   ],
+   "a": 0,
+   "e": "A pericardial friction rub is the most specific sign of acute rheumatic carditis, indicating inflammation of the pericardium. A new systolic murmur is common but less specific. Migratory polyarthritis, subcutaneous nodules, and erythema marginatum are signs of rheumatic fever without carditis."
+  },
+  {
+   "q": "A 10-year-old girl has a history of childhood joint pains and a known heart murmur. She now presents with exertional dyspnea, a displaced apex beat, and a holosystolic murmur at the apex radiating to the axilla. What is the most likely diagnosis?",
+   "o": [
+    "Mitral stenosis",
+    "Mitral regurgitation",
+    "Aortic stenosis",
+    "Aortic regurgitation",
+    "Hypertrophic cardiomyopathy"
+   ],
+   "a": 1,
+   "e": "The combination of a displaced apex beat, a holosystolic murmur at the apex radiating to the axilla, and exertional dyspnea is classic for mitral regurgitation. Mitral stenosis presents with a diastolic rumble at the apex radiating to the axilla. Aortic stenosis causes a systolic ejection murmur at the right upper sternal border."
+  },
+  {
+   "q": "A 25-year-old man with a known heart murmur presents with a sudden onset of sharp chest pain that worsens with inspiration and is relieved by leaning forward. On auscultation, a pericardial friction rub is heard. What is the most likely diagnosis?",
+   "o": [
+    "Acute myocardial infarction",
+    "Acute pericarditis",
+    "Pulmonary embolism",
+    "Pneumothorax",
+    "Acute bacterial endocarditis"
+   ],
+   "a": 1,
+   "e": "The classic presentation of pleuritic chest pain relieved by leaning forward, along with a pericardial friction rub, is diagnostic of acute pericarditis. This is a common complication of viral infections and can occur in the setting of rheumatic fever. Myocardial infarction and pulmonary embolism do not typically cause a pericardial friction rub."
+  },
+  {
+   "q": "A 30-year-old man presents with a continuous 'machinery-like' murmur heard best at the left infraclavicular area. The murmur increases with hand grip and decreases with Valsalva. What is the most likely diagnosis?",
+   "o": [
+    "Atrial septal defect",
+    "Pulmonary stenosis",
+    "Patent ductus arteriosus",
+    "Aortic stenosis",
+    "Ventricular septal defect"
+   ],
+   "a": 2,
+   "e": "A continuous 'machinery-like' murmur heard best at the left infraclavicular area, increasing with hand grip and decreasing with Valsalva, is the classic presentation of a patent ductus arteriosus (PDA). Atrial septal defect causes a fixed split S2. Pulmonary stenosis causes a systolic ejection murmur."
+  },
+  {
+   "q": "A 5-year-old child with a known heart murmur is found to have a heart rate of 110 beats per minute and a respiratory rate of 28 breaths per minute. The child is alert but has mild pallor. What is the most appropriate next step in management?",
+   "o": [
+    "Immediate echocardiography",
+    "Start broad-spectrum antibiotics",
+    "Administer diuretics",
+    "Refer to cardiology for surgery",
+    "Observe and review in 2 weeks"
+   ],
+   "a": 0,
+   "e": "Immediate echocardiography is the most appropriate next step to assess the severity and cause of the heart murmur. The child's tachycardia and tachypnea may indicate heart failure. Broad-spectrum antibiotics are indicated for suspected infective endocarditis. Diuretics are a treatment for heart failure, not a diagnostic tool."
+  },
+  {
+   "q": "A 12-year-old boy presents with a history of a heart murmur and a recent sore throat. On examination, he has a new systolic murmur at the left upper sternal border, a new mitral regurgitation murmur, and a pericardial friction rub. What is the most likely diagnosis?",
+   "o": [
+    "Acute rheumatic fever",
+    "Infective endocarditis",
+    "Acute myocarditis",
+    "Dilated cardiomyopathy",
+    "Hypertrophic cardiomyopathy"
+   ],
+   "a": 0,
+   "e": "The triad of a new systolic murmur, new mitral regurgitation, and a pericardial friction rub in a child with a recent sore throat is highly suggestive of acute rheumatic fever with carditis. This is a classic presentation of acute rheumatic carditis. Infective endocarditis would not typically cause a pericardial friction rub."
+  },
+  {
+   "q": "A 16-year-old with prior untreated sore throat now has fever, migratory joint pain, and a new apical systolic murmur. What is the most likely cause?",
+   "o": [
+    "Rheumatic fever",
+    "Infective endocarditis",
+    "Mitral valve prolapse",
+    "Aortic stenosis",
+    "Congenital heart disease"
+   ],
+   "a": 0,
+   "e": "Rheumatic fever follows untreated streptococcal pharyngitis and causes carditis with a new murmur. Infective endocarditis requires risk factors such as prior valve disease or intravenous drug use. Mitral prolapse and congenital lesions do not follow this illness pattern. Aortic stenosis is uncommon at this age."
+  },
+  {
+   "q": "A patient with a known murmur develops fever and new splinter hemorrhages. Which complication is most likely?",
+   "o": [
+    "Infective endocarditis",
+    "Acute myocardial infarction",
+    "Pulmonary embolism",
+    "Aortic dissection",
+    "Pericarditis"
+   ],
+   "a": 0,
+   "e": "Fever with embolic skin signs in a patient with a murmur suggests infective endocarditis. Myocardial infarction causes chest pain and ECG changes. Pulmonary embolism causes dyspnea and hypoxia. Aortic dissection causes severe tearing pain. Pericarditis causes positional pleuritic pain."
+  },
+  {
+   "q": "Which finding best supports functional rather than organic murmur?",
+   "o": [
+    "Soft short systolic murmur that disappears when supine",
+    "Loud harsh systolic murmur radiating to the neck",
+    "Diastolic murmur at the apex",
+    "Continuous murmur below the clavicle",
+    "Murmur with a palpable thrill"
+   ],
+   "a": 0,
+   "e": "A soft short systolic murmur that changes with position is typical of a benign functional murmur. Harsh murmurs, radiation, diastolic timing, continuous murmurs, and thrills suggest structural disease."
+  },
+  {
+   "q": "A pregnant woman has a soft systolic murmur at the left upper sternal border with no symptoms. What is the best initial management?",
+   "o": [
+    "Reassurance and observation",
+    "Start anticoagulation",
+    "Refer for valve surgery",
+    "Admit for echocardiography urgently",
+    "Prescribe digoxin"
+   ],
+   "a": 0,
+   "e": "Pregnancy can cause a benign soft systolic murmur from increased cardiac output. Asymptomatic patients without signs of structural disease need observation only. Anticoagulation, surgery, urgent echocardiography, and digoxin are not indicated without evidence of significant valve disease."
+  },
+  {
+   "q": "A child with rheumatic heart disease has severe mitral stenosis and atrial fibrillation. Which long-term treatment reduces stroke risk?",
+   "o": [
+    "Anticoagulation",
+    "Antiplatelet therapy alone",
+    "Diuretics only",
+    "Beta-blocker only",
+    "No treatment"
+   ],
+   "a": 0,
+   "e": "Atrial fibrillation with rheumatic mitral stenosis carries high embolic stroke risk, so long-term anticoagulation is indicated. Antiplatelet therapy alone is insufficient. Diuretics and beta-blockers treat symptoms or rate but do not prevent embolism."
+  },
+  {
+   "q": "Which murmur timing occurs in aortic stenosis?",
+   "o": [
+    "Crescendo-decrescendo systolic murmur at the right upper sternal border",
+    "Early diastolic murmur at the left lower sternal border",
+    "Continuous machinery murmur below the clavicle",
+    "Mid-diastolic rumble at the apex",
+    "Late systolic click with murmur at the apex"
+   ],
+   "a": 0,
+   "e": "Aortic stenosis produces a crescendo-decrescendo systolic murmur at the right upper sternal border, often radiating to the carotids. Early diastolic murmurs suggest aortic regurgitation. Continuous murmurs suggest patent ductus. Mid-diastolic apical murmurs suggest mitral stenosis. A click with late murmur suggests prolapse."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the mechanism causing a mid-systolic click followed by a late systolic murmur in mitral valve prolapse.",
+   "marks": 5,
+   "answer": "Mid-systolic click results from sudden tensing of a redundant, floppy mitral valve leaflet. Late systolic murmur occurs due to incomplete valve closure and regurgitation into the left atrium during systole."
+  },
+  {
+   "q": "List four key features differentiating rheumatic heart disease from infective endocarditis in a patient with a new heart murmur.",
+   "marks": 5,
+   "answer": "Rheumatic heart disease typically affects young patients with history of childhood rheumatic fever, involves mitral and aortic valves, and may have Aschoff bodies. Infective endocarditis presents with fever, splinter hemorrhages, Osler nodes, and positive blood cultures; it often affects native or prosthetic valves acutely."
+  },
+  {
+   "q": "Explain the significance of a grade III holosystolic murmur radiating to the axilla in a young adult.",
+   "marks": 5,
+   "answer": "A grade III holosystolic murmur radiating to the axilla suggests mitral regurgitation. The radiation to the axilla is due to shared innervation with the lateral chest wall. Grade III indicates moderate severity; further assessment with echocardiography is required."
+  },
+  {
+   "q": "Describe the cardiac auscultation findings in a patient with severe aortic stenosis.",
+   "marks": 5,
+   "answer": "Aortic stenosis produces a harsh, crescendo-decrescendo systolic murmur best heard at the right upper sternal border, radiating to the carotids. A slow-rising pulse, diminished second heart sound, and possible ejection click may be present."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, and management of acute rheumatic carditis.",
+   "marks": 20,
+   "answer": "**Etiology and Pathogenesis:** Acute rheumatic carditis is an autoimmune sequela of group A streptococcal pharyngitis. Molecular mimicry triggers inflammation targeting cardiac tissue, particularly the mitral valve endothelium, leading to fibrinoid necrosis and Aschoff nodule formation. **Clinical Features:** Patients present with fever, arthralgia or arthritis, and carditis signs. Auscultation reveals new or changing heart murmurs, often mitral regurgitation or pericardial friction rub. Other features include cardiomegaly, gallop rhythms, and asymptomatic pericardial effusion. **Investigations:** Diagnosis relies on the Jones Criteria. Evidence of preceding streptococcal infection is shown by positive throat culture or rapid antigen test, or elevated anti-streptolysin O titer. Echocardiography detects valvular abnormalities, pericardial effusion, or myocarditis. ECG may show PR prolongation or nonspecific changes. **Management:** Treatment is multifaceted. Antibiotics eradicate residual streptococci (penicillin or azithromycin). Anti-inflammatory therapy includes aspirin or corticosteroids for severe carditis. Bed rest is advised during the acute phase. Secondary prophylaxis with monthly penicillin prevents recurrent rheumatic fever and further valve damage. **Complications:** Recurrent episodes lead to chronic rheumatic heart disease with permanent valvular stenosis or regurgitation. This can progress to heart failure, atrial fibrillation, and increased mortality. Long-term secondary prophylaxis is essential to prevent further damage."
+  }
  ],
  "related": [
+  "Hypertension",
+  "Heart failure",
   "Rheumatic heart disease",
   "Infective endocarditis",
-  "Congenital heart defects",
-  "Heart failure",
-  "Hypertrophic cardiomyopathy"
+  "Pericardial disease",
+  "Congenital heart disease",
+  "Cardiomyopathy",
+  "Pulmonary hypertension"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

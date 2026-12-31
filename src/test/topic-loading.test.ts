@@ -11,9 +11,9 @@ describe("topic-page resilience and review presentation", () => {
   it("offers a quick answer during both loading and generation states", () => {
     const page = fs.readFileSync("src/pages/TopicPage.tsx", "utf8");
     expect(page).toContain('if (phase === "loading") return (');
-    expect(page).toContain("Opening the notes and questions.");
-    expect(page).toContain("Quick Answer");
-    expect(page).toContain("Start with the short answer and the notes below.");
+    expect(page.match(/<Writing slug=\{slug\} name=\{name\} \/>/g)).toHaveLength(3); // loading, waiting, and waiting on a page that has some material
+    expect(page).toContain("<TopicStart slug={slug} name={name} />");
+    expect(fs.readFileSync("src/components/topics/TopicStart.tsx", "utf8")).toContain("How is it treated?");
   });
 
   it("does not expose the AI provider or clinician-review disclaimer in the topic badge", () => {

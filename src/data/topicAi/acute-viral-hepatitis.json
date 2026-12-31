@@ -1,219 +1,528 @@
 {
  "medical": true,
+ "clinicalScope": "Acute viral hepatitis in Year 4 medical students preparing for ward rounds and exams in East African and low-resource settings.",
  "title": "Acute Viral Hepatitis",
- "subject": "Pathology",
- "summary": "Acute viral hepatitis is sudden hepatocyte injury from hepatitis viruses, presenting with jaundice, malaise and marked transaminase rise. In low‑resource settings, clinical acumen and basic labs guide management.",
+ "subject": "Medicine",
+ "summary": "Acute viral hepatitis is sudden liver injury from hepatitis viruses (A, B, C, E), presenting with jaundice, malaise and marked transaminase rise. In low-resource settings, clinical acumen and basic labs guide management when advanced testing is unavailable.",
  "aka": [
-  "HAV, HBV, HCV, HEV"
+  "Acute viral hepatitis",
+  "Hepatitis A-E"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Hepatitis A, B, C, or E virus"
+  },
+  {
+   "a": "Spread",
+   "b": "Fecal-oral (A, E) or blood/sexual (B, C)"
+  },
+  {
+   "a": "Key test",
+   "b": "IgM anti-HAV or IgM anti-HEV; HBsAg; anti-HCV RNA"
+  },
+  {
+   "a": "First-line tx",
+   "b": "Supportive care; antivirals for B and C"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Acute viral hepatitis is a sudden, often self‑limited inflammation of the liver caused by hepatitis A, B, C or E viruses. Diagnosis rests on a clinical picture plus a marked rise in ALT/AST (usually >1000 U/L) and serology for the specific virus.",
+   "h": "Definition and classification",
+   "p": "Acute viral hepatitis is sudden hepatocyte injury from hepatitis viruses, presenting with jaundice, malaise and marked transaminase rise. In low‑resource settings, clinical acumen and basic labs guide management.",
    "b": [
-    "High ALT/AST >1000 U/L",
-    "Positive IgM anti‑HAV or IgM anti‑HEV",
-    "HBsAg or anti‑HBV core IgM for acute HBV",
-    "Anti‑HCV RNA for acute HCV"
+    "ALT/AST rise >1000 U/L signals acute injury",
+    "Mixed hyperbilirubinemia with unconjugated predominance",
+    "Five types: A, B, C, D, E; A and E fecal-oral",
+    "Coinfection with HIV or malaria common in East Africa",
+    "Severity graded by encephalopathy and INR",
+    "Differentiate from drug-induced liver injury"
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Hepatitis A and E spread via fecal-oral route in poor sanitation; B and C via blood and sexual contact. In Kenya and East Africa, outbreaks of A and E occur after rains; B and C linked to unsafe injections and perinatal transmission.",
+   "b": [
+    "Hepatitis A endemic in areas with unsafe water",
+    "Hepatitis E high mortality in third trimester pregnancy",
+    "Hepatitis B perinatal and sexual transmission",
+    "Hepatitis C blood transfusion and unsafe injections",
+    "HIV coinfection accelerates liver disease",
+    "Rural populations face higher exposure risk"
+   ]
+  },
+  {
+   "h": "Cause: the organism and its structure",
+   "p": "Hepatitis viruses are small, non-enveloped or enveloped RNA viruses that target hepatocytes. Their surface antigens and core proteins determine serology and immune response.",
+   "b": [
+    "Hepatitis A virus: 27 nm non-enveloped RNA virus",
+    "Hepatitis B virus: 42 nm enveloped DNA virus",
+    "Hepatitis C virus: 50-60 nm enveloped RNA virus",
+    "Hepatitis E virus: 27-34 nm non-enveloped RNA virus",
+    "Surface antigens: HBsAg, anti-HBc IgM for acute HBV",
+    "RNA detection: HCV RNA for acute HCV infection"
+   ]
+  },
+  {
+   "h": "Viral life cycle (replication), step by step",
+   "p": "Hepatitis viruses attach to hepatocyte receptors, enter, replicate genome, assemble and release new virions. Drug classes block each step to control infection.",
+   "b": [
+    "Attachment: viral surface protein binds hepatocyte receptor",
+    "Entry: receptor-mediated endocytosis or fusion",
+    "Replication: RNA-dependent RNA polymerase for HCV/HEV",
+    "Integration: HBV DNA integrates into host genome",
+    "Assembly: capsid formation in endoplasmic reticulum",
+    "Release: virions bud or are secreted via exocytosis"
    ],
    "t": [
     {
-     "a": "ALT/AST",
-     "b": "Degree of hepatocellular injury – >1000 U/L suggests acute viral hepatitis"
+     "a": "Entry inhibitor",
+     "b": "Blocks viral attachment or fusion; used for HBV"
     },
     {
-     "a": "Total bilirubin",
-     "b": "Mixed hyperbilirubinemia with unconjugated >70 µmol/L supports viral cause"
+     "a": "Polymerase inhibitor",
+     "b": "Inhibits viral RNA/DNA polymerase; used for HCV and HBV"
     },
     {
-     "a": "Serology (IgM anti‑HAV, anti‑HEV, anti‑HBc IgM, HBsAg, anti‑HCV RNA)",
-     "b": "Identifies the specific virus and distinguishes acute from chronic infection"
+     "a": "Integrase inhibitor",
+     "b": "Blocks HBV DNA integration into host chromosome"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is gauged by the Roussel Uclaf Causality Assessment (RUCAM) for drug‑induced hepatitis and the Child‑Pugh score for liver failure. In acute viral hepatitis, the key danger is fulminant hepatic failure.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Hepatitis viruses enter hepatocytes and trigger immune-mediated injury, causing cell death and inflammation. This impairs bilirubin processing and liver synthetic function, producing jaundice and abnormal clotting tests.",
    "b": [
-    "Mild: ALT/AST 1000–5000 U/L, no encephalopathy",
-    "Moderate: ALT/AST >5000 U/L, mild encephalopathy",
-    "Severe: encephalopathy grade II–IV, INR >1.5, bilirubin >200 µmol/L"
+    "Virus enters hepatocytes via blood, sexual contact, contaminated food or water, or perinatal exposure.",
+    "Infected hepatocytes are destroyed by cytotoxic T lymphocytes and natural killer cells.",
+    "Hepatocyte necrosis releases ALT and AST into blood, often above 1000 U/L.",
+    "Impaired bilirubin conjugation and excretion causes conjugated and unconjugated hyperbilirubinaemia and jaundice.",
+    "Reduced synthesis of clotting factors raises INR and increases bleeding risk.",
+    "Portal inflammation and hepatocyte swelling cause tender hepatomegaly and right upper quadrant pain."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa the most common causes are hepatitis A and E, followed by hepatitis B. Hepatitis C is less frequent but rising. Coinfections with HIV or malaria can worsen outcomes.",
+   "h": "Pathology and organ changes",
+   "p": "The liver shows diffuse acute inflammation with hepatocyte necrosis and inflammatory cell infiltration. The spleen may enlarge slightly, while other organs are usually unaffected unless complications arise.",
    "b": [
-    "Hepatitis A – fecal‑oral, outbreaks in poor sanitation",
-    "Hepatitis E – similar route, high mortality in pregnancy",
-    "Hepatitis B – perinatal or sexual transmission",
-    "Hepatitis C – blood transfusion, unsafe injections",
-    "Coinfections – HIV, malaria, schistosomiasis"
+    "Gross liver is enlarged, soft, yellow-brown, with a nutmeg pattern from congestion and cell swelling.",
+    "Microscopy shows hepatocyte ballooning, acidophil bodies, spotty necrosis, and Kupffer cell hyperplasia.",
+    "Portal tracts contain lymphocytes and plasma cells; cholestasis may appear as bile plugs in canaliculi.",
+    "Regenerating hepatocytes form rosettes as inflammation subsides in uncomplicated cases.",
+    "Spleen may show mild congestion and splenomegaly in severe disease.",
+    "Extrahepatic organs are typically normal unless fulminant hepatitis causes multi-organ failure."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Acute viral hepatitis passes through a prodrome, an icteric phase, and recovery, though some patients remain anicteric. Severe cases may progress to acute liver failure with encephalopathy and coagulopathy.",
+   "b": [
+    "Prodrome lasts days to weeks with fever, malaise, anorexia, nausea, vomiting, and right upper quadrant discomfort.",
+    "Icteric phase brings dark urine, pale stools, pruritus, jaundice, and tender hepatomegaly.",
+    "Anicteric hepatitis presents with flu-like symptoms and raised transaminases without visible jaundice.",
+    "Fulminant hepatic failure shows confusion, asterixis, bleeding, and INR above 1.5 with bilirubin above 200 micromol per litre.",
+    "Pregnant patients with hepatitis E have high mortality, especially in the third trimester.",
+    "Most acute hepatitis A and E cases resolve completely; hepatitis B and C may become chronic."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Focus on exposure routes, symptom onset, and signs of liver dysfunction or failure. Examination assesses jaundice, liver size and tenderness, and features of encephalopathy or coagulopathy.",
+   "b": [
+    "Ask about travel, unsafe injections, blood transfusion, sexual contacts, shellfish, and poor sanitation exposure.",
+    "Record jaundice, dark urine, pale stools, itch, anorexia, nausea, vomiting, and abdominal pain.",
+    "Inspect for scleral icterus, jaundice, spider naevi, and palmar erythema suggesting chronic disease.",
+    "Palpate for tender hepatomegaly and splenomegaly; note shifting dullness if ascites is present.",
+    "Check for asterixis by asking the patient to hold arms outstretched with wrists extended.",
+    "Look for bleeding from gums, venepuncture sites, or gastrointestinal tract indicating coagulopathy."
    ],
    "t": [
     {
-     "a": "HIV test",
-     "b": "Rule out immunosuppression that may alter course"
+     "a": "ALT and AST",
+     "b": "Marked elevation above 1000 U/L supports acute hepatocellular injury; values above 10000 are less typical."
     },
     {
-     "a": "Malaria smear",
-     "b": "Exclude malaria‑induced jaundice"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report fatigue, anorexia, nausea, right upper quadrant discomfort and dark urine. Jaundice appears after a week. Hepatic encephalopathy may develop if failure ensues.",
-   "b": [
-    "Malaise, anorexia, nausea",
-    "Right upper quadrant pain",
-    "Dark urine, pale stools",
-    "Jaundice (skin, sclera)",
-    "Encephalopathy (confusion, tremor)"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Look for icterus, hepatomegaly, ascites, caput medusae"
-    }
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Basic labs are essential. In resource‑poor settings, ALT/AST, bilirubin, INR, and a simple viral serology panel guide care. Imaging is reserved for complications.",
-   "b": [
-    "CBC – look for cytopenias",
-    "LFTs – ALT/AST, bilirubin, ALP",
-    "Coagulation – INR, PT",
-    "Serology – IgM anti‑HAV, anti‑HEV, HBsAg, anti‑HBc IgM, anti‑HCV RNA"
-   ],
-   "t": [
-    {
-     "a": "ALT/AST",
-     "b": "Magnitude of hepatocellular injury – >1000 U/L suggests acute viral hepatitis"
+     "a": "Bilirubin",
+     "b": "Raised total bilirubin with mixed conjugated and unconjugated fractions supports acute hepatitis."
     },
     {
      "a": "INR",
-     "b": "Coagulopathy indicates liver synthetic failure"
+     "b": "INR above 1.5 indicates impaired synthetic function and severe disease."
     },
     {
-     "a": "Serology",
-     "b": "Identifies the virus and guides prognosis"
+     "a": "IgM anti-HAV",
+     "b": "Positive result confirms acute hepatitis A infection."
+    },
+    {
+     "a": "HBsAg and anti-HBc IgM",
+     "b": "Positive markers indicate acute hepatitis B infection."
+    },
+    {
+     "a": "Anti-HCV and HCV RNA",
+     "b": "Positive RNA confirms acute hepatitis C; antibody alone may not distinguish acute from chronic."
+    },
+    {
+     "a": "IgM anti-HEV",
+     "b": "Positive result confirms acute hepatitis E, important in pregnant patients."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Fulminant hepatic failure, acute liver failure, encephalopathy, coagulopathy, hypoglycaemia, and bleeding are life‑threatening. Early recognition is vital.",
+   "h": "Investigations and how to read them",
+   "p": "Acute viral hepatitis is sudden liver inflammation from hepatitis viruses, causing jaundice, malaise and very high transaminases. In low-resource settings, basic labs and serology guide diagnosis and severity.",
    "b": [
-    "Encephalopathy grade II–IV",
-    "INR >1.5",
-    "Bilirubin >200 µmol/L",
-    "Hypoglycaemia <2.5 mmol/L",
-    "Bleeding diathesis"
+    "ALT and AST above 1000 U/L support acute hepatocellular injury; values above 10,000 are less typical.",
+    "Bilirubin is mixed with unconjugated predominance; check hepatitis A, B and C serology.",
+    "IgM anti-HAV indicates acute hepatitis A; HBsAg or IgM anti-HBc indicates acute hepatitis B.",
+    "Anti-HCV plus HCV RNA indicates acute hepatitis C; IgM anti-HEV indicates acute hepatitis E.",
+    "INR above 1.5, bilirubin above 200 micromol per litre or encephalopathy marks severe disease.",
+    "Check HIV status and malaria testing where endemic because coinfection alters management."
    ],
    "t": [
     {
-     "a": "Glucose",
-     "b": "Hypoglycaemia indicates impaired gluconeogenesis"
+     "a": "ALT and AST",
+     "b": "Question: Is liver injury hepatocellular? Result: Above 1000 U/L supports acute viral hepatitis."
     },
     {
-     "a": "Platelets",
-     "b": "Thrombocytopenia may signal portal hypertension"
-    }
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Supportive care is the mainstay. Treat complications, avoid hepatotoxic drugs, and consider antiviral therapy for HBV if indicated. Monitor liver function and encephalopathy closely.",
-   "b": [
-    "Hydration and electrolytes",
-    "Avoid NSAIDs, acetaminophen, herbal hepatotoxins",
-    "N-acetylcysteine in early acute liver failure",
-    "Liver‑supportive measures (albumin, vitamin K)",
-    "Transfer to higher centre if fulminant failure"
-   ],
-   "t": [
-    {
-     "a": "N-acetylcysteine",
-     "b": "Improves survival in early acute liver failure – used if available"
+     "a": "Bilirubin",
+     "b": "Question: Is there jaundice and cholestasis? Result: Mixed with unconjugated predominance in acute viral hepatitis."
     },
     {
-     "a": "Vitamin K",
-     "b": "Corrects coagulopathy"
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Patients should be re‑tested for serology to confirm clearance, counsel on safe food and water, and vaccinate against hepatitis A and B if not immune.",
-   "b": [
-    "Repeat serology at 6–12 weeks",
-    "Vaccination for HAV and HBV",
-    "Counsel on hand hygiene, safe water",
-    "Screen household contacts for HBV"
-   ],
-   "t": [
+     "a": "IgM anti-HAV",
+     "b": "Question: Is this acute hepatitis A? Result: Positive means recent hepatitis A infection."
+    },
     {
-     "a": "HBsAg",
-     "b": "Negative at 6 months confirms clearance"
+     "a": "HBsAg and IgM anti-HBc",
+     "b": "Question: Is this acute hepatitis B? Result: Positive markers indicate acute or recent HBV infection."
+    },
+    {
+     "a": "Anti-HCV and HCV RNA",
+     "b": "Question: Is this acute hepatitis C? Result: Positive antibody with detectable RNA confirms acute HCV."
+    },
+    {
+     "a": "IgM anti-HEV",
+     "b": "Question: Is this acute hepatitis E? Result: Positive means recent hepatitis E infection."
+    },
+    {
+     "a": "INR",
+     "b": "Question: Is synthetic function impaired? Result: Above 1.5 indicates severe disease."
     }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Drug‑induced liver injury, ischemic hepatitis, autoimmune hepatitis, and malaria‑associated jaundice can mimic acute viral hepatitis.",
+   "h": "Differential diagnosis",
+   "p": "Not every patient with jaundice and high transaminases has viral hepatitis. Exclude biliary obstruction, drug injury, ischaemic liver injury and other infections before attributing illness to a hepatitis virus.",
    "b": [
-    "Drug‑induced hepatitis – history of new meds",
-    "Ischemic hepatitis – hypotension, cardiac failure",
-    "Autoimmune hepatitis – ANA, SMA positive",
-    "Malaria – positive blood smear"
+    "Biliary obstruction causes raised alkaline phosphatase and dilated ducts on ultrasound, unlike hepatitis.",
+    "Paracetamol or herbal hepatotoxicity presents with high transaminases after a clear exposure history.",
+    "Ischaemic hepatitis follows shock or heart failure with a rapid AST and ALT spike.",
+    "Leptospirosis causes jaundice with renal failure and exposure to contaminated water or rodents.",
+    "Malaria can cause jaundice and high transaminases; test blood smear in endemic areas.",
+    "Autoimmune hepatitis mimics acute viral hepatitis but often has autoantibodies and chronic features."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Early serology may be negative; ALT/AST can be normal in mild cases; co‑infection can mask typical patterns.",
+   "h": "First steps in an emergency",
+   "p": "A patient with acute hepatitis may deteriorate rapidly from liver failure. Assess airway, breathing, circulation, consciousness and coagulation immediately while arranging urgent investigations.",
    "b": [
-    "IgM anti‑HAV may be negative in first week",
-    "ALT/AST <1000 U/L in mild disease",
-    "HBsAg may be negative early in acute HBV"
+    "Check airway, breathing and circulation; give oxygen if saturation is low or the patient is breathless.",
+    "Assess consciousness using a standard scale; any confusion or drowsiness suggests encephalopathy.",
+    "Insert a cannula, send blood tests including INR, and check blood glucose urgently.",
+    "Avoid paracetamol and unnecessary hepatotoxic medicines until the cause is clear.",
+    "Start infection control precautions for blood and body fluids; isolate if viral haemorrhagic fever is possible.",
+    "Arrange urgent senior review and transfer to a facility able to manage liver failure if available."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Most acute viral hepatitis is self-limiting and needs supportive care. Treat complications, avoid further liver injury, and vaccinate or counsel to prevent spread and future infection.",
+   "b": [
+    "Admit patients with encephalopathy, INR above 1.5, bilirubin above 200 micromol per litre or persistent vomiting.",
+    "Give intravenous fluids if dehydrated; avoid overhydration in patients with poor oral intake.",
+    "Stop alcohol and advise avoidance of hepatotoxic herbs and medicines during recovery.",
+    "Manage nausea with an antiemetic that does not worsen liver injury; monitor intake and output.",
+    "For acute hepatitis B, consider specialist referral for antiviral therapy in severe or fulminant disease.",
+    "Vaccinate susceptible contacts against hepatitis A or B as appropriate; counsel on safe sex, safe injections and hand hygiene."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Most acute viral hepatitis is self-limiting and needs no antiviral drug. Antivirals are reserved for severe acute hepatitis B or C and chronic complications.",
+   "b": [
+    "Tenofovir: nucleotide reverse transcriptase inhibitor; blocks HBV DNA polymerase; renal elimination; monitor creatinine and phosphate; avoid in severe renal impairment; interactions with nephrotoxic drugs.",
+    "Entecavir: guanosine nucleoside analogue; inhibits HBV reverse transcriptase; renal elimination; lactic acidosis risk; contraindicated in severe renal impairment; monitor renal function and HBV DNA.",
+    "Pegylated interferon alfa: immune modulator with antiviral activity; subcutaneous injection; flu-like symptoms, cytopenias, depression; contraindicated in decompensated liver disease; monitor blood counts and liver tests.",
+    "Direct-acting antivirals for HCV: inhibit NS5A, NS5B or NS3/4A proteins; oral absorption; hepatic metabolism; headache and fatigue; avoid with strong CYP3A inducers; monitor HCV RNA and liver tests.",
+    "Supportive care: paracetamol avoided in significant liver injury; antiemetics for nausea; oral rehydration for vomiting; monitor bilirubin, INR and encephalopathy."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Most patients recover fully, but a small proportion develop acute liver failure. Early recognition of deterioration determines survival.",
+   "b": [
+    "Fulminant hepatic failure: rapid onset encephalopathy and coagulopathy within eight weeks of symptom onset; high mortality without transplant.",
+    "Red flags: new confusion or drowsiness, bleeding tendency, worsening jaundice, abdominal swelling, falling urine output.",
+    "Chronic hepatitis: HBV or C may persist beyond six months, risking cirrhosis and hepatocellular carcinoma over years.",
+    "Acute kidney injury: may accompany severe hepatitis, especially with hypotension or nephrotoxic drugs; monitor urine output and creatinine.",
+    "Coagulopathy: reduced synthetic function raises INR and bleeding risk; check INR regularly in severe disease.",
+    "Pregnancy with hepatitis E: high risk of fulminant hepatic failure and maternal death, especially in third trimester."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Disease severity and drug safety vary by age, pregnancy, immune status and organ function. Tailor monitoring and avoid hepatotoxic drugs.",
+   "b": [
+    "Pregnancy: hepatitis E carries high maternal mortality; avoid ribavirin; monitor liver tests and fetal wellbeing; deliver in facility able to manage bleeding.",
+    "Breastfeeding: continue unless mother is severely ill; HBV vaccination of newborn prevents vertical transmission.",
+    "Newborns and children: HBV perinatal prophylaxis with vaccine and immunoglobulin; children often asymptomatic but can develop chronic HBV.",
+    "Older people: higher risk of severe disease and drug toxicity; start lower doses if antivirals needed; monitor renal function closely.",
+    "Kidney disease: adjust or avoid renally cleared antivirals such as tenofovir and entecavir; monitor creatinine and electrolytes.",
+    "Liver disease: avoid hepatotoxic drugs and alcohol; decompensated cirrhosis contraindicates interferon; monitor for encephalopathy and variceal bleeding.",
+    "HIV: coinfection increases chronicity and liver-related mortality; coordinate antiretrovirals and hepatitis treatment; monitor for immune reconstitution hepatitis."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Safe water, sanitation, vaccination and blood safety reduce transmission. Outbreak control relies on early case identification and hygiene.",
+   "b": [
+    "Primary prevention: safe water, hand hygiene, safe food, sterile needles, safe sex and screened blood products.",
+    "Vaccination: hepatitis A and B vaccines are effective and safe; hepatitis B birth dose prevents perinatal transmission; no widely available hepatitis C or E vaccines.",
+    "Secondary prevention: early serology identifies acute infection; counsel on avoiding alcohol and hepatotoxic drugs; refer chronic cases for follow-up.",
+    "Tertiary prevention: prevent progression to cirrhosis and liver cancer through surveillance, antiviral treatment when indicated and avoidance of further liver injury.",
+    "Screening: screen pregnant women for hepatitis B, blood donors for hepatitis B and C, and high-risk groups for hepatitis C.",
+    "Public health: report cases, investigate outbreaks, improve sanitation, educate communities and ensure safe injection practices in low-resource hospitals."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Encephalopathy, INR >1.5, bilirubin >200 µmol/L, hypoglycaemia <2.5 mmol/L"
+  "Confusion or drowsiness",
+  "Bleeding or easy bruising",
+  "Severe abdominal swelling",
+  "Persistent vomiting",
+  "Dark urine with pale stools",
+  "Yellowing of eyes and skin",
+  "Worsening fatigue"
  ],
  "faq": [
   {
-   "q": "Why is ALT higher than AST in acute viral hepatitis?",
-   "a": "Viruses cause direct hepatocyte necrosis, releasing ALT, which is more liver‑specific than AST."
+   "q": "What is acute viral hepatitis?",
+   "a": "Sudden liver inflammation caused by hepatitis viruses A, B, C or E, leading to jaundice, malaise and high transaminases."
   },
   {
-   "q": "Can I give acetaminophen to a patient with jaundice?",
-   "a": "No – acetaminophen is hepatotoxic; avoid it in any liver injury."
+   "q": "How is it spread in this setting?",
+   "a": "Hepatitis A and E through contaminated food or water; hepatitis B through blood or sexual contact; hepatitis C through unsafe injections or transfusions."
   },
   {
-   "q": "When is antiviral therapy indicated for HBV?",
-   "a": "If ALT >10× ULN, HBeAg positive, or evidence of cirrhosis; otherwise supportive care."
+   "q": "Which test confirms the cause?",
+   "a": "Serology: IgM anti-HAV, IgM anti-HEV, HBsAg or anti-HBc IgM for B, and anti-HCV with RNA for C."
   }
  ],
  "exam": [
-  "What is the first investigation you would order in a patient with suspected acute viral hepatitis? — ALT/AST to gauge hepatocellular injury; if >1000 U/L, proceed with serology.",
-  "How would you differentiate acute viral hepatitis from drug‑induced liver injury? — History of new medications, pattern of transaminases, and presence of eosinophilia.",
-  "What is the most appropriate management for a patient with acute hepatitis B and an INR of 1.8? — Supportive care, avoid hepatotoxic drugs, consider N‑acetylcysteine if early failure, and arrange transfer.",
-  "Why is N‑acetylcysteine used in acute liver failure? — It replenishes glutathione and improves microcirculation, reducing mortality.",
-  "What red flag would prompt immediate transfer to a higher centre? — Encephalopathy grade II or higher, INR >1.5, bilirubin >200 µmol/L.",
-  "Which vaccine is most important for preventing acute viral hepatitis in this setting? — Hepatitis A and B vaccines; HAV for food/water safety, HBV for perinatal and sexual transmission.",
-  "How would you counsel a patient who has recovered from acute hepatitis A about future risk? — They are immune for life; no further vaccination needed, but maintain good hygiene."
+  "What are the warning features of acute liver failure? — Confusion, bleeding tendency, INR above 1.5, bilirubin above 200 micromoles per litre, and grade II to IV encephalopathy.",
+  "How do you distinguish acute hepatitis B from acute hepatitis C? — Test HBsAg or anti-HBc IgM for B; test anti-HCV and HCV RNA for C.",
+  "Why is pregnancy important in hepatitis E? — It carries a high risk of severe disease and death.",
+  "What initial investigations are essential? — ALT, AST, bilirubin, INR, and viral serology for A, B, C and E.",
+  "When should hospital admission be considered? — Jaundice with encephalopathy, coagulopathy, persistent vomiting, or inability to take fluids orally.",
+  "What supportive care is appropriate? — Rest, adequate hydration, nutrition, avoidance of hepatotoxic medicines, and monitoring of liver function and mental status.",
+  "Which complication requires urgent escalation? — Hepatic encephalopathy or signs of bleeding from coagulopathy.",
+  "What should be avoided in acute hepatitis? — Hepatotoxic drugs and alcohol until liver function recovers.",
+  "When should contacts be screened? — For hepatitis B and C, household and sexual contacts should be counselled and tested according to local protocol."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old pregnant woman in an East African hospital presents with acute jaundice, malaise and ALT 4000 U/L. Which hepatitis virus carries the highest mortality in pregnancy?",
+   "o": [
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E"
+   ],
+   "a": 4,
+   "e": "Hepatitis E has high mortality in pregnancy. Hepatitis A spreads fecal-orally but is not specifically severe in pregnancy. Hepatitis B and C are bloodborne or perinatal and do not carry the same pregnancy mortality risk."
+  },
+  {
+   "q": "A patient with acute hepatitis has ALT 8000 U/L and new confusion. Which feature defines severe acute viral hepatitis?",
+   "o": [
+    "ALT above 5000 U/L alone",
+    "INR above 1.5",
+    "Bilirubin below 200 micromole per liter",
+    "Mild encephalopathy only",
+    "No encephalopathy"
+   ],
+   "a": 1,
+   "e": "Severe disease includes encephalopathy grade II to IV, INR above 1.5, or bilirubin above 200 micromole per liter. Mild encephalopathy alone defines moderate disease, and ALT above 5000 U/L alone is moderate."
+  },
+  {
+   "q": "Which serology best confirms acute hepatitis A infection?",
+   "o": [
+    "IgG anti-HAV",
+    "IgM anti-HAV",
+    "HBsAg",
+    "Anti-HCV",
+    "IgM anti-HEV"
+   ],
+   "a": 1,
+   "e": "IgM anti-HAV indicates acute hepatitis A. IgG anti-HAV indicates past infection or immunity. HBsAg suggests hepatitis B, anti-HCV suggests hepatitis C, and IgM anti-HEV suggests hepatitis E."
+  },
+  {
+   "q": "A patient has acute jaundice, ALT 3000 U/L, bilirubin 150 micromole per liter, and no encephalopathy. How is this classified?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Fulminant",
+    "Chronic"
+   ],
+   "a": 0,
+   "e": "Mild disease is ALT or AST 1000 to 5000 U/L without encephalopathy. Moderate requires ALT above 5000 U/L or mild encephalopathy. Severe requires grade II to IV encephalopathy, INR above 1.5, or bilirubin above 200 micromole per liter."
+  },
+  {
+   "q": "Which investigation is most appropriate to diagnose acute hepatitis C?",
+   "o": [
+    "HBsAg",
+    "Anti-HCV antibody alone",
+    "HCV RNA",
+    "IgM anti-HAV",
+    "IgM anti-HEV"
+   ],
+   "a": 2,
+   "e": "Acute hepatitis C is confirmed by HCV RNA. Anti-HCV antibody alone may not distinguish acute from past infection. HBsAg is for hepatitis B, while IgM anti-HAV and IgM anti-HEV are for hepatitis A and E."
+  },
+  {
+   "q": "A patient with acute hepatitis has right upper quadrant pain and a palpable liver edge. What does this finding most likely indicate?",
+   "o": [
+    "Hepatomegaly from hepatocellular inflammation",
+    "Ascites",
+    "Splenomegaly",
+    "Gallbladder stones",
+    "Pancreatic enlargement"
+   ],
+   "a": 0,
+   "e": "A palpable liver edge with right upper quadrant pain indicates hepatomegaly from acute hepatocellular inflammation. Ascites is free abdominal fluid, splenomegaly is an enlarged spleen, and stones or pancreatic disease are different entities."
+  },
+  {
+   "q": "A 28-year-old man presents with acute jaundice, malaise and dark urine 10 days after returning from a trip to rural Kenya. He reports eating street food and having no safe water. Labs show ALT 850 U/L, bilirubin 120 µmol/L. Which is the most likely cause?",
+   "o": [
+    "Hepatitis A virus infection",
+    "Hepatitis B virus infection",
+    "Hepatitis C virus infection",
+    "Hepatitis E virus infection",
+    "Drug-induced liver injury"
+   ],
+   "a": 0,
+   "e": "Hepatitis A typically causes acute illness after ingestion of contaminated food/water in endemic areas; IgM anti-HAV confirms. Hepatitis B and C have higher chronicity risk; drug injury lacks the epidemiological link."
+  },
+  {
+   "q": "A 32-year-old pregnant woman at 30 weeks gestation presents with acute onset jaundice and pruritus. Labs show ALT 600 U/L, bilirubin 180 µmol/L. Which complication carries the highest mortality?",
+   "o": [
+    "Hepatic encephalopathy",
+    "Acute kidney injury",
+    "Fulminant hepatic failure",
+    "Post-hepatic obstruction",
+    "Disseminated intravascular coagulation"
+   ],
+   "a": 2,
+   "e": "Hepatitis E in pregnancy, especially third trimester, has mortality up to 20%; other causes of fulminant failure carry lower maternal mortality in this setting."
+  },
+  {
+   "q": "A 45-year-old man with known HIV infection presents with acute hepatitis. ALT 1200 U/L, bilirubin 90 µmol/L. Which statement is correct regarding management?",
+   "o": [
+    "Immediate initiation of antiretroviral therapy is mandatory",
+    "Hepatitis B surface antigen testing is unnecessary",
+    "Liver biopsy is required before treatment",
+    "Observation is safe as HIV co-infection never alters outcomes",
+    "Antiviral therapy for hepatitis should be deferred indefinitely"
+   ],
+   "a": 0,
+   "e": "Current guidelines recommend early ART initiation regardless of CD4 count in acute viral hepatitis to improve liver-related outcomes; HBV/HCV testing is essential to guide therapy."
+  },
+  {
+   "q": "A 50-year-old man develops acute hepatitis with confusion and asterixis. INR is 1.8. Which finding confirms the diagnosis of acute-on-chronic liver failure?",
+   "o": [
+    "History of prior hepatitis C infection",
+    "Baseline bilirubin >200 µmol/L",
+    "Evidence of pre-existing cirrhosis",
+    "Recent alcohol binge",
+    "Elevated alpha-fetoprotein"
+   ],
+   "a": 2,
+   "e": "Acute-on-chronic liver failure requires both acute decompensation and pre-existing liver disease; cirrhosis history or evidence is necessary for the diagnosis."
+  },
+  {
+   "q": "A 22-year-old woman presents with acute jaundice 3 weeks after a needlestick injury in a resource-limited setting. She is HBsAg positive. What is the next best step?",
+   "o": [
+    "Administer hepatitis B immune globulin immediately",
+    "Start entecavir therapy today",
+    "Check anti-HBc IgM to confirm acute infection",
+    "Reassure and discharge with no follow-up",
+    "Perform urgent liver transplantation evaluation"
+   ],
+   "a": 2,
+   "e": "Anti-HBc IgM indicates recent/acute HBV infection; needlestick with positive HBsAg carries high transmission risk, but serology must confirm acute versus prior infection before specific therapy."
+  },
+  {
+   "q": "A 60-year-old man with acute viral hepatitis has ALT 6000 U/L, bilirubin 150 µmol/L, and no encephalopathy. According to standard severity classification, this case is best categorized as:",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical",
+    "Resolving"
+   ],
+   "a": 1,
+   "e": "Moderate severity is defined by ALT/AST >5000 U/L without encephalopathy; severe requires encephalopathy grade II-IV or INR >1.5 or bilirubin >200 µmol/L."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four routes of transmission for hepatitis viruses in East Africa.",
+   "marks": 5,
+   "answer": "1. Fecal-oral via contaminated water or food for hepatitis A and E. 2. Perinatal transmission for hepatitis B. 3. Sexual contact for hepatitis B. 4. Unsafe injections or unscreened blood transfusion for hepatitis B and C."
+  },
+  {
+   "q": "State three clinical features of acute viral hepatitis.",
+   "marks": 5,
+   "answer": "1. Jaundice with yellow sclera and skin. 2. Dark urine and pale stools. 3. Right upper quadrant abdominal pain or hepatomegaly. 4. Malaise, nausea, anorexia and fever."
+  },
+  {
+   "q": "Name three investigations used to confirm acute viral hepatitis.",
+   "marks": 5,
+   "answer": "1. Serum ALT and AST, typically above 1000 U/L. 2. Serum bilirubin, often mixed with unconjugated predominance. 3. Hepatitis serology such as IgM anti-HAV, HBsAg, anti-HBc IgM or anti-HCV with HCV RNA."
+  },
+  {
+   "q": "Describe two complications of acute viral hepatitis.",
+   "marks": 5,
+   "answer": "1. Acute liver failure with encephalopathy grade II to IV, INR above 1.5 and bilirubin above 200 micromoles per litre. 2. Fulminant hepatic failure with high mortality, especially hepatitis E in pregnancy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of acute viral hepatitis in a low-resource East African hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Acute viral hepatitis is caused by hepatotropic viruses. Hepatitis A and E spread by the fecal-oral route through contaminated water and food, common where sanitation is poor. Hepatitis B spreads perinatally, sexually or through unsafe injections and unscreened blood. Hepatitis C spreads mainly through blood exposure, including unsafe injections and transfusion. Coinfection with HIV or malaria may worsen outcomes. **Pathophysiology (4 marks)** The virus infects hepatocytes and triggers immune-mediated hepatocellular necrosis and lobular inflammation. Hepatocyte injury releases ALT and AST into the blood, often above 1000 U/L. Biliary excretion is impaired, causing mixed hyperbilirubinemia with unconjugated predominance. Cholestasis produces dark urine and pale stools. **Clinical features (4 marks)** Patients present with acute malaise, anorexia, nausea, fever and right upper quadrant pain. Jaundice appears with yellow sclera and skin. The liver may be tender and enlarged. Severe disease shows encephalopathy, coagulopathy and features of acute liver failure. **Investigations (4 marks)** Check ALT and AST, typically above 1000 U/L. Measure bilirubin, often mixed with unconjugated predominance. Test INR to assess synthetic function. Perform hepatitis serology: IgM anti-HAV, HBsAg, anti-HBc IgM for acute hepatitis B, and anti-HCV with HCV RNA for hepatitis C. Exclude malaria and other causes of jaundice. **Management (2 marks)** Provide supportive care with hydration, nutrition and symptom control. Avoid hepatotoxins including unnecessary medicines and alcohol. Isolate and practice standard precautions. Refer severe cases with encephalopathy or INR above 1.5 for higher-level care. **Complications (2 marks)** Acute liver failure occurs with encephalopathy grade II to IV, INR above 1.5 and bilirubin above 200 micromoles per litre. Hepatitis E causes high mortality in pregnancy. Chronic infection may follow hepatitis B or C."
+  }
  ],
  "related": [
-  "Hepatitis B management",
-  "Fulminant hepatic failure",
-  "Drug‑induced liver injury",
-  "Malaria‑associated jaundice"
+  "Hepatitis A",
+  "Hepatitis B",
+  "Hepatitis C",
+  "Hepatitis E",
+  "Acute liver failure",
+  "Cholestatic jaundice",
+  "Drug-induced liver injury",
+  "Liver function tests"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

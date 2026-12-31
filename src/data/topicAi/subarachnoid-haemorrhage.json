@@ -1,159 +1,523 @@
 {
  "medical": true,
+ "clinicalScope": "Bleeding into the subarachnoid space, typically from a ruptured aneurysm, causing sudden severe headache and meningeal signs.",
+ "title": "Subarachnoid Haemorrhage",
  "subject": "Medicine",
- "summary": "Subarachnoid haemorrhage (SAH) is bleeding into the space between the arachnoid and pia mater, most often from a ruptured aneurysm. It presents with a sudden, severe headache and can rapidly cause neurological decline. Prompt diagnosis and management are essential to prevent death or permanent disability.",
- "aka": [
-  "Subarachnoid bleed"
+ "summary": "A sudden, severe headache often described as 'thunderclap' indicates bleeding into the subarachnoid space. This medical emergency requires rapid imaging and lumbar puncture to detect blood or xanthochromia.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Ruptured saccular aneurysm in 85% of cases"
+  },
+  {
+   "a": "Onset",
+   "b": "Sudden, maximal intensity (thunderclap) within seconds"
+  },
+  {
+   "a": "Key sign",
+   "b": "Neck stiffness and photophobia from meningeal irritation"
+  },
+  {
+   "a": "First test",
+   "b": "Non-contrast CT head within 6 hours of onset"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "SAH is the presence of blood in the subarachnoid space, confirmed by imaging or lumbar puncture. The classic presentation is a thunderclap headache, neck stiffness, and photophobia.",
+   "h": "Definition and classification",
+   "p": "Subarachnoid haemorrhage (SAH) is bleeding into the subarachnoid space between the arachnoid and pia mater. It is classified as aneurysmal (most common) or non-aneurysmal based on the underlying cause.",
    "b": [
-    "Diagnosed by non‑contrast CT within 6 h (sensitivity ≈ 95 %)",
-    "If CT negative, perform lumbar puncture for xanthochromia"
+    "Bleeding into the subarachnoid space between pia and arachnoid",
+    "Classified as aneurysmal or non-aneurysmal origin",
+    "SAH grade 1: Waking up with headache (Worst ever)",
+    "SAH grade 2: Focal neurological deficit present",
+    "SAH grade 3: Coma or death within 24 hours",
+    "Fisher grade used for CT blood distribution prediction"
    ],
    "t": [
     {
-     "a": "Non‑contrast CT head",
-     "b": "Positive → SAH confirmed; negative after 6 h requires LP"
+     "a": "Non-contrast CT head",
+     "b": "Detects acute blood; sensitivity >95% within 6 hours, decreases over time"
     },
     {
      "a": "Lumbar puncture",
-     "b": "Xanthochromia → SAH confirmed; clear fluid → SAH unlikely"
+     "b": "Required if CT negative but clinical suspicion high; xanthochromia indicates SAH"
     }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "SAH affects approximately 5–10 people per 100,000 annually worldwide. In East Africa, incidence is higher, reaching up to 20 per 100,000 in some regions, with peak incidence in the 4th–6th decade. Risk is slightly higher in women and in populations with untreated hypertension.",
+   "b": [
+    "Incidence 5–10 per 100,000 globally; higher in East Africa",
+    "Peak age incidence 4th–6th decade of life",
+    "Slight female predominance in many series",
+    "Hypertension is a major modifiable risk factor",
+    "Smoking doubles the risk of aneurysmal SAH",
+    "Ruptured cerebral aneurysm accounts for 85% of cases"
+   ],
+   "t": [
+    {
+     "a": "CT angiography",
+     "b": "Identifies aneurysm location and size if SAH confirmed"
+    },
+    {
+     "a": "Digital subtraction angiography",
+     "b": "Gold standard for aneurysm detection"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The majority of SAH results from rupture of a saccular (berry) aneurysm. Non-aneurysmal causes include arteriovenous malformations, amyloid angiopathy, and bleeding disorders. Modifiable risk factors significantly increase rupture likelihood.",
+   "b": [
+    "Saccular aneurysm rupture in 85% of SAH cases",
+    "Hypertension present in majority of patients at onset",
+    "Smoking is a strong independent risk factor",
+    "Alcohol use increases risk, especially binge drinking",
+    "Family history of SAH increases personal risk 2–3 fold",
+    "Cigarette smoking and uncontrolled hypertension are top modifiable risks"
+   ],
+   "t": [
+    {
+     "a": "CT angiography",
+     "b": "Non-invasive first-line to demonstrate aneurysm anatomy"
+    },
+    {
+     "a": "Digital subtraction angiography",
+     "b": "Definitive diagnosis if CT angiography inconclusive"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "SAH develops when a cerebral aneurysm or vascular malformation ruptures, introducing blood into the subarachnoid space. The blood irritates meninges, causing the hallmark headache and meningeal signs. Raised intracranial pressure and vasospasm subsequently drive neurological deterioration.",
+   "b": [
+    "Aneurysm formation on arterial circle of Willis",
+    "Rupture into subarachnoid space initiates bleeding",
+    "Blood irritates meninges producing thunderclap headache",
+    "Meningeal irritation causes neck stiffness and photophobia",
+    "Raised intracranial pressure may cause nausea and vomiting",
+    "Delayed vasospasm (typically days 3–14) causes ischemic deficits"
+   ],
+   "t": [
+    {
+     "a": "CT angiography",
+     "b": "Visualises aneurysm site and neck characteristics"
+    },
+    {
+     "a": "Lumbar puncture for xanthochromia",
+     "b": "Detects bilirubin from broken-down blood; appears 12 hours after ictus"
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Subarachnoid haemorrhage (SAH) is bleeding into the subarachnoid space between the pia and arachnoid membranes, most commonly from a ruptured saccular aneurysm. Grossly, fresh blood appears red or dark red and may clot; over days it becomes xanthochromic due to bilirubin from red cell breakdown. Microscopically, erythrocytes extravasate into the CSF space, with possible organisation and fibrosis of the basal cisterns.",
+   "b": [
+    "Blood enters subarachnoid space between pia and arachnoid",
+    "Fresh blood is red; becomes xanthochromic over 12 hours",
+    "Erythrocytes break down releasing bilirubin",
+    "Basal cisterns may show organisation and fibrosis",
+    "Clots can obstruct CSF flow causing hydrocephalus",
+    "Re-bleeding from aneurysm worsens outcome"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The hallmark is a sudden, severe \"thunderclap\" headache, often maximal at onset, frequently described as the worst headache of the patient's life. Neck stiffness and meningeal signs develop as blood irritates the meninges. Altered consciousness, focal neurology, and vomiting may occur, especially with large bleeds or re-bleeding.",
+   "b": [
+    "Sudden severe thunderclap headache",
+    "Neck stiffness from meningeal irritation",
+    "Photophobia and phonophobia common",
+    "Nausea and vomiting frequent",
+    "Altered consciousness if large or re-bleed",
+    "Focal neurology if bleed expands into brain"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Key historical features include abrupt onset of headache, possible loss of consciousness at onset, and risk factors such as hypertension, smoking, or known aneurysm. On examination, look for neck stiffness, signs of raised intracranial pressure, and focal neurological deficits. A careful drug and family history may reveal connective tissue disorders predisposing to aneurysm.",
+   "b": [
+    "Abrupt onset headache, often with collapse",
+    "Possible loss of consciousness at onset",
+    "Risk factors: hypertension, smoking, family history",
+    "Examine neck for stiffness and resistance",
+    "Check for cranial nerve palsies",
+    "Look for signs of raised ICP: papilloedema"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "The initial investigation is a non-contrast CT head; if negative or uncertain, a lumbar puncture is performed. Xanthochromia in CSF indicates SAH even if CT is negative. Blood in CSF without xanthochromia suggests a traumatic tap.",
+   "b": [
+    "CT head: blood in sulci or basal cisterns",
+    "LP if CT negative: xanthochromia confirms SAH",
+    "Xanthochromia: yellow CSF from bilirubin",
+    "Red cells in CSF without xanthochromia = tap",
+    "GCS: guides severity and monitoring",
+    "Angiography: identifies aneurysm site"
+   ],
+   "t": [
+    {
+     "a": "CT head non-contrast",
+     "b": "Shows acute blood in subarachnoid space; sensitivity >95% within 6 hours"
+    },
+    {
+     "a": "LP xanthochromia",
+     "b": "Yellow CSF confirms SAH if CT negative; appears after 12 hours"
+    },
+    {
+     "a": "CT angiography",
+     "b": "Visualises aneurysm location and size"
+    },
+    {
+     "a": "Digital subtraction angiography",
+     "b": "Gold standard for aneurysm anatomy"
+    },
+    {
+     "a": "GCS on admission",
+     "b": "Predicts outcome; lower scores indicate higher risk of death or disability"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A thunderclap headache with neck stiffness and photophobia is a subarachnoid haemorrhage until proved otherwise. In low-resource settings, consider alternative causes of acute headache and meningeal irritation.",
+   "b": [
+    "Meningitis: fever, photophobia, and stiff neck often with gradual onset",
+    "Intracerebral haemorrhage: focal neurological deficits dominate the presentation",
+    "Cerebral venous sinus thrombosis: headache with seizures or visual changes",
+    "Migraine with aura: recurrent headaches, often unilateral, with typical features",
+    "Carbon monoxide poisoning: headache in enclosed spaces, possible confusion",
+    "Hypertensive emergency: severely elevated blood pressure with acute symptoms"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the Hunt‑Hess scale (clinical) and the Fisher scale (radiologic). Higher grades predict poorer outcome and guide intensity of care.",
+   "p": "Severity is graded by clinical scale and imaging findings. The Hunt and Hess grade and World Federation of Neurological Surgeons scale predict outcome and guide intensity of care.",
    "b": [
-    "Hunt‑Hess I‑IV: assess consciousness, focal deficits, and meningismus",
-    "Fisher 1‑4: amount of blood on CT"
+    "Hunt and Hess grade I: asymptomatic or mild headache",
+    "Hunt and Hess grade II: moderate to severe headache, nuchal rigidity",
+    "Hunt and Hess grade III: drowsiness, moderate focal deficit",
+    "Hunt and Hess grade IV: stupor, severe deficit, or early death",
+    "Hunt and Hess grade V: coma, decerebrate posturing, high mortality",
+    "WFN scale: good grade 1 to poor grade 5 functional categories"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most SAH originates from a ruptured saccular (berry) aneurysm; other causes are less common but important in low‑resource settings.",
+   "h": "First steps in an emergency",
+   "p": "Immediate assessment focuses on airway, breathing, and circulation while arranging rapid imaging. Time to treatment strongly influences survival and functional outcome.",
    "b": [
-    "Ruptured saccular aneurysm (≈ 80 %)",
-    "Arteriovenous malformation",
-    "Trauma",
-    "Infective causes: mycotic aneurysm (e.g., HIV, TB)",
-    "Vasculitis (e.g., systemic lupus)",
-    "Coagulopathy or anticoagulant use"
+    "Perform urgent non-contrast CT head to detect subarachnoid blood",
+    "If CT is negative or unavailable, perform lumbar puncture for CSF analysis",
+    "Look for xanthochromia (yellow-tinged CSF) indicating SAH more than 12 hours after onset",
+    "Secure intravenous access and monitor vital signs continuously",
+    "Admit to a setting capable of neurological observation and neurosurgical consultation",
+    "Avoid antihypertensive over-treatment unless blood pressure is extremely elevated"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients describe a sudden, maximal intensity headache (“worst of life”), often with nausea, vomiting, neck stiffness, photophobia, and sometimes loss of consciousness.",
+   "h": "Management, step by step",
+   "p": "Management combines general supportive care with specific interventions to prevent re-bleeding and delayed cerebral ischemia. Transfer to a facility with neurosurgical capability is often required.",
    "b": [
-    "Thunderclap headache",
-    "Neck stiffness/photophobia",
-    "Vomiting, altered mental status"
+    "Secure airway; intubate if Glasgow Coma Scale is 8 or less or patient protects airway poorly",
+    "Maintain euvolemia with careful fluid resuscitation; avoid fluid overload",
+    "Target systolic blood pressure 140-160 mmHg to reduce re-bleed risk",
+    "Early aneurysm securement: surgical clipping or endovascular coiling after stabilisation",
+    "Administer nimodipine orally or via nasogastric tube to prevent vasospasm",
+    "Serial neurological assessments and repeat imaging to detect delayed cerebral ischemia",
+    "Treat seizures promptly with benzodiazepines if they occur",
+    "Manage elevated intracranial pressure with osmotherapy if clinically indicated"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Imaging and CSF analysis confirm SAH and identify the source. When advanced imaging is unavailable, bedside ultrasound and clinical clues guide management.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Subarachnoid haemorrhage management requires rapid blood pressure control and prevention of re-bleeding. Nimodipine is the only drug proven to improve outcome after SAH. Analgesics and anticonvulsants address symptoms.",
    "b": [
-    "CT, LP, CTA/MRA, DSA"
-   ],
-   "t": [
-    {
-     "a": "CT angiography (CTA)",
-     "b": "Aneurysm identified → plan endovascular or surgical repair; none → consider other sources"
-    },
-    {
-     "a": "Digital subtraction angiography (DSA)",
-     "b": "Confirms lesion for definitive treatment; if unavailable, CTA is acceptable"
-    },
-    {
-     "a": "MRI (FLAIR)",
-     "b": "Positive → SAH confirmed; negative does not rule out early bleed"
-    }
+    "Nimodipine: calcium channel blocker, given orally or via NG tube, improves cerebral blood flow after SAH",
+    "Antihypertensives: IV labetalol or nicardipine titrated to target SBP 140-160 mmHg, reduce re-bleed risk",
+    "Analgesics: paracetamol or weak opioids for headache; avoid NSAIDs acutely due to bleeding risk",
+    "Anticonvulsants: levetiracetam or phenytoin prophylaxis if seizure risk high, not routinely for all SAH",
+    "Antifibrinolytics: tranexamic acid generally avoided due to increased vasospasm risk, not recommended",
+    "Monitoring: serial BP, neurological observations, and neurological deficit progression in high-dependency setting"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Early complications can be fatal; vigilance for these signs directs urgent intervention.",
+   "h": "Complications and red flags",
+   "p": "Early re-bleeding carries high mortality; delayed cerebral ischemia from vasospasm is the major cause of late morbidity. Clinical deterioration at any stage demands urgent re-investigation.",
    "b": [
-    "Rebleeding (worsening headache, new deficit)",
-    "Hydrocephalus (declining consciousness, gait disturbance)",
-    "Vasospasm (delayed focal deficits, ischemic stroke)",
-    "Seizures"
+    "Re-bleeding: most common in first 24 hours, mortality approaches 50%, any new thunderclap headache is an emergency",
+    "Vasospasm: typically days 3-10 post-ictus, presents with new focal neurology or worsening consciousness, transcranial Doppler monitors velocity",
+    "Hydrocephalus: communicating hydrocephalus from blood blocking CSF flow, may require external ventricular drain if GCS deteriorating",
+    "Hyponatremia: SIADH common after SAH, serum sodium <130 mmol/L needs fluid restriction, hypertonic saline if symptomatic",
+    "Seizures: early seizures within 24h, late seizures after day 3, anticonvulsant prophylaxis targeted not universal",
+    "Red flags: sudden deterioration, Cushing's triad (hypertension, bradycardia, irregular breathing) indicates raised ICP, immediate CT and neurosurgical review"
    ]
   },
   {
-   "h": "Management",
-   "p": "Initial care stabilises airway, breathing, circulation, and prevents rebleeding. Definitive treatment targets the bleeding source and mitigates complications.",
+   "h": "Special groups",
+   "p": "Pregnancy, extremes of age, and comorbidities modify SAH presentation and management. Fetal safety and drug metabolism are key considerations.",
    "b": [
-    "Control blood pressure (target < 140 mmHg systolic) without causing hypoperfusion",
-    "Nimodipine to reduce vasospasm risk",
-    "Early aneurysm securing: endovascular coiling or surgical clipping",
-    "Treat hydrocephalus with external ventricular drain",
-    "Manage seizures with levetiracetam if clinically indicated"
+    "Pregnancy: SAH incidence rises in third trimester, estrogen weakens vessel walls, management balances maternal survival and fetal viability",
+    "Breastfeeding: nimodipine excreted in breast milk, compatible with continued breastfeeding, monitor infant for drowsiness",
+    "Newborns and children: rare but reported, often from vascular malformations, presentation may be non-specific irritability or seizures",
+    "Older people: higher baseline BP, thinner bones increase fracture risk with agitation, lower threshold for CT given atypical presentation",
+    "Kidney disease: contrast avoidance if CT angiography needed, dose-adjust antihypertensives, monitor urine output for renal perfusion",
+    "HIV: no direct interaction with SAH drugs, but comorbidities and polypharmacy increase adverse event risk, ensure adherence to ART"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After securing the lesion, monitor for delayed vasospasm and hydrocephalus, and address modifiable risk factors.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Securing the aneurysm prevents re-bleed; lifelong vigilance for new aneurysms and blood pressure control is required. Rehabilitation supports recovery.",
    "b": [
-    "Daily neurological checks for 14 days",
-    "Transcranial Doppler to screen for vasospasm",
-    "Lifestyle: smoking cessation, blood pressure control"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic SAH share headache and meningeal irritation but differ in management.",
-   "b": [
-    "Migraine with aura",
-    "Meningitis (bacterial or viral)",
-    "Intracerebral haemorrhage extending into subarachnoid space"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain findings may be falsely reassuring or alarming, especially when resources are limited.",
-   "b": [
-    "CT performed > 6 h may miss small bleed → rely on LP"
+    "Primary prevention: control hypertension, stop smoking, avoid cocaine, treat symptomatic unruptured aneurysms electively",
+    "Secondary prevention: secure aneurysm with surgical clipping or endovascular coiling urgently after stabilization, reduces re-bleed risk dramatically",
+    "Tertiary prevention: rehabilitation for neurological deficit, physiotherapy for mobility, occupational therapy for activities of daily living",
+    "Follow-up: serial imaging (CTA or DSA) at 6-12 months to check for aneurysm recurrence or new aneurysms, especially if family history",
+    "Vaccination: no specific SAH vaccine; ensure up-to-date influenza and pneumococcal to prevent infections that could precipitate re-bleed",
+    "Prognosis: worst if re-bleed or delayed ischemia; good recovery possible if treated early, GCS at 24 hours is strongest predictor of outcome"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe headache, loss of consciousness, new neurological deficit, vomiting, or seizures require immediate emergency care"
+  "Sudden severe thunderclap headache",
+  "Neck stiffness with photophobia",
+  "Sudden collapse or loss of consciousness",
+  "New weakness, numbness, or speech difficulty",
+  "Repeated vomiting with severe headache",
+  "Seizure with headache",
+  "Worsening drowsiness or confusion"
  ],
  "faq": [
   {
-   "q": "Why is a thunderclap headache considered SAH until proven otherwise?",
-   "a": "Because the probability of SAH is high and missing it can be fatal; early imaging is mandatory."
+   "q": "What is subarachnoid haemorrhage?",
+   "a": "Bleeding into the space between the arachnoid and pia mater, most often from a ruptured aneurysm."
   },
   {
-   "q": "What is the role of nimodipine in SAH?",
-   "a": "It is a calcium‑channel blocker that reduces the risk of delayed cerebral ischemia from vasospasm."
+   "q": "How is it diagnosed?",
+   "a": "Non-contrast CT head shows blood in the sulci; if CT is negative, lumbar puncture shows xanthochromia or blood in CSF."
   },
   {
-   "q": "When is lumbar puncture indicated if CT is negative?",
-   "a": "When the CT is done after the first 6 hours or when clinical suspicion remains high despite a normal scan."
+   "q": "Why is it dangerous?",
+   "a": "It can cause sudden rise in intracranial pressure, rebleeding, vasospasm, seizures, coma, and death."
   }
  ],
  "exam": [
-  "Explain how you would use the Hunt‑Hess and Fisher scales to triage a patient with SAH.",
-  "Describe the step‑wise diagnostic work‑up for a patient presenting with a thunderclap headache.",
-  "List the key elements of acute SAH management and the rationale for each."
+  "What is the classic presentation of subarachnoid haemorrhage? — Sudden severe thunderclap headache, often with neck stiffness, photophobia, vomiting, and possible loss of consciousness.",
+  "How does subarachnoid haemorrhage differ from intracerebral haemorrhage? — SAH is bleeding into the subarachnoid space; intracerebral haemorrhage is bleeding into brain parenchyma.",
+  "What is the first investigation? — Non-contrast CT head, ideally within six hours of symptom onset.",
+  "What does CT show in SAH? — Hyperdense blood in the basal cisterns, sulci, or around the brainstem.",
+  "What if CT is negative but suspicion remains? — Perform lumbar puncture after CT excludes mass effect; look for xanthochromia or blood in CSF.",
+  "When should lumbar puncture be done after headache onset? — At least twelve hours after onset to allow xanthochromia to develop.",
+  "What does xanthochromia mean? — Yellow discoloration of CSF from breakdown of blood, supporting SAH.",
+  "What is the definitive test for aneurysm? — CT angiography or digital subtraction angiography to identify the bleeding aneurysm.",
+  "Why avoid lumbar puncture before CT? — Risk of coning if there is a mass effect or raised intracranial pressure.",
+  "What are major complications? — Rebleeding, delayed cerebral ischaemia from vasospasm, hydrocephalus, seizures, and cardiac injury.",
+  "What is the main treatment to prevent rebleeding? — Securing the aneurysm by surgical clipping or endovascular coiling.",
+  "What medication is used to prevent delayed cerebral ischaemia? — Oral nimodipine."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old woman presents with sudden severe headache. Which finding is most specific for SAH on initial CT scan?",
+   "o": [
+    "Hyperdense basal ganglia",
+    "Hyperdense sulcal blood",
+    "Hypodense cerebellar infarct",
+    "Mass effect with midline shift",
+    "Ventricular enlargement"
+   ],
+   "a": 1,
+   "e": "SAH appears as hyperdense blood within the subarachnoid spaces, particularly over the cerebral convexities and in the basal cisterns (sulcal blood). Basal ganglia hyperdensity suggests ICH."
+  },
+  {
+   "q": "A patient with suspected SAH has a negative CT scan. Which is the next best investigation?",
+   "o": [
+    "Repeat CT in 6 hours",
+    "Immediate digital subtraction angiography",
+    "Lumbar puncture for xanthochromia",
+    "MRI brain without contrast",
+    "Serum troponin measurement"
+   ],
+   "a": 2,
+   "e": "If CT is negative but clinical suspicion remains high, lumbar puncture is performed to look for xanthochromia. Xanthochromia indicates SAH even with a negative CT."
+  },
+  {
+   "q": "Which clinical sign suggests meningeal irritation due to SAH?",
+   "o": [
+    "Kernig's sign with leg extension pain",
+    "Homan's sign in the calf",
+    "Trendelenburg sign",
+    "Babinski sign with toe fanning",
+    "Hutchinson's pupil sign"
+   ],
+   "a": 0,
+   "e": "Kernig's sign (pain on passive knee extension with hip flexed) indicates meningeal irritation. Homan's sign is for DVT. Trendelenburg tests hip abductor weakness."
+  },
+  {
+   "q": "A 60-year-old man with SAH develops sudden severe headache and decreased consciousness. Which complication is most likely?",
+   "o": [
+    "Pulmonary embolism",
+    "Delayed cerebral ischemia / vasospasm",
+    "Acute kidney injury",
+    "Spontaneous pneumothorax",
+    "Wernicke's encephalopathy"
+   ],
+   "a": 1,
+   "e": "Vasospasm typically occurs 4-14 days after SAH and can cause delayed cerebral ischemia. Pulmonary embolism is a general risk but not the specific acute complication described."
+  },
+  {
+   "q": "Which finding on lumbar puncture analysis is consistent with SAH?",
+   "o": [
+    "Clear fluid with low protein",
+    "Xanthochromia with red blood cells clearing upwards",
+    "Purulent fluid with neutrophilia",
+    "Aqueous fluid with low opening pressure",
+    "Fungal organisms on Gram stain"
+   ],
+   "a": 1,
+   "e": "Xanthochromia (yellow discoloration) with RBCs clearing upwards (RBCs settle faster than plasma proteins) is diagnostic of SAH. Purulent fluid suggests bacterial meningitis."
+  },
+  {
+   "q": "A patient presents with 'thunderclap headache'. Which statement best guides diagnosis?",
+   "o": [
+    "Order CT only; if negative, discharge home",
+    "Assume migraine and treat symptomatically",
+    "CT brain is first line; if negative and high suspicion, perform lumbar puncture",
+    "Start antihypertensives immediately",
+    "Diagnose as subdural hematoma without imaging"
+   ],
+   "a": 2,
+   "e": "The standard pathway is non-contrast CT head first. If CT is negative but clinical suspicion for SAH remains high, lumbar puncture to check for xanthochromia is the next step to avoid missing the diagnosis."
+  },
+  {
+   "q": "A 32‑year‑old woman presents with a sudden, severe headache, neck stiffness and photophobia. CT head is negative. Which investigation is most appropriate next?",
+   "o": [
+    "Lumbar puncture for xanthochromia",
+    "CT angiography",
+    "MRI brain",
+    "Echocardiography",
+    "EEG"
+   ],
+   "a": 0,
+   "e": "Lumbar puncture detects xanthochromia after 6–12 hours, confirming SAH when CT is negative. CT angiography is useful for aneurysm localisation but not first after a negative CT. MRI, echocardiography and EEG are not diagnostic for SAH."
+  },
+  {
+   "q": "In a patient with confirmed aneurysmal SAH, which of the following is the first step in acute management to prevent re‑bleed?",
+   "o": [
+    "Immediate surgical clipping",
+    "Endovascular coiling",
+    "IV nimodipine",
+    "IV mannitol",
+    "Early lumbar drain"
+   ],
+   "a": 1,
+   "e": "Endovascular coiling is the preferred first‑line treatment for most ruptured aneurysms in low‑resource settings. Surgical clipping is reserved for specific anatomy. Nimodipine is for vasospasm prevention, not immediate re‑bleed control. Mannitol and lumbar drains are supportive but not definitive for re‑bleed."
+  },
+  {
+   "q": "Which complication is most common within the first week after SAH?",
+   "o": [
+    "Cerebral vasospasm",
+    "Hydrocephalus",
+    "Seizure",
+    "Infection",
+    "Thrombosis"
+   ],
+   "a": 2,
+   "e": "Seizures occur in up to 20–30% of SAH patients early on. Vasospasm peaks 3–14 days later. Hydrocephalus and infection are later complications; thrombosis is less common."
+  },
+  {
+   "q": "A 45‑year‑old man with SAH is at risk of developing which of the following in the first 3 days?",
+   "o": [
+    "Hyponatraemia due to SIADH",
+    "Hypoglycaemia",
+    "Hyperkalaemia",
+    "Acute renal failure",
+    "Pulmonary oedema"
+   ],
+   "a": 0,
+   "e": "SIADH causes hyponatraemia early after SAH due to ADH release. Hypoglycaemia, hyperkalaemia, renal failure and pulmonary oedema are not typical early complications."
+  },
+  {
+   "q": "In a low‑resource hospital, which drug is recommended for preventing delayed cerebral vasospasm after SAH?",
+   "o": [
+    "Nimodipine",
+    "Verapamil",
+    "Clonidine",
+    "Aspirin",
+    "Metoprolol"
+   ],
+   "a": 0,
+   "e": "Verapamil is not recommended, clonidine and metoprolol have no proven benefit, and aspirin is not used for vasospasm prevention."
+  },
+  {
+   "q": "A pregnant woman at 28 weeks presents with a sudden thunderclap headache. Which statement is true regarding management?",
+   "o": [
+    "Urgent delivery is mandatory",
+    "CT scan is contraindicated",
+    "MRI is the first imaging choice",
+    "CT angiography is safe if contrast is avoided",
+    "Echocardiography is essential"
+   ],
+   "a": 3,
+   "e": "CT angiography without iodinated contrast is acceptable if contrast is avoided; it is safe and useful for aneurysm detection. CT alone is also acceptable. Delivery is not mandatory solely for headache. MRI is less available and not first choice. Echocardiography is not diagnostic for SAH."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four immediate management steps for a patient with a suspected aneurysmal SAH in a low-resource setting.",
+   "marks": 5,
+   "answer": "1. Secure airway and breathing; 2. Maintain normocapnia with controlled ventilation; 3. Administer nimodipine to prevent vasospasm; 4. Arrange urgent transfer for definitive angiography or coiling."
+  },
+  {
+   "q": "What is the significance of xanthochromia in CSF analysis for SAH diagnosis?",
+   "marks": 5,
+   "answer": "Xanthochromia indicates bilirubin breakdown products from red blood cells, confirming SAH if the CT scan is negative or performed more than 6 hours after onset, as it takes 2-12 hours for CSF to become xanthochromic."
+  },
+  {
+   "q": "Name two clinical features that distinguish SAH from meningitis in the early phase.",
+   "marks": 5,
+   "answer": "1. SAH typically has no fever; 2. SAH presents with a sudden 'thunderclap' headache, whereas meningitis headache develops over hours."
+  },
+  {
+   "q": "Describe the modified Fisher Grade 3 and its implication for vasosprisk management.",
+   "marks": 5,
+   "answer": "Modified Fisher Grade 3 indicates diffuse or loculated SAH on CT. This grade carries the highest risk for delayed cerebral ischemia due to vasospasm, requiring aggressive prophylactic hypervolemia and hypertension management."
+  },
+  {
+   "q": "What is the role of the Glasgow Coma Scale in the initial assessment of SAH?",
+   "marks": 5,
+   "answer": "The GCS quantifies the severity of impaired consciousness, guides immediate airway management needs, and provides a baseline for monitoring neurological deterioration or improvement over time."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Subarachnoid Haemorrhage: Causes, Mechanism, Features, Investigations, Management and Complications.",
+   "marks": 20,
+   "answer": "Epidemiology and Causes (4 marks): SAH most commonly results from rupture of a saccular aneurysm at arterial bifurcations, particularly at the circle of Willis. Less common causes include arteriovenous malformations, traumatic injury, and bleeding disorders. In low-resource settings, hypertensive hemorrhage and infectious etiologies must be excluded. Pathophysiology (4 marks): Rupture of an aneurysm ejects blood into the subarachnoid space between the arachnoid and pia mater. This causes an acute rise in intracranial pressure and immediate meningeal irritation. The blood clot organizes and may obstruct basal cisterns, leading to impaired cerebrospinal fluid flow and hydrocephalus. Clinical Features (4 marks): The hallmark is a sudden, severe 'thunderclap' headache, often described as the worst ever experienced. Neck stiffness, photophobia, and phonophobia develop rapidly due to meningeal irritation. Focal neurological deficits may be present if the hemorrhage is large or if there is associated brain injury. Loss of consciousness occurs in a minority of cases. Investigations (4 marks): Non-contrast CT head is the first-line investigation; it is highly sensitive (up to 98%) within the first 6 hours. If CT is negative but clinical suspicion remains, lumbar puncture is performed. Analysis looks for xanthochromia (bilirubin breakdown) and red blood cell count. CSF may show xanthochromia if the tap is done more than 12 hours after onset. Digital subtraction angiography (DSA) or CT angiography identifies the bleeding vessel. Management (4 marks): Immediate stabilization includes airway protection, normovolemia with careful fluid administration, and maintenance of euvolemia to prevent vasospasm. Nimodipine is administered orally to reduce the risk of delayed cerebral ischemia. Analgesia is required for headache control. Definitive treatment involves securing the aneurysm via surgical clipping or endovascular coiling, typically within 24-72 hours. Blood pressure control is maintained to prevent re-rupture. Complications (4 marks): The most feared complication is delayed cerebral ischemia (DCI), typically due to vasospasm occurring 4-14 days post-ictus, which can lead to stroke, infarction, or death. Other complications include hydrocephalus from obstructed CSF flow, re-rupture of the aneurysm, and seizures. Vigilant neurological monitoring in a high-dependency setting is essential."
+  }
  ],
  "related": [
-  "Aneurysmal subarachnoid haemorrhage",
   "Intracerebral haemorrhage",
-  "Cerebral vasospasm",
-  "Hydrocephalus",
-  "Meningitis",
-  "Cerebral aneurysm clipping",
-  "Endovascular coiling"
+  "Cerebral aneurysm",
+  "Subdural haemorrhage",
+  "Epidural haemorrhage",
+  "Hypertensive emergency",
+  "Raised intracranial pressure",
+  "CT head interpretation",
+  "Lumbar puncture"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,180 +1,460 @@
 {
  "medical": true,
- "title": "Post-Streptococcal Glomerulonephritis",
+ "clinicalScope": "Post-streptococcal glomerulonephritis in children following streptococcal infection",
+ "title": "Post-Streptococcal GN",
  "subject": "Paediatrics",
- "summary": "Post-streptococcal glomerulonephritis is an immune-mediated glomerular injury following a group A streptococcal infection. It typically presents as acute nephritic syndrome with haematuria, hypertension, and fluid overload. Management is largely supportive, focusing on strict fluid management and blood pressure control.",
+ "summary": "Plain language: A child develops kidney inflammation weeks after a strep throat or skin infection. Technical: Immune-mediated glomerular injury following group A streptococcal infection, presenting as acute nephritic syndrome.",
  "aka": [
   "PSGN",
-  "Acute post-streptococcal glomerulonephritis",
-  "APSGN"
+  "Post-streptococcal glomerulonephritis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Group A Streptococcus (pyogenes)"
+  },
+  {
+   "a": "Spread",
+   "b": "Post-infectious immune complex deposition"
+  },
+  {
+   "a": "Key test",
+   "b": "Low C3 with raised ASO titre"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Supportive care, fluid and BP control"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Post-streptococcal glomerulonephritis (PSGN) is an immune-complex-mediated inflammation of the renal glomeruli occurring after pharyngeal or cutaneous infection with nephritogenic strains of Streptococcus pyogenes.",
+   "h": "Definition and classification",
+   "p": "Post-streptococcal glomerulonephritis is an immune-mediated glomerular injury following a group A streptococcal infection. It presents as acute nephritic syndrome in children after a latent period of 1-3 weeks.",
    "b": [
-    "Requires evidence of recent streptococcal infection plus nephritic syndrome.",
-    "Nephritic syndrome triad: macroscopic haematuria, hypertension, and periorbital oedema.",
-    "Characterised by hypocomplementaemia (depressed serum C3) returning to normal within 8 weeks."
+    "Requires recent streptococcal infection evidence",
+    "Nephritic syndrome triad: haematuria, hypertension, oedema",
+    "Low C3 confirms immune complex activity",
+    "Raised ASO titre confirms recent strep infection",
+    "Usually self-limiting in children",
+    "Differentiate from acute nephritic syndrome of other causes"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "There is no formal anatomical staging system; clinical severity is staged by the presence of end-organ compromise caused by volume overload and elevated blood pressure.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Common in children aged 5-15 years following untreated group A streptococcal pharyngitis. Higher incidence in crowded settings with limited healthcare access. In East Africa, outbreaks occur after streptococcal pharyngitis seasons.",
    "b": [
-    "Mild: Microscopic or tea-coloured haematuria, mild facial puffiness, normal blood pressure, preserved urine output.",
-    "Moderate: Frank cola-coloured urine, obvious periorbital and peripheral oedema, stage 1 hypertension, mild oliguria.",
-    "Severe: Stage 2 hypertension, acute kidney injury, hypertensive encephalopathy (seizures, altered mental state), or acute pulmonary oedema."
+    "Peak incidence 5-15 years in resource-limited settings",
+    "Post-pharyngitis incidence higher than post-skin infection",
+    "Crowding and poor sanitation increase risk",
+    "Peak seasons align with streptococcal infection rates in Kenya",
+    "Rare in infants under 2 years",
+    "No person-to-person transmission; immune response mediates disease"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is an abnormal immune response following a group A beta-haemolytic streptococcal infection.",
+   "h": "Cause: the organism and its structure",
+   "p": "Group A Streptococcus (Streptococcus pyogenes) is a gram-positive cocci in chains with M protein virulence factor. The organism triggers immune complex formation via antigenic mimicry of glomerular basement membrane.",
    "b": [
-    "Pharyngitis-associated PSGN: Follows throat infection after a latent period of 1 to 3 weeks.",
-    "Pyoderma-associated PSGN: Follows impetigo or infected scabies lesions after a latent period of 3 to 6 weeks.",
-    "Co-existent conditions in tropical settings: Scabies infestation and tropical ulcers often trigger the initiating streptococcal pyoderma.",
-    "Other post-infectious mimics: Glomerulonephritis associated with infective endocarditis, shunt nephritis, quartan malaria, or severe hepatitis B."
+    "Gram-positive cocci in chains on microscopy",
+    "M protein enables immune evasion and antigenic variation",
+    "SPEAR protein initiates complement activation",
+    "S pyogenes produces nephritogenic strains with specific Lancefield group",
+    "Enzyme streptolysin O contributes to tissue damage",
+    "Colonises throat or skin, triggering systemic immune response"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children aged 5 to 12 years present acutely with sudden facial swelling, reduced urine volume, and discoloured urine.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Following streptococcal infection, immune complexes deposit in glomerular basement membrane, activating complement and causing inflammation. This sequence links each step to clinical signs and lab findings.",
    "b": [
-    "History of sore throat 1 to 3 weeks prior, or skin sores 3 to 6 weeks prior.",
-    "Smoky, tea-coloured, or cola-coloured urine due to glomerular bleeding.",
-    "Periorbital oedema, especially marked in the early morning upon waking.",
-    "Oliguria with low daily urine volumes.",
-    "Headache, nausea, vomiting, or seizures resulting from severe acute hypertension.",
-    "Breathlessness, orthopnoea, and tachypnoea indicating circulatory congestion and fluid overload."
+    "1. Streptococcal throat infection initiates immune response",
+    "2. Antigenic mimicry generates anti-GBM antibodies",
+    "3. Immune complexes deposit in glomerular basement membrane",
+    "4. Complement activation (low C3) causes endothelial injury",
+    "5. Hypertension from fluid retention and renin release",
+    "6. Haematuria from glomerular capillary damage",
+    "7. Oedema from sodium and water retention"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "In resource-constrained settings lacking complement assays or streptococcal serology, clinical diagnosis relies on the nephritic triad following impetigo or pharyngitis with recovery after fluid management.",
+   "h": "Pathology and organ changes",
+   "p": "Post-streptococcal glomerulonephritis is an immune-mediated glomerular injury following group A streptococcal infection. Grossly, the kidneys are enlarged, pale, and show diffuse hyperaemia. Microscopically, there is endocapillary proliferation, mesangial expansion, and wire-loop lesions with immune complex deposition.",
+   "b": [
+    "Glomerular basement membrane thickening from immune complex deposition",
+    "Endocapillary proliferation with neutrophils and mononuclear cells",
+    "Wire-loop lesions in capillary loops on silver stain",
+    "Mesangial interposition of cells and matrix",
+    "Focal segmental glomerulosclerosis in chronic cases",
+    "Renal arterioles may show hyperemia and fibrinoid necrosis"
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "The disease typically presents 1 to 3 weeks after a streptococcal throat or skin infection. It classically presents as acute nephritic syndrome with the triad of haematuria, hypertension, and oedema. Most children recover spontaneously within weeks to months.",
+   "b": [
+    "Haematuria often presenting as cola-coloured urine within 1-3 weeks of infection",
+    "Hypertension detectable on examination, may be severe",
+    "Generalised oedema with weight gain from fluid retention",
+    "Oliguria with reduced urine output",
+    "Rash may be absent but can occur in some cases",
+    "Rarely progresses to acute kidney injury requiring dialysis"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A careful history must elicit a preceding streptococcal infection, typically pharyngitis or impetigo, occurring 1 to 3 weeks before presentation. Examination should focus on assessing fluid status, blood pressure, and signs of renal impairment.",
+   "b": [
+    "Document recent sore throat or skin infection within past 3 weeks",
+    "Measure blood pressure; hypertension is a key feature",
+    "Assess for generalised oedema, especially around eyes and ankles",
+    "Examine for pallor from anaemia if present",
+    "Check for fundoscopic hypertensive retinopathy changes",
+    "Look for signs of volume overload such as crepitations"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory findings support the diagnosis and assess severity. Key tests include urinalysis, renal function, and serology for streptococcal infection. Interpretation relies on pattern recognition of the nephritic syndrome.",
+   "b": [
+    "Urinalysis: macroscopic haematuria, dysmorphic red cells, protein <3.5 g/day",
+    "Serum C3: low in acute phase, normalises convalescence; question: 'Is complement low?'",
+    "ASO titre: rising or high indicates recent streptococcal infection; question: 'Is strep antibody raised?'",
+    "Serum urea and creatinine: may be elevated if renal function impaired; question: 'Is kidney function reduced?'",
+    "Full blood count: may show normocytic anaemia, normal or raised white count",
+    "Urinalysis protein/creatinine ratio: quantifies protein loss; question: 'How much protein is lost?'"
+   ],
    "t": [
     {
-     "a": "Urine dipstick and microscopy",
-     "b": "Confirms active glomerular bleeding; shows haematuria, mild-to-moderate proteinuria, and dysmorphic red blood cells with red cell casts."
+     "a": "Urinalysis",
+     "b": "Answers: Is there haematuria and protein? Macroscopic blood, dysmorphic cells, protein <3.5 g/day differentiate nephritic from nephrotic"
     },
     {
-     "a": "Serum complement C3 and C4",
-     "b": "Determines immune complex pathway activation; low C3 with normal C4 strongly supports PSGN and resolves in 6 to 8 weeks."
+     "a": "Serum C3",
+     "b": "Answers: Is complement low? Low C3 supports immune complex-mediated PSGN; normal rules out other causes"
     },
     {
-     "a": "ASO titre and Anti-DNase B",
-     "b": "Confirms prior streptococcal infection; ASO rises after pharyngitis, while anti-DNase B is far more sensitive for prior skin infections."
+     "a": "ASO titre",
+     "b": "Answers: Is there recent streptococcal infection? Rising or high titre confirms antecedent infection"
     },
     {
-     "a": "Serum urea and creatinine",
-     "b": "Quantifies severity of acute kidney injury and determines urgency of fluid restriction and potential dialysis need."
+     "a": "Urea and creatinine",
+     "b": "Answers: Is renal function impaired? Elevated values indicate reduced GFR or acute kidney injury"
     },
     {
-     "a": "Serum electrolytes (potassium)",
-     "b": "Detects life-threatening hyperkalaemia resulting from severe oliguria or acute renal failure."
-    },
-    {
-     "a": "Chest radiograph",
-     "b": "Evaluates suspected pulmonary oedema, cardiomegaly, or pleural effusions in severe fluid overload; guided clinically if unavailable."
+     "a": "FBC",
+     "b": "Answers: Is there anaemia or leucocytosis? Normocytic anaemia common; leucocytosis suggests alternative infection"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Life-threatening complications arise rapidly from sudden hypertension and intravascular fluid expansion.",
+   "h": "Differential diagnosis",
+   "p": "Post-streptococcal glomerulonephritis is an immune kidney injury after group A streptococcal throat or skin infection. It causes acute nephritic syndrome with haematuria, hypertension and fluid overload.",
    "b": [
-    "Hypertensive encephalopathy: Severe headache, visual disturbances, vomiting, altered consciousness, and generalised seizures.",
-    "Acute pulmonary oedema: Severe tachypnoea, hypoxia, grunting, gallop rhythm, and widespread fine pulmonary crackles.",
-    "Hyperkalaemia: Peaked T waves, widening QRS complexes, and lethal cardiac arrhythmias secondary to anuria.",
-    "Rapidly progressive glomerulonephritis: Rapid deterioration of renal function over days to weeks, requiring urgent specialist referral."
+    "IgA nephropathy: haematuria within days of infection, unlike the one to three week PSGN delay.",
+    "Lupus nephritis: systemic features, positive ANA and low complement in adolescents.",
+    "Henoch-Schonlein purpura nephritis: rash, abdominal pain and arthritis with renal involvement.",
+    "Acute interstitial nephritis: recent drug exposure, sterile pyuria and eosinophiluria.",
+    "Hemolytic uraemic syndrome: microangiopathic haemolytic anaemia, thrombocytopenia and renal failure.",
+    "Membranoproliferative glomerulonephritis: persistent low C3 beyond eight weeks and chronic course."
+   ],
+   "t": [
+    {
+     "a": "ASO titre",
+     "b": "Raised supports recent streptococcal infection; normal does not exclude PSGN."
+    },
+    {
+     "a": "Serum C3",
+     "b": "Low in acute PSGN and usually returns to normal within six to eight weeks."
+    },
+    {
+     "a": "Urinalysis",
+     "b": "Dysmorphic red cells and red cell casts indicate glomerular bleeding."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on eliminating persistent streptococcal carriage, correcting severe circulatory overload, and maintaining tight control of blood pressure.",
+   "h": "Management, step by step",
+   "p": "Most children recover with supportive care. Treat hypertension, control fluid overload and monitor renal function until recovery.",
    "b": [
-    "Bed rest and daily weighing: Daily weight and strict intake-output charts provide the best guide to fluid status.",
-    "Fluid restriction: Total volume limited to insensible losses plus previous 24-hour urine output during oliguric phases.",
-    "Dietary sodium restriction: Strict restriction of salt intake to relieve volume expansion and hypertension.",
-    "Loop diuretics: Oral or intravenous furosemide is first-line to induce diuresis, offload fluid, and reduce blood pressure.",
-    "Antihypertensive agents: Calcium channel blockers (such as amlodipine or nifedipine) or hydralazine are used if hypertension persists despite diuresis.",
-    "Antihypertensives to avoid acutely: ACE inhibitors are avoided in the acute phase due to hyperkalaemia risk and worsening renal perfusion.",
-    "Antibiotic therapy: Oral penicillin V or erythromycin eradicates lingering nephritogenic strains and stops spread to close contacts; does not reverse established nephritis.",
-    "Immunosuppressants: Corticosteroids are not routinely indicated, though reserved for atypical presentations or biopsy-proven crescentic disease."
+    "Restrict salt and water when oedema or hypertension is present.",
+    "Start an ACE inhibitor for persistent hypertension and proteinuria.",
+    "Use a loop diuretic for significant fluid overload or pulmonary oedema.",
+    "Check blood pressure, urine output, weight, creatinine and electrolytes daily.",
+    "Treat seizures from hypertensive encephalopathy urgently with blood pressure control.",
+    "Avoid routine antibiotics unless active streptococcal infection is present; steroids are not routine."
+   ],
+   "t": [
+    {
+     "a": "Blood pressure",
+     "b": "Persistent elevation guides ACE inhibitor use and need for escalation."
+    },
+    {
+     "a": "Serum creatinine and electrolytes",
+     "b": "Worsening values indicate acute kidney injury or complications."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Clinical resolution typically follows a predictable timeline, with long-term prognosis remaining excellent in over 95 percent of children.",
+   "h": "Pharmacology of the drugs used",
+   "p": "ACE inhibitors reduce intraglomerular pressure and proteinuria. Loop diuretics remove excess fluid. Both require monitoring in children with kidney injury.",
    "b": [
-    "Diuresis usually commences within 7 to 10 days, followed by blood pressure normalisation.",
-    "C3 complement levels must be rechecked at 8 to 12 weeks; failure to normalise requires renal biopsy.",
-    "Microscopic haematuria may persist harmlessly for up to 1 to 2 years.",
-    "Treat primary streptococcal throat and skin infections promptly to limit community spread.",
-    "Mass community treatment of scabies and pyoderma prevents endemic clusters in low-resource environments."
+    "ACE inhibitor: blocks angiotensin-converting enzyme, reducing angiotensin II and aldosterone.",
+    "Absorbed orally, metabolised mainly in liver, eliminated by kidneys; half-life varies by drug.",
+    "Cough, hyperkalaemia, hypotension, angioedema and rare acute kidney injury.",
+    "Contraindicated in bilateral renal artery stenosis and pregnancy.",
+    "Interacts with diuretics, potassium supplements and NSAIDs, increasing hypotension or hyperkalaemia.",
+    "Monitor blood pressure, renal function and potassium after starting or changing dose."
+   ],
+   "t": [
+    {
+     "a": "Loop diuretic",
+     "b": "Inhibits sodium-potassium-chloride cotransporter in thick ascending limb, causing rapid diuresis."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguishing PSGN from other paediatric causes of oedema and haematuria prevents inappropriate therapy.",
+   "h": "Complications and red flags",
+   "p": "Most children recover fully, but severe hypertension or kidney injury can occur. Persistent abnormalities need further assessment.",
    "b": [
-    "Nephrotic syndrome: Marked by heavy proteinuria and severe generalised oedema; lacks gross haematuria, hypertension, and low C3.",
-    "IgA nephropathy: Recurrent gross haematuria occurring during or within 1 to 2 days of mucosal infection (synpharyngitic), with normal C3.",
-    "Lupus nephritis: Nephritic or nephrotic features accompanied by low C3 and low C4, positive antinuclear antibodies, and systemic signs.",
-    "Malaria nephropathy: Blackwater fever or quartan malarial glomerulopathy in endemic areas; confirmed via blood film and thick smear.",
-    "Post-infective endocarditis nephritis: Persistent fever, cardiac murmurs, and low complements, requiring prolonged bactericidal antibiotics."
+    "Hypertensive encephalopathy: severe headache, vomiting, altered consciousness or seizures.",
+    "Acute kidney injury: oliguria, rising creatinine and fluid overload.",
+    "Circulatory overload: breathlessness, raised jugular venous pressure and pulmonary oedema.",
+    "Persistent haematuria, proteinuria or low C3 beyond eight weeks suggests another glomerulonephritis.",
+    "Recurrent gross haematuria after recovery warrants renal review.",
+    "Long-term follow-up checks blood pressure, urine and renal function periodically."
+   ],
+   "t": [
+    {
+     "a": "Complement C3",
+     "b": "Remaining low after eight weeks suggests alternative diagnosis such as membranoproliferative glomerulonephritis."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Several bedside and laboratory investigations can produce misleading results if interpreted without clinical context.",
+   "h": "Mother, baby and child",
+   "p": "Post-streptococcal glomerulonephritis typically occurs in school-aged children after a throat or skin infection. It is an immune-complex mediated kidney injury that is usually self-limiting but requires careful monitoring for hypertension and fluid overload. Pregnant women and newborns are not typically affected by this specific entity.",
    "b": [
-    "ASO titres in skin infections: Often falsely negative or low following pyoderma; anti-DNase B testing is required instead.",
-    "Early antibiotic use: Prompt antibiotic therapy given for the initial sore throat can blunt the expected rise in streptococcal serology.",
-    "Urine dipstick red colour: Coca-cola urine may represent myoglobinuria or haemoglobinuria without intact erythrocytes unless verified by microscopy.",
-    "Transient C3 depression: Other conditions, like membranoproliferative glomerulonephritis, cause hypocomplementaemia that persists beyond 8 to 12 weeks."
+    "Onset 1 to 3 weeks after streptococcal throat infection",
+    "Cola-coloured or tea-coloured urine (gross haematuria)",
+    "New-onset hypertension (systolic or diastolic above age-specific percentile)",
+    "Generalised oedema (periorbital swelling often first)",
+    "Proteinuria usually mild (<3+ on dipstick)",
+    "Low serum C3 complement level, usually normal C4"
+   ],
+   "t": [
+    {
+     "a": "ASO titre",
+     "b": "Raised ASO with low C3 supports diagnosis"
+    },
+    {
+     "a": "Urinalysis",
+     "b": "Haematuria and proteinuria; dysmorphic RBCs suggest glomerular source"
+    },
+    {
+     "a": "Serum creatinine",
+     "b": "Usually normal or mildly elevated; indicates renal function"
+    }
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Preventing post-streptococcal glomerulonephritis relies on reducing untreated group A streptococcal infections. Prompt antibiotic treatment of pharyngitis prevents the immune-mediated glomerular injury. Public health efforts focus on overcrowding and delayed care.",
+   "b": [
+    "Treat streptococcal pharyngitis with penicillin or erythromycin promptly",
+    "Complete full course of antibiotics to eradicate infection",
+    "Improve access to primary care for rapid diagnosis and treatment",
+    "Reduce household overcrowding and improve sanitation",
+    "Secondary prevention: penicillin prophylaxis for recurrent episodes",
+    "Tertiary prevention: long-term blood pressure and renal function monitoring"
+   ],
+   "t": [
+    {
+     "a": "Secondary prevention antibiotics",
+     "b": "Penicillin prophylaxis reduces risk of acute glomerulonephritis recurrence"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of severe headache, vomiting, or seizures",
-  "Severe shortness of breath, orthopnoea, or coughing pink frothy sputum",
-  "Complete absence of urine output for 12 hours or longer",
-  "Drowsiness, confusion, or difficulty waking the child"
+  "Seizures or coma",
+  "Systolic BP above 90th percentile with symptoms",
+  "Rapidly worsening renal failure",
+  "Fluid overload unresponsive to diuretics"
  ],
  "faq": [
   {
-   "q": "Why are ACE inhibitors avoided during the acute phase of PSGN?",
-   "a": "ACE inhibitors reduce glomerular filtration pressure and hinder potassium excretion, increasing the risk of severe hyperkalaemia and worsening acute kidney injury in an already oliguric child."
+   "q": "Is it contagious from person to person?",
+   "a": "No, it is an immune reaction, not an active infection."
   },
   {
-   "q": "Does treating a streptococcal sore throat prevent PSGN?",
-   "a": "Unlike rheumatic fever, early antibiotic treatment of streptococcal pharyngitis or impetigo does not reliably prevent the subsequent development of PSGN, though it prevents spread to contacts."
+   "q": "Will the child have long-term kidney damage?",
+   "a": "Most recover fully, but some may have persistent hypertension or proteinuria."
   },
   {
-   "q": "How long does it take for the urine colour and laboratory tests to normalise?",
-   "a": "Gross cola-coloured haematuria clears within days to weeks. Serum C3 levels normalise within 8 weeks, while microscopic haematuria can take up to 1 to 2 years to fully disappear."
+   "q": "Can it recur after an infection?",
+   "a": "Rarely, but repeat streptococcal infections should be prevented."
   }
  ],
  "exam": [
-  "A 7-year-old child presents with tea-coloured urine and eyelid swelling 2 weeks after a sore throat. What are the key components of the initial bedside assessment? — Check blood pressure against paediatric percentiles, assess for signs of fluid overload (gallop rhythm, fine pulmonary crackles, hepatomegaly), and perform a urine dipstick for protein and blood.",
-  "Why might an ASO titre be entirely normal in a child with biopsy-confirmed PSGN following infected scabies lesions? — Anti-streptolysin O rises poorly after cutaneous streptococcal infections because skin lipids inactivate streptolysin O; an anti-DNase B or antihyaluronidase titre is the preferred test.",
-  "A patient with PSGN and severe hypertension develops a generalised tonic-clonic seizure. What is the immediate pathophysiological cause and management priority? — Hypertensive encephalopathy secondary to fluid overload; manage with airway protection, prompt administration of an intravenous loop diuretic like furosemide, and a parenteral antihypertensive.",
-  "How does the timing of haematuria help distinguish IgA nephropathy from PSGN? — IgA nephropathy features synpharyngitic haematuria occurring concurrently or within 1 to 2 days of infection, whereas PSGN follows a latent period of 1 to 3 weeks post-pharyngitis or 3 to 6 weeks post-pyoderma.",
-  "What finding at 8 to 12 weeks of follow-up would mandate a percutaneous renal biopsy? — Persistent hypocomplementaemia (low serum C3), persistent heavy nephrotic-range proteinuria, or progressive renal failure, suggesting alternative conditions like membranoproliferative glomerulonephritis.",
-  "What is the rationale for prescribing penicillin to a child diagnosed with acute PSGN when the disease is immune-mediated? — Penicillin does not alter the course or hasten resolution of the active glomerular disease; it is given solely to eradicate residual carriage of nephritogenic streptococci and prevent transmission to contacts.",
-  "Why are loop diuretics preferred over standard first-line adult antihypertensives in managing PSGN hypertension? — Hypertension in PSGN is driven primarily by intravascular sodium and water retention rather than systemic vasoconstriction; loop diuretics offload volume, directly reversing the underlying mechanism."
+  "What is the typical latent period between streptococcal infection and PSGN onset? — Occurs 1 to 3 weeks after throat or skin infection.",
+  "How does PSGN differ from nephrotic syndrome? — PSGN presents with haematuria and hypertension; nephrotic syndrome with heavy proteinuria and oedema without hypertension.",
+  "Which serological marker is characteristically low in PSGN? — Low C3 levels, often with raised ASO titre.",
+  "Why are ACE-inhibitors used with caution in children with PSGN? — Avoid in pregnancy; monitor potassium and renal function.",
+  "What distinguishes PSGN from acute glomerulonephritis of other causes? — Strong temporal link to streptococcal infection and low C3.",
+  "How should hypertension be managed in the acute phase of PSGN? — First-line is fluid restriction and loop diuretics; ACE-inhibitors if BP remains uncontrolled.",
+  "Why are steroids not routinely recommended in PSGN? — Not proven to alter outcome; reserved for severe pulmonary oedema or rapidly progressive cases.",
+  "What skin or throat history supports the diagnosis of PSGN? — Recent scarlet fever, impetigo, or streptococcal pharyngitis within 1 to 3 weeks.",
+  "Which clinical feature suggests hypertensive encephalopathy in a PSGN patient? — Seizures, altered consciousness, or papilloedema with severely elevated BP.",
+  "What is the recommended management for oedema in PSGN? — Strict fluid restriction and judicious use of loop diuretics; avoid salt tablets.",
+  "Describe the urinary findings expected in PSGN. — Macroscopic or microscopic haematuria, often with cola-coloured urine, and possible mild proteinuria."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-year-old presents with cola-coloured urine and hypertension 2 weeks after a sore throat. What is the most likely diagnosis?",
+   "o": [
+    "Acute post-streptococcal glomerulonephritis",
+    "Nephrotic syndrome",
+    "Acute tubular necrosis",
+    "IgA nephropathy",
+    "Goodpasture syndrome"
+   ],
+   "a": 0,
+   "e": "The triad of macroscopic haematuria, hypertension and recent streptococcal infection is classic for PSGN. Nephrotic syndrome presents with proteinuria and oedema without haematuria."
+  },
+  {
+   "q": "Which serological finding supports a diagnosis of post-streptococcal glomerulonephritis?",
+   "o": [
+    "Elevated anti-dsDNA",
+    "Low C3 with raised ASO",
+    "Positive rheumatoid factor",
+    "Elevated ANA",
+    "Low C4"
+   ],
+   "a": 1,
+   "e": "Low C3 indicates complement consumption from immune complex deposition. ASO titre confirms recent group A streptococcal infection. Anti-dsDNA and ANA suggest lupus."
+  },
+  {
+   "q": "A child with PSGN develops oliguria and hypertension. Which finding indicates fluid overload?",
+   "o": [
+    "Bounding pulses and basal crepitations",
+    "Dry mucous membranes and tachycardia",
+    "Oliguria with concentrated urine",
+    "Hypotension and cool extremities",
+    "Sunken fontanelles"
+   ],
+   "a": 0,
+   "e": "Fluid overload in PSGN causes peripheral oedema, hypertension and pulmonary crepitations. Dry mucous membranes suggest dehydration, not fluid overload."
+  },
+  {
+   "q": "Investigations for a suspected case of PSGN should include which urine finding?",
+   "o": [
+    "Protein:creatinine ratio >3.5",
+    "Microscopic haematuria >5 RBCs/hpf",
+    "Urine specific gravity >1.030",
+    "Bence Jones protein",
+    "Glycosuria"
+   ],
+   "a": 1,
+   "e": "Nephritic syndrome features microscopic haematuria. Protein:creatinine ratio >3.5 defines nephrotic syndrome. Urine specific gravity relates to concentrating ability."
+  },
+  {
+   "q": "Which clinical sign would you expect on examination of a child with PSGN and hypertension?",
+   "o": [
+    "Pulmonary crepitations at lung bases",
+    "Capillary refill <2 seconds",
+    "Hyperactive bowel sounds",
+    "Jaundice and palmar erythema",
+    "Clubbing of fingers"
+   ],
+   "a": 0,
+   "e": "Fluid overload from renal impairment causes basal crepitations. Capillary refill and bowel sounds assess perfusion and hydration status. Jaundice and clubbing are not features."
+  },
+  {
+   "q": "What is the recommended initial management for a child with PSGN and severe hypertension?",
+   "o": [
+    "Oral ACE-inhibitor and fluid restriction",
+    "IV loop diuretic and antihypertensives if needed",
+    "Oral steroids and immunosuppressants",
+    "Emergency dialysis regardless of response",
+    "Antibiotics targeting streptococcus"
+   ],
+   "a": 1,
+   "e": "Management is supportive with fluid control and blood pressure management. Steroids are not routinely indicated. Dialysis is reserved for refractory cases with severe uraemia."
+  },
+  {
+   "q": "A 6-year-old presents with cola-coloured urine, hypertension and oedema 2 weeks after a sore throat. Which finding confirms the diagnosis?",
+   "o": [
+    "Positive ASO titre",
+    "Positive blood culture",
+    "Urine protein:creatinine ratio >3",
+    "Low serum C4",
+    "Renal biopsy showing crescents"
+   ],
+   "a": 0,
+   "e": "ASO titre confirms recent group A streptococcal infection. Blood culture is for bacteraemia. Protein:creatinine ratio >3 defines nephrotic syndrome. C4 is typically normal in PSGN. Crescents indicate RPGN."
+  },
+  {
+   "q": "In a child with post-streptococcal glomerulonephritis, which finding is most indicative of hypertensive encephalopathy?",
+   "o": [
+    "Generalised seizures",
+    "Lethargy and vomiting",
+    "Visual disturbances and confusion",
+    "Hypertension with papilloedema",
+    "Oliguria and anaemia"
+   ],
+   "a": 3,
+   "e": "Hypertension with papilloedema indicates raised intracranial pressure from hypertensive encephalopathy. Seizures can occur but are not the defining sign. The other options describe different complications."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the three components of the nephritic syndrome triad seen in post-streptococcal glomerulonephritis.",
+   "marks": 5,
+   "answer": "Macroscopic haematuria, hypertension, and oedema/fluid overload."
+  },
+  {
+   "q": "Describe the typical time interval between a streptococcal infection and the onset of post-streptococcal glomerulonephritis.",
+   "marks": 5,
+   "answer": "The onset typically occurs 1 to 3 weeks after a streptococcal throat or skin infection."
+  },
+  {
+   "q": "Explain why low C3 and raised ASO titres are important investigations in suspected post-streptococcal glomerulonephritis.",
+   "marks": 5,
+   "answer": "Low C3 indicates ongoing classical complement activation due to immune complex deposition; raised ASO titres confirm recent group A streptococcal infection."
+  },
+  {
+   "q": "Outline the key principles of managing a child with post-streptococcal glomerulonephritis in a low-resource setting.",
+   "marks": 5,
+   "answer": "Management is supportive: strict fluid balance, blood pressure control, and monitoring for complications such as hypertension or renal failure. Bed rest and sodium restriction are advised; steroids are not routinely indicated."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management, and complications of post-streptococcal glomerulonephritis.",
+   "marks": 20,
+   "answer": "**Causes and Mechanism:** Post-streptococcal glomerulonephritis results from an immune complex-mediated glomerular injury following a group A streptococcal infection of the throat or skin, typically occurring 1 to 3 weeks after the infection. Circulating immune complexes deposit in the glomeruli, activating the classical complement pathway. **Clinical Features:** The presentation is acute nephritic syndrome featuring macroscopic haematuria (cola-coloured urine), hypertension, and oedema or fluid overload. Patients may also have oliguria and mild azotaemia. Severe hypertension can lead to hypertensive encephalopathy. **Investigations:** Urinalysis shows haematuria and proteinuria. Serum complement C3 is typically low, while C4 is normal. ASO titre is raised, confirming recent streptococcal infection. Renal function tests may show elevated creatinine. Blood pressure monitoring is essential. **Management:** Management is predominantly supportive. Key measures include strict fluid and sodium restriction, careful blood pressure control (often with ACE-inhibitors if chronicity is established), and management of oedema with diuretics if necessary. Bed rest is advised during the acute phase. Steroids are not routinely used but may be considered in severe, refractory cases. **Complications:** Potential complications include severe hypertension, fluid overload with pulmonary oedema, acute renal failure, and rarely, progression to chronic kidney disease. Most children recover fully within weeks to months."
+  }
  ],
  "related": [
-  "Nephrotic Syndrome",
-  "Acute Kidney Injury",
-  "Rheumatic Fever",
-  "IgA Nephropathy",
-  "Scabies",
-  "Infective Endocarditis"
+  "Acute post-streptococcal glomerulonephritis",
+  "Nephrotic syndrome",
+  "Hypertensive emergency",
+  "Rheumatic fever",
+  "Infective endocarditis",
+  "Urinary tract infection",
+  "Rapidly progressive glomerulonephritis",
+  "C3 complement levels"
  ],
  "kind": "disease",
- "model": "gemini-3.8-flash",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

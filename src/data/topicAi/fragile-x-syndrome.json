@@ -1,144 +1,485 @@
 {
  "medical": true,
+ "clinicalScope": "Fragile X syndrome in children and families, especially males, in low‑resource East African settings",
  "title": "Fragile X Syndrome",
  "subject": "Biochemistry & genetics",
- "summary": "Fragile X syndrome is an X‑linked neurodevelopmental disorder caused by CGG repeat expansion in the FMR1 gene, leading to loss of FMRP. It presents with intellectual disability, characteristic facial features, macroorchidism and behavioral issues.",
+ "summary": "Fragile X syndrome is a genetic neurodevelopmental disorder causing intellectual disability and characteristic physical features. It results from CGG repeat expansion in the FMR1 gene on Xq27.3, leading to loss of fragile‑mental retardation protein (FMRP).",
  "aka": [
-  "FRAXA"
+  "Fragile X mental retardation"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "X‑linked recessive; males severely affected, females variable"
+  },
+  {
+   "a": "Defect",
+   "b": "CGG trinucleotide expansion >200 repeats in FMR1 causing hyper‑methylation"
+  },
+  {
+   "a": "Key sign",
+   "b": "Macroorchidism with long face, large ears, high‑arched palate"
+  },
+  {
+   "a": "Care",
+   "b": "Early developmental therapy, educational support, family counseling"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Fragile X syndrome is the most common inherited cause of intellectual disability. It results from a >200 CGG repeat expansion in the 5' untranslated region of the FMR1 gene on Xq27.3, causing methylation and silencing of the gene.",
+   "h": "Definition and classification",
+   "p": "Fragile X syndrome is an X‑linked neurodevelopmental disorder defined by a full‑mutation CGG expansion in FMR1. It is classified by repeat size into normal, premutation, and full‑mutation categories.",
    "b": [
-    "X‑linked recessive inheritance; males more severely affected",
-    "Full mutation (>200 repeats) leads to absent FMRP",
-    "Premutation (55‑200 repeats) may cause fragile X‑associated tremor/ataxia syndrome (FXTAS) in adults"
+    "Full‑mutation (>200 CGG repeats) leads to promoter hyper‑methylation and absent FMRP, causing the classic phenotype.",
+    "Premutation (55‑200 repeats) produces elevated FMR1 mRNA with toxic gain‑of‑function, predisposing to FXTAS in adults.",
+    "Normal allele (5‑44 repeats) permits normal transcription and protein production.",
+    "Classification guides genetic counseling, testing strategy, and risk assessment for offspring.",
+    "Females may be carriers with mosaicism, showing milder or absent clinical features."
    ]
   },
   {
-   "h": "How it works",
-   "p": "FMRP is an RNA‑binding protein that regulates synaptic protein synthesis, crucial for neuronal plasticity and learning. Loss of FMRP disrupts dendritic spine maturation and leads to the neurobehavioral phenotype.",
+   "h": "Epidemiology",
+   "p": "Fragile X syndrome is the most common inherited cause of intellectual disability worldwide, with prevalence estimates consistent across regions.",
    "b": [
-    "Normal FMR1: 5‑44 CGG repeats, active transcription",
-    "Premutation: 55‑200 repeats, elevated mRNA, toxic gain‑of‑function",
-    "Full mutation: >200 repeats, hyper‑methylation, no protein"
+    "Global prevalence approximates 1 in 4,000 males and 1 in 8,000 females; data from Kenya align with these figures.",
+    "No evidence of increased transmission in East Africa; prevalence reflects carrier frequency rather than environmental spread.",
+    "Males are affected more severely due to single X chromosome; females often display milder cognitive impact.",
+    "Carrier frequency for premutation alleles is about 1 in 250 females, similar in East African populations.",
+    "Family clustering occurs because of X‑linked inheritance; affected families benefit from cascade testing."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "The FMR1 promoter contains CpG islands that become hyper‑methylated when the CGG tract exceeds the full‑mutation threshold, silencing transcription.",
+   "h": "Aetiology and risk factors",
+   "p": "The disorder originates from a trinucleotide repeat expansion in the FMR1 gene, with genetic and epigenetic modifiers influencing expression.",
    "b": [
-    "Methylation status correlates with severity",
-    "X‑inactivation in females leads to variable expression"
+    "CGG repeat expansion >200 copies triggers hyper‑methylation of the FMR1 promoter, silencing gene transcription.",
+    "Maternal transmission of an expanded allele is the primary route; paternal transmission rarely expands to full mutation.",
+    "Age of mother at conception does not significantly alter expansion risk, unlike some other repeat disorders.",
+    "Environmental factors do not cause Fragile X; low‑resource settings affect access to diagnostic testing.",
+    "Family history of intellectual disability, macroorchidism, or autism raises suspicion for the syndrome."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Absence of FMRP impairs regulation of synaptic mRNA translation, causing abnormal dendritic spine morphology and the clinical features of Fragile X.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The expanded CGG repeat leads to epigenetic silencing of FMR1, loss of FMRP, and downstream neuronal dysfunction manifesting as clinical signs.",
    "b": [
-    "Intellectual disability (moderate to severe in males)",
-    "Long face, large ears, high‑arched palate",
+    "Hyper‑methylation blocks transcription, eliminating FMRP, a protein that regulates synaptic mRNA translation.",
+    "Absence of FMRP disrupts dendritic spine maturation, causing abnormal neuronal connectivity and cognitive impairment.",
+    "Neuronal dysregulation produces characteristic facial dysmorphology: long face, prominent ears, high‑arched palate.",
+    "In males, lack of FMRP leads to testicular overgrowth (macroorchidism) due to unchecked Sertoli‑cell activity.",
+    "Behavioral phenotype (attention deficit, anxiety, autistic features) reflects altered glutamatergic and GABAergic signaling.",
+    "Laboratory finding: PCR or Southern blot shows >200 CGG repeats with methylated promoter, confirming diagnosis."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Fragile X syndrome is an X-linked neurodevelopmental disorder caused by a CGG trinucleotide repeat expansion in the FMR1 gene on Xq27.3, leading to loss of FMRP protein. Grossly, affected individuals show characteristic facial features and enlarged testes. Microscopically, there is neuronal loss and gliosis in the hippocampus and cerebellum, with absent FMRP expression in neurons.",
+   "b": [
+    "CGG repeat expansion in FMR1 gene on X chromosome",
+    "Loss of FMR1 protein (FMRP) in neurons",
+    "Hypermethylation of FMR1 promoter in full mutation",
+    "Neuronal loss and gliosis in hippocampus and cerebellum",
+    "Characteristic facial features: long face, large ears",
+    "Macroorchidism (enlarged testes) post-puberty"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The condition presents with intellectual disability, behavioural issues and distinctive physical features. Males are typically more severely affected than females due to X-inactivation patterns.",
+   "b": [
+    "Moderate to severe intellectual disability in affected males",
+    "Long narrow face with prominent chin and forehead",
+    "Large protruding ears with large ears and long face",
     "Macroorchidism after puberty",
-    "Autistic‑like behaviors, anxiety, ADHD"
+    "Behavioral problems: hyperactivity, anxiety, autism features",
+    "Speech and language delay, especially in males"
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Recognition guides genetic counseling, anticipates complications, and informs supportive interventions. In low‑resource settings, diagnosis relies on clinical clues and targeted testing.",
+   "h": "History and examination",
+   "p": "A family history of developmental delay, intellectual disability or autism spectrum disorder should raise suspicion. Physical examination reveals the characteristic facial features and testicular size.",
    "b": [
-    "Counsel families about recurrence risk (50 % for carrier mothers)",
-    "Screen for seizures, sleep problems, and anxiety",
-    "Plan educational and behavioral support early"
+    "Family history of intellectual disability or developmental delay",
+    "Prenatal or early childhood onset of developmental concerns",
+    "Examine facial features: long face, large ears, high-arched palate",
+    "Measure testicular volume: enlarged testes post-puberty",
+    "Assess behaviour: hyperactivity, hand-flapping, anxiety",
+    "Check for associated features: seizures, ear infections"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Investigations and how to read them",
+   "p": "Genetic testing confirms the diagnosis by identifying the CGG repeat expansion and methylation status. Results are interpreted according to repeat size and methylation.",
+   "b": [
+    "FMR1 gene testing: detects CGG repeat expansion size",
+    "Normal allele: 5-44 CGG repeats, no disease",
+    "Premutation: 55-200 repeats, risk of FXTAS in adulthood",
+    "Full mutation: >200 repeats, causes Fragile X syndrome",
+    "Methylation status: full mutation shows hypermethylation, no protein",
+    "Carrier testing: females with premutation may have premature ovarian insufficiency"
+   ],
    "t": [
     {
-     "a": "PCR/Fragment analysis of CGG repeats",
-     "b": "Confirms repeat number; >200 repeats confirms full mutation"
+     "a": "FMR1 CGG repeat size",
+     "b": "Normal 5-44 repeats; premutation 55-200; full mutation >200 causes syndrome"
     },
     {
-     "a": "Methylation‑specific PCR or Southern blot",
-     "b": "Determines promoter methylation; full mutation shows hyper‑methylation"
+     "a": "Methylation analysis",
+     "b": "Hypermethylation in full mutation silences gene, absent FMRP protein"
     },
     {
-     "a": "Physical exam (macroorchidism, facial features)",
-     "b": "Provides bedside clue when molecular tests unavailable"
+     "a": "Karyotype",
+     "b": "May show fragile site at Xq27.3, but not routine diagnostic test"
     }
    ]
   },
   {
-   "h": "Management",
-   "p": "No disease‑modifying therapy; focus on multidisciplinary support and symptom control.",
+   "h": "Differential diagnosis",
+   "p": "Fragile X syndrome is an X-linked neurodevelopmental disorder causing intellectual disability with characteristic facial features, macroorchidism and behavioral issues. It must be distinguished from other genetic syndromes with overlapping physical and cognitive features.",
    "b": [
-    "Early speech and occupational therapy to improve communication",
-    "Behavioral interventions for ADHD and anxiety",
-    "Education plan with individualized learning strategies",
-    "Consider low‑dose antipsychotics for severe aggression (avoid high‑risk cardiac side‑effects)",
-    "Monitor for seizures; treat with standard antiepileptics if needed"
+    "Distinguish from Down syndrome by absence of congenital heart defects and single transverse palmar crease",
+    "Differentiate from autism spectrum disorder by the presence of macroorchidism and long face",
+    "Rule out Rett syndrome by male sex and lack of regression after normal development",
+    "Exclude Prader-Willi syndrome by absence of hyperphagia and hypotonia in infancy",
+    "Differentiate from Angelman syndrome by presence of happy demeanor vs. inappropriate laughter",
+    "Consider Smith-Magenis syndrome if brachydactyly and self-injurious behavior prominent"
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Severity and staging",
+   "p": "Severity correlates with FMR1 CGG repeat size and methylation status; males with full mutation typically moderate to severe intellectual disability, females variable due to X-inactivation.",
    "b": [
-    "Rett syndrome – mainly females, MECP2 mutation, loss of purposeful hand use",
-    "Williams syndrome – elfin facies, supravalvular aortic stenosis, 7q11.23 deletion"
+    "Full mutation >200 repeats causes absent FMRP protein and typical Fragile X features",
+    "Premutation 55-200 repeats may cause FXTAS in adult carriers, especially males",
+    "Methylation status determines whether gene is silenced and severity expressed",
+    "Males uniformly affected; females show mosaic expression due to X-inactivation",
+    "Intellectual disability range moderate to severe in fully affected males",
+    "Behavioral features include autism spectrum, ADHD, anxiety and hand-flapping"
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Management, step by step",
+   "p": "Management is supportive and multidisciplinary; no cure exists but early intervention improves outcomes. Address behavioral, educational and medical comorbidities systematically.",
    "b": [
-    "Premutation carriers may have normal IQ yet still develop FXTAS; repeat size alone does not predict phenotype",
-    "Mild macroorchidism can be missed in early puberty, leading to delayed suspicion"
+    "Early educational intervention with individualized education plans essential",
+    "Behavioral therapy for autism spectrum and ADHD symptoms",
+    "Speech and language therapy to improve communication skills",
+    "Occupational therapy for daily living skills and sensory issues",
+    "Medicate anxiety, aggression or ADHD if severe and impairing function",
+    "Regular monitoring for seizures, otitis media and vision problems"
    ]
   },
   {
-   "h": "Exam pearls",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug treats the underlying FMR1 defect; pharmacotherapy targets behavioral and psychiatric symptoms. Choose agents based on specific symptoms and monitor for side effects.",
    "b": [
-    "Key bedside clue: large testes in a teenage boy with learning difficulties",
-    "Remember that females can be mildly affected due to X‑inactivation"
+    "Selective serotonin reuptake inhibitors for anxiety and repetitive behaviors",
+    "Typical antipsychotics for irritability and aggression if non-pharmacological fails",
+    "Alpha-2 agonists may improve hyperactivity and impulsivity",
+    "Avoid benzodiazepines in elderly carriers due to fall risk and sedation",
+    "Stimulants can be tried for ADHD but monitor for worsening tics or anxiety",
+    "Regular monitoring of weight, metabolic parameters and cardiac function required"
+   ],
+   "t": [
+    {
+     "a": "Genetic testing for FMR1 CGG repeats",
+     "b": "Confirms diagnosis; full mutation >200 repeats, premutation 55-200, normal 5-44"
+    },
+    {
+     "a": "Methylation analysis",
+     "b": "Determines if repeat is silenced; methylation indicates full mutation and absent protein"
+    },
+    {
+     "a": "FMRP protein assay",
+     "b": "Research tool; absent in full mutation, present in premutation carriers"
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Fragile X syndrome causes lifelong intellectual disability and behavior challenges. Some adults develop tremor, balance problems, or early ovarian failure.",
+   "b": [
+    "Intellectual disability is usually moderate to severe in males and variable in females due to X-inactivation.",
+    "Anxiety, hand flapping, poor eye contact, and autism-like behavior are common.",
+    "Macroorchidism, long face, large ears, and high-arched palate are hallmark physical findings.",
+    "Premutation carriers may develop fragile X-associated tremor/ataxia syndrome with intention tremor and gait ataxia.",
+    "Premutation carriers may develop fragile X-associated primary ovarian insufficiency causing early menopause and infertility.",
+    "Seizures occur in some people and may be the first reason a family seeks care."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Inheritance risk and symptoms differ by sex and repeat size. Family testing guides reproductive choices and early support.",
+   "b": [
+    "Pregnancy: offer genetic counseling and prenatal testing when a parent carries a premutation or full mutation.",
+    "Breastfeeding: no specific restriction; support mothers with intellectual disability or ovarian insufficiency.",
+    "Newborns and children: early speech, occupational, and educational support improve long-term function.",
+    "Older people: watch for tremor, ataxia, parkinsonism, and cognitive decline in premutation carriers.",
+    "Kidney disease: no specific Fragile X-related kidney complication is established.",
+    "Liver disease: no specific Fragile X-related liver complication is established.",
+    "HIV: no specific interaction between Fragile X syndrome and HIV is established."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "The condition cannot be prevented once a mutation exists, but cascade testing identifies at-risk relatives. Lifelong support improves outcomes.",
+   "b": [
+    "Primary prevention: genetic counseling before pregnancy for families with a known FMR1 expansion.",
+    "Secondary prevention: cascade testing of relatives to identify premutation and full-mutation carriers.",
+    "Tertiary prevention: early developmental therapy, seizure treatment, and behavior support reduce complications.",
+    "Vaccination: follow national childhood schedules; no Fragile X-specific vaccine exists.",
+    "Screening: developmental assessment at health visits and school entry for at-risk children.",
+    "Public health: raise awareness, provide school inclusion, and support caregiver and family services."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "New onset seizures",
-  "Severe self‑injurious behavior",
-  "Sudden decline in speech or motor function"
+  "Rapid developmental regression",
+  "Seizures not controlled with standard anticonvulsants",
+  "Acute severe behavioural disturbance or self-injury"
  ],
  "faq": [
   {
-   "q": "Why do males have more severe symptoms?",
-   "a": "Males have only one X chromosome, so a full mutation eliminates all FMRP production."
+   "q": "Is Fragile X syndrome inherited in an autosomal pattern?",
+   "a": "No, it is X‑linked; males are more severely affected than females."
   },
   {
-   "q": "Can a carrier mother have an affected child?",
-   "a": "Yes; each pregnancy has a 50 % chance of inheriting the mutated X."
+   "q": "What is the genetic cause of Fragile X syndrome?",
+   "a": "A CGG trinucleotide repeat expansion in the FMR1 gene on Xq27.3."
   },
   {
-   "q": "Is there a cure?",
-   "a": "No curative therapy yet; research on mGluR5 antagonists and gene re‑activation is ongoing."
+   "q": "Can carrier females show symptoms of Fragile X syndrome?",
+   "a": "Yes, due to X‑inactivation; features are usually milder than in affected males."
   }
  ],
  "exam": [
-  "How does the CGG repeat expansion lead to loss of protein function? — Explain methylation‑mediated silencing of FMR1.",
-  "A mother with a 70‑repeat premutation asks about risk to her next child. What do you tell her? — 50 % chance of passing the expanded allele; risk of full mutation depends on repeat instability.",
-  "What bedside signs would you look for if molecular testing is unavailable? — Macroorchidism, long face, large ears, hyper‑extensible joints.",
-  "Why are antipsychotics used cautiously in Fragile X patients? — Risk of QT prolongation and metabolic side‑effects; prefer low‑dose and monitor cardiac status.",
-  "Differentiate Fragile X from Rett syndrome in a female patient with developmental regression. — Rett has loss of hand skills, stereotypic hand‑wringing, MECP2 mutation; Fragile X shows macroorchidism (if male) and CGG repeat expansion.",
-  "What are the long‑term complications to monitor in adults with Fragile X? — Seizures, anxiety, depression, FXTAS in premutation carriers.",
-  "In a low‑resource clinic without PCR, how would you prioritize assessment? — Detailed physical exam for characteristic features, family history, refer for genetic testing when possible."
+  "What facial features suggest Fragile X syndrome — large prominent ears, long narrow face, high‑arched palate — and why are they important? — Key diagnostic clues in a child with developmental delay.",
+  "How does CGG repeat expansion in FMR1 lead to loss of FMRP protein? — Normal allele 5‑44 repeats; premutation 55‑200; full mutation >200 causes methylation and silencing.",
+  "What is the significance of macroorchidism in Fragile X and at what age does it typically become apparent? — Enlarged testes post‑puberty; a key physical sign in males with intellectual disability.",
+  "Why are males more severely affected than females in Fragile X inheritance? — Males are hemizygous for X; females have skewed X‑inactivation modifying expression.",
+  "What behavioural features are characteristic of Fragile X syndrome? — Autism spectrum features, hyperactivity, hand‑flapping, anxiety, and tactile sensitivity.",
+  "Which molecular test confirms diagnosis of Fragile X syndrome and what does it detect? — PCR and Southern blot for CGG repeat number and methylation status in FMR1 gene.",
+  "What adult condition can premutation carriers (55‑200 CGG repeats) develop and what are its features? — Fragile X‑associated tremor/ataxia syndrome (FXTAS): intention tremor, ataxia, nystagmus.",
+  "Why is genetic counselling important for families of a child with Fragile X syndrome? — X‑linked inheritance, risk of recurrence, carrier status in relatives, and reproductive options.",
+  "What differential diagnosis should be considered for a boy with intellectual disability, large ears and macroorchidism? — Fragile X versus other genetic syndromes such as Down or Angelman syndrome.",
+  "How does methylation status of the FMR1 gene correlate with clinical severity in Fragile X? — Full mutation methylated = no FMRP, severe ID; premutation unmethylated = elevated mRNA, FXTAS risk.",
+  "What management strategy is recommended for a child diagnosed with Fragile X syndrome? — Multidisciplinary: early intervention, educational support, behavioural therapy, and treatment of associated conditions."
+ ],
+ "mcqs": [
+  {
+   "q": "A 5-year-old boy presents with intellectual disability, large ears and long face. Which genetic finding confirms Fragile X syndrome?",
+   "o": [
+    "Deletion of FMR1 gene",
+    "CGG repeat expansion >200 in FMR1",
+    "Point mutation in HTT gene",
+    "Trinucleotide repeat in ATM gene",
+    "Uniparental disomy 15"
+   ],
+   "a": 1,
+   "e": "The full mutation is a CGG repeat expansion >200 in the FMR1 gene at Xq27.3, causing methylation and loss of FMRP protein. Other options involve different genes or mechanisms."
+  },
+  {
+   "q": "Which inheritance pattern best describes Fragile X syndrome?",
+   "o": [
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "X-linked dominant",
+    "X-linked recessive",
+    "Mitochondrial inheritance"
+   ],
+   "a": 3,
+   "e": "Fragile X is X-linked; males are more severely affected because they have one X chromosome. Females can be affected due to X-inactivation skewing, but the classic pattern is X-linked recessive."
+  },
+  {
+   "q": "A mother carries the Fragile X premutation (55-200 CGG repeats). What condition may she develop in adulthood?",
+   "o": [
+    "Fragile X-associated tremor/ataxia syndrome (FXTAS)",
+    "Huntington disease",
+    "Myotonic dystrophy type 1",
+    "Spinocerebellar ataxia type 3",
+    "Amyotrophic lateral sclerosis"
+   ],
+   "a": 0,
+   "e": "Premutation carriers (55-200 repeats) are at risk for FXTAS, an adult-onset neurodegenerative disorder with tremor and ataxia. The other options are unrelated repeat expansion disorders."
+  },
+  {
+   "q": "Which facial feature is most characteristic of Fragile X syndrome in males?",
+   "o": [
+    "Flat midface",
+    "Prominent ears",
+    "Short philtrum",
+    "Wide nasal bridge",
+    "Micrognathia"
+   ],
+   "a": 1,
+   "e": "Large or prominent ears are a hallmark facial feature of Fragile X syndrome. The other features listed are more typical of other genetic syndromes."
+  },
+  {
+   "q": "A 3-year-old boy with global developmental delay has Fragile X syndrome. Which investigation is most appropriate to confirm the diagnosis?",
+   "o": [
+    "Serum creatine kinase",
+    "Chromosomal microarray",
+    "FMR1 CGG repeat analysis",
+    "Metabolic urine screen",
+    "Thyroid function tests"
+   ],
+   "a": 2,
+   "e": "Fragile X diagnosis requires molecular testing for CGG repeat expansion in the FMR1 gene. Chromosomal microarray may detect deletions but not the repeat expansion."
+  },
+  {
+   "q": "In a male with full mutation Fragile X syndrome, what is the expected FMR1 protein status?",
+   "o": [
+    "Elevated FMRP",
+    "Reduced FMRP",
+    "Normal FMRP",
+    "Absent FMRP",
+    "Intermittent FMRP"
+   ],
+   "a": 4,
+   "e": "Full mutation (>200 CGG repeats) causes hypermethylation of the FMR1 promoter, leading to transcriptional silencing and absent FMRP protein. This loss underlies the intellectual disability."
+  },
+  {
+   "q": "A 5-year-old boy with global developmental delay, large ears and long face. Which genetic finding confirms Fragile X syndrome?",
+   "o": [
+    "CGG repeat expansion in FMR1 gene",
+    "Huntingtin CAG expansion",
+    "CFTR deltaF508 mutation",
+    "MECP2 frameshift",
+    "TP53 point mutation"
+   ],
+   "a": 0,
+   "e": "CGG repeat expansion in FMR1 gene is the molecular cause; other options are unrelated to Fragile X."
+  },
+  {
+   "q": "Which feature is a hallmark physical sign of Fragile X syndrome?",
+   "o": [
+    "Macroorchidism",
+    "Clubbing of fingers",
+    "Arachnodactyly",
+    "Gynecomastia",
+    "Kayser-Fleischer ring"
+   ],
+   "a": 0,
+   "e": "Macroorchidism is a classic feature; other signs are associated with different conditions."
+  },
+  {
+   "q": "A mother of a child with Fragile X syndrome asks about recurrence risk. What is the inheritance pattern?",
+   "o": [
+    "X-linked dominant",
+    "X-linked recessive",
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "Mitochondrial"
+   ],
+   "a": 1,
+   "e": "Fragile X is X-linked inheritance; males more severely affected, females variable due to X-inactivation."
+  },
+  {
+   "q": "A 35-year-old man with intention tremor, ataxia and cognitive decline. Premutation carrier testing reveals which FMR1 repeat range?",
+   "o": [
+    "55-200",
+    ">200",
+    "5-44",
+    "201-250",
+    "1-10"
+   ],
+   "a": 0,
+   "e": "Premutation range 55-200 repeats causes FXTAS in adults; full mutation >200 causes classic Fragile X."
+  },
+  {
+   "q": "Which complication is associated with Fragile X premutation carriers?",
+   "o": [
+    "Fragile X-associated tremor/ataxia syndrome (FXTAS)",
+    "Huntington disease",
+    "Cystic fibrosis",
+    "Sickle cell crisis",
+    "Beta-thalassemia"
+   ],
+   "a": 0,
+   "e": "Premutation carriers may develop FXTAS; other options are unrelated trinucleotide repeat disorders."
+  },
+  {
+   "q": "In a low-resource setting, a child with intellectual disability and prominent ears is evaluated. Which finding would most strongly suggest Fragile X?",
+   "o": [
+    "Family history of autism spectrum disorder",
+    "Positive family history of macroorchidism in male relatives",
+    "Presence of seizures only",
+    "Hepatomegaly",
+    "Heart murmur"
+   ],
+   "a": 1,
+   "e": "Family history of macroorchidism in males supports X-linked inheritance; other findings are non-specific."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 6-year-old boy has developmental delay, hand-flapping, long face, large ears and enlarged testes. Name the gene and inheritance pattern.",
+   "marks": 5,
+   "answer": "FMR1 gene at Xq27.3. X-linked inheritance. Males are usually more severely affected because they have one X chromosome."
+  },
+  {
+   "q": "How does a full mutation in FMR1 cause disease?",
+   "marks": 5,
+   "answer": "More than 200 CGG repeats cause hypermethylation of the FMR1 promoter, silencing transcription and preventing FMRP production. Loss of FMRP disrupts synaptic development and causes intellectual disability."
+  },
+  {
+   "q": "A woman carries a premutation of 100 CGG repeats. What adult condition may she develop and how is it inherited by her children?",
+   "marks": 5,
+   "answer": "She may develop fragile X-associated tremor/ataxia syndrome later in life. She can pass an expanded full mutation to children, who may have Fragile X syndrome."
+  },
+  {
+   "q": "List four clinical features of Fragile X syndrome.",
+   "marks": 5,
+   "answer": "Intellectual disability, long face, large prominent ears, macroorchidism after puberty. Additional features include hand-flapping, anxiety and autism-like behaviour."
+  },
+  {
+   "q": "A boy has intellectual disability and macroorchidism. Which DNA test confirms Fragile X syndrome and what repeat number defines a full mutation?",
+   "marks": 5,
+   "answer": "PCR and Southern blot of FMR1 CGG repeats. A full mutation is more than 200 CGG repeats with promoter hypermethylation."
+  },
+  {
+   "q": "Why are females with a full mutation often less severely affected than males?",
+   "marks": 5,
+   "answer": "X-inactivation means some cells express the normal X chromosome, producing variable FMRP levels and milder or variable intellectual disability."
+  },
+  {
+   "q": "Name two conditions in the differential diagnosis of a child with developmental delay and macroorchidism.",
+   "marks": 5,
+   "answer": "Prader-Willi syndrome and Klinefelter syndrome. Other causes of intellectual disability with macroorchidism should also be considered."
+  },
+  {
+   "q": "What is the role of genetic counselling in Fragile X syndrome?",
+   "marks": 5,
+   "answer": "Explain inheritance, recurrence risk, carrier testing and prenatal options. Support family planning and testing of at-risk relatives."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss Fragile X syndrome under causes, molecular mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Fragile X syndrome is caused by a CGG trinucleotide repeat expansion in the FMR1 gene at Xq27.3. It is inherited in an X-linked pattern. Normal alleles have 5 to 44 repeats. Premutations have 55 to 200 repeats. Full mutations have more than 200 repeats. **Molecular mechanism (4 marks)** More than 200 repeats cause hypermethylation of the FMR1 promoter, silencing gene transcription. FMRP is not produced. Loss of FMRP disrupts neuronal synaptic maturation and plasticity, causing neurodevelopmental impairment. Premutations can produce elevated mRNA and later cause tremor and ataxia in adults. **Clinical features (4 marks)** Males have moderate to severe intellectual disability, speech delay, long face, large prominent ears, high-arched palate and macroorchidism after puberty. Behavioural features include hand-flapping, anxiety, hyperactivity and autism-like features. Females may have milder or variable features because of X-inactivation. **Investigations (4 marks)** Confirm by molecular testing of FMR1 CGG repeats using PCR and Southern blot to determine repeat number and methylation status. More than 200 repeats confirms full mutation. Karyotype may show the fragile site only under special culture conditions but is not the primary diagnostic test. **Management (4 marks)** No cure. Provide early developmental therapy, speech and occupational therapy, educational support and behavioural management. Treat associated seizures or anxiety with standard care when indicated. Offer genetic counselling, carrier testing and family planning advice. **Complications (4 marks)** Complications include severe learning difficulty, social isolation, seizures, anxiety disorders and autism spectrum behaviours. Adults with premutations may develop intention tremor and gait ataxia. Families face long-term caregiving and educational burdens."
+  }
  ],
  "related": [
-  "Rett syndrome",
-  "Williams syndrome",
-  "FXTAS",
+  "Intellectual disability",
   "Autism spectrum disorder",
-  "Intellectual disability"
+  "X‑linked genetic disorders",
+  "Developmental paediatrics",
+  "Neurogenetics",
+  "Special educational needs",
+  "Behavioural and emotional disorders",
+  "Genetic counselling"
  ],
- "kind": "physiology",
+ "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-10",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
