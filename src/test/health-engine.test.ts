@@ -103,3 +103,13 @@ describe("the server build", () => {
     expect(["src", "api", "functions"].flatMap(files).filter((f) => /from\s+["'][^"']+\.json["']\s+(with|assert)\s*\{/.test(fs.readFileSync(f, "utf8")))).toEqual([]);
   });
 });
+
+describe("what is happening now", () => {
+  it("shows an outbreak only where the illness really brings the sign", async () => {
+    const { pickNow } = await import("@/lib/healthNow.js"), { symptomPage } = await import("@/health/signPages.js");
+    const at = new Date().toISOString(), who = [{ id: "x", at, name: ["Bird flu"], places: [], reports: [{ title: "Influenza A(H5N1) - United States of America", at, url: "https://www.who.int/x" }] }] as never;
+    expect(pickNow(["Flu (influenza)"], [], who)).toHaveLength(0); expect(pickNow(["Bird flu"], [], [{ ...(who as never[])[0] as object, reports: [{ title: "Avian influenza, bird flu - Asia", at, url: "https://www.who.int/y" }] }] as never)).toHaveLength(1);
+    const now = (symptomPage("yellow-tongue") as unknown as { now: string[] }).now; expect(now.some((n) => /flu/i.test(n))).toBe(false);
+    expect((symptomPage("fever") as unknown as { now: string[] }).now).toContain("Malaria");
+  });
+});
