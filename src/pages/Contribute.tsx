@@ -14,7 +14,7 @@ export default function Contribute() {
   const input = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
   const [drag, setDrag] = useState(false);
-  const [university, setUniversity] = useState<string>(() => getUniversity() || UNIVERSITIES[0]);
+  const [university, setUniversity] = useState<string>(() => getUniversity() || "");
   const [params] = useSearchParams();
   // the course of this link, or the one chosen last time; empty means that it is read from the paper
   const [course, setCourse] = useState<string>(() => { const c = params.get("course") ?? (() => { try { return localStorage.getItem("ompath_course"); } catch { return null; } })() ?? ""; return isCourse(c) ? c : ""; });
@@ -76,6 +76,7 @@ export default function Contribute() {
           </select></div>
           <div><label htmlFor="uni" className="block text-sm font-semibold text-foreground">Which university set them?</label>
           <select id="uni" value={university} onChange={(e) => setUniversity(e.target.value)} className="mt-1.5 h-12 w-full rounded-xl border border-border bg-card px-3 text-base">
+            <option value="">Read it from the paper</option>
             {UNIVERSITIES.map((u) => <option key={u} value={u}>{u}</option>)}
             <option value="">Not sure / other</option>
           </select></div>
