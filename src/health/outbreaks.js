@@ -58,6 +58,7 @@ export function outbreaksFrom(json, now = Date.now()) {
 /** True when a title of ours is about this illness. */
 export const isAbout = (o, title) => (o.known ? o.known.find.test(title) : o.name[0].length > 4 && title.toLowerCase().includes(o.name[0].toLowerCase()));
 export async function readOutbreaks(ms = 12_000) {
+  if (typeof document !== "undefined") { const own = await fetch("/api/outbreaks", { signal: AbortSignal.timeout(6000) }).then((r) => (r.ok ? r.json() : null), () => null).catch(() => null); if (own?.value?.length) return outbreaksFrom(own); }
   const r = await fetch(WHO_LIST, { signal: AbortSignal.timeout(ms) });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return outbreaksFrom(await r.json());

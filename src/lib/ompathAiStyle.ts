@@ -1,3 +1,5 @@
+import { getHealthCourse } from "@/lib/courseTrack";
+import { HEALTH_COURSES } from "@/lib/courses.js";
 // A short note added to the model request to shape teaching for the student's level and intent.
 export function isConfusionFollowUp(text: string): boolean {
   return /\b(?:i\s+)?(?:do\s+not|don't|dont|am\s+not|not)\s+(?:understand\w*|undertand\w*|get\s+it|follow)\b|\b(?:still\s+)?(?:confused|lost|not\s+clear|doesn't\s+make\s+sense|doesnt\s+make\s+sense)\b|\bexplain\s+(?:it\s+)?again\b/i.test(text);
@@ -5,7 +7,9 @@ export function isConfusionFollowUp(text: string): boolean {
 
 export function answerStyle(text: string, year: number | null, student = ""): string {
   const hints: string[] = [];
-  if (year) hints.push(`The student is in Year ${year} of MBChB: pitch the depth for that year.`);
+  const course = HEALTH_COURSES.find((c) => c.slug === getHealthCourse())?.name ?? "medicine (MBChB)";
+  if (year) hints.push(`The student is in Year ${year} of ${course}: pitch the depth for that year.`);
+  else if (getHealthCourse()) hints.push(`The student studies ${course}: use examples and tasks from that work.`);
   if (isConfusionFollowUp(text)) {
     hints.push("The student says the previous explanation did not make sense. Treat this as a request to reteach the SAME topic, using conversation history to identify the exact point of confusion. Do not repeat or lightly reword the previous answer. Start again from the prerequisite idea in everyday language; define every technical term before using it; use one simple concrete analogy; explain only one causal step at a time; keep the answer short and check understanding with one very simple question. Do not jump ahead to investigations, management or complications until the core idea is understood.");
   } else if (/\b(?:exam question|examiner wants|correct answer:|options:)\b/i.test(text)) {

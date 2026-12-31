@@ -1,7 +1,8 @@
 // Every health page for the public, in the order readers need them. The menu, the hub and the foot of each page read this list.
 export const HEALTH_PAGES = [
   { to: "/health", name: ["Health", "Afya"], short: ["All the health tools in one place", "Zana zote za afya mahali pamoja"] },
-  { to: "/symptom-checker", name: ["Symptom checker", "Angalia dalili zako"], short: ["Should you go to hospital now, today, or care at home?", "Uende hospitali sasa, leo, au ujitunze nyumbani?"] },
+  { to: "/symptoms", name: ["Symptom search", "Tafuta dalili"], short: ["Say what you feel and see what it could be", "Sema unachohisi uone kinaweza kuwa nini"] },
+  { to: "/conditions", name: ["Conditions A to Z", "Magonjwa A hadi Z"], short: ["Symptoms, tests and treatment, and what gets mistaken for it", "Dalili, vipimo na matibabu"] },
   { to: "/first-aid", name: ["First aid", "Huduma ya kwanza"], short: ["Short steps for the first minutes of an emergency", "Hatua fupi za dharura, hata bila intaneti"] },
   { to: "/questions", name: ["Health questions", "Maswali ya afya"], short: ["Clear answers to what people ask most", "Majibu ya maswali yanayoulizwa zaidi"] },
   { to: "/medicines", name: ["Medicines", "Dawa"], short: ["What each one is for, and which ones clash", "Dawa ni ya nini, na zipi hazipatani"] },

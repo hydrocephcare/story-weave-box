@@ -30,6 +30,9 @@ const COMPANY = [
   { to: "/stories", label: "Student stories" },
   { to: "/research", label: "Research Hub" },
   { to: "/health", label: "OmpathStudy Health" },
+  { to: "/course/nursing", label: "Nursing" },
+  { to: "/course/clinical-medicine", label: "Clinical medicine" },
+  { to: "/course/pharmacy", label: "Pharmacy" },
   { to: "/courses", label: "Other courses" },
   { to: "/privacy", label: "Privacy, terms and disclaimer" },
 ];
@@ -76,7 +79,7 @@ export default function SiteFooter() {
             <img src="/brand/mark-light.png" alt="" width="44" height="44" className="h-11 w-auto object-contain" decoding="async" />
             <span className="brand-word text-2xl leading-none text-[#0b2a5b] dark:text-white">Ompath<span className="text-[#0f8f82] dark:text-[#5eead4]">Study</span></span>
           </Link>
-          <p className="mt-3 max-w-xs text-[15px] leading-relaxed text-muted-foreground">Free medical notes, past papers, MCQs and a page on every topic.</p>
+          <p className="mt-3 max-w-xs text-[15px] leading-relaxed text-muted-foreground">Free notes, past papers, MCQs and a page on every topic.</p>
           <div className="mt-4 flex items-center gap-2">
             <a href="mailto:ompathstudy@gmail.com" aria-label="Email us" className={icon}><Mail className="h-[18px] w-[18px]" /></a>
             <a href="https://wa.me/254115475543" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className={icon}><MessageCircle className="h-[18px] w-[18px]" /></a>

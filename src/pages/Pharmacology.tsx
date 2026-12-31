@@ -10,6 +10,8 @@ import { BrowseView, CancerView, CheatView, ConditionsView, DrugCard, PracticeVi
 import McqSeries, { ResultCard, type SeriesResult } from "@/components/clinical/McqSeries";
 import { saveDrill } from "@/components/clinical/labs/shared";
 import { updateMetaTags } from "@/lib/seo";
+import { plainOf } from "@/health/drugLink.js";
+import { addressOf } from "@/lib/hosts.js";
 import { PHARM_BASICS } from "@/pharm/basics";
 import { YEAR4_PHARM_UNITS } from "@/pharm/year4";
 
@@ -43,6 +45,7 @@ function DrugDrill() {
             <>
               {res && <ResultCard title="Your score" pct={res.pct} />}
               <DrugCard d={d} defaultOpen lookupNotes />
+              {plainOf(d.id) && <p className="rounded-xl bg-primary/[0.07] px-5 py-4 text-[15px]"><b>Explaining it to a patient?</b> Side effects in plain words, pregnancy, and which medicines clash: <a href={addressOf(`/medicines/${plainOf(d.id)!.slug}`)} className="font-bold text-primary hover:underline">{plainOf(d.id)!.name} in plain words</a></p>}
               <div className="flex flex-wrap gap-3">
                 {card ? <Link to={`/pharmacology/drug/${d.id}`} className={main}>Test me on {first}</Link> : <button type="button" onClick={() => { setRes(null); setRound((r) => r + 1); }} className={main}>Try again</button>}
                 <Link onClick={() => setRes(null)} to={`/pharmacology/drug/${ALL_PDRUGS[Math.floor(Math.random() * ALL_PDRUGS.length)].id}`} className={quiet}>Another drug</Link>

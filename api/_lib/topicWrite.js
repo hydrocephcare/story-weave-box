@@ -1,4 +1,6 @@
 import { neon } from "@neondatabase/serverless";
+import { writtenAlready } from "./sameTopic.js";
+import { coveredBy } from "../../src/health/covered.js";
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 
 const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai";
@@ -278,6 +280,15 @@ export default async function handler(req, res) {
     if (hourly >= LIMIT) return res.status(429).json({ status: "busy", retryAfterMs: 3_600_000 });
     hits.set(ip, [...mine, now]);
     if (hits.size > 5000) hits.clear();
+  }
+
+  // One subject, one page: another spelling of a topic we have opens that topic, and a symptom or a medicine opens its page on the health site.
+  if (!deepMode) {
+    const have = await getDb()`SELECT status FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`.catch(() => [{ status: "published" }]);
+    if (have[0]?.status !== "published") {
+      const covered = coveredBy(name); if (covered) return res.status(200).json({ status: "covered", to: covered.to, name: covered.name });
+      const twin = await writtenAlready(getDb(), slug, name).catch(() => undefined); if (twin) return res.status(200).json({ status: "covered", to: `/topic/${twin.slug}`, name: twin.name });
+    }
   }
 
   const category = String(body.category ?? "").slice(0, 60);

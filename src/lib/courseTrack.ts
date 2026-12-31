@@ -34,6 +34,16 @@ export function useTrack(): Track {
   return t;
 }
 
+const HEALTH = "ompath_health_course";
+/** The health course of a student on the main site: "" for medicine, or nursing, pharmacy and so on (src/lib/courses.js). They share every page; the menu and Ompath AI use the name. */
+export const getHealthCourse = (): string => { try { return localStorage.getItem(HEALTH) ?? ""; } catch { return ""; } };
+export function setHealthCourse(slug: string) { try { if (getHealthCourse() === slug) return; localStorage.setItem(HEALTH, slug); } catch { return; } window.dispatchEvent(new Event("ompath:track")); }
+export function useHealthCourse(): string {
+  const [c, setC] = useState(getHealthCourse);
+  useEffect(() => { const on = () => setC(getHealthCourse()); window.addEventListener("ompath:track", on); return () => window.removeEventListener("ompath:track", on); }, []);
+  return c;
+}
+
 const MANUAL = "ompath_track_manual";
 /** True once the student has picked a course with the switch on this device: from then on the profile no longer overrides it. */
 export const isManualTrack = (): boolean => { try { return localStorage.getItem(MANUAL) === "1"; } catch { return false; } };

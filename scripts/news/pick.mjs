@@ -3,6 +3,7 @@ const decode = (s) => String(s || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1
 const tag = (xml, ...names) => { for (const n of names) { const m = new RegExp(`<${n}(?:\\s[^>]*)?>([\\s\\S]*?)</${n}>`, "i").exec(xml); if (m && decode(m[1])) return decode(m[1]); } return ""; };
 
 /** RSS, RDF, Atom and the WHO list, all turned into { title, url, text, date }. */
+import { regionsIn } from "../../src/lib/world.js";
 import { HEALTH_NEWSROOMS, SERIOUS } from "../../api/_lib/newsRules.js";
 const hostOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
 /** One health newsroom may carry a story alone, unless it is about an outbreak, deaths or an accusation. */
@@ -95,6 +96,17 @@ export function weigh(group) {
   return n;
 }
 
+/** Readers live everywhere: after a story from one part of the world, the next one from the same part needs a few points more to come first. */
+export function spread(events, step = 7) {
+  const left = [...events], out = [], told = new Map(), partOf = (e) => (e.kenya ? "kenya" : regionsIn(e.title)[0] ?? "");
+  while (left.length) {
+    const worth = (e) => e.score - (partOf(e) ? step * (told.get(partOf(e)) ?? 0) : 0);
+    const best = left.reduce((a, b) => (worth(b) > worth(a) ? b : a)); left.splice(left.indexOf(best), 1); out.push(best);
+    if (partOf(best)) told.set(partOf(best), (told.get(partOf(best)) ?? 0) + 1);
+  }
+  return out;
+}
+
 export const eventKey = (group) => {
   const lead = group[0], disease = lead.diseases[0] || [...lead.bag].slice(0, 3).join("-");
   const place = lead.counties[0] || (lead.kenya && !lead.places.length ? "kenya" : lead.places[0]) || (lead.kenya ? "kenya" : "world");
@@ -129,7 +141,7 @@ export function pickEvents(items, { now = Date.now(), days = 4, known = [], max 
   const wordsOf = (t) => new Set(String(t).toLowerCase().replace(/\bdrc\b|democratic republic of (?:the )?congo/g, "congo").split(/[^a-z]+/));
   const told = known.filter((k) => now - k.time < again * 86_400_000).map((k) => wordsOf(`${k.event} ${k.title}`));
   const covered = (e) => { const i = e.items[0]; return i.diseases.length > 0 && told.some((w) => [...wordsOf(e.event)].every((x) => w.has(x) || (e.kenya && !i.diseases.join(" ").toLowerCase().includes(x) && w.has("kenya")))); };
-  return groups
+  const events = groups
     .map((g) => ({ event: eventKey(g), score: weigh(g), kenya: g.some((i) => i.kenya), items: g.slice(0, 6), title: g[0].title }))
     // general papers mention a hospital or a virus in passing: a headline has to be about health, or an official body has to name the illness
     .filter(keep("headline not about health", (e) => e.items.some((i) => HEALTH.test(i.title) || (i.official && i.diseases.length > 0))))
@@ -138,8 +150,8 @@ export function pickEvents(items, { now = Date.now(), days = 4, known = [], max 
     .filter(keep("already told", (e) => !old.some((k) => now - k.time < again * 86_400_000 && (k.event === e.event || e.items.some((i) => sameStory(i.title, k.title))))))
     .filter(keep("already told", (e) => !covered(e)))
     .sort((a, b) => b.score - a.score)
-    .filter((e, i, all) => all.findIndex((x) => x.event === e.event) === i)
-    .slice(0, max);
+    .filter((e, i, all) => all.findIndex((x) => x.event === e.event) === i);
+  return spread(events).slice(0, max);
 }
 
 /** The readable text of an article page, for checking facts. It is never shown or stored. */

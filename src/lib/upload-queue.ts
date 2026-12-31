@@ -27,7 +27,7 @@ const alone = async (job: Job, work: () => Promise<void>) => {
 
 export type JobState = "queued" | "working" | "uploaded" | "duplicate" | "declined" | "canceled" | "error";
 export interface Job {
-  id: string; name: string; size: number; university: string; state: JobState; fraction: number; stage: string;
+  id: string; name: string; size: number; university: string; course?: string; state: JobState; fraction: number; stage: string;
   addedAt: number; slug?: string; token?: string; title?: string; message?: string; blob?: Blob | null;
   /** Page pictures still to send after the paper itself was accepted. */
   pages?: { token: string; sent: number; total: number };
@@ -73,10 +73,10 @@ export async function initQueue() {
   void pump();
 }
 
-export async function addFiles(files: File[], university: string) {
+export async function addFiles(files: File[], university: string, course = "") {
   await initQueue();
   for (const file of files) {
-    const job: Job = { id: crypto.randomUUID(), name: file.name, size: file.size, university, state: "queued", fraction: 0, stage: "Waiting", addedAt: Date.now(), blob: file };
+    const job: Job = { id: crypto.randomUUID(), name: file.name, size: file.size, university, course, state: "queued", fraction: 0, stage: "Waiting", addedAt: Date.now(), blob: file };
     jobs = [job, ...jobs]; save(job);
   }
   remember(); emit(); void pump();
@@ -154,7 +154,7 @@ async function run(job: Job) {
     const text = await extractText(file, (_s, f) => patch(job, { fraction: 0.05 + (f ?? 0) * 0.6 }));
     if (ctl.signal.aborted) return;
     patch(job, { fraction: 0.7 });
-    const res = await post({ text, fileName: job.name, university: job.university }, ctl.signal);
+    const res = await post({ text, fileName: job.name, university: job.university, course: job.course }, ctl.signal);
     const data = await res.json().catch(() => ({}));
     if (res.status === 409) {
       patch(job, { state: "duplicate", fraction: 1, stage: "Already on the site", message: data.error, slug: data.existing?.slug, title: data.existing?.title, ...(data.restoreToken ? { pages: { token: data.restoreToken, sent: 0, total: 0 } } : { blob: null }) });

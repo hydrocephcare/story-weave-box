@@ -10,6 +10,7 @@ import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarde
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
+import { writtenAlready } from "./sameTopic.js";
 import { sweepBatch, restoreStuckTopics } from "./contentSweep.js";
 import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
 import { newsTask } from "./newsDesk.js";
@@ -509,6 +510,8 @@ ${context}`;
         return res.status(200).json({ ok: true, existing: true, slug, name, page: existing.content });
       }
       if (!existing) {
+        const twin = await writtenAlready(getDb(), slug, name);
+        if (twin) return res.status(200).json({ ok: false, reason: `same_subject_as ${twin.slug}` });
         const dailyRows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE created_at > now() - interval '1 day'`;
         if (Number(dailyRows[0]?.count || 0) >= 150) {
           return res.status(429).json({ ok: false, reason: "daily_cap", error: "The Neon topic publishing limit of 150 new pages per rolling day has been reached." });

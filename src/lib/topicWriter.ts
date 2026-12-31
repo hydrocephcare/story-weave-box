@@ -14,6 +14,7 @@ export type TopicChoices = {
 export type WriteResult =
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
   | { status: "generating"; partial?: PartialPage }
+  | { status: "covered"; to: string }
   | { status: "rejected" | "failed" | "busy" | "limit" | "bot" | "paused" };
 
 /** The blocks of a page that are already written, and the headings still to come. */
@@ -66,6 +67,7 @@ async function viaServer(
   signal?: AbortSignal,
 ): Promise<
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
+  | { status: "covered"; to: string }
   | { status: "rejected" | "busy" | "generating" | "limit" | "failed" }
   | null
 > {
@@ -104,6 +106,7 @@ async function viaServer(
       status?: string;
       page?: AiPage & { subject?: string };
       saved?: boolean;
+      to?: string;
       slug?: string;
       name?: string;
     } | null;
@@ -118,6 +121,7 @@ async function viaServer(
         name: result.name,
       };
     }
+    if (result?.status === "covered" && result.to) return { status: "covered", to: result.to };
     if (result?.status === "generating") return { status: "generating" };
     if (result?.status === "rejected") return { status: "rejected" };
     if (result?.status === "limit") return { status: "limit" };

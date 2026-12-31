@@ -3,13 +3,13 @@ import { describe, expect, it } from "vitest";
 import { bmi, cycleDays, heartZones, mgToMmol, pregnancy, pressure, sugar } from "@/health/numbers.js";
 import { MEDICINES, knownDanger, mentions } from "@/health/medicines.js";
 import { FIRST_AID } from "@/health/firstAid.js";
-import { SYMPTOMS, urgency } from "@/health/triage.js";
 import { CHECKS, resultOf } from "@/health/wellbeing.js";
 import { HEALTH_PAGES } from "@/health/pages.js";
 import { HEALTH_PATHS, healthText } from "@/health/serverText.js";
 import { KNOWN, outbreaksFrom, readTitle } from "@/health/outbreaks.js";
 import { LABS, LAB_GROUPS, rangeIn, rangeText, readLab } from "@/health/labs.js";
-import { wordsToKeep } from "@/pages/Questions";
+import { matching, wordsToKeep } from "@/lib/questionWords";
+import { findPages } from "@/lib/healthFind";
 import { calendar, plan, visitDay } from "@/health/vaccines.js";
 import { WRITERS, ahead, waitTurn } from "../../scripts/workflows/wait-turn.mjs";
 import { PAGE_META, isKnownPath } from "@/lib/pageMeta";
@@ -37,12 +37,9 @@ describe("health numbers", () => {
 describe("help", () => {
   it("speaks both languages everywhere", () => {
     const pairs = (x: unknown, at = ""): void => { if (Array.isArray(x) && x.length === 2 && x.every((s) => typeof s === "string")) { expect(x[0].trim() && x[1].trim(), at).toBeTruthy(); return; } if (x && typeof x === "object") for (const [k, v] of Object.entries(x)) pairs(v, `${at}/${k}`); };
-    pairs(FIRST_AID); pairs(SYMPTOMS); pairs(CHECKS); pairs(HEALTH_PAGES);
-    for (const s of SYMPTOMS) { expect(s.now.length, s.id).toBeGreaterThan(1); expect(s.now.every((x: string[]) => x.length === 2)).toBe(true); }
+    pairs(FIRST_AID); pairs(CHECKS); pairs(HEALTH_PAGES);
   });
   it("sends danger signs to hospital first", () => {
-    const s = SYMPTOMS[0] as { id: string };
-    expect(typeof urgency).toBe("function"); expect(s.id).toBeTruthy();
     const phq = CHECKS[0] as { tool: string; ask: unknown[] }; expect(phq.ask.length).toBe(9);
     expect(JSON.stringify(resultOf(CHECKS[0], Array(9).fill(3)))).not.toBe(JSON.stringify(resultOf(CHECKS[0], Array(9).fill(0))));
   });
@@ -53,7 +50,7 @@ describe("help", () => {
   });
   it("every page has a title, text for search engines and a real address", () => {
     const app = fs.readFileSync("src/App.tsx", "utf8");
-    for (const p of HEALTH_PATHS) { const t = healthText(p)!; expect(t.html.length, p).toBeGreaterThan(300); expect(isKnownPath(p), p).toBe(true); const title = PAGE_META[p]?.title ?? t.title!; expect(title.length, p).toBeLessThan(90); if (!p.startsWith("/medicines/")) expect(app).toContain(`path="${p}"`); }
+    for (const p of HEALTH_PATHS) { const t = healthText(p)!; expect(t.html.length, p).toBeGreaterThan(300); expect(isKnownPath(p), p).toBe(true); const title = PAGE_META[p]?.title ?? t.title!; expect(title.length, p).toBeLessThan(90); if (!/^\/(medicines|symptoms|conditions)\/./.test(p)) expect(app).toContain(`path="${p}"`); }
     expect(healthText("/medicines/nothing")).toBeNull(); expect(healthText("/blog")).toBeNull();
   });
 });
@@ -184,5 +181,18 @@ describe("vaccines and turns", () => {
     expect(await waitTurn({ ...busy, most: 6, list: async () => [run(1, "topics-daily.yml")] })).toBe(6);
     expect(await waitTurn({ ...busy, most: 6, list: async () => { throw new Error("x"); } })).toBe(0);
     for (const f of WRITERS) expect(fs.readFileSync(`.github/workflows/${f}`, "utf8"), f).toContain("wait-turn.mjs");
+  });
+});
+
+describe("finding an answer to a typed question", () => {
+  const a = (title: string, meta_description = "", about = "") => ({ title, meta_description, info: { about } });
+  it("looks for the subject and not for the small words", () => {
+    const list = [a("How long does flu last?"), a("Can stress cause fever?", "It is not malaria."), a("How is malaria treated?"), a("Is football safe?")];
+    expect(matching(list, "what is malaria").map((x) => x.title)).toEqual(["How is malaria treated?", "Can stress cause fever?"]);
+    expect(matching(list, "symptoms of flu")).toHaveLength(1); expect(matching(list, "tb")).toHaveLength(0); expect(matching(list, "")).toHaveLength(4);
+  });
+  it("offers the page of the subject even when no question was answered yet", () => {
+    for (const [q, to] of [["what is malaria", "/conditions/malaria"], ["What are the symptoms of lupus?", "/conditions/lupus"], ["fever", "/symptoms/fever"], ["is ibuprofen safe", "/medicines/ibuprofen"], ["what causes a heart attack", "/conditions/heart-attack"]]) expect([q, findPages(q)[0]?.to]).toEqual([q, to]);
+    expect(findPages("football")).toHaveLength(0);
   });
 });

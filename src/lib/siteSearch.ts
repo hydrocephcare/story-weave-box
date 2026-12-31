@@ -45,7 +45,7 @@ const rank = (title: string, q: string, terms: string[]) => {
 interface PageDef { title: string; href: string; words: string }
 const PAGES: PageDef[] = [
   { title: "OmpathStudy Health", href: "/health", words: "health help symptoms sick afya msaada public patient" },
-  { title: "Symptom checker", href: "/symptom-checker", words: "symptom checker fever headache cough pain diarrhoea dalili homa hospital sick" },
+  { title: "Symptom checker", href: "/symptoms", words: "symptom checker search fever headache cough pain diarrhoea dalili homa hospital sick" },
   { title: "First aid", href: "/first-aid", words: "first aid emergency choking burn bleeding cpr snake bite poison seizure huduma ya kwanza dharura" },
   { title: "Medicines and interaction checker", href: "/medicines", words: "medicine medicines drug interaction side effects dawa tablets pharmacy together" },
   { title: "Health calculators", href: "/health-calculators", words: "calculator bmi weight blood pressure sugar glucose due date pregnancy ovulation period heart rate calories" },

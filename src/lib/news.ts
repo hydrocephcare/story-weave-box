@@ -2,10 +2,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { DESK_CATEGORIES, KISWAHILI_CATEGORY, KISWAHILI_GROUPS, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS, readNewsTags } from "../../api/_lib/newsHtml.js";
+import { PLACES, REGIONS as REGION_NAMES, placeNamed, placesIn, regionsIn } from "@/lib/world.js";
 
 export { DESK_CATEGORIES, KISWAHILI_CATEGORY, KISWAHILI_GROUPS, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS };
 /** For a list of student stories: leaves out everything the health desk writes. */
 export const NOT_STORIES = `(${DESK_CATEGORIES.map((c) => `"${c}"`).join(",")})`;
+export const REGIONS = REGION_NAMES as Record<string, string>;
 export type SectionKey = "kenya" | "africa" | "world" | "health" | "training";
 export type NewsRow = { id: string; title: string; slug: string; content?: string; category: string; created_at: string; cover_image_url: string | null; meta_title?: string | null; meta_description: string | null; reading_time_minutes: number | null; tags: string[] | null };
 export type NewsInfo = { section: SectionKey | "question"; group: string; about: string; event: string; of?: string; updated: string; key: string[]; sources: { name: string; url: string }[]; pictures: { url: string; caption: string; credit: string; page: string }[]; topics: string[]; auto: boolean };
@@ -37,45 +39,58 @@ export async function loadNews(limit = 200, category = NEWS_CATEGORY): Promise<N
   return read([...live, ...local.filter((r) => !have.has(r.slug))]).sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at)).slice(0, limit);
 }
 
-const PLACES = "Kenya|Uganda|Tanzania|Rwanda|Burundi|South Sudan|Sudan|Ethiopia|Somalia|DR Congo|Ghana|Nigeria|Malawi|Zambia|Zimbabwe|Mozambique|South Africa|Madagascar|Cameroon|Senegal|Sierra Leone|Liberia|Guinea|Mali|Chad|Egypt|Morocco|India|China|Pakistan|Bangladesh|Germany|Gaza|Yemen|Brazil|United States".split("|");
-/** The country a report is about, when its title names one. South Sudan comes before Sudan. */
-export const placeOf = (n: Pick<News, "title" | "info">) => (n.info.section === "kenya" ? "Kenya" : ["africa", "world"].includes(n.info.section) ? PLACES.find((p) => p !== "Kenya" && new RegExp(`\\b${p}\\b`).test(n.title)) ?? "" : "");
+/** The country a report is about: the first one its title names. A guide is for readers everywhere, so it has none. */
+export const placeOf = (n: Pick<News, "title" | "info">): string => (n.info.section === "kenya" ? "Kenya" : ["africa", "world"].includes(n.info.section) ? placesIn(n.title)[0]?.name ?? "" : "");
+/** Is this report about a place: a country, or one of the regions? Every country its title names counts. */
+export function isFrom(n: Pick<News, "title" | "info">, place: string) {
+  if (!["kenya", "africa", "world"].includes(n.info.section)) return false;
+  if (place in REGIONS) return regionsIn(n.title).includes(place) || (place === "africa" && n.info.section !== "world");
+  return placeOf(n) === place || placesIn(n.title).some((p) => p.name === place);
+}
 /** The word shown on a report: its country, or else its section. */
 export const labelOf = (n: Pick<News, "title" | "info"> & { category?: string }) => placeOf(n) || (n.category === KISWAHILI_CATEGORY ? (KISWAHILI_GROUPS as Record<string, string>)[n.info.group] ?? "Maswali ya afya" : n.info.section === "question" ? (QUESTION_GROUPS as Record<string, string>)[n.info.group] ?? "Health questions" : n.info.section === "training" ? "Careers" : SECTIONS[n.info.section]);
 
 const newestFirst = (rows: News[]) => [...new Map(rows.map((r) => [r.id, r])).values()].sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at));
-export const PAGE = 18;
+export const PAGE = 60;
+export type View = { section?: string; place?: string };
 
-/** One page of reports, newest first. The tag is a section or the name of a country. */
-export async function loadFeed(tag = "", before = ""): Promise<News[]> {
+/** The request that finds a place: any of its words in the title. The answer is checked again word by word, because "Oman" also stands in "woman". */
+function askFor(place: string) {
+  const words = place in REGIONS ? [REGIONS[place], ...PLACES.filter((p) => p.region === place).map((p) => p.words[0])] : placeNamed(place)?.words ?? [];
+  const tags = place === "africa" ? ["kenya", "africa"] : place === "Kenya" ? ["kenya"] : [];
+  return [...words.map((w) => `title.ilike.*${w.replace(/[^\p{L} -]/gu, "*")}*`), ...tags.map((t) => `tags.cs.{"section:${t}"}`)].join(",");
+}
+/** One page of reports, newest first, and the time from which the next page goes on (empty at the end). */
+export async function loadFeed({ section, place }: View = {}, before = ""): Promise<{ list: News[]; next: string }> {
   let q = supabase.from("stories").select(LIST).eq("category", NEWS_CATEGORY).eq("published", true).is("deleted_at", null);
-  if (tag) q = tag in SECTIONS ? q.contains("tags", [`section:${tag}`]) : q.ilike("title", `%${tag.replace(/[^A-Za-z ]/g, "")}%`);
+  if (section) q = q.contains("tags", [`section:${section}`]);
+  else if (place) q = q.or(askFor(place));
   if (before) q = q.lt("created_at", before);
   const { data, error } = await q.order("created_at", { ascending: false }).limit(PAGE);
   if (error) throw error;
-  return newestFirst(read((data ?? []) as unknown as NewsRow[]));
+  const rows = (data ?? []) as unknown as NewsRow[];
+  return { list: newestFirst(read(rows)).filter((n) => !place || isFrom(n, place)), next: rows.length < PAGE ? "" : rows[rows.length - 1].created_at };
 }
 
-/** The reports of a tag, page after page. `more` asks for the next page. */
-export function useFeed(tag: string) {
-  const [state, setState] = useState<{ tag: string; list: News[] | null; end: boolean; failed: boolean }>({ tag, list: null, end: false, failed: false });
-  const busy = useRef(false);
-  const current = useRef(tag);
-  current.current = tag;
+/** The reports of a view, page after page. `more` asks for the next page. */
+export function useFeed(section = "", place = "") {
+  const key = `${section}|${place}`;
+  const [state, setState] = useState<{ key: string; list: News[] | null; next: string; failed: boolean }>({ key, list: null, next: "", failed: false });
+  const busy = useRef(""), current = useRef(key);
+  current.current = key;
   const fetchPage = useCallback(async (before: string) => {
-    busy.current = true;
+    busy.current = key;
     try {
-      const got = await loadFeed(tag, before);
-      if (current.current === tag) setState((s) => ({ tag, list: newestFirst([...(before && s.list ? s.list : []), ...got]), end: got.length < PAGE, failed: false }));
+      const got = await loadFeed({ section, place }, before);
+      if (current.current === key) setState((s) => ({ key, list: newestFirst([...(before && s.key === key && s.list ? s.list : []), ...got.list]), next: got.next, failed: false }));
     } catch {
-      if (current.current === tag) setState((s) => ({ ...s, tag, list: s.tag === tag ? s.list ?? [] : [], failed: true }));
-    } finally { if (current.current === tag) busy.current = false; }
-  }, [tag]);
+      if (current.current === key) setState((s) => ({ key, list: s.key === key ? s.list ?? [] : [], next: before, failed: true }));
+    } finally { if (busy.current === key) busy.current = ""; }
+  }, [key, section, place]);
   useEffect(() => { void fetchPage(""); }, [fetchPage]);
-  const list = state.tag === tag ? state.list : null;
-  const last = list?.[list.length - 1]?.created_at ?? "";
-  const more = useCallback(() => { if (!busy.current) void fetchPage(last); }, [fetchPage, last]);
-  return { list, end: state.end, failed: state.failed, more };
+  const mine = state.key === key, next = mine ? state.next : "", failed = mine && state.failed;
+  const more = useCallback(() => { if (busy.current !== key) void fetchPage(next); }, [fetchPage, next, key]);
+  return { list: mine ? state.list : null, end: !next && !failed, failed, more };
 }
 
 export async function loadReport(slug: string): Promise<News | null> {

@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { ArrowRight, CloudUpload, Loader2, ShieldCheck, Plus } from "lucide-react";
 import { updateMetaTags } from "@/lib/seo";
 import { UNIVERSITIES, getUniversity } from "@/lib/university";
 import { addFiles, getJobs, initQueue, subscribe } from "@/lib/upload-queue";
 import PageBand from "@/components/PageBand";
+import { COURSES, isCourse } from "@/lib/courses.js";
 import { useAuth } from "@/hooks/useAuth";
 import UnlockPanel from "@/components/UnlockPanel";
 
@@ -14,11 +15,15 @@ export default function Contribute() {
   const navigate = useNavigate();
   const [drag, setDrag] = useState(false);
   const [university, setUniversity] = useState<string>(() => getUniversity() || UNIVERSITIES[0]);
+  const [params] = useSearchParams();
+  // the course of this link, or the one chosen last time; empty means that it is read from the paper
+  const [course, setCourse] = useState<string>(() => { const c = params.get("course") ?? (() => { try { return localStorage.getItem("ompath_course"); } catch { return null; } })() ?? ""; return isCourse(c) ? c : ""; });
+  const choose = (c: string) => { setCourse(c); try { localStorage.setItem("ompath_course", c); } catch { /* only for this visit */ } };
   const jobs = useSyncExternalStore(subscribe, getJobs);
   useEffect(() => {
     updateMetaTags({
       title: "Add a past paper: share exam papers, unlock premium free",
-      description: "Upload past papers or CATs as PDF, Word or photos. We file them for everyone, and three accepted papers unlock premium for two weeks. No payment needed.",
+      description: "Upload past papers or CATs of any course as PDF, Word or photos. Three accepted papers unlock premium for two weeks. No payment needed.",
     });
     void initQueue();
   }, []);
@@ -28,7 +33,7 @@ export default function Contribute() {
   const pick = (list: FileList | null) => {
     const files = Array.from(list || []);
     if (!files.length || !user) return;
-    void addFiles(files, university);
+    void addFiles(files, university, course);
     navigate("/my-uploads");
   };
 
@@ -63,11 +68,18 @@ export default function Contribute() {
       />
       <div className="mx-auto grid max-w-6xl gap-x-12 gap-y-10 px-5 py-6 sm:py-8 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="min-w-0">
-          <label htmlFor="uni" className="block text-sm font-semibold text-foreground">Which university set these papers?</label>
-          <select id="uni" value={university} onChange={(e) => setUniversity(e.target.value)} className="mb-5 mt-1.5 h-11 w-full max-w-md rounded-xl border border-border bg-card px-3 text-[15px]">
+          <div className="mb-5 grid gap-4 sm:grid-cols-2">
+          <div><label htmlFor="course" className="block text-sm font-semibold text-foreground">Which course are they from?</label>
+          <select id="course" value={course} onChange={(e) => choose(e.target.value)} className="mt-1.5 h-12 w-full rounded-xl border border-border bg-card px-3 text-base">
+            <option value="">Read it from the paper</option>
+            {COURSES.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
+          </select></div>
+          <div><label htmlFor="uni" className="block text-sm font-semibold text-foreground">Which university set them?</label>
+          <select id="uni" value={university} onChange={(e) => setUniversity(e.target.value)} className="mt-1.5 h-12 w-full rounded-xl border border-border bg-card px-3 text-base">
             {UNIVERSITIES.map((u) => <option key={u} value={u}>{u}</option>)}
             <option value="">Not sure / other</option>
-          </select>
+          </select></div>
+          </div>
           {drop}
           {working > 0 && <Link to="/my-uploads" aria-live="polite" className="mt-5 flex items-center gap-3 rounded-2xl border border-border bg-card p-4 font-semibold hover:border-primary">
             <Loader2 className="h-5 w-5 shrink-0 animate-spin text-primary" aria-hidden />
@@ -80,7 +92,7 @@ export default function Contribute() {
           <UnlockPanel bar />
           <h2 className="mt-8 font-serif text-2xl font-bold">What happens next</h2>
           <ol className="mt-3 border-t border-border">
-            {[["We sort it", "The unit, year and CAT are read from the paper, so you type nothing."], ["We finish it", "Every question gets an answer and an explanation. You can leave and come back."], ["Everyone practises", "It appears under its unit in past papers, ready to use."]].map(([t, d], i) => (
+            {[["We sort it", "The course, unit, year and CAT are read from the paper, so you type nothing."], ["We finish it", "Every question gets an answer and an explanation. You can leave and come back."], ["Everyone practises", "It appears with the papers of your course, ready to use."]].map(([t, d], i) => (
               <li key={t} className="flex gap-3 border-b border-border py-3.5">
                 <span className="font-serif text-xl font-bold leading-6 text-primary">{i + 1}</span>
                 <span><span className="block font-semibold text-foreground">{t}</span><span className="block text-sm text-muted-foreground">{d}</span></span>

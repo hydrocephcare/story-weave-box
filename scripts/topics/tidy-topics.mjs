@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import { isJunkTopic } from "../../src/lib/topicMeta.js";
 import path from "node:path";
+import { subjectKey } from "../../src/lib/subjects.js";
 import { pathToFileURL } from "node:url";
 
 /** The same subject under names that do not look alike. */
@@ -48,7 +49,7 @@ export function fitsShort(ac, name) {
 const initials = (n) => wordsOf(n).filter((x) => !/^(of|and|the|in|to|with|for)$/.test(x)).map((x) => x[0]).join("");
 const isShort = (k) => /^[a-z0-9]{2,6}$/.test(k);
 const JUNK = /ompath study user|itemi[sz]ed budget|budget(?:ing)? (?:for|example)|study notes with personal growth/i;
-const same = (n) => String(n).toLowerCase().replace(/&amp;|&/g, " and ").replace(/\s*\([^)]{2,14}\)\s*$/, "").replace(/[^a-z0-9]+/g, " ").trim();
+const same = subjectKey;
 const uniq = (list, by) => { const seen = new Set(); return list.filter((x) => { const k = by(x); if (!k || seen.has(k)) return false; seen.add(k); return true; }); };
 const stem = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().slice(0, 90);
 

@@ -3,6 +3,9 @@ import { PAGE_META, isKnownPath, isPrivatePath, searchTitle } from "../src/lib/p
 import { cleanNote, leadSentence } from "../src/lib/noteClean.js";
 import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
 import { healthText } from "../src/health/serverText.js";
+import { plainPage } from "../src/health/covered.js";
+import { currentFor } from "../src/lib/healthNow.js";
+import { NEWS_CATEGORY, readNewsTags } from "./_lib/newsHtml.js";
 import { readOutbreaks } from "../src/health/outbreaks.js";
 import { ANKI_FAQ } from "../src/lib/ankiFaq.js";
 import { subjectPicture } from "../src/lib/sharePictures.js";
@@ -1123,6 +1126,16 @@ async function zoneInviteHtml(path: string, who = ""): Promise<string> {
   });
 }
 
+/** What is new about a disease: our newest reports and those of WHO, as the page shows them. A slow source never holds the page back. */
+async function nowText(names: string[]): Promise<string> {
+  const read = async () => {
+    const news = await sbFetch("stories", `select=title,slug,category,created_at,tags&category=eq.${encodeURIComponent(NEWS_CATEGORY)}&published=eq.true&deleted_at=is.null&order=created_at.desc&limit=200`).catch(() => []);
+    const list = await currentFor(names, (news ?? []).map((n: any) => ({ ...n, info: readNewsTags(n.tags) })));
+    return list.length ? `<section><h2>What is new?</h2><ul>${list.map((n: { title: string; at: string; to: string; who: boolean }) => `<li><a href="${htmlEscape(n.to)}">${htmlEscape(n.title)}</a> (${n.who ? "WHO, " : ""}<time datetime="${htmlEscape(new Date(n.at).toISOString())}">${new Date(n.at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time>)</li>`).join("")}</ul></section>` : "";
+  };
+  return Promise.race([read().catch(() => ""), new Promise<string>((done) => setTimeout(() => done(""), 3500))]);
+}
+
 export default async function handler(req: Request): Promise<Response> {
   const ua = req.headers.get("user-agent");
   const url = new URL(req.url);
@@ -1131,7 +1144,7 @@ export default async function handler(req: Request): Promise<Response> {
   // Query parameters are deliberately preserved for app behaviour and excluded from canonical URLs.
   const requestedPath = originalPath.split("?")[0];
   const normalizedPath = requestedPath.length > 1 ? requestedPath.replace(/\/+$/, "") : "/";
-  if (isCrawler(ua) && (!isKnownPath(normalizedPath) || (normalizedPath.startsWith("/medicines/") && !healthText(normalizedPath)))) {
+  if (isCrawler(ua) && (!isKnownPath(normalizedPath) || (/^\/(medicines|symptoms|conditions)\/./.test(normalizedPath) && !healthText(normalizedPath)))) {
     // no page answers this address: a copy of the home page here would be indexed as a duplicate
     const missing = buildHtml({ title: "Page not found | Ompath Study", description: "There is no page at this address. Use the links below to find notes, questions and past papers.", url: `https://www.ompathstudy.com${normalizedPath}`, ogImage: OG_FALLBACK_IMAGE });
     return new Response(missing.replace("</title>", '</title><meta name="robots" content="noindex,follow" />'), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex, follow", "cache-control": "public, max-age=300" } });
@@ -1232,7 +1245,8 @@ export default async function handler(req: Request): Promise<Response> {
       description = known?.description ?? page.description ?? description;
       schemaJson = JSON.stringify([{ "@context": "https://schema.org", "@type": "MedicalWebPage", name: title, description, url: absoluteUrl, inLanguage: "en", audience: { "@type": "PeopleAudience", audienceType: "Patient" }, isPartOf: { "@type": "WebSite", name: "OmpathStudy", url: origin } }, ...(page.schema ?? [])]);
       bodyExtra = page.html;
-      ogImage = cardUrl(title.split(" | ")[0], "", "Health help");
+      ogImage = cardUrl(page.image ?? title.split(" | ")[0], "", "Health help", page.image ? description : "");
+      if (page.image) bodyExtra = `${await nowText([page.image])}${bodyExtra}`;
     } else if (PAGE_META[normalizedPath]) {
       const known = PAGE_META[normalizedPath];
       title = known.title;
@@ -1363,7 +1377,8 @@ export default async function handler(req: Request): Promise<Response> {
         const fallbackSections = !sectionHtml && Array.isArray(topicData?.snip)
           ? `<ul>${topicData.snip.slice(0, 8).map((x: { t?: string }) => `<li>${htmlEscape(x.t || "")}</li>`).join("")}</ul>`
           : "";
-        bodyExtra = `<article><h1>${htmlEscape(name)}</h1><p>${htmlEscape(summary)}</p>${sectionHtml || fallbackSections}${sourceHtml}</article>`;
+        const plain = plainPage(topicSlug, name), plainHtml = plain ? `<p>In plain words: <a href="${plain.to}">${htmlEscape(plain.name)}</a></p>` : "";
+        bodyExtra = `<article><h1>${htmlEscape(name)}</h1><p>${htmlEscape(summary)}</p>${plainHtml}${await nowText([name])}${sectionHtml || fallbackSections}${sourceHtml}</article>`;
       } else {
         // Only genuinely missing topic pages are excluded; generated public JSON
         // pages are recognised above even when they are not in topic_pages.

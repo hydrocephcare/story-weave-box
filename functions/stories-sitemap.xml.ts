@@ -1,4 +1,5 @@
 import { wrapYears } from "./_lib/wrapPage.js";
+import { newsLists } from "./_lib/newsPages.js";
 import { neon } from "@neondatabase/serverless";
 
 type Env = { DATABASE_URL?: string };
@@ -16,16 +17,15 @@ export const onRequestGet = async ({ env }: Context): Promise<Response> => {
   }
 
   try {
-    const rows = await neon(env.DATABASE_URL)`SELECT id,title,slug,category,created_at,cover_image_url
+    const rows = await neon(env.DATABASE_URL)`SELECT id,title,slug,category,created_at,cover_image_url,tags
       FROM public.stories
       WHERE category NOT IN ('Health questions', 'Maswali ya afya') AND published = true AND deleted_at IS NULL AND password_protected = false
         AND (scheduled_at IS NULL OR scheduled_at <= now())
       ORDER BY created_at DESC LIMIT 10000`;
 
     const urls = [
-      { loc: ORIGIN + "/news" },
       ...wrapYears().map((y) => ({ loc: ORIGIN + "/wrap/" + y, image: ORIGIN + "/wrap/" + y + "-wide.jpg", title: "OmpathStudy Wrap " + y })),
-      ...["kenya", "africa", "world", "health", "training"].map((s) => ({ loc: ORIGIN + "/news?section=" + s })),
+      ...newsLists(rows.filter((r) => r.category === "Health news")).map((path) => ({ loc: ORIGIN + path })),
       { loc: ORIGIN + "/stories" },
       { loc: ORIGIN + "/share-your-story" },
     ];

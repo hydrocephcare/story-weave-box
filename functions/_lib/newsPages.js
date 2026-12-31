@@ -1,6 +1,8 @@
 // The news pages as search engines and link previews receive them: the whole article as real HTML with NewsArticle data.
 import { KISWAHILI_CATEGORY, KISWAHILI_GROUPS, NEWS_CATEGORY, QUESTIONS_CATEGORY, QUESTION_GROUPS, SECTIONS, readNewsTags } from "../../api/_lib/newsHtml.js";
 import { HEALTH_PATHS } from "../../src/health/serverText.js";
+import { newsHead } from "../../src/lib/newsHead.js";
+import { REGIONS, placeNamed, placesIn, regionsIn } from "../../src/lib/world.js";
 
 export { KISWAHILI_CATEGORY, NEWS_CATEGORY, QUESTIONS_CATEGORY };
 export const ORIGIN = "https://www.ompathstudy.com";
@@ -43,14 +45,27 @@ export function faq(content) {
   return [...part.matchAll(/<p><strong>([^<]+\?)<\/strong>\s*([\s\S]*?)<\/p>/g)].map((m) => ({ q: m[1].trim(), a: m[2].replace(/<[^>]+>/g, "").trim() })).filter((x) => x.a);
 }
 
-export function newsListPage(rows, section) {
-  const named = SECTIONS[section] ? section : "";
-  const list = rows.map((r) => ({ r, info: readNewsTags(r.tags) })).filter((x) => x.info && (!named || x.info.section === named));
-  const heading = named === "training" ? "Medical training and careers" : named === "health" ? "Health guides" : named ? `Health news: ${SECTIONS[named]}` : "World health news, explained";
-  const description = named === "health" ? "Common conditions explained in plain language: causes, signs, when to seek care, treatment and prevention." : named === "training" ? "Medical schools, entry requirements, internship, licensing and careers." : "Outbreaks, health policy and medical training around the world, explained in plain language.";
-  const canonical = `${ORIGIN}/news${named ? `?section=${named}` : ""}`;
-  const body = `<main><h1>${heading}</h1><p>${description}</p><nav>${Object.entries(SECTIONS).map(([k, v]) => `<a href="/news?section=${k}">${v}</a>`).join(" ")} <a href="/stories">Student stories</a></nav>${list.slice(0, 60).map(({ r }) => `<article><h2><a href="/news/${esc(r.slug)}">${esc(r.title)}</a></h2><p>${esc(r.meta_description)}</p></article>`).join("")}`;
-  return { title: `${heading} | OmpathStudy`, description, canonical, body, schema: { "@context": "https://schema.org", "@type": "CollectionPage", name: heading, url: canonical, description, publisher } };
+const EVENTS = ["kenya", "africa", "world"];
+/** The countries and regions a report is about, by its section and the words of its title. Guides are for readers everywhere. */
+export function placesOf(row, info = readNewsTags(row.tags)) {
+  if (!info || !EVENTS.includes(info.section)) return { countries: [], regions: [] };
+  const countries = [...new Set([...(info.section === "kenya" ? ["Kenya"] : []), ...placesIn(row.title).map((p) => p.name)])];
+  return { countries, regions: [...new Set([...regionsIn(row.title), ...(info.section === "world" ? [] : ["africa"])])] };
+}
+/** The news of a section, a country or a region. A country without a story is not for search engines. */
+export function newsListPage(rows, section, where = "") {
+  const old = { kenya: "Kenya", africa: "africa" }[section], named = section === "health" || section === "training" ? section : "", region = !named && Object.hasOwn(REGIONS, where || old || "") ? where || old : "", country = !named && !region ? placeNamed(where || old || "")?.name ?? "" : "";
+  const list = rows.map((r) => ({ r, info: readNewsTags(r.tags) })).filter((x) => x.info).map((x) => ({ ...x, at: placesOf(x.r, x.info) })), mine = list.filter((x) => (named ? x.info.section === named : region ? x.at.regions.includes(region) : country ? x.at.countries.includes(country) : true));
+  const head = newsHead(named, region || country), canonical = `${ORIGIN}${head.path}`;
+  const known = [...new Set(list.flatMap((x) => x.at.countries))].sort();
+  const nav = `<nav><a href="/news">Top stories</a> ${Object.entries(REGIONS).map(([k, v]) => `<a href="/news?region=${k}">${v}</a>`).join(" ")} <a href="/news?section=health">Health guides</a> <a href="/news?section=training">Medical schools and careers</a> <a href="/outbreaks">Outbreaks now</a></nav>`;
+  const body = `<main><h1>${esc(head.heading)}</h1><p>${esc(head.lead)}</p>${nav}${mine.slice(0, 60).map(({ r }) => `<article><h2><a href="/news/${esc(r.slug)}">${esc(r.title)}</a></h2><p>${esc(r.meta_description)}</p></article>`).join("")}<h2>Health news by country</h2><ul>${known.map((c) => `<li><a href="/news?place=${encodeURIComponent(c)}">${esc(c)}</a></li>`).join("")}</ul>`;
+  return { title: head.title, description: head.description, canonical, body, empty: !mine.length, schema: [{ "@context": "https://schema.org", "@type": "CollectionPage", name: head.heading, url: canonical, description: head.description, publisher, mainEntity: { "@type": "ItemList", itemListElement: mine.slice(0, 60).map(({ r }, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/news/${r.slug}`, name: r.title })) } }] };
+}
+/** The addresses of the news lists that have a story: the sections, the regions and the countries. */
+export function newsLists(rows) {
+  const all = rows.map((r) => placesOf(r)), countries = [...new Set(all.flatMap((x) => x.countries))].sort(), regions = [...new Set(all.flatMap((x) => x.regions))];
+  return ["/news", "/news?section=health", "/news?section=training", ...regions.map((r) => `/news?region=${r}`), ...countries.map((c) => `/news?place=${encodeURIComponent(c)}`)];
 }
 
 const QUESTIONS_ABOUT = "Clear answers to the health questions people ask most: symptoms, causes, treatment, normal values and when to see a doctor, with the sources of each answer.";
