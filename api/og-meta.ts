@@ -628,11 +628,9 @@ async function fetchMcqSetBySlugOrId(param: string) {
   );
   const wanted = decoded.toLowerCase();
   const wantedCanonical = cleanPublicSlug(decoded, "", "quiz");
-  const match = (candidates || []).find((row: Record<string, string>) =>
-    cleanPublicSlug(row.slug, row.title, "quiz") === wantedCanonical ||
-    slugify(row.title || "") === wanted ||
-    String(row.slug || "").toLowerCase() === wanted
-  );
+  const rows = (candidates || []) as Record<string, string>[];
+  // the address itself comes first: two sets may share a title, and a title must not lead to the other one
+  const match = rows.find((row) => String(row.slug || "").toLowerCase() === wanted) ?? rows.find((row) => cleanPublicSlug(row.slug, row.title, "quiz") === wantedCanonical) ?? rows.find((row) => slugify(row.title || "") === wanted);
   if (!match?.id) return null;
   const byClean = await sbFetch(
     "mcq_sets",

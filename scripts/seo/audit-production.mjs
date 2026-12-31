@@ -29,6 +29,7 @@ async function getSitemap(url, seen = new Set()) {
   const res = await fetchText(url, { headers: { "user-agent": UA, accept: "application/xml,text/xml,*/*" } });
   if (!res.ok) throw new Error(`Sitemap ${url} returned HTTP ${res.status}`);
   const xml = await res.text();
+  if (/<(?:feed|rss)\b/i.test(xml)) return []; // the news feed is listed for search engines too; its pages are in the sitemaps
   if (!/<(?:urlset|sitemapindex)\b/i.test(xml) || /<error>/i.test(xml)) throw new Error(`Invalid sitemap XML at ${url}`);
   const entries = locs(xml);
   if (/<sitemapindex\b/i.test(xml)) {
