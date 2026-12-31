@@ -16,7 +16,7 @@ import aiHandler from "../api/ai.js";
 import { backToApp } from "./_lib/appReturn.ts";
 import mergedContent from "./_lib/mergedContent.json";
 import mergedTopics from "./_lib/mergedTopics.json";
-import { handleDataApiCache } from "./_lib/dataApiCache.ts";
+import { handleDataApiCache, handleGuestData } from "./_lib/dataApiCache.ts";
 import { MAIN, SITES, addressOf, elsewhere, onlyHere, rehome, siteOfHost } from "../src/lib/hosts.js";
 import { onRequestGet as storiesMap } from "./stories-sitemap.xml.ts";
 
@@ -116,6 +116,7 @@ const answer = async (context:PagesContext, here: ReturnType<typeof siteAsked> =
   // Explicitly dispatch critical application APIs from the root Pages middleware.
   // This keeps POST endpoints reachable even if a Pages route manifest or nested
   // function matcher accidentally omits /api/* routes.
+  if (path.startsWith("/api/guest-data/")) return handleGuestData(request);
   if (path.startsWith("/api/data-cache/")) return handleDataApiCache(request, (work) => context.waitUntil(work));
   if (path === "/api/ensure-user") return runCloudflarePagesHandler(ensureUser, request);
   if (path === "/api/neon-functions") return runCloudflarePagesHandler(neonFunctions, request);

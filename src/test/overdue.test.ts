@@ -1,6 +1,5 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-// @ts-expect-error plain script without types
 import { DAILY, missed } from "../../scripts/workflows/overdue.mjs";
 
 const at = ["05:00", "08:40", "12:50", "17:50"], t = (s: string) => Date.parse(`2026-12-31T${s}:00Z`);

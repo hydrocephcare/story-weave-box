@@ -7,6 +7,7 @@
 import { createClient, SupabaseAuthAdapter } from "@neondatabase/neon-js";
 import type { Database } from "./types";
 import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";
+import { openSite } from "@/lib/here";
 import { readPlan } from "@/lib/edge-cache-rules";
 import { isGuest } from "@/lib/signedInFlag";
 import { fallbackKey, freshRead, recallRead, rememberRead } from "@/lib/read-fallback";
@@ -133,12 +134,19 @@ const retryTransientRead: typeof fetch = async (input, init) => {
 const guestFirst = (withToken: typeof fetch): typeof fetch => async (input, init) => {
   const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
   const method = String(init?.method || (typeof Request !== "undefined" && input instanceof Request ? input.method : "GET")).toUpperCase();
-  if (method === "GET" && typeof location !== "undefined" && /^https?:/.test(location.origin) && url.startsWith(NEON_DATA_API_URL + "/") && (isGuest() || navigator.onLine === false)) {
+  if (method === "GET" && typeof location !== "undefined" && /^https?:/.test(location.origin) && url.startsWith(NEON_DATA_API_URL + "/") && (openSite || isGuest() || navigator.onLine === false)) {
     const parsed = new URL(url);
     if (readPlan(parsed.pathname.split("/rest/v1/")[1] || "", parsed.searchParams, "")?.scope === "shared") {
       const response = await retryTransientRead(input, init);
       if (response.status !== 401 && response.status !== 403) return response;
     }
+  }
+  // the health and courses sites have no sign-in; their own server asks for them, as a guest
+  if (openSite && url.startsWith(NEON_DATA_API_URL + "/")) {
+    const headers = new Headers(init?.headers ?? (input instanceof Request ? input.headers : undefined));
+    headers.delete("authorization");
+    const body = method === "GET" || method === "HEAD" ? undefined : init?.body ?? (input instanceof Request ? await input.text() : undefined);
+    return fetch(url.replace(NEON_DATA_API_URL + "/", `${location.origin}/api/guest-data/`), { method, headers, body, signal: init?.signal });
   }
   return withToken(input, init);
 };
