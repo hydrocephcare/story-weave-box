@@ -61,6 +61,9 @@ function boundedTitle(value, brand) {
   return base.slice(0, boundary > 24 ? boundary : maxBase).trimEnd() + "…" + suffix;
 }
 
+const FOLDER_WORD = { "Lecture Slides": "slides", "Notes & Handouts": "notes", "Past Papers": "papers", "Questions & Past Papers": "papers", "Questions, CATs & OSCEs": "questions", "Textbooks & Reference": "books", "Practicals & Lab Manuals": "practicals", "Images & Slide Atlas": "images" };
+/** "Paediatrics & Child Health" -> "Paediatrics" */
+const shortSubject = (name) => name.split(/ & |:| \(/)[0].trim();
 function boundedDescription(value) {
   const text = String(value || "").replace(/\s+/g, " ").trim();
   if (text.length <= 160) return text;
@@ -78,7 +81,9 @@ function boundedDescription(value) {
 export function folderMeta(registry, def, chain, totalFiles = 0) {
   const names = chain.map((n) => n.n);
   const subject = names[0];
-  const last = names[names.length - 1];
+  // two folders of the same name side by side: the second address ends in -2, and so does its name
+  const again = /-([2-9])$/.exec(chain.at(-1)?.s ?? "")?.[1], leafName = names[names.length - 1];
+  const last = again && !leafName.trimEnd().endsWith(again) ? `${leafName} ${again}` : leafName;
   const files = chain.length ? countFiles(chain[chain.length - 1]) : totalFiles;
   const fileText = files ? files.toLocaleString("en") + " files" : "files";
   const slugs = chain.map((n) => n.s);
@@ -102,13 +107,16 @@ export function folderMeta(registry, def, chain, totalFiles = 0) {
     // distinguishes identical file/folder names stored under different
     // categories (for example, Lecture Slides vs Notes & Handouts) while
     // preserving the 60-character search-title limit.
-    const context = names.length > 2 ? names.slice(-2) : names.slice(1);
+    const context = names.length > 2 ? [names[names.length - 2], last] : [last];
     const shortLabel = def.label.replace(/^Year\\s+(\\d+)/i, "Y$1");
     const withYear = `${shortLabel} ${subject}: ${context.join(" – ")} | ${registry.brand}`;
     const withoutYear = `${subject}: ${context.join(" – ")} | ${registry.brand}`;
-    const leaf = `${subject}: ${last} | ${registry.brand}`;
-    title = [withYear, withoutYear, leaf].find((candidate) => candidate.length <= 60)
-      ?? boundedTitle(withoutYear, registry.brand);
+    // Names too long for that: the folder's own name comes first, because it is what tells two pages apart.
+    const kind = names.slice(1, -1).map((n) => FOLDER_WORD[n]).find(Boolean) ?? "", tail = `(${[kind, def.label].filter(Boolean).join(", ")})`;
+    const area = names.length > 3 && !FOLDER_WORD[names[1]] ? names[1] : subject;
+    const leafFirst = (/** @type {string} */ s) => `${last} \u2013 ${s} ${tail}`;
+    title = [...(names.length > 3 ? [] : [withYear, withoutYear]), `${area}: ${last} ${tail} | ${registry.brand}`, `${shortSubject(area)}: ${last} ${tail} | ${registry.brand}`, leafFirst(area), leafFirst(shortSubject(area))].find((c) => c.length <= 60)
+      ?? `${last} ${tail}`;
     description = def.label + " " + subject + ": " + last + ". " + fileText + " of " + (phrase ?? last) + " for MBChB study and revision. " + (registry.seoCredit ?? registry.credit) + ".";
     keywords = [def.label + " " + subject + " " + last, subject + " " + last, last + " notes", last + " MBChB"];
   }

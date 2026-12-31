@@ -1,7 +1,7 @@
 import { openReadingTools } from "@/components/AccessibilityTools";
 import { useTrack, type Track } from "@/lib/courseTrack";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Accessibility, Calculator, ClipboardList, Globe2, Syringe, HeartPulse, Phone, Siren, Smile, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, Newspaper, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload, CircleHelp } from "lucide-react";
+import { Accessibility, Globe2, HeartPulse, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import ThemeToggle from "./ThemeToggle";
@@ -69,32 +69,21 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
       { to: "/flashcards", label: "Flashcards", icon: GraduationCap, children: [{ to: "/flashcards", label: "All flashcards" }, { to: "/flashcards/today", label: "Daily review" }] },
       { to: "/friend-zone", label: "Friend Zone", icon: Gamepad2, children: [{ to: "/friend-zone", label: "Play with friends" }, { to: "/friend-zone#zone-join", label: "Join with a code" }] },
       { to: "/exams", label: "Exams", icon: Trophy },
+      { to: "/essays", label: "Essays and SAQs", icon: PenLine },
+      { to: "/games", label: "Study games", icon: Swords },
       { to: "/daily", label: "Daily", icon: Flame, children: [{ to: "/daily", label: "Daily dose" }, { to: "/daily/week", label: "This week" }] },
-      { to: "/clinical", label: "Clinical", icon: Stethoscope, children: [{ to: "/clinical", label: "Cases" }, { to: "/clinical?tab=round", label: "Ward round" }, { to: "/clinical/osce", label: "OSCE circuit" }] },
+      { to: "/clinical", label: "Clinical", icon: Stethoscope, children: [{ to: "/clinical", label: "Cases" }, { to: "/clinical?tab=round", label: "Ward round" }, { to: "/clinical/osce", label: "OSCE circuit" }, { to: "/clinical/osce-2019", label: "OSCE bank" }, { to: "/clinical/osce-stations", label: "Image stations" }] },
     ] },
     { label: "My study", items: [
       { to: "/dashboard", label: "My study", icon: LayoutDashboard, children: [{ to: "/dashboard", label: "Overview" }, { to: "/revise", label: "Due today" }, { to: "/revision-planner", label: "Exam plan" }] },
       { to: "/performance", label: "My progress", icon: TrendingUp, children: [{ to: "/performance", label: "Scores" }, { to: "/mistakes", label: "Mistakes" }, { to: "/smart-practice", label: "Practice" }] },
       { to: "/study-map", label: "Body systems", icon: Target, children: [{ to: "/study-map", label: "Study by system" }, { to: "/must-knows", label: "Must-knows" }] },
       { to: "/revision-pack", label: "Revision pack", icon: BookMarked },
+      { to: "/new-notes", label: "New notes", icon: BookOpen },
     ] },
   ];
-  groups.push({ label: "Health", items: [
-    { to: "/health", label: "Health for everyone", icon: HeartPulse },
-    { to: "/symptom-checker", label: "Symptom checker", icon: Stethoscope },
-    { to: "/first-aid", label: "First aid", icon: Siren },
-    { to: "/medicines", label: "Medicines", icon: Pill },
-    { to: "/health-calculators", label: "Health calculators", icon: Calculator },
-    { to: "/vaccines", label: "Child vaccines", icon: Syringe },
-    { to: "/wellbeing", label: "Mind and mood", icon: Smile },
-    { to: "/lab-results", label: "Understand test results", icon: FlaskConical },
-    { to: "/outbreaks", label: "Outbreaks now", icon: Globe2 },
-    { to: "/visit-plan", label: "Get ready for a visit", icon: ClipboardList },
-    { to: "/get-help", label: "Get help", icon: Phone },
-  ] });
   const more: Leaf[] = [
-    { to: "/news", label: "Health news", icon: Newspaper, children: [{ to: "/news", label: "Latest" }, { to: "/news?section=kenya", label: "Kenya" }, { to: "/news?section=training", label: "Medical training" }] },
-    { to: "/questions", label: "Health questions", icon: CircleHelp, children: [{ to: "/questions", label: "All questions" }, { to: "/questions?about=signs", label: "Symptoms" }, { to: "/questions?about=medics", label: "For medics" }, { to: "/maswali", label: "Kiswahili" }] },
+    { to: "/health", label: "Health", icon: HeartPulse },
     { to: "/stories", label: "Student stories", icon: PenLine },
     { to: "/research", label: "Research Hub", icon: FlaskConical },
     { to: "/contests", label: "Mega Contest", icon: Trophy },
@@ -102,6 +91,8 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
     { to: "/account", label: "Account", icon: UserRound },
     { to: "/anki-card-maker", label: "Anki card maker", icon: GraduationCap },
     { to: "/download-app", label: "Download APK", icon: Smartphone },
+    { to: "/wrap", label: "The year in numbers", icon: Sparkles },
+    { to: "/courses", label: "Other courses", icon: Globe2 },
   ];
   if (isAdmin) more.push({ to: "/admin", label: "Admin", icon: Database, children: [{ to: "/admin", label: "Dashboard" }, { to: "/admin/study-system", label: "Study System" }, { to: "/admin/contests", label: "Contest Admin" }] });
   groups.push({ label: "More", items: more });
@@ -109,7 +100,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
 }
 
 const PRIMARY = [
-  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" }, { to: "/news", label: "News" }, { to: "/questions", label: "Questions" },
+  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" }, { to: "/topics", label: "Topics" }, { to: "/health", label: "Health" },
 ];
 
 /** One flat panel instead of four dropdowns with fly-out submenus: every destination is visible at once. */
@@ -130,7 +121,7 @@ function MegaMenu({ groups, isActive }: { groups: Group[]; isActive: (to: string
       </button>
       {open && (
         <div className="absolute right-0 top-full z-50 pt-2">
-          <div role="menu" className="grid w-[min(1020px,92vw)] grid-cols-5 gap-x-6 gap-y-5 rounded-2xl border border-white/10 bg-[hsl(174,62%,16%)] p-6 shadow-2xl">
+          <div role="menu" className="grid w-[min(860px,92vw)] grid-cols-4 gap-x-6 gap-y-5 rounded-2xl border border-white/10 bg-[hsl(174,62%,16%)] p-6 shadow-2xl">
             {groups.map((g) => (
               <div key={g.label}>
                 <p className="mb-2 text-[11px] font-bold text-[#5eead4]">{g.label}</p>

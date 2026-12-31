@@ -1,53 +1,42 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { ChevronRight, ExternalLink } from "lucide-react";
-import HealthShell, { H2 } from "@/components/health/HealthShell";
+import { ArrowRight, ChevronDown, ExternalLink } from "lucide-react";
+import HealthShell, { CountryPick, More, Part } from "@/components/health/HealthShell";
 import { NewsTile } from "@/components/news/NewsCard";
+import { useCountry } from "@/health/country";
 import { KNOWN, isAbout, readOutbreaks } from "@/health/outbreaks.js";
-import { useSay } from "@/health/lang";
 import { QUESTIONS_CATEGORY, newsDate, newsPath, useNews } from "@/lib/news";
-import { cn } from "@/lib/utils";
 
 type Pair = [string, string];
 type Known = { id: string; name: Pair; topic: string; spread: Pair; signs: Pair; safe: Pair };
 type Report = { place: string; title: string; at: string; url: string };
-type Outbreak = { id: string; name: Pair; known: Known | null; reports: Report[]; places: string[]; kenya: boolean; at: string };
+export type Outbreak = { id: string; name: Pair; known: Known | null; reports: Report[]; places: string[]; at: string };
+const DISEASES = KNOWN as unknown as Known[];
 
-function Facts({ of: k }: { of: Known }) {
-  const say = useSay();
-  return <dl className="mt-4 grid gap-x-8 gap-y-4 sm:grid-cols-3">{([[["How it spreads", "Jinsi unavyoenea"], k.spread], [["Signs", "Dalili"], k.signs], [["Stay safe", "Jikinge"], k.safe]] as [Pair, Pair][]).map(([h, t]) => <div key={h[0]}><dt className="text-base font-bold">{say(h)}</dt><dd className="mt-1 text-[1.0625rem] leading-relaxed">{say(t)}</dd></div>)}</dl>;
-}
+const Facts = ({ of: k }: { of: Known }) => <dl className="grid gap-10 md:grid-cols-3 md:gap-14">{[["How it spreads", k.spread], ["Signs", k.signs], ["Stay safe", k.safe]].map(([h, t]) => <div key={h as string}><dt className="text-lg font-bold text-primary">{h}</dt><dd className="mt-2 text-lg leading-relaxed">{t[0]}</dd></div>)}</dl>;
 
-/** The outbreaks WHO reports now, read from WHO when the page opens, with what each one is and our own pages about it. */
+/** The outbreaks WHO reports now, read from WHO when the page opens. The reader's own country is answered first. */
 export default function Outbreaks() {
-  const say = useSay();
-  const [list, setList] = useState<Outbreak[] | null>(null), [failed, setFailed] = useState(false);
+  const [list, setList] = useState<Outbreak[] | null>(null), [failed, setFailed] = useState(false), country = useCountry();
   const news = useNews(200), answers = useNews(1000, QUESTIONS_CATEGORY);
   useEffect(() => { let on = true; readOutbreaks().then((l) => { if (on) setList(l as Outbreak[]); }, () => { if (on) { setList([]); setFailed(true); } }); return () => { on = false; }; }, []);
-  const latest = (news ?? []).filter((n) => (list?.length ? list : (KNOWN as unknown as Known[]).map((k) => ({ known: k, name: k.name }))).some((o) => isAbout(o, n.title))).slice(0, 6);
-  const now = new Set((list ?? []).map((o) => o.id)), others = (KNOWN as unknown as Known[]).filter((k) => !now.has(k.id));
+  const latest = (news ?? []).filter((n) => (list?.length ? list : DISEASES.map((k) => ({ known: k, name: k.name }))).some((o) => isAbout(o, n.title))).slice(0, 3);
+  const now = new Set((list ?? []).map((o) => o.id)), others = DISEASES.filter((k) => !now.has(k.id)), here = country.id ? (list ?? []).filter((o) => o.reports.some((r) => r.place.toLowerCase().includes(country.name.toLowerCase()))) : [];
   return (
-    <HealthShell path="/outbreaks" about="an outbreak" title={["Outbreaks now", "Milipuko ya magonjwa sasa"]} lead={["The outbreaks the World Health Organization has reported in the last 90 days, where they are, and how to stay safe.", "Milipuko iliyoripotiwa na Shirika la Afya Duniani katika siku 90 zilizopita, mahali ilipo, na jinsi ya kujikinga."]}>
-      {!list && <div aria-hidden className="space-y-4">{[0, 1, 2].map((i) => <div key={i} className="h-40 animate-pulse rounded-2xl bg-muted" />)}</div>}
-      {failed && <p role="status" className="text-lg">{say(["The list of the World Health Organization cannot be reached right now.", "Orodha ya Shirika la Afya Duniani haipatikani kwa sasa."])} <a href="https://www.who.int/emergencies/disease-outbreak-news" target="_blank" rel="noopener noreferrer" className="font-bold text-primary hover:underline">{say(["See it at WHO", "Itazame WHO"])}</a></p>}
-      <ol className="space-y-5">{(list ?? []).map((o) => {
-        const inKenya = o.reports.find((r) => /\bKenya\b/.test(r.place)), ours = (answers ?? []).filter((n) => isAbout(o, n.title)).slice(0, 4);
-        return (
-          <li key={o.id} id={o.id} className={cn("scroll-mt-24 rounded-2xl border px-5 py-6 sm:px-8 sm:py-7", o.kenya ? "border-2 border-[#8f1d1d]" : "border-border")}>
-            <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1"><h2 className="font-serif text-[1.75rem] font-bold leading-tight sm:text-[2.1rem]">{say(o.name)}</h2><time dateTime={o.at} className="text-base text-muted-foreground">{newsDate(o.at)}</time></div>
-            {o.places.length > 0 && <p className="mt-1.5 text-lg font-semibold text-foreground/80">{o.places.join(", ")}</p>}
-            {inKenya && <p className="mt-3 inline-block rounded-lg bg-[#8f1d1d] px-4 py-2 text-base font-bold text-white">{say(["Kenya was named in the WHO report of", "Kenya ilitajwa katika ripoti ya WHO ya"])} {newsDate(inKenya.at)}</p>}
-            {o.known && <Facts of={o.known} />}
-            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-base font-bold text-primary">
-              <a href={o.reports[0].url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:underline">{say(["Latest WHO report", "Ripoti mpya ya WHO"])}<ExternalLink className="h-4 w-4" aria-hidden /></a>
-              {o.known && <Link to={`/topic/${o.known.topic}`} className="hover:underline">{say(["Read the full topic", "Soma mada kamili"])}</Link>}
-            </div>
-            {ours.length > 0 && <ul className="mt-4 divide-y divide-border border-t border-border">{ours.map((n) => <li key={n.id}><Link to={newsPath(n)} className="flex items-center justify-between gap-3 py-3 text-[1.0625rem] font-semibold hover:text-primary">{n.title}<ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden /></Link></li>)}</ul>}
-          </li>
-        );
-      })}</ol>
-      {latest.length >= 3 && <><H2>{say(["In the news", "Kwenye habari"])}</H2><div className="mt-5 grid gap-x-7 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">{latest.slice(0, latest.length >= 6 ? 6 : 3).map((n) => <NewsTile key={n.id} item={n} />)}</div></>}
-      {others.length > 0 && <><H2>{say(["Other outbreak diseases", "Magonjwa mengine ya mlipuko"])}</H2><div className="mt-3 divide-y divide-border border-y border-border">{others.map((k) => <details key={k.id} id={k.id} className="group py-4"><summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-xl font-bold hover:text-primary">{say(k.name)}<ChevronRight className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-90" aria-hidden /></summary><Facts of={k} /><Link to={`/topic/${k.topic}`} className="mt-3 inline-block text-base font-bold text-primary hover:underline">{say(["Read the full topic", "Soma mada kamili"])}</Link></details>)}</div></>}
+    <HealthShell path="/outbreaks" about="an outbreak" title="Outbreaks right now" lead="What the World Health Organization has reported in the last 90 days, and how to stay safe." tone="ink" hero={<div className="flex flex-wrap items-center gap-x-7 gap-y-4"><CountryPick light label="Your country" />{list && !failed && country.id && <p className="text-xl font-semibold">{here.length ? <>WHO has named {country.name} for {here.map((o, i) => <span key={o.id}>{i > 0 && ", "}<a href={`#${o.id}`} className="underline underline-offset-4">{o.name[0]}</a></span>)}</> : `No WHO report names ${country.name}.`}</p>}</div>}>
+      <Part>
+        {!list && <div aria-hidden className="space-y-8">{[0, 1, 2].map((i) => <div key={i} className="h-28 animate-pulse rounded-3xl bg-foreground/[0.05]" />)}</div>}
+        {failed && <p role="status" className="text-xl">The WHO list cannot be reached right now. <a href="https://www.who.int/emergencies/disease-outbreak-news" target="_blank" rel="noopener noreferrer" className="font-bold text-primary underline underline-offset-4">See it at WHO</a></p>}
+        <ol>{(list ?? []).map((o, i) => { const ours = (answers ?? []).filter((n) => isAbout(o, n.title)).slice(0, 3); return (
+          <li key={o.id} id={o.id} className="scroll-mt-24 border-b hx-line"><details open={i === 0} className="group">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-8 py-9 [&::-webkit-details-marker]:hidden"><span><span className="hx block text-[2rem] leading-[1.1] group-hover:text-primary sm:text-[3rem]">{o.name[0]}</span><span className="mt-3 block text-lg text-foreground/65">{o.places.length ? `${o.places.join(", ")}. ` : ""}<time dateTime={o.at}>{newsDate(o.at)}</time></span></span><ChevronDown className="h-8 w-8 shrink-0 text-primary transition-transform group-open:rotate-180" aria-hidden /></summary>
+            <div className="pb-14 pt-3">{o.known && <Facts of={o.known} />}
+              {ours.length > 0 && <ul className="mt-10 space-y-4">{ours.map((n) => <li key={n.id}><Link to={newsPath(n)} className="inline-flex items-start gap-3 text-xl font-semibold leading-snug hover:text-primary"><ArrowRight className="mt-1 h-5 w-5 shrink-0 text-primary" aria-hidden />{n.title}</Link></li>)}</ul>}
+              <div className="mt-10 flex flex-wrap gap-x-10 gap-y-4"><a href={o.reports[0].url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-lg font-bold text-primary">Latest WHO report<ExternalLink className="h-5 w-5" aria-hidden /></a>{o.known && <More to={`/topic/${o.known.topic}`}>Read the full topic</More>}</div></div>
+          </details></li>); })}</ol>
+      </Part>
+      {latest.length === 3 && <Part soft title="In the news" side={<More to="/news">All news</More>}><div className="grid gap-10 md:grid-cols-3">{latest.map((n) => <NewsTile key={n.id} item={n} />)}</div></Part>}
+      {others.length > 0 && <Part title="Other diseases that cause outbreaks"><div className="grid gap-x-16 md:grid-cols-2">{others.map((k) => <details key={k.id} id={k.id} className="group border-b hx-line py-6"><summary className="hx flex cursor-pointer list-none items-center justify-between gap-4 text-[1.5rem] hover:text-primary [&::-webkit-details-marker]:hidden">{k.name[0]}<ChevronDown className="h-6 w-6 shrink-0 text-primary transition-transform group-open:rotate-180" aria-hidden /></summary><div className="space-y-4 pt-5 text-lg leading-relaxed"><p><b>How it spreads.</b> {k.spread[0]}</p><p><b>Signs.</b> {k.signs[0]}</p><p><b>Stay safe.</b> {k.safe[0]}</p><More to={`/topic/${k.topic}`}>Read the full topic</More></div></details>)}</div></Part>}
     </HealthShell>
   );
 }

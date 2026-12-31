@@ -7,6 +7,7 @@ import type { User, Session } from "@supabase/supabase-js";
 import { syncLocalProgress } from "@/lib/study";
 import { syncTrailToAccount } from "@/lib/readingTrail";
 import { wipePersonalData } from "@/lib/signOutCleanup";
+import { openSite } from "@/lib/here";
 
 interface AuthContextType {
   user: User | null;
@@ -45,6 +46,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   useEffect(() => {
+    // the health and courses sites are open to everyone: nobody signs in there, so there is no session to ask for
+    if (openSite) { setAdminLoading(false); setLoading(false); return; }
     let active = true;
     let hadUser = false;
     const ensurePromises = new Map<string, Promise<boolean>>();

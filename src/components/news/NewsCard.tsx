@@ -15,17 +15,17 @@ export function NewsPicture({ item, className = "", eager = false, width = 500 }
 }
 
 export function NewsMeta({ item, className = "" }: { item: News; className?: string }) {
-  return <p className={`text-sm text-muted-foreground ${className}`}><span className="font-bold text-primary">{labelOf(item)}</span><span aria-hidden> · </span>{newsAge(item.created_at)}<span aria-hidden> · </span>{item.reading_time_minutes ?? 5} min read</p>;
+  return <p className={`text-base text-muted-foreground ${className}`}><span className="font-bold text-primary">{labelOf(item)}</span><span aria-hidden> · </span>{newsAge(item.created_at)}<span aria-hidden> · </span>{item.reading_time_minutes ?? 5} min read</p>;
 }
 
 /** The main story of the front page. */
 export function LeadStory({ item }: { item: News }) {
   return (
     <Link to={newsPath(item)} className="group block">
-      <div className="overflow-hidden rounded-xl"><NewsPicture item={item} eager width={960} className="aspect-[16/9] w-full transition-transform duration-700 group-hover:scale-[1.02]" /></div>
-      <NewsMeta item={item} className="mt-4" />
-      <h2 className="mt-1.5 text-balance font-serif text-[1.75rem] font-bold leading-[1.18] group-hover:text-primary sm:text-[2.25rem]">{item.title}</h2>
-      <p className="mt-2.5 text-[1.0625rem] leading-relaxed text-foreground/80">{item.meta_description}</p>
+      <div className="overflow-hidden rounded-[2rem]"><NewsPicture item={item} eager width={960} className="aspect-[16/9] w-full transition-transform duration-700 group-hover:scale-[1.02]" /></div>
+      <NewsMeta item={item} className="mt-7" />
+      <h2 className="hx mt-2.5 text-balance text-[2rem] leading-[1.1] group-hover:text-primary sm:text-[3rem]">{item.title}</h2>
+      <p className="mt-4 text-xl leading-relaxed text-foreground/70">{item.meta_description}</p>
     </Link>
   );
 }
@@ -35,11 +35,11 @@ export function NewsRow({ item, summary = false }: { item: News; summary?: boole
   return (
     <Link to={newsPath(item)} className="group flex gap-4 py-4 sm:gap-5">
       <div className="min-w-0 flex-1">
-        <h3 className="font-serif text-lg font-bold leading-snug group-hover:text-primary sm:text-xl">{item.title}</h3>
+        <h3 className="hx text-lg leading-snug group-hover:text-primary sm:text-[1.35rem]">{item.title}</h3>
         {summary && <p className="mt-1.5 line-clamp-2 hidden text-base leading-relaxed text-foreground/75 sm:block">{item.meta_description}</p>}
         <NewsMeta item={item} className="mt-1.5" />
       </div>
-      <NewsPicture item={item} width={330} className={`shrink-0 rounded-lg ${summary ? "h-24 w-28 sm:h-32 sm:w-52" : "h-20 w-24 sm:h-[5.5rem] sm:w-32"}`} />
+      <NewsPicture item={item} width={330} className={`shrink-0 rounded-2xl ${summary ? "h-24 w-28 sm:h-32 sm:w-52" : "h-20 w-24 sm:h-[5.5rem] sm:w-32"}`} />
     </Link>
   );
 }
@@ -48,8 +48,8 @@ export function NewsRow({ item, summary = false }: { item: News; summary?: boole
 export function NewsTile({ item }: { item: News }) {
   return (
     <Link to={newsPath(item)} className="group block">
-      <div className="overflow-hidden rounded-xl"><NewsPicture item={item} className="aspect-[3/2] w-full transition-transform duration-500 group-hover:scale-[1.03]" /></div>
-      <h3 className="mt-3 text-balance font-serif text-xl font-bold leading-snug group-hover:text-primary">{item.title}</h3>
+      <div className="overflow-hidden rounded-3xl"><NewsPicture item={item} className="aspect-[3/2] w-full transition-transform duration-500 group-hover:scale-[1.03]" /></div>
+      <h3 className="hx mt-5 text-balance text-[1.5rem] leading-[1.2] group-hover:text-primary">{item.title}</h3>
       <NewsMeta item={item} className="mt-1.5" />
     </Link>
   );

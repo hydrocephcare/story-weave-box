@@ -7,6 +7,8 @@ import DentalHomeExtras from "@/components/dental/DentalHomeExtras";
 import { CATEGORY_LIST as ALL_CATS, PAPER_INDEX as ALL_INDEX, paperPath } from "@/lib/dentalPapers";
 import PageBand from "@/components/PageBand";
 import { useSection } from "@/lib/sections";
+import { MAIN, addressOf } from "@/lib/hosts.js";
+import { openSite } from "@/lib/here";
 
 /** /dental: the home of the dental section. It is its own part of the site, with its own menu, pages and sitemap. */
 export default function DentalHome() {
@@ -21,8 +23,8 @@ export default function DentalHome() {
       <Helmet>
         <title>{`${sec.title}: past papers with answers | Ompath Study`}</title>
         <meta name="description" content={sec.blurb} />
-        <link rel="canonical" href={`https://www.ompathstudy.com/${sec.slug}`} />
-        <meta property="og:title" content={sec.title} /><meta property="og:description" content={sec.blurb} /><meta property="og:url" content={`https://www.ompathstudy.com/${sec.slug}`} /><meta property="og:image" content={`https://www.ompathstudy.com/api/note-card?title=${encodeURIComponent(sec.title)}&unit=${encodeURIComponent(PAPER_INDEX.length + " past papers with answers")}&kind=Past%20papers`} />
+        <link rel="canonical" href={addressOf(`/${sec.slug}`)} />
+        <meta property="og:title" content={sec.title} /><meta property="og:description" content={sec.blurb} /><meta property="og:url" content={addressOf(`/${sec.slug}`)} /><meta property="og:image" content={`https://www.ompathstudy.com/api/note-card?title=${encodeURIComponent(sec.title)}&unit=${encodeURIComponent(PAPER_INDEX.length + " past papers with answers")}&kind=Past%20papers`} />
       </Helmet>
       <PageBand title={sec.title} lead={sec.blurb} aside={<Link to={`/${sec.slug}/papers`} className="rounded-full bg-[hsl(var(--highlight))] px-5 py-2.5 font-bold text-[hsl(var(--ink))] hover:opacity-90">Open past papers</Link>} />
       <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
@@ -57,7 +59,7 @@ export default function DentalHome() {
         </section>
       )}
       <p className="mt-14 text-sm text-muted-foreground">
-        {user ? <>Studying something else? <Link to="/account" className="font-bold text-primary hover:underline">Change your course</Link>.</> : <>Studying medicine? <button type="button" onClick={() => { setTrack("medicine"); navigate("/"); }} className="font-bold text-primary hover:underline">Go to the MBChB site</button>.</>}
+        {user ? <>Studying something else? <Link to="/account" className="font-bold text-primary hover:underline">Change your course</Link>.</> : <>Studying medicine? <button type="button" onClick={() => { setTrack("medicine"); if (openSite) window.location.assign(`${MAIN}/`); else navigate("/"); }} className="font-bold text-primary hover:underline">Go to the MBChB site</button>.</>}
       </p>
       </div>
     </div>

@@ -44,17 +44,18 @@ const rank = (title: string, q: string, terms: string[]) => {
 // ---------- site pages ----------
 interface PageDef { title: string; href: string; words: string }
 const PAGES: PageDef[] = [
-  { title: "Health for everyone", href: "/health", words: "health help symptoms sick afya msaada public patient" },
+  { title: "OmpathStudy Health", href: "/health", words: "health help symptoms sick afya msaada public patient" },
   { title: "Symptom checker", href: "/symptom-checker", words: "symptom checker fever headache cough pain diarrhoea dalili homa hospital sick" },
   { title: "First aid", href: "/first-aid", words: "first aid emergency choking burn bleeding cpr snake bite poison seizure huduma ya kwanza dharura" },
   { title: "Medicines and interaction checker", href: "/medicines", words: "medicine medicines drug interaction side effects dawa tablets pharmacy together" },
   { title: "Health calculators", href: "/health-calculators", words: "calculator bmi weight blood pressure sugar glucose due date pregnancy ovulation period heart rate calories" },
-  { title: "Child vaccines in Kenya", href: "/vaccines", words: "vaccine vaccines vaccination immunization immunisation schedule kepi baby child chanjo mtoto bcg polio hpv" },
+  { title: "Child vaccines", href: "/vaccines", words: "vaccine vaccines vaccination immunization immunisation schedule kepi baby child chanjo mtoto bcg polio hpv" },
   { title: "Understand your test results", href: "/lab-results", words: "lab laboratory blood test results full blood count hb haemoglobin wbc platelets creatinine cholesterol tsh alt normal range meaning vipimo" },
   { title: "Outbreaks now", href: "/outbreaks", words: "outbreak outbreaks epidemic who ebola mpox cholera measles polio nipah mers yellow fever virus alert mlipuko" },
   { title: "Get ready for a clinic visit", href: "/visit-plan", words: "visit doctor questions to ask appointment checklist clinic prepare" },
   { title: "Mind and mood check", href: "/wellbeing", words: "depression anxiety stress mental health phq gad mood counselling therapy afya ya akili" },
   { title: "Get help and emergency numbers", href: "/get-help", words: "help emergency numbers ambulance consultant consultation contact talk hospital near me whatsapp" },
+  { title: "Past papers for other courses", href: "/courses", words: "courses it computing business commerce hospitality tourism law social science engineering papers" },
   { title: "Common health questions", href: "/questions", words: "health questions answers maswali" },
   { title: "How we write and check", href: "/how-we-write", words: "editorial policy review sources accuracy" },
   { title: "My dashboard", href: "/dashboard", words: "dashboard progress goal streak overview home my revision saved notes" },

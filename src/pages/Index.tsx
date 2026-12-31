@@ -1,10 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import {
-  ArrowRight, BarChart3, BookMarked, BookOpen, CalendarCheck, CalendarDays, ClipboardList, CloudUpload, Download, FileText,
-  FlaskConical, Gamepad2, GraduationCap, Images, Layers, ListChecks, NotebookPen, PenLine, Pill, RotateCcw, Search, Sparkles,
-  Stethoscope, Swords, Target, Timer, Trophy, Users, type LucideIcon,
-} from "lucide-react";
+import { ArrowRight, CloudUpload, Search } from "lucide-react";
 import { useScopedYear } from "@/hooks/useMyYear";
 import { useAuth } from "@/hooks/useAuth";
 import { getAllCategories } from "@/lib/store";
@@ -13,22 +9,13 @@ import { unitsOfYear, type CategoryCount } from "@/lib/unitGroups";
 import UnitPhotoTile from "@/components/UnitPhotoTile";
 import { photosOnce } from "@/components/UnitTile";
 import { cn } from "@/lib/utils";
-import { openAI } from "@/lib/aiEvents";
 
 const ContinueReading = lazy(() => import("@/components/ContinueReading"));
 const MyDecksCard = lazy(() => import("@/components/MyDecksCard"));
 const QuestionOfTheDay = lazy(() => import("@/components/QuestionOfTheDay"));
-const DrugOfTheDay = lazy(() => import("@/components/DrugOfTheDay"));
 const HomeLatest = lazy(() => import("@/components/HomeLatest"));
 const HomeExams = lazy(() => import("@/components/HomeExams"));
-const HomeWrap = lazy(() => import("@/components/HomeWrap"));
 const HomeNews = lazy(() => import("@/components/HomeNews"));
-const HomeQuestions = lazy(() => import("@/components/HomeQuestions"));
-const HomeHealth = lazy(() => import("@/components/HomeHealth"));
-const HomeStories = lazy(() => import("@/components/HomeStories"));
-const ContestPromo = lazy(() => import("@/components/ContestPromo"));
-const FriendZoneTeaser = lazy(() => import("@/components/FriendZoneTeaser"));
-const CoursePicker = lazy(() => import("@/components/CoursePicker"));
 
 /** Defer lower-page modules so they do not compete with the homepage's first render. */
 function DeferredHomeSection({ children, minHeight = 80 }: { children: ReactNode; minHeight?: number }) {
@@ -51,48 +38,15 @@ function DeferredHomeSection({ children, minHeight = 80 }: { children: ReactNode
   );
 }
 
-type Tool = { to: string; label: string; detail: string; icon: LucideIcon };
-
-/** Everything the site can do, by what a student is trying to get done. */
-const FEATURES: { title: string; tools: Tool[] }[] = [
-  { title: "Learn", tools: [
-    { to: "/blog", label: "Study notes", detail: "Every unit, year by year", icon: BookOpen },
-    { to: "/topics", label: "Topics A–Z", detail: "One page per condition or drug", icon: Layers },
-    { to: "/pharmacology", label: "Pharmacology", detail: "Drug cards and a drug quiz", icon: Pill },
-    { to: "/books", label: "Books", detail: "Textbooks by year and subject", icon: BookMarked },
-    { to: "/course-outlines", label: "Course outlines", detail: "What each unit expects of you", icon: ClipboardList },
-    { to: "/new-notes", label: "New notes", detail: "The latest notes published", icon: NotebookPen },
-  ] },
-  { title: "Practise", tools: [
-    { to: "/mcqs", label: "MCQ banks", detail: "An explanation on every answer", icon: ListChecks },
-    { to: "/papers", label: "Past papers", detail: "CATs and end-of-semester exams", icon: FileText },
-    { to: "/exams", label: "Timed exams", detail: "Sit a full paper against the clock", icon: Timer },
-    { to: "/essays", label: "Essays and SAQs", detail: "Written questions, model answers", icon: PenLine },
-    { to: "/flashcards", label: "Flashcards", detail: "Cards that come back when due", icon: GraduationCap },
-    { to: "/clinical", label: "Clinical cases", detail: "Patients to work through", icon: Stethoscope },
-    { to: "/clinical/osce-2019", label: "OSCE bank", detail: "Stations with mark schemes", icon: FlaskConical },
-    { to: "/clinical/osce-stations", label: "Image stations", detail: "X-rays, ECGs and spot tests", icon: Images },
-  ] },
-  { title: "Plan and track", tools: [
-    { to: "/exam-revision", label: "Revise by CAT", detail: "CAT 1, 2, 3 and the end exam", icon: Target },
-    { to: "/revision-planner", label: "Revision planner", detail: "A day-by-day plan to your exam", icon: CalendarCheck },
-    { to: "/timetable", label: "Timetable", detail: "Classes for your year and group", icon: CalendarDays },
-    { to: "/performance", label: "My performance", detail: "Your strong and weak units", icon: BarChart3 },
-    { to: "/mistakes", label: "My mistakes", detail: "Every question you got wrong", icon: RotateCcw },
-    { to: "/recent", label: "Recently added", detail: "What is new on the site", icon: Sparkles },
-  ] },
-  { title: "Together", tools: [
-    { to: "/friend-zone", label: "Friend Zone", detail: "Race friends on real questions", icon: Swords },
-    { to: "/contests", label: "Contests", detail: "Compete for your university", icon: Trophy },
-    { to: "/games", label: "Study games", detail: "Short games on your units", icon: Gamepad2 },
-    { to: "/stories", label: "Student stories", detail: "Life in medical school", icon: Users },
-    { to: "/contribute", label: "Upload a paper", detail: "Share yours, unlock answers", icon: CloudUpload },
-    { to: "/research", label: "Research hub", detail: "Help with your proposal", icon: FlaskConical },
-  ] },
-];
+/** What students come for, in the order they need it. Everything else is in the menu. */
+const TOOLS = [
+  ["/blog", "Study notes", "Every unit, year by year"], ["/mcqs", "MCQ banks", "An explanation on every answer"], ["/papers", "Past papers", "CATs and end-of-semester exams"],
+  ["/exams", "Timed exams", "Sit a full paper against the clock"], ["/topics", "Topics A to Z", "One page for each condition or drug"], ["/clinical", "Clinical cases", "Patients, OSCE stations and images"],
+  ["/pharmacology", "Pharmacology", "Drug cards and a drug quiz"], ["/revision-planner", "Revision planner", "A day-by-day plan to your exam"], ["/performance", "My progress", "Your strong and weak units"],
+] as const;
 
 const YEARS = [1, 2, 3, 4, 5, 6];
-const H2 = "font-serif text-2xl font-bold tracking-tight sm:text-3xl";
+const H2 = "hx text-[1.9rem] leading-tight sm:text-[2.75rem]", WRAP = "mx-auto w-full max-w-[1280px] px-5";
 
 export default function Index() {
   const { year: homeYear } = useScopedYear();
@@ -131,140 +85,102 @@ export default function Index() {
   return (
     <div className="min-h-dvh bg-background">
       <section className="bg-[hsl(var(--ink))] text-white">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 pb-12 pt-10 sm:pb-16 sm:pt-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:items-center lg:gap-14">
+        <div className="mx-auto grid max-w-[1280px] gap-12 px-5 pb-14 pt-12 sm:pb-24 sm:pt-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-center lg:gap-20">
           <div>
-            <h1 className="font-serif text-[2.6rem] font-bold leading-[1.05] tracking-tight sm:text-6xl">
+            <h1 className="hx text-[3rem] leading-[1.02] sm:text-[5rem] sm:leading-[0.98]">
               Learn it.<br />Practise it.<br /><span className="text-[hsl(var(--highlight))]">Remember it.</span>
             </h1>
-            <p className="mt-5 max-w-lg text-[17px] leading-relaxed text-white/80">Notes, question banks, past papers and flashcards for medical students, sorted by your year and unit.</p>
+            <p className="mt-6 max-w-lg text-xl leading-relaxed text-white/75">Notes, question banks, past papers and flashcards for medical students, sorted by your year and unit.</p>
             <form
               onSubmit={(event) => {
                 event.preventDefault();
                 navigate(user ? (query.trim() ? "/search?q=" + encodeURIComponent(query.trim()) : "/search") : (query.trim() ? "/blog?q=" + encodeURIComponent(query.trim()) : "/blog"));
               }}
               role="search"
-              className="mt-7 flex h-14 max-w-xl items-center rounded-xl bg-white focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
+              className="mt-9 flex h-[4.5rem] max-w-xl items-center rounded-full bg-white focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
             >
-              <Search className="ml-4 h-5 w-5 shrink-0 text-slate-500" aria-hidden />
-              <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a topic, drug or question" aria-label="Search learning resources" className="h-full min-w-0 flex-1 bg-transparent px-3 text-[15px] text-slate-900 placeholder:text-slate-500 focus:outline-none" />
-              <button type="submit" className="mr-1.5 h-11 rounded-lg bg-[hsl(var(--highlight))] px-5 text-sm font-bold text-slate-900 hover:brightness-105">Search</button>
+              <Search className="ml-7 h-6 w-6 shrink-0 text-slate-500" aria-hidden />
+              <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a topic, drug or question" aria-label="Search learning resources" className="h-full min-w-0 flex-1 bg-transparent px-4 text-lg text-slate-900 placeholder:text-slate-500 focus:outline-none" />
+              <button type="submit" className="mr-2 h-14 rounded-full bg-[hsl(var(--highlight))] px-7 text-base font-bold text-slate-900 hover:brightness-105">Search</button>
             </form>
             {haveCounts && (
               <dl className="mt-8 flex flex-wrap gap-x-9 gap-y-3">
                 {([["notes", allCounts.notes, "/blog"], ["MCQ sets", allCounts.mcqs, "/mcqs"], ["flashcard sets", allCounts.flashcards, "/flashcards"]] as const).map(([label, n, to]) => (
-                  <Link key={label} to={to} className="group flex flex-col-reverse"><dt className="text-sm text-white/70 group-hover:text-white group-hover:underline">{label}</dt><dd className="font-serif text-2xl font-bold tabular-nums">{n.toLocaleString()}</dd></Link>
+                  <Link key={label} to={to} className="group flex flex-col-reverse"><dt className="text-base text-white/70 group-hover:text-white group-hover:underline">{label}</dt><dd className="hx text-[2rem] tabular-nums">{n.toLocaleString()}</dd></Link>
                 ))}
               </dl>
             )}
           </div>
           <div className="relative flex flex-col justify-center">
-            <div className="rounded-xl bg-background p-5 text-foreground shadow-xl empty:hidden">
+            <div className="rounded-[2rem] bg-background p-6 text-foreground shadow-2xl empty:hidden sm:p-9">
             <Suspense fallback={<div aria-hidden className="h-72 animate-pulse rounded-xl bg-muted" />}><QuestionOfTheDay /></Suspense>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 pt-10 sm:pt-14" aria-labelledby="home-units">
+      <section className={cn(WRAP, "pt-14 sm:pt-24")} aria-labelledby="home-units">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
           <h2 id="home-units" className={H2}>Pick up your unit</h2>
-          <div className="flex w-full rounded-lg bg-muted p-1 sm:w-auto" role="group" aria-label="Choose your year">
+          <div className="flex w-full rounded-full bg-muted p-1.5 sm:w-auto" role="group" aria-label="Choose your year">
             {YEARS.map((y) => (
-              <button key={y} type="button" aria-pressed={year === y} onClick={() => setPickedYear(y)} className={cn("h-9 flex-1 rounded-md text-sm font-semibold transition-colors sm:flex-none sm:px-4", year === y ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground")}><span className="hidden sm:inline">Year </span>{y}</button>
+              <button key={y} type="button" aria-pressed={year === y} onClick={() => setPickedYear(y)} className={cn("h-11 flex-1 rounded-full text-base font-semibold transition-colors sm:flex-none sm:px-5", year === y ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground")}><span className="hidden sm:inline">Year </span>{y}</button>
             ))}
           </div>
         </div>
         {loadingCategories ? (
-          <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">{Array.from({ length: 8 }, (_, i) => <div key={i} className="aspect-[4/3] animate-pulse rounded-xl bg-muted" />)}</div>
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">{Array.from({ length: 8 }, (_, i) => <div key={i} className="aspect-[4/3] animate-pulse rounded-xl bg-muted" />)}</div>
         ) : units.length > 0 ? (
           <>
-            <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+            <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
               {units.slice(0, 8).map((u) => (
                 <UnitPhotoTile key={u.key} name={u.name} photo={photos.get(u.name)} to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} detail={[u.articles && `${u.articles} notes`, u.mcqs && `${u.mcqs} MCQ sets`].filter(Boolean).join(", ") || `${u.flashcards} flashcard sets`} />
               ))}
             </div>
-            {units.length > 8 && <p className="mt-4 text-sm leading-7 text-muted-foreground">Also in Year {year}: {units.slice(8, 20).map((u, i) => <span key={u.key}>{i > 0 && ", "}<Link to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} className="font-semibold text-foreground underline-offset-4 hover:text-primary hover:underline">{u.name}</Link></span>)}</p>}
+            {units.length > 8 && <p className="mt-7 text-base leading-8 text-muted-foreground">Also in Year {year}: {units.slice(8, 20).map((u, i) => <span key={u.key}>{i > 0 && ", "}<Link to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} className="font-semibold text-foreground underline-offset-4 hover:text-primary hover:underline">{u.name}</Link></span>)}</p>}
           </>
         ) : (
           <p className="mt-5 text-sm text-muted-foreground">{categoryLoadError ? "The unit list could not be loaded just now. " : `Units for Year ${year} are on the way. `}<Link to={"/year/" + year} className="font-semibold text-primary hover:underline">Open the Year {year} page</Link></p>
         )}
-        <nav aria-label={`Year ${year} shortcuts`} className="mt-5 flex flex-wrap gap-x-6 gap-y-2 border-t border-border pt-4 text-sm font-semibold">
-          {[["Year page", "/year/" + year], ["All notes", "/blog?year=" + yearParam], ["MCQs", "/mcqs?year=" + yearParam], ["Past papers", "/papers?year=" + year], ["Flashcards", "/flashcards?year=" + yearParam], ["Timetable", "/timetable/year-" + year], ["Books", "/books/year-" + year]].map(([label, to]) => <Link key={label} to={to} className="text-primary hover:underline">{label}</Link>)}
-        </nav>
+        <Link to={"/year/" + year} className="mt-7 inline-flex items-center gap-2 text-lg font-bold text-primary">Everything for Year {year}<ArrowRight className="h-5 w-5" aria-hidden /></Link>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5" aria-label="Recent study activity">
+      <section className={WRAP} aria-label="Recent study activity">
         <div className="grid gap-8 empty:hidden lg:grid-cols-2 lg:gap-12 [&:has(section)]:pt-12">
           <DeferredHomeSection minHeight={0}><ContinueReading year={homeYear ?? undefined} /></DeferredHomeSection>
           {user && <DeferredHomeSection minHeight={0}><MyDecksCard /></DeferredHomeSection>}
         </div>
       </section>
 
-      <DeferredHomeSection minHeight={0}><HomeWrap /></DeferredHomeSection>
-      <DeferredHomeSection minHeight={420}><HomeLatest year={year} /></DeferredHomeSection>
-      <DeferredHomeSection minHeight={0}><HomeNews /></DeferredHomeSection>
-      <DeferredHomeSection minHeight={420}><HomeHealth /></DeferredHomeSection>
-      <DeferredHomeSection minHeight={0}><HomeQuestions /></DeferredHomeSection>
+      <DeferredHomeSection minHeight={420}><HomeNews /></DeferredHomeSection>
 
-      <section className="mx-auto mt-14 max-w-6xl px-5 sm:mt-20" aria-labelledby="exam-season">
-        <div className="overflow-hidden rounded-2xl bg-[hsl(var(--ink))] text-white lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
-          <div className="p-6 sm:p-9">
+      <section className={cn(WRAP, "pt-16 sm:pt-28")} aria-labelledby="exam-season">
+        <div className="overflow-hidden rounded-[2rem] bg-[hsl(var(--ink))] text-white lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
+          <div className="p-7 sm:p-14">
             <h2 id="exam-season" className={H2}>Revise for the exam you are about to sit</h2>
-            <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">Units whose exams come round soonest are first. Each opens with its CATs and main exams, semester by semester.</p>
+            <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/75">Units whose exams come round soonest are first. Each opens with its CATs and main exams, semester by semester.</p>
             <DeferredHomeSection minHeight={220}><HomeExams year={year} /></DeferredHomeSection>
-            <Link to={"/exam-revision?year=" + year} className="mt-6 inline-flex h-11 items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-sm font-bold text-slate-900 hover:brightness-105">See all Year {year} exams</Link>
+            <Link to={"/exam-revision?year=" + year} className="mt-8 inline-flex h-14 items-center gap-2 rounded-full bg-[hsl(var(--highlight))] px-8 text-lg font-bold text-slate-900 hover:brightness-105">See all Year {year} exams</Link>
           </div>
-          <div className="border-t border-white/10 bg-white/[0.06] p-6 sm:p-9 lg:border-l lg:border-t-0">
+          <div className="border-t border-white/10 bg-white/[0.06] p-7 sm:p-14 lg:border-l lg:border-t-0">
             <CloudUpload className="h-8 w-8 text-[hsl(var(--highlight))]" aria-hidden />
-            <h3 className="mt-3 font-serif text-xl font-bold">Have a paper we don't?</h3>
-            <p className="mt-2 text-[15px] leading-relaxed text-white/75">Upload a CAT or past paper as a PDF or photos. It becomes questions with answers, and it unlocks more answers for you.</p>
-            <Link to="/contribute" className="mt-5 inline-flex h-11 items-center rounded-lg border border-white/30 px-5 text-sm font-bold hover:bg-white/10">Upload a paper</Link>
+            <h3 className="hx mt-5 text-[1.75rem] leading-tight">Have a paper we don't?</h3>
+            <p className="mt-3 text-lg leading-relaxed text-white/75">Upload a CAT or past paper as a PDF or photos. It becomes questions with answers, and it unlocks more answers for you.</p>
+            <Link to="/contribute" className="mt-7 inline-flex h-14 items-center rounded-full border border-white/30 px-8 text-lg font-bold hover:bg-white/10">Upload a paper</Link>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 pt-14 sm:pt-20" aria-labelledby="home-features">
-        <h2 id="home-features" className={H2}>Everything you can do here</h2>
-        <div className="mt-6 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-4">
-          {FEATURES.map((group) => (
-            <div key={group.title}>
-              <h3 className="border-b-2 border-foreground pb-2 text-[15px] font-bold">{group.title}</h3>
-              <ul className="mt-1.5">
-                {group.tools.map((t) => (
-                  <li key={t.to}><Link to={t.to} className="group -mx-2 flex items-start gap-3 rounded-lg px-2 py-2.5 hover:bg-muted">
-                    <t.icon className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden />
-                    <span className="min-w-0"><span className="block text-[15px] font-semibold leading-tight">{t.label}</span><span className="mt-0.5 block text-[13px] leading-snug text-muted-foreground">{t.detail}</span></span>
-                  </Link></li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
+      <section className={cn(WRAP, "pt-16 sm:pt-28")} aria-labelledby="home-tools">
+        <h2 id="home-tools" className={H2}>Your study tools</h2>
+        <ul className="mt-8 grid gap-x-14 sm:mt-12 sm:grid-cols-2 lg:grid-cols-3">{TOOLS.map(([to, name, what]) => <li key={to} className="border-b hx-line"><Link to={to} className="group flex items-center justify-between gap-4 py-6"><span><span className="hx block text-[1.5rem] leading-tight group-hover:text-primary">{name}</span><span className="mt-1.5 block text-base text-muted-foreground">{what}</span></span><ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1.5" aria-hidden /></Link></li>)}</ul>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-4 px-5 pt-14 sm:pt-20 lg:grid-cols-3" aria-label="Study tools">
-        <div className="rounded-2xl border border-border bg-card p-6"><DeferredHomeSection minHeight={200}><DrugOfTheDay /></DeferredHomeSection></div>
-        <div className="flex flex-col rounded-2xl bg-primary/10 p-6">
-          <Download className="h-7 w-7 text-primary" aria-hidden />
-          <h2 className="mt-3 font-serif text-2xl font-bold">Anki Card Maker</h2>
-          <p className="mt-2 flex-1 text-[15px] leading-relaxed text-foreground/80">A free Windows app that turns your lecture slides and notes into Anki cards.</p>
-          <Link to="/anki-card-maker" className="mt-5 inline-flex h-11 items-center self-start rounded-lg bg-primary px-5 text-sm font-bold text-primary-foreground hover:opacity-90">Get the app</Link>
-        </div>
-        <div className="flex flex-col rounded-2xl bg-[hsl(var(--highlight)/0.14)] p-6">
-          <Sparkles className="h-7 w-7 text-[hsl(var(--highlight))]" aria-hidden />
-          <h2 className="mt-3 font-serif text-2xl font-bold">Ask Ompath AI</h2>
-          <p className="mt-2 flex-1 text-[15px] leading-relaxed text-foreground/80">Stuck on something? Ask it to explain a topic, a drug or a question the way an examiner wants it.</p>
-          <button type="button" onClick={() => openAI("")} className="mt-5 inline-flex h-11 items-center self-start rounded-lg bg-foreground px-5 text-sm font-bold text-background hover:opacity-90">Ask a question</button>
-        </div>
-      </section>
+      <DeferredHomeSection minHeight={420}><HomeLatest year={year} /></DeferredHomeSection>
 
-      <div className="mx-auto max-w-6xl px-5 pt-10">
-        <DeferredHomeSection minHeight={0}><ContestPromo /></DeferredHomeSection>
-        <DeferredHomeSection minHeight={120}><FriendZoneTeaser title="Study with others" blurb="Challenge a friend, join a game or revise together using questions from the learning library." /></DeferredHomeSection>
-      </div>
-
-      {!user && <DeferredHomeSection minHeight={150}><CoursePicker /></DeferredHomeSection>}
-      <DeferredHomeSection minHeight={160}><HomeStories /></DeferredHomeSection>
+      <section className="mt-20 hx-soft sm:mt-32" aria-label="Our other sites"><div className={cn(WRAP, "grid gap-12 py-16 sm:py-24 md:grid-cols-2 md:gap-20")}>
+        {([["/health", "Not a medical student?", "Check a symptom, a medicine or a test result, and read health news in plain words.", "OmpathStudy Health"], ["/courses", "Studying something else?", "Past papers with answers for IT, business, hospitality, social sciences, science and engineering.", "Other courses"]] as const).map(([to, h, text, go]) => <div key={to}><h2 className={H2}>{h}</h2><p className="mt-4 max-w-md text-lg leading-relaxed text-foreground/70">{text}</p><Link to={to} className="mt-7 inline-flex h-14 items-center gap-2.5 rounded-full bg-primary px-8 text-lg font-bold text-primary-foreground hover:bg-primary/90">{go}<ArrowRight className="h-5 w-5" aria-hidden /></Link></div>)}
+      </div></section>
     </div>
   );
 }

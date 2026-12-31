@@ -15,7 +15,6 @@ import { authorFromTags, photoFromTags, uniFromTags } from "@/lib/storyAuthor";
 import { readSaved } from "@/lib/storyExtras";
 import { Bookmark } from "lucide-react";
 import { NOT_STORIES } from "@/lib/news";
-import SectionTabs from "@/components/news/SectionTabs";
 
 interface Story {
   id: string;
@@ -192,7 +191,7 @@ export default function Stories() {
 
   return (
     <div className="mx-auto max-w-6xl px-5 pb-16 pt-7 sm:pt-9">
-      <SectionTabs here="stories" />
+      <h1 className="hx mb-4 text-[2.4rem] leading-tight sm:text-[3.5rem]">Student stories</h1>
       <section className="flex flex-wrap items-end justify-between gap-3">
         <p className="max-w-2xl text-lg text-foreground/75">Real experiences from medical school and beyond. Read, then share yours. Your name can stay private.</p>
         <button type="button" onClick={openWriter} className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-bold text-primary-foreground shadow-sm transition-transform active:scale-95"><PenLine className="h-4 w-4" /> Share your story</button>

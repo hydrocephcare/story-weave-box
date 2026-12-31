@@ -1,4 +1,4 @@
-// The health news desk. Every few hours it reads about thirty trusted sites, finds the events that matter most to readers in Kenya and beyond,
+// The health news desk. Every few hours it reads about thirty trusted sites, finds the events that matter most to readers all over the world,
 // and publishes our own full explainer on each. "--look" only lists what it would write.
 import fs from "node:fs";
 import { SOURCES } from "./sources.mjs";

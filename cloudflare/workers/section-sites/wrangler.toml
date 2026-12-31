@@ -1,0 +1,8 @@
+name = "section-sites"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+routes = [
+  { pattern = "health.ompathstudy.com", custom_domain = true },
+  { pattern = "courses.ompathstudy.com", custom_domain = true },
+]

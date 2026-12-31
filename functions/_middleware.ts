@@ -17,11 +17,13 @@ import { backToApp } from "./_lib/appReturn.ts";
 import mergedContent from "./_lib/mergedContent.json";
 import mergedTopics from "./_lib/mergedTopics.json";
 import { handleDataApiCache } from "./_lib/dataApiCache.ts";
+import { MAIN, SITES, addressOf, elsewhere, onlyHere, rehome, siteOfHost } from "../src/lib/hosts.js";
+import { onRequestGet as storiesMap } from "./stories-sitemap.xml.ts";
 
 type StoriesEnv = { DATABASE_URL?: string };
 type PagesContext = { request: Request; env: StoriesEnv; next: (input?: Request) => Promise<Response> };
 type StoryRow = { id:string; title:string; slug:string|null; content:string; category:string; created_at:string; cover_image_url?:string|null; meta_title?:string|null; meta_description?:string|null; tags?:string[]|null; reading_time_minutes?:number|null };
-const ORIGIN = "https://www.ompathstudy.com";
+const ORIGIN = MAIN;
 const OLD_STORIES_HOST = "stories.ompathstudy.com";
 const escapeHtml = (value:unknown) => String(value ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
 const plainText = (value:string) => String(value || "").replace(/<script[\s\S]*?<\/script>/gi," ").replace(/<style[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/\s+/g," ").trim();
@@ -51,17 +53,59 @@ export function keptAddress(path: string): string | null {
   return Object.hasOwn(MERGED_PAGES, plain) ? MERGED_PAGES[plain] : Object.hasOwn(merged, plain) ? merged[plain].split("/").map(encodeURIComponent).join("/") : null;
 }
 
-export const onRequest = async (context:PagesContext):Promise<Response> => {
+/** Health and the other courses have addresses of their own (src/lib/hosts.js). A Worker passes them on with the name of the site in a header. */
+function siteAsked(request: Request) {
+  const named = request.headers.get("x-ompath-site") || "";
+  return Object.hasOwn(SITES, named) ? named as keyof typeof SITES : siteOfHost(new URL(request.url).hostname);
+}
+const xmlAnswer = (body: string, from: Response) => new Response(body, { status: from.status, headers: { "content-type": "application/xml; charset=utf-8", "cache-control": from.headers.get("cache-control") || "public, max-age=300" } });
+const moved = (location: string) => new Response(null, { status: 301, headers: { location, "cache-control": "public, max-age=3600" } });
+
+export const onRequest = async (context: PagesContext): Promise<Response> => {
+  const request = context.request, url = new URL(request.url), here = siteAsked(request);
+  const reads = request.method === "GET" || request.method === "HEAD";
+  if (!here || !reads || url.pathname.startsWith("/api/")) return answer(context);
+  // the Android app shows every page inside the main address
+  if (!(request.headers.get("user-agent") || "").includes("OmpathApp/")) {
+    const to = elsewhere(here, url.pathname, url.search);
+    if (to) return moved(to);
+  }
+  if (url.pathname === "/stories-sitemap.xml") { const made = await storiesMap(context as never); return made.ok ? xmlAnswer(onlyHere(await made.text(), here), made) : made; }
+  if (here === "study") {
+    if (/^\/(it|business|hospitality|social|science)-sitemap/.test(url.pathname)) return moved(addressOf(url.pathname));
+    if (url.pathname === "/questions-sitemap.xml") return moved(`https://${SITES.health.host}/questions-sitemap.xml`);
+    if (url.pathname === "/news-sitemap.xml") return moved(`https://${SITES.health.host}/news-sitemap.xml`);
+  } else {
+    if (url.pathname === "/robots.txt") {
+      const rules = await (await context.next()).text(), site = `https://${SITES[here].host}`;
+      return new Response(`${rules.replace(/^Sitemap:.*\n?/gm, "").trimEnd()}\n\nSitemap: ${site}/sitemap.xml\n`, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });
+    }
+    if (url.pathname === "/sitemap.xml") {
+      const files = here === "health" ? ["questions-sitemap.xml", "stories-sitemap.xml", "news-sitemap.xml"] : ["it", "business", "hospitality", "social", "science"].map((s) => `${s}-sitemap.xml`);
+      return xmlAnswer(`<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${files.map((f) => `<sitemap><loc>https://${SITES[here].host}/${f}</loc></sitemap>`).join("")}</sitemapindex>`, new Response(null));
+    }
+  }
+  const made = await answer(context, here), kind = made.headers.get("content-type") || "";
+  const read = /xml/i.test(kind) || (/text\/html/i.test(kind) && BOT.test(request.headers.get("user-agent") || ""));
+  if (!read || !made.body) return made;
+  const headers = new Headers(made.headers);
+  for (const h of ["content-length", "content-encoding", "etag"]) headers.delete(h);
+  return new Response(rehome(await made.text(), here), { status: made.status, statusText: made.statusText, headers });
+};
+const BOT = /(bot|crawl|spider|google|bing|yandex|baidu|facebookexternalhit|whatsapp|telegram|discord|slack|linkedin|twitter|openseo-audit|ompathstudymonitor|inspectiontool)/i;
+
+const answer = async (context:PagesContext, here: ReturnType<typeof siteAsked> = null):Promise<Response> => {
   const request = context.request;
   const url = new URL(request.url);
-  const path = url.pathname.replace(/\/+$/,"") || "/";
+  // the front page of a section site is that section's own first page
+  const asked = url.pathname.replace(/\/+$/,"") || "/", path = asked === "/" && here && here !== "study" ? SITES[here].home : asked;
   const ua = request.headers.get("user-agent") || "";
-  const bot = /(bot|crawl|spider|google|bing|yandex|baidu|facebookexternalhit|whatsapp|telegram|discord|slack|linkedin|twitter|openseo-audit|ompathstudymonitor|inspectiontool)/i.test(ua);
+  const bot = BOT.test(ua);
   const host = url.hostname.toLowerCase();
 
   // News and stories live on the main site since 27 Dec 2026. Every page of the old subdomain moved for good to the same address here.
   if (host === OLD_STORIES_HOST && (request.method === "GET" || request.method === "HEAD") && !path.startsWith("/api/")) {
-    return new Response(null, { status: 301, headers: { location: ORIGIN + (path === "/" ? "/stories" : path) + url.search, "cache-control": "public, max-age=86400" } });
+    return new Response(null, { status: 301, headers: { location: addressOf((path === "/" ? "/stories" : path) + url.search), "cache-control": "public, max-age=86400" } });
   }
   const storyPath = path === "/wrap" || path.startsWith("/wrap/") || path === "/news" || path.startsWith("/news/") || path === "/questions" || path.startsWith("/questions/") || path === "/maswali" || path.startsWith("/maswali/") || path === "/stories" || path.startsWith("/stories/") || path === "/finalists" || path === "/share-your-story" || path.startsWith("/share-your-story/");
 
@@ -109,7 +153,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
     if (bot && !url.searchParams.has("write") && isPrerenderedStaticPath(path) && path.replace(/\/+$/, "") !== "" && !/^\/(library|notes|topics|course-outlines|timetable|papers|dental)\/?$/.test(path)) {
       const built = await context.next();
       const html = built.status === 200 && /text\/html/i.test(built.headers.get("content-type") || "") ? await built.text() : "";
-      const own = new URL(path.replace(/\/+$/, ""), request.url).toString();
+      const own = MAIN + path.replace(/\/+$/, "");
       if (!html || html.includes(`rel="canonical" href="${own}"`)) {
         return html ? new Response(html, { status: built.status, statusText: built.statusText, headers: built.headers }) : built;
       }

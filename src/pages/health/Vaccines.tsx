@@ -1,41 +1,45 @@
 import { useState } from "react";
-import { CalendarPlus, Printer } from "lucide-react";
-import HealthShell, { H2 } from "@/components/health/HealthShell";
-import { MALARIA_COUNTIES, VISITS, YELLOW_COUNTIES, calendar, plan } from "@/health/vaccines.js";
-import { useLang, useSay } from "@/health/lang";
+import { CalendarPlus, Check, ExternalLink, Printer } from "lucide-react";
+import HealthShell, { CountryPick, Part, button, field, quiet, wrap } from "@/components/health/HealthShell";
+import { useCountry } from "@/health/country";
+import { scheduleOf } from "@/health/countries.js";
+import { MALARIA_COUNTIES, VISITS, WHO_VISITS, YELLOW_COUNTIES, calendar, plan } from "@/health/vaccines.js";
 import { cn } from "@/lib/utils";
 
 const today = () => new Date().toLocaleDateString("en-CA");
-const box = "mt-1.5 h-12 w-full rounded-xl border border-border bg-card px-4 text-base font-normal outline-none focus:border-primary";
+const day = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "long", year: "numeric" });
 
-/** The vaccines of a child in Kenya, with the day of every visit. */
+/** The vaccines of a child with the day of every visit: the WHO schedule everywhere, and the national one where we have it. */
 export default function Vaccines() {
-  const say = useSay(), lang = useLang();
+  const country = useCountry(), national = country.id === "KE";
   const [born, setBorn] = useState(""), [county, setCounty] = useState("");
-  const visits = born && born <= today() ? plan(born, county, today()) : null, next = visits?.find((v) => !v.past);
-  const day = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString(lang === "sw" ? "sw-KE" : "en-GB", { weekday: "short", day: "numeric", month: "long", year: "numeric" });
+  const schedule = national ? VISITS : WHO_VISITS;
+  const visits = born && born <= today() ? plan(born, national ? county : "", today(), schedule) : null, next = visits?.find((v) => !v.past);
   const save = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([calendar(visits!, "Vaccines")], { type: "text/calendar" })); a.download = "vaccines.ics"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); };
-  const rows = visits ?? VISITS.map((v) => ({ ...v, day: "", past: false }));
+  const rows = visits ?? schedule.map((v) => ({ ...v, day: "", past: false }));
   return (
-    <HealthShell path="/vaccines" about="vaccines for a child" title={["Child vaccines in Kenya", "Chanjo za mtoto Kenya"]} lead={["Enter the birth date and see the day of every visit. The vaccines are free at public health facilities.", "Weka tarehe ya kuzaliwa uone siku ya kila ziara. Chanjo ni bure katika vituo vya afya vya umma."]}>
-      <div className="grid max-w-3xl gap-4 sm:grid-cols-2">
-        <label className="block min-w-0 text-base font-bold">{say(["Date of birth", "Tarehe ya kuzaliwa"])}<input type="date" max={today()} value={born} onChange={(e) => setBorn(e.target.value)} className={box} /></label>
-        <label className="block min-w-0 text-base font-bold">{say(["County", "Kaunti"])}<select value={county} onChange={(e) => setCounty(e.target.value)} className={box}><option value="">{say(["Another county", "Kaunti nyingine"])}</option>{[...MALARIA_COUNTIES, ...YELLOW_COUNTIES].sort().map((c) => <option key={c}>{c}</option>)}</select></label>
-      </div>
-      {next && <section aria-live="polite" className="mt-7 rounded-2xl bg-[hsl(var(--ink))] px-5 py-6 text-white sm:px-8 sm:py-8"><p className="text-base text-white/75">{say(["Next visit", "Ziara ijayo"])}, {say(next.age).toLowerCase()}</p><p className="mt-1 font-serif text-3xl font-bold sm:text-4xl">{day(next.day)}</p><p className="mt-2 text-lg text-white/85">{next.give.map((g) => g[0]).join(", ")}</p>
-        <div className="mt-5 flex flex-wrap gap-2.5 print:hidden"><button type="button" onClick={save} className="inline-flex h-12 items-center gap-2 rounded-full bg-white px-6 text-base font-bold text-[hsl(var(--ink))]"><CalendarPlus className="h-5 w-5" aria-hidden />{say(["Add to my calendar", "Weka kwenye kalenda"])}</button><button type="button" onClick={() => window.print()} className="inline-flex h-12 items-center gap-2 rounded-full border border-white/35 px-6 text-base font-bold"><Printer className="h-5 w-5" aria-hidden />{say(["Print", "Chapisha"])}</button></div></section>}
-      <ol className="mt-8 border-t-2 border-foreground">{rows.map((v) => (
-        <li key={v.id} className={cn("border-b border-border py-5 sm:grid sm:grid-cols-[15rem_1fr] sm:gap-8", next?.id === v.id && "border-l-4 border-l-primary pl-4")}>
-          <div><h2 className="font-serif text-2xl font-bold">{say(v.age)}</h2>{v.day && <p className="text-base text-muted-foreground">{day(v.day)}{v.past ? `. ${say(["Should be done", "Inapaswa kuwa imetolewa"])}` : ""}</p>}</div>
-          <ul className="mt-2 space-y-2 sm:mt-0">{v.give.map((g) => <li key={g[0]}><span className="text-lg font-bold">{g[0]}</span><span className="block text-base text-foreground/75">{lang === "sw" ? g[2] : g[1]}{!visits && g[3] === "malaria" && `. ${say(["Only in", "Kaunti za"])} ${MALARIA_COUNTIES.join(", ")}`}{!visits && g[3] === "yellow" && `. ${say(["Only in", "Kaunti za"])} ${YELLOW_COUNTIES.join(", ")}`}</span></li>)}</ul>
-        </li>))}</ol>
-      <H2>{say(["Missed a visit?", "Umekosa ziara?"])}</H2>
-      <p className="mt-3 max-w-3xl text-[1.125rem] leading-relaxed">{say(["Go as soon as you can and take the Mother and Child booklet. The nurse will continue from where you stopped. Rotavirus vaccine is not started after 1 year.", "Nenda mapema uwezavyo na ubebe kitabu cha Mama na Mtoto. Muuguzi ataendelea mlipoachia. Chanjo ya rotavirus haianzwi baada ya mwaka 1."])}</p>
-      <H2>{say(["After the injection", "Baada ya sindano"])}</H2>
-      <p className="mt-3 max-w-3xl text-[1.125rem] leading-relaxed">{say(["A sore place, a mild fever or crying for a day or two is usual. Go back at once for trouble breathing, a swollen face, a fit, or a baby who will not feed.", "Maumivu kidogo, homa ndogo au kulia kwa siku moja au mbili ni kawaida. Rudi mara moja mtoto akipumua kwa shida, akivimba uso, akipata degedege au akikataa kunyonya."])}</p>
-      <H2>{say(["Pregnant women", "Wajawazito"])}</H2>
-      <p className="mt-3 max-w-3xl text-[1.125rem] leading-relaxed">{say(["The tetanus and diphtheria vaccine (Td) is given twice in a first pregnancy and once in each later one, up to five doses.", "Chanjo ya pepopunda na dondakoo (Td) hutolewa mara mbili katika ujauzito wa kwanza na mara moja katika kila unaofuata, hadi dozi tano."])}</p>
-      <p className="mt-8 text-base text-muted-foreground">{say(["Source: Kenya National Immunization Schedule 2025, Ministry of Health.", "Chanzo: Ratiba ya Kitaifa ya Chanjo Kenya 2025, Wizara ya Afya."])}</p>
+    <HealthShell path="/vaccines" about="vaccines for a child" title="When is my child's next vaccine?" hero={
+      <div className="grid gap-6 lg:grid-cols-2 lg:gap-12">
+        <div className="max-w-xl space-y-6"><label className="block text-lg font-bold">Date of birth<input type="date" max={today()} value={born} onChange={(e) => setBorn(e.target.value)} className={cn(field, "bg-background")} /></label>
+          <div className="flex flex-wrap items-center gap-3"><CountryPick />{national && <select aria-label="County" value={county} onChange={(e) => setCounty(e.target.value)} className="h-12 rounded-full bg-foreground/[0.07] px-5 text-lg font-bold"><option value="">Another county</option>{[...MALARIA_COUNTIES, ...YELLOW_COUNTIES].sort().map((c) => <option key={c}>{c}</option>)}</select>}</div></div>
+        <div aria-live="polite" className="flex min-h-[15rem] flex-col justify-center rounded-[2rem] bg-[hsl(var(--ink))] px-8 py-10 text-white sm:px-12">
+          {next ? <><p className="text-lg text-white/70">Next visit, {next.age[0].toLowerCase()}</p><p className="hx mt-2 text-[2.1rem] leading-tight sm:text-[3rem]">{day(next.day)}</p><p className="mt-4 text-lg leading-relaxed text-white/85">{next.give.map((g) => g[0]).join(", ")}</p><div className="mt-7 flex flex-wrap gap-3 print:hidden"><button type="button" onClick={save} className={cn(button, "bg-white text-[hsl(var(--ink))]")}><CalendarPlus className="h-5 w-5" aria-hidden />Add to my calendar</button><button type="button" onClick={() => window.print()} className={cn(button, "bg-white/15")}><Printer className="h-5 w-5" aria-hidden />Print</button></div></>
+            : <p className="hx text-[1.9rem] leading-tight sm:text-[2.4rem]">{visits ? "All the visits on this list are in the past." : "Enter the birth date to see the day of every visit."}</p>}
+        </div>
+      </div>}>
+      <Part title={national ? "Kenya's national schedule" : "The schedule WHO recommends"} lead={national ? "Free at public health facilities." : `Every country sets its own ages and may add vaccines. Follow the schedule of ${country.id ? country.name : "your country"} where it differs.`} side={!national && <a href={scheduleOf(country)} target="_blank" rel="noopener noreferrer" className={quiet}>{country.id ? `Schedule of ${country.name}` : "Schedules by country"}<ExternalLink className="h-5 w-5" aria-hidden /></a>}>
+        <ol>{rows.map((v) => (
+          <li key={v.id} className={cn("grid gap-x-12 gap-y-5 border-t hx-line py-9 md:grid-cols-[17rem_1fr]", v.past && "opacity-55")}>
+            <div><h3 className={cn("hx text-[1.9rem] leading-tight", next?.id === v.id && "text-primary")}>{v.age[0]}</h3>{v.day && <p className="mt-2 flex items-center gap-2 text-lg text-foreground/65">{v.past && <Check className="h-5 w-5" aria-hidden />}{day(v.day)}{v.past && <span className="sr-only">, should be done</span>}</p>}</div>
+            <ul className="grid gap-x-12 gap-y-6 sm:grid-cols-2">{v.give.map((g) => <li key={g[0]}><p className="text-xl font-bold leading-snug">{g[0]}</p><p className="mt-1 text-lg leading-snug text-foreground/65">{g[1]}{!visits && g[3] && `. Only in ${(g[3] === "malaria" ? MALARIA_COUNTIES : YELLOW_COUNTIES).join(", ")}`}</p></li>)}</ul>
+          </li>))}</ol>
+      </Part>
+      <div className="hx-soft py-16 sm:py-28"><div className={cn(wrap, "grid gap-14 md:grid-cols-3 md:gap-16")}>{[
+        ["Missed a visit?", "Go as soon as you can and take the child's vaccine card. The nurse continues from where you stopped; you do not start again."],
+        ["After the injection", "A sore place, a mild fever or crying for a day or two is usual. Go back at once for trouble breathing, a swollen face, a fit, or a baby who will not feed."],
+        ["In pregnancy", "A tetanus and diphtheria vaccine protects mother and newborn. How many doses depends on earlier ones: ask at the first antenatal visit."],
+      ].map(([h, t]) => <section key={h}><h2 className="hx text-[1.9rem] leading-tight">{h}</h2><p className="mt-4 text-xl leading-relaxed text-foreground/75">{t}</p></section>)}</div>
+        <p className={cn(wrap, "mt-14 text-base text-foreground/55")}>{national ? "Source: Kenya National Immunization Schedule 2025, Ministry of Health." : "Source: WHO recommendations for routine immunization."}</p></div>
     </HealthShell>
   );
 }

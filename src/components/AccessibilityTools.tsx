@@ -1,7 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { hasKiswahili } from "@/components/health/KiswahiliStrip";
-import { setLang, translated, useLang } from "@/health/lang";
 import { Accessibility, Languages, Minus, Plus, RotateCcw, Square, Volume2, X } from "lucide-react";
 
 /**
@@ -34,7 +32,6 @@ function apply(p: Prefs) {
 
 export default function AccessibilityTools() {
   const [open, setOpen] = useState(false);
-  const lang = useLang(), { pathname } = useLocation();
   const [prefs, setPrefs] = useState<Prefs>(load);
   const [speaking, setSpeaking] = useState(false);
   const panel = useRef<HTMLDivElement>(null);
@@ -111,15 +108,6 @@ export default function AccessibilityTools() {
           </div>
 
           <div className="mt-3 space-y-3">
-            <div>
-              <p className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold text-muted-foreground"><Languages className="h-3.5 w-3.5" /> Language / Lugha</p>
-              <div className="grid grid-cols-2 gap-2" role="group" aria-label="Language / Lugha">
-                <button type="button" lang="en" aria-pressed={lang === "en"} className={`${btn} ${lang === "en" ? on : ""}`} onClick={() => setLang("en")}>English</button>
-                <button type="button" lang="sw" aria-pressed={lang === "sw"} className={`${btn} ${lang === "sw" ? on : ""}`} onClick={() => setLang("sw")}>Kiswahili</button>
-              </div>
-              {lang === "sw" && <p lang="sw" className="mt-2 text-sm leading-snug"><Link to="/health" onClick={() => setOpen(false)} className="font-bold text-primary hover:underline">Kurasa za afya kwa Kiswahili</Link>. {hasKiswahili(pathname) ? "Ukurasa huu uko kwa Kiswahili." : <a href={translated("sw")} target="_blank" rel="noopener noreferrer" className="font-bold text-primary hover:underline">Tafsiri ukurasa huu</a>}</p>}
-            </div>
-
             <div>
               <p className="mb-1.5 text-xs font-semibold text-muted-foreground">Text size · {prefs.size}%</p>
               <div className="grid grid-cols-3 gap-2">

@@ -1,26 +1,30 @@
 import { useState } from "react";
 import { MessageCircle, Printer } from "lucide-react";
-import HealthShell, { H2 } from "@/components/health/HealthShell";
+import HealthShell, { Part, field, quiet, solid, wrap } from "@/components/health/HealthShell";
 import { BRING, REASONS } from "@/health/visit.js";
-import { useSay } from "@/health/lang";
 import { cn } from "@/lib/utils";
 
-/** A list to take to the clinic: what to bring, what to ask, and room for the reader's own words. */
+/** A list to take to the clinic: choices on the left, the sheet that comes out of them on the right. */
 export default function VisitPlan() {
-  const say = useSay();
   const [id, setId] = useState("new"), [off, setOff] = useState<string[]>([]), [own, setOwn] = useState("");
-  const reason = REASONS.find((r) => r.id === id)!, chosen = reason.ask.filter((q) => !off.includes(q[0]));
-  const text = [say(["My questions for the clinic", "Maswali yangu kwa kliniki"]), "", ...chosen.map((q) => `- ${say(q)}`), ...own.split("\n").filter((l) => l.trim()).map((l) => `- ${l.trim()}`)].join("\n");
+  const reason = REASONS.find((r) => r.id === id)!, mine = own.split("\n").map((l) => l.trim()).filter(Boolean);
+  const sheet = [...reason.ask.map((q) => q[0]).filter((q) => !off.includes(q)), ...mine], text = ["My questions for the clinic", "", ...sheet.map((q) => `- ${q}`)].join("\n");
   return (
-    <HealthShell path="/visit-plan" about="a clinic visit" title={["Get ready for your clinic visit", "Jiandae kwa ziara ya kliniki"]} lead={["Visits are short. Choose the reason, keep the questions that matter to you, and take the list with you.", "Muda na daktari ni mfupi. Chagua sababu, baki na maswali muhimu kwako, na uende na orodha."]}>
-      <div role="group" aria-label={say(["Reason", "Sababu"])} className="flex flex-wrap gap-2.5 print:hidden">{REASONS.map((r) => <button key={r.id} type="button" aria-pressed={id === r.id} onClick={() => { setId(r.id); setOff([]); }} className={cn("min-h-11 rounded-full px-5 py-2 text-base font-bold", id === r.id ? "bg-[hsl(var(--ink))] text-white dark:bg-primary dark:text-primary-foreground" : "bg-muted hover:text-primary")}>{say(r.name)}</button>)}</div>
-      <H2 className="mt-8">{say(["Ask", "Uliza"])}</H2>
-      <ul className="mt-3 divide-y divide-border border-y border-border">{reason.ask.map((q) => <li key={q[0]}><label className={cn("flex cursor-pointer items-start gap-4 py-4 text-xl font-semibold leading-snug", off.includes(q[0]) && "text-muted-foreground line-through print:hidden")}><input type="checkbox" checked={!off.includes(q[0])} onChange={() => setOff((o) => (o.includes(q[0]) ? o.filter((x) => x !== q[0]) : [...o, q[0]]))} className="mt-1 h-5 w-5 shrink-0 accent-[hsl(var(--primary))]" />{say(q)}</label></li>)}</ul>
-      <label className="mt-5 block text-base font-bold">{say(["Your own questions", "Maswali yako mwenyewe"])}<textarea rows={3} maxLength={800} value={own} onChange={(e) => setOwn(e.target.value)} className="mt-1.5 w-full rounded-xl border border-border bg-card px-4 py-3 text-lg font-normal outline-none focus:border-primary" /></label>
-      <div className="mt-5 flex flex-wrap gap-2.5 print:hidden"><a href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer" className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-6 text-base font-bold text-primary-foreground"><MessageCircle className="h-5 w-5" aria-hidden />{say(["Send the list to myself", "Jitumie orodha"])}</a><button type="button" onClick={() => window.print()} className="inline-flex h-12 items-center gap-2 rounded-full border border-border px-6 text-base font-bold"><Printer className="h-5 w-5" aria-hidden />{say(["Print", "Chapisha"])}</button></div>
-      <H2>{say(["Take with you", "Beba"])}</H2>
-      <ul className="mt-3 space-y-3">{BRING.map((b) => <li key={b[0]} className="flex gap-3 text-[1.125rem] leading-relaxed"><span className="mt-[0.7rem] h-2 w-2 shrink-0 rounded-full bg-primary" aria-hidden />{say(b)}</li>)}</ul>
-      <p className="mt-6 max-w-3xl text-[1.125rem] leading-relaxed">{say(["Before you leave, say back in your own words what you will do next. If something is not clear, ask again.", "Kabla ya kuondoka, rudia kwa maneno yako utakachofanya. Kama kitu hakiko wazi, uliza tena."])}</p>
+    <HealthShell path="/visit-plan" about="a clinic visit" title="Make the most of your appointment" lead="Visits are short. Take the right questions with you.">
+      <div className={cn(wrap, "grid gap-14 py-14 sm:py-24 lg:grid-cols-[1fr_1fr] lg:gap-24")}>
+        <div className="site-frame">
+          <h2 className="hx text-[1.9rem]">What is the visit about?</h2>
+          <div role="group" aria-label="Reason" className="mt-6 flex flex-wrap gap-2.5">{REASONS.map((r) => <button key={r.id} type="button" aria-pressed={id === r.id} onClick={() => { setId(r.id); setOff([]); }} className={cn("min-h-12 rounded-full px-6 py-2.5 text-lg font-bold", id === r.id ? "bg-primary text-primary-foreground" : "bg-foreground/[0.06] hover:bg-foreground/[0.1]")}>{r.name[0]}</button>)}</div>
+          <h2 className="hx mt-14 text-[1.9rem]">Keep what matters to you</h2>
+          <ul className="mt-5 space-y-5">{reason.ask.map((q) => <li key={q[0]}><label className={cn("flex cursor-pointer items-start gap-4 text-xl leading-snug", off.includes(q[0]) && "text-foreground/45")}><input type="checkbox" checked={!off.includes(q[0])} onChange={() => setOff((o) => (o.includes(q[0]) ? o.filter((x) => x !== q[0]) : [...o, q[0]]))} className="mt-0.5 h-6 w-6 shrink-0 accent-[hsl(var(--primary))]" />{q[0]}</label></li>)}</ul>
+          <label className="mt-12 block"><span className="hx text-[1.9rem]">Add your own</span><textarea rows={3} maxLength={800} value={own} onChange={(e) => setOwn(e.target.value)} className={cn(field, "mt-5 h-auto py-4")} /></label>
+        </div>
+        <div className="lg:sticky lg:top-28 lg:self-start">
+          <section aria-live="polite" className="rounded-[2rem] bg-[#fffdf5] px-8 py-10 text-slate-900 shadow-[0_40px_90px_-40px_rgb(6_40_38/0.45)] ring-1 ring-black/5 sm:px-12 sm:py-14"><h2 className="hx text-[2rem] leading-tight">My questions</h2><ol className="mt-7 space-y-5">{sheet.map((q, i) => <li key={q + i} className="grid grid-cols-[2rem_1fr] text-xl leading-snug"><span className="font-bold text-[#0f766e]">{i + 1}</span>{q}</li>)}</ol>{!sheet.length && <p className="mt-6 text-xl text-slate-500">Keep a question or write your own.</p>}</section>
+          <div className="mt-7 flex flex-wrap gap-3 print:hidden"><a href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer" className={solid}><MessageCircle className="h-5 w-5" aria-hidden />Send to myself</a><button type="button" onClick={() => window.print()} className={quiet}><Printer className="h-5 w-5" aria-hidden />Print</button></div>
+        </div>
+      </div>
+      <Part soft title="Take with you"><ul className="grid gap-x-16 gap-y-8 text-xl leading-relaxed md:grid-cols-2">{BRING.map((b) => <li key={b[0]}>{b[0]}</li>)}</ul><p className="hx mt-14 max-w-3xl text-[1.6rem] leading-snug">Before you leave, say back in your own words what you will do next. If something is not clear, ask again.</p></Part>
     </HealthShell>
   );
 }

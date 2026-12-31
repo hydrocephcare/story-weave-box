@@ -1,15 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { LeadStory, NewsRow, NewsTile } from "@/components/news/NewsCard";
-import SectionTabs from "@/components/news/SectionTabs";
+import { wrap } from "@/components/health/HealthShell";
+import { cn } from "@/lib/utils";
 import { SECTIONS, placeOf, useFeed, type News as Report } from "@/lib/news";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 
 const ABOUT: Record<string, string> = {
-  "": "Outbreaks, health policy and medical training in Kenya, Africa and the world, explained in plain language for students and the public.",
+  "": "Outbreaks, health policy and medical training around the world, explained in plain language.",
   kenya: "Outbreaks, hospitals, health policy and prevention in Kenya.",
-  africa: "What is happening across the continent and why it matters here.",
-  world: "Global health events, explained for readers in Kenya.",
+  africa: "What is happening across the continent and why it matters.",
+  world: "Global health events, explained in plain language.",
   health: "Common conditions explained in plain language: signs, treatment and prevention.",
   training: "Medical schools, entry requirements, internship, licensing and careers.",
 };
@@ -32,10 +33,10 @@ export default function News() {
   const name = NAMES[tag] ?? tag;
 
   useEffect(() => {
-    updateMetaTags({ title: tag ? `Health news: ${name} | OmpathStudy` : "Health news for Kenya and the world | OmpathStudy", description: ABOUT[tag] ?? `Health news from ${name}, explained in plain language.`, url: `${SITE_URL}/news${tag in SECTIONS ? `?section=${tag}` : ""}`, type: "website" });
+    updateMetaTags({ title: tag ? `Health news: ${name} | OmpathStudy` : "World health news, explained | OmpathStudy", description: ABOUT[tag] ?? `Health news from ${name}, explained in plain language.`, url: `${SITE_URL}/news${tag in SECTIONS ? `?section=${tag}` : ""}`, type: "website" });
   }, [tag, name]);
   // countries in the news, in the order they were last reported on
-  useEffect(() => { if (!tag && list) setPlaces([...new Set(list.map((n: Report) => placeOf(n)).filter((p) => p && p !== "Kenya"))].slice(0, 6)); }, [tag, list]);
+  useEffect(() => { if (!tag && list) setPlaces([...new Set(list.map((n: Report) => placeOf(n)).filter((p) => p))].slice(0, 6)); }, [tag, list]);
   useEffect(() => {
     if (!foot.current || end || failed || !list) return;
     const seen = new IntersectionObserver((e) => { if (e[0].isIntersecting) more(); }, { rootMargin: "900px" });
@@ -45,23 +46,23 @@ export default function News() {
 
   const chips = useMemo(() => {
     const extra = tag && !(tag in SECTIONS) && !places.includes(tag) ? [tag, ...places] : places;
-    return [["", "All", "/news"], ...Object.keys(SECTIONS).map((k) => [k, NAMES[k], `/news?section=${k}`]), ...extra.map((p) => [p, p, `/news?place=${encodeURIComponent(p)}`])];
+    return [["", "All", "/news"], ...Object.keys(SECTIONS).filter((k) => k !== "kenya" || k === tag).map((k) => [k, NAMES[k], `/news?section=${k}`]), ...extra.map((p) => [p, p, `/news?place=${encodeURIComponent(p)}`])];
   }, [places, tag]);
 
   return (
-    <div className="mx-auto max-w-6xl px-5 pb-14 pt-6 sm:pt-8">
-      <SectionTabs here="news" />
-      <nav aria-label="Tags" className="-mx-5 mb-7 flex gap-2 overflow-x-auto px-5 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0">
-        {chips.map(([key, label, to]) => <Link key={key} to={to} replace aria-current={tag === key ? "true" : undefined} className={`whitespace-nowrap rounded-full px-4 py-1.5 text-[0.9375rem] font-bold ${tag === key ? "bg-[hsl(var(--ink))] text-white dark:bg-primary dark:text-primary-foreground" : "bg-muted text-foreground/80 hover:text-foreground"}`}>{label}</Link>)}
+    <div className={cn("site-health", wrap, "pb-24 pt-10 sm:pt-20")}>
+      <h1 className="hx mb-9 text-[2.9rem] leading-[1.04] sm:mb-12 sm:text-[5rem]">{tag ? name : "Health news"}</h1>
+      <nav aria-label="Tags" className="-mx-6 mb-10 flex gap-2 overflow-x-auto px-6 pb-1 [scrollbar-width:none] sm:mx-0 sm:mb-14 sm:flex-wrap sm:px-0">
+        {chips.map(([key, label, to]) => <Link key={key} to={to} replace aria-current={tag === key ? "true" : undefined} className={`inline-flex h-12 shrink-0 items-center whitespace-nowrap rounded-full px-6 text-lg font-bold transition-colors ${tag === key ? "bg-primary text-primary-foreground" : "bg-foreground/[0.06] hover:bg-foreground/[0.1]"}`}>{label}</Link>)}
       </nav>
       {!list ? <Waiting /> : list.length ? (
         <>
-          <div className="grid gap-x-10 gap-y-6 lg:grid-cols-[1.45fr_1fr]">
+          <div className="grid gap-x-16 gap-y-10 lg:grid-cols-[1.6fr_1fr]">
             <LeadStory item={list[0]} />
-            <div className="divide-y divide-border border-t border-border lg:-mt-4 lg:border-t-0">{list.slice(1, 5).map((n) => <NewsRow key={n.id} item={n} />)}</div>
+            <div className="space-y-3 lg:-mt-4">{list.slice(1, 5).map((n) => <NewsRow key={n.id} item={n} />)}</div>
           </div>
           {list.length > 5 && (
-            <div className="mt-10 grid gap-x-7 gap-y-10 border-t border-border pt-10 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-20 grid gap-x-10 gap-y-16 sm:mt-28 sm:grid-cols-2 lg:grid-cols-3">
               {list.slice(5).map((n) => <NewsTile key={n.id} item={n} />)}
               {!end && !failed && <Waiting tiles />}
             </div>

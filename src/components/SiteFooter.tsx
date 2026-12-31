@@ -12,10 +12,9 @@ const STUDY = [
   { to: "/mcqs", label: "MCQ banks" },
   { to: "/exams", label: "Timed exams" },
   { to: "/flashcards", label: "Flashcards" },
-  { to: "/flashcards/today", label: "Today's cards" },
   { to: "/pharmacology", label: "Pharmacology guide" },
   { to: "/books", label: "Books" },
-  { to: "/dental", label: "Dental & allied health papers" },
+  { to: "/dental", label: "Dental papers" },
 ];
 const DENTAL_STUDY = [
   { to: "/dental", label: "Dental home" },
@@ -28,12 +27,10 @@ const COMPANY = [
   { to: "/partners", label: "Partners" },
   { to: "/contact", label: "Contact us" },
   { to: "/download-app", label: "Get the app" },
-  { to: "/how-we-write", label: "How we write and check" },
-  { to: "/news", label: "Health news" },
-  { to: "/questions", label: "Common health questions" },
   { to: "/stories", label: "Student stories" },
-  { to: "/wrap", label: "OmpathStudy Wrap" },
   { to: "/research", label: "Research Hub" },
+  { to: "/health", label: "OmpathStudy Health" },
+  { to: "/courses", label: "Other courses" },
   { to: "/privacy", label: "Privacy, terms and disclaimer" },
 ];
 
