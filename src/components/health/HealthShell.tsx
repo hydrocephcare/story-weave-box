@@ -1,46 +1,86 @@
 import { useEffect, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronDown, Phone } from "lucide-react";
 import ContactBox from "@/components/health/ContactBox";
-import { setLang, useLang, useSay } from "@/health/lang";
+import { COUNTRIES, setCountry, useCountry } from "@/health/country";
 import { HEALTH_PAGES } from "@/health/pages.js";
 import { PAGE_META } from "@/lib/pageMeta";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
-export function LangSwitch({ className }: { className?: string }) {
-  const lang = useLang();
+export const wrap = "mx-auto w-full max-w-[1280px] px-6 sm:px-10";
+export const button = "inline-flex h-14 items-center justify-center gap-2.5 rounded-full px-8 text-lg font-bold transition-colors disabled:opacity-40";
+export const solid = cn(button, "bg-primary text-primary-foreground hover:bg-primary/90");
+export const quiet = cn(button, "bg-foreground/[0.07] hover:bg-foreground/[0.12]");
+export const field = "mt-2.5 h-16 w-full rounded-2xl border-2 border-transparent bg-foreground/[0.06] px-5 text-xl font-normal outline-none transition-colors focus:border-primary focus:bg-background";
+
+/** One full-width part of a page. `soft` gives it a quiet background, so parts are told apart by space and tone and not by boxes. */
+export function Part({ title, lead, soft, id, side, className, children }: { title?: ReactNode; lead?: ReactNode; soft?: boolean; id?: string; side?: ReactNode; className?: string; children: ReactNode }) {
   return (
-    <div role="group" aria-label="Language / Lugha" className={cn("inline-flex shrink-0 rounded-full bg-muted p-1", className)}>
-      {([["en", "English"], ["sw", "Kiswahili"]] as const).map(([k, l]) => <button key={k} type="button" lang={k} aria-pressed={lang === k} onClick={() => setLang(k)} className={cn("h-9 rounded-full px-4 text-[0.9375rem] font-bold", lang === k ? "bg-[hsl(var(--ink))] text-white dark:bg-primary dark:text-primary-foreground" : "text-foreground/70 hover:text-foreground")}>{l}</button>)}
+    <section id={id} className={cn("scroll-mt-20 py-16 sm:py-28", soft && "hx-soft", className)}>
+      <div className={wrap}>
+        {title && <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4"><div><h2 className="hx max-w-3xl text-[2.1rem] leading-[1.1] sm:text-[3.25rem]">{title}</h2>{lead && <p className="mt-4 max-w-2xl text-xl leading-relaxed text-foreground/70">{lead}</p>}</div>{side}</div>}
+        <div className={title ? "mt-10 sm:mt-14" : undefined}>{children}</div>
+      </div>
+    </section>
+  );
+}
+export const More = ({ to, children }: { to: string; children: ReactNode }) => <Link to={to} className="group inline-flex items-center gap-2 text-lg font-bold text-primary">{children}<ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden /></Link>;
+
+/** The reader's country, for numbers and schedules. */
+export function CountryPick({ light = false, label = "Country" }: { light?: boolean; label?: string }) {
+  const c = useCountry();
+  return (
+    <label className={cn("relative inline-flex h-12 max-w-full items-center rounded-full text-lg font-bold", light ? "bg-white/15 text-white" : "bg-foreground/[0.07]")}>
+      <span className="sr-only">{label}</span>
+      <select value={c.id} onChange={(e) => setCountry(e.target.value)} className="h-full max-w-[17rem] cursor-pointer appearance-none rounded-full bg-transparent pl-6 pr-12 outline-none focus-visible:ring-2 focus-visible:ring-current"><option value="" className="text-slate-900">Another country</option>{COUNTRIES.map((x) => <option key={x.id} value={x.id} className="text-slate-900">{x.name}</option>)}</select>
+      <ChevronDown className="pointer-events-none absolute right-5 h-5 w-5" aria-hidden />
+    </label>
+  );
+}
+/** One tap to the ambulance of the reader's country. */
+export function EmergencyBar({ className }: { className?: string }) {
+  const c = useCountry();
+  return (
+    <div className={cn("rounded-[2rem] bg-[#c0322b] px-7 py-8 text-white sm:flex sm:items-center sm:justify-between sm:gap-8 sm:px-12 sm:py-10", className)}>
+      <div><a href={`tel:${c.ambulance}`} className="hx inline-flex items-center gap-4 text-[3.4rem] leading-none sm:text-[5rem]"><Phone className="h-9 w-9 sm:h-12 sm:w-12" aria-hidden /><span className="sr-only">Call an ambulance: </span>{c.ambulance}</a>
+        <p className="mt-3 text-lg text-white/90">{c.id ? `Ambulance in ${c.name}${c.police !== c.ambulance ? `. Police ${c.police}` : ""}` : "Works from a mobile phone in most countries. Choose yours to be sure."}</p></div>
+      <div className="mt-6 sm:mt-0"><CountryPick light label="Your country" /></div>
     </div>
   );
 }
 
-/** The frame of every health page: where you are, the language, the title, the page, someone to talk to and the other health pages. */
-export default function HealthShell({ path, title, lead, about, meta, crumb, contact = true, children }: { path: string; title: readonly string[]; lead: readonly string[]; about?: string; meta?: { title: string; description: string }; crumb?: { to: string; label: readonly string[] }; contact?: boolean; children: ReactNode }) {
-  const say = useSay(), lang = useLang();
-  const head = meta ?? PAGE_META[path];
-  const pageTitle = head?.title, description = head?.description;
-  useEffect(() => { if (pageTitle) updateMetaTags({ title: pageTitle, description: description ?? "", url: `${SITE_URL}${path}`, type: "website" }); }, [pageTitle, description, path]);
-  const others = HEALTH_PAGES.filter((p) => p.to !== path && p.to !== "/health").slice(0, 10);
+const AFTER: Record<string, string[]> = {
+  "/symptom-checker": ["/first-aid", "/questions", "/get-help"], "/first-aid": ["/get-help", "/symptom-checker", "/medicines"], "/medicines": ["/lab-results", "/questions", "/visit-plan"], "/health-calculators": ["/lab-results", "/questions", "/visit-plan"], "/lab-results": ["/health-calculators", "/visit-plan", "/questions"],
+  "/vaccines": ["/outbreaks", "/questions", "/visit-plan"], "/outbreaks": ["/news", "/vaccines", "/symptom-checker"], "/visit-plan": ["/medicines", "/lab-results", "/symptom-checker"], "/wellbeing": ["/questions", "/visit-plan", "/get-help"], "/get-help": ["/first-aid", "/symptom-checker", "/wellbeing"], "/how-we-write": ["/questions", "/news", "/symptom-checker"],
+};
+/** The three pages a reader most often needs after this one. */
+export function Next({ path }: { path: string }) {
+  const list = (AFTER[path] ?? AFTER[`/${path.split("/")[1]}`] ?? ["/symptom-checker", "/questions", "/first-aid"]).map((to) => HEALTH_PAGES.find((p) => p.to === to)!);
   return (
-    <div lang={lang} className="mx-auto max-w-6xl px-5 pb-14 pt-6 sm:pt-9">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <nav aria-label="Breadcrumb" className="flex min-w-0 items-center gap-1 text-base text-muted-foreground"><Link to="/health" className="hover:text-primary">{say(["Health", "Afya"])}</Link>{crumb && <><ChevronRight className="h-4 w-4 shrink-0" aria-hidden /><Link to={crumb.to} className="truncate font-bold text-primary hover:underline">{say(crumb.label)}</Link></>}</nav>
-        <LangSwitch />
-      </div>
-      <h1 className="mt-4 max-w-4xl text-balance font-serif text-[2.1rem] font-bold leading-[1.12] sm:text-[3.1rem]">{say(title)}</h1>
-      <p className="mt-3 max-w-3xl text-[1.15rem] leading-relaxed text-foreground/80 sm:text-[1.25rem]">{say(lead)}</p>
-      <div className="mt-8">{children}</div>
-      <p className="mt-12 border-l-[3px] border-primary pl-4 text-base leading-relaxed text-muted-foreground">{say(["This page is for information. It does not replace a doctor or health worker. In an emergency call 999 or 112, or go to the nearest hospital.", "Ukurasa huu ni wa maelezo tu. Haubadilishi daktari au mhudumu wa afya. Kwa dharura piga 999 au 112, au nenda hospitali iliyo karibu."])}</p>
-      {contact && <ContactBox about={about ?? title[0].toLowerCase()} className="mt-10" />}
-      <nav aria-label={say(["More for your health", "Zaidi kuhusu afya yako"])} className="mt-14">
-        <h2 className="border-t-2 border-foreground pt-3 font-serif text-2xl font-bold">{say(["More for your health", "Zaidi kuhusu afya yako"])}</h2>
-        <ul className="mt-2 gap-x-10 sm:columns-2">{others.map((p) => <li key={p.to} className="break-inside-avoid border-b border-border"><Link to={p.to} className="group flex items-center justify-between gap-4 py-3.5"><span><span className="block text-lg font-bold leading-snug group-hover:text-primary">{say(p.name)}</span><span className="block text-base text-muted-foreground">{say(p.short)}</span></span><ChevronRight className="h-5 w-5 shrink-0 text-muted-foreground" aria-hidden /></Link></li>)}</ul>
-      </nav>
+    <nav aria-label="Go on to" className="site-frame border-t hx-line">
+      <ul className={cn(wrap, "grid md:grid-cols-3")}>{list.map((p, i) => <li key={p.to} className={cn("border-b hx-line md:border-b-0", i > 0 && "md:border-l")}><Link to={p.to} className={cn("group block py-9 sm:py-14 md:pr-10", i > 0 && "md:pl-10")}><span className="hx block text-[1.6rem] leading-tight transition-colors group-hover:text-primary sm:text-[1.9rem]">{p.name[0]}</span><span className="mt-2.5 block text-lg leading-snug text-foreground/65">{p.short[0]}</span><ArrowRight className="mt-6 h-6 w-6 text-primary transition-transform group-hover:translate-x-2" aria-hidden /></Link></li>)}</ul>
+    </nav>
+  );
+}
+
+/** The frame of a health page: a large opening with room for the page's main tool, the page itself, someone to ask, and where to go next. */
+export default function HealthShell({ path, title, lead, about, meta, crumb, contact = true, hero, tone = "soft", children }: { path: string; title: string; lead?: ReactNode; about?: string; meta?: { title: string; description: string }; crumb?: { to: string; label: string }; contact?: boolean; hero?: ReactNode; tone?: "soft" | "ink" | "plain"; children?: ReactNode }) {
+  const head = meta ?? PAGE_META[path], pageTitle = head?.title, description = head?.description;
+  useEffect(() => { if (pageTitle) updateMetaTags({ title: pageTitle, description: description ?? "", url: `${SITE_URL}${path}`, type: "website" }); }, [pageTitle, description, path]);
+  return (
+    <div className="site-health">
+      <header className={cn(tone === "ink" ? "bg-[hsl(var(--ink))] text-white dark:bg-[hsl(195_45%_9%)]" : tone === "soft" && "hx-soft")}>
+        <div className={cn(wrap, "pb-14 pt-12 sm:pb-24 sm:pt-24")}>
+          {crumb && <Link to={crumb.to} className="mb-6 inline-flex items-center gap-2 text-lg font-bold text-primary"><ArrowRight className="h-5 w-5 rotate-180" aria-hidden />{crumb.label}</Link>}
+          <h1 className="hx max-w-5xl text-[2.9rem] leading-[1.04] sm:text-[5rem] sm:leading-[1]">{title}</h1>
+          {lead && <p className={cn("mt-6 max-w-2xl text-xl leading-relaxed sm:text-[1.5rem] sm:leading-[1.5]", tone === "ink" ? "text-white/75" : "text-foreground/70")}>{lead}</p>}
+          {hero && <div className="mt-10 sm:mt-14">{hero}</div>}
+        </div>
+      </header>
+      {children}
+      {contact && <ContactBox about={about ?? title.toLowerCase()} wide />}
+      <Next path={path} />
     </div>
   );
 }
-/** A heading inside a health page. */
-export const H2 = ({ children, id, className }: { children: ReactNode; id?: string; className?: string }) => <h2 id={id} className={cn("mt-12 scroll-mt-24 font-serif text-[1.65rem] font-bold leading-tight sm:text-[2rem]", className)}>{children}</h2>;

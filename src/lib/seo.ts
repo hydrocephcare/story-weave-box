@@ -1,6 +1,9 @@
 import { supabase } from "@/integrations/supabase/client";
+import { addressOf } from "@/lib/hosts.js";
 
 export const SITE_URL = "https://www.ompathstudy.com";
+/** A page's public address: health and news have sites of their own. */
+const publicAddress = (url: string) => (url.startsWith(SITE_URL + "/") ? addressOf(url.slice(SITE_URL.length)) : url);
 
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
@@ -160,7 +163,7 @@ export function updateMetaTags({ title, description, image, url, type = "website
 
   // ✅ Always use www canonical — never fall back to window.location.href
   const normalizedPath = window.location.pathname.replace(/\/+$/, "") || "/";
-  const canonicalUrl = url || `${SITE_URL}${normalizedPath}`;
+  const canonicalUrl = publicAddress(url || `${SITE_URL}${normalizedPath}`);
   const keywordContent = keywords && keywords.length ? keywords.join(", ") : buildKeywords(title);
 
   const tags = [

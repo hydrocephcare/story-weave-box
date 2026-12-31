@@ -1,51 +1,48 @@
 import { useEffect, useRef, useState } from "react";
-import { Phone } from "lucide-react";
-import HealthShell, { H2 } from "@/components/health/HealthShell";
+import { ExternalLink, Phone } from "lucide-react";
+import HealthShell, { Part, button, quiet, solid, wrap } from "@/components/health/HealthShell";
 import { ContactButtons } from "@/components/health/ContactBox";
+import { FIND_LISTENER } from "@/health/countries.js";
+import { listenerOf, useCountry } from "@/health/country";
 import { ANSWERS, CHECKS, resultOf } from "@/health/wellbeing.js";
-import { useSay } from "@/health/lang";
 import { cn } from "@/lib/utils";
 
 function CrisisLine() {
-  const say = useSay();
+  const c = useCountry(), listener = listenerOf(c), pill = cn(button, "bg-white text-[#a32620]");
   return (
-    <section role="alert" className="mt-6 rounded-2xl bg-[#8f1d1d] px-5 py-6 text-white sm:px-8">
-      <h3 className="font-serif text-2xl font-bold">{say(["Please talk to someone today", "Tafadhali zungumza na mtu leo"])}</h3>
-      <p className="mt-2 text-lg leading-relaxed text-white/90">{say(["You said you have had thoughts of dying or hurting yourself. Many people have had them and got better with help. Tell someone you trust, and stay with them. If you may act on these thoughts, go to the nearest hospital now.", "Umesema umekuwa na mawazo ya kufa au kujiumiza. Wengi wamewahi kuwa nayo na wakapona kwa msaada. Mwambie mtu unayemwamini na ukae naye. Ukihisi unaweza kutekeleza mawazo haya, nenda hospitali iliyo karibu sasa."])}</p>
-      <div className="mt-4 flex flex-wrap gap-2.5">{[["+254722178177", "Befrienders 0722 178 177"], ["1199", "1199"], ["999", "999"]].map(([n, l]) => <a key={n} href={`tel:${n}`} className="inline-flex h-12 items-center gap-2 rounded-full bg-white px-5 text-base font-bold text-[#8f1d1d]"><Phone className="h-4 w-4" aria-hidden />{l}</a>)}</div>
+    <section role="alert" className="rounded-[2rem] bg-[#a32620] px-7 py-9 text-white sm:px-12 sm:py-12">
+      <h3 className="hx text-[2rem] leading-tight">Please talk to someone today</h3>
+      <p className="mt-4 max-w-2xl text-xl leading-relaxed text-white/95">You said you have had thoughts of dying or hurting yourself. Many people have had them and got better with help. Tell someone you trust, and stay with them. If you may act on these thoughts, go to the nearest hospital now.</p>
+      <div className="mt-7 flex flex-wrap gap-3">{listener ? <a href={`tel:${listener[1]}`} className={pill}><Phone className="h-5 w-5" aria-hidden />{listener[0]}: {listener[2]}</a> : <a href={FIND_LISTENER} target="_blank" rel="noopener noreferrer" className={pill}>Find a free line in your country<ExternalLink className="h-5 w-5" aria-hidden /></a>}<a href={`tel:${c.ambulance}`} className={pill}><Phone className="h-5 w-5" aria-hidden />{c.ambulance}</a></div>
     </section>
   );
 }
 
-function MoodCheck({ check }: { check: (typeof CHECKS)[number] }) {
-  const say = useSay();
-  const [given, setGiven] = useState<(number | undefined)[]>([]);
-  const all = check.ask.every((_, i) => given[i] !== undefined);
-  const res = resultOf(check, given.map((v) => v ?? 0));
-  return (
-    <div>
-      <p className="text-[1.0625rem] text-foreground/80">{say(["Over the last 2 weeks, how often have you been bothered by this?", "Katika wiki 2 zilizopita, umesumbuliwa na haya mara ngapi?"])}</p>
-      <ol className="mt-3 divide-y divide-border border-y border-border">{check.ask.map((q, i) => (
-        <li key={q[0]} className="py-5"><p id={`${check.id}-${i}`} className="text-lg font-bold leading-snug">{i + 1}. {say(q)}</p>
-          <div role="radiogroup" aria-labelledby={`${check.id}-${i}`} className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-4">{ANSWERS.map((a, v) => <button key={a[0]} type="button" role="radio" aria-checked={given[i] === v} onClick={() => setGiven((g) => { const n = [...g]; n[i] = v; return n; })} className={cn("min-h-12 rounded-xl border px-3 py-2 text-base font-semibold", given[i] === v ? "border-primary bg-primary text-primary-foreground" : "border-border bg-background hover:border-primary/60")}>{say(a)}</button>)}</div>
-        </li>))}</ol>
+/** One question at a time. The answer moves on to the next question by itself. */
+function MoodCheck({ check, leave }: { check: (typeof CHECKS)[number]; leave: () => void }) {
+  const [given, setGiven] = useState<number[]>([]);
+  const at = given.length, done = at >= check.ask.length, res = resultOf(check, given), head = useRef<HTMLHeadingElement>(null);
+  useEffect(() => { head.current?.focus({ preventScroll: true }); }, [at]);
+  if (done) return (
+    <div className="max-w-4xl space-y-8">
       {res.urgent && <CrisisLine />}
-      {all && (
-        <section aria-live="polite" className="mt-6 rounded-2xl bg-[hsl(var(--ink))] px-5 py-6 text-white sm:px-8">
-          <p className="text-base text-white/75">{say(["Your score", "Alama zako"])} ({check.tool})</p>
-          <p className="font-serif text-4xl font-bold">{res.score} <span className="text-2xl text-white/70">/ {check.most}</span></p>
-          <p className="mt-2 text-xl font-bold">{say(res.words)}</p>
-          <p className="mt-2 max-w-2xl text-base leading-relaxed text-white/80">{say(["This is a screening tool used in clinics. It is not a diagnosis. Take the score with you if you see a health worker.", "Hiki ni kipimo cha awali kinachotumika kliniki. Si utambuzi wa ugonjwa. Beba alama hizi ukienda kumuona mhudumu wa afya."])}</p>
-          <button type="button" onClick={() => setGiven([])} className="mt-4 h-11 rounded-full border border-white/35 px-5 text-base font-bold">{say(["Start again", "Anza tena"])}</button>
-        </section>
-      )}
+      <section aria-live="polite"><p className="text-xl text-foreground/65">{check.name[0]} ({check.tool})</p><p className="hx mt-2 text-[5rem] leading-none sm:text-[7rem]">{res.score}<span className="text-[2rem] text-foreground/45"> of {check.most}</span></p><h2 ref={head} tabIndex={-1} className="hx mt-6 text-[2rem] leading-tight outline-none sm:text-[2.75rem]">{res.words[0]}</h2><p className="mt-5 max-w-2xl text-xl leading-relaxed text-foreground/70">This is a screening tool used in clinics, not a diagnosis. Take the score with you if you see a health worker.</p></section>
+      <div className="flex flex-wrap gap-3"><button type="button" onClick={leave} className={solid}>Done</button><button type="button" onClick={() => setGiven([])} className={quiet}>Start again</button></div>
+    </div>
+  );
+  return (
+    <div className="max-w-4xl">
+      <div role="progressbar" aria-label="Progress" aria-valuemin={0} aria-valuemax={check.ask.length} aria-valuenow={at} className="h-1.5 overflow-hidden rounded-full bg-foreground/10"><div style={{ width: `${(at / check.ask.length) * 100}%` }} className="h-full rounded-full bg-primary transition-[width] duration-300" /></div>
+      <p className="mt-9 text-lg text-foreground/65">In the last 2 weeks, how often have you been bothered by this?</p>
+      <h2 ref={head} tabIndex={-1} className="hx mt-3 min-h-[7rem] text-[2rem] leading-[1.12] outline-none sm:text-[3.25rem]">{check.ask[at][0]}</h2>
+      <div className="mt-8 grid gap-3 sm:grid-cols-2">{ANSWERS.map((a, v) => <button key={`${at}-${a[0]}`} type="button" onClick={() => setGiven((g) => [...g, v])} className="h-20 rounded-3xl bg-background px-7 text-left text-xl font-bold transition-colors hover:bg-primary hover:text-primary-foreground">{a[0]}</button>)}</div>
+      <button type="button" onClick={() => (at ? setGiven((g) => g.slice(0, -1)) : leave())} className="mt-8 text-lg font-bold text-primary">Back</button>
     </div>
   );
 }
 
-const BREATH = [[4, ["Breathe in", "Vuta pumzi"]], [4, ["Hold", "Shikilia"]], [6, ["Breathe out", "Toa pumzi"]]] as const;
+const BREATH = [[4, "Breathe in"], [4, "Hold"], [6, "Breathe out"]] as const;
 function Breathing() {
-  const say = useSay();
   const [on, setOn] = useState(false), [step, setStep] = useState(0), [round, setRound] = useState(0);
   const timer = useRef(0);
   useEffect(() => {
@@ -54,35 +51,33 @@ function Breathing() {
     return () => window.clearTimeout(timer.current);
   }, [on, step, round]);
   return (
-    <div className="flex flex-col items-center gap-6 rounded-2xl bg-muted/50 px-5 py-9 sm:flex-row sm:gap-12 sm:px-10">
-      <div className="flex h-52 w-52 shrink-0 items-center justify-center"><div style={{ transform: `scale(${on && step < 2 ? 1 : 0.62})`, transitionDuration: `${on ? BREATH[step][0] : 1}s` }} className="h-52 w-52 rounded-full bg-primary/85 transition-transform ease-in-out motion-reduce:transition-none" /></div>
-      <div className="text-center sm:text-left"><p aria-live="polite" className="font-serif text-3xl font-bold">{on ? say(BREATH[step][1]) : say(["Two minutes to calm down", "Dakika mbili za kutulia"])}</p><p className="mt-2 max-w-md text-[1.0625rem] leading-relaxed text-foreground/80">{on ? say([`Breath ${round + 1} of 10`, `Pumzi ${round + 1} kati ya 10`]) : say(["In for 4, hold for 4, out for 6. Slow breathing out tells the body that it is safe.", "Vuta kwa 4, shikilia kwa 4, toa kwa 6. Kutoa pumzi polepole huuambia mwili kuwa uko salama."])}</p><button type="button" onClick={() => { setOn((v) => !v); setStep(0); setRound(0); }} className="mt-5 h-12 rounded-full bg-primary px-7 text-base font-bold text-primary-foreground">{on ? say(["Stop", "Acha"]) : say(["Start", "Anza"])}</button></div>
-    </div>
+    <section id="breathe" className="scroll-mt-20 bg-[hsl(var(--ink))] py-20 text-white sm:py-32"><div className={cn(wrap, "grid items-center gap-14 lg:grid-cols-2")}>
+      <div><h2 aria-live="polite" className="hx text-[2.6rem] leading-[1.05] sm:text-[4.5rem]">{on ? BREATH[step][1] : "Two minutes to calm down"}</h2><p className="mt-5 max-w-md text-xl leading-relaxed text-white/75">{on ? `Breath ${round + 1} of 10` : "In for 4, hold for 4, out for 6. Slow breathing out tells the body that it is safe."}</p><button type="button" onClick={() => { setOn((v) => !v); setStep(0); setRound(0); }} className={cn(button, "mt-9 h-16 bg-white px-11 text-xl text-[hsl(var(--ink))]")}>{on ? "Stop" : "Start"}</button></div>
+      <div className="flex justify-center"><div className="flex h-72 w-72 items-center justify-center rounded-full bg-white/[0.06] sm:h-96 sm:w-96"><div style={{ transform: `scale(${on && step < 2 ? 1 : 0.5})`, transitionDuration: `${on ? BREATH[step][0] : 1}s` }} className="h-full w-full rounded-full bg-gradient-to-br from-[#5eead4] to-[#0f8f82] transition-transform ease-in-out motion-reduce:transition-none" /></div></div>
+    </div></section>
   );
 }
 
 const HABITS = [
-  [["Sleep", "Usingizi"], ["Go to bed and get up at the same time, also before exams. Put the phone away an hour before.", "Lala na uamke saa ile ile, hata kabla ya mitihani. Weka simu mbali saa moja kabla."]],
-  [["Move", "Fanya mazoezi"], ["Half an hour of walking most days lifts the mood in many people.", "Kutembea nusu saa siku nyingi huinua hisia za watu wengi."]],
-  [["Talk", "Zungumza"], ["Tell one person how you really are. A friend, a parent, a mentor or a religious leader.", "Mwambie mtu mmoja hali yako ya kweli. Rafiki, mzazi, mlezi au kiongozi wa dini."]],
-  [["One small thing", "Jambo moja dogo"], ["Write down the smallest next step of what worries you, and do only that today.", "Andika hatua ndogo inayofuata ya kinachokusumbua, na ufanye hiyo tu leo."]],
-  [["Alcohol and drugs", "Pombe na dawa za kulevya"], ["They calm for an hour and make the next day harder. Ask for help to stop.", "Hutuliza kwa saa moja na kufanya kesho kuwa ngumu zaidi. Omba msaada wa kuacha."]],
-] as const;
+  ["Sleep", "Go to bed and get up at the same time, also before exams. Put the phone away an hour before."],
+  ["Move", "Half an hour of walking most days lifts the mood in many people."],
+  ["Talk", "Tell one person how you really are. A friend, a parent, a mentor or a religious leader."],
+  ["One small thing", "Write down the smallest next step of what worries you, and do only that today."],
+  ["Alcohol and drugs", "They calm for an hour and make the next day harder. Ask for help to stop."],
+];
 
 export default function Wellbeing() {
-  const say = useSay();
-  const [which, setWhich] = useState(CHECKS[0].id);
+  const [which, setWhich] = useState(""), check = CHECKS.find((c) => c.id === which), c = useCountry(), listener = listenerOf(c);
   return (
-    <HealthShell path="/wellbeing" about="mental health" contact={false} title={["Mind and mood", "Afya ya akili"]} lead={["A private two-minute check, a breathing exercise, and people who will listen. Nothing you tick is saved or sent.", "Kipimo cha siri cha dakika mbili, zoezi la kupumua, na watu watakaokusikiliza. Hakuna unachochagua kinachohifadhiwa au kutumwa."]}>
-      <div role="tablist" aria-label={say(["Which check", "Kipimo gani"])} className="mb-5 flex gap-7 border-b border-border">{CHECKS.map((c) => <button key={c.id} type="button" role="tab" aria-selected={which === c.id} onClick={() => setWhich(c.id)} className={cn("-mb-px border-b-4 pb-2.5 font-serif text-[1.45rem] font-bold sm:text-3xl", which === c.id ? "border-primary" : "border-transparent text-foreground/45 hover:text-foreground")}>{say(c.name)}</button>)}</div>
-      {CHECKS.filter((c) => c.id === which).map((c) => <MoodCheck key={c.id} check={c} />)}
-      <H2 id="breathe">{say(["Breathe", "Pumua"])}</H2><div className="mt-4"><Breathing /></div>
-      <H2>{say(["Small things that help", "Mambo madogo yanayosaidia"])}</H2>
-      <dl className="mt-3 divide-y divide-border border-y border-border">{HABITS.map(([h, t]) => <div key={h[0]} className="py-4 sm:grid sm:grid-cols-[12rem_1fr] sm:gap-6"><dt className="text-lg font-bold">{say(h)}</dt><dd className="mt-1 text-[1.0625rem] leading-relaxed text-foreground/85 sm:mt-0">{say(t)}</dd></div>)}</dl>
-      <H2 id="talk">{say(["Someone to talk to", "Mtu wa kuzungumza naye"])}</H2>
-      <p className="mt-3 max-w-3xl text-[1.0625rem] leading-relaxed">{say(["For counselling, call Befrienders Kenya (0722 178 177), ask at your university's counselling office, or see a clinic. Our student consultant can listen and help you find the right place, but is not a counsellor or doctor.", "Kwa ushauri nasaha, piga Befrienders Kenya (0722 178 177), uliza ofisi ya ushauri ya chuo chako, au nenda kliniki. Mshauri wetu mwanafunzi anaweza kukusikiliza na kukuelekeza, lakini si mshauri nasaha wala daktari."])}</p>
-      <div className="mt-5"><ContactButtons text={say(["Hello, I found you on OmpathStudy. I would like to talk to someone.", "Habari, nimekupata kwenye OmpathStudy. Ningependa kuzungumza na mtu."])} /></div>
-      <p className="mt-8 text-base text-muted-foreground">{say(["PHQ-9 and GAD-7 were developed by Drs Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues.", "PHQ-9 na GAD-7 zilitungwa na Madaktari Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke na wenzao. Tafsiri ya Kiswahili ni yetu na haijathibitishwa rasmi."])}</p>
+    <HealthShell path="/wellbeing" about="mental health" contact={false} title={check ? check.name[0] : "How are you, really?"} lead={check ? undefined : "A private two-minute check. Nothing you choose is saved or sent."} hero={check ? <MoodCheck key={check.id} check={check} leave={() => setWhich("")} />
+      : <div className="flex flex-wrap gap-3">{CHECKS.map((x) => <button key={x.id} type="button" onClick={() => setWhich(x.id)} className={cn(solid, "h-16 px-10 text-xl")}>{x.name[0]}</button>)}<a href="#breathe" className={cn(quiet, "h-16 px-10 text-xl")}>Just breathe</a></div>}>
+      <Breathing />
+      <Part title="Small things that help"><dl className="grid gap-x-16 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">{HABITS.map(([h, t]) => <div key={h}><dt className="hx text-[1.75rem] leading-tight">{h}</dt><dd className="mt-3 text-xl leading-relaxed text-foreground/70">{t}</dd></div>)}</dl></Part>
+      <Part soft id="talk" title="Someone to talk to" lead="A free helpline, your university's counselling office or a clinic can help. Our student consultant can listen and help you find the right place, but is not a counsellor or a doctor.">
+        <div className="flex flex-wrap gap-3">{listener && <a href={`tel:${listener[1]}`} className={solid}><Phone className="h-5 w-5" aria-hidden />{listener[0]}: {listener[2]}</a>}<a href={FIND_LISTENER} target="_blank" rel="noopener noreferrer" className={listener ? quiet : solid}>Free helplines by country<ExternalLink className="h-5 w-5" aria-hidden /></a></div>
+        <div className="mt-10"><ContactButtons text="Hello, I found you on OmpathStudy. I would like to talk to someone." /></div>
+        <p className="mt-14 text-base text-foreground/55">PHQ-9 and GAD-7 were developed by Drs Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues.</p>
+      </Part>
     </HealthShell>
   );
 }

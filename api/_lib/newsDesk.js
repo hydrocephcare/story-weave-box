@@ -22,8 +22,8 @@ export function draftPrompt({ kind = "news", audience = "", title, sources, date
   if (kind === "question") return audience === "medics" ? medicPrompt({ title, sources, date }) : questionPrompt({ title, sources, date });
   const guide = kind === "guide", health = kind === "health";
   const needed = wordsNeeded(sources, guide ? "training" : health ? "health" : "");
-  return `You write for a medical education site read by health students and the public in Kenya. Today is ${date}.
-${guide ? `Write a practical, complete guide on: ${title}.` : health ? `Write a complete, practical explainer for the public and for students in Kenya: ${title}.` : `Write a full news explainer about this event: ${title}.`}
+  return `You write for a medical education site read by the public and by health students all over the world. Today is ${date}.
+${guide ? `Write a practical, complete guide on: ${title}.` : health ? `Write a complete, practical explainer for the public and for students, wherever they live: ${title}.` : `Write a full news explainer about this event: ${title}.`}
 
 ${VOICE}
 
@@ -34,16 +34,16 @@ ${guide ? `- Two opening paragraphs that answer the reader's question at once.
 - 6 to 9 headed sections that follow what a reader needs next: who it is for, requirements, steps in order, costs or dates if the sources give them, common mistakes, what to do if it does not work out.
 - At least one table and one list of steps.
 - A last section headed "## Common questions" with four short questions in bold, each followed by its answer.`
-  : health ? `- Two opening paragraphs: what it is, and why it matters to a reader in Kenya.
+  : health ? `- Two opening paragraphs: what it is, and why it matters to the reader.
 - A headed section with the key figures in a table, only from the sources.
 - Headed sections on the causes and who is at risk, the signs to look for, when to go to a health facility at once, how it is found and treated, and how to prevent it.
-- "## What this means for Kenya" with practical advice.
-- "## For medical students" with 250 to 350 words of accurate exam-level teaching: mechanism, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.`
+- "## What this means for you" with practical advice that holds in any country.
+- "## For medical students" with 250 to 350 words of accurate exam-level teaching: mechanism, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO practice.`
   : `- Two opening paragraphs with the facts that matter most.
 - A headed section with the key figures in a table.
 - Headed sections on what is happening and why. Write about the response, or about what is unknown, only if the sources do. Never say that a ministry, society, hospital or official did, said, plans or is expected to do something unless a source says so.
-- "## What this means for Kenya" with practical advice. If the event is far away, say honestly how small the risk is.
-- "## For medical students" with 250 to 350 words of accurate exam-level teaching on the condition or issue: cause, spread, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.
+- "## What this means for you" with practical advice for a reader in any country: who is at risk, who is not, and what to do. Say honestly how small the risk is outside the area.
+- "## For medical students" with 250 to 350 words of accurate exam-level teaching on the condition or issue: cause, spread, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO practice.
 Choose the wording of the other headings to fit this story, so that no two articles look the same.`}
 
 Reply with ONLY one JSON object:
@@ -56,14 +56,14 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}${s.date ? `, ${s.date}` : ""}\n${s
 /** One common question, answered at once and then explained: for a worried reader first, for a student second. */
 export function questionPrompt({ title, sources, date }) {
   const needed = wordsNeeded(sources, "question");
-  return `You answer common health questions for a medical education site read by the public and by health students in Kenya. Today is ${date}.
+  return `You answer common health questions for a medical education site read by the public and by health students all over the world. Today is ${date}.
 Answer this question completely: ${title}
 
 ${VOICE}
 - Stay on this question. Another page explains the rest of the illness, so do not write a general introduction to it.
 - Speak to the reader as "you". Write for someone with no medical training who may be worried: honest, kind, never frightening.
 - Never name a dose of a prescription medicine, never tell the reader to start, stop or change one, and never promise a cure.
-- General teaching may use accepted medical knowledge (WHO, Kenya Ministry of Health), but every figure must be in the sources.
+- General teaching may use accepted medical knowledge (WHO and national guidelines), but every figure must be in the sources.
 - Counts of cases or deaths belong here only when the question needs them. Each one names its country and its date ("By 18 December 2026, ...").
 
 LENGTH: ${needed + 100} to ${needed + 450} words in "body".
@@ -85,11 +85,11 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.title}\n${s.text}`).join("\n\
 /** A question of students and clinicians: the same promise (the answer first), at the level of a ward round. */
 export function medicPrompt({ title, sources, date }) {
   const needed = wordsNeeded(sources, "question");
-  return `You answer the clinical questions that medical students, interns, clinical officers and nurses in Kenya look up most. Today is ${date}.
+  return `You answer the clinical questions that medical students, interns, clinical officers and nurses look up most. Today is ${date}.
 Answer this question completely: ${title}
 
 ${VOICE}
-- The reader knows basic medicine: use the proper terms and explain only the uncommon ones. Follow WHO and Kenya Ministry of Health practice, and say where practice in a small hospital differs from a large one.
+- The reader knows basic medicine: use the proper terms and explain only the uncommon ones. Follow WHO practice, and say where practice in a small hospital differs from a large one.
 - Name drug classes and drugs, but no doses: write that doses follow the national guideline.
 - General teaching may use accepted medical knowledge, but every figure in the text must be in the sources.
 - Counts of cases or deaths belong here only when the question needs them. Each one names its country and its date ("By 18 December 2026, ...").
@@ -181,9 +181,9 @@ export async function growReport(body, env, ask = askGroqDraft) {
   const wants = parts.map((p) => p.kind === "named"
     ? `- One section with the heading "${p.heading}", ${p.words} to ${p.words + 120} words: ${p.how}.`
     : p.kind === "students"
-    ? `- One section with the heading "For medical students", ${p.words} to 400 words: accurate exam-level teaching on the condition or issue in this article: cause, spread or mechanism, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.`
-    : `- ${p.count} new section${p.count > 1 ? "s" : ""}, each ${p.words} to 300 words, on useful things the article does not cover yet, such as general medical background, who is most at risk, how the condition is prevented, or what readers in Kenya can do for themselves. Never add what a ministry, society, hospital or official did, said or plans. Give each its own specific heading.`).join("\n");
-  const answer = await ask(`An article for a medical education site in Kenya needs more parts. Write only these parts:
+    ? `- One section with the heading "For medical students", ${p.words} to 400 words: accurate exam-level teaching on the condition or issue in this article: cause, spread or mechanism, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO practice.`
+    : `- ${p.count} new section${p.count > 1 ? "s" : ""}, each ${p.words} to 300 words, on useful things the article does not cover yet, such as general medical background, who is most at risk, how the condition is prevented, or what readers can do for themselves. Never add what a ministry, society, hospital or official did, said or plans. Give each its own specific heading.`).join("\n");
+  const answer = await ask(`An article for a medical education site with readers all over the world needs more parts. Write only these parts:
 ${wants}
 
 ${VOICE}
@@ -210,7 +210,7 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.title}\n${s.text}`).join("\n\
     report.body = at < 0 ? `${report.body}\n\n${text}` : `${report.body.slice(0, at)}${text}\n\n${report.body.slice(at)}`;
   }
   const more = made.filter((s) => s !== student && !named.some((x) => x.s === s) && !has.has(s.h.toLowerCase())).map((s) => `## ${s.h}\n\n${s.b}`).join("\n\n");
-  if (more) { const at = report.body.search(/^## (?:What this means for Kenya|When to see a doctor|For medical students|Common questions)/m); report.body = at < 0 ? `${report.body}\n\n${more}` : `${report.body.slice(0, at)}${more}\n\n${report.body.slice(at)}`; }
+  if (more) { const at = report.body.search(/^## (?:What this means for (?:Kenya|you)|When to see a doctor|For medical students|Common questions)/m); report.body = at < 0 ? `${report.body}\n\n${more}` : `${report.body.slice(0, at)}${more}\n\n${report.body.slice(at)}`; }
   if (student && !/^## For medical students/m.test(report.body)) report.body += `\n\n## For medical students\n\n${student.b}`;
   const whole = repair(cleanReport(report), sources);
   return { status: 200, data: { report: whole, problems: problemsWith(whole, sources), model: answer.model } };
@@ -218,9 +218,9 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.title}\n${s.text}`).join("\n\
 
 export async function checkReport(body, env, ask = askGeminiReview) {
   const sources = cleanSources(body.sources), report = cleanReport(body.report);
-  const question = report.section === "question" && report.audience === "medics" ? `This page answers the clinical question "${report.title}" for medical students and clinicians. Also flag it if the first paragraph does not answer it directly, if the management is out of order, outdated or against WHO or Kenya Ministry of Health practice, or if a finding that needs urgent action is missing from "Red flags".\n`
+  const question = report.section === "question" && report.audience === "medics" ? `This page answers the clinical question "${report.title}" for medical students and clinicians. Also flag it if the first paragraph does not answer it directly, if the management is out of order, outdated or against WHO practice, or if a finding that needs urgent action is missing from "Red flags".\n`
     : report.section === "question" ? `This page answers the question "${report.title}". Also flag it if the first paragraph does not answer that question directly, if a danger sign that needs urgent care is missing from "When to see a doctor", or if a reader could be harmed by treating at home what needs a clinic.\n` : "";
-  const prompt = `${question}You are the medical editor of a health education site in Kenya. Check this article against its sources and against accepted medical knowledge (WHO, Kenya Ministry of Health).
+  const prompt = `${question}You are the medical editor of a health education site with readers all over the world. Check this article against its sources and against accepted medical knowledge (WHO and national guidelines).
 Today is ${new Date().toISOString().slice(0, 10)}. Dates up to today are in the past, and recent events may be newer than what you know: judge them by the sources. The year and every point named in the title must be the ones the sources give, and a list the article says it reports must be the list in the sources.
 Flag only real errors: a statement about the event that the sources do not support or that contradicts them; a wrong date, place or figure; wrong or unsafe medical teaching; advice that could harm; alarm that the facts do not justify; a claim about a person, organisation, programme or official response that the sources do not make, even a likely one.
 Do not comment on style. Reply with ONLY one JSON object: {"important": true or false (is it worth reading for the public, patients or health students: health news, a research finding, or sound health teaching? false for business, party politics and trivia), "issues": [{"problem": "one sentence", "fix": "one sentence"}]}

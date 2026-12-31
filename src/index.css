@@ -830,3 +830,12 @@ body[data-scroll-locked] [data-floating-helper] { display: none !important; }
 .news-table td { padding: 0.7rem 0.9rem; border-bottom: 1px solid hsl(var(--border)); vertical-align: top; }
 .news-table td:first-child { font-weight: 600; }
 .news-table th:first-child, .news-table td:first-child { padding-left: 0; }
+
+/* The section sites (health, other courses): large, light type with room around it. */
+.hx { font-family: Poppins, "Source Sans 3", system-ui, sans-serif; font-weight: 600; letter-spacing: -0.032em; text-wrap: balance; }
+.hx-soft { background: hsl(168 30% 96%); }
+.dark .hx-soft { background: hsl(0 0% 100% / 0.045); }
+.hx-line { border-color: hsl(195 20% 11% / 0.1); }
+.dark .hx-line { border-color: hsl(0 0% 100% / 0.12); }
+.site-health .news-body h2, .site-health .news-body h3 { font-family: Poppins, "Source Sans 3", system-ui, sans-serif; font-weight: 600; letter-spacing: -0.025em; }
+@media print { .site-frame { display: none; } }

@@ -19,6 +19,7 @@ const ShareYourStory = lazy(() => import("./pages/ShareYourStory"));
 const WrapPage = lazy(() => import("./pages/WrapPage"));
 const News = lazy(() => import("./pages/News"));
 const Questions = lazy(() => import("./pages/Questions"));
+const CoursesHome = lazy(() => import("./pages/CoursesHome"));
 const HealthHub = lazy(() => import("./pages/health/HealthHub"));
 const SymptomChecker = lazy(() => import("./pages/health/SymptomChecker"));
 const FirstAid = lazy(() => import("./pages/health/FirstAid"));
@@ -50,7 +51,11 @@ import PurchaseResume from "@/components/PurchaseResume";
 import { Loader2 } from "lucide-react";
 import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import LearnerProfileGate from "@/components/LearnerProfileGate";
-import KiswahiliStrip from "@/components/health/KiswahiliStrip";
+import { HealthFooter, HealthHeader } from "@/components/health/HealthFrame";
+import { CoursesFooter, CoursesHeader } from "@/components/CoursesFrame";
+import SiteLinks from "@/components/SiteLinks";
+import { hereSite, openSite } from "@/lib/here";
+import { siteOf } from "@/lib/hosts.js";
 import AccessibilityTools from "@/components/AccessibilityTools";
 import PageQualityMonitor from "@/components/PageQualityMonitor";
 import { AdminRoute, SignedInRoute, StudentRoute } from "@/components/AccessRoute";
@@ -292,7 +297,8 @@ const AnimatedRoutes = () => {
       <main className="relative isolate min-h-[100svh]">
         <Suspense fallback={<RouteLoader />}>
           <Routes location={location}>
-            <Route path="/" element={inApp ? <AppHome /> : <Index />} />
+            <Route path="/" element={inApp ? <AppHome /> : hereSite === "health" ? <HealthHub /> : hereSite === "courses" ? <CoursesHome /> : <Index />} />
+            <Route path="/courses" element={<CoursesHome />} />
             {/* the Android app's own tabs; on the web they lead to the matching pages */}
             <Route path="/practice" element={inApp ? <AppPractice /> : <Navigate to="/mcqs" replace />} />
             <Route path="/me" element={inApp ? <AppMe /> : <Navigate to="/account" replace />} />
@@ -509,6 +515,13 @@ const AIPage = lazy(() => import("@/pages/OmpathAIPage"));
 
 const AdminPage = ({ children }: { children: React.ReactNode }) => <AdminRoute><AdminShell>{children}</AdminShell></AdminRoute>;
 
+/** Which site the page on screen belongs to. On our own addresses the address decides; on a preview the page does. */
+const useSite = () => { const { pathname } = useLocation(); return inApp ? "study" : pathname === "/" && hereSite ? hereSite : siteOf(pathname); };
+/** Study tools that only belong beside study pages. Health and the other courses stay free of them. */
+const StudyOnly = ({ children }: { children: React.ReactNode }) => (useSite() === "study" ? <>{children}</> : null);
+const Header = () => { const site = useSite(); return site === "health" ? <HealthHeader /> : site === "courses" ? <CoursesHeader /> : <Navbar />; };
+const Footer = () => { const site = useSite(); return site === "health" ? <HealthFooter /> : site === "courses" ? <CoursesFooter /> : <SiteFooter />; };
+
 const App = () => {
   return (
   <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
@@ -521,32 +534,32 @@ const App = () => {
             <MaintenanceGate>
             <ScrollToTop />
             <ReturnToNote />
-            {!inApp && <ScrollProgressBar />}
+            <SiteLinks />
+            {!inApp && <StudyOnly><ScrollProgressBar /></StudyOnly>}
             {!inApp && <BackToTopButton />}
             <ContentProtection />
-            <PurchaseResume />
-            <LearnerProfileGate />
+            {!openSite && <PurchaseResume />}
+            <StudyOnly><LearnerProfileGate /></StudyOnly>
             <AccessibilityTools />
             <Later><TopicPeekHost /></Later>
             <PageQualityMonitor />
-            <AnnouncementBar />
-            <Later><ContestStrip /></Later>
+            <StudyOnly><AnnouncementBar /></StudyOnly>
+            <StudyOnly><Later><ContestStrip /></Later></StudyOnly>
             <SearchGate />
             <UpdateNotifier />
-            <ReminderWatcher />
+            <StudyOnly><ReminderWatcher /></StudyOnly>
             <ImageLightbox />
             <AccountSync />
-            <SelectionAsk />
+            <StudyOnly><SelectionAsk /></StudyOnly>
             <TrackWatcher />
             <AiFailureWatcher />
             <AIGate />
-            <AIPill />
-            {inApp ? <Suspense fallback={<div className="h-14 bg-[hsl(174,62%,22%)]" />}><AppFrame /></Suspense> : <Navbar />}
-            <KiswahiliStrip />
-            {!inApp && <DailyReminder />}
+            <StudyOnly><AIPill /></StudyOnly>
+            {inApp ? <Suspense fallback={<div className="h-14 bg-[hsl(174,62%,22%)]" />}><AppFrame /></Suspense> : <Header />}
+            {!inApp && <StudyOnly><DailyReminder /></StudyOnly>}
             <AnimatedRoutes />
             <AdminCopilotGate />
-            {!inApp && <SiteFooter />}
+            {!inApp && <Footer />}
             </MaintenanceGate>
           </BrowserRouter>
         </TooltipProvider>

@@ -8,11 +8,9 @@ export default async function handler(req, res) {
       "Disallow: /contests/*/register","Disallow: /contests/*/lobby","Disallow: /contests/*/round/","Disallow: /contests/*/progress","Disallow: /contests/*/certificate/",
       "Disallow: /*?file=","Disallow: /*&file=","Disallow: /*?write=","Disallow: /*?tab=","Disallow: /*?trim=","Disallow: /login","Disallow: /search","Disallow: /auth/",
       "Sitemap: https://www.ompathstudy.com/sitemap.xml","Sitemap: https://www.ompathstudy.com/topics-sitemap.xml","Sitemap: https://www.ompathstudy.com/library-sitemap.xml",
-      "Sitemap: https://www.ompathstudy.com/stories-sitemap.xml","Sitemap: https://www.ompathstudy.com/news-sitemap.xml","Sitemap: https://www.ompathstudy.com/questions-sitemap.xml",
+      "Sitemap: https://www.ompathstudy.com/stories-sitemap.xml","Sitemap: https://health.ompathstudy.com/sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/image-sitemap.xml","Sitemap: https://www.ompathstudy.com/dental-sitemap.xml",
-      "Sitemap: https://www.ompathstudy.com/it-sitemap.xml","Sitemap: https://www.ompathstudy.com/business-sitemap.xml",
-      "Sitemap: https://www.ompathstudy.com/hospitality-sitemap.xml","Sitemap: https://www.ompathstudy.com/social-sitemap.xml",
-      "Sitemap: https://www.ompathstudy.com/science-sitemap.xml","Sitemap: https://www.ompathstudy.com/research-sitemap.xml","Sitemap: https://www.ompathstudy.com/contributed-sitemap.xml","Sitemap: https://www.ompathstudy.com/feed.xml",
+      "Sitemap: https://courses.ompathstudy.com/sitemap.xml","Sitemap: https://www.ompathstudy.com/research-sitemap.xml","Sitemap: https://www.ompathstudy.com/contributed-sitemap.xml","Sitemap: https://www.ompathstudy.com/feed.xml",
       "","User-agent: Google-Extended","Disallow: /","",
       "User-agent: GPTBot","Disallow: /",
       "User-agent: CCBot","Disallow: /","User-agent: ClaudeBot","Disallow: /","User-agent: anthropic-ai","Disallow: /",
@@ -36,18 +34,12 @@ ${sections.map((file) => `  <sitemap>\n    <loc>https://www.ompathstudy.com/site
     <loc>https://www.ompathstudy.com/stories-sitemap.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://www.ompathstudy.com/news-sitemap.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>https://www.ompathstudy.com/questions-sitemap.xml</loc>
-  </sitemap>
-  <sitemap>
     <loc>https://www.ompathstudy.com/library-sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://www.ompathstudy.com/image-sitemap.xml</loc>
   </sitemap>
-${["dental", "it", "business", "hospitality", "social", "science"].map((name) => `  <sitemap>\n    <loc>https://www.ompathstudy.com/${name}-sitemap.xml</loc>\n  </sitemap>`).join("\n")}
+${["dental"].map((name) => `  <sitemap>\n    <loc>https://www.ompathstudy.com/${name}-sitemap.xml</loc>\n  </sitemap>`).join("\n")}
 </sitemapindex>`;
 
   res.setHeader("Content-Type", "application/xml; charset=utf-8");

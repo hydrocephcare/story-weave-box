@@ -15,6 +15,7 @@ import { openAI } from "@/lib/aiEvents";
 import { loadAnswers, loadSeo, type PaperSeo } from "@/lib/dentalAnswers";
 import { answerUnits } from "@/lib/dentalKeys";
 import { DONE, SAVED, getRatings, inList, setRatings, toggleList, type Rating } from "@/lib/dentalStore";
+import { addressOf } from "@/lib/hosts.js";
 import { SECTIONS, useSection } from "@/lib/sections";
 import { PAPER_INDEX, loadPaper, paperPath, questionCount, totalMarks, type DentalPaper, type PaperItem, type PaperPart } from "@/lib/dentalPapers";
 
@@ -99,7 +100,7 @@ export default function DentalPaperPage() {
   }, [left === null, left === 0]); // eslint-disable-line react-hooks/exhaustive-deps
   const rate = (k: string, r: Rating) => setRatingsState((p) => { const n = { ...p, [k]: p[k] === r ? undefined : r }; setRatings(slug, n); return n; });
   const toggle = (k: string) => locked ? setPayOpen(true) : setShown((p) => { const n = new Set(p); if (n.has(k)) n.delete(k); else n.add(k); return n; });
-  const share = async () => { const data = { title: paper?.title ?? "Past paper", url: `${SITE}/${S}/papers/${slug}` }; try { if (navigator.share) await navigator.share(data); else await navigator.clipboard.writeText(data.url); } catch { /* cancelled */ } };
+  const share = async () => { const data = { title: paper?.title ?? "Past paper", url: addressOf(`/${S}/papers/${slug}`) }; try { if (navigator.share) await navigator.share(data); else await navigator.clipboard.writeText(data.url); } catch { /* cancelled */ } };
 
   const items = useMemo(() => (paper ? paper.pages.flatMap((pg) => pg.items) : []), [paper]);
   const units = useMemo(() => items.filter((it) => it.t === "q").flatMap((it) => answerUnits(it).map((u, i) => ({ ...u, text: it.parts?.length ? `${it.text} ${it.parts[i]?.l ?? ""}) ${it.parts[i]?.text ?? ""}`.replace(/\s+/g, " ").trim() : it.text }))), [items]);
@@ -121,9 +122,9 @@ export default function DentalPaperPage() {
   const newer = at > 0 ? unitPapers[at - 1] : null, older = at >= 0 && at < unitPapers.length - 1 ? unitPapers[at + 1] : null;
   const progs = (paper.programmes?.length ? paper.programmes : [paper.programme]).filter(Boolean).join(" · ");
   const desc = (seo?.description || `${paper.unitTitle} (${paper.unitCode}) ${paper.sitting || "exam"} past paper${when ? `, ${when}` : ""}: ${q} questions${marks ? `, ${marks} marks` : ""}, set out question by question with model answers.`).replace(/\s+/g, " ");
-  const url = `${SITE}/${S}/papers/${paper.slug}`;
+  const url = addressOf(`/${S}/papers/${paper.slug}`);
   const graph: unknown[] = [
-    { "@type": "BreadcrumbList", itemListElement: [[secName, `${SITE}/${S}`], [paper.category || "Past papers", `${SITE}/${S}/category/${catSlug}`], [paper.unitTitle, `${SITE}/${S}/units/${paper.unitSlug}`], [paper.title, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
+    { "@type": "BreadcrumbList", itemListElement: [[secName, addressOf(`/${S}`)], [paper.category || "Past papers", addressOf(`/${S}/category/${catSlug}`)], [paper.unitTitle, addressOf(`/${S}/units/${paper.unitSlug}`)], [paper.title, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
     { "@type": "LearningResource", name: paper.title, description: desc, educationalLevel: progs, inLanguage: "en", learningResourceType: "Exam paper", keywords: seo?.keywords?.join(", "), about: seo?.topics, isAccessibleForFree: true, publisher: { "@type": "Organization", name: "Ompath Study", url: SITE }, url },
   ];
   const faq = units.filter((u) => answers[u.key]).slice(0, 10).map((u) => ({ "@type": "Question", name: u.text.slice(0, 300), acceptedAnswer: { "@type": "Answer", text: plain(answers[u.key]).slice(0, 700) } }));

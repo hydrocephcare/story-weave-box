@@ -72,13 +72,13 @@ function same(a, b) {
   return (close >= 0.6 && shared >= 3) || (illness && place && !elsewhere && (shared >= 1 || a.counties.length > 0));
 }
 
-/** Points for how much a story matters to a reader in Kenya. */
+/** Points for how much a story matters to readers, who live all over the world. Where it happened counts for little; what happened counts for much. */
 export function weigh(group) {
   const text = group.map((i) => `${i.title}. ${i.text}`).join(" ");
   const kenya = group.some((i) => i.kenya);
   const sites = new Set(group.map((i) => i.source)).size;
   let n = 0;
-  if (kenya) n += 30; else if (group.some((i) => i.places.some((p) => NEAR.includes(p)))) n += 16; else if (group.some((i) => i.region === "africa")) n += 10;
+  n += kenya || group.some((i) => i.region === "world") ? 20 : 16;
   if (group.some((i) => i.counties.length) && kenya) n += 6;
   if (/\b(outbreak|epidemic|pandemic|declare[sd]?|emergency|alert)\b/i.test(text)) n += 22;
   if (/\b(killed|deaths?|died|dead|fatal)\b/i.test(text)) n += 8;

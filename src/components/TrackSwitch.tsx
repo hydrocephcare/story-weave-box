@@ -3,6 +3,8 @@ import { useNavigate } from "react-router-dom";
 import { Check, ChevronDown, GraduationCap } from "lucide-react";
 import { chooseTrack, useTrack, type Track } from "@/lib/courseTrack";
 import { SECTIONS } from "@/lib/sections";
+import { hereSite } from "@/lib/here";
+import { elsewhere } from "@/lib/hosts.js";
 
 const LABELS: [Track, string, string][] = [["medicine", "MBChB", "Medicine and Surgery"], ...SECTIONS.map((s) => [s.slug as Track, s.name, s.title] as [Track, string, string])];
 
@@ -13,7 +15,11 @@ export default function TrackSwitch({ className = "", dark = true, onSwitch }: {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   // the menu and the page change in one transition: the old page stays on screen until the new one is ready, so nothing flashes or bounces back
-  const go = (t: Track) => { setOpen(false); if (t === track) return; startTransition(() => { chooseTrack(t); navigate(t === "medicine" ? "/" : `/${t}`); }); onSwitch?.(); };
+  const go = (t: Track) => { setOpen(false); if (t === track) return;
+    // a course with a site of its own opens there; this site stays on medicine
+    const there = hereSite && t !== "medicine" ? elsewhere(hereSite, `/${t}`) : null;
+    if (there) { window.location.assign(there); return; }
+    startTransition(() => { chooseTrack(t); navigate(t === "medicine" ? "/" : `/${t}`); }); onSwitch?.(); };
   useEffect(() => {
     if (!open) return;
     const close = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };

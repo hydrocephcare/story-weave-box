@@ -1,48 +1,51 @@
-import { useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
-import HealthShell, { H2 } from "@/components/health/HealthShell";
+import { useRef, useState } from "react";
+import { useSearchParams } from "react-router-dom";
+import HealthShell, { Part, field } from "@/components/health/HealthShell";
 import { LABS as LIST, LAB_GROUPS, rangeIn, rangeText, readLab } from "@/health/labs.js";
-import { useSay } from "@/health/lang";
 import { cn } from "@/lib/utils";
 
 type Pair = readonly [string, string];
 type Lab = { id: string; group: string; name: Pair; unit: string; other?: [string, number]; f: number[]; m: number[]; what: Pair; low: Pair | null; high: Pair | null };
 const LABS = LIST as unknown as Lab[], GROUPS = Object.entries(LAB_GROUPS) as unknown as [string, Pair][];
-const field = "mt-1.5 h-14 w-full rounded-xl border border-border bg-card px-4 text-lg font-normal outline-none focus:border-primary";
 const number = (s: string) => { const v = Number(s.replace(",", ".")); return s.trim() !== "" && Number.isFinite(v) && v >= 0 ? v : null; };
+/** Where a value stands on a bar whose middle part is the usual range. 0 to 100. */
+export function placeOnBar(value: number, [lo, hi]: number[]) {
+  const top = hi >= 99 && lo > 0 && (hi === 99 || hi === 999) ? lo * 2 : hi;
+  if (value < lo) return Math.max(3, (value / lo) * 30);
+  if (value <= top) return 30 + ((value - lo) / (top - lo || 1)) * 40;
+  return hi !== top ? 70 : Math.min(97, 70 + ((value - top) / top) * 30);
+}
 
-/** A laboratory report in plain words: choose the test, type the number, read what it means. */
+/** A laboratory report in plain words: choose the test, type the number, see where it stands. */
 export default function LabResults() {
-  const say = useSay(), [params, setParams] = useSearchParams();
+  const [params, setParams] = useSearchParams(), top = useRef<HTMLDivElement>(null);
   const lab = LABS.find((l) => l.id === params.get("test")) ?? LABS[0];
   const [sex, setSex] = useState("f"), [typed, setTyped] = useState(""), [lo, setLo] = useState(""), [hi, setHi] = useState(""), [other, setOther] = useState(false);
-  const unit = other && lab.other ? lab.other[0] : lab.unit;
-  const value = number(typed), a = number(lo), b = number(hi), r = value === null ? null : readLab(lab, value, sex, a !== null && b !== null ? [a, b] : null, unit), own = a !== null && b !== null && b > a ? [a, b] : null;
+  const unit = other && lab.other ? lab.other[0] : lab.unit, value = number(typed), a = number(lo), b = number(hi), own = a !== null && b !== null && b > a ? [a, b] : null;
+  const r = value === null ? null : readLab(lab, value, sex, own, unit), range = own ?? rangeIn(lab, sex, unit);
   const choose = (id: string) => { setParams({ test: id }, { replace: true }); setOther(false); setTyped(""); setLo(""); setHi(""); };
-  const differs = lab.f.join() !== lab.m.join(), why = r?.state === "low" ? lab.low : r?.state === "high" ? lab.high : null;
+  const why = r?.state === "low" ? lab.low : r?.state === "high" ? lab.high : null;
   return (
-    <HealthShell path="/lab-results" about="a laboratory result" title={["Understand your test results", "Elewa matokeo ya vipimo vyako"]} lead={["Take the paper from the laboratory, choose the test and type the number. For adults who are not pregnant. Nothing is saved or sent.", "Chukua karatasi ya maabara, chagua kipimo na uandike namba. Kwa watu wazima wasio na ujauzito. Hakuna kinachohifadhiwa au kutumwa."]}>
-      <div className="grid gap-7 lg:grid-cols-2 lg:gap-12">
-        <div className="grid content-start gap-5 sm:grid-cols-2">
-          <label className="block text-base font-bold sm:col-span-2">{say(["Test", "Kipimo"])}<select value={lab.id} onChange={(e) => choose(e.target.value)} className={field}>{GROUPS.map(([g, n]) => <optgroup key={g} label={say(n)}>{LABS.filter((l) => l.group === g).map((l) => <option key={l.id} value={l.id}>{say(l.name)}</option>)}</optgroup>)}</select></label>
-          <label className="block text-base font-bold">{say(["Your number", "Namba yako"])}{!lab.other && <span className="font-normal text-muted-foreground"> ({lab.unit})</span>}<input inputMode="decimal" value={typed} onChange={(e) => setTyped(e.target.value)} className={field} /></label>
-          {lab.other && <label className="block text-base font-bold">{say(["Unit on your paper", "Kipimo kwenye karatasi yako"])}<select value={unit} onChange={(e) => setOther(e.target.value !== lab.unit)} className={field}><option>{lab.unit}</option><option>{lab.other[0]}</option></select></label>}
-          {differs && <label className="block text-base font-bold">{say(["Woman or man", "Mwanamke au mwanaume"])}<select value={sex} onChange={(e) => setSex(e.target.value)} className={field}><option value="f">{say(["Woman", "Mwanamke"])}</option><option value="m">{say(["Man", "Mwanaume"])}</option></select></label>}
-          <fieldset className="sm:col-span-2"><legend className="text-base font-bold">{say(["Range printed on your paper, if there is one", "Kiwango kilichoandikwa kwenye karatasi yako, kama kipo"])}</legend><div className="flex items-center gap-3"><input aria-label={say(["From", "Kutoka"])} inputMode="decimal" value={lo} onChange={(e) => setLo(e.target.value)} className={field} /><span>{say(["to", "hadi"])}</span><input aria-label={say(["To", "Hadi"])} inputMode="decimal" value={hi} onChange={(e) => setHi(e.target.value)} className={field} /></div></fieldset>
+    <HealthShell path="/lab-results" about="a laboratory result" title="What does my result mean?" lead="For adults who are not pregnant. Nothing you type is saved or sent." hero={
+      <div ref={top} className="grid scroll-mt-28 overflow-hidden rounded-[2rem] bg-background shadow-[0_30px_80px_-40px_rgb(6_40_38/0.4)] lg:grid-cols-[1fr_1.15fr]">
+        <div className="space-y-6 px-7 py-9 sm:px-11 sm:py-12">
+          <label className="block text-lg font-bold">Test<select value={lab.id} onChange={(e) => choose(e.target.value)} className={field}>{GROUPS.map(([g, n]) => <optgroup key={g} label={n[0]}>{LABS.filter((l) => l.group === g).map((l) => <option key={l.id} value={l.id}>{l.name[0]}</option>)}</optgroup>)}</select></label>
+          <div className="grid grid-cols-[1fr_auto] items-end gap-4"><label className="block text-lg font-bold">Your number<input inputMode="decimal" value={typed} onChange={(e) => setTyped(e.target.value)} className={cn(field, "hx h-24 text-[2.75rem] font-semibold")} /></label>
+            {lab.other ? <label className="block text-lg font-bold"><span className="sr-only">Unit on your paper</span><select value={unit} onChange={(e) => setOther(e.target.value !== lab.unit)} className={cn(field, "h-24")}><option>{lab.unit}</option><option>{lab.other[0]}</option></select></label> : <span className="pb-8 text-xl text-foreground/60">{lab.unit}</span>}</div>
+          {lab.f.join() !== lab.m.join() && <div role="group" aria-label="Woman or man" className="flex gap-2">{[["f", "Woman"], ["m", "Man"]].map(([k, l]) => <button key={k} type="button" aria-pressed={sex === k} onClick={() => setSex(k)} className={cn("h-12 rounded-full px-7 text-lg font-bold", sex === k ? "bg-primary text-primary-foreground" : "bg-foreground/[0.06]")}>{l}</button>)}</div>}
+          <details><summary className="cursor-pointer text-lg font-bold text-primary">Use the range printed on my paper</summary><div className="flex items-center gap-4"><input aria-label="From" inputMode="decimal" value={lo} onChange={(e) => setLo(e.target.value)} className={field} /><span className="text-lg">to</span><input aria-label="To" inputMode="decimal" value={hi} onChange={(e) => setHi(e.target.value)} className={field} /></div></details>
         </div>
-        <div aria-live="polite" className={cn("rounded-2xl px-6 py-7 text-white sm:px-8", !r ? "bg-[hsl(var(--ink))]" : r.state === "normal" ? "bg-[#14532d]" : r.now ? "bg-[#8f1d1d]" : "bg-[#8a5a00]")}>
-          <p className="text-lg font-bold text-white/85">{say(lab.name)}</p>
-          {r ? <p className="mt-1 font-serif text-[2.2rem] font-bold leading-tight">{r.state === "normal" ? say(["In the usual range", "Ndani ya kiwango cha kawaida"]) : r.state === "low" ? say(["Below the usual range", "Chini ya kiwango cha kawaida"]) : say(["Above the usual range", "Juu ya kiwango cha kawaida"])}</p> : <p className="mt-1 font-serif text-[1.7rem] font-bold leading-snug">{say(lab.what)}</p>}
-          <p className="mt-2 text-lg">{say(["Usual range", "Kiwango cha kawaida"])}: {say(rangeText(own ?? rangeIn(lab, sex, unit)))} {unit}</p>
-          {r?.now && <p className="mt-4 rounded-lg bg-white px-4 py-3 text-lg font-bold text-[#8f1d1d]">{say(["This is far from normal. See a doctor today, and at once if you feel ill.", "Hii iko mbali na kawaida. Muone daktari leo, na mara moja ukihisi mgonjwa."])}</p>}
-          {r && <p className="mt-4 text-[1.125rem] leading-relaxed">{r.state === "normal" ? say(lab.what) : say(why ?? ["This is seldom a problem. Show the paper to the person who asked for the test.", "Hii mara chache ni tatizo. Onyesha karatasi kwa aliyeomba kipimo."])}</p>}
+        <div aria-live="polite" className={cn("flex flex-col justify-center px-7 py-10 text-white transition-colors sm:px-12 sm:py-14", !r ? "bg-[hsl(var(--ink))]" : r.state === "normal" ? "bg-[#0f5c46]" : r.now ? "bg-[#a32620]" : "bg-[#8a5a00]")}>
+          <p className="text-lg font-semibold text-white/75">{lab.name[0]}</p>
+          <p className="hx mt-2 text-[2rem] leading-[1.12] sm:text-[2.75rem]">{!r ? lab.what[0] : r.state === "normal" ? "In the usual range" : r.state === "low" ? "Below the usual range" : "Above the usual range"}</p>
+          <div className="relative mt-12" aria-hidden><div className="flex h-3 overflow-hidden rounded-full"><span className="w-[30%] bg-white/20" /><span className="w-[40%] bg-white/70" /><span className="w-[30%] bg-white/20" /></div>{value !== null && <span style={{ left: `${placeOnBar(value, range)}%` }} className="absolute -top-2.5 h-8 w-8 -translate-x-1/2 rounded-full border-[6px] border-white bg-[hsl(var(--ink))] shadow-lg transition-[left] duration-500" />}</div>
+          <p className="mt-6 text-lg">Usual range: {rangeText(range)[0]} {unit}</p>
+          {r?.now && <p className="mt-6 rounded-2xl bg-white px-6 py-4 text-xl font-bold text-[#a32620]">This is far from normal. See a doctor today, and at once if you feel ill.</p>}
+          {r && <p className="mt-6 text-xl leading-relaxed text-white/95">{r.state === "normal" ? lab.what[0] : (why ?? ["This is seldom a problem. Show the paper to the person who asked for the test."])[0]}</p>}
         </div>
-      </div>
-      <H2>{say(["Before you worry about one number", "Kabla ya kuogopa namba moja"])}</H2>
-      <ul className="mt-3 max-w-3xl space-y-3 text-[1.125rem] leading-relaxed">{([["One healthy person in twenty is a little outside the usual range.", "Mtu mmoja mwenye afya kati ya ishirini huwa nje kidogo ya kiwango."], ["Children, pregnant women and older people have other ranges.", "Watoto, wajawazito na wazee wana viwango tofauti."], ["Do not start or stop a medicine because of a number. Take the paper to the person who asked for the test.", "Usianze wala kuacha dawa kwa sababu ya namba. Peleka karatasi kwa aliyeomba kipimo."]] as [string, string][]).map((t) => <li key={t[0]} className="flex gap-3"><span className="mt-[0.7rem] h-2 w-2 shrink-0 rounded-full bg-primary" aria-hidden />{say(t)}</li>)}</ul>
-      <H2>{say(["All tests", "Vipimo vyote"])}</H2>
-      <div className="mt-4 gap-x-12 sm:columns-2">{GROUPS.map(([g, n]) => <section key={g} className="mb-7 break-inside-avoid"><h3 className="border-b-2 border-foreground pb-1.5 text-lg font-bold">{say(n)}</h3><ul>{LABS.filter((l) => l.group === g).map((l) => <li key={l.id} className="border-b border-border"><Link to={`/lab-results?test=${l.id}`} onClick={() => { choose(l.id); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="flex items-baseline justify-between gap-4 py-2.5 hover:text-primary"><span className="font-semibold">{say(l.name)}</span><span className="text-right text-base text-muted-foreground">{say(rangeText(l.f))} {l.unit}</span></Link></li>)}</ul></section>)}</div>
-      <p className="text-base text-muted-foreground">{say(["Where women and men differ, the list shows the range for women.", "Pale wanawake na wanaume wanapotofautiana, orodha inaonyesha kiwango cha wanawake."])}</p>
+      </div>}>
+      <Part title="Before you worry about one number"><ul className="grid gap-12 text-xl leading-relaxed md:grid-cols-3 md:gap-16">{["One healthy person in twenty is a little outside the usual range.", "Children, pregnant women and older people have other ranges.", "Never start or stop a medicine because of a number. Take the paper to the person who asked for the test."].map((t) => <li key={t}>{t}</li>)}</ul></Part>
+      <Part soft title="All tests" lead="Usual ranges for adults. Where women and men differ, this is the range for women."><div className="gap-x-16 sm:columns-2 lg:columns-3">{GROUPS.map(([g, n]) => <section key={g} className="mb-12 break-inside-avoid"><h3 className="hx text-[1.6rem]">{n[0]}</h3><ul className="mt-3">{LABS.filter((l) => l.group === g).map((l) => <li key={l.id}><button type="button" onClick={() => { choose(l.id); top.current?.scrollIntoView({ behavior: "smooth", block: "start" }); }} className="flex w-full items-baseline justify-between gap-4 py-2.5 text-left text-lg hover:text-primary"><span className="font-semibold">{l.name[0]}</span><span className="text-right text-base text-foreground/60">{rangeText(l.f)[0]} {l.unit}</span></button></li>)}</ul></section>)}</div></Part>
     </HealthShell>
   );
 }

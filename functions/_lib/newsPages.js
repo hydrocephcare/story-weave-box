@@ -46,8 +46,8 @@ export function faq(content) {
 export function newsListPage(rows, section) {
   const named = SECTIONS[section] ? section : "";
   const list = rows.map((r) => ({ r, info: readNewsTags(r.tags) })).filter((x) => x.info && (!named || x.info.section === named));
-  const heading = named === "training" ? "Medical training in Kenya" : named === "health" ? "Health guides for Kenya" : named ? `Health news: ${SECTIONS[named]}` : "Health news for Kenya and the world";
-  const description = named === "health" ? "Common conditions explained in plain language: causes, signs, when to seek care, treatment and prevention." : named === "training" ? "Medical schools, entry requirements, internship, licensing and careers in Kenya." : "Outbreaks, health policy and medical training in Kenya, Africa and the world, explained in plain language for students and the public.";
+  const heading = named === "training" ? "Medical training and careers" : named === "health" ? "Health guides" : named ? `Health news: ${SECTIONS[named]}` : "World health news, explained";
+  const description = named === "health" ? "Common conditions explained in plain language: causes, signs, when to seek care, treatment and prevention." : named === "training" ? "Medical schools, entry requirements, internship, licensing and careers." : "Outbreaks, health policy and medical training around the world, explained in plain language.";
   const canonical = `${ORIGIN}/news${named ? `?section=${named}` : ""}`;
   const body = `<main><h1>${heading}</h1><p>${description}</p><nav>${Object.entries(SECTIONS).map(([k, v]) => `<a href="/news?section=${k}">${v}</a>`).join(" ")} <a href="/stories">Student stories</a></nav>${list.slice(0, 60).map(({ r }) => `<article><h2><a href="/news/${esc(r.slug)}">${esc(r.title)}</a></h2><p>${esc(r.meta_description)}</p></article>`).join("")}`;
   return { title: `${heading} | OmpathStudy`, description, canonical, body, schema: { "@context": "https://schema.org", "@type": "CollectionPage", name: heading, url: canonical, description, publisher } };

@@ -28,6 +28,25 @@ async function guestAuthorization(): Promise<string> {
 const json = (status: number, body: unknown) =>
   new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
 
+/**
+ * The health and courses sites have no sign-in, and the Data API answers browsers on the main address only. Their pages ask here instead,
+ * always as a guest: a token sent along is ignored, so nothing private can be read this way.
+ */
+export async function handleGuestData(request: Request): Promise<Response> {
+  const url = new URL(request.url), table = url.pathname.replace(/^\/api\/guest-data\//, ""), call = /^rpc\/[a-z0-9_]+$/.test(table);
+  const reads = request.method === "GET" || request.method === "HEAD";
+  if (!call && !/^[a-z0-9_]+$/.test(table)) return json(404, { message: "Unknown list." });
+  if (!reads && !(call && request.method === "POST")) return json(405, { message: "Reads only." });
+  try {
+    const headers = new Headers({ authorization: await guestAuthorization() });
+    for (const name of ["accept", "content-type", "accept-profile", "content-profile", "range", "range-unit", "prefer"]) { const value = request.headers.get(name); if (value) headers.set(name, value); }
+    const answer = await fetch(`${UPSTREAM}/${table}${url.search}`, { method: request.method, headers, body: reads ? undefined : await request.text(), signal: AbortSignal.timeout(9000) });
+    const out = new Headers({ "Cache-Control": "no-store", "Content-Type": answer.headers.get("content-type") || "application/json" }), range = answer.headers.get("content-range");
+    if (range) out.set("content-range", range);
+    return new Response(answer.body, { status: answer.status, headers: out });
+  } catch { return json(503, { message: "Data API unavailable." }); }
+}
+
 export async function handleDataApiCache(request: Request, waitUntil?: (work: Promise<unknown>) => void): Promise<Response> {
   if (request.method !== "GET") return json(405, { message: "Reads only." });
   const url = new URL(request.url);

@@ -1,9 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ChevronRight, ExternalLink, Search, X } from "lucide-react";
-import HealthShell, { H2 } from "@/components/health/HealthShell";
+import { ArrowRight, ExternalLink, Search, X } from "lucide-react";
+import HealthShell, { More, Part, solid, wrap } from "@/components/health/HealthShell";
 import { MEDICINES, bestLabel, knownDanger, labelParts, labelUrl, mentions } from "@/health/medicines.js";
-import { useSay } from "@/health/lang";
 import { QUESTIONS_CATEGORY, newsPath, useNews } from "@/lib/news";
 import { cn } from "@/lib/utils";
 
@@ -19,21 +18,19 @@ function loadLabel(m: Medicine) {
 }
 
 function PickMedicine({ chosen, add }: { chosen: Medicine[]; add: (m: Medicine) => void }) {
-  const say = useSay();
-  const [q, setQ] = useState("");
-  const t = q.trim().toLowerCase();
-  const hits = t ? MEDICINES.filter((m) => !chosen.includes(m) && (m.name.toLowerCase().includes(t) || m.us.includes(t))).slice(0, 7) : [];
+  const [q, setQ] = useState(""), t = q.trim().toLowerCase();
+  const hits = t ? MEDICINES.filter((m) => !chosen.includes(m) && (m.name.toLowerCase().includes(t) || m.us.includes(t))).slice(0, 6) : [];
   return (
-    <div className="relative max-w-xl">
-      <label className="flex h-14 items-center gap-3 rounded-full border border-border bg-card px-5 focus-within:border-primary"><Search className="h-5 w-5 shrink-0 text-muted-foreground" aria-hidden /><span className="sr-only">{say(["Add a medicine", "Ongeza dawa"])}</span><input value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && hits[0]) { add(hits[0]); setQ(""); } }} placeholder={say(["Type a medicine, for example warfarin", "Andika dawa, kwa mfano warfarin"])} className="h-full min-w-0 flex-1 bg-transparent text-lg outline-none" /></label>
-      {t && <ul className="absolute inset-x-0 top-full z-20 mt-2 overflow-hidden rounded-2xl border border-border bg-card shadow-xl">{hits.map((m) => <li key={m.slug}><button type="button" onClick={() => { add(m); setQ(""); }} className="flex w-full items-baseline justify-between gap-4 px-5 py-3 text-left hover:bg-muted"><span className="text-lg font-bold">{m.name}</span><span className="truncate text-base text-muted-foreground">{m.use}</span></button></li>)}{!hits.length && <li className="px-5 py-4 text-base text-muted-foreground">{say(["Not in our list yet. Try the generic name printed on the packet.", "Haipo kwenye orodha yetu. Jaribu jina halisi lililoandikwa kwenye pakiti."])}</li>}</ul>}
+    <div className="relative min-w-0 flex-1 basis-72">
+      <label className="flex h-14 items-center gap-4"><Search className="h-6 w-6 shrink-0 text-primary" aria-hidden /><span className="sr-only">Add a medicine</span><input value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && hits[0]) { add(hits[0]); setQ(""); } }} placeholder={chosen.length ? "Add another medicine" : "Type a medicine"} className="h-full min-w-0 flex-1 bg-transparent text-xl outline-none placeholder:text-foreground/50 sm:text-2xl" /></label>
+      {t && <ul className="absolute -left-4 right-0 top-full z-20 mt-5 overflow-hidden rounded-[2rem] bg-popover py-3 shadow-[0_30px_80px_-20px_rgb(0_0_0/0.35)]">{hits.map((m) => <li key={m.slug}><button type="button" onClick={() => { add(m); setQ(""); }} className="flex w-full items-baseline justify-between gap-5 px-8 py-3.5 text-left hover:bg-muted"><span className="text-xl font-bold">{m.name}</span><span className="truncate text-base text-muted-foreground">{m.use}</span></button></li>)}{!hits.length && <li className="px-8 py-4 text-lg text-muted-foreground">Not in our list yet. Try the generic name printed on the packet.</li>}</ul>}
     </div>
   );
 }
 
 type Found = { a: Medicine; b: Medicine; danger: string; said: { text: string; from: string }[]; missing: string[]; failed: boolean };
+/** Two or more medicines in one box, and under it what the official labels say about taking them together. */
 function Checker() {
-  const say = useSay();
   const [chosen, setChosen] = useState<Medicine[]>([]);
   const [found, setFound] = useState<Found[] | null>(null);
   useEffect(() => {
@@ -49,67 +46,74 @@ function Checker() {
     return () => { on = false; };
   }, [chosen]);
   return (
-    <section aria-labelledby="check">
-      <h2 id="check" className="font-serif text-[1.65rem] font-bold leading-tight sm:text-[2rem]">{say(["Can I take these together?", "Je, naweza kutumia hizi pamoja?"])}</h2>
-      <p className="mb-4 mt-2 max-w-3xl text-[1.0625rem] text-foreground/80">{say(["Add two or more medicines. We look for each one in the official label of the other.", "Ongeza dawa mbili au zaidi. Tunatafuta kila moja kwenye maelezo rasmi ya nyingine."])}</p>
-      {chosen.length < 6 && <PickMedicine chosen={chosen} add={(m) => setChosen((c) => [...c, m])} />}
-      {chosen.length > 0 && <ul className="mt-4 flex flex-wrap gap-2.5">{chosen.map((m) => <li key={m.slug} className="inline-flex h-11 items-center gap-1 rounded-full bg-[hsl(var(--ink))] pl-5 pr-1.5 text-base font-bold text-white">{m.name}<button type="button" aria-label={`${say(["Remove", "Ondoa"])} ${m.name}`} onClick={() => setChosen((c) => c.filter((x) => x !== m))} className="flex h-9 w-9 items-center justify-center rounded-full hover:bg-white/15"><X className="h-4 w-4" aria-hidden /></button></li>)}</ul>}
-      {chosen.length >= 2 && !found && <p className="mt-6 text-lg text-muted-foreground">{say(["Reading the labels\u2026", "Inasoma maelezo\u2026"])}</p>}
-      <div aria-live="polite">{found?.map((f) => {
+    <div className="max-w-4xl">
+      <div className="flex min-h-[5.5rem] flex-wrap items-center gap-2.5 rounded-[2.75rem] bg-background px-7 py-4 shadow-[0_24px_60px_-24px_rgb(6_40_38/0.35)]">
+        {chosen.map((m) => <span key={m.slug} className="inline-flex h-12 items-center gap-1 rounded-full bg-primary pl-6 pr-1.5 text-lg font-bold text-primary-foreground">{m.name}<button type="button" aria-label={`Remove ${m.name}`} onClick={() => setChosen((c) => c.filter((x) => x !== m))} className="flex h-9 w-9 items-center justify-center rounded-full hover:bg-white/20"><X className="h-4 w-4" aria-hidden /></button></span>)}
+        {chosen.length < 6 && <PickMedicine chosen={chosen} add={(m) => setChosen((c) => [...c, m])} />}
+      </div>
+      {chosen.length >= 2 && !found && <p className="mt-8 text-xl text-foreground/65">Reading the labels{"\u2026"}</p>}
+      <div aria-live="polite" className="space-y-5 pt-6 empty:hidden">{found?.map((f) => {
         const bad = Boolean(f.danger), some = f.said.length > 0;
         return (
-          <article key={f.a.slug + f.b.slug} className={cn("mt-6 rounded-2xl px-5 py-6 sm:px-7", bad ? "bg-[#8f1d1d] text-white" : some ? "bg-[#8a5a00] text-white" : "bg-muted")}>
-            <p className={cn("text-base font-bold", bad || some ? "text-white/80" : "text-muted-foreground")}>{f.a.name} + {f.b.name}</p>
-            <h3 className="mt-1 font-serif text-2xl font-bold">{bad ? say(["Do not take together unless a doctor who knows says so", "Usitumie pamoja isipokuwa daktari anayejua akuambie"]) : some ? say(["The label says to take care", "Maelezo yanasema uwe mwangalifu"]) : f.failed ? say(["We could not read the labels just now", "Hatukuweza kusoma maelezo kwa sasa"]) : say(["Nothing found in the labels", "Hakuna kilichopatikana kwenye maelezo"])}</h3>
-            {bad && <p className="mt-2 text-lg leading-relaxed">{f.danger}</p>}
-            {some && <ul className="mt-4 space-y-3">{f.said.map((s) => <li key={s.text} className="border-l-[3px] border-white/40 pl-4 text-base leading-relaxed text-white/90" lang="en">{s.text}<span className="mt-1 block text-sm text-white/70">{say([`Label of ${s.from}`, `Maelezo ya ${s.from}`])}</span></li>)}</ul>}
-            {!bad && !some && <p className="mt-2 text-[1.0625rem] leading-relaxed">{say(["This does not prove that they are safe together. Ask a pharmacist, and mention herbs and medicines you buy without a prescription.", "Hii haithibitishi kuwa ni salama pamoja. Muulize mfamasia, na utaje dawa za mitishamba na unazonunua bila cheti."])}</p>}
-            {f.missing.length > 0 && <p className={cn("mt-3 text-base", bad || some ? "text-white/80" : "text-muted-foreground")}>{say([`No US label exists for: ${f.missing.join(", ")}.`, `Hakuna maelezo ya Marekani ya: ${f.missing.join(", ")}.`])}</p>}
+          <article key={f.a.slug + f.b.slug} className={cn("rounded-[2rem] px-7 py-9 sm:px-12 sm:py-11", bad ? "bg-[#a32620] text-white" : some ? "bg-[#8a5a00] text-white" : "bg-background")}>
+            <p className={cn("text-lg font-semibold", bad || some ? "text-white/80" : "text-foreground/60")}>{f.a.name} + {f.b.name}</p>
+            <h2 className="hx mt-2 text-[1.9rem] leading-tight sm:text-[2.5rem]">{bad ? "Do not take together unless a doctor who knows says so" : some ? "The label says to take care" : f.failed ? "We could not read the labels just now" : "Nothing found in the labels"}</h2>
+            {bad && <p className="mt-4 text-xl leading-relaxed">{f.danger}</p>}
+            {some && <ul className="mt-6 space-y-5">{f.said.map((s) => <li key={s.text} className="text-lg leading-relaxed text-white/95">{s.text}<span className="mt-1 block text-base text-white/70">Label of {s.from}</span></li>)}</ul>}
+            {!bad && !some && <p className="mt-4 text-xl leading-relaxed text-foreground/75">This does not prove that they are safe together. Ask a pharmacist, and mention herbs and medicines you buy without a prescription.</p>}
+            {f.missing.length > 0 && <p className={cn("mt-4 text-base", bad || some ? "text-white/75" : "text-foreground/60")}>No US label exists for: {f.missing.join(", ")}.</p>}
           </article>
         );
       })}</div>
-      {found && <p className="mt-4 text-base text-muted-foreground">{say(["Never stop a prescribed medicine by yourself because of this page. Ask first.", "Usiache dawa uliyoandikiwa kwa sababu ya ukurasa huu. Uliza kwanza."])}</p>}
-    </section>
+      {found && <p className="mt-6 text-lg text-foreground/65">Never stop a prescribed medicine by yourself because of this page. Ask first.</p>}
+    </div>
   );
 }
 
-/** All medicines, and the check of two or more together. */
+/** The check of two or more together, and every medicine from A to Z. */
 export default function Medicines() {
-  const say = useSay();
-  const [q, setQ] = useState("");
-  const groups = useMemo(() => [...new Set<string>(MEDICINES.map((m: Medicine) => String(m.group)))], []);
-  const t = q.trim().toLowerCase(), list = MEDICINES.filter((m) => !t || `${m.name} ${m.us} ${m.use}`.toLowerCase().includes(t));
+  const [q, setQ] = useState(""), [group, setGroup] = useState("");
+  const groups = useMemo(() => [...new Set<string>(MEDICINES.map((m: Medicine) => String(m.group)))].sort(), []);
+  const t = q.trim().toLowerCase(), list = MEDICINES.filter((m) => (!group || m.group === group) && (!t || `${m.name} ${m.us} ${m.use}`.toLowerCase().includes(t))).sort((a, b) => a.name.localeCompare(b.name));
+  const letters = [...new Set<string>(list.map((m: Medicine) => String(m.name)[0].toUpperCase()))];
   return (
-    <HealthShell path="/medicines" about="a medicine" title={["Medicines", "Dawa"]} lead={["What common medicines are for, their warnings, and which ones should not be taken together.", "Dawa za kawaida ni za nini, tahadhari zake, na zipi hazipaswi kutumiwa pamoja."]}>
-      <Checker />
-      <H2 id="list">{say(["Find a medicine", "Tafuta dawa"])}</H2>
-      <label className="mt-4 flex h-12 max-w-xl items-center gap-3 rounded-full border border-border bg-card px-5 focus-within:border-primary"><Search className="h-5 w-5 shrink-0 text-muted-foreground" aria-hidden /><span className="sr-only">{say(["Find a medicine", "Tafuta dawa"])}</span><input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={say(["Name, or what it is for", "Jina, au inatibu nini"])} className="h-full min-w-0 flex-1 bg-transparent text-base outline-none" /></label>
-      {groups.map((g) => { const rows = list.filter((m) => m.group === g).sort((a, b) => a.name.localeCompare(b.name)); return rows.length ? <section key={g} className="mt-8"><h3 className="font-serif text-xl font-bold">{g}</h3><ul className="mt-1 gap-x-10 sm:columns-2 lg:columns-3">{rows.map((m) => <li key={m.slug} className="break-inside-avoid border-b border-border"><Link to={`/medicines/${m.slug}`} className="group block py-2.5"><span className="block text-lg font-bold leading-snug group-hover:text-primary">{m.name}</span><span className="block text-base leading-snug text-muted-foreground">{m.use}</span></Link></li>)}</ul></section> : null; })}
-      {!list.length && <p className="mt-8 text-lg text-muted-foreground">{say(["No medicine matches.", "Hakuna dawa inayolingana."])}</p>}
-      <p className="mt-8 max-w-3xl text-base text-muted-foreground">{say(["Label text comes from openFDA, the public data of the US Food and Drug Administration. Names and strengths sold in Kenya can differ.", "Maelezo yanatoka openFDA, data ya umma ya Mamlaka ya Chakula na Dawa ya Marekani. Majina na nguvu za dawa zinazouzwa Kenya zinaweza kutofautiana."])}</p>
+    <HealthShell path="/medicines" about="a medicine" title="Can I take these together?" lead="Add two or more medicines. We look for each one in the official label of the other." hero={<Checker />}>
+      <Part id="list" title="Medicines A to Z" side={<label className="flex h-14 w-full items-center gap-3 rounded-full bg-foreground/[0.06] px-6 focus-within:ring-2 focus-within:ring-primary sm:w-96"><Search className="h-5 w-5 shrink-0 text-foreground/60" aria-hidden /><span className="sr-only">Find a medicine</span><input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name, or what it is for" className="h-full min-w-0 flex-1 bg-transparent text-lg outline-none" /></label>}>
+        <div role="group" aria-label="Kind of medicine" className="-mx-6 flex gap-2 overflow-x-auto px-6 pb-3 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0">{["", ...groups].map((g) => <button key={g} type="button" aria-pressed={g === group} onClick={() => setGroup(g)} className={cn("h-11 shrink-0 rounded-full px-5 text-base font-bold", g === group ? "bg-primary text-primary-foreground" : "bg-foreground/[0.06] hover:bg-foreground/[0.1]")}>{g || "All"}</button>)}</div>
+        <div className="mt-12">{letters.map((l) => <section key={l} className="grid gap-x-10 border-t hx-line py-9 md:grid-cols-[7rem_1fr]"><h3 className="hx text-[2.5rem] leading-none text-primary">{l}</h3><ul className="mt-5 grid gap-x-12 gap-y-7 sm:grid-cols-2 md:mt-0 lg:grid-cols-3">{list.filter((m) => m.name[0].toUpperCase() === l).map((m) => <li key={m.slug}><Link to={`/medicines/${m.slug}`} className="group block"><span className="block text-xl font-bold leading-snug group-hover:text-primary">{m.name}</span><span className="mt-1 block text-lg leading-snug text-foreground/60">{m.use}</span></Link></li>)}</ul></section>)}</div>
+        {!list.length && <p className="text-xl text-foreground/65">No medicine matches.</p>}
+        <p className="mt-10 max-w-3xl text-base text-foreground/55">Label text comes from openFDA, the public data of the US Food and Drug Administration. Names and strengths differ from country to country.</p>
+      </Part>
     </HealthShell>
   );
 }
 
-const HEADS: Record<string, [string, string]> = { "Used for": ["Used for", "Hutumika kwa"], "Serious warning": ["Serious warning", "Onyo kali"], "Do not take it if": ["Who should not take it", "Asiyepaswa kuitumia"], "Side effects": ["Side effects", "Athari"], "Pregnancy and breastfeeding": ["Pregnancy and breastfeeding", "Ujauzito na kunyonyesha"] };
+const HEADS: Record<string, string> = { "Do not take it if": "Who should not take it" };
+const anchor = (h: string) => h.toLowerCase().replace(/[^a-z]+/g, "-");
 export function MedicinePage() {
-  const { slug = "" } = useParams(), say = useSay();
+  const { slug = "" } = useParams();
   const m = MEDICINES.find((x) => x.slug === slug);
   const [label, setLabel] = useState<Label | null | undefined>(undefined);
   const [failed, setFailed] = useState(false);
   useEffect(() => { let on = true; setLabel(undefined); setFailed(false); if (m) loadLabel(m).then((l) => { if (on) setLabel(l); }, () => { if (on) { setFailed(true); setLabel(null); } }); return () => { on = false; }; }, [m]);
   const answers = useNews(600, QUESTIONS_CATEGORY);
-  if (!m) return <HealthShell path="/medicines" title={["Medicine not found", "Dawa haijapatikana"]} lead={["Choose one from the list.", "Chagua moja kwenye orodha."]}><Link to="/medicines" className="text-lg font-bold text-primary hover:underline">{say(["All medicines", "Dawa zote"])}</Link></HealthShell>;
+  if (!m) return <HealthShell path="/medicines" title="Medicine not found"><div className={cn(wrap, "py-16")}><More to="/medicines">All medicines</More></div></HealthShell>;
   const own = (answers ?? []).filter((n) => n.title.toLowerCase().includes(m.name.toLowerCase().split(" ")[0])).slice(0, 4), parts = label ? labelParts(label) : [];
-  const clash = MEDICINES.filter((o) => knownDanger(m, o)), year = String(label?.effective_time ?? "").slice(0, 4);
+  const clash = MEDICINES.filter((o) => knownDanger(m, o)), year = String(label?.effective_time ?? "").slice(0, 4), head = "hx text-[2rem] leading-tight sm:text-[2.6rem]";
+  const jumps = [...(clash.length ? [["danger", "Dangerous with"]] : []), ...parts.map((p) => [anchor(p.h), HEADS[p.h] ?? p.h]), ...(own.length ? [["answers", "Common questions"]] : [])];
   return (
-    <HealthShell path={`/medicines/${m.slug}`} about={m.name} crumb={{ to: "/medicines", label: ["Medicines", "Dawa"] }} meta={{ title: `${m.name}: Uses, Warnings and Interactions | OmpathStudy`, description: `${m.name}: used for ${m.use.toLowerCase()}. Warnings, side effects, pregnancy, and the medicines it should not be taken with.` }} title={[m.name, m.name]} lead={[`Used for: ${m.use.toLowerCase()}.${m.us !== m.name.toLowerCase() ? ` On US labels: ${m.us}.` : ""}`, `Dawa ya: ${m.use.toLowerCase()}.${m.us !== m.name.toLowerCase() ? ` Kwenye maelezo ya Marekani: ${m.us}.` : ""}`]}>
-      {own.length > 0 && <ul className="mb-8 divide-y divide-border border-y border-border">{own.map((n) => <li key={n.id}><Link to={newsPath(n)} className="flex items-center justify-between gap-3 py-3.5 text-lg font-bold hover:text-primary">{n.title}<ChevronRight className="h-5 w-5 shrink-0 text-muted-foreground" aria-hidden /></Link></li>)}</ul>}
-      {clash.length > 0 && <section className="rounded-2xl bg-[#8f1d1d] px-5 py-6 text-white sm:px-8"><h2 className="font-serif text-2xl font-bold">{say(["Dangerous with", "Ni hatari pamoja na"])}</h2><ul className="mt-3 divide-y divide-white/20">{clash.map((o) => <li key={o.slug} className="py-3 sm:grid sm:grid-cols-[14rem_1fr] sm:gap-5"><Link to={`/medicines/${o.slug}`} className="text-lg font-bold underline-offset-4 hover:underline">{o.name}</Link><p className="text-[1.0625rem] text-white/85">{knownDanger(m, o)}</p></li>)}</ul></section>}
-      {label === undefined && <p className="mt-8 text-lg text-muted-foreground">{say(["Reading the official label\u2026", "Inasoma maelezo rasmi\u2026"])}</p>}
-      {parts.length > 0 && <div lang="en"><p className="mt-10 text-base text-muted-foreground">{say([`From the official US label${year ? `, ${year}` : ""}. It is written for health workers.`, `Kutoka maelezo rasmi ya Marekani${year ? `, ${year}` : ""}. Yameandikwa kwa Kiingereza kwa wahudumu wa afya.`])}</p>{parts.map((p) => <section key={p.h}><H2 className="mt-8">{say(HEADS[p.h] ?? [p.h, p.h])}</H2><p className="mt-3 max-w-3xl text-[1.0625rem] leading-relaxed">{p.t}</p></section>)}{label?.set_id && <a href={`https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${label.set_id}`} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-1.5 text-base font-bold text-primary hover:underline">{say(["Read the whole label", "Soma maelezo yote"])}<ExternalLink className="h-4 w-4" aria-hidden /></a>}</div>}
-      {label === null && <p className="mt-8 max-w-3xl text-[1.0625rem] leading-relaxed">{failed ? say(["The label could not be loaded. Check your connection and open the page again.", "Maelezo hayakuweza kupakiwa. Angalia intaneti yako na ufungue tena."]) : say(["This medicine is not sold in the United States, so there is no US label. Read the leaflet in the packet and ask your pharmacist.", "Dawa hii haiuzwi Marekani, hivyo hakuna maelezo ya Marekani. Soma karatasi iliyo kwenye pakiti na umuulize mfamasia."])}</p>}
-      <div className="mt-8 flex flex-wrap gap-2.5"><Link to="/medicines" className="inline-flex h-12 items-center rounded-full bg-primary px-6 text-base font-bold text-primary-foreground">{say(["Check it with another medicine", "Iangalie na dawa nyingine"])}</Link><Link to="/pharmacology" className="inline-flex h-12 items-center rounded-full border border-border px-6 text-base font-bold hover:border-primary/60">{say(["For students: pharmacology", "Kwa wanafunzi: famakolojia"])}</Link></div>
+    <HealthShell path={`/medicines/${m.slug}`} about={m.name} crumb={{ to: "/medicines", label: "Medicines" }} meta={{ title: `${m.name}: Uses, Warnings and Interactions | OmpathStudy`, description: `${m.name}: used for ${m.use.toLowerCase()}. Warnings, side effects, pregnancy, and the medicines it should not be taken with.` }} title={m.name} lead={`Used for: ${m.use.toLowerCase()}.${m.us !== m.name.toLowerCase() ? ` On US labels: ${m.us}.` : ""}`}>
+      <div className={cn(wrap, "grid gap-x-20 gap-y-12 py-14 sm:py-24 lg:grid-cols-[17rem_1fr]")}>
+        <aside className="lg:sticky lg:top-28 lg:self-start">{jumps.length > 1 && <nav aria-label="On this page" className="hidden lg:block"><ul className="space-y-1 border-l-2 hx-line">{jumps.map(([id, l]) => <li key={id}><a href={`#${id}`} className="block py-2 pl-5 text-lg text-foreground/70 hover:text-primary">{l}</a></li>)}</ul></nav>}<Link to="/medicines" className={cn(solid, "w-full lg:mt-9")}>Check with another</Link></aside>
+        <div className="max-w-3xl space-y-16">
+          {clash.length > 0 && <section id="danger" className="scroll-mt-28 rounded-[2rem] bg-[#a32620] px-7 py-10 text-white sm:px-12"><h2 className={head}>Dangerous with</h2><ul className="mt-7 space-y-6">{clash.map((o) => <li key={o.slug}><Link to={`/medicines/${o.slug}`} className="text-xl font-bold underline decoration-white/40 underline-offset-4 hover:decoration-white">{o.name}</Link><p className="mt-1 text-lg leading-relaxed text-white/90">{knownDanger(m, o)}</p></li>)}</ul></section>}
+          {label === undefined && <p className="text-xl text-foreground/65">Reading the official label{"\u2026"}</p>}
+          {parts.map((p) => <section key={p.h} id={anchor(p.h)} className="scroll-mt-28"><h2 className={head}>{HEADS[p.h] ?? p.h}</h2><p className="mt-5 text-xl leading-[1.7] text-foreground/85">{p.t}</p></section>)}
+          {parts.length > 0 && <p className="text-lg text-foreground/60">From the official US label{year ? `, ${year}` : ""}. It is written for health workers. {label?.set_id && <a href={`https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${label.set_id}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-bold text-primary">Read the whole label<ExternalLink className="h-4 w-4" aria-hidden /></a>}</p>}
+          {label === null && <p className="text-xl leading-relaxed">{failed ? "The label could not be loaded. Check your connection and open the page again." : "This medicine is not sold in the United States, so there is no US label. Read the leaflet in the packet and ask your pharmacist."}</p>}
+          {own.length > 0 && <section id="answers" className="scroll-mt-28"><h2 className={head}>Common questions</h2><ul className="mt-5">{own.map((n) => <li key={n.id} className="border-b hx-line"><Link to={newsPath(n)} className="flex items-center justify-between gap-5 py-6 text-xl font-bold hover:text-primary">{n.title}<ArrowRight className="h-5 w-5 shrink-0 text-primary" aria-hidden /></Link></li>)}</ul></section>}
+        </div>
+      </div>
     </HealthShell>
   );
 }

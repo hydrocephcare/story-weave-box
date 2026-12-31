@@ -39,7 +39,7 @@ export function readTitle(title) {
   const name = (m ? m[1].trim() : t).replace(/ in humans?$/i, "");
   return { id: known?.id ?? name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), name, place, known: known ?? null };
 }
-/** WHO's answer as a list of outbreaks: one entry for each illness, the last reported first. An illness in Kenya comes before all others. */
+/** WHO's answer as a list of outbreaks: one entry for each illness, the last reported first. */
 export function outbreaksFrom(json, now = Date.now()) {
   const by = new Map();
   for (const x of json?.value ?? []) {
@@ -52,8 +52,8 @@ export function outbreaksFrom(json, now = Date.now()) {
   return [...by.values()].map((o) => {
     o.reports.sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
     const places = [...new Set(o.reports.flatMap((r) => r.place.split(/, | and (?=[A-Z])/)).filter(Boolean))];
-    return { ...o, places, kenya: places.includes("Kenya"), at: o.reports[0].at };
-  }).sort((a, b) => Number(b.kenya) - Number(a.kenya) || Date.parse(b.at) - Date.parse(a.at));
+    return { ...o, places, at: o.reports[0].at };
+  }).sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
 }
 /** True when a title of ours is about this illness. */
 export const isAbout = (o, title) => (o.known ? o.known.find.test(title) : o.name[0].length > 4 && title.toLowerCase().includes(o.name[0].toLowerCase()));

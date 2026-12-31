@@ -3,6 +3,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, ChevronRight, FileText } from "lucide-react";
 import { CATEGORY_LIST, PAPER_INDEX, categoryBlurb, paperPath } from "@/lib/dentalPapers";
+import { addressOf } from "@/lib/hosts.js";
 import { SECTIONS, sectionOfCategory, useSection } from "@/lib/sections";
 import { repeatedQuestions, type Repeat } from "@/lib/dentalRepeats";
 import { bridgeFor } from "@/lib/dentalBridge";
@@ -34,11 +35,11 @@ export function DentalCategory() {
   if (rightSec.slug !== sec.slug && CATEGORY_LIST.some((x) => x.slug === cat)) return <Navigate to={`/${rightSec.slug}/category/${cat}`} replace />;
   const c = CATEGORY_LIST.find((x) => x.slug === cat);
   if (!c) return <div className="mx-auto max-w-xl px-5 py-20 text-center"><h1 className="font-serif text-3xl font-bold">Category not found</h1><Link to={`/${sec.slug}`} className="mt-5 inline-block font-bold text-primary hover:underline">Dental home →</Link></div>;
-  const url = `${SITE}/${sec.slug}/category/${c.slug}`;
+  const url = addressOf(`/${sec.slug}/category/${c.slug}`);
   const desc = `${c.name}: ${c.papers} past papers across ${c.units.length} unit${c.units.length === 1 ? "" : "s"} (${c.units.map((u) => u.title).join(", ")}), with model answers. ${categoryBlurb[c.slug] ?? ""}`.trim();
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "CollectionPage", name: `${c.name} past papers`, description: desc, url, isPartOf: { "@type": "WebSite", name: "Ompath Study", url: SITE } },
-    { "@type": "BreadcrumbList", itemListElement: [[sec.name, `${SITE}/${sec.slug}`], [c.name, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
+    { "@type": "BreadcrumbList", itemListElement: [[sec.name, addressOf(`/${sec.slug}`)], [c.name, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
   ] };
   return (
     <main className="mx-auto max-w-3xl px-5 pb-24 pt-8 sm:px-6 sm:pt-12">
@@ -70,13 +71,13 @@ export function DentalUnit() {
   if (unitSec && unitSec !== sec.slug) return <Navigate to={`/${unitSec}/units/${unit}`} replace />;
   if (!rows.length) return <div className="mx-auto max-w-xl px-5 py-20 text-center"><h1 className="font-serif text-3xl font-bold">Unit not found</h1><Link to={`/${sec.slug}/papers`} className="mt-5 inline-block font-bold text-primary hover:underline">All dental past papers →</Link></div>;
   const first = rows[0]; const cat = CATEGORY_LIST.find((c) => c.slug === first.categorySlug);
-  const url = `${SITE}/${sec.slug}/units/${unit}`;
+  const url = addressOf(`/${sec.slug}/units/${unit}`);
   const years = [...new Set(rows.map((r) => r.year).filter(Boolean))].sort();
   const programmes = [...new Set(rows.flatMap((r) => r.programmes))];
   const desc = `${first.unitTitle} (${first.unitCode}) past papers: ${rows.length} papers${years.length ? ` from ${years[0]} to ${years[years.length - 1]}` : ""} for ${programmes.slice(0, 3).join(", ")}, with model answers and the questions that keep coming back.`;
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "CollectionPage", name: `${first.unitTitle} past papers`, description: desc, url, isPartOf: { "@type": "WebSite", name: "Ompath Study", url: SITE } },
-    { "@type": "BreadcrumbList", itemListElement: [[sec.name, `${SITE}/${sec.slug}`], [first.group, `${SITE}/${sec.slug}/category/${first.categorySlug}`], [first.unitTitle, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
+    { "@type": "BreadcrumbList", itemListElement: [[sec.name, addressOf(`/${sec.slug}`)], [first.group, addressOf(`/${sec.slug}/category/${first.categorySlug}`)], [first.unitTitle, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
   ] };
   return (
     <main className="mx-auto max-w-3xl px-5 pb-24 pt-8 sm:px-6 sm:pt-12">

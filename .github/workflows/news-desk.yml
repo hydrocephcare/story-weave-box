@@ -18,6 +18,7 @@ on:
         options: [news, guide, look, launch]
         default: news
 permissions:
+  actions: write
   contents: read
   id-token: write
 concurrency:
@@ -55,6 +56,12 @@ jobs:
             echo "$answer"
             case "$answer" in *'"left":0'*|*'"busy"'*) break ;; esac
           done
+      - name: Start daily jobs that missed their time
+        if: always() && inputs.what != 'look'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/workflows/overdue.mjs
       - name: Tell search engines about new reports
         if: success()
         run: node scripts/indexnow.mjs --news

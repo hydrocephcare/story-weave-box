@@ -1,5 +1,5 @@
 // Who a reader can reach, checked on each service's own page on 31 Dec 2026. Plain JavaScript: the server uses it too.
-export const CONSULTANT = { phone: "+254115475543", shown: "0115 475 543", whatsapp: "254115475543" };
+export const CONSULTANT = { phone: "+254115475543", shown: "+254 115 475 543", whatsapp: "254115475543" };
 /** A WhatsApp chat with the student consultant, with the first line already written. Nothing is sent until the reader presses send. */
 export const whatsapp = (text) => `https://wa.me/${CONSULTANT.whatsapp}?text=${encodeURIComponent(text)}`;
 export const HELPLINES = [

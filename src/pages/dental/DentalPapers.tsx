@@ -5,6 +5,7 @@ import PageBand from "@/components/PageBand";
 import { ArrowRight, FileText } from "lucide-react";
 import { PAPER_INDEX as ALL_INDEX, paperPath, type PaperMeta } from "@/lib/dentalPapers";
 import { useSection } from "@/lib/sections";
+import { addressOf } from "@/lib/hosts.js";
 import { supabase } from "@/integrations/supabase/client";
 
 /** /<section>/papers: every past paper of the section, grouped by unit, newest first, with a search. */
@@ -44,8 +45,8 @@ export default function DentalPapers() {
     <div>
       <Helmet>
         <title>{`All ${sec.name} past papers with answers | Ompath Study`}</title>
-        <meta name="description" content="Dental Sciences past papers typed out to read and practise: human physiology, anatomy, oral health and more, by unit, with the paper laid out as it was printed." />
-        <link rel="canonical" href={`https://www.ompathstudy.com/${sec.slug}/papers`} />
+        <meta name="description" content={`${sec.title}: past papers typed out to read and practise, by unit, with model answers and the paper laid out as it was printed.`} />
+        <link rel="canonical" href={addressOf(`/${sec.slug}/papers`)} />
       </Helmet>
       <PageBand crumbs={[{ label: sec.name, to: `/${sec.slug}` }, { label: "Past papers" }]} title="Past papers" lead={`${PAPER_INDEX.length} paper${PAPER_INDEX.length === 1 ? "" : "s"} to read and practise, with the option to see each one as it was printed.`} search={{ value: q, onChange: setQ, placeholder: "Search a unit, code or year, e.g. physiology 2022" }} />
       <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">

@@ -129,9 +129,9 @@ describe("outbreaks and asking", () => {
     expect(place("Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda")).toEqual(["ebola", "Democratic Republic of the Congo and Uganda"]); expect(place("Arboviral diseases (chikungunya, dengue, Zika) - Global")).toEqual(["arbovirus", "Global"]);
     expect(readTitle("WHO\u2019s Global Public Health Intelligence Activities \u2013 2025")).toBeNull();
   });
-  it("puts Kenya first, joins the reports of one illness and drops old ones", () => {
+  it("puts the newest report first, joins the reports of one illness and drops old ones", () => {
     const list = outbreaksFrom({ value: [who("Nipah virus infection-India", "2026-12-19T00:00:00Z"), who("Ebola disease - Democratic Republic of the Congo", "2026-12-18T00:00:00Z"), who("Ebola disease - Democratic Republic of the Congo, Kenya and Nigeria", "2026-11-20T00:00:00Z"), who("Cholera - Sudan", "2026-06-01T00:00:00Z"), who("Measles - Mali", "2026-12-01T00:00:00Z", "../x")] }, now);
-    expect(list.map((o: { id: string }) => o.id)).toEqual(["ebola", "nipah"]); expect(list[0]).toMatchObject({ kenya: true, at: "2026-12-18T00:00:00.000Z", places: ["Democratic Republic of the Congo", "Kenya", "Nigeria"] });
+    expect(list.map((o: { id: string }) => o.id)).toEqual(["nipah", "ebola"]); expect(list[1]).toMatchObject({ at: "2026-12-18T00:00:00.000Z", places: ["Democratic Republic of the Congo", "Kenya", "Nigeria"] });
     const page = healthText("/outbreaks", list)!; expect(page.html).toContain("18 December 2026"); expect(page.html).toContain("/topic/ebola"); expect(page.schema).toHaveLength(1);
     expect(outbreaksFrom(null as never)).toEqual([]); for (const k of KNOWN) for (const t of [k.name, k.spread, k.signs, k.safe]) expect(t.filter(Boolean), k.id).toHaveLength(2);
   });

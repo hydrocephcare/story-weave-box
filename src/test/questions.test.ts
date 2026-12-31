@@ -99,7 +99,7 @@ describe("the pages", () => {
     expect(questionsListPage([row], "what").body).toContain("/questions/what-causes-asthma-attacks");
     expect(questionsListPage([row], "treat").body).not.toContain("/questions/what-causes-asthma-attacks");
     expect(questionsSitemap([row])).toContain("<loc>https://www.ompathstudy.com/questions/what-causes-asthma-attacks</loc><lastmod>2026-12-31");
-    const map = fs.readFileSync("api/_lib/sitemap-index.js", "utf8"); expect(map.match(/questions-sitemap\.xml/g)).toHaveLength(2);
+    const map = fs.readFileSync("functions/_middleware.ts", "utf8"); expect(map).toContain("questions-sitemap.xml");
   });
   it("never stands among the news or the stories", () => {
     expect(Object.keys(SECTIONS)).not.toContain("question");
