@@ -1,143 +1,531 @@
 {
  "medical": true,
+ "clinicalScope": "Breast carcinoma in adults presenting in East African hospitals",
+ "title": "Breast Carcinoma Pathology",
  "subject": "Pathology",
- "summary": "Breast carcinoma is a malignant epithelial tumour of the breast, most often invasive ductal carcinoma. Diagnosis relies on imaging, core biopsy and histologic grading, while staging uses the TNM system. Management integrates surgery, systemic therapy and radiotherapy based on tumour biology.",
+ "summary": "Breast carcinoma is a cancer that starts in the cells lining the breast ducts or lobules. It is a malignant epithelial tumour, most often invasive carcinoma of no special type, diagnosed by biopsy and staged using tumour size, lymph node spread and distant metastasis.",
  "aka": [
-  "Breast cancer",
-  "Invasive ductal carcinoma"
+  "Invasive breast carcinoma",
+  "Invasive carcinoma of no special type",
+  "Infiltrating ductal carcinoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Epithelial cells of terminal duct lobular unit"
+  },
+  {
+   "a": "Red flag",
+   "b": "Painless firm breast lump with axillary node"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Core biopsy with ER PR HER2 testing"
+  },
+  {
+   "a": "Treatment",
+   "b": "Surgery plus systemic therapy based on receptors"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Breast carcinoma is a malignant tumour arising from breast epithelium, usually ductal. Diagnosis starts with a palpable lump or imaging abnormality, confirmed by core needle biopsy and histology.",
+   "h": "Definition and classification",
+   "p": "Breast carcinoma is a malignant epithelial tumour arising from the terminal duct lobular unit of the breast. Invasive carcinoma of no special type is the commonest histologic type.",
    "b": [
-    "Imaging: mammogram, ultrasound, MRI"
+    "Invasive carcinoma NST shows glandular formation less than 10 percent and lacks special features",
+    "Invasive lobular carcinoma has single-file cells and often lacks E-cadherin",
+    "Invasive micropapillary carcinoma shows cell clusters in clear spaces",
+    "Mucinous carcinoma has tumour cells floating in extracellular mucin",
+    "Medullary carcinoma is syncytial with prominent lymphoid infiltrate",
+    "Tubular carcinoma forms well-defined small tubules and has favourable prognosis"
    ],
    "t": [
     {
-     "a": "Core needle biopsy",
-     "b": "Positive for invasive carcinoma confirms diagnosis"
+     "a": "Histologic grade",
+     "b": "Nottingham score combines tubule formation, nuclear pleomorphism and mitotic count"
     },
     {
-     "a": "Immunohistochemistry (ER, PR, HER2/neu, Ki‑67)",
-     "b": "Determines prognosis and systemic therapy options"
+     "a": "ER PR HER2",
+     "b": "Immunohistochemistry defines luminal, HER2-enriched and triple-negative subtypes"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging follows the AJCC TNM system, incorporating tumour size (T), nodal involvement (N) and metastasis (M). Grade (G) reflects histologic differentiation and is added to the prognostic score.",
+   "h": "Epidemiology and risk factors",
+   "p": "Breast carcinoma mainly affects women and risk rises with age. It is a leading cancer among women in Kenya and East Africa.",
    "b": [
-    "T1–T4: tumour size and extent"
+    "Most patients are women over 40 years, though younger women can be affected",
+    "Early menarche and late menopause increase lifetime oestrogen exposure",
+    "Nulliparity and first birth after age 30 raise risk",
+    "Family history in mother or sister increases risk, especially with early onset",
+    "BRCA1 or BRCA2 mutation greatly raises breast and ovarian cancer risk",
+    "Prior chest radiation, obesity after menopause and alcohol use are additional risks"
    ],
    "t": [
     {
-     "a": "Sentinel lymph node biopsy",
-     "b": "Positive nodes upstage the disease and guide adjuvant therapy"
+     "a": "Gail model",
+     "b": "Estimates five-year breast cancer risk from personal and family history"
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The leading risk factors are female sex, age, family history, BRCA mutations, early menarche, late menopause, obesity and alcohol. Hormonal exposure and reproductive history are key.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "The tumour arises from epithelial cells of the terminal duct lobular unit. Non-invasive lesions may precede invasive cancer.",
    "b": [
-    "Reproductive history: early menarche, late menopause"
+    "Usual ductal hyperplasia is epithelial proliferation without architectural uniformity",
+    "Atypical ductal hyperplasia has uniform cells resembling low-grade DCIS",
+    "Ductal carcinoma in situ fills ducts with malignant cells but stays within basement membrane",
+    "Lobular carcinoma in situ fills lobules and marks increased risk in either breast",
+    "Invasive carcinoma NST breaks through basement membrane into stroma",
+    "Invasive lobular carcinoma grows in single-file cords and may be E-cadherin negative"
+   ],
+   "t": [
+    {
+     "a": "Core biopsy",
+     "b": "Distinguishes in situ from invasive disease and guides further management"
+    }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often notice a painless lump; skin changes (peau d’orange), nipple retraction or discharge may occur, especially in inflammatory carcinoma.",
+   "h": "Molecular pathogenesis",
+   "p": "Breast carcinoma develops through accumulated genetic and epigenetic changes in breast epithelial cells. Receptor status drives behaviour and treatment.",
    "b": [
-    "Breast pain (less common)"
+    "ER positive tumours depend on oestrogen signalling and often respond to hormone therapy",
+    "PR positivity supports hormone-receptor-driven tumour biology",
+    "HER2 gene amplification causes HER2 protein overexpression and aggressive growth",
+    "Triple-negative tumours lack ER, PR and HER2 and have fewer targeted options",
+    "TP53 mutation is common in high-grade and triple-negative breast carcinoma",
+    "PIK3CA mutation occurs in many ER-positive tumours and alters growth signalling"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Beyond core biopsy, imaging and IHC guide treatment. In low‑resource settings, ultrasound and clinical exam remain vital.",
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Breast carcinoma is a malignant epithelial tumour of the breast, most often invasive carcinoma of no special type, formerly called infiltrating ductal carcinoma. It arises from the terminal duct lobular unit and can spread within the breast and beyond.",
    "b": [
-    "Clinical breast exam"
+    "Gross: firm, irregular, stellate mass with ill-defined borders; may cause nipple retraction or skin fixation.",
+    "Microscopic: invasive glands or single cells in desmoplastic stroma; NST shows no special features.",
+    "Organ affected: breast; may involve nipple, areola, skin, chest wall and axilla.",
+    "In situ disease: malignant cells confined within ducts or lobules without stromal invasion.",
+    "Invasive carcinoma: tumour cells breach basement membrane and invade surrounding stroma.",
+    "Grading uses tubule formation, nuclear pleomorphism and mitotic count."
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "A painless breast lump is the commonest presenting symptom; breast pain is less common. Advanced disease may cause skin changes, nodal enlargement or symptoms from distant spread.",
+   "b": [
+    "Local: painless lump, nipple retraction, skin dimpling, nipple discharge or eczematous nipple change.",
+    "Peau d'orange: thickened pitted skin from dermal lymphatic obstruction by tumour emboli.",
+    "Axillary lymph nodes: firm, matted, fixed nodes in the armpit.",
+    "Spread to bone: bone pain, pathological fracture or raised calcium.",
+    "Spread to liver: right upper quadrant pain, jaundice or enlarged liver.",
+    "General: weight loss, fatigue and anorexia in advanced disease."
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Carcinoma spreads by direct extension into adjacent tissues, through lymphatics to regional nodes, and by blood to distant organs. Usual metastatic sites are bone, lung, liver and brain.",
+   "b": [
+    "Direct: invasion of nipple, areola, skin, pectoral fascia or chest wall muscle.",
+    "Lymphatic: axillary nodes first, then internal mammary and supraclavicular nodes.",
+    "Blood: haematogenous spread to bone, lung, liver and brain.",
+    "Inflammatory carcinoma: dermal lymphatic tumour emboli cause red, swollen, warm breast.",
+    "Skin involvement may mimic infection but does not improve with antibiotics."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis combines imaging with tissue sampling; staging uses tumour size, nodal status and distant metastasis. ER, PR and HER2 testing guide systemic treatment.",
+   "t": [
+    {
+     "a": "Mammography",
+     "b": "Answers whether a mass or microcalcifications are present; suspicious spiculated mass suggests carcinoma."
+    },
+    {
+     "a": "Breast ultrasound",
+     "b": "Answers whether a lump is solid or cystic; solid irregular mass with taller-than-wide shape is suspicious."
+    },
+    {
+     "a": "Core needle biopsy",
+     "b": "Answers the histologic type and grade; invasive carcinoma confirms malignancy."
+    },
+    {
+     "a": "ER and PR immunohistochemistry",
+     "b": "Answers hormone receptor status; positive staining supports endocrine therapy."
+    },
+    {
+     "a": "HER2 immunohistochemistry or in situ hybridisation",
+     "b": "Answers HER2 amplification; positive result supports anti-HER2 therapy."
+    },
+    {
+     "a": "TNM staging",
+     "b": "Answers tumour size, nodal involvement and distant metastasis; T1 is 20 mm or less, T4 involves chest wall or skin."
+    }
+   ]
+  },
+  {
+   "h": "glance",
+   "p": "Key facts to remember for ward rounds and exams.",
+   "b": [
+    "Arises from: terminal duct lobular unit of the breast.",
+    "Red flag: painless firm lump with skin or nipple change.",
+    "Confirmed by: core biopsy with ER, PR and HER2 testing.",
+    "Treatment: surgery, radiotherapy, systemic therapy based on tumour biology."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A breast lump may be cancer or benign disease. Distinguishing them guides biopsy and treatment.",
+   "b": [
+    "Fibroadenoma: smooth, mobile, firm lump in young women, often painless and hormone-responsive.",
+    "Cyst: tender, fluctuant lump that changes with the menstrual cycle and may be aspirated.",
+    "Mastitis: red, warm, painful breast in lactating women, usually with fever and no fixed mass.",
+    "Fat necrosis: firm lump after trauma or surgery, may mimic carcinoma on examination.",
+    "Phyllodes tumour: fast-growing bulky lump, leaf-like architecture on histology, rare but locally aggressive.",
+    "Intraductal papilloma: bloody or clear nipple discharge from a single duct, usually benign."
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "Histologic grade and TNM stage determine prognosis and treatment intensity. Grade describes differentiation; TNM describes spread.",
+   "b": [
+    "Nottingham grade uses tubule formation, nuclear pleomorphism and mitotic count to score G1 to G3.",
+    "T describes tumour size and chest wall or skin involvement; N describes axillary node status.",
+    "M indicates distant metastases such as bone, liver, lung or brain.",
+    "Stage I is small tumour without nodes; stage III is large or locally advanced with nodes.",
+    "Stage IV means distant metastatic disease and usually requires systemic therapy first.",
+    "ER, PR and HER2 testing classifies luminal, HER2-enriched or triple-negative disease."
+   ]
+  },
+  {
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment combines local control with systemic therapy based on stage and receptor status.",
+   "b": [
+    "Early stage: breast-conserving surgery with axillary assessment followed by whole-breast radiotherapy.",
+    "Mastectomy is chosen for large, multicentric disease or patient preference after counselling.",
+    "Locally advanced disease: neoadjuvant chemotherapy or endocrine therapy before surgery.",
+    "Metastatic disease: systemic therapy with endocrine drugs, targeted agents or chemotherapy.",
+    "HER2-positive tumours receive anti-HER2 therapy with chemotherapy or endocrine treatment.",
+    "Triple-negative disease is treated mainly with chemotherapy because hormone targets are absent."
+   ]
+  },
+  {
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Drugs kill dividing cells or block hormone and growth-factor pathways. Toxicity depends on target tissue.",
+   "b": [
+    "Anthracyclines intercalate DNA and inhibit topoisomerase II; cumulative dose can damage heart muscle.",
+    "Monitor cardiac function before and during anthracycline treatment to detect early cardiomyopathy.",
+    "Taxanes stabilise microtubules and block mitosis; neuropathy and myelosuppression are common.",
+    "Aromatase inhibitors lower oestrogen production in postmenopausal women and may cause bone loss.",
+    "Tamoxifen blocks oestrogen receptors and increases endometrial and thromboembolic risk.",
+    "Anti-HER2 monoclonal antibodies block HER2 signalling and require cardiac monitoring."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Breast carcinoma can spread locally and through blood or lymph, causing serious problems that need urgent care. Oncological emergencies include spinal cord compression, superior vena cava obstruction, hypercalcaemia and neutropenic sepsis.",
+   "b": [
+    "Bone metastases cause pain, pathologic fracture and hypercalcaemia with nausea, confusion and polyuria.",
+    "Liver metastases cause right upper quadrant pain, jaundice and ascites.",
+    "Lung metastases cause cough, dyspnoea and pleural effusion.",
+    "Spinal cord compression causes back pain, limb weakness and loss of bladder or bowel control.",
+    "Superior vena cava obstruction causes facial and arm swelling with distended neck veins.",
+    "Neutropenic sepsis after chemotherapy presents as fever and needs immediate broad-spectrum antibiotics."
+   ],
+   "t": [
+    {
+     "a": "Serum calcium",
+     "b": "High calcium suggests humoral hypercalcaemia of malignancy from bone metastases."
+    },
+    {
+     "a": "MRI spine",
+     "b": "Confirms spinal cord compression; urgent steroids and oncology referral are needed."
+    },
+    {
+     "a": "Blood cultures and full blood count",
+     "b": "Neutropenia with fever defines neutropenic sepsis and guides urgent antibiotics."
+    }
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "Early detection improves survival, and regular follow-up finds recurrence or treatment complications. Prognosis depends on stage, tumour grade, hormone receptor status and HER2 status.",
+   "b": [
+    "Mammography screening detects non-palpable cancers in asymptomatic women.",
+    "Breast self-awareness helps patients report new lumps, skin changes or nipple discharge.",
+    "Follow-up includes history, examination and imaging based on stage and treatment.",
+    "Local recurrence may appear in the breast, chest wall or ipsilateral nodes.",
+    "Distant recurrence commonly affects bone, liver, lung and brain.",
+    "Hormone receptor-positive tumours generally have a better prognosis than triple-negative tumours."
    ],
    "t": [
     {
      "a": "Mammogram",
-     "b": "Dense breast tissue may mask lesions; repeat imaging or ultrasound is needed"
+     "b": "Shows microcalcifications or a mass; BI-RADS guides need for biopsy."
     },
     {
      "a": "Ultrasound",
-     "b": "Benign cysts appear anechoic; solid masses warrant biopsy"
+     "b": "Distinguishes cystic from solid lesions, especially in dense breasts."
+    },
+    {
+     "a": "Core biopsy with ER, PR and HER2 testing",
+     "b": "Defines tumour subtype and guides endocrine or targeted therapy."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Rapid growth, ulceration, fever, or systemic symptoms suggest aggressive disease or metastasis. Complications include local invasion and distant spread.",
-   "b": [
-    "Bone pain (possible metastasis)"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treatment is multimodal: surgery (lumpectomy or mastectomy), systemic therapy (hormonal, HER2‑targeted, chemotherapy) and radiotherapy. Choice depends on tumour biology and stage.",
-   "b": [
-    "Supportive care: pain control, psychosocial support"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular clinical exams and annual mammograms after treatment reduce recurrence risk. Lifestyle changes and prophylactic surgery are options for high‑risk patients.",
-   "b": [
-    "Risk‑reduction mastectomy for BRCA carriers"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Benign breast lesions such as fibroadenoma, cysts, and mastitis can mimic carcinoma clinically.",
-   "b": [
-    "Mastitis – erythema, warmth, fever"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Dense breast tissue can mask lesions on mammography; low Ki‑67 may underestimate proliferation in aggressive tumours.",
-   "b": [
-    "Low Ki‑67 in triple‑negative tumours – may still be aggressive"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly enlarging breast lump",
-  "Breast ulceration or nipple discharge",
-  "Unexplained weight loss or bone pain",
-  "Sudden onset of breast pain with fever"
+  "new painless breast lump",
+  "bloody or clear nipple discharge",
+  "skin dimpling or orange-peel skin",
+  "new nipple inversion",
+  "lump in armpit",
+  "red swollen warm breast",
+  "bone pain"
  ],
  "faq": [
   {
-   "q": "What is the most common type of breast carcinoma?",
-   "a": "Invasive ductal carcinoma accounts for about 70–80% of cases."
+   "q": "What is breast carcinoma?",
+   "a": "A malignant tumour of breast gland tissue, most often invasive carcinoma of no special type."
   },
   {
-   "q": "Can breast cancer be cured?",
-   "a": "Early‑stage disease is often curable with surgery and adjuvant therapy; advanced disease is managed palliatively."
+   "q": "How is it diagnosed?",
+   "a": "Clinical breast examination, mammogram or ultrasound, and core needle biopsy with histology."
   },
   {
-   "q": "Why is hormone therapy used?",
-   "a": "ER‑positive tumours rely on estrogen; blocking its action reduces tumour growth."
+   "q": "Why are ER, PR and HER2 tested?",
+   "a": "They show tumour biology and guide endocrine or targeted therapy and prognosis."
   }
  ],
  "exam": [
-  "Explain how the TNM staging system informs treatment decisions for breast carcinoma.",
-  "Describe the role of hormone receptors and HER2 status in selecting systemic therapy.",
-  "Outline the key clinical features that differentiate inflammatory breast carcinoma from other breast lesions."
+  "What is the most common histologic type of invasive breast carcinoma? — Invasive carcinoma of no special type, formerly called infiltrating ductal carcinoma.",
+  "What does peau d'orange indicate? — Dermal lymphatic obstruction by tumour emboli causing cutaneous lymphedema and dimpling around hair follicles, classically in inflammatory breast carcinoma.",
+  "What is the role of ER and PR testing? — They are hormone receptors that predict response to endocrine therapy and give prognostic information.",
+  "Why is HER2 status tested? — HER2-positive tumours may be treated with HER2-directed targeted therapy.",
+  "How is breast carcinoma staged? — Using the TNM system based on tumour size, nodal involvement and distant metastasis.",
+  "What are key reproductive risk factors? — Early menarche, late menopause, nulliparity and older age at first birth.",
+  "When is radiotherapy avoided after mastectomy? — It is not routinely given after mastectomy unless there are high-risk features such as large tumour, positive nodes or close margins.",
+  "What does triple-negative mean? — The tumour is ER negative, PR negative and HER2 negative, so endocrine and HER2-directed therapies are not useful.",
+  "What is the role of core biopsy? — It provides tissue for histologic type, grade, receptor status and treatment planning before definitive surgery.",
+  "What are common warning signs? — New painless lump, nipple discharge, skin dimpling, nipple inversion or axillary lymphadenopathy.",
+  "What is the difference between invasive and in situ carcinoma? — Invasive carcinoma breaches the basement membrane and can metastasise; in situ carcinoma remains confined to ducts or lobules.",
+  "Which systemic therapies are chosen based on receptor status? — Endocrine therapy for ER/PR-positive tumours, HER2-directed therapy for HER2-positive tumours, and chemotherapy for triple-negative or high-risk disease."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old woman has a firm, irregular breast mass. Core biopsy shows malignant glands forming in fibrous stroma with no special features. What is the most likely histologic type?",
+   "o": [
+    "Invasive carcinoma of no special type",
+    "Lobular carcinoma in situ",
+    "Mucinous carcinoma",
+    "Medullary carcinoma",
+    "Papillary carcinoma"
+   ],
+   "a": 0,
+   "e": "Invasive carcinoma of no special type is the commonest breast carcinoma and lacks specific histologic features. Lobular carcinoma in situ is non-invasive. Mucinous, medullary and papillary carcinomas have distinct morphology not described here."
+  },
+  {
+   "q": "A 50-year-old woman’s invasive breast carcinoma is strongly estrogen receptor positive. What does this indicate?",
+   "o": [
+    "Likely benefit from endocrine therapy",
+    "High-grade tumour",
+    "Triple-negative phenotype",
+    "Need for chemotherapy only",
+    "Poor prognosis regardless of treatment"
+   ],
+   "a": 0,
+   "e": "Estrogen receptor positivity predicts response to endocrine therapy and generally indicates a less aggressive biology. It does not define high grade, triple-negative disease, or chemotherapy-only management."
+  },
+  {
+   "q": "A 45-year-old woman has a breast lump with red, thickened skin and prominent pores. What mechanism causes this skin change?",
+   "o": [
+    "Tumour emboli blocking dermal lymphatics",
+    "Skin invasion by lobular carcinoma",
+    "Direct fungal infection",
+    "Allergic reaction to deodorant",
+    "Fat necrosis from trauma"
+   ],
+   "a": 0,
+   "e": "Peau d’orange results from dermal lymphatic obstruction by tumour emboli causing cutaneous lymphedema, classically in inflammatory breast carcinoma. The other options do not produce this sign."
+  },
+  {
+   "q": "A 62-year-old woman’s tumour is 3 cm, confined to the breast, with ipsilateral mobile axillary nodes and no distant spread. What is the TNM stage?",
+   "o": [
+    "T2 N1 M0",
+    "T1 N1 M0",
+    "T2 N0 M0",
+    "T3 N1 M0",
+    "T2 N1 M1"
+   ],
+   "a": 0,
+   "e": "A tumour more than 2 cm but not more than 5 cm is T2. Ipsilateral mobile axillary nodes are N1. No distant metastasis is M0, giving stage IIB."
+  },
+  {
+   "q": "A 58-year-old woman’s carcinoma lacks estrogen receptor, progesterone receptor and HER2 expression. How is this classified?",
+   "o": [
+    "Triple-negative breast carcinoma",
+    "HER2-positive carcinoma",
+    "Luminal A carcinoma",
+    "Lobular carcinoma",
+    "Carcinoma in situ"
+   ],
+   "a": 0,
+   "e": "Absence of ER, PR and HER2 defines triple-negative breast carcinoma. It is not HER2-positive or luminal, and receptor status does not indicate in situ disease."
+  },
+  {
+   "q": "A 48-year-old woman has a 2 cm breast carcinoma with no lymph node involvement and no metastasis. What is the TNM classification?",
+   "o": [
+    "T1 N0 M0",
+    "T2 N0 M0",
+    "T1 N1 M0",
+    "T2 N1 M0",
+    "T1 N0 M1"
+   ],
+   "a": 0,
+   "e": "A tumour 2 cm or smaller is T1. No regional lymph node involvement is N0 and no distant metastasis is M0."
+  },
+  {
+   "q": "A 52-year-old woman has a 2 cm invasive breast carcinoma of no special type, ER positive, PR positive, HER2 negative, no axillary nodes. Which systemic therapy is most appropriate?",
+   "o": [
+    "Chemotherapy alone",
+    "Endocrine therapy alone",
+    "Trastuzumab alone",
+    "Radiotherapy alone",
+    "Observation alone"
+   ],
+   "a": 1,
+   "e": "ER/PR positive, HER2 negative disease is hormone receptor driven, so endocrine therapy is indicated; trastuzumab is for HER2 positive disease and chemotherapy is not automatically required for this favourable profile."
+  },
+  {
+   "q": "A 45-year-old woman with a breast lump has biopsy showing invasive carcinoma. Which test guides endocrine therapy selection?",
+   "o": [
+    "ER and PR immunohistochemistry",
+    "HER2 immunohistochemistry only",
+    "Ki-67 alone",
+    "CA 15-3 serum level",
+    "BRCA testing alone"
+   ],
+   "a": 0,
+   "e": "ER and PR status determine eligibility for endocrine therapy; HER2 guides anti-HER2 therapy, Ki-67 is prognostic, CA 15-3 is not diagnostic, and BRCA testing does not directly select endocrine therapy."
+  },
+  {
+   "q": "A 38-year-old woman with triple-negative breast carcinoma is being counselled. Which feature is most characteristic?",
+   "o": [
+    "ER positive, PR positive, HER2 negative",
+    "ER negative, PR negative, HER2 negative",
+    "ER negative, PR positive, HER2 negative",
+    "ER positive, PR negative, HER2 positive",
+    "ER negative, PR negative, HER2 positive"
+   ],
+   "a": 1,
+   "e": "Triple-negative means absence of ER, PR and HER2 expression; endocrine therapy and trastuzumab are not effective, so treatment relies mainly on chemotherapy."
+  },
+  {
+   "q": "A 60-year-old woman has breast skin thickening with an orange-peel appearance and a palpable mass. What does this sign indicate?",
+   "o": [
+    "Dermal lymphatic obstruction by tumour emboli",
+    "Simple fat necrosis",
+    "Benign fibrocystic change",
+    "Skin infection only",
+    "Previous radiotherapy effect"
+   ],
+   "a": 0,
+   "e": "Peau d'orange results from tumour emboli blocking dermal lymphatics causing cutaneous lymphedema, classically associated with inflammatory breast carcinoma; infection or fat necrosis does not produce this specific pattern."
+  },
+  {
+   "q": "A 70-year-old woman with invasive breast carcinoma has a 5 cm tumour fixed to chest wall, ipsilateral axillary nodes, no distant metastases. What is the TNM stage group?",
+   "o": [
+    "Stage II",
+    "Stage III",
+    "Stage IV",
+    "Stage I",
+    "Cannot be determined"
+   ],
+   "a": 1,
+   "e": "T2 or greater with chest wall fixation and nodal involvement without distant disease corresponds to locally advanced stage III; stage IV requires distant metastases."
+  },
+  {
+   "q": "A 30-year-old woman with breast carcinoma and a strong family history asks about risk. Which factor increases breast carcinoma risk?",
+   "o": [
+    "Early menarche and late menopause",
+    "First pregnancy before age 20",
+    "Regular physical activity",
+    "Bilateral oophorectomy before age 35",
+    "Low body mass index after menopause"
+   ],
+   "a": 0,
+   "e": "Prolonged lifetime oestrogen exposure from early menarche and late menopause increases risk; early first pregnancy and oophorectomy are generally protective."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 55-year-old woman has a painless lump in the upper outer quadrant of the right breast with axillary lymphadenopathy. Name the most likely histological type of invasive breast carcinoma and state two receptors tested on the biopsy that guide systemic therapy.",
+   "marks": 5,
+   "answer": "Most likely invasive carcinoma of no special type (NST), formerly infiltrating ductal carcinoma. Test oestrogen receptor (ER) and progesterone receptor (PR) to guide endocrine therapy; human epidermal growth factor receptor 2 (HER2) is also tested to guide targeted therapy."
+  },
+  {
+   "q": "Describe the TNM staging components used for breast carcinoma and give one example of how T stage is assigned by tumour size.",
+   "marks": 5,
+   "answer": "T describes primary tumour size and local extent; N describes regional axillary lymph node involvement; M describes distant metastasis. Example: T1 means tumour 20 mm or less in greatest dimension; T2 means tumour more than 20 mm but 50 mm or less."
+  },
+  {
+   "q": "A core biopsy shows invasive carcinoma NST, grade 3, ER negative, PR negative, HER2 negative. Name this molecular subtype and state one clinical implication.",
+   "marks": 5,
+   "answer": "Triple-negative breast carcinoma. It does not respond to endocrine therapy or HER2-targeted therapy, so treatment relies mainly on chemotherapy, and prognosis is generally more aggressive."
+  },
+  {
+   "q": "Explain the clinical sign peau d'orange and the underlying mechanism in breast carcinoma.",
+   "marks": 5,
+   "answer": "Peau d'orange is skin of the breast appearing like orange peel with prominent hair follicles. It results from tumour emboli blocking dermal lymphatics, causing cutaneous lymphatic oedema and skin dimpling around follicles."
+  },
+  {
+   "q": "List four established risk factors for developing breast carcinoma.",
+   "marks": 5,
+   "answer": "Increasing age; female sex; family history or inherited BRCA1/BRCA2 mutation; early menarche and late menopause; nulliparity or first childbirth after age 30; postmenopausal obesity; prior chest radiation; alcohol use; hormone replacement therapy."
+  },
+  {
+   "q": "Outline the triple assessment used to diagnose a suspicious breast lump.",
+   "marks": 5,
+   "answer": "Clinical examination and history; imaging with mammography and/or ultrasound; pathological assessment by core needle biopsy or fine needle aspiration for histology or cytology."
+  },
+  {
+   "q": "Name two local treatment options and two systemic treatment options for early breast carcinoma.",
+   "marks": 5,
+   "answer": "Local: breast-conserving surgery with radiotherapy, or mastectomy. Systemic: endocrine therapy for ER-positive tumours; chemotherapy; HER2-targeted therapy for HER2-positive tumours."
+  },
+  {
+   "q": "Describe three complications of locally advanced breast carcinoma.",
+   "marks": 5,
+   "answer": "Skin ulceration and fungation with infection; fixed matted axillary lymph nodes; chest wall invasion causing pain; distant metastasis to bone, liver, lung or brain; malignant pleural effusion."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss breast carcinoma under the headings: causes and risk factors, pathogenesis and morphology, clinical features, investigations and staging, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes and risk factors (4 marks)** Breast carcinoma is a malignant epithelial tumour of the breast, most often invasive carcinoma of no special type (NST), formerly infiltrating ductal carcinoma. Risk increases with age and female sex. Reproductive factors include early menarche, late menopause, nulliparity and first childbirth after age 30. Family history, especially BRCA1 or BRCA2 mutation, prior chest irradiation, postmenopausal obesity, alcohol use and prolonged hormone replacement therapy also increase risk. **Pathogenesis and morphology (4 marks)** Genetic damage in breast ductal or lobular epithelial cells leads to uncontrolled proliferation. Non-invasive disease is ductal carcinoma in situ; invasive disease breaches the basement membrane. Invasive NST shows glandular and fibrous stroma. Special types include lobular, mucinous and tubular carcinoma. Histologic grade uses tubule formation, nuclear pleomorphism and mitotic count; higher grade indicates worse prognosis. **Clinical features (4 marks)** Common presentation is a painless, firm, irregular breast lump, often in the upper outer quadrant. Nipple changes include inversion, retraction or blood-stained discharge. Skin changes include dimpling and peau d'orange from dermal lymphatic obstruction. Axillary lymph nodes may be enlarged, fixed or matted. Breast pain is less common. Inflammatory carcinoma presents with diffuse redness, warmth and oedema. **Investigations and staging (4 marks)** Triple assessment combines clinical examination, imaging and biopsy. Mammography and ultrasound are first-line; MRI is used in selected cases. Core needle biopsy provides histology, grade and receptor status. Oestrogen receptor, progesterone receptor and HER2 are tested to guide systemic therapy. Staging uses TNM: T for tumour size and local extent, N for axillary lymph node involvement, M for distant metastasis. **Management (4 marks)** Early disease is treated with breast-conserving surgery plus radiotherapy or mastectomy, with sentinel node biopsy or axillary clearance as indicated. ER-positive tumours receive endocrine therapy. HER2-positive tumours receive HER2-targeted therapy. Chemotherapy is used for higher-risk, larger, node-positive or triple-negative disease. Radiotherapy follows breast conservation and is considered after mastectomy in high-risk cases. **Complications (4 marks)** Local complications include skin ulceration, fungation, infection, pain and lymphoedema of the arm after axillary surgery. Regional spread causes fixed matted axillary nodes. Distant metastasis to bone, liver, lung or brain causes pain, fractures, jaundice, respiratory symptoms or neurological deficits. Treatment-related complications include arm lymphoedema, radiotherapy skin changes and systemic therapy adverse effects."
+  }
  ],
  "related": [
-  "Breast imaging",
-  "Breast surgery",
-  "Breast radiotherapy",
-  "Hormone‑receptor testing",
-  "HER2‑targeted therapy"
+  "Fibroadenoma",
+  "Intraductal papilloma",
+  "Mastitis",
+  "Ductal carcinoma in situ",
+  "Lobular carcinoma in situ",
+  "Axillary lymph node dissection",
+  "Sentinel lymph node biopsy",
+  "Tamoxifen"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
