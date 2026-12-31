@@ -136,6 +136,12 @@ function newsOnce(limit: number, category: string): Kept {
 }
 export function useNews(limit = 200, category = NEWS_CATEGORY) {
   const [news, setNews] = useState<News[] | null>(() => kept.get(category)?.list?.slice(0, limit) ?? null);
-  useEffect(() => { let on = true; void newsOnce(limit, category).asked.then((n) => { if (on) setNews(n.slice(0, limit)); }, () => { if (on) setNews((n) => n ?? []); }); return () => { on = false; }; }, [limit, category]);
+  useEffect(() => {
+    let on = true, timer = 0;
+    // an empty answer nearly always means that the request failed: it is asked for once more before the page says that there is nothing
+    const ask = (again: boolean) => void newsOnce(limit, category).asked.catch(() => [] as News[]).then((n) => { if (!on) return; if (n.length || !again) setNews((old) => (n.length ? n.slice(0, limit) : old ?? [])); else timer = window.setTimeout(() => ask(false), 2500); });
+    ask(true);
+    return () => { on = false; window.clearTimeout(timer); };
+  }, [limit, category]);
   return news;
 }

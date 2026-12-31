@@ -21,6 +21,7 @@ export default function HomeNews() {
   useEffect(() => { if (!playing || held || n < 2) return; const t = window.setTimeout(() => setAt((i) => (i + 1) % n), SHOWN); return () => window.clearTimeout(t); }, [playing, held, n, at]);
   // the picture that comes next is fetched before its turn, so no slide opens empty
   useEffect(() => { if (n < 2) return; for (const s of [slides[(at + 1) % n], slides[(at + n - 1) % n]]) { const i = new Image(); i.src = pictureAt(s.cover_image_url!, 960); } }, [at, n]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!news) return <div aria-hidden className="mx-auto w-full max-w-[1280px] animate-pulse pt-14 motion-reduce:animate-none sm:px-5 sm:pt-20"><div className="mx-5 mb-6 h-10 w-64 rounded-xl bg-muted sm:mx-0 sm:w-96" /><div className="h-[34rem] bg-muted sm:h-[38rem] sm:rounded-[2rem]" /></div>;
   if (!n) return null;
   const go = (i: number) => { setPlaying(false); setAt((i + n) % n); };
   const round = "flex h-12 w-12 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur transition-colors hover:bg-white/30";
