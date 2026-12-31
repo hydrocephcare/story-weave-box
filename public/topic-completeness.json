@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T23:36:21.716Z",
+  "generatedAt": "2026-12-31T00:57:39.990Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3127,
-    "complete": 852,
-    "incomplete": 2275,
-    "completenessPercent": 27.2,
+    "total": 3129,
+    "complete": 874,
+    "incomplete": 2255,
+    "completenessPercent": 27.9,
     "incompleteExamples": [
       {
         "slug": "internal-medicine",
@@ -633,6 +633,38 @@
         }
       },
       {
+        "slug": "left-ventricle",
+        "name": "Left Ventricle",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1332,
+          "sections": 10,
+          "weakSections": 0,
+          "examPrompts": 7,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "delirium",
         "name": "Delirium",
         "publishedReady": false,
@@ -698,38 +730,6 @@
           "sections": 10,
           "weakSections": 7,
           "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "left-ventricle",
-        "name": "Left Ventricle",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 1332,
-          "sections": 10,
-          "weakSections": 0,
-          "examPrompts": 7,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -957,6 +957,42 @@
         }
       },
       {
+        "slug": "ion-channels",
+        "name": "Ion Channels",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 362,
+          "sections": 6,
+          "weakSections": 5,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "aflatoxin",
         "name": "Aflatoxin",
         "publishedReady": false,
@@ -989,42 +1025,6 @@
           "weakSections": 4,
           "examPrompts": 0,
           "faqs": 0,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "ion-channels",
-        "name": "Ion Channels",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 362,
-          "sections": 6,
-          "weakSections": 5,
-          "examPrompts": 8,
-          "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
           "essays": 0
@@ -1843,10 +1843,10 @@
     ]
   },
   "localGeneratedSources": {
-    "total": 3127,
-    "complete": 745,
-    "incomplete": 2382,
-    "completenessPercent": 23.8,
+    "total": 3129,
+    "complete": 765,
+    "incomplete": 2364,
+    "completenessPercent": 24.4,
     "incompleteExamples": [
       {
         "slug": "clearance",
@@ -2706,6 +2706,38 @@
         }
       },
       {
+        "slug": "left-ventricle",
+        "name": "Left Ventricle",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1332,
+          "sections": 10,
+          "weakSections": 0,
+          "examPrompts": 7,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "delirium",
         "name": "Delirium",
         "publishedReady": false,
@@ -2771,38 +2803,6 @@
           "sections": 10,
           "weakSections": 7,
           "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "left-ventricle",
-        "name": "Left Ventricle",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 1332,
-          "sections": 10,
-          "weakSections": 0,
-          "examPrompts": 7,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -3030,6 +3030,42 @@
         }
       },
       {
+        "slug": "ion-channels",
+        "name": "Ion Channels",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 362,
+          "sections": 6,
+          "weakSections": 5,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "aflatoxin",
         "name": "Aflatoxin",
         "publishedReady": false,
@@ -3062,42 +3098,6 @@
           "weakSections": 4,
           "examPrompts": 0,
           "faqs": 0,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "ion-channels",
-        "name": "Ion Channels",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 362,
-          "sections": 6,
-          "weakSections": 5,
-          "examPrompts": 8,
-          "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
           "essays": 0
@@ -3592,35 +3592,11 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 1536,
-    "complete": 850,
-    "incomplete": 686,
-    "completenessPercent": 55.3,
+    "total": 1555,
+    "complete": 872,
+    "incomplete": 683,
+    "completenessPercent": 56.1,
     "incompleteExamples": [
-      {
-        "slug": "basement-membrane-pathology",
-        "name": "Basement Membrane Pathology",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 577,
-          "sections": 10,
-          "weakSections": 5,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
       {
         "slug": "ultrasound-scan",
         "name": "Ultrasound Scan",
@@ -3638,30 +3614,6 @@
           "teachingWords": 554,
           "sections": 10,
           "weakSections": 4,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "packed-cell-volume-in-children",
-        "name": "Packed Cell Volume in Children",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 395,
-          "sections": 10,
-          "weakSections": 5,
           "examPrompts": 8,
           "faqs": 3,
           "mcqs": 0,
@@ -4826,12 +4778,61 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "preeclampsia",
+        "name": "Preeclampsia",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 448,
+          "sections": 8,
+          "weakSections": 3,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "ureterovesical-junction-obstruction-in-children",
+        "name": "Ureterovesical Junction Obstruction in Children",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:7",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 489,
+          "sections": 10,
+          "weakSections": 7,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4663,
-    "completeRecords": 1702,
-    "incompleteRecords": 2961
+    "publishedTopicRecords": 4684,
+    "completeRecords": 1746,
+    "incompleteRecords": 2938
   }
 }
