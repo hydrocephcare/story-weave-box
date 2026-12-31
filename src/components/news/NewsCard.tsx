@@ -5,7 +5,9 @@ import { labelOf, newsAge, newsPath, type News } from "@/lib/news";
 /** A Commons picture at the size of the card, from our own copy (functions/api/pic.js). Other pictures are used as they are. */
 export const pictureAt = (url: string, width: 330 | 500 | 960) => {
   const m = /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/([0-9a-f]\/[0-9a-f]{2}\/([^/]+\.(?:jpe?g|png)))\/1280px-\2$/i.exec(url);
-  return m ? `/api/pic?w=${width}&f=${encodeURIComponent(decodeURIComponent(m[1]))}` : url;
+  // a picture that is narrower than 1280 comes as the original file, which can be ten times larger than what the page needs
+  const whole = m ?? /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/([0-9a-f]\/[0-9a-f]{2}\/[^/]+\.(?:jpe?g|png))$/i.exec(url);
+  return whole ? `/api/pic?w=${width}&f=${encodeURIComponent(decodeURIComponent(whole[1]))}` : url;
 };
 
 export function NewsPicture({ item, className = "", eager = false, width = 500 }: { item: News; className?: string; eager?: boolean; width?: 330 | 500 | 960 }) {
