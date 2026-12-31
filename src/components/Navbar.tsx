@@ -87,6 +87,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
     { to: "/health-calculators", label: "Health calculators", icon: Calculator },
     { to: "/vaccines", label: "Child vaccines", icon: Syringe },
     { to: "/wellbeing", label: "Mind and mood", icon: Smile },
+    { to: "/lab-results", label: "Understand test results", icon: FlaskConical },
     { to: "/outbreaks", label: "Outbreaks now", icon: Globe2 },
     { to: "/visit-plan", label: "Get ready for a visit", icon: ClipboardList },
     { to: "/get-help", label: "Get help", icon: Phone },

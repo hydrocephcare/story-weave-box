@@ -6,6 +6,7 @@ export const HEALTH_PAGES = [
   { to: "/questions", name: ["Health questions", "Maswali ya afya"], short: ["Clear answers to what people ask most", "Majibu ya maswali yanayoulizwa zaidi"] },
   { to: "/medicines", name: ["Medicines", "Dawa"], short: ["What a medicine is for, and which ones clash", "Dawa ni ya nini, na zipi hazipatani"] },
   { to: "/health-calculators", name: ["Health calculators", "Vikokotoo vya afya"], short: ["Weight, blood pressure, sugar, pregnancy and more", "Uzito, shinikizo la damu, sukari, ujauzito na zaidi"] },
+  { to: "/lab-results", name: ["Understand test results", "Elewa matokeo ya vipimo"], short: ["What the numbers on your lab paper mean", "Maana ya namba kwenye karatasi ya maabara"] },
   { to: "/vaccines", name: ["Child vaccines", "Chanjo za mtoto"], short: ["The day of every visit in Kenya, from the birth date", "Siku ya kila ziara nchini Kenya, kutoka tarehe ya kuzaliwa"] },
   { to: "/outbreaks", name: ["Outbreaks now", "Milipuko ya magonjwa"], short: ["What WHO reports today, and how to stay safe", "Kinachoripotiwa na WHO leo, na jinsi ya kujikinga"] },
   { to: "/visit-plan", name: ["Get ready for a visit", "Jiandae kwa kliniki"], short: ["What to ask and what to bring", "Cha kuuliza na cha kubeba"] },

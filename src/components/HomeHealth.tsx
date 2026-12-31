@@ -8,7 +8,7 @@ import { useSay } from "@/health/lang";
 /** Health help on the home page: one tap on what is wrong, the tools beside it. */
 export default function HomeHealth() {
   const say = useSay();
-  const tools = HEALTH_PAGES.filter((p) => ["/first-aid", "/outbreaks", "/medicines", "/health-calculators", "/vaccines", "/wellbeing", "/get-help"].includes(p.to));
+  const tools = HEALTH_PAGES.filter((p) => ["/first-aid", "/outbreaks", "/medicines", "/lab-results", "/health-calculators", "/vaccines", "/wellbeing", "/get-help"].includes(p.to));
   return (
     <section className="mx-auto max-w-6xl px-5 pt-10 sm:pt-14" aria-labelledby="home-health">
       <div className="flex flex-wrap items-center justify-between gap-3 border-t-2 border-foreground pt-3"><h2 id="home-health" className="font-serif text-2xl font-bold sm:text-[2rem]"><Link to="/health" className="hover:text-primary">{say(["Health for everyone", "Afya kwa wote"])}</Link></h2><LangSwitch /></div>

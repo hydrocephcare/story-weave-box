@@ -8,6 +8,7 @@ import { CHECKS, resultOf } from "@/health/wellbeing.js";
 import { HEALTH_PAGES } from "@/health/pages.js";
 import { HEALTH_PATHS, healthText } from "@/health/serverText.js";
 import { KNOWN, outbreaksFrom, readTitle } from "@/health/outbreaks.js";
+import { LABS, LAB_GROUPS, rangeIn, rangeText, readLab } from "@/health/labs.js";
 import { wordsToKeep } from "@/pages/Questions";
 import { calendar, plan, visitDay } from "@/health/vaccines.js";
 import { WRITERS, ahead, waitTurn } from "../../scripts/workflows/wait-turn.mjs";
@@ -142,6 +143,22 @@ describe("outbreaks and asking", () => {
   });
   it("keeps only the subject of a question somebody asks", () => {
     expect(wordsToKeep("What causes a swollen knee?")).toBe("causes swollen knee"); expect(wordsToKeep("call me on 0712345678")).toBe("call"); expect(wordsToKeep("my name is Jane and I have had pain in my back since last week")).toBe("");
+  });
+});
+
+describe("test results", () => {
+  const lab = (id: string) => LABS.find((l: { id: string }) => l.id === id)!;
+  it("reads a value for a woman, a man and by the range on the paper", () => {
+    expect(readLab(lab("hb"), 12.5, "f", null).state).toBe("normal"); expect(readLab(lab("hb"), 12.5, "m", null)).toMatchObject({ state: "low", now: false }); expect(readLab(lab("hb"), 6.5, "f", null)).toMatchObject({ state: "low", now: true });
+    expect(readLab(lab("k"), 6.4, "f", null)).toMatchObject({ state: "high", now: true }); expect(readLab(lab("wbc"), 11.5, "f", [4, 12]).state).toBe("normal"); expect(readLab(lab("wbc"), 11.5, "f", [12, 4]).state).toBe("high");
+  });
+  it("reads the other unit of the report, so 5 mg/dL of bilirubin is not called normal", () => {
+    expect(readLab(lab("bili"), 5, "f", null, "mg/dL")).toMatchObject({ state: "high", now: true }); expect(readLab(lab("creat"), 1, "m", null, "mg/dL").state).toBe("normal"); expect(readLab(lab("glu"), 95, "f", null, "mg/dL").state).toBe("normal"); expect(readLab(lab("hb"), 65, "f", null, "g/L").now).toBe(true);
+    expect(rangeIn(lab("glu"), "f", "mg/dL")).toEqual([72, 108]); expect(rangeIn(lab("hdl"), "f", "mg/dL")).toEqual([46, 99]); expect(readLab(lab("creat"), 1.4, "m", [0.7, 1.3], "mg/dL").state).toBe("high");
+  });
+  it("has a meaning for every side a value can fall on, in both languages", () => {
+    expect(new Set(LABS.map((l: { id: string }) => l.id)).size).toBe(LABS.length); expect([rangeText([0, 5])[0], rangeText([90, 999])[0], rangeText([12, 15.5])[0]]).toEqual(["up to 5", "90 or more", "12 to 15.5"]);
+    for (const l of LABS) { expect(l.group in LAB_GROUPS, l.id).toBe(true); expect(l.low || l.high, l.id).toBeTruthy(); for (const t of [l.name, l.what, l.low, l.high]) if (t) expect(t.filter(Boolean), l.id).toHaveLength(2); for (const s of [l.f, l.m]) { expect(s[0]).toBeLessThan(s[1]); if (l.now?.below !== undefined) expect(l.now.below).toBeLessThan(s[0]); if (l.now?.above !== undefined) expect(l.now.above).toBeGreaterThan(s[1]); } }
   });
 });
 

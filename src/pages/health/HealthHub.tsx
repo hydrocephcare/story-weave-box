@@ -11,7 +11,7 @@ import { QUESTIONS_CATEGORY, useNews } from "@/lib/news";
 /** The front page of health for people who do not study medicine: what is wrong, what to do, who to ask. */
 export default function HealthHub() {
   const say = useSay(), answers = useNews(6, QUESTIONS_CATEGORY);
-  const tools = HEALTH_PAGES.filter((p) => ["/medicines", "/health-calculators", "/outbreaks", "/vaccines", "/visit-plan", "/wellbeing", "/questions"].includes(p.to));
+  const tools = HEALTH_PAGES.filter((p) => ["/medicines", "/health-calculators", "/lab-results", "/outbreaks", "/vaccines", "/visit-plan", "/wellbeing", "/questions"].includes(p.to));
   const pill = "inline-flex min-h-11 items-center rounded-full px-5 py-2 text-base font-bold";
   return (
     <HealthShell path="/health" about="my health" title={["What do you need help with?", "Unahitaji msaada gani?"]} lead={["Check a symptom, act in an emergency, understand a medicine or a test, and find someone to talk to. Free, in English and Kiswahili.", "Angalia dalili, chukua hatua wakati wa dharura, elewa dawa au kipimo, na upate mtu wa kuzungumza naye. Bure, kwa Kiingereza na Kiswahili."]}>

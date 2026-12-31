@@ -8,6 +8,7 @@ import { CHECKS } from "./wellbeing.js";
 import { VISITS, MALARIA_COUNTIES, YELLOW_COUNTIES } from "./vaccines.js";
 import { BRING, REASONS } from "./visit.js";
 import { KNOWN } from "./outbreaks.js";
+import { LABS, LAB_GROUPS, rangeText } from "./labs.js";
 import { POLICY } from "./policy.js";
 
 const esc = (v) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -33,6 +34,10 @@ export function healthText(path, outbreaks = []) {
     return { html: `${outbreaks.length ? `<h2>Reported by WHO in the last 90 days</h2>${outbreaks.map((o) => `<section><h3>${esc(o.name[0])}${o.places.length ? `: ${esc(o.places.join(", "))}` : ""}</h3><p>Last report: <time datetime="${o.at}">${day(o.at)}</time>. <a href="${esc(o.reports[0].url)}">${esc(o.reports[0].title)} (WHO)</a></p>${o.known ? facts(o.known) : ""}</section>`).join("")}` : ""}<h2>${outbreaks.length ? "Other outbreak diseases" : "Outbreak diseases"}</h2>${KNOWN.filter((k) => !now.has(k.id)).map((k) => `<h3>${both(k.name)}</h3>${facts(k)}`).join("")}${also}`,
       schema: outbreaks.length ? [{ "@context": "https://schema.org", "@type": "ItemList", name: "Outbreaks reported by WHO", itemListElement: outbreaks.map((o, i) => ({ "@type": "ListItem", position: i + 1, name: o.name[0], url: `${SITE}/outbreaks#${o.id}` })) }] : [] };
   }
+  if (path === "/lab-results") {
+    const range = (l) => (l.f.join() === l.m.join() ? rangeText(l.f)[0] : `women ${rangeText(l.f)[0]}, men ${rangeText(l.m)[0]}`);
+    return { html: Object.entries(LAB_GROUPS).map(([g, n]) => `<h2>${both(n)}</h2>${LABS.filter((l) => l.group === g).map((l) => `<h3>${esc(l.name[0])}</h3><p>${esc(l.what[0])} Usual range for adults: ${esc(range(l))} ${esc(l.unit)}.${l.low ? ` <strong>Low:</strong> ${esc(l.low[0])}` : ""}${l.high ? ` <strong>High:</strong> ${esc(l.high[0])}` : ""}</p>`).join("")}`).join("") + also };
+  }
   if (path === "/visit-plan") return { html: REASONS.map((r) => `<h2>${both(r.name)}</h2>${ul(r.ask.map((q) => esc(q[0])))}`).join("") + `<h2>Take with you</h2>${ul(BRING.map((b) => esc(b[0])))}${also}` };
   if (path === "/how-we-write") return { html: POLICY.map((s) => `<h2>${esc(s.h[0])}</h2>${s.p.map((p) => `<p>${esc(p[0])}</p>`).join("")}`).join("") + also };
   const m = MEDICINES.find((x) => path === `/medicines/${x.slug}`);
@@ -42,4 +47,4 @@ export function healthText(path, outbreaks = []) {
     html: `<p>${esc(m.name)} is used for: ${esc(m.use.toLowerCase())}.${m.us !== m.name.toLowerCase() ? ` On US labels it is called ${esc(m.us)}.` : ""}</p>${clash.length ? `<h2>Dangerous with</h2>${ul(clash.map((o) => `${link(`/medicines/${o.slug}`, o.name)}: ${esc(knownDanger(m, o))}`))}` : ""}<h2>Other medicines of this kind</h2>${ul(MEDICINES.filter((o) => o.group === m.group && o !== m).slice(0, 12).map((o) => `${link(`/medicines/${o.slug}`, o.name)}: ${esc(o.use)}`))}${also}`,
     schema: [{ "@context": "https://schema.org", "@type": "Drug", name: m.name, ...(m.us !== m.name.toLowerCase() ? { alternateName: m.us } : {}), url: `${SITE}${path}`, description: `Used for ${m.use.toLowerCase()}.` }, { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["Medicines", `${SITE}/medicines`], [m.name, `${SITE}${path}`]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) }] };
 }
-export const HEALTH_PATHS = ["/health", "/symptom-checker", "/first-aid", "/medicines", "/health-calculators", "/vaccines", "/outbreaks", "/visit-plan", "/wellbeing", "/get-help", "/how-we-write", ...MEDICINES.map((m) => `/medicines/${m.slug}`)];
+export const HEALTH_PATHS = ["/health", "/symptom-checker", "/first-aid", "/medicines", "/health-calculators", "/lab-results", "/vaccines", "/outbreaks", "/visit-plan", "/wellbeing", "/get-help", "/how-we-write", ...MEDICINES.map((m) => `/medicines/${m.slug}`)];
