@@ -1542,7 +1542,7 @@ ${explanationLine}
       const cards: unknown[] = Array.isArray(set.cards) ? set.cards : [];
       const cardCount = cards.length;
 
-      const flashcardTitleBase = cleanResourceBaseTitle(set.title);
+      const flashcardTitleBase = cleanResourceBaseTitle(set.meta_title || set.title);
       title = resourceMetaTitle(flashcardTitleBase, set.slug || param, set.category, "Flashcards");
       description = to160(
         `Study ${cardCount > 0 ? cardCount + " " : ""}flashcards on ${flashcardTitleBase} with OmpathStudy. Quick, focused revision for medical and health students, by unit and year.`
