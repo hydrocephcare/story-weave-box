@@ -22,7 +22,7 @@ export async function maintenanceRequest(task, fields = {}) {
     : task === "year-unit-note" || task === "check-note" || task === "zone-write" ? 105000
     : task === "news-draft" || task === "news-grow" || task === "news-reword" || task === "news-check" || task.startsWith("news-sw-") ? 90000
     : task === "note-mcqs" || task === "note-flashcards" ? 108000
-    : task === "fair-write" ? 95000
+    : task === "fair-write" || task === "paper-answers" ? 95000
     : 58000;
   const retryable = new Set([408, 425, 500, 502, 503, 504]);
   let lastError;

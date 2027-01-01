@@ -16,6 +16,9 @@ import { loadAnswers, loadSeo, type PaperSeo } from "@/lib/dentalAnswers";
 import { answerUnits } from "@/lib/dentalKeys";
 import { DONE, SAVED, getRatings, inList, setRatings, toggleList, type Rating } from "@/lib/dentalStore";
 import { addressOf } from "@/lib/hosts.js";
+import { signInAt, useMember } from "@/lib/member";
+import { useAuth } from "@/hooks/useAuth";
+import { inApp } from "@/lib/phoneApp";
 import { SECTIONS, useSection } from "@/lib/sections";
 import { PAPER_INDEX, loadPaper, paperPath, questionCount, totalMarks, type DentalPaper, type PaperItem, type PaperPart } from "@/lib/dentalPapers";
 
@@ -77,6 +80,9 @@ export default function DentalPaperPage() {
   const clearMarks = () => { userMarks.current = []; (CSS as unknown as { highlights?: Map<string, unknown> }).highlights?.delete("user-mark"); };
   const [code, setCode] = useState("");
   const locked = pay.enabled && !isPaid();
+  // a guest reads every question and opens three answers of a paper; the rest need an account, which is free
+  const member = useMember(), { user, loading: checking } = useAuth(), guest = !inApp && !member && !user && !checking;
+  const [askSignIn, setAskSignIn] = useState(false), opened = useRef(new Set<string>());
   const [shown, setShown] = useState<Set<string>>(new Set());
   const [ratings, setRatingsState] = useState<Record<string, Rating | undefined>>({});
   const [cardsOpen, setCardsOpen] = useState(false);
@@ -86,7 +92,7 @@ export default function DentalPaperPage() {
   const [zoom, setZoom] = useState(1);
   const [left, setLeft] = useState<number | null>(null);
   useEffect(() => {
-    let on = true; setPaper(undefined); setAnswers({}); setSeo(null); setShown(new Set()); setTest(true); setLeft(null);
+    let on = true; setPaper(undefined); setAnswers({}); setSeo(null); setShown(new Set()); opened.current.clear(); setTest(true); setLeft(null);
     setRatingsState(getRatings(slug)); setSaved(inList(SAVED, slug)); setDone(inList(DONE, slug));
     void loadPaper(slug).then((p) => { if (on) setPaper(p); }).catch(() => { if (on) setPaper(null); });
     void loadAnswers(slug).then((a) => { if (on) setAnswers(a); });
@@ -99,7 +105,12 @@ export default function DentalPaperPage() {
     return () => clearInterval(t);
   }, [left === null, left === 0]); // eslint-disable-line react-hooks/exhaustive-deps
   const rate = (k: string, r: Rating) => setRatingsState((p) => { const n = { ...p, [k]: p[k] === r ? undefined : r }; setRatings(slug, n); return n; });
-  const toggle = (k: string) => locked ? setPayOpen(true) : setShown((p) => { const n = new Set(p); if (n.has(k)) n.delete(k); else n.add(k); return n; });
+  const toggle = (k: string) => {
+    if (locked) return setPayOpen(true);
+    if (guest && !shown.has(k) && !opened.current.has(k) && opened.current.size >= 3) return setAskSignIn(true);
+    opened.current.add(k);
+    setShown((p) => { const n = new Set(p); if (n.has(k)) n.delete(k); else n.add(k); return n; });
+  };
   const share = async () => { const data = { title: paper?.title ?? "Past paper", url: addressOf(`/${S}/papers/${slug}`) }; try { if (navigator.share) await navigator.share(data); else await navigator.clipboard.writeText(data.url); } catch { /* cancelled */ } };
 
   const items = useMemo(() => (paper ? paper.pages.flatMap((pg) => pg.items) : []), [paper]);
@@ -187,7 +198,7 @@ export default function DentalPaperPage() {
           {progs ? <p className="mt-4 max-w-3xl text-lg leading-[1.6] text-foreground/85 sm:text-xl">{progs}</p> : null}
           {seo?.topics?.length ? <p className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-sm"><span className="font-bold text-muted-foreground">Topics:</span>{seo.topics.map((t) => <Link key={t} to={`/${S}/papers?q=${encodeURIComponent(t)}`} className="font-semibold text-primary hover:underline">{t}</Link>)}</p> : null}
           <div className="mt-6 flex flex-wrap gap-2">
-            <button type="button" onClick={() => setCardsOpen(true)} className={pill}><Layers className="h-4 w-4 text-primary" aria-hidden />Flashcards</button>
+            <button type="button" onClick={() => (guest ? setAskSignIn(true) : setCardsOpen(true))} className={pill}><Layers className="h-4 w-4 text-primary" aria-hidden />Flashcards</button>
             <button type="button" onClick={() => { setTest(true); document.getElementById("paper-body")?.scrollIntoView({ behavior: "smooth" }); }} className={pill}><ClipboardCheck className="h-4 w-4 text-primary" aria-hidden />Test myself</button>
             <button type="button" onClick={() => setSimOpen(true)} className={pill}><Shuffle className="h-4 w-4 text-primary" aria-hidden />Practice paper like this</button>
             <button type="button" onClick={() => window.print()} className={pill}><Printer className="h-4 w-4 text-primary" aria-hidden />Print</button>
@@ -215,7 +226,7 @@ export default function DentalPaperPage() {
 
         <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm print:hidden">
           <div className="inline-flex overflow-hidden rounded-full border border-border" role="tablist" aria-label="How to study">
-            {[["Read with answers", false], ["Test myself", true]].map(([label, v]) => <button key={String(label)} type="button" role="tab" aria-selected={test === v} onClick={() => (!v && locked ? setPayOpen(true) : setTest(v as boolean))} className={`px-4 py-1.5 font-bold ${test === v ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>{label}</button>)}
+            {[["Read with answers", false], ["Test myself", true]].map(([label, v]) => <button key={String(label)} type="button" role="tab" aria-selected={test === v} onClick={() => (!v && locked ? setPayOpen(true) : !v && guest ? setAskSignIn(true) : setTest(v as boolean))} className={`px-4 py-1.5 font-bold ${test === v ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>{label}</button>)}
           </div>
           <span className="font-semibold text-emerald-600 dark:text-emerald-400">{ready} of {units.length} answers ready</span>
           {test && (left === null
@@ -241,8 +252,8 @@ export default function DentalPaperPage() {
         <p className="mt-8"><Link to={`/${S}/papers`} className="font-bold text-primary hover:underline">← All {secName} past papers</Link></p>
       </main>
 
-      <button type="button" onClick={() => setView(true)} aria-label="See this paper as it was printed" className="fixed right-0 top-1/2 z-40 flex -translate-y-1/2 flex-col items-center gap-1 rounded-l-2xl bg-primary px-2.5 py-3 text-primary-foreground shadow-lg print:hidden">
-        <Menu className="h-5 w-5" /><span className="text-[10px] font-bold [writing-mode:vertical-rl]">Paper view</span>
+      <button type="button" onClick={() => setView(true)} aria-label="See this paper as it was printed" className="fixed bottom-5 right-4 z-40 flex items-center gap-2 rounded-full bg-primary px-4 py-3 text-primary-foreground shadow-lg print:hidden sm:bottom-auto sm:right-0 sm:top-1/2 sm:-translate-y-1/2 sm:flex-col sm:gap-1 sm:rounded-l-2xl sm:rounded-r-none sm:px-2.5">
+        <Menu className="h-5 w-5" /><span className="text-sm font-bold sm:text-[10px] sm:[writing-mode:vertical-rl]">Paper view</span>
       </button>
       <DentalCards open={cardsOpen} onOpenChange={setCardsOpen} cards={units.filter((u) => answers[u.key]).map((u) => ({ key: u.key, front: u.text, back: answers[u.key] }))} ratings={ratings as Record<string, Rating>} rate={rate} />
       <DentalSimilar open={simOpen} onOpenChange={setSimOpen} slug={paper.slug} unit={paper.unitTitle} />
@@ -261,6 +272,16 @@ export default function DentalPaperPage() {
         <div className="relative z-10"><PaperSheet paper={paper} /><p className="mt-6 text-center text-[11px] text-neutral-500">ompathstudy.com · past papers with model answers</p></div>
       </div>
       <SearchHighlightBar term={find.trim().length > 1 ? find.trim() : null} ready={Boolean(paper)} selector="#paper-body" />
+      {askSignIn && (
+        <div className="fixed inset-0 z-[80] flex items-center justify-center bg-black/50 p-4 print:hidden" role="dialog" aria-modal="true" aria-label="Sign in to see every answer" onClick={() => setAskSignIn(false)}>
+          <div className="w-full max-w-sm rounded-2xl bg-background p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>
+            <h2 className="hx text-2xl leading-tight">Sign in to see every answer</h2>
+            <p className="mt-2 text-base leading-relaxed text-foreground/75">An account is free, and you come straight back to this paper.</p>
+            <a href={signInAt(`/${S}/papers/${slug}`)} className="mt-5 flex h-12 items-center justify-center rounded-lg bg-primary text-base font-bold text-primary-foreground">Sign in or create an account</a>
+            <button type="button" onClick={() => setAskSignIn(false)} className="mt-3 h-11 w-full text-base font-semibold text-foreground/70">Not now</button>
+          </div>
+        </div>
+      )}
       {payOpen && (
         <div className="fixed inset-0 z-[80] flex items-center justify-center bg-black/50 p-4 print:hidden" role="dialog" aria-modal="true" aria-label="Unlock answers" onClick={() => setPayOpen(false)}>
           <div className="w-full max-w-sm rounded-2xl bg-background p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>

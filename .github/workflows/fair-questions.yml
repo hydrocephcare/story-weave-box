@@ -9,7 +9,7 @@ on:
       what:
         description: What to do
         type: choice
-        options: [repair, look]
+        options: [repair, look, papers]
         default: repair
       minutes:
         description: For how long
@@ -36,7 +36,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/workflows/wait-turn.mjs --most=10
+      - name: Write the answers past papers still lack
+        if: inputs.what != 'look'
+        continue-on-error: true
+        run: node scripts/questions/paper-answers.mjs
       - name: Repair questions that can be guessed
+        if: inputs.what != 'papers'
         env:
           FAIR_MINUTES: ${{ inputs.minutes || '45' }}
         run: node scripts/questions/fair-desk.mjs ${{ inputs.what == 'look' && '--look' || '' }}

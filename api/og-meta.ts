@@ -1441,6 +1441,8 @@ export default async function handler(req: Request): Promise<Response> {
 
       const mcqTitleBase = worldTitle(cleanResourceBaseTitle(mcq.meta_title || mcq.title));
       title = resourceMetaTitle(mcqTitleBase, mcq.slug || param, mcq.category, "MCQs");
+      // how many questions there are tells a searcher what they get, and tells two banks on one subject apart
+      if (qCount > 1) title = title.replace(/(\w)[\s:]+MCQs\b/, `$1: ${qCount} MCQs`);
       description = toMetaDescription(
         mcq.meta_description || `Practice ${qCount > 0 ? qCount + " " : ""}MCQs on ${mcqTitleBase}. Review answers, explanations and exam-focused clinical concepts.`,
         `Practice ${qCount > 0 ? qCount + " " : ""}MCQs on ${mcqTitleBase}. Review answers, explanations and exam-focused clinical concepts.`

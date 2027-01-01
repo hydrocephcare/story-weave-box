@@ -149,14 +149,14 @@ export function searchTitle(given, category, kind = "note") {
   // "Part 2" and "Set 3" tell two pages apart, so they survive when a long name is shortened
   const part = base.match(/\b(?:part|set|paper|section)\s+(?:\d+|[A-D]|I{1,3})\b(?=\W*$)/i)?.[0] ?? "";
   if (short && new RegExp(`${short.trim().split(" ")[0].replace(/s$/, "")}s?\\b`, "i").test(base)) { what = ""; short = ""; }
-  const { year, unit } = yearUnit(category);
+  // the subject is named and the year is not: years belong to one university, and searchers come from all of them
+  const { unit } = yearUnit(category);
   const has = (s) => s && base.toLowerCase().includes(s.toLowerCase());
-  const place = [has(year) ? "" : year, has(unit) ? "" : unit].filter(Boolean).join(" ");
+  const place = has(unit) ? "" : unit;
   const tail = kind === "note" && !/\b(notes?|paper|exam|cat|mcqs?|questions?)\b/i.test(base) ? " Notes" : "";
   const options = [
     place && `${base}${what} | ${place}${tail}`,
     place && `${base}${short} | ${place}`,
-    year && !has(year) && `${base}${short} | ${year}${tail}`,
     `${base}${what} | Ompath Study`,
     `${base}${short} | Ompath Study`,
     `${base}${short}`,

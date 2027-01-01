@@ -34,8 +34,8 @@ describe("search details of fixed pages", () => {
 
 describe("titles of notes and question sets", () => {
   it("reads like a person wrote it", () => {
-    expect(searchTitle("Neonatal Sepsis", "Year 4: Paediatrics")).toBe("Neonatal Sepsis | Year 4 Paediatrics Notes");
-    expect(searchTitle("Cell Injury, Adaptation & Death. — MCQ Bank", "Year 3: General Pathology", "mcqs")).toBe("Cell Injury, Adaptation & Death MCQs | Year 3");
+    expect(searchTitle("Neonatal Sepsis", "Year 4: Paediatrics")).toBe("Neonatal Sepsis | Paediatrics Notes");
+    expect(searchTitle("Cell Injury, Adaptation & Death. — MCQ Bank", "Year 3: General Pathology", "mcqs")).toBe("Cell Injury, Adaptation & Death MCQs | General Pathology");
     expect(plainTitle("PAEDIATRIC HISTORY TAKING AND EXAMINATION")).toBe("Paediatric History Taking and Examination");
     expect(plainTitle("Obesity Types, Causes and Treatments — Notes | OmpathStudy")).toBe("Obesity Types, Causes and Treatments");
   });
