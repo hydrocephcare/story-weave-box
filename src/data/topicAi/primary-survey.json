@@ -1,163 +1,472 @@
 {
  "medical": true,
- "title": "Primary Survey in Trauma (ATLS)",
+ "clinicalScope": "Primary survey (ABCDE) for acutely ill or injured patients in East African low-resource hospitals.",
+ "title": "Primary Survey ABCDE",
  "subject": "Surgery",
- "summary": "The primary survey is a rapid, systematic assessment (ABCDE) to identify and treat immediately life‑threatening injuries. It is repeated frequently, especially after any intervention or change in the patient’s condition.",
+ "summary": "The primary survey quickly finds and treats life-threatening problems in order: airway, breathing, circulation, disability and exposure. It is repeated after every treatment or change in condition.",
  "aka": [
-  "ABCDE",
-  "ATLS primary assessment"
+  "ABCDE approach",
+  "ATLS primary survey"
+ ],
+ "glance": [
+  {
+   "a": "Order",
+   "b": "Airway, breathing, circulation, disability, exposure."
+  },
+  {
+   "a": "Goal",
+   "b": "Find and treat immediately life-threatening problems first."
+  },
+  {
+   "a": "Repeat",
+   "b": "Reassess after each intervention or any deterioration."
+  },
+  {
+   "a": "Spine",
+   "b": "Protect the cervical spine during airway assessment."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "The primary survey is the first step in trauma care, performed at the bedside to detect threats to airway, breathing, circulation, disability and exposure. It is a clinical algorithm, not a list of investigations.",
+   "h": "Definition and classification",
+   "p": "The primary survey is a rapid, systematic assessment using ABCDE to identify and treat immediately life-threatening injuries or illness. It is part of the initial phase of trauma and emergency care.",
    "b": [
-    "ABCDE approach with simultaneous cervical spine protection",
-    "Goal: maintain oxygen delivery and prevent cardiac arrest"
+    "Airway: check if the patient can speak and if the airway is blocked.",
+    "Breathing: look, listen and feel for chest movement and air entry.",
+    "Circulation: check pulse, blood pressure, bleeding and skin colour.",
+    "Disability: assess consciousness using AVPU or Glasgow Coma Scale.",
+    "Exposure: fully examine the patient while preventing heat loss.",
+    "Repeat the survey after every intervention or change in condition."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is judged by the presence of any life‑threatening problem in the ABCDE steps. No formal numeric stage exists; instead, each abnormal finding dictates immediate intervention.",
+   "h": "Epidemiology",
+   "p": "All acutely ill or injured patients may need a primary survey, especially after trauma or sudden medical collapse. It is used in hospitals and prehospital settings across Kenya and East Africa.",
    "b": [
-    "Any airway obstruction, inadequate breathing, or hypotension = high‑priority emergency",
-    "Mild abnormalities (e.g., small pneumothorax, transient hypotension) are noted but managed after the immediate threat is controlled"
+    "Applies to adults and children presenting with trauma or emergency illness.",
+    "Common in road traffic crashes, falls and violence-related injuries.",
+    "Used in low-resource hospitals where imaging may be delayed or unavailable.",
+    "Essential before any detailed history, secondary survey or definitive treatment.",
+    "Relevant wherever sepsis, haemorrhage or respiratory failure can cause rapid death."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, common mechanisms include road‑traffic collisions, falls from height, penetrating injuries (knives, machetes), and animal bites. Associated conditions such as severe malaria, sickle‑cell crisis, or sepsis can worsen shock.",
+   "h": "Aetiology and risk factors",
+   "p": "The primary survey is triggered by any condition that can kill within minutes if untreated. Risk factors are those that cause airway blockage, breathing failure, shock or brain injury.",
    "b": [
-    "Airway obstruction – facial trauma, foreign body, severe facial burns",
-    "Breathing compromise – tension pneumothorax, massive hemothorax, flail chest, severe asthma exacerbation",
-    "Circulatory failure – hemorrhage (external, internal), septic shock, DKA",
-    "Disability – traumatic brain injury, hypoglycaemia, intoxication"
+    "Penetrating or blunt trauma from road crashes, falls or assaults.",
+    "Severe infection causing sepsis and circulatory collapse.",
+    "Poisoning, overdose or envenomation causing respiratory or cardiac failure.",
+    "Medical emergencies such as diabetic ketoacidosis or severe asthma.",
+    "Reduced consciousness increases risk of airway obstruction and aspiration."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be unconscious, gasping, or in severe pain. Look for paradoxical chest movement, absent breath sounds, distended neck veins, or a Glasgow Coma Scale (GCS) < 8.",
+   "h": "Pathogenesis: how it develops",
+   "p": "A life-threatening problem disrupts oxygen delivery to the brain and vital organs. Each ABCDE step finds the problem so treatment can restore oxygen delivery before deterioration.",
    "b": [
-    "Airway: noisy breathing, gurgling, inability to speak",
-    "Breathing: unequal chest rise, cyanosis, tachypnoea",
-    "Circulation: cold clammy skin, weak pulse, capillary refill > 2 seconds",
-    "Disability: altered level of consciousness, pupil asymmetry"
+    "Airway blockage stops air reaching the lungs, causing hypoxia and cyanosis.",
+    "Chest injury or lung disease reduces air entry, causing low oxygen saturation.",
+    "Bleeding or fluid loss lowers blood volume, causing tachycardia and hypotension.",
+    "Brain injury or hypoxia lowers consciousness, seen as a falling AVPU or GCS score.",
+    "Hypothermia worsens clotting and shock, found during exposure and temperature check."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "During the primary survey, investigations are limited to those that answer an immediate management question and can be obtained quickly.",
+   "h": "Pathology and organ changes",
+   "p": "The primary survey targets immediate life-threatening conditions affecting the airway, breathing, circulation, disability, and exposure. It systematically identifies injuries or illnesses that will cause death within minutes if untreated.",
+   "b": [
+    "Airway obstruction from blood, foreign body, or facial trauma blocks airflow to the lungs",
+    "Breathing problems include tension pneumothorax, massive hemothorax, or flail chest impairing gas exchange",
+    "Circulation failure stems from haemorrhagic shock, cardiac tamponade, or massive internal bleeding",
+    "Disability assessment checks for unconsciousness, stroke, or raised intracranial pressure",
+    "Exposure reveals hidden injuries, burns, or hypothermia from undressed patient assessment",
+    "Each system failure progresses rapidly to death without immediate intervention"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The primary survey detects life-threatening conditions through rapid assessment of airway patency, breathing effort, circulation status, neurological response, and exposure findings.",
+   "b": [
+    "Airway: inability to speak, noisy breathing, or tracheal deviation indicates obstruction",
+    "Breathing: absent air entry, tracheal shift, or use of accessory muscles signals respiratory failure",
+    "Circulation: rapid weak pulse, low blood pressure, or cool extremities indicate shock",
+    "Disability: Glasgow Coma Scale score, pupil reaction, or focal neurological signs",
+    "Exposure: bruising, wounds, or surgical emphysema localises injury severity",
+    "Findings change instantly with any intervention or patient deterioration"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "The history must quickly identify mechanisms of injury or acute illness; the examination follows the ABCDE sequence to find immediate threats.",
+   "b": [
+    "Ask about loss of consciousness, chest pain, shortness of breath, or bleeding history",
+    "Query allergies, current medications, and relevant past medical history briefly",
+    "Inspect face and neck for swelling, bruising, or tracheal position",
+    "Palpate chest for subcutaneous emphysema, tenderness, or paradoxical movement",
+    "Auscultate breath sounds for absence, wheeze, or bilateral collapse",
+    "Check capillary refill, skin temperature, and mental status as circulation markers"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations support the clinical assessment of the primary survey but must not delay immediate life-saving interventions; results guide ongoing management.",
+   "b": [
+    "Arterial blood gas: pH below 7.25 or PaCO2 above 6.0 indicates respiratory acidosis needing ventilation",
+    "Hemoglobin level: below 7 g/dL in stable patient triggers transfusion threshold; active bleeding may require higher",
+    "Serum lactate: above 4 mmol/L indicates tissue hypoperfusion and severe shock",
+    "Chest X-ray: confirms pneumothorax, pleural effusion, or pneumonia; upright view best for air under diaphragm",
+    "Serum potassium: low potassium below 3.5 mmol/L predisposes to cardiac arrhythmias during resuscitation",
+    "Type and cross-match blood: requested immediately for massive transfusion protocol activation"
+   ],
    "t": [
     {
      "a": "Pulse oximetry",
-     "b": "Is oxygenation adequate? < 90 % indicates need for supplemental O₂ or airway protection"
+     "b": "Measures oxygen saturation; result below 92% indicates hypoxaemia requiring supplemental oxygen"
     },
     {
-     "a": "Portable chest X‑ray (if available)",
-     "b": "Does the patient have pneumothorax, hemothorax or mediastinal shift? Positive findings trigger needle decompression or chest tube"
+     "a": "Heart rate and blood pressure",
+     "b": "Heart rate above 110 or systolic blood pressure below 100 suggests shock; trend matters more than single reading"
     },
     {
-     "a": "Focused assessment with sonography for trauma (FAST)",
-     "b": "Is there intra‑abdominal free fluid? Positive scan prompts urgent laparotomy or further imaging"
+     "a": "Capillary refill time",
+     "b": "Refill greater than 2 seconds indicates poor peripheral perfusion and shock"
     },
     {
-     "a": "Blood pressure and heart rate",
-     "b": "Is the patient hypotensive? SBP < 90 mmHg or MAP < 65 mmHg signals shock requiring rapid fluid/blood replacement"
+     "a": "Glasgow Coma Scale",
+     "b": "Score less than 15 indicates impaired consciousness; score 3-8 carries high mortality"
     },
     {
-     "a": "Capillary blood glucose (if glucometer available)",
-     "b": "Is hypoglycaemia contributing to altered mental status? < 3.0 mmol/L requires dextrose"
+     "a": "Point-of-care ultrasound (FAST)",
+     "b": "Free fluid in abdomen or pericardium confirms internal bleeding; positive result requires immediate surgery"
+    },
+    {
+     "a": "Blood glucose",
+     "b": "Low blood sugar below 3.0 mmol/L causes altered consciousness; high glucose above 11.0 mmol/L may indicate stress response"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Failure to recognise or treat any ABC component can rapidly lead to cardiac arrest, irreversible brain injury, or death.",
+   "h": "Differential diagnosis",
+   "p": "The primary survey is not a disease diagnosis; it identifies immediately life-threatening problems that must be treated before any definitive diagnosis is made. In East African low-resource hospitals, common causes of airway obstruction, breathing failure, circulatory collapse, disability and exposure findings include trauma, sepsis, obstetric haemorrhage, malaria, snakebite envenoming and poisoning.",
    "b": [
-    "Uncontrolled massive haemorrhage (> 1 L external or internal)",
-    "Tension pneumothorax with tracheal deviation",
-    "Severe airway obstruction with impending loss of airway",
-    "GCS < 8 without airway protection"
+    "Airway obstruction from blood, vomit, tongue, foreign body, facial burns or anaphylaxis.",
+    "Breathing failure from tension pneumothorax, massive haemothorax, flail chest or airway burn.",
+    "Circulatory collapse from haemorrhage, septic shock, cardiogenic shock or obstructive shock.",
+    "Disability from head injury, hypoglycaemia, opioid overdose, post-ictal state or intracranial bleed.",
+    "Exposure findings from hypothermia, hyperthermia, envenoming, poisoning or unrecognised injury."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat each abnormal ABC element as soon as it is identified, then move to the next. Use simple, readily available interventions suitable for low‑resource settings.",
+   "h": "Severity and staging",
+   "p": "Severity is judged by how quickly the problem can kill and by the response to the first treatment. A patient who does not improve after airway opening, breathing support or circulation restoration remains immediately life-threatened and needs escalation.",
    "b": [
-    "Airway – chin‑lift/jaw‑thrust, oropharyngeal airway, rapid sequence intubation if trained; cricothyrotomy if intubation impossible",
-    "Breathing – 100 % O₂ via mask, needle thoracostomy (large‑bore needle) for tension pneumothorax, chest tube for massive hemothorax",
-    "Circulation – stop external bleeding with direct pressure, tourniquet if needed; give isotonic crystalloid (e.g., normal saline) 1 L bolus, then blood products if available; consider tranexamic acid within 3 h for major trauma",
-    "Disability – assess GCS, protect cervical spine, treat hypoglycaemia with IV dextrose, reverse anticoagulation if present",
-    "Exposure – fully undress, look for hidden injuries, prevent hypothermia with blankets"
+    "Immediate threat: absent airway, absent breathing, absent pulse, or uncontrolled external bleeding.",
+    "Urgent threat: respiratory distress, shock, reduced consciousness, or major external injury.",
+    "Stable for now: normal airway, breathing, circulation and conscious level with no major external injury.",
+    "Reassess after every intervention; deterioration means repeat the primary survey from the start."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After the primary survey, proceed to the secondary survey and definitive care. Prevent future trauma by promoting road safety, helmet use, and safe farming practices.",
+   "h": "Management, step by step",
+   "p": "Follow ABCDE with simultaneous cervical spine protection in trauma, treating each life threat as it is found and reassessing after each step. In low-resource settings, prioritise airway, breathing and circulation before detailed history or investigations.",
    "b": [
-    "Document all findings and interventions",
-    "Re‑assess ABCs after each treatment",
-    "Arrange transfer to higher‑level centre if definitive surgery or imaging unavailable"
+    "Airway: open with chin lift or jaw thrust, clear secretions or vomit, protect cervical spine if trauma.",
+    "Breathing: give high-flow oxygen if available, seal open chest wounds, decompress tension pneumothorax.",
+    "Circulation: stop external bleeding with direct pressure, establish intravenous access, give fluids or blood as indicated.",
+    "Disability: check conscious level using AVPU or Glasgow Coma Scale, check pupils and blood glucose.",
+    "Exposure: fully examine the patient, prevent hypothermia, look for hidden injuries or envenoming marks."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "The primary survey is sometimes mixed up with the secondary survey or with routine vital‑sign checks.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs in the primary survey support oxygen delivery and treat shock; none replace airway, breathing or circulation measures. Tranexamic acid reduces bleeding in trauma, while intravenous fluids and blood restore circulating volume.",
    "b": [
-    "Secondary survey – detailed head‑to‑toe examination after ABCs are stabilised",
-    "Triage – prioritising patients before any assessment"
+    "Tranexamic acid: inhibits plasminogen activation and fibrinolysis, reducing clot breakdown.",
+    "Given intravenously within three hours of injury for trauma patients with significant bleeding.",
+    "Adverse effects include nausea, diarrhoea, dizziness and rare thromboembolic events.",
+    "Contraindicated in known thromboembolic disease and hypersensitivity to the drug.",
+    "Monitor bleeding, clot formation, blood pressure and signs of thrombosis.",
+    "Intravenous crystalloids: expand intravascular volume by remaining largely in the extracellular space.",
+    "Metabolised and renally eliminated; monitor fluid balance, urine output and signs of overload.",
+    "Blood products: replace red cells, clotting factors or platelets according to clinical need and laboratory results.",
+    "Monitor transfusion reactions, haemoglobin, coagulation and vital signs during and after administration."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "In low‑resource settings, some investigations may be falsely reassuring.",
+   "h": "Complications and red flags",
+   "p": "The primary survey finds immediately life-threatening problems so they can be treated at once. Missing or delaying treatment can cause death or permanent organ damage.",
    "b": [
-    "Normal chest X‑ray does not exclude a small pneumothorax; clinical signs dominate",
-    "FAST may miss retroperitoneal bleed; maintain suspicion if hypotensive"
+    "Airway blockage stops oxygen reaching the lungs and causes brain injury within minutes.",
+    "Tension pneumothorax shifts the trachea away from the affected side, with absent breath sounds and severe breathlessness.",
+    "Massive haemorrhage causes pale, cold, clammy skin, fast weak pulse, falling blood pressure and confusion.",
+    "A blocked airway may show stridor, noisy breathing, inability to speak or use of neck muscles to breathe.",
+    "Open chest wounds can let air enter the pleural space and collapse the lung.",
+    "Reassess after every intervention because the patient can deteriorate quickly."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, newborns, children, older people and people with kidney, liver or HIV disease may need modified assessment and care.",
+   "b": [
+    "In late pregnancy the womb can press on major veins; tilt the patient to the left to improve circulation.",
+    "Newborns and children compensate well then deteriorate suddenly; check respiratory rate, effort and perfusion carefully.",
+    "Older people may hide shock with normal blood pressure until blood loss is severe.",
+    "Kidney disease alters fluid balance and drug clearance; give fluids cautiously and monitor output.",
+    "Severe liver disease raises bleeding risk and may cause confusion from encephalopathy.",
+    "HIV can mask infection signs; maintain standard precautions and consider opportunistic illness."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention aims to stop injury, detect deterioration early and support recovery after resuscitation.",
+   "b": [
+    "Primary prevention includes road safety, fall prevention and safe storage of weapons and poisons.",
+    "Secondary prevention uses rapid primary survey, ABCDE treatment and early transfer to definitive care.",
+    "Tertiary prevention includes rehabilitation, wound care and monitoring for organ failure after stabilisation.",
+    "Vaccination prevents tetanus after wounds and reduces infections that complicate recovery.",
+    "Screening identifies high-risk groups such as elderly fallers and children in unsafe homes.",
+    "Public health measures include trauma systems, prehospital care, blood supply and staff training."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Uncontrolled massive haemorrhage",
-  "Tension pneumothorax",
-  "Airway obstruction not relieved by simple maneuvers",
-  "GCS < 8 without secured airway"
+  "Airway obstruction not cleared after head tilt-chin lift or jaw thrust",
+  "Breathing rate below 10 or above 30 with cyanosis or silent chest",
+  "Pulse absent or unrecordable despite fluid resuscitation",
+  "Disability: unconscious patient not responding to voice or pain",
+  "Exposure: major bleeding not controlled after 10 minutes direct pressure"
  ],
  "faq": [
   {
-   "q": "Why is cervical spine protection done throughout the primary survey?",
-   "a": "Because movement of an unstable spine can cause spinal cord injury; immobilisation is cheap and prevents catastrophic neurologic loss."
+   "q": "What is the first step if a patient has a blocked airway?",
+   "a": "Open airway with head tilt-chin lift; if trauma, use jaw thrust with spinal precautions."
   },
   {
-   "q": "Can I skip the breathing assessment if the airway is clear?",
-   "a": "No – breathing problems such as tension pneumothorax can be fatal even with a patent airway."
+   "q": "How do you assess breathing in the primary survey?",
+   "a": "Look, listen, feel for air entry; check oxygen saturation; look for paradoxical chest movement."
   },
   {
-   "q": "What if I have no chest tube kit?",
-   "a": "Perform needle thoracostomy with a large‑bore needle; if that fails, arrange urgent transfer for definitive care."
+   "q": "What must you do immediately after finding major bleeding?",
+   "a": "Apply direct pressure; if soaking through, add more layers; tranexamic acid given within 3 hours of injury."
+  },
+  {
+   "q": "When do you reassess the primary survey?",
+   "a": "Whenever the patient's condition changes or after any intervention."
+  },
+  {
+   "q": "Why is spinal protection included in the primary survey?",
+   "a": "To prevent further injury during assessment and handling of trauma patients."
   }
  ],
  "exam": [
-  "A patient arrives with a gunshot wound to the chest, GCS 10, and absent breath sounds on the left. What is your next step and why? — Immediate needle thoracostomy for possible tension pneumothorax, then chest tube; airway is protected because GCS < 8 is not yet reached.",
-  "During the primary survey you find a systolic BP of 80 mmHg after controlling external bleeding. What does this indicate and what should you do? — Ongoing internal bleeding or shock; give a crystalloid bolus, consider tranexamic acid, and prepare for rapid transport for definitive control.",
-  "A trauma patient is unconscious, pupils equal, but you cannot open the airway with a jaw‑thrust. What is the appropriate manoeuvre? — Perform a cricothyrotomy because intubation is not possible and airway obstruction is imminent.",
-  "Why is the primary survey repeated after each intervention? — New injuries may emerge, and treatment can alter vital signs; continuous reassessment ensures no life‑threatening problem is missed.",
-  "In a low‑resource hospital you lack a portable X‑ray. How do you diagnose a tension pneumothorax? — Rely on clinical signs: unilateral absent breath sounds, hyper‑resonance, tracheal deviation, hypotension; proceed to needle decompression.",
-  "A patient with severe malaria presents with altered consciousness and a capillary glucose of 2.5 mmol/L. How does this affect your primary survey? — Treat hypoglycaemia immediately with IV dextrose before further assessment, as it can mimic brain injury.",
-  "What is the difference between a FAST exam and a diagnostic peritoneal lavage, and when would you choose one over the other? — FAST is non‑invasive ultrasound; lavage is invasive. Use FAST if ultrasound is available; lavage if no imaging and you need rapid confirmation of intra‑abdominal bleed.",
-  "Explain why tranexamic acid is recommended within 3 hours of major trauma. — It reduces fibrinolysis, decreasing mortality from bleeding; later administration offers no benefit and may increase thrombotic risk."
+  "How do you assess airway patency — look for air entry, talk to patient, and manage obstruction with suction or airway adjuncts?",
+  "How do you assess breathing — check rate, effort, oxygen saturation, and look for tension pneumothorax signs?",
+  "How do you assess circulation — check pulse, skin signs, control bleeding, and give fluids or blood as needed?",
+  "How do you assess disability — use AVPU scale; record Glasgow Coma Scale; check blood glucose",
+  "How do you assess exposure — fully undress patient; look for hidden injuries; keep warm; examine back and limbs?",
+  "What are the immediate life-threatening conditions in the 'A' step of the primary survey — airway obstruction, tension pneumothorax, massive haemorrhage?",
+  "What distinguishes a tension pneumothorax from a simple pneumothorax — tracheaway shift, hyper-resonance, absent breath sounds, and hypotension?",
+  "Why is tranexamic acid given within 3 hours of major haemorrhage — to reduce death due to bleeding by inhibiting fibrinolysis?",
+  "When do you move from primary to secondary survey — after resuscitation is complete and patient is stable?",
+  "What is the role of the AVPU scale in the primary survey — it quickly assesses level of consciousness as part of disability.",
+  "How do you protect the cervical spine during the primary survey — immobilise manually and use a collar if trauma is suspected."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old male presents with a stab wound to the neck. He is conscious but has stridor and subcutaneous emphysema. What is the immediate management priority?",
+   "o": [
+    "Administer high-flow oxygen via face mask",
+    "Perform immediate endotracheal intubation",
+    "Secure the airway via surgical airway",
+    "Apply direct pressure to the wound",
+    "Order a CT scan of the neck"
+   ],
+   "a": 2,
+   "e": "The patient has an airway threat (stridor, subcutaneous emphysema). Securing the airway via surgical airway is the immediate priority in a penetrating neck injury with airway compromise. Intubation may be difficult or impossible due to anatomical distortion. Oxygen alone is insufficient. CT is inappropriate in an unstable or actively bleeding patient."
+  },
+  {
+   "q": "A 28-year-old male is brought to the emergency department after a motor vehicle accident. He is drowsy, has unequal pupils, and his GCS is 8. What is the immediate action regarding his spine?",
+   "o": [
+    "Log roll the patient to examine the back",
+    "Apply a cervical collar and immobilise the spine",
+    "Perform a full neurological examination",
+    "Log roll and apply collar simultaneously",
+    "Immediate CT scan of the spine"
+   ],
+   "a": 1,
+   "e": "The primary survey follows the ABCDE approach with simultaneous cervical spine protection. A collar must be applied immediately upon arrival to prevent secondary spinal cord injury. Log rolling is part of the secondary survey once the patient is stabilised. CT is not the immediate action."
+  },
+  {
+   "q": "A 45-year-old female presents with severe epigastric pain, board-like rigidity, and vomiting. She is tachycardic and hypotensive. What is the most likely diagnosis?",
+   "o": [
+    "Acute gastroenteritis",
+    "Perforated peptic ulcer",
+    "Acute cholecystitis",
+    "Pancreatitis",
+    "Mesenteric ischemia"
+   ],
+   "a": 1,
+   "e": "The presentation of severe epigastric pain with board-like rigidity and hemodynamic instability is classic for a perforated peptic ulcer (viscous peritonitis). Acute cholecystitis typically presents with right upper quadrant pain and fever. Pancreatitis pain typically radiates to the back."
+  },
+  {
+   "q": "A 50-year-old male with a history of chronic alcohol use presents with confusion, ataxia, and ophthalmoplegia. Which vitamin deficiency is most likely?",
+   "o": [
+    "Vitamin A",
+    "Vitamin D",
+    "Thiamine (Vitamin B1)",
+    "Vitamin C",
+    "Vitamin B12"
+   ],
+   "a": 2,
+   "e": "The triad of confusion, ataxia, and ophthalmoplegia (nystagmus) is classic for Wernicke's encephalopathy, caused by thiamine deficiency commonly seen in chronic alcohol misuse. Vitamin B12 deficiency typically causes subacute combined degeneration of the spinal cord."
+  },
+  {
+   "q": "A 25-year-old male sustains a deep laceration to his forearm. He is pale, tachycardic, and anxious. What is the immediate step in the primary survey?",
+   "o": [
+    "Apply a tourniquet proximal to the wound",
+    "Apply direct pressure to the wound",
+    "Elevate the arm above the heart",
+    "Clean the wound with antiseptic",
+    "Request an ultrasound of the arm"
+   ],
+   "a": 1,
+   "e": "In the primary survey, Circulation (C) takes priority. The immediate action for external haemorrhage is the application of direct pressure to control bleeding. Tourniquets are a last resort for limb salvage when direct pressure fails. Elevation is an adjunct, not the primary step."
+  },
+  {
+   "q": "A 60-year-old female with a hip fracture after a fall is found to be confused. Her core temperature is 35.0°C. Which statement best describes her condition?",
+   "o": [
+    "She has hypothermia and requires immediate warm water immersion",
+    "She is experiencing acute confusion due to the fracture pain",
+    "She has hypothermia; handle gently to prevent ventricular fibrillation",
+    "She requires immediate administration of oral warm fluids",
+    "Her temperature is a normal variant for her age"
+   ],
+   "a": 2,
+   "e": "The patient has accidental hypothermia (core temp <35°C). In trauma, hypothermia must be handled gently to prevent afterdrop and potential ventricular fibrillation. Warm water immersion is dangerous due to peripheral vasodilation causing core temperature to plummet."
+  },
+  {
+   "q": "A patient arrives after a road traffic crash. During the primary survey, the chest moves inward on inspiration and outward on expiration, with decreased air entry on the affected side. What is the immediate priority?",
+   "o": [
+    "Needle decompression of the chest",
+    "Insertion of a chest drain",
+    "Endotracheal intubation",
+    "Application of a chest seal",
+    "Rapid infusion of normal saline"
+   ],
+   "a": 1,
+   "e": "Paradoxical chest movement indicates flail chest with possible underlying lung injury; a chest drain treats associated haemothorax or pneumothorax. Needle decompression is for tension pneumothorax, intubation is not first-line solely for flail chest, a chest seal is for open pneumothorax, and fluids do not treat the chest injury."
+  },
+  {
+   "q": "A trauma patient has a weak radial pulse, capillary refill of five seconds, and a systolic blood pressure of 80 mmHg. What is the first fluid to give?",
+   "o": [
+    "5% dextrose",
+    "Hartmann's solution or normal saline",
+    "5% albumin",
+    "Fresh frozen plasma",
+    "Platelets"
+   ],
+   "a": 1,
+   "e": "Crystalloid such as Hartmann's solution or normal saline is the initial fluid for hypovolaemic shock. Dextrose does not restore volume, albumin is not first-line, and blood products are given after initial resuscitation and based on blood loss."
+  },
+  {
+   "q": "A patient with severe trauma has a blood pressure of 70/40 mmHg and a heart rate of 130 beats per minute. What is the immediate action?",
+   "o": [
+    "Obtain a CT scan",
+    "Insert two large-bore cannulae and give fluids",
+    "Wait for crossmatched blood",
+    "Perform a secondary survey",
+    "Give oral fluids"
+   ],
+   "a": 1,
+   "e": "Severe hypotension and tachycardia require immediate large-bore intravenous access and fluid resuscitation. CT and secondary survey come after stabilisation, waiting for blood delays care, and oral fluids are inappropriate in shock."
+  },
+  {
+   "q": "A pregnant trauma patient at 28 weeks gestation has hypotension after a fall. What special consideration applies during the primary survey?",
+   "o": [
+    "Give oxygen only",
+    "Manually displace the uterus to the left",
+    "Perform immediate caesarean section",
+    "Give tocolytics",
+    "Place her prone"
+   ],
+   "a": 1,
+   "e": "Left uterine displacement relieves aortocaval compression by the gravid uterus and improves venous return. Caesarean section, tocolytics, and prone positioning are not primary survey actions, and oxygen alone does not treat the mechanical cause."
+  },
+  {
+   "q": "A child with severe burns has a heart rate of 160 beats per minute, weak pulses, and delayed capillary refill. What is the priority?",
+   "o": [
+    "Apply ice to burns",
+    "Start intravenous fluid resuscitation",
+    "Obtain wound cultures",
+    "Give oral antibiotics",
+    "Delay fluids until burn area is calculated"
+   ],
+   "a": 1,
+   "e": "Tachycardia, weak pulses, and delayed capillary refill indicate shock requiring immediate intravenous fluids. Ice can worsen tissue injury, cultures and antibiotics are not immediate priorities, and fluid resuscitation should not be delayed."
+  },
+  {
+   "q": "An adult trauma patient opens eyes to pain, makes incomprehensible sounds, and withdraws to pain. What is the total score on the consciousness assessment?",
+   "o": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "a": 2,
+   "e": "Eye opening to pain scores 2, incomprehensible sounds score 2, and withdrawal to pain scores 4, giving a total of 8. The other totals do not match these responses."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the steps of the primary survey in order and state its main goal.",
+   "marks": 5,
+   "answer": "Airway with cervical spine protection, Breathing, Circulation with haemorrhage control, Disability, Exposure and environmental control. Treat each life-threatening problem as it is found. Reassess after every intervention or deterioration. Goal: maintain oxygen delivery and prevent death from immediately life-threatening injuries."
+  },
+  {
+   "q": "Describe how to assess the airway during the primary survey.",
+   "marks": 5,
+   "answer": "Ask the patient to speak; a clear voice means the airway is open. Look for obstruction, secretions, blood, vomit or foreign body. Listen for stridor or gurgling. Feel for air movement. Protect the cervical spine manually while assessing. Clear and suction if needed."
+  },
+  {
+   "q": "Name two immediately life-threatening breathing problems found on primary survey.",
+   "marks": 5,
+   "answer": "Tension pneumothorax: air enters the pleural space but cannot escape, causing lung collapse, shifted mediastinum, distended neck veins and severe breathing difficulty. Massive haemothorax: blood fills the pleural space, causing lung collapse, reduced air entry, dullness to percussion and shock."
+  },
+  {
+   "q": "How is circulation assessed and what are two signs of shock?",
+   "marks": 5,
+   "answer": "Check pulse rate and quality, blood pressure, capillary refill, skin colour and temperature, and look for external bleeding. Two signs of shock: fast weak pulse and cold clammy skin. Other signs include low blood pressure, delayed capillary refill and reduced urine output."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the primary survey (ABCDE) in a trauma patient, including assessment, immediate life threats and management priorities.",
+   "marks": 20,
+   "answer": "**Airway with cervical spine protection (5 marks)** Assess whether the patient can speak. Look for obstruction from blood, vomit, secretions or a foreign body. Listen for stridor or gurgling. Protect the cervical spine with manual in-line stabilisation and a rigid collar if available. Clear the airway, suction secretions and insert an airway adjunct if needed. Prepare for definitive airway if the patient cannot protect it. **Breathing (5 marks)** Inspect for respiratory rate, chest movement, symmetry and wounds. Feel for tracheal position and subcutaneous air. Percuss for dullness or hyperresonance. Listen for air entry on both sides. Identify tension pneumothorax, massive haemothorax, flail chest or open pneumothorax. Give high-flow oxygen and perform immediate needle decompression for tension pneumothorax. **Circulation with haemorrhage control (5 marks)** Check pulse, blood pressure, capillary refill, skin colour and temperature. Look for external bleeding and apply direct pressure. Assess for internal bleeding in the chest, abdomen, pelvis or long bones. Establish intravenous access and give warmed fluids or blood if available. Use tranexamic acid within three hours of injury for significant haemorrhage. **Disability (3 marks)** Assess level of consciousness using AVPU or Glasgow Coma Scale. Check pupil size and reaction. Look for lateralising signs. Measure blood glucose if possible. Protect the spine and prevent secondary brain injury by maintaining oxygenation and blood pressure. **Exposure and environmental control (2 marks)** Fully expose the patient to find hidden injuries while preventing heat loss. Cover with warm blankets and keep the room warm. Reassess the primary survey after every intervention and whenever the patient deteriorates before proceeding to the secondary survey."
+  }
  ],
  "related": [
-  "Secondary Survey",
-  "Trauma Triage",
-  "ATLS Resuscitation",
-  "Chest Tube Insertion",
-  "Cricothyrotomy",
-  "FAST Ultrasound",
-  "Shock Management"
+  "Airway management",
+  "Breathing assessment",
+  "Circulation and haemorrhage control",
+  "Disability assessment",
+  "Exposure and environmental control",
+  "Tranexamic acid in trauma",
+  "Tension pneumothorax",
+  "Shock management"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-11",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,126 +1,453 @@
 {
  "medical": true,
+ "clinicalScope": "Gastric function physiology in East African clinical settings",
  "title": "Gastric Physiology and Function",
  "subject": "Physiology",
- "summary": "The stomach secretes acid and enzymes to digest food and protect against pathogens. Its function is regulated by nerves and hormones, and impaired function can lead to various gastrointestinal disorders.",
- "aka": [],
+ "summary": "The stomach mechanically churns food and secretes acid and enzymes to break it down and kill germs. It also stores food until the small intestine is ready, using nerves and hormones to control this process.",
+ "aka": [
+  "Stomach function",
+  "Gastric physiology"
+ ],
+ "glance": [
+  {
+   "a": "Main job",
+   "b": "Chemical digestion and sterilisation of food"
+  },
+  {
+   "a": "Acid source",
+   "b": "Parietal cells secrete hydrochloric acid"
+  },
+  {
+   "a": "Key regulator",
+   "b": "Vagus nerve and gastrin stimulate secretion"
+  },
+  {
+   "a": "Common problem",
+   "b": "Low acid causes malabsorption and infection"
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "The stomach is a J-shaped organ that receives food from the oesophagus, mixes it with digestive juices, and empties its contents into the small intestine. It plays a crucial role in digestion and nutrient absorption."
-  },
-  {
-   "h": "How it works",
-   "p": "The stomach lining contains glands that secrete gastric juice, a mixture of hydrochloric acid (HCl), pepsinogen, mucus, and intrinsic factor. HCl creates an acidic environment (pH 1.5-3.5) optimal for pepsin activity and kills ingested microbes. Pepsinogen is converted to pepsin, an enzyme that begins protein digestion. Mucus protects the stomach lining from acid and pepsin. Intrinsic factor is essential for vitamin B12 absorption.",
+   "h": "Overview and homeostasis",
+   "p": "The stomach is a muscular, J-shaped organ that sits in the upper left abdomen. Its primary roles are to store ingested food, mechanically break it down, and chemically digest proteins using acid and enzymes.",
    "b": [
-    "Mechanical digestion through churning.",
-    "Chemical digestion of proteins.",
-    "Sterilisation of ingested food."
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Gastric function is regulated by the nervous system (vagus nerve) and hormones. The cephalic phase (sight, smell, taste of food) stimulates secretion. The gastric phase (food in stomach) triggers further secretion via local reflexes and gastrin release. The intestinal phase (food in duodenum) inhibits gastric secretion.",
-   "b": [
-    "Vagus nerve stimulates acid and pepsin secretion.",
-    "Gastrin promotes acid secretion.",
-    "Secretin and CCK inhibit gastric emptying and secretion."
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Impaired gastric function can manifest as hypochlorhydria (low acid), achlorhydria (no acid), or hyperchlorhydria (high acid). This can result from infections (e.g., Helicobacter pylori), autoimmune conditions (pernicious anaemia), chronic gastritis, or Zollinger-Ellison syndrome. Reduced acid can impair digestion and increase infection risk, while excess acid can damage the mucosa.",
-   "b": [
-    "Reduced acid: malabsorption, increased infection risk.",
-    "Increased acid: peptic ulcer disease, gastritis.",
-    "Motility disorders: gastroparesis, delayed emptying."
-   ]
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "Understanding gastric function is vital for diagnosing and managing conditions like peptic ulcer disease, gastritis, malabsorption syndromes (e.g., vitamin B12 deficiency), and gastro-oesophageal reflux disease. In low-resource settings, infections like H. pylori and parasitic infestations are common causes of gastric complaints.",
+    "It mechanically churns food into a semi-liquid mixture called chyme.",
+    "Acid and pepsinogen are secreted to chemically digest proteins.",
+    "Hydrochloric acid creates a highly acidic environment that kills ingested pathogens.",
+    "The stomach stores food and releases it slowly into the duodenum.",
+    "Its function is tightly regulated by the nervous system and hormones."
+   ],
    "t": [
     {
-     "a": "History taking",
-     "b": "What symptoms suggest a gastric problem? (e.g., dyspepsia, nausea, vomiting, weight loss, bleeding)"
-    },
-    {
-     "a": "Physical examination",
-     "b": "What signs might be present? (e.g., epigastric tenderness, signs of anaemia, dehydration)"
+     "a": "Gastric function tests",
+     "b": "Assess acid secretion, mucosal integrity, and hormonal control"
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Examiners will assess your understanding of how gastric secretions and motility are regulated, and how disruptions lead to common clinical problems.",
+   "h": "Normal physiology step by step",
+   "p": "Food enters the stomach through the cardia and is mixed by rhythmic contractions. The stomach wall secretes acid and enzymes, which break down proteins and sterilise the bolus before it moves into the small intestine.",
+   "b": [
+    "Food enters via the cardiac orifice and is mixed by peristalsis.",
+    "The fundus relaxes to accommodate swallowed food and air.",
+    "Parietal cells secrete hydrochloric acid into the gastric lumen.",
+    "Chief cells release pepsinogen, which is activated by acid to pepsin.",
+    "Chyme is released into the duodenum in small, controlled amounts."
+   ],
    "t": [
-    {
-     "a": "Gastric acid secretion",
-     "b": "What is the role of HCl? — Kills microbes, denatures proteins, activates pepsinogen."
-    },
-    {
-     "a": "Pepsin function",
-     "b": "What does pepsin do? — Initiates protein digestion."
-    },
-    {
-     "a": "Mucosal protection",
-     "b": "How is the stomach lining protected? — Mucus layer, bicarbonate secretion, rapid cell turnover."
-    },
-    {
-     "a": "Regulation of secretion",
-     "b": "What stimulates gastric acid? — Vagus nerve (acetylcholine), gastrin, histamine."
-    },
-    {
-     "a": "H. pylori infection",
-     "b": "How does H. pylori affect gastric function? — Causes inflammation, reduces acid in some cases, increases risk of ulcers and cancer."
-    },
-    {
-     "a": "Pernicious anaemia",
-     "b": "What is the link between pernicious anaemia and gastric function? — Autoimmune destruction of parietal cells leads to achlorhydria and B12 malabsorption."
-    },
     {
      "a": "Gastric emptying",
-     "b": "What factors affect gastric emptying? — Volume, composition of meal, hormones (CCK), neural input."
+     "b": "Controls the rate at which chyme enters the duodenum"
+    }
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "The stomach's secretory cells use specific molecular pathways to produce acid and enzymes. These processes are triggered by neural signals and hormonal messengers that bind to receptors on the cell surface.",
+   "b": [
+    "Vagus nerve stimulation releases acetylcholine at parietal cell receptors.",
+    "Gastrin binds to CCK-B receptors on G cells and parietal cells.",
+    "Histamine is released from enterochromaffin-like cells and acts on H2 receptors.",
+    "Acid secretion is driven by the H+/K+ ATPase pump in parietal cells.",
+    "Pepsinogen is stored in secretory granules of chief cells."
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "The stomach's activity is controlled by a complex feedback system involving nerves and hormones. This system ensures that acid and enzyme secretion are matched to the amount of food present.",
+   "b": [
+    "Vagus nerve stimulation increases acid and pepsin secretion.",
+    "Gastrin is released from G cells in response to food and distension.",
+    "Secretin and CCK inhibit gastric acid secretion and emptying.",
+    "The stomach's pH level provides feedback to regulate acid secretion.",
+    "This feedback loop maintains homeostasis and protects the gastric mucosa."
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "The stomach digests food mechanically and chemically, kills many swallowed microbes, and controls how quickly chyme reaches the small intestine. Its acid, hormone and motility signals coordinate digestion with the pancreas, liver and small bowel.",
+   "b": [
+    "Vagus nerve stimulates parietal cells to release acid and chief cells to release pepsinogen, starting protein digestion.",
+    "Gastrin from G cells increases acid secretion and promotes gastric mucosal growth.",
+    "Secretin and cholecystokinin from the duodenum reduce gastric acid secretion and slow gastric emptying.",
+    "Acid converts pepsinogen to pepsin and denatures dietary protein for intestinal enzymes.",
+    "Gastric acid lowers intragastric pH, reducing viable bacteria entering the duodenum.",
+    "Delayed emptying distends the stomach and can trigger early satiety and vomiting."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal gastric function depends on intact nerves, hormones, mucosa and smooth muscle. Age, drugs, infection and systemic disease can alter secretion, motility or mucosal defence.",
+   "b": [
+    "Vagal integrity controls cephalic and gastric phases of acid secretion and peristalsis.",
+    "Gastrin release rises with protein in the lumen and falls when gastric pH becomes very low.",
+    "Proton pump inhibitors reduce acid by blocking the H+/K+ ATPase in parietal cells.",
+    "Helicobacter pylori can damage mucosa and alter acid output depending on the site of inflammation.",
+    "Diabetes can damage vagal fibres and interstitial cells of Cajal, causing delayed emptying.",
+    "Ageing reduces mucosal blood flow and may lower acid secretion in some older adults."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Disease may reduce acid, increase acid, or disrupt motility and mucosal protection. Each pattern produces distinct clinical problems and risks.",
+   "b": [
+    "Reduced acid impairs protein digestion and absorption of vitamin B12, iron and calcium.",
+    "Low acid permits swallowed pathogens to survive and raises risk of enteric infection.",
+    "Excess acid overwhelms mucosal bicarbonate and mucus, causing erosion and peptic ulcer.",
+    "Helicobacter pylori urease neutralises local acid and drives chronic gastritis and ulceration.",
+    "Gastroparesis delays emptying without mechanical obstruction, causing nausea and early fullness.",
+    "Gastric outlet obstruction blocks passage of food, leading to vomiting of undigested meals."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Symptoms depend on whether acid, motility or mucosal integrity is primarily affected. Severe pain, vomiting blood or weight loss needs urgent assessment.",
+   "b": [
+    "Epigastric burning often relates to meals and may improve with food or antacids.",
+    "Early satiety and postprandial fullness suggest impaired gastric accommodation or emptying.",
+    "Vomiting undigested food eaten many hours earlier indicates delayed gastric emptying.",
+    "Haematemesis or coffee-ground vomitus signals upper gastrointestinal bleeding.",
+    "Melena indicates digested blood from an upper gastrointestinal source.",
+    "Weight loss with persistent vomiting raises concern for gastric outlet obstruction or malignancy."
+   ],
+   "t": [
+    {
+     "a": "Gastric aspiration and pH measurement",
+     "b": "Confirms acid output; very high pH suggests achlorhydria and reduced acid secretion."
     },
     {
-     "a": "Clinical scenario",
-     "b": "A patient presents with epigastric pain relieved by food. What is the likely diagnosis and why? — Duodenal ulcer. Acid production is high, food buffers acid temporarily."
+     "a": "Urea breath test or stool antigen",
+     "b": "Detects active Helicobacter pylori infection; positive result supports eradication therapy."
+    },
+    {
+     "a": "Upper gastrointestinal endoscopy",
+     "b": "Visualises mucosa, identifies ulcers or tumours, and permits biopsy for histology."
     }
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Gastric function tests assess acid secretion, mucosal integrity, and hormonal control. Results guide diagnosis of acid-related disease and motility problems.",
+   "b": [
+    "Gastric analysis measures gastric acid output after stimulation; high output suggests peptic ulcer disease, low output suggests chronic atrophic gastritis.",
+    "Urease breath test detects active Helicobacter pylori infection; a positive result means current infection requiring eradication.",
+    "Stool antigen test detects H. pylori proteins in faeces; a positive result indicates active infection.",
+    "Serum pepsinogen I and pepsinogen I/II ratio assess gastric mucosal atrophy; low ratio supports chronic atrophic gastritis.",
+    "Gastric emptying study tracks meal transit; delayed emptying supports gastroparesis or outlet obstruction.",
+    "Endoscopy with biopsy directly visualises mucosa and obtains histology for inflammation, atrophy, or malignancy."
+   ],
+   "t": [
+    {
+     "a": "Gastric analysis",
+     "b": "Answers acid secretion question; high acid indicates ulcer risk, low acid indicates atrophic gastritis."
+    },
+    {
+     "a": "Urease breath test",
+     "b": "Answers active H. pylori question; positive means current infection."
+    },
+    {
+     "a": "Stool antigen test",
+     "b": "Answers active H. pylori question; positive means current infection."
+    },
+    {
+     "a": "Serum pepsinogen I/II ratio",
+     "b": "Answers mucosal atrophy question; low ratio indicates chronic atrophic gastritis."
+    },
+    {
+     "a": "Gastric emptying study",
+     "b": "Answers motility question; delayed emptying indicates gastroparesis or obstruction."
+    },
+    {
+     "a": "Endoscopy with biopsy",
+     "b": "Answers mucosal diagnosis question; histology shows inflammation, atrophy, or cancer."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Normal gastric function digests food, sterilises ingested material, and regulates emptying. Impaired function causes malnutrition, infection, or ulcer disease.",
+   "b": [
+    "Reduced acid increases risk of enteric infections because gastric sterilisation fails.",
+    "Increased acid causes peptic ulcer disease and oesophageal reflux symptoms.",
+    "Delayed gastric emptying causes early satiety, vomiting, and poor nutrition.",
+    "Chronic atrophic gastritis reduces intrinsic factor and can cause vitamin B12 deficiency.",
+    "Gastrin-secreting tumours cause severe recurrent ulcers and diarrhoea.",
+    "Post-vagotomy patients may have poor gastric emptying and nutritional problems."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Not all upper abdominal pain is due to excess acid, and normal endoscopy does not exclude abnormal gastric function.",
+   "b": [
+    "Dyspepsia does not always mean high acid; test before long-term acid suppression.",
+    "A negative urease test may be false if the patient recently took antibiotics or acid suppressants.",
+    "Gastritis on endoscopy does not automatically mean abnormal acid secretion.",
+    "Low acid can cause malabsorption and infection, not only heartburn.",
+    "Prokinetics do not fix structural gastric outlet obstruction.",
+    "H. pylori eradication does not immediately reverse established gastric atrophy."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about pain timing, vomiting, weight loss, and NSAID use. Examine for epigastric tenderness, distension, and a succussion splash.",
+   "b": [
+    "Pain relieved by food suggests duodenal ulcer; pain worsened by food suggests gastric ulcer.",
+    "A succussion splash heard after six hours suggests delayed gastric emptying.",
+    "Order H. pylori testing before empiric acid suppression in young patients without alarm features.",
+    "Alarm features include weight loss, anaemia, vomiting, dysphagia, or age over fifty years.",
+    "Refer for endoscopy when alarm features are present or initial therapy fails.",
+    "Check vitamin B12 in suspected chronic atrophic gastritis with anaemia or neuropathy."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Vomiting blood (haematemesis)",
-  "Passing black, tarry stools (melaena)",
-  "Severe, persistent abdominal pain",
-  "Signs of shock (hypotension, tachycardia, pallor)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the main function of stomach acid?",
-   "a": "To kill ingested microorganisms and create an optimal pH for pepsin to digest proteins."
+   "q": "What are the main functions of gastric acid?",
+   "a": "Digestion of proteins, activation of pepsinogen to pepsin, and sterilisation of ingested food."
   },
   {
-   "q": "What is intrinsic factor and why is it important?",
-   "a": "Intrinsic factor is secreted by parietal cells and is essential for the absorption of vitamin B12 in the ileum."
+   "q": "Which hormone stimulates gastric acid secretion?",
+   "a": "Gastrin, released from G-cells in the stomach antrum in response to food peptides."
   },
   {
-   "q": "How can H. pylori affect gastric function?",
-   "a": "H. pylori infection causes chronic inflammation (gastritis), which can impair acid secretion and increase the risk of peptic ulcers and gastric cancer."
+   "q": "What inhibits gastric acid secretion and emptying?",
+   "a": "Secretin and cholecystokinin (CCK), released in response to duodenal acidity and fats respectively."
   }
  ],
- "exam": [],
+ "exam": [
+  "What stimulates gastrin release — key points of a good answer: Gastric distension, peptides, and vagal stimulation via gastrin-releasing peptide — gastrin from G-cells promotes acid secretion.",
+  "How does the stomach protect itself from autodigestion — key points of a good answer: Mucus-bicarbonate barrier, tight epithelial junctions, and rapid epithelial renewal prevent acid and pepsin damage.",
+  "What test measures maximal acid output and why is it used — key points of a good answer: Basal acid output and maximal acid output via gastric analysis — helps differentiate Zollinger-Ellison syndrome from other ulcer causes.",
+  "Why is high gastric acid a risk factor for peptic ulcer disease — key points of a good answer: Excess acid overwhelms mucosal defences — causes erosion of the gastric or duodenal mucosa.",
+  "What is the role of somatostatin in gastric physiology — key points of a good answer: Somatostatin from D-cells inhibits gastrin and acid secretion — acts as a physiological brake on gastric function.",
+  "Which clinical condition features hypergastrinemia due to gastric acid suppression — key points of a good answer: Chronic proton pump inhibitor use — feedback increases G-cell mass and gastrin production.",
+  "What distinguishes pyloric stenosis from gastric outlet obstruction — key points of a good answer: Pyloric stenosis is idiopathic or congenital hypertrophic narrowing — obstruction has variable causes including cancer or scarring.",
+  "Why is vagotomy historically performed in ulcer disease — key points of a good answer: Cutting vagal trunks reduces acid secretion — largely superseded by medical therapy with proton pump inhibitors.",
+  "What is the significance of the acid pocket in gastro-oesophageal reflux — key points of a good answer: Distal gastric region of high acidity — contributes to mucosal damage despite normal mean pH.",
+  "Which sign suggests gastric outlet obstruction on examination — key points of a good answer: Visible peristalsis, epigastric distension, and succussion splash — indicates failed gastric emptying.",
+  "What mediates the enterogastric reflex that inhibits gastric secretion — key points of a good answer: Duodenal nutrients and acid — triggers release of secretin and CCK to slow gastric emptying."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with chronic atrophic gastritis has markedly reduced gastric acid output. Which mechanism best explains the increased risk of enteric infection?",
+   "o": [
+    "Reduced acid fails to kill ingested bacteria",
+    "Increased gastrin directly promotes bacterial growth",
+    "Vagal stimulation enhances bacterial adhesion",
+    "Secretin inhibits intestinal immune defences",
+    "CCK slows intestinal transit and encourages colonisation"
+   ],
+   "a": 0,
+   "e": "Gastric acid sterilises ingested food; low acid reduces this barrier. Gastrin, secretin and CCK do not directly increase enteric infection risk through these mechanisms."
+  },
+  {
+   "q": "Which hormone is the principal physiological stimulator of gastric acid secretion?",
+   "o": [
+    "Gastrin",
+    "Secretin",
+    "Cholecystokinin",
+    "Somatostatin",
+    "Vasoactive intestinal peptide"
+   ],
+   "a": 0,
+   "e": "Gastrin from G cells stimulates parietal cell acid secretion. Secretin and CCK inhibit gastric secretion and emptying; somatostatin is inhibitory."
+  },
+  {
+   "q": "A patient has a high serum gastrin level with severe gastric acid hypersecretion. Which finding supports Zollinger-Ellison syndrome rather than chronic atrophic gastritis?",
+   "o": [
+    "Gastrin-secreting tumour with acid hypersecretion",
+    "Atrophic mucosa with acid hyposecretion",
+    "Autoimmune parietal cell destruction with low acid",
+    "Vagal overstimulation with normal acid",
+    "Helicobacter pylori colonisation with normal gastrin"
+   ],
+   "a": 0,
+   "e": "Zollinger-Ellison syndrome involves a gastrinoma causing high gastrin and acid hypersecretion. Atrophic gastritis causes low acid, often with high gastrin but not tumour-driven hypersecretion."
+  },
+  {
+   "q": "Which investigation best assesses gastric emptying in a patient with suspected gastroparesis?",
+   "o": [
+    "Gastric emptying study",
+    "Upper gastrointestinal endoscopy",
+    "Serum gastrin measurement",
+    "Urea breath test",
+    "Barium swallow"
+   ],
+   "a": 0,
+   "e": "A gastric emptying study directly measures delayed emptying. Endoscopy excludes obstruction but does not quantify motility; the others do not assess emptying."
+  },
+  {
+   "q": "A patient with long-standing proton pump inhibitor use develops low gastric acid. Which complication is most directly explained by reduced acid?",
+   "o": [
+    "Increased risk of enteric infection",
+    "Increased gastrin secretion causing ulceration",
+    "Enhanced vitamin B12 absorption",
+    "Increased pepsin activity",
+    "Accelerated gastric emptying"
+   ],
+   "a": 0,
+   "e": "Acid normally kills ingested pathogens; acid reduction raises infection risk. PPIs reduce, not increase, pepsin activity and do not accelerate emptying."
+  },
+  {
+   "q": "Which phase of gastric acid secretion is primarily mediated by vagal stimulation in response to the sight, smell or taste of food?",
+   "o": [
+    "Cephalic phase",
+    "Gastric phase",
+    "Intestinal phase",
+    "Migrating motor complex",
+    "Interdigestive phase"
+   ],
+   "a": 0,
+   "e": "The cephalic phase is triggered by sensory input via the vagus before food reaches the stomach. The gastric and intestinal phases respond to luminal contents."
+  },
+  {
+   "q": "A 58-year-old man has epigastric pain that wakes him at night and is relieved by food. Endoscopy shows a duodenal ulcer. Which hormone is the main physiological stimulant of gastric acid secretion?",
+   "o": [
+    "Secretin",
+    "Cholecystokinin",
+    "Gastrin",
+    "Somatostatin",
+    "Vasoactive intestinal peptide"
+   ],
+   "a": 2,
+   "e": "Gastrin from G cells stimulates parietal cell acid secretion. Secretin and CCK inhibit acid secretion and emptying. Somatostatin inhibits acid secretion."
+  },
+  {
+   "q": "A patient with long-standing diabetes has early satiety, postprandial fullness and vomiting of undigested food. Which gastric function is most likely impaired?",
+   "o": [
+    "Acid secretion",
+    "Mucosal bicarbonate output",
+    "Gastric emptying",
+    "Lower oesophageal sphincter tone",
+    "Gallbladder emptying"
+   ],
+   "a": 2,
+   "e": "Symptoms indicate gastroparesis with delayed gastric emptying. Acid secretion, bicarbonate output and sphincter tone do not explain vomiting of undigested food."
+  },
+  {
+   "q": "A 45-year-old woman uses long-term NSAIDs and develops epigastric burning. Which mechanism best explains NSAID-related gastric injury?",
+   "o": [
+    "Increased gastrin release",
+    "Reduced prostaglandin-mediated mucosal protection",
+    "Increased pepsin activation",
+    "Delayed gastric emptying",
+    "Pyloric stenosis"
+   ],
+   "a": 1,
+   "e": "NSAIDs inhibit cyclo-oxygenase, lowering prostaglandins that maintain mucosal blood flow and bicarbonate secretion. They do not primarily act through gastrin or pepsin."
+  },
+  {
+   "q": "A patient has chronic atrophic gastritis with loss of parietal cells. Which complication is most directly related to reduced gastric acid?",
+   "o": [
+    "Osteoporosis",
+    "Increased risk of ingested infection",
+    "Hypergastrinaemia causing diarrhoea",
+    "Gallstone formation",
+    "Pancreatic insufficiency"
+   ],
+   "a": 1,
+   "e": "Gastric acid sterilises ingested organisms; reduced acid increases enteric infection risk. The other options are not direct consequences of low gastric acid."
+  },
+  {
+   "q": "A 70-year-old man has weight loss and early satiety. Endoscopy shows gastric outlet obstruction from an antral tumour. Which clinical finding supports delayed gastric emptying?",
+   "o": [
+    "Succussion splash",
+    "Shifting dullness",
+    "Flap tremor",
+    "Caput medusae",
+    "Grey Turner sign"
+   ],
+   "a": 0,
+   "e": "A succussion splash suggests retained gastric contents and delayed emptying. Shifting dullness indicates ascites; the others are unrelated to gastric motility."
+  },
+  {
+   "q": "A patient with Zollinger-Ellison syndrome has severe diarrhoea and recurrent ulcers. Which finding is expected?",
+   "o": [
+    "Low serum gastrin",
+    "High gastric acid output",
+    "Low gastric pH only at night",
+    "Increased somatostatin causing acid suppression",
+    "Normal acid output with increased motility"
+   ],
+   "a": 1,
+   "e": "Gastrinoma causes excess gastrin, driving high gastric acid output and ulceration. Serum gastrin is high, not low, and somatostatin is not increased."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of hypochlorhydria in a low-resource setting.",
+   "marks": 5,
+   "answer": "Atrophic gastritis from chronic H. pylori infection, pernicious anaemia, long-term proton pump inhibitor use, and gastric cancer."
+  },
+  {
+   "q": "What is the mechanism of action of histamine H2-receptor antagonists on gastric acid secretion?",
+   "marks": 5,
+   "answer": "They competitively block histamine binding to H2 receptors on parietal cells, reducing the cAMP-mediated activation of the proton pump and thereby decreasing acid output."
+  },
+  {
+   "q": "Describe the pathophysiology of dumping syndrome early phase.",
+   "marks": 5,
+   "answer": "Rapid gastric emptying of hyperosmolar chyme into the jejunum draws fluid from the vascular space, causing hypotension and tachycardia within 10 minutes of a meal."
+  },
+  {
+   "q": "Identify three red flag features warranting urgent endoscopy in dyspepsia.",
+   "marks": 5,
+   "answer": "Age over 55 years with new onset symptoms, unintentional weight loss, and dysphagia or odynophagia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the physiology of gastric acid secretion and its regulation.",
+   "marks": 20,
+   "answer": "**Stimulatory pathways (10 marks)** The gastric parietal cell secretes acid via the H+/K+-ATPase (proton pump). Vagus nerve stimulation releases acetylcholine, which activates M3 receptors, increasing intracellular calcium. Gastrin, released from G-cells in response to peptides, binds CCK2 receptors, potentiating acid secretion. Histamine from enterochromaffin-like cells binds H2 receptors, raising cAMP and activating the pump. These three pathways converge on the proton pump to maximize acid output. **Inhibitory pathways (10 marks)** Somatostatin from D-cells provides negative feedback, inhibiting both gastrin release and parietal cell activity. Secretin and cholecystokinin (CCK), released from the duodenum in response to acid and fat respectively, slow gastric emptying and inhibit acid secretion to protect the small bowel. **Regulation summary** The balance between these stimulatory and inhibitory signals determines basal and meal-stimulated acid output, maintaining mucosal integrity while enabling digestion."
+  },
+  {
+   "q": "Describe the clinical features, investigations, and management of peptic ulcer disease in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Clinical features (5 marks)** Epigastric pain, often related to meals (duodenal ulcer: pain 2-3 hours after eating, relieved by food; gastric ulcer: pain shortly after eating). Nausea, bloating, and weight loss may occur. Complications include bleeding (melena, hematemesis), perforation (sudden severe abdominal rigidity), and obstruction (early satiety, vomiting). **Investigations (5 marks)** Rapid urease test (CLOtest) or histology during endoscopy confirms H. pylori. Endoscopy is the gold standard to visualize ulcer morphology and exclude malignancy. Stool antigen test or breath test can diagnose active infection where endoscopy is unavailable. Full blood count and urea/electrolytes assess complication severity. **Management (5 marks)** Eradicate H. pylori with a triple therapy (proton pump inhibitor plus clarithromycin and amoxicillin or metronidazole) for 7-14 days. Prescribe a high-dose proton pump inhibitor to heal the ulcer and reduce acid for 4-8 weeks. Advise avoidance of NSAIDs and smoking. In resource-limited areas, treat empirically if endoscopy is not immediately accessible, but refer for endoscopy if symptoms persist or recur. **Complications (5 marks)** Bleeding is managed with fluid resuscitation, blood transfusion if needed, and endoscopic haemostasis. Perforation requires urgent surgical repair. Obstruction may need endoscopic stenting or surgical bypass. Recurrence is common if H. pylori reinfection or NSAID use continues."
+  }
+ ],
  "related": [
+  "Gastric Acid Secretion",
   "Peptic Ulcer Disease",
+  "Gastro-Oesophageal Reflux",
+  "Zollinger-Ellison Syndrome",
   "Gastritis",
-  "Gastro-oesophageal Reflux Disease (GERD)",
-  "Helicobacter pylori infection",
-  "Malabsorption Syndromes",
+  "Functional Dyspepsia",
   "Gastric Motility Disorders",
-  "Pernicious Anaemia"
+  "Proton Pump Inhibitor Therapy"
  ],
  "kind": "physiology",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-18",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

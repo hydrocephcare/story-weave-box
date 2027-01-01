@@ -1,0 +1,459 @@
+{
+ "medical": true,
+ "clinicalScope": "Emergency management of acute gastroenteritis with dehydration in children presenting to low-resource hospitals",
+ "title": "Emergency Paediatrics",
+ "subject": "Medicine",
+ "summary": "Plain language: A child has diarrhoea and vomiting, becomes dry-mouthed and lethargic, and may need fluids fast. Technical: Acute gastroenteritis with dehydration requiring emergency assessment, rehydration, and identification of shock or severe disease.",
+ "aka": [
+  "Infectious diarrhoea"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Rotavirus most common cause worldwide"
+  },
+  {
+   "a": "Spread",
+   "b": "Fecal-oral route, contaminated food/water"
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical dehydration scale (plan A, B, C)"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral rehydration solution (ORS) as first choice"
+  }
+ ],
+ "sections": [
+  {
+   "h": "Definition and classification",
+   "p": "Acute gastroenteritis is sudden onset of diarrhoea (three or more loose stools per day) with or without vomiting, causing dehydration ranging from mild to severe. Classification is based on dehydration status: Plan A (no dehydration), Plan B (some dehydration), and Plan C (severe dehydration or shock).",
+   "b": [
+    "Diarrhoea defined as three or more loose/watery stools per 24 hours",
+    "Vomiting common accompanying symptom, may precede diarrhoea",
+    "Dehydration classified as Plan A (no signs), Plan B (some signs), Plan C (severe signs)",
+    "Plan C includes lethargy, sunken eyes, inability to drink, or shock",
+    "Aetiology viral (rotavirus, adenovirus), bacterial (E. coli, Shigella) or parasitic",
+    "Duration typically less than 14 days; persistent if lasting more than 14 days"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Acute gastroenteritis is a leading cause of childhood morbidity and mortality worldwide, especially in low-resource settings. In Kenya and East Africa, rotavirus is the most common viral cause, with peak incidence in children 6-24 months. Dehydration occurs in approximately 10% of cases; severe dehydration in 2-3%. Outbreaks occur seasonally, often linked to rainy periods and poor WASH conditions.",
+   "b": [
+    "Most common in infants and young children 6-24 months of age",
+    "Peak incidence during and shortly after rainy seasons in East Africa",
+    "Rotavirus accounts for 30-40% of hospitalised AGE cases in Kenya",
+    "Dehydration develops in roughly 10% of all AGE presentations",
+    "Severe dehydration (Plan C) occurs in 2-3% of hospitalized children",
+    "Malnourished children have higher risk of severe disease and death"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Aetiology is multifactorial: viral infections (rotavirus, norovirus, adenovirus) are most common; bacterial pathogens (E. coli, Shigella, Campylobacter) and parasites (Giardia) also contribute. Risk factors include age under 2 years, exclusive bottle-feeding, lack of breastfeeding, malnutrition, poor sanitation, and lack of rotavirus vaccination. Zinc deficiency and vitamin A deficiency also increase severity.",
+   "b": [
+    "Rotavirus most common viral cause; spreads via fecal-oral route",
+    "Bacterial causes more frequent in areas with poor sanitation",
+    "Malnutrition (SAM) is major risk factor for severe dehydration",
+    "Non-breastfed infants have higher incidence of severe disease",
+    "Age under 6 months protected by maternal antibodies; peak risk 6-24 months",
+    "Lack of rotavirus vaccine increases hospitalization rates"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Pathogenesis begins with ingestion of contaminated food/water containing virus, bacteria, or parasite. The organism adheres to and invades intestinal epithelial cells, causing inflammation, villus blunting, and impaired sodium and water absorption. This leads to osmotic fluid secretion into the lumen, resulting in watery diarrhoea and vomiting. Fluid loss exceeds intake, causing dehydration. Severity depends on the degree of electrolyte loss (Na+, K+, Cl-), severity of vomiting, and oral intake. In severe cases, hypovolaemia triggers compensatory tachycardia, cold extremities, and decreased urine output due to renal perfusion failure.",
+   "b": [
+    "Infection adheres to intestinal epithelium causing villus blunting",
+    "Impaired sodium and water absorption leads to osmotic diarrhoea",
+    "Vomiting results from gastric mucosal irritation and reflex pathways",
+    "Fluid loss exceeds intake, progressing from mild to severe dehydration",
+    "Electrolyte depletion (Na, K, Cl) causes metabolic acidosis and arrhythmia risk",
+    "Severe dehydration triggers tachycardia, cold skin, oliguria from renal hypoperfusion"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acute gastroenteritis involves inflammation of the stomach and intestines, typically from infectious agents, leading to villous blunting and crypt hyperplasia on microscopic examination. Grossly, the mucosa may appear erythematous and edematous, with possible petechiae in severe cases. The primary organs affected are the small intestine and stomach, with secondary electrolyte and fluid shifts.",
+   "b": [
+    "Inflammation of stomach and intestinal mucosa from infection",
+    "Microscopic villous blunting and crypt hyperplasia",
+    "Gross mucosal erythema and edema possible",
+    "Primary organs: small intestine and stomach",
+    "Secondary fluid and electrolyte depletion occurs",
+    "Dehydration results from loss of isotonic fluid"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Acute gastroenteritis presents with sudden onset of nausea, vomiting, and watery diarrhea, often accompanied by abdominal cramps. Fever may be present depending on the causative organism. Signs of dehydration include dry mucous membranes, decreased skin turgor, and reduced urine output.",
+   "b": [
+    "Sudden nausea and vomiting precede diarrhea",
+    "Watery stools passed frequently, often >3 per day",
+    "Abdominal cramps or colicky pain common",
+    "Fever may accompany viral or bacterial causes",
+    "Dry mucous membranes indicate dehydration",
+    "Reduced urine output signals severity"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A relevant history queries stool frequency, duration, character, and vomiting onset, as well as recent travel, contacts, and food intake. Examination focuses on assessing dehydration severity through vital signs, skin turgor, mucous membranes, and capillary refill time. Weight loss estimation helps gauge fluid deficit.",
+   "b": [
+    "Query stool frequency, duration, and vomiting onset",
+    "Assess vital signs for tachycardia or hypotension",
+    "Check skin turgor and mucous membrane dryness",
+    "Capillary refill time >3 seconds indicates shock",
+    "Estimate weight loss to gauge fluid deficit",
+    "Look for signs of malnutrition in chronic cases"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations aim to assess dehydration severity, identify electrolyte disturbances, and guide rehydration. Laboratory studies include serum electrolytes, urea and creatinine, and blood glucose. Stool studies are reserved for severe or bloody cases. The key is interpreting results in the context of clinical dehydration status.",
+   "b": [
+    "Serum sodium indicates dehydration type: low in hypotonic, high in hypertonic",
+    "Urea and creatinine rise with volume depletion and prerenal azotemia",
+    "Blood glucose may be low due to poor intake or high if osmotic diuresis",
+    "Stool microscopy for ova/cysts if dysentery or parasitic suspected",
+    "Rapid viral antigen tests available but not always necessary",
+    "Bedside glucose monitors help track hypoglycemia risk"
+   ],
+   "t": [
+    {
+     "a": "Serum electrolytes",
+     "b": "Answers: what type of dehydration; low sodium = hypotonic, high = hypertonic dehydration"
+    },
+    {
+     "a": "Urea and creatinine",
+     "b": "Answers: prerenal azotemia from volume depletion; ratio >20:1 supports dehydration"
+    },
+    {
+     "a": "Blood glucose",
+     "b": "Answers: rule out hypoglycemia in children with poor intake"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acute gastroenteritis presents with acute onset of diarrhoea and vomiting, often with fever. Dehydration must be distinguished from surgical causes of abdominal pain. Other infections like cholera or invasive bacterial dysentery require stool analysis for differentiation.",
+   "b": [
+    "Watery diarrhoea with vomiting suggests viral origin",
+    "Bloody stools point to invasive bacterial infection",
+    "Fever pattern helps narrow bacterial vs viral causes",
+    "Recent travel or contact history is key risk factor",
+    "Stool microscopy differentiates parasitic from bacterial",
+    "Dehydration severity guides immediate management priority"
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Dehydration is classified as some, moderate, or severe based on clinical signs. Severe dehydration is a life-threatening emergency requiring immediate fluid resuscitation. Staging uses the presence of tachycardia, sunken eyes, and skin turgor.",
+   "b": [
+    "Some dehydration: thirst, dry mouth, slightly sunken eyes",
+    "Moderate dehydration: sunken eyes, dry axillae, skin pinch goes back slowly",
+    "Severe dehydration: lethargy, sunken fontanelle, very poor skin turgor",
+    "Tachycardia >150/min in infants signals severe volume loss",
+    "Capillary refill >3 seconds indicates poor peripheral perfusion",
+    "Urine output <0.5 ml/kg/h confirms significant dehydration"
+   ]
+  },
+  {
+   "h": "First steps in an emergency",
+   "p": "Assess airway, breathing, and circulation before investigating. Immediately establish intravenous access and begin fluid replacement. Correct classification of dehydration type determines the speed and volume of initial resuscitation.",
+   "b": [
+    "Check for severe dehydration signs before oral intake",
+    "Establish IV access with large-bore cannula immediately",
+    "Start 20 ml/kg isotonic saline bolus for severe dehydration",
+    "Reassess after first bolus before giving second dose",
+    "Antibiotics only if blood in stool or severe dysentery suspected",
+    "Zinc supplementation reduces duration and severity of episodes"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Rehydration is the cornerstone of management. Use oral rehydration solution for some and moderate dehydration; IV fluids for severe cases. Continue feeding early. Address specific pathogens only if identified and severe. Discharge when hydration restored and oral feeding tolerated.",
+   "b": [
+    "Oral rehydration solution given frequently in small sips",
+    "Continue breastfeeding or age-appropriate feeding during illness",
+    "Ringer's lactate preferred over normal saline for IV resuscitation",
+    "Stop feeding temporarily if vomiting persists unabated",
+    "Discharge when able to drink ORS and urine output normalizes",
+    "Advice on continued feeding and danger signs before leaving"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Oral rehydration salts (ORS) replace lost water and electrolytes; glucose facilitates sodium absorption via SGLT1. Zinc shortens stool duration and severity. Low-osmolarity ORS is preferred. Prokinetics may aid gastric emptying if vomiting persists.",
+   "b": [
+    "ORS provides glucose and electrolytes for intestinal absorption",
+    "Low-osmolarity formula reduces stool output and vomiting",
+    "Zinc supplementation decreases stool duration and severity",
+    "Breastfeeding should continue alongside ORS administration",
+    "Intravenous Ringer's lactate for severe dehydration or shock",
+    "Antiemetics like ondansetron may be used if vomiting prevents ORS intake"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Severe dehydration, hypovolaemic shock, and acute kidney injury are the primary life-threatening complications. Electrolyte imbalances (hyponatremia, hypernatremia) require careful monitoring.",
+   "b": [
+    "Severe dehydration signs: sunken eyes, dry mucous membranes",
+    "Hypovolaemic shock: tachycardia, cool extremities, oliguria",
+    "Acute kidney injury: reduced urine output, rising creatinine",
+    "Hypernatremia: irritability, hyperreflexia, seizures risk",
+    "Hyponatremia: nausea, headache, confusion, coma",
+    "Electrolyte monitoring guides fluid rate and composition"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Children with severe acute malnutrition (SAM) have increased mortality and require cautious rehydration. Infants under 6 months, those with persistent vomiting, and HIV-positive children need tailored assessment and management.",
+   "b": [
+    "SAM children: use plan F (WHO) for severe dehydration, cautious IV fluids",
+    "Breastfed infants under 6 months: frequent breastfeeding, possibly IV fluids",
+    "Persistent vomiting: antiemetics or nasogastric rehydration",
+    "HIV-exposed children: assess immune status, treat dehydration aggressively",
+    "Newborns: exclude congenital causes if presenting with gastroenteritis",
+    "Older people: reduced thirst sensation, higher risk of hypernatremia"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention relies on rotavirus vaccination, exclusive breastfeeding, and improved water, sanitation, and hygiene (WASH). Secondary prevention involves early rehydration at home. Tertiary prevention focuses on preventing recurrence and chronic sequelae. Prognosis is excellent with prompt treatment.",
+   "b": [
+    "Rotavirus vaccine given at 6 and 14 weeks in national programmes",
+    "Exclusive breastfeeding protects against infectious gastroenteritis",
+    "WASH education: handwashing, safe water storage, sanitation",
+    "Home ORS for mild-moderate dehydration, health facility for severe",
+    "Follow-up stool frequency assessment at 48-72 hour review",
+    "Prognosis: full recovery expected; persistent diarrhea warrants investigation"
+   ]
+  }
+ ],
+ "whenToSeekHelp": [
+  "unable to drink or breastfeed",
+  "sunken eyes not improving with fluids",
+  "passing no urine for >8 hours",
+  "lethargic or unconscious",
+  "blood in stool or bilious vomiting",
+  "temperature >38.5°C or <35.5°C"
+ ],
+ "faq": [
+  {
+   "q": "How should acute gastroenteritis be managed in a child who is vomiting?",
+   "a": "Give small, frequent sips of oral rehydration solution every 5 minutes. Continue breastfeeding. If vomiting persists after 2 hours, seek help."
+  },
+  {
+   "q": "When can oral feeding be restarted after rehydration?",
+   "a": "Once the child is able to drink steadily without vomiting, usually after 4-6 hours of successful oral rehydration therapy."
+  },
+  {
+   "q": "What are the danger signs that require immediate referral in acute gastroenteritis?",
+   "a": "Sunken fontanelle, dry mouth, sunken eyes, inability to drink, lethargy, convulsions, or shock (cold extremities, weak pulse)."
+  }
+ ],
+ "exam": [
+  "What are the key clinical features to assess in a child with acute gastroenteritis — frequent watery stools, vomiting, and signs of dehydration graded as some or severe?",
+  "What stool and fluid history should be documented — number of stools per day, duration, vomiting, breastfeeds or feeds missed, and urine output?",
+  "Which investigations are essential — serum electrolytes, blood glucose, and stool examination if blood or dysentery is present?",
+  "How is dehydration assessed and graded — skin turgor, eye condition, mouth moisture, and capillary refill time?",
+  "What is the plan for oral rehydration therapy — choice of solution, amount based on weight, and when to switch to maintenance feeds?",
+  "How should severe dehydration be managed — rapid IV Ringer's lactate or normal saline bolus followed by maintenance?",
+  "Which drugs are used and why — oral rehydration salts to replace losses, zinc supplementation, and antiemetics if needed?",
+  "Why are antibiotics not routinely used — they are ineffective against viral causes and resistance is a concern?",
+  "When should referral to a higher level occur — inability to drink, persistent vomiting, severe dehydration, or clinical deterioration?",
+  "What complications must be prevented and recognised — hypovolaemic shock, acute kidney injury, and electrolyte imbalances?",
+  "How should the child be followed up and prevented — rotavirus vaccination, exclusive breastfeeding, WASH education, and home fluid safety?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 3-year-old child presents with acute watery diarrhea and vomiting for 2 days. Which clinical feature most strongly suggests severe dehydration requiring emergency IV fluid resuscitation?",
+   "o": [
+    "Dry mucous membranes",
+    "Sunken eyes",
+    "Skin pinch goes back in <2 seconds",
+    "Sunken fontanelle in an infant",
+    "Passing urine every 4 hours"
+   ],
+   "a": 3,
+   "e": "A skin pinch going back in less than 2 seconds indicates mild to moderate dehydration. A sunken fontanelle in an infant is a key sign of severe dehydration requiring urgent IV fluid resuscitation in emergency management."
+  },
+  {
+   "q": "Which investigation is most essential to assess the severity of dehydration and guide fluid choice in acute gastroenteritis emergency management?",
+   "o": [
+    "Chest X-ray",
+    "Serum electrolytes",
+    "Stool culture",
+    "Abdominal ultrasound",
+    "CBC with differential"
+   ],
+   "a": 1,
+   "e": "Serum electrolytes (sodium, potassium, bicarbonate) are essential to identify hypernatremia, hyponatremia, or metabolic acidosis that guide fluid composition. Stool culture is not routinely required in emergency initial management."
+  },
+  {
+   "q": "A 2-year-old with acute gastroenteritis and severe dehydration presents with lethargy and sunken eyes. Which finding would indicate the need for immediate emergency referral?",
+   "o": [
+    "Capillary refill time 3 seconds",
+    "Blood pressure 80/50 mmHg",
+    "Heart rate 140 beats/min",
+    "Temperature 38.0°C",
+    "Weight loss 8%"
+   ],
+   "a": 0,
+   "e": "A capillary refill time of 3 seconds indicates poor peripheral perfusion and is a red flag sign requiring immediate emergency referral and IV fluid resuscitation. The other options are either expected findings or less urgent."
+  },
+  {
+   "q": "In the emergency management of acute gastroenteritis with moderate dehydration, which rehydration approach is recommended?",
+   "o": [
+    "Oral rehydration solution given in frequent small amounts",
+    "Intravenous fluids as first-line",
+    "Restriction of fluids to prevent vomiting",
+    "Hypertonic saline infusion",
+    "Total parenteral nutrition"
+   ],
+   "a": 0,
+   "e": "Oral rehydration solution (ORS) given in frequent small amounts is the recommended first-line approach for moderate dehydration. IV fluids are reserved for severe dehydration or failed oral therapy."
+  },
+  {
+   "q": "Which of the following is a true complication of acute gastroenteritis in children that requires emergency intervention?",
+   "o": [
+    "Silent chest",
+    "Central cyanosis",
+    "Severe dehydration with hypovolaemic shock",
+    "Pulmonary edema",
+    "Thyroid storm"
+   ],
+   "a": 2,
+   "e": "Severe dehydration leading to hypovolaemic shock is a true and life-threatening complication of acute gastroenteritis requiring emergency IV fluid therapy. Silent chest, central cyanosis, pulmonary edema, and thyroid storm are features of other conditions."
+  },
+  {
+   "q": "A child with acute gastroenteritis and persistent vomiting is at risk of developing which electrolyte abnormality that can cause cardiac arrhythmias?",
+   "o": [
+    "Hypernatremia",
+    "Hypokalemia",
+    "Hypercalcemia",
+    "Hyponatremia with normal potassium",
+    "Respiratory alkalosis"
+   ],
+   "a": 1,
+   "e": "Hypokalemia is a common complication due to gastrointestinal losses from vomiting and diarrhea. It can cause cardiac arrhythmias and requires careful potassium replacement once urine output is confirmed."
+  },
+  {
+   "q": "A 2-year-old child with acute gastroenteritis has a history of 10 watery stools in the last 24 hours and has vomited 3 times. The child is alert but has dry mucous membranes and a sunken fontanelle. The most appropriate initial management is:",
+   "o": [
+    "Start intravenous fluids immediately.",
+    "Give oral rehydration solution (ORS) and continue breastfeeding.",
+    "Give intravenous dextrose and saline.",
+    "Give intravenous ceftriaxone.",
+    "Give intravenous ondansetron."
+   ],
+   "a": 1,
+   "e": "ORS is the first-line treatment for mild-to-moderate dehydration. It is safe, effective, and promotes gut absorption. Intravenous fluids are reserved for severe dehydration or when the child cannot tolerate oral fluids. Ondansetron is used for vomiting but does not replace rehydration."
+  },
+  {
+   "q": "A 4-year-old child with acute gastroenteritis presents with a history of 15 episodes of watery diarrhoea and 8 episodes of vomiting in the last 12 hours. The child is lethargic, has a weak pulse, and skin turgor is poor. The child is in which stage of dehydration?",
+   "o": [
+    "No dehydration.",
+    "Mild dehydration.",
+    "Moderate dehydration.",
+    "Severe dehydration.",
+    "Hypovolaemic shock."
+   ],
+   "a": 4,
+   "e": "The child has signs of severe dehydration (lethargy, weak pulse) and hypovolaemic shock (poor skin turgor). This is a medical emergency requiring immediate intravenous fluid resuscitation."
+  },
+  {
+   "q": "A 6-month-old infant with acute gastroenteritis is diagnosed with severe dehydration. The recommended initial intravenous fluid regimen is:",
+   "o": [
+    "Normal saline 20 ml/kg over 1 hour.",
+    "Half-normal saline 20 ml/kg over 1 hour.",
+    "Half-normal saline 20 ml/kg over 30 minutes.",
+    "Normal saline 40 ml/kg over 1 hour.",
+    "Half-normal saline 40 ml/kg over 30 minutes."
+   ],
+   "a": 4,
+   "e": "For severe dehydration, the initial fluid bolus is 20 ml/kg of half-normal saline (0.45% NaCl) given over 30 minutes. A second bolus of 20 ml/kg may be given if shock persists. Normal saline (0.9% NaCl) is not the first choice."
+  },
+  {
+   "q": "A 3-year-old child with acute gastroenteritis is being managed with oral rehydration solution (ORS). The nurse notes that the child is vomiting frequently. What is the most appropriate next step?",
+   "o": [
+    "Stop ORS and start intravenous fluids.",
+    "Give the child a small amount of ORS, wait 10 minutes, and then resume.",
+    "Give the child a small amount of ORS, wait 5 minutes, and then resume.",
+    "Give the child a small amount of ORS, wait 15 minutes, and then resume.",
+    "Give the child a small amount of ORS, wait 20 minutes, and then resume."
+   ],
+   "a": 3,
+   "e": "If vomiting occurs, wait 5 to 10 minutes and then resume giving ORS in small, frequent sips. This allows the stomach to settle. If vomiting persists despite this, intravenous fluids should be started."
+  },
+  {
+   "q": "A 5-year-old child with acute gastroenteritis is diagnosed with severe dehydration and is being treated with intravenous fluids. Which of the following electrolyte disturbances is the most common complication of this treatment?",
+   "o": [
+    "Hypernatraemia.",
+    "Hyponatraemia.",
+    "Hyperkalaemia.",
+    "Hypocalcaemia.",
+    "Metabolic alkalosis."
+   ],
+   "a": 1,
+   "e": "Hypokalaemia is the most common complication of intravenous fluid therapy for dehydration. It occurs because of the shift of potassium into cells during the resuscitation phase. Potassium should be added to the IV fluids once the urine output is established."
+  },
+  {
+   "q": "A 9-month-old infant with severe acute malnutrition (SAM) presents with acute gastroenteritis and severe dehydration. What is the most critical aspect of management for this child?",
+   "o": [
+    "Initiate a high-protein diet.",
+    "Give intravenous fluids containing potassium.",
+    "Give intravenous fluids containing zinc.",
+    "Give intravenous fluids containing antibiotics.",
+    "Give intravenous fluids containing dextrose."
+   ],
+   "a": 4,
+   "e": "Children with SAM are at high risk of hypoglycaemia and electrolyte disturbances. The initial fluid resuscitation should be with a dextrose-containing solution (e.g., D5 0.45% NaCl) to prevent hypoglycaemia. Potassium should be added cautiously once urine output is established."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four clinical features of acute gastroenteritis with dehydration in a child.",
+   "marks": 5,
+   "answer": "Frequent watery stools, vomiting, dry mucous membranes, and decreased skin turgor."
+  },
+  {
+   "q": "Name three appropriate investigations for a child with acute gastroenteritis and suspected dehydration.",
+   "marks": 5,
+   "answer": "Serum electrolytes, blood urea nitrogen, and stool microscopy for ova and parasites."
+  },
+  {
+   "q": "Describe the composition of oral rehydration salts used in emergency management of acute gastroenteritis.",
+   "marks": 5,
+   "answer": "Sodium chloride 75 mmol/L, glucose 75 mmol/L, potassium chloride 20 mmol/L, and citrate or bicarbonate to correct acidosis."
+  },
+  {
+   "q": "Identify three true complications of acute gastroenteritis in children.",
+   "marks": 5,
+   "answer": "Severe dehydration, hypovolaemic shock, and acute kidney injury."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the emergency management of acute gastroenteritis with dehydration in a child at a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Assessment and Classification (5 marks):** Assess hydration status using the WHO plan A, B, or C classification. Identify signs of severe dehydration such as sunken eyes, skin pinch going back >2 seconds, and lethargy. Exclude other causes of vomiting or diarrhoea. **Rehydration Plan (5 marks):** For Plan A (no dehydration), advise continued feeding and increased fluids. For Plan B (some dehydration), give oral rehydration solution (ORS) at 75 ml/kg over 4 hours using a cup or syringe, then give maintenance fluids. For Plan C (severe dehydration), start IV Ringer's lactate at 30 ml/kg in 1 hour, then 70 ml/kg in 5 hours, monitoring vital signs closely. **Maintenance and Ongoing Losses (5 marks):** After rehydration, calculate maintenance fluid requirements (usually 100 ml/kg for first 10 kg, 50 ml/kg for next 10 kg, and 20 ml/kg above 20 kg). Replace ongoing stool and vomit losses with ORS or appropriate fluids. **Special Considerations and Red Flags (5 marks):** Treat children with severe acute malnutrition (SAM) using the plan C modified protocol with lower fluid rates. Advise mothers on continued breastfeeding, introduce zinc supplementation, and provide WASH education. Refer urgently if the child develops hypothermia, convulsions, or persistent vomiting despite rehydration."
+  }
+ ],
+ "related": [],
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
+}

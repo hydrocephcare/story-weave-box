@@ -1,220 +1,418 @@
 {
  "medical": true,
- "title": "Middle Cerebral Artery Stroke",
- "subject": "Medicine",
- "summary": "Middle Cerebral Artery (MCA) stroke is the most common type of large-vessel ischaemic stroke, affecting areas responsible for motor function, sensation, and language. Understanding its presentation is crucial for prompt diagnosis and management, especially in resource-limited settings. Early recognition can significantly improve patient outcomes.",
+ "clinicalScope": "MCA stroke in adult patients presenting with sudden focal neurological deficits",
+ "title": "Middle Cerebral Artery Pathology",
+ "subject": "Pathology",
+ "summary": "The middle cerebral artery (MCA) is the most common site of large-vessel ischaemic stroke. It supplies the lateral aspects of the frontal, parietal, and temporal lobes. Occlusion typically causes contralateral face, arm, and leg weakness, with or without sensory loss and aphasia if the dominant hemisphere is involved.",
  "aka": [
   "MCA stroke",
-  "MCA infarct"
+  "Middle cerebral artery infarct"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not applicable for ischaemic stroke"
+  },
+  {
+   "a": "Spread",
+   "b": "Not applicable for ischaemic stroke"
+  },
+  {
+   "a": "Key test",
+   "b": "Non-contrast CT shows arterial hyperdensity or DWI MRI shows restriction"
+  },
+  {
+   "a": "First-line treat",
+   "b": "Thrombolysis within 4.5 hours if eligible"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A Middle Cerebral Artery (MCA) stroke occurs when blood flow to the brain tissue supplied by the MCA is interrupted, leading to cellular death. This interruption can be due to an occlusion (ischaemic stroke) or rupture of a blood vessel (haemorrhagic stroke). Diagnosis is primarily clinical, based on a sudden onset of focal neurological deficits corresponding to the MCA territory, and confirmed by brain imaging.",
+   "h": "Definition and anatomical overview",
+   "p": "The middle cerebral artery (MCA) is the largest terminal branch of the internal carotid artery, supplying the lateral surface of the cerebral hemispheres. Ischaemic stroke occurs when blood flow is abruptly blocked, usually by a thrombus or embolus, leading to infarction in the MCA territory.",
    "b": [
-    "Ischaemic stroke: Blockage of blood flow, often by a thrombus or embolus.",
-    "Haemorrhagic stroke: Bleeding into the brain tissue, often due to hypertension or aneurysm rupture.",
-    "MCA territory: Supplies large parts of the frontal, parietal, and temporal lobes, including motor and sensory cortices, and language areas (Broca's and Wernicke's)."
+    "Most common large-vessel ischaemic stroke subtype",
+    "Supplies lateral frontal, parietal, and temporal lobes",
+    "Occlusion causes contralateral face, arm, leg weakness",
+    "Dominant hemisphere occlusion causes expressive aphasia",
+    "Non-dominant hemisphere causes neglect or anosognosia",
+    "CT may show MCA sign: hyperdense middle cerebral artery"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Stroke severity is assessed using clinical scales like the National Institutes of Health Stroke Scale (NIHSS), which quantifies neurological deficits. While there isn't a formal 'staging' system like cancer, the extent of neurological deficit and infarct size on imaging correlate with prognosis. Early assessment guides acute management decisions.",
+   "h": "Embryological development",
+   "p": "The MCA develops from the proximal portion of the internal carotid artery during the 4th to 8th week of gestation. Recanalisation of the primitive vascular network establishes the definitive cerebral circulation, with the MCA becoming the primary supplier of lateral cortical territories.",
    "b": [
-    "Mild stroke: NIHSS score 0-4, often with good prognosis.",
-    "Moderate stroke: NIHSS score 5-15, requiring careful monitoring and rehabilitation.",
-    "Severe stroke: NIHSS score 16-20 or higher, indicating significant neurological impairment and higher mortality/morbidity."
+    "Arises from internal carotid artery proximal segment",
+    "Develops during 4th to 8th gestational week",
+    "Recanalisation establishes definitive circulation",
+    "Primitive vascular network remodels into adult pattern",
+    "Persistent fetal anastomoses may cause variants",
+    "Developmental anomalies rare but associated with syndromes"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The causes of MCA stroke are similar to other types of stroke, with ischaemic causes being far more common. Identifying the underlying cause is vital for secondary prevention.",
+   "h": "Gross anatomy and relations",
+   "p": "The MCA courses laterally across the basal surface of the brain within the Sylvian fissure. It gives off deep central branches supplying the striatum and internal capsule, and superficial cortical branches covering the lateral convexity. It runs anteriorly between the optic nerve and temporal lobe, posteriorly between the temporal and occipital lobes.",
    "b": [
-    "Atherosclerosis: Plaque buildup in large arteries (carotid, vertebral, MCA itself) leading to thrombus formation.",
-    "Cardioembolism: Emboli originating from the heart (e.g., atrial fibrillation, valvular heart disease, endocarditis, rheumatic heart disease common in East Africa).",
-    "Small vessel disease (lacunar stroke): Affects smaller penetrating arteries, often due to chronic hypertension or diabetes.",
-    "Dissection: Tear in the arterial wall, often spontaneous or after trauma.",
-    "Vasculitis: Inflammation of blood vessels (e.g., HIV-associated vasculopathy, systemic lupus erythematosus).",
-    "Sickle cell disease: Increased risk of ischaemic stroke, especially in children, due to vessel occlusion.",
-    "Cerebral venous sinus thrombosis: Can lead to venous infarction, though less common in MCA territory.",
-    "Drug abuse: Cocaine, amphetamines can cause vasospasm or haemorrhage.",
-    "Aneurysm rupture: Most common cause of subarachnoid haemorrhage, but can cause intraparenchymal haemorrhage in MCA territory (MCA is a common site for saccular aneurysms, accounting for about 20% of ruptures)."
+    "Runs within Sylvian fissure between frontal and temporal lobes",
+    "Gives deep branches to striatum and internal capsule",
+    "Superficial branches cover lateral cortical convexity",
+    "Anterior: between optic nerve and temporal lobe",
+    "Posterior: between temporal and occipital lobes",
+    "Variations in branching pattern are common"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The clinical presentation of an MCA stroke depends on the specific branches affected and whether the dominant or non-dominant hemisphere is involved. Symptoms are typically sudden in onset.",
+   "h": "Blood supply",
+   "p": "The MCA arises from the internal carotid artery and forms the main stem of the arterial circle of Willis. It receives dual supply via anastomoses with the anterior and posterior cerebral arteries. Terminal branches anastomose with the anterior choroidal artery, providing collateral circulation in occlusion scenarios.",
    "b": [
-    "Contralateral hemiparesis/hemiplegia: Weakness or paralysis affecting the face, arm, and leg on the opposite side of the body. Arm and face are usually more affected than the leg.",
-    "Contralateral hemisensory loss: Numbness or impaired sensation on the opposite side of the body.",
-    "Aphasia (dominant hemisphere stroke, usually left): Difficulty with language production (Broca's aphasia, non-fluent) or comprehension (Wernicke's aphasia, fluent).",
-    "Neglect (non-dominant hemisphere stroke, usually right): Inattention to the contralateral side of the body or space.",
-    "Homonymous hemianopia: Loss of vision in the same half of the visual field in both eyes, contralateral to the lesion.",
-    "Gaze preference: Eyes deviate towards the side of the lesion (away from the paretic side)."
+    "Arises from internal carotid artery origin",
+    "Forms main stem of arterial circle of Willis",
+    "Dual supply via anterior and posterior cerebral anastomoses",
+    "Terminal branches anastomose with anterior choroidal artery",
+    "Collateral circulation depends on circle of Willis patency",
+    "Leptomeningeal collaterals may salvage penumbra"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to differentiate ischaemic from haemorrhagic stroke, determine the cause, and identify complications. Availability of advanced imaging varies greatly in low-resource settings.",
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "The middle cerebral artery arises from the internal carotid circulation and courses through the lateral Sylvian fissure, supplying the lateral cortical surface. Lymphatic drainage follows venous pathways to deep cervical nodes.",
+   "b": [
+    "Originates from the internal carotid artery at the circle of Willis",
+    "Runs within the lateral Sylvian fissure between frontal and temporal lobes",
+    "Gives perforating branches to the basal ganglia and internal capsule",
+    "Terminates as superior and inferior divisions on the cortical surface",
+    "Lymphatic channels accompany venous drainage to the jugular trunk",
+    "Anastomoses with anterior and posterior cerebral arteries at cortical surfaces"
+   ]
+  },
+  {
+   "h": "Histology and microanatomy",
+   "p": "The arterial wall contains three layers: intima, media, and adventitia. The media has smooth muscle and elastic fibers essential for autoregulation. Endothelial lining regulates vasomotion.",
+   "b": [
+    "Tunica intima: single layer of endothelial cells with internal elastic membrane",
+    "Tunica media: smooth muscle cells and elastic lamellae for tone regulation",
+    "Tunica adventitia: connective tissue with vasa vasorum and nerve fibers",
+    "Internal elastic lamina separates intima from media, thickens with age",
+    "Media thickness varies: thinner in distal branches, thicker in proximal segments",
+    "Endothelial dysfunction impairs nitric oxide-mediated vasodilation"
+   ]
+  },
+  {
+   "h": "Functions and biomechanics",
+   "p": "The middle cerebral artery delivers the majority of cerebral blood flow to lateral cortical regions. It participates in autoregulation to maintain constant perfusion despite blood pressure changes.",
+   "b": [
+    "Supplies motor and sensory cortex of face, arm, and leg (contralateral body)",
+    "Dominant hemisphere: language areas including Broca and Wernicke territories",
+    "Non-dominant hemisphere: spatial awareness and visuospatial processing",
+    "Autoregulation maintains flow between MAP 60-150 mmHg in healthy states",
+    "Vasospasm after subarachnoid hemorrhage narrows lumen, reducing perfusion",
+    "Collateral flow via anterior and posterior cerebral arteries compensates for occlusion"
+   ]
+  },
+  {
+   "h": "Applied anatomy and clinical correlations",
+   "p": "Middle cerebral artery stroke is the most common large-vessel ischaemic stroke, typically presenting with contralateral face-arm-leg weakness and possible aphasia if dominant side. Recognition in low-resource settings relies on bedside neurology and non-contrast CT availability.",
+   "b": [
+    "Most common territory for large-vessel ischaemic stroke worldwide",
+    "Left MCA stroke: expressive aphasia, right-sided weakness, neglect",
+    "Right MCA stroke: left-sided weakness, global aphasia if dominant, neglect",
+    "CT sign: hyperdense MCA sign indicates early ischaemic change",
+    "CT perfusion: delayed time-to-peak indicates prolonged capillary transit",
+    "Thrombolysis window: within 4.5 hours of symptom onset if no contraindications"
+   ],
    "t": [
     {
-     "a": "Non-contrast Cranial CT scan",
-     "b": "To differentiate ischaemic from haemorrhagic stroke. Acute haemorrhage appears hyperdense (bright); acute ischaemia may show early subtle signs (e.g., sulcal effacement, loss of grey-white differentiation) but often appears normal in the first 6 hours. If unavailable, clinical assessment and lumbar puncture (for subara"
-    },
-    {
-     "a": "MRI Brain (Diffusion-Weighted Imaging)",
-     "b": "To confirm acute ischaemic stroke earlier and more sensitively than CT, and to identify stroke mimics. Shows restricted diffusion within minutes of ischaemia. Often unavailable in low-resource settings."
-    },
-    {
-     "a": "ECG",
-     "b": "To detect cardiac arrhythmias (e.g., atrial fibrillation) or signs of myocardial infarction that could be a source of emboli. Abnormal rhythms suggest a cardioembolic cause."
-    },
-    {
-     "a": "Echocardiography (Transthoracic or Transoesophageal)",
-     "b": "To identify cardiac sources of emboli (e.g., valvular heart disease, mural thrombus, patent foramen ovale). Essential if a cardioembolic cause is suspected."
-    },
-    {
-     "a": "Carotid Doppler Ultrasound",
-     "b": "To assess for carotid artery stenosis, a common cause of ischaemic stroke. Significant stenosis (e.g., >70%) indicates a high risk of recurrent stroke."
-    },
-    {
-     "a": "Full Blood Count (FBC)",
-     "b": "To check for anaemia, polycythaemia (increasing viscosity), or thrombocytopenia (bleeding risk). Abnormalities may suggest underlying conditions."
-    },
-    {
-     "a": "Electrolytes, Urea, Creatinine (EUC)",
-     "b": "To assess renal function (important for drug dosing) and identify electrolyte imbalances that can mimic stroke symptoms. Abnormalities may guide fluid management."
-    },
-    {
-     "a": "Blood Glucose",
-     "b": "To rule out hypoglycaemia or hyperglycaemia, which can mimic stroke symptoms. Both extremes need urgent correction."
-    },
-    {
-     "a": "Lipid Profile",
-     "b": "To assess for dyslipidaemia, a major risk factor for atherosclerosis. High LDL cholesterol indicates a need for lipid-lowering therapy."
-    },
-    {
-     "a": "HIV testing, Syphilis serology, Sickle cell screen",
-     "b": "To identify specific risk factors or causes common in East African settings. Positive results guide specific management and prevention strategies."
+     "a": "Non-contrast CT head",
+     "b": "CT angiography: identifies occlusion site in proximal MCA"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition of red flags and potential complications is critical for preventing further neurological damage and improving survival.",
+   "h": "Common injuries and pathology",
+   "p": "Middle cerebral artery disease means damage to the brain territory supplied by this artery, most often from an acute blockage or bleed. It causes sudden focal neurological loss on the side opposite the lesion.",
    "b": [
-    "Worsening neurological deficit: Suggests stroke progression, haemorrhagic transformation, or re-occlusion.",
-    "Decreased level of consciousness: May indicate brain oedema, herniation, or large infarct size.",
-    "Signs of increased intracranial pressure (ICP): Headache, vomiting, papilledema, Cushing's triad (hypertension, bradycardia, irregular respiration).",
-    "Seizures: Can occur acutely or later, requiring anticonvulsant management.",
-    "Aspiration pneumonia: Common due to dysphagia, especially in brainstem or large cortical strokes.",
-    "Deep vein thrombosis (DVT) and pulmonary embolism (PE): Due to immobility and hypercoagulability.",
-    "Urinary tract infections (UTI): Common with indwelling catheters or neurogenic bladder.",
-    "Pressure ulcers: Due to prolonged immobility."
+    "Ischaemic stroke: thrombus or embolus blocks an MCA branch, causing sudden infarction in frontal, parietal and temporal lobes.",
+    "Haemorrhagic stroke: hypertension or aneurysm rupture bleeds into MCA territory, producing mass effect and rapid deterioration.",
+    "Dominant hemisphere MCA infarct classically causes contralateral face and arm weakness with expressive or receptive aphasia.",
+    "Non-dominant MCA infarct causes contralateral neglect, anosognosia and facial or limb weakness, often with less obvious speech disturbance.",
+    "MCA is the most common large-vessel site for acute ischaemic stroke in adults worldwide.",
+    "Transient ischaemic attack produces similar symptoms that fully resolve within 24 hours and warns of impending stroke."
    ]
   },
   {
-   "h": "Management",
-   "p": "Acute stroke management focuses on reperfusion for ischaemic stroke, preventing secondary brain injury, and managing complications. Long-term management involves secondary prevention and rehabilitation.",
+   "h": "Imaging and examination",
+   "p": "Non-contrast CT is the first test to exclude haemorrhage and show established infarct. MRI with diffusion-weighted imaging detects early ischaemia within minutes.",
    "b": [
-    "Acute Ischaemic Stroke (within 4.5 hours of symptom onset):",
-    "Intravenous thrombolysis (alteplase): Administered after ruling out haemorrhage on CT. Dissolves the clot to restore blood flow. Strict inclusion/exclusion criteria apply.",
-    "Mechanical thrombectomy: For large vessel occlusions (e.g., MCA M1 segment) within 6-24 hours in eligible patients, often after thrombolysis. Requires specialized neurointerventional facilities.",
-    "Acute Haemorrhagic Stroke:",
-    "Blood pressure control: Carefully lower blood pressure to prevent haematoma expansion, but avoid hypotension.",
-    "Reversal of anticoagulation: If the patient is on anticoagulants, reverse their effects immediately.",
-    "Neurosurgical consultation: For haematoma evacuation or aneurysm clipping/coiling if indicated.",
-    "General Supportive Care (for all strokes):",
-    "Airway, Breathing, Circulation (ABC) management: Ensure adequate oxygenation and ventilation.",
-    "Blood pressure management: Maintain adequate cerebral perfusion, avoid extremes.",
-    "Blood glucose control: Maintain normoglycaemia.",
-    "Temperature control: Treat fever aggressively.",
-    "Dysphagia screening: Prevent aspiration pneumonia; initiate early nutritional support.",
-    "DVT prophylaxis: Early mobilization, compression stockings, or low-molecular-weight heparin.",
-    "Rehabilitation: Early initiation of physiotherapy, occupational therapy, and speech therapy.",
-    "Secondary Prevention:"
+    "Non-contrast CT: hyperdense MCA sign suggests acute clot; hypodensity appears after several hours and excludes fresh haemorrhage.",
+    "CT angiography: shows the site and extent of MCA blockage or aneurysm and guides possible reperfusion.",
+    "MRI diffusion-weighted imaging: bright signal in MCA territory confirms acute ischaemic infarct within minutes to hours.",
+    "Examination: test power in face, arm and leg, facial symmetry, gaze, speech, comprehension and neglect on both sides.",
+    "NIH Stroke Scale: quantifies consciousness, gaze, facial palsy, arm and leg strength, ataxia, sensory loss and language.",
+    "Blood glucose must be checked immediately because hypoglycaemia can mimic stroke."
+   ],
+   "t": [
+    {
+     "a": "Non-contrast cranial CT",
+     "b": "Excludes haemorrhage; early MCA infarct may show loss of insular ribbon or hyperdense MCA sign."
+    },
+    {
+     "a": "CT angiography",
+     "b": "Identifies MCA occlusion, stenosis or aneurysm for possible intervention."
+    },
+    {
+     "a": "MRI diffusion-weighted imaging",
+     "b": "Confirms acute ischaemia earlier than CT, especially in small or posterior MCA branches."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long-term follow-up is essential to monitor recovery, manage risk factors, and prevent recurrent strokes. A multidisciplinary approach is crucial.",
+   "h": "Variations and congenital anomalies",
+   "p": "MCA anatomy varies between people and can alter stroke patterns or surgical risk. Most variations are silent until an event occurs.",
    "b": [
-    "Regular clinical reviews: Assess neurological recovery, functional status, and identify new deficits.",
-    "Medication adherence: Ensure compliance with secondary prevention medications.",
-    "Risk factor modification: Ongoing education and support for lifestyle changes (diet, exercise, smoking cessation, alcohol moderation).",
-    "Rehabilitation services: Continue physiotherapy, occupational therapy, and speech therapy as needed.",
-    "Psychological support: Address post-stroke depression, anxiety, and cognitive issues.",
-    "Screening for complications: Monitor for DVT, pressure ulcers, UTIs, and aspiration."
+    "Trunk duplication: MCA divides into two main trunks before branching, changing the vascular territory of each division.",
+    "Accessory MCA: an extra vessel arises from the anterior cerebral artery and supplies part of the usual MCA territory.",
+    "Fetal-type posterior cerebral artery: the posterior cerebral artery arises from the internal carotid artery, altering collateral flow.",
+    "Agenesis or hypoplasia: one MCA may be small or absent, with the other territory supplied by collateral vessels.",
+    "Anomalous origin: MCA may arise directly from the internal carotid artery with an unusual course.",
+    "These variants can make angiographic interpretation difficult and change expected stroke syndromes."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions can mimic stroke symptoms, making accurate diagnosis challenging, especially in settings with limited imaging.",
+   "h": "Exam approach",
+   "p": "Ask about sudden onset, time last seen normal, hypertension, diabetes, smoking, atrial fibrillation and previous stroke. Examine systematically for lateralising signs.",
    "b": [
-    "Hypoglycaemia: Can cause focal neurological deficits that resolve with glucose administration.",
-    "Seizures (Todd's paralysis): Post-ictal weakness that can mimic stroke, usually resolves within 24-48 hours.",
-    "Migraine with aura: Neurological symptoms (visual, sensory, motor) preceding a headache, typically transient.",
-    "Brain tumour or abscess: Can present with focal deficits, but usually insidious onset and progressive.",
-    "Conversion disorder: Functional neurological symptoms without organic cause.",
-    "Bell's palsy: Unilateral facial weakness, but typically spares the forehead (unlike central facial weakness in stroke).",
-    "Peripheral nerve palsies: Affect specific nerve distributions, not typically hemiparesis."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Interpreting clinical signs and investigation results requires careful consideration, as some findings can be misleading.",
-   "b": [
-    "Normal early CT scan: An acute ischaemic stroke may not be visible on non-contrast CT for the first 6 hours, leading to a false sense of security.",
-    "Transient Ischaemic Attack (TIA): Symptoms resolve completely within 24 hours (most within 1 hour), but it's a strong predictor of future stroke, not a benign event.",
-    "Subtle neurological signs: Incomplete MCA syndromes or small infarcts can present with mild, easily missed deficits.",
-    "Aphasia in non-dominant hemisphere stroke: While less common, some patients may have atypical language dominance, leading to unexpected aphasia.",
-    "MCA Doppler showing brain-sparing: In foetal assessment, this indicates foetal hypoxia and redistribution of blood flow to the brain, not a stroke in the mother."
+    "Time last seen normal determines eligibility for reperfusion and must be documented exactly.",
+    "Check blood pressure, glucose, heart rhythm and signs of heart failure or infection before deciding treatment.",
+    "Test higher function, cranial nerves, motor power, sensation, coordination and gaze preference at the bedside.",
+    "Look for conjugate gaze deviation toward the lesion and neglect on the side opposite the infarct.",
+    "Differentiate stroke from hypoglycaemia, seizure, brain tumour, sepsis and meningitis using history and glucose testing.",
+    "In low-resource settings, prioritise CT to exclude haemorrhage, stroke-unit care, oxygen, hydration and early rehabilitation."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden weakness or numbness on one side of the body",
-  "Sudden difficulty speaking or understanding speech",
-  "Sudden confusion or altered mental status",
-  "Sudden severe headache with no known cause",
-  "Sudden trouble seeing in one or both eyes"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the most common type of stroke?",
-   "a": "Ischaemic stroke is the most common type, accounting for about 87% of all strokes. The Middle Cerebral Artery (MCA) territory is the most common site for large-vessel ischaemic strokes."
+   "q": "What are the typical MCA stroke symptoms?",
+   "a": "Contralateral face, arm, leg weakness or sensory loss; dominant side causes aphasia; non-dominant side causes neglect or anosognosia."
   },
   {
-   "q": "Why is it important to know if a stroke is ischaemic or haemorrhagic?",
-   "a": "The acute management differs significantly. Ischaemic strokes may be treated with thrombolysis or thrombectomy, which are contraindicated in haemorrhagic strokes. Haemorrhagic strokes require strict blood pressure control and sometimes neurosurgical intervention."
+   "q": "How does a non-contrast CT help diagnose MCA stroke?",
+   "a": "Shows hypodensity in MCA territory; may show early signs like loss of insular dot sign or hyperdense MCA sign."
   },
   {
-   "q": "What is 'brain-sparing' in the context of MCA Doppler?",
-   "a": "In foetal medicine, brain-sparing refers to a phenomenon where, in response to chronic hypoxia, the foetal circulation redistributes blood flow to prioritize the brain. This is detected by a low resistance index in the MCA Doppler, indicating increased diastolic flow to the brain, and is a sign of foetal compromise, not a maternal stroke."
+   "q": "What bedside tests suggest MCA territory involvement?",
+   "a": "Assess arm drift, facial palsy, and speech; compare sensation on both sides; test for visual field cuts."
   }
  ],
  "exam": [
-  "A 65-year-old patient presents with sudden onset right-sided weakness, facial droop, and difficulty speaking. On examination, you note global aphasia and right hemiplegia. What is your immediate differential diagnosis and what is the most likely location of the lesion? — Acute stroke (likely ischaemic), specifically involving the left Middle Cerebral Artery territory, given the global aphasia and contralateral hemiplegia.",
-  "You are in a rural hospital with no CT scanner. A patient presents with acute onset left-sided weakness and neglect. How would you manage this patient acutely, focusing on what you can do without advanced imaging? — Focus on ABCs, blood glucose control, blood pressure management (avoiding extremes), DVT prophylaxis, dysphagia screening, and transfer to a facility with imaging if possible. Consider empirical aspirin if haemorrhage is deemed very unlikely clinically, but this i",
-  "A patient with known atrial fibrillation develops sudden right-sided hemiparesis and expressive aphasia. What is the most likely cause of their stroke, and what long-term medication would you consider for secondary prevention? — Cardioembolic stroke from atrial fibrillation. Long-term anticoagulation (e.g., warfarin or a DOAC) would be indicated for secondary prevention.",
-  "Describe the key clinical differences between a left MCA stroke and a right MCA stroke. — Left MCA stroke typically presents with aphasia (Broca's or Wernicke's), right hemiparesis/hemiplegia, and right hemisensory loss. Right MCA stroke typically presents with left hemiparesis/hemiplegia, left hemisensory loss, and often left-sided neglect.",
-  "A patient with a suspected MCA stroke has a normal non-contrast CT scan 3 hours after symptom onset. Does this rule out an ischaemic stroke? Explain why or why not. — No, a normal early CT scan does not rule out an ischaemic stroke. Acute ischaemic changes may not be visible on non-contrast CT for the first 6 hours. This is a critical point to remember, especially when considering thrombolysis.",
-  "You suspect a patient has an MCA stroke, but they also have a history of severe hypoglycaemia. How would you differentiate between these two conditions in an emergency setting? — Immediately check blood glucose. If hypoglycaemic, administer glucose and observe for rapid resolution of neurological symptoms. If symptoms persist after glucose correction, stroke remains a strong possibility and further investigation is needed.",
-  "What are two common complications you would anticipate in a patient with a severe MCA stroke causing significant dysphagia and immobility, and how would you prevent them? — Aspiration pneumonia (prevent with dysphagia screening, NPO until swallow assessment, consider NG tube for feeding) and Deep Vein Thrombosis/Pulmonary Embolism (prevent with early mobilization, DVT prophylaxis like compression stockings or low-dose heparin if no contraindications).",
-  "A patient with an MCA stroke has a significant carotid artery stenosis on Doppler ultrasound. What is the rationale for considering carotid endarterectomy or stenting in this patient? — Carotid endarterectomy or stenting aims to remove or stabilize the atherosclerotic plaque in the carotid artery, which is a common source of emboli causing ischaemic stroke, thereby reducing the risk of recurrent stroke in symptomatic patients with significant stenosis."
+  "What does a left MCA stroke typically cause — key points of a good answer",
+  "How can you distinguish a left from a right MCA stroke at the bedside — key points of a good answer",
+  "Why is a non-contrast CT the first imaging step in suspected MCA stroke — key points of a good answer",
+  "What early CT signs suggest an acute ischaemic MCA stroke — key points of a good answer",
+  "Why is aspirin given early in ischaemic MCA stroke — key points of a good answer",
+  "What is the typical blood pressure management goal in acute MCA stroke — key points of a good answer",
+  "Why should thrombolytic therapy be excluded before giving aspirin in acute MCA stroke — key points of a good answer",
+  "What neurological deficits localise to the non-dominant MCA territory — key points of a good answer",
+  "How does neglect differ from hemianopia in MCA stroke — key points of a good answer",
+  "What are the common causes of MCA stroke in young adults — key points of a good answer",
+  "Why is early mobilisation important after the acute phase of MCA stroke — key points of a good answer"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has sudden right face and arm weakness with leg spared and difficulty speaking. Which artery territory is most likely affected?",
+   "o": [
+    "Left anterior cerebral artery",
+    "Left middle cerebral artery",
+    "Left posterior cerebral artery",
+    "Right middle cerebral artery",
+    "Right posterior cerebral artery"
+   ],
+   "a": 1,
+   "e": "Dominant hemisphere MCA cortical branches classically cause contralateral face-arm-predominant weakness with aphasia. ACA affects leg more than arm. PCA causes visual field defects. Right-sided lesions cause left-sided deficits."
+  },
+  {
+   "q": "A CT scan shows a left middle cerebral artery territory infarct with no blood. What is the next key step before giving clot-dissolving treatment?",
+   "o": [
+    "Start aspirin immediately",
+    "Repeat CT in one hour",
+    "Confirm time of symptom onset and blood pressure",
+    "Lumbar puncture",
+    "MRI brain only"
+   ],
+   "a": 2,
+   "e": "Imaging excludes haemorrhage. Thrombolysis depends on onset time within the approved window and blood pressure limits. Aspirin is not given before thrombolysis. Lumbar puncture is not needed when CT excludes bleeding."
+  },
+  {
+   "q": "Which finding best supports an embolic rather than thrombotic middle cerebral artery stroke?",
+   "o": [
+    "Gradual onset over hours",
+    "Sudden maximal deficit at onset with known atrial fibrillation",
+    "Stepwise progression",
+    "Headache with vomiting",
+    "Seizures only"
+   ],
+   "a": 1,
+   "e": "Emboli often cause abrupt maximal deficits and arise from cardiac sources such as atrial fibrillation. Thrombosis tends to worsen stepwise. Headache, vomiting and seizures are not specific."
+  },
+  {
+   "q": "A patient with middle cerebral artery stroke has gaze deviation toward the side of the lesion. What does this indicate?",
+   "o": [
+    "Frontal eye field involvement",
+    "Occipital lobe involvement",
+    "Cerebellar involvement",
+    "Brainstem involvement",
+    "Spinal cord involvement"
+   ],
+   "a": 0,
+   "e": "The frontal eye field in the dominant frontal lobe controls conjugate gaze toward the lesion side. Occipital lesions cause visual field loss. Cerebellar and brainstem lesions cause other signs."
+  },
+  {
+   "q": "Which investigation is most useful to confirm middle cerebral artery occlusion in a patient presenting within six hours?",
+   "o": [
+    "Non-contrast CT brain",
+    "CT angiography",
+    "Electroencephalogram",
+    "Lumbar puncture",
+    "Skull X-ray"
+   ],
+   "a": 1,
+   "e": "Non-contrast CT excludes haemorrhage but may miss early infarction. CT angiography directly shows vessel occlusion. EEG, lumbar puncture and skull X-ray do not identify arterial occlusion."
+  },
+  {
+   "q": "A middle cerebral artery stroke patient has left hemiplegia and left hemisensory loss but normal speech. Which hemisphere is likely affected?",
+   "o": [
+    "Right hemisphere",
+    "Left hemisphere",
+    "Bilateral hemispheres",
+    "Cerebellum",
+    "Brainstem"
+   ],
+   "a": 0,
+   "e": "MCA stroke causes contralateral deficits. Left body signs localise to the right hemisphere. Speech is usually spared in non-dominant hemisphere strokes."
+  },
+  {
+   "q": "A 68‑year‑old man presents with sudden left face and arm weakness and expressive aphasia. CT shows no haemorrhage. Which is the most appropriate first‑line treatment?",
+   "o": [
+    "Intravenous thrombolysis with alteplase",
+    "Endovascular thrombectomy",
+    "Oral aspirin",
+    "Clopidogrel",
+    "Heparin"
+   ],
+   "a": 0,
+   "e": "Intravenous thrombolysis within 4.5 hours is first‑line for acute ischaemic MCA stroke. Endovascular thrombectomy is considered if large vessel occlusion and within 6 hours. Aspirin, clopidogrel and heparin are not first‑line."
+  },
+  {
+   "q": "A 55‑year‑old woman with a left MCA infarct develops a new right‑sided hemiparesis 12 hours after admission. What is the most likely complication?",
+   "o": [
+    "Re‑occlusion of the MCA",
+    "Cerebral oedema",
+    "Seizure",
+    "Infection",
+    "Hypertension"
+   ],
+   "a": 1,
+   "e": "Early cerebral oedema is common after large MCA infarcts and can worsen neurological status. Re‑occlusion is less common after thrombolysis. Seizure, infection and hypertension are possible but less likely to cause sudden worsening."
+  },
+  {
+   "q": "A 70‑year‑old patient with a right MCA stroke is being considered for rehabilitation. Which functional deficit is most likely to improve with speech therapy?",
+   "o": [
+    "Right‑sided facial droop",
+    "Right‑sided arm weakness",
+    "Left‑sided neglect",
+    "Expressive aphasia",
+    "Right‑sided visual field loss"
+   ],
+   "a": 3,
+   "e": "Expressive aphasia, caused by left MCA territory damage, responds to speech therapy. Facial droop, arm weakness and visual field loss are motor deficits; neglect is a spatial deficit."
+  },
+  {
+   "q": "A 60‑year‑old diabetic patient with a left MCA stroke is admitted to a rural hospital. Which imaging modality is essential to rule out haemorrhage before thrombolysis?",
+   "o": [
+    "Non‑contrast CT",
+    "MRI with diffusion",
+    "CT angiography",
+    "PET scan",
+    "Ultrasound"
+   ],
+   "a": 0,
+   "e": "Non‑contrast CT is the rapid, essential test to exclude haemorrhage before thrombolysis. MRI, CT angiography, PET and ultrasound are not first‑line for this purpose."
+  },
+  {
+   "q": "A 65‑year‑old man with a right MCA infarct develops a sudden increase in headache and vomiting 24 hours after admission. What is the most likely diagnosis?",
+   "o": [
+    "Intracerebral haemorrhage",
+    "Cerebral venous sinus thrombosis",
+    "Seizure",
+    "Hypertensive crisis",
+    "Infection"
+   ],
+   "a": 0,
+   "e": "Sudden headache and vomiting after MCA infarct suggest intracerebral haemorrhage due to reperfusion injury or vessel rupture. Venous sinus thrombosis, seizure, hypertension and infection are less likely to present with this acute picture."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has sudden right face-arm-leg weakness and cannot speak. Which artery territory is most likely affected and what is the likely dominant hemisphere?",
+   "marks": 5,
+   "answer": "Left middle cerebral artery territory. The left hemisphere is dominant for language in most people. Contralateral hemiparesis with aphasia localises to the dominant MCA. Non-contrast CT distinguishes ischaemia from haemorrhage."
+  },
+  {
+   "q": "Name two common causes of MCA ischaemic stroke and one key investigation to confirm the diagnosis.",
+   "marks": 5,
+   "answer": "Atherosclerotic thromboembolism and cardioembolism from atrial fibrillation. Non-contrast cranial CT is the first-line investigation to exclude haemorrhage and confirm acute infarct."
+  },
+  {
+   "q": "A CT shows a left MCA infarct without haemorrhage. What immediate management priority applies in a low-resource hospital?",
+   "marks": 5,
+   "answer": "Admit to stroke unit or monitored bed, maintain airway, breathing and circulation, check blood glucose, avoid hypotension, keep nil by mouth until swallow assessed, and give aspirin if ischaemic stroke is confirmed and no contraindication."
+  },
+  {
+   "q": "List three clinical features of a dominant MCA territory stroke.",
+   "marks": 5,
+   "answer": "Contralateral face and arm weakness greater than leg, expressive or receptive aphasia, and contralateral sensory loss. Gaze deviation toward the lesion and neglect may also occur."
+  },
+  {
+   "q": "What is the brain-sparing response seen on fetal MCA Doppler?",
+   "marks": 5,
+   "answer": "In fetal hypoxaemia, blood is redistributed to the brain, lowering MCA Doppler resistance and raising middle cerebral artery blood flow relative to other circulations."
+  },
+  {
+   "q": "How does peak systolic velocity in MCA Doppler help in alloimmunised pregnancy?",
+   "marks": 5,
+   "answer": "Elevated MCA peak systolic velocity suggests fetal anaemia because anaemia lowers blood viscosity and increases cerebral blood flow velocity."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, initial management and complications of middle cerebral artery ischaemic stroke.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Common causes are atherosclerotic thromboembolism from the internal carotid artery or MCA, cardioembolism especially from atrial fibrillation, small-vessel disease related to hypertension, and less often arterial dissection or hypercoagulable states. Emboli travel distantly and lodge in MCA branches. **Mechanism (5 marks)** An embolus or thrombus occludes an MCA branch, stopping perfusion to the supplied cortex. The ischaemic core undergoes irreversible injury within minutes while the surrounding penumbra remains potentially salvageable if flow is restored quickly. **Features (5 marks)** Sudden contralateral face-arm-leg weakness, usually face and arm more than leg. Dominant hemisphere stroke causes aphasia; non-dominant stroke causes neglect and anosognosia. Gaze deviation toward the lesion, sensory loss, and homonymous hemianopia may occur. **Investigations (5 marks)** Non-contrast cranial CT first to exclude haemorrhage. Blood glucose, electrolytes, renal function, full blood count, ECG and troponin. CT angiography or MR angiography identifies vessel occlusion when available. **Management (10 marks)** Admit to stroke unit or monitored area. Maintain oxygen saturation, normal glucose, normotension unless thrombolysis is planned, and nil by mouth until swallow screening. Give aspirin early after haemorrhage is excluded if not thrombolysing. Consider intravenous alteplase within 4.5 hours of onset in eligible patients and mechanical thrombectomy within 24 hours for proximal occlusion when services exist. **Complications (5 marks)** Cerebral oedema with raised intracranial pressure, haemorrhagic transformation, seizures, aspiration pneumonia, deep vein thrombosis, urinary infection, shoulder pain, contractures, post-stroke depression and recurrent stroke."
+  }
  ],
  "related": [
-  "Ischaemic Stroke",
-  "Haemorrhagic Stroke",
-  "Transient Ischaemic Attack",
-  "Aphasia",
-  "Cerebral Aneurysms",
-  "Atrial Fibrillation",
-  "Hypertension",
-  "Stroke Rehabilitation"
+  "Ischaemic stroke",
+  "Haemorrhagic stroke",
+  "CT brain interpretation",
+  "National stroke guidelines",
+  "Thrombolysis eligibility",
+  "Antiplatelet therapy",
+  "Rehabilitation after stroke",
+  "Large vessel occlusion"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-07",
+ "kind": "anatomy",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

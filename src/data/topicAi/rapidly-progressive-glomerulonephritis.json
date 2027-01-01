@@ -1,205 +1,523 @@
 {
  "medical": true,
+ "clinicalScope": "Severe kidney failure worsening over days to weeks, crescents on biopsy, often with pulmonary involvement",
+ "title": "RPGN Pathology Review",
  "subject": "Pathology",
- "summary": "Rapidly Progressive Glomerulonephritis (RPGN) is a severe kidney injury that worsens over days to weeks, marked by crescents on biopsy and rising creatinine. It often follows autoimmune or infectious triggers and can involve the lungs.",
+ "summary": "Rapidly progressive glomerulonephritis (RPGN) is a severe kidney injury that worsens over days to weeks, marked by crescents on biopsy. It represents a pattern of rapid functional decline rather than a single disease.",
  "aka": [
-  "crescentic GN",
-  "necrotizing crescentic glomerulonephritis"
+  "Crescentic GN"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Anti-GBM, ANCA, immune complexes"
+  },
+  {
+   "a": "Spread",
+   "b": "Not infectious; immune-mediated"
+  },
+  {
+   "a": "Key test",
+   "b": "Renal biopsy showing crescents"
+  },
+  {
+   "a": "First-line",
+   "b": "Glucocorticoids + plasma exchange"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "RPGN is defined by a rapid rise in serum creatinine (≥30% in <3 months) and histology showing crescents in >50% of glomeruli. It is a medical emergency requiring prompt biopsy.",
+   "h": "Definition and classification",
+   "p": "RPGN is defined by rapid loss of kidney function over less than 3 months, with cellular or fibrocellular crescents on light microscopy. It is classified by the underlying antibody or immune complex mechanism.",
    "b": [
-    "Creatinine rise ≥30% in <3 months",
-    "Crescents >50% of glomeruli on light microscopy"
+    "Crescents form when fibrin leaks into Bowman's space and epithelial cells proliferate",
+    "Three main types: anti-GBM, ANCA-associated, and immune complex RPGN",
+    "RPGN is a pattern, not a single disease entity",
+    "Rapid rise in creatinine over days to weeks is the hallmark",
+    "Renal biopsy is required for definitive classification",
+    "Rapidly progressive = linear IgG or pauci-immune on immunofluorescence"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "RPGN can affect all ages but certain types show geographic and demographic patterns. In East Africa, anti-GBM disease is rare while ANCA-associated RPGN is increasingly recognized.",
+   "b": [
+    "Anti-GBM RPGN more common in young males and post-infectious settings",
+    "ANCA-associated RPGN linked to asthma and eczema, described globally",
+    "In Kenya, RPGN seen in HIV-associated nephropathy spectrum",
+    "No precise incidence figures available for low-resource settings",
+    "Renal biopsy availability limits epidemiological precision",
+    "Post-streptococcal RPGN rare in adults, more common in children"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The three main aetiologies involve different immune mechanisms. Anti-GBM involves antibodies against basement membrane; ANCA involves activated neutrophils; immune complex RPGN involves immune deposits.",
+   "b": [
+    "Anti-GBM: anti-basement membrane antibodies target glomerular basement",
+    "ANCA: anti-proteinase 3 or myeloperoxidase activate neutrophils",
+    "Immune complex: circulating immune deposits deposit in glomeruli",
+    "Risk factors include recent infections, drug exposure, and autoimmune disease",
+    "Smoking is a strong risk factor for ANCA-associated vasculitis",
+    "HIV infection is a recognized risk factor for RPGN in Africa"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "RPGN develops when immune injury rapidly damages the glomerular filtration barrier, leading to crescent formation and swift loss of function. Each step links to a specific clinical or lab finding.",
+   "b": [
+    "1. Immune trigger (infection, drug, or autoantigen exposure)",
+    "2. Immune complex deposition or antibody binding to GBM",
+    "3. Complement activation and neutrophil recruitment",
+    "4. Fibrin leakage into Bowman's space",
+    "5. Epithelial cell proliferation forming crescents",
+    "6. Rapid rise in serum creatinine and oliguria"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Rapidly progressive glomerulonephritis (RPGN) is a severe form of GN with crescent formation in Bowman's space. It mainly affects the kidneys, occasionally the lungs.",
+   "b": [
+    "Grossly, kidneys are enlarged, pale, with cortical scarring.",
+    "Microscopically, crescents of proliferating epithelial cells and fibrin occupy Bowman's space.",
+    "Immunofluorescence shows linear IgG in anti‑GBM disease or granular deposits in immune complex RPGN.",
+    "Electron microscopy reveals subendothelial immune complexes in post‑streptococcal RPGN.",
+    "The disease can involve the lungs, causing pulmonary haemorrhage in anti‑GBM disease."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with rapidly worsening renal function, hematuria, and systemic signs depending on the underlying cause.",
+   "b": [
+    "Acute rise in serum creatinine over days to weeks.",
+    "Gross haematuria or dark urine with dysuria.",
+    "Hypertension and edema due to fluid overload.",
+    "Pulmonary haemorrhage in anti‑GBM disease, presenting as cough and haemoptysis.",
+    "Systemic symptoms such as fever or arthralgia in immune complex RPGN."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History focuses on recent infections, drug exposure, or systemic disease. Examination looks for renal and extra‑renal signs.",
+   "b": [
+    "Recent sore throat or skin infection suggests post‑streptococcal RPGN.",
+    "Use of NSAIDs or antibiotics can trigger drug‑induced RPGN.",
+    "Check for asthma or eczema as risk factors for anti‑GBM disease.",
+    "Blood pressure measurement for hypertension assessment.",
+    "Look for pulmonary crackles or haemoptysis indicating lung involvement."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Key tests confirm diagnosis, identify cause, and guide treatment. Results must be interpreted in clinical context.",
+   "b": [
+    "Serum creatinine – rising trend indicates worsening renal function.",
+    "Urinalysis – dysmorphic RBCs and RBC casts confirm glomerular bleeding.",
+    "Anti‑GBM antibodies – positive in anti‑GBM disease; negative in others.",
+    "ANCA (c‑ANCA, p‑ANCA) – positive in pauci‑immune RPGN.",
+    "Complement C3/C4 – low in immune complex RPGN.",
+    "Renal biopsy – crescents confirm RPGN; immunofluorescence pattern identifies subtype."
    ],
    "t": [
     {
      "a": "Serum creatinine",
-     "b": "Is the kidney filtration rate falling? A rapid rise indicates RPGN."
+     "b": "Measures kidney filtration; rising >30% in 48h indicates rapid decline."
     },
     {
      "a": "Urinalysis",
-     "b": "Does it show hematuria or proteinuria? Hematuria with red cell casts suggests glomerular bleeding."
+     "b": "Detects dysmorphic RBCs and RBC casts; suggests glomerular source."
     },
     {
      "a": "Anti‑GBM antibodies",
-     "b": "Positive indicates Goodpasture syndrome; negative suggests other causes."
+     "b": "Positive indicates anti‑GBM disease; guides plasma exchange."
     },
     {
-     "a": "ANCA panel",
-     "b": "Positive p-ANCA or c-ANCA points to microscopic polyangiitis or granulomatosis with polyangiitis."
+     "a": "ANCA",
+     "b": "Positive c‑ANCA (PR3) or p‑ANCA (MPO) indicates pauci‑immune RPGN."
     },
     {
-     "a": "Complement levels",
-     "b": "Low C3/C4 suggest immune complex disease; normal levels lean toward ANCA or anti‑GBM."
+     "a": "Complement C3/C4",
+     "b": "Low levels suggest immune complex RPGN."
     },
     {
-     "a": "Kidney biopsy",
-     "b": "Shows crescents and necrosis; essential for definitive diagnosis and subtype."
+     "a": "Renal biopsy",
+     "b": "Crescents confirm RPGN; immunofluorescence pattern distinguishes cause."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Rapidly progressive glomerulonephritis (RPGN) is a severe kidney injury causing rapid loss of function over days to weeks, defined by crescents on biopsy. It must be distinguished from other causes of acute kidney injury and chronic glomerulonephritis.",
+   "b": [
+    "Anti-GBM disease presents with pulmonary haemorrhage and linear IgG on biopsy",
+    "Immune complex RPGN often follows infection and shows granular immune deposits",
+    "ANCA-associated RPGN is linked to granulomatosis with polyangiitis or microscopic polyangiitis",
+    "Post-infectious GN typically has nephritic syndrome and resolves over weeks",
+    "Goodpasture syndrome combines anti-GBM nephritis with lung bleeding and anti-GBM antibodies",
+    "Chronic GN shows proteinuria and renal impairment over months to years"
+   ],
+   "t": [
+    {
+     "a": "Renal biopsy with immunofluorescence",
+     "b": "Shows crescents; linear IgG suggests anti-GBM, granular deposits suggest immune complex, cytoplasmic/perinuclear ANCA suggests vasculitis"
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "RPGN is staged by kidney function and histologic extent. Early stages have mild proteinuria; late stages show oliguria and need dialysis.",
+   "p": "RPGN is classified by the underlying antibody or immune mechanism, with severity assessed by rapid creatinine rise, need for dialysis, and extent of crescents on biopsy. Rapid progression defines the syndrome regardless of cause.",
    "b": [
-    "Stage 1: creatinine <1.5 mg/dL, <50% crescents",
-    "Stage 2: creatinine 1.5–2.5 mg/dL, 50–75% crescents",
-    "Stage 3: creatinine >2.5 mg/dL, >75% crescents or dialysis required"
+    "Creatinine rise over days to weeks confirms the rapid progression definition",
+    "Rapidly rising urea and electrolytes indicate severe renal impairment",
+    "Biopsy crescent percentage correlates with prognosis and need for urgent therapy",
+    "Oliguria or anuria signals imminent need for renal replacement therapy",
+    "Hypertension and fluid overload reflect severe renal dysfunction",
+    "Renal replacement therapy may be required acutely if potassium is high or volume overload"
    ],
    "t": [
     {
-     "a": "Estimated GFR",
-     "b": "Measures overall kidney function; a drop >30% signals progression."
-    },
-    {
-     "a": "Urine output",
-     "b": "Oliguria (<400 mL/day) indicates severe renal failure."
+     "a": "Serum creatinine trend",
+     "b": "Rising over <8 weeks confirms RPGN; stable or slowly rising suggests chronic GN"
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The leading causes are anti‑GBM disease, ANCA‑associated vasculitis, and post‑infectious immune complex GN. In low‑resource settings, infections like HIV, TB, and schistosomiasis can trigger RPGN.",
+   "h": "Management, step by step",
+   "p": "Management requires urgent immunosuppression and often plasma exchange to remove pathogenic antibodies and halt rapid renal decline. Supportive care addresses complications while definitive treatment targets the specific RPGN subtype.",
    "b": [
-    "Anti‑GBM (Goodpasture)",
-    "ANCA‑associated vasculitis",
-    "Post‑streptococcal GN",
-    "HIV‑associated GN",
-    "TB‑associated GN",
-    "Schistosomiasis"
+    "Admit to a high-dependency unit for close monitoring of renal function and blood pressure",
+    "Start intravenous glucocorticoid pulse therapy as first-line immunosuppression",
+    "Consider plasma exchange for anti-GBM disease or severe ANCA-associated RPGN",
+    "Add cyclophosphamide or rituximab based on disease subtype and severity",
+    "Treat hypertension with ACE inhibitors or ARBs once renal function stabilises",
+    "Renal replacement therapy if dialysis-dependent or life-threatening complications"
    ],
    "t": [
     {
-     "a": "HIV serology",
-     "b": "Positive in patients with HIV‑associated RPGN; guides antiretroviral therapy."
-    },
-    {
-     "a": "TB screening",
-     "b": "Positive suggests TB‑related GN; requires anti‑TB treatment."
-    },
-    {
-     "a": "Streptococcal antibodies (ASO, anti‑DNAse B)",
-     "b": "Elevated in post‑streptococcal GN; supports infectious trigger."
+     "a": "Anti-GBM antibody titre",
+     "b": "Monitor decline with plasma exchange; falling titres indicate treatment response"
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often have rapidly worsening edema, hypertension, dark urine, and sometimes cough or hemoptysis if lung involvement is present.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Immunosuppressive agents form the core of RPGN treatment, targeting T-cell or B-cell pathways or removing circulating antibodies. Each drug has distinct mechanisms, toxicity profiles, and monitoring requirements.",
    "b": [
-    "Acute onset oliguria or anuria",
-    "Hypertension",
-    "Hematuria with red cell casts",
-    "Pulmonary hemorrhage (cough, hemoptysis)"
+    "Intravenous methylprednisolone: glucocorticoid receptor agonist; rapid anti-inflammatory effect; short half-life; monitor glucose, infection risk, and blood pressure",
+    "Cyclophosphamide: alkylating agent; inhibits DNA synthesis in proliferating lymphocytes; metabolised by liver; half-life 2-3 hours; risk of haemorrhagic cystitis, bone marrow suppression, and infertility; monitor blood counts and urine",
+    "Rituximab: anti-CD20 monoclonal antibody; depletes B-cells; given intravenously; half-life ~12 days; monitor infusion reactions and infection; avoid in active severe infection",
+    "Plasma exchange: removes pathogenic antibodies; typically daily for 2-3 weeks; replace with albumin or fresh frozen plasma; monitor bleeding risk and electrolyte shifts during procedure",
+    "Supportive care: ACE inhibitors/ARBs for proteinuria and hypertension; monitor potassium, creatinine, and blood pressure regularly",
+    "Empyema prophylaxis if lung involvement suspected; broad-spectrum antibiotics only if clear bacterial infection present"
    ],
    "t": [
     {
-     "a": "Blood pressure",
-     "b": "Is hypertension present? It indicates fluid overload and renal damage."
+     "a": "Serum creatinine and eGFR",
+     "b": "Monitor weekly after treatment start; rising values suggest treatment failure or need for renal replacement"
     },
     {
-     "a": "Urine color",
-     "b": "Dark or cola‑colored urine suggests gross hematuria."
-    },
-    {
-     "a": "Respiratory symptoms",
-     "b": "Hemoptysis indicates pulmonary capillaritis, common in Goodpasture."
+     "a": "Complement levels (if suspected)",
+     "b": "Low C3/C4 may indicate immune complex GN; normal levels do not exclude RPGN"
     }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "A focused workup confirms the cause and guides therapy. When tests are unavailable, clinical judgment and empirical treatment are essential.",
+   "h": "Complications and red flags",
+   "p": "Rapidly Progressive Glomerulonephritis (RPGN) is a severe kidney injury that worsens over days to weeks, marked by crescents on biopsy. It is a medical emergency requiring urgent specialist care.",
+   "b": [
+    "Renal failure develops over days to weeks, often requiring dialysis.",
+    "Severe pulmonary haemorrhage is a life-threatening complication in anti-GBM disease.",
+    "Hypertensive emergency with encephalopathy is a common and dangerous complication.",
+    "Fluid overload leads to pulmonary oedema and respiratory failure.",
+    "Cardiac arrhythmias and myocardial ischaemia can occur due to electrolyte imbalances.",
+    "Severe anaemia can develop rapidly due to intravascular haemolysis."
+   ],
    "t": [
     {
      "a": "Serum creatinine",
-     "b": "Tracks kidney function; rising levels confirm progression."
+     "b": "Rises rapidly over days to weeks, indicating severe kidney damage."
     },
     {
-     "a": "Urinalysis",
-     "b": "Detects hematuria, proteinuria, and casts."
-    },
-    {
-     "a": "Anti‑GBM antibodies",
-     "b": "Positive confirms Goodpasture; negative suggests other causes."
-    },
-    {
-     "a": "ANCA panel",
-     "b": "Positive indicates vasculitis; helps choose immunosuppression."
-    },
-    {
-     "a": "Complement levels",
-     "b": "Low complement suggests immune complex disease."
-    },
-    {
-     "a": "Kidney biopsy",
-     "b": "Definitive diagnosis; shows crescents and guides treatment."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Detects pulmonary infiltrates or hemorrhage."
+     "a": "Chest X-ray",
+     "b": "Shows diffuse alveolar haemorrhage, a red flag for anti-GBM disease."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid loss of kidney function, pulmonary hemorrhage, severe hypertension, and thrombotic events are life‑threatening and require immediate care.",
+   "h": "Special groups",
+   "p": "Certain patient groups require specific management strategies due to altered physiology, pregnancy risks, and the need for tailored treatment to prevent severe complications.",
    "b": [
-    "Oliguria or anuria",
-    "Hemoptysis",
-    "Severe hypertension (≥180/110)",
-    "Thrombotic microangiopathy"
+    "Pregnant women with RPGN have a high risk of maternal and fetal mortality.",
+    "Breastfeeding is generally safe with most immunosuppressive treatments.",
+    "Newborns may be born prematurely due to maternal illness.",
+    "Children often present with nephritic syndrome and may have systemic vasculitis.",
+    "Older adults are more prone to severe hypertension and cardiac complications.",
+    "Patients with HIV have a higher risk of renal involvement and drug interactions."
    ],
    "t": [
     {
-     "a": "Creatinine trend",
-     "b": "A sudden rise indicates impending renal failure."
+     "a": "Pregnancy",
+     "b": "Requires close monitoring and often early delivery to prevent maternal death."
     },
     {
-     "a": "Chest imaging",
-     "b": "Shows diffuse infiltrates if pulmonary hemorrhage is present."
+     "a": "HIV",
+     "b": "Increases the risk of renal disease and complicates treatment choices."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prognosis depends on the underlying cause and how quickly treatment is started. Early diagnosis and aggressive therapy are crucial for improving outcomes.",
+   "b": [
+    "Treating the underlying infection or autoimmune cause is the primary prevention method.",
+    "Vaccination against infections like hepatitis B and influenza reduces risk.",
+    "Regular monitoring of blood pressure and kidney function is essential for follow-up.",
+    "Patient education on medication adherence and recognizing red flags is vital.",
+    "Early dialysis support is required if renal failure is severe and irreversible.",
+    "Prognosis is guarded; complete recovery is uncommon in most forms of RPGN."
+   ],
+   "t": [
+    {
+     "a": "Renal biopsy",
+     "b": "Is the gold standard for diagnosis and guides the specific treatment plan."
+    },
+    {
+     "a": "Plasma exchange",
+     "b": "Is a key treatment for anti-GBM disease to remove circulating antibodies."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly rising creatinine",
-  "Oliguria or anuria",
-  "Hemoptysis",
-  "Severe hypertension"
+  "decreased urine output",
+  "swelling of face or legs",
+  "shortness of breath",
+  "coughing up blood",
+  "new confusion or drowsiness",
+  "severe fatigue with nausea",
+  "blood in urine"
  ],
  "faq": [
   {
-   "q": "What is the hallmark of RPGN on biopsy?",
-   "a": "Crescents in more than 50% of glomeruli."
+   "q": "What is rapidly progressive glomerulonephritis?",
+   "a": "A severe kidney disease where kidney function worsens over days to weeks and biopsy shows crescents in the glomeruli."
   },
   {
-   "q": "Can RPGN be treated without a biopsy?",
-   "a": "Biopsy is essential for subtype; treatment is guided by serology if biopsy is unavailable."
+   "q": "What are the main causes?",
+   "a": "Anti-GBM disease, ANCA-associated vasculitis, immune complex diseases such as lupus or post-infection, and rarely drugs or infections."
   },
   {
-   "q": "Is dialysis always needed?",
-   "a": "Only if creatinine >4 mg/dL, oliguria, or fluid overload persists."
+   "q": "How is it confirmed?",
+   "a": "Rising creatinine with urine blood and red cell casts, plus kidney biopsy showing crescents and immunofluorescence or serology to classify the type."
   }
  ],
  "exam": [
-  "Explain why anti‑GBM disease requires plasmapheresis.",
-  "Describe the clinical differences between ANCA‑associated RPGN and post‑streptococcal RPGN.",
-  "Outline the first‑line treatment for a patient with rapidly rising creatinine and positive ANCA."
+  "What is the defining biopsy feature of RPGN? — crescents in glomeruli from fibrin leakage into Bowman's space with epithelial cell proliferation",
+  "How does kidney function change in RPGN? — creatinine rises over days to weeks with acute kidney injury",
+  "What urine findings support RPGN? — haematuria with red blood cell casts and often proteinuria",
+  "What distinguishes anti-GBM disease? — pulmonary haemorrhage with RPGN, linear IgG on biopsy, anti-GBM antibodies positive",
+  "What distinguishes ANCA-associated vasculitis? — pauci-immune crescentic GN, positive ANCA, often systemic symptoms",
+  "Why is a kidney biopsy urgent? — it confirms crescents, identifies the type, and guides immunosuppressive treatment",
+  "Why avoid non-steroidal anti-inflammatory drugs? — they can worsen acute kidney injury and reduce renal perfusion",
+  "What initial treatment is used for severe RPGN? — hospital admission, intravenous glucocorticoid pulse, and plasma exchange when indicated",
+  "What is the prognosis without prompt treatment? — progressive loss of kidney function, often leading to chronic kidney disease or end-stage renal disease",
+  "When is dialysis needed? — severe acute kidney injury, refractory fluid overload, high potassium, or uraemic complications"
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old rapidly deteriorating with hemoptysis and rapidly rising creatinine. Renal biopsy shows linear IgG deposition. Which diagnosis?",
+   "o": [
+    "Post-streptococcal GN",
+    "Anti-GBM disease",
+    "IgA nephropathy",
+    "Lupus nephritis",
+    "ANCA-associated GN"
+   ],
+   "a": 1,
+   "e": "Anti-GBM disease presents with linear IgG on biopsy and the combination of pulmonary hemorrhage and rapidly progressive glomerulonephritis. Post-streptococcal GN has granular deposits. IgA nephropathy shows mesangial IgA. Lupus nephritis has full-house immunofluorescence. ANCA-associated GN shows pauci-immune pattern."
+  },
+  {
+   "q": "RPGN biopsy shows crescents in >50% of glomeruli. What is the most likely finding on immunofluorescence?",
+   "o": [
+    "Granular IgG",
+    "Linear IgG",
+    "Granular IgA",
+    "Full-house pattern",
+    "Pauci-immune"
+   ],
+   "a": 4,
+   "e": "RPGN with pauci-immune immunofluorescence (little or no immune deposits) is characteristic of ANCA-associated rapidly progressive glomerulonephritis. Linear IgG suggests anti-GBM disease. Granular IgG suggests immune complex GN. Granular IgA suggests IgA nephropathy. Full-house pattern suggests lupus nephritis."
+  },
+  {
+   "q": "A patient with RPGN and alveolar hemorrhage. Which antibody is most likely positive?",
+   "o": [
+    "Anti-GBM",
+    "Anti-PLA2R",
+    "Anti-THBD",
+    "Anti-MPO",
+    "Anti-DNA"
+   ],
+   "a": 3,
+   "e": "Anti-MPO antibody is associated with MPO-ANCA positive RPGN with pulmonary hemorrhage. Anti-GBM disease has anti-GBM antibodies. Anti-DNA is seen in lupus. Anti-PLA2R is associated with membranous nephropathy. Anti-THBD is not a standard renal antibody."
+  },
+  {
+   "q": "Which finding distinguishes RPGN from post-streptococcal GN in a patient with AKI?",
+   "o": [
+    "Rapid rise in creatinine over days",
+    "Edema and hypertension",
+    "RBC casts on urinalysis",
+    "Granular immune deposits",
+    "Low C3 levels"
+   ],
+   "a": 0,
+   "e": "RPGN is defined by rapid progression of renal failure over days to weeks, often with crescents on biopsy. Post-streptococcal GN typically has edema, hypertension, RBC casts, and low C3, but creatinine rise is more subacute. RBC casts can occur in both but are not the defining distinguishing feature."
+  },
+  {
+   "q": "RPGN with systemic vasculitis features. Which ANCA pattern is most common?",
+   "o": [
+    "Anti-GBM",
+    "Anti-MPO (p-ANCA)",
+    "Anti-PR3 (c-ANCA)",
+    "Anti-DNA",
+    "Anti-Sm"
+   ],
+   "a": 1,
+   "e": "MPO-ANCA (p-ANCA) is most commonly associated with eosinophilic granulomatosis with polyangiitis and microscopic polyangiitis, both of which can present as RPGN. PR3-ANCA (c-ANCA) is classic for granulomatosis with polyangiitis. Anti-GBM, anti-DNA and anti-Sm are not ANCA patterns."
+  },
+  {
+   "q": "A patient with RPGN and mononeuritis multiplex. Which vasculitis is most likely?",
+   "o": [
+    "Granulomatosis with polyangiitis",
+    "Microscopic polyangiitis",
+    "Eosinophilic granulomatosis with polyangiitis",
+    "Polyarteritis nodosa",
+    "Kawasaki disease"
+   ],
+   "a": 2,
+   "e": "Eosinophilic granulomatosis with polyangiitis (Churg-Strauss) features asthma, eosinophilia, and mononeuritis multiplex with RPGN. Granulomatosis with polyangiitis has PR3-ANCA and lung cavitations. Microscopic polyangiitis lacks eosinophilia. Polyarteritis nodosa affects medium vessels without glomerulonephritis. Kawasaki disease is a pediatric vasculitis."
+  },
+  {
+   "q": "A patient has rising creatinine over two weeks, haematuria with red cell casts, and biopsy shows crescents in most glomeruli. Which management is most appropriate?",
+   "o": [
+    "Observe with supportive care only",
+    "Start oral antibiotics",
+    "Start intravenous glucocorticoid pulse and arrange plasma exchange",
+    "Start oral glucocorticoids alone",
+    "Start haemodialysis only"
+   ],
+   "a": 2,
+   "e": "RPGN with crescents requires urgent immunosuppression; intravenous glucocorticoid pulse plus plasma exchange is standard for severe anti-GBM or ANCA-associated disease. Supportive care alone delays treatment. Antibiotics are not indicated without infection. Oral steroids alone are insufficient. Dialysis treats kidney failure but does not stop the immune process."
+  },
+  {
+   "q": "A patient with RPGN has haemoptysis, haematuria, red cell casts, linear IgG on renal biopsy, and anti-GBM antibodies. Which diagnosis fits best?",
+   "o": [
+    "Post-streptococcal glomerulonephritis",
+    "IgA nephropathy",
+    "Goodpasture anti-GBM disease",
+    "Minimal change disease",
+    "Lupus nephritis"
+   ],
+   "a": 2,
+   "e": "Pulmonary haemorrhage with RPGN, linear IgG on biopsy, and anti-GBM antibodies define Goodpasture anti-GBM disease. Post-streptococcal GN typically shows granular immune deposits. IgA nephropathy shows mesangial IgA. Minimal change disease lacks nephritic sediment. Lupus nephritis has full-house immune deposits."
+  },
+  {
+   "q": "A patient with severe RPGN is started on intravenous glucocorticoid pulse and plasma exchange. Which complication should be monitored most closely during plasma exchange?",
+   "o": [
+    "Hypoglycaemia",
+    "Hypocalcaemia from citrate anticoagulation",
+    "Hyperkalaemia",
+    "Hyperglycaemia",
+    "Hyponatraemia"
+   ],
+   "a": 1,
+   "e": "Plasma exchange uses citrate as anticoagulant, which binds calcium and can cause hypocalcaemia with tingling or cardiac effects. Glucocorticoids may cause hyperglycaemia, but citrate-related hypocalcaemia is the key exchange-specific risk. Hypoglycaemia, hyperkalaemia, and hyponatraemia are not characteristic."
+  },
+  {
+   "q": "A pregnant woman presents with RPGN. Which factor most influences prognosis?",
+   "o": [
+    "Gestational age",
+    "Degree of crescent formation and baseline kidney function",
+    "Foetal heart rate",
+    "Maternal blood group",
+    "Placental location"
+   ],
+   "a": 1,
+   "e": "Recovery of renal function in RPGN depends mainly on the proportion of crescents and kidney function at presentation. Pregnancy does not change this core principle. Gestational age, foetal heart rate, blood group, and placental location do not determine renal prognosis."
+  },
+  {
+   "q": "A child with RPGN in a low-resource setting has no access to renal biopsy. Which clinical feature best supports the diagnosis?",
+   "o": [
+    "Rapidly rising creatinine over days to weeks with nephritic urine sediment",
+    "Isolated proteinuria without haematuria",
+    "Generalised oedema with normal urine sediment",
+    "Hypertension alone",
+    "Rash and joint pain"
+   ],
+   "a": 0,
+   "e": "RPGN is suggested by rapidly worsening kidney function over days to weeks with haematuria, red cell casts, and hypertension. Isolated proteinuria or normal sediment points elsewhere. Oedema and hypertension alone are non-specific. Rash and joint pain suggest systemic disease but are not diagnostic."
+  },
+  {
+   "q": "A patient with ANCA-associated RPGN improves after induction therapy. Which drug is commonly used for maintenance to prevent relapse?",
+   "o": [
+    "Intravenous glucocorticoid pulses indefinitely",
+    "Oral cyclophosphamide indefinitely",
+    "Azathioprine or rituximab with low-dose glucocorticoid",
+    "Plasma exchange weekly forever",
+    "No maintenance therapy"
+   ],
+   "a": 2,
+   "e": "After induction, maintenance with azathioprine or rituximab plus low-dose glucocorticoid reduces relapse. Indefinite pulses or cyclophosphamide cause toxicity. Plasma exchange is not maintenance. Stopping all therapy risks relapse."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three causes of RPGN.",
+   "marks": 5,
+   "answer": "Anti-GBM disease, immune complex GN (e.g., post-streptococcal, hepatitis B), and pauci-immune GN (e.g., ANCA-associated vasculitis)."
+  },
+  {
+   "q": "What is the key pathological finding in RPGN biopsy?",
+   "marks": 5,
+   "answer": "Crescents in >50% of glomeruli, formed by fibrinogen leakage and epithelial cell proliferation in Bowman's space."
+  },
+  {
+   "q": "Name two clinical features suggesting Goodpasture syndrome in a patient with RPGN.",
+   "marks": 5,
+   "answer": "Hemoptysis and bilateral pulmonary infiltrates with renal failure, indicating anti-GBM antibody disease."
+  },
+  {
+   "q": "Why is renal recovery unlikely in RPGN with established AKI?",
+   "marks": 5,
+   "answer": "Extensive crescent formation and fibrosis cause irreversible structural damage, preventing functional recovery even with treatment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathophysiology, clinical features, and management of RPGN.",
+   "marks": 20,
+   "answer": "**Pathophysiology** RPGN is a severe glomerular disease characterized by rapid loss of renal function over days to weeks. Pathologically, it features crescent formation in >50% of glomeruli, resulting from fibrinogen leakage into Bowman's space with subsequent epithelial cell proliferation. Immunologically, RPGN is classified into three main types: anti-GBM disease (linear IgG deposition), immune complex GN (subepithelial humps, e.g., post-streptococcal), and pauci-immune GN (necrotizing vasculitis, ANCA-associated). **Clinical Features** Patients present with acute nephritic syndrome: hematuria, proteinuria, hypertension, and rapidly rising creatinine. Systemic symptoms depend on the underlying cause; for example, Goodpasture syndrome includes pulmonary hemorrhage with hemoptysis and dyspnea, while ANCA-associated vasculitis may feature mononeuritis multiplex or sinusitis. Pulmonary-renal syndrome suggests anti-GBM disease or severe vasculitis. **Investigations** Urinalysis shows hematuria and RBC casts. Serum creatinine rises sharply. Autoantibody testing includes anti-GBM antibodies and ANCA (MPO/PR3). Renal biopsy is mandatory for diagnosis and classification, showing crescents and immunofluorescence patterns (linear, granular, or pauci-immune). **Management** The goal is to halt rapid progression and preserve residual function. First-line therapy is intravenous glucocorticoid pulse therapy. For anti-GBM disease, plasma exchange is urgently added to remove circulating antibodies. In ANCA-associated RPGN, cyclophosphamide or rituximab combined with steroids is standard. Supportive care includes blood pressure control, anemia management, and renal replacement therapy if indicated. **Complications** If untreated, RPGN leads to end-stage renal disease requiring dialysis or transplantation. Pulmonary hemorrhage can be fatal. Relapse is possible, particularly in ANCA-associated disease, requiring long-term immunosuppression. Early diagnosis and aggressive treatment are critical for renal survival."
+  }
  ],
  "related": [
-  "Glomerulonephritis",
+  "Anti-GBM disease",
+  "ANCA-associated vasculitis",
   "Goodpasture syndrome",
-  "ANCA‑associated vasculitis",
-  "Post‑streptococcal GN",
-  "Kidney biopsy",
-  "Pulmonary‑renal syndrome"
+  "Nephritic syndrome",
+  "Acute kidney injury",
+  "Chronic kidney disease",
+  "Haematuria",
+  "Red cell casts"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,167 +1,468 @@
 {
  "medical": true,
- "title": "Aphasia in Stroke and Neuroinfection",
+ "clinicalScope": "Language disorder caused by brain injury, most often stroke in the dominant hemisphere",
+ "title": "Aphasia",
  "subject": "Medicine",
- "summary": "Aphasia is a language disorder caused by brain injury, most often acute stroke in the dominant hemisphere. Recognise patterns, stage severity, and identify treatable causes common in low‑resource settings.",
+ "summary": "Aphasia is a language disorder caused by damage to the brain's language centres. In clinical practice, it usually results from an acute stroke affecting the dominant hemisphere, impairing the ability to understand or produce meaningful speech.",
  "aka": [
-  "Language disorder",
-  "Speech impairment"
+  "Language disorder"
+ ],
+ "glance": [
+  {
+   "a": "Type",
+   "b": "Fluent vs non-fluent speech"
+  },
+  {
+   "a": "Cause",
+   "b": "Most often stroke, less often TBI or infection"
+  },
+  {
+   "a": "Key sign",
+   "b": "Impaired comprehension or expression"
+  },
+  {
+   "a": "Examination",
+   "b": "Naming, repetition, comprehension tasks"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Aphasia is loss of language function (speech, comprehension, reading, writing) due to cortical or subcortical damage, usually in the left (dominant) hemisphere.",
+   "h": "Definition and classification",
+   "p": "Aphasia is an acquired language disorder resulting from brain damage that impairs the ability to comprehend or produce spoken or written language. It is classified primarily into fluent (Wernicke's) and non-fluent (Broca's) types based on speech flow and comprehension.",
    "b": [
-    "Diagnosed clinically with bedside language tests (e.g., bedside naming, repetition, comprehension).",
-    "Imaging (CT/MRI) confirms lesion location; if unavailable, use clinical localisation."
+    "Fluent speech with poor comprehension of spoken words",
+    "Non-fluent effortful speech with preserved comprehension",
+    "Global aphasia: severe impairment of both speech and comprehension",
+    "Transient aphasia may resolve within 24 hours (TIA)",
+    "Right hemisphere lesions may cause neglect aphasia",
+    "Progressive aphasia may indicate neurodegenerative disease"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the Western Aphasia Battery (WAB) or the Boston Diagnostic Aphasia Examination; in low‑resource settings use the simple 3‑point scale: mild, moderate, severe.",
+   "h": "Epidemiology",
+   "p": "Aphasia most commonly results from stroke, with incidence rising sharply with age and hypertension prevalence. In East Africa, stroke is a leading cause of aphasia, compounded by untreated HIV neurocognitive complications and cerebral malaria sequelae.",
    "b": [
-    "Mild: able to communicate basic needs, some errors.",
-    "Moderate: limited spontaneous speech, good comprehension.",
-    "Severe: minimal speech, poor comprehension, may need augmentative communication."
+    "Peak incidence in patients over 60 years of age",
+    "Hypertension is the most common predisposing factor",
+    "Higher rates in rural areas with limited stroke care",
+    "HIV-associated neurocognitive disorder may present with aphasia",
+    "Cerebral malaria may leave residual language deficits",
+    "Urban hospitals report increasing stroke-related aphasia cases"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African hospitals the common aetiologies are:",
+   "h": "Aetiology and risk factors",
+   "p": "The majority of aphasia cases result from acute cerebrovascular events, though traumatic, infectious, and neurodegenerative causes also occur. In low-resource settings, untreated infections and vascular risk factors predominate.",
    "b": [
-    "Ischaemic stroke (MCA territory) – most frequent.",
-    "Hemorrhagic stroke – intracerebral bleed in basal ganglia or lobar.",
-    "TB meningitis or tuberculoma affecting language cortex.",
-    "Cerebral malaria with focal infarcts.",
-    "HIV‑related opportunistic infections (CMV, toxoplasmosis).",
-    "Severe hypertension crisis causing watershed infarcts."
+    "Ischaemic stroke is the most common cause of acute aphasia",
+    "Hypertension doubles the risk of stroke-related aphasia",
+    "Atrial fibrillation emboli may precipitate sudden onset",
+    "Severe head trauma can disrupt language pathways",
+    "Progressive aphasia may signal early Alzheimer's disease",
+    "Cerebral infections (TB, malaria) may leave language deficits"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation depends on lesion site:",
+   "h": "Pathogenesis: how it develops",
+   "p": "Aphasia develops when a lesion disrupts the brain's language network, typically involving Broca's or Wernicke's areas in the dominant hemisphere. The sequence from insult to language loss depends on the location and extent of neural damage.",
    "b": [
-    "Broca’s (frontal) – non‑fluent, effortful speech, good comprehension, poor repetition.",
-    "Wernicke’s (temporal) – fluent but nonsensical speech, poor comprehension, impaired repetition.",
-    "Global – severe deficits in both production and comprehension.",
-    "Conduction – good comprehension, poor repetition, relatively preserved fluency."
+    "Stroke deprives language areas of oxygen, causing neuronal dysfunction",
+    "Hemorrhage expands into surrounding cortex, worsening deficit",
+    "Edema peaks at 24-48 hours, increasing mass effect",
+    "Diaschisis spreads dysfunction to connected remote regions",
+    "Neuroplasticity may support partial recovery over weeks",
+    "Left hemisphere dominance for language in >95% of right-handers"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "Aphasia results from acute brain injury, most commonly ischaemic stroke in the dominant hemisphere. Grossly, there is focal cortical necrosis or haemorrhage within the language network. Microscopically, there is neuronal loss, glial scarring, and disruption of white matter tracts connecting Broca's and Wernicke's areas.",
+   "b": [
+    "Focal cortical necrosis in dominant hemisphere disrupts language networks",
+    "Microscopic neuronal loss and glial scarring at the injury site",
+    "Disconnection of Broca's area from Wernicke's area impairs speech",
+    "White matter tract damage (e.g., arcuate fasciculus) causes conduction aphasia",
+    "Hemorrhagic transformation may extend the infarct core",
+    "Brainstem or cerebellar strokes can produce global aphasia"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Aphasia presents as a language deficit depending on the lesion location. Fluent but meaningless speech with poor comprehension suggests Wernicke's aphasia; non-fluent effortful speech with preserved comprehension suggests Broca's aphasia.",
+   "b": [
+    "Wernicke's aphasia: fluent speech, poor comprehension, impaired repetition",
+    "Broca's aphasia: non-fluent speech, preserved comprehension, impaired repetition",
+    "Global aphasia: severe expressive and receptive language deficits",
+    "Anomia (word-finding difficulty) common across all aphasia types",
+    "Right hemiparesis often accompanies dominant hemisphere lesions",
+    "Writing (agraphia) may be affected if dominant hand involved"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A sudden onset of language difficulty in a patient with risk factors (hypertension, HIV, sickle cell) raises stroke suspicion. The bedside examination localises the lesion and differentiates aphasia from other cognitive deficits.",
+   "b": [
+    "Sudden onset over minutes to hours suggests acute stroke",
+    "Ask patient to name objects, repeat phrases, and follow commands",
+    "Assess comprehension by giving simple two-step commands",
+    "Check for right-sided weakness or facial droop simultaneously",
+    "Screen for neglect or anosognosia if right hemisphere involved",
+    "Differentiate from global confusion or delirium"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Neuroimaging is essential to confirm stroke, exclude haemorrhage, and identify the territory involved. Bedside tools help stage severity when scans are unavailable.",
+   "b": [
+    "Non-contrast CT rules out bleed; ischaemia may be delayed",
+    "MRI DWI positive within 30 min of symptom onset",
+    "CT angiography identifies large vessel occlusion for possible thrombectomy",
+    "Blood glucose 3.9-5.5 mmol/L rules out hypoglycaemia mimic",
+    "Low CD4 count (<200) is a stroke risk factor in HIV",
+    "Bedside speech assessment: fluent = Wernicke's; non-fluent = Broca's"
+   ],
    "t": [
     {
-     "a": "CT brain (non‑contrast)",
-     "b": "Is there acute haemorrhage or large infarct? – Positive bleed directs to neurosurgical care; negative supports ischaemic stroke."
+     "a": "Non-contrast CT head",
+     "b": "Rules out haemorrhage; shows early ischaemic changes after 6 hours"
     },
     {
-     "a": "MRI brain (if available)",
-     "b": "Identify early infarction, demyelination, or tuberculoma – guides specific therapy."
+     "a": "MRI DWI",
+     "b": "Most sensitive; detects ischaemia within 30 minutes of onset"
     },
     {
-     "a": "Blood glucose, full blood count, HIV test",
-     "b": "Rule out metabolic contributors and identify HIV status for opportunistic infection risk."
+     "a": "CT angiography",
+     "b": "Identifies large vessel occlusion for thrombectomy consideration"
     },
     {
-     "a": "Lumbar puncture (if meningitis suspected and CT safe)",
-     "b": "Detect TB meningitis or cryptococcal infection – positive CSF guides antimicrobial therapy."
+     "a": "Blood glucose",
+     "b": "Excludes hypoglycaemia mimicking stroke; normal 3.9-5.5 mmol/L"
     },
     {
-     "a": "Carotid Doppler (if facilities allow)",
-     "b": "Assess for large‑vessel atherosclerosis – positive result may lead to secondary prevention."
+     "a": "HIV viral load / CD4 count",
+     "b": "Assesses immune status; low CD4 increases stroke risk"
+    },
+    {
+     "a": "Bedside articulation test",
+     "b": "Ask patient to say 'ah'; slurring localises lesion"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unrecognised airway compromise from severe dysphagia, aspiration pneumonia, seizures, worsening neurological deficit, and malignant cerebral oedema.",
+   "h": "Differential diagnosis",
+   "p": "Aphasia results from dominant hemisphere injury; stroke is the most common cause in this setting, but other structural lesions must be excluded. Distinguish between fluent and non-fluent types based on comprehension and speech flow.",
    "b": [
-    "Sudden deterioration in consciousness.",
-    "New focal weakness beyond the original area.",
-    "Fever or neck stiffness suggesting infection."
+    "Stroke: sudden onset, dominant hemisphere, vascular risk factors present",
+    "Transient ischaemic attack: focal symptoms resolve within 24 hours without infarction",
+    "Brain tumour: progressive deficits, seizures, focal signs over weeks to months",
+    "Encephalitis: acute onset, fever, altered consciousness, CSF pleocytosis",
+    "Traumatic brain injury: history of head injury, immediate or delayed neurological deficits",
+    "HIV-associated neurocognitive disorder: subacute cognitive and language decline in context of HIV"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then support language recovery and prevent complications.",
+   "h": "Severity and staging",
+   "p": "Severity is classified by communication impairment extent using validated bedside scales; staging guides prognosis and rehabilitation intensity. Document baseline function for comparison after acute treatment.",
    "b": [
-    "Hemorrhagic stroke – control blood pressure, reverse coagulopathy, neurosurgical referral for evacuation.",
-    "TB meningitis – start rifampicin, isoniazid, pyrazinamide, ethambutol plus dexamethasone; monitor liver function.",
-    "Cerebral malaria – give IV artesunate; treat seizures aggressively.",
-    "HIV opportunistic infection – start appropriate anti‑infective (e.g., pyrimethamine‑sulfadiazine for toxoplasmosis) and optimise ART.",
-    "Speech‑language therapy – start within 48 h; use picture boards, simple phrases.",
-    "Swallowing assessment – bedside water swallow test; if unsafe, keep NPO and consider NG tube."
+    "Mild: mild word-finding difficulty, fluent speech, comprehension largely intact",
+    "Moderate: noticeable communication barriers, reduced vocabulary, impaired comprehension of complex sentences",
+    "Severe: limited expressive output, minimal comprehension, unable to follow commands",
+    "Global aphasia: near-total loss of language comprehension and production",
+    "Functional staging: ability to perform activities of daily living independently",
+    "Imaging correlates: lesion volume on CT/M predicts recovery potential at 3 months"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term care focuses on secondary stroke prevention and language rehabilitation.",
+   "h": "Management, step by step",
+   "p": "Acute management prioritises stroke reversal, stabilisation, and early rehabilitation referral. In low-resource settings, focus on preventing recurrence and maximising available speech therapy.",
    "b": [
-    "Control hypertension, diabetes, and dyslipidaemia.",
-    "Antiplatelet therapy (aspirin) for non‑cardioembolic stroke.",
-    "Statin for all atherosclerotic stroke patients.",
-    "Regular speech‑therapy sessions, family‑led communication strategies.",
-    "Vaccination against meningitis and malaria prophylaxis where endemic."
+    "Immediate: assess ABCD² score; initiate aspirin if ischaemic stroke within 24-48 hours",
+    "Blood pressure: avoid aggressive lowering; target <185/110 mmHg if thrombolysis considered",
+    "Risk factor control: treat hypertension, diabetes, atrial fibrillation, and stop smoking",
+    "Imaging: non-contrast CT to exclude haemorrhage before any specific therapy",
+    "Rehabilitation: early speech and language therapy, ideally within 72 hours of stroke onset",
+    "Low-resource adaptation: family-led communication strategies, picture boards, community health worker support"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic aphasia but have different pathophysiology.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug therapy in acute aphasia focuses on stroke prevention and secondary risk reduction; no pharmacotherapy directly restores language function. Antithrombotic agents are cornerstone for ischaemic aetiology.",
    "b": [
-    "Dysarthria – motor speech disorder with preserved language.",
-    "Global cognitive impairment – poor language due to dementia, not focal lesion.",
-    "Psychogenic mutism – voluntary silence without neurological deficit."
+    "Aspirin: irreversible COX-1 inhibition; reduces platelet aggregation; half-life 15-20 minutes, effects last 7-10 days",
+    "Clopidogrel: P2Y12 receptor antagonist; alternative for aspirin intolerance or combined antiplatelet therapy",
+    "Statins: pleiotropic effects stabilise atherosclerotic plaques; reduce stroke recurrence risk independent of cholesterol lowering",
+    "Antihypertensives: target sustained BP control; ACE inhibitors or ARBs preferred for renal protection and stroke prevention",
+    "Anticoagulants (warfarin/direct oral anticoagulants): for cardioembolic source atrial fibrillation; monitor INR if warfarin used",
+    "Adverse effects: aspirin GI bleed, clopidogrel bleeding, statin myopathy, anticoagulant intracranial haemorrhage"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
+   "h": "Complications and red flags",
+   "p": "Aphasia results from brain injury, most often stroke in the dominant hemisphere. Watch for rapid neurological decline, new seizures, or altered consciousness, which signal worsening injury or complications like swelling.",
    "b": [
-    "Normal CT early after ischaemia may miss infarct – repeat imaging if deficit persists.",
-    "CSF glucose may be normal in early TB meningitis; rely on cell count and protein.",
-    "Aphasia severity scores can be inflated if patient is fatigued or uncooperative."
+    "Swallowing difficulty may cause aspiration pneumonia",
+    "Communication loss leads to frustration and depression",
+    "Right-sided neglect may occur with left hemisphere damage",
+    "Global aphasia indicates extensive dominant territory damage",
+    "Seizures can occur acutely or during recovery",
+    "Language therapy delays may worsen long-term outcomes"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy and the postpartum period increase stroke risk; hormonal changes and physiological shifts modify presentation. Older patients and those with HIV or chronic kidney/liver disease have higher baseline vulnerability and may recover more slowly.",
+   "b": [
+    "Pregnancy-associated stroke risk is elevated, especially third trimester",
+    "Breastfeeding mothers can safely receive most stroke therapies",
+    "Newborns with perinatal stroke may present with seizures or asymmetry",
+    "Children recover better than adults due to brain plasticity",
+    "Older people have higher recurrence risk and slower rehabilitation",
+    "HIV patients on ART have similar stroke risk to general population"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention targets hypertension, atrial fibrillation, and lifestyle factors. Secondary prevention uses antiplatelets or anticoagulants based on cause. Tertiary focus is rehabilitation and preventing recurrence. Most patients improve over months, but some have persistent deficits.",
+   "b": [
+    "Control blood pressure to below 140/90 mmHg as primary prevention",
+    "Screen for atrial fibrillation with pulse check or ECG",
+    "Smoking cessation and diabetes control are essential",
+    "Antiplatelet therapy (aspirin or clopidogrel) after stroke",
+    "Early rehabilitation improves functional recovery",
+    "Long-term follow-up monitors for recurrence and depression"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of consciousness",
-  "Progressive worsening of speech despite therapy",
-  "Signs of airway compromise or aspiration"
+  "Sudden severe headache",
+  "New confusion or disorientation",
+  "Sudden difficulty speaking or understanding speech",
+  "Sudden right-sided weakness or numbness",
+  "Sudden vision loss in one or both eyes",
+  "Loss of balance or coordination, especially with other neurological signs"
  ],
  "faq": [
   {
-   "q": "Can aphasia improve without therapy?",
-   "a": "Spontaneous recovery occurs in the first weeks, especially in mild cases, but structured speech therapy markedly improves outcomes."
+   "q": "What is the most common cause of aphasia in adults?",
+   "a": "Acute stroke in the dominant (usually left) hemisphere."
   },
   {
-   "q": "Why is the left hemisphere dominant for language?",
-   "a": "In >90 % of right‑handed and many left‑handed individuals, language centres (Broca’s and Wernicke’s) are located in the left frontal and temporal lobes."
+   "q": "Can aphasia occur without hemiparesis?",
+   "a": "Yes, especially in Wernicke's aphasia or small subcortical strokes; comprehension may be impaired without obvious arm or leg weakness."
   },
   {
-   "q": "Is aphasia a sign of stroke only?",
-   "a": "No; infections (TB, malaria), tumours, and traumatic brain injury can also cause aphasia."
+   "q": "Is aphasia permanent?",
+   "a": "Recovery is possible, especially with early rehabilitation; some patients retain partial or full language function over months to years."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with sudden non‑fluent speech and right‑hand weakness – what is the most likely vascular territory involved? — Left MCA territory; explains contralateral face‑arm‑leg weakness and Broca’s aphasia.",
-  "You have a patient with fluent but meaningless speech and poor comprehension – which cortical area is damaged? — Dominant posterior superior temporal gyrus (Wernicke’s area).",
-  "A patient with HIV presents with aphasia and fever; CT is normal. What is your next diagnostic step? — Perform lumbar puncture (after CT rule‑out) to evaluate for TB meningitis or cryptococcal infection.",
-  "In a resource‑limited setting, CT is unavailable. How do you differentiate stroke from TB meningitis clinically? — Stroke: abrupt onset, focal deficit, no meningeal signs; TB meningitis: subacute onset, neck stiffness, fever, cranial nerve palsies.",
-  "Why is aspirin preferred over clopidogrel for secondary prevention in most African stroke patients? — Aspirin is cheaper, widely available, and has comparable efficacy; clopidogrel is reserved for aspirin intolerance.",
-  "A patient with severe aphasia cannot swallow. What immediate measure prevents aspiration? — Keep NPO, place NG tube for feeding, and arrange speech‑language assessment.",
-  "What feature distinguishes conduction aphasia from Broca’s aphasia? — Good fluency and comprehension with marked repetition difficulty in conduction aphasia; non‑fluent speech in Broca’s.",
-  "During rehabilitation, a patient’s comprehension improves but speech remains halting. Which therapy focus is most appropriate? — Intensive articulatory‑motor practice (speech‑production drills) alongside continued comprehension exercises."
+  "What is the most common cause of aphasia in adults? — Acute stroke in the dominant (usually left) hemisphere.",
+  "How does Broca's aphasia differ from Wernicke's aphasia? — Broca's: non-fluent speech, preserved comprehension; Wernicke's: fluent but meaningless speech, impaired comprehension.",
+  "Which cerebral artery is most frequently involved in causing aphasia? — Middle cerebral artery (MCA).",
+  "What bedside test localises the language deficit to the dominant hemisphere? — Ask the patient to name objects or follow commands; impaired performance suggests dominant hemisphere lesion.",
+  "Why is aspirin often given early in ischaemic stroke with aphasia? — To reduce platelet aggregation and prevent clot extension.",
+  "What feature distinguishes a stroke from a transient ischaemic attack (TIA)? — Symptom duration: TIA resolves within 24 hours; stroke symptoms persist beyond 24 hours or show new imaging findings.",
+  "Why should anticoagulants be avoided acutely in stroke with aphasia? — Risk of haemorrhagic transformation, especially if the exact stroke type is uncertain.",
+  "What neurological sign would suggest a structural lesion other than ischaemic stroke in a patient with aphasia? — New cranial nerve palsy, visual field loss, or worsening focal weakness.",
+  "How does HIV status influence the differential diagnosis of acute aphasia in this setting? — Increased risk of opportunistic infections (e.g., TB, CMV) and stroke mimics; ART should be continued.",
+  "What is the role of neuroimaging in the initial assessment of aphasia? — Non-contrast CT to exclude haemorrhage; MRI with DWI is more sensitive for acute ischaemia and small infarcts.",
+  "Which finding on clinical examination would prompt immediate neuroimaging in a patient with new-onset aphasia? — Any new focal neurological deficit, especially if associated with altered consciousness or seizure."
+ ],
+ "mcqs": [
+  {
+   "q": "A 58-year-old hypertensive HIV+ man presents with sudden right arm weakness and fluent but meaningless speech. Which artery is most likely involved?",
+   "o": [
+    "Anterior cerebral artery",
+    "Middle cerebral artery",
+    "Posterior cerebral artery",
+    "Basilar artery",
+    "Vertebral artery"
+   ],
+   "a": 1,
+   "e": "MCA territory stroke classically causes contralateral face-arm-leg weakness and dominant hemisphere aphasia. ACA affects leg more; PCA causes visual deficits."
+  },
+  {
+   "q": "Which clinical feature best distinguishes Wernicke's aphasia from Broca's aphasia?",
+   "o": [
+    "Fluent speech with poor comprehension vs. non-fluent speech with preserved comprehension",
+    "Non-fluent speech with poor comprehension vs. fluent speech with preserved comprehension",
+    "Repetition ability preserved in both",
+    "Written language affected only in Broca's",
+    "Both types involve global language loss"
+   ],
+   "a": 0,
+   "e": "Wernicke's: fluent but meaningless speech, poor comprehension. Broca's: effortful non-fluent speech, preserved comprehension. Repetition is impaired in both."
+  },
+  {
+   "q": "A patient with left hemisphere stroke develops global aphasia. Which deficit is most likely present?",
+   "o": [
+    "Severe impairment of both speaking and understanding",
+    "Only difficulty finding words",
+    "Only difficulty repeating heard phrases",
+    "Preserved comprehension with non-fluent speech",
+    "Preserved reading ability"
+   ],
+   "a": 0,
+   "e": "Global aphasia results from extensive dominant hemisphere damage. Both Wernicke's and Broca's features are present: severe expressive and receptive deficits."
+  },
+  {
+   "q": "Which bedside test is most useful to rapidly screen for aphasia in a stroke alert?",
+   "o": [
+    "Ask the patient to name objects, repeat a phrase, and follow commands",
+    "Test visual fields with finger counting",
+    "Check for neck stiffness",
+    "Assess gait unsteadiness",
+    "Measure blood glucose level"
+   ],
+   "a": 0,
+   "e": "The bedside screen asks for naming, repetition, and command following. A positive screen warrants urgent neuroimaging. Visual field testing is separate."
+  },
+  {
+   "q": "In a patient with suspected aphasia from stroke, which investigation is required to confirm the diagnosis and determine the stroke subtype?",
+   "o": [
+    "Non-contrast CT head",
+    "MRI brain with DWI",
+    "Carotid ultrasound",
+    "EEG",
+    "Lumbar puncture"
+   ],
+   "a": 1,
+   "e": "MRI DWI is more sensitive than CT for acute ischaemia, but non-contrast CT is faster and excludes haemorrhage. Both are guideline-recommended to triage thrombolysis."
+  },
+  {
+   "q": "A stroke patient with right-sided weakness and fluent speech but poor comprehension has which lesion location?",
+   "o": [
+    "Left temporal lobe",
+    "Right temporal lobe",
+    "Left frontal lobe",
+    "Right frontal lobe",
+    "Brainstem"
+   ],
+   "a": 0,
+   "e": "Fluent speech with poor comprehension = Wernicke's aphasia = left temporal-parietal region (dominant hemisphere). Right hemisphere lesions cause neglect, not aphasia."
+  },
+  {
+   "q": "A 58-year-old hypertensive HIV-positive man presents with sudden right-sided weakness and fluent but meaningless speech. What is the most likely diagnosis?",
+   "o": [
+    "Broca's aphasia",
+    "Global aphasia",
+    "Wernicke's aphasia",
+    "Transient ischemic attack",
+    "Seizure"
+   ],
+   "a": 2,
+   "e": "Wernicke's aphasia features fluent but meaningless speech with poor comprehension, localizing to the dominant temporal-parietal region. Broca's is non-fluent. TIA symptoms resolve within 24 hours."
+  },
+  {
+   "q": "Which artery is most commonly involved in dominant hemisphere stroke causing aphasia?",
+   "o": [
+    "Anterior cerebral artery",
+    "Posterior cerebral artery",
+    "Middle cerebral artery",
+    "Basilar artery",
+    "Vertebral artery"
+   ],
+   "a": 2,
+   "e": "The middle cerebral artery (MCA) is the most common site of large-vessel ischaemia in the dominant hemisphere, producing contralateral face-arm-leg weakness and aphasia."
+  },
+  {
+   "q": "In a patient with acute aphasia, which finding localizes the lesion to the dominant hemisphere?",
+   "o": [
+    "Left visual field cut",
+    "Right arm weakness",
+    "Global aphasia",
+    "Right leg weakness",
+    "Left homonymous hemianopia"
+   ],
+   "a": 1,
+   "e": "Right arm weakness localizes to the dominant (left) hemisphere. Left homonymous hemianopia suggests an occipital or right parietal lesion. Global aphasia indicates extensive dominant peri-insular damage."
+  },
+  {
+   "q": "Aphasia in a Year 4 clinical student preparing for exams following a stroke in a low-resource setting: which complication is most immediate?",
+   "o": [
+    "Aspiration pneumonia",
+    "Deep vein thrombosis",
+    "Pressure ulcer",
+    "Urinary tract infection",
+    "Heterotopic ossification"
+   ],
+   "a": 0,
+   "e": "Aspiration pneumonia is the most immediate life-threatening complication in acute stroke with dysphagia and impaired consciousness, especially in resource-limited settings where ICU care is delayed."
+  },
+  {
+   "q": "Management of acute aphasia in a hypertensive patient within 4.5 hours of onset: which intervention is time-critical?",
+   "o": [
+    "Antihypertensive titration",
+    "Thrombolysis with alteplase",
+    "Stat MRI brain",
+    "Low-dose aspirin",
+    "Corticosteroids"
+   ],
+   "a": 1,
+   "e": "Intravenous thrombolysis with alteplase is the only time-critical intervention (within 4.5 hours) for acute ischaemic stroke with aphasia, provided exclusion criteria are met."
+  },
+  {
+   "q": "Aphasia following stroke in an HIV-positive patient on well-controlled ART: which factor most influences prognosis?",
+   "o": [
+    "CD4 count at stroke onset",
+    "Duration of HIV infection",
+    "Age at stroke",
+    "Stroke severity and comorbidities",
+    "Baseline viral load"
+   ],
+   "a": 3,
+   "e": "Prognosis after stroke depends on lesion size, speed of reperfusion, and comorbidities such as hypertension and HIV; baseline viral load and CD4 count are less determinative when ART is effective."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Which arterial territory infarction most commonly produces expressive aphasia with right hemiparesis in a left‑dominant brain?",
+   "marks": 5,
+   "answer": "Occlusion of the superior division of the left middle cerebral artery supplies Broca’s area and the adjacent motor cortex; infarction causes non‑fluent expressive aphasia and contralateral face‑arm‑leg weakness."
+  },
+  {
+   "q": "Name two bedside tests that differentiate Broca’s from Wernicke’s aphasia.",
+   "marks": 5,
+   "answer": "Ask the patient to repeat a simple phrase (impaired in both but markedly poor in Broca’s); ask the patient to follow a three‑step command (preserved in Broca’s, impaired in Wernicke’s)."
+  },
+  {
+   "q": "List two common complications of acute aphasic stroke that can worsen functional outcome if not recognised early.",
+   "marks": 5,
+   "answer": "Aspiration pneumonia due to impaired swallowing and depression secondary to loss of communication ability."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, investigation and acute management of an acute left‑middle cerebral artery ischemic stroke presenting with aphasia.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Ischemic stroke occurs when an embolus or thrombus occludes the left middle cerebral artery (MCA). The superior division supplies Broca’s area and the precentral gyrus; loss of perfusion leads to neuronal energy failure, excitotoxicity, and infarction of language production and motor cortex. **Clinical features (5 marks)** Patients present with sudden onset non‑fluent speech, reduced spontaneous output, and impaired repetition, while comprehension remains relatively intact. Contralateral weakness affects face, arm and leg, often more pronounced in the upper limb. Gaze deviation toward the lesion, and possible sensory loss may accompany the picture. **Investigations (5 marks)** Urgent non‑contrast CT brain distinguishes hemorrhage from infarction; early CT may be normal, but loss of gray‑white differentiation in the left MCA territory supports early ischemia. CT angiography identifies large‑vessel occlusion. MRI diffusion‑weighted imaging is most sensitive for acute infarct. Baseline blood glucose, full blood count, coagulation profile, and ECG are required to guide reperfusion therapy. For large‑vessel occlusion, consider mechanical thrombectomy up to 24 hours based on perfusion imaging. Maintain systolic blood pressure <185 mmHg before thrombolysis, then <180 mmHg thereafter. Monitor for complications such as hemorrhagic transformation, edema, and aspiration."
+  },
+  {
+   "q": "Outline the long‑term rehabilitation and secondary‑prevention strategies for a patient who survived a left‑MCA stroke with aphasia, focusing on low‑resource settings.",
+   "marks": 20,
+   "answer": "**Rehabilitation (10 marks)** Speech‑language therapy is central; use low‑tech approaches such as picture cards, story‑telling, and community‑based group sessions. Encourage intensive, task‑specific practice for at least 30 minutes daily. Incorporate caregiver training to reinforce communication strategies at home. Physical therapy targets the contralateral hemiparesis with gait training, balance exercises, and functional transfers using locally available equipment (e.g., sticks, simple parallel bars). Occupational therapy focuses on activities of daily living, adapting tools (large‑handle utensils) to compensate for motor deficits. Psychological support addresses depression; peer‑support groups and counseling can be delivered by trained nurses. **Secondary prevention (10 marks)** Control hypertension aggressively with affordable agents (e.g., thiazide diuretics) aiming for <140/90 mmHg. Manage dyslipidaemia with statins if available; otherwise, dietary modification emphasizing reduced saturated fat and increased fruits. Encourage smoking cessation and limit alcohol intake. For patients with atrial fibrillation, prescribe warfarin with INR monitoring or a direct oral anticoagulant if feasible. Optimize HIV management to maintain viral suppression and reduce vascular risk. Educate patients and families on recognizing recurrent stroke symptoms and the importance of medication adherence. In low‑resource hospitals, establish a stroke register to track outcomes and ensure follow‑up visits at 1 month, 3 months, and 6 months."
+  }
  ],
  "related": [
   "Ischaemic stroke",
   "Hemorrhagic stroke",
-  "Dysarthria",
+  "Transient ischaemic attack",
+  "Dementia",
+  "Seizure",
+  "HIV neurocognitive disorders",
   "Cerebral malaria",
-  "TB meningitis",
-  "Speech‑language therapy"
+  "Meningitis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-09",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

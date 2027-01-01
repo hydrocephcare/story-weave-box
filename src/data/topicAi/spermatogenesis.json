@@ -1,119 +1,426 @@
 {
  "medical": true,
+ "clinicalScope": "Physiology of male germ cell development in the seminiferous epithelium",
+ "title": "Spermatogenesis",
  "subject": "Physiology",
- "summary": "Spermatogenesis is the 74‑day production of sperm in seminiferous tubules, driven by Sertoli‑cell support and Leydig‑cell testosterone. Clinicians assess it when evaluating infertility, endocrine disorders, or testicular toxicity.",
+ "summary": "Spermatogenesis is the process by which diploid stem cells develop into mature haploid sperm. It occurs in the seminiferous tubules and requires a cooler scrotal environment, FSH, and intratesticular testosterone for completion.",
  "aka": [
-  "Sperm production"
+  "Sperm formation"
+ ],
+ "glance": [
+  {
+   "a": "Process",
+   "b": "74-day production of sperm in seminiferous tubules"
+  },
+  {
+   "a": "Requirement",
+   "b": "FSH and testosterone for germ cell maturation"
+  },
+  {
+   "a": "Temperature",
+   "b": "Cooler scrotal temperature needed for viability"
+  },
+  {
+   "a": "Outcome",
+   "b": "Mature spermatozoa capable of fertilisation"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Spermatogenesis occurs in the seminiferous tubules of the testes. It is a continuous, 74‑day cycle that transforms spermatogonia into mature spermatozoa, requiring tight coordination between germ cells, Sertoli cells, and Leydig cells.",
+   "h": "Overview and homeostasis",
+   "p": "Spermatogenesis maintains male fertility through a continuous, regulated cycle of germ cell differentiation within the seminiferous tubules. Hormonal balance and testicular temperature are essential for the process to proceed normally.",
    "b": [
-    "Spermatogonia (stem cells) → primary spermatocytes → secondary spermatocytes → spermatids → spermatozoa"
+    "Stem cells called spermatogonia reside near the basement membrane",
+    "Mitotic divisions increase the pool of spermatogonia before meiosis",
+    "Primary spermatocytes undergo meiosis I to form secondary spermatocytes",
+    "Meiosis II yields haploid spermatids with half the chromosome number",
+    "Spermatids differentiate into motile spermatozoa via spermiogenesis",
+    "Sertoli cells provide structural support and nourishment to developing germ cells"
    ]
   },
   {
-   "h": "How it works",
-   "p": "The process has two main phases: spermatocytogenesis (proliferation and meiosis) and spermiogenesis (maturation). Sertoli cells provide nutrients, physical support, and a blood‑testis barrier, while Leydig cells secrete testosterone that fuels the entire cycle.",
+   "h": "Normal physiology step by step",
+   "p": "The process proceeds through distinct morphological stages, each governed by specific cellular interactions and hormonal signals within the testicular microenvironment.",
    "b": [
-    "Sertoli cells form the blood‑testis barrier, secrete lactate and androgen‑binding protein"
+    "Spermatogonia divide mitotically to maintain the stem cell pool",
+    "Primary spermatocytes enter meiosis I under FSH stimulation",
+    "Secondary spermatocytes complete meiosis II rapidly to form round spermatids",
+    "Spermiogenesis transforms spermatids into elongated spermatozoa",
+    "Acrosome formation enables egg penetration during fertilisation",
+    "Sperm are released into the tubule lumen via Sertoli cell phagocytosis"
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "Gene expression, chromatin remodeling, and cytoskeletal rearrangements drive the transformation from germ stem cell to motile sperm, coordinated by Sertoli and Leydig cell signaling.",
+   "b": [
+    "Testosterone from Leydig cells acts on Sertoli cells to support meiosis",
+    "FSH binds Sertoli cell receptors to initiate spermatogonial proliferation",
+    "Synaptonemal complex formation ensures proper chromosome pairing in prophase I",
+    "Haploid DNA packaging occurs through protamine replacement of histones",
+    "Mitochondrial droplets are shed during sperm tail formation",
+    "Gap junctions between Sertoli cells facilitate nutrient exchange"
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "The hypothalamic-pituitary-testicular axis tightly controls spermatogenesis through negative feedback loops involving GnRH, LH, and FSH secretion.",
+   "b": [
+    "Hypothalamus releases GnRH in a pulsatile manner to stimulate pituitary",
+    "Anterior pituitary secretes LH and FSH in response to GnRH pulses",
+    "LH stimulates Leydig cells to produce intratesticular testosterone",
+    "Testosterone and inhibin provide negative feedback to pituitary and hypothalamus",
+    "Elevated FSH is seen when Sertoli cell function is impaired",
+    "Low testosterone with normal FSH suggests primary testicular failure"
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Spermatogenesis is the 74‑day process of sperm production in seminiferous tubules, driven by Leydig‑cell testosterone and Sertoli‑cell support. It integrates the hypothalamic‑pituitary‑gonadal axis with the endocrine and reproductive systems, and its success depends on whole‑body health, nutrition and temperature regulation.",
+   "b": [
+    "Hypothalamus releases GnRH to trigger pituitary FSH and LH secretion",
+    "FSH stimulates Sertoli cells to nurture germ cells through meiosis",
+    "LH acts on Leydig cells to produce intratesticular testosterone",
+    "Sertoli cells provide structural support and form the blood‑testis barrier",
+    "Testosterone from Leydig cells completes germ cell maturation",
+    "Systemic factors like nutrition, illness and scrotal temperature affect output"
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal spermatogenesis requires a functional HPG axis, adequate intratesticular testosterone, optimal scrotal temperature and healthy Sertoli cells. Any disruption—hormonal, anatomical or environmental—reduces sperm output or causes arrest.",
+   "b": [
+    "Varicocele raises scrotal temperature impairing germ cell development",
+    "Untreated cryptorchidism leads to permanent loss of fertility",
+    "Severe systemic illness or malnutrition suppresses HPG axis",
+    "Exogenous anabolic steroids suppress endogenous testosterone production",
+    "Radiation or chemotherapy damages germ cell lineage",
+    "Age-related decline in sperm count and motility occurs gradually"
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathology arises when any step of the 74‑day spermatogenic cycle is disrupted: germ cell apoptosis, Sertoli‑cell failure, Leydig‑cell insufficiency or hormonal resistance. The result is impaired sperm production, endocrine imbalance or testicular degeneration.",
+   "b": [
+    "Germ cell apoptosis blocks progression from spermatocyte to spermatozoa",
+    "Sertoli‑cell dysfunction disrupts the blood‑testis barrier",
+    "Leydig‑cell failure reduces intratesticular testosterone levels",
+    "Hormonal resistance (e.g. androgen receptor mutation) stalls maturation",
+    "Obstruction prevents ejaculation despite normal spermatogenesis",
+    "Genetic causes (Klinefelter, Y‑microdeletions) cause intrinsic germ cell loss"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Clinicians assess spermatogenesis when evaluating infertility, endocrine disorders or testicular toxicity. History, examination and hormone profiling identify the cause and guide management, especially in low‑resource settings where access to ART is limited.",
+   "b": [
+    "Infertility is the presenting complaint in >90% of cases",
+    "Reduced testicular volume suggests Leydig‑cell or germ cell loss",
+    "Gynecomastia may indicate Sertoli‑cell tumour or Klinefelter syndrome",
+    "Hormone testing: FSH/LH elevated in primary testicular failure",
+    "Scrotal ultrasound rules out varicocele or obstruction",
+    "Semen analysis: count, motility and morphology assessed"
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Spermatogenesis assessment requires hormonal and structural evaluation. Hormonal testing evaluates the hypothalamic-pituitary-gonadal axis; structural assessment identifies physical barriers or damage.",
+   "b": [
+    "Serum FSH: elevated indicates primary testicular failure; normal/high suggests Sertoli-cell dysfunction.",
+    "Serum LH: elevated indicates Leydig-cell failure; normal supports Sertoli-cell dysfunction as cause of infertility.",
+    "Serum testosterone: low supports hypogonadism; normal does not exclude Sertoli-cell only syndrome.",
+    "Semen analysis: oligozoospermia (<15 million/mL) or azoospermia indicates impaired spermatogenesis.",
+    "Scrotal ultrasound: detects varicocele, obstruction, or cryptorchidism contributing to impaired spermatogenesis.",
+    "Karyotype: identifies chromosomal causes (e.g. Klinefelter 47,XXY) of spermatogenic failure."
    ],
    "t": [
     {
-     "a": "Testicular ultrasound",
-     "b": "Detects structural lesions or tumors that may impair spermatogenesis; abnormal echotexture suggests damage"
-    },
-    {
      "a": "Serum FSH",
-     "b": "High FSH indicates Sertoli cell dysfunction or germ cell loss; low FSH with normal testosterone suggests primary testicular failure"
+     "b": "elevated indicates primary testicular failure; normal/high suggests Sertoli-cell dysfunction"
     },
     {
      "a": "Serum LH",
-     "b": "Low LH with low testosterone points to central hypogonadism; normal LH with low testosterone suggests Leydig cell failure"
-    }
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Hypothalamic GnRH pulses stimulate pituitary LH and FSH. LH acts on Leydig cells to produce testosterone; FSH acts on Sertoli cells to support germ cell development. Testosterone feeds back negatively on GnRH and LH.",
-   "b": [
-    "GnRH pulse frequency: high pulses favor FSH, low pulses favor LH"
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Disruptions can arise from genetic defects, infections, toxins, or endocrine disorders. Common causes in low‑resource settings include HIV, TB, malaria, schistosomiasis, and herbal remedies containing gonadotoxins.",
-   "b": [
-    "Genetic: Klinefelter, Y‑chromosome microdeletions, CFTR mutations"
-   ],
-   "t": [
-    {
-     "a": "Seminal analysis",
-     "b": "Assesses sperm count, motility, morphology; abnormal results guide further endocrine or genetic testing"
+     "b": "elevated indicates Leydig-cell failure; normal supports Sertoli-cell dysfunction as cause of infertility"
     },
     {
      "a": "Serum testosterone",
-     "b": "Low testosterone with normal FSH suggests Leydig cell failure; high testosterone with low sperm count may indicate endocrine resistance"
-    }
-   ]
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "Clinicians evaluate spermatogenesis in infertility workups, endocrine disorders, and when assessing testicular toxicity from drugs or environmental exposures.",
-   "b": [
-    "Infertility: primary vs secondary"
-   ],
-   "t": [
-    {
-     "a": "Hormone panel (FSH, LH, testosterone)",
-     "b": "Differentiates primary testicular failure from secondary hypogonadism"
+     "b": "low supports hypogonadism; normal does not exclude Sertoli-cell only syndrome"
     },
     {
-     "a": "Genetic testing (Y‑chromosome microdeletion panel)",
-     "b": "Identifies causes of non‑obstructive azoospermia"
+     "a": "Semen analysis",
+     "b": "oligozoospermia (<15 million/mL) or azoospermia indicates impaired spermatogenesis"
+    },
+    {
+     "a": "Scrotal ultrasound",
+     "b": "detects varicocele, obstruction, or cryptorchidism contributing to impaired spermatogenesis"
+    },
+    {
+     "a": "Karyotype",
+     "b": "identifies chromosomal causes (e.g. Klinefelter 47,XXY) of spermatogenic failure"
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember the 74‑day cycle and the two phases. High FSH with normal testosterone indicates primary testicular failure. Low testosterone with normal FSH suggests central hypogonadism.",
+   "h": "Clinical applications",
+   "p": "Spermatogenesis testing guides infertility workup and endocrine disorder management. It localises the cause within the testis or hypothalamic-pituitary axis and directs therapy.",
    "b": [
-    "74‑day cycle"
+    "Infertility investigation: identifies whether cause is testicular, hormonal, or obstructive; guides assisted reproduction timing.",
+    "Endocrine disorder monitoring: tracks response to testosterone or gonadotrophin therapy in hypogonadotropic hypogonadism.",
+    "Testicular toxicity assessment: evaluates impact of chemotherapy, radiation, or occupational exposures on future fertility potential.",
+    "Cryptorchidism management: early orchidopexy preserves spermatogenic function; delayed treatment risks irreversible loss and seminoma.",
+    "Varicocele repair: improves sperm count and motility in select patients with symptomatic or subfertile varicocele.",
+    "Assisted reproduction referral: when spermatogenesis is severely impaired, ICSI bypasses natural fertilisation requirements."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Misunderstanding hormonal thresholds or anatomical factors leads to missed diagnoses or inappropriate treatment. Clarifying these prevents clinical error.",
+   "b": [
+    "FSH is not absolutely required; testosterone alone can maintain spermatogenesis in some contexts, but FSH optimises sperm output.",
+    "Normal testosterone does not rule out Sertoli-cell only syndrome; FSH may be elevated even with normal T levels.",
+    "Varicocele is not always the cause of infertility; many men with varicoceles have normal sperm counts and require no treatment.",
+    "Azoospermia always indicates absolute sperm absence; obstructive azoospermia may coexist with normal spermatogenesis distal to block.",
+    "Cryptorchidism does not always impair fertility if orchidopexy performed before age 2; later intervention carries higher risk of permanent damage.",
+    "Semen analysis is a single snapshot; repeat testing is required before diagnosing permanent spermatogenic failure."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect interpretation of hormonal patterns, recognition of structural causes, and logical management steps. Focus on localisation and treatment rationale.",
+   "b": [
+    "When FSH is elevated with normal testosterone, suspect Sertoli-cell dysfunction rather than Leydig-cell failure.",
+    "Distinguish obstructive from non-obstructive azoospermia using testicular size: small testes suggest non-obstructive; large suggest obstruction.",
+    "First-line management of hypogonadotropic hypogonadism is gonadotrophin therapy to stimulate spermatogenesis, not testosterone which suppresses it.",
+    "Explain that varicocele repair improves semen parameters but does not guarantee natural conception; counsel on assisted reproduction options.",
+    "Recognise that Klinefelter syndrome presents with tall stature, gynaecomastia, and hypergonadotropic hypogonadism; karyotype confirms diagnosis.",
+    "Structure exam answers: identify the abnormality, state the likely cause, and propose one targeted investigation or treatment step."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe testicular pain, swelling, or signs of infection (e.g., epididymitis)",
-  "Rapid decline in semen quality with unexplained endocrine changes"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the normal sperm count?",
-   "a": "At least 15 million sperm per milliliter with 40% motility and 4% normal morphology."
+   "q": "What is spermatogenesis?",
+   "a": "The 74-day process of sperm production in seminiferous tubules, driven by Sertoli-cell support and Leydig-cell testosterone."
   },
   {
-   "q": "Can herbal medicines affect spermatogenesis?",
-   "a": "Yes, many herbs contain compounds that inhibit Leydig cells or damage germ cells, leading to reduced sperm production."
+   "q": "Why are testes in the scrotum?",
+   "a": "Spermatogenesis requires a temperature below core body temperature."
   },
   {
-   "q": "How long does it take for testosterone therapy to restore sperm?",
-   "a": "Sperm production may resume after 3–4 months of adequate testosterone levels, but recovery depends on underlying cause."
+   "q": "Does FSH absolutely drive spermatogenesis?",
+   "a": "FSH supports spermatogenesis, but testosterone alone can maintain it."
   }
  ],
  "exam": [
-  "Explain the hormonal regulation of spermatogenesis and the roles of FSH and LH.",
-  "Describe the diagnostic workup for a man with non‑obstructive azoospermia.",
-  "Outline the management of testicular toxicity caused by a commonly used antimalarial drug."
+  "Outline spermatogenesis — spermatogonia divide to primary spermatocytes, meiosis forms secondary spermatocytes and spermatids, which mature into spermatozoa over about 74 days",
+  "Which hormones regulate spermatogenesis — FSH supports Sertoli cells; LH stimulates Leydig cells to make testosterone; intratesticular testosterone is essential",
+  "Why does cryptorchidism impair spermatogenesis — undescended testes are warmer than scrotal temperature, causing germ-cell loss and increased seminoma risk if untreated",
+  "How does varicocele impair spermatogenesis — raised scrotal temperature and venous stasis reduce sperm production",
+  "What is the blood-testis barrier — Sertoli-cell tight junctions separate adluminal germ cells from blood and immune cells",
+  "Why is testosterone given alone not ideal for infertility treatment — exogenous testosterone suppresses gonadotrophins and intratesticular testosterone, impairing spermatogenesis",
+  "Which treatment helps hypogonadotropic hypogonadal infertility — gonadotrophins stimulate Leydig testosterone and spermatogenesis",
+  "What happens to an untreated cryptorchid testis — spermatogenesis fails and seminoma risk rises",
+  "How is spermatogenesis assessed clinically — semen analysis, testicular volume, and endocrine evaluation in infertility or testicular toxicity",
+  "What are the stages of germ-cell differentiation — spermatogonia to primary spermatocytes to secondary spermatocytes to spermatids to spermatozoa",
+  "Why is scrotal temperature regulation clinically relevant — fever, tight clothing, or cryptorchidism can transiently or persistently impair sperm production",
+  "What is the role of Sertoli cells — they nourish germ cells, form the blood-testis barrier, and support spermatogenesis"
+ ],
+ "mcqs": [
+  {
+   "q": "A 22-year-old male presents with infertility. Hormonal testing shows elevated FSH and low testosterone. Which condition best explains these findings?",
+   "o": [
+    "Primary testicular failure",
+    "Secondary hypogonadism",
+    "Prolactinoma",
+    "Congenital adrenal hyperplasia",
+    "Klinefelter syndrome"
+   ],
+   "a": 0,
+   "e": "Elevated FSH with low testosterone indicates primary testicular failure, where the testes fail to produce sperm and inhibin B, removing negative feedback on the pituitary. Klinefelter syndrome is a cause of primary failure. Secondary hypogonadism would show low FSH. Prolactinoma and CAH typically present with different hormonal patterns."
+  },
+  {
+   "q": "Which anatomical feature ensures spermatogenesis occurs at the required lower temperature?",
+   "o": [
+    "Scrotal location of testes",
+    "Cremaster muscle reflex",
+    "Pampiniform plexus",
+    "Tunica albuginea",
+    "Gubernaculum"
+   ],
+   "a": 0,
+   "e": "The scrotum positions the testes outside the abdominal cavity, exposing them to lower ambient temperatures necessary for normal spermatogenesis. The other options describe supportive structures or functions unrelated to the temperature requirement."
+  },
+  {
+   "q": "A 16-year-old with untreated bilateral cryptorchidism presents for evaluation. What is the most significant long-term risk?",
+   "o": [
+    "Infertility due to absent spermatogenesis",
+    "Testicular torsion",
+    "Hydrocele formation",
+    "Inguinal hernia",
+    "Testicular cancer"
+   ],
+   "a": 4,
+   "e": "A cryptorchid testis that is not treated in early childhood no longer functions in spermatogenesis and carries an increased risk for subsequent development of seminoma (testicular cancer). The other options are either acute complications or less specifically associated with untreated cryptorchidism."
+  },
+  {
+   "q": "Which hormone is essential for initiating spermatogenesis at puberty by supporting Sertoli cell function?",
+   "o": [
+    "Follicle-stimulating hormone (FSH)",
+    "Luteinizing hormone (LH)",
+    "Gonadotropin-releasing hormone (GnRH)",
+    "Prolactin",
+    "Inhibin"
+   ],
+   "a": 0,
+   "e": "FSH is required for spermatogenesis to occur, supporting Sertoli cell function and germ cell development. While testosterone alone can maintain spermatogenesis once initiated, FSH is essential for the initiation process at puberty. LH stimulates Leydig cells to produce testosterone, not direct spermatogenesis."
+  },
+  {
+   "q": "A patient with varicocele presents with infertility. What is the primary mechanism linking varicocele to impaired spermatogenesis?",
+   "o": [
+    "Increased scrotal temperature",
+    "Hypogonadotropic hypogonadism",
+    "Obstructive azoospermia",
+    "Autoimmune orchitis",
+    "Testicular atrophy from torsion"
+   ],
+   "a": 0,
+   "e": "Varicocele impairs spermatogenesis primarily by increasing scrotal temperature due to venous reflux, which is detrimental to sperm production. The other options describe different pathological mechanisms not primarily associated with varicocele."
+  },
+  {
+   "q": "Which finding on hormonal testing would suggest a hypothalamic-pituitary cause of infertility rather than testicular failure?",
+   "o": [
+    "Low FSH and low testosterone",
+    "Elevated FSH and low testosterone",
+    "Elevated FSH and elevated testosterone",
+    "Low FSH and elevated testosterone",
+    "Normal FSH and low inhibin B"
+   ],
+   "a": 0,
+   "e": "Low FSH and low testosterone indicate secondary (hypothalamic-pituitary) hypogonadism, where the pituitary fails to stimulate the testes. This contrasts with primary testicular failure, which shows elevated FSH. The other patterns do not typically represent hypothalamic-pituitary dysfunction."
+  },
+  {
+   "q": "A 28-year-old man has primary infertility. Semen analysis shows azoospermia. Serum FSH is high, testosterone low-normal, and testicular volume is small. Which finding best explains impaired spermatogenesis?",
+   "o": [
+    "Primary testicular failure",
+    "Hypothalamic dysfunction",
+    "Pituitary adenoma",
+    "Obstructive azoospermia",
+    "Exogenous testosterone use"
+   ],
+   "a": 0,
+   "e": "High FSH with small testes indicates primary testicular failure, where the testis cannot respond to gonadotrophins. Obstructive azoospermia usually has normal hormones and testicular size. Hypothalamic or pituitary causes give low or inappropriately normal gonadotrophins."
+  },
+  {
+   "q": "A 16-year-old boy has bilateral undescended testes that have never been treated. Which long-term risk is most directly linked to untreated cryptorchidism?",
+   "o": [
+    "Seminoma",
+    "Epididymitis",
+    "Testicular torsion",
+    "Hydrocele",
+    "Varicocele"
+   ],
+   "a": 0,
+   "e": "Untreated cryptorchidism impairs spermatogenesis and increases the risk of germ-cell tumour, especially seminoma. The other options are not the characteristic long-term oncological risk of an untreated undescended testis."
+  },
+  {
+   "q": "A man with infertility has a left-sided scrotal swelling described as a 'bag of worms' that is more prominent when standing. Which condition is most likely impairing his spermatogenesis?",
+   "o": [
+    "Varicocele",
+    "Epididymal cyst",
+    "Hydrocele",
+    "Spermatocele",
+    "Inguinal hernia"
+   ],
+   "a": 1,
+   "e": "A varicocele is a dilated pampiniform plexus, classically felt as a 'bag of worms', more prominent upright and on the left. It raises scrotal temperature and can impair spermatogenesis. Cysts and hydroceles do not typically cause this pattern."
+  },
+  {
+   "q": "A couple has infertility due to hypogonadotropic hypogonadism with low FSH, low LH and low testosterone. Which treatment directly stimulates Leydig cells and spermatogenesis?",
+   "o": [
+    "Human chorionic gonadotrophin",
+    "Clomiphene citrate",
+    "Testosterone replacement",
+    "Gonadotrophin-releasing hormone pump",
+    "Letrozole"
+   ],
+   "a": 0,
+   "e": "Human chorionic gonadotrophin acts like LH to stimulate Leydig cells to produce testosterone, supporting spermatogenesis in hypogonadotropic hypogonadism. Direct testosterone replacement suppresses gonadotrophins and can worsen spermatogenesis."
+  },
+  {
+   "q": "A 30-year-old man receiving long-term testosterone therapy for hypogonadism now has azoospermia. What is the mechanism?",
+   "o": [
+    "Exogenous testosterone suppresses gonadotrophins and intratesticular testosterone",
+    "Testosterone directly destroys Sertoli cells",
+    "Testosterone causes testicular atrophy by heat",
+    "Testosterone blocks FSH receptors",
+    "Testosterone increases scrotal temperature"
+   ],
+   "a": 0,
+   "e": "Exogenous testosterone suppresses hypothalamic GnRH and pituitary LH/FSH, lowering intratesticular testosterone needed for spermatogenesis. It does not directly destroy Sertoli cells or act through scrotal heat."
+  },
+  {
+   "q": "Spermatogenesis takes about 74 days in the seminiferous tubules. Which cell type provides structural and nutritional support to developing germ cells?",
+   "o": [
+    "Sertoli cells",
+    "Leydig cells",
+    "Spermatogonia",
+    "Myoid cells",
+    "Endothelial cells"
+   ],
+   "a": 0,
+   "e": "Sertoli cells form the blood-testis barrier and nourish developing germ cells. Leydig cells produce testosterone outside the tubules. Spermatogonia are the stem cells themselves."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline the cellular sequence of spermatogenesis and state its approximate duration.",
+   "marks": 5,
+   "answer": "Spermatogonia divide to form primary spermatocytes. Primary spermatocytes undergo meiosis I to form secondary spermatocytes. Secondary spermatocytes undergo meiosis II to form spermatids. Spermatids undergo spermiogenesis to form spermatozoa. The process takes approximately 74 days."
+  },
+  {
+   "q": "Describe the hormonal control of spermatogenesis.",
+   "marks": 5,
+   "answer": "The hypothalamus releases gonadotrophin-releasing hormone. This stimulates anterior pituitary secretion of luteinising hormone and follicle-stimulating hormone. Luteinising hormone acts on Leydig cells to produce testosterone. Testosterone and follicle-stimulating hormone act on Sertoli cells to support germ cell development and sperm production."
+  },
+  {
+   "q": "Explain why the testes are located in the scrotum.",
+   "marks": 5,
+   "answer": "Spermatogenesis requires a temperature below core body temperature. The scrotum holds the testes outside the abdomen, allowing heat loss and maintaining the cooler environment needed for normal sperm production."
+  },
+  {
+   "q": "A 28-year-old man has a history of untreated bilateral undescended testes. Explain the likely effect on spermatogenesis and malignancy risk.",
+   "marks": 5,
+   "answer": "Untreated cryptorchidism impairs spermatogenesis because the higher abdominal temperature damages germ cells. The affected testis may lose spermatogenic function. There is an increased risk of subsequent seminoma or other testicular germ cell tumour."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe spermatogenesis, its hormonal regulation, factors that impair it, and its clinical relevance.",
+   "marks": 20,
+   "answer": "**Definition and sequence (5 marks)** Spermatogenesis is the production of spermatozoa in the seminiferous tubules of the testes. Spermatogonia divide mitotically to form primary spermatocytes. Primary spermatocytes complete meiosis I to form secondary spermatocytes. Secondary spermatocytes complete meiosis II to form spermatids. Spermatids undergo spermiogenesis to form spermatozoa. The entire process takes approximately 74 days. **Hormonal regulation (5 marks)** The hypothalamus secretes gonadotrophin-releasing hormone, stimulating the anterior pituitary to release luteinising hormone and follicle-stimulating hormone. Luteinising hormone acts on Leydig cells to produce testosterone. Testosterone and follicle-stimulating hormone support Sertoli cells, which nourish developing germ cells and regulate intratesticular testosterone needed for spermatogenesis. **Factors that impair spermatogenesis (5 marks)** Spermatogenesis requires a temperature below core body temperature. Undescended testes expose germ cells to higher temperatures, impairing function and increasing tumour risk. Varicoceles can raise scrotal temperature and reduce sperm production. Testicular failure, radiation, chemotherapy, and some toxins can damage germ cells. Exogenous testosterone or anabolic steroids suppress gonadotrophins and intratesticular testosterone, impairing spermatogenesis. **Clinical relevance (5 marks)** Clinicians assess spermatogenesis when evaluating male infertility, endocrine disorders, or testicular toxicity. Semen analysis and hormonal testing help identify the cause. Management depends on the cause and may include surgical correction of undescended testes or varicocele, avoidance of gonadotoxins, or treatment of hypogonadism. Complications include infertility and increased risk of testicular germ cell tumour in untreated cryptorchidism."
+  }
  ],
  "related": [
-  "Testicular endocrine disorders",
-  "Infertility assessment",
-  "Leydig cell function",
-  "Spermatogenic toxicology"
+  "Hypothalamic-pituitary-gonadal axis",
+  "Male infertility",
+  "Cryptorchidism",
+  "Varicocele",
+  "Seminoma",
+  "Testicular examination",
+  "Semen analysis",
+  "Hypogonadism"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-31",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-31",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
