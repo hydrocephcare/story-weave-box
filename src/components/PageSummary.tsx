@@ -9,7 +9,7 @@ const load = () => (memo ??= import("@/data/pageSummaries.json").then((m) => (m.
 export function plainSummary(text: string): string {
   const parts = text.split(/(?<=[.!?])\s+(?=[A-Z])/);
   const kept = parts.filter((x) => !/^(?:(?:understanding|mastery of|mastering|knowledge of|knowing|recogni[sz]ing|familiarity with)\b.*\b(?:essential|crucial|critical|vital|important|key|fundamental|helps?|allows?|enables?|supports?|underpins?|guides?|prepares?|equips?|aids?|improves?)\b|this (?:knowledge|understanding|information|content|material)\b|it (?:equips|prepares) )/i.test(x));
-  const t = (kept.length ? kept : parts).join(" ").replace(/^(?:the|this) (?:page|note|article|material|document|content|section)\s+(?=[a-z]+s\b)/i, "");
+  const t = (kept.length ? kept : parts).join(" ").replace(/^(?:the|this) (?:page|guide|note|article|material|document|content|section)\s+(?=[a-z]+s\b)/i, "");
   return t.charAt(0).toUpperCase() + t.slice(1);
 }
 
@@ -36,4 +36,11 @@ export default function PageSummary({ id, minutes, className = "" }: { id: strin
       )}
     </div>
   );
+}
+
+/** The same lines for the top of a page: at most two sentences, or nothing while they load or when there are none. */
+export function usePageSummary(id: string): string {
+  const [text, setText] = useState("");
+  useEffect(() => { let on = true; setText(""); if (id) void load().then((all) => { if (on && all[id]) setText(plainSummary(all[id].s).split(/(?<=[.!?])\s+(?=[A-Z])/).slice(0, 2).join(" ")); }); return () => { on = false; }; }, [id]);
+  return text;
 }

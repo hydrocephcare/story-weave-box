@@ -15,7 +15,7 @@ import StudyTools from "@/components/StudyTools";
 import OwnFigure from "@/components/OwnFigure";
 import { REPORT_TOPICS, reportHeadline } from "@/lib/reportTopics.js";
 import { useOwnPictures } from "@/lib/pictures";
-import ArticleRail, { railGrid } from "@/components/ArticleRail";
+import ArticleRail, { articleGrid } from "@/components/ArticleRail";
 import Contents from "@/components/Contents";
 import NoteComments from "@/components/NoteComments";
 import { cleanTitle } from "@/components/NoteRow";
@@ -41,7 +41,6 @@ import DidYouMean from "@/components/DidYouMean";
 import LibrarySearchHits from "@/components/LibrarySearchHits";
 
 const SITE = "https://www.ompathstudy.com";
-const darkButton = "inline-flex items-center gap-2 rounded-lg border border-white/25 px-4 text-[15px] font-semibold text-white transition-colors hover:bg-white/10";
 const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 /** One section of the article: a large serif heading and text that flows. No boxes, no rules, no colour bars: space and type do the work. */
@@ -231,16 +230,15 @@ const Bar = ({ className }: { className: string }) => <div className={cn("rounde
 function TopicLoading({ slug, name }: { slug: string; name: string }) {
   return (
     <main className="pb-24 lg:pb-20" aria-busy="true">
-      <header className="bg-[hsl(var(--ink))] text-white">
-        <div className="mx-auto max-w-6xl px-5 pb-10 pt-6 sm:pt-8 lg:pb-14">
-          <nav aria-label="Breadcrumb" className="text-sm text-white/70"><Link to="/topics" className="hover:text-white hover:underline">Topics</Link></nav>
-          <h1 className="mt-3 text-balance font-serif text-[2.6rem] font-bold leading-[1.04] tracking-tight [overflow-wrap:anywhere] sm:text-6xl">{name}</h1>
-          <div className="mt-6 max-w-3xl animate-pulse space-y-3 motion-reduce:animate-none" aria-hidden><div className="h-5 rounded bg-white/15" /><div className="h-5 w-11/12 rounded bg-white/15" /><div className="h-5 w-3/5 rounded bg-white/15" /></div>
-          <div className="mt-7 flex animate-pulse gap-2.5 motion-reduce:animate-none" aria-hidden><div className="h-11 w-36 rounded-lg bg-white/15" /><div className="h-11 w-28 rounded-lg bg-white/10" /></div>
-        </div>
+      <header className="mx-auto max-w-6xl px-5 pt-7 sm:pt-10">
+        <nav aria-label="Breadcrumb" className="text-base text-muted-foreground"><Link to="/topics" className="hover:text-primary">Topics</Link></nav>
+        <h1 className="mt-3 max-w-4xl text-balance font-serif text-[2rem] font-bold leading-[1.14] [overflow-wrap:anywhere] sm:text-[2.9rem]">{name}</h1>
+        <div className="mt-5 max-w-3xl animate-pulse space-y-3 motion-reduce:animate-none" aria-hidden><Bar className="h-5" /><Bar className="h-5 w-11/12" /><Bar className="h-5 w-3/5" /></div>
+        <div className="mt-6 flex animate-pulse gap-2.5 motion-reduce:animate-none" aria-hidden><Bar className="h-11 w-36 rounded-lg" /><Bar className="h-11 w-28 rounded-lg" /></div>
+        <div className="mt-6 h-56 animate-pulse rounded-2xl bg-muted motion-reduce:animate-none sm:h-[28rem]" aria-hidden />
       </header>
-      <div className="mx-auto max-w-6xl px-5 pt-8 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-14">
-        <div className="hidden animate-pulse space-y-5 pt-2 motion-reduce:animate-none lg:block" aria-hidden>{["w-4/5", "w-3/5", "w-11/12", "w-1/2", "w-3/4", "w-2/3", "w-4/5"].map((w, i) => <Bar key={i} className={cn("h-4", w)} />)}</div>
+      <div className={cn("mx-auto max-w-6xl px-5 pt-8", articleGrid)}>
+        <aside className="hidden animate-pulse space-y-5 pt-2 motion-reduce:animate-none lg:block" aria-hidden>{["w-4/5", "w-3/5", "w-11/12", "w-1/2", "w-3/4", "w-2/3", "w-4/5"].map((w, i) => <Bar key={i} className={cn("h-4", w)} />)}</aside>
         <div className="min-w-0 space-y-10">
           <span role="status" className="sr-only">Loading {name}</span>
           <Suspense fallback={null}><TopicStart slug={slug} name={name} /></Suspense>
@@ -367,10 +365,10 @@ export default function TopicPage() {
   const desc = (summary || `Everything on ${name} from Ompath Study: notes, images, practice questions and related topics.`).slice(0, 155);
   const aka = [...new Set([...(topic?.a ?? []), ...(page?.aka ?? [])])].slice(0, 6);
   const firstNote = topic?.src[0];
-  // subjects the public reads about too are laid out like a news report: a full headline, a wide picture, the key points, then a wider column of larger text
-  const report = REPORT_TOPICS.has(slug) && aiSections.length > 4;
+  // one layout for every topic: a full headline, a wide picture, the key points, then the text with the contents on the right
+  const headline = page?.kind === "disease" || REPORT_TOPICS.has(slug) ? reportHeadline(name, aiSections.map((s) => s.h)) : name;
   const minutes = Math.max(2, Math.round([summary, ...aiSections.flatMap((s) => [s.p, ...(s.b ?? []), ...(s.t ?? []).flatMap((r) => Object.values(r))])].join(" ").split(/\s+/).length / 200));
-  const actionButton = report ? "inline-flex items-center gap-2 rounded-lg border border-border bg-background px-4 text-[15px] font-semibold transition-colors hover:border-primary/60 hover:bg-primary/5" : darkButton;
+  const actionButton = "inline-flex items-center gap-2 rounded-lg border border-border bg-background px-4 text-[15px] font-semibold transition-colors hover:border-primary/60 hover:bg-primary/5";
 
   return (
     <main className="pb-24 lg:pb-20">
@@ -385,16 +383,14 @@ export default function TopicPage() {
         {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
       </Helmet>
 
-      <header className={report ? "" : "bg-[hsl(var(--ink))] text-white"}>
-        {/* one set of parts, two arrangements */}
-        <div className={report ? "mx-auto max-w-6xl px-5 pt-7 sm:pt-10" : cn("mx-auto grid max-w-6xl items-center gap-x-14 gap-y-8 px-5 pb-10 pt-6 sm:pt-8 lg:pb-14", hero && "lg:grid-cols-[minmax(0,1fr)_26rem]")}>
+      <header>
+        <div className="mx-auto max-w-6xl px-5 pt-7 sm:pt-10">
           <div className="min-w-0">
-            <nav aria-label="Breadcrumb" className={cn("flex flex-wrap items-center gap-1", report ? "text-base text-muted-foreground" : "text-sm text-white/70")}><Link to="/topics" className={report ? "hover:text-primary" : "hover:text-white hover:underline"}>Topics</Link><ChevronRight className="h-3.5 w-3.5 opacity-60" aria-hidden /><Link to={subject ? `/topics?subject=${encodeURIComponent(subject)}` : "/topics"} className={report ? "font-bold text-primary hover:underline" : "hover:text-white hover:underline"}>{style.label}</Link></nav>
-            <h1 className={cn("mt-3 text-balance font-serif font-bold [overflow-wrap:anywhere]", report ? "max-w-4xl text-[2rem] leading-[1.14] sm:text-[2.9rem]" : "text-[2.6rem] leading-[1.04] tracking-tight sm:text-6xl")}>{report ? reportHeadline(name, aiSections.map((s) => s.h)) : name}</h1>
-            {aka.length > 0 && !report && <p className="mt-3 text-base text-white/70">Also called {aka.slice(0, 3).join(", ")}</p>}
-            {summary ? <p className={report ? "mt-4 max-w-3xl text-[1.15rem] leading-relaxed text-foreground/80 sm:text-[1.3rem]" : cn("mt-5 text-[1.15rem] leading-relaxed text-white/90 sm:text-xl sm:leading-relaxed", hero ? "max-w-2xl" : "max-w-3xl")}>{summary}</p> : writing ? <div className="mt-5 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-white/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-white/10" /></div> : null}
-            {report && <p className="mt-5 text-base text-muted-foreground"><strong className="text-foreground">OmpathStudy topics</strong><span aria-hidden> · </span>{minutes} min read{aka.length > 0 && <><span aria-hidden> · </span>Also called {aka.slice(0, 2).join(", ")}</>}</p>}
-            <div className={cn("flex flex-wrap items-center gap-2.5 [&_button]:min-h-11 [&_a]:min-h-11", report ? "mt-4 pb-6" : "mt-6")}>
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-base text-muted-foreground"><Link to="/topics" className="hover:text-primary">Topics</Link><ChevronRight className="h-3.5 w-3.5 opacity-60" aria-hidden /><Link to={subject ? `/topics?subject=${encodeURIComponent(subject)}` : "/topics"} className="font-bold text-primary hover:underline">{style.label}</Link></nav>
+            <h1 className="mt-3 max-w-4xl text-balance font-serif text-[2rem] font-bold leading-[1.14] [overflow-wrap:anywhere] sm:text-[2.9rem]">{headline}</h1>
+            {summary ? <p className="mt-4 max-w-3xl text-[1.15rem] leading-relaxed text-foreground/80 sm:text-[1.3rem]">{summary}</p> : writing ? <div className="mt-5 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-white/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-white/10" /></div> : null}
+            <p className="mt-5 text-base text-muted-foreground"><strong className="text-foreground">OmpathStudy topics</strong><span aria-hidden> · </span>{minutes} min read{aka.length > 0 && <><span aria-hidden> · </span>Also called {aka.slice(0, 2).join(", ")}</>}</p>
+            <div className="mt-4 flex flex-wrap items-center gap-2.5 pb-6 [&_a]:min-h-11 [&_button]:min-h-11">
               {practice.length > 0 && <a href="#mcqs" className="inline-flex items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-[15px] font-bold text-slate-950 hover:brightness-105"><ClipboardCheck className="h-4 w-4" aria-hidden /> Test yourself</a>}
               <button type="button" onClick={() => openAI(`Explain ${name} simply, then give me the five points an examiner expects.`)} className={actionButton}><Sparkles className="h-4 w-4" aria-hidden /> Ask Ompath AI</button>
               <button type="button" onClick={async () => {
@@ -403,24 +399,14 @@ export default function TopicPage() {
                 try { await navigator.clipboard.writeText(url); setShared("Link copied"); } catch { setShared(url); }
                 setTimeout(() => setShared(""), 2500);
               }} className={actionButton}>{shared ? <Link2 className="h-4 w-4" aria-hidden /> : <Share2 className="h-4 w-4" aria-hidden />}{shared || "Share"}</button>
-              <span className={report ? "[&_button]:rounded-lg" : "[&_button]:border-white/25 [&_button]:bg-transparent [&_button]:text-white [&_button]:rounded-lg"}><SaveTopicButton slug={slug} name={name} /></span>
+              <span className="[&_button]:rounded-lg"><SaveTopicButton slug={slug} name={name} /></span>
             </div>
           </div>
-          {hero && <OwnFigure picture={hero} title={name} hero={!report} wide={report} />}
+          {hero && <OwnFigure picture={hero} title={name} wide />}
         </div>
       </header>
 
-      {(page?.glance?.length ?? 0) > 2 && !report && (
-        <section aria-label="At a glance" className="border-b border-border bg-muted/50">
-          <dl className="mx-auto grid max-w-6xl px-5 sm:grid-cols-2 lg:grid-cols-4">
-            {page!.glance!.slice(0, 4).map((g) => (
-              <div key={g.a} className="border-b border-border py-5 last:border-b-0 sm:pr-6 lg:border-b-0 lg:border-l lg:pl-6 lg:first:border-l-0 lg:first:pl-0"><dt className="text-base font-bold text-primary">{g.a}</dt><dd className="mt-1 text-lg font-semibold leading-snug">{g.b}</dd></div>
-            ))}
-          </dl>
-        </section>
-      )}
-
-      <div className={cn("topic-layout mx-auto max-w-6xl px-5 pt-6 sm:pt-8", report ? "topic-report lg:grid lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-14 [&>aside]:lg:order-last" : railGrid)}>
+      <div className={cn("topic-layout mx-auto max-w-6xl px-5 pt-6 sm:pt-8", articleGrid)}>
         <ArticleRail items={toc} next={reading} here={name} about={{ title: name, course: subject }} />
         <div className="topic-article min-w-0">
           {isAdmin && page && (
@@ -432,7 +418,7 @@ export default function TopicPage() {
             </div>
           )}
 
-          {report && (page?.glance?.length ?? 0) > 0 && (
+          {(page?.glance?.length ?? 0) > 0 && (
             <section aria-label="Key points" className="mb-8 rounded-xl bg-[hsl(var(--ink))] px-5 py-5 text-white sm:px-7 sm:py-6">
               <h2 className="font-serif text-xl font-bold">Key points</h2>
               <ul className="mt-3 space-y-2.5">{page!.glance!.map((g) => <li key={g.a} className="flex gap-3 text-[1.0625rem] leading-relaxed"><span className="mt-[0.7rem] h-2 w-2 shrink-0 rounded-full bg-[hsl(var(--highlight))]" aria-hidden /><span><strong>{g.a}:</strong> {g.b}</span></li>)}</ul>

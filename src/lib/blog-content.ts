@@ -931,7 +931,7 @@ export function extractToc(content: string): TocItem[] {
   const items: TocItem[] = [];
   const add = (text: string, level: number) => {
     const heading = cleanDisplayText(text).replace(/^\d+\.\s*/, "").replace(/\*+/g, "").replace(/⭐+/g, "").trim();
-    if (!heading || META_HEADING.test(heading) || /^(?:question|q)\s*\d+\b/i.test(heading) || /^\d+[.)]\s/.test(heading)) return;
+    if (!heading || heading.startsWith("|") || META_HEADING.test(heading) || /^(?:question|q)\s*\d+\b/i.test(heading) || /^\d+[.)]\s/.test(heading)) return;
     const id = slugify(heading);
     if (!id || items.some((item) => item.id === id)) return;
     items.push({ id, text: heading, level });

@@ -105,3 +105,9 @@
 .topic-report .topic-section-heading h2 { font-size: 1.7rem; letter-spacing: normal; line-height: 1.25; }
 .topic-report .topic-prose { font-size: 1.15rem; line-height: 1.72; color: hsl(var(--foreground) / .92); }
 @media (min-width: 640px) { .topic-report .topic-prose { font-size: 1.22rem; } }
+/* Notes: the same sizes and spacing as the topic pages. */
+.topic-report .article-reader h2, .topic-report .note-body:not(.paper-body) h2 { margin-top: 3rem; padding-bottom: 0; border-bottom: 0; font-size: 1.7rem; letter-spacing: normal; line-height: 1.25; }
+.topic-report .article-reader h3, .topic-report .note-body:not(.paper-body) h3 { margin-top: 1.9rem; font-size: 1.3rem; }
+.topic-report .article-reader p, .topic-report .article-reader li, .topic-report .note-body:not(.paper-body) p, .topic-report .note-body:not(.paper-body) li { font-size: 1.15rem; line-height: 1.72; }
+.topic-report .article-reader > :first-child h2:first-child, .topic-report .article-reader h2:first-child { margin-top: 0.5rem; }
+@media (min-width: 640px) { .topic-report .article-reader p, .topic-report .article-reader li, .topic-report .note-body:not(.paper-body) p, .topic-report .note-body:not(.paper-body) li { font-size: 1.22rem; } }

@@ -12,6 +12,8 @@ type Item = { id: string; t: string };
 
 /** The grid every article uses: the side column, then a text column of a comfortable reading width. */
 export const railGrid = "lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)] lg:gap-11 xl:gap-14";
+/** Topic pages and notes: the words start at the left edge, under the title, and the side column stands on the right. */
+export const articleGrid = "topic-report lg:grid lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-14 [&>aside]:lg:order-last";
 
 /**
  * The side column of an article. It follows the reader the whole way down, so there is never a blank strip:

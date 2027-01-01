@@ -16,7 +16,6 @@ import NoteModeSwitch, { canCondense, condenseNote } from "@/components/NoteMode
 import ReadingBreak, { planBreaks, ProgressiveList } from "@/components/ReadingBreak";
 import SponsorLine from "@/components/SponsorLine";
 import StudyTools from "@/components/StudyTools";
-import PageSummary from "@/components/PageSummary";
 import OutlineLine from "@/components/OutlineLine";
 import { yearOfCategory } from "@/hooks/useMyYear";
 import { mdToHtml } from "@/lib/miniMarkdown";
@@ -33,7 +32,11 @@ import {
   ChevronDown, ChevronRight, FileText, HelpCircle, Sparkles, GitMerge, Settings2, ImagePlus, X, Eye, EyeOff, Lock,
 } from "lucide-react";
 import ShareButtons from "@/components/ShareButtons";
-import ArticleRail, { railGrid } from "@/components/ArticleRail";
+import "@/styles/topic-editorial.css";
+import { plainGuide, splitPractice } from "@/lib/guideNote.js";
+import { useNoteMcqs } from "@/lib/noteMcqs";
+import { usePageSummary } from "@/components/PageSummary";
+import ArticleRail, { articleGrid } from "@/components/ArticleRail";
 import Contents from "@/components/Contents";
 import RelatedReading, { type Related } from "@/components/RelatedReading";
 import TopicPractice, { topicEssays, topicMcqs, useTopicOf } from "@/components/TopicPractice";
@@ -547,35 +550,32 @@ function ClassicHeroInner({
   const description = paperLine || (() => {
     const t = String(rawDescription || "").replace(/^\s*summary\s*[:\-–—]?\s*/i, "").replace(/\s+/g, " ").trim();
     const cutAtSentence = (x: string) => { const e = Math.max(x.lastIndexOf(". "), x.lastIndexOf("; ")); return e > 60 ? x.slice(0, e + 1) : ""; };
-    if (t.length <= 240) return /[.!?…]$/.test(t) || t.length < 60 ? t : cutAtSentence(t) || `${t.replace(/\s+\S{0,3}$/, "")}…`;
-    const cut = t.slice(0, 240);
+    if (t.length <= 330) return /[.!?…]$/.test(t) || t.length < 60 ? t : cutAtSentence(t) || `${t.replace(/\s+\S{0,3}$/, "")}…`;
+    const cut = t.slice(0, 330);
     return cutAtSentence(cut) || `${cut.replace(/\s+\S*$/, "")}…`;
   })();
   const plan = useCampusPlan();
   const year = plan ? yearOfCategory(category) : null;
 
-  const picture = cover ? <OwnFigure picture={cover} title={title} hero /> : own && !paperLine ? <img src={own} alt={title} decoding="async" className="aspect-[4/3] w-full rounded-xl bg-white object-cover" /> : null;
+  const picture = cover ? <OwnFigure picture={cover} title={title} wide className="mt-6" /> : own && !paperLine ? <img src={own} alt={title} decoding="async" className="mt-6 max-h-[28rem] w-full rounded-2xl border border-border bg-muted object-contain" /> : null;
   return (
-    <header className={band ? "bg-[hsl(var(--ink))] text-white" : "-mx-4 mb-10 bg-[hsl(var(--ink))] px-4 text-white sm:mx-0 sm:rounded-xl sm:px-8"}>
-      <div className={cn("mx-auto grid max-w-6xl items-center gap-x-12 gap-y-7 pb-9 pt-6 sm:pb-11 sm:pt-8", band && "px-5", picture && "md:grid-cols-[minmax(0,1fr)_21rem]")}>
-        <div className="min-w-0">
-          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-sm text-white/70">
-            <Link to="/blog" className="hover:text-white hover:underline">Notes</Link>
-            {year ? <><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden /><Link to={`/blog?year=${encodeURIComponent(`Year ${year}`)}`} className="hover:text-white hover:underline">Year {year}</Link></> : null}
-            {unit && <><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden /><Link to={`/blog?${new URLSearchParams({ ...(year ? { year: `Year ${year}` } : {}), unit })}`} className="hover:text-white hover:underline">{unit}</Link></>}
-          </nav>
-          <h1 id={slugify(title)} className={cn("mt-2 scroll-mt-20 font-serif font-bold leading-[1.12] tracking-tight [overflow-wrap:anywhere]", title.length > 55 || paperLine ? "text-[1.75rem] sm:text-4xl" : "text-4xl sm:text-5xl")}>{title}</h1>
-          {description && <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-white/85">{description}</p>}
-          <p className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-white/65">
-            {date && <span>Updated {date}</span>}
-            {minutes ? <span>{minutes} min read</span> : null}
-            {aiReviewStatus === "passed" && Number(aiReviewCount || 0) > 0 ? <span>Content checked</span> : null}
-            {aiReviewStatus === "held" && Number(aiReviewCount || 0) > 0 ? <span className="text-amber-300">Correction pending</span> : null}
-            {verificationStatus === "pending_review" ? <span className="text-amber-300">Pending academic review</span> : null}
-          </p>
-        </div>
-        {picture}
-      </div>
+    <header className={band ? "mx-auto max-w-6xl px-5 pt-7 sm:pt-10" : "mb-10"}>
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-base text-muted-foreground">
+        <Link to="/blog" className="hover:text-primary">Notes</Link>
+        {year ? <><ChevronRight className="h-3.5 w-3.5 opacity-60" aria-hidden /><Link to={`/blog?year=${encodeURIComponent(`Year ${year}`)}`} className="hover:text-primary">Year {year}</Link></> : null}
+        {unit && <><ChevronRight className="h-3.5 w-3.5 opacity-60" aria-hidden /><Link to={`/blog?${new URLSearchParams({ ...(year ? { year: `Year ${year}` } : {}), unit })}`} className="font-bold text-primary hover:underline">{unit}</Link></>}
+      </nav>
+      <h1 id={slugify(title)} className="mt-3 max-w-4xl scroll-mt-20 text-balance font-serif text-[2rem] font-bold leading-[1.14] [overflow-wrap:anywhere] sm:text-[2.9rem]">{title}</h1>
+      {description && <p className="mt-4 max-w-3xl text-[1.15rem] leading-relaxed text-foreground/80 sm:text-[1.3rem]">{description}</p>}
+      <p className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-base text-muted-foreground">
+        <strong className="text-foreground">OmpathStudy notes</strong>
+        {minutes ? <span>· {minutes} min read</span> : null}
+        {date && <span>· Updated {date}</span>}
+        {aiReviewStatus === "passed" && Number(aiReviewCount || 0) > 0 ? <span>· Content checked</span> : null}
+        {aiReviewStatus === "held" && Number(aiReviewCount || 0) > 0 ? <span className="text-amber-700 dark:text-amber-300">· Correction pending</span> : null}
+        {verificationStatus === "pending_review" ? <span className="text-amber-700 dark:text-amber-300">· Pending academic review</span> : null}
+      </p>
+      {picture}
     </header>
   );
 }
@@ -1444,7 +1444,16 @@ export default function BlogPost() {
   const plan = useCampusPlan();
   const [stored, setArticle] = useState<Article | null>(null);
   // Readers never see the stored text as it is: every note is tidied first (src/lib/noteClean.js). Admin tools that save the page keep using `stored`.
-  const article = useMemo<Article | null>(() => (stored ? { ...stored, title: forReader(cleanNoteTitle(stored.title), plan), content: forReaderBody(cleanNote(stored.content || "", { title: stored.title, kind: stored.content_kind || "" }), plan) } : null), [stored, plan]);
+  const whole = useMemo<Article | null>(() => (stored ? { ...stored, title: forReader(cleanNoteTitle(stored.title), plan), content: forReaderBody(cleanNote(stored.content || "", { title: stored.title, kind: stored.content_kind || "" }), plan) } : null), [stored, plan]);
+  // a note's own practice questions are taken out of the text and shown as cards under it, as on the topic pages
+  const practice = useMemo(() => splitPractice(whole && !/<\/(?:p|h[1-6]|table|section)>/i.test(whole.content || "") ? whole.content || "" : ""), [whole]);
+  const article = useMemo<Article | null>(() => {
+    if (!whole) return null;
+    const body = practice.mcqs.length + practice.written.length ? practice.body : whole.content;
+    return { ...whole, content: (whole as { source_type?: string | null }).source_type === "ai_generated" ? plainGuide(body) : body };
+  }, [whole, practice]);
+  const noteMcqs = useNoteMcqs(article?.id);
+  const nutshell = usePageSummary(article?.slug ? `a:${article.slug}` : "");
   const pictures = useOwnPictures("article", article?.id);
   const [notFound, setNotFound] = useState(false);
   const [isOffline, setIsOffline] = useState(typeof navigator !== "undefined" ? !navigator.onLine : false);
@@ -1554,44 +1563,6 @@ export default function BlogPost() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [article?.id, trailUserId]);
 
-  useLayoutEffect(() => {
-    let isReload = false;
-    try {
-      const navEntry = (performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined);
-      isReload = navEntry?.type === "reload";
-    } catch { /* ignore */ }
-    if (isReload && slug) {
-      const saved = parseInt(sessionStorage.getItem(`blog_scroll_${slug}`) || "0", 10);
-      if (saved > 0) {
-        const restore = () => window.scrollTo({ top: saved, left: 0, behavior: "auto" });
-        const r1 = requestAnimationFrame(() => { restore(); requestAnimationFrame(restore); });
-        const t1 = window.setTimeout(restore, 120);
-        const t2 = window.setTimeout(restore, 350);
-        const t3 = window.setTimeout(restore, 800);
-        return () => { cancelAnimationFrame(r1); clearTimeout(t1); clearTimeout(t2); clearTimeout(t3); };
-      }
-    }
-
-    // New-route and back/forward scroll are handled centrally by ScrollToTop.
-  }, [slug, location.key, article?.id]);
-
-  useEffect(() => {
-    if (!slug) return;
-    const key = `blog_scroll_${slug}`;
-    let raf = 0;
-    const onScroll = () => {
-      if (raf) return;
-      raf = requestAnimationFrame(() => {
-        sessionStorage.setItem(key, String(window.scrollY));
-        raf = 0;
-      });
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      if (raf) cancelAnimationFrame(raf);
-    };
-  }, [slug]);
 
   const reloadCurrentArticle = async (id: string) => {
     const refreshed = await getArticleBySlugOrId(id);
@@ -2103,6 +2074,9 @@ export default function BlogPost() {
   const fileOf = (url: string) => url.split(/[?#]/)[0].split("/").pop()!.replace(/^\d+px-/, "").toLowerCase();
   const ownText = (article.content || "").replace(/!\[[^\]]*Image from the Wikipedia article[^\]]*\]\([^)\s]+\)/g, "");
   const bodyText = heroImage ? ownText.replace(/!\[[^\]]*\]\(([^)\s]+)\)/g, (m, url: string) => (fileOf(url) === fileOf(heroImage) ? "" : m)) : ownText;
+  const pagePractice = [...practice.mcqs, ...noteMcqs, ...topicMcqs(pageTopic)];
+  // the side list shows the sections; the smaller headings inside them are left to the page itself
+  const main = toc.filter((t) => t.level <= 2), contents = [...(main.length >= 3 ? main : toc).map((t) => ({ id: t.id, t: t.text })), ...(!isPastPaperPage && pagePractice.length ? [{ id: "mcqs", t: "MCQs" }] : [])];
   const bandHero = !slideDeck && !(article as any).password_protected;
   const heroEl = (
     <ClassicHero
@@ -2115,7 +2089,7 @@ export default function BlogPost() {
       date={date}
       unit={unitName && unitName !== "Uncategorized" ? unitName : ""}
       shareUrl={`${SITE_URL}${buildBlogPath(article)}`}
-      description={articleLead(article)}
+      description={((article as { source_type?: string | null }).source_type !== "ai_generated" && nutshell) || articleLead(article, 330)}
       category={article.category}
       paperLine={paperLine}
       aiReviewStatus={(article as any).ai_review_status}
@@ -2182,11 +2156,11 @@ export default function BlogPost() {
 
       {/* Main layout */}
       <div className="mx-auto max-w-6xl px-5 py-5 pb-20 sm:py-8 lg:pb-12">
-        <div className={slideDeck || toc.length < 3 ? "" : railGrid}>
-          {!slideDeck && toc.length >= 3 && <ArticleRail items={toc.map((t) => ({ id: t.id, t: t.text }))} next={reading} here={article.title} about={{ title: article.title, course: article.category || "" }} />}
+        <div className={slideDeck || toc.length < 3 ? "topic-report" : articleGrid}>
+          {!slideDeck && toc.length >= 3 && <ArticleRail items={contents} next={reading} here={article.title} about={{ title: article.title, course: article.category || "" }} />}
           <article id="section-top" className={slideDeck ? "min-w-0" : "min-w-0"}>
             {toc.length < 3 && !slideDeck && <div className="mb-5"><QuestionIndex /></div>}
-            {!slideDeck && toc.length >= 3 && <Contents items={toc.map((t) => ({ id: t.id, t: t.text }))} className="mb-7" />}
+            {!slideDeck && toc.length >= 3 && <Contents items={contents} className="mb-7" />}
             <Countdown data={(article as any).countdown} />
             <PasswordGate
               enabled={(article as any).password_protected}
@@ -2203,7 +2177,6 @@ export default function BlogPost() {
             {!bandHero && heroEl}
 
             {plan && !slideDeck && <OutlineLine title={article.title || ""} year={yearOfCategory(article.category)} className="mb-4" />}
-            {article.slug && !/^\s*#{1,3}\s*key points/i.test(article.content || "") && <PageSummary id={`a:${article.slug}`} className="mb-6 max-sm:hidden [&_p:first-child]:text-sm [&_p:first-child]:normal-case [&_p:first-child]:tracking-normal" />}
             {!slideDeck && (article.content || "").length > 600 && <StudyTools className="mb-6 max-sm:[&>div:first-child]:-mx-5 max-sm:[&>div:first-child]:flex-nowrap max-sm:[&>div:first-child]:overflow-x-auto max-sm:[&>div:first-child]:px-5 max-sm:[&>div:first-child]:[scrollbar-width:none] max-sm:[&>div>div]:shrink-0 max-sm:[&>div>div]:flex-nowrap max-sm:[&_button]:shrink-0 max-sm:[&_button]:whitespace-nowrap" title={article.title || ""} path={buildBlogPath(article)} text={(article.content || "").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").slice(0, 6000)} articleId={article.id} category={article.category} onPaper={() => setPreviewOpen(true)} />}
 
             <HtmlEmbed data={(article as any).html_embed} position="top" />
@@ -2269,7 +2242,8 @@ export default function BlogPost() {
             )}
 
             {!isPastPaperPage && !(article as any).password_protected && (
-              <TopicPractice className="mt-14" name={pageTopic?.n ?? cleanMetaTitle(article)} mcqs={topicMcqs(pageTopic)} essays={[
+              <TopicPractice className="mt-14" name={pageTopic?.n ?? cleanMetaTitle(article)} mcqs={pagePractice} essays={[
+                ...practice.written,
                 ...[...essaySaqs, ...essayLaqs].map((q: any) => ({ q: q.question || "", a: q.model_answer || q.answer || "", marks: q.marks ?? null })),
                 ...topicEssays(pageTopic),
               ]} />
@@ -2309,7 +2283,7 @@ export default function BlogPost() {
               onClose={() => setPreviewOpen(false)}
             />
           ) : (
-            <ExamPreviewModal article={article} open={previewOpen} onClose={() => setPreviewOpen(false)} />
+            <ExamPreviewModal article={whole} open={previewOpen} onClose={() => setPreviewOpen(false)} />
           )}
         </div>
       </div>

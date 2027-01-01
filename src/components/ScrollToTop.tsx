@@ -56,9 +56,9 @@ export default function ScrollToTop() {
     // as the reader scrolls. The position recorded when the link was clicked is exact, so it wins over the saved one.
     const ret = getNoteReturn();
     const fromLink = Boolean(ret && ret.path === currentPath && (navigationType === "POP" || (state as { restore?: boolean } | null)?.restore));
-    // a page opened from an address or an outside link starts at the top; only a reload or the Back button returns to a position
+    // a page opened from an address or an outside link starts at the top; only the Back button returns to a position
     const load = typeof performance !== "undefined" ? (performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined)?.type : undefined;
-    const goingBack = firstEntry ? load === "reload" || load === "back_forward" : navigationType === "POP";
+    const goingBack = firstEntry ? load === "back_forward" : navigationType === "POP";
     const positions = readPositions();
     const savedY = positions[entryKey] ?? positions[currentPath] ?? 0;
     const target = fromLink && ret ? ret.y : goingBack ? savedY : 0;
