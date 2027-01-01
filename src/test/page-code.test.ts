@@ -7,7 +7,7 @@ describe("page code asked for at once", () => {
     const app = fs.readFileSync("src/App.tsx", "utf8");
     for (const [, modules] of PAGE_CODE as [string, string[]][]) for (const m of modules) {
       expect(fs.existsSync(m), m).toBe(true);
-      expect(app, m).toContain(`import("./pages/${m.split("/").pop()!.replace(".tsx", "")}")`);
+      expect(app, m).toContain(`import("./${m.slice(4).replace(".tsx", "")}")`);
     }
   });
   it("lists a page's files without those the main script already brings", () => {
