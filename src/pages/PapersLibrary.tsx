@@ -5,6 +5,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, ChevronDown, CloudUpload, FileText } from "lucide-react";
 import PageBand from "@/components/PageBand";
+import ExamCover from "@/components/ExamCover";
 import StickyRail from "@/components/StickyRail";
 import { iconFor } from "@/components/UnitTile";
 import { unitLabel } from "@/lib/unitGroups";
@@ -117,13 +118,16 @@ const joinPapers = (rows: ExamResource[]): Paper[] => {
 
 function PaperRow({ paper, showYear }: { paper: Paper; showYear: boolean }) {
   return (
-    <li className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-border/70 py-3.5">
-      <span className="min-w-0 flex-1 basis-64">
+    <li className="flex items-center gap-4 border-b border-border/70 py-4">
+      <ExamCover kind={TABS.find((t) => t.id === paper.tab)?.label.replace(/s$/, "").replace("End of semester", "Exam").replace("Written practice", "Written") ?? "Paper"} year={paper.sat} level={showYear && paper.year ? `Year ${paper.year}` : undefined} />
+      <span className="flex min-w-0 flex-1 flex-wrap items-center gap-x-6 gap-y-2">
+      <span className="min-w-0 flex-1 basis-56">
         <Link to={paper.parts[0].href} className="block text-base font-semibold leading-snug hover:text-primary">{paper.title}</Link>
         <span className="mt-0.5 block text-[13px] text-muted-foreground">{[TABS.find((t) => t.id === paper.tab)?.label.replace(/s$/, ""), showYear && paper.year ? `Year ${paper.year}` : "", paper.sat].filter(Boolean).join(" · ")}</span>
       </span>
       <span className="flex flex-wrap gap-2">
         {paper.parts.map((x) => <Link key={x.href} to={x.href} className="inline-flex h-9 items-center rounded-lg border border-border px-3 text-[13px] font-semibold hover:border-primary hover:text-primary">{x.label}</Link>)}
+      </span>
       </span>
     </li>
   );

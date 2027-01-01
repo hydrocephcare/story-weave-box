@@ -400,7 +400,7 @@ const AnimatedRoutes = () => {
             <Route path="/books/:shelf" element={<StudentRoute what="Books"><Books /></StudentRoute>} />
             <Route path="/books/:shelf/:subject" element={<StudentRoute what="Books"><Books /></StudentRoute>} />
             <Route path="/study-map/:system" element={<SignedInRoute><StudyMap /></SignedInRoute>} />
-            <Route path="/search" element={<SignedInRoute><RailLayout><GlobalSearch /></RailLayout></SignedInRoute>} />
+            <Route path="/search" element={<RailLayout><GlobalSearch /></RailLayout>} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/flashcards" element={<SignedInRoute><RailLayout><Flashcards /></RailLayout></SignedInRoute>} />

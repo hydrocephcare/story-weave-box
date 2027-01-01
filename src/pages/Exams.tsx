@@ -3,6 +3,7 @@ import { useAllYears, useMyYear } from "@/hooks/useMyYear";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import PageBand from "@/components/PageBand";
+import ExamCover from "@/components/ExamCover";
 import PictureRow, { CountTabs, MoreButton, rowGrid } from "@/components/PictureRow";
 import { usePictures } from "@/lib/pictures";
 import { siteRpc } from "@/lib/site-data";
@@ -109,7 +110,7 @@ export default function Exams() {
 
   const setYear = (y: number | null) => { const next = new URLSearchParams(params); next.set("year", y ? `Year ${y}` : "all"); setParams(next, { replace: true }); };
   const weekly = inYear.filter((r) => isWeekly(r.title, r.category)).length, past = inYear.filter((r) => r.kind === "past_paper").length;
-  const row = (r: CatalogRow) => <li key={r.id} className="min-w-0"><PictureRow to={setPath(r)} title={shortTitle(r.title, r.category)} picture={pictures?.(r.id) ?? null} iconFrom={`${examUnit(r.category)} ${r.title}`} detail={detail(r, plan && !year, plan)} /></li>;
+  const row = (r: CatalogRow) => <li key={r.id} className="min-w-0"><PictureRow to={setPath(r)} title={shortTitle(r.title, r.category)} picture={pictures?.(r.id) ?? null} iconFrom={`${examUnit(r.category)} ${r.title}`} detail={detail(r, plan && !year, plan)} cover={<ExamCover kind={isWeekly(r.title, r.category) ? "Weekly" : r.kind === "past_paper" ? "Past paper" : "Exam"} year={r.exam_year} questions={r.question_count} minutes={r.question_count} level={plan && examYear(r.category, r.title) ? `Year ${examYear(r.category, r.title)}` : undefined} />} /></li>;
   const h2 = "font-serif text-2xl font-bold";
   const n = (c: number, one: string) => `${c} ${one}${c === 1 ? "" : "s"}`;
 
@@ -140,7 +141,7 @@ export default function Exams() {
                 <section>
                   <h2 className={h2}>Full papers <span className="font-sans text-base font-normal text-muted-foreground">{fullPaperList.length}</span></h2>
                   <ul className={`mt-1 ${rowGrid}`}>
-                    {fullPaperList.slice(0, visible).map((p) => <li key={p.id} className="min-w-0"><PictureRow to={`/papers/${p.slug}`} title={shortTitle(p.title, p.category || "")} picture={pictures?.(p.id) ?? null} iconFrom={`${p.category} ${p.title}`} detail={[p.academic_year ? `Year ${p.academic_year}` : "", p.exam_type, p.exam_year, p.mcqs?.length ? n(p.mcqs.length, "MCQ") : "", n((p.essay_questions?.length || 0) + (p.short_answer_questions?.length || 0) + (p.long_answer_questions?.length || 0), "written question")].filter(Boolean).join(" · ")} /></li>)}
+                    {fullPaperList.slice(0, visible).map((p) => <li key={p.id} className="min-w-0"><PictureRow to={`/papers/${p.slug}`} title={shortTitle(p.title, p.category || "")} cover={<ExamCover kind={p.exam_type || "Full paper"} year={p.exam_year} questions={(p.mcqs?.length || 0) + (p.essay_questions?.length || 0) + (p.short_answer_questions?.length || 0) + (p.long_answer_questions?.length || 0)} minutes={p.duration_minutes || undefined} />} iconFrom={`${p.category} ${p.title}`} detail={[p.academic_year ? `Year ${p.academic_year}` : "", p.exam_type, p.exam_year, p.mcqs?.length ? n(p.mcqs.length, "MCQ") : "", n((p.essay_questions?.length || 0) + (p.short_answer_questions?.length || 0) + (p.long_answer_questions?.length || 0), "written question")].filter(Boolean).join(" · ")} /></li>)}
                   </ul>
                 </section>
               )}

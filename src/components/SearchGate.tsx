@@ -16,7 +16,7 @@ export default function SearchGate() {
   const requireAccount = useCallback(() => {
     if (loading) return false;
     if (user) return true;
-    navigate("/login?redirect=%2Fsearch");
+    navigate("/search"); // a guest searches on the page, which shows the first results of every kind
     return false;
   }, [loading, user?.id, navigate]);
   useEffect(() => {
