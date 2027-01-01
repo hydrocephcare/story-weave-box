@@ -1456,6 +1456,8 @@ export default function BlogPost() {
   const nutshell = usePageSummary(article?.slug ? `a:${article.slug}` : "");
   const pictures = useOwnPictures("article", article?.id);
   const [notFound, setNotFound] = useState(false);
+  // a note that was merged into another page: the server knows the new address, so a link inside the site goes there too
+  useEffect(() => { if (notFound) void fetch(window.location.pathname, { method: "HEAD" }).then((r) => { if (r.redirected && new URL(r.url).pathname !== window.location.pathname) window.location.replace(r.url); }, () => undefined); }, [notFound]);
   const [isOffline, setIsOffline] = useState(typeof navigator !== "undefined" ? !navigator.onLine : false);
   const [suggestion, setSuggestion] = useState<{ id: string; title: string; path: string } | null>(null);
   const [loading, setLoading] = useState(true);
