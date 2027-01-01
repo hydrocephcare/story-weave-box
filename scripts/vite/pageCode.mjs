@@ -1,6 +1,10 @@
 // The app loads each page's own code only after the main script has started, one wait after another. For the pages most people open first,
 // this puts a tiny script in the HTML head that asks for that code at once. The file names come from the finished build.
+// A third part, when there is one, names the site: the front page of a subdomain is another page than that of www.
 export const PAGE_CODE = [
+  ["^/$", ["src/pages/health/HealthHub.tsx"], "^health\\."],
+  ["^/$", ["src/pages/next/NextHome.tsx"], "^pulse\\."],
+  ["^/$", ["src/pages/CoursesHome.tsx"], "^courses\\."],
   ["^/$", ["src/pages/Index.tsx"]],
   ["^/topic/[^/]+$", ["src/pages/TopicPage.tsx"]],
   ["^/topics$", ["src/pages/TopicsIndex.tsx"]],
@@ -14,6 +18,13 @@ export const PAGE_CODE = [
   ["^/papers$", ["src/pages/PapersLibrary.tsx"]],
   ["^/mcqs$", ["src/pages/McqHub.tsx"]],
   ["^/exam-revision$", ["src/pages/ExamRevisionHub.tsx"]],
+  ["^/health$", ["src/pages/health/HealthHub.tsx"]],
+  ["^/conditions(/[^/]+)?$", ["src/pages/health/Conditions.tsx"]],
+  ["^/(symptom-checker|symptoms(/[^/]+)?)$", ["src/pages/health/Symptoms.tsx"]],
+  ["^/pulse$", ["src/pages/next/NextHome.tsx"]],
+  ["^/courses$", ["src/pages/CoursesHome.tsx"]],
+  ["^/opportunities/[^/]+$", ["src/pages/next/OpportunityPage.tsx"]],
+  ["^/health-groups$", ["src/pages/next/HealthGroups.tsx"]],
 ];
 
 /** Every file a page needs, apart from those the main script already brings. */
@@ -36,12 +47,12 @@ export function pageCode() {
       handler(html, { bundle }) {
         if (!bundle) return html;
         const files = [], rows = [];
-        for (const [address, modules] of PAGE_CODE) {
+        for (const [address, modules, site] of PAGE_CODE) {
           const found = filesFor(bundle, modules);
           if (!found.length) { console.warn(`[page-code] no built file for ${modules.join(", ")}`); continue; }
-          rows.push([address, found.map((f) => { if (!files.includes(f)) files.push(f); return files.indexOf(f); })]);
+          rows.push([address, found.map((f) => { if (!files.includes(f)) files.push(f); return files.indexOf(f); }), ...(site ? [site] : [])]);
         }
-        const code = `(function(){try{var f=${JSON.stringify(files)},r=${JSON.stringify(rows)},p=location.pathname.replace(/(.)\\/+$/,"$1");r.some(function(x){if(!new RegExp(x[0]).test(p))return false;x[1].forEach(function(i){var l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="";l.href=${JSON.stringify(base)}+f[i];document.head.appendChild(l)});return true})}catch(e){}})()`;
+        const code = `(function(){try{var f=${JSON.stringify(files)},r=${JSON.stringify(rows)},p=location.pathname.replace(/(.)\\/+$/,"$1");r.some(function(x){if(!new RegExp(x[0]).test(p)||(x[2]&&!new RegExp(x[2]).test(location.hostname)))return false;x[1].forEach(function(i){var l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="";l.href=${JSON.stringify(base)}+f[i];document.head.appendChild(l)});return true})}catch(e){}})()`;
         return { html, tags: [{ tag: "script", attrs: { id: "page-code" }, children: code, injectTo: "head" }] };
       },
     },
