@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Bookmark, Menu, Plus, X } from "lucide-react";
+import { Bookmark, Menu, Plus, Search, X } from "lucide-react";
 import { studySite } from "@/components/health/HealthFrame";
+import { MAIN } from "@/lib/hosts.js";
 import { KINDS } from "@/next/rules.js";
 import { useMe } from "@/next/data";
 import { cn } from "@/lib/utils";
@@ -21,6 +22,7 @@ export function NextHeader() {
         <nav aria-label="OmpathPulse" className="ml-8 hidden items-center gap-1 lg:flex">{LINKS.map(([to, l]) => <Link key={to} to={to} aria-current={pathname === to ? "page" : undefined} className={cn("rounded-full px-3.5 py-2 text-[0.9375rem] font-semibold", pathname === to ? "bg-foreground text-background" : "text-foreground/80 hover:bg-foreground/[0.06]")}>{l}</Link>)}</nav>
         <div className="ml-auto flex items-center gap-1 sm:gap-3">
           <a href={studySite} className="hidden px-2 text-[0.9375rem] font-semibold text-foreground/80 hover:text-primary xl:block">Study</a>
+          <a href={`${MAIN}/search`} aria-label="Search everything" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-foreground/80 hover:bg-foreground/[0.06] hover:text-primary"><Search className="h-5 w-5" aria-hidden /></a>
           {savedLink}
           <Link to="/add-opportunity" className="hidden h-10 items-center gap-1.5 rounded-full bg-[hsl(var(--highlight))] px-4 text-[0.9375rem] font-bold text-slate-900 hover:brightness-105 sm:inline-flex"><Plus className="h-4 w-4" aria-hidden />Add one</Link>
           <button type="button" aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} onClick={() => setMenu((o) => !o)} className="-mr-2 flex h-11 w-11 items-center justify-center rounded-full lg:hidden">{menu ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}</button>

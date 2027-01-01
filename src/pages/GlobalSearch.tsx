@@ -118,7 +118,8 @@ export default function GlobalSearch() {
   const [contentType, setContentType] = useState(params.get("type") || "");
   const opts = useMemo(() => ({ year: year || undefined, contentType: contentType || undefined }), [year, contentType]);
   const { hits, related, loading, deepLoading, searched, parsed } = useSmartSearch(deferredQuery, opts);
-  const groups = useMemo(() => groupSiteHits(hits), [hits]);
+  // the kind of result that fits best stands first: a search for a scholarship opens with the scholarships
+  const groups = useMemo(() => { const g = groupSiteHits(hits), best = (x: { rows: SiteHit[] }) => Math.max(...x.rows.map((r) => r.score)); return g.map((x, i) => ({ x, v: best(x) - i * 3 })).sort((a, b) => b.v - a.v).map(({ x }) => x); }, [hits]);
   const topicIndex = useTopicIndex();
   // Literal query has priority. Parsed intent is only a fallback and must still resolve to a real published topic.
   const literalTopicHits = useMemo(() => {
@@ -163,8 +164,8 @@ export default function GlobalSearch() {
       <form onSubmit={onSubmit} role="search">
         <PageBand
           title="Search"
-          lead="Notes and the text inside them, questions, past papers, files and topic pages."
-          search={{ value: q, onChange: setQ, placeholder: "Try TB, anaemia or MBMM3333", id: "global-search-input", inputRef: box }}
+          lead="Topics, notes, questions, health news, medicines, past papers and events, all in one place."
+          search={{ value: q, onChange: setQ, placeholder: "Try malaria, anaemia or scholarship", id: "global-search-input", inputRef: box }}
           tabs={[{ value: null, label: "All years" }, ...YEARS.map((y) => ({ value: y, label: `Year ${y}` }))]}
           tab={year ? Number(year) : null}
           onTab={(v) => setYear(v ? String(v) : "")}

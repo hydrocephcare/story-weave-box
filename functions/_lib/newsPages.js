@@ -89,7 +89,7 @@ export function questionsSitemap(rows) {
   const alt = (a, b) => `<xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}/questions/${esc(a)}"/><xhtml:link rel="alternate" hreflang="sw" href="${ORIGIN}/maswali/${esc(b)}"/>`;
   const slugs = new Set(en.map((r) => r.slug));
   const one = (r, home, a, b) => `<url><loc>${ORIGIN}${home}/${esc(r.slug)}</loc>${mod([r])}${r.cover_image_url ? `<image:image><image:loc>${esc(r.cover_image_url)}</image:loc></image:image>` : ""}${a && b ? alt(a, b) : ""}</url>`;
-  const lists = (list, home, groups) => `<url><loc>${ORIGIN}${home}</loc>${mod(list)}</url>${Object.keys(groups).map((g) => [g, list.filter((r) => readNewsTags(r.tags)?.group === g)]).filter(([, l]) => l.length).map(([g, l]) => `<url><loc>${ORIGIN}${home}?about=${g}</loc>${mod(l)}</url>`).join("")}`;
+  const lists = (list, home, groups) => `<url><loc>${ORIGIN}${home}</loc>${mod(list)}</url>${Object.keys(groups).map((g) => [g, list.filter((r) => readNewsTags(r.tags)?.group === g)]).filter(([, l]) => l.length > 2).map(([g, l]) => `<url><loc>${ORIGIN}${home}?about=${g}</loc>${mod(l)}</url>`).join("")}`;
   return `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">${lists(en, "/questions", QUESTION_GROUPS)}${sw.length ? lists(sw, "/maswali", KISWAHILI_GROUPS) : ""}${HEALTH_PATHS.map((p) => `<url><loc>${ORIGIN}${p}</loc></url>`).join("")}${en.map((r) => one(r, "/questions", r.slug, twin.get(r.slug))).join("")}${sw.map((r) => { const of = readNewsTags(r.tags)?.of; return one(r, "/maswali", slugs.has(of) ? of : "", r.slug); }).join("")}</urlset>`;
 }
 

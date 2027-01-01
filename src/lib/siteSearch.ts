@@ -7,12 +7,13 @@ import { supabase } from "@/integrations/supabase/client";
 import { flattenDrive, loadDriveIndex, loadDriveNotes } from "@/lib/driveNotes";
 import { queryTerms } from "@/lib/queryTerms";
 import { buildBlogPath } from "@/lib/store";
+import { everywhere } from "@/lib/everywhere";
 import { globalSearch, type SearchFilters } from "@/lib/search";
 import { loadLibrary, type LibraryNode } from "@/lib/libraryData";
 import { libraryPath, prettyTitle } from "@/lib/libraryMeta";
 import { loadSiteConfig } from "@/lib/siteConfig";
 
-export type HitGroup = "Notes" | "Library files" | "Outline topics" | "MCQs & flashcards" | "Units" | "Pages" | "Stories";
+export type HitGroup = "Notes" | "Library files" | "Outline topics" | "MCQs & flashcards" | "Units" | "Pages" | "Stories" | "Symptoms, conditions and medicines" | "Health news" | "Health questions" | "Events and opportunities";
 export interface SiteHit {
   key: string;
   group: HitGroup;
@@ -23,7 +24,7 @@ export interface SiteHit {
   snippet?: string;
   kind: string;
 }
-export const GROUP_ORDER: HitGroup[] = ["Notes", "Library files", "Outline topics", "Units", "MCQs & flashcards", "Pages", "Stories"];
+export const GROUP_ORDER: HitGroup[] = ["Symptoms, conditions and medicines", "Notes", "MCQs & flashcards", "Health news", "Health questions", "Events and opportunities", "Library files", "Outline topics", "Units", "Pages", "Stories"];
 
 /** Words to match and highlight: lower-cased, 2+ characters. */
 export { queryTerms };
@@ -222,7 +223,7 @@ export async function siteSearch(query: string, opts: SiteSearchOptions = {}): P
   const yearNum = Number(String(opts.year ?? "").match(/\d+/)?.[0]) || null;
   const filters: SearchFilters = { year: opts.year || undefined, contentType: opts.contentType || undefined };
 
-  const [db, files] = await Promise.all([dbHits(query, filters), opts.contentType ? Promise.resolve([] as SiteHit[]) : fileHits(q, terms, yearNum)]);
+  const [db, rest, files] = await Promise.all([dbHits(query, filters), opts.contentType || yearNum ? Promise.resolve([] as SiteHit[]) : everywhere(query, terms), opts.contentType ? Promise.resolve([] as SiteHit[]) : fileHits(q, terms, yearNum)]);
   const local = opts.contentType ? [] : [...outlineHits(q, terms), ...pageHits(q, terms)].filter((h) => !yearNum || !/Year \d/.test(h.subtitle) || h.subtitle.includes(`Year ${yearNum}`));
   let deep: SiteHit[] = [];
   if (opts.deep) deep = await contentHits(query, terms, new Set(db.hits.map((h) => h.key)), yearNum);
@@ -230,7 +231,7 @@ export async function siteSearch(query: string, opts: SiteSearchOptions = {}): P
   const seen = new Set<string>();
   const prefer = opts.prefer && opts.prefer >= 1 && opts.prefer <= 6 ? opts.prefer : null;
   const boost = (h: SiteHit) => (prefer && new RegExp(`Year ${prefer}\\b`).test(h.subtitle) ? 14 : 0);
-  const hits = [...db.hits, ...deep, ...files, ...local].filter((h) => (seen.has(h.key) ? false : (seen.add(h.key), true))).map((h) => ({ ...h, score: h.score + boost(h) })).sort((a, b) => b.score - a.score);
+  const hits = [...db.hits, ...deep, ...rest, ...files, ...local].filter((h) => (seen.has(h.key) ? false : (seen.add(h.key), true))).map((h) => ({ ...h, score: h.score + boost(h) })).sort((a, b) => b.score - a.score);
   return { hits, related: db.related };
 }
 

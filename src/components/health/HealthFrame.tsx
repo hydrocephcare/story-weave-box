@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, Search, X } from "lucide-react";
 import { HEALTH_PAGES } from "@/health/pages.js";
 import { whatsapp } from "@/health/contact.js";
 import { MAIN } from "@/lib/hosts.js";
@@ -48,6 +48,7 @@ export function HealthHeader() {
           </div>
         </nav>
         <div className="ml-auto flex items-center gap-2 sm:gap-5">
+          <a href={`${MAIN}/search`} aria-label="Search everything" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-foreground/80 hover:bg-foreground/[0.06] hover:text-primary"><Search className="h-5 w-5" aria-hidden /></a>
           <SignIn className="text-[0.9375rem] font-semibold text-foreground/80 hover:text-primary max-sm:hidden" />
           <a href={studySite} className="hidden text-[0.9375rem] font-semibold text-foreground/80 hover:text-primary md:block">For students</a>
           <Link to="/get-help" className="inline-flex h-9 items-center rounded-lg bg-[#b3261e] px-3.5 text-[0.9375rem] font-bold text-white transition-colors hover:bg-[#8c1d18]">Emergency</Link>
