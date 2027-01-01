@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { ChevronDown, ExternalLink, Globe2 } from "lucide-react";
+import LocalAlerts from "@/components/health/LocalAlerts";
 import NearYou from "@/components/health/NearYou";
 import { More, h2, wrap } from "@/components/health/HealthShell";
 import { LeadStory, NewsLine, NewsRow, NewsTile } from "@/components/news/NewsCard";
 import { useCountry } from "@/health/country";
 import { outbreaksNow } from "@/lib/healthNow.js";
 import { REGIONS, isFrom, newsAge, useFeed, type News as Report } from "@/lib/news";
+import { forReader } from "@/lib/forReader.js";
 import { newsHead } from "@/lib/newsHead.js";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 import { cn } from "@/lib/utils";
@@ -76,17 +78,17 @@ function PlaceNews({ place, name, own, world }: { place: string; name: string; o
 }
 
 /** The front page: the latest first, then a section for each thing readers come for. No story stands on it twice. */
-function Front({ list, end }: { list: Report[]; end: boolean }) {
-  const mine = placeNamed(useCountry().name)?.name ?? "";
+function Front({ list: every, end }: { list: Report[]; end: boolean }) {
+  const mine = placeNamed(useCountry().name)?.name ?? "", list = useMemo(() => forReader(every, mine, 12) as Report[], [every, mine]);
   const s = useMemo(() => {
     const used = new Set<Report>(), take = (test: (n: Report) => boolean, max: number, least = 1) => { const got = list.filter((n) => !used.has(n) && test(n)).slice(0, max); if (got.length < least) return []; got.forEach((n) => used.add(n)); return got; };
     const event = (n: Report) => ["kenya", "africa", "world"].includes(n.info.section);
     // the first stories come from different places, so that no single country fills the top
     const top: Report[] = [], seen = new Map<string, number>();
     const first = mine ? list.find((n) => event(n) && isFrom(n, mine)) : undefined;
-    for (const n of [...(first ? [first] : []), ...list.filter((x) => event(x) && x !== first)]) { const p = n.info.section === "kenya" ? "Kenya" : ""; if (p && (seen.get(p) ?? 0) >= 2) continue; seen.set(p, (seen.get(p) ?? 0) + 1); top.push(n); if (top.length === 6) break; }
+    for (const n of [...(first ? [first] : []), ...list.filter((x) => event(x) && x !== first)]) { const p = n.info.section === "kenya" ? "Kenya" : ""; if (p && (seen.get(p) ?? 0) >= (p === mine ? 4 : 2)) continue; seen.set(p, (seen.get(p) ?? 0) + 1); top.push(n); if (top.length === 6) break; }
     top.forEach((n) => used.add(n));
-    const home = mine ? take((n) => isFrom(n, mine), 3, 3) : [];
+    const home = mine ? take((n) => isFrom(n, mine), 6, 3) : [];
     const study = take((n) => event(n) && STUDY.test(n.title), 4, 3);
     const regions = Object.keys(REGIONS).map((id) => ({ id, list: take((n) => event(n) && isFrom(n, id), 4) })).filter((r) => r.list.length > 1);
     if (regions.length < 2) regions.forEach((r) => r.list.forEach((n) => used.delete(n)));
@@ -96,7 +98,7 @@ function Front({ list, end }: { list: Report[]; end: boolean }) {
   return (
     <>
       <div className={cn(wrap, "pb-8")}><Top list={s.top} /></div>
-      <div className="hx-soft py-9 sm:py-12"><NearYou most={4} className={wrap} /></div>
+      <div className="hx-soft py-9 sm:py-12"><NearYou most={4} className={wrap} /><LocalAlerts className={cn(wrap, "pt-10")} /></div>
       {s.home.length > 0 && <Block title={`Health news from ${mine}`} to={toPlace(mine)}><Tiles list={s.home} /></Block>}
       {s.study.length > 0 && <Block title="New research and treatments"><Tiles list={s.study} four /></Block>}
       {s.regions.length > 1 && <Block soft title="By region"><div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">{s.regions.map((r) => <div key={r.id}><h3 className="border-b hx-line pb-2"><Link to={toPlace(r.id)} className="text-base font-bold text-primary hover:underline">{REGIONS[r.id]}</Link></h3><div className="divide-y divide-foreground/10">{r.list.map((n) => <NewsLine key={n.id} item={n} />)}</div></div>)}</div></Block>}

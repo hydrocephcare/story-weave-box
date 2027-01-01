@@ -8,6 +8,8 @@ import { useSmartSearch } from "@/hooks/useSmartSearch";
 import { groupSiteHits, type SiteHit } from "@/lib/siteSearch";
 import { CONTENT_TYPES } from "@/lib/academic";
 import { useAccess } from "@/lib/access";
+import { useAuth } from "@/hooks/useAuth";
+import { signInAt } from "@/lib/member";
 import { askable, cachedAnswer, FREE_PER_DAY, streamQuickAnswer, usedToday } from "@/lib/quickAnswer";
 import { Answer } from "@/components/ai/AnswerText";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -118,7 +120,8 @@ export default function GlobalSearch() {
   const [contentType, setContentType] = useState(params.get("type") || "");
   const opts = useMemo(() => ({ year: year || undefined, contentType: contentType || undefined }), [year, contentType]);
   const { hits, related, loading, deepLoading, searched, parsed } = useSmartSearch(deferredQuery, opts);
-  const groups = useMemo(() => groupSiteHits(hits), [hits]);
+  // the kind of result that fits best stands first: a search for a scholarship opens with the scholarships
+  const groups = useMemo(() => { const g = groupSiteHits(hits), best = (x: { rows: SiteHit[] }) => Math.max(...x.rows.map((r) => r.score)); return g.map((x, i) => ({ x, v: best(x) - i * 3 })).sort((a, b) => b.v - a.v).map(({ x }) => x); }, [hits]);
   const topicIndex = useTopicIndex();
   // Literal query has priority. Parsed intent is only a fallback and must still resolve to a real published topic.
   const literalTopicHits = useMemo(() => {
@@ -151,6 +154,7 @@ export default function GlobalSearch() {
     if (searchSubmitVersion === 0 || !term || term.length < 2 || !searched || loading || deferredQuery.trim() !== term) return;
     void trackEngagement("search", { query: term, results_count: hits.length });
   }, [searchSubmitVersion, asked, searched, loading, deferredQuery, hits.length]);
+  const { user, loading: checking } = useAuth(), guest = !user && !checking, toSignIn = signInAt(`/search?q=${encodeURIComponent(q.trim())}`);
   const hasFilters = year || contentType;
   const pictures = usePictures("topic");
   const [only, setOnly] = useState("");
@@ -163,8 +167,8 @@ export default function GlobalSearch() {
       <form onSubmit={onSubmit} role="search">
         <PageBand
           title="Search"
-          lead="Notes and the text inside them, questions, past papers, files and topic pages."
-          search={{ value: q, onChange: setQ, placeholder: "Try TB, anaemia or MBMM3333", id: "global-search-input", inputRef: box }}
+          lead="Topics, notes, questions, health news, medicines, past papers and events, all in one place."
+          search={{ value: q, onChange: setQ, placeholder: "Try malaria, anaemia or scholarship", id: "global-search-input", inputRef: box }}
           tabs={[{ value: null, label: "All years" }, ...YEARS.map((y) => ({ value: y, label: `Year ${y}` }))]}
           tab={year ? Number(year) : null}
           onTab={(v) => setYear(v ? String(v) : "")}
@@ -203,7 +207,7 @@ export default function GlobalSearch() {
             {parsed && searched && ((parsed.topic && parsed.topic.toLowerCase() !== q.trim().toLowerCase()) || parsed.year) && (
               <p className="mb-6 text-sm text-muted-foreground">Showing results for <strong className="text-foreground">{parsed.topic}</strong>{parsed.year && !year ? <> in <strong className="text-foreground">Year {parsed.year}</strong></> : null}</p>
             )}
-            <QuickAnswer q={asked} hits={hits} ready={searched && !loading} matchedTopic={topicHits[0] ?? null} topicIndex={topicIndex} />
+            {user && <QuickAnswer q={asked} hits={hits} ready={searched && !loading} matchedTopic={topicHits[0] ?? null} topicIndex={topicIndex} />}
             {loading && !hits.length ? (
               <div className="space-y-8">{[1, 2].map((g) => <div key={g}><Skeleton className="mb-3 h-7 w-40" /><Skeleton className="mb-2 h-5 w-full" /><Skeleton className="mb-2 h-5 w-5/6" /></div>)}</div>
             ) : searched && hits.length === 0 ? (
@@ -217,7 +221,7 @@ export default function GlobalSearch() {
                   <section key={group}>
                     <h2 className="font-serif text-2xl font-bold text-foreground">{group}</h2>
                     <ul className="mt-2 grid gap-x-12 border-t border-border md:grid-cols-2">
-                      {rows.slice(0, only === group ? 40 : 8).map((h) => (
+                      {rows.slice(0, guest ? 3 : only === group ? 40 : 8).map((h) => (
                         <li key={h.key} className="border-b border-border">
                           <Link to={h.href} data-no-peek={h.href.startsWith("/topic/") ? "" : undefined} className="group flex min-w-0 items-start gap-3 py-3.5">
                             <span className="mt-0.5 shrink-0 text-primary"><HitIcon hit={h} /></span>
@@ -230,7 +234,8 @@ export default function GlobalSearch() {
                         </li>
                       ))}
                     </ul>
-                    {only !== group && rows.length > 8 && <button type="button" onClick={() => { setOnly(group); scrollTo({ top: 0 }); }} className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">All {rows.length} in {group} <ArrowRight className="h-4 w-4" aria-hidden /></button>}
+                    {guest && rows.length > 3 && <a href={toSignIn} className="mt-3 inline-flex min-h-[2.75rem] items-center gap-1.5 text-base font-semibold text-primary hover:underline">Sign in to see all {rows.length} <ArrowRight className="h-4 w-4" aria-hidden /></a>}
+                    {!guest && only !== group && rows.length > 8 && <button type="button" onClick={() => { setOnly(group); scrollTo({ top: 0 }); }} className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">All {rows.length} in {group} <ArrowRight className="h-4 w-4" aria-hidden /></button>}
                   </section>
                 ))}
                 {deepLoading && <p className="text-sm text-muted-foreground">Still searching inside the notes…</p>}

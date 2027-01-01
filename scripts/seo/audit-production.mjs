@@ -107,7 +107,7 @@ for (const sitemapUrl of sitemapUrls) {
 const normalizedEntries = all.map((entry) => ({ url: normalize(entry.url), source: entry.source }));
 const unique = [...new Set(normalizedEntries.map((entry) => entry.url))];
 for (const url of unique) {
-  if (!["www", "health", "courses"].some((h) => new URL(url).hostname === `${h}.ompathstudy.com`)) errors.push(fail(`Unexpected sitemap host: ${url}`));
+  if (!["www", "health", "courses", "pulse"].some((h) => new URL(url).hostname === `${h}.ompathstudy.com`)) errors.push(fail(`Unexpected sitemap host: ${url}`));
 }
 if (!unique.length) throw new Error("No page URLs were found in the declared sitemaps");
 const byUrl = new Map();

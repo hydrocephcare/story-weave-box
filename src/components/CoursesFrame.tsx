@@ -1,4 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
+import { Search } from "lucide-react";
 import { MAIN } from "@/lib/hosts.js";
 import { SECTIONS } from "@/lib/sections";
 import { cn } from "@/lib/utils";
@@ -11,8 +12,9 @@ export function CoursesHeader() {
   return (
     <header className="site-frame sticky top-0 z-40 bg-background/90 backdrop-blur-lg">
       <div className={cn(wrap, "flex h-14 items-center gap-6")}>
-        <Link to="/courses" className="flex shrink-0 items-center gap-2.5" aria-label="OmpathCampus"><img src="/brand/mark-light.png" alt="" width="40" height="40" className="h-9 w-auto dark:hidden" /><img src="/brand/mark-dark.png" alt="" width="40" height="40" className="hidden h-9 w-auto dark:block" /><span className="brand-word text-[1.1rem] leading-none text-[#0b2a5b] dark:text-white">Ompath<span className="text-[#0f8f82] dark:text-[#5eead4]">Campus</span></span></Link>
+        <Link to="/courses" className="flex shrink-0 items-center gap-2.5" aria-label="OmpathAcademy"><img src="/brand/mark-light.png" alt="" width="40" height="40" className="h-9 w-auto dark:hidden" /><img src="/brand/mark-dark.png" alt="" width="40" height="40" className="hidden h-9 w-auto dark:block" /><span className="brand-word text-[1.1rem] leading-none text-[#0b2a5b] dark:text-white">Ompath<span className="text-[#0f8f82] dark:text-[#5eead4]">Academy</span></span></Link>
         <a href={`${MAIN}/`} className="ml-auto shrink-0 text-base font-semibold text-foreground/75 hover:text-foreground sm:text-[1.0625rem]">Health courses</a>
+        <a href={`${MAIN}/search`} aria-label="Search everything" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-foreground/80 hover:bg-foreground/[0.06] hover:text-primary"><Search className="h-5 w-5" aria-hidden /></a>
       </div>
       <nav aria-label="Courses" className={cn(wrap, "flex gap-5 overflow-x-auto border-b hx-line [scrollbar-width:none]")}>{COURSES.map((s) => { const on = pathname === `/${s.slug}` || pathname.startsWith(`/${s.slug}/`); return <Link key={s.slug} to={`/${s.slug}`} aria-current={on ? "page" : undefined} className={cn("-mb-px shrink-0 whitespace-nowrap border-b-[3px] pb-3 pt-1 text-[1.0625rem] font-semibold", on ? "border-primary text-primary" : "border-transparent text-foreground/70 hover:text-foreground")}>{SHORT[s.slug] ?? s.name}</Link>; })}</nav>
     </header>

@@ -68,7 +68,7 @@ const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.
 
 const outcome = stage("New topic pages");
 // A free AI key is often busy for a minute only. The whole queue pauses then, and stops only when the pauses do not help or the site's own daily cap is reached.
-let pauses = 0, resumeAt = 0;
+let pauses = 0, resumeAt = 0, crowded = 0;
 const PAUSES = Number(process.env.TOPIC_PAUSES || 12);
 const waitTurn = async () => { while (Date.now() < resumeAt) await new Promise((r) => setTimeout(r, 1000)); };
 let done = 0, skipped = 0, failed = 0, next = 0, stopQueue = false;
@@ -94,6 +94,8 @@ async function worker() {
           if (!page) lastError = "AI provider returned no reviewed page";
         } catch (e) {
           lastError = e instanceof Error ? e.message : String(e);
+          // Our own server answers with a web page when it is overloaded or being renewed. All three writers wait half a minute; the topic keeps its three tries.
+          if (/HTTP 5\d\d \[\s*<(!DOCTYPE|html)/i.test(lastError) && crowded < 40) { crowded++; if (Date.now() >= resumeAt) { resumeAt = Date.now() + 30_000; console.log(`The site is busy, waiting 30 seconds (${crowded} of 40)`); } attempt--; continue; }
           // Someone else is writing this page. Asking again at once cannot help: go to the next topic.
           if (/already_generating|same_subject_as/.test(lastError)) break;
           if (/AI_BUSY|\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|daily_cap/i.test(lastError)) {

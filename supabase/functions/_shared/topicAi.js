@@ -933,6 +933,8 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
   const words = (x) => String(x ?? "").split(/\s+/).filter(Boolean).length;
   // Each part is checked on its own, so only a weak part is written again instead of the whole page.
   const weak = (part, json) => {
+    // a list sent as one text or as an object is made a list again, so that one odd answer never stops the page
+    for (const k of ["exam", "faq", "mcqs", "saqs", "essays", "sections"]) if (json && json[k] != null && !Array.isArray(json[k])) json[k] = typeof json[k] === "string" ? json[k].split(/\n+/).map((x) => x.replace(/^\s*(?:[-*]|\d+[.)])\s*/, "").trim()).filter(Boolean) : typeof json[k] === "object" ? Object.values(json[k]) : [];
     if (part[0] === "S") {
       // one section sent without its list is still a section
       if (!json.sections && json.h && (json.b || json.t)) json.sections = [json];

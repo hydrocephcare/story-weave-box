@@ -6,10 +6,10 @@ import PictureThumb from "@/components/PictureThumb";
 import { cn } from "@/lib/utils";
 
 /** One line of a list anywhere on the site: its own picture, the full title, what it is. */
-export default function PictureRow({ to, title, detail, picture = null, iconFrom, end, className }: { to: string; title: string; detail?: ReactNode; picture?: Picture | null; iconFrom?: string; end?: ReactNode; className?: string }) {
+export default function PictureRow({ to, title, detail, picture = null, iconFrom, cover, end, className }: { to: string; title: string; detail?: ReactNode; picture?: Picture | null; iconFrom?: string; /** stands in place of the small picture */ cover?: ReactNode; end?: ReactNode; className?: string }) {
   return (
     <Link to={to} className={cn("group flex h-full items-center gap-3.5 border-b border-border py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary", className)}>
-      <PictureThumb picture={picture} title={iconFrom ?? title} className="h-14 w-14" />
+      {cover ?? <PictureThumb picture={picture} title={iconFrom ?? title} className="h-14 w-14" />}
       <span className="min-w-0 flex-1">
         <span className="block text-[15px] font-semibold leading-snug text-foreground group-hover:text-primary">{title}</span>
         {detail && <span className="mt-0.5 block text-[13px] leading-snug text-muted-foreground">{detail}</span>}

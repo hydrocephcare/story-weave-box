@@ -2,10 +2,12 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronDown, ExternalLink } from "lucide-react";
 import HealthShell, { CountryPick, More, Part } from "@/components/health/HealthShell";
+import LocalAlerts from "@/components/health/LocalAlerts";
 import { NewsTile } from "@/components/news/NewsCard";
 import { useCountry } from "@/health/country";
 import { nearby } from "@/health/nearby.js";
 import { KNOWN, isAbout, readOutbreaks } from "@/health/outbreaks.js";
+import { nearness } from "@/lib/forReader.js";
 import { QUESTIONS_CATEGORY, newsDate, newsPath, useNews } from "@/lib/news";
 
 type Pair = [string, string];
@@ -21,10 +23,11 @@ export default function Outbreaks() {
   const [read, setList] = useState<Outbreak[] | null>(null), [failed, setFailed] = useState(false), country = useCountry(), list = useMemo(() => read && (nearby(read, country.name) as Outbreak[]), [read, country.name]);
   const news = useNews(200), answers = useNews(1000, QUESTIONS_CATEGORY);
   useEffect(() => { let on = true; readOutbreaks().then((l) => { if (on) setList(l as Outbreak[]); }, () => { if (on) { setList([]); setFailed(true); } }); return () => { on = false; }; }, []);
-  const latest = (news ?? []).filter((n) => (list?.length ? list : DISEASES.map((k) => ({ known: k, name: k.name }))).some((o) => isAbout(o, n.title))).slice(0, 3);
+  const latest = (news ?? []).filter((n) => nearness(n, country.name) < 2).sort((a, b) => nearness(a, country.name) - nearness(b, country.name)).filter((n) => (list?.length ? list : DISEASES.map((k) => ({ known: k, name: k.name }))).some((o) => isAbout(o, n.title))).slice(0, 3);
   const now = new Set((list ?? []).map((o) => o.id)), others = DISEASES.filter((k) => !now.has(k.id)), here = country.id ? (list ?? []).filter((o) => o.reports.some((r) => r.place.toLowerCase().includes(country.name.toLowerCase()))) : [];
   return (
     <HealthShell path="/outbreaks" about="an outbreak" title="Outbreaks right now" lead="What the World Health Organization has reported in the last 90 days, and how to stay safe." hero={<div className="flex flex-wrap items-center gap-x-5 gap-y-4"><CountryPick light label="Your country" />{list && !failed && country.id && <p className="text-[1.0625rem] font-semibold">{here.length ? <>WHO has named {country.name} for {here.map((o, i) => <span key={o.id}>{i > 0 && ", "}<a href={`#${o.id}`} className="underline underline-offset-4">{o.name[0]}</a></span>)}</> : `No WHO report names ${country.name}.`}</p>}</div>}>
+      <Part soft><LocalAlerts /></Part>
       <Part>
         {!list && <div aria-hidden className="space-y-5">{[0, 1, 2].map((i) => <div key={i} className="h-28 animate-pulse rounded-xl bg-foreground/[0.05]" />)}</div>}
         {failed && <p role="status" className="text-[1.0625rem]">The WHO list cannot be reached right now. <a href="https://www.who.int/emergencies/disease-outbreak-news" target="_blank" rel="noopener noreferrer" className="font-bold text-primary underline underline-offset-4">See it at WHO</a></p>}
