@@ -10,7 +10,7 @@ export default async function handler(req, res) {
       "Sitemap: https://www.ompathstudy.com/sitemap.xml","Sitemap: https://www.ompathstudy.com/topics-sitemap.xml","Sitemap: https://www.ompathstudy.com/library-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/stories-sitemap.xml","Sitemap: https://health.ompathstudy.com/sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/image-sitemap.xml","Sitemap: https://www.ompathstudy.com/dental-sitemap.xml",
-      "Sitemap: https://courses.ompathstudy.com/sitemap.xml","Sitemap: https://www.ompathstudy.com/research-sitemap.xml","Sitemap: https://www.ompathstudy.com/contributed-sitemap.xml","Sitemap: https://www.ompathstudy.com/feed.xml",
+      "Sitemap: https://courses.ompathstudy.com/sitemap.xml","Sitemap: https://pulse.ompathstudy.com/sitemap.xml","Sitemap: https://www.ompathstudy.com/research-sitemap.xml","Sitemap: https://www.ompathstudy.com/contributed-sitemap.xml","Sitemap: https://www.ompathstudy.com/feed.xml",
       "","User-agent: Google-Extended","Disallow: /","",
       "User-agent: GPTBot","Disallow: /",
       "User-agent: CCBot","Disallow: /","User-agent: ClaudeBot","Disallow: /","User-agent: anthropic-ai","Disallow: /",

@@ -5,4 +5,5 @@ workers_dev = false
 routes = [
   { pattern = "health.ompathstudy.com", custom_domain = true },
   { pattern = "courses.ompathstudy.com", custom_domain = true },
+  { pattern = "pulse.ompathstudy.com", custom_domain = true },
 ]

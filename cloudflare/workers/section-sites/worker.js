@@ -1,6 +1,6 @@
-// health. and courses.ompathstudy.com. They show the same Pages project as the main site; the header tells it which site is asked for (functions/_middleware.ts).
+// health., courses. and pulse.ompathstudy.com. They show the same Pages project as the main site; the header tells it which site is asked for (functions/_middleware.ts).
 const ORIGIN = "https://ompathstudy-main.pages.dev";
-const SITES = { "health.ompathstudy.com": "health", "courses.ompathstudy.com": "courses" };
+const SITES = { "health.ompathstudy.com": "health", "courses.ompathstudy.com": "courses", "pulse.ompathstudy.com": "pulse" };
 export default {
   async fetch(request) {
     const url = new URL(request.url), site = SITES[url.hostname];

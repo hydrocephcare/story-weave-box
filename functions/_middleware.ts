@@ -18,6 +18,9 @@ import mergedContent from "./_lib/mergedContent.json";
 import mergedTopics from "./_lib/mergedTopics.json";
 import { handleDataApiCache, handleGuestData } from "./_lib/dataApiCache.ts";
 import { MAIN, SITES, addressOf, elsewhere, onlyHere, rehome, siteOfHost } from "../src/lib/hosts.js";
+import { published } from "./_lib/nextData.js";
+import { onRequestGet as nextGet, onRequestPost as nextPost } from "./api/pulse.js";
+import { nextSitemap, serverPage } from "../src/next/pages.js";
 import { onRequestGet as storiesMap } from "./stories-sitemap.xml.ts";
 
 type StoriesEnv = { DATABASE_URL?: string };
@@ -74,15 +77,20 @@ export const onRequest = async (context: PagesContext): Promise<Response> => {
   if (url.pathname === "/stories-sitemap.xml") { const made = await storiesMap(context as never); return made.ok ? xmlAnswer(onlyHere(await made.text(), here), made) : made; }
   if (here === "study") {
     if (/^\/(courses|it|business|hospitality|social|science)-sitemap/.test(url.pathname)) return moved(addressOf(url.pathname));
+    if (url.pathname === "/pulse-sitemap.xml") return moved(`https://${SITES.pulse.host}/pulse-sitemap.xml`);
     if (url.pathname === "/questions-sitemap.xml") return moved(`https://${SITES.health.host}/questions-sitemap.xml`);
     if (url.pathname === "/news-sitemap.xml") return moved(`https://${SITES.health.host}/news-sitemap.xml`);
   } else {
+    if (here === "pulse" && url.pathname === "/pulse-sitemap.xml") {
+      try { return new Response(nextSitemap(await published(context.env, (work: Promise<unknown>) => context.waitUntil?.(work))), { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=600" } }); }
+      catch { return new Response("The list is not ready.", { status: 503, headers: { "retry-after": "300" } }); }
+    }
     if (url.pathname === "/robots.txt") {
       const rules = await (await context.next()).text(), site = `https://${SITES[here].host}`;
       return new Response(`${rules.replace(/^Sitemap:.*\n?/gm, "").trimEnd()}\n\nSitemap: ${site}/sitemap.xml\n`, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });
     }
     if (url.pathname === "/sitemap.xml") {
-      const files = here === "health" ? ["questions-sitemap.xml", "stories-sitemap.xml", "news-sitemap.xml"] : ["courses", "it", "business", "hospitality", "social", "science"].map((s) => `${s}-sitemap.xml`);
+      const files = here === "pulse" ? ["pulse-sitemap.xml"] : here === "health" ? ["questions-sitemap.xml", "stories-sitemap.xml", "news-sitemap.xml"] : ["courses", "it", "business", "hospitality", "social", "science"].map((s) => `${s}-sitemap.xml`);
       return xmlAnswer(`<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${files.map((f) => `<sitemap><loc>https://${SITES[here].host}/${f}</loc></sitemap>`).join("")}</sitemapindex>`, new Response(null));
     }
   }
@@ -119,6 +127,7 @@ const answer = async (context:PagesContext, here: ReturnType<typeof siteAsked> =
   // function matcher accidentally omits /api/* routes.
   if (path.startsWith("/api/guest-data/")) return handleGuestData(request);
   if (path.startsWith("/api/data-cache/")) return handleDataApiCache(request, (work) => context.waitUntil(work));
+  if (path === "/api/pulse") return request.method === "POST" ? nextPost(context as any) : nextGet(context as any);
   if (path === "/api/ensure-user") return runCloudflarePagesHandler(ensureUser, request);
   if (path === "/api/neon-functions") return runCloudflarePagesHandler(neonFunctions, request);
   // /api/ai (Ompath AI chat, topic writing and the publication status poll) is the
@@ -144,6 +153,16 @@ const answer = async (context:PagesContext, here: ReturnType<typeof siteAsked> =
     const plain = new URL(request.url);
     plain.pathname = path;
     return context.next(new Request(plain, request));
+  }
+
+  // OmpathPulse: opportunities, health days and groups, written out from the same data as the page
+  if (path === "/pulse" || path.startsWith("/opportunities/") || path === "/health-days" || path === "/health-groups" || path === "/add-opportunity") {
+    if (!bot) return context.next();
+    let list; try { list = await published(context.env, (work: Promise<unknown>) => context.waitUntil?.(work)); } catch { return context.next(); }
+    const page = serverPage(decodeURIComponent(path), list);
+    const html = page ? documentHtml(page.title, page.description, page.canonical, page.body, page.image ?? ORIGIN + "/og-default.png", page.schema) : documentHtml("Not listed any more | OmpathPulse", "This opportunity is no longer listed. See what is open now.", addressOf("/pulse"), "<h1>This one is no longer listed</h1><p><a href='/pulse'>See what is open now</a></p>");
+    const own = html.replace('content="OmpathStudy"><meta property="og:title"', 'content="OmpathPulse"><meta property="og:title"').replace(/<header>.*?<\/header>/s, `<header><a href="/pulse" style="font-weight:bold;font-size:24px;text-decoration:none">OmpathPulse</a></header>`).replace(/<footer>.*?<\/footer>/s, `<footer><p><a href="/pulse">Everything open now</a> · <a href="/topics">Study notes</a> · <a href="/health">Health</a></p></footer>`);
+    return new Response(page?.noindex || !page ? own.replace('content="index,follow', 'content="noindex,follow') : own, { status: page ? 200 : 404, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=60, s-maxage=300", "x-content-type-options": "nosniff", ...(page && !page.noindex ? {} : { "x-robots-tag": "noindex, follow" }) } });
   }
 
   // Main-site crawler rendering: keep article, MCQ, flashcard, exam and hub metadata

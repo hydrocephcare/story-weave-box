@@ -84,6 +84,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
   ];
   const more: Leaf[] = [
     { to: "/health", label: "Health", icon: HeartPulse },
+    { to: "/pulse", label: "Opportunities and events", icon: Trophy },
     { to: "/stories", label: "Student stories", icon: PenLine },
     { to: "/research", label: "Research Hub", icon: FlaskConical },
     { to: "/contests", label: "Mega Contest", icon: Trophy },
@@ -100,7 +101,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
 }
 
 const PRIMARY = [
-  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" }, { to: "/topics", label: "Topics" }, { to: "/health", label: "Health" },
+  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" }, { to: "/topics", label: "Topics" }, { to: "/health", label: "Health" }, { to: "/pulse", label: "Opportunities" },
 ];
 
 /** One flat panel instead of four dropdowns with fly-out submenus: every destination is visible at once. */

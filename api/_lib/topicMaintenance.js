@@ -14,8 +14,10 @@ import { writtenAlready } from "./sameTopic.js";
 import { sweepBatch, restoreStuckTopics } from "./contentSweep.js";
 import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
 import { newsTask } from "./newsDesk.js";
+import { nextTask } from "./nextDesk.js";
 import { wrapFigures } from "./wrapFigures.js";
 import launch from "../../src/data/newsLaunch.json";
+import nextLaunch from "../../src/data/nextLaunch.json";
 
 const AUDIENCE = "ompathstudy-topic-maintenance";
 const REPOSITORY = "hydrocephcare/story-weave-box";
@@ -24,6 +26,7 @@ const WORKFLOW_REFS = new Set([
   "hydrocephcare/story-weave-box/.github/workflows/zone-daily.yml@refs/heads/main",
   "hydrocephcare/story-weave-box/.github/workflows/news-desk.yml@refs/heads/main",
   "hydrocephcare/story-weave-box/.github/workflows/questions-desk.yml@refs/heads/main",
+  "hydrocephcare/story-weave-box/.github/workflows/next-desk.yml@refs/heads/main",
 ]);
 const jwks = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
 const databaseUrl = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
@@ -210,6 +213,10 @@ export default async function handler(req, res) {
       return res.status(200).json(await wrapFigures(getDb(), year));
     }
 
+    if (task.startsWith("next-")) {
+      const result = await nextTask(task, body, { db: getDb, env: aiEnv, first: nextLaunch });
+      if (result) return res.status(result.status).json(result.data);
+    }
     if (task.startsWith("news-")) {
       const result = await newsTask(task, body, { db: getDb, env: aiEnv, launch });
       if (result) return res.status(result.status).json(result.data);

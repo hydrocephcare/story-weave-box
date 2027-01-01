@@ -1,0 +1,40 @@
+name: Opportunities desk
+on:
+  schedule:
+    # Twice a day, between the hours of the jobs that write articles.
+    - cron: "10 4 * * *"
+    - cron: "40 13 * * *"
+  workflow_dispatch:
+    inputs:
+      what:
+        description: What to do
+        type: choice
+        options: [run, look, launch]
+        default: run
+permissions:
+  actions: read
+  contents: read
+  id-token: write
+concurrency:
+  group: next-desk${{ inputs.what == 'look' && '-look' || '' }}
+  cancel-in-progress: false
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wait for other jobs that write
+        if: inputs.what != 'look'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/workflows/wait-turn.mjs --most=20
+      - name: Read the sites, check and publish
+        run: node scripts/next/desk.mjs ${{ inputs.what == 'look' && '--look' || inputs.what == 'launch' && '--launch' || '' }}
+      - name: Tell search engines about new pages
+        if: success() && inputs.what != 'look'
+        continue-on-error: true
+        run: node scripts/indexnow.mjs --news
