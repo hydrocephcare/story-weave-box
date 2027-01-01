@@ -35,7 +35,7 @@ export function worth(i) {
   if (FOR_ALL.test(i.title)) n += 10;
   if (i.title.includes(String(new Date().getFullYear())) || i.title.includes(String(new Date().getFullYear() + 1))) n += 16;
   if (OPEN.test(t)) n += 22;
-  if (STORY.test(i.title)) n -= 45;
+  if (STORY.test(i.title)) n -= 70;
   return n;
 }
 /** What to read now, most useful first, at most `most` in all and three from one site, so that one busy site never fills the day. */
