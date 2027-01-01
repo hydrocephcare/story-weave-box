@@ -1315,23 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "a0901af7fadb",
-   "validated": false,
-   "high": 1,
+   "hash": "0ae03ac31d39",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "IV lactulose, aggressive infection control",
-     "problem": "Lactulose is never administered intravenously as it can cause severe, life-threatening electrolyte shifts and complications.",
-     "fix": "Administer lactulose orally or via nasogastric tube only; intravenous lactulose does not exist and is dangerous."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01",
-   "repairStatus": "held",
-   "repairAttempts": 73,
-   "lastAttempt": "2027-01-01T10:11:11.485Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 74,
+   "lastAttempt": "2027-01-01T12:29:34.194Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1667,16 +1660,23 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "422c5b4a47a8",
-   "validated": true,
-   "high": 0,
+   "hash": "20d05da1c367",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Question 2",
+     "problem": "Autonomic dysreflexia is incorrect for GBS; the labile BP in GBS is due to cardiovascular autonomic instability/dysfunction, not autonomic dysreflexia.",
+     "fix": "Change the answer to autonomic instability or autonomic dysfunction."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 74,
-   "lastAttempt": "2027-01-01T10:14:11.358Z"
+   "repairStatus": "held",
+   "repairAttempts": 75,
+   "lastAttempt": "2027-01-01T12:32:24.853Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,7 +1715,7 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "51a660a4f244",
+   "hash": "4a21a90b5df2",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1723,8 +1723,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 71,
-   "lastAttempt": "2027-01-01T10:10:13.397Z"
+   "repairAttempts": 72,
+   "lastAttempt": "2027-01-01T12:28:05.077Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1848,47 +1848,35 @@
    "issues": [
     {
      "severity": "high",
-     "where": "How will you modify his ART during TB treatment?",
-     "problem": "Suggests switching efavirenz to a protease inhibitor during TB treatment, but current guidelines recommend integrating rifampicin-based TB treatment with dolutegravir (or doubling the dolutegravir dose/keeping efavirenz), not switching to a protease inhibitor which interacts heavily with rifampicin.",
-     "fix": "Keep the patient on efavirenz or switch to a dolutegravir-based regimen with adjusted dosing, avoiding protease inhibitors due to severe rifampicin-induced reduction of PI levels."
+     "where": "Practice questions, Question 4 explanation",
+     "problem": "Current WHO and Kenya MoH guidelines recommend dolutegravir (DTG) with an additional 50 mg dose BID during rifampicin co-administration, not just continuing efavirenz as the primary preferred modern strategy.",
+     "fix": "Dolutegravir-based regimens are preferred for HIV/TB coinfection, requiring an additional dose of DTG 50 mg approximately every 12 hours during rifampicin co-administration."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01",
    "repairStatus": "held",
-   "repairAttempts": 73,
-   "lastAttempt": "2027-01-01T10:13:36.426Z"
+   "repairAttempts": 74,
+   "lastAttempt": "2027-01-01T12:31:26.446Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
    "validated": false,
-   "high": 2,
-   "medium": 1,
+   "high": 1,
+   "medium": 0,
    "issues": [
     {
      "severity": "high",
      "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30–59 (stage 2), <30 (stage 3).",
-     "problem": "The KDIGO staging for chronic kidney disease is misstated; stage 2 is 60-89, stage 3a is 45-59, and stage 3b is 30-44.",
-     "fix": "Renal – eGFR ≥90 (stage 1), 60–89 (stage 2), 45–59 (stage 3a), 30–44 (stage 3b), 15–29 (stage 4), <15 mL/min/1.73 m² (stage 5)."
-    },
-    {
-     "severity": "high",
-     "where": "begin empiric oral nitrofurantoin (or appropriate local guideline) pending results",
-     "problem": "Nitrofurantoin achieves therapeutic concentrations only in bladder urine and is contraindicated for febrile or complicated UTIs (e.g., in a febrile, delirious male with systemic features) due to lack of tissue and bloodstream penetration.",
-     "fix": "Start an appropriate systemic empiric antibiotic with adequate tissue and bloodstream levels (such as IV ceftriaxone or an appropriate local guideline agent) rather than oral nitrofurantoin."
-    },
-    {
-     "severity": "medium",
-     "where": "### Question 4 An elderly patient with known HIV presents with a persistent cough, weight loss, and a chest X‑ray sho",
-     "problem": "The question is cut off mid-sentence and lacks options, a marked answer, and an explanation.",
-     "fix": "Complete Question 4 with the full clinical vignette, multiple-choice options, correct answer, and explanation."
+     "problem": "The staging of CKD based on eGFR is incorrectly defined.",
+     "fix": "CKD stages based on eGFR are: Stage 1 (≥90), Stage 2 (60–89), Stage 3a (45–59), Stage 3b (30–44), Stage 4 (15–29), and Stage 5 (<15 mL/min/1.73 m²)."
     }
    ],
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01",
    "repairStatus": "held",
-   "repairAttempts": 71,
-   "lastAttempt": "2027-01-01T10:12:31.793Z"
+   "repairAttempts": 72,
+   "lastAttempt": "2027-01-01T12:30:40.852Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
