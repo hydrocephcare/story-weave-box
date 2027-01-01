@@ -70,8 +70,10 @@ describe("dates for search engines", () => {
 describe("how often the site is built", () => {
   const now = Date.parse("2027-01-02T12:00:00Z"), at = (h: number) => Math.round((now - h * 3_600_000) / 1000), skip = "[CF-Pages-Skip] ";
   it("lets daily jobs save quietly until ten hours after the last build", () => {
-    expect(deployMessage("New pictures", `${at(1)} ${skip}Topic pages\n${at(4)} A release (#330)`, now)).toBe(`${skip}New pictures`);
-    expect(deployMessage("New pictures", `${at(1)} ${skip}Topic pages\n${at(11)} A release (#330)`, now)).toBe("New pictures");
+    expect(deployMessage("New pictures", `${at(1)} ${skip}Topic pages\0${at(4)} A release (#330)`, now)).toBe(`${skip}New pictures`);
+    expect(deployMessage("New pictures", `${at(1)} ${skip}Topic pages\0${at(11)} A release (#330)`, now)).toBe("New pictures");
+    // a merge whose notes carry the marker was not built either
+    expect(deployMessage("New pictures", `${at(1)} A release (#330)\n\n* ${skip}one step\0${at(11)} Another (#329)`, now)).toBe("New pictures");
   });
   it("builds when the last build is not known", () => { expect(deployMessage("New pictures", "", now)).toBe("New pictures"); });
 });
