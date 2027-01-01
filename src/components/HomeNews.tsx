@@ -23,8 +23,8 @@ export default function HomeNews() {
   const [at, setAt] = useState(0), [playing, setPlaying] = useState(() => !calm()), [held, setHeld] = useState(false);
   const from = useRef<number | null>(null), n = slides.length;
   useEffect(() => { if (!playing || held || n < 2) return; const t = window.setTimeout(() => setAt((i) => (i + 1) % n), SHOWN); return () => window.clearTimeout(t); }, [playing, held, n, at]);
-  // the picture that comes next is fetched before its turn, so no slide opens empty
-  useEffect(() => { if (n < 2) return; for (const s of [slides[(at + 1) % n], slides[(at + n - 1) % n]]) { const i = new Image(); i.src = pictureAt(s.cover_image_url!, 960); } }, [at, n]); // eslint-disable-line react-hooks/exhaustive-deps
+  // only the slide on show and the one after it have a picture, so the page does not fetch them all at the start; a slide once shown keeps its own
+  const shown = useRef(new Set<number>()); shown.current.add(at); if (n > 1) shown.current.add((at + 1) % n);
   if (!news) return <div aria-hidden className="mx-auto w-full max-w-[1280px] animate-pulse pt-14 motion-reduce:animate-none sm:px-5 sm:pt-20"><div className="mx-5 mb-6 h-10 w-64 rounded-xl bg-muted sm:mx-0 sm:w-96" /><div className="h-[34rem] bg-muted sm:h-[38rem] sm:rounded-[2rem]" /></div>;
   if (!n) return null;
   const go = (i: number) => { setPlaying(false); setAt((i + n) % n); };
@@ -38,7 +38,7 @@ export default function HomeNews() {
         {slides.map((s, i) => (
           <div key={s.id} role="group" aria-roledescription="slide" aria-label={`${i + 1} of ${n}`} aria-hidden={i !== at} className={cn("absolute inset-0 transition-[transform,opacity] duration-700 ease-[cubic-bezier(0.22,0.8,0.24,1)] motion-reduce:transition-none", i === at ? "opacity-100" : `pointer-events-none opacity-0 ${(i - at + n) % n <= n / 2 ? "translate-x-[18%]" : "-translate-x-[18%]"}`)}>
             <Link to={newsPath(s)} tabIndex={i === at ? 0 : -1} className="group block h-full">
-              <img src={pictureAt(s.cover_image_url!, 960)} srcSet={`${pictureAt(s.cover_image_url!, 500)} 500w, ${pictureAt(s.cover_image_url!, 960)} 960w`} sizes="(min-width: 1280px) 1240px, 100vw" onError={(e) => { if (e.currentTarget.srcset) { e.currentTarget.srcset = ""; e.currentTarget.src = s.cover_image_url!; } }} alt="" loading={i ? "lazy" : "eager"} decoding="async" className={cn("h-full w-full object-cover transition-transform duration-[6500ms] ease-out motion-reduce:transition-none", i === at ? "scale-[1.06]" : "scale-100")} />
+              {shown.current.has(i) && <img src={pictureAt(s.cover_image_url!, 960)} srcSet={`${pictureAt(s.cover_image_url!, 500)} 500w, ${pictureAt(s.cover_image_url!, 960)} 960w`} sizes="(min-width: 1280px) 1240px, 100vw" onError={(e) => { if (e.currentTarget.srcset) { e.currentTarget.srcset = ""; e.currentTarget.src = s.cover_image_url!; } }} alt="" loading="lazy" decoding="async" className={cn("h-full w-full object-cover transition-transform duration-[6500ms] ease-out motion-reduce:transition-none", i === at ? "scale-[1.06]" : "scale-100")} />}
               <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent" />
               <span className="absolute inset-x-0 bottom-0 block px-6 pb-24 sm:px-14 sm:pb-28"><span className="block text-base font-semibold text-white/85 sm:text-lg">{labelOf(s)}, {newsAge(s.created_at)}</span><span className="hx mt-3 block max-w-4xl text-balance text-[1.9rem] leading-[1.1] underline-offset-8 group-hover:underline sm:text-[3.4rem] sm:leading-[1.05]">{s.title}</span></span>
             </Link>

@@ -1,6 +1,6 @@
 // One search over the whole site: notes (database), the Drive course-work library, course-outline topics and the
 // site's own pages. Every hit carries the exact place to open, so a click lands on that note, file or topic.
-import { campusPlan } from "@/lib/campus";
+import { campusPlan, withoutYear } from "@/lib/campus";
 import registry from "@/data/libraries.json";
 import { COURSE_OUTLINES } from "@/data/courseOutlines";
 import { supabase } from "@/integrations/supabase/client";
@@ -232,7 +232,8 @@ export async function siteSearch(query: string, opts: SiteSearchOptions = {}): P
   const prefer = opts.prefer && opts.prefer >= 1 && opts.prefer <= 6 ? opts.prefer : null;
   const boost = (h: SiteHit) => (prefer && new RegExp(`Year ${prefer}\\b`).test(h.subtitle) ? 14 : 0);
   const hits = [...db.hits, ...deep, ...rest, ...files, ...local].filter((h) => (seen.has(h.key) ? false : (seen.add(h.key), true))).map((h) => ({ ...h, score: h.score + boost(h) })).sort((a, b) => b.score - a.score);
-  return { hits, related: db.related };
+  // years belong to one university's plan, so other readers see the subject alone
+  return { hits: campusPlan() ? hits : hits.map((h) => ({ ...h, subtitle: withoutYear(h.subtitle, false) })), related: db.related };
 }
 
 export function groupSiteHits(hits: SiteHit[]): { group: HitGroup; rows: SiteHit[] }[] {

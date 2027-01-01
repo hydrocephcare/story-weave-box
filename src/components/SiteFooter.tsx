@@ -52,8 +52,10 @@ export default function SiteFooter() {
     if (near || !foot.current) return;
     if (typeof IntersectionObserver === "undefined") { setNear(true); return; }
     const seen = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) setNear(true); }, { rootMargin: "500px" });
-    seen.observe(foot.current);
-    return () => seen.disconnect();
+    // while a page is still filling in, the foot is near the top: it is watched once the reader moves, or after a few seconds
+    const watch = () => { if (foot.current) seen.observe(foot.current); }, later = window.setTimeout(watch, 5000);
+    window.addEventListener("scroll", watch, { once: true, passive: true });
+    return () => { window.clearTimeout(later); window.removeEventListener("scroll", watch); seen.disconnect(); };
   }, [near, location.pathname]);
   useEffect(() => {
     if (!near) return;
