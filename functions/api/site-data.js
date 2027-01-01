@@ -5,7 +5,7 @@ import { neon } from "@neondatabase/serverless";
 // non-deleted rows of a short list of tables are readable here, and the last good answer is kept at the edge.
 
 const TABLES = new Set(["articles", "mcq_sets", "flashcard_sets", "essays", "full_papers"]);
-const RPCS = { category_counts: "SELECT * FROM public.category_counts()", exam_catalog: "SELECT * FROM public.exam_catalog()" };
+const RPCS = { category_counts: "SELECT * FROM public.category_counts()", exam_catalog: "SELECT * FROM public.exam_catalog()", exam_kinds: "SELECT id, kind FROM public.exam_catalog()" };
 const BLOCKED = new Set(["user_id", "created_by", "email", "token", "secret"]);
 const FRESH = 300;
 

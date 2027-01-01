@@ -65,6 +65,8 @@ const kindOf = (title: string, examType = "", contentType = "", contentKind = ""
 const slimEssays = (rows: any[]) => rows.map((r) => ("short_answer_questions__len" in r
   ? { ...r, short_answer_questions: Array.from({ length: Number(r.short_answer_questions__len) || 0 }), long_answer_questions: Array.from({ length: Number(r.long_answer_questions__len) || 0 }) }
   : r));
+const COUNTED = ["mcqs", "essay_questions", "short_answer_questions", "long_answer_questions"];
+const slimPapers = (rows: any[]) => rows.map((r) => ("mcqs__len" in r ? { ...r, ...Object.fromEntries(COUNTED.map((k) => [k, Array.from({ length: Number(r[`${k}__len`]) || 0 })])) } : r));
 const queryRows = async (table: string, columns: string, order = "updated_at") => {
   const direct = await siteRows(table, columns, order, 1800);
   if (direct) return direct;
@@ -155,9 +157,9 @@ export default function PapersLibrary() {
       const [articles, mcqs, catalogRows, essays, papers, curriculum] = await Promise.all([
         queryRows("articles", "id,title,slug,category,unit_id,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
         queryRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
-        siteRpc("exam_catalog").then((d) => d ?? (supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || [])).catch(() => []),
+        siteRpc("exam_kinds").then((d) => d ?? (supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || [])).catch(() => []),
         queryRows("essays", "id,title,slug,article_id,category,created_at,updated_at,short_answer_questions__len,long_answer_questions__len").then(slimEssays),
-        queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
+        queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs__len,essay_questions__len,short_answer_questions__len,long_answer_questions__len").then(slimPapers),
         Promise.all([1,2,3,4,5,6].map(async (y) => {
           const [units, semesters] = await Promise.all([withTimeout(getUnitsForYear(y).catch(() => []), 2500, []), withTimeout(getSemestersForYear(y).catch(() => []), 2500, [])]);
           return units.map((u) => ({ id: u.id, year: y, unit: u.name, legacy: u.legacy_category || "", semester: semesters.find((sem) => sem.id === u.semester_id)?.semester_number || null }));

@@ -75,7 +75,7 @@ function PharmStartView() {
         </ol>
       </section>
       <section>
-        <h2 className={H2}>Then the drugs for each Year 4 rotation</h2>
+        <h2 className={H2}>Then the drugs for each clinical rotation</h2>
         <div className="mt-2 grid items-start gap-x-10 md:grid-cols-2">
           {YEAR4_PHARM_UNITS.map((u) => (
             <details key={u.id} className="group border-b border-border"><summary className="flex cursor-pointer list-none items-center gap-3 py-3.5 [&::-webkit-details-marker]:hidden"><span className="flex-1 text-[15px] font-semibold">{u.name} <span className="font-normal text-muted-foreground">{u.topics.length} topics</span></span><ChevronDown className="h-4 w-4 text-muted-foreground transition-transform group-open:rotate-180" aria-hidden /></summary>
@@ -93,7 +93,7 @@ export default function Pharmacology() {
   const [sp, setSp] = useSearchParams();
   const tab = (TABS.find((t) => t.id === sp.get("tab"))?.id ?? "start") as TabId;
   const drill = DRILLS.find((d) => d.id === sp.get("drill"))?.id as DrillKind | undefined;
-  useEffect(() => { if (!id) updateMetaTags({ title: "Pharmacology: drug cards, conditions, cancer drugs and quizzes | Ompath Study", description: "A pharmacology library built for Year 4: cancer chemotherapy, first-line drugs for common conditions, interactions, name endings, pregnancy and kidney cautions, and practice questions." }); }, [id]);
+  useEffect(() => { if (!id) updateMetaTags({ title: "Pharmacology: drug cards, conditions, cancer drugs and quizzes | Ompath Study", description: "A pharmacology library for every health course: cancer chemotherapy, first-line drugs for common conditions, interactions, name endings, pregnancy and kidney cautions, and practice questions." }); }, [id]);
   if (id) return <DrugDrill key={id} />;
   return (
     <main>

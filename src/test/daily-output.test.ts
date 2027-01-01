@@ -2,6 +2,7 @@ import fs from "node:fs";
 import { describe, expect, it } from "vitest";
 import { bankGoal, notePart } from "../../api/_lib/topicMaintenance.js";
 import { refuse } from "../../scripts/git/push-main.mjs";
+import { deployMessage } from "../../scripts/git/deploy-turn.mjs";
 import { classify } from "../../scripts/workflows/outcome.mjs";
 
 const read = (f: string) => fs.readFileSync(f, "utf8").replace(/\r\n/g, "\n");
@@ -64,4 +65,13 @@ describe("dates for search engines", () => {
   it("tells search engines about topic pages too", () => {
     expect(read("scripts/indexnow.mjs")).not.toMatch(/library-sitemap/);
   });
+});
+
+describe("how often the site is built", () => {
+  const now = Date.parse("2027-01-02T12:00:00Z"), at = (h: number) => Math.round((now - h * 3_600_000) / 1000), skip = "[CF-Pages-Skip] ";
+  it("lets daily jobs save quietly until ten hours after the last build", () => {
+    expect(deployMessage("New pictures", `${at(1)} ${skip}Topic pages\n${at(4)} A release (#330)`, now)).toBe(`${skip}New pictures`);
+    expect(deployMessage("New pictures", `${at(1)} ${skip}Topic pages\n${at(11)} A release (#330)`, now)).toBe("New pictures");
+  });
+  it("builds when the last build is not known", () => { expect(deployMessage("New pictures", "", now)).toBe("New pictures"); });
 });
