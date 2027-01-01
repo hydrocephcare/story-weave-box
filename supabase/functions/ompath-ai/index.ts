@@ -345,11 +345,13 @@ async function handle(req:Request,onPart?:OnPart):Promise<Response>{
     }
     const provider=String(body.provider||"auto");
     if(!["auto","groq","grok","gemini"].includes(provider))return reply({error:"invalid_provider"},400,origin);
-    const prompt=String(body.prompt||"").slice(0,26000);
+    // long pasted papers and notes reach here only from administrators and the site's own jobs
+    const trusted=workflow||!String(body.feature||"").trim();
+    const prompt=String(body.prompt||"").slice(0,trusted?90000:26000);
     if(prompt.length<2)return reply({error:"prompt_required"},400,origin);
     try {
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
-        maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
+        maxTokens:Math.min(trusted?32000:12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
         temperature:Math.min(1.5,Math.max(0,Number(body.temperature)||0.3)),
         keyRole:workflow?"workflow":"user"};
       const result=provider==="groq"?await askGroqDirect(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiDirect(prompt,options):await askModel(prompt,options);

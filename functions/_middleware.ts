@@ -18,7 +18,8 @@ import mergedContent from "./_lib/mergedContent.json";
 import mergedTopics from "./_lib/mergedTopics.json";
 import { handleDataApiCache, handleGuestData } from "./_lib/dataApiCache.ts";
 import { MAIN, SITES, addressOf, elsewhere, onlyHere, rehome, siteOfHost } from "../src/lib/hosts.js";
-import { groupsSent, published } from "./_lib/nextData.js";
+import { groupsSent, nextDb, published } from "./_lib/nextData.js";
+import { RULES_KEY, currentRules, ruleFor } from "./_lib/pageRules.js";
 import { onRequestGet as nextGet, onRequestPost as nextPost } from "./api/pulse.js";
 import { nextSitemap, serverPage } from "../src/next/pages.js";
 import { onRequestGet as storiesMap } from "./stories-sitemap.xml.ts";
@@ -69,6 +70,13 @@ export const onRequest = async (context: PagesContext): Promise<Response> => {
   if (url.pathname.replace(/\/$/, "") === "/symptom-checker") return moved((here ? addressOf("/symptoms") : "/symptoms") + url.search);
   const reads = request.method === "GET" || request.method === "HEAD";
   if (!here || !reads || url.pathname.startsWith("/api/")) return answer(context);
+  // addresses an administrator moved or closed (functions/_lib/pageRules.js)
+  if (!/\.[a-z0-9]{2,5}$|^\/(?:assets|admin|auth)(?:\/|$)/i.test(url.pathname) && url.pathname !== "/") {
+    const rules = await currentRules(async () => (await nextDb(context.env).query("SELECT value FROM public.app_settings WHERE key = $1", [RULES_KEY]))[0]?.value, (work: Promise<unknown>) => context.waitUntil?.(work)).catch(() => null);
+    const rule = rules && ruleFor(rules, url.pathname);
+    if (rule?.to) return moved(rule.to.startsWith("/") ? addressOf(rule.to) : rule.to);
+    if (rule?.gone) return new Response(documentHtml("This page is closed | OmpathStudy", "This page was taken down.", ORIGIN + url.pathname, "<h1>This page is closed</h1><p>It was taken down. <a href='/search'>Search the site</a> or go to the <a href='/'>front page</a>.</p>").replace('content="index,follow', 'content="noindex,follow'), { status: 410, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } });
+  }
   // the Android app shows every page inside the main address
   if (!(request.headers.get("user-agent") || "").includes("OmpathApp/")) {
     const to = elsewhere(here, url.pathname, url.search);

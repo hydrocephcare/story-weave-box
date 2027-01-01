@@ -9,6 +9,8 @@ import { initiate as oneKittyInitiate, callback as oneKittyCallback } from "./_l
 import paperDoctor from "./_lib/paperDoctor.js";
 import generateContent from "./_lib/generateContent.js";
 import mcqQualityFix from "./_lib/mcqQualityFix.js";
+import adminContent, { ADMIN_JOBS } from "./_lib/adminContent.js";
+import clientError from "./_lib/clientError.js";
 import workflowReport from "./_lib/workflowReport.js";
 
 /** Neon-backed function dispatcher for Cloudflare Pages and crawler requests. */
@@ -19,6 +21,7 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: "Invalid function name" });
   }
 
+  if (name === "client-error") return clientError(req, res);
   if (name === "workflow-report") return workflowReport(req, res);
   if (name === "topic-maintenance") return topicMaintenance(req, res);
   if (name === "send-notification") return sendNotification(req, res);
@@ -31,6 +34,7 @@ export default async function handler(req, res) {
   if (name === "paper-doctor") return paperDoctor(req, res);
   if (name === "generate-content") return generateContent(req, res);
   if (name === "mcq-quality-fix") return mcqQualityFix(req, res);
+  if (Object.hasOwn(ADMIN_JOBS, name)) return adminContent(req, res, name);
 
   // api/sitemap.js fetches this endpoint with GET; browser-side function calls use POST.
   if (["initiate-paystack", "check-payment", "access-code", "payment-health"].includes(name)) {
@@ -60,6 +64,6 @@ export default async function handler(req, res) {
   }
 
   return res.status(501).json({
-    error: `The ${name} function has not yet been ported to Neon.`,
+    error: "This tool is no longer part of the site.",
   });
 }

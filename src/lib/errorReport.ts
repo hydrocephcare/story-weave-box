@@ -1,5 +1,3 @@
-import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from "@/lib/supabase-config";
-
 // Errors a visitor hits are sent to the admin automatically (table client_errors, readable only by the admin).
 // It is quiet by design: a few reports a minute at most, the same message once, and never a reason for the page itself to fail.
 const sent = new Map<string, number>();
@@ -17,14 +15,11 @@ export function reportError(source: string, error: unknown, extra?: Record<strin
     recent = recent.filter((t) => now - t < 60_000);
     if (recent.length >= 4) return;
     sent.set(key, now); recent.push(now);
-    let token = "";
-    let uid: string | null = null;
-    try { const raw = Object.keys(localStorage).find((k) => /^sb-.*-auth-token$/.test(k)); if (raw) { const s = JSON.parse(localStorage.getItem(raw) ?? "{}"); token = s.access_token ?? ""; uid = s.user?.id ?? null; } } catch { /* signed out */ }
-    void fetch(`${SUPABASE_URL}/rest/v1/client_errors`, {
+    void fetch("/api/neon-functions?name=client-error", {
       method: "POST",
       keepalive: true,
-      headers: { apikey: SUPABASE_PUBLISHABLE_KEY, Authorization: `Bearer ${token || SUPABASE_PUBLISHABLE_KEY}`, "content-type": "application/json", Prefer: "return=minimal" },
-      body: JSON.stringify({ source: source.slice(0, 80), message, url: location.href.slice(0, 300), user_id: uid, user_agent: navigator.userAgent.slice(0, 300), extra: extra ?? null }),
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ source: source.slice(0, 80), message, url: location.href.split("?")[0].slice(0, 300), extra: extra ?? null }),
     }).catch(() => undefined);
   } catch { /* reporting must never break anything */ }
 }

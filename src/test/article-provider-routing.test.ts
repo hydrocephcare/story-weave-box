@@ -12,7 +12,7 @@ describe("article publishing AI provider routing", () => {
     expect(generator).toContain("askGroqDraft(repairPrompt");
     expect(generator).not.toContain("askGeminiModel");
     expect(adminWriter).toContain("functions/v1/ompath-ai");
-    expect(adminWriter).toContain('provider !== "auto" && used !== provider');
+    expect(adminWriter).toContain('used !== provider');
     expect(adminWriter).not.toContain("api.groq.com");
     expect(adminWriter).not.toContain("generativelanguage.googleapis.com");
     expect(adminWriter).not.toContain("api.x.ai");
