@@ -4,11 +4,19 @@ import { ChevronDown, Menu, X } from "lucide-react";
 import { HEALTH_PAGES } from "@/health/pages.js";
 import { whatsapp } from "@/health/contact.js";
 import { MAIN } from "@/lib/hosts.js";
+import { signInAt, useMember } from "@/lib/member";
 import { cn } from "@/lib/utils";
 
-const MAIN_LINKS = [["/symptoms", "Symptoms"], ["/conditions", "Conditions"], ["/medicines", "Medicines"], ["/questions", "Questions"], ["/news", "News"]] as const;
-const TOOLS = ["/first-aid", "/lab-results", "/health-calculators", "/outbreaks", "/vaccines", "/wellbeing", "/visit-plan"].map((to) => HEALTH_PAGES.find((p) => p.to === to)!);
+const MAIN_LINKS = [["/symptoms", "Symptoms"], ["/conditions", "Conditions"], ["/medicines", "Medicines"], ["/ask-a-doctor", "Ask a doctor"], ["/questions", "Questions"], ["/news", "News"]] as const;
+const TOOLS = ["/read-prescription", "/first-aid", "/lab-results", "/health-calculators", "/outbreaks", "/vaccines", "/wellbeing", "/visit-plan"].map((to) => HEALTH_PAGES.find((p) => p.to === to)!);
 export const studySite = `${MAIN}/`;
+
+/** The same account on every OmpathStudy address. */
+function SignIn({ className }: { className: string }) {
+  const member = useMember(), { pathname, search } = useLocation(), to = member ? `${MAIN}/account` : signInAt(pathname + search);
+  const text = member ? (member === "You" ? "Account" : member) : "Sign in";
+  return to.startsWith("http") ? <a href={to} className={className}>{text}</a> : <Link to={to} className={className}>{text}</Link>;
+}
 
 function Mark() {
   return <Link to="/health" className="flex shrink-0 items-center gap-2.5" aria-label="OmpathStudy Health"><img src="/brand/mark-light.png" alt="" width="40" height="40" className="h-8 w-auto dark:hidden" /><img src="/brand/mark-dark.png" alt="" width="40" height="40" className="hidden h-8 w-auto dark:block" /><span className="brand-word text-[1.2rem] leading-none text-[#0b2a5b] dark:text-white">Ompath<span className="text-[#0f8f82] dark:text-[#5eead4]">Health</span></span></Link>;
@@ -40,6 +48,7 @@ export function HealthHeader() {
           </div>
         </nav>
         <div className="ml-auto flex items-center gap-2 sm:gap-5">
+          <SignIn className="text-[0.9375rem] font-semibold text-foreground/80 hover:text-primary max-sm:hidden" />
           <a href={studySite} className="hidden text-[0.9375rem] font-semibold text-foreground/80 hover:text-primary md:block">For students</a>
           <Link to="/get-help" className="inline-flex h-9 items-center rounded-lg bg-[#b3261e] px-3.5 text-[0.9375rem] font-bold text-white transition-colors hover:bg-[#8c1d18]">Emergency</Link>
           <button type="button" aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} onClick={() => setMenu((o) => !o)} className="-mr-2 flex h-11 w-11 items-center justify-center rounded-full lg:hidden">{menu ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}</button>
@@ -49,6 +58,7 @@ export function HealthHeader() {
         <nav aria-label="Health menu" className="fixed inset-x-0 top-16 h-[calc(100dvh-4rem)] overflow-y-auto bg-background px-5 pb-16 pt-3 lg:hidden">
           <ul>{MAIN_LINKS.map(([to, l]) => <li key={to}><Link to={to} className="hx block border-b hx-line py-3.5 text-[1.25rem] leading-tight">{l}</Link></li>)}</ul>
           <ul className="mt-4">{TOOLS.map((t) => <li key={t.to}><Link to={t.to} className="block py-2.5 text-[1.0625rem] font-medium">{t.name[0]}</Link></li>)}</ul>
+          <SignIn className="mt-4 block border-t hx-line pt-5 text-[1.0625rem] font-bold text-primary sm:hidden" />
           <a href={studySite} className="mt-4 block border-t hx-line pt-5 text-[1.0625rem] font-bold text-primary">OmpathStudy for students</a>
         </nav>
       )}

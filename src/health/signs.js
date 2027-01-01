@@ -24,7 +24,7 @@ cough | Cough | cough* | Do you have a cough? | The body clearing the airways. M
 phlegm | Cough with yellow or green phlegm | phlegm,sputum,mucus,cough*+green,cough*+yellow,wet cough,productive cough | Does the cough bring up yellow or green phlegm? | Coloured phlegm comes with both viral and bacterial infections. The colour alone does not mean you need an antibiotic.
 longcough | A cough for more than 2 weeks | cough*+weeks,cough*+months,chronic cough,persistent cough,cough*+long time | Has the cough lasted more than 2 weeks? | A cough this long needs a tuberculosis test in many countries, and a look for asthma, reflux and smoking damage.
 !bloodcough | Coughing up blood | cough*+blood,blood+sputum,blood+phlegm | Have you coughed up blood? | A few streaks can follow hard coughing, but tuberculosis, a clot or a lung growth must be ruled out quickly.
-breathless | Shortness of breath | short* of breath,breathless*,cannot breathe,can't breathe,breath*+difficult*,breath*+trouble,hard to breathe,out of breath,breath*+hard | Are you short of breath? | Not getting enough air. New breathlessness at rest is always urgent.
+breathless | Shortness of breath | short* of breath,breathless*,cannot breathe,can't breathe,breath*+difficult*,breath*+trouble,breath*+fast*,fast breathing,not breathing well,hard to breathe,out of breath,breath*+hard | Are you short of breath? | Not getting enough air. New breathlessness at rest is always urgent.
 wheeze | Wheezing | wheez*,whistl*+chest,whistl*+breath* | Is there a whistling sound when you breathe? | The sound of narrowed airways. Asthma is the usual reason.
 runny | Runny or blocked nose | runny nose,blocked nose,stuffy,nose+block*,nose+run*,congest*,flu,catarrh | Is your nose runny or blocked? | A swollen nose lining, from a cold or an allergy.
 sneeze | Sneezing | sneez* | Are you sneezing a lot? | Sneezing with itchy eyes points to allergy. With a sore throat it is usually a cold.
@@ -70,7 +70,7 @@ darkurine | Dark urine | dark urine,urine+dark,brown urine,cola+urine,urine+tea 
 palestool | Pale stool | pale stool*,white stool*,clay+stool*,grey stool* | Is your stool pale? | Bile is not reaching the gut, so a duct may be blocked.
 itch | Itching | itch* | Is your skin itchy? | Dry skin, allergy or scabies. Itching all over without a rash can come from the liver, kidneys or thyroid.
 burnpee | Burning when passing urine | burn*+urin*,burn*+pee*,pain*+urin*,pain*+pee*,dysuria,burn*+urine | Does it burn when you pass urine? | A bladder infection is the usual reason, and infections passed on during sex are another.
-oftenpee | Passing urine often | urinat*+often,pee*+often,frequent urin*,urinat*+lot,pee*+lot,peeing all night | Do you pass urine more often than usual? | With burning, think of infection. With great thirst, think of high sugar.
+oftenpee | Passing urine often | urinat*+often,pee*+often,frequent urin*,urinat*+lot,pee*+lot,peeing all night,urinat*+night,pee*+night,wak*+urinat*,wak*+pee | Do you pass urine more often than usual? | With burning, think of infection. With great thirst, think of high sugar.
 bloodpee | Blood in the urine | blood*+urine,blood*+pee,red urine,pink urine | Is there blood in your urine? | An infection or a stone in most people. It always needs a urine test, even if it stops.
 flank | Pain in the side or back below the ribs | flank,side+back+pain*,kidney pain,kidney*+pain* | Is there pain in your side, below the ribs at the back? | The place of the kidneys. With fever it suggests an infection there.
 discharge | Unusual genital discharge | discharge+vagina*,vaginal discharge,discharge+penis,penis+discharge,discharge+smell*,discharge* | Is there unusual discharge from the vagina or penis? | Some discharge is normal in women. A new smell, colour or itch is not.
@@ -97,7 +97,7 @@ hives | Raised itchy welts that come and go | hives,welts,urticaria,raised+itch*
 redeye | Red eye | red eye*,eye*+red,pink eye,bloodshot | Is your eye red? | Mostly a virus or allergy. With pain or poor sight, it needs a doctor today.
 eyedischarge | Sticky or watery eyes | sticky eye*,eye*+discharge,watery eye*,eye*+water*,eye*+pus | Are your eyes sticky or watering? | Sticky eyes suggest an infection. Itchy, watery eyes suggest allergy.
 eyepain | Eye pain | eye*+pain*,eye*+hurt*,pain behind eye* | Does the eye itself hurt? | Pain deep in a red eye with poor sight can be glaucoma. Pain behind the eyes with fever suggests dengue.
-thirst | Great thirst | thirst* | Are you very thirsty? | With frequent urine and tiredness, test your blood sugar.
+thirst | Great thirst | thirst*,drink*+lot+water,drink*+lots,drink*+too much | Are you very thirsty? | With frequent urine and tiredness, test your blood sugar.
 hairloss | Hair loss | hair loss,hair+fall*,losing hair,hair+los* | Are you losing hair? | Stress, low iron and thyroid problems cause thinning all over. Round bald patches are different.
 cold | Always feeling cold | always cold,feel* cold,cold hands,cold intolerance | Do you feel cold when others do not? | An underactive thyroid or low iron.
 heat | Cannot stand the heat | heat intolerance,always hot,cannot stand heat | Do you feel too hot when others do not? | An overactive thyroid, or the change of life.

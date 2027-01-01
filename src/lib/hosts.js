@@ -4,7 +4,7 @@
 export const MAIN = "https://www.ompathstudy.com";
 /** `home` is the page shown at the front of the site. */
 export const SITES = {
-  health: { host: "health.ompathstudy.com", name: "Health", home: "/health", paths: ["/health", "/symptoms", "/conditions", "/symptom-checker", "/first-aid", "/medicines", "/health-calculators", "/lab-results", "/vaccines", "/outbreaks", "/visit-plan", "/wellbeing", "/get-help", "/how-we-write", "/questions", "/maswali", "/news"] },
+  health: { host: "health.ompathstudy.com", name: "Health", home: "/health", paths: ["/health", "/symptoms", "/conditions", "/symptom-checker", "/first-aid", "/medicines", "/health-calculators", "/lab-results", "/read-prescription", "/ask-a-doctor", "/vaccines", "/outbreaks", "/visit-plan", "/wellbeing", "/get-help", "/how-we-write", "/questions", "/maswali", "/news"] },
   // past papers of everything that is not a health course: nursing, pharmacy and the others study on the main site, beside medicine
   courses: { host: "courses.ompathstudy.com", name: "Courses", home: "/courses", paths: ["/courses", "/it", "/business", "/hospitality", "/social", "/science"] },
   // events, scholarships and jobs in health: what a student or graduate can do next

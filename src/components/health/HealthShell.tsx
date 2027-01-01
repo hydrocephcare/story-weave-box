@@ -51,6 +51,8 @@ export function EmergencyBar({ className }: { className?: string }) {
 }
 
 const AFTER: Record<string, string[]> = {
+  "/ask-a-doctor": ["/symptoms", "/read-prescription", "/first-aid"],
+  "/read-prescription": ["/medicines", "/lab-results", "/visit-plan"],
   "/symptoms": ["/conditions", "/questions", "/get-help"], "/conditions": ["/symptoms", "/medicines", "/questions"], "/first-aid": ["/get-help", "/symptoms", "/medicines"], "/medicines": ["/lab-results", "/questions", "/visit-plan"], "/health-calculators": ["/lab-results", "/questions", "/visit-plan"], "/lab-results": ["/health-calculators", "/visit-plan", "/questions"],
   "/vaccines": ["/outbreaks", "/questions", "/visit-plan"], "/outbreaks": ["/news", "/vaccines", "/symptoms"], "/visit-plan": ["/medicines", "/lab-results", "/symptoms"], "/wellbeing": ["/questions", "/visit-plan", "/get-help"], "/get-help": ["/first-aid", "/symptoms", "/wellbeing"], "/how-we-write": ["/questions", "/news", "/symptoms"],
 };
