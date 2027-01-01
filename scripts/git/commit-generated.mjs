@@ -42,7 +42,7 @@ for (let attempt = 1; attempt <= 5; attempt++) {
   if (git(["diff", "--cached", "--quiet"], true).status === 0) { console.log("Generated content is already current on main."); process.exit(0); }
   // a shallow copy of the project knows only its last commit, so a little more of the history is fetched to find the last build
   git(["fetch", "--depth=60", "origin", "main"], true);
-  git(["commit", "-m", deployMessage(message, git(["log", "-60", "--format=%ct %s", "origin/main"], true).stdout)]);
+  git(["commit", "-m", deployMessage(message, git(["log", "-60", "-z", "--format=%ct %B", "origin/main"], true).stdout)]);
   if (await pushToMain()) { console.log("Generated changes committed to main."); process.exit(0); }
   console.warn("Push attempt " + attempt + " raced with another main update; retrying from latest main.");
 }
