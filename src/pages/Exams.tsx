@@ -1,3 +1,4 @@
+import { useCampusPlan } from "@/lib/campus";
 import { useAllYears, useMyYear } from "@/hooks/useMyYear";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -40,11 +41,11 @@ function useCatalog() {
   return { rows, failed };
 }
 
-function detail(row: CatalogRow, all: boolean) {
+function detail(row: CatalogRow, all: boolean, plan: boolean) {
   const progress = progressOf(row.id), name = shortTitle(row.title, row.category), unit = examUnit(row.category), date = isWeekly(row.title, row.category) ? weeklyDate(row.title) : null, year = examYear(row.category, row.title);
-  const what = isWeekly(row.title, row.category) ? `Weekly exam${date ? `, ${date}` : ""}` : row.kind === "past_paper" ? "Past paper" : "Unit exam";
+  const what = isWeekly(row.title, row.category) ? `Weekly exam${date ? `, ${date}` : ""}` : row.kind === "past_paper" ? "Past paper" : plan ? "Unit exam" : "Subject exam";
   return <>
-    {[what, all && year ? `Year ${year}` : "", !name.startsWith(unit) ? unit : "", /^(?:19|20)\d\d/.test(String(row.exam_year)) ? row.exam_year : "", `${row.question_count} questions in ${row.question_count} minutes`].filter(Boolean).join(" · ")}
+    {[what, all && plan && year ? `Year ${year}` : "", !name.startsWith(unit) ? unit : "", /^(?:19|20)\d\d/.test(String(row.exam_year)) ? row.exam_year : "", `${row.question_count} questions in ${row.question_count} minutes`].filter(Boolean).join(" · ")}
     {progress && <> · <span className={`font-semibold ${"live" in progress ? "text-primary" : progress.pct >= 50 ? "text-emerald-700 dark:text-emerald-400" : "text-amber-700 dark:text-amber-400"}`}>{"live" in progress ? "Not finished" : `You got ${progress.pct}%`}</span></>}
   </>;
 }
@@ -69,11 +70,12 @@ export default function Exams() {
   const { year: selectedYear } = useMyYear();
   const [allYearsMode] = useAllYears();
   const mine = allYearsMode ? null : selectedYear;
-  const yp = params.get("year");
+  const plan = useCampusPlan();
+  const yp = plan ? params.get("year") : null;
   const year = mine ?? (yp === "all" ? null : Number(/([0-9])/.exec(yp || "")?.[1]) || (yp ? null : mine));   // no choice made yet: show the learner's own year
 
   useEffect(() => {
-    updateMetaTags({ title: "Timed medical exams with marked answers", description: "Timed medical exams for Kenyan health students: a new weekly exam for every unit, unit exams and past papers, scored with answers and explanations." });
+    updateMetaTags({ title: "Timed medical exams with marked answers", description: "Timed medical exams for health students: a new weekly exam for every subject, subject exams and past papers, scored with answers and explanations." });
   }, []);
   useEffect(() => { setVisible(18); setUnit(null); setType("all"); }, [year]);
 
@@ -107,7 +109,7 @@ export default function Exams() {
 
   const setYear = (y: number | null) => { const next = new URLSearchParams(params); next.set("year", y ? `Year ${y}` : "all"); setParams(next, { replace: true }); };
   const weekly = inYear.filter((r) => isWeekly(r.title, r.category)).length, past = inYear.filter((r) => r.kind === "past_paper").length;
-  const row = (r: CatalogRow) => <li key={r.id} className="min-w-0"><PictureRow to={setPath(r)} title={shortTitle(r.title, r.category)} picture={pictures?.(r.id) ?? null} iconFrom={`${examUnit(r.category)} ${r.title}`} detail={detail(r, !year)} /></li>;
+  const row = (r: CatalogRow) => <li key={r.id} className="min-w-0"><PictureRow to={setPath(r)} title={shortTitle(r.title, r.category)} picture={pictures?.(r.id) ?? null} iconFrom={`${examUnit(r.category)} ${r.title}`} detail={detail(r, plan && !year, plan)} /></li>;
   const h2 = "font-serif text-2xl font-bold";
   const n = (c: number, one: string) => `${c} ${one}${c === 1 ? "" : "s"}`;
 
@@ -116,8 +118,8 @@ export default function Exams() {
       <PageBand
         crumbs={[{ label: "Home", to: "/" }, { label: "Timed exams" }]}
         title="Timed exams"
-        lead="A new exam for each unit every week, plus unit exams and past papers. You get a score, then every answer explained."
-        search={{ value: q, onChange: setQ, placeholder: "Search a unit, for example pathology" }}
+        lead={`A new exam for each ${plan ? "unit" : "subject"} every week, plus past papers. You get a score, then every answer explained.`}
+        search={{ value: q, onChange: setQ, placeholder: `Search a ${plan ? "unit" : "subject"}, for example pathology` }}
         tabs={mine ? undefined : [{ value: null, label: "All years", count: pool.length || undefined }, ...YEARS.map((y) => ({ value: y, label: `Year ${y}`, count: yearCounts[y] || undefined }))]} tab={year} onTab={setYear}
         aside={<Link to="/friend-zone" className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">Challenge a friend</Link>}
       />
@@ -130,7 +132,7 @@ export default function Exams() {
           <>
             <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <CountTabs label="Type" value={type} onChange={setType} tabs={[{ value: "all", label: "All", count: inYear.length }, { value: "weekly", label: "Weekly", count: weekly }, { value: "past_paper", label: "Past papers", count: past }]} />
-              {units.length > 1 && <select value={unit || ""} onChange={(e) => setUnit(e.target.value || null)} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-72"><option value="">All units</option>{units.map(([u, c]) => <option key={u} value={u}>{u} ({c})</option>)}</select>}
+              {units.length > 1 && <select value={unit || ""} onChange={(e) => setUnit(e.target.value || null)} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-72"><option value="">All subjects</option>{units.map(([u, c]) => <option key={u} value={u}>{u} ({c})</option>)}</select>}
             </div>
             <div className="space-y-12">
               {thisWeek.length > 0 && <section><h2 className={h2}>This week</h2><ul className={`mt-1 ${rowGrid}`}>{thisWeek.map(row)}</ul></section>}

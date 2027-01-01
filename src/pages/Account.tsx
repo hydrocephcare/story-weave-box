@@ -8,7 +8,10 @@ import { supabase } from "@/integrations/supabase/client";
 import {
   AccountInfo, fetchAccount, normalizePassCode, readStoredPass, renamePassCode, useAccess, verifyCode,
 } from "@/lib/access";
-import { UNIVERSITIES, COURSES } from "@/components/LearnerProfileGate";
+import UniversityPicker from "@/components/UniversityPicker";
+import { COURSES, STAGES, allCountries, countryCalled, stageToYear, tidyUniversity } from "@/lib/profileForm";
+import { rememberProfile, useCampusPlan } from "@/lib/campus";
+import { setUniversity as rememberUniversity } from "@/lib/university";
 import { celebrate } from "@/lib/celebration";
 import { toast } from "@/hooks/use-toast";
 import AuthorProfileCard from "@/components/AuthorProfileCard";
@@ -18,9 +21,10 @@ interface StudyProfile {
   university: string;
   course: string;
   study_year: string;
+  country: string;
 }
 
-const EMPTY_PROFILE: StudyProfile = { display_name: "", university: "", course: "", study_year: "" };
+const EMPTY_PROFILE: StudyProfile = { display_name: "", university: "", course: "", study_year: "", country: "" };
 
 const field = "min-h-11 w-full rounded-xl border border-border bg-background px-3.5 text-[15px] text-foreground outline-none focus:border-primary";
 const solid = "inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-primary px-5 font-bold text-primary-foreground hover:opacity-90 disabled:opacity-50";
@@ -71,7 +75,7 @@ export default function Account() {
     let alive = true;
     (supabase as any)
       .from("profiles")
-      .select("display_name,university,course,study_year")
+      .select("display_name,university,course,study_year,country,onboarding_completed")
       .eq("user_id", user.id)
       .maybeSingle()
       .then(({ data }: { data: any }) => {
@@ -80,7 +84,8 @@ export default function Account() {
           display_name: data?.display_name || "",
           university: data?.university || "",
           course: data?.course || "",
-          study_year: data?.study_year ? String(data.study_year) : "",
+          study_year: data?.study_year ? String(data.study_year) : data?.onboarding_completed ? "done" : "",
+          country: data?.country || "",
         };
         setProfile(next);
         setProfileDraft(next);
@@ -120,6 +125,7 @@ export default function Account() {
     return () => { alive = false; };
   }, [isAdmin]);
 
+  const plan = useCampusPlan();
   const startEditProfile = () => { setProfileDraft(profile); setEditingProfile(true); };
   const cancelEditProfile = () => { setProfileDraft(profile); setEditingProfile(false); };
 
@@ -127,18 +133,22 @@ export default function Account() {
     e.preventDefault();
     if (!user || !profileDraft.display_name.trim() || !profileDraft.university || !profileDraft.course || !profileDraft.study_year) return;
     setSavingProfile(true);
+    const university = tidyUniversity(profileDraft.university);
     const { error } = await (supabase as any).from("profiles").upsert({
       user_id: user.id,
       display_name: profileDraft.display_name.trim(),
-      university: profileDraft.university,
+      university,
       course: profileDraft.course,
-      study_year: Number(profileDraft.study_year),
+      study_year: stageToYear(profileDraft.study_year),
+      country: profileDraft.country || null,
       onboarding_completed: true,
       updated_at: new Date().toISOString(),
     }, { onConflict: "user_id" });
     setSavingProfile(false);
     if (error) { toast({ title: "Profile was not saved", description: error.message, variant: "destructive" }); return; }
-    setProfile(profileDraft);
+    setProfile({ ...profileDraft, university });
+    rememberProfile(user.id, { year: stageToYear(profileDraft.study_year), university });
+    void rememberUniversity(university, true);
     setEditingProfile(false);
     celebrate();
     toast({ title: "Study profile updated" });
@@ -196,21 +206,24 @@ export default function Account() {
         {!user && <Setting title="Why sign in?" note="You can read without an account, but your progress stays on this device only.">
           <ul className="space-y-2 text-[15px] leading-relaxed">
             <li>Your progress and question results are kept on every device.</li>
-            <li>Notes and questions are chosen for your year.</li>
+            <li>Notes and questions are chosen for your course.</li>
             <li>Your subscription stays linked to your email.</li>
           </ul>
         </Setting>}
 
-        {user && <Setting title="Study profile" note="Used to show you the right year and units.">
+        {user && <Setting title="Study profile" note={plan ? "Used to show you the right year and units." : "Used to choose what you see for your course."}>
           {!profileLoaded ? <Loader2 className="h-5 w-5 animate-spin text-muted-foreground" />
             : editingProfile ? (
               <form onSubmit={saveProfile} className="grid gap-4 sm:grid-cols-2">
                 <label className="block text-sm font-semibold sm:col-span-2">Name
                   <input value={profileDraft.display_name} onChange={(e) => setProfileDraft((d) => ({ ...d, display_name: e.target.value }))} required className={`mt-1 font-normal ${field}`} />
                 </label>
-                <div className="sm:col-span-2">{pick("university", "University", UNIVERSITIES.map((x) => [x, x]))}</div>
-                {pick("course", "Course", COURSES.map((x) => [x, x]))}
-                {pick("study_year", "Current year", [1, 2, 3, 4, 5, 6].map((x) => [String(x), `Year ${x}`]))}
+                <label className="block text-sm font-semibold" htmlFor="account-university">University or college
+                  <div className="mt-1 font-normal"><UniversityPicker id="account-university" value={profileDraft.university} onChange={(university) => setProfileDraft((d) => ({ ...d, university }))} onPlace={(p) => { if (countryCalled(p.code)) setProfileDraft((d) => ({ ...d, country: p.code })); }} required className="rounded-xl" /></div>
+                </label>
+                {pick("country", "Country", allCountries().map((c) => [c.code, c.name]))}
+                {pick("course", "Course", [...new Set([profileDraft.course, ...COURSES])].filter(Boolean).map((x) => [x, x]))}
+                {pick("study_year", "How far are you?", STAGES)}
                 <div className="flex gap-3 sm:col-span-2">
                   <button type="submit" disabled={savingProfile} className={solid}>{savingProfile && <Loader2 className="h-4 w-4 animate-spin" />}Save</button>
                   <button type="button" onClick={cancelEditProfile} className={plain}>Cancel</button>
@@ -218,7 +231,7 @@ export default function Account() {
               </form>
             ) : profile.display_name ? <>
               <dl className="text-[15px]">
-                {[["Name", profile.display_name], ["University", profile.university], ["Course", profile.course], ["Year", profile.study_year ? `Year ${profile.study_year}` : ""]].map(([k, v]) => (
+                {[["Name", profile.display_name], ["University", profile.university], ["Course", profile.course], ["Country", countryCalled(profile.country)], ["Stage", STAGES.find(([v]) => v === profile.study_year)?.[1] ?? ""]].map(([k, v]) => (
                   <div key={k} className="flex justify-between gap-6 border-b border-border py-2.5"><dt className="text-muted-foreground">{k}</dt><dd className="text-right font-semibold">{v || "Not set"}</dd></div>
                 ))}
               </dl>
@@ -226,7 +239,7 @@ export default function Account() {
             </> : <button type="button" onClick={startEditProfile} className={solid}>Set up my profile</button>}
         </Setting>}
 
-        {user && <AuthorProfileCard name={profile.display_name} university={profile.university} year={profile.study_year} />}
+        {user && <AuthorProfileCard name={profile.display_name} university={profile.university} year={profile.study_year === "done" ? "" : profile.study_year} />}
 
         <Setting title="Subscription" note={info?.found ? undefined : "Already paid? Enter your pass code once and it is linked to this account."}>
           {loading ? <Loader2 className="h-5 w-5 animate-spin text-muted-foreground" />

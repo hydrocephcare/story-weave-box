@@ -1,3 +1,4 @@
+import { forReader, forReaderBody, useCampusPlan } from "@/lib/campus";
 import { shareCard } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import { useState, useEffect, useMemo, useLayoutEffect, useRef, forwardRef, memo } from "react";
@@ -550,7 +551,8 @@ function ClassicHeroInner({
     const cut = t.slice(0, 240);
     return cutAtSentence(cut) || `${cut.replace(/\s+\S*$/, "")}…`;
   })();
-  const year = yearOfCategory(category);
+  const plan = useCampusPlan();
+  const year = plan ? yearOfCategory(category) : null;
 
   const picture = cover ? <OwnFigure picture={cover} title={title} hero /> : own && !paperLine ? <img src={own} alt={title} decoding="async" className="aspect-[4/3] w-full rounded-xl bg-white object-cover" /> : null;
   return (
@@ -1439,9 +1441,10 @@ export default function BlogPost() {
   const access = useAccess();
   useHashFlash();
 
+  const plan = useCampusPlan();
   const [stored, setArticle] = useState<Article | null>(null);
   // Readers never see the stored text as it is: every note is tidied first (src/lib/noteClean.js). Admin tools that save the page keep using `stored`.
-  const article = useMemo<Article | null>(() => (stored ? { ...stored, title: cleanNoteTitle(stored.title), content: cleanNote(stored.content || "", { title: stored.title, kind: stored.content_kind || "" }) } : null), [stored]);
+  const article = useMemo<Article | null>(() => (stored ? { ...stored, title: forReader(cleanNoteTitle(stored.title), plan), content: forReaderBody(cleanNote(stored.content || "", { title: stored.title, kind: stored.content_kind || "" }), plan) } : null), [stored, plan]);
   const pictures = useOwnPictures("article", article?.id);
   const [notFound, setNotFound] = useState(false);
   const [isOffline, setIsOffline] = useState(typeof navigator !== "undefined" ? !navigator.onLine : false);
@@ -1940,9 +1943,8 @@ export default function BlogPost() {
     const unit = getCategoryDisplayName(article.category || "") || "Medical Notes";
     const keywords = [
       unit, `${unit} notes`, `${unit} MCQs`, `${unit} past paper`,
-      year ? `Year ${year} MBChB` : "MBChB",
-      "Mount Kenya University", "MKU", "UON", "KU", "Moi University",
-      "medical school Kenya", "past papers with answers", "revision notes",
+      `${unit} questions and answers`,
+      "past papers with answers", "revision notes",
     ].filter(Boolean) as string[];
 
     updateMetaTags({
@@ -1986,7 +1988,7 @@ export default function BlogPost() {
         "keywords": keywords.join(", "),
         "articleSection": unit,
         "wordCount": plain.split(/\s+/).filter(Boolean).length,
-        "educationalLevel": year ? `Year ${year} (MBChB)` : "Undergraduate medicine",
+        "educationalLevel": "Undergraduate health sciences",
         "learningResourceType": "Study notes and past paper questions",
         "datePublished": article.created_at,
         "dateModified": (article as { updated_at?: string }).updated_at || article.created_at,
@@ -2004,9 +2006,8 @@ export default function BlogPost() {
         "itemListElement": [
           { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
           { "@type": "ListItem", position: 2, name: "Notes", item: `${SITE_URL}/blog` },
-          ...(year ? [{ "@type": "ListItem", position: 3, name: `Year ${year}`, item: `${SITE_URL}/year/${year}` }] : []),
-          { "@type": "ListItem", position: year ? 4 : 3, name: unit, item: `${SITE_URL}/blog?category=${encodeURIComponent(article.category || "")}` },
-          { "@type": "ListItem", position: year ? 5 : 4, name: metaTitle.slice(0, 110), item: canonicalUrl },
+          { "@type": "ListItem", position: 3, name: unit, item: `${SITE_URL}/blog?unit=${encodeURIComponent(unit)}` },
+          { "@type": "ListItem", position: 4, name: metaTitle.slice(0, 110), item: canonicalUrl },
         ],
       },
     ]);
@@ -2083,7 +2084,7 @@ export default function BlogPost() {
   })();
   const isPastPaperPage = /^(?:past paper|exam paper|question paper)$/i.test(String((article as any).content_type || "").trim()) || Boolean(paperLine);
   const reading: Related[] = [
-    ...(pageTopic?.src ?? []).filter((x) => x.m).slice(0, 5).map((x) => ({ to: x.u, title: cleanNoteTitle(x.t), detail: [x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
+    ...(pageTopic?.src ?? []).filter((x) => x.m).slice(0, 5).map((x) => ({ to: x.u, title: forReader(cleanNoteTitle(x.t), plan), detail: [plan && x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
     ...related.articles.slice(0, 6).map((a: any) => ({ to: buildBlogPath(a), title: decodeEntities(a.title || ""), detail: getCategoryDisplayName(a.category), kind: "article" as const, id: a.id })),
     ...related.mcqs.slice(0, 3).map((m: any) => ({ to: buildMcqPath(m), title: m.title, detail: `MCQs${m.question_count ? ` · ${m.question_count} questions` : ""}`, kind: "mcq" as const, id: m.id })),
     ...related.flashcards.slice(0, 2).map((f: any) => ({ to: buildFlashcardPath(f), title: f.title, detail: "Flashcards", kind: "flashcard" as const, id: f.id })),
@@ -2201,7 +2202,7 @@ export default function BlogPost() {
             )}
             {!bandHero && heroEl}
 
-            {!slideDeck && <OutlineLine title={article.title || ""} year={yearOfCategory(article.category)} className="mb-4" />}
+            {plan && !slideDeck && <OutlineLine title={article.title || ""} year={yearOfCategory(article.category)} className="mb-4" />}
             {article.slug && !/^\s*#{1,3}\s*key points/i.test(article.content || "") && <PageSummary id={`a:${article.slug}`} className="mb-6 max-sm:hidden [&_p:first-child]:text-sm [&_p:first-child]:normal-case [&_p:first-child]:tracking-normal" />}
             {!slideDeck && (article.content || "").length > 600 && <StudyTools className="mb-6 max-sm:[&>div:first-child]:-mx-5 max-sm:[&>div:first-child]:flex-nowrap max-sm:[&>div:first-child]:overflow-x-auto max-sm:[&>div:first-child]:px-5 max-sm:[&>div:first-child]:[scrollbar-width:none] max-sm:[&>div>div]:shrink-0 max-sm:[&>div>div]:flex-nowrap max-sm:[&_button]:shrink-0 max-sm:[&_button]:whitespace-nowrap" title={article.title || ""} path={buildBlogPath(article)} text={(article.content || "").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").slice(0, 6000)} articleId={article.id} category={article.category} onPaper={() => setPreviewOpen(true)} />}
 

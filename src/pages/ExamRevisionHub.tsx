@@ -1,3 +1,4 @@
+import { useCampusPlan } from "@/lib/campus";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Upload } from "lucide-react";
@@ -23,7 +24,8 @@ export default function ExamRevisionHub() {
   const [params, setParams] = useSearchParams();
   const { year: myYear } = useMyYear();
   const [uni] = useUniversity();
-  const year = Number(params.get("year")) || myYear || 4;
+  const plan = useCampusPlan(), word = plan ? "unit" : "subject";
+  const year = plan ? Number(params.get("year")) || myYear || 4 : null, ofYear = year ? `Year ${year} ` : "";
   const semParam = Number(params.get("sem"));
   const sem = [1, 2, 3].includes(semParam) ? semParam : 0;
   const [q, setQ] = useState("");
@@ -34,14 +36,14 @@ export default function ExamRevisionHub() {
   const autoSem = currentSemester();
 
   useEffect(() => setAllUniversities(!isMku(uni)), [uni]);
-  const scoped = useMemo(() => items.filter((i) => i.year === year && (allUniversities || !i.university || isMku(i.university))), [items, year, allUniversities]);
+  const scoped = useMemo(() => items.filter((i) => (!year || i.year === year) && (allUniversities || !i.university || isMku(i.university))), [items, year, allUniversities]);
   const units = useMemo(() => unitsByExam(scoped), [scoped]);
   const asked = params.get("unit") || "";
   const unit = units.find((u) => u.unit === asked || u.unit === canonicalUnit(asked))?.unit ?? "";
   useEffect(() => {
     updateMetaTags({
-      title: unit ? `${unit} exams, Year ${year}: CATs and past papers` : `Year ${year} exams by semester: CATs, main exams and past papers`,
-      description: `${unit || `Year ${year}`} exam revision for medical students: real CAT 1, CAT 2, CAT 3 and main exam papers by semester, with practice questions and answers.`,
+      title: unit ? `${unit} exams${year ? `, Year ${year}` : ""}: CATs and past papers` : year ? `Year ${year} exams by semester: CATs, main exams and past papers` : "Exam papers by subject: tests, main exams and past papers",
+      description: `${unit || (year ? `Year ${year}` : "Subject by subject")} exam revision for medical students: real CAT 1, CAT 2, CAT 3 and main exam papers, with practice questions and answers.`,
     });
   }, [unit, year]);
 
@@ -51,12 +53,12 @@ export default function ExamRevisionHub() {
   const parts = useMemo<Part[]>(() => {
     const cutsOf = (list: ExamItem[], slots: CutSlot[]) => slots.map((slot) => ({ slot, list: list.filter((i) => i.slot === slot) })).filter((c) => c.list.length);
     const exams = own.filter((i) => i.slot !== "Practice and weekly exams");
-    const out: Part[] = ([1, 2, 3] as const).map((s) => ({ id: `s${s}`, title: `Semester ${s}`, note: s === autoSem ? "The semester you are in now" : undefined, cuts: cutsOf(exams.filter((i) => i.sem === s), SLOTS.slice(0, 5)) }));
-    out.push({ id: "s0", title: out.some((p) => p.cuts.length) ? "Semester not written on the paper" : "Exams", cuts: cutsOf(exams.filter((i) => i.sem === null), SLOTS.slice(0, 5)) });
-    out.push({ id: "practice", title: "Practice for this unit", note: "Question sets and weekly exams made from the notes", cuts: cutsOf(own, ["Practice and weekly exams"]) });
+    const out: Part[] = !plan ? [] : ([1, 2, 3] as const).map((s) => ({ id: `s${s}`, title: `Semester ${s}`, note: s === autoSem ? "The semester you are in now" : undefined, cuts: cutsOf(exams.filter((i) => i.sem === s), SLOTS.slice(0, 5)) }));
+    out.push({ id: "s0", title: out.some((p) => p.cuts.length) ? "Semester not written on the paper" : "Exams", cuts: cutsOf(exams.filter((i) => !plan || i.sem === null), SLOTS.slice(0, 5)) });
+    out.push({ id: "practice", title: `Practice for this ${word}`, note: "Question sets and weekly exams made from the notes", cuts: cutsOf(own, ["Practice and weekly exams"]) });
     return out.filter((p) => p.cuts.length && (!sem || p.id === `s${sem}` || p.id === "practice"));
-  }, [own, sem, autoSem]);
-  const semesters = ([1, 2, 3] as const).filter((s) => own.some((i) => i.sem === s && i.slot !== "Practice and weekly exams"));
+  }, [own, sem, autoSem, plan, word]);
+  const semesters = !plan ? [] : ([1, 2, 3] as const).filter((s) => own.some((i) => i.sem === s && i.slot !== "Practice and weekly exams"));
 
   const set = (key: string, value: string | null) => {
     const next = new URLSearchParams(params);
@@ -68,16 +70,16 @@ export default function ExamRevisionHub() {
   const row = (i: ExamItem) => (
     <li key={i.id} className="min-w-0"><PictureRow to={i.href} title={i.title} picture={pictures?.(i.id) ?? null} iconFrom={`${i.unit} ${i.title}`} detail={<><span className={i.real ? "font-semibold text-amber-700 dark:text-amber-300" : ""}>{i.real ? "Real past paper" : "Practice"}</span>{[unit ? "" : i.unit, i.examYear, `${i.questions} question${i.questions === 1 ? "" : "s"}`].filter(Boolean).map((x) => ` · ${x}`).join("")}</>} /></li>
   );
-  const near = units.filter((u) => u.next && u.next.days <= 60), others = units.filter((u) => !near.includes(u));
+  const near = units.filter((u) => plan && u.next && u.next.days <= 60), others = units.filter((u) => !near.includes(u));
   const real = scoped.filter((i) => i.real).length;
 
   return (
     <main>
       <PageBand
-        crumbs={[{ label: "Past papers", to: "/papers" }, ...(unit ? [{ label: `Year ${year} exams`, to: `/exam-revision?year=${year}` }, { label: unit }] : [{ label: "Exams" }])]}
-        title={unit ? `${unit} exams` : `Year ${year} exams`}
-        lead={unit ? "Every CAT and main exam we have for this unit, semester by semester." : "Choose a unit to see its CATs and main exams by semester. Units whose exam month is near come first."}
-        search={{ value: q, onChange: setQ, placeholder: unit ? `Search ${unit} exams` : "Search a unit or paper, for example surgery 2024" }}
+        crumbs={[{ label: "Past papers", to: "/papers" }, ...(unit ? [{ label: `${ofYear}${year ? "exams" : "Exams"}`, to: year ? `/exam-revision?year=${year}` : "/exam-revision" }, { label: unit }] : [{ label: "Exams" }])]}
+        title={unit ? `${unit} exams` : year ? `Year ${year} exams` : "Exams by subject"}
+        lead={unit ? `Every CAT and main exam we have for this ${word}${plan ? ", semester by semester" : ""}.` : plan ? "Choose a unit to see its CATs and main exams by semester. Units whose exam month is near come first." : "Choose a subject to see its tests, main exams and practice sets."}
+        search={{ value: q, onChange: setQ, placeholder: unit ? `Search ${unit} exams` : `Search a ${word} or paper, for example surgery 2024` }}
         tabs={YEARS.map((y) => ({ value: y, label: `Year ${y}` }))} tab={year} onTab={(y) => set("year", String(y))}
       />
       <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
@@ -87,7 +89,7 @@ export default function ExamRevisionHub() {
           <p role="alert" className="mt-8">The papers could not be loaded just now. <button type="button" onClick={() => window.location.reload()} className="font-bold text-primary underline">Try again</button></p>
         ) : needles.length ? (
           <>
-            <p className="text-base text-muted-foreground">{found.length} {found.length === 1 ? "result" : "results"} in Year {year}{unit ? `, ${unit}` : ""}</p>
+            <p className="text-base text-muted-foreground">{found.length} {found.length === 1 ? "result" : "results"}{year ? ` in Year ${year}` : ""}{unit ? `${year ? "," : " in"} ${unit}` : ""}</p>
             <ul className={`mt-1 ${rowGrid}`}>{found.slice(0, 40).map(row)}</ul>
           </>
         ) : unit ? (
@@ -115,17 +117,17 @@ export default function ExamRevisionHub() {
             {own.some((i) => i.byMonth) && <p className="mt-6 text-sm text-muted-foreground">Papers that give only a date are placed by the month they were sat.</p>}
           </>
         ) : units.length === 0 ? (
-          <p className="py-10 text-center text-base text-muted-foreground">Nothing for Year {year} yet. Add a paper below and it will show here.</p>
+          <p className="py-10 text-center text-base text-muted-foreground">Nothing{year ? ` for Year ${year}` : ""} yet. Add a paper below and it will show here.</p>
         ) : (
           <>
             {near.length > 0 && <section aria-labelledby="near"><h2 id="near" className="font-serif text-2xl font-bold">Coming up</h2><p className="mt-0.5 text-base text-muted-foreground">Worked out from the months past papers were sat. Check your own timetable for the exact day.</p><ul className="mt-2 grid gap-x-12 md:grid-cols-2">{near.map((u) => <UnitExamRow key={u.unit} unit={u} year={year} />)}</ul></section>}
-            <section aria-labelledby="units" className={near.length ? "mt-12" : ""}><h2 id="units" className="font-serif text-2xl font-bold">{near.length ? "Other units" : `Year ${year} units`}</h2><p className="mt-0.5 text-base text-muted-foreground">{real} real {real === 1 ? "paper" : "papers"} and {scoped.length - real} practice sets in this year</p><ul className="mt-2 grid gap-x-12 md:grid-cols-2">{others.map((u) => <UnitExamRow key={u.unit} unit={u} year={year} />)}</ul></section>
+            <section aria-labelledby="units" className={near.length ? "mt-12" : ""}><h2 id="units" className="font-serif text-2xl font-bold">{near.length ? "Other units" : year ? `Year ${year} units` : "Subjects"}</h2><p className="mt-0.5 text-base text-muted-foreground">{real} real {real === 1 ? "paper" : "papers"} and {scoped.length - real} practice sets{year ? " in this year" : ""}</p><ul className="mt-2 grid gap-x-12 md:grid-cols-2">{others.map((u) => <UnitExamRow key={u.unit} unit={u} year={year} />)}</ul></section>
           </>
         )}
-        {isMku(uni) && !loading && <label className="mt-8 inline-flex min-h-10 cursor-pointer items-center gap-2 text-base"><input type="checkbox" checked={!allUniversities} onChange={() => setAllUniversities(!allUniversities)} className="h-4 w-4 accent-[hsl(var(--primary))]" /> Only Mount Kenya University papers</label>}
+        {plan && isMku(uni) && !loading && <label className="mt-8 inline-flex min-h-10 cursor-pointer items-center gap-2 text-base"><input type="checkbox" checked={!allUniversities} onChange={() => setAllUniversities(!allUniversities)} className="h-4 w-4 accent-[hsl(var(--primary))]" /> Only Mount Kenya University papers</label>}
 
         <section className="mt-14 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 border-t border-border pt-8">
-          <div className="max-w-2xl"><h2 className="font-serif text-2xl font-bold">Have a paper we do not?</h2><p className="mt-1 text-muted-foreground">Add it as a photo, PDF or Word file. We read the questions, put them under the right unit and CAT, and delete your file.</p></div>
+          <div className="max-w-2xl"><h2 className="font-serif text-2xl font-bold">Have a paper we do not?</h2><p className="mt-1 text-muted-foreground">Add it as a photo, PDF or Word file. We read the questions, put them under the right {word} and CAT, and delete your file.</p></div>
           <Link to="/contribute" className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 font-bold text-primary-foreground hover:opacity-90"><Upload className="h-4 w-4" aria-hidden /> Add a paper</Link>
         </section>
       </div>

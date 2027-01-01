@@ -1,3 +1,4 @@
+import { useCampusPlan } from "@/lib/campus";
 import { useEffect, useMemo, useState } from "react";
 import FriendZoneTeaser from "@/components/FriendZoneTeaser";
 import { Link, useSearchParams } from "react-router-dom";
@@ -59,11 +60,12 @@ export default function McqHub() {
   const { year: myYear, ready: yearReady } = useScopedYear();
   const [currentUnit, setCurrentUnit] = useCurrentUnit();
   // a student who has chosen a year sees that year's banks only; everyone else can browse any year
-  const year = myYear ?? (Number(/(\d)/.exec(params.get("year") || "")?.[1]) || null);
+  const plan = useCampusPlan(), word = plan ? "unit" : "subject";
+  const year = !plan ? null : myYear ?? (Number(/(\d)/.exec(params.get("year") || "")?.[1]) || null);
   const unit = params.get("unit") || currentUnit || null;
 
   useEffect(() => {
-    updateMetaTags({ title: "MCQ Library", description: "Practice multiple-choice questions by year and unit for Kenyan medical and health-science students, with an explanation for every answer." });
+    updateMetaTags({ title: "MCQ Library", description: "Practise multiple-choice questions by subject for medical, nursing and other health students, with an explanation for every answer." });
     let live = true;
     void loadMcqCatalog().then((data) => { if (live) setRows(data); }).catch(() => { if (live) { setRows([]); setLoadError(true); } });
     return () => { live = false; };
@@ -149,7 +151,7 @@ export default function McqHub() {
                         <span className="w-12 shrink-0 text-right leading-none"><span className="block font-serif text-2xl font-bold tabular-nums">{r.question_count}</span><span className="mt-0.5 block text-[11px] text-muted-foreground">MCQs</span></span>
                         <span className="min-w-0 flex-1">
                           <span className="block text-base font-semibold leading-snug group-hover:text-primary">{topicOf(r.title, r.category)}</span>
-                          <span className="mt-0.5 block text-[13px] text-muted-foreground">{[bucketFor(r) === "past_paper" ? "Past paper" : bucketFor(r) === "cat" ? "CAT" : "", unit ? "" : unitLabel(r.category), !year && y ? `Year ${y}` : ""].filter(Boolean).join(" · ") || "Topic practice"}</span>
+                          <span className="mt-0.5 block text-[13px] text-muted-foreground">{[bucketFor(r) === "past_paper" ? "Past paper" : bucketFor(r) === "cat" ? "CAT" : "", unit ? "" : unitLabel(r.category), plan && !year && y ? `Year ${y}` : ""].filter(Boolean).join(" · ") || "Topic practice"}</span>
                         </span>
                         {a ? <span className={cn("shrink-0 text-sm font-bold tabular-nums", a.pct >= 60 ? "text-emerald-600 dark:text-emerald-400" : "text-amber-600 dark:text-amber-400")}>{a.pct}%</span> : <span className="hidden shrink-0 text-sm font-bold text-primary sm:block">Start</span>}
                       </Link>
@@ -162,14 +164,14 @@ export default function McqHub() {
           </>
         ) : folders.length === 0 ? (
           <div className="py-14 text-center">
-            <h2 className="font-serif text-xl font-bold">No MCQs for Year {year} yet</h2>
+            <h2 className="font-serif text-xl font-bold">No MCQs{year ? ` for Year ${year}` : ""} yet</h2>
             <p className="mt-1 text-[15px] text-muted-foreground">Sets are added as notes are published.</p>
             <button type="button" onClick={() => go({ year: null })} className="mt-4 h-11 rounded-lg bg-primary px-5 text-sm font-bold text-primary-foreground">See all years</button>
           </div>
         ) : (
           <>
             <div className="grid overflow-hidden rounded-xl bg-primary/10 sm:grid-cols-3">
-              {([["/smart-practice", Target, "Ten picked for you", "From your weak units and mistakes"], ["/exams", Timer, "Sit a timed exam", "A full paper against the clock"], ["/mistakes", RotateCcw, "Redo your mistakes", "Every question you got wrong"]] as const).map(([to, Icon, label, detail], i) => (
+              {([["/smart-practice", Target, "Ten picked for you", `From your weak ${word}s and mistakes`], ["/exams", Timer, "Sit a timed exam", "A full paper against the clock"], ["/mistakes", RotateCcw, "Redo your mistakes", "Every question you got wrong"]] as const).map(([to, Icon, label, detail], i) => (
                 <Link key={to} to={to} className={cn("flex items-center gap-4 p-5 transition-colors hover:bg-primary/10", i > 0 && "border-t border-primary/15 sm:border-l sm:border-t-0")}><Icon className="h-7 w-7 shrink-0 text-primary" aria-hidden /><span><span className="block text-base font-bold">{label}</span><span className="block text-[13px] text-muted-foreground">{detail}</span></span></Link>
               ))}
             </div>
@@ -183,11 +185,11 @@ export default function McqHub() {
 
             <section className="mt-10" aria-labelledby="mcq-units">
               <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3 border-b border-border">
-                <h2 id="mcq-units" className="pb-2.5 font-serif text-2xl font-bold tracking-tight">{byTopic ? (year ? `Year ${year} topics` : "Topics by year") : "Choose a unit"}</h2>
-                <div className="flex gap-6" role="group" aria-label="Arrange by">{([[false, "By unit"], [true, "By topic"]] as const).map(([v, label]) => <button key={label} type="button" aria-pressed={byTopic === v} onClick={() => setView(v)} className={cn("-mb-px border-b-[3px] pb-2.5 text-base font-bold", byTopic === v ? "border-primary" : "border-transparent text-muted-foreground hover:text-foreground")}>{label}</button>)}</div>
+                <h2 id="mcq-units" className="pb-2.5 font-serif text-2xl font-bold tracking-tight">{byTopic ? (year ? `Year ${year} topics` : plan ? "Topics by year" : "Topics") : `Choose a ${word}`}</h2>
+                <div className="flex gap-6" role="group" aria-label="Arrange by">{([[false, `By ${word}`], [true, "By topic"]] as const).map(([v, label]) => <button key={label} type="button" aria-pressed={byTopic === v} onClick={() => setView(v)} className={cn("-mb-px border-b-[3px] pb-2.5 text-base font-bold", byTopic === v ? "border-primary" : "border-transparent text-muted-foreground hover:text-foreground")}>{label}</button>)}</div>
               </div>
-              {byTopic && !year && <div className="mt-5"><p className="text-base text-muted-foreground">Each year has its own topics. Choose yours.</p><div className="mt-3 flex flex-wrap gap-3">{YEARS.filter((y) => yearCount(y) > 0).map((y) => <button key={y} type="button" onClick={() => go({ year: y })} className="min-h-11 rounded-xl border border-border px-5 text-base font-bold hover:border-primary hover:text-primary">Year {y}</button>)}</div></div>}
-              {byTopic && year && folders.map(([name]) => { const sets = inYear.filter((r) => unitLabel(r.category) === name && bucketFor(r) === "topic"); return sets.length ? <McqTopicList key={`${year}-${name}`} heading={name} sets={sets} nameOf={(r) => topicOf(r.title, r.category)} pathOf={setPath} /> : null; })}
+              {byTopic && plan && !year && <div className="mt-5"><p className="text-base text-muted-foreground">Each year has its own topics. Choose yours.</p><div className="mt-3 flex flex-wrap gap-3">{YEARS.filter((y) => yearCount(y) > 0).map((y) => <button key={y} type="button" onClick={() => go({ year: y })} className="min-h-11 rounded-xl border border-border px-5 text-base font-bold hover:border-primary hover:text-primary">Year {y}</button>)}</div></div>}
+              {byTopic && (year || !plan) && folders.map(([name]) => { const sets = inYear.filter((r) => unitLabel(r.category) === name && bucketFor(r) === "topic"); return sets.length ? <McqTopicList key={`${year}-${name}`} heading={name} sets={sets} nameOf={(r) => topicOf(r.title, r.category)} pathOf={setPath} /> : null; })}
               {!byTopic && <ul className="mt-2 grid gap-x-12 md:grid-cols-2">
                 {folders.map(([name, f]) => {
                   const Icon = iconFor(name), pct = Math.round((f.done / f.sets) * 100);

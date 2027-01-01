@@ -14,11 +14,11 @@ export const unitLabel = (category: string): string => {
 
 export const sameUnit = (a: string, b: string): boolean => unitLabel(a).toLowerCase() === unitLabel(b).toLowerCase();
 
-/** A year's units with every spelling and label merged into one entry, biggest first. */
-export function unitsOfYear(categories: CategoryCount[], year: number): UnitGroup[] {
+/** A year's units, or with no year every subject on the site, with every spelling and label merged into one entry, biggest first. */
+export function unitsOfYear(categories: CategoryCount[], year: number | null): UnitGroup[] {
   const map = new Map<string, UnitGroup & { top: number }>();
   for (const c of categories) {
-    if (getYearFromCategory(c.name) !== `Year ${year}`) continue;
+    if (year ? getYearFromCategory(c.name) !== `Year ${year}` : /^(stories|uncategorized)$/i.test(c.name.trim())) continue;
     const name = unitLabel(c.name);
     const key = name.toLowerCase();
     const size = c.articles * 2 + c.mcqs + c.flashcards;

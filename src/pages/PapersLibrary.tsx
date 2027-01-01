@@ -1,3 +1,4 @@
+import { forReader, useCampusPlan } from "@/lib/campus";
 import { useEffect, useMemo, useState } from "react";
 import { siteRows, siteRpc } from "@/lib/site-data";
 import { Link, useSearchParams } from "react-router-dom";
@@ -104,7 +105,7 @@ const partLabel = (r: ExamResource) => {
 const joinPapers = (rows: ExamResource[]): Paper[] => {
   const map = new Map<string, Paper>();
   for (const r of rows) {
-    const title = baseTitle(r.title), unit = unitLabel(r.unit), key = `${r.year}|${unit}|${title.toLowerCase()}`;
+    const title = forReader(baseTitle(r.title)), unit = unitLabel(r.unit), key = `${r.year}|${unit}|${title.toLowerCase()}`;
     const paper = map.get(key);
     const part = { label: partLabel(r), href: r.href };
     if (!paper) { map.set(key, { key, title, unit, year: r.year, sat: /\b(20[012]\d)\b/.exec(title)?.[1] || /\b(20[012]\d)\b/.exec(String(r.examYear))?.[1] || "", tab: tabOf(r), at: r.at, parts: [part] }); continue; }
@@ -136,7 +137,8 @@ export default function PapersLibrary() {
   const [retryKey, setRetryKey] = useState(0);
   const [query, setQuery] = useState(() => params.get("q") || "");
   const [visible, setVisible] = useState(40);
-  const year = params.get("year") === "all" || !params.get("year") ? null : Number(params.get("year")) || null;
+  const plan = useCampusPlan(), word = plan ? "unit" : "subject";
+  const year = !plan || params.get("year") === "all" || !params.get("year") ? null : Number(params.get("year")) || null;
   const kind = (params.get("type") || "all") as string;
   const unit = params.get("unit") || "";
   useEffect(() => { setVisible(40); }, [year, kind, unit, query]);
@@ -257,7 +259,7 @@ export default function PapersLibrary() {
   // one unit reads by the year the exam was sat; every unit together reads unit by unit
   const sittings = useMemo(() => {
     const m = new Map<string, Paper[]>();
-    for (const p of filtered.slice(0, visible)) { const k = p.sat || "Year not recorded"; m.set(k, [...(m.get(k) ?? []), p]); }
+    for (const p of filtered.slice(0, visible)) { const k = p.sat || "Date not recorded"; m.set(k, [...(m.get(k) ?? []), p]); }
     return [...m.entries()];
   }, [filtered, visible]);
   const setFilter = (key: string, value: string) => { const next = new URLSearchParams(params); if (value) next.set(key, value); else next.delete(key); setParams(next, { replace: true }); };
@@ -267,8 +269,8 @@ export default function PapersLibrary() {
 
   return <div className="min-h-screen bg-background">
     <Helmet>
-      <title>CATs, Exams & Past Papers by Year and Semester | OmpathStudy</title>
-      <meta name="description" content="Browse medical CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs by academic year, semester and unit." />
+      <title>CATs, Exams and Past Papers by Subject | OmpathStudy</title>
+      <meta name="description" content="Browse medical CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs, arranged by subject with answers." />
       <link rel="canonical" href="https://www.ompathstudy.com/papers" />
     </Helmet>
     <PageBand
@@ -276,7 +278,7 @@ export default function PapersLibrary() {
       title={activeUnit ? `${activeUnit} papers` : year ? `Year ${year} past papers` : "Past papers and CATs"}
       lead="Real CATs and exams, with the MCQs and written questions of each paper together."
       aside={activeUnit ? undefined : <Link to="/contribute" className="inline-flex h-11 items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-sm font-bold text-slate-900 hover:brightness-105"><CloudUpload className="h-4 w-4" aria-hidden /> Add a paper</Link>}
-      search={{ value: query, onChange: setQuery, placeholder: "Search a unit, year or paper, for example surgery 2023" }}
+      search={{ value: query, onChange: setQuery, placeholder: `Search a ${word}, year or paper, for example surgery 2023` }}
       tabs={[{ value: null, label: "All years" }, ...[1, 2, 3, 4, 5, 6].map((y) => ({ value: y, label: `Year ${y}` }))]}
       tab={year}
       onTab={(y) => { const next = new URLSearchParams(params); next.set("year", y ? String(y) : "all"); next.delete("unit"); setParams(next, { replace: true }); }}
@@ -284,15 +286,15 @@ export default function PapersLibrary() {
     <div className="mx-auto max-w-6xl gap-10 px-5 py-7 sm:py-9 lg:grid lg:grid-cols-[220px_minmax(0,1fr)]">
       <aside className="hidden lg:block" aria-label="Units">
         <StickyRail><div className="max-h-[calc(100vh-6rem)] overflow-y-auto [scrollbar-width:none] pr-1">
-          <h2 className="pb-1.5 text-sm font-bold">Units</h2>
+          <h2 className="pb-1.5 text-sm font-bold">{plan ? "Units" : "Subjects"}</h2>
           <ul className="border-l border-border">
-            {[["", counts.find((c) => c.type === kind)?.count ?? 0] as [string, number], ...units].map(([name, n]) => { const on = name.toLowerCase() === activeUnit.toLowerCase(); return <li key={name || "all"}><button type="button" onClick={() => openUnit(name)} aria-current={on ? "page" : undefined} className={cn("-ml-px flex w-full items-baseline justify-between gap-2 border-l-2 py-1.5 pl-3 text-left text-sm", on ? "border-primary font-bold text-primary" : "border-transparent text-muted-foreground hover:border-foreground/40 hover:text-foreground")}><span className="min-w-0">{name || "All units"}</span>{!!name && <span className="shrink-0 text-xs tabular-nums opacity-70">{n}</span>}</button></li>; })}
+            {[["", counts.find((c) => c.type === kind)?.count ?? 0] as [string, number], ...units].map(([name, n]) => { const on = name.toLowerCase() === activeUnit.toLowerCase(); return <li key={name || "all"}><button type="button" onClick={() => openUnit(name)} aria-current={on ? "page" : undefined} className={cn("-ml-px flex w-full items-baseline justify-between gap-2 border-l-2 py-1.5 pl-3 text-left text-sm", on ? "border-primary font-bold text-primary" : "border-transparent text-muted-foreground hover:border-foreground/40 hover:text-foreground")}><span className="min-w-0">{name || "All subjects"}</span>{!!name && <span className="shrink-0 text-xs tabular-nums opacity-70">{n}</span>}</button></li>; })}
           </ul>
         </div></StickyRail>
       </aside>
       <div className="min-w-0">
         <label className="relative mb-5 block lg:hidden"><span className="sr-only">Unit</span>
-          <select value={activeUnit} onChange={(e) => openUnit(e.target.value)} className="h-12 w-full appearance-none rounded-lg border border-input bg-card px-4 pr-10 text-[15px] font-semibold"><option value="">All units</option>{units.map(([name, n]) => <option key={name} value={name}>{name} ({n})</option>)}{activeUnit && !units.some(([name]) => name === activeUnit) && <option value={activeUnit}>{activeUnit}</option>}</select>
+          <select value={activeUnit} onChange={(e) => openUnit(e.target.value)} className="h-12 w-full appearance-none rounded-lg border border-input bg-card px-4 pr-10 text-[15px] font-semibold"><option value="">All subjects</option>{units.map(([name, n]) => <option key={name} value={name}>{name} ({n})</option>)}{activeUnit && !units.some(([name]) => name === activeUnit) && <option value={activeUnit}>{activeUnit}</option>}</select>
           <ChevronDown className="pointer-events-none absolute right-3.5 top-4 h-4 w-4 text-muted-foreground" aria-hidden />
         </label>
         <div className="flex gap-5 overflow-x-auto border-b-2 border-foreground" style={{ scrollbarWidth: "none" }} role="group" aria-label="Kind of paper">
@@ -303,7 +305,7 @@ export default function PapersLibrary() {
         : loadError ? <div role="alert" className="mt-6 rounded-xl border border-amber-500/40 bg-amber-500/5 p-8 text-center"><h2 className="font-serif text-xl font-bold">The assessment library could not be loaded</h2><p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-muted-foreground">Published assessments have not been deleted. The library is temporarily unavailable, so nothing here should be read as an empty list.</p><button type="button" onClick={retryLoad} className="mt-4 h-11 rounded-lg bg-primary px-5 text-sm font-bold text-primary-foreground">Try again</button></div>
         : !filtered.length ? <div className="py-14 text-center"><FileText className="mx-auto h-8 w-8 text-muted-foreground" aria-hidden /><h2 className="mt-3 font-serif text-xl font-bold">No matching assessments</h2><p className="mt-1 text-[15px] text-muted-foreground">Try another year, unit or kind. If you have the paper, you can add it.</p><div className="mt-4 flex justify-center gap-3"><button type="button" onClick={() => { setQuery(""); setParams(new URLSearchParams()); }} className="h-11 rounded-lg bg-primary px-5 text-sm font-bold text-primary-foreground">Clear filters</button><Link to="/contribute" className="inline-flex h-11 items-center rounded-lg border border-border px-5 text-sm font-bold hover:border-primary">Add a paper</Link></div></div>
         : activeUnit ? <>
-          {sittings.map(([sat, list]) => <section key={sat} className="pt-7 sm:grid sm:grid-cols-[92px_minmax(0,1fr)] sm:gap-4" aria-label={sat}><h2 className={cn("font-serif font-bold", /^\d/.test(sat) ? "text-2xl tabular-nums" : "pt-3.5 text-[15px] leading-tight text-muted-foreground")}>{sat}</h2><ul className="border-t border-border">{list.map((p) => <PaperRow key={p.key} paper={p} showYear={!year} />)}</ul></section>)}
+          {sittings.map(([sat, list]) => <section key={sat} className="pt-7 sm:grid sm:grid-cols-[92px_minmax(0,1fr)] sm:gap-4" aria-label={sat}><h2 className={cn("font-serif font-bold", /^\d/.test(sat) ? "text-2xl tabular-nums" : "pt-3.5 text-[15px] leading-tight text-muted-foreground")}>{sat}</h2><ul className="border-t border-border">{list.map((p) => <PaperRow key={p.key} paper={p} showYear={plan && !year} />)}</ul></section>)}
           {filtered.length > visible && <button type="button" onClick={() => setVisible((n) => n + 40)} className="mt-6 flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-border text-sm font-bold hover:bg-muted">Show more {noun} <span className="font-normal text-muted-foreground">{filtered.length - visible} left</span></button>}
         </>
         : units.map(([name, n]) => {
@@ -314,7 +316,7 @@ export default function PapersLibrary() {
               <div className="min-w-0 flex-1"><h2 className="font-serif text-xl font-bold leading-tight">{name}</h2><p className="text-[13px] text-muted-foreground">{n} {n === 1 ? noun.slice(0, -1) : noun}</p></div>
               {n > 4 && <button type="button" onClick={() => openUnit(name)} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">See all {n} <ArrowRight className="h-4 w-4" aria-hidden /></button>}
             </div>
-            <ul>{list.slice(0, 4).map((p) => <PaperRow key={p.key} paper={p} showYear={!year} />)}</ul>
+            <ul>{list.slice(0, 4).map((p) => <PaperRow key={p.key} paper={p} showYear={plan && !year} />)}</ul>
           </section>;
         })}
       </div>

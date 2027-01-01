@@ -15,7 +15,7 @@ function yearIn(s: string): number | null {
 }
 
 const SECTIONS = [
-  { label: "Notes by year and unit", href: "/year/1" },
+  { label: "Notes by subject", href: "/blog" },
   { label: "Past papers and CATs", href: "/papers" },
   { label: "MCQ sets", href: "/mcqs" },
   { label: "Flashcards", href: "/flashcards" },

@@ -1,3 +1,4 @@
+import { forReader } from "@/lib/campus";
 import { Link, useLocation } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import { buildBlogPath, getContentKind, type Article } from "@/lib/store";
@@ -8,7 +9,7 @@ import { cleanTitle } from "@/components/NoteRow";
 export default function NoteItem({ article, showUnit = true }: { article: Article; showUnit?: boolean }) {
   const location = useLocation();
   const kind = getContentKind(article.title, article.category, article.content_kind || "");
-  const about = (article.meta_description || "").replace(/\s+/g, " ").trim();
+  const about = forReader((article.meta_description || "").replace(/\s+/g, " ").trim());
   const date = new Date(article.updated_at || article.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
   return (
     <li className="border-b border-border/70">

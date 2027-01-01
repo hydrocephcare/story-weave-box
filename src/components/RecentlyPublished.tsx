@@ -1,3 +1,4 @@
+import { forReader } from "@/lib/campus";
 import { isPublicMcqSet } from "@/lib/content-policy";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
@@ -104,7 +105,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       rows.push({ key: "static:" + n.slug, title: n.title, to: "/notes/" + n.slug, kind, year: n.year, unit: n.unit, at: timestamp(n.updated), image: null, semester: null });
     }
     const unique = new Map<string, ResourceRow>();
-    for (const row of rows.filter((r) => r.title && r.to && r.at > 0).map((r) => ({ ...r, title: r.kind === "Flashcards" ? cleanTopicTitle(r.title.replace(/\s*[:—–-]?\s*Flashcards?$/i, "").replace(/(?:,|\s+(?:and|of|the|with|,))+\s*$/i, "")) : tidyTitle(r.title) })).sort((a, b) => b.at - a.at)) {
+    for (const row of rows.filter((r) => r.title && r.to && r.at > 0).map((r) => ({ ...r, title: forReader(r.kind === "Flashcards" ? cleanTopicTitle(r.title.replace(/\s*[:—–-]?\s*Flashcards?$/i, "").replace(/(?:,|\s+(?:and|of|the|with|,))+\s*$/i, "")) : tidyTitle(r.title)) })).sort((a, b) => b.at - a.at)) {
       const key = row.mergeKey || row.to;
       if (!unique.has(key)) unique.set(key, row);
     }

@@ -1,4 +1,5 @@
 import { topicIndexable, topicTitle } from "../src/lib/topicMeta.js";
+import { worldBody, worldTitle } from "../src/lib/worldText.js";
 import { PAGE_META, isKnownPath, isPrivatePath, searchTitle } from "../src/lib/pageMeta.js";
 import { cleanNote, leadSentence } from "../src/lib/noteClean.js";
 import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
@@ -13,7 +14,7 @@ import { subjectPicture } from "../src/lib/sharePictures.js";
 const OG_FALLBACK_IMAGE = "https://www.ompathstudy.com/og-default.png";
 /** The share picture of a page (functions/api/note-card.js): its own picture, or a ready-made card for the page, its subject or its kind. */
 function cardUrl(title: unknown, category: unknown, kind: string, blurb = "", image = "", own = ""): string {
-  const p = new URLSearchParams({ title: String(title || "Study notes").slice(0, 140), kind });
+  const p = new URLSearchParams({ title: worldTitle(String(title || "Study notes")).slice(0, 140), kind });
   const m = String(category || "").match(/^Year\s*(\d)\s*:\s*(.*)$/i);
   if (m) { p.set("year", m[1]); p.set("unit", m[2].slice(0, 40)); } else if (category) p.set("unit", String(category).slice(0, 40));
   if (kind === "Topic") { p.set("pic", "wiki"); if (blurb) p.set("blurb", String(blurb).replace(/\s+/g, " ").slice(0, 150)); }
@@ -281,7 +282,7 @@ function articleMetaTitle(article: Record<string, string>): string {
 }
 
 function articleDescription(article: Record<string, string>): string {
-  const title = cleanForMetaSnippet(article.title || "");
+  const title = worldTitle(cleanForMetaSnippet(article.title || ""));
   const fallback = `${title} study notes with key clinical points, exam-focused explanations and revision support for medical students.`;
   let provided = cleanForMetaSnippet(article.meta_description || "").replace(/\s*[-–—]{2,}\s*/g, " — ").trim();
   if (title && provided.toLowerCase().startsWith(title.toLowerCase())) {
@@ -291,7 +292,7 @@ function articleDescription(article: Record<string, string>): string {
   if (/clear, structured coverage|full notes on ompath|with organi[sz]ed questions|structured exam questions and available|structured study notes covering|study resource for medical students|clear notes, key points and exam-style|exam-focused explanations and revision support|comprehensive (?:study )?(?:notes|guide) (?:on|covering)/i.test(provided)) provided = "";
   // the note as readers see it: its first real sentence, not a file heading or a slide number
   const fromContent = provided.length >= 50 ? "" : cleanForMetaSnippet(leadSentence(cleanNote(String(article.content || ""), { title: article.title }), 230) || "");
-  return toMetaDescription(provided.length >= 50 ? provided : fromContent, fallback);
+  return toMetaDescription(worldBody(provided.length >= 50 ? provided : fromContent), fallback);
 }
 
 function htmlEscape(s: string): string {
@@ -754,27 +755,27 @@ async function buildLiveIndexLinks(section: string, year?: string): Promise<stri
 
   if (section === "blog" || section === "year") {
     const rows = (await sbFetch("articles", "select=id,title,slug,category,published,deleted_at,password_protected,scheduled_at&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
-    const links = rows.filter(isPublicScheduled).filter(filterYear).map((row: Record<string, string>) => link(`/blog/${cleanPublicSlug(row.slug, row.title, "article")}`, row.title, row.category));
+    const links = rows.filter(isPublicScheduled).filter(filterYear).map((row: Record<string, string>) => link(`/blog/${cleanPublicSlug(row.slug, row.title, "article")}`, worldTitle(row.title), row.category));
     return links.length ? `<section><h2>Live study notes</h2><ul>${links.join("\n")}</ul></section>` : "";
   }
   if (section === "mcqs") {
     const rows = (await sbFetch("mcq_sets", "select=id,title,slug,category&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
-    const links = rows.filter(filterYear).map((row: Record<string, string>) => link(`/mcqs/${cleanPublicSlug(row.slug, row.title, "quiz")}`, row.title, row.category));
+    const links = rows.filter(filterYear).map((row: Record<string, string>) => link(`/mcqs/${cleanPublicSlug(row.slug, row.title, "quiz")}`, worldTitle(row.title), row.category));
     return links.length ? `<section><h2>Live MCQ quizzes</h2><ul>${links.join("\n")}</ul></section>` : "";
   }
   if (section === "flashcards") {
     const rows = (await sbFetch("flashcard_sets", "select=id,title,slug,category&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
-    const links = rows.filter(filterYear).map((row: Record<string, string>) => link(`/flashcards/${cleanPublicSlug(row.slug, row.title, "flashcards")}`, row.title, row.category));
+    const links = rows.filter(filterYear).map((row: Record<string, string>) => link(`/flashcards/${cleanPublicSlug(row.slug, row.title, "flashcards")}`, worldTitle(row.title), row.category));
     return links.length ? `<section><h2>Live flashcards</h2><ul>${links.join("\n")}</ul></section>` : "";
   }
   if (section === "papers") {
     const rows = (await sbFetch("full_papers", "select=id,title,slug,category,exam_year&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
-    const links = rows.filter(filterYear).map((row: Record<string, string>) => link(`/papers/${cleanPublicSlug(row.slug, row.title, "paper")}`, row.title, [row.category, row.exam_year].filter(Boolean).join(" · ")));
+    const links = rows.filter(filterYear).map((row: Record<string, string>) => link(`/papers/${cleanPublicSlug(row.slug, row.title, "paper")}`, worldTitle(row.title), [row.category, row.exam_year].filter(Boolean).join(" · ")));
     return links.length ? `<section><h2>Complete examination papers</h2><ul>${links.join("\n")}</ul></section>` : "";
   }
   if (section === "stories") {
     const rows = (await sbFetch("stories", "select=id,title,slug,category,published,deleted_at,password_protected,scheduled_at&published=eq.true&deleted_at=is.null&order=created_at.desc&limit=1000")) || [];
-    const links = rows.filter(isPublicScheduled).map((row: Record<string, string>) => link(`/stories/${row.id}-${cleanPublicSlug(row.slug, row.title, "story")}`, row.title, row.category));
+    const links = rows.filter(isPublicScheduled).map((row: Record<string, string>) => link(`/stories/${row.id}-${cleanPublicSlug(row.slug, row.title, "story")}`, worldTitle(row.title), row.category));
     return links.length ? `<section><h2>Live stories</h2><ul>${links.join("\n")}</ul></section>` : "";
   }
   return "";
@@ -1422,7 +1423,7 @@ export default async function handler(req: Request): Promise<Response> {
         // the tidied text, when there is one, is what readers see: crawlers should see the same
         let shown = article.content;
         try { const r = await fetch(`${origin}/blog-fixes/${article.id}.md`); if (r.ok && !(r.headers.get("content-type") || "").includes("html")) { const t = await r.text(); if (t.length > 300) shown = t; } } catch { /* the stored text is used */ }
-        bodyExtra = noteBodyHtml(cleanNote(shown, { title: article.title }));
+        bodyExtra = noteBodyHtml(worldBody(cleanNote(shown, { title: article.title })));
       }
 
     } else if (section === "mcqs" && param) {
@@ -1438,7 +1439,7 @@ export default async function handler(req: Request): Promise<Response> {
       const parsed = rawQuestions.map(parseQuestion).filter((p): p is ParsedQuestion => p !== null);
       const qCount = rawQuestions.length;
 
-      const mcqTitleBase = cleanResourceBaseTitle(mcq.meta_title || mcq.title);
+      const mcqTitleBase = worldTitle(cleanResourceBaseTitle(mcq.meta_title || mcq.title));
       title = resourceMetaTitle(mcqTitleBase, mcq.slug || param, mcq.category, "MCQs");
       description = toMetaDescription(
         mcq.meta_description || `Practice ${qCount > 0 ? qCount + " " : ""}MCQs on ${mcqTitleBase}. Review answers, explanations and exam-focused clinical concepts.`,
@@ -1609,7 +1610,7 @@ ${explanationLine}
       const saqs = Array.isArray(paper.short_answer_questions) ? paper.short_answer_questions : [];
       const laqs = Array.isArray(paper.long_answer_questions) ? paper.long_answer_questions : [];
       title = toMetaTitle(String(paper.meta_title || ""), `${paper.title} | Full Examination Paper | Ompath Study`);
-      description = toMetaDescription(String(paper.meta_description || ""), `Complete ${paper.exam_type || "medical examination"} paper${paper.academic_year ? ` for MBChB Year ${paper.academic_year}` : ""} with ${mcqs.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`);
+      description = toMetaDescription(String(paper.meta_description || ""), `Complete ${paper.exam_type || "medical examination"} paper with ${mcqs.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`);
       ogImage = cardUrl(paper.title, paper.category, "Full Examination Paper");
       keywords = `OmpathStudy, medical past papers, full examination paper, ${paper.category || ""}, MCQs, essay questions, SAQ, LAQ, medical exams Kenya`;
       type = "article";
@@ -1619,7 +1620,7 @@ ${explanationLine}
         return `<li><strong>MCQ ${i + 1}.</strong> ${htmlEscape(String(q.question || ""))}<ol type="A">${options.map((option: unknown) => `<li>${htmlEscape(String(option))}</li>`).join("")}</ol>${answer ? `<p><strong>Correct answer:</strong> ${answer}</p>` : ""}${q.explanation ? `<p><strong>Explanation:</strong> ${htmlEscape(String(q.explanation))}</p>` : ""}</li>`;
       }).join("");
       const writtenHtml = (items: any[], label: string) => items.length ? `<section><h2>${htmlEscape(label)}</h2><ol>${items.map((q: any) => `<li><strong>${htmlEscape(String(q.question || ""))}</strong>${q.answer ? `<p><strong>Model answer:</strong> ${htmlEscape(String(q.answer))}</p>` : ""}</li>`).join("")}</ol></section>` : "";
-      bodyExtra = `<article><h1>${htmlEscape(paper.title)}</h1><p>${htmlEscape([paper.university, paper.school, paper.academic_year ? `Year ${paper.academic_year}` : null, paper.unit, paper.exam_type, paper.exam_year].filter(Boolean).join(" · "))}</p>${paper.instructions ? `<p><strong>Instructions:</strong> ${htmlEscape(String(paper.instructions))}</p>` : ""}${mcqHtml ? `<section><h2>Section A: Multiple-choice questions</h2><ol>${mcqHtml}</ol></section>` : ""}${writtenHtml(essays, "Section B: Essay questions")}${writtenHtml(saqs, "Section C: Short-answer questions")}${writtenHtml(laqs, "Section D: Long-answer questions")}</article>`;
+      bodyExtra = `<article><h1>${htmlEscape(worldTitle(paper.title))}</h1><p>${htmlEscape([paper.unit, paper.exam_type, paper.exam_year].filter(Boolean).join(" · "))}</p>${paper.instructions ? `<p><strong>Instructions:</strong> ${htmlEscape(String(paper.instructions))}</p>` : ""}${mcqHtml ? `<section><h2>Section A: Multiple-choice questions</h2><ol>${mcqHtml}</ol></section>` : ""}${writtenHtml(essays, "Section B: Essay questions")}${writtenHtml(saqs, "Section C: Short-answer questions")}${writtenHtml(laqs, "Section D: Long-answer questions")}</article>`;
       schemaJson = JSON.stringify({
         "@context": "https://schema.org", "@type": "LearningResource", name: title,
         description, url: absoluteUrl, datePublished: paper.created_at, dateModified: paper.updated_at || paper.created_at,
@@ -1701,10 +1702,10 @@ ${explanationLine}
       });
     } else if (section === "year" && param) {
       const yr = param.replace(/[^0-9]/g, "");
-      title = `Year ${yr} Study Materials | Ompath Study`;
-      description = `Browse Year ${yr} medical study notes, flashcards, MCQs, and exams on Ompath Study.`;
-      keywords = `OmpathStudy, Year ${yr} medical, Kenya medical students, clinical notes Year ${yr}`;
-      bodyExtra = `<section><h2>Year ${yr} resources</h2><p>Year ${yr} on OmpathStudy brings together medical notes, MCQs, flashcards and timed exam practice for students revising by academic year and unit. The page links directly to study notes, practice questions, active-recall cards and exams so crawlers and students can discover the relevant live sections without passing through redirects.</p><nav aria-label="Year ${yr} sections"><a href="/blog?year=Year%20${yr}">Year ${yr} notes</a> <a href="/mcqs?year=Year%20${yr}">Year ${yr} MCQs</a> <a href="/flashcards?year=Year%20${yr}">Year ${yr} flashcards</a> <a href="/exams?year=Year%20${yr}">Year ${yr} exams</a></nav></section>${await buildLiveIndexLinks("year", yr)}`;
+      title = "Medical study notes, MCQs and papers by subject | Ompath Study";
+      description = "Medical study notes, flashcards, question banks and past papers for students of medicine, nursing and every health course, arranged by subject.";
+      keywords = "medical study notes, MCQs, past papers, flashcards";
+      bodyExtra = `<section><h2>Study by subject</h2><p>Medical notes, question banks, flashcards and past papers, arranged by subject.</p><nav aria-label="Sections"><a href="/blog">Notes</a> <a href="/mcqs">MCQs</a> <a href="/flashcards">Flashcards</a> <a href="/exams">Exams</a> <a href="/topics">Topics</a></nav></section>${await buildLiveIndexLinks("year", yr)}`;
     }
 
     // a page with no picture of its own gets a share card made for it (its name, its year and unit, and a picture of the subject), never the homepage image

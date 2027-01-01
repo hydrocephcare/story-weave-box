@@ -100,7 +100,7 @@ export default function Flashcards() {
         <section className="mt-9" aria-label="All decks">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <h2 className="font-serif text-2xl font-bold">{searching ? "Decks found" : year ? `Year ${year} decks` : "All decks"} {rows && <span className="font-sans text-base font-normal text-muted-foreground">{list.length}</span>}</h2>
-            {units.length > 1 && <select value={unit} onChange={(e) => { setUnit(e.target.value); setShown(40); }} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-72"><option value="">All units</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>}
+            {units.length > 1 && <select value={unit} onChange={(e) => { setUnit(e.target.value); setShown(40); }} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-72"><option value="">All subjects</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>}
           </div>
           {rows === null ? <div className={`mt-4 ${rowGrid}`} aria-busy="true">{Array.from({ length: 8 }, (_, i) => <div key={i} className="flex items-center gap-3.5 border-b border-border py-3"><span className="h-14 w-14 animate-pulse rounded-lg bg-muted" /><span className="h-4 flex-1 animate-pulse rounded bg-muted" /></div>)}</div>
             : failed ? <p role="alert" className="mt-10">The decks could not be loaded. <button type="button" onClick={() => window.location.reload()} className="font-bold text-primary underline">Try again</button></p>

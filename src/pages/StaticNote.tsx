@@ -1,3 +1,4 @@
+import { forReader, forReaderBody, useCampusPlan } from "@/lib/campus";
 import { useEffect, useMemo, useState } from "react";
 import { useReadLog } from "@/lib/readLog";
 import ReadingDone from "@/components/ReadingDone";
@@ -84,7 +85,8 @@ function StaticNoteView() {
   // Reading a note counts toward today's study streak (once per visit, after the text has loaded).
   useEffect(() => { if (text) logStudy(5); }, [text]);
 
-  const parsed = useMemo(() => (text ? mdToHtml(text, { skipTitle: true, questions: !note?.paper && note?.interactiveQuestions !== false }) : null), [text, note]);
+  const plan = useCampusPlan();
+  const parsed = useMemo(() => (text ? mdToHtml(forReaderBody(text, plan), { skipTitle: true, questions: !note?.paper && note?.interactiveQuestions !== false }) : null), [text, note, plan]);
   // Render structured SAQ/LAQ material with the same question-and-answer cards
   // even when it is published as an ordinary study note rather than a past paper.
   const hasStructuredEssay = useMemo(() => Boolean(text && parseSaq(text)), [text]);
@@ -169,8 +171,8 @@ function StaticNoteView() {
   const siblings = useMemo(() => (note ? STATIC_NOTES.filter((n) => n.unit === note.unit && n.group === note.group && n.slug !== note.slug) : []), [note]);
   if (!note) return <Navigate to="/notes" replace />;
   const reading: Related[] = [
-    ...(pageTopic?.src ?? []).filter((x) => x.m && x.u !== `/notes/${note.slug}`).slice(0, 4).map((x) => ({ to: x.u, title: x.t, detail: [x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
-    ...siblings.map((n) => ({ to: `/notes/${n.slug}`, title: n.title, detail: `Year ${n.year} · ${n.group ?? n.unit}`, kind: "article" as const })),
+    ...(pageTopic?.src ?? []).filter((x) => x.m && x.u !== `/notes/${note.slug}`).slice(0, 4).map((x) => ({ to: x.u, title: forReader(x.t, plan), detail: [plan && x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
+    ...siblings.map((n) => ({ to: `/notes/${n.slug}`, title: forReader(n.title, plan), detail: `${plan ? `Year ${n.year} · ` : ""}${n.group ?? n.unit}`, kind: "article" as const })),
   ];
   const toc = (parsed?.headings ?? []).filter((h) => !examMode || isExamTitle(h.text)).map((h) => ({ id: h.id, t: h.text.replace(/^\d+\.\s*/, "") }));
 
@@ -211,14 +213,14 @@ function StaticNoteView() {
         <>
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-xs font-semibold text-muted-foreground print:hidden">
         <Link to="/" className="hover:text-primary">Home</Link> ›
-        <Link to={`/year/${note.year}`} className="hover:text-primary">Year {note.year}</Link> ›
+        {plan && <><Link to={`/year/${note.year}`} className="hover:text-primary">Year {note.year}</Link> ›</>}
         <span className="text-foreground">{note.unit}</span>
       </nav>
       <header className="relative isolate -mx-4 mt-3 overflow-hidden px-4 pb-5 pt-4 sm:mx-0 sm:rounded-3xl sm:px-6">
         
-        <p className="text-[11px] font-bold text-primary">Year {note.year} · {note.unit}</p>
+        <p className="text-[11px] font-bold text-primary">{plan ? `Year ${note.year} · ` : ""}{note.unit}</p>
         {note.series && <div className="mt-2 flex flex-wrap items-center gap-2"><span className="inline-flex rounded-full bg-primary/10 px-3 py-1 text-[11px] font-extrabold text-primary">{note.series}</span>{note.week && <span className="inline-flex rounded-full border border-border bg-card px-3 py-1 text-[11px] font-bold text-foreground">{note.week}</span>}{(note.slug === "paediatrics-history-taking-and-examination" || note.slug === "paediatrics-growth-and-development") && <Link to={note.slug === "paediatrics-history-taking-and-examination" ? "/course-outlines/paediatrics#pd-t1-01" : "/course-outlines/paediatrics#pd-t1-02"} className="text-xs font-bold text-primary hover:underline">View course outline ↗</Link>}</div>}
-        <h1 className={`mt-1 font-serif font-bold leading-tight text-foreground ${isPaperLayout ? "text-3xl sm:text-4xl" : "text-4xl sm:text-5xl"}`}>{note.title}</h1>
+        <h1 className={`mt-1 font-serif font-bold leading-tight text-foreground ${isPaperLayout ? "text-3xl sm:text-4xl" : "text-4xl sm:text-5xl"}`}>{forReader(note.title, plan)}</h1>
         {!isPaperLayout && <p className="mt-2 text-sm font-semibold text-muted-foreground">{note.group ?? note.unit}{text ? ` · ${Math.max(1, Math.round(text.split(/\s+/).length / 210))} min read` : ""}{parsed && parsed.headings.length ? ` · ${parsed.headings.length} sections` : ""}</p>}
         <p className="mt-2 text-sm text-muted-foreground">Updated {new Date(note.updated).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}</p>
         {(contentMarks as { notes: Record<string, string> }).notes[note.slug] && <p data-testid="checked-badge" title={`Cross-checked by a second AI on ${new Date((contentMarks as { notes: Record<string, string> }).notes[note.slug]).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}. Not a doctor’s review.`} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300"><BadgeCheck className="h-4 w-4" aria-hidden /> Cross-checked</p>}
@@ -228,8 +230,8 @@ function StaticNoteView() {
       ) : (
         <>
           <PageBand
-            crumbs={[{ label: "Home", to: "/" }, { label: `Year ${note.year}`, to: `/year/${note.year}` }, { label: note.unit, to: `/notes?year=${note.year}&unit=${encodeURIComponent(note.unit)}` }]}
-            title={note.title} lead={note.description}
+            crumbs={[{ label: "Home", to: "/" }, { label: `Year ${note.year}`, to: `/year/${note.year}` }, { label: note.unit, to: `/notes?${plan ? `year=${note.year}&` : ""}unit=${encodeURIComponent(note.unit)}` }]}
+            title={forReader(note.title, plan)} lead={forReader(note.description, plan)}
             aside={<p className="text-sm text-white/65">{text ? `${Math.max(1, Math.round(text.split(/\s+/).length / 210))} min read. ` : ""}Updated {new Date(note.updated).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}{(contentMarks as { notes: Record<string, string> }).notes[note.slug] ? <span data-testid="checked-badge" title="Cross-checked by a second AI. Not a doctor’s review.">. Cross-checked</span> : null}</p>}
           />
           {text && text.length > 400 && <div className="mx-auto max-w-6xl px-5 pt-6 print:hidden"><StudyTools title={note.title} path={`/notes/${note.slug}`} text={text} category={`Year ${note.year}: ${note.unit}`} /></div>}
@@ -262,7 +264,7 @@ function StaticNoteView() {
 
       {!isPaperLayout && <PageSummary id={`n:${note.slug}`} className="mt-5" />}
       {!isPaperLayout && <ReadingDone id={note.slug} title={note.title} course={`Year ${note.year}: ${note.unit}`} selector="article.note-body" linked={reading} />}
-      {!isPaperLayout && <OutlineLine title={note.title} year={note.year} unit={note.unit} className="mt-4" />}
+      {plan && !isPaperLayout && <OutlineLine title={note.title} year={note.year} unit={note.unit} className="mt-4" />}
       {!isPaperLayout && <NoteOutlineBox note={note} />}
 
       {note.paper && (

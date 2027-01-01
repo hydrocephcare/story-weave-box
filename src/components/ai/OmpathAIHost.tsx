@@ -1,3 +1,4 @@
+import { campusPlan } from "@/lib/campus";
 import SafeTextarea from "@/components/SafeTextarea";
 import { listen as listenRecall, recordSpeech, recordingSupported, transcribe } from "@/lib/voiceRecall";
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
@@ -200,8 +201,8 @@ export default function OmpathAIHost() {
   useEffect(() => { window.dispatchEvent(new CustomEvent(AI_STATE_EVENT, { detail: open })); }, [open]);
   const [trending, setTrending] = useState<string[]>([]);
   const quickLinks = useMemo<[string, string][]>(() => [
-    ["Timetable", `/timetable/year-${myYear ?? 1}`], ["Recently added", "/recent"], ["Latest notes", "/recent"], ["Past papers", "/papers"],
-    ...((myYear ?? 0) >= 3 ? ([["Clinical cases", "/clinical"], ["OSCE", "/clinical/osce"], ["Pharmacology", "/pharmacology"], ["Must-knows", "/must-knows"]] as [string, string][]) : []),
+    ...(campusPlan() ? ([["Timetable", `/timetable/year-${myYear ?? 1}`]] as [string, string][]) : []), ["Recently added", "/recent"], ["Latest notes", "/recent"], ["Past papers", "/papers"],
+    ...((myYear ?? 4) >= 3 ? ([["Clinical cases", "/clinical"], ["OSCE", "/clinical/osce"], ["Pharmacology", "/pharmacology"], ["Must-knows", "/must-knows"]] as [string, string][]) : []),
     ["Flashcards", "/flashcards"], ["MCQs", "/mcqs"], ["Library", "/books"], ["Stories", "/stories"],
   ], [myYear]);
   // "Today's 5": five questions on the topic you miss most, or on this week's unit, with your streak. Free, no AI credit.

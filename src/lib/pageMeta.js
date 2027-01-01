@@ -1,3 +1,4 @@
+import { worldTitle } from "./worldText.js";
 // What search engines are told about every fixed page, which addresses exist at all, and how the
 // titles of notes and question sets are written. Used by the crawler renderer (api/og-meta.ts).
 
@@ -136,7 +137,8 @@ function weeklyTitle(raw, what) {
 }
 
 /** Picks the fullest title that still fits in a search result. kind: "note", "mcqs", "flashcards" or "essays". */
-export function searchTitle(raw, category, kind = "note") {
+export function searchTitle(given, category, kind = "note") {
+  const raw = worldTitle(String(given ?? "")); // search results are read by everyone, so no one university is named
   let what = { note: "", mcqs: " MCQs with Answers", flashcards: " Flashcards", essays: " Essay Questions" }[kind] ?? "";
   let short = { note: "", mcqs: " MCQs", flashcards: " Flashcards", essays: " Essays" }[kind] ?? "";
   const weekly = weeklyTitle(raw, short);

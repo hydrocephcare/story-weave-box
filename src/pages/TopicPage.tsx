@@ -1,3 +1,4 @@
+import { useCampusPlan } from "@/lib/campus";
 import { topicIndexable, topicTitle } from "@/lib/topicMeta";
 import "@/styles/topic-editorial.css";
 import { Suspense, lazy, useEffect, useMemo, useState, type ReactNode } from "react";
@@ -252,6 +253,7 @@ function TopicLoading({ slug, name }: { slug: string; name: string }) {
 
 /** /topic/<slug>: a plain, readable article about one subject (definition first), with the library's notes and questions underneath. */
 export default function TopicPage() {
+  const plan = useCampusPlan();
   const { slug = "" } = useParams();
   const [shared, setShared] = useState("");
   const { topic, page, phase, fresh, redirectTo, retry, writing, coming, name } = useTopicPage(slug);
@@ -346,7 +348,7 @@ export default function TopicPage() {
   const manage = aiSections.find((s) => /manage|treat/i.test(s.h));
   const seekAfter = aiSections.length ? Math.max(0, manage ? aiSections.indexOf(manage) : aiSections.length - 1) : -1;
   const reading: Related[] = [
-    ...(topic?.src ?? []).map((x) => ({ to: x.u, title: cleanTitle(x.t), detail: [x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
+    ...(topic?.src ?? []).map((x) => ({ to: x.u, title: cleanTitle(x.t), detail: [plan && x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
     ...related.slice(0, 8).map((r) => ({ to: topicPath(r.s), title: r.n, detail: "Topic page", kind: "topic" as const, id: r.s })),
   ];
   const toc = [
@@ -437,7 +439,7 @@ export default function TopicPage() {
             </section>
           )}
           {isDisease && <HealthNow names={[name]} className="mb-6" />}
-          <OutlineLine title={name} className="mb-5" />
+          {plan && <OutlineLine title={name} className="mb-5" />}
           {(summary || aiSections.length > 0) && <StudyTools className="mb-6" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((x) => [x.h, x.p, ...(x.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} />}
           <Contents items={toc} className="mb-10" />
           <div className="topic-content-start space-y-4">

@@ -220,13 +220,6 @@ export default async function handler(req, res) {
       });
     }
 
-    for (const y of Array.from(years).sort()) {
-      if (!includePages && filter.section !== "all") continue;
-      const path = `/year/${y}`;
-      emittedPaths.add(path);
-      xml += `  <url><loc>${baseUrl}${path}</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>\n`;
-    }
-
     // Articles
     for (const a of (articles || []) as any[]) {
       if (!includeBlog || !matchesYear(a.category, filter.year)) continue;
@@ -388,12 +381,6 @@ ${lm ? `    <lastmod>${lm}</lastmod>
   <url><loc>${DEFAULT_BASE_URL}/stories</loc><priority>0.8</priority><changefreq>daily</changefreq></url>
   <url><loc>${DEFAULT_BASE_URL}/essays</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
   <url><loc>${DEFAULT_BASE_URL}/contests</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
-  <url><loc>${DEFAULT_BASE_URL}/year/1</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
-  <url><loc>${DEFAULT_BASE_URL}/year/2</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
-  <url><loc>${DEFAULT_BASE_URL}/year/3</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
-  <url><loc>${DEFAULT_BASE_URL}/year/4</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
-  <url><loc>${DEFAULT_BASE_URL}/year/5</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
-  <url><loc>${DEFAULT_BASE_URL}/year/6</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 </urlset>`);
   }
 }
