@@ -17,6 +17,6 @@ describe("titles students gave their files", () => {
   it("leaves a proper title alone and never cuts one", () => {
     const t = "MKU Paediatrics and Child Health End of semester exam 2024 · 90 MCQs";
     expect(tidyTitle(t)).toBe(t);
-    expect(shortTitle(t)).toBe(t);
+    expect(shortTitle(t)).toBe(t.replace("MKU ", "")); // a reader of another university is not told whose paper it was
   });
 });

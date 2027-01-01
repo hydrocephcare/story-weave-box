@@ -11,6 +11,7 @@ import TrackSwitch from "./TrackSwitch";
 import paperCategories from "@/data/dentalCategories.json";
 import { SECTIONS } from "@/lib/sections";
 import { useAuth } from "@/hooks/useAuth";
+import { useCampusPlan } from "@/lib/campus";
 import { chooseYear, useAllYears, useMyYear } from "@/hooks/useMyYear";
 
 const YEAR_OPTIONS = [1, 2, 3, 4, 5, 6] as const;
@@ -58,7 +59,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
   // Four headings and a short list under each. Related pages sit in a small submenu instead of a row of their own.
   const groups: Group[] = [
     { label: "Study", items: [
-      { to: "/blog", label: "Notes", icon: BookOpen, children: [{ to: "/blog", label: "All notes" }, ...years.map((y) => ({ to: `/year/${y}`, label: `Year ${y}` }))] },
+      { to: "/blog", label: "Notes", icon: BookOpen, children: !years.length ? undefined : [{ to: "/blog", label: "All notes" }, ...years.map((y) => ({ to: `/year/${y}`, label: `Year ${y}` }))] },
       { to: "/papers", label: "Past papers", icon: ListChecks, children: [{ to: "/papers", label: "All past papers" }, { to: "/exam-revision", label: "Revise by CAT" }, { to: "/my-uploads", label: "My uploads" }, { to: "/contribute", label: "Add a paper" }] },
       { to: "/pharmacology", label: "Pharmacology", icon: Pill, children: [{ to: "/pharmacology", label: "Drug cards" }, { to: "/pharmacology/quiz", label: "Drug quiz" }] },
       { to: "/topics", label: "Topics A–Z", icon: Network },
@@ -195,7 +196,8 @@ export default function Navbar() {
   // a student with a chosen year sees only that year in the menu, unless "All years" is switched on
   const scopedYear = myYear && !allYears ? myYear : null;
   const track = useTrack();
-  const menu = useMemo(() => buildMenu(isAdmin, scopedYear ? [scopedYear] : YEAR_OPTIONS, track).map((g) => (myYear ? { ...g, items: g.items.filter((i) => !(myYear < 4 && i.to.startsWith("/clinical")) && !(myYear < 2 && i.to.startsWith("/pharmacology"))) } : g)), [isAdmin, scopedYear, track, myYear]);
+  const plan = useCampusPlan();
+  const menu = useMemo(() => buildMenu(isAdmin, !plan ? [] : scopedYear ? [scopedYear] : YEAR_OPTIONS, track).map((g) => (myYear ? { ...g, items: g.items.filter((i) => !(myYear < 4 && i.to.startsWith("/clinical")) && !(myYear < 2 && i.to.startsWith("/pharmacology"))) } : g)), [isAdmin, scopedYear, track, myYear, plan]);
 
   const isExamPage = /^\/exams\/[^/]+\/start/.test(location.pathname);
 
@@ -287,7 +289,7 @@ export default function Navbar() {
           </Link>
 
           <div className="hidden min-w-0 items-center gap-1 whitespace-nowrap lg:flex">
-            <label className="relative mr-1 flex items-center">
+            {plan && <label className="relative mr-1 flex items-center">
               <span className="sr-only">Academic year</span>
               <select
                 value={activeYear ?? scopedYear ?? ""}
@@ -298,7 +300,7 @@ export default function Navbar() {
                 {YEAR_OPTIONS.map((yr) => <option key={yr} value={yr} className="text-slate-900">Year {yr}{yr === myYear ? " (my year)" : ""}</option>)}
               </select>
               <ChevronDown className="pointer-events-none absolute right-2.5 h-3.5 w-3.5 text-white/70" aria-hidden />
-            </label>
+            </label>}
             <HeaderSearch variant="desktop" />
             <TrackSwitch />
 
@@ -347,7 +349,7 @@ export default function Navbar() {
                     ))}
                   </div>
 
-                  <div className="border-b border-white/10 px-3 py-3">
+                  {plan && <div className="border-b border-white/10 px-3 py-3">
                     <p className="mb-2 px-1 text-xs font-semibold text-white/60">{scopedYear ? "Your year" : "Academic years"}</p>
                     <div className={scopedYear ? "grid grid-cols-1 gap-1.5" : "grid grid-cols-6 gap-1.5"}>
                       {(scopedYear ? [scopedYear] : YEAR_OPTIONS).map((yr) => (
@@ -367,7 +369,7 @@ export default function Navbar() {
                         {allYears ? `Show only Year ${myYear}` : "Browse all years"}
                       </button>
                     )}
-                  </div>
+                  </div>}
 
                   <div className="px-3 py-3">
                     <button type="button" onClick={() => { setSidebarOpen(false); window.setTimeout(openReadingTools, 250); }} className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-white/80 hover:bg-white/10 hover:text-white"><Accessibility className="h-4 w-4" aria-hidden /> Reading tools: text size, contrast, read aloud</button>

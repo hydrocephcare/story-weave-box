@@ -1,6 +1,6 @@
 import { isGuest } from "@/lib/signedInFlag";
 import { useEffect, useState } from "react";
-import { supabase } from "@/integrations/supabase/client";
+import { hasPlan, knownProfile, loadProfile, useCampusPlan, type Mine } from "@/lib/campus";
 import { useAuth } from "@/hooks/useAuth";
 
 const validYear = (value: unknown): number | null => {
@@ -15,7 +15,6 @@ const told = (userId?: string | null): number | null => {
 const readAll = (userId?: string | null): boolean => {
   try { return localStorage.getItem(allYearsKey(userId)) === "1"; } catch { return false; }
 };
-const profileCache = new Map<string, number | null>();
 
 const CHOICE_EVENT = "ompath:year";
 const ALL_EVENT = "ompath:all-years";
@@ -28,11 +27,12 @@ export function chooseYear(year: number, userId?: string | null) {
   if (typeof window !== "undefined") window.dispatchEvent(new Event(CHOICE_EVENT));
 }
 
-/** The active study year: this account's last selection, otherwise its profile year. */
+/** The active study year: this account's last selection, otherwise its profile year. Readers who follow no course plan of ours have no year. */
 export function useMyYear(): { year: number | null; ready: boolean } {
   const { user, loading } = useAuth();
   const [revision, setRevision] = useState(0);
-  const [profile, setProfile] = useState<{ userId: string; year: number | null } | null>(null);
+  const plan = useCampusPlan();
+  const [profile, setProfile] = useState<(Mine & { userId: string }) | null>(null);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
@@ -48,34 +48,20 @@ export function useMyYear(): { year: number | null; ready: boolean } {
   useEffect(() => {
     if (loading) { setReady(false); return; }
     if (!user) { setProfile(null); setReady(true); return; }
-    const cached = profileCache.get(user.id);
-    if (cached !== undefined || profileCache.has(user.id)) {
-      setProfile({ userId: user.id, year: cached ?? null });
-      setReady(true);
-      return;
-    }
-
+    const have = knownProfile(user.id);
+    if (have) { setProfile({ userId: user.id, ...have }); setReady(true); return; }
     let active = true;
     setProfile(null);
     setReady(false);
-    (supabase as unknown as { from: (table: string) => any }).from("profiles")
-      .select("study_year").eq("user_id", user.id).maybeSingle()
-      .then(({ data }: { data: { study_year?: number | string } | null }) => {
-        const year = validYear(data?.study_year);
-        profileCache.set(user.id, year);
-        if (active) { setProfile({ userId: user.id, year }); setReady(true); }
-      })
-      .catch(() => {
-        profileCache.set(user.id, null);
-        if (active) { setProfile({ userId: user.id, year: null }); setReady(true); }
-      });
+    void loadProfile(user.id).then((mine) => { if (active) { setProfile({ userId: user.id, ...mine }); setReady(true); } });
     return () => { active = false; };
-  }, [user?.id, loading]);
+  }, [user?.id, loading, revision]);
 
   // Read the current account's key during render so account switching never
   // briefly displays the previous account's selected year.
-  void revision;
-  return { year: told(user?.id) ?? (user && profile?.userId === user.id ? profile.year : null), ready: ready || (!user && isGuest()) }; // a guest has no saved year to wait for
+  const own = user && profile?.userId === user.id ? profile : null;
+  const follows = plan || hasPlan(own?.university);
+  return { year: follows ? told(user?.id) ?? own?.year ?? null : null, ready: ready || (!user && isGuest()) }; // a guest has no saved year to wait for
 }
 
 /** "All years" is also account-scoped; one learner cannot change another learner's browsing mode. */

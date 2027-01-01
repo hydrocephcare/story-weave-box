@@ -11,6 +11,7 @@ import { countFiles, fileBlurb, folderMeta, isIndexableFolder, libraryPath, outl
 import { mdToHtml } from "../../src/lib/miniMarkdown.js";
 import { splitPaper } from "../../src/lib/paperAnswers.js";
 import { linkDrugs } from "../../src/lib/noteLinks.js";
+import { worldBody, worldTitle } from "../../src/lib/worldText.js";
 import { prerenderTopics } from "../topics/prerender-topics.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
@@ -191,10 +192,10 @@ try {
 
   // ---------------- notes that ship with the site ----------------
   try {
-    const notes = JSON.parse(fs.readFileSync(path.join(root, "src/data/staticNotes.json"), "utf8"));
+    const notes = JSON.parse(fs.readFileSync(path.join(root, "src/data/staticNotes.json"), "utf8")).map((n) => ({ ...n, title: worldTitle(n.title), description: worldTitle(n.description || "") }));
     const drugs = JSON.parse(fs.readFileSync(path.join(root, "src/data/drugIndex.json"), "utf8"));
     for (const n of notes) {
-      const md = fs.readFileSync(path.join(root, n.file), "utf8");
+      const md = worldBody(fs.readFileSync(path.join(root, n.file), "utf8"));
       // A past paper is published as questions only: the answers are for subscribers, so they stay out of the crawlable page too.
       const shown = n.paper ? splitPaper(md).filter((p) => !p.hidden).map((p) => p.text).join("\n\n") : md;
       const { html: rawHtml } = mdToHtml(shown, { skipTitle: true });
@@ -204,15 +205,15 @@ try {
       const sibs = notes.filter((o) => !o.unlisted && o.unit === n.unit && o.group === n.group && o.slug !== n.slug);
       const sibHtml = sibs.length ? `<h2>More in ${esc(n.group ?? n.unit)}</h2><ul>${sibs.map((o) => `<li><a href="/notes/${o.slug}">${esc(o.title)}</a></li>`).join("")}</ul><p><a href="/notes">All study notes</a></p>` : "";
       const unitLabel = /obstetrics\s*&\s*gynaecology/i.test(n.unit) ? "O&G" : n.unit;
-      const title = boundedSeoTitle(n.title + " | Year " + n.year + " " + unitLabel + " Notes");
+      const title = boundedSeoTitle(n.title + " | " + unitLabel + " Notes");
       const description = boundedSeoDescription(n.description);
       write(notePath, render({
         title, description, path: notePath,
         // a card with the note's own title, so a link shared on WhatsApp or X shows what it is
-        image: `/api/note-card?title=${encodeURIComponent(n.title)}&year=${n.year}&unit=${encodeURIComponent(n.group ?? n.unit)}&kind=${encodeURIComponent(n.paper ? "Past paper" : "Notes")}`,
-        keywords: [n.title, `${n.group ?? n.unit} notes`, `Year ${n.year} medical students`, `${n.unit}`, "medical student notes"],
-        body: shell(crumbs([["Home", "/"], [`Year ${n.year}`, `/year/${n.year}`], [n.unit, null]]) + `<h1>${esc(n.title)}</h1><p>${esc(n.description)}</p>${pharmHtml}<article>${noteHtml}</article>${n.paper ? "<p><em>Model answers are on the page for subscribers.</em></p>" : ""}${sibHtml}` + credit),
-        jsonLd: { "@context": "https://schema.org", "@type": "LearningResource", name: n.title, description: n.description, url: `${site}${notePath}`, dateModified: n.updated, inLanguage: "en", educationalLevel: `Year ${n.year} MBChB`, teaches: n.unit, author: { "@type": "Organization", name: "Ompath Study" }, isPartOf: { "@type": "WebSite", name: registry.brand, url: site } },
+        image: `/api/note-card?title=${encodeURIComponent(n.title)}&unit=${encodeURIComponent(n.group ?? n.unit)}&kind=${encodeURIComponent(n.paper ? "Past paper" : "Notes")}`,
+        keywords: [n.title, `${n.group ?? n.unit} notes`, `${n.unit}`, "medical student notes"],
+        body: shell(crumbs([["Home", "/"], ["Notes", "/blog"], [n.unit, null]]) + `<h1>${esc(n.title)}</h1><p>${esc(n.description)}</p>${pharmHtml}<article>${noteHtml}</article>${n.paper ? "<p><em>Model answers are on the page for subscribers.</em></p>" : ""}${sibHtml}` + credit),
+        jsonLd: { "@context": "https://schema.org", "@type": "LearningResource", name: n.title, description: n.description, url: `${site}${notePath}`, dateModified: n.updated, inLanguage: "en", educationalLevel: "Undergraduate health sciences", teaches: n.unit, author: { "@type": "Organization", name: "Ompath Study" }, isPartOf: { "@type": "WebSite", name: registry.brand, url: site } },
       }), n.updated);
     }
 
@@ -379,7 +380,7 @@ try {
   // ---------------- sitemap ----------------
   // The same folder/topic route can be discovered through more than one library branch.
   // Keep one sitemap entry per canonical URL; the last generated version supplies lastmod.
-  const sitemapRows = [...new Map(written.map((w) => [w.urlPath, w])).values()].filter((w) => !["/papers", "/topics"].includes(w.urlPath)) /* listed by sitemap/all.xml and topics-sitemap.xml */;
+  const sitemapRows = [...new Map(written.map((w) => [w.urlPath, w])).values()].filter((w) => !["/papers", "/topics"].includes(w.urlPath) && !/^\/(?:timetable|course-outlines)(?:\/|$)/.test(w.urlPath) /* one university's plan, not for search */) /* listed by sitemap/all.xml and topics-sitemap.xml */;
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapRows
     .map((w) => `  <url><loc>${site}${w.urlPath}</loc>${w.lastmod ? `<lastmod>${w.lastmod}</lastmod>` : ""}<changefreq>monthly</changefreq><priority>${w.urlPath.split("/").length <= 3 ? "0.8" : "0.6"}</priority></url>`)
     .join("\n")}\n</urlset>\n`;

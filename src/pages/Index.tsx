@@ -1,3 +1,4 @@
+import { useCampusPlan } from "@/lib/campus";
 import { HEALTH_COURSES } from "@/lib/courses.js";
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
@@ -44,9 +45,9 @@ function DeferredHomeSection({ children, minHeight = 80 }: { children: ReactNode
 
 /** What students come for, in the order they need it. Everything else is in the menu. */
 const TOOLS = [
-  ["/blog", "Study notes", "Every unit, year by year"], ["/mcqs", "MCQ banks", "An explanation on every answer"], ["/papers", "Past papers", "CATs and end-of-semester exams"],
+  ["/blog", "Study notes", "Every subject, in plain words"], ["/mcqs", "MCQ banks", "An explanation on every answer"], ["/papers", "Past papers", "CATs and end-of-semester exams"],
   ["/exams", "Timed exams", "Sit a full paper against the clock"], ["/topics", "Topics A to Z", "One page for each condition or drug"], ["/clinical", "Clinical cases", "Patients, OSCE stations and images"],
-  ["/pharmacology", "Pharmacology", "Drug cards and a drug quiz"], ["/essays", "Essay questions", "Model answers, one tap away"], ["/must-knows", "Must-knows", "The facts examiners come back to"], ["/flashcards", "Flashcards", "Short decks for every unit"], ["/revision-planner", "Revision planner", "A day-by-day plan to your exam"], ["/performance", "My progress", "Your strong and weak units"],
+  ["/pharmacology", "Pharmacology", "Drug cards and a drug quiz"], ["/essays", "Essay questions", "Model answers, one tap away"], ["/must-knows", "Must-knows", "The facts examiners come back to"], ["/flashcards", "Flashcards", "Short decks for every subject"], ["/revision-planner", "Revision planner", "A day-by-day plan to your exam"], ["/performance", "My progress", "Your strong and weak units"],
 ] as const;
 
 const YEARS = [1, 2, 3, 4, 5, 6];
@@ -61,12 +62,13 @@ export default function Index() {
   const [categoryLoadError, setCategoryLoadError] = useState(false);
   const [query, setQuery] = useState("");
   const [pickedYear, setPickedYear] = useState<number | null>(null);
-  const year = pickedYear ?? homeYear ?? 4;
+  const plan = useCampusPlan();
+  const year = plan ? pickedYear ?? homeYear ?? 4 : null; // no year for readers who follow no course plan of ours
 
   useEffect(() => {
     updateMetaTags({
       title: "Medical Study Notes, MCQs, Past Papers & Flashcards | OmpathStudy",
-      description: "Explore medical study notes, MCQ banks, past papers, flashcards, clinical cases and revision tools. Browse by course and academic year.",
+      description: "Explore medical study notes, MCQ banks, past papers, flashcards, clinical cases and revision tools for every health course, arranged by subject.",
     });
     let active = true;
     getAllCategories()
@@ -84,7 +86,7 @@ export default function Index() {
     flashcards: sum.flashcards + category.flashcards,
   }), { notes: 0, mcqs: 0, flashcards: 0 });
   const haveCounts = !loadingCategories && !categoryLoadError && allCounts.notes + allCounts.mcqs + allCounts.flashcards > 0;
-  const yearParam = encodeURIComponent("Year " + year);
+  const unitTo = (category: string, name: string) => year ? `/blog?year=${encodeURIComponent("Year " + year)}&unit=${encodeURIComponent(category)}` : `/blog?unit=${encodeURIComponent(name)}`;
 
   return (
     <div className="min-h-dvh bg-background">
@@ -125,7 +127,7 @@ export default function Index() {
 
       <section className={cn(WRAP, "pt-12 sm:pt-20")} aria-labelledby="home-course">
         <h2 id="home-course" className={H2}>What are you studying?</h2>
-        <ul className="mt-7 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">{[{ slug: "", name: "Medicine", to: `/year/${year}` }, { slug: "", name: "Dentistry", to: "/dental" }, ...HEALTH_COURSES.map((c) => ({ slug: c.slug, name: c.name, to: `/course/${c.slug}` }))].map((c) => <li key={c.to}><Link to={c.to} className="group flex h-full min-h-20 items-center justify-between gap-3 rounded-2xl bg-muted px-5 py-4 text-[1.0625rem] font-bold leading-snug transition-colors hover:bg-primary hover:text-primary-foreground sm:text-lg">{c.name}<ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1 group-hover:text-current max-sm:hidden" aria-hidden /></Link></li>)}</ul>
+        <ul className="mt-7 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">{[{ slug: "", name: "Medicine", to: year ? `/year/${year}` : "/blog" }, { slug: "", name: "Dentistry", to: "/dental" }, ...HEALTH_COURSES.map((c) => ({ slug: c.slug, name: c.name, to: `/course/${c.slug}` }))].map((c) => <li key={c.to}><Link to={c.to} className="group flex h-full min-h-20 items-center justify-between gap-3 rounded-2xl bg-muted px-5 py-4 text-[1.0625rem] font-bold leading-snug transition-colors hover:bg-primary hover:text-primary-foreground sm:text-lg">{c.name}<ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1 group-hover:text-current max-sm:hidden" aria-hidden /></Link></li>)}</ul>
       </section>
 
       <DeferredHomeSection minHeight={420}><HomeNews /></DeferredHomeSection>
@@ -134,12 +136,12 @@ export default function Index() {
 
       <section className={cn(WRAP, "pt-14 sm:pt-24")} aria-labelledby="home-units">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
-          <h2 id="home-units" className={H2}>Pick up your unit</h2>
-          <div className="flex w-full rounded-full bg-muted p-1.5 sm:w-auto" role="group" aria-label="Choose your year">
+          <h2 id="home-units" className={H2}>{plan ? "Pick up your unit" : "Start with a subject"}</h2>
+          {plan && <div className="flex w-full rounded-full bg-muted p-1.5 sm:w-auto" role="group" aria-label="Choose your year">
             {YEARS.map((y) => (
               <button key={y} type="button" aria-pressed={year === y} onClick={() => setPickedYear(y)} className={cn("h-11 flex-1 rounded-full text-base font-semibold transition-colors sm:flex-none sm:px-5", year === y ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground")}><span className="hidden sm:inline">Year </span>{y}</button>
             ))}
-          </div>
+          </div>}
         </div>
         {loadingCategories ? (
           <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">{Array.from({ length: 8 }, (_, i) => <div key={i} className="aspect-[4/3] animate-pulse rounded-xl bg-muted" />)}</div>
@@ -147,15 +149,15 @@ export default function Index() {
           <>
             <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
               {units.slice(0, 8).map((u) => (
-                <UnitPhotoTile key={u.key} name={u.name} photo={photos.get(u.name)} to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} detail={[u.articles && `${u.articles} notes`, u.mcqs && `${u.mcqs} MCQ sets`].filter(Boolean).join(", ") || `${u.flashcards} flashcard sets`} />
+                <UnitPhotoTile key={u.key} name={u.name} photo={photos.get(u.name)} to={unitTo(u.category, u.name)} detail={[u.articles && `${u.articles} notes`, u.mcqs && `${u.mcqs} MCQ sets`].filter(Boolean).join(", ") || `${u.flashcards} flashcard sets`} />
               ))}
             </div>
-            {units.length > 8 && <p className="mt-7 text-base leading-8 text-muted-foreground">Also in Year {year}: {units.slice(8, 20).map((u, i) => <span key={u.key}>{i > 0 && ", "}<Link to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} className="font-semibold text-foreground underline-offset-4 hover:text-primary hover:underline">{u.name}</Link></span>)}</p>}
+            {units.length > 8 && <p className="mt-7 text-base leading-8 text-muted-foreground">{year ? `Also in Year ${year}` : "More subjects"}: {units.slice(8, 20).map((u, i) => <span key={u.key}>{i > 0 && ", "}<Link to={unitTo(u.category, u.name)} className="font-semibold text-foreground underline-offset-4 hover:text-primary hover:underline">{u.name}</Link></span>)}</p>}
           </>
         ) : (
-          <p className="mt-5 text-sm text-muted-foreground">{categoryLoadError ? "The unit list could not be loaded just now. " : `Units for Year ${year} are on the way. `}<Link to={"/year/" + year} className="font-semibold text-primary hover:underline">Open the Year {year} page</Link></p>
+          <p className="mt-5 text-sm text-muted-foreground">{categoryLoadError ? "The unit list could not be loaded just now. " : "Notes are on the way. "}<Link to={year ? "/year/" + year : "/blog"} className="font-semibold text-primary hover:underline">{year ? `Open the Year ${year} page` : "Open all notes"}</Link></p>
         )}
-        <Link to={"/year/" + year} className="mt-7 inline-flex items-center gap-2 text-lg font-bold text-primary">Everything for Year {year}<ArrowRight className="h-5 w-5" aria-hidden /></Link>
+        <Link to={year ? "/year/" + year : "/blog"} className="mt-7 inline-flex items-center gap-2 text-lg font-bold text-primary">{year ? `Everything for Year ${year}` : "All subjects"}<ArrowRight className="h-5 w-5" aria-hidden /></Link>
       </section>
 
       <section className={WRAP} aria-label="Recent study activity">
@@ -169,9 +171,9 @@ export default function Index() {
         <div className="overflow-hidden rounded-[2rem] bg-[hsl(var(--ink))] text-white lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
           <div className="p-7 sm:p-14">
             <h2 id="exam-season" className={H2}>Revise for the exam you are about to sit</h2>
-            <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/75">Units whose exams come round soonest are first. Each opens with its CATs and main exams, semester by semester.</p>
+            <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/75">{plan ? "Units whose exams come round soonest are first. Each opens with its CATs and main exams, semester by semester." : "Choose a subject. Each opens with its tests, main exams and practice questions, all with answers."}</p>
             <DeferredHomeSection minHeight={220}><HomeExams year={year} /></DeferredHomeSection>
-            <Link to={"/exam-revision?year=" + year} className="mt-8 inline-flex h-14 items-center gap-2 rounded-full bg-[hsl(var(--highlight))] px-8 text-lg font-bold text-slate-900 hover:brightness-105">See all Year {year} exams</Link>
+            <Link to={year ? "/exam-revision?year=" + year : "/exam-revision"} className="mt-8 inline-flex h-14 items-center gap-2 rounded-full bg-[hsl(var(--highlight))] px-8 text-lg font-bold text-slate-900 hover:brightness-105">{year ? `See all Year ${year} exams` : "See all exams"}</Link>
           </div>
           <div className="border-t border-white/10 bg-white/[0.06] p-7 sm:p-14 lg:border-l lg:border-t-0">
             <CloudUpload className="h-8 w-8 text-[hsl(var(--highlight))]" aria-hidden />

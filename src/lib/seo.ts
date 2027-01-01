@@ -1,3 +1,4 @@
+import { worldTitle } from "@/lib/worldText.js";
 import { supabase } from "@/integrations/supabase/client";
 import { addressOf } from "@/lib/hosts.js";
 
@@ -71,9 +72,8 @@ export function readableSummary(description: string | undefined | null, content:
 export function buildStaticNoteMeta(note: { title: string; year: number; unit: string; description?: string | null }) {
   const unit = /obstetrics\s*&\s*gynaecology/i.test(note.unit) ? "O&G" : note.unit;
   const candidates = [
-    `${note.title} | Year ${note.year} ${unit} Notes`,
-    `${note.title} | Year ${note.year} Notes`,
-    note.title,
+    `${worldTitle(note.title)} | ${unit} Notes`,
+    worldTitle(note.title),
   ];
   let title = candidates.find((candidate) => candidate.length <= 60) || candidates[candidates.length - 1];
   if (title.length > 60) {

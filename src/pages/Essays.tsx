@@ -23,7 +23,7 @@ export default function Essays() {
   useEffect(() => {
     updateMetaTags({
       title: "Medical Essays",
-      description: "Structured medical short answer questions (SAQs) and long answer questions (LAQs) for Kenyan health students.",
+      description: "Structured medical short answer questions (SAQs) and long answer questions (LAQs) for medical, nursing and other health students.",
     });
   }, []);
   const [essays, setEssays] = useState<Essay[]>([]);

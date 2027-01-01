@@ -19,12 +19,12 @@ const ago = (at: number) => {
 };
 
 /** What was added most recently for the year on show, filtered by the kind of material. */
-export default function HomeLatest({ year, className = "mx-auto max-w-6xl px-5 pt-12 sm:pt-16" }: { year: number; className?: string }) {
+export default function HomeLatest({ year, className = "mx-auto max-w-6xl px-5 pt-12 sm:pt-16" }: { year: number | null; className?: string }) {
   const [rows, setRows] = useState<ResourceRow[] | null>(null);
   const [tab, setTab] = useState("all");
   useEffect(() => { let on = true; void loadPublishedResources().then((r) => { if (on) setRows(r); }); return () => { on = false; }; }, []);
 
-  const inYear = useMemo(() => (rows ?? []).filter((r) => r.year === year && r.kind !== "Student story"), [rows, year]);
+  const inYear = useMemo(() => (rows ?? []).filter((r) => (!year || r.year === year) && r.kind !== "Student story"), [rows, year]);
   const tabs = TABS.filter((t) => !t.kinds || inYear.some((r) => t.kinds!.includes(r.kind)));
   const active = tabs.find((t) => t.id === tab) ?? TABS[0];
   const shown = useMemo(() => {
@@ -39,8 +39,8 @@ export default function HomeLatest({ year, className = "mx-auto max-w-6xl px-5 p
   return (
     <section className={className} aria-labelledby="home-latest">
       <div className="flex flex-wrap items-end justify-between gap-3">
-        <h2 id="home-latest" className="font-serif text-2xl font-bold tracking-tight sm:text-3xl">New in Year {year}</h2>
-        <Link to={`/recent?year=${year}`} className="inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">Everything new <ArrowRight className="h-4 w-4" aria-hidden /></Link>
+        <h2 id="home-latest" className="font-serif text-2xl font-bold tracking-tight sm:text-3xl">{year ? `New in Year ${year}` : "Just added"}</h2>
+        <Link to={year ? `/recent?year=${year}` : "/recent"} className="inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">Everything new <ArrowRight className="h-4 w-4" aria-hidden /></Link>
       </div>
       <div className="mt-3 flex gap-5 overflow-x-auto border-b border-border" style={{ scrollbarWidth: "none" }} role="group" aria-label="Kind of material">
         {tabs.map((t) => <button key={t.id} type="button" aria-pressed={active.id === t.id} onClick={() => setTab(t.id)} className={cn("-mb-px shrink-0 border-b-2 py-2.5 text-sm font-semibold", active.id === t.id ? "border-primary text-foreground" : "border-transparent text-muted-foreground hover:text-foreground")}>{t.label}</button>)}

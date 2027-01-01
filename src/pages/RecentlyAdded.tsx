@@ -1,3 +1,4 @@
+import { useCampusPlan } from "@/lib/campus";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -30,7 +31,8 @@ function when(at: number): string {
 export default function RecentlyAdded() {
   const [params, setParams] = useSearchParams();
   const { year: scopedYear } = useScopedYear();
-  const requested = params.get("year");
+  const plan = useCampusPlan();
+  const requested = plan ? params.get("year") : null;
   const year = requested === "all" ? null : Number(requested) || scopedYear || null;
   const unit = params.get("unit") ?? "";
   const [rows, setRows] = useState<ResourceRow[] | null>(null);
@@ -65,7 +67,7 @@ export default function RecentlyAdded() {
     <main>
       <Helmet>
         <title>{year ? `Year ${year} latest resources` : "Latest medical study resources"} | OmpathStudy</title>
-        <meta name="description" content="Browse the newest published medical notes, MCQ banks, CATs, timed exams, past papers, essays, SAQ practice, flashcards, OSCEs and clinical cases across all academic years." />
+        <meta name="description" content="Browse the newest published medical notes, MCQ banks, CATs, timed exams, past papers, essays, SAQ practice, flashcards, OSCEs and clinical cases." />
         <link rel="canonical" href="https://www.ompathstudy.com/recent" />
       </Helmet>
       <PageBand
@@ -79,7 +81,7 @@ export default function RecentlyAdded() {
       <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
         <div className="flex flex-col-reverse gap-3 lg:flex-row lg:items-end lg:gap-6">
           <div className="min-w-0 flex-1"><CountTabs label="Type" value={type} onChange={setType} tabs={TYPES.map((t) => ({ ...t, count: rows ? (t.value === "all" ? scoped.length : scoped.filter((r) => r.kind === t.value).length) : undefined }))} /></div>
-          {units.length > 1 && <select value={unit} onChange={(e) => set("unit", e.target.value || null)} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-64"><option value="">All units</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>}
+          {units.length > 1 && <select value={unit} onChange={(e) => set("unit", e.target.value || null)} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-64"><option value="">All subjects</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>}
         </div>
 
         {rows === null ? (
@@ -90,7 +92,7 @@ export default function RecentlyAdded() {
           <section key={name} className="mt-8 first-of-type:mt-6">
             <h2 className="font-serif text-xl font-bold sm:text-2xl">{name}</h2>
             <ul className={`mt-1 ${rowGrid}`}>{items.map((r) => (
-              <li key={r.key} className="min-w-0"><PictureRow to={r.to} title={r.title} picture={pictureOf(r)} iconFrom={`${r.unit} ${r.title}`} detail={[KIND_NAME[r.kind] ?? r.kind, r.unit, !year && r.year ? `Year ${r.year}` : ""].filter(Boolean).join(" · ")} /></li>
+              <li key={r.key} className="min-w-0"><PictureRow to={r.to} title={r.title} picture={pictureOf(r)} iconFrom={`${r.unit} ${r.title}`} detail={[KIND_NAME[r.kind] ?? r.kind, r.unit, plan && !year && r.year ? `Year ${r.year}` : ""].filter(Boolean).join(" · ")} /></li>
             ))}</ul>
           </section>
         ))}

@@ -1,5 +1,6 @@
 // One search over the whole site: notes (database), the Drive course-work library, course-outline topics and the
 // site's own pages. Every hit carries the exact place to open, so a click lands on that note, file or topic.
+import { campusPlan } from "@/lib/campus";
 import registry from "@/data/libraries.json";
 import { COURSE_OUTLINES } from "@/data/courseOutlines";
 import { supabase } from "@/integrations/supabase/client";
@@ -89,7 +90,7 @@ const PAGES: PageDef[] = [
   { title: "Mega contest", href: "/contests", words: "contest competition leaderboard quiz" },
   { title: "Flashcards", href: "/flashcards", words: "flashcards cards memorise recall" },
   { title: "Essays", href: "/essays", words: "essays saq laq long answer" },
-  { title: "Study notes (all years)", href: "/blog", words: "notes blog articles study" },
+  { title: "Study notes", href: "/blog", words: "notes blog articles study" },
   { title: "Download the app", href: "/download-app", words: "app apk android download install" },
   { title: "About", href: "/about-us", words: "about contact" },
   ...[1, 2, 3, 4, 5, 6].map((y) => ({ title: `Year ${y} — all study resources`, href: `/year/${y}`, words: `year ${y} home hub` })),
@@ -99,7 +100,7 @@ const PAGES: PageDef[] = [
 ];
 
 function pageHits(q: string, terms: string[]): SiteHit[] {
-  return PAGES.filter((p) => matchesAll(`${p.title} ${p.words}`.toLowerCase(), terms)).map((p) => ({
+  return PAGES.filter((p) => (campusPlan() || !/^\/(?:year|timetable|course-outlines|library)\//.test(p.href)) && matchesAll(`${p.title} ${p.words}`.toLowerCase(), terms)).map((p) => ({
     key: `page-${p.href}`, group: "Pages" as const, title: p.title, subtitle: p.href, href: p.href, kind: "page", score: 15 + rank(p.title, q, terms),
   }));
 }
@@ -107,6 +108,7 @@ function pageHits(q: string, terms: string[]): SiteHit[] {
 // ---------- course outline topics ----------
 function outlineHits(q: string, terms: string[]): SiteHit[] {
   const out: SiteHit[] = [];
+  if (!campusPlan()) return out;
   for (const o of COURSE_OUTLINES) for (const s of o.sections) for (const i of s.items) {
     if (!matchesAll(`${i.title} ${i.detail ?? ""}`.toLowerCase(), terms)) continue;
     out.push({ key: `topic-${i.id}`, group: "Outline topics", title: i.title, subtitle: `Year ${o.year} · ${o.department} · ${s.title}`, href: `/course-outlines/${o.id}#${encodeURIComponent(i.id)}`, kind: "topic", score: 20 + rank(i.title, q, terms) });

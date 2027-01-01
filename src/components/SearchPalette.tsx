@@ -1,3 +1,4 @@
+import { useCampusPlan } from "@/lib/campus";
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowRight, BookOpen, BookMarked, Minus, CalendarDays, ClipboardList, CornerDownLeft, File, FileText, FolderOpen, GraduationCap, Layers, Loader2, Newspaper, Presentation, Search, Film, Image as ImageIcon, X } from "lucide-react";
@@ -31,7 +32,7 @@ const revisionPackHref = (topicName: string, category?: string) => {
 const RECENT_KEY = "ompath_recent_searches";
 const readRecent = (): string[] => { try { const v = JSON.parse(localStorage.getItem(RECENT_KEY) ?? "[]"); return Array.isArray(v) ? v.slice(0, 6) : []; } catch { return []; } };
 const SUGGESTED = [
-  { label: "Today's timetable", href: "/dashboard", icon: CalendarDays },
+  { label: "My study", href: "/dashboard", icon: CalendarDays },
   { label: "Smart revision", href: "/revise", icon: GraduationCap },
   { label: "Course outlines", href: "/course-outlines", icon: ClipboardList },
   { label: "Year 1 library", href: "/library/year-1", icon: FolderOpen },
@@ -64,6 +65,7 @@ function VisualTopicResult({ item, onOpen, onRevision }: { item: { s: string; n:
 
 /** Ctrl/⌘ + K anywhere: live search over notes, library files, outline topics and pages. */
 export default function SearchPalette() {
+  const plan = useCampusPlan();
   const navigate = useNavigate();
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
@@ -170,7 +172,7 @@ export default function SearchPalette() {
               <div>
                 <p className="mb-1.5 text-[10px] font-bold text-muted-foreground">Jump to</p>
                 <div className="grid gap-1.5 sm:grid-cols-2">
-                  {SUGGESTED.map((s) => <button key={s.href} type="button" onClick={() => { setOpen(false); navigate(s.href); }} className="flex items-center gap-2 rounded-lg border border-border px-3 py-2 text-left text-sm font-semibold hover:border-primary/50 hover:bg-primary/5"><s.icon className="h-4 w-4 text-primary" /> {s.label}</button>)}
+                  {SUGGESTED.filter((s) => plan || !/^\/(?:course-outlines|library)/.test(s.href)).map((s) => <button key={s.href} type="button" onClick={() => { setOpen(false); navigate(s.href); }} className="flex items-center gap-2 rounded-lg border border-border px-3 py-2 text-left text-sm font-semibold hover:border-primary/50 hover:bg-primary/5"><s.icon className="h-4 w-4 text-primary" /> {s.label}</button>)}
                 </div>
               </div>
               <p className="text-xs text-muted-foreground">Type at least two letters — try “pharmacology”, “MBMM 3333” or “anaemia”.</p>

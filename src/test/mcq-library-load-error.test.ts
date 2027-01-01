@@ -9,6 +9,6 @@ describe("MCQ library catalogue failure state", () => {
     expect(page).toContain("Your question banks have not been removed");
     expect(page).toContain("rows === null ? \"…\" : loadError ? \"—\" : yearCount(y)");
     expect(page).toContain("onClick={retryCatalog}");
-    expect(page).toContain("No MCQs for Year {year} yet");
+    expect(page).toContain("No MCQs{year ? ` for Year ${year}` : \"\"} yet");
   });
 });

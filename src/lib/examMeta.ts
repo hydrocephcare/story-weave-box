@@ -1,3 +1,4 @@
+import { campusPlan, forReader } from "@/lib/campus";
 /** Short, readable names for exam and question-bank titles, and the unit / year they belong to. */
 
 export type SetKind = "exam" | "bank" | "past_paper";
@@ -81,6 +82,9 @@ export function tidyTitle(raw: string): string {
 
 /** A display title without the clutter, never cut off. Weekly exams become their unit; long past-paper titles lose the course code and "with Answers". */
 export function shortTitle(title: string, category = ""): string {
+  return forReader(fullShortTitle(title, category));
+}
+function fullShortTitle(title: string, category: string): string {
   const t = tidyTitle(title);
   if (isSpotExam(t, category)) return examUnit(category) + " Spotters";
   if (isWeekly(t, category)) {
@@ -102,7 +106,7 @@ export function shortTitle(title: string, category = ""): string {
 /** One quiet line under the title: "Pathology · Year 3 · 30 questions". */
 export function metaLine(row: Pick<CatalogRow, "category" | "title" | "question_count" | "exam_year">): string {
   const y = examYear(row.category, row.title);
-  const parts = [examUnit(row.category), y ? `Year ${y}` : "", row.exam_year || "", row.question_count ? `${row.question_count} questions` : ""].filter(Boolean);
+  const parts = [examUnit(row.category), y && campusPlan() ? `Year ${y}` : "", row.exam_year || "", row.question_count ? `${row.question_count} questions` : ""].filter(Boolean);
   return parts.join(" · ");
 }
 
