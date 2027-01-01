@@ -10,9 +10,15 @@ export const pictureAt = (url: string, width: 330 | 500 | 960) => {
   return whole ? `/api/pic?w=${width}&f=${encodeURIComponent(decodeURIComponent(whole[1]))}` : url;
 };
 
+/** Small cards take the 330 wide copy on a computer, and a sharp phone screen takes the larger one. */
+export const sizesOf = (url: string, width: 330 | 500 | 960) => {
+  const small = pictureAt(url, 330);
+  return small === url || width !== 500 ? {} : { srcSet: `${small} 330w, ${pictureAt(url, 500)} 500w`, sizes: "(min-width: 1024px) 300px, (min-width: 640px) 45vw, 92vw" };
+};
+
 export function NewsPicture({ item, className = "", eager = false, width = 500 }: { item: News; className?: string; eager?: boolean; width?: 330 | 500 | 960 }) {
   return item.cover_image_url
-    ? <img src={pictureAt(item.cover_image_url, width)} onError={(e) => { const full = item.cover_image_url!; if (e.currentTarget.src !== full) e.currentTarget.src = full; }} alt="" decoding="async" loading={eager ? "eager" : "lazy"} className={`bg-muted object-cover ${className}`} />
+    ? <img src={pictureAt(item.cover_image_url, width)} {...sizesOf(item.cover_image_url, width)} onError={(e) => { const full = item.cover_image_url!; e.currentTarget.removeAttribute("srcset"); if (e.currentTarget.src !== full) e.currentTarget.src = full; }} alt="" decoding="async" loading={eager ? "eager" : "lazy"} className={`bg-muted object-cover ${className}`} />
     : <StoryCoverArt title={item.title} label={labelOf(item)} className={className} />;
 }
 

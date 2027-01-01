@@ -19,7 +19,7 @@ function SignIn({ className }: { className: string }) {
 }
 
 function Mark() {
-  return <Link to="/health" className="flex shrink-0 items-center gap-2.5" aria-label="OmpathStudy Health"><img src="/brand/mark-light.png" alt="" width="40" height="40" className="h-8 w-auto dark:hidden" /><img src="/brand/mark-dark.png" alt="" width="40" height="40" className="hidden h-8 w-auto dark:block" /><span className="brand-word text-[1.2rem] leading-none text-[#0b2a5b] dark:text-white">Ompath<span className="text-[#0f8f82] dark:text-[#5eead4]">Health</span></span></Link>;
+  return <Link to="/health" className="flex shrink-0 items-center gap-2 sm:gap-2.5" aria-label="OmpathHealth"><img src="/brand/mark-light.png" alt="" width="40" height="40" className="h-8 w-auto dark:hidden" /><img src="/brand/mark-dark.png" alt="" width="40" height="40" className="hidden h-8 w-auto dark:block" /><span className="brand-word text-[1.05rem] leading-none sm:text-[1.2rem] text-[#0b2a5b] dark:text-white">Ompath<span className="text-[#0f8f82] dark:text-[#5eead4]">Health</span></span></Link>;
 }
 
 /** The top of the health site: four places to go, the tools, and emergency help always in reach. */
@@ -38,7 +38,7 @@ export function HealthHeader() {
   const item = (on: boolean) => cn("relative flex h-16 items-center whitespace-nowrap px-2.5 xl:px-3.5 text-[0.9375rem] font-semibold transition-colors after:absolute after:inset-x-2.5 xl:after:inset-x-3.5 after:bottom-0 after:h-[3px] after:rounded-t", on ? "text-primary after:bg-primary" : "text-foreground/80 hover:text-primary");
   return (
     <header className="site-frame sticky top-0 z-40 border-b hx-line bg-background">
-      <div className="mx-auto flex h-16 w-full max-w-[1180px] items-center gap-3 px-5 sm:px-8">
+      <div className="mx-auto flex h-16 w-full max-w-[1180px] items-center gap-2 px-4 sm:gap-3 sm:px-8">
         <Mark />
         <nav aria-label="Health" className="ml-4 hidden items-center lg:flex">
           {MAIN_LINKS.map(([to, l]) => <Link key={to} to={to} aria-current={at(to) ? "page" : undefined} className={item(at(to))}>{l}</Link>)}
@@ -48,11 +48,11 @@ export function HealthHeader() {
           </div>
         </nav>
         <div className="ml-auto flex items-center gap-1 sm:gap-3">
-          <a href={`${MAIN}/search`} aria-label="Search everything" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-foreground/80 hover:bg-foreground/[0.06] hover:text-primary"><Search className="h-5 w-5" aria-hidden /></a>
+          <a href={`${MAIN}/search`} aria-label="Search everything" className="flex h-11 w-9 shrink-0 items-center justify-center rounded-full text-foreground/80 sm:w-11 hover:bg-foreground/[0.06] hover:text-primary"><Search className="h-5 w-5" aria-hidden /></a>
           <SignIn className="whitespace-nowrap text-[0.9375rem] font-semibold text-foreground/80 hover:text-primary max-sm:hidden" />
           <a href={studySite} className="hidden whitespace-nowrap text-[0.9375rem] font-semibold text-foreground/80 hover:text-primary md:block lg:hidden">For students</a>
-          <Link to="/get-help" className="inline-flex h-9 items-center rounded-lg bg-[#b3261e] px-3.5 text-[0.9375rem] font-bold text-white transition-colors hover:bg-[#8c1d18]">Emergency</Link>
-          <button type="button" aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} onClick={() => setMenu((o) => !o)} className="-mr-2 flex h-11 w-11 items-center justify-center rounded-full lg:hidden">{menu ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}</button>
+          <Link to="/get-help" className="inline-flex h-9 shrink-0 items-center rounded-lg bg-[#b3261e] px-2.5 text-[0.875rem] sm:px-3.5 sm:text-[0.9375rem] font-bold text-white transition-colors hover:bg-[#8c1d18]">Emergency</Link>
+          <button type="button" aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} onClick={() => setMenu((o) => !o)} className="-mr-2 flex h-11 w-10 shrink-0 items-center sm:w-11 justify-center rounded-full lg:hidden">{menu ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}</button>
         </div>
       </div>
       {menu && (

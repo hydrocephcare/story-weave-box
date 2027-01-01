@@ -32,7 +32,7 @@ const PHOTOS: [RegExp, string][] = [
   [/surg|orthop|trauma/i, "surgery"], [/obstet|gynae|gynec/i, "obstetrics"], [/paed|pediatr/i, "paediatrics"], [/psych|neuro/i, "psychiatry"],
   [/internal medicine|^medicine|clinical medicine/i, "medicine"],
 ];
-export const photoFor = (title: string) => { const k = PHOTOS.find(([re]) => re.test(title))?.[1]; return k ? `/unit-img/${k}.jpg` : ""; };
+export const photoFor = (title: string) => { const k = PHOTOS.find(([re]) => re.test(title))?.[1]; return k ? `/unit-img/${k}.webp` : ""; };
 /** Pictures for a page of units, each used once: the first unit it fits keeps it and the others show their icon. A picture is never shown twice on a page. */
 export function photosOnce(names: string[]): Map<string, string> {
   const taken = new Set<string>(), out = new Map<string, string>();
