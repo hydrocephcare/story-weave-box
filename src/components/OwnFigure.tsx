@@ -4,7 +4,10 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 import { cn } from "@/lib/utils";
 
 /** Some archives file a caption as "Title: ... Description: ... See also http://...": only the words that describe the picture are kept. */
-export const tidyCaption = (text: string) => String(text || "").replace(/^\s*Title:.*?Description:\s*/is, "").replace(/\s*(See also:?\s*)?https?:\/\/\S+/gi, "").trim();
+const ENGLISH = /\b(?:the|of|and|with|from|showing|shows|is|are|by|on)\b/i, FOREIGN = /[äöüßñãõąęłńśźż]|\b(?:der|die|das|und|mit|bei|im|nach|ohne|eine?[rs]?|links|rechts|les|des|une|dans|sur|avec|del|los|las|para|con|della|di|een|het|van)\b/gi;
+/** A caption in another language helps few readers; the page's own title is shown in its place. */
+const readable = (t: string) => (!ENGLISH.test(t) && (t.match(FOREIGN)?.length ?? 0) >= 2 ? "" : t);
+export const tidyCaption = (text: string) => readable(String(text || "").replace(/^\s*Title:.*?Description:\s*/is, "").replace(/\s*(See also:?\s*)?https?:\/\/\S+/gi, "").trim());
 
 /** A picture that belongs to this page only, with its caption and credit. Tap to enlarge. */
 export default function OwnFigure({ picture, title, hero, wide, className }: { picture: OwnPicture; title: string; hero?: boolean; wide?: boolean; className?: string }) {

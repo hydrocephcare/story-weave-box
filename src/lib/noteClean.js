@@ -528,7 +528,7 @@ export function cleanNoteTitle(title) {
   for (let i = 0; i < 4; i++) c = c.replace(tail, "$<name>");
   c = c.replace(/([A-Za-z]{2,})\s*&\s*(?=[A-Za-z]{2})/g, "$1 & ").trim();
   if (c.replace(/[^A-Za-z]/g, "").length < 2) c = t;
-  c = c.replace(/\s+[—–-]\s+notes$/i, "");
+  c = c.replace(/\s+[—–-]\s+notes$/i, "").replace(/\s*[:–—-]\s*clinical revision guide$/i, "");
   if (c === c.toUpperCase()) c = calmCaps(c);
   for (const [wrong, right] of MISSPELT) c = c.replace(wrong, right);
   return c && c[0].toUpperCase() + c.slice(1);
@@ -671,6 +671,8 @@ export function cleanNote(content, about = {}) {
   const { kind = "" } = about, title = cleanNoteTitle(about.title);
   const paper = isQuestionPage(src, kind), raw = isRawSlides(src);
   let t = cleanCharacters(src.replace(/<\/?div[^>]*>/gi, "\n").replace(/<br\s*\/?>/gi, (_, at) => (/^\s*\|/.test(src.slice(src.lastIndexOf("\n", at) + 1, at)) ? "; " : "\n")));
+  // "Ct. epidemiology" on a slide only says that the slide before goes on
+  if (raw) t = t.replace(/^(#{0,4}[ \t]*)(?:Ct\.?|CT(?= [a-z]{6}))[ \t]*([a-zA-Z])(?=[a-z]{3})/gm, (_, h, c) => h + c.toUpperCase());
   t = t.replace(/^(\s*)(https?:\/\/\S+\.(?:jpe?g|png|webp))\s*$/gim, "$1![Page of the original paper]($2)");
 
   {
@@ -720,7 +722,7 @@ export function cleanNote(content, about = {}) {
   // the page already shows the title
   if (raw && title) lines = lines.map((l) => (plainRun(l) && l.length < 90 && sameWords(l, title) ? "" : l));
   const top = lines.findIndex((l) => !isBlank(l));
-  if (top >= 0 && /^#{1,2}\s/.test(lines[top]) && title && sameWords(lines[top].replace(/^#+\s*/, ""), title)) lines[top] = "";
+  if (top >= 0 && /^#{1,2}\s/.test(lines[top]) && title && [lines[top].replace(/^#+\s*/, ""), cleanNoteTitle(lines[top])].some((h) => sameWords(h, title))) lines[top] = "";
   return finish(layOut(lines), known, false);
 }
 

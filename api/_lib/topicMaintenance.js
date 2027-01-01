@@ -1,3 +1,4 @@
+import { plainGuide, splitPractice } from "../../src/lib/guideNote.js";
 import { numberTitle, setAddress } from "./setAddress.js";
 import { neon } from "@neondatabase/serverless";
 import { createRemoteJWKSet, jwtVerify } from "jose";
@@ -284,7 +285,7 @@ export default async function handler(req, res) {
         LIMIT 1`;
       const unit = units[0];
       if (!unit) return res.status(200).json({ success: true, done: true });
-      const title = String(unit.name).trim() + ": Clinical Revision Guide";
+      const title = String(unit.name).trim().replace(/^Senior Clerkship in /i, "");
       const category = String(unit.legacy_category || ("Year " + unit.year_number + ": " + unit.name)).slice(0, 120);
       const context = [
         "Academic year: " + unit.year_number,
@@ -292,14 +293,24 @@ export default async function handler(req, res) {
         unit.description || "",
         unit.learning_objectives || "",
       ].filter(Boolean).join("\n").slice(0, 5000);
-      const prompt = `You are a senior medical educator writing a comprehensive clinical teaching article for OmpathStudy.
-Create a substantial, clinically accurate revision guide for the broad medical-school unit below.
-Do not claim this is an official or exhaustive university syllabus. Where detailed local learning objectives are absent, make clear that this is a general clinical revision guide aligned to the unit title, not a substitute for the learner's local curriculum.
-Use standard accepted medical knowledge. Explain mechanisms and clinical reasoning. Use British spelling.
-Do not invent Kenyan or institutional protocols, statistics, references, drug doses, or diagnostic thresholds. Where management depends on current local guidelines or patient factors, say so.
-Include relevant anatomy/physiology, classification, assessment, clinical presentation, differential diagnosis, investigations with interpretation, management principles, pharmacology and safety, complications, prevention/follow-up, and clinical cases as appropriate to the unit. Adapt headings to the subject; do not force irrelevant sections.
-Write at least 1,400 useful words, at least 7 numbered level-two headings (## 1. ...), and at least 6 practice questions with answers and explanations (### Question 1, **Answer:**, **Explanation:**). Avoid filler and duplicate headings.
-Preserve accuracy over breadth. Output only the finished Markdown article, with no title line and no code fences.
+      const prompt = `You are a senior doctor writing the OmpathStudy page on the medical subject below, for readers in any country.
+Start with one plain paragraph of two or three sentences that says what the subject covers and why it matters to patients. Then teach it.
+Never mention the page itself ("this guide", "this article"), the syllabus, final-year students, exams or any one country's health service.
+Explain mechanisms and clinical reasoning in short paragraphs and plain words. Use British spelling.
+Do not invent protocols, statistics, references, drug doses or diagnostic thresholds. Where management depends on local guidelines or patient factors, say so once, where it matters.
+Cover the relevant anatomy and physiology, classification, presentation, differential diagnosis, investigations with their interpretation, treatment and drug safety, complications, prevention and follow-up. Fit the headings to the subject and leave out what does not apply.
+Write at least 1,400 useful words under at least 7 short level-two headings of two to five words (## Common fractures). Never number a heading and never repeat one.
+Finish with the heading "## Practice questions" and at least 8 questions in exactly this form, each about a patient or a decision:
+### Question 1
+The question
+A. option
+B. option
+C. option
+D. option
+**Answer:** B
+**Explanation:** why B is right and the closest other option is wrong
+The four options must be similar in length and style, so that the right one cannot be guessed by its look, and the right letter must vary.
+Output only the finished Markdown, with no title line and no code fences.
 ${LAYOUT_RULES}
 
 UNIT CONTEXT:
@@ -308,17 +319,17 @@ ${context}`;
       let content = String(draft.text || "").replace(/^\`\`\`(?:markdown|md)?\s*/i, "").replace(/\`\`\`\s*$/, "").trim();
       const quality = (text) => ({
         words: text.split(/\s+/).filter(Boolean).length,
-        sections: (text.match(/^##\s+\d+\.\s+/gm) || []).length,
-        questions: (text.match(/^###\s+Question\s+\d+/gim) || []).length,
+        sections: (text.match(/^##\s+(?!practice)\S/gim) || []).length,
+        questions: splitPractice(text).mcqs.length,
       });
       let metrics = quality(content);
       let review = null;
       for (let round = 0; round < 2; round++) {
-        if (metrics.words < 1400 || metrics.sections < 7 || metrics.questions < 6) {
+        if (metrics.words < 1400 || metrics.sections < 7 || metrics.questions < 8) {
           const issues = [
             metrics.words < 1400 ? "The article is too short (" + metrics.words + " words; at least 1,400 required)." : "",
-            metrics.sections < 7 ? "It has only " + metrics.sections + " numbered sections; at least 7 are required." : "",
-            metrics.questions < 6 ? "It has only " + metrics.questions + " practice questions; at least 6 with answers and explanations are required." : "",
+            metrics.sections < 7 ? "It has only " + metrics.sections + " sections; at least 7 are required." : "",
+            metrics.questions < 8 ? "It has only " + metrics.questions + " practice questions in the required form; at least 8 are required, each with four lettered options on their own lines, an **Answer:** letter and an **Explanation:**." : "",
           ].filter(Boolean);
           if (round === 1) throw new Error("Generated unit guide failed structural checks: " + issues.join(" "));
           draft = await askGroqDraft("Expand and correct this article to satisfy every requirement. Preserve accurate content; do not invent local guidelines, doses, statistics or references.\n" + issues.join("\n") + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
@@ -335,11 +346,12 @@ ${context}`;
         metrics = quality(content);
       }
       if (!review?.validated || !review?.model) throw new Error("Independent Gemini clinical review was not completed.");
-      const ready = prepareNote(content, { title });
+      const ready = prepareNote(plainGuide(content), { title });
       if (ready.reasons.length) return res.status(422).json({ error: "held: " + ready.reasons.join(", ") });
       content = ready.content;
-      const slug = ("year-" + unit.year_number + "-" + String(unit.slug || unit.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-clinical-revision-guide").slice(0, 110).replace(/-+$/g, "");
-      const metaDescription = "Clinical revision guide covering assessment, investigations, management principles and practice questions for " + unit.name + ".";
+      const slug = ("year-" + unit.year_number + "-" + String(unit.slug || unit.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-notes").slice(0, 110).replace(/-+$/g, "");
+      const opening = content.split(/\n{2,}/).find((p) => /^[A-Z]/.test(p.trim())) || "";
+      const metaDescription = opening.replace(/[*_]/g, "").replace(/\s+/g, " ").trim().split(/(?<=[.!?])\s+(?=[A-Z])/)[0].slice(0, 300) || unit.name + ": causes, assessment, investigations and treatment.";
       const originalNotes = JSON.stringify({ source: "academic_unit", unit_id: unit.id, generator: draft.model || "AI", reviewer: review.model, reviewed_at: review.at || new Date().toISOString() });
       const saved = await getDb()`INSERT INTO public.articles
         (title,content,category,published,original_notes,slug,meta_title,meta_description,updated_at,
