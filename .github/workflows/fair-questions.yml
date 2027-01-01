@@ -17,6 +17,7 @@ on:
 permissions:
   actions: read
   contents: write
+  statuses: write
   id-token: write
 concurrency:
   group: fair-questions
