@@ -1,737 +1,737 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "games": [
   {
-   "id": "2026-12-31-1",
-   "title": "Internet Computing — HIT100 Course Notes: quick quiz",
+   "id": "2027-01-01-1",
+   "title": "Mechanisms of Hormone Action: quick quiz",
    "game": "quiz",
-   "topic": "Internet Computing — HIT100 Course Notes",
+   "topic": "Mechanisms of Hormone Action",
    "year": 1,
    "blurb": "Quiz for Year 1 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which of the following best describes the primary function of the HTTP protocol in internet computing?",
+     "q": "Which of the following best describes the primary mechanism by which peptide hormones exert their effects on target cells?",
      "options": [
-      "Encrypting patient data for secure transmission",
-      "Transferring hypertext documents between client and server",
-      "Routing network packets across the internet backbone",
-      "Managing user authentication for electronic health records"
+      "Binding to intracellular nuclear receptors and directly altering gene transcription",
+      "Activation of G protein‑coupled receptors leading to second messenger cascades",
+      "Insertion into the plasma membrane to form ion channels",
+      "Direct inhibition of mitochondrial oxidative phosphorylation"
      ],
      "correct": 1,
-     "explanation": "HTTP is used to request and deliver hypertext documents such as web pages.",
+     "explanation": "Peptide hormones bind to cell‑surface G protein‑coupled receptors, triggering second messenger pathways.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "In the context of cloud computing, which service model provides a complete, ready‑to‑use electronic health record (EHR) system over the internet?",
+     "q": "The hormone cortisol primarily acts through which type of intracellular receptor?",
      "options": [
-      "Infrastructure as a Service (IaaS)",
-      "Platform as a Service (PaaS)",
-      "Software as a Service (SaaS)",
-      "Network as a Service (NaaS)"
+      "Tyrosine kinase receptor",
+      "G protein‑coupled receptor",
+      "Cytoplasmic glucocorticoid receptor that translocates to the nucleus",
+      "Ligand‑gated ion channel"
      ],
      "correct": 2,
-     "explanation": "SaaS delivers fully functional applications, such as EHRs, via the web.",
+     "explanation": "Cortisol diffuses into the cell, binds a cytoplasmic glucocorticoid receptor, and the complex moves to the nucleus to modulate transcription.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which layer of the OSI model is responsible for establishing a reliable end‑to‑end connection for transmitting patient imaging data?",
+     "q": "Which second messenger is most commonly associated with the action of catecholamines on β‑adrenergic receptors?",
      "options": [
-      "Physical layer",
-      "Data Link layer",
-      "Transport layer",
-      "Application layer"
+      "cAMP",
+      "IP₃/DAG",
+      "Ca²⁺ influx through voltage‑gated channels",
+      "cGMP"
+     ],
+     "correct": 0,
+     "explanation": "β‑adrenergic receptors are Gs‑coupled, stimulating adenylate cyclase to raise intracellular cAMP.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Thyroid hormones (T₃ and T₄) require which of the following steps before they can bind their nuclear receptors?",
+     "options": [
+      "Phosphorylation by protein kinase A",
+      "Conversion of T₄ to T₃ by deiodinase enzymes",
+      "Binding to a membrane G protein‑coupled receptor",
+      "Cleavage of a signal peptide in the endoplasmic reticulum"
+     ],
+     "correct": 1,
+     "explanation": "T₄ is converted to the more active T₃ by deiodinases, after which T₃ enters the nucleus to bind its receptor.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following hormones uses a JAK‑STAT signaling pathway after binding to its receptor?",
+     "options": [
+      "Insulin",
+      "Erythropoietin",
+      "Oxytocin",
+      "Aldosterone"
+     ],
+     "correct": 1,
+     "explanation": "Erythropoietin binds a type I cytokine receptor that activates JAK kinases and STAT transcription factors.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The rapid, non‑genomic actions of steroid hormones are mediated primarily through:",
+     "options": [
+      "Direct DNA binding of the steroid‑receptor complex",
+      "Activation of membrane‑bound steroid receptors that couple to second messengers",
+      "Inhibition of ribosomal RNA synthesis",
+      "Stimulation of mitochondrial ATP synthase"
+     ],
+     "correct": 1,
+     "explanation": "Some steroids act via membrane receptors that trigger second‑messenger cascades, producing fast effects.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which ion channel is directly opened by the binding of the hormone acetylcholine at the neuromuscular junction?",
+     "options": [
+      "Voltage‑gated Na⁺ channel",
+      "Ligand‑gated Na⁺/K⁺ channel (nicotinic)",
+      "Calcium‑activated K⁺ channel",
+      "cAMP‑gated Cl⁻ channel"
+     ],
+     "correct": 1,
+     "explanation": "Acetylcholine binds nicotinic receptors, which are ligand‑gated Na⁺/K⁺ channels.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following best explains the concept of “down‑regulation” of hormone receptors?",
+     "options": [
+      "Increased synthesis of receptors in response to high hormone levels",
+      "Internalisation and degradation of receptors after prolonged exposure to high hormone concentrations",
+      "Enhanced affinity of receptors for their ligand",
+      "Conversion of receptors from high‑ to low‑affinity isoforms"
+     ],
+     "correct": 1,
+     "explanation": "Down‑regulation involves receptor internalisation and degradation after sustained high hormone exposure.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The second messenger diacylglycerol (DAG) primarily activates which enzyme?",
+     "options": [
+      "Adenylate cyclase",
+      "Protein kinase A",
+      "Protein kinase C",
+      "Phospholipase C"
      ],
      "correct": 2,
-     "explanation": "The Transport layer (e.g., TCP) ensures reliable data delivery.",
+     "explanation": "DAG, generated by phospholipase C, activates protein kinase C.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "What is the main advantage of using a Virtual Private Network (VPN) when accessing hospital intranet resources remotely?",
+     "q": "Which hormone is an example of a peptide that acts via a receptor tyrosine kinase (RTK) mechanism?",
      "options": [
-      "It increases the bandwidth of the internet connection",
-      "It provides end‑to‑end encryption and secure tunnelling",
-      "It eliminates the need for firewalls",
-      "It automatically updates medical software"
+      "Vasopressin",
+      "Insulin",
+      "Epinephrine",
+      "Progesterone"
      ],
      "correct": 1,
-     "explanation": "A VPN creates an encrypted tunnel, protecting data transmitted over public networks.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following best defines 'latency' in the context of telemedicine video consultations?",
-     "options": [
-      "The amount of data that can be stored on a server",
-      "The delay between sending a video packet and its receipt",
-      "The total number of users connected simultaneously",
-      "The encryption strength of the video stream"
-     ],
-     "correct": 1,
-     "explanation": "Latency is the time delay experienced in data transmission, affecting real‑time video quality.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "When configuring a hospital's wireless network, which security protocol provides the strongest protection against unauthorized access?",
-     "options": [
-      "WEP",
-      "WPA",
-      "WPA2‑Enterprise with EAP‑TLS",
-      "WPA3‑Personal"
-     ],
-     "correct": 2,
-     "explanation": "WPA2‑Enterprise with EAP‑TLS uses certificate‑based authentication, offering the highest security for clinical environments.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "In a client‑server architecture, which component typically hosts the database that stores patient laboratory results?",
-     "options": [
-      "Client workstation",
-      "Web browser",
-      "Application server",
-      "Database server"
-     ],
-     "correct": 3,
-     "explanation": "The database server stores and manages data such as lab results.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following best explains the concept of 'bandwidth throttling' in a hospital's network management?",
-     "options": [
-      "Increasing the speed of all network connections",
-      "Limiting the data rate for non‑critical applications",
-      "Encrypting all outgoing traffic",
-      "Prioritising voice over IP (VoIP) traffic only"
-     ],
-     "correct": 1,
-     "explanation": "Throttling reduces the data rate for less critical services to preserve bandwidth for essential clinical applications.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "What is the primary purpose of a Content Delivery Network (CDN) when delivering medical education videos to students?",
-     "options": [
-      "To store patient records securely",
-      "To reduce latency by caching content at geographically dispersed servers",
-      "To provide firewalls for the university network",
-      "To encrypt video streams with SSL"
-     ],
-     "correct": 1,
-     "explanation": "CDNs cache content close to users, minimizing latency for video delivery.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following best describes a 'firewall' in the context of protecting a hospital's information system?",
-     "options": [
-      "A device that physically blocks unauthorized personnel from entering the server room",
-      "Software that scans medical images for anomalies",
-      "A network security system that monitors and controls incoming and outgoing traffic based on predefined rules",
-      "A backup system that stores duplicate copies of patient data"
-     ],
-     "correct": 2,
-     "explanation": "A firewall filters network traffic according to security policies to protect the system.",
+     "explanation": "Insulin binds the insulin receptor, a receptor tyrosine kinase that autophosphorylates and initiates intracellular signaling.",
      "ai": true,
      "kind": "mcq"
     }
    ]
   },
   {
-   "id": "2026-12-31-2",
-   "title": "Gastric Acid Secretion and Thyroid Disorders: quick quiz",
+   "id": "2027-01-01-2",
+   "title": "Research Methodology and Introduction to Research — Notes: quick quiz",
    "game": "quiz",
-   "topic": "Gastric Acid Secretion and Thyroid Disorders",
+   "topic": "Research Methodology and Introduction to Research — Notes",
    "year": 2,
    "blurb": "Quiz for Year 2 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which of the following cells is primarily responsible for the secretion of gastric acid (HCl) in the stomach?",
+     "q": "Which of the following best defines a case-control study?",
      "options": [
-      "Chief cells",
-      "Enterochromaffin-like (ECL) cells",
-      "Parietal cells",
-      "G cells"
-     ],
-     "correct": 2,
-     "explanation": "Parietal cells contain the H+/K+ ATPase pump that secretes HCl.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which hormone most directly stimulates gastric acid secretion by acting on parietal cells?",
-     "options": [
-      "Gastrin",
-      "Secretin",
-      "Cholecystokinin",
-      "Motilin"
-     ],
-     "correct": 0,
-     "explanation": "Gastrin binds CCK2 receptors on parietal cells, increasing HCl output.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "The inhibitory effect of somatostatin on gastric acid secretion is mediated through which of the following mechanisms?",
-     "options": [
-      "Activation of H2 receptors on parietal cells",
-      "Stimulation of histamine release from ECL cells",
-      "Inhibition of gastrin release from G cells",
-      "Enhancement of acetylcholine release from vagal nerve endings"
-     ],
-     "correct": 2,
-     "explanation": "Somatostatin suppresses gastrin release, reducing acid secretion.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "In a patient with hyperthyroidism, which of the following gastrointestinal changes is most commonly observed?",
-     "options": [
-      "Decreased gastric emptying",
-      "Increased gastric acid secretion",
-      "Reduced intestinal motility",
-      "Elevated serum gastrin levels"
+      "A study that follows a cohort over time to assess incidence of disease",
+      "A study that compares exposure frequencies between individuals with a disease and those without",
+      "A randomized trial assigning participants to intervention or placebo",
+      "A cross‑sectional survey measuring prevalence at a single point in time"
      ],
      "correct": 1,
-     "explanation": "Thyroid hormone excess accelerates metabolism, often increasing gastric acid output.",
+     "explanation": "Case‑control studies compare past exposures between cases and controls.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which of the following laboratory findings is most characteristic of primary hypothyroidism?",
+     "q": "In epidemiology, the term 'confounding' refers to:",
      "options": [
-      "Low TSH, high free T4",
-      "High TSH, low free T4",
-      "Low TSH, low free T4",
-      "High TSH, high free T4"
+      "Random error due to small sample size",
+      "A variable that is associated with both exposure and outcome, distorting the true association",
+      "Systematic bias introduced by the investigator’s expectations",
+      "The loss of participants during follow‑up"
      ],
      "correct": 1,
-     "explanation": "Primary hypothyroidism features elevated TSH due to lack of negative feedback and low free T4.",
+     "explanation": "A confounder is linked to both exposure and outcome, potentially biasing the effect estimate.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "A patient with Zollinger‑Ellison syndrome presents with refractory peptic ulcer disease. Which hormone is overproduced in this condition?",
+     "q": "The appropriate statistical test to compare the mean systolic blood pressure between two independent groups is:",
      "options": [
-      "Secretin",
-      "Gastrin",
-      "Motilin",
-      "Somatostatin"
+      "Chi‑square test",
+      "Paired t‑test",
+      "Independent samples t‑test",
+      "Wilcoxon signed‑rank test"
+     ],
+     "correct": 2,
+     "explanation": "An independent samples t‑test compares means of two unrelated groups.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which measure of association is most suitable for a cohort study?",
+     "options": [
+      "Odds ratio",
+      "Relative risk",
+      "Prevalence ratio",
+      "Hazard ratio"
      ],
      "correct": 1,
-     "explanation": "Zollinger‑Ellison syndrome is a gastrin‑producing neuroendocrine tumor causing hyperacidity.",
+     "explanation": "Relative risk directly compares incidence between exposed and unexposed groups in a cohort.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which drug class reduces gastric acid secretion by blocking the H+/K+ ATPase pump?",
+     "q": "A researcher wishes to estimate the prevalence of hypertension in a city with a 95% confidence interval of ±2%. Which sample size principle should be applied?",
      "options": [
-      "H2‑receptor antagonists",
-      "Proton‑pump inhibitors",
-      "Anticholinergics",
-      "Prostaglandin analogues"
+      "Power calculation based on effect size",
+      "Formula for estimating a proportion with specified precision",
+      "Sample size for detecting a difference between two means",
+      "Cox regression sample size estimation"
      ],
      "correct": 1,
-     "explanation": "Proton‑pump inhibitors directly inhibit the parietal cell H+/K+ ATPase.",
+     "explanation": "Estimating a proportion with a desired margin of error uses the precision‑based sample size formula.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "In Graves' disease, which autoantibody is responsible for the hyperthyroid state?",
+     "q": "In a randomized controlled trial, blinding of participants and investigators primarily reduces:",
      "options": [
-      "Anti‑thyroglobulin antibodies",
-      "Anti‑thyroid peroxidase antibodies",
-      "TSH‑receptor stimulating antibodies",
-      "Anti‑microsomal antibodies"
+      "Selection bias",
+      "Information (measurement) bias",
+      "Confounding",
+      "Loss to follow‑up"
      ],
-     "correct": 2,
-     "explanation": "TSH‑receptor stimulating antibodies mimic TSH, leading to excess thyroid hormone production.",
+     "correct": 1,
+     "explanation": "Blinding minimizes measurement bias by preventing knowledge of allocation from influencing outcomes.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which of the following best explains why patients with hyperthyroidism may develop peptic ulcer disease more frequently?",
+     "q": "The p‑value of 0.04 in a hypothesis test indicates:",
      "options": [
-      "Increased gastric mucosal blood flow",
-      "Enhanced vagal tone",
-      "Elevated basal metabolic rate increasing gastric acid output",
-      "Reduced secretion of protective mucus"
+      "The probability that the null hypothesis is true is 4%",
+      "There is a 4% chance that the observed data occurred by random variation alone, assuming the null is true",
+      "The study has 96% power",
+      "The effect size is clinically significant"
      ],
-     "correct": 2,
-     "explanation": "The higher basal metabolic rate in hyperthyroidism raises gastric acid secretion, predisposing to ulcers.",
+     "correct": 1,
+     "explanation": "A p‑value of 0.04 means there is a 4% probability of the observed result under the null hypothesis.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which of the following statements about the regulation of gastric acid secretion is FALSE?",
+     "q": "Which of the following is an example of a continuous variable?",
      "options": [
-      "Histamine released from ECL cells acts on H2 receptors of parietal cells.",
-      "Acetylcholine from vagal fibers stimulates parietal cells via M3 receptors.",
-      "Somatostatin directly activates the H+/K+ ATPase pump.",
-      "Gastrin indirectly increases acid secretion by stimulating histamine release."
+      "Blood type (A, B, AB, O)",
+      "Number of cigarettes smoked per day",
+      "Presence or absence of diabetes",
+      "Stage of cancer (I–IV)"
+     ],
+     "correct": 1,
+     "explanation": "Number of cigarettes per day can take any value within a range, making it continuous.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "When conducting a systematic review, the primary purpose of a PRISMA flow diagram is to:",
+     "options": [
+      "Assess the quality of each included study",
+      "Display the statistical heterogeneity among studies",
+      "Illustrate the number of records identified, screened, excluded, and included",
+      "Calculate the pooled effect size"
      ],
      "correct": 2,
-     "explanation": "Somatostatin inhibits, rather than activates, the H+/K+ ATPase pump.",
+     "explanation": "The PRISMA diagram tracks the flow of studies through the review process.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In survival analysis, the hazard ratio of 0.75 for a new drug versus standard therapy implies:",
+     "options": [
+      "A 25% reduction in the odds of the event",
+      "A 25% reduction in the instantaneous risk of the event at any time point",
+      "A 75% increase in survival time",
+      "No difference in survival because the confidence interval is not given"
+     ],
+     "correct": 1,
+     "explanation": "A hazard ratio of 0.75 indicates a 25% lower instantaneous risk of the event with the new drug.",
      "ai": true,
      "kind": "mcq"
     }
    ]
   },
   {
-   "id": "2026-12-31-3",
-   "title": "Respiratory: case showdown",
+   "id": "2027-01-01-3",
+   "title": "Blood Grouping and Blood Typing — Notes: case showdown",
    "game": "case",
-   "topic": "Respiratory",
+   "topic": "Blood Grouping and Blood Typing — Notes",
    "year": 3,
    "blurb": "Case Showdown for Year 3 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A 24‑year‑old man presents with sudden onset pleuritic chest pain and dyspnoea after a long flight. His heart rate is 110 bpm, SpO₂ is 92% on room air, and a bedside lung ultrasound shows a wedge‑shaped subpleural consolidation. What is the most likely diagnosis?",
+     "q": "A 28‑year‑old woman requires an emergency caesarean section. Her blood sample shows forward grouping as A positive, but reverse grouping shows weak agglutination with B cells. Which step should be taken next?",
      "options": [
-      "Pulmonary embolism",
-      "Spontaneous pneumothorax",
-      "Pleural effusion",
-      "Acute bronchitis"
-     ],
-     "correct": 0,
-     "explanation": "A wedge‑shaped subpleural consolidation (Hampton hump) on lung ultrasound can be seen with pulmonary embolism causing pulmonary infarction. Absent lung sliding would suggest pneumothorax, which is not the finding described here.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 68‑year‑old smoker with a 40‑pack‑year history presents with chronic cough and sputum production for 3 years. Spirometry shows an FEV₁/FVC ratio of 0.58 and an FEV₁ of 55% predicted. What is the next best step in management?",
-     "options": [
-      "Start inhaled corticosteroid therapy",
-      "Prescribe a long‑acting muscarinic antagonist",
-      "Order a chest CT scan",
-      "Advise smoking cessation and start a long‑acting β₂‑agonist"
-     ],
-     "correct": 3,
-     "explanation": "Smoking cessation is essential and a LABA is indicated for symptomatic COPD.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 5‑year‑old child presents with a barking cough, inspiratory stridor, and low‑grade fever. Symptoms worsen at night and improve with humidified air. What is the most likely diagnosis?",
-     "options": [
-      "Epiglottitis",
-      "Croup (laryngotracheobronchitis)",
-      "Bacterial tracheitis",
-      "Foreign body aspiration"
-     ],
-     "correct": 1,
-     "explanation": "The classic barky cough and stridor that improve with humidity are typical of croup.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 30‑year‑old woman with a history of asthma presents with worsening wheeze, cough, and fever. Peak expiratory flow is 40% of her personal best. Chest X‑ray shows diffuse bilateral infiltrates. Which diagnosis should be considered first?",
-     "options": [
-      "Acute bacterial pneumonia",
-      "Asthma exacerbation with viral bronchiolitis",
-      "Pulmonary embolism",
-      "Acute respiratory distress syndrome"
-     ],
-     "correct": 1,
-     "explanation": "An asthma exacerbation triggered by a viral infection commonly presents with fever and infiltrates.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 72‑year‑old man with known COPD presents with sudden onset right‑sided chest pain and dyspnoea. Physical exam reveals absent breath sounds and hyperresonance on the right. What is the immediate next step?",
-     "options": [
-      "Chest tube insertion",
-      "Needle thoracostomy",
-      "Administer high‑flow oxygen",
-      "Start intravenous antibiotics"
-     ],
-     "correct": 1,
-     "explanation": "Needle thoracostomy is the emergency treatment for a tension pneumothorax.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 45‑year‑old man complains of progressive dyspnoea on exertion and dry cough. High‑resolution CT shows diffuse subpleural reticulation and honey‑comb cysts predominantly in the lower lobes. Which condition is most likely?",
-     "options": [
-      "Idiopathic pulmonary fibrosis",
-      "Sarcoidosis",
-      "Silicosis",
-      "Bronchiectasis"
-     ],
-     "correct": 0,
-     "explanation": "The HRCT pattern described is characteristic of idiopathic pulmonary fibrosis.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 22‑year‑old medical student presents with fever, chills, pleuritic chest pain, and a new systolic murmur. Blood cultures grow Streptococcus viridans. What is the most appropriate next step?",
-     "options": [
-      "Start intravenous vancomycin",
-      "Obtain a transthoracic echocardiogram",
-      "Begin oral amoxicillin‑clavulanate",
-      "Perform a bronchoscopy"
-     ],
-     "correct": 1,
-     "explanation": "Echocardiography is required to assess for infective endocarditis.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 60‑year‑old woman with a 20‑year history of rheumatoid arthritis presents with dry cough and progressive dyspnoea. Pulmonary function tests show a restrictive pattern, and a chest X‑ray reveals bilateral basal reticulonodular opacities. Which diagnosis is most likely?",
-     "options": [
-      "Rheumatoid lung nodules",
-      "Caplan syndrome",
-      "Rheumatoid‑associated interstitial lung disease",
-      "Bronchiolitis obliterans"
+      "Proceed with transfusion of O‑negative blood",
+      "Repeat the reverse grouping using pooled B cells",
+      "Perform an adsorption test to rule out a cold auto‑antibody",
+      "Accept the forward grouping and ignore the reverse result"
      ],
      "correct": 2,
-     "explanation": "Rheumatoid arthritis can cause a restrictive interstitial lung disease.",
+     "explanation": "A cold auto‑antibody can cause weak reverse grouping reactions and should be investigated before transfusion.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 45‑year‑old man with chronic liver disease is being typed for a planned liver transplant. His forward grouping is AB, but his serum shows strong agglutination with both A and B cells. What is the most likely explanation?",
+     "options": [
+      "He has the Bombay phenotype (hh)",
+      "He has a mixed‑field agglutination due to recent transfusion",
+      "He possesses a strong IgM anti‑A and anti‑B auto‑antibody",
+      "He is a true AB individual with a technical error in reverse typing"
+     ],
+     "correct": 0,
+     "explanation": "The Bombay phenotype lacks H antigen, causing strong reactions with A and B cells despite forward AB typing.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 60‑year‑old female undergoing orthopedic surgery has a pre‑operative blood sample that shows forward grouping O negative, but her serum reacts strongly with O cells. What is the most appropriate next step?",
+     "options": [
+      "Give O‑negative packed red cells immediately",
+      "Perform an antibody screen to detect unexpected antibodies",
+      "Repeat the forward grouping using a different anti‑D reagent",
+      "Ignore the reaction as it is likely a clerical error"
+     ],
+     "correct": 1,
+     "explanation": "A strong reaction with O cells suggests the presence of an unexpected antibody that must be identified before transfusion.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 32‑year‑old trauma patient requires massive transfusion. His initial blood grouping shows forward type B positive, but his serum does not react with any test cells. Which blood component is safest to give first?",
+     "options": [
+      "Group‑specific B‑positive packed red cells",
+      "Group‑specific O‑negative packed red cells",
+      "Group‑specific O‑positive packed red cells",
+      "Group‑specific AB‑positive plasma"
+     ],
+     "correct": 1,
+     "explanation": "In massive transfusion, O‑negative red cells are safest when the antibody screen is pending.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 55‑year‑old man with a history of multiple transfusions shows forward grouping as A positive, but his serum reacts with A cells. Which phenomenon best explains this finding?",
+     "options": [
+      "A weak sub‑group of A (A2)",
+      "A cold auto‑antibody causing pan‑reactivity",
+      "A mixed‑field reaction from recent transfusion",
+      "A technical error in the reverse typing procedure"
+     ],
+     "correct": 2,
+     "explanation": "Recent transfusion can cause mixed‑field agglutination, leading to unexpected reactions with the patient's own cells.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 22‑year‑old female donor is being screened for blood donation. Her forward grouping is O negative, but her serum shows strong agglutination with A, B, and O cells. What is the most likely blood group?",
+     "options": [
+      "Bombay Rh‑negative (hh, Rh‑)",
+      "True O negative with a cold auto‑antibody",
+      "Group O with a technical error in reverse typing",
+      "Group AB with a weak anti‑A and anti‑B"
+     ],
+     "correct": 0,
+     "explanation": "The Bombay phenotype lacks H antigen, causing agglutination with all common red cells despite being O typed.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "During pre‑operative testing, a patient’s forward grouping is B positive, but his serum reacts with B cells and also shows a weak reaction with A cells. Which test should be performed next?",
+     "options": [
+      "Direct antiglobulin test (DAT)",
+      "Enzyme‑treated cell panel for sub‑group identification",
+      "Adsorption‑elution study to remove auto‑antibodies",
+      "Repeat forward grouping with a different anti‑B reagent"
+     ],
+     "correct": 2,
+     "explanation": "An adsorption‑elution study helps differentiate auto‑antibodies from allo‑antibodies causing unexpected reactions.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 70‑year‑old man scheduled for coronary artery bypass grafting has forward grouping AB positive, but his serum shows strong agglutination with all test cells, including O cells. What is the most appropriate management?",
+     "options": [
+      "Transfuse AB‑positive packed red cells",
+      "Perform an antibody screen and identify any clinically significant antibodies before transfusion",
+      "Give O‑negative packed red cells as emergency release",
+      "Cancel the surgery until blood grouping can be repeated"
+     ],
+     "correct": 1,
+     "explanation": "A strong pan‑reactivity suggests the presence of clinically significant antibodies that must be identified prior to transfusion.",
      "ai": true,
      "kind": "case"
     }
    ]
   },
   {
-   "id": "2026-12-31-4",
-   "title": "Paediatrics 2021: case showdown",
+   "id": "2027-01-01-4",
+   "title": "Mount Kenya University MBChB Year 4 CAT 1 — 2022 (Paper 2): case showdown",
    "game": "case",
-   "topic": "Paediatrics 2021",
+   "topic": "Mount Kenya University MBChB Year 4 CAT 1 — 2022 (Paper 2)",
    "year": 4,
    "blurb": "Case Showdown for Year 4 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A 6-month-old infant presents with a 3-day history of coryza, low-grade fever, and a harsh barking cough that is worse at night. There is inspiratory stridor at rest and mild intercostal retractions. What is the most likely diagnosis?",
+     "q": "A 68‑year‑old man presents with sudden onset of severe, tearing chest pain radiating to the back, blood pressure 190/110 mmHg in the right arm and 140/90 mmHg in the left arm. He is diaphoretic and has a new diastolic murmur. What is the most likely diagnosis?",
      "options": [
-      "Epiglottitis",
-      "Bronchiolitis",
-      "Croup",
-      "Foreign body aspiration"
+      "Acute myocardial infarction",
+      "Aortic dissection (Stanford type A)",
+      "Pulmonary embolism",
+      "Pericarditis"
+     ],
+     "correct": 1,
+     "explanation": "The asymmetrical blood pressures, tearing pain, and diastolic murmur suggest an acute Stanford type A aortic dissection.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 45‑year‑old woman with a 2‑week history of progressive dyspnea, dry cough, and low‑grade fever has bilateral basal crackles and a non‑productive cough. Chest X‑ray shows diffuse interstitial infiltrates. Which is the next best step in management?",
+     "options": [
+      "Start empirical broad‑spectrum antibiotics",
+      "Obtain high‑resolution CT of the chest",
+      "Prescribe inhaled bronchodilators",
+      "Order serum antineutrophil cytoplasmic antibodies (ANCA)"
+     ],
+     "correct": 1,
+     "explanation": "High‑resolution CT is the imaging modality of choice to characterize interstitial lung disease.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 72‑year‑old man with known hypertension presents with sudden unilateral weakness, facial droop, and slurred speech lasting 20 minutes, now resolved. His NIHSS score is 0. What is the most appropriate next step?",
+     "options": [
+      "Administer intravenous tissue plasminogen activator (tPA)",
+      "Begin aspirin 325 mg orally",
+      "Arrange urgent carotid duplex ultrasound",
+      "Observe and discharge home"
      ],
      "correct": 2,
-     "explanation": "Croup typically presents with a barking cough, inspiratory stridor, and symptoms worse at night following a viral prodrome.",
+     "explanation": "In a transient ischemic attack, urgent carotid imaging is needed to assess for high‑grade stenosis.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 2-year-old child has had watery diarrhoea for 2 days with vomiting and decreased urine output. The child is lethargic, has sunken eyes, and a prolonged capillary refill of 4 seconds. What is the next best step in management?",
+     "q": "A 30‑year‑old man presents with fever, sore throat, and a diffuse maculopapular rash. Laboratory tests reveal a white blood cell count of 2,000/µL with neutropenia. Which diagnosis is most likely?",
      "options": [
-      "Oral rehydration solution at home",
-      "Intravenous fluid resuscitation",
-      "Antibiotic therapy",
-      "Antidiarrhoeal medication"
-     ],
-     "correct": 1,
-     "explanation": "Signs of severe dehydration with lethargy and prolonged capillary refill warrant immediate intravenous fluid resuscitation.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 4-year-old child presents with high fever, drooling, inability to speak, and inspiratory stridor while sitting in the tripod position. What is the most likely diagnosis?",
-     "options": [
-      "Croup",
-      "Acute epiglottitis",
-      "Retropharyngeal abscess",
-      "Foreign body aspiration"
-     ],
-     "correct": 1,
-     "explanation": "Acute epiglottitis classically presents with high fever, drooling, stridor, and tripod positioning due to airway obstruction.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 10-year-old boy has a sudden onset of severe right testicular pain for 4 hours with nausea and vomiting. On examination, the right testis is high-riding, tender, and the cremasteric reflex is absent. What is the next best step?",
-     "options": [
-      "Ultrasound scan",
-      "Manual detorsion followed by surgery",
-      "Immediate surgical exploration",
-      "Analgesia and observation"
+      "Streptococcal pharyngitis",
+      "Infectious mononucleosis",
+      "Acute HIV infection",
+      "Measles"
      ],
      "correct": 2,
-     "explanation": "Testicular torsion is a surgical emergency requiring immediate exploration to prevent testicular loss.",
+     "explanation": "Acute HIV infection often presents with fever, pharyngitis, rash, and transient neutropenia.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 3-week-old infant presents with non-bilious projectile vomiting after feeds and is hungry immediately after vomiting. A palpable olive-shaped mass is felt in the right upper quadrant. What is the most likely diagnosis?",
+     "q": "A 55‑year‑old woman with type 2 diabetes reports polyuria, polydipsia, and a fasting glucose of 210 mg/dL. Physical exam shows dry mucous membranes and a blood pressure of 150/95 mmHg. Which medication should be added next?",
      "options": [
-      "Gastroesophageal reflux",
-      "Pyloric stenosis",
-      "Intussusception",
-      "Hirschsprung disease"
+      "Metformin",
+      "Insulin glargine",
+      "Lisinopril",
+      "Acarbose"
      ],
-     "correct": 1,
-     "explanation": "Infantile hypertrophic pyloric stenosis causes non-bilious projectile vomiting with a palpable olive-shaped mass in young infants.",
+     "correct": 2,
+     "explanation": "In a hypertensive diabetic patient, an ACE inhibitor like lisinopril provides renal protection and blood pressure control.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 15-year-old girl presents with primary amenorrhoea, absent breast development, and a short stature with webbed neck. What is the most likely diagnosis?",
+     "q": "A 62‑year‑old man with a 40‑pack‑year smoking history presents with a chronic cough and weight loss. Sputum cytology shows malignant cells. Staging CT reveals a 3‑cm peripheral mass in the right upper lobe without nodal involvement. What is the best definitive treatment?",
      "options": [
-      "Turner syndrome",
-      "Polycystic ovary syndrome",
-      "Androgen insensitivity syndrome",
-      "Constitutional delay of growth"
+      "Surgical lobectomy",
+      "Concurrent chemoradiotherapy",
+      "Bronchoscopic laser therapy",
+      "Palliative care"
      ],
      "correct": 0,
-     "explanation": "Turner syndrome presents with short stature, webbed neck, and gonadal dysgenesis causing primary amenorrhoea and absent puberty.",
+     "explanation": "A solitary peripheral NSCLC without nodal disease is best managed with surgical resection (lobectomy).",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 5-year-old child has a widespread erythematous rash, strawberry tongue, and a fever for 4 days following a sore throat. What is the most likely diagnosis?",
+     "q": "A 24‑year‑old woman presents with episodic palpitations, sweating, and headaches. Blood pressure is 180/110 mmHg, and plasma metanephrines are markedly elevated. Which is the next best step?",
      "options": [
-      "Kawasaki disease",
-      "Scarlet fever",
-      "Measles",
-      "Rubella"
+      "Start propranolol and schedule adrenalectomy",
+      "Begin high‑dose corticosteroids",
+      "Refer for renal artery angioplasty",
+      "Initiate thiazide diuretic therapy"
      ],
-     "correct": 1,
-     "explanation": "Scarlet fever presents with a sandpaper rash, strawberry tongue, and fever following group A streptococcal pharyngitis.",
+     "correct": 0,
+     "explanation": "Alpha‑blockade (e.g., phenoxybenzamine) followed by beta‑blockade and surgical removal is the treatment of pheochromocytoma.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 2-year-old child presents with a high fever for 5 days, bilateral non-purulent conjunctivitis, cracked red lips, and a polymorphous rash. What is the most likely diagnosis?",
+     "q": "A 70‑year‑old man with chronic kidney disease stage 4 presents with fatigue, pallor, and a hemoglobin of 8.5 g/dL. Iron studies show low ferritin and low transferrin saturation. What is the most appropriate next step?",
      "options": [
-      "Scarlet fever",
-      "Kawasaki disease",
-      "Measles",
-      "Toxic shock syndrome"
+      "Oral ferrous sulfate supplementation",
+      "Intravenous iron sucrose",
+      "Erythropoietin‑stimulating agent alone",
+      "Blood transfusion"
      ],
      "correct": 1,
-     "explanation": "Kawasaki disease is characterised by prolonged fever, conjunctival injection, erythematous lips, and rash in young children.",
+     "explanation": "Intravenous iron is preferred in CKD patients due to poor oral absorption and the need for rapid repletion.",
      "ai": true,
      "kind": "case"
     }
    ]
   },
   {
-   "id": "2026-12-31-5",
-   "title": "Dermatology: drug duel",
+   "id": "2027-01-01-5",
+   "title": "Ophthalmology: Clinical Revision Guide: drug duel",
    "game": "drug",
-   "topic": "Dermatology",
+   "topic": "Ophthalmology: Clinical Revision Guide",
    "year": 5,
    "blurb": "Drug Duel for Year 5 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A patient with severe plaque psoriasis is started on methotrexate. What is its primary mechanism of action?",
+     "q": "Which class of drugs is primarily used to reduce intra‑ocular pressure by decreasing aqueous humor production in open‑angle glaucoma?",
      "options": [
-      "Inhibition of dihydrofolate reductase",
-      "Blockade of TNF-alpha receptors",
-      "Inhibition of phosphodiesterase-4",
-      "Selective T-cell costimulation blockade"
-     ],
-     "correct": 0,
-     "explanation": "Methotrexate inhibits dihydrofolate reductase, reducing folate-dependent DNA synthesis in rapidly proliferating cells such as keratinocytes.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which adverse effect is most characteristically associated with long-term systemic corticosteroid use in dermatology?",
-     "options": [
-      "Hyperkalemia",
-      "Cutaneous atrophy",
-      "Hypoglycemia",
-      "Bradycardia"
+      "Beta‑adrenergic antagonists",
+      "Carbonic anhydrase inhibitors",
+      "Prostaglandin analogues",
+      "Alpha‑2 adrenergic agonists"
      ],
      "correct": 1,
-     "explanation": "Chronic systemic corticosteroids cause skin thinning, striae, and impaired wound healing due to inhibition of collagen and fibroblast activity.",
+     "explanation": "Carbonic anhydrase inhibitors lower intra‑ocular pressure by inhibiting aqueous humor secretion.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "A patient with moderate acne vulgaris is prescribed oral isotretinoin. What is its most significant teratogenic risk?",
+     "q": "What is the main mechanism of action of prostaglandin analogues such as latanoprost in the treatment of glaucoma?",
      "options": [
-      "Neural tube defects",
-      "Severe craniofacial, cardiac, and thymic malformations",
-      "Limb reduction defects",
-      "Fetal alcohol spectrum disorder"
-     ],
-     "correct": 1,
-     "explanation": "Isotretinoin is highly teratogenic, causing a characteristic pattern of congenital anomalies including craniofacial, cardiac, and central nervous system defects.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which drug class is the first-line topical treatment for uncomplicated plaque psoriasis?",
-     "options": [
-      "Topical calcineurin inhibitors",
-      "Topical corticosteroids",
-      "Topical anthralin",
-      "Systemic methotrexate"
-     ],
-     "correct": 1,
-     "explanation": "Topical corticosteroids are first-line for mild-to-moderate plaque psoriasis due to their anti-inflammatory and antiproliferative effects.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "A patient on long-term oral acitretin for psoriasis develops hypertriglyceridemia. What is the primary mechanism of this adverse effect?",
-     "options": [
-      "Inhibition of lipoprotein lipase",
-      "Increased hepatic VLDL production and decreased clearance",
-      "Direct pancreatic beta-cell toxicity",
-      "Enhanced intestinal cholesterol absorption"
-     ],
-     "correct": 1,
-     "explanation": "Acitretin, a systemic retinoid, commonly causes hypertriglyceridemia through increased VLDL synthesis and impaired lipid clearance.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which biologic agent targets interleukin-17A and is used for moderate-to-severe plaque psoriasis?",
-     "options": [
-      "Adalimumab",
-      "Ustekinumab",
-      "Secukinumab",
-      "Dupilumab"
+      "Increase trabecular outflow",
+      "Decrease ciliary body blood flow",
+      "Increase uveoscleral outflow",
+      "Block adrenergic receptors in the iris"
      ],
      "correct": 2,
-     "explanation": "Secukinumab is a monoclonal antibody that binds IL-17A, a key cytokine in psoriatic inflammation and keratinocyte activation.",
+     "explanation": "Prostaglandin analogues increase uveoscleral outflow, reducing intra‑ocular pressure.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "A patient with extensive atopic dermatitis is prescribed oral cyclosporine. What is its mechanism of action?",
+     "q": "Which adverse effect is most characteristic of topical corticosteroid eye drops?",
      "options": [
-      "Inhibition of calcineurin and IL-2 production in T cells",
-      "Blockade of IL-4 and IL-13 receptors",
-      "Inhibition of phosphodiesterase-4",
-      "Depletion of B cells via CD20"
-     ],
-     "correct": 0,
-     "explanation": "Cyclosporine binds cyclophilin and inhibits calcineurin, preventing T-cell activation and IL-2 transcription.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which topical agent is most appropriate for a patient with mild atopic dermatitis on the face and eyelids who cannot tolerate corticosteroids?",
-     "options": [
-      "Oral methotrexate",
-      "Topical tacrolimus",
-      "Topical anthralin",
-      "Systemic prednisolone"
+      "Corneal epithelial toxicity",
+      "Increased intra‑ocular pressure",
+      "Systemic hypertension",
+      "Retinal detachment"
      ],
      "correct": 1,
-     "explanation": "Topical calcineurin inhibitors such as tacrolimus are steroid-sparing agents suitable for sensitive areas like the face and eyelids.",
+     "explanation": "Topical ocular steroids can cause steroid‑induced ocular hypertension.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Timolol, a non‑selective beta‑blocker, is contraindicated in which of the following patients?",
+     "options": [
+      "A patient with well‑controlled asthma",
+      "A patient with hypertension",
+      "A patient with diabetes mellitus type 2",
+      "A patient with open‑angle glaucoma"
+     ],
+     "correct": 0,
+     "explanation": "Non‑selective beta‑blockers can precipitate bronchospasm in asthmatic patients.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which drug is a cholinergic agonist used to treat acute angle‑closure glaucoma by opening the trabecular meshwork?",
+     "options": [
+      "Pilocarpine",
+      "Brimonidine",
+      "Dorzolamide",
+      "Travoprost"
+     ],
+     "correct": 0,
+     "explanation": "Pilocarpine stimulates muscarinic receptors, causing miosis and opening of the trabecular meshwork.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "What is the primary therapeutic use of oral acetazolamide in ophthalmology?",
+     "options": [
+      "Management of bacterial conjunctivitis",
+      "Prevention of postoperative endophthalmitis",
+      "Acute reduction of intra‑ocular pressure in angle‑closure glaucoma",
+      "Treatment of age‑related macular degeneration"
+     ],
+     "correct": 2,
+     "explanation": "Acetazolamide, a systemic carbonic anhydrase inhibitor, rapidly lowers intra‑ocular pressure in acute angle‑closure attacks.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following is a common ocular side effect of systemic tetracycline antibiotics?",
+     "options": [
+      "Photophobia",
+      "Corneal ulceration",
+      "Pseudotumor cerebri",
+      "Dry eye syndrome"
+     ],
+     "correct": 2,
+     "explanation": "Systemic tetracyclines can cause intracranial hypertension (pseudotumor cerebri) presenting with visual disturbances.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Brimonidine, an alpha‑2 adrenergic agonist, can cause which characteristic ocular adverse effect?",
+     "options": [
+      "Conjunctival hyperemia",
+      "Corneal edema",
+      "Mydriasis",
+      "Retinal toxicity"
+     ],
+     "correct": 0,
+     "explanation": "Brimonidine frequently causes mild conjunctival hyperemia as a local side effect.",
      "ai": true,
      "kind": "drug"
     }
    ]
   },
   {
-   "id": "2026-12-31-6",
-   "title": "Senior Clerkship in Mental Health: drug duel",
+   "id": "2027-01-01-6",
+   "title": "Oncology and Palliative Care: Clinical Revision Guide: drug duel",
    "game": "drug",
-   "topic": "Senior Clerkship in Mental Health",
+   "topic": "Oncology and Palliative Care: Clinical Revision Guide",
    "year": 6,
    "blurb": "Drug Duel for Year 6 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which drug class is most appropriate for the acute management of extrapyramidal symptoms caused by typical antipsychotics?",
+     "q": "Which class of drug does temozolomide belong to?",
      "options": [
-      "Selective serotonin reuptake inhibitors",
-      "Anticholinergics",
-      "Beta-blockers",
-      "Benzodiazepines"
-     ],
-     "correct": 1,
-     "explanation": "Anticholinergics such as benztropine block muscarinic receptors to counteract dopamine blockade-induced acetylcholine excess in the basal ganglia.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "A patient taking lithium presents with coarse tremor, hyperreflexia, and confusion. Which laboratory finding is most critical to obtain immediately?",
-     "options": [
-      "Thyroid-stimulating hormone",
-      "Serum lithium concentration",
-      "White blood cell count",
-      "Liver function tests"
-     ],
-     "correct": 1,
-     "explanation": "These symptoms suggest lithium toxicity, which requires immediate serum lithium level measurement because toxicity correlates closely with serum concentration.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which mechanism best explains why clozapine has a lower risk of extrapyramidal symptoms than haloperidol?",
-     "options": [
-      "Weak D2 receptor antagonism with strong 5-HT2A antagonism",
-      "Selective D1 receptor agonism",
-      "Potent muscarinic M1 agonism",
-      "Strong norepinephrine reuptake inhibition"
+      "Alkylating agent",
+      "Antimetabolite",
+      "Tyrosine kinase inhibitor",
+      "Monoclonal antibody"
      ],
      "correct": 0,
-     "explanation": "Clozapine’s weak D2 antagonism combined with potent 5-HT2A antagonism reduces striatal dopamine blockade and therefore lowers extrapyramidal risk.",
+     "explanation": "Temozolomide is an oral alkylating agent used primarily for glioblastoma.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which adverse effect is most characteristically associated with valproate therapy in women of childbearing potential?",
+     "q": "What is the primary mechanism of action of bisphosphonates such as zoledronic acid in cancer patients?",
      "options": [
-      "Aplastic anemia",
-      "Neural tube defects",
-      "Syndrome of inappropriate antidiuretic hormone",
-      "Serotonin syndrome"
-     ],
-     "correct": 1,
-     "explanation": "Valproate is teratogenic and is strongly associated with neural tube defects such as spina bifida in exposed pregnancies.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which medication is FDA-approved for both acute treatment and maintenance prevention of bipolar mania and depression?",
-     "options": [
-      "Fluoxetine",
-      "Lamotrigine",
-      "Quetiapine",
-      "Venlafaxine"
-     ],
-     "correct": 2,
-     "explanation": "Quetiapine is approved for acute bipolar mania, acute bipolar depression, and maintenance treatment of bipolar disorder.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which serious adverse effect requires routine complete blood count monitoring in patients taking clozapine?",
-     "options": [
-      "Agranulocytosis",
-      "Thrombotic thrombocytopenic purpura",
-      "Hemolytic anemia",
-      "Eosinophilia"
+      "Inhibition of osteoclast-mediated bone resorption",
+      "Stimulation of osteoblast activity",
+      "Blocking VEGF receptors",
+      "Inducing DNA cross‑linking in tumor cells"
      ],
      "correct": 0,
-     "explanation": "Clozapine can cause potentially fatal agranulocytosis, necessitating regular absolute neutrophil count monitoring under a REMS program.",
+     "explanation": "Bisphosphonates bind to hydroxyapatite and inhibit osteoclasts, reducing skeletal-related events.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which mechanism of action is shared by SSRIs such as sertraline and escitalopram?",
+     "q": "Which adverse effect is most characteristic of high‑dose methotrexate therapy in oncology?",
      "options": [
-      "Inhibition of serotonin reuptake into the presynaptic neuron",
-      "Blockade of postsynaptic 5-HT2A receptors",
-      "Inhibition of monoamine oxidase A",
-      "Agonism at 5-HT1A autoreceptors"
+      "Mucositis and myelosuppression",
+      "Peripheral neuropathy",
+      "Cardiotoxicity",
+      "Pulmonary fibrosis"
      ],
      "correct": 0,
-     "explanation": "SSRIs selectively inhibit the serotonin transporter (SERT), increasing synaptic serotonin availability.",
+     "explanation": "Methotrexate commonly causes mucosal ulceration and bone‑marrow suppression, especially at high doses.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which medication is most appropriate for managing acute alcohol withdrawal in a medically inpatient setting?",
+     "q": "For which indication is the opioid drug buprenorphine most appropriate in palliative care?",
      "options": [
-      "Haloperidol",
-      "Lorazepam",
-      "Bupropion",
-      "Propranolol"
+      "Management of moderate to severe cancer pain with a ceiling effect on respiratory depression",
+      "Treatment of neuropathic pain only",
+      "First‑line therapy for breakthrough pain",
+      "Prevention of opioid‑induced constipation"
      ],
-     "correct": 1,
-     "explanation": "Benzodiazepines such as lorazepam are first-line for alcohol withdrawal because they reduce seizure and delirium tremens risk via GABA-A receptor agonism.",
+     "correct": 0,
+     "explanation": "Buprenorphine is a partial μ‑opioid agonist providing analgesia with a lower risk of respiratory depression.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which drug class does pembrolizumab belong to?",
+     "options": [
+      "PD‑1 checkpoint inhibitor monoclonal antibody",
+      "CTLA‑4 inhibitor",
+      "mTOR inhibitor",
+      "VEGF receptor tyrosine kinase inhibitor"
+     ],
+     "correct": 0,
+     "explanation": "Pembrolizumab is a monoclonal antibody that blocks the PD‑1 receptor, enhancing anti‑tumour immunity.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "What is the main pharmacological reason for prescribing dexamethasone in patients with raised intracranial pressure due to brain tumours?",
+     "options": [
+      "Reduction of vasogenic oedema by stabilising the blood‑brain barrier",
+      "Direct cytotoxic effect on tumour cells",
+      "Inhibition of cerebrospinal fluid production",
+      "Enhancement of cerebral blood flow"
+     ],
+     "correct": 0,
+     "explanation": "Dexamethasone decreases vasogenic oedema by tightening capillary endothelial tight junctions.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following is a characteristic adverse effect of the anti‑emetic drug ondansetron?",
+     "options": [
+      "QT interval prolongation",
+      "Severe constipation",
+      "Hypoglycaemia",
+      "Nephrotoxicity"
+     ],
+     "correct": 0,
+     "explanation": "Ondansetron can prolong the QT interval, especially when combined with other QT‑prolonging agents.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "In palliative care, which drug is the first‑line treatment for dyspnoea caused by cancer‑related pleural effusion?",
+     "options": [
+      "Low‑dose oral morphine",
+      "Furosemide",
+      "Theophylline",
+      "Nebulised ipratropium"
+     ],
+     "correct": 0,
+     "explanation": "Low‑dose oral morphine is recommended to relieve cancer‑related dyspnoea by reducing the perception of breathlessness.",
      "ai": true,
      "kind": "drug"
     }
