@@ -232,10 +232,11 @@ export async function siteSearch(query: string, opts: SiteSearchOptions = {}): P
   const prefer = opts.prefer && opts.prefer >= 1 && opts.prefer <= 6 ? opts.prefer : null;
   const boost = (h: SiteHit) => (prefer && new RegExp(`Year ${prefer}\\b`).test(h.subtitle) ? 14 : 0);
   const hits = [...db.hits, ...deep, ...rest, ...files, ...local].filter((h) => (seen.has(h.key) ? false : (seen.add(h.key), true))).map((h) => ({ ...h, score: h.score + boost(h) })).sort((a, b) => b.score - a.score);
-  // years belong to one university's plan, so other readers see the subject alone
-  return { hits: campusPlan() ? hits : hits.map((h) => ({ ...h, subtitle: withoutYear(h.subtitle, false) })), related: db.related };
+  return { hits, related: db.related };
 }
 
 export function groupSiteHits(hits: SiteHit[]): { group: HitGroup; rows: SiteHit[] }[] {
+  // years belong to one university's plan, so other readers see the subject alone
+  if (!campusPlan()) hits = hits.map((h) => ({ ...h, subtitle: withoutYear(h.subtitle, false) }));
   return GROUP_ORDER.map((group) => ({ group, rows: hits.filter((h) => h.group === group) })).filter((g) => g.rows.length);
 }

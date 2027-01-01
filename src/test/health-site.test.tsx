@@ -94,8 +94,12 @@ describe("the health site for the whole world", () => {
 describe("the news on the home page", () => {
   it("shows six stories with six different pictures and moves on by itself", () => {
     vi.useFakeTimers(); show(<HomeNews />); const now = () => document.querySelector('[aria-roledescription="slide"][aria-hidden="false"]')!.textContent;
-    const pictures = [...document.querySelectorAll("img")].map((i) => i.getAttribute("src")); expect(pictures).toHaveLength(6); expect(new Set(pictures).size).toBe(6);
+    const pictures = () => [...document.querySelectorAll("img")].map((i) => i.getAttribute("src"));
+    // six slides, but only the one on show and the next have fetched their picture
+    expect(document.querySelectorAll('[aria-roledescription="slide"]')).toHaveLength(6); expect(pictures()).toHaveLength(2);
     expect(now()).toContain("Story number 1"); act(() => { vi.advanceTimersByTime(7100); }); expect(now()).toContain("Story number 3");
     fireEvent.click(screen.getByLabelText("Next story")); expect(now()).toContain("Story number 4"); act(() => { vi.advanceTimersByTime(20000); }); expect(now()).toContain("Story number 4");
+    for (let i = 0; i < 6; i++) fireEvent.click(screen.getByLabelText("Next story"));
+    expect(pictures()).toHaveLength(6); expect(new Set(pictures()).size).toBe(6);
   });
 });
