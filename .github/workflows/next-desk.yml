@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 22
       - name: Wait for other jobs that write
-        if: inputs.what != 'look'
+        if: inputs.what != 'look' && inputs.what != 'launch'
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/workflows/wait-turn.mjs --most=20

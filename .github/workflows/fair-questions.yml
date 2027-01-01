@@ -1,0 +1,46 @@
+name: Fair questions
+on:
+  schedule:
+    # In the last hour before the free AI allowances start again, with what the day left over.
+    - cron: "5 7 * * *"
+    - cron: "40 21 * * *"
+  workflow_dispatch:
+    inputs:
+      what:
+        description: What to do
+        type: choice
+        options: [repair, look]
+        default: repair
+      minutes:
+        description: For how long
+        default: "45"
+permissions:
+  actions: read
+  contents: write
+  id-token: write
+concurrency:
+  group: fair-questions
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wait for the other AI jobs
+        if: inputs.what != 'look'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/workflows/wait-turn.mjs --most=10
+      - name: Repair questions that can be guessed
+        env:
+          FAIR_MINUTES: ${{ inputs.minutes || '45' }}
+        run: node scripts/questions/fair-desk.mjs ${{ inputs.what == 'look' && '--look' || '' }}
+      - name: Save the repaired questions
+        if: always() && inputs.what != 'look'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/git/commit-generated.mjs "Fairer questions on topic pages" src/data/fairMcqs.json public/topics

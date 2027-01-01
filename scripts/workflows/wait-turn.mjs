@@ -2,7 +2,7 @@
 // AI job that started earlier has finished. It never waits longer than --most=<minutes>, and a fault here never stops the job.
 import { pathToFileURL } from "node:url";
 
-export const WRITERS = ["topics-daily.yml", "blogs-polish.yml", "questions-desk.yml", "weekly-exams.yml", "zone-daily.yml"];
+export const WRITERS = ["topics-daily.yml", "blogs-polish.yml", "questions-desk.yml", "weekly-exams.yml", "zone-daily.yml", "fair-questions.yml"];
 /** The AI jobs that started before this one and are still running. */
 export const ahead = (runs, id) => (runs ?? []).filter((r) => r.status === "in_progress" && Number(r.id) < Number(id) && WRITERS.some((w) => String(r.path).split("@")[0].endsWith(`/${w}`)));
 

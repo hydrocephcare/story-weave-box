@@ -58,6 +58,8 @@ async function authenticateWorkflow(req:Request) {
       "hydrocephcare/story-weave-box/.github/workflows/zone-daily.yml@refs/heads/main",
       "hydrocephcare/story-weave-box/.github/workflows/news-desk.yml@refs/heads/main",
       "hydrocephcare/story-weave-box/.github/workflows/questions-desk.yml@refs/heads/main",
+      "hydrocephcare/story-weave-box/.github/workflows/next-desk.yml@refs/heads/main",
+      "hydrocephcare/story-weave-box/.github/workflows/fair-questions.yml@refs/heads/main",
       "hydrocephcare/story-weave-box/.github/workflows/topic-covers.yml@refs/heads/main"
     ]),events:["push","schedule","workflow_dispatch"]},
     {audience:"ompathstudy-blog-polish",refs:new Set([

@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Check, ChevronRight, X } from "lucide-react";
-import { Answer } from "@/components/ai/AnswerText";
+import EssayAnswer from "@/components/EssayAnswer";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
 import { rebalanceMcqAnswerLetters } from "@/lib/store";
 import { loadTopic, loadTopicIndex, type Topic, type TopicIndexItem } from "@/lib/topics";
 import { cn } from "@/lib/utils";
+import { fairOnly } from "@/lib/fairMcq.js";
 
 export type PracticeMcq = { q: string; o: string[]; a: number; e: string; u?: string; s?: string };
 export type PracticeEssay = { q: string; a: string; marks?: number | null; u?: string; s?: string };
@@ -18,7 +19,8 @@ export function tidyMcqs(list: PracticeMcq[]): PracticeMcq[] {
   const seen = new Set<string>();
   const clean = list.filter((q) => { const k = stem(q.q); if (!k || seen.has(k) || q.o.length < 2) return false; seen.add(k); return true; })
     .map((q) => ({ ...q, q: q.q.replace(/\s*[-–—]{2,}\s*$/, ""), question: q.q, options: q.o.map((o) => o.replace(TAIL, "").trim()), correct_answer: q.a, explanation: q.e }));
-  return rebalanceMcqAnswerLetters(clean).map((b) => ({ q: b.q, o: b.options as string[], a: b.correct_answer as number, e: b.e, u: b.u, s: b.s }));
+  // a question whose answer can be told by its length waits until it has better options
+  return rebalanceMcqAnswerLetters(fairOnly(clean) as typeof clean).map((b) => ({ q: b.q, o: b.options as string[], a: b.correct_answer as number, e: b.e, u: b.u, s: b.s }));
 }
 /** A model answer that arrived as one run of text, laid out as paragraphs and lists. */
 const pretty = (m: string) => m.replace(/\r/g, "").replace(/\s+\*\s+(?=\S)/g, "\n- ").replace(/([.:;)])\s+(?=[a-eA-E]\)\s)/g, "$1\n\n").replace(/(\*\*)\s+(?=\*\*[A-Z])/g, "$1\n\n").replace(/\n{3,}/g, "\n\n").trim();
@@ -29,8 +31,8 @@ function Mcq({ q, n, topic }: { q: PracticeMcq; n: number; topic: string }) {
   const done = pick !== null;
   return (
     <li className="border-b border-border py-7 first:pt-4">
-      <div className="flex gap-4">
-        <span className="w-8 shrink-0 pt-0.5 text-right font-serif text-2xl font-bold leading-none tabular-nums text-primary">{n}</span>
+      <div className="sm:flex sm:gap-4">
+        <span className="mb-2 block font-serif text-2xl font-bold leading-none tabular-nums text-primary sm:mb-0 sm:w-8 sm:shrink-0 sm:pt-0.5 sm:text-right">{n}</span>
         <div className="min-w-0 flex-1">
           <h3 className="text-[19px] font-semibold leading-snug sm:text-xl">{q.q}</h3>
           <ul className="mt-4 grid gap-2.5">
@@ -73,12 +75,12 @@ function Essay({ q, n }: { q: PracticeEssay; n: number }) {
   const [open, setOpen] = useState(false);
   return (
     <li className="border-b border-border py-6 first:pt-4">
-      <div className="flex gap-4">
-        <span className="w-8 shrink-0 pt-0.5 text-right font-serif text-2xl font-bold leading-none tabular-nums text-primary">{n}</span>
+      <div className="sm:flex sm:gap-4">
+        <span className="mb-2 block font-serif text-2xl font-bold leading-none tabular-nums text-primary sm:mb-0 sm:w-8 sm:shrink-0 sm:pt-0.5 sm:text-right">{n}</span>
         <div className="min-w-0 flex-1">
           <h3 className="text-[19px] font-semibold leading-snug sm:text-xl">{wholeQuestion(q.q)}{q.marks ? <span className="font-normal text-muted-foreground"> ({q.marks} marks)</span> : null}</h3>
           <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mt-3 rounded-xl border border-border px-5 py-2.5 text-base font-bold hover:border-primary hover:text-primary">{open ? "Hide answer" : "Show answer"}</button>
-          {open && <div className="mt-4 text-[17px] leading-relaxed sm:text-lg"><Answer text={pretty(q.a)} />{q.u && <Link to={q.u} className="mt-3 inline-flex items-center gap-1 text-base font-bold text-primary hover:underline">Read it in {q.s} <ChevronRight className="h-4 w-4" aria-hidden /></Link>}</div>}
+          {open && <div className="mt-4 text-[17px] leading-relaxed sm:text-lg"><EssayAnswer text={pretty(q.a)} />{q.u && <Link to={q.u} className="mt-3 inline-flex items-center gap-1 text-base font-bold text-primary hover:underline">Read it in {q.s} <ChevronRight className="h-4 w-4" aria-hidden /></Link>}</div>}
         </div>
       </div>
     </li>
