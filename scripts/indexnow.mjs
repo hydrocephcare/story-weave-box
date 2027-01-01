@@ -8,7 +8,7 @@ const get = async (u) => { const r = await fetch(u, { headers: { "user-agent": "
 // "--news" sends only the newest health reports, straight after they are published
 const index = process.argv.includes("--news") ? "" : await get(`https://${HOST}/sitemap.xml`);
 const COURSES = ["it", "business", "hospitality", "social", "science"].map((s) => `https://courses.ompathstudy.com/${s}-sitemap-hubs.xml`);
-const maps = [...[...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), HEALTH, NEWS, ...(process.argv.includes("--news") ? [] : COURSES)];
+const maps = [...[...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), HEALTH, NEWS, "https://pulse.ompathstudy.com/pulse-sitemap.xml", ...(process.argv.includes("--news") ? [] : COURSES)];
 const urls = new Set();
 for (const m of maps) {
   let xml = ""; try { xml = await get(m); } catch (e) { console.log("skip", m, String(e.message).slice(0, 60)); continue; }

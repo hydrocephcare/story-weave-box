@@ -11,7 +11,7 @@ export function CoursesHeader() {
   return (
     <header className="site-frame sticky top-0 z-40 bg-background/90 backdrop-blur-lg">
       <div className={cn(wrap, "flex h-14 items-center gap-6")}>
-        <Link to="/courses" className="flex shrink-0 items-center gap-2.5" aria-label="OmpathStudy Courses"><img src="/brand/mark-light.png" alt="" width="40" height="40" className="h-9 w-auto dark:hidden" /><img src="/brand/mark-dark.png" alt="" width="40" height="40" className="hidden h-9 w-auto dark:block" /><span className="brand-word text-[1.1rem] leading-none text-[#0b2a5b] dark:text-white">Ompath<span className="text-[#0f8f82] dark:text-[#5eead4]">Courses</span></span></Link>
+        <Link to="/courses" className="flex shrink-0 items-center gap-2.5" aria-label="OmpathCampus"><img src="/brand/mark-light.png" alt="" width="40" height="40" className="h-9 w-auto dark:hidden" /><img src="/brand/mark-dark.png" alt="" width="40" height="40" className="hidden h-9 w-auto dark:block" /><span className="brand-word text-[1.1rem] leading-none text-[#0b2a5b] dark:text-white">Ompath<span className="text-[#0f8f82] dark:text-[#5eead4]">Campus</span></span></Link>
         <a href={`${MAIN}/`} className="ml-auto shrink-0 text-base font-semibold text-foreground/75 hover:text-foreground sm:text-[1.0625rem]">Health courses</a>
       </div>
       <nav aria-label="Courses" className={cn(wrap, "flex gap-5 overflow-x-auto border-b hx-line [scrollbar-width:none]")}>{COURSES.map((s) => { const on = pathname === `/${s.slug}` || pathname.startsWith(`/${s.slug}/`); return <Link key={s.slug} to={`/${s.slug}`} aria-current={on ? "page" : undefined} className={cn("-mb-px shrink-0 whitespace-nowrap border-b-[3px] pb-3 pt-1 text-[1.0625rem] font-semibold", on ? "border-primary text-primary" : "border-transparent text-foreground/70 hover:text-foreground")}>{SHORT[s.slug] ?? s.name}</Link>; })}</nav>
@@ -24,7 +24,7 @@ export function CoursesFooter() {
   return (
     <footer className="site-frame border-t hx-line"><div className={cn(wrap, "flex flex-wrap items-center gap-x-6 gap-y-4 pb-14 pt-6 sm:pb-6")}>
       <p className="mr-auto text-[1.0625rem] text-foreground/70">{"\u00a9"} {new Date().getFullYear()} OmpathStudy</p>
-      <a href={`${MAIN}/`} className={link}>Health courses</a><Link to="/health" className={link}>Health</Link><Link to="/contact" className={link}>Contact</Link><Link to="/privacy" className={link}>Privacy and terms</Link>
+      <a href={`${MAIN}/`} className={link}>Health courses</a><Link to="/health" className={link}>Health</Link><Link to="/pulse" className={link}>Opportunities</Link><Link to="/contact" className={link}>Contact</Link><Link to="/privacy" className={link}>Privacy and terms</Link>
     </div></footer>
   );
 }

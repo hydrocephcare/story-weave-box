@@ -18,8 +18,8 @@ describe("one app at three addresses", () => {
     expect(addressOf("/health")).toBe(`${HEALTH}/`); expect(addressOf("/topic/asthma")).toBe(`${MAIN}/topic/asthma`);
   });
   it("never sends a reader in a circle", () => {
-    const paths = ["/", "/health", "/courses", "/it", "/it/papers", "/news", "/news/a?b=1", "/mcqs", "/first-aid", "/login", "/nothing-here"];
-    for (const start of ["study", "health", "courses"] as const) for (const p of paths) {
+    const paths = ["/", "/health", "/courses", "/it", "/it/papers", "/news", "/news/a?b=1", "/mcqs", "/first-aid", "/login", "/nothing-here", "/pulse", "/opportunities/kenya"];
+    for (const start of ["study", "health", "courses", "pulse"] as const) for (const p of paths) {
       const to = elsewhere(start, p.split("?")[0], p.includes("?") ? "?b=1" : ""); if (!to) continue;
       const u = new URL(to), site = siteOfHost(u.host)!; expect(elsewhere(site, u.pathname, u.search), `${start} ${p}`).toBeNull();
     }
@@ -49,6 +49,6 @@ describe("one app at three addresses", () => {
     expect(robots.match(/Sitemap:/g)).toHaveLength(1); expect(robots).toContain(`${HEALTH}/sitemap.xml`);
     expect(await (await ask(`${base}/sitemap.xml`, { "x-ompath-site": "courses" })).text()).toContain(`${COURSES}/it-sitemap.xml`);
     expect((await ask(`${base}/mcqs`, { "x-ompath-site": "toString" })).status).toBe(200);
-    expect(Object.keys(SITES)).toEqual(["health", "courses"]);
+    expect(Object.keys(SITES)).toEqual(["health", "courses", "pulse"]);
   });
 });

@@ -80,6 +80,7 @@ jobs:
       - name: Rebuild topic pages from the library
         id: rebuild
         continue-on-error: true
+        timeout-minutes: 12
         run: node scripts/topics/build-topics.mjs --fresh
       - name: Rebuild the picture sitemap
         id: image_sitemap
@@ -114,6 +115,7 @@ jobs:
       - name: Rebuild static topic pages with the new comprehensive AI content
         id: merge_new_topics
         continue-on-error: true
+        timeout-minutes: 12
         run: node scripts/topics/build-topics.mjs --fresh
       - name: Rebuild picture sitemap after new topic generation
         id: image_sitemap_after_topics
@@ -123,7 +125,7 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/git/commit-generated.mjs "Daily comprehensive topic pages" public/topics src/data/topicAi public/image-sitemap.xml
+        run: node scripts/git/commit-generated.mjs "Daily comprehensive topic pages" public/topics functions/_lib/mergedTopics.json src/data/topicAi public/image-sitemap.xml
       - name: Regenerate and independently review legacy published topics (Groq draft, Gemini-only review)
         id: legacy_review
         continue-on-error: true
@@ -134,6 +136,7 @@ jobs:
       - name: Merge reviewed topics into the static topic pages
         id: merge_deep
         continue-on-error: true
+        timeout-minutes: 12
         run: node scripts/topics/build-topics.mjs --fresh
       - name: Rebuild final picture sitemap
         id: final_image_sitemap
@@ -176,7 +179,7 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/git/commit-generated.mjs "Daily AI topic and note updates" public/topics src/data/topicAi src/data/pageSummaries.json src/data/contentChecks.json src/data/contentMarks.json public/image-sitemap.xml public/topic-completeness.json
+        run: node scripts/git/commit-generated.mjs "Daily AI topic and note updates" public/topics functions/_lib/mergedTopics.json src/data/topicAi src/data/pageSummaries.json src/data/contentChecks.json src/data/contentMarks.json public/image-sitemap.xml public/topic-completeness.json
       - name: Report incomplete automation stages
         if: always()
         env:

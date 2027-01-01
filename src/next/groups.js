@@ -1,0 +1,13 @@
+// Associations a health student or graduate can join. Every address was opened on 31 Dec 2026 or belongs to the organisation's own site.
+/** [name, who, country ("" is worldwide), who can join, cost, address, courses] */
+export const GROUPS = [
+  ["Kenya Medical Practitioners, Pharmacists and Dentists Union (KMPDU)", "The union of doctors, pharmacists and dentists. Interns can join.", "KE", "Interns and qualified", "KSh 1,000 to join, then KSh 3,000 a month", "https://kmpdu.org/join-us/", ["medicine", "pharmacy", "dentistry"]],
+  ["Pharmaceutical Society of Kenya (PSK)", "The professional body of pharmacists, with branches and an annual conference.", "KE", "Pharmacists and pharmacy students", "See their page", "https://psk.or.ke/join-us/", ["pharmacy"]],
+  ["National Nurses Association of Kenya (NNAK)", "The professional home of nurses, with chapters in the counties.", "KE", "Nurses", "KSh 300 a month or KSh 3,600 a year", "https://web.nnak.or.ke/", ["nursing"]],
+  ["Kenya Student and Novice Nurses (KESNNUR)", "The student chapter of the nurses' association.", "KE", "Nursing students and new nurses", "See their page", "https://kesnnur.nnak.or.ke/are-you-a-student-want-to-become-a-member/", ["nursing"]],
+  ["Kenya Medical Association (KMA)", "The national association of doctors, with divisions across the country and a yearly conference.", "KE", "Doctors", "See their page", "https://www.kma.co.ke/", ["medicine"]],
+  ["Medical Students' Association of Kenya (MSAKE)", "The national body of medical students. You join through your university's association: AMSUN, AKUMS, MKUMSA, MEDSAM, JKUMSA, EUMEDSA, KUMSA, MSAUU or MSAMU.", "KE", "Medical students", "Set by your university's association", "https://humananatomy.uonbi.ac.ke/node/394", ["medicine"]],
+  ["SCOPH at Kenyatta University", "Medical students who work on public health: outreach, screening and awareness days.", "KE", "Students of the university", "See their page", "https://scoph.vercel.app/about", ["medicine", "public-health"]],
+  ["International Federation of Medical Students' Associations (IFMSA)", "Medical students of the whole world, with exchanges, meetings and training. You join through your national association.", "", "Medical students", "Free through your national association", "https://ifmsa.org/", ["medicine"]],
+  ["International Student Surgical Network (InciSioN)", "Students and young doctors who want safe surgery for everyone, with national groups to join.", "", "Students, residents and young doctors", "See their page", "https://incisionetwork.org/national-working-groups/", ["medicine"]],
+].map(([name, about, country, who, cost, url, courses]) => ({ name, about, country, who, cost, url, courses }));

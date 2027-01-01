@@ -66,7 +66,7 @@ export function HealthFooter() {
         <div className="mt-9 grid grid-cols-2 gap-x-8 gap-y-9 md:grid-cols-4">
           <div className={col}><p className={head}>Health</p>{MAIN_LINKS.map(([to, l]) => <p key={to}><Link to={to} className={link}>{l}</Link></p>)}<p><Link to="/get-help" className={link}>Get help</Link></p></div>
           <div className={col}><p className={head}>Tools</p>{TOOLS.map((t) => <p key={t.to}><Link to={t.to} className={link}>{t.name[0]}</Link></p>)}</div>
-          <div className={col}><p className={head}>OmpathStudy</p><p><a href={studySite} className={link}>Study medicine</a></p><p><Link to="/topics" className={link}>Topics A to Z</Link></p><p><Link to="/courses" className={link}>Other courses</Link></p><p><Link to="/about-us" className={link}>About us</Link></p></div>
+          <div className={col}><p className={head}>OmpathStudy</p><p><a href={studySite} className={link}>Study medicine</a></p><p><Link to="/topics" className={link}>Topics A to Z</Link></p><p><Link to="/pulse" className={link}>Opportunities</Link></p><p><Link to="/courses" className={link}>Other courses</Link></p><p><Link to="/about-us" className={link}>About us</Link></p></div>
           <div className={col}><p className={head}>Trust</p><p><Link to="/how-we-write" className={link}>How we write and check</Link></p><p><a href={whatsapp("Hello, I am writing from OmpathStudy Health.")} target="_blank" rel="noopener noreferrer" className={link}>Write to us</a></p><p><Link to="/privacy" className={link}>Privacy and terms</Link></p><p><Link to="/maswali" lang="sw" className={link}>Kiswahili</Link></p></div>
         </div>
         <p className="mt-10 text-[0.875rem] text-white/55">{"\u00a9"} {new Date().getFullYear()} OmpathStudy</p>

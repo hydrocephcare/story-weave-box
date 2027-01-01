@@ -2,6 +2,7 @@
 // titles of notes and question sets are written. Used by the crawler renderer (api/og-meta.ts).
 
 import { HEALTH_COURSES } from "./courses.js";
+import { FIXED as NEXT_PAGES } from "../next/pages.js";
 const HUBS = ["/", "/blog", "/mcqs", "/papers", "/topics", "/clinical", "/pharmacology", "/games"];
 const CLINICAL = ["/clinical", "/clinical/osce-2019", "/clinical/osce-stations", "/clinical/quiz", "/clinical/findings", "/clinical/stations", "/clinical/counsel", "/clinical/drugs", "/clinical/why", "/clinical/traps", "/clinical/tools"];
 /** `text`: the main points a reader sees on that page, for search engines, which get this instead of the app. Keep it true to the page. */
@@ -41,6 +42,7 @@ export const PAGE_META = {
   "/contribute": page("Share a Past Paper, Unlock Premium | Ompath Study", "Upload a past paper or CAT, help other medical students revise and unlock premium access free.", ["/papers", "/exam-revision", "/"]),
   "/wrap": page("OmpathStudy Wrap: the Year in Numbers", "How OmpathStudy grew this year, in a short film you can share: the notes, the practice questions, the topics and the day it all started.", ["/news", "/topics", "/blog", "/"]),
   "/news": page("World Health News, Explained | OmpathStudy", "The latest health news from around the world: outbreaks, treatments, prevention and policy, explained in plain language, with sources.", ["/stories", "/topics", "/blog", "/"]),
+  ...Object.fromEntries(Object.entries(NEXT_PAGES).map(([path, m]) => [path, page(m.title, m.description, ["/pulse", "/health-days", "/health-groups", "/add-opportunity"])])),
   "/health": page("Health Help: Symptoms, First Aid, Medicines | OmpathStudy", "Check a symptom, follow first aid steps, understand a medicine or a test result, and find the emergency number of your country. Free.", ["/health", "/symptoms", "/first-aid", "/questions", "/medicines", "/get-help"]),
   "/symptoms": page("Symptom Search: What Could It Be? | OmpathStudy", "Write what you feel in your own words and see the likely causes, what tells them apart, how soon you need care and what to ask a doctor.", ["/health", "/conditions", "/first-aid", "/questions", "/medicines", "/get-help"]),
   "/conditions": page("Conditions A to Z: Symptoms and Treatment | OmpathStudy", "Common illnesses from A to Z: the symptoms of each, how it is confirmed and treated, when to see a doctor and what can be mistaken for it.", ["/health", "/symptoms", "/first-aid", "/questions", "/medicines", "/get-help"]),
@@ -77,10 +79,11 @@ export const isPrivatePath = (path) => PRIVATE_PATHS.some((p) => path === p || p
 const LEAF = "[^/]+";
 const KNOWN = [
   "symptom-checker", // forwarded to /symptoms
+  "opportunities", // forwarded to /pulse
   `course/(?:${HEALTH_COURSES.map((c) => c.slug).join("|")})`,
   "", "ai", "flashcards", "mcqs", "exams", "essays", "blog", "papers", "contests", "stories", "news", "friend-zone", "finalists", "share-your-story", "about", "timetable", "timetable-2026", "library", "dental", "research",
   "year-4/semester-one-exam-hub", "exam-challenge", "year-[1-4]-library", "library/.+", "(?:dental|it|business|hospitality|social|science)/.+", "it", "business", "hospitality", "social", "science", "research/.+", `timetable/${LEAF}`, `course-outlines/${LEAF}`, "year/[1-6]", `year/[1-6]/unit/${LEAF}`,
-  `(?:blog|mcqs|flashcards|essays|papers|full-papers|topic|notes|contributed|stories|news|questions|maswali|medicines|symptoms|conditions|wrap|share-your-story|books|exams|contests)/${LEAF}`,
+  `(?:blog|mcqs|flashcards|essays|papers|full-papers|topic|notes|contributed|stories|news|questions|maswali|medicines|symptoms|conditions|opportunities|wrap|share-your-story|books|exams|contests)/${LEAF}`,
   `mcqs/${LEAF}/question/\\d+`, `exams/${LEAF}/start`, `books/${LEAF}/${LEAF}`, `contests/${LEAF}/.+`, `pharmacology/drug/${LEAF}`,
   `clinical/(?:stations|why|drugs|counsel)/${LEAF}`,
 ].map((p) => new RegExp(`^/${p}$`));

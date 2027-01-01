@@ -15,7 +15,8 @@ import path from "path";
 import { loadCorpus, loadPublishedTopicPages } from "./corpus.mjs";
 import { SEED_LIST, SEED_TOPICS, GENERIC_TOKENS, DOMAINS, SEED_DOMAIN_OF } from "./seeds.mjs";
 
-const OUT = "public/topics";
+const LIVE = "public/topics"; // what the site serves
+const OUT = ".cache/topics-build"; // built here first and put in place only when every step has finished
 // Allow the source-backed topic catalogue to grow towards the 100,000-topic target without truncating discoveries.
 const MAX_TOPICS = Number(process.env.MAX_TOPICS || 100000);
 
@@ -303,7 +304,7 @@ function related(i) {
 
 // ------------------------------------------------------------------ write
 // A topic page that already exists (and may already be in Google) is never dropped because the library read came back smaller: its old page and index entry are carried over below.
-const previous = (() => { try { return { index: JSON.parse(fs.readFileSync(path.join(OUT, "index.json"), "utf8")), files: new Map(fs.readdirSync(OUT).filter((f) => f.endsWith(".json") && f !== "index.json" && f !== "aliases.json").map((f) => [f, fs.readFileSync(path.join(OUT, f), "utf8")])) }; } catch { return { index: [], files: new Map() }; } })();
+const previous = (() => { try { return { index: JSON.parse(fs.readFileSync(path.join(LIVE, "index.json"), "utf8")), files: new Map(fs.readdirSync(LIVE).filter((f) => f.endsWith(".json") && f !== "index.json" && f !== "aliases.json").map((f) => [f, fs.readFileSync(path.join(LIVE, f), "utf8")])) }; } catch { return { index: [], files: new Map() }; } })();
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const aiDir = "src/data/topicAi";
@@ -392,4 +393,7 @@ index.sort((a, b) => b.d - a.d);
 fs.writeFileSync(path.join(OUT, "index.json"), JSON.stringify(index));
 fs.writeFileSync(path.join(OUT, "aliases.json"), JSON.stringify(aliasMap));
 console.log("tidied:", tidyTopics(OUT));
-console.log(`wrote ${topics.length} topic pages to ${OUT}/ (${(fs.readdirSync(OUT).reduce((a, f) => a + fs.statSync(path.join(OUT, f)).size, 0) / 1e6).toFixed(1)} MB)`);
+fs.rmSync(LIVE, { recursive: true, force: true });
+fs.cpSync(OUT, LIVE, { recursive: true });
+fs.rmSync(OUT, { recursive: true, force: true });
+console.log(`wrote ${topics.length} topic pages to ${LIVE}/ (${(fs.readdirSync(LIVE).reduce((a, f) => a + fs.statSync(path.join(LIVE, f)).size, 0) / 1e6).toFixed(1)} MB)`);

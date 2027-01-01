@@ -45,6 +45,9 @@ const rank = (title: string, q: string, terms: string[]) => {
 interface PageDef { title: string; href: string; words: string }
 const PAGES: PageDef[] = [
   { title: "OmpathStudy Health", href: "/health", words: "health help symptoms sick afya msaada public patient" },
+  { title: "OmpathPulse: opportunities and events", href: "/pulse", words: "opportunity opportunities events conference scholarship scholarships fellowship hackathon internship job jobs competition apply grant exchange elective camp volunteer deadline" },
+  { title: "World health days", href: "/health-days", words: "world health days cancer day aids day malaria day mental health day awareness calendar" },
+  { title: "Associations to join", href: "/health-groups", words: "groups association msake ifmsa kmpdu nnak psk union join students" },
   { title: "Symptom checker", href: "/symptoms", words: "symptom checker search fever headache cough pain diarrhoea dalili homa hospital sick" },
   { title: "First aid", href: "/first-aid", words: "first aid emergency choking burn bleeding cpr snake bite poison seizure huduma ya kwanza dharura" },
   { title: "Medicines and interaction checker", href: "/medicines", words: "medicine medicines drug interaction side effects dawa tablets pharmacy together" },

@@ -67,40 +67,63 @@ export function mergeBodies(kept, others) {
   };
 }
 
+// Old moves are followed to the page that is open now. A page that is open never moves, and two moves that point at each other cannot go round for ever.
+export function settleMoves(moved, live) {
+  for (const s of Object.keys(moved)) if (live.has(s)) delete moved[s];
+  for (const s of Object.keys(moved)) {
+    const seen = new Set([s]); let to = moved[s];
+    while (moved[to] && !seen.has(to)) { seen.add(to); to = moved[to]; }
+    moved[s] = to;
+  }
+  for (const s of Object.keys(moved)) if (!live.has(moved[s])) delete moved[s];
+  return moved;
+}
+
 export function tidyTopics(dir = "public/topics", redirects = "functions/_lib/mergedTopics.json") {
   const read = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")), write = (f, v) => fs.writeFileSync(path.join(dir, f), JSON.stringify(v));
   let index = read("index.json"); const aliases = read("aliases.json");
   const moved = fs.existsSync(redirects) ? JSON.parse(fs.readFileSync(redirects, "utf8")) : {};
+  const has = (s) => fs.existsSync(path.join(dir, `${s}.json`)); // a list saved half way can name pages that are already joined
   const row = new Map(index.map((x) => [x.s, x])), groups = new Map();
   for (const x of index) { const k = same(x.n); groups.set(k, [...(groups.get(k) || []), x]); }
   const jobs = [];
   for (const [keep, w] of Object.entries(SAME)) {
-    if (!row.has(keep)) continue;
+    if (!row.has(keep) || !has(keep)) continue;
     const k = same(w.n), copies = [...w.from.map((s) => row.get(s)), ...(groups.get(k) || [])].filter((x) => x && x.s !== keep);
     groups.delete(k); jobs.push({ keep, n: w.n, a: w.a, copies: [...new Set(copies)] });
   }
   const taken = new Set(jobs.flatMap((j) => [j.keep, ...j.copies.map((x) => x.s)]));
+  // a page that was joined to another one before, and came back with a new library reading, is joined to it again
+  for (const x of index) {
+    const to = moved[x.s]; if (!to || moved[to] || taken.has(x.s) || !row.has(to) || !has(to)) continue;
+    const job = jobs.find((j) => j.keep === to); taken.add(x.s);
+    if (job) job.copies.push(x); else if (!taken.has(to)) { 
+      const alike = (groups.get(same(row.get(to).n)) || []).filter((y) => y.s !== to && !taken.has(y.s));
+      for (const y of [{ s: to }, ...alike]) taken.add(y.s);
+      jobs.push({ keep: to, n: row.get(to).n, a: [], copies: [x, ...alike] });
+    } else taken.delete(x.s);
+  }
   for (const list of groups.values()) {
-    const free = list.filter((x) => !taken.has(x.s)); if (free.length < 2) continue;
-    const [first, ...copies] = free.sort((a, b) => (b.d || 0) - (a.d || 0) || a.s.length - b.s.length);
+    const free = list.filter((x) => !taken.has(x.s)); if (free.length < 2 || !free.some((x) => has(x.s))) continue;
+    const [first, ...copies] = free.sort((a, b) => Number(has(b.s)) - Number(has(a.s)) || Number(Boolean(moved[a.s])) - Number(Boolean(moved[b.s])) || (b.d || 0) - (a.d || 0) || a.s.length - b.s.length);
     jobs.push({ keep: first.s, n: first.n, a: [], copies });
   }
   let gone = 0;
   for (const j of jobs) {
-    const body = mergeBodies(read(`${j.keep}.json`), j.copies.map((x) => read(`${x.s}.json`)));
+    const body = mergeBodies(read(`${j.keep}.json`), j.copies.filter((x) => has(x.s)).map((x) => read(`${x.s}.json`)));
     body.n = j.n; body.a = uniq([...j.a, ...body.a], (x) => String(x).toLowerCase()).slice(0, 8);
     const out = new Set(j.copies.map((x) => x.s)); body.rel = body.rel.filter((x) => !out.has(x.s) && x.s !== j.keep);
     write(`${j.keep}.json`, body);
     Object.assign(row.get(j.keep), { n: body.n, y: body.y, a: body.a, d: body.docs, q: body.qs.length + body.es.length, i: body.imgs.length });
-    for (const s of out) { fs.rmSync(path.join(dir, `${s}.json`)); moved[s] = j.keep; gone++; }
+    for (const s of out) { fs.rmSync(path.join(dir, `${s}.json`), { force: true }); moved[s] = j.keep; gone++; }
   }
   // exam files, courses and cut-off phrases that older builds let in are not subjects
   const junk = new Set(index.filter((x) => !moved[x.s] && isJunkTopic(x.n)).map((x) => x.s));
   for (const s of junk) fs.rmSync(path.join(dir, `${s}.json`), { force: true });
   for (const k of Object.keys(aliases)) if (junk.has(aliases[k])) delete aliases[k];
-  index = index.filter((x) => !moved[x.s] && !junk.has(x.s));
+  index = index.filter((x) => !junk.has(x.s) && has(x.s));
   const live = new Set(index.map((x) => x.s));
-  for (const s of Object.keys(moved)) { while (moved[moved[s]]) moved[s] = moved[moved[s]]; if (live.has(s) || !live.has(moved[s])) delete moved[s]; }
+  settleMoves(moved, live);
   // links on every other page follow the move
   for (const x of index) {
     const f = `${x.s}.json`, b = read(f); if (!b.rel?.some((r) => moved[r.s] || junk.has(r.s))) continue;

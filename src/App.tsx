@@ -21,6 +21,12 @@ const News = lazy(() => import("./pages/News"));
 const Questions = lazy(() => import("./pages/Questions"));
 const CoursesHome = lazy(() => import("./pages/CoursesHome"));
 const CoursePapers = lazy(() => import("./pages/CoursePapers"));
+const NextHome = lazy(() => import("./pages/next/NextHome"));
+const OpportunityPage = lazy(() => import("./pages/next/OpportunityPage"));
+const HealthDays = lazy(() => import("./pages/next/HealthDays"));
+const HealthGroups = lazy(() => import("./pages/next/HealthGroups"));
+const AddOpportunity = lazy(() => import("./pages/next/AddOpportunity"));
+const AdminOpportunities = lazy(() => import("./pages/AdminOpportunities"));
 const HealthHub = lazy(() => import("./pages/health/HealthHub"));
 const Symptoms = lazy(() => import("./pages/health/Symptoms"));
 const SymptomPage = lazy(() => import("./pages/health/Symptoms").then((m) => ({ default: m.SymptomPage })));
@@ -57,6 +63,7 @@ import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import LearnerProfileGate from "@/components/LearnerProfileGate";
 import { HealthFooter, HealthHeader } from "@/components/health/HealthFrame";
 import { CoursesFooter, CoursesHeader } from "@/components/CoursesFrame";
+import { NextFooter, NextHeader } from "@/components/next/NextFrame";
 import SiteLinks from "@/components/SiteLinks";
 import { hereSite, openSite } from "@/lib/here";
 import { siteOf } from "@/lib/hosts.js";
@@ -301,7 +308,7 @@ const AnimatedRoutes = () => {
       <main className="relative isolate min-h-[100svh]">
         <Suspense fallback={<RouteLoader />}>
           <Routes location={location}>
-            <Route path="/" element={inApp ? <AppHome /> : hereSite === "health" ? <HealthHub /> : hereSite === "courses" ? <CoursesHome /> : <Index />} />
+            <Route path="/" element={inApp ? <AppHome /> : hereSite === "health" ? <HealthHub /> : hereSite === "courses" ? <CoursesHome /> : hereSite === "pulse" ? <NextHome /> : <Index />} />
             <Route path="/courses" element={<CoursesHome />} />
             <Route path="/course/:course" element={<CoursePapers />} />
             {/* the Android app's own tabs; on the web they lead to the matching pages */}
@@ -417,6 +424,7 @@ const AnimatedRoutes = () => {
             <Route path="/admin/analytics" element={<AdminPage><AdminAnalytics /></AdminPage>} />
             <Route path="/admin/intelligence" element={<AdminPage><AdminIntelligence /></AdminPage>} />
             <Route path="/admin/tools" element={<AdminPage><AdminTools /></AdminPage>} />
+            <Route path="/admin/opportunities" element={<AdminPage><AdminOpportunities /></AdminPage>} />
             <Route path="/admin/content-health" element={<AdminPage><AdminContentHealth /></AdminPage>} />
             <Route path="/admin/duplicates" element={<AdminPage><AdminDuplicates /></AdminPage>} />
             <Route path="/admin/thin-topics" element={<AdminPage><AdminThinTopics /></AdminPage>} />
@@ -449,6 +457,12 @@ const AnimatedRoutes = () => {
             <Route path="/news" element={<News />} />
             <Route path="/news/:slug" element={<NewsRead />} />
             <Route path="/questions" element={<Questions />} />
+            <Route path="/pulse" element={<NextHome />} />
+            <Route path="/opportunities" element={<Navigate to="/pulse" replace />} />
+            <Route path="/opportunities/:slug" element={<OpportunityPage />} />
+            <Route path="/health-days" element={<HealthDays />} />
+            <Route path="/health-groups" element={<HealthGroups />} />
+            <Route path="/add-opportunity" element={<AddOpportunity />} />
             <Route path="/health" element={<HealthHub />} />
             <Route path="/symptom-checker" element={<Symptoms />} />
             <Route path="/symptoms" element={<Symptoms />} />
@@ -528,8 +542,8 @@ const AdminPage = ({ children }: { children: React.ReactNode }) => <AdminRoute><
 const useSite = () => { const { pathname } = useLocation(); return inApp ? "study" : pathname === "/" && hereSite ? hereSite : siteOf(pathname); };
 /** Study tools that only belong beside study pages. Health and the other courses stay free of them. */
 const StudyOnly = ({ children }: { children: React.ReactNode }) => (useSite() === "study" ? <>{children}</> : null);
-const Header = () => { const site = useSite(); return site === "health" ? <HealthHeader /> : site === "courses" ? <CoursesHeader /> : <Navbar />; };
-const Footer = () => { const site = useSite(); return site === "health" ? <HealthFooter /> : site === "courses" ? <CoursesFooter /> : <SiteFooter />; };
+const Header = () => { const site = useSite(); return site === "health" ? <HealthHeader /> : site === "courses" ? <CoursesHeader /> : site === "pulse" ? <NextHeader /> : <Navbar />; };
+const Footer = () => { const site = useSite(); return site === "health" ? <HealthFooter /> : site === "courses" ? <CoursesFooter /> : site === "pulse" ? <NextFooter /> : <SiteFooter />; };
 
 const App = () => {
   return (
@@ -556,7 +570,7 @@ const App = () => {
             <StudyOnly><Later><ContestStrip /></Later></StudyOnly>
             <SearchGate />
             <UpdateNotifier />
-            <StudyOnly><ReminderWatcher /></StudyOnly>
+            <ReminderWatcher />
             <ImageLightbox />
             <AccountSync />
             <StudyOnly><SelectionAsk /></StudyOnly>

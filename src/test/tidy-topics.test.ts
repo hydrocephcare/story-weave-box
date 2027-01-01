@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { fitsShort, mergeBodies } from "../../scripts/topics/tidy-topics.mjs";
+import { fitsShort, mergeBodies, settleMoves } from "../../scripts/topics/tidy-topics.mjs";
 import aliases from "../../public/topics/aliases.json";
 import { headingsFor, kindOf } from "../../supabase/functions/_shared/topicAi.js";
 import { draftPage } from "@/lib/topics";
@@ -13,6 +13,10 @@ describe("topic names", () => {
     expect(fitsShort("hiv", "Kaposi Sarcoma")).toBe(false);
     expect(fitsShort("aub", "Abnormal Uterine Bleeding")).toBe(true);
     expect(fitsShort("tb", "Tuberculosis")).toBe(true);
+  });
+  it("finishes when two old moves point at each other", () => {
+    const moved = { anemia: "anaemia", anaemia: "anemia", x: "y", y: "x", old: "anaemia" };
+    expect(settleMoves(moved, new Set(["anemia"]))).toEqual({ anaemia: "anemia", old: "anemia" });
   });
   it("joins copies without repeating anything", () => {
     const q = { q: "What is it?", o: ["a", "b"], a: 0 };

@@ -18,6 +18,7 @@ const HomeLatest = lazy(() => import("@/components/HomeLatest"));
 const HomeExams = lazy(() => import("@/components/HomeExams"));
 const HomeNews = lazy(() => import("@/components/HomeNews"));
 const HomeHealth = lazy(() => import("@/components/HomeMore").then((m) => ({ default: m.HomeHealth })));
+const HomeNext = lazy(() => import("@/components/next/HomeNext"));
 const HomeStories = lazy(() => import("@/components/HomeMore").then((m) => ({ default: m.HomeStories })));
 
 /** Defer lower-page modules so they do not compete with the homepage's first render. */
@@ -128,6 +129,8 @@ export default function Index() {
       </section>
 
       <DeferredHomeSection minHeight={420}><HomeNews /></DeferredHomeSection>
+
+      <DeferredHomeSection minHeight={420}><HomeNext /></DeferredHomeSection>
 
       <section className={cn(WRAP, "pt-14 sm:pt-24")} aria-labelledby="home-units">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
