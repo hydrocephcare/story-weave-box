@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T12:21:59.828Z",
+  "generatedAt": "2027-01-01T09:10:26.504Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3130,
-    "complete": 964,
-    "incomplete": 2166,
-    "completenessPercent": 30.8,
+    "total": 3089,
+    "complete": 1007,
+    "incomplete": 2082,
+    "completenessPercent": 32.6,
     "incompleteExamples": [
       {
         "slug": "internal-medicine",
@@ -230,40 +230,6 @@
           "sections": 6,
           "weakSections": 3,
           "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "abdominal-examination",
-        "name": "Abdominal Examination",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 526,
-          "sections": 10,
-          "weakSections": 5,
-          "examPrompts": 8,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -626,42 +592,6 @@
           "sections": 8,
           "weakSections": 5,
           "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "ion-channels",
-        "name": "Ion Channels",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 362,
-          "sections": 6,
-          "weakSections": 5,
-          "examPrompts": 8,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1833,14 +1763,78 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "vocal-cords",
+        "name": "Vocal Cords",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 989,
+          "sections": 9,
+          "weakSections": 0,
+          "examPrompts": 7,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "toxicology",
+        "name": "Toxicology",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1315,
+          "sections": 10,
+          "weakSections": 0,
+          "examPrompts": 7,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
-    "total": 3130,
-    "complete": 844,
-    "incomplete": 2286,
-    "completenessPercent": 27,
+    "total": 3089,
+    "complete": 880,
+    "incomplete": 2209,
+    "completenessPercent": 28.5,
     "incompleteExamples": [
       {
         "slug": "clearance",
@@ -2304,40 +2298,6 @@
         }
       },
       {
-        "slug": "abdominal-examination",
-        "name": "Abdominal Examination",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 526,
-          "sections": 10,
-          "weakSections": 5,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "bronchi",
         "name": "Bronchi",
         "publishedReady": false,
@@ -2702,18 +2662,9 @@
       {
         "slug": "ion-channels",
         "name": "Ion Channels",
-        "publishedReady": false,
+        "publishedReady": true,
         "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
+        "issues": [],
         "sourceIssues": [
           "independent_clinical_review_not_passed",
           "missing_clinical_scope",
@@ -2725,14 +2676,14 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 362,
-          "sections": 6,
-          "weakSections": 5,
-          "examPrompts": 8,
+          "teachingWords": 1347,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 11,
           "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
+          "mcqs": 12,
+          "saqs": 4,
+          "essays": 2
         }
       },
       {
@@ -3549,14 +3500,46 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "antacids",
+        "name": "Antacids",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1032,
+          "sections": 9,
+          "weakSections": 1,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 1624,
-    "complete": 962,
-    "incomplete": 662,
-    "completenessPercent": 59.2,
+    "total": 1668,
+    "complete": 1012,
+    "incomplete": 656,
+    "completenessPercent": 60.7,
     "incompleteExamples": [
       {
         "slug": "transjugular-intrahepatic-portosystemic-shunt-for-refractory-ascites",
@@ -4794,8 +4777,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4754,
-    "completeRecords": 1926,
-    "incompleteRecords": 2828
+    "publishedTopicRecords": 4757,
+    "completeRecords": 2019,
+    "incompleteRecords": 2738
   }
 }
