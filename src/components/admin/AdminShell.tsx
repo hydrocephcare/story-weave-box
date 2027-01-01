@@ -30,8 +30,11 @@ const GROUPS: AdminNavGroup[] = [
     tab("create", "Create", FileText), tab("route:/admin/editor", "Editor", Edit3), tab("articles", "Articles", FileText), tab("route:/admin/categories", "Categories", Layers),
     tab("flashcards", "Flashcards", Layers), tab("mcqs", "MCQs", ListChecks), tab("full-papers", "Full papers & past papers", ClipboardList), tab("stories", "Stories", BookOpen), tab("exams", "Exam Results", ListChecks),
   ] },
+  { label: "Other sites", items: [
+    tab("route:/admin/opportunities", "OmpathPulse: events, groups", Bell), tab("stories", "Health news and answers", Globe),
+  ] },
   { label: "System", items: [
-    tab("institutions", "Institutions", Building2), tab("payments", "Payments", Settings), tab("notifications", "Notifications", Bell), tab("students", "MKU students", Check),
+    tab("institutions", "Institutions", Building2), tab("payments", "Payments", Settings), tab("notifications", "Notifications", Bell), tab("students", "Student access", Check),
     tab("google-drive", "Google Drive", HardDrive), tab("seo", "SEO & Indexing", Globe), tab("import", "Import", Upload), tab("settings", "Settings", Settings),
   ] },
 ];

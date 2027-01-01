@@ -25,8 +25,10 @@ describe("administrative AI gateway-only execution", () => {
       env: { OMPATH_SUPABASE_AI_REQUIRED: "true" },
     });
 
-    expect(result.error).toContain("Supabase AI gateway (503)");
-    expect(calls).toEqual([gatewayUrl]);
+    expect(result.error).toContain("Nothing was changed");
+    expect(result.detail).toContain("503");
+    // the second service is asked too, and always through the gateway
+    expect(calls).toEqual([gatewayUrl, gatewayUrl]);
   });
 
   it("never bypasses gateway authentication or entitlement failures", async () => {
@@ -41,7 +43,7 @@ describe("administrative AI gateway-only execution", () => {
       env: { OMPATH_SUPABASE_AI_REQUIRED: "true" },
     });
 
-    expect(result.error).toContain("Supabase AI gateway (403)");
+    expect(result.status).toBe(403);
     expect(calls).toEqual([gatewayUrl]);
   });
 
@@ -62,18 +64,18 @@ describe("administrative AI gateway-only execution", () => {
     expect(calls).toEqual([gatewayUrl]);
   });
 
-  it("rejects a provider mismatch rather than silently falling back", async () => {
+  it("asks the second service when the first one fails, and says which one answered", async () => {
     const calls: string[] = [];
     vi.stubGlobal("fetch", vi.fn(async (input: string | URL) => {
       calls.push(String(input));
-      return response({ text: '{"draft":"wrong route"}', providerUsed: "gemini" });
+      return calls.length === 1 ? response({ error: "busy" }, 503) : response({ text: '{"draft":"ok"}', providerUsed: "gemini" });
     }));
 
     const result = await askJson(messages, {
       prefer: "groq", authToken: "valid-neon-session",
     });
 
-    expect(result.error).toContain("different provider");
-    expect(calls).toEqual([gatewayUrl]);
+    expect(result).toMatchObject({ text: '{"draft":"ok"}', provider: "gemini" });
+    expect(calls).toEqual([gatewayUrl, gatewayUrl]);
   });
 });

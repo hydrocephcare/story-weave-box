@@ -1691,16 +1691,11 @@ export default function BlogPost() {
         body: { action: "generate_image", id: article.id },
       });
       if (error) throw new Error(error.message);
-      const imageDataUrl = data?.image_data_url as string | undefined;
-      if (!imageDataUrl) throw new Error("No image returned");
+      const picture = data?.image_markdown as string | undefined;
+      if (!picture) throw new Error("No picture returned");
 
       const contentWithoutTopImage = stored.content.replace(/^!\[[^\]]*\]\([^)]+\)\s*\n*/m, "").trimStart();
-      const imageAlt = stored.title.replace(/\s+/g, " ").trim() || "Medical illustration";
-      const newContent = `
-
-![${imageAlt}](${imageDataUrl})
-
-\n\n${contentWithoutTopImage}`;
+      const newContent = `${picture}\n\n${contentWithoutTopImage}`;
 
       const { error: applyError } = await supabase.functions.invoke("content-upgrade", {
         body: { action: "apply", id: article.id, title: stored.title, content: newContent },
@@ -1708,7 +1703,7 @@ export default function BlogPost() {
       if (applyError) throw new Error(applyError.message);
 
       await reloadCurrentArticle(article.id);
-      toast({ title: "Gemini cover image generated" });
+      toast({ title: "Picture added" });
     } catch (err: any) {
       toast({ title: "Action failed", description: err?.message, variant: "destructive" });
     } finally {

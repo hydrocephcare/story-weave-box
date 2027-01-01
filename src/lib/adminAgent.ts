@@ -7,8 +7,9 @@ import type { ContestStage } from "@/lib/contest";
 import type { PosterSpec } from "@/lib/statusPoster";
 import { loadCategories, removeItem } from "@/lib/adminWriter";
 import { prepareNote } from "@/lib/noteClean";
+import { SHELVES, addEvent, changesFor, editItem, findEverywhere, fixLine, fixPages, paymentsLine, paymentsOverview, seoErrors, setupPayments } from "@/lib/adminSiteTools";
 
-export interface AgentAction { tool: "create_contest" | "delete_contest" | "set_stage" | "go_to" | "set_autopilot_mode" | "run_autopilot" | "seo_scan" | "seo_fix" | "site_stats" | "contest_report" | "publish_note" | "make_mcqs" | "remove_item" | "create_flashcards" | "write_article" | "find_content" | "clean_notifications" | "notification_report" | "send_notification" | "remember" | "forget" | "site_health" | "update_post" | "publish_post" | "restore_post" | "briefing" | "import_mcqs" | "generate_exam" | "check_questions" | "pending_summary" | "approve_paper_fixes" | "approve_drafts" | "job_control" | "set_subscriptions" | "billing_report" | "set_prices" | "grant_access" | "revoke_access" | "set_paywall" | "merge_posts" | "send_to_raw" | "delete_post" | "move_posts" | "set_published" | "prepare_curriculum_plan" | "manage_curriculum_plans"; args: Record<string, any> }
+export interface AgentAction { tool: "create_contest" | "delete_contest" | "set_stage" | "go_to" | "set_autopilot_mode" | "run_autopilot" | "seo_scan" | "seo_fix" | "site_stats" | "contest_report" | "publish_note" | "make_mcqs" | "remove_item" | "create_flashcards" | "write_article" | "find_content" | "clean_notifications" | "notification_report" | "send_notification" | "remember" | "forget" | "site_health" | "update_post" | "publish_post" | "restore_post" | "briefing" | "import_mcqs" | "generate_exam" | "check_questions" | "pending_summary" | "approve_paper_fixes" | "approve_drafts" | "job_control" | "set_subscriptions" | "billing_report" | "set_prices" | "grant_access" | "revoke_access" | "set_paywall" | "merge_posts" | "send_to_raw" | "delete_post" | "move_posts" | "set_published" | "prepare_curriculum_plan" | "manage_curriculum_plans" | "seo_errors" | "fix_pages" | "find_everywhere" | "edit_item" | "add_event" | "payments_overview" | "setup_payments"; args: Record<string, any> }
 export interface AgentContext { memory?: string[]; autorun?: boolean; categories?: string[]; page?: string; problems?: { at: string; what: string }[]; now: string; universities: { slug: string; name: string }[]; exams: string[]; contests: { slug: string; title: string; stage: string }[] }
 export interface PlanItem { action: AgentAction; line: string; danger: boolean; ok: boolean }
 
@@ -63,6 +64,14 @@ export function describe(actions: AgentAction[], w: AgentWorld): PlanItem[] {
     if (action.tool === "manage_curriculum_plans") return { action, danger: action.args?.operation === "apply" || action.args?.operation === "reject", ok: ["list", "approve", "reject", "apply"].includes(String(action.args?.operation)) && (action.args?.operation === "list" || /^[0-9a-f-]{36}$/i.test(String(action.args?.proposal_id || ""))), line: action.args?.operation === "list" ? "List the latest curriculum proposals awaiting review." : action.args?.operation === "apply" ? `Apply approved curriculum proposal ${action.args?.proposal_id} to Neon; duplicate topic titles will be skipped.` : `${String(action.args?.operation).toUpperCase()} curriculum proposal ${action.args?.proposal_id}.` };
     if (action.tool === "prepare_curriculum_plan") return { action, danger: true, ok: Number.isInteger(Number(a.year)) && Number(a.year) >= 1 && Number(a.year) <= 6 && Number.isInteger(Number(a.semester)) && Number(a.semester) >= 1 && Number(a.semester) <= 4 && String(a.source || "").trim().length >= 150, line: `Extract a Year ${a.year}, Semester ${a.semester} curriculum proposal from the attached official source. I will check evidence quotes and save it for review in Neon; the live catalogue will not be changed.` };
       if (action.tool === "set_autopilot_mode") return { action, danger: false, ok: ["approve_access", "daily_digest"].includes(a.key) && ["off", "ask", "auto"].includes(a.mode), line: `Set Autopilot job "${a.key}" to ${a.mode}${a.mode === "auto" ? " (it will act on its own, with an Undo in the log)" : ""}.` };
+    if (action.tool === "fix_pages") { const line = fixLine(a); return { action, danger: false, ok: Boolean(line), line: line || "There is nothing to fix." }; }
+    if (action.tool === "setup_payments") { const { line, problem } = paymentsLine(a); return { action, danger: true, ok: !problem, line: problem ? `${line} — cannot run: ${problem}` : line }; }
+    if (action.tool === "add_event") return { action, danger: false, ok: Boolean(a.title && a.link && (a.closes_on || a.starts_on)), line: `Add "${a.title || "?"}" to OmpathPulse${a.starts_on ? `, starting ${a.starts_on}` : ""}${a.closes_on ? `, closing ${a.closes_on}` : ""}${a.link ? "" : " — cannot run: the link is missing"}.` };
+    if (action.tool === "edit_item") {
+      const shelf = SHELVES[String(a.kind)], { patch, problem } = shelf ? changesFor(shelf, a.changes) : { patch: {}, problem: "I do not know that kind of page" };
+      const what = Object.entries((a.changes || {}) as Record<string, unknown>).map(([k, v]) => `${k.replace(/_/g, " ")} → "${String(v ?? "none").slice(0, 80)}"`).join(", ");
+      return { action, danger: a.status === "hidden" && Boolean(a.all), ok: !problem && String(a.query || "").trim().length > 2 && (Boolean(Object.keys(patch).length) || ["live", "hidden"].includes(a.status)), line: `${a.status === "live" ? "Publish" : a.status === "hidden" ? "Take off the site" : "Change"} ${a.all ? "every" : "the"} ${shelf?.name ?? a.kind} "${a.query}"${what ? `: ${what}` : ""}. It can be undone.${problem ? ` Cannot run: ${problem}.` : ""}` };
+    }
     if (action.tool === "run_autopilot") return { action, danger: false, ok: true, line: "Run the Autopilot jobs now." };
     if (action.tool === "approve_paper_fixes") return { action, danger: false, ok: true, line: `Approve ${a.count === "all" || !Number(a.count) ? "all" : a.count} pending written-paper changes from the AI paper doctor and update those pages (the old text is kept, so any page can be put back).` };
     if (action.tool === "approve_drafts") return { action, danger: false, ok: true, line: `Publish ${a.count === "all" || !Number(a.count) ? "all" : a.count} pending AI note drafts.` };
@@ -235,6 +244,10 @@ export async function runAction(action: AgentAction, w: AgentWorld): Promise<Act
     if (!made.length) throw new Error(data?.skipped?.[0] || "No unit needed an exam. Try naming a unit or a year.");
     return { text: `Published ${made.length} exam${made.length > 1 ? "s" : ""}:\n${made.map((m) => `• ${m.title} (${m.mcq_count} questions)`).join("\n")}`, links: [{ label: "Open the Exam Center", href: "/exams" }] };
   }
+  if (action.tool === "fix_pages") return fixPages(a);
+  if (action.tool === "edit_item") return editItem(a);
+  if (action.tool === "add_event") return addEvent(a);
+  if (action.tool === "setup_payments") return setupPayments(a);
   if (action.tool === "go_to") return { text: `Opened ${a.path}.` };
   if (action.tool === "seo_fix") return runSeoFix(Number(a.limit) || 10);
   if (action.tool === "update_post" || action.tool === "publish_post") {
@@ -430,8 +443,11 @@ async function runSeoFix(limit: number): Promise<ActionResult> {
 }
 
 /** Read-only questions: answered straight away, nothing is changed. */
-export async function runReadOnly(action: AgentAction, w: AgentWorld): Promise<ActionResult | null> {
+export async function runReadOnly(action: AgentAction, w: AgentWorld, source = ""): Promise<ActionResult | null> {
   const a = action.args || {};
+  if (action.tool === "seo_errors") return seoErrors(source || String(a.text || ""));
+  if (action.tool === "find_everywhere") return findEverywhere(String(a.query || ""));
+  if (action.tool === "payments_overview") return paymentsOverview();
   if (action.tool === "seo_scan") return runSeoScan();
   if (action.tool === "find_content") {
     const q = String(a.query || "").trim().replace(/[%,()]/g, " ").slice(0, 80);

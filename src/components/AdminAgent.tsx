@@ -10,6 +10,8 @@ import { supabase } from "@/integrations/supabase/client";
 import { clearProblems, recentProblems, type Problem } from "@/lib/adminProblems";
 import { agentContext, askAgent, describe, loadAgentWorld, runAction, runReadOnly, type ActionResult, type AgentAction, type AgentWorld, type PlanItem } from "@/lib/adminAgent";
 import { deleteChat, listChats, loadChat, saveChat, type ChatMeta } from "@/lib/adminChats";
+import { textAbout } from "@/lib/adminSiteTools";
+import { reportError } from "@/lib/errorReport";
 import { draftArticle, draftCards, draftMcqs, draftNote, importMcqs, publishDraft, reviseNote, seoChecks, thumbFor, type Draft, type NoteDraft } from "@/lib/adminWriter";
 import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
 
@@ -19,7 +21,7 @@ type Item =
   | { kind: "result"; result: ActionResult }
   | { kind: "ask"; question: string; options: string[]; answered?: string }
   | { kind: "draft"; draft: Draft; state: DraftState; fresh?: boolean };
-const READ_ONLY = new Set(["pending_summary", "seo_scan", "site_stats", "contest_report", "find_content", "notification_report", "site_health", "briefing"]);
+const READ_ONLY = new Set(["pending_summary", "seo_scan", "site_stats", "contest_report", "find_content", "notification_report", "site_health", "briefing", "seo_errors", "find_everywhere", "payments_overview"]);
 const WHAT_TO_DO = ["Polish it and publish as a note", "Polish it, add more content, and publish", "These are MCQs: publish them", "Make 10 MCQs from it and publish", "Make flashcards from it and publish"];
 const LONG_PASTE = 400; // a paste longer than this becomes an attachment, like in ChatGPT, so you can type your instruction beside it
 const STATUS_STYLE = { good: "border-emerald-500/40 bg-emerald-500/10", warn: "border-amber-500/40 bg-amber-500/10", bad: "border-red-500/40 bg-red-500/10" } as const;
@@ -31,8 +33,8 @@ const CAPS: { icon: typeof Sparkles; title: string; hint: string; prompt: string
   { icon: ListChecks, title: "MCQs and flashcards", hint: "From your notes, or import yours", prompt: "I will paste MCQs: publish them as an MCQ set:\n\n", fill: true },
   { icon: Trophy, title: "Run a contest", hint: "Any universities, any time", prompt: "Make a UoN vs MKU contest tomorrow at 8pm" },
   { icon: BarChart3, title: "Site health and growth", hint: "Visitors, SEO, what needs you", prompt: "How is my site doing? Is it growing?" },
-  { icon: Sparkles, title: "Today's briefing", hint: "Good news and what to do next", prompt: "Today's briefing" },
-  { icon: Search, title: "Fix SEO", hint: "Weak descriptions, rewritten", prompt: "Check my posts for SEO problems" },
+  { icon: Sparkles, title: "Payments", hint: "See or set up the whole site", prompt: "Show me how payments are set up on every part of the site" },
+  { icon: Search, title: "Fix Google errors", hint: "Paste what Search Console says", prompt: "Fix these Search Console errors:\n\n", fill: true },
   { icon: Wand2, title: "Write a new note", hint: "From a topic, saved for review", prompt: "Write a note on nephrotic syndrome", fill: true },
   { icon: Bell, title: "Clean notifications", hint: "Clear your bell in one go", prompt: "Clean my notification bell" },
 ];
@@ -162,7 +164,7 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
     const rest = items.filter((p) => !safe.includes(p));
     for (const p of safe) {
       try { push({ kind: "result", result: await runAction(p.action as AgentAction, w) }); }
-      catch (e: any) { const m = e?.message || "A step failed."; setError(m); heal(m); break; }
+      catch (e: any) { const m = e?.message || "A step failed."; reportError("admin-assistant", e, { step: p.action.tool }); setError(m); heal(m); break; }
     }
     if (safe.length) await reloadWorld();
     if (rest.length) setPlan(rest);
@@ -220,7 +222,7 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
       const nav = !wantsNav ? undefined : out.actions.find((a) => a.tool === "go_to" && /^\/admin(\/[a-z0-9-]+)*$/.test(String(a.args?.path)));
       if (nav) navigate(String(nav.args.path));
       for (const a of out.actions.filter((x) => READ_ONLY.has(x.tool))) {
-        try { const r = a.tool === "site_health" ? await runSiteHealth() : a.tool === "briefing" ? await runBriefing() : await runReadOnly(a as AgentAction, world); if (r) add.push({ kind: "result", result: r }); }
+        try { const r = a.tool === "site_health" ? await runSiteHealth() : a.tool === "briefing" ? await runBriefing() : await runReadOnly(a as AgentAction, world, `${raw}\n${source}`); if (r) add.push({ kind: "result", result: r }); }
         catch (e: any) { add.push({ kind: "text", role: "assistant", content: `I could not read that: ${e?.message || "error"}` }); }
       }
       // writing jobs: draft first, you approve (or Auto-run publishes it, with an Undo)
@@ -230,7 +232,9 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
         try {
           const prior = [...feed].reverse().find((i) => i.kind === "draft" && i.draft.type === "note") as Extract<Item, { kind: "draft" }> | undefined;
           const fromNote = a.args?.from === "note";
-          const base = fromNote ? (lastNote?.content || (prior?.draft as NoteDraft | undefined)?.content || source) : source;
+          const about = a.args?.from === "topic" ? await textAbout(String(a.args?.topic || a.args?.title || "")) : "";
+          if (a.args?.from === "topic" && about.length < 400) throw new Error(`the site has too little on "${a.args?.topic || a.args?.title}" to write fair questions from. Ask me to write a note on it first, or paste a text.`);
+          const base = about ? about : fromNote ? (lastNote?.content || (prior?.draft as NoteDraft | undefined)?.content || source) : source;
           const noteTitle = lastNote?.title || (prior?.draft as NoteDraft | undefined)?.title || "";
           let d: Draft;
           if (a.tool === "publish_note") { d = await draftNote(source, { title: a.args?.title, category: a.args?.category, year: a.args?.year ?? null, enrich: Boolean(a.args?.enrich) }, world.categories); lastNote = d; }
@@ -239,14 +243,14 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
           else if (a.tool === "make_mcqs") d = await draftMcqs(base, Number(a.args?.count) || 30, String(a.args?.title || (noteTitle ? `MCQs: ${noteTitle}` : "MCQ practice")), String(lastNote?.category || a.args?.category || ""));
           else d = await draftCards(base, Number(a.args?.count) || 15, String(a.args?.title || (noteTitle ? `Flashcards: ${noteTitle}` : "Flashcards")), String(lastNote?.category || a.args?.category || ""));
           drafts.push(d); add.push({ kind: "draft", draft: d, state: "ready", fresh: true });
-        } catch (e: any) { add.push({ kind: "text", role: "assistant", content: `I could not write that: ${e?.message || "error"}` }); }
+        } catch (e: any) { reportError("admin-assistant", e, { step: a.tool }); add.push({ kind: "text", role: "assistant", content: `I could not write that: ${e?.message || "error"}` }); }
       }
       if (!add.length) add.push({ kind: "text", role: "assistant", content: out.actions.length ? "Here is what I will do:" : "Nothing to do there." });
       setFeed((f) => { const base = f.length; const next = [...f, ...add]; if (world.autorun) window.setTimeout(() => void autoPublish(base, add), 0); return next; });
       const rest = out.actions.filter((a) => !["go_to", ...DRAFTERS].includes(a.tool) && !READ_ONLY.has(a.tool));
       const ready = rest.map((a) => a.tool === "prepare_curriculum_plan" ? { ...a, args: { ...a.args, source } } : a);
       if (ready.length) await execute(describe(ready, world), world);
-    } catch (e: any) { setError(e?.message || "Something went wrong."); }
+    } catch (e: any) { reportError("admin-assistant", e, { step: "ask" }); setError(e?.message || "Something went wrong."); }
     finally { setBusy(false); }
   }
 
@@ -411,6 +415,7 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
                       {r.fixes?.length ? <button type="button" disabled={busy || !world} onClick={() => world && setPlan(describe(r.fixes as AgentAction[], world))} className={`${btn} w-full bg-primary text-primary-foreground`}><Wand2 className="h-4 w-4" /> Fix everything I can ({r.fixes.length})</button> : null}
                     </div>
                   )}
+                  {!r.health && r.fixes?.length ? <button type="button" disabled={busy || !world} onClick={() => world && setPlan(describe(r.fixes as AgentAction[], world))} className={`${btn} mt-3 w-full bg-primary text-primary-foreground`}><Wand2 className="h-4 w-4" /> Fix these for me</button> : null}
                   {(r.links?.length || r.undo) && (
                     <div className="mt-2 flex flex-wrap gap-2">
                       {r.links?.map((l) => l.external

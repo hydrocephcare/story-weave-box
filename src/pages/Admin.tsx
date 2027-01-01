@@ -478,7 +478,7 @@ export default function Admin() {
     { id: "import", label: "Import", icon: Upload },
     { id: "payments", label: "Payments", icon: Settings },
     { id: "notifications", label: "Notifications", icon: Bell },
-    { id: "students", label: "MKU students", icon: Check },
+    { id: "students", label: "Student access", icon: Check },
     { id: "google-drive", label: "Google Drive", icon: HardDrive },
     { id: "note-quality", label: "Note quality", icon: Sparkles },
     { id: "ai-questions", label: "What students ask", icon: Search },
@@ -492,6 +492,7 @@ export default function Admin() {
 
   // pages that live at their own address: listed here so they are not hidden
   const pageLinks: { id: string; label: string; icon: React.ElementType }[] = [
+    { id: "route:/admin/opportunities", label: "OmpathPulse: events, groups", icon: Bell },
     { id: "route:/admin/comments", label: "Comments", icon: Bell },
     { id: "route:/admin/drafts", label: "AI notes to approve", icon: Sparkles },
     { id: "route:/admin/autopilot", label: "Autopilot", icon: Bot },
@@ -504,7 +505,7 @@ export default function Admin() {
   const tabGroups = [
     { label: "Open next", items: pageLinks as unknown as typeof tabs },
     { label: "Content", items: tabs.filter(t => ["create","unedited","editor","articles","categories","flashcards","mcqs","full-papers","stories","exams","corrections"].includes(t.id)) },
-    { label: "Tools", items: tabs.filter(t => ["seo","note-quality","ai-questions","answer-positions"].includes(t.id)) },
+    { label: "Tools", items: tabs.filter(t => ["seo","upgrade","cleanup","raw","note-quality","ai-questions","answer-positions"].includes(t.id)) },
     { label: "Data", items: tabs.filter(t => ["import"].includes(t.id)) },
     { label: "System", items: tabs.filter(t => ["institutions","payments","notifications","students","google-drive","ai-health","site-manager","settings"].includes(t.id)) },
   ];
@@ -1287,7 +1288,7 @@ function ArticlesList({
     setAiGenerating(true);
     try {
       const { data, error } = await supabase.functions.invoke("content-upgrade", {
-        body: { action: "generate_seo_single", id: editing.id, fields: { meta_title: true, meta_description: true, slug: true } }
+        body: { action: "generate_seo_single", id: editing.id, fields: { meta_title: true, meta_description: true } }
       });
       if (error) throw error;
       if (data?.error) throw new Error(data.error);
@@ -1358,16 +1359,16 @@ function ArticlesList({
       try {
         const { data, error } = await supabase.functions.invoke("content-upgrade", { body: { action: "generate_image", id: art.id } });
         if (error) throw new Error(error.message);
-        const imageDataUrl = data?.image_data_url as string | undefined;
-        if (!imageDataUrl) throw new Error("No image");
+        const picture = data?.image_markdown as string | undefined;
+        if (!picture) throw new Error("No image");
         const contentWithoutTopImage = art.content.replace(/^!\[[^\]]*\]\([^)]+\)\s*\n*/m, "").trimStart();
-        const newContent = `![${art.title}](${imageDataUrl})\n\n${contentWithoutTopImage}`;
+        const newContent = `${picture}\n\n${contentWithoutTopImage}`;
         await supabase.functions.invoke("content-upgrade", { body: { action: "apply", id: art.id, title: art.title, content: newContent } });
       } catch { errors++; }
     }
     setBatchProgress(null);
     setBatchLoading(null);
-    toast({ title: errors === 0 ? `Images generated for ${filteredArticles.length} articles!` : `Done \u2014 ${errors} failed` });
+    toast({ title: errors === 0 ? `Pictures added to ${filteredArticles.length} articles` : `Done \u2014 ${errors} failed` });
     refresh();
   };
 
@@ -2842,7 +2843,7 @@ function BulkCleanupTab({ onEditArticle }: { onEditArticle: (id: string) => void
           <h3 className="font-serif text-lg font-bold text-foreground">Bulk Article Cleanup</h3>
         </div>
         <p className="text-sm text-muted-foreground mb-4">
-          Run cleanup in safe batches. Start with Year 1 using Manual Cleanup (No AI) to avoid AI rate-limit errors.
+          Nothing is deleted. Every change keeps the old text, so it can be undone from the activity log.
         </p>
 
         <div className="mb-3 flex flex-wrap items-center gap-2">
@@ -2868,7 +2869,7 @@ function BulkCleanupTab({ onEditArticle }: { onEditArticle: (id: string) => void
 
           <Button onClick={handleManualCleanup} disabled={anyRunning} variant="default" className="gap-2">
             {manualFixing ? <Loader2 className="h-4 w-4 animate-spin" /> : <Wrench className="h-4 w-4" />}
-            {manualFixing ? "Manual Cleaning..." : "Manual Cleanup (No AI)"}
+            {manualFixing ? "Tidying..." : "Tidy without AI"}
           </Button>
 
           <Button onClick={handleAutoFixAll} disabled={anyRunning} variant="outline" className="gap-2">
@@ -2883,7 +2884,7 @@ function BulkCleanupTab({ onEditArticle }: { onEditArticle: (id: string) => void
 
           <Button onClick={handleAiFixAll} disabled={anyRunning} variant="outline" className="gap-2">
             {aiFixing ? <Loader2 className="h-4 w-4 animate-spin" /> : <Sparkles className="h-4 w-4" />}
-            {aiFixing ? "AI Cleaning..." : "AI Cleanup (Lovable AI)"}
+            {aiFixing ? "Tidying..." : "Tidy with AI"}
           </Button>
         </div>
       </div>
@@ -3180,10 +3181,8 @@ function SeoIndexingTab() {
   const [seoMode, setSeoMode] = useState<"missing" | "all">("missing");
   const [includeUnpublished, setIncludeUnpublished] = useState(true);
   const [seoFields, setSeoFields] = useState({
-    title: true,
     meta_title: true,
     meta_description: true,
-    slug: true,
     og_image_url: true,
   });
   const [generating, setGenerating] = useState(false);
@@ -3207,46 +3206,13 @@ function SeoIndexingTab() {
   const [loadingBatches, setLoadingBatches] = useState(false);
   const [submitting, setSubmitting] = useState<number | null>(null);
   const [copiedBatch, setCopiedBatch] = useState<number | null>(null);
-  const [siteUrlInput, setSiteUrlInput] = useState("https://ompathstudy.com");
-  const [googleApiKey, setGoogleApiKey] = useState("");
   const [contentTypeFilter, setContentTypeFilter] = useState<string>("all");
-  const [loadingConfig, setLoadingConfig] = useState(false);
-  const [savingSiteUrl, setSavingSiteUrl] = useState(false);
 
-  const sitemapUrl = `${siteUrlInput.replace(/\/+$/, "")}/sitemap-dynamic.xml`;
-
-  const syncSiteUrlConfig = async (showToast = false) => {
-    const normalized = siteUrlInput.trim() || "https://ompathstudy.com";
-    const { data, error } = await supabase.functions.invoke("google-indexing", {
-      body: { action: "set_config", site_url: normalized },
-    });
-    if (error) throw new Error(error.message);
-
-    const nextUrl = data?.base_url || normalized;
-    setSiteUrlInput(nextUrl);
-    if (showToast) toast({ title: "Site URL saved" });
-    return nextUrl;
-  };
-
-  const loadSiteUrlConfig = async () => {
-    setLoadingConfig(true);
-    try {
-      const { data, error } = await supabase.functions.invoke("google-indexing", {
-        body: { action: "get_config" },
-      });
-      if (error) throw new Error(error.message);
-      if (data?.base_url) setSiteUrlInput(data.base_url);
-    } catch {
-      // keep local default
-    } finally {
-      setLoadingConfig(false);
-    }
-  };
+  const sitemapUrl = "https://www.ompathstudy.com/sitemap.xml";
 
   const handleLoadSeoArticles = async () => {
     setLoadingArticles(true);
     try {
-      await syncSiteUrlConfig();
       const all: any[] = [];
       let cursor: string | null = null;
       let done = false;
@@ -3258,7 +3224,6 @@ function SeoIndexingTab() {
             action: "list_articles_seo",
             year: seoYear === "All" ? null : seoYear,
             include_unpublished: includeUnpublished,
-            site_url: siteUrlInput,
             batch_size: 150,
             cursor,
           },
@@ -3289,14 +3254,6 @@ function SeoIndexingTab() {
     let cursor: string | null = null;
     let totalUpdated = 0;
 
-    try {
-      await syncSiteUrlConfig();
-    } catch (err: any) {
-      setGenerating(false);
-      toast({ title: "Failed to save site URL", description: err.message, variant: "destructive" });
-      return;
-    }
-
     while (true) {
       try {
         const { data, error } = await supabase.functions.invoke("content-upgrade", {
@@ -3308,7 +3265,7 @@ function SeoIndexingTab() {
             include_all: seoMode === "all",
             include_unpublished: includeUnpublished,
             fields: seoFields,
-            site_url: siteUrlInput,
+           
           },
         });
         if (error) throw new Error(error.message);
@@ -3339,7 +3296,7 @@ function SeoIndexingTab() {
     setUpdatingOne(id);
     try {
       const { data, error } = await supabase.functions.invoke("content-upgrade", {
-        body: { action: "generate_seo_single", id, fields: seoFields, site_url: siteUrlInput },
+        body: { action: "generate_seo_single", id, fields: seoFields },
       });
       if (error) throw new Error(error.message);
       if (data?.error) throw new Error(data.error);
@@ -3355,9 +3312,8 @@ function SeoIndexingTab() {
   const handleLoadBatches = async () => {
     setLoadingBatches(true);
     try {
-      await syncSiteUrlConfig();
       const { data, error } = await supabase.functions.invoke("google-indexing", {
-        body: { action: "list_all_urls", year: seoYear === "All" ? null : seoYear, content_type: contentTypeFilter, site_url: siteUrlInput },
+        body: { action: "list_all_urls", year: seoYear === "All" ? null : seoYear, content_type: contentTypeFilter },
       });
       if (error) throw new Error(error.message);
       setBatches(data?.batches || []);
@@ -3390,26 +3346,17 @@ function SeoIndexingTab() {
       const urls = batch.urls.map((u: any) => u.url);
 
       const { data, error } = await supabase.functions.invoke("google-indexing", {
-        body: { action: "submit_to_google", urls, google_api_key: googleApiKey.trim() || undefined },
+        body: { action: "submit_to_google", urls },
       });
       if (error) throw new Error(error.message);
 
-      if (data?.method === "manual") {
-        await navigator.clipboard.writeText(data.urls_text || "");
-        toast({ title: "URLs copied for manual submission" });
-      } else {
-        toast({ title: `Submitted: ${data?.submitted || 0} URLs, Failed: ${data?.failed || 0}` });
-      }
+      toast({ title: `${data?.submitted || 0} pages sent${data?.failed ? `, ${data.failed} refused` : ""}`, description: data?.note });
     } catch (err: any) {
       toast({ title: "Submission failed", description: err.message, variant: "destructive" });
     } finally {
       setSubmitting(null);
     }
   };
-
-  useEffect(() => {
-    loadSiteUrlConfig();
-  }, []);
 
   useEffect(() => {
     handleLoadSeoArticles();
@@ -3445,35 +3392,10 @@ function SeoIndexingTab() {
           </Button>
         </div>
 
-        <div className="grid gap-2 md:grid-cols-[1fr_auto_1fr]">
-          <Input value={siteUrlInput} onChange={(e) => setSiteUrlInput(e.target.value)} placeholder="https://yourdomain.com" disabled={loadingConfig || savingSiteUrl} />
-          <Button
-            variant="outline"
-            className="gap-2"
-            disabled={loadingConfig || savingSiteUrl}
-            onClick={async () => {
-              setSavingSiteUrl(true);
-              try {
-                await syncSiteUrlConfig(true);
-              } catch (err: any) {
-                toast({ title: "Failed to save site URL", description: err.message, variant: "destructive" });
-              } finally {
-                setSavingSiteUrl(false);
-              }
-            }}
-          >
-            {loadingConfig || savingSiteUrl ? <Loader2 className="h-4 w-4 animate-spin" /> : <Globe className="h-4 w-4" />}
-            {loadingConfig ? "Loading..." : savingSiteUrl ? "Saving..." : "Save URL"}
-          </Button>
-          <Input value={googleApiKey} onChange={(e) => setGoogleApiKey(e.target.value)} placeholder="Google API key (optional for direct submit)" />
-        </div>
-
         <div className="flex flex-wrap gap-3 text-xs text-muted-foreground">
-          <label className="flex items-center gap-1"><input type="checkbox" checked={seoFields.title} onChange={(e) => setSeoFields((p) => ({ ...p, title: e.target.checked }))} /> Title</label>
-          <label className="flex items-center gap-1"><input type="checkbox" checked={seoFields.meta_title} onChange={(e) => setSeoFields((p) => ({ ...p, meta_title: e.target.checked }))} /> Meta title</label>
-          <label className="flex items-center gap-1"><input type="checkbox" checked={seoFields.meta_description} onChange={(e) => setSeoFields((p) => ({ ...p, meta_description: e.target.checked }))} /> Meta description</label>
-          <label className="flex items-center gap-1"><input type="checkbox" checked={seoFields.slug} onChange={(e) => setSeoFields((p) => ({ ...p, slug: e.target.checked }))} /> Slug</label>
-          <label className="flex items-center gap-1"><input type="checkbox" checked={seoFields.og_image_url} onChange={(e) => setSeoFields((p) => ({ ...p, og_image_url: e.target.checked }))} /> Thumbnail URL</label>
+          <label className="flex items-center gap-1"><input type="checkbox" checked={seoFields.meta_title} onChange={(e) => setSeoFields((p) => ({ ...p, meta_title: e.target.checked }))} /> Title for Google</label>
+          <label className="flex items-center gap-1"><input type="checkbox" checked={seoFields.meta_description} onChange={(e) => setSeoFields((p) => ({ ...p, meta_description: e.target.checked }))} /> Description for Google</label>
+          <label className="flex items-center gap-1"><input type="checkbox" checked={seoFields.og_image_url} onChange={(e) => setSeoFields((p) => ({ ...p, og_image_url: e.target.checked }))} /> Share picture</label>
         </div>
 
         <p className="text-xs text-muted-foreground">{seoArticles.length} articles · {completeCount} complete · {seoArticles.length - completeCount} missing fields</p>
@@ -3491,7 +3413,7 @@ function SeoIndexingTab() {
       <div className="rounded-xl border border-border bg-card p-5 space-y-3">
         <div className="flex items-center gap-2">
           <Globe className="h-5 w-5 text-primary" />
-          <h3 className="font-serif text-lg font-bold text-foreground">Google Indexing – All Content</h3>
+          <h3 className="font-serif text-lg font-bold text-foreground">Tell search engines about pages</h3>
         </div>
         <div className="rounded-lg border border-primary/20 bg-primary/5 p-3">
           <p className="text-xs font-semibold text-primary mb-1">Sitemap URL</p>

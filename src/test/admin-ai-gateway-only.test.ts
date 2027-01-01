@@ -35,8 +35,8 @@ describe("admin AI stays inside the Supabase gateway", () => {
     vi.stubGlobal("fetch", fetchMock);
 
     const result = await askJson(messages, { authToken: "test-neon-session", prefer: "groq" });
-    expect(result.error).toContain("Supabase AI gateway (429)");
-    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(result.error).toContain("resting");
+    expect(fetchMock).toHaveBeenCalledTimes(2);
   });
 
   it("requires a valid session before making any AI request", async () => {
@@ -44,18 +44,18 @@ describe("admin AI stays inside the Supabase gateway", () => {
     vi.stubGlobal("fetch", fetchMock);
 
     const result = await askJson(messages, { prefer: "groq" });
-    expect(result.error).toContain("valid session");
+    expect(result.status).toBe(401);
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
   it("rejects a provider mismatch instead of silently accepting cross-provider fallback", async () => {
     const fetchMock = vi.fn(async () => new Response(JSON.stringify({
-      text: '{"ok":true}', providerUsed: "gemini",
+      text: '{"ok":true}', providerUsed: "other",
     }), { status: 200, headers: { "Content-Type": "application/json" } }));
     vi.stubGlobal("fetch", fetchMock);
 
     const result = await askJson(messages, { authToken: "test-neon-session", prefer: "groq" });
-    expect(result.error).toContain("different provider");
-    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(result.detail).toContain("different provider");
+    expect(result.text).toBeUndefined();
   });
 });

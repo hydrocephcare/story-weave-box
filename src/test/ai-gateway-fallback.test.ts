@@ -17,8 +17,8 @@ describe("admin AI gateway failure handling", () => {
       env: { OMPATH_SUPABASE_AI_REQUIRED: "true" },
     });
 
-    expect(result.error).toContain("Supabase AI gateway (503)");
-    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(result.detail).toContain("503");
+    expect(fetchMock).toHaveBeenCalledTimes(2);
     expect(String(fetchMock.mock.calls[0][0])).toBe(gatewayUrl);
   });
 
@@ -33,7 +33,7 @@ describe("admin AI gateway failure handling", () => {
       env: { OMPATH_SUPABASE_AI_REQUIRED: "true" },
     });
 
-    expect(result.error).toContain("Supabase AI gateway (403)");
+    expect(result.status).toBe(403);
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(String(fetchMock.mock.calls[0][0])).toBe(gatewayUrl);
   });
@@ -46,7 +46,7 @@ describe("admin AI gateway failure handling", () => {
       env: { OMPATH_SUPABASE_AI_REQUIRED: "true" }, prefer: "groq",
     });
 
-    expect(result.error).toContain("valid session");
+    expect(result.status).toBe(401);
     expect(fetchMock).not.toHaveBeenCalled();
   });
 });
