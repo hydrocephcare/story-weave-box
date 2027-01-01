@@ -18,7 +18,7 @@ import mergedContent from "./_lib/mergedContent.json";
 import mergedTopics from "./_lib/mergedTopics.json";
 import { handleDataApiCache, handleGuestData } from "./_lib/dataApiCache.ts";
 import { MAIN, SITES, addressOf, elsewhere, onlyHere, rehome, siteOfHost } from "../src/lib/hosts.js";
-import { published } from "./_lib/nextData.js";
+import { groupsSent, published } from "./_lib/nextData.js";
 import { onRequestGet as nextGet, onRequestPost as nextPost } from "./api/pulse.js";
 import { nextSitemap, serverPage } from "../src/next/pages.js";
 import { onRequestGet as storiesMap } from "./stories-sitemap.xml.ts";
@@ -159,7 +159,8 @@ const answer = async (context:PagesContext, here: ReturnType<typeof siteAsked> =
   if (path === "/pulse" || path.startsWith("/opportunities/") || path === "/health-days" || path === "/health-groups" || path === "/add-opportunity") {
     if (!bot) return context.next();
     let list; try { list = await published(context.env, (work: Promise<unknown>) => context.waitUntil?.(work)); } catch { return context.next(); }
-    const page = serverPage(decodeURIComponent(path), list);
+    const groups = path === "/health-groups" ? await groupsSent(context.env, (work: Promise<unknown>) => context.waitUntil?.(work)).catch(() => []) : [];
+    const page = serverPage(decodeURIComponent(path), list, undefined, groups);
     const html = page ? documentHtml(page.title, page.description, page.canonical, page.body, page.image ?? ORIGIN + "/og-default.png", page.schema) : documentHtml("Not listed any more | OmpathPulse", "This opportunity is no longer listed. See what is open now.", addressOf("/pulse"), "<h1>This one is no longer listed</h1><p><a href='/pulse'>See what is open now</a></p>");
     const own = html.replace('content="OmpathStudy"><meta property="og:title"', 'content="OmpathPulse"><meta property="og:title"').replace(/<header>.*?<\/header>/s, `<header><a href="/pulse" style="font-weight:bold;font-size:24px;text-decoration:none">OmpathPulse</a></header>`).replace(/<footer>.*?<\/footer>/s, `<footer><p><a href="/pulse">Everything open now</a> · <a href="/topics">Study notes</a> · <a href="/health">Health</a></p></footer>`);
     return new Response(page?.noindex || !page ? own.replace('content="index,follow', 'content="noindex,follow') : own, { status: page ? 200 : 404, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=60, s-maxage=300", "x-content-type-options": "nosniff", ...(page && !page.noindex ? {} : { "x-robots-tag": "noindex, follow" }) } });

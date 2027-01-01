@@ -13,7 +13,7 @@ const Mark = () => <Link to="/pulse" className="flex shrink-0 items-center gap-2
 export function NextHeader() {
   const { pathname } = useLocation(), { saved } = useMe(), [menu, setMenu] = useState(false);
   useEffect(() => setMenu(false), [pathname]);
-  const savedLink = <Link to="/pulse#saved" className="inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-[0.9375rem] font-semibold hover:bg-foreground/[0.06]"><Bookmark className={cn("h-[1.125rem] w-[1.125rem]", saved.length > 0 && "fill-current")} aria-hidden />{saved.length > 0 && <span className="tabular-nums">{saved.length}</span>}<span className="sr-only">saved</span></Link>;
+  const savedLink = <Link to="/opportunities/mine" className="inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-[0.9375rem] font-semibold hover:bg-foreground/[0.06]"><Bookmark className={cn("h-[1.125rem] w-[1.125rem]", saved.length > 0 && "fill-current")} aria-hidden />{saved.length > 0 && <span className="tabular-nums">{saved.length}</span>}<span className="sr-only">saved</span></Link>;
   return (
     <header className="site-frame sticky top-0 z-40 border-b hx-line bg-background">
       <div className={cn(wrap, "flex h-16 items-center gap-2")}>

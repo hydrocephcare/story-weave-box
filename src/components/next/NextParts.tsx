@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Bookmark, ChevronDown } from "lucide-react";
 import { COUNTRIES, setCountry, useCountry } from "@/health/country";
 import { pictureAt } from "@/components/news/NewsCard";
-import { change, toggleSaved, useMe, type Opportunity } from "@/next/data";
+import { STAGES, change, setStage, toggleSaved, useMe, type Opportunity } from "@/next/data";
 import { COURSES, KINDS, LEVELS, daysTo, isoDay, kindOf, leftLabel, levelsText, nextStep, pathOf, shortDate } from "@/next/rules.js";
 import { countryOf } from "@/health/countries.js";
 import { cn } from "@/lib/utils";
@@ -20,6 +20,12 @@ export function DateLeaf({ iso, className }: { iso: string; className?: string }
 export function SaveButton({ slug, title, className, words }: { slug: string; title: string; className?: string; words?: boolean }) {
   const on = useMe().saved.includes(slug);
   return <button type="button" aria-pressed={on} aria-label={words ? undefined : `${on ? "Remove" : "Save"} ${title}`} onClick={() => toggleSaved(slug)} className={cn("inline-flex h-11 items-center justify-center gap-2 rounded-full font-bold transition-colors", words ? "bg-foreground/[0.07] px-5 hover:bg-foreground/[0.12]" : "w-11 bg-background text-foreground hover:bg-muted", className)}><Bookmark className={cn("h-5 w-5", on && "fill-current text-[#b45309] dark:text-[hsl(var(--highlight))]")} aria-hidden />{words && (on ? "Saved" : "Save")}</button>;
+}
+
+/** The reader notes how far an application is. It is kept on this device. */
+export function StagePicker({ slug, title, className }: { slug: string; title: string; className?: string }) {
+  const now = useMe().stage[slug] ?? "";
+  return <span className={cn("relative inline-flex h-11 items-center rounded-full bg-foreground/[0.07] focus-within:ring-2 focus-within:ring-primary/40", className)}><select aria-label={`Your application: ${title}`} value={now} onChange={(e) => setStage(slug, e.target.value)} className="h-full w-full cursor-pointer appearance-none rounded-full bg-transparent pl-5 pr-10 text-base font-bold outline-none">{STAGES.map(([id, name]) => <option key={id} value={id} className="bg-background text-foreground">{name}</option>)}</select><ChevronDown className="pointer-events-none absolute right-4 h-4 w-4" aria-hidden /></span>;
 }
 
 /** Everything a reader needs to decide, without opening it: what, where, who, cost and the date to act on. */

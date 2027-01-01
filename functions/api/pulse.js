@@ -1,6 +1,8 @@
 // The opportunities of OmpathPulse. Reading: the open ones as data, or as a calendar that a phone subscribes to. Sending: a reader's suggestion, which
 // nobody sees until the daily desk or an administrator has checked it.
-import { linkKey, nextDb, published } from "../_lib/nextData.js";
+import { groupsSent, linkKey, nextDb, published } from "../_lib/nextData.js";
+import { previewOf } from "../_lib/linkPreview.js";
+import { cleanLink, serviceOf, soundsMedical } from "../../src/next/links.js";
 import { calendarEntries, calendarFile, fits, isOpen, matches } from "../../src/next/rules.js";
 
 const json = (body, status = 200, cache = "no-store") => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": cache, "access-control-allow-origin": "*" } });
@@ -8,6 +10,8 @@ const clip = (v, n) => String(v ?? "").replace(/[\u0000-\u0008\u000b-\u001f]/g, 
 
 export async function onRequestGet({ request, env, waitUntil }) {
   const q = new URL(request.url).searchParams;
+  if (q.get("groups")) { try { return json({ list: await groupsSent(env, waitUntil) }, 200, "public, max-age=120"); } catch { return json({ list: [] }); } }
+  if (q.get("link")) { const url = cleanLink(clip(q.get("link"), 500)); return url ? json(await previewOf(url), 200, "public, max-age=3600") : json({ error: "The link is not complete." }, 400); }
   let list; try { list = await published(env, waitUntil); } catch { return json({ error: "Unavailable." }, 503); }
   if (q.get("calendar")) {
     const who = { country: clip(q.get("country"), 2).toUpperCase(), level: clip(q.get("level"), 12), course: clip(q.get("course"), 30) }, topics = clip(q.get("topics"), 200).split(",").filter(Boolean), only = clip(q.get("only"), 3000).split(",").filter(Boolean);
@@ -22,9 +26,21 @@ export async function onRequestGet({ request, env, waitUntil }) {
 export async function onRequestPost({ request, env }) {
   let b; try { b = await request.json(); } catch { return json({ error: "Not readable." }, 400); }
   if (b?.website) return json({ ok: true }); // a field people never see; only programs fill it in
-  const title = clip(b?.title, 140), url = clip(b?.url, 500), text = clip(b?.text, 3000), closes = clip(b?.closes, 10), poster = clip(b?.organiser, 120);
+  const title = clip(b?.title, 140), url = cleanLink(clip(b?.url, 500)), text = clip(b?.text, 3000), closes = clip(b?.closes, 10), poster = clip(b?.organiser, 120);
   if (title.length < 6) return json({ error: "Write the name of the event or opportunity." }, 400);
-  if (url && !/^https?:\/\/[^\s/]+\.[^\s]+$/i.test(url)) return json({ error: "The link is not complete. It begins with https://" }, 400);
+  if (clip(b?.url, 500) && !url) return json({ error: "The link is not complete. It begins with https://" }, 400);
+  if (b?.kind === "group") {
+    if (!url) return json({ error: "Add the link people use to join." }, 400);
+    const seen = await previewOf(url).catch(() => ({}));
+    if (!soundsMedical(title, text, seen.title, seen.text)) return json({ error: "We list health and medical groups only. Say in a few words what it is about and who it is for." }, 400);
+    try {
+      const db = nextDb(env), key = linkKey(url);
+      const [{ n }] = await db`SELECT count(*)::int AS n FROM public.health_groups WHERE status = 'pending' AND created_at > now() - interval '1 day'`;
+      if (n >= 60) return json({ error: "Many were sent today. Please try again tomorrow." }, 429);
+      const made = await db`INSERT INTO public.health_groups (slug, name, about, platform, url, link_key, note) VALUES (${`sent-${crypto.randomUUID().slice(0, 13)}`}, ${title}, ${text.slice(0, 600)}, ${serviceOf(url).id}, ${url}, ${key}, ${clip([seen.title, seen.text].filter(Boolean).join(" | "), 400)}) ON CONFLICT DO NOTHING RETURNING id`;
+      return json({ ok: true, ...(made.length ? {} : { known: "group" }) });
+    } catch { return json({ error: "It could not be saved. Please try again in a minute." }, 503); }
+  }
   if (!url && text.length < 40) return json({ error: "Add a link, or paste the whole message." }, 400);
   if (closes && !/^20\d\d-\d\d-\d\d$/.test(closes)) return json({ error: "The date is not readable." }, 400);
   try {

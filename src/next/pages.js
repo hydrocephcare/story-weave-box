@@ -40,7 +40,7 @@ const links = (list) => `<p>${list.map(([to, name]) => `<a href="${to}">${html(n
 const lists = links([...KINDS.map((k) => [`/opportunities/${k.slug}`, k.many]), ...COURSES.map((c) => [`/opportunities/for-${c.id}`, c.name]), ...TOPICS.map((t) => [`/opportunities/in-${t.id}`, t.name]), ["/opportunities/kenya", "Kenya"], ["/health-days", "World health days"], ["/health-groups", "Groups to join"], ["/add-opportunity", "Add an opportunity"]]);
 
 /** A finished page for an address, or null when there is none. `list` holds everything published, closed ones too. */
-export function serverPage(path, list, today = isoDay()) {
+export function serverPage(path, list, today = isoDay(), groups = []) {
   const page = (meta, body, more = {}) => ({ status: 200, canonical: siteAddress(path), ...meta, body: `<main>${body}</main>`, ...more });
   const open = list.filter((o) => isOpen(o, today));
   if (path === "/pulse") {
@@ -48,10 +48,11 @@ export function serverPage(path, list, today = isoDay()) {
     return page(FIXED[path], `<h1>Opportunities and events for health students and graduates</h1><p>${html(FIXED[path].description)}</p><h2>In Kenya</h2><ul>${home.map((o) => line(o, today)).join("")}</ul><h2>Abroad and online</h2><ul>${away.map((o) => line(o, today)).join("")}</ul><h2>World health days coming up</h2><ul>${comingDays(today, 6).map((d) => `<li>${longDate(d.on)}: ${html(d.name)}. ${html(d.about)}</li>`).join("")}</ul><h2>Browse</h2>${lists}`, { schema: { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", name: "OmpathPulse", alternateName: "Ompath Pulse", url: `${NEXT}/` }, { "@type": "ItemList", itemListElement: [...home, ...away].slice(0, 30).map((o, i) => ({ "@type": "ListItem", position: i + 1, url: siteAddress(pathOf(o)), name: o.title })) }] } });
   }
   if (path === "/health-days") return page(FIXED[path], `<h1>World health days</h1><ul>${comingDays(today).map((d) => `<li id="${d.id}"><strong>${longDate(d.on)}: ${html(d.name)}</strong>. ${html(d.about)} <a href="${html(d.url)}">${html(d.by)}</a></li>`).join("")}</ul>${lists}`);
-  if (path === "/health-groups") return page(FIXED[path], `<h1>Associations for health students and graduates</h1>${GROUPS.map((g) => `<h2>${html(g.name)}</h2><p>${html(g.about)} Who can join: ${html(g.who)}. Cost: ${html(g.cost)}. <a href="${html(g.url)}">Join</a></p>`).join("")}${lists}`);
+  if (path === "/health-groups") return page(FIXED[path], `<h1>Associations for health students and graduates</h1>${[...GROUPS, ...groups].map((g) => `<h2>${html(g.name)}</h2><p>${html(g.about)}${g.who ? ` Who can join: ${html(g.who)}.` : ""}${g.cost ? ` Cost: ${html(g.cost)}.` : ""} <a href="${html(g.url)}">Join</a></p>`).join("")}${lists}`);
   if (path === "/add-opportunity") return page(FIXED[path], `<h1>Add an event or opportunity</h1><p>${html(FIXED[path].description)}</p>${lists}`);
   if (!path.startsWith("/opportunities/")) return null;
   const slug = path.slice("/opportunities/".length), l = listAt(slug);
+  if (slug === "mine") return page({ title: "Your Applications | OmpathPulse", description: "Everything you saved on OmpathPulse, with the next date of each and how far your application is. It is kept on your own device." }, `<h1>Your applications</h1>${lists}`, { noindex: true });
   if (l) {
     const found = arrange(open.filter((o) => inList(o, l)), l.who ?? {}, today), all = [...found.home, ...found.away];
     return page(listMeta(l), `<h1>${html(l.title)}</h1><p>${html(l.lead)}</p>${all.length ? `<ul>${all.map((o) => line(o, today)).join("")}</ul>` : "<p>Nothing is open here today.</p>"}${lists}`, { noindex: all.length === 0 });

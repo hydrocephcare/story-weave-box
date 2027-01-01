@@ -1,4 +1,4 @@
-// Associations a health student or graduate can join. Every address was opened on 31 Dec 2026 or belongs to the organisation's own site.
+// Associations a health student or graduate can join. Every website here was opened on 31 Dec 2026 or 1 Jan 2027; pages on LinkedIn are named by the associations themselves.
 /** [name, who, country ("" is worldwide), who can join, cost, address, courses] */
 export const GROUPS = [
   ["Kenya Medical Practitioners, Pharmacists and Dentists Union (KMPDU)", "The union of doctors, pharmacists and dentists. Interns can join.", "KE", "Interns and qualified", "KSh 1,000 to join, then KSh 3,000 a month", "https://kmpdu.org/join-us/", ["medicine", "pharmacy", "dentistry"]],
@@ -10,4 +10,28 @@ export const GROUPS = [
   ["SCOPH at Kenyatta University", "Medical students who work on public health: outreach, screening and awareness days.", "KE", "Students of the university", "See their page", "https://scoph.vercel.app/about", ["medicine", "public-health"]],
   ["International Federation of Medical Students' Associations (IFMSA)", "Medical students of the whole world, with exchanges, meetings and training. You join through your national association.", "", "Medical students", "Free through your national association", "https://ifmsa.org/", ["medicine"]],
   ["International Student Surgical Network (InciSioN)", "Students and young doctors who want safe surgery for everyone, with national groups to join.", "", "Students, residents and young doctors", "See their page", "https://incisionetwork.org/national-working-groups/", ["medicine"]],
+  // Kenya: the associations of the universities
+  ["MKUMSA, Mount Kenya University", "Medical students of Mount Kenya University: seven committees, clubs, study guides, events and a Med Code community for those who like technology.", "KE", "Medical students of the university", "See their page", "https://www.mkumsa.org/", ["medicine"]],
+  ["AMSUN, University of Nairobi", "The association of medical students of the University of Nairobi. Its page on LinkedIn carries its activities.", "KE", "Medical students of the university", "See their page", "https://www.linkedin.com/company/amsunuonbi/", ["medicine"]],
+  ["JKUSMA, JKUAT", "Medical students of Jomo Kenyatta University of Agriculture and Technology.", "KE", "Medical students of the university", "See their page", "https://ke.linkedin.com/company/jomo-kenyatta-university-students-medical-association-jkusma", ["medicine"]],
+  ["University of Nairobi health student associations", "One page with all of them: pharmacy (NUPSA), dentistry (NUDSA), nursing (NUNSA), laboratory science (AMELSTUN), biochemistry, the First Aid Club and more.", "KE", "Health students of the university", "See their page", "https://healthsciences.uonbi.ac.ke/basic-page/student-organizations", ["pharmacy", "nursing", "laboratory", "dentistry", "medicine"]],
+  ["NUDSA, dental students in Nairobi", "The association of dental students of the University of Nairobi.", "KE", "Dental students", "See their page", "https://dental.uonbi.ac.ke/students-organizations", ["dentistry"]],
+  ["KUPSA, Kabarak University", "Pharmacy students of Kabarak University.", "KE", "Pharmacy students of the university", "See their page", "https://www.kabarak.ac.ke/kupsa", ["pharmacy"]],
+  ["MUMeLSA, Meru University", "Medical laboratory students of Meru University of Science and Technology.", "KE", "Laboratory students of the university", "See their page", "https://www.must.ac.ke/mumelsa/", ["laboratory"]],
+  ["KENDSA, nutrition and dietetics students", "The national association of students of nutrition and dietetics.", "KE", "Nutrition students", "See their page", "https://ke.linkedin.com/company/kenya-nutrition-and-dietetics-students-association-kendsa", ["nutrition"]],
+  // Kenya: open to every health course
+  ["Kenya Healthcare Students' Summit (KEHSS)", "Brings medicine, pharmacy, nursing, dentistry, radiography, nutrition and public health students together in one yearly meeting.", "KE", "Every health student", "See their page", "https://ke.linkedin.com/company/kehss", []],
+  ["Youth4Afya", "Young health professionals and nine youth organisations who work on health policy, leadership and jobs, led by the Kenya Medical Association.", "KE", "Students and young professionals", "See their page", "https://www.kma.co.ke/kma-events/youth4afya", []],
+  ["Kenya Red Cross Society", "Volunteering, first aid, emergency response and community health in every county.", "KE", "Everyone", "See their page", "https://www.redcross.or.ke/", []],
+  ["Amref Health Africa volunteers", "Volunteer and internship places in community health programmes.", "KE", "Students and graduates", "Free", "https://amref.org/kenya/volunteer/", []],
+  ["KEMRI attachments and internships", "Research attachments, internships and training in the national medical research institute.", "KE", "Students and graduates", "See their page", "https://www.kemri.go.ke/careers", []],
+  ["KEMRI-Wellcome Trust", "Research training from attachment to PhD, in Kilifi and Nairobi.", "KE", "Students and graduates", "Free", "https://kemri-wellcome.org/join-us/", []],
+  ["Christian Health Association of Kenya (CHAK)", "Faith-based hospitals across the country, which also prepare final-year students for internship.", "KE", "Students and professionals", "See their page", "https://www.chak.or.ke/", []],
+  // Africa and the world
+  ["Federation of African Medical Students' Associations (FAMSA)", "Exchanges, regional meetings and student research across Africa.", "", "Medical students in Africa", "Through your national association", "https://famsanet.org/", ["medicine"]],
+  ["FAMSA exchanges (SCOPE)", "Where the exchange committee shares its WhatsApp, Telegram and other channels.", "", "Medical students in Africa", "Free to follow", "https://linktr.ee/famsa.scope", ["medicine"]],
+  ["Africa Public Health Student Network (AfricaPHSN)", "Young people in public health, medicine and related courses: research, advocacy and teaching.", "", "Every health student", "See their page", "https://ke.linkedin.com/company/africaphsn", ["public-health", "medicine"]],
+  ["Y-ACT, Youth in Action", "Young leaders who work on health and gender policy in Africa, with a page of open calls.", "", "Young people aged 18 to 35", "Free", "https://yactmovement.org/opportunities/", []],
+  ["IFMSA exchanges in Kenya", "What an exchange in Kenya asks for and when to apply, for medical, biomedical and pre-medical students.", "", "Medical students", "See their page", "https://exchange.ifmsa.org/exchange-conditions/score/view/114", ["medicine"]],
+  ["WHO internships", "Work with the World Health Organization for some months, with a living allowance.", "", "Students and new graduates", "Paid", "https://www.who.int/careers/internship-programme", []],
 ].map(([name, about, country, who, cost, url, courses]) => ({ name, about, country, who, cost, url, courses }));

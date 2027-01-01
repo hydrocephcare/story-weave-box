@@ -2,16 +2,17 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowUpRight, Bell, CalendarPlus, Check, Download, X } from "lucide-react";
 import { wrap } from "@/components/next/NextFrame";
-import { Card, H2, Photo, Row, SaveButton, Waiting, placeOf } from "@/components/next/NextParts";
+import { Card, H2, Photo, Row, SaveButton, StagePicker, Waiting, placeOf } from "@/components/next/NextParts";
 import ShareButton from "@/components/ShareButton";
 import { ContactButtons } from "@/components/health/ContactBox";
 import { useNews } from "@/lib/news";
 import { NewsTile } from "@/components/news/NewsCard";
 import { addReminder, downloadIcs } from "@/lib/reminders";
 import { useCountry } from "@/health/country";
-import { useOne, useOpen, useWho, type Opportunity } from "@/next/data";
+import { useMe, useOne, useOpen, useWho, type Opportunity } from "@/next/data";
 import { cardOf, listMeta, metaOf, siteAddress } from "@/next/pages.js";
 import { COURSES, KINDS, TOPICS, arrange, calendarEntries, calendarFile, coursesText, dateRange, daysTo, fits, googleCalendar, inList, isOpen, isoDay, kindOf, leftLabel, levelsText, listAt, longDate, nextStep, openToText, pathOf, topicName } from "@/next/rules.js";
+import MySaved from "@/pages/next/MySaved";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
@@ -49,7 +50,7 @@ function Remind({ o }: { o: Opportunity }) {
 }
 
 function OnePage({ o }: { o: Opportunity }) {
-  const today = isoDay(), who = useWho(), { list } = useOpen(), news = useNews(200), open = isOpen(o, today), step = nextStep(o, today), verdict = fits(o, who), kind = kindOf(o.kind), d = o.details ?? {}, url = siteAddress(pathOf(o)), entries = calendarEntries(o, today);
+  const today = isoDay(), who = useWho(), mine = useMe().saved.includes(o.slug), { list } = useOpen(), news = useNews(200), open = isOpen(o, today), step = nextStep(o, today), verdict = fits(o, who), kind = kindOf(o.kind), d = o.details ?? {}, url = siteAddress(pathOf(o)), entries = calendarEntries(o, today);
   useEffect(() => { updateMetaTags({ ...metaOf(o, today), url: `${SITE_URL}${pathOf(o)}`, image: cardOf(o), type: "article" }); noindex(!open); return () => noindex(false); }, [o, today, open]);
   const alike = (arrange((list ?? []).filter((x) => x.slug !== o.slug && fits(x, who).ok && (x.kind === o.kind || x.topics.some((t) => o.topics.includes(t)))), {}, today).away as Opportunity[]).slice(0, 3);
   const words = o.topics.map((t) => topicName(t).split(" ")[0].toLowerCase()).filter((w) => w.length > 5), stories = (news ?? []).filter((n) => words.some((w) => n.title.toLowerCase().includes(w))).slice(0, 3);
@@ -79,6 +80,7 @@ function OnePage({ o }: { o: Opportunity }) {
               {entries[0] && <a href={googleCalendar(entries[0])} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-foreground/[0.07] px-5 font-bold hover:bg-foreground/[0.12]"><CalendarPlus className="h-5 w-5" aria-hidden />Google Calendar</a>}
               <div className="grid grid-cols-2 gap-2.5"><button type="button" onClick={() => downloadIcs(o.slug, calendarFile(entries))} className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-foreground/[0.07] px-4 font-bold hover:bg-foreground/[0.12]"><Download className="h-5 w-5" aria-hidden />iPhone</button><SaveButton slug={o.slug} title={o.title} words /></div>
               <Remind o={o} /></div>}
+            {mine && <div className="mt-5 border-t hx-line pt-4"><p className="flex items-baseline justify-between gap-3 text-base font-semibold">Your application<Link to="/opportunities/mine" className="text-[0.9375rem] font-bold text-primary hover:underline">See all</Link></p><StagePicker slug={o.slug} title={o.title} className="mt-2 w-full" /></div>}
             <div className="mt-2.5 [&>div]:block"><ShareButton url={url} title={o.title} text={`${o.title}. ${step ? `${step.label} ${longDate(step.date)}.` : ""}`} className="h-11 w-full justify-center !text-base" /></div>
           </div>
           {times.length > 0 && <section className="mt-7 px-1"><h2 className="hx text-[1.2rem]">Dates</h2><ol className="mt-4 border-l-2 border-foreground/15">{times.map((t) => { const past = t.date < today, now = step?.date === t.date; return <li key={t.label + t.date} className={cn("relative pb-5 pl-6 last:pb-0", past && "text-foreground/50")}><span aria-hidden className={cn("absolute -left-[7px] top-1.5 h-3 w-3 rounded-full", now ? "bg-[hsl(var(--highlight))]" : past ? "bg-foreground/25" : "bg-foreground")} /><span className="block text-base font-bold">{longDate(t.date)}</span><span className="block text-base">{t.label}{past && ", passed"}</span></li>; })}</ol></section>}
@@ -101,5 +103,6 @@ function Fetch({ slug }: { slug: string }) {
 /** /opportunities/<address>: a list (scholarships, for-nursing, kenya) or one opportunity. */
 export default function OpportunityPage() {
   const { slug = "" } = useParams(), l = listAt(slug) as List | null;
+  if (slug === "mine") return <MySaved />;
   return l ? <ListPage key={slug} l={l} /> : <Fetch key={slug} slug={slug} />;
 }

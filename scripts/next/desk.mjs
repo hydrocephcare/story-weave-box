@@ -30,13 +30,19 @@ async function open(url) {
 }
 
 if (process.argv.includes("--launch")) { note(`Added ${(await maintenanceRequest("next-launch")).added} checked by hand.`); process.exit(0); }
+const sentOnly = process.argv.includes("--sent");
+if (!look) {
+  const waiting = await maintenanceRequest("next-sent");
+  if (waiting.groups) for (const line of (await maintenanceRequest("next-groups")).done) note(line);
+  if (sentOnly && !waiting.opportunities) { note("Nothing else was sent."); process.exit(0); }
+}
 const { rows = [] } = await maintenanceRequest("next-known").catch((e) => { if (look) { note(`Known list: ${e.message}`); return {}; } throw e; });
 const used = new Set(rows.map((r) => r.picture).filter(Boolean)), items = [];
 // six at a time, and once more for one that did not answer: all at once, the last ones were never reached
-const results = Array(SOURCES.length); let at = 0;
+const SITES = sentOnly ? [] : SOURCES, results = Array(SITES.length); let at = 0;
 await Promise.all(Array.from({ length: 6 }, async () => {
-  while (at < SOURCES.length) {
-    const i = at++, s = SOURCES[i];
+  while (at < SITES.length) {
+    const i = at++, s = SITES[i];
     for (let go = 0; go < 2; go++) {
       try { results[i] = [s, await read(s)]; break; } catch (e) { results[i] = [s, [], String(e.cause?.code || e.message).slice(0, 60)]; if (/HTTP 4/.test(e.message)) break; await new Promise((r) => setTimeout(r, 2500)); }
     }
@@ -47,7 +53,8 @@ note(`${results.filter(([, l]) => l.length).length} of ${SOURCES.length} sites g
 const jobs = choose(items, rows.flatMap((r) => [r.link_key]).filter(Boolean), { most: look ? 40 : MOST });
 if (look) { for (const j of jobs) note(`  ${j.score} ${j.name}: ${j.title.slice(0, 110)} ${j.url}`); process.exit(0); }
 
-async function picture(row) { const [p] = await findPictures([row.picture, row.place.split(",").pop().trim() && `${row.place.split(",").pop().trim()} city`].filter(Boolean), used, { wait: 1500 }).catch(() => []); return p ?? null; }
+const USUAL = { conference: "medical conference audience", hackathon: "students computer workshop", scholarship: "university graduation ceremony", fellowship: "research laboratory scientist", job: "hospital health workers", volunteer: "medical camp community health", course: "medical training simulation", competition: "student poster presentation", exchange: "university students campus", grant: "medical research laboratory" };
+async function picture(row) { const [p] = await findPictures([row.picture, row.place.split(",").pop().trim() && `${row.place.split(",").pop().trim()} city`, USUAL[row.kind] ?? "medical students"].filter(Boolean), used, { wait: 1500 }).catch(() => []); return p ?? null; }
 async function handle(job, page) {
   const answer = await maintenanceRequest("next-read", { title: job.title, url: job.url, text: page.text, links: page.links });
   if (!answer.row) { await maintenanceRequest("next-skip", { id: job.id, url: job.url, title: job.title, note: answer.reason }); return note(`Left out, ${job.title.slice(0, 90)}: ${answer.reason}`); }
@@ -56,7 +63,7 @@ async function handle(job, page) {
 }
 
 // 1. those that are open: still there, still the same dates
-const due = rows.filter((r) => r.status === "published" && isOpen(r) && Date.now() - Date.parse(r.checked_at) > 3 * DAY).sort((a, b) => Date.parse(a.checked_at) - Date.parse(b.checked_at)).slice(0, 40);
+const due = sentOnly ? [] : rows.filter((r) => r.status === "published" && isOpen(r) && Date.now() - Date.parse(r.checked_at) > 3 * DAY).sort((a, b) => Date.parse(a.checked_at) - Date.parse(b.checked_at)).slice(0, 40);
 let reread = 0;
 for (const r of due) {
   try {

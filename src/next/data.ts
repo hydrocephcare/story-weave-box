@@ -39,8 +39,8 @@ export function useOne(slug: string): Opportunity | null | undefined {
 }
 
 // ---------- what this reader told us, kept on the device only ----------
-type Me = { level: string; course: string; topics: string[]; saved: string[]; seen: string[] };
-const KEY = "ompath_next_v1", EVENT = "ompath:next", NOBODY: Me = { level: "", course: "", topics: [], saved: [], seen: [] };
+type Me = { level: string; course: string; topics: string[]; saved: string[]; seen: string[]; stage: Record<string, string> };
+const KEY = "ompath_next_v1", EVENT = "ompath:next", NOBODY: Me = { level: "", course: "", topics: [], saved: [], seen: [], stage: {} };
 let me: Me | null = null;
 const read = (): Me => { if (me) return me; try { me = { ...NOBODY, ...JSON.parse(localStorage.getItem(KEY) ?? "{}") }; } catch { me = NOBODY; } return me!; };
 export function change(part: Partial<Me>) { me = { ...read(), ...part }; try { localStorage.setItem(KEY, JSON.stringify(me)); } catch { /* kept for this visit */ } window.dispatchEvent(new Event(EVENT)); }
@@ -48,7 +48,24 @@ const subscribe = (done: () => void) => { window.addEventListener(EVENT, done); 
 export const useMe = (): Me => useSyncExternalStore(subscribe, read, () => NOBODY);
 export function useWho(): Who { const m = useMe(), c = useCountry(); return useMemo(() => ({ country: c.id, level: m.level, course: m.course }), [c.id, m.level, m.course]); }
 const flip = (list: string[], x: string) => (list.includes(x) ? list.filter((y) => y !== x) : [...list, x]);
-export const toggleSaved = (slug: string) => change({ saved: flip(read().saved, slug).slice(-300) });
+export const toggleSaved = (slug: string) => { const { [slug]: _, ...stage } = read().stage, on = read().saved.includes(slug); change({ saved: flip(read().saved, slug).slice(-300), ...(on ? { stage } : {}) }); };
+/** How far an application is. The first is what every saved one starts as. */
+export const STAGES = [["", "To do"], ["started", "In progress"], ["sent", "Sent"], ["interview", "Interview"], ["accepted", "Accepted"], ["no", "Not this time"]] as const;
+export function setStage(slug: string, id: string) { const m = read(), { [slug]: _, ...rest } = m.stage; change({ stage: id ? { ...rest, [slug]: id } : rest, saved: m.saved.includes(slug) ? m.saved : [...m.saved, slug].slice(-300) }); }
+/** What was saved, the closed ones too. null while it loads. */
+export function useSaved(): Opportunity[] | null {
+  const key = useMe().saved.join(","), [list, setList] = useState<Opportunity[] | null>(null);
+  useEffect(() => {
+    let on = true;
+    void (async () => {
+      const open = await loadOpen().catch(() => [] as Opportunity[]), slugs = key.split(",").filter(Boolean);
+      const all = await Promise.all(slugs.map(async (s) => open.find((o) => o.slug === s) ?? (await fetch(`/api/pulse?slug=${encodeURIComponent(s)}`).then((r) => (r.ok ? r.json() : null)).catch(() => null))?.one));
+      if (on) setList(all.filter(Boolean) as Opportunity[]);
+    })();
+    return () => { on = false; };
+  }, [key]);
+  return list;
+}
 export const toggleTopic = (id: string) => change({ topics: flip(read().topics, id) });
 /** The address a calendar program follows: new dates arrive in it by themselves. */
 export function calendarFeed(q: { who: Who; topics?: string[]; only?: string[] }) {
