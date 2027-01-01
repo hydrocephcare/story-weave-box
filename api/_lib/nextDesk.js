@@ -77,7 +77,7 @@ export function checked(raw, { text, links = [], url, today = isoDay() }) {
   if (daysTo(o.closes_on || o.starts_on, today) > 540) return no("too far away");
   if (!o.open_to.length) o.open_to = ["world"];
   const known = new Set([url, ...links.map((l) => l.url)].map(linkKey)), apply = String(a.apply_url ?? "").trim();
-  o.apply_url = /^https?:\/\//.test(apply) && known.has(linkKey(apply)) ? apply : url;
+  o.apply_url = /^https?:\/\//.test(apply) && known.has(linkKey(apply)) && !(new URL(apply).pathname === "/" && !new URL(apply).search && url && HOST(url) === HOST(apply)) ? apply : url; // the advert itself, not the front page it stands on
   if (BLOCKED.test(HOST(o.apply_url)) || BLOCKED.test(HOST(url))) return no("a site we do not send readers to");
   return { row: o };
 }

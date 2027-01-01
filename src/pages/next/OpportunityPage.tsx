@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowUpRight, Bell, CalendarPlus, Check, Download, X } from "lucide-react";
 import { wrap } from "@/components/next/NextFrame";
-import { Card, H2, Photo, Row, SaveButton, StagePicker, Waiting, placeOf } from "@/components/next/NextParts";
+import { Card, H2, Photo, Row, SaveButton, StagePicker, Waiting, captionOf, placeOf } from "@/components/next/NextParts";
 import ShareButton from "@/components/ShareButton";
 import { ContactButtons } from "@/components/health/ContactBox";
 import { useNews } from "@/lib/news";
@@ -57,7 +57,7 @@ function OnePage({ o }: { o: Opportunity }) {
   const times = [...(o.opens_on ? [{ label: "Opens", date: o.opens_on }] : []), ...o.dates, ...(o.closes_on && !o.dates.some((x) => x.date === o.closes_on) ? [{ label: o.starts_on ? "Registration closes" : "Applications close", date: o.closes_on }] : []), ...(o.starts_on ? [{ label: o.ends_on && o.ends_on !== o.starts_on ? "First day" : "The day", date: o.starts_on }] : []), ...(o.ends_on && o.ends_on !== o.starts_on ? [{ label: "Last day", date: o.ends_on }] : [])].sort((a, b) => a.date.localeCompare(b.date));
   const known = Boolean(who.country || who.level || who.course), applyWords = step && /abstract/i.test(step.label) ? "Open" : o.kind === "job" || !o.starts_on ? "Apply" : "Register";
   const apply = open && <a href={o.apply_url} target="_blank" rel="noopener noreferrer" className="inline-flex h-[3.25rem] w-full items-center justify-center gap-2 rounded-full bg-[hsl(var(--highlight))] px-6 text-[1.0625rem] font-bold text-slate-900 hover:brightness-105">{applyWords === "Open" ? "Open their page" : `${applyWords} on their page`}<ArrowUpRight className="h-5 w-5" aria-hidden /></a>;
-  const facts = [["Who", levelsText(o)], ["Course", coursesText(o)], ["From", openToText(o)], ["When", o.starts_on ? dateRange(o.starts_on, o.ends_on) : ""], ["Where", placeOf(o) + (o.online && !/online/i.test(o.place) ? ", or online" : "")], ["Cost", o.cost], ["By", o.organiser]].filter(([, v]) => v);
+  const facts = [["Who", levelsText(o)], ["Course", coursesText(o)], ["From", openToText(o)], ["When", o.starts_on ? dateRange(o.starts_on, o.ends_on) : ""], ["Where", placeOf(o) + (o.online && !/online/i.test(o.place) ? ", or online" : "")], ["Cost", o.cost || "Not stated, see their page"], ["By", o.organiser]].filter(([, v]) => v);
   return (
     <article className={cn(wrap, "pb-28 pt-6 sm:pt-9 lg:pb-20")}>
       <nav aria-label="You are here" className="flex flex-wrap gap-x-2 text-[0.9375rem] text-foreground/65"><Link to="/pulse" className="font-semibold hover:text-primary hover:underline">OmpathPulse</Link><span aria-hidden>/</span><Link to={`/opportunities/${kind.slug}`} className="font-semibold hover:text-primary hover:underline">{kind.many}</Link></nav>
@@ -65,7 +65,7 @@ function OnePage({ o }: { o: Opportunity }) {
       <p className="mt-4 max-w-3xl text-[1.125rem] leading-relaxed text-foreground/80 sm:text-[1.25rem]">{o.summary}</p>
       <div className="mt-8 grid gap-x-14 gap-y-10 lg:grid-cols-[minmax(0,1fr)_21.5rem]">
         <div className="min-w-0">
-          {o.image && <figure><Photo o={o} width={960} className="aspect-[16/9] w-full rounded-[1.75rem]" /><figcaption className="mt-2 text-[0.8125rem] text-foreground/55">{o.image.caption}{o.image.credit && <>. Photo: <a href={o.image.page} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{o.image.credit}</a></>}</figcaption></figure>}
+          {o.image && <figure><Photo o={o} width={960} className="aspect-[16/9] w-full rounded-[1.75rem]" /><figcaption className="mt-2 text-[0.8125rem] text-foreground/55">{captionOf(o) && `${captionOf(o)}. `}{o.image.credit && <>Photo: <a href={o.image.page} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{o.image.credit}</a></>}</figcaption></figure>}
           <dl className="mt-8 grid gap-x-10 sm:grid-cols-2">{facts.map(([k, v]) => <div key={k} className="flex gap-4 border-b hx-line py-3.5"><dt className="w-16 shrink-0 text-base text-foreground/60">{k}</dt><dd className="text-[1.0625rem] font-semibold leading-snug">{v}</dd></div>)}</dl>
           <div className="mt-10 space-y-4 text-[1.0938rem] leading-[1.75]">{(d.about ?? []).map((p) => <p key={p}>{p}</p>)}</div>
           {(d.get?.length ?? 0) > 0 && <section className="mt-10"><h2 className={H2}>What you get</h2><ul className="mt-4 space-y-2.5">{d.get!.map((x) => <li key={x} className="flex gap-3 text-[1.0938rem] leading-relaxed"><Check className="mt-1 h-5 w-5 shrink-0 text-primary" aria-hidden />{x}</li>)}</ul></section>}
