@@ -35,11 +35,14 @@ export interface SearchFilters {
   includeStories?: boolean;
 }
 
+/** The start of this hour: a request with the exact second in it would have a new address each time, and no copy of its answer could be used. */
+const thisHour = () => `${new Date().toISOString().slice(0, 13)}:00:00.000Z`;
 let aliasCache: { at: number; rows: { canonical_term: string; alias: string }[] } | null = null;
 
 async function getAliases() {
   if (aliasCache && Date.now() - aliasCache.at < 10 * 60 * 1000) return aliasCache.rows;
   const { data } = await supabase.from("search_aliases").select("canonical_term, alias").eq("approved", true);
+  if (!data) return [];
   aliasCache = { at: Date.now(), rows: (data || []) as { canonical_term: string; alias: string }[] };
   return aliasCache.rows;
 }
@@ -48,7 +51,8 @@ async function getAliases() {
 export async function expandQuery(query: string): Promise<{ terms: string[]; related: string[] }> {
   const q = query.trim().toLowerCase();
   if (!q) return { terms: [], related: [] };
-  const rows = await getAliases();
+  // other names help, but the search never waits long for them
+  const rows = await Promise.race([getAliases().catch(() => []), new Promise<{ canonical_term: string; alias: string }[]>((r) => setTimeout(() => r([]), 1500))]);
   const terms = new Set<string>([q]);
   const related = new Set<string>();
 
@@ -114,7 +118,7 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
       ].join(",")
     : null;
 
-  const recentSince = new Date(Date.now() - 60 * 86400000).toISOString();
+  const recentSince = `${new Date(Date.now() - 60 * 86400000).toISOString().slice(0, 10)}T00:00:00.000Z`;
 
   let articleQ = supabase
     .from("articles")
@@ -124,7 +128,7 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
     .eq("published", true)
     .is("deleted_at", null)
     .eq("password_protected", false)
-    .or("scheduled_at.is.null,scheduled_at.lte." + new Date().toISOString())
+    .or("scheduled_at.is.null,scheduled_at.lte." + thisHour())
     .or(orIlike(["title", "meta_description", "category", "unit", "university"], terms))
     .limit(40);
   if (yearScope) articleQ = articleQ.or(yearScope);
@@ -179,7 +183,7 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
         .eq("published", true)
         .is("deleted_at", null)
         .eq("password_protected", false)
-        .or("scheduled_at.is.null,scheduled_at.lte." + new Date().toISOString())
+        .or("scheduled_at.is.null,scheduled_at.lte." + thisHour())
         .or(orIlike(["title", "category"], terms))
         .limit(10)
     : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string | null; updated_at: string | null }[] });
