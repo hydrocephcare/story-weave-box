@@ -181,6 +181,13 @@ const answer = async (context:PagesContext, here: ReturnType<typeof siteAsked> =
       }
       // not built: fall through to the database-backed crawler page below
     } else if (!bot || url.searchParams.has("write") || isPrerenderedStaticPath(path) || path.startsWith("/api/") || path.startsWith("/assets/") || /\.(xml|txt|json|js|css|png|jpe?g|webp|svg|ico|woff2?|html)$/i.test(path) || path.startsWith("/google")) return context.next();
+    // a short or other name of a topic (hiv, af) has no page of its own: crawlers are sent to the topic, as readers are
+    const other = /^\/topic\/([^/]+)$/.exec(path)?.[1];
+    if (other && context.env.ASSETS) {
+      const names: Record<string, string> = await context.env.ASSETS.fetch(new URL("/topics/aliases.json", request.url)).then((r: Response) => (r.ok ? r.json() : {})).catch(() => ({}));
+      const key = decodeURIComponent(other).toLowerCase(), slug = [key, key.replace(/-/g, " ")].filter((k) => Object.hasOwn(names, k)).map((k) => names[k])[0];
+      if (slug && slug !== key) return Response.redirect(`${MAIN}/topic/${slug}`, 301);
+    }
     const target = new URL("/api/og-meta", request.url);
     target.searchParams.set("path", path + url.search);
     const rendered = await mainOgMeta(new Request(target, request));
