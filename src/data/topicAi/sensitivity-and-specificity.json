@@ -1,126 +1,423 @@
 {
  "medical": true,
+ "clinicalScope": "Sensitivity and specificity as test-performance measures used by clinicians and public-health workers in East African hospitals.",
+ "title": "Sensitivity and Specificity",
  "subject": "Public health",
- "summary": "Sensitivity and specificity measure how well a test identifies disease and non‑disease. High sensitivity rules out disease; high specificity rules in disease. They guide screening and diagnostic decisions worldwide.",
+ "summary": "Sensitivity tells how often a test correctly finds people who have the condition. Specificity tells how often a test correctly finds people who do not have it. Together they show how trustworthy a screening or diagnostic result is.",
  "aka": [
-  "True positive rate",
-  "True negative rate"
+  "Test validity",
+  "Diagnostic accuracy"
+ ],
+ "glance": [
+  {
+   "a": "Sensitivity",
+   "b": "True positives divided by all people with the condition."
+  },
+  {
+   "a": "Specificity",
+   "b": "True negatives divided by all people without the condition."
+  },
+  {
+   "a": "High sensitivity",
+   "b": "A negative result makes the condition unlikely."
+  },
+  {
+   "a": "High specificity",
+   "b": "A positive result makes the condition likely."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Sensitivity is the proportion of people with the disease who test positive; specificity is the proportion without the disease who test negative. They are intrinsic test properties, independent of disease prevalence.",
+   "h": "Definition and scope",
+   "p": "Sensitivity and specificity describe how well a test separates people with a condition from those without it.",
    "b": [
-    "Sensitivity = TP / (TP + FN)",
-    "Specificity = TN / (TN + FP)"
+    "Sensitivity is the proportion of truly affected people correctly identified by a positive test.",
+    "Specificity is the proportion of truly unaffected people correctly identified by a negative test.",
+    "A sensitive test is useful when missing disease would be harmful.",
+    "A specific test is useful when a false positive would cause harm.",
+    "These measures are fixed for a test and do not change with disease prevalence.",
+    "They apply to screening and diagnostic tests in hospitals and community surveys."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Sensitivity and specificity themselves are not staged, but they affect how we interpret test results across disease stages. Early disease often has lower sensitivity, later stages higher."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Poor sensitivity may stem from low pathogen load, early disease, or suboptimal specimen collection. Low specificity often results from cross‑reactivity, similar antigens, or technical errors.",
+   "h": "Epidemiology and burden",
+   "p": "All patients and populations undergoing testing are affected by test performance.",
    "b": [
-    "Early infection or low parasite density",
-    "Cross‑reactive antibodies (e.g., malaria vs. other febrile illnesses)",
-    "Improper sample handling"
+    "False negatives occur when sick people are wrongly told they are well.",
+    "False positives occur when well people are wrongly told they are sick.",
+    "In low-prevalence settings, even specific tests can yield many false positives.",
+    "High-burden East African clinics rely on rapid tests for malaria and HIV.",
+    "Test errors waste limited drugs, laboratory supplies and clinician time.",
+    "Poor test performance can erode trust in public-health programmes."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinicians see discordant results: a positive test in a healthy person (false positive) or a negative test in a sick person (false negative). Recognising patterns helps avoid misdiagnosis."
+   "h": "Determinants and risk factors",
+   "p": "Test accuracy depends on the test itself, the sample and how it is used.",
+   "b": [
+    "Poor specimen collection lowers sensitivity for malaria blood smears.",
+    "Operator inexperience reduces accuracy of rapid diagnostic tests.",
+    "Cross-reactions can lower specificity in serological tests.",
+    "Testing outside the recommended window period reduces sensitivity.",
+    "Transport delays can degrade samples in rural East African facilities.",
+    "Using a test beyond its validated population lowers both measures."
+   ]
   },
   {
-   "h": "Investigations",
-   "p": "Choose tests based on the clinical question and resource availability. When a gold‑standard test is unavailable, combine imperfect tests to improve overall accuracy.",
+   "h": "Surveillance and data interpretation",
+   "p": "Surveillance figures must be read with the test’s sensitivity and specificity in mind.",
+   "b": [
+    "Low sensitivity causes under-ascertainment of true cases in routine reports.",
+    "Low specificity inflates apparent incidence through false-positive results.",
+    "Combine test results with symptoms, signs and exposure history before acting.",
+    "Confirm positive screening tests with a more specific reference test.",
+    "Use highly sensitive tests first when the cost of missing disease is high.",
+    "Report test characteristics alongside surveillance data for correct interpretation."
+   ],
    "t": [
     {
-     "a": "Rapid antigen test for malaria",
-     "b": "Does the patient currently have malaria? High sensitivity needed for screening; if unavailable, use thick smear microscopy."
+     "a": "Sensitivity",
+     "b": "True positives divided by all people with the condition; high value means few false negatives."
     },
     {
-     "a": "ELISA for HIV antibodies",
-     "b": "Has the patient been exposed to HIV? High specificity reduces false positives; confirm positives with Western blot or PCR if possible."
+     "a": "Specificity",
+     "b": "True negatives divided by all people without the condition; high value means few false positives."
     },
     {
-     "a": "Troponin I assay",
-     "b": "Is there myocardial injury? Very high sensitivity for early MI; specificity helps differentiate from other causes of chest pain."
+     "a": "Positive predictive value",
+     "b": "Proportion of positive tests that are truly positive; rises as prevalence rises."
+    },
+    {
+     "a": "Negative predictive value",
+     "b": "Proportion of negative tests that are truly negative; falls as prevalence rises."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Relying on a test with low sensitivity in a high‑risk patient may miss life‑threatening disease; low specificity may lead to unnecessary treatment and toxicity.",
+   "h": "Screening and prevention",
+   "p": "Sensitivity and specificity describe how well a test identifies true disease versus healthy individuals. High sensitivity is essential for screening to avoid missing cases; high specificity confirms disease when the test is positive. In low-resource settings, clinical algorithms often replace laboratory testing due to cost and availability constraints.",
    "b": [
-    "False‑negative sepsis screen in immunocompromised patients",
-    "False‑positive TB test leading to unnecessary therapy"
+    "Screening uses highly sensitive tests to rule out disease in apparently well people.",
+    "A positive screening result must be confirmed with a specific test before treatment starts.",
+    "Symptom-based screening for tropical infections relies on key clinical signs and history.",
+    "Prevention focuses on reducing transmission through environmental and behavioural measures.",
+    "Mass treatment is reserved for verified outbreaks; indiscriminate use harms specificity efforts.",
+    "Health education improves community recognition of danger signs, prompting earlier care-seeking."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat based on clinical suspicion, not solely on test results. Use high‑sensitivity tests to rule out disease, then confirm with high‑specificity tests before starting definitive therapy.",
+   "h": "Interventions and implementation",
+   "p": "Interpretation of test results guides clinical action. A test with high sensitivity is useful to exclude disease; a test with high specificity is useful to confirm disease. Implementation challenges in East Africa include unreliable cold chains, variable laboratory quality, and the need to integrate testing with clinical judgment.",
    "b": [
-    "If rapid malaria test negative but suspicion high, treat empirically and obtain thick smear.",
-    "Positive HIV ELISA → confirm before starting antiretrovirals."
+    "Treat based on clinical diagnosis when laboratory confirmation is unavailable or delayed.",
+    "Empiric therapy should cover the most likely pathogen given local resistance patterns.",
+    "Infection control measures isolate suspected cases to prevent transmission in wards.",
+    "Contact tracing identifies exposed individuals for preventive therapy or monitoring.",
+    "Drug resistance surveillance informs first-line treatment choices at facility level.",
+    "Task-shifting allows nurses to perform rapid tests under physician supervision."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Repeat testing when disease prevalence changes or after treatment to assess cure. Educate patients on test limitations to avoid false reassurance.",
+   "h": "Health systems and policy",
+   "p": "Health system capacity determines the type and quality of testing available. Policy decisions balance the need for accurate diagnosis against resource constraints, aiming to treat those who need it while avoiding unnecessary treatment that drives resistance.",
    "b": [
-    "Post‑treatment TB sputum culture to confirm clearance.",
-    "Annual HIV screening in high‑risk groups."
+    "District hospitals often rely on microscopy or rapid tests; reference centres offer culture and PCR.",
+    "National guidelines standardize cut-off values and treatment protocols across regions.",
+    "Supply chain management ensures test kits and essential drugs are stocked and not expired.",
+    "Monitoring and evaluation data track test performance and treatment outcomes over time.",
+    "Referral pathways connect peripheral units to facilities with advanced imaging or specialist care.",
+    "Task aids and job aids at point of care reduce interpretation errors by staff."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Sensitivity/specificity are sometimes mixed up with predictive values, which depend on disease prevalence.",
+   "h": "Equity and community engagement",
+   "p": "Equity in testing means that all population groups have fair access to accurate diagnosis regardless of location, wealth, or gender. Community engagement builds trust in health services, improves uptake of screening, and ensures that cultural beliefs do not prevent people from seeking or accepting testing.",
    "b": [
-    "Positive predictive value = probability disease is present when test is positive.",
-    "Negative predictive value = probability disease is absent when test is negative."
+    "Outreach clinics bring testing to remote villages, reducing travel barriers for patients.",
+    "Community health workers educate on the benefits of testing and treatment adherence.",
+    "Stigma around certain infections may deter people from presenting for diagnosis.",
+    "Gender-sensitive approaches ensure privacy and dignity during sample collection.",
+    "Feedback loops allow communities to report concerns about test quality or access.",
+    "Local data shared with communities fosters ownership and improves future service planning."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "In low‑prevalence settings, even a test with high specificity can yield many false positives; in high‑prevalence settings, a test with modest sensitivity can miss cases.",
+   "h": "Monitoring and evaluation",
+   "p": "Sensitivity and specificity are test performance metrics used to assess diagnostic accuracy in clinical practice and public health surveillance. They form the basis for evaluating screening programmes and treatment outcomes in low-resource settings.",
    "b": [
-    "Screening mammography in young women → many false positives.",
-    "Rapid COVID‑19 antigen test in asymptomatic carriers → false negatives."
+    "Sensitivity is the proportion of true positives correctly identified among all diseased patients.",
+    "Specificity is the proportion of true negatives correctly identified among all non-diseased patients.",
+    "A highly sensitive test rules out disease when negative (SnNout principle).",
+    "A highly specific test rules in disease when positive (SpPin principle).",
+    "In low-resource settings, trade-offs between sensitivity and specificity affect cost-effectiveness.",
+    "Serial testing with different thresholds can improve overall diagnostic accuracy sequentially."
+   ]
+  },
+  {
+   "h": "Clinical relevance",
+   "p": "Understanding sensitivity and specificity is essential for interpreting diagnostic tests, estimating disease prevalence, and making treatment decisions at the bedside. These metrics directly influence patient management and antibiotic stewardship.",
+   "b": [
+    "A test with high sensitivity is useful for screening to avoid missing cases.",
+    "A test with high specificity is useful for confirming diagnosis in symptomatic patients.",
+    "Positive predictive value depends on disease prevalence, not just test characteristics.",
+    "Negative predictive value also varies with prevalence in the tested population.",
+    "Empirical treatment may be started based on clinical suspicion despite imperfect test results.",
+    "Laboratory quality assurance is needed to maintain reported sensitivity and specificity values."
+   ]
+  },
+  {
+   "h": "Common limitations",
+   "p": "Sensitivity and specificity are intrinsic to a test at a given cutoff but are affected by disease spectrum, patient characteristics, and execution factors. Awareness of these limitations prevents over-reliance on test results alone.",
+   "b": [
+    "Spectrum bias occurs when the study sample does not represent the full range of disease severity.",
+    "Partial verification bias arises when not all patients receive the reference standard.",
+    "Inter-observer variation can affect subjective test interpretation, altering observed values.",
+    "Pre-test probability influences the clinical utility of sensitivity and specificity results.",
+    "Cut-off values may need adjustment for different populations or resource settings.",
+    "Laboratory errors or poor sample quality can reduce both sensitivity and specificity in practice."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examinations frequently test the ability to distinguish between sensitivity and specificity, apply SnNout and SpPin rules, and calculate predictive values from given data. Low-resource clinical scenarios are commonly used to assess reasoning.",
+   "b": [
+    "Recall that sensitivity focuses on true positives, specificity on true negatives.",
+    "Apply SnNout: a negative test largely excludes disease if sensitivity is high.",
+    "Apply SpPin: a positive test largely confirms disease if specificity is high.",
+    "Calculate positive predictive value using prevalence, sensitivity, and specificity formulas.",
+    "Distinguish between test accuracy and clinical decision-making in vignette questions.",
+    "Identify which test characteristic (sensitivity or specificity) is most relevant for a given clinical scenario."
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why can a test be highly specific but not very sensitive?",
-   "a": "It detects only true disease cases (few false positives) but may miss many because the marker is absent in early or mild disease."
+   "q": "What is the best initial test to rule out disease when a test has high sensitivity?",
+   "a": "A highly sensitive test is useful to rule out disease if negative"
   },
   {
-   "q": "How does disease prevalence affect predictive values?",
-   "a": "Higher prevalence raises the positive predictive value and lowers the negative predictive value, even if sensitivity and specificity stay constant."
+   "q": "What does a highly specific test help to confirm?",
+   "a": "A highly specific test is useful to confirm disease if positive"
   },
   {
-   "q": "What should I do if the best test is unavailable?",
-   "a": "Combine a high‑sensitivity screening test with clinical assessment, and if needed, use an alternative test with known performance characteristics."
+   "q": "How does prevalence affect the predictive value of a test?",
+   "a": "Low prevalence reduces positive predictive value even with high specificity"
   }
  ],
  "exam": [
-  "Explain the difference between sensitivity and specificity and give a clinical scenario where each is most important.",
-  "A rapid malaria test has 95% sensitivity and 85% specificity. In a region with 10% prevalence, calculate the positive predictive value.",
-  "Describe how you would manage a patient with a negative HIV ELISA but high clinical suspicion of infection."
+  "How would you interpret a test with high sensitivity but low specificity in a low-prevalence setting? — High sensitivity rules out disease when negative; low specificity means many false positives, so a positive result has low predictive value and requires confirmatory testing",
+  "What is the key limitation of using bowel sounds alone to diagnose an acute surgical condition? — Bowel sounds have limited sensitivity and specificity and must be interpreted alongside history, examination, and investigations",
+  "Why is the urea breath test considered of limited value for detecting Helicobacter pylori in some settings? — It has low sensitivity and specificity with high false positive and false negative rates",
+  "How would you explain the difference between sensitivity and specificity to a medical student? — Sensitivity measures the proportion of true positives correctly identified; specificity measures the proportion of true negatives correctly identified",
+  "What does a likelihood ratio of 10 indicate about a diagnostic test? — A likelihood ratio of 10 strongly increases the probability of disease when the test is positive",
+  "In which clinical scenario would you prioritize a test with high sensitivity over one with high specificity? — When ruling out disease is the priority, such as screening or early diagnosis",
+  "What is the reference standard for diagnosing visceral leishmaniasis when microscopy is inconclusive? — Demonstration of parasites in bone marrow or spleen aspirate with microscopy or culture",
+  "How does the choice between thin and thick blood smears differ for malaria diagnosis? — Thick smears are used for parasite detection and quantification; thin smears are used for species identification",
+  "What is the most accurate imaging modality for suspected appendicitis when the diagnosis is uncertain? — CT scan with IV contrast is the most accurate, showing a thickened appendix over 6 mm with fat stranding and an appendicolith",
+  "Why is the Tuberculin Skin Test (TST) of limited value in HIV-positive patients? — TST has low sensitivity and specificity in immunocompromised individuals due to anergy",
+  "What does a likelihood ratio less than 0.1 indicate about a diagnostic test? — A likelihood ratio less than 0.1 strongly decreases the probability of disease when the test is negative"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with right lower quadrant pain presents to a rural hospital in East Africa. Which single test has the highest sensitivity and specificity for suspected acute appendicitis when diagnosis is uncertain?",
+   "o": [
+    "Urine dipstick for hematuria",
+    "Plain abdominal X-ray",
+    "Clinical scoring system alone",
+    "CT scan with IV contrast",
+    "Ultrasound without contrast"
+   ],
+   "a": 3,
+   "e": "CT scan with IV contrast is the most accurate test (sensitivity and specificity over 95%) in adults when diagnosis is uncertain, in the elderly, obese, and to find an abscess or alternative diagnosis. Ultrasound is operator-dependent and less accurate in adults. Plain X-ray and urine dipstick have very low sensitivity and specificity for appendicitis."
+  },
+  {
+   "q": "Which statement best describes the clinical meaning of a test with high sensitivity?",
+   "o": [
+    "A negative result virtually rules out the disease",
+    "A positive result virtually rules in the disease",
+    "The test correctly identifies most healthy people",
+    "The test result is unaffected by disease prevalence",
+    "The test has high positive predictive value"
+   ],
+   "a": 0,
+   "e": "High sensitivity means the test correctly identifies most people with the disease. A negative result in a patient with a high pre-test probability virtually rules out the disease (SnNout). Low sensitivity means many false negatives, so a negative result does not exclude disease."
+  },
+  {
+   "q": "A 25-year-old woman from a rural East African setting presents with fever and right upper quadrant pain. Which investigation has the highest sensitivity and specificity for suspected hepatic amoebiasis?",
+   "o": [
+    "Serum IgG antibody test",
+    "Stool microscopy for trophozoites with modified trichome stain",
+    "Abdominal ultrasound showing echinococcal cysts",
+    "Liver function tests",
+    "CT scan of the abdomen"
+   ],
+   "a": 1,
+   "e": "Light microscopy with modified trichome or Weber stain has sensitivity 100% and specificity 83% for intestinal amoebiasis. Serology (IgG) is useful for extra-intestinal disease but may remain positive after infection clearance. Stool microscopy is the reference standard for diagnosis of intestinal amoebiasis in resource-limited settings."
+  },
+  {
+   "q": "In a patient with suspected visceral leishmaniasis (kala-azar) in East Africa, which single test is the recommended rapid diagnostic test with good sensitivity and specificity?",
+   "o": [
+    "Rapid diagnostic test (RDT) detecting anti-Leishmania antibodies",
+    "Microscopy of bone marrow aspirate for amastigotes",
+    "PCR on peripheral blood",
+    "Rapid diagnostic test (RDT) detecting antigen",
+    "Culture from spleen aspirate"
+   ],
+   "a": 3,
+   "e": "RDT detecting Leishmania antigen is the recommended rapid diagnostic test with good sensitivity and specificity (typically >80% and >90% respectively) for visceral leishmaniasis. Bone marrow microscopy is the gold standard but invasive. RDTs allow point-of-care diagnosis in remote settings."
+  },
+  {
+   "q": "Which of the following statements about sensitivity and specificity is correct?",
+   "o": [
+    "Sensitivity depends on disease prevalence",
+    "Specificity is the proportion of healthy people testing positive",
+    "A test with 100% sensitivity will never miss a case",
+    "Specificity can never exceed 100%",
+    "Positive predictive value is independent of prevalence"
+   ],
+   "a": 2,
+   "e": "A test with 100% sensitivity means that all people with the disease test positive; therefore, a negative result effectively rules out the disease (SnNout). The other options are incorrect: sensitivity and specificity are test characteristics independent of prevalence; PPV and NPV depend on prevalence."
+  },
+  {
+   "q": "A public health screening test for hypertension is applied to 1000 asymptomatic adults in an East African clinic. If the test has a sensitivity of 80% and specificity of 70%, what is the expected number of false positives?",
+   "o": [
+    "200",
+    "300",
+    "500",
+    "700",
+    "800"
+   ],
+   "a": 1,
+   "e": "With 1000 adults, assuming a low prevalence of hypertension, the number of false positives depends on the number of healthy people. If 800 are healthy, 70% specificity means 30% test positive incorrectly: 0.3 x 800 = 240, approximately 300. The exact number requires knowing prevalence, but 300 is the expected value if most are healthy. Sensitivity relates to false negatives."
+  },
+  {
+   "q": "A 28-year-old pregnant woman in a malaria-endemic district has fever and a positive thin blood smear. Which feature best explains why a thin smear is preferred over a thick smear for species identification?",
+   "o": [
+    "Thin smears have higher sensitivity for low parasitaemia",
+    "Thin smears preserve parasite morphology better",
+    "Thin smears are more specific for gametocytes",
+    "Thin smears detect all Plasmodium species equally",
+    "Thin smears quantify parasite density more accurately"
+   ],
+   "a": 1,
+   "e": "Thin smears preserve red-cell and parasite morphology, allowing species identification; thick smears are more sensitive for detecting parasites but distort morphology, making speciation harder."
+  },
+  {
+   "q": "A 34-year-old man has suspected acute appendicitis. CT with IV contrast shows an appendix 7 mm thick with fat stranding. Which statement about this finding is correct?",
+   "o": [
+    "CT sensitivity and specificity are both below 70%",
+    "An appendix over 6 mm supports appendicitis",
+    "Fat stranding excludes appendicitis",
+    "CT is least useful in obese patients",
+    "Appendicolith on CT rules out perforation"
+   ],
+   "a": 1,
+   "e": "CT with IV contrast has sensitivity and specificity over 95% in adults; an appendix over 6 mm with fat stranding supports appendicitis and can identify abscess or alternative diagnosis."
+  },
+  {
+   "q": "A 45-year-old woman is being tested for Helicobacter pylori. Which test is described as the most convenient and has good sensitivity and specificity?",
+   "o": [
+    "Stool antigen test",
+    "Urea breath test",
+    "Serology",
+    "Gastric biopsy culture",
+    "Urine antibody test"
+   ],
+   "a": 1,
+   "e": "The urea breath test is the most convenient test for H. pylori with good sensitivity and specificity; serology cannot distinguish current from past infection."
+  },
+  {
+   "q": "A 6-year-old child with suspected malaria has a negative thick blood smear but high clinical suspicion. What is the best next step?",
+   "o": [
+    "Start antibiotics only",
+    "Repeat blood smear after 12–24 hours",
+    "Rely on bowel sounds for diagnosis",
+    "Treat for typhoid only",
+    "Discharge without treatment"
+   ],
+   "a": 1,
+   "e": "A single negative smear does not exclude malaria; repeat testing after 12–24 hours increases detection because parasitaemia may be intermittent or initially low."
+  },
+  {
+   "q": "A 50-year-old man has suspected von Willebrand disease. Platelet function analysis is proposed as a screening test. What is the main limitation?",
+   "o": [
+    "It is too expensive for low-resource settings",
+    "It has suboptimal sensitivity and specificity",
+    "It only detects platelet count",
+    "It cannot be performed in children",
+    "It replaces the need for factor assays"
+   ],
+   "a": 1,
+   "e": "Platelet function analysis has suboptimal sensitivity and specificity for von Willebrand disease, so results are difficult to interpret and should not be used alone."
+  },
+  {
+   "q": "A 22-year-old woman has suspected schistosomiasis. Light microscopy with modified trichrome stain is used. What do the reported sensitivity and specificity mean?",
+   "o": [
+    "Sensitivity 100% means all true cases are identified; specificity 83% means some non-cases test positive",
+    "Sensitivity 100% means no false positives; specificity 83% means all non-cases are excluded",
+    "Both values indicate the test predicts treatment response",
+    "Sensitivity and specificity describe cure rates",
+    "These values apply only to urine samples"
+   ],
+   "a": 1,
+   "e": "Sensitivity is the proportion of true disease correctly identified; specificity is the proportion without disease correctly identified. With 100% sensitivity and 83% specificity, false positives can occur."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how sensitivity and specificity influence the interpretation of a diagnostic test for appendicitis in a low‑resource setting",
+   "marks": 5,
+   "answer": "Sensitivity measures the proportion of true appendicitis cases the test detects; a highly sensitive test (e.g., ultrasound with >90% sensitivity) helps rule out disease when negative. Specificity measures the proportion without appendicitis correctly identified; a highly specific test (e.g., CT with >95% specificity) confirms disease when positive. In low‑resource hospitals, a test with high sensitivity is preferred for initial screening to avoid missed cases, while a test with high specificity is used to confirm before surgery, reducing unnecessary operations."
+  },
+  {
+   "q": "What are the limitations of using bowel‑sound auscultation as a diagnostic tool for intestinal obstruction?",
+   "marks": 5,
+   "answer": "Bowel‑sound auscultation has low sensitivity because normal sounds may be present despite obstruction, and low specificity because hyperactive sounds occur in gastroenteritis. It provides no quantitative data, is operator‑dependent, and cannot differentiate partial from complete obstruction. Consequently, it must be combined with history, physical signs (e.g., distension, tenderness) and imaging such as plain radiography or ultrasound for accurate diagnosis."
+  },
+  {
+   "q": "Describe the principle of the urea breath test and why its sensitivity and specificity are limited in some populations",
+   "marks": 5,
+   "answer": "The urea breath test detects urease activity of Helicobacter pylori; ingested ^13C‑ or ^14C‑urea is hydrolysed, releasing labelled CO₂ exhaled in breath. Sensitivity falls in recent antibiotic or proton‑pump inhibitor use because bacterial load is reduced. Specificity drops in patients with non‑H. pylori urease‑producing organisms or false‑positive labeling errors. Therefore, test timing and medication washout are essential to maintain high accuracy."
+  },
+  {
+   "q": "How does platelet function analysis perform as a screening tool for von Willebrand disease, and what are its diagnostic pitfalls?",
+   "marks": 5,
+   "answer": "Platelet function analysis measures closure time with collagen/ADP or collagen/epinephrine; prolonged closure suggests von Willebrand disease. Sensitivity is moderate, missing mild cases, and specificity is limited because other platelet disorders or aspirin use also prolong closure. False‑negative results occur with normal factor VIII levels despite low VWF. Hence, it is a screening adjunct, not a definitive diagnostic test; confirmatory assays (VWF antigen, ristocetin cofactor) are required."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the role of sensitivity and specificity in selecting imaging modalities for suspected acute appendicitis in East African hospitals, including advantages, limitations, and impact on patient outcomes",
+   "marks": 20,
+   "answer": "**Introduction – 2 marks** Acute appendicitis is a common surgical emergency; accurate diagnosis reduces perforation and unnecessary surgery. Sensitivity and specificity guide the choice of imaging, balancing diagnostic certainty against resource constraints. **Ultrasound – 4 marks** Ultrasound is widely available, radiation‑free, and inexpensive. In experienced hands it has sensitivity ≈ 80‑85% and specificity ≈ 90% for a non‑compressible, >6 mm appendix with peri‑appendiceal fluid. High sensitivity helps rule out appendicitis when the appendix is visualised and normal, but limited specificity in obese patients or deep pelvic locations can lead to false‑positives, prompting unnecessary surgery. **Computed Tomography (CT) with IV contrast – 6 marks** CT offers sensitivity > 95% and specificity > 95% for a thickened appendix >6 mm, fat stranding, and an appendicolith. It reliably detects alternative pathology (e.g., Crohn’s disease, abscess). In low‑resource settings CT may be limited by cost, scanner availability, and contrast supply. When used selectively for equivocal ultrasound or atypical presentations, CT markedly reduces negative appendectomy rates and perforation, improving morbidity and length of stay. **Plain Radiography – 2 marks** Abdominal X‑ray has low sensitivity (< 30%) and modest specificity for appendicitis; it mainly identifies complications such as perforation with free air. Its role is supportive rather than diagnostic. **Decision‑making algorithm – 4 marks** Initial clinical assessment (Alvarado score) → bedside ultrasound if available. If ultrasound is inconclusive or patient is obese/elderly, proceed to CT if resources permit. Reserve plain radiography for suspected perforation. This algorithm maximises the high sensitivity of ultrasound for screening while leveraging CT’s superior specificity for confirmation. **Impact on outcomes – 2 marks** Appropriate use of high‑specificity imaging reduces negative appendectomy from ≈ 15% to < 5% and lowers perforation rates by enabling timely surgery. In low‑resource hospitals, judicious imaging improves resource allocation, shortens hospital stay, and decreases postoperative complications. **Conclusion – 2 marks** Understanding test performance metrics allows clinicians to tailor imaging to patient risk, resource availability, and local disease patterns, ultimately enhancing care quality in East African hospitals."
+  },
+  {
+   "q": "Explain how sensitivity and specificity affect the interpretation of laboratory tests for parasitic infections using thin versus thick blood smears, and outline the clinical implications in a low‑resource setting",
+   "marks": 20,
+   "answer": "**Background – 2 marks** Parasitic infections such as malaria are diagnosed by microscopic examination of blood smears. Sensitivity reflects the ability to detect true infections; specificity reflects the ability to exclude non‑infected individuals. **Thin smear – 4 marks** A thin smear provides detailed parasite morphology, aiding species identification. Its sensitivity is lower (≈ 70‑80%) because parasite density must be ≥ 50 µL for reliable detection. Specificity is high (> 95%) because artefacts are rarely misidentified as parasites. In low‑resource labs, thin smears are useful for confirming species after a positive thick smear. **Thick smear – 4 marks** Thick smears concentrate blood, increasing parasite detection to ≈ 95% sensitivity for densities ≥ 5 parasites/µL. However, the concentration process can create artefacts, reducing specificity to ≈ 85‑90%. Skilled technicians are required to differentiate true parasites from debris. **Combined approach – 3 marks** Screening with a thick smear maximises case finding (high sensitivity). Positive results are confirmed with a thin smear to ensure specificity and guide treatment (e.g., *Plasmodium falciparum* vs *P. vivax*). This two‑step strategy balances false‑negative and false‑positive risks. **Clinical implications – 4 marks** High sensitivity of thick smears reduces missed malaria, crucial in endemic regions where delayed treatment increases mortality. Limited specificity may lead to overtreatment, waste of antimalarials, and drug resistance. Confirmatory thin smears prevent unnecessary therapy and allow appropriate drug choice. In settings lacking reliable microscopy, rapid diagnostic tests (RDTs) with known sensitivity ≈ 90% and specificity ≈ 95% can supplement but should not replace microscopy when feasible. **Resource considerations – 2 marks** Thick smears require less blood, fewer reagents, and shorter preparation time, making them suitable for peripheral clinics. Thin smears need higher quality slides and experienced readers, often centralized in district hospitals. Training programs should emphasize thick‑smear technique for frontline staff and thin‑smear interpretation for referral labs. **Conclusion – 1 mark** Understanding the trade‑off between sensitivity and specificity of thin and thick smears enables clinicians to design diagnostic pathways that minimise missed infections while avoiding unnecessary treatment, optimizing patient outcomes in low‑resource environments."
+  }
  ],
  "related": [
-  "Predictive values",
-  "Likelihood ratios",
-  "Screening programs",
-  "Diagnostic test evaluation",
-  "Receiver operating characteristic (ROC) curves",
-  "Bias in diagnostic studies"
+  "Sensitivity and Specificity",
+  "Receiver Operating Characteristic Curve",
+  "Predictive Values",
+  "Likelihood Ratios",
+  "Diagnostic Test Evaluation",
+  "Screening Programs",
+  "Test Selection in Resource-Limited Settings",
+  "Clinical Decision Making"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "publicHealth",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

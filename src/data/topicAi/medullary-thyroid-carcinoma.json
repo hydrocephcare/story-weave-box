@@ -1,81 +1,507 @@
 {
  "medical": true,
- "title": "Medullary Thyroid Carcinoma: Biochemistry and Genetics",
+ "clinicalScope": "Medullary thyroid carcinoma arising from thyroid parafollicular C-cells in adults, including low-resource East African settings",
+ "title": "Medullary Thyroid Carcinoma",
  "subject": "Biochemistry & genetics",
- "summary": "Medullary thyroid carcinoma (MTC) arises from thyroid parafollicular C-cells. It's often linked to RET proto-oncogene mutations, particularly in MEN2 syndromes. High calcitonin levels are a key biochemical marker.",
+ "summary": "Medullary thyroid carcinoma is a rare thyroid cancer that starts in C-cells, which make calcitonin. It may occur alone or as part of inherited multiple endocrine neoplasia type 2. High blood calcitonin is the main marker, and RET gene testing guides family screening and early surgery.",
  "aka": [
-  "Thyroid C-cell carcinoma"
+  "Medullary carcinoma of the thyroid",
+  "C-cell carcinoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Thyroid parafollicular C-cells"
+  },
+  {
+   "a": "Red flag",
+   "b": "Neck lump with high serum calcitonin"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Fine needle aspiration and RET mutation testing"
+  },
+  {
+   "a": "Treatment",
+   "b": "Total thyroidectomy with central neck dissection"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Medullary thyroid carcinoma (MTC) is a neuroendocrine tumour originating from the parafollicular C-cells of the thyroid gland. These cells are responsible for producing calcitonin. MTC can occur sporadically or as part of inherited syndromes like Multiple Endocrine Neoplasia type 2 (MEN2)."
-  },
-  {
-   "h": "How it works",
-   "p": "MTC cells produce and secrete calcitonin, a hormone normally involved in calcium regulation. However, elevated calcitonin levels in MTC often have little effect on serum calcium due to resistance or other compensatory mechanisms. The tumour can also secrete other substances like CEA and VIP."
-  },
-  {
-   "h": "Regulation",
-   "p": "The development of MTC is strongly linked to genetic factors, primarily activating mutations in the RET proto-oncogene. These mutations lead to uncontrolled cell growth and proliferation of C-cells. In MEN2 syndromes, these RET mutations are inherited."
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Activating mutations in the RET proto-oncogene are the defining genetic cause of MTC, especially in familial forms (MEN2A and MEN2B). These mutations lead to constitutive activation of signalling pathways promoting C-cell proliferation and tumourigenesis. Sporadic MTC also frequently involves RET mutations, but they are acquired rather than inherited."
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "MTC is clinically significant due to its association with MEN2 syndromes, which require screening for other endocrine tumours like pheochromocytoma and parathyroid hyperplasia. High calcitonin levels are a sensitive tumour marker for diagnosis and monitoring recurrence. Prophylactic thyroidectomy is crucial for individuals with RET mutations.",
+   "h": "Definition and classification",
+   "p": "Medullary thyroid carcinoma is a neuroendocrine tumour of the thyroid parafollicular C-cells that secretes calcitonin. It is classified as sporadic or hereditary, the latter linked to RET proto-oncogene mutations in multiple endocrine neoplasia type 2.",
    "b": [
-    "MEN2A: MTC, pheochromocytoma, hyperparathyroidism.",
-    "MEN2B: MTC, pheochromocytoma, mucosal neuromas, marfanoid habitus.",
-    "GLP-1 agonists are contraindicated in MTC/MEN2 history."
+    "Arises from parafollicular C-cells, not follicular thyroid cells",
+    "Accounts for about 5 to 10 percent of thyroid cancers",
+    "Sporadic MTC usually presents in older adults as a solitary neck lump",
+    "Hereditary MTC occurs in MEN 2A, MEN 2B, or familial medullary thyroid carcinoma",
+    "MEN 2A includes MTC, phaeochromocytoma, and hyperparathyroidism",
+    "MEN 2B includes MTC, phaeochromocytoma, mucosal neuromas, and marfanoid habitus"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Epidemiology and risk factors",
+   "p": "MTC is uncommon worldwide and represents a small fraction of thyroid cancers. Risk is driven mainly by inherited RET mutations, with no established environmental cause in low-resource East African settings.",
+   "b": [
+    "Who gets it: adults, with hereditary disease presenting earlier than sporadic disease",
+    "How risk arises: germline RET mutation in hereditary cases; somatic RET in sporadic cases",
+    "Where seen: reported in Kenyan and East African referral centres, though population figures are uncertain",
+    "Pattern in East Africa: late presentation is common because ultrasound and calcitonin testing are limited",
+    "Family history of MTC, MEN 2A, or MEN 2B is the strongest risk factor",
+    "No proven link to iodine intake, radiation, or diet in MTC unlike differentiated thyroid cancer"
+   ]
+  },
+  {
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "The tumour develops from parafollicular C-cells that normally produce calcitonin. Hereditary disease follows C-cell hyperplasia before invasive carcinoma, whereas sporadic MTC arises from acquired RET mutations.",
+   "b": [
+    "Cell of origin: thyroid parafollicular C-cell",
+    "Named subtypes: sporadic MTC, familial MTC, MEN 2A-associated MTC, MEN 2B-associated MTC",
+    "Key mutation: activating RET proto-oncogene mutation; no characteristic translocation",
+    "Marker: serum calcitonin, often markedly raised; carcinoembryonic antigen may also rise",
+    "Precursor lesion: C-cell hyperplasia in RET mutation carriers",
+    "Steps to cancer: germline or somatic RET mutation, C-cell hyperplasia, then invasive medullary carcinoma"
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "RET is a receptor tyrosine kinase that signals cell growth and survival. Activating RET mutations cause uncontrolled C-cell proliferation and medullary thyroid carcinoma, often with other endocrine tumours in MEN 2 syndromes.",
+   "b": [
+    "RET proto-oncogene encodes a transmembrane receptor tyrosine kinase",
+    "Germline RET mutations cause MEN 2A, MEN 2B, and familial medullary thyroid carcinoma",
+    "Somatic RET mutations occur in most sporadic MTC tumours",
+    "RET signalling activates RAS-MAPK and other growth pathways",
+    "Mutation codon correlates with disease severity and timing of thyroid cancer",
+    "GLP-1 receptor agonists are avoided in personal or family history of MTC or MEN 2"
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Medullary thyroid carcinoma arises from parafollicular C-cells and typically presents as a firm, solitary thyroid nodule or diffusely enlarged gland. Microscopically, it shows nests and sheets of uniform cells with granular cytoplasm and amyloid stroma.",
+   "b": [
+    "Grossly presents as a firm, often unilateral thyroid nodule or gland enlargement",
+    "Microscopic nests and sheets of uniform cells with granular cytoplasm",
+    "Abundant amyloid stroma deposited between cell nests",
+    "Immunopositive for calcitonin and chromogranin",
+    "May show psammatoid calcifications in some cases",
+    "C-cells are the cell of origin, distinct from follicular cells"
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Patients often present with a thyroid mass, but symptoms frequently reflect metastatic disease or associated endocrine syndromes. Local compression symptoms may occur with large tumours.",
+   "b": [
+    "Thyroid mass or nodule, often firm and fixed on examination",
+    "Hoarseness from recurrent laryngeal nerve involvement",
+    "Diarrhoea from calcitonin-related secretory effects",
+    "Flushing or diarrhoea suggesting carcinoid-like syndrome",
+    "Palpable cervical lymph nodes in ~50% at presentation",
+    "Associated MEN2 features: pheochromocytoma, hyperparathyroidism"
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Medullary thyroid carcinoma spreads locally by direct extension, via lymphatics to cervical nodes, and haematogenously to distant sites. Distant metastases most commonly affect bone, liver, and lung.",
+   "b": [
+    "Direct extension into local thyroid tissue and strap muscles",
+    "Lymphatic spread to cervical and mediastinal lymph nodes",
+    "Haematogenous metastasis to bone, liver, and lung",
+    "Bone metastases often cause lytic lesions",
+    "Liver metastases may present with right upper quadrant fullness",
+    "Lung metastases may cause cough or dyspnoea"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Biochemical testing is the cornerstone of diagnosis; imaging and genetics guide staging and family screening. A raised basal calcitonin with a positive genetic test confirms the diagnosis.",
+   "b": [
+    "Basal calcitonin >100 pg/mL (men) or >50 pg/mL (women) raises suspicion",
+    "Stimulated calcitonin helps confirm diagnosis in borderline basal cases",
+    "Elevated CEA indicates tumour burden and monitors treatment response",
+    "RET mutation positive confirms hereditary MEN2 syndrome",
+    "Neck ultrasound identifies nodal disease and guides surgery",
+    "Distant imaging required if calcitonin rising despite treatment"
+   ],
    "t": [
     {
-     "a": "Serum Calcitonin",
-     "b": "Detects MTC and monitors treatment response. Elevated levels (often >100 pg/mL) strongly suggest MTC, especially when combined with a thyroid nodule. Normal levels do not exclude MTC."
+     "a": "Basal serum calcitonin",
+     "b": "Question: Is calcitonin elevated? Result: >100 pg/mL in men or >50 pg/mL in women suggests MTC; levels >200 ng/L strongly indicate tumour burden"
     },
     {
-     "a": "Serum CEA (Carcinoembryonic Antigen)",
-     "b": "A tumour marker for MTC, often elevated alongside calcitonin. Useful for monitoring recurrence, though less specific than calcitonin."
+     "a": "Stimulated calcitonin (calcium or pentagastrin)",
+     "b": "Question: Does calcitonin rise appropriately? Result: Blunted or absent rise confirms MTC even if basal is borderline"
     },
     {
-     "a": "Genetic testing for RET proto-oncogene",
-     "b": "Identifies germline mutations in suspected familial MTC or MEN2. Crucial for cascade screening of at-risk relatives and guiding prophylactic surgery."
+     "a": "RET proto-oncogene genetic testing",
+     "b": "Question: Is a RET mutation present? Result: Positive confirms MEN2 syndrome; guides family screening and surgical timing"
     },
     {
-     "a": "Thyroid Ultrasound",
-     "b": "Visualises thyroid nodules and lymph nodes. Essential for initial assessment and guiding fine-needle aspiration (FNA)."
+     "a": "Serum carcinoembryonic antigen (CEA)",
+     "b": "Question: Is CEA elevated? Result: Marker of tumour burden and response to therapy; initially normal in ~30% of MTC cases"
     },
     {
-     "a": "Fine-Needle Aspiration (FNA) with cytology",
-     "b": "Diagnoses thyroid nodules. Cytology may suggest MTC, but definitive diagnosis often requires histology and immunohistochemistry for calcitonin."
+     "a": "Neck ultrasound",
+     "b": "Question: Are nodal metastases present? Result: Hypoechoic nodes >5 mm suspicious; identifies level VI disease for surgical planning"
     },
     {
-     "a": "CT/MRI neck and chest",
-     "b": "Assesses tumour size, local invasion, and lymph node metastasis. Helps in staging and surgical planning."
+     "a": "Whole-body imaging (CT/MRI/MIBG)",
+     "b": "Question: Are distant metastases present? Result: CT chest/abdomen for lung/liver; MIBG for pheochromocytoma localisation"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Medullary thyroid carcinoma (MTC) arises from parafollicular C-cells and secretes calcitonin. It must be distinguished from other thyroid nodules and familial syndromes.",
+   "b": [
+    "Differentiate from follicular thyroid carcinoma by C-cell origin and calcitonin positivity",
+    "Rule out anaplastic thyroid carcinoma by rapid growth and poor differentiation",
+    "Exclude lymphoma by absence of lymphadenopathy and thyroid tenderness",
+    "Distinguish from hyperparathyroidism by calcitonin, not PTH, elevation",
+    "Separate from MEN2-related pheochromocytoma by tumor localization and genetics"
+   ],
+   "t": [
+    {
+     "a": "Serum calcitonin",
+     "b": "Levels >100 pg/mL suggest MTC; levels >500 pg/mL are highly indicative of MTC"
     },
     {
-     "a": "Serum Calcium & PTH",
-     "b": "Assesses for hyperparathyroidism, particularly in MEN2A. MTC itself rarely causes hypercalcaemia."
+     "a": "Serum CEA",
+     "b": "Elevated in >50% of MTC patients; correlates with tumor burden and prognosis"
+    }
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "MTC staging uses the AJCC TNM system; grade reflects C-cell differentiation and calcitonin production capacity.",
+   "b": [
+    "Stage I: Tumor confined to thyroid, no lymph node involvement",
+    "Stage II: Tumor extends beyond thyroid capsule or to cervical lymph nodes",
+    "Stage III: Tumor invades trachea, esophagus, or recurrent laryngeal nerve",
+    "Stage IV: Distant metastases to distant lymph nodes, lungs, or other organs",
+    "Grade: Well-differentiated tumors produce calcitonin; poor differentiation reduces marker reliability"
+   ],
+   "t": [
+    {
+     "a": "Imaging (CT/MRI)",
+     "b": "Assesses local invasion and nodal disease; mandatory before surgery"
     },
     {
-     "a": "Urinary VMA/Metanephrines",
-     "b": "Screens for pheochromocytoma, a common co-morbidity in MEN2. Essential before thyroid surgery."
+     "a": "Whole-body scan",
+     "b": "Detects distant metastases, especially in advanced disease"
+    }
+   ]
+  },
+  {
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Surgery is the primary curative treatment; extent depends on stage and genetic risk. Radiotherapy has limited role. Drug therapy targets advanced or metastatic disease.",
+   "b": [
+    "Total thyroidectomy with central lymph node dissection for all MTC cases",
+    "Lateral neck dissection if clinically positive nodes or advanced local disease",
+    "Radiotherapy reserved for palliative symptom control in metastatic disease",
+    "Tyrosine kinase inhibitors for unresectable or metastatic progressive MTC",
+    "Lifelong thyroid hormone replacement if total thyroidectomy performed",
+    "Monitor calcitonin and CEA every 3-6 months after treatment"
+   ],
+   "t": [
+    {
+     "a": "Genetic testing",
+     "b": "Identifies RET mutations; guides family screening and surgical timing"
+    },
+    {
+     "a": "Prophylactic thyroidectomy",
+     "b": "Recommended for RET mutation carriers before age 5, often before age 2"
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Targeted agents and chemotherapy are used for advanced MTC where surgery is not possible. Their action focuses on tumor growth pathways and angiogenesis.",
+   "b": [
+    "Vandetanib: VEGFR and RET kinase inhibitor; oral administration",
+    "Cabozantinib: MET and VEGFR inhibitor; oral administration",
+    "Common toxicities: hypertension, diarrhea, hand-foot skin reaction",
+    "QT prolongation monitored with electrolyte replacement and ECG",
+    "Dose reductions held for severe toxicities; no fixed duration",
+    "Response assessed by calcitonin and CEA serial measurements"
+   ],
+   "t": [
+    {
+     "a": "Drug interactions",
+     "b": "Strong CYP3A4 inhibitors increase drug levels; avoid or reduce dose"
+    },
+    {
+     "a": "Blood pressure",
+     "b": "Monitor regularly; antihypertensives may be needed"
+    }
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Medullary thyroid carcinoma can invade nearby neck structures and spread to distant organs. It may also occur with other endocrine tumours in multiple endocrine neoplasia type 2.",
+   "b": [
+    "Local spread may compress the trachea or oesophagus, causing breathlessness or difficulty swallowing.",
+    "Distant metastases commonly involve lymph nodes, liver, lungs and bones.",
+    "RET mutation carriers may develop phaeochromocytoma, which can cause severe hypertension crises.",
+    "Hyperparathyroidism in MEN 2A raises calcium and may cause stones, bone pain or confusion.",
+    "Persistent or rising calcitonin after surgery suggests residual or recurrent disease.",
+    "Diarrhoea and flushing can occur from tumour peptide secretion."
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "RET gene testing identifies at-risk relatives and guides timing of preventive thyroid removal. Lifelong monitoring uses calcitonin and carcinoembryonic antigen to detect recurrence early.",
+   "b": [
+    "Offer genetic counselling and RET testing to first-degree relatives of affected patients.",
+    "Screen MEN 2A patients for phaeochromocytoma before any surgery or anaesthesia.",
+    "Measure basal calcitonin and carcinoembryonic antigen after thyroidectomy at regular intervals.",
+    "A rising calcitonin trend or doubling time predicts recurrence or metastatic disease.",
+    "Neck ultrasound and cross-sectional imaging locate persistent or recurrent tumour.",
+    "Prognosis is best when confined to the thyroid; metastatic disease has lower survival."
+   ],
+   "t": [
+    {
+     "a": "RET genetic testing",
+     "b": "Confirms inherited mutation and identifies family members needing surveillance or prophylactic surgery."
+    },
+    {
+     "a": "Serum calcitonin",
+     "b": "Tumour marker for medullary thyroid carcinoma; rising levels suggest recurrence or progression."
+    },
+    {
+     "a": "Carcinoembryonic antigen",
+     "b": "Rises with tumour burden and helps track disease when calcitonin is unreliable."
+    },
+    {
+     "a": "Neck ultrasound",
+     "b": "Detects cervical lymph node recurrence after initial thyroidectomy."
     }
    ]
   }
  ],
- "whenToSeekHelp": [],
- "faq": [],
- "exam": [],
- "related": [],
- "kind": "physiology",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-11-07",
+ "whenToSeekHelp": [
+  "Severe flushing or diarrhea with low blood pressure",
+  "New neck lump or hoarseness",
+  "Chest pain or fainting spells"
+ ],
+ "faq": [
+  {
+   "q": "What blood test is the main marker for medullary thyroid carcinoma?",
+   "a": "Calcitonin is the main biochemical marker."
+  },
+  {
+   "q": "Is medullary thyroid carcinoma hereditary?",
+   "a": "It is hereditary in MEN2 syndromes; sporadic cases also occur."
+  },
+  {
+   "q": "Why are GLP‑1 agonist drugs avoided in these patients?",
+   "a": "They carry a warning for medullary thyroid carcinoma risk."
+  }
+ ],
+ "exam": [
+  "What is the single most important biochemical marker for medullary thyroid carcinoma? — Calcitonin is the key marker; it is raised in most patients and used for diagnosis and monitoring.",
+  "How does medullary thyroid carcinoma differ from differentiated thyroid carcinoma in terms of iodine uptake? — MTC does not take up iodine; differentiated thyroid carcinoma typically does, which guides imaging and treatment.",
+  "What genetic testing is indicated for a patient diagnosed with sporadic medullary thyroid carcinoma? — RET proto-oncogene sequencing is indicated to look for somatic mutations and to cascade-test family members.",
+  "Why is total thyroidectomy the standard initial surgical treatment for medullary thyroid carcinoma? — It removes the primary tumor and allows accurate staging; lymph node dissection is often performed concurrently.",
+  "What are the characteristic features of MEN2A syndrome? — Medullary thyroid carcinoma, pheochromocytoma, and hyperparathyroidism in 20 to 30% of cases.",
+  "Why is prophylactic thyroidectomy recommended for children who carry a RET mutation in MEN2? — To prevent development of medullary thyroid carcinoma, which has a very high lifetime risk if the mutation is present.",
+  "What is the role of calcitonin in the body, and why is it unreliable for assessing calcium levels in medullary thyroid carcinoma? — Calcitonin is produced by C-cells and lowers calcium, but its levels have little effect on calcium even when greatly raised in MTC.",
+  "Which drug class must be avoided in patients with a personal or family history of medullary thyroid carcinoma or MEN‑2? — GLP‑1 agonists are contraindicated due to thyroid C-cell tumor risk observed in animal studies.",
+  "Describe the typical presentation of a patient with MEN2B syndrome. — MTC, pheochromocytoma, mucosal neuromas, marfanoid habitus, and medullary thyroid carcinoma often presenting in infancy.",
+  "What is the significance of elevated serum calcitonin levels in a patient with a thyroid nodule? — It raises suspicion for medullary thyroid carcinoma and warrants further investigation with ultrasound and genetic testing.",
+  "How is medullary thyroid carcinoma staged, and why is neck ultrasound essential? — Staging is based on tumor size, local invasion, and lymph node metastasis; neck ultrasound evaluates lymph nodes and guides biopsy."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old patient presents with a thyroid nodule and elevated serum calcitonin. Genetic testing reveals a RET mutation. Which associated feature most strongly suggests MEN2A over other MEN subtypes?",
+   "o": [
+    "Pancreatic neuroendocrine tumor",
+    "Pituitary adenoma",
+    "Parathyroid hyperplasia",
+    "Cutaneous mucosal neuromas",
+    "Adrenal cortical adenoma"
+   ],
+   "a": 2,
+   "e": "Parathyroid hyperplasia is a hallmark of MEN2A, occurring in 20-30% of cases. Pituitary adenomas and pancreatic NETs define MEN1. Cutaneous mucosal neuromas are characteristic of MEN2B. Adrenal cortical adenomas are not typical of MEN2."
+  },
+  {
+   "q": "Which statement regarding calcitonin in medullary thyroid carcinoma is most accurate?",
+   "o": [
+    "Calcitonin significantly elevates serum calcium levels",
+    "Calcitonin has little effect on calcium even when greatly raised",
+    "Calcitonin levels normalize with bisphosphonate therapy",
+    "Elevated calcitonin always indicates metastatic disease",
+    "Calcitonin is the primary hormone responsible for hypercalcemia"
+   ],
+   "a": 1,
+   "e": "Calcitonin has little effect on calcium metabolism even when markedly elevated in MTC. Hypercalcemia in MTC, if present, results from other mechanisms. Bisphosphonates may treat symptoms but do not normalize calcitonin. Calcitonin is a diagnostic marker, not the cause of hypercalcemia."
+  },
+  {
+   "q": "A patient with known MEN2A syndrome undergoes total thyroidectomy. Histopathology confirms medullary thyroid carcinoma. What is the most appropriate next step regarding lymph node management?",
+   "o": [
+    "Central neck dissection is recommended for all MTC cases to assess nodal disease",
+    "Modified radical neck dissection is reserved for advanced cases",
+    "Lateral neck dissection is not routine without evidence of disease",
+    "Observation alone is insufficient for confirmed MTC",
+    "Imaging surveillance replaces surgical nodal assessment"
+   ],
+   "a": 0,
+   "e": "Central neck dissection is recommended for all MTC cases to accurately stage the disease and remove potential micrometastases. Modified radical neck dissection is reserved for clinically positive lateral nodes. Observation alone is inadequate for definitive management. Lateral neck dissection is not primary treatment without evidence of disease."
+  },
+  {
+   "q": "Which GLP-1 agonist consideration is most critical for a patient with a family history of medullary thyroid carcinoma?",
+   "o": [
+    "Can be used with careful monitoring",
+    "Requires dose reduction by 50%",
+    "Should be avoided due to thyroid C-cell tumor risk",
+    "No restrictions if no personal history exists",
+    "Only contraindicated in MEN1 syndrome"
+   ],
+   "a": 2,
+   "e": "GLP-1 agonists carry a boxed warning for thyroid C-cell tumors in rodent studies and are contraindicated in patients with personal or family history of MTC or MEN-2. This restriction applies regardless of other metabolic comorbidities. The risk outweighs potential benefits in this genetic context."
+  },
+  {
+   "q": "A 45-year-old with MEN2B presents with a thyroid mass. Which physical finding would most strongly suggest the MEN2B phenotype?",
+   "o": [
+    "Palpable cervical lymph nodes",
+    "Mucocutaneous mucosal neuromas",
+    "Hyperkeratotic skin lesions",
+    "Retinal hamartomas",
+    "Bilateral adrenal masses"
+   ],
+   "a": 1,
+   "e": "Mucocutaneous mucosal neuromas are a hallmark physical feature of MEN2B, often involving the lips, tongue, and conjunctiva. Cervical lymph nodes may be enlarged from MTC but are not specific. Retinal hamartomas are associated with tuberous sclerosis. Bilateral adrenal masses suggest pheochromocytoma but are not MEN2B-specific."
+  },
+  {
+   "q": "Calcitonin stimulation testing is performed to evaluate suspected MTC. Which stimulus is most commonly used?",
+   "o": [
+    "Intravenous calcium infusion",
+    "Subcutaneous glucagon",
+    "Intramuscular pentagastrin",
+    "Oral calcium carbonate",
+    "Inhaled adenosine"
+   ],
+   "a": 2,
+   "e": "Pentagastrin stimulation testing is the standard provocative test for evaluating suspected MTC. Calcium stimulation may be used in some protocols but pentagastrin is more commonly employed. Glucagon, oral calcium, and adenosine are not standard stimuli for calcitonin stimulation testing."
+  },
+  {
+   "q": "A 35-year-old patient presents with a thyroid nodule and episodic flushing. Family history reveals a sibling with pheochromocytoma. Which genetic mutation is most likely responsible?",
+   "o": [
+    "MEN1 mutation",
+    "RET proto-oncogene mutation",
+    "NF1 mutation",
+    "VHL mutation",
+    "PTEN mutation"
+   ],
+   "a": 1,
+   "e": "The clinical picture of thyroid nodule with familial pheochromocytoma is classic for MEN2, caused by RET proto-oncogene mutations. MEN1 involves parathyroid, pancreas, and pituitary tumors. NF1 and VHL are associated with different tumor syndromes. PTEN mutations cause Cowden syndrome."
+  },
+  {
+   "q": "Which of the following statements regarding calcitonin in Medullary Thyroid Carcinoma is correct?",
+   "o": [
+    "Calcitonin has little effect on calcium even when greatly raised",
+    "Calcitonin markedly elevates serum calcium levels",
+    "Calcitonin is produced by follicular C-cells",
+    "Calcitonin levels are typically normal in MTC",
+    "Calcitonin is the primary hormone regulating bone resorption"
+   ],
+   "a": 0,
+   "e": "In MTC, calcitonin is greatly elevated but has minimal effect on serum calcium levels because it primarily regulates calcium via osteoblast activity, not osteoclast activation. Follicular C-cells produce calcitonin, not parafollicular C-cells (which is a distractor error). Normal calcitonin levels effectively rule out MTC."
+  },
+  {
+   "q": "A patient with known MEN2A syndrome presents for counseling. Which associated feature carries the highest immediate mortality risk?",
+   "o": [
+    "Medullary thyroid carcinoma",
+    "Pheochromocytoma",
+    "Hyperparathyroidism",
+    "Gastrointestinal polyps",
+    "Mucosal neuromas"
+   ],
+   "a": 1,
+   "e": "Pheochromocytoma in MEN2A can cause life-threatening hypertensive crises if unrecognized during surgery. While MTC is the hallmark feature, it is less acutely lethal than untreated pheochromocytoma. Hyperparathyroidism in MEN2A is usually mild. Mucosal neuromas and GI polyps are features of MEN2B."
+  },
+  {
+   "q": "Which intervention is recommended for asymptomatic RET mutation carriers in MEN2 families?",
+   "o": [
+    "Active surveillance with annual ultrasound only",
+    "Prophylactic thyroidectomy in childhood",
+    "Total thyroidectomy after age 50",
+    "Radioactive iodine therapy",
+    "Observation with calcitonin monitoring only"
+   ],
+   "a": 1,
+   "e": "Current guidelines recommend prophylactic thyroidectomy for RET mutation carriers, typically in childhood, to prevent MTC development. Active surveillance alone is insufficient as MTC can become metastatic before detection. Radioactive iodine is ineffective as MTC is not iodine-avid. Observation delays necessary preventive intervention."
+  },
+  {
+   "q": "A patient with suspected MTC has a serum calcitonin of 150 pg/mL. What is the most appropriate next step in management?",
+   "o": [
+    "Repeat calcitonin in 3 months",
+    "Fine needle aspiration biopsy",
+    "Whole body iodine scan",
+    "MRI of abdomen",
+    "Genetic testing for RET mutation"
+   ],
+   "a": 4,
+   "e": "Elevated calcitonin in the setting of thyroid nodule warrants RET genetic testing to evaluate for MEN2 syndrome. FNA may be performed but genetic testing guides family screening. Whole body iodine scan is not useful as MTC is not iodine-avid. MRI abdomen screens for pheochromocytoma but genetic testing is the priority finding."
+  },
+  {
+   "q": "Which feature distinguishes MEN2B from MEN2A?",
+   "o": [
+    "Presence of pheochromocytoma",
+    "Medullary thyroid carcinoma",
+    "Mucosal neuromas and marfanoid habitus",
+    "Hyperparathyroidism",
+    "Pheochromocytoma and hyperparathyroidism"
+   ],
+   "a": 2,
+   "e": "MEN2B is characterized by mucosal neuromas, marfanoid habitus, and mucosal ganglioneuromas, which are absent in MEN2A. Both types share MTC and pheochromocytoma. Hyperparathyroidism is more common in MEN2A (20-30%) than MEN2B. The marfanoid appearance results from mucosal neuromas and soft tissue changes."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain why calcitonin is a biochemical marker for medullary thyroid carcinoma despite having little effect on serum calcium.",
+   "marks": 5,
+   "answer": "Calcitonin is secreted by thyroid parafollicular C-cells, which are the origin of medullary thyroid carcinoma. Elevated calcitonin levels reflect tumour burden, but the hormone has minimal physiological role in calcium homeostasis, so levels do not correlate with calcium disturbances."
+  },
+  {
+   "q": "Describe the inheritance pattern and genetic basis of MEN2A and its association with medullary thyroid carcinoma.",
+   "marks": 5,
+   "answer": "MEN2A is inherited in an autosomal dominant pattern caused by activating mutations in the RET proto-oncogene. These mutations drive the development of medullary thyroid carcinoma, pheochromocytoma, and in 20-30% of cases, hyperparathyroidism."
+  },
+  {
+   "q": "Outline the rationale for prophylactic thyroidectomy in children from families with RET mutations.",
+   "marks": 5,
+   "answer": "Prophylactic thyroidectomy is recommended for RET mutation carriers to prevent the development of medullary thyroid carcinoma, which has a near 100% penetrance by age 70 in MEN2. Early surgery before age 5-10 years maximizes cure rates and avoids lifelong hormone replacement."
+  },
+  {
+   "q": "Discuss the clinical significance of GLP-1 agonist avoidance in patients with a personal or family history of medullary thyroid carcinoma.",
+   "marks": 5,
+   "answer": "GLP-1 agonists carry a boxed warning regarding thyroid C-cell tumours based on rodent studies. In humans with personal or family history of medullary thyroid carcinoma or MEN2, these drugs are contraindicated due to the theoretical and observed risk of stimulating C-cell proliferation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Medullary Thyroid Carcinoma: Biochemistry, Genetics and Clinical Management",
+   "marks": 20,
+   "answer": "**Definition and Cellular Origin (4 marks)** Medullary thyroid carcinoma (MTC) arises from parafollicular C-cells of the thyroid gland. These cells originate from neural crest cells and normally produce calcitonin. MTC can occur sporadically or as part of inherited cancer syndromes. **Genetic Basis and Syndromes (4 marks)** The defining genetic cause of familial MTC is activating mutations in the RET proto-oncogene. MEN2A involves RET mutations causing medullary thyroid carcinoma, pheochromocytoma, and hyperparathyroidism in 20-30%. MEN2B features MTC, pheochromocytoma, mucosal neuromas, and marfanoid habitus. Sporadic MTC also frequently harbours RET mutations, particularly at codon 918. **Biochemistry and Clinical Features (4 marks)** MTC secretes calcitonin and carcinoembryonic antigen (CEA). Calcitonin has little effect on serum calcium even when massively elevated. Patients may present with a neck mass, hoarseness (recurrent laryngeal nerve involvement), or diarrhoea due to calcitonin-related effects. Biochemically, markedly elevated basal and stimulated calcitonin confirms the diagnosis. **Investigations and Management (4 marks)** Diagnosis relies on serum calcitonin measurement, neck ultrasound, and genetic testing for RET mutations. Imaging (CT/MRI) stages local disease and screens for metastatic pheochromocytoma. The cornerstone of treatment is total thyroidectomy with central lymph node dissection. Prophylactic thyroidectomy is advised for RET mutation carriers. Postoperative monitoring of calcitonin assesses surgical success. **Complications and Prognosis (4 marks)** Local recurrence and distant metastases, particularly to lymph nodes, liver, and bone, can occur. Serum calcitonin doubling time predicts survival; a doubling time <6 months indicates aggressive disease. Distant metastases are often fatal, but early surgical intervention offers long-term survival in localized disease."
+  }
+ ],
+ "related": [
+  "Thyroid cancer",
+  "Multiple Endocrine Neoplasia type 2",
+  "Calcitonin",
+  "RET proto-oncogene",
+  "Pheochromocytoma"
+ ],
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

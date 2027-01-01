@@ -1,233 +1,427 @@
 {
  "medical": true,
- "title": "Orchitis",
+ "clinicalScope": "Inflammation of the testis, usually acute bacterial or viral, affecting young men and children in East Africa",
+ "title": "Orchitis Pathology",
  "subject": "Pathology",
- "summary": "Acute inflammation of the testis, usually bacterial or viral, presenting with pain, swelling and systemic signs. Diagnosis relies on history, exam and basic labs; treatment is prompt antibiotics and supportive care.",
+ "summary": "Plain language: Swelling and pain in one or both testicles, often with fever. Clinical: Acute testicular inflammation, typically unilateral, with systemic signs. Precise: Inflammation of the testicular parenchyma, commonly viral (mumps) or bacterial ascending from urinary tract.",
  "aka": [
   "Testicular inflammation",
-  "Epididymo-orchitis (when epididymis involved)"
+  "Acute orchitis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Mumps virus or E. coli"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets or ascending UTI"
+  },
+  {
+   "a": "Key test",
+   "b": "Urine PCR or culture for organisms"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Analgesics and antibiotics if bacterial"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Orchitis is inflammation of the testis, often with epididymal involvement. It is diagnosed clinically by pain, swelling, erythema and systemic features, confirmed by basic labs and imaging when available.",
+   "h": "Definition and classification",
+   "p": "Acute inflammation of the testicular tissue, typically unilateral, often with systemic viral or bacterial infection. Distinguish from epididymo-orchitis where the epididymis is also involved.",
    "b": [
-    "Painful, unilateral testicular swelling",
-    "Redness, warmth, tenderness",
-    "Systemic fever, malaise"
+    "Sudden testicular swelling and pain",
+    "Often unilateral onset",
+    "May accompany parotitis in mumps",
+    "Distinguish from torsion by gradual onset",
+    "Systemic fever may precede",
+    "Nausea or vomiting possible"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Common in unvaccinated children with mumps; in East Africa, bacterial orchitis frequent in young men with UTIs. Seasonal mumps peaks in dry months. Outbreaks occur in crowded settings like schools or barracks.",
+   "b": [
+    "Mumps virus: pre-vaccination childhood disease",
+    "Bacterial: young sexually active men",
+    "East Africa: both viral and bacterial common",
+    "Peaks in dry season in some regions",
+    "Overcrowding increases transmission risk",
+    "Unvaccinated populations at highest risk"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Viruses (mumps, coxsackie) or bacteria (E. coli, Klebsiella) cause inflammation. Risk factors include lack of mumps vaccination, unprotected sex, urinary catheterisation, and incomplete foreskin retraction causing stasis.",
+   "b": [
+    "Mumps virus: most common viral cause",
+    "E. coli: typical bacterial pathogen",
+    "No mumps vaccination: major risk factor",
+    "Unprotected sex: increases bacterial risk",
+    "Urinary catheter: introduces bacteria",
+    "Foreskin issues: promotes stasis and infection"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Virus or bacteria reach testis via bloodstream or ascending urethra, triggering inflammation. Viral: mumps viraemia infects seminiferous tubules. Bacterial: organisms ascend from urethra, invade tunica albuginea, causing ischemia and swelling.",
+   "b": [
+    "Mumps: viraemia seeds the testis",
+    "Bacteria: ascending urethral route",
+    "Inflammation damages seminiferous tubules",
+    "Ischemia contributes to swelling",
+    "Hydrocele may develop secondarily",
+    "Spermatozoa may become anti-genic"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Orchitis is acute inflammation of the testis, most commonly viral (mumps) or bacterial in origin. Grossly, the testis becomes enlarged, swollen, and hyperemic; microscopically, there is diffuse parenchymal inflammation with necrosis of seminiferous tubules and infiltration by neutrophils and lymphocytes.",
+   "b": [
+    "Grossly testis is enlarged, swollen, and hyperemic",
+    "Microscopically diffuse parenchymal inflammation present",
+    "Seminiferous tubule necrosis occurs in severe cases",
+    "Infiltration by neutrophils and lymphocytes is typical",
+    "Interstitial edema and vascular congestion are common",
+    "Germinal epithelium may show sloughing or atrophy"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The hallmark is acute unilateral testicular pain and swelling, often accompanied by systemic signs. Nausea and vomiting may occur due to severe pain. The overlying skin may appear red and warm. Fever is common, especially with viral etiology.",
+   "b": [
+    "Acute unilateral testicular pain and swelling",
+    "Overlying skin may appear red and warm",
+    "Fever is common, especially with viral cause",
+    "Nausea and vomiting may occur from severe pain",
+    "Systemic symptoms like malaise often present",
+    "Pain may radiate to the groin or abdomen"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history should elicit recent infections, urinary symptoms, or sexual risk factors. Examination reveals a tender, swollen testis with possible elevation of the testis (Prehn's sign may provide relief, though not diagnostic). The contralateral testis is typically spared initially.",
+   "b": [
+    "History should ask about recent infections or urinary symptoms",
+    "Examination reveals tender, swollen testis",
+    "Prehn's sign may relieve pain but is not diagnostic",
+    "Contralateral testis typically spared initially",
+    "Skin over testis may be erythematous and warm",
+    "Examination of inguinal nodes for lymphadenopathy"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations aim to confirm the diagnosis, identify the causative organism, and exclude testicular torsion. Key tests include urinalysis, blood work, and scrotal ultrasound. Interpretation relies on excluding emergency causes and identifying specific pathogens.",
+   "b": [
+    "Urinalysis: pyuria or bacteriuria suggests bacterial cause",
+    "Blood CRP: typically elevated in bacterial orchitis",
+    "Scrotal ultrasound: shows enlarged testis with increased blood flow",
+    "Ultrasound excludes torsion by demonstrating preserved vascularity",
+    "PCR or culture: identifies specific organism if needed",
+    "Raised ESR may support inflammatory diagnosis"
    ],
    "t": [
     {
-     "a": "CBC",
-     "b": "Rule out neutrophilia indicating bacterial infection; leukocytosis supports acute inflammation"
+     "a": "Urinalysis",
+     "b": "Answers if urinary infection is present; pyuria or bacteriuria suggests bacterial orchitis"
     },
     {
-     "a": "Urine dipstick",
-     "b": "Detect pyuria or haematuria suggesting urinary source"
+     "a": "Scrotal ultrasound",
+     "b": "Answers if torsion is present; shows enlarged testis with preserved/hyperemic blood flow"
     },
     {
-     "a": "Ultrasound (if available)",
-     "b": "Differentiate abscess, torsion or tumour; shows increased echogenicity and hyperemia"
+     "a": "Blood CRP/ESR",
+     "b": "Answers if significant inflammation is present; typically elevated in bacterial orchitis"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acute testicular pain in young men may arise from sexually transmitted infections or urinary tract bacteria; in older men or those with urinary symptoms, gram-negative enteric organisms are more common. Viral causes include mumps and varicella. Always exclude testicular torsion as a surgical emergency.",
+   "b": [
+    "Mumps orchitis: bilateral parotitis history, young adult, seasonal",
+    "STI-related: young, active sexual contact, urethral discharge",
+    "UTI-related: older age, urinary symptoms, catheterisation",
+    "Testicular torsion: sudden onset, high ride, absent cremasteric reflex",
+    "Hematocele or hernia: transillumination positive, swelling above testis",
+    "Filarial orchitis: endemic area, chronic swelling, lymphangitis"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by pain intensity, systemic signs and organ dysfunction. Mild cases respond to oral antibiotics; severe cases may need IV therapy and surgical drainage.",
+   "p": "Severity is assessed by testicular swelling, pain duration, fever, and laboratory markers. Mumps orchitis carries a higher risk of bilateral involvement and testicular atrophy. Staging relies on clinical examination and ultrasound findings of testicular hyperemia or necrosis.",
    "b": [
-    "Mild: localized pain, low fever, no systemic toxicity",
-    "Moderate: high fever, significant swelling, possible abscess",
-    "Severe: septic shock, testicular necrosis, potential loss of fertility"
+    "Mild: unilateral swelling <48 hours, low fever, tender testis",
+    "Moderate: swelling >48 hours, high fever, elevated WBC",
+    "Severe: testicular necrosis, abscess formation, sepsis signs",
+    "Bilateral orchitis: mumps, worse prognosis for fertility",
+    "Ultrasound: increased blood flow indicates inflammation",
+    "Atrophy risk: highest with delayed treatment or mumps etiology"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, the leading causes are bacterial epididymo‑orchitis and viral mumps orchitis. Other important causes include TB, schistosomiasis, and HIV‑related opportunistic infections.",
+   "h": "Management, step by step",
+   "p": "Management targets the underlying cause while relieving pain and preventing complications. Supportive care is central; antibiotics if bacterial aetiology suspected. Surgical exploration is required if torsion is suspected. Advise scrotal support and analgesia.",
    "b": [
-    "Enteric gram‑negative bacilli (E. coli) from urinary tract",
-    "Streptococcus pneumoniae, Haemophilus influenzae in children",
-    "Mumps virus in unvaccinated adolescents",
-    "Mycobacterium tuberculosis in endemic areas",
-    "Schistosoma haematobium eggs causing granulomatous inflammation"
-   ],
-   "t": [
-    {
-     "a": "Urine culture",
-     "b": "Identify bacterial pathogen; guides antibiotic choice"
-    },
-    {
-     "a": "Serology for mumps",
-     "b": "Positive IgM confirms viral orchitis"
-    },
-    {
-     "a": "Mantoux test / GeneXpert",
-     "b": "Suggests TB involvement if positive"
-    }
+    "Empiric antibiotics if urinary symptoms or STI risk factors",
+    "Rest and scrotal elevation with tight underwear",
+    "Analgesics: NSAIDs or paracetamol for pain and inflammation",
+    "Antivirals not routinely needed unless severe mumps",
+    "Surgical exploration if torsion suspected clinically",
+    "Follow-up semen analysis after 6-12 months if atrophy suspected"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report sudden, severe testicular pain, often with swelling and erythema. Systemic symptoms like fever, chills, and nausea are common. In children, pain may be less localized.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotic choice depends on likely aetiology: young sexually active men cover Chlamydia and Gonorrhoea; older men or urinary tract instrumentation cover gram-negative enteric bacteria. Adverse effects and resistance patterns guide selection.",
    "b": [
-    "Pain starts abruptly, may radiate to groin",
-    "Swelling is often unilateral",
-    "Redness and warmth over the testis",
-    "Fever >38°C, chills, malaise"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Look for tenderness, guarding, and testicular enlargement; check for cremasteric reflex"
-    },
-    {
-     "a": "Patient history",
-     "b": "Ask about recent infections, sexual activity, trauma, or vaccination status"
-    }
+    "Ceftriaxone: third-gen cephalosporin, parenteral, covers Neisseria",
+    "Doxycycline: oral, covers Chlamydia, contraindicated in pregnancy",
+    "Ciprofloxacin: gram-negative coverage, avoid in young children",
+    "Adverse effects: GI upset, C. difficile risk, photosensitivity",
+    "Resistance: emerging gonorrhoea resistance to oral agents",
+    "Monitor: treatment response, symptom resolution at 48-72 hours"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Basic investigations are essential; advanced imaging is used when available. Results guide treatment and rule out mimics.",
+   "h": "Complications and red flags",
+   "p": "Orchitis involves testicular inflammation; timely treatment prevents permanent damage. Red flags include sudden severe pain, high fever, or scrotal skin changes suggesting necrosis.",
    "b": [
-    "CBC – leukocytosis indicates infection"
-   ],
-   "t": [
-    {
-     "a": "Urine dipstick",
-     "b": "Detects pyuria or haematuria; positive suggests urinary source"
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Differentiates abscess, torsion, tumour; shows increased vascularity in orchitis"
-    },
-    {
-     "a": "Serology (mumps IgM)",
-     "b": "Positive confirms viral orchitis"
-    }
+    "Testicular atrophy may follow bilateral or severe unilateral orchitis",
+    "Fertility impairment risk rises with delayed treatment or bilateral disease",
+    "Fournier's gangrene is a rare but fatal necrotizing fasciitis complication",
+    "Hydrocele may develop secondary to tunica albuginea damage",
+    "Testicular abscess formation requires surgical drainage if conservative care fails",
+    "Mumps orchitis carries higher sterility risk if occurring after puberty"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent red flags include sudden testicular loss, severe pain unrelieved by analgesia, high fever, or signs of sepsis. Complications may be abscess, infertility, or testicular necrosis.",
+   "h": "Special groups",
+   "p": "Management must adjust for physiology and comorbidities; infections behave differently across the lifespan.",
    "b": [
-    "Severe pain with no relief",
-    "High fever >39°C",
-    "Rapid swelling",
-    "Signs of sepsis (tachycardia, hypotension)"
-   ],
-   "t": [
-    {
-     "a": "Vital signs",
-     "b": "Monitor temperature, heart rate, blood pressure; abnormal values indicate systemic involvement"
-    },
-    {
-     "a": "Repeat ultrasound",
-     "b": "Detect abscess formation or evolving necrosis"
-    }
+    "Pregnancy: maternal orchitis is rare; fetal risk stems from underlying systemic infection",
+    "Breastfeeding: mastitis may coexist; ensure breast emptying to reduce stasis",
+    "Newborns and children: viral causes (e.g., mumps) are common; BCG scar may suggest TB",
+    "Older people: urinary retention and prostate enlargement predispose to epididymo-orchitis",
+    "Kidney disease: impaired immunity may prolong infection; monitor renal function",
+    "HIV: increased susceptibility to atypical organisms; screen for STIs routinely"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause with appropriate antibiotics, provide analgesia, and monitor for complications. Supportive care includes scrotal elevation and rest.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Vaccination and safe practices prevent viral etiologies; early treatment preserves fertility. Most uncomplicated cases resolve without sequelae.",
    "b": [
-    "Empiric antibiotics: fluoroquinolone + ceftriaxone (or amoxicillin‑clavulanate if STI suspected)"
-   ],
-   "t": [
-    {
-     "a": "Antibiotics",
-     "b": "Cover gram‑negative urinary pathogens; avoid aminoglycosides due to nephrotoxicity"
-    },
-    {
-     "a": "Analgesia",
-     "b": "NSAIDs for pain; avoid NSAIDs if renal impairment suspected"
-    },
-    {
-     "a": "Scrotal support",
-     "b": "Elevate testis to reduce edema"
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Patients should be reassessed in 48–72 hours; repeat ultrasound if pain persists. Prevention focuses on vaccination against mumps and safe sexual practices.",
-   "b": [
-    "Re‑evaluate pain and fever reduction"
-   ],
-   "t": [
-    {
-     "a": "Vaccination",
-     "b": "Mumps vaccine reduces incidence of viral orchitis"
-    },
-    {
-     "a": "Safe sex education",
-     "b": "Prevents sexually transmitted epididymo‑orchitis"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Differential includes testicular torsion, epididymitis alone, hernia, tumour, and trauma.",
-   "b": [
-    "Testicular torsion – sudden, severe pain, absent cremasteric reflex"
-   ],
-   "t": [
-    {
-     "a": "Cremasteric reflex",
-     "b": "Absent in torsion, present in orchitis"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal ultrasound may miss early abscess; leukocytosis can be absent in early viral cases; urine dipstick may be negative if infection is purely testicular.",
-   "b": [
-    "Early abscess – ultrasound may appear normal"
-   ],
-   "t": [
-    {
-     "a": "Repeat imaging",
-     "b": "If clinical suspicion remains high"
-    }
+    "Primary prevention: MMR vaccination eliminates mumps-related orchitis",
+    "Secondary prevention: prompt antibiotic course stops progression to abscess",
+    "Tertiary prevention: fertility counseling if testicular atrophy occurs",
+    "Vaccination: MMR for children; travel vaccines for endemic viral agents",
+    "Screening: sexual health checks for high-risk exposure groups",
+    "Follow-up: semen analysis at 3 months if fertility concerns persist after mumps orchitis"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe pain not relieved by analgesia",
-  "High fever >39°C",
-  "Rapid swelling",
-  "Signs of sepsis (tachycardia, hypotension)"
+  "Sudden severe testicular pain",
+  "Nausea or vomiting with scrotal swelling",
+  "Fever with unilateral testicular swelling",
+  "Skin discoloration (redness or bruising) of the scrotum"
  ],
  "faq": [
   {
-   "q": "Can orchitis happen in both testes?",
-   "a": "Yes, but unilateral involvement is more common; bilateral disease may suggest systemic infection or mumps."
+   "q": "Is orchitis common in adults?",
+   "a": "Yes, especially in older men; typically caused by urinary tract bacteria, not sexually transmitted infections."
   },
   {
-   "q": "Is mumps orchitis preventable?",
-   "a": "Yes, routine mumps vaccination prevents most cases."
+   "q": "Can mumps cause orchitis?",
+   "a": "Yes, mumps orchitis typically occurs after parotitis and may lead to testicular atrophy, though fertility is rarely affected."
   },
   {
-   "q": "Do antibiotics always cure orchitis?",
-   "a": "Most bacterial cases respond, but viral orchitis requires supportive care; complications may persist."
+   "q": "Is orchitis contagious?",
+   "a": "The underlying infection (mumps or bacteria) may be contagious, but orchitis itself is the inflammatory response in the testicle."
   }
  ],
  "exam": [
-  "A 16‑year‑old presents with sudden left testicular pain and fever. What is the first step in management? — Assess for torsion, check cremasteric reflex, then start empiric antibiotics if reflex present.",
-  "A 30‑year‑old man with epididymo‑orchitis has persistent pain after 48 hours of antibiotics. What is the next investigation? — Repeat scrotal ultrasound to look for abscess.",
-  "Why is a fluoroquinolone chosen for bacterial orchitis in a low‑resource setting? — It covers E. coli and is orally available; alternatives may be unavailable or more toxic.",
-  "What red flag would prompt immediate surgical exploration? — Sudden testicular loss or absent cremasteric reflex.",
-  "How does mumps orchitis differ clinically from bacterial orchitis? — Mumps causes bilateral pain, low fever, and is confirmed by IgM serology.",
-  "What is the main complication of untreated orchitis? — Testicular abscess or necrosis leading to infertility."
+  "What is the most common cause of acute orchitis in older men? — Urinary tract pathogens (e.g., E. coli), not sexually transmitted infections.",
+  "How does mumps orchitis differ from bacterial orchitis? — Mumps typically occurs after parotitis, is viral, and often bilateral; bacterial is usually unilateral and linked to urinary pathogens or STIs.",
+  "Which examination finding differentiates testicular torsion from epididymo-orchitis? — Torsion presents with a high-lying, transversely lying testis with exquisite tenderness; epididymo-orchitis typically has a swollen, tender epididymis separate from the testis.",
+  "Why is ibuprofen or diclofenac recommended as first-line for orchitis? — They reduce inflammation and pain; opioids are generally avoided unless pain is severe and unresponsive.",
+  "What red flag in a patient with scrotal pain requires immediate surgical referral? — A high-lying testis with horizontal lie and absent cremasteric reflex suggests testicular torsion.",
+  "How does schistosomiasis present in the scrotum and why is it important? — It can cause granulomatous inflammation of the epididymis; terminal haematuria in an endemic area is a key clue.",
+  "What is the typical epidemiological pattern of mumps orchitis in a low-resource setting with low vaccination coverage? — It is a common complication of mumps infection in unvaccinated children and adolescents.",
+  "Why is ceftriaxone or doxycycline often used empirically for suspected epididymo-orchitis in sexually active young men? — To cover likely Neisseria gonorrhoeae and Chlamydia trachomatis until specific results are available.",
+  "What long-term complication can result from severe mumps orchitis and what is the rationale for monitoring? — Testicular atrophy; monitoring is important to assess fertility risk and rule out other causes of testicular shrinkage.",
+  "How should a clinician differentiate orchitis from a testicular tumor based on history and examination? — Orchitis usually has an acute onset with fever and urinary symptoms; a tumor is typically a painless, hard mass found incidentally, though both require urgent ultrasound.",
+  "What role does HIV status play in the presentation and management of orchitis? — Immunosuppressed patients may have atypical presentations, higher risk of recurrent infection, and require careful exclusion of tuberculosis."
  ],
- "related": [
-  "Epididymitis",
-  "Testicular torsion",
-  "Mumps",
-  "Urinary tract infection",
-  "Schistosomiasis"
+ "mcqs": [
+  {
+   "q": "A 12‑year‑old boy presents with fever, sore throat, and swelling of the left testis. He has not received MMR vaccine. Which pathogen is most likely responsible for his testicular inflammation?",
+   "o": [
+    "Streptococcus pyogenes",
+    "Escherichia coli",
+    "Mycoplasma pneumoniae",
+    "Mumps virus",
+    "Chlamydia trachomatis"
+   ],
+   "a": 3,
+   "e": "Mumps virus causes parotitis and orchitis in unvaccinated children. Other organisms cause epididymo‑orchitis but not parotitis."
+  },
+  {
+   "q": "A 28‑year‑old man with a history of recent urethritis develops sudden, severe left testicular pain and swelling. Which of the following is the most likely diagnosis?",
+   "o": [
+    "Testicular torsion",
+    "Epididymo‑orchitis",
+    "Inguinal hernia",
+    "Hydrocele",
+    "Varicocele"
+   ],
+   "a": 1,
+   "e": "Epididymo‑orchitis follows urethritis and presents with pain, swelling, and fever. Torsion is an emergency but lacks fever."
+  },
+  {
+   "q": "Which laboratory finding is most characteristic of bacterial epididymo‑orchitis in a young adult?",
+   "o": [
+    "Leukocytosis with neutrophil predominance",
+    "Elevated serum creatinine",
+    "Low serum sodium",
+    "High serum amylase",
+    "Elevated liver enzymes"
+   ],
+   "a": 0,
+   "e": "Bacterial epididymo‑orchitis shows leukocytosis with neutrophil predominance. Other labs are unrelated."
+  },
+  {
+   "q": "A 35‑year‑old man with chronic nephrotic syndrome develops sudden testicular swelling. Which complication is most likely?",
+   "o": [
+    "Testicular torsion",
+    "Epididymo‑orchitis",
+    "Hydrocele",
+    "Varicocele",
+    "Testicular cancer"
+   ],
+   "a": 1,
+   "e": "Nephrotic syndrome predisposes to bacterial infections, including epididymo‑orchitis. Torsion is unrelated to nephrotic syndrome."
+  },
+  {
+   "q": "During physical examination of a patient with suspected orchitis, which sign is most useful to differentiate it from testicular torsion?",
+   "o": [
+    "Positive Prehn sign (pain relief on elevation)",
+    "Absent cremasteric reflex",
+    "Hard, immobile testis",
+    "Painful cremasteric reflex",
+    "Swelling of the scrotum"
+   ],
+   "a": 0,
+   "e": "Positive Prehn sign (pain relief on elevation) suggests epididymo‑orchitis; torsion usually has no relief. Hardness and immobility point to torsion."
+  },
+  {
+   "q": "Which imaging modality is preferred for evaluating a suspected case of orchitis in a low‑resource setting?",
+   "o": [
+    "Ultrasound with Doppler",
+    "CT scan of the pelvis",
+    "MRI of the scrotum",
+    "Plain radiograph of the abdomen",
+    "X‑ray of the scrotum"
+   ],
+   "a": 0,
+   "e": "Scrotal ultrasound with Doppler is the first‑line, readily available, and non‑invasive test to confirm orchitis and rule out torsion."
+  },
+  {
+   "q": "A 25-year-old man presents with acute unilateral testicular pain and swelling 3 days after mumps infection. What is the most likely etiology?",
+   "o": [
+    "Escherichia coli",
+    "Neisseria gonorrhoeae",
+    "Mumps virus",
+    "Chlamydia trachomatis",
+    "Mycobacterium tuberculosis"
+   ],
+   "a": 2,
+   "e": "Mumps virus is the classic cause of orchitis in post-pubertal males following infection. Gonorrhoeae and Chlamydia are sexually transmitted causes in younger men. E. coli typically causes epididymo-orchitis in older men or UTI patients."
+  },
+  {
+   "q": "A 40-year-old man with poorly controlled type 2 diabetes presents with acute unilateral testicular swelling. Which pathogen is most likely?",
+   "o": [
+    "Streptococcus pyogenes",
+    "Escherichia coli",
+    "Mycobacterium tuberculosis",
+    "Treponema pallidum",
+    "Candida albicans"
+   ],
+   "a": 1,
+   "e": "Escherichia coli is the most common uropathogen causing acute epididymo-orchitis, especially in older men and those with comorbidities like diabetes. Streptococcus pyogenes is less common. TB orchitis is subacute/chronic."
+  },
+  {
+   "q": "A 15-year-old boy from a schistosomiasis-endemic area presents with painless testicular swelling and terminal haematuria. What is the most likely diagnosis?",
+   "o": [
+    "Acute bacterial epididymo-orchitis",
+    "Schistosomiasis orchitis",
+    "Testicular torsion",
+    "Hydrocele",
+    "Mumps orchitis"
+   ],
+   "a": 1,
+   "e": "Schistosomiasis can involve the genitourinary tract, causing bladder wall egg deposition leading to terminal haematuria and potentially testicular involvement. Acute bacterial epididymo-orchitis typically presents with acute pain and fever."
+  },
+  {
+   "q": "A 5-year-old boy presents with acute scrotal swelling and pain. Which is the most common cause of acute scrotum in this age group?",
+   "o": [
+    "Epididymo-orchitis",
+    "Testicular torsion",
+    "Intussusception",
+    "Henoch-Schonlein purpura",
+    "Hydrocele"
+   ],
+   "a": 1,
+   "e": "Testicular torsion is the most common surgical emergency causing acute scrotum in young boys, requiring immediate intervention to salvage the testis. Epididymo-orchitis is more common in older boys and men."
+  }
  ],
+ "saqs": [
+  {
+   "q": "List four common causes of acute orchitis in a 35-year-old male presenting to a low-resource hospital.",
+   "marks": 5,
+   "answer": "Common causes include urinary tract pathogens (E. coli), sexually transmitted infections (Chlamydia trachomatis, Neisseria gonorrhoeae), mumps virus in unvaccinated individuals, and tuberculosis. In low-resource settings, schistosomiasis should also be considered."
+  },
+  {
+   "q": "Describe the typical clinical features used to differentiate acute bacterial orchitis from testicular torsion.",
+   "marks": 5,
+   "answer": "Acute bacterial orchitis presents with gradual onset of unilateral testicular pain, swelling, and erythema, often with fever and urinary symptoms. Testicular torsion presents with sudden, severe unilateral pain, nausea/vomiting, and a high-riding, tender testis. The cremasteric reflex is typically absent in torsion but present in orchitis."
+  },
+  {
+   "q": "Outline the essential investigations for a patient suspected of having acute orchitis in a low-resource setting.",
+   "marks": 5,
+   "answer": "Essential investigations include urine analysis (looking for pyuria or bacteriuria), urine microscopy/culture if available, and blood tests (C-reactive protein, full blood count). In endemic areas, consider schistosomiasis serology or urine filtration for eggs. Ultrasound is ideal but may be unavailable; clinical diagnosis is often relied upon."
+  },
+  {
+   "q": "Describe the standard management approach for acute bacterial orchitis in a patient with no complications.",
+   "marks": 5,
+   "answer": "Management consists of bed rest, scrotal elevation, and analgesia (such as NSAIDs or simple opioids). Empiric antibiotics covering urinary pathogens (e.g., a fluoroquinolone or co-trimoxazole) are prescribed for 10-14 days. Patients should be advised to follow up if symptoms worsen or do not improve within 48-72 hours."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, and management of acute orchitis in the context of a low-resource hospital.",
+   "marks": 20,
+   "answer": "Etiology and Pathophysiology: Acute orchitis is inflammation of the testicular parenchyma, typically caused by bacterial or viral infection. In prepubertal and older males, bacteria ascend from a urinary tract infection (often E. coli) or result from bacteremia. In sexually active young males, sexually transmitted infections (Chlamydia, Gonorrhoea) are common causes. Mumps virus is a significant cause in unvaccinated populations, leading to testicular atrophy via immune complex deposition and direct viral invasion. In schistosomiasis-endemic areas, eggs deposited in the genital tract can induce granulomatous inflammation. Clinical features typically include sudden or gradual unilateral scrotal pain, swelling, erythema, and fever. Nausea may occur. Examination reveals a tender, enlarged testis with possible associated epididymal swelling. Urinalysis often shows pyuria. Management is primarily supportive: bed rest, scrotal elevation, analgesia (NSAIDs or opioids), and empiric antibiotics targeting likely pathogens (e.g., urinary Gram-negatives or STIs) for 10-14 days. Complications include testicular atrophy, fibrosis, impaired fertility, and, rarely, abscess formation. In low-resource settings, diagnosis is clinical; ultrasound is used to rule out torsion. Patients should be counselled on safe sex practices and vaccination status."
+  },
+  {
+   "q": "Describe the differential diagnosis of acute scrotum and outline how to investigate and manage a case of suspected acute orchitis in a Year 4 clinical setting.",
+   "marks": 20,
+   "answer": "The differential diagnosis of acute scrotum includes testicular torsion, epididymo-orchitis, incarcerated hernia, and Fournier's gangrene. History taking should focus on onset (sudden vs. gradual), urinary symptoms, sexual history, and mumps vaccination status. Examination must assess for testicular elevation, skin changes, and the cremasteric reflex. Investigation urinalysis and urine culture are essential to identify bacteriuria. In settings with limited imaging, clinical assessment is key; ultrasound is the gold standard to differentiate torsion from inflammation. Management of acute orchitis involves analgesia, scrotal support, and a course of antibiotics covering common uropathogens or STIs depending on patient risk factors. If an abscess is suspected or the diagnosis is uncertain, surgical review is required. Follow-up is necessary to ensure resolution and assess for long-term sequelae such as testicular atrophy or infertility."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-10",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,148 +1,452 @@
 {
  "medical": true,
- "title": "Surgical Incisions in Low-Resource Settings",
+ "clinicalScope": "Surgical incisions in low‑resource East African hospitals",
+ "title": "Surgical Incisions",
  "subject": "Surgery",
- "summary": "Surgical incisions are deliberate skin cuts that expose operative fields. In low-resource hospitals, technique, choice of suture, and infection control are critical. Clinicians must assess incision integrity, anticipate complications, and manage with limited diagnostics.",
+ "summary": "Surgical incisions are deliberate cuts of skin and underlying tissues to expose an operative field. They are classified by anatomical location and closed with sutures to minimise infection and promote healing.",
  "aka": [
-  "Skin incision",
-  "Operative incision"
+  "Cutaneous incision"
+ ],
+ "glance": [
+  {
+   "a": "Location",
+   "b": "Incisions are classified by anatomical region: abdominal, thoracic, cranial, etc."
+  },
+  {
+   "a": "Closure",
+   "b": "Sutures approximate edges; absorbable for deep layers, non‑absorbable for skin."
+  },
+  {
+   "a": "Infection risk",
+   "b": "Higher in HIV/TB patients and contaminated fields."
+  },
+  {
+   "a": "Dehiscence",
+   "b": "Edge separation seen as swelling, pain, and loss of wound integrity."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A surgical incision is a planned cut through skin and subcutaneous tissue to access deeper structures. Diagnosis is clinical: location, size, and appearance of the wound.",
+   "h": "Definition and classification",
+   "p": "A surgical incision is a deliberate cut of skin and underlying tissues to access an operative field. Incisions are classified by anatomical location and depth.",
    "b": [
-    "Plan the incision based on anatomy and pathology"
+    "Abdominal incisions: midline, transverse, paramedian.",
+    "Thoracic incisions: thoracotomy, sternotomy, thoracoscopic ports.",
+    "Cranial incisions: bicoronal, pterional, suboccipital.",
+    "Limb incisions: longitudinal, transverse, oblique.",
+    "Skin closure: absorbable sutures for deep layers, non‑absorbable for skin."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Incisions are common in all surgical services; infection rates vary with patient factors and resource setting.",
+   "b": [
+    "In Kenya, surgical site infection (SSI) occurs in 5–15% of clean procedures.",
+    "HIV prevalence (~10%) and TB increase SSI risk by 2–3 fold.",
+    "Contaminated fields (e.g., bowel surgery) have SSI up to 30%.",
+    "Low‑resource hospitals report higher dehiscence due to delayed wound care.",
+    "Most SSIs are superficial; deep infections are less frequent but more severe."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "SSI and dehiscence arise from bacterial contamination, host immunity, and surgical technique.",
+   "b": [
+    "Bacterial flora: Staphylococcus aureus, coagulase‑negative staphylococci, gram‑negative rods.",
+    "Impaired immunity: HIV, malnutrition, diabetes.",
+    "Poor aseptic technique: unsterile instruments, inadequate hand hygiene.",
+    "Delayed closure: prolonged operative time increases contamination.",
+    "Patient factors: obesity, smoking, prior radiation."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "From contamination to clinical signs, the sequence involves bacterial invasion, inflammation, and tissue breakdown.",
+   "b": [
+    "Contamination during incision introduces bacteria into wound bed.",
+    "Bacteria proliferate, triggering neutrophil influx and cytokine release.",
+    "Inflammation causes edema, pain, and erythema at incision site.",
+    "If bacterial load exceeds host defenses, tissue necrosis and dehiscence occur.",
+    "Clinical signs: swelling, bruising, loss of wound edge approximation, purulent drainage."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "A surgical incision is a controlled cut through skin and subcutaneous fat to reach deeper structures. Grossly, it appears as a clean linear wound with approximated edges. Microscopically, healing involves inflammation, granulation tissue formation, collagen deposition, and re-epithelialization from the wound margins.",
+   "b": [
+    "Full-thickness skin incision through dermis and subcutaneous fat",
+    "Healing proceeds by primary intention if edges are clean and approximated",
+    "Granulation tissue fills the wound bed with new capillaries and fibroblasts",
+    "Epithelial cells migrate from wound edges to close the defect",
+    "Collagen remodeling strengthens the scar over weeks to months",
+    "Infection introduces pus, necrosis, and delayed granulation"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "A fresh surgical incision presents as a clean, straight wound with edges touching. Complications alter appearance with swelling, redness, or discharge. Wound edges that pull apart indicate dehiscence.",
+   "b": [
+    "Clean, linear wound with approximated edges in a fresh incision",
+    "Redness, swelling, and warmth suggest surgical site infection",
+    "Purulent discharge or foul smell indicates infection",
+    "Dehiscence shows wound edges separating or gaping open",
+    "Hematoma presents as a fluctuant swelling with bruising",
+    "Pain out of proportion may signal deep tissue injury"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about the operation type, time since surgery, and any postoperative symptoms. Inspect the incision for length, orientation, edge apposition, and signs of infection. Palpate for fluctuance, tenderness, and warmth. Compare both sides.",
+   "b": [
+    "Document operation date, procedure, and suture type used",
+    "Note time since surgery and any drain placement",
+    "Inspect length, direction, and edge approximation of wound",
+    "Look for redness, swelling, or discharge along the line",
+    "Palpate for thrill, warmth, or fluid fluctuation",
+    "Check surrounding skin for rashes or signs of systemic infection"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Routine labs and wound swabs help decide if infection is present and what germs to treat. Imaging is rarely needed unless deep abscess is suspected.",
+   "b": [
+    "Wound swab identifies the causative organism and sensitivities",
+    "Full blood count: raised white cells suggest infection",
+    "Blood cultures taken if systemic sepsis is suspected",
+    "Ultrasound or CT if deep abscess or organ injury is suspected",
+    "Radiograph to rule out retained foreign body or gas"
+   ],
+   "t": [
+    {
+     "a": "Wound swab culture",
+     "b": "Growth of >10^5 CFU/mL significant; report sensitivities"
+    },
+    {
+     "a": "Full blood count",
+     "b": "WBC >11×10¹²/L or left shift supports infection diagnosis"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A surgical incision creates a wound that can heal normally or develop complications. Distinguishing normal healing from infection or dehiscence is essential for safe patient care.",
+   "b": [
+    "Clean incision: minimal tissue loss, low infection risk.",
+    "Contaminated incision: spillage of gastrointestinal or urinary contents.",
+    "Infected incision: purulent discharge, redness, swelling, and pain.",
+    "Dehisced incision: wound edges separate, exposing deeper tissues.",
+    "Incisional hernia: protrusion of tissue through the scar, often months later.",
+    "Deep vein thrombosis: calf swelling and pain after prolonged immobility."
+   ],
+   "t": [
+    {
+     "a": "Wound culture",
+     "b": "Identifies organism; growth indicates infection needing antibiotics."
+    },
+    {
+     "a": "Serum albumin",
+     "b": "Low levels predict poor wound healing and dehiscence risk."
+    }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Incisions are staged by depth and contamination: superficial, partial-thickness, full-thickness, clean, clean-contaminated, contaminated, dirty.",
+   "p": "Complication severity depends on depth, infection, and patient factors. Superficial skin loss differs from deep organ space infection requiring urgent intervention.",
    "b": [
-    "Full-thickness clean incisions have lowest infection risk"
+    "Superficial surgical site infection: skin and subcutaneous tissue only.",
+    "Deep incisional infection: involves fascia or muscle layers.",
+    "Organ/space surgical site infection: affects intra-abdominal organs.",
+    "Wound dehiscence: separation of suture lines, often with evisceration.",
+    "Incisional hernia: defect in abdominal wall, classified by size and symptoms.",
+    "Systemic sepsis: fever, tachycardia, and organ dysfunction."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Incisions are intentional; complications arise from poor technique, infection, or patient factors such as malnutrition, HIV, or diabetes.",
+   "h": "Management, step by step",
+   "p": "Management focuses on wound assessment, infection control, and supporting healing. In low-resource settings, simple measures and judicious antibiotic use are key.",
    "b": [
-    "HIV and TB increase infection risk"
+    "Inspect wound for signs of infection, dehiscence, or hematoma.",
+    "Clean contaminated wounds with sterile saline; avoid harsh antiseptics.",
+    "Administer prophylactic antibiotics only if contamination is high or surgery was dirty.",
+    "Remove sutures at appropriate time (typically 7-10 days on trunk).",
+    "Manage superficial infection with local care and oral antibiotics if needed.",
+    "Refer surgically for deep infection, evisceration, or expanding hematoma."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Incisions appear as linear wounds with edges that may be approximated or sutured. Signs of poor healing include dehiscence, excessive drainage, or erythema.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in surgical incision management target infection prevention and treatment. Choice depends on likely organisms and patient allergy status.",
    "b": [
-    "Dehiscence: wound edges separate"
+    "Metronidazole: anaerobic coverage; mechanism disrupts DNA; half-life 8 hours.",
+    "Ceftriaxone: broad-spectrum cephalosporin; good gram-negative and anaerobic coverage; half-life 6-9 hours.",
+    "Doxycycline: alternative for penicillin-allergic patients; covers skin flora and some anaerobes.",
+    "Adverse effects: metronidazole causes nausea and disulfiram-like reaction with alcohol; ceftriaxone may cause C. difficile colitis.",
+    "Contraindications: avoid metronidazole in first trimester pregnancy; ceftriaxone caution with severe liver disease.",
+    "Monitoring: assess for allergic reaction, diarrhea, and treatment response within 48-72 hours."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Limited investigations are available; focus on clinical assessment and basic labs.",
-   "t": [
-    {
-     "a": "White cell count",
-     "b": "Assesses systemic infection; ↑ indicates possible wound infection"
-    },
-    {
-     "a": "CRP",
-     "b": "Marker of inflammation; ↑ suggests infection or delayed healing"
-    },
-    {
-     "a": "Blood glucose",
-     "b": "Hyperglycaemia impairs wound healing"
-    },
-    {
-     "a": "Hemoglobin",
-     "b": "Anemia reduces oxygen delivery to the wound"
-    },
-    {
-     "a": "Basic wound swab culture (if available)",
-     "b": "Identifies bacterial flora; guides antibiotic choice"
-    }
+   "h": "Complications and red flags",
+   "p": "Surgical incisions in low-resource settings face risks from contamination, poor tissue perfusion, and limited postoperative care. Early detection of complications prevents mortality and morbidity.",
+   "b": [
+    "Dehiscence: wound edges pull apart, exposing deeper tissues",
+    "Infection: redness, swelling, pus, or fever at the site",
+    "Hematoma: swelling, bruising, and pain from blood collection",
+    "Incisional hernia: bulge appearing with strain or coughing",
+    "Necrosis: black, dry tissue indicating tissue death",
+    "Dehiscence with evisceration: organs protrude through the wound"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications include infection, dehiscence, hematoma, and poor cosmetic outcome. Red flags: fever, purulent drainage, pain out of proportion, or wound separation.",
+   "h": "Special groups",
+   "p": "Pregnancy, obesity, malnutrition, and chronic disease alter wound healing and increase complication rates. Adjust surgical approach and postoperative care for each group.",
    "b": [
-    "Hematoma: swelling, bruising, and pain"
+    "Pregnancy: enlarged uterus shifts anatomy and increases infection risk",
+    "Malnutrition: low protein delays collagen formation and closure",
+    "Obesity: thick subcutaneous fat reduces blood flow to skin",
+    "Diabetes: poor glucose control impairs healing and raises sepsis risk",
+    "Immunosuppression: HIV or medications increase infection susceptibility",
+    "Smoking: vasoconstriction reduces oxygen delivery to wound"
    ]
   },
   {
-   "h": "Management",
-   "p": "Manage by ensuring aseptic technique, appropriate suture material, and postoperative care. Antibiotics are reserved for infected wounds.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Clean technique, proper suture selection, and patient optimization reduce infection and dehiscence. Most uncomplicated incisions heal uneventfully with basic wound care.",
    "b": [
-    "Administer prophylactic antibiotics only if contamination is high"
-   ],
-   "t": [
-    {
-     "a": "Antibiotic choice",
-     "b": "Use first‑generation cephalosporin if available; avoid penicillin in penicillin‑allergic patients; consider clindamycin if MRSA risk is high"
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up focuses on wound inspection, pain control, and early mobilization. Prevention includes preoperative skin prep, hand hygiene, and patient education.",
-   "b": [
-    "Encourage early ambulation to prevent venous stasis"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Incision infection can mimic cellulitis; dehiscence may be mistaken for poor surgical technique.",
-   "b": [
-    "Dehiscence: visible separation of wound edges"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal white cell count may mask infection in immunocompromised patients; low CRP can occur in early infection.",
-   "b": [
-    "CRP may be low in early postoperative period"
+    "Primary prevention: sterile gloves, skin prep with chlorhexidine, and atraumatic tissue handling",
+    "Secondary prevention: early removal of sutures or clips (7-10 days) to reduce infection",
+    "Tertiary prevention: wound dressing changes and monitoring for signs of infection",
+    "Follow-up: inspect wound at 48 hours, 7 days, and on suture removal",
+    "Prognosis: clean incisions heal in 10-14 days; infected wounds prolong recovery",
+    "Vaccination: ensure tetanus immunity for all patients with skin-breaking procedures"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever >38.5°C with purulent drainage",
-  "Rapid wound separation",
-  "Increasing pain despite analgesia",
-  "Visible purulent discharge"
+  "Wound edges open or gaping",
+  "Yellow or green pus draining from site",
+  "Redness spreading beyond incision",
+  "Fever above 38.5°C",
+  "Severe pain unrelieved by oral drugs"
  ],
  "faq": [
   {
-   "q": "What is the best suture material for skin in a low‑resource setting?",
-   "a": "A non‑absorbable nylon or polypropylene is preferred for skin; absorbable sutures are used for subcutaneous layers."
+   "q": "How to clean a surgical incision in a low-resource setting?",
+   "a": "Use sterile normal saline or clean water with mild soap; avoid harsh antiseptics on large areas."
   },
   {
-   "q": "When should I give antibiotics after a clean incision?",
-   "a": "Only if the incision is contaminated or the patient has risk factors like diabetes or HIV; otherwise, prophylaxis is not needed."
+   "q": "Why do some surgical incisions become infected?",
+   "a": "Poor blood supply, prolonged surgery, dirt contamination, and patient factors like HIV or TB."
   },
   {
-   "q": "How do I recognise a wound infection early?",
-   "a": "Look for erythema, warmth, swelling, pain, purulent drainage, or fever within the first 48–72 hours post‑op."
+   "q": "When can sutures or staples be removed?",
+   "a": "Face: 5-7 days; Neck: 7 days; Scalp: 10 days; Trunk: 10-14 days; Extremities: 14-21 days."
   }
  ],
  "exam": [
-  "What is the first step in managing a dehisced incision? — Inspect for infection, re‑approximate edges, and consider antibiotics if contaminated.",
-  "Which suture material is least likely to cause allergic reaction in skin closure? — Non‑absorbable nylon or polypropylene.",
-  "Why is a clean‑contaminated incision more likely to develop infection than a clean incision? — Presence of normal flora from the surgical field increases bacterial load.",
-  "What is the most common bacterial cause of postoperative wound infection in East Africa? — Staphylococcus aureus, often methicillin‑resistant.",
-  "When should you avoid using a first‑generation cephalosporin for prophylaxis? — In patients with a known penicillin allergy or high MRSA prevalence.",
-  "How do you differentiate cellulitis from incision infection? — Cellulitis spreads beyond incision margins; incision infection is confined to the wound edges.",
-  "What is the key sign of a hematoma at a surgical site? — Swelling, bruising, and pain that worsens with movement.",
-  "Which laboratory test is most useful when a wound culture is unavailable? — White cell count and CRP to gauge systemic inflammation."
+  "What to do next if a patient develops wound dehiscence — immediately expose the wound, assess for evisceration, and cover with sterile saline dressing while preparing for re-exploration and suture removal or re-approximation",
+  "What distinguishes a clean surgical incision from an infected one — a clean incision has approximated edges, minimal serous drainage, and pink tissue; an infected one shows purulent drainage, widening edges, erythema, and swelling",
+  "Why are prophylactic antibiotics avoided unless contamination is high — they promote resistance and are unnecessary for clean cases where sterile technique is used",
+  "What to do next if a patient has a subcutaneous hematoma — apply cold compress intermittently for 24 hours, elevate the area, and monitor for expanding swelling or compartment signs",
+  "Why is keeping the incision dry advised for the first 48 hours — this prevents maceration of wound edges and reduces bacterial entry through softened skin",
+  "What to do next if surgical site infection is suspected — take swab for culture if available, start empirical antibiotics covering common pathogens, and advise wound care and follow-up",
+  "Why is early ambulation encouraged after abdominal surgery — this reduces venous stasis and risk of deep vein thrombosis and incisional hernia",
+  "What to do next if a patient reports a popping sensation at the incision — suspect dehiscence, expose the wound, assess contents, and arrange urgent surgical review",
+  "What distinguishes a superficial incisional SSI from a deep incisional SSI — superficial involves skin and subcutaneous tissue only; deep involves fascial and muscle layers",
+  "Why is HIV status important when managing surgical incisions — impaired wound healing and increased infection risk require extended care and monitoring",
+  "What to do next if wound edges show necrosis — remove necrotic tissue (debridement), ensure adequate blood flow, and consider delayed closure or grafting"
  ],
- "related": [
-  "Wound Infection",
-  "Surgical Site Infection",
-  "Suture Materials",
-  "Wound Healing",
-  "Post‑operative Care"
+ "mcqs": [
+  {
+   "q": "A patient has a clean abdominal incision closed with interrupted sutures. At five days post-operatively, the wound shows healthy granulation tissue and new capillary growth. Which phase of healing is occurring?",
+   "o": [
+    "Inflammatory phase",
+    "Proliferative phase",
+    "Maturation phase",
+    "Primary intention",
+    "Secondary intention"
+   ],
+   "a": 1,
+   "e": "Peak neovascularization and granulation tissue filling the wound space occur in the proliferative phase, typically around day five. Inflammatory phase is early with haemostasis and neutrophil activity. Maturation phase is later remodelling. Primary and secondary intention describe closure patterns, not phases."
+  },
+  {
+   "q": "A midline laparotomy incision is planned for emergency exploration of peritonitis. Which anatomical plane is divided in the midline?",
+   "o": [
+    "Rectus abdominis muscle",
+    "Linea alba",
+    "External oblique aponeurosis",
+    "Transversalis fascia",
+    "Peritoneum"
+   ],
+   "a": 1,
+   "e": "A midline incision splits the linea alba in the midline, avoiding muscle division. Rectus abdominis is lateral to the midline. External oblique aponeurosis is used in oblique incisions. Transversalis fascia and peritoneum are deeper layers."
+  },
+  {
+   "q": "A transverse incision is made in the right upper quadrant for cholecystectomy. Which incision is this?",
+   "o": [
+    "Midline",
+    "Pfannenstiel",
+    "Subcostal",
+    "McBurney",
+    "Thoracotomy"
+   ],
+   "a": 2,
+   "e": "A subcostal incision runs along the costal margin in the right upper quadrant and is used for biliary surgery. Pfannenstiel is suprapubic transverse. McBurney is for appendicectomy in the right iliac fossa."
+  },
+  {
+   "q": "A surgical wound opens partially on postoperative day seven with serosanguineous discharge but no fever. What is this complication?",
+   "o": [
+    "Infection",
+    "Dehiscence",
+    "Evisceration",
+    "Haematoma",
+    "Seroma"
+   ],
+   "a": 1,
+   "e": "Dehiscence is separation of wound edges, which may be partial or complete. Evisceration is protrusion of abdominal contents through the wound. Infection requires signs such as fever, purulent discharge or spreading redness. Haematoma is a blood collection; seroma is fluid."
+  },
+  {
+   "q": "A patient develops a firm, painful, bruised swelling around a clean incision on day two. There is no fever or purulent discharge. What is the most likely cause?",
+   "o": [
+    "Surgical site infection",
+    "Haematoma",
+    "Seroma",
+    "Keloid",
+    "Suture sinus"
+   ],
+   "a": 1,
+   "e": "A painful bruised swelling soon after surgery suggests blood collection under the wound, a haematoma. Infection usually presents later with fever, redness and purulent discharge. Seroma is typically non-tender fluid. Keloid is a late scar overgrowth."
+  },
+  {
+   "q": "Which factor most increases the risk of surgical site infection in a low-resource hospital?",
+   "o": [
+    "Clean wound",
+    "Controlled diabetes",
+    "HIV infection",
+    "Short operation",
+    "Suture removal day five"
+   ],
+   "a": 2,
+   "e": "HIV and TB impair immunity and increase surgical site infection risk. Clean wounds, controlled diabetes, short operations and routine suture removal are lower-risk factors when aseptic technique is maintained."
+  },
+  {
+   "q": "A 28‑year‑old woman undergoing an emergency caesarean section in a district hospital is given a transverse lower abdominal incision. Which advantage best describes this incision?",
+   "o": [
+    "Better exposure of the uterus",
+    "Reduced postoperative pain",
+    "Lower risk of incisional hernia",
+    "Better cosmetic result",
+    "Easier extension for a midline laparotomy"
+   ],
+   "a": 3,
+   "e": "Transverse lower abdominal (Pfannenstiel) incisions heal with a lower scar visibility, giving a better cosmetic result. Exposure is adequate but not superior; pain and hernia rates are similar to other clean incisions."
+  },
+  {
+   "q": "A 45‑year‑old man presents 5 days after an open appendectomy with a clean midline incision that shows pink granulation tissue and no drainage. What is the most appropriate next step?",
+   "o": [
+    "Apply a dry sterile dressing",
+    "Change to a wet‑to‑dry dressing",
+    "Start oral antibiotics",
+    "Perform wound debridement",
+    "Leave the wound uncovered to air dry"
+   ],
+   "a": 0,
+   "e": "At day 5, a clean incision with granulation tissue is in the proliferative phase; a dry sterile dressing protects it. Wet‑to‑dry dressings risk disrupting granulation; antibiotics are unnecessary without infection."
+  },
+  {
+   "q": "In a low‑resource setting, which suture material is most suitable for closing a clean abdominal fascia?",
+   "o": [
+    "Absorbable monofilament (e.g., poliglecaprone)",
+    "Absorbable braided (e.g., polyglactin)",
+    "Non‑absorbable monofilament (e.g., polypropylene)",
+    "Non‑absorbable braided (e.g., silk)",
+    "Absorbable barbed suture"
+   ],
+   "a": 2,
+   "e": "Non‑absorbable monofilament sutures such as polypropylene have low tissue reaction, maintain tensile strength, and are inexpensive, making them ideal for fascia closure where long‑term support is needed."
+  },
+  {
+   "q": "A 62‑year‑old diabetic patient develops wound dehiscence 3 days after a midline laparotomy. Which factor most likely contributed?",
+   "o": [
+    "Use of absorbable sutures for fascia",
+    "Excessive postoperative coughing",
+    "Delayed ambulation",
+    "Pre‑operative skin preparation with chlorhexidine",
+    "Prophylactic antibiotics given intra‑operatively"
+   ],
+   "a": 1,
+   "e": "Coughing raises intra‑abdominal pressure, stressing the incision and precipitating dehiscence, especially in diabetics with impaired healing. Absorbable sutures are not used for fascia; other options are less directly causal."
+  },
+  {
+   "q": "Which incision is preferred for accessing the inguinal canal in a male patient with a suspected indirect inguinal hernia?",
+   "o": [
+    "Midline supra‑umbilical incision",
+    "Oblique inguinal (McBurney) incision",
+    "Transverse suprapubic (Pfannenstiel) incision",
+    "Oblique inguinal (Lichtenstein) incision",
+    "Vertical pararectal incision"
+   ],
+   "a": 3,
+   "e": "The oblique inguinal (Lichtenstein) incision follows the natural skin crease over the inguinal region, providing optimal exposure of the canal while minimizing nerve injury."
+  },
+  {
+   "q": "A 30‑year‑old male with a contaminated forearm wound receives a longitudinal skin incision. Which postoperative measure most reduces infection risk in a low‑resource hospital?",
+   "o": [
+    "Prolonged postoperative IV antibiotics",
+    "Daily wound irrigation with saline",
+    "Immediate wound closure with staples",
+    "Application of a sterile occlusive dressing",
+    "Strict hand hygiene and sterile technique during closure"
+   ],
+   "a": 4,
+   "e": "Even with limited resources, strict hand hygiene and sterile technique during closure are the most effective ways to prevent infection. Prolonged IV antibiotics are not routinely indicated for clean‑contaminated wounds."
+  }
  ],
+ "saqs": [
+  {
+   "q": "What is the primary purpose of a surgical incision in operative practice?",
+   "marks": 5,
+   "answer": "To provide a controlled, safe entry into the operative field while minimizing damage to surrounding tissues and facilitating optimal exposure for the procedure."
+  },
+  {
+   "q": "Which factor is least likely to influence the choice of incision type?",
+   "marks": 5,
+   "answer": "Patient's hair color; incision selection depends on anatomy, pathology, visibility, and cosmetic outcome, not hair color."
+  },
+  {
+   "q": "Describe the key principle of wound closure after a clean surgical incision.",
+   "marks": 5,
+   "answer": "Approximate the wound edges with minimal tension using appropriate suture material, ensuring a neat, layered closure to reduce infection risk and promote healing."
+  },
+  {
+   "q": "What is the typical time point for peak neovascularization in a surgical incision?",
+   "marks": 5,
+   "answer": "Around 5 days post‑wounding, when granulation tissue fills the space and new capillaries form."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the principles and techniques of surgical incisions, including classification, selection, closure, and management of complications in low‑resource settings.",
+   "marks": 20,
+   "answer": "**Classification of Incisions (5 marks)** Surgical incisions are grouped by anatomical location: midline, transverse, oblique, and vertical. Midline incisions offer wide exposure for abdominal procedures; transverse incisions reduce hernia risk; oblique incisions follow natural skin creases; vertical incisions provide direct access to deep structures. In low‑resource hospitals, the choice often balances exposure with the availability of instruments and sutures. **Selection Criteria (5 marks)** Incision selection depends on the target organ, required exposure, anticipated blood loss, and cosmetic considerations. Factors such as patient body habitus, previous scars, and infection risk (e.g., TB, HIV) influence the decision. Clean incisions in low‑resource settings should avoid contamination; if contamination is high, prophylactic antibiotics are reserved for cases with significant tissue loss or foreign bodies. **Closure Principles (5 marks)** Closure aims to approximate wound edges with minimal tension. Layered closure—first deep tissue, then subcutis, and finally skin—is standard. Suture material choice (absorbable for deep layers, non‑absorbable for skin) depends on tissue type and infection risk. In low‑resource settings, simple interrupted or continuous sutures with readily available monofilament or braided sutures are common. Proper knot tying and tension assessment reduce dehiscence and infection. **Complication Management (5 marks)** Common complications include infection, hematoma, seroma, and dehiscence. Early identification relies on clinical signs: redness, warmth, purulent drainage, swelling, or separation of edges. Management includes wound care, drainage of collections, and, when feasible, antibiotic therapy. Prevention strategies involve meticulous aseptic technique, adequate hemostasis, and patient education on early ambulation and wound care. In resource‑limited settings, monitoring for signs of infection and timely referral for surgical debridement are critical to prevent severe outcomes. **Conclusion (5 marks)** Effective surgical incisions in low‑resource hospitals require careful anatomical planning, appropriate material selection, meticulous closure, and vigilant complication surveillance. Adhering to these principles optimises patient outcomes despite limited resources."
+  },
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management, and complications of surgical incision dehiscence.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Dehiscence arises from inadequate wound approximation, excessive tension, infection, poor nutrition, or systemic factors such as diabetes and steroid use. In low‑resource settings, delayed wound care and limited antibiotic access increase risk. **Mechanism (5 marks)** Tension on the wound edges exceeds the tensile strength of healing tissue, leading to separation. Infection impairs collagen synthesis and promotes enzymatic degradation of the scar matrix, further weakening the closure. **Clinical Features (5 marks)** Patients present with visible separation of the wound edges, often accompanied by pain, swelling, and purulent drainage. The incision may appear widened, and the surrounding skin may show erythema and warmth. In severe cases, underlying organs may protrude. **Investigations (5 marks)** Clinical assessment is primary. Imaging such as ultrasound can detect fluid collections; plain radiographs may reveal organ displacement. Laboratory tests for infection (white cell count, CRP) guide antibiotic therapy. In resource‑limited settings, bedside inspection and basic labs suffice. **Management (5 marks)** Initial management includes wound cleaning, debridement of necrotic tissue, and re‑approximation with appropriate sutures. Drainage of hematoma or seroma is essential. Antibiotics are reserved for infected wounds or high contamination risk. Nutritional support and glycaemic control improve healing. In low‑resource settings, simple re‑suturing with available sutures and meticulous wound care can resolve most cases. **Complications (5 marks)** Untreated dehiscence can lead to organ evisceration, severe infection, sepsis, and prolonged hospital stay. Chronic wound failure may result in hypertrophic scarring or contractures. Preventive strategies focus on proper surgical technique, tension‑free closure, and early detection of wound compromise. **Conclusion (5 marks)** Surgical incision dehiscence is a multifactorial problem that demands prompt recognition and comprehensive management. In low‑resource hospitals, emphasis on meticulous technique, basic wound care, and early intervention can mitigate morbidity and improve patient outcomes."
+  }
+ ],
+ "related": [],
  "kind": "disease",
  "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-09",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

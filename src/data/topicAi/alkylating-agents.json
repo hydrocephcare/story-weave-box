@@ -1,159 +1,409 @@
 {
  "medical": true,
+ "clinicalScope": "Cancer chemotherapy using alkylating agents to damage DNA in rapidly dividing cells",
+ "title": "Alkylating Agents Pharmacology",
  "subject": "Pharmacology",
- "summary": "Alkylating agents are chemotherapy drugs that add alkyl groups to DNA, causing cross‑linking and strand breaks. They kill rapidly dividing cells but also damage normal tissues, leading to characteristic toxicities.",
+ "summary": "Alkylating agents are chemotherapy drugs that add alkyl groups to DNA, causing cross-linking and strand breaks. They kill rapidly dividing cells but also damage normal tissues, leading to characteristic toxicities. Used in many solid and haematological malignancies, their use requires monitoring for bone marrow suppression and secondary leukaemia risk.",
  "aka": [
-  "CCNS",
-  "alkylating chemotherapeutics"
+  "Cell-cycle specific alkylating agents",
+  "DNA-damaging chemotherapy"
+ ],
+ "glance": [
+  {
+   "a": "Class",
+   "b": "Chemotherapy drugs adding alkyl groups to DNA"
+  },
+  {
+   "a": "Use",
+   "b": "Solid and haematological malignancies"
+  },
+  {
+   "a": "Toxicity",
+   "b": "Bone marrow suppression, secondary leukaemia"
+  },
+  {
+   "a": "Monitoring",
+   "b": "Blood counts, renal and hepatic function"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Alkylating agents are direct‑acting cytotoxic drugs that form covalent bonds with DNA, preventing replication and transcription. Diagnosis is clinical: a patient on such therapy with cytopenias, mucositis or organ dysfunction.",
+   "h": "Drug class and classification",
+   "p": "Alkylating agents are a diverse group of chemotherapy drugs that share the mechanism of adding alkyl groups to DNA bases. They are classified by chemical structure and timing of action in the cell cycle, with some acting in all phases and others being phase-specific. Their use is limited by cumulative toxicity, particularly to bone marrow and renal tissue.",
    "b": [
-    "Cyclophosphamide, busulfan, chlorambucil, melphalan"
+    "Chemotherapy drugs adding alkyl groups to DNA bases",
+    "Classified by chemical structure and cell-cycle timing",
+    "Some act in all phases, others are phase-specific",
+    "Cumulative toxicity limits long-term use",
+    "Main toxicity: bone marrow suppression",
+    "Renal and hepatic toxicity with cumulative dosing"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the Common Terminology Criteria for Adverse Events (CTCAE). Staging of complications such as myelosuppression follows WHO blood count thresholds.",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "Key prototype agents include cyclophosphamide, ifosfamide, melphalan, chlorambucil, and busulfan, each with distinct structural features influencing selectivity and toxicity. Cyclophosphamide and ifosfamide are prodrugs requiring hepatic activation to form active alkylating metabolites. Melphalan and chlorambucil are nitrogen mustards with aromatic rings enhancing DNA binding affinity.",
    "b": [
-    "Grade 1: mild, no intervention; Grade 4: life‑threatening, requires hospitalization"
+    "Cyclophosphamide and ifosfamide are prodrugs requiring hepatic activation",
+    "Melphalan and chlorambucil are nitrogen mustards with aromatic rings",
+    "Aromatic rings enhance DNA binding affinity and selectivity",
+    "Busulfan is an alkyl sulfonate with unique pharmacokinetic profile",
+    "Prototypes vary in selectivity for rapidly dividing vs. resting cells"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Primary cause is exposure to alkylating chemotherapy. Secondary causes include prior radiation, viral infections that induce DNA damage, and inherited DNA repair defects.",
+   "h": "Mechanism of action",
+   "p": "Alkylating agents add alkyl groups to DNA bases, primarily at the O6 or N7 positions of guanine. This alkylation causes intra-strand and inter-strand cross-links that block DNA replication and transcription. The damage triggers apoptosis in rapidly dividing cells, but misrepaired lesions can lead to mutations or secondary malignancies.",
    "b": [
-    "Prior alkylating therapy",
-    "Radiation",
-    "HIV, HBV, TB (increasing oxidative stress)"
+    "Add alkyl groups to DNA bases, primarily guanine",
+    "Cause intra-strand and inter-strand cross-links",
+    "Block DNA replication and transcription",
+    "Trigger apoptosis in rapidly dividing cells",
+    "Misrepaired lesions can cause secondary malignancies"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop bone marrow suppression, mucositis, alopecia, and, after weeks, pulmonary fibrosis or secondary leukemia.",
+   "h": "Pharmacokinetics",
+   "p": "Absorption, distribution, and elimination vary significantly among alkylating agents. Oral agents like chlorambucil and melphalan have good bioavailability but extensive first-pass metabolism. Intravenous agents like cyclophosphamide and ifosfamide undergo hepatic metabolism, with ifosfamide producing the toxic metabolite acrolein requiring mesna protection. Renal excretion is primary for many agents, necessitating hydration to reduce haemorrhagic cystitis risk.",
    "b": [
-    "Neutropenia, anemia, thrombocytopenia",
-    "Nausea, vomiting, mucosal ulceration",
-    "Dry cough, dyspnea"
+    "Oral agents have good bioavailability but extensive first-pass metabolism",
+    "Intravenous agents undergo hepatic metabolism",
+    "Ifosfamide produces toxic metabolite acrolein requiring mesna",
+    "Renal excretion is primary for many agents",
+    "Hydration reduces haemorrhagic cystitis risk"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Lab and imaging confirm toxicity and rule out other causes.",
-   "t": [
-    {
-     "a": "CBC with differential",
-     "b": "ANC <0.5×10^9/L = neutropenic fever"
-    },
-    {
-     "a": "Liver function tests",
-     "b": "AST/ALT >3× ULN warrants dose adjustment"
-    },
-    {
-     "a": "Pulmonary function tests / chest X‑ray",
-     "b": "Ground‑glass opacities may precede clinical symptoms"
-    },
-    {
-     "a": "Bone marrow aspirate",
-     "b": "If blasts ≥20% and complex karyotype, diagnose therapy‑related AML"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed if signs of severe infection, uncontrolled bleeding, or organ failure appear.",
+   "h": "Pharmacodynamics",
+   "p": "Alkylating agents are chemotherapy drugs that add alkyl groups to DNA, causing cross-linking and strand breaks. They kill rapidly dividing cells but also damage normal tissues, leading to characteristic toxicities.",
    "b": [
-    "Severe neutropenia with fever",
-    "Profuse bleeding or thrombocytopenia <20×10^9/L",
-    "Respiratory distress, new pulmonary infiltrates"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying toxicity, support organ function, and consider alternative chemotherapy. Avoid drugs with overlapping toxicity.",
-   "b": [
-    "G‑CSF for neutropenia",
-    "Platelet transfusion for thrombocytopenia",
-    "Antibiotics for febrile neutropenia"
+    "Alkylate DNA to form interstrand cross-links",
+    "Cross-links prevent DNA strand separation during replication",
+    "Damage occurs in both cancer and normal rapidly dividing cells",
+    "Cell death depends on cumulative alkylation damage",
+    "Some require metabolic activation to form active metabolites",
+    "Direct-acting agents alkylate DNA without metabolic conversion"
    ],
    "t": [
     {
-     "a": "G‑CSF",
-     "b": "Used when ANC <0.5×10^9/L or febrile neutropenia"
-    },
-    {
-     "a": "Antifungal prophylaxis",
-     "b": "Fluconazole or posaconazole"
+     "a": "DNA alkylation",
+     "b": "Causes cross-links that block replication and transcription"
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring of blood counts, organ function, and early signs of secondary malignancy is essential. Use the lowest effective dose and consider dose‑dense schedules.",
+   "h": "Indications and clinical selection",
+   "p": "These drugs treat various cancers and some autoimmune conditions by suppressing rapidly dividing cells. Selection depends on cancer type, patient fitness, and prior treatment history.",
    "b": [
-    "Monthly CBC during therapy",
-    "Annual chest X‑ray after 6 months of therapy",
-    "Screen for secondary AML after 5 years"
+    "First-line for Hodgkin lymphoma and multiple myeloma",
+    "Used in combination chemotherapy regimens",
+    "Effective in ovarian and breast cancer protocols",
+    "Selected when rapid cell kill is required",
+    "Used in palliative settings to shrink tumours",
+    "Choice depends on resistance patterns and prior exposure"
+   ],
+   "t": [
+    {
+     "a": "Cancer type selection",
+     "b": "Specific agents match particular malignancies"
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other myelosuppressive agents like antimetabolites and platinum compounds share toxicity profiles but differ in mechanism.",
+   "h": "Contraindications and precautions",
+   "p": "Major limitations include severe bone marrow suppression, active infection, and pregnancy. Caution is needed with renal or hepatic impairment due to reduced drug clearance.",
    "b": [
-    "Methotrexate (antimetabolite) – causes folate deficiency rather than alkylation"
+    "Contraindicated in pregnancy and breastfeeding",
+    "Avoid with severe active infection",
+    "Use cautiously with renal impairment",
+    "Use cautiously with hepatic impairment",
+    "Not recommended with prior radiation therapy",
+    "Caution in patients with bone marrow failure"
+   ],
+   "t": [
+    {
+     "a": "Pregnancy",
+     "b": "Contraindicated due to fetal risk"
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some tests may appear normal early; for example, ANC can be normal until day 10 of neutropenia.",
+   "h": "Adverse effects and toxicity",
+   "p": "Bone marrow suppression is the dose-limiting toxicity, causing neutropenia, anaemia, and thrombocytopenia. Other risks include mucositis, nausea, and increased secondary malignancy risk.",
    "b": [
-    "Early CBC may miss delayed neutropenia"
+    "Dose-limiting bone marrow suppression",
+    "Neutropenia increases infection risk",
+    "Thrombocytopenia causes bleeding tendency",
+    "Mucositis affects mouth and gastrointestinal tract",
+    "Nausea and vomiting common after administration",
+    "Increased risk of secondary leukaemia after prolonged use"
+   ],
+   "t": [
+    {
+     "a": "Secondary leukaemia",
+     "b": "Can occur after cumulative alkylating agent exposure"
+    }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed if signs of severe infection, uncontrolled bleeding, or organ failure appear.",
+   "h": "Interactions",
+   "p": "Alkylating agents interact with many common drugs and conditions, requiring careful review before starting treatment.",
    "b": [
-    "Severe neutropenia with fever",
-    "Profuse bleeding or thrombocytopenia <20×10^9/L",
-    "Respiratory distress, new pulmonary infiltrates"
+    "Aminoglycosides increase nephrotoxicity risk in patients receiving alkylating chemotherapy",
+    "Allopurinol may potentiate bone marrow suppression when combined with alkylating agents",
+    "Antacids can reduce absorption of oral alkylating agents like chlorambucil",
+    "Rash or hypersensitivity may occur with concurrent penicillin use in some patients",
+    "Warfarin effects may be altered by bone marrow suppression from alkylating therapy",
+    "Live vaccines are contraindicated during alkylating agent treatment"
+   ]
+  },
+  {
+   "h": "Monitoring and special populations",
+   "p": "Regular monitoring is essential to detect toxicity early and adjust therapy in vulnerable groups.",
+   "b": [
+    "Baseline and serial CBC required to monitor for myelosuppression from alkylating agents",
+    "Renal function tests guide dose adjustments for agents cleared by kidneys",
+    "Hepatic function monitoring required for alkylating agents with liver metabolism",
+    "Pregnancy testing mandatory as these agents are teratogenic and abortifacient",
+    "Breastfeeding mothers should avoid alkylating chemotherapy entirely",
+    "Elderly patients need reduced doses due to decreased organ reserve"
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Resistance develops through multiple mechanisms; stewardship preserves efficacy for future use.",
+   "b": [
+    "Cross-resistance occurs between different alkylating agents due to DNA repair upregulation",
+    "Glutathione conjugation inactivates alkylating agents, reducing intracellular activity",
+    "P-glycoprotein efflux pumps export drugs from cancer cells, limiting effectiveness",
+    "Stewardship avoids unnecessary use in indolent diseases where benefit is limited",
+    "Combination therapy with other drug classes delays resistance development",
+    "Proper storage and handling maintain drug stability and potency"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners frequently test recognition of toxicities, interactions, and clinical decision-making with these agents.",
+   "b": [
+    "Ask about prior alkylating agent exposure when evaluating secondary AML/MDS cases",
+    "Recognize that therapy-related AML often has complex karyotype and blast count ≥20%",
+    "Identify bone marrow suppression as the dose-limiting toxicity of alkylating agents",
+    "Know that mesna protects against hemorrhagic cystitis from ifosfamide",
+    "Understand that alkylating agents are cell-cycle non-specific",
+    "Distinguish alkylating agents from antimetabolites and targeted therapies"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe neutropenia with fever",
-  "Uncontrolled bleeding",
-  "Respiratory distress"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the main mechanism of alkylating agents?",
-   "a": "They add alkyl groups to DNA, causing cross‑links that prevent replication."
+   "q": "What are the long-term risks of alkylating agent therapy?",
+   "a": "Secondary malignancies including therapy-related AML/MDS, occurring after latency of several years."
   },
   {
-   "q": "Why do they cause secondary leukemia?",
-   "a": "DNA damage from alkylation can lead to mutations in hematopoietic stem cells, especially after long latency."
+   "q": "Which alkylating agents are most relevant in resource-limited settings?",
+   "a": "Cyclophosphamide, melphalan, chlorambucil, and busulfan are commonly used; cyclophosphamide and melphalan carry leukemia risk."
   },
   {
-   "q": "Can I use them in pregnancy?",
-   "a": "They are teratogenic; avoid during pregnancy unless benefits outweigh risks."
+   "q": "How do alkylating agents differ from direct-acting antineoplastics?",
+   "a": "Alkylating agents require metabolic activation to form DNA cross-links; direct-acting agents exert effects without metabolic conversion."
   }
  ],
  "exam": [
-  "Explain how alkylating agents lead to myelosuppression and why G‑CSF is used.",
-  "Describe the clinical features that would prompt you to suspect therapy‑related AML in a patient with prior cyclophosphamide.",
-  "Outline the monitoring plan for a patient receiving busulfan for chronic myeloid leukemia."
+  "What is the mechanism of action of alkylating agents — key points of a good answer: They add alkyl groups to DNA causing cross-linking and strand breaks, killing rapidly dividing cells but also damaging normal tissues.",
+  "Name two alkylating agents associated with treatment-related acute myeloid leukaemia — key points of a good answer: Cyclophosphamide and busulfan are directly associated with t-AML.",
+  "What latency period and karyotype characterize therapy-related AML after alkylating agent exposure — key points of a good answer: Latency of several years, complex karyotype, and blast count ≥20% confirm t-AML.",
+  "Why is melphalan preferred in multiple myeloma — key points of a good answer: Melphalan is an alkylating agent with established efficacy in myeloma regimens, particularly in resource-limited settings.",
+  "Describe the characteristic toxicities of alkylating agent therapy — key points of a good answer: Myelosuppression, mucositis, hemorrhagic cystitis (with cyclophosphamide), and increased secondary malignancy risk.",
+  "What distinguishes alkylating agents from antimetabolites and antibiotics in chemotherapy class — key points of a good answer: Alkylating agents add alkyl groups to DNA; they are distinct from antimetabolites and naturally-derived antibiotic chemotherapeutics.",
+  "How should a history of prior alkylating agent exposure influence differential diagnosis of AML — key points of a good answer: Exposure with latency, complex karyotype, and ≥20% blasts suggests therapy-related AML, which carries poor prognosis.",
+  "Identify the class of antibiotics repurposed for chemotherapy distinct from alkylating agents — key points of a good answer: Anthracyclines (e.g. epirubicin, doxorubicin) are naturally-derived antibiotics used in chemotherapy, distinct from alkylating agents.",
+  "What are the key risk factors for plasma-cell dyscrasias in patients on alkylating agents — key points of a good answer: Medication history of alkylating agents and radiation exposure are known risk factors for plasma-cell dyscrasias.",
+  "Explain why cyclophosphamide requires metabolic activation — key points of a good answer: Cyclophosphamide is a direct-acting alkylating agent that requires metabolic conversion to exert its cytotoxic effects.",
+  "What is the significance of complex karyotype in therapy-related myeloid neoplasms — key points of a good answer: Complex karyotype after alkylating agent exposure indicates treatment-related disease with notably poor prognosis under standard treatment."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old patient presents with pancytopenia 3 years after treatment for Hodgkin lymphoma with alkylating agents. Bone marrow biopsy shows ≥20% blasts with complex karyotype. What is the most likely diagnosis?",
+   "o": [
+    "De novo acute myeloid leukemia",
+    "Therapy-related acute myeloid leukemia",
+    "Myelodysplastic syndrome",
+    "Lymphoma transformation",
+    "Aplastic anemia"
+   ],
+   "a": 1,
+   "e": "Therapy-related AML is defined by prior alkylating agent or topoisomerase II inhibitor exposure with complex karyotype and ≥20% blasts. De novo AML has no prior therapy. MDS has <20% blasts. Lymphoma transformation shows lymphoid cells. Aplastic anemia shows hypocellular marrow without blasts."
+  },
+  {
+   "q": "Which alkylating agent is most commonly associated with therapy-related acute myeloid leukemia when used in treatment?",
+   "o": [
+    "Cyclophosphamide",
+    "Melphalan",
+    "Chlorambucil",
+    "Busulfan",
+    "Ifosfamide"
+   ],
+   "a": 0,
+   "e": "Cyclophosphamide is the alkylating agent most frequently linked to therapy-related AML/MDS. Melphalan and chlorambucil carry lower risk. Busulfan is associated with transplant-related toxicity. Ifosfamide has similar but less established association than cyclophosphamide."
+  },
+  {
+   "q": "A patient on long-term alkylating agent therapy develops pancytopenia. Reticulocyte count is low. Which finding would most strongly suggest aplastic anemia rather than myelosuppression?",
+   "o": [
+    "Bone marrow biopsy showing fatty replacement with <25% cellularity",
+    "Peripheral blood showing macrocytic anemia",
+    "Serum ferritin elevated",
+    "Lactate dehydrogenase markedly elevated",
+    "Reticulocyte count >5%"
+   ],
+   "a": 0,
+   "e": "Aplastic anemia shows severely hypocellular marrow (<25% cellularity) with fatty replacement. Myelosuppression from chemotherapy typically has preserved marrow cellularity with maturation arrest. Macrocytosis suggests B12/folate deficiency. Elevated LDH suggests cell turnover."
+  },
+  {
+   "q": "Which clinical feature best distinguishes therapy-related myeloid neoplasms from de novo acute myeloid leukemia?",
+   "o": [
+    "History of prior chemotherapy or radiotherapy",
+    "Presence of Auer rods in bone marrow",
+    "Peripheral blood blasts ≥20%",
+    "Cytogenetic abnormalities involving chromosome 5 or 7",
+    "Fever and infection from neutropenia"
+   ],
+   "a": 0,
+   "e": "Therapy-related myeloid neoplasms require a history of prior chemotherapy or radiotherapy exposure. Auer rods, ≥20% blasts, and cytogenetic abnormalities can occur in both entities. Fever results from neutropenia in any AML subtype."
+  },
+  {
+   "q": "A patient presents with nephrotic syndrome and bone marrow showing plasma cell infiltrate. History reveals prior exposure to alkylating agents. Which condition should be considered?",
+   "o": [
+    "Multiple myeloma",
+    "Therapy-related plasma cell dyscrasia",
+    "Light chain amyloidosis",
+    "POEMS syndrome",
+    "Castleman disease"
+   ],
+   "a": 1,
+   "e": "Therapy-related plasma cell dyscrasia occurs after alkylating agent exposure. Multiple myeloma can occur de novo without prior therapy. Light chain amyloidosis presents with organomegaly. POEMS syndrome has osteosclerotic lesions. Castleman disease shows lymphadenopathy."
+  },
+  {
+   "q": "A 55-year-old male presents with pancytopenia 3 years after treatment for Hodgkin lymphoma with alkylating agents. Bone marrow biopsy shows 25% blasts. Which complication of prior alkylating agent therapy is most likely?",
+   "o": [
+    "Secondary acute myeloid leukemia with complex karyotype",
+    "Immune thrombocytopenic purpura",
+    "Drug-induced aplastic anemia",
+    "Chronic myeloid leukemia in blast crisis",
+    "Myelodysplastic syndrome with isolated del(5q)"
+   ],
+   "a": 0,
+   "e": "Alkylating agent exposure is a well-established risk factor for therapy-related myeloid neoplasms. The presence of 25% blasts meets the WHO criteria for acute myeloid leukemia, which typically shows complex karyotype and poor prognosis. The other options represent distinct entities not primarily caused by alkylating agents."
+  },
+  {
+   "q": "A 60-year-old female with end-stage renal disease requires chemotherapy. Which alkylating agent is most appropriate to avoid nephrotoxicity?",
+   "o": [
+    "Cyclophosphamide requiring mesna protection",
+    "Melphalan administered intravenously",
+    "Chlorambucil given orally",
+    "Busulfan with hepatic dose adjustment",
+    "Ifosfamide with aggressive hydration"
+   ],
+   "a": 2,
+   "e": "Chlorambucil is administered orally and has minimal renal excretion, making it preferred in renal impairment. Cyclophosphamide and ifosfamide require renal function consideration and mesna protection. Busulfan requires hepatic dose adjustment. Intravenous melphalan still carries renal risks."
+  },
+  {
+   "q": "A patient on long-term alkylating agent therapy presents with bone pain and elevated alkaline phosphatase. Which complication requires immediate investigation?",
+   "o": [
+    "Metastatic bone disease from secondary malignancy",
+    "Osteoporosis due to hypogonadism",
+    "Pathological fracture from bone marrow infiltration",
+    "Alkylating agent-induced osteonecrosis",
+    "Hypercalcemia of malignancy"
+   ],
+   "a": 0,
+   "e": "Alkylating agents carry a risk of secondary malignancies including therapy-related AML/MDS. Bone pain with elevated alkaline phosphatase in a treated patient warrants exclusion of metastatic disease or secondary leukemia. The other options are either less acute or not the primary concern in this context."
+  },
+  {
+   "q": "A 45-year-old female with systemic lupus erythematosus is started on alkylating agent therapy. Which factor requires closest monitoring?",
+   "o": [
+    "Renal function tests every 3 months",
+    "Hepatic transaminases monthly",
+    "Complete blood count with differential every 4-6 weeks",
+    "Serum electrolytes weekly",
+    "Lung function tests baseline and 6-monthly"
+   ],
+   "a": 2,
+   "e": "Alkylating agents cause dose-dependent myelosuppression, making regular CBC monitoring essential. The other organ systems require monitoring less frequently or for different drug classes. Renal function is more critical for agents like cyclophosphamide, but CBC is universal for all alkylating agents."
+  },
+  {
+   "q": "A patient receiving alkylating agent chemotherapy develops fever, mouth ulcers, and conjunctivitis. Which complication is most likely?",
+   "o": [
+    "Sepsis due to neutropenia",
+    "Oral mucositis from direct toxicity",
+    "Herpes simplex virus reactivation",
+    "Allergic drug reaction",
+    "Tumor lysis syndrome"
+   ],
+   "a": 2,
+   "e": "Alkylating agent myelosuppression leads to neutropenia, which is the primary risk factor for sepsis. Mouth ulcers and conjunctivitis can occur but are less specific. The other options represent distinct entities; tumor lysis syndrome typically occurs with rapid cell turnover chemotherapies."
+  },
+  {
+   "q": "A 50-year-old male with multiple myeloma is scheduled for alkylating agent therapy. Which sign indicates treatment response assessment timing?",
+   "o": [
+    "Serum M-protein reduction at 3 months",
+    "Bone marrow biopsy at diagnosis only",
+    "Radiological skeletal survey every 6 months",
+    "Urine Bence Jones protein weekly",
+    "Physical examination of lymph nodes monthly"
+   ],
+   "a": 0,
+   "e": "Serum M-protein is the primary marker for multiple myeloma treatment response, assessed at defined intervals including 3 months. Bone marrow biopsy has broader role. The other options either have incorrect timing or are not primary response assessment tools for this indication."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the mechanism of action of alkylating agents?",
+   "marks": 5,
+   "answer": "Alkylating agents add alkyl groups to DNA, causing cross-linking and strand breaks, which kill rapidly dividing cells but also damage normal tissues."
+  },
+  {
+   "q": "Name two serious long-term toxicities of alkylating agent therapy.",
+   "marks": 5,
+   "answer": "Secondary acute myeloid leukaemia or myelodysplastic syndrome, and infertility or premature menopause."
+  },
+  {
+   "q": "Describe the typical presentation of therapy-related AML after alkylating agent exposure.",
+   "marks": 5,
+   "answer": "Presentation occurs after a latency of several years, often with complex karyotype, blast count ≥20%, and a history of prior chemotherapy or radiotherapy exposure."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pharmacology, clinical features, investigations, and management of alkylating agent-induced toxicity.",
+   "marks": 20,
+   "answer": "Pharmacology: 5 marks. Alkylating agents are chemotherapy drugs that add alkyl groups to DNA, causing cross-linking and strand breaks. They kill rapidly dividing cells but also damage normal tissues, leading to characteristic toxicities. Agents include cyclophosphamide, melphalan, chlorambucil, and busulfan. Clinical features: 5 marks. Acute toxicities include myelosuppression (neutropenia, thrombocytopenia), nausea, vomiting, and mucositis. Chronic toxicities include secondary acute myeloid leukaemia or myelodysplastic syndrome, which may present after a latency of several years with complex karyotype and blast count ≥20%. Infertility and premature menopause are also significant long-term effects, particularly with agents like cyclophosphamide. Investigations: 5 marks. Full blood count to assess myelosuppression and monitor for evolving leukaemia. Peripheral blood smear and bone marrow biopsy to assess blast percentage and karyotype. Cytogenetic analysis looking for complex abnormalities confirms therapy-related AML. Management: 5 marks. Management is supportive for acute toxicity, including growth factors for neutropenia and transfusions. For therapy-related AML, treatment follows standard AML protocols, but prognosis is notably poor. Stem cell transplantation may be considered in eligible patients. Complications: 5 marks. Major complications include treatment-related mortality, progression to overt AML, and long-term organ damage. Secondary malignancies remain the most feared late effect, requiring lifelong surveillance for haematological relapse or new cancers."
+  },
+  {
+   "q": "Explain the role of alkylating agents in chemotherapy and the development of secondary malignancies.",
+   "marks": 20,
+   "answer": "Pharmacology: 5 marks. Alkylating agents are chemotherapy drugs that add alkyl groups to DNA, causing cross-linking and strand breaks. They kill rapidly dividing cells but also damage normal tissues. Classic agents include cyclophosphamide, melphalan, chlorambucil, and busulfan. Mechanism of secondary malignancy: 5 marks. Secondary acute myeloid leukaemia or myelodysplastic syndrome can occur after exposure to alkylating agents or topoisomerase II inhibitors. The risk is dose-dependent and related to cumulative exposure. These secondary malignancies typically present after a latency period of several years. They are characterised by a complex karyotype and often have a poor prognosis with standard chemotherapy. Clinical recognition: 5 marks. Patients may present with features of acute leukaemia, including fatigue, bleeding, or infection, often months or years after completing chemotherapy. A detailed medication and exposure history is essential. Bone marrow examination showing blast count ≥20% and complex cytogenetic abnormalities confirms the diagnosis of therapy-related AML. Management and outcome: 5 marks. Management follows standard AML induction and consolidation regimens, but outcomes are generally inferior to de novo AML. Allogeneic stem cell transplantation may offer a curative option in selected patients. Long-term follow-up is mandatory to detect secondary malignancies early, as they carry a notably poor prognosis and significantly impact survival."
+  }
  ],
  "related": [
-  "Chemotherapy toxicity",
-  "Secondary acute myeloid leukemia",
-  "Pulmonary fibrosis",
-  "Bone marrow suppression"
+  "Plasma-cell dyscrasias",
+  "Therapy-related acute myeloid leukaemia",
+  "Multiple myeloma",
+  "Chemotherapy-induced toxicity",
+  "Secondary malignancies",
+  "Alkylating agent toxicity",
+  "Cyclophosphamide therapy",
+  "Melphalan pharmacology"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "pharmacology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

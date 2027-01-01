@@ -1,188 +1,456 @@
 {
  "medical": true,
+ "clinicalScope": "Acute bacterial infection of the renal parenchyma and pelvis causing systemic illness in adults, especially those with structural or functional urinary tract abnormalities.",
  "title": "Acute Pyelonephritis",
  "subject": "Medicine",
- "summary": "Acute pyelonephritis is a bacterial infection of the renal parenchyma and pelvis causing systemic illness and flank pain. In low‑resource settings, diagnosis relies on clinical signs and basic labs, with imaging when available.",
+ "summary": "In plain language: A severe urinary tract infection where bacteria travel up to infect the kidney tissue itself, causing fever and flank pain. Technically: Suppurative bacterial infection of the renal parenchyma and pelvis, producing systemic signs of inflammation and renal involvement.",
  "aka": [
-  "Acute renal infection",
-  "Pyelitis (if no parenchymal involvement)"
+  "Acute kidney infection",
+  "Suppurative pyelonephritis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Usually E. coli from gut flora"
+  },
+  {
+   "a": "Spread",
+   "b": "Ascending from lower UTI or bloodstream"
+  },
+  {
+   "a": "Key test",
+   "b": "Urine with WBC casts or pyuria"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Empirical antibiotics covering gram-negatives"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Infection that ascends from the lower urinary tract to involve the renal parenchyma, producing fever, flank pain and systemic signs.",
+   "h": "Definition and classification",
+   "p": "Acute pyelonephritis is a suppurative bacterial infection of the renal parenchyma and pelvis, distinct from uncomplicated cystitis by the presence of systemic symptoms and parenchymal involvement. It is classified as uncomplicated or complicated based on host factors and severity.",
    "b": [
-    "Fever ≥38 °C, chills, rigors",
-    "Flank or loin pain with CVA tenderness",
-    "Positive urine dipstick for leukocyte esterase or nitrites"
+    "Systemic symptoms: fever, rigors, vomiting indicating parenchymal infection",
+    "Flank pain: indicates renal capsule distension and inflammation",
+    "CVA tenderness: costovertebral angle percussion tenderness over inflamed kidney",
+    "Pyuria: white blood cells in urine, hallmark of urinary tract infection",
+    "WBC casts: most characteristic laboratory finding indicating renal parenchymal involvement",
+    "Hypotension or sepsis: indicates severe disease requiring hospitalization"
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Acute pyelonephritis affects all ages but peaks in young women and patients with urinary tract abnormalities. In East Africa, high HIV prevalence and obstetric factors increase incidence. Transmission is typically ascending from fecal flora.",
+   "b": [
+    "Peaks in sexually active women and patients with structural urinary tract abnormalities",
+    "High incidence in East Africa due to high HIV prevalence and obstetric complications",
+    "Ascending infection: gut flora (E. coli) travels up the urinary tract to the kidney",
+    "Hospital-acquired: risk from instrumentation, catheters, or surgical procedures",
+    "Community spread: poor sanitation and hygiene facilitate fecal-oral transmission routes",
+    "Seasonal patterns: often linked to dehydration and heat exposure in tropical climates"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The majority of cases are caused by gram-negative bacteria ascending from the lower urinary tract. Host factors significantly modify risk. In low-resource settings, additional epidemiological factors dominate.",
+   "b": [
+    "E. coli responsible for 70-80% of community-acquired cases",
+    "Klebsiella pneumoniae, Proteus mirabilis, and Enterobacter species common in East Africa",
+    "Urinary stasis or obstruction: renal calculi, benign prostatic hyperplasia, ureteral strictures",
+    "Neurogenic bladder: spinal cord injury or diabetic neuropathy impairing emptying",
+    "Immunosuppression: HIV, diabetes mellitus, malignancy increase susceptibility",
+    "Instrumentation: catheterization, ureteroscopy, or recent urological surgery"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Pathogenesis begins with bacterial adherence to uroepithelium, followed by ascent, invasion, and inflammatory response. Each step correlates with specific clinical signs and laboratory abnormalities observed at the bedside.",
+   "b": [
+    "1. Bacterial adherence: E. coli fimbriae bind to uroplakin receptors on bladder epithelium",
+    "2. Ascending infection: bacteria travel up ureters against vesicoureteral reflux or due to urinary stasis",
+    "3. Renal colonisation: bacteria invade renal parenchyma, triggering neutrophil infiltration",
+    "4. Interstitial inflammation: patchy neutrophil-filled abscesses form in renal interstitium",
+    "5. Clinical correlation: fever and rigors result from cytokine release and possible bacteremia",
+    "6. CVA tenderness: inflammatory distension of renal capsule activates somatic pain fibers"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acute pyelonephritis is a bacterial infection of the renal parenchyma and pelvis causing systemic illness. Grossly, the kidney shows patchy cortical abscesses and swelling; microscopically, there are neutrophil-filled interstitial abscesses with tubular injury.",
+   "b": [
+    "Gross: patchy cortical abscesses and renal swelling",
+    "Microscopic: neutrophil-filled interstitial abscesses",
+    "Tubular epithelial damage with sloughed cells",
+    "Pyelocaliceal pelvis inflammation and edema",
+    "Interstitial fibrosis in severe or recurrent cases",
+    "Preserved glomerular filtration unless complications arise"
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "The hallmark is systemic infection with renal involvement. Early stages present with fever and flank pain; progression leads to septic shock, especially in immunocompromised hosts.",
+   "b": [
+    "High fever and rigors indicating systemic spread",
+    "Severe unilateral flank or costovertebral angle pain",
+    "Nausea, vomiting, and reduced oral intake",
+    "Hypotension or tachycardia suggesting sepsis",
+    "Confusion or altered mental status in elderly patients",
+    "Symptoms develop over 24-48 hours in typical cases"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Elicit urinary symptoms, recent instrumentation, or risk factors for resistant organisms. Examination must focus on signs of systemic infection and renal irritation.",
+   "b": [
+    "Ask about dysuria, frequency, or recent catheterization",
+    "Document fever duration, rigor frequency, and fluid intake",
+    "Examine for costovertebral angle tenderness on percussion",
+    "Check for suprapubic tenderness or bladder symptoms",
+    "Look for signs of dehydration or septic shock",
+    "Palpate for renal enlargement or tenderness in flank"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging tests confirm the diagnosis, assess severity, and exclude complications. Results are interpreted alongside clinical findings.",
+   "b": [
+    "Urinalysis: pyuria (>5 WBC/HPF) and bacteriuria present",
+    "Urine culture: growth of >10^5 CFU/mL of typical pathogen",
+    "C-reactive protein: elevated in most acute cases",
+    "Blood cultures: positive in bacteremia or septic shock",
+    "Serum creatinine: may be normal or elevated with renal impairment",
+    "Renal ultrasound: shows hydronephrosis or cortical abscess if available"
    ],
    "t": [
     {
-     "a": "Urine dipstick",
-     "b": "Does the urine show pyuria or nitrites? Positive indicates likely bacterial infection."
+     "a": "Urinalysis",
+     "b": "Answers if infection is present; pyuria and bacteriuria support diagnosis"
     },
     {
-     "a": "Serum inflammatory markers (CRP, ESR)",
-     "b": "Is there systemic inflammation? Elevated values support infection."
+     "a": "Urine culture",
+     "b": "Answers causative organism and antibiotic sensitivity; growth >10^5 CFU/mL confirms infection"
     },
     {
-     "a": "Renal ultrasound or bedside ultrasound",
-     "b": "Is there renal enlargement or loss of corticomedullary differentiation? Suggests pyelonephritis."
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is judged by systemic response and organ dysfunction, using the Sepsis‑3 criteria.",
-   "b": [
-    "Uncomplicated: fever, flank pain, normal vitals",
-    "Complicated: hypotension, altered mental status, renal impairment",
-    "Septic shock: persistent MAP <65 mmHg despite fluids"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Most cases are caused by ascending gram‑negative bacilli; in the tropics, additional risk factors modify the pathogen profile.",
-   "b": [
-    "Escherichia coli (≈80 % of cases)",
-    "Proteus, Klebsiella, Enterobacter spp.",
-    "Enterococcus spp. in patients with urinary catheters",
-    "Candida spp. in immunocompromised (e.g., HIV CD4 <100)",
-    "Staphylococcus aureus from hematogenous spread (rare)",
-    "Tuberculosis of the kidney in endemic areas"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients present with a combination of systemic and local renal signs, often after recent urinary symptoms.",
-   "b": [
-    "Fever, chills, rigors",
-    "Nausea, vomiting, anorexia",
-    "Flank or costovertebral angle (CVA) tenderness",
-    "Malaise, confusion in elderly or immunocompromised",
-    "Possible dysuria or frequency (only ~30 % have lower‑tract symptoms)"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Targeted tests answer specific clinical questions; when a test is not available, use the next best alternative.",
-   "t": [
-    {
-     "a": "Urine microscopy",
-     "b": "Is there pyuria or bacteriuria? Presence confirms urinary infection."
+     "a": "C-reactive protein",
+     "b": "Answers severity of inflammation; markedly elevated in acute infection"
     },
     {
      "a": "Blood cultures",
-     "b": "Is bacteremia present? Guides antibiotic choice if positive."
+     "b": "Answers if bacteria have entered bloodstream; positive in septic pyelonephritis"
     },
     {
      "a": "Serum creatinine",
-     "b": "Is renal function impaired? Rising creatinine signals acute kidney injury."
+     "b": "Answers renal function; rise indicates acute kidney injury needing monitoring"
     },
     {
      "a": "Renal ultrasound",
-     "b": "Are there structural complications (obstruction, abscess)?"
-    },
-    {
-     "a": "DMSA scan (gold standard)",
-     "b": "Is there focal cortical involvement or scarring? Used for research or persistent cases."
+     "b": "Answers for obstruction or abscess; hydronephrosis suggests urinary tract obstruction"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify patients at risk of rapid deterioration or long‑term damage.",
+   "h": "Differential diagnosis",
+   "p": "Acute pyelonephritis presents with fever, flank pain and CVA tenderness. In low-resource settings, consider other causes of sepsis and abdominal pain.",
    "b": [
-    "Septic shock, persistent hypotension",
-    "Acute kidney injury (creatinine rise ≥0.3 mg/dL within 48 h)",
-    "Perinephric or renal abscess",
-    "Emphysematous pyelonephritis (gas‑forming organisms)",
-    "Progression to chronic renal scarring"
+    "Lower UTI without systemic symptoms (cystitis predominant)",
+    "Acute gastroenteritis with concurrent fever and vomiting",
+    "Peritonitis from ruptured viscus or appendicitis",
+    "Lung base infection (pneumonia) causing referred abdominal pain",
+    "Gynaecological pathology (adnexal torsion or ruptured cyst)",
+    "Retroperitoneal fibrosis or lymph node disease"
    ]
   },
   {
-   "h": "Management",
-   "p": "Start promptly with empiric antibiotics, then tailor; provide supportive care and monitor for complications.",
+   "h": "First steps in an emergency",
+   "p": "Assess airway, breathing and circulation; establish IV access and give rapid fluid resuscitation. Obtain blood for culture and basic labs before antibiotics.",
    "b": [
-    "IV fluids to maintain MAP ≥65 mmHg; give crystalloid bolus 30 mL/kg if hypotensive",
-    "Empiric IV ceftriaxone or cefotaxime (covers E. coli, Klebsiella, Proteus) – avoid aminoglycosides if nephrotoxic risk",
-    "If severe sepsis or shock, add IV metronidazole for possible anaerobes and consider carbapenem if ESBL risk",
-    "Switch to oral fluoroquinolone (e.g., ciprofloxacin) once afebrile and able to tolerate PO, unless resistance suspected",
-    "Avoid NSAIDs in acute kidney injury; use acetaminophen for pain/fever",
-    "Treat obstruction (catheter, stent) if present",
-    "In HIV with CD4 <100, consider broader coverage and monitor for opportunistic fungi"
+    "Start IV crystalloid bolus if hypotensive (target systolic >90 mmHg)",
+    "Send blood for WBC, CRP, creatinine, urea, electrolytes and blood cultures",
+    "Insert indwelling catheter only if urinary retention suspected",
+    "Administer empiric antibiotics within 1 hour of sepsis recognition",
+    "Request urgent imaging if diagnosis uncertain or complications suspected",
+    "Monitor urine output hourly as marker of renal perfusion"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Ensure resolution and reduce recurrence through patient education and addressing predisposing factors.",
+   "h": "Management, step by step",
+   "p": "After initial resuscitation, target source control and complete the antibiotic course. Address any underlying obstruction or predisposing factor.",
    "b": [
-    "Repeat urine culture 48–72 h after starting antibiotics; ensure sterility",
-    "Assess for urinary obstruction; refer for imaging if pain persists >48 h",
-    "Educate on adequate hydration and timely treatment of UTIs",
-    "Screen for diabetes, HIV control, and sickle‑cell disease where prevalent",
-    "Consider prophylactic low‑dose nitrofurantoin in recurrent cases"
+    "Give empiric antibiotic covering E. coli and Pseudomonas if severe or HIV-related",
+    "Switch to oral step-down when clinically stable and oral intake tolerated",
+    "Image with ultrasound or IVU if no improvement after 48-72 hours",
+    "Relieve obstruction (ureteric stent or catheter) if hydronephrosis present",
+    "Treat underlying cause: optimise ART, manage stones or strictures",
+    "Schedule follow-up urine culture 48-72 hours after therapy completion"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic flank pain and systemic signs.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Empiric therapy targets common Gram-negative uropathogens; adjust based on culture sensitivity and patient factors such as HIV or local resistance patterns.",
    "b": [
-    "Renal colic from ureteric stone – usually severe colicky pain, hematuria, no fever",
-    "Acute appendicitis – right lower quadrant pain, not CVA tenderness",
-    "Perinephric abscess – may follow pyelonephritis, but imaging shows localized collection",
-    "Pyelitis – infection limited to pelvis without parenchymal involvement; milder systemic signs"
+    "Co-amoxiclav: inhibits bacterial cell wall synthesis; good oral absorption, renal elimination, half-life ~1 hour; avoid in severe renal impairment, monitor liver enzymes",
+    "Ceftriaxone: third-generation cephalosporin, penetrates renal tissue, biliary excretion, half-life ~6 hours; avoid in biliary disease, monitor for C. difficile",
+    "Ciprofloxacin: DNA gyrase inhibitor, good urinary concentration, oral bioavailability >90%, half-life ~4 hours; avoid in adolescents, monitor tendon risk, resistance common",
+    "Gentamicin: aminoglycoside, concentration-dependent killing, renal elimination, half-life ~2-3 hours; monitor renal function and ototoxicity, ototoxicity irreversible",
+    "Fosfomycin: inhibits cell wall synthesis, single-dose oral, minimal absorption, eliminated renally, good for resistant E. coli",
+    "Trimethoprim-sulfamethoxazole: sequential block of folate synthesis, variable resistance, monitor hyperkalaemia if renal impairment"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpreting common investigations.",
+   "h": "Complications and red flags",
+   "p": "Acute pyelonephritis is a bacterial infection of the kidney that can progress to sepsis, renal abscess, or failure. In low-resource settings, delayed treatment or severe underlying HIV increases risk of poor outcomes.",
    "b": [
-    "Normal urine dipstick in early infection or after partial treatment – do not rule out pyelonephritis",
-    "Negative blood cultures do not exclude bacteremia; treat based on clinical severity",
-    "Ultrasound may miss early parenchymal inflammation – rely on clinical picture"
+    "Septic shock may develop with hypotension and altered consciousness",
+    "Renal abscess forms as a pus-filled cavity in the kidney",
+    "Emphysematous pyelonephritis presents with gas in renal tissue, often in diabetics",
+    "Acute kidney injury indicated by rising urea and creatinine",
+    "Pyelonephritis in pregnancy raises risk of preterm labour and sepsis",
+    "Red flag: rigors, high fever, or failure to improve after 48 hours"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, infancy, advanced age, and immunocompromise alter presentation and require tailored assessment. In HIV, a low CD4 count signals higher risk of severe disease.",
+   "b": [
+    "Pregnancy: symptoms may be masked; routine urine screening is key",
+    "Newborns and children: may present with non-specific fever or vomiting",
+    "Older people: confusion or delirium may replace typical flank pain",
+    "Kidney disease: baseline function may mask acute changes",
+    "Liver disease: coagulopathy and ascites complicate clinical assessment",
+    "HIV: low CD4 count increases risk of atypical organisms and treatment failure"
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Preventing acute pyelonephritis requires addressing urinary stasis, prompt treating of lower UTIs, and public health measures in high-risk groups. Vaccination and screening target those with recurrent disease.",
+   "b": [
+    "Primary: adequate hydration and prompt treatment of lower UTIs",
+    "Secondary: early recognition of symptoms to prevent renal parenchymal involvement",
+    "Tertiary: complete antibiotic course and follow-up urine culture",
+    "Screening: urine dipstick and microscopy for asymptomatic bacteriuria in pregnancy",
+    "Vaccination: no specific vaccine; general pneumococcal vaccine recommended for risk groups",
+    "Public health: health education on hygiene and prompt care-seeking for urinary symptoms"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Persistent hypotension despite fluids",
-  "Decreasing urine output (<0.5 mL/kg/h)",
-  "New confusion or seizures",
-  "Rapid rise in creatinine or signs of sepsis"
+  "Worsening hypotension despite fluids",
+  "New confusion or reduced consciousness",
+  "Inability to tolerate oral fluids or antibiotics",
+  "Persistent high fever beyond 48 hours on treatment",
+  "Signs of sepsis or organ failure"
  ],
  "faq": [
   {
-   "q": "Can acute pyelonephritis occur without urinary symptoms?",
-   "a": "Yes, only about 30 % have dysuria or frequency; diagnosis rests on systemic and flank findings."
+   "q": "Can acute pyelonephritis occur without fever?",
+   "a": "Typically no; fever and rigors are hallmark features indicating systemic involvement."
   },
   {
-   "q": "Why avoid aminoglycosides in many patients?",
-   "a": "They are nephrotoxic and can worsen acute kidney injury, especially in dehydration or sepsis."
+   "q": "Is loin pain always present?",
+   "a": "No; some patients, especially the elderly or those with HIV, may present with vague abdominal pain or no pain at all."
   },
   {
-   "q": "When is oral therapy appropriate?",
-   "a": "When the patient is afebrile, hemodynamically stable, can tolerate oral intake, and has no obstructive uropathy."
+   "q": "Should imaging be routine?",
+   "a": "Not routinely; reserved for complications, failure to improve, or suspicion of obstruction."
   }
  ],
  "exam": [
-  "What is the next immediate step for a patient with fever, CVA tenderness and systolic BP 85 mmHg? — Give a fluid bolus and start IV broad‑spectrum antibiotics.",
-  "How would you differentiate acute pyelonephritis from renal colic on bedside exam? — Presence of fever, systemic signs, and CVA tenderness versus colicky pain and hematuria without fever.",
-  "Why is ceftriaxone preferred over gentamicin as first‑line in most low‑resource settings? — Ceftriaxone covers the common gram‑negatives and is less nephrotoxic; gentamicin requires monitoring not always available.",
-  "A patient with HIV (CD4 88) presents with pyelonephritis; what extra considerations are needed? — Broader antimicrobial coverage for opportunistic pathogens and close monitoring for rapid deterioration.",
-  "What imaging modality would you request if the patient does not improve after 48 h of therapy? — Renal ultrasound to look for obstruction or abscess; if unavailable, consider CT if possible.",
-  "Explain why a normal urine dipstick does not exclude pyelonephritis. — Early infection or recent antibiotics can suppress pyuria; clinical signs remain decisive.",
-  "When is it safe to switch from IV to oral antibiotics? — After 48–72 h of defervescence, stable vitals, and ability to take oral meds.",
-  "What are the red‑flag signs indicating possible progression to emphysematous pyelonephritis? — Diabetes, gas on imaging, severe sepsis, rapid renal function decline."
+  "What are the key clinical features that distinguish acute pyelonephritis from uncomplicated cystitis? — Systemic symptoms (fever, rigors, hypotension) plus loin pain, CVA tenderness, and possible bacteremia, whereas cystitis is primarily lower urinary tract symptoms without systemic involvement.",
+  "Which antibiotic class is generally avoided in acute pyelonephritis and why? — Fluoroquinolones may be avoided in certain regions due to high resistance patterns; consult local guidelines, but traditionally reserved or used with sensitivity data.",
+  "How does acute pyelonephritis differ from acute prostatitis in presentation? — Pyelonephritis presents with fever, flank pain, and CVA tenderness; prostatitis often presents with perineal pain, urinary symptoms, and may have systemic signs but distinct prostate exam findings.",
+  "What warning sign would prompt immediate urological referral? — Suspected urinary tract obstruction, suspected renal abscess, or failure to improve after 48-72 hours of appropriate antibiotics.",
+  "Which laboratory finding is most characteristic of acute pyelonephritis? — Urinalysis showing pyuria and bacteriuria; WBC casts are highly suggestive but not always present.",
+  "What is the role of imaging in the initial diagnosis? — Not routine; ultrasound or CT is used if there is no improvement, suspicion of obstruction, abscess, or complicated disease.",
+  "How should a patient with acute pyelonephritis and septic shock be managed initially? — Aggressive fluid resuscitation, broad-spectrum antibiotics covering likely pathogens, and transfer to higher care if available.",
+  "What differential diagnosis should be considered for flank pain with fever? — Renal colic (ureteric colic), acute glomerulonephritis, acute interstitial nephritis, ruptured ovarian cyst, or ectopic pregnancy.",
+  "In a patient living with HIV, what additional consideration is important? — Opportunistic infections; ensure CD4 count assessment and prophylaxis status, as presentations may be atypical.",
+  "What clinical sign on examination suggests renal involvement? — Costovertebral angle tenderness on percussion or palpation.",
+  "Why is adequate hydration important in management? — Supports renal perfusion and helps flush bacteria from the urinary tract."
+ ],
+ "mcqs": [
+  {
+   "q": "A 34-year-old female with HIV (CD4 88) presents with septic shock and acute pyelonephritis. Which feature most reliably distinguishes acute pyelonephritis from uncomplicated cystitis?",
+   "o": [
+    "Dysuria without fever",
+    "Flank pain with CVA tenderness",
+    "Suprapubic pain alone",
+    "Urgency and frequency only",
+    "Asymptomatic bacteriuria"
+   ],
+   "a": 1,
+   "e": "Acute pyelonephritis involves the renal parenchyma and pelvis, producing systemic signs like fever and flank pain with CVA tenderness. Uncomplicated cystitis typically presents with lower urinary tract symptoms (dysuria, urgency, frequency) without systemic features or CVA tenderness."
+  },
+  {
+   "q": "Which finding is most characteristic of acute pyelonephritis on urinalysis in a low-resource setting?",
+   "o": [
+    "Isolated nitrites without leukocyte esterase",
+    "Leukocyte esterase positive without nitrites",
+    "WBC casts in urine sediment",
+    "RBC casts as the predominant finding",
+    "A sterile urine culture"
+   ],
+   "a": 2,
+   "e": "WBC casts are highly characteristic of acute pyelonephritis, indicating renal parenchymal involvement. While leukocyte esterase and nitrites suggest bacteriuria, their presence alone does not localize infection to the kidney. RBC casts are more typical of glomerulonephritis."
+  },
+  {
+   "q": "A patient with acute pyelonephritis has a temperature of 39.2°C, heart rate 118 bpm, and blood pressure 95/60 mmHg. Which clinical sign would most strongly suggest sepsis rather than simple fever from infection?",
+   "o": [
+    "Localized rash on the trunk",
+    "Altered mental status",
+    "Mild conjunctival injection",
+    "Slightly increased respiratory rate",
+    "Intermittent rigors without hypotension"
+   ],
+   "a": 1,
+   "e": "Altered mental status is a key clinical sign of sepsis, indicating systemic inflammatory response affecting cerebral perfusion. While rigors may accompany severe infection, their presence without hypotension does not define sepsis. The combination of fever, tachycardia, and hypotension meets criteria for septic shock."
+  },
+  {
+   "q": "In a patient suspected of having acute pyelonephritis, which finding would prompt immediate renal imaging (ultrasound or CT) rather than empirical antibiotic therapy alone?",
+   "o": [
+    "Symptoms resolving within 48 hours of antibiotics",
+    "Uncomplicated presentation in a healthy non-pregnant adult",
+    "Failure to improve after 72 hours of appropriate antibiotics",
+    "Isolated bacteriuria without symptoms",
+    "First-time uncomplicated UTI in a young woman"
+   ],
+   "a": 2,
+   "e": "Failure to improve after 72 hours of appropriate antibiotics suggests possible complications such as abscess, obstruction, or resistant organisms requiring imaging. Uncomplicated cases typically show clinical improvement within 48-72 hours of effective therapy."
+  },
+  {
+   "q": "A patient with acute pyelonephritis is found to have blood cultures positive for E. coli. Which factor most strongly suggests the need for hospitalization rather than outpatient management?",
+   "o": [
+    "History of three prior uncomplicated UTIs",
+    "Mild nausea without vomiting",
+    "Ability to tolerate oral antibiotics",
+    "Hemodynamic instability or septic shock",
+    "Patient preference for oral medication"
+   ],
+   "a": 3,
+   "e": "Hemodynamic instability or septic shock is an absolute indication for hospitalization. Other factors favoring admission include inability to tolerate oral medications, severe nausea/vomiting, inability to follow up, comorbidities, and pregnancy. Three prior uncomplicated UTIs alone does not mandate admission if current presentation is mild."
+  },
+  {
+   "q": "A 34-year-old female living with HIV (CD4 count 88 cells/µL) presents with fever, rigors, vomiting, hypotension and left loin pain. What is the most likely diagnosis?",
+   "o": [
+    "Uncomplicated cystitis",
+    "Acute pyelonephritis",
+    "Urosepsis without renal involvement",
+    "Tuberculous pyelonephritis",
+    "Acute glomerulonephritis"
+   ],
+   "a": 1,
+   "e": "Acute pyelonephritis involves renal parenchyma and pelvis causing systemic symptoms. Cystitis is lower UTI without systemic signs. Urosepsis is a complication. TB pyelonephritis is subacute. Glomerulonephritis presents with nephrotic/nephritic syndrome."
+  },
+  {
+   "q": "Which clinical sign is most characteristic of acute pyelonephritis on examination?",
+   "o": [
+    "Suprapubic tenderness",
+    "Costovertebral angle tenderness",
+    "Peritoneal irritation signs",
+    "Scrotal swelling",
+    "Lower limb edema"
+   ],
+   "a": 1,
+   "e": "Costovertebral angle tenderness indicates renal parenchymal infection. Suprapubic tenderness suggests cystitis. Peritoneal signs suggest intra-abdominal pathology. Scrotal swelling and lower limb edema are not typical features."
+  },
+  {
+   "q": "In a low-resource setting, which investigation is most useful to confirm acute pyelonephritis when imaging is unavailable?",
+   "o": [
+    "Blood culture alone",
+    "Urinalysis with leukocyte esterase and nitrites",
+    "Renal ultrasound",
+    "CT urography",
+    "MRI pelvis"
+   ],
+   "a": 1,
+   "e": "Urinalysis is the most accessible and useful initial investigation. Blood culture is adjunctive. Ultrasound/CT/MRI are often unavailable or unaffordable in low-resource settings."
+  },
+  {
+   "q": "Which antibiotic class is recommended as first-line empirical treatment for acute pyelonephritis in a patient living with HIV with CD4 count 88 cells/µL?",
+   "o": [
+    "Fluoroquinolones",
+    "Trimethoprim-sulfamethoxazole",
+    "Aminoglycosides",
+    "Beta-lactams alone",
+    "Nitrofurantoin"
+   ],
+   "a": 0,
+   "e": "Fluoroquinolones are first-line for acute pyelonephritis including in HIV patients. TMP-SMX is alternative but resistance is common. Aminoglycosides are second-line due to toxicity. Beta-lactams alone may be used but fluoroquinolones have better tissue penetration. Nitrofurantoin does not achieve therapeutic renal parenchyma levels."
+  },
+  {
+   "q": "A patient with acute pyelonephritis develops oliguria and rising serum creatinine. What complication should be suspected?",
+   "o": [
+    "Acute kidney injury",
+    "Chronic kidney disease",
+    "Renal abscess",
+    "Ureteric stricture",
+    "Bladder outlet obstruction"
+   ],
+   "a": 0,
+   "e": "Rising creatinine with oliguria indicates acute kidney injury, a common complication of severe pyelonephritis. Renal abscess would typically present with persistent fever and flank mass. Chronic kidney disease develops over time. Ureteric stricture and bladder outlet obstruction are not acute complications."
+  },
+  {
+   "q": "Which clinical feature helps differentiate acute pyelonephritis from uncomplicated cystitis in a female patient?",
+   "o": [
+    "Dysuria and frequency",
+    "Fever, rigors and flank pain",
+    "Urgency and nocturia",
+    "Suprapubic discomfort",
+    "Passing small urine volumes"
+   ],
+   "a": 1,
+   "e": "Fever, rigors and flank pain indicate upper tract involvement (pyelonephritis). Dysuria, frequency and urgency are lower urinary tract symptoms (cystitis). Suprapubic discomfort is also typical of cystitis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four clinical features that distinguish acute pyelonephritis from uncomplicated cystitis in a patient with loin pain and fever.",
+   "marks": 5,
+   "answer": "Acute pyelonephritis features systemic symptoms (fever, rigors, hypotension) and renal signs (CVA tenderness, guarding). Uncomplicated cystitis typically presents with dysuria, frequency, and urgency without systemic toxicity or loin pain."
+  },
+  {
+   "q": "Explain the significance of WBC casts in the urine of a patient with acute pyelonephritis.",
+   "marks": 5,
+   "answer": "WBC casts are formed when white blood cells are trapped in a Tamm-Horsfall protein matrix within the renal tubules. Their presence strongly indicates renal parenchymal inflammation, differentiating acute pyelonephritis from lower urinary tract infection."
+  },
+  {
+   "q": "Describe the typical urine dipstick and microscopy findings in acute pyelonephritis.",
+   "marks": 5,
+   "answer": "Urine dipstick typically shows leukocyte esterase and nitrites positive. Microscopy reveals pyuria ( >10 WBCs/HPF), bacteriuria, and may show WBC casts. Hematuria may be present but is not required for diagnosis."
+  },
+  {
+   "q": "Identify three indications for hospitalization in a patient with acute pyelonephritis in a low-resource setting.",
+   "marks": 5,
+   "answer": "Indications include septic shock or hemodynamic instability, inability to tolerate oral antibiotics (vomiting, ileus), and significant comorbidities such as pregnancy, immunosuppression, or suspected urinary obstruction."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Acute pyelonephritis",
+   "marks": 20,
+   "answer": "**Anatomy and Causative Organisms** Acute pyelonephritis is an infection of the renal parenchyma and pelvis, usually caused by ascending bacteria, most commonly *Escherichia coli*. In low-resource settings, other gram-negative organisms may predominate. **Mechanism** Infection ascends from the lower urinary tract via the ureter. Host factors such as urinary obstruction, vesicoureteral reflux, or immunosuppression (e.g., HIV) facilitate bacterial adherence and invasion of the renal interstitium, leading to neutrophil-rich abscess formation. **Clinical Features** Patients present with systemic signs of infection: high fever, rigors, nausea/vomiting, and hypotension. Localizing features include flank pain, tenderness on costovertebral angle (CVA) percussion, and sometimes suprapubic discomfort. Physical exam may reveal guarding or rigidity in the flank. **Investigations** Diagnosis is clinical. Urine dipstick typically shows leukocyte esterase and nitrites. Microscopy shows pyuria and bacteriuria. C-reactive protein and ESR are elevated. Blood cultures are positive in severe cases. Urine PCR or culture guides targeted therapy. Imaging (ultrasound) is used to rule out obstruction if fever persists beyond 48 hours of antibiotics. **Management** Empiric antibiotics covering gram-negative rods are started promptly. In low-resource settings, ceftriaxzone or oral fluoroquinolones if no resistance is suspected. Hospitalization is required for septic shock, inability to tolerate oral drugs, or complications. Oral step-down therapy follows clinical improvement. **Complications** Untreated or severe infection can lead to perinephric abscess, renal cortical scarring, chronic kidney disease, or urosepsis. Renal abscess formation may require drainage. Early treatment prevents long-term sequelae."
+  }
  ],
  "related": [
-  "Urinary Tract Infection",
-  "Renal Abscess",
-  "Emphysematous Pyelonephritis",
-  "Acute Kidney Injury",
-  "Sepsis"
+  "Urinary tract infection",
+  "Sepsis",
+  "Renal abscess",
+  "Urinary obstruction",
+  "Acute glomerulonephritis",
+  "Prostatitis",
+  "Hydronephrosis",
+  "Acute kidney injury"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-07",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

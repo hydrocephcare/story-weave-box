@@ -1,112 +1,400 @@
 {
  "medical": true,
+ "clinicalScope": "Bilirubin metabolism in patients of all ages in East African and low-resource hospitals.",
+ "title": "Bilirubin Metabolism",
  "subject": "Biochemistry & genetics",
- "summary": "Bilirubin is the breakdown product of heme from senescent red cells. The liver takes up unconjugated bilirubin, conjugates it with glucuronic acid, and excretes it in bile. Disruption at any step causes jaundice.",
+ "summary": "Bilirubin is a yellow pigment made when old red cells break down. The liver makes it water-soluble so bile can carry it out of the body; if this process fails, bilirubin builds up and causes jaundice.",
  "aka": [
-  "bilirubin metabolism",
-  "heme catabolism",
-  "bilirubin clearance"
+  "Bilirubin pathway",
+  "Haem catabolism"
+ ],
+ "glance": [
+  {
+   "a": "Source",
+   "b": "Mostly haemoglobin breakdown from old red cells."
+  },
+  {
+   "a": "Liver step",
+   "b": "UDP-glucuronosyltransferase conjugates bilirubin with glucuronic acid."
+  },
+  {
+   "a": "Jaundice threshold",
+   "b": "Visible when serum bilirubin exceeds 35 micromol/L."
+  },
+  {
+   "a": "Normal total",
+   "b": "Under 17 micromol/L."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Bilirubin results from heme degradation: heme → biliverdin → unconjugated bilirubin (UCB). UCB is insoluble, bound to albumin, and travels to the liver for conjugation.",
+   "h": "Overview and homeostasis",
+   "p": "Bilirubin balance depends on production, hepatic uptake, conjugation and biliary excretion. Disruption at any step raises plasma bilirubin and risks jaundice.",
    "b": [
-    "UCB is water‑insoluble; conjugated bilirubin (CB) is water‑soluble.",
-    "Normal total bilirubin: ≤1.2 mg/dL; direct (conjugated) ≤0.3 mg/dL."
+    "About 80 percent of bilirubin comes from haemoglobin breakdown in the reticuloendothelial system.",
+    "Unconjugated bilirubin is lipid soluble, albumin bound and not normally excreted in urine.",
+    "Conjugated bilirubin is water soluble and excreted into bile by hepatocytes.",
+    "Gut bacteria convert bilirubin to urobilinogen, then stercobilin gives faeces its brown colour.",
+    "Some urobilinogen is reabsorbed and excreted in urine through enterohepatic circulation.",
+    "Jaundice appears clinically when serum bilirubin exceeds 35 micromol/L."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Hepatocytes take up albumin‑bound UCB via OATP transporters, conjugate it with glucuronic acid using UDP‑glucuronosyltransferase (UGT1A1), and secrete CB into bile canaliculi via MRP2.",
+   "h": "Normal physiology step by step",
+   "p": "Old red cells are phagocytosed, haem is opened, and the resulting bilirubin travels to the liver for conjugation and excretion.",
    "b": [
-    "UGT1A1 activity determines rate of conjugation.",
-    "Bile flows to intestine; gut bacteria convert CB to urobilinogen and stercobilin (stool color)."
+    "Macrophages split haemoglobin into globin, iron and haem.",
+    "Haem oxygenase converts haem to biliverdin, then biliverdin reductase forms unconjugated bilirubin.",
+    "Unconjugated bilirubin binds albumin for transport through plasma to hepatocytes.",
+    "Hepatocyte uptake occurs at the sinusoidal membrane via carrier proteins.",
+    "UDP-glucuronosyltransferase adds glucuronic acid to form conjugated bilirubin.",
+    "Conjugated bilirubin is pumped into bile canaliculi and enters the intestine."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "Expression of OATP, UGT1A1, and MRP2 is up‑regulated by nuclear receptors (CAR, PXR) in response to bilirubin load and drugs. Neonates have low UGT1A1, causing physiologic jaundice.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Conjugation makes bilirubin water soluble so it can be secreted into bile and eliminated in faeces.",
    "b": [
-    "Inducers (e.g., phenobarbital) increase UGT1A1 activity.",
-    "Inhibition (e.g., bilirubin‑binding drugs) raises UCB levels."
+    "UDP-glucuronosyltransferase is located in the smooth endoplasmic reticulum of hepatocytes.",
+    "Glucuronic acid comes from UDP-glucuronic acid, the required cofactor substrate.",
+    "Conjugation usually adds one or two glucuronic acid molecules to bilirubin.",
+    "Multidrug resistance-associated protein 2 transports conjugated bilirubin into bile.",
+    "Bilirubin glucuronides are deconjugated by bacterial beta-glucuronidase in the gut.",
+    "Urobilinogen may be oxidised to urobilin or reduced to stercobilin."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Failure at any step leads to accumulation of UCB (pre‑hepatic) or CB (hepatic/post‑hepatic). Common patterns: hemolysis → ↑UCB; hepatocellular injury → mixed; biliary obstruction → ↑CB.",
+   "h": "Regulation and feedback",
+   "p": "Bilirubin production and clearance are matched under normal conditions, but enzyme capacity and bile flow set limits.",
    "b": [
-    "Pre‑hepatic: hemolysis, G6PD deficiency, sickle cell.",
-    "Hepatic: viral hepatitis, malaria, TB drugs, alcoholic liver disease, Crigler‑Najjar, Gilbert.",
-    "Post‑hepatic: gallstones, cholangiocarcinoma, parasitic biliary obstruction (schistosomiasis)."
-   ],
-   "t": [
-    {
-     "a": "Serum bilirubin fractionation",
-     "b": "Distinguishes unconjugated vs conjugated rise; guides location of defect."
-    },
-    {
-     "a": "Liver function tests (ALT, AST, ALP, GGT)",
-     "b": "Identify hepatocellular vs cholestatic pattern; high ALP suggests biliary obstruction."
-    },
-    {
-     "a": "Abdominal ultrasound",
-     "b": "Detects biliary dilatation or gallstones when CB is high; if unavailable, rely on clinical signs of obstruction."
-    }
+    "Heme oxygenase activity controls the rate of unconjugated bilirubin formation.",
+    "Albumin concentration affects how much unconjugated bilirubin can be transported safely.",
+    "UDP-glucuronosyltransferase activity is low in newborns and rises over weeks.",
+    "Reduced hepatocyte uptake or conjugation raises unconjugated bilirubin.",
+    "Impaired biliary excretion raises conjugated bilirubin and darkens urine.",
+    "Increased haem production from haemolysis can overwhelm normal hepatic clearance."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Jaundice signals underlying disease. In neonates, high UCB risks kernicterus; in adults, persistent elevation may indicate liver failure or obstructive disease. Prompt recognition directs urgent care.",
+   "h": "Integration across organ systems",
+   "p": "Bilirubin metabolism links haem breakdown to liver function and gut excretion. The liver conjugates bilirubin for gut excretion; gut bacteria convert it to urobilinogen, some reabsorbed into blood and excreted by kidneys. This cycle involves haemopoietic, hepatic, biliary, and renal systems working together.",
    "b": [
-    "Kernicterus: UCB >20 mg/dL in newborns → neurotoxicity.",
-    "Acute cholestasis: pruritus, dark urine, pale stools; risk of bile‑acid liver injury."
+    "Haemoglobin from senescent red cells is broken down in the reticuloendothelial system",
+    "Unconjugated bilirubin binds albumin and travels to the liver for conjugation",
+    "Conjugated bilirubin is excreted into bile and enters the gut lumen",
+    "Gut bacteria convert bilirubin to urobilinogen, most excreted as stercobilin in faeces",
+    "Some urobilinogen is reabsorbed via enterohepatic circulation and excreted in urine",
+    "Serum bilirubin above 35 micromol/L (2 mg/dL) causes visible jaundice"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember the three‑step pathway (heme → UCB → CB → bile) and the mnemonic “UCB = Unconjugated = Unbound, CB = Conjugated = Bile”. Recognize patterns of bilirubin fractions to localise disease.",
+   "h": "Factors affecting normal function",
+   "p": "Normal bilirubin balance depends on red cell lifespan, liver uptake and conjugation capacity, and gut excretion. Any disruption in these steps raises serum bilirubin. Genetic enzyme defects, drug effects, and haemolysis are common causes of imbalance.",
    "b": [
-    "Pre‑hepatic ↑UCB, normal ALP; hepatic ↑both fractions, ALT/AST rise; post‑hepatic ↑CB, ALP high.",
-    "Crigler‑Najjar type I: absent UGT1A1, severe neonatal jaundice, fatal without transplant."
+    "Red cell lifespan determines daily bilirubin production from haemoglobin breakdown",
+    "UDP-glucuronosyltransferase enzyme conjugates bilirubin in hepatocyte endoplasmic reticulum",
+    "Conjugated bilirubin is actively secreted into bile against a concentration gradient",
+    "Intestinal bacteria require adequate gut transit time to convert bilirubin to urobilinogen",
+    "Drugs and toxins can inhibit conjugation or impair hepatocyte uptake",
+    "Genetic variants reduce enzyme activity, increasing susceptibility to jaundice"
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Disease disrupts bilirubin metabolism at different points: overproduction, impaired conjugation, or defective excretion. Each mechanism produces a distinct pattern of unconjugated or conjugated hyperbilirubinemia depending on the underlying defect.",
+   "b": [
+    "Haemolysis increases bilirubin production beyond the liver's conjugation capacity",
+    "UDP-glucuronosyltransferase deficiency prevents conjugation of unconjugated bilirubin",
+    "Intrahepatic cholestasis blocks conjugated bilirubin excretion into bile",
+    "Extrahepatic obstruction prevents conjugated bilirubin from reaching the gut",
+    "Reabsorption of unconjugated bilirubin from gut can worsen hyperbilirubinemia",
+    "Combined defects may feature both unconjugated and conjugated bilirubin elevation"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Elevated bilirubin causes jaundice and clinical signs of liver dysfunction. The type and severity of symptoms depend on whether bilirubin is predominantly unconjugated or conjugated, and the underlying aetiology.",
+   "b": [
+    "Yellow discolouration of sclerae appears first, followed by skin jaundice at higher levels",
+    "Dark urine occurs when conjugated bilirubin is excreted in the urine",
+    "Pale stools result from absent stercobilin in the faeces due to obstruction",
+    "Pruritus arises from deposition of conjugated bilirubin in skin",
+    "Hepatomegaly may be present if underlying liver disease is the cause",
+    "Encephalopathy can occur in severe unconjugated hyperbilirubinemia"
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Bilirubin metabolism tests separate conjugated from unconjugated fractions to localise the defect. Interpretation relies on the total, direct, and indirect values and their ratios.",
+   "b": [
+    "Total bilirubin measures all forms; high levels cause jaundice visible at 35 micromol/L or above",
+    "Direct (conjugated) bilirubin reflects hepatic excretion or biliary obstruction; raised above 10 micromol/L suggests liver or bile duct disease",
+    "Indirect (unconjugated) bilirubin raised when haemolysis or unconjugated hyperbilirubinaemia overwhelms conjugation capacity",
+    "UDP-glucuronosyltransferase activity assay confirms Gilbert or Crigler-Najjar defects; low activity confirms the enzyme defect",
+    "Reticulocyte count and peripheral blood film investigate haemolysis; high reticulocytes with high indirect bilirubin point to increased red cell breakdown",
+    "Liver function tests (AST, ALT, ALP, GGT) differentiate hepatocellular injury from cholestasis; pattern guides underlying aetiology"
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "In low-resource settings, bedside assessment of jaundice and urine colour differentiates conjugated from unconjugated causes before laboratory confirmation.",
+   "b": [
+    "Physiological jaundice in newborns usually resolves by day 14 term or day 21 preterm without intervention",
+    "Pathological jaundice appearing within 24 hours suggests haemolysis or ABO incompatibility requiring urgent assessment",
+    "Conjugated hyperbilirubinaemia with dark urine indicates biliary obstruction or severe hepatitis; refer for imaging if available",
+    "Gilbert syndrome presents with intermittent unconjugated jaundice triggered by fasting, exertion, or illness; no treatment required",
+    "Crush injury or massive haemolysis in trauma may cause acute kidney injury from haemoglobinuria; monitor urine output closely",
+    "Drug-induced liver injury from common agents (e.g., traditional herbs, antituberculosis drugs) requires cessation and liver rest"
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Many assume all jaundice is liver disease; in this region, haemolysis and physiological neonatal jaundice are frequent mimics.",
+   "b": [
+    "Yellow sclerae alone do not diagnose liver failure; conjugated bilirubin must be measured to confirm biliary origin",
+    "High indirect bilirubin does not always mean severe disease; Gilbert syndrome is benign and common",
+    "Dark urine is not seen in unconjugated hyperbilirubinaemia because indirect bilirubin is not water-soluble",
+    "Breastfeeding jaundice is often due to insufficient intake; ensure adequate feeds rather than stopping breastfeeding",
+    "Not every newborn with jaundice needs exchange transfusion; risk assessment uses hour-specific bilirubin thresholds",
+    "Raised ALP may be due to bone growth in young patients, not always liver disease, especially in adolescents"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask you to interpret a bilirubin pattern, localise the lesion, and outline safe management in resource-limited settings.",
+   "b": [
+    "Identify the fraction: isolated indirect rise = pre-hepatic; isolated direct rise = post-hepatic or hepatic",
+    "Apply threshold rules: total >35 micromol/L with conjugated >10 micromol/L defines conjugated hyperbilirubinaemia",
+    "Correlate with clinical signs: tender hepatomegaly suggests hepatitis; painless jaundice with weight loss suggests pancreatic cancer",
+    "Exclude red flags: hepatic encephalopathy, coagulopathy, or persistent vomiting warrant escalation and ICU consideration",
+    "Explain inheritance patterns: Gilbert is autosomal recessive; Crigler-Najjar type 1 is severe deficiency requiring phototherapy",
+    "Structure answers: localisation, likely aetiology, investigation plan, and management step for the setting"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Newborn bilirubin >15 mg/dL or rapid rise >5 mg/dL in 24 h",
-  "Sudden onset of dark urine, pale stools, and intense pruritus",
-  "Signs of hepatic encephalopathy (confusion, asterixis) in adult jaundice"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does bilirubin cause yellow skin?",
-   "a": "Bilirubin deposits in the dermis and sclera give a yellow hue when its serum level exceeds the normal threshold."
+   "q": "Why does unconjugated bilirubin not appear in urine?",
+   "a": "It is lipid-soluble and bound to albumin, preventing renal filtration."
   },
   {
-   "q": "What differentiates Gilbert from Crigler‑Najjar?",
-   "a": "Gilbert has mildly reduced UGT1A1 activity (asymptomatic, mild ↑UCB); Crigler‑Najjar type I has absent activity causing severe neonatal jaundice."
+   "q": "What is the normal total bilirubin threshold?",
+   "a": "Under 17 micromol/L (1 mg/dL)."
   },
   {
-   "q": "Can malaria cause jaundice?",
-   "a": "Yes; malaria induces hemolysis (pre‑hepatic ↑UCB) and can cause hepatic dysfunction, leading to mixed bilirubin elevation."
+   "q": "When does jaundice typically first become visible?",
+   "a": "At a serum bilirubin over about 35 micromol/L (2 mg/dL), starting with yellow sclerae."
   }
  ],
  "exam": [
-  "Explain the clinical significance of an isolated unconjugated bilirubin rise.",
-  "List the enzymatic step impaired in Crigler‑Najjar type II and its therapeutic implication.",
-  "Interpret a bilirubin panel with total 4 mg/dL, direct 3 mg/dL, ALP 250 U/L in a patient with right‑upper‑quadrant pain."
+  "What is the main source of bilirubin production — and what percentage comes from haemoglobin breakdown? — About 80% from haemoglobin breakdown in the reticuloendothelial system; the remainder from other heme proteins.",
+  "Describe the biochemical step that converts unconjugated to conjugated bilirubin in the hepatocyte — Conjugation with glucuronic acid catalysed by UDP-glucuronosyltransferase.",
+  "Why is conjugated bilirubin excreted in urine but unconjugated bilirubin is not? — Conjugated bilirubin is water-soluble; unconjugated bilirubin is lipid-soluble and albumin-bound.",
+  "What are the two main pigments formed from urobilinogen in the gut, and where are they excreted? — Stercobilin excreted in faeces (brown colour); urobilinogen reabsorbed and excreted in urine.",
+  "At what serum bilirubin level does jaundice typically become visible, and what is the first sign? — Over 35 micromol/L (2 mg/dL); yellow sclerae first.",
+  "List the normal total bilirubin upper limit — Under 17 micromol/L (1 mg/dL).",
+  "What clinical condition must be excluded in a neonate with jaundice appearing within 24 hours of birth? — Pathological jaundice, including haemolytic disease or infection.",
+  "Why is haemolysis a significant cause of unconjugated hyperbilirubinaemia? — Increased red cell breakdown overwhelms hepatic conjugation capacity.",
+  "Describe the enterohepatic circulation of bilirubin — Urobilinogen reabsorbed from the gut recirculates to the liver via the portal vein.",
+  "What is the key enzymatic defect in Crigler-Najjar syndrome type 1? — Complete deficiency of UDP-glucuronosyltransferase activity.",
+  "Name a condition causing conjugated hyperbilirubinaemia and a typical laboratory finding — Obstructive jaundice with elevated conjugated bilirubin and alkaline phosphatase."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old man has yellow sclerae. Total bilirubin 45 micromol/L, all unconjugated, ALT normal, urine bilirubin negative. Which mechanism best explains these findings?",
+   "o": [
+    "Impaired hepatocyte uptake of unconjugated bilirubin",
+    "Increased haemoglobin breakdown from haemolysis",
+    "Failure of UDP-glucuronosyltransferase conjugation",
+    "Obstruction of bile flow into the intestine",
+    "Reduced intestinal bacterial conversion to urobilinogen"
+   ],
+   "a": 1,
+   "e": "Unconjugated hyperbilirubinaemia with negative urine bilirubin fits increased production from haemolysis; unconjugated bilirubin is albumin-bound and not filtered by the kidney. Conjugation failure would also be unconjugated but is less likely with isolated findings in an adult; obstruction raises conjugated bilirubin and urine bilirubin."
+  },
+  {
+   "q": "A patient with jaundice has dark urine and pale stools. Which bilirubin fraction is most likely increased in serum?",
+   "o": [
+    "Unconjugated only",
+    "Conjugated only",
+    "Both equally",
+    "Neither",
+    "Delta bilirubin only"
+   ],
+   "a": 1,
+   "e": "Dark urine indicates water-soluble conjugated bilirubin is being renally excreted; pale stools suggest reduced bilirubin reaching the gut. Unconjugated bilirubin is not water-soluble and does not appear in urine."
+  },
+  {
+   "q": "Which finding supports pre-hepatic jaundice rather than hepatocellular jaundice?",
+   "o": [
+    "Raised serum conjugated bilirubin",
+    "Positive urine bilirubin",
+    "Raised unconjugated bilirubin with negative urine bilirubin",
+    "Raised alkaline phosphatase with normal transaminases",
+    "Prolonged prothrombin time"
+   ],
+   "a": 2,
+   "e": "Pre-hepatic jaundice from increased haem breakdown raises unconjugated bilirubin, which is not excreted in urine. Hepatocellular disease often raises both fractions and may cause bilirubinuria; cholestatic patterns raise alkaline phosphatase."
+  },
+  {
+   "q": "A newborn aged 36 hours has yellow sclerae and a total bilirubin of 280 micromol/L. Which factor is most important in deciding whether treatment is needed?",
+   "o": [
+    "Maternal blood group only",
+    "Baby's age in hours, gestation, clinical condition and bilirubin concentration",
+    "Weight in kilograms",
+    "Time of last feed only",
+    "Presence of fever alone"
+   ],
+   "a": 1,
+   "e": "Neonatal jaundice risk depends on age in hours, gestation, clinical condition and bilirubin concentration, not on any single factor. Treatment thresholds vary with these variables."
+  },
+  {
+   "q": "Which enzyme conjugates bilirubin with glucuronic acid in hepatocytes?",
+   "o": [
+    "UDP-glucuronosyltransferase",
+    "Alanine aminotransferase",
+    "Gamma-glutamyl transferase",
+    "Alkaline phosphatase",
+    "Heme oxygenase"
+   ],
+   "a": 0,
+   "e": "UDP-glucuronosyltransferase converts lipid-soluble unconjugated bilirubin into water-soluble conjugated bilirubin for biliary excretion. The other enzymes are markers or act earlier in haem breakdown."
+  },
+  {
+   "q": "A patient has jaundice, raised unconjugated bilirubin, negative urine bilirubin, and anaemia. Which diagnosis is most consistent?",
+   "o": [
+    "Acute viral hepatitis",
+    "Extrahepatic biliary obstruction",
+    "Haemolytic anaemia",
+    "Gilbert syndrome with sepsis",
+    "Primary biliary cholangitis"
+   ],
+   "a": 2,
+   "e": "Haemolysis increases unconjugated bilirubin production; unconjugated bilirubin is not water-soluble, so urine bilirubin is negative. Anaemia supports increased red-cell destruction. Hepatitis and obstruction typically raise conjugated bilirubin and cause bilirubinuria."
+  },
+  {
+   "q": "A 28-year-old man from rural Tanzania presents with dark urine and yellow sclerae. He reports eating a large meal of roasted meat two days ago. He is otherwise well. What is the most likely cause of his hyperbilirubinaemia?",
+   "o": [
+    "Increased unconjugated bilirubin due to haemolysis from G6PD deficiency",
+    "Increased conjugated bilirubin due to intrahepatic cholestasis",
+    "Decreased conjugation from UDP-glucuronosyltransferase deficiency",
+    "Obstructed biliary excretion from pancreatic cancer",
+    "Renal leak of conjugated bilirubin due to acute tubular necrosis"
+   ],
+   "a": 0,
+   "e": "G6PD deficiency causes acute haemolysis predominantly in individuals exposed to oxidative stress, common in malaria-endemic regions like East Africa. Conjugated hyperbilirubinaemia suggests hepatobiliary disease; pancreatic cancer typically presents with painless jaundice. UDP-glucuronosyltransferase deficiency causes chronic unconjugated hyperbilirubinaemia, not acute onset."
+  },
+  {
+   "q": "A 45-year-old woman presents with pruritus and pale stools for three weeks. Laboratory findings show conjugated bilirubin 180 micromol/L. Which single best investigation confirms the diagnosis?",
+   "o": [
+    "Serum alkaline phosphatase and gamma-glutamyl transferase levels",
+    "Abdominal ultrasound to visualise biliary tree",
+    "Serum total protein and albumin",
+    "Coagulation profile and INR",
+    "Serum ferritin and transferrin saturation"
+   ],
+   "a": 1,
+   "e": "Conjugated hyperbilirubinaemia with pruritus and pale stools strongly suggests obstructive jaundice; abdominal ultrasound is the initial investigation of choice to identify biliary dilatation or mass. Liver function tests support but do not confirm obstruction. Coagulation and ferritin are not diagnostic for biliary disease."
+  },
+  {
+   "q": "A 6-week-old infant presents with jaundice noted at day 5 of life. Bilirubin at day 10 is 280 micromol/L. The infant is exclusively breastfed and otherwise well. What is the most appropriate next step in management?",
+   "o": [
+    "Immediate exchange transfusion",
+    "Phototherapy initiated if bilirubin rising or above treatment threshold",
+    "Stop breastfeeding and switch to formula feeding",
+    "Administration of intravenous immunoglobulin",
+    "Routine screening for conjugated hyperbilirubinaemia"
+   ],
+   "a": 1,
+   "e": "Phototherapy is the standard management for neonatal hyperbilirubinaemia when levels approach or exceed treatment thresholds based on gestational age and hour of life. Exchange transfusion is reserved for failure of phototherapy or severe acidosis. Stopping breastfeeding is not routinely recommended. IVIG is used in isoimmune haemolysis."
+  },
+  {
+   "q": "A 30-year-old man with known sickle cell disease presents with acute onset jaundice and right upper quadrant pain. He has been taking folic acid supplements. Which complication is most likely?",
+   "o": [
+    "Hemolytic crisis with unconjugated hyperbilirubinaemia",
+    "Cholelithiasis with obstructive jaundice",
+    "Acute hepatic crisis with conjugated hyperbilirubinaemia",
+    "Drug-induced liver injury from folic acid",
+    "Wilson disease exacerbation"
+   ],
+   "a": 0,
+   "e": "Sickle cell disease causes chronic haemolysis leading to unconjugated hyperbilirubinaemia; acute crises present with worsening jaundice and pain. Cholelithiasis is common but typically presents with obstructive pattern; acute hepatic crisis is rare. Folic acid is vitamin supplementation, not hepatotoxic."
+  },
+  {
+   "q": "A 55-year-old man from a rural village in Uganda presents with painless progressive jaundice over two months. He has no prior medical history. On examination, scleral icterus and a palpable, non-tender gallbladder are noted. What is the most likely diagnosis?",
+   "o": [
+    "Gallbladder carcinoma",
+    "Pancreatic head adenocarcinoma",
+    "Chronic cholecystitis",
+    "Hepatitis B infection",
+    "Primary sclerosing cholangitis"
+   ],
+   "a": 1,
+   "e": "Courvoisier's law states that in the presence of jaundice, a palpable gallbladder is unlikely to be due to gallstones and is more suggestive of malignant obstruction, typically pancreatic head cancer. Chronic cholecystitis usually has a tender gallbladder. Hepatitis typically presents with tender liver and systemic symptoms."
+  },
+  {
+   "q": "A 9-month-old infant with severe malnutrition presents with jaundice, hepatosplenomegaly, and petechiae. Laboratory findings show conjugated bilirubin 120 micromol/L and prolonged PT. Which underlying condition best explains this presentation?",
+   "o": [
+    "Biliary atresia",
+    "Neonatal hepatitis syndrome",
+    "Alagille syndrome",
+    "Cystic fibrosis-related liver disease",
+    "Infection-associated cholestasis due to protein-energy malnutrition"
+   ],
+   "a": 4,
+   "e": "Protein-energy malnutrition impairs hepatic conjugation and excretory function, leading to secondary cholestasis with conjugated hyperbilirubinaemia. Biliary atresia presents in neonates with acholic stools. Alagille syndrome features cardiac and skeletal abnormalities. Cystic fibrosis typically presents earlier with respiratory and pancreatic features."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the normal pathway of bilirubin metabolism from haem breakdown to excretion.",
+   "marks": 5,
+   "answer": "Haemoglobin from senescent red cells is broken down in the reticuloendothelial system; haem is converted to biliverdin then unconjugated bilirubin. Unconjugated bilirubin is lipid-soluble, bound to albumin, and taken up by hepatocytes. UDP-glucuronosyltransferase conjugates it with glucuronic acid to form water-soluble conjugated bilirubin. Conjugated bilirubin is excreted into bile, enters the gut, and bacterial action converts it to urobilinogen and stercobilin; most is lost in faeces, some is reabsorbed and excreted in urine."
+  },
+  {
+   "q": "A patient has jaundice with dark urine and pale stools. Explain the bilirubin pattern and likely site of the problem.",
+   "marks": 5,
+   "answer": "Dark urine indicates conjugated bilirubin, which is water-soluble and renally excreted. Pale stools suggest reduced bilirubin reaching the gut. This pattern indicates conjugated hyperbilirubinaemia from hepatocellular dysfunction or obstruction of bile flow, rather than increased haemolysis alone."
+  },
+  {
+   "q": "Define jaundice and state the serum bilirubin level at which it becomes clinically visible.",
+   "marks": 5,
+   "answer": "Jaundice is yellow discolouration of the skin and sclera caused by raised serum bilirubin. It becomes visible when serum bilirubin exceeds about 35 micromol/L (2 mg/dL), first seen in the sclerae."
+  },
+  {
+   "q": "List three causes of unconjugated hyperbilirubinaemia and three causes of conjugated hyperbilirubinaemia.",
+   "marks": 5,
+   "answer": "Unconjugated: increased haemolysis, Gilbert syndrome, reduced hepatic uptake. Conjugated: hepatitis, biliary obstruction, Dubin-Johnson syndrome."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss bilirubin metabolism, the classification of jaundice, and how investigations distinguish pre-hepatic, hepatic and post-hepatic jaundice.",
+   "marks": 20,
+   "answer": "**Normal bilirubin metabolism (4 marks)** Senescent red cells are broken down in the reticuloendothelial system. Haem is converted to biliverdin and then unconjugated bilirubin, which is lipid-soluble and bound to albumin. Hepatocytes take it up and conjugate it with glucuronic acid using UDP-glucuronosyltransferase. Conjugated bilirubin is water-soluble and excreted into bile. In the intestine bacteria convert it to urobilinogen and stercobilin; most is excreted in faeces and some is reabsorbed and excreted in urine. **Classification of jaundice (4 marks)** Jaundice is visible when serum bilirubin exceeds about 35 micromol/L. Pre-hepatic jaundice results from excess production, usually haemolysis. Hepatic jaundice results from impaired uptake, conjugation or excretion within hepatocytes. Post-hepatic jaundice results from obstruction to bile flow outside the liver. **Clinical features (4 marks)** Pre-hepatic jaundice may show anaemia and splenomegaly. Hepatic jaundice may show hepatomegaly, spider naevi, ascites or encephalopathy in chronic disease. Post-hepatic jaundice may show a palpable gallbladder, right upper quadrant pain, pale stools and dark urine. **Investigations (4 marks)** Measure total and conjugated bilirubin. Unconjugated predominance suggests pre-hepatic or impaired conjugation. Conjugated predominance with dark urine suggests hepatic or post-hepatic disease. Liver enzymes, alkaline phosphatase, gamma-glutamyl transferase, albumin, clotting and blood count help localise the problem. Ultrasound identifies dilated bile ducts. **Management and complications (4 marks)** Treat the underlying cause: stop haemolysis, manage liver disease, or relieve obstruction. Complications include kernicterus in severe neonatal unconjugated hyperbilirubinaemia, malabsorption of fat-soluble vitamins in prolonged cholestasis, and progression to cirrhosis or liver failure if untreated."
+  }
  ],
  "related": [
-  "Heme catabolism",
-  "Liver function tests",
+  "Haemolysis",
+  "Hepatitis",
+  "Obstructive jaundice",
   "Neonatal jaundice",
-  "Hemolytic anemia",
-  "Cholestasis",
-  "UGT1A1 genetics",
-  "Biliary tract infections"
+  "Crigler-Najjar syndrome",
+  "Gilbert syndrome",
+  "Dubin-Johnson syndrome",
+  "Rotor syndrome"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

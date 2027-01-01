@@ -1,145 +1,452 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Pancreatic ductal adenocarcinoma is a malignant tumour of the exocrine pancreas, most often in the head. It grows slowly, spreads early, and presents with vague abdominal pain and weight loss.",
+ "clinicalScope": "A malignant tumour of the exocrine pancreas, most common in the head, causing vague abdominal pain and weight loss in adults.",
+ "title": "Pancreatic Ductal Adenocarcinoma",
+ "subject": "Medicine",
+ "summary": "Pancreatic ductal adenocarcinoma is a slow-growing malignant tumour of the exocrine pancreas. It often presents with vague abdominal pain and weight loss, and may cause jaundice if the tumour is in the head of the pancreas.",
  "aka": [
-  "PDAC",
-  "Pancreatic adenocarcinoma"
+  "PDAC"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Exocrine pancreas"
+  },
+  {
+   "a": "Red flag",
+   "b": "New-onset diabetes"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Contrast-enhanced CT or MRI"
+  },
+  {
+   "a": "Treatment",
+   "b": "First-line chemotherapy for unresectable disease"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "PDAC is a malignant epithelial tumour arising from pancreatic ductal cells. Diagnosis requires imaging and histology. The tumour is usually hypovascular on CT and shows glandular structures on biopsy.",
+   "h": "Definition and classification",
+   "p": "Pancreatic ductal adenocarcinoma is a malignant tumour of the exocrine pancreas, most commonly arising in the head. It is characterised by glandular differentiation and invasive growth.",
    "b": [
-    "Imaging: contrast‑enhanced CT or MRI"
+    "Arises from exocrine pancreas cells",
+    "Most common in the pancreatic head",
+    "Glandular (adenocarcinoma) histology",
+    "Locally invasive and metastatic potential",
+    "Often diagnosed at advanced stage",
+    "Classified by tumour location (head, body, tail)"
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "PDAC predominantly affects older adults, with incidence rising with age. Key risk factors include smoking, chronic pancreatitis, and new-onset diabetes.",
+   "b": [
+    "Peak incidence in 6th-8th decades",
+    "Strong link to cigarette smoking",
+    "Associated with chronic pancreatitis",
+    "New-onset diabetes may be early sign",
+    "More common in high-income regions",
+    "Families with genetic syndromes at higher risk"
+   ]
+  },
+  {
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "PDAC develops through a sequence of genetic alterations in pancreatic ductal cells. Well-defined precursor lesions exist that carry increasing risk.",
+   "b": [
+    "Arises from pancreatic ductal epithelium",
+    "Involves KRAS mutation as early event",
+    "Progresses through PanIN lesions",
+    "CDKN2A and TP53 later mutations",
+    "Invasive carcinoma when basement membrane breached",
+    "Some arise de novo without clear precursor"
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "The development of PDAC is driven by a defined set of genetic mutations and signalling pathway alterations. These molecular events dictate tumour behaviour and treatment targets.",
+   "b": [
+    "KRAS mutation found in >90% of cases",
+    "CDKN2A inactivation common",
+    "TP53 tumour suppressor loss",
+    "SMAD4 deletion associated with metastasis",
+    "WNT/β-catenin pathway involvement",
+    "Therapies target specific molecular subtypes"
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "PDAC is a malignant exocrine tumour arising from pancreatic duct epithelium, most commonly in the pancreatic head. Grossly it presents as a firm, pale, poorly circumscribed mass with desmoplastic stroma. Microscopically, glands are irregular with abundant desmoplasia; immunohistochemistry shows CK7+, CDX2-, and mutant KRAS.",
+   "b": [
+    "Arises from ductal epithelium in pancreatic head in 60-70% of cases",
+    "Gross: firm, pale, poorly circumscribed mass with desmoplasia",
+    "Microscopic: irregular glands within abundant desmoplastic stroma",
+    "Immunohistochemistry: CK7 positive, CDX2 negative",
+    "Mutant KRAS driver mutation found in majority of cases",
+    "Associated with new-onset diabetes mellitus in older patients"
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Patients typically present with insidious onset epigastric or back pain, unintentional weight loss, and new-onset diabetes. Jaundice occurs when the tumour obstructs the common bile duct in the pancreatic head.",
+   "b": [
+    "Epigastric or back pain, often vague and persistent",
+    "Unintentional weight loss despite normal appetite",
+    "New-onset diabetes mellitus in patients >50 years",
+    "Jaundice if tumour located in pancreatic head",
+    "Loss of appetite and early satiety",
+    "Dark urine and clay-coloured stools with biliary obstruction"
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "PDAC spreads locally by direct extension into surrounding structures, via lymphatics to regional nodes, and through the bloodstream to distant organs. Common metastatic sites include the liver, peritoneum, and lungs.",
+   "b": [
+    "Direct extension into duodenum, stomach, and major vessels",
+    "Lymphatic spread to celiac and portal nodes",
+    "Bloodstream metastasis to liver most common",
+    "Peritoneal seeding causing ascites and carcinomatosis",
+    "Lung metastases may present with respiratory symptoms",
+    "Bone metastases rare but can cause pathological fractures"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis relies on imaging and tissue confirmation; interpretation must account for tumour location and staging criteria.",
+   "b": [
+    "Biopsy required for definitive diagnosis",
+    "CT staging: T1 tumour ≤2cm, T2 >2cm confined to pancreas",
+    "T3 tumour extends beyond pancreas but without SMV/PV involvement",
+    "T4 tumour involves SMV/PV or celiac axis",
+    "N0 no nodes, N1 regional nodes positive, M1 distant metastasis",
+    "Resectability depends on SMV/PV involvement and distant disease"
    ],
    "t": [
     {
-     "a": "CA 19‑9",
-     "b": "Tumour marker; elevated > 37 U/mL suggests PDAC but is not specific."
+     "a": "Contrast-enhanced CT abdomen",
+     "b": "Answers: tumour presence, size, vascular involvement, metastasis"
     },
     {
-     "a": "Endoscopic ultrasound with fine‑needle aspiration",
-     "b": "Provides tissue for cytology; confirms malignant ductal cells."
+     "a": "CA19-9 serum marker",
+     "b": "Answers: tumour burden and monitoring response"
     },
     {
-     "a": "CT staging",
-     "b": "Defines tumour size, vascular involvement, and distant spread."
+     "a": "MRI pancreas protocol",
+     "b": "Answers: biliary anatomy and vascular relationship"
+    },
+    {
+     "a": "Endoscopic ultrasound (EUS)",
+     "b": "Answers: local depth of invasion and biopsy feasibility"
+    },
+    {
+     "a": "Laparoscopy with peritoneal washings",
+     "b": "Answers: intra-abdominal spread and cytology"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The TNM system stages PDAC from I (localized) to IV (metastatic). Stage determines resectability and prognosis.",
+   "h": "Differential diagnosis",
+   "p": "Pancreatic ductal adenocarcinoma (PDAC) is a malignant exocrine tumour most often in the pancreatic head. It must be distinguished from neuroendocrine tumours, chronic pancreatitis, and periampullary carcinoma. In low-resource settings, imaging limitations increase the need for clinical correlation.",
    "b": [
-    "T: tumour size and local invasion",
-    "N: regional lymph nodes",
-    "M: distant metastasis"
+    "New-onset diabetes in >50 years suggests possible pancreatic malignancy",
+    "Painless obstructive jaundice with pale stools and dark urine is a hallmark presentation",
+    "Weight loss >5% in 6 months with epigastric pain raises suspicion",
+    "Ultrasound may miss head lesions; contrast CT or MRI is required for diagnosis",
+    "Elevated CA19-9 supports diagnosis but is not confirmatory without tissue",
+    "Courvoisier's sign (palpable gallbladder with jaundice) suggests malignant obstruction"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Risk factors include smoking, chronic pancreatitis, diabetes, obesity, and genetic syndromes. Environmental toxins and diet also contribute.",
+   "h": "Grading and staging",
+   "p": "PDAC staging uses the AJCC TNM system. Stage defines resectability and guides multidisciplinary treatment planning. Early stages may be asymptomatic; late stages present with metastases.",
    "b": [
-    "Genetic mutations – KRAS, CDKN2A, TP53"
+    "T1: tumour confined to pancreas, ≤2 cm; T2: >2 cm but limited local invasion",
+    "T3: tumour extends beyond pancreas but without major vessel involvement",
+    "T4: tumour invades celiac axis or superior mesenteric artery",
+    "N1: regional lymph node metastasis; M1: distant metastasis (liver most common)",
+    "Stage I-II: potentially resectable with curative intent; Stage III: borderline resectable",
+    "Stage IV: metastatic; treatment is systemic therapy, not surgery"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report dull epigastric pain radiating to the back, early satiety, weight loss, and sometimes jaundice if the tumour blocks the bile duct.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment is stage-dependent. Resectable disease offers surgical cure; unresectable or metastatic disease requires systemic control. Palliative radiotherapy may relieve biliary obstruction.",
    "b": [
-    "New‑onset diabetes"
+    "Surgery (Whipple procedure) for Stage I-II resectable tumours",
+    "Adjuvant gemcitabine or FOLFIRINOX after R0 resection improves survival",
+    "Neoadjuvant chemotherapy for borderline resectable to downstage tumour",
+    "Radiotherapy for local control or palliative relief of obstructive jaundice",
+    "Systemic therapy: gemcitabine, nab-paclitaxel, or FOLFIRINOX for Stage IV",
+    "Biliary stenting or surgical bypass if malignant obstruction persists"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Work‑up combines imaging, tumour markers, and tissue diagnosis. In low‑resource settings, ultrasound and CA 19‑9 can guide referral.",
-   "t": [
-    {
-     "a": "Abdominal ultrasound",
-     "b": "Detects mass or biliary dilatation; limited sensitivity but useful where CT unavailable."
-    },
-    {
-     "a": "CA 19‑9",
-     "b": "Elevated levels support diagnosis; normal does not exclude PDAC."
-    },
-    {
-     "a": "CT scan",
-     "b": "Staging and surgical planning; if unavailable, MRI is alternative."
-    },
-    {
-     "a": "Biopsy",
-     "b": "Histology confirms adenocarcinoma; essential before treatment."
-    }
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Chemotherapy for PDAC uses antimetabolites and microtubule inhibitors. Drug selection depends on performance status and organ function. Monitoring focuses on hematologic and hepatic toxicity.",
+   "b": [
+    "Gemcitabine: nucleoside analogue incorporated into DNA causing chain termination",
+    "Abrasion injury risk; monitor complete blood count and liver enzymes regularly",
+    "Common toxicity: myelosuppression (neutropenia, thrombocytopenia)",
+    "Prevention: dose hold or reduction if counts <1.5 x 10^9/L or platelets <75 x 10^9/L",
+    "FOLFIRINOX: combination of 5-FU, leucovorin, irinotecan, oxaliplatin",
+    "Oxaliplatin neurotoxicity (acute cold-induced dysesthesia) requires premedication",
+    "5-FU toxicity: hand-foot syndrome and mucositis; leucovorin modulates activity"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid weight loss, obstructive jaundice, new‑onset diabetes, or haemorrhage from tumour invasion are urgent signs.",
+   "h": "Complications and oncological emergencies",
+   "p": "Pancreatic ductal adenocarcinoma often presents late, leading to vascular invasion, biliary obstruction, and metabolic derangements. Early recognition of emergencies is critical for palliative and surgical planning.",
    "b": [
-    "Metastatic pain – suggests spread"
+    "Jaundice from biliary obstruction when tumour compresses the common bile duct",
+    "New-onset diabetes or worsening glycaemia due to loss of insulin-producing cells",
+    "Severe epigastric pain radiating to the back suggesting perineural invasion",
+    "Venous thromboembolism as a paraneoplastic phenomenon in advanced disease",
+    "Cachexia and profound weight loss from metabolic demand and malabsorption",
+    "Duodenal obstruction causing nausea, vomiting, and early satiety"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment follows tumour stage. Resectable disease gets surgery plus adjuvant chemotherapy; unresectable disease receives palliative chemo or radiotherapy. Supportive care addresses pain and nutrition.",
+   "h": "Screening, follow-up and prognosis",
+   "p": "Screening is not routine in low-resource settings; diagnosis relies on imaging and histology. Prognosis depends heavily on stage at presentation and resectability.",
    "b": [
-    "Nutrition – high‑protein diet and pancreatic enzyme supplements"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular imaging and CA 19‑9 monitoring detect recurrence. Prevention focuses on smoking cessation, weight control, and managing chronic pancreatitis.",
-   "b": [
-    "Control of diabetes and pancreatitis"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Chronic pancreatitis, pancreatic pseudocyst, and neuroendocrine tumours can mimic PDAC clinically and on imaging.",
-   "b": [
-    "Neuroendocrine tumour – usually hypervascular and hormonally active"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "CA 19‑9 can be normal in early disease or elevated in benign biliary obstruction. Small tumours may be missed on ultrasound.",
-   "b": [
-    "Ultrasound sensitivity – small head lesions may be invisible"
+    "Tumour confined to pancreas (T1-2) offers chance of curative resection",
+    "Metastatic disease (M1) is generally incurable with median survival under 6 months",
+    "CA19-9 tumour marker used to monitor response and detect recurrence",
+    "CT chest/abdomen every 3-6 months after curative intent surgery",
+    "Tissue biopsy confirmed by fine-needle aspiration or core needle under imaging",
+    "Palliative stenting or bypass if unresectable to relieve obstruction"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain, jaundice, unexplained weight loss, new‑onset diabetes, or haemorrhage"
+  "Unexplained weight loss",
+  "New-onset diabetes",
+  "Persistent abdominal pain",
+  "Progressive jaundice",
+  "Dark urine and pale stools"
  ],
  "faq": [
   {
-   "q": "Why is CA 19‑9 not a definitive test?",
-   "a": "It is sensitive but not specific; many benign conditions raise it, and some tumours do not produce it."
+   "q": "Why is new-onset diabetes a red flag for pancreatic cancer?",
+   "a": "It can be the first sign of pancreatic cancer, especially in people over 50."
   },
   {
-   "q": "Can diet prevent PDAC?",
-   "a": "A low‑fat, high‑fiber diet and avoiding smoking reduce risk, but genetics also play a major role."
+   "q": "What is the most common location of pancreatic ductal adenocarcinoma?",
+   "a": "It most commonly arises in the head of the pancreas."
   },
   {
-   "q": "What is the role of surgery?",
-   "a": "Surgery offers the only chance for cure in resectable disease, but most tumours are advanced by diagnosis."
+   "q": "How does a tumour in the head of the pancreas cause jaundice?",
+   "a": "It obstructs the common bile duct, preventing bile from draining into the intestine."
   }
  ],
  "exam": [
-  "Explain the TNM staging of pancreatic ductal adenocarcinoma and its impact on treatment options.",
-  "Describe the typical clinical presentation of a tumour in the head of the pancreas and why jaundice may occur.",
-  "Outline the first‑line chemotherapy regimen for unresectable PDAC and justify its use."
+  "A 65-year-old man presents with weight loss and new-onset diabetes. What is the most appropriate initial investigation? — CT of the abdomen with contrast, as it is the first-line imaging for suspected pancreatic cancer.",
+  "What is the most common presenting symptom of a pancreatic head tumour? — Painless jaundice, due to biliary obstruction.",
+  "What is the most common genetic mutation found in pancreatic ductal adenocarcinoma? — KRAS mutation.",
+  "What is the most common complication of unresectable pancreatic cancer? — Pain from metastatic disease.",
+  "What is the first-line chemotherapy regimen for unresectable pancreatic ductal adenocarcinoma? — Gemcitabine plus nab-paclitaxel.",
+  "Why is a high-protein diet recommended for patients with pancreatic cancer? — To compensate for malabsorption of nutrients caused by exocrine insufficiency.",
+  "What is the most common cause of obstructive jaundice in a patient with pancreatic cancer? — A tumour in the head of the pancreas.",
+  "What is the most common location of pancreatic ductal adenocarcinoma? — The head of the pancreas.",
+  "What is the most common presenting symptom of pancreatic ductal adenocarcinoma? — Pain and weight loss.",
+  "What is the most common genetic mutation found in pancreatic ductal adenocarcinoma? — KRAS mutation.",
+  "What is the most common complication of unresectable pancreatic cancer? — Pain from metastatic disease.",
+  "What is the first-line chemotherapy regimen for unresectable pancreatic ductal adenocarcinoma? — Gemcitabine plus nab-paclitaxel."
+ ],
+ "mcqs": [
+  {
+   "q": "A 68-year-old man has painless progressive jaundice, dark urine, pale stools, and a palpable non-tender gallbladder. Contrast-enhanced CT shows a 3 cm mass in the head of the pancreas with no distant metastases. Which TNM component best describes the primary tumour?",
+   "o": [
+    "T1 because the tumour is 3 cm and confined to the pancreas",
+    "T2 because the tumour is larger than 2 cm but confined to the pancreas",
+    "T3 because the tumour extends beyond the pancreas",
+    "T4 because the tumour involves the coeliac axis",
+    "N1 because regional lymph nodes are involved"
+   ],
+   "a": 1,
+   "e": "A tumour confined to the pancreas and larger than 2 cm is T2; T3 requires extension beyond the pancreas, T4 involves major vessels such as the coeliac axis, and N status cannot be assumed from the stem."
+  },
+  {
+   "q": "A 70-year-old woman with a pancreatic head mass has jaundice and pruritus. Which mechanism best explains the jaundice?",
+   "o": [
+    "Hepatocellular failure from metastatic liver infiltration",
+    "Haemolysis causing unconjugated hyperbilirubinaemia",
+    "Obstruction of the intrapancreatic common bile duct by the tumour",
+    "Primary biliary cholangitis destroying intrahepatic bile ducts",
+    "Gilbert syndrome unmasked by malignancy"
+   ],
+   "a": 2,
+   "e": "A head-of-pancreas tumour obstructs the intrapancreatic common bile duct, causing conjugated hyperbilirubinaemia; the other options describe unrelated mechanisms not suggested by a local pancreatic mass."
+  },
+  {
+   "q": "Which genetic alteration is most commonly associated with pancreatic ductal adenocarcinoma?",
+   "o": [
+    "BRAF mutation",
+    "KRAS mutation",
+    "EGFR amplification",
+    "HER2 overexpression",
+    "ALK rearrangement"
+   ],
+   "a": 1,
+   "e": "KRAS mutation is the most common driver alteration in PDAC; the listed alternatives are more characteristic of other malignancies."
+  },
+  {
+   "q": "A patient with suspected PDAC has an ultrasound that does not show a head lesion. What is the best next investigation?",
+   "o": [
+    "Repeat ultrasound after fasting",
+    "Contrast-enhanced CT of the abdomen",
+    "Chest X-ray",
+    "Abdominal plain film",
+    "Upper gastrointestinal endoscopy"
+   ],
+   "a": 1,
+   "e": "Contrast-enhanced CT is the standard first-line cross-sectional investigation for suspected PDAC; ultrasound can miss small head lesions, and the other tests do not assess the pancreas adequately."
+  },
+  {
+   "q": "A 65-year-old man with PDAC has severe constant epigastric pain radiating to the back. What does this pain pattern most likely indicate?",
+   "o": [
+    "Functional dyspepsia unrelated to tumour",
+    "Gallstone biliary colic",
+    "Retroperitoneal invasion of the coeliac plexus by tumour",
+    "Acute pancreatitis from gallstones",
+    "Peptic ulcer disease"
+   ],
+   "a": 2,
+   "e": "Pain radiating to the back suggests retroperitoneal tumour invasion involving the coeliac plexus; the other causes do not typically produce this pattern in PDAC."
+  },
+  {
+   "q": "Which finding is most characteristic of pain from metastatic pancreatic ductal adenocarcinoma?",
+   "o": [
+    "Pain that improves after eating",
+    "Pain localised to the right upper quadrant only",
+    "Constant dull pain in the epigastrium radiating to the back",
+    "Intermittent colicky pain after fatty meals",
+    "Pain relieved by antacids"
+   ],
+   "a": 2,
+   "e": "Metastatic or locally advanced PDAC typically causes constant dull epigastric pain radiating to the back; the other patterns fit biliary colic, reflux or functional disorders."
+  },
+  {
+   "q": "A 62-year-old male presents with painless progressive jaundice, weight loss, and new-onset diabetes. CT shows a mass in the pancreatic head. What is the most likely diagnosis?",
+   "o": [
+    "Adenocarcinoma of the pancreatic body",
+    "Insulinoma",
+    "Metastatic melanoma to liver",
+    "Pancreatic neuroendocrine tumour",
+    "Chronic pancreatitis"
+   ],
+   "a": 0,
+   "e": "The classic triad of painless jaundice, weight loss, and new-onset diabetes strongly suggests pancreatic head adenocarcinoma. Neuroendocrine tumours are typically hormonally active and hypervascular. Chronic pancreatitis usually presents with epigastric pain and calcifications."
+  },
+  {
+   "q": "Which investigation is the gold standard for initial diagnosis and staging of suspected pancreatic head adenocarcinoma?",
+   "o": [
+    "Abdominal ultrasound",
+    "Plain abdominal X-ray",
+    "Contrast-enhanced CT",
+    "Endoscopic ultrasound only",
+    "Serum CA 19-9 alone"
+   ],
+   "a": 2,
+   "e": "Contrast-enhanced CT is the standard initial investigation for diagnosis and staging. Endoscopic ultrasound is more sensitive for small lesions but is not the first-line imaging modality for overall staging. CA 19-9 is a tumour marker, not a diagnostic test."
+  },
+  {
+   "q": "A patient with unresectable pancreatic head adenocarcinoma is started on first-line chemotherapy. Which regimen is standard?",
+   "o": [
+    "FOLFIRINOX",
+    "Gemcitabine plus nab-paclitaxel",
+    "5-FU alone",
+    "Doxorubicin monotherapy",
+    "Immunotherapy with pembrolizumab"
+   ],
+   "a": 1,
+   "e": "Gemcitabine plus nab-paclitaxel is a standard first-line regimen for unresectable PDAC. FOLFIRINOX is typically used in fit patients with good performance status, but the combination is widely accepted. 5-FU alone is inferior."
+  },
+  {
+   "q": "Jaundice in a patient with a pancreatic head tumour occurs primarily due to",
+   "o": [
+    "Hepatocellular failure",
+    "Obstruction of the common bile duct",
+    "Autoimmune hepatitis",
+    "Gilbert's syndrome",
+    "Pancreatic enzyme deficiency"
+   ],
+   "a": 1,
+   "e": "A tumour in the head of the pancreas compresses or invades the common bile duct, leading to obstructive jaundice. Hepatocellular failure would cause conjugated and unconjugated hyperbilirubinaemia with other liver signs."
+  },
+  {
+   "q": "A patient with newly diagnosed pancreatic cancer presents with migratory thrombophlebitis (Trousseau's sign). What does this indicate?",
+   "o": [
+    "Active infection",
+    "Underlying malignancy",
+    "Venous insufficiency",
+    "Autoimmune disease",
+    "Dehydration"
+   ],
+   "a": 1,
+   "e": "Trousseau's sign, characterised by migratory thrombophlebitis, is a paraneoplastic syndrome strongly associated with underlying adenocarcinoma, particularly of the pancreas. It indicates a hypercoagulable state driven by the tumour."
+  },
+  {
+   "q": "In a resource-limited setting where contrast-enhanced CT is unavailable, which imaging modality is most useful for initial assessment of a suspected pancreatic head mass?",
+   "o": [
+    "Plain abdominal X-ray",
+    "Ultrasound",
+    "Barium swallow",
+    "Chest X-ray",
+    "MRI without contrast"
+   ],
+   "a": 1,
+   "e": "Bedside or limited ultrasound can detect pancreatic masses and assess biliary dilatation. It is the most accessible imaging tool in low-resource settings. Plain X-ray is rarely diagnostic for pancreatic pathology."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 65-year-old man has painless progressive jaundice, dark urine, pale stools and a palpable non-tender gallbladder. What is the likely diagnosis and what does the gallbladder finding indicate?",
+   "marks": 5,
+   "answer": "Pancreatic ductal adenocarcinoma of the head causing malignant biliary obstruction. A palpable non-tender gallbladder indicates chronic progressive common bile duct obstruction distal to the cystic duct, allowing gradual gallbladder distension without inflammation."
+  },
+  {
+   "q": "Name two genetic mutations commonly associated with pancreatic ductal adenocarcinoma and state the most common primary site.",
+   "marks": 5,
+   "answer": "KRAS and CDKN2A (TP53 is also common). Most tumours arise in the head of the pancreas."
+  },
+  {
+   "q": "Which imaging test is first-line to assess resectability in suspected pancreatic ductal adenocarcinoma and why?",
+   "marks": 5,
+   "answer": "Contrast-enhanced CT pancreas. It shows tumour size, local vascular invasion, lymph nodes and distant metastases, which determine whether surgery is possible."
+  },
+  {
+   "q": "A patient with unresectable pancreatic ductal adenocarcinoma has severe epigastric pain radiating to the back. What does this suggest and what is one non-drug pain option?",
+   "marks": 5,
+   "answer": "Likely coeliac plexus involvement from retroperitoneal spread. One option is coeliac plexus block or neurolysis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss pancreatic ductal adenocarcinoma under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Major risk factors are cigarette smoking, long-standing diabetes mellitus, chronic pancreatitis, hereditary pancreatitis and familial pancreatic cancer syndromes. Common driver mutations include KRAS, CDKN2A and TP53. Age over 50 years and male sex increase risk. **Mechanism (4 marks)** A malignant exocrine tumour, usually ductal, most often arises in the head of the pancreas. It invades locally through the capsule, spreads along lymphatics to regional nodes, and seeds distantly, especially to liver and peritoneum. Head tumours obstruct the intrapancreatic common bile duct. **Clinical features (4 marks)** Vague upper abdominal pain, weight loss, anorexia and new-onset diabetes are common. Head tumours cause painless progressive jaundice, dark urine and pale stools. A palpable non-tender gallbladder may occur. Body or tail tumours more often present with pain and weight loss without early jaundice. **Investigations (4 marks)** First-line is contrast-enhanced CT of the pancreas to assess size, vascular invasion, nodes and metastases. CA 19-9 may support diagnosis and monitor response but is not a screening test. MRI or endoscopic ultrasound can further characterise lesions; biopsy confirms histology when needed. **Management (4 marks)** Resectable disease is treated by surgical removal, usually pancreaticoduodenectomy for head tumours, followed by adjuvant chemotherapy. Borderline resectable disease may receive neoadjuvant therapy. Unresectable or metastatic disease is managed with palliative chemotherapy, biliary stenting for jaundice, coeliac plexus block for pain, nutritional support and pancreatic enzyme replacement. **Complications (4 marks)** Obstructive jaundice can lead to cholangitis and liver dysfunction. Tumour invasion causes severe pain, gastric outlet obstruction and malignant ascites. Cachexia, venous thromboembolism and diabetes progression are common. Overall prognosis remains poor because most patients present with advanced disease."
+  }
  ],
  "related": [
-  "Chronic pancreatitis",
-  "Pancreatic neuroendocrine tumour",
-  "Pancreatic cystic lesions",
-  "Gemcitabine",
-  "Radiotherapy in pancreatic cancer"
+  "Cholangiocarcinoma",
+  "Pancreatitis",
+  "Biliary Obstruction",
+  "Pancreatic Insufficiency",
+  "KRAS Mutation",
+  "Pancreatic Enzyme Replacement Therapy",
+  "Pancreaticoduodenectomy (Whipple Procedure)"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

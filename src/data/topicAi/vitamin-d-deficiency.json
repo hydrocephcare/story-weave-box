@@ -1,191 +1,462 @@
 {
  "medical": true,
- "title": "Vitamin D Deficiency in Paediatrics",
+ "clinicalScope": "Paediatric vitamin D deficiency in resource-limited settings",
+ "title": "Vitamin D Deficiency",
  "subject": "Paediatrics",
- "summary": "Low vitamin D leads to hypocalcaemia, rickets and osteomalacia. In East Africa, sun exposure, diet, HIV and TB therapy are key causes. Diagnosis relies on low 25(OH)D, low phosphate and raised alkaline phosphatase.",
+ "summary": "Vitamin D deficiency impairs calcium absorption and bone mineralisation. It is a common cause of rickets in children and osteomalacia in adults, particularly where sunlight exposure is limited or malnutrition is present.",
  "aka": [
-  "Vitamin D insufficiency",
-  "Rickets",
-  "Osteomalacia"
+  "Vitamin D deficiency rickets"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Limited sunlight, dark skin, malnutrition, HIV/TB drugs"
+  },
+  {
+   "a": "Key sign",
+   "b": "Bone pain, bowed legs, delayed fontanelle closure"
+  },
+  {
+   "a": "Lab finding",
+   "b": "Low 25(OH)D, low phosphate, raised ALP"
+  },
+  {
+   "a": "Mainstay",
+   "b": "Sunlight exposure and vitamin D repletion"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Vitamin D deficiency is defined by serum 25‑hydroxyvitamin D <20 ng/mL (50 nmol/L). In children it presents with bone pain, growth faltering and hypocalcaemia.",
+   "h": "Definition and classification",
+   "p": "Vitamin D deficiency is defined as insufficient vitamin D to maintain normal calcium homeostasis and bone health. In children, it causes rickets; in adults, osteomalacia.",
    "b": [
-    "Low 25(OH)D <20 ng/mL",
-    "Low serum phosphate",
-    "Raised alkaline phosphatase"
+    "Low 25(OH)D confirms the diagnosis of deficiency",
+    "Serum phosphate is typically low in nutritional rickets",
+    "Alkaline phosphatase is raised due to increased bone turnover",
+    "Hypocalcaemia may occur in severe deficiency",
+    "Rickets shows metaphyseal widening and cupping on X-ray",
+    "Classification: nutritional, genetic, or secondary to malabsorption"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Vitamin D deficiency is highly prevalent worldwide, especially in low-resource settings. In East Africa, it affects children and pregnant women across all socioeconomic groups.",
+   "b": [
+    "Common in regions with high latitudes or intense sun avoidance",
+    "Peak incidence in exclusively breastfed infants without supplementation",
+    "Urban slum children have higher risk than rural peers",
+    "HIV-exposed children have increased prevalence",
+    "TB treatment with rifampicin accelerates vitamin D metabolism"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are insufficient sunlight exposure, dietary deficiency, and conditions increasing vitamin D requirements or loss.",
+   "b": [
+    "Dark skin pigment reduces cutaneous vitamin D synthesis",
+    "Keeping children indoors limits sun exposure",
+    "Exclusive breastfeeding without maternal supplementation",
+    "HIV and TB drug therapy (rifampicin, efavirenz) lower vitamin D",
+    "Malabsorption from chronic diarrhoea or coeliac disease"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Vitamin D deficiency reduces intestinal calcium absorption, triggering secondary hyperparathyroidism and bone demineralisation. This sequence links each step to clinical signs and lab findings.",
+   "b": [
+    "Low 25(OH)D reduces calcium absorption from gut",
+    "Hypocalcaemia stimulates parathyroid hormone secretion",
+    "Secondary hyperparathyroidism mobilises bone calcium",
+    "Elevated ALP reflects accelerated bone remodelling",
+    "Impaired mineralisation causes rachitic changes at growth plates",
+    "Chronic deficiency leads to bone pain and deformity"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Vitamin D deficiency impairs calcium absorption, leading to secondary hyperparathyroidism and disordered bone mineralisation. Grossly, bones show widened metaphyses and fraying; microscopically, there is failure of osteoid mineralisation with widened osteoid seams and irregular trabeculae.",
+   "b": [
+    "Low vitamin D reduces intestinal calcium absorption below 15% of dietary intake",
+    "Secondary hyperparathyroidism mobilises calcium from bone, causing bone pain and tenderness",
+    "Rickets: metaphyseal widening, cupping, and fraying at growth plates in children",
+    "Osteomalacia: proximal muscle weakness, bone pain, and pseudofractures in adults",
+    "Bone histology shows increased osteoid volume and decreased mineralisation percentage",
+    "Long bones show fraying, cupping, and widened physes on radiography"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children present with bone pain, delayed motor milestones, and skeletal deformities; adults report proximal muscle weakness and low‑trauma fractures. Signs include frontal bossing, rachitic rosary, and widened wrists.",
+   "b": [
+    "Bone pain most commonly in legs, pelvis, and spine with weight‑bearing activity",
+    "Proximal muscle weakness causing difficulty rising from squat or climbing stairs",
+    "Frontal bossing, rachitic rosary at costochondral junctions, and widened wrists",
+    "Short stature and delayed fontanelle closure in severe childhood deficiency",
+    "Tetany or seizures if hypocalcaemia is severe, with perioral tingling or carpopedal spasm",
+    "Bone tenderness on palpation of metaphyses and costochondral junctions"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Elicit risk factors: limited sunlight exposure, dark skin pigmentation, exclusive breastfeeding without supplementation, malnutrition, and chronic illnesses such as HIV or tuberculosis. Examine for skeletal deformities and signs of hypocalcaemia.",
+   "b": [
+    "Ask about indoor lifestyle, sunscreen use, and maternal vitamin D status during pregnancy",
+    "Review antiepileptic drug use, especially enzyme‑inducing regimens, which increase vitamin D metabolism",
+    "Inspect for frontal bossing, rachitic rosary, and wrist widening; measure height velocity",
+    "Palpate long bone metaphyses for tenderness; assess muscle strength proximally",
+    "Check for signs of chronic illness: HIV lymphadenopathy, TB cough, or malabsorption symptoms",
+    "Examine for tetany signs: perioral numbness, carpopedal spasm, or positive Chvostek sign"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Serum 25‑hydroxyvitamin D is the best indicator of stores; interpretation uses consistent thresholds. A table of key tests and their meanings guides bedside decision‑making.",
+   "b": [
+    "Serum 25(OH)D: result <20 ng/mL indicates deficiency; 20‑30 ng/mL is insufficient",
+    "Serum phosphate: low in deficiency; level <1.5 mmol/L supports the diagnosis",
+    "Alkaline phosphatase: raised in active bone turnover; >2× upper normal suggests rickets/osteomalacia",
+    "Parathyroid hormone: raised secondary to low calcium and vitamin D; >65 pg/mL confirms secondary hyperparathyroidism",
+    "Serum calcium: usually normal or low‑normal; hypocalcaemia <2.0 mmol/L indicates severe deficiency",
+    "Radiographs: metaphyseal fraying and cupping confirm rickets; Looser zones indicate osteomalacia"
    ],
    "t": [
     {
      "a": "Serum 25(OH)D",
-     "b": "Is the best marker of vitamin D status? A low level confirms deficiency."
-    },
-    {
-     "a": "Serum calcium",
-     "b": "Shows hypocalcaemia; low ionised Ca²⁺ is most relevant."
+     "b": "Answers: 'What is the vitamin D store level?' Result <20 ng/mL = deficient; 20‑30 ng/mL = insufficient; >30 ng/mL = sufficient"
     },
     {
      "a": "Serum phosphate",
-     "b": "Low phosphate supports vitamin D deficiency over hypoparathyroidism."
+     "b": "Answers: 'Is phosphate low?' Low phosphate <1.5 mmol/L supports deficiency; normal phosphate does not exclude it"
     },
     {
      "a": "Alkaline phosphatase",
-     "b": "Raised levels indicate increased bone turnover, common in rickets."
+     "b": "Answers: 'Is bone turnover raised?' Raised >2× upper normal active bone disease; normal does not exclude early disease"
+    },
+    {
+     "a": "Parathyroid hormone",
+     "b": "Answers: 'Is secondary hyperparathyroidism present?' Raised >65 pg/mL confirms compensatory response to low vitamin D"
+    },
+    {
+     "a": "Serum calcium",
+     "b": "Answers: 'Is calcium low?' Usually normal; hypocalcaemia <2.0 mmol/L suggests severe deficiency with hypoparathyroidism"
+    },
+    {
+     "a": "Radiograph (legs)",
+     "b": "Answers: 'Are bony changes present?' Metaphyseal fraying/cupping = rickets; Looser zones = osteomalacia"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Vitamin D deficiency in children presents with bone pain, growth failure, and skeletal deformities. It must be distinguished from other causes of rickets and hypocalcaemia.",
+   "b": [
+    "Distinguish from nutritional rickets due to calcium deficiency; vitamin D deficiency features low phosphate and high alkaline phosphatase.",
+    "Exclude hypoparathyroidism; low PTH with low calcium differentiates it from vitamin D deficiency where PTH is elevated.",
+    "Renal rickets must be excluded; chronic kidney disease causes low phosphate but also features uraemia and growth failure out of proportion.",
+    "Differentiate from scurvy; vitamin C deficiency causes bleeding gums and metaphyseal bands, not the rachitic changes of low vitamin D.",
+    "Consider congenital disorders of vitamin D metabolism; rare genetic forms present in infancy with resistant hypocalcaemia."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by biochemical and clinical features.",
+   "p": "Severity is classified by serum 25-hydroxyvitamin D levels, skeletal changes, and clinical symptoms of hypocalcaemia. Mild deficiency may be asymptomatic.",
    "b": [
-    "Mild: 10–20 ng/mL, asymptomatic",
-    "Moderate: 5–10 ng/mL, bone pain, growth delay",
-    "Severe: <5 ng/mL, rickets, fractures, hypocalcaemic seizures"
+    "Severe deficiency defined as 25(OH)D below 10 ng/mL; moderate deficiency between 10 and 20 ng/mL.",
+    "X-ray findings of rachitic changes at the wrists, knees, and metaphyses indicate established skeletal disease.",
+    "Presence of hypocalcaemia symptoms (tetany, seizures) signals severe deficiency requiring urgent treatment.",
+    "Staging by height velocity: children with deficiency often show growth retardation and delayed bone age on X-ray.",
+    "Subclinical deficiency may show only biochemical abnormalities without visible skeletal deformities on examination."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings the leading causes are sun‑protection habits, dark skin, exclusive breastfeeding without supplementation, HIV/TB therapy and malabsorption.",
+   "h": "Management, step by step",
+   "p": "Treatment aims to restore vitamin D stores, correct hypocalcaemia, and promote mineralisation of bone. Outpatient management is typical for nutritional deficiency.",
    "b": [
-    "Limited sun exposure (indoors, clothing, sunscreen)",
-    "Dark skin pigmentation",
-    "Exclusive breastfeeding without vitamin D drops",
-    "Antiepileptic drugs (enzyme inducers)",
-    "HIV‑related malabsorption",
-    "TB therapy (rifampicin)"
+    "First-line treatment is oral vitamin D2 or D3 supplementation; high-dose regimens are used for severe deficiency under supervision.",
+    "Correct hypocalcaemia cautiously with calcium gluconate IV only if symptomatic seizures or tetany are present.",
+    "Sunlight exposure and dietary sources (fortified foods, oily fish, egg yolk) are essential adjuncts to supplementation.",
+    "Treat underlying causes: switch or adjust enzyme-inducing antiretrovirals or tuberculosis therapy that accelerates vitamin D metabolism.",
+    "Monitor serum 25(OH)D, calcium, phosphate, and alkaline phosphatase every 4–8 weeks until levels normalise."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children may have bone pain, delayed milestones, waddling gait, and in severe cases, hypocalcaemic seizures.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Vitamin D supplementation corrects the deficiency by increasing intestinal calcium absorption and bone mineralisation. Two main forms are used clinically.",
    "b": [
-    "Bone pain, especially in legs and back",
-    "Growth retardation",
-    "Waddling gait",
-    "Hypocalcaemic seizures (tonic–clonic)"
+    "Vitamin D2 (ergocalciferol) is plant-derived; vitamin D3 (cholecalciferol) is animal-derived and preferred for raising serum 25(OH)D.",
+    "Mechanism of action: both forms are hydroxylated in the liver to 25-hydroxyvitamin D and then in the kidney to active 1,25-dihydroxyvitamin D, which increases intestinal calcium and phosphate absorption.",
+    "Pharmacokinetics: oral absorption is good with fatty meals; metabolism occurs in liver and kidney; elimination is primarily faecal with a half-life of approximately 15 days for the parent compound.",
+    "Important adverse effects: hypercalcaemia, hypercalciuria, and soft tissue calcification if doses are excessive; monitor calcium levels regularly.",
+    "Contraindications: hypervitaminosis D, hypercalcaemia, malabsorption syndromes where oral dosing cannot achieve adequate levels, and certain granulomatous diseases that dysregulate vitamin D metabolism.",
+    "Interactions: enzyme-inducing antiretrovirals, tuberculosis drugs (rifampicin), anticonvulsants (phenytoin, carbamazepine) and orlistat reduce vitamin D levels by increasing metabolism.",
+    "What to monitor: serum 25-hydroxyvitamin D levels, calcium, phosphate, alkaline phosphatase, and renal function at baseline and after treatment initiation."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Basic tests are often available; use them to confirm and rule out mimics.",
-   "t": [
-    {
-     "a": "Serum 25(OH)D",
-     "b": "Confirms deficiency; <20 ng/mL diagnostic."
-    },
-    {
-     "a": "Serum calcium (total and ionised)",
-     "b": "Detects hypocalcaemia; ionised is most accurate."
-    },
-    {
-     "a": "Serum phosphate",
-     "b": "Low in vitamin D deficiency; normal or high in hypoparathyroidism."
-    },
-    {
-     "a": "Alkaline phosphatase",
-     "b": "Raised in rickets/osteomalacia."
-    },
-    {
-     "a": "PTH",
-     "b": "Elevated in secondary hyperparathyroidism; normal in primary deficiency."
-    },
-    {
-     "a": "X‑ray of long bones",
-     "b": "Shows cupping, fraying, rachitic rosary."
-    }
+   "h": "Complications and red flags",
+   "p": "Vitamin D deficiency causes rickets in children and osteomalacia in adults. Severe deficiency can produce low calcium with seizures or tetany.",
+   "b": [
+    "Rickets: delayed fontanelle closure, wide wrists, rachitic rosary, bow legs, knock knees, frontal bossing.",
+    "Osteomalacia: bone pain, proximal muscle weakness, waddling gait, tenderness over pelvis and ribs.",
+    "Hypocalcaemic seizure: low ionised calcium causes prolonged QT, positive Chvostek sign, carpopedal spasm.",
+    "Cardiac: infant heart failure from severe hypocalcaemia; look for tachycardia, gallop rhythm, hepatomegaly.",
+    "Red flags: inability to walk, bony deformity, recurrent fractures, seizure, stridor from laryngeal spasm.",
+    "Refer urgently if seizure, respiratory distress, severe deformity or failure to thrive with bone pain."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe deficiency can cause life‑threatening hypocalcaemia and cardiac arrhythmia.",
+   "h": "Mother, baby and child",
+   "p": "Vitamin D crosses the placenta and is present in breast milk, so maternal status affects the infant. Deficiency in pregnancy and infancy impairs bone mineralisation.",
    "b": [
-    "Hypocalcaemic seizures",
-    "Prolonged QT on ECG",
-    "Severe bone deformities"
+    "Pregnancy: maternal deficiency causes neonatal hypocalcaemia, congenital rickets and poor fetal bone mineralisation.",
+    "Breastfeeding: exclusive breastfeeding without sunlight or supplements can cause infant deficiency, especially if kept indoors.",
+    "Newborn: preterm and dark-skinned infants are at higher risk; cord 25(OH)D reflects maternal stores.",
+    "Children: nutritional rickets common from 6 months to 2 years; dark skin, limited sun, malnutrition and HIV/TB therapy increase risk.",
+    "Older people: reduced skin synthesis and dietary intake cause osteomalacia and falls.",
+    "Kidney and liver disease: impaired activation of vitamin D causes secondary hyperparathyroidism and bone disease.",
+    "HIV: malabsorption and antiretroviral or TB therapy lower vitamin D and worsen bone health."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, replace vitamin D and calcium, and monitor biochemical response.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention relies on adequate sunlight, diet and supplementation in high-risk groups. Most nutritional rickets improves with treatment, but deformities may persist.",
    "b": [
-    "Address malabsorption (e.g., treat TB, give fat‑soluble vitamins)"
-   ],
-   "t": [
-    {
-     "a": "Vitamin D supplementation",
-     "b": "Why high dose? To rapidly restore stores; maintenance keeps levels >30 ng/mL."
-    },
-    {
-     "a": "Calcium supplementation",
-     "b": "Why? To correct hypocalcaemia and support bone mineralisation."
-    },
-    {
-     "a": "Discontinue rifampicin if possible",
-     "b": "Why? It induces CYP450, increasing vitamin D catabolism."
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑check 25(OH)D after 3–6 months and monitor growth.",
-   "b": [
-    "Screen HIV/TB patients for deficiency"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Other causes of hypocalcaemia and rickets.",
-   "b": [
-    "Malnutrition without vitamin D – calcium low"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Total calcium can be normal if albumin is low; ionised calcium is more reliable.",
-   "b": [
-    "PTH can be normal in early deficiency; repeat if clinical suspicion high"
+    "Primary prevention: safe sun exposure, vitamin D-rich foods, supplementation for pregnant women, breastfed infants and high-risk children.",
+    "Secondary prevention: screen high-risk groups with 25(OH)D, calcium, phosphate and alkaline phosphatase; treat early deficiency.",
+    "Tertiary prevention: treat established rickets to prevent deformity, fracture, growth failure and hypocalcaemic seizures.",
+    "Vaccination: no vaccine prevents vitamin D deficiency; routine immunisations should still be given on schedule.",
+    "Public health: food fortification, maternal and child health programmes, nutrition education and safe sunlight promotion.",
+    "Follow-up: repeat alkaline phosphatase, calcium and phosphate until normal; monitor skeletal deformity and growth; prognosis good if treated early."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypocalcaemic seizures",
-  "Prolonged QT on ECG",
-  "Unexplained bone fractures in a child"
+  "Seizures or cardiac arrhythmia",
+  "Severe bone pain or fractures",
+  "Signs of respiratory distress"
  ],
  "faq": [
   {
-   "q": "Why is vitamin D important for bone health?",
-   "a": "It promotes intestinal calcium absorption and bone mineralisation."
+   "q": "Can exclusive breastfeeding cause vitamin D deficiency in infants?",
+   "a": "Yes, if the child is kept indoors and the mother is deficient; supplementation is recommended."
   },
   {
-   "q": "Can a child with rickets develop heart problems?",
-   "a": "Yes, severe hypocalcaemia can prolong QT and cause arrhythmias."
+   "q": "Why are dark-skinned children at higher risk in East Africa?",
+   "a": "Melanin reduces cutaneous vitamin D synthesis despite adequate sunlight."
   },
   {
-   "q": "What if a child is on antiepileptics?",
-   "a": "Enzyme inducers increase vitamin D breakdown; give higher doses or switch drugs."
+   "q": "Is vitamin D deficiency linked to rickets in this setting?",
+   "a": "Yes; low phosphate, raised alkaline phosphatase, and bone deformities are typical."
   }
  ],
  "exam": [
-  "A 2‑year‑old boy presents with bowed legs and delayed milestones. What is the most likely diagnosis? — Rickets due to vitamin D deficiency; look for low 25(OH)D, low phosphate, high alkaline phosphatase.",
-  "A child on phenobarbital develops hypocalcaemic seizures. What is the best next step? — Stop or switch the enzyme inducer; give high‑dose vitamin D and calcium.",
-  "A 5‑year‑old with HIV on rifampicin has low calcium. Which vitamin is most likely deficient? — Vitamin D; rifampicin induces its metabolism.",
-  "You suspect rickets but the alkaline phosphatase is normal. What could explain this? — Early disease, or laboratory error; repeat test or assess clinical signs.",
-  "A child has low calcium but normal phosphate. Which condition is least likely? — Vitamin D deficiency (would have low phosphate).",
-  "A patient with hypocalcaemia has a normal PTH. What does this suggest? — Primary hypoparathyroidism or vitamin D deficiency; further tests needed."
+  "What are the key biochemical features of vitamin D deficiency rickets? — Low 25(OH)D, low serum phosphate, raised alkaline phosphatase.",
+  "How does HIV therapy contribute to vitamin D deficiency? — Enzyme-inducing antiretrovirals increase metabolism; malabsorption reduces uptake.",
+  "What distinguishes nutritional rickets from hypophosphataemic rickets? — Nutritional is due to low intake/sunlight; hypophosphataemic is genetic renal phosphate leak.",
+  "Why is alkaline phosphatase raised in vitamin D deficiency? — Impaired bone mineralisation leads to uncalcified osteoid accumulation.",
+  "What is the role of calcium in the pathophysiology of hypocalcaemia here? — Low vitamin D reduces intestinal calcium absorption, triggering secondary hyperparathyroidism.",
+  "How should a clinician assess for rickets during a physical examination? — Look for frontal bossing, rachitic rosary, wrist widening, and bone tenderness on palpation.",
+  "Which red flag warrants immediate investigation in a child with suspected deficiency? — Seizures due to hypocalcaemia or pathological fractures.",
+  "Why is sun exposure alone often insufficient to correct deficiency in this region? — High latitude, skin coverage, indoor lifestyles, and melanin pigmentation limit synthesis.",
+  "What additional feature is expected if hypoparathyroidism co-exists? — Low or inappropriately normal PTH with hypocalcaemia.",
+  "How does chronic diarrhoea exacerbate vitamin D deficiency? — Fat malabsorption prevents dietary vitamin D absorption.",
+  "What is the public health rationale for fortification in East Africa? — High prevalence of malnutrition, HIV, and TB increases population risk."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-month-old exclusively breastfed infant presents with irritability, a positive Chvostek sign, and a widened anterior fontanelle. Which biochemical profile is most likely?",
+   "o": [
+    "Low 25(OH)D, low phosphate, high alkaline phosphatase",
+    "High 25(OH)D, high phosphate, low alkaline phosphatase",
+    "Low 25(OH)D, high phosphate, low alkaline phosphatase",
+    "High 25(OH)D, low phosphate, high alkaline phosphatase",
+    "Normal 25(OH)D, normal phosphate, normal alkaline phosphatase"
+   ],
+   "a": 0,
+   "e": "This profile matches nutritional rickets due to vitamin D deficiency, where low 25(OH)D, low phosphate, and high alkaline phosphatase are characteristic. The other options do not fit the clinical picture."
+  },
+  {
+   "q": "A 3-year-old on chronic antiepileptic therapy develops a fracture after a minor fall. Which finding best supports a diagnosis of osteomalacia secondary to drug-induced vitamin D deficiency?",
+   "o": [
+    "High serum calcium and low phosphate",
+    "Low serum calcium and high phosphate",
+    "Low serum calcium and high alkaline phosphatase",
+    "High serum calcium and high alkaline phosphatase",
+    "Normal serum calcium and phosphate"
+   ],
+   "a": 2,
+   "e": "Hypocalcaemia and high alkaline phosphatase are key features of osteomalacia from vitamin D deficiency. The other options do not reflect this specific biochemical pattern."
+  },
+  {
+   "q": "Which of the following is the most appropriate initial investigation to confirm vitamin D deficiency in a child with suspected rickets?",
+   "o": [
+    "Serum calcium and phosphate levels",
+    "Serum 25-hydroxyvitamin D levels",
+    "X-ray of the long bones",
+    "Genetic testing for rickets",
+    "Urinary calcium excretion"
+   ],
+   "a": 1,
+   "e": "Serum 25(OH)D is the gold standard for diagnosing vitamin D deficiency. Calcium/phosphate levels and X-rays are supportive but not definitive. Genetic testing is not first-line."
+  },
+  {
+   "q": "A child with chronic diarrhoea and malabsorption presents with tetany. Which electrolyte abnormality is most likely to be present?",
+   "o": [
+    "Hypomagnesaemia and hypocalcaemia",
+    "Hyperkalaemia and hypercalcaemia",
+    "Hyponatraemia and hypocalcaemia",
+    "Hypernatraemia and hyperphosphataemia",
+    "Hypokalaemia and hypocalcaemia"
+   ],
+   "a": 0,
+   "e": "Chronic diarrhoea and malabsorption can cause hypomagnesaemia, which in turn leads to hypocalcaemia. This combination is a classic cause of tetany. The other options are incorrect."
+  },
+  {
+   "q": "A child with HIV on antiretroviral therapy presents with bone pain and a fracture. Which of the following is the most likely underlying mechanism?",
+   "o": [
+    "Primary hyperparathyroidism",
+    "Vitamin D deficiency and secondary hyperparathyroidism",
+    "Osteogenesis imperfecta",
+    "Renal osteodystrophy",
+    "Paget's disease"
+   ],
+   "a": 1,
+   "e": "HIV therapy and the disease itself can cause vitamin D deficiency, leading to secondary hyperparathyroidism and bone disease. The other options are less likely."
+  },
+  {
+   "q": "Which of the following is the most common cause of vitamin D deficiency in a child living in East Africa?",
+   "o": [
+    "Genetic disorders",
+    "Chronic kidney disease",
+    "Limited sunlight exposure and malnutrition",
+    "Excessive sunscreen use",
+    "Genetic mutations in vitamin D metabolism"
+   ],
+   "a": 2,
+   "e": "Limited sunlight exposure and malnutrition are the primary causes in this setting. Genetic disorders and CKD are less common. Sunscreen use is not a typical issue."
+  },
+  {
+   "q": "A 12-month-old infant presents with bowed legs and a history of exclusive breastfeeding. Which investigation confirms the diagnosis of nutritional vitamin D deficiency rickets?",
+   "o": [
+    "Serum 25-hydroxyvitamin D level",
+    "Serum calcium level",
+    "Radiograph of the wrist",
+    "Parathyroid hormone level",
+    "Alkaline phosphatase level"
+   ],
+   "a": 0,
+   "e": "Serum 25-hydroxyvitamin D is the gold standard diagnostic test. Key distractors: calcium is often normal; radiograph shows changes but does not confirm the cause; PTH and ALP are secondary markers."
+  },
+  {
+   "q": "A 3-year-old child with vitamin D deficiency presents with hypocalcaemia. Which feature best differentiates this from hypoparathyroidism as a cause of hypocalcaemia?",
+   "o": [
+    "Presence of bone pain and tenderness",
+    "Prolonged QT interval on ECG",
+    "Positive Chvostek's sign",
+    "Low serum phosphate",
+    "High alkaline phosphatase"
+   ],
+   "a": 3,
+   "e": "Low serum phosphate is characteristic of vitamin D deficiency rickets, whereas hypoparathyroidism typically features normal or high phosphate. Bone pain and high ALP also point to vitamin D deficiency."
+  },
+  {
+   "q": "A 5-year-old child on antiepileptic drug therapy requires monitoring for vitamin D deficiency complications. Which complication is most specifically associated with chronic AED use independent of vitamin D status?",
+   "o": [
+    "Rickets",
+    "Osteopenia",
+    "Hypocalcaemia",
+    "Short stature",
+    "Delayed teething"
+   ],
+   "a": 1,
+   "e": "Chronic AED therapy, especially enzyme-inducers, causes osteopenia and bone loss independent of vitamin D deficiency. Rickets and hypocalcaemia are directly linked to vitamin D status."
+  },
+  {
+   "q": "In a 9-month-old infant from a low-resource setting, which clinical sign most strongly suggests vitamin D deficiency rickets rather than nutritional iron deficiency anaemia?",
+   "o": [
+    "Pallor and fatigue",
+    "Bony tenderness over the ribs",
+    "Splenomegaly",
+    "Glottic stridor",
+    "Moon facies"
+   ],
+   "a": 1,
+   "e": "Bony tenderness over the ribs is a direct skeletal manifestation of rickets. Pallor and fatigue are typical of iron deficiency anaemia; splenomegaly and moon facies are not features of vitamin D deficiency."
+  },
+  {
+   "q": "A 2-year-old child with vitamin D deficiency presents with hypocalcaemia and features of secondary hyperparathyroidism. Which laboratory finding is expected?",
+   "o": [
+    "Low serum phosphate",
+    "High serum phosphate",
+    "Low alkaline phosphatase",
+    "Low parathyroid hormone",
+    "Normal calcium"
+   ],
+   "a": 0,
+   "e": "Low serum phosphate is expected due to vitamin D's role in phosphate reabsorption. High phosphate suggests hypoparathyroidism; low ALP argues against rickets; low PTH suggests hypoparathyroidism."
+  },
+  {
+   "q": "A 6-year-old child with vitamin D deficiency rickets and hypocalcaemia is at risk of which cardiac complication during rapid correction?",
+   "o": [
+    "Torsades de pointes",
+    "Atrial fibrillation",
+    "Bradyarrhythmia",
+    "Pericarditis",
+    "Heart failure"
+   ],
+   "a": 0,
+   "e": "Hypocalcaemia prolongs the QT interval and can precipitate Torsades de pointes, especially if correction is too rapid. The other arrhythmias are not typical acute risks of hypocalcaemia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four risk factors for vitamin D deficiency in East African children.",
+   "marks": 5,
+   "answer": "Exclusive breastfeeding without supplementation, dark skin pigmentation, limited sunlight exposure due to cultural clothing or indoor confinement, and HIV/TB therapy with enzyme-inducing antiretrovirals or antitubercular drugs."
+  },
+  {
+   "q": "Describe the expected laboratory findings in a child with vitamin D deficiency rickets.",
+   "marks": 5,
+   "answer": "Low serum 25-hydroxyvitamin D, low inorganic phosphate, elevated alkaline phosphatase, and secondary hyperparathyroidism with elevated parathyroid hormone."
+  },
+  {
+   "q": "Identify three clinical features of hypocalcaemia due to vitamin D deficiency in a paediatric patient.",
+   "marks": 5,
+   "answer": "Lethargy, perioral tingling, and muscle cramps; severe cases may present with tetany, seizures, or prolonged QT interval on ECG."
+  },
+  {
+   "q": "Outline the initial investigation and management steps for a suspected case of vitamin D deficiency rickets in a low-resource setting.",
+   "marks": 5,
+   "answer": "Measure serum 25-hydroxyvitamin D, phosphate, alkaline phosphatase, and calcium. Initiate oral vitamin D replacement (e.g., high-dose weekly or daily regimen) and ensure dietary calcium; monitor clinical and biochemical response after 6–8 weeks."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, and management of vitamin D deficiency in East African children.",
+   "marks": 20,
+   "answer": "**Causes and Epidemiology** (5 marks) Vitamin D deficiency in East African children arises from limited sunlight exposure, dark skin pigmentation, exclusive breastfeeding without supplementation, malnutrition, and medical factors such as HIV infection or TB therapy with enzyme-inducing drugs. Cultural practices that restrict outdoor activity further reduce cutaneous synthesis. **Pathophysiology** (5 marks) Low vitamin D reduces intestinal calcium and phosphate absorption. Hypocalcaemia triggers secondary hyperparathyroidism, which mobilises calcium from bone. In growing children, impaired mineralisation leads to rickets; in adults or mature bone, it causes osteomalacia. Low phosphate exacerbates the skeletal deformities. **Clinical Features** (5 marks) Children may present with bone pain, delayed motor milestones, muscle weakness, and characteristic skeletal deformities such as rachitic rosary, frontal bossing, or genu varum/valgum. Hypocalcaemia can cause perioral tingling, tetany, or seizures. Signs of rickets are often subtle in early stages and may be missed without examination. **Investigations and Management** (5 marks) Diagnosis is confirmed by low serum 25-hydroxyvitamin D (<20 ng/mL), low phosphate, and elevated alkaline phosphatase. Management involves oral vitamin D replacement (typically high-dose weekly or daily regimens), calcium supplementation if dietary intake is low, and correction of underlying causes. Sunlight exposure and dietary sources are encouraged. Monitor biochemical response after 6–8 weeks."
+  }
  ],
  "related": [
-  "Rickets",
+  "Nutritional rickets",
+  "Hypoparathyroidism",
+  "Chronic diarrhoea in children",
+  "HIV-associated malabsorption",
   "Osteomalacia",
-  "Hypocalcaemia",
-  "Vitamin D supplementation",
-  "Antiepileptic drug toxicity",
-  "HIV‑related malabsorption"
+  "Secondary hyperparathyroidism",
+  "Phosphate depletion",
+  "Vitamin D metabolism"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-08",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

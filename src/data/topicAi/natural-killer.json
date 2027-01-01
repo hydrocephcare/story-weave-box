@@ -1,118 +1,392 @@
 {
  "medical": true,
+ "clinicalScope": "Natural killer cells in neonates and adults in East African and low-resource hospitals.",
+ "title": "Natural Killer Cells",
  "subject": "Microbiology & immunology",
- "summary": "Natural Killer (NK) cells are innate lymphocytes that kill virus‑infected and transformed cells without prior sensitisation. They act early, guided by missing‑self and stress signals, and shape adaptive immunity.",
+ "summary": "Natural killer cells are white blood cells that attack infected or abnormal cells without prior exposure. They are part of the innate immune system and help bridge innate and adaptive immunity.",
  "aka": [
   "NK cells",
-  "CD56+ lymphocytes"
+  "large granular lymphocytes"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Innate lymphocyte in peripheral blood."
+  },
+  {
+   "a": "Spread",
+   "b": "Not transmitted; develops from bone marrow lymphoid progenitors."
+  },
+  {
+   "a": "Key test",
+   "b": "Flow cytometry for CD56 and CD16 surface markers."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "No direct treatment; support underlying immune condition."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "NK cells develop from common lymphoid progenitors and circulate in blood and tissues. They provide rapid cytotoxicity and cytokine release, bridging innate and adaptive immunity.",
+   "h": "Classification and overview",
+   "p": "Natural killer cells are innate lymphocytes that provide rapid defence against infected and abnormal cells. They act before adaptive immunity develops.",
    "b": [
-    "Do not require antigen presentation via MHC I",
-    "Recognise ‘missing‑self’ (loss of HLA‑A/B/C) and stress‑induced ligands",
-    "Activated by IL‑12, IL‑15, IL‑18 and type I interferons"
+    "Belong to group 1 innate lymphoid cells alongside cytotoxic T cells.",
+    "Present in small numbers in neonatal peripheral blood.",
+    "Neonatal NK cells produce less interferon gamma than adult cells.",
+    "Kill target cells without prior sensitisation or MHC restriction.",
+    "Use activating and inhibitory receptors to distinguish self from abnormal cells.",
+    "Bridge the gap between innate and adaptive immune responses."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "NK cells are large granular lymphocytes containing perforin, granzyme B and cytokines (IFN‑γ, TNF‑α). Their surface receptors include activating (NKG2D, NKp30) and inhibitory (KIR, NKG2A) molecules.",
+   "h": "Morphology and structure",
+   "p": "NK cells are large granular lymphocytes visible on blood film and identified by surface markers. Their granules contain proteins that induce target cell death.",
    "b": [
-    "Granules release perforin → membrane pores; granzyme B → apoptosis",
-    "Inhibitory KIR bind self‑HLA‑class I, preventing auto‑lysis"
+    "Large lymphocyte with abundant azurophilic cytoplasmic granules.",
+    "Express CD56 and CD16 surface markers on flow cytometry.",
+    "Lack CD3 and T-cell receptor, distinguishing them from T cells.",
+    "Contain perforin and granzymes within secretory granules.",
+    "Have a round nucleus with condensed chromatin.",
+    "Granules release contents at the immune synapse with target cells."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "NK cells are not pathogens; this section describes their activation cycle during infection.",
+   "h": "Virulence factors",
+   "p": "NK cells are host immune cells, not pathogens, so they do not possess virulence factors. Their activity is controlled by receptor balance.",
    "b": [
-    "Resting NK cells patrol blood and tissues",
-    "Cytokine storm (e.g., IFN‑α/β) triggers activation and proliferation"
+    "No virulence factors because NK cells are not infectious organisms.",
+    "Inhibitory receptors recognise self MHC class I and prevent self-killing.",
+    "Activating receptors detect stress-induced molecules on infected cells.",
+    "Missing self MHC class I removes inhibition and permits killing.",
+    "Cytokines such as interleukin-12 and interferon alpha enhance activity.",
+    "Transforming growth factor beta can suppress NK cell function."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "NK cells themselves rarely cause disease, but quantitative or functional defects predispose to severe viral infections, certain cancers, and haemophagocytic lymphohistiocytosis (HLH).",
+   "h": "Transmission and epidemiology",
+   "p": "NK cells are not transmitted between people; they develop in the host from bone marrow progenitors. Their numbers and function vary with age and health.",
    "b": [
-    "NK‑cell deficiency → disseminated CMV, EBV, HSV",
-    "Hyper‑active NK cells → cytokine storm in HLH"
+    "Not communicable; no person-to-person transmission occurs.",
+    "Derived from common lymphoid progenitors in bone marrow.",
+    "Found in small numbers in peripheral blood at birth.",
+    "Functionally immature in neonates with reduced interferon gamma production.",
+    "Numbers may rise in chronic viral infections and some inflammatory states.",
+    "Relevant in East African settings where malaria and HIV alter immune profiles."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Assess NK‑cell number and function when severe viral disease or unexplained cytopenias occur.",
+   "h": "Pathogenesis and host response",
+   "p": "NK cells are innate lymphocytes that patrol the body and eliminate cells that have lost MHC class I expression, a common evasion tactic of intracellular pathogens and tumours. Their activation bridges innate and adaptive immunity, shaping the subsequent immune response.",
    "b": [
-    "Flow cytometry for CD56+/CD3‑ lymphocytes",
-    "Cytotoxicity assay (K562 target killing)"
-   ],
-   "t": [
-    {
-     "a": "Flow cytometry CD56/CD3 panel",
-     "b": "Is the NK‑cell count low? Low count supports NK‑cell deficiency; normal count suggests functional defect."
-    },
-    {
-     "a": "K562 cytotoxicity assay",
-     "b": "Does the patient’s NK cells lyse target cells? Impaired lysis indicates functional deficiency; normal lysis rules it out."
-    },
-    {
-     "a": "Serum ferritin, triglycerides, soluble IL‑2R",
-     "b": "Screen for HLH; markedly elevated values suggest hyper‑active NK‑cell driven cytokine storm."
-    }
+    "NK cell cytotoxicity is triggered when inhibitory receptors fail to bind self-MHC class I molecules on target cells",
+    "Activated NK cells secrete interferon-gamma to activate macrophages and enhance antigen presentation",
+    "NK cells lyse target cells via perforin and granzyme release, creating pores that induce apoptosis",
+    "Missing self recognition occurs when viral downregulation of MHC class I removes inhibitory signals",
+    "Cytokine storm from dysregulated NK activity can cause tissue damage in severe infections",
+    "NK cell dysfunction is implicated in persistence of intracellular pathogens and tumour immune evasion"
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Management targets the underlying trigger and supports NK‑cell function.",
+   "h": "Clinical manifestations",
+   "p": "NK cell deficiencies or dysfunction present with recurrent or severe infections, particularly viral, and increased susceptibility to certain tumours. Clinical signs often reflect the underlying cause rather than NK cell numbers alone.",
    "b": [
-    "Antiviral therapy (e.g., ganciclovir for CMV) when infection is identified",
-    "Immunoglobulin or interferon‑α to boost NK activity in some viral illnesses",
-    "HLH: etoposide‑based regimens plus dexamethasone; avoid cyclosporine if renal failure"
+    "Recurrent herpesvirus infections (HSV, VZV) suggest impaired NK cell surveillance",
+    "Familial NK cell deficiency features chronic progressive candidiasis and viral reactivations",
+    "Hemophagocytic lymphohistiocytosis presents with fever, splenomegaly, and cytopenias",
+    "NK cell activation syndrome mimics sepsis with hyperferritinemia and multiorgan failure",
+    "Reduced NK activity correlates with poor control of intracellular bacterial infections",
+    "Certain solid tumours evade immune destruction by downregulating MHC class I targets"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams.",
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Laboratory assessment of NK cell function measures cytotoxicity and cytokine production, though routine clinical testing is limited. Interpretation relies on exclusion of other causes and specialized assays.",
    "b": [
-    "NK cells kill without prior sensitisation – missing‑self concept",
-    "Low NK count → severe viral infections; high activity → HLH",
-    "IL‑12/IL‑15 are essential cytokines for NK activation"
+    "Peripheral blood NK cell enumeration by flow cytometry identifies lymphopenia or subset abnormalities",
+    "Standardized cytotoxicity assays measure target cell lysis at effector-to-target ratios",
+    "Interferon-gamma production assays assess NK helper function after stimulation",
+    "Low NK cell activity with normal counts suggests functional defect rather than numerical loss",
+    "Elevated soluble CD16 or granzyme B levels may indicate NK cell activation",
+    "Genetic testing confirms primary NK cell deficiencies when family history is present"
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Management of NK cell disorders focuses on treating underlying causes, preventing infections, and modulating immune function. Specific therapies depend on the severity and associated complications.",
+   "b": [
+    "Prophylactic antivirals suppress reactivation in patients with documented NK cell defects",
+    "Immunomodulators like IL-2 or IL-15 can expand and activate NK cell populations",
+    "Corticosteroids are used in hemophagocytic lymphohistiocytosis to control hyperinflammation",
+    "Allogeneic hematopoietic stem cell transplantation offers potential cure for severe primary deficiencies",
+    "Antifungal prophylaxis is indicated for candidiasis in familial NK cell deficiency",
+    "G-CSF may be used to stimulate NK cell production in selected bone marrow failure states"
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Natural killer cells are innate lymphocytes, not pathogens, so antimicrobial resistance does not apply. Their activity can be reduced by target-cell immune evasion and by host factors such as immaturity or immunosuppression.",
+   "b": [
+    "NK cells kill targets lacking normal MHC class I through missing-self recognition without prior sensitization.",
+    "Activating receptors detect stress-induced ligands on infected or transformed cells.",
+    "Inhibitory receptors bind self MHC class I and prevent killing of healthy host cells.",
+    "Neonatal NK cells are numerically low and produce less interferon-gamma after stimulation.",
+    "Some viruses downregulate MHC or encode decoy ligands to evade NK-cell detection.",
+    "Immunosuppression, malnutrition and chronic infection can impair NK-cell cytotoxicity."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "There is no vaccine against NK cells because they are host immune cells. Public health measures aim to preserve immune function and prevent infections that NK cells help control.",
+   "b": [
+    "Primary prevention: nutrition, clean water, hygiene and infection control preserve innate immunity.",
+    "Secondary prevention: early HIV testing and prompt antiretroviral therapy limit immune damage.",
+    "Tertiary prevention: treat complications and support immune recovery in immunocompromised patients.",
+    "No NK-cell vaccine exists; vaccines target pathogens rather than host lymphocytes.",
+    "Screening is not used for NK-cell number or function in routine low-resource care.",
+    "Public health: malaria and HIV control reduce infections where NK cells provide early defence."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "NK-cell dysfunction increases susceptibility to certain viral infections and may reduce immune surveillance against transformed cells. Excess NK activation can contribute to tissue injury and inflammation.",
+   "b": [
+    "Impaired NK killing is linked to severe or recurrent herpesvirus infections, including varicella-zoster.",
+    "Reduced NK surveillance may allow uncontrolled proliferation of infected or abnormal cells.",
+    "Excessive cytokine release, especially interferon-gamma, can worsen inflammatory tissue damage.",
+    "NK-cell infiltrates contribute to islet inflammation in recent-onset type 1 diabetes mellitus.",
+    "Abnormal NK expansion or activity may occur in rare lymphoproliferative disorders.",
+    "In long COVID, increased activated NK cells have been observed alongside other immune changes."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Explain that NK cells are part of rapid innate immunity and distinguish their MHC-independent killing from cytotoxic T-cell responses. Connect function to clinical scenarios such as neonatal infection risk and viral control.",
+   "b": [
+    "Define NK cells as innate lymphocytes that kill without prior antigen exposure.",
+    "Contrast missing-self killing by NK cells with MHC-restricted killing by CD8 T cells.",
+    "Describe neonatal NK cells as few in number and functionally immature with low interferon-gamma.",
+    "Identify activating receptors as detectors of stress ligands on infected or stressed cells.",
+    "Explain inhibitory receptors as protectors of healthy cells expressing normal self MHC class I.",
+    "Link poor NK function to increased risk of certain severe viral infections."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly progressive fever with cytopenias and organ failure (possible HLH)",
-  "Severe, refractory viral infection (CMV, EBV) in a child or immunocompromised adult"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why do NK cells not need antigen presentation?",
-   "a": "They recognise stress ligands and loss of self‑MHC, bypassing the need for peptide‑MHC presentation."
+   "q": "What are natural killer cells?",
+   "a": "Innate lymphocytes that kill virus-infected cells and some tumor cells without prior sensitization."
   },
   {
-   "q": "What is the ‘missing‑self’ hypothesis?",
-   "a": "Inhibitory KIR receptors detect normal HLA‑I; loss of HLA‑I removes inhibition, triggering NK killing."
+   "q": "How do NK cells recognize targets?",
+   "a": "They use activating and inhibitory receptors, especially missing self MHC class I and stress-induced ligands."
   },
   {
-   "q": "Can NK‑cell numbers be normal in functional deficiency?",
-   "a": "Yes; functional assays are required when clinical suspicion remains despite normal counts."
+   "q": "What do NK cells secrete?",
+   "a": "Interferon-gamma and other cytokines that activate macrophages and shape adaptive immunity."
   }
  ],
  "exam": [
-  "Explain how NK cells distinguish healthy from infected cells and why this is clinically important.",
-  "A child presents with disseminated CMV and low NK‑cell activity. Outline the diagnostic work‑up and immediate management.",
-  "Describe the pathophysiology of HLH related to NK‑cell hyper‑activity and its key laboratory clues."
+  "How do NK cells differ from cytotoxic CD8 T cells — NK cells act without prior sensitization and do not need antigen presentation by MHC class I, whereas CD8 T cells are antigen-specific and require MHC class I presentation",
+  "What is missing-self recognition — NK cells kill target cells that have reduced or absent MHC class I because inhibitory signals are lost",
+  "Why do viruses downregulate MHC class I — to evade CD8 T cells, but this can make infected cells vulnerable to NK cell killing",
+  "What cytokines do NK cells produce — mainly interferon-gamma, which activates macrophages and promotes Th1 responses",
+  "How do activating and inhibitory NK receptors balance — inhibitory receptors bind self MHC class I and prevent killing of normal cells; activating receptors detect stress ligands",
+  "What is the role of NK cells in early viral infection — rapid innate killing before adaptive responses develop",
+  "Why are neonatal NK cells functionally immature — they are present in low numbers and produce less interferon-gamma after primary stimulation than adult NK cells",
+  "Which cells do activated NK cells help — macrophages, cytotoxic CD8 T cells, and other NK cells through cytokine secretion",
+  "What happens if NK cell function is impaired — increased susceptibility to certain viral infections and reduced immune surveillance against some tumors",
+  "How do NK cells bridge innate and adaptive immunity — by early cytokine production and cell killing that shape subsequent T and B cell responses",
+  "What is antibody-dependent cellular cytotoxicity — NK cells bind antibody-coated target cells via CD16 and kill them",
+  "Why is MHC class I important in NK cell education — interaction with self MHC during development tunes NK cell responsiveness"
  ],
- "related": [
-  "Cytotoxic T lymphocytes",
-  "Type I interferons",
-  "Hemophagocytic lymphohistiocytosis",
-  "Viral immunoevasion (MHC down‑regulation)",
-  "Immunodeficiency disorders"
+ "mcqs": [
+  {
+   "q": "A 32-year-old HIV-positive patient presents with fever, weight loss, and night sweats. Physical exam reveals generalized lymphadenopathy. Which laboratory finding best supports a diagnosis of HIV-associated lymphoma rather than reactive lymphadenopathy?",
+   "o": [
+    "Peripheral blood CD4+ T-cell count >500 cells/µL",
+    "Serum lactate dehydrogenase >250 U/L",
+    "Negative HIV viral load",
+    "Presence of Howell-Jolly bodies on blood smear",
+    "Elevated serum albumin >4.0 g/dL"
+   ],
+   "a": 1,
+   "e": "Serum LDH is a well-established tumor marker and is typically elevated in lymphomas due to high cell turnover. A CD4 count >500 suggests immune recovery, not lymphoma. Negative viral load argues against active HIV. Howell-Jolly bodies indicate asplenia. Elevated albumin is nonspecific."
+  },
+  {
+   "q": "A 28-year-old man from rural Tanzania presents with fever, cough, and weight loss of 3 weeks duration. Chest X-ray shows bilateral upper lobe infiltrates. Sputum smear for acid-fast bacilli is negative. Which investigation is most likely to establish a definitive diagnosis?",
+   "o": [
+    "Repeat sputum smear in 2 weeks",
+    "Interferon-gamma release assay (IGRA)",
+    "Bronchoscopy with bronchial alveolar lavage for mycobacterial culture",
+    "Tuberculin skin test (TST)",
+    "Chest CT scan with contrast"
+   ],
+   "a": 2,
+   "e": "In HIV-negative or immunocompetent patients with negative smears, culture of Mycobacterium tuberculosis from bronchial alveolar lavage fluid obtained via bronchoscopy is the gold standard for diagnosis. IGRA detects infection, not active disease. Repeat smears have low yield if initial is negative."
+  },
+  {
+   "q": "A 45-year-old woman presents with high-grade fever, hepatosplenomegaly, and cytopenias. She is from South Sudan. Peripheral blood smear shows intracellular amastigotes. Which finding best differentiates visceral leishmaniasis from post-kala-azar dermal leishmaniasis?",
+   "o": [
+    "Presence of anti-Leishmania antibodies in serum",
+    "Demonstration of parasites in bone marrow aspirate",
+    "Skin biopsy showing granulomas without parasites",
+    "Positive rapid diagnostic test using rK39 antigen",
+    "Elevated IgE levels on serum electrophoresis"
+   ],
+   "a": 1,
+   "e": "Visceral leishmaniasis (Kala-azar) is diagnosed by demonstrating parasites in bone marrow or spleen aspirates. Post-kala-azar dermal leishmaniasis involves skin lesions with parasites; rK39 rapid tests are for visceral disease, but demonstration of amastigotes in bone marrow is the definitive differentiator."
+  },
+  {
+   "q": "A 10-year-old child presents with acute onset of high fever, conjunctivitis, and a maculopapular rash. The parents report the child was recently bitten by a monkey in Kenya. Which investigation is most critical to confirm the diagnosis?",
+   "o": [
+    "Serology for measles IgM",
+    "PCR detection of viral RNA from throat swab or urine",
+    "Complete blood count with differential",
+    "Chest X-ray",
+    "Rapid diagnostic test for malaria"
+   ],
+   "a": 1,
+   "e": "Monkeypox (now often called mpox) diagnosis is confirmed by PCR detection of viral DNA from skin lesions, throat swabs, or urine. Serology is less reliable in early illness. CBC and chest X-ray are supportive but not diagnostic. Malaria RDT is not the cause of this presentation."
+  },
+  {
+   "q": "A 55-year-old man presents with painless lymphadenopathy and B-symptoms (fever, night sweats, weight loss). Excisional biopsy of a lymph node shows Reed-Sternberg cells. Which immunophenotype is characteristic of the malignant cells?",
+   "o": [
+    "CD3+, CD8+, TIA-1+",
+    "CD20+, CD79a+, PAX5+",
+    "CD30+, CD15+, CD45-",
+    "CD56+, TIA-1+, granzyme B+",
+    "CD138+, MUM1+"
+   ],
+   "a": 2,
+   "e": "Classic Hodgkin lymphoma Reed-Sternberg cells typically express CD30 and CD15, and are CD45 negative (loss of pan-leukocyte marker). CD3+/CD8+ suggests T-cell lymphoma. CD20+ suggests B-cell non-Hodgkin lymphoma. CD56+ is typical of NK/T-cell lymphoma."
+  },
+  {
+   "q": "A 25-year-old woman presents with fever, headache, and a maculopapular rash involving the palms and soles. She recently returned from a trip to Uganda. Which finding on physical examination is most specific for this diagnosis?",
+   "o": [
+    "Generalized lymphadenopathy",
+    "Koplik spots on buccal mucosa",
+    "Palmar and plantar rash with relative sparing of trunk",
+    "Conjunctival injection without discharge",
+    "Petechial rash on soft palate"
+   ],
+   "a": 2,
+   "e": "The characteristic rash of many viral hemorrhagic fevers and certain infections (including some presentations of typhus or rickettsial disease) involves the palms and soles. Koplik spots are pathognomonic for measles. Conjunctival injection is nonspecific. Petechiae on soft palate are seen in some viral infections but are less specific."
+  },
+  {
+   "q": "A 35-year-old HIV patient in Nairobi presents with fever, weight loss, and night sweats. Chest X-ray shows upper lobe cavitary lesions. Sputum is AFB smear-negative. Which diagnostic test is most appropriate?",
+   "o": [
+    "Sputum culture for Mycobacterium tuberculosis",
+    "GeneXpert MTB/RIF assay",
+    "Serum lactate dehydrogenase level",
+    "Tuberculin skin test",
+    "Chest CT scan"
+   ],
+   "a": 1,
+   "e": "GeneXpert is the WHO-recommended initial test for TB in HIV patients, regardless of smear status. Sputum culture takes weeks. TST is often false-positive in HIV. LDH is non-specific."
+  },
+  {
+   "q": "A 25-year-old woman presents with fever and pancytopenia 3 weeks after returning from rural Tanzania. Peripheral blood smear shows intracellular parasites in red cells. Which antiparasitic is first-line?",
+   "o": [
+    "Artemether-lumefantrine",
+    "Chloroquine",
+    "Primaquine",
+    "Suramin",
+    "Quinine"
+   ],
+   "a": 2,
+   "e": "Primaquine is the radical cure for P. vivax and P. ovale by eliminating hepatic hypnozoites. Chloroquine treats blood stages only. Quinine is for severe malaria. Artemether-lumefantrine treats acute blood-stage malaria."
+  },
+  {
+   "q": "A 40-year-old man on chronic immunosuppressive therapy post-kidney transplant develops fever and lymphadenopathy. Biopsy shows hemophagocytic histiocytosis. Which complication of immunosuppression does this represent?",
+   "o": [
+    "Opportunistic fungal infection",
+    "Drug-induced lupus",
+    "Hemophagocytic lymphohistiocytosis",
+    "Post-transplant lymphoproliferative disorder",
+    "Kaposi sarcoma"
+   ],
+   "a": 2,
+   "e": "HLH is a life-threatening hyperinflammation syndrome triggered by immune dysregulation, often in immunocompromised hosts. It features fever, cytopenias, and hemophagocytosis. PTLD is lymphoproliferative, not typically hemophagocytic."
+  },
+  {
+   "q": "A 5-year-old child presents with acute onset fever, rash, and conjunctivitis. Mother reports similar illness in the household. Which infection control measure is most critical in the pediatric ward?",
+   "o": [
+    "N95 respirators for all staff",
+    "Contact precautions with gowns and gloves",
+    "Airborne infection isolation room",
+    "Hand hygiene with soap and water",
+    "Patient placement in cohort groups"
+   ],
+   "a": 3,
+   "e": "Measles is highly contagious via airborne route. Airborne infection isolation room with negative pressure is required. N95s are for staff entering the room. Contact precautions are for diseases like C. difficile."
+  },
+  {
+   "q": "A 65-year-old man with diabetes mellitus presents with fever and productive cough. He is a farmer from rural Uganda. Which atypical pathogen should be considered?",
+   "o": [
+    "Mycobacterium tuberculosis",
+    "Legionella pneumophila",
+    "Streptococcus pneumoniae",
+    "Klebsiella pneumoniae",
+    "Mycoplasma pneumoniae"
+   ],
+   "a": 1,
+   "e": "Legionella causes community-acquired pneumonia with extrapulmonary features. It is associated with water systems and travel. TB is chronic. Strep pneumo and Klebsiella are typical. Mycoplasma is typically mild."
+  },
+  {
+   "q": "A 28-year-old pregnant woman presents with fever and maculopapular rash. She reports eating undercooked meat during pregnancy. Which serological test confirms acute infection?",
+   "o": [
+    "HIV rapid test",
+    "RPR/VDRL",
+    "Toxoplasma gondii IgM",
+    "Hepatitis B surface antigen",
+    "Malaria rapid test"
+   ],
+   "a": 2,
+   "e": "Toxoplasma IgM indicates recent/acute infection, critical in pregnancy due to risk of congenital transmission. RPR screens for syphilis. Hepatitis B antigen indicates chronic infection. Malaria RDT detects parasite antigens."
+  }
  ],
+ "saqs": [
+  {
+   "q": "Name two activating receptors and two inhibitory receptors on natural killer cells.",
+   "marks": 5,
+   "answer": "Activating receptors: NKG2D and natural cytotoxicity receptors. Inhibitory receptors: killer-cell immunoglobulin-like receptors and CD94/NKG2A. Inhibitory receptors bind self MHC class I and prevent killing of normal cells."
+  },
+  {
+   "q": "How do natural killer cells kill a virus-infected target cell?",
+   "marks": 5,
+   "answer": "NK cells release perforin and granzymes from cytotoxic granules. Perforin forms pores in the target membrane; granzymes enter and activate caspases, causing apoptosis. NK cells may also use death-receptor pathways such as Fas ligand."
+  },
+  {
+   "q": "Why are natural killer cells important early in viral infection before adaptive immunity develops?",
+   "marks": 5,
+   "answer": "NK cells act within hours without prior sensitization. They kill infected cells and secrete interferon-gamma, which activates macrophages and helps shape the later T-cell response, bridging innate and adaptive immunity."
+  },
+  {
+   "q": "Name one clinical consequence of natural killer cell deficiency.",
+   "marks": 5,
+   "answer": "Recurrent or severe herpesvirus infections, including Epstein-Barr virus, can occur because NK-cell surveillance and early killing of infected cells are impaired."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe natural killer cells: their recognition mechanisms, effector functions, role in infection, and clinical relevance.",
+   "marks": 20,
+   "answer": "**Definition and origin (4 marks)** Natural killer cells are innate lymphocytes of the lymphoid lineage. They circulate in peripheral blood and are present in tissues such as the liver, spleen and mucosa. Unlike T and B cells, they do not rearrange antigen receptors and do not require prior sensitization. **Recognition mechanisms (6 marks)** NK cells use a balance of activating and inhibitory signals. Inhibitory receptors, including killer-cell immunoglobulin-like receptors and CD94/NKG2A, recognize self major histocompatibility complex class I molecules and switch the cell off. Activating receptors, including NKG2D and natural cytotoxicity receptors, recognize stress-induced molecules on infected or transformed cells. Loss of MHC class I or increased stress ligands shifts the balance toward killing. **Effector functions (6 marks)** Activated NK cells release perforin and granzymes, which enter target cells and trigger apoptosis. They can also engage death receptors such as Fas ligand. NK cells secrete interferon-gamma, which activates macrophages, enhances antigen presentation, and promotes T-helper type 1 responses. **Role in infection (4 marks)** NK cells kill cells infected by certain viruses, especially herpesviruses, and provide early defence before cytotoxic T cells expand. They are part of the rapid innate response that limits spread while adaptive immunity develops. **Clinical relevance (4 marks)** NK-cell numbers and function are low in neonates, contributing to vulnerability to severe viral infection. Reduced NK-cell activity is associated with recurrent or severe herpesvirus infections. NK cells also contribute to tumour surveillance and may be involved in autoimmune tissue injury."
+  }
+ ],
+ "related": [],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

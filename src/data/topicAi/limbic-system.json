@@ -1,120 +1,415 @@
 {
  "medical": true,
+ "clinicalScope": "Limbic system anatomy for Year 4 medical students in East African and low-resource hospitals.",
+ "title": "Limbic System Anatomy",
  "subject": "Anatomy",
- "summary": "The limbic system is a network of medial cortical and subcortical structures that integrates emotion, memory, and autonomic regulation. Damage alters behavior, memory, and endocrine responses, making it central to many neuro‑psychiatric disorders.",
+ "summary": "The limbic system is a set of brain structures on the inner side of the cerebral hemispheres and diencephalon that helps manage emotion, memory, and basic body drives. It links feelings to actions and controls hormonal and autonomic responses through the hypothalamus.",
  "aka": [
-  "Limbic circuit",
-  "Papez circuit"
+  "limbic lobe",
+  "visceral brain"
+ ],
+ "glance": [
+  {
+   "a": "Main parts",
+   "b": "Hippocampus, amygdala, hypothalamus, cingulate gyrus, mammillary bodies."
+  },
+  {
+   "a": "Location",
+   "b": "Medial cerebral hemispheres and diencephalon around the brainstem."
+  },
+  {
+   "a": "Core role",
+   "b": "Integrates emotion, memory, motivation, and autonomic-endocrine control."
+  },
+  {
+   "a": "Clinical link",
+   "b": "Limbic injury causes memory loss, behaviour change, and temporal lobe epilepsy."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "A functional system rather than a single organ, the limbic system links the hippocampus, amygdala, cingulate gyrus, hypothalamus and related pathways to give emotional meaning to experiences and to drive autonomic output.",
+   "h": "Definition and anatomical overview",
+   "p": "The limbic system is a network of cortical and subcortical structures on the medial aspect of the cerebral hemispheres and diencephalon. It integrates emotion, memory, motivation, and autonomic-endocrine regulation.",
    "b": [
-    "Integrates emotion, memory, and endocrine control",
-    "Coordinates with prefrontal cortex for decision‑making"
+    "Includes hippocampus, amygdala, hypothalamus, cingulate gyrus, and mammillary bodies.",
+    "Lies mainly on the medial surface of each cerebral hemisphere around the brainstem.",
+    "Links emotional meaning to behaviour through connections with the prefrontal cortex.",
+    "Hypothalamus converts limbic signals into autonomic and endocrine responses.",
+    "Damage can alter behaviour, memory, and hormonal control.",
+    "Commonly involved in temporal lobe epilepsy and memory disorders."
    ]
   },
   {
-   "h": "Location and structure",
-   "p": "Located on the medial surface of the cerebral hemispheres and extending into the diencephalon, it includes the hippocampus (temporal lobe), amygdala (medial temporal), cingulate gyrus, parahippocampal gyrus, and hypothalamus.",
+   "h": "Embryological development",
+   "p": "Limbic structures arise from the telencephalon and diencephalon during early neural tube development. The limbic system matures before the prefrontal cortex.",
    "b": [
-    "Hippocampus: memory encoding",
-    "Amygdala: fear and reward processing",
-    "Cingulate: attention and affect",
-    "Hypothalamus: autonomic & endocrine link"
+    "Develops from the forebrain, including telencephalic and diencephalic regions.",
+    "Hippocampus forms from the medial pallium of the telencephalon.",
+    "Amygdala develops from ventral telencephalic neuroepithelium.",
+    "Hypothalamus arises from the ventral diencephalon.",
+    "Cingulate gyrus develops as part of the archipallial cortex.",
+    "Limbic circuits mature earlier than frontal executive networks."
    ]
   },
   {
-   "h": "Relations",
-   "p": "The limbic system sits adjacent to the basal ganglia, thalamus, and brainstem, receiving input from sensory cortices and sending output to the hypothalamus and brainstem nuclei.",
+   "h": "Gross anatomy and relations",
+   "p": "The limbic system forms a C-shaped ring around the corpus callosum and brainstem on the medial cerebral surface. It connects with the thalamus, brainstem, and prefrontal cortex.",
    "b": [
-    "Receives visceral sensory info via thalamus",
-    "Projects to brainstem reticular formation for arousal"
+    "Hippocampus lies in the medial temporal lobe and curves around the lateral ventricle.",
+    "Amygdala sits deep in the anterior temporal lobe near the uncus.",
+    "Hypothalamus forms the floor and lower walls of the third ventricle.",
+    "Cingulate gyrus arches over the corpus callosum on the medial hemisphere.",
+    "Mammillary bodies lie at the floor of the third ventricle behind the hypothalamus.",
+    "Receives visceral sensory input through the thalamus and projects to the brainstem reticular formation."
    ]
   },
   {
    "h": "Blood supply",
-   "p": "Primarily supplied by branches of the anterior cerebral artery (ACA) for the cingulate, the posterior cerebral artery (PCA) for the hippocampus and amygdala, and the superior hypophyseal arteries for the hypothalamus.",
+   "p": "Limbic structures are supplied mainly by branches of the anterior and posterior cerebral arteries. The posterior cerebral artery is especially important for medial temporal lobe structures.",
    "b": [
-    "ACA → cingulate gyrus",
-    "PCA → hippocampus & amygdala",
-    "Superior hypophyseal → hypothalamus"
+    "Anterior cerebral artery supplies the anterior cingulate gyrus.",
+    "Posterior cerebral artery supplies the hippocampus and parahippocampal gyrus.",
+    "Posterior communicating artery contributes to amygdala and hypothalamic supply.",
+    "Anterior choroidal artery supplies parts of the hippocampus and amygdala.",
+    "Hypothalamus receives branches from the anterior and posterior cerebral arteries.",
+    "Posterior cerebral artery stroke can cause medial temporal lobe and limbic dysfunction."
    ]
   },
   {
-   "h": "Nerve supply",
-   "p": "Afferent fibers travel via the fornix, mammillothalamic tract, and uncinate fasciculus; efferent signals descend through hypothalamic pathways to the autonomic nuclei of the brainstem.",
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "The limbic system lies on the medial cerebral hemispheres and diencephalon and is not a single organ with one nerve supply. Its cortical parts receive cortical afferents and efferents, while hypothalamic nuclei connect to autonomic brainstem and spinal centres.",
    "b": [
-    "Fornix: hippocampal output",
-    "Uncinate fasciculus: amygdala‑orbitofrontal link"
+    "Hippocampus and cingulate cortex receive corticocortical and thalamic afferents for memory and affect.",
+    "Amygdala sends fear-related outputs to hypothalamus and brainstem autonomic centres.",
+    "Hypothalamic autonomic outputs travel through brainstem reticular formation to spinal sympathetic and parasympathetic nuclei.",
+    "Cingulate cortex modulates attention and emotional responses through frontal and limbic connections.",
+    "Mammillary bodies link hippocampal memory circuits to anterior thalamic nuclei.",
+    "Limbic structures drain via cerebral veins to dural sinuses and internal jugular veins; no dedicated nodal drainage."
    ]
   },
   {
-   "h": "Function",
-   "p": "It tags experiences with emotional significance, consolidates declarative memory, regulates stress hormones, and influences motivation and social behavior.",
+   "h": "Histology and microanatomy",
+   "p": "Limbic cortex is mainly three-layered allocortex, unlike the six-layered neocortex, with principal pyramidal cells and interneurons. Hippocampal circuitry includes dentate gyrus, CA fields and subiculum arranged for sequential excitation.",
    "b": [
-    "Emotional tagging of memories",
-    "Modulates HPA‑axis stress response",
-    "Guides reward‑based decision making"
+    "Hippocampal cortex has dentate gyrus, CA1-CA4 fields and subiculum forming a unidirectional memory circuit.",
+    "Pyramidal cells are excitatory principal neurons; interneurons provide local inhibition to control seizure spread.",
+    "Amygdala nuclei contain stellate and pyramidal cells specialised for fear and reward associations.",
+    "Hypothalamic nuclei contain neurosecretory neurons that release hormones into the portal circulation or posterior pituitary.",
+    "Cingulate cortex contains large pyramidal neurons involved in attention and affective processing.",
+    "Limbic synapses show long-term potentiation, an activity-dependent strengthening believed to underlie memory formation."
    ]
   },
   {
-   "h": "Clinical relevance and injuries",
-   "p": "Lesions produce amnesia, emotional lability, anxiety, or aggression. Infectious, inflammatory, or vascular insults are common in low‑resource settings and can be life‑threatening.",
+   "h": "Functions and biomechanics",
+   "p": "The limbic system integrates emotion, memory, motivation and autonomic-endocrine responses. It works with the prefrontal cortex, which plans and inhibits behaviour, while limbic structures generate rapid emotional significance.",
    "b": [
-    "Herpes simplex encephalitis → hippocampal necrosis, acute memory loss",
-    "TB meningitis → basal limbic inflammation, personality change",
-    "HIV‑associated neurocognitive disorder → diffuse limbic atrophy",
-    "Malaria cerebral involvement → limbic edema, seizures"
+    "Hippocampus encodes new declarative memories and spatial context before consolidation to cortical storage.",
+    "Amygdala assigns emotional significance, especially fear, and triggers autonomic responses through hypothalamic outputs.",
+    "Hypothalamus links limbic activity to autonomic nervous system and endocrine control via pituitary hormones.",
+    "Cingulate cortex regulates attention, emotional expression and conflict monitoring during decision-making.",
+    "Mammillary bodies and anterior thalamus support episodic memory circuits linking hippocampus to cortex.",
+    "Prefrontal cortex inhibits limbic impulses, allowing reasoned decisions rather than purely emotional reactions."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on how limbic dysfunction presents clinically and which investigations confirm involvement.",
+   "h": "Applied anatomy and clinical correlations",
+   "p": "Limbic dysfunction causes memory loss, emotional disturbance, autonomic instability and endocrine changes. Temporal lobe epilepsy often arises from hippocampal sclerosis and may present with déjà vu, fear or automatisms.",
    "b": [
-    "Memory loss + emotional dysregulation → hippocampal lesion",
-    "Fear‑driven aggression → amygdala pathology",
-    "Hypothalamic dysfunction → temperature or endocrine abnormalities"
+    "Hippocampal damage causes anterograde amnesia: inability to form new declarative memories while old memories remain.",
+    "Bilateral amygdala damage impairs fear recognition and reduces appropriate avoidance of danger.",
+    "Hypothalamic lesions disrupt temperature, hunger, thirst, sleep and pituitary hormone regulation.",
+    "Cingulate lesions cause akinetic mutism, emotional blunting or reduced motivation and initiative.",
+    "Korsakoff syndrome from thiamine deficiency damages mammillary bodies and causes confabulation with severe memory impairment.",
+    "Temporal lobe epilepsy may originate in the hippocampus and produce aura, automatisms or postictal confusion."
+   ],
+   "t": [
+    {
+     "a": "MRI brain",
+     "b": "Detects temporal lobe epileptiform discharges during seizures or interictally."
+    }
+   ]
+  },
+  {
+   "h": "Common injuries and pathology",
+   "p": "The limbic system is a network of medial cortical and subcortical structures that integrates emotion, memory, and autonomic regulation. Damage alters behavior, memory, and endocrine responses, making it central to many neuro-psychiatric disorders.",
+   "b": [
+    "Hippocampal sclerosis causes mesial temporal lobe epilepsy with focal impaired awareness seizures and memory loss.",
+    "Limbic encephalitis presents with subacute memory impairment, psychiatric change, and seizures; test for paraneoplastic antibodies.",
+    "Korsakoff syndrome follows thiamine deficiency and causes severe anterograde amnesia with confabulation, often after chronic alcohol misuse.",
+    "Hypothalamic injury disrupts temperature, hunger, thirst, and pituitary control, causing diabetes insipidus or obesity.",
+    "Amygdala damage blunts fear recognition and alters emotional responses to threat.",
+    "Cingulate lesions reduce motivation and cause akinetic mutism or emotional lability."
+   ]
+  },
+  {
+   "h": "Imaging and examination",
+   "p": "MRI is the preferred test because it shows medial temporal and diencephalic detail; CT is used when MRI is unavailable. Examination tests memory, mood, and autonomic function.",
+   "b": [
+    "MRI hippocampus shows hippocampal sclerosis as volume loss and increased T2 signal in the mesial temporal lobe.",
+    "CT head excludes hemorrhage, mass, or hydrocephalus but has poor sensitivity for early limbic encephalitis.",
+    "EEG shows temporal spikes or sharp waves in limbic epilepsy and helps localize seizure onset.",
+    "Test recent memory by asking the patient to repeat three words and recall them after five minutes.",
+    "Assess mood, fear response, and motivation during mental state examination to detect amygdala or cingulate dysfunction.",
+    "Check temperature, blood pressure, and pupillary responses when hypothalamic or brainstem involvement is suspected."
+   ],
+   "t": [
+    {
+     "a": "MRI brain with epilepsy protocol",
+     "b": "Confirms hippocampal sclerosis or limbic inflammation; normal scan does not exclude limbic encephalitis."
+    },
+    {
+     "a": "CSF and serum paraneoplastic panel",
+     "b": "Supports limbic encephalitis; positive anti-Hu, anti-Ma2, or anti-NMDA receptor antibodies guide cancer search."
+    }
+   ]
+  },
+  {
+   "h": "Variations and congenital anomalies",
+   "p": "Normal limbic anatomy varies slightly between individuals; congenital malformations can predispose to epilepsy or developmental delay.",
+   "b": [
+    "Hippocampal malrotation appears as an inverted or rounded hippocampal head on coronal MRI and may cause refractory epilepsy.",
+    "Hypothalamic hamartoma is a congenital mass near the third ventricle that causes gelastic seizures and precocious puberty.",
+    "Agenesis of the corpus callosum can occur alone or with syndromes and impairs interhemispheric transfer and social cognition.",
+    "Septo-optic dysplasia includes absent septum pellucidum, optic nerve hypoplasia, and pituitary hormone deficiency.",
+    "Variations in amygdala size are seen in anxiety disorders and post-traumatic stress disorder but are not diagnostic alone."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Begin with a focused history of seizures, memory change, mood, and sleep, then examine higher mental function and cranial nerves. Localize to medial temporal, hypothalamic, or cingulate structures before ordering tests.",
+   "b": [
+    "Ask about aura, déjà vu, automatisms, and witness descriptions to distinguish temporal lobe epilepsy from syncope or panic attacks.",
+    "Test orientation, registration, recall, and frontal executive function; document exact deficit rather than labeling dementia.",
+    "Examine smell because uncinate fits involving the amygdala can cause olfactory auras or gustatory sensations.",
+    "Look for autonomic signs such as pallor, sweating, or piloerection during suspected ictal events.",
+    "Order MRI and EEG together when limbic epilepsy or encephalitis is suspected; do not rely on CT alone.",
+    "Escalate to neurology if seizures are prolonged, memory worsens acutely, or paraneoplastic antibodies are positive."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Acute encephalitis with fever, seizures, or rapid personality change",
-  "Sudden severe memory loss after head trauma",
-  "Unexplained autonomic instability (e.g., persistent hyperthermia) with neurological signs"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does limbic damage cause both memory loss and emotional change?",
-   "a": "The hippocampus stores declarative memory while the amygdala adds emotional valence; both are tightly linked, so injury disrupts both domains."
+   "q": "What is the limbic system?",
+   "a": "A network of medial cortical and subcortical structures integrating emotion, memory, and autonomic regulation."
   },
   {
-   "q": "Can a stroke affect the limbic system?",
-   "a": "Yes—ACA or PCA strokes can infarct the cingulate or hippocampal regions, leading to apathy, amnesia, or mood swings."
+   "q": "List the main components of the limbic system.",
+   "a": "Hippocampus, amygdala, cingulate gyrus, hypothalamus, and mammillary bodies."
   },
   {
-   "q": "Is limbic system disease always psychiatric?",
-   "a": "No—infectious encephalitis, vascular events, and metabolic disorders directly damage limbic structures and present with neurological signs."
+   "q": "How does the limbic system relate to epilepsy?",
+   "a": "Hippocampus and limbic system are a common focus for temporal lobe epilepsy."
   }
  ],
  "exam": [
-  "Describe the key structures of the limbic system and their primary functions.",
-  "Explain how herpes simplex encephalitis produces the classic clinical triad of fever, seizures, and memory loss.",
-  "Identify the arterial territories that supply the hippocampus and amygdala and the deficits seen with their infarction."
+  "What is the limbic system — a network of medial cortical and subcortical structures integrating emotion, memory, and autonomic regulation?",
+  "Describe the anatomical location and components of the limbic system — primarily on the medial aspect of the cerebral hemispheres and diencephalon, including hippocampus, amygdala, cingulate gyrus, hypothalamus, and mammillary bodies.",
+  "Explain the functional role of the hippocampus — memory encoding and its status as a common focus for temporal lobe epilepsy.",
+  "Describe the amygdala's role — fear and reward processing within the limbic system.",
+  "Explain the hypothalamus's limbic function — autonomic and endocrine linking role.",
+  "Describe the cingulate gyrus's limbic role — attention and affect regulation.",
+  "How does the limbic system interact with the prefrontal cortex — integrates emotion with rational decision-making and inhibition?",
+  "What behavioural and cognitive deficits result from limbic system damage — altered behavior, memory impairment, and endocrine dysregulation?",
+  "Why is the limbic system central to neuro‑psychiatric disorders — damage alters emotion, memory, and endocrine responses?",
+  "Describe the developmental sequence of the limbic system — develops prior to the prefrontal cortex, the rational, logical part of the brain.",
+  "List the components of the limbic system and their specific functions — amygdala (fear/reward), hippocampus (memory), hypothalamus (autonomic/endocrine), cingulate (attention/affect)."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has difficulty forming new memories after bilateral medial temporal lobe injury. Which limbic structure is most likely damaged?",
+   "o": [
+    "Amygdala",
+    "Hippocampus",
+    "Cingulate gyrus",
+    "Mammillary body",
+    "Hypothalamus"
+   ],
+   "a": 1,
+   "e": "The hippocampus encodes new declarative memories; bilateral damage causes anterograde amnesia. Amygdala mainly processes fear, cingulate affects attention and affect, mammillary bodies support memory circuits but are not the primary encoding site, and hypothalamus controls autonomic and endocrine functions."
+  },
+  {
+   "q": "A patient with a temporal lobe seizure experiences intense fear and autonomic changes. Which limbic structure is most involved in generating the fear response?",
+   "o": [
+    "Hippocampus",
+    "Amygdala",
+    "Hypothalamus",
+    "Cingulate gyrus",
+    "Mammillary body"
+   ],
+   "a": 1,
+   "e": "The amygdala processes fear and assigns emotional significance. The hippocampus encodes memory, the hypothalamus links to autonomic and endocrine output, the cingulate modulates attention and affect, and the mammillary body supports memory rather than fear generation."
+  },
+  {
+   "q": "Which structure connects the limbic system to autonomic and endocrine control?",
+   "o": [
+    "Hippocampus",
+    "Amygdala",
+    "Hypothalamus",
+    "Cingulate gyrus",
+    "Mammillary body"
+   ],
+   "a": 2,
+   "e": "The hypothalamus links limbic activity to autonomic and endocrine responses. The hippocampus encodes memory, the amygdala processes fear, the cingulate modulates attention and affect, and the mammillary body supports memory circuits."
+  },
+  {
+   "q": "A patient with a cingulate gyrus lesion shows reduced motivation and emotional blunting. What is the main role of this structure?",
+   "o": [
+    "Memory encoding",
+    "Fear processing",
+    "Attention and affect modulation",
+    "Autonomic control",
+    "Endocrine secretion"
+   ],
+   "a": 2,
+   "e": "The cingulate gyrus modulates attention and affect. Memory encoding is hippocampal, fear processing is amygdalar, autonomic control is largely hypothalamic, and endocrine secretion is not its primary role."
+  },
+  {
+   "q": "A patient with Korsakoff syndrome has severe memory impairment and confabulation. Which limbic-related structure is commonly affected by thiamine deficiency?",
+   "o": [
+    "Hippocampus",
+    "Amygdala",
+    "Mammillary body",
+    "Cingulate gyrus",
+    "Hypothalamus"
+   ],
+   "a": 2,
+   "e": "Thiamine deficiency classically damages the mammillary bodies and medial thalamus, causing severe memory impairment. The hippocampus encodes memory, the amygdala processes fear, the cingulate modulates attention and affect, and the hypothalamus controls autonomic and endocrine functions."
+  },
+  {
+   "q": "Which limbic structure is a common focus for temporal lobe epilepsy?",
+   "o": [
+    "Hippocampus",
+    "Amygdala",
+    "Hypothalamus",
+    "Cingulate gyrus",
+    "Mammillary body"
+   ],
+   "a": 0,
+   "e": "Mesial temporal lobe epilepsy commonly arises from the hippocampus, especially hippocampal sclerosis. The amygdala can be involved but is not the classic focus, while the hypothalamus, cingulate gyrus, and mammillary body are not typical epileptic foci."
+  },
+  {
+   "q": "A 25-year-old student presents with fever, headache, and neck stiffness. Which clinical sign is most characteristic of meningeal irritation?",
+   "o": [
+    "Kernig's sign",
+    "Babinski's sign",
+    "Hoffmann's sign",
+    "Chaddock's sign",
+    "Gordon's sign"
+   ],
+   "a": 0,
+   "e": "Kernig's sign indicates meningeal irritation with hamstring pain on leg extension. Babinski indicates upper motor neuron lesion. Hoffmann and Chaddock are upper limb reflexes. Gordon assesses ankle clonus."
+  },
+  {
+   "q": "A patient with suspected temporal lobe epilepsy has prominent emotional and memory symptoms. Which limbic structure is the primary focus of seizure activity?",
+   "o": [
+    "Amygdala",
+    "Hippocampus",
+    "Hypothalamus",
+    "Cingulate gyrus",
+    "Mammillary body"
+   ],
+   "a": 1,
+   "e": "Hippocampus is the common focus for temporal lobe epilepsy. Amygdala mediates fear. Hypothalamus controls autonomic functions. Cingulate involves attention. Mammillary bodies are part of Papez circuit."
+  },
+  {
+   "q": "A 45-year-old HIV-positive patient presents with confusion and ataxia. Which condition should be ruled out first?",
+   "o": [
+    "Cryptococcal meningitis",
+    "Tuberculous meningitis",
+    "Herpes simplex encephalitis",
+    "Malaria cerebritis",
+    "Toxoplasmosis"
+   ],
+   "a": 2,
+   "e": "HSV encephalitis classically affects temporal lobes limbic structures causing confusion and memory loss. Cryptococcal and TB cause subacute meningitis. Malaria and Toxo cause focal deficits."
+  },
+  {
+   "q": "A patient with acute limbic encephalitis develops severe hyponatremia. Which endocrine disturbance is most likely?",
+   "o": [
+    "SIADH",
+    "Diabetes insipidus",
+    "Addison's disease",
+    "Cushing's syndrome",
+    "Hypothyroidism"
+   ],
+   "a": 0,
+   "e": "Hypothalamic involvement in limbic encephalitis often causes SIADH. Diabetes insipidus is less common. Addison's and Cushing's are chronic endocrine disorders."
+  },
+  {
+   "q": "A refugee from a conflict-affected area presents with dissociative symptoms and flashbacks. Which brain structure's hyperactivity is most implicated?",
+   "o": [
+    "Amygdala",
+    "Prefrontal cortex",
+    "Hippocampus",
+    "Cerebellum",
+    "Basal ganglia"
+   ],
+   "a": 0,
+   "e": "Amygdala hyperactivity is central to fear processing and PTSD flashcards. Hippocampus involved in memory context. Prefrontal cortex regulates fear responses."
+  },
+  {
+   "q": "A 30-year-old patient with newly diagnosed bipolar disorder has prominent psychotic features. Which limbic-related medication class is first-line?",
+   "o": [
+    "Mood stabilizers (lithium/valproate)",
+    "Antipsychotics only",
+    "Benzodiazepines",
+    "Antidepressants",
+    "Stimulants"
+   ],
+   "a": 0,
+   "e": "Lithium and valproate stabilize limbic-system mood swings. Antipsychotics treat psychosis but not core mood instability. Benzodiazepines are for acute agitation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List six components of the limbic system and state one main function of each.",
+   "marks": 5,
+   "answer": "Hippocampus: encodes declarative memory. Amygdala: processes fear and reward. Hypothalamus: links autonomic and endocrine control. Cingulate cortex: regulates attention and affect. Mammillary bodies: support memory circuits. Parahippocampal gyrus: relays sensory input to hippocampus."
+  },
+  {
+   "q": "A patient has difficulty forming new memories after herpes simplex encephalitis. Which limbic structure is most likely damaged and what type of memory is affected?",
+   "marks": 5,
+   "answer": "The hippocampus is most likely damaged. Declarative memory, especially encoding of new episodic facts and events, is impaired while older remote memories may be relatively preserved."
+  },
+  {
+   "q": "Name two clinical features that suggest limbic system dysfunction rather than isolated motor or sensory cortical disease.",
+   "marks": 5,
+   "answer": "Sudden unexplained fear or autonomic changes such as pallor, sweating and tachycardia, together with new memory loss or behavioural change, suggest limbic dysfunction."
+  },
+  {
+   "q": "Why is the limbic system a common focus for temporal lobe epilepsy?",
+   "marks": 5,
+   "answer": "The hippocampus and amygdala lie within the medial temporal lobe and have highly excitable interconnected circuits; injury such as hippocampal sclerosis can generate recurrent focal seizures."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the anatomical components of the limbic system, its main functions, and how damage produces clinical disease.",
+   "marks": 20,
+   "answer": "**Components 5 marks** The limbic system is a network of medial cortical and subcortical structures of the cerebral hemispheres and diencephalon. Major components include the hippocampus, amygdala, hypothalamus, cingulate gyrus, mammillary bodies and parahippocampal gyrus, with interconnections through the fornix and related pathways. **Functions 5 marks** It integrates emotion, memory, motivation and autonomic-endocrine responses. The hippocampus encodes new declarative memories, the amygdala processes fear and reward, the hypothalamus links behaviour to autonomic and endocrine output, and the cingulate gyrus contributes to attention and affect. **Clinical features 5 marks** Damage causes anterograde memory loss, emotional lability, fear or aggression, disrupted appetite and sleep, autonomic instability and impaired motivation. Seizures often arise from medial temporal limbic structures. **Investigations 2 marks** Use clinical assessment with memory and mood testing, MRI of the medial temporal lobes, and EEG when seizures are suspected. **Management and complications 3 marks** Treat the underlying cause, control seizures, support memory and provide psychiatric care. Complications include permanent memory impairment, chronic behavioural disorder and recurrent epilepsy."
+  }
  ],
  "related": [
-  "Hippocampus",
-  "Amygdala",
-  "Hypothalamus",
-  "Cingulate gyrus",
-  "Papez circuit",
   "Temporal lobe epilepsy",
-  "Neuroendocrine regulation",
-  "Behavioural neurology"
+  "Neuropsychiatry",
+  "Memory disorders",
+  "Endocrine regulation",
+  "Prefrontal cortex function",
+  "Autonomic nervous system control",
+  "Behavioural neurology",
+  "Hippocampal sclerosis"
  ],
  "kind": "anatomy",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

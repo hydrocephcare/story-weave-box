@@ -1,164 +1,491 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Rheumatoid factor (RF) is an IgM (or IgA) autoantibody against the Fc portion of IgG, found in many autoimmune and infectious diseases. It helps diagnose rheumatoid arthritis but is not disease‑specific.",
+ "clinicalScope": "Autoantibody test used to support diagnosis of rheumatoid arthritis in adults",
+ "title": "Rheumatoid Factor",
+ "subject": "Medicine",
+ "summary": "Rheumatoid factor (RF) is an autoantibody found in the blood of many people with rheumatoid arthritis and some other conditions. It targets the Fc portion of immunoglobulin G and is used as a serologic marker to help confirm the diagnosis.",
  "aka": [
-  "rheumatoid IgM",
-  "anti‑IgG Fc antibody"
+  "Rheumatoid factor test"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Autoantibody against Fc portion of IgG"
+  },
+  {
+   "a": "Key disease",
+   "b": "Supports rheumatoid arthritis diagnosis"
+  },
+  {
+   "a": "Test type",
+   "b": "Serum agglutination or immunoassay"
+  },
+  {
+   "a": "Interpretation",
+   "b": "Positive in RA but also other diseases"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "RF is an autoantibody that forms immune complexes, contributing to joint inflammation. It is measured by nephelometry or latex agglutination; a titre >20 IU/mL is usually considered positive.",
+   "h": "Definition and classification",
+   "p": "Rheumatoid factor is an immunoglobulin M (IgM) autoantibody that binds to the Fc region of IgG. It is classified as a serologic marker used primarily to support the diagnosis of rheumatoid arthritis and related inflammatory conditions.",
    "b": [
-    "Positive RF supports rheumatoid arthritis (RA) but must be interpreted with clinical picture and other tests."
+    "An autoantibody targeting the Fc region of IgG",
+    "Classified as an acute-phase reactant antibody",
+    "Can be IgM, IgG, or IgA isotype",
+    "Rheumatoid factor Rheumatoid factor (RF) is an autoantibody against the Fc portion of IgG",
+    "Used as a serologic marker in inflammatory arthritis"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Rheumatoid factor is present in approximately 70-80% of patients with established rheumatoid arthritis, with higher titres associated with more severe disease and extra-articular features. It can also be found in healthy individuals, particularly the elderly, and in other autoimmune or infectious conditions.",
+   "b": [
+    "Present in 70-80% of RA patients",
+    "More common in females than males",
+    "Prevalence increases with age",
+    "Found in 5% of healthy adults over 60",
+    "Also seen in Sjogren's syndrome and chronic infections"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The exact cause of rheumatoid factor production is unknown, but it is thought to result from a combination of genetic susceptibility and environmental triggers such as infections or smoking. HLA-DRB1 shared epitope alleles are strongly associated with RF production and rheumatoid arthritis development.",
+   "b": [
+    "Strong HLA-DRB1 genetic association",
+    "Smoking increases RF positivity risk",
+    "Environmental triggers like infections implicated",
+    "More common in women than men",
+    "Associated with older age"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Rheumatoid factor develops when the immune system loses tolerance to the Fc portion of IgG, producing autoantibodies that form immune complexes. These complexes deposit in joints and blood vessels, activating complement and recruiting inflammatory cells that drive synovitis and joint damage in rheumatoid arthritis.",
+   "b": [
+    "Loss of immune tolerance to Fc-IgG",
+    "Immune complex formation in synovium",
+    "Complement activation and inflammation",
+    "Recruitment of inflammatory cells to joints",
+    "Progression to erosive joint damage"
+   ]
+  },
+  {
+   "h": "Immunology and autoantibodies",
+   "p": "Rheumatoid factor is an antibody that attacks part of the body's own antibodies. It is an autoantibody that binds the Fc portion of IgG and can be IgM, IgG or IgA.",
+   "b": [
+    "Rheumatoid factor is an autoantibody against the Fc portion of IgG, most often IgM.",
+    "Anti-CCP is an autoantibody against citrullinated peptides and is more specific for rheumatoid arthritis.",
+    "Rheumatoid factor forms immune complexes that can deposit in joints and other tissues.",
+    "Anti-CCP positivity often appears before symptoms and predicts more erosive disease.",
+    "Rheumatoid factor can be positive in infections, other autoimmune diseases and healthy older people.",
+    "Use rheumatoid factor and anti-CCP together to support a diagnosis of rheumatoid arthritis."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Rheumatoid arthritis causes long-term inflammation of the synovial membrane lining joints. This can destroy cartilage and bone and may affect organs outside the joints.",
+   "b": [
+    "Grossly, affected joints are swollen with thickened, inflamed synovium and may show erosions.",
+    "Microscopically, synovial lining cells proliferate and inflammatory cells form pannus tissue.",
+    "Pannus invades and destroys articular cartilage and underlying bone.",
+    "Rheumatoid nodules are granulomas with central necrosis surrounded by palisading histiocytes.",
+    "Small joints of hands and feet are most commonly affected; wrists, knees and cervical spine may also be involved.",
+    "Extra-articular disease can affect lungs, heart, blood vessels and eyes."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients usually develop painful, stiff, swollen joints that are worse after rest and improve with use. Disease often starts in the small joints of the hands and feet.",
+   "b": [
+    "Symmetrical small-joint pain and swelling, especially metacarpophalangeal and proximal interphalangeal joints.",
+    "Morning stiffness lasting more than one hour is a typical feature.",
+    "Firm subcutaneous rheumatoid nodules may occur over extensor surfaces such as elbows.",
+    "Fatigue, low-grade fever and weight loss can accompany active joint disease.",
+    "Long-standing disease may cause ulnar deviation, swan-neck or boutonniere deformities.",
+    "Cervical spine involvement can cause neck pain and, rarely, cord compression."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about joint pain, stiffness duration, swelling pattern and systemic symptoms. Examine all joints for swelling, warmth, tenderness and deformity.",
+   "b": [
+    "Record which joints are affected, whether symptoms are symmetrical, and how long morning stiffness lasts.",
+    "Ask about fatigue, fevers, weight loss and morning stiffness lasting more than one hour.",
+    "Inspect hands for swelling, rheumatoid nodules and deformities such as ulnar deviation.",
+    "Feel each joint for warmth, tenderness, boggy synovial thickening and fluid.",
+    "Check range of motion in wrists, metacarpophalangeal joints, proximal interphalangeal joints and feet.",
+    "Examine the cervical spine for neck movement limitation and neurological signs if needed."
    ],
    "t": [
     {
-     "a": "RF assay",
-     "b": "Does the patient have circulating anti‑IgG antibodies? Positive result suggests autoimmune disease; negative does not exclude RA."
+     "a": "Rheumatoid factor",
+     "b": "Supports rheumatoid arthritis; positive in many patients but not specific alone."
     },
     {
-     "a": "Anti‑CCP (anti‑cyclic citrullinated peptide)",
-     "b": "Is there a more specific marker for RA? Positive anti‑CCP with RF increases likelihood of erosive disease."
+     "a": "Anti-CCP antibody",
+     "b": "More specific for rheumatoid arthritis; high titres suggest more erosive disease."
     },
     {
-     "a": "ANA test",
-     "b": "Is there systemic lupus or other connective‑tissue disease? Negative ANA with positive RF leans toward RA."
+     "a": "Erythrocyte sedimentation rate and C-reactive protein",
+     "b": "Measure inflammation; often raised in active rheumatoid arthritis."
+    },
+    {
+     "a": "Plain X-ray of hands and feet",
+     "b": "Shows joint-space erosions and periarticular osteopenia in established disease."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "RA severity is staged by joint damage (radiographs) and functional status (DAS28, HAQ). High RF titres correlate with more aggressive disease and erosions.",
+   "h": "Investigations and how to read them",
+   "p": "Rheumatoid factor (RF) is an autoantibody directed against the Fc portion of IgG. It supports a rheumatoid arthritis workup but is non‑specific.",
    "b": [
-    "RF titre >3× upper limit predicts rapid radiographic progression."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "RF can arise from several conditions; the most common is rheumatoid arthritis, followed by chronic infections and other autoimmune disorders.",
-   "b": [
-    "Rheumatoid arthritis – primary autoimmune cause.",
-    "Chronic hepatitis C – immune complex formation.",
-    "HIV infection – polyclonal B‑cell activation.",
-    "Tuberculosis – chronic antigenic stimulation (relevant in low‑resource settings).",
-    "Other autoimmune diseases (Sjogren’s, systemic sclerosis)."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients with RF‑positive RA present with symmetric polyarthritis of small joints, morning stiffness >1 hour, and possible rheumatoid nodules.",
-   "b": [
-    "Swollen, tender metacarpophalangeal and proximal interphalangeal joints.",
-    "Morning stiffness improving with activity.",
-    "Systemic features: fatigue, low‑grade fever."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Beyond RF, a combination of serology, imaging, and functional scores confirms diagnosis and guides treatment.",
-   "b": [
-    "X‑ray of hands/feet for erosions.",
-    "Ultrasound or MRI to detect early synovitis.",
-    "Baseline CBC, liver/kidney function before therapy."
+    "RF is an IgM autoantibody against the Fc region of IgG",
+    "Positive RF in >70% of established RA cases but appears in other conditions",
+    "High titre (often >1:80 or > upper limit of normal) correlates with more erosive disease",
+    "RF may be present in healthy elderly persons and chronic infections",
+    "Anti‑CCP is more specific for RA and appears earlier in disease course",
+    "A positive RF with compatible clinical picture supports RA diagnosis"
    ],
    "t": [
     {
-     "a": "Joint radiography",
-     "b": "Are there erosions or joint space narrowing? Positive findings confirm structural damage and stage disease."
+     "a": "Rheumatoid factor (RF) IgM assay",
+     "b": "Presence of rheumatoid factor; positive in many RA patients but also in other diseases; high titres suggest severe disease"
     },
     {
-     "a": "Ultrasound Doppler",
-     "b": "Is there active synovitis? Detects inflammation when X‑ray is normal."
-    },
-    {
-     "a": "CBC, LFT, renal panel",
-     "b": "Are baseline organ functions safe for DMARDs? Abnormal results may limit drug choices."
+     "a": "Anti‑CCP antibody test",
+     "b": "Presence of anti‑citrullinated peptide antibodies; highly specific for RA, useful for early diagnosis"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled RF‑positive RA can lead to irreversible joint destruction, cardiovascular disease, and extra‑articular manifestations.",
+   "h": "Differential diagnosis",
+   "p": "When RF is positive, consider other autoimmune conditions, chronic infections, and mimics of rheumatoid arthritis before confirming a diagnosis.",
    "b": [
-    "Rapidly progressive erosive arthritis.",
-    "Seropositive RA increases risk of myocardial infarction.",
-    "Rheumatoid nodules, pulmonary fibrosis, vasculitis."
+    "Systemic lupus erythematosus may produce false‑positive RF",
+    "Sjögren’s syndrome frequently associates with positive RF",
+    "Chronic infections such as hepatitis C can elevate RF titres",
+    "Polymyalgia rheumatica mimics RA but typically RF negative",
+    "Osteoarthritis never produces positive RF",
+    "Viral arthritides (e.g., parvovirus B19, rubella) may transiently raise RF"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first; for RA, start disease‑modifying antirheumatic drugs (DMARDs) and consider biologics if response is inadequate.",
+   "h": "Classification criteria and disease activity",
+   "p": "The 2010 ACR/EULAR criteria combine clinical, laboratory and imaging features to classify RA; disease activity is scored using validated tools.",
    "b": [
-    "Methotrexate – first‑line DMARD; reduces immune activation.",
-    "Sulfasalazine or leflunomide – alternatives when methotrexate contraindicated.",
-    "TNF‑α inhibitors (e.g., etanercept) – for refractory disease; avoid in active infection.",
-    "Short‑course NSAIDs or low‑dose steroids for symptom control."
+    "2010 ACR/EULAR criteria score joint involvement, serology, acute phase reactants and symptom duration",
+    "RF or anti‑CCP positivity contributes 2 points to the classification score",
+    "Disease activity assessed with DAS28‑CRP or DAS28‑ESR score",
+    "DAS28 > 5.1 indicates high disease activity; ≤ 3.2 indicates remission",
+    "Clinical disease activity index (CDAI) provides simple score without lab dependency",
+    "Radiographic scoring (Sharp/van der Heijde) monitors erosive progression"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring of disease activity, drug toxicity, and comorbidities is essential.",
+   "h": "Management, step by step",
+   "p": "RA management aims to control inflammation, prevent joint damage and maintain function; treatment escalates based on disease activity and patient factors.",
    "b": [
-    "Assess DAS28 every 3–6 months.",
-    "Screen for cardiovascular risk annually.",
-    "Vaccinate against influenza and pneumococcus."
+    "First‑line therapy is methotrexate unless contraindicated",
+    "Hydroxychloroquine or sulfasalazine added for moderate disease",
+    "Corticosteroids bridge high disease activity until DMARDs take effect",
+    "Biologic agents (e.g., anti‑TNF) reserved for inadequate response to conventional DMARDs",
+    "Regular monitoring for infection, liver function and blood counts essential",
+    "Physical therapy and joint protection strategies complement pharmacotherapy"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that can also show positive RF or similar joint symptoms.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Rheumatoid factor is an autoantibody, not a drug. Treatment targets rheumatoid arthritis, the disease most often linked to high rheumatoid factor. Drugs reduce inflammation and slow joint damage.",
    "b": [
-    "Systemic lupus erythematosus – often ANA positive, low RF.",
-    "Psoriatic arthritis – asymmetric, skin lesions, usually RF negative.",
-    "Parvovirus B19 infection – acute symmetric arthritis, transient RF."
+    "Methotrexate blocks folate-dependent enzymes, slowing immune cell proliferation; given weekly, not daily.",
+    "Hydroxychloroquine accumulates in lysosomes and interferes with antigen processing and toll-like receptor signalling.",
+    "Sulfasalazine splits into sulfapyridine and 5-aminosalicylic acid, with anti-inflammatory and immunomodulatory effects.",
+    "TNF inhibitors bind tumour necrosis factor and reduce inflammatory signalling; given by injection or infusion.",
+    "Glucocorticoids bind intracellular receptors and suppress multiple inflammatory genes; short-term bridging use.",
+    "NSAIDs inhibit cyclo-oxygenase and reduce prostaglandin-mediated pain and inflammation; symptom control only."
+   ],
+   "t": [
+    {
+     "a": "Full blood count and liver tests",
+     "b": "Monitor methotrexate for marrow suppression and hepatotoxicity."
+    },
+    {
+     "a": "Eye examination",
+     "b": "Screen hydroxychloroquine users for retinopathy."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "RF may be falsely positive or negative, leading to diagnostic errors.",
+   "h": "Complications and red flags",
+   "p": "High rheumatoid factor usually reflects rheumatoid arthritis, which can damage joints and organs. Early recognition of severe features guides urgent referral. Untreated disease causes deformity and disability.",
    "b": [
-    "Low‑titer RF in healthy older adults can be misinterpreted as disease.",
-    "Early RA may have negative RF; rely on clinical picture and anti‑CCP.",
-    "Chronic infections (HCV) can produce high RF without arthritis."
+    "Persistent synovitis erodes cartilage and bone, causing joint deformity and loss of function.",
+    "Rheumatoid nodules form under skin, often over pressure points such as elbows.",
+    "Felty syndrome combines rheumatoid arthritis, splenomegaly and neutropenia with infection risk.",
+    "Lung involvement may cause interstitial lung disease or pleural effusion.",
+    "Vasculitis can damage skin, nerves and other organs.",
+    "Red flags: rapidly worsening joint pain, new fever, weight loss, breathlessness, numbness or foot drop."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Drug safety and disease expression vary by age, pregnancy, infection and organ function. Individualise treatment and avoid teratogenic or toxic drugs where possible.",
+   "b": [
+    "Pregnancy: avoid methotrexate and leflunomide; stop before conception because both are teratogenic.",
+    "Breastfeeding: hydroxychloroquine and sulfasalazine are generally compatible; methotrexate is not.",
+    "Children: juvenile idiopathic arthritis is managed by specialists; methotrexate needs careful monitoring.",
+    "Older people: higher risk of infection, renal impairment and drug toxicity; start cautiously.",
+    "Kidney disease: adjust or avoid renally cleared drugs such as methotrexate and NSAIDs.",
+    "Liver disease: avoid methotrexate and monitor closely if other hepatotoxic drugs are used."
+   ],
+   "t": [
+    {
+     "a": "HIV testing",
+     "b": "HIV can cause false-positive rheumatoid factor and must be considered in positive results."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Rheumatoid factor itself cannot be prevented, but early treatment of rheumatoid arthritis improves outcomes. Regular monitoring detects toxicity and disease activity. Vaccination reduces infection risk during immunosuppression.",
+   "b": [
+    "Primary prevention: smoking cessation lowers rheumatoid arthritis risk in susceptible people.",
+    "Secondary prevention: early referral and treatment reduce joint erosion and disability.",
+    "Tertiary prevention: physiotherapy, occupational therapy and joint protection preserve function.",
+    "Vaccination: give pneumococcal and influenza vaccines before or during immunosuppression as appropriate.",
+    "Follow-up: assess joint counts, acute-phase markers and drug toxicity at regular clinic visits.",
+    "Prognosis: high rheumatoid factor or anti-CCP often predicts more erosive and severe disease."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe joint swelling, fever, or inability to move a limb – possible septic arthritis; new chest pain or shortness of breath in RA – risk of pulmonary involvement."
+  "Sudden severe joint swelling with fever",
+  "New shortness of breath or chest pain",
+  "Signs of stroke or heart attack"
  ],
  "faq": [
   {
-   "q": "Is a positive RF enough to diagnose rheumatoid arthritis?",
-   "a": "No; RF must be combined with clinical findings and preferably anti‑CCP positivity."
+   "q": "What is rheumatoid factor?",
+   "a": "An autoantibody against the Fc portion of IgG, often IgM, used as a serologic marker for rheumatoid arthritis and other conditions."
   },
   {
-   "q": "Why can hepatitis C cause a high RF?",
-   "a": "Chronic viral antigenemia stimulates B‑cells to produce IgM RF, forming cryoglobulin complexes."
+   "q": "Is a positive rheumatoid factor diagnostic of rheumatoid arthritis?",
+   "a": "No, it can be positive in other autoimmune diseases, infections, and healthy individuals; diagnosis requires clinical criteria."
   },
   {
-   "q": "Can RF be negative in established RA?",
-   "a": "Yes; up to 20 % of RA patients are seronegative, especially early disease."
+   "q": "Can rheumatoid factor be negative in rheumatoid arthritis?",
+   "a": "Yes, seronegative rheumatoid arthritis exists; diagnosis is based on clinical features and anti-CCP antibodies."
   }
  ],
  "exam": [
-  "Explain how RF contributes to joint damage in rheumatoid arthritis.",
-  "List three non‑RA conditions that can cause a positive RF and how you would differentiate them.",
-  "Interpret a patient with RF 150 IU/mL, anti‑CCP positive, and erosions on X‑ray."
+  "How do you differentiate rheumatoid arthritis from other causes of symmetrical polyarthritis? — Key features include morning stiffness >1 hour, symmetrical small joint involvement, radiographic erosions, and serology (rheumatoid factor or anti-CCP).",
+  "Which autoantibody is more specific for rheumatoid arthritis: rheumatoid factor or anti-CCP? — Anti-CCP is more specific and can be positive in seronegative rheumatoid arthritis; rheumatoid factor is less specific.",
+  "A patient presents with symmetrical hand swelling and morning stiffness. What is the next step in investigation? — Order rheumatoid factor and anti-CCP, request X-rays of hands and feet to look for erosions, and assess functional impairment.",
+  "Why are rheumatoid factor and anti-CCP important in the prognosis of rheumatoid arthritis? — High titres, especially anti-CCP, are associated with more severe erosive disease and extra-articular manifestations.",
+  "What extra-articular features are associated with positive rheumatoid factor? — Rheumatoid nodules, Sjogren's syndrome, vasculitis, interstitial lung disease, and amyloidosis.",
+  "A patient with known rheumatoid arthritis develops new shortness of breath. What should you exclude? — Rheumatoid arthritis-associated interstitial lung disease and infection, particularly if on immunosuppressive therapy.",
+  "How does the presence of rheumatoid nodules influence the classification or management of rheumatoid arthritis? — Rheumatoid nodules are a classification criterion and may indicate more severe disease, often warranting more aggressive therapy.",
+  "What is the significance of a negative rheumatoid factor with positive anti-CCP in a patient with arthritis? — It suggests seronegative rheumatoid arthritis; these patients still have a high likelihood of erosive disease and require similar management.",
+  "Describe the role of imaging in the assessment of a patient with suspected rheumatoid arthritis. — X-rays assess for erosions and joint space narrowing; ultrasound or MRI can detect early synovitis and tenosynovitis.",
+  "A patient presents with arthritis and positive rheumatoid factor but no erosions on X-ray. What is the likely diagnosis? — Early rheumatoid arthritis or undifferentiated arthritis; close monitoring and repeat imaging are required.",
+  "Why is it important to rule out other causes of inflammatory arthritis when rheumatoid factor is positive? — Positive rheumatoid factor occurs in many conditions including infections, other autoimmune diseases, and healthy individuals; misdiagnosis can lead to inappropriate treatment."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32‑year‑old woman presents with symmetrical morning stiffness lasting 2 h and swollen metacarpophalangeal joints. Which laboratory finding best supports a diagnosis of rheumatoid arthritis?",
+   "o": [
+    "Positive rheumatoid factor with a titre >250 IU/mL",
+    "Elevated serum creatinine",
+    "Positive ANA with speckled pattern",
+    "Low serum uric acid",
+    "Negative rheumatoid factor"
+   ],
+   "a": 0,
+   "e": "A titre >250 IU/mL of rheumatoid factor is strongly associated with RA. ANA and low uric acid are not specific; negative RF does not exclude RA."
+  },
+  {
+   "q": "In a patient with suspected rheumatoid arthritis, which imaging modality is most useful for early detection of joint erosions?",
+   "o": [
+    "Plain radiography of hands and feet",
+    "Ultrasound of the wrist",
+    "MRI of the knee",
+    "CT scan of the elbow",
+    "X‑ray of the spine"
+   ],
+   "a": 0,
+   "e": "Plain radiographs are the standard first‑line imaging for erosions in RA. Ultrasound and MRI are more sensitive but not first‑line in low‑resource settings."
+  },
+  {
+   "q": "A 45‑year‑old man with chronic cough and weight loss is found to have a high rheumatoid factor titre. Which of the following is the most likely explanation for the positive RF?",
+   "o": [
+    "Co‑existing rheumatoid arthritis",
+    "Infection with Mycobacterium tuberculosis",
+    "Chronic hepatitis B infection",
+    "Recent influenza vaccination",
+    "Autoimmune hepatitis"
+   ],
+   "a": 2,
+   "e": "Chronic hepatitis B can cause a false‑positive RF. RA, TB, influenza vaccine, and autoimmune hepatitis are less likely to produce high RF."
+  },
+  {
+   "q": "Which of the following best describes the pathogenesis of rheumatoid factor?",
+   "o": [
+    "Autoantibody against the Fc portion of IgG",
+    "Autoantibody against type II collagen",
+    "Autoantibody against citrullinated peptides",
+    "Autoantibody against joint cartilage proteoglycans",
+    "Autoantibody against rheumatoid nodules"
+   ],
+   "a": 0,
+   "e": "RF is an IgM (or IgA) antibody directed against the Fc region of IgG. The other options describe different autoantibodies."
+  },
+  {
+   "q": "A patient with rheumatoid arthritis has a rheumatoid factor titre of 300 IU/mL. Which clinical feature is most strongly associated with such a high titre?",
+   "o": [
+    "Severe extra‑articular disease such as vasculitis",
+    "Rapidly progressive renal failure",
+    "Severe osteoarthritis of the hips",
+    "Acute gouty arthritis",
+    "Chronic sinusitis"
+   ],
+   "a": 0,
+   "e": "High RF titres correlate with severe extra‑articular manifestations, notably vasculitis. The other conditions are not linked to RF level."
+  },
+  {
+   "q": "During a ward round, a nurse notes that a patient with rheumatoid arthritis has a positive rheumatoid factor but no erosions on X‑ray. Which statement is most accurate?",
+   "o": [
+    "The patient is unlikely to develop erosions later",
+    "The patient may still progress to erosive disease",
+    "The patient has a different disease entirely",
+    "The rheumatoid factor is a false positive",
+    "The patient should be treated with steroids immediately"
+   ],
+   "a": 1,
+   "e": "A positive RF without current erosions does not exclude future erosive disease; progression can still occur. The other options are incorrect or premature."
+  },
+  {
+   "q": "A 52-year-old woman has symmetrical small-joint pain and morning stiffness lasting over one hour. Rheumatoid factor is positive. Which statement best describes rheumatoid factor?",
+   "o": [
+    "It is an antibody against citrullinated peptides",
+    "It is an antibody against the Fc portion of IgG",
+    "It is diagnostic of rheumatoid arthritis by itself",
+    "It is always negative in rheumatoid arthritis",
+    "It is only found in systemic lupus erythematosus"
+   ],
+   "a": 1,
+   "e": "Rheumatoid factor is an autoantibody, usually IgM, directed against the Fc portion of IgG. Anti-CCP targets citrullinated peptides. RF is not diagnostic alone because it occurs in other diseases and some healthy people."
+  },
+  {
+   "q": "A patient with positive rheumatoid factor asks what a high titre suggests. What is the best answer?",
+   "o": [
+    "It confirms rheumatoid arthritis",
+    "It suggests more severe disease",
+    "It excludes infection",
+    "It means the disease will resolve",
+    "It indicates drug allergy"
+   ],
+   "a": 1,
+   "e": "High rheumatoid factor titres are associated with more severe rheumatoid arthritis, but RF positivity alone does not confirm the diagnosis because it occurs in other conditions and healthy people."
+  },
+  {
+   "q": "Which patient group should be considered when rheumatoid factor is positive in a person with joint symptoms?",
+   "o": [
+    "Only elderly men",
+    "Only children",
+    "People with other autoimmune or chronic infections",
+    "Only people with rash",
+    "Only people travelling abroad"
+   ],
+   "a": 2,
+   "e": "Rheumatoid factor can be positive in other autoimmune diseases and some chronic infections, so the clinical context and special groups must be considered before diagnosing rheumatoid arthritis."
+  },
+  {
+   "q": "A patient with rheumatoid arthritis develops new shortness of breath. Which complication should be considered?",
+   "o": [
+    "Pulmonary involvement",
+    "Simple viral cold",
+    "Gastroenteritis",
+    "Urinary tract infection",
+    "Skin allergy"
+   ],
+   "a": 0,
+   "e": "Rheumatoid arthritis can cause lung complications such as interstitial lung disease or pleural disease. New breathlessness warrants assessment rather than assuming a minor infection."
+  },
+  {
+   "q": "A patient with suspected rheumatoid arthritis has positive rheumatoid factor and anti-CCP. Which finding supports erosive disease?",
+   "o": [
+    "Joint erosions on X-ray",
+    "Rash after sun exposure",
+    "Positive MSU crystals in joint fluid",
+    "High blood glucose",
+    "Low blood pressure"
+   ],
+   "a": 0,
+   "e": "X-ray erosions support erosive rheumatoid disease. Photosensitive rash suggests lupus, MSU crystals indicate gout, and glucose or blood pressure are not joint erosive markers."
+  },
+  {
+   "q": "A clinician orders rheumatoid factor as part of cause-finding in a patient with chronic respiratory symptoms. Which condition in the standard list is associated with this test?",
+   "o": [
+    "Bronchiectasis work-up",
+    "Acute ankle sprain",
+    "Simple tension headache",
+    "Uncomplicated skin boil",
+    "Mild iron deficiency"
+   ],
+   "a": 0,
+   "e": "Rheumatoid factor is included in cause-finding for conditions such as bronchiectasis alongside HIV testing, immunoglobulins, cystic fibrosis testing, ciliary function, nasal nitric oxide, Aspergillus serology and alpha-1 antitrypsin."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What does a positive rheumatoid factor test indicate?",
+   "marks": 5,
+   "answer": "A positive rheumatoid factor test indicates the presence of autoantibodies against the Fc portion of IgG. It supports diagnosis of rheumatoid arthritis but occurs in many other conditions and healthy individuals; high titres suggest more severe disease."
+  },
+  {
+   "q": "List two clinical features that help differentiate rheumatoid arthritis from other causes of arthritis.",
+   "marks": 5,
+   "answer": "Symmetrical small-joint involvement and morning stiffness lasting more than one hour are key features differentiating rheumatoid arthritis from other arthritides."
+  },
+  {
+   "q": "What is the significance of rheumatoid factor positivity in disease prognosis?",
+   "marks": 5,
+   "answer": "High titres of rheumatoid factor are associated with more severe disease, greater joint erosion, and extra-articular manifestations, indicating a worse prognosis requiring aggressive management."
+  },
+  {
+   "q": "Describe the role of anti-CCP antibodies in rheumatoid arthritis diagnosis.",
+   "marks": 5,
+   "answer": "Anti-CCP antibodies are highly specific for rheumatoid arthritis and often appear before clinical symptoms. Their presence, especially with rheumatoid factor, confirms diagnosis and predicts erosive disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Rheumatoid Factor in Clinical Practice",
+   "marks": 20,
+   "answer": "**Definition and Pathogenesis** (5 marks) Rheumatoid factor (RF) is an immunoglobulin M (or IgA) autoantibody directed against the Fc portion of IgG. It forms immune complexes that deposit in joints and tissues, driving inflammation and tissue damage in rheumatoid arthritis and other conditions. **Clinical Features** (5 marks) RF-positive patients typically present with symmetrical polyarthritis, prolonged morning stiffness exceeding one hour, and rheumatoid nodules. Systemic features may include fatigue and low-grade fever. Extra-articular manifestations such as rheumatoid nodules, Sjogren's syndrome, and vasculitis correlate with higher RF titres. **Investigations** (5 marks) Diagnosis relies on serologic confirmation of RF or anti-CCP antibodies. RF is detected via latex agglutination or immunoassay. Anti-CCP offers higher specificity. Radiographs assess erosive changes. Additional tests exclude mimics and evaluate organ involvement. **Management** (5 marks) Treatment targets symptom control and disease modification. Disease-modifying antirheumatic drugs (DMARDs), particularly methotrexate, are first-line. Biologics reserved for refractory disease. Supportive care includes physiotherapy and analgesics. RF titre monitoring guides therapy intensity. **Complications** (5 marks) Untreated high-titre RF disease leads to progressive joint destruction, deformity, and functional loss. Increased cardiovascular risk, pulmonary fibrosis, and lymphoma incidence are documented complications. Early aggressive treatment improves long-term outcomes."
+  }
  ],
  "related": [
-  "Anti‑CCP antibodies",
-  "Rheumatoid arthritis",
-  "Cryoglobulinemia",
-  "Hepatitis C infection",
   "Systemic lupus erythematosus",
+  "Sjögren's syndrome",
+  "Systemic sclerosis",
   "Psoriatic arthritis",
-  "Joint imaging modalities",
-  "DMARD therapy"
+  "Reactive arthritis",
+  "Ankylosing spondylitis",
+  "Vasculitis",
+  "Interstitial lung disease"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

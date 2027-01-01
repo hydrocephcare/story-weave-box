@@ -1,152 +1,461 @@
 {
  "medical": true,
+ "clinicalScope": "Bronchial asthma in children and adults presenting to East African hospitals.",
+ "title": "Bronchial Asthma",
  "subject": "Medicine",
- "summary": "Bronchial asthma is a reversible airway disease marked by episodic bronchoconstriction, inflammation, and hyperresponsiveness. Symptoms flare with triggers and improve with bronchodilators. Management focuses on trigger avoidance, inhaled therapy, and monitoring.",
+ "summary": "Bronchial asthma is a long-term lung condition where the airways become inflamed and narrow, causing wheezing, coughing and breathlessness that come and go. Technically, it is a chronic inflammatory airway disease with variable respiratory symptoms and variable expiratory airflow limitation.",
  "aka": [
-  "Asthma",
-  "Bronchial asthma"
+  "Bronchial asthma",
+  "Asthma"
+ ],
+ "glance": [
+  {
+   "a": "Core feature",
+   "b": "Variable expiratory airflow limitation with airway inflammation."
+  },
+  {
+   "a": "Key test",
+   "b": "Spirometry showing reversible obstruction after bronchodilator."
+  },
+  {
+   "a": "Classic sign",
+   "b": "Bilateral expiratory wheeze with prolonged expiration."
+  },
+  {
+   "a": "First-line control",
+   "b": "Regular inhaled anti-inflammatory therapy plus reliever inhaler."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Asthma is defined by variable airflow limitation that improves with bronchodilators or spontaneously. Diagnosis combines history, peak flow variability, and response to treatment.",
+   "h": "Definition and classification",
+   "p": "Bronchial asthma is a chronic inflammatory airway disease characterised by variable respiratory symptoms and variable expiratory airflow limitation. Airflow limitation is often reversible, either spontaneously or with treatment.",
    "b": [
-    "Variable wheeze, cough, dyspnea",
-    "Exacerbations triggered by allergens, exercise, cold air"
-   ],
+    "Symptoms include wheeze, shortness of breath, chest tightness and cough that vary over time.",
+    "Airflow limitation varies in intensity and may be worse at night or early morning.",
+    "Symptoms and obstruction often improve with bronchodilator treatment or avoid triggers.",
+    "Classification by symptom frequency and severity: intermittent, mild persistent, moderate persistent, severe persistent.",
+    "Severity is assessed by symptom control, exacerbation risk and lung function when available.",
+    "It is not a single disease but a syndrome with different triggers and inflammatory patterns."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Asthma affects children and adults worldwide and is a common cause of wheezing illness in East African outpatient and emergency departments. Exact regional figures vary and are not stated here.",
+   "b": [
+    "It occurs in both high-income and low-resource settings, including Kenya, Uganda and Tanzania.",
+    "Childhood asthma is common; adult-onset asthma also occurs, often after childhood symptoms.",
+    "Urban and rural populations are both affected, with different allergen and pollution exposures.",
+    "Family history of asthma or atopy increases the likelihood of developing the disease.",
+    "Poor access to inhaled medicines contributes to preventable morbidity and mortality in low-resource hospitals.",
+    "It is not infectious and does not spread from person to person."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Asthma arises from a combination of genetic susceptibility and environmental exposures that drive airway inflammation. No single cause explains all cases.",
+   "b": [
+    "Personal or family history of atopy, including eczema and allergic rhinitis, is a major risk factor.",
+    "Exposure to indoor smoke from biomass cooking fuels is an important risk in low-resource homes.",
+    "Outdoor air pollution and occupational dusts or fumes can provoke or worsen symptoms.",
+    "Viral respiratory infections in early life may contribute to asthma development.",
+    "Allergen exposure such as house dust mite, pollen or cockroach can trigger symptoms in sensitised people.",
+    "Some medicines, including aspirin and other NSAIDs, can trigger bronchospasm in susceptible patients."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Genetic and environmental factors cause chronic airway inflammation, leading to airway narrowing and symptoms. The process is reversible between attacks but may become persistent.",
+   "b": [
+    "Allergen or irritant exposure activates immune cells in the airway wall.",
+    "Inflammatory mediators cause oedema, mucus plugging and smooth muscle contraction.",
+    "Airway smooth muscle contracts, producing expiratory wheeze and prolonged expiration.",
+    "Airway hyperresponsiveness develops, so mild triggers cause exaggerated narrowing.",
+    "Expiratory airflow limitation is measured by reduced peak expiratory flow or spirometry.",
+    "Reversibility after bronchodilator confirms asthma and distinguishes it from fixed obstruction."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Bronchial asthma is a chronic inflammatory disease of the airways. It causes variable narrowing of the breathing tubes due to swelling, mucus and muscle spasm.",
+   "b": [
+    "Lungs and bronchi are the organs affected; upper airways are not the main site.",
+    "Grossly the lungs may show overinflation and thick mucus plugs in small bronchi.",
+    "Microscopically there is eosinophil infiltration, thickened basement membrane and increased smooth muscle.",
+    "Mast cells, T lymphocytes and eosinophils drive airway inflammation.",
+    "Airway remodelling causes permanent thickening in long-standing severe disease.",
+    "Airway hyperresponsiveness means bronchi narrow too easily in response to triggers."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients have episodic wheeze, breathlessness, chest tightness and cough, often worse at night or early morning. Symptoms vary over time and improve with bronchodilator treatment.",
+   "b": [
+    "Wheeze is a high-pitched whistling sound heard mainly when breathing out.",
+    "Cough may be the only symptom, especially in cough-variant asthma.",
+    "Symptoms often worsen at night, with exercise, cold air, dust or smoke.",
+    "Attacks range from mild wheeze to severe breathlessness with inability to speak in sentences.",
+    "Between attacks the chest examination may be completely normal.",
+    "Severe attacks show rapid breathing, use of neck muscles and quiet breath sounds due to poor air entry."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about symptom pattern, triggers, night waking, reliever use and family history of allergy or asthma. Examine the chest during symptoms and between attacks.",
+   "b": [
+    "Note seasonal or allergen triggers such as pollen, dust, animal dander or tobacco smoke.",
+    "Ask how many nights per week symptoms wake the patient and how often reliever is needed.",
+    "Inspect for increased work of breathing, chest hyperinflation and use of accessory muscles.",
+    "Percussion is resonant or hyperresonant; breath sounds are bilaterally reduced in severe attack.",
+    "Auscultation reveals polyphonic expiratory wheeze, often loudest over all lung fields.",
+    "Look for signs of atopy such as allergic rhinitis or eczema."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Spirometry confirms reversible airflow limitation; peak flow monitors variability and severity. Chest X-ray is usually normal but excludes other causes.",
    "t": [
     {
      "a": "Spirometry",
-     "b": "Measures FEV1 and FVC; a reversible drop >12% after bronchodilator confirms asthma."
+     "b": "Answers whether airflow obstruction is reversible. FEV1 increases by 12 percent or more and 200 millilitres or more after bronchodilator supports asthma."
     },
     {
-     "a": "Peak expiratory flow variability",
-     "b": "Daily peak flow variation >20% indicates uncontrolled asthma."
+     "a": "Peak expiratory flow",
+     "b": "Answers diurnal variability. Variability of 20 percent or more supports asthma; compare morning and evening readings."
     },
     {
-     "a": "Methacholine challenge",
-     "b": "Positive if FEV1 falls 20% at low concentration; used when spirometry is normal but suspicion remains."
+     "a": "Chest X-ray",
+     "b": "Answers whether another cause explains symptoms. Usually normal or hyperinflated; infiltrates suggest pneumonia or other diagnosis."
+    },
+    {
+     "a": "Fractional exhaled nitric oxide",
+     "b": "Answers whether eosinophilic airway inflammation is likely. Raised levels support asthma but are not universally available."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Answers whether eosinophilia is present. Peripheral blood eosinophils may be raised in allergic asthma."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Bronchial asthma causes episodic wheeze, cough and breathlessness with reversible airflow limitation. Other conditions can mimic these symptoms and must be excluded.",
+   "b": [
+    "Chronic obstructive pulmonary disease: persistent airflow limitation, usually older smokers, less reversibility than asthma.",
+    "Bronchiectasis: chronic productive cough with recurrent infections and fixed airway dilation on imaging.",
+    "Foreign body aspiration: sudden choking episode, unilateral wheeze or reduced air entry, often in children.",
+    "Pulmonary tuberculosis: chronic cough, weight loss, night sweats and positive sputum tests in endemic areas.",
+    "Left heart failure: nocturnal wheeze with orthopnoea, crackles and raised jugular venous pressure.",
+    "Vocal cord dysfunction: inspiratory stridor, normal spirometry between episodes and poor response to bronchodilators."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by symptom frequency and lung function, guiding treatment intensity.",
+   "p": "Asthma severity is based on symptom frequency, night waking, reliever use and lung function between attacks. This guides stepwise controller treatment.",
    "b": [
-    "Intermittent",
-    "Mild persistent",
-    "Moderate persistent",
-    "Severe persistent"
+    "Intermittent: symptoms less than once a week, no night waking, normal lung function between attacks.",
+    "Mild persistent: symptoms more than once a week but less than daily, minor limitation of activity.",
+    "Moderate persistent: daily symptoms, night waking more than once a week, some activity limitation.",
+    "Severe persistent: continual symptoms, frequent night waking, frequent reliever use and marked activity limitation.",
+    "Exacerbation severity: assess speech, respiratory rate, accessory muscle use, pulse and oxygen saturation.",
+    "Peak expiratory flow below personal best helps grade exacerbation severity and response to treatment."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management combines trigger avoidance, regular controller therapy and reliever inhalers for symptoms. Severe attacks need urgent oxygen, bronchodilators and early escalation.",
+   "b": [
+    "Identify and avoid triggers such as smoke, dust, pollen, cold air and known allergens.",
+    "Use inhaled short-acting beta-agonist as reliever for acute symptoms.",
+    "Start low-dose inhaled corticosteroid as controller for persistent asthma.",
+    "Add long-acting beta-agonist if control remains inadequate on inhaled corticosteroid alone.",
+    "Give oral corticosteroid for moderate or severe exacerbations.",
+    "Refer patients with frequent attacks or poor inhaler technique for specialist review and education."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Inhaled corticosteroids reduce airway inflammation, while beta-agonists relax airway smooth muscle. Oral corticosteroids treat severe inflammation during exacerbations.",
+   "b": [
+    "Inhaled corticosteroid: inhibits cytokine production and reduces airway inflammation and hyperresponsiveness.",
+    "Short-acting beta-agonist: stimulates beta-2 receptors, causing rapid bronchodilation within minutes.",
+    "Long-acting beta-agonist: prolonged bronchodilation used regularly with inhaled corticosteroid, not alone.",
+    "Oral corticosteroid: systemic anti-inflammatory effect for exacerbations, not for routine long-term control.",
+    "Adverse effects include oral thrush and hoarseness with inhaled steroids, tremor and tachycardia with beta-agonists.",
+    "Monitor inhaler technique, symptom control, peak flow and signs of systemic steroid toxicity."
    ],
-   "t": [
-    {
-     "a": "FEV1 % predicted",
-     "b": "<80% indicates persistent disease; <60% suggests severe."
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Asthma is multifactorial; the most common triggers are allergens and irritants, followed by infections and occupational exposures.",
-   "b": [
-    "Allergic sensitization (dust mites, pollen, animal dander)",
-    "Respiratory viral infections",
-    "Air pollution, tobacco smoke",
-    "Occupational dusts, fumes"
-   ],
-   "t": [
-    {
-     "a": "Skin prick test",
-     "b": "Identifies IgE-mediated allergens; positive results guide avoidance."
-    },
-    {
-     "a": "Serum IgE",
-     "b": "Elevated IgE supports atopy but is not diagnostic alone."
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report episodic wheeze, chest tightness, cough, and shortness of breath, often worse at night or early morning.",
-   "b": [
-    "Wheeze that improves with bronchodilator",
-    "Cough that worsens at night",
-    "Exercise-induced symptoms"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm airflow limitation, assess severity, and rule out mimics.",
    "t": [
     {
      "a": "Spirometry",
-     "b": "Shows reversible obstruction; confirms diagnosis."
+     "b": "shows reversible airflow obstruction; improvement after bronchodilator supports asthma."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Excludes pneumonia, pneumothorax, or structural lung disease."
-    },
-    {
-     "a": "Blood eosinophil count",
-     "b": "Elevated eosinophils suggest allergic phenotype; guides biologic therapy."
-    },
-    {
-     "a": "Fractional exhaled nitric oxide (FeNO)",
-     "b": "High FeNO indicates eosinophilic airway inflammation."
+     "a": "Peak expiratory flow",
+     "b": "diary variability and low values support diagnosis and guide exacerbation severity."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe exacerbations can lead to respiratory failure; chronic disease may cause airway remodeling and fixed obstruction.",
+   "h": "Complications and red flags",
+   "p": "Asthma can cause severe attacks that lower oxygen and strain the heart. Seek urgent care for extreme breathlessness, inability to speak in full sentences, silent chest, drowsiness, or bluish lips.",
    "b": [
-    "Stridor, cyanosis, inability to speak",
-    "Persistent cough with sputum production",
-    "Fixed airflow limitation on spirometry"
-   ],
-   "t": [
-    {
-     "a": "Arterial blood gas",
-     "b": "Detects hypoxia or hypercapnia during severe attacks."
-    }
+    "Status asthmaticus means a severe attack that does not improve with initial bronchodilator therapy and needs emergency care.",
+    "Severe attacks can cause low oxygen, high carbon dioxide, respiratory failure, and rarely cardiac arrest.",
+    "Repeated severe inflammation may lead to fixed airflow limitation over time.",
+    "Red flags include inability to complete sentences, use of neck muscles, silent chest, confusion, and cyanosis.",
+    "Peak expiratory flow below 50 percent of personal best indicates a severe attack.",
+    "Frequent reliever use, night waking, and missed school or work show poor control."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Asthma affects people differently across life stages and with other illnesses. Adjust monitoring and treatment for pregnancy, young children, older adults, organ disease, and HIV.",
+   "b": [
+    "Pregnancy: uncontrolled asthma risks low oxygen for mother and baby; continue controller therapy and monitor closely.",
+    "Breastfeeding: inhaled medicines are generally compatible; avoid stopping controller therapy without review.",
+    "Newborns and children: wheeze may be viral; confirm pattern and reversibility before labelling asthma.",
+    "Older people: distinguish asthma from COPD and heart failure; watch for medication side effects and inhaler technique.",
+    "Kidney disease: dose adjustments may be needed for some oral medicines used in severe attacks.",
+    "Liver disease: use caution with systemic medicines metabolised by the liver and monitor for toxicity.",
+    "HIV: assess for infections that mimic or worsen asthma and check interactions with antiretroviral therapy."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most people with asthma can live normally with trigger avoidance, regular controller treatment, and review. Vaccination and early action reduce attacks and long-term damage.",
+   "b": [
+    "Primary prevention: avoid tobacco smoke, reduce indoor biomass fuel exposure, and limit known allergens where possible.",
+    "Secondary prevention: use inhaled controller therapy regularly, follow a written action plan, and review control at every visit.",
+    "Tertiary prevention: treat attacks early, ensure correct inhaler technique, and refer severe or uncontrolled cases to specialist care.",
+    "Vaccination: offer influenza and pneumococcal vaccines according to local guidelines to reduce respiratory infections.",
+    "Screening: ask about symptoms, night waking, reliever use, and activity limitation at each contact.",
+    "Public health: improve indoor air quality, enforce smoke-free spaces, and ensure reliable access to inhaled medicines in low-resource hospitals."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Stridor or severe wheeze not relieved by rescue inhaler",
+  "Severe shortness of breath at rest",
   "Inability to speak full sentences",
-  "Cyanosis or chest pain",
-  "Rapidly worsening shortness of breath"
+  "Bluish lips or face",
+  "No relief after using reliever inhaler",
+  "Rapid worsening over hours",
+  "Drowsiness or confusion",
+  "Chest tightness that does not improve"
  ],
  "faq": [
   {
-   "q": "Can asthma be cured?",
-   "a": "Asthma is a chronic condition; control is achieved with long‑term therapy, not cure."
+   "q": "What is bronchial asthma?",
+   "a": "A chronic inflammatory airway disease causing variable wheeze, cough, chest tightness and reversible airflow limitation."
   },
   {
-   "q": "What are the main triggers?",
-   "a": "Allergens, viral infections, exercise, cold air, smoke, and occupational irritants."
+   "q": "What triggers asthma attacks?",
+   "a": "Allergens, smoke, cold air, exercise, respiratory infections and strong odours."
   },
   {
-   "q": "Why use inhaled corticosteroids?",
-   "a": "They reduce airway inflammation, the underlying cause of asthma symptoms."
+   "q": "How is asthma diagnosed?",
+   "a": "By episodic respiratory symptoms, wheeze on examination and reversible airflow obstruction on spirometry or peak flow testing."
   }
  ],
  "exam": [
-  "Explain how reversible airflow limitation is demonstrated on spirometry.",
-  "Describe the stepwise approach to asthma management and when to add a long‑acting β2‑agonist.",
-  "List common triggers and explain how they precipitate an asthma attack."
+  "What is the definition of bronchial asthma? — Chronic inflammatory airway disease with variable respiratory symptoms and variable expiratory airflow limitation.",
+  "How does asthma differ from COPD? — Asthma shows variable and often fully reversible airflow limitation; COPD shows persistent, poorly reversible limitation.",
+  "Why are H1 antihistamines not effective in asthma? — Asthma involves multiple mediators beyond histamine, so H1 blockade does not control symptoms.",
+  "What examination findings support asthma? — Bilateral expiratory wheeze, prolonged expiration, normal percussion and no unilateral chest signs.",
+  "What chest X-ray pattern is expected in asthma? — Hyperinflated lungs with no infiltrates and no visible pleural line.",
+  "How is severity classified? — Intermittent, mild persistent, moderate persistent and severe persistent based on symptom frequency and lung function.",
+  "Why avoid beta-blockers in asthma? — They can cause bronchospasm and worsen airflow limitation.",
+  "What indicates an acute severe asthma attack? — Inability to complete sentences, respiratory rate over 30, pulse over 120, peak flow below 50 percent of predicted or best.",
+  "What is the immediate treatment for an exacerbation? — Oxygen to maintain saturation, repeated inhaled short-acting bronchodilator and early systemic corticosteroid.",
+  "When should a patient be admitted? — Poor response to initial bronchodilator, rising carbon dioxide, silent chest, exhaustion or altered consciousness."
+ ],
+ "mcqs": [
+  {
+   "q": "A 25-year-old with acute wheeze and hyperinflation on CXR. Which finding confirms diagnosis?",
+   "o": [
+    "Eosinophilia >5%",
+    "PEF 60% predicted",
+    "Reversible FEV1 obstruction",
+    "Infiltrates on CXR",
+    "SpO2 92% on room air"
+   ],
+   "a": 2,
+   "e": "Reversible airflow obstruction on spirometry is the gold standard diagnostic criterion for asthma. Eosinophilia is nonspecific; CXR hyperinflation supports but does not confirm. Infiltrates suggest infection, not typical asthma."
+  },
+  {
+   "q": "Which sign on examination reliably indicates severe acute asthma?",
+   "o": [
+    "Unilateral decreased air entry",
+    "Silent chest with poor air movement",
+    "Expiratory wheeze only",
+    "Clubbing of fingers",
+    "Fine crackles at lung bases"
+   ],
+   "a": 1,
+   "e": "A silent chest indicates very poor air movement and is a medical emergency. Expiratory wheeze is common in mild disease. Clubbing and crackles suggest chronic disease or other diagnoses, not acute asthma."
+  },
+  {
+   "q": "In a resource-limited setting, which investigation is most useful to assess asthma severity acutely?",
+   "o": [
+    "Serum total IgE",
+    "Peak expiratory flow rate",
+    "Chest CT scan",
+    "Sputum eosinophil count",
+    "Allergen skin testing"
+   ],
+   "a": 1,
+   "e": "Peak flow is practical, cheap, and guides severity assessment. CT, IgE, and sputum studies are not feasible or rapid enough for acute ward assessment in low-resource settings."
+  },
+  {
+   "q": "Which CXR finding would suggest an alternative diagnosis to bronchial asthma?",
+   "o": [
+    "Hyperinflated lungs without pneumothorax",
+    "Bilateral perihilar infiltrates",
+    "Flattened diaphragms",
+    "Increased AP diameter",
+    "No visible pleural line"
+   ],
+   "a": 1,
+   "e": "Perihilar infiltrates suggest infection (e.g., pneumonia) or heart failure, not typical asthma. Asthma CXR typically shows hyperinflation, clear lungs, or normal findings."
+  },
+  {
+   "q": "A patient with known asthma presents with worsening cough. Which feature most suggests an infective exacerbation rather than pure asthma?",
+   "o": [
+    "Peak flow improves 20% after salbutamol",
+    "Fever and purulent sputum",
+    "History of atopy",
+    "Diurnal symptom variation",
+    "No wheeze on auscultation"
+   ],
+   "a": 1,
+   "e": "Fever and purulent sputum indicate infection triggering the asthma. Pure asthma exacerbations typically lack infective signs and respond to bronchodilators alone."
+  },
+  {
+   "q": "A 12-year-old with known asthma presents with sudden worsening of wheeze and breathlessness. On examination, there is bilateral expiratory wheeze and hyperinflation. What is the most appropriate initial management?",
+   "o": [
+    "Inhaled high-dose corticosteroid alone",
+    "Oral systemic corticosteroid",
+    "Inhaled short-acting beta2-agonist",
+    "Subcutaneous adrenaline",
+    "Chest physiotherapy"
+   ],
+   "a": 2,
+   "e": "Inhaled SABA is first-line for acute symptom relief. Systemic corticosteroids are added for moderate-severe exacerbations but are not the single initial step. Adrenaline and chest physiotherapy are not recommended as initial therapy."
+  },
+  {
+   "q": "A patient with acute severe asthma fails to respond to initial bronchodilator therapy. Which finding would most strongly suggest a life-threatening asthma attack?",
+   "o": [
+    "Presence of silent chest",
+    "Persistent wheeze",
+    "Oxygen saturation 95% on room air",
+    "Heart rate 110 bpm",
+    "Ability to speak in full sentences"
+   ],
+   "a": 0,
+   "e": "A silent chest indicates severe airway obstruction with diminished air movement. Persistent wheeze suggests moving air. Silent chest is a red flag for impending respiratory failure."
+  },
+  {
+   "q": "Which sign on chest examination is most indicative of an acute severe asthma exacerbation in a resource-limited setting?",
+   "o": [
+    "Reduced air entry with bilateral wheeze",
+    "Focal decreased breath sounds at the base",
+    "Tachycardia with pulsus paradoxus",
+    "Coarse crackles at both lung bases",
+    "Tracheal deviation to the left"
+   ],
+   "a": 2,
+   "e": "Pulsus paradoxus (>10 mmHg drop in systolic BP during inspiration) is a hallmark of severe airflow obstruction and impending respiratory arrest. The other signs are either non-specific or suggest other diagnoses."
+  },
+  {
+   "q": "A 30-year-old pregnant woman with asthma presents with an acute exacerbation. Which inhaler is considered safest for acute relief?",
+   "o": [
+    "Salbutamol (albuterol) inhaler",
+    "Formoterol inhaler",
+    "Beclomethasone inhaler",
+    "Montelukast tablets",
+    "Ipratropium bromide inhaler"
+   ],
+   "a": 0,
+   "e": "Salbutamol inhalers are the first-line and safest bronchodilators in pregnancy. Formoterol is a long-acting agent. Beclomethasone is a controller. Montelukast requires caution. Ipratropium is second-line."
+  },
+  {
+   "q": "In a patient with acute asthma exacerbation and poor response to initial treatment, which oxygen target saturation is recommended to prevent hypercapnia?",
+   "o": [
+    "80-85%",
+    "88-92%",
+    "93-95%",
+    "96-98%",
+    "100%"
+   ],
+   "a": 1,
+   "e": "In acute exacerbations, the target SpO2 is 88-92% to avoid suppressing the hypoxic drive and retaining CO2. 100% oxygen can worsen outcomes in some COPD-asthma overlap patients."
+  },
+  {
+   "q": "A patient with chronic asthma presents with persistent daytime symptoms three times per week and night-time awakenings once per month. According to GINA guidelines, how should this asthma be classified?",
+   "o": [
+    "Intermittent",
+    "Mild persistent",
+    "Moderate persistent",
+    "Severe persistent",
+    "Exacerbation-prone"
+   ],
+   "a": 1,
+   "e": "Daytime symptoms >2 days/week but not daily, and night-time awakenings >2 times/month classify as mild persistent asthma. Intermittent has symptoms <2 days/week and no night awakenings."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four common triggers of bronchial asthma in low-resource settings.",
+   "marks": 5,
+   "answer": "House dust mites, cockroach allergens, biomass fuel smoke, and cold air are common triggers. Occupational exposures like flour or wood dust may also provoke symptoms."
+  },
+  {
+   "q": "Describe the key pathophysiological changes in bronchial asthma.",
+   "marks": 5,
+   "answer": "Asthma involves chronic airway inflammation, bronchial smooth muscle hypertrophy, and mucus plugging. These cause variable expiratory airflow limitation that is reversible with bronchodilators."
+  },
+  {
+   "q": "What are the WHO steps for stepwise management of chronic asthma?",
+   "marks": 5,
+   "answer": "Step 1: low-dose as-needed SABA. Step 2: low-dose daily ICS. Step 3: low-dose ICS plus as-needed SABA. Step 4: moderate-dose ICS plus as-needed SABA. Step 5: high-dose ICS plus add-on therapy."
+  },
+  {
+   "q": "Identify three red-flag features suggesting alternative diagnosis to asthma.",
+   "marks": 5,
+   "answer": "Persistent fever, unilateral wheeze, and failure to respond to bronchodilators suggest infection, foreign body, or other pathology rather than asthma."
+  },
+  {
+   "q": "Explain the role of peak flow monitoring in asthma assessment.",
+   "marks": 5,
+   "answer": "Peak flow measures expiratory airflow. A variability of 20% or more between readings supports asthma diagnosis. It helps monitor control and detect early exacerbations."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Define bronchial asthma, outline its causes, mechanism, clinical features, investigations, management, and common complications.",
+   "marks": 20,
+   "answer": "**Definition and Diagnosis (4 marks):** Bronchial asthma is a chronic inflammatory airway disease characterised by variable respiratory symptoms (wheeze, cough, dyspnoea) and variable expiratory airflow limitation. Diagnosis is confirmed by variable expiratory airflow obstruction (reversibility with bronchodilator or peak flow variability >20%) and exclusion of other causes. A normal chest X-ray helps exclude alternative diagnoses. **Causes and Risk Factors (4 marks):** The strongest risk factor is a history of atopy, including allergic sensitisation to house dust mites, cockroaches, and pets. Environmental exposures in low-resource settings, such as biomass fuel smoke and indoor air pollution, significantly increase risk. Other causes include occupational exposures (flour, wood dust), respiratory infections, and genetic predisposition. Exercise and cold air are common non-allergic triggers. **Mechanism (4 marks):** Asthma involves chronic airway inflammation with eosinophilic infiltration and mast cell activation. This leads to bronchial smooth muscle hypertrophy, mucus plugging, and increased airway hyperresponsiveness. Triggers cause acute bronchoconstriction, mucosal oedema, and mucus secretion, narrowing the lumen and limiting expiratory airflow. **Clinical Features (4 marks):** Patients present with episodic wheeze, cough (often worse at night or early morning), and dyspnoea. Symptoms are variable and often improve spontaneously or with bronchodilators. On examination, bilateral wheeze is heard. In severe exacerbations, silent chest, use of accessory muscles, and paradoxical pulse may be present. **Investigations (2 marks):** Spirometry is the key investigation, showing reversible obstructive pattern (FEV1/FVC <70% and >12% reversibility with bronchodilator). Peak flow monitoring documents variability. Chest X-ray is usually normal but may show hyperinflation in severe attacks. Blood eosinophils and total IgE may support allergic aetiology. **Management (2 marks):** Management follows stepwise guidelines. Mild intermittent asthma uses as-needed short-acting beta-agonist (SABA). Persistent asthma requires daily inhaled corticosteroid (ICS) plus as-needed SABA. Step-up therapy adds long-acting beta-agonist (LABA) or leukotriene receptor antagonist. In acute exacerbations, oxygen, high-dose inhaled SABA, and systemic corticosteroids are essential. Trigger avoidance is vital. **Complications (2 marks):** Repeated exacerbations cause fixed airflow limitation (airway remodelling). Status asthmaticus is a life-threatening emergency unresponsive to standard bronchodilators. Complications of treatment include corticosteroid side-effects (osteoporosis, diabetes) and oral thrush with inhaled steroids without a spacer."
+  }
  ],
  "related": [
+  "Chronic obstructive pulmonary disease",
   "Allergic rhinitis",
-  "COPD",
+  "Atopy",
   "Bronchiectasis",
   "Pneumonia",
-  "Occupational asthma",
-  "Eosinophilic granulomatosis with polyangiitis"
+  "Pleural effusion",
+  "Peak expiratory flow monitoring",
+  "Inhaler technique"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,193 +1,437 @@
 {
  "medical": true,
+ "clinicalScope": "Congestive cardiac failure in children, where the heart cannot pump enough blood to meet the body's needs.",
  "title": "Paediatric Congestive Cardiac Failure",
  "subject": "Paediatrics",
- "summary": "Paediatric heart failure occurs when cardiac output cannot meet the metabolic demands of the body. In resource-limited settings, it is driven by congenital defects, severe anaemia, and acquired infections like rheumatic heart disease. Prompt recognition relies on bedside signs: tachypnoea, hepatomegaly, gallop rhythm, and cardiomegaly.",
+ "summary": "Congestive cardiac failure means the heart cannot pump enough blood for the body's needs. In children it often results from congenital heart defects, severe anaemia, or acquired heart muscle disease. Fluid backs up into the lungs and body, causing fast breathing, poor feeding, and liver enlargement.",
  "aka": [
-  "Pediatric heart failure",
-  "Decompensated cardiac failure"
+  "Heart failure",
+  "Cardiac failure"
+ ],
+ "glance": [
+  {
+   "a": "Main causes",
+   "b": "Congenital heart disease, severe anaemia, rheumatic heart disease, cardiomyopathies."
+  },
+  {
+   "a": "Key signs",
+   "b": "Tachypnoea, tachycardia, tender hepatomegaly, gallop rhythm, cardiomegaly."
+  },
+  {
+   "a": "Confirmation",
+   "b": "Chest X-ray and echocardiography showing cardiomegaly and poor ventricular function."
+  },
+  {
+   "a": "First-line care",
+   "b": "Treat the underlying cause, oxygen, diuretics for fluid overload, and cardiac medicines as indicated."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A clinical syndrome where the heart cannot pump sufficient blood to support tissue metabolism at normal filling pressures. Bedside clinical diagnosis relies on detecting key signs of systemic and pulmonary congestion.",
+   "h": "Definition and classification",
+   "p": "Congestive cardiac failure is the inability of the heart to maintain cardiac output sufficient for metabolic needs. It may be acute or chronic and is classified by the side of the heart affected.",
    "b": [
-    "Tachypnoea (often with subcostal recession and head nodding in infants)",
-    "Tachycardia out of proportion to fever or crying",
+    "Left-sided failure causes pulmonary congestion with breathlessness and crackles.",
+    "Right-sided failure causes systemic venous congestion with hepatomegaly and oedema.",
+    "Biventricular failure involves both pulmonary and systemic congestion.",
+    "High-output failure occurs when demand exceeds supply, as in severe anaemia.",
+    "Low-output failure results from poor pump function, as in cardiomyopathy.",
+    "Classification by symptoms ranges from asymptomatic to symptoms at rest."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Paediatric heart failure is common in low-resource settings and mainly affects infants and young children. In Kenya and East Africa, congenital heart disease, severe anaemia, and rheumatic heart disease are leading contributors.",
+   "b": [
+    "Infants with congenital heart lesions present early with feeding difficulty and poor growth.",
+    "Severe anaemia causes high-output failure, especially in malaria-endemic areas.",
+    "Rheumatic heart disease affects school-aged children after untreated streptococcal pharyngitis.",
+    "Limited access to echocardiography delays diagnosis in many district hospitals.",
+    "Overcrowding and late presentation increase mortality in low-resource settings.",
+    "Malnutrition worsens outcomes and complicates fluid management."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are divided into structural heart disease, acquired heart muscle disease, and conditions that increase cardiac demand. Risk factors include untreated infections, anaemia, and family history of congenital heart disease.",
+   "b": [
+    "Congenital heart defects such as ventricular septal defect cause volume or pressure overload.",
+    "Rheumatic heart disease damages valves after repeated streptococcal infections.",
+    "Severe anaemia forces the heart to work harder to deliver oxygen.",
+    "Cardiomyopathies weaken the heart muscle from infection, toxins, or inherited disease.",
+    "Kawasaki disease can cause coronary artery aneurysms and subsequent heart failure.",
+    "Congenital rubella syndrome remains a risk where maternal immunisation is low."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "An initial insult reduces pumping efficiency or increases workload, triggering compensatory neurohormonal activation. Over time, these mechanisms worsen congestion and reduce cardiac output.",
+   "b": [
+    "Reduced output activates the renin-angiotensin-aldosterone system, causing sodium and water retention.",
+    "Increased blood volume raises venous pressure and leads to tender hepatomegaly.",
+    "Pulmonary venous congestion causes tachypnoea and basal crackles on auscultation.",
+    "Ventricular dilation produces a third heart sound or gallop rhythm.",
+    "Reduced renal perfusion causes oliguria and further fluid retention.",
+    "Chronic congestion impairs feeding, growth, and exercise tolerance."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Chronic congestive cardiac failure in children results from structural or functional heart disease that impairs the heart's ability to pump blood adequately. Over time, the heart undergoes compensatory dilation and hypertrophy to maintain stroke volume, eventually decompensating into failure. Gross pathology shows cardiomegaly, dilated chambers, and venous congestion. Microscopically, there is myocyte hypertrophy, interstitial fibrosis, and inflammatory infiltrates depending on the aetiology.",
+   "b": [
+    "Grossly: enlarged heart with dilated ventricles and thinning walls",
+    "Microscopically: myocyte hypertrophy with disorganised sarcomeres",
+    "Interstitial fibrosis replaces normal cardiac muscle architecture",
+    "Venous congestion causes hepatomegaly and peripheral oedema",
+    "Pulmonary oedema fills alveolar spaces with fluid and inflammatory cells",
+    "Cardiomyopathy subtypes show distinct microscopic patterns of fibrosis"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children with congestive cardiac failure present with signs of inadequate perfusion and fluid overload. Infants often fail to thrive and feed poorly, while older children develop exercise intolerance. The clinical picture reflects the balance between forward failure (low output) and backward failure (congestion).",
+   "b": [
+    "Tachypnoea with subcostal recession indicates respiratory compromise",
+    "Tachycardia out of proportion to activity or fever",
     "Tender hepatomegaly from systemic venous congestion",
-    "Cardiomegaly demonstrated by displaced apex beat or chest radiography",
-    "Third heart sound (gallop rhythm) indicating ventricular volume overload"
+    "Gallop rhythm (third heart sound) on cardiac auscultation",
+    "Peripheral oedema, especially dependent swelling",
+    "Poor weight gain or failure to thrive in infants"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staged clinically using the modified Ross Heart Failure Classification for children.",
+   "h": "History and examination",
+   "p": "A targeted history should elicit symptoms of cardiac disease, poor feeding, and growth faltering. In low-resource settings, a history of rheumatic fever, congenital heart disease, or severe anaemia is crucial. The examination focuses on signs of congestion and low output, differentiating failure severity.",
    "b": [
-    "Class I: Asymptomatic with normal feeding and growth",
-    "Class II: Mild tachypnoea or diaphoresis with feeds in infants; dyspnoea on exertion in older children",
-    "Class III: Marked tachypnoea or sweating with feeds, prolonged feeding times, and poor growth",
-    "Class IV: Symptomatic at rest with tachypnoea, retractions, grunting, or diaphoresis"
+    "Ask about prior rheumatic fever, congenital heart disease, or severe anaemia",
+    "Inquire about feeding difficulties, poor weight gain, and exercise limits",
+    "Look for pallor suggesting anaemia or cyanosis suggesting shunt",
+    "Check for jugular venous distension indicating raised central pressure",
+    "Apex beat displaced laterally and heaving suggests cardiomegaly",
+    "Listen for gallop rhythm, murmurs, and crackles at lung bases"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes vary markedly by age and epidemiological setting, with infection and severe nutritional anaemia dominating low-resource contexts alongside structural disease.",
+   "h": "Investigations and how to read them",
+   "p": "Bedside and laboratory investigations confirm the diagnosis, assess severity, and guide management. In resource-limited settings, echocardiography is the gold standard but may be unavailable; chest X-ray and ECG are essential alternatives. Interpretation relies on recognised thresholds and patterns.",
    "b": [
-    "Infants: Congenital heart disease with left-to-right shunts (large VSD, PDA, AVSD) typically presenting at 4 to 8 weeks",
-    "Infants: Obstructive lesions (coarctation of the aorta, critical aortic stenosis)",
-    "Any age: Severe nutritional or malarial anaemia causing high-output failure",
-    "Children: Rheumatic heart disease (severe mitral or aortic regurgitation)",
-    "Children: Infective endocarditis (presents with explosive failure, fever, and new murmurs)",
-    "Infectious myocarditis (viral pathogens, HIV-associated cardiomyopathy)",
-    "Tuberculous or purulent pericardial effusion causing tamponade",
-    "Acute glomerulonephritis presenting with fluid overload and hypertension"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation differs by developmental stage. Infants show systemic feeding difficulties, while older children report exercise limitation.",
-   "b": [
-    "Infants: Poor feeding, stopping feeds to breathe, excessive forehead diaphoresis during feeding",
-    "Infants: Failure to thrive and faltering weight gain",
-    "Children: Fatigue, exertional dyspnoea, orthopnoea, and abdominal pain from hepatic stretching",
-    "Tachycardia and tachypnoea at rest",
-    "Hepatomegaly with a rounded, tender liver edge",
-    "Raised jugular venous pressure or prominent neck veins in older children",
-    "Peripheral oedema is late and uncommon in infants compared to adults"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm the syndrome, assess severity, and identify reversible triggers, tailored to resource availability.",
+    "Chest X-ray: cardiothoracic ratio 250 or more indicates cardiomegaly",
+    "ECG: QRS voltage criteria for left ventricular hypertrophy suggest pressure overload",
+    "Echocardiography: reduced fractional shortening or ejection fraction confirms systolic dysfunction",
+    "BNP > 100 pg/mL supports diagnosis; trend guides therapy response",
+    "FBC: haemoglobin below 8 g/dL indicates severe anaemia contributing to high-output failure",
+    "Bedside oxygen saturation: < 90% indicates significant hypoxaemia needing support"
+   ],
    "t": [
     {
-     "a": "Chest X-ray",
-     "b": "Answers if cardiomegaly and pulmonary congestion exist; shows cardiothoracic ratio greater than 0.60 in infants or 0.50 in older children, with pulmonary plethora or oedema"
-    },
-    {
-     "a": "Haemoglobin or Full Blood Count",
-     "b": "Identifies severe anaemia precipitating high-output failure or underlying bacterial infection/leukocytosis"
-    },
-    {
-     "a": "Echocardiography",
-     "b": "Confirms structural defects, valve dysfunction, shunt direction, and contractility; when unavailable, manage empirically based on clinical exam and chest radiography"
-    },
-    {
-     "a": "Blood glucose and Serum Electrolytes",
-     "b": "Detects hypoglycaemia in exhausted infants and baseline potassium/sodium prior to initiating diuretic therapy"
-    },
-    {
-     "a": "Urine microscopy and protein",
-     "b": "Assesses for acute glomerulonephritis (haematuria, proteinuria, red cell casts) driving fluid retention"
-    },
-    {
-     "a": "Blood cultures",
-     "b": "Identifies bloodstream organisms if infective endocarditis or severe systemic sepsis is suspected with new murmurs"
-    },
-    {
-     "a": "Electrocardiogram (ECG)",
-     "b": "Detects chamber enlargement, ventricular hypertrophy, ischaemia, or arrhythmias driving or complicating failure"
+     "a": "Full blood count",
+     "b": "Anaemia worsens output; leucocytosis suggests infection; thrombocytosis may indicate chronic disease"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Critical decompensation demands emergency intervention to prevent arrest.",
+   "h": "Differential diagnosis",
+   "p": "In paediatric congestive cardiac failure, the heart cannot pump enough blood for the body's needs. This must be distinguished from respiratory infections and severe anaemia, which cause similar breathing difficulties but have different causes and treatments.",
    "b": [
-    "Cardiogenic shock: cold peripheries, prolonged capillary refill time, weak thready pulses, hypotension",
-    "Altered mental status, lethargy, or extreme irritability due to poor cerebral perfusion",
-    "Severe respiratory distress with central cyanosis, grunting, and frothy blood-stained sputum",
-    "Acute severe arrhythmias precipitating sudden collapse",
-    "Marked oliguria or anuria indicating end-organ renal hypoperfusion"
+    "Distinguish from severe pneumonia with crackles and high fever",
+    "Differentiate from anaemia with pallor, flow murmur, and low haemoglobin",
+    "Rule out congenital heart disease presenting in infancy",
+    "Exclude rheumatic heart disease with prior sore throat history",
+    "Separate from metabolic crises with normal heart sounds",
+    "Distinguish from fluid overload without cardiac cause"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment balances immediate stabilization, preload and afterload reduction, and correcting underlying precipitating causes.",
+   "h": "Severity and staging",
+   "p": "Severity is classified by symptoms at rest or with feeds, weight gain, and respiratory effort. This staging guides urgency of treatment and predicts outcome in resource-limited settings.",
    "b": [
-    "Position child upright or at 45 degrees to reduce venous return and optimize diaphragm excursion",
-    "Give supplemental oxygen only if hypoxaemic (SpO2 under 90%); avoid hyperoxia in duct-dependent congenital lesions",
-    "Loop diuretics: furosemide administered to rapidly decrease preload and relieve pulmonary congestion",
-    "Aldosterone antagonists: spironolactone added for neurohormonal blockade and potassium preservation",
-    "ACE inhibitors: captopril or enalapril introduced to reduce afterload once haemodynamically stable; monitor renal function and potassium",
-    "Inotropic support: dopamine or dobutamine in intensive care for cardiogenic shock and low perfusion",
-    "Digoxin: reserved for selected myocardial failure or supraventricular arrhythmias; avoid in acute myocarditis due to ventricular arrhythmia risk",
-    "Supportive nutrition: high-calorie feeds via nasogastric tube to avoid feeding fatigue; do not restrict breastfeeding",
-    "Treat underlying causes: cautious blood transfusion for severe anaemia (slowly with concurrent furosemide), antibiotics for endocarditis"
+    "Class I: No symptoms, feeds well, gains weight normally",
+    "Class II: Mild tachypnoea or sweating during feeds only",
+    "Class III: Marked tachypnoea, sweating, poor weight gain",
+    "Class IV: Symptomatic at rest, severe respiratory distress",
+    "Higher classes indicate greater hemodynamic compromise",
+    "Class IV requires immediate stabilization before definitive care"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long-term monitoring focuses on growth, symptom stability, and secondary prophylaxis.",
+   "h": "Management, step by step",
+   "p": "Initial management focuses on stabilizing the airway, breathing, and circulation. Diuresis and afterload reduction are cornerstones, but fluid balance must be carefully monitored to avoid under- or over-treatment.",
    "b": [
-    "Serial weight monitoring to detect both fluid retention and nutritional recovery",
-    "Titration of heart failure pharmacotherapy as the child grows",
-    "Benzathine penicillin G prophylaxis every 3 to 4 weeks for rheumatic heart disease",
-    "Early surgical or catheter repair referral for structural congenital heart lesions",
-    "Routine immunization including pneumococcal, influenza, and measles vaccines"
+    "Position upright to ease breathing effort",
+    "Adminplement oxygen if central cyanosis or severe tachypnoea",
+    "Initiate careful fluid restriction and diuresis",
+    "Treat underlying cause if identifiable (e.g., anaemia, infection)",
+    "Monitor urine output as guide to fluid status",
+    "Escalate to inotropic support if signs of low output persist"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguishing cardiac disease from common tropical and respiratory conditions is critical.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in paediatric cardiac failure act on the renin-angiotensin system, reduce afterload, or support myocardial contraction. Their use requires monitoring for electrolyte disturbances and renal function, especially where laboratory support is limited.",
    "b": [
-    "Severe pneumonia: Both cause tachypnoea and chest indrawing; pneumonia lacks cardiomegaly and hepatomegaly, features crackles with fever, and lacks gallop rhythm",
-    "Severe malnutrition (Kwashiorkor): Peripheral oedema and hepatomegaly occur; heart is small rather than enlarged unless fluid-overloaded",
-    "Severe bronchial asthma or bronchiolitis: Expiratory wheeze dominates; liver may be pushed down by hyperinflated lungs but is not congested",
-    "Septic shock: Warm or cold extremities and tachycardia; lacks elevated venous pressures unless complicated by acute myocardial depression"
+    "ACE inhibitors: block angiotensin II formation, reduce afterload",
+    "Monitor creatinine and potassium regularly",
+    "Contraindicated in bilateral renal artery stenosis",
+    "Spironolactone: aldosterone antagonist, potassium-sparing diuretic",
+    "Watch for hyperkalaemia, especially with renal impairment",
+    "Digoxin: increases cardiac contractility via Na/K-ATPase inhibition",
+    "Monitor digoxin levels and heart rate for toxicity",
+    "Avoid in ventricular tachycardia or Wolff-Parkinson-White syndrome"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Recognise physiological and technical nuances that lead to diagnostic errors.",
+   "h": "Complications and red flags",
+   "p": "Congestive cardiac failure in children rapidly progresses to life-threatening shock or multi-organ failure if untreated. Red flags include altered consciousness, severe respiratory distress, and failure to respond to initial oxygen and diuresis.",
    "b": [
-    "Chest X-ray: Thymic shadow in infants mimics cardiomegaly; poor inspiratory effort exaggerates cardiac size and bronchovascular markings",
-    "Liver palpation: Hyperinflated lungs in bronchiolitis displace the liver downwards without true enlargement; look for liver span and softness",
-    "Peripheral oedema: Often absent in infants with severe heart failure; its absence does not rule out CCF",
-    "Murmurs: Can be absent in severe failure with low flow, or innocent flow murmurs can be magnified by fever and severe anaemia"
+    "Pulmonary oedema may cause severe hypoxia and require ventilatory support",
+    "Renal failure can develop from reduced cardiac output and venous congestion",
+    "Arrhythmias, especially tachycardia, worsen cardiac output and hemodynamic instability",
+    "Systemic embolism is rare but possible in certain cardiac lesions with thrombus formation",
+    "Metabolic acidosis from poor perfusion signals severe decompensation and urgency",
+    "Failure to thrive may result from chronic hypoxia and increased metabolic demand"
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "In pregnancy, cardiac output increases physiologically but pre-existing heart disease may decompensate, requiring careful obstetric review. Congenital heart disease is a common cause of cardiac failure presenting in infancy, while acquired causes like rheumatic heart disease present later in childhood.",
+   "b": [
+    "Pregnancy may exacerbate underlying cardiac disease due to increased circulatory volume",
+    "Breastfeeding is generally safe but maternal rest and medication adherence are essential",
+    "Newborns with congenital heart disease may present with cyanosis, poor feeding, and respiratory distress",
+    "Infants may show failure to thrive, excessive sweating during feeds, and tachypnoea",
+    "Older children may present with dyspnoea on exertion, easy fatiguability, and reduced exercise tolerance",
+    "Rheumatic heart disease remains a leading cause in resource-limited settings, often following untreated streptococcal pharyngitis"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention focuses on preventing rheumatic fever through prompt antibiotic treatment of group A streptococcal pharyngitis. Secondary prevention involves long-term penicillin prophylaxis to prevent recurrent attacks and valve damage. Tertiary prevention aims to reduce symptoms and prevent decompensation with lifelong cardiac care.",
+   "b": [
+    "Primary prevention: treat streptococcal pharyngitis with a single dose of benzathine penicillin within 9 days of symptom onset",
+    "Secondary prophylaxis: monthly intramuscular benzathine penicillin prevents recurrent rheumatic fever and valve deterioration",
+    "Tertiary prevention: sodium restriction, diuretic therapy, and activity moderation improve quality of life and survival",
+    "Vaccination with routine childhood immunisations is indicated; no specific cardiac vaccine exists",
+    "Screening: auscultation for murmurs and cardiomegaly on chest examination in high-risk populations",
+    "Prognosis is good with early diagnosis and adherence to prophylaxis; late presentation or recurrent decompensation carries higher mortality risk"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe difficulty breathing, chest indrawing, or grunting at rest",
-  "Refusal to feed or sweating profusely while attempting to feed",
-  "Bluish discoloration of the lips or tongue (central cyanosis)",
-  "Cold hands and feet with delayed capillary refill",
-  "Sudden swelling of the face, abdomen, or lower limbs"
+  "Central cyanosis or cold extremities",
+  "Inability to feed or drink",
+  "Altered consciousness or seizures",
+  "Respiratory distress with silent chest",
+  "Hypotension or weak pulses"
  ],
  "faq": [
   {
-   "q": "Why is peripheral oedema rare in infants with heart failure?",
-   "a": "Infants have higher vascular compliance and lower tissue turgor; congestion manifests primarily as hepatomegaly and pulmonary fluid rather than dependent leg oedema."
+   "q": "What are the common causes of paediatric heart failure in low-resource settings?",
+   "a": "Congenital heart defects, severe anaemia, and acquired heart disease such as rheumatic heart disease."
   },
   {
-   "q": "Should a mother stop breastfeeding an infant in heart failure?",
-   "a": "No, breastfeeding should continue. Feeds may be divided into smaller, more frequent amounts, or supplemented via nasogastric tube to prevent fatigue."
+   "q": "How does congestive cardiac failure present in infants?",
+   "a": "Tachypnoea (often with subcostal recession and head nodding), tachycardia out of proportion to fever, tender hepatomegaly, and gallop rhythm."
   },
   {
-   "q": "Why must blood transfusion be given slowly with a diuretic in severe anaemia with failure?",
-   "a": "Rapid volume expansion in a decompensated heart can precipitate fatal pulmonary oedema. Packed cells must be transfused slowly alongside furosemide."
+   "q": "What bedside signs indicate severity in congestive cardiac failure?",
+   "a": "Respiratory distress with recession, inability to feed, central cyanosis, and hypotension."
   }
  ],
  "exam": [
-  "A 6-week-old infant presents with tachypnoea, poor feeding, and a soft systolic murmur. What is the most likely structural diagnosis and timing rationale? — Large left-to-right shunt (such as VSD); symptoms manifest at 4 to 8 weeks as physiological pulmonary vascular resistance drops, increasing left-to-right shunting.",
-  "How do you distinguish an anatomically enlarged liver from one displaced by hyperinflated lungs? — Percuss the upper liver border to measure total liver span; in hyperinflation the span is normal but the border is low, whereas in CCF the span is increased with a tender, rounded edge.",
-  "Why should oxygen be used with caution in a neonate with suspected duct-dependent congenital heart disease? — Oxygen is a potent pulmonary vasodilator and stimulates ductus arteriosus constriction, which can precipitate circulatory collapse in duct-dependent systemic or pulmonary flow.",
-  "An infant in congestive failure has severe nutritional anaemia (Hb 3 g/dL). What is the emergency management strategy? — High-output failure requires very slow packed red cell transfusion with concurrent IV furosemide to prevent worsening volume overload and acute pulmonary oedema.",
-  "Why are ACE inhibitors contraindicated in acute, unstable decompensated heart failure? — Initiating an ACE inhibitor during hypovolaemic or unstable decompensation causes profound hypotension and can precipitate acute kidney injury.",
-  "A child with rheumatic heart disease develops acute worsening failure, fever, and a changing murmur. What must be ruled out immediately? — Infective endocarditis; requires immediate blood cultures before starting empirical targeted intravenous antibiotic therapy.",
-  "What is the clinical significance of a third heart sound (S3 gallop) in an infant with respiratory distress? — It indicates rapid passive ventricular filling into a non-compliant or volume-overloaded ventricle, confirming a cardiac rather than primary pulmonary cause of distress."
+  "What are the four key bedside signs of congestive cardiac failure in a child? — Tachypnoea (often with subcostal recession and head nodding in infants), tachycardia out of proportion to fever or crying, tender hepatomegaly from systemic venous congestion, and cardiomegaly demonstrated by displaced apex beat or chest radiography.",
+  "Describe the severity classification Class III congestive cardiac failure in children. — Marked tachypnoea or sweating with feeds, prolonged feeding times, and poor growth.",
+  "Why is digoxin avoided or used with extreme caution in resource-limited settings for congestive cardiac failure? — Narrow therapeutic index, risk of toxicity with variable drug absorption, and need for ECG monitoring which may be unavailable.",
+  "What does a third heart sound (gallop rhythm) indicate in congestive cardiac failure? — Ventricular volume overload indicating systolic dysfunction.",
+  "How is cardiomegaly demonstrated at the bedside in a child with suspected heart failure? — By a displaced apex beat or confirmed by chest radiography.",
+  "What is the significance of tender hepatomegaly in congestive cardiac failure? — It indicates systemic venous congestion and right heart failure.",
+  "Differentiate Class II from Class III severity in congestive cardiac failure. — Class II: mild tachypnoea or diaphoresis with feeds in infants; dyspnoea on exertion in older children. Class III: marked tachypnoea or sweating with feeds, prolonged feeding times, and poor growth.",
+  "Why is tachypnoea a key diagnostic sign in congestive cardiac failure? — It reflects compensatory respiratory effort to correct metabolic acidosis and pulmonary congestion.",
+  "What is the role of chest radiography in diagnosing congestive cardiac failure? — It demonstrates cardiomegaly and pulmonary congestion, supporting the clinical diagnosis.",
+  "List three immediate warning signs that require urgent help in a child with congestive cardiac failure. — Central cyanosis, inability to feed, and respiratory distress with silent chest."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-month-old infant presents with poor feeding, tachypnoea, and hepatomegaly. Which bedside sign most reliably distinguishes congestive cardiac failure from simple anaemia in this setting?",
+   "o": [
+    "Tachycardia out of proportion to fever",
+    "Tender hepatomegaly",
+    "Third heart sound (gallop rhythm)",
+    "Displaced apex beat",
+    "Subcostal recession"
+   ],
+   "a": 2,
+   "e": "The third heart sound (gallop rhythm) is a hallmark of ventricular volume overload in cardiac failure. Tachycardia can occur in severe anaemia. Tender hepatomegaly and subcostal recession are non-specific signs of congestion or respiratory effort."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm the anatomical diagnosis in a child with suspected chronic congestive cardiac failure due to a congenital defect in a low-resource setting?",
+   "o": [
+    "Chest X-ray",
+    "Echocardiography",
+    "ECG",
+    "Full blood count",
+    "C-reactive protein"
+   ],
+   "a": 1,
+   "e": "Echocardiography is the gold standard for anatomical diagnosis and assessment of cardiac structure. Chest X-ray confirms cardiomegaly and pulmonary congestion but cannot define the underlying defect. ECG may show non-specific changes."
+  },
+  {
+   "q": "In a child with congestive cardiac failure, which finding on chest examination suggests significant pulmonary venous congestion?",
+   "o": [
+    "Tachycardia out of proportion to fever",
+    "Tender hepatomegaly",
+    "Basal crackles (crepitations) at lung bases",
+    "Displaced apex beat",
+    "Third heart sound"
+   ],
+   "a": 2,
+   "e": "Basal crackles indicate pulmonary venous congestion and fluid in the alveoli. Hepatomegaly reflects systemic venous congestion. Apex beat displacement and gallop rhythm are signs of cardiac structural change or volume overload, not specifically pulmonary congestion."
+  },
+  {
+   "q": "Which ECG finding is commonly associated with chronic congestive cardiac failure in children?",
+   "o": [
+    "Sinus tachycardia",
+    "Left bundle branch block",
+    "Right bundle branch block",
+    "Atrial fibrillation",
+    "Wolff-Parkinson-White pattern"
+   ],
+   "a": 0,
+   "e": "Sinus tachycardia is the most common ECG finding, reflecting compensatory increase in heart rate. Rhythm disturbances like atrial fibrillation or heart blocks are less common and usually indicate advanced disease or specific aetiologies."
+  },
+  {
+   "q": "A child with long-standing congestive cardiac failure is found to have elevated circulating levels of which hormone, which correlates with functional class and prognosis?",
+   "o": [
+    "ADH",
+    "ANP",
+    "Aldosterone",
+    "Renin",
+    "Cortisol"
+   ],
+   "a": 1,
+   "e": "Atrial natriuretic peptide (ANP) levels are increased in congestive cardiac failure and correlate with functional class, prognosis, and haemodynamic state. ADH and aldosterone are involved in fluid retention but are not the primary correlates described for prognosis in this context."
+  },
+  {
+   "q": "A 6-month-old infant presents with poor feeding, tachypnoea, and hepatomegaly. Which finding is most specific for the diagnosis of congestive cardiac failure?",
+   "o": [
+    "Presence of a third heart sound (gallop rhythm)",
+    "Generalised oedema",
+    "Hepatic dysfunction",
+    "Metabolic acidosis",
+    "Hypotension"
+   ],
+   "a": 0,
+   "e": "A third heart sound (gallop rhythm) indicates ventricular volume overload and is a key bedside sign. Generalised oedema and hepatomegaly are non-specific. Metabolic acidosis and hypotension are features of decompensated failure but are not diagnostic."
+  },
+  {
+   "q": "In a child with suspected congestive cardiac failure in a low-resource setting, which underlying cause is most common?",
+   "o": [
+    "Rheumatic heart disease",
+    "Congenital heart defect",
+    "Severe anaemia",
+    "Kawasaki disease",
+    "Myocarditis"
+   ],
+   "a": 2,
+   "e": "In resource-limited settings, severe anaemia is a leading driver of high-output cardiac failure. Rheumatic heart disease is common but anaemia contributes significantly to workload. Congenital defects are prevalent but anaemia is the most frequent immediate precipitant in many regions."
+  },
+  {
+   "q": "Which clinical sign indicates that a child with congestive cardiac failure has progressed to Class IV severity according to standard paediatric staging?",
+   "o": [
+    "Mild tachypnoea with feeds",
+    "Dyspnoea on exertion",
+    "Marked tachypnoea with sweating and poor growth",
+    "Symptoms at rest with tachypnoea and respiratory distress",
+    "Asymptomatic with normal growth"
+   ],
+   "a": 3,
+   "e": "Class IV is defined by symptoms at rest, including tachypnoea and respiratory distress. Class III involves marked symptoms with feeds and poor growth. Class II is mild symptoms with exertion or feeds. Class I is asymptomatic."
+  },
+  {
+   "q": "A 2-year-old child with congestive cardiac failure is started on standard therapy. Which medication class is considered first-line for symptom relief and mortality reduction?",
+   "o": [
+    "Digoxin",
+    "Loop diuretics",
+    "ACE inhibitors",
+    "Beta-blockers",
+    "Calcium channel blockers"
+   ],
+   "a": 1,
+   "e": "Loop diuretics (e.g., furosemide) are first-line for relieving congestion and oedema. Digoxin is second-line for rate control or failure to respond to diuretics. ACE inhibitors and beta-blockers have specific roles but are not the immediate first step for acute congestion."
+  },
+  {
+   "q": "In a child with congestive cardiac failure and signs of low perfusion, which finding would suggest the need for inotropic support rather than just diuresis?",
+   "o": [
+    "Hepatomegaly and raised JVP",
+    "Cold extremities and delayed capillary refill",
+    "Tachycardia and tachypnoea",
+    "Gallop rhythm and basal crackles",
+    "Poor weight gain and failure to thrive"
+   ],
+   "a": 1,
+   "e": "Cold extremities and delayed capillary refill indicate peripheral hypoperfusion, suggesting the need for inotropic support. Hepatomegaly, gallop rhythm, and crackles indicate fluid overload, managed with diuresis. Tachycardia and tachypnoea are non-specific."
+  },
+  {
+   "q": "Which investigation is essential to confirm the anatomical diagnosis in a child with suspected congestive cardiac failure before initiating long-term management?",
+   "o": [
+    "Chest X-ray showing cardiomegaly",
+    "Electrocardiogram showing arrhythmia",
+    "Echocardiography assessing structure and function",
+    "Blood culture for infection",
+    "Serum BNP level"
+   ],
+   "a": 2,
+   "e": "Echocardiography is the gold standard to define the underlying cardiac lesion and ventricular function. Chest X-ray supports the diagnosis but cannot delineate anatomy. ECG and BNP are adjuncts, not definitive for structural diagnosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four bedside signs that suggest congestive cardiac failure in a child.",
+   "marks": 5,
+   "answer": "Tachypnoea (often with subcostal recession and head nodding in infants), tachycardia out of proportion to fever or crying, tender hepatomegaly from systemic venous congestion, and a third heart sound (gallop rhythm) indicating ventricular volume overload."
+  },
+  {
+   "q": "Describe the severity classification of congestive cardiac failure in infants and young children.",
+   "marks": 5,
+   "answer": "Class I: asymptomatic with normal feeding and growth. Class II: mild tachypnoea or diaphoresis with feeds in infants; dyspnoea on exertion in older children. Class III: marked tachypnoea or sweating with feeds, prolonged feeding times, and poor growth. Class IV: symptomatic at rest with tachypnoea, retractions, and pallor."
+  },
+  {
+   "q": "Identify the three most common causes of paediatric heart failure in low-resource settings.",
+   "marks": 5,
+   "answer": "Congenital heart defects, severe anaemia, and acquired infections such as rheumatic heart disease."
+  },
+  {
+   "q": "Explain the significance of a third heart sound (gallop rhythm) in cardiac failure.",
+   "marks": 5,
+   "answer": "A third heart sound (gallop rhythm) indicates ventricular volume overload and reduced ventricular compliance, signifying that the heart is struggling to handle the incoming blood volume, typical of systolic failure."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the causes, mechanisms, clinical features, investigations, management, and complications of congestive cardiac failure in children.",
+   "marks": 20,
+   "answer": "CAUSES: In low-resource settings, the commonest causes are congenital heart defects (e.g., ventricular septal defect), severe anaemia, and acquired heart disease such as rheumatic heart disease. In infants, severe infections (e.g., myocarditis) and nutritional deficiencies also contribute. MECHANISM: Cardiac output falls below the body's metabolic demands, triggering compensatory neurohormonal activation (renin-angiotensin-aldosterone system and sympathetic tone), leading to fluid retention, increased afterload, and further ventricular dysfunction. CLINICAL FEATURES: Presentation depends on age and severity. Infants show tachypnoea (often with subcostal recession and head nodding), tachycardia, tender hepatomegaly, gallop rhythm, and poor weight gain. Older children develop dyspnoea on exertion. CLASSIFICATION: Class I (asymptomatic), Class II (mild symptoms with feeds/exertion), Class III (marked symptoms with feeds, poor growth), Class IV (symptomatic at rest with severe respiratory distress). INVESTIGATIONS: Bedside echocardiography confirms structural abnormalities and ejection fraction. Chest radiography shows cardiomegaly and pulmonary congestion. Blood tests may reveal anaemia, raised BNP, and markers of end-organ damage. Management: Immediate stabilisation with oxygen, furosemide for fluid overload, and inotropes (digoxin) if systolic dysfunction is present. Address underlying causes (e.g., treat anaemia, antibiotics for infection). Surgical referral is needed for correctable defects. Complications: Pulmonary oedema, arrhythmias, thromboembolism, growth failure, and death if untreated. Prognosis improves with early diagnosis and comprehensive care."
+  }
  ],
  "related": [
-  "Ventricular Septal Defect",
-  "Rheumatic Heart Disease",
-  "Infective Endocarditis",
-  "Severe Malarial Anaemia",
-  "Acute Post-Streptococcal Glomerulonephritis",
-  "Myocarditis"
+  "Congenital heart disease",
+  "Rheumatic heart disease",
+  "Severe anaemia",
+  "Cardiomyopathy",
+  "Pericardial effusion",
+  "Respiratory tract infection",
+  "Fluid overload management",
+  "Paediatric resuscitation"
  ],
  "kind": "disease",
- "model": "gemini-3.8-flash",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

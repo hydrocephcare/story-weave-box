@@ -1,137 +1,469 @@
 {
  "medical": true,
+ "clinicalScope": "Aggressive neuroendocrine lung carcinoma of central location, strongly linked to smoking and paraneoplastic syndromes, affecting adults.",
+ "title": "Small Cell Lung Carcinoma",
  "subject": "Pathology",
- "summary": "Small cell carcinoma is an aggressive, central lung cancer of neuroendocrine origin, strongly linked to smoking and paraneoplastic syndromes. Diagnosis relies on morphology and neuroendocrine markers; staging determines prognosis and therapy.",
+ "summary": "Small cell carcinoma is an aggressive lung cancer arising from neuroendocrine cells. It is strongly associated with smoking and frequently presents with paraneoplastic syndromes due to ectopic hormone production.",
  "aka": [
-  "SCLC",
-  "small‑cell lung cancer"
+  "Oat cell carcinoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Neuroendocrine cells in central airways"
+  },
+  {
+   "a": "Red flag",
+   "b": "Rapid growth with paraneoplastic syndromes"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Biopsy with neuroendocrine markers"
+  },
+  {
+   "a": "Treatment",
+   "b": "Chemotherapy and radiotherapy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A high‑grade neuroendocrine carcinoma arising in the central bronchi, composed of small round cells with scant cytoplasm, nuclear molding, and high mitotic rate. Diagnosis requires histology plus immunostains (chromogranin, synaptophysin, CD56).",
+   "h": "Definition and classification",
+   "p": "Small cell carcinoma is a highly malignant neuroendocrine tumour of the lung, classified by its small cell size and scant cytoplasm on histology.",
    "b": [
-    "Requires tissue biopsy; cytology from bronchial washings may suffice in resource‑limited settings"
+    "Arises from pulmonary neuroendocrine cells",
+    "Classified as limited-stage or extensive-stage disease",
+    "Strongly associated with heavy smoking history",
+    "Presents as central mass with mediastinal involvement",
+    "Histology shows 'salt and pepper' chromatin",
+    "Often diagnosed at advanced stage with metastases"
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "This tumour predominantly affects older adults with a significant smoking history, with a rising incidence in regions with increasing tobacco use.",
+   "b": [
+    "Peak incidence in ages 60-80 years",
+    "Strong causal link to cigarette smoking",
+    "More common in males historically, gap narrowing",
+    "Higher incidence in high-income regions, increasing in East Africa",
+    "Passive smoking is a contributing risk factor",
+    "Associated with occupational exposures to asbestos"
+   ]
+  },
+  {
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "Small cell carcinoma arises from neuroendocrine cells through stepwise genetic alterations, though it often lacks a recognizable precursor lesion.",
+   "b": [
+    "Originates from bronchial neuroendocrine cells",
+    "Key mutations: TP53 and RB1 inactivation",
+    "No well-defined premalignant lesion like dysplasia",
+    "Progression driven by chromosomal instability",
+    "Associated with loss of tumor suppressor function",
+    "Rapid transformation from normal to malignant"
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "The development of small cell carcinoma is driven by inactivation of core tumor suppressor genes, leading to uncontrolled neuroendocrine differentiation.",
+   "b": [
+    "TP53 mutation present in >90% of cases",
+    "RB1 deletion/inactivation is nearly universal",
+    "MYC family amplification in subset",
+    "Chromosomal instability and aneuploidy",
+    "Epigenetic silencing of neurogenes",
+    "Not driven by EGFR or KRAS mutations typically"
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Small cell carcinoma is a highly aggressive neuroendocrine tumour of the lung. It arises centrally and is strongly linked to smoking.",
+   "b": [
+    "Grossly appears as a bulky, grey-tan central mass",
+    "Often shows necrosis and calcification",
+    "Microscopically composed of small blue cells",
+    "Arranged in sheets, rosettes, or trabeculae",
+    "Cells have scant cytoplasm and finely granular chromatin",
+    "Immunohistochemistry positive for neuroendocrine markers"
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Patients typically present with symptoms of airway obstruction or paraneoplastic syndromes. Distant spread is common early.",
+   "b": [
+    "Cough, haemoptysis, and dyspnoea from central tumour",
+    "Hoarseness from recurrent laryngeal nerve involvement",
+    "Paraneoplastic syndromes: SIADH, Cushing's, Lambert-Eaton",
+    "Weight loss and fatigue are common systemic features",
+    "Superior vena cava syndrome from mediastinal node compression",
+    "Bone pain if metastatic disease is present"
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Small cell carcinoma spreads aggressively via local extension, lymphatics, and haematogenous routes. Early distant metastasis is typical.",
+   "b": [
+    "Direct extension into surrounding lung tissue and chest wall",
+    "Lymphatic spread to mediastinal and hilar nodes",
+    "Haematogenous spread to liver, bone, brain, and adrenal glands",
+    "Brain metastasis occurs in a high proportion of cases",
+    "Pleural effusion may develop with metastatic spread",
+    "Skip metastases within the lung are common"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is confirmed by tissue biopsy and cytology. Staging investigations guide treatment decisions.",
+   "b": [
+    "Tissue biopsy is mandatory for definitive diagnosis",
+    "Immunohistochemistry confirms neuroendocrine differentiation",
+    "Staging CT scans guide limited versus extensive stage classification",
+    "Brain imaging required due to high metastatic rate",
+    "Electrolytes must be checked for paraneoplastic SIADH",
+    "Sputum cytology can support but not replace biopsy"
    ],
    "t": [
     {
-     "a": "Chest X‑ray/CT",
-     "b": "Confirms a central mass and assesses local invasion; a mass >3 cm suggests advanced disease"
+     "a": "CT chest and abdomen",
+     "b": "Assess tumour size and mediastinal node involvement; nodes 1cm or larger are suspicious"
     },
     {
-     "a": "Bronchoscopy with biopsy",
-     "b": "Provides tissue for histology and immunostaining; definitive diagnosis"
+     "a": "Brain MRI or CT",
+     "b": "Screen for brain metastases; standard in limited-stage disease"
+    },
+    {
+     "a": "Sputum cytology",
+     "b": "May reveal malignant small cells; non-invasive initial test"
+    },
+    {
+     "a": "Biopsy with immunohistochemistry",
+     "b": "Confirm diagnosis; positive for chromogranin, synaptophysin, and TTF-1"
+    },
+    {
+     "a": "Lactate dehydrogenase (LDH)",
+     "b": "Often elevated; non-specific marker of tumour burden"
+    },
+    {
+     "a": "Serum electrolytes",
+     "b": "Monitor for SIADH-related hyponatraemia; sodium below 130 mmol/L supports diagnosis"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staged with the limited vs extensive system (TNM can also be used). Limited disease is confined to one hemithorax and regional nodes; extensive disease spreads beyond.",
+   "h": "Differential diagnosis",
+   "p": "Small cell carcinoma is a high-grade neuroendocrine tumour of the lung, distinguished from other lung cancers by its aggressive behaviour and frequent paraneoplastic syndromes.",
    "b": [
-    "Limited disease may be curable with chemoradiation; extensive disease requires systemic therapy"
+    "Distinguish from non-small cell lung cancer (NSCLC) by rapid growth, central location, and neuroendocrine markers on biopsy.",
+    "Differentiate from squamous cell carcinoma, which is also central but lacks the aggressive neuroendocrine phenotype and paraneoplastic associations.",
+    "Exclude large cell carcinoma, a non-small cell tumour with undifferentiated morphology and no neuroendocrine features.",
+    "Consider other neuroendocrine tumours like carcinoid tumours, which are indolent and typically peripheral.",
+    "Rule out metastatic disease from other primary sites, though the lung is the most common origin for small cell carcinoma."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Strongly associated with tobacco exposure; other risk factors include prior lung disease and possibly genetic susceptibility. No infectious cause, but HIV patients smoke more and may present earlier.",
+   "h": "Grading and staging",
+   "p": "Small cell carcinoma is classified as limited stage (confined to one hemithorax and ipsilateral lymph nodes) or extensive stage (distant metastases).",
    "b": [
-    "Smoking is the dominant cause; cessation reduces risk"
+    "Limited stage involves tumour confined to one hemithorax with ipsilateral mediastinal and supraclavicular lymph node involvement.",
+    "Extensive stage includes any distant metastasis, pleural effusion, or contralateral lymph nodes.",
+    "Staging determines the primary treatment approach, with limited stage being more amenable to combined chemoradiotherapy.",
+    "The International Association for the Study of Lung Cancer (IASLC) staging system is used for both small and non-small cell lung cancer.",
+    "Prognosis is poor overall, with limited stage having a median survival of 12 to 20 months with treatment."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often have cough, dyspnea, weight loss, and may develop paraneoplastic syndromes such as SIADH, Cushing’s, or Lambert‑Eaton myasthenic syndrome.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment is primarily systemic, with surgery reserved for very early-stage disease, and radiotherapy used for palliation or in limited stage.",
    "b": [
-    "Rapid symptom progression over weeks; look for hyponatremia or ectopic ACTH signs"
+    "Surgery is only considered for very early-stage (T1-2N0) disease, as small cell carcinoma spreads rapidly.",
+    "Limited stage is treated with concurrent chemoradiotherapy, followed by prophylactic cranial irradiation to prevent brain metastases.",
+    "Extensive stage is managed with systemic chemotherapy, often combined with palliative radiotherapy for symptomatic lesions.",
+    "Prophylactic cranial irradiation is recommended for all patients with limited stage to reduce brain metastasis risk.",
+    "Supportive care, including pain management and nutritional support, is essential throughout treatment."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "A combination of imaging, pathology, and labs identifies disease extent and paraneoplastic effects.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Chemotherapy for small cell carcinoma typically involves a combination of platinum-based agents and etoposide, targeting rapidly dividing cells.",
+   "b": [
+    "Platinum agents (cisplatin or carboplatin) form DNA crosslinks, causing cell death in rapidly proliferating tumour cells.",
+    "Etoposide inhibits topoisomerase II, preventing DNA replication and leading to apoptosis in cancer cells.",
+    "Common toxicities include myelosuppression (neutropenia, thrombocytopenia), nausea, and alopecia.",
+    "Dose adjustments and growth factor support (e.g., G-CSF) are used to manage severe neutropenia.",
+    "Regular monitoring of blood counts and renal function is required to detect and manage toxicities early."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Small cell carcinoma is an aggressive central lung tumour of neuroendocrine origin. It can cause paraneoplastic syndromes and acute emergencies that need rapid recognition in low-resource wards.",
+   "b": [
+    "SIADH causes low serum sodium with concentrated urine and may lead to confusion or seizures.",
+    "Ectopic ACTH production causes Cushing syndrome with hypertension, hyperglycaemia and muscle weakness.",
+    "Lambert-Eaton myasthenic syndrome causes proximal weakness that improves briefly after repeated muscle use.",
+    "Superior vena cava obstruction causes facial swelling, distended neck veins and arm swelling.",
+    "Bulky mediastinal nodes can compress the airway and cause stridor or respiratory distress.",
+    "Brain metastases cause headache, vomiting, focal weakness or seizures."
+   ],
    "t": [
     {
      "a": "Serum sodium",
-     "b": "Detects SIADH; low sodium (<135 mmol/L) suggests ectopic ADH"
+     "b": "Low sodium with high urine osmolality supports SIADH."
     },
     {
-     "a": "Serum cortisol",
-     "b": "Screens for ectopic ACTH production; elevated cortisol with lack of suppression"
+     "a": "Morning serum cortisol",
+     "b": "High cortisol with low ACTH suggests ectopic ACTH syndrome."
     },
     {
-     "a": "Electrodiagnostic studies",
-     "b": "Identify Lambert‑Eaton; decremental response on repetitive nerve stimulation"
+     "a": "Chest radiograph",
+     "b": "Shows mediastinal widening or superior vena cava obstruction."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid respiratory decline, massive hemoptysis, paraneoplastic crises (severe hyponatremia, hypercortisolism), and brain metastases can be life‑threatening.",
+   "h": "Screening, follow-up and prognosis",
+   "p": "There is no routine population screening for small cell carcinoma. Follow-up after treatment monitors response, relapse and treatment toxicity.",
    "b": [
-    "Urgent care needed for severe hyponatremia <120 mmol/L or neurologic deterioration"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "First treat the tumor with systemic chemotherapy (platinum‑etoposide) and consider radiotherapy for limited disease. Manage paraneoplastic syndromes supportively.",
-   "b": [
-    "Platinum‑based chemo targets rapidly dividing cells; avoids agents causing excessive myelosuppression in fragile patients"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular imaging every 2–3 months to detect recurrence; monitor electrolytes for paraneoplastic relapse. Primary prevention is smoking cessation and early detection of lung lesions.",
-   "b": [
-    "Low‑dose CT screening in high‑risk smokers reduces late‑stage presentation"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Other central lung cancers and metastatic neuroendocrine tumors can mimic small cell carcinoma histologically.",
-   "b": [
-    "Large‑cell neuroendocrine carcinoma; carcinoid tumor"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Neuroendocrine markers may be weakly positive in non‑small cell cancers; normal sodium does not exclude SIADH early on.",
-   "b": [
-    "Interpret labs in clinical context; repeat tests if suspicion remains"
+    "Prognosis is poor because disease is often widespread at diagnosis.",
+    "Limited-stage disease is confined to one hemithorax and ipsilateral nodes.",
+    "Extensive-stage disease has spread beyond one hemithorax or has distant metastases.",
+    "Platinum-based chemotherapy is the main systemic treatment.",
+    "Radiotherapy is added for limited-stage disease and for prophylactic cranial irradiation.",
+    "Review every few months initially, then less often if stable."
+   ],
+   "t": [
+    {
+     "a": "Chest radiograph or CT",
+     "b": "Used at follow-up to detect recurrence or new lesions."
+    },
+    {
+     "a": "Performance status score",
+     "b": "Records how fully the patient can carry out daily activities."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hyponatremia causing seizures, sudden worsening dyspnea, massive hemoptysis, new neurologic deficits"
+  "Sudden severe shortness of breath or chest pain",
+  "Coughing up large amounts of blood",
+  "New confusion or seizures suggesting brain metastases"
  ],
  "faq": [
   {
-   "q": "Why is small cell carcinoma considered a neuroendocrine tumor?",
-   "a": "The cells express neuroendocrine markers and can secrete hormones like ADH or ACTH, causing paraneoplastic syndromes."
+   "q": "Is small cell carcinoma central or peripheral in location?",
+   "a": "Central, arising from large airways."
   },
   {
-   "q": "What distinguishes limited from extensive disease?",
-   "a": "Limited disease is confined to one hemithorax and regional nodes; extensive disease has spread beyond, influencing treatment choice."
+   "q": "What paraneoplastic syndrome is most classic for small cell lung cancer?",
+   "a": "SIADH (hyponatremia) and ectopic ACTH syndrome (Cushing's)."
   },
   {
-   "q": "Can small cell carcinoma arise outside the lung?",
-   "a": "Yes, extrapulmonary small cell carcinoma exists but is rare; diagnosis follows the same neuroendocrine criteria."
+   "q": "Is small cell carcinoma strongly linked to smoking?",
+   "a": "Yes, overwhelmingly linked to tobacco smoking."
   }
  ],
  "exam": [
-  "Describe the histologic features and immunostains required for diagnosing small cell carcinoma.",
-  "Explain the limited vs extensive staging system and its therapeutic implications.",
-  "List the common paraneoplastic syndromes of small cell carcinoma and their management."
+  "What is the most common paraneoplastic syndrome in small cell lung cancer — and what does it cause? — SIADH causing hyponatremia; ectopic ACTH causing Cushing's syndrome.",
+  "How does small cell carcinoma differ from non-small cell carcinoma on histology? — Small cell shows 'salt and pepper' chromatin, nuclear molding, and necrosis; NSCLC lacks these features.",
+  "Why is chemotherapy preferred over surgery for early-stage small cell lung cancer? — It is highly aggressive with early micrometastases; surgery offers limited survival benefit.",
+  "What distinguishes the central location of small cell carcinoma from adenocarcinoma? — Small cell is central/peribronchial; adenocarcinoma is peripheral.",
+  "Which drug class is relatively contraindicated in small cell lung cancer due to paradoxical tumor growth? — EGFR tyrosine kinase inhibitors are ineffective and may accelerate progression.",
+  "What is the typical doubling time of small cell lung cancer, and why is it treated aggressively? — Rapid doubling (often <30 days); requires immediate combination chemotherapy.",
+  "How does a clinician stage small cell lung cancer, and what is the limited versus extensive distinction? — Clinical staging with imaging; limited = confined to one hemithorax, extensive = widespread metastases.",
+  "What tumour marker is characteristically elevated in small cell lung cancer, and how is it used? — Neuron-specific enolase (NSE); used for monitoring treatment response and disease recurrence.",
+  "Why might a patient with small cell lung cancer present with neurological symptoms before a primary tumor is found? — Ectopic ADH (SIADH) or neuroendocrine hormones cause paraneoplastic syndromes; brain metastases are common."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old male smoker presents with weight loss, cough, and hyponatremia. CT shows a central lung mass. Which paraneoplastic syndrome is most likely?",
+   "o": [
+    "Hypercalcemia",
+    "Cushing syndrome",
+    "SIADH",
+    "Clubbing",
+    "Thrombophlebitis"
+   ],
+   "a": 2,
+   "e": "SIADH is the most common paraneoplastic syndrome in small cell lung cancer, causing hyponatremia. Hypercalcemia is typical of squamous cell carcinoma, while Cushing syndrome indicates ectopic ACTH production."
+  },
+  {
+   "q": "Which investigation is essential for confirming the diagnosis of small cell lung carcinoma?",
+   "o": [
+    "Chest X-ray alone",
+    "Sputum cytology",
+    "Tissue biopsy with neuroendocrine markers",
+    "Pulmonary function tests",
+    "Bronchial challenge test"
+   ],
+   "a": 2,
+   "e": "Definitive diagnosis requires tissue biopsy demonstrating small cell morphology and positive neuroendocrine markers (chromogranin, synaptophysin). Sputum cytology has lower sensitivity."
+  },
+  {
+   "q": "A patient with small cell lung carcinoma presents with proximal muscle weakness and bruising. Which hormone is most likely ectopic?",
+   "o": [
+    "PTHrP",
+    "ACTH",
+    "TSH",
+    "GHRH",
+    "CRH"
+   ],
+   "a": 1,
+   "e": "Ectopic ACTH production causes Cushing syndrome with muscle weakness and bruising. PTHrP causes hypercalcemia in squamous cell carcinoma."
+  },
+  {
+   "q": "Imaging shows a 5 cm central lung mass with mediastinal lymphadenopathy. What is the most appropriate next step?",
+   "o": [
+    "Routine surgery",
+    "CT-guided biopsy",
+    "Bronchoscopy with biopsy",
+    "PET scan only",
+    "Empirical antibiotics"
+   ],
+   "a": 2,
+   "e": "Bronchoscopy with biopsy is the standard approach for central masses to obtain tissue for histology and neuroendocrine marker assessment."
+  },
+  {
+   "q": "Which feature best distinguishes small cell from non-small cell lung carcinoma on histology?",
+   "o": [
+    "Gland formation",
+    "Squamous metaplasia",
+    "Nuclear molding",
+    "Pleural invasion",
+    "Lymphovascular invasion"
+   ],
+   "a": 2,
+   "e": "Nuclear molding is a characteristic histologic feature of small cell carcinoma. Gland formation favors adenocarcinoma, while squamous metaplasia favors squamous cell carcinoma."
+  },
+  {
+   "q": "A small cell lung carcinoma patient develops neurological symptoms. Which paraneoplastic syndrome should be excluded first?",
+   "o": [
+    "Lambert-Eaton myasthenic syndrome",
+    "Opsoclonus-myoclonus",
+    "Paraneoplastic encephalomyelitis",
+    "Cushing syndrome",
+    "SIADH"
+   ],
+   "a": 2,
+   "e": "Paraneoplastic encephalomyelitis is a severe neurological paraneoplastic syndrome associated with small cell lung cancer. Lambert-Eaton is more commonly linked to SCLC but presents with autonomic and muscle symptoms."
+  },
+  {
+   "q": "A 55-year-old male smoker presents with weight loss and hyponatremia. CT shows a central lung mass. Which paraneoplastic syndrome is most likely?",
+   "o": [
+    "SIADH",
+    "Cushing's syndrome",
+    "Hypercalcemia",
+    "Clubbing",
+    "Thrombophlebitis"
+   ],
+   "a": 0,
+   "e": "SIADH is the most common paraneoplastic syndrome in small cell lung cancer, causing inappropriate ADH secretion and hyponatremia. Cushing's syndrome is less common and due to ectopic ACTH. Hypercalcemia is typical of squamous cell carcinoma."
+  },
+  {
+   "q": "First-line chemotherapy for extensive-stage small cell lung cancer typically includes which drug combination?",
+   "o": [
+    "Cisplatin etoposide",
+    "Carboplatin paclitaxel",
+    "Vincristine doxorubicin",
+    "Gemcitabine cisplatin",
+    "Vinorelbine cisplatin"
+   ],
+   "a": 0,
+   "e": "Cisplatin plus etoposide is the standard first-line regimen for extensive-stage disease. Carboplatin paclitaxel is an alternative but cisplatin etoposide has the longest established survival benefit."
+  },
+  {
+   "q": "A patient with small cell lung cancer develops acute confusion, seizures, and focal neurological deficits. MRI shows multiple cortical lesions. What is the most likely complication?",
+   "o": [
+    "Brain metastases",
+    "Paraneoplastic encephalomyelitis",
+    "Leptomeningeal carcinomatosis",
+    "Stroke",
+    "Hemorrhagic transformation"
+   ],
+   "a": 1,
+   "e": "Paraneoplastic encephalomyelitis is an immune-mediated complication of small cell lung cancer, presenting subacutely with neurological symptoms and multiple cortical MRI lesions. Brain metastases are usually solitary or few."
+  },
+  {
+   "q": "Which clinical feature best distinguishes small cell from non-small cell lung cancer at presentation?",
+   "o": [
+    "Central location with early lymph node involvement",
+    "Peripheral nodule with slow growth",
+    "Cavitary lesion with air-fluid level",
+    "Pleural-based mass with ribs erosion",
+    "Slowly enlarging hilar opacity"
+   ],
+   "a": 0,
+   "e": "Small cell carcinoma is typically central in origin and spreads early to mediastinal lymph nodes. Non-small cell cancers, especially adenocarcinoma, are often peripheral and grow more slowly."
+  },
+  {
+   "q": "A small cell lung cancer patient with Cushing syndrome and low potassium is found to have ectopic ACTH production. Which tumor type is most commonly associated with this?",
+   "o": [
+    "Small cell carcinoma",
+    "Adenocarcinoma",
+    "Squamous cell carcinoma",
+    "Large cell carcinoma",
+    "Carcinoid tumor"
+   ],
+   "a": 0,
+   "e": "Small cell carcinoma is the most common cause of ectopic ACTH syndrome. It arises from neuroendocrine cells and frequently produces ACTH, leading to Cushing's syndrome."
+  },
+  {
+   "q": "A smoker with small cell lung cancer presents with facial plethora, distended neck veins, and arm swelling. Which superior vena cava syndrome feature is most specific?",
+   "o": [
+    "Unilateral arm edema with venous distension",
+    "Facial plethora with collateral venous circulation",
+    "Hoarseness due to recurrent laryngeal nerve compression",
+    "Superior mediastinal mass on chest X-ray",
+    "Dyspnea on exertion out of proportion to mass size"
+   ],
+   "a": 1,
+   "e": "Facial plethora with collateral venous circulation is the hallmark of superior vena cava obstruction. Arm edema and venous distension are common but facial plethora is the most specific clinical descriptor."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the typical histological features of small cell carcinoma of the lung.",
+   "marks": 5,
+   "answer": "Small cell carcinoma is a highly aggressive, undifferentiated neuroendocrine tumour. It shows small cells with scant cytoplasm, finely granular chromatin, and absent nucleoli. Characteristic rosette patterns and neuroendocrine markers (chromogranin, synaptophysin) are present. Mitoses are frequent, and necrosis is common."
+  },
+  {
+   "q": "Explain the mechanism of ectopic ACTH production in small cell lung carcinoma.",
+   "marks": 5,
+   "answer": "Small cell carcinoma cells aberrantly express pro-opiomelanocortin (POMC) and convert it to ACTH. This ectopic ACTH stimulates adrenal cortisol synthesis, leading to Cushing syndrome. The tumour is typically central and strongly linked to smoking."
+  },
+  {
+   "q": "List three common paraneoplastic syndromes associated with small cell carcinoma of the lung.",
+   "marks": 5,
+   "answer": "The most common paraneoplastic syndromes are SIADH (hyponatremia), ectopic ACTH syndrome (Cushingoid features), and Lambert-Eaton myasthenic syndrome (proximal muscle weakness). Less common include hypertrophic osteoarthropathy and clubbing."
+  },
+  {
+   "q": "Outline the initial investigation and staging approach for a suspected small cell carcinoma.",
+   "marks": 5,
+   "answer": "Initial diagnosis is by biopsy (bronchoscopic or CT-guided) with histology and neuroendocrine markers. Staging uses CT chest/abdomen, brain MRI or CT, and bone scan. Because of early spread, most patients are extensive-stage at diagnosis. Serum LDH and lactate dehydrogenase are prognostic markers."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, pathophysiology, clinical features, diagnosis, and management of small cell carcinoma of the lung.",
+   "marks": 20,
+   "answer": "**Aetiology and Pathogenesis** Small cell carcinoma is strongly linked to tobacco smoking, with carcinogens inducing neuroendocrine differentiation. It arises from neuroendocrine precursor cells in the bronchial epithelium. The tumour cells have high proliferative rates and secrete bioactive peptides causing paraneoplastic syndromes. **Clinical Features** Presentation is often with metastatic symptoms (weight loss, bone pain, neurological deficits). Paraneoplastic features include SIADH (hyponatremia), ectopic ACTH (Cushing syndrome), and Lambert-Eaton syndrome. Central location may cause cough, haemoptysis, or superior vena cava obstruction. **Investigations and Diagnosis** Diagnosis requires tissue biopsy (bronchoscopic or fine needle aspiration) with histology showing small blue cells and immunohistochemistry positive for chromogranin/synaptophysin. Staging CT/MRI excludes local and distant spread. Bone marrow biopsy may be performed. Serum LDH is a prognostic marker. **Management** Treatment is multimodal: chemotherapy (platinum-based doublets) is the mainstay, often with etoposide. Radiotherapy is used for brain prophylaxis (prophylactic cranial irradiation) and symptomatic bone metastases. Surgery is rarely curative due to early dissemination. Immunotherapy and targeted agents are emerging in relapsed settings. **Complications** Complications include treatment-related myelosuppression, infection, and syndrome-specific issues (hypercalcaemia from bone metastases, neurological deterioration from brain metastases). Paraneoplastic syndromes may improve with tumour response but can persist."
+  }
  ],
  "related": [
-  "Non‑small cell lung carcinoma",
   "Lung adenocarcinoma",
+  "Lung squamous cell carcinoma",
   "Paraneoplastic syndromes",
-  "Bronchoscopy",
-  "Thoracic radiotherapy",
-  "Platinum‑based chemotherapy",
-  "Smoking cessation"
+  "Lung cancer staging",
+  "Bronchoscopy and biopsy",
+  "Chemotherapy for lung cancer"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

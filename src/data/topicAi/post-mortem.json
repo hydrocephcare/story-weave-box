@@ -1,167 +1,435 @@
 {
  "medical": true,
- "title": "Post-Mortem Examination (Autopsy)",
+ "clinicalScope": "A post-mortem examination, or autopsy, is a systematic medical examination of a body after death to determine cause and manner of death in patients in East African and other low-resource hospitals.",
+ "title": "Post-Mortem Examination",
  "subject": "Pathology",
- "summary": "A post-mortem examination, or autopsy, is a systematic medical examination of a body after death. It aims to determine the cause and manner of death, assess disease progression, and evaluate medical interventions. This process is crucial for medical education, research, and public health surveillance.",
+ "summary": "A post-mortem examination is a medical check of a body after death. It means doctors look at organs and tissues to find out why the person died and how disease affected the body.",
  "aka": [
   "Autopsy",
-  "Necropsy",
-  "Post-mortem"
+  "Necropsy"
+ ],
+ "glance": [
+  {
+   "a": "Purpose",
+   "b": "Find cause and manner of death."
+  },
+  {
+   "a": "Types",
+   "b": "Clinical, forensic, academic or research."
+  },
+  {
+   "a": "Key sample",
+   "b": "Brain tissue for Negri bodies in rabies."
+  },
+  {
+   "a": "Gold test",
+   "b": "Direct fluorescent antibody test on brain tissue."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A post-mortem examination is a detailed surgical examination of a deceased individual performed by a pathologist. Its primary purpose is to establish the definitive cause of death, identify contributing factors, and understand the extent of any diseases present. It involves external examination, internal examination of organs, and often microscopic analysis of tissue samples. The findings are then correlated with the clinical history.",
+   "h": "Definition and classification",
+   "p": "A post-mortem examination is a systematic medical examination of a body after death. It aims to determine cause and manner of death, assess disease progression, and evaluate medical interventions.",
    "b": [
-    "Clinical autopsy: Performed with consent to answer specific clinical questions, improve medical knowledge, and assess quality of care.",
-    "Forensic autopsy: Performed under legal authority to determine cause and manner of death in suspicious or unexplained cases, often involving law enforcement.",
-    "Academic/Research autopsy: Performed for educational purposes or to advance scientific understanding of diseases."
+    "Clinical autopsy is done with consent to answer clinical questions and assess quality of care.",
+    "Forensic autopsy is done under legal authority for suspicious or unexplained deaths.",
+    "Academic or research autopsy supports teaching and scientific understanding of disease.",
+    "Autopsy helps medical education, research, and public health surveillance in low-resource hospitals.",
+    "It can confirm diagnoses missed during life, such as rabies or tuberculosis."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The 'cause' in a post-mortem refers to the disease or injury that initiated the train of events leading directly to death. The 'manner' of death classifies it as natural, accidental, suicidal, homicidal, or undetermined. In low-resource settings, autopsies often reveal high burdens of infectious diseases, non-communicable diseases, and trauma.",
+   "h": "Aetiology and risk factors",
+   "p": "Deaths examined at post-mortem often result from common infectious and non-communicable diseases in East Africa. Trauma is also a frequent cause.",
    "b": [
-    "Infectious diseases: Tuberculosis, HIV/AIDS-related complications, malaria, bacterial sepsis, viral haemorrhagic fevers (e.g., Ebola, Marburg), rabies (Negri bodies in brain tissue).",
-    "Non-communicable diseases: Undiagnosed or poorly managed hypertension, diabetes complications, rheumatic heart disease, stroke, myocardial infarction, cancers.",
-    "Trauma: Road traffic accidents, interpersonal violence, domestic accidents, burns, drowning.",
-    "Maternal mortality: Postpartum haemorrhage, eclampsia, sepsis, ruptured ectopic pregnancy.",
-    "Child mortality: Severe malnutrition, pneumonia, diarrhoeal diseases, congenital anomalies."
+    "Infectious causes include tuberculosis, HIV-related illness, malaria, bacterial sepsis, and viral haemorrhagic fevers.",
+    "Rabies is diagnosed post-mortem by Negri bodies in brain neurons.",
+    "Non-communicable causes include hypertension, diabetes complications, stroke, myocardial infarction, and cancer.",
+    "Trauma causes include road traffic accidents, interpersonal violence, and domestic accidents.",
+    "Undiagnosed or poorly managed chronic disease increases the need for autopsy."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The 'presentation' of a post-mortem refers to the findings observed during the examination. These findings are objective and can range from macroscopic changes in organs to microscopic alterations in tissues. The pathologist systematically documents all observations.",
+   "h": "Pathogenesis step by step",
+   "p": "Disease progresses until vital organ failure causes death. Autopsy then reveals the structural changes produced by that sequence.",
    "b": [
-    "External examination: Identification marks, signs of trauma, nutritional status, jaundice, pallor, oedema, skin lesions, signs of medical intervention (e.g., surgical scars, IV lines).",
-    "Internal examination: Organ weight and size, presence of effusions (pleural, pericardial, peritoneal), signs of inflammation, necrosis, tumours, haemorrhage, thrombosis, congenital anomalies.",
-    "Microscopic examination: Cellular changes, presence of pathogens, specific inclusion bodies (e.g., Negri bodies in rabies), tissue architecture alterations."
+    "Infection enters the body and spreads to target organs such as lungs, brain, or heart.",
+    "Organ damage causes failure of circulation, respiration, or nervous function.",
+    "Death occurs when the brainstem or heart can no longer sustain life.",
+    "Post-mortem examination identifies the organ or tissue where the fatal process occurred.",
+    "Microscopy of brain tissue can show Negri bodies, confirming rabies as the cause."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Beyond the gross and microscopic examination, various ancillary tests can be performed on post-mortem samples to aid in diagnosis, especially when the cause of death is not immediately apparent or requires confirmation.",
+   "h": "Gross morphology",
+   "p": "Gross findings are visible changes in organs seen without a microscope during autopsy. They help explain the cause of death.",
+   "b": [
+    "Lungs may show consolidation, abscesses, or fluid in pneumonia or tuberculosis.",
+    "The heart may show scarring from old infarction or thickening from hypertension.",
+    "The brain may show swelling, bleeding, or infarcts in stroke or infection.",
+    "The liver may show cirrhosis, tumours, or fatty change in chronic disease.",
+    "Rabies may show no obvious gross change, so brain tissue sampling is essential."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "A post-mortem examination is a systematic medical examination of a body after death to determine cause and manner of death. It identifies disease progression and evaluates prior medical interventions.",
+   "b": [
+    "Gross examination records external appearance, injuries, and organ position before opening the body.",
+    "Organ weights are measured and compared with age- and sex-specific expected values.",
+    "Each organ is sliced to show colour, consistency, lesions, and anatomical relationships.",
+    "Tissue blocks are fixed in formalin, embedded in paraffin, cut thin, and stained with haematoxylin and eosin.",
+    "Microscopy reveals cell types, inflammation, necrosis, infection, or tumour features not visible grossly.",
+    "Special stains and immunohistochemistry identify organisms, proteins, or specific cell markers when needed."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "The deceased may show signs of the final illness or injury that led to death. These findings guide the autopsy focus and cause-of-death determination.",
+   "b": [
+    "Document recent fever, cough, headache, seizures, or altered consciousness before death.",
+    "Note trauma, bleeding, vomiting, diarrhoea, or urinary symptoms in the terminal period.",
+    "Record known chronic diseases such as hypertension, diabetes, HIV, tuberculosis, or malaria.",
+    "Observe external signs including pallor, jaundice, oedema, bruising, or wounds.",
+    "Assess whether medical or surgical interventions were given and their possible complications.",
+    "Family history may reveal inherited conditions relevant to sudden or unexpected death."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Autopsy findings are interpreted with clinical history and ancillary tests to establish cause and manner of death. Results must distinguish natural disease from unnatural causes.",
+   "b": [
+    "Clinical autopsy needs consent and answers specific clinical or quality-of-care questions.",
+    "Forensic autopsy is done under legal authority for suspicious, unnatural, or unexplained deaths.",
+    "Cause of death is the disease or injury that initiated the fatal sequence.",
+    "Manner of death classifies how the death occurred, such as natural, accident, homicide, suicide, or undetermined.",
+    "Negri bodies are cytoplasmic inclusion bodies in neurons and support a rabies diagnosis.",
+    "Record findings clearly so clinicians, families, and legal authorities can use the report."
+   ],
    "t": [
     {
-     "a": "Histopathology (microscopic examination of tissue sections)",
-     "b": "Identifies cellular and tissue changes, confirms gross findings, and diagnoses specific diseases (e.g., inflammation, malignancy, specific infections). A definitive diagnosis of many conditions relies on this."
+     "a": "Direct visual inspection",
+     "b": "Answers whether gross disease or injury is present; abnormal organs, bleeding, or lesions support a pathological cause."
     },
     {
-     "a": "Microbiology cultures (blood, CSF, tissue swabs)",
-     "b": "Identifies bacterial, fungal, or viral pathogens causing infection. Essential for diagnosing sepsis, meningitis, or specific organ infections, especially when ante-mortem cultures were negative or unavailable. If unavailable, direct microscopy of stained smears may offer clues."
+     "a": "Organ weights",
+     "b": "Answers whether organs are enlarged or shrunken; weights outside expected ranges indicate disease such as hypertrophy or atrophy."
     },
     {
-     "a": "Toxicology screen (blood, urine, gastric contents, liver)",
-     "b": "Detects presence and concentration of drugs, poisons, or toxins. Crucial in suspected overdose, poisoning, or unexplained sudden death. If unavailable, careful gross examination for signs of corrosive injury or specific organ damage may be the only clue."
+     "a": "Histopathology",
+     "b": "Answers the tissue-level diagnosis; inflammation, necrosis, malignancy, or infection confirms specific disease processes."
     },
     {
-     "a": "Immunohistochemistry (IHC)",
-     "b": "Uses antibodies to detect specific antigens in tissue sections. Helps classify tumours, identify infectious agents, or confirm specific protein deposits (e.g., amyloid). Used when routine stains are insufficient."
+     "a": "Direct fluorescent antibody test",
+     "b": "Answers whether rabies antigen is present; positive brain tissue confirms rabies, classically with Negri bodies in neurons."
     },
     {
-     "a": "Direct fluorescent antibody (DFA) test on brain tissue",
-     "b": "Gold standard for detecting rabies antigen in brain tissue (post-mortem). Confirms rabies infection, which is critical for public health response. If unavailable, careful search for Negri bodies in neurons on histopathology is the alternative."
+     "a": "Microbiology cultures",
+     "b": "Answers whether bacteria or fungi caused fatal infection; positive blood or tissue cultures identify the responsible organism."
     },
     {
-     "a": "Molecular diagnostics (PCR on tissue samples)",
-     "b": "Detects specific genetic material of pathogens (e.g., HIV, TB, malaria parasites) or genetic mutations. Useful for diagnosing infections that are difficult to culture or for genetic diseases. Limited availability in many low-resource settings."
+     "a": "Toxicology",
+     "b": "Answers whether drugs or poisons contributed to death; detected substances must be interpreted with dose and timing."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "While a post-mortem is performed after death, certain findings can highlight critical issues in healthcare or public health, acting as 'red flags' for systemic problems or preventable deaths. Complications refer to challenges during the autopsy process itself.",
+   "h": "Grading and staging",
+   "p": "Autopsy reports do not use tumour staging because they examine death rather than a single cancer. Severity is described by organ involvement and disease extent.",
    "b": [
-    "Unexpected findings: Discovery of a previously undiagnosed severe disease or a different cause of death than clinically suspected, indicating diagnostic gaps.",
-    "Preventable deaths: Autopsy revealing deaths due to treatable conditions, medical errors, or inadequate care, prompting quality improvement initiatives.",
-    "Public health threats: Identification of highly contagious diseases (e.g., viral haemorrhagic fevers, novel pathogens) requiring immediate public health intervention.",
-    "Medico-legal implications: Findings that suggest foul play, medical negligence, or occupational hazards, leading to legal investigations.",
-    "Challenges: Tissue degradation, lack of complete clinical history, limited access to specialized tests, cultural sensitivities regarding body handling."
+    "Describe disease as localised, regional, or widespread based on organs affected at autopsy.",
+    "For cancers, record tumour size, local invasion, lymph node spread, and distant metastases.",
+    "Use the TNM system when a malignant tumour is found: T is tumour extent, N is nodes, M is metastases.",
+    "Stage I means localised disease; stage IV means distant metastatic spread.",
+    "Higher stage usually indicates worse prognosis and may explain rapid clinical decline.",
+    "Autopsy staging can reveal undiagnosed malignancy that changed management during life."
    ]
   },
   {
-   "h": "Management",
-   "p": "The 'management' aspect of a post-mortem primarily involves the systematic process of conducting the examination, documenting findings, and communicating results. It is a procedural rather than therapeutic management.",
+   "h": "Complications and prognosis",
+   "p": "A post-mortem examination, or autopsy, is a systematic medical examination of a body after death to find the cause and manner of death. It can reveal missed diagnoses, show how disease progressed, and check whether treatment worked.",
    "b": [
-    "Consent and authorization: Obtaining appropriate consent (for clinical autopsies) or legal authorization (for forensic autopsies) before proceeding.",
-    "Standardized procedure: Following established protocols for external and internal examination, organ dissection, and tissue sampling to ensure thoroughness and consistency.",
-    "Documentation: Meticulous recording of all macroscopic and microscopic findings, including photographs, to create a comprehensive report.",
-    "Ancillary studies: Selecting and performing appropriate additional tests (e.g., toxicology, microbiology, molecular studies) based on initial findings and clinical history.",
-    "Report generation: Compiling all findings into a clear, concise, and objective post-mortem report, stating the cause and manner of death.",
-    "Communication of findings: Discussing results with clinicians, families (for clinical autopsies), or legal authorities (for forensic autopsies) to provide closure or inform further action."
+    "Autopsy may identify an undiagnosed condition that changes the understanding of the patient's illness.",
+    "Findings can reveal errors or gaps in care and guide improvements for future patients.",
+    "Infectious causes such as tuberculosis, malaria, sepsis, viral haemorrhagic fevers, and rabies are common in East Africa.",
+    "Non-communicable causes include hypertension, diabetes complications, stroke, myocardial infarction, and cancer.",
+    "Trauma from road traffic accidents, violence, and domestic incidents is frequently found.",
+    "Results support public health surveillance and help families understand the death."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "The insights gained from post-mortem examinations are crucial for improving clinical practice, public health, and disease prevention strategies. The 'follow-up' is not on the patient, but on the healthcare system and society.",
+   "h": "Treatment principles",
+   "p": "Autopsy itself is not treatment, but its findings guide care for surviving relatives and future patients. Consent, culture, and law shape how and when it is performed.",
    "b": [
-    "Clinical audit and quality improvement: Reviewing autopsy findings against clinical diagnoses helps identify diagnostic errors and improve patient care protocols.",
-    "Medical education: Autopsies provide invaluable teaching opportunities for medical students and residents, linking clinical signs to pathological changes.",
-    "Disease surveillance: Identifying patterns of disease, outbreaks, or emerging health threats (e.g., new infectious agents, drug resistance) informs public health interventions.",
-    "Research: Providing tissue samples and data for scientific studies to understand disease pathogenesis, evaluate treatments, and develop new diagnostic tools.",
-    "Family counselling: Providing definitive answers to families regarding the cause of death, which can aid in grief processing and genetic counselling.",
-    "Policy changes: Autopsy findings can influence health policies, safety regulations, and resource allocation, especially in areas with high mortality rates from preventable causes."
+    "Obtain informed consent for a clinical autopsy from the next of kin where required.",
+    "A forensic autopsy is done under legal authority for suspicious, unnatural, or unexplained deaths.",
+    "Explain the procedure respectfully, including timing, incisions, organ retention, and return of the body.",
+    "Use standard precautions and safe sharps handling to protect staff from bloodborne infections.",
+    "Collect tissue for histology, microbiology, and special tests such as direct fluorescent antibody for rabies.",
+    "Document findings clearly and communicate them sensitively to the family and clinical team."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "While the term 'post-mortem' is broadly understood, its specific application in medicine can be confused with other related concepts or procedures.",
+   "h": "Clinical-pathological correlations",
+   "p": "Gross and microscopic findings link the patient's clinical illness to structural changes at death. Correlation helps confirm or correct the clinical diagnosis.",
    "b": [
-    "Biopsy: A biopsy is the removal of tissue from a living person for diagnostic examination, whereas a post-mortem is performed after death.",
-    "Embalming: This is the process of preserving a body to delay decomposition, often for funeral purposes, and is distinct from a medical examination.",
-    "Organ donation: The process of surgically removing organs or tissues from a deceased donor for transplantation into a living recipient, which may precede or follow a limited post-mortem examination.",
-    "Death certificate completion: While an autopsy informs the death certificate, it is a detailed investigation, not merely the administrative task of filling out the certificate."
+    "Negri bodies are cytoplasmic inclusion bodies in neurons and support a diagnosis of rabies.",
+    "Direct fluorescent antibody testing on brain tissue is the gold standard for rabies antigen detection.",
+    "Tuberculosis may show caseating granulomas in lungs, lymph nodes, or other organs.",
+    "Malaria can show pigment-laden macrophages and sequestered parasites in brain or placental tissue.",
+    "Hypertension may cause left ventricular hypertrophy, hypertensive renal changes, or stroke.",
+    "Myocardial infarction shows coagulative necrosis with inflammatory infiltrate after several hours."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Despite its thoroughness, post-mortem examination findings can sometimes be misinterpreted or limited, leading to potentially misleading conclusions if not considered carefully.",
+   "h": "Exam approach",
+   "p": "Present autopsy findings systematically, starting with clinical history and ending with cause and manner of death. Correlate pathology with the patient's symptoms and ward course.",
    "b": [
-    "Post-mortem changes: Autolytic changes (tissue breakdown after death) can obscure or mimic pathological processes, especially if there is a delay in examination.",
-    "Limited clinical history: Incomplete or inaccurate ante-mortem medical records can hinder correlation of pathological findings with the patient's illness.",
-    "Sampling error: Missing a critical lesion or not taking appropriate samples for ancillary tests can lead to an incomplete or incorrect diagnosis.",
-    "Lack of specialized tests: In low-resource settings, the unavailability of advanced tests (e.g., toxicology, molecular diagnostics) can limit the ability to determine the exact cause of death.",
-    "Observer bias: The pathologist's experience and interpretation can influence findings, although standardization aims to minimize this.",
-    "Trauma vs. disease: Differentiating between injuries sustained ante-mortem and those occurring post-mortem (e.g., during resuscitation or handling) can be challenging."
+    "State whether the autopsy is clinical, forensic, or academic and who authorised it.",
+    "Describe external findings, including injuries, identification features, and medical devices.",
+    "Summarise internal examination by organ system with gross appearance and relevant negatives.",
+    "Report histology, microbiology, and special stains with interpretation of positive and negative results.",
+    "Give the anatomical cause of death, mechanism, and manner, distinguishing contributory conditions.",
+    "Suggest how findings alter diagnosis, management of similar cases, or public health action."
+   ],
+   "t": [
+    {
+     "a": "Direct fluorescent antibody test",
+     "b": "Detects rabies antigen in brain tissue post-mortem; positive result confirms rabies."
+    },
+    {
+     "a": "Histopathology",
+     "b": "Shows tissue architecture and inclusions such as Negri bodies in neurons."
+    },
+    {
+     "a": "Microbiology culture",
+     "b": "Identifies organisms such as Mycobacterium tuberculosis or bacteria causing sepsis."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Is an autopsy always required after death?",
-   "a": "No, an autopsy is not always required. It is performed with consent for clinical reasons or mandated by law for forensic purposes, such as in cases of sudden, unexplained, or suspicious deaths."
+   "q": "What is a post-mortem examination?",
+   "a": "A systematic medical examination of a body after death to determine cause and manner of death, assess disease progression, and evaluate medical interventions."
   },
   {
-   "q": "Can an autopsy help living family members?",
-   "a": "Yes, an autopsy can provide definitive answers about the cause of death, which can offer closure to families. It can also identify genetic conditions or infectious diseases that may have implications for the health of surviving family members."
+   "q": "What are the main types of autopsy?",
+   "a": "Clinical autopsy performed with consent for clinical questions and quality assessment; forensic autopsy performed under legal authority for suspicious or unexplained deaths; academic or research autopsy for education and scientific understanding."
   },
   {
-   "q": "What is the difference between a clinical and a forensic autopsy?",
-   "a": "A clinical autopsy is performed with family consent to answer medical questions and improve healthcare. A forensic autopsy is legally mandated, usually without family consent, to determine the cause and manner of death for legal purposes."
+   "q": "What infectious causes are commonly found at autopsy in East Africa?",
+   "a": "Tuberculosis, HIV/AIDS-related complications, malaria, bacterial sepsis, viral haemorrhagic fevers such as Ebola and Marburg, and rabies."
   }
  ],
  "exam": [
-  "A 35-year-old woman dies suddenly at home with no known medical history. Her family requests an autopsy. What are the key steps you would take before the examination, and what specific findings might suggest an infectious cause common in East Africa? — Obtain informed consent from next of kin, gather available clinical history (even if limited), and ensure proper body identification. For infectious causes, look for signs of tuberculosis (caseating granulomas in lungs/lymph no",
-  "During a post-mortem examination, you identify Negri bodies in the brain tissue of a patient who died with neurological symptoms. What is the significance of this finding, and what public health actions would you recommend? — Negri bodies are pathognomonic for rabies infection. This is a critical public health finding. Recommend immediate contact tracing for anyone exposed to the deceased's saliva or bodily fluids, vaccination for exposed individuals, and investigation into t",
-  "You are performing an autopsy in a rural hospital with limited resources. You suspect a bacterial sepsis as the cause of death, but microbiology cultures are unavailable. What gross and microscopic findings would you prioritize to support your diagnosis? — Grossly, look for signs of widespread inflammation (e.g., purulent exudates, organ congestion, petechial haemorrhages), splenomegaly, and evidence of a primary infection site (e.g., pneumonia, peritonitis). Microscopically,",
-  "A post-mortem reveals extensive pulmonary fibrosis and cavitary lesions in a young man. Clinically, he was treated for pneumonia. What differential diagnoses would you consider, especially in a low-resource setting, and what specific ancillary tests would be crucial? — Consider tuberculosis (most likely), fungal infections (e.g., histoplasmosis, cryptococcosis), and atypical mycobacterial infections. Crucial ancillary tests include Ziehl-Neelsen stain for acid-fast bacilli on",
-  "Discuss how post-mortem findings can contribute to improving maternal health outcomes in a region with high maternal mortality. — Autopsies can identify the true causes of maternal deaths (e.g., undiagnosed eclampsia, postpartum haemorrhage, sepsis, ruptured ectopic pregnancy) which may be misclassified clinically. This data helps in understanding prevalent issues, identifying gaps in antenatal care, delivery services, and postpartum management, leading to targeted interventi",
-  "You are presented with a body showing signs of severe malnutrition and diarrhoeal disease in a child. What specific post-mortem findings would you look for to determine the underlying cause of death and any contributing factors? — Look for signs of severe wasting, muscle atrophy, oedema (kwashiorkor), or marasmus. Internally, examine for intestinal atrophy, evidence of specific infections (e.g., Giardia, Cryptosporidium, bacterial enteritis via microscopy), signs of vitamin d",
-  "In a forensic autopsy, you find evidence of blunt force trauma to the head. How would you differentiate between ante-mortem and post-mortem injuries, and why is this distinction critical? — Ante-mortem injuries typically show signs of vital reaction, such as haemorrhage into surrounding tissues, inflammation, or early healing (e.g., fibrin deposition, granulation tissue). Post-mortem injuries, occurring after cessation of circulation, will lack these vital reactions, showing "
+  "What is the purpose of a clinical autopsy? — To answer specific clinical questions, improve medical knowledge, and assess quality of care with consent.",
+  "How does a forensic autopsy differ from a clinical autopsy? — Performed under legal authority to determine cause and manner of death in suspicious or unexplained cases, often involving law enforcement.",
+  "What is the gold standard test for rabies diagnosis in brain tissue? — Direct fluorescent antibody test detecting rabies antigen.",
+  "What microscopic finding supports rabies diagnosis at post-mortem? — Negri bodies, which are cytoplasmic inclusion bodies in neurons.",
+  "Why is autopsy important for public health surveillance? — It identifies causes of death, tracks disease patterns, and informs prevention and control strategies.",
+  "What non-communicable diseases are commonly identified at autopsy? — Undiagnosed or poorly managed hypertension, diabetes complications, rheumatic heart disease, stroke, myocardial infarction, and cancers.",
+  "What trauma causes are commonly found at autopsy? — Road traffic accidents, interpersonal violence, and domestic accidents.",
+  "What consent is required for a clinical autopsy? — Consent from the appropriate authority or next of kin is required before performing a clinical autopsy.",
+  "How does autopsy support medical education? — It provides direct observation of disease pathology and correlates clinical findings with anatomical changes.",
+  "What role does autopsy play in evaluating medical interventions? — It assesses whether treatments were effective and identifies complications or errors in management."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with encephalitis and hydrophobia dies. Post-mortem shows Negri bodies. Which investigation confirms rabies?",
+   "o": [
+    "CSF PCR for HSV",
+    "Direct fluorescent antibody test on brain tissue",
+    "Blood culture for Salmonella",
+    "Serology for HIV",
+    "Liver biopsy for TB"
+   ],
+   "a": 1,
+   "e": "Direct fluorescent antibody detects rabies antigen in brain post-mortem. CSF PCR targets HSV, not rabies. Blood culture and liver biopsy are for other infections. HIV serology is unrelated to Negri bodies."
+  },
+  {
+   "q": "During autopsy, which finding is most suggestive of tuberculous meningitis as cause of death?",
+   "o": [
+    "Caseating granulomas in lungs",
+    "Rachitic changes in bones",
+    "Grey matter softening",
+    "Caseating granulomas in meninges",
+    "Pulmonary fibrosis"
+   ],
+   "a": 3,
+   "e": "Caseating granulomas in meninges are hallmark of TB meningitis. Rachitic changes indicate chronic vitamin D deficiency. Grey matter softening suggests stroke. Pulmonary fibrosis is end-stage lung disease."
+  },
+  {
+   "q": "A sudden death in a young adult. Autopsy shows enlarged heart with pale streaks. Which condition is most likely?",
+   "o": [
+    "Rheumatic heart disease",
+    "Hypertensive heart disease",
+    "Cardiomyopathy",
+    "Coronary artery disease",
+    "Endocarditis"
+   ],
+   "a": 2,
+   "e": "Cardiomyopathy often presents with sudden death and grossly enlarged heart with pale streaks (fibrosis). Rheumatic disease affects valves. Hypertensive disease shows left ventricular hypertrophy. CAD shows narrowed arteries."
+  },
+  {
+   "q": "A corpse found with frothy pink fluid per mouth. Which is the most likely cause of death?",
+   "o": [
+    "Aspiration pneumonia",
+    "Pulmonary edema",
+    "Drowning",
+    "Acute asthma",
+    "Pulmonary embolism"
+   ],
+   "a": 1,
+   "e": "Frothy pink fluid indicates acute pulmonary edema, often from cardiac failure. Aspiration pneumonia has soil/food particles. Drowning has water in airways but not necessarily pink froth. Asthma shows bronchoconstriction."
+  },
+  {
+   "q": "Post-mortem reveals multiple yellowish nodules in liver ('milky spots'). Which infection is most likely?",
+   "o": [
+    "Malaria",
+    "Typhoid fever",
+    "Tuberculosis",
+    "HIV/AIDS",
+    "Viral hepatitis"
+   ],
+   "a": 2,
+   "e": "Milky spots in liver are characteristic of miliary tuberculosis dissemination. Malaria shows pigment in erythrocytes. Typhoid has lymphoid hyperplasia. HIV shows lymphoid depletion."
+  },
+  {
+   "q": "A death occurs after acute confusion, seizures, and 'foaming at mouth'. Autopsy shows cerebral edema with hemorrhagic foci. Which is the most likely diagnosis?",
+   "o": [
+    "Stroke",
+    "Encephalitis",
+    "Toxic-metabolic encephalopathy",
+    "Status epilepticus",
+    "Reye's syndrome"
+   ],
+   "a": 3,
+   "e": "History of acute confusion and seizures suggests status epilepticus as cause. Stroke focal signs differ. Encephalitis has different history. Toxic-metabolic has exposure history. Reye's is pediatric with vomiting."
+  },
+  {
+   "q": "A 5‑year‑old boy in a rural East African hospital dies suddenly after a febrile illness. Autopsy shows pale, swollen brain with pale, granular lesions. Which pathogen is most likely responsible?",
+   "o": [
+    "Mycobacterium tuberculosis",
+    "HIV",
+    "Rabies virus",
+    "Ebola virus",
+    "Streptococcus pneumoniae"
+   ],
+   "a": 2,
+   "e": "The classic pale, granular lesions are Negri bodies of rabies. Other options are unrelated to this histology."
+  },
+  {
+   "q": "During a post‑mortem brain examination, a pathologist identifies intracytoplasmic inclusions in neurons. Which diagnostic test confirms the disease?",
+   "o": [
+    "Gram stain",
+    "Ziehl‑Neelsen stain",
+    "Direct fluorescent antibody test",
+    "PCR of blood",
+    "Serum ELISA"
+   ],
+   "a": 2,
+   "e": "Direct fluorescent antibody (DFA) detects rabies antigen in brain tissue. The other tests are not specific for rabies."
+  },
+  {
+   "q": "A post‑mortem examination is requested to determine the cause of death in a patient with sudden cardiac arrest. Which of the following findings would most strongly support a diagnosis of myocardial infarction?",
+   "o": [
+    "Diffuse pulmonary congestion",
+    "Coronary artery atherosclerosis with plaque rupture",
+    "Diffuse cerebral edema",
+    "Pericardial effusion",
+    "Splenic infarcts"
+   ],
+   "a": 1,
+   "e": "Plaque rupture with thrombus in a coronary artery is the hallmark of acute MI. The other findings are non‑specific."
+  },
+  {
+   "q": "In a low‑resource setting, a forensic autopsy is performed on a patient who died after a road traffic collision. Which body region should be examined first to identify the most common cause of death?",
+   "o": [
+    "Head and neck",
+    "Thorax",
+    "Abdomen",
+    "Upper limbs",
+    "Lower limbs"
+   ],
+   "a": 0,
+   "e": "Head injuries are the leading cause of death in road traffic accidents; hence the head and neck are examined first."
+  },
+  {
+   "q": "A 30‑year‑old woman with HIV dies of septic shock. Autopsy reveals multiple abscesses in the liver. Which organism is most likely responsible?",
+   "o": [
+    "Staphylococcus aureus",
+    "Streptococcus pyogenes",
+    "Mycobacterium tuberculosis",
+    "Candida albicans",
+    "Escherichia coli"
+   ],
+   "a": 4,
+   "e": "E. coli is a common cause of hepatic abscesses in immunocompromised patients. The others are less typical."
+  },
+  {
+   "q": "During an autopsy of a patient who died from suspected malaria, the examiner finds blackish discoloration of the spleen. Which stage of Plasmodium falciparum is most likely responsible for this finding?",
+   "o": [
+    "Ring stage",
+    "Trophozoite stage",
+    "Schizont stage",
+    "Gamete stage",
+    "Merozoite stage"
+   ],
+   "a": 2,
+   "e": "Schizonts accumulate in the spleen causing blackish discoloration. Ring stages are early and not associated with this change."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define a clinical autopsy and state its main purpose.",
+   "marks": 5,
+   "answer": "A clinical autopsy is a systematic medical examination of a body after death performed with consent. Its main purpose is to determine cause of death, assess disease progression, evaluate medical interventions, improve medical knowledge, and assess quality of care."
+  },
+  {
+   "q": "Name two infectious causes commonly found at autopsy in East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "Tuberculosis and malaria. Other accepted answers include HIV/AIDS-related complications, bacterial sepsis, viral haemorrhagic fevers such as Ebola or Marburg, and rabies."
+  },
+  {
+   "q": "What are Negri bodies and where are they found?",
+   "marks": 5,
+   "answer": "Negri bodies are cytoplasmic inclusion bodies in neurons. They are found in brain tissue and are a diagnostic clue for rabies, often identified post-mortem."
+  },
+  {
+   "q": "Name the gold-standard test for detecting rabies antigen in brain tissue.",
+   "marks": 5,
+   "answer": "Direct fluorescent antibody test. It detects rabies antigen in brain tissue post-mortem or in skin biopsy from corneal epithelium."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the types of autopsy, common causes of death found at autopsy in East African low-resource hospitals, the autopsy process, and the value of post-mortem examination.",
+   "marks": 20,
+   "answer": "**Types of autopsy (5 marks)** A clinical autopsy is performed with consent to answer specific clinical questions, improve medical knowledge, and assess quality of care. A forensic autopsy is performed under legal authority to determine cause and manner of death in suspicious or unexplained cases, often involving law enforcement. An academic or research autopsy is performed for education or to advance scientific understanding of diseases. **Common causes of death (5 marks)** Infectious causes include tuberculosis, HIV/AIDS-related complications, malaria, bacterial sepsis, viral haemorrhagic fevers such as Ebola or Marburg, and rabies, identified by Negri bodies in brain tissue. Non-communicable causes include undiagnosed or poorly managed hypertension, diabetes complications, rheumatic heart disease, stroke, myocardial infarction, and cancers. Trauma causes include road traffic accidents, interpersonal violence, and domestic accidents. **Autopsy process (5 marks)** The examination is a systematic medical examination of the body after death. It involves external inspection, internal examination of organs, tissue sampling, and correlation with clinical history and investigations to determine cause and manner of death. **Value of post-mortem examination (5 marks)** Autopsy supports medical education, research, and public health surveillance. It clarifies diagnosis, evaluates treatment effectiveness, identifies missed conditions, informs families, and guides health policy and disease control in low-resource settings."
+  }
  ],
  "related": [
-  "Forensic Pathology",
-  "Histopathology",
-  "Medical Ethics",
-  "Public Health Surveillance",
-  "Infectious Disease Pathology",
-  "Maternal Mortality",
-  "Child Mortality",
-  "Rabies"
+  "Forensic pathology",
+  "Clinical autopsy",
+  "Rabies",
+  "Tuberculosis",
+  "HIV/AIDS",
+  "Malaria",
+  "Viral haemorrhagic fevers",
+  "Cause of death certification"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-30",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

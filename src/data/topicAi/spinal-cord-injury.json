@@ -1,231 +1,497 @@
 {
  "medical": true,
+ "clinicalScope": "Spinal cord injury in adults and children presenting to East African low-resource hospitals",
  "title": "Spinal Cord Injury",
  "subject": "Surgery",
- "summary": "Spinal cord injury (SCI) is a life‑threatening event where the cord is damaged by trauma or disease, leading to motor, sensory and autonomic dysfunction. Rapid assessment, stabilization and early management are essential, especially in low‑resource settings.",
+ "summary": "A spinal cord injury is damage to the cord inside the spine that stops messages passing between the brain and the body below the injury. It causes loss of movement and feeling, and may affect breathing and bladder control. The neurological level is the lowest spinal segment with normal sensation and motor power.",
  "aka": [
-  "Spinal cord trauma"
+  "Traumatic spinal cord injury"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Road traffic crashes and falls are the commonest causes in East Africa."
+  },
+  {
+   "a": "Level",
+   "b": "Neurological level predicts the pattern of paralysis and sensory loss."
+  },
+  {
+   "a": "Imaging",
+   "b": "X-ray first; MRI shows cord and ligament injury when available."
+  },
+  {
+   "a": "Priority",
+   "b": "Immobilise the spine, protect breathing, and prevent secondary injury."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "SCI is defined by loss of function of the spinal cord due to mechanical injury or secondary pathology. Diagnosis relies on history, clinical exam and imaging when available.",
+   "h": "Definition and classification",
+   "p": "Spinal cord injury is damage to the spinal cord causing loss of motor, sensory, or autonomic function below the injury. The neurological level is the lowest segment with normal sensation and motor power.",
    "b": [
-    "History of sudden onset paralysis or loss of sensation",
-    "Neurological level and ASIA impairment scale",
-    "Plain X‑ray for bony injury",
-    "CT preferred over MRI if urgent"
-   ],
+    "Complete injury means no sensation or voluntary movement below the neurological level, including the sacral segments.",
+    "Incomplete injury means some sensation or movement remains below the level, including sacral sparing.",
+    "Tetraplegia affects arms, trunk, and legs from a cervical cord injury.",
+    "Paraplegia affects trunk and legs from a thoracic, lumbar, or sacral injury.",
+    "Central cord syndrome causes greater arm weakness than leg weakness, often after hyperextension in older people.",
+    "Brown-Sequard syndrome causes weakness on one side and loss of pain and temperature on the opposite side."
+   ]
+  },
+  {
+   "h": "Epidemiology and mechanism of injury",
+   "p": "Young men are most often injured, with a second peak in older adults after falls. Road traffic crashes and falls are the leading mechanisms in Kenya and East Africa.",
+   "b": [
+    "Most patients are males aged 18 to 25 years, with a second peak in people over 70 years.",
+    "Road traffic crashes involving motorcycles, bicycles, and poorly restrained passengers are common in East Africa.",
+    "Falls from trees, buildings, and ladders are frequent in rural and urban settings.",
+    "Penetrating injuries from stab wounds or gunshots can transect or compress the cord.",
+    "Sports injuries and diving into shallow water cause cervical injuries in young people.",
+    "Osteoporosis in older adults makes minor trauma enough to fracture the spine."
+   ]
+  },
+  {
+   "h": "Anatomy you must know first",
+   "p": "The spinal cord lies inside the vertebral canal and ends around L1-L2 in adults as the conus medullaris. Segmental spinal nerves leave through intervertebral foramina.",
+   "b": [
+    "The cord has cervical, thoracic, lumbar, and sacral segments that do not align exactly with vertebral levels.",
+    "The anterior spinal artery supplies the front two-thirds; paired posterior spinal arteries supply the back one-third.",
+    "The corticospinal tracts carry motor signals down; the spinothalamic tracts carry pain and temperature up.",
+    "The dorsal columns carry fine touch, vibration, and proprioception to the brain.",
+    "The conus medullaris contains sacral segments; below it the cauda equina runs in the lumbar cistern.",
+    "Cervical vertebrae C1-C7 allow neck movement; the odontoid process stabilises C1 on C2."
+   ]
+  },
+  {
+   "h": "What the injury does to the tissues",
+   "p": "The initial impact displaces vertebrae and injures the cord, followed by swelling, bleeding, and reduced blood flow. Secondary injury can enlarge the neurological deficit over hours to days.",
+   "b": [
+    "Primary injury tears axons, damages grey matter at the impact level, and disrupts blood vessels.",
+    "Spinal shock causes flaccid paralysis and absent reflexes immediately after injury, lasting days to weeks.",
+    "Reflexes may return below the level, often with spasticity and hyperreflexia after spinal shock ends.",
+    "Autonomic disruption can cause neurogenic shock with hypotension and relative bradycardia in cervical injuries.",
+    "Loss of descending control can later produce bladder retention, bowel dysfunction, and pressure injuries.",
+    "Oedema and haemorrhage taper above and below the injury level, worsening cord compression."
+   ]
+  },
+  {
+   "h": "First steps in an emergency",
+   "p": "Spinal cord injury means damage to the spinal cord after trauma, causing loss of movement or feeling below the injury. Protect the spine, check airway, breathing and circulation, and treat shock while awaiting definitive care.",
+   "b": [
+    "Keep the head and neck in line and apply a rigid cervical collar or sandbags to prevent further cord damage.",
+    "Open the airway with jaw thrust, give high-flow oxygen, and support ventilation if breathing is weak or absent.",
+    "Check pulse and blood pressure; hypotension with a slow pulse suggests neurogenic shock from spinal cord injury.",
+    "Log-roll the patient as a unit onto a firm spine board only when movement is essential for assessment or transport.",
+    "Assess motor power and sensation in all limbs and note the lowest level with normal function to define the neurological level.",
+    "Check rectal tone, anal wink, and bladder distension to identify spinal shock and possible cauda equina involvement."
+   ]
+  },
+  {
+   "h": "Clinical features and examination",
+   "p": "The patient may have weakness, paralysis, altered sensation, or loss of bladder and bowel control below the injury. The neurological level is the lowest spinal segment with normal motor and sensory function.",
+   "b": [
+    "Test power in key muscles: shoulder abduction C5, wrist extension C6, elbow flexion C5, finger flexion C8, hip flexion L2, ankle dorsiflexion L4.",
+    "Test light touch and pinprick in dermatomes and map the sensory level where sensation becomes abnormal.",
+    "Absent reflexes and flaccid paralysis occur early in spinal shock; reflexes may return later as hyperreflexia with spasticity.",
+    "Priapism and loss of anal sphincter tone suggest complete cord injury with autonomic and sacral dysfunction.",
+    "A complete injury has no motor or sensory function in the sacral segments; an incomplete injury preserves some sacral function.",
+    "Bulbocavernosus reflex presence indicates the end of spinal shock and helps predict later reflex recovery."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Plain X-rays show fractures or disalignment but may miss ligament or cord injury. CT defines bony injury, while MRI shows cord compression, oedema, and ligament damage.",
    "t": [
     {
-     "a": "Plain X‑ray",
-     "b": "Shows vertebral fracture or dislocation – confirms bony injury; normal X‑ray does not exclude SCI"
+     "a": "Plain X-ray",
+     "b": "Answers whether a fracture or dislocation is present; misalignment or vertebral body fracture suggests unstable spinal injury."
     },
     {
-     "a": "CT scan",
-     "b": "Detects fracture, canal compromise and early hemorrhage – best first imaging when available"
+     "a": "CT spine",
+     "b": "Answers the exact level and type of bony injury; CT is better than X-ray for detecting occult fractures and canal compromise."
     },
     {
-     "a": "MRI",
-     "b": "Reveals cord edema, hemorrhage, disc herniation and spinal cord compression – used when time and resources allow"
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "SCI is staged by the American Spinal Injury Association (ASIA) Impairment Scale (AIS).",
-   "b": [
-    "AIS A – complete loss of motor and sensory function below injury level",
-    "AIS B – sensory only",
-    "AIS C – some motor function, <50% of key muscles grade 3 or more",
-    "AIS D – useful motor function, >50% of key muscles grade 3 or more",
-    "AIS E – normal function"
-   ],
-   "t": [
-    {
-     "a": "ASIA exam",
-     "b": "Determines motor and sensory scores; guides prognosis and rehabilitation"
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East Africa, trauma dominates, followed by infectious and metabolic causes.",
-   "b": [
-    "Road traffic crashes – most common in young adults",
-    "Falls from height – especially in mining or construction",
-    "Gunshot or stab wounds – rural conflict areas",
-    "Spinal tuberculosis (Pott’s disease) – endemic in TB‑high regions",
-    "HIV‑associated myelopathy",
-    "Sickle cell crisis causing cord infarction",
-    "Herbal or traditional remedies causing neurotoxicity"
-   ],
-   "t": [
-    {
-     "a": "Spinal TB",
-     "b": "Presents with back pain, fever, weight loss; imaging shows vertebral destruction and epidural abscess – treat with anti‑TB drugs and decompression if needed"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation depends on level and completeness. Common features include sudden paralysis, loss of sensation, bladder dysfunction and autonomic instability.",
-   "b": [
-    "Motor loss – flaccid initially, then spastic after 24–48 hrs",
-    "Sensory loss – dermatomal pattern below injury",
-    "Bladder retention or incontinence",
-    "Neurogenic shock – hypotension, bradycardia"
-   ],
-   "t": [
-    {
-     "a": "Neurogenic shock",
-     "b": "Causes hypotension with relative bradycardia; treat with fluid resuscitation and vasopressors"
-    }
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Prioritize imaging and basic labs; use bedside tests when resources are limited.",
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Checks for anemia or infection that may worsen SCI"
+     "a": "MRI spine",
+     "b": "Answers whether the cord is compressed, oedematous, or transected; essential for surgical planning and prognosis."
     },
     {
-     "a": "Serum electrolytes",
-     "b": "Hyponatremia or hypokalemia can worsen neurological status"
+     "a": "Chest X-ray",
+     "b": "Answers whether aspiration, pneumothorax, or lung contusion complicates respiratory failure after high cord injury."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis and injuries often missed",
+   "p": "Not all limb weakness after trauma is due to spinal cord injury; peripheral nerve, plexus, and brain injuries can mimic it. Always exclude associated injuries before attributing findings to the spine.",
+   "b": [
+    "Peripheral nerve injury causes weakness in one nerve distribution without a sensory level or spinal cord signs.",
+    "Brachial plexus injury gives arm weakness and sensory loss but normal leg function and no spinal level.",
+    "Concussion or intracranial injury may cause confusion and limb weakness; assess consciousness and pupils carefully.",
+    "Vertebral fracture without cord injury can cause pain and spasm but normal neurology below the level.",
+    "Cauda equina injury causes saddle anaesthesia, bladder retention, and reduced anal tone with preserved upper limb function.",
+    "Spinal shock may hide the true level of injury; re-examine daily as reflexes and sensation evolve."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Spinal cord injury means damage to the spinal cord from trauma, causing loss of movement and sensation below the injury. Immediate care protects the cord and prevents secondary injury.",
+   "b": [
+    "Immobilise the whole spine on a rigid board with a cervical collar before any movement or log roll.",
+    "Assess airway, breathing and circulation; give high-flow oxygen and treat hypotension while excluding other causes.",
+    "Perform a full neurological examination and record the motor and sensory level and zone of partial preservation.",
+    "Obtain urgent plain X-rays; arrange CT if available and MRI for cord or ligament assessment when possible.",
+    "Maintain mean arterial pressure to support spinal cord perfusion and avoid hypoxia and hypotension.",
+    "Insert a urinary catheter and start a bowel programme; prevent pressure injuries with regular turning every two hours."
+   ],
+   "t": [
+    {
+     "a": "Plain X-ray",
+     "b": "Shows vertebral alignment and fractures; normal films do not exclude cord injury."
     },
     {
-     "a": "Urine dipstick",
-     "b": "Detects urinary tract infection, common in SCI patients"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Early recognition of complications prevents mortality.",
-   "b": [
-    "Spinal shock – transient loss of reflexes",
-    "Neurogenic shock – hypotension",
-    "Infection – meningitis, epidural abscess",
-    "Pressure sores",
-    "Deep vein thrombosis",
-    "Urinary retention"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Immediate goals: stabilize, prevent secondary injury, and treat underlying cause.",
-   "b": [
-    "Immobilise spine with rigid board or cervical collar",
-    "Maintain spinal cord perfusion – keep MAP >85 mmHg with fluids and vasopressors",
-    "Early surgical decompression if CT shows canal compromise (within 24 hrs)",
-    "Treat infections aggressively",
-    "Manage neurogenic shock",
-    "Initiate early mobilisation and physiotherapy"
-   ],
-   "t": [
-    {
-     "a": "IV fluids",
-     "b": "Crystalloids to maintain MAP; avoid hypotonic solutions"
+     "a": "CT spine",
+     "b": "Defines bony injury and canal compromise; better than X-ray for unstable fractures."
     },
     {
-     "a": "Vasopressors (norepinephrine)",
-     "b": "Used when MAP <85 mmHg despite fluids"
+     "a": "MRI spine",
+     "b": "Shows cord oedema, haemorrhage and ligament injury; guides prognosis and surgery."
+    }
+   ]
+  },
+  {
+   "h": "Operation: indications and options",
+   "p": "Surgery is considered when the spine is unstable, the cord is compressed, or neurological deficit is progressive. The goal is decompression and stabilisation.",
+   "b": [
+    "Indications: unstable vertebral fracture or dislocation, progressive neurological deficit, or persistent cord compression.",
+    "Options: anterior decompression and fusion, posterior decompression and instrumentation, or combined approaches.",
+    "Main steps: reduce the fracture, remove bone or disc compressing the cord, then stabilise with rods, screws or plates.",
+    "Structures at risk: spinal cord, nerve roots, vertebral arteries, aorta and surrounding soft tissues.",
+    "In low-resource settings, traction or external bracing may be used when internal fixation is unavailable.",
+    "Operate early when feasible, but only after resuscitation and exclusion of other life-threatening injuries."
+   ],
+   "t": [
+    {
+     "a": "Anterior approach",
+     "b": "Direct access to disc and vertebral body; higher risk to great vessels."
     },
     {
-     "a": "Antibiotics",
-     "b": "Broad‑spectrum for suspected infection; adjust per culture"
+     "a": "Posterior approach",
+     "b": "Access to lamina and facet joints; useful for stabilisation and indirect decompression."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term care focuses on rehabilitation and prevention of secondary complications.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug reverses established spinal cord injury. Medicines support blood pressure, treat neurogenic shock, prevent complications and control pain or spasm.",
    "b": [
-    "Regular neuro‑exams",
-    "Bladder management",
-    "Skin inspection for pressure sores",
-    "Vaccination against TB and influenza",
-    "Education on safe driving and fall prevention"
+    "Vasopressors such as noradrenaline increase vascular tone to maintain perfusion pressure in neurogenic shock.",
+    "Atropine blocks vagal effects and may treat symptomatic bradycardia from high spinal injury.",
+    "Analgesics such as paracetamol or opioids control pain; opioids risk respiratory depression and constipation.",
+    "Muscle relaxants such as baclofen reduce spasticity but can cause sedation and weakness.",
+    "Laxatives and stool softeners prevent constipation and autonomic dysreflexia from bowel distension.",
+    "Antibiotics are given only for proven infection, not routinely after spinal injury."
    ],
    "t": [
     {
-     "a": "ASIA follow‑up",
-     "b": "Tracks recovery of motor and sensory function"
+     "a": "Noradrenaline",
+     "b": "Alpha-agonist vasoconstrictor; raises blood pressure with little increase in heart rate."
+    },
+    {
+     "a": "Atropine",
+     "b": "Antimuscarinic; increases heart rate by blocking vagal action on the SA node."
     }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic SCI but have different management.",
+   "h": "Early and late complications",
+   "p": "Complications arise from cord damage, immobility and loss of autonomic control below the injury level.",
    "b": [
-    "Peripheral neuropathy – sensory loss but preserved reflexes",
-    "Spinal epidural abscess – similar pain but progressive fever and systemic signs",
-    "Spinal cord infarction – sudden onset but often vascular risk factors"
+    "Neurogenic shock: hypotension with warm skin and relative bradycardia due to loss of sympathetic tone.",
+    "Spinal shock: temporary loss of all reflexes, sensation and movement below the level of injury.",
+    "Autonomic dysreflexia: sudden severe hypertension with headache and sweating, usually above T6, triggered by bladder or bowel distension.",
+    "Pressure injuries from unrelieved pressure over bony prominences in immobile patients.",
+    "Deep vein thrombosis and pulmonary embolism from venous stasis and paralysis.",
+    "Urinary retention, infection and renal damage; respiratory failure and pneumonia from weak intercostal and abdominal muscles."
    ],
    "t": [
     {
-     "a": "Peripheral neuropathy",
-     "b": "Loss of reflexes and sensory loss are absent"
+     "a": "Bladder scan or catheterisation",
+     "b": "Detects retention that can trigger autonomic dysreflexia."
+    },
+    {
+     "a": "Blood pressure monitoring",
+     "b": "Identifies dangerous hypertension in autonomic dysreflexia or hypotension in neurogenic shock."
     }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may give false negatives in low‑resource settings.",
+   "h": "Healing and rehabilitation",
+   "p": "Spinal cord injury means damage to the spinal cord from trauma, causing loss of movement and sensation below the injury. Early rehabilitation prevents complications and maximizes recovery.",
    "b": [
-    "Plain X‑ray may miss subtle fractures",
-    "CT may not detect early cord edema",
-    "MRI often unavailable – rely on clinical exam"
-   ],
-   "t": [
-    {
-     "a": "CT scan",
-     "b": "May miss cord contusion; clinical exam remains gold standard"
-    }
+    "Begin passive range-of-motion exercises within 24 to 48 hours after spinal stabilization to prevent joint contractures.",
+    "Turn the patient every two hours and keep skin clean and dry to prevent pressure injuries.",
+    "Use intermittent catheterization and a bowel program to manage neurogenic bladder and bowel.",
+    "Provide chest physiotherapy and assisted coughing to reduce secretion retention and pneumonia risk.",
+    "Fit wheelchairs and walking aids once sitting balance and trunk control allow safe mobilization.",
+    "Refer for vocational counseling and peer support to improve community reintegration and mental health."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, breastfeeding, newborns, children, older adults, kidney or liver disease, and HIV change injury risks and care needs.",
+   "b": [
+    "Pregnant patients need left lateral positioning to avoid aortocaval compression and early multidisciplinary obstetric planning.",
+    "Breastfeeding is usually possible; support positioning and monitor autonomic dysreflexia during feeds.",
+    "Newborns and children have relatively large heads and lax ligaments, so cervical injury occurs more easily than in adults.",
+    "Older adults often have cervical spondylosis, so minor falls can cause cord injury and recovery is slower.",
+    "Adjust medication and fluid doses in kidney or liver disease and monitor for accumulation and toxicity.",
+    "HIV patients need continued antiretroviral therapy and careful infection prevention during rehabilitation."
+   ]
+  },
+  {
+   "h": "Prevention and prognosis",
+   "p": "Prevention targets road safety, fall prevention, and safe handling of the spine. Prognosis depends on neurological level and completeness of injury.",
+   "b": [
+    "Primary prevention: enforce helmet and seatbelt use and safe construction practices to prevent spinal trauma.",
+    "Secondary prevention: immobilize the spine with a rigid collar and log-roll technique before moving any injured patient.",
+    "Tertiary prevention: early rehabilitation and pressure care reduce complications and improve long-term function.",
+    "Routine vaccination is not specific to spinal cord injury but prevents infections that complicate recovery.",
+    "Screen high-risk groups such as older adults for falls and assess home safety before discharge.",
+    "Public health measures include road safety legislation, workplace safety standards, and accessible rehabilitation services."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe back pain with neurological deficit",
-  "Loss of bladder control",
-  "Hypotension with bradycardia",
-  "Fever and worsening pain",
-  "New or worsening weakness after trauma"
+  "new limb weakness",
+  "loss of bladder or bowel control",
+  "severe neck or back pain after trauma",
+  "breathing difficulty",
+  "numbness spreading up the body",
+  "falling blood pressure with slow pulse"
  ],
  "faq": [
   {
-   "q": "What is the first step after a suspected SCI?",
-   "a": "Immobilise the spine and maintain spinal cord perfusion while arranging urgent imaging."
+   "q": "What is spinal cord injury?",
+   "a": "Damage to the spinal cord from trauma that disrupts signals between the brain and body below the injury level."
   },
   {
-   "q": "Why is MAP >85 mmHg targeted?",
-   "a": "Higher MAP improves blood flow to the injured cord and reduces secondary ischemia."
+   "q": "How is the injury level found?",
+   "a": "By testing muscle strength, sensation, and reflexes to identify the lowest segment with normal function."
   },
   {
-   "q": "Can a patient with incomplete SCI recover fully?",
-   "a": "Yes, especially if early decompression and rehabilitation are initiated; prognosis depends on injury level and completeness."
+   "q": "Can recovery happen?",
+   "a": "Some function may return over months, especially with incomplete injuries; complete injuries have less recovery."
   }
  ],
  "exam": [
-  "What is the most important initial management step after a suspected SCI? — Immobilise spine, maintain MAP >85 mmHg, and arrange urgent imaging.",
-  "How would you differentiate neurogenic shock from septic shock in a patient with SCI? — Neurogenic shock shows hypotension with bradycardia and no fever; septic shock has fever and tachycardia.",
-  "What imaging modality is preferred if MRI is unavailable? — CT scan, as it rapidly detects fractures and canal compromise.",
-  "Why is early surgical decompression within 24 hrs recommended? — It reduces secondary injury and improves neurological recovery.",
-  "What is the main cause of pressure sores in SCI patients? — Immobility and loss of sensation leading to prolonged pressure.",
-  "What drug class is avoided in SCI patients with neurogenic shock? — Anticholinergic drugs, as they worsen hypotension."
+  "What is the first priority in a suspected spinal cord injury? — immobilize the spine and protect the airway while assessing breathing and circulation",
+  "How do you determine the neurological level? — examine motor power, sensation, and reflexes to find the lowest intact segment",
+  "What distinguishes complete from incomplete injury? — complete means no motor or sensory function below the level; incomplete means some function remains",
+  "Why is hypotension with bradycardia important after cervical injury? — it suggests neurogenic shock from loss of sympathetic tone with unopposed vagal activity",
+  "Why avoid high-dose steroids routinely? — they are not recommended and can cause infection and gastrointestinal harm",
+  "What imaging is best for cord and ligament detail? — MRI shows cord edema, hemorrhage, and soft-tissue injury",
+  "When is urgent decompression indicated? — progressive neurological deficit or cord compression with instability",
+  "What is spinal shock? — temporary loss of reflexes, tone, and sensation below the injury in the first hours to days",
+  "How is autonomic dysreflexia recognized? — sudden severe hypertension with headache and flushing after injury above T6",
+  "What bladder problem occurs early? — urinary retention from loss of bladder reflex control",
+  "Why log-roll the patient? — to move the patient while keeping the spine aligned and preventing further cord damage",
+  "What is a key long-term complication? — pressure injuries from immobility and loss of sensation"
+ ],
+ "mcqs": [
+  {
+   "q": "A 22-year-old man falls from a moving motorcycle and cannot move his legs. Examination shows flaccid paralysis, absent reflexes, and loss of sensation below the injury level. Which mechanism best explains these findings?",
+   "o": [
+    "Damage to ascending and descending white matter tracts at the impact level isolates the distal cord from the brain",
+    "Direct compression of the cauda equina causes immediate loss of all reflex activity below the lesion",
+    "Spinal shock resolves within minutes and leaves hyperreflexia with preserved sensation",
+    "A primary lesion of the dorsal columns alone produces flaccid paralysis and absent reflexes",
+    "Peripheral nerve avulsion at the nerve roots causes bilateral leg weakness with preserved reflexes"
+   ],
+   "a": 0,
+   "e": "White matter tract damage at the impact level disconnects the distal cord from the brain, causing flaccid paralysis, areflexia, and sensory loss during spinal shock. Cauda equina injury is lower and root-specific, dorsal column injury does not cause motor flaccidity, spinal shock lasts hours to weeks, and root avulsion is unilateral or asymmetric."
+  },
+  {
+   "q": "A patient with a cervical spinal cord injury has hypotension with a heart rate of 52 beats per minute and warm, dry skin. Which finding best supports neurogenic shock rather than hemorrhagic shock?",
+   "o": [
+    "Hypotension with relative bradycardia and warm peripheries from loss of sympathetic tone",
+    "Hypotension with tachycardia, cold clammy skin, and delayed capillary refill",
+    "Hypotension with jugular venous distension and muffled heart sounds",
+    "Hypotension with narrow pulse pressure and warm flushed skin from sepsis",
+    "Hypotension with bradycardia and bilateral leg swelling from deep vein thrombosis"
+   ],
+   "a": 0,
+   "e": "Neurogenic shock causes hypotension with relative bradycardia and warm dry peripheries due to sympathetic loss. Hemorrhagic shock causes tachycardia and cold clammy skin. Cardiac tamponade causes distended neck veins and muffled heart sounds. Sepsis causes warm flushed skin but not isolated bradycardia. Deep vein thrombosis causes unilateral leg swelling."
+  },
+  {
+   "q": "A 70-year-old woman after a minor fall has back pain and lower limb weakness. Which investigation is best to assess spinal cord and ligament injury?",
+   "o": [
+    "Magnetic resonance imaging of the spine",
+    "Plain radiograph of the spine only",
+    "Computed tomography of the chest and abdomen",
+    "Ultrasound of the paraspinal soft tissues",
+    "Radionuclide bone scan of the spine"
+   ],
+   "a": 0,
+   "e": "Magnetic resonance imaging best shows spinal cord, ligament, and soft-tissue injury. Plain radiographs show bony alignment but miss cord and ligament injury. Chest and abdominal computed tomography do not image the cord. Ultrasound and bone scans are not appropriate for acute spinal cord assessment."
+  },
+  {
+   "q": "A patient with a complete spinal cord transection at T6 has no sensation below the nipple line. Which dermatome corresponds to the nipple line?",
+   "o": [
+    "T4",
+    "T6",
+    "T8",
+    "T10",
+    "C4"
+   ],
+   "a": 0,
+   "e": "The nipple line is supplied by the T4 dermatome. A T6 lesion causes sensory loss below approximately the xiphisternum, not the nipple line. T8 and T10 are lower, and C4 supplies the shoulder region."
+  },
+  {
+   "q": "A patient with a spinal cord injury has respiratory rate 8 breaths per minute and weak cough. Which level of injury most likely causes diaphragmatic paralysis?",
+   "o": [
+    "C3 to C5",
+    "T6 to T8",
+    "L1 to L2",
+    "C6 to C7",
+    "T10 to T12"
+   ],
+   "a": 0,
+   "e": "The phrenic nerve arises from C3 to C5 and controls the diaphragm. Injury at this level can cause diaphragmatic paralysis and respiratory failure. Thoracic and lumbar injuries spare the phrenic origin but may weaken intercostal and abdominal muscles."
+  },
+  {
+   "q": "A patient with a spinal cord injury has urinary retention and overflow incontinence. Which tract disruption best explains bladder dysfunction?",
+   "o": [
+    "Descending autonomic and somatic pathways from the brain to the sacral cord",
+    "Anterior spinothalamic tract carrying pain and temperature from the bladder",
+    "Dorsal columns carrying vibration and proprioception from the lower limbs",
+    "Corticospinal tract controlling only voluntary leg movement",
+    "Spinocerebellar tracts coordinating limb position and balance"
+   ],
+   "a": 0,
+   "e": "Bladder control depends on descending pathways from the brain to the sacral micturition center. Spinothalamic tracts carry sensation, dorsal columns carry proprioception, corticospinal tracts control limb movement, and spinocerebellar tracts coordinate balance, none directly control bladder emptying."
+  },
+  {
+   "q": "A 22-year-old man falls from a tree and cannot move his legs. He has flaccid paralysis, absent reflexes below the lesion, and loss of sensation to the nipple line. Which finding best indicates spinal shock rather than established neurogenic shock?",
+   "o": [
+    "Hypotension with warm peripheries and bradycardia lasting days after injury",
+    "Absent reflexes and flaccid paralysis immediately after injury that may recover over weeks",
+    "Persistent hyperreflexia and spasticity present within hours of injury",
+    "Fixed dilated pupils with loss of corneal reflexes after cervical injury",
+    "Bradycardia with hypertension and irregular respiration after high cervical injury"
+   ],
+   "a": 1,
+   "e": "Spinal shock causes immediate flaccid paralysis and areflexia below the injury, often lasting weeks before reflexes return. Neurogenic shock shows hypotension with relative bradycardia and warm skin due to loss of sympathetic tone. Cushing triad indicates raised intracranial pressure, not spinal shock."
+  },
+  {
+   "q": "A 34-year-old man has a complete T6 spinal cord injury. His blood pressure is 210/120 mmHg with a pounding headache and sweating above the lesion. His bladder is distended. What is the first step in management?",
+   "o": [
+    "Give intravenous hydralazine immediately and catheterize only if pressure does not fall",
+    "Sit the patient upright, loosen tight clothing, then empty the bladder or remove the noxious stimulus",
+    "Give sublingual nifedipine and wait ten minutes before checking the bladder",
+    "Apply ice packs to the head and give intravenous furosemide",
+    "Perform an urgent CT head to exclude intracranial hemorrhage before any other step"
+   ],
+   "a": 1,
+   "e": "This is autonomic dysreflexia, most often triggered by bladder distension or bowel impaction after spinal cord injury above T6. Sitting upright lowers blood pressure by pooling blood in the legs, and removing the trigger treats the cause. Antihypertensives are reserved for severe or persistent cases after positioning and trigger removal."
+  },
+  {
+   "q": "A 28-year-old woman with a complete T10 spinal cord injury develops fever, suprapubic pain, and cloudy urine while using intermittent catheterization. Which organism is most commonly associated with catheter-associated urinary tract infection in this setting?",
+   "o": [
+    "Escherichia coli",
+    "Staphylococcus aureus",
+    "Streptococcus pneumoniae",
+    "Candida albicans",
+    "Mycobacterium tuberculosis"
+   ],
+   "a": 0,
+   "e": "Escherichia coli is the commonest cause of urinary tract infection, including catheter-associated infection. Staphylococcus aureus usually causes bloodstream or skin infection, Streptococcus pneumoniae causes respiratory infection, Candida albicans is associated with prolonged antibiotics or diabetes, and Mycobacterium tuberculosis causes chronic genitourinary tuberculosis."
+  },
+  {
+   "q": "A 45-year-old man with a C5 spinal cord injury is being nursed supine. Which measure best prevents pressure injury over the sacrum and heels?",
+   "o": [
+    "Massage reddened bony prominences with alcohol three times daily",
+    "Turn the patient every two hours and keep the skin clean and dry",
+    "Apply a ring-shaped cushion directly under the sacrum and leave it in place",
+    "Keep the head of the bed elevated continuously to reduce sacral pressure",
+    "Inspect the skin once weekly and apply powder to moist areas"
+   ],
+   "a": 1,
+   "e": "Regular two-hourly repositioning relieves prolonged pressure over bony prominences, and clean dry skin reduces maceration. Massaging red areas can worsen tissue damage, ring cushions can create pressure around the edge, continuous head elevation increases sacral shear, and weekly inspection is too infrequent."
+  },
+  {
+   "q": "A 19-year-old man has a complete C4 spinal cord injury and requires ventilation. Which complication is most likely to cause sudden deterioration in the first week after injury?",
+   "o": [
+    "Deep vein thrombosis leading to pulmonary embolism",
+    "Autonomic dysreflexia triggered by bladder distension",
+    "Respiratory failure from diaphragmatic weakness and impaired cough",
+    "Heterotopic ossification around the hips",
+    "Neurogenic bowel with overflow diarrhea"
+   ],
+   "a": 2,
+   "e": "High cervical injuries impair phrenic nerve function and accessory respiratory muscles, causing hypoventilation and poor secretion clearance, which can lead to sudden respiratory failure. Autonomic dysreflexia is uncommon in the acute phase and typically occurs after spinal shock resolves, while pulmonary embolism and heterotopic ossification are later complications."
+  },
+  {
+   "q": "A 60-year-old woman falls and has midline thoracic back pain with leg weakness. Plain radiographs show no fracture. Which investigation best identifies spinal cord injury without radiographic abnormality?",
+   "o": [
+    "Computed tomography of the thoracolumbar spine",
+    "Magnetic resonance imaging of the spine",
+    "Plain anteroposterior and lateral radiographs repeated in one week",
+    "Radionuclide bone scan",
+    "Ultrasound of the spinal cord"
+   ],
+   "a": 1,
+   "e": "MRI best demonstrates spinal cord injury, ligamentous injury, and cord compression when radiographs are normal, a condition called spinal cord injury without radiographic abnormality. CT is better for bony detail but may miss cord or ligament injury, plain films can be normal, bone scans detect metabolic bone lesions, and ultrasound does not image the adult spinal cord reliably."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the immediate primary survey priorities in a patient with suspected spinal cord injury.",
+   "marks": 5,
+   "answer": "1. Airway with cervical spine in-line immobilization. 2. Breathing: assess respiratory effort, oxygen saturation and accessory muscle use. 3. Circulation: control hemorrhage, assess pulse and blood pressure; recognize neurogenic shock as hypotension with relative bradycardia and warm peripheries. 4. Disability: determine neurological level using motor and sensory examination. 5. Exposure: fully examine the back while maintaining spinal precautions."
+  },
+  {
+   "q": "List four clinical features that suggest complete spinal cord transection at the injury level.",
+   "marks": 5,
+   "answer": "1. Absent motor power below the neurological level. 2. Absent sensation below the neurological level. 3. Loss of anal sphincter tone on rectal examination. 4. Absent bulbocavernosus reflex. 5. Flaccid paralysis and absent reflexes during spinal shock."
+  },
+  {
+   "q": "A patient with a cervical spinal cord injury develops hypotension with a slow pulse and warm peripheries. What is the likely diagnosis and initial management?",
+   "marks": 5,
+   "answer": "Likely neurogenic shock from loss of sympathetic tone. Initial management: lay the patient flat, maintain cervical immobilization, give intravenous fluids cautiously, and start a vasopressor if hypotension persists while monitoring cardiac rhythm and urine output."
+  },
+  {
+   "q": "Name two late complications of spinal cord injury and one preventive measure for each.",
+   "marks": 5,
+   "answer": "1. Pressure ulcers: regular repositioning and pressure-relieving surfaces. 2. Deep vein thrombosis: early mobilization when possible and mechanical or pharmacological prophylaxis as appropriate. 3. Urinary tract infection: avoid prolonged catheterization and use aseptic technique if catheterization is required."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, initial management and complications of acute spinal cord injury.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Acute spinal cord injury results from vertebral column displacement that damages the cord. Common causes include road traffic crashes, falls from height, assault, sporting injuries and penetrating trauma. A bimodal age pattern occurs, with peaks in young adults and older people. **Pathophysiology (4 marks)** Primary injury causes immediate hemorrhage, necrosis and axonal swelling at the impact level. Damage to ascending and descending white matter tracts isolates the distal cord from the brain, while local gray matter damage adds to the deficit. Secondary injury follows from ischemia, edema and inflammation, which can extend the lesion above and below the original level. **Clinical features (4 marks)** Features depend on the neurological level and completeness. There may be motor weakness or paralysis, sensory loss, and loss of reflexes below the level. Cervical injuries can impair diaphragm function and cause respiratory failure. Neurogenic shock presents as hypotension with relative bradycardia and warm peripheries. Spinal shock causes initial flaccid paralysis and absent reflexes. **Investigations (4 marks)** Plain X-rays identify fractures and dislocations. CT defines bony injury and stability. MRI shows cord edema, hemorrhage and ligamentous injury. Neurological examination determines the motor and sensory level and whether the injury is complete or incomplete. **Initial management (4 marks)** Maintain cervical spine immobilization throughout assessment. Secure the airway with in-line stabilization and support breathing and oxygenation. Treat hypotension cautiously with fluids and vasopressors if needed. Avoid moving the spine during log rolling. Arrange urgent specialist and surgical review. **Complications (4 marks)** Complications include pressure ulcers, deep vein thrombosis, urinary retention and infection, respiratory failure, autonomic dysreflexia, spasticity, chronic neuropathic pain and long-term disability requiring rehabilitation."
+  }
  ],
  "related": [
-  "Spinal tuberculosis",
-  "Neurogenic shock",
-  "Spinal epidural abscess",
-  "Spinal cord infarction",
-  "Traumatic brain injury",
-  "Peripheral neuropathy"
+  "vertebral fracture",
+  "neurogenic shock",
+  "autonomic dysreflexia",
+  "spinal shock",
+  "pressure injury",
+  "urinary retention",
+  "deep vein thrombosis",
+  "MRI spine"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-10",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

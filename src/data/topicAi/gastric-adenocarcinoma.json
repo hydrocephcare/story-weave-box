@@ -1,160 +1,474 @@
 {
  "medical": true,
+ "clinicalScope": "A common upper GI cancer with marked geographic variation, prevalent in lower socioeconomic groups in East Africa",
+ "title": "Gastric Adenocarcinoma",
  "subject": "Pathology",
- "summary": "Gastric adenocarcinoma is a malignant tumour of the stomach, most often arising from chronic H. pylori‑induced gastritis. It presents with nonspecific upper‑GI symptoms and may be discovered late, affecting survival.",
+ "summary": "Gastric adenocarcinoma is the most common gastric malignancy worldwide. It arises from the glandular epithelium and shows marked geographic variation, being more frequent in lower socioeconomic groups and specific regions of East Africa.",
  "aka": [
-  "stomach cancer",
-  "gastric carcinoma"
+  "Stomach cancer",
+  "Gastric cancer"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Glandular epithelium of stomach"
+  },
+  {
+   "a": "Red flag",
+   "b": "Weight loss or dysphagia"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Biopsy with histology"
+  },
+  {
+   "a": "Key subtype",
+   "b": "Signet ring cell (diffuse)"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A malignant epithelial tumour arising from gastric mucosa, diagnosed by endoscopic biopsy showing invasive glandular or signet‑ring cells.",
+   "h": "Definition and classification",
+   "p": "Gastric adenocarcinoma is a malignant neoplasm of glandular cells arising from the stomach lining. It is classified by histologic type, location, and gross morphological features into intestinal and diffuse subtypes.",
    "b": [
-    "Invasive glands → intestinal type",
-    "Discohesive signet‑ring cells → diffuse type"
-   ],
+    "Intestinal type: gland-forming cells, often associated with H. pylori",
+    "Diffuse type: signet ring cells, infiltrative, causes linitis plastica",
+    "Classification: Based on location (proximal/distal) and gross morphology",
+    "Signet ring cell definition: Cytoplasm displaced to periphery, nucleus central",
+    "Linitis plastica: Diffuse wall thickening without discrete mass",
+    "Early cancer: Confined to mucosa/submucosa; advanced: Serosa invasion"
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "Gastric adenocarcinoma shows marked geographic variation and is more common in lower socioeconomic groups. In East Africa, incidence is intermediate but rising with urbanization and dietary changes.",
+   "b": [
+    "H. pylori infection: Most common aetiologic agent worldwide",
+    "Socioeconomic status: Higher risk in lower income groups",
+    "Geographic pattern: Higher in East Africa than West Africa",
+    "Dietary factors: Smoked, salted, or preserved foods increase risk",
+    "Chronic atrophic gastritis: Precursory condition increasing risk",
+    "EBV infection: Associated with a subset of gastric cancers"
+   ]
+  },
+  {
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "The stepwise progression from normal mucosa to invasive adenocarcinoma involves sequential mucosal changes, often driven by chronic inflammation and genetic alterations.",
+   "b": [
+    "Chronic gastritis → Atrophy → Intestinal metaplasia → Dysplasia → Adenocarcinoma",
+    "Atrophic gastritis: Loss of parietal cells, reduced acid secretion",
+    "Intestinal metaplasia: Goblet cells replace normal epithelium",
+    "Dysplasia: Nuclear atypia, loss of polarity, precursor to cancer",
+    "H. pylori eradication: May reverse early precancerous changes",
+    "Genetic syndrome: Familial adenomatous polyposis increases risk"
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "Gastric adenocarcinoma arises through distinct molecular pathways involving chromosomal instability, microsatellite instability, and epigenetic silencing, with H. pylori driving chronic inflammation and genetic damage.",
+   "b": [
+    "Chromosomal instability (CIN): Common pathway, TP53, APC mutations",
+    "Microsatellite instability (MSI): EBV-associated or sporadic MLH1 methylation",
+    "H. pylori virulence: CagA injection induces inflammation and proliferation",
+    "p53 tumour suppressor: Mutated in advanced diffuse-type cancers",
+    "E-cadherin: Loss in diffuse type, hereditary diffuse gastric cancer",
+    "Targeted therapy: HER2 amplification in 10-20% of gastric cancers"
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Gastric adenocarcinoma arises from the glandular epithelium of the stomach. It is classified into two major histologic types: intestinal type, featuring bulky discrete tumours with gland formation, and diffuse type, characterised by signet ring cells causing linitis plastica, a leather-bottle thickening of the entire gastric wall.",
+   "b": [
+    "Intestinal type: bulky, polypoid or ulcerated mass with glandular differentiation",
+    "Diffuse type: signet ring cells infiltrating stroma, no discrete mass",
+    "Linitis plastica: diffuse wall thickening giving leather-bottle appearance on imaging",
+    "Grossly: ulcerated, fungating or infiltrative lesion; may cause gastric outlet obstruction",
+    "Microscopically: malignant glands, signet ring cells, mucin production, variable differentiation"
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Patients typically present with non-specific upper gastrointestinal symptoms. Local tumour effects and systemic paraneoplastic phenomena drive the clinical picture, with symptom burden increasing with tumour burden and obstruction.",
+   "b": [
+    "Epigastric pain or discomfort, often persistent or worsening",
+    "Early satiety, nausea, vomiting, or weight loss",
+    "Gastric outlet obstruction presenting as projectile vomiting",
+    "Anaemia from chronic blood loss or iron deficiency",
+    "Palpable epigastric mass or lymphadenopathy in advanced disease",
+    "Signs of metastatic disease: hepatomegaly, bone pain, or peritoneal carcinomatosis"
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Gastric adenocarcinoma spreads through direct extension, lymphatic drainage, and haematogenous routes. The pattern of spread depends on tumour type and location, with specific predilection sites for metastasis.",
+   "b": [
+    "Direct extension: penetrates muscularis propria, invades adjacent organs (pancreas, spleen)",
+    "Lymphatic spread: drains to perigastric, celiac, and porta hepatis nodes; nodal involvement upstages disease",
+    "Haematogenous spread: venous invasion → liver, lungs, bones, peritoneum (carcinomatosis)",
+    "Peritoneal dissemination: tumour cells implant on peritoneal surfaces, causing ascites and carcinomatosis",
+    "Linitis plastica: diffuse wall infiltration rather than focal mass, spreads along serosal surfaces"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis requires histological confirmation, usually via endoscopy with biopsy. Staging imaging and biomarkers guide treatment decisions and prognosis assessment.",
    "t": [
     {
-     "a": "Upper endoscopy with biopsy",
-     "b": "Confirms histology; needed for all suspected cases"
+     "a": "Upper GI endoscopy with biopsy",
+     "b": "Confirms diagnosis; histology shows adenocarcinoma, type (intestinal vs diffuse), and grade"
     },
     {
      "a": "CT chest/abdomen/pelvis",
-     "b": "Staging of local invasion and distant spread"
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Staged by the TNM system (AJCC/UICC) and by Lauren classification (intestinal vs diffuse). Stage drives treatment choice.",
-   "b": [
-    "T1‑T4 depth of invasion",
-    "N0‑N3 nodal involvement",
-    "M0‑M1 metastasis"
-   ],
-   "t": [
-    {
-     "a": "Endoscopic ultrasound",
-     "b": "Assesses T depth and regional nodes when CT is equivocal"
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Chronic H. pylori infection is the dominant risk, followed by atrophic gastritis, intestinal metaplasia, and EBV infection.",
-   "b": [
-    "H. pylori → chronic inflammation → dysplasia",
-    "Autoimmune gastritis → atrophy → cancer",
-    "EBV‑positive tumours (~10%)"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Early disease is silent; later patients report epigastric discomfort, weight loss, early satiety, vomiting, or signs of gastric outlet obstruction.",
-   "b": [
-    "Unexplained anemia",
-    "Occult GI bleeding",
-    "Palpable epigastric mass (late)"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Combine endoscopic, radiologic, and laboratory studies to confirm diagnosis, stage disease, and assess fitness for therapy.",
-   "b": [
-    "CBC for anemia",
-    "Serum albumin for nutritional status"
-   ],
-   "t": [
-    {
-     "a": "Serum CEA",
-     "b": "Monitors response; may be normal in early disease"
+     "b": "Staging; assesses tumour depth, nodal involvement, and distant metastases"
     },
     {
-     "a": "MRI liver",
-     "b": "Detects hepatic metastases when CT unavailable"
+     "a": "Serum CEA and CA 19-9",
+     "b": "Tumour markers; support diagnosis and monitor response"
+    },
+    {
+     "a": "Barium swallow/meal",
+     "b": "Historical; outlines luminal contour and ulceration"
+    },
+    {
+     "a": "Laparoscopy",
+     "b": "Assess peritoneal spread not seen on CT; direct visual inspection"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Obstruction, perforation, massive bleeding, and malignant ascites signal urgent intervention.",
+   "h": "Differential diagnosis",
+   "p": "Gastric adenocarcinoma must be distinguished from benign gastric ulcers and other upper GI malignancies. Accurate histology and imaging are essential for correct management.",
    "b": [
-    "Sudden severe abdominal pain → perforation",
-    "Hematemesis → massive bleed",
-    "Progressive vomiting → obstruction"
+    "Distinguish from benign gastric ulcer: malignant lesions often have irregular margins and associated lymphadenopathy on imaging.",
+    "Differentiate from lymphoma: gastric lymphoma typically presents as a submucosal mass without mucosal ulceration.",
+    "Rule out metastatic disease: primary gastric cancer may metastasise to liver, peritoneum, or ovaries (Krukenberg tumour).",
+    "Exclude gastrointestinal stromal tumour (GIST): GIST arises from interstitial cells of Cajal and has distinct KIT mutation profile.",
+    "Distinguish from small bowel adenocarcinoma: location and histologic features help differentiate these entities."
+   ],
+   "t": [
+    {
+     "a": "Biopsy histology",
+     "b": "Intestinal type shows gland formation; diffuse type shows signet ring cells and infiltrative growth."
+    },
+    {
+     "a": "CT scan of abdomen",
+     "b": "Assess tumour extent, lymph node involvement, and distant metastases; peritoneal carcinomatosis suggests advanced stage."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Curative intent requires surgery plus peri‑operative chemotherapy; unresectable disease gets systemic therapy and palliative care.",
+   "h": "Grading and staging",
+   "p": "The TNM classification system is used to stage gastric adenocarcinoma, guiding treatment decisions and predicting outcome.",
    "b": [
-    "Surgical resection (gastrectomy) for stage I‑II",
-    "Peri‑operative fluoropyrimidine‑platinum doublet improves survival",
-    "Trastuzumab for HER2‑positive tumours",
-    "Avoid monotherapy fluoropyrimidine in advanced disease due to limited benefit"
+    "Stage I: Tumour confined to mucosa or submucosa without lymph node metastasis; curative resection is usually possible.",
+    "Stage II: Tumour has invaded deeper layers or metastasised to 1-2 regional lymph nodes; multimodal therapy is often recommended.",
+    "Stage III: Tumour involves many lymph nodes or directly invades adjacent structures; neoadjuvant chemotherapy is standard before surgery.",
+    "Stage IV: Distant metastases present (liver, peritoneum, lung); treatment is palliative, focusing on symptom control and survival extension.",
+    "Grading: Differentiation grade (well, moderate, poor) assessed on histology; poorly differentiated tumours behave more aggressively."
+   ],
+   "t": [
+    {
+     "a": "Endoscopic ultrasound (EUS)",
+     "b": "Local staging: assesses tumour depth (T stage) and regional lymph node involvement (N stage)."
+    },
+    {
+     "a": "Laparoscopy",
+     "b": "Staging laparoscopy may be performed to detect occult peritoneal metastases before laparotomy."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After curative treatment, surveillance endoscopy and imaging every 6‑12 months detect recurrence. Eradicate H. pylori and monitor high‑risk precancerous lesions.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment strategy depends on stage at diagnosis; early-stage disease may be cured by surgery alone, while advanced disease requires multimodal approaches.",
    "b": [
-    "Endoscopy at 1 yr, then annually",
-    "CT if new symptoms",
-    "H. pylori test‑and‑treat in all patients"
+    "Surgical resection: curative intent for Stage I-III disease; total or subtotal gastrectomy with lymph node dissection.",
+    "Neoadjuvant chemotherapy: recommended for Stage II-III disease to downstage tumour and improve resectability.",
+    "Adjuvant chemotherapy: given after curative-intent surgery, typically 3-6 months, to reduce recurrence risk.",
+    "Radiotherapy: rarely used as primary treatment; may be employed for palliation of locally advanced or metastatic disease.",
+    "Targeted therapy: HER2-positive tumours may receive trastuzumab-based regimens, either neoadjuvantly or in metastatic setting."
+   ],
+   "t": [
+    {
+     "a": "Lymph node dissection extent",
+     "b": "D2 lymphadenectomy is associated with better survival in experienced centres; D1 may be adequate for early tumours."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other upper‑GI malignancies and benign conditions can mimic gastric adenocarcinoma.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Systemic chemotherapy and targeted agents form the backbone of treatment for advanced or unresectable gastric adenocarcinoma.",
    "b": [
-    "MALT lymphoma (H. pylori‑related, indolent)",
-    "Gastric GIST (mesenchymal)",
-    "Benign peptic ulcer disease"
+    "Platinum-based agents (e.g., cisplatin, oxaliplatin): DNA cross-linking agents that inhibit replication; nephrotoxicity and neurotoxicity are dose-limiting.",
+    "Fluoropyrimidines (e.g., 5-FU, capecitabine): antimetabolites that inhibit thymidylate synthase; capecitabine is an oral prodrug converted to 5-FU.",
+    "Taxanes (e.g., paclitaxel): stabilise microtubules, causing mitotic arrest; peripheral neuropathy is a characteristic toxicity.",
+    "Targeted agents (e.g., trastuzumab): monoclonal antibody against HER2 receptor; used exclusively in HER2-positive tumours with cardiac monitoring required."
+   ],
+   "t": [
+    {
+     "a": "HER2 testing",
+     "b": "Immunohistochemistry (IHC) 3+ or fluorescence in situ hybridisation (FISH) positive indicates eligibility for trastuzumab."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely reassuring.",
+   "h": "Complications and oncological emergencies",
+   "p": "Gastric adenocarcinoma can breach the gastric wall, invade adjacent structures, or cause systemic metabolic derangements. Early recognition of these complications is critical for timely intervention and improved outcomes.",
    "b": [
-    "Normal CEA does not exclude early cancer",
-    "Endoscopic biopsies can miss submucosal diffuse type",
-    "CT may underestimate peritoneal spread"
+    "Perforation creates acute peritonitis with rigid abdomen and board-like rigidity.",
+    "Gastric outlet obstruction presents with persistent vomiting, epigastric distension, and early satiety.",
+    "Bleeding manifests as hematemesis, melena, or iron-deficiency anemia from tumor erosion into vessels.",
+    "Linitis plastica causes progressive gastric wall thickening leading to fixed, non-distensible stomach.",
+    "Carcinomatosis spreads peritoneal implants causing ascites, bowel obstruction, and cachexia.",
+    "Superior vena cava compression may occur with advanced mediastinal lymph node involvement."
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "Screening aims to detect early-stage disease in high-risk populations; prognosis depends on stage at diagnosis and histologic subtype. Regular follow-up monitors recurrence and treatment tolerance.",
+   "b": [
+    "Endoscopic surveillance recommended for H. pylori-positive patients with atrophic gastritis.",
+    "Serological carcinoembryonic antigen (CEA) and carbohydrate antigen 19-9 (CA19-9) aid monitoring but are not screening tools.",
+    "Early gastric cancer (T1) carries >90% 5-year survival; advanced disease survival is poor.",
+    "D2 lymphadenectomy offers survival benefit in resectable locally advanced disease.",
+    "Adjuvant chemotherapy improves recurrence-free survival after curative resection.",
+    "Palliative stenting or bypass relieves obstruction in unresectable metastatic disease."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain, vomiting, or hematemesis; signs of obstruction or perforation; rapid weight loss with anemia"
+  "Difficulty swallowing or painful swallowing",
+  "Vomiting blood or black tarry stools",
+  "Persistent vomiting with inability to keep food down",
+  "Unexplained rapid weight loss",
+  "New severe upper abdominal pain",
+  "Palpable abdominal mass or visible abdominal swelling"
  ],
  "faq": [
   {
-   "q": "Why is H. pylori the main cause?",
-   "a": "It causes chronic gastritis, atrophy, and intestinal metaplasia, creating a stepwise pathway to dysplasia and cancer."
+   "q": "What is gastric adenocarcinoma?",
+   "a": "A malignant tumour of the stomach lining, most often linked to Helicobacter pylori infection."
   },
   {
-   "q": "What is the difference between intestinal and diffuse types?",
-   "a": "Intestinal type forms glandular structures and often arises in the distal stomach; diffuse type spreads as signet‑ring cells, thickening the wall (linitis plastica)."
+   "q": "What is linitis plastica?",
+   "a": "Diffuse gastric adenocarcinoma with signet ring cells that thickens the whole stomach wall, giving a leather bottle appearance."
   },
   {
-   "q": "Can gastric cancer be prevented?",
-   "a": "Eradicating H. pylori, reducing salt‑preserved food intake, and surveillance of precancerous lesions lower risk."
+   "q": "How is it confirmed?",
+   "a": "Upper gastrointestinal endoscopy with biopsy of any suspicious lesion."
   }
  ],
  "exam": [
-  "Describe the histologic features that differentiate intestinal from diffuse gastric adenocarcinoma.",
-  "Explain how the TNM stage influences treatment strategy for gastric cancer.",
-  "List the major modifiable risk factors and preventive measures for gastric adenocarcinoma."
+  "What are the two main histologic types and how do they differ? — Intestinal type forms bulky gland-forming masses; diffuse type has signet ring cells infiltrating the wall and may cause linitis plastica.",
+  "Which infection is the most common cause? — Helicobacter pylori infection is the most common aetiologic factor.",
+  "What does linitis plastica look like grossly? — The entire stomach wall is thickened and rigid, resembling a leather bottle, without a discrete mass.",
+  "What are common presenting symptoms? — Abdominal pain, abdominal swelling, vomiting, weight loss, and gastric outlet obstruction.",
+  "What investigation confirms the diagnosis? — Upper gastrointestinal endoscopy with biopsy and histologic assessment.",
+  "Why is early diagnosis difficult in low-resource settings? — Symptoms are nonspecific and patients often present late with advanced disease.",
+  "What is the difference between intestinal and diffuse Lauren classification? — Intestinal type is gland-forming and often polypoid or ulcerated; diffuse type infiltrates the wall without forming a mass.",
+  "What complication may result from tumour growth at the pylorus? — Gastric outlet obstruction causing persistent vomiting and inability to tolerate oral intake.",
+  "Which premalignant condition is associated with this cancer? — Chronic atrophic gastritis increases risk of gastric adenocarcinoma.",
+  "What role does Epstein-Barr virus play? — EBV infection is an associated aetiologic factor in some gastric adenocarcinomas."
+ ],
+ "mcqs": [
+  {
+   "q": "A 58‑year‑old man from a rural East African hospital presents with progressive epigastric pain, early satiety, and weight loss. Endoscopy shows a thickened, rigid gastric body without a discrete ulcer. Histology reveals diffuse infiltration of signet‑ring cells. Which pathogenic mechanism is most directly responsible for this tumour type?",
+   "o": [
+    "Chronic atrophic gastritis leading to intestinal metaplasia",
+    "Helicobacter pylori‑induced mucosal inflammation with cytokine release",
+    "E-cadherin (CDH1) gene loss causing loss of cell adhesion",
+    "Epstein‑Barr virus infection of gastric epithelium",
+    "Dietary nitrosamine exposure causing DNA alkylation"
+   ],
+   "a": 2,
+   "e": "Loss of E‑cadherin disrupts cell‑cell adhesion, producing diffuse infiltrative growth characteristic of signet‑ring cell carcinoma. H. pylori and atrophic gastritis drive intestinal‑type tumours; EBV is linked to a distinct molecular subtype; nitrosamines are a risk factor but not the direct mechanism."
+  },
+  {
+   "q": "A 62‑year‑old woman with known H. pylori infection presents with vomiting and a palpable epigastric mass. CT shows an irregular thickening of the gastric antrum with adjacent lymphadenopathy. Which imaging feature most strongly suggests an intestinal‑type gastric adenocarcinoma?",
+   "o": [
+    "Diffuse wall thickening without a discrete mass",
+    "Presence of a discrete ulcerated mass with irregular margins",
+    "Uniform thickening of the entire stomach resembling a leather bottle",
+    "Multiple small submucosal nodules throughout the stomach",
+    "Absence of any visible lesion on imaging"
+   ],
+   "a": 1,
+   "e": "Intestinal‑type cancers form a discrete, often ulcerated mass with irregular borders. Diffuse type shows uniform thickening (linitis plastica). Submucosal nodules suggest metastatic disease; a completely normal scan would not support cancer."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with suspected gastric cancer cannot undergo endoscopic biopsy. Which bedside test provides the most useful indirect evidence of advanced disease?",
+   "o": [
+    "Serum carcinoembryonic antigen level",
+    "Abdominal ultrasound showing ascites with malignant cells on cytology",
+    "Stool occult blood test",
+    "Physical exam finding of shifting dullness indicating free fluid",
+    "Breath test for urease activity"
+   ],
+   "a": 3,
+   "e": "Shifting dullness indicates free intraperitoneal fluid, a common sign of peritoneal carcinomatosis in advanced gastric cancer. CEA is nonspecific, ultrasound without cytology is less definitive, occult blood is nonspecific, and urease breath test detects H. pylori, not cancer."
+  },
+  {
+   "q": "A 55‑year‑old male from a low‑income setting undergoes gastrectomy for diffuse‑type gastric cancer. Which postoperative pathological finding most predicts poor prognosis?",
+   "o": [
+    "Tumour size less than 2 cm",
+    "Absence of lymphovascular invasion",
+    "Presence of signet‑ring cells with >15 % of the tumour",
+    "Negative resection margins",
+    "Absence of perineural invasion"
+   ],
+   "a": 2,
+   "e": "A high proportion of signet‑ring cells (>15 %) indicates aggressive diffuse disease and correlates with worse survival. Small tumour size and negative margins are favourable; lack of lymphovascular or perineural invasion also predicts better outcomes."
+  },
+  {
+   "q": "A 48‑year‑old patient with gastric adenocarcinoma is staged with CT and shows no distant metastases but enlarged perigastric nodes. According to the AJCC 8th edition, which stage is most appropriate?",
+   "o": [
+    "Stage IIA",
+    "Stage IIB",
+    "Stage IIIA",
+    "Stage IIIB",
+    "Stage IV"
+   ],
+   "a": 2,
+   "e": "Enlarged regional nodes without distant spread correspond to N1–N2 disease, placing the tumour in stage IIIA for most T categories. Stage IIA/IIB involve lower nodal burden; IIIB requires more extensive nodal disease; IV requires distant metastasis."
+  },
+  {
+   "q": "Which of the following dietary factors has the strongest evidence for reducing the risk of gastric adenocarcinoma in low‑resource populations?",
+   "o": [
+    "High intake of smoked meats and salted fish",
+    "Frequent consumption of fresh fruits and vegetables rich in vitamin C",
+    "Regular use of pickled vegetables with high salt content",
+    "Daily consumption of fermented dairy products",
+    "High intake of red meat cooked at high temperatures"
+   ],
+   "a": 1,
+   "e": "Fresh fruits and vegetables provide antioxidants such as vitamin C that counteract nitrosamine formation, reducing gastric cancer risk. Smoked, salted, pickled foods and high‑temperature red meat increase risk; fermented dairy has no proven protective effect."
+  },
+  {
+   "q": "A 55-year-old male from rural Tanzania presents with progressive dysphagia and weight loss. Endoscopy reveals a large ulcerated mass in the gastric body. Biopsy confirms adenocarcinoma. Which factor is the strongest modifiable risk factor for this diagnosis?",
+   "o": [
+    "Chronic alcohol use",
+    "Helicobacter pylori infection",
+    "High dietary salt intake",
+    "Cigarette smoking",
+    "Family history of colorectal cancer"
+   ],
+   "a": 1,
+   "e": "H. pylori infection is the most common aetiologic agent for gastric adenocarcinoma globally, including in East Africa. The other options are risk factors but have weaker or less consistent epidemiological associations compared to H. pylori."
+  },
+  {
+   "q": "A patient with biopsy-proven signet ring cell carcinoma of the stomach presents with marked gastric wall thickening but no discrete mass. Which histologic subtype is most consistent with these findings?",
+   "o": [
+    "Intestinal type",
+    "Diffuse type",
+    "Papillary adenocarcinoma",
+    "Mucinous carcinoma",
+    "Signet ring cell lymphoma"
+   ],
+   "a": 1,
+   "e": "Diffuse type gastric adenocarcinoma is characterized by signet ring cell infiltration without forming a discrete mass, often presenting as linitis plastica ('leather bottle stomach'). Intestinal type typically presents as a bulky, discrete mass with gland formation."
+  },
+  {
+   "q": "A 60-year-old female presents with early satiety and epigastric pain. Imaging shows gastric outlet obstruction. Which of the following is the most appropriate initial management step?",
+   "o": [
+    "Total gastrectomy",
+    "Endoscopic stent placement",
+    "Chemoradiotherapy",
+    "Proton pump inhibitor therapy",
+    "Total parenteral nutrition"
+   ],
+   "a": 1,
+   "e": "Endoscopic stent placement is the standard palliative approach for malignant gastric outlet obstruction to relieve symptoms and allow oral intake. Total gastrectomy is curative intent for localized disease, not acute obstruction."
+  },
+  {
+   "q": "A young patient with known hereditary diffuse gastric cancer syndrome undergoes genetic counseling. Which gene mutation is most strongly associated with this condition?",
+   "o": [
+    "APC",
+    "BRCA1",
+    "CDH1",
+    "TP53",
+    "MLH1"
+   ],
+   "a": 2,
+   "e": "Germline mutations in the CDH1 gene are the primary cause of hereditary diffuse gastric cancer syndrome, which significantly increases risk for diffuse type gastric adenocarcinoma. The other genes listed are associated with different cancer syndromes."
+  },
+  {
+   "q": "A patient with advanced gastric adenocarcinoma presents with new-onset confusion and myoclonus. Which paraneoplastic syndrome should be considered?",
+   "o": [
+    "Lambert-Eaton myasthenic syndrome",
+    "Dermatomyositis",
+    "Opsoclonus-myoclonus syndrome",
+    "Hypercalcemia",
+    "Syndrome of inappropriate antidiuretic hormone"
+   ],
+   "a": 2,
+   "e": "Opsoclonus-myoclonus syndrome can present with confusion and myoclonus and is a recognized, though rare, paraneoplastic syndrome associated with various solid tumours including gastric adenocarcinoma. Hypercalcemia typically presents with different neurological features."
+  },
+  {
+   "q": "A patient resected for stage II gastric adenocarcinoma is found to have positive lymph nodes. Adjuvant chemotherapy is indicated. Which regimen is most commonly recommended as first-line adjuvant therapy in current guidelines?",
+   "o": [
+    "Fluorouracil and leucovorin alone",
+    "Capecitabine alone",
+    "Docetaxel, cisplatin, and fluorouracil (DCF)",
+    "Cisplatin and epirubicin",
+    "Oxaliplatin, fluorouracil, and leucovorin (FOLFOX)"
+   ],
+   "a": 4,
+   "e": "FOLFOX (oxaliplatin, fluorouracil, and leucovorin) is a standard adjuvant regimen for resected gastric adenocarcinoma with positive nodes. DCF is typically used in the metastatic setting due to higher toxicity. Single-agent capecitabine or 5-FU are less effective combination alternatives."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the two major histologic types of gastric adenocarcinoma and their typical endoscopic appearance.",
+   "marks": 5,
+   "answer": "Intestinal type forms a discrete ulcerated or polypoid mass, often in the antrum, with glandular architecture. Diffuse type consists of signet‑ring cells infiltrating the wall, producing a thickened, rigid stomach (linitis plastica) without a distinct lesion."
+  },
+  {
+   "q": "Explain how Helicobacter pylori contributes to gastric adenocarcinoma development.",
+   "marks": 5,
+   "answer": "H. pylori induces chronic gastritis, leading to atrophic changes, intestinal metaplasia and dysplasia. The bacterium’s CagA protein disrupts epithelial signaling and promotes DNA methylation, creating a multistep pathway from inflammation to carcinoma."
+  },
+  {
+   "q": "List three key investigations for suspected gastric adenocarcinoma and the primary information each provides.",
+   "marks": 5,
+   "answer": "Upper GI endoscopy with biopsy – histologic confirmation and tumor type. Contrast‑enhanced CT abdomen – assesses depth of wall invasion and distant metastases. Endoscopic ultrasound – precisely stages T depth and regional nodal involvement."
+  },
+  {
+   "q": "Identify two common complications of advanced gastric adenocarcinoma and their clinical manifestations.",
+   "marks": 5,
+   "answer": "Gastric outlet obstruction – presents with persistent vomiting, early satiety and weight loss. Peritoneal carcinomatosis – causes ascites, abdominal distension and diffuse abdominal pain."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the epidemiology, risk factors, and pathogenesis of gastric adenocarcinoma, focusing on low‑resource settings.",
+   "marks": 20,
+   "answer": "**Epidemiology (5 marks)** Gastric adenocarcinoma is the fifth most common cancer worldwide, with highest incidence in East Asia, Eastern Europe and parts of Africa. In low‑resource hospitals, cases cluster in lower socioeconomic groups due to limited sanitation and delayed diagnosis. **Risk Factors (5 marks)** The dominant aetiologic factor is chronic Helicobacter pylori infection, especially CagA‑positive strains. Additional risks include chronic atrophic gastritis, intestinal metaplasia, dietary nitrosamines, smoking, high salt intake and Epstein‑Barr virus infection. Familial gastric cancer and hereditary diffuse gastric cancer (CDH1 mutation) are rare but relevant. **Pathogenesis (10 marks)** Persistent H. pylori‑induced inflammation leads to a cascade: chronic gastritis → atrophic gastritis → intestinal metaplasia → dysplasia → carcinoma (Correa sequence). Molecular events involve DNA hypermethylation, microsatellite instability and activation of oncogenes (e.g., C-MET). In diffuse type, CDH1 loss causes loss of E‑cadherin, permitting signet‑ring cells to infiltrate the wall, producing linitis plastica. EBV‑associated tumors show promoter hypermethylation and PD‑L1 over‑expression. The interplay of environmental, bacterial and host genetic factors drives malignant transformation."
+  },
+  {
+   "q": "Outline the diagnostic work‑up, staging, and management strategies for gastric adenocarcinoma in a low‑resource hospital, including palliative considerations.",
+   "marks": 20,
+   "answer": "**Diagnostic Work‑up (5 marks)** Initial assessment includes history, physical exam and basic labs. Upper GI endoscopy with targeted biopsies confirms diagnosis and determines histologic type. When endoscopy is unavailable, barium swallow may suggest an ulcerating mass, but biopsy remains essential. **Staging (5 marks)** Contrast‑enhanced CT of chest, abdomen and pelvis evaluates tumor depth (T), nodal status (N) and distant metastases (M). In centers with endoscopic ultrasound, T and N are refined. Staging follows the AJCC 8th edition TNM system. **Curative Management (5 marks)** For resectable disease (T1‑T3, N0‑N1, M0), gastrectomy with D2 lymphadenectomy is standard; peri‑operative chemotherapy (e.g., fluoropyrimidine‑based) improves survival where drugs are accessible. In low‑resource settings, surgery alone may be the only option. **Palliative Management (5 marks)** Unresectable or metastatic disease (M1) requires symptom control: endoscopic stenting or gastro‑jejunostomy for obstruction, nutritional support, and analgesia. Systemic therapy with oral fluoropyrimidine (e.g., capecitabine) may be used if affordable. Palliative radiotherapy can relieve bleeding. Multidisciplinary discussion, patient counseling and early hospice referral are essential to align care with limited resources."
+  }
  ],
  "related": [
-  "H. pylori infection",
-  "MALT lymphoma",
-  "Gastric ulcer",
-  "Hereditary diffuse gastric cancer",
-  "HER2‑positive gastric cancer",
-  "Endoscopic submucosal dissection"
+  "Helicobacter pylori gastritis",
+  "Chronic atrophic gastritis",
+  "Gastric lymphoma",
+  "Gastric outlet obstruction",
+  "Upper gastrointestinal endoscopy",
+  "Signet ring cell carcinoma",
+  "Lauren classification",
+  "Epstein-Barr virus associated gastric cancer"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

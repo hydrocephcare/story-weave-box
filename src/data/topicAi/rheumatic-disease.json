@@ -1,174 +1,486 @@
 {
  "medical": true,
+ "clinicalScope": "Autoimmune and inflammatory disorders affecting joints, skin, and internal organs in young adults",
+ "title": "Rheumatic Diseases",
  "subject": "Medicine",
- "summary": "Rheumatic diseases encompass autoimmune, inflammatory, and infectious conditions that affect joints, heart, and skin. In East Africa, rheumatic fever and tuberculosis‑associated arthritis are common. Clinical reasoning focuses on history, exam, and pragmatic investigations.",
+ "summary": "Rheumatic diseases are a group of autoimmune and inflammatory conditions that primarily affect the joints, skin, and internal organs. They often present with pain, swelling, and systemic symptoms, requiring clinical assessment and investigation to distinguish between the many specific entities.",
  "aka": [
-  "Rheumatic disorders",
-  "Autoimmune arthropathies"
+  "Connective tissue diseases",
+  "Autoimmune arthritis"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Autoimmune joint and organ inflammation"
+  },
+  {
+   "a": "Key test",
+   "b": "ACR/EULAR criteria for RA"
+  },
+  {
+   "a": "Distribution",
+   "b": "Common worldwide, high TB overlap in EA"
+  },
+  {
+   "a": "Drug of choice",
+   "b": "NSAIDs and steroids as first step"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Rheumatic disease refers to any condition where the immune system or infection damages musculoskeletal or cardiovascular tissues. Diagnosis combines clinical criteria, serology, imaging, and response to therapy.",
+   "h": "Definition and classification",
+   "p": "Rheumatic diseases encompass a spectrum of autoimmune and inflammatory disorders targeting connective tissues, primarily joints, but also skin, kidneys, and heart. Classification relies on clinical patterns, serology, and organ involvement to distinguish between the many specific entities.",
    "b": [
-    "Use ACR/EULAR criteria for RA; Jones criteria for rheumatic fever; 2019 SLE classification; TB arthritis requires culture or PCR"
+    "Distinguish inflammatory from mechanical joint pain",
+    "RA: symmetric small-joint swelling and morning stiffness",
+    "SLE: malar rash, oral ulcers, and multi-organ involvement",
+    "Gout: acute monoarticular swelling with tophi over time",
+    "Psoriatic arthritis: asymmetric joint swelling with skin plaques",
+    "Vasculitis: purpuric skin lesions and nerve involvement"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Rheumatic diseases affect all populations but show distinct patterns in resource-limited settings. In East Africa, the burden is shaped by infectious mimics and limited access to specialty care, requiring clinicians to differentiate inflammatory arthritis from TB or filarial arthritis.",
+   "b": [
+    "RA affects 0.5-1% of adults worldwide, higher in women",
+    "SLE prevalence 5-10 per 100,000 in Sub-Saharan Africa",
+    "Gout rising due to urbanisation and diet changes",
+    "Rheumatic fever common in children with untreated strep throat",
+    "Limited registry data hampers exact East African figures"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The development of rheumatic diseases involves a complex interplay of genetic susceptibility and environmental triggers. In low-resource settings, infections and nutritional factors modify disease expression and severity, making a detailed exposure history essential.",
+   "b": [
+    "Genetic markers like HLA-B27 in spondyloarthropathies",
+    "Smoking increases RA risk and worsens prognosis",
+    "Obesity is a major modifiable risk factor for gout",
+    "Silica exposure linked to systemic sclerosis and lupus",
+    "Infections such as HIV and hepatitis C trigger autoimmunity"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Pathogenesis begins with loss of immune tolerance to self-antigens, driven by genetic and environmental factors. This immune activation targets joints and organs, causing the clinical signs and laboratory abnormalities used for diagnosis and monitoring.",
+   "b": [
+    "Loss of tolerance triggers autoantibody production (RF, anti-CCP)",
+    "Immune complexes deposit in joints, skin, and kidneys",
+    "Synovial inflammation causes cartilage erosion and swelling",
+    "T-cell mediated damage targets blood vessels in vasculitis",
+    "Chronic inflammation leads to bone erosion and deformity"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Rheumatic diseases encompass autoimmune, inflammatory, and infectious conditions that primarily affect joints, connective tissue, and the heart. Gross pathology shows synovial hypertrophy, cartilage erosion, and periarticular osteopenia; microscopic findings include lymphocytic infiltration, plasma cells, and fibrinoid necrosis in vessel walls. Cardiac involvement may reveal Aschoff bodies in rheumatic carditis or granulomatous inflammation in tuberculosis-associated arthritis.",
+   "b": [
+    "Gross synovial hypertrophy with pannus formation eroding cartilage",
+    "Microscopic lymphocytic and plasma cell infiltration in synovium",
+    "Fibrinoid necrosis of arterial and arteriolar walls",
+    "Aschoff bodies: granulomatous cardiac lesions with Anitschkow cells",
+    "Caseous necrosis in tuberculous arthritis joints",
+    "Periarticular osteopenia and soft-tissue swelling on imaging"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with joint pain, swelling, and stiffness, often symmetric in autoimmune types. Systemic symptoms such as fever, weight loss, and rash may accompany systemic disease. Carditis presents with new murmur, pericarditis with friction rub, and heart failure signs. Cutaneous vasculitis shows purpuric lesions on dependent extremities.",
+   "b": [
+    "Morning stiffness lasting more than 30 minutes suggests inflammatory arthritis",
+    "Symmetric small-joint swelling in hands and feet typical of rheumatoid arthritis",
+    "Erythema marginatum or subcutaneous nodules in acute rheumatic fever",
+    "Pleuritic chest pain or pericardial friction rub in carditis",
+    "Malar rash or photosensitivity in systemic lupus erythematosus",
+    "Sacroiliac joint pain and morning stiffness in ankylosing spondylitis"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed history must elicit symptom duration, pattern, prior infections, and family history of autoimmune disease. Travel and exposure history are important in low-resource settings to distinguish rheumatic fever from tuberculosis. Examination assesses joint range, swelling, warmth, and specific signs such as Heberden nodes or limited chest expansion.",
+   "b": [
+    "Query preceding streptococcal sore throat or scarlet fever in rheumatic fever",
+    "Ask about duration of symptoms: acute versus insidious onset",
+    "Examine for joint effusion: warmth, swelling, and limited movement",
+    "Check for subcutaneous nodules over extensor surfaces or spine",
+    "Inspect skin for rash, ulcers, or vasculitic purpura on legs",
+    "Assess cardiac signs: apex beat, gallop rhythm, and murmur character"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging tests help confirm the diagnosis, assess disease activity, and exclude mimics. Interpretation relies on established thresholds and pattern recognition rather than isolated values. In resource-limited settings, basic tests guide decisions before advanced imaging is available.",
+   "b": [
+    "ESR/CRP: non-specific but essential baseline for inflammation",
+    "RF/anti-CCP: confirm rheumatoid arthritis; positive in >60% of cases",
+    "ASO titre: evidence of preceding strep infection for rheumatic fever",
+    "Joint aspirate: differentiate inflammatory from septic arthritis urgently",
+    "Chest X-ray: detect cardiomegaly, effusion, or lung TB changes",
+    "HLA-B27: support spondyloarthropathy diagnosis in appropriate phenotype"
    ],
    "t": [
     {
-     "a": "CRP",
-     "b": "Inflammatory activity – high levels suggest active disease"
+     "a": "ESR or CRP",
+     "b": "Answers: is there active inflammation? Elevated above normal indicates acute-phase response"
     },
     {
-     "a": "RF",
-     "b": "Positive in RA – supports diagnosis but not exclusive"
+     "a": "Rheumatoid factor or anti-CCP",
+     "b": "Answers: is this erosive autoimmune arthritis? Positive supports rheumatoid arthritis diagnosis"
     },
     {
-     "a": "ANA",
-     "b": "Positive in SLE – indicates systemic involvement"
+     "a": "ASO titre or anti-DNase B",
+     "b": "Answers: recent streptococcal infection? Rising or high titre supports rheumatic fever"
     },
     {
-     "a": "HLA‑B27",
-     "b": "Suggests ankylosing spondylitis or reactive arthritis"
+     "a": "ESR/CRP + joint aspirate",
+     "b": "Answers: septic arthritis versus inflammatory? Aspirate shows turbid fluid and neutrophils if septic"
     },
     {
-     "a": "Mantoux/IGRA",
-     "b": "Screen for latent TB before immunosuppression"
+     "a": "Chest X-ray",
+     "b": "Answers: cardiac enlargement or pulmonary infiltrates? Enlarged cardiac silhouette suggests cardiomegaly"
     },
     {
-     "a": "Synovial fluid analysis",
-     "b": "Excludes septic arthritis – look for crystals, WBC count"
+     "a": "HLA-B27 testing",
+     "b": "Answers: spondyloarthropathy likelihood? Positive increases probability of ankylosing spondylitis"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Rheumatic diseases in East Africa include acute post-streptococcal rheumatic fever and tuberculous arthritis, which can mimic each other. History of sore throat and migratory joint pain suggests rheumatic fever; chronic arthritis with fever and night sweats suggests TB. Always exclude infective endocarditis and malignancy.",
+   "b": [
+    "Migratory polyarthritis: large joints, fleeting, <3 months duration",
+    "Erythema marginatum: pink ring with central clearing on trunk",
+    "Subcutaneous nodules: firm, painless over extensor surfaces",
+    "Carditis: new murmur, pericardial friction rub",
+    "Past streptococcal infection: recent sore throat or scarlet fever",
+    "Chronic symmetrical arthritis: small joints, morning stiffness >1 hour"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by functional status and organ involvement. Use DAS28 for RA, WHO staging for TB, and SLEDAI for lupus.",
+   "p": "Rheumatic fever severity is classified by the number of major Jones criteria present; carditis indicates highest risk. Chronic rheumatic heart disease is staged by valve involvement and functional capacity. TB arthritis severity depends on joint destruction and systemic symptoms.",
    "b": [
-    "DAS28 >5.1 = high disease activity; <3.2 = remission"
+    "2 major or 1 major + 2 minor criteria: moderate severity",
+    "Carditis present: highest risk of permanent valve damage",
+    "Erythema marginatum or chorea: minor criteria only if carditis absent",
+    "Functional classification: NYHA class I to IV for valve disease",
+    "TB arthritis: ESRD >50mm/h, night sweats, weight loss indicate severe",
+    "Radiographic joint space narrowing: indicates chronic damage"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource areas, infections dominate. HIV, TB, malaria, schistosomiasis, and rheumatic fever are top culprits, followed by genetic autoimmune diseases.",
+   "h": "Management, step by step",
+   "p": "Acute rheumatic fever requires anti-inflammatory treatment and secondary prevention of recurrence. TB arthritis needs multi-drug antituberculosis therapy and joint rest. Corticosteroids are reserved for severe carditis or refractory inflammation.",
    "b": [
-    "HIV infection → immune dysregulation",
-    "TB → granulomatous arthritis",
-    "Rheumatic fever → valvular damage",
-    "Malaria → hemolytic anemia mimicking vasculitis"
+    "Penicillin G benzathine: single intramuscular injection for eradication",
+    "Secondary prophylaxis: monthly penicillin until age 25 or 10 years after last attack",
+    "Aspirin or NSAIDs: for arthritis and fever control",
+    "Corticosteroids: severe carditis, rapidly tapering over 4-6 weeks",
+    "Isoniazid-rifampicin-pyrazinamide-ethambutol: 6-month regimen",
+    "Joint immobilization: sling or splint for comfort in TB arthritis"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with joint pain, swelling, morning stiffness, fever, and systemic signs. Cardiac murmurs, skin rashes, and renal dysfunction may accompany systemic disease.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Penicillin and antituberculosis drugs are the mainstay; each has distinct absorption, distribution and toxicity profiles. Corticosteroids are adjunctive for severe inflammatory disease.",
    "b": [
-    "Polyarthritis with symmetrical swelling",
-    "Erythema nodosum in reactive arthritis",
-    "Heart murmur in rheumatic fever"
+    "Penicillin G benzathine: IM depot; slow release over 2-4 weeks",
+    "Penicillin allergy: desensitization if anaphylaxis risk low",
+    "Isoniazid: rapid absorption, hepatic metabolism, peripheral neuropathy risk",
+    "Rifampicin: induces CYP450, orange discoloration of body fluids, hepatotoxicity",
+    "Pyrazinamide: activated in acidic environments, gout flare risk",
+    "Ethambutol: optic neuritis risk, visual acuity monitoring mandatory",
+    "Corticosteroids: glucocorticoid receptor agonist, rapid absorption, HPA suppression",
+    "Adrenal crisis risk on abrupt withdrawal, monitor glucose and BP"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Prioritise tests that are affordable and available. Use clinical scoring when labs are missing.",
+   "h": "Complications and red flags",
+   "p": "Patients with rheumatic disease may develop serious systemic complications; early recognition prevents morbidity.",
    "b": [
-    "CBC – anemia, leukocytosis",
-    "ESR – non‑specific inflammation"
+    "Cardiac involvement: pericarditis, myocarditis, valvulitis can lead to heart failure.",
+    "Pulmonary hypertension from chronic inflammation increases mortality risk.",
+    "Renal disease: lupus nephritis or amyloidosis causes proteinuria and renal failure.",
+    "Severe infections: opportunistic infections due to immunosuppression.",
+    "Vasculitis: palpable purpura, neuropathy, renal or CNS involvement.",
+    "Drug toxicity: long‑term steroids cause osteoporosis, cataracts, adrenal suppression."
    ],
    "t": [
     {
-     "a": "Synovial fluid culture",
-     "b": "Rule out septic arthritis – positive culture = infection"
+     "a": "Echocardiogram",
+     "b": "Detects pericardial effusion, valve thickening, or reduced ejection fraction; abnormal if effusion >5 mm or valve thickening >2 mm."
     },
     {
-     "a": "X‑ray of affected joints",
-     "b": "Detect erosions in RA or calcifications in TB arthritis"
-    },
-    {
-     "a": "Echocardiography",
-     "b": "Assess valvular lesions in rheumatic fever"
+     "a": "Serum creatinine and urinalysis",
+     "b": "Identify proteinuria >1 g/day or hematuria indicating renal involvement."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent signs include rapidly progressive heart failure, severe pain with fever, haemoptysis, or neurological deficits. Complications: heart failure, renal failure, septic shock.",
+   "h": "Special groups",
+   "p": "Management must adapt to pregnancy, age, and comorbidities common in low‑resource settings.",
    "b": [
-    "Uncontrolled fever >38.5°C with joint swelling – suspect septic arthritis"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then control inflammation. Use drugs that are affordable and have a favourable safety profile.",
-   "b": [
-    "NSAIDs for pain and inflammation",
-    "Hydroxychloroquine for mild RA and SLE – inexpensive"
+    "Pregnancy: avoid methotrexate; use hydroxychloroquine and low‑dose steroids.",
+    "Breastfeeding: hydroxychloroquine is safe; avoid high‑dose steroids.",
+    "Children: use weight‑based methotrexate; monitor growth and bone density.",
+    "Older adults: higher risk of infection and drug toxicity; adjust doses.",
+    "Kidney disease: reduce methotrexate clearance; monitor serum creatinine.",
+    "HIV: screen for TB, use antiretroviral therapy; avoid overlapping hepatotoxic drugs."
    ],
    "t": [
     {
-     "a": "Prednisone",
-     "b": "Rapid control of inflammation – avoid if active TB or uncontrolled diabetes"
-    },
-    {
-     "a": "Azathioprine",
-     "b": "Alternative to MTX when MTX unavailable – monitor liver function"
+     "a": "HLA‑B27",
+     "b": "Predicts ankylosing spondylitis; positive in 70% of axial disease."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring of disease activity, drug toxicity, and comorbidities. Vaccinate against pneumococcus and influenza; counsel on smoking cessation.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Structured care reduces flare frequency and organ damage; vaccination and screening are essential in resource‑limited settings.",
    "b": [
-    "Monthly DAS28 in RA",
-    "Quarterly renal function in SLE"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Infections such as septic arthritis, gout, and malaria can mimic rheumatic disease.",
-   "b": [
-    "Gout – tophi, sudden monoarthritis"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Seronegative RA may have negative RF/anti‑CCP. TB arthritis may show normal CRP. HIV serology can be false‑negative early.",
-   "b": [
-    "Low CRP in TB arthritis – rely on imaging"
+    "Primary: avoid infections, maintain vaccination schedule, counsel on smoking cessation.",
+    "Secondary: regular joint counts, ESR/CRP every 3 months, adjust therapy early.",
+    "Tertiary: manage established damage with physiotherapy, orthopaedic referral.",
+    "Vaccination: influenza annually, pneumococcal 23‑vaccine, hepatitis B.",
+    "Screening: baseline renal function, liver enzymes, TB test before immunosuppression.",
+    "Public health: community education on early rheumatic fever signs to prevent sequelae."
+   ],
+   "t": [
+    {
+     "a": "Disease Activity Score 28 (DAS28)",
+     "b": "Quantifies disease activity; score >5.1 indicates high activity requiring escalation."
+    },
+    {
+     "a": "EULAR response criteria",
+     "b": "Assesses treatment response; good response if DAS28 decreases >1.2."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly worsening dyspnoea with new murmur",
-  "Severe pain with fever >38.5°C",
-  "Neurological deficits",
-  "Severe anaemia or haemoptysis"
+  "New confusion or seizures",
+  "Severe shortness of breath",
+  "High fever with stiff neck",
+  "Uncontrolled bleeding",
+  "Sudden weakness or numbness"
  ],
  "faq": [
   {
-   "q": "Why is NSAID preferred first line in low‑resource settings?",
-   "a": "They control pain, are cheap, and have a known safety profile."
+   "q": "Can rheumatic diseases be cured?",
+   "a": "Many are chronic but symptoms can be controlled with treatment."
   },
   {
-   "q": "What if a patient has both HIV and RA?",
-   "a": "Start antiretroviral therapy first, then consider hydroxychloroquine; avoid MTX until viral load is suppressed."
+   "q": "Why is TB screening needed before starting rheumatic disease drugs?",
+   "a": "Some drugs increase risk of reactivating latent TB."
   },
   {
-   "q": "How to differentiate TB arthritis from RA when imaging is limited?",
-   "a": "Look for cold abscesses, sinus tracts, and a history of TB exposure; synovial fluid culture is definitive."
+   "q": "What joint pattern suggests rheumatoid arthritis?",
+   "a": "Symmetrical small joint swelling of hands and wrists."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman presents with polyarthritis and a malar rash. What is the next best test? — ANA; positive supports SLE diagnosis.",
-  "A patient with chronic joint pain improves on NSAIDs but develops a new heart murmur. What is the likely diagnosis? — Rheumatic fever; look for ASO titre.",
-  "You have a patient with fever and monoarthritis. Synovial fluid is turbid but cultures are pending. What is the immediate management? — Start empiric antibiotics for septic arthritis.",
-  "A 45‑year‑old man with HIV on ART develops swelling of the knee. What is the most likely cause? — TB arthritis; order X‑ray and GeneXpert.",
-  "Why is prednisone avoided in a patient with active TB? — It suppresses immunity and worsens infection.",
-  "A child has a history of rheumatic fever and now has a new systolic murmur. What is the most appropriate investigation? — Echocardiography to assess valvular damage.",
-  "A patient with RA is on hydroxychloroquine but develops visual disturbances. What is the action? — Stop the drug and refer for ophthalmology.",
-  "You suspect vasculitis in a patient with rash and renal dysfunction. What test confirms it? — ANA and anti‑dsDNA; positive suggests lupus nephritis."
+  "What is the first investigation for suspected rheumatoid arthritis — ACR/EULAR criteria assessment with ESR/CRP and rheumatoid factor/anti-CCP",
+  "How does SLE joint involvement differ from rheumatoid arthritis — Non-erosive, migratory arthritis without rheumatoid nodules",
+  "Which drug is avoided in pregnancy with rheumatic disease — Methotrexate and leflunomide are teratogenic and contraindicated",
+  "What sign distinguishes septic arthritis from rheumatic disease — Hot, swollen joint with limited range of motion and fever",
+  "Why is hypertension common in SLE — Renal involvement (lupus nephritis) or corticosteroid use",
+  "What is the Jones criteria major criterion for acute rheumatic fever — Migratory polyarthritis lasting 2-3 weeks",
+  "How does sickle cell disease mimic rheumatic disease — Bone pain crises can mimic joint or bone pathology from inflammatory conditions",
+  "What skin finding suggests vasculitis in rheumatic disease — Palpable purpura or ulcers due to small vessel inflammation",
+  "Why are infections a major concern in treated rheumatic disease — Immunosuppressive therapy reduces host defence against common pathogens",
+  "What is the key investigation for suspected lupus nephritis — Urinalysis showing proteinuria/hematuria and renal function tests",
+  "How does one differentiate gout from rheumatoid arthritis — Monoarticular first metatarsophalangeal joint involvement with urate crystals"
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 22-year-old with migratory polyarthritis after a sore throat has a prolonged PR interval on ECG. Which finding best supports acute rheumatic fever?",
+   "o": [
+    "Erythema marginatum",
+    "Subcutaneous nodules",
+    "Carditis",
+    "Chorea",
+    "Arthralgia"
+   ],
+   "a": 2,
+   "e": "Carditis is a major Jones criterion; arthralgia is minor only if arthritis is not counted as a major criterion."
+  },
+  {
+   "q": "A 28-year-old woman has malar rash, oral ulcers and proteinuria. Which investigation best supports lupus nephritis?",
+   "o": [
+    "Anti-dsDNA antibody",
+    "Rheumatoid factor",
+    "Uric acid",
+    "Anti-CCP antibody",
+    "Serum creatinine"
+   ],
+   "a": 0,
+   "e": "Anti-dsDNA supports SLE and renal involvement; rheumatoid factor and anti-CCP are for rheumatoid arthritis."
+  },
+  {
+   "q": "A 45-year-old has symmetric small-joint swelling and morning stiffness lasting over one hour. Which antibody is most specific for rheumatoid arthritis?",
+   "o": [
+    "Rheumatoid factor",
+    "Anti-CCP antibody",
+    "ANA",
+    "Anti-dsDNA",
+    "ANCA"
+   ],
+   "a": 1,
+   "e": "Anti-CCP is more specific for RA than rheumatoid factor; ANA and anti-dsDNA suggest SLE."
+  },
+  {
+   "q": "A child with rheumatic fever has a painless, firm, mobile subcutaneous lump over the elbow. What is this lesion?",
+   "o": [
+    "Erythema marginatum",
+    "Subcutaneous nodule",
+    "Osler node",
+    "Janeway lesion",
+    "Splinter hemorrhage"
+   ],
+   "a": 1,
+   "e": "Subcutaneous nodules are a major Jones criterion; Osler and Janeway lesions are infective endocarditis signs."
+  },
+  {
+   "q": "A patient with long-standing rheumatoid disease develops painful red nodules on the legs. Which mechanism best explains this?",
+   "o": [
+    "Immune-complex vasculitis",
+    "Septic emboli",
+    "Uric acid deposition",
+    "Direct bacterial infection",
+    "Drug eruption"
+   ],
+   "a": 0,
+   "e": "Rheumatoid vasculitis can cause cutaneous nodules; septic emboli suggest endocarditis and uric acid causes gout."
+  },
+  {
+   "q": "A 30-year-old with ankylosing spondylitis presents with a red painful eye and photophobia. What is the most likely ocular manifestation?",
+   "o": [
+    "Anterior uveitis",
+    "Posterior uveitis",
+    "Conjunctivitis",
+    "Keratitis",
+    "Retinitis"
+   ],
+   "a": 0,
+   "e": "Anterior uveitis is strongly associated with ankylosing spondylitis; conjunctivitis is usually less painful."
+  },
+  {
+   "q": "A 35-year-old man with known rheumatoid arthritis on long-term prednisolone presents with fever and productive cough. Which investigation is most critical?",
+   "o": [
+    "Chest X-ray",
+    "Sputum Gram stain",
+    "C-reactive protein",
+    "HIV test",
+    "Tuberculin skin test"
+   ],
+   "a": 0,
+   "e": "Chest X-ray is essential to exclude pulmonary tuberculosis, a common opportunistic infection in immunosuppressed patients. Sputum Gram stain has low yield without radiographic findings. CRP is non-specific. HIV and TB tests are adjuncts but X-ray guides immediate action."
+  },
+  {
+   "q": "A 45-year-old woman with systemic lupus erythematosus presents with oliguria and hypertension. Urinalysis shows proteinuria and cellular casts. What is the most likely complication?",
+   "o": [
+    "Lupus hepatitis",
+    "Lupus nephritis",
+    "Antiphospholipid syndrome",
+    "Drug-induced lupus",
+    "Interstitial lung disease"
+   ],
+   "a": 1,
+   "e": "Renal involvement with proteinuria and cellular casts defines lupus nephritis, the leading cause of morbidity in SLE. Antiphospholipid syndrome typically presents with thrombosis. Hepatitis and lung disease do not typically cause this urinalysis pattern."
+  },
+  {
+   "q": "A 50-year-old man with suspected giant cell arthritis (GCA) has a temporal artery biopsy. Which finding confirms the diagnosis?",
+   "o": [
+    "Luminal narrowing without inflammation",
+    "Intimal hyperplasia only",
+    "Transmural lymphocytic infiltrate",
+    "Granulomatous inflammation with multinucleated giant cells",
+    "Aneurysmal dilation"
+   ],
+   "a": 3,
+   "e": "Granulomatous inflammation with multinucleated giant cells is the histologic hallmark of GCA. Luminal narrowing is a consequence, not the defining feature. Intimal hyperplasia alone is non-specific. Aneurysms occur in chronic cases."
+  },
+  {
+   "q": "A 25-year-old woman with rheumatoid arthritis planning pregnancy asks about continuing her medication. Which drug is contraindicated?",
+   "o": [
+    "Hydroxychloroquine",
+    "Prednisolone",
+    "Methotrexate",
+    "Sulfasalazine",
+    "Low-dose aspirin"
+   ],
+   "a": 2,
+   "e": "Methotrexate is teratogenic and contraindicated in pregnancy. Hydroxychloroquine and sulfasalazine are considered safe. Low-dose aspirin is often continued. Prednisolone requires dose optimization but is not absolutely contraindicated."
+  },
+  {
+   "q": "A 60-year-old man with long-standing rheumatoid arthritis presents with acute onset of unilateral leg swelling and pain. What is the most likely complication?",
+   "o": [
+    "Osteoporosis",
+    "Deep vein thrombosis",
+    "Rheumatoid nodule",
+    "Interstitial lung disease",
+    "Carotid artery stenosis"
+   ],
+   "a": 1,
+   "e": "Immobility, vasculitis, and antiphospholipid antibodies in rheumatoid arthritis increase thrombosis risk. Acute unilateral leg swelling is classic for DVT. Rheumatoid nodules are subcutaneous. ILD presents with dyspnea, not unilateral limb swelling."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four major Jones criteria for acute rheumatic fever.",
+   "marks": 5,
+   "answer": "Carditis, polyarthritis, erythema marginatum, subcutaneous nodules, and elevated acute phase reactants or preceding streptococcal infection."
+  },
+  {
+   "q": "Name two systemic features of Rheumatoid Arthritis.",
+   "marks": 5,
+   "answer": "Morning stiffness lasting more than one hour and symmetrical polyarthritis of small joints."
+  },
+  {
+   "q": "Describe the ACR/EULAR classification threshold for Rheumatoid Arthritis.",
+   "marks": 5,
+   "answer": "A score of 6 or more out of 10, based on joint involvement, serology, acute phase reactants, and symptom duration."
+  },
+  {
+   "q": "List four risk factors for tuberculosis-associated arthritis in East Africa.",
+   "marks": 5,
+   "answer": "HIV infection, diabetes mellitus, chronic steroid use, and recent or active tuberculosis infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, and management of Systemic Lupus Erythematosus.",
+   "marks": 20,
+   "answer": "**Epidemiology and Etiology** (5 marks) Systemic Lupus Erythematosus (SLE) is a chronic autoimmune disease with a female predominance, particularly in young adults. In East Africa, genetic predisposition and environmental triggers such as infections and sunlight contribute to disease onset. The exact mechanism involves loss of immune tolerance with production of nuclear autoantibodies, particularly anti-nuclear antibody (ANA) and anti-dsDNA. **Clinical Features** (5 marks) Patients present with multisystem involvement. Common features include inflammatory arthritis, malar rash, photosensitivity, oral ulcers, and serositis. Renal involvement (lupus nephritis) may present with proteinuria and hypertension. Neurological symptoms, hematological cytopenias, and sicca symptoms are also frequent. Disease activity fluctuates with flares and remissions. **Investigations** (5 marks) Diagnosis relies on clinical criteria supported by laboratory findings. ANA is positive in nearly all patients. Anti-dsDNA and anti-Sm antibodies are specific markers. Complement levels (C3, C4) are typically low during flares. Urinalysis detects protein and cellular casts if nephritis is present. Imaging and organ-specific tests guide involvement assessment. **Management** (5 marks) Treatment aims to control disease activity and prevent organ damage. Hydroxychloroquine is recommended for all patients. Non-steroidal anti-inflammatory drugs manage mild joint and musculoskeletal symptoms. Corticosteroids are used for moderate to severe disease or organ-threatening flares. Immunosuppressive agents such as methotrexate, azathioprine, or mycophenolate mofetil are steroid-sparing for refractory disease. Belimumab is an option for active autoantibody-positive SLE. **Complications** (5 marks) Untreated or poorly controlled SLE leads to significant morbidity. Major complications include end-stage renal disease from lupus nephritis, cardiovascular disease due to accelerated atherosclerosis, and neuropsychiatric lupus with cognitive dysfunction. Infections are a leading cause of mortality, particularly in patients on high-dose immunosuppression. Early diagnosis and multidisciplinary management improve survival and quality of life."
+  },
+  {
+   "q": "Describe the pathogenesis, clinical presentation, and diagnostic approach to Rheumatoid Arthritis.",
+   "marks": 20,
+   "answer": "**Pathogenesis** (5 marks) Rheumatoid Arthritis (RA) is a chronic inflammatory synovitis driven by a complex interplay of genetic susceptibility and environmental triggers. Key genetic factors include HLA-DRB1 shared epitope alleles. Environmental factors such as smoking, silica exposure, and periodontal disease trigger loss of immune tolerance. The pathogenesis involves activation of autoreactive T-cells and B-cells, production of rheumatoid factor (RF) and anti-citrullinated protein antibodies (ACPA), and pro-inflammatory cytokine release (notably TNF-α, IL-6), leading to synovial hyperplasia and pannus formation that erodes cartilage and bone. **Clinical Presentation** (5 marks) The onset is typically insidious, with symmetrical polyarthritis affecting small joints of the hands and feet. Morning stiffness lasting more than one hour is a hallmark feature. Patients may experience systemic symptoms such as low-grade fever, fatigue, and weight loss. Extra-articular manifestations include rheumatoid nodules, Sjogren's syndrome, interstitial lung disease, and vasculitis. The disease course is characterized by remissions and flares, potentially leading to joint deformity and functional disability if untreated. **Diagnostic Approach** (5 marks) Diagnosis is clinical, supported by the ACR/EULAR 2010 classification criteria. Key features assessed include the number and site of involved joints, serology (RF and ACPA titres), acute phase reactants (ESR, CRP), and symptom duration. Imaging, particularly hand and wrist X-rays, may show erosions and periarticular osteopenia. Ultrasound or MRI can detect early synovitis and cartilage damage. Differential diagnosis includes crystal arthropathies and other inflammatory arthritides. **Management** (5 marks) Early, aggressive treatment is essential to achieve remission and prevent structural damage. The 'treat-to-target' strategy guides therapy. Non-steroidal anti-inflammatory drugs provide symptomatic relief. Glucocorticoids bridge therapy until disease-modifying agents take effect. Disease-modifying antirheumatic drugs (DMARDs), particularly methotrexate, are the cornerstone of therapy. Biologic agents (TNF inhibitors, IL-6 receptor antagonists) and targeted synthetic DMARDs (e.g., JAK inhibitors) are used for inadequate responders. Physical therapy and orthopaedic surgery address functional impairment and deformity. **Complications** (5 marks) Structural complications include joint space narrowing, bone erosions, and characteristic deformities such as ulnar deviation and swan-neck deformity. Systemic complications involve increased cardiovascular risk, pulmonary fibrosis, and lymphoma risk associated with chronic inflammation and immunosuppression. Functional decline and work disability are common in poorly controlled disease. Regular monitoring for treatment side effects, particularly infection and hepatotoxicity, is mandatory."
+  }
+ ],
+ "related": [
+  "Rheumatoid Arthritis",
+  "Systemic Lupus Erythematosus",
+  "Acute Rheumatic Fever",
+  "Sickle Cell Disease",
+  "Tuberculosis",
+  "Vasculitis",
+  "Osteoarthritis",
+  "Infectious Arthritis"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-16",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

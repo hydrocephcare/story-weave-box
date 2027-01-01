@@ -1,186 +1,417 @@
 {
  "medical": true,
- "title": "Nipple Discharge Clinical Assessment",
+ "clinicalScope": "Unilateral or bilateral nipple discharge from one or multiple ducts, benign or malignant causes in reproductive-age women.",
+ "title": "Breast Pathology",
  "subject": "Pathology",
- "summary": "Nipple discharge is fluid expressed from the nipple, which can be physiological or pathological. Clinical assessment focuses on distinguishing benign from malignant causes, considering characteristics like color, consistency, and whether it's unilateral or bilateral. Early identification of red flags is crucial for timely intervention.",
- "aka": [],
+ "summary": "Nipple discharge is any fluid expressed from the nipple. It is often benign (e.g., duct ectasia, intraductal papilloma) but requires exclusion of malignancy, especially if spontaneous, unilateral, or bloody.",
+ "aka": [
+  "Galactorrhea (non-lactational)",
+  "Pathological nipple discharge"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not applicable for non-infective causes"
+  },
+  {
+   "a": "Spread",
+   "b": "Ductal system involvement"
+  },
+  {
+   "a": "Key test",
+   "b": "Ductography or cytology"
+  },
+  {
+   "a": "First-line tx",
+   "b": "Observation or excision based on findings"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Nipple discharge refers to any fluid emanating from the nipple. It is considered pathological if it is spontaneous, persistent, unilateral, from a single duct, bloody, or associated with a mass. Physiological discharge is typically bilateral, multiductal, non-spontaneous, and often milky or clear.",
+   "h": "Definition and classification",
+   "p": "Nipple discharge is classified as physiological (multilateral, bilateral, milky, associated with stimulation) or pathological (unilateral, spontaneous, blood-stained, clear, or serosanguinous). Pathological discharge warrants investigation for benign or malignant ductal pathology.",
    "b": [
-    "Pathological discharge: spontaneous, persistent, unilateral, single duct, bloody, or associated with a mass.",
-    "Physiological discharge: bilateral, multiductal, non-spontaneous, milky or clear."
+    "Physiological discharge is milky, bilateral, and multi-ductal",
+    "Pathological discharge is often unilateral or single-duct",
+    "Bloody or clear discharge is more concerning for pathology",
+    "Galactorrhea excludes lactation and suggests prolactinoma",
+    "Unilateral discharge localises the lesion to that duct",
+    "Multifocal discharge suggests duct ectasia or papillomatosis"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Nipple discharge itself is not staged, but its underlying cause, if malignant, will be staged according to standard breast cancer staging systems (e.g., TNM classification). The severity of the discharge is assessed by its characteristics and impact on the patient's quality of life.",
+   "h": "Aetiology and risk factors",
+   "p": "Common benign causes include duct ectasia and intraductal papilloma; malignancy must be excluded. Risk factors include age over 40, multiparity, smoking, and a history of breast disease or trauma.",
    "b": [
-    "Severity is determined by characteristics (e.g., bloody, spontaneous) and associated symptoms.",
-    "Underlying malignancy is staged using the TNM system."
+    "Duct ectasia is age-related ductal dilation and inflammation",
+    "Intraductal papilloma is a benign epithelial tumour in a duct",
+    "Papilloma more common in perimenopausal women",
+    "Smoking linked to duct ectasia and bloody discharge",
+    "Trauma or prior surgery can cause duct disruption",
+    "Breast cancer rare but must be excluded in unilateral cases"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The causes of nipple discharge range from benign physiological conditions to malignant processes. In low-resource settings, infections and benign conditions are common, but malignancy must always be excluded.",
+   "h": "Pathogenesis step by step",
+   "p": "Ductal pathology initiates with epithelial changes or inflammation, leading to duct dilation, secretions, and eventual discharge. The nature of the discharge correlates with the underlying cellular process and ductal architecture.",
    "b": [
-    "Physiological (e.g., pregnancy, lactation, hormonal contraceptives, stress, chest wall stimulation).",
-    "Duct ectasia: common in older women, often presents with green or brown discharge and nipple retraction.",
-    "Intraductal papilloma: benign tumor, classic triad of unilateral bloody nipple discharge, small subareolar lesion, and papillary fronds.",
-    "Fibrocystic changes: common benign breast condition, can cause clear or cloudy discharge.",
-    "Infections (e.g., mastitis, breast abscess): often associated with pain, redness, and fever; discharge may be purulent.",
-    "Galactocele: milk-filled cyst, usually after lactation ceases, presents as a palpable mass and milky discharge.",
-    "Medications (e.g., antipsychotics, opioids, some antihypertensives) causing hyperprolactinemia.",
-    "Pituitary adenoma (prolactinoma): causes hyperprolactinemia and bilateral milky discharge (galactorrhea).",
-    "Breast carcinoma: can present with bloody or serosanguinous discharge, often unilateral and from a single duct, sometimes with a palpable mass or skin changes."
+    "Ductal epithelial hyperplasia stimulates mucus production",
+    "Chronic inflammation causes ductal wall thickening and fibrosis",
+    "Papilloma projects into the duct lumen as a frond",
+    "Duct ectasia leads to dilated ducts filled with secretions",
+    "Secretions may become serosanguinous if ulceration occurs",
+    "Discharge expresses when ductal pressure exceeds outlet resistance"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients typically present with concerns about fluid leaking from their nipple. The clinical presentation is key to differentiating benign from malignant causes.",
+   "h": "Gross morphology",
+   "p": "Examination of ductal specimens or imaging reveals the structural basis of the discharge. Duct ectasia shows dilated, fibrotic ducts; papilloma shows a frond-like projection within a dilated duct.",
    "b": [
-    "Unilateral vs. bilateral: unilateral discharge is more concerning for pathology.",
-    "Single duct vs. multiple ducts: single duct discharge is more suspicious for a localized lesion.",
-    "Spontaneous vs. expressed: spontaneous discharge is more likely to be pathological.",
-    "Color: bloody or serosanguinous (pink/red) discharge is highly suspicious for malignancy or papilloma. Green or brown discharge often suggests duct ectasia. Milky discharge (galactorrhea) suggests hyperprolactinemia. Clear or yellow discharge can be benign.",
-    "Consistency: thick, sticky discharge is common in duct ectasia.",
-    "Associated symptoms: presence of a palpable mass, skin changes (dimpling, ulceration, eczema of the nipple), nipple retraction, or pain."
+    "Duct ectasia: dilated ducts with periductal fibrosis",
+    "Intraductal papilloma: frond of fibrovascular core and epithelium",
+    "Large duct papilloma: solitary, near the nipple",
+    "Small duct papilloma: multiple, deeper in the breast",
+    "Carcinoma: irregular mass or calcifications may be present",
+    "Gross appearance guides cytology and excision planning"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to identify the underlying cause. The availability of advanced imaging and pathology services may vary in low-resource settings, necessitating a strong reliance on clinical assessment and basic imaging.",
+   "h": "Microscopic morphology",
+   "p": "Intraductal papilloma shows branching fibrovascular cores lined by benign epithelial cells within dilated ducts. Duct ectasia features dilated ducts filled with inspissated secretions and periductal chronic inflammation with lipid-laden macrophages. Fibroadenoma presents as a well-circumscribed biphasic lesion of glandular and stromal components. Intraductal carcinoma exhibits pleomorphic cells with nuclear atypia and necrosis within the duct. Tubular carcinoma shows small, uniform glands with minimal stromal reaction.",
+   "b": [
+    "Intraductal papilloma: branching fibrovascular cores lined by benign epithelium",
+    "Duct ectasia: dilated ducts with inspissated secretions and chronic inflammation",
+    "Fibroadenoma: well-circumscribed biphasic lesion of glandular and stromal elements",
+    "Intraductal carcinoma: pleomorphic cells with nuclear atypia and ductal necrosis",
+    "Tubular carcinoma: small uniform glands with minimal stromal reaction and pushing borders"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Nipple discharge is the primary symptom; its colour and ductal origin help differentiate causes. Intraductal papilloma typically presents with unilateral, often bloody or clear discharge from a single duct. Duct ectasia produces thick, green or brown discharge, frequently from multiple ducts. Pathological discharge may be associated with a palpable subareolar mass or nipple retraction. Bilateral or spontaneous discharge may be physiological or related to medication.",
+   "b": [
+    "Unilateral bloody discharge suggests intraductal papilloma or carcinoma",
+    "Green or brown thick discharge points to duct ectasia",
+    "Single duct origin localises the lesion to one duct",
+    "Associated palpable subareolar mass indicates possible papilloma",
+    "Nipple retraction or skin dimpling raises concern for malignancy",
+    "Bilateral or multicolour discharge may be physiological or drug-induced"
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Imaging and ductal evaluation are key to diagnosis. Mammography and ultrasound identify the lesion and assess for multifocal disease. Ductography (galactography) visualises the ductal anatomy and filling defects. Cytology or histology from duct lavage or excised tissue confirms the diagnosis. Pathology reports grade cellular atypia to distinguish benign from malignant lesions.",
+   "b": [
+    "Mammography/ultrasound identifies the mass and multifocality",
+    "Ductography visualises ductal anatomy and filling defects",
+    "Cytology/histology from excised tissue confirms diagnosis",
+    "Ductal lavage cells assessed for atypia or malignancy",
+    "Pathology report differentiates benign papilloma from carcinoma",
+    "Tissue diagnosis required for definitive staging"
+   ],
    "t": [
     {
-     "a": "Detailed history and physical examination",
-     "b": "Answers: Characteristics of discharge (color, consistency, spontaneity, unilateral/bilateral, single/multiductal), associated symptoms (lump, pain, skin changes, nipple retraction), menstrual history, medication use, obstetric history, family history of breast cancer. What it means: Guides initial suspicion towards ben"
+     "a": "Mammography",
+     "b": "Identifies mass and assesses for multifocal disease"
     },
     {
-     "a": "Nipple discharge smear cytology (if available)",
-     "b": "Answers: Presence of atypical or malignant cells. What it means: A positive result suggests malignancy, but a negative result does not rule it out due to low sensitivity."
+     "a": "Ductography (galactography)",
+     "b": "Visualises ductal anatomy and filling defects"
     },
     {
-     "a": "Mammography (for women over 40 or with risk factors)",
-     "b": "Answers: Identifies masses, calcifications, or architectural distortions. What it means: Abnormal findings warrant further investigation (e.g., ultrasound, biopsy). May be limited in dense breasts."
+     "a": "Ultrasound",
+     "b": "Characterises the lesion and guides biopsy"
     },
     {
-     "a": "Breast ultrasound",
-     "b": "Answers: Evaluates palpable masses, ductal abnormalities, and can differentiate solid from cystic lesions. Useful for younger women with dense breasts. What it means: Can identify intraductal lesions, cysts, or solid masses. Essential for guiding biopsies."
-    },
-    {
-     "a": "Ductography (galactography) (if available)",
-     "b": "Answers: Visualizes the ductal system to identify intraductal lesions. What it means: Can pinpoint the location and nature of intraductal papillomas or other lesions causing discharge. May not be widely available."
-    },
-    {
-     "a": "Prolactin levels",
-     "b": "Answers: Measures serum prolactin. What it means: Elevated levels suggest hyperprolactinemia, which can be caused by medications, pituitary adenoma, or other endocrine disorders. Requires further investigation (e.g., pituitary MRI) if elevated."
-    },
-    {
-     "a": "Thyroid stimulating hormone (TSH)",
-     "b": "Answers: Screens for hypothyroidism. What it means: Hypothyroidism can cause hyperprolactinemia and galactorrhea."
-    },
-    {
-     "a": "Excisional biopsy of the involved duct (microdochectomy)",
-     "b": "Answers: Provides definitive histological diagnosis of the lesion causing the discharge. What it means: Therapeutic and diagnostic, especially for persistent pathological discharge where other investigations are inconclusive or suspicious."
+     "a": "Histopathology",
+     "b": "Confirms diagnosis and grades atypia"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain features of nipple discharge are red flags for malignancy and require urgent investigation.",
+   "h": "Grading and staging",
+   "p": "Intraductal papilloma and duct ectasia are benign conditions and do not use TNM staging. Intraductal carcinoma is classified using the WHO/ TNM system: Stage 0 (carcinoma in situ) involves the duct without invasion; Stage I involves invasion ≤2 cm without lymph node metastasis. Treatment shifts from observation or simple excision for benign lesions to wider excision or mastectomy with sentinel node biopsy for invasive or high-grade disease.",
    "b": [
-    "Bloody or serosanguinous discharge.",
-    "Unilateral, spontaneous discharge from a single duct.",
-    "Associated palpable breast mass.",
-    "Skin changes (dimpling, ulceration, peau d'orange, nipple retraction).",
-    "Discharge occurring in a male.",
-    "Persistent discharge despite conservative management."
+    "Intraductal papilloma: benign; no TNM staging applied",
+    "Duct ectasia: benign; managed conservatively or surgically if bothersome",
+    "Intraductal carcinoma Stage 0: carcinoma in situ, confined to duct",
+    "Intraductal carcinoma Stage I: invasion ≤2 cm, no lymph node spread",
+    "Invasive carcinoma: treatment escalates to mastectomy or breast-conserving surgery",
+    "Sentinel lymph node biopsy performed if invasive disease suspected"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management depends on the underlying cause. Benign conditions may require observation or symptomatic treatment, while malignant causes necessitate surgical intervention, chemotherapy, or radiation.",
+   "h": "Complications and prognosis",
+   "p": "Pathological nipple discharge requires exclusion of malignancy; prognosis is excellent for benign causes like duct ectasia or papilloma but guarded if cancer is present. In low-resource settings, delayed presentation of breast cancer worsens outcomes significantly.",
    "b": [
-    "Physiological discharge: reassurance, avoidance of nipple stimulation, review of medications.",
-    "Duct ectasia: reassurance, warm compresses, analgesia for discomfort. Surgery (microdochectomy) for persistent, bothersome discharge or to rule out malignancy.",
-    "Intraductal papilloma: surgical excision (microdochectomy) is usually curative and provides definitive diagnosis.",
-    "Hyperprolactinemia: treat the underlying cause (e.g., medication review, dopamine agonists like bromocriptine or cabergoline for prolactinoma).",
-    "Infections (mastitis, abscess): antibiotics (e.g., flucloxacillin or clindamycin if penicillin allergic), incision and drainage for abscesses.",
-    "Breast carcinoma: multidisciplinary approach involving surgery (lumpectomy or mastectomy), chemotherapy, radiation therapy, and hormonal therapy, tailored to the specific cancer type and stage."
+    "Malignant transformation risk highest with unilateral bloody discharge",
+    "Duct ectasia rarely progresses to carcinoma but causes chronic infection",
+    "Intraductal papilloma benign but may coexist with atypical hyperplasia",
+    "Breast abscess formation if infection complicates duct pathology",
+    "Late presentation of cancer common in East Africa due to awareness gaps",
+    "Regular follow-up essential after benign diagnosis to detect change"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up is crucial to monitor for recurrence or progression, especially for benign conditions with malignant potential. Prevention focuses on early detection and managing risk factors.",
+   "h": "Treatment principles",
+   "p": "Management depends on underlying cause; most benign conditions require observation or simple excision, while malignancy demands multimodal therapy. In resource-limited settings, access to pathology and radiotherapy limits treatment feasibility.",
    "b": [
-    "Regular breast self-examination and clinical breast examination.",
-    "Annual mammography for women over 40 or as per national guidelines.",
-    "For benign conditions, follow-up to ensure resolution or stability of symptoms.",
-    "For treated malignancies, regular surveillance as per oncology protocols."
+    "Duct ectasia: conservative management, warm compresses, analgesia",
+    "Intraductal papilloma: surgical excision if discharge persistent or bothersome",
+    "Papilloma with atypia: excision with wider margins considered",
+    "Breast cancer: surgery, chemotherapy, radiotherapy based on stage",
+    "Antibiotics only if secondary infection present, not for sterile discharge",
+    "Referral centre required for cancer treatment pathways"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Nipple discharge can be confused with other breast conditions or even normal physiological processes.",
+   "h": "Clinical-pathological correlations",
+   "p": "Discharge colour and laterality localise the pathology; bloody or clear spontaneous discharge from a single duct usually indicates intraductal lesion, while green/brown multiductorial discharge suggests duct ectasia. Histology of excised duct confirms diagnosis.",
    "b": [
-    "Galactorrhea: specifically milky discharge, often bilateral and multiductal, usually due to hyperprolactinemia, distinct from other types of pathological discharge.",
-    "Skin conditions around the nipple: eczema or dermatitis can cause weeping or crusting that might be mistaken for discharge.",
-    "Breast abscess rupture: purulent discharge from a skin opening, distinct from discharge from the nipple ducts."
+    "Unilateral bloody discharge: highly suspicious for intraductal papilloma or carcinoma",
+    "Green or brown sticky discharge: typical of duct ectasia in perimenopausal women",
+    "Multiductorial discharge from multiple pores: often physiological or ectasia",
+    "Clear watery discharge may indicate duct ectasia or early malignancy",
+    "Palpable subareolar mass with discharge: strongly suggests papilloma",
+    "Ductography or ultrasound localises the leaking duct for surgery"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain investigation results can be misleading, requiring careful clinical correlation.",
+   "h": "Exam approach",
+   "p": "Structured breast examination identifies the discharge source, associated mass, and skin changes; in low-resource settings, visual inspection and palpation are the primary tools, with imaging and histology as confirmatory steps. Always examine the contralateral breast.",
    "b": [
-    "Nipple discharge cytology: low sensitivity means a negative result does not rule out malignancy, especially for intraductal lesions.",
-    "Mammography in dense breasts: reduced sensitivity for detecting masses in younger women or those with dense breast tissue.",
-    "Normal prolactin levels: does not exclude all causes of galactorrhea, as levels can fluctuate or be influenced by sampling time.",
-    "Absence of a palpable mass: malignancy can present solely with nipple discharge without a detectable lump."
+    "Inspect nipples at rest and with stimulation for discharge character",
+    "Palpate both breasts and axillae for discrete masses or thickening",
+    "Note nipple retraction, skin dimpling, or ulceration as red flags",
+    "Check for axillary lymphadenopathy suggesting spread",
+    "Express discharge gently to assess colour, consistency, and duct origin",
+    "Document laterality and whether single or multiple ducts involved"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Bloody or serosanguinous nipple discharge",
-  "Unilateral, spontaneous discharge from a single duct",
-  "Nipple discharge associated with a new breast lump or skin changes",
-  "Nipple discharge in a male",
-  "Persistent discharge that is concerning or increasing"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Is all nipple discharge serious?",
-   "a": "No, many causes of nipple discharge are benign, such as hormonal changes, certain medications, or duct ectasia. However, any new or concerning discharge, especially if bloody or unilateral, should be evaluated by a clinician."
+   "q": "What causes unilateral bloody nipple discharge?",
+   "a": "Intraductal papilloma is the most common cause of spontaneous unilateral bloody discharge."
   },
   {
-   "q": "Can nipple discharge be a sign of cancer?",
-   "a": "Yes, nipple discharge, particularly if it is bloody, spontaneous, unilateral, and from a single duct, can be a symptom of breast cancer. It is crucial to investigate such discharge promptly to rule out malignancy."
+   "q": "How does duct ectasia differ from papilloma in nipple discharge?",
+   "a": "Duct ectasia typically causes thick, green or brown discharge from multiple ducts in older multiparous women, while papilloma causes single duct, often bloody discharge."
   },
   {
-   "q": "What is the most common cause of bloody nipple discharge?",
-   "a": "The most common benign cause of bloody nipple discharge is an intraductal papilloma. However, breast cancer must always be considered and excluded, especially if other red flags are present."
+   "q": "Can nipple discharge be physiological?",
+   "a": "Yes, physiological discharge is bilateral, multilateral, and milky or clear, often related to stimulation or medication."
   }
  ],
  "exam": [
-  "A 45-year-old multiparous woman presents with a green, sticky, bilateral nipple discharge that she can express. She has no palpable lumps or skin changes. What is the most likely diagnosis and how would you manage her? — Most likely duct ectasia. Reassurance, warm compresses, analgesia if painful. Consider microdochectomy if bothersome or to rule out malignancy if atypical features develop.",
-  "A 30-year-old woman, not pregnant or lactating, presents with spontaneous, bilateral milky nipple discharge. What are your initial diagnostic steps? — Check prolactin and TSH levels. Review medication history for drugs causing hyperprolactinemia (e.g., antipsychotics, opioids). If prolactin is elevated, consider pituitary MRI to rule out prolactinoma.",
-  "You are examining a 55-year-old woman with a new onset, unilateral, bloody nipple discharge from a single duct. What are the critical 'red flags' you would look for on examination, and what is your immediate next step? — Red flags: palpable mass, skin dimpling, nipple retraction, ulceration. Immediate next step: urgent referral for triple assessment (clinical exam, imaging like mammogram/ultrasound, and biopsy if indicated).",
-  "A patient in a rural clinic presents with purulent nipple discharge, redness, and pain in one breast. What is your differential diagnosis and initial management? — Differential: acute mastitis, breast abscess. Initial management: broad-spectrum antibiotics (e.g., flucloxacillin or clindamycin), warm compresses, analgesia. If no improvement or fluctuance, consider ultrasound for abscess drainage.",
-  "Why is nipple discharge cytology often considered to have low sensitivity for detecting malignancy, and what implications does this have for diagnosis? — Low sensitivity because malignant cells may not exfoliate into the discharge or may be diluted. Implications: a negative cytology result does not rule out malignancy, especially if other clinical or imaging findings are suspicious; further investigation (e.g., biopsy) is often required.",
-  "A 60-year-old man presents with unilateral bloody nipple discharge. What is the significance of this presentation, and what investigations are paramount? — Significance: nipple discharge in men is always considered highly suspicious for malignancy until proven otherwise. Investigations: urgent mammography, breast ultrasound, and core needle biopsy of any suspicious lesion or the duct if no mass is found."
+  "What is the most common pathological cause of unilateral bloody nipple discharge — key points?",
+  "Describe the clinical features that distinguish an intraductal papilloma from duct ectasia — key points?",
+  "Why is bilateral multilateral discharge usually physiological rather than pathological — key points?",
+  "What skin and nipple findings suggest malignancy in a patient with nipple discharge — key points?",
+  "How would you assess a patient with spontaneous unilateral nipple discharge in a resource-limited setting — key points?",
+  "What is the significance of a palpable subareolar lump in a patient with nipple discharge — key points?",
+  "Why should oestrogen-progesterone therapy be avoided in galactorrhoea — key points?",
+  "Describe the classic triad associated with intraductal papilloma — key points?",
+  "What investigation is first-line for persistent unilateral bloody nipple discharge — key points?",
+  "How does nipple retraction relate to the underlying pathology — key points?",
+  "What red flag symptoms in nipple discharge warrant urgent referral — key points?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 39-year-old woman presents with unilateral bloody nipple discharge. Which finding on ductography is most characteristic of intraductal papilloma?",
+   "o": [
+    "Multiple microcalcifications on mammogram",
+    "Single filling defect in a dilated duct",
+    "Diffuse microductal dilatation without filling defects",
+    "Smooth contrast outlining of all ducts",
+    "Segmental enhancement on MRI"
+   ],
+   "a": 1,
+   "e": "Intraductal papilloma typically presents as a solitary filling defect within a dilated duct on ductography, corresponding to the classic triad of bloody discharge + subareolar lesion + papillary fronds. Other options represent different pathologies."
+  },
+  {
+   "q": "A 55-year-old woman presents with unilateral greenish nipple discharge. Which investigation is most appropriate to exclude malignancy?",
+   "o": [
+    "Diagnostic mammography alone",
+    "Ultrasound-guided core biopsy of the mass",
+    "Ductoscopy with cytology",
+    "Serum CA 15-3 tumour marker",
+    "Therapeutic nipple excision"
+   ],
+   "a": 2,
+   "e": "Ductoscopy allows direct visualisation of the duct and targeted biopsy of the lesion, which is the gold standard for evaluating unilateral nipple discharge to exclude carcinoma. Mammography may be normal in young patients."
+  },
+  {
+   "q": "A 45-year-old multiparous woman presents with bilateral thick greenish nipple discharge. Which condition is most likely?",
+   "o": [
+    "Intraductal papilloma",
+    "Duct ectasia",
+    "Breast cancer",
+    "Prolactinoma",
+    "Galactorrhoea"
+   ],
+   "a": 1,
+   "e": "Duct ectasia classically affects multiparous women in the 5th–6th decade, producing thick green or brown discharge from multiple ducts. Intraductal papilloma typically causes unilateral bloody discharge from a single duct."
+  },
+  {
+   "q": "A 28-year-old woman presents with spontaneous clear nipple discharge from multiple ducts. Prolactin level is normal. Which is the most appropriate next step?",
+   "o": [
+    "MRI brain with contrast",
+    "Repeat prolactin in 6 weeks",
+    "Ductogram",
+    "Breast ultrasound",
+    "Therapeutic trial of cabergoline"
+   ],
+   "a": 3,
+   "e": "Normal prolactin with spontaneous clear discharge from multiple ducts suggests duct ectasia or physiological variation; ductography or ultrasound is indicated. Empiric cabergoline is not warranted without hyperprolactinaemia."
+  },
+  {
+   "q": "Which clinical sign is most suggestive of underlying breast cancer in a patient with nipple discharge?",
+   "o": [
+    "Unilateral bloody discharge from a single duct",
+    "Bilateral greenish thick discharge",
+    "Discharge expressing from multiple ducts",
+    "Discharge that is milky and bilateral",
+    "Discharge that is clear and spontaneous"
+   ],
+   "a": 0,
+   "e": "Unilateral bloody nipple discharge is the most concerning feature for malignancy, especially when associated with a palpable subareolar mass. Benign causes typically present with bilateral green discharge or milky bilateral discharge."
+  },
+  {
+   "q": "A 60-year-old woman presents with unilateral serosanguinous nipple discharge. Ductography shows a filling defect with associated ductal dilatation. Which is the most likely diagnosis?",
+   "o": [
+    "Duct ectasia",
+    "Intraductal papilloma",
+    "Invasive ductal carcinoma",
+    "Mammary duct fistula",
+    "Periductal mastitis"
+   ],
+   "a": 1,
+   "e": "The combination of unilateral serosanguinous discharge and a filling defect on ductography is classic for intraductal papilloma. Duct ectasia typically shows diffuse dilatation without a discrete filling defect."
+  },
+  {
+   "q": "A 39-year-old woman presents with unilateral bloody nipple discharge. Which finding on ductography is most characteristic of intraductal papilloma?",
+   "o": [
+    "Multiple microcalcifications in the duct",
+    "Solitary filling defect with frond-like projections",
+    "Diffuse ductal dilation with contrast stasis",
+    "Segmental duct irregularity with abrupt cut-off",
+    "Bilateral ductal ectasia with thick secretions"
+   ],
+   "a": 1,
+   "e": "Intraductal papilloma classically shows a solitary filling defect with frond-like projections or papillary fronds with fibrovascular cores on ductography, corresponding to the classic triad of unilateral bloody discharge + small subareolar lesion + papillary fronds."
+  },
+  {
+   "q": "A 55-year-old multiparous woman has thick greenish nipple discharge and nipple retraction. Which condition is most likely?",
+   "o": [
+    "Intraductal papilloma",
+    "Duct ectasia",
+    "Breast cancer",
+    "Physiological discharge",
+    "Prolactinoma"
+   ],
+   "a": 1,
+   "e": "Duct ectasia typically affects 5th–6th decade multiparous women, producing thick green or brown secretions; nipple retraction can occur due to fibrosis, but bloody discharge points away from this benign entity."
+  },
+  {
+   "q": "Which investigation is the gold standard for evaluating unilateral bloody nipple discharge to rule out malignancy?",
+   "o": [
+    "Mammography alone",
+    "Ultrasound-guided core biopsy",
+    "Ductoscopy with biopsy",
+    "Serum prolactin level",
+    "Therapeutic nipple aspiration"
+   ],
+   "a": 2,
+   "e": "Ductoscopy with targeted biopsy allows direct visualisation of the duct and histopathological confirmation, essential to exclude carcinoma in new-onset unilateral bloody discharge."
+  },
+  {
+   "q": "A patient with galactorrhea and amenorrhoea has elevated prolactin. Which medication class is first-line for prolactinoma?",
+   "o": [
+    "Dopamine agonists",
+    "SERMs",
+    "Aromatase inhibitors",
+    "Octreotide",
+    "Cabergoline-resistant agents"
+   ],
+   "a": 0,
+   "e": "Dopamine agonists such as cabergoline normalise prolactin and shrink prolactinomas; they are first-line therapy. SERMs and aromatase inhibitors are not standard for prolactin-secreting adenomas."
+  },
+  {
+   "q": "In a low-resource setting, a woman presents with unilateral bloody nipple discharge. What is the most important next step before imaging?",
+   "o": [
+    "Serum calcium",
+    "Pregnancy test",
+    "HIV test",
+    "Thyroid function",
+    "Duct clearance"
+   ],
+   "a": 1,
+   "e": "Excluding pregnancy is essential as physiological nipple discharge can occur gravidarum; other endocrine causes are less urgent than ruling out gestation before invasive investigation."
+  },
+  {
+   "q": "A 45-year-old woman has spontaneous clear unilateral nipple discharge from a single duct. Which feature most strongly suggests malignancy?",
+   "o": [
+    "Bilateral symmetry",
+    "Multifocal duct involvement",
+    "Single duct origin",
+    "Greenish colour",
+    "Association with lactation"
+   ],
+   "a": 1,
+   "e": "Multifocal duct involvement on imaging or histology is a red flag for underlying malignancy; single duct origin is more typical of benign papilloma or ectasia, though malignancy must still be excluded."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the clinical differentiation between a solitary intraductal papilloma and duct ectasia as causes of unilateral bloody nipple discharge.",
+   "marks": 5,
+   "answer": "Solitary intraductal papilloma typically presents with unilateral bloody or clear discharge from a single duct, often associated with a palpable subareolar mass. Duct ectasia usually affects multiparous women in the 5th-6th decade, producing thick green or brown discharge from multiple ducts, without a discrete mass, and features ductal dilation and periductal fibrosis on histology."
+  },
+  {
+   "q": "Outline the 'classic triad' and diagnostic significance of intraductal papilloma in a patient with nipple discharge.",
+   "marks": 5,
+   "answer": "The classic triad consists of unilateral bloody nipple discharge, a small subareolar lesion, and papillary fronds with fibrovascular cores seen on imaging or surgery. This triad is highly suggestive of an intraductal papilloma, the most common cause of spontaneous unilateral nipple discharge, warranting duct excision to rule out malignancy."
+  },
+  {
+   "q": "Explain the pathological features of duct ectasia and how it mimics breast carcinoma.",
+   "marks": 5,
+   "answer": "Duct ectasia involves dilation of subareolar ducts with periductal chronic inflammation and lipid-laden macrophages (Histiocytes). Fibrosis and retraction can mimic carcinoma on imaging. However, it is a benign condition associated with age and parity, not smoking, and the histology shows dilated ducts without atypia, distinguishing it from ductal carcinoma."
+  },
+  {
+   "q": "Describe the recommended investigation and management pathway for a patient with new-onset unilateral bloody nipple discharge.",
+   "marks": 5,
+   "answer": "Initial assessment includes clinical examination and imaging (mammography/ultrasound). Ductography or MRI may localize the duct. The gold standard management is surgical excision (microdochectomy or total duct excision) of the affected duct to obtain a histopathological diagnosis and relieve symptoms, as pathology is required to exclude intraductal carcinoma."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, and management of pathological nipple discharge.",
+   "marks": 20,
+   "answer": "**Physiological and Pathological Causes** Nipple discharge is classified as physiological (multilateral, bilateral, green, or serous, often bilateral) or pathological (unilateral, spontaneous, blood-stained or clear). Pathological causes include intraductal papilloma, duct ectasia, and duct carcinoma. Intraductal papilloma is the most common cause of unilateral bloody discharge, typically in perimenopausal women. Duct ectasia presents with thick, green or brown discharge from multiple ducts in multiparous women aged 5th-6th decade. Duct carcinoma may present with bloody discharge, often associated with a mass, skin dimpling, or nipple retraction. **Clinical Features and Mechanism** The mechanism depends on the lesion: papilloma arises from a solitary ductal proliferation causing obstruction and bleeding; ectasia involves ductal dilation and secretions; carcinoma involves malignant epithelial growth. Clinical features include discharge colour (brown, green, clear, or bloody), laterality (unilateral vs bilateral), and association with a mass or skin changes. A thorough history must assess laterality, spontaneity, colour, and relation to menstrual cycle. **Investigations** Investigation aims to localize the duct and exclude malignancy. Clinical examination assesses for a subareolar mass. Imaging includes mammography and ultrasound, particularly in women over 40 or with risk factors. Ductography (galactography) is used to opacify the discharging duct. MRI may be employed in complex cases. Cytology of the discharge has limited sensitivity and is not routinely recommended as a primary diagnostic tool. **Management** Management is directed at the underlying cause. For intraductal papilloma, surgical excision of the affected duct (microdochectomy) is the standard treatment to relieve symptoms and obtain histology. Duct ectasia is often managed conservatively if asymptomatic, but excision may be performed if discharge is persistent or bothersome. Duct carcinoma requires definitive surgical management, often mastectomy, followed by adjuvant therapy based on staging and receptor status. All patients with new-onset unilateral bloody discharge require histopathological confirmation via excision biopsy."
+  }
  ],
  "related": [
-  "Breast Cancer",
+  "Breast lump assessment",
+  "Galactorrhoea",
+  "Breast cancer screening",
   "Mastitis",
-  "Hyperprolactinemia",
-  "Duct Ectasia",
-  "Intraductal Papilloma",
-  "Breast Lumps",
-  "Galactorrhea",
-  "Breast Abscess"
+  "Fibroadenoma",
+  "Ductal carcinoma in situ",
+  "Hormonal evaluation of nipple discharge",
+  "Imaging of breast symptoms"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-07",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

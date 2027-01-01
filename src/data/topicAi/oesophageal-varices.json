@@ -1,208 +1,479 @@
 {
  "medical": true,
+ "clinicalScope": "Oesophageal varices in adults with portal hypertension, especially cirrhosis, in East African and low-resource hospitals",
+ "title": "Oesophageal Varices",
  "subject": "Medicine",
- "summary": "Oesophageal varices are dilated veins in the distal oesophagus caused by portal hypertension, most often from cirrhosis. They bleed massively and require urgent recognition and treatment. Management balances bleeding control, infection prevention and long‑term portal pressure reduction.",
+ "summary": "Oesophageal varices are swollen veins in the lower gullet that can burst and cause dangerous vomiting of blood. They form when liver scarring raises pressure in the portal vein, forcing blood into fragile oesophageal veins.",
  "aka": [
-  "Esophageal varices",
-  "Oesophageal variceal disease"
+  "Oesophageal varices",
+  "Oesophageal varicosities"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Portal hypertension, most often from cirrhosis"
+  },
+  {
+   "a": "Key test",
+   "b": "Upper gastrointestinal endoscopy"
+  },
+  {
+   "a": "First-line bleed control",
+   "b": "Endoscopic band ligation plus vasoactive drug and antibiotics"
+  },
+  {
+   "a": "Classic presentation",
+   "b": "Painless haematemesis or melaena with shock signs"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Oesophageal varices are submucosal veins in the lower oesophagus that become enlarged when portal pressure rises. Diagnosis is confirmed by upper GI endoscopy, which visualises the varices and grades their size.",
+   "h": "Definition and classification",
+   "p": "Oesophageal varices are dilated submucosal veins in the lower oesophagus caused by portal hypertension. They are a complication of chronic liver disease and a major cause of upper gastrointestinal bleeding.",
    "b": [
-    "Endoscopy is gold standard"
+    "Dilated tortuous veins in the distal oesophagus and proximal gastric cardia",
+    "Form when portal pressure rises and blood flows into collateral veins",
+    "Classified by size as small or large varices",
+    "Red colour signs on endoscopy indicate higher bleeding risk",
+    "Grade 1 to 4 by endoscopic size",
+    "Can bleed massively and cause hypovolaemic shock"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Varices develop in most patients with advanced cirrhosis and are common where chronic liver disease is frequent. In East Africa, viral hepatitis and hepatic schistosomiasis are important underlying causes.",
+   "b": [
+    "Occur in about 90 percent of patients with cirrhosis over time",
+    "Most common worldwide cause is alcoholic liver disease",
+    "Hepatic schistosomiasis is the second most common global cause",
+    "Common in Kenya and East Africa where schistosomiasis and hepatitis B are endemic",
+    "Risk rises as liver fibrosis and portal hypertension worsen",
+    "Men and women affected according to underlying liver disease prevalence"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Any condition that blocks portal venous flow or increases intrahepatic resistance can cause varices. Cirrhosis is the dominant cause in most settings.",
+   "b": [
+    "Cirrhosis from alcohol, hepatitis B, hepatitis C or schistosomiasis",
+    "Portal vein thrombosis without cirrhosis",
+    "Budd-Chiari syndrome obstructing hepatic venous outflow",
+    "Schistosomal pipe-stem fibrosis in presinusoidal portal hypertension",
+    "Advanced fibrosis raises resistance to portal blood flow",
+    "Splenomegaly and ascites often accompany variceal disease"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Chronic liver injury causes fibrosis and raised intrahepatic resistance, increasing portal venous pressure. Blood is diverted through collateral channels, including fragile oesophageal veins that dilate and may rupture.",
+   "b": [
+    "Liver fibrosis increases resistance to portal blood flow",
+    "Portal pressure rises above the normal threshold",
+    "Portosystemic collaterals open to bypass the liver",
+    "Lower oesophageal submucosal veins enlarge into varices",
+    "Variceal wall thins and becomes prone to rupture",
+    "Rupture causes haematemesis, melaena and shock"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Oesophageal varices are dilated veins in the lower oesophagus caused by portal hypertension, most often from cirrhosis. Portal blood bypasses the liver and flows into collateral veins, which enlarge under pressure and can rupture causing massive bleeding.",
+   "b": [
+    "Portal hypertension raises pressure in the portal vein and its tributaries.",
+    "Blood shunts into the left gastric vein and distal oesophageal submucosal venous plexus.",
+    "Repeated pressure stretches and tortuously dilates submucosal veins in the lower oesophagus.",
+    "The overlying mucosa becomes thin and fragile, prone to erosion and rupture.",
+    "Organs affected: liver, portal vein, lower oesophagus, proximal stomach, spleen.",
+    "Microscopy shows dilated thin-walled veins beneath thinned mucosa with possible erosion."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most varices cause no symptoms until they bleed. A bleed presents as sudden vomiting of blood or black tarry stools and can rapidly cause shock.",
+   "b": [
+    "Unbleeding varices are usually asymptomatic and found only on endoscopy.",
+    "Haematemesis: vomiting bright red blood or coffee-ground material.",
+    "Melena: black, foul-smelling, tarry stools from digested blood.",
+    "Hematemesis may be massive and life-threatening within minutes.",
+    "Signs of hypovolaemic shock: pale, sweaty, fast weak pulse, low blood pressure, confusion.",
+    "Signs of chronic liver disease may be present: jaundice, ascites, spider naevi, Palmar erythema."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about liver disease, alcohol use, previous bleeding, and black stools. Examine for stigmata of chronic liver disease and signs of blood loss.",
+   "b": [
+    "History: known cirrhosis, hepatitis B or C, alcohol use, prior variceal bleed, melena, dizziness.",
+    "Examination: look for jaundice, spider naevi, Palmar erythema, gynecomastia, testicular atrophy.",
+    "Palpate for an enlarged spleen and shifting dullness indicating ascites.",
+    "Assess pulse, blood pressure, capillary refill, and level of consciousness for shock.",
+    "Look for signs of recent bleeding: blood in the mouth, nasogastric aspirate, or fresh blood per rectum.",
+    "Calculate a quick clinical estimate of blood loss and urgency of resuscitation."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Endoscopy confirms varices and grades bleeding risk. Blood tests assess liver function, clotting, and kidney function.",
+   "b": [
+    "Endoscopy is the definitive test to see and grade oesophageal varices.",
+    "Endoscopic band ligation is first-line treatment to stop active variceal bleeding.",
+    "Vasoactive drugs such as terlipressin or octreotide reduce portal pressure.",
+    "Give antibiotics to prevent infection in patients with upper gastrointestinal bleeding.",
+    "Resuscitate with intravenous fluids and blood as needed while arranging endoscopy."
    ],
    "t": [
     {
-     "a": "Upper GI endoscopy",
-     "b": "Shows variceal size and presence of red signs; determines need for band ligation"
+     "a": "Upper gastrointestinal endoscopy",
+     "b": "Answers: are varices present and are they bleeding? Result: dilated tortuous submucosal veins in lower oesophagus; red spots indicate high rupture risk."
     },
     {
-     "a": "Ultrasound with Doppler",
-     "b": "Assesses portal vein diameter and hepatic vein flow; indicates portal hypertension"
+     "a": "Haemoglobin and haematocrit",
+     "b": "Answers: how much blood has been lost? Result: falling haemoglobin indicates ongoing or significant bleeding."
     },
     {
-     "a": "CT/MRI",
-     "b": "Visualises splenomegaly, collaterals and liver morphology when endoscopy is contraindicated"
+     "a": "Prothrombin time and INR",
+     "b": "Answers: is clotting impaired by liver disease? Result: prolonged INR means reduced clotting factor synthesis."
+    },
+    {
+     "a": "Serum bilirubin, ALT, AST, albumin",
+     "b": "Answers: how severe is the liver disease? Result: high bilirubin and low albumin support cirrhosis."
+    },
+    {
+     "a": "Blood urea and creatinine",
+     "b": "Answers: is kidney function affected by hypovolaemia? Result: rising urea and creatinine suggest prerenal kidney injury."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Answers: is there cirrhosis, ascites, or portal vein thrombosis? Result: shrunken nodular liver, dilated portal vein, or fluid in the peritoneal cavity."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Portal hypertension from cirrhosis is the main cause of oesophageal varices. Other causes of upper GI bleeding must be considered to avoid missing a treatable lesion.",
+   "b": [
+    "Dilated submucosal veins distal oesophagus from portal hypertension",
+    "Alcoholic cirrhosis most common aetiology in East Africa",
+    "Schistosomiasis as second global cause of portal hypertension",
+    "Differentiate from gastric varices on endoscopy appearance",
+    "Exclude Mallory-Weiss tear from recent retching history",
+    "Rule out peptic ulcer disease as cause of haematemesis"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by the Baveno criteria and the Child‑Pugh score. The Baveno IV stage (large varices or red signs) predicts high bleeding risk.",
+   "p": "Endoscopy classifies varices by size and red wale signs; size correlates with rupture risk, but first bleed can occur from small lesions.",
    "b": [
-    "Baveno IV: large varices or red signs"
-   ],
-   "t": [
-    {
-     "a": "Child‑Pugh",
-     "b": "Classifies liver function; higher class correlates with variceal bleeding risk"
-    },
-    {
-     "a": "Model for End‑Stage Liver Disease (MELD)",
-     "b": "Predicts mortality and prioritises transplant"
-    }
+    "Small varices <5mm carry lower rupture risk initially",
+    "Large varices >5mm have high rebleed risk after index bleed",
+    "Red wale marks signify imminent rupture risk",
+    "Child-Pugh score guides overall liver disease severity",
+    "Endoscopic varix size predicts first bleed probability",
+    "First bleed mortality high without urgent intervention"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Portal hypertension from cirrhosis is the leading cause. Alcoholic liver disease is the most common etiology, followed by viral hepatitis and schistosomiasis in endemic areas.",
+   "h": "Management, step by step",
+   "p": "Immediate resuscitation, vasoactive drugs, antibiotics and endoscopic band ligation form the acute cornerstone; secondary prophylaxis prevents rebleed.",
    "b": [
-    "Alcoholic cirrhosis",
-    "Viral hepatitis B/C",
-    "Schistosomiasis"
-   ],
-   "t": [
-    {
-     "a": "Liver function tests",
-     "b": "Elevated bilirubin and transaminases suggest liver injury; hypoalbuminaemia indicates chronic disease"
-    },
-    {
-     "a": "Serology for hepatitis B/C",
-     "b": "Identifies viral etiology; guides antiviral therapy"
-    }
+    "Resuscitate with blood products and crystalloids first",
+    "Start terlipressin or octreotide to reduce portal pressure",
+    "Give prophylactic antibiotics to prevent bacterial infection",
+    "Endoscopic band ligation as first-line definitive treatment",
+    "Sengstaken-Blakemore tube if endoscopic control fails",
+    "TIPS reserved for refractory bleeding despite rescue measures"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often have no symptoms until bleeding. Acute haematemesis, coffee‑ground vomitus, or melena are classic. Chronic bleeding may present as iron‑deficiency anaemia.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Vasoactive drugs lower portal pressure; antibiotics prevent sepsis from bacterial translocation; both require monitoring for adverse effects in resource-limited settings.",
    "b": [
-    "Haematemesis",
-    "Melena",
-    "Anaemia"
-   ],
-   "t": [
-    {
-     "a": "Hemoglobin",
-     "b": "Low levels indicate chronic blood loss"
-    },
-    {
-     "a": "Platelet count",
-     "b": "Thrombocytopenia reflects splenic sequestration; severe drop raises bleeding risk"
-    }
+    "Terlipressin: vasopressin analogue, causes splanchnic vasoconstriction",
+    "Pharmacokinetics: hepatic metabolism, short half-life requiring infusion",
+    "Major adverse effect: ischaemia of extremities and gut",
+    "Contraindicated in severe cardiac disease and coronary artery disease",
+    "Monitor heart rate, blood pressure and renal function closely",
+    "Octreotide: somatostatin analogue, inhibits splanchnic vasodilation",
+    "Pharmacokinetics: subcutaneous or IV, long half-life allows intermittent dosing",
+    "Adverse effects: gallstone formation, hyperglycaemia, abdominal pain",
+    "Contraindicated in hypersensitivity to octreotide or somatostatin",
+    "Monitor blood glucose and biliary symptoms during prolonged use",
+    "Rifaximin: non-absorbable antibiotic, reduces gut bacterial load",
+    "Mechanism: acts locally in gut lumen, minimal systemic absorption",
+    "Adverse effects: nausea, abdominal discomfort, rare colitis",
+    "Used for secondary prophylaxis of variceal rebleed",
+    "Monitor treatment response by clinical improvement and variceal size"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations confirm portal hypertension, assess liver function and rule out other causes of upper GI bleeding.",
+   "h": "Complications and red flags",
+   "p": "Oesophageal varices are enlarged veins in the lower gullet caused by high pressure in the portal vein, most often from cirrhosis. They can bleed suddenly and massively, which is life-threatening and needs urgent hospital care.",
+   "b": [
+    "Massive haematemesis or melaena from variceal rupture can cause hypovolaemic shock within minutes.",
+    "Rebleeding risk is highest in the first five days after an initial bleed.",
+    "Aspiration pneumonia may follow blood in the airway during vomiting.",
+    "Large-volume blood loss can precipitate hepatorenal syndrome in cirrhotic patients.",
+    "Red flags: vomiting bright red blood, black tarry stools, dizziness, cold clammy skin, rapid pulse, low blood pressure, confusion.",
+    "Any variceal bleed in a patient with known liver disease is a medical emergency requiring immediate resuscitation."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy increases portal pressure and bleeding risk, so varices need specialist obstetric and gastroenterology planning. Children rarely develop varices except in portal hypertension from extrahepatic causes or chronic infection.",
+   "b": [
+    "Pregnancy: endoscopic band ligation can be used if bleeding occurs; vasoactive drugs need specialist advice.",
+    "Breastfeeding: avoid medicines not known to be safe for the infant unless benefits clearly outweigh risks.",
+    "Newborns: varices are extremely rare; assess for congenital portosystemic shunts if found.",
+    "Children: screen for schistosomiasis and other causes of portal hypertension in endemic areas.",
+    "Older people: bleed less tolerantly; comorbidity raises mortality and complicates endoscopy.",
+    "Kidney disease: hepatorenal syndrome and fluid overload worsen outcomes after bleeding.",
+    "Liver disease: cirrhosis is the main risk; Child-Pugh and MELD scores guide urgency and prognosis.",
+    "HIV: chronic viral hepatitis coinfection accelerates cirrhosis and varix formation."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention stops the first bleed in patients with varices; secondary prevention stops rebleeding after a bleed; tertiary prevention limits complications and progression of liver disease.",
+   "b": [
+    "Primary prevention: treat the cause of portal hypertension and use non-selective beta blockade for medium or large varices.",
+    "Secondary prevention: combine endoscopic band ligation with non-selective beta blockade after a bleed.",
+    "Tertiary prevention: surveillance endoscopy, treat ascites and encephalopathy, avoid alcohol and hepatotoxins.",
+    "Vaccination: hepatitis A and B vaccines protect against further liver injury in chronic liver disease.",
+    "Screening: endoscopy at cirrhosis diagnosis and every two to three years if no varices, sooner if disease progresses.",
+    "Public health: safe water, sanitation and schistosomiasis control reduce portal hypertension in low-resource settings.",
+    "Prognosis depends on liver function, varix size, bleeding control and early rebleeding prevention; follow-up is lifelong."
+   ],
    "t": [
+    {
+     "a": "Child-Pugh score",
+     "b": "Grades cirrhosis severity using bilirubin, albumin, INR, ascites and encephalopathy; higher scores mean worse prognosis."
+    },
+    {
+     "a": "MELD score",
+     "b": "Uses bilirubin, creatinine and INR to predict short-term mortality and prioritise liver transplant."
+    },
     {
      "a": "Endoscopy",
-     "b": "Detects varices and red signs; guides band ligation"
-    },
-    {
-     "a": "Ultrasound with Doppler",
-     "b": "Measures portal vein diameter; detects splenomegaly"
-    },
-    {
-     "a": "Liver biopsy (if safe)",
-     "b": "Defines fibrosis stage; informs prognosis"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Red flags include massive haematemesis, hypotension, tachycardia and altered mental status. Complications are rebleeding, hepatic encephalopathy and infection.",
-   "b": [
-    "Massive haematemesis",
-    "Hypotension"
-   ],
-   "t": [
-    {
-     "a": "Coagulation profile",
-     "b": "Prolonged PT/INR signals coagulopathy; high INR increases bleeding risk"
-    }
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Initial resuscitation, vasoactive drugs, antibiotics, and endoscopic band ligation are mandatory. Long‑term therapy targets portal pressure with beta‑blockers or endoscopic therapy.",
-   "b": [
-    "Vasoactive drugs (terlipressin/octreotide)",
-    "Prophylactic antibiotics (ceftriaxone)",
-    "Endoscopic band ligation"
-   ],
-   "t": [
-    {
-     "a": "Beta‑blockers",
-     "b": "Reduce portal pressure; avoid in severe heart failure"
-    },
-    {
-     "a": "Terlipressin",
-     "b": "Vasoconstricts splanchnic vessels; monitor renal function"
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular endoscopic surveillance every 6–12 months in high‑risk patients. Vaccination for hepatitis B, alcohol cessation, and treatment of underlying liver disease reduce recurrence.",
-   "b": [
-    "Endoscopic surveillance",
-    "Alcohol abstinence"
-   ],
-   "t": [
-    {
-     "a": "Vaccination for hepatitis B",
-     "b": "Prevents re‑infection and progression of liver disease"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Non‑variceal upper GI bleeding such as peptic ulcer disease, Mallory–Weiss tear, and gastritis.",
-   "b": [
-    "Peptic ulcer",
-    "Mallory–Weiss tear"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal platelet count can mask thrombocytopenia if splenomegaly is present. Mildly elevated liver enzymes may be normal in early cirrhosis.",
-   "b": [
-    "Platelet count may be normal despite splenic sequestration"
-   ],
-   "t": [
-    {
-     "a": "Platelet count",
-     "b": "A normal count does not exclude portal hypertension if splenomegaly is present"
+     "b": "Confirms varices, grades size and red signs, and guides band ligation or sclerotherapy."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Massive haematemesis",
-  "Hypotension or shock",
-  "Altered mental status"
+  "Vomiting blood or passing black tarry stools",
+  "Sudden severe abdominal pain or confusion",
+  "Difficulty breathing or feeling faint"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of oesophageal varices?",
-   "a": "Alcoholic cirrhosis is the leading cause worldwide."
+   "q": "Can oesophageal varices be prevented?",
+   "a": "Treat the cause of portal hypertension (e.g., viral hepatitis, alcohol cessation) and use non-selective beta-blockers."
   },
   {
-   "q": "How are varices graded?",
-   "a": "By endoscopic size and presence of red signs; large varices or red signs are high risk."
+   "q": "Are varices always painful?",
+   "a": "No, they are usually painless until they bleed."
   },
   {
-   "q": "Why give antibiotics early?",
-   "a": "To prevent spontaneous bacterial peritonitis, which worsens bleeding outcomes."
+   "q": "Is endoscopy safe in acute bleeding?",
+   "a": "Yes, urgent endoscopy with band ligation is standard to stop bleeding."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of portal hypertension leading to oesophageal varices.",
-  "Describe the Baveno criteria for bleeding risk stratification.",
-  "Outline the acute management steps for a patient with haematemesis due to oesophageal varices."
+  "What is the immediate management of a patient presenting with massive haematemesis and known cirrhosis? — Resuscitate with IV fluids and blood products, start a vasoactive drug (terlipressin or octreotide), give IV antibiotics, and perform urgent endoscopic band ligation.",
+  "How do you confirm the diagnosis of oesophageal varices? — Endoscopy is the gold standard; look for tortuous, pale submucosal veins in the distal oesophagus.",
+  "Why is terlipressin preferred over other vasoactive drugs in variceal bleeding? — It causes sustained vasoconstriction of the portal system, reducing variceal pressure effectively.",
+  "What are the risks of endoscopic band ligation and how are they managed? — Risks include post-band ulceration and stricture; manage with proton pump inhibitors and endoscopic dilation if needed.",
+  "How does schistosomiasis cause oesophageal varices and how does management differ? — Schistosomiasis induces portal fibrosis; treat the infection with praziquantel, but variceal management follows portal hypertension principles.",
+  "What is the role of non-selective beta-blockers in secondary prevention of variceal bleeding? — They reduce portal pressure and variceal wall tension; start after acute bleeding is controlled.",
+  "Describe the pathophysiology linking portal hypertension to variceal formation. — Portal hypertension develops collateral circulation; blood shunts into oesophageal veins, causing tortuous submucosal dilation.",
+  "What signs on examination suggest large oesophageal varices or high risk of bleeding? — History of chronic liver disease, ascites, and splenomegaly on exam; varices themselves are found on endoscopy.",
+  "Why is albumin given alongside vasopressin analogues in variceal bleeding? — It expands plasma volume and improves splanchnic circulation, enhancing the effect of the vasoconstrictor.",
+  "When should you consider TIPS (transjugular intrahepatic portosystemic shunt)? — In failure of endoscopic and pharmacological rescue of massive bleeding, or for recurrent bleeding despite prophylaxis.",
+  "What is the recommended antibiotic prophylaxis for a patient with variceal bleeding and cirrhosis? — A single dose of a third-generation cephalosporin (e.g., ceftriaxone) or norfloxacin upon admission."
+ ],
+ "mcqs": [
+  {
+   "q": "A 48‑year‑old man with decompensated alcoholic cirrhosis presents with hematemesis. Endoscopy shows large varices. Which first‑line therapy is recommended to control active bleeding?",
+   "o": [
+    "Endoscopic variceal ligation",
+    "Intravenous terlipressin",
+    "Intravenous octreotide",
+    "Transjugular intrahepatic portosystemic shunt",
+    "Surgical shunt"
+   ],
+   "a": 0,
+   "e": "Endoscopic variceal ligation is the first‑line definitive treatment for active bleeding varices. Terlipressin or octreotide are adjuncts, not first‑line. TIPS and surgery are reserved for refractory cases."
+  },
+  {
+   "q": "A patient with cirrhosis has a MELD score of 15. Which of the following is the most appropriate surveillance strategy for varices?",
+   "o": [
+    "Upper GI endoscopy within 6 months",
+    "Upper GI endoscopy within 12 months",
+    "Upper GI endoscopy within 24 months",
+    "No endoscopy needed",
+    "Endoscopy only if bleeding occurs"
+   ],
+   "a": 1,
+   "e": "Patients with a MELD score >10 should undergo endoscopy within 12 months to screen for varices. Earlier or later intervals are not guideline‑based."
+  },
+  {
+   "q": "During a physical examination, a clinician notes a bluish discoloration of the lower oesophageal mucosa on endoscopy. Which of the following best describes the pathophysiology of this finding?",
+   "o": [
+    "Portal hypertension causing submucosal venous dilation",
+    "Portal hypertension causing subepithelial venous dilation",
+    "Portal hypertension causing mucosal ulceration",
+    "Portal hypertension causing arterial congestion",
+    "Portal hypertension causing lymphatic obstruction"
+   ],
+   "a": 1,
+   "e": "Oesophageal varices are dilated subepithelial and submucosal veins in the distal oesophagus due to portal hypertension. The bluish colour reflects venous congestion."
+  },
+  {
+   "q": "A cirrhotic patient with no history of bleeding is found to have small varices on endoscopy. Which of the following is the recommended first‑line prophylaxis to prevent bleeding?",
+   "o": [
+    "Non‑selective beta‑blocker therapy",
+    "Endoscopic variceal ligation",
+    "Intravenous octreotide",
+    "Transjugular intrahepatic portosystemic shunt",
+    "No prophylaxis"
+   ],
+   "a": 0,
+   "e": "Non‑selective beta‑blockers are first‑line for primary prophylaxis in small varices. Endoscopic ligation is reserved for medium or large varices. Octreotide and TIPS are not first‑line."
+  },
+  {
+   "q": "A patient with oesophageal variceal bleeding is started on a vasoactive drug. Which of the following is the most appropriate next step to reduce mortality?",
+   "o": [
+    "Start intravenous antibiotics",
+    "Perform urgent endoscopic band ligation",
+    "Begin parenteral nutrition",
+    "Order a CT scan of the abdomen",
+    "Initiate a proton pump inhibitor"
+   ],
+   "a": 1,
+   "e": "After vasoactive drug initiation, urgent endoscopic band ligation is required to achieve definitive haemostasis and reduce mortality. Antibiotics are also indicated but not the next step."
+  },
+  {
+   "q": "Which of the following laboratory findings is most likely to be abnormal in a patient with oesophageal varices secondary to portal hypertension?",
+   "o": [
+    "Elevated serum albumin",
+    "Low platelet count",
+    "High serum sodium",
+    "Elevated serum creatinine",
+    "Normal coagulation profile"
+   ],
+   "a": 1,
+   "e": "Portal hypertension often causes thrombocytopenia due to splenic sequestration. Albumin, sodium, creatinine and coagulation may be normal or variable but platelet count is most consistently low."
+  },
+  {
+   "q": "A 48‑year‑old man with decompensated cirrhosis presents with hematemesis. Endoscopy shows large varices. Which is the first‑line therapy for acute bleeding?",
+   "o": [
+    "Endoscopic variceal ligation",
+    "Intravenous terlipressin",
+    "Intravenous octreotide",
+    "Intravenous ceftriaxone",
+    "Transjugular intrahepatic portosystemic shunt"
+   ],
+   "a": 0,
+   "e": "Endoscopic variceal ligation is the first‑line treatment for acute variceal bleeding. Terlipressin or octreotide are adjuncts; antibiotics are prophylactic; TIPS is reserved for refractory cases."
+  },
+  {
+   "q": "Which drug is recommended for secondary prophylaxis of variceal rebleeding in a low‑resource setting?",
+   "o": [
+    "Oral propranolol",
+    "Intravenous terlipressin",
+    "Intravenous octreotide",
+    "Intravenous ceftriaxone",
+    "Endoscopic band ligation"
+   ],
+   "a": 0,
+   "e": "Oral propranolol is the standard secondary prophylaxis. Terlipressin and octreotide are vasoactive agents used acutely; antibiotics are prophylactic; band ligation is used acutely."
+  },
+  {
+   "q": "A 35‑year‑old woman with schistosomiasis presents with melena. Endoscopy reveals oesophageal varices. What is the most likely portal hypertension cause?",
+   "o": [
+    "Alcoholic cirrhosis",
+    "Non‑alcoholic fatty liver disease",
+    "Schistosoma mansoni infection",
+    "Portal vein thrombosis",
+    "Biliary atresia"
+   ],
+   "a": 2,
+   "e": "Schistosoma mansoni infection is the second most common cause of portal hypertension in low‑resource settings. Alcoholic cirrhosis is most common worldwide; the others are less likely."
+  },
+  {
+   "q": "During endoscopy, a varix is seen to collapse when the patient is supine. What does this indicate?",
+   "o": [
+    "The varix is non‑collapsible and high risk of bleeding",
+    "The varix is collapsed and low risk of bleeding",
+    "The varix is a normal vein",
+    "The varix is a portal vein",
+    "The varix is a splenic vein"
+   ],
+   "a": 1,
+   "e": "A collapsible varix suggests lower pressure and lower bleeding risk. Non‑collapsible varices are high risk. The other options describe unrelated vessels."
+  },
+  {
+   "q": "A cirrhotic patient with refractory ascites develops a bleeding varix. Which sequence of management is most appropriate?",
+   "o": [
+    "Band ligation, then terlipressin, then antibiotics",
+    "TIPS, then band ligation, then antibiotics",
+    "Antibiotics, then terlipressin, then band ligation",
+    "TIPS, then antibiotics, then band ligation",
+    "Band ligation, then antibiotics, then terlipressin"
+   ],
+   "a": 2,
+   "e": "The correct sequence is antibiotics for prophylaxis, terlipressin to reduce portal pressure, then endoscopic band ligation. TIPS is reserved for refractory cases."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient with cirrhosis presents with haematemesis. Name three immediate management priorities for acute oesophageal variceal bleeding.",
+   "marks": 5,
+   "answer": "1. Airway, breathing and circulation assessment with large-bore intravenous access. 2. Volume resuscitation to restore circulating volume. 3. Start a vasoactive drug such as terlipressin or octreotide. 4. Give prophylactic antibiotics. 5. Arrange urgent endoscopic band ligation."
+  },
+  {
+   "q": "List four clinical features that suggest bleeding oesophageal varices.",
+   "marks": 5,
+   "answer": "1. Painless haematemesis, often large volume. 2. Melena or fresh blood per rectum. 3. Signs of hypovolaemia: tachycardia, hypotension, cold clammy skin. 4. Signs of chronic liver disease: jaundice, ascites, spider naevi, palmar erythema."
+  },
+  {
+   "q": "Name two endoscopic findings that predict a high risk of variceal bleeding.",
+   "marks": 5,
+   "answer": "1. Large variceal size. 2. Red colour signs on the varix surface. 3. Presence of gastric varices. 4. Advanced cirrhosis."
+  },
+  {
+   "q": "A patient survives an acute variceal bleed. Name two measures to prevent rebleeding.",
+   "marks": 5,
+   "answer": "1. Non-selective beta blocker such as propranolol or nadolol. 2. Endoscopic band ligation to eradicate varices. 3. Treat underlying liver disease and avoid alcohol."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, management and complications of oesophageal varices.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Oesophageal varices develop because of portal hypertension. The most common cause is cirrhosis, frequently from alcohol-related liver disease. Worldwide, hepatic schistosomiasis is an important cause. Other causes include portal vein thrombosis and Budd-Chiari syndrome. **Mechanism (4 marks)** Increased resistance to portal blood flow raises pressure in the portal venous system. Blood is diverted through collateral channels. The subepithelial and submucosal venous plexuses in the distal oesophagus and proximal stomach enlarge and become tortuous dilated veins called varices. They collapse when there is no blood flow. **Clinical features (4 marks)** Most varices are asymptomatic until they bleed. Bleeding presents as painless haematemesis, often large volume, with melena or fresh blood per rectum. Patients may show tachycardia, hypotension, cold clammy skin and reduced urine output from hypovolaemia. Signs of chronic liver disease may include jaundice, ascites, spider naevi and palmar erythema. **Investigations (4 marks)** Check full blood count, coagulation profile, urea and electrolytes, liver function tests and blood group and crossmatch. Upper gastrointestinal endoscopy confirms varices, grades their size and identifies red colour signs. Abdominal ultrasound assesses the liver, spleen, ascites and portal vein. **Management (4 marks)** For acute bleeding, resuscitate with airway and circulation support, start a vasoactive drug such as terlipressin or octreotide, give prophylactic antibiotics and perform urgent endoscopic band ligation. For secondary prevention, use a non-selective beta blocker and repeat endoscopic band ligation to eradicate varices. **Complications (4 marks)** Major bleeding can cause hypovolaemic shock and death. Rebleeding is common. Endoscopic band ligation may cause ulceration or bleeding at the banding site. Portal hypertension can also cause ascites, hepatic encephalopathy and splenomegaly."
+  }
  ],
  "related": [
-  "Portal hypertension",
   "Cirrhosis",
-  "Spontaneous bacterial peritonitis",
-  "Beta‑blocker therapy",
-  "Endoscopic band ligation"
+  "Portal hypertension",
+  "Ascites",
+  "Hepatic encephalopathy",
+  "Alcoholic liver disease",
+  "Hepatitis B and C",
+  "Schistosomiasis",
+  "Upper gastrointestinal bleeding"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

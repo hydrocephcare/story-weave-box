@@ -1,156 +1,449 @@
 {
  "medical": true,
+ "clinicalScope": "Lynch syndrome in adults in East African hospitals.",
+ "title": "Lynch Syndrome Pathology",
  "subject": "Pathology",
- "summary": "Lynch syndrome is an inherited mismatch‑repair defect that predisposes to early colorectal and other cancers, especially on the right side. Diagnosis relies on family history, tumor testing and germline genetics.",
+ "summary": "Lynch syndrome is an inherited condition that raises the risk of colorectal, endometrial and other cancers. It is caused by faulty DNA mismatch repair genes that allow mutations to build up in cells.",
  "aka": [
-  "Hereditary non‑polyposis colorectal cancer",
-  "HNPCC"
+  "Hereditary non-polyposis colorectal cancer",
+  "HNPCC",
+  "Muir-Torre syndrome when skin tumours occur"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal dominant."
+  },
+  {
+   "a": "Defect",
+   "b": "Germline mismatch repair gene mutation."
+  },
+  {
+   "a": "Main risk",
+   "b": "Colorectal and endometrial cancer."
+  },
+  {
+   "a": "Care",
+   "b": "Regular colonoscopy and family testing."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Lynch syndrome is an autosomal dominant disorder caused by pathogenic variants in DNA mismatch‑repair (MMR) genes (MLH1, MSH2, MSH6, PMS2, EPCAM). It is diagnosed by clinical criteria (Amsterdam II, revised Bethesda) plus tumor microsatellite instability (MSI) or loss of MMR protein staining, confirmed by germline testing.",
+   "h": "Definition and classification",
+   "p": "Lynch syndrome is an inherited cancer predisposition caused by germline mutations in DNA mismatch repair genes. It is classified by the affected gene.",
    "b": [
-    "MMR gene mutation → MSI‑high tumors",
-    "Amsterdam II: ≥3 relatives with LS‑associated cancer, spanning ≥2 generations, one diagnosed before 50"
+    "Autosomal dominant inheritance means one mutated copy raises cancer risk.",
+    "MLH1, MSH2, MSH6 and PMS2 are the main mismatch repair genes.",
+    "EPCAM deletions can silence MSH2 and cause Lynch syndrome.",
+    "It is not familial adenomatous polyposis, which causes many polyps.",
+    "Lynch tumours usually show microsatellite instability.",
+    "Muir-Torre syndrome is Lynch with sebaceous skin tumours."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Lynch syndrome causes a small but important fraction of colorectal and endometrial cancers worldwide. It affects men and women and occurs in all populations, including Kenya and East Africa.",
+   "b": [
+    "Most common inherited cause of colorectal cancer.",
+    "About 3 percent of colorectal cancers may be linked to Lynch syndrome.",
+    "Endometrial cancer is often the first cancer in women.",
+    "Risk rises with age, especially after 40 years.",
+    "No reliable population figures exist for Kenya or East Africa.",
+    "Family history of colorectal, endometrial, ovarian or gastric cancer raises suspicion."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The cause is a germline mutation in a DNA mismatch repair gene inherited from one parent. Having the mutation does not guarantee cancer but greatly increases lifetime risk.",
+   "b": [
+    "MLH1 and MSH2 mutations carry the highest cancer risk.",
+    "MSH6 and PMS2 mutations are usually lower risk.",
+    "First-degree relatives of an affected person have a 50 percent inheritance chance.",
+    "Personal history of early colorectal or endometrial cancer is a key risk factor.",
+    "Multiple Lynch-associated cancers in one family suggest the syndrome.",
+    "Lynch syndrome is not caused by diet, smoking or infection."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Normal mismatch repair genes fix errors made during DNA copying. When one copy is mutated, the second copy may be lost, leaving cells unable to repair DNA errors.",
+   "b": [
+    "DNA replication errors accumulate in repetitive microsatellite regions.",
+    "Microsatellite instability produces abnormal DNA fragment lengths on testing.",
+    "Mutations in growth-control genes can turn cells cancerous.",
+    "Adenomas can progress to carcinoma faster than in sporadic cancer.",
+    "Loss of mismatch repair protein on immunohistochemistry confirms defective repair.",
+    "Tumours may arise in the colon, endometrium, ovary, stomach or urinary tract."
    ],
    "t": [
     {
-     "a": "Tumor MSI testing",
-     "b": "Does the tumor show microsatellite instability? MSI‑high supports LS and prompts germline testing."
+     "a": "Immunohistochemistry",
+     "b": "Shows loss of MLH1, MSH2, MSH6 or PMS2 protein in tumour cells."
     },
     {
-     "a": "Immunohistochemistry for MMR proteins",
-     "b": "Which MMR proteins are absent? Loss points to the specific gene to test."
+     "a": "Microsatellite instability testing",
+     "b": "Shows unstable DNA repeats, supporting Lynch syndrome."
     },
     {
-     "a": "Germline sequencing",
-     "b": "Is a pathogenic variant present? Confirms LS and guides family testing."
+     "a": "Germline genetic testing",
+     "b": "Identifies the inherited mutation in blood or saliva."
     }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Lynch syndrome is an inherited condition that predisposes individuals to a spectrum of cancers due to defective DNA mismatch repair. It affects multiple organ systems, primarily the colorectum and endometrium, but also the stomach, ovary, urinary tract, and small bowel.",
+   "b": [
+    "Grossly, the colon shows multiple adenomatous polyps and early invasive carcinoma arising in a background of normal-appearing mucosa.",
+    "Microscopically, tumours exhibit a lymphocytic infiltrate, Crohn-like reaction, and loss of mismatch repair protein expression on immunohistochemistry.",
+    "The endometrium displays atypical hyperplasia and carcinoma with a similar loss of MLH1, MSH2, MSH6, or PMS2 protein staining.",
+    "Gastric and small bowel polyps are often numerous and may show adenomatous or serrated histological features.",
+    "Urinary tract urothelial carcinomas frequently demonstrate mismatch repair deficiency and lymphoepithelial-like features.",
+    "Microsatellite instability is the hallmark molecular change found in tumour cells of affected individuals."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients often present with cancer at a younger age than sporadic cases, and may have a personal or family history of multiple Lynch-associated cancers.",
+   "b": [
+    "Colorectal cancer typically presents in the 30s to 50s with change in bowel habit, rectal bleeding, or anaemia.",
+    "Endometrial cancer commonly presents as postmenopausal bleeding or abnormal vaginal discharge in women in their 40s and 50s.",
+    "Ovarian cancer may present with abdominal distension, pelvic pain, or early satiety, often at an advanced stage.",
+    "Urinary tract symptoms such as frequency, urgency, or haematuria may indicate urothelial carcinoma.",
+    "Silent synchronous or metachronous cancers are common, requiring thorough surveillance.",
+    "A family history of colorectal, endometrial, ovarian, or gastric cancer at young ages should raise suspicion."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed personal and family cancer history is the cornerstone of suspecting Lynch syndrome before genetic confirmation.",
+   "b": [
+    "Ask about age at diagnosis of any cancer in first- and second-degree relatives, especially if under 50 years.",
+    "Document whether cancers are on the same side of the family or involve multiple organ systems (colorectal-endometrial-ovarian pattern).",
+    "Note any history of genetic testing, known BRCA mutations, or familial adenomatous polyposis in the family.",
+    "Perform a general abdominal and pelvic examination looking for signs of organomegaly or pelvic masses.",
+    "Look for cutaneous stigmata such as sebaceous gland tumours (Muir-Torre syndrome variant) or keratoacanthomas.",
+    "Document any symptoms of Lynch-associated cancers: bowel habit changes, postmenopausal bleeding, or urinary symptoms."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Genetic and molecular testing confirms the diagnosis, guides surveillance, and identifies family members at risk. Interpretation relies on detecting pathogenic variants or mismatch repair deficiency.",
+   "b": [
+    "Tumour immunohistochemistry for MLH1, MSH2, MSH6, PMS2 identifies which protein is lost; loss of MLH1 often suggests promoter methylation.",
+    "Microsatellite instability testing on tumour DNA shows high-frequency instability in >90% of Lynch syndrome-related cancers.",
+    "Germline genetic testing of MLH1, MSH2, MSH6, PMS2, and EPCAM confirms the pathogenic mutation and enables cascade screening.",
+    "Colonoscopy with biopsy is the surveillance gold standard; findings guide interval recommendations based on family risk.",
+    "Urinary tract imaging and gynaecological surveillance (pelvic ultrasound, endometrial sampling) are tailored to sex and family history.",
+    "Family cascade testing identifies carriers; a positive result warrants increased cancer surveillance starting often before age 25."
+   ],
+   "t": [
+    {
+     "a": "Microsatellite instability (MSI) testing",
+     "b": "Answers: is the tumour genomically unstable? Result: high instability (MSI-H) strongly supports Lynch syndrome; low or stable (MSI-L/MSS) makes Lynch less likely but does not exclude it."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Lynch syndrome is an inherited cancer predisposition caused by germline mutations in DNA mismatch repair genes, markedly increasing lifetime risk of colorectal, endometrial, and other cancers. It must be distinguished from sporadic cancers, familial adenomatous polyposis, and other hereditary cancer syndromes.",
+   "b": [
+    "Germline mutation in MLH1, MSH2, MSH6, PMS2, or EPCAM genes",
+    "Amsterdam II criteria: 3 relatives with Lynch-associated cancer, one a first-degree relative, two successive generations, one diagnosed before age 50",
+    "Revised Bethesda guidelines trigger testing for tumours with MSI-H or IHC loss",
+    "Family history of colorectal, endometrial, ovarian, gastric, or urinary tract cancers before age 50",
+    "Synchronous or metachronous primary tumours in the same individual suggest Lynch syndrome",
+    "Microsatellite instability-high (MSI-H) or loss of protein expression on immunohistochemistry"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Cancer severity follows standard TNM staging for each organ. LS itself is staged by cancer burden rather than a separate scale; however, the risk of metachronous tumors is high, so surveillance intensity reflects cumulative risk.",
+   "p": "Lynch syndrome itself is not staged; rather, associated cancers are staged using standard TNM systems. The syndrome confers high lifetime risk, with colorectal and endometrial cancers being most common.",
    "b": [
-    "Stage I–IV per organ‑specific TNM",
-    "High lifetime risk of second primary cancers"
+    "Lifetime colorectal cancer risk exceeds 70% for MLH1/MSH2 mutation carriers",
+    "Lifetime endometrial cancer risk exceeds 50% for MLH1/MSH2 mutation carriers",
+    "Other Lynch-associated cancers include ovarian, gastric, small bowel, urinary tract, and brain tumours",
+    "Cancer staging follows AJCC TNM; early-stage detection improves prognosis substantially",
+    "Tumour microsatellite instability (MSI) status predicts response to immune checkpoint inhibitors",
+    "Regular surveillance reduces cancer-specific mortality in carriers"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is a germline pathogenic variant in an MMR gene. Secondary contributors include family history of LS‑related cancers and environmental modifiers (diet, smoking).",
+   "h": "Management, step by step",
+   "p": "Management focuses on cancer surveillance, risk-reducing interventions, and genetic counselling. A multidisciplinary team coordinates care for carriers and affected family members.",
    "b": [
-    "MLH1 or MSH2 mutation – most common",
-    "MSH6, PMS2, EPCAM deletions – less frequent"
+    "Colonoscopy every 1–2 years starting at age 20–25 or 5 years before youngest family diagnosis",
+    "Endoscopic surveillance with duodenoscopy and upper GI imaging for gastric cancer risk",
+    "Annual endometrial sampling or transvaginal ultrasound for women from age 30–35",
+    "Risk-reducing hysterectomy and bilateral salpingo-oophorectomy after childbearing complete",
+    "Gastric cancer surveillance with upper endoscopy in high-risk regions or families",
+    "Genetic testing of at-risk relatives with pre-test and post-test counselling"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often present with colorectal cancer before age 50, typically right‑sided, with a personal or family history of endometrial, ovarian, gastric, small‑bowel, urinary tract, or skin cancers.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management in Lynch syndrome addresses associated cancers and chemoprevention. Drug choices depend on cancer type, stage, and patient fitness.",
    "b": [
-    "Early‑onset right‑colon cancer",
-    "Synchronous or metachronous extra‑colonic tumors"
+    "5-Fluorouracil: antimetabolite incorporated into RNA/DNA causing chain termination; used in colorectal cancer adjuvant therapy",
+    "Oxaliplatin: platinum agent forming DNA cross-links; neuropathy is dose-limiting adverse effect",
+    "Cisplatin: DNA cross-linking agent; nephrotoxicity and ototoxicity require hydration and monitoring",
+    "Immune checkpoint inhibitors (pembrolizumab, nivolumab): anti-PD-1 agents; approved for MSI-H/dMMR metastatic colorectal cancer",
+    "Aspirin: chemoprevention data suggest reduced colorectal cancer risk in carriers; increased bleeding risk must be weighed",
+    "Selective oestrogen receptor modulators or aromatase inhibitors: used for hormone receptor-positive endometrial cancers"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Beyond the diagnostic tests above, surveillance includes colonoscopy, endometrial sampling, and imaging for extra‑colonic sites.",
+   "h": "Complications and red flags",
+   "p": "Lynch syndrome carriers face a markedly increased lifetime risk of endometrial, colorectal, and ovarian cancers, often presenting at younger ages. Red flags include new-onset abdominal pain, postmenopausal bleeding, or unexplained changes in bowel habits.",
    "b": [
-    "Colonoscopy every 1–2 years from age 20–25",
-    "Annual transvaginal ultrasound ± endometrial biopsy in women"
-   ],
-   "t": [
-    {
-     "a": "Colonoscopy",
-     "b": "Is there an adenoma or carcinoma? Detects early lesions; if unavailable, use flexible sigmoidoscopy plus stool FIT as interim."
-    },
-    {
-     "a": "Upper GI endoscopy",
-     "b": "Are gastric or duodenal lesions present? Screens for upper tract cancers common in LS."
-    },
-    {
-     "a": "Urine cytology",
-     "b": "Any urothelial abnormality? Helps catch urinary tract cancers."
-    }
+    "Endometrial cancer risk exceeds 50% by age 70 in carriers",
+    "Colorectal cancer risk exceeds 40% by age 70 in carriers",
+    "Ovarian cancer risk is 10% or higher in Lynch carriers",
+    "Synchronous or metachronous tumours are common in Lynch syndrome",
+    "Urgent genetic counselling is required after any Lynch-associated cancer diagnosis",
+    "Silent cancers may progress rapidly; regular surveillance is life-saving"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapidly growing colorectal mass, obstruction, bleeding, or perforation require urgent care. Extra‑colonic cancers may present with abnormal bleeding, weight loss, or organ‑specific symptoms.",
+   "h": "Special groups",
+   "p": "Management considerations vary across the lifespan and in the context of other health conditions, requiring tailored surveillance and risk-reduction strategies.",
    "b": [
-    "Obstructive colon cancer",
-    "Massive GI bleeding",
-    "Advanced endometrial cancer symptoms"
+    "Pregnancy does not increase cancer risk but requires coordinated obstetric and oncologic care",
+    "Breastfeeding is safe; hormonal changes may temporarily alter surveillance timing",
+    "Newborns and children of carriers need no immediate intervention but require future risk assessment",
+    "Older patients may have competing mortality risks; shared decision-making is essential",
+    "Kidney disease may limit contrast use for surveillance imaging; ultrasound is preferred",
+    "Liver disease may affect drug metabolism if chemoprevention is considered"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat each cancer according to standard oncologic guidelines. For LS carriers without cancer, focus on risk‑reducing surgery (e.g., hysterectomy) and chemoprevention with aspirin. Offer cascade genetic testing to relatives.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Lynch syndrome management combines genetic identification, cancer surveillance, and risk-reducing interventions to improve longevity and quality of life.",
    "b": [
-    "Surgical resection for localized tumors",
-    "Prophylactic hysterectomy + bilateral salpingo‑oophorectomy in women after childbearing"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Lifelong surveillance is essential. Colonoscopy every 1–2 years, annual gynecologic review, and periodic imaging for stomach, pancreas, and urinary tract. Encourage healthy diet, smoking cessation, and regular physical activity.",
-   "b": [
-    "Annual dermatologic exam for sebaceous skin tumors",
-    "Consider immunotherapy for MSI‑high metastatic disease"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Familial adenomatous polyposis (FAP) – many polyps, APC mutation; versus LS – few or no polyps, MMR defect. Also confused with sporadic MSI‑high colorectal cancer, which lacks germline mutation.",
-   "b": [
-    "FAP: APC gene, hundreds of adenomas",
-    "Sporadic MSI‑high: somatic MLH1 hypermethylation"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "MSI testing can be false‑negative if tumor tissue is inadequate. Immunohistochemistry may show retained proteins despite a pathogenic variant (e.g., missense mutations). Negative family history does not exclude LS due to small families or early deaths.",
-   "b": [
-    "Poor fixation → false‑negative MSI",
-    "Missense MMR variants → normal IHC but pathogenic"
+    "Primary prevention: avoid tobacco; maintain healthy weight; consider oral contraceptives for risk reduction",
+    "Secondary prevention: annual endometrial biopsy and transvaginal ultrasound from age 30; colonoscopy every 1–2 years",
+    "Tertiary prevention: risk-reducing hysterectomy and salpingo-oophorectomy after childbearing is complete",
+    "Vaccination: HPV vaccine has no role; focus on colorectal cancer screening adherence",
+    "Screening: universal tumour testing for MSI/IHC at diagnosis; germline genetic testing for all carriers",
+    "Prognosis: survival improves with early detection; five-year survival for localized Lynch-associated cancers exceeds 90%"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden abdominal pain with distension (possible perforation)",
-  "Profuse rectal bleeding",
-  "Unexplained weight loss with anemia"
+  "Heavy vaginal bleeding with clots or dizziness",
+  "Sudden lower abdominal pain with fever",
+  "Rapidly enlarging abdominal mass"
  ],
  "faq": [
   {
-   "q": "Can someone with Lynch syndrome have a normal colonoscopy?",
-   "a": "Yes, early lesions may be missed; regular repeat scopes are needed because risk persists."
+   "q": "What is Lynch syndrome?",
+   "a": "An inherited genetic condition that greatly increases risk of colorectal, endometrial and other cancers due to DNA mismatch repair defects."
   },
   {
-   "q": "Is aspirin safe for everyone with LS?",
-   "a": "Aspirin reduces cancer risk but should be avoided in patients with active ulcers or bleeding disorders."
+   "q": "How does Lynch syndrome affect cancer risk in women?",
+   "a": "It markedly raises lifetime risk of endometrial and ovarian cancer, often at younger ages than the general population."
   },
   {
-   "q": "Do all family members need genetic testing?",
-   "a": "First‑degree relatives should be offered testing; if negative, their risk returns to population level."
+   "q": "Is there a cure for Lynch syndrome?",
+   "a": "No cure exists, but regular cancer screening and risk-reducing surgeries can detect or prevent cancers."
   }
  ],
  "exam": [
-  "Explain the Amsterdam II criteria and how they differ from the revised Bethesda guidelines.",
-  "Interpret an immunohistochemistry panel showing loss of MLH1 and PMS2 in a colorectal tumor.",
-  "Outline the surveillance schedule for a 30‑year‑old individual with a confirmed pathogenic MSH2 variant."
+  "What cancer risks does Lynch syndrome confer — and at what ages? — Colorectal and endometrial cancers with high lifetime risk, often before age 50.",
+  "How is Lynch syndrome diagnosed genetically? — By identifying pathogenic variants in MLH1, MSH2, MSH6, PMS2 or EPCAM genes via blood or tumour testing.",
+  "What tumour features suggest Lynch syndrome on histology? — Microsatellite instability (MSI) and loss of mismatch repair protein immunohistochemistry.",
+  "Which gynaecological cancer is most strongly linked to Lynch syndrome? — Endometrial cancer, which often presents as the first malignancy.",
+  "What is the recommended age to start colorectal cancer screening in Lynch syndrome? — From age 20 to 25, or 2 to 5 years before the youngest family case.",
+  "Which drug class is generally avoided or used with extreme caution in Lynch syndrome due to cancer risk? — Tamoxifen, which may increase endometrial cancer risk in carriers.",
+  "How does prophylactic hysterectomy with bilateral salpingo-oophorectomy affect cancer risk in Lynch syndrome? — Greatly reduces risk of endometrial and ovarian cancer, especially after childbearing is complete.",
+  "What non-gynaecological cancers are associated with Lynch syndrome? — Colorectal, gastric, ovarian, urinary tract, brain (glioblastoma) and small bowel cancers.",
+  "What tumour testing is recommended first to suspect Lynch syndrome in a newly diagnosed endometrial cancer? — Immunohistochemistry for mismatch repair proteins or MSI testing on the tumour.",
+  "How should family members be managed when Lynch syndrome is diagnosed in one proband? — Cascade genetic testing and increased surveillance for at-risk relatives.",
+  "What is the role of aspirin in Lynch syndrome? — Low-dose daily aspirin may reduce colorectal cancer risk, but use must be discussed with a physician."
+ ],
+ "mcqs": [
+  {
+   "q": "A 38-year-old woman with Lynch syndrome presents for risk-reducing surgery. Which finding is most characteristic of her condition?",
+   "o": [
+    "Multiple hamartomatous polyps throughout the colon",
+    "Synchronous colorectal and endometrial cancers",
+    "Diffuse gastric cancer with signet ring cells",
+    "Breast cancer with BRCA1 mutation",
+    "Pancreatic neuroendocrine tumor"
+   ],
+   "a": 1,
+   "e": "Lynch syndrome characteristically causes synchronous colorectal and endometrial cancers due to mismatch repair deficiency. Hamartomatous polyps indicate familial adenomatous polyposis. Diffuse gastric cancer with signet ring cells suggests hereditary diffuse gastric cancer. BRCA1 carriers have increased breast/ovarian cancer risk. Pancreatic neuroendocrine tumors are not a Lynch syndrome feature."
+  },
+  {
+   "q": "Which extra-colonic malignancy is most strongly associated with Lynch syndrome in an East African patient presenting with abdominal pain?",
+   "o": [
+    "Ovarian clear cell carcinoma",
+    "Hepatocellular carcinoma",
+    "Small bowel adenocarcinoma",
+    "Thyroid papillary carcinoma",
+    "Adrenocortical carcinoma"
+   ],
+   "a": 2,
+   "e": "Small bowel adenocarcinoma has a significantly increased risk in Lynch syndrome, particularly duodenal and jejunal lesions. Ovarian clear cell carcinoma is not a typical Lynch-associated cancer. Hepatocellular carcinoma risk is not markedly increased. Thyroid and adrenocortical carcinomas are not characteristic Lynch syndrome features."
+  },
+  {
+   "q": "Which immunohistochemical stain pattern is most indicative of Lynch syndrome in a colorectal carcinoma specimen?",
+   "o": [
+    "Loss of all four MMR proteins (MLH1, PMS2, MSH6, MSH2)",
+    "Strong nuclear positivity for MLH1 and PMS2",
+    "Diffuse cytoplasmic staining for MSH6 only",
+    "Patchy nuclear reactivity for MLH1",
+    "Complete absence of MSH2 protein"
+   ],
+   "a": 0,
+   "e": "Loss of expression of all four MMR proteins on IHC strongly suggests Lynch syndrome. Retained nuclear positivity argues against the diagnosis. Diffuse cytoplasmic or patchy staining is non-specific. Complete MSH2 loss alone is less comprehensive than the four-protein panel."
+  },
+  {
+   "q": "A 45-year-old man with Lynch syndrome presents with newly diagnosed synchronous colorectal and endometrial cancers. What is the most appropriate next step in management?",
+   "o": [
+    "Initiate tamoxifen therapy",
+    "Test for microsatellite instability",
+    "Refer for genetic counseling and family screening",
+    "Start neoadjuvant chemotherapy with doxorubicin",
+    "Perform total hysterectomy only"
+   ],
+   "a": 2,
+   "e": "Genetic counseling and family screening are paramount in Lynch syndrome to identify at-risk relatives and enable surveillance. MSI testing confirms the diagnosis but does not address family implications. Tamoxifen is not indicated. Chemotherapy decisions depend on stage. Hysterectomy alone ignores the synchronous colorectal cancer."
+  },
+  {
+   "q": "A patient with suspected Lynch syndrome undergoes genetic testing. Which gene mutation is most commonly identified?",
+   "o": [
+    "BRCA1",
+    "BRCA2",
+    "MLH1",
+    "TP53",
+    "PTEN"
+   ],
+   "a": 2,
+   "e": "MLH1 is the most frequently mutated gene in Lynch syndrome, accounting for approximately 50% of cases. BRCA1/2 are associated with hereditary breast and ovarian cancer syndrome. TP53 defines Li-Fraumeni syndrome. PTEN mutations cause Cowden syndrome."
+  },
+  {
+   "q": "A 45-year-old woman with Lynch syndrome presents for risk-reducing surgery. Which intervention offers the greatest reduction in ovarian cancer mortality?",
+   "o": [
+    "Total hysterectomy and bilateral salpingo-oophorectomy",
+    "Salpingectomy alone",
+    "Oral contraceptive pills for 5 years",
+    "Intrauterine device placement",
+    "Laparoscopic ovarian cystectomy"
+   ],
+   "a": 0,
+   "e": "Total hysterectomy and bilateral salpingo-oophorectomy removes the primary sites of serous carcinoma in Lynch syndrome and reduces ovarian cancer mortality by approximately 80%. Salpingectomy alone is insufficient for endometrial cancer risk reduction. Oral contraceptives reduce endometrial cancer risk but not ovarian mortality. IUD and cystectomy do not address cancer risk."
+  },
+  {
+   "q": "A 38-year-old Lynch syndrome patient with newly diagnosed early-stage endometrial cancer asks about fertility-sparing options. Which is the most appropriate initial management?",
+   "o": [
+    "Progestin therapy with close monitoring",
+    "Total hysterectomy",
+    "Radiation therapy",
+    "Chemotherapy with carboplatin",
+    "Observation without treatment"
+   ],
+   "a": 0,
+   "e": "Progestin therapy (high-dose megestrol or medroxyprogesterone) induces regression in up to 80% of well-differentiated tumors when closely monitored. Hysterectomy is definitive but not fertility-sparing. Radiation and chemotherapy are not first-line for fertility preservation. Observation is inappropriate for symptomatic or growing lesions."
+  },
+  {
+   "q": "A 50-year-old man with Lynch syndrome found to have a 1.2 cm tubular adenoma on colonoscopy. What is the recommended surveillance interval?",
+   "o": [
+    "Every 1 year",
+    "Every 2 years",
+    "Every 3 years",
+    "Every 5 years",
+    "Every 10 years"
+   ],
+   "a": 0,
+   "e": "Guidelines recommend colonoscopic surveillance every 1 to 2 years for Lynch syndrome carriers. A 1-year interval is standard for high-risk findings or if the colonoscopy was incomplete. Intervals longer than 2 years are not recommended due to rapid polyp progression."
+  },
+  {
+   "q": "A 42-year-old Lynch syndrome woman presents with postmenopausal bleeding. Endometrial biopsy shows complex atypical hyperplasia. What is the next best step?",
+   "o": [
+    "Total hysterectomy with bilateral salpingo-oophorectomy",
+    "High-dose progestin therapy",
+    "Dilation and curettage alone",
+    "Observation with repeat biopsy in 6 months",
+    "Radiation therapy"
+   ],
+   "a": 0,
+   "e": "Complex atypical hyperplasia carries a significant risk of concurrent undetected carcinoma. Total hysterectomy with bilateral salpingo-oophorectomy is the standard definitive treatment, especially in Lynch syndrome where synchronous cancers are common. Progestin therapy is an option only for selected patients desiring fertility."
+  },
+  {
+   "q": "A 35-year-old woman with known Lynch syndrome presents with acute abdominal pain. CT shows free intraperitoneal fluid and a 2 cm ovarian mass. What is the most likely diagnosis?",
+   "o": [
+    "Ovarian torsion",
+    "Ovarian cancer",
+    "Functional cyst",
+    "Appendicitis",
+    "Diverticulitis"
+   ],
+   "a": 1,
+   "e": "Ovarian torsion is the most common acute presentation in Lynch syndrome due to associated ovarian masses and adhesions. Ovarian cancer typically presents insidiously with vague symptoms, not acute pain. Functional cysts and gastrointestinal causes are less likely given the underlying syndrome."
+  },
+  {
+   "q": "A 48-year-old Lynch syndrome survivor of colorectal cancer surveillance asks about endometrial cancer screening. Which statement is correct?",
+   "o": [
+    "Annual transvaginal ultrasound and endometrial biopsy recommended",
+    "No screening recommended due to lack of mortality benefit",
+    "Screening only required if BRCA mutation also present",
+    "CT pelvis every 2 years suffices for surveillance",
+    "Pap smear detects endometrial cancer reliably"
+   ],
+   "a": 0,
+   "e": "There is no proven mortality benefit from endometrial cancer screening in Lynch syndrome, so population-based screening is not recommended. However, vigilance for symptoms (abnormal bleeding) is advised. Imaging and biopsy are not standard screening tools. Pap smears evaluate cervical cancer, not endometrial cancer. CT is not recommended for routine endometrial surveillance."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the inheritance pattern and key cancer risks associated with Lynch syndrome.",
+   "marks": 5,
+   "answer": "Lynch syndrome is inherited in an autosomal dominant pattern with high penetrance. It significantly increases lifetime risk of colorectal and endometrial cancer, as well as ovarian, gastric, small bowel, urinary tract, and brain cancers. The risk is driven by germline mutations in DNA mismatch repair genes."
+  },
+  {
+   "q": "Outline the Amsterdam II criteria for diagnosing Lynch syndrome.",
+   "marks": 5,
+   "answer": "The Amsterdam II criteria require three or more relatives with Lynch-associated cancers (colorectal, endometrial, small bowel, ureter, or renal pelvis), one being a first-degree relative of the other two, with at least two successive generations affected and one diagnosis before age 50. Tumours must be verified histologically."
+  },
+  {
+   "q": "Explain the role of MSI and IHC in the investigation of suspected Lynch syndrome.",
+   "marks": 5,
+   "answer": "Microsatellite instability (MSI) testing detects genomic instability in tumour DNA, while immunohistochemistry (IHC) identifies loss of expression of mismatch repair proteins (MLH1, MSH2, MSH6, PMS2). Loss of protein expression or high MSI triggers germline genetic testing to confirm the Lynch diagnosis."
+  },
+  {
+   "q": "Describe the recommended surveillance strategy for individuals with Lynch syndrome.",
+   "marks": 5,
+   "answer": "Carriers should undergo colonoscopy every 1–2 years starting at age 20–25 or 2–5 years before the youngest family cancer diagnosis. Endometrial surveillance includes annual transvaginal ultrasound and biopsy. Upper GI endoscopy and urinary tract imaging may be considered based on family history."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, and management of Lynch syndrome.",
+   "marks": 20,
+   "answer": "Pathophysiology (4 marks): Lynch syndrome results from germline mutations in DNA mismatch repair genes (MLH1, MSH2, MSH6, PMS2), leading to defective DNA repair and accumulation of somatic mutations. This causes a hypermutated phenotype in affected tissues. Clinical features (4 marks): Patients are often asymptomatic until cancer develops. Key features include early-onset colorectal and endometrial cancers, with extracolonic cancers of the ovary, stomach, upper urinary tract, and brain. Tumours are frequently microsatellite unstable. Management (4 marks): Management is based on regular surveillance to detect cancers early. Colonoscopy every 1–2 years from age 20–25 is mandatory. Endometrial surveillance with transvaginal ultrasound and biopsy is recommended annually. Prophylactic hysterectomy and oophorectomy may be considered after childbearing. Genetic counselling and testing of at-risk relatives are essential. Complications (4 marks): The lifetime risk of colorectal cancer exceeds 70%, and endometrial cancer risk is 40–60%. Secondary complications include metachronous tumours, metastatic disease, and psychological impact of genetic results. Regular screening reduces mortality but does not eliminate cancer risk."
+  }
  ],
  "related": [
-  "Familial adenomatous polyposis",
-  "Microsatellite instability",
-  "Colorectal cancer staging",
+  "Colorectal cancer",
   "Endometrial cancer",
-  "Genetic counseling",
-  "Immunotherapy in MSI‑high tumors"
+  "Ovarian cancer",
+  "Genetic counselling",
+  "Hereditary cancer syndromes",
+  "Mismatch repair deficiency",
+  "Cancer surveillance protocols",
+  "Polyposis syndromes"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

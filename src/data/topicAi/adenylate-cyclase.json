@@ -1,99 +1,405 @@
 {
  "medical": true,
+ "clinicalScope": "Adenylate cyclase biochemistry and genetics for Year 4 medical students in East African and low-resource hospitals.",
+ "title": "Adenylate Cyclase Biochemistry",
  "subject": "Biochemistry & genetics",
- "summary": "Adenylate cyclase (AC) converts ATP to cyclic AMP, a key second messenger that regulates metabolism, hormone signaling, and ion transport. Clinicians must recognize how altered AC activity underlies diseases like cholera, heart failure, and certain endocrine tumors.",
+ "summary": "Adenylate cyclase is an enzyme that turns ATP into cyclic AMP, a signal inside cells. Cyclic AMP carries messages from hormones and other signals to control metabolism, ion movement, and cell activity.",
  "aka": [
-  "adenylyl cyclase"
+  "adenylyl cyclase",
+  "adenylate cyclase (AC)"
+ ],
+ "glance": [
+  {
+   "a": "Enzyme",
+   "b": "Converts ATP to cyclic AMP and pyrophosphate."
+  },
+  {
+   "a": "Signal",
+   "b": "cAMP is a second messenger for hormones and neurotransmitters."
+  },
+  {
+   "a": "Control",
+   "b": "Gs activates AC; Gi inhibits AC."
+  },
+  {
+   "a": "Disease link",
+   "b": "Cholera toxin persistently activates AC via Gs alpha ADP-ribosylation."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "A membrane‑bound enzyme that synthesizes cAMP from ATP when activated by G‑protein α‑subunits or forskolin. cAMP activates protein kinase A, altering cellular functions.",
+   "h": "Overview and biological role",
+   "p": "Adenylate cyclase converts ATP into cyclic AMP and pyrophosphate. Cyclic AMP acts as an intracellular second messenger.",
    "b": [
-    "cAMP = intracellular messenger",
-    "AC is activated by G‑s and inhibited by G‑i"
+    "Produces cyclic AMP from ATP, linking membrane receptors to intracellular responses.",
+    "Regulates metabolism, hormone signaling, and ion transport across cell membranes.",
+    "Transduces signals from G-protein-coupled receptors inside the cell.",
+    "Amplifies hormonal signals so small receptor activation causes large cellular effects.",
+    "Controls glycogen breakdown, lipolysis, and fluid secretion in target tissues.",
+    "Altered activity contributes to cholera, heart failure, and some endocrine tumors."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Binding of an activated G‑s α‑subunit to AC changes its conformation, allowing ATP to be cyclized to cAMP. cAMP then binds PKA regulatory subunits, releasing catalytic activity.",
+   "h": "Structure and key components",
+   "p": "Adenylate cyclase is a membrane-bound enzyme with multiple transmembrane segments. It interacts with G-protein subunits at the inner cell surface.",
    "b": [
-    "ATP → cAMP via AC",
-    "PKA phosphorylates target proteins"
+    "Contains catalytic domains that bind ATP and form cyclic AMP.",
+    "Has transmembrane regions anchoring it in the plasma membrane.",
+    "Interacts with the alpha subunit of stimulatory G proteins.",
+    "Interacts with the alpha subunit of inhibitory G proteins.",
+    "May be regulated by calcium-calmodulin in some tissue isoforms.",
+    "Exists as multiple isoforms with tissue-specific distribution and regulation."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "A hormone binds a G-protein-coupled receptor, causing GDP release and GTP binding to Gs alpha. Gs alpha then activates adenylate cyclase to make cAMP.",
+   "b": [
+    "Hormone binds a seven-transmembrane G-protein-coupled receptor on the cell surface.",
+    "Receptor activation causes Gs alpha to exchange GDP for GTP.",
+    "GTP-bound Gs alpha binds and activates adenylate cyclase.",
+    "Adenylate cyclase converts ATP into cyclic AMP and pyrophosphate.",
+    "Cyclic AMP activates protein kinase A to phosphorylate target proteins.",
+    "Gi alpha inhibits adenylate cyclase and lowers cyclic AMP production."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Adenylate cyclase requires divalent metal ions for catalytic activity. Phosphodiesterase terminates the signal by breaking down cyclic AMP.",
+   "b": [
+    "Adenylate cyclase catalyzes ATP to cyclic AMP plus pyrophosphate.",
+    "Requires magnesium or manganese ions as cofactors for catalysis.",
+    "Stimulated by GTP-bound Gs alpha subunit.",
+    "Inhibited by GTP-bound Gi alpha subunit.",
+    "Phosphodiesterase converts cyclic AMP to inactive 5-AMP.",
+    "Protein kinase A is the main downstream effector of cyclic AMP."
    ]
   },
   {
    "h": "Regulation",
-   "p": "AC activity is increased by G‑s‑coupled receptors (β‑adrenergic, glucagon) and decreased by G‑i‑coupled receptors (α2‑adrenergic, muscarinic). Phosphodiesterases degrade cAMP, providing feedback.",
+   "p": "Adenylate cyclase converts ATP into cyclic AMP (cAMP), an intracellular second messenger that carries hormone signals inside cells. Gs proteins activate the enzyme while Gi proteins inhibit it, controlling cAMP levels in target tissues.",
    "b": [
-    "G‑s ↑ AC, G‑i ↓ AC",
-    "PDEs terminate cAMP signal"
+    "ATP is converted to cyclic AMP and pyrophosphate by adenylate cyclase at the cell membrane.",
+    "Gs alpha subunit activates adenylate cyclase and raises intracellular cAMP.",
+    "Gi alpha subunit inhibits adenylate cyclase and lowers intracellular cAMP.",
+    "Seven-transmembrane G-protein-coupled receptors link hormones to this enzyme system.",
+    "Phosphodiesterases break down cAMP to end the cellular signal.",
+    "Forskolin directly activates adenylate cyclase in experimental settings."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Excessive AC activation (e.g., cholera toxin, β‑agonist overdose) causes high cAMP → secretory diarrhea or tachyarrhythmia. Loss of AC function can blunt hormonal responses, seen in some endocrine tumors.",
+   "h": "Integration and energy balance",
+   "p": "cAMP links extracellular hormones to intracellular metabolic responses, coordinating energy use and storage across tissues. It activates protein kinase A, which phosphorylates enzymes controlling glycogen, fat, and glucose metabolism.",
    "b": [
-    "Cholera toxin ADP‑ribosylates G‑s → constitutive AC"
+    "Glucagon raises cAMP in liver to promote glycogen breakdown and glucose release during fasting.",
+    "Adrenaline increases cAMP in heart and fat to increase energy availability during stress.",
+    "Insulin signalling generally opposes cAMP-driven catabolic pathways to store energy after meals.",
+    "TSH receptor activation raises thyroid cell cAMP and drives iodine uptake and hormone synthesis.",
+    "cAMP-dependent protein kinase A phosphorylates metabolic enzymes to alter their activity rapidly.",
+    "This pathway integrates hormonal state with cellular energy needs in real time."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Understanding AC helps manage conditions where cAMP is central: cholera diarrhea, heart failure (β‑blockers reduce AC drive), and certain endocrine neoplasms (e.g., McCune‑Albright syndrome).",
+   "h": "Clinical and disease correlations",
+   "p": "Abnormal adenylate cyclase signalling causes endocrine and infectious disease through excessive or deficient cAMP production. Cholera toxin and certain hormone-secreting tumours are classic examples of persistent pathway activation.",
    "b": [
-    "β‑blockers ↓ AC activity in heart failure",
-    "cAMP‑driven tumors may respond to PKA inhibitors"
+    "Cholera toxin ADP-ribosylates Gs alpha, locking adenylate cyclase in the active state and raising gut cell cAMP.",
+    "High intestinal cAMP drives chloride and water secretion, causing profuse watery diarrhoea and dehydration.",
+    "TSH receptor antibodies activate thyroid adenylate cyclase in Graves disease, increasing thyroid hormone synthesis.",
+    "McCune-Albright syndrome has a Gs alpha mutation causing constitutive adenylate cyclase activity and endocrine overactivity.",
+    "Heart failure involves altered beta-adrenergic Gs signalling and reduced cardiac contractile reserve.",
+    "Pituitary adenomas may secrete excess hormone through G-protein-coupled receptor pathways."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "There is no routine bedside test for adenylate cyclase activity; diagnosis relies on measuring downstream hormones and clinical features. Genetic testing confirms Gs alpha mutations when syndromic endocrine overactivity is suspected.",
+   "b": [
+    "Measure free thyroxine and TSH to assess thyroid adenylate cyclase pathway activity in suspected Graves disease.",
+    "Urinary or stool studies assess dehydration and electrolyte loss in cholera but do not measure cAMP directly.",
+    "Genetic testing for GNAS mutations confirms McCune-Albright syndrome when clinical features suggest it.",
+    "Serum hormone levels help identify pituitary adenomas causing excess endocrine secretion.",
+    "Interpret results with symptoms and examination findings rather than enzyme activity alone.",
+    "Repeat abnormal hormone tests before making a permanent diagnosis in stable patients."
+   ]
+  },
+  {
+   "h": "Disorders and consequences",
+   "p": "Adenylate cyclase converts ATP into cyclic AMP, a second messenger that carries hormone signals inside cells. Faulty activation changes fluid secretion, heart contraction, thyroid activity and metabolism.",
+   "b": [
+    "Cholera toxin ADP-ribosylates Gs alpha, locking adenylate cyclase on and causing profuse watery diarrhoea and dehydration.",
+    "Persistent Gs stimulation raises thyroid hormone production and can cause thyrotoxic features.",
+    "Reduced beta-adrenergic adenylate cyclase signalling contributes to weak heart contraction in heart failure.",
+    "cAMP regulates glycogen breakdown, lipolysis and ion transport across cell membranes.",
+    "G-protein defects can cause hormone resistance despite normal hormone blood levels."
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "Treatment targets the pathway rather than adenylate cyclase directly in most low-resource settings. Oral rehydration replaces cholera losses; beta-blockers reduce harmful adrenergic signalling in heart failure.",
+   "b": [
+    "Oral rehydration solution replaces water and electrolytes lost through cholera secretion.",
+    "Beta-blockers lower heart rate and myocardial oxygen demand in heart failure.",
+    "Antithyroid drugs reduce hormone synthesis when TSH-receptor signalling is excessive.",
+    "Fluids and monitoring treat dehydration before shock develops in low-resource wards.",
+    "Avoid drugs that further raise cAMP unless specifically indicated."
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Students often confuse the enzyme with its product or assume all G proteins activate it. Gi inhibits adenylate cyclase, while Gs activates it.",
+   "b": [
+    "Adenylate cyclase makes cAMP; it is not cAMP itself.",
+    "Gs activates adenylate cyclase; Gi inhibits it.",
+    "Cholera toxin acts through Gs alpha, not by directly destroying intestinal cells.",
+    "Beta-blockers reduce, not increase, adenylate cyclase signalling in heart failure.",
+    "Normal hormone levels do not exclude receptor or G-protein signalling defects."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Link receptor, G protein, enzyme and second messenger in one chain. Name the clinical effect of each step.",
+   "b": [
+    "Draw ATP to cAMP conversion and state pyrophosphate is the other product.",
+    "Explain cholera toxin mechanism using ADP-ribosylation of Gs alpha.",
+    "Contrast Gs activation with Gi inhibition in one sentence.",
+    "Connect beta-adrenergic blockade to reduced cardiac cAMP and contractility.",
+    "Describe thyroid stimulation via TSH receptor and adenylate cyclase."
    ],
    "t": [
     {
-     "a": "Echocardiogram",
-     "b": "Is ventricular function reduced due to chronic β‑adrenergic stimulation? Low EF supports AC‑mediated cardiomyopathy"
+     "a": "Serum TSH and free thyroid hormones",
+     "b": "High free hormone with low TSH suggests primary thyrotoxicosis; receptor-driven disease still raises cAMP in thyroid cells."
+    },
+    {
+     "a": "Stool assessment in acute watery diarrhoea",
+     "b": "Supports cholera clinically; stool culture confirms Vibrio cholerae when available."
     }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Focus on the link between G‑protein signaling, AC, cAMP, and downstream effects. Remember cholera toxin mechanism and why β‑blockers are used in heart failure.",
-   "b": [
-    "cAMP ↑ → PKA activation → metabolic effects",
-    "G‑s → AC → cAMP; G‑i → inhibition"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe watery diarrhea with dehydration (cholera)",
-  "Acute decompensated heart failure with pulmonary edema",
-  "Sudden tachyarrhythmia unresponsive to standard therapy"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "How does cholera cause diarrhea?",
-   "a": "Cholera toxin ADP‑ribosylates G‑s, locking it active, so AC continuously makes cAMP, driving chloride and water secretion."
+   "q": "What does adenylate cyclase do?",
+   "a": "It converts ATP into cyclic AMP, a second messenger inside cells."
   },
   {
-   "q": "Why are β‑blockers used in heart failure?",
-   "a": "They block β‑adrenergic receptors, reducing G‑s activation of AC, lowering cAMP and myocardial oxygen demand."
+   "q": "How is adenylate cyclase controlled?",
+   "a": "G-s activates it and G-i inhibits it."
   },
   {
-   "q": "What test confirms excess cAMP activity?",
-   "a": "Direct cAMP measurement is rarely available; clinical clues (e.g., cholera stool studies, hormone assays) are used instead."
+   "q": "What happens when cholera toxin activates adenylate cyclase?",
+   "a": "It causes persistent Gs-alpha stimulation, raising cAMP and driving chloride and water secretion."
   }
  ],
  "exam": [
-  "Explain the mechanism by which cholera toxin increases intestinal secretion.",
-  "Describe how β‑adrenergic antagonists improve outcomes in chronic heart failure.",
-  "Differentiate G‑s and G‑i effects on adenylate cyclase and downstream cAMP levels."
+  "Describe the reaction catalysed by adenylate cyclase — ATP is converted into cyclic AMP and pyrophosphate",
+  "How do G-s and G-i affect adenylate cyclase — G-s activates it and G-i inhibits it",
+  "What is the role of cyclic AMP — it acts as an intracellular second messenger for hormone and metabolic signals",
+  "How does cholera toxin activate adenylate cyclase — its A1 subunit ADP-ribosylates Gs alpha, causing persistent stimulation",
+  "What is the clinical result of cholera toxin activation — increased cAMP in gut cells causes chloride and water secretion",
+  "How does glucagon use adenylate cyclase — glucagon receptor coupling through G-protein raises cAMP",
+  "How does TSH use adenylate cyclase — TSH receptor binding activates adenylate cyclase in thyroid cells",
+  "What thyroid processes are stimulated by this pathway — iodine uptake, hormone biosynthesis, and hormone release",
+  "Why is adenylate cyclase relevant to heart failure — altered cyclic AMP signalling affects cardiac contractility",
+  "Why is adenylate cyclase relevant to endocrine tumours — abnormal activity can drive hormone overproduction"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with profuse watery diarrhea develops severe dehydration. Which mechanism explains cholera toxin activation of adenylate cyclase?",
+   "o": [
+    "ADP-ribosylation of Gs alpha",
+    "Inhibition of Gs alpha",
+    "Activation of Gi alpha",
+    "Direct phosphorylation of adenylate cyclase",
+    "Degradation of cAMP by phosphodiesterase"
+   ],
+   "a": 0,
+   "e": "Cholera toxin ADP-ribosylates Gs alpha, locking it active and persistently stimulating adenylate cyclase. Gi inhibits rather than activates cyclase, phosphorylation is not the toxin mechanism, and phosphodiesterase degrades cAMP rather than producing it."
+  },
+  {
+   "q": "Which hormone acts through a G-protein-coupled receptor that stimulates adenylate cyclase in thyroid follicular cells?",
+   "o": [
+    "Thyroid-stimulating hormone",
+    "Insulin",
+    "Cortisol",
+    "Thyroxine",
+    "Aldosterone"
+   ],
+   "a": 0,
+   "e": "TSH binds its G-protein-coupled receptor and activates adenylate cyclase, raising cAMP and driving iodine uptake, hormone synthesis, and release. Insulin uses receptor tyrosine kinase, cortisol and thyroxine use intracellular receptors, and aldosterone uses nuclear receptors."
+  },
+  {
+   "q": "A patient has chronic watery diarrhea and stool testing confirms Vibrio cholerae. Which second messenger is increased in intestinal epithelial cells by cholera toxin?",
+   "o": [
+    "Cyclic AMP",
+    "Cyclic GMP",
+    "Inositol trisphosphate",
+    "Diacylglycerol",
+    "Calcium"
+   ],
+   "a": 0,
+   "e": "Cholera toxin persistently activates Gs alpha, increasing adenylate cyclase activity and intracellular cAMP, which drives chloride and water secretion. The other messengers are not the primary product of this pathway."
+  },
+  {
+   "q": "Which G-protein subunit directly activates adenylate cyclase after receptor stimulation?",
+   "o": [
+    "Gs alpha",
+    "Gi alpha",
+    "Gq alpha",
+    "Beta-gamma complex",
+    "Adenylate cyclase beta subunit"
+   ],
+   "a": 0,
+   "e": "The alpha subunit of Gs stimulates adenylate cyclase to convert ATP into cAMP. Gi inhibits cyclase, Gq mainly activates phospholipase C, and beta-gamma is not the direct activator described here."
+  },
+  {
+   "q": "Adenylate cyclase converts ATP into which molecule and byproduct?",
+   "o": [
+    "Cyclic AMP and pyrophosphate",
+    "Cyclic GMP and phosphate",
+    "AMP and pyrophosphate",
+    "ADP and cyclic AMP",
+    "GTP and pyrophosphate"
+   ],
+   "a": 0,
+   "e": "Adenylate cyclase catalyzes ATP to cyclic AMP with release of pyrophosphate. Cyclic GMP is made by guanylate cyclase, and the other products do not match the reaction."
+  },
+  {
+   "q": "Which clinical condition is directly linked to persistent adenylate cyclase activation in gut epithelial cells?",
+   "o": [
+    "Cholera",
+    "Heart failure",
+    "TSH receptor adenoma",
+    "Diabetes insipidus",
+    "Hypothyroidism"
+   ],
+   "a": 0,
+   "e": "Cholera toxin causes persistent Gs-alpha stimulation of adenylate cyclase in intestinal cells, raising cAMP and causing secretory diarrhea. The other conditions are not directly caused by this gut epithelial mechanism."
+  },
+  {
+   "q": "A patient with profuse watery diarrhea develops severe dehydration. Stool testing supports cholera. Which mechanism explains the intestinal fluid loss?",
+   "o": [
+    "Cholera toxin ADP-ribosylates Gs alpha, persistently activating adenylate cyclase and raising cAMP in enterocytes",
+    "Cholera toxin blocks adenylate cyclase, lowering cAMP and stopping sodium absorption in enterocytes",
+    "Cholera toxin directly opens chloride channels without affecting adenylate cyclase or cAMP",
+    "Cholera toxin inhibits Gs alpha, reducing cAMP and causing water to move into the bowel lumen",
+    "Cholera toxin activates Gi alpha, increasing cAMP and causing chloride secretion into the bowel lumen"
+   ],
+   "a": 0,
+   "e": "Cholera toxin ADP-ribosylates Gs alpha, causing persistent adenylate cyclase activation, high cAMP, chloride and water secretion. The other options reverse the G protein effect, omit adenylate cyclase, or describe direct channel opening."
+  },
+  {
+   "q": "A patient with heart failure has reduced cardiac contractility. Which drug class increases myocardial contractility by raising cardiac cell cAMP through adenylate cyclase activation?",
+   "o": [
+    "Beta-adrenergic agonists stimulate Gs, activate adenylate cyclase, raise cAMP, and increase contractility",
+    "Beta-adrenergic blockers stimulate Gs, activate adenylate cyclase, raise cAMP, and increase contractility",
+    "Beta-adrenergic blockers inhibit Gi, activate adenylate cyclase, raise cAMP, and increase contractility",
+    "Beta-adrenergic agonists inhibit Gi, inhibit adenylate cyclase, lower cAMP, and increase contractility",
+    "Beta-adrenergic blockers inhibit adenylate cyclase, lower cAMP, and increase contractility"
+   ],
+   "a": 0,
+   "e": "Beta-adrenergic agonists activate Gs-coupled receptors, increasing adenylate cyclase activity and cAMP, which enhances contractility. Blockers reduce this pathway; the other options misstate receptor or enzyme effects."
+  },
+  {
+   "q": "A patient with Graves disease has thyroid enlargement and hyperthyroidism. Which receptor pathway drives thyroid hormone synthesis in this condition?",
+   "o": [
+    "TSH receptor antibodies activate adenylate cyclase in thyroid cells, increasing iodine uptake and hormone release",
+    "TSH receptor antibodies inhibit adenylate cyclase in thyroid cells, decreasing iodine uptake and hormone release",
+    "TSH receptor antibodies directly stimulate thyroid peroxidase without affecting adenylate cyclase or cAMP",
+    "TSH receptor antibodies activate Gi in thyroid cells, lowering cAMP and increasing hormone release",
+    "TSH receptor antibodies block TSH binding, reducing adenylate cyclase activity and hormone synthesis"
+   ],
+   "a": 0,
+   "e": "TSH receptor antibodies mimic TSH by activating Gs-coupled receptors and adenylate cyclase, raising cAMP and stimulating all steps of thyroid hormone synthesis. The other options reverse or omit this pathway."
+  },
+  {
+   "q": "A patient with suspected pseudohypoparathyroidism has resistance to parathyroid hormone. Which finding indicates defective adenylate cyclase signaling in the kidney?",
+   "o": [
+    "Urinary cyclic AMP does not rise after parathyroid hormone administration",
+    "Urinary cyclic AMP rises excessively after parathyroid hormone administration",
+    "Serum parathyroid hormone falls after parathyroid hormone administration",
+    "Serum calcium rises after parathyroid hormone administration",
+    "Urinary phosphate falls after parathyroid hormone administration"
+   ],
+   "a": 0,
+   "e": "In pseudohypoparathyroidism, parathyroid hormone cannot increase renal adenylate cyclase activity, so urinary cAMP fails to rise after hormone administration. The other options describe normal or opposite responses."
+  },
+  {
+   "q": "A child has severe watery diarrhea and dehydration in a cholera outbreak. Which fluid is most appropriate for initial resuscitation?",
+   "o": [
+    "Rapid intravenous Ringer's lactate or normal saline to restore circulating volume",
+    "Oral rehydration solution only, because intravenous fluids worsen diarrhea",
+    "Intravenous 5% dextrose in water to replace ongoing stool losses",
+    "Intravenous packed red cells to correct anemia from diarrhea",
+    "Intravenous antibiotics alone without fluid replacement"
+   ],
+   "a": 0,
+   "e": "Initial cholera management uses rapid intravenous balanced crystalloid or normal saline for volume restoration, followed by oral rehydration. Antibiotics are adjuncts, not sole treatment, and dextrose alone or blood does not replace isotonic losses."
+  },
+  {
+   "q": "A patient with cholera develops weakness and electrocardiographic changes. Which electrolyte disturbance is most likely from large-volume secretory diarrhea?",
+   "o": [
+    "Potassium depletion causing hypokalemia and electrocardiographic changes",
+    "Sodium excess causing hypernatremia and electrocardiographic changes",
+    "Calcium excess causing hypercalcemia and electrocardiographic changes",
+    "Magnesium excess causing hypermagnesemia and electrocardiographic changes",
+    "Phosphate excess causing hyperphosphatemia and electrocardiographic changes"
+   ],
+   "a": 0,
+   "e": "Profuse diarrheal losses deplete potassium, causing hypokalemia with weakness and ECG changes. The other options describe gains or electrolytes not typically the main problem in secretory diarrhea."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe how adenylate cyclase generates cyclic AMP and how Gs and Gi regulate it.",
+   "marks": 5,
+   "answer": "Adenylate cyclase converts ATP into cyclic AMP and pyrophosphate. Gs alpha activates the enzyme, raising cAMP. Gi alpha inhibits the enzyme, lowering cAMP. cAMP then activates protein kinase A to produce cellular effects."
+  },
+  {
+   "q": "Explain how cholera toxin causes secretory diarrhoea through adenylate cyclase.",
+   "marks": 5,
+   "answer": "Cholera toxin ADP-ribosylates Gs alpha, locking it in the active state. Adenylate cyclase remains stimulated, raising intestinal cell cAMP. High cAMP drives chloride and water secretion into the gut lumen, causing watery diarrhoea."
+  },
+  {
+   "q": "State how thyroid-stimulating hormone uses adenylate cyclase in the thyroid gland.",
+   "marks": 5,
+   "answer": "TSH binds its G-protein-coupled receptor on thyroid cells. Gs alpha activates adenylate cyclase, increasing cAMP. cAMP stimulates iodine uptake, thyroid hormone synthesis, and hormone release."
+  },
+  {
+   "q": "Give two clinical conditions linked to abnormal adenylate cyclase signalling and their mechanism.",
+   "marks": 5,
+   "answer": "Cholera: toxin causes persistent Gs activation and high intestinal cAMP, causing secretion. Heart failure: chronic catecholamine exposure leads to beta-receptor desensitisation and reduced cardiac adenylate cyclase response."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss adenylate cyclase signalling: regulation, clinical examples, and relevance to patient care.",
+   "marks": 20,
+   "answer": "**Overview and mechanism (5 marks)** Adenylate cyclase is a membrane enzyme that converts ATP into cyclic AMP and pyrophosphate. It is coupled to seven-transmembrane G-protein-coupled receptors. The Gs alpha subunit activates the enzyme, while Gi alpha inhibits it. Cyclic AMP acts as a second messenger and activates protein kinase A, which phosphorylates target proteins to alter metabolism, ion transport, and secretion. **Clinical example: cholera (5 marks)** Cholera toxin ADP-ribosylates Gs alpha, keeping it persistently active. Intestinal adenylate cyclase is continuously stimulated, raising epithelial cell cAMP. This drives chloride secretion, followed by sodium and water, producing profuse watery diarrhoea and risk of dehydration. **Clinical example: thyroid stimulation (5 marks)** Thyroid-stimulating hormone binds its receptor on thyroid follicular cells. Gs alpha activates adenylate cyclase and increases cAMP. This stimulates iodine uptake, thyroglobulin proteolysis, and synthesis and release of thyroid hormones. **Other relevance and patient care (5 marks)** Altered adenylate cyclase signalling contributes to endocrine tumours and cardiac beta-receptor desensitisation in heart failure. Understanding second-messenger pathways helps explain hormone action, toxin effects, and drug responses. In low-resource settings, recognising cholera toxin-mediated secretory diarrhoea guides rehydration and infection control."
+  }
  ],
  "related": [
-  "G‑protein coupled receptors",
-  "cAMP‑dependent protein kinase A",
-  "Phosphodiesterases",
-  "Beta‑adrenergic signaling",
-  "Cholera toxin pathophysiology",
-  "Heart failure pharmacology"
+  "G-protein coupled receptor",
+  "Cyclic AMP",
+  "Cholera",
+  "Graves disease",
+  "Thyroid hormone synthesis",
+  "Gs alpha",
+  "Gi alpha",
+  "Second messenger systems"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

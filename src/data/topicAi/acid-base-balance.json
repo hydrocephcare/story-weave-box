@@ -1,117 +1,421 @@
 {
  "medical": true,
+ "clinicalScope": "Acid–base balance in adult patients in East African and low-resource hospitals.",
+ "title": "Acid Base Balance Physiology",
  "subject": "Physiology",
- "summary": "Acid‑base balance keeps blood pH near 7.40 by coordinating respiratory CO₂ elimination and renal H⁺/HCO₃⁻ handling. Disruption leads to metabolic or respiratory acidosis/alkalosis, affecting cellular function.",
+ "summary": "Acid–base balance keeps blood pH near 7.40 by coordinating lung removal of carbon dioxide and kidney handling of hydrogen ions and bicarbonate. Technically, arterial pH is normally 7.35 to 7.45, with disturbances classified as metabolic or respiratory acidosis or alkalosis.",
  "aka": [
-  "pH homeostasis",
-  "acid‑base regulation"
+  "Acid–base homeostasis",
+  "pH regulation"
+ ],
+ "glance": [
+  {
+   "a": "Normal pH",
+   "b": "7.35 to 7.45"
+  },
+  {
+   "a": "Main buffers",
+   "b": "Bicarbonate, hemoglobin, proteins"
+  },
+  {
+   "a": "Key variables",
+   "b": "PaCO2 and bicarbonate"
+  },
+  {
+   "a": "Main test",
+   "b": "Arterial blood gas analysis"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "The body maintains a narrow pH range (7.35‑7.45) because enzyme activity and ion transport are pH‑sensitive. Two main systems—respiratory (CO₂) and renal (H⁺/HCO₃⁻)—work together to buffer acids and bases.",
+   "h": "Overview and biological role",
+   "p": "Acid–base balance maintains arterial pH within 7.35 to 7.45 so enzymes and cells function normally. It matches carbon dioxide removal by the lungs with hydrogen ion and bicarbonate handling by the kidneys.",
    "b": [
-    "Normal arterial pH: 7.35‑7.45",
-    "Primary buffers: bicarbonate, hemoglobin, proteins",
-    "Key variables: PaCO₂, [HCO₃⁻], base excess"
+    "Blood pH below 7.35 is acidosis; above 7.45 is alkalosis.",
+    "Metabolic disturbances arise from changes in bicarbonate or fixed acids.",
+    "Respiratory disturbances arise from changes in alveolar ventilation and PaCO2.",
+    "The kidneys excrete hydrogen ions and reabsorb or generate bicarbonate.",
+    "The lungs eliminate volatile acid as carbon dioxide within minutes.",
+    "Buffer systems limit immediate pH changes from metabolic acid production."
    ]
   },
   {
-   "h": "How it works",
-   "p": "CO₂ combines with water to form carbonic acid, which dissociates to H⁺ and HCO₃⁻ (the Henderson‑Hasselbalch equation). Lungs control PaCO₂ by ventilation; kidneys control [HCO₃⁻] by reabsorption, generation, and acid excretion.",
+   "h": "Structure and key components",
+   "p": "The bicarbonate buffer system consists of carbon dioxide, carbonic acid, and bicarbonate in plasma and extracellular fluid. Hemoglobin and plasma proteins provide additional intracellular and extracellular buffering.",
    "b": [
-    "Ventilation ↔ PaCO₂ (respiratory component)",
-    "Renal H⁺ secretion ↔ HCO₃⁻ reabsorption (metabolic component)",
-    "Glutamine metabolism produces NH₃ and new HCO₃⁻"
+    "Bicarbonate combines with hydrogen ions to form carbonic acid and carbon dioxide.",
+    "Carbonic anhydrase speeds the interconversion of carbon dioxide and bicarbonate.",
+    "Hemoglobin buffers hydrogen ions inside red blood cells.",
+    "Plasma proteins such as albumin carry negative charges that bind hydrogen ions.",
+    "Phosphate buffers act mainly in renal tubular fluid and intracellular fluid.",
+    "The lungs regulate PaCO2; the kidneys regulate plasma bicarbonate concentration."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Metabolic acid production adds hydrogen ions, which buffers bind to limit pH change. The lungs and kidneys then remove the acid load or restore bicarbonate to return pH toward 7.40.",
+   "b": [
+    "Cellular metabolism produces carbon dioxide and fixed acids continuously.",
+    "Hydrogen ions enter plasma and are buffered by bicarbonate and proteins.",
+    "Ventilation increases to blow off carbon dioxide when acid accumulates.",
+    "Renal tubular cells secrete hydrogen ions into urine and reclaim filtered bicarbonate.",
+    "New bicarbonate is generated to replace that consumed by fixed acids.",
+    "Renal compensation takes several days; respiratory compensation begins within minutes."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Carbonic anhydrase is the central enzyme linking carbon dioxide, water, carbonic acid, and bicarbonate. It requires zinc as a cofactor and is present in red blood cells and renal tubular cells.",
+   "b": [
+    "Carbonic anhydrase catalyzes carbon dioxide plus water forming carbonic acid.",
+    "Carbonic acid dissociates into hydrogen ion and bicarbonate.",
+    "Zinc is the essential cofactor for carbonic anhydrase activity.",
+    "Renal tubular carbonic anhydrase supports bicarbonate reabsorption and acid secretion.",
+    "Red cell carbonic anhydrase allows rapid carbon dioxide transport to the lungs.",
+    "No other enzyme is required for the primary bicarbonate buffer reaction."
    ]
   },
   {
    "h": "Regulation",
-   "p": "Chemoreceptors sense pH/PaCO₂ and adjust ventilation within seconds. The kidneys respond over hours to days, using tubular transporters (NHE3, H⁺‑ATPase, NBCe1) and buffering systems.",
+   "p": "Acid-base balance keeps blood pH near 7.40 by coordinating respiratory CO₂ elimination and renal H⁺/HCO₃⁻ handling. Disruption leads to metabolic or respiratory acidosis/alkalosis, affecting cellular function.",
    "b": [
-    "Central chemoreceptors (medulla) respond to CSF pH",
-    "Peripheral chemoreceptors (carotid/aortic bodies) respond to arterial pH/PaCO₂",
-    "Kidney: three mechanisms – H⁺ secretion, HCO₃⁻ reabsorption, new HCO₃⁻ generation"
+    "PaCO₂ reflects alveolar ventilation; hypoventilation raises PaCO₂ causing respiratory acidosis",
+    "Renal compensation reabsorbs or regenerates HCO₃⁻ to restore pH over hours to days",
+    "Normal pH 7.35‑7.45 with PaCO₂ 35‑45 mmHg and HCO₃⁻ 22‑26 mmol/L defines homeostasis",
+    "Respiratory centre responds to arterial pH and PaCO₂ via central and peripheral chemoreceptors",
+    "Renal distal tubules secrete H⁺ and reabsorb HCO₃⁻ under aldosterone and angiotensin control",
+    "Metabolic acidosis triggers hyperventilation to blow off CO₂ and lower PaCO₂"
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Acid‑base disorders arise when either the respiratory or renal component fails to compensate. They are classified by pH, primary disturbance, and compensation status.",
+   "h": "Integration and energy balance",
+   "p": "The lungs and kidneys work together to maintain pH within narrow limits while balancing oxygen delivery and metabolic substrate availability.",
    "b": [
-    "Metabolic acidosis: low HCO₃⁻, low pH, e.g., DKA, lactic acidosis, renal failure",
-    "Metabolic alkalosis: high HCO₃⁻, high pH, e.g., vomiting, diuretic use",
-    "Respiratory acidosis: high PaCO₂, low pH, e.g., COPD, severe asthma",
-    "Respiratory alkalosis: low PaCO₂, high pH, e.g., hyperventilation, high altitude"
+    "Respiratory compensation for metabolic disorders occurs within minutes via altered ventilation rate",
+    "Renal compensation takes 3‑5 days to fully adjust HCO₃⁻ and is limited by GFR and volume status",
+    "Metabolic alkalosis from vomiting or diuretics suppresses respiratory drive, raising PaCO₂",
+    "Lactic acidosis from tissue hypoperfusion simultaneously lowers pH and increases ventilatory drive",
+    "Renal ammoniagenesis in proximal tubules generates new HCO₃⁻ during chronic metabolic acidosis",
+    "Cardiovascular compensation includes increased cardiac output to improve tissue oxygenation"
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Recognising the pattern guides urgent treatment—correcting the underlying cause, supporting ventilation or renal function, and avoiding harmful over‑correction.",
+   "h": "Clinical and disease correlations",
+   "p": "Disturbances in acid-base balance are common in tropical infections, dehydration, and critical illness seen in low-resource settings.",
    "b": [
-    "Uncompensated metabolic acidosis can cause hypotension, arrhythmia, coma",
-    "Severe respiratory alkalosis may reduce cerebral blood flow, causing seizures",
-    "Pregnancy shifts normal values (PaCO₂ ↓, HCO₃⁻ ↓) – adjust interpretation"
-   ],
-   "t": [
-    {
-     "a": "Arterial blood gas (ABG)",
-     "b": "What is the primary disturbance and is compensation adequate? → Determines disorder type and severity"
-    },
-    {
-     "a": "Serum electrolytes (Na⁺, K⁺, Cl⁻)",
-     "b": "What is the anion gap? → Differentiates high‑anion‑gap vs. normal‑anion‑gap metabolic acidosis"
-    },
-    {
-     "a": "Serum lactate",
-     "b": "Is lactic acidosis contributing? → Guides source control and perfusion support"
-    }
+    "Diarrhoeal disease causes hyperchloremic metabolic acidosis from bicarbonate loss in stool",
+    "Severe malaria can produce lactic acidosis from anaerobic metabolism and impaired clearance",
+    "Respiratory acidosis occurs in severe pneumonia or opioid overdose with hypoventilation",
+    "Metabolic alkalosis is frequent in tube-fed patients or after large-volume saline infusion",
+    "Mixed disorders such as high anion gap acidosis with respiratory compensation are common in sepsis",
+    "Burns and crush injuries cause hyperkalemic metabolic acidosis from tissue breakdown"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on interpreting ABG values, calculating the anion gap, and linking clinical scenarios to the appropriate disorder.",
+   "h": "Laboratory assessment and interpretation",
+   "p": "Arterial blood gas and serum electrolytes provide the data needed to classify and manage acid-base disorders.",
    "b": [
-    "Use Henderson‑Hasselbalch: pH = 6.1 + log([HCO₃⁻]/(0.03·PaCO₂))",
-    "Anion gap = Na⁺ – (Cl⁻ + HCO₃⁻); normal 8‑12 mmol/L",
-    "Compensation formulas: e.g., expected PaCO₂ in metabolic acidosis = 1.5·[HCO₃⁻] + 8"
+    "ABG gives pH, PaCO₂, and HCO₃⁻; simultaneously measures oxygenation with PaO₂ and saturation",
+    "Serum Na, K, Cl, and HCO₃⁻ calculate anion gap: Na minus (Cl plus HCO₃⁻)",
+    "High anion gap (>12 mmol/L) suggests lactate, ketones, or renal failure; normal gap suggests diarrhoea or renal tubular acidosis",
+    "Expected respiratory compensation: Winter's formula predicts PaCO₂ for metabolic disorders",
+    "pH below 7.35 with PaCO₂ >60 mmHg indicates combined respiratory and metabolic acidosis",
+    "Urine pH and fractional excretion of HCO₃⁻ help differentiate renal from non-renal causes of acidosis"
+   ]
+  },
+  {
+   "h": "Disorders and consequences",
+   "p": "Acid-base disorders arise when the body fails to maintain blood pH between 7.35 and 7.45, causing cellular dysfunction. They are classified as metabolic or respiratory, and further as acidemia or alkalemia depending on pH direction.",
+   "b": [
+    "Metabolic acidosis: low [HCO3-] (<22 mmol/L) with compensatory hyperventilation lowering PaCO2",
+    "Metabolic alkalosis: high [HCO3-] (>27 mmol/L) often from vomiting or diuretics, with hypokalemia",
+    "Respiratory acidosis: high PaCO2 (>45 mmHg) due to hypoventilation, often from COPD or CNS depression",
+    "Respiratory alkalosis: low PaCO2 (<35 mmHg) from hyperventilation, seen in fever, pain, or anxiety",
+    "Mixed disorders: combination of metabolic and respiratory abnormalities, common in severe sepsis or trauma",
+    "Compensation limits: renal compensation takes 3-5 days; acute respiratory changes occur within minutes"
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "Treatment targets the underlying cause while stabilizing pH. Bicarbonate therapy is reserved for severe symptomatic acidosis (pH < 7.10) or alkalosis (pH > 7.55).",
+   "b": [
+    "Metabolic acidosis: treat cause (e.g., insulin for DKA, fluids for renal failure), bicarbonate only if pH < 7.10",
+    "Metabolic alkalosis: replace potassium and address volume depletion; stop causative drugs if possible",
+    "Respiratory acidosis: improve ventilation; treat COPD exacerbations, opioid reversal, or airway support",
+    "Respiratory alkalosis: treat underlying trigger; reassure patient, address anxiety or fever",
+    "Buffer therapy: 1-2 mEq/kg NaHCO3 IV over 1-2 hours for severe acidosis, monitor pH and potassium",
+    "Avoid rapid correction: aim for pH change < 0.05 per hour to prevent cerebral complications"
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Misinterpreting ABG results and mismanaging electrolyte replacement are frequent pitfalls in acute settings. Always correlate with clinical context and other labs.",
+   "b": [
+    "Ignoring the anion gap in metabolic acidosis; calculate AG = Na - (Cl + HCO3), normal 8-16 mmol/L",
+    "Forgetting expected PaCO2 compensation: metabolic acidosis PaCO2 should be 1.5 x [HCO3-] + 8 +/- 2",
+    "Treating every low PaCO2 as primary respiratory alkalosis; consider compensatory metabolic acidosis first",
+    "Giving large bicarbonate boluses without checking potassium, risking paradoxical CNS acidosis",
+    "Assuming metabolic alkalosis is always GI loss; consider diuretic use, mineralocorticoid excess, or factitious causes",
+    "Overlooking mixed disorders in critically ill patients; ABG may show combined processes"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect you to identify the primary disorder, interpret compensation, and propose targeted management. Use a systematic ABG approach each time.",
+   "b": [
+    "Always state pH, PaCO2, and [HCO3-] direction first before naming the disorder",
+    "Calculate the anion gap and expected respiratory compensation for metabolic disorders",
+    "Distinguish acute from chronic respiratory disorders using expected pH changes and renal compensation",
+    "Link ABG findings to clinical signs: Kussmaul breathing in acidosis, hypoventilation in respiratory failure",
+    "Propose specific investigations: urine pH, urine anion gap, serum osmolality, or cortisol as indicated",
+    "Write a management plan that addresses the cause, not just the pH abnormality"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe metabolic acidosis (pH <7.1) causing shock",
-  "Unexplained respiratory failure with PaCO₂ >60 mmHg",
-  "Rapidly falling pH in a patient with DKA or sepsis"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does vomiting cause metabolic alkalosis?",
-   "a": "Loss of gastric HCl reduces H⁺, raising HCO₃⁻ concentration and pH."
+   "q": "What causes metabolic acidosis in low-resource settings?",
+   "a": "Common causes include diarrheal dehydration, renal failure, and ketoacidosis from starvation or infection."
   },
   {
-   "q": "Can a normal pH hide an acid‑base disorder?",
-   "a": "Yes, if a primary disturbance is fully compensated; ABG and anion gap reveal it."
+   "q": "How does the body compensate for respiratory acidosis?",
+   "a": "The kidneys retain bicarbonate to buffer the elevated PaCO₂ and restore pH toward normal."
   },
   {
-   "q": "How does pregnancy affect ABG interpretation?",
-   "a": "PaCO₂ falls to ~30 mmHg and HCO₃⁻ to ~20 mmol/L; pH remains normal."
+   "q": "What is the key difference between metabolic and respiratory acid-base disorders?",
+   "a": "Metabolic disorders involve bicarbonate changes primarily; respiratory disorders involve PaCO₂ changes primarily."
   }
  ],
  "exam": [
-  "Interpret an ABG: pH 7.28, PaCO₂ 55 mmHg, HCO₃⁻ 24 mmol/L – identify disorder and compensation.",
-  "Calculate the anion gap for Na⁺ 140, Cl⁻ 100, HCO₃⁻ 12 – classify the metabolic acidosis.",
-  "Explain why bicarbonate therapy is avoided in septic shock unless pH < 7.1."
+  "What is the expected arterial pH range in health? — Normal arterial pH is 7.35‑7.45.",
+  "Which primary buffer system is most important in extracellular fluid? — Bicarbonate is the main extracellular buffer.",
+  "How does the respiratory system compensate for a metabolic acidosis? — Hyperventilation lowers PaCO₂ to buffer the low bicarbonate.",
+  "What arterial blood gas value reflects alveolar ventilation? — PaCO₂ reflects alveolar ventilation and the respiratory contribution to acid-base balance.",
+  "In metabolic acidosis, what renal compensation occurs? — The kidneys increase H⁺ excretion and HCO₃⁻ reabsorption.",
+  "Which condition features a low PaCO₂ with low bicarbonate? — Metabolic acidosis with appropriate respiratory compensation.",
+  "What arterial blood gas finding indicates respiratory acidosis? — Elevated PaCO₂ with low pH and compensatory high bicarbonate.",
+  "How does vomiting affect acid-base balance? — Loss of gastric acid leads to metabolic alkalosis with low chloride.",
+  "What is the normal serum bicarbonate range? — 22‑28 mmol/L (or 22‑26 mmol/L depending on laboratory).",
+  "Describe the anion gap in metabolic acidosis. — An increased anion gap suggests unmeasured anions like lactate or ketones.",
+  "Which drug class is avoided in severe renal impairment when correcting acid-base? — Sodium bicarbonate tablets are used cautiously; avoid high-dose sodium-containing agents if sodium is elevated.",
+  "What bedside test helps differentiate respiratory from metabolic causes? — Arterial blood gas analysis with pH, PaCO₂, and bicarbonate."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with diabetic ketoacidosis has pH 7.18, PaCO2 28 mmHg, HCO3- 10 mmol/L. What is the primary acid-base disturbance?",
+   "o": [
+    "Uncompensated metabolic acidosis",
+    "Compensated metabolic acidosis",
+    "Uncompensated respiratory acidosis",
+    "Compensated respiratory alkalosis",
+    "Mixed metabolic and respiratory acidosis"
+   ],
+   "a": 1,
+   "e": "The low pH with low HCO3- indicates metabolic acidosis. The low PaCO2 is a compensatory respiratory response, not the primary disorder. Option 0 misinterprets compensation; option 2 has wrong pH direction; option 3 has wrong acid-base direction."
+  },
+  {
+   "q": "A patient with severe gastroenteritis presents with pH 7.52, PaCO2 32 mmHg, HCO3- 22 mmol/L. What is the most likely cause?",
+   "o": [
+    "Metabolic alkalosis due to vomiting",
+    "Respiratory alkalosis due to anxiety",
+    "Metabolic acidosis with respiratory compensation",
+    "Respiratory acidosis with metabolic compensation",
+    "Mixed metabolic and respiratory alkalosis"
+   ],
+   "a": 0,
+   "e": "Low pH with high HCO3- indicates metabolic alkalosis. Vomiting loses gastric acid. The low PaCO2 is compensatory. Option 1 is primary respiratory; option 2 has low HCO3- direction."
+  },
+  {
+   "q": "Which ABG finding best indicates adequate respiratory compensation for a metabolic acidosis with HCO3- of 8 mmol/L?",
+   "o": [
+    "PaCO2 32 mmHg",
+    "PaCO2 40 mmHg",
+    "PaCO2 52 mmHg",
+    "PaCO2 62 mmHg",
+    "PaCO2 22 mmHg"
+   ],
+   "a": 0,
+   "e": "For metabolic acidosis, expected PaCO2 = 1.5 × HCO3- + 8 ± 2 = 20 ± 2 (18-22). Option 0 is closest. Option 1 indicates inadequate compensation; option 3/4 indicate over-compensation or primary respiratory acidosis."
+  },
+  {
+   "q": "A 60-year-old with COPD exacerbation has pH 7.25, PaCO2 68 mmHg, HCO3- 32 mmol/L. What is the acid-base diagnosis?",
+   "o": [
+    "Acute-on-chronic respiratory acidosis",
+    "Pure acute respiratory acidosis",
+    "Metabolic alkalosis",
+    "Compensated respiratory alkalosis",
+    "Metabolic acidosis with respiratory compensation"
+   ],
+   "a": 0,
+   "e": "Elevated PaCO2 with elevated HCO3- indicates respiratory acidosis with renal compensation. The pH is low, so it is not fully compensated. Option 1 lacks compensation; option 2 has wrong electrolyte direction."
+  },
+  {
+   "q": "Which serum electrolyte pattern is characteristic of pyloric stenosis with vomiting?",
+   "o": [
+    "Hypochloremia, hypokalemia, metabolic alkalosis",
+    "Hyperchloremia, hyperkalemia, metabolic acidosis",
+    "Hyponatremia, hyperkalemia, metabolic acidosis",
+    "Hypernatremia, hypokalemia, metabolic alkalosis",
+    "Normal electrolytes with respiratory alkalosis"
+   ],
+   "a": 0,
+   "e": "Vomiting loses gastric HCl causing hypochloremia and metabolic alkalosis. Secondary hypokalemia occurs from renal K+ wasting. Option 1 matches this pattern. Option 2 has wrong direction for acidosis; option 3 has hyperkalemia direction."
+  },
+  {
+   "q": "A patient with acute kidney injury has pH 7.30, PaCO2 50 mmHg, HCO3- 22 mmol/L. What is the primary disturbance?",
+   "o": [
+    "Metabolic acidosis",
+    "Respiratory acidosis",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis",
+    "Mixed metabolic and respiratory acidosis"
+   ],
+   "a": 1,
+   "e": "Elevated PaCO2 with near-normal HCO3- and low pH indicates respiratory acidosis. The kidneys have not fully compensated. Option 0 has low PaCO2 direction; option 2 has high pH direction."
+  },
+  {
+   "q": "A 35-year-old woman with severe diarrhea presents with pH 7.28, PaCO2 32 mmHg, HCO3- 16 mmol/L. What is the most appropriate initial management?",
+   "o": [
+    "Oral sodium bicarbonate",
+    "IV 0.9% saline bolus",
+    "IV sodium bicarbonate",
+    "Mechanical ventilation",
+    "Dialysis"
+   ],
+   "a": 1,
+   "e": "The primary problem is metabolic acidosis with appropriate respiratory compensation. IV saline expands volume and provides chloride to aid renal bicarbonate regeneration. Oral bicarbonate is insufficient for severe losses. Ventilation is unnecessary as PaCO2 is already low. Dialysis is reserved for refractory cases or renal failure."
+  },
+  {
+   "q": "Which acid-base disorder is most likely in a patient with Kussmaul breathing, pH 7.20, PaCO2 25 mmHg, and HCO3- 10 mmol/L?",
+   "o": [
+    "Uncompensated metabolic acidosis",
+    "Respiratory alkalosis",
+    "Metabolic alkalosis",
+    "Compensated respiratory acidosis",
+    "Mixed metabolic and respiratory acidosis"
+   ],
+   "a": 0,
+   "e": "Kussmaul breathing indicates compensatory hyperventilation for metabolic acidosis. The low pH and low HCO3- confirm the primary metabolic process. The low PaCO2 is the expected compensation, not a primary respiratory disorder."
+  },
+  {
+   "q": "A patient with diabetic ketoacidosis has pH 7.10, PaCO2 20 mmHg, HCO3- 5 mmol/L. Which complication is most specifically associated with this severity?",
+   "o": [
+    "Hyperkalemia",
+    "Cerebral edema",
+    "Hypoglycemia",
+    "Acute kidney injury",
+    "Pulmonary edema"
+   ],
+   "a": 1,
+   "e": "Cerebral edema is the most feared complication in severe DKA (pH < 7.15) particularly in children. It results from rapid osmotic shifts. Hyperkalemia is common initially but shifts with treatment. AKI occurs but cerebral edema is the specific severe complication."
+  },
+  {
+   "q": "In a patient with chronic obstructive pulmonary disease (CO2 retention), which arterial blood gas pattern indicates the development of acute-on-chronic respiratory acidosis?",
+   "o": [
+    "pH 7.38, PaCO2 55 mmHg, HCO3- 28 mmol/L",
+    "pH 7.25, PaCO2 65 mmHg, HCO3- 30 mmol/L",
+    "pH 7.45, PaCO2 40 mmHg, HCO3- 24 mmol/L",
+    "pH 7.50, PaCO2 30 mmHg, HCO3- 20 mmol/L",
+    "pH 7.30, PaCO2 50 mmHg, HCO3- 22 mmol/L"
+   ],
+   "a": 1,
+   "e": "In chronic CO2 retention, the kidneys compensate by retaining HCO3- (typically 3-4 mmol/L per 10 mmHg PaCO2 rise). The first option shows no compensation. The second shows inadequate compensation with a falling pH, indicating acute-on-chronic deterioration."
+  },
+  {
+   "q": "A 65-year-old man with vomiting presents with pH 7.52, PaCO2 48 mmHg, HCO3- 38 mmol/L. What is the most likely diagnosis?",
+   "o": [
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Metabolic acidosis",
+    "Respiratory alkalosis",
+    "Mixed disorder"
+   ],
+   "a": 0,
+   "e": "Vomiting causes loss of gastric HCl, leading to metabolic alkalosis. The elevated PaCO2 is compensatory respiratory retention of CO2 to maintain pH. The primary disorder is metabolic alkalosis, not respiratory."
+  },
+  {
+   "q": "Which acid-base abnormality is most specifically associated with pyloric stenosis in a low-resource setting?",
+   "o": [
+    "Hyperchloremic metabolic acidosis",
+    "Hypochloremic metabolic alkalosis",
+    "Respiratory acidosis",
+    "Pure respiratory alkalosis",
+    "High anion gap acidosis"
+   ],
+   "a": 1,
+   "e": "Pyloric stenosis causes loss of gastric acid (HCl), leading to hypochloremic metabolic alkalosis. This is a classic entity in surgical physiology. Hyperchloremic acidosis occurs with renal losses, not gastric outlet obstruction."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has pH 7.28, PaCO2 40 mmHg, bicarbonate 16 mmol/L. Name the disorder and give two common causes in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Normal anion gap metabolic acidosis. Causes include diarrhoea and renal tubular acidosis."
+  },
+  {
+   "q": "A patient has pH 7.50, PaCO2 30 mmHg, bicarbonate 22 mmol/L. Name the disorder and give two causes.",
+   "marks": 5,
+   "answer": "Respiratory alkalosis. Causes include anxiety and hypoxia from pneumonia."
+  },
+  {
+   "q": "A patient has pH 7.30, PaCO2 55 mmHg, bicarbonate 28 mmol/L. Name the disorder and give two causes.",
+   "marks": 5,
+   "answer": "Respiratory acidosis. Causes include opioid overdose and severe asthma."
+  },
+  {
+   "q": "A patient has pH 7.25, PaCO2 30 mmHg, bicarbonate 12 mmol/L. Name the disorder and give two causes.",
+   "marks": 5,
+   "answer": "High anion gap metabolic acidosis. Causes include diabetic ketoacidosis and lactic acidosis from sepsis."
+  },
+  {
+   "q": "A patient has pH 7.48, PaCO2 42 mmHg, bicarbonate 32 mmol/L. Name the disorder and give two causes.",
+   "marks": 5,
+   "answer": "Metabolic alkalosis. Causes include vomiting and loop diuretic use."
+  },
+  {
+   "q": "Define base excess and state its normal range.",
+   "marks": 5,
+   "answer": "Base excess is the amount of acid or base needed to restore blood pH to normal at standard temperature and PaCO2. Normal range is minus 2 to plus 2 mmol/L."
+  },
+  {
+   "q": "State the expected compensation in acute respiratory acidosis.",
+   "marks": 5,
+   "answer": "Bicarbonate rises by 1 mmol/L for every 10 mmHg rise in PaCO2 above 40 mmHg."
+  },
+  {
+   "q": "State the expected compensation in chronic respiratory acidosis.",
+   "marks": 5,
+   "answer": "Bicarbonate rises by 3 to 4 mmol/L for every 10 mmHg rise in PaCO2 above 40 mmHg."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management and complications of metabolic acidosis.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Metabolic acidosis occurs when bicarbonate falls or acid accumulates. High anion gap causes include diabetic ketoacidosis, lactic acidosis from sepsis or shock, renal failure, and poisoning. Normal anion gap causes include diarrhoea, renal tubular acidosis, and ureteric diversion. In low-resource settings, severe malaria and dehydration are important contributors. **Mechanism (4 marks)** Fixed acids consume bicarbonate, lowering plasma bicarbonate and pH. The kidneys increase hydrogen ion excretion and generate new bicarbonate, but this takes days. The anion gap rises when unmeasured anions such as lactate or ketones accumulate. **Features (4 marks)** Patients may breathe rapidly and deeply. Severe acidemia causes confusion, drowsiness, coma, and reduced cardiac contractility. Vasodilatation and hypotension may occur. Potassium often shifts out of cells, causing hyperkalaemia. **Investigations (4 marks)** Arterial blood gas shows low pH and low bicarbonate with low PaCO2 from compensation. Serum electrolytes calculate the anion gap. Blood glucose, ketones, lactate, and renal function help identify the cause. **Management (4 marks)** Treat the underlying cause, such as insulin for diabetic ketoacidosis, antibiotics for sepsis, or fluids for shock. Sodium bicarbonate is reserved for severe life-threatening acidosis or specific poisonings. Monitor potassium closely during treatment. **Complications (4 marks)** Severe acidosis depresses cardiac function and reduces response to catecholamines. It can cause arrhythmias from hyperkalaemia, altered consciousness, and death if untreated. Rapid correction may cause tetany from falling ionised calcium."
+  }
  ],
  "related": [
-  "Respiratory physiology",
-  "Renal physiology",
-  "Electrolyte disorders",
-  "Diabetic ketoacidosis",
-  "Sepsis and lactic acidosis",
-  "Chronic obstructive pulmonary disease",
-  "Pregnancy physiology"
+  "Fluid and Electrolyte Balance",
+  "Renal Failure",
+  "Metabolic Acidosis",
+  "Respiratory Acidosis",
+  "Metabolic Alkalosis",
+  "Respiratory Alkalosis",
+  "Arterial Blood Gas Interpretation",
+  "Potassium Homeostasis"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

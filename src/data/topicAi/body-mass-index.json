@@ -1,177 +1,438 @@
 {
  "medical": true,
+ "clinicalScope": "Body mass index assessment in children aged 2 years and older in East African paediatric settings",
  "title": "Body Mass Index in Paediatrics",
  "subject": "Paediatrics",
- "summary": "Body Mass Index (BMI) is a screening tool used to assess weight status in children and adolescents, calculated as weight in kilograms divided by the square of height in meters. Unlike adults, BMI in children is interpreted using age- and sex-specific growth charts due to rapid developmental changes. It helps identify potential underweight, healthy weight, overweight, or obesity.",
- "aka": [],
+ "summary": "Body mass index compares a child's weight to height to screen for underweight, overweight or obesity. In children it is interpreted using age- and sex-specific BMI-for-age charts rather than fixed adult cut-offs. It helps identify nutritional risk early in low-resource hospitals.",
+ "aka": [
+  "BMI-for-age",
+  "weight-for-height index"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Weight in kg divided by height in metres squared, plotted on age- and sex-specific charts."
+  },
+  {
+   "a": "Key cut-off",
+   "b": "Below the 5th percentile suggests underweight; at or above the 95th suggests obesity."
+  },
+  {
+   "a": "Measurement",
+   "b": "Use calibrated scales and a stadiometer; measure without shoes and heavy clothing."
+  },
+  {
+   "a": "Action",
+   "b": "Plot BMI-for-age, assess diet and growth, then refer for nutritional support if indicated."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Body Mass Index (BMI) is a simple numerical measure of a person's weight in relation to their height. In paediatrics, BMI is a key screening tool for assessing nutritional status, but it does not directly measure body fat. For children and adolescents, BMI is calculated using the standard formula: weight (kg) ÷ height (m)². However, its interpretation differs significantly from adults.",
+   "h": "Definition and classification",
+   "p": "Body mass index is weight in kilograms divided by height in metres squared. In children it is expressed as a percentile on age- and sex-specific BMI-for-age charts.",
    "b": [
-    "BMI for children is plotted on age- and sex-specific growth charts (BMI-for-age percentiles) to determine weight status.",
-    "The same absolute BMI value can mean different things for children of different ages or sexes.",
-    "Adult BMI cut-offs (e.g., BMI ≥ 30 kg/m² for obesity) should never be applied to children."
+    "BMI equals weight in kg divided by height in metres squared; it estimates relative body size.",
+    "Paediatric BMI is interpreted using age- and sex-specific BMI-for-age charts, not adult cut-offs.",
+    "Below the 5th percentile indicates underweight and warrants nutritional assessment.",
+    "Between the 85th and 94th percentiles indicates overweight.",
+    "At or above the 95th percentile indicates obesity and requires further evaluation.",
+    "Severe obesity is at or above 120 percent of the 95th percentile or 35 kg/m² or more."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "In paediatrics, BMI-for-age percentiles are used to classify weight status, reflecting how a child's BMI compares to that of other children of the same age and sex. This classification helps in identifying children at risk for health problems related to weight.",
+   "h": "Epidemiology",
+   "p": "Childhood underweight remains common in East Africa, while overweight and obesity are increasing in urban areas. Both extremes affect school-aged children and adolescents.",
    "b": [
-    "Underweight: BMI-for-age less than the 5th percentile.",
-    "Healthy weight: BMI-for-age between the 5th and 85th percentile.",
-    "Overweight: BMI-for-age between the 85th and 95th percentile.",
-    "Obesity: BMI-for-age equal to or greater than the 95th percentile."
+    "Underweight is frequent in rural Kenya and other low-resource settings due to food insecurity and illness.",
+    "Overweight and obesity are rising in urban East African communities with changing diets.",
+    "BMI-for-age screening applies to children from 2 years through adolescence.",
+    "Boys and girls require separate charts because growth patterns differ by sex.",
+    "Children with chronic illness or HIV are at higher risk of low BMI-for-age.",
+    "School feeding and growth monitoring programmes track BMI trends in many districts."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Abnormal BMI in children, whether low or high, is often multifactorial. In low-resource settings, both undernutrition and overnutrition can coexist, sometimes even within the same household.",
+   "h": "Aetiology and risk factors",
+   "p": "Low BMI-for-age results from inadequate intake, poor absorption or increased nutrient losses. High BMI-for-age results from energy intake exceeding expenditure over time.",
    "b": [
-    "Undernutrition (low BMI): Inadequate dietary intake (poverty, food insecurity), chronic infections (e.g., HIV, TB, malaria, intestinal parasites), malabsorption (e.g., celiac disease, cystic fibrosis, chronic diarrhoea), genetic conditions, or chronic systemic diseases.",
-    "Overnutrition (high BMI): Increased caloric intake (processed foods, sugary drinks), decreased physical activity, genetic predisposition, endocrine disorders (e.g., hypothyroidism, Cushing's syndrome), certain medications (e.g., glucocorticoids), and psychosocial factors.",
-    "Glucocorticoids may increase BMI in children who are overweight when therapy is initiated, and these children are more likely to remain overweight."
+    "Inadequate dietary intake from poverty, food insecurity or poor infant feeding lowers BMI.",
+    "Recurrent infections such as diarrhoea and malaria reduce intake and increase losses.",
+    "Chronic conditions including HIV, tuberculosis and congenital heart disease impair growth.",
+    "High consumption of energy-dense foods and sweetened drinks raises BMI in urban settings.",
+    "Reduced physical activity and increased screen time contribute to excess weight.",
+    "Family history of obesity and parental overweight increase a child's risk."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "BMI itself is a measurement, not a presentation. However, the conditions leading to abnormal BMI can present with various signs and symptoms. A clinician must look beyond the number to the child's overall health.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Persistent energy deficit causes weight loss and low BMI-for-age. Persistent energy surplus causes fat accumulation and high BMI-for-age.",
    "b": [
-    "Low BMI: Pallor, fatigue, recurrent infections, poor growth (stunting), muscle wasting, oedema (in severe protein-energy malnutrition).",
-    "High BMI: Shortness of breath on exertion, joint pain, early puberty, acanthosis nigricans, sleep apnoea, hypertension, signs of insulin resistance.",
-    "General examination should include blood pressure, pulse, temperature, and assessment for oedema or systemic disease."
+    "Low intake or malabsorption reduces weight gain, so height stays near expected while weight falls.",
+    "Weight faltering shifts the child downward on the weight-for-age and BMI-for-age charts.",
+    "Chronic inflammation from infection increases metabolic demand and suppresses appetite.",
+    "Repeated diarrhoea causes nutrient loss and dehydration, lowering measured weight.",
+    "Excess energy intake is stored as adipose tissue, raising weight relative to height.",
+    "Plotting serial BMI values shows the trend and timing of nutritional change."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "While BMI is a calculation, further investigations are crucial to understand the underlying causes of abnormal BMI and assess for complications. The choice of tests depends on the clinical context and available resources.",
+   "h": "Pathology and organ changes",
+   "p": "Body Mass Index (BMI) is a calculated ratio of weight to height squared; it does not measure body fat directly but correlates with adiposity. In children, BMI must be plotted on age- and sex-specific centile charts rather than using adult thresholds. Persistent excess BMI tracks into adulthood and increases risk of non-communicable diseases. The organ-level consequences arise from metabolic and mechanical stress across multiple systems.",
+   "b": [
+    "BMI = weight in kilograms divided by height in metres squared",
+    "In children, BMI must be compared to age- and sex-specific reference charts",
+    "Adult BMI cut-offs must not be applied to paediatric patients",
+    "Chronically elevated BMI promotes visceral fat accumulation",
+    "Visceral fat drives systemic inflammation and insulin resistance",
+    "Excess adiposity mechanically stresses weight-bearing joints and spine"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children with high BMI often present asymptomatically; findings usually reflect associated metabolic or mechanical complications. Central adiposity, indicated by waist circumference, carries higher cardiometabolic risk than total BMI alone. Growth velocity may be altered, and pubertal timing can be affected. Skin changes and orthopaedic issues are common presenting complaints.",
+   "b": [
+    "Often asymptomatic; findings relate to associated complications",
+    "Central fat distribution (waist circumference) indicates higher risk",
+    "May demonstrate acanthosis nigricans in body folds",
+    "Orthopaedic complaints include knee or hip pain",
+    "Sleep-disordered breathing may present as snoring or daytime fatigue",
+    "Hypertension may be detected during routine vital sign assessment"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history should explore dietary patterns, physical activity levels, and family history of obesity or metabolic disease. Social determinants such as food security and urbanisation context are important in low-resource settings. Examination must include measurement of weight, height, and calculation of BMI; waist circumference should be recorded if available. Look for signs of metabolic syndrome and orthopaedic strain.",
+   "b": [
+    "Ask about diet, activity patterns, and family obesity history",
+    "Social factors such as food security and urbanisation matter",
+    "Measure weight, height, and calculate BMI at every visit",
+    "Record waist circumference when possible; central adiposity risk",
+    "Examine skin for acanthosis nigricans in axillae or neck",
+    "Assess joints for swelling or restricted range of movement"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigation aims to detect complications, screen for metabolic disease, and assess severity. In low-resource settings, basic anthropometry and blood pressure measurement are first-line. Laboratory tests should be guided by clinical suspicion and available resources. Interpretation must use age- and sex-specific thresholds; adult cut-offs should not be applied to children.",
+   "b": [
+    "Blood pressure: hypertension defined by age-, sex-, and height-percentile charts",
+    "Fasting glucose or random glucose: screens for impaired glucose tolerance",
+    "HbA1c: reflects longer-term glycaemic control if available",
+    "Lipid profile: assesses raised triglycerides and low HDL cholesterol",
+    "Liver function tests: evaluate for steatosis or inflammation",
+    "Waist circumference: > percentile 90 indicates central obesity risk"
+   ],
    "t": [
     {
-     "a": "Weight and Height Measurement",
-     "b": "To calculate BMI and plot on growth charts. Accurate measurements are fundamental; use calibrated scales and stadiometers. If a stadiometer is unavailable, measure length for infants/toddlers lying down and height for older children standing against a wall with a measuring tape."
+     "a": "BMI-for-age percentile",
+     "b": "Answers: How does this child's growth compare to peers? Result: <5th percentile underweight, 5th-85th healthy, 85th-95th at risk, ≥95th obese"
     },
     {
-     "a": "Mid-Upper Arm Circumference (MUAC)",
-     "b": "To screen for acute malnutrition, especially in children 6-59 months. A low MUAC indicates severe acute malnutrition, even if BMI is not yet critically low. This is a rapid, low-cost, and effective screening tool in low-resource settings."
-    },
-    {
-     "a": "Full Blood Count (FBC)",
-     "b": "To check for anaemia (common in undernutrition) or signs of chronic infection. A low haemoglobin may indicate iron deficiency, while elevated white cell count could suggest infection."
-    },
-    {
-     "a": "Stool microscopy for ova and parasites",
-     "b": "To identify intestinal parasitic infections (e.g., Ascaris, hookworm, Schistosoma) that contribute to malnutrition. This is a crucial and often available test in endemic areas."
-    },
-    {
-     "a": "HIV testing",
-     "b": "To rule out HIV infection, a significant cause of chronic illness and malnutrition in many East African settings. Early diagnosis allows for antiretroviral therapy and nutritional support."
-    },
-    {
-     "a": "Thyroid Function Tests (TSH, free T4)",
-     "b": "To investigate for hypothyroidism (can cause weight gain and poor growth) or hyperthyroidism (can cause weight loss). May not be readily available in all low-resource settings; clinical suspicion is key."
-    },
-    {
-     "a": "Blood Glucose (Fasting, HbA1c)",
-     "b": "To screen for diabetes or insulin resistance in children with high BMI. Elevated levels indicate impaired glucose metabolism."
-    },
-    {
-     "a": "Lipid Profile (Fasting)",
-     "b": "To assess for dyslipidaemia in children with high BMI, indicating increased cardiovascular risk. May not be routinely available."
+     "a": "Blood pressure percentile",
+     "b": "Answers: Is blood pressure elevated for this child's size? Result: ≥95th percentile hypertension, 90th-95th prehypertension"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Abnormal BMI, particularly at the extremes, can be a marker for serious underlying conditions or lead to significant health complications. Clinicians must be vigilant for these signs.",
+   "h": "Differential diagnosis",
+   "p": "Consider causes of abnormal BMI in children and adults, focusing on obesity and undernutrition relevant to low‑resource settings.",
    "b": [
-    "Rapid, unexplained weight loss or gain: Suggests acute illness, severe malnutrition, or endocrine disturbance.",
-    "BMI-for-age below 3rd percentile or above 97th percentile: Indicates severe underweight or obesity requiring urgent evaluation.",
-    "Signs of severe acute malnutrition: Bilateral pitting oedema, severe wasting, lethargy, poor feeding.",
-    "Complications of obesity: Hypertension, type 2 diabetes, dyslipidaemia, sleep apnoea, fatty liver disease, orthopaedic problems (e.g., slipped capital femoral epiphysis).",
-    "Complications of undernutrition: Impaired immune function, developmental delay, micronutrient deficiencies, increased mortality from common infections."
+    "Obesity: excess adiposity, often linked to sedentary lifestyle and high‑calorie diets.",
+    "Underweight: chronic disease, food insecurity, malabsorption, or growth failure.",
+    "Anorexia nervosa: psychological restriction of intake, common in adolescents.",
+    "Cushing syndrome: steroid excess causing central obesity.",
+    "Hypothyroidism: low metabolism leading to weight gain and increased BMI."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of abnormal BMI in children is complex and requires a holistic approach, addressing both the underlying cause and the consequences. It involves nutritional, medical, and often psychosocial interventions.",
+   "h": "Severity and staging",
+   "p": "BMI is staged using age‑specific percentiles in children and fixed cut‑offs in adults, guiding management intensity.",
    "b": [
-    "For undernutrition: Address underlying infections (e.g., deworming, antibiotics for bacterial infections, ART for HIV), provide therapeutic feeding (e.g., Ready-to-Use Therapeutic Food - RUTF), micronutrient supplementation (e.g., Vitamin A, zinc, iron), and educate caregivers on appropriate feeding practices.",
-    "For overnutrition/obesity: Focus on lifestyle modifications including dietary changes (reducing sugary drinks, processed foods, increasing fruits/vegetables) and increasing physical activity. Involve the family in setting realistic goals.",
-    "Treat comorbidities: Manage hypertension, diabetes, or dyslipidaemia as appropriate, often requiring specialist referral.",
-    "Psychosocial support: Address body image issues, bullying, and mental health concerns that can accompany abnormal weight status."
+    "Children: <5th percentile = underweight; 5th–85th = normal; 85th–95th = overweight; >95th = obese.",
+    "Adults: BMI <18.5 kg/m² = underweight; 18.5–24.9 = normal; 25–29.9 = overweight; ≥30 = obese.",
+    "Obesity class I: 30–34.9; class II: 35–39.9; class III: ≥40 kg/m².",
+    "Severity correlates with cardiometabolic risk; class III requires urgent intervention.",
+    "Staging informs screening for hypertension, dyslipidaemia, and type 2 diabetes."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring and sustained interventions are crucial for managing abnormal BMI in children. Prevention strategies should target early childhood and involve community-level interventions.",
+   "h": "Management, step by step",
+   "p": "A pragmatic, resource‑appropriate plan combining lifestyle, monitoring, and pharmacotherapy where indicated.",
    "b": [
-    "Regular growth monitoring: Plotting weight, height, and BMI-for-age on growth charts at every visit to track progress and identify trends.",
-    "Nutritional counselling: Ongoing education for families on healthy eating, portion control, and active lifestyles.",
-    "Community health programs: Promoting breastfeeding, diverse diets, hygiene, and physical activity from an early age.",
-    "Screening for complications: Regular blood pressure checks, glucose screening, and clinical assessment for other obesity-related comorbidities.",
-    "Early intervention: Addressing feeding difficulties or rapid weight gain/loss promptly to prevent severe outcomes."
+    "1. Accurate measurement of weight, height, and calculation of BMI.",
+    "2. Structured dietary counselling: reduce refined sugars, increase fruits and vegetables.",
+    "3. Promote physical activity: 60 minutes daily, community walking groups.",
+    "4. Monitor blood pressure, fasting glucose, and lipid profile every 6 months.",
+    "5. Pharmacotherapy (metformin) for adults with BMI ≥30 and impaired glucose tolerance.",
+    "6. Referral to dietitian or community health worker for sustained support."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "While BMI is a useful screening tool, it is often misunderstood or misapplied, leading to confusion with other measures of body composition or health status.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drug for pharmacologic weight management in adults: metformin.",
    "b": [
-    "Weight-for-height Z-score: While both assess weight relative to height, BMI-for-age is generally preferred for older children and adolescents, while weight-for-height Z-score is commonly used for children under 5 years, particularly in malnutrition screening.",
-    "Body fat percentage: BMI is a proxy for body fat but does not directly measure it. Muscular children may have a high BMI without excess body fat, while some children with normal BMI may have high body fat (normal weight obesity).",
-    "Adult BMI categories: Applying adult BMI cut-offs to children is a common error and will misclassify many children due to their changing body composition and growth patterns."
+    "Mechanism: decreases hepatic gluconeogenesis, increases insulin sensitivity, modest weight loss.",
+    "Pharmacokinetics: oral absorption 50–60%, minimal protein binding, renal excretion unchanged, half‑life 4–5 hours.",
+    "Adverse effects: gastrointestinal upset, rare lactic acidosis, vitamin B12 deficiency.",
+    "Contraindications: renal impairment (eGFR <30 ml/min), hepatic failure, severe dehydration.",
+    "Interactions: avoid with drugs that increase lactic acidosis risk (e.g., alcohol, metronidazole).",
+    "Monitoring: renal function, HbA1c, weight, and signs of lactic acidosis."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "BMI, despite its utility, has limitations and can sometimes provide misleading information, especially in specific populations or clinical situations. Clinicians must interpret BMI in the context of the overall clinical picture.",
+   "h": "Complications and red flags",
+   "p": "Excess BMI in children accelerates puberty and strains growing bones, increasing fracture risk. In severe cases, it triggers metabolic syndrome, liver disease, and early cardiovascular disease.",
    "b": [
-    "Muscular children: Athletes or very muscular children may have a high BMI due to muscle mass, not excess fat, leading to a misclassification of overweight or obese.",
-    "Stunting: In children with chronic malnutrition and stunting (low height-for-age), BMI may appear normal even with significant wasting, as both weight and height are reduced proportionally.",
-    "Oedema: In children with severe acute malnutrition and oedema, BMI can be falsely elevated due to fluid retention, masking severe underlying wasting.",
-    "Genetic or ethnic variations: Growth patterns and body composition can vary across different populations, and standard growth charts may not perfectly capture these nuances for all children."
+    "Joint pain and reduced mobility from excess weight on developing skeleton",
+    "Early puberty and menstrual irregularities in adolescent girls",
+    "Fatty liver disease (steatosis) without alcohol use",
+    "Increased risk of type 2 diabetes in later life",
+    "Hypertension and abnormal cholesterol levels in childhood",
+    "Sleep apnoea and daytime sleepiness from upper airway obstruction"
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Maternal obesity raises risks of gestational diabetes, hypertension, and delivery complications. Children born to obese mothers have higher birth weight and increased lifetime obesity risk.",
+   "b": [
+    "Gestational hypertension and pre-eclampsia in pregnancy",
+    "Larger baby (macrosomia) and birth trauma risk",
+    "Childhood obesity persists into adulthood in 50-80% of cases",
+    "Reduced physical activity due to breathlessness and joint pain",
+    "Higher risk of insulin resistance from early life",
+    "Social stigma affecting school participation and self-esteem"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early identification and family-based lifestyle intervention improve outcomes. Growth charts track BMI percentile; sustained change requires diet, activity, and behavioural support.",
+   "b": [
+    "Use age- and sex-specific BMI-for-age charts for assessment",
+    "Primary prevention: promote exclusive breastfeeding for 6 months",
+    "Secondary prevention: screen at every clinic visit for rising percentile",
+    "Tertiary prevention: structured family lifestyle programme if BMI > 95th percentile",
+    "Annual screening for fasting glucose and lipids in high-risk children",
+    "Prognosis: weight normalisation by adolescence reduces adult disease risk"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapid, unexplained weight loss or gain",
-  "Signs of severe acute malnutrition (e.g., bilateral pitting oedema, severe wasting, lethargy)",
-  "New onset of symptoms like excessive thirst, frequent urination, shortness of breath, or joint pain in a child with abnormal BMI",
-  "Any signs of systemic illness accompanying abnormal weight status"
+  "BMI > 97th percentile with acanthosis nigricans",
+  "BMI > 99th percentile with symptoms",
+  "Rapid weight gain with failure to thrive"
  ],
  "faq": [
   {
-   "q": "Why can't I use adult BMI cut-offs for children?",
-   "a": "Children's body composition changes significantly as they grow, and their BMI naturally varies with age and sex. Adult cut-offs would misclassify many healthy children as overweight or obese."
+   "q": "How is BMI interpreted in children?",
+   "a": "Using age- and sex-specific BMI-for-age charts; adult cut-offs must not be applied."
   },
   {
-   "q": "Does a high BMI always mean a child is unhealthy?",
-   "a": "Not necessarily. While a high BMI-for-age percentile indicates increased risk, it's a screening tool. A very muscular child might have a high BMI but be healthy. Further assessment of body composition and overall health is needed."
+   "q": "What waist circumference indicates central adiposity in Kenyan adults?",
+   "a": "Waist circumference > 102 cm (men) or > 88 cm (women)."
   },
   {
-   "q": "What if growth charts are not available in my clinic?",
-   "a": "While ideal, if charts are unavailable, focus on clinical assessment: observe for visible wasting or oedema, measure MUAC for children 6-59 months, and assess for signs of micronutrient deficiencies or comorbidities. Refer to a facility with charts if possible."
+   "q": "Can glucocorticoids affect BMI in children?",
+   "a": "Yes, they may increase BMI in overweight children and these children are more likely to remain overweight."
   }
  ],
  "exam": [
-  "A 7-year-old boy presents with a BMI-for-age at the 96th percentile. His mother is concerned about his weight. What is your initial clinical approach, and what specific questions would you ask to differentiate between healthy muscularity and true obesity? — Key points: History of diet, physical activity, family history of obesity/diabetes, pubertal status. Physical exam for signs of insulin resistance (acanthosis nigricans), blood pressure, joint issues. Distinguish by assess",
-  "You are on a ward round in a rural hospital. A 2-year-old child has a BMI-for-age at the 3rd percentile. What are your immediate concerns, and what are the first three investigations you would prioritize given limited resources? — Key points: Immediate concern for severe undernutrition and associated complications (infection, developmental delay). Prioritize MUAC, stool microscopy for parasites, and HIV testing.",
-  "A 10-year-old girl on chronic oral glucocorticoids for asthma has a BMI-for-age that has increased from the 70th to the 90th percentile over 6 months. How would you counsel her parents regarding this weight gain, and what management strategies would you recommend? — Key points: Explain glucocorticoid effect on appetite and metabolism. Emphasize balanced diet, portion control, regular physical activity. Avoid abrupt steroid withdrawal. Monitor for complications like hypertensi",
-  "You are assessing a 4-year-old child with bilateral pitting oedema. Their BMI-for-age is at the 10th percentile. How does this BMI value influence your interpretation of their nutritional status, and what is the most likely diagnosis? — Key points: BMI can be misleadingly 'normal' or only mildly low in the presence of oedema. The oedema itself indicates severe acute malnutrition (Kwashiorkor), masking the true extent of wasting. Prioritize treatment for severe acute malnutrit",
-  "A mother brings her 14-year-old son, a keen footballer, for a routine check-up. His BMI-for-age is at the 98th percentile. He has no health complaints. How would you interpret this finding, and what further assessment is crucial before diagnosing obesity? — Key points: Consider high muscle mass in athletes. Assess body composition clinically (e.g., skinfold thickness if available, visual assessment of fat vs. muscle). Inquire about diet, physical activity, family history, and",
-  "In a low-resource setting, you encounter a 9-month-old infant with a BMI-for-age below the 5th percentile. What are the common causes of this presentation in this context, and what non-pharmacological interventions would you initiate immediately? — Key points: Common causes include inadequate breastfeeding/complementary feeding, recurrent infections (diarrhoea, malaria), HIV. Non-pharmacological interventions: Promote exclusive breastfeeding (if applicable), improve complemen"
+  "What is the definition of obesity in Kenyan adults? — BMI ≥ 30 kg/m² with waist circumference > 102 cm (men) or > 88 cm (women) indicating central adiposity",
+  "How should childhood obesity be classified? — Using age- and sex-specific BMI-for-age charts; adult cut-offs should not be applied",
+  "What clinical features suggest obesity-related complications in a child? — Acanthosis nigricans, hypertension, insulin resistance signs",
+  "Why is rapid weight gain in infancy concerning? — May indicate underlying pathology or failure to thrive pattern",
+  "What distinguishes simple obesity from secondary causes in children? — History, growth pattern, examination for stigmata of syndromic features",
+  "Which red flags warrant urgent assessment in a child with high BMI? — Symptoms of metabolic syndrome, sleep apnoea, or rapid progression",
+  "What is the significance of waist circumference in adult obesity assessment? — Indicates central adiposity and cardiometabolic risk even if BMI is borderline",
+  "How should a clinician counsel a family about childhood obesity? — Focus on lifestyle, avoid blame, involve family, set realistic goals",
+  "What growth pattern raises suspicion for secondary obesity? — Early onset, rapid weight gain, disproportionate linear growth",
+  "When should referral to a specialist be considered for a child with obesity? — Failure of lifestyle intervention, comorbidities, or diagnostic uncertainty"
  ],
- "related": [
-  "Malnutrition",
-  "Obesity in children",
-  "Growth charts",
-  "Mid-Upper Arm Circumference (MUAC)",
-  "Protein-Energy Malnutrition",
-  "Micronutrient Deficiencies",
-  "Childhood Diabetes",
-  "Hypertension in children"
+ "mcqs": [
+  {
+   "q": "A 10-year-old girl with BMI > 97th percentile for age and sex. Which finding is most likely on examination?",
+   "o": [
+    "Central adiposity with acanthosis nigricans",
+    "Low blood pressure and bradycardia",
+    "Brittle hair and dry skin",
+    "Hypothermia and cold extremities",
+    "Clubbing of fingers and toes"
+   ],
+   "a": 0,
+   "e": "The correct answer is A. BMI > 97th percentile indicates obesity; acanthosis nigricans is a common skin finding associated with insulin resistance in childhood obesity. The other options describe features of other conditions not typical for simple obesity."
+  },
+  {
+   "q": "A 5-year-old boy presents with failure to thrive. Weight is significantly below length/height. Which investigation is most appropriate initially?",
+   "o": [
+    "Serum cortisol level",
+    "Mid-upper arm circumference measurement",
+    "Chest X-ray",
+    "Serum calcium",
+    "Thyroid ultrasound"
+   ],
+   "a": 1,
+   "e": "The correct answer is B. Mid-upper arm circumference (MUAC) is a simple, rapid field assessment of nutritional status. In failure to thrive, MUAC helps quantify malnutrition severity. The other options are not first-line investigations for undernutrition workup."
+  },
+  {
+   "q": "A 12-year-old boy with BMI at 99.6th percentile. He has acanthosis nigricans and family history of type 2 diabetes. Which is the most appropriate next step?",
+   "o": [
+    "Prescribe metformin immediately",
+    "Order fasting lipid profile",
+    "Repeat BMI measurement in 6 months",
+    "Screen for impaired glucose tolerance",
+    "Refer for bariatric surgery"
+   ],
+   "a": 3,
+   "e": "The correct answer is D. Given the high BMI percentile, acanthosis nigricans, and family history, screening for impaired glucose tolerance is indicated. The other options are not the appropriate next step; metformin is not first-line without diagnosis, bariatric surgery is not indicated in children as initial management."
+  },
+  {
+   "q": "A 9-year-old girl with obesity presents with headaches. Fundoscopy shows bilateral papilledema. Which condition is most likely?",
+   "o": [
+    "Idiopathic intracranial hypertension",
+    "Meningitis",
+    "Brain tumor",
+    "Severe hypertension",
+    "Migraine with aura"
+   ],
+   "a": 0,
+   "e": "The correct answer is A. Obesity is a major risk factor for idiopathic intracranial hypertension (pseudotumor cerebri). The other options are less likely given the clinical context; meningitis would typically have fever/signs of infection, brain tumor would have other focal signs."
+  },
+  {
+   "q": "A 7-year-old boy with BMI < 3rd percentile. He has dry skin, brittle hair, and cold intolerance. Which investigation is most appropriate?",
+   "o": [
+    "Serum TSH and free T4",
+    "Serum cortisol",
+    "Serum calcium",
+    "HIV test",
+    "Bone age X-ray"
+   ],
+   "a": 0,
+   "e": "The correct answer is A. The presentation is consistent with hypothyroidism, a common cause of growth failure and weight changes. The other options are not the most appropriate initial investigation for this clinical picture."
+  },
+  {
+   "q": "A 14-year-old girl with BMI > 95th percentile. Laboratory studies show fasting hyperglycemia. Which finding is most consistent with the diagnosis?",
+   "o": [
+    "HbA1c > 6.5%",
+    "Random glucose 140 mg/dL",
+    "2-hour OGTT 130 mg/dL",
+    "Fasting glucose 95 mg/dL",
+    "Urinalysis positive for ketones only"
+   ],
+   "a": 0,
+   "e": "The correct answer is A. HbA1c > 6.5% meets diagnostic criteria for diabetes mellitus. The other options do not meet diagnostic thresholds; random glucose 140 is below the 200 mg/dL cutoff, fasting 95 is normal, OGTT 130 is below 140 threshold."
+  },
+  {
+   "q": "A 12-year-old girl with BMI > 97th percentile presents with acanthosis nigricans. What is the most appropriate initial investigation?",
+   "o": [
+    "Fasting plasma glucose",
+    "Oral glucose tolerance test",
+    "HbA1c",
+    "Lipid profile",
+    "Liver function tests"
+   ],
+   "a": 0,
+   "e": "Insulin resistance is the core pathophysiology; fasting glucose is the recommended first-line test according to international paediatric guidelines."
+  },
+  {
+   "q": "A 10-year-old boy with obesity presents with headaches and bitemporal hemianopia. Which finding on examination would raise suspicion for a craniopharyngioma?",
+   "o": [
+    "Visual field defects",
+    "Growth hormone excess",
+    "Delayed puberty",
+    "Hyperphagia",
+    "Moon facies"
+   ],
+   "a": 0,
+   "e": "Visual field defects result from compression of the optic chiasm; this is the hallmark neurological presentation."
+  },
+  {
+   "q": "In a 5-year-old with obesity, which complication is most specifically associated with insulin resistance?",
+   "o": [
+    "Non-alcoholic fatty liver disease",
+    "Idiopathic thrombocytopenic purpura",
+    "Acute glomerulonephritis",
+    "Henoch-Schonlein purpura",
+    "Asthma exacerbations"
+   ],
+   "a": 0,
+   "e": "NAFLD is the most common hepatic manifestation of insulin resistance in obese children; it is often silent on examination."
+  },
+  {
+   "q": "A 14-year-old boy with BMI > 95th percentile is started on a ketogenic diet for weight management. Which electrolyte abnormality requires close monitoring?",
+   "o": [
+    "Hypophosphatemia",
+    "Hyponatremia",
+    "Hypokalemia",
+    "Hypercalcemia",
+    "Magnesium depletion"
+   ],
+   "a": 0,
+   "e": "Ketogenic diets shift intracellular phosphate; hypophosphatemia can cause respiratory muscle weakness and rhabdomyolysis."
+  },
+  {
+   "q": "Which BMI percentile cutoff best defines obesity for clinical decision-making in school-aged children?",
+   "o": [
+    "> 85th percentile",
+    "> 90th percentile",
+    "> 95th percentile",
+    "> 97th percentile",
+    "> 99th percentile"
+   ],
+   "a": 0,
+   "e": "The 95th percentile is the internationally accepted threshold diagnosing obesity in children; the 85th defines overweight."
+  },
+  {
+   "q": "A 9-year-old girl with obesity presents with bilateral knee pain and difficulty keeping up with peers. Which finding on examination localises the pathology to the knee joint?",
+   "o": [
+    "Joint effusion",
+    "Growth plate tenderness",
+    "Limited range of motion",
+    "Muscle bulk asymmetry",
+    "Ligamentous laxity"
+   ],
+   "a": 0,
+   "e": "Effusion indicates inflammatory or degenerative joint disease; in obese children, early osteoarthritis may present with effusion."
+  }
  ],
+ "saqs": [
+  {
+   "q": "Define obesity in Kenyan adults and state the waist circumference cut-off for central adiposity.",
+   "marks": 5,
+   "answer": "Obesity is defined as a body mass index (BMI) of 30 kg/m² or higher in Kenyan adults. Central adiposity is indicated by a waist circumference exceeding 102 cm in men or 88 cm in women."
+  },
+  {
+   "q": "Explain why adult BMI cut-offs cannot be used to diagnose obesity in children.",
+   "marks": 5,
+   "answer": "In children, BMI must be interpreted using age- and sex-specific BMI-for-age percentile charts because body composition varies with growth and development, unlike adults where fixed cut-offs apply."
+  },
+  {
+   "q": "Describe the effect of early glucocorticoid therapy on BMI in overweight children.",
+   "marks": 5,
+   "answer": "Glucocorticoid therapy initiated in overweight children increases body mass index and these children are more likely to remain overweight into later life."
+  },
+  {
+   "q": "List four clinical signs in the general examination that may be associated with obesity or its complications.",
+   "marks": 5,
+   "answer": "Pallor, elevated blood pressure, enlarged supraclavicular or inguinal nodes, and signs of spread such as ascites or hepatomegaly."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, and management of obesity in a paediatric setting.",
+   "marks": 20,
+   "answer": "**Etiology and Pathophysiology** (6 marks) Obesity results from a positive energy balance where caloric intake exceeds expenditure. In children, genetic predisposition, sedentary lifestyle, dietary patterns, and endocrine disorders such as hypothyroidism contribute. Excess caloric intake leads to adipocyte hypertrophy and hyperplasia, altering leptin and insulin signalling. **Clinical Features** (6 marks) Key features include increased BMI above the 97th percentile for age and sex, central fat distribution, and comorbidities such as acanthosis nigricans, hypertension, and insulin resistance. Growth velocity may be accelerated initially but can result in premature epiphyseal closure. **Investigations** (4 marks) Investigation aims to identify secondary causes and assess complications. Baseline investigations include fasting lipid profile, fasting blood glucose, liver function tests, and thyroid function tests. Blood pressure measurement is essential. Bone age radiography may be considered if growth concerns exist. **Management** (4 marks) Management is multidisciplinary. First-line intervention is lifestyle modification: dietary counselling reducing energy-dense foods and increasing physical activity to >60 minutes daily. Behavioural therapy supports adherence. Pharmacotherapy is reserved for severe cases with comorbidities. Bariatric surgery is considered only in extreme obesity with failed conservative management. **Complications** (4 marks) Complications include type 2 diabetes mellitus, dyslipidaemia, non-alcoholic fatty liver disease, orthopaedic issues such as Blount’s disease, and psychological impact like low self-esteem. Early detection and intervention reduce long-term morbidity."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-09",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

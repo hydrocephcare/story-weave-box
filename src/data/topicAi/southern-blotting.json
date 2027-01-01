@@ -1,106 +1,400 @@
 {
  "medical": true,
+ "clinicalScope": "Southern blotting for detecting specific DNA sequences in patients in East African and other low-resource hospitals.",
+ "title": "Southern Blotting Principles",
  "subject": "Biochemistry & genetics",
- "summary": "Southern blotting detects specific DNA sequences in a sample by transferring digested DNA onto a membrane and probing it. It is used for gene mapping, mutation detection, and confirming transgene integration.",
+ "summary": "Southern blotting finds a specific piece of DNA in a sample. DNA is cut, separated by size, moved to a membrane, and detected with a labelled probe.",
  "aka": [
-  "Southern hybridisation",
-  "Southern assay"
+  "Southern blot",
+  "DNA blot hybridisation"
+ ],
+ "glance": [
+  {
+   "a": "Technique",
+   "b": "Detects specific DNA sequences using labelled probes."
+  },
+  {
+   "a": "Sample",
+   "b": "Genomic DNA extracted from blood or tissue."
+  },
+  {
+   "a": "Key use",
+   "b": "Confirms large gene deletions such as thalassaemia."
+  },
+  {
+   "a": "Limit",
+   "b": "Does not efficiently detect single-base changes."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Southern blotting is a laboratory method that visualises a particular DNA fragment among many, helping clinicians understand genetic disorders or viral integration.",
+   "h": "Overview and biological role",
+   "p": "Southern blotting identifies specific DNA sequences within complex genomic DNA samples.",
    "b": [
-    "Developed by Edwin Southern in 1975",
-    "Requires restriction digestion, gel electrophoresis, transfer, and hybridisation"
+    "Developed by Edwin Southern in 1975 for DNA analysis.",
+    "Detects restriction fragment length polymorphisms linked to inherited disease.",
+    "Confirms large deletions in globin genes relevant to thalassaemia.",
+    "Used in research to study HIV proviral DNA integration.",
+    "Requires restriction digestion, gel electrophoresis, membrane transfer, and hybridisation.",
+    "Signal intensity reflects the amount of target DNA present."
    ]
   },
   {
-   "h": "How it works",
-   "p": "DNA is cut with restriction enzymes, separated by size on an agarose gel, transferred to a nylon membrane, then hybridised with a labelled probe complementary to the target sequence.",
+   "h": "Structure and key components",
+   "p": "The assay uses extracted DNA, restriction enzymes, a gel, a membrane, and a labelled probe.",
    "b": [
-    "Probe can be radioactive, chemiluminescent, or fluorescent",
-    "Signal intensity reflects amount of target DNA"
-   ],
-   "t": [
-    {
-     "a": "Probe hybridisation",
-     "b": "Does the sample contain the DNA sequence of interest? Positive signal confirms presence; absence suggests deletion or different genotype"
-    },
-    {
-     "a": "Band size comparison",
-     "b": "Is the fragment size as expected? Larger or smaller bands indicate insertions, deletions, or rearrangements"
-    }
+    "Genomic DNA is isolated from patient blood or tissue.",
+    "Restriction enzymes cut DNA at specific recognition sequences.",
+    "Agarose gel separates DNA fragments by molecular size.",
+    "Nylon or nitrocellulose membrane binds transferred DNA.",
+    "Labelled probe hybridises to complementary target sequence.",
+    "Detection uses radioactive, chemiluminescent, or fluorescent signals."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "DNA is digested, separated, transferred, hybridised, and visualised to reveal target bands.",
+   "b": [
+    "Digest genomic DNA with restriction enzymes to generate fragments.",
+    "Run fragments on agarose gel to separate by size.",
+    "Denature DNA to single strands for probe binding.",
+    "Transfer DNA to membrane by capillary or vacuum blotting.",
+    "Hybridise labelled probe to complementary DNA sequence.",
+    "Wash away unbound probe and detect bound signal."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Restriction endonucleases perform sequence-specific DNA cleavage during the initial step.",
+   "b": [
+    "Restriction endonucleases cut DNA at defined palindromic sites.",
+    "Magnesium ions act as essential cofactors for most restriction enzymes.",
+    "Each enzyme requires its optimal buffer for efficient digestion.",
+    "Incomplete digestion can produce falsely large bands.",
+    "Probe labelling enzymes attach detectable markers to nucleic acids.",
+    "Controls verify digestion efficiency and probe specificity."
    ]
   },
   {
    "h": "Regulation",
-   "p": "The technique itself is not regulated biologically, but laboratory quality standards (ISO 15189) ensure reliable results for clinical decision‑making.",
+   "p": "Southern blotting detects specific DNA sequences by transferring restriction-digested genomic DNA onto a membrane and hybridising a labelled probe. The technique relies on stringent washing conditions to ensure only complementary sequences remain bound.",
    "b": [
-    "Use of validated probes and controls",
-    "Documentation of enzyme digestion efficiency"
+    "Enzyme digestion efficiency determines fragment size and probe binding sites",
+    "Gel electrophoresis separates DNA fragments by size before transfer",
+    "Membrane transfer fixes DNA permanently via UV cross-linking or baking",
+    "Probe hybridisation uses complementary base pairing to the target sequence",
+    "Stringent washes remove non‑specifically bound probe to reduce background",
+    "Signal detection (radioactive, chemiluminescent, or fluorescent) quantifies target amount"
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Technical failures can mimic disease or hide pathology, leading to misdiagnosis.",
+   "h": "Integration and energy balance",
+   "p": "The method does not measure metabolic energy but integrates genomic information to explain inheritance patterns and disease mechanisms. It links genetic variation to phenotypic outcomes in clinical contexts.",
    "b": [
-    "Incomplete digestion gives false‑large bands",
-    "Non‑specific probe binding creates background noise"
+    "Detects large deletions or duplications in globin genes causing thalassaemia",
+    "Identifies proviral integration sites in HIV research genomes",
+    "Confirms transgene integration in transgenic organism verification",
+    "Reveals gene rearrangements in lymphoma diagnostic workups",
+    "Distinguishes germline from somatic mutations in cancer genetics",
+    "Provides information on repeat expansion disorders when combined with other tests"
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Southern blotting remains valuable for confirming large genomic alterations that PCR may miss, such as sickle‑cell gene rearrangements, viral integration in hepatitis B, or transgene copy number in gene therapy trials.",
+   "h": "Clinical and disease correlations",
+   "p": "Southern blotting remains useful for detecting structural genomic changes that PCR or sequencing may miss, particularly in low‑resource settings where equipment is limited. It aids diagnosis of inherited haemoglobinopathies and certain cancer cytogenetics.",
    "b": [
-    "Detects HIV proviral DNA integration in research settings",
-    "Identifies large deletions in thalassaemia genes common in low‑resource regions"
-   ],
-   "t": [
-    {
-     "a": "Diagnostic confirmation of a suspected gene deletion",
-     "b": "Does the patient have the expected deletion? Positive result confirms diagnosis; negative result prompts alternative testing"
-    }
+    "Commonly screens for beta‑thalassaemia gene deletions in East African populations",
+    "Detects alpha‑globin deletions causing alpha‑thalassaemia carrier status",
+    "Identifies large deletions in Duchenne muscular dystrophy dystrophin gene",
+    "Used in research to map disease‑associated loci in genome‑wide studies",
+    "Confirms integration of viral vectors in gene therapy trials",
+    "Helps differentiate between carrier and affected states in recessive disorders"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on the purpose of each step, interpretation of band patterns, and limitations compared with PCR‑based methods.",
+   "h": "Laboratory assessment and interpretation",
+   "p": "Interpretation involves assessing band presence, size, and intensity relative to controls. Results must be correlated with clinical phenotype and other molecular data for definitive diagnosis.",
    "b": [
-    "Know why a probe is labelled and how signal is detected",
-    "Remember that Southern blot cannot detect single‑base changes efficiently"
+    "Normal result shows expected band pattern for the target gene",
+    "Larger bands indicate gene deletions or insertions relative to reference",
+    "Absence of band may suggest complete gene deletion or poor sample quality",
+    "Probe specificity controls confirm digestion and transfer succeeded",
+    "Comparison with PCR results validates findings for complex rearrangements",
+    "Reporting follows laboratory guidelines for variant classification and clinical significance"
+   ]
+  },
+  {
+   "h": "Disorders and consequences",
+   "p": "Southern blotting is a molecular biology technique developed by Edwin Southern in 1975 that detects specific DNA sequences. It transfers digested DNA onto a membrane and uses a labelled probe to identify target sequences by hybridisation. In clinical genetics, it identifies large deletions in thalassaemia genes common in low-resource regions and detects HIV proviral DNA integration in research settings. The method requires restriction digestion, gel electrophoresis, transfer to a membrane, and hybridisation with a labelled probe. Signal intensity reflects the amount of target DNA present in the sample.",
+   "b": [
+    "Requires restriction digestion, gel electrophoresis, membrane transfer, and probe hybridisation",
+    "Detects large DNA deletions common in thalassaemia prevalent in East Africa",
+    "Identifies HIV proviral integration sites in research and diagnostic labs",
+    "Signal intensity quantifies target DNA amount relative to controls",
+    "Non‑specific probe binding creates background noise that must be interpreted",
+    "Incomplete digestion produces false‑large bands that mimic disease mutations"
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "Southern blotting informs clinical management by defining the genetic architecture of inherited disorders. It guides carrier screening, prenatal diagnosis, and predicts transfusion requirements in thalassaemia. The technique confirms transgene integration in gene therapy trials. It detects gene amplifications that may influence drug resistance patterns. Results direct referral for genetic counselling and family planning options.",
+   "b": [
+    "Guides carrier screening and prenatal diagnosis for thalassaemia couples",
+    "Predicts transfusion dependency and iron chelation needs",
+    "Confirms successful integration in gene therapy clinical trials",
+    "Detects gene amplifications linked to antimalarial drug resistance",
+    "Informs genetic counselling for recurrence risk in families",
+    "Directs referral to regional genetics services for at-risk relatives"
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Interpretation errors in Southern blotting often stem from technical artefacts or misapplication of clinical thresholds. Incomplete restriction enzyme digestion mimics disease‑associated band patterns. Non‑specific probe hybridisation creates false‑positive signals that confuse diagnosis. Loading errors produce uneven band intensities unrelated to target quantity. Failure to include size markers prevents accurate band length assessment. Contamination risks false‑positive results in low‑resource laboratory settings.",
+   "b": [
+    "Incomplete digestion mimics disease‑associated band patterns",
+    "Non‑specific probe binding creates false‑positive diagnostic signals",
+    "Loading errors cause uneven band intensities unrelated to target amount",
+    "Missing size markers prevents accurate band length determination",
+    "Contamination produces false‑positives in resource‑limited labs",
+    "Misinterpreting background noise as specific hybridisation"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners frequently ask students to interpret Southern blot images and compare the technique with PCR or FISH. You must identify normal bands, larger disease‑associated bands, and absence of expected bands. Know the clinical conditions each method detects and the limitations of Southern blotting for single‑base changes. Explain each step and its purpose in the context of thalassaemia or HIV research. Practice drawing the expected band pattern for a heterozygous deletion.",
+   "b": [
+    "Identify normal band, larger disease band, and absent band on an image",
+    "Explain why Southern blotting cannot detect single‑base changes efficiently",
+    "Compare Southern blot with PCR: fragment size vs. amplification speed",
+    "Compare Southern blot with FISH: whole‑chromosome vs. specific sequence detection",
+    "Describe each step: digestion, electrophoresis, transfer, hybridisation",
+    "Interpret a blot showing normal, thalassaemia‑associated deletion, and no band"
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why use Southern blotting instead of PCR?",
-   "a": "Southern blotting can detect large insertions, deletions, or copy‑number changes that PCR primers may miss."
+   "q": "What is the principle of Southern blotting?",
+   "a": "Restriction digestion separates DNA fragments by size on gel, then transfers to a membrane for hybridisation with a labelled probe."
   },
   {
-   "q": "What are common sources of error?",
-   "a": "Incomplete restriction digestion and non‑specific probe binding are the most frequent technical errors."
+   "q": "What clinical conditions does Southern blotting detect?",
+   "a": "It detects HIV proviral DNA integration and large deletions in thalassaemia genes, common in low-resource regions."
   },
   {
-   "q": "Is Southern blotting still used clinically?",
-   "a": "Yes, mainly for confirming gene deletions, viral integration, and transgene copy number when other methods are insufficient."
+   "q": "How does Southern blotting differ from PCR?",
+   "a": "Southern blot detects large DNA fragments and gene deletions; PCR amplifies short sequences and cannot detect large rearrangements efficiently."
   }
  ],
  "exam": [
-  "Explain each step of Southern blotting and its clinical purpose.",
-  "Interpret a Southern blot image showing a normal band, a larger band, and no band.",
-  "Compare Southern blotting with PCR and FISH regarding detection of genomic rearrangements."
+  "Explain the principle of Southern blotting — restriction digestion, gel electrophoresis, transfer to membrane, and hybridisation with a labelled probe.",
+  "Describe the clinical relevance of Southern blotting — detection of HIV proviral integration and large thalassaemia gene deletions in low-resource settings.",
+  "Interpret a Southern blot image showing a normal band, a larger band, and no band — normal indicates two wild-type alleles, larger band suggests a deletion or insertion, no band indicates complete gene absence.",
+  "Compare Southern blotting with PCR regarding detection of large deletions — Southern blot detects large DNA fragments; PCR amplifies short sequences and misses large rearrangements.",
+  "Why is a validated probe essential in Southern blotting — ensures specific hybridisation to the target sequence and prevents false results from non-specific binding.",
+  "Describe each step of Southern blotting and its clinical purpose — digestion releases fragments, electrophoresis separates by size, transfer fixes DNA to membrane, probe hybridisation detects specific sequences.",
+  "What does signal intensity reflect in Southern blotting — amount of target DNA present in the sample.",
+  "Identify what goes wrong in Southern blotting — incomplete digestion gives false-large bands; non-specific probe binding creates background noise.",
+  "How does Southern blotting confirm transgene integration — by detecting the presence and copy number of the inserted gene within the genome.",
+  "Explain the limitation of Southern blotting for single-base changes — it cannot detect point mutations efficiently; PCR or sequencing is required.",
+  "Name the developer and year of Southern blotting — Edwin Southern in 1975."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old woman with beta‑thalassemia major is being evaluated for a possible large deletion in the HBB gene. Which laboratory technique is most appropriate to detect a large deletion that would not be identified by PCR?",
+   "o": [
+    "Southern blotting, which uses restriction digestion and membrane transfer to reveal missing bands",
+    "PCR with high‑resolution melt analysis, which detects single‑base changes",
+    "Whole‑genome sequencing, which identifies all mutations regardless of size",
+    "Fluorescence in situ hybridisation, which visualises chromosomal deletions",
+    "Sanger sequencing of the HBB coding region, which confirms point mutations"
+   ],
+   "a": 0,
+   "e": "Southern blotting is the correct answer because it can detect large deletions by showing absent or altered band patterns after restriction digestion and transfer. PCR and Sanger sequencing miss large deletions; FISH is less sensitive for small gene‑level deletions; high‑resolution melt is for point mutations."
+  },
+  {
+   "q": "During a Southern blot, a probe hybridises to a target sequence and emits a chemiluminescent signal. What is the most likely source of a weak signal in this experiment?",
+   "o": [
+    "Incomplete restriction enzyme digestion, leaving uncut DNA that does not migrate properly",
+    "Over‑labeling of the probe, causing signal saturation and loss of sensitivity",
+    "Using a probe with a high GC content, which reduces hybridisation efficiency",
+    "Employing a membrane with low protein‑binding capacity, leading to probe loss",
+    "Adding too much blocking reagent, which masks the probe binding sites"
+   ],
+   "a": 0,
+   "e": "Incomplete digestion results in large, uncut fragments that do not resolve on the gel, leading to weak or absent bands. Over‑labeling and high GC content affect signal intensity but not the fundamental band pattern. Low‑binding membranes and excess blocker can reduce signal but are less common causes."
+  },
+  {
+   "q": "A laboratory technician notices that a Southern blot shows a band that is larger than expected for the target gene. Which of the following is the most plausible explanation?",
+   "o": [
+    "The DNA fragment contains an insertion, increasing its size",
+    "The probe is cross‑reacting with a homologous sequence, producing an extra band",
+    "The gel was run at a lower voltage, causing slower migration",
+    "The membrane was not fully dried, leading to smeared bands",
+    "The restriction enzyme cut at an unexpected site, creating a larger fragment"
+   ],
+   "a": 0,
+   "e": "An insertion within the target fragment will produce a larger band. Cross‑reactivity can give extra bands but not a single larger band. Gel voltage, drying, and unexpected cuts affect migration but not size."
+  },
+  {
+   "q": "Which step in a Southern blot is critical for ensuring that the DNA fragments are transferred from the gel to the membrane with minimal loss?",
+   "o": [
+    "The gel is soaked in a high‑salt buffer to promote DNA migration",
+    "The membrane is pre‑treated with UV light to activate cross‑linking",
+    "The blotting apparatus is set to a low temperature to prevent denaturation",
+    "The transfer buffer contains SDS to maintain DNA solubility",
+    "The blotting time is extended to allow complete transfer of all fragments"
+   ],
+   "a": 1,
+   "e": "Pre‑treating the membrane with UV light activates the formaldehyde cross‑linking, ensuring DNA stays attached during transfer. The other options describe buffer composition, temperature, or time but do not directly guarantee efficient transfer."
+  },
+  {
+   "q": "A patient’s Southern blot shows no bands for the target sequence. Which of the following is the least likely explanation for this result?",
+   "o": [
+    "The DNA sample was degraded before electrophoresis",
+    "The restriction enzyme failed to cut the DNA, leaving it unfragmented",
+    "The probe was not labelled, preventing detection",
+    "The membrane was not exposed to X‑ray film for long enough",
+    "The patient’s DNA lacks the target sequence entirely"
+   ],
+   "a": 3,
+   "e": "Failure to expose the membrane for long enough would produce a faint but visible band, not a complete absence. Degraded DNA, enzyme failure, unlabeled probe, or absence of the sequence can all explain a missing band."
+  },
+  {
+   "q": "In comparing Southern blotting to PCR for detecting a known point mutation, which statement is most accurate?",
+   "o": [
+    "Southern blotting can detect single‑base changes with high sensitivity",
+    "PCR amplifies the target region, allowing mutation detection by sequencing",
+    "Southern blotting requires less specialised equipment than PCR",
+    "PCR can identify large deletions that Southern blotting cannot",
+    "Southern blotting is faster than PCR for routine diagnostics"
+   ],
+   "a": 1,
+   "e": "PCR amplifies the target region and, when followed by sequencing, can detect single‑base changes. Southern blotting is not sensitive for point mutations and is slower and more equipment‑intensive."
+  },
+  {
+   "q": "A 35-year-old man with known sickle cell disease presents with acute onset right-sided weakness. Which investigation would most directly confirm the diagnosis of cerebral infarction in this setting?",
+   "o": [
+    "Non-contrast CT brain",
+    "MRI brain with DWI",
+    "Transcranial Doppler ultrasound",
+    "Echocardiography",
+    "Southern blotting"
+   ],
+   "a": 1,
+   "e": "MRI brain with DWI is the gold standard for acute infarction detection, showing restricted diffusion. Non-contrast CT may be normal early. Transcranial Doppler assesses stenosis risk. Echocardiography looks for embolic sources. Southern blotting detects DNA sequences and is irrelevant to stroke diagnosis."
+  },
+  {
+   "q": "A 28-year-old woman with suspected hereditary haemorrhagic telangiectasia undergoes genetic testing. Which technique would be least useful for identifying the specific gene mutation responsible?",
+   "o": [
+    "Southern blotting",
+    "Sanger sequencing",
+    "MLPA",
+    "Next-generation sequencing",
+    "PCR"
+   ],
+   "a": 0,
+   "e": "Southern blotting detects large DNA fragments and is not suited for pinpointing specific point mutations. Sanger sequencing, MLPA and NGS are standard for mutation detection. PCR amplifies DNA but requires additional steps for mutation analysis."
+  },
+  {
+   "q": "A 45-year-old man from a region with high thalassaemia prevalence presents with microcytic anaemia. Which investigation would best identify large gene deletions common in this population?",
+   "o": [
+    "Southern blotting",
+    "Hb electrophoresis",
+    "Iron studies",
+    "Fetal haemoglobin assay",
+    "CBC with film"
+   ],
+   "a": 0,
+   "e": "Southern blotting can detect large deletions in thalassaemia genes, which are common in low-resource regions. Hb electrophoresis identifies haemoglobin variants. Iron studies assess iron deficiency. Fetal haemoglobin assay monitors treatment response."
+  },
+  {
+   "q": "A 60-year-old man with end-stage kidney disease on haemodialysis develops resistant hypertension. Which investigation would help assess for secondary causes involving vascular access circuitry?",
+   "o": [
+    "Duplex ultrasound of access",
+    "Serum renin assay",
+    "Southern blotting",
+    "CT angiography",
+    "MRI renal arteries"
+   ],
+   "a": 3,
+   "e": "CT angiography visualises renal artery stenosis and access circuitry anatomy. Duplex ultrasound screens for stenosis. Renin assay measures hormonal activity. Southern blotting analyses DNA and has no role in vascular assessment."
+  },
+  {
+   "q": "A 5-year-old child with failure to thrive and recurrent infections has a suspected chromosomal microdeletion. Which molecular technique would be first-line for detecting submicroscopic deletions?",
+   "o": [
+    "Southern blotting",
+    "FISH",
+    "Karyotyping",
+    "Array CGH",
+    "PCR"
+   ],
+   "a": 3,
+   "e": "Array CGH detects copy number variations and submicroscopic deletions. Karyotyping resolves larger structural changes. FISH targets specific loci. Southern blotting identifies large fragments. PCR amplifies specific regions but is not a deletion screen."
+  },
+  {
+   "q": "A 40-year-old woman with a strong family history of colorectal cancer undergoes genetic counselling. Which investigation would best identify Lynch syndrome-associated germline mutations?",
+   "o": [
+    "Southern blotting",
+    "Immunohistochemistry",
+    "MLPA",
+    "Targeted gene panel",
+    "Whole exome sequencing"
+   ],
+   "a": 4,
+   "e": "Whole exome sequencing analyses all coding regions and is comprehensive for mutation detection. Targeted panels focus on known genes. MLPA detects large deletions/duplications. Immunohistochemistry screens protein expression. Southern blotting is not a routine diagnostic tool for Lynch syndrome."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the key steps of Southern blotting and the purpose of each.",
+   "marks": 5,
+   "answer": "1. DNA is extracted from a sample. 2. DNA is cut with restriction enzymes to produce fragments. 3. Fragments are separated by size using gel electrophoresis. 4. DNA is transferred from the gel to a membrane (blotting). 5. A labelled DNA probe is added to the membrane to bind to the specific sequence of interest. 6. The membrane is washed to remove unbound probe. 7. The signal from the bound probe is detected, showing the presence and size of the target DNA."
+  },
+  {
+   "q": "What is the primary clinical application of Southern blotting in a low-resource setting?",
+   "marks": 5,
+   "answer": "The primary clinical application is the detection of large deletions in beta-thalassaemia genes. This is a common genetic disorder in many regions of Africa and the Mediterranean. Southern blotting can confirm the presence of a large deletion, which is a major cause of the disease, and helps in genetic counseling and diagnosis."
+  },
+  {
+   "q": "Explain why incomplete restriction enzyme digestion can lead to a false result in Southern blotting.",
+   "marks": 5,
+   "answer": "Incomplete digestion means that the DNA is not cut into its expected fragments. This results in larger-than-expected bands appearing on the gel. The probe will bind to these larger, undigested fragments, giving a false impression of a larger DNA sequence or a mutation, when in fact the enzyme simply failed to work."
+  },
+  {
+   "q": "Compare Southern blotting with PCR in terms of their ability to detect specific DNA sequences.",
+   "marks": 5,
+   "answer": "Both techniques detect specific DNA sequences. Southern blotting is a qualitative method that can detect the size of the target DNA fragment. PCR is a quantitative method that can amplify a specific sequence to detectable levels. Southern blotting is more labor-intensive and requires more DNA, while PCR is faster and more sensitive."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the principles, steps, and clinical applications of Southern blotting.",
+   "marks": 20,
+   "answer": "**Principles and Steps** Southern blotting is a molecular biology technique developed by Edwin Southern in 1975. It is used to detect specific DNA sequences within a sample. The process involves several key steps: DNA extraction, restriction enzyme digestion, gel electrophoresis, transfer to a membrane, hybridisation with a labelled probe, and signal detection. The probe is labelled with a radioactive, chemiluminescent, or fluorescent marker to allow visualization. The signal intensity corresponds to the amount of target DNA present. **Clinical Applications** In a clinical setting, Southern blotting is primarily used for the detection of large deletions in the beta-thalassaemia genes. This is a major application in low-resource regions where this genetic disorder is prevalent. It is also used in research to confirm the integration of transgenes and to map genes. **Comparison with Other Techniques** Southern blotting is a more labor-intensive and time-consuming technique compared to PCR. It requires a larger amount of DNA and is less sensitive to single-base changes. PCR is faster, more sensitive, and can detect mutations at the single-nucleotide level. Southern blotting, however, provides information about the size of the DNA fragment, which is not available with PCR."
+  }
  ],
  "related": [
-  "Polymerase chain reaction (PCR)",
-  "Fluorescence in‑situ hybridisation (FISH)",
-  "DNA sequencing",
+  "FISH",
+  "Gene mapping",
+  "Mutation detection",
+  "Thalassaemia",
+  "HIV proviral DNA",
+  "Transgene integration",
   "Karyotyping",
-  "Gene therapy monitoring"
+  "Molecular diagnostics"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
