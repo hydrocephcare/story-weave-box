@@ -8,7 +8,7 @@ const FRESH = 1800_000, reply = (body, status = 200) => Response.json(body, { st
 export async function onRequestGet({ request, env, waitUntil }) {
   const id = (new URL(request.url).searchParams.get("country") ?? "").toUpperCase().slice(0, 2), name = countryOf(id).name;
   if (!regionsOf(id)) return reply({ list: [] });
-  const cache = globalThis.caches?.default, key = new Request(`https://next-data.ompathstudy.invalid/near-v1-${id}`), kept = await cache?.match(key).catch(() => undefined);
+  const cache = globalThis.caches?.default, key = new Request(`https://next-data.ompathstudy.invalid/near-v2-${id}`), kept = await cache?.match(key).catch(() => undefined);
   if (kept && Date.now() - Number(kept.headers.get("x-at") || 0) < FRESH) return reply(await kept.json());
   try {
     const rows = await nextDb(env)`SELECT title, slug, content, created_at, tags FROM public.stories WHERE category = 'Health news' AND published AND deleted_at IS NULL AND created_at > now() - interval '60 days' AND NOT ('section:training' = ANY(tags)) ORDER BY created_at DESC LIMIT 400`;

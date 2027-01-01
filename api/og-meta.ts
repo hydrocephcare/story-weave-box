@@ -68,7 +68,7 @@ const STATIC_PAGE_META: Record<string, { title: string; description: string; lin
   },
   "/exams": {
     title: "Timed Medical Exams | Ompath Study",
-    description: "Take timed medical exams and past-paper style MCQ practice for MBChB revision by year and unit.",
+    description: "Take timed medical exams and past-paper style MCQ practice for students of every health course.",
     links: ["/", "/blog", "/mcqs", "/flashcards", "/year/1", "/year/2", "/year/3", "/year/4", "/year/5", "/year/6"],
   },
   "/contests": {
@@ -84,7 +84,7 @@ const STATIC_PAGE_META: Record<string, { title: string; description: string; lin
     links: ["/", "/blog", "/mcqs", "/flashcards", "/exams", "/year/1", "/year/2", "/year/3", "/year/4", "/year/5", "/year/6"],
   },
   "/ai": {
-    title: "Ompath Study AI: notes, past papers and anatomy pictures for MBChB students",
+    title: "Ompath Study AI: notes, past papers and anatomy pictures for health students",
     description: "Ask Ompath Study AI for notes, past papers, your timetable and anatomy spot questions with pictures. Made for medical students worldwide. Log in free and ask.",
     image: "https://www.ompathstudy.com/og/ai.png",
     links: ["/", "/blog", "/papers", "/stories"],
@@ -1235,7 +1235,7 @@ export default async function handler(req: Request): Promise<Response> {
       keywords = `OmpathStudy, medical notes Kenya, MCQs, flashcards, exams, MBChB revision`;
       type = "website";
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: "OmpathStudy", url: origin } });
-      bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
+      bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
       const own = STATIC_PAGE_META[pathKey];
       if (own?.body) bodyExtra = `<section>${own.body}</section>${bodyExtra}`;
       if (own?.schema) schemaJson = JSON.stringify([...own.schema, JSON.parse(schemaJson)]);
@@ -1286,7 +1286,7 @@ export default async function handler(req: Request): Promise<Response> {
         },
         exams: {
           title: "Timed Medical Exams | Ompath Study",
-          description: "Take timed medical exams and past-paper style MCQ practice for MBChB revision by year and unit.",
+          description: "Take timed medical exams and past-paper style MCQ practice for students of every health course.",
           keywords: "OmpathStudy, medical exams Kenya, timed exams, MBChB past papers, exam practice",
         },
       };

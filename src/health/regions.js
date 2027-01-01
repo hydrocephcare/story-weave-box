@@ -35,6 +35,7 @@ const LOCAL = [
 ];
 const ILL = [...KNOWN, ...LOCAL];
 const CASES = /\b(cases?|outbreaks?|confirmed|deaths?|died|dead|infected|infections?|admitted|admissions|spread(ing)?|epidemic|killed|patients)\b/i;
+const OVER = /\b(is|are|now|officially|declared) over\b|\b(has|have) ended\b|\bdeclare[sd]? (the )?end\b|\bend of (the |its |an? )?([a-z-]+ ){0,3}(outbreak|epidemic)\b/i;
 const QUIET = /\b(no (new |confirmed |further )?(cases?|deaths?|outbreaks?)|is over|has ended|declared (the )?end|eliminat|eradicat|trained|funding|spoke|hospitals? in|laborator(y|ies) in|(first|launched|started|began) (in|giving)|vaccination began)\b/i;
 const plain = (html) => String(html ?? "").replace(/<\/(p|li|h\d|td|tr)>/gi, ". ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&#0?39;|&rsquo;/g, "'").replace(/\s+/g, " ");
 /** Which illness a report is about, and the regions in which it says people are ill. A region counts only when a sentence about cases names it. */
@@ -47,9 +48,11 @@ export function alertOf(story, id) {
 }
 /** One entry for each illness, the newest report first, with every region its reports name. */
 export function alertsFrom(stories, id) {
-  const by = new Map();
+  const by = new Map(), closed = new Set();
   for (const s of [...stories].sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))) {
-    const a = alertOf(s, id); if (!a) continue;
+    // a report that an outbreak has ended closes it, together with every older report of the same illness
+    if (OVER.test(s.title)) { const ill = ILL.find((k) => k.find.test(s.title)); if (ill && !by.has(ill.id)) closed.add(ill.id); continue; }
+    const a = alertOf(s, id); if (!a || closed.has(a.id)) continue;
     const had = by.get(a.id);
     if (had) had.regions = [...new Set([...had.regions, ...a.regions])].sort(); else by.set(a.id, { ...a, title: s.title, to: `/news/${s.slug}`, at: s.created_at });
   }

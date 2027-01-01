@@ -100,7 +100,12 @@ async function extraSitemap(req, res, mode, env = {}) {
         const built = await fetch(`https://${req.headers.host || "www.ompathstudy.com"}/library-sitemap.xml`, { signal: AbortSignal.timeout(8000) })
           .then((r) => (r.ok ? r.text() : "")).catch(() => "");
         databaseReady = true;
+        // another name or spelling of a topic (leukaemia, leukemia) is sent on to the topic itself, so only the address that opens is listed
+        const names = await fetch(`https://${req.headers.host || "www.ompathstudy.com"}/topics/aliases.json`, { signal: AbortSignal.timeout(8000) })
+          .then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+        const moved = (slug) => { const key = [slug, slug.replace(/-/g, " ")].find((k) => Object.hasOwn(names, k)); return key !== undefined && names[key] !== slug; };
         for (const row of rows) {
+          if (typeof row.slug === "string" && moved(row.slug)) continue;
           if (typeof row.slug === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.slug) && !isJunkTopic(row.slug.replace(/-/g, " ")) && !built.includes(`/topic/${row.slug}</loc>`)) entries.push(row);
         }
       }
