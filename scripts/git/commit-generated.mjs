@@ -20,7 +20,7 @@ for (const item of records) {
   const src = path.resolve(root, item.rel);
   if (!src.startsWith(root + path.sep)) throw new Error("Unsafe generated path.");
   const dest = path.join(tmp, item.rel);
-  if (item.code.includes("D")) { fs.writeFileSync(dest + ".deleted", ""); continue; }
+  if (item.code.includes("D")) continue;
   if (!fs.existsSync(src)) continue;
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.cpSync(src, dest, { recursive: true });
