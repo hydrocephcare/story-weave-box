@@ -1,199 +1,509 @@
 {
  "medical": true,
- "title": "Erectile Dysfunction",
+ "clinicalScope": "Erectile dysfunction in adult men in East African and low-resource hospitals",
+ "title": "Erectile dysfunction",
  "subject": "Medicine",
- "summary": "Erectile dysfunction (ED) is the consistent inability to achieve or maintain an erection sufficient for satisfactory sexual intercourse. It is a common condition with diverse underlying causes, ranging from psychological factors to systemic diseases. Clinicians must identify the root cause to guide appropriate management.",
+ "summary": "Erectile dysfunction means a man cannot get or keep an erection firm enough for sex. Medically, it is the persistent inability to achieve or maintain an erection sufficient for satisfactory sexual intercourse.",
  "aka": [
   "Impotence"
  ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Persistent failure to achieve or maintain an erection sufficient for satisfactory intercourse."
+  },
+  {
+   "a": "Key causes",
+   "b": "Vascular disease, diabetes, nerve injury, medicines, low testosterone, depression or anxiety."
+  },
+  {
+   "a": "Key test",
+   "b": "Focused history, examination, fasting glucose and lipid profile."
+  },
+  {
+   "a": "First step",
+   "b": "Treat reversible causes such as diabetes, hypertension, smoking and harmful medicines."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Erectile dysfunction is defined as the consistent or recurrent inability to attain and/or maintain a penile erection sufficient for satisfactory sexual performance. Diagnosis is primarily clinical, based on a thorough history from the patient and, if possible, their partner. It's crucial to differentiate between problems with libido, ejaculation, or orgasm, as these are distinct from ED.",
+   "h": "Definition and classification",
+   "p": "Erectile dysfunction is the persistent inability to achieve or maintain an erection sufficient for satisfactory sexual intercourse. It is classified as organic, psychogenic or mixed based on the dominant cause.",
    "b": [
-    "Consistent inability to achieve or maintain an erection.",
-    "Sufficient for satisfactory sexual intercourse.",
-    "Duration of symptoms typically at least 3 months for diagnosis.",
-    "Distinguish from low libido, ejaculatory disorders, or anorgasmia."
+    "Organic ED results from blood vessel, nerve, hormone or structural problems in the penis or pelvis.",
+    "Psychogenic ED follows stress, anxiety, depression or relationship conflict without physical disease.",
+    "Mixed ED combines physical disease with psychological distress about performance.",
+    "Lifelong ED is present from first sexual activity; acquired ED begins after a period of normal function.",
+    "Situational ED occurs only with certain partners, settings or types of stimulation.",
+    "Generalised ED occurs in all situations and with all partners."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity of erectile dysfunction is often assessed using patient-reported questionnaires, such as the International Index of Erectile Function (IIEF-5), which helps quantify the impact and monitor treatment response. Clinically, it can range from mild (occasional difficulty) to severe (complete inability to achieve an erection).",
+   "h": "Epidemiology",
+   "p": "ED becomes more common with age and with diseases that damage vessels or nerves. Exact figures for Kenya and East Africa are not reliably established.",
    "b": [
-    "Mild: Occasional difficulty, but erections are often sufficient.",
-    "Moderate: Difficulty more frequent, erections often not sufficient.",
-    "Severe: Complete inability to achieve or maintain an erection."
+    "Men with diabetes, hypertension, cardiovascular disease or obesity have higher risk.",
+    "Smoking and heavy alcohol use increase risk in East African and low-resource settings.",
+    "Rural and urban men are both affected; care-seeking is often delayed by stigma.",
+    "HIV and its treatment may contribute through vascular, nerve or endocrine effects.",
+    "No certain prevalence figure is available for Kenya or East Africa; avoid invented statistics.",
+    "Age, chronic illness and psychosocial stress are the main population-level drivers."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Erectile dysfunction has a multifactorial etiology, broadly categorized into organic (physical) and psychogenic (psychological) causes. In low-resource settings, chronic diseases, infections, and lifestyle factors are particularly prevalent.",
+   "h": "Aetiology and risk factors",
+   "p": "ED arises from vascular, neurogenic, endocrine, drug-related or psychogenic causes, often acting together. Identifying reversible causes guides management in low-resource hospitals.",
    "b": [
-    "Psychogenic (most common in younger men): Stress, anxiety, depression, relationship issues, performance anxiety.",
-    "Vascular (most common in older men): Atherosclerosis (e.g., hypertension, diabetes, hyperlipidemia), peripheral vascular disease (e.g., Leriche syndrome – aortoiliac occlusion causing bilateral buttock claudication and impotence), venous leak.",
-    "Neurological: Spinal cord injury, multiple sclerosis, stroke, diabetic neuropathy, pelvic surgery (prostatectomy, abdominoperineal resection) affecting sacral autonomic fibres.",
-    "Hormonal: Hypogonadism (low testosterone), hyperprolactinemia, thyroid disorders, adrenal insufficiency (ACTH deficiency leading to fatigue, hyperpigmentation, decreased libido).",
-    "Medication-induced: Antihypertensives (especially diuretics, beta-blockers), antidepressants (SSRIs), anticholinergics, alpha-blockers, 5-alpha-reductase inhibitors, opiates, sedatives.",
-    "Systemic diseases: Diabetes mellitus (neuropathy, vasculopathy), chronic kidney disease, liver disease, HIV (due to disease itself or antiretroviral therapy), sickle cell disease (priapism leading to fibrosis).",
-    "Anatomical/Structural: Peyronie's disease (penile curvature), urethral stricture (can lead to ED in 30-60% of cases), trauma to the penis or pelvis.",
-    "Lifestyle factors: Smoking, excessive alcohol consumption, illicit drug use, obesity, lack of physical activity."
+    "Atherosclerosis reduces arterial inflow to the corpora cavernosa and causes organic ED.",
+    "Diabetes damages nerves and small vessels, leading to neurovascular ED.",
+    "Hypertension and dyslipidaemia promote endothelial dysfunction and poor erection.",
+    "Antidepressants, antihypertensives, anticholinergics and opioids can impair erection.",
+    "Low testosterone reduces libido and may contribute to ED.",
+    "Depression, anxiety and performance fear cause or worsen psychogenic ED."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients typically present with a complaint of difficulty achieving or maintaining an erection. The history should explore the onset, duration, consistency, and specific circumstances of the problem. It is also important to inquire about morning erections, which can help differentiate organic from psychogenic causes.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Sexual arousal triggers nitric oxide release, raising cyclic GMP and relaxing smooth muscle in the corpora cavernosa. Blood fills the sinusoids while venous outflow is restricted, producing rigidity.",
    "b": [
-    "Inability to achieve an erection firm enough for penetration.",
-    "Inability to maintain an erection during intercourse.",
-    "Reduced rigidity of erections.",
-    "Loss of morning or nocturnal erections (suggests organic cause).",
-    "Associated symptoms: decreased libido, ejaculatory problems, symptoms of underlying systemic disease (e.g., claudication, polyuria, fatigue)."
+    "Sexual stimuli cause parasympathetic nerves to release nitric oxide in penile tissue.",
+    "Nitric oxide increases cyclic GMP, relaxing trabecular smooth muscle in the corpora cavernosa.",
+    "Arterial inflow rises and sinusoidal spaces expand, compressing subtunical venules.",
+    "Venous outflow falls, intracavernosal pressure rises and the penis becomes rigid.",
+    "Vascular disease limits inflow; nerve disease reduces nitric oxide release.",
+    "Venous leak allows early detumescence and loss of erection before ejaculation."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to identify underlying organic causes, especially those that are treatable. In low-resource settings, focus on readily available and cost-effective tests first.",
+   "h": "Pathology and organ changes",
+   "p": "Erectile dysfunction is the persistent inability to achieve or maintain an erection sufficient for satisfactory sexual intercourse. Erection depends on vascular, neurologic, hormonal and psychogenic pathways involving the penis, spinal cord and brain.",
+   "b": [
+    "Gross: corpora cavernosa fail to fill with blood and remain soft during attempted erection.",
+    "Microscopic: endothelial dysfunction reduces nitric oxide release; smooth muscle relaxation is impaired.",
+    "Organs affected: penis, especially corpora cavernosa and corpus spongiosum; pudendal nerves and sacral spinal cord.",
+    "Vascular causes reduce arterial inflow or permit venous leakage from the corpora cavernosa.",
+    "Neurogenic causes interrupt autonomic and somatic signals between brain, sacral cord and penis.",
+    "Endocrine causes lower testosterone or disturb prolactin, reducing libido and erectile response."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The patient reports difficulty starting or keeping an erection. The pattern of onset and situation helps distinguish organic from psychogenic causes.",
+   "b": [
+    "Gradual onset with loss of spontaneous and nocturnal erections suggests vascular, endocrine or neurogenic disease.",
+    "Sudden onset with preserved nocturnal and morning erections suggests psychogenic or medication-related cause.",
+    "Inability to penetrate or maintain rigidity during intercourse is the core complaint.",
+    "Reduced libido points toward hypogonadism, depression or chronic illness.",
+    "Ejaculatory changes such as delayed or absent orgasm may accompany neurologic or drug-related ED.",
+    "Associated urinary symptoms may indicate prostate disease or neurologic bladder dysfunction."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Take a sexual, medical, drug and psychosocial history. Examine the genital, vascular and neurologic systems to localise the cause.",
+   "b": [
+    "Ask about erection quality, duration, morning erections, libido, ejaculation and situational variability.",
+    "Screen for diabetes, hypertension, dyslipidaemia, smoking, alcohol, depression and pelvic surgery or radiotherapy.",
+    "Review antihypertensives, antidepressants, antipsychotics, opioids and sedatives that can cause ED.",
+    "Inspect the penis for Peyronie plaque, hypospadias, phimosis or testicular atrophy.",
+    "Check peripheral pulses and look for bilateral buttock claudication suggesting aortoiliac occlusion or Leriche syndrome.",
+    "Test bulbocavernosus reflex, perineal sensation and lower limb neurology to detect sacral cord or peripheral nerve disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Baseline tests identify common reversible causes. Further testing is reserved for selected patients or when treatment fails.",
    "t": [
     {
-     "a": "Detailed history and physical examination",
-     "b": "To identify risk factors (diabetes, hypertension, smoking), medication use, psychological stressors, and signs of systemic disease (e.g., peripheral pulses, neurological deficits, signs of hypogonadism like loss of axillary/pubic hair). A digital rectal exam may be performed to assess prostate health."
-    },
-    {
-     "a": "Fasting blood glucose / HbA1c",
-     "b": "To screen for diabetes mellitus, a common cause of ED due to vasculopathy and neuropathy. Elevated levels indicate diabetes."
+     "a": "Blood glucose or HbA1c",
+     "b": "Screens for diabetes. Raised fasting glucose or HbA1c supports diabetic neuropathy and vasculopathy as a cause."
     },
     {
      "a": "Lipid profile",
-     "b": "To screen for dyslipidemia, a risk factor for atherosclerosis and vascular ED. Elevated LDL cholesterol and triglycerides are concerning."
+     "b": "Assesses cardiovascular risk. Dyslipidaemia supports atherosclerosis reducing penile arterial inflow."
     },
     {
-     "a": "Serum testosterone (total and free, if available)",
-     "b": "To screen for hypogonadism. Low testosterone levels (typically below 8-12 nmol/L, or local lab reference range) may indicate a hormonal cause. Should be drawn in the morning (7-11 AM) due to diurnal variation. If unavailable, clinical signs of hypogonadism (decreased libido, loss of secondary sexual characteristics) ar"
+     "a": "Morning total testosterone",
+     "b": "Checks for hypogonadism. Low morning testosterone with low libido suggests endocrine cause; repeat to confirm."
     },
     {
-     "a": "Serum prolactin",
-     "b": "To screen for hyperprolactinemia, which can suppress testosterone and cause ED. Elevated levels warrant further investigation for pituitary adenoma."
+     "a": "Prolactin",
+     "b": "Excludes hyperprolactinaemia. Raised prolactin can suppress gonadotropins and lower testosterone."
     },
     {
-     "a": "Thyroid stimulating hormone (TSH)",
-     "b": "To screen for thyroid dysfunction (hypo- or hyperthyroidism), which can affect sexual function. Abnormal TSH levels indicate thyroid disease."
+     "a": "Nocturnal penile tumescence testing",
+     "b": "Distinguishes organic from psychogenic ED. Absent nocturnal erections suggest organic cause; preserved erections suggest psychogenic cause."
     },
     {
-     "a": "Full blood count, renal and liver function tests",
-     "b": "To assess for anemia, chronic kidney disease, or liver disease, which can contribute to ED. Abnormal results suggest systemic illness."
-    },
-    {
-     "a": "Urinalysis",
-     "b": "To screen for urinary tract infections or glycosuria, which might indicate diabetes. Presence of glucose or protein is abnormal."
-    },
-    {
-     "a": "Penile Doppler ultrasound (if available)",
-     "b": "To assess penile blood flow and identify vascular causes of ED (arterial insufficiency or venous leak). Reduced arterial flow or increased venous outflow suggests vascular ED. Often unavailable in low-resource settings; clinical suspicion based on risk factors is key."
-    },
-    {
-     "a": "Nocturnal penile tumescence (NPT) monitoring (if available)",
-     "b": "To differentiate psychogenic from organic ED. Presence of normal nocturnal erections indicates psychogenic ED, while absence suggests an organic cause. Often unavailable."
+     "a": "Penile Doppler ultrasound",
+     "b": "Assesses arterial inflow and venous leakage. Poor peak systolic velocity or rapid flow decline supports vascular ED."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain presentations of ED warrant urgent attention or indicate severe underlying conditions. Complications can arise from the ED itself or its underlying causes.",
+   "h": "Differential diagnosis",
+   "p": "Erectile dysfunction means a man cannot get or keep an erection firm enough for sex. Causes may be vascular, neurogenic, hormonal, drug-related, psychogenic or anatomical.",
    "b": [
-    "Sudden onset ED, especially if associated with neurological symptoms (e.g., weakness, numbness, bladder/bowel dysfunction), suggesting spinal cord or brainstem involvement.",
-    "ED with bilateral buttock claudication, indicating Leriche syndrome (aortoiliac occlusion).",
-    "ED with signs of severe systemic illness (e.g., unexplained weight loss, fever, severe fatigue).",
-    "Priapism (prolonged, painful erection) – a urological emergency that can lead to penile fibrosis and permanent ED.",
-    "Psychological distress, depression, and relationship problems due to ED.",
-    "Failure to conceive (infertility) if ED prevents successful intercourse."
+    "Vascular causes include atherosclerosis, hypertension, diabetes and Leriche syndrome from aortoiliac occlusion.",
+    "Neurogenic causes include spinal cord injury, pelvic surgery, multiple sclerosis and diabetes with autonomic neuropathy.",
+    "Hormonal causes include hypogonadism, hyperprolactinaemia, thyroid disease and adrenal insufficiency.",
+    "Drug causes include antihypertensives, antidepressants, anticholinergics, opiates, sedatives and 5-alpha-reductase inhibitors.",
+    "Psychogenic causes include performance anxiety, depression, stress and relationship problems.",
+    "Anatomical causes include Peyronie disease, priapism sequelae and penile fibrosis."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of ED is individualized and focuses on treating the underlying cause, lifestyle modifications, and symptomatic relief. In low-resource settings, prioritize accessible and affordable interventions.",
+   "h": "Severity and staging",
+   "p": "Severity is graded by how often intercourse is possible and how much distress it causes. No universal staging system exists.",
    "b": [
-    "Lifestyle modifications: Smoking cessation, reduced alcohol intake, regular exercise, weight loss, healthy diet. These improve cardiovascular health and can significantly impact ED.",
-    "Address underlying conditions: Optimize control of diabetes, hypertension, hyperlipidemia. Treat hormonal deficiencies (e.g., testosterone replacement therapy for hypogonadism, if appropriate and monitored).",
-    "Medication review: Discontinue or switch medications known to cause ED if clinically feasible and safe (e.g., certain antihypertensives, antidepressants).",
-    "Psychological counseling: For psychogenic ED, or as an adjunct for organic ED, to address anxiety, stress, and relationship issues. Cognitive Behavioral Therapy (CBT) can be effective.",
-    "Oral phosphodiesterase-5 inhibitors (PDE5i): Sildenafil, Tadalafil. These are first-line pharmacological agents for symptomatic relief, enhancing the effects of nitric oxide to relax penile smooth muscle and increase blood flow. They are contraindicated with nitrates due to risk of severe hypotension. Availability and cost can be barriers.",
-    "Vacuum erection devices (VEDs): Non-pharmacological option, creating negative pressure to draw blood into the penis. Safe and effective, but can be cumbersome.",
-    "Intracavernosal injections (e.g., alprostadil): Direct injection into the penis to induce an erection. More invasive, but effective for those who fail oral therapy. Risk of priapism and penile fibrosis.",
-    "Urethral suppositories (alprostadil): Less invasive than injections, but less effective. Risk of local pain and priapism.",
-    "Penile prostheses (implants): Surgical option for severe, refractory ED. Highly effective but expensive, invasive, and carries surgical risks. Generally not available in low-resource settings."
+    "Mild: erection usually achieved but not always firm enough for intercourse.",
+    "Moderate: erection sometimes achieved but often insufficient for penetration.",
+    "Severe: erection rarely or never achieved and intercourse not possible.",
+    "Assess distress using a validated sexual health questionnaire where available.",
+    "Distinguish organic from psychogenic by nocturnal or morning erections.",
+    "Screen for cardiovascular risk because ED may precede coronary disease."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is essential to assess treatment efficacy, manage side effects, and monitor for progression of underlying conditions. Prevention focuses on managing risk factors for cardiovascular disease and maintaining a healthy lifestyle.",
+   "h": "Management, step by step",
+   "p": "Treat reversible causes first, then offer a phosphodiesterase type 5 inhibitor if appropriate. Counsel the patient and partner together.",
    "b": [
-    "Regular monitoring of blood glucose, lipids, and blood pressure in patients with chronic diseases.",
-    "Counseling on healthy lifestyle choices (diet, exercise, smoking cessation, moderate alcohol intake).",
-    "Screening for and managing depression or anxiety.",
-    "Reviewing medication lists regularly for potential culprits.",
-    "Encouraging open communication with partners regarding sexual health."
+    "Take a full sexual, medical, drug and psychosocial history; examine penis, testes, pulses and nervous system.",
+    "Check fasting glucose, lipid profile, testosterone and prolactin where available.",
+    "Stop or substitute offending drugs only after specialist review.",
+    "Treat diabetes, hypertension, dyslipidaemia, obesity, smoking and alcohol use.",
+    "Offer a phosphodiesterase type 5 inhibitor if no contraindication and counsel on use.",
+    "Refer for vacuum device, intra-urethral therapy, injection therapy or surgery if tablets fail."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "It's important to distinguish erectile dysfunction from other sexual dysfunctions, as their causes and management differ.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Phosphodiesterase type 5 inhibitors increase penile blood flow by enhancing nitric oxide signalling. They require sexual arousal to work.",
    "b": [
-    "Decreased libido (low sex drive): This is a lack of desire for sexual activity, which can lead to ED but is a distinct problem. ED is the inability to achieve/maintain an erection, regardless of desire.",
-    "Ejaculatory disorders (e.g., premature ejaculation, delayed ejaculation, anejaculation): These relate to the timing or ability to ejaculate, not the ability to achieve an erection.",
-    "Anorgasmia: The inability to achieve orgasm, which can occur even with a firm erection and successful ejaculation."
+    "Sildenafil: inhibits phosphodiesterase type 5, raises cyclic GMP in corpus cavernosum smooth muscle.",
+    "Absorbed orally, metabolised by liver cytochrome P450, eliminated mainly in faeces.",
+    "Headache, flushing, dyspepsia, nasal congestion and transient visual blue tinge.",
+    "Contraindicated with nitrates and in severe unstable cardiovascular disease.",
+    "Avoid with alpha-blockers unless blood pressure is stable; monitor hypotension.",
+    "Do not use in recent myocardial infarction, stroke or severe liver disease without specialist advice."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain clinical findings or test results can be misinterpreted, leading to an incorrect diagnosis or management plan for ED.",
+   "h": "Complications and red flags",
+   "p": "Erectile dysfunction means a man cannot get or keep an erection firm enough for sex. It can signal serious blood vessel disease and affect mental health and relationships.",
    "b": [
-    "Normal morning erections: While often suggesting psychogenic ED, some men with organic ED can still have occasional morning erections, especially in early stages.",
-    "Normal testosterone levels: ED can occur even with normal testosterone, as other factors like vascular health or neurological function are crucial.",
-    "Patient denial or embarrassment: Patients may downplay symptoms or attribute them to stress, delaying diagnosis of an organic cause.",
-    "Over-reliance on single test results: ED is multifactorial; a comprehensive assessment is needed, not just one lab value."
+    "Sudden onset after pelvic trauma may indicate arterial injury and needs urgent vascular assessment.",
+    "New ED with chest pain or exertional dyspnoea may be an early sign of coronary artery disease.",
+    "Persistent ED with bilateral buttock claudication suggests Leriche syndrome from aortoiliac occlusion.",
+    "ED with loss of libido, body hair and fatigue may indicate hypogonadism or adrenal insufficiency.",
+    "ED with urinary retention, constipation or saddle numbness may indicate cauda equina or sacral cord compression.",
+    "Longstanding ED can cause anxiety, depression, avoidance of intimacy and relationship breakdown."
+   ],
+   "t": [
+    {
+     "a": "Ankle-brachial index",
+     "b": "Compares ankle and arm systolic pressures; low value supports peripheral arterial disease as a cause of ED."
+    },
+    {
+     "a": "Morning testosterone",
+     "b": "Low total testosterone with symptoms supports hypogonadism; repeat before treatment."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "ED management must be adapted to age, comorbidities and medication use, especially in low-resource settings.",
+   "b": [
+    "Older men: ED is more common but not inevitable; assess cardiovascular risk before any treatment.",
+    "Kidney disease: ED is frequent due to vascular, nerve and hormonal effects; review dialysis timing and drugs.",
+    "Liver disease: ED may occur with cirrhosis and hypogonadism; avoid medicines that worsen liver injury.",
+    "HIV: ED may result from infection, antiretroviral effects, depression or hypogonadism; review medication.",
+    "Pregnancy, breastfeeding, newborns and children: ED does not apply because these groups are not adult males seeking erections."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most ED improves when underlying causes are controlled, though some causes need long-term treatment.",
+   "b": [
+    "Primary prevention: stop smoking, limit alcohol, exercise regularly and control blood pressure, blood sugar and lipids.",
+    "Secondary prevention: treat diabetes, hypertension and dyslipidaemia early to protect erection nerves and arteries.",
+    "Tertiary prevention: offer counselling, review medicines causing ED and support return to sexual activity.",
+    "Vaccination: no vaccine prevents ED; routine immunisations prevent infections that may indirectly affect health.",
+    "Screening: ask men with cardiovascular disease, diabetes or depression about sexual function at routine visits.",
+    "Public health: reduce tobacco and harmful alcohol use, improve diabetes care and reduce stigma around sexual health."
+   ],
+   "t": [
+    {
+     "a": "Follow-up review",
+     "b": "Checks whether erections improve after treating the cause and whether treatment is tolerated."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of erectile dysfunction, especially if accompanied by numbness, weakness, or bladder/bowel problems.",
-  "Erectile dysfunction associated with severe pain in the legs during walking (claudication).",
-  "Priapism (a painful erection lasting more than 4 hours)."
+  "Sudden complete loss of erections after trauma",
+  "Chest pain or fainting during sexual activity",
+  "Severe penile pain with curvature",
+  "Erection lasting more than four hours",
+  "Sudden vision or hearing loss",
+  "New neurological weakness or urinary retention",
+  "Thoughts of self-harm related to sexual health"
  ],
  "faq": [
   {
-   "q": "Can stress cause erectile dysfunction?",
-   "a": "Yes, psychological factors like stress, anxiety, depression, and relationship issues are common causes of erectile dysfunction, particularly in younger men."
+   "q": "What is erectile dysfunction?",
+   "a": "The consistent inability to achieve or maintain an erection sufficient for satisfactory sexual intercourse."
   },
   {
-   "q": "Are there natural remedies for erectile dysfunction?",
-   "a": "While some herbal remedies are marketed for ED, their efficacy is often unproven and they can have dangerous interactions with other medications. Lifestyle changes like diet, exercise, and quitting smoking are natural and effective."
+   "q": "Can medicines cause erectile dysfunction?",
+   "a": "Yes. Antidepressants, antihypertensives, diuretics, alpha-blockers, 5-alpha-reductase inhibitors, anticholinergics, opiates and sedatives can contribute."
   },
   {
-   "q": "Is erectile dysfunction always a sign of a serious underlying disease?",
-   "a": "Not always, but it can be. ED is often an early warning sign of cardiovascular disease, diabetes, or neurological conditions, so it's important to get it checked by a clinician."
+   "q": "Should I stop a suspected medicine?",
+   "a": "No. Discuss with the prescriber before stopping any regular medication."
+  },
+  {
+   "q": "What lifestyle factors matter?",
+   "a": "Smoking, harmful alcohol use, physical inactivity, obesity and poorly controlled diabetes or hypertension increase risk."
+  },
+  {
+   "q": "Is erectile dysfunction only physical?",
+   "a": "No. Stress, anxiety, depression and relationship problems are common contributors and often coexist with physical causes."
+  },
+  {
+   "q": "When is specialist care needed?",
+   "a": "When initial measures fail, when hormonal or neurological disease is suspected, or when an erection lasts more than four hours."
   }
  ],
  "exam": [
-  "A 55-year-old man presents with a 6-month history of difficulty maintaining erections. He also reports bilateral buttock and thigh pain when walking more than 100 meters, which resolves with rest. What is your primary differential diagnosis for his ED, and what specific physical examination findings would you look for? — Leriche syndrome (aortoiliac occlusion). Look for absent or diminished femoral, popliteal, and pedal pulses, bruits over the aorta or iliac arteries, and sig",
-  "You are seeing a 30-year-old man with new-onset ED. He denies any chronic medical conditions or regular medications. What is the most likely cause in this age group, and what initial investigations would you prioritize in a low-resource setting? — Most likely psychogenic ED. Prioritize a detailed history (stressors, relationship issues, morning erections), physical exam (ruling out obvious organic causes), and basic blood tests like fasting glucose and testosterone if availab",
-  "A patient with known hypertension and diabetes is complaining of ED. He is currently on hydrochlorothiazide and metformin. What is your initial management approach, considering potential medication side effects? — First, optimize control of his hypertension and diabetes. Review his medications; hydrochlorothiazide can cause ED. Consider switching to an antihypertensive less likely to cause ED (e.g., ACE inhibitor or ARB) if blood pressure control allows, and discuss lifestyle",
-  "A 60-year-old man with ED has a morning serum testosterone level of 6 nmol/L (normal range 8-30 nmol/L). What further investigations are warranted, and what are the implications for management? — Repeat morning testosterone, and if still low, check LH, FSH, and prolactin to differentiate primary from secondary hypogonadism. If confirmed hypogonadism, consider testosterone replacement therapy, but carefully assess for contraindications (e.g., prostate cancer) and monitor close",
-  "You are counseling a patient about starting sildenafil for ED. What are the key contraindications and important patient education points you must cover? — Contraindications: Concomitant use of nitrates (risk of severe hypotension), severe cardiovascular disease, recent stroke or MI. Education: Take 30-60 minutes before sexual activity, avoid heavy meals, potential side effects (headache, flushing, visual disturbances), seek urgent medical attention for priapism (erection last",
-  "A patient with ED reports that he still experiences morning erections but struggles to maintain an erection during intercourse. What does the presence of morning erections suggest about the etiology of his ED? — The presence of morning erections strongly suggests a psychogenic component to his ED, as it indicates that the physiological capacity for erection is intact. However, organic causes cannot be entirely ruled out, and a comprehensive assessment is still needed.",
-  "Describe the mechanism by which diabetes mellitus contributes to erectile dysfunction. — Diabetes causes ED primarily through two mechanisms: microvascular damage (diabetic vasculopathy) leading to impaired blood flow to the penis, and diabetic neuropathy affecting the autonomic nerves responsible for penile erection. It can also contribute to hormonal imbalances and psychological stress."
+  "How would you take a focused history in a man with erectile dysfunction? — Onset, duration, situational variability, morning and nocturnal erections, libido, ejaculation, psychosocial stressors, relationship issues, medication use, smoking, alcohol, diabetes, hypertension, cardiovascular symptoms, pelvic trauma or surgery",
+  "What distinguishes psychogenic from organic erectile dysfunction? — Psychogenic: sudden onset, situational, preserved morning and nocturnal erections, normal libido; Organic: gradual onset, loss of morning and nocturnal erections, often with systemic disease",
+  "Which physical examination findings are relevant? — Penile anatomy including Peyronie plaque, testicular size and consistency, secondary sexual characteristics, peripheral pulses, blood pressure, neurological examination of lower limbs and saddle area",
+  "What initial investigations are appropriate in a low-resource setting? — Fasting blood glucose or random glucose, HbA1c if available, lipid profile, serum creatinine, blood pressure measurement, testosterone level if laboratory access exists",
+  "When should serum testosterone be measured? — When there is reduced libido, loss of morning erections, infertility, osteoporosis, or clinical signs of hypogonadism such as small testes or reduced body hair",
+  "How does Leriche syndrome present and why screen for impotence? — Aortoiliac occlusion causes claudication in buttocks and thighs, diminished femoral pulses, and erectile dysfunction; screening identifies vascular disease",
+  "Which medicines commonly contribute to erectile dysfunction and should be reviewed? — Antidepressants, antihypertensives including diuretics and beta-blockers, alpha-blockers, 5-alpha-reductase inhibitors, anticholinergics, opiates and sedatives",
+  "Why are nitrates important in management? — Nitrates are contraindicated with phosphodiesterase type 5 inhibitors because the combination can cause severe hypotension",
+  "What are first-line non-drug measures? — Smoking cessation, reducing harmful alcohol use, regular physical activity, weight management, control of diabetes and hypertension, treatment of depression or anxiety",
+  "How would you manage a patient with an erection lasting more than four hours? — Treat as priapism, an emergency requiring urgent medical care to prevent permanent tissue damage",
+  "What is the role of counselling? — Address performance anxiety, depression, relationship conflict and psychogenic contributors, ideally with the partner involved when appropriate",
+  "When should referral to urology or endocrinology be considered? — Failure of primary care management, suspected hormonal deficiency, penile deformity, neurological disease, or need for second-line therapies"
+ ],
+ "mcqs": [
+  {
+   "q": "A 58-year-old man reports inability to achieve erections for six months. He has normal libido, morning erections, and no pain. Which mechanism is most likely?",
+   "o": [
+    "Vascular insufficiency",
+    "Neurogenic dysfunction",
+    "Psychogenic cause",
+    "Hormonal deficiency",
+    "Drug-induced effect"
+   ],
+   "a": 2,
+   "e": "Preserved libido and nocturnal/morning erections indicate intact vascular, neural, and hormonal pathways, pointing to psychogenic ED. Vascular, neurogenic, hormonal, and drug causes usually impair nocturnal erections or libido."
+  },
+  {
+   "q": "A 45-year-old man with ED has bilateral buttock claudication and absent femoral pulses. Which condition should be screened for?",
+   "o": [
+    "Leriche syndrome",
+    "Peyronie disease",
+    "Prostate cancer",
+    "Testicular torsion",
+    "Varicocele"
+   ],
+   "a": 0,
+   "e": "Buttock claudication with absent femoral pulses indicates aortoiliac occlusion, known as Leriche syndrome, which can cause ED through reduced pelvic arterial flow. The other options do not cause claudication or absent femoral pulses."
+  },
+  {
+   "q": "A man with ED also has fatigue, hyperpigmentation, salt craving, and loss of pubic hair. Which deficiency best explains this?",
+   "o": [
+    "ACTH deficiency",
+    "Thyroid-stimulating hormone deficiency",
+    "Growth hormone deficiency",
+    "Prolactin excess",
+    "Testosterone excess"
+   ],
+   "a": 0,
+   "e": "ACTH deficiency causes secondary adrenal insufficiency with fatigue, hyperpigmentation, salt craving, and reduced libido or ED. The other deficiencies do not produce this combination."
+  },
+  {
+   "q": "A man with spinal cord injury has ED, urinary urgency, and constipation. Which pathway is involved?",
+   "o": [
+    "Sacral autonomic fibres",
+    "Somatic pudendal nerve only",
+    "Hypothalamic-pituitary axis",
+    "Corporal smooth muscle only",
+    "Penile skin sensation only"
+   ],
+   "a": 0,
+   "e": "Sacral autonomic fibres on the ventral cord control bladder, bowel, and erectile function; cord injury disrupts them, causing neurogenic bladder, constipation, and ED. Somatic or hormonal pathways alone do not explain all three."
+  },
+  {
+   "q": "A 50-year-old man with ED takes an antihypertensive. Which drug class is most associated with ED?",
+   "o": [
+    "Thiazide diuretics",
+    "ACE inhibitors",
+    "Calcium-channel blockers",
+    "Direct vasodilators",
+    "Beta-blockers"
+   ],
+   "a": 4,
+   "e": "Beta-blockers are classically associated with ED among antihypertensives. ACE inhibitors, calcium-channel blockers, and direct vasodilators have less consistent association; thiazides may contribute but are less classic."
+  },
+  {
+   "q": "A 62-year-old man with diabetes and ED has absent nocturnal erections on testing. What does this finding indicate?",
+   "o": [
+    "Organic cause",
+    "Purely psychogenic cause",
+    "Normal finding",
+    "Hormonal excess",
+    "Psychological performance anxiety"
+   ],
+   "a": 0,
+   "e": "Absent nocturnal erections suggests an organic mechanism such as vascular, neurogenic, or hormonal disease. Psychogenic ED usually preserves nocturnal erections. It is not normal and does not indicate hormonal excess."
+  },
+  {
+   "q": "A 58-year-old man with hypertension and diabetes reports inability to achieve erections for six months. Morning erections are absent. Which is the most appropriate initial management step?",
+   "o": [
+    "Prescribe a phosphodiesterase-5 inhibitor",
+    "Check fasting blood glucose and HbA1c",
+    "Refer for penile implant surgery",
+    "Advise testosterone replacement",
+    "Perform nocturnal penile tumescence testing"
+   ],
+   "a": 1,
+   "e": "Optimise glycaemic control and review cardiovascular risk before specific ED therapy; absent morning erections suggest organic rather than psychogenic cause."
+  },
+  {
+   "q": "A 45-year-old man with ED takes a nitrate for stable angina. Which oral ED drug class must be avoided?",
+   "o": [
+    "Phosphodiesterase-5 inhibitors",
+    "Testosterone",
+    "Alprostadil",
+    "Vacuum device",
+    "Penile prosthesis"
+   ],
+   "a": 0,
+   "e": "Nitrates plus phosphodiesterase-5 inhibitors can cause severe hypotension; other options do not have this interaction."
+  },
+  {
+   "q": "A 62-year-old man develops a rigid, painful erection lasting five hours after intracavernosal therapy. What is the key complication?",
+   "o": [
+    "Priapism",
+    "Penile fibrosis",
+    "Urethral stricture",
+    "Testicular torsion",
+    "Epididymitis"
+   ],
+   "a": 0,
+   "e": "Prolonged erection is priapism and risks ischemic corporal damage; urgent decompression is required."
+  },
+  {
+   "q": "A 30-year-old man with spinal cord injury at T6 has ED with preserved libido and normal morning erections. Which mechanism is most likely?",
+   "o": [
+    "Psychogenic",
+    "Vascular",
+    "Neurogenic",
+    "Hormonal",
+    "Anatomical"
+   ],
+   "a": 2,
+   "e": "Spinal cord injury interrupts autonomic pathways mediating erection while libido and morning erections may remain intact."
+  },
+  {
+   "q": "A 50-year-old man with ED has bilateral buttock claudication and absent femoral pulses. Which vascular syndrome should be suspected?",
+   "o": [
+    "Leriche syndrome",
+    "Peyronie disease",
+    "Varicocele",
+    "Testicular torsion",
+    "Prostatitis"
+   ],
+   "a": 0,
+   "e": "Aortoiliac occlusion causes buttock claudication, absent femoral pulses and ED; Peyronie causes penile curvature, not claudication."
+  },
+  {
+   "q": "A 40-year-old man with ED and low libido has early morning erections and normal nocturnal tumescence. What is the likely dominant cause?",
+   "o": [
+    "Psychogenic",
+    "Vascular",
+    "Neurogenic",
+    "Endocrine",
+    "Drug-induced"
+   ],
+   "a": 0,
+   "e": "Preserved nocturnal erections indicate intact vascular and neurologic function, pointing to psychogenic ED."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define erectile dysfunction and list four common causes in a low-resource hospital setting.",
+   "marks": 5,
+   "answer": "Erectile dysfunction is the consistent inability to achieve or maintain an erection sufficient for satisfactory sexual intercourse. Four common causes are diabetes mellitus, hypertension, depression or anxiety, and medication side effects such as antihypertensives or antidepressants."
+  },
+  {
+   "q": "A 58-year-old man with diabetes reports erectile dysfunction. Name two vascular mechanisms and two endocrine causes.",
+   "marks": 5,
+   "answer": "Vascular mechanisms include endothelial dysfunction reducing arterial inflow and occlusive arterial disease limiting blood delivery. Endocrine causes include hypogonadism with low testosterone and hyperprolactinaemia suppressing sexual function."
+  },
+  {
+   "q": "Describe three key elements of the focused history for a man presenting with erectile dysfunction.",
+   "marks": 5,
+   "answer": "Ask about onset, duration and whether erections occur during sleep or morning. Assess libido, ejaculation and orgasm. Review medications, alcohol, smoking, diabetes, hypertension, pelvic surgery and psychosocial stressors."
+  },
+  {
+   "q": "Outline the initial bedside and clinic investigations appropriate in a district hospital.",
+   "marks": 5,
+   "answer": "Measure blood pressure and body mass index. Inspect the penis and testes and check peripheral pulses. Test blood glucose and urine for glucose or protein. Measure prolactin and testosterone if available. Assess depression with a simple mood screen."
+  },
+  {
+   "q": "A 45-year-old man has erectile dysfunction after a pelvic fracture. Explain the likely mechanism and two management options.",
+   "marks": 5,
+   "answer": "Pelvic trauma can damage the cavernous nerves or arteries, causing neurogenic or vasculogenic erectile dysfunction. Management options include counselling and phosphodiesterase type five inhibitors if appropriate, or referral for vacuum device or surgical assessment."
+  },
+  {
+   "q": "List three lifestyle modifications that may improve erectile function.",
+   "marks": 5,
+   "answer": "Stop smoking, reduce alcohol intake, and increase regular physical activity. Optimise control of diabetes and hypertension and achieve a healthy weight where applicable."
+  },
+  {
+   "q": "Name two psychological features that suggest psychogenic erectile dysfunction.",
+   "marks": 5,
+   "answer": "Sudden onset in a situational context and preserved nocturnal or morning erections suggest psychogenic erectile dysfunction. Performance anxiety and relationship conflict are also supportive features."
+  },
+  {
+   "q": "When should a patient with erectile dysfunction be referred to a specialist centre?",
+   "marks": 5,
+   "answer": "Refer when first-line treatment fails, when hormonal deficiency is confirmed, when penile deformity or priapism is present, or when surgical options such as implants or vascular reconstruction are being considered."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss erectile dysfunction under the headings causes, mechanism, clinical features, investigations, management and complications in a low-resource hospital setting.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Erectile dysfunction has vascular, endocrine, neurological, psychological, drug-related and anatomical causes. Common vascular causes include atherosclerosis, hypertension and diabetes. Endocrine causes include hypogonadism and hyperprolactinaemia. Neurological causes include spinal cord injury, stroke, multiple sclerosis and pelvic surgery. Psychological causes include depression, anxiety and relationship conflict. Medications such as antihypertensives, antidepressants, antipsychotics, opioids and sedatives may contribute. In low-resource settings, poorly controlled diabetes and hypertension are especially important. **Mechanism (4 marks)** Sexual stimulation releases nitric oxide from endothelial and nerve cells in the corpus cavernosum. Nitric oxide increases cyclic guanosine monophosphate, causing smooth muscle relaxation and arterial dilatation. Blood fills the sinusoidal spaces while venous outflow is compressed by the expanding tunica albuginea, producing rigidity. Any disorder that reduces nerve signalling, arterial inflow, smooth muscle response or venous occlusion can prevent or impair erection. **Clinical features (4 marks)** The patient reports persistent difficulty achieving or maintaining an erection sufficient for satisfactory intercourse. Assess onset, duration, situational pattern, libido, ejaculation, orgasm and morning or nocturnal erections. Preserved nocturnal or morning erections suggest psychogenic dysfunction. Absence suggests organic disease. Examine the penis, testes, peripheral pulses and neurological function in the lower limbs and saddle area. Look for signs of diabetes, hypertension, hypogonadism and Peyronie disease. **Investigations (4 marks)** Measure blood pressure and body mass index. Test fasting or random blood glucose and urine for glucose and protein. Measure lipid profile where available. Check prolactin and morning testosterone if laboratory services exist. Assess depression and anxiety with a simple validated questionnaire. Nocturnal penile tumescence testing and penile Doppler ultrasound are specialist investigations and are often unavailable in district hospitals. **Management (4 marks)** Treat underlying diabetes, hypertension, dyslipidaemia and hormonal deficiency. Advise smoking cessation, reduced alcohol intake, regular exercise and weight control. Review and adjust contributing medications where possible. Offer counselling for psychological or relationship causes. Phosphodiesterase type five inhibitors are first-line pharmacotherapy where available and not contraindicated, particularly with nitrates. Vacuum devices, intraurethral or intracavernosal therapy, and penile implants require specialist referral. **Complications (4 marks)** Untreated erectile dysfunction can cause persistent relationship conflict, loss of self-esteem, depression and anxiety. It may contribute to male factor infertility by preventing intercourse. It can also be an early marker of silent cardiovascular disease, including coronary artery disease and stroke. Delayed assessment may therefore miss an opportunity to reduce serious vascular risk."
+  }
  ],
  "related": [
+  "Cardiovascular risk assessment",
+  "Diabetes mellitus",
   "Hypogonadism",
-  "Diabetes Mellitus",
   "Hypertension",
-  "Peripheral Vascular Disease",
+  "Depression",
   "Priapism",
-  "Male Infertility",
-  "Sexual Dysfunction"
+  "Peyronie disease",
+  "Peripheral vascular disease"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-15",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

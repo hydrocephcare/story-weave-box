@@ -1,178 +1,485 @@
 {
  "medical": true,
+ "clinicalScope": "Pulmonary stenosis in children, a congenital narrowing of the pulmonary valve or right ventricular outflow tract that obstructs blood flow from the right ventricle to the lungs.",
  "title": "Pulmonary Stenosis in Paediatrics",
  "subject": "Paediatrics",
- "summary": "Pulmonary stenosis is a narrowing of the pulmonary valve or outflow tract, obstructing blood flow from the right ventricle to the pulmonary artery. It is a common congenital heart defect, often presenting with a characteristic murmur. Severity dictates clinical presentation and management.",
+ "summary": "Pulmonary stenosis means the pulmonary valve or outflow tract is narrowed, so the right ventricle must pump harder to send blood to the lungs. Mild cases may cause no symptoms, while severe cases cause breathlessness, poor feeding and failure to thrive. It is usually present from birth and is managed by observation, balloon valvuloplasty or surgery depending on severity.",
  "aka": [
-  "Pulmonic Stenosis"
+  "Valvar pulmonary stenosis",
+  "Infundibular pulmonary stenosis",
+  "Right ventricular outflow tract obstruction"
+ ],
+ "glance": [
+  {
+   "a": "Defect",
+   "b": "Narrowed pulmonary valve or outflow tract"
+  },
+  {
+   "a": "Key sign",
+   "b": "Ejection systolic murmur at left upper sternal border"
+  },
+  {
+   "a": "Key test",
+   "b": "Echocardiogram showing gradient and valve anatomy"
+  },
+  {
+   "a": "Treatment",
+   "b": "Balloon valvuloplasty for significant stenosis"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Pulmonary stenosis is an obstruction to blood flow from the right ventricle to the pulmonary artery. This obstruction can occur at the valve (valvular PS), below the valve (subvalvular PS), or above the valve (supravalvular PS). Valvular PS is the most common type. The diagnosis is primarily made by clinical examination and confirmed by echocardiography.",
+   "h": "Definition and classification",
+   "p": "Pulmonary stenosis is a congenital narrowing of the pulmonary valve or right ventricular outflow tract that obstructs blood flow from the right ventricle to the pulmonary artery. Severity depends on the pressure gradient across the obstruction.",
    "b": [
-    "Valvular PS: Most common, narrowing at the pulmonary valve leaflets.",
-    "Subvalvular PS: Obstruction below the valve, often due to muscular hypertrophy.",
-    "Supravalvular PS: Narrowing above the valve, in the main pulmonary artery or its branches."
+    "Valvar stenosis: fused or thickened pulmonary valve leaflets at the valve itself.",
+    "Subvalvular stenosis: narrowing below the valve in the right ventricular outflow tract.",
+    "Supravalvular stenosis: narrowing above the valve in the pulmonary artery trunk.",
+    "Critical stenosis: severe obstruction in the newborn with duct-dependent pulmonary blood flow.",
+    "Mild stenosis: low gradient, usually asymptomatic and found on routine examination.",
+    "Severe stenosis: high gradient causing right ventricular hypertrophy and symptoms."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The severity of pulmonary stenosis is determined by the pressure gradient across the obstruction and the degree of right ventricular hypertrophy. This classification guides management decisions.",
+   "h": "Epidemiology",
+   "p": "Pulmonary stenosis is one of the more common congenital heart defects in children and occurs worldwide. Exact figures for Kenya and East Africa are not reliably available.",
    "b": [
-    "Mild PS: Peak gradient less than 30 mmHg. Usually asymptomatic, good prognosis.",
-    "Moderate PS: Peak gradient 30-50 mmHg. May have mild symptoms, requires monitoring.",
-    "Severe PS: Peak gradient greater than 50 mmHg. Often symptomatic, increased risk of complications, requires intervention.",
-    "Critical PS: Presents in neonates with severe cyanosis and duct-dependent pulmonary circulation."
+    "Occurs in infants and children, often detected after a murmur is heard at a clinic visit.",
+    "More likely to be noticed late where antenatal ultrasound and echocardiography are unavailable.",
+    "Seen in both boys and girls without a strong sex preference.",
+    "Presents later in low-resource settings because mild cases are asymptomatic.",
+    "Associated with other congenital heart defects such as ventricular septal defect.",
+    "No person-to-person spread; it is a structural birth defect."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Pulmonary stenosis is predominantly a congenital heart defect, often isolated but can be part of more complex syndromes. Acquired causes are rare in children.",
+   "h": "Aetiology and risk factors",
+   "p": "Most cases arise from abnormal cardiac development during early pregnancy with no clear external cause. Genetic syndromes and maternal factors can increase risk.",
    "b": [
-    "Congenital: Most common cause, often isolated malformation of the pulmonary valve leaflets (dysplastic, bicuspid, or fused).",
-    "Associated with syndromes: Noonan syndrome, Alagille syndrome, Tetralogy of Fallot (PS is one of the four features: VSD, pulmonary stenosis, overriding aorta, right ventricular hypertrophy).",
-    "Rheumatic heart disease: Very rare cause of acquired pulmonary stenosis, typically affecting the mitral and aortic valves more commonly."
+    "Isolated congenital malformation of the pulmonary valve in most children.",
+    "Associated with Noonan syndrome, which often includes pulmonary valve dysplasia.",
+    "Maternal diabetes may increase the risk of congenital heart defects.",
+    "Rubella infection in early pregnancy can cause congenital heart disease.",
+    "Rarely associated with Williams syndrome or other chromosomal abnormalities.",
+    "Family history of congenital heart disease slightly increases recurrence risk."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The presentation of pulmonary stenosis varies significantly with its severity. Mild cases may be asymptomatic and discovered incidentally, while severe cases can present with significant symptoms.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The pulmonary valve or outflow tract fails to form normally, creating a fixed obstruction to right ventricular ejection. The right ventricle hypertrophies to overcome the raised afterload.",
    "b": [
-    "Asymptomatic: Often in mild to moderate cases, discovered during routine examination.",
-    "Fatigue and dyspnoea on exertion: Due to reduced cardiac output and right ventricular strain.",
-    "Cyanosis: In severe or critical PS, especially in neonates, due to right-to-left shunting through a patent foramen ovale or VSD.",
-    "Syncope or chest pain: Rare, but can occur with severe right ventricular outflow obstruction.",
-    "Ejection systolic murmur: Heard best at the left upper sternal border, often harsh and loud.",
-    "Thrill: Palpable at the left upper sternal border in moderate to severe cases.",
-    "Right ventricular heave: Palpable in severe PS due to right ventricular hypertrophy.",
-    "Prominent 'a' waves in jugular venous pulse: Indicative of increased right atrial pressure due to right ventricular outflow obstruction.",
-    "Wide splitting of the second heart sound: Due to delayed pulmonary valve closure from prolonged right ventricular ejection."
+    "Narrowed valve increases resistance to blood leaving the right ventricle.",
+    "Right ventricular systolic pressure rises to maintain cardiac output.",
+    "Chronic pressure overload causes right ventricular hypertrophy on echocardiogram.",
+    "Post-stenotic dilatation of the pulmonary artery may occur distal to the valve.",
+    "Severe obstruction reduces pulmonary blood flow and exercise tolerance.",
+    "Right ventricular failure may develop late if the obstruction is untreated."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the diagnosis, assess severity, and identify associated anomalies. Availability of advanced imaging may vary in low-resource settings, making clinical examination and basic tests crucial.",
+   "h": "Pathology and organ changes",
+   "p": "Pulmonary stenosis is narrowing of the pulmonary valve or right ventricular outflow tract, blocking blood flow from the right ventricle to the lungs. The right ventricle thickens as it pumps against higher pressure.",
+   "b": [
+    "Gross: thickened, fused pulmonary valve leaflets with a narrowed central opening; right ventricular wall is thickened.",
+    "Microscopic: valve leaflet fibrosis and commissural fusion; right ventricular myocyte hypertrophy without chamber dilation early on.",
+    "Organs affected: pulmonary valve, right ventricular outflow tract, right ventricle, pulmonary artery.",
+    "Pressure overload causes right ventricular hypertrophy; severe stenosis reduces pulmonary blood flow.",
+    "Post-stenotic dilatation of the main pulmonary artery may occur downstream of the valve.",
+    "Right atrial enlargement can develop if right ventricular failure progresses."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Many children have no symptoms when stenosis is mild. Severe stenosis causes reduced exercise tolerance, fainting, and signs of right heart failure.",
+   "b": [
+    "Mild stenosis: usually asymptomatic, found because of a heart murmur.",
+    "Moderate to severe: exertional dyspnoea, fatigue, chest pain, or syncope during activity.",
+    "Infants with critical stenosis: poor feeding, sweating with feeds, breathlessness, and failure to thrive.",
+    "Right heart failure: raised jugular venous pressure, hepatomegaly, peripheral oedema, and ascites.",
+    "Cyanosis is uncommon unless an associated shunt allows right-to-left blood flow.",
+    "Growth retardation may occur in severe, long-standing cases."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about exercise intolerance, fainting, chest pain, feeding difficulty, and poor growth. Examine for signs of right ventricular pressure overload and failure.",
+   "b": [
+    "Palpation: systolic thrill at the left upper sternal border, often with a right ventricular heave.",
+    "Auscultation: ejection systolic murmur at the left upper sternal border, crescendo-decrescendo, radiating to the back and neck.",
+    "Murmur becomes softer with standing or Valsalva and louder with squatting or handgrip.",
+    "A2 may be soft or single; an ejection click may be heard in valvar stenosis.",
+    "Fourth heart sound and gallop suggest reduced right ventricular compliance or failure.",
+    "Look for clubbing only if cyanosis or associated right-to-left shunt is present."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "ECG and chest X-ray support the diagnosis; echocardiography confirms severity and guides management.",
+   "b": [
+    "ECG shows right ventricular hypertrophy with right axis deviation and tall R wave in V1.",
+    "Chest X-ray may show reduced pulmonary vascularity and post-stenotic dilatation of the pulmonary artery.",
+    "Echocardiography is the key test; it locates the stenosis and estimates gradient and valve area.",
+    "Peak gradient below 40 mmHg is mild; 40 to 64 mmHg is moderate; 64 mmHg or more is severe.",
+    "Cardiac catheterisation confirms gradient and anatomy before balloon valvuloplasty or surgery.",
+    "Oxygen saturation is usually normal unless a right-to-left shunt is present."
+   ],
    "t": [
     {
-     "a": "Clinical examination (auscultation, palpation)",
-     "b": "Does the child have a heart murmur or signs of right heart strain? A loud, harsh ejection systolic murmur at the left upper sternal border with a palpable thrill and wide splitting of S2 suggests pulmonary stenosis. An inaudible pulmonary closure sound (P2) suggests severe PS."
+     "a": "ECG",
+     "b": "Answers: is there right ventricular hypertrophy? Right axis deviation, tall R wave in V1, and right atrial enlargement suggest pressure overload."
     },
     {
-     "a": "Electrocardiogram (ECG)",
-     "b": "Is there evidence of right ventricular hypertrophy (RVH) or right atrial enlargement? RVH suggests significant right ventricular pressure overload. In low-resource settings, this is a readily available and important screening tool."
+     "a": "Chest X-ray",
+     "b": "Answers: is the heart enlarged and is pulmonary blood flow reduced? Boot-shaped heart, prominent right ventricle, reduced pulmonary markings, post-stenotic dilatation."
     },
     {
-     "a": "Chest X-ray (CXR)",
-     "b": "Are there signs of cardiomegaly, pulmonary artery dilatation, or decreased pulmonary vascular markings? Post-stenotic dilatation of the main pulmonary artery is common. Decreased pulmonary vascularity suggests severe obstruction. This is often available when echocardiography is not."
+     "a": "Echocardiography",
+     "b": "Answers: where is the narrowing and how severe? Measures peak gradient and valve area; estimates right ventricular pressure and assesses associated defects."
     },
     {
-     "a": "Echocardiography (ECHO)",
-     "b": "What is the anatomy of the pulmonary valve and outflow tract, and what is the pressure gradient? This is the definitive diagnostic test, providing detailed anatomical and functional assessment, including severity grading. If unavailable, clinical assessment, ECG, and CXR guide initial management and referral."
-    },
-    {
-     "a": "Cardiac catheterization",
-     "b": "What is the precise pressure gradient across the pulmonary valve and can it be treated interventionally? Used for accurate pressure measurement and often for balloon valvuloplasty in severe cases. This is an invasive procedure and less commonly available in low-resource settings."
+     "a": "Cardiac catheterisation",
+     "b": "Answers: is intervention needed? Directly measures right ventricular-to-pulmonary artery gradient and pulmonary artery pressure; gradient 64 mmHg or more indicates severe stenosis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Recognising red flags is crucial for timely intervention and preventing severe complications, especially in children with moderate to severe pulmonary stenosis.",
+   "h": "Differential diagnosis",
+   "p": "Pulmonary stenosis means narrowing at or near the pulmonary valve, blocking blood flow from the right ventricle to the lungs. It is a congenital heart lesion and must be separated from other causes of a right-sided ejection murmur or cyanosis.",
    "b": [
-    "Progressive cyanosis: Especially in neonates, indicating critical PS and duct-dependent circulation.",
-    "Signs of right heart failure: Hepatomegaly, peripheral oedema, ascites, suggesting severe right ventricular strain.",
-    "Syncope or chest pain: Warning signs of severe outflow obstruction and myocardial ischaemia.",
-    "Sudden deterioration: May indicate acute right heart failure or arrhythmias.",
-    "Paradoxical embolism: Risk in cyanotic patients with a patent foramen ovale, especially with dehydration.",
-    "Infective endocarditis: Risk in unrepaired cyanotic heart disease, requiring prophylaxis in certain situations."
+    "Innocent murmur: soft, no thrill, normal pulses and oxygen saturation, no symptoms.",
+    "Atrial septal defect: fixed split second heart sound with pulmonary flow murmur, no ejection click.",
+    "Tetralogy of Fallot: pulmonary stenosis plus ventricular septal defect, overriding aorta and right ventricular hypertrophy.",
+    "Peripheral pulmonary stenosis: common in newborns, murmur heard widely over both lung fields.",
+    "Pulmonary regurgitation: early diastolic decrescendo murmur at left upper sternal border.",
+    "Functional pulmonary flow murmur: high output states such as anaemia or fever, no structural narrowing."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management depends on the severity of the stenosis. The goal is to relieve the obstruction and prevent complications. In low-resource settings, conservative management and timely referral for intervention are key.",
+   "h": "Severity and staging",
+   "p": "Severity is set by the pressure gradient across the pulmonary valve and the resulting right ventricular pressure load. Mild stenosis is well tolerated; severe stenosis can cause right ventricular failure and cyanosis.",
    "b": [
-    "Mild PS: Regular follow-up, no intervention usually needed. Monitor for progression.",
-    "Moderate PS: Regular follow-up, consider intervention if symptomatic or if RVH progresses.",
-    "Severe PS: Intervention is usually required. Balloon pulmonary valvuloplasty is the preferred first-line treatment.",
-    "Critical PS (neonates): Prostaglandin E1 infusion to maintain ductal patency, followed by urgent balloon valvuloplasty or surgical repair.",
-    "Surgical valvotomy or patch augmentation: Considered if balloon valvuloplasty is unsuccessful or anatomically unsuitable.",
-    "Prophylaxis for infective endocarditis: Recommended for unrepaired cyanotic heart disease and for the first 6 months after repair with prosthetic material or if residual defects remain."
+    "Mild: peak gradient below 30 mmHg, no symptoms, normal right ventricular size.",
+    "Moderate: peak gradient 30 to 64 mmHg, possible murmur and thrill, preserved right ventricular function.",
+    "Severe: peak gradient 64 mmHg or more, symptoms, right ventricular hypertrophy or failure.",
+    "Critical: severe obstruction in a neonate with duct-dependent pulmonary circulation, cyanosis after duct closure.",
+    "Very severe: right-to-left shunt through foramen ovale with cyanosis and exercise intolerance."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Lifelong follow-up is essential for all patients with pulmonary stenosis, even after successful intervention, to monitor for residual stenosis, regurgitation, or right ventricular dysfunction.",
+   "h": "Management, step by step",
+   "p": "Asymptomatic mild stenosis needs observation, while significant gradients or symptoms warrant intervention. In low-resource settings, echocardiography guides timing and referral for balloon valvuloplasty or surgery.",
    "b": [
-    "Regular cardiology reviews: To assess for residual or recurrent stenosis/regurgitation and right ventricular function.",
-    "Activity restrictions: May be necessary for severe unrepaired PS, but most patients can lead normal lives after successful intervention.",
-    "Genetic counselling: Offered if part of a known genetic syndrome.",
-    "Prevention of infective endocarditis: Adherence to prophylaxis guidelines for at-risk individuals."
+    "Confirm diagnosis and gradient with echocardiography; assess right ventricular size and valve anatomy.",
+    "Give infective endocarditis prophylaxis only for unrepaired cyanotic congenital heart disease or after repair with residual defect.",
+    "Treat dehydration promptly because it increases stroke risk in cyanotic congenital heart disease.",
+    "Refer for balloon pulmonary valvuloplasty when gradient is high or symptoms are present.",
+    "Use surgery if valve anatomy is unsuitable for balloon valvuloplasty or there is associated infundibular obstruction.",
+    "Arrange lifelong cardiology follow-up to detect restenosis, right ventricular dysfunction or pulmonary regurgitation."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several other conditions can present with heart murmurs or similar symptoms, requiring careful differentiation from pulmonary stenosis.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug reverses pulmonary valve narrowing. Medicines are used only to prevent endocarditis, treat heart failure or manage complications such as arrhythmia.",
    "b": [
-    "Ventricular Septal Defect (VSD): Can have a harsh systolic murmur, but typically loudest at the left lower sternal border and often associated with signs of left-to-right shunt and heart failure.",
-    "Aortic Stenosis: Ejection systolic murmur, but loudest at the right upper sternal border and radiates to the neck.",
-    "Physiological murmur (Still's murmur): Common in children, typically soft, vibratory, and changes with position, without other signs of heart disease.",
-    "Pulmonary Regurgitation: Diastolic murmur, not systolic, heard at the left upper sternal border."
+    "Amoxicillin: inhibits bacterial cell-wall synthesis; given orally before dental procedures in eligible patients.",
+    "Absorption: well absorbed orally; metabolised minimally; eliminated mainly by the kidneys.",
+    "Adverse effects: rash, diarrhoea, hypersensitivity including anaphylaxis.",
+    "Contraindicated in penicillin allergy; interacts with methotrexate and oral contraceptives.",
+    "Monitor for allergic reactions and gastrointestinal upset; renal function guides use in impairment.",
+    "Furosemide: blocks the sodium-potassium-chloride cotransporter in the thick ascending limb.",
+    "Absorption: variable oral absorption; given intravenously when rapid effect is needed.",
+    "Metabolised minimally; eliminated by the kidneys; half-life short.",
+    "Adverse effects: hypokalaemia, hyponatraemia, dehydration, ototoxicity at high rates.",
+    "Contraindicated in anuria and severe electrolyte disturbance; interacts with digoxin and aminoglycosides.",
+    "Monitor electrolytes, renal function, blood pressure and urine output."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting results requires clinical context, as some findings can be misleading or require careful consideration.",
+   "h": "Complications and red flags",
+   "p": "Pulmonary stenosis narrows the pulmonary valve or outflow tract, reducing blood flow from the right ventricle to the lungs. Severe obstruction can strain the right heart and cause low oxygen, fainting, or stroke risk if dehydrated.",
    "b": [
-    "Normal ECG: Does not rule out mild pulmonary stenosis, as significant RVH may not be present.",
-    "Absent murmur: In critical PS, severe right ventricular failure can lead to reduced flow and a soft or absent murmur.",
-    "Normal CXR: Mild PS may have a normal CXR, and the degree of pulmonary artery dilatation does not always correlate with severity.",
-    "Echocardiography in uncooperative child: Poor acoustic windows can lead to inaccurate gradient measurements, requiring sedation or repeat studies."
+    "Severe stenosis causes right ventricular hypertrophy and eventually right heart failure with raised jugular venous pressure and leg swelling.",
+    "Critical stenosis in newborns causes cyanosis and poor feeding once the ductus arteriosus closes.",
+    "Syncope or chest pain during exertion signals severe obstruction and needs urgent review.",
+    "Dehydration increases stroke risk in cyanotic congenital heart disease; encourage fluids during illness.",
+    "Infective endocarditis risk persists after repair if a residual defect or prosthetic material remains.",
+    "Right-to-left shunt across an associated defect can cause persistent cyanosis and clubbing."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Confirms valve anatomy, gradient, right ventricular pressure and function; guides need for intervention."
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Most pulmonary stenosis is congenital and present from fetal life. Pregnancy is usually well tolerated in mild disease, but severe stenosis raises maternal cardiac risk.",
+   "b": [
+    "Pregnancy: mild stenosis is usually well tolerated; severe stenosis needs specialist cardiology and obstetric care.",
+    "Breastfeeding is safe and encouraged; no medication changes are needed solely for breastfeeding.",
+    "Newborns with critical stenosis may become cyanosed and shocked as the ductus closes after birth.",
+    "Children may have a loud ejection systolic murmur, poor growth, fatigue or fainting on exertion.",
+    "Older children and adults can develop exertional dyspnoea, chest pain, palpitations or right heart failure.",
+    "HIV does not cause pulmonary stenosis; manage congenital heart disease with standard cardiac care in HIV-exposed children."
+   ],
+   "t": [
+    {
+     "a": "Fetal echocardiography",
+     "b": "Detects severe valve obstruction before birth to plan delivery and postnatal care."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention targets avoidable congenital heart risks; secondary prevention detects disease early and prevents complications; tertiary prevention limits disability after treatment.",
+   "b": [
+    "Primary prevention: rubella immunisation before pregnancy and avoidance of alcohol and harmful drugs in pregnancy.",
+    "Secondary prevention: newborn pulse oximetry screening and clinical examination to detect murmurs and cyanosis early.",
+    "Tertiary prevention: balloon valvuloplasty or surgery for severe stenosis, followed by lifelong cardiac review.",
+    "Routine childhood vaccinations should be given on schedule; no extra vaccines are required for pulmonary stenosis alone.",
+    "Prophylaxis against infective endocarditis is reserved for high-risk lesions, unrepaired cyanotic disease or prosthetic material.",
+    "Follow-up includes echocardiography at intervals based on severity, with earlier review for symptoms, murmur change or right heart enlargement."
+   ],
+   "t": [
+    {
+     "a": "Balloon valvuloplasty",
+     "b": "First-line treatment for severe valvular pulmonary stenosis; relieves obstruction and improves right ventricular function."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Increasing cyanosis or blueness of lips/fingers",
+  "Cyanosis at rest or with feeding",
+  "Poor weight gain or failure to thrive",
+  "Excessive sweating during feeding",
   "Difficulty breathing or rapid breathing",
-  "Poor feeding or failure to thrive in infants",
-  "Swelling of the abdomen or legs",
-  "Chest pain or fainting spells"
+  "Fainting or loss of consciousness",
+  "Swelling in the legs or abdomen"
  ],
  "faq": [
   {
-   "q": "Can pulmonary stenosis resolve on its own?",
-   "a": "Mild pulmonary stenosis can sometimes improve or remain stable, but moderate to severe cases usually require intervention and do not resolve spontaneously."
+   "q": "What is the classic murmur of pulmonary stenosis?",
+   "a": "A harsh, ejection systolic murmur heard best at the left upper sternal border, radiating to the left clavicle."
   },
   {
-   "q": "Is pulmonary stenosis hereditary?",
-   "a": "While often sporadic, pulmonary stenosis can be associated with genetic syndromes (e.g., Noonan syndrome), and there can be a slightly increased risk in first-degree relatives."
+   "q": "How does pulmonary stenosis affect the aortic valve?",
+   "a": "In severe cases, the aortic valve may be displaced (an overriding aorta) due to the right-to-left shunt."
   },
   {
-   "q": "What activities should a child with pulmonary stenosis avoid?",
-   "a": "Children with mild or successfully repaired PS usually have no restrictions. Those with severe unrepaired PS may need to avoid strenuous physical activity, as advised by their cardiologist."
+   "q": "Is heart failure common in pulmonary stenosis?",
+   "a": "No, heart failure is unusual because the obstruction limits blood flow to the lungs."
   }
  ],
  "exam": [
-  "A 3-month-old presents with increasing cyanosis and poor feeding. On examination, you note a loud ejection systolic murmur at the left upper sternal border and a single S2. What is your immediate management plan, especially considering a low-resource setting? — Stabilise with oxygen and IV fluids, consider prostaglandin E1 if critical PS is suspected to maintain ductal patency, arrange urgent echocardiography if available, and prepare for immediate referral for intervention. ",
-  "You are on a rural paediatric ward and suspect moderate pulmonary stenosis in a 5-year-old. Echocardiography is not available. What investigations would you perform, and what findings would support your diagnosis? — ECG for RVH and right atrial enlargement; Chest X-ray for cardiomegaly and post-stenotic pulmonary artery dilatation or decreased pulmonary vascularity. Clinical signs like a loud, harsh ejection systolic murmur, thrill, and wide S2 splitting are crucial.",
-  "A child with known severe pulmonary stenosis is scheduled for dental extraction. What prophylactic measures, if any, are needed? — Prophylaxis for infective endocarditis is recommended for unrepaired cyanotic heart disease and for the first 6 months after repair with prosthetic material or if residual defects remain. Assess the child's specific repair status.",
-  "Describe the key auscultatory findings in severe pulmonary stenosis and explain their physiological basis. — Loud, harsh ejection systolic murmur at the left upper sternal border (turbulent flow across the narrowed valve); wide splitting of the second heart sound (delayed pulmonary valve closure due to prolonged RV ejection); often an inaudible P2 (reduced pulmonary blood flow and valve mobility).",
-  "A neonate with critical pulmonary stenosis is started on prostaglandin E1. Explain the mechanism of action and the potential side effects you would monitor for. — Prostaglandin E1 maintains patency of the ductus arteriosus, allowing blood flow to the pulmonary arteries. Monitor for apnoea, fever, flushing, hypotension, and bradycardia.",
-  "How would you differentiate the murmur of pulmonary stenosis from that of a ventricular septal defect (VSD) in a child? — PS murmur is ejection systolic, loudest at the left upper sternal border, often with wide S2 splitting. VSD murmur is typically holosystolic, loudest at the left lower sternal border, and often associated with signs of left-to-right shunt and heart failure.",
-  "What are the four anatomical features of Tetralogy of Fallot, and how does pulmonary stenosis contribute to its pathophysiology? — The four features are VSD, pulmonary stenosis, overriding aorta, and right ventricular hypertrophy. Pulmonary stenosis is the key determinant of severity, dictating the degree of right ventricular outflow obstruction and thus the amount of right-to-left shunting and cyanosis."
+  "A 4-month-old infant with a harsh ejection systolic murmur at the left upper sternal border — The murmur is due to pulmonary stenosis; it is harsh, ejection systolic, and best heard at the left upper sternal border.",
+  "A child with cyanosis and a harsh murmur at the left upper sternal border — The child likely has tetralogy of Fallot; the murmur is from pulmonary stenosis, and the cyanosis is due to right-to-left shunting.",
+  "A newborn with a murmur and a single S2 — The murmur is from pulmonary stenosis; a single S2 suggests that the pulmonary component is absent or diminished due to the obstruction.",
+  "A child with a murmur and a systolic ejection click — The click is from a bicuspid pulmonary valve, which is a common cause of pulmonary stenosis.",
+  "A child with a murmur and a displaced aortic knob — The aortic knob is displaced due to an overriding aorta, a feature of tetralogy of Fallot.",
+  "A child with a murmur and a loud P2 — The loud P2 suggests pulmonary hypertension, which can be a complication of severe pulmonary stenosis.",
+  "A child with a murmur and a systolic thrill at the left upper sternal border — The thrill is a sign of significant pulmonary stenosis.",
+  "A child with a murmur and a history of syncope — The syncope is due to right-to-left shunting, which can be exacerbated by dehydration.",
+  "A child with a murmur and a history of stroke — The stroke is due to paradoxical embolism, which can occur in unrepaired cyanotic heart disease.",
+  "A child with a murmur and a history of clubbing — The clubbing is due to chronic hypoxemia, which is a complication of severe pulmonary stenosis.",
+  "A child with a murmur and a history of infections — The child is at risk for infective endocarditis if the pulmonary stenosis is severe.",
+  "A child with a murmur and a history of dehydration — Dehydration increases the risk of stroke in unrepaired cyanotic heart disease."
+ ],
+ "mcqs": [
+  {
+   "q": "A 4-year-old child has a harsh crescendo-decrescendo murmur at the left upper sternal border with a palpable thrill and no cyanosis. What is the most likely diagnosis?",
+   "o": [
+    "Valvular pulmonary stenosis causing right ventricular outflow tract obstruction",
+    "Atrial septal defect causing fixed split second heart sound",
+    "Patent ductus arteriosus causing continuous machinery murmur",
+    "Ventricular septal defect causing holosystolic murmur at lower left sternal border",
+    "Coarctation of the aorta causing radio-femoral delay"
+   ],
+   "a": 0,
+   "e": "Valvular pulmonary stenosis produces an ejection systolic crescendo-decrescendo murmur at the left upper sternal border, often with a thrill. The other lesions have different murmur timing, location, or associated signs."
+  },
+  {
+   "q": "A child with severe pulmonary stenosis develops marked right ventricular hypertrophy. What is the main mechanism of this hypertrophy?",
+   "o": [
+    "Pressure overload from increased right ventricular systolic workload",
+    "Volume overload from left-to-right shunt across atrial septum",
+    "Volume overload from regurgitant flow across pulmonary valve",
+    "Pressure overload from pulmonary hypertension in left ventricle",
+    "Volume overload from systemic venous return to right atrium"
+   ],
+   "a": 0,
+   "e": "Severe stenosis raises right ventricular afterload, causing concentric hypertrophy. The distractors describe volume overload or left-sided pressure changes, which do not fit isolated pulmonary stenosis."
+  },
+  {
+   "q": "Which finding best indicates severe pulmonary stenosis in a child?",
+   "o": [
+    "Loud ejection systolic murmur with thrill, soft second heart sound, and signs of right heart failure",
+    "Soft murmur with wide split second heart sound and normal growth",
+    "Continuous murmur with bounding pulses and wide pulse pressure",
+    "Holosystolic murmur with thrill and fixed split second heart sound",
+    "Early diastolic murmur with apical rumble and elevated jugular venous pressure"
+   ],
+   "a": 0,
+   "e": "Severe stenosis gives a loud murmur with thrill, soft or single second heart sound from reduced pulmonary valve closure, and possible right heart failure. The other patterns match different lesions."
+  },
+  {
+   "q": "A child with unrepaired cyanotic congenital heart disease is planned for dental extraction. What is the key reason for infective endocarditis prophylaxis?",
+   "o": [
+    "Unrepaired cyanotic disease carries high risk of endocarditis after bacteremia",
+    "Cyanosis alone prevents antibiotic penetration into cardiac tissue",
+    "Dental extraction always causes right-to-left shunt across pulmonary valve",
+    "Prophylaxis reverses existing vegetations on the pulmonary valve",
+    "Only acyanotic lesions require prophylaxis before dental procedures"
+   ],
+   "a": 0,
+   "e": "Unrepaired cyanotic congenital heart disease is a high-risk category for infective endocarditis, so prophylaxis is given before procedures likely to cause bacteremia. The other statements are incorrect."
+  },
+  {
+   "q": "A child with pulmonary stenosis becomes severely dehydrated. What complication risk increases most?",
+   "o": [
+    "Reduced pulmonary blood flow raises risk of cerebral embolism or stroke",
+    "Dehydration directly causes infective endocarditis on the pulmonary valve",
+    "Fluid loss converts stenosis into regurgitation across the valve",
+    "Dehydration triggers supraventricular tachycardia in all cases",
+    "Volume depletion closes a coexisting ventricular septal defect"
+   ],
+   "a": 0,
+   "e": "Dehydration lowers preload and pulmonary blood flow, increasing the risk of low-output events and cerebrovascular complications. The other options are not established consequences of dehydration in stenosis."
+  },
+  {
+   "q": "Echocardiography shows a dome-shaped pulmonary valve with a narrow opening and a pressure gradient of 80 mmHg between right ventricle and pulmonary artery. How is this graded?",
+   "o": [
+    "Severe pulmonary stenosis based on high gradient and valve morphology",
+    "Mild pulmonary stenosis because gradient is below 100 mmHg",
+    "Moderate pulmonary stenosis because valve is dome-shaped",
+    "Normal finding because right ventricular pressure equals systemic pressure",
+    "Critical pulmonary stenosis only if right ventricle is not hypertrophied"
+   ],
+   "a": 0,
+   "e": "A high transvalvular gradient with abnormal dome-shaped valve indicates severe stenosis. The distractors misuse absolute thresholds or morphology without hemodynamic correlation."
+  },
+  {
+   "q": "A 4-year-old child has an ejection systolic murmur at the left upper sternal border with no cyanosis and normal activity tolerance. What is the initial management?",
+   "o": [
+    "Refer for urgent balloon valvuloplasty",
+    "Start daily oral anticoagulation",
+    "Observe with regular clinical review",
+    "Begin digoxin and diuretics",
+    "Refer for surgical valve replacement"
+   ],
+   "a": 2,
+   "e": "Mild isolated pulmonary stenosis without symptoms or cyanosis is managed by observation and follow-up; intervention is reserved for significant gradient or symptoms, and anticoagulation is not routine."
+  },
+  {
+   "q": "A child with severe valvular pulmonary stenosis and marked right ventricular hypertrophy is being prepared for definitive treatment. Which procedure is preferred?",
+   "o": [
+    "Balloon pulmonary valvuloplasty",
+    "Pulmonary artery banding",
+    "Aortic valve replacement",
+    "Systemic-to-pulmonary shunt",
+    "Pericardiectomy"
+   ],
+   "a": 0,
+   "e": "Balloon valvuloplasty relieves valvular obstruction and is the preferred definitive treatment for severe valvular pulmonary stenosis; shunts and banding are for other lesions."
+  },
+  {
+   "q": "A child with unrepaired cyanotic congenital heart disease is scheduled for dental extraction. What should be given to reduce the risk of infective endocarditis?",
+   "o": [
+    "Antibiotic prophylaxis",
+    "Routine anticoagulation",
+    "Oral diuretics",
+    "High-dose steroids",
+    "No medication"
+   ],
+   "a": 0,
+   "e": "Antibiotic prophylaxis is indicated for unrepaired cyanotic congenital heart disease before dental procedures; anticoagulation, diuretics and steroids do not prevent endocarditis."
+  },
+  {
+   "q": "A toddler with tetralogy of Fallot develops vomiting and diarrhoea during a hot season. What complication is most increased by dehydration?",
+   "o": [
+    "Cerebral embolism or stroke",
+    "Pulmonary hypertension",
+    "Aortic dissection",
+    "Renal failure",
+    "Hepatic cirrhosis"
+   ],
+   "a": 0,
+   "e": "Dehydration increases blood viscosity and the risk of cerebrovascular events in cyanotic congenital heart disease; it does not directly cause the other listed complications."
+  },
+  {
+   "q": "A newborn with Down syndrome has severe pulmonary stenosis and is otherwise stable. Which factor most influences timing of intervention?",
+   "o": [
+    "Severity of right ventricular outflow obstruction",
+    "Presence of a patent ductus",
+    "Maternal age",
+    "Birth weight in grams",
+    "Feeding frequency"
+   ],
+   "a": 0,
+   "e": "Intervention timing depends on the gradient and right ventricular pressure from the outflow obstruction; Down syndrome does not by itself dictate urgency."
+  },
+  {
+   "q": "An adolescent with moderate pulmonary stenosis asks about participation in school sports. What is the best advice?",
+   "o": [
+    "Avoid competitive sports until assessed",
+    "Participate in all sports without restriction",
+    "Swim only in cold water",
+    "Run daily to improve cardiac function",
+    "Lift heavy weights regularly"
+   ],
+   "a": 0,
+   "e": "Children with moderate or severe pulmonary stenosis should be assessed before competitive sports because exertion can precipitate symptoms or arrhythmia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 6-year-old child has a soft ejection systolic murmur at the left upper sternal border with a palpable thrill. Name the likely lesion and describe the murmur timing, location and shape.",
+   "marks": 5,
+   "answer": "Likely lesion: valvular pulmonary stenosis. Murmur: ejection systolic, crescendo-decrescendo, heard at the left second intercostal space near the sternal edge, often with a systolic thrill. It is not diastolic."
+  },
+  {
+   "q": "List four clinical features that suggest severe pulmonary stenosis in a child.",
+   "marks": 5,
+   "answer": "Loud ejection systolic murmur with thrill, delayed right ventricular impulse, soft or absent pulmonary second sound, exertional dyspnoea, syncope, failure to thrive, cyanosis if severe, right ventricular heave."
+  },
+  {
+   "q": "Name the investigation that confirms pulmonary stenosis and gives the pressure gradient.",
+   "marks": 5,
+   "answer": "Echocardiography with Doppler; it shows valve anatomy, right ventricular hypertrophy and estimates the right ventricular to pulmonary artery pressure gradient."
+  },
+  {
+   "q": "State two indications for intervention in pulmonary stenosis and the usual first-line procedure.",
+   "marks": 5,
+   "answer": "Indications: severe gradient with symptoms, or significant right ventricular hypertrophy. First-line procedure: balloon pulmonary valvuloplasty; surgery if anatomy is unsuitable."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss pulmonary stenosis in children under the following headings: causes and mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes and mechanism (5 marks)** Pulmonary stenosis is most often congenital valvular narrowing of the pulmonary valve leaflets; subvalvular and supravalvular forms occur less often. The obstruction raises right ventricular pressure during ejection, causing concentric right ventricular hypertrophy. Severe obstruction reduces pulmonary blood flow and may cause right-to-left shunting through a foramen ovale or ventricular septal defect if present. **Clinical features (5 marks)** Mild stenosis may be asymptomatic. Typical findings are an ejection systolic crescendo-decrescendo murmur at the left upper sternal border, often with a systolic thrill, a soft pulmonary second sound and a right ventricular heave. Severe disease causes exertional dyspnoea, syncope, failure to thrive and cyanosis. **Investigations (5 marks)** Chest X-ray may show post-stenotic dilatation of the pulmonary artery with reduced pulmonary vascular markings. ECG shows right axis deviation and right ventricular hypertrophy. Echocardiography with Doppler confirms valve anatomy, estimates the pressure gradient and assesses right ventricular size and function. **Management (5 marks)** Asymptomatic mild stenosis needs observation only. Significant gradient or symptoms warrant intervention, usually balloon pulmonary valvuloplasty; surgical valvotomy or valve replacement is reserved for unsuitable anatomy. Endocarditis prophylaxis is considered for unrepaired cyanotic disease or after prosthetic material. **Complications (5 marks)** Complications include progressive right ventricular hypertrophy, right heart failure, arrhythmias, endocarditis and, in severe cyanotic cases, stroke risk increased by dehydration. After intervention, pulmonary regurgitation or residual stenosis may develop and require follow-up."
+  }
  ],
  "related": [
   "Tetralogy of Fallot",
   "Ventricular Septal Defect",
-  "Atrial Septal Defect",
-  "Patent Ductus Arteriosus",
-  "Coarctation of the Aorta",
-  "Infective Endocarditis",
   "Right Ventricular Hypertrophy",
-  "Rheumatic Heart Disease"
+  "Overriding Aorta",
+  "Bicuspid Pulmonary Valve",
+  "Pulmonary Atresia",
+  "Pulmonary Regurgitation",
+  "Ebstein Anomaly"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

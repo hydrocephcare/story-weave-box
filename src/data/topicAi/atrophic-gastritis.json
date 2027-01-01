@@ -1,191 +1,517 @@
 {
  "medical": true,
- "title": "Atrophic Gastritis",
+ "clinicalScope": "Atrophic gastritis in adults in East African low-resource hospitals.",
+ "title": "Atrophic Gastritis Pathology",
  "subject": "Pathology",
- "summary": "Atrophic gastritis is chronic inflammation with gland loss, leading to hypochlorhydria and intestinal metaplasia. In East Africa, H. pylori and autoimmune causes dominate, with significant risk of gastric cancer.",
+ "summary": "Atrophic gastritis means long-term stomach lining inflammation with loss of gastric glands. This lowers acid production and can cause intestinal metaplasia, vitamin B12 or iron deficiency, and raises gastric cancer risk.",
  "aka": [
-  "Chronic atrophic gastritis",
-  "Intestinal metaplasia",
-  "Pernicious anaemia-related gastritis"
+  "chronic atrophic gastritis"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Helicobacter pylori infection or autoimmune parietal cell attack."
+  },
+  {
+   "a": "Key change",
+   "b": "Loss of gastric glands with intestinal metaplasia."
+  },
+  {
+   "a": "Main test",
+   "b": "Gastric biopsy showing gland loss and metaplasia."
+  },
+  {
+   "a": "Risk",
+   "b": "Iron or B12 deficiency and increased gastric adenocarcinoma risk."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Atrophic gastritis is the loss of gastric glands and mucosal atrophy, usually seen on biopsy. It is diagnosed by histology showing gland loss, intestinal metaplasia, or by endoscopic appearance of pale, atrophic mucosa.",
+   "h": "Definition and classification",
+   "p": "Atrophic gastritis is chronic inflammation of the gastric mucosa with loss of gastric glands. It is classified by cause and by the pattern and extent of mucosal atrophy.",
+   "b": [
+    "Chronic inflammation with loss of gastric glands and replacement by fibrous or metaplastic tissue.",
+    "Type A: autoimmune, body and fundus, linked to pernicious anaemia.",
+    "Type B: H. pylori related, antrum-predominant, commonest worldwide.",
+    "Type C: chemical or reactive, from NSAIDs, bile reflux or long-term acid suppression.",
+    "Multifocal atrophic gastritis involves scattered areas of the stomach.",
+    "Intestinal metaplasia is gastric epithelium replaced by intestinal-type cells."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Atrophic gastritis occurs worldwide and becomes more common with age. In Kenya and East Africa, H. pylori infection acquired in childhood is the main driver.",
+   "b": [
+    "H. pylori infection is usually acquired in childhood in crowded, low-resource settings.",
+    "Autoimmune atrophic gastritis is less common and more frequent in older adults.",
+    "Long-term H. pylori infection leads to progressive mucosal atrophy over decades.",
+    "Intestinal metaplasia marks higher risk for gastric adenocarcinoma.",
+    "Gastric cancer risk is higher where H. pylori prevalence and atrophic gastritis are common.",
+    "No reliable local prevalence figures are available for Kenya."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are chronic H. pylori infection and autoimmune destruction of parietal cells. Chemical injury and long-term acid suppression also contribute.",
+   "b": [
+    "H. pylori causes chronic active gastritis that progresses to atrophy.",
+    "Autoimmune antibodies attack parietal cells and intrinsic factor, causing B12 deficiency.",
+    "Long-term proton pump inhibitor use may cause fundic gland changes.",
+    "NSAIDs and bile reflux can produce reactive gastropathy with atrophy.",
+    "Older age increases risk of both autoimmune and H. pylori-related atrophy.",
+    "Family history of autoimmune disease raises risk of type A atrophic gastritis."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Injury to the gastric mucosa triggers chronic inflammation, loss of glands, reduced acid, and metaplastic change. These steps produce clinical and laboratory abnormalities.",
+   "b": [
+    "H. pylori colonises the antrum and causes chronic neutrophil and lymphocyte infiltration.",
+    "Ongoing inflammation destroys gastric glands, lowering acid output (hypochlorhydria).",
+    "Loss of parietal cells reduces intrinsic factor, impairing vitamin B12 absorption.",
+    "Chronic injury causes intestinal metaplasia, visible as intestinal cells on biopsy.",
+    "Reduced acid and B12 deficiency can cause iron deficiency anaemia and macrocytic anaemia.",
+    "Metaplastic mucosa has dysplastic potential and can progress to gastric adenocarcinoma."
+   ],
    "t": [
     {
-     "a": "Upper GI endoscopy",
-     "b": "Shows pale, atrophic mucosa; biopsies confirm gland loss and metaplasia."
+     "a": "Gastric biopsy",
+     "b": "Confirms gland loss, inflammation and intestinal metaplasia."
     },
     {
-     "a": "Histology (H&E stain)",
-     "b": "Identifies gland loss, intestinal metaplasia, and inflammation."
+     "a": "Serum vitamin B12",
+     "b": "Low in autoimmune atrophic gastritis with pernicious anaemia."
     },
     {
-     "a": "Serum pepsinogen I/II ratio",
-     "b": "A low ratio (<3) suggests atrophic gastritis of the corpus."
+     "a": "Intrinsic factor antibody",
+     "b": "Supports autoimmune parietal cell destruction."
     },
     {
-     "a": "Anti‑H. pylori antibodies",
-     "b": "Positive indicates H. pylori infection, a common cause."
+     "a": "H. pylori stool antigen",
+     "b": "Positive indicates current infection as the cause."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Atrophic gastritis is chronic inflammation of the stomach lining with loss of gastric glands. It causes reduced acid production and may progress to intestinal metaplasia.",
+   "b": [
+    "Gross: pale, thinned gastric mucosa with visible vessels, most marked in the body and fundus.",
+    "Micro: chronic lymphoplasmacytic infiltrate, loss of parietal and chief glands, intestinal metaplasia.",
+    "Organs affected: stomach, especially body and fundus; antrum may be spared in autoimmune type.",
+    "Mechanism: gland loss reduces acid and intrinsic factor, causing hypochlorhydria and poor vitamin B12 absorption.",
+    "Complication: intestinal metaplasia and dysplasia increase gastric adenocarcinoma risk.",
+    "Low-resource note: H. pylori infection is the commonest cause; autoimmune disease is the other major cause."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Many patients are asymptomatic early on. Later features reflect anaemia from iron or vitamin B12 deficiency.",
+   "b": [
+    "Epigastric discomfort, bloating, early satiety, nausea, or loss of appetite.",
+    "Iron-deficiency anaemia: tiredness, pallor, breathlessness on exertion.",
+    "Vitamin B12 deficiency: glossitis, peripheral neuropathy, ataxia, memory change.",
+    "Severe B12 deficiency may cause subacute combined degeneration of the spinal cord.",
+    "Weight loss and vomiting suggest complications or gastric cancer.",
+    "Some patients have no symptoms until anaemia or cancer is found."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about diet, NSAID use, previous H. pylori treatment, and autoimmune disease. Examine for signs of anaemia and gastric cancer.",
+   "b": [
+    "History: chronic dyspepsia, black stools, weight loss, vegetarian diet, family history of pernicious anaemia.",
+    "Examine: pallor, smooth red tongue, angular cheilitis, loss of vibration and position sense.",
+    "Check for gastric cancer signs: epigastric mass, lymph nodes, hepatomegaly, ascites.",
+    "Ask about antacid or proton-pump inhibitor use, which lowers gastric acid.",
+    "Note autoimmune associations: vitiligo, thyroid disease, type 1 diabetes.",
+    "Examination is often normal in early disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm gastritis, identify cause, and detect anaemia or cancer. Endoscopy with biopsy is the key test.",
+   "b": [
+    "Endoscopy with biopsy is the definitive test for atrophic gastritis and metaplasia.",
+    "OLGA staging grades atrophy from zero to severe based on biopsy extent.",
+    "H. pylori testing guides eradication therapy where available.",
+    "B12 and iron studies distinguish deficiency types and guide replacement.",
+    "Antibody testing supports autoimmune cause when H. pylori is absent.",
+    "Repeat endoscopy if alarm symptoms or dysplasia develop."
+   ],
+   "t": [
+    {
+     "a": "Full blood count",
+     "b": "Shows anaemia. Low MCV suggests iron deficiency; high MCV suggests B12 or folate deficiency."
     },
     {
-     "a": "Anti‑parietal cell / intrinsic factor antibodies",
-     "b": "Positive suggests autoimmune (pernicious) gastritis."
+     "a": "Serum vitamin B12 and folate",
+     "b": "Low B12 supports pernicious anaemia or malabsorption from atrophic gastritis."
+    },
+    {
+     "a": "Serum iron, ferritin, transferrin saturation",
+     "b": "Low ferritin and transferrin saturation confirm iron-deficiency anaemia."
+    },
+    {
+     "a": "H. pylori stool antigen or urea breath test",
+     "b": "Positive test supports H. pylori as the cause of chronic gastritis."
+    },
+    {
+     "a": "Gastroscopy with gastric body and antrum biopsies",
+     "b": "Confirms gland loss, intestinal metaplasia, dysplasia, or cancer; OLGA staging grades atrophy."
+    },
+    {
+     "a": "Intrinsic factor or parietal cell antibodies",
+     "b": "Positive results support autoimmune atrophic gastritis with pernicious anaemia."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Atrophic gastritis means chronic gastric inflammation with loss of gastric glands, causing hypochlorhydria and possible intestinal metaplasia. It must be distinguished from other causes of dyspepsia, anaemia and gastric cancer risk.",
+   "b": [
+    "Functional dyspepsia: chronic upper abdominal pain with normal endoscopy and no gland loss.",
+    "Peptic ulcer disease: focal mucosal break, often H. pylori related, not diffuse atrophy.",
+    "Gastric adenocarcinoma: malignant glandular growth; atrophic gastritis is a precancerous field.",
+    "Autoimmune gastritis: body-predominant atrophy with anti-parietal cell antibodies and B12 deficiency.",
+    "H. pylori gastritis without atrophy: active inflammation but preserved gastric glands.",
+    "Iron deficiency from hookworm or menstrual blood loss: microcytic anaemia without gastric atrophy."
+   ],
+   "t": [
+    {
+     "a": "Upper gastrointestinal endoscopy with biopsies",
+     "b": "Shows mucosal pallor and thinning; histology confirms gland loss, metaplasia and H. pylori status."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The OLGA (Operative Link on Gastritis Assessment) system stages atrophic gastritis from 0 to IV based on extent and severity of atrophy, guiding cancer risk.",
+   "p": "Severity reflects the extent and location of gland loss and the presence of intestinal metaplasia or dysplasia. Staging guides cancer surveillance and B12 monitoring.",
    "b": [
-    "OLGA 0 – no atrophy",
-    "OLGA I – mild, limited to antrum",
-    "OLGA II – moderate, antrum and body",
-    "OLGA III – severe, extensive",
-    "OLGA IV – very severe, diffuse"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, H. pylori infection is the leading cause. Autoimmune disease is second, followed by long‑term PPI use and nutritional deficiencies.",
-   "b": [
-    "H. pylori infection – chronic gastritis leading to atrophy",
-    "Autoimmune (pernicious) gastritis – anti‑parietal cell antibodies",
-    "Long‑term PPI/antacid use – hypochlorhydria",
-    "Nutritional deficiencies – B12/folate deficiency",
-    "Helminthic infections (hookworm) – chronic blood loss"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or have vague epigastric discomfort, early satiety, nausea, or anemia. In advanced cases, weight loss and bleeding may occur.",
-   "b": [
-    "Epigastric pain or burning",
-    "Early satiety",
-    "Nausea/vomiting",
-    "Iron or B12 deficiency anaemia",
-    "Occult GI bleeding"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Choose tests that are available locally and interpret them with awareness of limitations.",
-   "t": [
-    {
-     "a": "Endoscopy with biopsy",
-     "b": "Detects atrophy, intestinal metaplasia, and excludes malignancy."
-    },
-    {
-     "a": "Serum pepsinogen I/II ratio",
-     "b": "Low ratio indicates corpus atrophy; useful where endoscopy is scarce."
-    },
-    {
-     "a": "Anti‑H. pylori IgG",
-     "b": "Positive suggests infection; treat if confirmed."
-    },
-    {
-     "a": "CBC with reticulocyte count",
-     "b": "Shows anaemia; low reticulocytes suggest chronic disease."
-    },
-    {
-     "a": "Serum B12 and folate",
-     "b": "Low B12 indicates pernicious gastritis; low folate suggests nutritional deficiency."
-    },
-    {
-     "a": "Stool occult blood",
-     "b": "Detects hidden bleeding; positive in advanced disease."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Complications include gastric cancer, B12 deficiency anaemia, and severe bleeding. Red flags warrant urgent referral.",
-   "b": [
-    "Unexplained weight loss",
-    "Persistent vomiting",
-    "Drop in haemoglobin >2 g/dL",
-    "Visible GI bleeding",
-    "New onset dysphagia"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide nutritional support, and monitor for progression.",
-   "b": [
-    "Eradicate H. pylori with triple therapy (clarithromycin, amoxicillin, PPI) – avoid if resistance suspected"
+    "OLGA stage 0: no atrophy.",
+    "OLGA stage I: mild atrophy limited to antrum or body.",
+    "OLGA stage II: moderate atrophy involving antrum and body.",
+    "OLGA stage III: severe atrophy with extensive intestinal metaplasia.",
+    "OLGA stage IV: extensive atrophy with marked intestinal metaplasia.",
+    "Dysplasia on biopsy indicates high risk of progression to gastric adenocarcinoma."
    ],
    "t": [
     {
-     "a": "PPI",
-     "b": "Reduces acid, allowing mucosal healing; avoid long‑term use unless necessary."
-    },
-    {
-     "a": "Vitamin B12 injections",
-     "b": "Treat pernicious anaemia and prevent neurological sequelae."
-    },
-    {
-     "a": "Iron supplementation",
-     "b": "Treat iron deficiency anaemia."
-    },
-    {
-     "a": "Dietary counselling",
-     "b": "Ensure adequate protein, iron, B12, and folate intake."
+     "a": "OLGA staging system",
+     "b": "Grades atrophic gastritis by extent and severity of atrophy and intestinal metaplasia."
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular surveillance endoscopy for high OLGA stages; repeat H. pylori testing after treatment; maintain adequate nutrition.",
+   "h": "Management, step by step",
+   "p": "Treat eradicate H. pylori when present, replace deficiencies, and surveil for cancer in advanced atrophy. Avoid long-term acid suppression unless clearly indicated.",
    "b": [
-    "Endoscopy every 3–5 years if OLGA III/IV",
-    "Annual CBC and B12 checks",
-    "Vaccinate against hepatitis B to reduce gastric inflammation risk"
+    "Test for H. pylori using urea breath test, stool antigen or biopsy-based histology.",
+    "Eradicate confirmed H. pylori with guideline-based combination therapy.",
+    "Check full blood count, serum vitamin B12 and folate; correct deficiencies.",
+    "Give parenteral vitamin B12 if autoimmune atrophic gastritis or pernicious anaemia is present.",
+    "Perform endoscopic surveillance with biopsies at intervals based on OLGA stage and dysplasia.",
+    "Advise smoking cessation and safe food and water practices to reduce reinfection risk."
+   ],
+   "t": [
+    {
+     "a": "Urea breath test or stool antigen",
+     "b": "Confirms active H. pylori infection before and after eradication therapy."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs target H. pylori eradication and vitamin B12 replacement. Each class has distinct mechanisms, adverse effects and monitoring needs.",
+   "b": [
+    "Proton pump inhibitors: block gastric H+/K+ ATPase, reducing acid secretion; metabolised in liver; may cause headache, diarrhoea, hypomagnesemia; interact with clopidogrel; monitor B12 with long-term use.",
+    "Amoxicillin: inhibits bacterial cell wall synthesis; renally eliminated; hypersensitivity and diarrhoea; contraindicated in penicillin allergy; interacts with methotrexate.",
+    "Clarithromycin: inhibits bacterial 50S ribosomal subunit; hepatic metabolism via CYP3A4; taste disturbance and QT prolongation; contraindicated with certain statins; monitor liver function.",
+    "Vitamin B12: essential cofactor for DNA synthesis; absorbed in terminal ileum with intrinsic factor; parenteral route bypasses gastric absorption; rare anaphylaxis; monitor haemoglobin and reticulocyte count."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Atrophic gastritis is long-term stomach lining inflammation with loss of glands, causing low acid and poor vitamin B12 absorption. It can progress to intestinal metaplasia, dysplasia and gastric cancer, especially with Helicobacter pylori infection.",
+   "b": [
+    "Iron deficiency anaemia from chronic blood loss and poor iron absorption due to low gastric acid.",
+    "Vitamin B12 deficiency causing megaloblastic anaemia and neurological damage if untreated.",
+    "Intestinal metaplasia replaces normal glands and is a precancerous change in the stomach lining.",
+    "Dysplasia indicates high risk of progression to gastric adenocarcinoma and needs urgent review.",
+    "Unexplained weight loss, persistent vomiting, difficulty swallowing or anaemia are red flags for cancer.",
+    "Gastric carcinoid tumours may occur in long-standing autoimmune atrophic gastritis with high gastrin."
+   ],
+   "t": [
+    {
+     "a": "Serum vitamin B12 level",
+     "b": "Low level confirms deficiency; low with anaemia supports pernicious anaemia."
+    },
+    {
+     "a": "Serum intrinsic factor antibody",
+     "b": "Positive result supports autoimmune atrophic gastritis and pernicious anaemia."
+    },
+    {
+     "a": "Gastric biopsy with OLGA staging",
+     "b": "Shows atrophy and intestinal metaplasia; higher stage means greater cancer risk."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Some patients need altered assessment because deficiency or cancer risk affects them differently. Pregnancy, childhood, older age, organ disease and HIV all change presentation or management.",
+   "b": [
+    "Pregnancy: folate and B12 deficiency worsen anaemia and may harm fetal neural development.",
+    "Breastfeeding: maternal B12 deficiency can cause infant developmental delay and anaemia.",
+    "Newborns and children: rare, but chronic infection or malabsorption can cause growth failure and anaemia.",
+    "Older people: higher prevalence of atrophy, hypochlorhydria, B12 deficiency and silent gastric cancer.",
+    "Kidney disease: anaemia may be masked by renal anaemia; check B12 before attributing it to kidney failure.",
+    "Liver disease: altered nutrition and bleeding risk complicate management and endoscopic assessment.",
+    "HIV: zidovudine can worsen anaemia; H. pylori co-infection increases gastric atrophy risk."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on eradicating H. pylori, avoiding unnecessary acid suppression and treating deficiency early. Surveillance detects progression to cancer while prognosis depends on stage and cause.",
+   "b": [
+    "Primary prevention: treat H. pylori infection and improve food and water hygiene to reduce transmission.",
+    "Secondary prevention: endoscopic surveillance with biopsy for OLGA stage III or IV intestinal metaplasia.",
+    "Tertiary prevention: early resection of dysplasia or cancer and lifelong B12 replacement when deficient.",
+    "Vaccination: no vaccine exists for H. pylori; routine childhood vaccines prevent unrelated infections.",
+    "Screening: high-risk regions may screen for H. pylori; family history of gastric cancer warrants review.",
+    "Prognosis: autoimmune gastritis has good outcome with B12 replacement; cancer risk rises with dysplasia."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Unexplained weight loss",
+  "Difficulty swallowing",
   "Persistent vomiting",
-  "Drop in haemoglobin >2 g/dL",
-  "Visible GI bleeding",
-  "New onset dysphagia"
+  "Vomiting blood",
+  "Black tarry stools",
+  "Unexplained weight loss",
+  "Severe or worsening upper abdominal pain",
+  "Pale skin with shortness of breath"
  ],
  "faq": [
   {
-   "q": "How do I differentiate atrophic gastritis from H. pylori gastritis?",
-   "a": "Atrophic gastritis shows gland loss and intestinal metaplasia on biopsy; H. pylori gastritis shows active inflammation but preserved glands."
+   "q": "What is atrophic gastritis?",
+   "a": "Chronic inflammation of the stomach lining with loss of gastric glands, leading to reduced acid and possible vitamin B12 or iron deficiency."
   },
   {
-   "q": "Why is B12 deficiency common in atrophic gastritis?",
-   "a": "Loss of parietal cells reduces intrinsic factor, impairing B12 absorption."
+   "q": "What are the main causes?",
+   "a": "Long-term Helicobacter pylori infection and autoimmune gastritis; less commonly long-term acid-suppressing medicines."
   },
   {
-   "q": "Can long‑term PPI use cause atrophic gastritis?",
-   "a": "Yes, chronic acid suppression can lead to hypochlorhydria and gland loss over time."
+   "q": "Can it lead to cancer?",
+   "a": "Yes, especially with intestinal metaplasia; regular follow-up is advised to detect changes early."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with chronic epigastric pain and iron deficiency anaemia – what is the first investigation? — Endoscopy with biopsy to look for atrophy and H. pylori.",
-  "A patient on long‑term PPI develops B12 deficiency – what is the likely mechanism? — Loss of intrinsic factor due to parietal cell atrophy.",
-  "A 60‑year‑old woman with weight loss and dysphagia – what red flag warrants urgent referral? — New onset dysphagia suggests possible gastric cancer.",
-  "You find intestinal metaplasia on biopsy – what is the next step in surveillance? — Endoscopy every 3–5 years if OLGA III/IV.",
-  "A patient with positive anti‑parietal cell antibodies – what treatment is indicated? — Vitamin B12 injections.",
-  "You have limited access to endoscopy – which surrogate test can estimate corpus atrophy? — Serum pepsinogen I/II ratio.",
-  "You suspect H. pylori but cannot perform urea breath test – what alternative test? — Anti‑H. pylori IgG serology."
+  "What is atrophic gastritis? — Chronic inflammation with loss of gastric glands, causing hypochlorhydria and possible intestinal metaplasia.",
+  "What is the commonest cause worldwide? — Long-term Helicobacter pylori infection.",
+  "How does autoimmune atrophic gastritis differ? — Antibodies attack parietal cells and intrinsic factor, causing vitamin B12 deficiency and pernicious anaemia.",
+  "What is intestinal metaplasia? — Stomach lining cells are replaced by intestinal-type cells, a precancerous change.",
+  "Which deficiencies may occur? — Vitamin B12 deficiency from poor intrinsic factor and iron deficiency from reduced acid.",
+  "What symptoms suggest complications? — Difficulty swallowing, vomiting blood, black stools, weight loss, or anaemia symptoms.",
+  "How is it diagnosed? — Upper gastrointestinal endoscopy with biopsies from the antrum and body for histology and H. pylori testing.",
+  "What is the OLGA staging system? — A biopsy-based system grading the extent and stage of gastric atrophy from zero to four.",
+  "Why is follow-up important? — Atrophic gastritis with intestinal metaplasia increases gastric cancer risk and needs surveillance.",
+  "Which conditions must be distinguished? — Peptic ulcer disease, functional dyspepsia, gastric cancer, and other causes of malabsorption."
+ ],
+ "mcqs": [
+  {
+   "q": "A 58-year-old man with long-standing dyspepsia has endoscopic gastric biopsy showing loss of gastric glands and replacement by intestinal-type epithelium. Which mechanism best explains this finding?",
+   "o": [
+    "Chronic inflammation causes progressive loss of gastric glands with intestinal metaplasia",
+    "Acute mucosal erosion heals by rapid regeneration of normal gastric glands",
+    "Autoimmune destruction targets only parietal cells without gland loss",
+    "Helicobacter pylori directly transforms gastric glands into neoplastic cells",
+    "Gastric acid hypersecretion causes glandular hypertrophy and metaplasia"
+   ],
+   "a": 0,
+   "e": "Atrophic gastritis is chronic inflammation with gland loss and intestinal metaplasia. Autoimmune disease affects parietal cells but is not the only mechanism. H. pylori does not directly transform glands into cancer. Acid hypersecretion causes hypertrophy, not atrophy."
+  },
+  {
+   "q": "A 62-year-old woman with pernicious anaemia and atrophic gastritis has macrocytic anaemia. Which investigation best confirms impaired vitamin B12 absorption due to gastric atrophy?",
+   "o": [
+    "Serum vitamin B12 level with low intrinsic factor and gastric parietal cell antibodies",
+    "Serum folate level to exclude dietary deficiency",
+    "Serum iron and ferritin to assess blood loss",
+    "Gastric pH monitoring to measure acid output",
+    "Upper gastrointestinal barium study to visualise mucosal folds"
+   ],
+   "a": 0,
+   "e": "Pernicious anaemia is confirmed by low B12 with intrinsic factor or parietal cell antibodies. Folate, iron studies, pH monitoring and barium studies do not establish B12 malabsorption from autoimmune atrophic gastritis."
+  },
+  {
+   "q": "A 55-year-old man with chronic atrophic gastritis asks about cancer risk. Which histological pattern is most strongly associated with intestinal-type gastric adenocarcinoma?",
+   "o": [
+    "Intestinal metaplasia in the setting of chronic atrophic gastritis and H. pylori infection",
+    "Signet-ring cells without gland formation in a young patient",
+    "Diffuse infiltration of the stomach wall with no precursor lesion",
+    "Acute neutrophilic infiltrates on biopsy",
+    "Hyperplastic polyps with foveolar hyperplasia"
+   ],
+   "a": 0,
+   "e": "Intestinal-type gastric cancer arises through chronic atrophic gastritis, intestinal metaplasia and H. pylori. Diffuse type has signet-ring cells and no gland formation. Acute inflammation and hyperplastic polyps are not the classic precursor sequence."
+  },
+  {
+   "q": "A 50-year-old patient with atrophic gastritis has microcytic anaemia. Which mechanism best explains iron deficiency in this setting?",
+   "o": [
+    "Hypochlorhydria reduces dietary iron solubilisation and absorption",
+    "Chronic gastric bleeding is the only cause of iron loss",
+    "Increased erythropoiesis consumes iron stores rapidly",
+    "Gastric atrophy directly destroys intestinal iron transporters",
+    "Vitamin C deficiency from poor intake blocks iron absorption"
+   ],
+   "a": 0,
+   "e": "Reduced gastric acid impairs conversion of dietary iron to absorbable ferrous form. Bleeding may contribute but is not the only mechanism. Atrophic gastritis does not destroy intestinal transporters or primarily cause vitamin C deficiency."
+  },
+  {
+   "q": "A 45-year-old with autoimmune atrophic gastritis is screened for associated conditions. Which extra-gastric autoimmune association is most characteristic?",
+   "o": [
+    "Vitiligo and autoimmune thyroid disease",
+    "Type 1 diabetes mellitus with pancreatic atrophy",
+    "Systemic lupus erythematosus with renal involvement",
+    "Rheumatoid arthritis with joint deformity",
+    "Multiple sclerosis with neurological plaques"
+   ],
+   "a": 0,
+   "e": "Autoimmune atrophic gastritis is associated with other autoimmune conditions, especially vitiligo and autoimmune thyroid disease. The other listed conditions are not characteristic associations."
+  },
+  {
+   "q": "A 70-year-old with long-standing atrophic gastritis undergoes staging. Which OLGA stage indicates no atrophy on biopsy?",
+   "o": [
+    "OLGA stage 0",
+    "OLGA stage I",
+    "OLGA stage II",
+    "OLGA stage III",
+    "OLGA stage IV"
+   ],
+   "a": 0,
+   "e": "OLGA stage 0 means no atrophy. Stages I to IV indicate increasing extent and severity of atrophic gastritis."
+  },
+  {
+   "q": "A 58-year-old man with chronic atrophic gastritis and intestinal metaplasia asks about his cancer risk. Which statement is correct?",
+   "o": [
+    "Intestinal metaplasia eliminates gastric cancer risk",
+    "Intestinal metaplasia is associated with increased gastric cancer risk",
+    "Atrophic gastritis protects against gastric cancer",
+    "Gastric cancer risk occurs only in diffuse-type gastric cancer",
+    "Endoscopic surveillance is never indicated"
+   ],
+   "a": 1,
+   "e": "Intestinal metaplasia is a precancerous change linked to increased gastric cancer risk. Atrophic gastritis does not protect against cancer. Intestinal-type, not diffuse-type, gastric cancer is associated with atrophic gastritis. Surveillance may be considered based on local resources and risk."
+  },
+  {
+   "q": "A patient with autoimmune atrophic gastritis develops fatigue and pallor. Which deficiency is most likely?",
+   "o": [
+    "Iron only",
+    "Vitamin B12 only",
+    "Folate only",
+    "Vitamin D only",
+    "Vitamin C only"
+   ],
+   "a": 1,
+   "e": "Autoimmune atrophic gastritis reduces intrinsic factor and acid, impairing vitamin B12 absorption and causing megaloblastic anaemia. Iron deficiency can occur but B12 is the classic deficiency. Folate, vitamin D and vitamin C are not the primary expected deficiencies."
+  },
+  {
+   "q": "Which organism is the commonest cause of chronic atrophic gastritis worldwide?",
+   "o": [
+    "Helicobacter pylori",
+    "Epstein-Barr virus",
+    "Candida albicans",
+    "Mycobacterium tuberculosis",
+    "Salmonella typhi"
+   ],
+   "a": 0,
+   "e": "Helicobacter pylori is the commonest and most important cause of chronic atrophic gastritis. The other organisms are not established common causes of this entity."
+  },
+  {
+   "q": "A 65-year-old woman with pernicious anaemia and atrophic gastritis presents with glossitis and peripheral neuropathy. Which vitamin deficiency explains the neurological features?",
+   "o": [
+    "Vitamin B12",
+    "Folate",
+    "Iron",
+    "Vitamin D",
+    "Vitamin A"
+   ],
+   "a": 0,
+   "e": "Vitamin B12 deficiency causes glossitis, anaemia and peripheral neuropathy. Folate deficiency can cause anaemia but not the typical neurological syndrome. Iron, vitamin D and vitamin A do not explain this combination."
+  },
+  {
+   "q": "Which histological pattern of gastric cancer is associated with chronic atrophic gastritis and intestinal metaplasia?",
+   "o": [
+    "Diffuse type",
+    "Intestinal type",
+    "Mucinous type",
+    "Signet-ring type",
+    "Undifferentiated type"
+   ],
+   "a": 1,
+   "e": "Intestinal-type gastric cancer is associated with H. pylori, chronic atrophic gastritis and intestinal metaplasia. Diffuse and signet-ring types are not the pattern linked to these precursor changes."
+  },
+  {
+   "q": "A patient with long-standing atrophic gastritis has new weight loss and early satiety. What is the most important complication to exclude?",
+   "o": [
+    "Gastric adenocarcinoma",
+    "Gastric volvulus",
+    "Mallory-Weiss tear",
+    "Dieulafoy lesion",
+    "Peptic ulcer perforation"
+   ],
+   "a": 0,
+   "e": "Atrophic gastritis with intestinal metaplasia increases gastric adenocarcinoma risk; weight loss and early satiety are alarm symptoms. The other options are not the characteristic complication of this entity."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define atrophic gastritis and name the two main causes in East Africa.",
+   "marks": 5,
+   "answer": "Atrophic gastritis is chronic inflammation of the gastric mucosa with loss of gastric glands, causing hypochlorhydria and intestinal metaplasia. The two main causes in East Africa are Helicobacter pylori infection and autoimmune gastritis."
+  },
+  {
+   "q": "How does atrophic gastritis cause vitamin B12 deficiency?",
+   "marks": 5,
+   "answer": "Loss of parietal cells reduces intrinsic factor and gastric acid. Intrinsic factor is needed for vitamin B12 absorption in the terminal ileum, so deficiency develops and may cause megaloblastic anaemia."
+  },
+  {
+   "q": "Name two premalignant changes linked to atrophic gastritis.",
+   "marks": 5,
+   "answer": "Intestinal metaplasia and dysplasia. These changes increase the risk of gastric adenocarcinoma, especially intestinal-type cancer."
+  },
+  {
+   "q": "List three clinical features of atrophic gastritis with pernicious anaemia.",
+   "marks": 5,
+   "answer": "Glossitis, fatigue from anaemia, and neurological symptoms such as paraesthesia or loss of vibration sense due to vitamin B12 deficiency."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss atrophic gastritis under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** The main causes are chronic Helicobacter pylori infection and autoimmune gastritis. Autoimmune gastritis targets parietal cells and intrinsic factor. Other causes include long-term acid suppression, but H. pylori remains the commonest worldwide. **Mechanism (4 marks)** Chronic inflammation destroys gastric glands and parietal cells. Acid output falls, producing hypochlorhydria. Intrinsic factor production falls, impairing vitamin B12 absorption in the terminal ileum. The mucosa undergoes intestinal metaplasia and may progress to dysplasia. **Clinical features (4 marks)** Many patients are asymptomatic. Possible features include upper abdominal discomfort, bloating, anaemia from iron or vitamin B12 deficiency, glossitis, fatigue, and neurological signs such as paraesthesia or impaired vibration sense. **Investigations (4 marks)** Upper gastrointestinal endoscopy with gastric biopsies is key. Histology shows gland loss, chronic inflammation and intestinal metaplasia. Testing for H. pylori may use biopsy urease testing, stool antigen testing or urea breath testing. Full blood count, serum vitamin B12, iron studies and intrinsic factor antibodies help assess deficiency. **Management (2 marks)** Eradicate H. pylori when present using guideline-based combination therapy. Replace vitamin B12 if deficient, usually by parenteral replacement in pernicious anaemia. Treat iron deficiency if present. Endoscopic surveillance is considered for extensive atrophy or dysplasia. **Complications (2 marks)** Major complications are iron-deficiency anaemia, vitamin B12-deficiency anaemia with neurological damage, and gastric adenocarcinoma. Intestinal metaplasia and dysplasia are premalignant lesions that increase cancer risk."
+  }
  ],
  "related": [
   "Helicobacter pylori infection",
-  "Gastric cancer",
   "Pernicious anaemia",
+  "Gastric adenocarcinoma",
+  "Iron deficiency anaemia",
+  "Vitamin B12 deficiency",
+  "Upper gastrointestinal endoscopy",
   "Intestinal metaplasia",
-  "Gastric ulcer",
-  "Chronic active gastritis",
-  "Autoimmune gastritis",
-  "Pepsinogen testing"
+  "Gastric MALT lymphoma"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-06",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

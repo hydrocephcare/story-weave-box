@@ -1,125 +1,450 @@
 {
  "medical": true,
- "subject": "Biochemistry & genetics",
- "summary": "Chief cells are the hormone‑producing cells of the parathyroid glands. They sense ionised calcium via the calcium‑sensing receptor and release parathyroid hormone (PTH) to maintain calcium homeostasis.",
+ "clinicalScope": "Parathyroid chief cells and calcium homeostasis in adult patients in East African and low-resource hospitals.",
+ "title": "Parathyroid Chief Cells Physiology",
+ "subject": "Physiology",
+ "summary": "Chief cells are the main cells of the parathyroid glands. They sense blood calcium and release parathyroid hormone to keep calcium steady.",
  "aka": [
-  "parathyroid chief cells",
-  "PTH‑secreting cells"
+  "Parathyroid principal cells"
+ ],
+ "glance": [
+  {
+   "a": "Cell type",
+   "b": "Predominant functional cell of the parathyroid gland."
+  },
+  {
+   "a": "Sensor",
+   "b": "Calcium-sensing receptor detects ionised calcium."
+  },
+  {
+   "a": "Hormone",
+   "b": "Releases parathyroid hormone (PTH)."
+  },
+  {
+   "a": "Role",
+   "b": "Maintains calcium homeostasis."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Chief cells line the parathyroid glands and make up >80% of the glandular tissue. Their main product is parathyroid hormone, which acts on bone, kidney and gut to raise serum calcium.",
+   "h": "Overview and homeostasis",
+   "p": "Parathyroid chief cells are the predominant functional cells of the parathyroid glands. They maintain extracellular calcium homeostasis by sensing ionised calcium and secreting parathyroid hormone (PTH).",
    "b": [
-    "Located in the posterior neck, adjacent to the thyroid",
-    "Morphologically round to polygonal with scant cytoplasm"
+    "Chief cells are round to polygonal cells with scant cytoplasm located in the parathyroid glands behind the thyroid.",
+    "They are the main source of PTH, which raises blood calcium when it falls.",
+    "PTH acts on bone, kidney and indirectly on the intestine to increase calcium availability.",
+    "A fall in ionised calcium is detected by the calcium-sensing receptor on chief cells.",
+    "High calcium suppresses PTH release through the same receptor.",
+    "Oxyphil cells are present but are not the main PTH-producing cells."
    ]
   },
   {
-   "h": "How it works",
-   "p": "When ionised calcium falls, the calcium‑sensing receptor (CaSR) on chief cells is less activated, triggering intracellular signalling that promotes PTH gene transcription and secretion.",
+   "h": "Normal physiology step by step",
+   "p": "Ionised calcium falls in the extracellular fluid. Chief cells detect this fall and release PTH into the blood.",
    "b": [
-    "PTH increases osteoclast activity via RANKL",
-    "PTH enhances renal calcium reabsorption and 1‑α‑hydroxylase activity",
-    "PTH stimulates renal conversion of 25‑OH vitamin D to active 1,25‑OH₂ vitamin D"
+    "Low ionised calcium binds less to the calcium-sensing receptor on chief cells.",
+    "Reduced receptor signalling triggers PTH synthesis and secretion.",
+    "PTH increases bone resorption by stimulating osteoclast activity through RANKL.",
+    "PTH increases renal calcium reabsorption in the distal tubule.",
+    "PTH activates renal one-alpha-hydroxylase to make active vitamin D.",
+    "Active vitamin D increases intestinal calcium absorption.",
+    "Blood calcium rises and feeds back to stop further PTH release."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "Calcium is the primary feedback signal; high calcium suppresses PTH release. Vitamin D, phosphate, and magnesium also modulate secretion.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "The calcium-sensing receptor is a G-protein-coupled receptor on the chief cell membrane. It controls PTH secretion in response to ionised calcium.",
    "b": [
-    "High 1,25‑OH₂ vitamin D binds nuclear VDR, reducing PTH transcription",
-    "Hyperphosphatemia stimulates PTH indirectly by lowering calcium",
-    "Severe hypomagnesemia impairs PTH release despite low calcium"
+    "The calcium-sensing receptor detects changes in extracellular ionised calcium concentration.",
+    "High calcium activates the receptor and inhibits PTH release.",
+    "Low calcium reduces receptor activity and permits PTH secretion.",
+    "PTH is made as pre-proPTH, then cleaved to proPTH and finally to active PTH.",
+    "PTH stimulates osteoclasts indirectly through osteoblasts and RANKL signalling.",
+    "PTH increases expression of renal one-alpha-hydroxylase for vitamin D activation.",
+    "Chief cells contain abundant rough endoplasmic reticulum and Golgi for hormone production."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Disordered chief‑cell function leads to abnormal calcium levels. Hyperfunction causes primary hyperparathyroidism; hypofunction causes hypoparathyroidism.",
+   "h": "Regulation and feedback",
+   "p": "Calcium is the primary regulator of chief cell activity through a negative feedback loop. Vitamin D and phosphate modify this control.",
    "b": [
-    "Adenoma (chief‑cell hyperplasia) → autonomous PTH → hypercalcaemia",
-    "Parathyroidectomy or autoimmune destruction → low PTH → hypocalcaemia",
-    "Genetic syndromes (MEN1, CDC73) predispose to chief‑cell tumours"
+    "Falling ionised calcium stimulates PTH release; rising calcium suppresses it.",
+    "The calcium-sensing receptor sets the calcium set-point for PTH secretion.",
+    "Active vitamin D suppresses PTH gene transcription in chief cells.",
+    "High phosphate indirectly raises PTH by lowering ionised calcium.",
+    "Low phosphate can suppress PTH secretion directly.",
+    "Chronic kidney disease reduces active vitamin D and causes secondary hyperparathyroidism with chief cell hyperplasia."
    ],
    "t": [
     {
-     "a": "Serum calcium",
-     "b": "Is calcium high or low? Guides whether PTH excess or deficiency is present"
+     "a": "Serum ionised calcium",
+     "b": "Shows the stimulus sensed by chief cells; low calcium should trigger PTH release."
     },
     {
      "a": "Intact PTH assay",
-     "b": "Elevated PTH with high calcium → primary hyperparathyroidism; low PTH with low calcium → hypoparathyroidism"
+     "b": "Confirms whether chief cell secretion matches the calcium level."
     },
     {
-     "a": "24‑hour urinary calcium",
-     "b": "Distinguishes familial hypocalciuric hypercalcaemia (low urine Ca) from primary hyperparathyroidism (high urine Ca)"
+     "a": "25-hydroxyvitamin D",
+     "b": "Checks vitamin D status that regulates chief cell activity."
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Recognising chief‑cell disorders prevents complications such as kidney stones, bone loss, cardiac arrhythmias, and severe hypocalcaemic seizures.",
+   "h": "Integration across organ systems",
+   "p": "Parathyroid chief cells sit behind the thyroid and release parathyroid hormone (PTH) when blood calcium falls. PTH acts on bone, kidney and intestine to keep calcium within a narrow range.",
    "b": [
-    "Severe hypercalcaemia (>14 mg/dL) → neuro‑cognitive decline, arrhythmia, pancreatitis",
-    "Acute hypocalcaemia → tetany, laryngospasm, seizures",
-    "Chronic hyperparathyroidism → osteoporosis, nephrolithiasis, psychiatric symptoms"
+    "PTH raises blood calcium by acting on bone, kidney and the active form of vitamin D.",
+    "Bone releases calcium through osteoclast activity driven by RANKL signalling.",
+    "Kidney reabsorbs more calcium and loses more phosphate in the urine.",
+    "Active vitamin D increases calcium absorption from the small intestine.",
+    "Low calcium can cause tingling, muscle cramps or abnormal heart rhythm."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Chief cell activity is controlled mainly by ionised calcium through the calcium-sensing receptor. Vitamin D and phosphate levels provide secondary regulation.",
+   "b": [
+    "Falling ionised calcium stimulates the calcium-sensing receptor and increases PTH release.",
+    "Rising ionised calcium suppresses PTH secretion through negative feedback.",
+    "Active vitamin D reduces PTH gene expression and secretion.",
+    "High phosphate indirectly raises PTH by lowering ionised calcium.",
+    "Chronic kidney disease reduces active vitamin D and often causes secondary hyperparathyroidism.",
+    "Magnesium deficiency can impair PTH secretion and end-organ response."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "A parathyroid adenoma, usually made of chief cells, can secrete PTH independently of calcium. This causes persistent high blood calcium with inappropriately high PTH.",
+   "b": [
+    "Adenoma cells ignore normal calcium feedback and keep secreting PTH.",
+    "Excess PTH mobilises calcium from bone and reduces urinary phosphate reabsorption.",
+    "High PTH increases active vitamin D and intestinal calcium absorption.",
+    "Persistent high calcium can cause stones, bone pain and abdominal symptoms.",
+    "Parathyroid hyperplasia may occur in chronic kidney disease or genetic syndromes.",
+    "Parathyroid carcinoma is rare and causes severe hypercalcaemia."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Primary hyperparathyroidism often presents with high calcium found on routine testing. Symptoms may affect bones, kidneys, abdomen, nerves and mind.",
+   "b": [
+    "Bone pain, fractures or osteoporosis from increased bone resorption.",
+    "Kidney stones or nephrocalcinosis from increased urinary calcium.",
+    "Abdominal pain, constipation or pancreatitis from high calcium.",
+    "Fatigue, depression, confusion or memory problems.",
+    "Increased urination and thirst from calcium effects on the kidney.",
+    "Severe hypercalcaemia can cause dehydration, abnormal heart rhythm or coma."
    ],
    "t": [
     {
-     "a": "Neck ultrasound",
-     "b": "Detects parathyroid adenoma or hyperplasia; if unavailable, rely on sestamibi scan or 4‑D CT when possible"
+     "a": "Serum adjusted calcium",
+     "b": "High calcium with high or inappropriately normal PTH supports primary hyperparathyroidism."
     },
     {
-     "a": "Bone densitometry",
-     "b": "Assesses skeletal impact of chronic PTH excess"
+     "a": "Parathyroid hormone",
+     "b": "High PTH with high calcium distinguishes primary hyperparathyroidism from other causes of hypercalcaemia."
+    },
+    {
+     "a": "25-hydroxyvitamin D",
+     "b": "Low levels may explain secondary hyperparathyroidism and should be checked before surgery."
+    },
+    {
+     "a": "Renal ultrasound",
+     "b": "Detects kidney stones or nephrocalcinosis related to hypercalciuria."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on the calcium‑PTH feedback loop, typical lab patterns, and the key differences between primary hyperparathyroidism and secondary causes.",
+   "h": "Investigations and interpretation",
+   "p": "Parathyroid chief cells sense ionised calcium and release parathyroid hormone (PTH) to maintain calcium homeostasis. Testing confirms whether this feedback loop is working.",
    "b": [
-    "Primary hyperparathyroidism: high Ca, high PTH, low phosphate",
-    "Secondary hyperparathyroidism (CKD): high PTH, low/normal Ca, high phosphate",
-    "Familial hypocalciuric hypercalcaemia: high Ca, high PTH, low urinary Ca"
+    "Ionised calcium is the physiologically active fraction measured by the calcium-sensing receptor on chief cells.",
+    "PTH acts on bone, kidney and indirectly on gut via active vitamin D to raise serum calcium.",
+    "High PTH with high calcium suggests primary hyperparathyroidism, often from a chief-cell adenoma.",
+    "High PTH with low calcium suggests secondary hyperparathyroidism from chronic kidney disease or vitamin D deficiency.",
+    "Low PTH with low calcium suggests hypoparathyroidism after neck surgery or autoimmune destruction."
+   ],
+   "t": [
+    {
+     "a": "Serum ionised calcium",
+     "b": "Answers whether calcium is low. Low ionised calcium stimulates PTH release from chief cells."
+    },
+    {
+     "a": "Serum PTH",
+     "b": "Answers whether chief cells respond appropriately. Low calcium with high PTH is appropriate; low calcium with low PTH suggests hypoparathyroidism."
+    },
+    {
+     "a": "Serum phosphate",
+     "b": "Answers whether PTH is acting on kidney. PTH lowers phosphate by reducing renal reabsorption."
+    },
+    {
+     "a": "25-hydroxyvitamin D",
+     "b": "Answers whether vitamin D deficiency is driving secondary hyperparathyroidism. Low vitamin D with high PTH is common."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Chief-cell dysfunction alters calcium and phosphate, affecting bones, kidneys, nerves and muscles. Recognise patterns on the ward.",
+   "b": [
+    "Primary hyperparathyroidism causes hypercalcaemia with inappropriately normal or high PTH.",
+    "Secondary hyperparathyroidism is common in chronic kidney disease due to phosphate retention and low active vitamin D.",
+    "Symptoms of hypercalcaemia include fatigue, nausea, constipation, polyuria and bone pain.",
+    "Hypoparathyroidism causes tingling, muscle cramps and tetany from low ionised calcium.",
+    "Chief-cell adenoma is the most common cause of primary hyperparathyroidism.",
+    "Parathyroid hormone increases renal 1-alpha-hydroxylase, raising active vitamin D and intestinal calcium absorption."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Chief cells occur in stomach and parathyroid but have different roles. Do not confuse them.",
+   "b": [
+    "Gastric chief cells secrete pepsinogen, not parathyroid hormone.",
+    "Parathyroid chief cells secrete PTH and regulate calcium, not acid or digestion.",
+    "A normal total calcium does not exclude abnormal ionised calcium if albumin is low.",
+    "PTH is not measured to diagnose gastric ulcers or gastric chief-cell disorders.",
+    "High PTH is not always primary; check calcium and kidney function first.",
+    "Oxyphil cells are rare in parathyroid adenomas; chief cells predominate."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Link calcium, PTH, phosphate and vitamin D results to chief-cell function. State the likely diagnosis and next step.",
+   "b": [
+    "Always report ionised calcium, not only total calcium, when albumin is abnormal.",
+    "Interpret PTH only alongside simultaneous calcium; PTH without calcium is meaningless.",
+    "Ask about neck surgery, kidney disease, vitamin D intake and family history.",
+    "Examine for signs of hypercalcaemia or hypocalcaemia such as tetany.",
+    "Differentiate primary from secondary hyperparathyroidism using calcium and phosphate.",
+    "Mention parathyroidectomy for symptomatic primary hyperparathyroidism when indicated."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe hypercalcaemia with mental status change, cardiac arrhythmia, or pancreatitis",
-  "Acute hypocalcaemia causing tetany, seizures, or laryngospasm"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does low calcium trigger PTH release?",
-   "a": "Low ionised calcium reduces CaSR activation, removing inhibition of the cAMP pathway that drives PTH synthesis and secretion."
+   "q": "What are chief cells?",
+   "a": "Chief cells are the main functional cells of the parathyroid glands and make parathyroid hormone."
   },
   {
-   "q": "Can chief‑cell tumours be malignant?",
-   "a": "Parathyroid carcinoma is rare; most chief‑cell tumours are benign adenomas. Malignancy is suspected with invasive growth, high serum calcium (>14 mg/dL), and markedly elevated PTH."
+   "q": "How do chief cells sense calcium?",
+   "a": "They use the calcium-sensing receptor to detect ionised calcium and release parathyroid hormone when calcium falls."
   },
   {
-   "q": "How is hypoparathyroidism managed in low‑resource settings?",
-   "a": "Oral calcium carbonate plus active vitamin D (calcitriol or alfacalcidol) is used; monitor symptoms and serum calcium when labs are available."
+   "q": "What does parathyroid hormone do?",
+   "a": "It raises blood calcium by increasing bone resorption, renal calcium reabsorption, and active vitamin D production."
   }
  ],
  "exam": [
-  "Explain the calcium‑sensing receptor mechanism in chief cells and how it regulates PTH secretion.",
-  "Interpret the laboratory pattern of primary hyperparathyroidism versus secondary hyperparathyroidism.",
-  "List the first‑line imaging modality for a suspected parathyroid adenoma and an alternative when it is unavailable."
+  "Describe the location and role of parathyroid chief cells — They sit in the posterior neck beside the thyroid and make parathyroid hormone to keep calcium normal.",
+  "How does a fall in ionised calcium trigger parathyroid hormone release — The calcium-sensing receptor on chief cells detects the fall and stimulates hormone secretion.",
+  "Name three actions of parathyroid hormone — It increases osteoclast activity through RANKL, increases renal calcium reabsorption, and stimulates active vitamin D production.",
+  "How does parathyroid hormone activate vitamin D — It stimulates renal one-alpha-hydroxylase to convert 25-hydroxyvitamin D to one-two-five-dihydroxyvitamin D.",
+  "What cell type makes up most parathyroid adenomas — Chief cells are the main component; oxyphil adenomas are rare.",
+  "What is the Zellballen pattern — Chief cells arranged in cell balls surrounded by sustentacular cells, classic for paraganglioma.",
+  "Which stomach cells make pepsinogen, gastrin, and histamine — Chief cells make pepsinogen, G cells make gastrin, and enterochromaffin-like cells make histamine.",
+  "Why is parathyroid hormone avoided as a treatment in high calcium states — It would raise calcium further and worsen hypercalcaemia.",
+  "What happens to parathyroid hormone when calcium is high — High calcium suppresses release from chief cells through the calcium-sensing receptor.",
+  "What is the effect of parathyroid hormone on phosphate — It reduces renal phosphate reabsorption, increasing phosphate excretion.",
+  "How does parathyroid hormone affect bone indirectly — It increases osteoblast RANKL, which activates osteoclasts to resorb bone.",
+  "What is the relationship between parathyroid hormone and calcium homeostasis — Negative feedback: low calcium increases parathyroid hormone, high calcium decreases it."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has low ionised calcium. Which cell type in the parathyroid gland senses this change and releases parathyroid hormone?",
+   "o": [
+    "Parathyroid chief cells via the calcium-sensing receptor",
+    "Thyroid follicular cells via thyroglobulin",
+    "Adrenal zona glomerulosa cells via angiotensin II",
+    "Pancreatic beta cells via glucose sensing",
+    "Parathyroid oxyphil cells via parathyroid hormone-related protein"
+   ],
+   "a": 0,
+   "e": "Chief cells express the calcium-sensing receptor and secrete PTH when ionised calcium falls. Follicular cells make thyroid hormone, zona glomerulosa makes aldosterone, beta cells secrete insulin, and oxyphil cells are not the main PTH source."
+  },
+  {
+   "q": "Which action of parathyroid hormone from chief cells directly raises serum calcium?",
+   "o": [
+    "Increases renal calcium reabsorption",
+    "Increases renal phosphate reabsorption",
+    "Decreases renal 1-alpha-hydroxylase activity",
+    "Decreases osteoclast RANKL signalling",
+    "Increases intestinal calcium excretion"
+   ],
+   "a": 0,
+   "e": "PTH acts on the kidney to increase calcium reabsorption. It reduces phosphate reabsorption, increases 1-alpha-hydroxylase activity, and stimulates osteoclast activity through RANKL rather than decreasing it."
+  },
+  {
+   "q": "A parathyroid adenoma is removed and histology shows nests of round cells with scant cytoplasm surrounded by sustentacular cells. Which cell type is predominant?",
+   "o": [
+    "Chief cells",
+    "Oxyphil cells",
+    "Clear cells",
+    "Transitional cells",
+    "Water-clear cells"
+   ],
+   "a": 0,
+   "e": "Parathyroid adenomas are mostly composed of chief cells. Oxyphil adenomas are rare, and clear, transitional, and water-clear cells are not the predominant cell type described."
+  },
+  {
+   "q": "A patient with chronic kidney disease has persistent secondary hyperparathyroidism. Which mechanism explains increased parathyroid chief cell activity?",
+   "o": [
+    "Sustained low ionised calcium stimulates PTH release",
+    "High phosphate directly suppresses chief cells",
+    "High calcium activates the calcium-sensing receptor",
+    "High 1,25-dihydroxyvitamin D suppresses PTH secretion",
+    "Low fibroblast growth factor 23 directly stimulates chief cells"
+   ],
+   "a": 0,
+   "e": "Low ionised calcium is sensed by the calcium-sensing receptor on chief cells, causing PTH release. High phosphate and high 1,25-dihydroxyvitamin D tend to suppress PTH, while high calcium activates the receptor."
+  },
+  {
+   "q": "Which gastric cell type secretes pepsinogen, unlike parathyroid chief cells which secrete parathyroid hormone?",
+   "o": [
+    "Gastric chief cells",
+    "G cells",
+    "Enterochromaffin-like cells",
+    "Parietal cells",
+    "D cells"
+   ],
+   "a": 0,
+   "e": "Gastric chief cells secrete pepsinogen. G cells secrete gastrin, enterochromaffin-like cells secrete histamine, parietal cells secrete acid, and D cells secrete somatostatin."
+  },
+  {
+   "q": "Which finding best supports primary hyperparathyroidism from a parathyroid chief cell adenoma?",
+   "o": [
+    "High serum calcium with high parathyroid hormone",
+    "High serum calcium with low parathyroid hormone",
+    "Low serum calcium with high parathyroid hormone",
+    "Low serum calcium with low parathyroid hormone",
+    "Normal serum calcium with high parathyroid hormone-related protein"
+   ],
+   "a": 0,
+   "e": "Primary hyperparathyroidism shows inappropriate PTH secretion with high calcium. Low calcium with high PTH suggests secondary hyperparathyroidism, while low PTH with high calcium suggests non-PTH hypercalcaemia."
+  },
+  {
+   "q": "A patient with primary hyperparathyroidism has serum calcium 3.1 mmol/L, confusion and vomiting. Which initial management is most appropriate?",
+   "o": [
+    "Oral calcium carbonate",
+    "Intravenous normal saline",
+    "Oral alendronate",
+    "Subcutaneous calcitonin",
+    "Oral cinacalcet"
+   ],
+   "a": 1,
+   "e": "Intravenous normal saline expands volume and increases calcium excretion. Oral calcium worsens hypercalcaemia. Bisphosphonates are later therapy. Calcitonin has a limited role. Cinacalcet is not initial emergency treatment."
+  },
+  {
+   "q": "A patient with chronic kidney disease and secondary hyperparathyroidism has rising phosphate and PTH. Which drug class lowers phosphate by binding it in the gut?",
+   "o": [
+    "Vitamin D analogues",
+    "Calcimimetics",
+    "Phosphate binders",
+    "Loop diuretics",
+    "Thiazide diuretics"
+   ],
+   "a": 2,
+   "e": "Phosphate binders reduce intestinal phosphate absorption. Vitamin D analogues can increase phosphate absorption. Calcimimetics lower PTH but do not bind phosphate. Diuretics are not primary phosphate binders."
+  },
+  {
+   "q": "A patient after total thyroidectomy develops perioral tingling and carpopedal spasm. Serum calcium is low. What is the most likely cause?",
+   "o": [
+    "Accidental parathyroid gland removal or injury",
+    "Thyroid hormone excess",
+    "Wound infection",
+    "Recurrent laryngeal nerve injury",
+    "Bleeding haematoma"
+   ],
+   "a": 0,
+   "e": "Parathyroid injury or removal causes hypoparathyroidism and hypocalcaemia. Thyroid hormone excess does not cause this. Wound infection does not lower calcium. Nerve injury affects voice. Haematoma causes airway compression."
+  },
+  {
+   "q": "Which finding supports primary hyperparathyroidism rather than malignancy-associated hypercalcaemia?",
+   "o": [
+    "High parathyroid hormone",
+    "High parathyroid hormone-related protein",
+    "Low alkaline phosphatase",
+    "High phosphate",
+    "Suppressed parathyroid hormone"
+   ],
+   "a": 0,
+   "e": "Primary hyperparathyroidism shows inappropriately high PTH. Malignancy often shows high PTHrP with suppressed PTH. Alkaline phosphatase may be high in bone disease. Phosphate is usually low in primary hyperparathyroidism."
+  },
+  {
+   "q": "A pregnant woman has primary hyperparathyroidism and persistent hypercalcaemia despite hydration. Which treatment is generally preferred if surgery is delayed?",
+   "o": [
+    "Cinacalcet",
+    "Bisphosphonate",
+    "Subcutaneous calcitonin",
+    "Oral phosphate supplements",
+    "Increased calcium intake"
+   ],
+   "a": 2,
+   "e": "Calcitonin can lower calcium with relatively limited fetal data and is used when benefits outweigh risks. Bisphosphonates cross the placenta and are avoided. Cinacalcet is not preferred in pregnancy. Phosphate and calcium intake do not treat hypercalcaemia."
+  },
+  {
+   "q": "Which clinical application best describes parathyroid chief cell function?",
+   "o": [
+    "Secrete pepsinogen for protein digestion",
+    "Sense ionised calcium and release PTH",
+    "Secrete gastrin to stimulate acid",
+    "Secrete histamine for acid secretion",
+    "Produce intrinsic factor for B12 absorption"
+   ],
+   "a": 1,
+   "e": "Parathyroid chief cells sense ionised calcium via CaSR and release PTH. Chief cells of the stomach secrete pepsinogen. G cells secrete gastrin. ECL cells secrete histamine. Parietal cells produce intrinsic factor."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the cell type that makes parathyroid hormone and state how a fall in ionised calcium changes its secretion.",
+   "marks": 5,
+   "answer": "Parathyroid chief cells make parathyroid hormone. A fall in ionised calcium is detected by the calcium-sensing receptor on chief cells, increasing parathyroid hormone release. Parathyroid hormone raises blood calcium by increasing bone resorption, renal calcium reabsorption and activation of vitamin D."
+  },
+  {
+   "q": "List three actions of parathyroid hormone that raise serum calcium.",
+   "marks": 5,
+   "answer": "Parathyroid hormone increases osteoclast-mediated bone resorption. It increases renal calcium reabsorption in the distal tubule. It stimulates renal 1-alpha-hydroxylase to convert 25-hydroxyvitamin D to active 1,25-dihydroxyvitamin D, increasing intestinal calcium absorption."
+  },
+  {
+   "q": "A patient has hypercalcaemia with a raised parathyroid hormone. Name the likely cell origin and the commonest cause.",
+   "marks": 5,
+   "answer": "The hormone comes from parathyroid chief cells. The commonest cause is a parathyroid adenoma, usually made of chief cells, causing primary hyperparathyroidism. Parathyroid hyperplasia is less common."
+  },
+  {
+   "q": "State two differences between parathyroid chief cells and gastric chief cells.",
+   "marks": 5,
+   "answer": "Parathyroid chief cells are in the neck beside the thyroid and secrete parathyroid hormone. Gastric chief cells are in the gastric glands and secrete pepsinogen. They have different embryonic origins, locations and functions."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe parathyroid chief cells: structure, regulation of secretion, actions of parathyroid hormone, clinical relevance and common pathology.",
+   "marks": 20,
+   "answer": "**Structure and location (4 marks)** Parathyroid chief cells are the predominant functional cells of the parathyroid glands, located in the posterior neck beside the thyroid. They are round to polygonal cells with scant cytoplasm and contain the calcium-sensing receptor. **Regulation of secretion (6 marks)** The calcium-sensing receptor detects ionised calcium. A fall in ionised calcium increases parathyroid hormone secretion from chief cells; a rise suppresses it. Parathyroid hormone secretion is also influenced by vitamin D and phosphate, but ionised calcium is the main acute regulator. **Actions of parathyroid hormone (6 marks)** Parathyroid hormone increases osteoclast activity through RANKL, releasing calcium from bone. It increases renal calcium reabsorption and stimulates renal 1-alpha-hydroxylase, converting 25-hydroxyvitamin D to active 1,25-dihydroxyvitamin D, which increases intestinal calcium absorption. It also reduces renal phosphate reabsorption. **Clinical relevance and pathology (4 marks)** Chief-cell adenoma is the commonest cause of primary hyperparathyroidism, causing hypercalcaemia with inappropriately raised parathyroid hormone. Parathyroid hyperplasia and carcinoma are rarer. Hypoparathyroidism follows parathyroid damage or removal, causing hypocalcaemia. Investigations include serum calcium, ionised calcium, phosphate and parathyroid hormone; management depends on cause and may include calcium, vitamin D or surgery."
+  }
  ],
  "related": [
-  "Parathyroid hormone (PTH)",
-  "Calcium‑sensing receptor",
-  "Primary hyperparathyroidism",
-  "Secondary hyperparathyroidism",
+  "Parathyroid gland",
+  "Hyperparathyroidism",
+  "Hypoparathyroidism",
+  "Calcium-sensing receptor",
   "Vitamin D metabolism",
-  "MEN1 syndrome",
-  "Renal osteodystrophy",
-  "Familial hypocalciuric hypercalcaemia"
+  "Osteoclast",
+  "RANKL",
+  "Paraganglioma"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

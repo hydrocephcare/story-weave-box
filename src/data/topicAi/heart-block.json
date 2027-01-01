@@ -1,158 +1,471 @@
 {
  "medical": true,
+ "clinicalScope": "Heart block in adults and children presenting to East African and low-resource hospitals.",
+ "title": "Heart Block Clinical Reasoning",
  "subject": "Medicine",
- "summary": "Heart block is a spectrum of conduction abnormalities where impulses from atria to ventricles are delayed or blocked. It ranges from first‑degree (prolonged PR) to complete (no conduction). Clinical thinking focuses on identifying the level, severity, and reversible causes to guide urgent treatment.",
+ "summary": "Heart block means the electrical signal from the upper heart chambers is delayed or stopped before reaching the lower chambers. This can make the pulse slow or irregular and cause dizziness, fainting, or cardiac arrest. It is classified by ECG as first-degree, second-degree Mobitz type I or II, or third-degree complete block.",
  "aka": [
   "AV block",
-  "Heart conduction block"
+  "atrioventricular block",
+  "conduction block"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Delayed or blocked atrial-to-ventricular electrical conduction on ECG."
+  },
+  {
+   "a": "Key test",
+   "b": "12-lead ECG showing PR interval, P waves, QRS complexes, and block type."
+  },
+  {
+   "a": "Red flag",
+   "b": "Complete heart block with syncope, hypotension, or heart failure needs urgent pacing."
+  },
+  {
+   "a": "Reversible causes",
+   "b": "Check medicines, electrolytes, ischemia, infection, and Lyme disease where relevant."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Heart block refers to impaired conduction through the atrioventricular node or His‑Purkinje system. Diagnosis is based on ECG findings: prolonged PR interval (>0.20 s) for first‑degree, dropped QRS for second‑degree, and absence of QRS for third‑degree.",
+   "h": "Definition and classification",
+   "p": "Heart block is a spectrum of conduction abnormalities where impulses from atria to ventricles are delayed or blocked. It ranges from first-degree to complete third-degree block.",
    "b": [
-    "First‑degree: PR >0.20 s, all QRS present",
-    "Second‑degree type I (Mobitz I): progressive PR prolongation, then dropped QRS",
-    "Second‑degree type II (Mobitz II): fixed PR, sudden dropped QRS",
-    "Third‑degree: complete dissociation of P waves and QRS"
-   ],
+    "First-degree: every atrial impulse reaches ventricles but PR interval is prolonged beyond 200 milliseconds.",
+    "Second-degree Mobitz type I: PR interval lengthens beat by beat until one QRS is dropped, then cycle repeats.",
+    "Second-degree Mobitz type II: fixed PR interval with intermittent non-conducted P waves without prior lengthening.",
+    "Third-degree complete block: no atrial impulses conduct to ventricles; atria and ventricles beat independently.",
+    "Narrow QRS block usually originates at or above the AV node; wide QRS block usually originates below the AV node.",
+    "Block may be permanent, transient, or intermittent depending on cause and recovery."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Heart block occurs in people with structural heart disease, electrolyte disturbance, or exposure to conduction-slowing medicines. Exact community figures for Kenya and East Africa are not reliably established.",
+   "b": [
+    "First-degree block is common in athletes, young people, and those with high vagal tone.",
+    "Mobitz type II and complete block increase with age and ischemic heart disease.",
+    "Congenital complete heart block can occur in babies born to mothers with anti-Ro or anti-La antibodies.",
+    "In East Africa, rheumatic heart disease, myocarditis, and cardiomyopathy contribute to acquired conduction disease.",
+    "Limited ECG and pacing access means many cases present late with syncope or heart failure.",
+    "Perioperative and post-myocardial-infarction patients are high-risk groups on wards."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are divided into intrinsic cardiac disease, external insults, medicines, and congenital or inherited disorders. Identifying reversible causes guides urgent treatment.",
+   "b": [
+    "Ischemic heart disease, especially inferior infarction affecting AV nodal blood supply.",
+    "Infiltrative or inflammatory disease such as sarcoidosis, Lyme carditis, or rheumatic carditis.",
+    "Degenerative fibrosis of the conduction system in older adults.",
+    "Congenital heart disease or maternal autoimmune antibodies causing congenital complete block.",
+    "Medicines including beta-blockers, non-dihydropyridine calcium-channel blockers, digoxin, and some antiarrhythmics.",
+    "Electrolyte disturbances such as high potassium or low magnesium, and hypothyroidism."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Injury or dysfunction of the sinoatrial node, AV node, or His-Purkinje system slows or stops impulse transmission. The ventricle then relies on escape rhythms, producing bradycardia and low cardiac output.",
+   "b": [
+    "Ischemia or inflammation damages nodal cells, delaying conduction and prolonging PR interval on ECG.",
+    "Progressive fibrosis destroys His-Purkinje tissue, causing dropped beats in Mobitz type II block.",
+    "Complete AV dissociation lets ventricles beat at their own slow escape rate, often below 40 beats per minute.",
+    "Reduced ventricular rate lowers cardiac output, causing dizziness, syncope, or heart failure.",
+    "Escape rhythm origin determines QRS width: narrow complex from AV junction, wide complex from ventricles.",
+    "Vagal tone increases can transiently worsen block, especially after inferior myocardial infarction."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Heart block means electrical impulses from the atria are delayed or stopped before reaching the ventricles. The heart muscle itself is usually normal; the conduction system is affected.",
+   "b": [
+    "Sinoatrial or atrioventricular node damage slows or blocks impulse formation and conduction to the ventricles.",
+    "First-degree block shows every atrial impulse conducted but with a prolonged PR interval on ECG.",
+    "Second-degree block shows some atrial impulses fail to reach the ventricles, causing dropped beats.",
+    "Complete heart block shows no atrial impulses reach the ventricles; ventricles beat from an escape rhythm.",
+    "Fibrosis, ischaemia, inflammation, or drugs can injure the atrioventricular node and bundle of His.",
+    "Organs affected: heart conduction system, especially atrioventricular node, bundle of His, and bundle branches."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms depend on how slowly the ventricles beat and whether the brain and body receive enough blood flow. Many patients with first-degree block feel nothing.",
+   "b": [
+    "First-degree block usually causes no symptoms and is found incidentally on routine ECG.",
+    "Mobitz type I causes progressive PR lengthening until a beat is dropped; may cause dizziness or fatigue.",
+    "Mobitz type II causes sudden dropped beats without warning and can progress to complete heart block.",
+    "Complete heart block causes fatigue, dizziness, syncope, breathlessness, or heart failure from slow ventricular rate.",
+    "Severe bradycardia can cause hypotension, confusion, cool extremities, or cardiac arrest.",
+    "A newborn of a mother with autoimmune antibodies may present with congenital complete heart block."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about fainting, dizziness, palpitations, breathlessness, and medicines that slow conduction. Examine pulse, blood pressure, and signs of poor perfusion.",
+   "b": [
+    "Palpate pulse for bradycardia, irregularity, or dropped beats; assess rate and rhythm carefully.",
+    "Measure blood pressure; hypotension suggests inadequate cardiac output from slow ventricular rate.",
+    "Look for pallor, sweating, cool limbs, or reduced consciousness indicating poor cerebral perfusion.",
+    "Ask about prior myocardial infarction, myocarditis, cardiac surgery, or congenital heart disease.",
+    "Review medicines including beta-blockers, calcium-channel blockers, digoxin, and lithium.",
+    "Ask about maternal autoimmune disease when assessing a newborn with bradycardia or heart failure."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "ECG is the key test; blood tests and echocardiography help find reversible causes and structural heart disease.",
    "t": [
     {
-     "a": "ECG",
-     "b": "Shows PR interval, QRS morphology, and relationship of P to QRS; confirms block type and severity"
+     "a": "12-lead ECG",
+     "b": "Answers where conduction is delayed or blocked. First-degree: PR interval longer than 200 milliseconds. Mobitz I: progressive PR lengthening then dropped QRS. Mobitz II: dropped QRS without PR change. Complete: no relationship between P waves and QRS complexes; wide or narrow escape rhythm."
+    },
+    {
+     "a": "Continuous ECG monitoring",
+     "b": "Answers whether block is intermittent or progressing; detects pauses, escape rhythms, and ventricular arrhythmias in admitted patients."
+    },
+    {
+     "a": "Electrolytes, renal function, thyroid function",
+     "b": "Answers whether hyperkalaemia, hypothyroidism, or uraemia is a reversible cause of bradycardia and block."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Answers whether structural heart disease, valve disease, or reduced systolic function contributes to symptoms or prognosis."
+    },
+    {
+     "a": "Troponin",
+     "b": "Answers whether acute myocardial infarction is causing the block, especially inferior infarction affecting atrioventricular node supply."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Heart block means atrial impulses reach the ventricles late or not at all. It must be separated from other causes of slow pulse, fainting, or cardiac arrest.",
+   "b": [
+    "Sinus bradycardia: every P wave followed by QRS, unlike block where conduction fails.",
+    "Vasovagal syncope: transient slow pulse with clear trigger and rapid recovery.",
+    "Drug-induced bradycardia from beta-blockers, calcium-channel blockers, digoxin, or clonidine.",
+    "Hypothyroidism causing bradycardia with tiredness, weight gain, and cold intolerance.",
+    "Obstructive sleep apnoea causing nocturnal bradycardia and pauses.",
+    "Inferior myocardial infarction causing AV nodal ischaemia and block."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Staging follows the degree of block and presence of symptoms. First‑degree is usually asymptomatic; second‑degree may cause syncope; third‑degree often leads to dizziness, heart failure, or sudden death.",
+   "p": "First-degree block is a prolonged PR interval with every impulse conducted. Second-degree means some atrial impulses fail to reach the ventricles. Third-degree means no atrial impulses reach the ventricles.",
    "b": [
-    "First‑degree: asymptomatic or mild fatigue",
-    "Second‑degree type I: palpitations, syncope",
-    "Second‑degree type II: higher risk of progression to complete block",
-    "Third‑degree: severe symptoms, risk of sudden death"
+    "First-degree: PR interval longer than 200 milliseconds, all P waves conducted, usually asymptomatic.",
+    "Mobitz type I: PR interval lengthens beat by beat until a QRS is dropped, often at the AV node.",
+    "Mobitz type II: fixed PR interval with sudden non-conducted P waves, often infra-nodal and high risk.",
+    "2:1 block: every second P wave conducted; cannot distinguish Mobitz I from II on surface ECG alone.",
+    "High-grade block: two or more consecutive P waves fail to conduct.",
+    "Complete heart block: atria and ventricles beat independently, with wide escape rhythm and risk of asystole."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes vary from reversible metabolic disturbances to structural heart disease. In low‑resource settings, infections and rheumatic disease are common.",
+   "h": "Management, step by step",
+   "p": "Assess ABCs, attach continuous ECG monitoring, and check blood pressure and oxygen saturation. Identify and reverse causes such as drugs, electrolyte disturbance, myocardial ischaemia, or infection.",
    "b": [
-    "Metabolic: hypokalaemia, hyperkalaemia, hypocalcaemia, hypomagnesaemia",
-    "Drug‑induced: beta‑blockers, calcium channel blockers (verapamil), digoxin, amiodarone",
-    "Structural: ischemic heart disease, myocarditis, rheumatic heart disease",
-    "Infections: HIV, TB, malaria, schistosomiasis"
+    "Give atropine for symptomatic bradycardia while preparing pacing if there is no response.",
+    "Use transcutaneous pacing immediately for unstable complete heart block or repeated asystole.",
+    "Insert transvenous pacing for persistent high-grade or complete block with symptoms or haemodynamic compromise.",
+    "Stop beta-blockers, calcium-channel blockers, digoxin, or clonidine if they may be causing the block.",
+    "Treat underlying myocardial ischaemia, hypothyroidism, electrolyte disturbance, or infection.",
+    "Insert a permanent pacemaker for symptomatic complete heart block or Mobitz type II after reversible causes are excluded."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Symptoms depend on severity. First‑degree is often silent. Second‑degree can cause dizziness or syncope. Third‑degree leads to fatigue, chest pain, heart failure, or sudden collapse.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Atropine blocks vagal effects on the heart to increase sinus and AV nodal conduction. Isoprenaline increases heart rate and conduction as a temporary bridge to pacing.",
    "b": [
-    "Palpitations, dizziness, syncope",
-    "Chest discomfort, dyspnoea, fatigue",
-    "Rapid onset of heart failure signs"
+    "Atropine mechanism: competitive muscarinic acetylcholine receptor antagonist that reduces vagal slowing of the SA and AV nodes.",
+    "Atropine pharmacokinetics: rapid IV effect, short duration, metabolised by hepatic esterases and excreted in urine.",
+    "Atropine adverse effects: dry mouth, blurred vision, urinary retention, tachycardia, and paradoxical bradycardia with very low doses.",
+    "Atropine contraindications: glaucoma, urinary retention, and known hypersensitivity; use caution in ischaemic heart disease.",
+    "Atropine interactions: additive tachycardia with other anticholinergics; reduced effect with anticholinesterase drugs.",
+    "Monitor heart rate, blood pressure, rhythm, urine output, and signs of anticholinergic toxicity after atropine."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Beyond ECG, investigations aim to uncover reversible causes and assess haemodynamic impact.",
+   "h": "Complications and red flags",
+   "p": "Heart block means the electrical signal from the atria to the ventricles is delayed or stopped. Severe forms can cause low blood pressure, fainting, cardiac arrest, or death.",
    "b": [
-    "Serum electrolytes – rule out hypokalaemia/hyperkalaemia",
-    "CBC – look for anemia, infection",
-    "Echocardiography – assess structural heart disease",
-    "Holter monitoring – detect intermittent block",
-    "Blood cultures – if infective endocarditis suspected"
+    "Complete heart block can stop effective pumping and cause sudden loss of consciousness or cardiac arrest.",
+    "Slow heart rate reduces blood flow to the brain and may cause dizziness, confusion, or fainting.",
+    "Prolonged poor perfusion can lead to heart failure or shock.",
+    "New heart block after a heart attack suggests damage to the conduction system and carries higher risk.",
+    "Red flags include chest pain, severe shortness of breath, fainting, cold clammy skin, or very slow pulse.",
+    "Verapamil combined with a beta-blocker can cause profound bradycardia and complete heart block."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Some patients need different assessment or treatment because of age, pregnancy, or other illness.",
+   "b": [
+    "Pregnancy: complete heart block in the newborn may need a pacemaker; maternal autoimmune antibodies can cross the placenta.",
+    "Breastfeeding: most anti-arrhythmic drugs require specialist review before use; avoid drugs that slow conduction unless essential.",
+    "Newborns and children: congenital complete heart block may present with poor feeding, breathlessness, or fainting.",
+    "Older people: age-related fibrosis of the conduction system is a common cause and symptoms may be mistaken for frailty.",
+    "Kidney disease: drug clearance falls, increasing risk of drug-induced bradycardia and heart block.",
+    "Liver disease: altered drug metabolism can raise levels of rate-slowing medicines and worsen block.",
+    "HIV: some infections and medicines can affect the conduction system; review all current drugs."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on avoiding reversible causes and monitoring patients at risk. Ongoing follow-up detects progression and guides pacing decisions.",
+   "b": [
+    "Primary prevention: treat ischemic heart disease, control electrolytes, and avoid unnecessary conduction-slowing drug combinations.",
+    "Secondary prevention: continuous ECG monitoring after myocardial infarction to detect new or worsening block early.",
+    "Tertiary prevention: permanent pacemaker for symptomatic complete heart block to prevent arrest and improve survival.",
+    "No vaccine prevents heart block; rubella vaccination in childhood can prevent congenital rubella-associated heart defects.",
+    "Screening: check ECG in patients with fainting, slow pulse, or before starting drugs that slow AV conduction.",
+    "Public health: ensure access to ECG, pacemaker services, and trained staff in district hospitals.",
+    "Prognosis depends on the level of block, reversibility of cause, and timely pacing when indicated."
    ],
    "t": [
     {
-     "a": "Serum potassium",
-     "b": "Low → risk of ventricular arrhythmias; high → risk of bradyarrhythmias and block"
+     "a": "12-lead ECG",
+     "b": "Shows PR interval, dropped QRS complexes, and atrial-ventricular dissociation to classify the degree of block."
     },
     {
-     "a": "Echocardiogram",
-     "b": "Yes → consider pacemaker or surgery; no → focus on reversible causes"
+     "a": "Continuous ECG monitoring",
+     "b": "Detects progression to complete block, pauses, or dangerous ventricular rhythms in high-risk patients."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Urgent red flags include syncope, chest pain, or signs of heart failure. Complications can be sudden death or progression to higher‑grade block.",
-   "b": [
-    "Syncope or near‑syncope",
-    "Chest pain or dyspnoea",
-    "Signs of heart failure (edema, orthopnea)"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat reversible causes first, then provide supportive care. Pacemaker insertion is definitive for symptomatic or high‑grade block.",
-   "b": [
-    "Correct electrolytes – replace potassium or magnesium",
-    "Discontinue offending drugs – stop beta‑blockers or verapamil",
-    "Treat infections – antibiotics for TB, malaria, etc.",
-    "If symptomatic or high‑grade: temporary pacing, then permanent pacemaker"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular ECG monitoring, medication review, and management of underlying conditions reduce recurrence.",
-   "b": [
-    "Annual ECG for known block",
-    "Review drugs that affect conduction",
-    "Control rheumatic fever, HIV, TB",
-    "Patient education on symptom recognition"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic bradycardia or conduction delay include sinus bradycardia, atrial fibrillation with slow ventricular response, and drug‑induced sinus node dysfunction.",
-   "b": [
-    "Sinus bradycardia – regular rhythm, normal PR",
-    "Atrial fibrillation – irregular rhythm, no P waves",
-    "Sinus node dysfunction – pauses but normal PR interval"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low‑grade block may appear normal on a single ECG; electrolytes can be falsely normal if sampled late.",
-   "b": [
-    "PR interval may be normal in intermittent block",
-    "Electrolytes may normalize after correction but still cause block"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden syncope or loss of consciousness",
-  "Chest pain or new heart failure symptoms",
-  "Rapid deterioration in rhythm or blood pressure"
+  "chest pain",
+  "fainting or near fainting",
+  "shortness of breath",
+  "new confusion",
+  "very slow pulse",
+  "palpitations with dizziness"
  ],
  "faq": [
   {
-   "q": "Can heart block be inherited?",
-   "a": "Yes, some forms like complete heart block can be familial, but most are acquired."
+   "q": "What is heart block?",
+   "a": "A delay or block of electrical impulses travelling from the atria to the ventricles."
   },
   {
-   "q": "What is the most dangerous type?",
-   "a": "Complete (third‑degree) block is most dangerous because it can cause sudden death if untreated."
+   "q": "What are the main types?",
+   "a": "First-degree, second-degree Mobitz I, second-degree Mobitz II, and third-degree or complete heart block."
   },
   {
-   "q": "Do all patients need a pacemaker?",
-   "a": "Only symptomatic or high‑grade block patients benefit; low‑grade block often requires no intervention."
+   "q": "When is a pacemaker needed?",
+   "a": "For symptomatic high-grade or complete heart block, or when reversible causes are absent."
   }
  ],
  "exam": [
-  "Explain the ECG differences between first‑degree, second‑degree type I, second‑degree type II, and third‑degree heart block.",
-  "Describe the first‑line management of a patient with symptomatic complete heart block in a low‑resource setting.",
-  "List three reversible causes of heart block and how you would investigate each."
+  "What does first-degree heart block show on ECG? — Prolonged PR interval with every P wave followed by a QRS complex.",
+  "What distinguishes Mobitz I from Mobitz II? — Mobitz I has progressive PR prolongation before a dropped beat; Mobitz II has sudden dropped beats without PR change.",
+  "What ECG pattern indicates complete heart block? — Atria and ventricles beat independently with no relationship between P waves and QRS complexes.",
+  "Why is the combination of verapamil and a beta-blocker avoided? — It can cause profound bradycardia and complete heart block.",
+  "Which reversible causes should be sought in a patient with heart block? — Ischaemia, electrolyte disturbance, medication effects, infection, and infiltrative disease.",
+  "Why are inferior myocardial infarctions associated with heart block? — Ischaemia of the AV node in right coronary artery territory and increased vagal tone.",
+  "What immediate treatment is needed for unstable complete heart block? — Urgent pacing while preparing definitive pacing.",
+  "Which patients need continuous ECG monitoring? — Those with new heart block, bradycardia, or acute coronary syndrome.",
+  "What complication should be watched for in endocarditis with persistent fever? — New heart block suggests perivalvular abscess.",
+  "What finding suggests congenital complete heart block in a newborn? — Slow ventricular rate requiring pacemaker insertion.",
+  "How is the site of block determined? — By analysing the relationship between P waves and QRS complexes and the QRS width.",
+  "What is the risk of untreated high-grade heart block? — Syncope, heart failure, and sudden cardiac death."
+ ],
+ "mcqs": [
+  {
+   "q": "A 68-year-old man with inferior myocardial infarction has a PR interval of 260 milliseconds on ECG. He is haemodynamically stable. Which finding defines first-degree heart block?",
+   "o": [
+    "P waves are present but every second P wave fails to conduct to the ventricles",
+    "PR interval is prolonged with every atrial impulse conducted to the ventricles",
+    "No relationship exists between P waves and QRS complexes",
+    "PR interval progressively shortens until a QRS complex is dropped",
+    "QRS complexes are wide with no visible P waves"
+   ],
+   "a": 1,
+   "e": "First-degree heart block is a prolonged PR interval with every P wave followed by a QRS complex. The other options describe second-degree Mobitz type II, complete heart block, second-degree Mobitz type I, and ventricular rhythm."
+  },
+  {
+   "q": "A 72-year-old woman has dizziness and ECG shows P waves and QRS complexes with no fixed relationship and atrial rate faster than ventricular rate. Which block is this?",
+   "o": [
+    "First-degree heart block",
+    "Second-degree Mobitz type I heart block",
+    "Second-degree Mobitz type II heart block",
+    "Complete heart block",
+    "Sinus bradycardia"
+   ],
+   "a": 3,
+   "e": "Complete heart block shows AV dissociation with P waves and QRS complexes unrelated to each other. First-degree has prolonged PR conduction, Mobitz type I has progressive PR lengthening before a dropped beat, Mobitz type II has sudden non-conducted P waves with fixed PR, and sinus bradycardia has normal 1:1 conduction."
+  },
+  {
+   "q": "A 55-year-old man on verapamil and atenolol develops syncope and complete heart block. Which mechanism best explains this interaction?",
+   "o": [
+    "Enhanced automaticity of the sinoatrial node",
+    "Increased triggered activity in the Purkinje fibres",
+    "Additive slowing of atrioventricular nodal conduction",
+    "Re-entry within the atrial myocardium",
+    "Accelerated junctional escape rhythm"
+   ],
+   "a": 2,
+   "e": "Verapamil and beta-blockers both slow AV nodal conduction, and together can cause profound bradycardia or complete heart block. The other options describe arrhythmia mechanisms not produced by this drug combination."
+  },
+  {
+   "q": "A 40-year-old woman with systemic lupus erythematosus delivers a baby who has complete heart block requiring pacing. Which maternal antibody is most associated with this condition?",
+   "o": [
+    "Anti-double-stranded DNA",
+    "Anti-Smith",
+    "Anti-Ro/SSA",
+    "Anti-La/SSB",
+    "Anti-cardiolipin"
+   ],
+   "a": 2,
+   "e": "Neonatal complete heart block is classically associated with maternal anti-Ro/SSA antibodies crossing the placenta and causing fetal conduction tissue injury. Anti-double-stranded DNA and anti-Smith are lupus markers, anti-La may coexist, and anti-cardiolipin is linked to thrombosis and pregnancy loss."
+  },
+  {
+   "q": "A 60-year-old man has intermittent complete heart block with narrow QRS complexes and a junctional escape rate of 50 beats per minute. Where is the block most likely located?",
+   "o": [
+    "Sinoatrial node",
+    "Atrioventricular node",
+    "Bundle of His",
+    "Left bundle branch",
+    "Right bundle branch"
+   ],
+   "a": 1,
+   "e": "A narrow QRS with a stable junctional escape rhythm suggests block at or above the AV node, with a functioning junctional escape pacemaker. Infranodal block usually produces a wide QRS and a slower, less reliable ventricular escape rhythm."
+  },
+  {
+   "q": "A 50-year-old man has fever, new murmur, and new complete heart block. Which complication of infective endocarditis does this suggest?",
+   "o": [
+    "Pericardial effusion",
+    "Pulmonary embolism",
+    "Aortic root abscess",
+    "Septic pulmonary emboli",
+    "Immune complex glomerulonephritis"
+   ],
+   "a": 2,
+   "e": "New heart block in infective endocarditis suggests extension of infection into the aortic root or interventricular septum near the conduction system, classically an aortic root abscess. The other options are complications that do not typically directly cause new heart block."
+  },
+  {
+   "q": "A patient with inferior myocardial infarction develops new complete heart block with hypotension and pulmonary oedema. Which is the most appropriate initial management?",
+   "o": [
+    "Atropine",
+    "Transcutaneous pacing",
+    "Isoprenaline infusion",
+    "Transvenous pacing",
+    "Observation with telemetry"
+   ],
+   "a": 3,
+   "e": "Complete heart block with haemodynamic compromise requires urgent transvenous pacing. Atropine is unlikely to work when the block is infra-nodal. Transcutaneous pacing is a bridge only. Observation is unsafe in instability."
+  },
+  {
+   "q": "A patient on verapamil develops symptomatic bradycardia and first-degree heart block. Which drug class should be avoided in combination?",
+   "o": [
+    "Beta-blocker",
+    "Digoxin",
+    "Amiodarone",
+    "Calcium channel blocker",
+    "Nitrate"
+   ],
+   "a": 0,
+   "e": "Verapamil plus a beta-blocker can cause profound bradycardia and heart block. The other listed drugs do not carry the same specific additive AV-nodal depression warning in this context."
+  },
+  {
+   "q": "A neonate born to a mother with systemic lupus erythematosus has complete heart block. What is the most likely associated maternal antibody?",
+   "o": [
+    "Anti-Ro",
+    "Anti-dsDNA",
+    "Anti-Smith",
+    "Anti-RNP",
+    "Anti-centromere"
+   ],
+   "a": 0,
+   "e": "Neonatal lupus with complete heart block is classically associated with maternal anti-Ro antibodies. Anti-dsDNA and anti-Smith are more specific for lupus activity but not this fetal conduction lesion."
+  },
+  {
+   "q": "A patient with complete heart block has a wide QRS escape rhythm and syncope. Where is the block most likely located?",
+   "o": [
+    "Sinoatrial node",
+    "Atrioventricular node",
+    "Bundle of His",
+    "Bundle branches",
+    "Atrial myocardium"
+   ],
+   "a": 2,
+   "e": "A wide QRS escape rhythm with syncope suggests infra-nodal block at or below the His bundle. AV nodal blocks usually have a narrow QRS junctional escape rhythm."
+  },
+  {
+   "q": "Which ECG finding defines first-degree heart block?",
+   "o": [
+    "PR interval longer than 200 ms",
+    "PR interval shorter than 120 ms",
+    "P waves not related to QRS",
+    "Progressive PR prolongation then dropped QRS",
+    "Intermittent non-conducted P waves"
+   ],
+   "a": 0,
+   "e": "First-degree heart block is a prolonged PR interval above 200 ms with every P wave conducted. The other patterns describe higher-degree blocks."
+  },
+  {
+   "q": "A patient with complete heart block develops fever, new murmur, and embolic stroke. Which complication is most likely?",
+   "o": [
+    "Infective endocarditis",
+    "Rheumatic fever",
+    "Pericarditis",
+    "Dissecting aneurysm",
+    "Heart failure"
+   ],
+   "a": 0,
+   "e": "New structural heart disease with embolic phenomena and fever suggests infective endocarditis, which can cause new heart block through perivalvular abscess extension."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define first-degree heart block and state the ECG finding.",
+   "marks": 5,
+   "answer": "First-degree heart block is delayed atrioventricular conduction with every atrial impulse conducted to the ventricles. The ECG shows a PR interval longer than 200 milliseconds. It is usually asymptomatic and requires no treatment unless symptomatic or progressive."
+  },
+  {
+   "q": "Distinguish Mobitz type I from Mobitz type II second-degree heart block on ECG.",
+   "marks": 5,
+   "answer": "Mobitz type I shows progressive PR interval prolongation until a P wave is not conducted and a QRS complex is dropped, then the cycle repeats. Mobitz type II shows a constant PR interval with intermittent non-conducted P waves and dropped QRS complexes, often with a wide QRS."
+  },
+  {
+   "q": "List three reversible causes of acquired heart block.",
+   "marks": 5,
+   "answer": "Ischaemic heart disease, particularly inferior myocardial infarction; electrolyte disturbance such as hyperkalaemia; and drug effects including beta-blockers, calcium-channel blockers and digoxin. Lyme disease and hypothyroidism are additional reversible causes."
+  },
+  {
+   "q": "A patient with complete heart block has systolic blood pressure 80 mmHg and confusion. What is the immediate treatment?",
+   "marks": 5,
+   "answer": "Give atropine while preparing transcutaneous pacing. If atropine fails or the patient is unstable, start transvenous pacing urgently. Treat reversible causes and arrange definitive pacing. Do not delay pacing for further investigations in unstable bradycardia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, management and complications of heart block.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Heart block may be congenital or acquired. Congenital complete heart block is associated with maternal anti-Ro or anti-La antibodies, especially in neonatal lupus. Acquired causes include ischaemic heart disease, particularly inferior myocardial infarction affecting atrioventricular node supply, myocarditis including Lyme disease, infiltrative diseases such as sarcoidosis and amyloidosis, connective tissue disease, electrolyte abnormalities especially hyperkalaemia, hypothyroidism, and drugs including beta-blockers, non-dihydropyridine calcium-channel blockers and digoxin. Surgery and fibrosis of the conduction system with ageing also cause block. **Mechanism (5 marks)** Heart block is impaired electrical conduction from atria to ventricles. First-degree block shows delayed conduction with every impulse conducted. Mobitz type I shows progressive PR prolongation until a beat is dropped, usually at the atrioventricular node. Mobitz type II shows sudden non-conduction with a fixed PR interval, usually below the node. Complete heart block means no atrial impulses reach the ventricles, so an independent ventricular escape rhythm maintains a slow heart rate. **Features (5 marks)** First-degree block is usually asymptomatic. Second-degree block may cause palpitations, dizziness or presyncope. Complete heart block causes fatigue, exertional dyspnoea, syncope, confusion, hypotension, signs of poor perfusion and, in severe cases, seizures or cardiac arrest. Cannon A waves may be seen in the neck when atria contract against closed tricuspid valves. Variable intensity of the first heart sound may occur. **Investigations (5 marks)** A 12-lead ECG confirms the type and measures PR interval, QRS width and escape rhythm rate. Continuous ECG monitoring detects progression. Echocardiography assesses structure and function. Blood tests include electrolytes, renal function, thyroid function and troponin when ischaemia is suspected. Test for Lyme disease or autoimmune antibodies when clinically indicated. **Management (10 marks)** Treat reversible causes and stop offending drugs. Asymptomatic first-degree block needs observation. Symptomatic Mobitz type II or complete block requires pacing. Unstable patients receive atropine and urgent transcutaneous pacing followed by transvenous pacing. Permanent pacemaker insertion is indicated for symptomatic complete heart block and certain high-grade blocks. Avoid combining verapamil with beta-blockers because this risks profound bradycardia and complete heart block. **Complications (5 marks)** Complete heart block can cause reduced cardiac output, hypotension, heart failure, syncope, falls and injury, sudden cardiac arrest and death. In neonates, congenital complete heart block may cause hydrops, heart failure and the need for early pacemaker insertion. Pacemaker complications include infection, lead displacement and pneumothorax."
+  }
  ],
  "related": [
-  "Atrioventricular node",
-  "Electrolyte disturbances",
-  "Rheumatic heart disease",
-  "Pacemaker implantation",
-  "Sinus node dysfunction"
+  "First-degree heart block",
+  "Second-degree Mobitz I heart block",
+  "Second-degree Mobitz II heart block",
+  "Complete heart block",
+  "Acute coronary syndrome",
+  "Infective endocarditis",
+  "Bradycardia",
+  "Temporary pacing"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

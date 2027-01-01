@@ -1,168 +1,424 @@
 {
  "medical": true,
+ "clinicalScope": "Thrombotic thrombocytopenic purpura in adults in East African and low-resource hospitals.",
+ "title": "Thrombotic thrombocytopenic purpura",
  "subject": "Pathology",
- "summary": "Thrombotic Thrombocytopenic Purpura (TTP) is a life‑threatening microangiopathy caused by severe ADAMTS13 deficiency, leading to ultra‑large VWF multimers, platelet‑rich microthrombi, MAHA, and organ dysfunction.",
+ "summary": "TTP causes tiny blood clots throughout the body, using up platelets and breaking red cells. It is defined by microangiopathic haemolytic anaemia, severe thrombocytopenia, and organ injury from very low ADAMTS13 activity.",
  "aka": [
-  "Acquired ADAMTS13 deficiency"
+  "Moschcowitz syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Defect",
+   "b": "Severe ADAMTS13 deficiency allowing ultra-large VWF multimers."
+  },
+  {
+   "a": "Key test",
+   "b": "ADAMTS13 activity below 10 percent."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Urgent plasma exchange with corticosteroids."
+  },
+  {
+   "a": "Avoid",
+   "b": "Platelet transfusion unless life-threatening bleeding."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "TTP is a thrombotic microangiopathy defined by ADAMTS13 activity <10% with clinical pentad of MAHA, severe thrombocytopenia, neurologic change, renal impairment, and fever.",
+   "h": "Definition and classification",
+   "p": "TTP is a thrombotic microangiopathy with widespread platelet-rich microthrombi. It is classified as acquired immune-mediated, congenital, or secondary to drugs, pregnancy, infection, cancer, or autoimmune disease.",
    "b": [
-    "Diagnose by peripheral smear (schistocytes) and ADADMT13 assay if available",
-    "Use PLASMIC score to estimate likelihood before ADAMTS13 result"
-   ],
+    "Core pentad: fever, microangiopathic haemolytic anaemia, thrombocytopenia, neurological dysfunction, renal dysfunction.",
+    "Diagnosis does not require all five features; anaemia and low platelets are essential.",
+    "Schistocytes are red cell fragments seen on blood film from shear stress in narrowed vessels.",
+    "Acquired TTP results from autoantibodies against ADAMTS13.",
+    "Congenital Upshaw-Schulman syndrome is due to inherited ADAMTS13 gene mutation.",
+    "Secondary TTP is associated with drugs, pregnancy, infection, malignancy, or systemic lupus erythematosus."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Most adult TTP is acquired through immune inhibition of ADAMTS13. Rare congenital disease presents in childhood but may first appear in adulthood.",
+   "b": [
+    "Autoantibodies neutralise ADAMTS13 protease in acquired immune-mediated TTP.",
+    "ADAMTS13 gene mutation causes congenital Upshaw-Schulman syndrome.",
+    "Pregnancy, especially second and third trimester, can trigger TTP.",
+    "Some chemotherapy, immunosuppressants, and antiplatelet drugs are associated.",
+    "HIV infection and systemic lupus erythematosus increase risk.",
+    "Cancer, stem-cell transplant, and severe infection may precede secondary TTP."
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "ADAMTS13 deficiency leaves ultra-large von Willebrand factor multimers active in the circulation. These multimers capture platelets and form microthrombi in small vessels.",
+   "b": [
+    "ADAMTS13 activity falls below 10 percent, impairing cleavage of VWF multimers.",
+    "Ultra-large VWF multimers persist and bind platelets excessively.",
+    "Platelet-rich microthrombi obstruct arterioles and capillaries.",
+    "Red cells fragment while passing through narrowed vessels, causing schistocytes.",
+    "Consumption of platelets produces severe thrombocytopenia and purpura.",
+    "Microvascular occlusion causes neurological symptoms, renal injury, and organ ischaemia."
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Organs show widespread hyaline microthrombi in small arteries and capillaries. The spleen is often enlarged from platelet destruction.",
+   "b": [
+    "Hyaline platelet-fibrin thrombi occur in arterioles and capillaries.",
+    "Brain and kidney are most commonly affected.",
+    "Myocardium and gastrointestinal tract may also contain microthrombi.",
+    "Splenomegaly reflects increased platelet sequestration and destruction.",
+    "Red pulp shows haemosiderin from chronic red cell fragmentation.",
+    "No large vessel thrombosis or gross infarcts are typical in early disease."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "TTP shows platelet-rich hyaline thrombi in small vessels, especially brain, heart and kidneys. Red cells are sheared as they pass these fibrin strands.",
+   "b": [
+    "Hyaline thrombi composed mainly of platelets in arterioles and capillaries.",
+    "Schistocytes are fragmented red cells seen on peripheral blood smear.",
+    "Fibrin deposition is usually minimal compared with disseminated intravascular coagulation.",
+    "ADAMTS13 deficiency allows ultra-large von Willebrand factor multimers to persist.",
+    "Platelet consumption causes severe thrombocytopenia without major coagulation factor loss."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "TTP causes a pentad: microangiopathic haemolytic anaemia, thrombocytopenia, neurological symptoms, renal dysfunction and fever. Plasma exchange should not wait for all five features.",
+   "b": [
+    "Purpura and petechiae from low platelets; bleeding is usually mild.",
+    "Headache, confusion, seizures or focal deficits from microthrombi in brain.",
+    "Fatigue, pallor and jaundice from haemolytic anaemia.",
+    "Oliguria or raised creatinine from renal microangiopathy.",
+    "Fever and malaise may precede neurological signs.",
+    "Platelet transfusion can worsen thrombosis and is generally avoided unless life-threatening bleeding occurs."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis rests on Coombs-negative haemolytic anaemia, thrombocytopenia, schistocytes and very low ADAMTS13 activity. Start plasma exchange on clinical suspicion before results return.",
    "t": [
     {
      "a": "Peripheral blood smear",
-     "b": "Does the patient have fragmented red cells? → Presence of schistocytes confirms microangiopathic hemolysis."
+     "b": "Answers whether red cells are fragmented; numerous schistocytes support microangiopathic haemolysis."
     },
     {
-     "a": "ADAMTS13 activity assay",
-     "b": "Is activity <10%? → Strongly supports TTP; if unavailable, rely on PLASMIC score."
+     "a": "Lactate dehydrogenase",
+     "b": "Answers degree of haemolysis and tissue ischaemia; markedly raised in active TTP."
     },
     {
-     "a": "PLASMIC score",
-     "b": "What is the pre‑test probability? → Score ≥6 indicates high risk, prompting urgent plasma exchange."
+     "a": "ADAMTS13 activity",
+     "b": "Confirms severe deficiency; less than 10 percent supports immune or congenital TTP."
+    },
+    {
+     "a": "Direct Coombs test",
+     "b": "Excludes immune haemolytic anaemia; negative in TTP."
+    },
+    {
+     "a": "Platelet count, creatinine, neurology review",
+     "b": "Establishes the pentad and guides urgency of plasma exchange."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is gauged by organ involvement and PLASMIC score; no formal stage, but high‑risk patients need immediate plasma exchange and ICU care.",
+   "h": "Grading and staging",
+   "p": "TTP has no formal tumour-like staging system. Severity is described by ADAMTS13 activity, organ involvement and response to plasma exchange.",
    "b": [
-    "Neurologic deficits or rising creatinine signal severe disease",
-    "Platelet count <30 × 10⁹/L and LDH >2× upper limit suggest high burden"
+    "ADAMTS13 activity below 10 percent defines severe deficiency and high relapse risk.",
+    "Neurological involvement indicates severe disease and warrants urgent treatment.",
+    "Renal dysfunction is usually milder than in haemolytic uraemic syndrome.",
+    "Persistent thrombocytopenia or rising LDH after plasma exchange predicts relapse.",
+    "Congenital deficiency presents early and requires plasma infusion rather than immune suppression."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most TTP is acquired, immune‑mediated anti‑ADAMTS13 antibodies; secondary causes include infections, drugs, pregnancy, and autoimmune diseases.",
+   "h": "Complications and prognosis",
+   "p": "TTP causes tiny blood clots that block small vessels, leading to organ damage. Without prompt plasma exchange it is often fatal.",
    "b": [
-    "Autoimmune anti‑ADAMTS13 antibodies (most common)",
-    "HIV, hepatitis B, malaria, TB – relevant in low‑resource settings",
-    "Drugs: quinine, ticlopidine, clopidogrel, cyclosporine",
-    "Pregnancy/post‑partum period"
+    "Microangiopathic haemolytic anaemia with schistocytes and severe thrombocytopenia.",
+    "Neurological signs such as confusion, headache, seizures or focal deficits.",
+    "Acute kidney injury may occur but is usually less prominent than in HUS.",
+    "Cardiac ischaemia or myocardial infarction from platelet-rich microthrombi.",
+    "Bleeding from severe thrombocytopenia, including mucosal or petechial bleeding.",
+    "Untreated TTP carries high mortality; plasma exchange greatly improves survival."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop sudden fatigue, pallor, petechiae, bruising, confusion or seizures, and may have mild renal dysfunction or fever.",
+   "h": "Treatment principles",
+   "p": "Urgent plasma exchange removes autoantibodies and replaces ADAMTS13. Corticosteroids suppress immune-mediated ADAMTS13 inhibition.",
    "b": [
-    "Fatigue, dyspnea from anemia",
-    "Petechiae, mucosal bleeding from thrombocytopenia",
-    "Altered mental status, seizures, headache",
-    "Creatinine rise or oliguria (often mild)"
+    "Start plasma exchange immediately once TTP is strongly suspected; do not wait for ADAMTS13 result.",
+    "Give high-dose corticosteroids alongside plasma exchange in immune-mediated TTP.",
+    "Platelet transfusion is generally avoided unless life-threatening bleeding occurs.",
+    "Treat hypertension and manage organ complications supportively.",
+    "Caplacizumab may be used where available to inhibit VWF-platelet interaction.",
+    "Monitor daily platelet count, LDH and neurological status during plasma exchange."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Lab work focuses on hemolysis, platelet count, renal function, and ADAMTS13 activity; imaging only if neurologic signs demand.",
+   "h": "Clinical-pathological correlations",
+   "p": "ADAMTS13 deficiency allows ultra-large von Willebrand factor multimers to persist. These bind platelets and form microthrombi in small vessels.",
    "b": [
-    "CBC, peripheral smear, LDH, bilirubin, haptoglobin",
-    "Renal panel, urinalysis for hematuria",
-    "ADAMTS13 activity, inhibitor assay"
+    "Red cells shear as they pass through fibrin-rich microthrombi, producing schistocytes.",
+    "Platelet consumption causes severe thrombocytopenia and purpura.",
+    "Microthrombi in brain and heart explain neurological and ischaemic symptoms.",
+    "ADAMTS13 activity below 10 percent supports immune-mediated TTP.",
+    "Schistocytes also occur in HUS and DIC, so clinical context is essential.",
+    "Renal involvement is usually milder in TTP than in typical HUS."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Suspect TTP in a patient with anaemia, low platelets, neurological symptoms and kidney dysfunction. Look for schistocytes and raised LDH.",
+   "b": [
+    "Check for fever, neurological deficit, renal impairment, thrombocytopenia and haemolysis.",
+    "Request full blood count, blood film, LDH, haptoglobin, creatinine and ADAMTS13 activity.",
+    "Distinguish TTP from DIC using coagulation profile and fibrinogen; DIC usually has abnormal clotting.",
+    "Avoid platelet transfusion unless bleeding is life-threatening.",
+    "Arrange urgent plasma exchange and haematology referral without delay.",
+    "Explain to the patient that plasma exchange replaces missing ADAMTS13 and removes harmful antibodies."
    ],
    "t": [
     {
-     "a": "CBC with smear",
-     "b": "Is there anemia with schistocytes and low platelets? → Confirms MAHA and thrombocytopenia."
+     "a": "ADAMTS13 activity",
+     "b": "Below 10 percent supports immune-mediated TTP; result should not delay plasma exchange."
     },
     {
-     "a": "LDH and indirect bilirubin",
-     "b": "Are they markedly elevated? → Indicates ongoing hemolysis."
+     "a": "Peripheral blood film",
+     "b": "Schistocytes indicate microangiopathic haemolysis; not specific to TTP alone."
     },
     {
-     "a": "Creatinine and urine output",
-     "b": "Is renal function impaired? → Guides severity and need for dialysis."
-    },
-    {
-     "a": "ADAMTS13 assay",
-     "b": "Is activity <10%? → Confirms TTP; if unavailable, treat based on clinical score."
+     "a": "LDH and haptoglobin",
+     "b": "Raised LDH and low haptoglobin support intravascular haemolysis."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Rapid neurologic decline, refractory hypertension, or worsening renal failure signal imminent organ loss; untreated TTP can be fatal.",
-   "b": [
-    "Severe seizures or coma",
-    "Sudden rise in creatinine >2 mg/dL",
-    "Uncontrolled hypertension with end‑organ signs"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Urgent plasma exchange replaces deficient ADAMTS13 and removes antibodies; immunosuppression with steroids and rituximab curtails antibody production.",
-   "b": [
-    "Therapeutic plasma exchange (TPE) daily until platelet count >150 × 10⁹/L",
-    "High‑dose methylprednisolone → suppresses auto‑antibody formation",
-    "Rituximab (anti‑CD20) for refractory or relapsing disease",
-    "Avoid platelet transfusion unless life‑threatening bleeding"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor platelet count, LDH, and neurologic status daily; after remission, schedule ADAMTS13 activity checks and educate on trigger avoidance.",
-   "b": [
-    "Weekly labs until stable, then monthly for 6 months",
-    "Vaccinate against infections that may precipitate relapse (e.g., influenza)",
-    "Counsel on avoiding quinine‑containing drinks and certain herbal remedies"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions sharing MAHA and thrombocytopenia can mislead clinicians.",
-   "b": [
-    "Hemolytic Uremic Syndrome (HUS) – more renal, often diarrheal prodrome",
-    "Disseminated Intravascular Coagulation (DIC) – abnormal PT/aPTT, fibrinogen low",
-    "Severe sepsis with consumptive coagulopathy"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain labs may appear normal early, delaying treatment.",
-   "b": [
-    "ADAMTS13 may be unavailable or delayed; rely on PLASMIC score",
-    "PT/aPTT often normal in TTP, so normal coagulation does not exclude disease",
-    "Creatinine may be only mildly raised despite severe microthrombi"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden neurological decline (seizure, coma)",
-  "Severe bleeding with platelet count <20 × 10⁹/L",
-  "Rapid rise in creatinine or oliguria"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why are platelet transfusions usually avoided in TTP?",
-   "a": "They add substrate for microthrombi, worsening organ ischemia."
+   "q": "What is TTP?",
+   "a": "A thrombotic microangiopathy caused by very low ADAMTS13 activity, leading to microangiopathic haemolytic anaemia and severe thrombocytopenia."
   },
   {
-   "q": "What is the PLASMIC score used for?",
-   "a": "To estimate the probability of severe ADAMTS13 deficiency before lab confirmation."
+   "q": "What are the classic features?",
+   "a": "Microangiopathic haemolytic anaemia, thrombocytopenia, neurological symptoms, kidney dysfunction, and fever."
   },
   {
-   "q": "Can TTP occur in pregnancy?",
-   "a": "Yes; pregnancy‑associated TTP is an immune form that requires plasma exchange and steroids."
+   "q": "What is the key treatment?",
+   "a": "Urgent plasma exchange after central line placement, with corticosteroids as adjunctive therapy."
   }
  ],
  "exam": [
-  "Explain how ADAMTS13 deficiency leads to the clinical pentad of TTP.",
-  "Describe the steps you would take to diagnose TTP when ADAMTS13 testing is not immediately available.",
-  "List the first‑line therapies for TTP and the rationale for avoiding platelet transfusion."
+  "What is the underlying defect in TTP — severe deficiency of ADAMTS13 activity, usually below 10 percent, causing accumulation of ultra-large von Willebrand factor multimers.",
+  "Which blood film finding supports TTP — schistocytes indicating microangiopathic haemolysis.",
+  "How does TTP differ from DIC — TTP has normal coagulation tests and no consumption coagulopathy, whereas DIC shows prolonged prothrombin time, low fibrinogen, and raised D-dimer.",
+  "How does TTP differ from HUS — TTP usually has prominent neurological features with less severe kidney injury, whereas HUS usually has dominant kidney injury with fewer neurological features.",
+  "Why are platelet transfusions avoided in TTP — they may worsen microvascular thrombosis unless life-threatening bleeding is present.",
+  "What is the definitive treatment — plasma exchange to remove ADAMTS13 inhibitors and replenish the enzyme.",
+  "Which adjunctive therapy is commonly used — corticosteroids to suppress immune-mediated ADAMTS13 inhibition.",
+  "What initial investigation confirms severe ADAMTS13 deficiency — ADAMTS13 activity assay, with activity below 10 percent supporting the diagnosis.",
+  "Why is a central line placed before plasma exchange — to provide reliable vascular access for large-volume exchange.",
+  "What immediate action is required for suspected TTP — urgent referral for plasma exchange without waiting for confirmatory ADAMTS13 results."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32‑year‑old woman presents with fever, confusion, and petechiae. Labs show hemoglobin 9 g/dL, platelets 30 × 10⁹/L, LDH 850 U/L, normal coagulation tests, and schistocytes on smear. Which enzyme activity is most likely severely reduced?",
+   "o": [
+    "ADAMTS13",
+    "Factor VIII",
+    "Protein C",
+    "Von Willebrand factor",
+    "Platelet factor 4"
+   ],
+   "a": 0,
+   "e": "ADAMTS13 deficiency causes ultra‑large VWF multimers leading to TTP. The other enzymes are not implicated in this microangiopathic picture."
+  },
+  {
+   "q": "In a suspected TTP case, which investigation is most definitive for diagnosis?",
+   "o": [
+    "Peripheral smear showing schistocytes",
+    "Plasma ADAMTS13 activity <10%",
+    "Serum creatinine >2 mg/dL",
+    "Peripheral blood smear with platelet clumps",
+    "Coagulation profile with prolonged PT and aPTT"
+   ],
+   "a": 1,
+   "e": "ADAMTS13 activity <10% confirms TTP. Schistocytes are supportive but not definitive; renal function and coagulation are usually normal."
+  },
+  {
+   "q": "Which of the following is a contraindication to platelet transfusion in TTP?",
+   "o": [
+    "Severe thrombocytopenia with mucosal bleeding",
+    "Platelet count <20 × 10⁹/L",
+    "Platelet count 30 × 10⁹/L with active bleeding",
+    "Platelet count 30 × 10⁹/L without bleeding",
+    "Platelet count 50 × 10⁹/L with thrombocytopenia"
+   ],
+   "a": 3,
+   "e": "Platelet transfusion is contraindicated unless life‑threatening bleeding occurs; a count of 30 × 10⁹/L without bleeding is not an indication."
+  },
+  {
+   "q": "A patient with TTP is started on plasma exchange. Which laboratory change is expected within 24 hours?",
+   "o": [
+    "Platelet count rises above 150 × 10⁹/L",
+    "LDH falls to normal",
+    "Hemoglobin increases by 3 g/dL",
+    "Schistocytes disappear completely",
+    "Coagulation times normalize"
+   ],
+   "a": 2,
+   "e": "Hemoglobin may rise modestly as hemolysis stops; platelet count and LDH improve more gradually. Schistocytes may still be seen early."
+  },
+  {
+   "q": "Which clinical feature is least likely to be present in TTP?",
+   "o": [
+    "Neurological deficits",
+    "Renal dysfunction",
+    "Severe hypertension",
+    "Microangiopathic hemolytic anemia",
+    "Platelet microthrombi"
+   ],
+   "a": 2,
+   "e": "Severe hypertension is uncommon; TTP usually presents with normal or mildly elevated BP. The others are classic."
+  },
+  {
+   "q": "In low‑resource settings, which bedside test can help differentiate TTP from HUS?",
+   "o": [
+    "Peripheral smear for schistocytes",
+    "Serum creatinine measurement",
+    "Platelet count alone",
+    "Coagulation profile",
+    "Blood pressure monitoring"
+   ],
+   "a": 0,
+   "e": "Both TTP and HUS show schistocytes, but a peripheral smear is the quickest bedside tool; creatinine and platelet count help but are not definitive alone."
+  },
+  {
+   "q": "A patient with microangiopathic haemolytic anaemia, platelet count 20 thousand per microlitre, confusion and fever is diagnosed with thrombotic thrombocytopenic purpura. Which treatment is the first-line definitive therapy?",
+   "o": [
+    "Start high-dose corticosteroids alone",
+    "Begin therapeutic plasma exchange with fresh frozen plasma",
+    "Give platelet transfusion to correct severe thrombocytopenia",
+    "Start intravenous immunoglobulin as sole therapy",
+    "Begin oral immunosuppression without plasma exchange"
+   ],
+   "a": 1,
+   "e": "Plasma exchange removes ADAMTS13 inhibitors and replaces the enzyme, which is definitive first-line treatment. Corticosteroids are adjuncts. Platelet transfusion can worsen thrombosis unless life-threatening bleeding occurs. Immunoglobulin and oral therapy alone are not standard first-line definitive care."
+  },
+  {
+   "q": "A patient with thrombotic thrombocytopenic purpura develops severe bleeding and a platelet count of 10 thousand per microlitre. What is the correct approach to platelet transfusion?",
+   "o": [
+    "Transfuse platelets routinely to keep the count above 50 thousand per microlitre",
+    "Avoid platelet transfusion unless there is life-threatening bleeding",
+    "Transfuse platelets before every plasma exchange session",
+    "Use platelet transfusion instead of plasma exchange",
+    "Transfuse platelets only after neurological symptoms resolve"
+   ],
+   "a": 1,
+   "e": "Platelet transfusion may worsen microvascular thrombosis in thrombotic thrombocytopenic purpura and is generally avoided. It may be considered only for life-threatening bleeding after specialist advice. Routine transfusion, pre-exchange transfusion, or replacing plasma exchange are incorrect."
+  },
+  {
+   "q": "A patient with thrombotic thrombocytopenic purpura is receiving plasma exchange. Which complication is most directly related to the procedure?",
+   "o": [
+    "Hypercalcaemia from citrate metabolism",
+    "Hypocalcaemia from citrate anticoagulation",
+    "Hypoglycaemia from replacement fluid",
+    "Hyperkalaemia from stored red cells",
+    "Thrombocytosis from plasma replacement"
+   ],
+   "a": 1,
+   "e": "Citrate used as anticoagulant binds ionised calcium and can cause hypocalcaemia, with perioral tingling or cramps. Hypercalcaemia, hypoglycaemia, hyperkalaemia and thrombocytosis are not typical direct complications of plasma exchange."
+  },
+  {
+   "q": "A pregnant patient presents with microangiopathic haemolytic anaemia, thrombocytopenia and hypertension at 30 weeks. Which condition should be distinguished from thrombotic thrombocytopenic purpura?",
+   "o": [
+    "Iron deficiency anaemia",
+    "HELLP syndrome",
+    "Immune thrombocytopenia",
+    "Vitamin B12 deficiency",
+    "Chronic kidney disease without hypertension"
+   ],
+   "a": 1,
+   "e": "HELLP syndrome causes haemolysis, elevated liver enzymes and low platelets in pregnancy and can mimic thrombotic thrombocytopenic purpura. The other options do not typically cause this triad with hypertension in the third trimester."
+  },
+  {
+   "q": "A patient with suspected thrombotic thrombocytopenic purpura has a platelet count of 30 thousand per microlitre and schistocytes on blood film. Which finding supports the diagnosis?",
+   "o": [
+    "ADAMTS13 activity less than 10 percent",
+    "Positive direct Coombs test as the sole finding",
+    "Platelet count above 250 thousand per microlitre",
+    "Absence of neurological symptoms",
+    "Normal lactate dehydrogenase level"
+   ],
+   "a": 0,
+   "e": "Severe ADAMTS13 deficiency, defined as activity less than 10 percent, supports thrombotic thrombocytopenic purpura by allowing ultra-large von Willebrand factor multimers to persist. A positive Coombs test suggests immune haemolysis, a high platelet count argues against TTP, neurological symptoms are common but not required, and lactate dehydrogenase is usually raised."
+  },
+  {
+   "q": "A patient with thrombotic thrombocytopenic purpura has persistent neurological symptoms despite daily plasma exchange. What is the next appropriate step?",
+   "o": [
+    "Stop all treatment and observe",
+    "Add high-dose corticosteroids or other immunosuppression",
+    "Transfuse platelets to prevent neurological deterioration",
+    "Switch to oral antibiotics alone",
+    "Reduce plasma exchange frequency to weekly"
+   ],
+   "a": 1,
+   "e": "Refractory or relapsing disease is managed by adding immunosuppression such as corticosteroids, rituximab or vincristine while continuing plasma exchange. Platelet transfusion may worsen thrombosis, antibiotics do not treat TTP, and reducing exchange frequency is inappropriate."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the classic pentad of thrombotic thrombocytopenic purpura.",
+   "marks": 5,
+   "answer": "1. Microangiopathic haemolytic anaemia. 2. Severe thrombocytopenia. 3. Neurological signs such as confusion or focal deficit. 4. Renal dysfunction. 5. Fever."
+  },
+  {
+   "q": "State the ADAMTS13 activity level that supports a diagnosis of immune thrombotic thrombocytopenic purpura.",
+   "marks": 5,
+   "answer": "ADAMTS13 activity less than 10 percent supports immune thrombotic thrombocytopenic purpura."
+  },
+  {
+   "q": "Why are platelet transfusions generally avoided in thrombotic thrombocytopenic purpura?",
+   "marks": 5,
+   "answer": "Platelet transfusion may worsen microvascular thrombosis and should be reserved for life-threatening bleeding."
+  },
+  {
+   "q": "Name the first-line definitive treatment for acute thrombotic thrombocytopenic purpura.",
+   "marks": 5,
+   "answer": "Plasma exchange is the first-line definitive treatment for acute thrombotic thrombocytopenic purpura."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss thrombotic thrombocytopenic purpura under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Thrombotic thrombocytopenic purpura may be immune-mediated or congenital. Immune disease results from autoantibodies against ADAMTS13. Congenital disease results from inherited ADAMTS13 deficiency. Triggers include infection, pregnancy, certain drugs, cancer and autoimmune disorders. **Mechanism (4 marks)** ADAMTS13 activity below 10 percent prevents cleavage of ultra-large von Willebrand factor multimers. These multimers cause uncontrolled platelet adhesion and microthrombi in small vessels, consuming platelets and fragmenting red cells as they pass through narrowed vessels. **Clinical features (4 marks)** Patients have microangiopathic haemolytic anaemia with pallor, jaundice and fatigue. Severe thrombocytopenia causes purpura and bleeding. Neurological signs include headache, confusion, seizures, focal deficit or coma. Renal dysfunction may cause reduced urine output. Fever is common. **Investigations (4 marks)** Full blood count shows anaemia and thrombocytopenia. Blood film shows schistocytes. Lactate dehydrogenase is raised and haptoglobin is low. Reticulocyte count is raised. Coagulation tests and fibrinogen are usually normal, helping separate it from disseminated intravascular coagulation. ADAMTS13 activity below 10 percent supports immune disease. Creatinine and urine output assess renal function. **Management (4 marks)** Start plasma exchange urgently with fresh frozen plasma as replacement fluid. Give corticosteroids such as prednisolone. Consider rituximab for refractory or relapsing immune disease. Avoid platelet transfusion unless there is life-threatening bleeding. Treat the underlying trigger where identified. **Complications (4 marks)** Complications include stroke, seizures and coma from cerebral thrombosis. Acute kidney injury may progress to dialysis dependence. Myocardial ischaemia and arrhythmia can occur. Severe bleeding may follow profound thrombocytopenia. Relapse is common without maintenance therapy, and untreated disease has high mortality."
+  }
  ],
  "related": [
-  "Hemolytic Uremic Syndrome",
-  "Disseminated Intravascular Coagulation",
-  "Autoimmune Hemolytic Anemia",
-  "Antiphospholipid Syndrome",
-  "Severe Malaria"
+  "Hemolytic uremic syndrome",
+  "Disseminated intravascular coagulation",
+  "Microangiopathic haemolytic anaemia",
+  "ADAMTS13 deficiency",
+  "Von Willebrand factor multimers",
+  "Plasma exchange",
+  "Schistocytes",
+  "Immune thrombocytopenic purpura"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

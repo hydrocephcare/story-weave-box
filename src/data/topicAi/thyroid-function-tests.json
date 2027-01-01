@@ -1,156 +1,428 @@
 {
  "medical": true,
+ "clinicalScope": "Thyroid function tests using serum TSH and free thyroxine to assess thyroid status in adults and children in East African and low-resource hospitals.",
  "title": "Thyroid Function Tests",
  "subject": "Medicine",
- "summary": "Thyroid function tests (TSH, free T4, free T3) help confirm thyroid status, guide management, and uncover endocrine causes of cardiac or systemic illness, especially where resources are limited.",
+ "summary": "These blood tests show whether the thyroid gland is making too much or too little hormone. TSH is made by the pituitary gland and tells the thyroid to produce thyroxine; free T4 is the active hormone circulating in the blood.",
  "aka": [
-  "TFTs",
-  "Thyroid panel"
+  "TSH and free T4",
+  "Thyroid profile"
+ ],
+ "glance": [
+  {
+   "a": "Tests",
+   "b": "Serum TSH and free T4, sometimes free T3."
+  },
+  {
+   "a": "Principle",
+   "b": "Pituitary TSH rises when thyroid hormone is low and falls when it is high."
+  },
+  {
+   "a": "Sample",
+   "b": "Venous blood, usually no fasting needed."
+  },
+  {
+   "a": "Interpretation",
+   "b": "High TSH with low free T4 means primary hypothyroidism; low TSH with high free T4 means primary thyrotoxicosis."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Thyroid function tests measure circulating thyroid‑stimulating hormone (TSH) and the biologically active hormones free thyroxine (free T4) and free triiodothyronine (free T3). They are the primary laboratory tools to diagnose hypo‑ and hyperthyroidism.",
+   "h": "What it measures and the principle behind it",
+   "p": "TSH measures pituitary thyroid-stimulating hormone; free T4 measures unbound circulating thyroxine. TSH secretion is controlled by negative feedback from circulating thyroid hormones.",
    "b": [
-    "TSH is secreted by the pituitary; it rises when thyroid hormone is low and falls when hormone is high.",
-    "Free T4 reflects gland output; free T3 reflects peripheral conversion and is useful in T3‑toxicosis."
+    "TSH is secreted by the anterior pituitary and stimulates the thyroid gland to make T4 and T3.",
+    "Free T4 is the biologically active, protein-unbound fraction of thyroxine in blood.",
+    "High free T4 suppresses TSH release; low free T4 raises TSH release.",
+    "TSH is usually the most sensitive first test for primary thyroid dysfunction.",
+    "Free T4 confirms whether an abnormal TSH reflects true thyroid hormone excess or deficiency."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Thyroid disease severity is staged by biochemical derangement and clinical impact:",
+   "h": "When to ask for it",
+   "p": "Request testing when symptoms or signs suggest thyroid disease, or to explain cardiac or systemic illness. It is also used to monitor known thyroid disorders and treatment.",
    "b": [
-    "Subclinical: abnormal TSH with normal free T4/T3, no symptoms.",
-    "Overt: abnormal TSH with abnormal free hormone, clear clinical signs.",
-    "Severe: TSH >100 µIU/mL (hypothyroidism) or <0.01 µIU/mL (thyrotoxicosis) with organ dysfunction."
+    "Suspected hypothyroidism: tiredness, cold intolerance, weight gain, constipation, slow reflexes.",
+    "Suspected thyrotoxicosis: weight loss, heat intolerance, tremor, palpitations, anxiety.",
+    "Unexplained atrial fibrillation or heart failure, especially with a suppressed TSH and high free T4.",
+    "Prolonged neonatal jaundice or delayed growth and development in children.",
+    "Known thyroid disease to check treatment response and dose adjustment.",
+    "Pregnancy planning or antenatal care when thyroid disease is suspected or known."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, the most common causes of abnormal TFTs are:",
+   "h": "Preparation and how it is done",
+   "p": "Collect venous blood into a plain or gel separator tube and send to the laboratory promptly. No routine fasting or medication stop is required unless the clinician specifies otherwise.",
    "b": [
-    "Hypothyroidism: iodine deficiency, autoimmune (Hashimoto), postpartum, drugs (amiodarone, lithium).",
-    "Hyperthyroidism: Graves disease, toxic multinodular goitre, thyroiditis (post‑viral, subacute).",
-    "Secondary disorders: pituitary infarction, HIV‑related pituitary dysfunction, TB meningitis."
+    "Explain the procedure and obtain verbal consent before venepuncture.",
+    "Use aseptic technique and label the tube with patient name, identifier, date and time.",
+    "Draw blood by venepuncture, usually from the antecubital vein.",
+    "Send the sample promptly; separate serum if transport will be delayed.",
+    "Record current thyroid medicines, pregnancy status and recent illness on the request form.",
+    "Avoid routine repeat testing within a short interval unless clinically indicated."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Thyroid dysfunction may mimic or aggravate other illnesses:",
+   "h": "Normal values and normal appearance",
+   "p": "Reference ranges vary by laboratory and assay, so always use the range printed on the result. Serum is normally clear or pale yellow; grossly lipaemic or haemolysed samples may be unsuitable.",
    "b": [
-    "Hypothyroidism: fatigue, weight gain, cold intolerance, bradycardia, pericardial effusion, hyponatraemia.",
-    "Hyperthyroidism: heat intolerance, weight loss, tachycardia, atrial fibrillation, high‑output heart failure."
+    "Adult TSH reference range is commonly about 0.4 to 4.0 mIU/L, varying by assay.",
+    "Adult free T4 reference range is commonly about 9 to 20 pmol/L, varying by assay.",
+    "Pregnancy and age change normal ranges; use trimester-specific or age-specific ranges where available.",
+    "Primary hypothyroidism shows raised TSH with low free T4.",
+    "Primary thyrotoxicosis shows suppressed TSH with high free T4.",
+    "Subclinical disease shows abnormal TSH with free T4 still within the reference range."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "When a test is unavailable, rely on clinical scoring (e.g., Burch‑Wartofsky for thyroid storm) and treat empirically while arranging referral.",
+   "h": "How to read it step by step",
+   "p": "Thyroid function tests measure how well the thyroid gland is working. The main tests are thyroid stimulating hormone (TSH) and free thyroxine (free T4).",
+   "b": [
+    "Check TSH first because it is the most sensitive marker of thyroid status.",
+    "If TSH is abnormal, measure free T4 to confirm the thyroid hormone level.",
+    "Low TSH with high free T4 means primary thyrotoxicosis.",
+    "High TSH with low free T4 means primary hypothyroidism.",
+    "Normal TSH and free T4 usually means no primary thyroid dysfunction.",
+    "Repeat testing after illness or medicines before making a final diagnosis."
+   ]
+  },
+  {
+   "h": "Abnormal patterns and what they mean",
+   "p": "The pattern of TSH and free T4 tells whether the problem is in the thyroid gland or the pituitary gland.",
+   "b": [
+    "Suppressed TSH with high free T4 indicates primary thyrotoxicosis from an overactive thyroid gland.",
+    "Elevated TSH with low free T4 indicates primary hypothyroidism from an underactive thyroid gland.",
+    "Low TSH with low free T4 suggests central hypothyroidism from pituitary or hypothalamic failure.",
+    "High TSH with normal free T4 may indicate subclinical hypothyroidism.",
+    "Low TSH with normal free T4 may indicate subclinical thyrotoxicosis.",
+    "Non-thyroidal illness can suppress TSH without true thyroid disease."
+   ]
+  },
+  {
+   "h": "What can give a false result",
+   "p": "Many medicines and illnesses can change TSH or free T4 without true thyroid disease.",
+   "b": [
+    "Steroids can lower TSH and mimic thyrotoxicosis on testing.",
+    "Amiodarone can alter thyroid hormone levels and test results.",
+    "Biotin supplements can interfere with immunoassay results.",
+    "Severe illness can suppress TSH and lower free T4 temporarily.",
+    "Pregnancy changes normal TSH ranges by trimester.",
+    "Recent thyroid surgery or radioiodine treatment can transiently alter results."
+   ]
+  },
+  {
+   "h": "How good the test is",
+   "p": "TSH is highly sensitive for primary thyroid disease, while free T4 confirms the hormone level.",
+   "b": [
+    "TSH detects most cases of primary hypothyroidism and thyrotoxicosis.",
+    "Free T4 is more reliable than total T4 when binding proteins are abnormal.",
+    "TSH alone can miss central hypothyroidism.",
+    "Free T3 may be added in suspected T3 toxicosis.",
+    "Reference ranges vary by laboratory and pregnancy trimester.",
+    "Clinical context must guide interpretation rather than numbers alone."
+   ]
+  },
+  {
+   "h": "What to do with the result",
+   "p": "Thyroid function tests measure thyroid stimulating hormone and free thyroxine to show whether the thyroid is overactive or underactive. Results guide treatment and explain symptoms such as palpitations, weight change, fatigue or swelling.",
+   "b": [
+    "Suppressed TSH with high free T4 indicates primary thyrotoxicosis; treat the thyrotoxic state and reassess cardiac symptoms.",
+    "Elevated TSH with low free T4 indicates primary hypothyroidism; consider hypothyroid cardiomyopathy and start replacement.",
+    "Normal TSH and free T4 make primary thyroid dysfunction unlikely; look for another cause of the presentation.",
+    "Discordant results or sick euthyroid pattern require clinical correlation and repeat testing after recovery.",
+    "In pregnancy interpret TSH using trimester-specific ranges where available.",
+    "If TSH is abnormal but free T4 is normal, check free T3 to detect T3 toxicosis."
+   ],
    "t": [
     {
      "a": "TSH",
-     "b": "Is the pituitary sensing adequate thyroid hormone? Low TSH → hyperthyroidism; high TSH → hypothyroidism."
+     "b": "Screening test; high suggests primary hypothyroidism, low suggests primary thyrotoxicosis."
     },
     {
      "a": "Free T4",
-     "b": "What is the gland’s output? Low free T4 confirms hypothyroidism; high free T4 confirms hyperthyroidism."
+     "b": "Confirms thyroid hormone level; high with low TSH confirms thyrotoxicosis, low with high TSH confirms hypothyroidism."
     },
     {
-     "a": "Free T3 (optional)",
-     "b": "Detect T3‑toxicosis when free T4 is normal but symptoms suggest hyperthyroidism."
-    },
-    {
-     "a": "Thyroid antibodies (TPO, Tg, TRAb) if available",
-     "b": "Distinguish autoimmune causes (Hashimoto vs Graves)."
-    },
-    {
-     "a": "Urine iodine or spot urinary iodine concentration (if lab exists)",
-     "b": "Assess iodine deficiency in endemic areas."
+     "a": "Free T3",
+     "b": "Useful when TSH is suppressed and free T4 is normal; high supports T3 toxicosis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unrecognised severe thyroid disease can be fatal:",
+   "h": "Risks and contraindications",
+   "p": "Testing uses a venous blood sample and is safe in most patients, including pregnancy and children. There are no absolute contraindications to measuring TSH and free T4.",
    "b": [
-    "Thyroid storm: fever, altered mental status, heart failure; requires ICU.",
-    "Myxedema coma: hypothermia, respiratory depression, hyponatraemia; high mortality."
+    "Venepuncture may cause bruising, haematoma or faintness in anxious patients.",
+    "Severe non-thyroid illness can suppress TSH and alter free T4, causing misleading results.",
+    "Biotin supplements interfere with immunoassays and may produce falsely abnormal results.",
+    "Heterophile antibodies can cause assay interference in some patients.",
+    "Do not interpret results during acute illness unless thyroid disease is strongly suspected.",
+    "No medication needs to be stopped routinely before testing unless advised locally."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying endocrine disorder and address organ effects.",
+   "h": "Exam approach",
+   "p": "Explain the test in simple words, obtain consent, and document symptoms and medicines before taking blood. Connect the result to the patient's cardiac or systemic presentation on the ward round.",
    "b": [
-    "Hypothyroidism: levothyroxine (synthetic T4) – restores hormone, improves cardiac output.",
-    "Hyperthyroidism: thioamides (propylthiouracil or methimazole) – block hormone synthesis; avoid in severe liver disease.",
-    "Beta‑blockers (e.g., propranolol) for symptom control in thyrotoxicosis – reduce tachycardia and peripheral conversion.",
-    "Treat precipitating infection (TB, HIV) before definitive thyroid therapy when secondary."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Repeat TFTs after 4–6 weeks of therapy to adjust dose; monitor for overtreatment.",
-   "b": [
-    "In iodine‑deficient regions, promote universal salt iodisation.",
-    "Screen newborns for congenital hypothyroidism where resources allow."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that share systemic signs:",
-   "b": [
-    "Cushing’s syndrome – cortisol excess causes weight gain, hypertension; differentiate by midnight cortisol.",
-    "Anemia – fatigue and pallor may mimic hypothyroidism; check full blood count.",
-    "Heart failure – tachycardia and dyspnoea can be due to hyperthyroidism; TFTs clarify."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Factors that alter TFT interpretation:",
-   "b": [
-    "Non‑thyroidal illness syndrome: low T3, normal/low TSH in severe illness – do not treat as primary thyroid disease.",
-    "Biotin supplementation can falsely lower TSH and raise free hormone values.",
-    "Pregnancy: TSH reference range shifts; use trimester‑specific ranges."
+    "Ask about weight change, heat or cold intolerance, palpitations, tremor, bowel habit and menstrual change.",
+    "Inspect for thyroid swelling, eye signs, tremor, bradycardia or tachycardia and peripheral oedema.",
+    "Palpate the thyroid while the patient swallows to assess size, consistency and nodularity.",
+    "Present result as TSH and free T4 values with interpretation, not just normal or abnormal.",
+    "Link abnormal thyroid tests to possible cause of heart failure, fatigue or jaundice.",
+    "Plan repeat testing after treatment or recovery from acute illness before changing long-term therapy."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Signs of thyroid storm (fever >38 °C, altered mental status, heart rate >130, heart failure).",
-  "Myxedema coma (hypothermia <35 °C, bradycardia, respiratory depression)."
+  "Rapid or irregular heartbeat with chest pain or fainting",
+  "Unexplained weight loss with heat intolerance and tremor",
+  "Marked weight gain with cold intolerance, constipation and slow thinking",
+  "Neck swelling with difficulty breathing or swallowing",
+  "Pregnancy with abnormal thyroid symptoms or known thyroid disease"
  ],
  "faq": [
   {
-   "q": "Can a normal TSH rule out thyroid disease?",
-   "a": "In most cases yes, but non‑thyroidal illness and biotin use can mask abnormalities."
+   "q": "What do TSH and free T4 measure?",
+   "a": "TSH is made by the pituitary and controls thyroid hormone production; free T4 is the active thyroid hormone available to tissues."
   },
   {
-   "q": "Why measure free T4 instead of total T4?",
-   "a": "Free T4 reflects the biologically active fraction and is not altered by binding‑protein changes common in pregnancy or liver disease."
+   "q": "What does a high TSH with low free T4 mean?",
+   "a": "Primary hypothyroidism: the thyroid is underactive and the pituitary raises TSH to compensate."
   },
   {
-   "q": "When is free T3 needed?",
-   "a": "When TSH is suppressed and free T4 is normal but clinical hyperthyroidism persists; it detects T3‑toxicosis."
+   "q": "What does a low TSH with high free T4 mean?",
+   "a": "Primary thyrotoxicosis: the thyroid is overactive and high hormone suppresses TSH."
   }
  ],
  "exam": [
-  "A 45‑year‑old woman with atrial fibrillation and weight loss presents; which test will confirm the endocrine cause and what result do you expect? — Order TSH and free T4; expect low TSH with high free T4 indicating thyrotoxicosis.",
-  "A patient with known hypothyroidism presents with worsening oedema and hyponatraemia; what urgent complication should you consider? — Myxedema coma; check temperature, mental status, and treat with IV levothyroxine and supportive care.",
-  "In a malaria‑endemic area, a child has growth delay and a goitre; which screening test is most appropriate? — Perform TSH and free T4; abnormal results guide iodine supplementation or treatment of congenital hypothyroidism.",
-  "A patient on amiodarone develops fatigue and cold intolerance; how do you interpret TFTs and manage? — Expect high TSH with low free T4 (hypothyroidism); start levothyroxine while reviewing amiodarone necessity.",
-  "You have no access to free T3 assay; a patient shows classic hyperthyroid signs but normal free T4. What is your next step? — Use clinical scoring (Burch‑Wartofsky) and treat as hyperthyroidism while arranging referral for definitive testing.",
-  "Explain why biotin supplementation can cause a false‑low TSH and how you would avoid misinterpretation. — Biotin interferes with immunoassays; ask patient to stop biotin 48 h before sampling.",
-  "A pregnant woman’s TSH is 2.5 µIU/mL; is this normal? — Yes, within trimester‑specific reference (0.1–4.0 µIU/mL first trimester).",
-  "How does severe non‑thyroidal illness affect TFTs and what is the correct management? — It lowers T3 and may lower TSH; do not start thyroid therapy until the acute illness resolves."
+  "A patient has palpitations, weight loss and tremor — what initial thyroid tests should be requested and what pattern supports thyrotoxicosis? — TSH and free T4; suppressed TSH with raised free T4 supports primary thyrotoxicosis.",
+  "A patient has fatigue, weight gain and cold intolerance — what thyroid test pattern suggests primary hypothyroidism? — Raised TSH with low free T4 indicates primary hypothyroidism.",
+  "In heart failure, why check thyroid function tests? — Thyroid disease can cause or mimic heart failure; thyrotoxicosis can drive high-output failure and hypothyroidism can cause a cardiomyopathy.",
+  "A pregnant woman has a suppressed TSH — is this always abnormal? — Not always; TSH may be physiologically low in the first trimester, so interpret with free T4 and clinical context.",
+  "Why avoid amiodarone in a patient with thyrotoxicosis unless essential? — Amiodarone contains iodine and can worsen or precipitate thyrotoxicosis.",
+  "What does a normal TSH with abnormal free T4 suggest? — Possible central thyroid disease, non-thyroidal illness, or assay interference; review clinical context and repeat testing.",
+  "How do you distinguish primary from secondary hypothyroidism? — Primary: raised TSH with low free T4; secondary: low or inappropriately normal TSH with low free T4.",
+  "What is the role of free T3 testing? — Useful when TSH is suppressed and free T4 is normal to detect T3-predominant thyrotoxicosis; not routine in all cases.",
+  "In a child with growth delay, why are thyroid function tests important? — Congenital or acquired hypothyroidism is treatable and can impair growth and neurodevelopment.",
+  "When should thyroid testing be considered in prolonged neonatal jaundice? — Thyroid dysfunction can cause prolonged jaundice; check thyroid function when history or examination suggests it.",
+  "A patient on lithium develops thyroid dysfunction — what pattern is expected and what should be done? — Hypothyroidism with raised TSH and low free T4; assess need to continue lithium and treat thyroid dysfunction.",
+  "How should thyroid results be interpreted in a severely ill patient with no thyroid history? — Non-thyroidal illness can cause low TSH, low free T4 or low free T3; avoid diagnosing thyroid disease without clinical correlation."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has palpitations, weight loss and heat intolerance. TSH is suppressed and free T4 is high. What is the most likely diagnosis?",
+   "o": [
+    "Primary hypothyroidism",
+    "Subclinical hypothyroidism",
+    "Primary hyperthyroidism",
+    "Central hypothyroidism",
+    "Non-thyroidal illness syndrome"
+   ],
+   "a": 2,
+   "e": "Suppressed TSH with high free T4 indicates primary hyperthyroidism. Primary hypothyroidism shows high TSH and low free T4. Central hypothyroidism shows low TSH with low free T4."
+  },
+  {
+   "q": "A patient has fatigue, cold intolerance and weight gain. TSH is elevated and free T4 is low. What is the most likely diagnosis?",
+   "o": [
+    "Primary hyperthyroidism",
+    "Primary hypothyroidism",
+    "Subclinical hyperthyroidism",
+    "Central hyperthyroidism",
+    "Euthyroid sick syndrome"
+   ],
+   "a": 1,
+   "e": "Elevated TSH with low free T4 indicates primary hypothyroidism. Primary hyperthyroidism shows suppressed TSH and high free T4. Subclinical disease has normal free T4."
+  },
+  {
+   "q": "A patient has TSH suppressed and free T4 normal. What does this pattern suggest?",
+   "o": [
+    "Overt hyperthyroidism",
+    "Overt hypothyroidism",
+    "Subclinical hyperthyroidism",
+    "Subclinical hypothyroidism",
+    "Primary pituitary failure"
+   ],
+   "a": 2,
+   "e": "Suppressed TSH with normal free T4 indicates subclinical hyperthyroidism. Overt hyperthyroidism requires high free T4. Primary pituitary failure causes low TSH with low free T4."
+  },
+  {
+   "q": "A patient has TSH elevated and free T4 normal. What does this pattern suggest?",
+   "o": [
+    "Overt hyperthyroidism",
+    "Overt hypothyroidism",
+    "Subclinical hyperthyroidism",
+    "Subclinical hypothyroidism",
+    "Primary pituitary failure"
+   ],
+   "a": 3,
+   "e": "Elevated TSH with normal free T4 indicates subclinical hypothyroidism. Overt hypothyroidism requires low free T4. Primary pituitary failure causes low TSH with low free T4."
+  },
+  {
+   "q": "A critically ill patient with sepsis has low TSH, low free T4 and low free T3. What is the most likely explanation?",
+   "o": [
+    "Primary hyperthyroidism",
+    "Primary hypothyroidism",
+    "Non-thyroidal illness syndrome",
+    "Pituitary failure",
+    "Thyroid hormone resistance"
+   ],
+   "a": 2,
+   "e": "Non-thyroidal illness syndrome causes low TSH, low free T4 and low free T3 during critical illness. Primary hypothyroidism shows high TSH. Pituitary failure shows low TSH with low free T4 but not the typical sick pattern."
+  },
+  {
+   "q": "A patient with known heart failure has suppressed TSH and high free T4. What should be considered?",
+   "o": [
+    "Thyroid disorder driving or mimicking heart failure",
+    "Iron deficiency anaemia",
+    "Chronic kidney disease",
+    "Pulmonary embolism",
+    "Viral myocarditis"
+   ],
+   "a": 0,
+   "e": "Suppressed TSH with high free T4 indicates thyrotoxicosis, which can drive or mimic heart failure. Iron deficiency, kidney disease, pulmonary embolism and myocarditis do not produce this thyroid pattern."
+  },
+  {
+   "q": "A patient with heart failure has suppressed TSH and high free T4. What is the next step in management?",
+   "o": [
+    "Start beta-blocker therapy only",
+    "Treat the underlying thyrotoxicosis",
+    "Start levothyroxine replacement",
+    "Start amiodarone therapy",
+    "Start digoxin therapy"
+   ],
+   "a": 1,
+   "e": "Suppressed TSH with high free T4 confirms thyrotoxicosis, which can drive or mimic heart failure, so the thyroid disorder should be treated. Beta-blockers may help symptoms but do not treat the cause. Levothyroxine is for hypothyroidism. Amiodarone can worsen thyroid dysfunction. Digoxin does not address the endocrine driver."
+  },
+  {
+   "q": "A pregnant woman has a suppressed TSH and high free T4 in the first trimester. Which management is appropriate?",
+   "o": [
+    "Start levothyroxine",
+    "Start radioactive iodine",
+    "Start antithyroid drug therapy",
+    "Start propranolol alone",
+    "Observe without treatment"
+   ],
+   "a": 2,
+   "e": "First-trimester thyrotoxicosis requires antithyroid drug therapy to protect mother and fetus. Levothyroxine treats hypothyroidism. Radioactive iodine is contraindicated in pregnancy. Propranolol alone controls symptoms but not hormone production. Observation risks maternal and fetal complications."
+  },
+  {
+   "q": "A patient on amiodarone develops suppressed TSH and high free T4 with new atrial fibrillation. What is the complication?",
+   "o": [
+    "Hypothyroid cardiomyopathy",
+    "Amiodarone-induced thyrotoxicosis",
+    "Thyroid storm",
+    "Subacute thyroiditis",
+    "Primary hypothyroidism"
+   ],
+   "a": 1,
+   "e": "Amiodarone can induce thyrotoxicosis, shown by suppressed TSH and high free T4, and may precipitate atrial fibrillation. Hypothyroid cardiomyopathy would show elevated TSH. Thyroid storm requires severe systemic features. Subacute thyroiditis causes neck pain and transient dysfunction. Primary hypothyroidism shows high TSH."
+  },
+  {
+   "q": "A newborn has prolonged jaundice and poor feeding. Which test should be performed?",
+   "o": [
+    "Thyroid function tests",
+    "Liver biopsy",
+    "CT abdomen",
+    "MRI brain",
+    "EEG"
+   ],
+   "a": 0,
+   "e": "Congenital hypothyroidism is treatable and can present with prolonged jaundice and poor feeding, so thyroid function tests are indicated. Liver biopsy is invasive and not first-line. CT abdomen, MRI brain, and EEG do not assess thyroid status and are not indicated without specific neurological or abdominal signs."
+  },
+  {
+   "q": "A patient with suspected Cushing's syndrome has weight gain and hypertension. Which test helps exclude hypothyroidism as a look-alike?",
+   "o": [
+    "Thyroid function tests",
+    "24-hour urinary cortisol",
+    "ACTH stimulation test",
+    "Dexamethasone suppression test",
+    "Androgen profile"
+   ],
+   "a": 0,
+   "e": "Hypothyroidism can mimic Cushing's syndrome with weight gain and hypertension, so thyroid function tests help exclude it. Urinary cortisol, ACTH stimulation, and dexamethasone suppression assess cortisol axis. Androgen profile evaluates hyperandrogenism, not thyroid status."
+  },
+  {
+   "q": "A patient with palpitations, weight loss, and heat intolerance has suppressed TSH and high free T4. Which drug class is first-line?",
+   "o": [
+    "Antithyroid drugs",
+    "Levothyroxine",
+    "Radioactive iodine",
+    "Beta-blockers alone",
+    "Thyroidectomy"
+   ],
+   "a": 0,
+   "e": "Symptoms and biochemical results confirm thyrotoxicosis, so antithyroid drugs are first-line to reduce hormone synthesis. Levothyroxine treats hypothyroidism. Radioactive iodine and thyroidectomy are definitive options but not first-line in all settings. Beta-blockers control symptoms only and do not treat the underlying disorder."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has palpitations, weight loss and tremor. TSH is suppressed and free T4 is high. What is the diagnosis and initial management principle?",
+   "marks": 5,
+   "answer": "Primary thyrotoxicosis. Confirm with free T3 if available. Treat the thyroid disorder to relieve cardiac and systemic symptoms. Assess for atrial fibrillation and heart failure. Refer for definitive therapy such as antithyroid drugs, radioactive iodine or surgery according to local availability."
+  },
+  {
+   "q": "A patient has fatigue, weight gain and constipation. TSH is high and free T4 is low. What is the diagnosis and what cardiac complication should be considered?",
+   "marks": 5,
+   "answer": "Primary hypothyroidism. Consider hypothyroid cardiomyopathy with reduced contractility, bradycardia, diastolic dysfunction and possible pericardial effusion. Check for anaemia and hyponatraemia. Start levothyroxine cautiously, especially in older patients or those with ischaemic heart disease."
+  },
+  {
+   "q": "Which two thyroid function tests are first-line when thyroid disease is suspected in a low-resource setting?",
+   "marks": 5,
+   "answer": "TSH and free T4. TSH screens for primary thyroid dysfunction. Free T4 confirms the severity and direction of the abnormality. Free T3 is added only when thyrotoxicosis is suspected with normal free T4."
+  },
+  {
+   "q": "A pregnant woman has a suppressed TSH and high free T4 in the first trimester. What condition should be considered and why is treatment important?",
+   "marks": 5,
+   "answer": "Gestational thyrotoxicosis or Graves disease. Untreated maternal thyrotoxicosis increases risks of miscarriage, preterm birth, pre-eclampsia, fetal thyroid dysfunction and poor neurodevelopment. Confirm diagnosis and involve specialist care where available."
+  },
+  {
+   "q": "List three non-thyroidal illnesses that can cause abnormal TSH or free T4 without primary thyroid disease.",
+   "marks": 5,
+   "answer": "Severe infection, critical illness and starvation. These can lower TSH and free T4 through altered hormone binding, peripheral conversion and pituitary suppression. Interpret tests only in the clinical context and repeat after recovery if needed."
+  },
+  {
+   "q": "Why should TSH and free T4 be checked in a patient with new heart failure?",
+   "marks": 5,
+   "answer": "Thyroid disease can cause or mimic heart failure. Thyrotoxicosis causes high-output failure and atrial fibrillation. Hypothyroidism causes diastolic dysfunction, bradycardia and pericardial effusion. Treating the thyroid disorder may improve cardiac status."
+  },
+  {
+   "q": "A patient with known hypothyroidism develops chest pain shortly after starting levothyroxine. What is the likely concern and what should be done?",
+   "marks": 5,
+   "answer": "Precipitated ischaemia or angina from rapid metabolic demand. Withhold or reduce levothyroxine, assess for acute coronary syndrome, then restart at a lower dose with slower titration once stable."
+  },
+  {
+   "q": "What does a normal TSH with a low free T4 suggest in a sick hospital inpatient?",
+   "marks": 5,
+   "answer": "Non-thyroidal illness syndrome rather than primary hypothyroidism. TSH may be inappropriately normal or low during acute illness. Do not start levothyroxine solely on this pattern; treat the underlying illness and retest later."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe thyroid function tests, their interpretation, clinical use and limitations in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Definition and normal physiology (4 marks)** Thyroid function tests assess the hypothalamic-pituitary-thyroid axis. The pituitary releases TSH, which stimulates the thyroid to produce T4 and T3. Most circulating hormone is protein-bound; free T4 and free T3 are the biologically active fractions. TSH is the most sensitive first-line test for primary thyroid dysfunction. **Interpretation of common patterns (6 marks)** High TSH with low free T4 indicates primary hypothyroidism. Low TSH with high free T4 indicates primary thyrotoxicosis. Low or inappropriately normal TSH with low free T4 suggests central hypothyroidism or non-thyroidal illness. High TSH with normal free T4 may represent subclinical hypothyroidism. Low TSH with normal free T4 and high free T3 suggests T3-predominant thyrotoxicosis. **Clinical indications (4 marks)** Test when symptoms suggest thyroid disease, including unexplained weight change, heat or cold intolerance, tremor, palpitations, fatigue, constipation, diarrhoea, menstrual disturbance or goitre. Check thyroid status in new or worsening heart failure, atrial fibrillation, prolonged jaundice in newborns, developmental delay in children, infertility and suspected pituitary disease. **Investigations and limited-resource adaptations (3 marks)** Use TSH and free T4 where available. Add free T3 when thyrotoxicosis is suspected but free T4 is normal. Measure thyroid autoantibodies only if they will change management. Repeat abnormal results after recovery from acute illness before labelling a patient as hypothyroid or thyrotoxic. **Management implications (2 marks)** Suppressed TSH with high free T4 requires treatment of thyrotoxicosis using antithyroid drugs, radioactive iodine or surgery according to local resources. Elevated TSH with low free T4 requires levothyroxine, started cautiously in older patients or those with ischaemic heart disease. Treat the underlying thyroid disorder to improve cardiac and systemic outcomes. **Limitations and pitfalls (1 mark)** Non-thyroidal illness, pregnancy, medicines and ageing can alter results. Do not interpret a single abnormal test in isolation. Correlate with symptoms, examination findings and clinical context before starting long-term therapy."
+  }
  ],
  "related": [
-  "Iodine deficiency disorders",
-  "Graves disease",
-  "Hashimoto thyroiditis",
+  "Hypothyroidism",
+  "Thyrotoxicosis",
   "Thyroid storm",
-  "Myxedema coma",
-  "Cardiovascular effects of thyroid disease"
+  "Non-thyroidal illness syndrome",
+  "Thyroid disease in pregnancy",
+  "Amiodarone-induced thyroid dysfunction",
+  "Thyroid nodule",
+  "Goitre"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-11",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
