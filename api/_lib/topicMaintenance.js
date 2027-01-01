@@ -16,6 +16,7 @@ import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
 import { newsTask } from "./newsDesk.js";
 import { nextTask } from "./nextDesk.js";
 import { fairTask } from "./fairDesk.js";
+import { paperTask } from "./paperDesk.js";
 import { onlyFair } from "../../supabase/functions/_shared/fairMcq.js";
 import { wrapFigures } from "./wrapFigures.js";
 import launch from "../../src/data/newsLaunch.json";
@@ -225,6 +226,10 @@ export default async function handler(req, res) {
     }
     if (task.startsWith("fair-")) {
       const result = await fairTask(task, body, { db: getDb, env: aiEnv });
+      if (result) return res.status(result.status).json(result.data);
+    }
+    if (task.startsWith("paper-")) {
+      const result = await paperTask(task, body, { db: getDb, env: aiEnv });
       if (result) return res.status(result.status).json(result.data);
     }
     if (task.startsWith("news-")) {
