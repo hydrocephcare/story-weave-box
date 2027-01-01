@@ -94,6 +94,8 @@ export async function readOne(body, env, ask = askGroqDraft) {
 const words = (t) => new Set(String(t).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !/^(20\d\d|annual|conference|international|scientific|programme?|application|applications|call|students?|health|medical)$/.test(w)));
 /** The same call written up by two sites. */
 export function sameCall(a, b) {
+  const date = (a.closes_on && a.closes_on === b.closes_on) || (a.starts_on && a.starts_on === b.starts_on), apply = linkKey(a.apply_url);
+  if (date && apply.includes("/") && apply === linkKey(b.apply_url)) return true; // one page to apply on, whatever the two sites call it
   const x = words(a.title), y = words(b.title), shared = [...x].filter((w) => y.has(w)).length, near = shared / Math.max(1, Math.min(x.size, y.size));
   return near >= 0.75 && shared >= 2 && (a.closes_on === b.closes_on || a.starts_on === b.starts_on);
 }
@@ -102,7 +104,7 @@ const slugOf = (title) => title.toLowerCase().normalize("NFD").replace(/[^a-z0-9
 export async function saveOne(body, db) {
   const o = body.row ?? {}, url = String(body.source_url ?? o.apply_url ?? ""), today = isoDay();
   if (!o.title || !/^https?:\/\//.test(o.apply_url ?? "") || !isOpen({ ...o, checked_at: today }, today)) return { status: 400, data: { error: "Not a complete row." } };
-  const open = await db.query("SELECT id::text, slug, title, closes_on::text, starts_on::text, link_key FROM public.opportunities WHERE status IN ('published','rejected') AND created_at > now() - interval '400 days'"), key = linkKey(url || o.apply_url);
+  const open = await db.query("SELECT id::text, slug, title, apply_url, closes_on::text, starts_on::text, link_key FROM public.opportunities WHERE status IN ('published','rejected') AND created_at > now() - interval '400 days'"), key = linkKey(url || o.apply_url);
   const twin = open.find((r) => r.link_key !== key && r.id !== body.id && sameCall(r, o)); if (twin) { if (!body.id) await skip(db, url, o.title, `same as ${twin.slug}`); else await db.query("UPDATE public.opportunities SET status = 'rejected', note = $2 WHERE id = $1::uuid", [body.id, `same as ${twin.slug}`]); return { status: 200, data: { skipped: `the same as ${twin.slug}` } }; }
   let slug = slugOf(o.title); if (slug.length < 5) slug = `opportunity-${Date.now().toString(36)}`; if (open.some((r) => r.slug === slug && r.link_key !== key && r.id !== body.id)) slug = `${slug}-${Date.now().toString(36).slice(-4)}`;
   const image = body.image && /^https:\/\/upload\.wikimedia\.org\//.test(body.image.url ?? "") ? { url: body.image.url, caption: clip(body.image.caption, 140), credit: clip(body.image.credit, 100), page: String(body.image.page ?? "") } : null;
