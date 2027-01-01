@@ -26,6 +26,7 @@ describe("illness by county", () => {
     expect(alertOf(s, "KE")!.regions).toEqual(["Garissa", "Mandera", "Wajir"]);
     expect(alertOf({ title: "Kenya's first Ebola outbreak is over", content: "<p>The declaration was made in Nairobi once 42 days had gone without another confirmed infection. The outbreak is over in Nairobi.</p>" }, "KE")?.regions ?? []).not.toContain("Mombasa");
     expect(alertsFrom([s, { ...s, created_at: "2026-12-30", slug: "n", content: "<p>Two deaths in Siaya.</p>" }], "KE")).toMatchObject([{ id: "measles", to: "/news/n", regions: ["Garissa", "Mandera", "Siaya", "Wajir"] }]);
+    expect(alertsFrom([{ ...s, created_at: "2026-12-31", title: "Kenya's measles outbreak is over", content: "<p>Cases in Garissa.</p>" }, s], "KE")).toEqual([]);
     expect(standingIn("KE", "Siaya")[0]).toMatchObject({ id: "malaria" });
   });
 });

@@ -343,14 +343,14 @@ try {
   }
 
   // ---------------- homepage (server-rendered for crawlers and no-JS clients) ----------------
-  const homepageDescription = "Free medical notes, past papers, MCQs and flashcards for MBChB and health-science students, organised by year, subject and topic.";
+  const homepageDescription = "Free medical notes, past papers, MCQs and flashcards for medical, nursing, pharmacy and other health students, organised by subject and topic.";
   const libraryLinks = registry.libraries.map((def) =>
     '<li><a href="' + libraryPath(def) + '">' + esc(def.label + " MBChB notes library") + '</a> — ' + esc(def.tagline) + '</li>'
   ).join("");
   const homepageBody = shell(
     crumbs([["Home", null]]) +
-    '<h1>Free medical notes, MCQs and exam resources for MBChB students</h1>' +
-    '<p>OmpathStudy is a structured medical education library for MBChB and health-science students. Resources are organised by academic year, subject and topic, helping learners move from lecture notes and reference books to past papers, question banks, flashcards and timed practice.</p>' +
+    '<h1>Free medical notes, MCQs and exam resources for health students</h1>' +
+    '<p>OmpathStudy is a structured health education library for medical, nursing, pharmacy and other health students. Resources are organised by subject and topic, helping learners move from lecture notes and reference books to past papers, question banks, flashcards and timed practice.</p>' +
     '<h2>Browse the medical library</h2><p>Choose a year to explore the available study collections:</p><ul>' + libraryLinks + '</ul>' +
     '<h2>Practise and revise</h2><p>Use medical MCQs with answers and explanations, active-recall flashcards, structured essay questions and timed exam practice. These resources support recall, application and preparation for clinical assessments.</p>' +
     '<h2>Study by topic</h2><p>Explore topic-based medical notes across anatomy, physiology, biochemistry, pathology, pharmacology, microbiology, internal medicine, surgery, paediatrics, obstetrics and gynaecology, and psychiatry.</p>' +
