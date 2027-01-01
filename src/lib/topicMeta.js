@@ -22,10 +22,12 @@ export function isJunkTopic(name) {
 
 const DISEASE_DOMAINS = /pathology|medicine|paediatrics|pediatrics|obstetrics|gynaecology|psychiatry|surgery|infect|microbiology/i;
 
-/** A title that fits the kind of subject: diseases get "causes and management", structures and processes get "explained". */
+/** A title that fits the kind of subject and the 60 or so letters that search results show: the fullest ending that still fits. */
 export function topicTitle(name, category) {
-  const tail = DISEASE_DOMAINS.test(String(category || "")) ? "overview, causes, management and practice questions" : "notes, explained simply, with practice questions";
-  return `${name}: ${tail} | Ompath Study`;
+  const ends = /\bversus\b|\bvs\b/i.test(name) ? ["differences side by side, with questions", "differences side by side", "differences"]
+    : DISEASE_DOMAINS.test(String(category || "")) && !/\b(nerves?|arter(y|ies)|veins?|muscles?|bones?|ligaments?|plexus|anatomy|physiology|embryology|histology)$/i.test(name) ? ["causes, management and questions", "causes and management", "notes and MCQs"] : ["notes, explained simply, with MCQs", "explained simply, with MCQs", "notes and MCQs"];
+  const end = ends.find((e) => name.length + e.length <= 45);
+  return end ? `${name}: ${end} | Ompath Study` : name.length <= 47 ? `${name} | Ompath Study` : name;
 }
 
 export const MIN_TOPIC_WORDS = 150;

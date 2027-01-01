@@ -9,7 +9,9 @@ describe("topic names and titles", () => {
     for (const n of ["Hepatitis A", "Pleural Effusion", "Type 1 Diabetes", "Mycology Q&A", "Internal Medicine", "Central Nervous System", "G6PD Deficiency"]) expect(isJunkTopic(n)).toBe(false);
   });
   it("words the title to suit the kind of subject", () => {
-    expect(topicTitle("Pleural Effusion", "Medicine")).toContain("causes, management");
+    expect(topicTitle("Pleural Effusion", "Medicine")).toContain("causes and management");
     expect(topicTitle("Brachial Plexus", "Anatomy")).not.toContain("causes");
+    expect(topicTitle("Abducens Nerve", "Medicine")).not.toContain("causes"); expect(topicTitle("Adenomyosis Versus Endometriosis", "Gynaecology")).toContain("differences");
+    for (const n of ["HIV and AIDS", "Extracorporeal Membrane Oxygenation in Children", "Glossopharyngeal Nerve", "Acute Respiratory Distress Syndrome"]) expect(topicTitle(n, "Medicine").length, n).toBeLessThanOrEqual(62);
   });
 });
