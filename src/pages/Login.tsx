@@ -1,3 +1,4 @@
+import { comeBack } from "@/lib/member";
 import { useState, useEffect } from "react";
 import { useNavigate, Link, useLocation } from "react-router-dom";
 import { LogIn, Loader2 } from "lucide-react";
@@ -33,7 +34,7 @@ export default function Login() {
       const asked = new URLSearchParams(location.search).get("redirect");
       const redirect = (asked && asked.startsWith("/") && !asked.startsWith("//") ? asked : null) || sessionStorage.getItem("post_login_redirect") || (isAdmin ? "/admin" : "/account");
       sessionStorage.removeItem("post_login_redirect");
-      navigate(redirect);
+      void comeBack(redirect, navigate);
     }
   }, [user, isAdmin, authLoading, navigate, location.search, resetToken]);
 

@@ -1,7 +1,7 @@
 import { detectUnit } from "@/lib/unitDetect";
 import { useState, useEffect, useRef } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Bot, Loader2, FileText, Layers, Settings, Trash2, Pencil, ListChecks, Save, Key, Zap, RefreshCw, Bolt, AlertTriangle, Building2, Check, X, Sparkles, Eye, Upload, Wrench, Globe, Search, Copy, ExternalLink, BookOpen, ChevronDown, Edit3, Bell, HardDrive } from "lucide-react";
+import { Users, Bot, Loader2, FileText, Layers, Settings, Trash2, Pencil, ListChecks, Save, Key, Zap, RefreshCw, Bolt, AlertTriangle, Building2, Check, X, Sparkles, Eye, Upload, Wrench, Globe, Search, Copy, ExternalLink, BookOpen, ChevronDown, Edit3, Bell, HardDrive } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Input } from "@/components/ui/input";
@@ -492,6 +492,7 @@ export default function Admin() {
 
   // pages that live at their own address: listed here so they are not hidden
   const pageLinks: { id: string; label: string; icon: React.ElementType }[] = [
+    { id: "route:/admin/doctors", label: "Doctors to check", icon: Users },
     { id: "route:/admin/opportunities", label: "OmpathPulse: events, groups", icon: Bell },
     { id: "route:/admin/comments", label: "Comments", icon: Bell },
     { id: "route:/admin/drafts", label: "AI notes to approve", icon: Sparkles },

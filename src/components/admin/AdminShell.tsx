@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { AlertTriangle, Bot, BarChart3, Bell, BookOpen, Building2, Check, ClipboardList, Edit3, FileText, Globe, HardDrive, KeyRound, Layers, ListChecks, Search, Settings, Sparkles, Upload, Wallet, Wrench } from "lucide-react";
+import { Users, AlertTriangle, Bot, BarChart3, Bell, BookOpen, Building2, Check, ClipboardList, Edit3, FileText, Globe, HardDrive, KeyRound, Layers, ListChecks, Search, Settings, Sparkles, Upload, Wallet, Wrench } from "lucide-react";
 import AdminWorkspace, { type AdminNavGroup } from "@/components/admin/AdminWorkspace";
 
 /**
@@ -31,7 +31,7 @@ const GROUPS: AdminNavGroup[] = [
     tab("flashcards", "Flashcards", Layers), tab("mcqs", "MCQs", ListChecks), tab("full-papers", "Full papers & past papers", ClipboardList), tab("stories", "Stories", BookOpen), tab("exams", "Exam Results", ListChecks),
   ] },
   { label: "Other sites", items: [
-    tab("route:/admin/opportunities", "OmpathPulse: events, groups", Bell), tab("stories", "Health news and answers", Globe),
+    tab("route:/admin/doctors", "Doctors to check", Users), tab("route:/admin/opportunities", "OmpathPulse: events, groups", Bell), tab("stories", "Health news and answers", Globe),
   ] },
   { label: "System", items: [
     tab("institutions", "Institutions", Building2), tab("payments", "Payments", Settings), tab("notifications", "Notifications", Bell), tab("students", "Student access", Check),
