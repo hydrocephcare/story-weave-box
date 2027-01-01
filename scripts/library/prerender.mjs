@@ -243,7 +243,7 @@ try {
       const pDesc = `${papers.length} MBChB past papers (CATs and end-of-year exams) sorted by trimester and month, each with model answers for subscribers, plus the topics each unit's papers have asked from the course outline.`;
       write("/papers", render({
         title: `Medical Past Papers and CATs with Answers | ${registry.brand}`, description: pDesc, path: "/papers", image: `/api/note-card?title=${encodeURIComponent("Past papers and CATs with answers")}&kind=${encodeURIComponent("Past papers")}`,
-        keywords: ["medical past papers", "MBBS past papers", "MBChB past papers", "Obstetrics and Gynaecology CAT", "Year 4 CAT with answers"],
+        keywords: ["medical past papers", "MBBS past papers", "MBChB past papers", "Obstetrics and Gynaecology CAT", "CAT with answers"],
         body: shell(crumbs([["Home", "/"], ["Past papers", null]]) + `<h1>Past papers</h1><p>${esc(pDesc)}</p>${pBody}` + credit),
         jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", name: "Past papers", description: pDesc, url: `${site}/papers`, isPartOf: { "@type": "WebSite", name: registry.brand, url: site } },
       }), papers.map((n) => n.updated).sort().pop());

@@ -17,3 +17,10 @@ describe("one search over everything", () => {
     expect(news[0].href).toBe("/news/malaria-siaya");
   });
 });
+import { readPlan } from "@/lib/edge-cache-rules";
+describe("search for guests", () => {
+  it("reads every list it needs from the shared copy, so one slow list cannot empty the page", () => {
+    for (const [t, q] of [["search_aliases", "approved=eq.true"], ["syllabus_topics", "published=eq.true"], ["articles", "published=eq.true"], ["mcq_sets", "published=eq.true"], ["flashcard_sets", "published=eq.true"], ["units", "published=eq.true"], ["academic_years", ""]]) expect(readPlan(t, new URLSearchParams(q), ""), t).toMatchObject({ scope: "shared" });
+    expect(readPlan("search_aliases", new URLSearchParams(""), "")).toBeNull();
+  });
+});
