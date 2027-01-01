@@ -9,7 +9,9 @@ import { countryOf } from "@/health/countries.js";
 import { cn } from "@/lib/utils";
 
 export const H2 = "hx text-[1.6rem] leading-tight sm:text-[2.1rem]";
-export const placeOf = (o: Opportunity) => { const c = countryOf(o.country); return c.id && !o.place.includes(c.name) ? `${o.place}, ${c.name}` : o.place; };
+export const placeOf = (o: Opportunity) => { const c = countryOf(o.country); return c.id && !o.place.includes(c.name) ? [o.place, c.name].filter(Boolean).join(", ") : o.place || (o.online ? "Online" : ""); };
+/** What the photo shows, when its name says so in words. A file name or half a sentence is left out. */
+export const captionOf = (o: Opportunity) => { const t = (o.image?.caption ?? "").replace(/_/g, " ").trim(); return /_/.test(o.image?.caption ?? "") || /\b(Dr|Mr|Mrs|Ms|Prof|St)\.?$|^(IMG|DSC|File)\b|^\w+ \d{1,2}, \d{4}\b/i.test(t) || t.length < 8 ? "" : t; };
 export const Photo = ({ o, width = 500, className }: { o: Opportunity; width?: 330 | 500 | 960; className?: string }) => o.image ? <img src={pictureAt(o.image.url, width)} onError={(e) => { const full = o.image!.url; if (e.currentTarget.src !== full) e.currentTarget.src = full; }} alt="" loading={width === 960 ? "eager" : "lazy"} decoding="async" className={cn("bg-muted object-cover", className)} /> : null;
 
 /** The date to act on, as a leaf of a calendar. */
