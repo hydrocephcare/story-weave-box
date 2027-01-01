@@ -53,6 +53,8 @@ const PAGES: PageDef[] = [
   { title: "Medicines and interaction checker", href: "/medicines", words: "medicine medicines drug interaction side effects dawa tablets pharmacy together" },
   { title: "Health calculators", href: "/health-calculators", words: "calculator bmi weight blood pressure sugar glucose due date pregnancy ovulation period heart rate calories" },
   { title: "Child vaccines", href: "/vaccines", words: "vaccine vaccines vaccination immunization immunisation schedule kepi baby child chanjo mtoto bcg polio hpv" },
+  { title: "Ask a doctor", href: "/ask-a-doctor", words: "ask doctor question online consultation symptoms answer professional nurse pharmacist clinical officer daktari swali" },
+  { title: "Read a prescription or doctor's notes", href: "/read-prescription", words: "prescription handwriting doctor notes photo scan read bd tds od qid abbreviations shorthand para gravida clinic book medicine dosage dawa" },
   { title: "Understand your test results", href: "/lab-results", words: "lab laboratory blood test results full blood count hb haemoglobin wbc platelets creatinine cholesterol tsh alt normal range meaning vipimo" },
   { title: "Outbreaks now", href: "/outbreaks", words: "outbreak outbreaks epidemic who ebola mpox cholera measles polio nipah mers yellow fever virus alert mlipuko" },
   { title: "Get ready for a clinic visit", href: "/visit-plan", words: "visit doctor questions to ask appointment checklist clinic prepare" },

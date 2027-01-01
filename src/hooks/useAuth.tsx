@@ -8,6 +8,7 @@ import { syncLocalProgress } from "@/lib/study";
 import { syncTrailToAccount } from "@/lib/readingTrail";
 import { wipePersonalData } from "@/lib/signOutCleanup";
 import { openSite } from "@/lib/here";
+import { dropPass, leavePass } from "@/lib/member";
 
 interface AuthContextType {
   user: User | null;
@@ -85,6 +86,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           if (active && activeUserId === userId) setAdminLoading(false);
         });
 
+        void leavePass(nextSession.access_token); // the health, courses and pulse sites know the reader too
         let ready = ensurePromises.get(userId);
         if (!ready) {
           ready = fetch("/api/ensure-user", {
@@ -147,7 +149,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   const signOut = async () => {
     rememberUser(null);
-    await supabase.auth.signOut();
+    await Promise.all([supabase.auth.signOut(), dropPass()]);
     setUser(null);
     setSession(null);
     setIsAdmin(false);

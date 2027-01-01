@@ -26,6 +26,7 @@ const OpportunityPage = lazy(() => import("./pages/next/OpportunityPage"));
 const HealthDays = lazy(() => import("./pages/next/HealthDays"));
 const HealthGroups = lazy(() => import("./pages/next/HealthGroups"));
 const AddOpportunity = lazy(() => import("./pages/next/AddOpportunity"));
+const AdminDoctors = lazy(() => import("./pages/AdminDoctors"));
 const AdminOpportunities = lazy(() => import("./pages/AdminOpportunities"));
 const HealthHub = lazy(() => import("./pages/health/HealthHub"));
 const Symptoms = lazy(() => import("./pages/health/Symptoms"));
@@ -38,6 +39,8 @@ const HealthCalculators = lazy(() => import("./pages/health/HealthCalculators"))
 const Wellbeing = lazy(() => import("./pages/health/Wellbeing"));
 const GetHelp = lazy(() => import("./pages/health/GetHelp"));
 const Outbreaks = lazy(() => import("./pages/health/Outbreaks"));
+const AskDoctor = lazy(() => import("./pages/health/AskDoctor"));
+const ReadPrescription = lazy(() => import("./pages/health/ReadPrescription"));
 const LabResults = lazy(() => import("./pages/health/LabResults"));
 const Vaccines = lazy(() => import("./pages/health/Vaccines"));
 const VisitPlan = lazy(() => import("./pages/health/VisitPlan"));
@@ -424,6 +427,7 @@ const AnimatedRoutes = () => {
             <Route path="/admin/analytics" element={<AdminPage><AdminAnalytics /></AdminPage>} />
             <Route path="/admin/intelligence" element={<AdminPage><AdminIntelligence /></AdminPage>} />
             <Route path="/admin/tools" element={<AdminPage><AdminTools /></AdminPage>} />
+            <Route path="/admin/doctors" element={<AdminPage><AdminDoctors /></AdminPage>} />
             <Route path="/admin/opportunities" element={<AdminPage><AdminOpportunities /></AdminPage>} />
             <Route path="/admin/content-health" element={<AdminPage><AdminContentHealth /></AdminPage>} />
             <Route path="/admin/duplicates" element={<AdminPage><AdminDuplicates /></AdminPage>} />
@@ -476,6 +480,8 @@ const AnimatedRoutes = () => {
             <Route path="/get-help" element={<GetHelp />} />
             <Route path="/vaccines" element={<Vaccines />} />
             <Route path="/outbreaks" element={<Outbreaks />} />
+            <Route path="/ask-a-doctor" element={<AskDoctor />} />
+            <Route path="/read-prescription" element={<ReadPrescription />} />
             <Route path="/lab-results" element={<LabResults />} />
             <Route path="/visit-plan" element={<VisitPlan />} />
             <Route path="/how-we-write" element={<HowWeWrite />} />
