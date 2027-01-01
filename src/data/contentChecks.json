@@ -1315,16 +1315,23 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "93636268eb96",
-   "validated": true,
-   "high": 0,
+   "hash": "a0901af7fadb",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "IV lactulose, aggressive infection control",
+     "problem": "Lactulose is never administered intravenously as it can cause severe, life-threatening electrolyte shifts and complications.",
+     "fix": "Administer lactulose orally or via nasogastric tube only; intravenous lactulose does not exist and is dangerous."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-31",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 72,
-   "lastAttempt": "2026-12-31T12:24:46.676Z"
+   "at": "2027-01-01",
+   "repairStatus": "held",
+   "repairAttempts": 73,
+   "lastAttempt": "2027-01-01T10:11:11.485Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,7 +1667,7 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "77fbb62be3af",
+   "hash": "422c5b4a47a8",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1668,8 +1675,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 73,
-   "lastAttempt": "2027-01-01T09:13:15.276Z"
+   "repairAttempts": 74,
+   "lastAttempt": "2027-01-01T10:14:11.358Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1708,23 +1715,16 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "22407a99b2c3",
-   "validated": false,
+   "hash": "51a660a4f244",
+   "validated": true,
    "high": 0,
-   "medium": 1,
-   "issues": [
-    {
-     "severity": "medium",
-     "where": "CSF India‑ink positive, low opening pressure",
-     "problem": "Cryptococcal meningitis characteristically presents with a high (raised) CSF opening pressure, not a low one.",
-     "fix": "CSF India‑ink positive, high opening pressure"
-    }
-   ],
+   "medium": 0,
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-31",
-   "repairStatus": "held",
-   "repairAttempts": 70,
-   "lastAttempt": "2026-12-31T12:24:00.767Z"
+   "at": "2027-01-01",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 71,
+   "lastAttempt": "2027-01-01T10:10:13.397Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1848,41 +1848,47 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Clinical case, Question 2 answer",
-     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin reduces PI levels; the standard WHO/Kenya MoH approach is to continue efavirenz or switch to dolutegravir with dose adjustment.",
-     "fix": "Switch or adjust the antiretroviral regimen according to national guidelines, typically maintaining efavirenz or utilizing dolutegravir with a double dose."
+     "where": "How will you modify his ART during TB treatment?",
+     "problem": "Suggests switching efavirenz to a protease inhibitor during TB treatment, but current guidelines recommend integrating rifampicin-based TB treatment with dolutegravir (or doubling the dolutegravir dose/keeping efavirenz), not switching to a protease inhibitor which interacts heavily with rifampicin.",
+     "fix": "Keep the patient on efavirenz or switch to a dolutegravir-based regimen with adjusted dosing, avoiding protease inhibitors due to severe rifampicin-induced reduction of PI levels."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "repairStatus": "held",
-   "repairAttempts": 72,
-   "lastAttempt": "2026-12-31T12:27:34.436Z"
+   "repairAttempts": 73,
+   "lastAttempt": "2027-01-01T10:13:36.426Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
    "validated": false,
    "high": 2,
-   "medium": 0,
+   "medium": 1,
    "issues": [
     {
      "severity": "high",
      "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30–59 (stage 2), <30 (stage 3).",
-     "problem": "The KDIGO staging of chronic kidney disease stages based on eGFR is incorrectly defined.",
-     "fix": "Stage 1 is ≥90, stage 2 is 60–89, stage 3a is 45–59, stage 3b is 30–44, stage 4 is 15–29, and stage 5 is <15 mL/min/1.73 m²."
+     "problem": "The KDIGO staging for chronic kidney disease is misstated; stage 2 is 60-89, stage 3a is 45-59, and stage 3b is 30-44.",
+     "fix": "Renal – eGFR ≥90 (stage 1), 60–89 (stage 2), 45–59 (stage 3a), 30–44 (stage 3b), 15–29 (stage 4), <15 mL/min/1.73 m² (stage 5)."
     },
     {
      "severity": "high",
-     "where": "Clinical case, Question 2 answer",
-     "problem": "Nitrofurantoin is contraindicated or ineffective in elderly patients presenting with acute pyelonephritis/systemic febrile UTI and in those with CKD/significant renal impairment.",
-     "fix": "Use an appropriate systemic empiric antibiotic such as amoxicillin-clavulanate or a cephalosporin according to local guidelines instead of nitrofurantoin."
+     "where": "begin empiric oral nitrofurantoin (or appropriate local guideline) pending results",
+     "problem": "Nitrofurantoin achieves therapeutic concentrations only in bladder urine and is contraindicated for febrile or complicated UTIs (e.g., in a febrile, delirious male with systemic features) due to lack of tissue and bloodstream penetration.",
+     "fix": "Start an appropriate systemic empiric antibiotic with adequate tissue and bloodstream levels (such as IV ceftriaxone or an appropriate local guideline agent) rather than oral nitrofurantoin."
+    },
+    {
+     "severity": "medium",
+     "where": "### Question 4 An elderly patient with known HIV presents with a persistent cough, weight loss, and a chest X‑ray sho",
+     "problem": "The question is cut off mid-sentence and lacks options, a marked answer, and an explanation.",
+     "fix": "Complete Question 4 with the full clinical vignette, multiple-choice options, correct answer, and explanation."
     }
    ],
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-31",
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-01",
    "repairStatus": "held",
-   "repairAttempts": 70,
-   "lastAttempt": "2026-12-31T12:25:51.443Z"
+   "repairAttempts": 71,
+   "lastAttempt": "2027-01-01T10:12:31.793Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

@@ -413,7 +413,7 @@ export default function ExamStart() {
       : location.pathname;
   const title = `${exam.title} | Start Exam | OmpathStudy Kenya`;
   const description =
-    "Start a timed MCQ exam on OmpathStudy for Kenyan medical and health students. Register your details and take a proctored unit-based exam.";
+    "Start a timed MCQ exam on OmpathStudy for medical and health students. Register your details and sit it against the clock.";
   const keywords =
     "OmpathStudy, start exam, medical exams Kenya, nursing exams Kenya, timed MCQ, proctored exam, exam rules, medical education Kenya";
 

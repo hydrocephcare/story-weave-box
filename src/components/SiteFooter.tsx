@@ -1,3 +1,4 @@
+import { useCampusPlan } from "@/lib/campus";
 import { openReadingTools } from "@/components/AccessibilityTools";
 import { useEffect, useState, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
@@ -40,6 +41,7 @@ const COMPANY = [
 /** The foot of every page: who we are, where to go, what is new, how to reach us. */
 export default function SiteFooter() {
   const { year: myYearFooter } = useScopedYear();
+  const plan = useCampusPlan();
   const track = useTrack(); const dental = track !== "medicine";
   const location = useLocation();
   // the list of notes is loaded only when the reader gets near the foot of the page, so the footer never slows the first view
@@ -90,15 +92,15 @@ export default function SiteFooter() {
         <nav aria-label="Study" className="order-2 lg:order-none">
           <p className={head}>Study</p>
           <ul className="mt-3">{(dental ? [{ to: `/${track}`, label: "Papers home" }, { to: `/${track}/papers`, label: "All past papers" }, ...(track === "dental" ? DENTAL_STUDY.slice(2) : [{ to: "/topics", label: "Topics A–Z (MBChB)" }])] : STUDY).map((l) => <li key={l.to}><Link to={l.to} className={link}>{l.label}</Link></li>)}</ul>
-          {!myYearFooter && <p className={`${head} mt-6`}>Your year</p>}
-          <ul className={`mt-3 flex flex-wrap gap-2 ${myYearFooter || dental ? "hidden" : ""}`}>{[1, 2, 3, 4, 5, 6].map((y) => <li key={y}><Link to={`/year/${y}`} aria-label={`Year ${y}`} className="inline-flex h-9 min-w-9 items-center justify-center rounded-lg border border-border bg-background px-2.5 text-sm font-bold text-foreground/80 hover:border-primary/60 hover:text-primary">{y}</Link></li>)}</ul>
+          {plan && !myYearFooter && <p className={`${head} mt-6`}>Your year</p>}
+          {plan && <ul className={`mt-3 flex flex-wrap gap-2 ${myYearFooter || dental ? "hidden" : ""}`}>{[1, 2, 3, 4, 5, 6].map((y) => <li key={y}><Link to={`/year/${y}`} aria-label={`Year ${y}`} className="inline-flex h-9 min-w-9 items-center justify-center rounded-lg border border-border bg-background px-2.5 text-sm font-bold text-foreground/80 hover:border-primary/60 hover:text-primary">{y}</Link></li>)}</ul>}
         </nav>
 
         {!dental && <div className="order-4 col-span-2 lg:order-none lg:col-span-1">
           <p className={head}>Recently updated</p>
           <ul className="mt-3 space-y-0.5">
             {recent.filter((n) => !myYearFooter || n.year === myYearFooter).slice(0, 5).map((n, i) => (
-              <li key={n.slug} className={i >= 3 ? "hidden sm:block" : undefined}><Link to={n.to} className="block py-1 text-[15px] leading-snug text-muted-foreground hover:text-primary">{n.title}<span className="block text-[13px] text-muted-foreground/80">Year {n.year}</span></Link></li>
+              <li key={n.slug} className={i >= 3 ? "hidden sm:block" : undefined}><Link to={n.to} className="block py-1 text-[15px] leading-snug text-muted-foreground hover:text-primary">{n.title}{plan && <span className="block text-[13px] text-muted-foreground/80">Year {n.year}</span>}</Link></li>
             ))}
           </ul>
           <Link to="/recent" className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">See everything new <ArrowRight className="h-4 w-4" aria-hidden /></Link>

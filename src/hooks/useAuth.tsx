@@ -9,6 +9,7 @@ import { syncTrailToAccount } from "@/lib/readingTrail";
 import { wipePersonalData } from "@/lib/signOutCleanup";
 import { openSite } from "@/lib/here";
 import { dropPass, leavePass } from "@/lib/member";
+import { useCampusWatch } from "@/lib/campus";
 
 interface AuthContextType {
   user: User | null;
@@ -29,6 +30,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [isAdmin, setIsAdmin] = useState(false);
   const [loading, setLoading] = useState(true);
   const [adminLoading, setAdminLoading] = useState(true);
+
+  useCampusWatch(user?.id, loading);
 
   const checkAdmin = useCallback(async (userId: string, email?: string | null): Promise<boolean> => {
     // The verified site owner must retain administrator access even when the

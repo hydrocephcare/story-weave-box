@@ -1,202 +1,522 @@
 {
  "medical": true,
- "title": "Chest Trauma: Diagnosis and Management",
+ "clinicalScope": "Chest trauma in adults presenting to East African and low-resource hospitals.",
+ "title": "Bailey & Love's Short Practice of Surgery",
  "subject": "Surgery",
- "summary": "Chest trauma involves injury to the chest wall, lungs, heart, or major blood vessels. It can be blunt or penetrating, leading to conditions like pneumothorax, haemothorax, or cardiac tamponade. Prompt recognition and management are crucial to prevent life-threatening complications.",
+ "summary": "Chest trauma means injury to the chest wall, lungs, heart, or major blood vessels from blunt or penetrating force. It can cause air or blood to collect around the lung, stopping it from expanding properly. Fast assessment and treatment prevent death from breathing failure or shock.",
  "aka": [
-  "Thoracic trauma",
+  "Thoracic injury",
   "Chest injury"
+ ],
+ "glance": [
+  {
+   "a": "Primary survey",
+   "b": "Airway, breathing, circulation, disability, exposure using ABCDE."
+  },
+  {
+   "a": "Key test",
+   "b": "Chest X-ray; eFAST for air or fluid around the heart and lungs."
+  },
+  {
+   "a": "Deadly causes",
+   "b": "Tension pneumothorax, massive haemothorax, cardiac tamponade, flail chest."
+  },
+  {
+   "a": "First treatment",
+   "b": "High-flow oxygen, chest drain for air or blood, needle decompression if tension is suspected."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Chest trauma refers to any injury to the chest, encompassing the rib cage, pleura, lungs, mediastinum, diaphragm, and major vessels. It is broadly classified into blunt trauma (e.g., road traffic accidents, falls) and penetrating trauma (e.g., stabbings, gunshot wounds). Diagnosis begins with a rapid primary survey to identify and manage immediate life-threatening conditions.",
+   "h": "Definition and classification",
+   "p": "Chest trauma is injury to the chest wall, lungs, heart, or great vessels. It is divided by the type of force into blunt or penetrating trauma.",
    "b": [
-    "Blunt trauma: Caused by impact without penetration of the chest wall.",
-    "Penetrating trauma: Involves an object piercing the chest wall.",
-    "Life-threatening conditions include tension pneumothorax, massive haemothorax, cardiac tamponade, flail chest, airway obstruction, and open pneumothorax."
+    "Blunt trauma results from impact without a break in the skin, such as a fall, assault, or road crash.",
+    "Penetrating trauma breaks the chest wall, for example from a stab wound or gunshot.",
+    "Open pneumothorax occurs when air enters the pleural space through a chest wall wound.",
+    "Closed pneumothorax occurs when air enters the pleural space without an external wound.",
+    "Flail chest exists when several adjacent ribs are broken in two or more places and move paradoxically.",
+    "Massive haemothorax means a large collection of blood in the pleural space."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The severity of chest trauma is assessed by the physiological impact on the patient, rather than a formal staging system. The Advanced Trauma Life Support (ATLS) protocol guides the initial assessment and management, prioritizing life-threatening injuries.",
+   "h": "Epidemiology and mechanism of injury",
+   "p": "Young adults are most often affected, especially men involved in road traffic crashes or violence. In Kenya and East Africa, road crashes and assaults are leading causes.",
    "b": [
-    "Primary survey (ABCDE): Airway with cervical spine protection, Breathing and ventilation, Circulation with hemorrhage control, Disability (neurological assessment), Exposure and environmental control.",
-    "Secondary survey: A head-to-toe examination after stabilizing life-threatening conditions.",
-    "Severity is often inferred from vital signs, respiratory distress, and imaging findings."
+    "Blunt injury commonly follows road traffic crashes, falls from height, or direct blows to the chest.",
+    "Penetrating injury commonly follows stab wounds or gunshot wounds in urban violence.",
+    "Risk factors include not wearing seat belts, crowded public transport, and alcohol use.",
+    "In East Africa, boda-boda motorcycle crashes are a frequent source of blunt chest trauma.",
+    "Children have more flexible ribs, so lung injury can occur without visible rib fractures.",
+    "Elderly patients have higher mortality from the same injury because of reduced reserve."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low-resource settings, road traffic accidents (RTAs) are a predominant cause of blunt chest trauma, often leading to multiple injuries. Penetrating trauma from interpersonal violence (stabbings, gunshot wounds) is also common. Falls from heights, industrial accidents, and animal attacks can also contribute.",
+   "h": "Anatomy you must know first",
+   "p": "The chest wall contains ribs, intercostal muscles, and the pleura lining the thoracic cavity. The lungs sit inside the pleural space, with the heart and great vessels in the mediastinum.",
    "b": [
-    "Road traffic accidents: Common cause of blunt trauma, often resulting in rib fractures, pulmonary contusions, and flail chest.",
-    "Interpersonal violence: Stabbings and gunshot wounds are frequent causes of penetrating trauma, leading to pneumothorax, haemothorax, and cardiac injuries.",
-    "Falls: Can cause blunt trauma, especially in the elderly or those working at heights.",
-    "Industrial accidents: Crush injuries or impacts can lead to severe chest trauma.",
-    "Natural disasters or conflicts: Can result in both blunt and penetrating injuries."
+    "The parietal pleura lines the chest wall and the visceral pleura covers the lung surface.",
+    "The intercostal neurovascular bundle runs along the lower edge of each rib.",
+    "The phrenic nerve supplies the diaphragm and arises from the neck at C3 to C5.",
+    "The internal thoracic artery runs behind the lower sternum and can bleed deeply.",
+    "The trachea divides at the carina into the right and left main bronchi behind the sternum.",
+    "The pericardium surrounds the heart and can fill with blood, causing tamponade."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients with chest trauma present with a range of symptoms and signs depending on the specific injury. Respiratory distress, chest pain, and signs of hypovolemic shock are common. Clinicians must actively look for specific signs of life-threatening conditions.",
+   "h": "What the injury does to the tissues",
+   "p": "Trauma can tear lung tissue, blood vessels, or the chest wall, allowing air or blood into the pleural space. This prevents normal lung expansion and can impair heart filling.",
    "b": [
-    "Chest pain: Localized or diffuse, often exacerbated by breathing or movement.",
-    "Dyspnea: Shortness of breath, ranging from mild to severe respiratory distress.",
-    "Tachypnea: Increased respiratory rate.",
-    "Tachycardia: Increased heart rate, often a sign of hypovolemia or pain.",
-    "Hypotension: Low blood pressure, indicating shock (hypovolemic, obstructive, or cardiogenic).",
-    "Cyanosis: Bluish discoloration of skin/mucous membranes, indicating hypoxemia.",
-    "Crepitus: Subcutaneous air, often from pneumothorax or airway injury.",
-    "Tracheal deviation: Away from the affected side in tension pneumothorax.",
-    "Absent or diminished breath sounds: Over the affected lung in pneumothorax or haemothorax.",
-    "Distended neck veins (JVP): In tension pneumothorax or cardiac tamponade.",
-    "Muffled heart sounds: Characteristic of cardiac tamponade (part of Beck's triad)."
+    "Air in the pleural space causes lung collapse and reduces oxygen exchange.",
+    "Blood in the pleural space collects at the base and shifts dullness downward when the patient lies flat.",
+    "A tension pneumothorax builds pressure that pushes the mediastinum to the opposite side.",
+    "Rib fractures cause sharp pain that worsens with breathing and may lead to hypoventilation.",
+    "Flail chest produces inward movement of the chest wall during inspiration and outward movement during expiration.",
+    "Blood in the pericardium restricts heart filling and lowers cardiac output."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Initial investigations focus on rapid identification of life-threatening injuries. Imaging is crucial, but clinical assessment often guides immediate interventions, especially when advanced imaging is unavailable.",
+   "h": "First steps in an emergency",
+   "p": "Chest trauma means injury to the chest wall, lungs, heart, or major blood vessels from blunt or penetrating force. Immediate ABCDE assessment finds and treats life threats before detailed history.",
+   "b": [
+    "Assess airway, breathing, circulation, disability, exposure in every chest trauma patient.",
+    "Give high-flow oxygen if available and monitor saturation, pulse, blood pressure and respiratory rate.",
+    "Look for and treat tension pneumothorax immediately with needle decompression if clinically suspected.",
+    "Control external chest wall bleeding with direct pressure and sterile dressing.",
+    "Insert two large-bore intravenous lines and give fluids carefully while checking for shock.",
+    "Call for senior help and prepare for chest tube insertion if air or blood is in the pleural space."
+   ]
+  },
+  {
+   "h": "Clinical features and examination",
+   "p": "Patients may have chest pain, shortness of breath, cough, or coughing blood after trauma. Severe injury can cause shock, low oxygen, or altered consciousness.",
+   "b": [
+    "Inspect for chest wall bruising, wounds, flail segment, or paradoxical breathing with each breath.",
+    "Palpate for rib tenderness, crepitus, surgical emphysema, or unstable chest wall movement.",
+    "Percuss for dullness suggesting haemothorax or hyperresonance suggesting pneumothorax.",
+    "Auscultate for reduced or absent breath sounds on one side, indicating air or fluid in the pleural space.",
+    "Check neck veins; distension with muffled heart sounds and low blood pressure suggests cardiac tamponade.",
+    "Look for subcutaneous air crackling under the skin, which means air has escaped from the lung or airway."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Bedside ultrasound and chest X-ray identify most immediately life-threatening chest injuries. CT gives more detail when the patient is stable.",
+   "b": [
+    "Use eFAST early in unstable patients to detect pneumothorax, haemothorax, or pericardial fluid.",
+    "A chest X-ray may miss small pneumothorax or early pulmonary contusion; repeat if deterioration occurs.",
+    "CT is best for aortic injury, sternal fractures, and retained foreign bodies after penetrating trauma.",
+    "Low oxygen with normal chest X-ray early may indicate pulmonary contusion, which worsens over 24 to 48 hours.",
+    "Document heart rate, blood pressure, oxygen saturation, respiratory rate, and conscious level serially."
+   ],
    "t": [
     {
-     "a": "Primary survey (clinical assessment)",
-     "b": "Identifies immediate life threats like airway obstruction, tension pneumothorax, massive haemothorax, flail chest, open pneumothorax, and cardiac tamponade. — Prompt recognition leads to immediate intervention (e.g., needle decompression, chest tube insertion)."
+     "a": "eFAST ultrasound",
+     "b": "Answers whether air or blood is in the pleural space or around the heart; lung sliding absent suggests pneumothorax, fluid collection suggests haemothorax or pericardial fluid."
     },
     {
-     "a": "Chest X-ray (CXR)",
-     "b": "Detects pneumothorax, haemothorax, rib fractures, pulmonary contusion, and mediastinal widening. — Pneumothorax appears as a radiolucent area with absent lung markings; haemothorax as blunting of costophrenic angle; rib fractures as breaks in continuity; pulmonary contusion as patchy infiltrates. Cardiomegaly or a 'wat"
+     "a": "Chest X-ray",
+     "b": "Shows pneumothorax as a line without lung markings, haemothorax as basal opacity, and widened mediastinum suggesting aortic injury."
     },
     {
-     "a": "Focused Assessment with Sonography for Trauma (FAST) exam",
-     "b": "Identifies pericardial effusion, intra-abdominal fluid, and pneumothorax (e.g., absence of lung sliding). — Pericardial effusion appears as an anechoic stripe around the heart; free fluid in abdomen; 'lung point' or absence of lung sliding for pneumothorax. Highly valuable in low-resource settings where CT is unavailab"
+     "a": "CT chest",
+     "b": "Delineates lung contusion, rib fractures, aortic injury, and diaphragmatic rupture when plain films are unclear."
     },
     {
-     "a": "Arterial Blood Gas (ABG)",
-     "b": "Assesses oxygenation, ventilation, and acid-base status. — Hypoxemia (low PaO2) indicates respiratory compromise; hypercapnia (high PaCO2) indicates hypoventilation; acidosis suggests shock or severe respiratory failure."
-    },
-    {
-     "a": "Full Blood Count (FBC)",
-     "b": "Checks for anemia (due to blood loss) and white blood cell count (for infection/inflammation). — Low hemoglobin/hematocrit indicates significant hemorrhage. If unavailable, clinical signs of shock are paramount."
-    },
-    {
-     "a": "Electrolytes and Renal Function Tests",
-     "b": "Assesses kidney function and electrolyte balance, especially in shock or with fluid resuscitation. — Abnormalities may indicate organ dysfunction or guide fluid management."
-    },
-    {
-     "a": "Electrocardiogram (ECG)",
-     "b": "Detects cardiac contusion, arrhythmias, or signs of cardiac tamponade (e.g., electrical alternans, low voltage). — Abnormalities suggest direct cardiac injury or secondary effects."
-    },
-    {
-     "a": "Computed Tomography (CT) scan of chest",
-     "b": "Provides detailed imaging of chest wall, lungs, mediastinum, and great vessels. — More sensitive for subtle injuries like small pneumothoraces, contusions, aortic injury, or diaphragmatic rupture. Often unavailable in low-resource settings, so clinical acumen and CXR/FAST are critical."
+     "a": "Arterial blood gas",
+     "b": "Shows low oxygen and rising carbon dioxide in significant lung injury or hypoventilation."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Immediate recognition of red flags is critical as chest trauma can rapidly lead to life-threatening complications. These often manifest as worsening respiratory or circulatory compromise.",
+   "h": "Differential diagnosis and injuries often missed",
+   "p": "Not all chest injuries are obvious on first examination; some worsen hours after the event. Careful reassessment prevents missed lethal injuries.",
    "b": [
-    "Tension pneumothorax: Severe respiratory distress, tracheal deviation, absent breath sounds, hypotension, distended neck veins.",
-    "Massive haemothorax: Signs of hypovolemic shock, absent breath sounds, dullness to percussion.",
-    "Cardiac tamponade: Beck's triad (hypotension, muffled heart sounds, raised JVP), pulsus paradoxus.",
-    "Flail chest: Paradoxical chest wall movement, severe pain, respiratory failure.",
-    "Aortic injury: Widened mediastinum on CXR, severe chest pain, signs of shock.",
-    "Pulmonary contusion: Worsening hypoxemia, increasing respiratory distress over hours to days.",
-    "Diaphragmatic rupture: Bowel sounds in the chest, abdominal pain, respiratory distress.",
-    "Empyema: Can follow chest trauma, especially if there's retained haemothorax or infection; presents with fever, pleuritic chest pain, and purulent fluid."
+    "Tension pneumothorax causes severe breathlessness, low blood pressure, absent breath sounds, and tracheal deviation away from the affected side.",
+    "Massive haemothorax causes shock with dull percussion and absent breath sounds; may be missed on one supine film.",
+    "Cardiac tamponade causes low blood pressure, raised neck veins, and muffled heart sounds after penetrating trauma.",
+    "Pulmonary contusion causes hypoxia and chest pain; may be invisible on initial X-ray and worsens over 24 to 48 hours.",
+    "Blunt cardiac injury can mimic myocardial infarction with chest pain and ECG changes after sternal impact.",
+    "Aortic injury causes severe chest or back pain and a widened mediastinum; easily missed if not specifically sought."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management follows the ATLS principles: primary survey, resuscitation, and definitive care. The priority is to address immediate life threats, stabilize the patient, and then manage specific injuries. In low-resource settings, improvisation and clinical skills are paramount.",
+   "h": "Management, step by step",
+   "p": "Chest trauma means injury to the chest wall, lungs, heart, or great vessels from blunt or penetrating force. Follow ABCDE and treat immediately life-threatening problems first.",
    "b": [
-    "Airway management: Secure airway (jaw thrust, chin lift, or intubation if needed), cervical spine immobilization.",
-    "Breathing and ventilation: Administer high-flow oxygen. Treat tension pneumothorax with needle decompression followed by chest tube insertion. Manage open pneumothorax with an occlusive dressing taped on three sides. Insert chest tube for haemothorax or pneumothorax.",
-    "Circulation: Establish IV access (two large-bore cannulae). Administer intravenous fluids (crystalloids) for hypovolemia. Control external bleeding. Pericardiocentesis for cardiac tamponade.",
-    "Pain control: Administer analgesia (e.g., opioids like morphine) to improve ventilation and reduce patient distress. Avoid excessive sedation that could depress respiration.",
-    "Rib fractures: Analgesia, chest physiotherapy to prevent atelectasis and pneumonia. Surgical fixation for flail chest if respiratory failure persists despite conservative measures.",
-    "Pulmonary contusion: Supportive care, oxygen, analgesia, cautious fluid management to avoid worsening edema. Mechanical ventilation if severe respiratory failure.",
-    "Antibiotics: Consider for penetrating trauma or if there's a risk of infection (e.g., open fractures, contaminated wounds, retained haemothorax). Broad-spectrum agents like ceftriaxone or metronidazole may be used, guided by local resistance patterns."
+    "Assess airway, breathing, circulation, disability, exposure; give high-flow oxygen and monitor saturation, pulse, blood pressure.",
+    "Perform eFAST to detect pneumothorax, haemothorax, pericardial fluid, and free intraperitoneal fluid.",
+    "Insert a chest drain for tension pneumothorax or large haemothorax; needle decompression is a temporising measure.",
+    "Obtain chest radiograph and CT chest when stable to identify rib fractures, pulmonary contusion, and great vessel injury.",
+    "Give analgesia, intravenous fluids, and blood as indicated; arrange early surgical review for penetrating or unstable injuries.",
+    "Admit all patients with respiratory distress, hypoxia, haemodynamic instability, or significant injuries for observation."
+   ],
+   "t": [
+    {
+     "a": "eFAST",
+     "b": "Detects air or fluid in pleural and pericardial spaces; positive finding guides immediate drainage."
+    },
+    {
+     "a": "Chest radiograph",
+     "b": "Shows pneumothorax, haemothorax, rib fractures, and contusion; may miss small pneumothorax or early contusion."
+    },
+    {
+     "a": "CT chest",
+     "b": "Best for defining lung parenchymal, vascular, and cardiac injuries; use only in haemodynamically stable patients."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Post-discharge, patients require follow-up to monitor recovery, manage chronic pain, and address potential long-term complications. Prevention focuses on public health measures and safety education.",
+   "h": "Operation: indications and options",
+   "p": "Surgery is required when chest trauma causes ongoing bleeding, cardiac tamponade, great vessel injury, or retained haemothorax. Options include thoracotomy, thoracoscopy, and chest drain insertion.",
    "b": [
-    "Pulmonary rehabilitation: For patients with significant lung injury or prolonged ventilation.",
-    "Pain management: Ongoing analgesia, physiotherapy for chest wall injuries.",
-    "Monitoring for complications: Watch for pneumonia, empyema, chronic pain, or post-traumatic stress disorder.",
-    "Road safety campaigns: Promote seatbelt use, helmet use for motorcyclists, and responsible driving.",
-    "Workplace safety: Implement and enforce safety regulations in industrial settings.",
-    "Violence prevention programs: Address underlying causes of interpersonal violence."
+    "Indications: massive or ongoing haemothorax, cardiac tamponade, great vessel rupture, persistent air leak, or retained clotted haemothorax.",
+    "Options: emergency thoracotomy, video-assisted thoracoscopic surgery, or tube thoracostomy depending on stability and resources.",
+    "Main steps: gain access, control bleeding, repair injured structures, evacuate blood or air, place drains, and close in layers.",
+    "Structures at risk: intercostal vessels and nerves, lung, heart, phrenic nerve, thoracic duct, aorta, and subclavian vessels.",
+    "In low-resource settings, prioritise tube thoracostomy and referral when definitive cardiothoracic surgery is unavailable."
+   ],
+   "t": [
+    {
+     "a": "Thoracotomy",
+     "b": "Open chest exploration; indicated for uncontrolled intrathoracic bleeding or cardiac injury."
+    },
+    {
+     "a": "Thoracoscopy",
+     "b": "Minimally invasive inspection and treatment; suited to stable patients with retained haemothorax or persistent air leak."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions can mimic chest trauma, especially in the absence of obvious external injury. A thorough history and examination are crucial to differentiate these.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support oxygenation, pain control, circulation, and infection prevention. Choice depends on injury severity, available formulations, and patient factors.",
    "b": [
-    "Acute myocardial infarction: Presents with chest pain, but typically without a clear traumatic event. ECG and cardiac enzymes differentiate.",
-    "Pneumonia: Can cause pleuritic chest pain and dyspnea, but usually with fever, cough, and infiltrates on CXR without trauma history.",
-    "Pulmonary embolism: Acute dyspnea, pleuritic chest pain, and hypoxemia, but often without trauma. D-dimer and CT pulmonary angiography are diagnostic.",
-    "Aortic dissection: Sudden severe tearing chest pain radiating to the back, often with hypertension. Imaging (CT angiography) is key.",
-    "Musculoskeletal chest pain: Localized pain reproducible on palpation, often without respiratory distress or systemic signs of injury."
+    "Oxygen: increases alveolar oxygen tension and improves tissue oxygenation; monitor saturation and avoid unnecessary high concentrations in chronic carbon dioxide retention.",
+    "Analgesics such as opioids or NSAIDs: reduce pain to permit deep breathing and coughing; opioids cause respiratory depression and constipation, NSAIDs cause bleeding and renal injury.",
+    "Intravenous fluids: restore circulating volume; crystalloids distribute widely and are eliminated renally, blood products replace oxygen-carrying capacity and clotting factors.",
+    "Tetanus prophylaxis: prevents tetanus toxin-mediated spastic paralysis; give after penetrating or contaminated chest wounds.",
+    "Antibiotics such as ceftriaxone: inhibit bacterial cell wall synthesis; watch for hypersensitivity and adjust in renal impairment."
+   ],
+   "t": [
+    {
+     "a": "Opioid",
+     "b": "Central analgesia; risk of respiratory depression, hypotension, and ileus."
+    },
+    {
+     "a": "NSAID",
+     "b": "Peripheral analgesia via cyclo-oxygenase inhibition; risk of bleeding and renal impairment."
+    },
+    {
+     "a": "Ceftriaxone",
+     "b": "Broad-spectrum beta-lactam; contraindicated in severe beta-lactam allergy."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting results in chest trauma requires clinical correlation, as some findings can be subtle or misleading, especially in the acute setting or with limited resources.",
+   "h": "Early and late complications",
+   "p": "Complications may appear immediately or days after injury and include respiratory failure, infection, and vascular events. Early recognition reduces mortality.",
    "b": [
-    "Normal initial CXR: Small pneumothoraces or haemothoraces can be missed. Pulmonary contusions may not be visible for several hours.",
-    "Normal vital signs: Patients can initially compensate for significant blood loss or respiratory compromise, especially young, healthy individuals. Close monitoring is essential.",
-    "Absent breath sounds: Can be due to pneumothorax, haemothorax, or atelectasis. Clinical context and other signs help differentiate.",
-    "Beck's triad: While classic for cardiac tamponade, it may not be present in all cases, especially with hypovolemia. FAST exam is more sensitive.",
-    "Pain score: Subjective and can be influenced by cultural factors or altered mental status, potentially underestimating injury severity."
+    "Tension pneumothorax: air enters pleural space but cannot escape, causing mediastinal shift, hypotension, and absent breath sounds.",
+    "Massive haemothorax: large blood collection causes hypovolaemic shock and impaired ventilation.",
+    "Cardiac tamponade: pericardial fluid compresses the heart, producing Beck's triad of hypotension, raised jugular venous pressure, and muffled heart sounds.",
+    "Pulmonary contusion: lung bruising causes hypoxia and may progress to acute respiratory distress syndrome.",
+    "Empyema: infected pleural collection develops after haemothorax, pneumonia, or chest surgery and requires drainage.",
+    "Late complications include retained haemothorax, chest wall deformity, chronic pain, and pulmonary embolism."
+   ]
+  },
+  {
+   "h": "Healing and rehabilitation",
+   "p": "Most chest wall injuries heal over weeks as pain settles and breathing improves. Rehabilitation aims to restore full lung function and prevent chest infection while the patient regains strength.",
+   "b": [
+    "Rib fractures usually heal in four to six weeks with adequate pain control and early mobilisation.",
+    "Deep breathing exercises and incentive spirometry help re-expand lung segments and reduce atelectasis risk.",
+    "Early walking prevents venous stasis, pneumonia and muscle wasting after chest trauma.",
+    "Physiotherapy assists secretion clearance when cough is weak or pain limits effective expectoration.",
+    "Return to strenuous activity only after imaging or clinical review confirms fracture stability and lung re-expansion.",
+    "Chronic pain or persistent breathlessness warrants review for rib malunion, nerve injury or retained collection."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Physiological changes and comorbidities alter presentation and management after chest trauma. Individualised care reduces maternal, fetal and organ-specific risks.",
+   "b": [
+    "Pregnancy: diaphragm is raised and oxygen reserve is low, so hypoxia and respiratory compromise develop faster.",
+    "Breastfeeding: continue unless the mother is too unwell; assess medications for infant safety before prescribing.",
+    "Newborns and children: small chest wall compliance means significant lung injury may occur without obvious external bruising.",
+    "Older people: rib fractures carry higher mortality due to reduced pulmonary reserve and comorbid illness.",
+    "Kidney disease: fluid resuscitation must be cautious to avoid overload while maintaining perfusion.",
+    "Liver disease: coagulopathy increases bleeding risk into the chest and complicates reversal strategies.",
+    "HIV: baseline immune status influences pneumonia risk and healing after thoracic injury or surgery."
+   ]
+  },
+  {
+   "h": "Prevention and prognosis",
+   "p": "Prevention targets road, workplace and interpersonal violence risks, while early treatment limits complications. Prognosis depends on injury severity, associated injuries and timely access to care.",
+   "b": [
+    "Primary prevention: enforce seat belt and helmet use, safe cooking stoves and workplace fall protection.",
+    "Secondary prevention: primary and secondary surveys identify and treat life-threatening chest injuries immediately.",
+    "Tertiary prevention: early mobilisation, pain control and chest physiotherapy reduce pneumonia and chronic disability.",
+    "Vaccination: pneumococcal and influenza vaccines lower post-trauma pneumonia risk in vulnerable groups.",
+    "Screening: high-risk patients with multiple rib fractures or flail chest need close respiratory monitoring.",
+    "Public health: road safety legislation, violence reduction and access to emergency care reduce chest trauma burden.",
+    "Prognosis: isolated rib fractures generally heal well; flail chest, tension pneumothorax or cardiac tamponade carry higher mortality if treatment is delayed."
+   ],
+   "t": [
+    {
+     "a": "Chest radiograph",
+     "b": "Shows pneumothorax, haemothorax, rib fracture or contusion; may miss small pneumothorax or early contusion."
+    },
+    {
+     "a": "eFAST ultrasound",
+     "b": "Detects pleural fluid or pneumothorax at the bedside; a positive result guides urgent drainage or thoracotomy."
+    },
+    {
+     "a": "CT chest",
+     "b": "Defines fracture pattern, lung contusion, vascular injury and retained haemothorax when the patient is stable."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe shortness of breath or difficulty breathing",
-  "Rapidly worsening chest pain",
+  "Severe shortness of breath",
+  "Chest pain that worsens with breathing",
   "Coughing up blood",
-  "Signs of shock (e.g., confusion, cold clammy skin, very low blood pressure)",
-  "New or worsening weakness or numbness in limbs",
-  "Persistent fever after chest trauma"
+  "Bluish lips or face",
+  "Rapid heartbeat",
+  "Low blood pressure",
+  "Fainting or confusion"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of chest trauma?",
-   "a": "In many settings, road traffic accidents are the leading cause of blunt chest trauma, while interpersonal violence (stabbings, gunshots) is a frequent cause of penetrating chest trauma."
+   "q": "What is chest trauma?",
+   "a": "Injury to the chest wall, lungs, heart, or major blood vessels from blunt or penetrating force."
   },
   {
-   "q": "What is a flail chest?",
-   "a": "Flail chest occurs when three or more adjacent ribs are fractured in two or more places, creating a segment of the chest wall that moves paradoxically (inward on inspiration, outward on expiration) to the rest of the chest."
+   "q": "What are common causes?",
+   "a": "Road traffic crashes, falls, assaults, gunshot wounds, and stab wounds."
   },
   {
-   "q": "How is a tension pneumothorax immediately treated?",
-   "a": "A tension pneumothorax is a medical emergency treated immediately with needle decompression (inserting a large-bore needle into the second intercostal space in the midclavicular line) to relieve pressure, followed by definitive chest tube insertion."
+   "q": "How is it assessed initially?",
+   "a": "Using ABCDE primary survey, eFAST ultrasound, chest X-ray, and CT when available."
   }
  ],
  "exam": [
-  "A 30-year-old man presents after a high-speed motor vehicle accident. He is hypotensive, tachycardic, and has diminished breath sounds on the left with dullness to percussion. What is your immediate concern and what is your next step? — Immediate concern is massive haemothorax. Next step is rapid IV access, fluid resuscitation, and emergent chest tube insertion on the left side.",
-  "You are on a rural posting with no access to a CT scanner. A patient presents with severe respiratory distress, tracheal deviation to the right, and absent breath sounds on the left after a fall. What is the most likely diagnosis and how would you manage it? — Most likely diagnosis is tension pneumothorax. Immediate management is needle decompression in the second intercostal space, midclavicular line on the left, followed by chest tube insertion.",
-  "A patient with penetrating chest trauma develops hypotension, muffled heart sounds, and distended neck veins. What is this constellation of signs called, what does it indicate, and what is the initial management? — This is Beck's triad, indicating cardiac tamponade. Initial management is pericardiocentesis to relieve the pressure on the heart.",
-  "A patient has multiple rib fractures and paradoxical chest wall movement. What is this condition, and why is it concerning? — This is flail chest. It is concerning because it leads to ineffective ventilation, severe pain, and often underlying pulmonary contusion, increasing the risk of respiratory failure and pneumonia.",
-  "Why is adequate pain control crucial in patients with chest trauma, particularly those with rib fractures? — Adequate pain control is crucial to allow for effective deep breathing and coughing, preventing atelectasis and pneumonia. Poor pain control leads to shallow breathing and retained secretions.",
-  "A patient with a pulmonary contusion is receiving IV fluids. What is a key consideration regarding fluid management in this patient, and why? — Cautious fluid management is essential. Over-resuscitation can worsen pulmonary edema, exacerbating the contusion and impairing gas exchange, potentially leading to acute respiratory distress syndrome (ARDS).",
-  "You suspect a diaphragmatic rupture after blunt chest trauma. What clinical signs would support this, and what investigation would you prioritize if available? — Clinical signs include bowel sounds in the chest, abdominal pain, shoulder pain (referred), and respiratory distress. If available, a CT scan of the chest and abdomen would be prioritized for diagnosis."
+  "What is the immediate next step in a patient with chest trauma and severe respiratory distress? — Assess airway, breathing, circulation, disability, exposure; look for tension pneumothorax and needle decompress if clinically suspected without waiting for imaging.",
+  "What distinguishes tension pneumothorax from simple pneumothorax? — Tension causes hypotension, distended neck veins, tracheal deviation away from the affected side, absent breath sounds, and requires immediate decompression.",
+  "What are the components of Beck's triad in cardiac tamponade? — Hypotension, raised jugular venous pressure, and muffled heart sounds after penetrating chest trauma.",
+  "Why should you avoid excessive fluid resuscitation in suspected cardiac tamponade? — It can worsen cardiac compression; definitive treatment is pericardial drainage.",
+  "What is flail chest? — Multiple adjacent rib fractures in two or more places causing a chest wall segment to move paradoxically during breathing.",
+  "How is pulmonary contusion diagnosed? — History of blunt chest trauma, hypoxia, chest X-ray or CT showing patchy infiltrates, after excluding pneumothorax, haemothorax, and other causes.",
+  "What is eFAST used for in chest trauma? — Rapid bedside ultrasound to detect pneumothorax, haemothorax, pericardial fluid, and intraperitoneal free fluid.",
+  "When is tube thoracostomy indicated? — For haemothorax, large or symptomatic pneumothorax, tension pneumothorax after needle decompression, or persistent air leak.",
+  "What complications can follow chest trauma? — Pneumonia, empyema, acute respiratory distress syndrome, pulmonary embolism, atelectasis, and cardiac injury.",
+  "Why is early analgesia important in rib fractures? — Adequate pain control permits deep breathing and coughing, reducing atelectasis and pneumonia risk."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient sustains blunt chest trauma and develops severe dyspnoea, tachycardia, hypotension, absent breath sounds on the right side, tracheal deviation to the left, and distended neck veins. What is the most likely diagnosis?",
+   "o": [
+    "Simple pneumothorax",
+    "Tension pneumothorax",
+    "Massive haemothorax",
+    "Pulmonary contusion",
+    "Flail chest"
+   ],
+   "a": 1,
+   "e": "Tension pneumothorax causes hypotension, absent breath sounds, tracheal deviation away from the affected side, and raised jugular venous pressure. Simple pneumothorax does not cause shock or tracheal deviation. Massive haemothorax causes dullness rather than hyperresonance. Pulmonary contusion and flail chest do not typically cause tracheal deviation."
+  },
+  {
+   "q": "A patient with penetrating chest trauma has hypotension, raised jugular venous pressure, and muffled heart sounds. What is the most likely diagnosis?",
+   "o": [
+    "Cardiac tamponade",
+    "Tension pneumothorax",
+    "Massive haemothorax",
+    "Myocardial contusion",
+    "Rib fracture"
+   ],
+   "a": 0,
+   "e": "Beck's triad of hypotension, raised jugular venous pressure, and muffled heart sounds indicates cardiac tamponade after penetrating chest trauma. Tension pneumothorax causes absent breath sounds and tracheal deviation. Massive haemothorax causes dullness to percussion. Myocardial contusion and rib fracture do not produce this triad."
+  },
+  {
+   "q": "A patient with blunt chest trauma has chest wall pain, crepitus, and paradoxical movement of a chest wall segment during respiration. What is the most likely diagnosis?",
+   "o": [
+    "Flail chest",
+    "Simple rib fracture",
+    "Pulmonary contusion",
+    "Tension pneumothorax",
+    "Haemothorax"
+   ],
+   "a": 0,
+   "e": "Flail chest occurs when multiple adjacent ribs are fractured in multiple places, producing a free-floating chest wall segment with paradoxical movement. Simple rib fracture causes pain but not paradoxical movement. Pulmonary contusion causes hypoxia without chest wall instability. Tension pneumothorax and haemothorax cause respiratory distress and shock but not paradoxical chest wall movement."
+  },
+  {
+   "q": "A patient with blunt chest trauma has hypoxia, chest pain, and patchy infiltrates on chest radiograph that appear 6 to 12 hours after injury. What is the most likely diagnosis?",
+   "o": [
+    "Pulmonary contusion",
+    "Tension pneumothorax",
+    "Massive haemothorax",
+    "Simple rib fracture",
+    "Flail chest"
+   ],
+   "a": 0,
+   "e": "Pulmonary contusion causes hypoxia and patchy infiltrates that may appear several hours after blunt chest trauma. Tension pneumothorax causes absent breath sounds, tracheal deviation, and shock. Massive haemothorax causes dullness and shock. Simple rib fracture causes pain without infiltrates. Flail chest causes paradoxical chest wall movement."
+  },
+  {
+   "q": "A patient with blunt chest trauma has hypotension, distended neck veins, muffled heart sounds, and no breath sounds on the left side. What is the most important immediate investigation?",
+   "o": [
+    "eFAST",
+    "Chest radiograph",
+    "CT chest",
+    "Echocardiogram",
+    "ABG"
+   ],
+   "a": 0,
+   "e": "eFAST rapidly identifies pericardial effusion, pneumothorax, and haemothorax at the bedside in unstable trauma patients. Chest radiograph and CT chest delay resuscitation in an unstable patient. Echocardiogram confirms tamponade but is less immediately available. ABG assesses oxygenation but does not identify the cause of shock."
+  },
+  {
+   "q": "A patient with chest trauma has dullness to percussion and absent breath sounds over the right lower chest. What is the most likely diagnosis?",
+   "o": [
+    "Haemothorax",
+    "Tension pneumothorax",
+    "Simple pneumothorax",
+    "Pulmonary contusion",
+    "Flail chest"
+   ],
+   "a": 0,
+   "e": "Haemothorax causes dullness to percussion and absent breath sounds due to blood in the pleural space. Tension pneumothorax causes hyperresonance, tracheal deviation, and shock. Simple pneumothorax causes hyperresonance without shock. Pulmonary contusion causes infiltrates without pleural dullness. Flail chest causes paradoxical chest wall movement."
+  },
+  {
+   "q": "A patient with blunt chest trauma has severe chest pain, subcutaneous emphysema and absent breath sounds on the right side. Chest X-ray shows a visceral pleural line with no lung markings beyond it. What is the most likely diagnosis?",
+   "o": [
+    "Simple pneumothorax",
+    "Tension pneumothorax",
+    "Massive haemothorax",
+    "Flail chest",
+    "Pulmonary contusion"
+   ],
+   "a": 0,
+   "e": "A visceral pleural line without lung markings beyond it confirms pneumothorax. Absent breath sounds and subcutaneous emphysema support air in the pleural space. No hypotension, tracheal deviation or raised JVP argues against tension pneumothorax. No dullness or opacity argues against haemothorax. No paradoxical chest wall movement argues against flail chest. Contusion does not produce a pleural line."
+  },
+  {
+   "q": "A patient with a stab wound to the chest has hypotension, raised jugular venous pressure and muffled heart sounds. What is the most likely diagnosis?",
+   "o": [
+    "Cardiac tamponade",
+    "Tension pneumothorax",
+    "Massive haemothorax",
+    "Flail chest",
+    "Simple pneumothorax"
+   ],
+   "a": 0,
+   "e": "Beck's triad of hypotension, raised JVP and muffled heart sounds after penetrating trauma indicates cardiac tamponade. Tension pneumothorax causes tracheal deviation and hyperresonance, not muffled heart sounds. Massive haemothorax causes dullness and reduced breath sounds. Flail chest causes paradoxical movement. Simple pneumothorax does not cause shock with raised JVP."
+  },
+  {
+   "q": "A patient with multiple right-sided rib fractures has paradoxical movement of the chest wall during respiration. What is this clinical sign called?",
+   "o": [
+    "Flail chest",
+    "Pulmonary contusion",
+    "Haemothorax",
+    "Tension pneumothorax",
+    "Cardiac tamponade"
+   ],
+   "a": 0,
+   "e": "Paradoxical inward movement of a chest wall segment during inspiration and outward movement during expiration defines flail chest, usually from multiple adjacent rib fractures in two or more places. Pulmonary contusion causes lung injury without chest wall instability. Haemothorax and tension pneumothorax cause respiratory distress but not paradoxical movement. Cardiac tamponade causes Beck's triad."
+  },
+  {
+   "q": "A patient with blunt chest trauma is hypotensive with dullness to percussion and absent breath sounds over the right lower chest. What is the most likely diagnosis?",
+   "o": [
+    "Massive haemothorax",
+    "Tension pneumothorax",
+    "Simple pneumothorax",
+    "Pulmonary contusion",
+    "Cardiac tamponade"
+   ],
+   "a": 0,
+   "e": "Dullness to percussion and absent breath sounds indicate fluid in the pleural space, consistent with haemothorax after blunt trauma. Hypotension suggests significant blood loss. Tension pneumothorax causes hyperresonance and tracheal deviation. Simple pneumothorax causes a pleural line without dullness. Pulmonary contusion does not cause absent breath sounds over a large area. Cardiac tamponade causes muffled heart sounds and raised JVP."
+  },
+  {
+   "q": "A patient with blunt chest trauma has chest pain and hypoxia. Chest X-ray shows patchy opacities in the injured lung area. What is the most likely diagnosis?",
+   "o": [
+    "Pulmonary contusion",
+    "Simple pneumothorax",
+    "Massive haemothorax",
+    "Flail chest",
+    "Cardiac tamponade"
+   ],
+   "a": 0,
+   "e": "Patchy opacities in the injured lung area after blunt trauma indicate pulmonary contusion. Simple pneumothorax shows a visceral pleural line without lung markings. Massive haemothorax causes dullness and opacity in the lower chest. Flail chest causes paradoxical chest wall movement. Cardiac tamponade causes Beck's triad and an enlarged cardiac silhouette."
+  },
+  {
+   "q": "A patient with a penetrating chest injury develops fever, productive cough and purulent sputum one week later. Chest X-ray shows a loculated pleural collection with an air-fluid level. What is the most likely complication?",
+   "o": [
+    "Empyema",
+    "Pulmonary embolism",
+    "ARDS",
+    "Atelectasis",
+    "Pneumothorax"
+   ],
+   "a": 0,
+   "e": "Fever, purulent sputum and a loculated pleural collection with an air-fluid level after chest injury indicate empyema, which is infected pleural fluid. Pulmonary embolism causes sudden dyspnoea and chest pain without purulent sputum. ARDS causes diffuse bilateral infiltrates and severe hypoxaemia. Atelectasis causes linear or plate-like opacities. Pneumothorax shows a visceral pleural line without an air-fluid level."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has blunt chest trauma and is hypotensive with raised jugular venous pressure and muffled heart sounds. Name the triad and the likely diagnosis.",
+   "marks": 5,
+   "answer": "Beck's triad: hypotension, raised jugular venous pressure, muffled heart sounds. Likely diagnosis: cardiac tamponade after penetrating chest trauma."
+  },
+  {
+   "q": "List three immediate life-threatening chest injuries to exclude in the primary survey after blunt chest trauma.",
+   "marks": 5,
+   "answer": "Tension pneumothorax, massive haemothorax, cardiac tamponade."
+  },
+  {
+   "q": "A patient with rib fractures has paradoxical chest wall movement. Name the condition and state one immediate risk.",
+   "marks": 5,
+   "answer": "Flail chest. Immediate risk: inadequate ventilation and hypoxia."
+  },
+  {
+   "q": "Name two investigations used to assess chest trauma in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Chest X-ray and focused assessment with sonography for trauma (eFAST)."
+  },
+  {
+   "q": "A patient with chest trauma has dullness at the dependent flank and resonance at the upper flank on percussion. What does this finding suggest?",
+   "marks": 5,
+   "answer": "Shifting dullness suggests free fluid in the pleural cavity, such as haemothorax."
+  },
+  {
+   "q": "List three complications of pulmonary contusion.",
+   "marks": 5,
+   "answer": "Pneumonia, acute respiratory distress syndrome, respiratory failure."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe blunt chest trauma under the headings causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Blunt chest trauma results from a direct blow or deceleration injury without an open wound. Common causes include road traffic crashes, falls from height, assaults and occupational injuries. In low-resource settings, poor road safety and limited vehicle restraints increase frequency. **Mechanism (4 marks)** Impact compresses the chest wall and transmits force to the lungs, heart and great vessels. Rib fractures may lacerate lung or intercostal vessels. Deceleration can shear pulmonary vessels and cause contusion. Severe force may rupture the diaphragm or great vessels. **Clinical features (4 marks)** Features include chest pain, tenderness, rib deformity, bruising and paradoxical chest wall movement in flail chest. Breathlessness, cough, haemoptysis and hypoxia suggest lung injury. Hypotension, raised jugular venous pressure and muffled heart sounds suggest cardiac tamponade. Unilateral absent breath sounds with hyperresonance suggests pneumothorax; dullness suggests haemothorax. **Investigations (4 marks)** Chest X-ray shows pneumothorax, haemothorax, rib fractures and contusion. eFAST detects free fluid and pneumothorax at the bedside. CT chest gives detail when available and the patient is stable. Pulse oximetry, blood gas and ECG support assessment. **Management (4 marks)** Follow ABCDE. Give high-flow oxygen and establish intravenous access. Needle decompression followed by chest drain for tension pneumothorax. Chest drain for significant haemothorax. Pericardiocentesis or surgical drainage for tamponade. Analgesia, chest physiotherapy and early mobilisation for rib fractures. Intubation and ventilation for respiratory failure or flail chest with hypoxia. **Complications (4 marks)** Complications include pneumonia, empyema, acute respiratory distress syndrome, pulmonary embolism, delayed haemothorax, cardiac arrhythmias and chronic chest wall pain. Flail chest may cause prolonged ventilatory dependence."
+  }
  ],
  "related": [
   "Pneumothorax",
   "Haemothorax",
-  "Cardiac Tamponade",
-  "Flail Chest",
-  "Pulmonary Contusion",
-  "Rib Fractures",
-  "Acute Respiratory Distress Syndrome",
-  "Advanced Trauma Life Support (ATLS)"
+  "Cardiac tamponade",
+  "Flail chest",
+  "Pulmonary contusion",
+  "eFAST",
+  "Tube thoracostomy",
+  "Rib fractures"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-14",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

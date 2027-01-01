@@ -9,7 +9,7 @@ describe("static note SEO metadata", () => {
       unit: "Obstetrics & Gynaecology",
       description: "A comprehensive Year 4 guide to the definition, FIGO PALM–COEIN classification, clinical assessment, investigations and evidence-based management of abnormal uterine bleeding.",
     });
-    expect(meta.title).toBe("Abnormal Uterine Bleeding (AUB) | Year 4 O&G Notes");
+    expect(meta.title).toBe("Abnormal Uterine Bleeding (AUB) | O&G Notes");
     expect(meta.title.length).toBeLessThanOrEqual(60);
     expect(meta.description.length).toBeLessThanOrEqual(160);
     expect(meta.description).toContain("FIGO PALM–COEIN");

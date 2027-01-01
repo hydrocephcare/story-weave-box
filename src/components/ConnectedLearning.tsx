@@ -1,3 +1,4 @@
+import { campusPlan } from "@/lib/campus";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, ClipboardList, FileText, GraduationCap, Link2, Network, Presentation, Film } from "lucide-react";
@@ -21,7 +22,7 @@ export function NodeRow({ n, onNavigate, big }: { n: GNode; onNavigate?: () => v
       <NodeIcon n={n} />
       <span className="min-w-0 flex-1">
         <span className="block break-words text-[13px] font-semibold leading-snug text-foreground group-hover:text-primary">{nodeTitle(n.title)}</span>
-        <span className="block truncate text-[10px] text-muted-foreground">{n.label}{n.year ? ` · Year ${n.year}` : ""} · {n.where.replace(/^Year \d\s*[:›]\s*/, "")}</span>
+        <span className="block truncate text-[10px] text-muted-foreground">{n.label}{n.year && campusPlan() ? ` · Year ${n.year}` : ""} · {n.where.replace(/^Year \d\s*[:›]\s*/, "")}</span>
       </span>
       <ArrowRight className="h-3.5 w-3.5 shrink-0 text-primary opacity-40 transition-all group-hover:translate-x-0.5 group-hover:opacity-100" aria-hidden="true" />
     </Link>

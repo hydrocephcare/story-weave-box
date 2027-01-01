@@ -1,156 +1,521 @@
 {
  "medical": true,
+ "clinicalScope": "Obstructed labour in pregnant women in East African and low-resource hospitals.",
+ "title": "Obstetrics and Gynaecology",
  "subject": "Obstetrics & gynaecology",
- "summary": "Obstructed labour is the failure of a fetus to descend despite strong uterine contractions because of a mechanical block. It threatens mother and baby with necrosis, rupture, infection and death.",
+ "summary": "Obstructed labour means the baby cannot move down the birth canal even though the womb is contracting strongly, because something is blocking the way. It is a mechanical blockage during labour that can endanger both mother and baby.",
  "aka": [
-  "mechanical obstruction of labour"
+  "Obstructed labour"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "No fetal descent despite strong contractions due to mechanical blockage."
+  },
+  {
+   "a": "Key sign",
+   "b": "Bandl's ring with tonic uterine contraction and tenderness."
+  },
+  {
+   "a": "Main cause",
+   "b": "Cephalopelvic disproportion or malpresentation."
+  },
+  {
+   "a": "First step",
+   "b": "Urgent assessment and preparation for caesarean section."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "When uterine activity is adequate but the fetal head does not progress through the pelvis, the labour is obstructed. Diagnosis relies on clinical assessment and the partograph.",
+   "h": "Definition and classification",
+   "p": "Obstructed labour is failure of the presenting part to descend through the birth canal despite adequate uterine contractions because of a mechanical obstruction. It differs from prolonged labour, which is slow progress without a proven mechanical block.",
    "b": [
-    "Adequate contractions: >200 Montevideo units or >3/10 on a visual analog scale.",
-    "No descent of presenting part for >2 h in active phase.",
-    "Caput succedaneum, edema, or molding without progress."
+    "Defined by absent descent despite strong, regular uterine contractions.",
+    "Caused by a mechanical barrier in the birth canal or pelvis.",
+    "Classified by site: pelvic, soft tissue, or fetal obstruction.",
+    "Common types include cephalopelvic disproportion and malpresentation.",
+    "Distinct from uterine inertia, where contractions are weak or absent.",
+    "A major cause of maternal and perinatal death in low-resource settings."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The WHO partograph stages obstructed labour: latent, active, and prolonged/obstructed. Prolonged active phase (>4 h) signals severe obstruction needing urgent intervention.",
+   "h": "Epidemiology",
+   "p": "Obstructed labour affects women in labour, especially where access to emergency obstetric care is limited. It is common in East Africa and contributes heavily to maternal mortality.",
    "b": [
-    "Stage I: latent – slow progress, monitor closely.",
-    "Stage II: active – >4 h without descent = obstructed.",
-    "Stage III: complications – uterine rupture, fistula."
+    "More common in young, nulliparous women and those with contracted pelvis.",
+    "Frequent where antenatal ultrasound and referral are unavailable.",
+    "High burden in Kenya and other East African low-resource hospitals.",
+    "Associated with home delivery and delayed transfer to hospital.",
+    "Risk rises with malnutrition and childhood pelvic deformity.",
+    "Leading cause of obstetric fistula and perinatal loss in the region."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Mechanical blocks are grouped by fetal, maternal‑pelvic, and iatrogenic factors. In low‑resource settings, cephalopelvic disproportion and malpresentation dominate.",
+   "h": "Aetiology and risk factors",
+   "p": "The blockage may lie in the mother's pelvis, the birth canal soft tissues, or the fetus itself. Common causes include cephalopelvic disproportion and abnormal fetal lie or presentation.",
    "b": [
-    "Cephalopelvic disproportion (small pelvis, large baby).",
-    "Malpresentation: breech, transverse lie, face presentation.",
-    "Pelvic masses: fibroids, pelvic inflammatory disease.",
-    "Obstetric fistula from prolonged pressure.",
-    "Iatrogenic: failed instrumental delivery, prolonged oxytocin."
+    "Cephalopelvic disproportion: fetal head too large for the maternal pelvis.",
+    "Contracted pelvis from malnutrition, rickets, or previous pelvic injury.",
+    "Malpresentation such as brow, face, or transverse lie.",
+    "Fetal macrosomia or congenital abnormalities increasing fetal size.",
+    "Soft tissue obstruction from fibroids or pelvic tumours.",
+    "Previous caesarean scar or pelvic surgery causing distortion."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Women report strong, painful contractions but no change in fetal station. The abdomen may become tense; the presenting part may be swollen or bruised.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Strong contractions continue against an unyielding block, so the cervix dilates but the presenting part does not descend. This causes uterine over-distriction, rising retraction ring, and maternal exhaustion.",
    "b": [
-    "Persistent strong contractions.",
-    "No descent of presenting part on vaginal exam.",
-    "Maternal exhaustion, tachycardia.",
-    "Fetal distress: abnormal heart‑rate patterns."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm adequacy of contractions, fetal well‑being and rule out other causes.",
+    "Uterine contractions remain strong but cannot move the fetus.",
+    "Lower uterine segment stretches and the retraction ring rises.",
+    "Bandl's ring appears as an oblique groove at or above the umbilicus.",
+    "Prolonged pressure causes caput succedaneum and excessive moulding.",
+    "Cervix becomes oedematous and the vagina feels hot, dry, and empty.",
+    "Bladder may become distended or contain blood; fetal heart shows distress or is absent."
+   ],
    "t": [
     {
      "a": "Partograph",
-     "b": "Is labour progressing as expected? A flat descent line indicates obstruction."
+     "b": "Shows arrested descent and prolonged labour despite contractions."
     },
     {
-     "a": "Fetal heart‑rate monitoring",
-     "b": "Is the fetus stressed? Persistent decelerations suggest compromise."
+     "a": "Vaginal examination",
+     "b": "Confirms high presenting part, oedematous cervix, and caput."
     },
     {
-     "a": "Pelvic exam (manual)",
-     "b": "Is there a mechanical block? Failure to feel descent confirms obstruction."
-    },
-    {
-     "a": "Ultrasound (if available)",
-     "b": "What is fetal size and presentation? Large bi‑parietal diameter or malpresentation supports diagnosis."
+     "a": "Abdominal palpation",
+     "b": "Detects Bandl's ring, uterine tenderness, and fetal position."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "If untreated, obstructed labour leads to maternal and fetal catastrophe.",
+   "h": "Pathology and organ changes",
+   "p": "Obstructed labour means the fetus cannot descend through the birth canal despite strong uterine contractions because of a mechanical block. The uterus, cervix, vagina, bladder and fetus are affected.",
    "b": [
-    "Uterine rupture – sudden abdominal pain, loss of fetal station, maternal shock.",
-    "Obstetric fistula – continuous urinary or fecal leakage after delivery.",
-    "Sepsis – fever, foul lochia, tachycardia.",
-    "Maternal hemorrhage – postpartum bleeding."
+    "Gross: uterus is tightly contracted with a rising Bandl's ring, an oblique groove at or above the umbilicus.",
+    "Gross: cervix is swollen, vagina is empty, swollen, hot and dry, bladder is full or contains blood-stained urine.",
+    "Microscopic: uterine muscle shows ischaemia and necrosis where pressure is prolonged.",
+    "Microscopic: bladder wall may develop ulceration and a vesicovaginal fistula from unrelieved pressure.",
+    "Fetal skull shows severe caput and moulding; placenta may separate early from prolonged contractions.",
+    "Organs affected: uterus, cervix, vagina, bladder, urethra, fetus and placenta."
    ]
   },
   {
-   "h": "Management",
-   "p": "The priority is to relieve the obstruction while protecting mother and baby. Decision‑making balances speed, resources and safety.",
+   "h": "Clinical features",
+   "p": "The mother is exhausted, dehydrated, febrile and tachycardic with ketosis. Labour does not progress despite strong contractions.",
    "b": [
-    "Immediate referral to a facility with surgical capacity.",
-    "If cervix fully dilated and head low: assisted vaginal delivery with forceps or vacuum (avoid if fetal head high).",
-    "If not dilated or fetal distress: emergency caesarean section.",
-    "Supportive care: IV fluids, antibiotics (broad‑spectrum covering genital flora), uterotonics after delivery, analgesia.",
-    "Treat underlying cause: e.g., manage anemia, correct electrolyte imbalance."
+    "Prolonged or arrested labour with strong uterine contractions and no descent of the presenting part.",
+    "Rising Bandl's ring felt as an oblique groove at or above the umbilicus.",
+    "Severe caput and moulding of the fetal head with an oedematous cervix.",
+    "Foul vaginal discharge and meconium-stained liquor; fetal heart is absent or shows distress.",
+    "Distended bladder or blood-stained urine; maternal exhaustion, dehydration, fever, tachycardia and ketosis."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After delivery, monitor for infection, bleeding and fistula formation. Long‑term prevention focuses on antenatal care and timely obstetric intervention.",
+   "h": "History and examination",
+   "p": "Ask about duration of labour, rupture of membranes, previous deliveries and any prior caesarean or uterine surgery. Examine abdomen, pelvis and fetal condition.",
    "b": [
-    "Post‑delivery wound check, urinary testing for fistula.",
-    "Counsel on birth spacing, nutrition to improve pelvic growth.",
-    "Use partograph for all labours; refer early when progress stalls.",
-    "Educate about avoiding harmful traditional practices (e.g., female genital mutilation)."
+    "History: long labour, strong contractions, no progress, ruptured membranes, foul discharge or previous obstructed labour.",
+    "Abdominal palpation: uterus is tonically contracted and tender, with a rising Bandl's ring above the umbilicus.",
+    "Vaginal examination: cervix is oedematous, vagina is empty, swollen, hot and dry, with severe caput and moulding.",
+    "Fetal heart: absent or abnormal, indicating distress or death.",
+    "Bladder: distended or bloody urine suggests pressure injury from the impacted presenting part."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic obstructed labour but have different management.",
-   "b": [
-    "Failed induction – inadequate uterotonics rather than mechanical block.",
-    "Maternal fatigue – weak contractions, not obstruction.",
-    "Fetal malposition without obstruction – may resolve with manual rotation."
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm obstruction, assess maternal and fetal status, and guide urgent delivery.",
+   "t": [
+    {
+     "a": "Partograph",
+     "b": "Answers whether labour is progressing; prolonged active phase or crossing the alert line means obstruction."
+    },
+    {
+     "a": "Urinalysis",
+     "b": "Answers dehydration and starvation; ketones present means prolonged obstructed labour."
+    },
+    {
+     "a": "Catheterisation",
+     "b": "Answers bladder distension; emptying a full or blood-stained bladder reduces rupture risk."
+    },
+    {
+     "a": "Fetal heart auscultation",
+     "b": "Answers fetal wellbeing; absent or abnormal heart rate means distress or death."
+    },
+    {
+     "a": "Haemoglobin and blood grouping",
+     "b": "Answers anaemia and prepares for possible transfusion at surgery."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain findings may appear normal despite serious obstruction.",
+   "h": "Differential diagnosis",
+   "p": "Obstructed labour means the fetus cannot descend despite strong contractions because of a mechanical block. It must be separated from uterine inertia, where contractions are too weak to push the baby down.",
    "b": [
-    "Normal fetal heart‑rate baseline can hide intermittent decelerations; continuous tracing needed.",
-    "Absence of maternal fever does not exclude early sepsis; watch for tachycardia and leukocytosis."
+    "Uterine inertia: contractions are weak or infrequent and the cervix does not dilate.",
+    "Cephalopelvic disproportion: the fetal head is too large for the maternal pelvis.",
+    "Malpresentation: breech, transverse lie or face presentation blocks the pelvic inlet.",
+    "Fetal malposition: occiput posterior or deep transverse arrest prevents descent.",
+    "Pelvic contraction: a small or abnormally shaped pelvis narrows the birth canal.",
+    "Soft tissue obstruction: fibroids, ovarian tumours or a full bladder block descent."
+   ],
+   "t": [
+    {
+     "a": "Vaginal examination",
+     "b": "shows caput, moulding, cervical oedema, an empty hot dry vagina and the level of the presenting part."
+    },
+    {
+     "a": "Abdominal palpation",
+     "b": "finds a Bandl's ring, a tonically contracted tender uterus and a distended bladder."
+    }
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity rises with the length of obstruction and the degree of maternal exhaustion, dehydration, infection and fetal compromise. Prolonged obstruction can cause uterine rupture, fistula and maternal or fetal death.",
+   "b": [
+    "Mild: strong contractions, slow progress, stable mother and normal fetal heart rate.",
+    "Moderate: Bandl's ring rising, maternal tachycardia, dehydration and fetal heart rate changes.",
+    "Severe: shock, sepsis, uterine rupture, haematuria, absent fetal heart or obstructed labour lasting many hours.",
+    "Obstructed labour lasting more than twelve hours greatly raises the risk of rupture and vesicovaginal fistula.",
+    "Partograph alert line: act when labour crosses the alert line; transfer or prepare for delivery.",
+    "Partograph action line: deliver by caesarean section if labour reaches this line without progress."
+   ],
+   "t": [
+    {
+     "a": "Partograph",
+     "b": "plots cervical dilation against time; crossing the alert line means review, crossing the action line means intervene."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Resuscitate the mother, treat infection and empty the bladder, then deliver the baby, usually by caesarean section in low-resource hospitals. Do not use oxytocics to force descent when a mechanical block is present.",
+   "b": [
+    "Assess airway, breathing and circulation; start intravenous fluids and correct dehydration and ketosis.",
+    "Pass a urinary catheter to empty a distended bladder and monitor hourly urine output.",
+    "Give broad-spectrum antibiotics if fever, foul discharge or sepsis is present.",
+    "Perform caesarean section for complete obstruction, failed trial, fetal distress or impending rupture.",
+    "Prepare for possible hysterectomy or bladder repair if uterine rupture or fistula is found.",
+    "Check for postpartum haemorrhage after delivery and monitor vital signs, lochia and urine output."
+   ],
+   "t": [
+    {
+     "a": "Urinary catheterisation",
+     "b": "relieves bladder obstruction and detects bloody urine or ongoing haematuria."
+    },
+    {
+     "a": "Caesarean section",
+     "b": "definitive delivery when vaginal birth is impossible because of mechanical obstruction."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support resuscitation and treat infection or sepsis; oxytocics are avoided until the obstruction is relieved because strong contractions against a block can rupture the uterus.",
+   "b": [
+    "Broad-spectrum antibiotics: kill bacteria causing chorioamnionitis, endometritis or sepsis; monitor for rash, diarrhoea and renal or liver injury.",
+    "Crystalloid intravenous fluids: replace lost water and salts and restore circulating volume; monitor for fluid overload and electrolyte imbalance.",
+    "Oxytocin: stimulates uterine muscle contraction; contraindicated in untreated obstructed labour because it may cause uterine rupture.",
+    "Analgesics such as paracetamol: reduce pain and fever; avoid in severe liver disease and monitor liver function.",
+    "Antacids or aspiration prophylaxis before anaesthesia: reduce gastric acidity; monitor for allergy or electrolyte disturbance."
+   ],
+   "t": [
+    {
+     "a": "Antibiotic choice",
+     "b": "covers common genital and urinary organisms; change if cultures show resistance or the patient does not improve."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Obstructed labour means the baby cannot move down the birth canal despite strong contractions because of a mechanical block. It can kill the mother and baby if delivery is delayed.",
+   "b": [
+    "Uterine rupture causes sudden severe abdominal pain, contractions stop, fetal heart disappears, and shock develops.",
+    "Bandl's ring is a rising tight waist across the abdomen above the umbilicus, showing severe obstruction.",
+    "Sepsis presents with fever, foul vaginal discharge, tachycardia and uterine tenderness.",
+    "Obstetric fistula can form after pressure necrosis, causing continuous leaking of urine or stool.",
+    "Fetal death results from prolonged cord compression and hypoxia during obstructed labour.",
+    "Maternal death may follow haemorrhage, sepsis, rupture or anaesthesia complications."
+   ],
+   "t": [
+    {
+     "a": "Partograph alert and action lines",
+     "b": "Alert line shows slow progress; action line means reassess and prepare for operative delivery."
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "The mother may suffer rupture, infection, fistula or death. The baby may suffer hypoxia, injury or death.",
+   "b": [
+    "Pregnancy: cephalopelvic disproportion, malpresentation, previous scar or pelvic mass can obstruct labour.",
+    "Breastfeeding: delayed initiation after caesarean or maternal illness reduces early milk establishment.",
+    "Newborns: birth asphyxia, meconium aspiration, skull moulding, caput and brachial plexus injury occur.",
+    "Children: unrepaired fistula leads to social isolation, school absence and chronic urinary infections.",
+    "Older people: not a typical feature of obstructed labour.",
+    "Kidney and liver disease: dehydration and sepsis worsen renal function and impair clotting.",
+    "HIV: antiretrovirals should continue; caesarean does not replace standard perinatal HIV prophylaxis."
+   ],
+   "t": [
+    {
+     "a": "Apgar score at 1 and 5 minutes",
+     "b": "Scores 0-3 show severe depression; 4-6 moderate; 7 or more normal, guiding resuscitation."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early detection of obstructed labour and timely referral prevent death and disability. Follow-up checks healing and future birth planning.",
+   "b": [
+    "Primary prevention: antenatal care detects small pelvis, malpresentation and previous uterine scar early.",
+    "Secondary prevention: partograph use identifies slow progress and triggers timely referral or caesarean.",
+    "Tertiary prevention: fistula repair, counselling and family planning reduce long-term disability.",
+    "Vaccination: tetanus toxoid prevents neonatal and maternal tetanus after obstructed delivery.",
+    "Screening: syphilis, HIV and anaemia testing in pregnancy reduces complications during labour.",
+    "Public health: emergency transport, blood availability and trained birth attendants lower maternal mortality.",
+    "Prognosis: good with early caesarean; poor with delayed care, rupture or severe sepsis."
+   ],
+   "t": [
+    {
+     "a": "Caesarean versus vaginal delivery",
+     "b": "Caesarean is indicated when descent fails despite strong contractions and the cervix is fully dilated."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Maternal tachycardia >120 bpm, severe abdominal pain, or loss of fetal station.",
-  "Fetal heart‑rate abnormalities (persistent decelerations).",
-  "No progress after 2 h of strong contractions."
+  "No fetal descent despite strong contractions",
+  "Bandl's ring visible",
+  "Foul vaginal discharge",
+  "Fetal heart absent or abnormal",
+  "Mother exhausted, dehydrated, febrile, tachycardic",
+  "Distended bladder or bloody urine",
+  "Vaginal bleeding or severe abdominal pain"
  ],
  "faq": [
   {
-   "q": "Why does a strong contraction not move the baby?",
-   "a": "A mechanical barrier (e.g., small pelvis, breech) prevents descent despite adequate uterine force."
+   "q": "What is obstructed labour?",
+   "a": "Failure of the fetus to descend through the birth canal despite strong uterine contractions because of a mechanical blockage."
   },
   {
-   "q": "Can obstructed labour be managed without surgery?",
-   "a": "Only if the cervix is fully dilated and the head is low enough for safe assisted vaginal delivery; otherwise surgery is required."
+   "q": "What are the key signs?",
+   "a": "Rising Bandl's ring, severe caput and moulding, oedematous cervix, foul discharge, empty hot dry vagina, absent or abnormal fetal heart, distended bladder."
   },
   {
-   "q": "What is the most common long‑term complication?",
-   "a": "Obstetric fistula, caused by prolonged pressure necrosis of the bladder or vagina."
+   "q": "Why is it dangerous?",
+   "a": "It can cause uterine rupture, severe infection, postpartum haemorrhage, maternal death and fetal death or brain injury."
   }
  ],
  "exam": [
-  "Describe how the partograph is used to identify obstructed labour and what action is indicated at the ‘alert’ line.",
-  "List the three most common mechanical causes of obstructed labour in low‑resource settings and explain why each leads to obstruction.",
-  "Outline the immediate management steps for a woman in active obstructed labour with fetal distress."
+  "What is obstructed labour? — Failure of fetal descent despite strong contractions due to a mechanical blockage of the birth canal.",
+  "What are the maternal signs? — Exhaustion, dehydration, fever, tachycardia, ketosis, tender tonically contracted uterus, rising Bandl's ring.",
+  "What are the local vaginal findings? — Severe caput and moulding, oedematous cervix, foul discharge, meconium, empty hot dry oedematous vagina.",
+  "What are the fetal signs? — Absent or abnormal fetal heart rate, severe caput and moulding.",
+  "What is Bandl's ring? — An oblique groove at or above the umbilicus marking the boundary between the thickened upper and thinned lower uterine segment.",
+  "What bladder finding may occur? — Distended bladder or bloody urine.",
+  "What is the main complication? — Uterine rupture, especially with delayed referral or operative delivery.",
+  "Why is oxytocin avoided? — Strong contractions against a fixed blockage increase the risk of uterine rupture.",
+  "What is the definitive treatment? — Prompt caesarean section after resuscitation and bladder emptying.",
+  "How does it differ from uterine inertia? — In obstructed labour contractions are strong but descent fails; in inertia contractions are weak or absent.",
+  "Which conditions can cause it? — Cephalopelvic disproportion, malpresentation, malposition, pelvic tumours or previous pelvic injury.",
+  "What initial care is needed? — Intravenous fluids, antibiotics, urinary catheterisation, pain relief and urgent preparation for caesarean section."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old primigravida at 38 weeks presents with a 14‑hour history of strong uterine contractions, a tender uterus, a rising retraction ring at the umbilicus, and a fully dilated cervix that is oedematous. The fetal heart rate is absent. Which mechanism best explains this presentation?",
+   "o": [
+    "Cephalopelvic disproportion causing mechanical blockage of descent",
+    "Uterine inertia leading to weak contractions and failure to progress",
+    "Premature rupture of membranes with cord prolapse",
+    "Maternal hypertension causing uteroplacental insufficiency",
+    "Infection‑induced uterine atony"
+   ],
+   "a": 0,
+   "e": "Cephalopelvic disproportion creates a mechanical obstruction despite strong contractions, matching the classic obstructed labour picture. Weak contractions, cord prolapse, hypertension, and atony do not produce a rising Bandl ring or absent fetal heart in this context."
+  },
+  {
+   "q": "A woman in labour develops a firm, tender uterus with a visible oblique groove at the level of the umbilicus and a distended bladder. Which sign is most specific for obstructed labour?",
+   "o": [
+    "Bandl's retraction ring",
+    "Fetal scalp edema",
+    "Maternal tachycardia",
+    "Maternal fever above 38 °C",
+    "Fetal meconium‑stained amniotic fluid"
+   ],
+   "a": 0,
+   "e": "Bandl's retraction ring reflects a pathological upper‑segment retraction and is highly specific for obstructed labour. Scalp edema, tachycardia, fever, and meconium can occur in other complications."
+  },
+  {
+   "q": "In a low‑resource hospital, a partograph shows a prolonged first stage with a cervical dilation rate of less than 1 cm per hour after active phase onset. What is the most appropriate next step?",
+   "o": [
+    "Insert a Foley catheter to empty the bladder and reassess progress",
+    "Administer oxytocin to increase contraction strength",
+    "Proceed to emergency caesarean section",
+    "Perform manual rotation of the presenting part",
+    "Give a dose of magnesium sulfate"
+   ],
+   "a": 0,
+   "e": "Bladder distension can worsen obstructed labour; emptying it may improve descent and is the first action before operative intervention. Oxytocin, rotation, caesarean, and magnesium are not indicated as initial steps for mechanical obstruction."
+  },
+  {
+   "q": "A patient with obstructed labour has a foul, watery vaginal discharge and a hot, dry vagina. Which investigation would most reliably confirm fetal distress in this setting?",
+   "o": [
+    "Fetal heart rate monitoring with a handheld Doppler",
+    "Maternal blood glucose measurement",
+    "Ultrasound estimation of fetal weight",
+    "Maternal urine dipstick for ketones",
+    "Maternal pulse oximetry"
+   ],
+   "a": 0,
+   "e": "Handheld Doppler provides immediate fetal heart rate information, directly indicating distress. Glucose, weight estimation, ketones, and pulse oximetry do not assess fetal status."
+  },
+  {
+   "q": "During assessment of a woman with suspected obstructed labour, the examiner notes that the upper abdomen is firm and the lower abdomen is soft, with a palpable groove at the umbilicus. Which part of the uterus is most likely in spasm?",
+   "o": [
+    "Upper uterine segment",
+    "Lower uterine segment",
+    "Fundus",
+    "Isthmus",
+    "Cervix"
+   ],
+   "a": 0,
+   "e": "The upper uterine segment contracts and retracts, forming Bandl's ring, while the lower segment remains relaxed, creating the palpable groove. The other regions are not responsible for the retraction ring."
+  },
+  {
+   "q": "A 32‑year‑old woman with obstructed labour is referred for operative delivery. Which factor most strongly predicts the need for a caesarean section rather than instrumental delivery?",
+   "o": [
+    "Cephalopelvic disproportion confirmed by clinical assessment",
+    "Presence of meconium‑stained fluid",
+    "Maternal fever above 38 °C",
+    "Maternal dehydration with ketonuria",
+    "Fetal heart rate variability loss"
+   ],
+   "a": 0,
+   "e": "Cephalopelvic disproportion indicates a mechanical size mismatch that cannot be overcome by instruments, making caesarean delivery necessary. Meconium, fever, dehydration, and heart‑rate variability changes may accompany obstruction but do not alone dictate the mode of delivery."
+  },
+  {
+   "q": "A woman in labour has strong contractions but no descent of the presenting part. Which finding best supports obstructed labour rather than uterine atony?",
+   "o": [
+    "Uterus soft and relaxed between contractions",
+    "Uterus tonically contracted and tender with a rising retraction ring",
+    "Cervix fully dilated with spontaneous rupture of membranes",
+    "Foetal heart rate 150 beats per minute with accelerations",
+    "Maternal blood pressure 90/60 mmHg with warm peripheries"
+   ],
+   "a": 1,
+   "e": "A tonically contracted, tender uterus with a rising retraction ring indicates mechanical obstruction despite strong contractions. A soft relaxed uterus suggests atony, not obstruction. Foetal tachycardia alone is non-specific, and hypotension with warm peripheries is not the defining sign."
+  },
+  {
+   "q": "Which partograph feature should prompt urgent review for obstructed labour?",
+   "o": [
+    "Cervical dilatation crossing the alert line",
+    "Cervical dilatation crossing the action line",
+    "Foetal heart rate 140 beats per minute",
+    "Moulding grade 1",
+    "Caput present with cervix 4 cm"
+   ],
+   "a": 1,
+   "e": "Crossing the action line indicates delayed progress and requires urgent assessment and intervention. Crossing the alert line prompts increased monitoring but not necessarily immediate action. Foetal heart rate 140 is normal. Grade 1 moulding and caput can occur in normal labour."
+  },
+  {
+   "q": "A mother with obstructed labour has a distended bladder and bloody urine. What complication is most likely?",
+   "o": [
+    "Urinary tract infection",
+    "Vesicovaginal fistula",
+    "Bladder rupture",
+    "Acute renal retention",
+    "Uterine rupture"
+   ],
+   "a": 3,
+   "e": "Prolonged pressure from the impacted presenting part can cause acute urinary retention with a distended bladder and haematuria. Vesicovaginal fistula is a later complication, not suggested by acute distension. Bladder rupture and uterine rupture are less directly indicated by these findings alone."
+  },
+  {
+   "q": "Which condition is a special group requiring caesarean delivery in obstructed labour?",
+   "o": [
+    "Cephalopelvic disproportion with transverse lie",
+    "Occiput posterior position at full dilatation",
+    "Face presentation with mentum anterior",
+    "Brow presentation in early labour",
+    "Breech presentation with engaged presenting part"
+   ],
+   "a": 0,
+   "e": "Translie with cephalopelvic disproportion prevents vaginal delivery and requires caesarean section. Occiput posterior and mentum anterior face may deliver vaginally. Brow presentation may convert or deliver vaginally in some cases. Engaged breech may be managed vaginally in selected settings."
+  },
+  {
+   "q": "A woman with obstructed labour develops severe lower abdominal pain, vaginal bleeding, shock and loss of foetal heart sounds. What is the most likely complication?",
+   "o": [
+    "Uterine rupture",
+    "Placental abruption",
+    "Postpartum haemorrhage",
+    "Uterine inversion",
+    "Septic abortion"
+   ],
+   "a": 0,
+   "e": "Sudden severe abdominal pain, bleeding, shock and absent foetal heart sounds are classic for uterine rupture following obstructed labour. Abruption usually presents with painful bleeding and a tender uterus but not loss of descent as the primary event. Postpartum haemorrhage occurs after delivery. Inversion is rare after delivery."
+  },
+  {
+   "q": "Which management is most appropriate for a stable woman with obstructed labour at full cervical dilatation and a live foetus?",
+   "o": [
+    "Wait for spontaneous delivery",
+    "Administer oxytocin to augment contractions",
+    "Perform caesarean section",
+    "Attempt forceps delivery",
+    "Perform destructive operation"
+   ],
+   "a": 2,
+   "e": "Obstructed labour at full dilatation with a live foetus requires caesarean section because further descent is mechanically blocked. Oxytocin worsens obstruction and risks rupture. Instrumental delivery is unsafe when descent is obstructed. Destructive operations are reserved for dead foetus when caesarean is not possible."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define obstructed labour and state why it is dangerous in low-resource hospitals.",
+   "marks": 5,
+   "answer": "Failure of the presenting part to descend through the birth canal despite adequate uterine contractions because of a mechanical obstruction. It risks uterine rupture, severe postpartum haemorrhage, infection, vesicovaginal or rectovaginal fistula, maternal death and fetal death."
+  },
+  {
+   "q": "List four clinical signs of obstructed labour.",
+   "marks": 5,
+   "answer": "Tonic uterine contraction with tenderness; rising Bandl's ring; severe caput and moulding; cervix oedematous; foul vaginal discharge; empty, hot, dry, oedematous vagina; absent or abnormal fetal heart; distended bladder or bloody urine."
+  },
+  {
+   "q": "Name three causes of obstructed labour.",
+   "marks": 5,
+   "answer": "Cephalopelvic disproportion, malpresentation or malposition, and pelvic masses or outlet obstruction."
+  },
+  {
+   "q": "State two key investigations at the bedside for obstructed labour.",
+   "marks": 5,
+   "answer": "Partograph review to assess progress and fetal heart rate monitoring to detect fetal distress."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss obstructed labour under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Causes include cephalopelvic disproportion, malpresentation or malposition such as brow or face presentation, transverse lie, pelvic contraction, and pelvic masses or outlet obstruction. A mechanical barrier prevents descent despite strong contractions. **Mechanism (4 marks)** Strong uterine contractions continue against an unyielding obstruction. The lower uterine segment thins and the retraction ring rises, forming Bandl's ring at or above the umbilicus. The presenting part becomes impacted, causing severe caput succedaneum and moulding, cervical oedema, and an empty, hot, dry, oedematous vagina. **Features (4 marks)** The mother is exhausted, dehydrated, febrile and ketotic with tachycardia. The uterus is tonically contracted and tender. Bandl's ring rises. There is severe caput and moulding, foul vaginal discharge, meconium, absent or abnormal fetal heart, and a distended bladder or bloody urine. **Investigations (4 marks)** Use the partograph to plot cervical descent and dilatation and identify arrested progress. Monitor fetal heart rate. Assess bladder distension and urine for blood. Confirm presentation and position by abdominal and vaginal examination. **Management (4 marks)** Resuscitate with intravenous fluids and correct dehydration and ketosis. Insert a urinary catheter. Give broad-spectrum antibiotics. Arrange urgent caesarean section. Do not use oxytocics or instrumental delivery when obstruction is confirmed. Prepare for possible hysterectomy if rupture occurs. **Complications (4 marks)** Complications include uterine rupture, severe postpartum haemorrhage, sepsis, vesicovaginal or rectovaginal fistula, maternal death, fetal death, birth asphyxia and surgical injury at caesarean section."
+  }
  ],
  "related": [
-  "Cephalopelvic disproportion",
-  "Breech presentation",
   "Uterine rupture",
-  "Obstetric fistula",
+  "Cephalopelvic disproportion",
+  "Malpresentation",
   "Partograph",
-  "Maternal sepsis",
-  "Caesarean section complications"
+  "Caesarean section",
+  "Postpartum haemorrhage",
+  "Prolonged labour",
+  "Fetal distress"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

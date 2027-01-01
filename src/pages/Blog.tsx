@@ -1,3 +1,4 @@
+import { forReader, useCampusPlan } from "@/lib/campus";
 import { useState, useEffect, useMemo, useRef } from "react";
 import SearchExtras from "@/components/SearchExtras";
 import LoadMoreButton from "@/components/LoadMoreButton";
@@ -83,12 +84,13 @@ function unitMatchesSemester(unitName: string, semester: string | null): boolean
 export default function Blog() {
   useEffect(() => {
     updateMetaTags({
-      title: "Medical Study Notes",
-      description: "Comprehensive medical study notes and articles for Kenyan health students. Organized by unit and year.",
+      title: "Medical study notes by subject, in plain language",
+      description: "Clear medical study notes for students of medicine, nursing, clinical medicine, pharmacy and every health course, arranged by subject and free to read.",
     });
   }, []);
 
   const [searchParams, setSearchParams] = useSearchParams();
+  const plan = useCampusPlan(), word = plan ? "unit" : "subject";
   const { year: myYear } = useScopedYear();
   // a student sees their own year and the years below, never the years above, unless "All years" is on
   const visibleYears = YEARS.filter((y) => y === "All" || !myYear || Number(y.slice(-1)) <= myYear);
@@ -134,7 +136,7 @@ export default function Blog() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [search]);
 
-  const selectedYear =
+  const selectedYear = !plan ? "All" :
     normalizeYear(searchParams.get("year")) ||
     normalizeYear(sessionStorage.getItem("nav_year_filter")) ||
     "All";
@@ -153,7 +155,7 @@ export default function Blog() {
   useEffect(() => {
     const qpYear = normalizeYear(searchParams.get("year"));
     const savedYear = normalizeYear(sessionStorage.getItem("nav_year_filter"));
-    if (!qpYear && savedYear && savedYear !== "All") {
+    if (plan && !qpYear && savedYear && savedYear !== "All") {
       const p = new URLSearchParams(searchParams); p.set("year", savedYear);
       setSearchParams(p, { replace: true });
     }
@@ -317,7 +319,9 @@ export default function Blog() {
     return g.length >= 2 ? g : null;
   }, [selectedUnit, search, sortBy, kindFilter, filtered]);
 
-  const showYearPicker = selectedYear === "All" && !search.trim();
+  const showYearPicker = selectedYear === "All" && !selectedUnit && !search.trim();
+  const subjects = useMemo(() => (plan ? [] : unitsOfYear(sidebarCats, null).filter((u) => u.articles > 0).sort((a, b) => b.articles - a.articles)), [plan, sidebarCats]);
+  const subjectPhotos = useMemo(() => photosOnce(subjects.slice(0, 9).map((u) => u.name)), [subjects]);
   const shelves = useMemo(() => visibleYears.filter((y) => y !== "All").map((y) => Number(y.slice(5)))
     .sort((a, b) => (a === myYear ? -1 : b === myYear ? 1 : a - b))
     .map((y) => { const units = unitsOfYear(sidebarCats, y).filter((u) => u.articles > 0).sort((a, b) => b.articles - a.articles); return { year: y, units, notes: units.reduce((n, u) => n + u.articles, 0) }; })
@@ -333,7 +337,7 @@ export default function Blog() {
   }, [articles, recentArticles, selectedYear]);
 
   const unitsForYear = useMemo(() => {
-    if (selectedYear === "All") return [];
+    if (selectedYear === "All" && plan) return [];
     const units = new Map<string, { category: string; name: string; count: number }>();
     articles.forEach((a) => {
       if (a.category === "Stories" || !belongsToSelectedYear(a, selectedYear)) return;
@@ -343,7 +347,7 @@ export default function Blog() {
       if (unit) unit.count += 1; else units.set(name.toLowerCase(), { category, name, count: 1 });
     });
     return [...units.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
-  }, [articles, selectedYear]);
+  }, [articles, selectedYear, plan]);
 
   const unitsForSelection = useMemo(() => {
     if (selectedYear !== "Year 3" || !selectedSemester) return unitsForYear;
@@ -372,7 +376,7 @@ export default function Blog() {
     for (const s of shelves) for (const u of s.units.slice(0, 3)) { const photo = photoFor(u.name); if (photo && !taken.has(photo)) { taken.add(photo); out.set(`${s.year}:${u.name}`, photo); } }
     return out;
   }, [shelves]);
-  const totalNotes = shelves.reduce((n, s) => n + s.notes, 0);
+  const totalNotes = plan ? shelves.reduce((n, s) => n + s.notes, 0) : subjects.reduce((n, u) => n + u.articles, 0);
   const yearLinks = yearNum ? [
     { to: `/mcqs?year=${yearQuery}${unitName ? `&unit=${encodeURIComponent(unitName)}` : ""}`, label: "MCQs", icon: ListChecks },
     { to: `/flashcards?year=${yearQuery}`, label: "Flashcards", icon: GraduationCap },
@@ -388,11 +392,11 @@ export default function Blog() {
   return (
     <div className="min-h-dvh bg-background">
       <PageBand
-        crumbs={yearNum ? [{ label: "Notes", to: "/blog" }, ...(selectedUnit ? [{ label: selectedYear, to: `/blog?year=${yearQuery}` }, { label: unitName }] : [{ label: selectedYear }])] : undefined}
+        crumbs={!plan && selectedUnit ? [{ label: "Notes", to: "/blog" }, { label: unitName }] : yearNum ? [{ label: "Notes", to: "/blog" }, ...(selectedUnit ? [{ label: selectedYear, to: `/blog?year=${yearQuery}` }, { label: unitName }] : [{ label: selectedYear }])] : undefined}
         title={unitName || (yearNum ? `Year ${yearNum} notes` : "Study notes")}
-        lead={selectedUnit ? (loading ? "Opening the unit…" : `${unitsForYear.find((u) => sameUnit(u.category, selectedUnit))?.count ?? filtered.length} notes${topicGroups ? `, sorted into the ${topicGroups.length} topics of the course outline` : ""}.`)
+        lead={selectedUnit ? (loading ? `Opening the ${word}…` : `${unitsForYear.find((u) => sameUnit(u.category, selectedUnit))?.count ?? filtered.length} notes${topicGroups ? `, sorted into the ${topicGroups.length} topics of the course outline` : ""}.`)
           : yearNum ? "Choose a unit, or read what was updated last."
-          : totalNotes ? `${totalNotes.toLocaleString()} notes for medical students, by year and unit.` : "Notes for medical students, by year and unit."}
+          : totalNotes ? `${totalNotes.toLocaleString()} notes for health students, ${plan ? "by year and unit" : "arranged by subject"}.` : "Notes for health students, arranged by subject."}
         photo={unitName ? photoFor(unitName) || undefined : undefined}
         search={{ value: search, onChange: setSearch, id: "note-search", placeholder: yearNum ? `Search Year ${yearNum} notes` : "Search all notes" }}
         tabs={visibleYears.map((y) => ({ value: y === "All" ? null : Number(y.slice(5)), label: y === "All" ? "All years" : y }))}
@@ -403,8 +407,21 @@ export default function Blog() {
       {showYearPicker ? (
         <div className="mx-auto max-w-6xl gap-12 px-5 py-9 sm:py-11 lg:grid lg:grid-cols-[minmax(0,1fr)_290px]">
           <div className="space-y-11">
-            {!shelves.length && Array.from({ length: 3 }, (_, i) => <div key={i} className="h-52 animate-pulse rounded-xl bg-muted" />)}
-            {shelves.map((s) => (
+            {plan && !shelves.length && Array.from({ length: 3 }, (_, i) => <div key={i} className="h-52 animate-pulse rounded-xl bg-muted" />)}
+            {!plan && (
+              <section aria-labelledby="subjects">
+                <h2 id="subjects" className="font-serif text-2xl font-bold tracking-tight">Choose a subject</h2>
+                {!subjects.length ? <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">{Array.from({ length: 9 }, (_, i) => <div key={i} className="aspect-[16/10] animate-pulse rounded-xl bg-muted" />)}</div> : <>
+                  <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                    {subjects.slice(0, 9).map((u) => <UnitPhotoTile key={u.key} name={u.name} photo={subjectPhotos.get(u.name)} detail={`${u.articles} notes`} to={`/blog?unit=${encodeURIComponent(u.name)}`} className="aspect-[16/10]" />)}
+                  </div>
+                  <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
+                    {subjects.slice(9).map((u) => <li key={u.key}><Link to={`/blog?unit=${encodeURIComponent(u.name)}`} className="group flex items-baseline justify-between gap-3 border-b border-border/70 py-2.5 text-[15px]"><span className="min-w-0 truncate font-semibold group-hover:text-primary">{u.name}</span><span className="shrink-0 text-[13px] tabular-nums text-muted-foreground">{u.articles}</span></Link></li>)}
+                  </ul>
+                </>}
+              </section>
+            )}
+            {plan && shelves.map((s) => (
               <section key={s.year} aria-labelledby={`shelf-${s.year}`}>
                 <div className="flex items-baseline justify-between gap-4">
                   <h2 id={`shelf-${s.year}`} className="font-serif text-2xl font-bold tracking-tight">Year {s.year} <span className="ml-1 font-sans text-sm font-normal text-muted-foreground">{s.notes} notes</span></h2>
@@ -433,7 +450,7 @@ export default function Blog() {
               <section>
                 <h2 className="border-b-2 border-foreground pb-2 text-[15px] font-bold">Updated last</h2>
                 {loading ? <div className="mt-3 space-y-3">{[0, 1, 2, 3, 4].map((i) => <div key={i} className="h-10 animate-pulse rounded bg-muted" />)}</div>
-                  : <ul>{filtered.slice(0, 7).map((a) => <li key={a.id} className="border-b border-border/70"><Link to={buildBlogPath(a)} className="block py-2.5 hover:text-primary"><span className="line-clamp-2 text-sm font-semibold leading-snug">{a.title}</span><span className="mt-0.5 block text-xs text-muted-foreground">{getYearFromCategory(a.category)}, {unitLabel(a.category)}</span></Link></li>)}</ul>}
+                  : <ul>{filtered.slice(0, 7).map((a) => <li key={a.id} className="border-b border-border/70"><Link to={buildBlogPath(a)} className="block py-2.5 hover:text-primary"><span className="line-clamp-2 text-sm font-semibold leading-snug">{forReader(a.title, plan)}</span><span className="mt-0.5 block text-xs text-muted-foreground">{plan && getYearFromCategory(a.category) ? `${getYearFromCategory(a.category)}, ` : ""}{unitLabel(a.category)}</span></Link></li>)}</ul>}
                 <Link to="/new-notes" className="mt-3 inline-block text-sm font-bold text-primary hover:underline">All new notes</Link>
               </section>
             </StickyRail>
@@ -442,16 +459,16 @@ export default function Blog() {
       ) : (
         <div className="mx-auto max-w-6xl gap-10 px-5 py-7 sm:py-9 lg:grid lg:grid-cols-[220px_minmax(0,1fr)]">
           <aside className="hidden lg:block" aria-label="Units">
-            {yearNum && <StickyRail>
+            {(yearNum || (!plan && selectedUnit)) && <StickyRail>
               <div className="max-h-[calc(100vh-6rem)] overflow-y-auto [scrollbar-width:none] pr-1">
-                <h2 className="pb-1.5 text-sm font-bold">Units</h2>
+                <h2 className="pb-1.5 text-sm font-bold">{plan ? "Units" : "Subjects"}</h2>
                 <ul className="border-l border-border">
                   {unitsForSelection.map((u) => {
                     const on = !!selectedUnit && sameUnit(u.category, selectedUnit);
                     return <li key={u.category}><button type="button" onClick={() => setUnit(on ? null : u.category)} aria-current={on ? "page" : undefined} className={cn("-ml-px flex w-full items-baseline justify-between gap-2 border-l-2 py-1.5 pl-3 text-left text-sm", on ? "border-primary font-bold text-primary" : "border-transparent text-muted-foreground hover:border-foreground/40 hover:text-foreground")}><span className="min-w-0">{u.name}</span><span className="shrink-0 text-xs tabular-nums opacity-70">{u.count}</span></button></li>;
                   })}
                 </ul>
-                <h2 className="pb-1 pt-6 text-sm font-bold">Also for Year {yearNum}</h2>
+                {yearNum && <h2 className="pb-1 pt-6 text-sm font-bold">Also for Year {yearNum}</h2>}
                 <ul>{yearLinks.map((l) => <li key={l.label}><Link to={l.to} className="flex items-center gap-2.5 py-1.5 text-sm text-muted-foreground hover:text-foreground"><l.icon className="h-4 w-4 shrink-0 text-primary" aria-hidden />{l.label}</Link></li>)}</ul>
               </div>
             </StickyRail>}
@@ -459,12 +476,12 @@ export default function Blog() {
 
           <div className="min-w-0">
             {/* phones: the same units and links without the side list */}
-            {yearNum && !searching && (
+            {(yearNum || (!plan && selectedUnit)) && !searching && (
               <div className="mb-6 lg:hidden">
                 {selectedUnit && (
-                  <label className="relative block"><span className="sr-only">Unit</span>
+                  <label className="relative block"><span className="sr-only">{plan ? "Unit" : "Subject"}</span>
                     <select value={unitsForYear.find((u) => sameUnit(u.category, selectedUnit))?.category ?? ""} onChange={(e) => setUnit(e.target.value || null)} className="h-12 w-full appearance-none rounded-lg border border-input bg-card px-4 pr-10 text-[15px] font-semibold">
-                      <option value="">All units</option>{unitsForSelection.map((u) => <option key={u.category} value={u.category}>{u.name} ({u.count})</option>)}
+                      <option value="">All {word}s</option>{unitsForSelection.map((u) => <option key={u.category} value={u.category}>{u.name} ({u.count})</option>)}
                     </select><ChevronDown className="pointer-events-none absolute right-3.5 top-4 h-4 w-4 text-muted-foreground" aria-hidden />
                   </label>
                 )}
@@ -476,7 +493,7 @@ export default function Blog() {
               <div className="mb-6">
                 <p className="text-[15px] font-semibold">{searchLoading ? "Searching…" : filtered.length === 0 ? `Nothing found for “${search.trim()}”` : `${filtered.length} notes for “${search.trim()}”`}</p>
                 {search.trim().length > 2 && !searchLoading && filtered.length > 0 && <>
-                  {ranked?.primary && <p className="mt-1 text-sm text-muted-foreground">Notes from {unitLabel(ranked.primary)}{getYearFromCategory(ranked.primary) ? `, ${getYearFromCategory(ranked.primary)}` : ""} come first, then its slides and PDFs, then other units.</p>}
+                  {ranked?.primary && <p className="mt-1 text-sm text-muted-foreground">Notes from {unitLabel(ranked.primary)}{plan && getYearFromCategory(ranked.primary) ? `, ${getYearFromCategory(ranked.primary)}` : ""} come first, then its slides and PDFs, then other {word}s.</p>}
                   <Link to={`/revision-pack?q=${encodeURIComponent(search.trim())}${ranked?.primary ? `&unit=${encodeURIComponent(ranked.primary)}` : ""}`} className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">Read “{search.trim()}” as one pack <ArrowRight className="h-4 w-4" aria-hidden /></Link>
                 </>}
                 <SearchExtras query={search} year={yearNum} unit={selectedUnit} />
@@ -491,7 +508,7 @@ export default function Blog() {
             )}
 
             {!selectedUnit && !searching && (
-              <section aria-label="Units" className="mb-11">
+              <section aria-label={plan ? "Units" : "Subjects"} className="mb-11">
                 <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
                   {loading && !unitsForSelection.length ? Array.from({ length: 6 }, (_, i) => <div key={i} className="aspect-[4/3] animate-pulse rounded-xl bg-muted" />)
                     : unitsForSelection.map((u) => <UnitPhotoTile key={u.category} name={u.name} photo={unitPhotos.get(u.name)} detail={`${u.count} ${u.count === 1 ? "note" : "notes"}`} to={unitLink(u.category) + (selectedSemester ? `&sem=${selectedSemester}` : "")} />)}
@@ -507,7 +524,7 @@ export default function Blog() {
             )}
 
             <div className="flex flex-wrap items-end justify-between gap-3 border-b-2 border-foreground pb-2.5">
-              <h2 className="font-serif text-xl font-bold">{searching ? "Results" : selectedUnit ? "Notes in this unit" : "Updated last"}</h2>
+              <h2 className="font-serif text-xl font-bold">{searching ? "Results" : selectedUnit ? `Notes in this ${word}` : "Updated last"}</h2>
               <div className="flex items-center gap-1">
                 {([[kindFilter, setKindFilter, "Kind", [["all", "All kinds"], ["notes", "Notes"], ["mcq", "MCQs"], ["essay", "Essays"]]], [sortBy, setSort, "Sort", [["updated", selectedUnit ? "By topic" : "Newest"], ["read", "Last read"], ["az", "A to Z"]]]] as [string, (v: never) => void, string, string[][]][]).map(([value, set, label, options]) => (
                   <select key={label} value={value} onChange={(e) => set(e.target.value as never)} aria-label={label} className="h-9 rounded-md bg-transparent px-1.5 text-sm font-semibold text-muted-foreground hover:text-foreground">{options.map(([v, t]) => <option key={v} value={v}>{t}</option>)}</select>
@@ -521,7 +538,7 @@ export default function Blog() {
             ) : filtered.length === 0 ? (
               <div className="py-12 text-center">
                 <p className="font-serif text-lg font-bold">No notes here yet</p>
-                <p className="mt-1 text-sm text-muted-foreground">Try a shorter search, another unit or another kind.</p>
+                <p className="mt-1 text-sm text-muted-foreground">Try a shorter search, another {word} or another kind.</p>
                 {(searching || selectedUnit || kindFilter !== "all") && <button type="button" onClick={() => { setSearch(""); setKindFilter("all"); if (selectedUnit) setUnit(null); }} className="mt-4 h-10 rounded-lg bg-primary px-4 text-sm font-bold text-primary-foreground">Clear filters</button>}
                 <EmptyStateHub year={yearNum} />
               </div>

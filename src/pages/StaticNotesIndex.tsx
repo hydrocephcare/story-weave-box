@@ -1,3 +1,4 @@
+import { forReader, useCampusPlan } from "@/lib/campus";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
@@ -24,6 +25,7 @@ const isBank = (n: StaticNote) => /question bank/i.test(`${n.group ?? ""} ${n.ti
 /** /notes: every note that ships with the site. Pick a year, then a unit (a folder), then a note. A tick marks notes you have read properly. */
 export default function StaticNotesIndex() {
   const [params, setParams] = useSearchParams();
+  const plan = useCampusPlan();
   const { year: myYear } = useMyYear();
   const { user } = useAuth();
   const fromUrl = Number(params.get("year")) || null;
@@ -31,11 +33,11 @@ export default function StaticNotesIndex() {
   const unit = params.get("unit");
   const [q, setQ] = useState("");
   useEffect(() => { if (fromUrl) setYear(fromUrl); }, [fromUrl]);
-  useEffect(() => { updateMetaTags({ title: "Medical Study Notes by Year and Unit | Ompath Study", description: "Study notes organised by year and unit: internal medicine by system, psychiatry, paediatrics, obstetrics and gynaecology, surgery and clinical pharmacology, each with a contents list and practice questions." }); }, []);
+  useEffect(() => { updateMetaTags({ title: "Medical Study Notes by Subject | Ompath Study", description: "Study notes organised by subject: internal medicine by system, psychiatry, paediatrics, obstetrics and gynaecology, surgery and clinical pharmacology, each with a contents list and practice questions." }); }, []);
 
   // the year's course units (lectures, notes, MCQs, essays and past papers for each), from the course outline
   const [courseUnits, setCourseUnits] = useState<Unit[]>([]);
-  useEffect(() => { let on = true; setCourseUnits([]); getUnitsForYear(year).then((u) => { if (on) setCourseUnits(u.filter((x) => x.published !== false)); }).catch(() => undefined); return () => { on = false; }; }, [year]);
+  useEffect(() => { let on = true; setCourseUnits([]); if (!plan) return; getUnitsForYear(year).then((u) => { if (on) setCourseUnits(u.filter((x) => x.published !== false)); }).catch(() => undefined); return () => { on = false; }; }, [year, plan]);
 
   const read = useMemo(() => new Set(allReads(user?.id).map((r) => r.p)), [user?.id]);
   const done = (n: StaticNote) => read.has(`/notes/${n.slug}`);
@@ -43,7 +45,7 @@ export default function StaticNotesIndex() {
   const searching = needles.length > 0;
   const count = (y: number) => NOTES.filter((n) => n.year === y).length;
 
-  const ofYear = useMemo(() => NOTES.filter((n) => n.year === year), [year]);
+  const ofYear = useMemo(() => NOTES.filter((n) => !plan || n.year === year), [year, plan]);
   const units = useMemo(() => groupNotes(ofYear), [ofYear]);
   const matches = useMemo(() => (searching ? NOTES.filter((n) => needles.every((w) => `${n.title} ${n.unit} ${n.group ?? ""} ${n.description}`.toLowerCase().includes(w))) : []), [q]); // eslint-disable-line react-hooks/exhaustive-deps
   const open = unit ? units.filter((u) => u.unit === unit) : [];
@@ -60,8 +62,8 @@ export default function StaticNotesIndex() {
     <li key={n.slug} className="min-w-0">
       <Link to={`/notes/${n.slug}`} className="group flex h-full items-start gap-3.5 border-b border-border py-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
         <span className="min-w-0 flex-1">
-          <span className="block text-[15px] font-semibold leading-snug group-hover:text-primary">{n.title}</span>
-          <span className="mt-0.5 block text-[13px] leading-relaxed text-muted-foreground">{where ? `Year ${n.year} · ${n.group ?? n.unit}` : n.description}</span>
+          <span className="block text-[15px] font-semibold leading-snug group-hover:text-primary">{forReader(n.title, plan)}</span>
+          <span className="mt-0.5 block text-[13px] leading-relaxed text-muted-foreground">{where ? `${plan ? `Year ${n.year} · ` : ""}${n.group ?? n.unit}` : forReader(n.description, plan)}</span>
         </span>
         {done(n) ? <span className="mt-0.5 inline-flex shrink-0 items-center gap-1 text-[13px] font-semibold text-emerald-700 dark:text-emerald-400"><Check className="h-4 w-4" aria-hidden /> Read</span> : isBank(n) ? <span className="mt-0.5 shrink-0 text-[13px] text-muted-foreground">Questions</span> : <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-muted-foreground/60 group-hover:text-primary" aria-hidden />}
       </Link>
@@ -73,9 +75,9 @@ export default function StaticNotesIndex() {
   return (
     <main>
       <PageBand
-        crumbs={current && !searching ? [{ label: "Home", to: "/" }, { label: "Study notes", to: `/notes?year=${year}` }, { label: current.unit }] : [{ label: "Home", to: "/" }, { label: "Study notes" }]}
+        crumbs={current && !searching ? [{ label: "Home", to: "/" }, { label: "Study notes", to: plan ? `/notes?year=${year}` : "/notes" }, { label: current.unit }] : [{ label: "Home", to: "/" }, { label: "Study notes" }]}
         title={current && !searching ? current.unit : "Study notes"}
-        lead={current && !searching ? `Year ${year}. ${current.groups.flatMap((g) => g.notes).length} notes, each with a contents list and practice questions.` : `${NOTES.length} notes, each with a contents list and practice questions.`}
+        lead={current && !searching ? `${plan ? `Year ${year}. ` : ""}${current.groups.flatMap((g) => g.notes).length} notes, each with a contents list and practice questions.` : `${NOTES.length} notes, each with a contents list and practice questions.`}
         search={{ value: q, onChange: setQ, placeholder: "Search every note, for example asthma or malaria" }}
         tabs={YEARS.map((y) => ({ value: y, label: `Year ${y}`, count: count(y) || undefined }))} tab={year} onTab={(y) => switchYear(y ?? 4)}
       />
@@ -93,7 +95,7 @@ export default function StaticNotesIndex() {
                 <ul className={`mt-1 ${rowGrid}`}>{g.notes.map((n) => noteRow(n))}</ul>
               </section>
             ))}
-            {units.length > 1 && <Link to={`/notes?year=${year}`} className="font-semibold text-primary hover:underline">All Year {year} units</Link>}
+            {units.length > 1 && <Link to={plan ? `/notes?year=${year}` : "/notes"} className="font-semibold text-primary hover:underline">{plan ? `All Year ${year} units` : "All subjects"}</Link>}
           </>
         ) : (
           <div className="space-y-12">
@@ -104,15 +106,15 @@ export default function StaticNotesIndex() {
               </section>
             )}
             {units.length > 0 && (
-              <section aria-label={`Year ${year} notes`}>
-                <h2 className={h2}>Year {year} notes</h2>
+              <section aria-label="Notes">
+                <h2 className={h2}>{plan ? `Year ${year} notes` : "Choose a subject"}</h2>
                 <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                   {units.map((u) => {
                     const list = u.groups.flatMap((g) => g.notes), d = list.filter(done).length;
-                    return <li key={u.unit} className="min-w-0"><UnitPhotoTile name={u.unit} photo={photos.get(u.unit)} to={`/notes?year=${year}&unit=${encodeURIComponent(u.unit)}`} detail={`${list.length} note${list.length === 1 ? "" : "s"}${d ? `, ${d} read` : ""}`} /></li>;
+                    return <li key={u.unit} className="min-w-0"><UnitPhotoTile name={u.unit} photo={photos.get(u.unit)} to={`/notes?${plan ? `year=${year}&` : ""}unit=${encodeURIComponent(u.unit)}`} detail={`${list.length} note${list.length === 1 ? "" : "s"}${d ? `, ${d} read` : ""}`} /></li>;
                   })}
                 </ul>
-                {year === 4 && <p className="mt-4"><Link to="/imed" className="font-semibold text-primary hover:underline">Internal medicine, system by system</Link> <span className="text-muted-foreground">{imedWritten} of {imedTotal} topics written, with an exam roadmap.</span></p>}
+                {(!plan || year === 4) && <p className="mt-4"><Link to="/imed" className="font-semibold text-primary hover:underline">Internal medicine, system by system</Link> <span className="text-muted-foreground">{imedWritten} of {imedTotal} topics written, with an exam roadmap.</span></p>}
               </section>
             )}
             {courseUnits.length > 0 && (

@@ -2,18 +2,22 @@ import { useEffect, useRef, type ReactNode, type RefObject } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight, Search, X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useCampusPlan } from "@/lib/campus";
 
 type Crumb = { label: string; to?: string };
 type Tab = { value: number | null; label: string; count?: ReactNode };
 
 /** The dark band that opens Notes, MCQs and Past papers: where you are, what the page is, its search box, and the years along the bottom edge. */
-export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab, tabsLabel = "Year", aside, photo, links, here }: {
+export default function PageBand({ crumbs: trail, title, lead, search, tabs: given, tab, onTab, tabsLabel = "Year", aside, photo, links, here }: {
   crumbs?: Crumb[]; title: string; lead?: ReactNode;
   search?: { value: string; onChange: (v: string) => void; placeholder: string; id?: string; inputRef?: RefObject<HTMLInputElement> };
   tabs?: Tab[]; tab?: number | null; onTab?: (v: number | null) => void; tabsLabel?: string;
   aside?: ReactNode; photo?: string;
   /** neighbouring pages along the bottom edge, in place of tabs */ links?: { to: string; label: string }[]; here?: string;
 }) {
+  // years mean something only to a reader who follows a course plan we hold
+  const plan = useCampusPlan();
+  const tabs = plan || tabsLabel !== "Year" ? given : undefined, crumbs = plan ? trail : trail?.filter((c) => !/^Year \d/.test(c.label));
   // on a phone the tabs run off the edge: bring the chosen one into view
   const strip = useRef<any>(null);
   useEffect(() => {

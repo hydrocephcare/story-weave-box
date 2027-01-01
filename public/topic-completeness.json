@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T09:10:26.504Z",
+  "generatedAt": "2027-01-01T10:09:34.237Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3089,
-    "complete": 1007,
-    "incomplete": 2082,
-    "completenessPercent": 32.6,
+    "total": 3090,
+    "complete": 1044,
+    "incomplete": 2046,
+    "completenessPercent": 33.8,
     "incompleteExamples": [
       {
         "slug": "internal-medicine",
@@ -1831,10 +1831,10 @@
     ]
   },
   "localGeneratedSources": {
-    "total": 3089,
-    "complete": 880,
-    "incomplete": 2209,
-    "completenessPercent": 28.5,
+    "total": 3090,
+    "complete": 913,
+    "incomplete": 2177,
+    "completenessPercent": 29.5,
     "incompleteExamples": [
       {
         "slug": "clearance",
@@ -2206,32 +2206,6 @@
         }
       },
       {
-        "slug": "macrolides",
-        "name": "Macrolides",
-        "publishedReady": true,
-        "sourceReady": false,
-        "issues": [],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:7",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 1867,
-          "sections": 15,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 12,
-          "saqs": 4,
-          "essays": 2
-        }
-      },
-      {
         "slug": "laboratory-testing",
         "name": "Laboratory Testing",
         "publishedReady": true,
@@ -2257,6 +2231,32 @@
           "mcqs": 8,
           "saqs": 3,
           "essays": 1
+        }
+      },
+      {
+        "slug": "macrolides",
+        "name": "Macrolides",
+        "publishedReady": true,
+        "sourceReady": false,
+        "issues": [],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:7",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1867,
+          "sections": 15,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 12,
+          "saqs": 4,
+          "essays": 2
         }
       },
       {
@@ -3536,112 +3536,11 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 1668,
-    "complete": 1012,
-    "incomplete": 656,
-    "completenessPercent": 60.7,
+    "total": 1701,
+    "complete": 1049,
+    "incomplete": 652,
+    "completenessPercent": 61.7,
     "incompleteExamples": [
-      {
-        "slug": "transjugular-intrahepatic-portosystemic-shunt-for-refractory-ascites",
-        "name": "Transjugular Intrahepatic Portosystemic Shunt for Refractory Ascites",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 321,
-          "sections": 5,
-          "weakSections": 1,
-          "examPrompts": 7,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "pathology-practical-examination",
-        "name": "Pathology Practical Examination",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:7",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 471,
-          "sections": 9,
-          "weakSections": 7,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "fascia-triangles-neck",
-        "name": "fascia triangles neck",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:3",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 317,
-          "sections": 5,
-          "weakSections": 3,
-          "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "doxycycline",
-        "name": "Doxycycline",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:4",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 478,
-          "sections": 8,
-          "weakSections": 4,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
       {
         "slug": "tramadol-analgesia",
         "name": "Tramadol Analgesia",
@@ -4773,12 +4672,109 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "popliteal-baker-cyst",
+        "name": "Popliteal (Baker) Cyst",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:2",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 533,
+          "sections": 10,
+          "weakSections": 2,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "nasal-cavity-anatomy-and-clinical-relevance",
+        "name": "Nasal Cavity Anatomy and Clinical Relevance",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:7",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 420,
+          "sections": 8,
+          "weakSections": 7,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "paediatric-clinical-audit",
+        "name": "Paediatric Clinical Audit",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:7",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 493,
+          "sections": 10,
+          "weakSections": 7,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "peripheral-nerve-blocks",
+        "name": "Peripheral Nerve Blocks",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 550,
+          "sections": 9,
+          "weakSections": 1,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4757,
-    "completeRecords": 2019,
-    "incompleteRecords": 2738
+    "publishedTopicRecords": 4791,
+    "completeRecords": 2093,
+    "incompleteRecords": 2698
   }
 }

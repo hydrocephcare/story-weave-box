@@ -1,3 +1,4 @@
+import { campusPlan } from "@/lib/campus";
 import { supabase } from "@/integrations/supabase/client";
 import { getAcademicYears, getUnitsForYear, type ResourceType } from "./academic";
 import { buildBlogPath, buildFlashcardPath, buildMcqPath } from "./store";
@@ -227,7 +228,7 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
       href: buildFlashcardPath(row), score: 65,
     });
   }
-  for (const row of units.data || []) {
+  for (const row of campusPlan() ? units.data || [] : []) {
     const yr = row.academic_year_id ? yearsById.get(row.academic_year_id) : undefined;
     hits.push({
       id: row.id, title: row.name, slug: row.slug, category: yr ? `Year ${yr}` : "",

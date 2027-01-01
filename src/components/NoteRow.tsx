@@ -1,3 +1,4 @@
+import { forReader } from "@/lib/campus";
 import { Link, useLocation } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import type { Article } from "@/lib/store";
@@ -10,7 +11,7 @@ import { buildBlogPath, getCategoryTrail } from "@/lib/store";
  */
 /** Strip markdown/HTML entity noise from list titles (e.g. "CAT 1&amp;2"). */
 export function cleanTitle(t: string): string {
-  return (t || "")
+  return forReader((t || "")
     .replace(/&amp;/g, "&")
     .replace(/&nbsp;/g, " ")
     .replace(/&(?:#39|apos|rsquo|lsquo);/g, "\u2019")
@@ -19,7 +20,7 @@ export function cleanTitle(t: string): string {
     .replace(/^#+\s*/, "")
     .replace(/\*\*/g, "")
     .replace(/\s+/g, " ")
-    .trim();
+    .trim());
 }
 
 export default function NoteRow({ article, index }: { article: Article; index?: number }) {

@@ -1,138 +1,512 @@
 {
  "medical": true,
- "title": "Mycetoma",
+ "clinicalScope": "Mycetoma is a chronic granulomatous infection of skin, subcutaneous tissue and bone, usually of the foot, seen in barefoot people in tropical regions.",
+ "title": "Mycetoma (Madura foot)",
  "subject": "Microbiology & immunology",
- "summary": "Mycetoma is a chronic subcutaneous infection of the foot caused by actinomycetes or true fungi, presenting with painless swelling, draining sinuses and characteristic grains. Diagnosis relies on clinical picture and grain microscopy; treatment is prolonged antimicrobial or antifungal therapy.",
+ "summary": "Mycetoma is a long-lasting infection that starts after a thorn or splinter pierces the skin, usually on the foot. It forms painless swelling, draining sinuses and grains, and can destroy bone if untreated.",
  "aka": [
   "Madura foot",
-  "Eumycotic mycetoma",
-  "Actinomycotic mycetoma"
+  "Mycetoma pedis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "True fungi (eumycetoma) or actinomycetes (actinomycetoma)"
+  },
+  {
+   "a": "Spread",
+   "b": "Traumatic inoculation through skin, usually foot"
+  },
+  {
+   "a": "Key test",
+   "b": "Grain microscopy and culture"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Antifungals for eumycetoma; antibiotics for actinomycetoma"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Mycetoma is a chronic, granulomatous infection of skin and subcutaneous tissue, most often affecting the foot in barefoot tropical populations. It progresses slowly, forming painless swelling, multiple sinuses and discharge of coloured grains.",
+   "h": "Definition and classification",
+   "p": "Mycetoma is a chronic granulomatous infection of skin, subcutaneous tissue and bone, usually of the foot, caused by traumatic inoculation of organisms.",
    "b": [
-    "Painless, progressive swelling",
-    "Multiple draining sinuses",
-    "Colourful grains in discharge"
+    "Two forms: eumycetoma caused by true fungi and actinomycetoma caused by filamentous bacteria called actinomycetes.",
+    "Both produce grains, which are compact colonies of organisms discharged through skin sinuses.",
+    "Infection usually starts on the foot but can affect hands, back or other exposed sites.",
+    "Lesions are painless, firm swellings with multiple draining sinuses and visible grains.",
+    "Bone involvement causes osteolysis and deformity if untreated.",
+    "It is not person-to-person contagious."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Two main groups: actinomycetes (e.g., Nocardia, Streptomyces) and true fungi (e.g., Madurella mycetomatis). Both form compact colonies (grains) that are visible in discharge and can be seen on microscopy.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Mycetoma occurs worldwide but is most common in barefoot rural populations in tropical and subtropical regions, including parts of Kenya and East Africa.",
    "b": [
-    "Actinomycetes: gram‑positive, branching filaments, partially acid‑fast",
-    "Fungi: septate hyphae, produce pigmented grains"
-   ],
+    "Risk is highest in agricultural workers and people who walk barefoot in endemic areas.",
+    "Inoculation follows minor trauma from thorns, acacia splinters or contaminated soil.",
+    "Men are affected more often than women, probably due to greater outdoor exposure.",
+    "Most patients are young adults, but children can also be affected.",
+    "Eumycetoma is more common in Sudan and Somalia; actinomycetoma is frequent in Mexico and South America.",
+    "Person-to-person spread does not occur."
+   ]
+  },
+  {
+   "h": "Cause: the organism and its structure",
+   "p": "Eumycetoma is caused by true fungi such as Madurella mycetomatis; actinomycetoma is caused by actinomycetes such as Nocardia brasiliensis.",
+   "b": [
+    "Madurella mycetomatis is a dark-pigmented fungus forming black grains in tissue.",
+    "Nocardia brasiliensis is a filamentous, branching bacterium forming white or yellow grains.",
+    "Actinomycetes are Gram-positive, weakly acid-fast bacteria that resemble fungi under the microscope.",
+    "Grains are microscopic colonies containing many organisms embedded in a cement-like matrix.",
+    "Grain colour and microscopy help distinguish fungal from bacterial mycetoma.",
+    "Culture identifies the exact species and guides treatment."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Organisms are inoculated through a skin break and remain localised in subcutaneous tissue, provoking a chronic granulomatous response.",
+   "b": [
+    "Traumatic inoculation deposits organisms deep in the dermis or subcutaneous tissue.",
+    "Organisms multiply and form grains surrounded by inflammatory cells and fibrosis.",
+    "The host response creates sinus tracts that discharge grains onto the skin surface.",
+    "Repeated discharge causes swelling, skin thickening and multiple openings.",
+    "Extension along fascial planes can reach underlying bone.",
+    "Bone invasion produces osteolysis, deformity and possible limb dysfunction."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Mycetoma is a chronic granulomatous infection of skin, subcutaneous tissue and bone caused by traumatic inoculation of fungi or actinomycetes. It mainly affects the foot, called mycetoma pedis or Madura foot.",
+   "b": [
+    "Gross: painless subcutaneous swelling with multiple draining sinuses discharging grains.",
+    "Microscope: granulomas around grains; eumycetoma grains are fungal hyphae, actinomycetoma grains are bacterial filaments.",
+    "Organs affected: skin, subcutaneous tissue, fascia and bone of the foot; rarely hand or leg.",
+    "Bone involvement causes osteolysis and deformity if untreated.",
+    "Local spread only; haematogenous spread is not typical.",
+    "Healing leaves scarring and sinus tracts."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Mycetoma presents as a slow, painless foot swelling that later discharges grains through sinuses. Bone destruction may follow in advanced disease.",
+   "b": [
+    "Stage 1: painless subcutaneous nodule or swelling, usually on the foot after minor trauma.",
+    "Stage 2: multiple sinuses open and discharge characteristic grains of black, white, yellow or red colour.",
+    "Stage 3: bone erosion causes deformity, fixed swelling and loss of function.",
+    "Itching or mild pain may occur, but fever is uncommon unless secondary infection develops.",
+    "Grains are compact colonies of the causative organism seen in discharge.",
+    "Progression is slow over months to years."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about barefoot walking, thorn or splinter injury and a slowly growing foot swelling with sinus discharge. Examine the whole limb and regional nodes.",
+   "b": [
+    "Inspect for swelling, sinuses, scarring, colour change and grain discharge on dressing.",
+    "Palpate for firm, minimally tender subcutaneous mass and bone involvement.",
+    "Check skin temperature and look for secondary infection or ulceration.",
+    "Examine regional lymph nodes for enlargement.",
+    "Note limited joint movement or foot deformity from chronic disease.",
+    "Record duration, trauma history and previous treatment or traditional remedies."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Confirm diagnosis by identifying grains and the organism; imaging shows bone involvement. Culture distinguishes eumycetoma from actinomycetoma and guides treatment.",
    "t": [
     {
-     "a": "Grain microscopy",
-     "b": "Identify organism type and guide therapy; actinomycotic grains are white/cream, fungal grains are brown/black"
+     "a": "Direct microscopy of grains",
+     "b": "Shows fungal hyphae in eumycetoma or fine filaments in actinomycetoma; grain colour helps but is not definitive."
+    },
+    {
+     "a": "Culture and species identification",
+     "b": "Growth of fungus confirms eumycetoma; growth of actinomycete confirms actinomycetoma and guides antimicrobial choice."
+    },
+    {
+     "a": "Plain X-ray of foot",
+     "b": "Osteolysis, periosteal reaction or bone expansion indicates advanced bone involvement."
     }
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Acquired by traumatic inoculation of soil or plant material through thorns or splinters. The organism multiplies locally, forming granulomas and sinuses; it may spread to bone.",
+   "h": "glance",
    "b": [
-    "Trauma with thorn/splinter",
-    "Soil/plant material",
-    "Local proliferation and sinus formation"
+    "Organism: fungi or actinomycetes inoculated through skin trauma.",
+    "Spread: local inoculation into foot tissue; no person-to-person spread.",
+    "Key test: grain microscopy and culture.",
+    "First-line treatment: depends on cause—antifungals for eumycetoma, antibiotics for actinomycetoma."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Mycetoma is a chronic granulomatous infection of skin, subcutaneous tissue and bone caused by traumatic inoculation of fungi or actinomycetes, usually through a thorn or splinter in the foot. It forms painless swelling, draining sinuses and characteristic grains, and can destroy bone if untreated.",
+   "b": [
+    "Chronic bacterial abscess: pus without grains, no sinus tracts, acute inflammation.",
+    "Osteomyelitis: bone pain and fever, no grains or sinuses unless superimposed.",
+    "Squamous cell carcinoma: ulcerated foot lesion, biopsy shows malignant cells.",
+    "Tuberculous lymphadenitis or bone TB: systemic symptoms, caseating granulomas.",
+    "Buruli ulcer: painless necrotic ulcer, no grains or sinus discharge.",
+    "Chromoblastomycosis: sclerotic bodies on histology, not grains."
    ],
    "t": [
     {
-     "a": "Plain X‑ray",
-     "b": "Normal early, osteolysis later"
+     "a": "Gram stain and culture of grains",
+     "b": "Identifies actinomycete filaments or fungal hyphae and guides antimicrobial or antifungal choice."
+    },
+    {
+     "a": "Histopathology with grain examination",
+     "b": "Shows cement-like material around colonies; distinguishes eumycotic from actinomycotic mycetoma."
+    },
+    {
+     "a": "Plain radiograph or MRI",
+     "b": "Detects osteolysis, bone involvement and extent of soft-tissue disease."
     }
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Mycetoma is a chronic, destructive infection that can lead to deformity, disability and, if untreated, systemic spread. Bone involvement occurs in up to 50% of cases.",
+   "h": "Management, step by step",
+   "p": "Confirm the organism from grains before starting long treatment. Combine surgery with months of antimicrobial or antifungal therapy according to the causative agent.",
    "b": [
-    "Soft tissue swelling",
-    "Sinus tracts",
-    "Bone destruction"
+    "Excise small lesions completely with wide margins when disease is limited.",
+    "Use prolonged itraconazole for eumycotic mycetoma; add surgery for extensive disease.",
+    "Treat actinomycotic mycetoma with a prolonged antibiotic regimen such as streptomycin plus co-trimoxazole.",
+    "Monitor liver and kidney function and blood counts during long therapy.",
+    "Review sinus drainage and grain production at every clinic visit.",
+    "Refer early for bone involvement or failure to respond to first-line therapy."
    ],
    "t": [
+    {
+     "a": "Grain culture and sensitivity",
+     "b": "Confirms eumycotic versus actinomycotic cause and selects effective drug therapy."
+    },
+    {
+     "a": "MRI before and during treatment",
+     "b": "Maps bone erosion and measures response to medical and surgical management."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Itraconazole is the main antifungal for eumycotic mycetoma. Streptomycin and co-trimoxazole are used for actinomycotic disease.",
+   "b": [
+    "Itraconazole: inhibits fungal lanosterol 14-alpha-demethylase, reducing ergosterol synthesis and damaging the cell membrane.",
+    "Itraconazole: erratic oral absorption improved with food or acidic gastric pH; metabolised by hepatic CYP3A4; eliminated mainly in faeces.",
+    "Itraconazole adverse effects: hepatotoxicity, nausea, hypokalaemia, hypertension and oedema; contraindicated with severe ventricular dysfunction.",
+    "Itraconazole interactions: strong CYP3A4 inhibitors raise levels; antacids and proton pump inhibitors reduce absorption.",
+    "Streptomycin: binds the 30S ribosomal subunit, blocking bacterial protein synthesis and causing misreading of mRNA.",
+    "Streptomycin: given by injection because oral absorption is poor; eliminated unchanged by the kidneys; half-life prolonged in renal failure.",
+    "Streptomycin adverse effects: ototoxicity and nephrotoxicity; contraindicated in myasthenia gravis and pregnancy.",
+    "Co-trimoxazole: sulfamethoxazole blocks dihydropteroate synthase and trimethoprim blocks dihydrofolate reductase, sequential folate pathway inhibition.",
+    "Co-trimoxazole: well absorbed orally; hepatically metabolised; renally eliminated; dose adjust in renal impairment.",
+    "Co-trimoxazole adverse effects: rash, hyperkalaemia, bone marrow suppression and Stevens-Johnson syndrome; avoid in folate deficiency and severe liver disease.",
+    "Monitor liver enzymes, creatinine, blood count, hearing and balance throughout treatment."
+   ],
+   "t": [
+    {
+     "a": "Liver function tests",
+     "b": "Detect hepatotoxicity from itraconazole or co-trimoxazole during long courses."
+    },
+    {
+     "a": "Audiometry and serum creatinine",
+     "b": "Identify streptomycin ototoxicity and nephrotoxicity before irreversible damage."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Untreated mycetoma invades bone, causing deformity, loss of function and possible amputation. Long treatment can cause serious drug toxicity.",
+   "b": [
+    "Osteomyelitis and bone destruction lead to foot deformity and limb loss.",
+    "Sinus tracts may become secondarily infected with pyogenic bacteria.",
+    "Extensive fibrosis restricts joint movement and causes permanent disability.",
+    "Itraconazole can cause liver injury and heart failure; stop if jaundice or dyspnoea develops.",
+    "Streptomycin causes irreversible hearing loss and kidney damage; check hearing and renal function.",
+    "Co-trimoxazole may cause severe skin reactions or blood disorders; stop immediately if rash or fever appears.",
+    "Failure of sinuses to close after months of therapy signals resistant disease or wrong organism.",
+    "Rapid enlargement, ulceration or bleeding suggests malignancy and needs urgent biopsy."
+   ],
+   "t": [
+    {
+     "a": "Plain X-ray",
+     "b": "New osteolysis or sequestrum indicates progressive bone disease despite treatment."
+    },
     {
      "a": "MRI",
-     "b": "Shows soft tissue mass and bone erosion"
+     "b": "Shows spread to deep compartments and guides amputation level if needed."
     }
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical diagnosis is based on the triad of swelling, sinuses and grains. Confirmation requires grain microscopy or culture. In low‑resource settings, a simple Gram stain of grains is often used.",
+   "h": "Special groups",
+   "p": "Mycetoma is a chronic granulomatous infection of skin, subcutaneous tissue and bone caused by traumatic inoculation of fungi or actinomycetes, usually through a thorn or splinter injury to the foot. It is not transmitted person-to-person and mainly affects barefoot people in tropical rural areas.",
    "b": [
-    "History of barefoot walking",
-    "Painless swelling",
-    "Multiple sinuses with grains"
+    "Pregnancy: no specific increased risk; avoid teratogenic antifungals and defer non-urgent surgery until after delivery.",
+    "Breastfeeding: continue feeding while choosing drugs known compatible with lactation; monitor infant for effects.",
+    "Newborns and children: common age group; protect feet from thorn injuries and ensure treatment adherence over months.",
+    "Older people: slower healing and higher risk of bone involvement and amputation if presentation is delayed.",
+    "Kidney disease: adjust renally cleared antimicrobials and monitor renal function during long treatment.",
+    "Liver disease: choose hepatically safe drugs and monitor liver enzymes because antifungals can cause hepatotoxicity.",
+    "HIV: immunosuppression may accelerate spread; start antiretroviral therapy and manage mycetoma with standard regimens."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevention focuses on avoiding traumatic inoculation of soil-borne organisms into the skin, especially on the feet. There is no vaccine and no routine screening programme for mycetoma.",
+   "b": [
+    "Primary prevention: wear protective footwear and avoid walking barefoot in endemic thorny areas.",
+    "Secondary prevention: clean wounds promptly and seek early care for painless foot swelling with discharging sinuses.",
+    "Tertiary prevention: complete long antimicrobial courses and physiotherapy to prevent deformity, amputation and recurrence.",
+    "Vaccination: no licensed vaccine exists for eumycetoma or actinomycetoma.",
+    "Screening: no population screening; examine high-risk barefoot workers for early nodules or sinuses.",
+    "Public health: health education on foot protection, wound care and early presentation in endemic communities."
    ],
    "t": [
     {
-     "a": "Gram stain of grains",
-     "b": "Positive for branching filaments = actinomycotic"
+     "a": "Gram stain and culture of grains",
+     "b": "Identifies actinomycetes (bacteria) versus true fungi and guides antibacterial versus antifungal treatment."
     },
     {
-     "a": "Ziehl‑Neelsen stain",
-     "b": "Positive in Nocardia"
+     "a": "Histopathology with grain examination",
+     "b": "Shows sulphur granules and organism morphology to confirm mycetoma and distinguish eumycetoma from actinomycetoma."
     },
     {
-     "a": "Culture on Sabouraud agar",
-     "b": "Growth of Madurella mycetomatis"
+     "a": "Plain radiography",
+     "b": "Detects osteolysis and bone involvement to stage disease and plan surgery."
     }
-   ]
-  },
-  {
-   "h": "Treatment and control",
-   "p": "Actinomycotic mycetoma responds to long‑term antibiotics (e.g., trimethoprim‑sulfamethoxazole, amikacin). Eumycotic mycetoma requires prolonged antifungals (e.g., itraconazole, terbinafine). Surgery is reserved for refractory or extensive disease.",
-   "b": [
-    "Antibiotics for actinomycetes",
-    "Antifungals for eumycetes",
-    "Surgical debridement if medical therapy fails"
-   ],
-   "t": [
-    {
-     "a": "Drug choice",
-     "b": "Use oral agents when possible"
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember the classic triad and the importance of grain microscopy. In low‑resource settings, a simple Gram stain can guide therapy. Bone involvement warrants imaging and may change treatment duration.",
-   "b": [
-    "Triad: swelling, sinuses, grains",
-    "Grain colour indicates organism",
-    "Bone involvement = longer therapy"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly enlarging swelling, systemic symptoms (fever, weight loss), or new neurological deficits"
+  "Rapidly increasing foot swelling",
+  "New fever with a painful swollen foot",
+  "Skin breaking with pus or grain discharge",
+  "Inability to bear weight on the affected foot",
+  "Red streaks spreading up the leg",
+  "Severe pain or foul-smelling discharge"
  ],
  "faq": [
   {
-   "q": "What is the most common site of mycetoma?",
-   "a": "The foot, especially the toes and heel, due to barefoot walking in endemic areas."
+   "q": "What is mycetoma?",
+   "a": "A chronic granulomatous infection of skin, subcutaneous tissue and sometimes bone, caused by traumatic inoculation of fungi or actinomycetes, usually through a thorn or splinter in the foot."
   },
   {
-   "q": "How long does treatment usually last?",
-   "a": "6–12 months for actinomycotic mycetoma; 12–24 months for eumycotic mycetoma, depending on response and bone involvement."
+   "q": "What are the two main types?",
+   "a": "Eumycotic mycetoma is caused by true fungi; actinomycotic mycetoma is caused by actinomycetes, which are bacteria-like organisms."
   },
   {
-   "q": "Can mycetoma be prevented?",
-   "a": "Use footwear, avoid barefoot contact with soil, and treat minor skin injuries promptly."
+   "q": "What are grains?",
+   "a": "Compact colonies of the causative organism discharged through draining sinuses; their colour and texture help distinguish eumycotic from actinomycotic disease."
   }
  ],
  "exam": [
-  "1. A 28‑year‑old farmer presents with a painless swelling of the left foot and multiple sinuses discharging black grains. What is the most likely diagnosis? — Mycetoma; key points: painless swelling, sinuses, black grains, endemic area. 2. Which investigation would best differentiate actinomycotic from eumycotic mycetoma? — Gram stain of grains; actinomycotic grains are Gram‑positive branching filaments. 3. A patient with mycetoma has a new fever and weight loss. What is the "
+  "What is the classic triad of mycetoma? — Painless subcutaneous mass, multiple draining sinuses, and discharge of grains, usually on the foot after minor trauma.",
+  "How does eumycotic mycetoma differ from actinomycotic mycetoma? — Eumycotic is fungal and usually needs long antifungal therapy plus surgery; actinomycotic is bacterial and responds to antibacterial treatment.",
+  "What is the usual entry route? — Traumatic inoculation through the skin, commonly a thorn or splinter injury to the foot in barefoot populations.",
+  "Which tissues are involved? — Skin and subcutaneous tissue, with possible extension to underlying bone causing osteolysis.",
+  "Why is early recognition important? — Untreated disease can destroy bone, cause deformity, and lead to amputation.",
+  "What is the key laboratory feature? — Identification of grains in sinus discharge, with microscopy and culture to distinguish fungus from actinomycete.",
+  "How is actinomycotic mycetoma treated? — Prolonged antibacterial therapy targeted to the identified actinomycete, often combined with surgical debridement.",
+  "How is eumycotic mycetoma treated? — Long-course antifungal therapy guided by species and susceptibility, with surgery for extensive or bone disease.",
+  "When is surgery indicated? — For localised disease, bone involvement, failure of medical therapy, or to obtain diagnostic tissue.",
+  "What conditions can mimic mycetoma? — Chronic abscess, osteomyelitis, tuberculous lymphadenitis, deep fungal infection, and malignant soft-tissue tumour.",
+  "What should be documented on examination? — Site, size, number of nodules or sinuses, presence and colour of grains, bone tenderness, and regional lymph nodes."
  ],
- "related": [],
- "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-08",
+ "mcqs": [
+  {
+   "q": "A barefoot farmer in East Africa has a painless foot swelling with multiple discharging sinuses and black grains. Which organism group most likely causes this presentation?",
+   "o": [
+    "True fungi producing black pigmented grains",
+    "Actinomycetes producing white grains",
+    "Dermatophytes invading keratin only",
+    "Bacillus species causing toxin-mediated swelling",
+    "Gram-negative bacilli forming abscesses"
+   ],
+   "a": 0,
+   "e": "Black grains indicate eumycotic mycetoma due to true fungi such as Madurella. Actinomycotic mycetoma causes actinomycotic grains, usually white or yellow. Dermatophytes remain superficial and do not form discharging sinuses. Bacillus and Gram-negative bacilli do not produce characteristic grains."
+  },
+  {
+   "q": "A patient has a chronic foot swelling with sinuses discharging white grains. Which statement best distinguishes actinomycotic from eumycotic mycetoma?",
+   "o": [
+    "Actinomycotic disease is bacterial and usually responds to antibacterial therapy, whereas eumycotic disease is fungal and requires antifungal treatment",
+    "Both forms are caused by true fungi and require identical long-term antifungal therapy",
+    "Both forms are bacterial and are cured with a short course of penicillin",
+    "Actinomycotic disease is viral and resolves without treatment, whereas eumycotic disease is bacterial",
+    "Actinomycotic disease is caused by dermatophytes and eumycotic disease by protozoa"
+   ],
+   "a": 0,
+   "e": "Actinomycotic mycetoma is caused by actinomycetes, which are bacteria-like organisms, and is managed with antibacterial regimens. Eumycotic mycetoma is caused by true fungi and needs antifungal therapy. They are not both fungal, both bacterial, viral, or dermatophyte/protozoal infections."
+  },
+  {
+   "q": "Which investigation finding best supports the diagnosis of mycetoma in a foot lesion?",
+   "o": [
+    "Microscopy of sinus discharge showing grains surrounded by Splendore-Hoeppli material",
+    "Blood culture growing the organism in most cases",
+    "Plain radiograph showing a pathognomonic periosteal reaction in all patients",
+    "Skin biopsy always demonstrating non-caseating granulomas only",
+    "Positive tuberculin skin test confirming the cause"
+   ],
+   "a": 0,
+   "e": "Grains in sinus discharge with Splendore-Hoeppli material support mycetoma. Blood cultures are usually negative. Radiographs may show osteolysis but are not pathognomonic in every case. Biopsy is not limited to non-caseating granulomas, and tuberculin testing is unrelated."
+  },
+  {
+   "q": "A foot lesion shows multiple sinuses discharging grains and X-ray reveals moth-eaten bone destruction. What complication does the bone change indicate?",
+   "o": [
+    "Local invasion of bone causing osteolysis",
+    "Systemic fungal sepsis with distant abscesses",
+    "Autoimmune bone inflammation unrelated to infection",
+    "Benign bone cyst requiring no treatment",
+    "Metastatic carcinoma involving the foot"
+   ],
+   "a": 0,
+   "e": "Moth-eaten bone destruction indicates osteolysis from local bony invasion by the mycetoma lesion. It does not imply systemic sepsis, autoimmune disease, a benign cyst, or metastatic carcinoma without further evidence."
+  },
+  {
+   "q": "Which clinical feature is most characteristic of mycetoma pedis?",
+   "o": [
+    "Painless subcutaneous foot swelling with multiple discharging sinuses and grains",
+    "Rapidly spreading red foot with high fever and necrotic skin",
+    "Itchy scaling rash between toes with maceration",
+    "Painful blisters on the sole after water exposure",
+    "Ulcerated foot lesion with punched-out edges and absent pulses"
+   ],
+   "a": 0,
+   "e": "Mycetoma classically causes a painless foot swelling, sinuses, and grain discharge. Necrotising infection causes fever and rapid spread. Dermatophyte infection causes itchy scaling. Blisters and punched-out ulcers with vascular signs are different entities."
+  },
+  {
+   "q": "A clinician suspects mycetoma but sees a chronic foot abscess without grains. Which condition is an important non-mycetoma differential?",
+   "o": [
+    "Chronic bacterial abscess",
+    "Superficial dermatophyte infection",
+    "Uncomplicated cellulitis",
+    "Acute gout",
+    "Contact dermatitis"
+   ],
+   "a": 0,
+   "e": "A chronic abscess can resemble mycetoma but lacks grains and sinus discharge. Dermatophyte infection is superficial, cellulitis is acute, gout is joint-related, and contact dermatitis is eczematous, none matching chronic discharging foot disease."
+  },
+  {
+   "q": "A 35-year-old man from a rural area presents with a 2-year history of progressive swelling and multiple discharging sinuses on his foot. Examination reveals multiple 'grains' of pus. Which organism is most likely responsible for this condition?",
+   "o": [
+    "Actinomadura madurae",
+    "Madurella mycetomatis",
+    "Streptomyces somaliensis",
+    "Pseudallescheria boydii",
+    "Nocardia brasiliensis"
+   ],
+   "a": 0,
+   "e": "Actinomycotic mycetoma is caused by bacteria-like Actinomycetes. Actinomadura madurae is a common cause in East Africa. Madurella mycetomatis is a common cause of eumycotic mycetoma. Streptomyces somaliensis is a common cause of actinomycotic mycetoma. Pseudallescheria boydii is a common cause of eumycotic mycetoma. Nocardia brasiliensis is a common cause of actinomycotic mycetoma."
+  },
+  {
+   "q": "A patient with mycetoma is started on sulfonamide therapy. Which of the following is the most common adverse effect of this drug class?",
+   "o": [
+    "Hepatotoxicity",
+    "Nephrotoxicity",
+    "Hemolytic anemia",
+    "Stevens-Johnson syndrome",
+    "Peripheral neuropathy"
+   ],
+   "a": 1,
+   "e": "Sulfonamides are associated with crystalluria and nephrotoxicity. Hepatotoxicity is less common. Hemolytic anemia is a risk in G6PD deficiency. Stevens-Johnson syndrome is a rare severe reaction. Peripheral neuropathy is not a common adverse effect."
+  },
+  {
+   "q": "A 40-year-old man with a 5-year history of mycetoma presents with worsening pain and swelling in his foot. Radiographs show extensive bone destruction. What is the most likely complication of this condition?",
+   "o": [
+    "Lymphangitis",
+    "Osteomyelitis",
+    "Deep vein thrombosis",
+    "Septicemia",
+    "Contracture"
+   ],
+   "a": 1,
+   "e": "Untreated mycetoma can invade bone, causing osteomyelitis. Lymphangitis is a possible complication. Deep vein thrombosis is unrelated. Septicemia is a risk but osteomyelitis is more specific. Contracture is a late complication."
+  },
+  {
+   "q": "A 25-year-old woman with a history of HIV infection presents with a painful, red, and swollen foot. She has no history of trauma. What is the most appropriate initial management?",
+   "o": [
+    "Surgical debridement",
+    "Antifungal therapy",
+    "Broad-spectrum antibiotics",
+    "Observation",
+    "Amputation"
+   ],
+   "a": 2,
+   "e": "In a patient with HIV, a painful, swollen foot with no history of trauma is highly suggestive of cellulitis. Broad-spectrum antibiotics are the first-line treatment. Surgical debridement is for necrotizing infections. Antifungal therapy is for fungal infections. Observation is inappropriate. Amputation is a last resort."
+  },
+  {
+   "q": "A 30-year-old man from a rural area presents with a 1-year history of a slowly enlarging, painless nodule on his foot. There is no discharge. Which of the following is the most likely diagnosis?",
+   "o": [
+    "Eumycotic mycetoma",
+    "Actinomycotic mycetoma",
+    "Deep fungal infection",
+    "Lymphoma",
+    "Squamous cell carcinoma"
+   ],
+   "a": 0,
+   "e": "A painless, slowly enlarging nodule without discharge is more suggestive of eumycotic mycetoma, which is caused by true fungi. Actinomycotic mycetoma typically presents with sinuses and grains. Deep fungal infections are rare. Lymphoma and squamous cell carcinoma are less likely."
+  },
+  {
+   "q": "Which of the following is the most important diagnostic feature of mycetoma?",
+   "o": [
+    "Positive fungal culture",
+    "Presence of grains in pus",
+    "Erythema and warmth",
+    "Elevated ESR",
+    "Radiographic osteolysis"
+   ],
+   "a": 1,
+   "e": "The presence of grains in pus is the hallmark diagnostic feature of mycetoma. Fungal culture is diagnostic but takes time. Erythema and warmth are nonspecific. Elevated ESR is a non-specific inflammatory marker. Radiographic osteolysis is a late finding."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A barefoot farmer in East Africa presents with a painless foot swelling, multiple discharging sinuses, and black grains. Name the likely diagnosis and the two main groups of causative organisms.",
+   "marks": 5,
+   "answer": "Mycetoma (Madura foot). It is caused by true fungi (eumycetoma) or actinomycetes (actinomycetoma). Infection follows traumatic inoculation through the skin, usually of the foot, and grains are discharged through sinuses."
+  },
+  {
+   "q": "Describe the typical clinical features of mycetoma and explain why bone may become involved.",
+   "marks": 5,
+   "answer": "Painless subcutaneous swelling, multiple sinuses, and discharge of coloured grains. Local spread through subcutaneous tissue can invade adjacent bone, causing osteolysis and deformity if untreated."
+  },
+  {
+   "q": "List three key investigations used to confirm mycetoma and identify the organism.",
+   "marks": 5,
+   "answer": "Direct microscopy of grains, culture and species identification, and imaging such as X-ray or MRI to assess bone involvement and disease extent."
+  },
+  {
+   "q": "Outline the principles of management for mycetoma in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Long-term antimicrobial or antifungal therapy guided by organism type, surgical debridement or amputation for extensive or bony disease, wound care, and follow-up to detect recurrence."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss mycetoma under the headings: causes, pathogenesis, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Mycetoma is a chronic granulomatous infection of skin and subcutaneous tissue caused by traumatic inoculation of true fungi or actinomycetes. Eumycetoma is caused by fungi such as Madurella species; actinomycetoma is caused by actinomycetes such as Nocardia or Streptomyces species. Infection is common in barefoot populations in tropical and subtropical regions, especially East Africa, India, and Central and South America. **Pathogenesis (4 marks)** The organism enters through a thorn or splinter injury, usually on the foot. It spreads locally through subcutaneous tissue and provokes a granulomatous reaction. Organisms aggregate into compact colonies called grains, which are discharged through multiple draining sinuses. Untreated disease can extend to deep fascia and bone. **Clinical features (4 marks)** A painless, firm subcutaneous swelling develops, most often on the foot. Multiple sinuses open onto the skin and discharge grains that may be black, white, yellow, or red depending on the organism. Sinuses may heal and recur. Bone invasion causes pain, deformity, and loss of function. **Investigations (4 marks)** Examine discharged grains by microscopy to see fungal hyphae or bacterial filaments. Culture grains to identify the organism. Use X-ray or MRI to detect osteolysis, soft-tissue involvement, and disease extent. Histology may show grains within granulomas. **Management (4 marks)** Treat with prolonged antimicrobial therapy for actinomycetoma or antifungal therapy for eumycetoma, guided by culture and local guidelines. Surgical debridement removes extensive disease; amputation may be needed for severe bone involvement. Provide wound care and monitor for relapse. **Complications (4 marks)** Complications include chronic draining sinuses, secondary bacterial infection, lymphoedema, bone destruction, deformity, amputation, and significant disability. Recurrence is common after incomplete treatment."
+  }
+ ],
+ "related": [
+  "Eumycetoma",
+  "Actinomycetoma",
+  "Subcutaneous mycoses",
+  "Osteomyelitis",
+  "Chronic abscess",
+  "Granulomatous skin disease",
+  "Antifungal therapy",
+  "Surgical debridement"
+ ],
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

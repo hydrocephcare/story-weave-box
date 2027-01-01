@@ -64,6 +64,7 @@ import PurchaseResume from "@/components/PurchaseResume";
 import { Loader2 } from "lucide-react";
 import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import LearnerProfileGate from "@/components/LearnerProfileGate";
+import PlanRoute from "@/components/PlanRoute";
 import { HealthFooter, HealthHeader } from "@/components/health/HealthFrame";
 import { CoursesFooter, CoursesHeader } from "@/components/CoursesFrame";
 import { NextFooter, NextHeader } from "@/components/next/NextFrame";
@@ -323,12 +324,12 @@ const AnimatedRoutes = () => {
             <Route path="/year-2-library" element={<LegacyLibraryRedirect slug="year-2" />} />
             <Route path="/year-3-library" element={<LegacyLibraryRedirect slug="year-3" />} />
             <Route path="/year-4-library" element={<LegacyLibraryRedirect slug="year-4" />} />
-            <Route path="/course-outlines" element={<RailLayout><CourseOutlines /></RailLayout>} />
+            <Route path="/course-outlines" element={<PlanRoute to="/topics"><RailLayout><CourseOutlines /></RailLayout></PlanRoute>} />
             <Route path="/timetable/:year" element={<StudentRoute what="The timetable"><RailLayout><YearTimetable /></RailLayout></StudentRoute>} />
             <Route path="/timetable" element={<Navigate to="/timetable/year-1" replace />} />
-            <Route path="/course-outlines/:dept" element={<RailLayout><CourseOutlines /></RailLayout>} />
-            <Route path="/year/:yearNumber" element={<RailLayout><YearHub /></RailLayout>} />
-            <Route path="/year/:yearNumber/unit/:unitSlug" element={<UnitPage />} />
+            <Route path="/course-outlines/:dept" element={<PlanRoute to="/topics"><RailLayout><CourseOutlines /></RailLayout></PlanRoute>} />
+            <Route path="/year/:yearNumber" element={<PlanRoute to="/blog"><RailLayout><YearHub /></RailLayout></PlanRoute>} />
+            <Route path="/year/:yearNumber/unit/:unitSlug" element={<PlanRoute to="/blog"><UnitPage /></PlanRoute>} />
             <Route path="/my-revision" element={<Navigate to="/dashboard" replace />} />
             <Route path="/performance" element={<SignedInRoute><MyPerformance /></SignedInRoute>} />
             <Route path="/mistakes" element={<SignedInRoute><MyMistakes /></SignedInRoute>} />
