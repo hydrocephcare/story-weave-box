@@ -5,7 +5,10 @@ const STANDING = /\b(search registers?|registers? of|indexing|licen[sc]e|licensi
 /** Every year in the words is over. */
 export const past = (text, year = new Date().getFullYear()) => { const y = [...String(text).matchAll(/\b20[12]\d\b/g)].map((m) => Number(m[0])); return y.length > 0 && Math.max(...y) < year; };
 const plain = (s) => String(s ?? "").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#0?39;|&#8217;|&rsquo;/g, "'").replace(/&nbsp;|&#160;/g, " ").replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ").trim();
-const HEALTH = /\b(health|medic|nurs|pharma|clinic|hospital|disease|biomed|epidemi|cancer|surg|doctor|dent(?:al|ist)|laborator|nutrition|physio|radiolog|midwi|malaria|hiv|tubercul|vaccin|mental|life sciences?|biolog|bioethic|genom|patient|who\b|one health)/i;
+const HEALTH = /\b(health|medic|nurs|pharma|clinic|hospital|disease|biomed|epidemi|cancer|surg|doctor|dent(?:al|ist)|laborator|nutrition|physio|radiolog|midwi|malaria|hiv|tubercul|vaccin|mental|life sciences?|biolog|bioethic|genom|patient|who\b|one health|obstet|gyna?ecolog|paediatr|pediatr|anaesth|anesth|ophthalm|psychiat|orthop|cardio|oncolog|scientific congress|scientific conference)/i;
+/** Words of something that is open now, and words of a story about something that already happened. */
+const OPEN = /\b(call for (?:abstracts?|applications?|papers|proposals|nominations|entries|submissions)|apply (?:now|by|for|to)|applications? (?:are |is |now )*open|(?:registration|abstract submission) (?:is |now )*open|deadline|vacanc(?:y|ies)|early.?bird|fully.funded)\b/i;
+const STORY = /^why\b|\b(sensiti[sz]es|commissions|puts|spotlight|celebrates?|launche[sd]|urges?|concludes?|graduates \d+|trains \d+|partners? call|calls (?:on|for) (?!abstracts?|applications?|papers|proposals|nominations|entries|submissions)|calls? for action|belongs|signs?|donates?|media release|dates to be confirmed|gets new|hands over|marks|joins)\b/i;
 const CALL = /\b(call|appl(?:y|ication)|conference|congress|symposium|summit|hackathon|scholarship|fellowship|bursar|internship|vacanc|locum|recruit|competition|essay|award|prize|grant|exchange|elective|workshop|training|course|webinar|abstract|registration|register|volunteer|camp\b|outreach|event|studentship|mentorship)/i;
 const FOR_ALL = /\b(students?|undergraduate|youth|young|women|graduates?|masters?|ph\.?d|scholarships?|fully.funded|ai\b|artificial intelligence|climate|leadership|research)/i;
 const NOT = /\b(winners?|awarded|congratulat|results|shortlist|tender|supply of|procurement|obituar|how to (?:write|get)|best \d+|top \d+|\d+ (?:best|top|fully)|closed|past papers|admission list|fee structure|timetable|login|privacy|cookie|architect|agricultur|journalis|film|music|fashion|football|oil and gas|petroleum|accounting|law students)\b/i;
@@ -30,7 +33,9 @@ export function worth(i) {
   if (i.official) n += 14;
   if (i.country === "KE" || /\bkenya|nairobi|east africa/i.test(t)) n += 22; else if (/\bafrica/i.test(t)) n += 8;
   if (FOR_ALL.test(i.title)) n += 10;
-  if (/20(?:27|28)/.test(i.title)) n += 4;
+  if (i.title.includes(String(new Date().getFullYear())) || i.title.includes(String(new Date().getFullYear() + 1))) n += 16;
+  if (OPEN.test(t)) n += 22;
+  if (STORY.test(i.title)) n -= 45;
   return n;
 }
 /** What to read now, most useful first, at most `most` in all and three from one site, so that one busy site never fills the day. */
