@@ -1,6 +1,7 @@
 // What a search engine, or a program that opens a page for a reader, is given for each OmpathPulse page. The words are the same as on the page.
-import { COURSES, KINDS, LIST_SLUGS, TOPICS, arrange, coursesText, dateRange, inList, isOpen, isoDay, levelsText, listAt, longDate, nextStep, openToText, pathOf } from "./rules.js";
+import { COURSES, KINDS, LIST_SLUGS, TOPICS, arrange, coursesText, dateRange, inList, isOpen, isoDay, levelsText, listAt, longDate, nextStep, openTo, openToText, pathOf } from "./rules.js";
 import { comingDays } from "./days.js";
+import { comingBack, lastTime } from "./yearly.js";
 import { GROUPS } from "./groups.js";
 import { countryOf } from "../health/countries.js";
 
@@ -45,7 +46,7 @@ export function serverPage(path, list, today = isoDay(), groups = []) {
   const open = list.filter((o) => isOpen(o, today));
   if (path === "/pulse") {
     const { home, away } = arrange(open, { country: "KE" }, today);
-    return page(FIXED[path], `<h1>Opportunities and events for health students and graduates</h1><p>${html(FIXED[path].description)}</p><h2>In Kenya</h2><ul>${home.map((o) => line(o, today)).join("")}</ul><h2>Abroad and online</h2><ul>${away.map((o) => line(o, today)).join("")}</ul><h2>World health days coming up</h2><ul>${comingDays(today, 6).map((d) => `<li>${longDate(d.on)}: ${html(d.name)}. ${html(d.about)}</li>`).join("")}</ul><h2>Browse</h2>${lists}`, { schema: { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", name: "OmpathPulse", alternateName: "Ompath Pulse", url: `${NEXT}/` }, { "@type": "ItemList", itemListElement: [...home, ...away].slice(0, 30).map((o, i) => ({ "@type": "ListItem", position: i + 1, url: siteAddress(pathOf(o)), name: o.title })) }] } });
+    return page(FIXED[path], `<h1>Opportunities and events for health students and graduates</h1><p>${html(FIXED[path].description)}</p><h2>In Kenya</h2><ul>${home.map((o) => line(o, today)).join("")}</ul><h2>Abroad and online</h2><ul>${away.map((o) => line(o, today)).join("")}</ul><h2>Not open yet, but they come every year</h2><ul>${comingBack(openTo, "KE", today, open).map((y) => `<li><a href="${html(y.url)}">${html(y.name)}</a>. ${html(y.who)} ${html(lastTime(y))}</li>`).join("")}</ul><h2>World health days coming up</h2><ul>${comingDays(today, 6).map((d) => `<li>${longDate(d.on)}: ${html(d.name)}. ${html(d.about)}</li>`).join("")}</ul><h2>Browse</h2>${lists}`, { schema: { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", name: "OmpathPulse", alternateName: "Ompath Pulse", url: `${NEXT}/` }, { "@type": "ItemList", itemListElement: [...home, ...away].slice(0, 30).map((o, i) => ({ "@type": "ListItem", position: i + 1, url: siteAddress(pathOf(o)), name: o.title })) }] } });
   }
   if (path === "/health-days") return page(FIXED[path], `<h1>World health days</h1><ul>${comingDays(today).map((d) => `<li id="${d.id}"><strong>${longDate(d.on)}: ${html(d.name)}</strong>. ${html(d.about)} <a href="${html(d.url)}">${html(d.by)}</a></li>`).join("")}</ul>${lists}`);
   if (path === "/health-groups") return page(FIXED[path], `<h1>Associations for health students and graduates</h1>${[...GROUPS, ...groups].map((g) => `<h2>${html(g.name)}</h2><p>${html(g.about)}${g.who ? ` Who can join: ${html(g.who)}.` : ""}${g.cost ? ` Cost: ${html(g.cost)}.` : ""} <a href="${html(g.url)}">Join</a></p>`).join("")}${lists}`);

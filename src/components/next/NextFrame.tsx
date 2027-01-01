@@ -44,7 +44,7 @@ export function NextFooter() {
           <div className={col}><p className={head}>Find</p>{KINDS.slice(0, 5).map((k) => <p key={k.id}><Link to={`/opportunities/${k.slug}`} className={link}>{k.many}</Link></p>)}</div>
           <div className={col}><p className={head}>More</p>{KINDS.slice(5).map((k) => <p key={k.id}><Link to={`/opportunities/${k.slug}`} className={link}>{k.many}</Link></p>)}</div>
           <div className={col}><p className={head}>Take part</p><p><Link to="/health-days" className={link}>World health days</Link></p><p><Link to="/health-groups" className={link}>Groups to join</Link></p><p><Link to="/add-opportunity" className={link}>Add an opportunity</Link></p></div>
-          <div className={col}><p className={head}>Ompath</p><p><a href={studySite} className={link}>OmpathStudy</a></p><p><Link to="/health" className={link}>OmpathHealth</Link></p><p><Link to="/courses" className={link}>OmpathCampus</Link></p><p><Link to="/news" className={link}>Health news</Link></p><p><Link to="/privacy" className={link}>Privacy and terms</Link></p></div>
+          <div className={col}><p className={head}>Ompath</p><p><a href={studySite} className={link}>OmpathStudy</a></p><p><Link to="/health" className={link}>OmpathHealth</Link></p><p><Link to="/courses" className={link}>OmpathAcademy</Link></p><p><Link to="/news" className={link}>Health news</Link></p><p><Link to="/privacy" className={link}>Privacy and terms</Link></p></div>
         </div>
         <p className="mt-10 text-[0.875rem] text-white/55">{"\u00a9"} {new Date().getFullYear()} OmpathStudy</p>
       </div>

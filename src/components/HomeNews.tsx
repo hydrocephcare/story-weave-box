@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import { pictureAt } from "@/components/news/NewsCard";
+import { useCountry } from "@/health/country";
+import { forReader, nearness } from "@/lib/forReader.js";
 import { labelOf, newsAge, newsPath, useNews, type News } from "@/lib/news";
 import { cn } from "@/lib/utils";
 
@@ -15,7 +17,9 @@ const calm = () => typeof window.matchMedia === "function" && window.matchMedia(
 
 /** Current health news as large pictures that slide past. It waits while the reader points at it, and stops for good when a button is used. */
 export default function HomeNews() {
-  const news = useNews(60), slides = slidesOf(news ?? []);
+  const news = useNews(60), here = useCountry().name;
+  // the reader's own country opens the row, then what matters anywhere
+  const slides = slidesOf(((list: News[]) => [...list.filter((n) => nearness(n, here) === 0).slice(0, 3), ...list.filter((n) => nearness(n, here) > 0), ...list.filter((n) => nearness(n, here) === 0).slice(3)])(forReader(news ?? [], here) as News[]));
   const [at, setAt] = useState(0), [playing, setPlaying] = useState(() => !calm()), [held, setHeld] = useState(false);
   const from = useRef<number | null>(null), n = slides.length;
   useEffect(() => { if (!playing || held || n < 2) return; const t = window.setTimeout(() => setAt((i) => (i + 1) % n), SHOWN); return () => window.clearTimeout(t); }, [playing, held, n, at]);

@@ -10,7 +10,8 @@ import { calendarFeed, change, toggleTopic, useMe, useOpen, useWho, type Opportu
 import { comingDays } from "@/next/days.js";
 import { GROUPS } from "@/next/groups.js";
 import { FIXED } from "@/next/pages.js";
-import { TOPICS, arrange, countrySlug, fits, isoDay, matches, shortDate } from "@/next/rules.js";
+import { comingBack, lastTime } from "@/next/yearly.js";
+import { TOPICS, arrange, countrySlug, fits, googleCalendar, isoDay, kindOf, matches, openTo, shortDate } from "@/next/rules.js";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
@@ -33,6 +34,7 @@ export default function NextHome() {
   const home = shown.home as Opportunity[], away = shown.away as Opportunity[], others = (list?.length ?? 0) - mine.length, saved = (list ?? []).filter((o) => me.saved.includes(o.slug));
   const filtered = Boolean(kind || topic || q || free || week), clear = () => { setKind(""); setTopic(""); setQ(""); setFree(false); setWeek(""); };
   const fresh = (list ?? []).filter(isNew), days = comingDays(today, 5), groups = [...GROUPS.filter((g) => g.country === country.id), ...GROUPS.filter((g) => !g.country)].slice(0, 4), stories = (news ?? []).filter((n) => CAREER.test(n.title)).slice(0, 3);
+  const yearly = useMemo(() => (list ? comingBack(openTo, country.id, today, list) : []).filter((y) => !me.course || y.kind !== "course").slice(0, 8), [list, country.id, today, me.course]);
   const chip = (on: boolean) => cn("h-10 shrink-0 whitespace-nowrap rounded-full px-4 text-[0.9375rem] font-semibold transition-colors", on ? "bg-foreground text-background" : "bg-foreground/[0.06] hover:bg-foreground/[0.12]");
 
   return (
@@ -63,6 +65,21 @@ export default function NextHome() {
         {!all && !filtered && (home.length > 6 || away.length > 9) && <button type="button" onClick={() => setAll(true)} className="mt-10 inline-flex h-12 items-center rounded-full bg-foreground px-7 text-base font-bold text-background">Show all {mine.length}</button>}
         {others > 0 && list && !failed && <p className="mt-8 text-base text-foreground/70">{others} more {others === 1 ? "is" : "are"} open to other levels, courses or countries. Change the sentence at the top to see {others === 1 ? "it" : "them"}.</p>}
       </section>
+
+      {yearly.length > 2 && !filtered && <section className={cn(wrap, "pt-16 sm:pt-20")} aria-labelledby="yearly">
+        <h2 id="yearly" className={H2}>Not open yet, but they come every year</h2>
+        <p className="mt-2 max-w-2xl text-[1.0625rem] leading-relaxed text-foreground/75">Get your papers ready early. The month is when it opened last time. The organiser sets the new date.</p>
+        <ol className="mt-6 grid gap-x-12 border-t hx-line lg:grid-cols-2">{yearly.map((y) => (
+          <li key={y.id} className="flex gap-5 border-b hx-line py-5">
+            <span className="w-14 shrink-0"><span className="hx block text-[1.35rem] leading-none text-primary">{new Date(`${y.next}T00:00:00Z`).toLocaleDateString("en-GB", { month: "short", timeZone: "UTC" })}</span><span className="mt-1 block text-[0.875rem] text-foreground/60">{y.next.slice(0, 4)}</span></span>
+            <span className="min-w-0 flex-1">
+              <a href={y.url} target="_blank" rel="noopener noreferrer" className="hx text-[1.125rem] leading-snug hover:underline underline-offset-4">{y.name}</a>
+              <span className="mt-1 block text-base leading-relaxed text-foreground/75">{y.who}</span>
+              <span className="mt-1 block text-[0.9375rem] text-foreground/60">{kindOf(y.kind).one}. {lastTime(y)}</span>
+              <a href={googleCalendar({ title: `Check if ${y.name} is open`, from: y.next, to: y.next, text: `${lastTime(y)} Official page: ${y.url}`, url: y.url, place: "" })} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex min-h-[2.75rem] items-center gap-1.5 text-[0.9375rem] font-bold text-primary"><CalendarPlus className="h-4 w-4" aria-hidden />Remind me</a>
+            </span>
+          </li>))}</ol>
+      </section>}
 
       <section id="saved" className={cn(wrap, "scroll-mt-20 pt-16 sm:pt-20")}>
         <div className="grid gap-x-14 gap-y-8 rounded-[1.75rem] hx-soft px-6 py-8 sm:px-10 sm:py-10 lg:grid-cols-2">

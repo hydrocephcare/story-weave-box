@@ -10,6 +10,7 @@ import { useCountry } from "@/health/country";
 import { TOGETHER_LIST } from "@/health/signPages.js";
 import { HEALTH_PAGES } from "@/health/pages.js";
 import { whereTo } from "@/lib/healthFind";
+import { forReader } from "@/lib/forReader.js";
 import { QUESTIONS_CATEGORY, isFrom, labelOf, newsAge, newsPath, useNews, type News } from "@/lib/news";
 import { PAGE_META } from "@/lib/pageMeta";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
@@ -38,7 +39,7 @@ export default function HealthHub() {
   useEffect(() => { const m = PAGE_META["/health"]; updateMetaTags({ title: m.title, description: m.description, url: `${SITE_URL}/health`, type: "website" }); }, []);
   const ask = (t: string) => { const w = whereTo(t, answers ?? []); go(w.to, { state: w.state }); };
   // the reader's own country first, then the rest of the world; guides are not news
-  const list = useMemo(() => { const all = (news ?? []).filter((n) => ["kenya", "africa", "world"].includes(n.info.section)), own = c.name ? all.filter((n) => isFrom(n, c.name)).slice(0, 2) : []; return [...own, ...all.filter((n) => !own.includes(n))]; }, [news, c.name]), [lead, ...rest] = list;
+  const list = useMemo(() => { const all = forReader((news ?? []).filter((n) => ["kenya", "africa", "world"].includes(n.info.section)), c.name) as News[], own = c.name ? all.filter((n) => isFrom(n, c.name)).slice(0, 2) : []; return [...own, ...all.filter((n) => !own.includes(n))]; }, [news, c.name]), [lead, ...rest] = list;
   return (
     <div className="site-health">
       <div className={cn(wrap, "grid grid-cols-2 gap-3 pt-3 sm:gap-4 sm:pt-6 lg:grid-cols-12")}>
