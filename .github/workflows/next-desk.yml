@@ -4,12 +4,14 @@ on:
     # Twice a day, between the hours of the jobs that write articles.
     - cron: "10 4 * * *"
     - cron: "40 13 * * *"
+    # What readers sent is looked at every two hours. Nothing is read when nobody sent anything.
+    - cron: "35 1-23/2 * * *"
   workflow_dispatch:
     inputs:
       what:
         description: What to do
         type: choice
-        options: [run, look, launch]
+        options: [run, sent, look, launch]
         default: run
 permissions:
   actions: read
@@ -28,12 +30,12 @@ jobs:
         with:
           node-version: 22
       - name: Wait for other jobs that write
-        if: inputs.what != 'look' && inputs.what != 'launch'
+        if: inputs.what != 'look' && inputs.what != 'launch' && inputs.what != 'sent' && github.event.schedule != '35 1-23/2 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/workflows/wait-turn.mjs --most=20
       - name: Read the sites, check and publish
-        run: node scripts/next/desk.mjs ${{ inputs.what == 'look' && '--look' || inputs.what == 'launch' && '--launch' || '' }}
+        run: node scripts/next/desk.mjs ${{ inputs.what == 'look' && '--look' || inputs.what == 'launch' && '--launch' || (inputs.what == 'sent' || github.event.schedule == '35 1-23/2 * * *') && '--sent' || '' }}
       - name: Tell search engines about new pages
         if: success() && inputs.what != 'look'
         continue-on-error: true

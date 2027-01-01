@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
+import AdminGroups from "@/components/next/AdminGroups";
 import { KINDS } from "@/next/rules.js";
 
 type Row = { id: string; slug: string; title: string; kind: string; organiser: string; summary: string; apply_url: string; closes_on: string | null; starts_on: string | null; place: string; note: string; created_at: string };
@@ -35,6 +36,7 @@ export default function AdminOpportunities() {
         <p className="mt-2 text-sm text-muted-foreground">{r.note}. The first 220 letters of the text are shown to readers.</p>
         <div className="mt-4 flex gap-3">{/^https?:/.test(r.apply_url) && <a href={r.apply_url} target="_blank" rel="noopener noreferrer" className="inline-flex h-10 items-center rounded-lg bg-muted px-4 text-sm font-bold">Open the link</a>}<button type="button" onClick={() => decide(r, "published")} className="h-10 rounded-lg bg-primary px-5 text-sm font-bold text-primary-foreground">Publish</button><button type="button" onClick={() => decide(r, "rejected")} className="h-10 rounded-lg bg-muted px-5 text-sm font-bold">Remove</button></div>
       </li>)}</ul>
+      <AdminGroups />
     </div>
   );
 }

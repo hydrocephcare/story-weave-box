@@ -14,4 +14,14 @@ export async function published(env, waitUntil) {
   if (saved && waitUntil && age < 86_400) { waitUntil(read().catch(() => undefined)); return saved.json(); }
   try { return await read(); } catch (e) { if (saved) return saved.json(); throw e; }
 }
+const GROUPS_KEY = "https://next-data.ompathstudy.invalid/groups-v1";
+/** Groups that readers sent and that were checked. */
+export async function groupsSent(env, waitUntil) {
+  const cache = globalThis.caches?.default, saved = await cache?.match(new Request(GROUPS_KEY)).catch(() => undefined);
+  if (saved && Date.now() - Number(saved.headers.get("x-at") || 0) < FRESH * 1000) return saved.json();
+  const rows = await nextDb(env).query("SELECT slug, name, about, platform, url, country, who, courses FROM public.health_groups WHERE status = 'published' ORDER BY created_at DESC LIMIT 300");
+  const put = cache?.put(new Request(GROUPS_KEY), new Response(JSON.stringify(rows), { headers: { "content-type": "application/json", "cache-control": "public, max-age=86400", "x-at": String(Date.now()) } })).catch(() => undefined);
+  if (put && waitUntil) waitUntil(put);
+  return rows;
+}
 export const linkKey = (url) => { try { const u = new URL(url); return `${u.hostname.replace(/^www\./, "")}${u.pathname.replace(/\/+$/, "")}${/[?&](id|p|application_form)=/.test(u.search) ? u.search : ""}`.toLowerCase(); } catch { return ""; } };
