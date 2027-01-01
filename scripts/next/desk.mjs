@@ -10,7 +10,7 @@ import { stage } from "../workflows/outcome.mjs";
 import { dayInText } from "../../api/_lib/nextDesk.js";
 import { isOpen } from "../../src/next/rules.js";
 
-const look = process.argv.includes("--look"), MOST = Number(process.env.NEXT_PER_RUN || 14), DAY = 86_400_000;
+const look = process.argv.includes("--look"), MOST = Number(process.env.NEXT_PER_RUN || 22), DAY = 86_400_000;
 const AGENT = { "User-Agent": "Mozilla/5.0 (compatible; OmpathPulse/1.0; +https://pulse.ompathstudy.com)", Accept: "text/html,application/rss+xml,application/xml;q=0.9,*/*;q=0.5" };
 const get = async (url) => { const r = await fetch(url, { headers: AGENT, redirect: "follow", signal: AbortSignal.timeout(20_000) }); if (!r.ok) throw new Error(`HTTP ${r.status}`); if (/pdf|image|octet/.test(r.headers.get("content-type") || "")) throw new Error("not a page"); return (await r.text()).slice(0, 1_500_000); };
 const note = (line) => { console.log(line); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, line + "\n"); };
