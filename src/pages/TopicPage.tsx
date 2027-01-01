@@ -20,6 +20,7 @@ import NoteComments from "@/components/NoteComments";
 import { cleanTitle } from "@/components/NoteRow";
 import RelatedReading, { type Related } from "@/components/RelatedReading";
 import ReadingDone from "@/components/ReadingDone";
+import TopicVersus from "@/components/topics/TopicVersus";
 import TopicPractice, { sortWritten, topicEssays, topicMcqs, type PracticeEssay, type PracticeMcq } from "@/components/TopicPractice";
 import OutlineLine from "@/components/OutlineLine";
 import { Link, Navigate, useParams } from "react-router-dom";
@@ -277,6 +278,7 @@ export default function TopicPage() {
 
   const summary = useMemo(() => {
     if (page?.summary) return page.summary;
+    if (topic?.vs) { const first = topic.vs.rows[0]; return `${topic.vs.a.n}: ${first.a[0].replace(/[.]$/, "")}. ${topic.vs.b.n}: ${first.b[0].replace(/[.]$/, "")}.`; }
     const own = topic?.sec?.[0]?.b?.[0];
     if (own && own.length >= 60) return own;
     const line = topic?.lead?.t ?? "";
@@ -349,6 +351,7 @@ export default function TopicPage() {
   ];
   const toc = [
     ...aiSections.map((s) => ({ id: anchor(s.h), t: s.h })),
+    ...(!aiSections.length && topic?.vs ? [{ id: "compare", t: "Side by side" }] : []),
     ...(topic?.sec?.length ? [{ id: "notes-say", t: "In our notes" }] : []),
     ...(practice.length ? [{ id: "mcqs", t: "MCQs" }] : []),
     ...(sorted.essays.length ? [{ id: "essays", t: "Essay questions" }] : []),
@@ -439,9 +442,11 @@ export default function TopicPage() {
           <Contents items={toc} className="mb-10" />
           <div className="topic-content-start space-y-4">
             {writing && !coming && <Writing slug={slug} name={name} />}
-            {!writing && !page && <Suspense fallback={null}><TopicStart slug={slug} name={name} /></Suspense>}
+            {!page && topic?.vs && <TopicVersus vs={topic.vs} />}
+            {!writing && !page && !topic?.vs && <Suspense fallback={null}><TopicStart slug={slug} name={name} /></Suspense>}
+            {!writing && !page && !topic?.vs && !topic?.sec?.length && <><NotesAbout name={name} /><LibrarySearchHits query={name} /></>}
             {coming && <p role="note" className="border-b border-border pb-4 text-base text-muted-foreground">Check doses and treatment with your textbook or national guideline before you use them.</p>}
-            {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !topic?.sec?.length && (
+            {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !topic?.sec?.length && !topic?.vs && (
               <div className="py-6">
                 <p className="font-serif text-2xl font-bold">Open the full notes</p>
                 <p className="mt-1 text-[16px] text-muted-foreground">Everything on {name}, from the basics to treatment.</p>

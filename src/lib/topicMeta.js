@@ -35,6 +35,7 @@ export function topicWords(topic) {
   for (const s of t.sec ?? []) text.push(s.h, ...(s.b ?? []));
   for (const s of (t.snip ?? []).slice(0, 6)) text.push(s.t);
   for (const q of (t.qs ?? []).slice(0, 6)) text.push(q.q, ...(q.o ?? []), q.e);
+  for (const r of t.vs?.rows ?? []) text.push(r.h, ...r.a, ...r.b);
   if (t.ai) {
     text.push(t.ai.summary, ...(t.ai.exam ?? []));
     for (const s of t.ai.sections ?? []) text.push(s.h, s.p, ...(s.b ?? []), ...(s.t ?? []).flatMap((r) => [r.a, r.b]));

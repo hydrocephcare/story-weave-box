@@ -32,7 +32,16 @@ async function open(url) {
 if (process.argv.includes("--launch")) { note(`Added ${(await maintenanceRequest("next-launch")).added} checked by hand.`); process.exit(0); }
 const { rows = [] } = await maintenanceRequest("next-known").catch((e) => { if (look) { note(`Known list: ${e.message}`); return {}; } throw e; });
 const used = new Set(rows.map((r) => r.picture).filter(Boolean)), items = [];
-const results = await Promise.all(SOURCES.map(async (s) => { try { return [s, await read(s)]; } catch (e) { return [s, [], String(e.message).slice(0, 60)]; } }));
+// six at a time, and once more for one that did not answer: all at once, the last ones were never reached
+const results = Array(SOURCES.length); let at = 0;
+await Promise.all(Array.from({ length: 6 }, async () => {
+  while (at < SOURCES.length) {
+    const i = at++, s = SOURCES[i];
+    for (let go = 0; go < 2; go++) {
+      try { results[i] = [s, await read(s)]; break; } catch (e) { results[i] = [s, [], String(e.cause?.code || e.message).slice(0, 60)]; if (/HTTP 4/.test(e.message)) break; await new Promise((r) => setTimeout(r, 2500)); }
+    }
+  }
+}));
 for (const [s, list, error] of results) { items.push(...list); if (look || !list.length) note(`- ${s.name}: ${list.length ? `${list.length} read` : error || "nothing found"}${look && list[0] ? `, first: ${list[0].title.slice(0, 80)}` : ""}`); }
 note(`${results.filter(([, l]) => l.length).length} of ${SOURCES.length} sites gave ${items.length} items. ${rows.filter((r) => r.status === "published").length} are published.`);
 const jobs = choose(items, rows.flatMap((r) => [r.link_key]).filter(Boolean), { most: look ? 40 : MOST });

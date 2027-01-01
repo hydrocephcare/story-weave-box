@@ -1,3 +1,4 @@
+import EssayAnswer from "@/components/EssayAnswer";
 import { useState, useEffect } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
 import { Loader2, ChevronLeft, ChevronRight } from "lucide-react";
@@ -79,7 +80,7 @@ function WrittenPracticeSection({
           {revealed && (
             <div className="mt-5 border-l-4 border-primary bg-primary/5 py-4 pl-5 pr-4">
               <p className="mb-2 font-bold text-primary">Model answer</p>
-              {question.answer?.trim() ? <PaperBody text={question.answer} onClick={() => {}} /> : <p className="text-muted-foreground">No model answer has been written for this question yet.</p>}
+              {question.answer?.trim() ? (/!\[|<(?:img|table)|^\s*\|/m.test(question.answer) ? <PaperBody text={question.answer} onClick={() => {}} /> : <EssayAnswer text={question.answer} />) : <p className="text-muted-foreground">No model answer has been written for this question yet.</p>}
             </div>
           )}
           <div className="mt-6 flex flex-wrap items-center gap-3">

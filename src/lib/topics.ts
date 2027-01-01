@@ -56,10 +56,13 @@ export interface DeepNotes {
   cases?: { v: string; qs: { q: string; a: string }[] }[];
   mistakes?: string[]; model?: string; generatedAt?: string; checked?: string;
 }
+export interface TopicVersus { a: { s: string; n: string; p: string }; b: { s: string; n: string; p: string }; rows: { h: string; a: string[]; b: string[] }[] }
 export interface Topic {
   s: string; n: string; c: string; y: number[]; a: string[]; docs: number;
   lead: TopicSnippet | null; sec?: { h: string; b: string[]; u: string; s: string }[]; src: TopicSource[]; sets: TopicSet[]; snip: TopicSnippet[]; imgs: TopicImage[]; qs: TopicQuestion[]; es: TopicEssay[];
   rel: { s: string; n: string }[];
+  /** "A versus B": the two pages side by side */
+  vs?: TopicVersus;
   rx: { id: string; name: string; first: string[] } | null;
   ai: AiPage | null;
 }

@@ -8,6 +8,7 @@
 //   3. For each topic it collects: the notes about it, the sentences that define it, images, practice questions with answers, related topics.
 //   4. It writes public/topics/<slug>.json (one per topic), public/topics/index.json and public/topics/aliases.json.
 import { tidyTopics } from "./tidy-topics.mjs";
+import { readFair, withFair } from "../questions/fair-topics.mjs";
 import { cleanExplanation, soundQuestion, stemKey } from "../../src/lib/mcqQuality.js";
 import { isJunkTopic, topicWords } from "../../src/lib/topicMeta.js";
 import fs from "fs";
@@ -77,6 +78,7 @@ const ALLOW_DIGIT = /^(b\d+|hiv\d?|covid19|il\d+|h\d|tnf|p53|type|ii|iii|iv)$/;
 const isGenericOnly = (toks) => toks.every((t) => GENERIC_TOKENS.has(t));
 function addCand(raw, docId, where, extra = {}) {
   let name = extra.seed ? raw.trim() : clean(raw).replace(STRIP_TITLE, " ").replace(/\s+/g, " ").replace(/^[-—–:;,.&\s]+|[-—–:;,.&\s]+$/g, "").trim();
+  if (!extra.seed) name = name.replace(/^\(?\d{1,2}[.)]?\s+(?=[A-Za-z]{3})/, ""); // "5. Adenomyosis ..." is a place in a list, not part of the name
   if (!extra.seed) for (let i = 0; i < 2; i++) name = name.replace(LEAD, "");
   if (!extra.seed) name = name.replace(/\([^)]*\)/g, " ").replace(/\s+/g, " ").trim();
   if (!extra.seed && /^(he|she|they|their|them|bind|binds|has|have|is|are|was|were|it|this|that|these|those|how|what|why|when|which|who|from|between|during|after|before|using|use|with|without|white|black|red tall|due to|design|year|junior|dynamic|sem)\b/i.test(name)) return;
@@ -321,6 +323,7 @@ const readyAi = (p) => {
 };
 const publishedPages = new Map((await loadPublishedTopicPages()).map((r) => [r.slug, r]));
 console.log("published topic pages from the database:", publishedPages.size);
+const fair = readFair(); // better options for questions that could be guessed
 const index = [];
 const aliasMap = {};
 const SCORE_NOTE = (e) => (e.inTitle ? 100 : 0) + e.n;
@@ -351,7 +354,7 @@ topics.forEach((t, i) => {
     sec: sections.get(t.slug).sort((a, b) => a.rank - b.rank || b.len - a.len).slice(0, 4).map((x) => ({ h: x.h, b: x.b, u: x.u, s: x.s })),
     src: sources, sets, snip, imgs, qs, es, rel,
     rx: cond ? { id: cond.id, name: cond.name, first: cond.first.slice(0, 3) } : null,
-    ai: ai ? { ...ai, reviewed: Boolean(ai.reviewed) } : null,
+    ai: ai ? { ...ai, ...(ai.mcqs ? { mcqs: withFair(ai.mcqs, fair) } : {}), reviewed: Boolean(ai.reviewed) } : null,
   };
   fs.writeFileSync(path.join(OUT, `${t.slug}.json`), JSON.stringify(body));
   index.push({ s: t.slug, n: t.name, c: domain, y: years, d: t.nd, q: qs.length + es.length, i: imgs.length, a: acr, ai: readyAi(ai) ? 1 : 0, w: topicWords(body) });
@@ -363,6 +366,7 @@ const have = new Set(topics.map((t) => t.slug));
 for (const [slug, r] of publishedPages) {
   if (have.has(slug) || !r.content || isJunkTopic(r.name)) continue;
   const ai = { ...publicRevision(r.content), reviewed: Boolean(r.reviewed) };
+  if (ai.mcqs) ai.mcqs = withFair(ai.mcqs, fair);
   const aka = Array.isArray(ai.aka) ? ai.aka.slice(0, 4) : [];
   const body = { s: slug, n: r.name, c: r.category && r.category.length > 2 ? r.category : "Medicine", y: [], a: aka, docs: 0, lead: null, sec: [], src: [], sets: [], snip: [], imgs: [], qs: [], es: [], rel: [], rx: null, ai };
   fs.writeFileSync(path.join(OUT, `${slug}.json`), JSON.stringify(body));

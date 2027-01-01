@@ -1,3 +1,4 @@
+import { standsOut } from "./fairMcq.js";
 import { assessTopicPage } from "./topicQuality.js";
 // Canonical topic writer shared by scheduled publishing, manual admin generation and search-triggered page creation.
 // Groq drafts the page; Gemini independently checks clinical accuracy and completeness before publication.
@@ -955,6 +956,8 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       if ((json.faq ?? []).length < 3) return "need 3 faq items";
     } else if (part === "Q1" || part === "Q1b") {
       if ((json.mcqs ?? []).filter((q) => Array.isArray(q?.o) && q.o.length === 5 && Number.isInteger(q.a) && q.a >= 0 && q.a < 5 && ![q.q, ...q.o].some((x) => DOSE.test(String(x))) && withoutDoses(q.e, 900).length >= 20).length < 4) return "need 6 complete MCQs with five options each, none of them stating a drug dose";
+      const plain = json.mcqs.filter((q) => standsOut(q?.o, q?.a)).length;
+      if (plain > 1) return `in ${plain} questions the right option is the longest, so it can be guessed; write all five options equally long and equally detailed, and make a wrong option the longest in most questions`;
     } else if (part === "Q2") {
       if ((json.saqs ?? []).filter((q) => !DOSE.test(String(q?.q)) && withoutDoses(q?.answer, 3500).length >= 60).length < 3 || (json.essays ?? []).filter((q) => !DOSE.test(String(q?.q)) && withoutDoses(q?.answer, 3500).length >= 60).length < 1) return "need 4 SAQs and 2 essays with full model answers and no drug doses";
       if (Math.max(...json.essays.map((q) => words(q?.answer))) < 180) return "the essay answers are too short for 20 marks; write 350 to 450 words each, with a bold heading and the marks for every part";

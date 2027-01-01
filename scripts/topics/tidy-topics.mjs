@@ -3,7 +3,7 @@
 //    everything the copies held. The old addresses are written to functions/_lib/mergedTopics.json, which forwards them.
 // 2. Short names students type ("HIV", "TB", "PE") open the page they mean.
 import fs from "node:fs";
-import { isJunkTopic } from "../../src/lib/topicMeta.js";
+import { isJunkTopic, topicWords } from "../../src/lib/topicMeta.js";
 import path from "node:path";
 import { subjectKey } from "../../src/lib/subjects.js";
 import { pathToFileURL } from "node:url";
@@ -79,11 +79,32 @@ export function settleMoves(moved, live) {
   return moved;
 }
 
+const slugOf = (t) => String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const KIN = [["What it is", /^definition|^what|^overview/i], ["Who gets it", /epidemiolog/i], ["Causes and risk factors", /aetiolog|etiolog|cause|risk/i], ["How it develops", /pathogen|pathophys|mechanism|develops/i], ["What is found in the tissue", /organ changes|^pathology|histolog|morpholog/i], ["Symptoms and signs", /clinical features|presentation|symptom/i], ["Examination", /examination/i], ["Tests", /investigation|diagnos/i], ["Treatment", /management|treatment/i], ["Complications", /complication/i], ["Outlook", /prognosis|outcome|follow/i]];
+/** "A versus B" is answered from the two pages the site already has, part by part, so nothing is written twice. */
+export function versusOf(name, left, right) {
+  const rows = [], used = [new Set(), new Set()];
+  const glance = (t, a) => t.ai?.glance?.find((g) => g.a.toLowerCase() === a.toLowerCase())?.b;
+  for (const g of left.ai?.glance ?? []) { const b = glance(right, g.a); if (b && b !== g.b) rows.push({ h: g.a, a: [g.b], b: [b] }); }
+  for (const [h, re] of KIN) {
+    const [a, b] = [left, right].map((t, k) => { const s = (t.ai?.sections ?? []).find((x) => re.test(x.h) && !used[k].has(x.h) && x.b?.length); if (s) used[k].add(s.h); return s; });
+    if (a && b) rows.push({ h, a: a.b.slice(0, 4), b: b.b.slice(0, 4) });
+  }
+  return rows.length >= 5 ? { a: { s: left.s, n: left.n, p: left.ai.summary }, b: { s: right.s, n: right.n, p: right.ai.summary }, rows } : null;
+}
+
 export function tidyTopics(dir = "public/topics", redirects = "functions/_lib/mergedTopics.json") {
   const read = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")), write = (f, v) => fs.writeFileSync(path.join(dir, f), JSON.stringify(v));
   let index = read("index.json"); const aliases = read("aliases.json");
   const moved = fs.existsSync(redirects) ? JSON.parse(fs.readFileSync(redirects, "utf8")) : {};
   const has = (s) => fs.existsSync(path.join(dir, `${s}.json`)); // a list saved half way can name pages that are already joined
+  // "5. Adenomyosis Versus Endometriosis": the number is a place in somebody's list, so the page moves to an address without it
+  for (const x of index) {
+    const n = String(x.n).replace(/^\(?\d{1,2}[.)]?\s+(?=[A-Za-z]{3})/, ""); if (n === x.n || !has(x.s)) continue;
+    const s = slugOf(n), old = x.s, body = read(`${old}.json`); if (!s || s === old) continue;
+    if (has(s)) { x.n = n; write(`${old}.json`, { ...body, n }); continue; } // joined below with the page that has the name already
+    write(`${s}.json`, { ...body, s, n }); fs.rmSync(path.join(dir, `${old}.json`)); moved[old] = s; x.s = s; x.n = n; aliases[s] = s;
+  }
   const row = new Map(index.map((x) => [x.s, x])), groups = new Map();
   for (const x of index) { const k = same(x.n); groups.set(k, [...(groups.get(k) || []), x]); }
   const jobs = [];
@@ -149,6 +170,14 @@ export function tidyTopics(dir = "public/topics", redirects = "functions/_lib/me
     if (b.lead && /[:?]\s*$|\bEXCEPT\b/.test(b.lead.t || "")) b.lead = b.snip[0] || null;
     if (JSON.stringify(b) !== before) write(f, b);
     x.a = b.a; x.q = b.qs.length + b.es.length;
+  }
+  for (const x of index) {
+    const two = x.n.split(/\s+(?:versus|vs\.?)\s+/i); if (two.length !== 2) continue;
+    const sides = two.map((n) => { const s = aliases[slugOf(n)] ?? slugOf(n); return s !== x.s && live.has(s) ? read(`${s}.json`) : null; });
+    const f = `${x.s}.json`, b = read(f), vs = sides[0] && sides[1] && sides[0].s !== sides[1].s ? versusOf(x.n, sides[0], sides[1]) : null;
+    if (vs && !b.qs?.length) { b.qs = [0, 1, 2, 3, 4].flatMap((i) => sides.map((t) => t.qs?.[i])).filter(Boolean); x.q = b.qs.length; }
+    if (vs) { b.vs = vs; x.w = topicWords(b); } else delete b.vs;
+    write(f, b);
   }
   write("index.json", index); write("aliases.json", aliases); fs.writeFileSync(redirects, `${JSON.stringify(moved, null, 1)}\n`);
   return { merged: gone, junkRemoved: junk.size, fixedShortNames: fixed, pages: index.length, short: Object.entries(SHORT).filter(([, to]) => !to.some((s) => live.has(s))).map(([k]) => k) };

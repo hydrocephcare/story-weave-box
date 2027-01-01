@@ -1,5 +1,9 @@
 // Chooses what the OmpathPulse desk reads. No network here, so all of it is tested with saved examples.
 import { BLOCKED, linkKey } from "../../api/_lib/nextDesk.js";
+// pages that are always there (registers, licences, committees), and things of an earlier year
+const STANDING = /\b(search registers?|registers? of|indexing|licen[sc]e|licensing|registration (?:of|department|&)|internship documents|awards? committee|accredited|strike|donate blood|upcoming events|events (?:&|library|congresses)|community outreach|undergraduate training|return.to.work|welcomes|hosts|strengthens)\b/i;
+/** Every year in the words is over. */
+export const past = (text, year = new Date().getFullYear()) => { const y = [...String(text).matchAll(/\b20[12]\d\b/g)].map((m) => Number(m[0])); return y.length > 0 && Math.max(...y) < year; };
 const plain = (s) => String(s ?? "").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#0?39;|&#8217;|&rsquo;/g, "'").replace(/&nbsp;|&#160;/g, " ").replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ").trim();
 const HEALTH = /\b(health|medic|nurs|pharma|clinic|hospital|disease|biomed|epidemi|cancer|surg|doctor|dent(?:al|ist)|laborator|nutrition|physio|radiolog|midwi|malaria|hiv|tubercul|vaccin|mental|life sciences?|biolog|bioethic|genom|patient|who\b|one health)/i;
 const CALL = /\b(call|appl(?:y|ication)|conference|congress|symposium|summit|hackathon|scholarship|fellowship|bursar|internship|vacanc|locum|recruit|competition|essay|award|prize|grant|exchange|elective|workshop|training|course|webinar|abstract|registration|register|volunteer|camp\b|outreach|event|studentship|mentorship)/i;
@@ -32,7 +36,7 @@ export function worth(i) {
 /** What to read now, most useful first, at most `most` in all and three from one site, so that one busy site never fills the day. */
 export function choose(items, known, { now = Date.now(), days = 12, most = 14, least = 26 } = {}) {
   const have = new Set(known), seen = new Set(), from = new Map();
-  return items.filter((i) => { const k = linkKey(i.url); if (!k || have.has(k) || seen.has(k) || BLOCKED.test(k)) return false; seen.add(k); return CALL.test(i.title) && !NOT.test(i.title) && (!i.time || now - i.time < days * 86_400_000); })
+  return items.filter((i) => { const k = linkKey(i.url); if (!k || have.has(k) || seen.has(k) || BLOCKED.test(k)) return false; seen.add(k); return CALL.test(i.title) && !NOT.test(i.title) && !STANDING.test(i.title) && !past(`${i.title} ${i.url}`, new Date(now).getFullYear()) && (!i.time || now - i.time < days * 86_400_000); })
     .map((i) => ({ ...i, score: worth(i) })).filter((i) => i.score >= least).sort((a, b) => b.score - a.score || b.time - a.time)
     .filter((i) => { const n = (from.get(i.source) ?? 0) + 1; from.set(i.source, n); return n <= 3; }).slice(0, most);
 }

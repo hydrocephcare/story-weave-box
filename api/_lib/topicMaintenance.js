@@ -15,6 +15,8 @@ import { sweepBatch, restoreStuckTopics } from "./contentSweep.js";
 import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
 import { newsTask } from "./newsDesk.js";
 import { nextTask } from "./nextDesk.js";
+import { fairTask } from "./fairDesk.js";
+import { onlyFair } from "../../supabase/functions/_shared/fairMcq.js";
 import { wrapFigures } from "./wrapFigures.js";
 import launch from "../../src/data/newsLaunch.json";
 import nextLaunch from "../../src/data/nextLaunch.json";
@@ -27,6 +29,7 @@ const WORKFLOW_REFS = new Set([
   "hydrocephcare/story-weave-box/.github/workflows/news-desk.yml@refs/heads/main",
   "hydrocephcare/story-weave-box/.github/workflows/questions-desk.yml@refs/heads/main",
   "hydrocephcare/story-weave-box/.github/workflows/next-desk.yml@refs/heads/main",
+  "hydrocephcare/story-weave-box/.github/workflows/fair-questions.yml@refs/heads/main",
 ]);
 const jwks = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
 const databaseUrl = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
@@ -158,6 +161,9 @@ ${text}`;
   if(questions.length<fewestMcqs(count))throw new Error("MCQ generation returned too few valid questions.");
   const weak=questions.map((q,i)=>weakness(q).some(w=>w!=="recall")?i:-1).filter(i=>i>=0).slice(0,8);
   if(weak.length){try{const fixed=await hardenBatch(env,weak.map(i=>questions[i]),{subject:article.title+" ("+article.category+")"});weak.forEach((i,k)=>{if(fixed[k])questions[i]={...fixed[k]};});}catch{}}
+  // what still gives itself away is repaired once more, or left out
+  const say=p=>askGroqDraft(p,{env,plain:true,timeoutMs:30000,maxTokens:2600}).then(r=>r.text);
+  questions=await onlyFair(questions,{write:say,answer:say,subject:article.title});
   questions=placeNewQuestions(dedupeNoteMcqs(questions,avoid));
   const review=await checkContent({title:article.title,kind:"medical multiple-choice questions",text:JSON.stringify(questions),env,timeoutMs:45000});
   if(!review.validated)throw new Error("MCQs failed independent medical review: "+(review.issues||[]).slice(0,3).map(x=>x.problem).join("; "));
@@ -215,6 +221,10 @@ export default async function handler(req, res) {
 
     if (task.startsWith("next-")) {
       const result = await nextTask(task, body, { db: getDb, env: aiEnv, first: nextLaunch });
+      if (result) return res.status(result.status).json(result.data);
+    }
+    if (task.startsWith("fair-")) {
+      const result = await fairTask(task, body, { db: getDb, env: aiEnv });
       if (result) return res.status(result.status).json(result.data);
     }
     if (task.startsWith("news-")) {
