@@ -1,188 +1,430 @@
 {
  "medical": true,
- "title": "Erythema Nodosum",
+ "clinicalScope": "Erythema nodosum is an acute inflammation of the subcutaneous fat causing painful red nodules on the shins in adults and children.",
+ "title": "Erythema Nodosum Pathology",
  "subject": "Pathology",
- "summary": "Erythema nodosum is a septal panniculitis presenting as tender red nodules, often on the shins. It is a reactive skin sign of systemic disease, most commonly infection, sarcoidosis or inflammatory bowel disease.",
+ "summary": "Erythema nodosum means tender red lumps on the shins caused by inflammation of the fat under the skin. It is a reaction pattern, not one disease, and often signals infection such as tuberculosis or systemic illness such as sarcoidosis.",
  "aka": [
-  "Erythema nodosum",
-  "Erythema nodosum"
+  "Subcutaneous nodular panniculitis"
+ ],
+ "glance": [
+  {
+   "a": "Lesion site",
+   "b": "Subcutaneous fat of the anterior shins."
+  },
+  {
+   "a": "Key causes",
+   "b": "Tuberculosis, streptococcal infection, sarcoidosis, drugs."
+  },
+  {
+   "a": "Biopsy finding",
+   "b": "Septal panniculitis without vasculitis."
+  },
+  {
+   "a": "Course",
+   "b": "Usually self-limiting over weeks to months."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Erythema nodosum is a painful, erythematous subcutaneous nodule, usually on the anterior shins. It is a clinical diagnosis; biopsy confirms septal panniculitis without vasculitis.",
+   "h": "Definition and classification",
+   "p": "Erythema nodosum is an acute, painful inflammation of the subcutaneous fat, classically on the anterior shins. It is classified as a septal panniculitis without vasculitis.",
    "b": [
-    "Tender, erythematous nodules 1–3 cm, often bilateral",
-    "No overlying skin ulceration",
-    "Onset 1–2 weeks after inciting event"
+    "Represents a delayed hypersensitivity reaction pattern rather than a single disease.",
+    "Most common in young adults and more frequent in women than men.",
+    "Lesions are erythematous, tender nodules that often bruise and fade over weeks.",
+    "Classified by cause: infectious, drug-related, systemic, or idiopathic.",
+    "Associated with sarcoidosis, tuberculosis, streptococcal pharyngitis, and inflammatory bowel disease.",
+    "Distinct from erythema multiforme, which affects the epidermis and may involve mucous membranes."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is judged by systemic symptoms and extent of skin involvement. The most useful scale is the EN severity score (ESS) which counts pain, swelling, fever and systemic signs.",
+   "h": "Aetiology and risk factors",
+   "p": "Many triggers can provoke erythema nodosum, and in low-resource settings tuberculosis is a leading identifiable cause. In a substantial proportion no cause is found.",
    "b": [
-    "0–2 mild (localized pain only)",
-    "3–5 moderate (systemic symptoms, few nodules)",
-    "6+ severe (multiple nodules, fever, arthralgia)"
+    "Tuberculosis is a major cause in East Africa and other high-burden regions.",
+    "Streptococcal pharyngitis is a common trigger in children and young adults.",
+    "Sarcoidosis, especially Löfgren syndrome, is an important non-infectious cause.",
+    "Oral contraceptives and some antibiotics are recognised drug triggers.",
+    "Pregnancy and inflammatory bowel disease increase risk.",
+    "Yersinia, coccidioidomycosis, and histoplasmosis cause regional outbreaks where endemic."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, infections dominate. TB, streptococcal pharyngitis, malaria, schistosomiasis, HIV and drug reactions are common triggers.",
+   "h": "Pathogenesis step by step",
+   "p": "An antigen triggers a type IV delayed hypersensitivity response in the subcutaneous fat. Immune cells produce cytokines that damage septal fat and create the clinical nodules.",
    "b": [
-    "Tuberculosis – especially miliary or pulmonary",
-    "Streptococcal pharyngitis – post‑infectious",
-    "Malaria – especially falciparum",
-    "Schistosomiasis – chronic exposure",
-    "HIV – opportunistic infections",
-    "Drug reactions – antituberculars, sulphonamides"
+    "Antigen exposure activates CD4 T helper cells in genetically susceptible people.",
+    "T cells release interferon-gamma and tumour necrosis factor-alpha.",
+    "Cytokines recruit macrophages and cause septal inflammation in subcutaneous fat.",
+    "Fat necrosis and oedema produce painful, raised red nodules on the shins.",
+    "Nodules change colour from red to purple to yellow as inflammation resolves.",
+    "Systemic symptoms such as fever and arthralgia reflect circulating cytokines."
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Nodules are bilateral and symmetric, most often on the anterior shins, and occasionally on the thighs or arms. They are firm, tender, and ill-defined without ulceration.",
+   "b": [
+    "Lesions measure roughly 1 to 5 centimetres in diameter.",
+    "Colour progresses from bright red to purple and then yellow-brown.",
+    "Multiple nodules may coalesce into larger plaques over days.",
+    "The overlying skin remains intact and does not ulcerate or suppurate.",
+    "Deep tenderness is elicited on palpation of the anterior tibial region.",
+    "Resolution leaves temporary bruising but usually no scarring or atrophy."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "Erythema nodosum is inflammation of the fat under the skin, called panniculitis. It is a reaction pattern rather than one specific disease.",
+   "b": [
+    "Septal panniculitis with inflammation mainly in the fat lobule septa.",
+    "Neutrophils, lymphocytes and multinucleated giant cells are present.",
+    "No vasculitis and no fat necrosis are seen on routine stains.",
+    "Granulomas may be found if tuberculosis or sarcoidosis is the cause.",
+    "Special stains and cultures look for organisms when infection is suspected."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Painful red raised lumps appear most often on the shins. They may be accompanied by fever, joint pains and feeling generally unwell.",
+   "b": [
+    "Tender red nodules on the anterior shins, sometimes on thighs or arms.",
+    "Nodules change from red to purple then yellow over several weeks.",
+    "Fever, malaise and ankle or knee joint pain often precede the rash.",
+    "Löfgren syndrome combines erythema nodosum, bilateral hilar lymphadenopathy and arthralgia.",
+    "Lesions heal without scarring or ulceration and leave no skin atrophy."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis is usually clinical. Tests look for an underlying cause such as infection or sarcoidosis.",
+   "b": [
+    "Chest X-ray checks for hilar lymphadenopathy or pulmonary tuberculosis.",
+    "Throat swab or culture identifies streptococcal infection as a trigger.",
+    "Erythrocyte sedimentation rate and C-reactive protein are often raised.",
+    "Mantoux test or interferon-gamma release assay screens for tuberculosis.",
+    "Biopsy is reserved for atypical, persistent or ulcerative lesions."
    ],
    "t": [
     {
-     "a": "Mantoux",
-     "b": "Positive indicates TB exposure; a strong reaction supports TB as cause"
+     "a": "Chest X-ray",
+     "b": "Answers whether hilar nodes or lung disease are present; bilateral hilar nodes suggest sarcoidosis or tuberculosis."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Look for hilar lymphadenopathy or infiltrates; supports sarcoidosis or TB"
+     "a": "Throat culture",
+     "b": "Answers whether group A streptococcus is present; growth supports streptococcal pharyngitis as the trigger."
     },
     {
-     "a": "HIV test",
-     "b": "Positive suggests HIV‑related immune dysregulation"
-    },
-    {
-     "a": "Strep throat culture",
-     "b": "Positive supports post‑streptococcal EN"
-    },
-    {
-     "a": "Malaria smear",
-     "b": "Positive indicates malaria as trigger"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report sudden, painful shin nodules, often with fever, arthralgia and sometimes uveitis. The nodules are usually symmetrical.",
-   "b": [
-    "Painful, erythematous nodules on shins",
-    "Associated fever, malaise",
-    "Possible arthralgia, conjunctivitis"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations aim to find the underlying cause and rule out complications. In low‑resource settings, focus on simple, affordable tests.",
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Anemia or leukocytosis suggests infection or chronic disease"
-    },
-    {
-     "a": "ESR/CRP",
-     "b": "Elevated indicates inflammation; useful when specific tests are unavailable"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Detects hilar lymphadenopathy (sarcoidosis) or infiltrates (TB)"
+     "a": "ESR and CRP",
+     "b": "Answers whether systemic inflammation is present; raised values support an inflammatory cause."
     },
     {
      "a": "Mantoux or IGRA",
-     "b": "Positive supports TB"
+     "b": "Answers whether tuberculosis infection is likely; a positive result supports tuberculosis-associated erythema nodosum."
     },
     {
-     "a": "HIV rapid test",
-     "b": "Positive indicates HIV; may alter management"
-    },
-    {
-     "a": "Urine microscopy",
-     "b": "Helminth ova suggest schistosomiasis"
+     "a": "Skin biopsy",
+     "b": "Answers whether septal panniculitis without vasculitis is present; atypical features need histology."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications are rare but include severe systemic illness, ocular involvement, and, rarely, necrotizing fasciitis if ulceration occurs.",
+   "h": "Grading and staging",
+   "p": "There is no formal staging system for erythema nodosum. Severity is described by extent, duration and associated systemic symptoms.",
    "b": [
-    "Ocular inflammation – uveitis requires ophthalmology referral",
-    "Severe pain with swelling – consider cellulitis",
-    "Rapidly enlarging nodules – think necrotizing fasciitis"
+    "Mild disease means few nodules with little systemic upset.",
+    "Moderate disease means multiple painful nodules with fever or arthralgia.",
+    "Severe or prolonged disease means widespread lesions lasting more than six weeks.",
+    "Chronic or recurrent disease needs investigation for an underlying cause.",
+    "Treatment targets the trigger rather than staging the skin lesions."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first. Supportive care includes analgesia, rest and leg elevation. Avoid NSAIDs if renal disease or bleeding risk.",
+   "h": "Complications and prognosis",
+   "p": "Erythema nodosum is a panniculitis presenting as tender, red nodules on the shins, often indicating an underlying systemic process. While usually self-limited, recognition of complications and prognosis guides management and reassurance.",
    "b": [
-    "Antitubercular therapy if TB confirmed",
-    "Penicillin for streptococcal pharyngitis",
-    "Antimalarials for confirmed malaria",
-    "Antihistamines for pruritus",
-    "NSAIDs for pain (avoid if renal impairment)"
+    "Systemic spread of the underlying cause (e.g., untreated TB or fungal infection) can lead to organ damage or dissemination.",
+    "Rarely, severe inflammation may cause significant soft tissue swelling or compartment syndrome in the lower leg.",
+    "Chronic or recurrent nodules may result in permanent skin changes, such as bruising, fibrosis, or ulceration.",
+    "Erythema nodosum in pregnancy typically resolves postpartum but requires exclusion of serious infections like listeriosis.",
+    "Good prognosis is typical when the trigger is identified and treated; nodules fade over 2-6 weeks without scarring.",
+    "In low-resource settings, delayed diagnosis of TB or HIV may worsen outcomes and increase relapse risk."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Re‑evaluate after 4–6 weeks. Prevent recurrence by treating infections promptly and avoiding known drug triggers.",
+   "h": "Treatment principles",
+   "p": "Management focuses on treating the underlying cause, relieving pain, and supporting mobility. Anti-inflammatory measures are first-line; corticosteroids are reserved for severe or extensive disease.",
    "b": [
-    "Repeat CBC and ESR after treatment",
-    "Educate on early treatment of sore throats",
-    "Avoid unnecessary antibiotics"
+    "Identify and treat the underlying etiology (e.g., anti-tuberculous therapy for TB, antibiotics for streptococcal infection).",
+    "Rest, leg elevation, and cool compresses reduce pain and swelling of the inflamed septa.",
+    "NSAIDs (e.g., ibuprofen) are first-line for pain and inflammation unless contraindicated.",
+    "Potassium iodide or dapsone may be used in refractory cases, but require monitoring for side effects.",
+    "Corticosteroids are reserved for severe, extensive disease or significant functional impairment.",
+    "Address modifiable risk factors such as smoking cessation and weight management."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Differential includes cellulitis, erythema multiforme, and subcutaneous abscesses.",
+   "h": "Clinical-pathological correlations",
+   "p": "Erythema nodosum reflects a delayed-type hypersensitivity reaction to various systemic triggers. Understanding these correlations helps narrow the differential diagnosis and directs investigation in endemic areas.",
    "b": [
-    "Cellulitis – skin warmth, erythema, systemic signs, responds to antibiotics"
+    "Strong association with tuberculosis; in East Africa, TB is the most common identifiable cause of erythema nodosum.",
+    "Also linked to streptococcal infections, coccidioidomycosis, and other fungal pathogens in resource-limited settings.",
+    "Hormonal factors (pregnancy, oral contraceptives) and genetic predisposition may modulate disease expression.",
+    "Histopathology shows septal panniculitis with lymphocytic infiltration and minimal vasculitis, distinguishing it from nodular vasculitis.",
+    "Serum ACE may be elevated if sarcoidosis is suspected; biopsy is rarely needed if the cause is clear clinically.",
+    "HIV co-infection should be considered in patients with recurrent or atypical presentations."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "A normal chest X‑ray does not exclude sarcoidosis; a negative Mantoux can miss TB in immunosuppressed patients.",
+   "h": "Exam approach",
+   "p": "A structured clinical examination differentiates erythema nodosum from other causes of tender leg nodules and identifies red flags requiring urgent investigation or referral.",
    "b": [
-    "Mantoux false‑negative in HIV"
+    "Inspect shins for bilateral, tender, erythematous nodules; typically located on the pretibrial area.",
+    "Assess for accompanying features: fever, arthralgia, weight loss, or cough suggesting underlying TB or systemic disease.",
+    "Examine joints for swelling or tenderness; Löfgren-like presentation may include ankle arthritis.",
+    "Check for lymphadenopathy, especially cervical or epitrochlear, and signs of chronic infection (e.g., night sweats).",
+    "Investigation: CXR to screen for TB; ESR/CRP for inflammation; HIV test if risk factors present; ACE if sarcoidosis suspected.",
+    "Biopsy is reserved for atypical cases, showing septal panniculitis without vasculitis."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe pain with swelling suggesting cellulitis",
-  "Rapidly enlarging nodules",
-  "Ocular pain or redness",
-  "Unexplained fever >7 days"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can EN be a sign of pregnancy complications?",
-   "a": "Yes, it can occur in hyperemesis gravidarum or preeclampsia, but these are rare."
+   "q": "What is erythema nodosum?",
+   "a": "Painful red nodules on the shins caused by inflammation of the subcutaneous fat, usually a reaction to infection, drugs, or systemic disease."
   },
   {
-   "q": "Is a biopsy always needed?",
-   "a": "No, biopsy is reserved for atypical presentations or when diagnosis is uncertain."
+   "q": "Which infections cause it in East Africa?",
+   "a": "Tuberculosis is a key cause; streptococcal and other bacterial infections may also trigger it."
   },
   {
-   "q": "Does EN resolve on its own?",
-   "a": "Often it resolves within 6–8 weeks once the trigger is treated."
+   "q": "How is it confirmed?",
+   "a": "Clinical diagnosis is usual; biopsy shows septal panniculitis without vasculitis if the diagnosis is uncertain."
+  },
+  {
+   "q": "What is Löfgren syndrome?",
+   "a": "The combination of erythema nodosum, bilateral hilar lymphadenopathy, and arthralgia, often due to sarcoidosis, with a good prognosis."
+  },
+  {
+   "q": "When are steroids used?",
+   "a": "Only for severe or persistent cases after infection has been excluded or treated."
+  },
+  {
+   "q": "Why avoid certain drugs?",
+   "a": "Oral contraceptives and some antibiotics can trigger erythema nodosum and should be reviewed."
   }
  ],
  "exam": [
-  "What is the first investigation you would order in a patient with EN in a low‑resource setting? — CBC and ESR to assess inflammation and rule out anemia or infection.",
-  "How would you differentiate EN from cellulitis at the bedside? — EN nodules are tender but not warm, no systemic sepsis, and do not improve with antibiotics.",
-  "A patient with EN has a positive Mantoux but normal chest X‑ray. What is the most likely diagnosis? — Tuberculosis, possibly miliary or extrapulmonary.",
-  "Why is NSAID use cautioned in EN patients with renal disease? — NSAIDs can worsen renal function and increase bleeding risk.",
-  "What is the significance of bilateral hilar lymphadenopathy in a patient with EN? — Suggests sarcoidosis (Löfgren syndrome) or TB.",
-  "If a patient with EN develops sudden visual loss, what is the urgent step? — Immediate ophthalmology referral for possible uveitis."
+  "What is the typical site of lesions? — Anterior shins, painful, red, subcutaneous nodules.",
+  "What is the histology? — Septal panniculitis without vasculitis.",
+  "Which infection is a major cause in this setting? — Tuberculosis.",
+  "What is Löfgren syndrome? — Erythema nodosum, bilateral hilar lymphadenopathy, and arthralgia.",
+  "What is the prognosis? — Usually self-limiting over weeks to months.",
+  "Which drugs are associated? — Oral contraceptives and some antibiotics.",
+  "When should TB be excluded? — In all patients in high-prevalence settings.",
+  "How are lesions managed? — Rest, elevation, compression, and analgesia.",
+  "When are steroids considered? — Severe or persistent disease after infection is excluded.",
+  "What distinguishes it from cellulitis? — Nodules are bilateral, non-suppurative, and on the shins.",
+  "What distinguishes it from necrotic eschar? — Erythema nodosum lacks a black necrotic centre.",
+  "What is the first investigation? — Chest X-ray to look for hilar lymphadenopathy."
+ ],
+ "mcqs": [
+  {
+   "q": "A 24-year-old female presents with tender, erythematous nodules on shins, bilateral hilar lymphadenopathy, and arthralgia. What is the most likely diagnosis?",
+   "o": [
+    "Tuberculosis-associated erythema nodosum",
+    "Cutaneous anthrax with secondary infection",
+    "Sarcoidosis with Löfgren syndrome",
+    "Streptococcal cellulitis",
+    "Systemic lupus erythematosus"
+   ],
+   "a": 2,
+   "e": "Löfgren syndrome classically presents with the triad of erythema nodosum, bilateral hilar lymphadenopathy, and arthralgia/arthritis, typically with excellent prognosis. Tuberculosis can cause erythema nodosum but rarely presents with this specific triad. Cutaneous anthrax features necrotic eschars, not tender nodules. Cellulitis is acute and febrile. SLE rash is typically malar or discoid, not nodular."
+  },
+  {
+   "q": "Which investigation is most useful to confirm the diagnosis of sarcoidosis in a patient with erythema nodosum and bilateral hilar lymphadenopathy?",
+   "o": [
+    "Erythrocyte sedimentation rate",
+    "Serum angiotensin-converting enzyme level",
+    "Tuberculin skin test",
+    "Skin biopsy for fungal stains",
+    "Chest X-ray alone"
+   ],
+   "a": 1,
+   "e": "Serum ACE is elevated in approximately 60% of sarcoidosis patients and supports the diagnosis when combined with clinical features and imaging. ESR is non-specific. Tuberculin testing screens for TB mimicry but does not confirm sarcoidosis. Biopsy showing non-caseating granulomas is diagnostic, but the option describes fungal stains. Chest X-ray is supportive but not confirmatory."
+  },
+  {
+   "q": "A patient with erythema nodosum is found to have hypercalcaemia. What is the most likely underlying mechanism?",
+   "o": [
+    "Renal failure causing phosphate retention",
+    "Increased intestinal calcium absorption due to elevated vitamin D",
+    "Parathyroid hormone secretion from parathyroid hyperplasia",
+    "Bone metastasis releasing calcium",
+    "Dietary calcium excess"
+   ],
+   "a": 1,
+   "e": "Sarcoidosis granulomas contain macrophages that locally activate vitamin D (25-hydroxyvitamin D to 1,25-dihydroxyvitamin D), increasing intestinal calcium absorption and causing hypercalcaemia. PTH is typically suppressed. Bone metastasis and renal failure have different mechanisms. Dietary excess is uncommon."
+  },
+  {
+   "q": "Which feature would most strongly suggest tuberculosis rather than sarcoidosis as the cause of erythema nodosum?",
+   "o": [
+    "Bilateral hilar lymphadenopathy on chest imaging",
+    "Non-caseating granulomas on skin biopsy",
+    "Positive acid-fast bacilli smear from skin biopsy",
+    "Elevated serum angiotensin-converting enzyme",
+    "Arthralgia improving without treatment"
+   ],
+   "a": 2,
+   "e": "Erythema nodosum due to TB is associated with demonstrable mycobacteria. AFB smear or culture from the biopsy site confirms infection. Bilateral hilar nodes and non-caseating granulomas are typical of sarcoidosis. Elevated ACE and improvement without treatment are more consistent with sarcoidosis."
+  },
+  {
+   "q": "A 30-year-old male from a TB-endemic region presents with erythema nodosum and fever. Which finding would most help differentiate tuberculous from sarcoid etiology?",
+   "o": [
+    "Marked elevation of serum ACE levels",
+    "Presence of caseating granulomas on biopsy",
+    "Non-caseating granulomas on biopsy",
+    "Bilateral hilar lymphadenopathy",
+    "Absence of respiratory symptoms"
+   ],
+   "a": 1,
+   "e": "Caseating granulomas are characteristic of tuberculosis infection, whereas sarcoidosis features non-caseating granulomas. Elevated ACE, bilateral hilar nodes, and absence of respiratory symptoms favour sarcoidosis. The patient's origin and fever raise TB suspicion, making histopathology the key differentiator."
+  },
+  {
+   "q": "Erythema nodosum in the context of suspected sarcoidosis typically resolves without scarring. What is the expected prognosis for cutaneous involvement in Löfgren syndrome?",
+   "o": [
+    "Progressive destruction requiring surgical excision",
+    "Chronic ulceration and pigmentation changes",
+    "Complete resolution within weeks to months without scarring",
+    "Progression to necrotizing fasciitis",
+    "Metastasis to internal organs"
+   ],
+   "a": 2,
+   "e": "Löfgren syndrome has an excellent prognosis; erythema nodosum and arthralgia typically resolve spontaneously within weeks to months without residual scarring or chronic skin changes. It does not progress to necrosis, ulceration, or organ metastasis. Surgical excision is unnecessary."
+  },
+  {
+   "q": "A 24-year-old female presents with tender, erythematous nodules on shins, bilateral hilar lymphadenopathy, and arthralgia. What is the most likely diagnosis?",
+   "o": [
+    "Tuberculosis",
+    "Lupus erythematosus",
+    "Sarcoidosis",
+    "Leprosy",
+    "Rheumatoid arthritis"
+   ],
+   "a": 2,
+   "e": "Erythema nodosum with bilateral hilar lymphadenopathy and arthralgia is classic for sarcoidosis (Löfgren syndrome). TB can cause EN but typically lacks the triad. Lupus has malar rash, not typically shin nodules. Leprosy causes anesthetic patches. RA causes symmetric polyarthritis, not EN."
+  },
+  {
+   "q": "A patient with suspected erythema nodosa requires investigation. Which finding would most strongly suggest sarcoidosis over tuberculosis?",
+   "o": [
+    "Positive Mantoux test",
+    "Elevated ACE levels",
+    "Fever and night sweats",
+    "Upper lobe cavitary lesions on CXR",
+    "History of contact with TB"
+   ],
+   "a": 1,
+   "e": "Elevated serum ACE is a hallmark of sarcoidosis due to granuloma burden. A positive Mantoux, fever/night sweats, cavitary lesions, and contact history all point toward tuberculosis infection."
+  },
+  {
+   "q": "A 30-year-old male with erythema nodosum is found to have hypercalcaemia. What is the most likely underlying mechanism?",
+   "o": [
+    "Renin-mediated hypertension",
+    "Excess vitamin D production by granulomas",
+    "Parathyroid hormone secretion",
+    "Renal failure",
+    "Malabsorption"
+   ],
+   "a": 1,
+   "e": "Granulomatous diseases like sarcoidosis produce excess 1,25-dihydroxyvitamin D locally, increasing intestinal calcium absorption and causing hypercalcaemia. Renin, PTH, renal failure, and malabsorption are not the primary mechanisms in granulomatous hypercalcaemia."
+  },
+  {
+   "q": "Which investigation is essential to exclude tuberculosis before initiating corticosteroid therapy for suspected sarcoidosis-associated erythema nodosum?",
+   "o": [
+    "Serum ACE level",
+    "Chest X-ray",
+    "Sputum GeneXpert/PCR",
+    "Skin biopsy for granulomas",
+    "Serum calcium"
+   ],
+   "a": 2,
+   "e": "Corticosteroids can reactivate latent TB. Sputum GeneXpert/PCR (or culture) is required to exclude active tuberculosis before starting immunosuppression. CXR alone misses pulmonary TB in 20-30%; biopsy shows granulomas but not TB activity; ACE is non-specific."
+  },
+  {
+   "q": "A peasant farmer in a rural East African setting presents with tender shin nodules. Which diagnosis should be excluded FIRST?",
+   "o": [
+    "Cutaneous leishmaniasis",
+    "Cutaneous anthrax",
+    "Tuberculosis",
+    "Lymphatic filariasis",
+    "Spider bite"
+   ],
+   "a": 1,
+   "e": "Cutaneous anthrax classically presents as a painless ulcer with a black eschar (malignant pustule). Erythema nodosum is tender. Leishmaniasis causes ulcers. Filariasis causes lymphoedema. Spider bites cause localized necrosis or systemic symptoms, but anthrax must be excluded rapidly due to fatality risk if untreated."
+  },
+  {
+   "q": "A patient with confirmed cardiac sarcoidosis presents with new heart failure symptoms. Which clinical sign would you expect to find?",
+   "o": [
+    "Pitting edema and elevated JVP",
+    "Mid-systolic click and murmur",
+    "Fixed splitting of S2",
+    "Capillary refill > 3 seconds",
+    "Peripheral cyanosis"
+   ],
+   "a": 0,
+   "e": "Cardiac sarcoidosis can cause myocarditis leading to systolic dysfunction, resulting in venous congestion: pitting edema and elevated jugular venous pressure (JVP). A mid-systolic click suggests MVP. Fixed S2 is fixed pulmonary stenosis. Capillary refill and cyanosis are non-specific late signs."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 24-year-old woman presents with painful red nodules on both shins, fever and arthralgia. What is the likely diagnosis and what is the typical site of these lesions?",
+   "marks": 5,
+   "answer": "Erythema nodosum. It is a septal panniculitis causing tender erythematous nodules, most commonly on the anterior shins, often bilateral, resolving without ulceration or scarring."
+  },
+  {
+   "q": "Name four important causes of erythema nodosum relevant to an East African low-resource hospital.",
+   "marks": 5,
+   "answer": "Streptococcal pharyngitis, tuberculosis, sarcoidosis, Yersinia enterocolitica infection, inflammatory bowel disease, pregnancy and oral contraceptive use."
+  },
+  {
+   "q": "A patient with erythema nodosum has bilateral hilar lymphadenopathy and ankle arthritis. What syndrome is suggested and what is the prognosis?",
+   "marks": 5,
+   "answer": "Löfgren syndrome: acute sarcoidosis with bilateral hilar lymphadenopathy, erythema nodosum and ankle arthritis or arthralgia. Prognosis is generally good with frequent spontaneous resolution."
+  },
+  {
+   "q": "List three investigations that should be considered in a patient with erythema nodosum in a low-resource setting.",
+   "marks": 5,
+   "answer": "Chest X-ray for hilar lymphadenopathy or tuberculosis, throat swab or clinical assessment for streptococcal pharyngitis, and sputum testing for tuberculosis where available."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss erythema nodosum under the headings causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Erythema nodosum is a reaction pattern with many triggers. Important causes include streptococcal pharyngitis, tuberculosis, sarcoidosis, Yersinia enterocolitica, other gastrointestinal infections, inflammatory bowel disease, pregnancy and oral contraceptive use. In East African low-resource hospitals, tuberculosis and streptococcal infection are especially important to consider. **Mechanism (4 marks)** It is a septal panniculitis, meaning inflammation affects the fat septa of the subcutaneous tissue. Immune complexes or delayed hypersensitivity activate a local inflammatory response, producing tender red nodules without vasculitis or ulceration. **Clinical features (4 marks)** Patients develop sudden, painful, bright-red nodules, most often on both anterior shins. Lesions may also appear on the thighs or arms. They are tender, warm, and range from a few millimetres to several centimetres. Over days to weeks they change colour from red to purple to yellow-brown, like a bruise, and fade without scarring. Fever, malaise, arthralgia and ankle arthritis may accompany the eruption. **Investigations (4 marks)** Diagnosis is mainly clinical. A chest X-ray is useful to look for hilar lymphadenopathy or pulmonary tuberculosis. Throat assessment or swab may support streptococcal pharyngitis. Sputum testing for tuberculosis should be done when respiratory symptoms or exposure exist. Erythrocyte sedimentation rate or C-reactive protein may be raised but are nonspecific. Biopsy is reserved for atypical or persistent lesions. **Management (2 marks)** Treat the underlying cause when identified, such as antibiotics for streptococcal pharyngitis or anti-tuberculosis treatment for tuberculosis. Provide rest, elevation and simple analgesia. Non-steroidal anti-inflammatory drugs may help if there is no contraindication. Systemic corticosteroids are rarely needed and only for severe refractory cases after infection has been excluded. **Complications (2 marks)** Erythema nodosum itself usually resolves in three to six weeks without scarring. Recurrence can occur if the trigger persists. The main risk is missing a serious underlying disease, especially tuberculosis or sarcoidosis, and delaying its treatment."
+  }
  ],
  "related": [
-  "Sarcoidosis",
   "Tuberculosis",
-  "Streptococcal pharyngitis",
-  "Malaria",
-  "Schistosomiasis",
-  "HIV infection",
-  "Cellulitis",
-  "Erythema multiforme"
+  "Sarcoidosis",
+  "Streptococcal infection",
+  "Panniculitis",
+  "Löfgren syndrome",
+  "Chest X-ray",
+  "Biopsy",
+  "Oral contraceptives"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-02",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

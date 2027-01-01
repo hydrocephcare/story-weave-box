@@ -1,167 +1,489 @@
 {
  "medical": true,
- "title": "Antidotes in Clinical Toxicology",
- "subject": "Medicine",
- "summary": "Antidotes are agents that counteract specific poisons or drug overdoses. In low‑resource settings clinicians must identify the toxin, assess severity, and use the most effective antidote or supportive care when the antidote is unavailable.",
+ "clinicalScope": "Antidotes for poisoning and drug overdose in clinical practice",
+ "title": "Antidotes and Poisons",
+ "subject": "Pharmacology",
+ "summary": "Antidotes are agents that counteract specific poisons or drug overdoses. In low-resource settings, clinicians must identify the toxin, assess severity, and use the most effective antidote or supportive care when the antidote is unavailable.",
  "aka": [
-  "Toxin antidotes",
-  "Poison reversal agents"
+  "Antivenoms",
+  "Reversal agents"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not applicable for general poisoning"
+  },
+  {
+   "a": "Spread",
+   "b": "Not applicable for general poisoning"
+  },
+  {
+   "a": "Key test",
+   "b": "Identify toxin and severity"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Specific antidote if available"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "An antidote is a substance that directly neutralises, binds, or reverses the toxic effect of a poison or drug. Diagnosis relies on history of exposure, clinical syndrome, and when possible, a confirmatory toxin level.",
+   "h": "Definition and classification",
+   "p": "Antidotes are agents that counteract specific poisons or drug overdoses. They are classified by the toxin they reverse, such as specific antidotes (e.g., naloxone for opioids) and general supportive measures.",
    "b": [
-    "History of ingestion, inhalation, or occupational exposure",
-    "Characteristic clinical pattern (e.g., acetaminophen hepatic injury, organophosphate cholinergic crisis)",
-    "Toxin level if assay is available"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is graded by clinical features and, when available, serum toxin concentrations compared with established toxic thresholds.",
-   "b": [
-    "Mild: symptoms limited to nausea, mild tachycardia, no organ dysfunction",
-    "Moderate: organ‑specific signs (elevated transaminases, renal impairment) but stable vitals",
-    "Severe/Life‑threatening: shock, respiratory failure, severe arrhythmia, hepatic failure, seizures"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Common toxins encountered in East African and other low‑resource hospitals, listed by likelihood:",
-   "b": [
-    "Organophosphates (pesticides)",
-    "Paracetamol (acetaminophen) overdose",
-    "Carbon monoxide",
-    "Heavy metals (lead, arsenic)",
-    "Snake venom (local vipers)",
-    "Herbal preparations containing aconite or digitoxin",
-    "Anticoagulant rodenticide (warfarin‑type)",
-    "Methanol or ethylene glycol"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation follows the pharmacology of the toxin; key patterns help narrow the differential.",
-   "b": [
-    "Organophosphate: salivation, lacrimation, bronchorrhea, bradycardia, miosis, fasciculations",
-    "Acetaminophen: nausea → right‑upper‑quadrant pain → rising ALT/AST after 24‑48 h",
-    "Carbon monoxide: headache, cherry‑red skin, altered mental status, normal PaO2, high carboxyhemoglobin",
-    "Lead: abdominal pain, anemia, wrist/foot drop, basophilic stippling"
-   ]
-  },
-  {
-   "h": "Investigations",
+    "An antidote reverses the effects of a specific toxin or drug overdose.",
+    "Naloxone reverses opioid respiratory depression within minutes.",
+    "Flumazenil reverses benzodiazepine sedation but risks seizures.",
+    "Physostigmine reverses anticholinergic delirium but causes bradycardia.",
+    "Activated charcoal adsorbs gut toxin if given within 1 hour.",
+    "Dialysis removes water-soluble toxins like methanol or lithium."
+   ],
    "t": [
     {
-     "a": "Serum toxin level (e.g., acetaminophen, digoxin, lithium)",
-     "b": "Confirms exposure and guides antidote threshold"
-    },
-    {
-     "a": "Arterial blood gas with carboxyhemoglobin",
-     "b": "Detects carbon monoxide poisoning"
-    },
-    {
-     "a": "Complete blood count and peripheral smear",
-     "b": "Looks for anemia, basophilic stippling in lead poisoning"
-    },
-    {
-     "a": "Electrolytes, renal and liver function tests",
-     "b": "Assesses organ injury from toxins"
+     "a": "Toxin identification",
+     "b": "Confirm the ingested substance before administering antidote."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that demand urgent intervention.",
+   "h": "Epidemiology",
+   "p": "Poisoning and overdose occur across all ages but peak in young adults and children; in East Africa, herbal and pesticide exposures are common.",
    "b": [
-    "Severe metabolic acidosis (pH < 7.1) in methanol/ethylene glycol poisoning",
-    "Refractory hypotension or arrhythmia in organophosphate or digoxin toxicity",
-    "Progressive hepatic failure (INR > 1.5) in acetaminophen overdose",
-    "Seizures or coma in any severe poisoning"
+    "Pesticide poisoning is a leading cause of acute admission in rural Kenya.",
+    "Herbal and traditional medicine overdoses are frequent in urban areas.",
+    "Intentional self-poisoning peaks in ages 15-35 years.",
+    "Accidental child ingestion peaks in ages 1-3 years.",
+    "Snakebite envenoming is endemic in many East African counties.",
+    "Methanol toxicity outbreaks occur from illicit alcohol consumption."
+   ],
+   "t": [
+    {
+     "a": "Clinical toxicology screen",
+     "b": "Identify the toxin; a positive screen guides antidote choice."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "First stabilise airway, breathing, circulation, then give the specific antidote when indicated. When the antidote is unavailable, use supportive measures and consider transfer.",
+   "h": "Aetiology and risk factors",
+   "p": "Poisoning results from accidental exposure, therapeutic error, or intentional ingestion; risk is heightened by substance availability and lack of safety measures.",
    "b": [
-    "Acetaminophen → N‑acetylcysteine (IV or oral) – replenishes glutathione, prevents hepatic necrosis",
-    "Organophosphate → Atropine (antimuscarinic) + Pralidoxime – atropine reverses muscarinic effects; pralidoxime reactivates acetylcholinesterase if given early",
-    "Carbon monoxide → 100 % oxygen, consider hyperbaric O₂ if available – displaces CO from hemoglobin",
-    "Methanol/Ethylene glycol → Fomepizole or IV ethanol – inhibits alcohol dehydrogenase, preventing toxic metabolite formation",
-    "Heavy metal (lead, arsenic) → Chelators (dimercaprol, succimer) – bind metal for renal excretion; avoid if renal failure present",
-    "Snake bite (viper) → Antivenom specific to region – neutralises venom enzymes; give early to prevent coagulopathy",
-    "Warfarin rodenticide → Vitamin K1 (phytonadione) – restores clotting factor synthesis; give until INR normalises"
+    "Accidental ingestion is common in children exploring the home.",
+    "Therapeutic error occurs with look-alike medication bottles.",
+    "Pesticide exposure is common in agricultural workers without protection.",
+    "Intentional self-poisoning is linked to mental health crises and easy drug access.",
+    "Alcohol intoxication often combines with other drug use.",
+    "Snakebite risk is higher in rural farming communities."
+   ],
+   "t": [
+    {
+     "a": "History of exposure",
+     "b": "A detailed exposure history directs antidote selection."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor organ function, repeat toxin levels when indicated, and educate patients on safe storage and use of chemicals.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Toxins disrupt normal physiology by binding receptors, inhibiting enzymes, or causing cellular damage; antidotes work by blocking, reversing, or removing the toxin.",
    "b": [
-    "Serial liver enzymes after acetaminophen overdose",
-    "Daily INR for warfarin‑type rodenticide exposure",
-    "Renal function after heavy‑metal chelation",
-    "Community education on pesticide handling and proper labeling"
+    "Organophosphate inhibits acetylcholinesterase, causing cholinergic crisis.",
+    "Opioids bind mu-receptors, depressing respiratory drive.",
+    "Benzodiazepines enhance GABA-A chloride channel activity.",
+    "Acetaminophen causes hepatic necrosis via NAPQI metabolite formation.",
+    "Calcium channel blockade lowers cardiac contractility and AV conduction.",
+    "Magnesium toxicity depresses neuromuscular transmission."
+   ],
+   "t": [
+    {
+     "a": "Serum toxin level",
+     "b": "Measures concentration; correlates with severity if assay exists."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic toxic syndromes.",
+   "h": "Pathology and organ changes",
+   "p": "Antidotes target specific toxins or drug overdoses to reverse life-threatening effects. In low-resource settings, clinicians must identify the toxin and use available antidotes or supportive care when specific agents are unavailable.",
    "b": [
-    "Organophosphate vs. myasthenia gravis – both cause weakness, but organophosphate has cholinergic excess and responds to atropine",
-    "Acetaminophen hepatotoxicity vs. viral hepatitis – timing of pain and rise in ALT/AST after ingestion helps differentiate",
-    "Carbon monoxide vs. cyanide poisoning – both cause hypoxia, but cyanide produces bitter almond odor and lactic acidosis"
+    "Activated charcoal adsorbs unabsorbed poison in the gut lumen",
+    "N-acetylcysteine replenishes glutathione to prevent hepatic necrosis",
+    "Sodium thiosulfate acts as sulfur donor for cyanide detoxification",
+    "Fomepizole inhibits alcohol dehydrogenase to block toxic metabolite formation",
+    "Dialysis removes circulating toxin or its metabolites from blood",
+    "Specific antibodies neutralize toxin molecules or drug complexes"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory or bedside findings that may be falsely reassuring.",
+   "h": "Clinical features",
+   "p": "Patients present with acute toxicity after ingestion, inhalation, or occupational exposure, showing characteristic organ-specific or systemic signs depending on the poison.",
    "b": [
-    "Normal carboxyhemoglobin on pulse oximetry – pulse oximeter cannot distinguish CO‑Hb from O₂‑Hb; rely on ABG",
-    "Low serum acetaminophen level early (<4 h) – may be falsely low; repeat at 4 h if suspicion remains",
-    "Normal renal function early in heavy‑metal poisoning – renal injury may develop days later"
+    "Acetaminophen overdose causes right upper quadrant pain and nausea",
+    "Organophosphate poisoning produces cholinergic crisis with bradycardia",
+    "Iron overdose presents with vomiting, diarrhea, and metabolic acidosis",
+    "Cyanide exposure leads to rapid unconsciousness and cherry-red skin",
+    "Ethanol intoxication results in ataxia, slurred speech, and coma",
+    "Beta-blocker overdose causes bradycardia and hypotension"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history must elicit the substance involved, timing of exposure, and amount taken. Examination targets vital signs, level of consciousness, and organ-specific findings.",
+   "b": [
+    "History should include prescribed medications and substance use",
+    "Time of ingestion relative to presentation guides decontamination",
+    "Examination of airway, breathing, and circulation is priority",
+    "Pupil size and reactivity may localize anticholinergic vs opioid toxicity",
+    "Skin colour changes (cyanosis, cherry-red) suggest specific poisoning",
+    "Neurological assessment guides need for airway protection"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging tests confirm exposure, assess organ damage, and guide antidote use. Results must be interpreted alongside clinical picture and exposure history.",
+   "t": [
+    {
+     "a": "Serum paracetamol level",
+     "b": "Questions: Is toxic dose exceeded? Result: Above treatment line requires N-acetylcysteine"
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Questions: Is there metabolic acidosis or hypoxia? Result: Low pH, low HCO3 indicate severe poisoning"
+    },
+    {
+     "a": "Serum magnesium",
+     "b": "Questions: Is magnesium toxicity present? Result: Low levels with symptoms confirm need for calcium gluconate"
+    },
+    {
+     "a": "Serum cyanide level",
+     "b": "Questions: Is cyanide poisoning confirmed? Result: Elevated level supports thiosulfate use"
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Questions: Are there life-threatening arrhythmias? Result: Wide QRS, long QT guide specific antidotes"
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Questions: Is hepatic injury occurring? Result: Elevated transaminases, INR indicate severity"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Antidotes reverse specific poisoning or overdose effects. In low-resource settings, identify the toxin and use available antidotes or supportive care.",
+   "b": [
+    "Organophosphate poisoning causes cholinergic crisis from acetylcholinesterase inhibition",
+    "Acetaminophen overdose leads to centrilobular hepatic necrosis from NAPQI toxicity",
+    "Iron overdose causes metabolic acidosis and hepatic failure from direct toxicity",
+    "Cyanide poisoning presents with rapid unconsciousness and cherry-red skin from mitochondrial poisoning",
+    "Methanol ingestion causes visual loss and metabolic acidosis from formic acid accumulation",
+    "Iron chelation is needed for severe iron overdose with cardiac toxicity"
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity depends on toxin dose, organ involvement, and time since exposure. Mild cases show minimal symptoms; severe cases threaten life.",
+   "b": [
+    "Mild: nausea, vomiting, mild tachycardia without organ dysfunction",
+    "Moderate: elevated transaminases, acute kidney injury, or significant arrhythmia",
+    "Severe: hepatic failure, acute kidney injury requiring dialysis, or life-threatening arrhythmia",
+    "Cyanide: rapid unconsciousness, metabolic acidosis, and death without treatment",
+    "Acetaminophen: peak transaminases correlate with hepatic injury severity",
+    "Iron: serum ferritin and transferrin saturation guide severity assessment"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management follows ABCs, decontamination, antidote administration, and organ support. Activate referral for severe poisoning.",
+   "b": [
+    "Decontaminate gut with activated charcoal if presentation is early (<1-2 hours)",
+    "Administer specific antidote: naloxone for opioid, fomepizole for methanol/ethylene glycol",
+    "Provide supportive care: IV fluids, ventilatory support, and cardiac monitoring",
+    "Correct metabolic derangements: bicarbonate for severe acidosis, dialysis for toxin removal",
+    "Monitor vital signs, urine output, and organ function serially",
+    "Treat complications: seizures with benzodiazepines, arrhythmias per ACLS protocols"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antidotes act by specific mechanisms: reversing enzyme inhibition, chelating metals, or competing with toxin binding. Pharmacokinetics vary by agent.",
+   "b": [
+    "Naloxone: opioid receptor antagonist; rapid onset, short half-life (30-80 min); reverses respiratory depression",
+    "Fomepizole: alcohol dehydrogenase inhibitor; long half-life (8-12 h); prevents toxic metabolite formation",
+    "Activated charcoal: oral adsorbent; limited absorption; eliminated unchanged in faeces",
+    "Calcium gluconate: magnesium chelator; IV administration; monitor reflexes and cardiac conduction",
+    "Sodium thiosulfate: cyanide detoxifier; IV infusion; converts cyanide to thiocyanate for renal excretion",
+    "Pralidoxime: reactivates acetylcholinesterase; short half-life; monitor muscle strength and secretions"
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Antidote therapy reverses poisoning but carries its own risks; rapid recognition of life-threatening complications is essential before specific antidotes are available. In low-resource settings, absence of an antidote necessitates vigilant supportive care and early escalation to higher-level care.",
+   "b": [
+    "Airway compromise from cholinergic excess requires immediate atropine and ventilatory support.",
+    "Hepatotoxicity from overdose demands serial transaminase monitoring and prompt antidote administration.",
+    "Cardiotoxicity from tricyclic overdose presents as wide-complex tachycardia requiring sodium bicarbonate.",
+    "Methemoglobinemia from nitrate poisoning causes cyanosis unresponsive to oxygen, treated with methylene blue.",
+    "Severe hypokalemia from insulin overdose may require glucose and potassium replacement, not a specific antidote.",
+    "Anaphylaxis to any antidote requires immediate cessation and emergency treatment."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pharmacokinetics and antidote safety vary significantly across populations; dosing adjustments and monitoring are critical to avoid harm in vulnerable patients.",
+   "b": [
+    "Pregnancy: many antidotes cross the placenta; fetal risk must be weighed against maternal benefit.",
+    "Breastfeeding: antidote excretion into milk may require temporary cessation or alternative therapy.",
+    "Newborns and children: immature organ function alters drug clearance; weight-based dosing and close observation are essential.",
+    "Older people: reduced renal and hepatic metabolism increases antidote toxicity; start with lower doses.",
+    "Kidney disease: accumulation of renally cleared antidotes necessitates dose reduction or dialysis consideration.",
+    "Liver disease: impaired metabolism prolongs antidote half-life; monitor liver function and adjust dosing."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention avoids exposure; secondary prevention detects early toxicity; tertiary prevention manages established disease and prevents recurrence. Vaccination and public health measures reduce toxin-related illness burden.",
+   "b": [
+    "Primary prevention: use protective equipment, safe storage of chemicals, and occupational health measures to avoid exposure.",
+    "Secondary prevention: regular blood tests (liver enzymes, electrolytes) after known exposure to detect early organ damage.",
+    "Tertiary prevention: rehabilitation and monitoring for long-term sequelae after acute poisoning episode.",
+    "Vaccination: no specific antidote-related vaccines; focus on preventing exposure to vaccine-preventable diseases that mimic poisoning.",
+    "Screening: targeted history and examination in high-risk occupations or accidental ingestion presentations.",
+    "Prognosis: depends on dose, timing of antidote administration, and organ function; early treatment improves survival."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Progressive loss of consciousness",
-  "Severe metabolic acidosis (pH < 7.1)",
-  "Uncontrolled seizures",
-  "Cardiovascular collapse despite basic resuscitation"
+  "Confusion or coma after toxin exposure",
+  "Difficulty breathing or noisy breathing",
+  "Seizures that do not stop",
+  "Chest pain or severe abdominal pain",
+  "Signs of anaphylaxis (rash, swelling, low blood pressure)"
  ],
  "faq": [
   {
-   "q": "What if the specific antidote is not stocked?",
-   "a": "Provide maximal supportive care (airway, fluids, electrolytes) and arrange rapid transfer to a centre with the antidote."
+   "q": "What is the antidote for magnesium toxicity?",
+   "a": "Calcium gluconate given slowly intravenously"
   },
   {
-   "q": "Can an antidote be harmful?",
-   "a": "Yes; for example, giving atropine in a patient without cholinergic toxicity can cause tachycardia and delirium, so confirm the diagnosis first."
+   "q": "Is there an antidote for vitamin A overdose?",
+   "a": "No specific antidote; manage supportively and stop vitamin A"
   },
   {
-   "q": "When is activated charcoal useful?",
-   "a": "If ingestion occurred within 1‑2 hours and the toxin is adsorbable, give 1 g/kg; it does not work for metals, alcohols, or acids."
+   "q": "What should be done if the specific antidote is unavailable in a low‑resource setting?",
+   "a": "Identify and remove the toxin, provide supportive care, and transfer if severe"
   }
  ],
  "exam": [
-  "A 28‑year‑old farmer presents with pinpoint pupils, sweating and bronchorrhea after spraying crops – what is the immediate drug of choice and why? — Atropine; it blocks muscarinic effects of organophosphate poisoning, rapidly improving airway secretions and bradycardia.",
-  "A patient arrives 6 hours after a massive paracetamol overdose with ALT 250 U/L – what next step? — Start N‑acetylcysteine because the level exceeds the toxic threshold and liver injury is already evident.",
-  "Why is fomepizole preferred over ethanol for methanol poisoning in a low‑resource setting? — Fomepizole specifically inhibits alcohol dehydrogenase without causing hypoglycaemia or intoxication, and dosing is simpler.",
-  "A child with suspected lead poisoning has normal blood lead level because the lab is unavailable – how do you manage? — Initiate chelation if severe symptoms (abdominal pain, neuropathy) are present and arrange for transfer; do not wait for the result.",
-  "What red‑flag sign would make you call for urgent transfer in a snake‑bite patient? — Rapidly developing coagulopathy or neuro‑paralysis indicating systemic envenomation.",
-  "Explain why vitamin K1, not fresh frozen plasma, is the antidote for warfarin rodenticide ingestion. — Vitamin K1 restores synthesis of clotting factors, providing a lasting effect; plasma only supplies temporary factors and carries infection risk.",
-  "A patient on digoxin presents with nausea, visual halos and a digoxin level of 3 ng/mL – what antidote and monitoring are required? — Administer digoxin‑specific antibody fragments (Fab); monitor serum potassium and digoxin level to avoid rebound toxicity.",
-  "How does you differentiate carbon monoxide poisoning from severe asthma when both have dyspnoea and normal PaO₂? — Measure carboxyhemoglobin; a level >10 % confirms CO poisoning, whereas asthma shows normal CO‑Hb."
+  "How do you manage a patient with organophosphate poisoning — what antidotes and supportive measures are used —",
+  "Why is naloxone avoided or used with caution in certain opioid overdoses —",
+  "What distinguishes severe acetaminophen toxicity from mild overdose —",
+  "How is calcium gluconate administered for magnesium toxicity and what monitoring is required —",
+  "Why is there no antidote for hypervitaminosis A and what is the mainstay of management —",
+  "What are the key steps in managing a patient with suspected ethylene glycol poisoning —",
+  "How does the antidote for cyanide poisoning work and when is it indicated —",
+  "What clinical signs suggest magnesium toxicity and how does calcium gluconate reverse them —",
+  "Why is activated charcoal sometimes ineffective and what limits its use —",
+  "What are the absolute contraindications to using a specific antidote in pregnancy —",
+  "How do you recognise and treat severe iron overdose with the specific antidote —"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old farmer presents with excessive salivation, lacrimation, urination, defecation, and gastrointestinal cramping after pesticide exposure. Which antidote is most appropriate?",
+   "o": [
+    "Atropine",
+    "Pralidoxime",
+    "N-acetylcysteine",
+    "Sodium thiosulfate",
+    "Glucagon"
+   ],
+   "a": 0,
+   "e": "Atropine blocks muscarinic effects of organophosphates. Pralidoxime reactivates acetylcholinesterase. N-acetylcysteine treats acetaminophen toxicity. Sodium thiosulfate treats cyanide. Glucagon treats beta-blocker overdose."
+  },
+  {
+   "q": "A 45-year-old woman with chronic kidney disease presents with muscle weakness and prolonged QT interval. Serum magnesium is 3.8 mmol/L. Which antidote should be ready?",
+   "o": [
+    "Calcium gluconate",
+    "N-acetylcysteine",
+    "Atropine",
+    "Flumazenil",
+    "Benzodiazepines"
+   ],
+   "a": 0,
+   "e": "Calcium gluconate counters magnesium toxicity. N-acetylcysteine treats acetaminophen. Atropine treats organophosphate. Flumazenil reverses benzodiazepines. Benzodiazepines treat seizures."
+  },
+  {
+   "q": "A 25-year-old man presents with vomiting, right upper quadrant pain, and jaundice 8 hours after ingesting 20 grams of paracetamol. Which antidote is indicated?",
+   "o": [
+    "N-acetylcysteine",
+    "Atropine",
+    "Pralidoxime",
+    "Sodium bicarbonate",
+    "Fomepizole"
+   ],
+   "a": 0,
+   "e": "N-acetylcysteine is the antidote for paracetamol overdose. Atropine treats organophosphate. Pralidoxime reactivates acetylcholinesterase. Sodium bicarbonate treats tricyclic antidepressant overdose. Fomepizole treats methanol poisoning."
+  },
+  {
+   "q": "A 50-year-old man with altered consciousness after suspected organophosphate poisoning has pinpoint pupils and bronchial secretions. Which antidote addresses the cholinergic crisis?",
+   "o": [
+    "Atropine",
+    "Pralidoxime",
+    "N-acetylcysteine",
+    "Calcium gluconate",
+    "Glucagon"
+   ],
+   "a": 1,
+   "e": "Pralidoxime reactivates acetylcholinesterase inhibited by organophosphates. Atropine blocks muscarinic effects but does not restore enzyme function. N-acetylcysteine treats paracetamol. Calcium gluconate treats magnesium toxicity. Glucagon treats beta-blocker overdose."
+  },
+  {
+   "q": "A 40-year-old woman presents with confusion, ataxia, and nystagmus after home-distilled alcohol consumption. Labs show elevated lactate and osmolar gap. Which antidote is appropriate?",
+   "o": [
+    "Fomepizole",
+    "N-acetylcysteine",
+    "Atropine",
+    "Pralidoxime",
+    "Sodium thiosulfate"
+   ],
+   "a": 0,
+   "e": "Fomepizole inhibits alcohol dehydrogenase in methanol/ethylene glycol poisoning. N-acetylcysteine treats paracetamol. Atropine treats organophosphate. Pralidoxime reactivates acetylcholinesterase. Sodium thiosulfate treats cyanide."
+  },
+  {
+   "q": "A 60-year-old man on beta-blocker overdose presents with bradycardia, hypotension, and altered mental status. Which antidote should be available?",
+   "o": [
+    "Glucagon",
+    "N-acetylcysteine",
+    "Atropine",
+    "Pralidoxime",
+    "Calcium gluconate"
+   ],
+   "a": 0,
+   "e": "Glucagon increases cardiac output in beta-blocker overdose. N-acetylcysteine treats paracetamol. Atropine treats organophosphate. Pralidoxime reactivates acetylcholinesterase. Calcium gluconate treats magnesium toxicity."
+  },
+  {
+   "q": "A patient has ingested organophosphate pesticide and has bradycardia, miosis, salivation and muscle fasciculations. Which antidote is most appropriate?",
+   "o": [
+    "N-acetylcysteine",
+    "Atropine",
+    "Pralidoxime",
+    "Calcium gluconate",
+    "Flumazenil"
+   ],
+   "a": 1,
+   "e": "Atropine blocks muscarinic effects such as bradycardia, miosis and secretions. Pralidoxime reactivates acetylcholinesterase but is adjunctive. N-acetylcysteine is for paracetamol toxicity, calcium gluconate for magnesium toxicity, flumazenil for benzodiazepine reversal."
+  },
+  {
+   "q": "A patient with severe magnesium toxicity has reduced reflexes, slow respiratory rate and low urine output. What should be kept ready as the antidote?",
+   "o": [
+    "Calcium gluconate",
+    "N-acetylcysteine",
+    "Atropine",
+    "Flumazenil",
+    "Pralidoxime"
+   ],
+   "a": 0,
+   "e": "Calcium gluconate reverses cardiopulmonary and neuromuscular effects of magnesium toxicity. The others treat paracetamol poisoning, organophosphate muscarinic features, benzodiazepine excess and organophosphate nicotinic features respectively."
+  },
+  {
+   "q": "A patient has chronic vitamin A toxicity with hepatomegaly and bone pain. What is the specific antidote?",
+   "o": [
+    "No specific antidote",
+    "N-acetylcysteine",
+    "Vitamin K",
+    "Calcium gluconate",
+    "Flumazenil"
+   ],
+   "a": 0,
+   "e": "There is no specific antidote for hypervitaminosis A; management is stopping vitamin A and supportive care. Vitamin A is stored in liver and tissues, so effects may persist."
+  },
+  {
+   "q": "A patient has ethanol intoxication with coma and respiratory depression. What is the specific antidote?",
+   "o": [
+    "No specific antidote",
+    "Naloxone",
+    "Flumazenil",
+    "Thiamine",
+    "Calcium gluconate"
+   ],
+   "a": 0,
+   "e": "There is no specific antidote for ethanol intoxication; management is airway protection, breathing support, circulation and glucose correction. Naloxone is for opioids, flumazenil for benzodiazepines, thiamine for Wernicke risk and calcium gluconate for magnesium toxicity."
+  },
+  {
+   "q": "A patient has paracetamol overdose with raised transaminases. Which antidote prevents hepatic injury?",
+   "o": [
+    "N-acetylcysteine",
+    "Atropine",
+    "Calcium gluconate",
+    "Flumazenil",
+    "Pralidoxime"
+   ],
+   "a": 0,
+   "e": "N-acetylcysteine replenishes glutathione and reduces toxic metabolite injury. Atropine treats organophosphate muscarinic signs, calcium gluconate treats magnesium toxicity, flumazenil reverses benzodiazepines and pralidoxime treats organophosphate poisoning."
+  },
+  {
+   "q": "A patient has organophosphate poisoning with muscle weakness and fasciculations. Which agent reactivates acetylcholinesterase?",
+   "o": [
+    "Pralidoxime",
+    "Atropine",
+    "N-acetylcysteine",
+    "Calcium gluconate",
+    "Flumazenil"
+   ],
+   "a": 2,
+   "e": "Pralidoxime reactivates acetylcholinesterase at neuromuscular junctions. Atropine only blocks muscarinic effects. The others treat paracetamol toxicity, magnesium toxicity and benzodiazepine excess."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four antidotes essential for low-resource hospital emergency care.",
+   "marks": 5,
+   "answer": "1. Calcium gluconate for magnesium toxicity. 2. Naloxone for opioid overdose. 3. Activated charcoal for recent oral poisoning. 4. Atropine plus pralidoxime for organophosphate poisoning."
+  },
+  {
+   "q": "Describe the clinical features and immediate management of severe organophosphate poisoning.",
+   "marks": 5,
+   "answer": "Severe poisoning features cholinergic crisis: bradycardia, secretions, muscle fasciculations, respiratory failure. Immediate management: remove exposure, atropine to dry secretions and restore breathing, pralidoxime to reactivate cholinesterase, and supportive ventilation."
+  },
+  {
+   "q": "Outline the steps to manage a patient with suspected severe magnesium toxicity in a low-resource setting.",
+   "marks": 5,
+   "answer": "1. Identify risk factors (renal failure, high-dose magnesium therapy). 2. Monitor reflexes, respiratory rate, urine output. 3. Administer calcium gluconate as the specific antidote. 4. Provide dialysis if available and cease magnesium infusion."
+  },
+  {
+   "q": "Explain why there is no specific antidote for acute ethanol intoxication and state the mainstay of care.",
+   "marks": 5,
+   "answer": "Ethanol is metabolised hepatically; no specific antidote exists. Management is supportive: airway protection, vital sign monitoring, correction of hypoglycaemia, and observation until metabolic clearance occurs."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the principles of antidote use in low-resource hospital emergencies.",
+   "marks": 20,
+   "answer": "Assessment and Toxin Identification: 5 marks. In low-resource settings, clinicians must first identify the toxin through history, clinical pattern, and available lab tests. A characteristic clinical pattern (e.g., cholinergic crisis in organophosphate poisoning) guides antidote selection. If toxin level assays are unavailable, clinical severity scoring directs urgency. Antidote Availability and Selection: 5 marks. Clinicians must maintain a restricted essential antidote list (e.g., calcium gluconate, naloxone, activated charcoal, atropine). Selection depends on the specific poisoning entity; broad-spectrum antidotes are limited. Expired or unavailable antidotes necessitate reliance on supportive care and decontamination. Management Principles: 5 marks. The immediate steps are: (1) Remove the patient from further exposure. (2) Perform gastric decontamination if presentation is recent (activated charcoal). (3) Administer the specific antidote if available and indicated (e.g., calcium gluconate for magnesium toxicity, naloxone for opioid overdose). (4) Provide organ support: airway management for respiratory depression, dialysis for renal failure or severe salicylate poisoning, and cardiac monitoring for arrhythmia. Complications and Outcome: 5 marks. Complications arise from the toxin itself or from antidote administration (e.g., atropine-induced tachycardia, anaphylaxis). Outcome depends on promptness of intervention, severity at presentation, and availability of intensive care. When antidotes are unavailable, mortality is high; thus, prevention and supportive care are paramount."
+  },
+  {
+   "q": "Describe the clinical features, investigations, and management of acute magnesium toxicity in a clinical setting.",
+   "marks": 20,
+   "answer": "Clinical Features: 5 marks. Early features include loss of deep tendon reflexes, facial flushing, and nausea. Progression causes muscle weakness, respiratory paralysis, and cardiac conduction abnormalities (prolonged PR interval, wide QRS complex). Severe toxicity presents with areflexia, hypotension, and ventricular arrhythmias. Investigations: 5 marks. Serum magnesium level confirms diagnosis; levels above 5 mmol/L indicate severe toxicity. Electrocardiography shows characteristic conduction delays. Urine output monitoring assesses renal function, as renal impairment precipitates accumulation. Management: 5 marks. Immediate cessation of magnesium infusion is mandatory. Calcium gluconate (10% solution) is the specific antidote, given intravenously to counteract cardiac and neuromuscular effects. For life-threatening hypermagnesaemia (e.g., levels > 7 mmol/L or cardiac arrest), dialysis or hemofiltration rapidly removes magnesium. Supportive care includes respiratory support and continuous cardiac monitoring. Complications: 5 marks. Complications include respiratory failure requiring intubation, cardiac arrest, and renal impairment. Over-aggressive calcium administration can cause hypercalcaemia and cardiac suppression. Poor prognosis is associated with delayed treatment and refractory arrhythmias despite therapy."
+  }
  ],
  "related": [
-  "Toxicology history taking",
-  "Poison control and referral pathways",
-  "Critical care of poisoned patients",
-  "Pharmacokinetics of overdose",
-  "Chelation therapy"
+  "Poisoning and overdose",
+  "Critical care toxicology",
+  "Emergency toxicology",
+  "Magnesium toxicity",
+  "Acetaminophen toxicity",
+  "Organophosphate poisoning",
+  "Cyanide poisoning",
+  "Iron overdose"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-01",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,105 +1,409 @@
 {
  "medical": true,
+ "clinicalScope": "Gram-negative bacteria causing infection in adults and children in East African and other low-resource hospitals",
+ "title": "Gram-negative bacteria",
  "subject": "Microbiology & immunology",
- "summary": "Gram‑negative bacteria have a thin peptidoglycan layer between inner and outer membranes, the latter containing lipopolysaccharide that drives endotoxin shock. Their outer membrane limits drug entry, making infections harder to treat, especially in low‑resource settings.",
+ "summary": "Gram-negative bacteria are common germs that can cause pneumonia, diarrhoea, urinary tract infection, sepsis and meningitis. Technically they have an inner membrane, a thin peptidoglycan layer and an outer membrane containing lipopolysaccharide endotoxin.",
  "aka": [
-  "G‑ bacteria",
-  "Gram‑negative rods/cocci"
+  "Gram-negative bacilli",
+  "Gram-negative rods"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Enterobacteriaceae and non-fermenters such as Escherichia coli, Klebsiella, Salmonella, Shigella, Pseudomonas and Acinetobacter"
+  },
+  {
+   "a": "Spread",
+   "b": "Faecal-oral route, contaminated water or food, person-to-person contact, medical devices and hospital spread"
+  },
+  {
+   "a": "Key test",
+   "b": "Gram stain shows pink rods; culture and sensitivity guide treatment"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Depends on syndrome and local resistance; use culture results and local guidelines"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Gram‑negative organisms are diverse (e.g., Enterobacterales, Pseudomonas, Neisseria). Clinically they cause infections ranging from urinary tract infection to sepsis, often in patients with comorbidities or compromised barriers.",
+   "h": "Classification and overview",
+   "p": "Gram-negative bacteria are classified by cell-wall structure and oxygen needs. Major groups include Enterobacteriaceae and non-fermenting Gram-negative bacilli.",
    "b": [
-    "Thin peptidoglycan, outer membrane with LPS",
-    "Porins allow selective entry of nutrients and antibiotics"
+    "Gram-negative bacteria stain pink because the thin peptidoglycan layer does not retain crystal violet after decolourisation",
+    "Enterobacteriaceae are facultative anaerobes and include Escherichia coli, Klebsiella, Salmonella, Shigella, Proteus and Serratia",
+    "Non-fermenters such as Pseudomonas aeruginosa and Acinetobacter species are often environmental and can colonise hospital equipment",
+    "Many cause community infections such as diarrhoea, urinary tract infection and pneumonia",
+    "Others cause healthcare-associated infections, especially in intensive care units and after surgery",
+    "Some are part of normal gut flora but cause disease when they enter sterile sites or the bloodstream"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The outer membrane contains lipopolysaccharide (LPS) with lipid A (endotoxin) and core polysaccharide; a periplasmic space houses enzymes; inner membrane has typical phospholipids.",
+   "h": "Morphology and structure",
+   "p": "Gram-negative cells have a complex envelope with two membranes separated by a thin peptidoglycan layer. The outer membrane contains lipopolysaccharide, lipoproteins and porins.",
    "b": [
-    "LPS triggers cytokine storm when released",
-    "Porin loss or mutation → carbapenem resistance"
+    "Inner cytoplasmic membrane encloses the cytoplasm and contains transport and respiratory proteins",
+    "Thin peptidoglycan layer lies in the periplasmic space and gives less rigid wall strength than Gram-positive bacteria",
+    "Outer membrane contains lipopolysaccharide in the outer leaflet and phospholipids in the inner leaflet",
+    "Lipoproteins anchor the outer membrane to the underlying peptidoglycan layer",
+    "Porin proteins form water-filled channels that allow small nutrients and some antibiotics to enter",
+    "Lipopolysaccharide consists of lipid A, core polysaccharide and O-specific side chain"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Most are acquired via endogenous flora (gut, skin) or environmental exposure (water, soil). Nosocomial spread occurs through contaminated devices or hands.",
+   "h": "Virulence factors",
+   "p": "Virulence factors help Gram-negative bacteria attach, invade, evade immunity and damage host tissues. Endotoxin release can trigger severe inflammation and shock.",
    "b": [
-    "Fomites, urinary catheters, ventilators are high‑risk"
+    "Pili and fimbriae mediate attachment to respiratory, urinary or intestinal epithelial cells",
+    "Capsules such as the Klebsiella polysaccharide capsule resist phagocytosis by neutrophils",
+    "Outer membrane and porins restrict entry of many antibiotics, disinfectants and complement components",
+    "Lipid A of lipopolysaccharide is the endotoxin released when bacteria die or divide",
+    "Endotoxin activates Toll-like receptor 4 and can cause fever, low blood pressure and organ failure",
+    "Some strains produce enterotoxins, Shiga toxin or exotoxins that damage intestinal or other tissues"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Common syndromes: urinary tract infection, intra‑abdominal infection, pneumonia, meningitis, septicemia, wound infection. Severity is staged by sepsis criteria (SIRS → sepsis → septic shock).",
+   "h": "Transmission and epidemiology",
+   "p": "Transmission depends on the organism and setting, with faecal-oral spread common in enteric infections and device-related spread in hospitals. Low-resource settings face water, sanitation and overcrowding challenges.",
    "b": [
-    "Enterobacterales → ESBL‑producing UTIs",
-    "Pseudomonas aeruginosa → ventilator‑associated pneumonia"
+    "Enteric organisms spread through contaminated water, food, hands and flies in areas with poor sanitation",
+    "Person-to-person spread occurs in households, schools and wards, especially where hand hygiene is limited",
+    "Healthcare spread happens via contaminated hands, endoscopes, ventilators, catheters and shared equipment",
+    "Pseudomonas and Acinetobacter can survive in moist hospital environments and on sinks and taps",
+    "Risk factors include malnutrition, young age, old age, immunosuppression, antibiotics and invasive devices",
+    "Outbreaks of cholera, dysentery and typhoid are linked to unsafe water and crowded camps or settlements"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Gram stain shows pink rods/cocci; culture on MacConkey selects lactose‑fermenters. Identify species and resistance via biochemical panels or MALDI‑TOF.",
+   "h": "Pathogenesis and host response",
+   "p": "Gram-negative bacteria have an outer membrane containing lipopolysaccharide, with lipid A anchoring it to the cell wall. When bacteria die, lipid A is released as endotoxin, triggering inflammation and fever.",
+   "b": [
+    "Outer membrane blocks many antibiotics and disinfectants, making treatment harder than for Gram-positive bacteria.",
+    "Lipid A endotoxin released on bacterial death activates immune cells and causes fever and shock.",
+    "Porins allow small molecules through but restrict larger drugs, contributing to intrinsic resistance.",
+    "Thin peptidoglycan layer lies between inner and outer membranes, unlike the thick wall of Gram-positive bacteria.",
+    "Endotoxin stimulates cytokines that can cause low blood pressure and organ failure in severe infection."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Infection may cause fever, low blood pressure, and organ dysfunction depending on the site. Severe endotoxin release can lead to septic shock.",
+   "b": [
+    "Fever and rigors often accompany Gram-negative bloodstream infection.",
+    "Low blood pressure and fast pulse suggest endotoxin-driven septic shock.",
+    "Urinary infection causes burning urination and flank pain if kidneys are involved.",
+    "Pneumonia produces cough, shortness of breath, and lung infiltrates.",
+    "Abdominal sepsis may cause peritonitis and intra-abdominal abscess.",
+    "Meningitis presents with fever, headache, neck stiffness, and altered consciousness."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Specimen choice depends on the suspected site, such as blood, urine, sputum, or cerebrospinal fluid. Gram stain and culture identify the organism and guide treatment.",
+   "b": [
+    "Gram stain shows pink rods; culture confirms species and antibiotic sensitivity.",
+    "Blood culture positive in bloodstream infection; repeat if clinically suspected despite first negative.",
+    "Urine culture with significant colony count supports urinary tract infection.",
+    "CSF white cells, protein, glucose, and culture diagnose bacterial meningitis.",
+    "Lactate high and blood pressure low indicate severe sepsis or septic shock.",
+    "Endotoxin testing is not routine; clinical and culture results guide management."
+   ],
    "t": [
     {
-     "a": "Gram stain",
-     "b": "Is the organism Gram‑negative? Pink cells confirm Gram‑negative morphology"
+     "a": "Gram stain and culture",
+     "b": "Identifies pink rods and guides antibiotic choice by sensitivity."
     },
     {
-     "a": "MacConkey agar",
-     "b": "Does the organism grow on selective media? Growth indicates Gram‑negative Enterobacterales"
+     "a": "Blood lactate",
+     "b": "High lactate with low blood pressure indicates severe sepsis or septic shock."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Start empiric broad‑spectrum β‑lactam (e.g., ceftriaxone) plus aminoglycoside for severe sepsis; de‑escalate based on susceptibility. Use monobactam (aztreonam) for β‑lactam allergy. Source control (drain abscess, remove catheter) is essential.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Empiric antibiotics cover likely Gram-negative pathogens until culture results are available. De-escalate based on sensitivity and source control where needed.",
    "b": [
-    "β‑lactams target penicillin‑binding proteins; porin entry needed",
-    "Avoid fluoroquinolones in high‑risk resistance settings"
+    "Choose empiric therapy based on local resistance patterns and infection site.",
+    "Beta-lactams act on cell wall synthesis; outer membrane limits drug entry.",
+    "Aminoglycosides concentrate in kidneys and require monitoring where available.",
+    "Carbapenems are reserved for resistant or severe infections to preserve efficacy.",
+    "Source control, such as draining abscesses, is essential alongside antibiotics.",
+    "Avoid unnecessary antibiotics to limit resistance in low-resource settings."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember LPS = endotoxin → fever, hypotension, DIC. In low‑resource hospitals, prioritize source control and use carbapenem‑sparing regimens when susceptibility unknown.",
+   "h": "Resistance",
+   "p": "Gram-negative bacteria have a thin peptidoglycan layer between inner and outer membranes, with lipopolysaccharide (LPS) in the outer membrane acting as a barrier to antibiotics. Resistance emerges through LPS modifications, enzyme production, and efflux pumps that expel drugs.",
    "b": [
-    "Septic shock from Gram‑negative sepsis meets ≥2 SIRS criteria + hypotension despite fluids"
+    "Efflux pumps actively expel multiple antibiotic classes from the cell",
+    "Porin loss or mutation reduces antibiotic entry into the periplasm",
+    "Extended-spectrum beta-lactamases (ESBLs) hydrolyze cephalosporins and penicillins",
+    "AmpC beta-lactamases confer resistance to cefoxitin and aztreonam",
+    "Carbapenemases destroy carbapenems, the last-resort drug class",
+    "Target site mutations alter penicillin-binding proteins reducing drug binding"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Preventing Gram-negative infections requires infection control, safe water, and appropriate antibiotic use to limit resistance spread in hospitals and communities.",
+   "b": [
+    "Hand hygiene with soap or alcohol-based rub breaks transmission",
+    "Contact precautions isolate patients with multi-drug resistant organisms",
+    "Safe water and sanitation reduce enteric Gram-negative acquisition",
+    "Antibiotic stewardship limits selection pressure for resistance",
+    "Vaccination against specific pathogens like pneumococcus prevents secondary infections",
+    "Screening high-risk contacts identifies carriers for targeted isolation"
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Gram-negative sepsis often results from uncontrolled endotoxin (LPS) release triggering systemic inflammation, hypotension, and organ failure. Mortality rises with delay in appropriate therapy.",
+   "b": [
+    "Septic shock features hypotension unresponsive to fluid resuscitation",
+    "Disseminated intravascular coagulation consumes clotting factors",
+    "Acute kidney injury results from tubular hypoperfusion and endotoxin",
+    "Acute respiratory distress syndrome (ARDS) from capillary leak and inflammation",
+    "Meningitis occurs with CNS invasion by organisms like Neisseria meningitidis",
+    "Endophthalmitis presents as intraocular inflammation post-trauma or surgery"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect you to recognise Gram-negative sepsis, interpret resistance mechanisms, and choose appropriate empiric therapy based on local epidemiology and risk factors.",
+   "b": [
+    "Ask about recent antibiotics, hospital admissions, and travel to endemic areas",
+    "Look for fever, rigors, and signs of end-organ hypoperfusion",
+    "Blood cultures before antibiotics are mandatory for definitive diagnosis",
+    "Empiric therapy typically covers Pseudomonas and Enterobacteriaceae",
+    "De-escalate based on culture results and susceptibility patterns",
+    "Recognize red flags: altered mental status, low urine output, and lactate >4 mmol/L"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly progressive hypotension, altered mental status, oliguria, or skin mottling in a patient with suspected Gram‑negative infection"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why are Gram‑negative infections harder to treat than Gram‑positive?",
-   "a": "The outer membrane blocks many antibiotics and disinfectants, and LPS can trigger severe systemic inflammation."
+   "q": "How does Gram-negative sepsis differ from typical sepsis?",
+   "a": "Presence of hypotension unresponsive to fluids and high mortality if untreated."
   },
   {
-   "q": "What is the clinical significance of lipid A?",
-   "a": "Lipid A is the toxic component of LPS; when released it activates macrophages, causing fever, vasodilation, and potentially septic shock."
+   "q": "What is the significance of a positive blood culture for Gram-negative rods?",
+   "a": "Confirms bacteremia; source control and appropriate antibiotics are critical."
   },
   {
-   "q": "When should aztreonam be used?",
-   "a": "In patients with severe β‑lactam allergy needing coverage for aerobic Gram‑negative organisms, especially Pseudomonas."
+   "q": "Why are aminoglycosides often avoided in resource-limited settings for Gram-negative infections?",
+   "a": "Risk of nephrotoxicity and ototoxicity, especially with dehydration and lack of monitoring."
   }
  ],
  "exam": [
-  "Explain how LPS contributes to septic shock and how this guides supportive care.",
-  "List the stepwise approach to empiric therapy for suspected Gram‑negative sepsis in a resource‑limited hospital.",
-  "Interpret a Gram stain showing pink rods and a positive MacConkey growth – what organism groups are possible and what resistance mechanisms should be considered?"
+  "What is the defining clinical feature of severe Gram-negative sepsis? — Hypotension persisting despite adequate fluid resuscitation and elevated serum lactate.",
+  "Which sign localizes a Gram-negative liver abscess? — Right upper quadrant tenderness with fever; ultrasound shows complex fluid with debris levels.",
+  "Why is fluoroquinolone resistance a major concern in Enterobacter cloacae infections? — Due to inducible chromosomal AmpC beta-lactamase production triggered by beta-lactam exposure.",
+  "What distinguishes ventilator-associated pneumonia caused by Pseudomonas aeruginosa? — New infiltrate plus purulent secretions; risk factors include prolonged intubation and prior antibiotics.",
+  "Which investigation confirms the diagnosis of suspected Gram-negative meningitis? — Lumbar puncture with CSF showing neutrophilic pleocytosis, low glucose, and positive Gram stain.",
+  "What is the recommended first-line empiric therapy for severe Gram-negative sepsis in adults? — A beta-lactam (e.g., ceftriaxone or meropenem) plus aminoglycoside or fluoroquinolone if locally susceptible.",
+  "Why is carbapenem resistance in Klebsiella pneumoniae a critical treatment challenge? — Due to production of carbapenemases (e.g., KPC, NDM) limiting almost all beta-lactam options.",
+  "How does typhoid fever differ from other acute febrile illnesses in endemic areas? — Insidious onset, relative bradycardia, rose spots, and positive Widal test or blood culture for Salmonella Typhi.",
+  "What is the key public health measure to prevent Gram-negative neonatal sepsis? — Chlorhexidine cord care and clean delivery practices.",
+  "Which antibiotic class is generally avoided in pediatric Gram-negative infections due to cartilage toxicity? — Fluoroquinolones.",
+  "What is the typical clinical presentation of uncomplicated cystitis in women? — Dysuria, frequency, and suprapubic discomfort without systemic signs."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe sepsis from a Gram-negative infection develops hypotension and fever. Which bacterial component most directly drives this systemic inflammatory response?",
+   "o": [
+    "Peptidoglycan",
+    "Lipid A of lipopolysaccharide",
+    "Teichoic acid",
+    "Capsular polysaccharide",
+    "Outer membrane protein A"
+   ],
+   "a": 1,
+   "e": "Lipid A is the toxic endotoxin portion of LPS released when Gram-negative cells die, triggering cytokine release and shock. Peptidoglycan and teichoic acid are mainly Gram-positive wall components; capsule and OmpA are not the primary endotoxin."
+  },
+  {
+   "q": "Which feature of the Gram-negative outer membrane best explains intrinsic resistance to many antibiotics?",
+   "o": [
+    "Thick peptidoglycan layer",
+    "Porin channels restricting entry",
+    "Absence of cell wall",
+    "Production of beta-lactamase only",
+    "Mycolic acid in the membrane"
+   ],
+   "a": 1,
+   "e": "The outer membrane with porins limits entry of large or hydrophobic molecules, contributing to intrinsic resistance. Gram-negative bacteria have thin peptidoglycan, possess a cell wall, beta-lactamase is acquired not universal, and mycolic acid is seen in mycobacteria."
+  },
+  {
+   "q": "A urine culture grows a lactose-fermenting Gram-negative rod. Which organism is most likely?",
+   "o": [
+    "Escherichia coli",
+    "Salmonella Typhi",
+    "Pseudomonas aeruginosa",
+    "Vibrio cholerae",
+    "Klebsiella pneumoniae"
+   ],
+   "a": 0,
+   "e": "E. coli is a common lactose-fermenting enteric Gram-negative rod causing urinary infection. Salmonella and Vibrio are typically non-lactose fermenters; Pseudomonas is non-lactose fermenting and oxidase positive; Klebsiella ferments lactose but is less common in uncomplicated UTI."
+  },
+  {
+   "q": "Which laboratory finding supports a diagnosis of Gram-negative bacteraemia?",
+   "o": [
+    "Gram-positive cocci in clusters on blood smear",
+    "Gram-negative rods on blood culture",
+    "Acid-fast bacilli in sputum",
+    "Positive Widal test alone",
+    "Positive malaria rapid test"
+   ],
+   "a": 1,
+   "e": "Isolation of Gram-negative rods from blood culture confirms Gram-negative bacteraemia. Gram-positive cocci indicate Gram-positive infection; acid-fast bacilli suggest mycobacteria; Widal and malaria tests do not identify bacteraemia."
+  },
+  {
+   "q": "A child with watery diarrhoea and severe dehydration has rice-water stools. Which Gram-negative organism is most likely?",
+   "o": [
+    "Vibrio cholerae",
+    "Shigella dysenteriae",
+    "Salmonella enterica",
+    "Enterotoxigenic E. coli",
+    "Campylobacter jejuni"
+   ],
+   "a": 0,
+   "e": "Vibrio cholerae causes profuse watery rice-water stools and dehydration. Shigella typically causes bloody mucoid stools; Salmonella and Campylobacter often cause fever and abdominal pain; ETEC causes watery diarrhoea but not classically rice-water stools."
+  },
+  {
+   "q": "Which mechanism is most important for complement-mediated killing of Gram-negative bacteria?",
+   "o": [
+    "Opsonisation by IgM alone",
+    "Formation of membrane attack complex",
+    "Neutrophil chemotaxis only",
+    "Alternative pathway inhibition",
+    "Capsular polysaccharide degradation"
+   ],
+   "a": 1,
+   "e": "The terminal complement components form the membrane attack complex, creating pores in the Gram-negative outer membrane and causing lysis. IgM alone does not kill; chemotaxis recruits cells; inhibition would reduce killing; capsule degradation is not complement killing."
+  },
+  {
+   "q": "A 28-year-old woman has lower abdominal pain, cervical motion tenderness, and purulent cervical discharge. Which Gram-negative organism is most commonly implicated alongside Chlamydia trachomatis in this syndrome?",
+   "o": [
+    "Neisseria gonorrhoeae",
+    "Escherichia coli",
+    "Klebsiella pneumoniae",
+    "Pseudomonas aeruginosa",
+    "Proteus mirabilis"
+   ],
+   "a": 0,
+   "e": "Neisseria gonorrhoeae is a Gram-negative diplococcus and a common cause of pelvic inflammatory disease with Chlamydia trachomatis. The other options are enteric or environmental Gram-negative rods not typical causes of cervicitis."
+  },
+  {
+   "q": "A 65-year-old man with diabetes develops fever, rigors, and hypotension after a urinary tract infection caused by Escherichia coli. Which Gram-negative cell wall component is primarily responsible for the systemic inflammatory response?",
+   "o": [
+    "Lipid A of lipopolysaccharide",
+    "Peptidoglycan",
+    "Teichoic acid",
+    "Porin protein",
+    "Outer membrane lipoprotein"
+   ],
+   "a": 0,
+   "e": "Lipid A is the toxic component of endotoxin in the Gram-negative outer membrane and triggers cytokine release and shock. Peptidoglycan and teichoic acid are Gram-positive wall components; porins and lipoproteins are structural, not the main endotoxin."
+  },
+  {
+   "q": "A 2-year-old child with meningitis has a Gram-negative diplococcus on cerebrospinal fluid Gram stain. Which vaccine-preventable organism is the likely cause?",
+   "o": [
+    "Neisseria meningitidis",
+    "Haemophilus influenzae",
+    "Streptococcus pneumoniae",
+    "Escherichia coli",
+    "Salmonella Typhi"
+   ],
+   "a": 0,
+   "e": "Neisseria meningitidis is a Gram-negative diplococcus causing epidemic meningitis and is vaccine-preventable. Haemophilus influenzae is a Gram-negative coccobacillus, not a diplococcus; the others are not diplococci."
+  },
+  {
+   "q": "A 30-year-old pregnant woman at 20 weeks has asymptomatic bacteriuria with Escherichia coli. Which antibiotic class should be avoided in the first trimester because of teratogenic risk?",
+   "o": [
+    "Trimethoprim",
+    "Amoxicillin",
+    "Nitrofurantoin",
+    "Cephalexin",
+    "Fosfomycin"
+   ],
+   "a": 0,
+   "e": "Trimethoprim is a folate antagonist and is avoided in the first trimester because of neural tube defect risk. The other listed agents are generally considered acceptable options in pregnancy when clinically indicated."
+  },
+  {
+   "q": "A 45-year-old man with cirrhosis and ascites has fever and abdominal tenderness. Diagnostic paracentesis shows ascitic fluid with 250 or more neutrophils per mm3. What is the most likely diagnosis?",
+   "o": [
+    "Spontaneous bacterial peritonitis",
+    "Secondary peritonitis",
+    "Hepatic encephalopathy",
+    "Portal vein thrombosis",
+    "Ascites without infection"
+   ],
+   "a": 0,
+   "e": "Ascitic fluid with 250 or more neutrophils per mm3 defines spontaneous bacterial peritonitis, commonly caused by enteric Gram-negative bacteria in cirrhosis. Secondary peritonitis usually requires a surgical source and polymicrobial culture."
+  },
+  {
+   "q": "A 50-year-old woman with pyelonephritis due to extended-spectrum beta-lactamase-producing Escherichia coli is being treated. Which class of antibiotics is generally preferred for serious infections caused by these organisms?",
+   "o": [
+    "Carbapenems",
+    "First-generation cephalosporins",
+    "Aminoglycosides alone",
+    "Tetracyclines",
+    "Macrolides"
+   ],
+   "a": 0,
+   "e": "Carbapenems are generally preferred for serious infections caused by extended-spectrum beta-lactamase-producing Enterobacterales because the enzymes hydrolyse many beta-lactams. Monotherapy with aminoglycosides or older classes is not preferred."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the structure and function of the Gram-negative outer membrane.",
+   "marks": 5,
+   "answer": "The outer membrane is composed of lipopolysaccharides (LPS), lipoproteins, and proteins. It acts as a significant barrier against antibiotics, disinfectants, and harmful substances. Porin proteins form channels allowing passage of specific molecules. Lipoproteins anchor the membrane to the peptidoglycan layer, maintaining structural integrity."
+  },
+  {
+   "q": "Explain the role of Lipid A in Gram-negative sepsis.",
+   "marks": 5,
+   "answer": "Lipid A is the terminal cytotoxic component of lipopolysaccharide (LPS) anchored to the outer membrane. Upon bacterial cell death, Lipid A is released, triggering a potent inflammatory response. This leads to fever, septic shock, and activation of the complement cascade, contributing to multi-organ failure."
+  },
+  {
+   "q": "List three clinical features of Gram-negative bacteraemia in a low-resource setting.",
+   "marks": 5,
+   "answer": "Common features include fever, hypotension, and tachycardia. Patients may present with rigors and altered mental status. Local signs at the infection site, such as wound redness or urinary symptoms, are often present depending on the source."
+  },
+  {
+   "q": "Describe the diagnostic approach for suspected Gram-negative meningitis.",
+   "marks": 5,
+   "answer": "Diagnosis requires lumbar puncture with cerebrospinal fluid (CSF) analysis. Key findings include low glucose, elevated white cell count with neutrophil predominance, and positive Gram stain. Empirical therapy should cover common pathogens while awaiting sensitivities. India ink stain may be used if fungal co-infection is suspected."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Gram-negative bacterial sepsis: causes, pathophysiology, clinical features, investigations, and management.",
+   "marks": 20,
+   "answer": "Etiology and Pathophysiology (6 marks): Gram-negative sepsis is commonly caused by enteric bacteria such as Escherichia coli, Klebsiella pneumoniae, and Pseudomonas aeruginosa. Pathogenesis involves endotoxin (LPS) release upon bacterial death. Lipid A triggers cytokine storm, endothelial damage, coagulopathy, and hypotension. In low-resource settings, malnutrition and HIV co-infection increase risk. Clinical Features (4 marks): Patients present with sustained fever, rigors, and hypotension. Tachycardia and tachypnoea are common. Signs of end-organ dysfunction include altered mental status, oliguria, and skin mottling. Septic shock may develop rapidly. Investigations (4 marks): Blood cultures are mandatory before antibiotic initiation. Full blood count may show leucocytosis or leucopenia. Lactate indicates tissue perfusion. Empirical Gram-negative coverage includes third-generation cephalosporins or carbapenems. Imaging localises the source. CSF analysis if meningitis suspected. Management (4 marks): Immediate fluid resuscitation with crystalloids is critical. Broad-spectrum antibiotics covering Gram-negatives and anaerobes should be started within one hour. Source control (drainage/debridement) is essential. Vasopressors for refractory hypotension. De-escalation based on sensitivities. Supportive care for organ failure. Complications (2 marks): Complications include acute respiratory distress syndrome (ARDS), disseminated intravascular coagulation (DIC), acute kidney injury, and death. Prolonged ICU stay and rehabilitation needs are common in survivors."
+  }
  ],
  "related": [
-  "Gram‑positive bacteria",
-  "Antibiotic resistance mechanisms",
-  "Sepsis and septic shock",
-  "Nosocomial infections",
-  "Urinary tract infections",
-  "Ventilator‑associated pneumonia"
+  "Urinary Tract Infections",
+  "Sepsis and Septic Shock",
+  "Meningitis",
+  "Typhoid Fever",
+  "Hospital-Acquired Pneumonia",
+  "Antimicrobial Resistance",
+  "Neonatal Sepsis",
+  "Liver Abscess"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

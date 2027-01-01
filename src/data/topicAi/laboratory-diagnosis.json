@@ -1,92 +1,433 @@
 {
  "medical": true,
+ "clinicalScope": "Streptococcus pneumoniae infection in adults and children in East African and low-resource hospitals",
+ "title": "Streptococcus pneumoniae Laboratory Diagnosis",
  "subject": "Microbiology & immunology",
- "summary": "Laboratory diagnosis is a clinician’s detective work: choose the right sample, test, and interpretation to guide treatment. In low‑resource settings, prioritize rapid, affordable methods and know when to rely on clinical judgment.",
+ "summary": "Streptococcus pneumoniae is a bacterium that causes pneumonia, meningitis, and ear infections. It is a Gram-positive, lancet-shaped diplococcus that is alpha-haemolytic on blood agar, optochin-sensitive, and bile-soluble.",
  "aka": [
-  "Lab diagnosis",
-  "Microbiological testing"
+  "Pneumococcus",
+  "Diplococcus pneumoniae"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Streptococcus pneumoniae"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets and close person-to-person contact"
+  },
+  {
+   "a": "Key test",
+   "b": "Gram stain, culture, optochin and bile solubility, urine antigen"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Benzylpenicillin where susceptible; ceftriaxone for severe disease"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Clinical suspicion drives the laboratory workup. The goal is to identify the pathogen, its resistance profile, and the infection site, while considering resource constraints.",
+   "h": "Classification and overview",
+   "p": "Streptococcus pneumoniae is a Gram-positive bacterium in the genus Streptococcus. It is a leading cause of community-acquired pneumonia, bacterial meningitis, otitis media, and sepsis worldwide.",
    "b": [
-    "Sample type matters",
-    "Rapid tests save time",
-    "Confirmatory tests are gold standard"
+    "Classified as a Gram-positive, catalase-negative, facultative anaerobic coccus",
+    "Arranges characteristically in lancet-shaped diplococci and short chains",
+    "More than ninety serotypes are defined by capsular polysaccharide differences",
+    "Major cause of pneumonia, meningitis, otitis media, sinusitis, and bacteremia",
+    "High burden in children, older adults, and people with HIV in East Africa",
+    "Carriage in the nasopharynx is common and often asymptomatic"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Microbes vary in size, shape, staining, and growth requirements. Recognizing these traits narrows the differential and informs the choice of diagnostic tests.",
+   "h": "Morphology and structure",
+   "p": "The organism appears as Gram-positive cocci, typically in pairs with pointed ends. A thick polysaccharide capsule surrounds the cell wall and determines serotype and virulence.",
    "b": [
-    "Gram stain distinguishes Gram‑positive vs. Gram‑negative",
-    "Culture media reveal growth patterns",
-    "Molecular probes target species‑specific DNA"
+    "Gram-positive, lancet-shaped diplococci on Gram stain of sputum or CSF",
+    "Capsule made of polysaccharide; more than ninety serotypes identified",
+    "Cell wall contains teichoic acid and peptidoglycan; alpha-haemolytic on blood agar",
+    "Optochin-sensitive and bile-soluble, distinguishing it from other alpha-haemolytic streptococci",
+    "Lacks Lancefield group antigens; not classified by the Lancefield system",
+    "Colonies are small, grey, moist, and alpha-haemolytic after overnight incubation"
+   ]
+  },
+  {
+   "h": "Virulence factors",
+   "p": "The polysaccharide capsule is the main virulence factor because it prevents phagocytosis. Pneumolysin and surface proteins help the bacterium invade tissue and evade immune clearance.",
+   "b": [
+    "Polysaccharide capsule prevents opsonisation and phagocytosis by neutrophils",
+    "Pneumolysin damages host cell membranes and stimulates inflammation",
+    "Surface adhesins bind to nasopharyngeal and respiratory epithelial cells",
+    "IgA protease cleaves secretory immunoglobulin A on mucosal surfaces",
+    "Autolysin releases cell-wall components that trigger strong inflammatory responses",
+    "Capsular type influences invasiveness and vaccine coverage"
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "Transmission occurs through respiratory droplets from coughing, sneezing, or close contact. Asymptomatic nasopharyngeal carriage is common and seeds outbreaks in crowded settings.",
+   "b": [
+    "Spread by respiratory droplets and direct contact with oral secretions",
+    "Nasopharyngeal carriage is common in children and adults without symptoms",
+    "Risk increases with crowding, indoor cooking smoke, and winter or dry seasons",
+    "Invasive disease is more frequent in young children, older adults, and HIV infection",
+    "Sickle-cell disease, splenectomy, and chronic lung disease raise susceptibility",
+    "Pneumococcal conjugate vaccines reduce carriage and invasive disease"
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "Streptococcus pneumoniae is a Gram-positive, lancet-shaped diplococcus that colonises the nasopharynx and can invade sterile sites such as lung, blood, meninges, or middle ear. Its polysaccharide capsule resists phagocytosis, while pneumolysin damages host cells and triggers inflammation.",
+   "b": [
+    "Inhalation or aspiration deposits organisms in alveoli, causing consolidation and lobar pneumonia with cough, fever, and dyspnoea.",
+    "Bloodstream invasion causes bacteraemia and sepsis, with fever, tachycardia, hypotension, and possible multi-organ failure.",
+    "Meningeal invasion causes meningitis with fever, headache, neck stiffness, photophobia, and altered consciousness.",
+    "Otitis media follows Eustachian tube spread, causing ear pain, fever, and conductive hearing loss.",
+    "Capsule prevents opsonophagocytosis; complement and antibody-mediated opsonisation are key host defences.",
+    "Pneumolysin activates complement and damages ciliated epithelium, promoting tissue injury and inflammation."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Pneumococcal disease ranges from mild otitis media to fatal pneumonia, bacteraemia, or meningitis. Presentation depends on the site invaded and the patient's immune status.",
+   "b": [
+    "Pneumonia: productive cough with rust-coloured sputum, high fever, pleuritic chest pain, tachypnoea, and crackles or bronchial breath sounds.",
+    "Meningitis: fever, severe headache, vomiting, neck stiffness, positive Kernig or Brudzinski sign, photophobia, and altered consciousness.",
+    "Bacteraemia without focus: fever, rigors, tachycardia, and hypotension in severe sepsis.",
+    "Otitis media: ear pain, fever, irritability in children, and reduced hearing with tympanic membrane redness or bulging.",
+    "Sinusitis: facial pain, nasal congestion, purulent discharge, and postnasal drip.",
+    "High-risk groups include young children, elderly adults, asplenic or hyposplenic patients, and those with HIV, alcohol use disorder, or chronic lung disease."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis combines microscopy, culture, antigen detection, and molecular testing depending on the specimen and clinical syndrome. Culture remains the gold standard for confirmation and susceptibility testing.",
+   "b": [
+    "Gram stain of sputum or CSF shows Gram-positive lancet-shaped diplococci, supporting presumptive diagnosis.",
+    "Blood agar culture shows alpha-haemolysis; optochin sensitivity and bile solubility confirm S. pneumoniae.",
+    "Urine pneumococcal antigen detects C-polysaccharide and remains positive after antibiotics, useful in pneumonia and meningitis.",
+    "CSF findings in bacterial meningitis: raised white cells with neutrophil predominance, raised protein, low glucose, and low glucose-to-serum ratio.",
+    "PCR detects pneumococcal DNA in blood, CSF, or respiratory samples with high sensitivity and specificity.",
+    "Lactate dehydrogenase and procalcitonin may support bacterial infection but are not specific for pneumococcus."
    ],
    "t": [
     {
      "a": "Gram stain",
-     "b": "Gram‑positive cocci in chains suggest staphylococci; Gram‑negative diplococci suggest Neisseria; acid‑fast rods indicate mycobacteria."
+     "b": "Gram-positive lancet-shaped diplococci in sputum or CSF supports presumptive pneumococcal infection."
     },
     {
-     "a": "Culture on selective media",
-     "b": "Selective media inhibit contaminants and highlight the pathogen (e.g., blood agar for S. pneumoniae)."
+     "a": "Blood culture",
+     "b": "Growth of S. pneumoniae confirms bacteraemia and guides antibiotic susceptibility."
+    },
+    {
+     "a": "Urine antigen",
+     "b": "Positive C-polysaccharide antigen supports pneumococcal pneumonia or meningitis, even after antibiotics."
+    },
+    {
+     "a": "CSF analysis",
+     "b": "Neutrophil pleocytosis, high protein, low glucose, and low glucose-to-serum ratio indicate bacterial meningitis."
+    },
+    {
+     "a": "PCR",
+     "b": "Detects pneumococcal DNA rapidly in sterile or respiratory samples, especially when culture is negative."
     }
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Understanding how a pathogen spreads and replicates helps choose appropriate specimens and anticipate complications.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Empirical treatment depends on syndrome, local resistance patterns, and severity. Definitive therapy is narrowed by culture and susceptibility results.",
    "b": [
-    "Direct contact, droplets, vectors, food",
-    "Latency periods affect sample timing"
-   ],
-   "t": [
-    {
-     "a": "PCR",
-     "b": "Detects pathogen DNA in blood, CSF, or respiratory secretions, especially when culture is negative or antibiotics have been started."
-    },
-    {
-     "a": "Antigen test",
-     "b": "Presence of specific polysaccharide or protein antigens, confirming infection even after antibiotics."
-    }
+    "Community-acquired pneumonia: beta-lactam such as amoxicillin or benzylpenicillin, with macrolide or respiratory fluoroquinolone if atypical coverage is needed.",
+    "Meningitis: high-dose intravenous benzylpenicillin or third-generation cephalosporin such as ceftriaxone or cefotaxime, plus dexamethasone before or with first antibiotic.",
+    "Otitis media: high-dose amoxicillin first line; observe without antibiotics in selected mild cases.",
+    "Penicillin allergy: use respiratory fluoroquinolone or doxycycline depending on syndrome and local guidance.",
+    "Beta-lactams inhibit cell-wall synthesis by binding penicillin-binding proteins; resistance arises through altered penicillin-binding proteins.",
+    "Macrolides inhibit the 50S ribosomal subunit; fluoroquinolones inhibit DNA gyrase and topoisomerase IV."
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Streptococcus pneumoniae is a Gram-positive, lancet-shaped diplococcus and alpha-haemolytic bacterium. It causes pneumonia, meningitis, otitis media and sinusitis, especially in young children and older adults.",
+   "b": [
+    "Penicillin resistance arises from altered penicillin-binding proteins reducing beta-lactam binding.",
+    "Macrolide resistance occurs through target-site methylation or efflux pumps.",
+    "Co-trimoxazole resistance is common and limits empirical use in some settings.",
+    "Serotype replacement after vaccination can introduce resistant non-vaccine strains.",
+    "Resistance is confirmed by disk diffusion or minimum inhibitory concentration testing.",
+    "Local antibiograms guide empirical therapy before culture results return."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Primary prevention stops infection before it occurs; secondary prevention detects disease early; tertiary prevention limits complications and disability.",
+   "b": [
+    "Primary: pneumococcal conjugate vaccine for infants and polysaccharide vaccine for high-risk adults.",
+    "Primary: reduce household crowding and indoor air pollution from cooking smoke.",
+    "Secondary: early recognition of fever, cough or altered consciousness prompts urgent care.",
+    "Secondary: blood culture and lumbar puncture in suspected invasive disease.",
+    "Tertiary: oxygen, hydration and seizure control reduce morbidity and death.",
+    "Public health: outbreak surveillance, vaccine coverage monitoring and antibiotic stewardship."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Invasive pneumococcal disease can damage lungs, brain, bloodstream and other organs, sometimes causing lasting disability or death.",
+   "b": [
+    "Pneumonia may progress to empyema with pus in the pleural space.",
+    "Meningitis can cause hearing loss, seizures or cognitive impairment.",
+    "Bacteraemia may seed endocarditis, arthritis or peritonitis.",
+    "Septic shock causes multi-organ failure and high mortality.",
+    "Otitis media may rupture the tympanic membrane or cause chronic effusion.",
+    "Sinusitis rarely extends to orbital cellulitis or intracranial abscess."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Focus on fever with cough, chest pain, confusion or neck stiffness and check vaccination and antibiotic history.",
+   "b": [
+    "Inspect for tachypnoea, cyanosis, reduced air entry and bronchial breathing.",
+    "Test neck flexion, Kernig and Brudzinski signs when meningitis is suspected.",
+    "Send blood culture before antibiotics and lumbar puncture if no contraindication.",
+    "Interpret urine pneumococcal antigen as supportive, not definitive, diagnosis.",
+    "Distinguish viral pneumonia, tuberculosis and staphylococcal pneumonia by exposure and findings.",
+    "Escalate to intensive care for hypotension, hypoxia or altered consciousness."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe sepsis",
-  "Neurologic deterioration",
-  "Unexplained shock"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "When is a culture unnecessary?",
-   "a": "If a rapid, highly specific test is positive and the patient is stable, culture may be deferred, but confirmatory testing is ideal."
+   "q": "What does Gram stain of sputum show in pneumococcal pneumonia?",
+   "a": "Gram-positive lancet-shaped diplococci."
   },
   {
-   "q": "Can a negative antigen test rule out infection?",
-   "a": "No; antigen tests have limited sensitivity, especially after antibiotics; a negative result should not preclude treatment if clinical suspicion remains."
+   "q": "What confirms Streptococcus pneumoniae after culture?",
+   "a": "Optochin sensitivity and bile solubility."
   },
   {
-   "q": "What if the lab cannot perform PCR?",
-   "a": "Use microscopy, culture, and antigen tests; repeat samples and consider empirical therapy guided by local resistance patterns."
+   "q": "When is urine antigen testing useful?",
+   "a": "For pneumonia or meningitis, including after antibiotics have started."
+  },
+  {
+   "q": "what is the most likely causative agent?",
+   "a": "Streptococcus pneumoniae."
+  },
+  {
+   "q": "what is the relationship between the pigeons and the disease?",
+   "a": "Pigeons are not related to Streptococcus pneumoniae disease."
+  },
+  {
+   "q": "discuss the pathogenesis and clinical presentation.",
+   "a": "Inhaled organisms colonise the nasopharynx, invade the lung, cause lobar consolidation with fever, cough, rusty sputum, pleuritic pain, and may progress to bacteraemia or meningitis."
   }
  ],
  "exam": [
-  "Explain why a Gram‑positive lancet‑shaped diplococcus on sputum Gram stain suggests pneumococcal pneumonia and how you would confirm it.",
-  "Describe the diagnostic algorithm for suspected tuberculosis in a patient with chronic cough in a high‑prevalence area.",
-  "Outline the steps you would take to diagnose and manage a patient with suspected meningitis when only a rapid antigen test is available."
+  "A patient has fever, cough, rusty sputum and lobar consolidation — what organism is most likely and what does Gram stain show? — Streptococcus pneumoniae; Gram-positive lancet-shaped diplococci.",
+  "Blood culture grows alpha-haemolytic colonies — how do you confirm Streptococcus pneumoniae? — Optochin sensitivity and bile solubility.",
+  "Urine antigen is positive after antibiotics have started — what does this indicate? — Pneumococcal antigen can still be detected despite prior antibiotic treatment.",
+  "CSF shows neutrophils, low glucose and high protein — which rapid test helps diagnose pneumococcal meningitis? — CSF antigen testing or PCR for pneumococcal DNA.",
+  "A patient with pneumonia fails to improve on first-line therapy — what should guide the next antibiotic choice? — Local antimicrobial guidelines and culture susceptibility results.",
+  "Why is a sputum Gram stain only presumptive in pneumonia? — Upper respiratory flora can contaminate the sample, so culture from a sterile site is the gold standard.",
+  "What specimen is best for definitive diagnosis of pneumococcal bacteraemia? — Blood culture collected before antibiotics.",
+  "How does bile solubility distinguish Streptococcus pneumoniae from other alpha-haemolytic streptococci? — Pneumococcus is bile soluble; other alpha-haemolytic streptococci are not.",
+  "A patient has meningitis and a positive pneumococcal urine antigen — what does this support? — Pneumococcal meningitis, supported by CSF studies and antigen or PCR testing.",
+  "What is the role of PCR in pneumococcal diagnosis? — Rapid detection of pneumococcal DNA with high sensitivity and specificity, especially when culture is negative or unavailable."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old patient with lobar pneumonia has sputum Gram stain showing Gram-positive lancet-shaped diplococci. Which organism is most likely?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Mycoplasma pneumoniae",
+    "Haemophilus influenzae"
+   ],
+   "a": 0,
+   "e": "Gram-positive lancet-shaped diplococci are characteristic of Streptococcus pneumoniae. Staphylococcus aureus forms grape-like clusters. Klebsiella pneumoniae is a Gram-negative rod. Mycoplasma pneumoniae lacks a cell wall and is not seen on Gram stain. Haemophilus influenzae is a Gram-negative coccobacillus."
+  },
+  {
+   "q": "A blood culture isolate shows alpha-hemolysis on blood agar and is sensitive to optochin. What does this indicate?",
+   "o": [
+    "Confirms Streptococcus pneumoniae",
+    "Suggests viridans streptococci",
+    "Indicates Enterococcus faecalis",
+    "Suggests Staphylococcus aureus",
+    "Confirms Klebsiella pneumoniae"
+   ],
+   "a": 0,
+   "e": "Alpha-hemolysis with optochin sensitivity identifies Streptococcus pneumoniae. Viridans streptococci are alpha-hemolytic but optochin resistant. Enterococcus faecalis is bile-esculin positive and optochin resistant. Staphylococcus aureus is beta-hemolytic and catalase positive. Klebsiella pneumoniae is a Gram-negative rod."
+  },
+  {
+   "q": "A patient with suspected pneumococcal meningitis has received antibiotics before lumbar puncture. Which test remains useful?",
+   "o": [
+    "Urine antigen test for pneumococcal C-polysaccharide",
+    "Blood culture only",
+    "Gram stain of sputum",
+    "Sputum culture",
+    "Chest X-ray"
+   ],
+   "a": 0,
+   "e": "The urine antigen test detects pneumococcal C-polysaccharide and can remain positive after antibiotics. Blood culture sensitivity falls after antibiotics. Sputum Gram stain and culture do not diagnose meningitis. Chest X-ray does not identify the causative organism."
+  },
+  {
+   "q": "Which finding on Tzanck smear supports herpesvirus infection rather than Streptococcus pneumoniae?",
+   "o": [
+    "Multinucleated giant cells with ground-glass chromatin",
+    "Gram-positive lancet-shaped diplococci",
+    "Alpha-hemolytic colonies on blood agar",
+    "Optochin-sensitive isolate",
+    "Bile-soluble organism"
+   ],
+   "a": 0,
+   "e": "Multinucleated giant cells with ground-glass chromatin are Tzanck cells seen in herpesvirus infections. Gram-positive lancet-shaped diplococci indicate Streptococcus pneumoniae. Alpha-hemolysis, optochin sensitivity, and bile solubility are pneumococcal culture features, not Tzanck findings."
+  },
+  {
+   "q": "A cerebrospinal fluid sample is Gram-stained. Which morphology suggests bacterial meningitis caused by Streptococcus pneumoniae?",
+   "o": [
+    "Gram-positive diplococci",
+    "Gram-negative diplococci",
+    "Gram-positive rods in chains",
+    "Acid-fast bacilli",
+    "No organisms seen"
+   ],
+   "a": 0,
+   "e": "Gram-positive diplococci in CSF suggest Streptococcus pneumoniae meningitis. Gram-negative diplococci suggest Neisseria meningitidis. Gram-positive rods in chains suggest Listeria monocytogenes. Acid-fast bacilli suggest Mycobacterium tuberculosis. No organisms seen does not exclude infection."
+  },
+  {
+   "q": "Which statement about pneumococcal urine antigen testing is correct?",
+   "o": [
+    "Detects C-polysaccharide antigen and may be positive after antibiotics",
+    "Detects pneumococcal DNA in urine",
+    "Is positive only in urinary tract infection",
+    "Replaces blood culture as gold standard",
+    "Detects antibodies against pneumococcus"
+   ],
+   "a": 0,
+   "e": "The urine antigen test detects pneumococcal C-polysaccharide and can remain positive after antibiotic treatment. It does not detect DNA. It is not specific to urinary tract infection. Culture remains the gold standard. It detects antigen, not antibodies."
+  },
+  {
+   "q": "A 5-year-old child presents with sudden high fever, cough, and difficulty breathing. Chest X-ray shows lobar consolidation. Which specimen is most appropriate for Gram stain to rapidly identify the causative agent?",
+   "o": [
+    "Sputum",
+    "Urine",
+    "Blood",
+    "CSF",
+    "Throat swab"
+   ],
+   "a": 0,
+   "e": "Sputum Gram stain reveals Gram-positive lancet-shaped diplococci, providing rapid presumptive diagnosis. Urine antigen detects polysaccharide but is not for rapid smear. Blood culture takes days. CSF is for meningitis. Throat swab is not optimal for pneumonia diagnosis."
+  },
+  {
+   "q": "A 30-year-old HIV-positive patient presents with fever and headache. Lumbar puncture shows xanthochromic fluid. Which test provides rapid diagnosis of pneumococcal meningitis after antibiotic initiation?",
+   "o": [
+    "Blood culture",
+    "Sputum culture",
+    "Urine antigen test",
+    "CSF Gram stain",
+    "PCR for viral RNA"
+   ],
+   "a": 2,
+   "e": "Urine antigen test detects pneumococcal C-polysaccharide antigen and remains useful even after antibiotics have been started. Blood culture may be negative. Sputum culture is often negative in meningitis. CSF Gram stain may be negative after treatment. PCR is not the rapid immunochromatographic test."
+  },
+  {
+   "q": "A patient with suspected pneumococcal pneumonia completes 48 hours of appropriate antibiotic therapy. Which finding most likely indicates treatment failure requiring change of therapy?",
+   "o": [
+    "Resolution of fever",
+    "Persistent lobar consolidation on X-ray",
+    "Decrease in WBC count",
+    "Improvement in cough",
+    "Negative urine antigen"
+   ],
+   "a": 1,
+   "e": "Persistent consolidation despite antibiotics suggests treatment failure, such as empyema or resistant strain. Resolution of fever and improvement in cough and WBC indicate response. Negative urine antigen may persist due to antigen clearance lag, not necessarily treatment success."
+  },
+  {
+   "q": "Which clinical sign or feature is most characteristic of Streptococcus pneumoniae meningitis in an adult patient?",
+   "o": [
+    "Photophobia and neck stiffness",
+    "Rash with central necrosis",
+    "Watery diarrhea",
+    "Arthralgias and rash",
+    "Hemoptysis and cavitary lesions"
+   ],
+   "a": 0,
+   "e": "Neck stiffness and photophobia are classic meningeal signs. The other options describe features of meningococcal sepsis (rash with necrosis), typhoid fever, Lyme disease, or tuberculosis - not typical pneumococcal meningitis presentation."
+  },
+  {
+   "q": "A 65-year-old patient with asplenia presents with fever and pleuritic chest pain. Which diagnostic approach is most critical for this special group?",
+   "o": [
+    "Rapid urine antigen test",
+    "Sputum Gram stain and culture",
+    "Four-fold rise in complement-fixing antibodies",
+    "PCR from nasal swab",
+    "Skin biopsy for histopathology"
+   ],
+   "a": 0,
+   "e": "Asplenic patients have impaired clearance of encapsulated bacteria. Urine antigen test is rapid, highly specific, and crucial for early diagnosis in this high-risk group before blood culture results are available. Sputum culture may be negative if antibiotics already started."
+  },
+  {
+   "q": "During ward rounds, you encounter a patient with community-acquired pneumonia. Which statement correctly applies the diagnostic algorithm for pneumococcal pneumonia?",
+   "o": [
+    "Order urine antigen first, then sputum culture if negative",
+    "Start antibiotics immediately without any diagnostic tests",
+    "Perform CSF analysis routinely for all pneumonia patients",
+    "Rely solely on chest X-ray appearance to confirm etiology",
+    "Use PCR as the first-line test before any other method"
+   ],
+   "a": 0,
+   "e": "Urine antigen test is rapid, specific, and useful even after antibiotics start. Sputum Gram stain and culture remain important for confirmation and resistance patterns. Chest X-ray supports but does not confirm etiology. Routine lumbar puncture is not indicated for uncomplicated pneumonia. PCR is valuable but not necessarily first-line before antigen testing in all settings."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 45-year-old patient with lobar pneumonia has Gram-positive lancet-shaped diplococci in sputum. Name the organism and two tests that confirm it on blood agar.",
+   "marks": 5,
+   "answer": "Streptococcus pneumoniae. Confirmation: alpha-haemolysis on blood agar, optochin sensitivity, and bile solubility."
+  },
+  {
+   "q": "A patient with suspected pneumococcal meningitis has already received antibiotics. Name one rapid test that can still support diagnosis and the antigen it detects.",
+   "marks": 5,
+   "answer": "Urine or CSF antigen test detecting pneumococcal C-polysaccharide antigen; remains useful after antibiotics."
+  },
+  {
+   "q": "Describe the appearance of Streptococcus pneumoniae colonies on blood agar and the haemolysis pattern.",
+   "marks": 5,
+   "answer": "Small grey colonies with alpha-haemolysis, producing a greenish discolouration around colonies on blood agar."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the laboratory diagnosis of Streptococcus pneumoniae infections in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Specimen collection (5 marks)** Collect specimens before antibiotics where possible. Use blood for bacteraemia, cerebrospinal fluid for meningitis, pleural fluid for empyema, and sputum for pneumonia. Transport promptly to the laboratory to preserve viability. **Microscopy (5 marks)** Perform Gram stain on centrifuged sediment or fresh sample. Report Gram-positive lancet-shaped diplococci, often in pairs or short chains, as a rapid presumptive clue. **Culture (5 marks)** Inoculate blood agar and incubate in carbon dioxide. Identify alpha-haemolysis and confirm with optochin sensitivity and bile solubility. Culture remains the gold standard from sterile sites. **Rapid and molecular tests (5 marks)** Use urine or CSF antigen testing for C-polysaccharide antigen, especially after antibiotics. Use PCR on blood, CSF or respiratory specimens when available for high sensitivity and specificity."
+  },
+  {
+   "q": "Describe the pathogenesis, clinical features and complications of Streptococcus pneumoniae pneumonia and meningitis.",
+   "marks": 20,
+   "answer": "**Causes and transmission (5 marks)** Streptococcus pneumoniae spreads by respiratory droplets and colonises the nasopharynx. Viral infection, smoking, extremes of age, HIV, splenectomy and malnutrition increase risk of invasive disease. **Mechanism (5 marks)** The polysaccharide capsule prevents phagocytosis. In pneumonia, alveolar invasion causes consolidation with fibrinopurulent exudate. In meningitis, bacteria reach the subarachnoid space and trigger intense meningeal inflammation. **Features (5 marks)** Pneumonia causes fever, productive cough, pleuritic chest pain and lobar consolidation. Meningitis causes fever, headache, neck stiffness, photophobia and altered consciousness; infants may be irritable or feed poorly. **Investigations (5 marks)** Use Gram stain, culture, antigen testing and PCR as described. Chest imaging shows lobar consolidation in pneumonia. CSF in meningitis shows raised protein, low glucose and neutrophilia. **Management and complications (5 marks)** Treat with appropriate antibiotics guided by local susceptibility and give supportive care including oxygen and fluids. Complications include empyema, sepsis, hearing loss, seizures and death."
+  }
  ],
  "related": [
-  "Bacterial meningitis",
-  "Tuberculosis",
-  "Antimicrobial resistance",
-  "Rapid diagnostic tests",
-  "Infection control"
+  "Pneumonia",
+  "Meningitis",
+  "Bacteraemia",
+  "Otitis media",
+  "Sinusitis",
+  "Alpha-haemolytic streptococci",
+  "Optochin test",
+  "Bile solubility test"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

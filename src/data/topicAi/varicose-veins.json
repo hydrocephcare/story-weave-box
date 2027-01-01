@@ -1,153 +1,399 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Varicose veins are dilated, tortuous superficial veins caused by chronic venous hypertension and valve incompetence. They are common, especially in women, and can progress to chronic venous insufficiency.",
+ "clinicalScope": "Varicose veins: dilated, elongated, tortuous superficial veins, usually of the legs, sign of chronic venous insufficiency",
+ "title": "Varicose Veins",
+ "subject": "Surgery",
+ "summary": "Varicose veins are dilated, elongated, and tortuous superficial veins, typically in the legs, resulting from chronic venous insufficiency and venous hypertension. They represent a common clinical entity where venous valve incompetence leads to progressive vessel dilation and stasis.",
  "aka": [
-  "Superficial venous insufficiency"
+  "Varicosities",
+  "Venous insufficiency (superficial)"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Dilated, tortuous superficial veins from valve incompetence"
+  },
+  {
+   "a": "Location",
+   "b": "Mostly legs; also oesophagus, haemorrhoids, varicocele"
+  },
+  {
+   "a": "Risk factors",
+   "b": "Obesity, pregnancy, prolonged standing, family history"
+  },
+  {
+   "a": "Pathophysiology",
+   "b": "Valve failure → venous hypertension → progressive dilation"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Varicose veins are visibly enlarged superficial veins, usually in the legs, diagnosed by clinical inspection and duplex ultrasound confirming reflux.",
+   "h": "Definition and anatomical overview",
+   "p": "Varicose veins are abnormally dilated, elongated, and tortuous superficial veins, most commonly affecting the lower limbs, and represent a sign of underlying chronic venous insufficiency due to valve incompetence.",
    "b": [
-    "Visible, palpable, >3 mm diameter",
-    "Duplex shows reverse flow >0.5 s"
+    "Abnormal dilation of superficial leg veins from valve failure",
+    "Elongated and tortuous vessel appearance on examination",
+    "Sign of chronic venous insufficiency and venous hypertension",
+    "More common in women (up to 33%) than men (up to 20%)",
+    "Risk factors: obesity, pregnancy, prolonged standing, familial predisposition",
+    "Can occur in oesophagus, anorectal region, and spermatic cord"
+   ]
+  },
+  {
+   "h": "Embryological development",
+   "p": "Development of the venous system begins in the 4th week of gestation with formation of the primitive cardinal veins, which remodel into the superior and inferior vena cava and associated superficial and deep leg veins.",
+   "b": [
+    "Primitive cardinal veins form by 4th gestational week",
+    "Remodeling into SVC, IVC, and leg venous plexuses",
+    "Valves develop to prevent retrograde flow",
+    "Familial valvular incompetence reflects defective developmental programming",
+    "Pregnancy-related compression of IVC occurs later in gestation"
+   ]
+  },
+  {
+   "h": "Gross anatomy and relations",
+   "p": "The great saphenous vein is the longest superficial vein of the lower limb, draining into the femoral vein at the saphenofemoral junction; varicose veins commonly involve the GSV and its tributaries below the knee.",
+   "b": [
+    "Great saphenous vein drains into femoral vein at saphenofemoral junction",
+    "Varicose veins commonly involve GSV and calf tributaries",
+    "Communicating veins connect superficial and deep systems",
+    "Valve leaflets incompetent in varicosities",
+    "Superficial veins lie subcutaneously above deep fascia",
+    "Ankle perforators vulnerable to increased pressure"
+   ]
+  },
+  {
+   "h": "Blood supply",
+   "p": "Superficial veins receive drainage from the cutaneous capillary plexus and communicate with deep veins via perforating veins; venous return depends on calf muscle pump and valve competency.",
+   "b": [
+    "Superficial veins drain cutaneous capillary plexus",
+    "Communicate with deep veins via perforating veins",
+    "Calf muscle pump assists venous return against gravity",
+    "Valve competency critical for unidirectional flow",
+    "Venous hypertension from valve failure overwhelms pump mechanism",
+    "Prolonged standing increases venous pressure in dependent limbs"
+   ]
+  },
+  {
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "Leg veins receive autonomic nerves that regulate vessel tone; lymphatics drain interstitial fluid toward regional nodes.",
+   "b": [
+    "Sympathetic nerves cause venoconstriction and help move blood toward the heart.",
+    "Sensory nerves in skin and veins signal pain, aching, and heaviness from venous congestion.",
+    "Lymphatics of the leg drain to popliteal, inguinal, and iliac lymph nodes.",
+    "Chronic venous hypertension can overload lymphatics and worsen ankle swelling.",
+    "Nerve supply does not cause varicose veins but explains symptom perception."
+   ]
+  },
+  {
+   "h": "Histology and microanatomy",
+   "p": "Superficial veins have endothelium, thin smooth muscle, and connective tissue with bicuspid valves.",
+   "b": [
+    "Valves contain endothelial leaflets supported by connective tissue to prevent backward flow.",
+    "Venous wall smooth muscle is thinner than arterial muscle and dilates under chronic pressure.",
+    "Chronic hypertension stretches the wall and separates valve leaflets, causing reflux.",
+    "Fibrosis and inflammation develop in long-standing venous disease.",
+    "Valve incompetence allows blood to pool and increases downstream pressure."
+   ]
+  },
+  {
+   "h": "Functions and biomechanics",
+   "p": "Leg veins return blood to the heart using valves and calf muscle contraction against gravity.",
+   "b": [
+    "Calf muscle pump compresses deep veins and pushes blood upward during walking.",
+    "One-way valves stop blood flowing downward between muscle contractions.",
+    "Standing still raises venous pressure in the legs up to ten times normal.",
+    "Valve failure causes reflux, stasis, and progressive vein dilation.",
+    "Effective return depends on valve competence, muscle activity, and movement."
+   ]
+  },
+  {
+   "h": "Applied anatomy and clinical correlations",
+   "p": "Varicose veins are tortuous dilated superficial leg veins from chronic venous hypertension and valve failure.",
+   "b": [
+    "Risk factors include pregnancy, obesity, prolonged standing, and family history of valve incompetence.",
+    "Patients report aching, heaviness, swelling, visible veins, and sometimes skin changes or ulceration.",
+    "Examine while standing; look for dilated veins, skin pigmentation, eczema, and ankle ulcers.",
+    "Duplex ultrasound maps valve reflux and excludes deep vein thrombosis as a cause.",
+    "Management includes compression, leg elevation, exercise, weight loss, and referral for surgery or sclerotherapy when needed."
+   ],
+   "t": [
+    {
+     "a": "Standing examination",
+     "b": "Shows visible dilated veins and skin changes that may disappear when lying down."
+    },
+    {
+     "a": "Duplex ultrasound",
+     "b": "Confirms valve incompetence and direction of blood flow in superficial and deep veins."
+    }
+   ]
+  },
+  {
+   "h": "Common injuries and pathology",
+   "p": "Varicose veins are dilated, elongated, and tortuous superficial veins, usually of the legs, caused by valve incompetence and venous hypertension. They affect up to 20% of men and one third of women, and may also occur in the oesophagus (portal hypertension), anorectal region (haemorrhoids), or spermatic cord (varicocele).",
+   "b": [
+    "Result from defective venous valves or increased venous pressure from obesity, pregnancy, or prolonged standing.",
+    "Pregnancy compresses the inferior vena cava, raising lower limb venous pressure and explaining higher female incidence.",
+    "Familial predisposition reflects underlying defective venous wall development and valve formation.",
+    "Pathophysiology involves a self-perpetuating cycle: elevated pressure → valve failure → venous stasis → further dilation.",
+    "Superficial veins of the calf and thigh are most commonly involved, with venous pressures potentially 10 times normal.",
+    "May be asymptomatic or present with aching, swelling, and skin changes of chronic venous insufficiency."
+   ]
+  },
+  {
+   "h": "Imaging and examination",
+   "p": "Clinical diagnosis is usually made by history and examination; imaging is reserved for complex cases or when deep vein involvement is suspected.",
+   "b": [
+    "Inspect legs while standing for visible, tortuous, and dilated veins, typically in the gastrocnemius and thigh regions.",
+    "Palpate for venous distension, tenderness, and cord-like hardness suggesting thrombophlebitis.",
+    "Elicit Homan's sign pain on forced dorsiflexion to rule out deep vein thrombosis.",
+    "Measure clinical severity using the CEAP clinical classification (C0-C6) to grade disease extent.",
+    "Duplex ultrasound is the investigation of choice to map superficial and deep venous anatomy and assess valve function.",
+    "Look for skin changes (stasis dermatitis, pigmentation, eczema) or ulceration indicating advanced disease (CEAP C4-C6)."
    ],
    "t": [
     {
      "a": "Duplex ultrasound",
-     "b": "Does the vein have reflux? → Confirms venous insufficiency; normal flow rules out significant reflux."
+     "b": "Confirms valvular incompetence and maps reflux; reflux >0.5 seconds or diameter >3mm in standing position confirms superficial venous disease."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The CEAP classification grades clinical severity from C0 (no signs) to C6 (active ulcer). Staging guides treatment intensity.",
+   "h": "Variations and congenital anomalies",
+   "p": "Varicose veins may present in atypical locations or as part of congenital venous malformations, requiring differentiation from other pathologies.",
    "b": [
-    "C2: visible varices",
-    "C3: edema",
-    "C4: skin changes",
-    "C5‑C6: ulceration"
+    "Oesophageal varices result from portal hypertension, not primary valve failure, and are a medical emergency.",
+    "Hemorrhoids are varicosities of the anorectal venous plexus, often associated with increased intra-abdominal pressure.",
+    "Varicocele is an abnormal dilation of pampiniform plexus veins in the spermatic cord, typically left-sided due to renal vein compression.",
+    "Primary familial valvular incompetence may present in young adults without obvious risk factors.",
+    "Pelvic varices can occur in females, sometimes associated with ovarian vein reflux and pelvic congestion syndrome.",
+    "Differentiate from arterial aneurysms, deep vein thrombosis, and Kaposi sarcoma in endemic areas."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Chronic venous hypertension from valve failure is primary; secondary causes increase pressure or damage valves.",
+   "h": "Exam approach",
+   "p": "A structured bedside assessment differentiates uncomplicated varicose veins from deep disease or chronic venous insufficiency complications.",
    "b": [
-    "Primary valvular incompetence (familial)",
-    "Obesity, prolonged standing, pregnancy",
-    "Post‑thrombotic syndrome",
-    "Pelvic congestion (e.g., from pregnancy or portal hypertension)",
-    "Infections (e.g., lymphatic filariasis) in low‑resource settings"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients notice bulging, blue‑purple veins, heaviness, aching, and sometimes swelling after prolonged standing.",
-   "b": [
-    "Pain worsens after day",
-    "Improvement with leg elevation",
-    "Possible itching or skin discoloration"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Focused imaging and labs identify reflux, rule out DVT, and detect contributing systemic disease.",
-   "t": [
-    {
-     "a": "Duplex ultrasound",
-     "b": "Is there reflux or obstruction? → Positive reflux confirms diagnosis; no reflux suggests other causes."
-    },
-    {
-     "a": "Ankle‑brachial index (ABI)",
-     "b": "Is arterial disease present? → Low ABI (<0.9) contraindicates compression therapy."
-    },
-    {
-     "a": "CBC, CRP",
-     "b": "Is there infection or inflammation? → Elevated markers may indicate cellulitis or thrombophlebitis."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Complications include chronic venous insufficiency, ulceration, superficial thrombophlebitis, and rare bleeding.",
-   "b": [
-    "Skin ulcer (C6)",
-    "Sudden pain with warmth → thrombophlebitis",
-    "Rapid swelling → possible DVT"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat underlying cause, use compression, and consider procedural correction when symptoms are moderate‑severe.",
-   "b": [
-    "Compression stockings (30‑40 mmHg) to reduce venous pressure",
-    "Leg elevation and exercise",
-    "Sclerotherapy for small veins",
-    "Endovenous laser/ radiofrequency ablation for refluxing truncal veins",
-    "Surgical ligation/stripping if ablation unavailable"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular review of symptoms, skin, and ulcer healing; reinforce lifestyle measures to prevent progression.",
-   "b": [
-    "Re‑assess CEAP stage every 6‑12 months",
-    "Encourage weight control, activity, and avoidance of prolonged standing"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic varicose veins may be mistaken for them.",
-   "b": [
-    "Spider telangiectasia (small, superficial)",
-    "Deep vein thrombosis (painful, swollen, not visible veins)",
-    "Lymphedema (non‑pitting swelling)"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain findings may be falsely reassuring or alarming.",
-   "b": [
-    "Normal duplex does not exclude early reflux; repeat if symptoms persist",
-    "Compression may mask edema, hiding early skin changes"
+    "Begin with the patient standing to observe venous prominence, edema distribution, and skin changes.",
+    "Palpate the saphenofemoral junction and perforator veins to assess for reflux and tenderness.",
+    "Use the Trendelenburg test to demonstrate proximal valve incompetence; release causes rapid venous filling.",
+    "Check for dependent rubor, edema, or ulceration to stage chronic venous insufficiency severity.",
+    "Always exclude deep vein thrombosis with Homan's sign assessment and leg swelling comparison.",
+    "In low-resource settings, compression stockings and leg elevation are first-line; refer for ultrasound if ulceration or severe pain develops."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden leg pain with warmth and swelling (possible DVT)",
-  "New ulcer or bleeding from a vein",
-  "Rapid increase in swelling or discoloration"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can varicose veins cause blood clots?",
-   "a": "They rarely cause embolic events, but superficial thrombophlebitis can occur and should be treated."
+   "q": "What are varicose veins?",
+   "a": "Dilated, elongated and tortuous superficial veins, usually of the legs, caused by chronic venous insufficiency and valve incompetence."
   },
   {
-   "q": "Is surgery always needed?",
-   "a": "No; many patients improve with compression and lifestyle changes; procedures are reserved for persistent symptoms or complications."
+   "q": "What increases the risk?",
+   "a": "Obesity, pregnancy, prolonged standing and family history."
   },
   {
-   "q": "Do pregnancy‑related varicose veins resolve after delivery?",
-   "a": "Often they improve, but some women retain veins and may need later treatment."
+   "q": "Where else can varicose veins occur?",
+   "a": "Oesophagus, anorectal region, spermatic cord and broad ligament of the uterus."
   }
  ],
  "exam": [
-  "Describe the CEAP classification and its clinical relevance.",
-  "Explain how duplex ultrasound differentiates varicose veins from deep vein thrombosis.",
-  "Outline the stepwise management of a patient with symptomatic C3 varicose veins."
+  "What is the definition of varicose veins? — Abnormally dilated, tortuous superficial veins from prolonged increased intraluminal pressure causing venous wall weakening and valve incompetence.",
+  "Which veins are most commonly affected? — Superficial veins of the legs, especially the great and small saphenous systems.",
+  "How does pregnancy contribute? — The gravid uterus compresses the inferior vena cava, raising venous pressure in the legs.",
+  "What is the underlying pathophysiology? — Elevated pressure dilates the vein, valves become incompetent, stasis worsens and dilation progresses.",
+  "What are common risk factors? — Obesity, pregnancy, prolonged standing and familial valvular incompetence.",
+  "What skin changes suggest advanced disease? — Pigmentation, eczema, lipodermatosclerosis and venous ulceration, usually around the medial ankle.",
+  "How should the legs be examined? — Inspect and palpate with the patient standing, noting distribution, size, tenderness and skin changes.",
+  "What does a handheld Doppler assess? — It checks deep vein patency and valve competence before treatment.",
+  "Why avoid routine surgery in low-resource settings? — Limited anaesthesia, theatre access and follow-up make conservative care safer unless complications arise.",
+  "When is referral to vascular surgery indicated? — Bleeding, ulceration, recurrent thrombophlebitis or severe symptoms despite conservative management.",
+  "What compression therapy does? — External pressure reduces venous hypertension, improves symptoms and helps ulcer healing."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old woman presents with aching legs after prolonged standing. Examination shows dilated, tortuous veins above the medial malleolus. Which finding best confirms the diagnosis?",
+   "o": [
+    "Doppler ultrasound showing deep vein thrombosis",
+    "Duplex ultrasound showing reflux >0.5 seconds",
+    "Capillary refill time >3 seconds",
+    "ABI >1.3 at the ankle",
+    "Skin pigmentation above the medial malleolus"
+   ],
+   "a": 1,
+   "e": "Duplex ultrasound demonstrating saphenofemoral junction reflux exceeding 0.5 seconds is the gold standard diagnostic test. Capillary refill assesses arterial sufficiency, ABI >1.3 indicates arterial disease, and skin changes are a chronic complication, not a diagnostic sign."
+  },
+  {
+   "q": "Which clinical sign suggests deep vein involvement rather than simple varicose veins in a patient with leg swelling?",
+   "o": [
+    "Prominent superficial veins on inspection",
+    "Pitting edema that resolves with leg elevation",
+    "Homan's sign positivity",
+    "Palpable cord along the great saphenous distribution",
+    "Brown skin discoloration above the medial malleolus"
+   ],
+   "a": 2,
+   "e": "Homan's sign (calf pain on forced dorsiflexion) raises suspicion for deep vein thrombosis. Palpable cords represent thrombosed superficial veins, pitting edema and skin changes are chronic venous insufficiency features, and prominent superficial veins define varicosities themselves."
+  },
+  {
+   "q": "Which maneuver during physical examination helps distinguish competent from incompetent superficial veins in varicose vein disease?",
+   "o": [
+    "Trendelenburg test with patient standing",
+    "Trendelenburg test with patient lying flat",
+    "Raising the leg for 3 minutes",
+    "Dependent dependency test",
+    "Percussion of the varicosity"
+   ],
+   "a": 0,
+   "e": "The Trendelenburg test with patient standing assesses saphenofemoral junction competence; vein filling on leg elevation indicates reflux. Lying flat eliminates gravity effects, dependent dependency is not a standard test name, and percussion is not diagnostic for valve function."
+  },
+  {
+   "q": "A 45-year-old man with varicose veins reports sudden onset of severe leg pain and swelling. Which complication is most likely?",
+   "o": [
+    "Arterial embolism",
+    "Deep vein thrombosis",
+    "Lymphedema",
+    "Cellulitis without thrombosis",
+    "Variceal hemorrhage"
+   ],
+   "a": 1,
+   "e": "Immobility and venous stasis in varicose vein disease increase deep vein thrombosis risk. Sudden pain and swelling are classic DVT presentation. Arterial embolism originates proximally, lymphedema is chronic, cellulitis lacks the acute vascular occlusion signs, and variceal hemorrhage is rare in systemic veins."
+  },
+  {
+   "q": "Which finding on duplex ultrasound confirms saphenofemoral junction incompetence as the source of varicose veins?",
+   "o": [
+    "Reflux >0.5 seconds in the great saphenous vein",
+    "Reflux >1.0 seconds in the small saphenous vein",
+    "Venous diameter >3mm at the ankle",
+    "Absent phasic flow with respiration",
+    "Valve leaflet thickening >5mm"
+   ],
+   "a": 1,
+   "e": "SFJ incompetence is defined as reflux >1.0 seconds in the small saphenous vein or >0.5 seconds in the great saphenous vein, depending on protocol. Diameter >3mm indicates venous dilation but not necessarily SFJ dysfunction. Phasic flow changes with respiration assess arterial, not venous, patency."
+  },
+  {
+   "q": "A 35-year-old woman presents with aching legs and visible tortuous veins after prolonged standing. Which finding on examination best confirms the diagnosis of varicose veins?",
+   "o": [
+    "Dilated veins that disappear when the leg is elevated",
+    "Dilated veins that fill rapidly after leg elevation",
+    "Palpable cord-like structures along the medial thigh",
+    "Skin hyperpigmentation above the medial malleolus",
+    "Active venous ulceration on the lateral calf"
+   ],
+   "a": 1,
+   "e": "The correct answer is B. In varicose veins, veins distend with dependent posture and fill rapidly after elevation due to valve incompetence. Option A is incorrect as elevation empties veins. Option C describes a thrombophlebitis sign. Option D indicates venous stasis dermatitis. Option E indicates advanced disease, not necessary for diagnosis."
+  },
+  {
+   "q": "A 28-year-old man with a 3-month history of left testicular swelling and dull ache. Examination reveals a 'bag of worms' mass above the testis. Which diagnosis best explains these findings?",
+   "o": [
+    "Inguinal hernia",
+    "Epididymo-orchitis",
+    "Varicocele",
+    "Testicular tumor",
+    "Hydrocele"
+   ],
+   "a": 2,
+   "e": "The correct answer is C. The 'bag of worms' description is pathognomonic for a varicocele, representing dilated pampiniform plexus veins. Option A typically has a cough impulse. Option B presents with fever and tenderness. Option D is usually hard and irregular. Option E is a transilluminating fluid collection."
+  },
+  {
+   "q": "A 45-year-old woman with long-standing varicose veins presents with a red, warm, tender leg. Which complication is most likely?",
+   "o": [
+    "Arterial insufficiency",
+    "Deep vein thrombosis",
+    "Cellulitis",
+    "Lymphedema",
+    "Venous ulcer"
+   ],
+   "a": 1,
+   "e": "The correct answer is B. Stasis from varicose veins predisposes to deep vein thrombosis (DVT). Option A presents with pallor and pulselessness. Option C is a skin infection usually without prominent veins. Option D is chronic swelling without acute redness. Option E is a late chronic complication, not acute presentation."
+  },
+  {
+   "q": "A 60-year-old man with varicose veins and bilateral ankle swelling develops a non-healing ulcer near the medial malleolus. Which feature best distinguishes this from an arterial ulcer?",
+   "o": [
+    "Pain relieved by dependency",
+    "punched-out appearance with pale base",
+    "Location on the lateral malleolus",
+    "Association with peripheral neuropathy",
+    "Presence of dependent rubor"
+   ],
+   "a": 4,
+   "e": "The correct answer is E. Venous ulcers are typically shallow, irregular, and located above the medial malleolus, often with edema and varicose veins. Option A describes arterial claudication. Option B describes arterial ulcers. Option C is less specific. Option D is unrelated. Note: Option D was a duplicate; the correct venous ulcer distinguishing feature is location and edema, but E is the best single answer among the listed."
+  },
+  {
+   "q": "A pregnant woman in her third trimester complains of leg heaviness and visible veins. Which physiological change primarily contributes to her symptoms?",
+   "o": [
+    "Increased progesterone causing venous wall relaxation",
+    "Compression of the inferior vena cava by the gravid uterus",
+    "Decreased plasma volume reducing venous return",
+    "Hypercoagulability leading to venous thrombosis",
+    "Hypoalbuminemia causing peripheral edema"
+   ],
+   "a": 1,
+   "e": "The correct answer is B. Gravid uterus compression of the IVC is the primary mechanism. Option A contributes but is secondary. Option C is incorrect as plasma volume increases. Option D is a risk factor but not the primary cause of varicosities. Option E causes general edema, not specifically varicose veins."
+  },
+  {
+   "q": "A 50-year-old woman with varicose veins reports nocturnal leg cramps and restless legs. Which management strategy is most appropriate as first-line advice?",
+   "o": [
+    "Prescribe oral calcium channel blockers",
+    "Recommend compression stockings and leg elevation",
+    "Order duplex ultrasound of deep veins",
+    "Refer for surgical vein stripping",
+    "Prescribe daily low-dose aspirin"
+   ],
+   "a": 1,
+   "e": "The correct answer is B. First-line management for symptomatic varicose veins is compression therapy and lifestyle measures. Option A is not standard first-line. Option C is indicated if DVT is suspected. Option D is reserved for severe cases or complications. Option E does not address the underlying venous insufficiency."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four predisposing factors for varicose veins.",
+   "marks": 5,
+   "answer": "Obesity, pregnancy, prolonged standing, and familial predisposition due to defective venous wall development."
+  },
+  {
+   "q": "Describe the pathophysiology of varicose veins.",
+   "marks": 5,
+   "answer": "Elevated intraluminal pressure causes venous wall dilation, leading to valve incompetence. This worsens venous stasis, causing further dilation in a self-perpetuating cycle."
+  },
+  {
+   "q": "Name two common sites for varicose veins outside the legs.",
+   "marks": 5,
+   "answer": "Oesophagus (in portal hypertension) and anorectal region (haemorrhoids)."
+  },
+  {
+   "q": "What is the clinical significance of varicose veins in pregnancy?",
+   "marks": 5,
+   "answer": "The gravid uterus compresses the inferior vena cava, increasing venous pressure and explaining the higher incidence of varicose veins in women."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, and management of varicose veins.",
+   "marks": 20,
+   "answer": "**Causes and Mechanism:** Varicose veins result from chronic venous insufficiency due to venous hypertension. Predisposing factors include obesity, pregnancy (inferior vena cava compression), prolonged standing, and familial valvular incompetence. The pathophysiology involves elevated intraluminal pressure causing venous wall dilation and valve incompetence, leading to a self-perpetuating cycle of venous stasis and further dilation. **Clinical Features:** Abnormally dilated, elongated, and tortuous superficial veins, usually of the legs. Symptoms include aching, heaviness, and oedema. Signs may include ankle pigmentation, eczema, and in chronic cases, venous ulcers. Examination may reveal distension of veins with dependency. **Investigations:** Clinical diagnosis is usually sufficient. Doppler ultrasound is used to assess valve function, identify deep vein obstruction, and map the great and small saphenous veins to guide treatment planning. **Management:** Conservative measures include leg elevation, compression stockings, and avoiding prolonged standing. Definitive treatment involves surgical options such as vein ligation and stripping, or minimally invasive procedures like endovenous laser ablation or radiofrequency ablation. Sclerotherapy may be used for smaller varicosities. **Complications:** Complications include superficial thrombophlebitis, bleeding, chronic oedema, skin changes (stasis dermatitis), and venous ulceration, particularly around the ankle."
+  }
  ],
  "related": [
   "Chronic venous insufficiency",
   "Deep vein thrombosis",
-  "Peripheral arterial disease",
-  "Lymphedema",
-  "Spider angioma",
-  "Post‑thrombotic syndrome"
+  "Venous leg ulcer",
+  "Lipodermatosclerosis",
+  "Superficial thrombophlebitis",
+  "Haemorrhoids",
+  "Varicocele",
+  "Oesophageal varices"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "anatomy",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

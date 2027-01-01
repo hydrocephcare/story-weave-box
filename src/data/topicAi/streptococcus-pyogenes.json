@@ -1,96 +1,418 @@
 {
  "medical": true,
+ "clinicalScope": "Streptococcus pyogenes (Group A beta-haemolytic Streptococcus) infection in patients of all ages in East African and low-resource hospitals.",
+ "title": "Streptococcus pyogenes microbiology",
  "subject": "Microbiology & immunology",
- "summary": "Streptococcus pyogenes is a Gram‑positive, beta‑hemolytic coccus that causes a spectrum of diseases from mild pharyngitis to severe invasive infections. Its virulence is driven by surface proteins, exotoxins and immune‑modulating factors.",
+ "summary": "Streptococcus pyogenes is a common bacterium that causes sore throat and skin infections. It is a Gram-positive, catalase-negative coccus that grows in chains and produces beta-haemolysis on blood agar.",
  "aka": [
-  "Group A Streptococcus"
+  "Group A Streptococcus",
+  "Group A beta-haemolytic Streptococcus"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Streptococcus pyogenes, Group A beta-haemolytic Streptococcus."
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets, direct contact, and contaminated objects."
+  },
+  {
+   "a": "Key test",
+   "b": "Throat swab culture or rapid antigen detection test."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Penicillin; macrolide if penicillin allergy."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "S. pyogenes is a cocci in chains, catalase‑negative, beta‑hemolytic on blood agar, and identified by Lancefield group A carbohydrate.",
+   "h": "Classification and overview",
+   "p": "Streptococcus pyogenes is a Gram-positive bacterium classified by Lancefield grouping as group A and by haemolysis as beta-haemolytic.",
    "b": [
-    "Gram‑positive, beta‑hemolytic, catalase‑negative"
+    "Belongs to the genus Streptococcus, family Streptococcaceae.",
+    "Classified as Lancefield group A by its cell wall carbohydrate antigen.",
+    "Shows beta-haemolysis, complete red blood cell lysis around colonies on blood agar.",
+    "Catalase-negative, distinguishing it from Staphylococcus aureus.",
+    "Facultative anaerobe that grows best in 5 to 10 percent carbon dioxide.",
+    "Causes pharyngitis, impetigo, erysipelas, scarlet fever, and invasive disease."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Key virulence factors include M protein, streptolysins, erythrogenic toxins, and hyaluronidase. These enable adhesion, immune evasion and tissue damage.",
+   "h": "Morphology and structure",
+   "p": "The organism appears as spherical cells arranged in chains and stains purple with Gram stain.",
    "b": [
-    "M protein: anti‑phagocytic"
+    "Gram-positive cocci, typically 0.6 to 1.0 micrometres in diameter.",
+    "Arranged in pairs and short to long chains because of incomplete division.",
+    "Cell wall contains group A-specific Lancefield carbohydrate antigen.",
+    "Surface hyaluronic acid capsule helps the organism resist phagocytosis.",
+    "Lacks spores and is non-motile.",
+    "Beta-haemolytic colonies on sheep blood agar are small, translucent, and surrounded by clear zones."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Spread by respiratory droplets or direct contact with skin lesions. Colonises throat or skin, then may invade deeper tissues.",
+   "h": "Virulence factors",
+   "p": "Multiple surface proteins and secreted toxins enable attachment, invasion, immune evasion, and tissue damage.",
    "b": [
-    "Close contact, crowded settings"
+    "M protein anchors to host cells, resists phagocytosis, and determines serotype.",
+    "Hyaluronidase breaks down connective tissue and promotes bacterial spread.",
+    "Streptolysin O and S damage cell membranes and cause beta-haemolysis.",
+    "Pyrogenic exotoxins act as superantigens and cause scarlet fever rash and fever.",
+    "Streptokinase dissolves fibrin clots and helps bacteria invade tissues.",
+    "Immunoglobulin G Fc receptor binds host antibodies and interferes with opsonisation."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "From superficial infections (pharyngitis, impetigo) to invasive disease (necrotising fasciitis, streptococcal toxic shock syndrome).",
+   "h": "Transmission and epidemiology",
+   "p": "Infection spreads from person to person through respiratory droplets and direct contact with infected skin or secretions.",
    "b": [
-    "Pharyngitis → scarlet fever, rheumatic fever"
+    "Transmitted by respiratory droplets from coughing, sneezing, or talking.",
+    "Spread by direct contact with skin lesions or contaminated fomites.",
+    "Crowded households, schools, and institutions increase transmission risk.",
+    "Pharyngitis is common in children aged 5 to 15 years.",
+    "Skin infections are more common in warm, humid climates and low-resource settings.",
+    "Asymptomatic carriage can occur and may serve as a source of spread."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical features plus laboratory confirmation. In low‑resource settings, a rapid throat swab and clinical scoring guide treatment.",
+   "h": "Pathogenesis and host response",
+   "p": "Streptococcus pyogenes colonises the throat or skin, triggering inflammation. Its virulence factors, including M protein and exotoxins, evade immune clearance and cause tissue damage. The host response produces fever, pharyngitis, or invasive disease depending on strain and site.",
    "b": [
-    "Clinical criteria for pharyngitis"
+    "Colonises throat or skin, causing local inflammation and tissue invasion",
+    "M protein prevents phagocytosis, enabling spread and abscess formation",
+    "Exotoxins (SpeA, SpeC) superantigenically activate T-cells, causing rash or shock",
+    "Host pyrogen response causes fever, a cardinal sign of invasive infection",
+    "Immune complex deposition triggers post-infectious inflammation weeks later",
+    "Host response to M protein drives acute rheumatic fever carditis"
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "First‑line is penicillin or amoxicillin. For penicillin allergy, clindamycin or azithromycin. Supportive care for invasive disease.",
+   "h": "Clinical manifestations",
+   "p": "Infection ranges from superficial pharyngitis to life-threatening sepsis. Presentation depends on the portal of entry and virulence factors. Classic signs help distinguish non-invasive from invasive disease.",
    "b": [
-    "Penicillin: bactericidal, low resistance"
+    "Sudden sore throat with exudative tonsillitis and tender lymphadenopathy",
+    "Fine red sandpaper rash in scarlet fever, sparing the face",
+    "Strawberry tongue with prominent papillae and white coating",
+    "Cellulitis with rapid spread, lymphangitic streaking, and warmth",
+    "Necrotizing fasciitis: severe pain out of proportion to exam findings",
+    "Post-streptococcal glomerulonephritis: haematuria and hypertension weeks later"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember the 2–4 week lag between throat infection and rheumatic fever. Rapid tests guide therapy; culture remains gold standard.",
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis relies on microscopy, culture, and rapid antigen detection. Throat swabs are preferred for pharyngitis; blood cultures for invasive disease. Results must be interpreted in the clinical context.",
    "b": [
-    "ASO titre rises 2–3 weeks after infection"
+    "Gram stain shows gram-positive cocci in chains, catalase-negative",
+    "Rapid antigen test positive in 80% of streptococcal pharyngitis",
+    "Blood cultures positive in severe invasive disease, e.g., sepsis",
+    "Antimicrobial susceptibility: almost all strains penicillin-susceptible",
+    "Anti-DNase B or anti-streptolysin O titre confirms recent infection",
+    "Rapid test negative does not exclude if clinical suspicion high"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Streptococcus aureus can cause erysipelas but is usually beta‑hemolytic and catalase‑positive.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Penicillin remains the drug of choice for all streptococcal infections. Resistance is rare but emerging. Adjunctive care focuses on symptom relief and preventing immune-mediated complications.",
    "b": [
-    "Erysipelas – often GAS, not S. aureus"
+    "Penicillin V or single-dose benzathine penicillin eradicates pharyngitis",
+    "Ampicillin or ceftriaxone for severe invasive disease",
+    "Clindamycin added for toxin-mediated diseases (e.g., TSS)",
+    "Symptomatic relief: antipyretics for fever, analgesics for pain",
+    "Prevention of rheumatic fever: full course of antibiotics essential",
+    "Secondary prophylaxis with penicillin prevents recurrent carditis"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "ASO may remain high for months; a negative RADT does not exclude GAS if sampling is poor.",
+   "h": "Resistance",
+   "p": "Streptococcus pyogenes remains highly susceptible to penicillin in clinical practice. Resistance testing guides treatment when penicillin cannot be used.",
    "b": [
-    "False‑negative RADT"
+    "Penicillin resistance has not been documented in clinical isolates of Streptococcus pyogenes.",
+    "Macrolide resistance occurs in some regions and limits use in penicillin-allergic patients.",
+    "Clindamycin resistance may coexist with macrolide resistance and must be checked before use.",
+    "Tetracycline resistance is common and tetracyclines are not reliable first-line treatment.",
+    "Susceptibility testing should guide therapy for invasive disease when beta-lactams are unsuitable.",
+    "Local antibiograms help clinicians choose empiric antibiotics where culture results are delayed."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the source, provide supportive care, monitor for complications. Avoid macrolides in severe disease due to toxin production risk.",
+   "h": "Prevention and public health",
+   "p": "Prevention aims to stop spread, treat early infection, and prevent immune complications such as rheumatic heart disease. Primary prevention prevents first infection, secondary prevention limits spread and progression, and tertiary prevention reduces long-term damage.",
    "b": [
-    "Avoid macrolides in toxic shock"
+    "Primary prevention: hand hygiene, respiratory etiquette, and not sharing eating utensils reduce person-to-person spread.",
+    "Secondary prevention: treat symptomatic pharyngitis promptly with penicillin to shorten infectivity and prevent complications.",
+    "Tertiary prevention: long-acting benzathine penicillin prevents recurrent rheumatic fever and protects damaged heart valves.",
+    "Vaccination: no licensed Streptococcus pyogenes vaccine is currently available for routine use.",
+    "Screening: throat swab culture or rapid antigen testing confirms pharyngitis before antibiotics in uncertain cases.",
+    "Public health: isolate invasive cases until 24 hours of effective antibiotics, trace close contacts, and report outbreaks where surveillance exists."
    ]
   },
   {
-   "h": "When to seek help",
-   "p": "Urgent care needed for signs of invasive disease: severe pain, swelling, rapid spread, fever >38.5°C, hypotension, altered mental status.",
+   "h": "Complications",
+   "p": "Complications arise either from direct tissue invasion or from an abnormal immune response after infection. Suppurative complications spread locally or through the blood, while non-suppurative complications follow pharyngitis after a latent period.",
    "b": [
-    "Rapidly spreading cellulitis",
-    "Severe pain with crepitus"
+    "Peritonsillar abscess causes severe throat pain, trismus, and a muffled voice from pus beside the tonsil.",
+    "Otitis media and sinusitis may follow pharyngitis when infection spreads to adjacent structures.",
+    "Bacteraemia can seed infection to bone, joint, or deep soft tissues and may cause shock.",
+    "Acute rheumatic fever follows untreated pharyngitis after about two to four weeks and can damage heart valves.",
+    "Post-streptococcal glomerulonephritis causes haematuria, oedema, and hypertension one to three weeks after infection.",
+    "Scarlet fever presents with a sandpaper rash and strawberry tongue due to erythrogenic toxin."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Focus on exposure history, throat examination, and signs of immune or invasive complications. Examiners often ask about penicillin as first-line treatment and rheumatic fever prevention.",
+   "b": [
+    "Ask about sore throat, fever, rash, joint pain, urine colour, and recent sore-throat contacts.",
+    "Inspect the pharynx for exudates, palpate cervical lymph nodes, and check for a sandpaper rash.",
+    "Look for joint swelling, carditis signs, chorea, and subcutaneous nodules in suspected rheumatic fever.",
+    "Send a throat swab for culture or rapid antigen test; treat high-suspicion cases with penicillin while awaiting results.",
+    "Check for penicillin allergy before prescribing; use local guidelines for alternative agents.",
+    "Admit urgently for invasive infection with hypotension, spreading cellulitis, or toxic appearance."
+   ],
+   "t": [
+    {
+     "a": "Throat swab culture",
+     "b": "Confirms Streptococcus pyogenes; growth of beta-haemolytic colonies supports diagnosis."
+    },
+    {
+     "a": "Rapid antigen detection test",
+     "b": "Positive result supports streptococcal pharyngitis; negative result may still need culture in high-risk patients."
+    },
+    {
+     "a": "Anti-streptolysin O titre",
+     "b": "Elevated titre supports recent streptococcal infection in suspected rheumatic fever or glomerulonephritis."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Detects valvular regurgitation or stenosis in suspected rheumatic heart disease."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [],
- "faq": [],
- "exam": [],
- "related": [],
+ "faq": [
+  {
+   "q": "How does erysipelas differ from cellulitis?",
+   "a": "Erysipelas has well-defined raised borders and often affects the face; cellulitis is more diffuse and commonly affects the legs."
+  },
+  {
+   "q": "What is the significance of the ASOT test?",
+   "a": "Anti-streptolysin O titre confirms recent group A streptococcal infection and supports diagnosis of acute rheumatic fever."
+  },
+  {
+   "q": "Why is penicillin the drug of choice for streptococcal pharyngitis?",
+   "a": "Streptococcus pyogenes is universally sensitive to penicillin; it eradicates the organism and prevents post-streptococcal complications."
+  }
+ ],
+ "exam": [
+  "What distinguishes streptococcal pharyngitis from viral sore throat? — Presence of exudate, absent cough, and lymphadenopathy supports streptococcal etiology; rapid antigen test or throat culture confirms diagnosis.",
+  "How is acute rheumatic fever diagnosed? — Using modified Jones criteria: evidence of preceding group A strep infection (e.g., elevated ASOT) plus major/minor clinical and echocardiographic criteria.",
+  "Why is penicillin avoided in certain streptococcal infections? — Penicillin is contraindicated in syphilis because it may exacerbate Jarisch-Herxheimer reaction; always confirm diagnosis before treatment.",
+  "What is the role of clindamycin in severe streptococcal infections? — Used for toxin-mediated diseases like streptococcal toxic shock syndrome when combined with penicillin to inhibit bacterial protein synthesis.",
+  "How does scarlatiniform rash differ from other streptococcal rashes? — Fine, sandpaper-like rash with Pastia lines in skin folds; caused by erythrogenic toxin from group A strep.",
+  "What differentiates impetigo from other pyoderma? — Crusted or vesicular lesions with honey-coloured crusts; commonly caused by group A strep or staph.",
+  "Why is intramuscular benzathine penicillin preferred for prophylaxis? — Single dose provides long-acting levels; essential for preventing rheumatic fever recurrence in resource-limited settings.",
+  "How is post-streptococcal glomerulonephritis differentiated from acute rheumatic fever? — Features hypertension, haematuria, and edema; no carditis; follows skin or throat infection 1-2 weeks earlier.",
+  "What is the public health importance of streptococcal surveillance? — Early detection of outbreaks; monitoring of antibiotic resistance patterns; guiding empiric therapy in low-resource hospitals.",
+  "Why is supportive care critical in streptococcal toxic shock syndrome? — Rapid fluid resuscitation and organ support are life-saving; antibiotics alone are insufficient.",
+  "What clinical sign suggests necrotizing fasciitis in a streptococcal wound infection? — Severe pain out of proportion to examination findings, rapid spread, and crepitus if gas present."
+ ],
+ "mcqs": [
+  {
+   "q": "A child has fever and sore throat. A throat swab grows beta-haemolytic Gram-positive cocci in chains that are catalase-negative. Which organism is most likely?",
+   "o": [
+    "Streptococcus pyogenes",
+    "Staphylococcus aureus",
+    "Streptococcus pneumoniae",
+    "Neisseria gonorrhoeae",
+    "Escherichia coli"
+   ],
+   "a": 0,
+   "e": "Beta-haemolysis, chains, Gram-positive cocci and catalase-negative identify Streptococcus pyogenes. Staphylococcus aureus is catalase-positive and forms clusters. Pneumococcus is alpha-haemolytic and forms pairs. Neisseria and E. coli are Gram-negative."
+  },
+  {
+   "q": "A patient presents 3 weeks after untreated streptococcal pharyngitis with migratory joint pain and fever. Which complication results from an abnormal immune response to Streptococcus pyogenes?",
+   "o": [
+    "Acute rheumatic fever",
+    "Post-streptococcal glomerulonephritis",
+    "Scarlet fever",
+    "Toxic shock syndrome",
+    "Cellulitis"
+   ],
+   "a": 0,
+   "e": "Acute rheumatic fever is an immune-mediated complication after group A streptococcal pharyngitis. Glomerulonephritis is immune-complex mediated but primarily renal. Scarlet fever, toxic shock and cellulitis are direct toxin or infection effects, not this delayed immune valvular reaction."
+  },
+  {
+   "q": "Which virulence factor of Streptococcus pyogenes allows it to resist phagocytosis?",
+   "o": [
+    "Hyaluronic acid capsule",
+    "Beta-haemolysin",
+    "Streptokinase",
+    "Hyaluronidase",
+    "Pyrogenic exotoxin"
+   ],
+   "a": 0,
+   "e": "The hyaluronic acid capsule mimics host tissue and helps evade phagocytosis. Beta-haemolysin lyses red cells. Streptokinase dissolves clots. Hyaluronidase spreads through tissue. Pyrogenic exotoxin causes fever and rash."
+  },
+  {
+   "q": "A patient with a sore throat has a rapid antigen detection test for group A streptococcus that is negative, but clinical suspicion remains high. What is the next best step?",
+   "o": [
+    "Throat culture",
+    "Start antibiotics immediately",
+    "Repeat rapid test",
+    "Chest X-ray",
+    "No further testing"
+   ],
+   "a": 0,
+   "e": "Throat culture is the gold standard when rapid antigen testing is negative but suspicion is high. Antibiotics should not be started without confirmation. Repeating the rapid test adds little. Chest X-ray is irrelevant."
+  },
+  {
+   "q": "Which clinical feature most strongly supports streptococcal pharyngitis rather than viral pharyngitis?",
+   "o": [
+    "Tender anterior cervical lymphadenopathy",
+    "Rhinorrhoea",
+    "Cough",
+    "Conjunctivitis",
+    "Diarrhoea"
+   ],
+   "a": 0,
+   "e": "Tender anterior cervical nodes support bacterial pharyngitis. Rhinorrhoea, cough, conjunctivitis and diarrhoea suggest viral illness."
+  },
+  {
+   "q": "A patient with a diffuse erythematous rash, strawberry tongue and fever has scarlet fever. Which toxin causes the rash?",
+   "o": [
+    "Pyrogenic exotoxin",
+    "Exfoliative toxin A",
+    "TSST-1",
+    "Enterotoxin",
+    "Alpha-haemolysin"
+   ],
+   "a": 0,
+   "e": "Pyrogenic exotoxin from Streptococcus pyogenes causes the scarlet fever rash. Exfoliative toxins cause staphylococcal scalded skin syndrome. TSST-1 causes toxic shock syndrome. Enterotoxin causes food poisoning. Alpha-haemolysin is not the rash toxin."
+  },
+  {
+   "q": "A 10-year-old has fever, sore throat, tender anterior cervical nodes, tonsillar exudate and no cough. Which is the most appropriate initial management in a low-resource setting?",
+   "o": [
+    "Start empiric amoxicillin immediately",
+    "Perform a rapid antigen detection test or throat culture and treat only if positive",
+    "Prescribe paracetamol only and reassure",
+    "Start empiric azithromycin for 5 days",
+    "Admit for intravenous ceftriaxone"
+   ],
+   "a": 1,
+   "e": "Centor criteria support testing; antibiotics should be guided by test availability and local policy to avoid unnecessary use. Empiric treatment without testing is not first-line when testing is possible. Azithromycin is reserved for penicillin allergy. Ceftriaxone is not indicated for uncomplicated pharyngitis."
+  },
+  {
+   "q": "A child with confirmed Streptococcus pyogenes pharyngitis has a severe penicillin allergy. Which drug class is appropriate?",
+   "o": [
+    "Amoxicillin",
+    "Cephalexin",
+    "Azithromycin",
+    "Doxycycline",
+    "Ciprofloxacin"
+   ],
+   "a": 2,
+   "e": "A macrolide such as azithromycin is an alternative in severe penicillin allergy. Cephalexin may cross-react. Amoxicillin is a penicillin. Doxycycline and ciprofloxacin are not standard for streptococcal pharyngitis."
+  },
+  {
+   "q": "A patient with untreated Streptococcus pyogenes pharyngitis presents 3 weeks later with migratory polyarthritis, fever and carditis. What is the diagnosis?",
+   "o": [
+    "Acute glomerulonephritis",
+    "Scarlet fever",
+    "Acute rheumatic fever",
+    "Toxic shock syndrome",
+    "Erysipelas"
+   ],
+   "a": 2,
+   "e": "Acute rheumatic fever follows group A streptococcal pharyngitis after a latent period and can cause carditis. Post-streptococcal glomerulonephritis presents with haematuria and oedema, not arthritis and carditis. Scarlet fever and erysipelas are acute infections, not post-infectious immune syndromes."
+  },
+  {
+   "q": "A patient has fever, hypotension, a diffuse erythroderma and desquamation after a wound infection with Streptococcus pyogenes. Which complication is most likely?",
+   "o": [
+    "Cellulitis",
+    "Scarlet fever",
+    "Streptococcal toxic shock syndrome",
+    "Acute rheumatic fever",
+    "Post-streptococcal glomerulonephritis"
+   ],
+   "a": 2,
+   "e": "Streptococcal toxic shock syndrome causes fever, hypotension and multi-organ involvement with exotoxin-mediated erythroderma. Scarlet fever has a sandpaper rash and strawberry tongue but not shock. Rheumatic fever and glomerulonephritis are post-infectious immune complications."
+  },
+  {
+   "q": "A pregnant woman in labour has fever and uterine tenderness; cultures grow Streptococcus pyogenes. Which condition is this?",
+   "o": [
+    "Mastitis",
+    "Puerperal sepsis",
+    "Urinary tract infection",
+    "Mastalgia",
+    "Chorioamnionitis due to E. coli"
+   ],
+   "a": 1,
+   "e": "Group A streptococcal infection of the genital tract after delivery is puerperal sepsis. Mastitis affects the breast. Chorioamnionitis is usually polymicrobial and not specifically due to S. pyogenes."
+  },
+  {
+   "q": "A patient with cellulitis has sharply demarcated, raised, bright red indurated skin on the face with fever. Which organism is classically responsible?",
+   "o": [
+    "Staphylococcus aureus",
+    "Streptococcus pyogenes",
+    "Escherichia coli",
+    "Pseudomonas aeruginosa",
+    "Herpes simplex virus"
+   ],
+   "a": 1,
+   "e": "Erysipelas is classically caused by Streptococcus pyogenes and presents with sharply demarcated raised red indurated skin. Staphylococcus aureus more commonly causes abscesses or non-erysipelas cellulitis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathogenesis of acute rheumatic fever following Streptococcus pyogenes pharyngitis.",
+   "marks": 5,
+   "answer": "Molecular mimicry between Group A streptococcal M protein and cardiac myosin triggers type II hypersensitivity. T-cells and antibodies cross-react with heart tissue, causing fibrinoid necrosis, Aschoff bodies, and valvular damage. The immune response typically occurs 2 to 4 weeks after the initial pharyngitis."
+  },
+  {
+   "q": "List four major Jones Criteria for diagnosing acute rheumatic fever in a high-risk population.",
+   "marks": 5,
+   "answer": "The four major criteria are polyarthritis (migratory polyarthritis of large joints), carditis (new regurgitant murmur or pericarditis), erythema marginatum (rash), and subcutaneous nodules. Minor criteria include fever, arthralgia, elevated acute phase reactants, and prolonged PR interval."
+  },
+  {
+   "q": "Explain the laboratory evidence of preceding Streptococcus pyogenes infection required for acute rheumatic fever diagnosis.",
+   "marks": 5,
+   "answer": "Evidence of a preceding group A streptococcal infection is required. This is demonstrated by a positive throat culture or rapid antigen test for S. pyogenes, or rising anti-streptolysin O (ASO) titre, or positive DNA probe for S. pyogenes from a previous sample."
+  },
+  {
+   "q": "Describe the management of acute rheumatic fever and secondary prevention of recurrence.",
+   "marks": 5,
+   "answer": "Acute management involves bed rest, anti-inflammatory therapy (aspirin or corticosteroids), and treatment of carditis. Secondary prevention is lifelong penicillin prophylaxis (benzathine penicillin G every 3-4 weeks) to prevent recurrent attacks and further valvular damage, especially in those with established rheumatic heart disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical features, investigations, and management of acute rheumatic fever in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Clinical Features (5 marks):** The presentation typically follows a latent period of 2 to 4 weeks after untreated Streptococcus pyogenes pharyngitis. Major manifestations include migratory polyarthritis affecting large joints, carditis (presenting as new regurgitant murmurs, pericarditis, or heart failure), erythema marginatum (a pink, serpiginous rash with central clearing), and subcutaneous nodules (firm, painless nodules over extensor surfaces). Minor manifestations include fever, arthralgia, elevated acute phase reactants (ESR/CRP), and prolonged PR interval on ECG. The diagnosis relies on the modified Jones Criteria, requiring evidence of preceding streptococcal infection plus clinical features. **Investigations (5 marks):** Laboratory confirmation of preceding S. pyogenes infection is essential via positive throat culture, rapid antigen detection, or rising ASO titres. In acute settings, ESR and CRP assess inflammation. ECG may show prolonged PR interval. Echocardiography is increasingly used to detect carditis, particularly subclinical mitral regurgitation, though access may be limited in low-resource settings. Throat swabs for culture and serology are cornerstone investigations. **Management (5 marks):** Acute management focuses on symptom relief and inflammation control. Bed rest is advised during the acute phase, especially with carditis. Anti-inflammatory agents such as aspirin (high dose) or corticosteroids (for severe carditis or neurological involvement) are used. Crucially, secondary prevention with intramuscular benzathine penicillin G every 3 to 4 weeks is mandatory to eradicate persistent streptococci and prevent recurrent rheumatic fever, which drives valvular degeneration. **Complications (5 marks):** Recurrent episodes of acute rheumatic fever lead to progressive rheumatic heart disease, predominantly affecting the mitral and aortic valves, causing stenosis or regurgitation. This results in chronic heart failure, arrhythmias, and increased mortality. Prevention of recurrence is vital; lifelong prophylaxis is recommended for those with established carditis, and secondary prophylaxis may be discontinued after 10 years or age 40 in low-risk patients, though guidance varies by region and guidelines."
+  }
+ ],
+ "related": [
+  "Acute rheumatic fever",
+  "Post-streptococcal glomerulonephritis",
+  "Erysipelas",
+  "Streptococcal pharyngitis",
+  "Impetigo",
+  "Scarlet fever",
+  "Streptococcal toxic shock syndrome",
+  "Necrotizing fasciitis"
+ ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

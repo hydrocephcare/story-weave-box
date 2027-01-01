@@ -1,177 +1,461 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Neonatal sepsis is a systemic infection in newborns, often caused by Group B Streptococcus or E. coli. Rapid recognition and empiric antibiotics are lifesaving, especially in low‑resource settings.",
+ "clinicalScope": "Systemic bacterial infection in a newborn up to 28 days of life in East African low-resource hospitals.",
+ "title": "Neonatal Sepsis",
+ "subject": "Paediatrics",
+ "summary": "Neonatal sepsis means a serious infection spreading through a newborn's blood. It can start before or after birth and causes poor feeding, lethargy, breathing problems and fever or low temperature. Early treatment improves survival.",
  "aka": [
+  "Neonatal septicaemia",
   "Neonatal bloodstream infection",
-  "Early‑onset sepsis",
-  "Late‑onset sepsis"
+  "Sepsis neonatorum"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Group B streptococcus and Escherichia coli are leading causes."
+  },
+  {
+   "a": "Spread",
+   "b": "Vertical from mother during birth or horizontal after birth."
+  },
+  {
+   "a": "Key test",
+   "b": "Blood culture plus full blood count and C-reactive protein."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Prompt broad-spectrum intravenous antibiotics per local guideline."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Neonatal sepsis is a clinical syndrome of infection in infants <28 days, confirmed by culture or strong clinical suspicion. The WHO sepsis criteria combine systemic signs with risk factors.",
+   "h": "Definition and classification",
+   "p": "Neonatal sepsis is a systemic infection in a newborn aged 0 to 28 days. It is classified by timing of onset as early-onset or late-onset.",
    "b": [
-    "Early‑onset: <72 h, usually vertical transmission",
-    "Late‑onset: 72 h–28 days, community or hospital exposure"
+    "Early-onset sepsis occurs from birth through day 6 or 7 of life.",
+    "Late-onset sepsis occurs after day 6 or 7 through day 28.",
+    "Early-onset is usually acquired vertically from the mother.",
+    "Late-onset is usually acquired horizontally after birth.",
+    "Sepsis may present without fever, especially in preterm infants.",
+    "Systemic inflammatory response syndrome is not required for diagnosis."
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Neonatal sepsis is common in East Africa and contributes substantially to newborn mortality. Transmission is vertical during labour or horizontal after birth.",
+   "b": [
+    "Who gets it: newborns, especially preterm and low birth weight infants.",
+    "Vertical spread occurs from maternal genital tract during delivery.",
+    "Horizontal spread occurs through hands, equipment and visitors.",
+    "Risk factors include prolonged rupture of membranes and maternal fever.",
+    "Risk factors include prematurity, central lines and invasive procedures.",
+    "Poor infection prevention increases late-onset sepsis in Kenyan hospitals."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Group B streptococcus and Escherichia coli are leading causes of early neonatal sepsis. Other bacteria include Staphylococcus aureus and Klebsiella species.",
+   "b": [
+    "Group B streptococcus is a leading cause of early-onset disease.",
+    "Escherichia coli causes early-onset sepsis and neonatal meningitis.",
+    "Staphylococcus aureus is common in late-onset hospital-acquired sepsis.",
+    "Klebsiella species cause outbreaks in low-resource nurseries.",
+    "Maternal chorioamnionitis raises early-onset sepsis risk.",
+    "Prolonged rupture of membranes raises early-onset sepsis risk."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Bacteria enter the bloodstream and trigger an immune response that damages tissues and organs. This sequence produces the clinical signs and laboratory changes.",
+   "b": [
+    "Maternal bacteria ascend into the amniotic fluid before labour.",
+    "The newborn inhales or swallows infected fluid during delivery.",
+    "Bacteria multiply in the blood and release toxins.",
+    "Cytokines cause fever, low temperature, lethargy and poor feeding.",
+    "Endothelial injury causes poor perfusion, mottled skin and weak pulses.",
+    "White cell count rises or falls and C-reactive protein increases."
    ],
    "t": [
     {
      "a": "Blood culture",
-     "b": "Detects causative organism; a positive result confirms sepsis and guides therapy."
+     "b": "Confirms bacteraemia; positive growth identifies the organism."
     },
     {
-     "a": "C-reactive protein (CRP)",
-     "b": "Elevated in infection; a rising trend supports sepsis but is not specific."
+     "a": "Full blood count",
+     "b": "Shows neutrophilia, neutropenia or immature neutrophils."
     },
     {
-     "a": "White cell count with differential",
-     "b": "Leukocytosis or leukopenia plus neutrophil shift suggests bacterial infection."
-    },
-    {
-     "a": "Procalcitonin",
-     "b": "Higher levels correlate with bacterial sepsis; useful when cultures are negative."
+     "a": "C-reactive protein",
+     "b": "Rises with bacterial infection; serial values help monitor response."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is staged by the WHO sepsis‑shock scale, guiding resuscitation and monitoring.",
+   "h": "Pathology and organ changes",
+   "p": "Neonatal sepsis is a systemic bacterial infection in the first 28 days of life. Gross pathology shows suppurative inflammation and microabscesses in multiple organs; microscopically there is neutrophil infiltration, bacterial colonies and fibrin deposition. Affected organs include liver, lungs, kidneys, brain and blood vessels.",
    "b": [
-    "Mild: fever, irritability, poor feeding",
-    "Moderate: tachypnea, poor perfusion, lethargy",
-    "Severe: shock, apnea, seizures"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure",
-     "b": "Hypotension indicates shock; requires fluid resuscitation."
-    },
-    {
-     "a": "Oxygen saturation",
-     "b": "Desaturation signals respiratory failure."
-    }
+    "Liver shows centrilobular necrosis and microabscess formation",
+    "Lungs exhibit alveolar septal thickening and intra-alveolar neutrophils",
+    "Kidneys display acute tubular necrosis and interstitial inflammation",
+    "Brain may show petechial haemorrhages and microglial activation",
+    "Blood vessels demonstrate endothelial swelling and microthrombi",
+    "Skin can have petechiae, purpura or cellulitis with neutrophilic infiltrate"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Vertical transmission dominates early sepsis; community pathogens dominate late sepsis.",
+   "h": "Clinical features and stages",
+   "p": "Early-onset sepsis presents in the first 72 hours; late-onset after 72 hours. Clinical spectrum ranges from subtle signs to frank septic shock. Staging is based on gestational age, symptom onset timing and organ involvement severity.",
    "b": [
-    "Group B Streptococcus (S. agalactiae)",
-    "Escherichia coli",
-    "Listeria monocytogenes",
-    "Staphylococcus aureus"
-   ],
-   "t": [
-    {
-     "a": "Maternal GBS screening",
-     "b": "Identifies mothers at risk; allows intrapartum prophylaxis."
-    },
-    {
-     "a": "HIV status",
-     "b": "HIV‑positive mothers increase risk of neonatal sepsis."
-    }
+    "Early-onset: symptoms within first 72 hours of life",
+    "Late-onset: symptoms after 72 hours, often in preterm infants",
+    "Subtle signs: poor feeding, lethargy, temperature instability",
+    "Respiratory: tachypnoea, grunting, chest wall indrawing",
+    "Cardiovascular: weak pulses, hypotension, delayed capillary refill",
+    "Neurological: seizures, irritability, altered consciousness"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinical features overlap with many neonatal illnesses; look for systemic signs and risk factors.",
+   "h": "History and examination",
+   "p": "Antenatal history is crucial: maternal risk factors, intrapartum events and postnatal course. Examination must look for signs of systemic infection and organ dysfunction. In low-resource settings, watch for inability to feed and temperature abnormalities.",
    "b": [
-    "Poor feeding, lethargy, irritability",
-    "Tachypnea, grunting, apnea",
-    "Fever or hypothermia",
-    "Shock signs: weak pulses, delayed capillary refill"
-   ],
-   "t": [
-    {
-     "a": "Temperature",
-     "b": "Fever >38 °C or hypothermia <36.5 °C indicates infection."
-    },
-    {
-     "a": "Heart rate",
-     "b": "Tachycardia >160 bpm suggests sepsis."
-    }
+    "Maternal risk: chorioamnionitis, prolonged rupture of membranes, maternal infection",
+    "Intrapartum: emergency delivery, meconium-stained amniotic fluid",
+    "Examination: look for respiratory distress and skin signs",
+    "Check temperature: hypothermia or hyperpyrexia",
+    "Assess feeding: poor or absent suck, regurgitation",
+    "Palpate fontanelle: full or bulging may indicate raised intracranial pressure"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use available tests to confirm and guide treatment; when unavailable, rely on clinical judgment.",
+   "h": "Investigations and how to read them",
+   "p": "Laboratory confirmation is essential; imaging guides complication assessment. Results must be interpreted in context of gestational age and clinical severity. Thresholds follow standard neonatal reference ranges.",
    "b": [
-    "Blood culture",
-    "White cell count",
-    "Procalcitonin"
+    "C-reactive protein: rises 12-24 hours after onset;",
+    "Full blood count: left shift, band forms, platelet count <150 x10⁹/L",
+    "Blood culture: gold standard; positive result confirms diagnosis",
+    "CBC differential: neutrophil count >5000 or <1500 cells/µL",
+    "Cerebrospinal fluid: if meningitis suspected; opening pressure and cell count",
+    "Chest X-ray: looks for pneumonia, pleural effusion or interstitial infiltrates"
    ],
    "t": [
     {
      "a": "Blood culture",
-     "b": "Identifies organism; positive result confirms sepsis."
+     "b": "Answers: what organism causes infection? Positive result confirms sepsis"
     },
     {
-     "a": "CRP",
-     "b": "Elevated levels support bacterial infection; serial measurements track response."
+     "a": "Full blood count",
+     "b": "Answers: anaemia, infection severity, bleeding risk? Result shows platelet count and white cell differential"
     },
     {
-     "a": "White cell count",
-     "b": "Leukocytosis or leukopenia with neutrophil shift indicates infection."
+     "a": "Cerebrospinal fluid analysis",
+     "b": "Answers: meningitis present? Opening pressure high, cells elevated"
     },
     {
-     "a": "Procalcitonin",
-     "b": "High levels suggest bacterial sepsis; useful when cultures are negative."
+     "a": "Chest X-ray",
+     "b": "Answers: pneumonia or respiratory complications? Shows infiltrates or air bronchograms"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Early recognition of organ dysfunction prevents mortality.",
+   "h": "Differential diagnosis",
+   "p": "Neonatal sepsis means a serious bloodstream infection in a newborn, often with subtle signs. Early-onset occurs within the first days after birth; late-onset occurs after that period.",
    "b": [
-    "Shock, hypoperfusion",
-    "Respiratory failure, apnea",
-    "Neurologic signs: seizures, lethargy",
-    "Coagulopathy, DIC"
+    "Respiratory distress syndrome causes breathing difficulty in preterm babies without infection.",
+    "Birth asphyxia causes lethargy and poor tone after oxygen deprivation at delivery.",
+    "Congenital heart disease causes cyanosis and poor feeding without fever or infection.",
+    "Metabolic disorders cause poor feeding, lethargy and abnormal tone in otherwise well newborns.",
+    "Meningitis causes irritability, poor feeding, bulging fontanelle or seizures.",
+    "Necrotising enterocolitis causes abdominal distension, feeding intolerance and bloody stools."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Stabilise airway, breathing and circulation, then start treatment without waiting for culture results. Obtain cultures before antibiotics when possible, but do not delay therapy.",
+   "b": [
+    "Assess airway, breathing, circulation, temperature and glucose at the bedside.",
+    "Give oxygen and respiratory support if the baby has grunting, apnoea or low oxygen.",
+    "Start intravenous fluids carefully if there is shock or poor perfusion.",
+    "Obtain blood culture before antibiotics if it does not delay treatment.",
+    "Start broad-spectrum intravenous antibiotics immediately after cultures.",
+    "Review antibiotics at 48 hours using culture and sensitivity results."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Ampicillin and gentamicin are common first-line choices for neonatal sepsis in many low-resource settings. Local resistance patterns guide selection.",
+   "b": [
+    "Ampicillin inhibits bacterial cell-wall synthesis, causing cell death.",
+    "Ampicillin is poorly absorbed orally, given intravenously, renally eliminated; monitor rash and diarrhoea.",
+    "Gentamicin binds the 30S ribosomal subunit, blocking bacterial protein synthesis.",
+    "Gentamicin is given intravenously or intramuscularly, renally eliminated; monitor nephrotoxicity and ototoxicity.",
+    "Avoid aminoglycosides with other nephrotoxic or ototoxic drugs.",
+    "Check renal function and drug levels where available before and during treatment."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Sepsis can progress to septic shock, organ failure and death if untreated. Meningitis is a feared complication.",
+   "b": [
+    "Septic shock presents with cold extremities, weak pulses, poor capillary refill and hypotension.",
+    "Meningitis presents with bulging fontanelle, seizures, irritability or abnormal tone.",
+    "Respiratory failure presents with apnoea, grunting, severe retractions or cyanosis.",
+    "Kidney injury presents with reduced urine output and rising creatinine.",
+    "Coagulopathy presents with bleeding, petechiae or abnormal clotting tests.",
+    "Escalate immediately for shock, respiratory failure, altered consciousness or bleeding."
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Neonatal sepsis is a serious bloodstream infection in a newborn baby. It can start before birth or after delivery and may quickly become life-threatening.",
+   "b": [
+    "Maternal fever, chorioamnionitis, prolonged rupture of membranes and prematurity raise early-onset risk.",
+    "Group B streptococcus and Escherichia coli are leading causes of early-onset neonatal sepsis and meningitis.",
+    "Late-onset risk factors include prematurity, prolonged admission, central lines, ventilation and invasive procedures.",
+    "Signs include poor feeding, lethargy, irritability, tachypnoea, grunting, apnoea or oxygen need.",
+    "Breastfeeding supports immune protection but does not replace urgent treatment when sepsis is suspected.",
+    "HIV exposure does not define sepsis but may affect maternal and infant infection risk and care pathways."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevention aims to stop infection before it starts, detect it early, and limit spread and complications.",
+   "b": [
+    "Primary prevention includes clean delivery, hand hygiene, sterile invasive care and maternal infection screening.",
+    "Secondary prevention means early recognition, prompt blood culture and immediate antibiotics for suspected sepsis.",
+    "Tertiary prevention involves supportive care, complication management and follow-up for neurodevelopmental outcomes.",
+    "Vaccination of mothers against influenza and pertussis protects infants indirectly; no neonatal sepsis vaccine exists.",
+    "Screening for maternal Group B streptococcus guides intrapartum antibiotic use where available.",
+    "Public health measures include clean water, sanitation, infection control and antimicrobial stewardship in low-resource hospitals."
    ],
    "t": [
     {
-     "a": "Capillary refill",
-     "b": ">2 s indicates poor perfusion."
+     "a": "Blood culture",
+     "b": "Confirms bacteraemia; a positive result identifies the organism and guides antibiotic choice."
     },
     {
-     "a": "Oxygen saturation",
-     "b": "<90 % signals respiratory compromise."
+     "a": "C-reactive protein",
+     "b": "Supports infection but is not definitive; serial trends help assess response."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Signs of shock (weak pulses, delayed cap refill), apnea, seizures, persistent fever or hypothermia, or any sudden deterioration in a newborn."
+  "Baby not feeding well or refusing feeds",
+  "Fast breathing or grunting or chest wall drawing in",
+  "Lethargy or difficult to wake",
+  "Temperature above 38°C or below 36°C",
+  "Skin becoming pale, mottled or yellow",
+  "Any seizure or bulging soft spot on head"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of early‑onset neonatal sepsis?",
-   "a": "Group B Streptococcus, transmitted during delivery."
+   "q": "What are the commonest germs causing early-onset neonatal sepsis?",
+   "a": "Group B streptococcus and Escherichia coli."
   },
   {
-   "q": "Can a negative blood culture rule out sepsis?",
-   "a": "No; cultures can be negative early; clinical judgment remains essential."
+   "q": "How is neonatal sepsis classified by time of onset?",
+   "a": "Early-onset occurs within first 72 hours; late-onset after 72 hours to 3 months."
   },
   {
-   "q": "Why is gentamicin used with ampicillin?",
-   "a": "Gentamicin covers Gram‑negative organisms like E. coli, while ampicillin covers GBS and Listeria."
+   "q": "Can neonatal sepsis be prevented?",
+   "a": "By screening and treating maternal Group B streptococcus, clean delivery practices, and avoiding unnecessary invasive procedures in newborns."
   }
  ],
  "exam": [
-  "Explain why intrapartum antibiotic prophylaxis reduces early‑onset neonatal sepsis.",
-  "Describe the WHO sepsis‑shock scale and its clinical implications.",
-  "Outline the empiric antibiotic regimen for a term infant with suspected sepsis and justify each drug choice."
+  "What are the key risk factors for early-onset neonatal sepsis? — Maternal chorioamnionitis, prolonged rupture of membranes (>18 hours), maternal fever, and prematurity.",
+  "How does late-onset neonatal sepsis differ from early-onset in terms of timing and risk factors? — Late-onset presents after 72 hours; risk factors include prematurity, prolonged hospital stay, central lines, ventilation, and poor infection control.",
+  "Which two organisms are the leading causes of early neonatal sepsis and why are they significant? — Group B streptococcus and Escherichia coli; they are the most common pathogens identified in early-onset disease.",
+  "What clinical signs should prompt a clinician to suspect neonatal sepsis in a newborn? — Poor feeding, lethargy, temperature instability, tachypnoea, grunting, and chest wall drawing in.",
+  "Why is gentamicin often combined with ampicillin or penicillin in the empirical treatment of neonatal sepsis? — To provide broad-spectrum coverage against both Gram-positive (e.g., Group B streptococcus) and Gram-negative (e.g., E. coli) organisms.",
+  "What is the significance of C-reactive protein (CRP) in the investigation of neonatal sepsis? — CRP is an acute-phase protein that typically rises 24-48 hours after onset and helps support the diagnosis when combined with clinical suspicion and other investigations.",
+  "How should a clinician differentiate neonatal sepsis from neonatal respiratory distress syndrome (RDS) based on clinical features? — RDS typically presents in preterm infants with gradual onset of tachypnoea and grunting without fever or sepsis risk factors; sepsis often has acute onset, temperature instability, and broader signs.",
+  "What are the potential complications of untreated neonatal sepsis? — Meningitis, septic shock, multi-organ failure, cerebral palsy, and death.",
+  "In a term newborn presenting with seizures, what investigation and immediate step is crucial to rule out sepsis? — Perform a lumbar puncture if clinically stable and start empirical antibiotics immediately after blood cultures are taken.",
+  "What role does maternal history play in the evaluation of a newborn for possible sepsis? — A history of maternal fever, prolonged rupture of membranes, chorioamnionitis, or intrapartum infection significantly increases the pre-test probability and guides early intervention."
+ ],
+ "mcqs": [
+  {
+   "q": "A newborn at 36 hours of age has fever, poor feeding and lethargy. The mother had prolonged rupture of membranes and intrapartum fever. Which organism is the leading cause of early-onset neonatal sepsis in this setting?",
+   "o": [
+    "Group B streptococcus",
+    "Escherichia coli",
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Candida albicans"
+   ],
+   "a": 0,
+   "e": "Group B streptococcus is the leading cause of early-onset neonatal sepsis. Risk factors include maternal fever, chorioamnionitis and prolonged rupture of membranes. The other organisms are less common causes of early-onset disease."
+  },
+  {
+   "q": "A baby born at 28 weeks gestation is on day 10 of admission, ventilated with a central line, and develops temperature instability and apnoea. Which category of neonatal sepsis does this represent?",
+   "o": [
+    "Early-onset sepsis",
+    "Late-onset sepsis",
+    "Congenital sepsis",
+    "Perinatal sepsis",
+    "Intrapartum sepsis"
+   ],
+   "a": 1,
+   "e": "Late-onset sepsis occurs after the early postnatal period and is associated with prematurity, prolonged admission, central lines, ventilation, invasive procedures and poor infection prevention. Early-onset sepsis presents soon after birth and is linked to maternal intrapartum infection."
+  },
+  {
+   "q": "A newborn with suspected sepsis has a blood culture that is negative but clinical suspicion remains high. What is the most appropriate interpretation?",
+   "o": [
+    "Sepsis is excluded",
+    "Sepsis is still possible and treatment should continue based on clinical judgement",
+    "Only viral sepsis can be present",
+    "The sample was definitely contaminated",
+    "Antibiotics should be stopped immediately"
+   ],
+   "a": 1,
+   "e": "Blood culture sensitivity is limited, especially after antibiotics or with small blood volumes. Negative culture does not exclude sepsis. Continue assessment and treatment according to clinical condition and local guidance."
+  },
+  {
+   "q": "Which clinical feature in a newborn most strongly suggests sepsis rather than a minor illness?",
+   "o": [
+    "Poor feeding with lethargy",
+    "Occasional hiccups",
+    "Normal sleep between feeds",
+    "Sneezing after feeds",
+    "Mild nasal congestion"
+   ],
+   "a": 0,
+   "e": "Poor feeding with lethargy is a recognised sign of neonatal sepsis. Hiccups, normal sleep patterns, sneezing and mild congestion are not specific indicators of systemic infection."
+  },
+  {
+   "q": "A preterm newborn on day 3 has temperature instability, apnoea and increasing oxygen requirement. Which risk factor most strongly suggests early-onset rather than late-onset sepsis?",
+   "o": [
+    "Maternal intrapartum fever",
+    "Prolonged hospital admission",
+    "Central venous line",
+    "Mechanical ventilation",
+    "Invasive procedure after birth"
+   ],
+   "a": 0,
+   "e": "Maternal intrapartum fever is an early-onset risk factor. Prolonged admission, central lines, ventilation and invasive procedures after birth are associated with late-onset sepsis."
+  },
+  {
+   "q": "A newborn born at 32 weeks has poor feeding, lethargy and grunting on day 2. Mother had fever and ruptured membranes for 24 hours. Which onset category fits best?",
+   "o": [
+    "Early-onset",
+    "Late-onset",
+    "Congenital",
+    "Postnatal",
+    "Perinatal"
+   ],
+   "a": 0,
+   "e": "Illness within the first days after birth with maternal fever and prolonged rupture of membranes fits early-onset sepsis. Late-onset usually occurs after the first week and is linked to hospital admission, lines or ventilation."
+  },
+  {
+   "q": "A term newborn has temperature instability, poor feeding and lethargy. Which investigation is most important before starting antibiotics?",
+   "o": [
+    "Lumbar puncture",
+    "Blood culture",
+    "Chest X-ray",
+    "C-reactive protein",
+    "Urine culture"
+   ],
+   "a": 1,
+   "e": "Blood culture confirms bacteremia and guides therapy. Antibiotics should not be delayed while awaiting culture results. CRP supports but does not diagnose sepsis."
+  },
+  {
+   "q": "A newborn with suspected sepsis has poor perfusion, weak pulses and capillary refill of five seconds. What is the immediate priority?",
+   "o": [
+    "Broad-spectrum antibiotics",
+    "Rapid fluid resuscitation",
+    "Oxygen by mask",
+    "Blood culture",
+    "Lumbar puncture"
+   ],
+   "a": 1,
+   "e": "Signs of shock require immediate restoration of circulation. Antibiotics and cultures are essential but follow stabilization of perfusion."
+  },
+  {
+   "q": "A term newborn with suspected sepsis and meningitis is being treated. Which organism is a leading cause of early neonatal sepsis and meningitis?",
+   "o": [
+    "Staphylococcus aureus",
+    "Group B streptococcus",
+    "Klebsiella pneumoniae",
+    "Pseudomonas aeruginosa",
+    "Candida albicans"
+   ],
+   "a": 1,
+   "e": "Group B streptococcus is a leading cause of early-onset neonatal sepsis and meningitis. The others are more typical of late-onset or hospital-acquired infection."
+  },
+  {
+   "q": "A preterm newborn on a ventilator with a central line develops fever and lethargy on day 12. Which risk factor is most relevant?",
+   "o": [
+    "Maternal chorioamnionitis",
+    "Prolonged rupture of membranes",
+    "Prolonged admission",
+    "Home delivery",
+    "Breastfeeding"
+   ],
+   "a": 2,
+   "e": "Late-onset sepsis is associated with prolonged admission, central lines, ventilation and invasive procedures. Maternal factors relate to early-onset disease."
+  },
+  {
+   "q": "A newborn with suspected sepsis develops a bulging fontanelle, high-pitched cry and seizures. What complication should be suspected?",
+   "o": [
+    "Meningitis",
+    "Necrotizing enterocolitis",
+    "Hypoglycemia",
+    "Jaundice",
+    "Heart failure"
+   ],
+   "a": 0,
+   "e": "Neurological signs with sepsis suggest meningitis. Bulging fontanelle, high-pitched cry and seizures indicate central nervous system infection."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four early-onset neonatal sepsis risk factors.",
+   "marks": 5,
+   "answer": "Maternal fever or chorioamnionitis, prolonged rupture of membranes beyond 18 hours, maternal genitourinary infection, and prematurity before 37 weeks gestation."
+  },
+  {
+   "q": "Name three clinical features suggesting neonatal sepsis in a 2-day-old infant.",
+   "marks": 5,
+   "answer": "Poor feeding, lethargy or irritability, and tachypnoea with grunting or oxygen requirement."
+  },
+  {
+   "q": "What are the leading bacterial causes of early neonatal sepsis and meningitis?",
+   "marks": 5,
+   "answer": "Group B streptococcus (S. agalactiae) and Escherichia coli are the leading causes of early neonatal sepsis and meningitis."
+  },
+  {
+   "q": "Describe two key differences between early-onset and late-onset neonatal sepsis timing.",
+   "marks": 5,
+   "answer": "Early-onset presents within 72 hours of birth, typically from maternal transmission; late-onset occurs after 72 hours, often related to postnatal hospital exposures and devices."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, and management of neonatal sepsis in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Causes (5 marks):** Early-onset neonatal sepsis primarily results from maternal transmission via Group B streptococcus or Escherichia coli, associated with chorioamnionitis, prolonged rupture of membranes, or maternal infection. Late-onset sepsis arises from postnatal factors in low-resource settings: prematurity, prolonged hospital admission, central venous lines, ventilation, invasive procedures, and suboptimal infection prevention practices. **Clinical Features (5 marks):** Presentation is nonspecific. Key features include poor feeding, lethargy or irritability, and temperature instability (hypothermia or fever). Respiratory signs dominate: tachypnoea, grunting, nasal flaring, and oxygen requirement. Advanced signs include apnoea, hepatomegaly, jaundice, and disseminated intravascular coagulation manifesting as bleeding. **Investigations (5 marks):** Diagnosis relies on clinical suspicion plus laboratory confirmation. Blood culture is the gold standard but takes 48–72 hours. C-reactive protein rises after 6–12 hours and supports monitoring. In settings without culture, empiric treatment follows WHO/IMCI guidelines. Lumbar puncture for cerebrospinal fluid analysis is indicated if meningitis is suspected (neck stiffness, seizures). **Management (5 marks):** Immediate empiric antibiotics are critical. First-line regimens typically include ampicillin and gentamicin, or penicillin plus gentamicin, covering both Gram-positive and Gram-negative organisms. Supportive care includes maintenance of temperature (warmth), respiratory support if tachypnoea or apnoea persists, and intravenous fluids for perfusion. Treatment duration is typically 7–10 days if culture-negative, longer if pathogen identified. Transfer to a higher-level facility is advised for severe cases or failure to improve. **Complications (5 marks):** Untreated or delayed management leads to septic shock, multi-organ failure (renal, hepatic, cardiovascular), necrotizing enterocolitis, and long-term neurodevelopmental impairment. Mortality remains high in low-resource settings due to delayed presentation, limited diagnostic access, and antibiotic resistance patterns."
+  }
  ],
  "related": [
-  "Group B Streptococcus infection",
-  "Early‑onset neonatal sepsis",
-  "Late‑onset neonatal sepsis",
-  "Neonatal meningitis",
-  "Maternal GBS screening"
+  "Neonatal resuscitation",
+  "Prematurity care",
+  "Maternal infection",
+  "Fluid and electrolyte management in newborns",
+  "Neonatal jaundice",
+  "Meningitis in children",
+  "Sepsis management in pediatrics",
+  "Infection prevention in newborns"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

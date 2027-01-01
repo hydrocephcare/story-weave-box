@@ -1,166 +1,426 @@
 {
  "medical": true,
- "title": "Atopic Eczema (Atopic Dermatitis)",
+ "clinicalScope": "Atopic dermatitis in children and adults in East African low-resource hospitals.",
+ "title": "Eczema Pathology Study Page",
  "subject": "Pathology",
- "summary": "Atopic eczema is a chronic, relapsing inflammatory skin disease driven by barrier dysfunction and type‑2 immune dysregulation. It presents with pruritic eczematous lesions, often in children, and may be worsened by infections common in low‑resource settings.",
+ "summary": "Eczema is a long-term itchy skin condition that comes and goes. It means chronic relapsing inflammation of the skin caused by a weak skin barrier and type 2 immune reactions.",
  "aka": [
-  "Eczema",
   "Atopic dermatitis",
-  "Infantile eczema"
+  "Atopic eczema"
+ ],
+ "glance": [
+  {
+   "a": "Core defect",
+   "b": "Skin barrier failure lets irritants and allergens enter."
+  },
+  {
+   "a": "Immune driver",
+   "b": "Type 2 inflammation raises IgE and eosinophils."
+  },
+  {
+   "a": "Classic pattern",
+   "b": "Itchy red patches in body folds that thicken over time."
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical diagnosis; no single confirmatory test."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A clinical diagnosis based on chronic or relapsing itchy dermatitis with typical morphology and distribution, after excluding other dermatoses.",
+   "h": "Definition and classification",
+   "p": "Eczema is a chronic, relapsing inflammatory skin disease with itching and typical rash patterns. It is classified by age of onset, body distribution, and presence of personal or family atopy.",
    "b": [
-    "Major criteria: pruritus, typical morphology (erythema, edema, vesicles, crusts), chronic/relapsing course, personal or family atopy.",
-    "Minor criteria (need ≥3): early onset (<2 y), xerosis, ichthyosis, elevated IgE, tendency toward skin infections."
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity guides therapy; use the SCORAD (Scoring Atopic Dermatitis) or the simpler POEM (Patient‑Oriented Eczema Measure).",
-   "b": [
-    "Mild: SCORAD < 25 or POEM ≤ 7 – topical emollients ± low‑potency steroids.",
-    "Moderate: SCORAD 25‑50 or POEM 8‑16 – add medium‑potency steroids or topical calcineurin inhibitors.",
-    "Severe: SCORAD > 50 or POEM > 16 – consider systemic agents (e.g., oral steroids, cyclosporine) and phototherapy."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Eczema results from a combination of skin barrier defects, immune dysregulation, and environmental triggers.",
-   "b": [
-    "Filaggrin (FLG) loss‑of‑function mutations → impaired barrier.",
-    "Type‑2 cytokines (IL‑4, IL‑13) → IgE elevation, eosinophilia.",
-    "Common irritants: soaps, detergents, wool, heat, sweating.",
-    "Infections prevalent in low‑resource settings: Staphylococcus aureus colonisation, scabies, impetigo.",
-    "Co‑morbid atopic diseases: asthma, allergic rhinitis."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Lesions vary with age and site; intense pruritus leads to scratching, lichenification, and secondary infection.",
-   "b": [
-    "Infants: facial (cheeks, forehead), scalp, extensor surfaces; papules, vesicles, crusts.",
-    "Children 2‑12 y: flexural areas (antecubital, popliteal), dry lichenified plaques.",
-    "Adults: hands, neck, eyelids, chronic lichenification, fissures.",
-    "Signs of infection: honey‑coloured crusts, pustules, increased erythema."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Testing is directed at confirming diagnosis, assessing severity, and identifying complications.",
+    "Chronic relapsing skin inflammation with itching, redness, swelling, vesicles, crusting, and scaling.",
+    "Atopic eczema is the commonest type and links with asthma and allergic rhinitis.",
+    "Diagnosis needs itching plus typical morphology and a chronic or relapsing course.",
+    "Infantile eczema affects face and scalp; childhood eczema affects flexures.",
+    "Adult eczema often affects hands, eyelids, and flexures with lichenification.",
+    "Classification uses major and minor criteria; at least three major criteria support diagnosis."
+   ],
    "t": [
     {
-     "a": "Serum total IgE",
-     "b": "Is there systemic atopy? – Elevated IgE supports atopic phenotype but normal does not exclude eczema."
+     "a": "Major diagnostic criteria",
+     "b": "Itching, typical morphology, chronic relapsing course, personal or family atopy."
     },
     {
-     "a": "Skin swab culture",
-     "b": "Is secondary bacterial infection present? – Growth of Staphylococcus aureus guides need for systemic antibiotics."
-    },
-    {
-     "a": "Skin scraping for microscopy",
-     "b": "Is scabies a co‑existing cause of itch? – Presence of mites or eggs confirms scabies; treat accordingly."
-    },
-    {
-     "a": "Patch testing (if available)",
-     "b": "Is there contact allergy contributing? – Positive allergens guide avoidance; not essential in typical atopic eczema."
+     "a": "Minor diagnostic criteria",
+     "b": "Early onset, dry skin, elevated IgE, Dennie-Morgan folds, ichthyosis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be life‑threatening or cause long‑term morbidity.",
+   "h": "Aetiology and risk factors",
+   "p": "Eczema arises from genetic skin-barrier defects combined with environmental triggers. Family history of atopy is the strongest risk factor.",
    "b": [
-    "Severe bacterial cellulitis or sepsis from extensive S. aureus infection.",
-    "Erythroderma – generalized redness, risk of fluid loss, temperature dysregulation.",
-    "Psychosocial impact: sleep loss, anxiety, depression.",
-    "Rarely, lymphoma in chronic severe disease (clinical vigilance)."
+    "Filaggrin gene mutations weaken the epidermal barrier and increase water loss.",
+    "Personal or family history of asthma, allergic rhinitis, or atopic dermatitis raises risk.",
+    "Dry climate, low humidity, and frequent washing remove skin lipids.",
+    "House dust mite, pollen, mould, and certain foods can trigger flares.",
+    "Microbial colonisation, especially Staphylococcus aureus, worsens inflammation.",
+    "Psychological stress and sweating may precipitate or aggravate lesions."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the barrier, control inflammation, and address infection or aggravating factors.",
+   "h": "Pathogenesis step by step",
+   "p": "Barrier defect allows allergens and microbes to enter the skin. Type 2 immune cells then drive inflammation and itching.",
    "b": [
-    "Emollients applied liberally at least twice daily – restore barrier, reduce steroid need.",
-    "Topical corticosteroids: low‑potency for face/neck, medium‑potency for body, high‑potency for short‑term flare control.",
-    "Topical calcineurin inhibitors (tacrolimus, pimecrolimus) – steroid‑sparing for sensitive areas.",
-    "Antibiotics only for confirmed bacterial infection – oral flucloxacillin or clindamycin where MRSA prevalence is low; avoid routine use.",
-    "Antihistamines for night‑time itch only – sedating agents improve sleep, non‑sedating agents have limited benefit.",
-    "Systemic therapy for severe disease: oral prednisolone short course, cyclosporine, or newer biologics (dupilumab) if available; avoid long‑term steroids due to adrenal suppression.",
-    "Education on trigger avoidance, proper skin care, and adherence."
+    "Filaggrin deficiency reduces natural moisturising factors and weakens the stratum corneum.",
+    "Allergens penetrate the skin and activate dendritic cells and T helper 2 cells.",
+    "Th2 cells release interleukin-4 and interleukin-13, driving IgE production.",
+    "IgE binds mast cells; re-exposure causes histamine release and acute itching.",
+    "Scratching damages the barrier further and invites Staphylococcus aureus infection.",
+    "Chronic inflammation causes epidermal thickening called lichenification."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular review to adjust therapy, monitor for infection, and reinforce skin‑care routine.",
+   "h": "Gross morphology",
+   "p": "Lesions vary by stage and duration, from acute red vesicles to chronic thickened plaques. Distribution changes with age.",
    "b": [
-    "Re‑assess severity every 2‑4 weeks during flare, then every 3‑6 months when stable.",
-    "Vaccinate against varicella and influenza – infections can exacerbate eczema.",
-    "Consider early introduction of moisturisers in newborns at risk (family history of atopy).",
-    "Screen for food allergy only if history suggests; avoid unnecessary elimination diets."
+    "Acute lesions show redness, swelling, small vesicles, oozing, and crusting.",
+    "Subacute lesions show redness, scaling, and crusting without frank vesicles.",
+    "Chronic lesions show dry, thickened skin with exaggerated skin markings.",
+    "Lichenification means thickened leathery plaques from repeated scratching.",
+    "Infants show face, scalp, and extensor surface involvement.",
+    "Older children and adults show flexural involvement in elbow and knee creases."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several dermatoses mimic eczema; distinguishing features guide correct management.",
+   "h": "Microscopic morphology",
+   "p": "Atopic eczema shows epidermal spongiosis with a superficial perivascular lymphocytic infiltrate. Chronic lesions develop acanthosis and hyperkeratosis.",
    "b": [
-    "Seborrheic dermatitis – greasy scales, involvement of scalp, nasolabial folds; less pruritic.",
-    "Psoriasis – well‑demarcated plaques, silvery scale, Auspitz sign, often on extensor surfaces.",
-    "Scabies – burrows, intense nocturnal itch, distribution on webs of fingers, wrists.",
-    "Contact dermatitis – localized to area of contact, history of exposure to irritant/allergen."
+    "Spongiosis means fluid between keratinocytes, causing intercellular oedema in the epidermis.",
+    "Superficial dermal infiltrate contains mainly lymphocytes with scattered eosinophils.",
+    "Vesiculation occurs when spongiosis is severe enough to form small intraepidermal blisters.",
+    "Chronic lesions show epidermal thickening (acanthosis) and increased keratin layer (hyperkeratosis).",
+    "Dermal papillae may show dilated capillaries and mild fibrosis in longstanding disease."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain investigations may be normal despite active disease.",
+   "h": "Clinical manifestations",
+   "p": "Atopic eczema is a chronic itchy inflammatory skin disease with a relapsing course and personal or family atopy. Lesions are typically erythematous, crusted or lichenified and favour flexural sites.",
    "b": [
-    "Serum IgE can be normal in mild atopic eczema – do not rule out diagnosis.",
-    "Skin swab may be negative if antibiotics already started – clinical signs of infection remain important."
+    "Pruritus is the defining symptom and is often worse at night, disturbing sleep.",
+    "In infants, lesions commonly affect the face, scalp and extensor surfaces.",
+    "Older children and adults typically involve antecubital and popliteal fossae, neck and wrists.",
+    "Acute lesions show erythema, oedema, vesicles, weeping and crusting.",
+    "Chronic lesions become dry, scaly and lichenified with exaggerated skin markings.",
+    "Secondary infection may cause pustules, honey-coloured crust or painful swollen skin."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis is mainly clinical using major and minor criteria; tests exclude infection or other causes. Skin prick or serum-specific IgE testing identifies relevant allergens when history suggests them.",
+   "b": [
+    "Diagnosis needs pruritus plus at least three major criteria or three minor criteria.",
+    "Personal atopy includes asthma, allergic rhinitis or food allergy; family atopy counts in first-degree relatives.",
+    "Dennie-Morgan folds are extra skin creases below the lower eyelid.",
+    "Palmar hyperlinearity means increased skin creases on the palms.",
+    "Xerosis is dry, rough skin from impaired barrier function.",
+    "IgE is immunoglobulin E, the antibody class raised in type 2 allergic inflammation."
+   ],
+   "t": [
+    {
+     "a": "Clinical major and minor criteria",
+     "b": "Answers whether diagnosis is supported. Major: pruritus, typical morphology and distribution, chronic relapsing course, personal or family atopy. Minor include early onset, xerosis, ichthyosis, palmar hyperlinearity, Dennie-Morgan folds, elevated IgE, positive skin tests."
+    },
+    {
+     "a": "Skin scraping for microscopy and culture",
+     "b": "Answers whether bacterial or fungal superinfection is present. Gram-positive cocci or hyphae on microscopy, with culture confirming organism."
+    },
+    {
+     "a": "Skin prick test or serum-specific IgE",
+     "b": "Answers allergen sensitisation. A positive wheal or raised specific IgE supports relevant allergy but does not alone diagnose eczema."
+    },
+    {
+     "a": "Skin biopsy",
+     "b": "Answers whether another inflammatory or neoplastic skin disease is present. Shows spongiotic dermatitis but is not required for routine atopic eczema."
+    }
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "Eczema is not staged like cancer; severity is graded by extent and impact to guide treatment intensity. The SCORAD index combines extent, intensity and subjective symptoms.",
+   "b": [
+    "Mild disease: limited area, slight itch, minimal sleep disturbance, managed with emollients and low-potency topical therapy.",
+    "Moderate disease: wider involvement, noticeable itch, some sleep disturbance, may need regular topical anti-inflammatory treatment.",
+    "Severe disease: extensive lesions, intense itch, frequent sleep loss, may require systemic therapy or specialist care.",
+    "SCORAD uses extent percentage plus intensity scores for erythema, oedema, crusting, excoriation, lichenification and dryness.",
+    "Patient or parent scores pruritus and sleep loss on visual analogue scales from 0 to 10.",
+    "Severity guides step-up or step-down therapy and referral decisions in low-resource settings."
+   ]
+  },
+  {
+   "h": "Complications and prognosis",
+   "p": "Eczema is chronic and relapsing; in low-resource settings, secondary infection and stigma are the main causes of morbidity. Early recognition and barrier repair improve long-term outcomes.",
+   "b": [
+    "Severe itch disrupts sleep and school attendance in children.",
+    "Bacterial superinfection (Staph aureus) is the most common complication.",
+    "Lichenification results from chronic scratching and thickened skin.",
+    "Post-inflammatory hyperpigmentation is common in darker skin tones.",
+    "Psychological distress and social isolation may occur.",
+    "Prognosis is good with consistent skin care; some outgrow it by adolescence."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Management focuses on restoring the skin barrier and controlling inflammation; emollients are the foundation of therapy in all settings. Topical steroids are used for flares, with referral for severe or infected disease.",
+   "b": [
+    "Daily emollients prevent dryness and reduce flare frequency.",
+    "Topical corticosteroids treat acute inflammation; potency matched to body site.",
+    "Topical calcineurin inhibitors for sensitive areas or steroid-sparing.",
+    "Antibiotics if secondary bacterial infection is present.",
+    "Identify and avoid triggers where possible.",
+    "Bandaging or wet wraps may help severe disease."
+   ]
+  },
+  {
+   "h": "Clinical-pathological correlations",
+   "p": "Atopic eczema arises from a combination of genetic barrier defects and type‑2 immune activation; histology shows spongiosis and a lymphocytic infiltrate. These features help differentiate it from other pruritic rashes.",
+   "b": [
+    "Personal or family history of atopy (eczema, asthma, allergic rhinitis).",
+    "Lesions typically flexural (antecubital, popliteal fossae) in children.",
+    "Chronic disease leads to lichenification and skin thickening.",
+    "Biopsy shows spongiosis and superficial perivascular lymphocytosis.",
+    "Rule out tinea corporis with potassium hydroxide preparation.",
+    "Differentiate from psoriasis by absence of silvery scale."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "At ward rounds, look for distribution, excoriations, and signs of infection; ask about atopic history to confirm the diagnosis. Note any growth failure or developmental delay in severe childhood cases.",
+   "b": [
+    "Inspect flexural and extensor sites for eczematous changes.",
+    "Look for Dennie‑Morgan sign (lower eyelid fold) and keratosis pilaris.",
+    "Check for secondary infection: crusting, weeping, or pustules.",
+    "Ask about personal or family history of atopy or asthma.",
+    "Assess severity: extent, sleep disturbance, and impact on daily activities.",
+    "Request KOH scraping if tinea is suspected to exclude mimic."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapid spreading redness with fever – possible cellulitis or sepsis.",
-  "Generalized erythema covering > 90 % of body surface – risk of erythroderma.",
-  "Sudden worsening of itch with sleep deprivation affecting daily function."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why do emollients matter more than steroids in long‑term control?",
-   "a": "They restore the lipid barrier, reduce transepidermal water loss, and lower the need for anti‑inflammatory drugs."
+   "q": "What is atopic eczema?",
+   "a": "A chronic relapsing inflammatory skin disease caused by skin barrier dysfunction and type 2 immune dysregulation."
   },
   {
-   "q": "When is a systemic agent justified?",
-   "a": "When eczema is severe (SCORAD > 50), unresponsive to optimized topical therapy, or causing life‑threatening complications."
+   "q": "What are the major diagnostic criteria?",
+   "a": "Pruritus, typical morphology such as erythema, edema, vesicles or crusts, chronic or relapsing course, and personal or family atopy."
   },
   {
-   "q": "Can food allergy cause eczema flares?",
-   "a": "Only if there is a clear history of immediate reactions; routine testing without suspicion is not recommended."
+   "q": "Where does it commonly appear?",
+   "a": "Flexural areas such as the elbows and knees, face in infants, and hands in adults."
   }
  ],
  "exam": [
-  "A 3‑year‑old presents with flexural erythema, intense itch and a family history of asthma. What are the diagnostic criteria you would apply and why? — Cite major and minor criteria; explain that meeting ≥3 minor criteria confirms atopic eczema.",
-  "During a flare the child has honey‑coloured crusts on the forearms. Which investigation is indicated and how will the result change management? — Perform a skin swab; positive S. aureus culture prompts systemic antibiotics.",
-  "You are in a district hospital without phototherapy. How would you manage a severe eczema case that fails topical steroids? — Escalate to short‑course oral prednisolone, consider referral for systemic agents, and maximise emollient use.",
-  "A patient reports worsening itch at night despite potent steroids. Which medication can you add and what is its rationale? — Add a sedating antihistamine for sleep; explain limited anti‑pruritic effect but benefit for rest.",
-  "Explain why dupilumab is preferred over long‑term systemic steroids in severe disease when available. — Targets IL‑4/IL‑13 pathway, reduces infection risk, avoids adrenal suppression.",
-  "Differentiate atopic eczema from scabies on examination. — Highlight burrows, web‑space involvement, nocturnal itch for scabies versus eczematous plaques and flexural distribution for eczema.",
-  "A mother asks whether she should avoid all dairy for her infant with eczema. What is your evidence‑based response? — Only avoid dairy if there is a documented IgE‑mediated allergy; otherwise, no restriction.",
-  "What red‑flag signs would prompt immediate referral to a higher‑level centre? — Erythroderma, systemic infection signs, rapid fluid loss, or severe psychosocial distress."
+  "How is atopic eczema diagnosed clinically? — Pruritus plus typical morphology, chronic or relapsing course, and personal or family atopy.",
+  "What distinguishes atopic eczema from scabies? — Scabies causes intense night itch, burrows, and often affects finger webs and genital area; eczema shows flexural lichenification and atopy.",
+  "Why is topical corticosteroid potency matched to body site? — Thin skin on face and flexures needs lower potency to avoid atrophy and striae.",
+  "What is the role of emollients? — They restore barrier function, reduce dryness, and decrease flare frequency.",
+  "When should bacterial superinfection be suspected? — Honey-colored crust, pustules, weeping lesions, pain, or worsening erythema.",
+  "How does Dupilumab help selected severe eczema? — It blocks the IL-4 receptor alpha pathway and reduces type 2 inflammation.",
+  "What skin findings suggest atopy? — Dennie-Morgan folds under the eyes, anterior neck folds, and personal or family history of eczema, allergic rhinitis, or asthma.",
+  "Why avoid topical steroids on suspected fungal infection? — Steroids can suppress local immunity and worsen tinea.",
+  "What is lichenification? — Thickened skin with exaggerated skin markings from repeated scratching or rubbing.",
+  "How is severe eczema assessed before referral? — Extent of body surface involved, symptom severity, impact on sleep and school, and response to first-line therapy.",
+  "Which infections commonly worsen eczema in low-resource settings? — Bacterial skin infection, fungal infection, and scabies infestation.",
+  "What is the long-term course? — Chronic relapsing disease that often improves with age but may persist into adulthood."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6‑year‑old boy presents with intense itching, erythematous plaques on flexural surfaces, and a family history of hay fever. Which feature best supports the diagnosis of atopic dermatitis?",
+   "o": [
+    "Presence of lichenified plaques",
+    "Absence of eosinophilia",
+    "Normal serum IgE",
+    "Exclusive involvement of the face",
+    "No personal history of atopy"
+   ],
+   "a": 0,
+   "e": "Lichenified plaques are characteristic of chronic atopic dermatitis; other options are either absent or contradictory to typical features."
+  },
+  {
+   "q": "Which investigation is most useful to rule out systemic involvement in a child with severe eczema?",
+   "o": [
+    "Serum creatinine",
+    "Complete blood count",
+    "Urine microscopy",
+    "Skin biopsy",
+    "Chest X‑ray"
+   ],
+   "a": 1,
+   "e": "A full blood count detects eosinophilia and anemia; other tests are less specific for systemic involvement."
+  },
+  {
+   "q": "A patient with eczema develops a sudden purpuric rash. Which complication should be considered first?",
+   "o": [
+    "Staphylococcal scalded skin syndrome",
+    "Henoch–Schönlein purpura",
+    "Drug eruption",
+    "Contact dermatitis",
+    "Psoriasis"
+   ],
+   "a": 1,
+   "e": "Henoch–Schönlein purpura presents with palpable purpura; other options are less likely in this context."
+  },
+  {
+   "q": "Which of the following best describes the immunopathogenesis of atopic dermatitis?",
+   "o": [
+    "Th1‑mediated autoimmunity",
+    "IgE‑mediated mast cell activation",
+    "Type‑2 cytokine skewing with IL‑4/IL‑13",
+    "B‑cell antibody production against keratinocytes",
+    "Complement‑mediated skin injury"
+   ],
+   "a": 2,
+   "e": "Atopic dermatitis is driven by type‑2 inflammation (IL‑4/IL‑13); other mechanisms are not primary."
+  },
+  {
+   "q": "Which clinical sign is most specific for diagnosing eczema in a resource‑limited setting?",
+   "o": [
+    "Dennie‑Morgan folds",
+    "Erythema and edema of flexures",
+    "Pruritus at night",
+    "Lichenification",
+    "Crusted lesions"
+   ],
+   "a": 1,
+   "e": "Erythema and edema of flexures are classic and easily observed; other signs are less specific or require further assessment."
+  },
+  {
+   "q": "A 6-year-old child has chronic itchy flexural rash behind both knees and elbows, with dry skin and a family history of allergic rhinitis. Which is the most likely diagnosis?",
+   "o": [
+    "Atopic dermatitis",
+    "Scabies",
+    "Psoriasis",
+    "Tinea corporis",
+    "Seborrheic dermatitis"
+   ],
+   "a": 0,
+   "e": "Atopic dermatitis fits chronic relapsing itchy flexural rash with personal or family atopy. Scabies causes nocturnal itch and burrows, psoriasis shows silvery plaques, tinea is annular with scaling, and seborrheic dermatitis affects oily areas."
+  },
+  {
+   "q": "A patient with widespread eczema develops fever, painful erosions and punched-out crusts. Which complication is most likely?",
+   "o": [
+    "Eczema herpeticum",
+    "Impetigo",
+    "Cellulitis",
+    "Contact dermatitis",
+    "Psoriasis"
+   ],
+   "a": 0,
+   "e": "Eczema herpeticum presents with fever and punched-out erosions in eczematous skin. Impetigo has honey-coloured crusts, cellulitis is spreading redness without punched-out lesions, and contact dermatitis or psoriasis do not cause this acute vesicular eruption."
+  },
+  {
+   "q": "A breastfeeding mother has moderate atopic dermatitis. Which management principle is safest?",
+   "o": [
+    "Continue regular emollients and topical corticosteroids as needed",
+    "Stop breastfeeding",
+    "Use oral corticosteroids routinely",
+    "Apply topical antibiotics to all lesions",
+    "Avoid all moisturisers"
+   ],
+   "a": 0,
+   "e": "Emollients and topical corticosteroids are standard and compatible with breastfeeding. Stopping breastfeeding is unnecessary, oral corticosteroids are not routine, antibiotics are only for infection, and avoiding moisturisers worsens barrier dysfunction."
+  },
+  {
+   "q": "A child with severe eczema has marked facial and neck involvement, sleep loss and poor school attendance. Which factor most supports referral to specialist care?",
+   "o": [
+    "Severe disease affecting quality of life despite primary care treatment",
+    "Mild dry skin only",
+    "Single episode of itch",
+    "Family preference for herbal therapy",
+    "Positive skin prick test to one food"
+   ],
+   "a": 0,
+   "e": "Referral is indicated for severe or poorly controlled disease affecting quality of life. Mild dry skin, a single itch episode, herbal preference, or a single positive allergy test alone do not mandate specialist referral."
+  },
+  {
+   "q": "An adult with chronic hand eczema has thickened, fissured skin on the palms and finger webs after exposure to detergents. Which is the most likely type?",
+   "o": [
+    "Irritant contact dermatitis",
+    "Atopic dermatitis",
+    "Scabies",
+    "Tinea manuum",
+    "Psoriasis"
+   ],
+   "a": 0,
+   "e": "Repeated detergent exposure causing thickened fissured hand dermatitis indicates irritant contact dermatitis. Atopic dermatitis is usually flexural, scabies causes burrows and nocturnal itch, tinea is often unilateral with scaling, and psoriasis has silvery plaques."
+  },
+  {
+   "q": "A patient with eczema has weeping crusted lesions and surrounding cellulitis. Which is the most important next step?",
+   "o": [
+    "Treat secondary bacterial infection",
+    "Apply potent topical corticosteroid alone",
+    "Start oral antihistamine only",
+    "Advise sunlight exposure",
+    "Use wet wraps without infection control"
+   ],
+   "a": 0,
+   "e": "Secondary bacterial infection must be treated first because steroids alone can worsen infection. Antihistamines help itch but do not treat infection, sunlight is not standard therapy, and wet wraps over infected skin can spread infection."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four major and two minor diagnostic criteria for atopic eczema.",
+   "marks": 5,
+   "answer": "Major: pruritus, typical morphology (erythema, edema, vesicles, crusts), chronic/relapsing course, personal or family atopy. Minor: xerosis, keratosis pilaris, ichthyosis, facial pallor, pityriasis alba."
+  },
+  {
+   "q": "Describe the typical distribution and morphology of lesions in a child with atopic eczema.",
+   "marks": 5,
+   "answer": "In infants: face, scalp, extensor limbs. In children: flexural sites (antecubital, popliteal fossae). Morphology: erythematous, ill-defined plaques with lichenification, excoriations, and secondary infection."
+  },
+  {
+   "q": "Identify three common infective complications of atopic eczema in low-resource settings and how to recognise them.",
+   "marks": 5,
+   "answer": "Herpes simplex (vesicles/pustules in eczema area, fever): eczema herpeticum. Staphylococcus aureus (honey-crusting, pustules). Fungal infection (well-demarcated scaling, satellite lesions)."
+  },
+  {
+   "q": "Outline the first-line management steps for mild atopic eczema in a primary care setting.",
+   "marks": 5,
+   "answer": "Emollients applied daily in large amounts. Topical corticosteroids (group 1-2) for active inflammation, applied sparingly to affected areas only. Identify and avoid triggers where possible."
+  },
+  {
+   "q": "Describe the role of patch testing in the investigation of atopic eczema.",
+   "marks": 5,
+   "answer": "Patch testing identifies specific contact allergens contributing to eczema. It is used when eczema is severe, treatment-resistant, or suspected occupational/allergic contact dermatitis co-exists."
+  },
+  {
+   "q": "List three red flag features that warrant urgent referral in a patient with eczema.",
+   "marks": 5,
+   "answer": "Rapidly spreading erythema, fever, or systemic upset suggesting severe infection. Extensive pustulation or necrotic lesions. Failure to respond to appropriate therapy with worsening pain."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management and complications of atopic eczema.",
+   "marks": 20,
+   "answer": "**Etiology and Pathogenesis** Atopic eczema results from a complex interplay of genetic predisposition and environmental triggers. A defective skin barrier, often due to filaggrin mutations, allows allergen penetration and transepidermal water loss. This barrier defect triggers a T-helper type 2 (Th2) immune response, with elevated IgE and cytokines (IL-4, IL-13) driving inflammation and pruritus. Personal and family history of atopy (eczema, asthma, allergic rhinitis) strongly supports the diagnosis. **Clinical Features** The disease is chronic and relapsing. Onset is typically in early childhood, though adult-onset occurs. Distribution varies by age: infants commonly affect the face, scalp, and extensor surfaces; older children and adults show involvement of flexural areas (antecubital and popliteal fossae). Lesions are pruritic, erythematous, and may present as vesicles, weeping, or crusted plaques. Chronic scratching leads to lichenification (thickened, leathery skin). Dennie-Morgan folds (lower eyelid infraorbital crease) and keratosis pilaris may be present. **Investigations** Diagnosis is primarily clinical. Blood tests (full blood count, eosinophil count, CRP, IgE) help assess severity and exclude other causes. In suspected secondary infection, swabs for microscopy and culture (bacterial, viral, fungal) are indicated. Patch testing is reserved for cases with suspected allergic contact dermatitis. Skin biopsy is rarely needed but may show spongiosis and perivascular lymphocytic infiltration. **Management** The cornerstone is regular emollient use to restore the skin barrier, applied liberally and frequently. Topical corticosteroids are used for acute flares, starting with a potent preparation and stepping down as control is achieved. Topical calcineurin inhibitors (tacrolimus, pimecrolimus) are steroid-sparing options for sensitive areas or chronic disease. Identifying and avoiding triggers (soaps, sweat, allergens) is essential. In severe, refractory cases, systemic therapies (cytokine inhibitors like dupilumab, cyclosporine, or phototherapy) may be considered. **Complications** Secondary bacterial infection (most commonly Staphylococcus aureus) is frequent, presenting as honey-crusting or folliculitis. Viral infections, particularly herpes simplex virus, can cause eczema herpeticum, a medical emergency. Lichenification and permanent pigmentary changes can result from chronic disease. Psychosocial impact, including sleep disturbance and reduced quality of life, is significant."
+  }
  ],
  "related": [
-  "Atopic asthma",
   "Allergic rhinitis",
-  "Food allergy",
-  "Contact dermatitis",
+  "Allergic asthma",
   "Scabies",
+  "Impetigo",
+  "Tinea corporis",
+  "Contact dermatitis",
   "Psoriasis",
-  "Immunodeficiency disorders"
+  "Atopy"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-02",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

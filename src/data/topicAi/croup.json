@@ -1,145 +1,475 @@
 {
  "medical": true,
+ "clinicalScope": "Viral laryngotracheobronchitis in children aged six months to three years.",
+ "title": "Croup in children",
  "subject": "Paediatrics",
- "summary": "Croup is viral laryngotracheobronchitis causing a barking cough, hoarseness and inspiratory stridor in young children. Diagnosis is clinical, severity is staged by stridor and retractions.",
+ "summary": "Croup is a common childhood illness that causes a barking cough, hoarse voice and noisy breathing after a cold. Technically it is viral inflammation of the larynx, trachea and bronchi, leading to inspiratory stridor that worsens when the child is upset.",
  "aka": [
   "Laryngotracheobronchitis",
-  "Barking cough syndrome"
+  "Viral croup"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Parainfluenza virus type 1 is the commonest cause."
+  },
+  {
+   "a": "Spread",
+   "b": "Droplets and contact with infected secretions."
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical diagnosis; no routine test needed."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral corticosteroid; nebulised adrenaline for severe stridor."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Croup is an acute inflammation of the larynx, trachea and main bronchi, most often viral. Diagnosis is clinical: barking cough, hoarseness and inspiratory stridor after a recent upper‑respiratory infection.",
+   "h": "Definition and classification",
+   "p": "Croup is viral laryngotracheobronchitis affecting young children. It presents with barking cough, hoarseness and inspiratory stridor.",
    "b": [
-    "No imaging needed unless atypical presentation",
-    "Chest X‑ray may show steeple sign but is not required"
+    "Most common in children aged six months to three years.",
+    "Viral infection causes swelling below the vocal cords.",
+    "Classified clinically as mild, moderate or severe by stridor and chest indrawing.",
+    "Spasmodic croup recurs at night without fever and is a variant.",
+    "Bacterial tracheitis is a different, more severe condition and is not croup.",
+    "Epiglottitis causes drooling and toxicity and must not be confused with croup."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the Westley croup score (stridor, retractions, air entry, cyanosis, consciousness). Mild: occasional bark, no stridor at rest. Moderate: frequent bark, audible stridor at rest, mild retractions. Severe: marked stridor, severe retractions, agitation or cyanosis.",
+   "h": "Epidemiology",
+   "p": "Croup occurs worldwide and mainly affects toddlers. It spreads through respiratory droplets and direct contact with secretions.",
    "b": [
-    "Score ≤2 = mild",
-    "Score 3‑7 = moderate",
-    "Score ≥8 = severe"
+    "Peak incidence is in the second year of life.",
+    "Boys are affected slightly more often than girls.",
+    "Most cases occur in autumn and winter.",
+    "In Kenya and East Africa it is a common cause of acute upper airway noise in young children.",
+    "Viral croup is uncommon in the first few weeks of life.",
+    "Overcrowding increases transmission in low-resource settings."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most cases are viral, especially parainfluenza type 1. Other viruses include RSV, influenza, adenovirus, and measles. In low‑resource settings consider co‑infection with HIV or TB that can worsen airway inflammation.",
+   "h": "Aetiology and risk factors",
+   "p": "Parainfluenza viruses cause most cases, with other respiratory viruses implicated less often. Age and immune status influence susceptibility.",
    "b": [
-    "Parainfluenza 1 (most common)",
-    "RSV, influenza, adenovirus",
-    "HIV‑related immunosuppression may predispose"
+    "Parainfluenza type 1 is the most common cause of croup.",
+    "Parainfluenza types 2 and 4 also cause croup.",
+    "Parainfluenza type 3 more often causes bronchiolitis than croup.",
+    "RSV, influenza and adenovirus are less frequent causes.",
+    "Children aged six months to three years are at highest risk.",
+    "HIV-related immunosuppression may predispose to severe or prolonged disease."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Child aged 6 months‑3 years develops a dry, barking cough, hoarse voice and inspiratory stridor, often worsening at night. Fever is low‑grade; breathing may be rapid with chest wall retractions.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The virus infects the upper airway mucosa, causing inflammation and narrowing below the vocal cords. This narrowing produces the characteristic noisy breathing.",
    "b": [
-    "Barking cough",
-    "Hoarseness",
-    "Stridor, worse when agitated"
+    "Viral replication injures the laryngeal and tracheal epithelium.",
+    "Mucosal oedema narrows the subglottic airway.",
+    "Narrowing increases airway resistance during inspiration.",
+    "Inspiratory stridor results from turbulent airflow through the narrowed segment.",
+    "Chest indrawing occurs as the child generates greater negative intrathoracic pressure.",
+    "Agitation increases oxygen demand and worsens stridor."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are limited; they are used to rule out mimics or complications.",
+   "h": "Pathology and organ changes",
+   "p": "Croup is viral laryngotracheobronchitis, meaning inflammation of the larynx, trachea and bronchi. It mainly affects young children because their airway is narrow.",
+   "b": [
+    "Viral infection causes swelling of the laryngeal and tracheal mucosa, narrowing the subglottic airway.",
+    "Microscopy shows mucosal oedema, inflammatory cell infiltration and increased mucus secretion.",
+    "Organs affected are the larynx, trachea and bronchi; the lungs are usually spared.",
+    "Narrowing produces inspiratory stridor and a barking cough due to turbulent airflow through the swollen upper airway.",
+    "Severe swelling can cause marked chest wall retractions and respiratory distress.",
+    "The lower airways and alveoli are not the primary site of disease."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "A child with croup typically has a barking cough, hoarse voice and inspiratory stridor that worsens when the child is upset. Fever and coryza often precede the airway symptoms.",
+   "b": [
+    "Barking cough, hoarseness and inspiratory stridor are the classic triad.",
+    "Stridor and retractions are worse with crying or agitation and may be absent at rest in mild disease.",
+    "Low-grade fever and runny nose usually come before the cough and stridor.",
+    "Symptoms are often worse at night and improve during the day.",
+    "Severe disease shows stridor at rest, marked retractions, agitation and possible cyanosis.",
+    "Drooling, difficulty swallowing and high fever suggest epiglottitis rather than croup."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about recent cold symptoms, onset of barking cough, night worsening and any breathing difficulty. Examine the airway, breathing and circulation while keeping the child calm.",
+   "b": [
+    "Note age, vaccination status, previous similar episodes and exposure to sick contacts.",
+    "Assess respiratory rate, chest wall retractions, nasal flaring and use of accessory muscles.",
+    "Listen for inspiratory stridor and determine whether it is present at rest or only when agitated.",
+    "Check for cyanosis, altered consciousness and ability to speak or cry.",
+    "A barking cough and hoarseness support croup; drooling and tripod posture suggest epiglottitis.",
+    "Do not examine the throat aggressively if epiglottitis is possible because it may precipitate airway obstruction."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Croup is diagnosed clinically; investigations are reserved for atypical or severe cases to exclude other causes.",
    "t": [
     {
+     "a": "Clinical severity score",
+     "b": "Scores stridor, retractions, air entry and consciousness; higher scores indicate more severe airway obstruction."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "May show subglottic narrowing called the steeple sign, but a normal film does not exclude croup."
+    },
+    {
      "a": "Pulse oximetry",
-     "b": "Is oxygenation adequate? Low SpO2 (<92%) signals severe disease needing supplemental O₂"
+     "b": "Measures oxygen saturation; low readings indicate significant respiratory compromise requiring urgent care."
     },
     {
-     "a": "Neck X‑ray (optional)",
-     "b": "Is there subglottic narrowing (steeple sign)? Helpful when diagnosis is unclear; if unavailable, rely on clinical picture"
-    },
-    {
-     "a": "Complete blood count",
-     "b": "Is there leukocytosis suggesting bacterial superinfection? Mild elevation is common; marked rise may prompt antibiotics"
+     "a": "Nasopharyngeal swab",
+     "b": "Can identify parainfluenza or other viruses but rarely changes management in typical croup."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid deterioration, severe retractions, cyanosis, lethargy, or inability to drink indicate impending airway obstruction. Complications include bacterial tracheitis and secondary pneumonia.",
+   "h": "glance",
+   "p": "Key facts to remember before a ward round or exam.",
    "b": [
-    "Cyanosis or decreased consciousness",
-    "Progressive stridor despite therapy",
-    "Signs of bacterial superinfection"
+    "Organism: Parainfluenza virus types 1 and 2 are the commonest causes.",
+    "Spread: Respiratory droplets and contact with contaminated secretions.",
+    "Key test: Clinical diagnosis using a croup severity score.",
+    "First-line treatment: Oral or nebulised corticosteroid; nebulised adrenaline for severe cases."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat inflammation, maintain airway patency and give supportive care. Nebulised epinephrine for moderate‑severe cases, oral dexamethasone for all severities, humidified air is optional.",
+   "h": "Differential diagnosis",
+   "p": "Croup is viral laryngotracheobronchitis causing barking cough, hoarseness and inspiratory stridor in young children. Other causes of acute upper-airway obstruction must be excluded.",
    "b": [
-    "Nebulised epinephrine – rapid bronchodilation for airway edema",
-    "Oral dexamethasone – reduces inflammation for 12‑24 h",
-    "Supplemental O₂ if SpO₂ <92%",
-    "Avoid routine antibiotics unless bacterial superinfection is evident"
+    "Epiglottitis: high fever, drooling, tripod posture, toxic appearance, no barking cough.",
+    "Foreign body aspiration: sudden onset choking, no preceding viral illness.",
+    "Bacterial tracheitis: high fever, toxic appearance, purulent secretions, poor steroid response.",
+    "Peritonsillar or retropharyngeal abscess: neck stiffness, trismus, unilateral throat pain.",
+    "Congenital laryngomalacia: stridor from birth, worsens with feeding, no fever.",
+    "Spasmodic croup: recurrent nocturnal barking cough without fever."
+   ],
+   "t": [
+    {
+     "a": "Lateral neck X-ray",
+     "b": "Steeple sign supports croup; thumb sign suggests epiglottitis."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Observe for at least 2‑4 hours after epinephrine; discharge if stable. Educate caregivers on signs of worsening. Vaccination against influenza and measles reduces viral triggers.",
+   "h": "Severity and staging",
+   "p": "Severity is staged clinically using stridor, chest wall indrawing, oxygen saturation and level of consciousness. This guides escalation and need for nebulized adrenaline.",
    "b": [
-    "Re‑assessment within 2 h after nebulised epinephrine",
-    "Vaccinate against influenza and measles"
+    "Mild: barking cough, inspiratory stridor only when agitated, no indrawing, normal saturation.",
+    "Moderate: stridor at rest, audible indrawing, agitation, oxygen saturation below 92%.",
+    "Severe: marked indrawing, stridor at rest, lethargy or exhaustion, cyanosis, saturation below 90%.",
+    "Impending respiratory failure: decreased air entry, silent chest, altered consciousness, bradycardia.",
+    "West croup score: stridor, indrawing, air entry, cyanosis and consciousness scored 0 to 17."
+   ],
+   "t": [
+    {
+     "a": "Oxygen saturation",
+     "b": "Below 92% indicates moderate disease; below 90% indicates severe disease."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that cause stridor or cough in children.",
+   "h": "Management, step by step",
+   "p": "Keep the child calm, give oxygen if hypoxic, and administer corticosteroids early. Nebulized adrenaline is reserved for moderate-to-severe disease.",
    "b": [
-    "Epiglottitis – high fever, drooling, muffled voice",
-    "Bacterial tracheitis – toxic appearance, purulent secretions",
-    "Asthma – wheeze, responds to bronchodilators"
+    "Minimize handling and avoid throat examination to prevent precipitating complete obstruction.",
+    "Give oxygen to maintain saturation at 92% or above in moderate or severe disease.",
+    "Administer oral or nebulized dexamethasone to all children with croup.",
+    "Give nebulized adrenaline for stridor at rest or significant indrawing.",
+    "Observe for at least two to four hours after adrenaline for rebound obstruction.",
+    "Admit children with severe disease, hypoxia, poor response or unreliable follow-up."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Normal chest X‑ray does not exclude croup; mild leukocytosis is common and may be misinterpreted as bacterial infection.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Corticosteroids reduce airway mucosal edema; adrenaline causes vasoconstriction and reduces subglottic swelling. Both improve airflow within minutes to hours.",
    "b": [
-    "Steeple sign absent in up to 30 % of cases",
-    "Mild neutrophilia can be viral"
+    "Dexamethasone mechanism: glucocorticoid receptor activation reduces cytokine-mediated inflammation.",
+    "Dexamethasone pharmacokinetics: well absorbed orally, hepatic metabolism, renal elimination.",
+    "Dexamethasone adverse effects: hyperglycemia, vomiting, behavioral change, immune suppression.",
+    "Dexamethasone contraindications: systemic fungal infection, known hypersensitivity.",
+    "Dexamethasone interactions: enzyme inducers reduce effect; live vaccines may be less effective.",
+    "Dexamethasone monitor: blood glucose, blood pressure, signs of infection.",
+    "Adrenaline mechanism: alpha-1 agonist vasoconstricts airway mucosa; beta-2 relaxes bronchial smooth muscle.",
+    "Adrenaline pharmacokinetics: rapid nebulized absorption, hepatic metabolism, short elimination.",
+    "Adrenaline adverse effects: tachycardia, hypertension, tremor, pallor, arrhythmia.",
+    "Adrenaline contraindications: known hypersensitivity; caution in cardiac disease.",
+    "Adrenaline interactions: tricyclic antidepressants and MAOIs increase cardiovascular effects.",
+    "Adrenaline monitor: heart rate, blood pressure, oxygen saturation, rebound stridor."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Croup is viral laryngotracheobronchitis causing a barking cough, hoarseness and inspiratory stridor in young children. Most recover quickly, but severe airway obstruction can become life-threatening.",
+   "b": [
+    "Stridor at rest, marked chest indrawing, agitation or lethargy, and cyanosis indicate severe airway obstruction and need urgent care.",
+    "A child who cannot speak or cry, drools, or prefers sitting upright may have a dangerous airway problem requiring immediate senior help.",
+    "Rare complications include bacterial tracheitis, pneumonia, respiratory failure and death from untreated severe obstruction.",
+    "Return urgently if breathing worsens, the child becomes very sleepy, lips turn blue, or stridor occurs when calm.",
+    "Do not confuse croup with epiglottitis; epiglottitis causes drooling, high fever and toxicity without a barking cough.",
+    "Most mild cases settle within a few days with no lasting lung damage."
+   ],
+   "t": [
+    {
+     "a": "Westley croup score",
+     "b": "Scores stridor, retractions, air entry, consciousness and cyanosis; 3 to 7 is moderate, 8 or more is severe."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Croup usually affects children aged 6 months to 3 years. It is uncommon in newborns and rare in adults, pregnancy and older people.",
+   "b": [
+    "Newborns rarely get croup; stridor in the first weeks suggests congenital airway problems rather than viral croup.",
+    "Children with HIV-related immunosuppression may have more severe or prolonged croup and need closer monitoring.",
+    "Pregnancy, breastfeeding, older people, kidney disease and liver disease are not typical croup groups because the disease is childhood-limited.",
+    "Severely malnourished children may tolerate respiratory illness poorly and should be assessed early.",
+    "Children with chronic lung disease or prematurity are at higher risk of severe symptoms and complications.",
+    "Immunisation status should be checked because measles can cause laryngitis and mimic croup."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most children recover fully within 48 to 72 hours with no specific follow-up. Prevention relies on routine childhood immunisation and reducing viral spread.",
+   "b": [
+    "Primary prevention: routine vaccines such as measles and influenza reduce infections that can cause or mimic croup.",
+    "Secondary prevention: early recognition of barking cough and stridor allows prompt corticosteroid treatment before severe obstruction.",
+    "Tertiary prevention: treat severe cases with oxygen and nebulised adrenaline to prevent respiratory failure and death.",
+    "Screening is not used for croup; diagnosis is clinical based on barking cough, hoarseness and inspiratory stridor.",
+    "Public health measures include hand hygiene, avoiding crowded indoor spaces during outbreaks, and keeping sick children home.",
+    "Prognosis is excellent for mild and moderate croup; severe croup has good outcomes with timely treatment and airway support."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Cyanosis or bluish lips",
-  "Severe retractions with agitation",
-  "Inability to swallow or speak",
-  "Rapid breathing >60/min in a 2‑year‑old"
+  "Central cyanosis",
+  "Exhaustion or silent chest",
+  "Drowsy or agitated child",
+  "Stridor at rest or worsening",
+  "Dehydration or inability to swallow"
  ],
  "faq": [
   {
-   "q": "Why is dexamethasone preferred over other steroids?",
-   "a": "It has a long half‑life, works orally, and reduces airway edema without needing repeat dosing."
+   "q": "Is croup contagious?",
+   "a": "Yes, it spreads via droplets; good hand hygiene and isolation of the sick child are important."
   },
   {
-   "q": "When is nebulised epinephrine indicated?",
-   "a": "For moderate to severe croup with audible stridor at rest or significant retractions."
+   "q": "Can I give honey or home remedies?",
+   "a": "Honey is not safe under 1 year; cool mist may soothe but do not delay proven treatments like dexamethasone."
   },
   {
-   "q": "Can humidified air cure croup?",
-   "a": "It may provide comfort but does not alter disease course; evidence does not support routine use."
+   "q": "Should I routinely order a chest X‑ray?",
+   "a": "No; diagnosis is clinical. X‑ray only if complications are suspected or the diagnosis is uncertain."
   }
  ],
  "exam": [
-  "Describe the Westley croup scoring system and its clinical implications.",
-  "Explain the first‑line pharmacologic management of moderate croup and why steroids are essential.",
-  "List three red‑flag features that require immediate referral to a higher‑level facility."
+  "What is the single most common viral cause of croup in children? — Parainfluenza type 1",
+  "How is severity of croup assessed clinically? — By assessing stridor (at rest vs. with agitation), retractions, and air entry",
+  "Why is inhaled epinephrine reserved for severe or life‑threatening croup? — It provides rapid but short‑lasting bronchodilation and is not a substitute for corticosteroids",
+  "What finding on chest X‑ray is typical for croup? — The steeple sign (narrowed subglottic trachea)",
+  "Which red‑flag symptom mandates immediate airway intervention? — Central cyanosis or exhaustion despite treatment",
+  "How does croup differ from epiglottitis? — Croup has barking cough and stridor; epiglottitis has high fever, drooling, and toxic appearance without cough",
+  "Why should antibiotics not be routinely used in croup? — Croup is viral; antibiotics are only added if a bacterial super‑infection is proven",
+  "When should a child with croup be transferred to a higher‑level facility? — Failure to improve after initial treatment, developing cyanosis, or needing repeated nebulized epinephrine",
+  "What nursing measure helps reduce stridor in a child with croup? — Keeping the child calm, upright, and offering cool fluids or mist",
+  "Which age group is most susceptible to severe croup? — Children between 6 months and 3 years of age"
  ],
- "related": [
-  "Epiglottitis",
-  "Bacterial tracheitis",
-  "Bronchiolitis",
-  "Asthma",
-  "Viral pneumonia",
-  "Upper respiratory infection"
+ "mcqs": [
+  {
+   "q": "A 2-year-old child has a barking cough, hoarseness and inspiratory stridor that began two days after a runny nose. Stridor is present only when the child is crying and there are no chest indrawings. What is the most likely diagnosis?",
+   "o": [
+    "Epiglottitis",
+    "Foreign body aspiration",
+    "Viral croup",
+    "Acute bacterial tracheitis",
+    "Bronchiolitis"
+   ],
+   "a": 2,
+   "e": "Viral croup classically follows a coryzal illness with barking cough, hoarseness and inspiratory stridor. Epiglottitis causes drooling and toxicity, foreign body aspiration is sudden, bacterial tracheitis is more toxic with high fever, and bronchiolitis causes wheeze rather than stridor."
+  },
+  {
+   "q": "A 3-year-old child with croup has stridor at rest, marked chest indrawing and marked agitation. Using the standard severity staging, which category does this child fall into?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Life-threatening",
+    "Not classifiable"
+   ],
+   "a": 2,
+   "e": "Stridor at rest with marked indrawing and agitation indicates severe croup. Mild croup has stridor only when agitated, while moderate croup has audible stridor at rest with less marked indrawing."
+  },
+  {
+   "q": "A child with suspected croup has a barking cough and inspiratory stridor. Which investigation is most appropriate to confirm the diagnosis?",
+   "o": [
+    "Chest X-ray",
+    "Lateral neck X-ray",
+    "Throat swab",
+    "None; diagnosis is clinical",
+    "Blood culture"
+   ],
+   "a": 3,
+   "e": "Croup is diagnosed clinically from the characteristic barking cough, hoarseness and inspiratory stridor. Imaging is reserved for atypical presentations and is not required to confirm typical croup."
+  },
+  {
+   "q": "A chest X-ray in a child with croup may show narrowing of the subglottic tracheal air column. What is this radiographic appearance called?",
+   "o": [
+    "Thumb sign",
+    "Steeple sign",
+    "Hilum overlay sign",
+    "Silhouette sign",
+    "Coin lesion"
+   ],
+   "a": 1,
+   "e": "The steeple sign refers to subglottic narrowing on an anteroposterior neck or chest X-ray in croup. The thumb sign is seen in epiglottitis on a lateral neck X-ray."
+  },
+  {
+   "q": "A 1-year-old child with croup has stridor at rest, intercostal indrawing and lethargy. Which feature is a red flag for impending respiratory failure?",
+   "o": [
+    "Barking cough",
+    "Hoarseness",
+    "Stridor when agitated",
+    "Lethargy",
+    "Fever"
+   ],
+   "a": 3,
+   "e": "Lethargy in a child with stridor at rest suggests severe airway obstruction and impending respiratory failure. Barking cough and hoarseness are typical croup symptoms, while stridor only when agitated indicates milder disease."
+  },
+  {
+   "q": "A 2-year-old child with croup has stridor at rest and marked indrawing but remains alert and playful. Which treatment is indicated for this severity?",
+   "o": [
+    "Observation only",
+    "Oral corticosteroid",
+    "Nebulized epinephrine only",
+    "Intubation",
+    "Antibiotics"
+   ],
+   "a": 1,
+   "e": "Moderate to severe croup with stridor at rest warrants corticosteroid treatment to reduce airway inflammation. Nebulized epinephrine is reserved for severe distress, antibiotics are not indicated for viral croup, and intubation is for impending respiratory failure."
+  },
+  {
+   "q": "A 2-year-old with croup has stridor at rest and moderate retractions. What is the severity classification?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical",
+    "Resolved"
+   ],
+   "a": 1,
+   "e": "Stridor at rest and moderate retractions indicate moderate croup (Score 3-7). Mild has stridor only with agitation and no retractions. Severe has stridor at rest with severe retractions or altered consciousness."
+  },
+  {
+   "q": "First-line corticosteroid for acute croup in a low-resource setting is?",
+   "o": [
+    "Prednisolone oral",
+    "Dexamethasone oral",
+    "Hydrocortisone IV",
+    "Betamethasone IM",
+    "Methylprednisolone nebulized"
+   ],
+   "a": 1,
+   "e": "Dexamethasone oral is the recommended first-line corticosteroid. A single dose is as effective as multiple doses of prednisolone. IV/IM reserved for vomiting or severe disease."
+  },
+  {
+   "q": "Nebulized epinephrine is indicated for which croup severity?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "All severities",
+    "Prevention only"
+   ],
+   "a": 2,
+   "e": "Nebulized epinephrine is for severe croup or imminent respiratory failure. It provides rapid but short-lived improvement. Not needed for mild cases."
+  },
+  {
+   "q": "A 3-month-old infant presents with barking cough and stridor. What is the most important exclusion?",
+   "o": [
+    "Rickets",
+    "Epiglottitis",
+    "Bronchiolitis",
+    "Measles",
+    "Kwashiorkor"
+   ],
+   "a": 1,
+   "e": "Epiglottitis must be excluded in infants <3 months with stridor, as it is a medical emergency. Croup is viral laryngotracheobronchitis; epiglottitis is bacterial and rapidly progressive."
+  },
+  {
+   "q": "Which virus is the most common cause of croup in young children?",
+   "o": [
+    "RSV",
+    "Influenza A",
+    "Parainfluenza type 1",
+    "Adenovirus",
+    "Enterovirus"
+   ],
+   "a": 2,
+   "e": "Parainfluenza type 1 is the most common cause of classic croup. RSV and influenza more commonly cause bronchiolitis or pneumonia."
+  },
+  {
+   "q": "A child with croup develops cyanosis. What does this indicate?",
+   "o": [
+    "Mild croup",
+    "Moderate croup",
+    "Severe croup",
+    "Pneumonia",
+    "Allergy"
+   ],
+   "a": 2,
+   "e": "Cyanosis indicates severe croup (Score ≥8) with hypoxia. It is a red flag requiring immediate medical intervention, often including intubation."
+  }
  ],
+ "saqs": [
+  {
+   "q": "A 2-year-old child has a barking cough, hoarseness and inspiratory stridor after a coryzal illness. What is the diagnosis and what is the likely causative virus?",
+   "marks": 5,
+   "answer": "Diagnosis: viral croup (acute laryngotracheobronchitis). Likely virus: parainfluenza type 1. Other causes include parainfluenza types 2 and 4, RSV, influenza and adenovirus. Diagnosis is clinical; no routine imaging is required."
+  },
+  {
+   "q": "How is the severity of croup staged clinically?",
+   "marks": 5,
+   "answer": "Severity is staged by stridor and chest wall indrawing. Mild: score 2 or less. Moderate: score 3 to 7. Severe: score 8 or more. Stridor at rest, marked indrawing, agitation and lethargy indicate severe disease."
+  },
+  {
+   "q": "A child with croup has stridor at rest and marked indrawing. What are the first-line treatments?",
+   "marks": 5,
+   "answer": "Give oral or nebulised dexamethasone. Add nebulised adrenaline for severe cases. Keep the child calm, minimise handling and give oxygen if hypoxic. Avoid throat examination or intubation unless absolutely necessary."
+  },
+  {
+   "q": "Name three red-flag features in croup that suggest severe or life-threatening disease.",
+   "marks": 5,
+   "answer": "Stridor at rest, marked chest wall indrawing, and cyanosis. Other red flags include lethargy, decreased level of consciousness, drooling, inability to speak or cry, and respiratory exhaustion."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, pathophysiology, clinical features, investigations, management and complications of croup in a young child.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Croup is acute viral laryngotracheobronchitis. The most common cause is parainfluenza type 1; parainfluenza types 2 and 4, respiratory syncytial virus, influenza and adenovirus also cause it. It usually affects children aged 6 months to 3 years and is uncommon in the first few weeks of life. HIV-related immunosuppression may predispose to severe or recurrent disease. **Pathophysiology (4 marks)** Viral infection causes inflammation and oedema of the larynx, trachea and bronchi. Subglottic narrowing increases airway resistance, producing inspiratory stridor, barking cough and hoarseness. Symptoms worsen when the child is agitated or crying. **Clinical features (4 marks)** Features include a barking cough, hoarseness and inspiratory stridor after a coryzal illness. Stridor is worse with agitation. Severe disease shows stridor at rest, marked chest wall indrawing, cyanosis, lethargy and respiratory exhaustion. **Investigations (4 marks)** Diagnosis is clinical. Routine investigations are not needed. A chest X-ray may show a steeple sign but is not required and should not delay treatment. Investigations are reserved for atypical presentations or failure to respond. **Management (4 marks)** Keep the child calm and minimise handling. Give oral or nebulised dexamethasone. Add nebulised adrenaline for severe cases. Give oxygen if hypoxic. Avoid throat examination and intubation unless absolutely necessary. Monitor closely in low-resource settings. **Complications (4 marks)** Complications include respiratory failure, hypoxia, dehydration from poor feeding, secondary bacterial tracheitis and, rarely, death. Severe obstruction may require intubation and ventilation. Early recognition and treatment reduce the risk of deterioration."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

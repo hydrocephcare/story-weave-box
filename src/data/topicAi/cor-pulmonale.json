@@ -1,231 +1,452 @@
 {
  "medical": true,
- "title": "Cor Pulmonale",
- "subject": "Pathology",
- "summary": "Right‑ventricular hypertrophy or dilatation secondary to chronic pulmonary hypertension from lung disease. It is a complication, not a primary cardiac disorder.",
+ "clinicalScope": "Cor pulmonale in adults with chronic lung disease in East African hospitals",
+ "title": "Cor Pulmonale Study Page",
+ "subject": "Medicine",
+ "summary": "Cor pulmonale means the right side of the heart becomes enlarged and strained because long-standing lung disease raises pressure in the lung arteries. It is a complication of lung disease, not a cause of lung damage.",
  "aka": [
-  "Right‑ventricular failure due to lung disease",
-  "Pulmonary hypertension‑induced RV overload"
+  "right-sided heart failure due to lung disease",
+  "pulmonary heart disease"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Chronic lung disease raising pulmonary artery pressure"
+  },
+  {
+   "a": "Heart effect",
+   "b": "Right ventricular enlargement or failure"
+  },
+  {
+   "a": "Key sign",
+   "b": "Raised jugular venous pressure with leg swelling"
+  },
+  {
+   "a": "Confirm",
+   "b": "Echocardiogram showing right heart strain"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Cor pulmonale is RV enlargement caused by sustained pulmonary hypertension from chronic lung disease. Diagnosis combines clinical features, imaging, and haemodynamics.",
+   "h": "Definition and classification",
+   "p": "Cor pulmonale is right ventricular enlargement or failure caused by pulmonary hypertension from primary lung, chest wall, or breathing-control disease. It is classified as acute or chronic and by whether the dominant change is hypertrophy, dilatation, or both.",
    "b": [
-    "Right‑ventricular hypertrophy or dilatation on echo",
-    "Elevated pulmonary artery systolic pressure >35 mmHg"
-   ],
+    "Right ventricular hypertrophy, dilatation, or both due to lung disease",
+    "Not left heart failure or congenital heart disease",
+    "Chronic cor pulmonale develops over years of lung disease",
+    "Acute cor pulmonale follows massive pulmonary embolism",
+    "Group 3 pulmonary hypertension due to lung disease or hypoxia",
+    "Right heart failure without primary left ventricular disease"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It occurs in adults with chronic obstructive lung disease, interstitial lung disease, or chronic hypoxia, especially where biomass smoke and tuberculosis are common. In Kenya and East Africa it follows chronic bronchitis, post-tuberculosis lung disease, and severe asthma.",
+   "b": [
+    "Common in adults with chronic bronchitis and emphysema",
+    "Higher where indoor biomass fuel smoke exposure is frequent",
+    "Seen after treated or untreated pulmonary tuberculosis",
+    "Linked to chronic hypoxia from high altitude or chest wall disease",
+    "More frequent where spirometry and echocardiography are unavailable",
+    "Associated with recurrent respiratory infections in low-resource settings"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are chronic obstructive pulmonary disease, interstitial lung disease, obstructive sleep apnoea, and chronic thromboembolic disease. Risk factors include smoking, biomass fuel exposure, recurrent chest infections, and untreated tuberculosis.",
+   "b": [
+    "Chronic obstructive pulmonary disease is the leading cause worldwide",
+    "Interstitial lung disease raises pulmonary artery pressure through fibrosis",
+    "Obstructive sleep apnoea causes nocturnal hypoxia and vasoconstriction",
+    "Chronic pulmonary thromboembolism can produce pulmonary hypertension",
+    "Tobacco smoking damages airways and pulmonary vessels",
+    "Biomass cooking smoke is a major risk in East African homes",
+    "Recurrent pneumonia and bronchiectasis worsen lung destruction",
+    "Untreated pulmonary tuberculosis leaves fibrotic lung damage"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Lung disease causes alveolar hypoxia, which triggers hypoxic pulmonary vasoconstriction and vascular remodelling, raising pulmonary artery pressure. The right ventricle hypertrophies and then dilates, leading to right heart failure and systemic venous congestion.",
+   "b": [
+    "Alveolar hypoxia causes pulmonary arteriolar constriction",
+    "Chronic vasoconstriction raises pulmonary arterial pressure",
+    "Vascular remodelling and loss of capillary bed increase resistance",
+    "Right ventricle faces increased afterload and hypertrophies",
+    "Sustained pressure overload causes right ventricular dilatation",
+    "Right heart failure raises jugular venous pressure and causes oedema",
+    "Hepatic congestion leads to tender hepatomegaly",
+    "Peripheral oedema appears first in dependent body parts"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Cor pulmonale means right ventricular enlargement caused by lung disease. Chronic low oxygen narrows pulmonary arteries, raising pressure and straining the right side of the heart.",
+   "b": [
+    "Right ventricle becomes thickened (hypertrophied) and later stretched (dilated) from pressure overload.",
+    "Lungs show chronic airway or parenchymal disease such as fibrosis or emphysema.",
+    "Pulmonary arteries show medial hypertrophy and intimal thickening from hypoxic vasoconstriction.",
+    "Liver becomes congested and enlarged; peripheral tissues develop oedema from right heart failure.",
+    "Organs affected: lungs, pulmonary vasculature, right ventricle, liver, systemic veins."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients develop breathlessness that worsens with exertion and may progress to breathlessness at rest. Swelling of the legs and abdominal discomfort from fluid retention occur as right heart failure advances.",
+   "b": [
+    "Progressive exertional dyspnoea, later orthopnoea and paroxysmal nocturnal dyspnoea.",
+    "Peripheral pitting oedema, especially over the shins and sacrum.",
+    "Raised jugular venous pressure with prominent A waves from right ventricular strain.",
+    "Hepatomegaly with tender liver and sometimes pulsatile enlargement.",
+    "Cyanosis, coarse crackles, wheeze or rhonchi from the underlying lung disease.",
+    "Fatigue, reduced exercise tolerance and abdominal fullness from ascites."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about chronic cough, sputum, smoking, biomass fuel exposure, tuberculosis and occupational dust. Examine for signs of lung disease and right ventricular failure.",
+   "b": [
+    "History: chronic bronchitis, COPD, interstitial lung disease, recurrent chest infections or sleep-disordered breathing.",
+    "Examination: inspect for cyanosis, pursed-lip breathing and use of accessory muscles.",
+    "Palpate for a left parasternal heave indicating right ventricular hypertrophy.",
+    "Auscultate for loud P2, tricuspid regurgitation murmur and coarse lung crackles.",
+    "Measure jugular venous pressure and assess for hepatojugular reflux.",
+    "Check for pitting oedema, ascites and clubbing if underlying lung disease is present."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm pulmonary hypertension, right heart strain and the underlying lung cause. Results guide severity and management.",
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "Shows enlarged pulmonary arteries, right‑sided heart silhouette; a prominent pulmonary artery trunk suggests pulmonary hypertension."
+     "a": "Chest X-ray",
+     "b": "Shows enlarged pulmonary arteries and right ventricle; answers whether lung disease or heart enlargement is present."
     },
     {
      "a": "ECG",
-     "b": "Right‑axis deviation, RV hypertrophy voltages, S1Q3T3 pattern; absence of left‑sided changes helps differentiate from left heart disease."
+     "b": "Right axis deviation, right bundle branch block and right atrial enlargement suggest chronic right heart pressure overload."
     },
     {
-     "a": "Transthoracic Echo",
-     "b": "Measures RV size, tricuspid regurgitant jet velocity; a velocity >3.4 m/s indicates pulmonary artery systolic pressure >50 mmHg."
+     "a": "Echocardiography",
+     "b": "Estimates pulmonary artery pressure and shows right ventricular size and function; key test for cor pulmonale."
     },
     {
-     "a": "ABG/Oximetry",
-     "b": "Hypoxaemia (PaO2 <60 mmHg) or hypercapnia (PaCO2 >45 mmHg) supports chronic lung disease causing PH."
+     "a": "Arterial blood gas",
+     "b": "Reveals hypoxaemia and sometimes hypercapnia; indicates severity of gas exchange impairment."
     },
     {
      "a": "Spirometry",
-     "b": "Shows obstructive pattern (FEV1/FVC <70%) in COPD or restrictive pattern in interstitial disease; severity correlates with PH risk."
+     "b": "Shows obstructive or restrictive pattern; identifies COPD or interstitial lung disease as the cause."
     },
     {
-     "a": "HIV test/TB screen",
-     "b": "Positive results identify common tropical causes of chronic lung disease that precipitate PH."
+     "a": "Full blood count",
+     "b": "Polycythaemia may reflect chronic hypoxaemia; supports chronic lung disease diagnosis."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Cor pulmonale means right ventricular enlargement from lung disease. It must be separated from other causes of right heart failure.",
+   "b": [
+    "Left heart failure causes pulmonary oedema and raised left-sided pressures, unlike cor pulmonale.",
+    "Constrictive pericarditis causes equal diastolic pressures and Kussmaul sign without primary lung disease.",
+    "Primary pulmonary arterial hypertension has right heart strain but no underlying lung or chest wall disorder.",
+    "Cardiac tamponade causes muffled heart sounds and pulsus paradoxus with clear lung fields.",
+    "Tricuspid regurgitation may coexist but is not the primary cause of right ventricular overload.",
+    "Chronic thromboembolic pulmonary hypertension causes right heart failure after embolic events, not parenchymal lung disease."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by pulmonary artery pressure, RV function, and clinical symptoms. The WHO functional class (I–IV) is commonly used.",
+   "p": "Severity reflects right ventricular function, oxygenation and symptoms. Advanced disease carries high mortality.",
    "b": [
-    "Class I: asymptomatic",
-    "Class II: mild symptoms",
-    "Class III: marked limitation",
-    "Class IV: symptoms at rest"
-   ],
-   "t": [
-    {
-     "a": "Right‑heart catheterisation",
-     "b": "Gold standard for PA pressure; values >50 mmHg confirm severe PH."
-    }
+    "Mild: exertional dyspnoea with preserved right ventricular function and normal oxygen saturation.",
+    "Moderate: dyspnoea at minimal exertion, peripheral oedema, raised jugular venous pressure.",
+    "Severe: resting dyspnoea, cyanosis, syncope, right ventricular dilatation or failure on echo.",
+    "Very severe: resting hypoxaemia, hypercapnia, anasarca, refractory right heart failure.",
+    "WHO functional class I to IV grades exercise limitation in pulmonary hypertension.",
+    "Echocardiographic estimated pulmonary artery systolic pressure helps grade pulmonary hypertension severity."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, the leading causes are chronic obstructive airway disease, tuberculosis, and HIV‑associated lung disease.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying lung disease and hypoxia first. Right heart failure is managed supportively.",
    "b": [
-    "Chronic bronchitis/COPD – hypoxic vasoconstriction",
-    "Pulmonary TB – fibrosis and vascular destruction",
-    "HIV – opportunistic infections and chronic lung inflammation"
-   ],
-   "t": [
-    {
-     "a": "Alpha‑1 antitrypsin level",
-     "b": "Screen for early pan‑lobular emphysema in non‑smokers with RV enlargement."
-    },
-    {
-     "a": "Sputum culture",
-     "b": "Detects TB or bacterial colonisation that may worsen lung disease."
-    }
+    "Give long-term oxygen therapy when resting hypoxaemia is present to reduce pulmonary vasoconstriction.",
+    "Treat chronic obstructive pulmonary disease with bronchodilators and pulmonary rehabilitation as appropriate.",
+    "Treat tuberculosis, pneumonia or other infections promptly with guideline-based antimicrobial therapy.",
+    "Use diuretics for peripheral oedema while avoiding over-diuresis and hypotension.",
+    "Anticoagulate only for proven thromboembolic disease or atrial fibrillation, not routinely.",
+    "Refer for specialist assessment if pulmonary arterial hypertension or advanced right heart failure is suspected."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often appear cyanotic, overweight, and oedematous – the classic “blue bloater.” Symptoms evolve from dyspnoea to peripheral oedema and right‑sided heart failure.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs target hypoxia, airflow obstruction, fluid overload and specific pulmonary hypertension pathways.",
    "b": [
-    "Cyanosis, clubbing, coarse crackles",
-    "Peripheral oedema, raised JVP, hepatomegaly",
-    "Exercise intolerance, orthopnoea"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Look for jugular venous distension, displaced apex beat, and a loud P2."
-    }
+    "Oxygen acts as a pulmonary vasodilator by reversing hypoxic pulmonary vasoconstriction; monitor oxygen saturation.",
+    "Beta-agonists relax airway smooth muscle via beta-2 receptors; may cause tremor, tachycardia and hypokalaemia.",
+    "Diuretics increase renal sodium and water excretion; monitor electrolytes, renal function and volume status.",
+    "Anticoagulants reduce clot formation; monitor bleeding risk and renal function where applicable.",
+    "Calcium channel blockers reduce pulmonary arterial pressure in vasoreactive pulmonary hypertension only after specialist testing.",
+    "Endothelin receptor antagonists and phosphodiesterase-5 inhibitors are reserved for specialist-managed pulmonary arterial hypertension."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are tailored to available resources. When advanced tests are unavailable, clinical judgement and basic imaging guide management.",
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Assesses lung parenchyma, heart size, and vascular markings."
-    },
-    {
-     "a": "ECG",
-     "b": "Identifies RV strain patterns."
-    },
-    {
-     "a": "Echo",
-     "b": "Non‑invasive estimate of pulmonary pressures and RV function."
-    },
-    {
-     "a": "ABG/Oximetry",
-     "b": "Detects hypoxaemia/hypercapnia."
-    },
-    {
-     "a": "Spirometry",
-     "b": "Defines obstructive vs restrictive disease."
-    },
-    {
-     "a": "HIV/TB screening",
-     "b": "Essential in endemic areas."
-    }
+   "h": "Complications and red flags",
+   "p": "Cor pulmonale is right ventricular enlargement from pulmonary hypertension due to chronic lung disease. It carries high mortality if untreated. Red flags include severe dyspnoea, altered consciousness, and haemoptysis.",
+   "b": [
+    "Right heart failure from chronic pulmonary hypertension",
+    "Systemic venous congestion causing peripheral oedema and ascites",
+    "Hepatomegaly from hepatic congestion and congestion",
+    "Altered mental status from chronic hypoxaemia and hypercapnia",
+    "Paroxysmal nocturnal dyspnoea indicating acute decompensation",
+    "Massive haemoptysis from ruptured bronchial veins"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid deterioration, massive haemoptysis, or sudden cardiac death are red flags requiring urgent care.",
+   "h": "Special groups",
+   "p": "Management must consider comorbidities and organ-specific risks. Pregnancy increases cardiac output demands; children have higher respiratory rates; older adults have reduced physiological reserve; kidney and liver disease alter drug clearance; HIV increases infection risk.",
    "b": [
-    "Sudden worsening of dyspnoea",
-    "Chest pain with ECG changes"
-   ],
-   "t": [
-    {
-     "a": "Chest CT",
-     "b": "Detects massive haemoptysis source or pulmonary embolism."
-    },
-    {
-     "a": "Urgent Echo",
-     "b": "Assesses RV collapse or tamponade."
-    }
+    "Pregnancy: right heart strain worsens with increased blood volume",
+    "Breastfeeding: most pulmonary drugs are compatible but monitor infant",
+    "Newborns and children: congenital lung disease may present early; growth monitoring essential",
+    "Older people: comorbidities mask symptoms; orthopnoea more common than in younger patients",
+    "Kidney disease: fluid overload risk; avoid nephrotoxic agents if possible",
+    "Liver disease: ascites and low albumin worsen oedema; drug metabolism altered"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying lung disease first, then support the RV and manage complications. Drug choice balances efficacy and local availability.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early treatment of underlying lung disease prevents cor pulmonale. Lifelong monitoring is needed even after reversal of pulmonary hypertension. Prognosis depends on the severity of the primary lung condition and right ventricular function.",
    "b": [
-    "Bronchodilators for COPD",
-    "Antitubercular therapy for TB",
-    "Antiretroviral therapy for HIV"
-   ],
-   "t": [
-    {
-     "a": "Diuretics",
-     "b": "Reduce preload and peripheral oedema; avoid over‑diuresis that lowers BP."
-    },
-    {
-     "a": "Oxygen",
-     "b": "Correct hypoxaemia; target SpO2 >90% to reverse hypoxic vasoconstriction."
-    },
-    {
-     "a": "Pulmonary vasodilators (if available)",
-     "b": "Epoprostenol or sildenafil can lower PA pressure but require monitoring for systemic hypotension."
-    },
-    {
-     "a": "Anticoagulation",
-     "b": "Consider if pulmonary embolism is suspected; weigh bleeding risk."
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring of oxygen saturation, weight, and symptoms. Prevention focuses on treating TB, smoking cessation, and early COPD management.",
-   "b": [
-    "Annual spirometry",
-    "Monthly weight checks",
-    "Vaccination against influenza and pneumococcus"
-   ],
-   "t": [
-    {
-     "a": "Pulse oximetry",
-     "b": "Track SpO2 trends; a drop >5% warrants review."
-    },
-    {
-     "a": "Clinical review",
-     "b": "Assess for new oedema or dyspnoea."
-    }
+    "Primary prevention: smoking cessation and occupational dust avoidance",
+    "Secondary prevention: treat obstructive lung disease early to prevent pulmonary hypertension",
+    "Tertiary prevention: optimise oxygen, diuretics, and pulmonary rehab to reduce decompensation",
+    "Vaccination: annual influenza and pneumococcal vaccines prevent precipitating infections",
+    "Screening: baseline ECG and echo for high-risk chronic lung disease patients",
+    "Follow-up: repeat echo every 6-12 months to monitor right ventricular size and function"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of breathlessness",
-  "Unexplained haemoptysis",
-  "Chest pain with new ECG changes"
+  "worsening breathlessness",
+  "new or worsening leg swelling",
+  "chest pain",
+  "fainting",
+  "coughing blood",
+  "confusion or severe drowsiness",
+  "blue lips or fingers"
  ],
  "faq": [
   {
-   "q": "Why is oxygen therapy crucial in cor pulmonale?",
-   "a": "It reverses hypoxic pulmonary vasoconstriction, lowering pulmonary pressures and reducing RV strain."
+   "q": "What is cor pulmonale?",
+   "a": "Right ventricular enlargement or failure caused by pulmonary hypertension from lung disease or breathing disorders."
   },
   {
-   "q": "Can diuretics worsen cor pulmonale?",
-   "a": "Yes, over‑diuresis can drop systemic blood pressure and impair RV perfusion."
+   "q": "Is cor pulmonale the cause of lung fibrosis?",
+   "a": "No. It is a result of lung disease, not the cause of fibrosis."
   },
   {
-   "q": "What is the most common cause of cor pulmonale in East Africa?",
-   "a": "Chronic obstructive airway disease secondary to biomass smoke exposure and untreated tuberculosis."
+   "q": "Which tests support the diagnosis?",
+   "a": "ABG or oximetry, full blood count, ECG, echocardiogram, chest imaging, and tests for the underlying lung cause."
   }
  ],
  "exam": [
-  "What is the first investigation you would order in a patient with suspected cor pulmonale in a district hospital? — Echo to estimate pulmonary pressures and RV size; if unavailable, chest X‑ray and ABG.",
-  "How would you differentiate cor pulmonale from left‑sided heart failure on exam? — Look for jugular venous distension, hepatomegaly, and a displaced apex beat; left‑sided disease shows bibasal crackles and pulmonary oedema.",
-  "Why is oxygen therapy preferred over diuretics as first‑line treatment in hypoxic cor pulmonale? — Oxygen reduces hypoxic vasoconstriction, lowering pulmonary pressures before diuretics address fluid overload.",
-  "What is the significance of a tricuspid regurgitant jet velocity of 3.8 m/s on echo? — Indicates pulmonary artery systolic pressure >50 mmHg, confirming severe pulmonary hypertension.",
-  "In a resource‑limited setting, how would you manage a patient with TB‑related cor pulmonale who cannot afford long‑term diuretics? — Provide short‑course diuretics, ensure TB treatment completion, and use low‑cost oxygen therapy; monitor weight and oedema.",
-  "Why is pulmonary vasodilator therapy avoided in patients with systemic hypotension? — They can worsen systemic blood pressure, compromising RV perfusion and causing shock."
+  "What is cor pulmonale? — Right ventricular hypertrophy, dilatation, or both due to pulmonary hypertension from primary lung parenchymal, vascular, or breathing disorders.",
+  "What is the mechanism? — Chronic hypoxic vasoconstriction causes pulmonary arterial hypertension, leading to right ventricular overload.",
+  "What are signs of right heart failure? — Raised jugular venous pressure, peripheral oedema, and tender hepatomegaly.",
+  "What physical signs suggest underlying lung disease? — Finger clubbing, coarse crackles, wheeze, rhonchi, cyanosis, and signs of the specific cause.",
+  "Which investigations are useful? — Arterial blood gas or oximetry, full blood count for polycythaemia, ECG, echocardiogram, chest imaging, and targeted tests for the cause.",
+  "Why is alpha-1 antitrypsin checked? — In young or non-smoking patients to look for emphysema as the underlying cause.",
+  "Which conditions should be screened for? — HIV testing and tuberculosis screening in appropriate settings.",
+  "Why is cor pulmonale important? — It predicts higher mortality in chronic lung disease.",
+  "Which drug class should be used with caution? — Systemic vasodilators may worsen ventilation-perfusion mismatch and hypoxaemia.",
+  "What is the mainstay of management? — Treat the underlying lung disease, correct hypoxaemia, and manage right heart failure carefully."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old male with chronic bronchitis presents with peripheral oedema and elevated JVP. Which finding best confirms cor pulmonale?",
+   "o": [
+    "Chest X-ray showing hyperinflation",
+    "Echocardiogram showing right ventricular dilatation",
+    "ABG showing hypoxaemia",
+    "Sputum culture growing Pseudomonas",
+    "Skin test for tuberculosis"
+   ],
+   "a": 1,
+   "e": "Echocardiogram directly visualises right ventricular dilatation or hypertrophy caused by pulmonary hypertension, confirming the diagnosis. Chest X-ray and ABG support the underlying lung disease but do not confirm RV involvement."
+  },
+  {
+   "q": "Which ABG finding is most characteristic of advanced cor pulmonale due to chronic bronchitis?",
+   "o": [
+    "pH 7.50, PaCO2 30 mmHg, PaO2 80 mmHg",
+    "pH 7.35, PaCO2 40 mmHg, PaO2 60 mmHg",
+    "pH 7.25, PaCO2 65 mmHg, PaO2 50 mmHg",
+    "pH 7.45, PaCO2 25 mmHg, PaO2 70 mmHg",
+    "pH 7.30, PaCO2 50 mmHg, PaO2 85 mmHg"
+   ],
+   "a": 2,
+   "e": "A pH below 7.30 with PaCO2 above 50 mmHg indicates chronic respiratory acidosis with hypercapnia, typical of advanced disease. Options with normal or low PaCO2 suggest compensation or pure hypoxaemia without CO2 retention."
+  },
+  {
+   "q": "A patient with end-stage lung disease develops right heart failure. Which sign localises the pathology to the right ventricle?",
+   "o": [
+    "Pitting oedema of the ankles",
+    "Elevated jugular venous pressure",
+    "Basal crackles on lung auscultation",
+    "Hepatomegaly with tender liver",
+    "Pulmonary crackles on inspiration"
+   ],
+   "a": 1,
+   "e": "Elevated JVP directly reflects increased right atrial and right ventricular pressure. Peripheral oedema and hepatomegaly are downstream signs of systemic venous congestion from right heart failure."
+  },
+  {
+   "q": "Which investigation is essential to exclude alternative causes of pulmonary hypertension in a young patient with cor pulmonale?",
+   "o": [
+    "Serum alpha-1 antitrypsin level",
+    "Pulmonary function tests",
+    "Chest CT scan",
+    "Ventilation-perfusion scan",
+    "Serum BNP level"
+   ],
+   "a": 0,
+   "e": "Alpha-1 antitrypsin deficiency is a genetic cause of panacinar emphysema and early-onset pulmonary hypertension. Excluding it is critical in young non-smokers. Other options help assess severity or pattern but not aetiology."
+  },
+  {
+   "q": "A patient with chronic lung disease presents with finger clubbing, coarse crackles, and cyanosis. Which condition must be excluded?",
+   "o": [
+    "Bronchiectasis",
+    "Pulmonary fibrosis",
+    "Lung cancer",
+    "Tuberculosis",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Clubbing and coarse crackles can occur in bronchiectasis, fibrosis, and TB. Lung cancer must also be excluded. All listed conditions can cause chronic lung disease with similar clinical features."
+  },
+  {
+   "q": "Which ECG finding suggests right ventricular strain in a patient with cor pulmonale?",
+   "o": [
+    "Left bundle branch block",
+    "Right bundle branch block",
+    "ST-segment elevation in V1-V3",
+    "T-wave inversion in inferior leads",
+    "Prolonged QT interval"
+   ],
+   "a": 1,
+   "e": "Right bundle branch block is a classic ECG sign of right ventricular hypertrophy or strain. ST elevation in V1-V3 may indicate acute coronary injury, not chronic cor pulmonale. T-wave inversion can be seen but is non-specific."
+  },
+  {
+   "q": "A 58‑year‑old man with long‑standing COPD presents with worsening dyspnoea, peripheral oedema and JVP elevation. Which intervention is most likely to improve his right‑ventricular function in the next weeks?",
+   "o": [
+    "Add low‑dose oral furosemide to reduce volume overload",
+    "Start continuous positive airway pressure during sleep to improve oxygenation",
+    "Begin inhaled long‑acting β2‑agonist combined with inhaled corticosteroid",
+    "Initiate supplemental oxygen to maintain SpO2 at 92 % or higher",
+    "Prescribe oral sildenafil for pulmonary arterial hypertension"
+   ],
+   "a": 3,
+   "e": "Supplemental oxygen corrects chronic hypoxic vasoconstriction, lowering pulmonary artery pressure and allowing RV recovery. Diuretics relieve symptoms but do not address the underlying PH. CPAP helps sleep‑related hypoxia but is less effective than continuous oxygen. Inhaled bronchodilators improve airflow but have limited impact on RV load. Sildenafil is not first‑line for COPD‑related PH and may worsen V/Q mismatch."
+  },
+  {
+   "q": "A 45‑year‑old woman with cystic fibrosis develops right‑ventricular enlargement on echo. Which medication should be avoided because it may worsen her pulmonary hypertension?",
+   "o": [
+    "Inhaled treprostinil administered via nebuliser",
+    "Low‑dose oral prednisolone for chronic inflammation",
+    "Azithromycin three times weekly as anti‑inflammatory",
+    "Inhaled long‑acting β2‑agonist with steroid",
+    "High‑dose oral nifedipine"
+   ],
+   "a": 4,
+   "e": "Nifedipine, a systemic calcium‑channel blocker, can cause systemic hypotension and may worsen V/Q mismatch in CF, offering no benefit for PH. Inhaled treprostinil directly dilates pulmonary vessels. Low‑dose prednisolone is used for inflammation. Azithromycin has anti‑inflammatory benefits. Combination inhaled therapy improves airway obstruction without harming RV."
+  },
+  {
+   "q": "A 70‑year‑old ex‑smoker with emphysema and cor pulmonale is admitted with acute decompensation. Which ventilatory strategy is contraindicated because it may increase intrathoracic pressure and impair venous return?",
+   "o": [
+    "Low‑flow nasal cannula at 2 L/min",
+    "High‑flow nasal oxygen delivering 40 L/min",
+    "Bi‑level positive airway pressure with inspiratory pressure 12 cmH2O and expiratory pressure 6 cmH2O",
+    "Continuous positive airway pressure at 5 cmH2O",
+    "Non‑invasive ventilation with pressure support 8 cmH2O and PEEP 5 cmH2O"
+   ],
+   "a": 2,
+   "e": "Bi‑level PAP with higher pressures can raise intrathoracic pressure, reducing preload and worsening RV output in cor pulmonale. Low‑flow nasal cannula provides minimal pressure. High‑flow nasal oxygen delivers flow without significant pressure. CPAP at low pressure has limited impact. NIV with modest support is acceptable if carefully titrated."
+  },
+  {
+   "q": "A 55‑year‑old man with chronic bronchitis, polycythaemia and cor pulmonale is being evaluated for long‑term therapy. Which of the following is the most appropriate indication for initiating chronic home oxygen therapy?",
+   "o": [
+    "PaO2 of 58 mmHg on room air",
+    "SpO2 of 94 % while resting",
+    "PaCO2 of 55 mmHg on arterial blood gas",
+    "Hemoglobin of 19 g/dL",
+    "Dyspnoea on exertion with normal oxygenation"
+   ],
+   "a": 0,
+   "e": "Chronic home oxygen is indicated when PaO2 is 55 mmHg or less (or ≤58 mmHg with evidence of polycythaemia). The other values do not meet criteria for long‑term oxygen. Elevated PaCO2 alone is not an indication. High haemoglobin reflects compensation but not a trigger. Dyspnoea with normal oxygenation does not qualify."
+  },
+  {
+   "q": "A 30‑year‑old HIV‑positive patient with recurrent pneumocystis pneumonia develops right‑ventricular hypertrophy. Which preventive measure is most likely to reduce progression to cor pulmonale?",
+   "o": [
+    "Vaccination against influenza annually",
+    "Prophylactic trimethoprim‑sulfamethoxazole daily",
+    "Long‑term oral corticosteroids for lung inflammation",
+    "Regular use of inhaled ipratropium bromide",
+    "Scheduled bronchoscopy for airway clearance"
+   ],
+   "a": 1,
+   "e": "Daily trimethoprim‑sulfamethoxazole prevents PCP recurrence, reducing hypoxic lung injury and subsequent PH. Influenza vaccination is beneficial but less directly protective. Chronic steroids increase infection risk. Ipratropium helps bronchodilation but does not prevent PCP. Bronchoscopy is not a preventive strategy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define cor pulmonale and name its underlying mechanism in chronic lung disease.",
+   "marks": 5,
+   "answer": "Cor pulmonale is right ventricular hypertrophy, dilatation, or both, caused by pulmonary hypertension from a primary disorder of the lung parenchyma, pulmonary vasculature, or breathing control. Chronic alveolar hypoxia causes hypoxic pulmonary vasoconstriction, raising pulmonary arterial pressure and overloading the right ventricle."
+  },
+  {
+   "q": "List four clinical signs of cor pulmonale.",
+   "marks": 5,
+   "answer": "Raised jugular venous pressure, peripheral oedema, tender hepatomegaly, and cyanosis. Additional findings may include coarse crackles, wheeze, rhonchi, finger clubbing, and a prominent pulmonary component of the second heart sound."
+  },
+  {
+   "q": "Name four investigations used to assess cor pulmonale.",
+   "marks": 5,
+   "answer": "Arterial blood gas or pulse oximetry, full blood count for polycythaemia, electrocardiogram, and echocardiogram. Additional tests include chest radiograph, spirometry, sputum culture, HIV testing, and tuberculosis screening."
+  },
+  {
+   "q": "Outline the initial management of cor pulmonale.",
+   "marks": 5,
+   "answer": "Treat the underlying lung disease and correct hypoxaemia with oxygen when indicated. Manage infections, give bronchodilators for airflow obstruction, and treat right heart failure with diuretics for fluid overload. Avoid excessive fluid administration and monitor for respiratory acidosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss cor pulmonale under causes, mechanism, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Cor pulmonale results from primary lung or pulmonary vascular disease, not from left heart disease. Common causes include chronic obstructive pulmonary disease, interstitial lung disease, obstructive sleep apnoea, pulmonary embolism, and pulmonary vascular disease. In low-resource settings, tuberculosis, chronic bronchitis, and biomass smoke exposure are important contributors. **Mechanism (4 marks)** Chronic alveolar hypoxia causes hypoxic pulmonary vasoconstriction and vascular remodelling, increasing pulmonary arterial pressure. The right ventricle hypertrophies and later dilates to maintain output. Progressive pressure overload causes right ventricular failure, systemic venous congestion, and reduced cardiac output. **Clinical features (4 marks)** Patients report breathlessness, cough, sputum, and wheeze. Examination may show cyanosis, raised jugular venous pressure, peripheral oedema, tender hepatomegaly, and a loud pulmonary second heart sound. Coarse crackles, rhonchi, finger clubbing, and signs of the underlying lung disease may be present. **Investigations (4 marks)** Pulse oximetry or arterial blood gas detects hypoxaemia and hypercapnia. Full blood count may show polycythaemia. Electrocardiogram and echocardiogram suggest right ventricular strain or enlargement. Chest radiograph, spirometry, sputum culture, HIV testing, and tuberculosis screening identify the cause and complications. **Management (4 marks)** Treat the underlying lung disease, stop smoking, and reduce biomass smoke exposure. Give oxygen for significant hypoxaemia, bronchodilators for obstruction, and antibiotics for infection. Use diuretics for right heart failure and fluid overload. Avoid over-transfusion and excessive intravenous fluids. **Complications (4 marks)** Complications include recurrent chest infections, pulmonary hypertension progression, refractory right heart failure, severe hypoxaemia, hypercapnic respiratory failure, arrhythmias, and sudden cardiac death. Cor pulmonale predicts increased mortality in chronic lung disease."
+  }
  ],
  "related": [
-  "Pulmonary hypertension",
-  "COPD",
-  "Tuberculosis",
-  "HIV‑associated lung disease",
-  "Right‑ventricular failure",
-  "Chronic hypoxaemia",
-  "Biomass smoke exposure",
-  "Antiretroviral therapy"
+  "chronic obstructive pulmonary disease",
+  "interstitial lung disease",
+  "pulmonary hypertension",
+  "obstructive sleep apnoea",
+  "right ventricular failure",
+  "tuberculosis",
+  "bronchiectasis",
+  "alpha-1 antitrypsin deficiency"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-16",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

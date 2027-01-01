@@ -1,225 +1,458 @@
 {
  "medical": true,
+ "clinicalScope": "Hypercoagulable state in adult medical patients, especially in East Africa",
  "title": "Hypercoagulable State",
- "subject": "Pathology",
- "summary": "A hypercoagulable state is an imbalance favouring clot formation, seen in infections, malignancy, pregnancy and inherited defects. It raises the risk of venous thromboembolism and arterial events.",
+ "subject": "Medicine",
+ "summary": "A hypercoagulable state is a condition where the blood clots more easily than normal, increasing the risk of venous or arterial thrombosis. It may be inherited (genetic) or acquired due to other medical conditions or lifestyle factors.",
  "aka": [
-  "Thrombophilia",
-  "Prothrombotic State"
+  "Thrombophilia"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Increased tendency to form blood clots"
+  },
+  {
+   "a": "Acquired causes",
+   "b": "Pregnancy, cancer, infection, immobility"
+  },
+  {
+   "a": "Key sign",
+   "b": "Unexplained swelling or pain in leg"
+  },
+  {
+   "a": "Main risk",
+   "b": "Venous thromboembolism (DVT/PE)"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A hypercoagulable state is characterised by increased pro‑coagulant factors (VII, VIII, X, fibrinogen) and decreased anticoagulants (antithrombin, protein C/S). Diagnosis is clinical plus laboratory confirmation.",
+   "h": "Definition and classification",
+   "p": "A hypercoagulable state means the blood clots more easily than normal, raising the risk of thrombosis. It is classified as inherited (genetic) or acquired (due to other diseases or factors).",
    "b": [
-    "Clinical suspicion: unexplained VTE, recurrent miscarriage, pregnancy loss, arterial thrombosis"
+    "Fibrinogen and factors VII, VIII, X increase in blood tests",
+    "Antithrombin III and protein S levels decrease",
+    "Fibrinolysis (clot breakdown) is reduced",
+    "May be primary (genetic) or secondary (acquired)",
+    "Clinical suspicion: unexplained VTE or recurrent miscarriage",
+    "Severity: Stage 1 isolated VTE, Stage 2 recurrent VTE/arterial event"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Hypercoagulable states affect all populations but frequency varies by genetics and environment. In East Africa, acquired factors are common; inherited forms are less studied but present.",
+   "b": [
+    "Higher risk in sub-Saharan Africa due to infectious burden",
+    "Pregnancy and postpartum periods increase risk significantly",
+    "Cancer-associated hypercoagulability is rising",
+    "Immobility from tropical diseases contributes",
+    "No precise regional prevalence data available"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Acquired causes are common in clinical practice. Genetic forms exist but present younger. Risk factors interact with infections and pregnancy.",
+   "b": [
+    "Pregnancy increases clotting factors and decreases protein S",
+    "Malignancy activates coagulation pathways",
+    "Severe infections (e.g., COVID-19, sepsis) raise risk",
+    "Prolonged immobility (bed rest, long flights)",
+    "Obesity and smoking are significant risks",
+    "Family history of early thrombosis"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The sequence starts with a trigger that shifts the balance toward clotting. Each step alters a laboratory value or clinical sign that clinicians monitor.",
+   "b": [
+    "Trigger (pregnancy, cancer, infection) initiates the process",
+    "Clotting factors VII, VIII, X rise in laboratory results",
+    "Antithrombin III and protein S levels fall",
+    "Fibrinolysis becomes reduced, slowing clot breakdown",
+    "Virchow's triad: stasis, endothelial injury, hypercoagulability",
+    "Clinical sign: unilateral leg swelling or respiratory symptoms of PE"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "A hypercoagulable state is a systemic imbalance favouring clot formation over fibrinolysis. It may be inherited or acquired, and can affect any vascular bed.",
+   "b": [
+    "Fibrinogen, factors VII, VIII, and X rise, while antithrombin III and protein S fall",
+    "Fibrinolysis is reduced, shifting the balance toward thrombosis",
+    "Grossly, thrombi appear organised, layered, and may organise into fibrous strands",
+    "Microscopically, organised thrombi show organisation with recanalisation and fibrosis",
+    "Organs at risk include veins of the legs, pelvis, lungs, and cerebral sinuses",
+    "Arterial thrombosis may occur in the brain, heart, or extremities in severe inherited defects"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients may present with venous or arterial events, or pregnancy-related complications. Some remain asymptomatic until a first clot.",
+   "b": [
+    "First deep vein thrombosis often presents as unilateral leg swelling and pain",
+    "Pulmonary embolism classically causes sudden dyspnoea, pleuritic chest pain, and hypoxia",
+    "Recurrent early pregnancy loss or unexplained stillbirth may herald an undiagnosed state",
+    "Cutaneous manifestations include livedo reticularis or digital ischemia in antiphospholipid syndrome",
+    "Headache, seizures, or focal neurology may indicate cerebral venous sinus thrombosis",
+    "Acute limb ischaemia presents with pain, pallor, pulselessness, and paresthesia"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history should explore personal and family thrombosis risk, obstetric history, and lifestyle factors. Examination localises the clot and looks for secondary causes.",
+   "b": [
+    "Ask about previous VTE, pulmonary embolism, or arterial thrombosis at a young age",
+    "Document any spontaneous miscarriages, stillbirths, or severe pre-eclampsia in the history",
+    "Inquire about recent immobility, surgery, cancer, or severe infection as acquired triggers",
+    "Family history of stroke, myocardial infarction, or VTE in first-degree relatives is important",
+    "Examine legs for swelling, tenderness, and venous collaterals; assess for cyanosis or gangrene",
+    "Look for stigmata of antiphospholipid syndrome: malar rash, oral ulcers, or livedo reticularis"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory testing confirms a hypercoagulable state and identifies the underlying cause. Interpretation must account for acute phase response and clinical context.",
+   "b": [
+    "D-dimer: raised in acute VTE; a normal result effectively rules out VTE in low pre-test probability",
+    "Lupus anticoagulant: prolonged phospholipid-dependent clotting tests; confirm with mixing study and anti-cardiolipin antibodies",
+    "Anticardiolipin antibody: IgG or IgM titres above the 99th percentile on two occasions 12 weeks apart",
+    "Antibody to beta-2 glycoprotein I: positive result supports antiphospholipid antibody syndrome",
+    "Protein C, protein S, antithrombin III: low levels suggest inherited deficiency; repeat after acute event off anticoagulants",
+    "Factor V Leiden and prothrombin G20210A mutation: genetic testing for common inherited causes"
    ],
    "t": [
     {
      "a": "D-dimer",
-     "b": "Rule out acute VTE – elevated in VTE, may be normal in chronic thrombosis or pregnancy"
+     "b": "rules out acute VTE if normal; raised indicates fibrin degradation and possible clot"
     },
     {
-     "a": "Protein C, Protein S, Antithrombin III",
-     "b": "Low levels suggest inherited or acquired thrombophilia – normal in most acute VTE"
+     "a": "Lupus anticoagulant",
+     "b": "prolongs clotting; positive mixing study confirms antiphospholipid antibody"
     },
     {
-     "a": "Factor V Leiden mutation",
-     "b": "Genetic test for common inherited thrombophilia – positive in ~5% of African descent"
+     "a": "Anticardiolipin antibody",
+     "b": "titres above 99th percentile on two occasions diagnose antiphospholipid syndrome"
     },
     {
-     "a": "Homocysteine",
-     "b": "Elevated levels indicate methionine metabolism defect – risk factor for arterial thrombosis"
+     "a": "Protein C/S and antithrombin III",
+     "b": "low levels between clots suggest inherited deficiency; recheck off warfarin"
+    },
+    {
+     "a": "Factor V Leiden",
+     "b": "heterozygous increases VTE risk; homozygous confers very high risk"
+    },
+    {
+     "a": "Prothrombin G20210A",
+     "b": "heterozygous state raises factor II levels and VTE risk"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A hypercoagulable state means the blood clots too easily. It raises the risk of deep vein thrombosis and pulmonary embolism. Other conditions can cause similar swelling, pain, or sudden blockage and must be excluded.",
+   "b": [
+    "Cellulitis causes red, warm, tender calf swelling without a clot; look for skin breaks and fever.",
+    "Muscle strain gives calf pain after exertion, usually without swelling or warmth.",
+    "Baker cyst rupture causes calf swelling and pain but no venous obstruction on imaging.",
+    "Arterial embolism produces a cold, pale, painful limb with absent pulses, unlike venous thrombosis.",
+    "Superficial thrombophlebitis is a tender cord over a surface vein, less likely to embolise.",
+    "Compartment syndrome causes severe pain on passive stretch with tense compartments, not a clot."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is gauged by clinical impact: single VTE, recurrent VTE, arterial events, pregnancy complications, or catastrophic antiphospholipid syndrome.",
+   "p": "Severity depends on clot location, recurrence, and organ damage. Staging helps decide how long to treat and how aggressively to investigate.",
    "b": [
-    "Stage 1: isolated VTE",
-    "Stage 2: recurrent VTE or arterial event",
-    "Stage 3: pregnancy loss or catastrophic APS"
+    "Stage 1: first unprovoked venous thromboembolism such as deep vein thrombosis or pulmonary embolism.",
+    "Stage 2: recurrent venous thromboembolism or an arterial thrombotic event.",
+    "Stage 3: chronic thromboembolic disease or post-thrombotic syndrome with leg swelling and skin changes.",
+    "Provoked thrombosis follows surgery, immobility, pregnancy, or cancer; unprovoked has no clear trigger.",
+    "Provoked events carry lower recurrence risk than unprovoked events after stopping treatment.",
+    "Massive pulmonary embolism with shock is life-threatening and needs urgent escalation."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, infections and chronic diseases dominate.",
+   "h": "Management, step by step",
+   "p": "Treat acute thrombosis with anticoagulation and treat the underlying cause. Assess bleeding risk before starting and monitor regularly.",
    "b": [
-    "Infections: HIV, TB, malaria, schistosomiasis",
-    "Chronic kidney disease/nephrotic syndrome",
-    "Pregnancy and postpartum",
-    "Sickle cell disease",
-    "Rheumatic heart disease",
-    "Herbal remedies (e.g., high‑dose vitamin K)"
-   ],
-   "t": [
-    {
-     "a": "HIV viral load",
-     "b": "High load correlates with hypercoagulability – treat with ART"
-    },
-    {
-     "a": "Urine protein",
-     "b": "Nephrotic syndrome – loss of antithrombin"
-    }
+    "Confirm deep vein thrombosis or pulmonary embolism with compression ultrasound or CT pulmonary angiography.",
+    "Start a parenteral anticoagulant immediately while awaiting definitive imaging if suspicion is high.",
+    "Switch to an oral anticoagulant for at least three months after a first provoked venous thromboembolism.",
+    "Extend treatment beyond three months for unprovoked events or recurrent thrombosis after bleeding-risk review.",
+    "Treat cancer-associated thrombosis with a low-molecular-weight heparin or direct oral anticoagulant per local guidance.",
+    "Investigate inherited thrombophilia only when results would change management or family screening."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or present with VTE, stroke, myocardial infarction, or obstetric complications.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Anticoagulants prevent clot extension and recurrence but do not dissolve existing clots. They increase bleeding risk and require careful patient selection.",
    "b": [
-    "Deep vein thrombosis – calf pain, swelling, erythema",
-    "Pulmonary embolism – sudden dyspnoea, chest pain, tachycardia",
-    "Arterial thrombosis – limb pain, cyanosis",
-    "Pregnancy loss – recurrent miscarriages"
-   ],
-   "t": [
-    {
-     "a": "CT pulmonary angiogram",
-     "b": "Confirm PE – shows filling defect in pulmonary artery"
-    },
-    {
-     "a": "Ultrasound Doppler",
-     "b": "Detect DVT – non‑compressible vein"
-    }
+    "Unfractionated heparin binds antithrombin to inhibit thrombin and factor Xa; given intravenously or subcutaneously.",
+    "Low-molecular-weight heparin inhibits factor Xa more than thrombin; given subcutaneously once or twice daily.",
+    "Warfarin inhibits vitamin K epoxide reductase, reducing synthesis of factors II, VII, IX, and X.",
+    "Direct oral anticoagulants directly inhibit factor Xa or thrombin with predictable effects and fewer interactions.",
+    "Major adverse effect is bleeding; heparin can cause heparin-induced thrombocytopenia with thrombosis.",
+    "Warfarin interacts with antibiotics, amiodarone, and vitamin K-rich foods; monitor international normalised ratio."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use available tests; when unavailable, rely on clinical judgement and basic labs.",
+   "h": "Complications and red flags",
+   "p": "A hypercoagulable state means the blood clots too easily, which can block veins or arteries and damage organs. It increases the risk of deep vein thrombosis, pulmonary embolism, stroke, heart attack and pregnancy loss.",
    "b": [
-    "CBC – look for thrombocytosis or anemia"
-   ],
-   "t": [
-    {
-     "a": "Coagulation screen (PT, aPTT)",
-     "b": "Baseline – prolonged in inherited factor deficiencies"
-    },
-    {
-     "a": "Fibrinogen level",
-     "b": "Elevated in hypercoagulable states"
-    },
-    {
-     "a": "Antithrombin III assay",
-     "b": "Low in nephrotic syndrome or APS"
-    }
+    "Deep vein thrombosis causes painful leg swelling, warmth and redness, usually in one calf or thigh.",
+    "Pulmonary embolism causes sudden shortness of breath, chest pain and coughing blood; it can be fatal.",
+    "Arterial thrombosis may cause stroke, limb ischaemia or myocardial infarction depending on the vessel blocked.",
+    "Recurrent miscarriage or stillbirth may signal antiphospholipid syndrome or inherited thrombophilia.",
+    "Nephrotic syndrome loses antithrombin and protein S in urine, raising venous thromboembolism risk.",
+    "Cancer and severe infection activate coagulation and can trigger widespread clot formation."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be fatal if untreated.",
+   "h": "Special groups",
+   "p": "Pregnancy raises clotting factors and lowers protein S, increasing clot risk especially after delivery. Breastfeeding, newborns, children, older people and people with kidney, liver or HIV disease need individual risk assessment.",
    "b": [
-    "Massive PE – sudden death",
-    "Arterial embolism – stroke, limb loss",
-    "Catastrophic APS – multi‑organ failure"
-   ],
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Look for right heart strain – indicates severe PE"
-    }
+    "Pregnancy: oestrogen raises factors VII, VIII, X and fibrinogen while protein S falls, increasing venous thromboembolism risk.",
+    "Postpartum period carries the highest risk; immobility after delivery or caesarean section adds to danger.",
+    "Breastfeeding: avoid oestrogen-containing contraception; progestin-only methods are generally safer.",
+    "Newborns and children: inherited thrombophilia may present with unusual site thrombosis or neonatal purpura fulminans.",
+    "Older people: immobility, cancer, hospitalisation and multiple comorbidities sharply increase clot risk.",
+    "Kidney disease: nephrotic syndrome causes urinary loss of antithrombin and protein S, promoting thrombosis.",
+    "Liver disease: reduced clotting factor synthesis can cause bleeding, while portal hypertension raises portal vein thrombosis risk.",
+    "HIV: infection, antiretroviral therapy and associated malignancies increase coagulation activation and clot risk."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, anticoagulate, and monitor for bleeding.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention avoids the first clot through mobilisation, hydration and treating underlying disease. Secondary prevention prevents recurrence with anticoagulation and risk-factor control. Tertiary prevention limits disability after a clot through rehabilitation and long-term monitoring.",
    "b": [
-    "Anticoagulation: low‑molecular‑weight heparin preferred – avoids warfarin interactions"
-   ],
-   "t": [
-    {
-     "a": "LMWH",
-     "b": "First‑line in acute VTE – easy dosing, no monitoring"
-    },
-    {
-     "a": "Warfarin",
-     "b": "Long‑term for inherited thrombophilia – requires INR monitoring"
-    },
-    {
-     "a": "Fondaparinux",
-     "b": "Alternative if LMWH contraindicated – no anti‑Xa monitoring"
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular review, lifestyle advice, and prophylaxis in high‑risk situations.",
-   "b": [
-    "Avoid prolonged immobility – use compression stockings"
-   ],
-   "t": [
-    {
-     "a": "Pregnancy anticoagulation plan",
-     "b": "LMWH throughout pregnancy and postpartum"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic thrombosis but are not pro‑coagulant.",
-   "b": [
-    "Deep vein thrombosis vs. cellulitis – look for tenderness, warmth, and Doppler"
-   ],
-   "t": [
-    {
-     "a": "DVT vs. cellulitis",
-     "b": "DVT – non‑compressible vein, no skin warmth; cellulitis – warmth, erythema"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some tests may be falsely normal or abnormal in low‑resource settings.",
-   "b": [
-    "D-dimer may be normal in chronic thrombosis or pregnancy"
-   ],
-   "t": [
-    {
-     "a": "D-dimer in pregnancy",
-     "b": "Elevated physiologically – cannot rule out PE"
-    }
+    "Primary prevention: early mobilisation after surgery, adequate hydration and compression stockings in high-risk inpatients.",
+    "Secondary prevention: long-term anticoagulation after unprovoked venous thromboembolism or recurrent events.",
+    "Tertiary prevention: compression therapy after deep vein thrombosis to reduce post-thrombotic syndrome.",
+    "Vaccination: no vaccine prevents hypercoagulable states; prevent infections that trigger clotting.",
+    "Screening: test selected patients with unexplained or recurrent thrombosis for inherited or acquired thrombophilia.",
+    "Public health: reduce smoking, treat obesity, control hypertension and ensure hospital thromboprophylaxis policies.",
+    "Follow-up: monitor anticoagulation intensity, watch for bleeding and reassess need for continued therapy.",
+    "Prognosis depends on cause, clot site, recurrence and compliance with prevention and treatment."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden chest pain with breathlessness",
-  "Unexplained limb swelling",
-  "Sudden loss of consciousness or focal neurological deficit"
+  "New leg swelling or pain with redness",
+  "Sudden shortness of breath or chest pain",
+  "Coughing blood or severe headache",
+  "Unexplained bleeding or bruising",
+  "Severe abdominal pain"
  ],
  "faq": [
   {
-   "q": "Why is LMWH preferred over warfarin in acute VTE?",
-   "a": "LMWH has predictable pharmacokinetics, no dietary restrictions, and lower bleeding risk in the first weeks."
+   "q": "What is a hypercoagulable state?",
+   "a": "An imbalance favouring clot formation seen in infections, malignancy, pregnancy and inherited defects."
   },
   {
-   "q": "What is the role of antithrombin III in nephrotic syndrome?",
-   "a": "Urinary loss of antithrombin III reduces anticoagulant activity, favouring clot formation."
+   "q": "How does pregnancy cause a hypercoagulable state?",
+   "a": "Pregnancy raises clotting factor production and lowers protein S, increasing venous thromboembolism risk."
   },
   {
-   "q": "Can herbal remedies cause hypercoagulability?",
-   "a": "Yes, some herbs contain high vitamin K or other pro‑coagulant substances that can tip the balance."
+   "q": "What inherited defects cause hypercoagulability?",
+   "a": "Deficiencies of antithrombin III, protein C, or protein S; Factor V Leiden; prothrombin gene mutation."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman with recurrent miscarriages presents with a new calf pain – what is the first investigation and why? — Ultrasound Doppler to confirm DVT; rule out underlying thrombophilia with protein C/S, antithrombin, and factor V Leiden.",
-  "A patient on warfarin develops a sudden headache and vision loss – what is the likely complication and immediate management? — Intracranial haemorrhage; stop warfarin, give vitamin K and reverse with PCC.",
-  "A 45‑year‑old man with HIV on ART presents with sudden dyspnoea – what is the differential and first test? — Pulmonary embolism; CT pulmonary angiogram or V/Q scan if CT unavailable.",
-  "An elderly patient with nephrotic syndrome develops a limb swelling – what is the pathophysiology and treatment? — Loss of antithrombin III leads to hypercoagulability; treat with LMWH and manage nephrotic syndrome.",
-  "A pregnant woman on LMWH develops a rash and bruising – what is the concern and how to address it? — Possible heparin‑induced thrombocytopenia; check platelet count, stop LMWH, switch to argatroban.",
-  "A child with sickle cell disease has a sudden chest pain – what is the likely event and how to confirm? — Pulmonary embolism; confirm with CT pulmonary angiogram or V/Q scan if CT not available."
+  "What is the most common inherited cause of a hypercoagulable state — ? Factor V Leiden and prothrombin gene mutation are the most common inherited causes.",
+  "Why is warfarin avoided in pregnancy — ? Warfarin crosses the placenta and causes fetal warfarin syndrome; heparin is used instead.",
+  "What sign indicates deep vein thrombosis — ? Unilateral leg swelling and pain with dorsiflexion of the foot (Homans sign).",
+  "Why is antithrombin III level low in nephrotic syndrome — ? Urinary loss of antithrombin III explains the hypercoagulable state.",
+  "What is the clinical suspicion for a hypercoagulable state — ? Unexplained venous thromboembolism, recurrent miscarriage, pregnancy loss, or arterial thrombosis.",
+  "Which score is used to assess clinical probability of deep vein thrombosis — ? The Wells score assesses clinical probability of deep vein thrombosis.",
+  "What distinguishes a Stage 1 from Stage 2 hypercoagulable state — ? Stage 1 is isolated VTE; Stage 2 is recurrent VTE or an arterial event.",
+  "Why does high altitude increase thrombosis risk — ? High altitude reduces fibrinolysis and increases clotting factor activity.",
+  "What is the role of fibrinolysis in a hypercoagulable state — ? Fibrinolysis is reduced, favouring clot formation and raising thrombosis risk.",
+  "How does antiphospholipid syndrome present — ? Recurrent thrombosis and recurrent pregnancy loss with positive antiphospholipid antibodies.",
+  "What is the first-line imaging for suspected pulmonary embolism — ? Computed tomography pulmonary angiography is the first-line imaging for suspected pulmonary embolism."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old woman presents with her third episode of unprovoked deep vein thrombosis. She has a history of two first-trimester miscarriages. Which inherited deficiency is most strongly associated with this clinical picture?",
+   "o": [
+    "Protein C deficiency",
+    "Protein S deficiency",
+    "Antithrombin III deficiency",
+    "Factor V Leiden mutation",
+    "Prothrombin G20210A mutation"
+   ],
+   "a": 4,
+   "e": "Prothrombin G20210A is the most common inherited thrombophilia and classically presents with recurrent venous thromboembolism. Protein S deficiency classically associates with both VTE and pregnancy loss, but Prothrombin mutation has higher population frequency for VTE recurrence."
+  },
+  {
+   "q": "A 28-year-old man with nephrotic syndrome presents with acute shortness of breath. Which laboratory finding best explains his hypercoagulable state?",
+   "o": [
+    "Decreased antithrombin III",
+    "Increased protein C",
+    "Decreased fibrinogen",
+    "Increased antithrombin III",
+    "Decreased protein S"
+   ],
+   "a": 0,
+   "e": "Nephrotic syndrome causes urinary loss of antithrombin III and protein S, leading to a hypercoagulable state. Protein C is not primarily lost in urine; fibrinogen typically increases in nephrotic syndrome."
+  },
+  {
+   "q": "A 24-year-old woman at 34 weeks gestation is found to have a platelet count of 85 × 10⁹/L. Which condition should be considered first?",
+   "o": [
+    "Immune thrombocytopenia",
+    "HELLP syndrome",
+    "Disseminated intravascular coagulation",
+    "Essential thrombocythemia",
+    "Pregnancy-related thrombocytopenia"
+   ],
+   "a": 1,
+   "e": "HELLP syndrome (Hemolysis, Elevated Liver enzymes, Low Platelets) is a severe pregnancy complication with thrombocytopenia. ITP is usually gestational but HELLP requires urgent delivery. DIC typically has schistocytes and coagulopathy."
+  },
+  {
+   "q": "A 60-year-old man found unconscious has a Glasgow Coma Scale of 8. Non-contrast head CT shows a large right-sided acute subdural haematoma. Which hypercoagulable screen is most appropriate initially?",
+   "o": [
+    "Antithrombin III activity",
+    "Lupus anticoagulant",
+    "Factor V Leiden PCR",
+    "Prothrombin gene mutation",
+    "D-dimer only"
+   ],
+   "a": 1,
+   "e": "Lupus anticoagulant is an acquired antiphospholipid antibody associated with arterial and venous thrombosis and obstetric morbidity. It is part of the antiphospholipid syndrome screen. Subdural haematoma in an elderly patient warrants screening for antiphospholipid syndrome."
+  },
+  {
+   "q": "A 25-year-old woman with a history of three unexplained second-trimester miscarriages is found to have a prolonged activated partial thromboplastin time that does not correct with mixing. Which test confirms the diagnosis?",
+   "o": [
+    "Anticardiolipin antibody IgG",
+    "Beta-2 glycoprotein I antibody IgM",
+    "Lupus anticoagulant by dilute Russell's viper venom time",
+    "Protein C activity",
+    "Thrombin time"
+   ],
+   "a": 2,
+   "e": "A prolonged aPTT that does not correct on mixing suggests a lupus anticoagulant. The dilute Russell's viper venom time (dRVVT) is the functional test to confirm LA. Anticardiolipin and anti-beta2GP1 antibodies are part of the same antiphospholipid syndrome workup but do not explain a non-correcting aPTT."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 20 weeks has unilateral left calf swelling and pain. Which management is most appropriate?",
+   "o": [
+    "Start unfractionated heparin and continue for six weeks postpartum",
+    "Start low molecular weight heparin and continue for six weeks postpartum",
+    "Start warfarin immediately and continue for six weeks postpartum",
+    "Start aspirin only and stop after delivery",
+    "Observe without treatment and reassess after delivery"
+   ],
+   "a": 1,
+   "e": "Low molecular weight heparin is preferred in pregnancy because it does not cross the placenta and has a predictable anticoagulant effect; treatment should continue for at least six weeks postpartum. Warfarin is teratogenic, aspirin alone is insufficient for acute venous thrombosis, and observation risks pulmonary embolism."
+  },
+  {
+   "q": "A patient with nephrotic syndrome develops acute dyspnoea and pleuritic chest pain. Which complication of the hypercoagulable state is most likely?",
+   "o": [
+    "Pulmonary embolism from deep vein thrombosis",
+    "Spontaneous pneumothorax from pleural rupture",
+    "Acute left ventricular failure from fluid overload",
+    "Pleural effusion from hypoalbuminemia",
+    "Pneumonia from impaired immunity"
+   ],
+   "a": 0,
+   "e": "Urinary loss of antithrombin III and protein C and S creates a hypercoagulable state, predisposing to deep vein thrombosis and pulmonary embolism. Pleural effusion and pulmonary edema may occur but do not explain acute pleuritic pain and dyspnoea as directly as embolism."
+  },
+  {
+   "q": "A 34-year-old woman has had three consecutive first-trimester miscarriages. Which condition should be suspected?",
+   "o": [
+    "Antiphospholipid syndrome",
+    "Iron deficiency anemia",
+    "Uterine fibroids",
+    "Cervical incompetence",
+    "Endometriosis"
+   ],
+   "a": 0,
+   "e": "Recurrent early pregnancy loss is a recognized feature of antiphospholipid syndrome, an acquired hypercoagulable state causing placental thrombosis. Fibroids and cervical incompetence more often cause second-trimester loss, while anemia and endometriosis are not primary hypercoagulable causes."
+  },
+  {
+   "q": "A patient with a mechanical heart valve needs long-term anticoagulation. Which drug is preferred?",
+   "o": [
+    "Warfarin",
+    "Low molecular weight heparin",
+    "Aspirin",
+    "Clopidogrel",
+    "Direct oral anticoagulant"
+   ],
+   "a": 0,
+   "e": "Warfarin is the standard long-term anticoagulant for mechanical heart valves because direct oral anticoagulants are not recommended in this setting. Heparins are parenteral and less practical long term, while antiplatelet agents alone do not provide adequate valve thrombosis prophylaxis."
+  },
+  {
+   "q": "A patient develops painful purple skin lesions on day three of warfarin therapy. What is the likely cause?",
+   "o": [
+    "Protein C deficiency causing transient hypercoagulability",
+    "Vitamin K excess reversing anticoagulation",
+    "Allergic reaction to warfarin",
+    "Heparin-induced thrombocytopenia",
+    "Disseminated intravascular coagulation"
+   ],
+   "a": 0,
+   "e": "Warfarin-induced skin necrosis occurs in protein C deficiency because protein C levels fall before procoagulant factors, creating a transient hypercoagulable state. Heparin-induced thrombocytopenia requires heparin exposure, and allergy does not typically produce necrotic lesions."
+  },
+  {
+   "q": "A patient with unprovoked deep vein thrombosis has a strong family history of early thrombosis. Which test is most appropriate after anticoagulation?",
+   "o": [
+    "Thrombophilia screening",
+    "D-dimer measurement",
+    "Genetic testing for factor V Leiden only",
+    "Prothrombin time only",
+    "No further testing"
+   ],
+   "a": 0,
+   "e": "Thrombophilia screening is considered after anticoagulation in selected patients with unprovoked venous thrombosis and a strong family history. D-dimer is nonspecific during anticoagulation, single-gene testing misses other defects, and prothrombin time does not assess thrombophilia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 34-year-old woman has recurrent deep vein thrombosis and two second-trimester miscarriages. Name two clinical features that raise suspicion of antiphospholipid syndrome.",
+   "marks": 5,
+   "answer": "Recurrent venous thromboembolism. Recurrent pregnancy loss, especially second-trimester miscarriage. Unexplained arterial thrombosis at a young age. Thrombocytopenia may also occur."
+  },
+  {
+   "q": "List four acquired causes of a hypercoagulable state commonly seen in East African hospitals.",
+   "marks": 5,
+   "answer": "Malignancy. Nephrotic syndrome causing urinary loss of antithrombin III and protein S. Pregnancy and the postpartum period. Severe infection. Immobility. Central venous catheters."
+  },
+  {
+   "q": "A patient with suspected pulmonary embolism has calf pain and swelling. Which examination finding supports deep vein thrombosis?",
+   "marks": 5,
+   "answer": "Unilateral calf swelling with tenderness. The affected calf is often warmer than the other side. Homans sign is pain on dorsiflexion of the foot but is unreliable and should not be used alone."
+  },
+  {
+   "q": "Name two non-invasive tests used to investigate suspected deep vein thrombosis.",
+   "marks": 5,
+   "answer": "Compression ultrasonography of the deep veins. D-dimer blood test to help exclude thrombosis when clinical probability is low."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management and complications of a hypercoagulable state.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Acquired causes include malignancy, pregnancy and postpartum state, nephrotic syndrome with urinary loss of antithrombin III and protein S, severe infection, immobility, central venous catheters and antiphospholipid syndrome. Inherited causes include factor V Leiden, prothrombin gene mutation and deficiencies of protein C, protein S or antithrombin III. **Mechanism (5 marks)** Fibrinogen and factors VII, VIII and X rise while antithrombin III and protein S fall. Fibrinolysis is reduced. The balance shifts toward clot formation. In pregnancy estrogen increases clotting factor production and lowers protein S, protecting against postpartum bleeding but raising venous thromboembolism risk. **Features (5 marks)** Deep vein thrombosis causes unilateral limb swelling, pain, warmth and tenderness. Pulmonary embolism causes sudden breathlessness, chest pain, cough, haemoptysis and sometimes collapse. Arterial thrombosis may cause sudden limb ischaemia or stroke. Recurrent miscarriage suggests antiphospholipid syndrome. **Investigations (5 marks)** Compression ultrasound for suspected deep vein thrombosis. CT pulmonary angiography or ventilation-perfusion scanning for pulmonary embolism. D-dimer helps exclude thrombosis when clinical probability is low. Specific thrombophilia testing is done after acute treatment and when results will change management. **Management (10 marks)** Anticoagulation is the main treatment. Treat the underlying cause, stop provoking factors and mobilise when safe. Use compression stockings where appropriate. Avoid estrogen-containing contraception in high-risk patients. Long-term anticoagulation may be needed for recurrent or unprovoked events. **Complications (5 marks)** Recurrent venous thromboembolism. Pulmonary embolism and death. Post-thrombotic syndrome with chronic pain, swelling and skin changes. Chronic thromboembolic pulmonary hypertension. Pregnancy loss and arterial events."
+  }
  ],
  "related": [
-  "Venous Thromboembolism",
-  "Antiphospholipid Syndrome",
-  "Nephrotic Syndrome",
-  "Pregnancy‑related Thrombosis",
-  "Sickle Cell Disease",
-  "Inherited Thrombophilia",
-  "Anticoagulant Therapy",
-  "Low‑Resource Diagnostics"
+  "Venous thromboembolism",
+  "Deep vein thrombosis",
+  "Pulmonary embolism",
+  "Antiphospholipid syndrome",
+  "Nephrotic syndrome",
+  "Inherited thrombophilia",
+  "Pregnancy-related coagulation changes",
+  "Malignancy-associated hypercoagulability"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

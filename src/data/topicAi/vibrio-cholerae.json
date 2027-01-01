@@ -1,125 +1,467 @@
 {
  "medical": true,
+ "clinicalScope": "Acute secretory diarrhoea caused by toxigenic Vibrio cholerae in patients of all ages in East African low-resource settings.",
+ "title": "Vibrio cholerae and cholera",
  "subject": "Microbiology & immunology",
- "summary": "Vibrio cholerae is a gram‑negative, curved rod that thrives in brackish water and causes profuse, rice‑water diarrhea via cholera toxin. Prompt rehydration saves lives.",
+ "summary": "Cholera causes sudden, profuse watery diarrhoea, often described as rice-water stools, from contaminated water or food. Technically it is an acute secretory diarrhoeal illness caused by toxigenic Vibrio cholerae producing cholera toxin in the small intestine.",
  "aka": [
-  "V. cholerae",
-  "cholera bacillus"
+  "Cholera",
+  "Asiatic cholera",
+  "Epidemic cholera"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Toxigenic Vibrio cholerae serogroup O1 or O139"
+  },
+  {
+   "a": "Spread",
+   "b": "Faecal-oral via contaminated water or food"
+  },
+  {
+   "a": "Key test",
+   "b": "Stool culture on alkaline media; rapid dipstick if available"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Prompt oral or intravenous rehydration; doxycycline for severe cases"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Vibrio cholerae is a motile, facultative anaerobe found in coastal and freshwater environments. It produces cholera toxin, a potent activator of intestinal cAMP, leading to massive fluid loss.",
+   "h": "Definition and classification",
+   "p": "Cholera is an acute secretory diarrhoeal disease caused by toxigenic Vibrio cholerae. It is classified by serogroup and biotype.",
    "b": [
-    "Gram‑negative, comma‑shaped rod",
-    "Oxidase‑positive, grows on alkaline media",
-    "Serogroups O1 and O139 cause epidemic disease"
+    "Caused by Vibrio cholerae, a gram-negative curved rod with a single polar flagellum.",
+    "Only toxigenic strains of serogroup O1 and O139 cause epidemic cholera.",
+    "Serogroup O1 has classical and El Tor biotypes; El Tor causes most current outbreaks.",
+    "Non-O1 and non-O139 strains can cause mild diarrhoea but not epidemic cholera.",
+    "Cholera is an acute watery diarrhoea, distinct from dysentery which contains blood and mucus.",
+    "Infection may be asymptomatic or range from mild diarrhoea to fatal dehydration within hours."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The organism’s flagella enable rapid movement in water; its toxin is encoded by a lysogenic bacteriophage (CTXφ).",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Cholera spreads through faecal contamination of water and food, especially where sanitation is poor. Outbreaks are common in Kenya and East Africa during rainy seasons and displacement.",
    "b": [
-    "Flagellated, polar flagellum",
-    "Cholera toxin (CT) = AB5 exotoxin",
-    "Acid‑labile; high inoculum needed unless stomach acid is reduced"
+    "Transmission is faecal-oral through contaminated drinking water, seafood, or food handled by infected people.",
+    "Risk is highest in crowded settings with unsafe water, poor latrines, and limited handwashing.",
+    "Low gastric acid from antacids, malnutrition, or young age lowers the infectious dose needed.",
+    "Blood group O is associated with more severe cholera.",
+    "Kenya and East Africa experience seasonal outbreaks linked to rains, floods, and population movement.",
+    "Person-to-person spread is uncommon but can occur in households with poor hygiene."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Infection follows ingestion of contaminated water or seafood. The bacteria colonize the small‑intestine epithelium, secrete CT, and are shed in large numbers in stool.",
+   "h": "Cause: the organism and its structure",
+   "p": "Vibrio cholerae is a motile, facultatively anaerobic gram-negative bacterium. Its cholera toxin drives disease.",
    "b": [
-    "Fecal‑oral route via contaminated water",
-    "Seafood (raw oysters) can concentrate organisms",
-    "Human carriers can spread disease during outbreaks"
+    "Gram-negative, comma-shaped or curved rod with a single polar flagellum for motility.",
+    "Facultative anaerobe that grows on alkaline media and is oxidase positive.",
+    "Cholera toxin is an AB5 exotoxin: A subunit activates cells, B subunit binds GM1 ganglioside receptors.",
+    "Toxigenic strains carry ctx genes, often introduced by a bacteriophage.",
+    "O1 and O139 serogroups produce the toxin needed for epidemic cholera.",
+    "The organism survives in brackish water and can associate with zooplankton."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Cholera presents with sudden onset watery diarrhea, vomiting, and dehydration; fever is usually absent. Severity is graded by dehydration and shock.",
+   "h": "Pathogenesis: how it develops",
+   "p": "After ingestion, bacteria survive stomach acid, colonise the small intestine, and release cholera toxin. Toxin triggers massive chloride and water secretion into the bowel lumen.",
    "b": [
-    "Profuse “rice‑water” stools (>1 L/h)",
-    "Mild: <5 % body weight loss; Moderate: 5‑10 %; Severe: >10 % or shock",
-    "Complications: hypovolemic shock, renal failure, death"
+    "Ingested organisms pass through the stomach; acid suppression or high inoculum improves survival.",
+    "Bacteria attach to small intestinal epithelial cells using toxin-coregulated pili.",
+    "Cholera toxin A subunit ADP-ribosylates Gs alpha, locking adenylate cyclase in the active state.",
+    "Intracellular cyclic AMP rises, opening cystic fibrosis transmembrane conductance regulator chloride channels.",
+    "Chloride, sodium, bicarbonate, and water flow into the intestinal lumen, causing profuse watery diarrhoea.",
+    "Massive fluid loss causes dehydration, sunken eyes, reduced skin turgor, weak pulse, and low urine output."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is confirmed by stool culture or rapid antigen test; in low‑resource settings, stool microscopy for motile curved rods can guide therapy.",
+   "h": "Pathology and organ changes",
+   "p": "Cholera toxin binds intestinal receptors, causing massive fluid secretion into the lumen. The small intestine shows grossly pale, collapsed mucosa with fluid accumulation; microscopically, villus atrophy and crypt hyperplasia are seen.",
    "b": [
-    "Stool culture on TCBS agar shows yellow colonies",
-    "Rapid dipstick detects cholera toxin antigen",
-    "PCR for ctxA gene when available"
+    "Small intestine mucosa becomes pale and friable from toxin action",
+    "Villus atrophy and crypt hyperplasia on microscopy",
+    "Massive intraluminal fluid accumulation distends bowel",
+    "Dehydration manifests as sunken eyes and poor skin turgor",
+    "Electrolyte loss causes hypokalemia and metabolic acidosis",
+    "Renal function declines from hypovolemia and tubular injury"
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Symptoms progress from mild gastroenteritis to life-threatening dehydration. The hallmark is profuse, painless, watery \"rice-water\" stool.",
+   "b": [
+    "Onset sudden after incubation of 2 hours to 5 days",
+    "Profuse watery diarrhea described as rice-water stool",
+    "Vomiting occurs in most patients early in illness",
+    "Dehydration signs: thirst, dry mucous membranes, oliguria",
+    "Severity graded by percentage of body weight lost",
+    "Without treatment, mortality exceeds 50% in severe cases"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Travel or residence in endemic areas with poor sanitation is key. Examination focuses on assessing dehydration severity and looking for specific signs.",
+   "b": [
+    "Ask about recent consumption of untreated water or seafood",
+    "History of contact with cholera patients or outbreak areas",
+    "Examine for sunken eyes, dry axillae, and skin pinch lag",
+    "Check for tachycardia and hypotension in severe dehydration",
+    "Listen for bowel sounds; may be hypoactive due to fluid loss",
+    "Palpate abdomen; usually soft with mild distension"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory confirmation uses stool culture, rapid diagnostic tests, or PCR. Interpretation relies on identifying the organism and its toxin profile.",
+   "b": [
+    "Stool culture on selective media grows Vibrio cholerae O1 or O139",
+    "Rapid diagnostic test detects cholera antigen in stool",
+    "Dark-field microscopy shows characteristic vibrio motility",
+    "Blood shows hemoconcentration with elevated hematocrit",
+    "Arterial blood gas reveals metabolic acidosis and low pH",
+    "stool osmotic gap helps differentiate secretory from osmotic diarrhea"
    ],
    "t": [
     {
      "a": "Stool culture",
-     "b": "Identifies V. cholerae and serogroup; confirms diagnosis when positive"
+     "b": "Confirms Vibrio cholerae; growth on TCBS agar identifies O1/O139 serogroups"
     },
     {
-     "a": "Rapid antigen test",
-     "b": "Provides bedside confirmation; useful when culture unavailable"
+     "a": "Rapid diagnostic test",
+     "b": "Detects cholera antigen; useful where culture labs unavailable"
     },
     {
-     "a": "Stool microscopy",
-     "b": "Detects motile curved bacilli; supportive evidence if labs limited"
+     "a": "Blood smear",
+     "b": "May show gram-negative curved rods in acute phase"
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Rehydration is the cornerstone; antibiotics shorten illness and reduce transmission. Public health measures focus on safe water, sanitation, and oral cholera vaccine.",
+   "h": "Differential diagnosis",
+   "p": "Profuse watery diarrhoea means frequent loose stools without blood. In cholera, rapid fluid loss can cause shock within hours.",
    "b": [
-    "Oral rehydration solution (ORS) first line",
-    "IV Ringer’s lactate for severe dehydration",
-    "Doxycycline or azithromycin for adults; erythromycin for children",
-    "Avoid quinolones in areas with high resistance"
+    "Rotavirus: watery diarrhoea in young children, often with fever and vomiting, usually self-limiting.",
+    "Enterotoxigenic E. coli: watery travellers' diarrhoea, typically milder and without epidemic spread.",
+    "Giardiasis: bloating and foul-smelling stools, not profuse rice-water diarrhoea or rapid dehydration.",
+    "Shigella: diarrhoea with blood and mucus, fever and tenesmus, unlike painless cholera stools.",
+    "Salmonella: fever and abdominal cramps with watery or bloody diarrhoea, not massive fluid loss.",
+    "Non-cholera Vibrio: watery diarrhoea after seafood, usually milder and not epidemic."
+   ],
+   "t": [
+    {
+     "a": "Stool culture on thiosulphate citrate bile salts sucrose agar",
+     "b": "Confirms Vibrio cholerae; yellow sucrose-fermenting colonies support the diagnosis."
+    },
+    {
+     "a": "Rapid dipstick test",
+     "b": "Positive result supports cholera in an outbreak; culture remains definitive."
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points tested: classic stool appearance, dehydration grading, first‑line rehydration, and the role of cholera toxin in cAMP elevation.",
+   "h": "Management, step by step",
+   "p": "The priority is replacing lost fluid and salts quickly. Antibiotics shorten illness but rehydration comes first.",
    "b": [
-    "Rice‑water stool = cholera",
-    "Dehydration >10 % = severe, needs IV fluids",
-    "CTX toxin acts on Gs protein → ↑cAMP"
+    "Assess mental state, pulse, skin turgor and urine output to classify dehydration as none, some or severe.",
+    "Start oral rehydration solution immediately if the patient can drink and has some dehydration.",
+    "Give intravenous Ringer's lactate or normal saline rapidly for severe dehydration or shock.",
+    "Switch to oral rehydration once vomiting stops and the patient can drink, continuing until diarrhoea ends.",
+    "Give zinc to children under five to reduce diarrhoea duration and amount.",
+    "Isolate stool and vomit, wash hands with soap and chlorinate water to stop spread."
+   ],
+   "t": [
+    {
+     "a": "Stool examination for rice-water stools",
+     "b": "Supports cholera clinically; confirm with culture or dipstick."
+    },
+    {
+     "a": "Urine output and capillary refill",
+     "b": "Guide whether rehydration is adequate or needs escalation."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Doxycycline stops bacterial protein production. Zinc supports intestinal repair and immune function in children.",
+   "b": [
+    "Doxycycline: binds the 30S ribosomal subunit and blocks protein synthesis; well absorbed orally, mainly eliminated unchanged in bile and faeces, half-life about 18 to 22 hours.",
+    "Photosensitivity, oesophageal irritation and tooth discolouration in young children; avoid in pregnancy and children under eight.",
+    "Avoid with antacids, calcium, iron or dairy because they reduce absorption; monitor liver enzymes and signs of photosensitivity.",
+    "Zinc: essential trace element needed for enzyme activity, immune defence and intestinal mucosal repair; absorbed in the small intestine and eliminated mainly in faeces.",
+    "Generally safe; high doses may cause nausea, vomiting or a metallic taste.",
+    "Avoid in severe kidney failure unless supervised; monitor for copper deficiency with prolonged use."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Untreated cholera can kill through dehydration and shock within hours. Seek urgent care for warning signs.",
+   "b": [
+    "Severe dehydration causes low blood pressure, fast weak pulse, cold limbs and reduced consciousness.",
+    "Acute kidney injury develops when poor blood flow reduces urine output.",
+    "Electrolyte disturbances, especially low potassium, can cause weakness and abnormal heart rhythms.",
+    "Hypovolaemic shock is a medical emergency needing immediate intravenous fluids.",
+    "Red flags: lethargy, sunken eyes, absent tears, very little urine, cold clammy skin and rapid breathing.",
+    "Pregnant women, malnourished children and people with low stomach acid are at higher risk of severe disease."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Cholera disproportionately affects populations with limited access to clean water and sanitation. Clinical management must adapt to the physiological and epidemiological realities of each group.",
+   "b": [
+    "Pregnancy: Severe dehydration poses high fetal risk; prioritize rapid rehydration and obstetric review.",
+    "Breastfeeding: Continue breastfeeding during rehydration; cholera toxin does not pass significantly into breast milk.",
+    "Newborns and children: Use age-appropriate oral rehydration solution; zinc supplementation reduces duration and severity.",
+    "Older people: Reduced thirst sensation and comorbidities increase dehydration risk; monitor vitals closely for shock.",
+    "Kidney disease: Acute kidney injury is common; adjust fluid composition and volume based on urine output and electrolytes.",
+    "Liver disease: Malnutrition and ascites worsen outcomes; prioritize volume expansion and treat precipitating factors.",
+    "HIV: Immunosuppression may prolong shedding; standard rehydration applies, but address ART adherence."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Interrupting transmission requires water, sanitation, and hygiene measures combined with targeted vaccination in at-risk settings.",
+   "b": [
+    "Primary: Ensure safe water sources, proper excreta disposal, and handwashing with soap at all times.",
+    "Secondary: Early case detection, prompt rehydration, and isolation of cases to prevent household spread.",
+    "Tertiary: Health education on safe food handling; cholera vaccine for travelers and outbreak responders.",
+    "Vaccination: Oral killed whole-cell vaccines (WC-rBS) provide short-term protection; recommended for endemic areas and outbreaks.",
+    "Screening: Not routine; surveillance based on acute watery diarrhea clusters and rapid diagnostic testing.",
+    "Public health: Coordinate with local authorities for water chlorination, sanitation improvements, and community mobilization."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe dehydration (dry mucous membranes, sunken eyes, rapid pulse, low blood pressure)",
-  "Shock or altered mental status",
-  "Persistent vomiting preventing oral intake"
+  "Passing many watery stools in a short time",
+  "Vomiting that prevents drinking",
+  "Very dry mouth and tongue",
+  "Sunken eyes",
+  "Rapid weak pulse",
+  "Cold hands and feet",
+  "Reduced urine output"
  ],
  "faq": [
   {
-   "q": "Why is fever usually absent in cholera?",
-   "a": "The toxin causes secretory diarrhea without triggering a systemic inflammatory response."
+   "q": "What causes cholera?",
+   "a": "Toxigenic Vibrio cholerae, usually serogroup O1 or O139, spread through contaminated water or food."
   },
   {
-   "q": "Can cholera be transmitted person‑to‑person?",
-   "a": "Direct transmission is rare; spread occurs mainly via contaminated water or food."
+   "q": "What does the stool look like?",
+   "a": "Profuse watery diarrhoea often described as rice-water stools."
   },
   {
-   "q": "When are antibiotics indicated?",
-   "a": "In moderate to severe disease, or during outbreaks to reduce transmission; they do not replace rehydration."
+   "q": "How is cholera treated?",
+   "a": "Rapid replacement of fluids and electrolytes, usually oral rehydration solution, with intravenous fluids for severe dehydration; antibiotics for selected patients."
   }
  ],
  "exam": [
-  "Describe the pathophysiology of cholera toxin and its effect on intestinal secretion.",
-  "List the steps in assessing dehydration severity in a cholera patient.",
-  "Explain why oral rehydration is preferred over IV fluids in mild to moderate cholera."
+  "How is Vibrio cholerae identified in the laboratory? — Gram-negative curved rod, oxidase positive, grows on alkaline media, serogroup O1 or O139.",
+  "What is the mechanism of cholera toxin? — AB5 exotoxin binds intestinal cells and increases cyclic AMP, causing chloride and water secretion into the bowel lumen.",
+  "Why is oral rehydration solution effective? — It uses sodium-glucose co-transport in the intestine to absorb water and electrolytes despite ongoing secretion.",
+  "When are intravenous fluids indicated? — Severe dehydration, shock, or inability to drink due to vomiting.",
+  "Which antibiotics are used for cholera? — Doxycycline, azithromycin, or tetracycline according to local resistance patterns; not a substitute for rehydration.",
+  "Why is antimotility medication avoided? — It can prolong infection and increase complications.",
+  "How is cholera transmitted? — Faecal-oral route through contaminated water or food, sometimes seafood.",
+  "What distinguishes epidemic cholera from other watery diarrhoea? — Sudden onset of profuse rice-water diarrhoea and rapid dehydration in an outbreak setting.",
+  "What are the danger signs of dehydration? — Sunken eyes, very dry mouth, reduced skin turgor, rapid weak pulse, cold extremities, low urine output, lethargy.",
+  "How can cholera be prevented? — Safe water, sanitation, hand hygiene, safe food, and oral cholera vaccine in high-risk areas."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient in an East African hospital develops profuse watery diarrhoea with rice-water stools after drinking untreated river water. Which organism is most likely?",
+   "o": [
+    "Vibrio cholerae",
+    "Shigella sonnei",
+    "Salmonella typhi",
+    "Campylobacter jejuni",
+    "Entamoeba histolytica"
+   ],
+   "a": 0,
+   "e": "Vibrio cholerae causes profuse watery diarrhoea via cholera toxin after contaminated water exposure. Shigella causes dysentery with blood and mucus. Salmonella typhi causes enteric fever. Campylobacter causes inflammatory diarrhoea. Entamoeba causes bloody diarrhoea."
+  },
+  {
+   "q": "Which laboratory feature best identifies Vibrio cholerae?",
+   "o": [
+    "Oxidase-positive curved gram-negative rod",
+    "Oxidase-negative gram-positive cocci",
+    "Acid-fast bacillus",
+    "Non-lactose fermenting gram-negative rod",
+    "Beta-haemolytic gram-positive cocci"
+   ],
+   "a": 0,
+   "e": "Vibrio cholerae is an oxidase-positive curved gram-negative rod. The other options describe different organisms and do not match cholera."
+  },
+  {
+   "q": "A stool sample from a patient with acute watery diarrhoea is cultured on alkaline selective medium and grows oxidase-positive curved rods. Which serogroups cause epidemic cholera?",
+   "o": [
+    "O1 and O139",
+    "O157 and O104",
+    "B and C",
+    "A and D",
+    "Non-O1 only"
+   ],
+   "a": 0,
+   "e": "Epidemic cholera is caused by toxigenic Vibrio cholerae serogroups O1 and O139. The other serogroups or types are not associated with epidemic cholera."
+  },
+  {
+   "q": "Which mechanism explains the profuse watery diarrhoea in cholera?",
+   "o": [
+    "Cholera toxin activates adenylate cyclase, increasing intestinal cyclic AMP and chloride secretion",
+    "Cholera toxin invades colonic mucosa and causes ulceration",
+    "Cholera toxin produces a neurotoxin that paralyses the bowel",
+    "Cholera toxin causes haemolysis of red blood cells",
+    "Cholera toxin directly destroys small intestinal villi"
+   ],
+   "a": 0,
+   "e": "Cholera toxin is an AB5 exotoxin that increases cyclic AMP in intestinal cells, causing chloride and water secretion into the lumen. It does not invade mucosa, paralyse bowel, haemolyse cells, or destroy villi."
+  },
+  {
+   "q": "A patient with severe cholera has sunken eyes, very dry mucous membranes, and a weak rapid pulse. What does this clinical picture indicate?",
+   "o": [
+    "Severe dehydration requiring urgent rehydration",
+    "Mild dehydration manageable with oral fluids only",
+    "Hypernatraemia without fluid loss",
+    "Gastrointestinal bleeding",
+    "Acute kidney injury from sepsis"
+   ],
+   "a": 0,
+   "e": "Sunken eyes, dry mucous membranes, and weak rapid pulse indicate severe dehydration from cholera fluid loss. This requires urgent rehydration. It is not primarily bleeding, hypernatraemia alone, or sepsis-induced kidney injury."
+  },
+  {
+   "q": "Which factor lowers the infectious dose of Vibrio cholerae?",
+   "o": [
+    "Reduced gastric acidity",
+    "High gastric acidity",
+    "Recent antibiotic use",
+    "Vaccination against typhoid",
+    "High-fibre diet"
+   ],
+   "a": 0,
+   "e": "Vibrio cholerae is acid-labile and usually needs a high inoculum, but reduced gastric acidity lowers the number of organisms needed to cause infection. The other options do not reliably lower the infectious dose."
+  },
+  {
+   "q": "A 35-year-old patient from a rural East African village presents with acute watery diarrhea and rapid dehydration. Which clinical sign is most characteristic of cholera?",
+   "o": [
+    "High fever and rigors",
+    "Painless watery diarrhea with rice-water stools",
+    "Bloody mucoid stools",
+    "Tenesmus and abdominal cramping",
+    "Jaundice and dark urine"
+   ],
+   "a": 1,
+   "e": "The hallmark of cholera is profuse, painless watery diarrhea described as 'rice-water' stools, representing a medical emergency due to rapid fluid loss. Bloody stools suggest invasive pathogens like Shigella or Campylobacter. Tenesmus is typical of inflammatory colitis. Fever is uncommon in pure cholera."
+  },
+  {
+   "q": "In a resource-limited setting, oral rehydration solution (ORS) is the first-line treatment for a patient with severe cholera. What is the recommended initial approach if the patient is unable to drink ORS?",
+   "o": [
+    "Intravenous Ringer's lactate as first-line",
+    "Intravenous normal saline as first-line",
+    "Subcutaneous fluid administration",
+    "Antibiotic therapy alone",
+    "Water alone until vomiting stops"
+   ],
+   "a": 0,
+   "e": "Intravenous Ringer's lactate is the WHO-recommended first-line fluid for severe cholera with shock or severe dehydration, as it corrects both dehydration and acidosis. Normal saline is an alternative but Ringer's lactate is preferred. Antibiotics are adjunctive, not rehydration. Subcutaneous fluids are insufficient for severe dehydration."
+  },
+  {
+   "q": "A patient with cholera is started on doxycycline. What is the primary purpose of antibiotic treatment in cholera?",
+   "o": [
+    "To rapidly stop diarrhea and shorten illness duration",
+    "To prevent transmission to household contacts only",
+    "To replace fluid replacement therapy",
+    "To prevent hypoglycemia",
+    "To treat associated septicemia"
+   ],
+   "a": 0,
+   "e": "A single dose of doxycycline or azithromycin reduces stool volume and duration of Vibrio cholerae excretion by about half, serving as an adjunct to rehydration. Antibiotics do not replace fluid therapy. They are not primarily for prophylaxis of contacts or treatment of septicemia in uncomplicated cases."
+  },
+  {
+   "q": "Which of the following patient groups is at highest risk for severe disease and death from cholera?",
+   "o": [
+    "Healthy young adults",
+    "Pregnant women in third trimester",
+    "Children under 5 years without malnutrition",
+    "People with achlorhydria or blood group O",
+    "Athletes with good nutrition"
+   ],
+   "a": 3,
+   "e": "People with achlorhydria (lack of stomach acid) and those with blood group O are at significantly higher risk of severe cholera and death, as gastric acid normally kills ingested bacteria. Pregnant women are not disproportionately affected compared to other groups. Healthy young adults and well-nourished children generally have better outcomes."
+  },
+  {
+   "q": "During a cholera outbreak in a low-resource hospital, which infection control measure is most critical to prevent nosocomial transmission?",
+   "o": [
+    "N95 respirators for all staff",
+    "Strict hand hygiene with soap and water",
+    "Negative pressure ventilation for all wards",
+    "Routine chest X-rays for admissions",
+    "Isolation in private rooms only"
+   ],
+   "a": 1,
+   "e": "Cholera spreads via the fecal-oral route; rigorous hand washing with soap and water is the cornerstone of preventing nosocomial spread. Alcohol-based rubs are less effective as they do not kill the bacteria as effectively as soap and water. N95 respirants are for airborne diseases. Cholera is not transmitted via airborne route."
+  },
+  {
+   "q": "A patient recovering from cholera presents with persistent watery diarrhea lasting more than 2 weeks. What is the most likely explanation?",
+   "o": [
+    "Inadequate initial rehydration",
+    "Development of post-infectious Irritable Bowel Syndrome",
+    "Chronic carrier state of Vibrio cholerae",
+    "Parasitic co-infection",
+    "Residual cholera toxin effect in gut"
+   ],
+   "a": 4,
+   "e": "Prolonged diarrhea beyond the acute phase is uncommon in cholera and should prompt investigation for other causes such as parasitic infection (e.g., Giardia) or post-infectious mucosal damage. Chronic Vibrio cholerae carriage is rare and typically asymptomatic. Post-infectious IBS is a consideration but requires exclusion of other pathology."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the serogroups of Vibrio cholerae that cause epidemic cholera and state how cholera toxin causes secretory diarrhoea.",
+   "marks": 5,
+   "answer": "Epidemic cholera is caused by serogroups O1 and O139. Cholera toxin is an AB5 exotoxin. Its A subunit ADP-ribosylates Gs alpha in intestinal epithelial cells, raising cyclic AMP. This activates chloride secretion into the lumen and inhibits sodium and chloride absorption. Water follows electrolytes osmotically, producing profuse isotonic watery diarrhoea without mucosal invasion or fever."
+  },
+  {
+   "q": "Describe the clinical features that distinguish cholera from invasive bacterial diarrhoea.",
+   "marks": 5,
+   "answer": "Cholera causes sudden onset profuse painless watery diarrhoea, often described as rice-water stools, with vomiting. There is no blood or mucus in stool and usually no fever. Abdominal pain is minimal. Rapid loss of fluid and electrolytes causes dehydration, sunken eyes, dry mucosa, reduced skin turgor, hypotension and shock. Invasive diarrhoea typically causes fever, abdominal cramps and bloody or mucoid stools."
+  },
+  {
+   "q": "List the key investigations used to confirm cholera in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Collect a fresh stool specimen before antibiotics. Use a cholera rapid dipstick test where available. Perform stool culture on alkaline selective media such as TCBS agar; Vibrio cholerae grows as yellow sucrose-fermenting colonies. Confirm with oxidase test and slide agglutination using O1 or O139 antisera. Dark-field microscopy may show motile comma-shaped rods but is not definitive."
+  },
+  {
+   "q": "Outline the principles of managing a patient with severe cholera in an East African low-resource setting.",
+   "marks": 5,
+   "answer": "Begin immediate rehydration according to dehydration severity. Use intravenous Ringer's lactate or normal saline for shock or severe dehydration, followed by oral rehydration solution as soon as the patient can drink. Continue zinc supplementation in children. Give an appropriate antibiotic to a severely ill patient to reduce stool volume and duration. Monitor urine output, pulse and mental state, and replace ongoing losses with oral rehydration solution."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the microbiology, transmission, clinical features, diagnosis, management and complications of cholera.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Cholera is caused by toxigenic strains of Vibrio cholerae, a gram-negative comma-shaped facultative anaerobic rod with a polar flagellum. It is oxidase-positive and grows on alkaline media. Epidemic disease is associated with serogroups O1 and O139. The organism produces cholera toxin, an AB5 exotoxin that is acid-labile, so a high inoculum is usually required unless gastric acidity is reduced. **Mechanism (4 marks)** Cholera toxin binds GM1 receptors on small intestinal enterocytes. The A subunit ADP-ribosylates Gs alpha, causing sustained adenylate cyclase activation and increased intracellular cyclic AMP. This drives chloride secretion into the intestinal lumen and inhibits sodium and chloride absorption. Water follows electrolytes osmotically, causing profuse isotonic watery diarrhoea. The intestinal mucosa is not invaded, so fever and bloody stool are absent. **Features (4 marks)** Incubation is usually a few hours to five days. Patients develop sudden painless profuse watery diarrhoea, often rice-water in appearance, with vomiting. Fever is minimal or absent. Rapid fluid loss causes dehydration with sunken eyes, dry mouth, reduced skin turgor, weak pulse, hypotension and shock. Severe dehydration can cause renal failure, electrolyte disturbance and death within hours if untreated. **Investigations (4 marks)** Diagnosis is clinical during outbreaks. Confirm by stool culture on alkaline selective media such as TCBS agar, where Vibrio cholerae forms yellow colonies. Use a cholera rapid dipstick where available. Confirm isolates by oxidase testing and slide agglutination with O1 or O139 antisera. Check blood glucose, electrolytes, renal function and haematocrit as resources allow. **Management (4 marks)** Immediate rehydration is life-saving. Use intravenous Ringer's lactate or normal saline for shock or severe dehydration, then switch to oral rehydration solution once the patient can drink. Replace ongoing stool losses with oral rehydration solution. Give an appropriate antibiotic to severely ill patients to reduce stool volume and duration. Provide zinc supplementation to children and continue feeding. **Complications (4 marks)** Complications arise from dehydration and electrolyte loss. These include hypovolaemic shock, acute kidney injury, severe hypokalaemia, hypoglycaemia especially in children, metabolic acidosis and seizures. Untreated cholera has high mortality, but prompt rehydration reduces deaths to below one percent. Pregnant women are at risk of premature labour and fetal loss."
+  }
  ],
  "related": [
+  "Oral rehydration therapy",
+  "Acute watery diarrhoea",
   "Enterotoxigenic Escherichia coli",
-  "Salmonella typhi",
-  "Shigella spp.",
-  "Rotavirus",
+  "Shigella",
+  "Typhoid fever",
+  "Water sanitation and hygiene",
   "Oral cholera vaccine",
-  "Waterborne disease outbreaks"
+  "Septic shock"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

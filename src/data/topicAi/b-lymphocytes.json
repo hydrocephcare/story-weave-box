@@ -1,161 +1,425 @@
 {
  "medical": true,
- "title": "B Lymphocytes",
+ "clinicalScope": "B lymphocyte disorders in immunocompromised patients in low-resource settings",
+ "title": "Pathology of B Cells",
  "subject": "Pathology",
- "summary": "B lymphocytes are key antibody‑producing cells that can become malignant or depleted. Clinicians must recognise infections, autoimmune disease, and therapies that alter B‑cell numbers, and interpret limited tests in low‑resource settings.",
+ "summary": "B lymphocytes are white blood cells that mature into antibody-producing plasma cells. In low-resource settings, their dysfunction causes immunodeficiency, autoimmunity, or lymphoproliferative disorders. Understanding their development and regulation is key to recognizing these conditions.",
  "aka": [
   "B cells",
-  "B‑cell",
-  "CD19+ cells"
+  "B-lymphocytes"
+ ],
+ "glance": [
+  {
+   "a": "Origin",
+   "b": "Bone marrow maturation to plasma cells"
+  },
+  {
+   "a": "Function",
+   "b": "Produce specific antibodies for immunity"
+  },
+  {
+   "a": "Disorder",
+   "b": "Deficiency causes recurrent infections"
+  },
+  {
+   "a": "Marker",
+   "b": "CD20 on surface of B cells"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "B lymphocytes are lymphoid cells that mature in bone marrow and produce antibodies. Diagnosis relies on peripheral blood counts, flow cytometry for CD19/CD20, and immunoglobulin levels.",
+   "h": "Overview and homeostasis",
+   "p": "B lymphocytes develop from hematopoietic stem cells in the bone marrow, undergoing maturation to become naive B cells ready for antigen encounter. Homeostasis depends on balanced production, survival signals, and controlled differentiation into plasma cells or memory cells.",
    "b": [
-    "Normal B‑cell count 0.2–1.5×10^9/L",
-    "CD19+ and CD20+ surface markers"
+    "Arise from hematopoietic stem cells in bone marrow",
+    "Mature into naive B cells expressing surface immunoglobulin",
+    "Require T-cell help for full activation and class switching",
+    "Differentiate into plasma cells that secrete antibodies",
+    "Memory B cells persist for long-term immunity",
+    "Homeost regulated by BLyS and survival factors"
+   ]
+  },
+  {
+   "h": "Normal physiology step by step",
+   "p": "Upon antigen exposure, naive B cells bind the specific antigen via B-cell receptor, internalize it, and present peptides to helper T cells. This interaction provides co-stimulatory signals driving clonal expansion, somatic hypermutation, and affinity maturation in germinal centers.",
+   "b": [
+    "Antigen binding triggers B-cell receptor clustering",
+    "Antigen internalization and MHC-II presentation to T cells",
+    "T-cell help provides CD40L and cytokine signals",
+    "Clonal expansion produces large numbers of identical B cells",
+    "Somatic hypermutation improves antibody affinity",
+    "Germinal center formation yields memory and plasma cells"
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "B-cell activation involves complex signaling cascades initiated by B-cell receptor engagement, co-receptor lowering activation threshold, and cytokine receptor activation. Key pathways include NF-κB for survival, PI3K for metabolism, and MAPK for proliferation decisions.",
+   "b": [
+    "B-cell receptor initiates Src kinase signaling cascades",
+    "NF-κB pathway promotes B-cell survival and proliferation",
+    "PI3K-AKT pathway drives metabolic reprogramming",
+    "MAPK pathway regulates cell cycle entry",
+    "Cytokines like BAFF and IL-4 modulate differentiation",
+    "Class switch recombination changes antibody isotype"
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "B-cell responses are tightly regulated by peripheral tolerance mechanisms, including anergy, deletion, and regulatory B cells. Feedback inhibition occurs via inhibitory receptors like CD22 and SIGLEC-10, while BLyS levels reflect B-cell demand and are targeted in autoimmune therapy.",
+   "b": [
+    "Anergy prevents response to self-antigens without co-stimulation",
+    "Regulatory B cells produce IL-10 to suppress immune responses",
+    "Inhibitory receptors CD22 and SIGLEC-10 dampen activation",
+    "BLyS levels increase in B-cell depletion states",
+    "Autoantibodies form immune complexes that feedback to modulate B cells",
+    "Checkpoint pathways maintain tolerance to self-antigens"
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "B lymphocytes develop in bone marrow, circulate through blood and lymph, and migrate to secondary lymphoid organs where they interact with T cells and antigen-presenting cells to mount humoral immunity, linking cellular and innate immune responses.",
+   "b": [
+    "Bone marrow produces B cells that migrate to lymph nodes and spleen",
+    "Antigen encounter triggers clonal expansion and differentiation into plasma cells",
+    "Plasma cells secrete antibodies that neutralize pathogens in blood and tissues",
+    "Memory B cells provide rapid secondary responses upon re-exposure",
+    "Cytokine signals from T helper cells regulate antibody class switching",
+    "Deficiencies impair humoral immunity and increase susceptibility to encapsulated bacteria"
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal B cell function depends on adequate bone marrow output, intact lymphoid architecture, T cell help, and absence of inhibitory signals; disruption at any step compromises antibody production.",
+   "b": [
+    "Age-related decline reduces naive B cell repertoire diversity",
+    "Nutritional deficiency, especially protein-energy malnutrition, suppresses function",
+    "Immunosuppressive drugs like corticosteroids inhibit proliferation",
+    "Chronic infections such as HIV deplete CD4+ T cell help for B cells",
+    "Autoantibodies can form immune complexes that dysregulate responses",
+    "Radiation or chemotherapy ablates bone marrow B cell precursors"
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathology arises when B cells are depleted, hyperactivated, or transformed; common mechanisms include genetic defects, viral interference, autoimmune destruction, or malignant clonal expansion disrupting normal antibody production.",
+   "b": [
+    "X-linked agammaglobulinemia blocks B cell maturation at pre-B cell stage",
+    "HIV infection depletes helper T cells required for B cell activation",
+    "Systemic lupus erythematosus features autoantibody production against nuclear antigens",
+    "Chronic antigenic stimulation can drive lymphoproliferative disorders",
+    "Malignant transformation yields clonal B cell proliferation in lymphomas",
+    "Drug-induced depletion such as rituximab targets CD20-expressing cells"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients present with infection patterns, autoimmune features, or lymphoproliferative signs depending on whether B cell numbers or function are low, excessive, or clonal; examination may reveal organomegaly or characteristic rashes.",
+   "b": [
+    "Recurrent sinopulmonary infections with encapsulated organisms suggest deficiency",
+    "Poor vaccine response indicates impaired humoral memory formation",
+    "Autoantibody-driven disease may cause immune thrombocytopenia or hemolysis",
+    "Generalized lymphadenopathy or splenomegaly hints at lymphoproliferation",
+    "Skin manifestations such as palpable purpura can signal vasculitis",
+    "Bone pain or lytic lesions may indicate marrow infiltration by malignant B cells"
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "B lymphocytes make antibodies that help the body fight infection. Tests show how many B cells are present and whether they are working properly.",
+   "b": [
+    "Full blood count with differential shows lymphocyte number and proportion in peripheral blood.",
+    "Flow cytometry identifies CD19, CD20 and CD21 surface markers to confirm B-cell lineage.",
+    "Serum immunoglobulin levels measure IgG, IgA and IgM to assess antibody production.",
+    "Vaccine response testing checks antibody titres before and after immunisation to test function.",
+    "Bone marrow aspirate and biopsy reveal B-cell precursors and any abnormal B-cell infiltration."
    ],
    "t": [
     {
-     "a": "Peripheral blood smear",
-     "b": "Look for abnormal morphology such as hairy cells or large blasts; normal cells are small with dense chromatin"
+     "a": "Full blood count",
+     "b": "Answers how many lymphocytes circulate; low count suggests immunodeficiency, high count may suggest lymphoproliferation."
     },
     {
      "a": "Flow cytometry",
-     "b": "Detects CD19, CD20, CD5, CD10; abnormal patterns suggest lymphoma or leukemia"
+     "b": "Answers whether cells are B lymphocytes; CD19 and CD20 positive confirms B-cell origin."
     },
     {
-     "a": "Serum IgG, IgM, IgA",
-     "b": "Low levels indicate hypogammaglobulinaemia; high levels may suggest hyper‑immunoglobulinaemia or monoclonal gammopathy"
+     "a": "Serum immunoglobulins",
+     "b": "Answers antibody production; low IgG, IgA or IgM indicates humoral immunodeficiency."
+    },
+    {
+     "a": "Vaccine antibody titres",
+     "b": "Answers functional B-cell response; failure to rise after vaccination indicates poor function."
+    },
+    {
+     "a": "Bone marrow biopsy",
+     "b": "Answers whether B-cell precursors are normal or replaced by malignant B cells."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging follows WHO for lymphomas and the Rai system for chronic lymphocytic leukaemia. Severity is gauged by organ involvement and cytopenias.",
+   "h": "Clinical applications",
+   "p": "B-cell problems cause recurrent infections, autoimmunity or cancer. Knowing the defect guides urgent treatment and prevents complications.",
    "b": [
-    "Rai stage 0–IV for CLL; higher stages mean more lymphadenopathy and cytopenia"
+    "Recurrent pyogenic infections suggest antibody deficiency from absent or poorly working B cells.",
+    "Autoimmune disease may arise when B cells produce antibodies against the body's own tissues.",
+    "B-cell lymphomas present with painless lymphadenopathy, fever, night sweats or weight loss.",
+    "Rituximab targets CD20 and depletes B cells in lymphoma and some autoimmune diseases.",
+    "Belimumab inhibits BLyS and reduces survival of autoreactive B cells in systemic lupus erythematosus.",
+    "Hypogammaglobulinaemia may require immunoglobulin replacement to prevent severe infections."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, infections (HIV, TB, malaria) and endemic parasitoses (schistosomiasis) drive B‑cell activation or depletion. Genetic immunodeficiencies and drug‑induced hypogammaglobulinaemia are also common.",
+   "h": "Common misconceptions",
+   "p": "Not every low lymphocyte count means B-cell disease, and not every B-cell problem causes cancer.",
    "b": [
-    "HIV infection → B‑cell hyperplasia and dysregulation",
-    "TB or malaria → polyclonal B‑cell activation",
-    "Hereditary hypogammaglobulinaemia → low B‑cell numbers",
-    "Chemotherapy or rituximab → B‑cell depletion"
+    "Low total lymphocytes do not prove B-cell deficiency; T cells and NK cells also contribute to the count.",
+    "Normal immunoglobulin levels do not exclude functional antibody deficiency after vaccination.",
+    "CD20 is absent on plasma cells, so anti-CD20 therapy does not remove existing antibody producers.",
+    "B-cell depletion does not immediately lower antibody levels because existing antibodies persist for weeks.",
+    "All B-cell lymphomas are not the same; Hodgkin and non-Hodgkin lymphoma behave and are treated differently."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may have recurrent infections, lymphadenopathy, splenomegaly, or autoimmune haemolytic anaemia. In malignancy, fatigue, weight loss, night sweats, and bruising are typical.",
+   "h": "Exam approach",
+   "p": "Ask about infections, family history and systemic symptoms. Examine lymph nodes, spleen and liver systematically.",
    "b": [
-    "Recurrent sinopulmonary infections in hypogammaglobulinaemia",
-    "Swollen cervical nodes in lymphoma",
-    "Anemia and thrombocytopenia in CLL"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Limited resources mean reliance on basic counts, smear, and simple serology. When unavailable, clinical judgement and empirical treatment guide care.",
-   "t": [
-    {
-     "a": "CBC with differential",
-     "b": "Low lymphocytes <1.0×10^9/L; high >3.0×10^9/L with atypia"
-    },
-    {
-     "a": "Serum IgG",
-     "b": "Normal 7–16 g/L"
-    },
-    {
-     "a": "Rapid HIV test",
-     "b": "Positive result warrants ART initiation"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Rapidly enlarging nodes, unexplained fever, cytopenias, or organomegaly suggest aggressive lymphoma or leukemia and require urgent referral.",
-   "b": [
-    "Fever >38.5°C with night sweats",
-    "Splenomegaly >5 cm",
-    "Platelets <50×10^9/L"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat underlying infection or malignancy, replace antibodies if deficient, and monitor counts. Avoid drugs that further deplete B cells unless indicated.",
-   "b": [
-    "Antibiotic therapy for bacterial infections",
-    "Antiretroviral therapy for HIV",
-    "Immunoglobulin replacement for hypogammaglobulinaemia"
-   ],
-   "t": [
-    {
-     "a": "Rituximab",
-     "b": "Can cause severe B‑cell loss and hypogammaglobulinaemia"
-    },
-    {
-     "a": "Corticosteroids",
-     "b": "Use cautiously in infections"
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular CBCs, immunoglobulin checks, and infection surveillance. Vaccinate against pneumococcus and influenza where feasible.",
-   "b": [
-    "Monthly CBC for CLL patients"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "T‑cell lymphomas, myelodysplastic syndromes, and reactive hyperplasia can mimic B‑cell disorders.",
-   "b": [
-    "T‑cell lymphoma shows CD3+ cells"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low B‑cell counts may be normal in elderly; high counts can be reactive. Smear artefacts can mimic blasts.",
-   "b": [
-    "Atypical lymphocytes in malaria may be misread as blasts"
+    "Ask about recurrent sinus, ear, chest or gastrointestinal infections and their organisms.",
+    "Check for consanguinity, childhood infections and family history of immunodeficiency or lymphoma.",
+    "Palpate cervical, axillary and inguinal nodes for size, tenderness, fixation and matting.",
+    "Examine for splenomegaly and hepatomegaly in suspected lymphoproliferative disease.",
+    "Look for rash, joint swelling or signs of autoimmune disease in B-cell dysregulation.",
+    "Request immunoglobulin levels and flow cytometry before diagnosing primary immunodeficiency."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Unexplained fever >48h with weight loss",
-  "Rapidly enlarging lymph nodes",
-  "Severe cytopenias (Hb <8 g/dL, platelets <50×10^9/L)",
-  "Signs of organ failure (renal, hepatic)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the most common cause of B‑cell depletion in East Africa?",
-   "a": "HIV infection is the leading cause, often compounded by malnutrition and concurrent infections."
+   "q": "What is the main role of B lymphocytes?",
+   "a": "Produce antibodies for humoral immunity."
   },
   {
-   "q": "How do you differentiate reactive lymphadenitis from lymphoma when flow cytometry is unavailable?",
-   "a": "Look for constitutional symptoms, node size >3 cm, and cytopenias; reactive nodes are usually smaller and lack systemic signs."
+   "q": "What is the clinical significance of low B cell counts?",
+   "a": "Increased susceptibility to encapsulated bacterial infections."
   },
   {
-   "q": "Why is rituximab avoided in active bacterial infections?",
-   "a": "It removes CD20+ B cells, impairing antibody production and increasing infection risk."
+   "q": "How are B cell malignancies typically classified?",
+   "a": "Based on cell maturity and lineage markers."
   }
  ],
  "exam": [
-  "A 32‑year‑old man with HIV presents with fever and night sweats. What is the next best investigation? — CBC with differential and flow cytometry to rule out lymphoma; start ART if not already on it.",
-  "A patient on rituximab develops recurrent sinopulmonary infections. What is the most likely explanation? — B‑cell depletion leading to hypogammaglobulinaemia; consider IVIG replacement.",
-  "A child has low IgG and recurrent otitis media. What is the first step in management? — Initiate immunoglobulin replacement and vaccinate against pneumococcus.",
-  "A 55‑year‑old woman has a 4‑cm cervical node and mild anemia. Which sign suggests lymphoma over reactive hyperplasia? — Presence of night sweats and cytopenia; node >3 cm.",
-  "A patient with CLL shows platelets 30×10^9/L. What complication should you monitor? — Risk of spontaneous bleeding and need for platelet transfusion.",
-  "A 28‑year‑old woman with splenomegaly has a peripheral smear showing large blasts. What is the most likely diagnosis? — Acute lymphoblastic leukaemia; confirm with flow cytometry and cytogenetics."
+  "What is the defining characteristic of Reed-Sternberg cells — multinucleated large cells with prominent nucleoli in a Hodgkin lymphoma context?",
+  "How does chronic lymphocytic leukemia differ from acute lymphoblastic leukemia — indolent B-cell proliferation versus rapid lymphoblast proliferation?",
+  "Why is rituximab avoided in active hepatitis B infection — anti-CD20 therapy can reactivate hepatitis B",
+  "What distinguishes follicular lymphoma from diffuse large B-cell lymphoma — grade of proliferation and architectural pattern",
+  "How does hairy cell leukemia present — splenomegaly, cytopenias, and characteristic 'hairy' cytoplasmic projections",
+  "What is the significance of CD20 expression — target for monoclonal antibody therapy in B-cell malignancies",
+  "Why are B-cell depleted states risky for encapsulated organisms — impaired opsonizing antibody production",
+  "How does immunodeficiency with agammaglobulinemia present — recurrent sinopulmonary infections in early childhood",
+  "What is the role of BLyS in B-cell survival — required for maturation into antibody-producing plasma cells",
+  "How does autoimmune hemolytic anemia relate to B-cell dysregulation — autoantibody production against red cell antigens",
+  "What clinical feature distinguishes post-transplant lymphoproliferative disorder — EBV-driven B-cell proliferation in immunosuppressed hosts"
  ],
- "related": [],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-31",
+ "mcqs": [
+  {
+   "q": "A patient with rheumatoid arthritis starts a biological agent that inhibits B lymphocyte stimulator (BLyS), preventing B-cell survival and maturation into antibody-producing plasma cells. Which agent is this?",
+   "o": [
+    "Rituximab",
+    "Belimumab",
+    "Abatacept",
+    "Tocilizumab",
+    "Infliximab"
+   ],
+   "a": 1,
+   "e": "Belimumab binds BLyS (BAFF), reducing B-cell survival. Rituximab targets CD20 and depletes B cells. Abatacept modulates T-cell co-stimulation. Tocilizumab blocks IL-6 receptor. Infliximab targets TNF-alpha."
+  },
+  {
+   "q": "A patient receives a genetically engineered chimeric monoclonal antibody against CD20 on normal and malignant B lymphocytes, causing B-cell depletion. Which agent is this?",
+   "o": [
+    "Belimumab",
+    "Rituximab",
+    "Ocrelizumab",
+    "Alemtuzumab",
+    "Ofatumumab"
+   ],
+   "a": 1,
+   "e": "Rituximab is the chimeric anti-CD20 monoclonal antibody described. Belimumab inhibits BLyS. Alemtuzumab targets CD52. Ocrelizumab and ofatumumab are anti-CD20 but are not the classic chimeric agent described."
+  },
+  {
+   "q": "A 14-year-old with recurrent sinopulmonary infections has absent tonsils and very low serum immunoglobulins. Which immunodeficiency fits this B-cell defect?",
+   "o": [
+    "X-linked agammaglobulinemia",
+    "Common variable immunodeficiency",
+    "Selective IgA deficiency",
+    "DiGeorge syndrome",
+    "Ataxia-telangiectasia"
+   ],
+   "a": 0,
+   "e": "X-linked agammaglobulinemia presents in early childhood with absent B cells, low immunoglobulins, and absent tonsils. CVID usually presents later. Selective IgA deficiency has isolated low IgA. DiGeorge is primarily T-cell. Ataxia-telangiectasia includes ataxia and telangiectasia."
+  },
+  {
+   "q": "A patient with hairy cell leukemia shows accumulation of abnormal B lymphocytes. Where do these cells primarily accumulate?",
+   "o": [
+    "Bone marrow and spleen",
+    "Peripheral lymph nodes",
+    "Thymus",
+    "Liver only",
+    "Blood only"
+   ],
+   "a": 0,
+   "e": "Hairy cell leukemia is a B-cell malignancy with accumulation in bone marrow and spleen, often causing splenomegaly and cytopenias. It is not primarily a lymph-node, thymus, liver-only, or blood-only disease."
+  },
+  {
+   "q": "A patient with chronic lymphocytic leukemia has B lymphocytes infiltrating bone marrow and liver. Which feature supports this diagnosis over chronic myeloid leukemia?",
+   "o": [
+    "B-cell lymphoid infiltration",
+    "Philadelphia chromosome t(9;22)",
+    "Myeloid hyperplasia",
+    "Basophilia",
+    "Splenic artery aneurysm"
+   ],
+   "a": 0,
+   "e": "CLL is a B-cell lymphoproliferative disorder with marrow and organ infiltration. CML is defined by Philadelphia chromosome t(9;22), myeloid hyperplasia, and often basophilia. Splenic artery aneurysm is not a defining feature."
+  },
+  {
+   "q": "A patient with hereditary immunodeficiency has increased incidence of lymphoid leukemia and lymphoma. Which condition exemplifies this association?",
+   "o": [
+    "Ataxia-telangiectasia",
+    "Iron deficiency anemia",
+    "Type 1 diabetes mellitus",
+    "Hypertension",
+    "Osteoarthritis"
+   ],
+   "a": 0,
+   "e": "Ataxia-telangiectasia is a hereditary immunodeficiency associated with increased lymphoid malignancy. The other options are not hereditary immunodeficiencies linked to leukemia or lymphoma."
+  },
+  {
+   "q": "A patient with rheumatoid arthritis is started on rituximab. Which cell surface antigen does this drug target to deplete B lymphocytes?",
+   "o": [
+    "CD19",
+    "CD20",
+    "CD22",
+    "CD25",
+    "CD30"
+   ],
+   "a": 1,
+   "e": "Rituximab is a chimeric monoclonal antibody against CD20 on B lymphocytes, causing B cell depletion. CD19, CD22, CD25 and CD30 are not the target of rituximab."
+  },
+  {
+   "q": "A patient with systemic lupus erythematosus is started on belimumab. Which pathway does this drug inhibit?",
+   "o": [
+    "B lymphocyte stimulator",
+    "T cell receptor",
+    "Tumor necrosis factor",
+    "Interleukin-6",
+    "Complement C5"
+   ],
+   "a": 0,
+   "e": "Belimumab inhibits B lymphocyte stimulator (BLyS), required for B cell survival and maturation into antibody-producing plasma cells. It does not target T cell receptor, TNF, IL-6 or complement C5."
+  },
+  {
+   "q": "A patient receiving rituximab develops fever, chills and hypotension during the first infusion. What is the most likely complication?",
+   "o": [
+    "Infusion reaction",
+    "Tumor lysis syndrome",
+    "Progressive multifocal leukoencephalopathy",
+    "Hepatitis B reactivation",
+    "Sepsis"
+   ],
+   "a": 0,
+   "e": "Fever, chills and hypotension during the first rituximab infusion indicate an infusion reaction. Tumor lysis, PML and hepatitis B reactivation are not acute infusion events, and sepsis is not the typical pattern."
+  },
+  {
+   "q": "Before starting rituximab, which infection screen is most important because the drug can cause reactivation?",
+   "o": [
+    "Hepatitis B",
+    "Hepatitis C",
+    "HIV",
+    "Tuberculosis",
+    "Malaria"
+   ],
+   "a": 0,
+   "e": "Rituximab can reactivate hepatitis B, so screening is required before treatment. Hepatitis C, HIV, tuberculosis and malaria are not the key reactivation risk associated with rituximab."
+  },
+  {
+   "q": "A patient with hairy cell leukemia has pancytopenia and splenomegaly. Which cell type accumulates in this disease?",
+   "o": [
+    "Abnormal B lymphocytes",
+    "Abnormal T lymphocytes",
+    "Neutrophils",
+    "Platelets",
+    "Erythroblasts"
+   ],
+   "a": 0,
+   "e": "Hairy cell leukemia is a lymphoproliferative disorder caused by accumulation of abnormal B lymphocytes. It is not a disorder of T lymphocytes, neutrophils, platelets or erythroblasts."
+  },
+  {
+   "q": "A patient with X-linked agammaglobulinemia presents with recurrent bacterial infections. Which lymphocyte function is primarily impaired?",
+   "o": [
+    "Antibody production by B lymphocytes",
+    "Cell-mediated immunity by T lymphocytes",
+    "Phagocytosis by neutrophils",
+    "Complement activation",
+    "Natural killer cell activity"
+   ],
+   "a": 0,
+   "e": "X-linked agammaglobulinemia impairs B lymphocyte development and antibody production, causing recurrent bacterial infections. T cell-mediated immunity is relatively preserved."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how BLyS inhibition affects B‑cell development and its therapeutic relevance in autoimmune disease",
+   "marks": 5,
+   "answer": "BLyS (also called BAFF) binds receptors on transitional B cells, promoting survival and maturation to plasma cells. Inhibition reduces survival signals, leading to apoptosis of autoreactive B cells, decreasing autoantibody production. This mechanism underlies the use of anti‑BLyS monoclonal antibodies (e.g., belimumab) in systemic lupus erythematosus, where lowering pathogenic antibodies improves disease control."
+  },
+  {
+   "q": "List three clinical features that suggest a patient with hairy‑cell leukemia has B‑cell involvement",
+   "marks": 5,
+   "answer": "1. Massive splenomegaly causing early satiety. 2. Pancytopenia with a dry tap on bone‑marrow aspiration due to marrow fibrosis. 3. Presence of tartrate‑resistant acid phosphatase‑positive B cells on flow cytometry."
+  },
+  {
+   "q": "Describe the laboratory findings typical of primary B‑cell immunodeficiency such as X‑linked agammaglobulinemia",
+   "marks": 5,
+   "answer": "Markedly reduced serum IgG, IgA and IgM; absent or <1 % CD19+ B cells on flow cytometry; normal T‑cell counts; poor response to polysaccharide vaccines; recurrent bacterial infections of the respiratory tract."
+  },
+  {
+   "q": "What are the key steps in managing a patient with B‑cell lymphoma presenting with high tumour burden in a low‑resource setting",
+   "marks": 5,
+   "answer": "1. Stabilise airway, breathing, circulation; treat tumour lysis syndrome with hydration and allopurinol. 2. Obtain tissue diagnosis via excisional lymph node biopsy. 3. Initiate CHOP chemotherapy (cyclophosphamide, doxorubicin, vincristine, prednisolone) as it uses widely available drugs. 4. Provide supportive care: transfusions, infection prophylaxis, pain control. 5. Arrange follow‑up for response assessment with clinical exam and basic imaging."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the role of B‑lymphocytes in health and disease, covering development, function, pathological activation, diagnostic approaches and therapeutic strategies",
+   "marks": 20,
+   "answer": "**Development and Maturation – 4 marks** B‑cell precursors arise from hematopoietic stem cells in the bone marrow. Early pro‑B cells undergo heavy‑chain rearrangement; pre‑B cells complete light‑chain rearrangement and express surface IgM. Transitional B cells exit marrow, enter peripheral blood and mature in secondary lymphoid organs under the influence of BLyS, which binds BAFF‑R, TACI and BCMA to promote survival. **Physiological Function – 4 marks** Mature B cells differentiate into plasma cells that secrete high‑affinity antibodies after T‑cell help in germinal centres. They also act as antigen‑presenting cells and produce cytokines that modulate T‑cell responses, forming a crucial third line of adaptive immunity. **Pathological Activation – 4 marks** Aberrant B‑cell activation leads to autoimmunity (e.g., systemic lupus erythematosus, where auto‑antibodies target nuclear antigens) and malignancy (e.g., chronic lymphocytic leukemia, hairy‑cell leukemia). Genetic defects in BLyS signalling or B‑cell receptor editing increase the risk of autoreactive clones surviving. **Diagnostic Approaches – 4 marks** Peripheral blood flow cytometry quantifies CD19/CD20+ cells and assesses clonality via light‑chain restriction. Serum immunoglobulin levels detect hypogammaglobulinaemia. Tissue biopsy with immunohistochemistry (CD20, CD5, cyclin D1) distinguishes lymphoma subtypes. Functional assays such as vaccine response evaluate competence. **Therapeutic Strategies – 4 marks** Targeted depletion of B cells uses anti‑CD20 monoclonal antibodies (rituximab) for lymphoma and autoimmune disease. BLyS inhibition (belimumab) reduces survival of autoreactive B cells in lupus. In severe immunodeficiency, immunoglobulin replacement restores humoral immunity. Emerging CAR‑T cells directed at CD19 offer curative potential but are limited by cost and infrastructure. In low‑resource settings, generic chemotherapy (CHOP) and affordable immunoglobulin preparations remain mainstays, supplemented by infection prophylaxis and vaccination. Overall, B‑lymphocytes are essential for protective immunity, yet their dysregulation underlies a spectrum of clinical entities that require precise laboratory identification and context‑appropriate therapeutic interventions."
+  },
+  {
+   "q": "Explain the clinical presentation, investigation, management and complications of hairy‑cell leukemia in a low‑resource African hospital",
+   "marks": 20,
+   "answer": "**Clinical Presentation – 5 marks** Patients typically present with progressive fatigue, easy bruising and recurrent infections due to pancytopenia. Massive splenomegaly causes early satiety and left‑upper‑quadrant discomfort. Dry tap on bone‑marrow aspiration is characteristic because of marrow fibrosis. **Investigations – 5 marks** Complete blood count shows leukopenia, anemia and thrombocytopenia. Peripheral smear may reveal occasional hairy‑cell‑like lymphocytes with cytoplasmic projections. Bone‑marrow trephine biopsy demonstrates interstitial infiltration by CD19+, CD20+, CD22+ B cells that are tartrate‑resistant acid phosphatase (TRAP) positive. Flow cytometry (if available) confirms bright CD11c, CD25 and CD103 expression. Basic imaging (ultrasound) assesses splenic size. in low‑resource settings, oral pentostatin may be substituted when cladribine is unavailable. Supportive care includes prophylactic antibiotics, antifungals and pneumocystis prophylaxis, transfusion for symptomatic anemia or thrombocytopenia, and folic‑acid supplementation. Vaccination against encapsulated organisms is advised after immune recovery. **Complications – 4 marks** Acute myelosuppression can precipitate severe infection or bleeding; close monitoring of blood counts is essential. Long‑term immunosuppression increases risk of opportunistic infections, especially tuberculosis in endemic areas. Rarely, secondary myelodysplastic syndrome or acute leukemia may develop after nucleoside‑analogue therapy. Splenic rupture is a surgical emergency in massive splenomegaly. **Implementation in Low‑Resource Settings – 0 marks (integrated)** Use of generic cladribine or pentostatin reduces cost. Laboratory confirmation can rely on TRAP staining and basic immunophenotyping rather than expensive molecular panels. Community health workers can assist with follow‑up for transfusion needs and infection surveillance, improving outcomes despite limited infrastructure."
+  }
+ ],
+ "related": [
+  "Immunoglobulins",
+  "T Lymphocytes",
+  "Hodgkin Lymphoma",
+  "Non-Hodgkin Lymphoma",
+  "Multiple Myeloma",
+  "Agammaglobulinemia",
+  "Common Variable Immunodeficiency",
+  "Splenectomy"
+ ],
+ "kind": "physiology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

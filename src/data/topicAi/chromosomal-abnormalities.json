@@ -1,162 +1,411 @@
 {
  "medical": true,
+ "clinicalScope": "Chromosomal abnormalities in conceptus; low-resource hospital context",
+ "title": "Chromosomal Abnormalities",
  "subject": "Pathology",
- "summary": "Chromosomal abnormalities are genetic changes that alter chromosome number or structure, causing developmental disorders or miscarriage. Clinicians must integrate clinical clues, family history, and targeted tests to diagnose and manage these conditions.",
+ "summary": "Plain language: Problems with the number or structure of chromosomes in a developing baby, often causing miscarriage or birth defects. Technical: Chromosomal abnormalities encompassing aneuploidies (e.g., trisomies, monosomies) and structural rearrangements, a major cause of early pregnancy loss and congenital anomalies.",
  "aka": [
-  "Chromosomal syndromes",
-  "Genetic aneuploidy",
-  "Karyotype disorders"
+  "Chromosomal disorders",
+  "Genetic abnormalities"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Mostly sporadic nondisjunction errors"
+  },
+  {
+   "a": "Defect",
+   "b": "Extra or missing chromosome material"
+  },
+  {
+   "a": "Main risk",
+   "b": "Advanced maternal age, radiation, infections"
+  },
+  {
+   "a": "Care",
+   "b": "Counselling, karyotyping, anomaly scan"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Chromosomal abnormalities are deviations from the normal 46‑chromosome complement, either numerical (trisomy, monosomy) or structural (deletion, duplication, translocation). Diagnosis relies on karyotyping or high‑resolution chromosomal microarray, guided by clinical suspicion.",
+   "h": "Definition and classification",
+   "p": "Chromosomal abnormalities are defects in the number or structure of chromosomes present in cells, a major cause of miscarriage and congenital anomalies. They are classified by numerical changes (aneuploidy, polyploidy) and structural alterations (deletions, duplications, translocations).",
    "b": [
-    "Numerical: trisomy, monosomy, triploidy",
-    "Structural: deletion, duplication, translocation, inversion"
+    "Nondisjunction: failure of chromosome separation during meiosis or mitosis",
+    "Aneuploidy: abnormal chromosome number, gain or loss of one chromosome",
+    "Trisomy: presence of three copies of a chromosome instead of two",
+    "Monosomy: absence of one chromosome from a pair",
+    "Structural rearrangement: breaks and rejoining of chromosome segments",
+    "Polyploidy: extra complete sets of chromosomes beyond the normal diploid set"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The causes are broadly divided into errors in chromosome segregation and external agents that damage genetic material. Many cases result from random errors, but identifiable risks exist.",
+   "b": [
+    "Maternal age: risk increases significantly after 35 years",
+    "Meiotic nondisjunction: error in egg or sperm formation",
+    "Radiation exposure: ionizing radiation damages chromosome structure",
+    "Certain infections: rubella, cytomegalovirus in pregnancy",
+    "Family history: balanced translocation in a parent",
+    "Environmental toxins: some chemicals and pollutants"
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "The sequence from initiating cause to clinical outcome involves cellular error, chromosomal imbalance, and developmental disruption. Each step links to a recognisable clinical sign or lab finding.",
+   "b": [
+    "Nondisjunction event: chromosome fails to separate in meiosis I or II",
+    "Aneuploid gamete formation: egg or sperm carries extra or missing chromosome",
+    "Fertilisation: gamete combines with normal partner gamete",
+    "Zygotic imbalance: conceptus has 45 or 47 chromosomes instead of 46",
+    "Critical gene dosage disruption: imbalance affects organ development",
+    "Clinical presentation: miscarriage, stillbirth, or congenital anomalies",
+    "Karyotype analysis: 45,X in Turner syndrome; 47,XXY in Klinefelter"
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Gross examination of products of conception or affected tissues reveals characteristic features that suggest a chromosomal basis. These findings guide further genetic investigation.",
+   "b": [
+    "Products of conception: may show hydropic swelling of villi",
+    "Fetal anomalies: structural defects like cleft lip or heart abnormalities",
+    "Placental findings: villous dysplasia, increased villous size",
+    "Macroglossia: observed in some trisomy conditions",
+    "Single palmar crease: simian crease associated with Down syndrome",
+    "Cryptorchidism: undescended testis in Klinefelter syndrome"
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "Chromosomal abnormalities are changes in chromosome number or structure seen in cells. They are detected by karyotyping, not by routine light microscopy.",
+   "b": [
+    "Trisomy 21 shows three copies of chromosome 21 instead of two in every nucleated cell.",
+    "Trisomy 18 shows three copies of chromosome 18 instead of two.",
+    "Trisomy 13 shows three copies of chromosome 13 instead of two.",
+    "Monosomy X shows only one X chromosome and no second sex chromosome.",
+    "47,XXY shows two X chromosomes and one Y chromosome in a male karyotype.",
+    "5p deletion shows loss of part of the short arm of chromosome 5."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "These conditions arise from errors in chromosome division and can cause congenital anomalies, intellectual disability, and characteristic physical features.",
+   "b": [
+    "Down syndrome causes flat facial profile, upward slanting palpebral fissures, single palmar crease, and intellectual disability.",
+    "Edwards syndrome causes severe growth restriction, clenched hands with overlapping fingers, rocker-bottom feet, and multiple congenital anomalies.",
+    "Patau syndrome causes holoprosencephaly, cleft lip and palate, polydactyly, and severe cardiac defects.",
+    "Turner syndrome causes short stature, webbed neck, low hairline, broad chest with widely spaced nipples, and gonadal dysgenesis.",
+    "Klinefelter syndrome causes tall stature, small firm testes, gynecomastia, sparse body hair, and infertility.",
+    "Cri-du-chat syndrome causes a high-pitched cat-like cry, microcephaly, round face, and developmental delay."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis is confirmed by cytogenetic analysis of chromosomes from blood, amniotic fluid, or chorionic villus tissue.",
+   "b": [
+    "Peripheral blood karyotype is the standard postnatal diagnostic test for suspected chromosomal syndrome.",
+    "Amniocentesis after 15 weeks provides fetal cells for karyotype when prenatal diagnosis is needed.",
+    "Chorionic villus sampling from 11 weeks gives earlier fetal karyotype but carries a small procedure-related miscarriage risk.",
+    "FISH gives a rapid result for trisomy 13, 18, 21 and sex chromosome aneuploidies within 24 to 48 hours.",
+    "Microarray detects microdeletions such as 5p deletion that routine karyotype may miss.",
+    "Diagnostic criteria require the characteristic karyotype plus compatible clinical features."
    ],
    "t": [
     {
      "a": "Karyotype",
-     "b": "Shows chromosome number and structure; abnormal count or morphology indicates a chromosomal disorder."
+     "b": "Answers whether chromosome number or structure is abnormal; an extra chromosome 21 confirms Down syndrome."
+    },
+    {
+     "a": "FISH",
+     "b": "Answers whether a specific chromosome or region is present in extra or missing copies; rapid result for common trisomies."
     },
     {
      "a": "Chromosomal microarray",
-     "b": "Detects submicroscopic deletions/duplications; useful when karyotype is normal but clinical features suggest a microdeletion syndrome."
+     "b": "Answers whether small submicroscopic deletions or duplications are present; detects 5p deletion in cri-du-chat syndrome."
     },
     {
-     "a": "Amniocentesis/CVS",
-     "b": "Prenatal sampling to identify fetal chromosomal abnormalities before birth."
+     "a": "Prenatal screening",
+     "b": "Answers risk of common trisomies using combined first-trimester ultrasound and serum markers; high risk leads to diagnostic testing."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the impact on growth, organ systems, and survival. Early pregnancy loss is the most severe outcome, while milder forms may present with isolated learning difficulties or subtle dysmorphisms.",
+   "h": "Grading and staging",
+   "p": "Chromosomal abnormalities are not staged like cancers; they are classified by karyotype and by associated clinical severity.",
    "b": [
-    "Early miscarriage (most severe)",
-    "Congenital anomalies (moderate)",
-    "Intellectual or developmental delay (mild)"
+    "Full trisomy means every cell has the extra chromosome and usually causes the classic severe phenotype.",
+    "Mosaicism means some cells are normal and some are abnormal; phenotype is often milder and less predictable.",
+    "Translocation means part of one chromosome is attached to another; recurrence risk depends on parental carrier status.",
+    "Deletion means a chromosome segment is missing; size and genes involved determine severity.",
+    "Sex chromosome aneuploidies such as 47,XXY or 45,X have variable expression and may be diagnosed in adulthood.",
+    "Clinical severity guides early intervention, cardiac assessment, and multidisciplinary support rather than a treatment stage."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The leading cause is meiotic nondisjunction, often related to advanced maternal age. Other causes include parental balanced translocations, mosaicism, and environmental factors such as teratogenic exposures.",
+   "h": "Complications and prognosis",
+   "p": "Chromosomal abnormalities can cause lifelong disability, organ defects, and early death. Prognosis depends on the specific syndrome and available supportive care.",
    "b": [
-    "Maternal age >35 years",
-    "Parental balanced translocations",
-    "Environmental teratogens (e.g., alcohol, radiation)"
+    "Down syndrome increases risk of congenital heart defects, duodenal atresia, hypothyroidism, and early Alzheimer-type dementia.",
+    "Edwards syndrome (trisomy 18) and Patau syndrome (trisomy 13) usually cause severe multiple anomalies and death in infancy.",
+    "Turner syndrome (45,X) causes short stature, ovarian failure, coarctation of the aorta, and renal anomalies.",
+    "Klinefelter syndrome (47,XXY) causes small firm testes, infertility, gynaecomastia, and tall stature.",
+    "Cri-du-chat syndrome (5p deletion) causes a high-pitched cat-like cry, microcephaly, and severe developmental delay.",
+    "Balanced carriers may be healthy but have increased risk of miscarriage or affected children."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation varies: early miscarriage, growth restriction, dysmorphic features, intellectual disability, or specific syndromic signs like the high‑pitched cry of Cri‑du‑chat.",
+   "h": "Treatment principles",
+   "p": "There is no cure for chromosomal abnormalities. Management targets complications and supports development.",
    "b": [
-    "Early pregnancy loss",
-    "Growth restriction",
-    "Distinct facial features",
-    "Developmental delay"
+    "Confirm diagnosis with karyotype or chromosomal microarray before counselling parents.",
+    "Refer newborns with Down syndrome for echocardiography to detect congenital heart disease.",
+    "Give thyroid replacement if congenital hypothyroidism is confirmed by blood tests.",
+    "Monitor growth, hearing, and vision regularly in all chromosomal syndromes.",
+    "Offer early developmental physiotherapy, speech therapy, and school support.",
+    "Provide genetic counselling and discuss recurrence risk in future pregnancies."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are tailored to the clinical scenario. In pregnancy, invasive sampling is used; in children, karyotype or microarray is first line.",
-   "t": [
-    {
-     "a": "Serum AFP",
-     "b": "Elevated in open neural tube defects; normal in chromosomal trisomies."
-    },
-    {
-     "a": "Ultrasound soft markers",
-     "b": "Pyelectasis, nuchal translucency; increase risk of trisomy 21."
-    },
-    {
-     "a": "Non‑invasive prenatal testing (NIPT)",
-     "b": "Cell‑free fetal DNA in maternal blood; screens for common trisomies."
-    }
+   "h": "Clinical-pathological correlations",
+   "p": "Extra or missing genetic material disrupts normal organ formation during embryogenesis. The pattern of anomalies helps identify the likely syndrome.",
+   "b": [
+    "Trisomy 21 is associated with duodenal atresia, AV septal defect, single palmar crease, and epicanthic folds.",
+    "Trisomy 18 shows clenched hands with overlapping fingers, rocker-bottom feet, and severe growth restriction.",
+    "Trisomy 13 causes holoprosencephaly, cleft lip and palate, polydactyly, and cardiac defects.",
+    "Turner syndrome shows webbed neck, broad chest with widely spaced nipples, and coarctation of the aorta.",
+    "Klinefelter syndrome shows small firm testes, sparse body hair, and gynaecomastia after puberty.",
+    "Cri-du-chat shows microcephaly, low birth weight, and a characteristic high-pitched cry."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Red flags include recurrent miscarriage, multiple congenital anomalies, or a family history of chromosomal disorders. Complications can be severe, such as early fetal demise or life‑threatening syndromes.",
+   "h": "Exam approach",
+   "p": "Look for dysmorphic features, growth parameters, and organ-specific signs. Ask about family history, miscarriages, and developmental milestones.",
    "b": [
-    "Recurrent spontaneous abortion",
-    "Multiple congenital anomalies",
-    "Family history of balanced translocation"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause (e.g., assisted reproduction for advanced maternal age) and providing supportive care for affected individuals. Genetic counseling is essential.",
-   "b": [
-    "Offer genetic counseling",
-    "Use assisted reproduction to reduce recurrence risk",
-    "Provide developmental support for children"
+    "Measure height, weight, head circumference, and arm span; plot on syndrome-specific charts where available.",
+    "Inspect for epicanthic folds, flat nasal bridge, single palmar crease, webbed neck, or clinodactyly.",
+    "Examine heart for murmurs and check femoral pulses to exclude coarctation of the aorta.",
+    "Assess testes in males and breast development in both sexes at puberty.",
+    "Request karyotype or microarray; interpret 47,XXY as Klinefelter and 45,X as Turner.",
+    "Counsel parents using clear language; avoid blaming either parent for nondisjunction."
    ],
    "t": [
     {
-     "a": "Antifolate therapy",
-     "b": "Used in some cases of Down syndrome to reduce neural tube defects; not routinely indicated for chromosomal abnormalities."
+     "a": "Karyotype",
+     "b": "Shows whole chromosome number and large structural changes; diagnostic for trisomy and monosomy."
+    },
+    {
+     "a": "Chromosomal microarray",
+     "b": "Detects small deletions and duplications not visible on karyotype; useful in developmental delay."
     }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Follow‑up includes regular developmental screening and monitoring for associated health issues. Prevention strategies involve preconception counseling and, where possible, IVF with preimplantation genetic testing.",
-   "b": [
-    "Regular developmental assessments",
-    "Screen for associated cardiac or endocrine issues",
-    "Preconception counseling"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Chromosomal abnormalities can mimic other genetic or metabolic disorders, such as Down syndrome resembling trisomy 18 features or Klinefelter’s mimicking Turner syndrome.",
-   "b": [
-    "Down syndrome vs. trisomy 18",
-    "Klinefelter’s vs. Turner syndrome"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low‑resolution karyotyping may miss microdeletions; mosaicism can lead to false negatives; NIPT may give false positives in confined placental mosaicism.",
-   "b": [
-    "Mosaicism leading to normal karyotype"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Early pregnancy loss",
-  "Severe growth restriction",
-  "Multiple congenital anomalies"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can chromosomal abnormalities be inherited?",
-   "a": "Yes, if a parent carries a balanced translocation or mosaicism, they can pass an unbalanced chromosome to offspring."
+   "q": "What is a chromosomal abnormality?",
+   "a": "A change in chromosome number or structure, such as an extra chromosome, missing chromosome, or deletion."
   },
   {
-   "q": "Is there a cure for Down syndrome?",
-   "a": "No cure exists; management focuses on early intervention, monitoring for associated conditions, and supportive care."
+   "q": "What causes Down syndrome?",
+   "a": "Most often meiotic nondisjunction causing an extra copy of chromosome 21, karyotype 47,XY,+21 or 47,XX,+21."
   },
   {
-   "q": "What is the role of NIPT?",
-   "a": "NIPT screens for common trisomies non‑invasively; positive results should be confirmed with amniocentesis or CVS."
+   "q": "Which chromosome is deleted in Cri-du-chat syndrome?",
+   "a": "Part of the short arm of chromosome 5, written as 5p deletion."
   }
  ],
  "exam": [
-  "Explain how maternal age influences the risk of trisomy 21.",
-  "Describe the diagnostic steps for a fetus with increased nuchal translucency.",
-  "Outline the management plan for a child diagnosed with Cri‑du‑chat syndrome."
+  "Define nondisjunction — failure of homologous chromosomes to separate in meiosis I, or sister chromatids to separate in meiosis II or mitosis, causing aneuploidy.",
+  "Describe Down syndrome — trisomy 21, usually 47 chromosomes from meiotic nondisjunction, commonest chromosomal disorder.",
+  "List features of Down syndrome — intellectual disability, characteristic facial appearance, hypotonia, single palmar crease, increased risk of heart defects.",
+  "Describe Klinefelter syndrome — 47,XXY from sex chromosome nondisjunction, male phenotype, tall stature, hypogonadism, infertility, sometimes learning difficulties.",
+  "Describe Cri-du-chat syndrome — 5p deletion, high-pitched cat-like cry, intellectual disability, microcephaly.",
+  "State the commonest trisomy in early miscarriage — trisomy 16.",
+  "Name other chromosomal causes of early miscarriage — triploidy and monosomy X.",
+  "Explain why karyotyping is used — to confirm the exact chromosomal number and structure after clinical suspicion.",
+  "Distinguish structural from numerical abnormalities — structural means deletions, duplications, inversions or translocations; numerical means extra or missing whole chromosomes.",
+  "Explain recurrence risk counselling — depends on whether the abnormality is de novo or inherited, especially balanced translocations in parents.",
+  "Describe how low-resource settings confirm diagnosis — clinical assessment plus karyotyping where available; referral when cytogenetics is not on site.",
+  "State why early pregnancy loss is often chromosomal — about half of early miscarriages have chromosomal abnormalities such as trisomy 16, triploidy or monosomy X."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old woman presents with recurrent first-trimester miscarriages. Karyotyping of products of conception reveals a chromosomal abnormality. Which of the following is the most common chromosomal abnormality found in early pregnancy loss?",
+   "o": [
+    "Trisomy 16",
+    "Trisomy 21",
+    "Monosomy X",
+    "Cri-du-chat syndrome",
+    "Triploidy"
+   ],
+   "a": 0,
+   "e": "Trisomy 16 is the most common chromosomal abnormality in early pregnancy loss, accounting for approximately 20% of conceptuses. Trisomy 21 is the most common viable aneuploidy live-born condition but less common in early loss. Monosomy X (Turner syndrome) and Cri-du-chat syndrome are rarer causes of miscarriage. Triploidy is less common than trisomy 16."
+  },
+  {
+   "q": "A newborn presents with a high-pitched cry resembling a cat's meow, intellectual disability, and microcephaly. Which chromosomal abnormality is most likely?",
+   "o": [
+    "Klinefelter syndrome",
+    "Down syndrome",
+    "Cri-du-chat syndrome",
+    "Edward syndrome",
+    "Patau syndrome"
+   ],
+   "a": 2,
+   "e": "Cri-du-chat syndrome is caused by a partial deletion of the short arm of chromosome 5 (5p deletion). The characteristic cat-like cry results from laryngeal and neurological involvement. Down syndrome (trisomy 21) typically presents with hypoturned ears and flat facial profile, not the cat cry. Klinefelter syndrome (47,XXY) presents in adolescence with hypogonadism."
+  },
+  {
+   "q": "A 16-year-old male with tall stature, gynecomastia, and small testes is diagnosed with Klinefelter syndrome. Which karyotype confirms the diagnosis?",
+   "o": [
+    "46,XY",
+    "45,X",
+    "47,XXY",
+    "47,XYY",
+    "46,XX"
+   ],
+   "a": 2,
+   "e": "Klinefelter syndrome is characterized by a 47,XXY karyotype resulting from nondisjunction of sex chromosomes. 45,X is Turner syndrome. 47,XYY is Jacobsen syndrome. 46,XX in a male suggests a different sex development disorder."
+  },
+  {
+   "q": "A 28-year-old pregnant woman undergoes amniocentesis at 16 weeks gestation. Which chromosomal abnormality would most likely be detected by conventional karyotyping of amniocytes?",
+   "o": [
+    "Microdeletion 22q11.2",
+    "Trisomy 21",
+    "Fragile X syndrome",
+    "Prader-Willi syndrome",
+    "Angelman syndrome"
+   ],
+   "a": 1,
+   "e": "Conventional amniocyte karyotyping detects whole chromosome aneuploidies and large structural rearrangements. Trisomy 21 (Down syndrome) is the most common aneuploidy detected by this method. Microdeletion syndromes like 22q11.2 and single-gene disorders like Fragile X, Prader-Willi, and Angelman syndrome require molecular techniques such as FISH or microarray analysis for detection."
+  },
+  {
+   "q": "A 28-year-old woman presents with a missed miscarriage at 12 weeks. Ultrasound shows a gestational sac with a mean sac diameter of 25 mm and no fetal pole. What is the most likely chromosomal cause of this pregnancy loss?",
+   "o": [
+    "Trisomy 16",
+    "Triploidy",
+    "Monosomy X",
+    "Trisomy 21",
+    "Turner Syndrome"
+   ],
+   "a": 0,
+   "e": "Trisomy 16 is the most common chromosomal abnormality found in early miscarriages, particularly in the first trimester. Triploidy is also common but usually presents with a larger gestational sac and cystic hygroma."
+  },
+  {
+   "q": "A 4-year-old boy presents with a high-pitched cry, microcephaly, and severe intellectual disability. Physical examination reveals hypertelorism and a small chin. What is the most likely chromosomal diagnosis?",
+   "o": [
+    "Cri-du-chat syndrome",
+    "Down syndrome",
+    "Klinefelter syndrome",
+    "Turner syndrome",
+    "Trisomy 18"
+   ],
+   "a": 0,
+   "e": "The classic clinical triad of a high-pitched cry (cat-like), microcephaly, and intellectual disability is pathognomonic for Cri-du-chat syndrome, caused by a deletion on the short arm of chromosome 5."
+  },
+  {
+   "q": "A 25-year-old primigravida presents with a fetal echogenic focus in the left ventricle on a routine 20-week anatomy scan. The rest of the anatomy is normal. What is the most appropriate next step in management?",
+   "o": [
+    "No further testing",
+    "Amniocentesis for karyotype",
+    "Detailed cardiac ultrasound",
+    "Maternal serum alpha-fetoprotein",
+    "Counseling for termination"
+   ],
+   "a": 2,
+   "e": "An isolated echogenic focus is a benign sonographic finding with no increased risk of chromosomal abnormality. The next step is a detailed cardiac ultrasound to rule out associated structural heart defects."
+  },
+  {
+   "q": "A 30-year-old woman presents with primary infertility, gynecomastia, and tall stature. Her karyotype is 47,XXY. Which of the following is the most appropriate initial management strategy for this patient?",
+   "o": [
+    "Testosterone replacement therapy",
+    "Surgical reduction of gynecomastia",
+    "Assisted reproductive technology",
+    "Growth hormone therapy",
+    "Pituitary hormone stimulation"
+   ],
+   "a": 0,
+   "e": "Testosterone replacement therapy is the mainstay of treatment for hypogonadism in Klinefelter syndrome, addressing symptoms like infertility, gynecomastia, and low libido. ART is an option but not the initial management."
+  },
+  {
+   "q": "A 35-year-old woman with a history of a previous child with Down syndrome presents for prenatal counseling. She is currently 12 weeks pregnant. What is the most appropriate first-line screening test for Down syndrome?",
+   "o": [
+    "First-trimester combined screen (nuchal translucency + PAPP-A)",
+    "Second-trimester triple screen",
+    "Cell-free DNA screening",
+    "Amniocentesis",
+    "Maternal serum alpha-fetoprotein"
+   ],
+   "a": 0,
+   "e": "The first-trimester combined screen is the recommended first-line screening test, offering the highest detection rate for Down syndrome when performed between 11 and 13 weeks and 6 days."
+  },
+  {
+   "q": "A 22-year-old woman presents with primary amenorrhea, short stature, and a webbed neck. Physical examination reveals a high-arched palate and low-set ears. What is the most likely chromosomal diagnosis?",
+   "o": [
+    "Turner syndrome",
+    "Klinefelter syndrome",
+    "Down syndrome",
+    "Triple X syndrome",
+    "Cri-du-chat syndrome"
+   ],
+   "a": 0,
+   "e": "The classic features of Turner syndrome—primary amenorrhea, short stature, and a webbed neck—are caused by complete or partial monosomy X (45,X)."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define nondisjunction and state when it can occur.",
+   "marks": 5,
+   "answer": "Nondisjunction is failure of chromosomes to separate during cell division. It can occur during meiosis I when homologous chromosomes fail to separate, during meiosis II when sister chromatids fail to separate, or during mitosis after fertilisation. The result is aneuploidy, an abnormal number of chromosomes in cells."
+  },
+  {
+   "q": "Name three chromosomal abnormalities found in early miscarriage.",
+   "marks": 5,
+   "answer": "Trisomy 16, triploidy and monosomy X. Structural chromosomal defects may also occur. Chromosomal abnormalities cause about half of early pregnancy losses."
+  },
+  {
+   "q": "Describe the typical clinical features of Down syndrome.",
+   "marks": 5,
+   "answer": "Intellectual disability, flat facial profile, upward slanting palpebral fissures, epicanthic folds, single transverse palmar crease, hypotonia, short stature and congenital heart defects. Hypothyroidism and duodenal atresia may be associated."
+  },
+  {
+   "q": "State the karyotype and two features of Klinefelter syndrome.",
+   "marks": 5,
+   "answer": "Karyotype is 47,XXY. Features include tall stature, small firm testes, hypogonadism, infertility, gynaecomastia and sometimes learning difficulties."
+  },
+  {
+   "q": "Describe the cause and key features of Cri-du-chat syndrome.",
+   "marks": 5,
+   "answer": "Caused by partial deletion of the short arm of chromosome 5. Features include a high-pitched cat-like cry, microcephaly, intellectual disability, low birth weight and hypotonia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss Down syndrome under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Down syndrome is caused by an extra copy of chromosome 21. About 95% of cases result from meiotic nondisjunction producing trisomy 21 and 47 chromosomes. Translocation and mosaicism account for the remainder. Risk increases with maternal age. **Mechanism (4 marks)** Nondisjunction during meiosis I or II leaves an ovum or sperm with two copies of chromosome 21. After fertilisation the embryo has three copies. Extra gene expression disrupts normal development of multiple organs. **Clinical features (4 marks)** Features include intellectual disability, flat facial profile, upward slanting palpebral fissures, epicanthic folds, Brushfield spots, single transverse palmar crease, hypotonia, short stature and a wide gap between the first and second toes. Congenital heart defects are common. **Investigations (4 marks)** Karyotype from peripheral blood confirms trisomy 21. Antenatal screening uses combined first-trimester testing or cell-free fetal DNA. Diagnostic testing uses chorionic villus sampling or amniocentesis. Echocardiography assesses cardiac defects. **Management (2 marks)** Management is multidisciplinary and includes early stimulation, feeding support, physiotherapy and school placement. Treat congenital heart defects, hypothyroidism, hearing and vision problems. Provide genetic counselling and psychosocial support for families. **Complications (2 marks)** Complications include congenital heart disease, pulmonary hypertension, hypothyroidism, hearing loss, obstructive sleep apnoea, atlanto-axial instability, leukaemia, early Alzheimer-type dementia and reduced life expectancy."
+  }
  ],
  "related": [
-  "Prenatal screening",
-  "Genetic counseling",
-  "Mosaicism",
-  "Microdeletion syndromes"
+  "Down syndrome",
+  "Klinefelter syndrome",
+  "Cri-du-chat syndrome",
+  "Miscarriage",
+  "Aneuploidy",
+  "Karyotyping",
+  "Genetic counselling",
+  "Congenital heart disease"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

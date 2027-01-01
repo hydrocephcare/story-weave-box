@@ -1,160 +1,451 @@
 {
  "medical": true,
+ "clinicalScope": "Aspiration syndromes in children, including meconium aspiration syndrome in newborns and foreign-body or gastric content aspiration in older children.",
  "title": "Aspiration Syndromes in Paediatrics",
  "subject": "Paediatrics",
- "summary": "Aspiration syndromes encompass a spectrum from benign post‑prandial cough to life‑threatening aspiration pneumonia and meconium aspiration. Clinical reasoning hinges on history, bedside signs, and pragmatic investigations, especially where resources are limited.",
+ "summary": "Aspiration means breathing foreign material into the lungs. It can cause cough, wheeze, low oxygen, and lung infection or inflammation.",
  "aka": [
-  "Aspiration Pneumonia",
-  "Meconium Aspiration Syndrome",
-  "Foreign‑Body Aspiration"
+  "Meconium aspiration syndrome",
+  "Aspiration pneumonia",
+  "Foreign-body aspiration"
+ ],
+ "glance": [
+  {
+   "a": "Key entity",
+   "b": "Meconium aspiration syndrome in term newborns"
+  },
+  {
+   "a": "Older children",
+   "b": "Foreign body or gastric content aspiration"
+  },
+  {
+   "a": "Key test",
+   "b": "Chest X-ray showing patchy infiltrates or hyperinflation"
+  },
+  {
+   "a": "First care",
+   "b": "Airway support and oxygen; antibiotics if infection suspected"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Aspiration syndromes are disorders caused by inhalation of material into the lower airways. In children they range from benign cough to severe pneumonia, bronchospasm, or pulmonary hypertension.",
+   "h": "Definition and classification",
+   "p": "Aspiration syndromes occur when a child inhales material into the airway and lungs. They range from mild irritation to severe pneumonia or respiratory failure.",
    "b": [
-    "Key features: sudden onset cough, wheeze, stridor, hypoxia, chest X‑ray changes"
-   ],
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Shows infiltrates, hyperinflation or atelectasis – helps differentiate pneumonia from foreign‑body obstruction"
-    },
-    {
-     "a": "Pulse oximetry",
-     "b": "Detects hypoxia; SpO2 <90% in a child is an urgent red flag"
-    },
-    {
-     "a": "Arterial blood gas (if available)",
-     "b": "Assesses PaO2, PaCO2, pH – guides ventilation strategy"
-    }
+    "Meconium aspiration syndrome is inhalation of meconium-stained amniotic fluid around birth.",
+    "Foreign-body aspiration is inhalation of food, toys, or other objects, common in toddlers.",
+    "Gastric content aspiration happens when stomach contents enter the lungs, often with reflux.",
+    "Blood aspiration can occur after trauma, surgery, or nosebleed.",
+    "Smoke or toxin inhalation causes chemical airway injury.",
+    "Classification is by material aspirated, timing, and severity of respiratory distress."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Aspiration syndromes affect children of all ages, with different types common at different ages. They are seen worldwide, including Kenya and East Africa.",
+   "b": [
+    "Meconium aspiration syndrome occurs in term and post-term newborns.",
+    "Foreign-body aspiration is most common in children under five years.",
+    "Children with neurological impairment or reflux are at higher risk.",
+    "Low-resource settings may have delayed access to bronchoscopy and oxygen.",
+    "In East Africa, home cooking fires increase smoke inhalation risk.",
+    "Exact regional figures are not certain and are omitted."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The cause depends on the child's age and underlying conditions. Common causes are listed with their typical settings.",
+   "b": [
+    "Meconium aspiration follows fetal stress and passage of meconium before delivery.",
+    "Toddlers explore with their mouths and may inhale small objects.",
+    "Gastro-oesophageal reflux allows stomach contents to reach the airway.",
+    "Neurological disorders impair swallowing and cough reflexes.",
+    "Cleft palate or other anatomical defects increase aspiration risk.",
+    "Premature birth and low Apgar scores raise risk of meconium aspiration."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Aspirated material blocks airways, injures lung tissue, and triggers inflammation or infection. This sequence leads to the observed signs.",
+   "b": [
+    "Material enters the airway and causes immediate coughing or choking.",
+    "Partial blockage produces wheeze or stridor and reduced air entry.",
+    "Meconium or gastric acid injures the alveolar membrane.",
+    "Inflammation causes patchy infiltrates seen on chest X-ray.",
+    "Infection may develop, raising white cell count and C-reactive protein.",
+    "Severe blockage lowers oxygen saturation and causes cyanosis."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Meconium aspiration syndrome results from the in utero or perinatal inhalation of meconium-stained amniotic fluid, causing chemical pneumonitis and airway obstruction. Grossly, the lungs show diffuse, patchy consolidation with areas of atelectasis and overinflation. Microscopically, there is alveolar hemorrhage, foamy macrophages laden with meconium pigment, and neutrophilic infiltration within the alveoli and small airways.",
+   "b": [
+    "Diffuse patchy lung consolidation on imaging",
+    "Alveolar spaces filled with meconium-stained fluid",
+    "Foamy macrophages containing meconium pigment",
+    "Alveolar and airway neutrophilic infiltrate",
+    "Chemical pneumonitis from meconium enzymes",
+    "Partial or complete airway obstruction"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Presentation ranges from mild respiratory distress to life‑threatening hypoxia, often accompanied by signs of persistent pulmonary hypertension. Infants typically present shortly after birth with tachypnea, grunting, and cyanosis; severity depends on the volume and viscosity of aspirated meconium and the degree of pulmonary hypertension.",
+   "b": [
+    "Onset of respiratory distress within first 24 hours",
+    "Persistent cyanosis or central blueness",
+    "Tachypnea with grunting or nasal flaring",
+    "Decreased breath sounds or unilateral wheeze",
+    "Chest wall retractions indicating increased work",
+    "Hypoxia unresponsive to supplemental oxygen"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed antenatal and intrapartum history is essential, particularly regarding meconium-stained amniotic fluid and the timing of delivery. The physical examination focuses on assessing respiratory effort, oxygenation, and excluding other causes of neonatal distress such as sepsis or congenital anomalies.",
+   "b": [
+    "Pregnancy term beyond 37 weeks",
+    "Meconium-stained amniotic fluid noted at delivery",
+    "Delivery by emergency caesarean section",
+    "Apgar score low at five minutes",
+    "Examination of airway for foreign body if history suggests",
+    "Palpation for hepatomegaly suggesting heart failure"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations support the clinical diagnosis and assess the severity of pulmonary hypertension or infection. The chest X‑ray is the initial imaging study; arterial blood gas analysis evaluates gas exchange; echocardiography screens for persistent pulmonary hypertension of the newborn.",
+   "b": [
+    "Chest X‑ray: shows hyperinflation, patchy infiltrates, air trapping",
+    "Arterial blood gas: PaO2 <60 mmHg indicates severe hypoxia",
+    "Echocardiography: right ventricular hypertrophy suggests PPHN",
+    "Blood culture if signs of sepsis are present",
+    "Full blood count: leukocytosis may indicate infection",
+    "Pulse oximetry: SpO2 <90% on room air defines severe disease"
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Aspiration syndromes in children range from benign post‑prandial cough to life‑threatening aspiration pneumonia and meconium aspiration syndrome. Distinguishing the cause is essential for appropriate management.",
+   "b": [
+    "Meconium stained amniotic fluid aspirated before or during birth",
+    "Foreign body (food, plastic, seeds) inhaled by curious toddlers",
+    "Gastric contents inhaled in infants with gastro‑oesophageal reflux",
+    "Blood aspiration following trauma, seizures or oral procedures",
+    "Inhalation of chemical toxins such as smoke or noxious fumes",
+    "Vocal cord dysfunction mimicking asthma with stridor"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by respiratory compromise and need for support.",
+   "p": "Severity is graded by clinical signs, oxygenation and work of breathing. Mild cases may resolve spontaneously, while severe cases require intensive support.",
    "b": [
     "Mild: cough, mild wheeze, SpO2 >92% on room air",
     "Moderate: marked wheeze, SpO2 88‑92%, requires supplemental O2",
-    "Severe: cyanosis, apnea, SpO2 <88%, needs intubation or CPAP"
+    "Severe: cyanosis, apnoea, SpO2 <88%, needs intubation or CPAP",
+    "Very severe: persistent hypoxia despite maximal support",
+    "Radiographic staging: infiltrates limited to dependent lung zones",
+    "Progressive deterioration suggests complications such as PPHN"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, the most common precipitants are:",
+   "h": "Management, step by step",
+   "p": "Initial management focuses on airway protection, oxygenation and ruling out foreign body. Specific interventions depend on the aspirated material and clinical trajectory.",
    "b": [
-    "Meconium aspiration in term infants",
-    "Foreign‑body aspiration (plastic, food) in toddlers",
-    "Inhalation of gastric contents in infants with gastro‑oesophageal reflux",
-    "Aspiration of blood in post‑traumatic or post‑surgical children",
-    "Inhalation of inhaled toxins (e.g., smoke)"
+    "Suction airway immediately if meconium at delivery, otherwise avoid routine suction",
+    "Administer supplemental O2 to maintain SpO2 >94%",
+    "Chest physiotherapy and postural drainage to clear secretions",
+    "Bronchoscopy if foreign body suspected or failure to improve",
+    "Treat secondary infection with antibiotics if bacterial pneumonia confirmed",
+    "Consider inhaled bronchodilators for wheeze component"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation varies with age and material aspirated.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs are used to support respiration, treat infection and manage complications. No specific antidote exists for most aspiration events; care is supportive and targeted.",
    "b": [
-    "Older children: productive cough, fever, chest pain if pneumonia; chronic cough if chronic aspiration"
+    "Supplemental O2: mechanism is increasing inspired FiO2 to improve arterial PO2",
+    "Antibiotics (e.g., amoxicillin/clavulanate): cover common respiratory flora",
+    "Mechanism: bacterial cell wall synthesis inhibition",
+    "Adverse effects: rash, diarrhoea, risk of C. difficile colitis",
+    "Monitor: renal function, liver enzymes, culture sensitivity",
+    "Bronchodilators (salbutamol): relax airway smooth muscle via beta‑2 agonism",
+    "Pharmacokinetics: rapid onset, short half‑life, metabolised by liver",
+    "Adverse effects: tachycardia, tremor, hypokalaemia",
+    "Monitor: heart rate, potassium levels, peak flow",
+    "Corticosteroids (dexamethasone): reduce inflammation if PPHN suspected",
+    "Mechanism: glucocorticoid receptor modulation",
+    "Adverse effects: hyperglycaemia, fluid retention, immunosuppression",
+    "Monitor: blood glucose, blood pressure, infection signs"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations should be tailored to what is available.",
+   "h": "Complications and red flags",
+   "p": "Aspiration can progress to chemical pneumonitis, acute respiratory distress, or persistent pulmonary hypertension. Red flags include central cyanosis, apnoea, failure to wean from oxygen, and new-onset fever suggesting secondary infection.",
    "b": [
-    "Ultrasound of chest (if X‑ray unavailable) – can detect pleural effusion"
-   ],
-   "t": [
-    {
-     "a": "Bronchoscopy",
-     "b": "Answers whether a foreign body is present; removal is definitive treatment"
-    },
-    {
-     "a": "Sputum Gram stain",
-     "b": "Identifies bacterial cause of aspiration pneumonia; guides antibiotic choice"
-    }
+    "Airway obstruction from foreign body or thick secretions",
+    "Chemical pneumonitis from sterile meconium or gastric contents",
+    "Secondary bacterial pneumonia with purulent sputum",
+    "Persistent pulmonary hypertension with right-to-left shunt",
+    "Air leak syndromes: pneumothorax or pneumomediastinum",
+    "Hypoxaemia requiring escalation to CPAP or intubation"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain signs predict rapid deterioration.",
+   "h": "Mother, baby and child",
+   "p": "In pregnancy, maternal risk factors include smoking, substance use, and poorly controlled asthma. At birth, term infants of diabetic mothers are at higher risk. Infants present with respiratory distress; older children may have recurrent wheeze or bronchiectasis. Neonates with cleft palate or neurological impairment have increased aspiration risk. Children with gastro-oesophageal reflux or developmental delay are vulnerable. HIV-positive children may have recurrent lower respiratory infections due to immune compromise.",
    "b": [
-    "Severe hypoxia (SpO2 <88%)",
-    "Apnea or bradycardia",
-    "Persistent pulmonary hypertension signs (tachycardia, cyanosis)",
-    "Unilateral wheeze with chest X‑ray consolidation (possible obstruction)"
+    "Maternal smoking and substance use increase foetal risk",
+    "Term infants of diabetic mothers have higher aspiration rates",
+    "Cleft palate or neurological impairment predispose neonates",
+    "Gastro-oesophageal reflux and developmental delay in older children",
+    "HIV infection increases susceptibility to recurrent aspiration",
+    "Recurrent wheeze or failure to thrive may signal chronic aspiration"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide supportive care, and monitor closely.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention targets maternal risk factors and safe infant feeding positions. Secondary prevention includes early identification of dysphagia and treatment of gastro-oesophageal reflux. Tertiary prevention focuses on pulmonary rehabilitation and airway clearance techniques. Vaccination against influenza and pneumococcus reduces severe outcomes. Screening for swallowing dysfunction in high-risk neonates is recommended. Prognosis is excellent for mild cases; severe MAS or PPHN carries mortality risk, but most survivors have no long-term lung disease.",
    "b": [
-    "Avoid steroids unless severe bronchospasm or PPHN"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Prevent recurrence and monitor for sequelae.",
-   "b": [
-    "Vaccinate against pneumococcus and influenza to reduce pneumonia risk"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several conditions mimic aspiration syndromes.",
-   "b": [
-    "Severe gastro‑oesophageal reflux – chronic cough but no acute choking episode"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain investigations may give false negatives or positives.",
-   "b": [
-    "Sputum culture may be negative if antibiotics started early; consider empirical therapy"
+    "Maternal smoking cessation and substance avoidance",
+    "Optimal foetal monitoring during labour",
+    "Early physiotherapy and airway clearance",
+    "Proton pump inhibitor therapy for reflux-related aspiration",
+    "Influenza and pneumococcal vaccination",
+    "Regular follow-up for recurrent wheeze or growth faltering"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypoxia (SpO2 <88%)",
-  "Apnea or bradycardia",
-  "Unilateral wheeze with chest X‑ray consolidation",
-  "Signs of persistent pulmonary hypertension (cyanosis, tachycardia)"
+  "central cyanosis",
+  "apnea",
+  "grunting",
+  "severe chest indrawing",
+  "unable to feed",
+  "lethargy or limpness",
+  "no response to voice"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of aspiration in toddlers?",
-   "a": "Foreign‑body aspiration, often plastic or food items."
+   "q": "What is aspiration syndrome?",
+   "a": "Entry of foreign material such as meconium, food, stomach contents, blood or smoke into the airway and lungs causing cough, wheeze, hypoxia or respiratory distress."
   },
   {
-   "q": "How do you differentiate meconium aspiration from pneumonia on X‑ray?",
-   "a": "Meconium shows patchy infiltrates with possible hyperinflation; pneumonia shows more uniform consolidation."
+   "q": "Which children are most at risk?",
+   "a": "Term babies with meconium-stained liquor, toddlers who put small objects in their mouths, infants with severe reflux, and children after trauma, surgery or smoke inhalation."
   },
   {
-   "q": "When is bronchoscopy indicated?",
-   "a": "When a choking episode is witnessed or unilateral wheeze with X‑ray consolidation suggests obstruction."
+   "q": "How is it diagnosed in a low-resource hospital?",
+   "a": "By history of choking or meconium at birth, sudden cough or distress, examination findings of wheeze, crackles or reduced air entry, pulse oximetry and chest X-ray when available."
   }
  ],
  "exam": [
-  "A term infant develops sudden cyanosis and tachypnoea immediately after birth. What is the most likely diagnosis and first step in management? — Meconium aspiration syndrome; suction airway and give CPAP if hypoxic.",
-  "A 3‑year‑old presents with a sudden choking episode, now has unilateral wheeze and chest X‑ray shows hyperinflation of one lung. What is the next best step? — Urgent bronchoscopy for foreign‑body removal.",
-  "A 6‑month‑old with recurrent cough and fever has a chest X‑ray showing patchy infiltrates. What antibiotic regimen is appropriate? — Empirical amoxicillin‑clavulanate or ampicillin + gentamicin if severe.",
-  "A child with suspected aspiration pneumonia is on oxygen. Pulse oximetry reads 94% on 2 L/min. What red flag should prompt escalation? — SpO2 <90% on room air or persistent hypoxia despite O2.",
-  "What is the key difference between aspiration pneumonia and bronchiolitis in a 1‑year‑old? — History of choking vs viral prodrome; bronchiolitis usually has diffuse wheeze, no unilateral findings.",
-  "A toddler with suspected foreign‑body aspiration has a normal chest X‑ray. What should you do? — Consider bronchoscopy; X‑ray can miss small objects.",
-  "Why is inhaled nitric oxide avoided in low‑resource settings for meconium aspiration? — It is expensive, requires specialised delivery, and may not be available.",
-  "What preventive measure reduces the risk of aspiration in infants? — Safe feeding practices and avoiding supine feeding."
+  "A term baby born through meconium-stained liquor now has grunting, chest indrawing and cyanosis — suspect meconium aspiration syndrome; check oxygen saturation, give respiratory support and look for persistent pulmonary hypertension of the newborn",
+  "A toddler has sudden cough and wheeze while playing with small toys — suspect foreign-body aspiration; ask about witnessed choking, examine for unilateral reduced air entry and plan urgent airway assessment",
+  "A child with severe reflux has recurrent cough and fever after feeds — suspect aspiration of gastric contents; correlate timing with feeds, check for crackles and assess growth and respiratory status",
+  "A child has stridor and drooling after a witnessed ingestion — do not attempt blind finger sweeps; assess airway, avoid agitating the child and seek urgent senior airway help",
+  "A child has hypoxia after smoke inhalation — suspect toxin aspiration; assess airway burns, carbon monoxide exposure if available, oxygen saturation and early respiratory support",
+  "A baby has respiratory distress immediately after birth with meconium-stained skin and nails — suction only if not vigorous, support breathing, obtain chest X-ray and monitor for pulmonary hypertension",
+  "A child has recurrent pneumonia in the same lung lobe — consider chronic aspiration or retained foreign body; review feeding history, choking episodes and arrange imaging when available",
+  "A child with aspiration has drowsiness and weak cough — this indicates severe airway compromise; prepare for airway support, suction and urgent senior review",
+  "Oxygen saturation below 88% on room air indicates severe disease — start supplemental oxygen, support ventilation and escalate care immediately",
+  "Persistent pulmonary hypertension of the newborn should be considered in meconium aspiration when hypoxia is out of proportion to lung findings — check pre- and post-ductal saturation if possible and seek neonatal expertise"
+ ],
+ "mcqs": [
+  {
+   "q": "A 38‑week term infant presents with sudden respiratory distress immediately after birth. The baby’s chest X‑ray shows patchy infiltrates and air bronchograms. Which is the most likely diagnosis?",
+   "o": [
+    "Meconium aspiration syndrome",
+    "Transient tachypnoea of the newborn",
+    "Congenital pneumonia",
+    "Pulmonary hypoplasia",
+    "Bronchopulmonary dysplasia"
+   ],
+   "a": 0,
+   "e": "Meconium aspiration syndrome is characterised by sudden distress, patchy infiltrates and air bronchograms. The other options are either delayed (TTN), infectious (congenital pneumonia), structural (hypoplasia) or chronic (BPD)."
+  },
+  {
+   "q": "Which of the following is a common complication of meconium aspiration syndrome that can worsen hypoxia?",
+   "o": [
+    "Primary pulmonary hypertension of the newborn",
+    "Bronchial asthma",
+    "Pulmonary embolism",
+    "Pulmonary hypertension secondary to sepsis",
+    "Pulmonary hypertension due to congenital heart disease"
+   ],
+   "a": 0,
+   "e": "Primary pulmonary hypertension of the newborn (PPHN) is a frequent complication of MAS and worsens hypoxia. Asthma and embolism are unlikely in a newborn; sepsis‑related hypertension is secondary, not primary; congenital heart disease is a separate entity."
+  },
+  {
+   "q": "A term infant with MAS requires oxygen support. Which bedside sign best indicates the need for escalation to CPAP or intubation?",
+   "o": [
+    "SpO2 <88% on room air",
+    "SpO2 90% on 2 L/min O2",
+    "SpO2 92% on 1 L/min O2",
+    "SpO2 95% on 1 L/min O2",
+    "SpO2 93% on 2 L/min O2"
+   ],
+   "a": 0,
+   "e": "SpO2 <88% on room air signals severe hypoxia requiring advanced support. The other values are above the threshold for escalation."
+  },
+  {
+   "q": "In a low‑resource setting, which investigation is most practical to confirm meconium aspiration syndrome?",
+   "o": [
+    "Chest X‑ray showing patchy infiltrates",
+    "Arterial blood gas with PaO2 <50 mmHg",
+    "Pulse oximetry showing SpO2 <88%",
+    "Bronchoscopy with lavage",
+    "CT scan of the chest"
+   ],
+   "a": 0,
+   "e": "Chest X‑ray is the most accessible and diagnostic imaging for MAS. ABG, pulse oximetry, bronchoscopy and CT are less available or unnecessary for diagnosis."
+  },
+  {
+   "q": "A 2‑day‑old infant with MAS has a chest X‑ray showing a unilateral hyperinflated lung with a collapsed segment. Which mechanism best explains this radiographic finding?",
+   "o": [
+    "Bronchial obstruction by inspissated meconium",
+    "Pulmonary embolism",
+    "Congenital diaphragmatic hernia",
+    "Pulmonary hypoplasia",
+    "Bronchial stenosis"
+   ],
+   "a": 0,
+   "e": "Meconium plugs obstruct bronchi, causing air trapping and hyperinflation with a collapsed distal segment. The other options do not produce this pattern."
+  },
+  {
+   "q": "Which of the following is a key component of supportive care for a term infant with MAS in a low‑resource hospital?",
+   "o": [
+    "Early initiation of high‑flow nasal cannula oxygen",
+    "Routine use of surfactant therapy",
+    "Administration of intravenous antibiotics",
+    "Immediate intubation for all infants",
+    "Routine chest physiotherapy"
+   ],
+   "a": 0,
+   "e": "High‑flow nasal cannula oxygen is a practical, low‑cost supportive measure. Surfactant is not routinely used for MAS, antibiotics are not first‑line unless infection suspected, intubation is reserved for severe cases, and chest physiotherapy is not evidence‑based for MAS."
+  },
+  {
+   "q": "A term newborn has respiratory distress after delivery through thick meconium-stained liquor. Which immediate step is most appropriate before routine care?",
+   "o": [
+    "Suction the mouth and nose only if the baby is not vigorous",
+    "Routine deep tracheal suction for all meconium-stained babies",
+    "Dry and stimulate only, no airway suction",
+    "Give prophylactic antibiotics immediately",
+    "Perform chest physiotherapy before assessment"
+   ],
+   "a": 0,
+   "e": "Suction the airway only when the baby is not vigorous; routine intrapartum or deep suction of vigorous infants is not recommended. Antibiotics are not given prophylactically without signs of infection, and chest physiotherapy is not the first step."
+  },
+  {
+   "q": "A toddler presents with sudden cough and stridor after playing with small plastic pieces. Which finding most supports foreign-body aspiration?",
+   "o": [
+    "Gradual fever and productive cough over three days",
+    "Unilateral decreased air entry with wheeze",
+    "Bilateral fine crackles with central cyanosis",
+    "Generalised urticaria and lip swelling",
+    "Bilateral equal air entry with normal chest exam"
+   ],
+   "a": 1,
+   "e": "Unilateral decreased air entry with wheeze suggests airway obstruction from an aspirated foreign body. Fever and productive cough suggest infection, urticaria suggests allergy, and a normal exam makes aspiration unlikely."
+  },
+  {
+   "q": "An infant with gastro-oesophageal reflux has recurrent wheezing and recurrent pneumonia. Which complication is most likely from repeated aspiration of gastric contents?",
+   "o": [
+    "Aspiration pneumonitis progressing to aspiration pneumonia",
+    "Meconium aspiration syndrome",
+    "Bronchial asthma as the sole diagnosis",
+    "Pulmonary hypertension of the newborn",
+    "Pleural effusion as the first sign"
+   ],
+   "a": 0,
+   "e": "Repeated aspiration of gastric contents causes aspiration pneumonitis and can lead to aspiration pneumonia. MAS occurs around birth in term infants, PPHN is a newborn vascular problem, and pleural effusion is not the typical first sign."
+  },
+  {
+   "q": "A child with suspected aspiration has marked wheeze and oxygen saturation 90% on room air. How is this severity classified?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical",
+    "Not classifiable"
+   ],
+   "a": 1,
+   "e": "Marked wheeze with SpO2 88-92% on room air fits moderate severity. Mild is SpO2 above 92%, and severe is SpO2 below 88% with cyanosis, apnea, or need for intubation or CPAP."
+  },
+  {
+   "q": "A term baby with meconium aspiration syndrome develops severe hypoxaemia unresponsive to oxygen. Which associated condition should be suspected?",
+   "o": [
+    "Persistent pulmonary hypertension of the newborn",
+    "Congenital diaphragmatic hernia as the primary cause",
+    "Primary immunodeficiency",
+    "Gastro-oesophageal reflux",
+    "Acute bronchiolitis"
+   ],
+   "a": 0,
+   "e": "MAS is commonly associated with persistent pulmonary hypertension of the newborn due to in utero stress and thickened pulmonary vessels, causing severe hypoxaemia. The other options are not typical direct associations."
+  },
+  {
+   "q": "A child aspirates a radiopaque foreign body and remains stable with normal oxygen saturation. Which management is most appropriate?",
+   "o": [
+    "Urgent bronchoscopy to remove the foreign body",
+    "Immediate chest physiotherapy",
+    "Observation only without airway assessment",
+    "Broad-spectrum antibiotics alone",
+    "Nebulised adrenaline as definitive treatment"
+   ],
+   "a": 0,
+   "e": "A stable child with an aspirated foreign body still needs urgent bronchoscopy for removal because retained material can cause obstruction or infection. Observation, antibiotics, or adrenaline alone do not remove the object."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four key features of Meconium Aspiration Syndrome in a term newborn.",
+   "marks": 5,
+   "answer": "Meconium-stained amniotic fluid at birth; respiratory distress within first hours; diffuse or patchy lung opacity on chest X-ray; associated persistent pulmonary hypertension indicated by right ventricular hypertrophy or ductus-dependent circulation."
+  },
+  {
+   "q": "Describe the mechanism leading to persistent pulmonary hypertension in Meconium Aspiration Syndrome.",
+   "marks": 5,
+   "answer": "Chronic in utero stress from meconium exposure causes pulmonary vascular thickening and remodeling. This increases pulmonary vascular resistance, leading to right-to-left shunting at the foramen ovale and ductus arteriosus, resulting in hypoxemia."
+  },
+  {
+   "q": "Identify three clinical signs differentiating moderate from severe aspiration pneumonia in a 2-year-old.",
+   "marks": 5,
+   "answer": "Moderate: marked wheeze, SpO2 88-92% on room air. Severe: cyanosis, apnea, SpO2 <88%, inability to maintain airway, need for intubation or CPAP. Chest indrawing present in both but severe cases show silent chest or exhaustion."
+  },
+  {
+   "q": "Outline the initial bedside investigations for a child presenting with acute respiratory distress after foreign-body aspiration.",
+   "marks": 5,
+   "answer": "Bedside assessment of air entry and tracheal position; pulse oximetry for SpO2; chest X-ray to look for hyperinflation, atelectasis, or pneumomediastinum; and if available, endoscopy for visualisation and removal."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, and management of aspiration syndromes in children presenting to a low-resource hospital.",
+   "marks": 20,
+   "answer": "### Causes (5 marks) Aspiration syndromes in this setting include meconium aspiration in term infants, foreign-body aspiration (often peanuts or seeds) in toddlers, gastric content aspiration in children with gastro-oesophageal reflux, and inhalation of blood or toxins from trauma. In low-resource hospitals, poor perinatal care and delayed presentation increase severity.### Pathophysiology (5 marks) Aspirated material causes chemical pneumonitis via enzymatic injury and surfactant inactivation, leading to alveolar collapse and ventilation-perfusion mismatch. Bacterial colonisation may follow, causing aspiration pneumonia. In meconium aspiration, chronic in utero stress induces pulmonary vascular thickening, raising pulmonary resistance and causing persistent pulmonary hypertension.### Clinical features (5 marks) Presentation ranges from sudden cough and wheeze (foreign body) to gradual onset of fever, cough, and dyspnoea (pneumonia). Severe cases show cyanosis, apnoea, silent chest, and respiratory failure. Features depend on the aspirate type: meconium causes immediate distress; foreign bodies may cause unilateral air loss; gastric contents often result in recurrent pneumonia.### Investigations (3 marks) Bedside SpO2 monitoring, chest X-ray (showing hyperinflation, atelectasis, or infiltrates), and blood gas if available. In resource-limited settings, pulse oximetry and clinical severity scoring (oxygen requirement) guide management. Endoscopy is the gold standard for foreign-body localisation but may be unavailable.### Management (2 marks) Mild cases require supplemental oxygen and airway clearance. Moderate-severe cases need nasopharyngeal or mechanical ventilation. Antibiotics are added if secondary infection is suspected. Foreign-body aspiration requires rigid bronchoscopy for removal. Prognosis is good with timely oxygen and airway support."
+  }
  ],
  "related": [
-  "Meconium Aspiration Syndrome",
-  "Foreign‑Body Aspiration",
-  "Aspiration Pneumonia",
-  "Persistent Pulmonary Hypertension of the Newborn",
-  "Bronchiolitis",
-  "Asthma",
-  "Gastro‑oesophageal Reflux",
-  "Cleft Palate"
+  "Meconium aspiration syndrome",
+  "Foreign-body aspiration",
+  "Aspiration pneumonia",
+  "Gastro-oesophageal reflux",
+  "Persistent pulmonary hypertension of the newborn",
+  "Respiratory distress in the newborn",
+  "Stridor in children",
+  "Wheeze in children"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-22",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

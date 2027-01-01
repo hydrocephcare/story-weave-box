@@ -1,135 +1,466 @@
 {
  "medical": true,
+ "clinicalScope": "Anatomy of the pituitary gland in Year 4 clinical students",
+ "title": "Pituitary Gland Anatomy",
  "subject": "Anatomy",
- "summary": "The pituitary gland is a pea‑sized endocrine organ in the sella turcica that links the brain to the rest of the body. Its anterior and posterior lobes secrete distinct hormones that regulate growth, metabolism, reproduction, and water balance.",
+ "summary": "The pituitary gland is a pea-sized endocrine organ in the sella turcica that links the brain to the body. It has anterior and posterior lobes that secrete hormones regulating growth, metabolism, reproduction and water balance.",
  "aka": [
-  "hypophysis",
-  "master gland"
+  "Hypophysis"
+ ],
+ "glance": [
+  {
+   "a": "Location",
+   "b": "Sella turcica, below hypothalamus"
+  },
+  {
+   "a": "Anterior lobe",
+   "b": "Produces GH, ACTH, TSH, FSH, LH, prolactin"
+  },
+  {
+   "a": "Posterior lobe",
+   "b": "Stores ADH and oxytocin from hypothalamus"
+  },
+  {
+   "a": "Blood supply",
+   "b": "Portal system from hypothalamus + inferior hypophyseal arteries"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "The pituitary sits at the base of the skull, beneath the hypothalamus, and is the central hub of the endocrine system.",
+   "h": "Definition and anatomical overview",
+   "p": "The pituitary gland is a small endocrine organ in the sella turcica that connects the brain to the rest of the body via hormonal signals. It consists of anterior and posterior lobes with distinct embryological origins and hormone secretions.",
    "b": [
-    "Two lobes: anterior (adenohypophysis) and posterior (neurohypophysis)",
-    "Connected to hypothalamus by the pituitary stalk"
-   ]
-  },
-  {
-   "h": "Location and structure",
-   "p": "It occupies the sella turcica of the sphenoid bone, protected by the diaphragma sellae.",
-   "b": [
-    "Anterior lobe: glandular cells, derived from oral ectoderm",
-    "Posterior lobe: neural tissue, extension of hypothalamic axons"
-   ]
-  },
-  {
-   "h": "Relations",
-   "p": "Laterally bounded by cavernous sinuses, superiorly by the optic chiasm, and inferiorly by the sphenoid sinus.",
-   "b": [
-    "Compression of optic chiasm → bitemporal hemianopia",
-    "Cavernous sinus involvement → ophthalmoplegia"
-   ]
-  },
-  {
-   "h": "Blood supply",
-   "p": "Arterial blood reaches the anterior lobe via the hypophyseal portal system; the posterior lobe receives direct arterial branches.",
-   "b": [
-    "Superior hypophyseal arteries → portal veins → anterior lobe",
-    "Inferior hypophyseal arteries → posterior lobe"
-   ]
-  },
-  {
-   "h": "Nerve supply",
-   "p": "The posterior lobe is innervated by hypothalamic neurosecretory axons; the anterior lobe lacks direct innervation.",
-   "b": [
-    "ADH and oxytocin travel down axons to be released from posterior lobe",
-    "Anterior hormones released in response to hypothalamic releasing/inhibiting hormones"
-   ]
-  },
-  {
-   "h": "Function",
-   "p": "The anterior pituitary secretes six tropic hormones; the posterior pituitary stores and releases ADH and oxytocin.",
-   "b": [
-    "ACTH → adrenal cortisol",
-    "TSH → thyroid hormones",
-    "GH → growth & metabolism",
-    "LH/FSH → gonadal function",
-    "Prolactin → lactation",
-    "ADH → water reabsorption",
-    "Oxytocin → uterine contraction & milk ejection"
-   ]
-  },
-  {
-   "h": "Clinical relevance and injuries",
-   "p": "Disorders arise from tumours, vascular events, infection, or trauma, altering hormone output and causing systemic effects.",
-   "b": [
-    "Pituitary adenoma (most common) – may cause excess hormone or mass effect",
-    "Sheehan syndrome – postpartum infarction, leads to panhypopituitarism",
-    "Pituitary apoplexy – hemorrhagic infarct, sudden headache, visual loss, adrenal crisis",
-    "Infections (TB, HIV) can involve the gland, especially in low‑resource settings"
+    "Anterior lobe (adenohypophysis) derives from Rathke's pouch epithelium",
+    "Posterior lobe (neurohypophysis) derives from hypothalamic neuroectoderm",
+    "Anterior lobe secretes six hormones: GH, ACTH, TSH, FSH, LH, prolactin",
+    "Posterior lobe stores and releases oxytocin and vasopressin (ADH)",
+    "Growth hormone regulates somatic growth and metabolism throughout life",
+    "Prolactin stimulates milk production and is under tonic dopamine inhibition"
    ],
    "t": [
     {
-     "a": "MRI of sellar region",
-     "b": "What structural abnormality is present? → Detect adenoma size, cavernous sinus invasion, apoplexy"
+     "a": "Hormone levels",
+     "b": "Blood tests measure anterior and posterior lobe hormones to assess function"
     },
     {
-     "a": "Serum cortisol (8 am) + ACTH stimulation test",
-     "b": "Is adrenal axis intact? → Low cortisol with blunted response indicates secondary adrenal insufficiency"
-    },
-    {
-     "a": "Serum prolactin",
-     "b": "Is hyperprolactinemia present? → Elevated level suggests stalk effect or prolactinoma"
+     "a": "Imaging",
+     "b": "MRI of sella turcica visualises gland size and sellar abnormalities"
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on hormone patterns, visual field testing, and emergency management of adrenal crisis.",
+   "h": "Embryological development",
+   "p": "The pituitary gland develops from two distinct embryonic sources that fuse during gestation to form the mature gland with anterior and posterior lobes.",
    "b": [
-    "Bitemporal hemianopia → lesion compressing optic chiasm",
-    "Low cortisol with normal ACTH → secondary adrenal insufficiency",
-    "Sudden severe headache + ophthalmoplegia → pituitary apoplexy"
+    "Rathke's pouch forms the anterior lobe from oral ectoderm at 4-5 weeks gestation",
+    "Hypothalamic neuroectoderm evaginates to form the posterior lobe stalk (infundibulum)",
+    "The two components meet and fuse around the 12th week of fetal development",
+    "Disorders of fusion can cause cleft palate or pituitary hypoplasia",
+    "Maternal diabetes or radiation exposure can disrupt normal pituitary development",
+    "Persistent fetal Rathke's pouch may present as craniopharyngioma later in life"
+   ],
+   "t": [
+    {
+     "a": "Genetic syndromes",
+     "b": "Mutations in transcription factors (e.g., PIT1, PROP1) cause combined pituitary hormone deficiency"
+    },
+    {
+     "a": "Imaging",
+     "b": "MRI shows pituitary size and ectopic posterior pituitary in developmental disorders"
+    }
+   ]
+  },
+  {
+   "h": "Gross anatomy and relations",
+   "p": "The pituitary gland sits in the sella turcica of the sphenoid bone, surrounded by critical neurovascular structures in the basal skull base.",
+   "b": [
+    "Anterior lobe is larger and constitutes 80% of glandular mass",
+    "Posterior lobe is smaller, posterior and more superficial to the anterior lobe",
+    "Superiorly, the hypothalamus attaches via the infundibulum and optic chiasm",
+    "Inferiorly, the gland rests on the diaphragma sellae and pituitary stalk",
+    "Laterally, internal carotid arteries course on each side of the sella",
+    "Medially, the tuberculum sellae and planum sphenoidale form the anterior wall",
+    "Suprasellar extension can compress the optic chiasm causing bitemporal hemianopia"
+   ],
+   "t": [
+    {
+     "a": "Visual fields",
+     "b": "Bitemporal hemianopia indicates optic chiasm compression from sellar mass"
+    },
+    {
+     "a": "Carotid artery",
+     "b": "Surgical approach must avoid injuring internal carotid arteries lateral to sella"
+    }
+   ]
+  },
+  {
+   "h": "Blood supply",
+   "p": "The pituitary receives dual blood supply from the hypothalamic-pituitary portal system and systemic circulation, enabling both neural and hormonal regulation.",
+   "b": [
+    "Portal venous system carries hypothalamic releasing/inhibiting hormones to anterior lobe",
+    "Superior hypophyseal artery originates from internal carotid artery plexus",
+    "Portal veins drain into inferior hypophyseal plexus surrounding posterior lobe",
+    "Inferior hypophyseal arteries supply posterior lobe directly from systemic circulation",
+    "Venous drainage occurs via cavernous sinuses and sella venous plexus",
+    "Blood flow regulation ensures anterior lobe responds to hypothalamic signals rapidly",
+    "Isolated posterior lobe infarction causes diabetes insipidus; anterior infarction causes hypopituitarism"
+   ],
+   "t": [
+    {
+     "a": "Osmolality",
+     "b": "Low serum osmolality with high urine output suggests posterior lobe dysfunction (diabetes insipidus)"
+    },
+    {
+     "a": "GH stimulation test",
+     "b": "Low GH response to provocative testing confirms anterior pituitary insufficiency"
+    }
+   ]
+  },
+  {
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "The pituitary gland receives dual innervation and vascular supply critical for its function and clinical assessment.",
+   "b": [
+    "Anterior lobe supplied by superior hypophyseal artery from internal carotid artery",
+    "Posterior lobe innervated by hypothalamic neurons via infundibular stalk",
+    "Portal venous system connects hypothalamus to anterior pituitary for hormone regulation",
+    "Lymphatic drainage follows venous pathways to retropharyngeal and deep cervical nodes",
+    "Cranial nerves III, V1, and VI traverse the cavernous sinus near the gland",
+    "Sellar region lymphatics drain into jugular lymph trunk on ipsilateral side"
+   ],
+   "t": [
+    {
+     "a": "MRI pituitary protocol",
+     "b": "Visualizes gland anatomy, stalk, and cavernous sinus; normal pituitary height 3-6mm"
+    }
+   ]
+  },
+  {
+   "h": "Histology and microanatomy",
+   "p": "The pituitary contains distinct cell types organized into anterior and posterior lobes with specialized architecture.",
+   "b": [
+    "Anterior lobe: chromophobic and chromophobic cells arranged in cords around sinusoids",
+    "Five hormone-secreting cell types: somatotrophs, lactotrophs, corticotrophs, thyrotrophs, gonadotrophs",
+    "Posterior lobe: neurohypophysis with axon terminals from hypothalamic supraoptic and paraventricular nuclei",
+    "Rathke's pouch origin explains embryological derivation from oral ectoderm",
+    "Intermediate lobe: rudimentary in humans, produces melanocyte-stimulating hormone",
+    "Stroma contains fenestrated capillaries and supporting glial-like cells"
+   ],
+   "t": [
+    {
+     "a": "Immunohistochemistry",
+     "b": "Labels specific hormone subtypes; confirms tumour origin and hormone production"
+    }
+   ]
+  },
+  {
+   "h": "Functions and biomechanics",
+   "p": "The pituitary integrates hypothalamic signals to maintain homeostasis across growth, reproduction, and stress responses.",
+   "b": [
+    "Anterior pituitary secretes six tropic hormones controlling thyroid, adrenal, and gonadal axes",
+    "Growth hormone regulates linear growth, metabolism, and IGF-1 production in liver",
+    "Prolactin stimulates milk production; inhibited by dopamine from hypothalamus",
+    "Posterior pituitary releases oxytocin and vasopressin (antidiuretic hormone) from nerve endings",
+    "Hormone secretion follows circadian rhythms and negative feedback loops",
+    "Stress activates corticotropin-releasing hormone and subsequent ACTH release"
+   ],
+   "t": [
+    {
+     "a": "IGF-1 level",
+     "b": "Surrogate marker for growth hormone activity; elevated in acromegaly, low in deficiency"
+    }
+   ]
+  },
+  {
+   "h": "Applied anatomy and clinical correlations",
+   "p": "Pituitary pathology presents with characteristic visual, hormonal, and end-organ features demanding prompt recognition.",
+   "b": [
+    "Pituitary adenomas present with bitemporal hemianopia from optic chiasm compression",
+    "Macroadenomas >10mm; microadenomas <10mm on MRI",
+    "Visual field testing mandatory at diagnosis and follow-up",
+    "Hormone excess: prolactinoma most common; treated with cabergoline first-line",
+    "Hormone deficiency: hypopituitarism from infiltrative disease or surgery",
+    "Empty sella syndrome: herniation of subarachnoid space into sellar compartment",
+    "Craniopharyngioma: adamantinomatous cysts near optic chiasm in children/adolescents"
+   ],
+   "t": [
+    {
+     "a": "Serum hormone panel",
+     "b": "Baseline TSH, free T4, LH, FSH, oestradiol/testosterone, prolactin, IGF-1; interpretation depends on clinical context"
+    }
+   ]
+  },
+  {
+   "h": "Common injuries and pathology",
+   "p": "The pituitary gland is a pea-sized organ in the sella turcica that links the brain to the body. Disorders cause excess or deficiency of pituitary hormones, often from adenomas or trauma.",
+   "b": [
+    "Prolactinoma is the most common pituitary adenoma, causing galactorrhoea and infertility",
+    "Craniopharyngioma arises from remnants of Rathke's pouch, presenting in children and young adults",
+    "Empty sella syndrome features herniation of subarachnoid space into the sella turcica",
+    "Sheehan's syndrome is postpartum pituitary necrosis causing panhypopituitarism",
+    "Traumatic hypopituitarism may present acutely after severe head injury",
+    "Langerhans cell histiocytosis can infiltrate the pituitary causing diabetes insipidus"
+   ]
+  },
+  {
+   "h": "Imaging and examination",
+   "p": "Neuroimaging localises the lesion and assesses sellar anatomy; clinical examination identifies hormone excess or deficit.",
+   "b": [
+    "MRI of the brain with contrast is the investigation of choice for pituitary lesions",
+    "Visual field testing detects bitemporal hemianopia from optic chiasm compression",
+    "Fundoscopy may show papilloedema in raised intracranial pressure",
+    "Hormone assays measure prolactin, GH, ACTH, TSH, FSH, LH and cortisol levels",
+    "Gonadotrophin-releasing hormone stimulation test assesses pituitary reserve",
+    "Ophthalmological review is mandatory for any sellar mass presentation"
+   ]
+  },
+  {
+   "h": "Variations and congenital anomalies",
+   "p": "Developmental variants and structural anomalies of the pituitary region exist, some clinically silent.",
+   "b": [
+    "Pituitary hypoplasia is a congenital reduction in gland size, often syndromic",
+    "Rathke's cleft cyst is a benign retention cyst from embryological remnants",
+    "Sellar duplication may mimic pathology on imaging without symptoms",
+    "Enlarged sella turcica can be familial or due to chronic increased intracranial pressure",
+    "Congenital hypopituitarism may present with neonatal hypoglycaemia and jaundice",
+    "Familial isolated pituitary adenomas show autosomal dominant inheritance patterns"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect structured assessment of pituitary function, localisation and red flags. History and examination must exclude alternative causes.",
+   "b": [
+    "Always assess for visual disturbance and document any field defects systematically",
+    "Check for galactorrhoea, infertility, menstrual irregularities or impotence as key clues",
+    "Examine for features of hypopituitarism: pallor, cool dry skin, low blood pressure",
+    "Review medication history for drugs causing hyperprolactinaemia (antipsychotics, opioids)",
+    "Assess for signs of raised intracranial pressure: headache, nausea, vomiting",
+    "Structure management plan around hormone replacement, tumour control and surveillance"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden severe headache with vomiting and visual loss (possible pituitary apoplexy)",
-  "Acute adrenal crisis: hypotension, hyponatremia, hypoglycemia after pituitary injury",
-  "Rapidly worsening visual field defects"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does a prolactinoma cause loss of libido?",
-   "a": "Excess prolactin suppresses GnRH, lowering LH/FSH and testosterone/estrogen."
+   "q": "What are the five main cell types in the anterior pituitary gland?",
+   "a": "Somatotrophs, lactotrophs, corticotrophs, thyrotrophs, and gonadotrophs, each secreting growth hormone, prolactin, ACTH, TSH, and FSH/LH respectively."
   },
   {
-   "q": "Can a pituitary tumour cause diabetes insipidus?",
-   "a": "Only if the posterior lobe or stalk is damaged, reducing ADH release."
+   "q": "What is the role of the hypothalamus in pituitary function?",
+   "a": "The hypothalamus regulates pituitary hormone secretion through releasing and inhibiting hormones, controlling temperature, hunger, thirst, circadian rhythms, and autonomic functions."
   },
   {
-   "q": "What is the first step in managing suspected pituitary apoplexy?",
-   "a": "Stabilize airway, give high‑dose IV steroids, and arrange urgent MRI."
+   "q": "What are two other causes of pituitary disorders besides tumors?",
+   "a": "Cranial irradiation and head trauma are other causes of pituitary disorders."
   }
  ],
  "exam": [
-  "Explain how a pituitary adenoma can produce both hormonal excess and visual field loss.",
-  "Describe the diagnostic work‑up for secondary hypothyroidism.",
-  "List the emergency treatment for pituitary apoplexy and the rationale."
+  "Describe the anatomical location and connections of the pituitary gland — a pea-sized organ in the sella turcica linked to the hypothalamus via the infundibulum, with anterior and posterior lobes secreting distinct hormones.",
+  "List the five anterior pituitary cell types and the hormone each secretes — somatotrophs (growth hormone), lactotrophs (prolactin), corticotrophs (ACTH), thyrotrophs (TSH), and gonadotrophs (FSH/LH).",
+  "Outline the hypothalamic-pituitary-gonadal axis — GnRH from hypothalamus stimulates FSH and LH from anterior pituitary, acting on ovaries or testes to produce sex steroids.",
+  "Explain the countercurrent vascular system between hypothalamus and posterior pituitary — hypothalamic neurons produce oxytocin and vasopressin (ADH) transported down axons and released into circulation.",
+  "Describe the clinical features of hypopituitarism — deficiencies in one or more pituitary hormones leading to fatigue, growth failure, infertility, or inability to concentrate urine.",
+  "Describe the clinical features of hyperpituitarism — excess hormone secretion, such as gigantism or acromegaly from growth hormone excess, or prolactinoma symptoms.",
+  "Explain why visual field testing is important in pituitary pathology — the gland sits above the optic chiasm; tumors can compress it causing bitemporal hemianopia.",
+  "Describe the approach to investigating a suspected pituitary disorder — baseline hormone levels, dynamic stimulation or suppression tests, and MRI of the sellar region.",
+  "Discuss the effect of long-standing primary hypothyroidism on the pituitary gland — it can cause enlargement (pituitary hyperplasia) sometimes leading to headaches and visual disturbances.",
+  "Identify two non-tumour causes of pituitary dysfunction — cranial irradiation and head trauma, as well as infiltrative diseases like Langerhans cell histiocytosis.",
+  "Explain the role of the pituitary gland in water balance — posterior pituitary releases ADH, and disorders cause diabetes insipidus or syndrome of inappropriate antidiuretic hormone secretion."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old woman presents with bitemporal hemianopia and galactorrhea. Which hormone excess is most likely?",
+   "o": [
+    "Growth hormone",
+    "Thyroid-stimulating hormone",
+    "Prolactin",
+    "Adrenocorticotropic hormone",
+    "Antidiuretic hormone"
+   ],
+   "a": 2,
+   "e": "A prolactinoma compresses the optic chiasm causing bitemporal hemianopia and stimulates milk production. Other pituitary hormones do not cause galactorrhea."
+  },
+  {
+   "q": "A 45-year-old man with untreated hypothyroidism develops headaches and visual field defects. Pituitary imaging shows enlargement. What is the primary mechanism?",
+   "o": [
+    "Prolactinoma",
+    "Pituitary hyperplasia due to TRH excess",
+    "Pituitary hyperplasia due to TSH excess",
+    "Empty sella syndrome",
+    "Craniopharyngioma"
+   ],
+   "a": 1,
+   "e": "Long-standing primary hypothyroidism increases TRH secretion, which stimulates thyrotrophs, causing pituitary enlargement. This is not a tumor but reactive hyperplasia."
+  },
+  {
+   "q": "Which finding on physical examination localizes a pituitary tumor to the optic chiasm?",
+   "o": [
+    "Loss of visual acuity",
+    "Bitemporal hemianopia",
+    "Homonymous hemianopia",
+    "Papilledema",
+    "Third nerve palsy"
+   ],
+   "a": 1,
+   "e": "The optic chiasm sits above the sella turcica; tumor growth compresses the crossing nasal retinal fibers, causing bitemporal hemianopia."
+  },
+  {
+   "q": "A patient with suspected acromegaly has an IGF-1 level. Which statement best guides diagnosis?",
+   "o": [
+    "IGF-1 is diagnostic if above the age-adjusted upper reference limit",
+    "IGF-1 is diagnostic if below the age-adjusted upper reference limit",
+    "IGF-1 is diagnostic only if GH is suppressed on glucose loading",
+    "IGF-1 is diagnostic only if GH is elevated on glucose loading",
+    "IGF-1 is not useful for acromegaly diagnosis"
+   ],
+   "a": 0,
+   "e": "IGF-1 is the preferred screening test; a level above the age-adjusted upper reference limit is consistent with acromegaly. GH suppression on glucose loading confirms the diagnosis."
+  },
+  {
+   "q": "Which investigation is first-line to differentiate a pituitary adenoma from other sellar masses?",
+   "o": [
+    "Non-contrast CT scan",
+    "MRI brain with pituitary protocol",
+    "Skull X-ray",
+    "Serum calcium",
+    "Lumbar puncture"
+   ],
+   "a": 1,
+   "e": "MRI with pituitary protocol provides superior soft tissue resolution to visualize the adenoma, its relationship to the optic chiasm, and sellar contents. CT is inferior for pituitary detail."
+  },
+  {
+   "q": "A 28-year-old woman with bitemporal hemianopia and a sellar mass has prolactin 85 mIU/L. What is the most appropriate initial management?",
+   "o": [
+    "Transsphenoidal surgery",
+    "Cabergoline",
+    "Observation only",
+    "Radiotherapy",
+    "Hormone replacement"
+   ],
+   "a": 1,
+   "e": "For prolactinomas, dopamine agonists like cabergoline are first-line; they shrink the tumor and normalize prolactin. Surgery is reserved for intolerance or resistance."
+  },
+  {
+   "q": "A 30-year-old woman has amenorrhoea, galactorrhoea and bitemporal hemianopia. Serum prolactin is 12,000 mIU/L. MRI shows a 2.5 cm pituitary mass. What is the most appropriate initial management?",
+   "o": [
+    "Transsphenoidal surgery",
+    "Dopamine agonist therapy",
+    "External beam radiotherapy",
+    "Observation with repeat MRI in 6 months",
+    "Octreotide therapy"
+   ],
+   "a": 1,
+   "e": "A large prolactinoma with visual field loss is treated first with a dopamine agonist such as cabergoline or bromocriptine, which lowers prolactin and shrinks the tumour. Surgery is reserved for drug failure, intolerance, apoplexy, or compression not responding to medical therapy. Radiotherapy is for refractory or recurrent disease. Octreotide is used for acromegaly or neuroendocrine tumours, not prolactinoma."
+  },
+  {
+   "q": "A patient with acromegaly has persistently high IGF-1 after transsphenoidal surgery. Which drug class is most appropriate as primary medical therapy?",
+   "o": [
+    "Dopamine agonist",
+    "Somatostatin analogue",
+    "Glucocorticoid",
+    "Thyroid hormone",
+    "Oestrogen"
+   ],
+   "a": 1,
+   "e": "Somatostatin analogues such as octreotide or lanreotide reduce growth hormone secretion and IGF-1 and are first-line medical treatment for acromegaly after incomplete surgery. Dopamine agonists are second-line or used if prolactin is co-secreted. Glucocorticoids, thyroid hormone and oestrogen do not treat acromegaly."
+  },
+  {
+   "q": "A patient develops severe headache, vomiting, visual loss and altered consciousness after pituitary tumour diagnosis. What is the most likely complication?",
+   "o": [
+    "Pituitary apoplexy",
+    "Diabetes insipidus",
+    "Pituitary adenoma rupture",
+    "Meningitis",
+    "Subarachnoid haemorrhage"
+   ],
+   "a": 0,
+   "e": "Pituitary apoplexy is acute haemorrhage or infarction of a pituitary tumour causing sudden headache, vomiting, visual loss, ophthalmoplegia and altered consciousness. It is an endocrine emergency needing urgent assessment and often neurosurgical or endocrine management. Diabetes insipidus causes polyuria and polydipsia, not this acute neurological picture."
+  },
+  {
+   "q": "A pregnant woman with a prolactinoma wishes to continue her dopamine agonist. Which drug is preferred in pregnancy?",
+   "o": [
+    "Cabergoline",
+    "Bromocriptine",
+    "Octreotide",
+    "Pegvisomant",
+    "Levothyroxine"
+   ],
+   "a": 1,
+   "e": "Bromocriptine has the longest safety record in pregnancy and is preferred when treatment is needed during pregnancy. Cabergoline is used but has less pregnancy experience. Octreotide and pegvisomant are for acromegaly. Levothyroxine treats hypothyroidism, not prolactinoma."
+  },
+  {
+   "q": "A patient with panhypopituitarism is started on hydrocortisone and levothyroxine. In what order should replacement begin?",
+   "o": [
+    "Hydrocortisone first, then levothyroxine",
+    "Levothyroxine first, then hydrocortisone",
+    "Start both simultaneously",
+    "Levothyroxine only",
+    "Hydrocortisone only"
+   ],
+   "a": 0,
+   "e": "Glucocorticoid replacement must be started before thyroid hormone in adrenal insufficiency because thyroxine increases cortisol clearance and can precipitate an adrenal crisis. Hydrocortisone is given first, then levothyroxine is introduced and titrated. Starting both together without glucocorticoid cover is unsafe."
+  },
+  {
+   "q": "A patient after transsphenoidal surgery passes 5 litres of dilute urine daily with urine osmolality 150 mOsm/kg and serum sodium 148 mmol/L. What is the most likely complication?",
+   "o": [
+    "Central diabetes insipidus",
+    "SIADH",
+    "Adrenal crisis",
+    "Hypothyroidism",
+    "Hyperglycaemia"
+   ],
+   "a": 0,
+   "e": "Central diabetes insipidus occurs after pituitary surgery when antidiuretic hormone secretion falls, causing polyuria, dilute urine, thirst and hypernatraemia. SIADH causes concentrated urine and hyponatraemia. Adrenal crisis causes hypotension and shock. Hypothyroidism and hyperglycaemia do not cause this pattern."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the two lobes of the pituitary gland and state one hormone secreted by each lobe.",
+   "marks": 5,
+   "answer": "The pituitary gland has an anterior lobe (adenohypophysis) and a posterior lobe (neurohypophysis). The anterior lobe secretes adrenocorticotropic hormone. The posterior lobe secretes antidiuretic hormone."
+  },
+  {
+   "q": "Describe the anatomical position of the pituitary gland and name the bony cavity in which it sits.",
+   "marks": 5,
+   "answer": "The pituitary gland is a pea-sized endocrine organ located at the base of the brain. It sits in the sella turcica of the sphenoid bone and connects to the hypothalamus via the pituitary stalk."
+  },
+  {
+   "q": "List four anterior pituitary hormones and give one main action of each.",
+   "marks": 5,
+   "answer": "Adrenocorticotropic hormone stimulates the adrenal cortex. Thyroid-stimulating hormone stimulates the thyroid gland. Growth hormone promotes body growth. Luteinizing hormone regulates gonadal function."
+  },
+  {
+   "q": "State the relationship between the hypothalamus and the pituitary gland.",
+   "marks": 5,
+   "answer": "The hypothalamus controls pituitary activity through releasing hormones delivered by the pituitary stalk. It also produces antidiuretic hormone and oxytocin, which are stored in the posterior pituitary."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the anatomy of the pituitary gland, including its lobes, cell types, hormones, blood supply and clinical relevance.",
+   "marks": 20,
+   "answer": "**Anatomy and lobes (4 marks)** The pituitary gland is a pea-sized endocrine organ at the base of the brain. It lies in the sella turcica of the sphenoid bone and connects to the hypothalamus by the pituitary stalk. It has two lobes: the anterior lobe or adenohypophysis and the posterior lobe or neurohypophysis. **Anterior pituitary cell types and hormones (6 marks)** The anterior lobe contains acidophils, basophils and chromophobes. Acidophils include somatotrophs secreting growth hormone and lactotrophs secreting prolactin. Basophils include corticotrophs secreting adrenocorticotropic hormone, thyrotrophs secreting thyroid-stimulating hormone and gonadotrophs secreting luteinizing hormone and follicle-stimulating hormone. **Posterior pituitary hormones (4 marks)** The posterior lobe does not synthesize hormones. It stores and releases antidiuretic hormone and oxytocin, which are produced in hypothalamic neurons and travel down axons through the pituitary stalk. **Blood supply and drainage (3 marks)** The gland receives blood from the superior and inferior hypophyseal arteries. The anterior lobe is supplied by the hypophyseal portal system linking the hypothalamus to the pituitary. Venous drainage occurs via the cavernous sinus. **Clinical relevance (3 marks)** Pituitary disorders impair gland structure or function, causing hormone excess or deficiency. Causes include pituitary adenoma, cranial irradiation, head trauma and infiltrative diseases such as Langerhans cell histiocytosis. Long-standing primary hypothyroidism can enlarge the pituitary and cause headache or visual problems."
+  }
  ],
  "related": [
-  "Hypothalamus",
-  "Thyroid gland",
-  "Adrenal cortex",
-  "Cavernous sinus syndrome",
-  "Sheehan syndrome",
-  "Pituitary apoplexy",
+  "Hypothalamic disorders",
+  "Thyroid disease",
+  "Adrenal insufficiency",
+  "Reproductive endocrinology",
+  "Diabetes insipidus",
+  "Acromegaly",
   "Prolactinoma",
-  "Growth hormone deficiency"
+  "Craniopharyngioma"
  ],
  "kind": "anatomy",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

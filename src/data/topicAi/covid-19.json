@@ -1,0 +1,483 @@
+{
+ "medical": true,
+ "clinicalScope": "COVID-19 pneumonia in adult patients in East Africa",
+ "title": "COVID-19 Clinical Guide",
+ "subject": "Medicine",
+ "summary": "COVID-19 is an acute respiratory illness caused by SARS-CoV-2, ranging from asymptomatic to severe pneumonia. It spreads via respiratory droplets and aerosols, with higher risk in older adults and those with comorbidities.",
+ "aka": [
+  "Coronavirus disease 2019"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "SARS-CoV-2, a single-stranded RNA virus"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets and aerosols"
+  },
+  {
+   "a": "Key test",
+   "b": "PCR on nasopharyngeal swab; positive detects virus"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Symptomatic care; oxygen for hypoxia; antivirals if eligible"
+  }
+ ],
+ "sections": [
+  {
+   "h": "Definition and classification",
+   "p": "COVID-19 is an acute respiratory illness caused by SARS-CoV-2, classified by severity from asymptomatic to critical illness.",
+   "b": [
+    "Illness ranges from asymptomatic to severe pneumonia",
+    "Mild: upper respiratory symptoms without hypoxia",
+    "Moderate: lower respiratory symptoms with SpO2 >=94% on room air",
+    "Severe: SpO2 <94% or respiratory rate >=30/min",
+    "Critical: respiratory failure or multi-organ dysfunction",
+    "Variants may alter presentation and transmissibility"
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "COVID-19 spreads globally; in East Africa, cases have been reported across all age groups with higher severity in older adults and those with HIV or diabetes.",
+   "b": [
+    "Spread via respiratory droplets and aerosols",
+    "Incubation period typically 2-14 days",
+    "Higher risk in older adults and those with comorbidities",
+    "HIV infection associated with severe outcomes in some studies",
+    "Diabetes and obesity increase risk of hospitalization",
+    "Transmission higher in crowded, poorly ventilated settings"
+   ]
+  },
+  {
+   "h": "Cause: the organism and its structure",
+   "p": "SARS-CoV-2 is a positive-sense, single-stranded RNA virus belonging to the Betacoronavirus genus, with a characteristic spike protein facilitating host cell entry.",
+   "b": [
+    "Enveloped virus with crown-like spike proteins",
+    "Genome is positive-sense single-stranded RNA",
+    "Spike protein binds angiotensin-converting enzyme 2 (ACE2) receptor",
+    "ACE2 expressed on respiratory epithelium and other tissues",
+    "Viral RNA polymerase lacks proofreading capability",
+    "Mutations drive variant emergence and immune escape"
+   ]
+  },
+  {
+   "h": "Viral life cycle (replication), step by step",
+   "p": "SARS-CoV-2 enters host cells via ACE2, replicates in the cytoplasm, and assembles new virions released by budding; drug classes block specific steps of this cycle.",
+   "b": [
+    "Spike protein attaches to ACE2 receptor on target cell",
+    "Cellular proteases (TMPRSS2) prime spike for membrane fusion",
+    "Viral RNA released into cytoplasm and translated",
+    "Replication-transcription complex synthesizes subgenomic RNAs",
+    "New viral proteins assemble into nucleocapsids",
+    "Assembly and budding through ER-Golgi membranes",
+    "Entry blocked by ACE2 inhibitors or monoclonal antibodies",
+    "Replication inhibited by nucleoside analogue antivirals",
+    "Release prevented by protease inhibitors"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "SARS-CoV-2 enters through the nose or mouth and binds ACE2 receptors on airway cells. Viral replication damages epithelium and triggers innate and adaptive immune responses that can injure lungs and other organs.",
+   "b": [
+    "Virus attaches to ACE2 receptors on nasal and respiratory epithelial cells, beginning infection.",
+    "Replication inside cells causes epithelial injury, producing fever, cough and loss of smell.",
+    "Infected cells release interferons and cytokines, recruiting immune cells to the airway.",
+    "High viral load early correlates with positive PCR from nasopharyngeal swab.",
+    "In severe disease, cytokine release causes widespread endothelial inflammation and clotting.",
+    "Hypoxaemia results from alveolar damage, ventilation-perfusion mismatch and microthrombi."
+   ],
+   "t": [
+    {
+     "a": "Nasopharyngeal PCR",
+     "b": "Detects viral RNA; positive confirms active infection, negative does not fully exclude it."
+    },
+    {
+     "a": "Rapid antigen test",
+     "b": "Detects viral protein; positive is useful, negative may miss early or low viral load."
+    },
+    {
+     "a": "D-dimer",
+     "b": "Rises with clot formation and breakdown; very high values suggest severe coagulopathy."
+    },
+    {
+     "a": "C-reactive protein",
+     "b": "Increases with inflammation; high levels track severe disease and poor prognosis."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The virus mainly infects respiratory epithelium but can affect heart, kidney, brain and gut. Lungs show diffuse alveolar damage with hyaline membranes, while severe cases show microthrombi and inflammatory infiltrates.",
+   "b": [
+    "Lungs: diffuse alveolar damage, hyaline membranes, type II pneumocyte hyperplasia and squamous metaplasia.",
+    "Alveolar capillaries show endothelial injury, fibrin deposits and microthrombi.",
+    "Heart: possible myocarditis with lymphocytic infiltrates and myocyte injury.",
+    "Kidneys: acute tubular injury and viral particles may be seen in tubular epithelium.",
+    "Brain: small vessel endothelial inflammation, microthrombi and occasional encephalitis.",
+    "Gut: viral RNA and ACE2 expression in enterocytes may explain diarrhoea."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Most infections are mild or asymptomatic; some progress to pneumonia, hypoxaemia and multi-organ failure. Stages are early viral replication, pulmonary involvement, and severe hyperinflammatory disease.",
+   "b": [
+    "Stage one: fever, dry cough, fatigue, headache, muscle aches and loss of smell or taste.",
+    "Stage two: dyspnoea, chest tightness and hypoxia with patchy or ground-glass opacities on imaging.",
+    "Stage three: severe pneumonia, respiratory failure, shock, clotting events and organ dysfunction.",
+    "Older age and comorbidities such as diabetes, hypertension and obesity raise risk of severe disease.",
+    "Children may develop multisystem inflammatory syndrome with fever, rash and organ involvement weeks after infection.",
+    "Some patients report persistent fatigue, breathlessness or cognitive problems after acute illness."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about fever, cough, breathlessness, loss of smell or taste, contact with cases and vaccination status. Examine respiratory rate, oxygen saturation, work of breathing and signs of severe illness.",
+   "b": [
+    "Measure respiratory rate; more than 20 breaths per minute suggests respiratory compromise.",
+    "Check peripheral oxygen saturation; below 94 percent on room air indicates hypoxaemia.",
+    "Look for use of accessory muscles, nasal flaring and inability to complete sentences.",
+    "Assess consciousness, hydration, perfusion and presence of fever or hypothermia.",
+    "Listen for crackles, reduced air entry or bronchial breathing in affected lung areas.",
+    "Check for leg swelling, chest pain or neurological signs suggesting clotting or organ involvement."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "COVID-19 is an acute respiratory infection caused by SARS-CoV-2. Testing confirms infection and guides isolation and treatment.",
+   "b": [
+    "Use nucleic acid amplification test as the key confirmatory test in symptomatic patients.",
+    "Repeat testing after 24 to 48 hours if the first result is negative and suspicion remains high.",
+    "Do not rely on temperature alone; many infected patients are afebrile.",
+    "Document oxygen saturation on room air at every assessment.",
+    "Obtain a chest X-ray when respiratory rate, effort, or oxygen saturation is abnormal."
+   ],
+   "t": [
+    {
+     "a": "Nasopharyngeal or oropharyngeal swab for SARS-CoV-2 nucleic acid amplification test",
+     "b": "Answers whether viral RNA is present. A positive result confirms active infection; a negative result does not exclude it if pre-test probability is high."
+    },
+    {
+     "a": "Rapid antigen test from nasal swab",
+     "b": "Answers whether viral protein is present. Positive is useful when prevalence is high; negative has limited value for excluding infection."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Answers whether there are lung infiltrates. Bilateral ground-glass or consolidative opacities support COVID-19 pneumonia but are not specific."
+    },
+    {
+     "a": "Full blood count and C-reactive protein",
+     "b": "Answers whether there is inflammation or lymphopenia. Lymphopenia and raised CRP suggest severe disease but are not diagnostic."
+    },
+    {
+     "a": "Arterial blood gas or pulse oximetry",
+     "b": "Answers whether oxygenation is adequate. Oxygen saturation below 94 percent on room air indicates hypoxaemia requiring escalation."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Several febrile respiratory illnesses common in East Africa can mimic COVID-19. Distinguishing them guides isolation and treatment.",
+   "b": [
+    "Influenza presents with abrupt fever, myalgia, and cough; test for influenza when available.",
+    "Bacterial pneumonia causes focal crackles and lobar consolidation; sputum culture may help.",
+    "Tuberculosis causes chronic cough, weight loss, and night sweats; sputum AFB testing is essential.",
+    "Malaria causes fever without prominent respiratory signs; rapid malaria testing is important in endemic areas.",
+    "Other viral respiratory infections can produce similar symptoms; epidemiological context helps distinguish them."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Most patients recover with supportive care; a minority develop hypoxaemic respiratory failure needing oxygen and escalation.",
+   "b": [
+    "Isolate suspected or confirmed cases and use appropriate personal protective equipment.",
+    "Assess airway, breathing, circulation, consciousness, and oxygen saturation at first contact.",
+    "Give supplemental oxygen to maintain saturation at 92 to 96 percent; avoid routine hyperoxia.",
+    "Start dexamethasone for patients requiring oxygen or with progressive respiratory deterioration.",
+    "Use antibiotics only when bacterial co-infection is suspected or confirmed.",
+    "Escalate to intensive care only if oxygen requirements cannot be met on the ward."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Dexamethasone reduces mortality in severe COVID-19 by limiting excessive inflammation. Oxygen is a treatment, not a drug with a conventional pharmacokinetic profile.",
+   "b": [
+    "Dexamethasone is a synthetic glucocorticoid that binds intracellular glucocorticoid receptors and suppresses pro-inflammatory cytokine transcription.",
+    "It is well absorbed orally, metabolised in the liver, and eliminated mainly by the kidneys.",
+    "Important adverse effects include hyperglycaemia, secondary infection, gastrointestinal bleeding, and psychosis.",
+    "Avoid in patients with uncontrolled systemic fungal infection unless benefits outweigh risks.",
+    "It may interact with strong CYP3A4 inducers or inhibitors, altering exposure.",
+    "Monitor blood glucose, blood pressure, signs of infection, and psychiatric symptoms during therapy."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "COVID-19 ranges from asymptomatic to severe pneumonia. In low-resource settings, watch for rapid deterioration in the second week. Red flags include severe breathlessness, low oxygen, confusion, and high fever persisting beyond five days.",
+   "b": [
+    "Silent hypoxia: oxygen saturation low despite few symptoms",
+    "Cytokine storm: severe inflammation causing multi-organ failure",
+    "Viral pneumonia: bilateral lung infiltrates on imaging",
+    "Acute respiratory distress syndrome: severe breathlessness needing oxygen",
+    "Thromboembolism: clots in legs or lungs causing pain or breathlessness",
+    "Secondary bacterial pneumonia: new fever after initial improvement"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnant women, elderly, and those with chronic disease face higher risks. In HIV or tuberculosis co-infected patients, symptoms may be atypical. Newborns can acquire virus perinatally; breastfeeding mothers should take precautions while continuing feeds.",
+   "b": [
+    "Pregnancy: increased risk of severe disease and preterm birth",
+    "Elderly: higher mortality, atypical presentation, slower recovery",
+    "HIV: immune suppression may worsen outcomes; ART must continue",
+    "Kidney disease: fluid balance difficult; monitor output closely",
+    "Liver disease: coagulopathy risk; encephalopathy possible",
+    "Newborns/children: usually mild, but preterm infants at risk"
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Standard precautions plus transmission-based precautions are essential. Vaccination reduces severe disease. In low-resource settings, rapid isolation, medical oxygen where available, and contact tracing limit spread. Hand hygiene and masks remain cornerstone measures.",
+   "b": [
+    "Primary: hand washing, mask use, physical distancing",
+    "Secondary: early testing, isolation of contacts, supportive care",
+    "Tertiary: oxygen therapy, prone positioning, corticosteroids",
+    "Vaccination: available vaccines reduce hospitalisation and death",
+    "Screening: symptom screening at entry points; rapid antigen tests",
+    "Public health: quarantine facilities; community education on symptoms"
+   ]
+  }
+ ],
+ "whenToSeekHelp": [
+  "difficulty breathing",
+  "chest pain",
+  "new confusion",
+  "inability to stay awake",
+  "blue lips or face",
+  "persistent high fever",
+  "worsening cough"
+ ],
+ "faq": [
+  {
+   "q": "What is COVID-19?",
+   "a": "An infectious disease caused by SARS-CoV-2, a respiratory virus spread mainly through droplets and aerosols."
+  },
+  {
+   "q": "How is it diagnosed?",
+   "a": "By detecting viral RNA with a nucleic acid amplification test on a respiratory sample; antigen tests may be used when molecular testing is unavailable."
+  },
+  {
+   "q": "Who is at higher risk of severe disease?",
+   "a": "Older adults and people with chronic lung disease, heart disease, diabetes, obesity, kidney disease, or weakened immunity."
+  }
+ ],
+ "exam": [
+  "What are the common symptoms of COVID-19? — fever, cough, shortness of breath, fatigue, loss of smell or taste, muscle aches, sore throat, and diarrhoea.",
+  "How does COVID-19 spread? — mainly through respiratory droplets and aerosols when an infected person talks, coughs, or sneezes, especially in crowded indoor spaces.",
+  "What distinguishes mild from severe COVID-19? — mild disease has no shortness of breath and normal oxygen saturation; severe disease includes dyspnoea, hypoxia, or signs of pneumonia.",
+  "Why are antibiotics avoided for uncomplicated COVID-19? — it is caused by a virus, so antibiotics do not treat it and are reserved for confirmed or strongly suspected bacterial co-infection.",
+  "What oxygen target is recommended for adults with COVID-19? — maintain peripheral oxygen saturation at 92 percent or more, avoiding both hypoxia and excessive oxygen.",
+  "When is prone positioning used? — for awake patients with persistent hypoxaemia despite supplemental oxygen, and for intubated patients with severe acute respiratory distress syndrome.",
+  "What laboratory abnormalities are common? — lymphopenia, raised C-reactive protein, raised D-dimer, and elevated liver enzymes in some patients.",
+  "What imaging finding is typical? — bilateral ground-glass opacities on chest computed tomography, though chest radiograph may be normal early in disease.",
+  "How is a patient isolated in a low-resource ward? — place in a well-ventilated single room or cohort with other confirmed cases, limit visitors, and use consistent personal protective equipment.",
+  "What indicates clinical deterioration? — rising oxygen requirement, new confusion, falling blood pressure, rising respiratory rate, or decreasing urine output."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with 3 days of fever, dry cough, and progressive dyspnea. SpO2 is 82% on room air. Chest X-ray shows bilateral interstitial infiltrates. Which investigation is most critical for confirming the diagnosis?",
+   "o": [
+    "Sputum culture and sensitivity",
+    "Reverse transcriptase PCR for SARS-CoV-2",
+    "Serum procalcitonin level",
+    "Blood urea nitrogen measurement",
+    "Chest CT scan with contrast"
+   ],
+   "a": 1,
+   "e": "PCR confirms SARS-CoV-2 infection; sputum culture is often negative. Procalcitonin guides bacterial co-infection. BUN assesses severity but does not confirm diagnosis. CT is adjunctive but PCR is the gold standard confirmatory test."
+  },
+  {
+   "q": "A 45-year-old male with 5 days of fever and cough develops sudden onset dyspnea. Examination reveals tracheal deviation to the left and hyperresonant note on the left chest. Which finding best explains this clinical picture?",
+   "o": [
+    "Large right-sided pneumothorax",
+    "Massive left-sided pleural effusion",
+    "Left mainstem bronchial obstruction",
+    "Right-sided tension pneumothorax",
+    "Left-sided empyema"
+   ],
+   "a": 2,
+   "e": "Tracheal deviation away from the fluid/air collection indicates tension physiology. Here deviation is to the left, meaning the right lung is collapsed/obstructed. A right tension pneumothorax would shift trachea to the left, but tracheal deviation is typically away from the pathology in massive effusion/obstruction."
+  },
+  {
+   "q": "A 50-year-old female presents with fever and dry cough for 7 days. Oxygen saturation is 94% on room air. Chest X-ray shows bilateral ground-glass opacities. Which clinical feature would most strongly indicate the need for supplemental oxygen therapy?",
+   "o": [
+    "Respiratory rate of 22 breaths/min",
+    "Heart rate of 100 beats/min",
+    "Blood pressure 130/80 mmHg",
+    "Temperature of 38.5°C",
+    "Saturation of 94% on room air"
+   ],
+   "a": 4,
+   "e": "SpO2 <95% is a WHO indicator for medical oxygen initiation. Tachypnea (RR>24), fever, and hypertension are not primary oxygen indications. Heart rate is non-specific."
+  },
+  {
+   "q": "A 28-year-old male repatriated from a region with high COVID-19 prevalence. He is asymptomatic but requested testing prior to workplace return. Which investigation strategy is most appropriate?",
+   "o": [
+    "Immediate chest CT scan",
+    "Rapid antigen test only",
+    "PCR test regardless of symptoms",
+    "Serology test for past infection",
+    "No investigation needed if asymptomatic"
+   ],
+   "a": 2,
+   "e": "PCR is the standard for diagnosing active infection in asymptomatic travelers. Rapid antigen has lower sensitivity. Serology detects past infection, not current. CT is not a first-line diagnostic tool for asymptomatic screening."
+  },
+  {
+   "q": "A 60-year-old male with type 2 diabetes mellitus presents with 4 days of fever and cough. He is tachypneic (RR 28/min) and SpO2 is 95% on 2L/min nasal cannula. Which scoring system is most useful for assessing clinical severity in this resource-limited setting?",
+   "o": [
+    "PORT (Pneumonia Severity Index)",
+    "CURB-65 score",
+    "MEWS (Modified Early Warning Score)",
+    "APACHE II",
+    "SOFA score"
+   ],
+   "a": 1,
+   "e": "CURB-65 (Confusion, Urea >7mmol/L, RR≥30, BP<90/60) is validated for community pneumonia severity assessment and works in low-resource settings. PORT requires calculation tools. MEWS is for general ward monitoring. APACHE/SOFA are ICU-focused."
+  },
+  {
+   "q": "A 30-year-old female with COVID-19 pneumonia develops worsening dyspnea on day 10. Examination reveals decreased air entry at the right base and dullness to percussion extending to the axillary line. Which complication is most likely?",
+   "o": [
+    "Right-sided pneumothorax",
+    "Right-sided pleural effusion",
+    "Bronchopleural fistula",
+    "Right lower lobe collapse",
+    "Acute respiratory distress syndrome"
+   ],
+   "a": 1,
+   "e": "New dullness at the base suggests fluid accumulation. In the context of pneumonia, a pleural effusion is the most common complication. Pneumothorax would cause hyperresonance, not dullness. Collapse would not typically shift the percussion note to the axillary line acutely."
+  },
+  {
+   "q": "A 45-year-old patient has fever, dry cough and loss of smell for three days. Oxygen saturation is 96% on room air and chest examination is normal. Which management is most appropriate?",
+   "o": [
+    "Start oral dexamethasone",
+    "Start intravenous remdesivir",
+    "Start empiric ceftriaxone",
+    "Supportive care with isolation and monitoring",
+    "Start convalescent plasma"
+   ],
+   "a": 3,
+   "e": "Mild disease without hypoxia does not require corticosteroids, antivirals, antibiotics or plasma; isolation and clinical monitoring are standard."
+  },
+  {
+   "q": "A patient with COVID-19 pneumonia has oxygen saturation 88% on room air and increased work of breathing. Which intervention is most appropriate first?",
+   "o": [
+    "High-flow nasal oxygen",
+    "Intubation and mechanical ventilation",
+    "Nebulised salbutamol",
+    "Oral dexamethasone alone",
+    "Subcutaneous heparin alone"
+   ],
+   "a": 0,
+   "e": "Hypoxaemia with increased work of breathing warrants oxygen support such as high-flow nasal oxygen; intubation is for impending respiratory failure, and steroids or anticoagulation are adjuncts, not first airway rescue."
+  },
+  {
+   "q": "A hospitalised patient requires 6 litres of oxygen per minute to maintain saturation 92%. Which drug should be added?",
+   "o": [
+    "Azithromycin",
+    "Ivermectin",
+    "Systemic corticosteroid",
+    "Convalescent plasma",
+    "Oral oseltamivir"
+   ],
+   "a": 2,
+   "e": "Systemic corticosteroids are standard for patients requiring substantial oxygen; the others are not routine treatment for COVID-19."
+  },
+  {
+   "q": "A pregnant patient in the third trimester has mild COVID-19 and no hypoxia. Which management is best?",
+   "o": [
+    "Admit to intensive care",
+    "Start systemic corticosteroids",
+    "Deliver immediately by caesarean",
+    "Supportive care and obstetric monitoring",
+    "Start remdesivir regardless of severity"
+   ],
+   "a": 3,
+   "e": "Mild disease in pregnancy is managed supportively with obstetric monitoring; delivery, steroids or antivirals are not indicated solely by diagnosis."
+  },
+  {
+   "q": "A patient with severe COVID-19 develops sudden unilateral leg swelling and pain. Which complication is most likely?",
+   "o": [
+    "Deep venous thrombosis",
+    "Bacterial pneumonia",
+    "Pulmonary embolism",
+    "Myocarditis",
+    "Stroke"
+   ],
+   "a": 0,
+   "e": "Acute unilateral leg swelling and pain is typical of deep venous thrombosis, a recognised complication of severe COVID-19."
+  },
+  {
+   "q": "A recovered patient reports persistent fatigue and breathlessness three months after infection. Which term describes this?",
+   "o": [
+    "Acute COVID-19",
+    "Post-acute sequelae of COVID-19",
+    "Vaccine-associated illness",
+    "Reinfection",
+    "Chronic fatigue syndrome"
+   ],
+   "a": 1,
+   "e": "Symptoms persisting after the acute infection are described as post-acute sequelae of COVID-19; this is not reinfection or a vaccine reaction."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four clinical features that distinguish severe COVID-19 from mild disease.",
+   "marks": 5,
+   "answer": "Persistent fever >3 days, oxygen saturation <94% on room air, bilateral basal crackles on auscultation, and lymphopenia <1.0 x10^9/L. These indicate progression to pneumonia and require hospital assessment."
+  },
+  {
+   "q": "Name two laboratory abnormalities that predict severe COVID-19 outcomes.",
+   "marks": 5,
+   "answer": "These markers reflect intense inflammation and coagulopathy associated with critical illness."
+  },
+  {
+   "q": "Describe the typical chest X-ray finding in moderate COVID-19 pneumonia.",
+   "marks": 5,
+   "answer": "Ground-glass opacities predominantly in the peripheral and basal lung zones, often bilateral. May progress to consolidations in severe cases."
+  },
+  {
+   "q": "Identify three high-risk patient groups for severe COVID-19.",
+   "marks": 5,
+   "answer": "Elderly patients (>60 years), individuals with uncontrolled diabetes mellitus, and those with chronic kidney disease or on immunosuppressive therapy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Pathophysiology and clinical management of COVID-19 in resource-limited settings.",
+   "marks": 20,
+   "answer": "**Epidemiology and Transmission (5 marks)** COVID-19 is caused by SARS-CoV-2, an enveloped single-stranded RNA virus. It spreads via respiratory droplets and aerosols, with superspreader events driving transmission in crowded settings. In East African hospitals, high HIV prevalence and malnutrition increase vulnerability. **Pathophysiology (5 marks)** The virus enters host cells via ACE2 receptors, primarily in type II pneumocytes. After replication, the host immune response triggers a cytokine storm with elevated IL-6 and TNF-alpha. This leads to alveolar damage, diffuse alveolar damage, and impaired gas exchange, progressing to hypoxemic respiratory failure. **Clinical Features (5 marks)** Presentation ranges from asymptomatic to severe pneumonia. Key features include fever, dry cough, dyspnea, and hypoxemia. Severe cases develop bilateral ground-glass opacities on imaging. In low-resource settings, co-infections with malaria or tuberculosis must be excluded, and atypical presentations in the elderly are common. **Investigations and Management (5 marks)** Diagnosis is confirmed by RT-PCR or rapid antigen testing. Chest X-ray shows peripheral ground-glass opacities. Avoid hydroxychloroquine. In resource-limited settings, early dexamethasone use significantly reduces mortality. Anticoagulation with low-molecular-weight heparin is recommended for hospitalized patients. **Complications (5 marks)** Complications include acute respiratory distress syndrome (ARDS), venous thromboembolism, multi-system inflammatory syndrome, and acute kidney injury. Post-acute sequelae (long COVID) involve fatigue and cognitive dysfunction. Mortality is higher in patients requiring mechanical ventilation or ECMO."
+  }
+ ],
+ "related": [
+  "SARS-CoV-2 testing",
+  "viral pneumonia",
+  "acute respiratory distress syndrome",
+  "oxygen therapy",
+  "infection prevention and control",
+  "post-acute sequelae of COVID-19",
+  "vaccination against COVID-19",
+  "cytokine release syndrome"
+ ],
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
+}

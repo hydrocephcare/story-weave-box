@@ -1,168 +1,497 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Right-sided heart failure (RHF) is the inability of the right ventricle to pump blood forward, causing systemic venous congestion. It is usually secondary to left-sided failure or pulmonary hypertension (cor pulmonale).",
+ "clinicalScope": "Right-sided heart failure in adults in East African low-resource hospitals.",
+ "title": "Right-Sided Heart Failure",
+ "subject": "Medicine",
+ "summary": "Right-sided heart failure means the right ventricle cannot pump enough blood to the lungs, so fluid backs up into the body. It causes swollen legs, a tender enlarged liver, and fluid in the abdomen. It most often follows left heart failure or severe lung disease.",
  "aka": [
-  "right ventricular failure",
-  "cor pulmonale (when due to pulmonary hypertension)"
+  "Right ventricular failure",
+  "Cor pulmonale when due to lung disease"
+ ],
+ "glance": [
+  {
+   "a": "Main cause",
+   "b": "Left-sided heart failure or severe pulmonary hypertension."
+  },
+  {
+   "a": "Key signs",
+   "b": "Raised jugular venous pressure, leg oedema, tender hepatomegaly, ascites."
+  },
+  {
+   "a": "Key test",
+   "b": "Echocardiogram showing right ventricular dilation and poor function."
+  },
+  {
+   "a": "First step",
+   "b": "Treat the underlying cause and remove excess fluid with diuretics."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "RHF is diagnosed when clinical signs of systemic venous congestion are present together with objective evidence of right‑ventricular dysfunction on imaging or haemodynamics.",
+   "h": "Definition and classification",
+   "p": "Right-sided heart failure is the inability of the right ventricle to maintain adequate cardiac output to the pulmonary circulation, causing systemic venous congestion. It may be isolated or secondary to left heart failure.",
    "b": [
-    "Clinical triad: peripheral edema, hepatomegaly, ascites",
-    "Echocardiography showing RV dilation/hypertrophy and reduced TAPSE (<16 mm)",
-    "Right‑heart catheterisation: elevated right‑atrial pressure >8 mmHg"
+    "Right ventricular failure means reduced right ventricular output with systemic venous congestion.",
+    "Isolated right-sided failure has little breathlessness unless left heart failure coexists.",
+    "Cor pulmonale is right ventricular hypertrophy and dilation caused by pulmonary hypertension from lung disease.",
+    "Primary right heart disease includes tricuspid regurgitation, tricuspid stenosis, and pulmonary valve disease.",
+    "High-output states such as severe anaemia can precipitate right-sided failure.",
+    "Classification is by cause: secondary to left heart failure, cor pulmonale, or primary right heart pathology."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is staged using the ACC/AHA heart‑failure classification (A‑D) and by NYHA functional class, focusing on systemic congestion rather than pulmonary symptoms.",
+   "h": "Epidemiology",
+   "p": "Right-sided heart failure commonly follows left heart failure or chronic lung disease in adults. In East Africa it is frequently linked to untreated hypertension, rheumatic heart disease, cor pulmonale from chronic respiratory illness, and pericardial disease.",
    "b": [
-    "Stage A–D: from risk factors to refractory symptoms despite optimal therapy",
-    "NYHA I–IV: I = no limitation, IV = symptoms at rest"
+    "Adults with long-standing hypertension or valvular heart disease are at highest risk.",
+    "Chronic obstructive pulmonary disease and recurrent chest infections drive cor pulmonale in the region.",
+    "Pericardial effusion and constrictive pericarditis are important causes in East African hospitals.",
+    "Rheumatic tricuspid disease contributes where streptococcal sore throat is poorly treated.",
+    "HIV-related cardiomyopathy and pericardial disease increase risk in high-prevalence settings.",
+    "Exact regional incidence figures are not reliably available and are omitted."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Identify the upstream problem that forces the right ventricle to work against higher pressure or volume.",
+   "h": "Aetiology and risk factors",
+   "p": "The commonest cause is left-sided heart failure, which raises pulmonary pressures and overloads the right ventricle. Severe lung disease, primary right heart lesions, and pericardial constraint also cause it.",
    "b": [
-    "Left‑sided heart failure (most common)",
-    "Cor pulmonale from COPD, interstitial lung disease, or chronic high‑altitude exposure",
-    "Pulmonary embolism or chronic thrombo‑embolic pulmonary hypertension",
-    "Severe tricuspid or pulmonary valve disease (regurgitation or stenosis)",
-    "Right‑ventricular myocardial infarction",
-    "Infectious causes in low‑resource settings: HIV‑related cardiomyopathy, TB pericarditis, schistosomiasis‑induced pulmonary hypertension"
+    "Left ventricular failure raises pulmonary artery pressure and causes secondary right ventricular failure.",
+    "Chronic lung disease causes pulmonary hypertension and cor pulmonale.",
+    "Tricuspid regurgitation or stenosis impairs right ventricular emptying and forward flow.",
+    "Pulmonary embolism acutely increases right ventricular afterload.",
+    "Pericardial effusion or constrictive pericarditis restricts right ventricular filling.",
+    "Long-standing hypertension, rheumatic heart disease, severe anaemia, and cor pulmonale are major risk factors."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop signs of systemic venous backup while lung findings may be minimal unless left‑sided disease co‑exists.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Increased right ventricular afterload or impaired filling makes the right ventricle dilate and fail. Systemic venous pressure rises, fluid leaks into tissues and body cavities, and the liver becomes congested.",
    "b": [
-    "Bilateral ankle edema, sacral edema, or pitting edema",
-    "Hepatomegaly with tender liver edge, possible ‘nutmeg liver’ on imaging",
-    "Ascites, often transudative",
-    "Jugular venous distension, hepato‑jugular reflux",
-    "Pleural effusion, usually right‑sided"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Select tests that confirm RV dysfunction, quantify congestion, and uncover the underlying cause.",
+    "Left heart failure raises pulmonary pressure, so the right ventricle works against higher resistance.",
+    "Right ventricular dilation reduces forward output and raises central venous pressure.",
+    "Raised jugular venous pressure is seen as a non-pulsatile neck vein filling above the clavicle.",
+    "Systemic venous congestion causes bilateral pitting ankle oedema that worsens during the day.",
+    "Congestive hepatomegaly makes the liver tender and enlarged, sometimes with right upper quadrant pain.",
+    "Ascites forms as fluid accumulates in the peritoneal cavity, causing shifting dullness on examination."
+   ],
    "t": [
     {
-     "a": "Echocardiography",
-     "b": "Does the RV show dilation/hypertrophy and reduced systolic function? → Confirms RHF; guides severity and need for further imaging"
+     "a": "Echocardiogram",
+     "b": "Shows right ventricular size, systolic function, estimated pulmonary pressure, and valve lesions."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Is there evidence of pulmonary congestion or enlarged pulmonary arteries? → Helps differentiate primary RHF from left‑sided failure"
+     "a": "Chest X-ray",
+     "b": "May show enlarged cardiac silhouette, pleural effusion, or lung disease causing cor pulmonale."
     },
     {
-     "a": "NT‑proBNP",
-     "b": "Is the level elevated (>300 pg/mL)? → Supports heart‑failure diagnosis; may be lower in isolated RHF"
-    },
-    {
-     "a": "Right‑heart catheterisation",
-     "b": "What are the right‑atrial and pulmonary artery pressures? → Gold standard for haemodynamic confirmation; if unavailable, rely on echo and clinical signs"
-    },
-    {
-     "a": "Liver function tests",
-     "b": "Are transaminases mildly raised with a cholestatic pattern? → Indicates congestive hepatopathy; severe rise suggests cardiac cirrhosis"
-    },
-    {
-     "a": "HIV, TB, schistosomiasis serology (low‑resource settings)",
-     "b": "Is an infectious cause present? → Directs specific antimicrobial therapy"
+     "a": "BNP or NT-proBNP",
+     "b": "Supports heart failure but is less specific for isolated right-sided failure."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from persistent congestion and from the primary disease driving RHF.",
+   "h": "Pathology and organ changes",
+   "p": "Right-sided heart failure means the right ventricle cannot pump enough blood to the lungs, so blood backs up in the veins and organs. The right ventricle enlarges and thickens, then stretches and weakens over time.",
    "b": [
-    "Cardiac cirrhosis with portal hypertension",
-    "Renal dysfunction from low forward flow (cardiorenal syndrome)",
-    "Life‑threatening arrhythmias (e.g., atrial flutter)",
-    "Pulmonary embolism in hypercoagulable states",
-    "Sudden decompensation with hypotension"
+    "Right ventricle becomes enlarged and thickened, then dilated and thin-walled as failure progresses.",
+    "Lungs show little congestion because blood cannot reach them efficiently in isolated right-sided failure.",
+    "Liver becomes congested and enlarged; centrilobular hepatocytes die, giving a nutmeg liver pattern on cut section.",
+    "Chronic congestion causes fibrosis around central veins, leading to cardiac cirrhosis in advanced disease.",
+    "Spleen enlarges from passive congestion; bowel wall may swell from raised venous pressure.",
+    "Affected organs: right heart, liver, spleen, intestines, legs, and sometimes pleural spaces."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the upstream cause first, then relieve congestion and support RV output.",
+   "h": "Clinical features",
+   "p": "Patients notice swelling and abdominal fullness rather than breathlessness when right-sided failure occurs alone. Severe congestion can reduce appetite and make the abdomen feel tight.",
    "b": [
-    "Diuretics (loop ± thiazide) to reduce preload and peripheral edema",
-    "ACE‑inhibitor/ARB or ARNI if left‑sided failure contributes, to lower afterload",
-    "Pulmonary vasodilators (e.g., phosphodiesterase‑5 inhibitors) for pulmonary hypertension when appropriate",
-    "Treat underlying infection: antiretrovirals for HIV, anti‑TB therapy, praziquantel for schistosomiasis",
-    "Avoid excessive fluid overload; monitor electrolytes and renal function",
-    "Consider anticoagulation if chronic thrombo‑embolic disease is present"
+    "Swelling of both legs that pits when pressed, worse toward the end of the day.",
+    "Enlarged, tender liver felt below the right rib edge; may cause right upper quadrant discomfort.",
+    "Ascites causing abdominal distension and shifting dullness on examination.",
+    "Raised jugular venous pressure that increases when the patient breathes in, called Kussmaul sign.",
+    "Pleural effusion, more often on the right, causing basal dullness and reduced breath sounds.",
+    "Minimal cough or breathlessness in pure right-sided failure unless left heart disease is also present."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular review of volume status, RV function, and underlying disease control reduces rehospitalisation.",
+   "h": "History and examination",
+   "p": "Ask about previous heart attacks, lung disease, valve problems, and medications that cause fluid retention. Examine the neck veins, heart, abdomen, and legs systematically.",
    "b": [
-    "Clinic visit every 3–6 months with weight, edema check, and BNP",
-    "Repeat echocardiography annually or sooner if symptoms worsen",
-    "Vaccinate against influenza and pneumococcus to prevent respiratory triggers",
-    "Control risk factors: smoking cessation, COPD management, HIV suppression"
+    "Jugular venous pressure is elevated; a prominent v wave suggests tricuspid regurgitation.",
+    "Apical impulse may be shifted or heaving if the right ventricle is enlarged.",
+    "A third heart sound and a soft pansystolic murmur at the lower left sternal edge suggest right ventricular failure or tricuspid regurgitation.",
+    "Hepatojugular reflux: pressing on the liver raises jugular venous pressure and confirms right-sided failure.",
+    "Palpate for an enlarged liver and spleen; percussion and palpation detect ascites.",
+    "Inspect both legs for pitting edema and sacral edema in patients confined to bed."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that also cause peripheral edema or abdominal swelling.",
-   "b": [
-    "Nephrotic syndrome – proteinuria dominant, hypoalbuminemia",
-    "Cirrhosis from liver disease – ascites with low albumin, spider angiomas",
-    "Deep‑vein thrombosis – unilateral leg swelling, positive Doppler"
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm the cause, assess organ congestion, and guide treatment in low-resource settings. Results should be interpreted together with the clinical findings.",
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "Shows enlarged heart shadow and prominent right heart border; clear lung fields suggest isolated right-sided failure."
+    },
+    {
+     "a": "ECG",
+     "b": "Right axis deviation, right bundle branch block, or right atrial enlargement support right ventricular strain or cor pulmonale."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Shows right ventricular dilation, poor systolic movement, tricuspid regurgitation, and estimated pulmonary artery pressure."
+    },
+    {
+     "a": "Brain natriuretic peptide",
+     "b": "Raised levels support heart failure but do not distinguish right from left-sided failure."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Mildly raised bilirubin and enzymes reflect hepatic congestion rather than primary liver disease."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Confirms ascites, hepatomegaly, and splenomegaly when examination is uncertain."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some investigations may appear normal despite significant RHF.",
+   "h": "Differential diagnosis",
+   "p": "Right-sided heart failure means the right ventricle cannot pump enough blood to the lungs, causing systemic venous congestion. Distinguish it from left-sided failure and other causes of leg swelling or ascites.",
    "b": [
-    "BNP may be modestly raised in isolated RHF, leading to false reassurance",
-    "Chest X‑ray can be normal early; reliance on echo is safer",
-    "Liver enzymes may be normal until advanced congestion; clinical exam remains key"
+    "Left-sided heart failure: pulmonary congestion with breathlessness, often precedes right failure.",
+    "Constrictive pericarditis: raised jugular venous pressure, pericardial knock, Kussmaul sign.",
+    "Cardiac tamponade: muffled heart sounds, pulsus paradoxus, hypotension.",
+    "Chronic kidney disease: edema without jugular venous pressure elevation.",
+    "Nephrotic syndrome: heavy proteinuria, hypoalbuminemia, generalized edema.",
+    "Liver cirrhosis: ascites and splenomegaly without cardiac congestion."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Shows right ventricular size and function, left heart disease, pulmonary pressure and pericardial disease."
+    }
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity reflects symptoms, exercise capacity, organ congestion and response to treatment. Staging guides escalation and prognosis.",
+   "b": [
+    "Stage A: at risk, no structural heart disease or symptoms.",
+    "Stage B: structural right heart disease, no symptoms.",
+    "Stage C: structural disease with prior or current symptoms.",
+    "Stage D: refractory symptoms requiring specialized interventions.",
+    "NYHA class I-IV grades limitation from ordinary activity to rest symptoms.",
+    "Assess jugular venous pressure, edema, ascites, liver size and oxygen saturation."
+   ],
+   "t": [
+    {
+     "a": "NYHA class",
+     "b": "I no limitation; II slight; III marked; IV symptoms at rest."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause, reduce congestion and support right ventricular function. Avoid therapies that worsen pulmonary hypertension or right ventricular afterload.",
+   "b": [
+    "Treat left heart failure, lung disease, pulmonary embolism or valve disease as appropriate.",
+    "Restrict salt intake and advise daily weight monitoring.",
+    "Use diuretics for edema, ascites or symptomatic congestion.",
+    "Give oxygen if hypoxemic, especially at altitude or with lung disease.",
+    "Consider anticoagulation for atrial fibrillation or venous thromboembolism.",
+    "Refer for specialist assessment if refractory or advanced disease."
+   ],
+   "t": [
+    {
+     "a": "Diuretics",
+     "b": "Reduce preload and congestion; monitor electrolytes and renal function."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Loop diuretics are the main drugs for congestion. Vasodilators and inotropes are used selectively in hospital under monitoring.",
+   "b": [
+    "Furosemide: blocks sodium-potassium-chloride cotransport in the thick ascending limb.",
+    "Rapid oral absorption, hepatic metabolism, renal elimination; half-life about two hours.",
+    "Adverse effects: hypokalemia, hyponatremia, volume depletion, ototoxicity.",
+    "Contraindicated in anuria and severe electrolyte disturbance.",
+    "Avoid with aminoglycosides due to additive ototoxicity; monitor with lithium.",
+    "Monitor weight, urine output, electrolytes, creatinine and blood pressure."
+   ],
+   "t": [
+    {
+     "a": "Spironolactone",
+     "b": "Aldosterone antagonist; useful in selected heart failure, causes hyperkalemia."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Right-sided heart failure causes systemic venous congestion. Chronic congestion damages the liver, causing fibrosis and cirrhosis. Severe cases lead to multi-organ failure. Red flags include sudden worsening of confusion, oliguria, or massive ascites.",
+   "b": [
+    "Peripheral edema pits on pressure and worsens dependent areas",
+    "Hepatomegaly with possible tender liver edge",
+    "Ascites causes abdominal distension and shifting dullness",
+    "Hepatic congestion may lead to jaundice or encephalopathy",
+    "Right upper quadrant discomfort from liver capsule stretch",
+    "Pleural effusion may cause breathlessness on exertion"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management must be tailored to underlying physiology and organ reserve. Pregnancy and severe liver or kidney disease alter drug clearance and fluid balance. HIV patients may have accelerated pulmonary hypertension.",
+   "b": [
+    "Pregnancy: edema and ascites worsen with volume overload; avoid ACE inhibitors",
+    "Breastfeeding: diuretics are compatible but monitor infant output",
+    "Newborns and children: rare; usually congenital heart disease or pulmonary stenosis",
+    "Older people: increased fall risk from diuretics; assess orthostatic hypotension",
+    "Kidney disease: reduced drug clearance; monitor creatinine and urine output",
+    "Liver disease: albumin infusion may be needed; avoid NSAIDs"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term outcomes depend on controlling the underlying cause and preventing volume overload. Secondary prevention targets the primary cardiac or pulmonary disease. Prognosis is guarded if right ventricular failure is refractory.",
+   "b": [
+    "Primary prevention: treat left heart failure early; control hypertension",
+    "Secondary prevention: manage pulmonary hypertension with targeted therapy",
+    "Tertiary prevention: sodium and fluid restriction; daily weight monitoring",
+    "Vaccination: influenza and pneumococcal to prevent acute decompensation",
+    "Screening: assess JVP, peripheral edema, and hepatomegaly at each visit",
+    "Prognosis: survival improved by treating cause; end-stage may require transplantation"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of leg swelling with shortness of breath",
-  "Rapid weight gain >2 kg in 24 h",
-  "New chest pain or fainting episodes"
+  "Sudden shortness of breath",
+  "Chest pain or pressure",
+  "Confusion or fainting",
+  "Rapid swelling of legs or abdomen"
  ],
  "faq": [
   {
-   "q": "Why does right‑sided failure cause a ‘nutmeg liver’?",
-   "a": "Elevated right‑atrial pressure backs up into hepatic veins, causing centrilobular congestion that looks mottled like a nutmeg rind."
+   "q": "Can right-sided heart failure occur without lung symptoms?",
+   "a": "Yes, pure right-sided failure often presents with edema and ascites before breathlessness develops."
   },
   {
-   "q": "Can RHF occur without left‑sided disease?",
-   "a": "Yes, when pulmonary hypertension (cor pulmonale) or primary right‑valve disease forces the RV to fail."
+   "q": "Why does liver disease occur in right-sided failure?",
+   "a": "Congestion from backward pressure causes hepatomegaly, nutmeg liver appearance, and eventually cardiac cirrhosis."
   },
   {
-   "q": "What is the first step if echo is unavailable in a low‑resource setting?",
-   "a": "Rely on bedside assessment (JVP, peripheral edema, hepatomegaly) and basic labs (BNP, liver function) to start diuretics while arranging referral."
+   "q": "Is ascites always present in right-sided heart failure?",
+   "a": "No, ascites depends on severity and duration; peripheral edema often precedes abdominal swelling."
   }
  ],
  "exam": [
-  "Explain how you would differentiate right‑sided from left‑sided heart failure on physical exam.",
-  "List the three most common causes of right‑sided heart failure and describe one specific investigation for each.",
-  "Interpret an echocardiogram showing TAPSE 12 mm, RV dilation, and elevated right‑atrial pressure."
+  "What is the most common cause of right-sided heart failure? — Secondary to left heart failure, especially systolic dysfunction.",
+  "How does cor pulmonale differ from typical right-sided failure? — It is right ventricular hypertrophy and dilation due to primary pulmonary hypertension, often from chronic lung disease.",
+  "Why are respiratory symptoms minimal in isolated right-sided failure? — The primary problem is systemic venous congestion, not pulmonary edema.",
+  "Which liver change indicates chronic severe right-sided failure? — Cardiac cirrhosis from long-standing centrilobular congestion and fibrosis.",
+  "What portal hypertension sign suggests right-sided heart failure? — Congestive splenomegaly due to backward pressure from hepatic congestion.",
+  "Why might drug absorption be impaired in these patients? — Bowel wall edema secondary to venous congestion alters gastrointestinal perfusion.",
+  "How does tricuspid regurgitation contribute to right-sided failure? — It increases ventricular volume load, promoting dilation and worsening forward output.",
+  "What distinguishes constrictive pericarditis from right-sided failure on examination? — Constriction shows equalization of diastolic pressures and Kussmaul's sign; failure shows prominent JVP with prominent a waves.",
+  "Which echocardiographic finding confirms right ventricular failure? — RV dilation with reduced systolic function anderssoners to pulmonary artery pressure.",
+  "Why is digoxin generally avoided in pure right-sided failure? — It has limited benefit and risks toxicity without improving survival in this setting.",
+  "What bedside sign suggests severe right ventricular dysfunction? — Jugular venous distension with prominent 'a' waves indicating tricuspid stenosis physiology."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe chronic obstructive pulmonary disease develops progressive leg swelling, abdominal distension and a tender enlarged liver. Which mechanism best explains isolated right-sided heart failure in this setting?",
+   "o": [
+    "Left ventricular systolic dysfunction",
+    "Pulmonary hypertension causing right ventricular pressure overload",
+    "Primary mitral stenosis causing pulmonary venous hypertension",
+    "Pericardial tamponade restricting right ventricular filling",
+    "Tricuspid regurgitation as the initial event"
+   ],
+   "a": 1,
+   "e": "Chronic lung disease causes pulmonary hypertension, increasing right ventricular afterload and leading to right ventricular failure. Left ventricular dysfunction would usually cause breathlessness and pulmonary congestion. Mitral stenosis primarily raises left atrial pressure. Tamponade restricts both ventricles equally. Tricuspid regurgitation is usually secondary to right ventricular dilation rather than the initial cause."
+  },
+  {
+   "q": "Which finding on examination most strongly supports right-sided rather than left-sided heart failure?",
+   "o": [
+    "Bibasal crackles",
+    "Orthopnoea",
+    "Raised jugular venous pressure with prominent v waves",
+    "Third heart sound",
+    "Wheeze"
+   ],
+   "a": 2,
+   "e": "Raised jugular venous pressure reflects systemic venous congestion from right-sided failure. Bibasal crackles, orthopnoea and wheeze suggest left-sided failure or pulmonary oedema. A third heart sound is not specific to right-sided failure."
+  },
+  {
+   "q": "A patient with right-sided heart failure has a firm, tender, enlarged liver extending below the right costal margin. What is the earliest pathological change in the liver in this condition?",
+   "o": [
+    "Cardiac cirrhosis",
+    "Periportal fibrosis",
+    "Centrilobular congestion",
+    "Fatty change",
+    "Acute hepatitis"
+   ],
+   "a": 2,
+   "e": "Passive hepatic congestion from right-sided failure first affects centrilobular hepatocytes because they are farthest from portal venous oxygen supply. Cardiac cirrhosis and fibrosis occur only after chronic severe congestion. Fatty change and acute hepatitis are not the direct consequence of venous congestion."
+  },
+  {
+   "q": "Which investigation is most useful to confirm pulmonary hypertension as the cause of right-sided heart failure in a low-resource setting?",
+   "o": [
+    "Chest X-ray",
+    "Echocardiogram",
+    "Electrocardiogram",
+    "Full blood count",
+    "Sputum culture"
+   ],
+   "a": 1,
+   "e": "Echocardiography estimates pulmonary artery pressure and assesses right ventricular size and function. Chest X-ray may show enlarged pulmonary arteries but is less specific. ECG can show right ventricular strain but does not measure pressure. Full blood count and sputum culture do not diagnose pulmonary hypertension."
+  },
+  {
+   "q": "A patient with right-sided heart failure develops abdominal swelling and shifting dullness. Which mechanism explains ascites in this condition?",
+   "o": [
+    "Increased portal venous pressure from hepatic congestion",
+    "Decreased albumin synthesis only",
+    "Peritoneal infection",
+    "Reduced lymphatic drainage alone",
+    "Intestinal obstruction"
+   ],
+   "a": 0,
+   "e": "Right-sided failure causes hepatic venous congestion, raising sinusoidal and portal pressure and promoting transudation into the peritoneal cavity. Ascites is not primarily due to infection, obstruction, or isolated low albumin or lymphatic failure."
+  },
+  {
+   "q": "Which clinical feature is least likely in pure right-sided heart failure?",
+   "o": [
+    "Peripheral oedema",
+    "Hepatomegaly",
+    "Ascites",
+    "Paroxysmal nocturnal dyspnoea",
+    "Raised jugular venous pressure"
+   ],
+   "a": 3,
+   "e": "Paroxysmal nocturnal dyspnoea results from pulmonary venous congestion in left-sided failure. Peripheral oedema, hepatomegaly, ascites and raised jugular venous pressure are typical of systemic venous congestion from right-sided failure."
+  },
+  {
+   "q": "A patient with right-sided heart failure has severe peripheral edema, ascites and hepatomegaly but minimal breathlessness. Which finding best supports isolated right-sided failure rather than left-sided failure?",
+   "o": [
+    "Orthopnea",
+    "Paroxysmal nocturnal dyspnea",
+    "Jugular venous distension",
+    "Fine basal crackles",
+    "S3 gallop"
+   ],
+   "a": 2,
+   "e": "Jugular venous distension reflects elevated right atrial pressure and is prominent in right-sided failure. Orthopnea, paroxysmal nocturnal dyspnea, basal crackles and an S3 gallop are typical of left-sided failure with pulmonary congestion."
+  },
+  {
+   "q": "A patient with cor pulmonale develops right-sided heart failure. Which management step is most appropriate initially?",
+   "o": [
+    "Start high-dose intravenous loop diuretic",
+    "Treat the underlying lung disease and hypoxia",
+    "Begin digoxin immediately",
+    "Insert a central venous catheter",
+    "Perform urgent pericardiocentesis"
+   ],
+   "a": 1,
+   "e": "Cor pulmonale results from pulmonary hypertension due to lung disease; treating hypoxia and the underlying lung disorder reduces pulmonary artery pressure and right ventricular strain. Diuretics are used cautiously for overload but are not the primary treatment."
+  },
+  {
+   "q": "A patient with right-sided heart failure and ascites develops fever and abdominal tenderness. Which complication should be suspected first?",
+   "o": [
+    "Spontaneous bacterial peritonitis",
+    "Hepatic encephalopathy",
+    "Esophageal variceal bleeding",
+    "Acute pancreatitis",
+    "Bowel obstruction"
+   ],
+   "a": 0,
+   "e": "Ascites from right-sided failure can become infected, causing spontaneous bacterial peritonitis with fever and abdominal pain. The other options are not directly suggested by ascites and fever in this setting."
+  },
+  {
+   "q": "A pregnant patient with known right-sided heart failure presents with increasing edema and breathlessness. Which consideration is most important in management?",
+   "o": [
+    "Avoid all diuretics",
+    "Use ACE inhibitors as first-line therapy",
+    "Monitor closely and avoid volume overload",
+    "Start anticoagulation routinely",
+    "Deliver immediately by cesarean section"
+   ],
+   "a": 2,
+   "e": "Pregnancy increases circulating volume and cardiac demand, which can worsen right-sided failure. Careful volume management and close monitoring are essential; ACE inhibitors are generally avoided in pregnancy."
+  },
+  {
+   "q": "A patient with right-sided heart failure has poor appetite and reduced absorption of oral medications. Which mechanism best explains this?",
+   "o": [
+    "Bowel wall edema from systemic venous congestion",
+    "Gastric ulceration from diuretics",
+    "Reduced gastric acid secretion",
+    "Increased intestinal motility",
+    "Pancreatic insufficiency"
+   ],
+   "a": 0,
+   "e": "Systemic venous congestion causes bowel wall edema, impairing nutrient and drug absorption. The other options are not typical consequences of right-sided heart failure."
+  },
+  {
+   "q": "A patient with right-sided heart failure develops worsening dyspnea, hypotension and muffled heart sounds. Which condition should be excluded urgently?",
+   "o": [
+    "Cardiac tamponade",
+    "Myocardial infarction",
+    "Pulmonary embolism",
+    "Aortic dissection",
+    "Hypertensive crisis"
+   ],
+   "a": 0,
+   "e": "Hypotension with muffled heart sounds suggests cardiac tamponade, a cause of right-sided failure that requires urgent recognition and drainage. The other conditions do not classically produce this triad."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name three causes of right-sided heart failure common in East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "1. Left-sided heart failure causing backward pressure on the right ventricle. 2. Cor pulmonale from severe pulmonary hypertension, often after chronic lung disease. 3. Primary right-sided valve disease such as tricuspid regurgitation or stenosis."
+  },
+  {
+   "q": "Describe the peripheral signs of right-sided heart failure.",
+   "marks": 5,
+   "answer": "Raised jugular venous pressure with prominent v waves. Pitting peripheral edema, worse in dependent areas. Hepatomegaly with a tender, pulsatile liver. Ascites with shifting dullness. Pleural effusion causing basal dullness and reduced breath sounds."
+  },
+  {
+   "q": "Why does right-sided heart failure cause bowel wall edema and what is the clinical effect?",
+   "marks": 5,
+   "answer": "Systemic venous congestion raises intestinal venous pressure, causing fluid to leak into the bowel wall. This impairs absorption of oral drugs and nutrients, reducing treatment effectiveness and nutritional status."
+  },
+  {
+   "q": "Name two complications of chronic severe right-sided heart failure.",
+   "marks": 5,
+   "answer": "Cardiac cirrhosis from long-standing centrilobular hepatic congestion. Congestive splenomegaly from portal venous hypertension."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss right-sided heart failure under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Right-sided heart failure most often follows left-sided heart failure, when pulmonary venous hypertension raises right ventricular afterload. Other important causes are cor pulmonale from severe pulmonary hypertension due to chronic lung disease, primary tricuspid or pulmonary valve disease, pericardial constraint such as constrictive pericarditis or cardiac tamponade, and right ventricular myocardial infarction. In East African low-resource settings, untreated hypertension, rheumatic heart disease, cor pulmonale from biomass smoke or recurrent respiratory infections, and pericardial disease including tuberculosis are common contributors. **Mechanism (4 marks)** The right ventricle fails to pump effectively, so systemic venous pressure rises. Blood backs up through the jugular veins, liver, spleen and intestines. Increased capillary hydrostatic pressure drives fluid into the interstitial spaces, producing dependent edema, ascites and pleural effusions. Centrilobular hepatic congestion causes nutmeg liver and, if chronic and severe, cardiac cirrhosis. Bowel wall edema reduces absorption of oral drugs and nutrients. **Clinical features (5 marks)** Patients report progressive swelling of the legs and abdomen, early satiety, fatigue and reduced exercise tolerance. Orthopnea and paroxysmal nocturnal dyspnea are minimal in pure right-sided failure unless left-sided failure is also present. Examination shows elevated jugular venous pressure, pitting edema, a tender pulsatile liver, ascites with shifting dullness, splenomegaly and basal pleural effusions. Auscultation may reveal a right ventricular gallop or tricuspid regurgitant murmur. **Investigations (4 marks)** Chest X-ray may show cardiomegaly, prominent pulmonary vessels, pleural effusion and ascites. Electrocardiogram can show right axis deviation, right bundle branch block, right ventricular hypertrophy or signs of right ventricular strain. Echocardiography assesses right ventricular size and function, estimates pulmonary artery pressure and evaluates tricuspid and pulmonary valves. Brain natriuretic peptide may be raised. Serum creatinine, electrolytes and liver tests help assess organ congestion and guide safe therapy. **Management (5 marks)** Treat the underlying cause where possible. Use diuretics to reduce venous congestion and relieve edema and ascites. Give oxygen for hypoxemia and manage pulmonary hypertension when a specific cause is found. Restrict salt intake and monitor weight, renal function and electrolytes regularly. Avoid excessive or overly rapid diuresis because preload dependence can cause hypotension. In low-resource settings, prioritize clinical assessment, basic investigations and affordable essential medicines. **Complications (3 marks)** Chronic hepatic congestion can progress to cardiac cirrhosis and portal hypertension. Congestive splenomegaly may develop. Bowel wall edema impairs drug and nutrient absorption. Severe congestion can cause renal hypoperfusion and worsening kidney function. Refractory edema and ascites reduce mobility, increase infection risk and worsen quality of life."
+  }
  ],
  "related": [
-  "Left‑sided heart failure",
-  "Pulmonary hypertension",
+  "Left-sided heart failure",
   "Cor pulmonale",
-  "Tricuspid regurgitation",
-  "Cardiac cirrhosis",
-  "Right‑ventricular myocardial infarction"
+  "Tricuspid valve disease",
+  "Cardiac tamponade",
+  "Constrictive pericarditis",
+  "Pulmonary hypertension",
+  "Congestive hepatopathy",
+  "Portal hypertension"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

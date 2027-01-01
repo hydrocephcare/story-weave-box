@@ -1,180 +1,452 @@
 {
  "medical": true,
- "clinicalScope": "Airway management in adult surgical patients in low‑resource East African hospitals, focusing on emergency and peri‑operative situations",
+ "clinicalScope": "Airway management in surgical emergencies, focusing on obstruction and compromised airway protection in low-resource settings",
+ "title": "Surgery: Airway Management",
  "subject": "Surgery",
- "summary": "Airway management is the process of ensuring a patent, protected airway during surgical emergencies and peri‑operative care. In low‑resource settings clinicians must combine clinical assessment with limited equipment, prioritising rapid decisions that prevent hypoxia and aspiration.",
+ "summary": "Plain language: Managing a patient's breathing tube during surgery or injury to keep air moving and protect the lungs. Technical: The clinical process of ensuring a patent, protected airway during surgical emergencies and peri-operative care, prioritising rapid decisions to prevent hypoxia and aspiration when equipment is limited.",
  "aka": [
-  "Airway control",
-  "Ventilatory support"
+  "Perioperative airway care",
+  "Surgical airway management"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not applicable; clinical entity"
+  },
+  {
+   "a": "Spread",
+   "b": "Not applicable; clinical entity"
+  },
+  {
+   "a": "Key test",
+   "b": "Bedside assessment of airway patency and risk"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Positioning, suction, basic airway adjuvants"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Airway management comprises the assessment, protection and maintenance of a patient’s airway to allow adequate oxygenation and ventilation.",
+   "h": "Definition and classification",
+   "p": "Clinical diagnosis is made by evaluating consciousness, airway patency, respiratory effort and risk of aspiration. Key bedside signs include stridor, hoarseness, inability to speak full sentences, use of accessory muscles, and cyanosis.",
    "b": [
-    "Clinical diagnosis is made by evaluating consciousness, airway patency, respiratory effort and risk of aspiration.",
-    "Key bedside signs: stridor, hoarseness, inability to speak full sentences, use of accessory muscles, cyanosis."
+    "Classify airway compromise as partial (stridor, agitation) or complete (silent chest, unconsciousness)",
+    "Partial obstruction often localised to supraglottic region in burns or infection",
+    "Complete obstruction requires immediate intervention to prevent hypoxia",
+    "Classify by acuity: acute (trauma, foreign body) versus subacute (oedema, infection)",
+    "Document Glasgow Coma Scale score as marker of consciousness and protection risk",
+    "Note presence of burns or inhalation injury as severity modifiers"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is staged by the patient’s ability to maintain oxygenation and protect the airway.",
+   "h": "Epidemiology",
+   "p": "Airway compromise in surgical settings occurs worldwide but is concentrated in low-resource hospitals where trauma, infection and limited equipment increase risk. In East Africa, trauma and burns are common causes presenting to district hospitals.",
    "b": [
-    "Stage I – Fully conscious, airway patent, SpO2 ≥ 94% on room air.",
-    "Stage II – Altered mental status, partial obstruction, SpO2 90‑93% or increasing work of breathing.",
-    "Stage III – Unable to protect airway, severe obstruction or failure, SpO2 < 90% despite oxygen."
+    "Trauma and burns account for majority of acute airway cases in East African surgical admissions",
+    "Limited access to anaesthesia and otolaryngology increases difficulty of definitive airway management",
+    "Rural patients present late with advanced oedema or aspiration pneumonia",
+    "Peak incidence follows rainy season due to increased trauma and fire incidents",
+    "Male predominance in trauma-related airway injury (approx. 70% of cases)"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In the surgical ward and emergency department, the most common precipitants are:",
+   "h": "Aetiology and risk factors",
+   "p": "Airway compromise arises from direct injury, inflammatory oedema, or loss of protective reflexes. In surgical contexts, risk factors modify the baseline vulnerability of the airway.",
    "b": [
-    "Upper airway obstruction from facial or neck trauma, burns, or swelling (e.g., anaphylaxis, angioedema).",
-    "Aspiration of gastric contents in full‑stomach patients or after vomiting.",
-    "Severe sepsis or septic shock causing altered consciousness.",
-    "Neuromuscular blockade from toxins (organophosphates) or drugs.",
-    "Obstructive sleep‑apnoea exacerbated by opioids."
+    "Burns and inhalation injury cause thermal oedema and charring of airway mucosa",
+    "Trauma (road traffic, assault) leads to facial fractures and blood clot obstruction",
+    "Anaphylaxis or drug reaction causes rapid-onset laryngeal oedema",
+    "Obstructive sleep apnea unmasked by supine position and anaesthesia",
+    "Radiation therapy history causes subglottic stenosis and scarring",
+    "Poor dentition and maxillofacial trauma compromise mask seal and ventilation"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may present with a spectrum of signs that reflect the underlying cause and severity.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The sequence from initial injury or insult to clinical decompensation involves mucosal damage, oedema formation, and loss of airway patency or protective reflexes.",
    "b": [
-    "Stridor that worsens when lying flat.",
-    "Drooling, inability to swallow, or a ‘hot potato’ voice.",
-    "Cyanosis, tachypnoea, and use of intercostal or neck muscles.",
-    "Decreased or absent breath sounds on one side if obstruction is unilateral.",
-    "Altered level of consciousness (GCS < 8) indicating loss of protective reflexes."
+    "Initial insult (burn, trauma, allergic reaction) damages airway epithelium",
+    "Inflammatory cascade increases vascular permeability and mucosal oedema",
+    "Oedema narrows the already rigid supraglottic airway, generating stridor",
+    "Progressive swelling eventually obstructs airflow completely, silent chest appears",
+    "Loss of consciousness depresses gag and cough reflexes, aspiration risk rises",
+    "Hypoxia triggers tachycardia, then bradycardia as vital functions fail"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are guided by what they answer; when a test is unavailable, rely on clinical judgment.",
+   "h": "Pathology and organ changes",
+   "p": "Airway management keeps the upper airway open and protected so oxygen reaches the lungs and stomach contents cannot enter the lungs. It affects the nose, mouth, pharynx, larynx, trachea and lungs.",
+   "b": [
+    "Upper airway includes nose, mouth, pharynx and larynx; lower airway includes trachea and bronchi.",
+    "Patent airway means air moves freely without blockage or abnormal sound.",
+    "Protection stops blood, vomit or secretions entering the trachea and lungs.",
+    "Aspiration is inhalation of gastric contents or secretions into the lungs.",
+    "Hypoxia is low oxygen in blood and tissues, damaging brain and heart within minutes.",
+    "Airway oedema narrows the larynx and trachea, increasing resistance to airflow."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "A patient with an unsafe airway may be unable to speak, breathe normally or protect the lungs from vomit. Early recognition prevents cardiac arrest.",
+   "b": [
+    "Stridor is a harsh sound on breathing in from upper airway narrowing.",
+    "Hoarseness suggests laryngeal swelling or vocal cord injury.",
+    "Inability to speak full sentences shows severe respiratory compromise.",
+    "Use of accessory neck muscles means increased work of breathing.",
+    "Cyanosis is blue lips or tongue from low blood oxygen.",
+    "Reduced consciousness removes gag and cough reflexes, raising aspiration risk."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about choking, burns, trauma, hoarseness and previous difficult intubation. Examine airway patency, breathing effort and consciousness level.",
+   "b": [
+    "Ask about burn exposure, inhalation injury, facial trauma and foreign body choking.",
+    "Assess ability to speak, cough and swallow secretions.",
+    "Look for facial burns, singed nasal hairs, soot in the mouth or throat.",
+    "Listen for stridor, gurgling or absent breath sounds.",
+    "Feel for neck swelling, crepitus or tracheal deviation.",
+    "Use Glasgow Coma Scale to grade consciousness and airway protection risk."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Most airway decisions are clinical; tests support the cause and severity. Pulse oximetry and blood gas guide urgency.",
    "t": [
     {
      "a": "Pulse oximetry",
-     "b": "Is oxygenation adequate? – SpO2 < 90% signals need for immediate airway support."
+     "b": "Answers whether blood oxygen is low. Normal is 94 percent or more on room air; below 90 percent needs urgent airway support."
     },
     {
-     "a": "Capnography (if available)",
-     "b": "Is ventilation effective? – Absent end‑tidal CO2 after intubation indicates misplaced tube."
+     "a": "Arterial blood gas",
+     "b": "Answers oxygenation and ventilation. Low PaO2 with rising PaCO2 indicates respiratory failure."
     },
     {
-     "a": "Chest X‑ray (portable if possible)",
-     "b": "Is there pneumothorax, aspiration, or tube malposition? – Look for lung collapse or mediastinal shift."
+     "a": "Chest X-ray",
+     "b": "Answers whether aspiration or lung injury is present. New infiltrates suggest aspiration pneumonitis."
     },
     {
-     "a": "Bedside ultrasound (if skill present)",
-     "b": "Is there airway edema or fluid? – Thickened airway walls suggest edema; absence of lung sliding suggests pneumothorax."
-    },
-    {
-     "a": "Arterial blood gas (if lab available)",
-     "b": "Is ventilation adequate? – PaCO2 > 45 mmHg indicates hypoventilation."
+     "a": "Direct laryngoscopy",
+     "b": "Answers whether vocal cords and glottis are visible. Poor view predicts difficult intubation."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition of these signs prevents rapid deterioration.",
+   "h": "Differential diagnosis",
+   "p": "Airway compromise in low-resource settings often stems from infection, trauma, or foreign body. Distinguishing the cause guides urgent management and prevents fatal delay.",
    "b": [
-    "Rapid desaturation (SpO2 < 90% within minutes).",
-    "Loss of airway reflexes (GCS ≤ 8).",
-    "Severe facial or neck swelling that progresses despite positioning.",
-    "Cardiac arrest during attempted airway manipulation.",
-    "Post‑intubation aspiration pneumonia."
+    "Stridor suggests upper airway obstruction; assess vocal cord mobility and epiglottis.",
+    "Dysphagia with odynophagia points to oropharyngeal or oesophageal pathology.",
+    "Trauma history raises suspicion for laryngeal fracture or expanding haematoma.",
+    "Foreign body history warrants immediate visualisation and retrieval attempt.",
+    "Retropharyngeal abscess presents with neck stiffness and fever; exclude by imaging.",
+    "Angioedema may be allergic or hereditary; look for urticaria or family history."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management follows a stepwise algorithm: assess, call for help, secure airway, then treat the cause.",
+   "h": "Severity and staging",
+   "p": "Severity is judged by the patient's ability to protect the airway, oxygenation, and work of breathing. Rapid clinical scoring directs escalation to intubation or surgery.",
    "b": [
-    "Call senior clinician or anaesthesia team immediately; use a dedicated emergency number.",
-    "Position patient: head‑tilt‑chin‑lift if no cervical spine injury; jaw‑thrust if trauma suspected.",
-    "Apply high‑flow oxygen (15 L/min) via non‑rebreather mask while preparing equipment.",
-    "If obstruction persists, perform a surgical airway (cricothyrotomy) – preferred in low‑resource settings because it requires minimal equipment.",
-    "Rapid sequence induction (RSI) with ketamine (preserves airway reflexes) plus a short‑acting paralytic (succinylcholine) if skilled provider present.",
-    "Confirm tube placement with capnography, auscultation, and chest rise; secure tube.",
-    "Treat underlying cause: give epinephrine for anaphylaxis, antacids/PPI for reflux, antibiotics for suspected aspiration pneumonia.",
-    "Maintain sedation and analgesia (e.g., fentanyl) to reduce agitation and oxygen consumption."
+    "Inability to speak full sentences indicates moderate to severe obstruction.",
+    "Accessory muscle use and tracheal tug sign impending respiratory failure.",
+    "SpO2 below 90% on room air mandates immediate airway intervention.",
+    "Cyanosis is a late sign; do not wait for it to act.",
+    "Burns with facial or inhalation injury carry high airway risk.",
+    "Grade I: mild stridor at rest; Grade II: stridor with agitation; Grade III: silent chest or exhaustion."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After airway is secured, ongoing care prevents re‑obstruction and complications.",
+   "h": "Management, step by step",
+   "p": "Airway management follows a structured algorithm: assess, optimise, secure, and protect. In low-resource settings, early expert referral is vital when equipment or skills are limited.",
    "b": [
-    "Ventilate with low tidal volumes (6‑8 mL/kg) and monitor plateau pressures.",
-    "Daily sedation holiday and spontaneous breathing trial when stable.",
-    "Elevate head of bed 30‑45° to reduce aspiration risk.",
-    "Provide gastric protection (PPI) and consider nasogastric decompression if stomach is full.",
-    "Educate staff on early recognition of airway compromise and proper cricothyrotomy technique."
+    "Position patient; sniffing position optimises glottic view for intubation.",
+    "Suction immediately to clear secretions, blood, or foreign material.",
+    "Administer high-flow oxygen via non-rebreather mask if SpO2 is low.",
+    "Attempt endotracheal intubation; use video-laryngoscopy if available.",
+    "If intubation fails, insert supraglottic airway as a rescue device.",
+    "Surgical airway (cricothyroidotomy) is the last resort; perform only if trained.",
+    "Maintain cuff pressure at 20-30 cm H2O to protect the lung and prevent aspiration.",
+    "Post-intubation: confirm tube position, secure, and initiate chest physiotherapy."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic airway obstruction but require different management.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs in airway management target muscle relaxation, sedation, or reversal of neuromuscular blockade. Their use must be guided by the clinical goal of safe intubation and ventilation.",
    "b": [
-    "Bronchospasm – presents with wheeze and prolonged expiration; treat with bronchodilators, not intubation unless severe.",
-    "Pulmonary oedema – pink frothy sputum, crackles; primary treatment is diuretics and CPAP, not airway surgery.",
-    "Severe hypoglycaemia – altered consciousness, but airway is usually patent; treat with glucose."
+    "Propofol: GABA agonist; induces unconsciousness for intubation. Metabolised by liver, eliminated by context-sensitive half-life. Adverse effects: hypotension, apnoea. Contraindicated in severe liver failure.",
+    "Succinylcholine: depolarising neuromuscular blocker; rapid onset, short duration (5-10 min). Metabolised by plasma cholinesterase. Adverse effects: hyperkalaemia in neuromuscular disease. Contraindicated in burns or spinal injury.",
+    "Rocuronium: non-depolarising blocker; onset 60-90 sec, duration 30-60 min. Metabolised by liver, eliminated by kidney. Adverse effects: anaphylaxis, prolonged block if dose repeated.",
+    "Atropine: anticholinergic; dries secretions, blocks vagal bradycardia during intubation. Metabolised by liver, half-life 2-3 h. Adverse effects: tachycardia, hyperthermia.",
+    "Neostigmine with atropine: reverses non-depolarising blockade. Monitor for cholinergic crisis if atropine dose insufficient.",
+    "Dexamethasone: reduces oedema and inflammation around airway; adjunct in anticipated difficult intubation or burns."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain findings may give a false sense of security.",
+   "h": "Complications and red flags",
+   "p": "Airway management keeps the airway open and protected during surgery and emergencies. Failure can cause hypoxia, aspiration, cardiac arrest, brain injury or death.",
    "b": [
-    "Normal SpO2 on room air can be misleading in carbon‑monoxide poisoning; obtain carboxy‑Hb if suspicion exists.",
-    "Absent breath sounds may be due to poor auscultation technique rather than obstruction; confirm with chest X‑ray or ultrasound.",
-    "Capnography may show a waveform despite esophageal intubation if there is gastric air; always verify tube depth and chest rise."
+    "Stridor means partial upper airway obstruction and needs immediate expert help.",
+    "Inability to protect the airway from vomit or secretions raises aspiration risk.",
+    "Cyanosis, silent chest or falling consciousness signal critical airway compromise.",
+    "Repeated failed intubation attempts cause airway trauma, bleeding and swelling.",
+    "Supraglottic devices give ventilation but do not reliably prevent aspiration.",
+    "Cuff pressure that is too high can injure the trachea; too low risks leakage."
+   ],
+   "t": [
+    {
+     "a": "Cuff manometer",
+     "b": "Checks endotracheal tube cuff pressure to prevent tracheal injury or air leak."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Some patients need modified airway plans because anatomy, physiology or disease changes risk. Assessment must be individualised in every case.",
+   "b": [
+    "Pregnancy causes airway swelling, faster oxygen use and higher aspiration risk.",
+    "Newborns and small children desaturate quickly and need correctly sized equipment.",
+    "Older people may have stiff joints, limited neck movement and fragile teeth.",
+    "Severe illness can reduce reserve and make hypoxia develop faster.",
+    "HIV-related infection may distort airway anatomy or increase bleeding risk.",
+    "Kidney or liver disease can worsen swelling and alter drug responses."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early recognition and preparation reduce airway complications. After securing the airway, confirm tube position, monitor cuff pressure and plan safe extubation.",
+   "b": [
+    "Primary prevention: assess the airway before anaesthesia and obtain expert help early.",
+    "Secondary prevention: use capnography to confirm correct tube placement immediately.",
+    "Tertiary prevention: manage failed airway with a supraglottic device or surgical airway.",
+    "Follow-up: check for hoarseness, sore throat, stridor or swallowing difficulty after extubation.",
+    "Prognosis depends on how quickly hypoxia is reversed and the cause is treated.",
+    "Public health: train staff, keep basic airway equipment available and practise emergency drills."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Progressive desaturation despite oxygen",
-  "Inability to speak full sentences",
-  "Visible neck or facial swelling that worsens",
-  "GCS ≤ 8",
-  "Failed airway attempts after two tries"
+  "Any stridor at rest",
+  "Inability to manage secretions or protect airway",
+  "Signs of airway obstruction with cyanosis or altered consciousness"
  ],
  "faq": [
   {
-   "q": "What is the first manoeuvre for a suspected airway obstruction?",
-   "a": "Head‑tilt‑chin‑lift if no cervical spine concern; otherwise jaw‑thrust."
+   "q": "What are the key bedside signs of airway compromise?",
+   "a": "Stridor, hoarseness, inability to speak full sentences, use of accessory muscles, and cyanosis."
   },
   {
-   "q": "When is a cricothyrotomy preferred over intubation?",
-   "a": "When intubation fails or is impossible due to severe facial trauma, massive swelling, or lack of equipment."
+   "q": "When should early intubation be considered in burn patients?",
+   "a": "Early intubation if stridor or facial/neck burns are present to secure the airway before oedema compromises it."
   },
   {
-   "q": "Why is ketamine often chosen for rapid sequence induction in low‑resource settings?",
-   "a": "It preserves airway reflexes, maintains blood pressure, and is readily available without needing complex monitoring."
+   "q": "How does pregnancy affect airway management in surgery?",
+   "a": "Pregnancy increases aspiration risk and can make airway management more difficult due to airway oedema and faster desaturation."
   }
  ],
  "exam": [
-  "A 28‑year‑old male with facial burns presents with stridor and SpO2 88% – what is your immediate next step? — Position, high‑flow O2, call for help, prepare cricothyrotomy.",
-  "During RSI the patient’s chest does not rise and capnography is flat – what does this indicate and how do you respond? — Possible esophageal intubation; withdraw tube, re‑oxygenate, attempt laryngoscopy again or surgical airway.",
-  "A pregnant woman in labour vomits and becomes drowsy – how does pregnancy alter your airway plan? — Higher aspiration risk, airway edema; use rapid sequence induction with cricoid pressure and consider lower tube size.",
-  "You have no capnograph; how can you confirm endotracheal tube placement? — Auscultate bilateral breath sounds, observe chest rise, check for condensation, and obtain a portable chest X‑ray if possible.",
-  "What are the key differences between bronchospasm and upper airway obstruction on exam? — Bronchospasm gives wheeze and prolonged expiration; upper obstruction gives stridor, inspiratory noise, and no wheeze.",
-  "Why is succinylcholine contraindicated in a patient with severe burns? — Up‑regulation of acetylcholine receptors can cause hyperkalaemia; use rocuronium instead.",
-  "A patient develops sudden swelling of the tongue after antivenom – what airway manoeuvre should you perform? — Early cricothyrotomy if bag‑mask ventilation fails.",
-  "After successful intubation, the patient develops hypotension – which drug class should you avoid and why? — Avoid high‑dose propofol because it can worsen hypotension; use modest doses of ketamine or phenylephrine."
+  "What are the key bedside signs of airway compromise — stridor, hoarseness, inability to speak full sentences, use of accessory muscles, cyanosis",
+  "When should early intubation be considered in burn patients — early intubation if stridor or facial/neck burns are present to secure the airway before oedema compromises it",
+  "How does pregnancy affect airway management — increases aspiration risk; airway oedema and faster desaturation make management more difficult",
+  "What is the role of supraglottic airways in short surgical cases — useful as a rescue or primary airway but limited protection against aspiration",
+  "Why is cuff pressure monitoring essential for endotracheal tubes — prevents tracheal mucosal injury and tube displacement",
+  "When should expert help be sought for definitive airway — if the patient cannot maintain or protect the airway, or in anticipated difficult anatomy",
+  "What precautions are needed for neurotoxic paralysis airway management — secure airway; trial of anticholinesterase (neostigmine with atropine) for post-synaptic neurotoxins",
+  "Why is NPO status important before airway management — reduces aspiration risk during induction and manipulation",
+  "Which drugs are avoided in certain airway emergencies — avoid neuromuscular blocking agents without neuromuscular monitoring in resource-limited settings",
+  "What is the priority in low-resource airway management — rapid decisions preventing hypoxia and aspiration using clinical assessment with available equipment"
  ],
- "related": [
-  "Rapid Sequence Induction",
-  "Cricothyrotomy Technique",
-  "Aspiration Pneumonia",
-  "Traumatic Airway Injuries",
-  "Anaphylaxis Management",
-  "Ventilator‑Associated Pneumonia"
+ "mcqs": [
+  {
+   "q": "A patient has stridor, hoarseness and cyanosis after smoke inhalation. Which is the most important immediate priority?",
+   "o": [
+    "Give intravenous fluids",
+    "Secure the airway",
+    "Obtain a chest X-ray",
+    "Start antibiotics",
+    "Check blood glucose"
+   ],
+   "a": 1,
+   "e": "Stridor, hoarseness and cyanosis indicate airway compromise and high aspiration risk; securing the airway prevents hypoxia. Imaging, fluids, antibiotics and glucose checks do not address the immediate threat."
+  },
+  {
+   "q": "Which finding best indicates that a patient cannot protect the airway?",
+   "o": [
+    "Mild anxiety",
+    "Inability to speak full sentences",
+    "Normal respiratory rate",
+    "Oxygen saturation 98% on room air",
+    "Ability to swallow saliva"
+   ],
+   "a": 1,
+   "e": "Inability to speak full sentences suggests impaired airway protection and impending respiratory failure. Normal rate, saturation and swallowing do not exclude risk, and anxiety alone is not decisive."
+  },
+  {
+   "q": "A patient has a decreased level of consciousness and secretions pooling in the oropharynx. What is the main airway risk?",
+   "o": [
+    "Bronchospasm",
+    "Aspiration",
+    "Pneumothorax",
+    "Pleural effusion",
+    "Pulmonary embolism"
+   ],
+   "a": 1,
+   "e": "Impaired consciousness with pooled secretions increases the risk of aspiration because the airway is not protected. The other options are not the direct consequence described."
+  },
+  {
+   "q": "Which patient should receive early intubation according to airway management principles?",
+   "o": [
+    "Stridor with burns",
+    "Mild hoarseness without stridor",
+    "Anxiety alone",
+    "Oxygen saturation 99%",
+    "Isolated limb fracture"
+   ],
+   "a": 0,
+   "e": "Stridor with burns signals upper-airway oedema and impending obstruction, warranting early intubation. The other findings do not by themselves indicate imminent airway failure."
+  },
+  {
+   "q": "What is a key limitation of a supraglottic airway compared with an endotracheal tube?",
+   "o": [
+    "It is more difficult to insert",
+    "It provides limited airway protection",
+    "It always causes gastric rupture",
+    "It cannot be used in short cases",
+    "It requires routine cuff pressure monitoring only"
+   ],
+   "a": 1,
+   "e": "Supraglottic airways are useful for short cases but protect against aspiration less effectively than cuffed endotracheal tubes. They do not always cause gastric rupture and are not limited to short cases only."
+  },
+  {
+   "q": "Why does pregnancy make airway management more difficult?",
+   "o": [
+    "Airway oedema and faster desaturation",
+    "Decreased oxygen demand",
+    "Slower heart rate",
+    "Increased gastric emptying",
+    "Reduced aspiration risk"
+   ],
+   "a": 0,
+   "e": "Pregnancy causes airway oedema and reduced functional residual capacity, leading to faster desaturation and higher aspiration risk. The other options describe opposite or incorrect effects."
+  },
+  {
+   "q": "A 35-year-old male presents with severe facial burns and stridor. What is the priority in airway management?",
+   "o": [
+    "Administer high-flow oxygen via face mask immediately",
+    "Prepare for rapid sequence induction and intubation",
+    "Perform needle cricothyroidotomy at the bedside",
+    "Administer intravenous dexamethasone and antibiotics",
+    "Suction the oropharynx and reposition the head"
+   ],
+   "a": 1,
+   "e": "Early intubation secures the airway before oedema progresses. High-flow oxygen alone is insufficient if airway compromise is imminent. Needle cricothyroidotomy is a last-resort surgical airway. Dexamethasone has no role in acute burn airway management. Suctioning does not address the underlying oedema."
+  },
+  {
+   "q": "A 28-year-old female, 32 weeks pregnant, requires emergency laparotomy. Which airway strategy is most appropriate?",
+   "o": [
+    "Awake fibreoptic intubation after topical anaesthesia",
+    "Rapid sequence induction with cricoid pressure",
+    "Orotracheal intubation using a standard laryngoscope",
+    "Supraglottic airway as the primary device",
+    "Delayed sequence induction with mask ventilation"
+   ],
+   "a": 0,
+   "e": "Pregnancy increases aspiration risk and airway oedema; awake fibreoptic intubation allows controlled airway management. Cricoid pressure is unreliable and may worsen view. Standard laryngoscopy may be difficult. Supraglottic airways do not protect against aspiration. Mask ventilation is difficult due to oedema."
+  },
+  {
+   "q": "A 45-year-old male post-emergency laparotomy develops sudden desaturation and absent breath sounds on the right. What is the immediate management?",
+   "o": [
+    "Immediate needle decompression of the right chest",
+    "Urgent chest tube insertion in the 5th intercostal space mid-axillary line",
+    "High-flow nasal oxygen and observation",
+    "Stat chest X-ray before any intervention",
+    "Administer IV fluids and diuretics"
+   ],
+   "a": 1,
+   "e": "Absent breath sounds with desaturation suggest tension pneumothorax; urgent chest tube decompression is life-saving. Needle decompression is a temporizing measure prior to tube insertion. Observation delays definitive treatment. Chest X-ray is not immediate. Fluids may worsen the condition."
+  },
+  {
+   "q": "A 50-year-old male with a history of rheumatoid arthritis presents with trismus and fever post-dental extraction. What is the most likely diagnosis and initial step?",
+   "o": [
+    "Acute appendicitis; order abdominal ultrasound",
+    "Retropharyngeal abscess; obtain CT scan",
+    "Tetanus infection; administer antitoxin",
+    "Masticator space infection; urgent surgical drainage",
+    "Peritonsillar abscess; perform immediate incision and drainage"
+   ],
+   "a": 3,
+   "e": "Trismus with fever post-procedure suggests deep space infection; masticator space involvement causes trismus. Appendicitis does not cause trismus. Tetanus would present with risus sardonicus, not isolated trismus. CT delays urgent drainage needed for abscess. I&D is the definitive treatment."
+  },
+  {
+   "q": "A 60-year-old male with known Guillain-Barré syndrome develops progressive weakness and respiratory failure. Which statement regarding airway management is correct?",
+   "o": [
+    "Endotracheal intubation is contraindicated due to risk of vocal cord paralysis",
+    "Non-invasive ventilation is always sufficient and avoids intubation",
+    "Intubation should be performed early if vital capacity is less than 15 mL/kg",
+    "Succinylcholine is the paralytic of choice for rapid sequence intubation",
+    "Airway management is not required if oxygen saturation is above 95%"
+   ],
+   "a": 2,
+   "e": "Guillain-Barré can cause respiratory failure; intubation is indicated if vital capacity falls below 15-20 mL/kg or oxygen requirement increases. NIV may fail if respiratory muscles are severely weak. Succinylcholine is relatively contraindicated due to risk of prolonged paralysis. High SpO2 does not guarantee adequate ventilation. Vocal cord paralysis is a risk but not an absolute contraindication to intubation."
+  },
+  {
+   "q": "A 25-year-old male presents with a penetrating neck injury and expanding neck haematoma. What is the priority airway intervention?",
+   "o": [
+    "Immediate surgical exploration of the neck",
+    "Awake tracheostomy under local anaesthesia",
+    "Orotracheal intubation with caution due to distorted anatomy",
+    "Bronchoscopy to assess tracheal integrity",
+    "Observation and serial neck examinations"
+   ],
+   "a": 1,
+   "e": "Expanding haematoma compromises the airway; awake tracheostomy secures the airway before complete obstruction. Orotracheal intubation is difficult and risky due to distorted anatomy and haematoma risk of dislodgement. Surgical exploration addresses the bleeding source but securing the airway takes precedence. Bronchoscopy is not the first step in acute haematoma management."
+  }
  ],
+ "saqs": [
+  {
+   "q": "List four immediate clinical signs indicating severe airway compromise requiring urgent intubation in a surgical patient.",
+   "marks": 5,
+   "answer": "Stridor at rest, hoarseness, inability to speak full sentences, and use of accessory muscles with cyanosis indicate severe compromise requiring urgent intubation."
+  },
+  {
+   "q": "Describe the immediate management steps for a patient with suspected acute airway obstruction in a low-resource setting.",
+   "marks": 5,
+   "answer": "Position the patient sitting up, high-flow oxygen via face mask, call for senior help, and prepare for emergency intubation or surgical airway if the airway becomes completely obstructed."
+  },
+  {
+   "q": "Identify three risk factors that increase the difficulty of airway management in emergency surgery.",
+   "marks": 5,
+   "answer": "Pregnancy, full stomach (recent large meal), and facial trauma or burns increase difficulty due to oedema, aspiration risk, and anatomical distortion."
+  },
+  {
+   "q": "Explain why a supraglottic airway is generally unsuitable for emergency surgery in a patient with a full stomach.",
+   "marks": 5,
+   "answer": "Supraglottic airways provide poor protection against aspiration of gastric contents and are contraindicated in patients with a full stomach or risk of regurgitation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical assessment, investigation, and management of acute upper airway obstruction in a surgical patient presenting to a low-resource hospital.",
+   "marks": 20,
+   "answer": "### Clinical Assessment The assessment focuses on consciousness, airway patency, respiratory effort, and aspiration risk. Key bedside signs include stridor, hoarseness, inability to speak full sentences, use of accessory muscles, and cyanosis. Stridor indicates partial obstruction; silence indicates complete obstruction, a life-threatening emergency. ### Mechanism and Features Obstruction may result from foreign body, angioedema, infection (retropharyngeal abscess), trauma, or inhalation burns. Features progress from noisy breathing to respiratory distress, use of neck muscles, and eventual silent chest with cyanosis and unconsciousness if untreated. ### Investigations Bedside assessment is paramount. Plain X-ray may show soft tissue swelling or foreign body. In settings with limited imaging, clinical diagnosis guides management. Arterial blood gas assesses hypoxia and hypercapnia severity. ### Management The primary goal is securing a patent, protected airway. High-flow oxygen is administered immediately. If the patient cannot maintain airway patency or protect against aspiration, emergency intubation is performed. If intubation fails, a surgical cricothyroidotomy is performed. NPO status is enforced. If perforation is suspected, broad-spectrum antibiotics cover likely pathogens. Analgesia and PPIs are given as appropriate. ### Complications Failure to secure the airway leads to hypoxia, cardiac arrest, and death. Aspiration pneumonia is a risk if the airway is manipulated with a full stomach. Post-intubation complications include tracheal injury and ventilator-associated pneumonia."
+  },
+  {
+   "q": "Describe the principles of airway management in the perioperative period for a patient with a difficult airway in a low-resource setting.",
+   "marks": 20,
+   "answer": "### Preoperative Assessment Identify risk factors preoperatively: limited mouth opening, thyromental distance, neck mobility, and Mallampati class. Assess for facial trauma, burns, or obesity. Document findings clearly to guide the team. ### Airway Management Plan A 'can't intubate, can't oxygenate' (CICO) plan must exist. Difficult intubation attempts should be limited (usually three attempts). If mask ventilation is possible but intubation fails, proceed to surgical airway early. Avoid excessive manipulation that worsens oedema. ### Equipment and Technique Utilise available equipment: standard laryngoscopy with straight blades if curved unavailable. Video laryngoscopy is ideal if available. Supraglottic airways are a rescue option but offer limited protection. Maintain oxygenation via apnoid oxygenation or bag-mask ventilation throughout. ### Complications and Safety The priority is preventing hypoxia. If oxygenation cannot be maintained, emergency front-of-neck access is performed. Team communication and 'time-out' confirm patient identity and planned procedure to reduce errors."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-16",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2027-01-01",
  "aiReview": {
   "status": "passed",
-  "model": "gemini-2.5-flash",
-  "reviewedAt": "2026-11-16",
-  "fixRounds": 0
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

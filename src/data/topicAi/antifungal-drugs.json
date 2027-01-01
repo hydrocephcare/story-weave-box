@@ -1,114 +1,420 @@
 {
  "medical": true,
- "title": "Antifungal Drugs: Mechanisms and Clinical Use",
- "subject": "Pharmacology",
- "summary": "Antifungal drugs target unique fungal structures like ergosterol, disrupting cell membrane integrity or inhibiting cell wall synthesis. Understanding their mechanisms is crucial for effective treatment of fungal infections, especially in resource-limited settings where drug availability and monitoring may be challenging.",
+ "clinicalScope": "Antifungal drugs used to treat fungal infections in adults in East African and other low-resource hospitals.",
+ "title": "Antifungal Drugs",
+ "subject": "Microbiology & immunology",
+ "summary": "Antifungal medicines treat infections caused by fungi by attacking parts of fungal cells that human cells do not have. They mainly target ergosterol in the fungal cell membrane or enzymes needed to build the cell wall.",
  "aka": [
   "Antimycotics"
  ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Fungi such as Candida, Cryptococcus and Aspergillus."
+  },
+  {
+   "a": "Spread",
+   "b": "From inhaled spores, endogenous flora, or contaminated devices and fluids."
+  },
+  {
+   "a": "Key test",
+   "b": "Microscopy, culture, antigen or antibody testing of blood or body fluids."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Class depends on species and site; azoles, polyenes or echinocandins."
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Fungal infections, or mycoses, range from superficial skin conditions to life-threatening systemic diseases, particularly in immunocompromised individuals. Unlike bacteria, fungi are eukaryotic, sharing more similarities with human cells, which makes developing selective antifungal agents challenging. Most antifungals exploit differences in cell wall components or membrane sterols, primarily ergosterol, which is analogous to cholesterol in human cells.",
+   "h": "Drug class and classification",
+   "p": "Antifungal drugs are grouped by their molecular target and chemical structure.",
    "b": [
-    "Fungal infections are common, especially in immunocompromised patients.",
-    "Antifungal drugs target fungal-specific structures to minimize host toxicity.",
-    "Ergosterol, a key component of the fungal cell membrane, is a primary drug target."
+    "Polyenes bind ergosterol and form pores in the fungal cell membrane.",
+    "Azoles inhibit lanosterol 14-alpha-demethylase, lowering ergosterol synthesis.",
+    "Echinocandins block beta-glucan synthase, weakening the fungal cell wall.",
+    "Allylamines inhibit squalene epoxidase, causing toxic sterol buildup.",
+    "Antimetabolites such as flucytosine disrupt fungal DNA and RNA synthesis.",
+    "Classes are chosen by fungal species, infection site and drug availability."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Fungi are eukaryotic organisms with rigid cell walls composed of chitin, glucans, and mannoproteins, and cell membranes containing ergosterol. These structural differences from human cells provide selective targets for antifungal therapy. Fungi can exist as yeasts (single-celled), molds (multicellular filaments called hyphae), or dimorphic fungi (can switch between yeast and mold forms depending on environmental conditions).",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "Prototype drugs show how chemical features determine spectrum, activity and toxicity.",
    "b": [
-    "Fungal cell walls contain chitin, glucans, and mannoproteins.",
-    "Fungal cell membranes contain ergosterol, not cholesterol.",
-    "Fungi can be yeasts, molds, or dimorphic."
+    "Amphotericin B is a polyene with broad activity against many systemic fungi.",
+    "Fluconazole is a triazole with good activity against Candida and Cryptococcus.",
+    "Voriconazole is a triazole with broader mould activity, including Aspergillus.",
+    "Caspofungin is an echinocandin active against Candida and Aspergillus.",
+    "Terbinafine is an allylamine used mainly for dermatophyte skin and nail infection.",
+    "Flucytosine is an antimetabolite often combined with amphotericin B for cryptococcal disease."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Fungal infections can be classified based on their location and invasiveness. Superficial mycoses affect skin, hair, and nails (e.g., dermatophytosis, candidiasis). Subcutaneous mycoses involve deeper skin layers and subcutaneous tissue (e.g., sporotrichosis). Systemic mycoses affect internal organs and can be life-threatening, often seen in immunocompromised patients (e.g., cryptococcosis, aspergillosis, histoplasmosis). Opportunistic infections are common in HIV/AIDS patients, such as Pneumocystis pneumonia (PCP) and cryptococcal meningitis.",
+   "h": "Mechanism of action",
+   "p": "Each class kills fungi or stops growth by attacking fungal structures absent from human cells.",
    "b": [
-    "Superficial mycoses: skin, hair, nails (e.g., ringworm, athlete's foot).",
-    "Subcutaneous mycoses: deeper skin and subcutaneous tissue.",
-    "Systemic mycoses: internal organs, often severe in immunocompromised patients.",
-    "Opportunistic infections like PCP and cryptococcal meningitis are prevalent in HIV/AIDS."
+    "Polyenes bind ergosterol and create membrane pores that leak cell contents.",
+    "Azoles reduce ergosterol and cause abnormal sterols to accumulate in the membrane.",
+    "Echinocandins prevent beta-glucan formation, making the cell wall fragile.",
+    "Allylamines block ergosterol production and cause squalene to accumulate.",
+    "Flucytosine is converted to toxic metabolites that inhibit fungal DNA and RNA.",
+    "Selective fungal targets explain why these drugs have limited human cell toxicity."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis of fungal infections often relies on clinical suspicion, especially in endemic areas or immunocompromised patients. Laboratory confirmation is crucial but may be limited in low-resource settings. Direct microscopy, culture, and sometimes antigen/antibody detection are common methods. Susceptibility testing helps guide appropriate antifungal selection.",
+   "h": "Pharmacokinetics",
+   "p": "Absorption, distribution and elimination differ widely between antifungal classes.",
+   "b": [
+    "Amphotericin B is poorly absorbed orally and is usually given intravenously.",
+    "Fluconazole is well absorbed orally and reaches cerebrospinal fluid and urine.",
+    "Itraconazole absorption needs gastric acid and is variable without food.",
+    "Voriconazole has nonlinear metabolism and variable blood levels between patients.",
+    "Echinocandins are given intravenously because they are not absorbed orally.",
+    "Hepatic metabolism and renal excretion guide use in organ impairment."
+   ]
+  },
+  {
+   "h": "Pharmacodynamics",
+   "p": "Antifungal drugs exploit unique fungal structures to kill or inhibit growth while sparing human cells. Most target ergosterol, the fungal membrane sterol absent in humans, disrupting membrane integrity. Others inhibit fungal-specific enzymes like squalene epoxidase or glucan synthase, blocking cell wall synthesis.",
+   "b": [
+    "Polyenes bind ergosterol forming pores that leak cellular contents",
+    "Azoles inhibit lanosterol 14-alpha-demethylase blocking ergosterol synthesis",
+    "Echinocandins inhibit beta-1,3-D-glucan synthase disrupting cell wall",
+    "Allylamines inhibit squalene epoxidase accumulating toxic squalene",
+    "5-Fluorocytosine inhibits fungal nucleic acid synthesis via misincorporation",
+    "Most agents are fungistatic; amphotericin B is fungicidal against yeasts"
+   ]
+  },
+  {
+   "h": "Indications and clinical selection",
+   "p": "Drug choice depends on infecting organism, infection site, patient immunity, and resource availability. In East African hospitals, topical agents treat superficial skin and mucosal disease; systemic therapy addresses deep organ involvement. First-line selection balances efficacy, toxicity, and local drug resistance patterns.",
+   "b": [
+    "Topical agents for limited cutaneous or mucosal superficial infection",
+    "Oral azoles for mild-to-moderate endemic mycosis in outpatients",
+    "IV amphotericin B for severe systemic mycoses in inpatient care",
+    "Echinocandins for invasive candidiasis when azole resistance suspected",
+    "Step-down therapy from IV to oral available when clinical stability achieved",
+    "Prophylaxis considered only for high-risk immunocompromised patients"
+   ]
+  },
+  {
+   "h": "Contraindications and precautions",
+   "p": "All antifungals require caution in specific populations. Nephrotoxicity limits amphotericin B use without adequate hydration and monitoring. Hepatotoxicity is a concern with azoles, especially in patients with pre-existing liver disease. Drug interactions, particularly with CYP450 metabolism, necessitate review of concurrent medications.",
+   "b": [
+    "Amphotericin B contraindicated in severe renal impairment without dialysis",
+    "Azoles contraindicated in severe hepatic impairment for certain agents",
+    "Drug interactions with warfarin, antiretrovirals, and calcium channel blockers",
+    "Pregnancy category varies; systemic azoles avoided in first trimester",
+    "Electrolyte monitoring essential with amphotericin B replacement therapy",
+    "Hypersensitivity reactions including anaphylaxis with IV formulations"
+   ]
+  },
+  {
+   "h": "Adverse effects and toxicity",
+   "p": "Adverse effects range from infusion reactions to organ toxicity. Amphotericin B commonly causes infusion-related fever, chills, and renal dysfunction. Azoles are associated with hepatotoxicity, visual disturbances, and QT prolongation. Echinocandins generally have the most favorable toxicity profile with rare serious adverse events.",
+   "b": [
+    "Infusion reactions: fever, rigors, hypotension with amphotericin B",
+    "Hepatotoxicity: elevated transaminases, cholestasis with azole therapy",
+    "Nephrotoxicity: acute kidney injury amphotericin B dose-dependent",
+    "QT prolongation: risk with azoles especially with hypokalemia",
+    "Bone marrow suppression: rare with 5-fluorocytosine therapy",
+    "Serious cutaneous reactions: Stevens-Johnson syndrome rare but reported"
+   ]
+  },
+  {
+   "h": "Interactions",
+   "p": "Antifungals can change how other medicines work, and other medicines can change antifungal levels. This matters when patients take several drugs at once.",
+   "b": [
+    "Azoles inhibit cytochrome P450 enzymes, raising levels of carbamazepine, phenytoin, warfarin and some oral hypoglycaemics.",
+    "Rifampicin and phenytoin induce liver enzymes and can lower azole concentrations below effective levels.",
+    "Amphotericin B nephrotoxicity is worsened by aminoglycosides, cyclosporine, tacrolimus and loop diuretics.",
+    "Azoles may increase statin or calcium-channel blocker concentrations, raising risk of muscle or blood-pressure effects.",
+    "Terfenadine, astemizole and cisapride with azoles can cause dangerous heart-rhythm disturbances.",
+    "Check all concurrent medicines before starting an azole, especially in patients with HIV or tuberculosis."
+   ]
+  },
+  {
+   "h": "Monitoring and special populations",
+   "p": "Some antifungals can harm the kidneys, liver or unborn baby. Monitoring detects toxicity early and guides dose changes.",
+   "b": [
+    "Amphotericin B requires serum creatinine and electrolytes before and during treatment because it can damage kidneys.",
+    "Watch potassium and magnesium; low levels can trigger heart-rhythm problems during amphotericin therapy.",
+    "Liver enzymes should be checked with long-term azole use, particularly if nausea, vomiting or jaundice appears.",
+    "Avoid amphotericin B in pregnancy unless benefit clearly outweighs fetal risk; azoles are generally avoided in the first trimester.",
+    "Use caution in liver disease because many antifungals are metabolised hepatically and may accumulate.",
+    "In renal impairment, adjust amphotericin based on creatinine and urine output; lipid formulations may be safer when available."
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Resistance develops when fungi are exposed to incomplete or unnecessary treatment. Stewardship preserves drug effectiveness for patients who truly need it.",
+   "b": [
+    "Use antifungals only after confirming fungal infection by microscopy, culture or antigen testing whenever possible.",
+    "Do not use broad-spectrum agents for mild superficial infections when topical therapy is sufficient.",
+    "Complete the full course; stopping early can select resistant fungal strains.",
+    "Candida and Aspergillus may show azole resistance, especially after prolonged exposure or in immunocompromised hosts.",
+    "Amphotericin resistance is uncommon but reduced susceptibility can occur in some Candida species.",
+    "Prefer narrow-spectrum, locally available agents guided by culture results and local resistance patterns."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners often ask how antifungals work, their toxic effects and when to avoid them. Structure answers by drug class, target and clinical use.",
+   "b": [
+    "State that ergosterol is the fungal membrane target and that human membranes use cholesterol instead.",
+    "Classify antifungals into polyenes, azoles, echinocandins and flucytosine with one example each.",
+    "Describe amphotericin B as broad-spectrum but nephrotoxic; infusion reactions are common.",
+    "Describe azoles as hepatotoxic and enzyme-inhibiting; ketoconazole can suppress adrenal steroid production.",
+    "Name fluconazole for cryptococcal meningitis and candidiasis; voriconazole for invasive aspergillosis.",
+    "Mention flucytosine is usually combined with amphotericin for cryptococcal disease and requires blood-count monitoring."
+   ],
    "t": [
     {
-     "a": "Direct microscopy (KOH mount, India ink)",
-     "b": "Identifies fungal elements (hyphae, spores, capsules) in clinical samples. A positive result suggests fungal infection, guiding initial empiric therapy."
+     "a": "KOH wet mount",
+     "b": "Shows fungal hyphae or yeast cells in skin, nail or discharge specimens."
     },
     {
      "a": "Fungal culture",
-     "b": "Isolates and identifies the specific fungal species. A positive culture confirms the diagnosis and allows for susceptibility testing, but can take days to weeks."
+     "b": "Identifies the species and guides antifungal choice."
     },
     {
-     "a": "Antigen detection (e.g., Cryptococcal antigen, Galactomannan)",
-     "b": "Detects specific fungal components in blood, CSF, or urine. A positive result indicates active infection, useful for rapid diagnosis of systemic mycoses, especially when cultures are slow or unavailable."
+     "a": "Cryptococcal antigen",
+     "b": "Positive result supports cryptococcal meningitis in advanced HIV."
     },
     {
-     "a": "Histopathology (biopsy)",
-     "b": "Visualizes fungal elements within tissue and assesses tissue invasion. A positive result provides definitive diagnosis and helps differentiate from other pathologies."
+     "a": "Serum creatinine and electrolytes",
+     "b": "Rising creatinine or falling potassium signals amphotericin toxicity."
     },
     {
-     "a": "Susceptibility testing",
-     "b": "Determines the sensitivity or resistance of a fungal isolate to various antifungal drugs. Guides selection of the most effective treatment, especially for resistant infections."
+     "a": "Liver function tests",
+     "b": "Abnormal results suggest azole-induced liver injury."
     }
    ]
-  },
-  {
-   "h": "Treatment and control",
-   "p": "Antifungal treatment depends on the type, severity, and location of the infection, as well as the patient's immune status. Drug classes target different fungal structures or processes. In low-resource settings, drug availability, cost, and potential toxicities are major considerations. Empiric therapy is often initiated based on clinical suspicion, with adjustments made once laboratory results are available.",
-   "b": [
-    "Polyenes (e.g., Amphotericin B, Nystatin): Bind to ergosterol, creating pores and disrupting membrane integrity. Amphotericin B is broad-spectrum, used for severe systemic infections (e.g., blastomycosis, histoplasmosis, aspergillosis, cryptococcosis). Nystatin is primarily for superficial candidiasis.",
-    "Azoles (e.g., Fluconazole, Itraconazole, Voriconazole, Ketoconazole): Inhibit ergosterol synthesis by blocking fungal cytochrome P450 enzymes. Fluconazole is commonly used for candidiasis and cryptococcosis. Ketoconazole can cause adrenal insufficiency by inhibiting adrenal enzymes.",
-    "Echinocandins (e.g., Caspofungin, Micafungin): Inhibit glucan synthesis, a key component of the fungal cell wall. Used for invasive candidiasis and aspergillosis, especially in patients intolerant to other antifungals.",
-    "Flucytosine: Inhibits fungal DNA and RNA synthesis. Often used in combination with Amphotericin B for severe cryptococcal infections to prevent resistance.",
-    "Griseofulvin: Disrupts microtubule function and inhibits fungal mitosis. Used for dermatophyte infections of skin, hair, and nails."
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "When approaching antifungal drugs, think about the specific fungal target and how that relates to potential side effects. Consider the clinical scenario: is it a superficial or systemic infection? Is the patient immunocompromised? What are the common fungi in your region? Always consider drug interactions and organ toxicity."
   }
  ],
- "whenToSeekHelp": [
-  "Worsening fever, chills, or new rash during antifungal treatment",
-  "Signs of kidney problems: decreased urine output, swelling in legs/feet",
-  "Signs of liver problems: yellowing of skin/eyes (jaundice), dark urine, severe abdominal pain",
-  "New or worsening neurological symptoms: severe headache, confusion, seizures",
-  "Difficulty breathing or chest pain"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the main difference between antifungal and antibacterial drugs?",
-   "a": "Antifungal drugs target unique fungal structures like ergosterol or cell walls, while antibacterial drugs target bacterial structures like peptidoglycan cell walls or bacterial ribosomes. This specificity is crucial due to the eukaryotic nature of fungi."
+   "q": "Which antifungal drug class targets ergosterol in the cell membrane?",
+   "a": "Polyenes such as amphotericin B and nystatin bind ergosterol to disrupt membrane integrity."
   },
   {
-   "q": "Why are some antifungal drugs given intravenously?",
-   "a": "Intravenous administration is used for severe, systemic fungal infections where rapid drug delivery and high systemic concentrations are needed, or when oral absorption is poor. Examples include Amphotericin B for invasive mycoses."
+   "q": "Which antifungal agent is preferred for serious systemic infections in low-resource settings?",
+   "a": "Amphotericin B deoxycholate is the broad-spectrum choice for endemic mycoses like histoplasmosis and blastomycosis."
   },
   {
-   "q": "Can antifungals interact with other medications?",
-   "a": "Yes, many antifungals, especially azoles, are metabolized by or inhibit cytochrome P450 enzymes, leading to significant interactions with drugs like warfarin, statins, and certain antiretrovirals. Careful medication review is essential."
+   "q": "What adverse effect limits ketoconazole use in endemic mycoses?",
+   "a": "Ketoconazole inhibits adrenal enzymes and can cause adrenal insufficiency; it is not first-line for serious systemic infections."
   }
  ],
- "exam": [],
- "related": [
-  "Fungal Infections",
-  "Immunocompromised Host Infections",
-  "HIV/AIDS opportunistic infections",
-  "Antimicrobial Resistance",
-  "Pharmacokinetics and Pharmacodynamics",
-  "Drug Interactions"
+ "exam": [
+  "List the primary target of most antifungal drugs — ergosterol in the fungal cell membrane.",
+  "Describe the mechanism of action of polyene antifungals — they bind ergosterol and disrupt membrane integrity.",
+  "Identify the drug of choice for endemic mycoses such as histoplasmosis and blastomycosis — amphotericin B deoxycholate.",
+  "Explain why ketoconazole is avoided for serious systemic fungal infections — it inhibits adrenal enzymes causing adrenal insufficiency.",
+  "Name a fungal structure unique to fungi that is targeted by antifungals — ergosterol in the cell membrane.",
+  "Describe the clinical use of amphotericin B in resource-limited settings — broad-spectrum treatment of serious endemic mycoses.",
+  "Explain the difference between nystatin and amphotericin B — nystatin is used topically or orally not absorbed, amphotericin B is for systemic use.",
+  "Identify a common adverse effect of amphotericin B — nephrotoxicity requiring monitoring or lipid formulation use.",
+  "Describe the target of azole antifungals — inhibition of ergosterol synthesis via cytochrome P450 enzyme inhibition.",
+  "Explain the significance of chitin in the fungal cell wall — it is a fungal-specific structure targeted by some antifungal agents."
  ],
- "kind": "microbe",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-05",
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive man presents with progressive dyspnoea, nonproductive cough and fever for 3 weeks. Chest X-ray shows bilateral interstitial infiltrates. Which antifungal agent targets ergosterol to disrupt fungal cell membrane integrity?",
+   "o": [
+    "Fluconazole inhibits ergosterol synthesis",
+    "Amphotericin B binds ergosterol to form pores",
+    "Griseofulvin disrupts microtubule function",
+    "Terbinafine inhibits squalene epoxidase",
+    "Caspofungin blocks 1,3-beta-D-glucan synthase"
+   ],
+   "a": 1,
+   "e": "Amphotericin B directly binds ergosterol in the fungal cell membrane to create pores, causing leakage of intracellular contents. Fluconazole inhibits ergosterol synthesis but does not directly disrupt membrane integrity. Griseofulvin targets fungal microtubules. Terbinafine blocks squalene epoxidase in ergosterol synthesis. Caspofungin inhibits cell wall glucan synthesis."
+  },
+  {
+   "q": "A 28-year-old man develops white plaques on the tongue and inner cheek. Microscopy shows budding yeast with pseudohyphae. Which finding confirms oral candidiasis diagnosis?",
+   "o": [
+    "Positive HIV test result",
+    "Culture grows Candida albicans on Sabouraud's medium",
+    "KOH preparation shows hyphae and pseudohyphae",
+    "Biopsy shows granulomatous inflammation",
+    "Serology shows anti-Candida IgG antibodies"
+   ],
+   "a": 2,
+   "e": "KOH preparation directly visualises fungal elements in clinical specimens. A positive HIV test indicates risk but does not confirm diagnosis. Culture is gold standard but takes days. Biopsy and serology are not routine for oral candidiasis diagnosis."
+  },
+  {
+   "q": "A 45-year-old man with uncontrolled diabetes mellitus presents with fever, cough and chest pain. Chest X-ray shows cavitary upper lobe lesion with air-fluid level. Which investigation is most appropriate to identify the causative fungus?",
+   "o": [
+    "Blood glucose level",
+    "Sputum Gram stain and culture",
+    "Tuberculin skin test",
+    "Urinalysis for glucose",
+    "Chest CT scan with contrast"
+   ],
+   "a": 1,
+   "e": "Sputum Gram stain and culture identifies the fungal organism. Cavitary upper lobe lesions in diabetic patients suggest aspergillosis or other endemic fungi. Blood glucose level assesses control but does not identify the pathogen. Tuberculin test targets TB. Urinalysis and CT are supportive but not diagnostic for fungal identification."
+  },
+  {
+   "q": "A 5-year-old child in a rural area presents with painless swelling of the neck, low-grade fever and weight loss. Examination reveals matted lymph nodes. Which fungal infection should be suspected?",
+   "o": [
+    "Cryptococcal meningitis",
+    "Pulmonary tuberculosis",
+    "Lymph node tuberculosis",
+    "Subcutaneous phycomycosis",
+    "Cutaneous leishmaniasis"
+   ],
+   "a": 3,
+   "e": "Subcutaneous phycomycosis (chromoblastomycosis) classically presents with painless swelling, matted lymph nodes and weight loss in rural tropical areas. Cryptococcal meningitis features headache and neurological signs. Tuberculosis typically has matted nodes with caseation and night sweats. Leishmaniasis presents with skin ulcers."
+  },
+  {
+   "q": "A 60-year-old kidney transplant recipient on tacrolimus presents with fever and malaise. Temperature 38.2°C. Which sign would suggest invasive aspergillosis rather than bacterial pneumonia?",
+   "o": [
+    "Consolidation on chest X-ray",
+    "Positive blood culture for Streptococcus",
+    "Hemoptysis with 'signet ring' appearance",
+    "Elevated C-reactive protein",
+    "Leukocytosis with left shift"
+   ],
+   "a": 2,
+   "e": "Hemoptysis with 'signet ring' appearance suggests invasive aspergillosis with fungal ball in a cavitary lesion. Consolidation, CRP elevation and leukocytosis are non-specific and occur in bacterial pneumonia. Positive blood cultures point to bacterial etiology."
+  },
+  {
+   "q": "A 32-year-old woman presents with chronic meningitis, headache and low-grade fever. CT scan shows hydrocephalus. Which finding in cerebrospinal fluid confirms cryptococcal meningitis?",
+   "o": [
+    "Low glucose with high protein",
+    "India ink preparation showing encapsulated yeast",
+    "Elevated opening pressure alone",
+    "Polymorphonuclear cell predominance",
+    "Positive bacterial culture"
+   ],
+   "a": 1,
+   "e": "India ink preparation visualises the Cryptococcus neoformans capsule in CSF. Low glucose with high protein occurs but is not specific. Opening pressure elevation alone is insufficient. PMN predominance suggests bacterial meningitis. Bacterial culture is negative for Cryptococcus."
+  },
+  {
+   "q": "A 28-year-old HIV-positive patient presents with oral thrush and a CD4 count of 120 cells/µL. Which single agent is the most appropriate choice for initial treatment?",
+   "o": [
+    "Amphotericin B",
+    "Fluconazole",
+    "Ketoconazole",
+    "Nystatin",
+    "Voriconazole"
+   ],
+   "a": 1,
+   "e": "Fluconazole is the first-line oral agent for mild-to-moderate candidiasis, including oral thrush, and is preferred due to its safety profile and oral bioavailability. Nystatin is also effective but requires frequent administration and is less convenient. Amphotericin B is reserved for severe or life-threatening infections. Ketoconazole is less preferred due to its toxicity profile and availability issues."
+  },
+  {
+   "q": "A patient with severe, life-threatening invasive aspergillosis requires initial therapy. Which antifungal drug is the most appropriate choice?",
+   "o": [
+    "Amphotericin B",
+    "Fluconazole",
+    "Itraconazole",
+    "Voriconazole",
+    "Flucytosine"
+   ],
+   "a": 0,
+   "e": "Amphotericin B deoxycholate is the standard initial therapy for severe invasive aspergillosis due to its broad spectrum and proven efficacy. Voriconazole is an alternative first-line option. Fluconazole is ineffective against Aspergillus. Itraconazole and flucytosine are not used for this indication."
+  },
+  {
+   "q": "A 45-year-old man with severe chronic kidney disease (eGFR 15 mL/min/1.73 m²) presents with a probable cryptococcal meningitis. Which antifungal drug is most suitable for his condition?",
+   "o": [
+    "Amphotericin B",
+    "Fluconazole",
+    "Itraconazole",
+    "Ketoconazole",
+    "Voriconazole"
+   ],
+   "a": 0,
+   "e": "Amphotericin B is the drug of choice for cryptococcal meningitis in patients with severe renal impairment. Fluconazole is used for consolidation and maintenance but is not suitable for induction therapy in this setting. Itraconazole, ketoconazole, and voriconazole are not first-line agents for cryptococcal meningitis."
+  },
+  {
+   "q": "A 30-year-old pregnant woman presents with a severe, recurrent vaginal candidiasis. Which antifungal drug is the safest and most appropriate choice for treatment?",
+   "o": [
+    "Amphotericin B",
+    "Fluconazole",
+    "Ketoconazole",
+    "Nystatin",
+    "Voriconazole"
+   ],
+   "a": 3,
+   "e": "Nystatin is the safest and most appropriate choice for vaginal candidiasis in pregnancy due to its minimal systemic absorption and lack of teratogenicity. Fluconazole is generally avoided in the first trimester. Amphotericin B, ketoconazole, and voriconazole are not first-line agents for this condition."
+  },
+  {
+   "q": "A patient with a history of prolonged tetracycline therapy for acne presents with severe, life-threatening histoplasmosis. Which antifungal drug is most appropriate for treatment?",
+   "o": [
+    "Amphotericin B",
+    "Fluconazole",
+    "Itraconazole",
+    "Ketoconazole",
+    "Voriconazole"
+   ],
+   "a": 0,
+   "e": "Amphotericin B is the initial therapy of choice for severe, life-threatening histoplasmosis. Itraconazole is an alternative for less severe cases. Fluconazole is not effective against Histoplasma. Ketoconazole is less preferred due to its toxicity profile and availability issues. Voriconazole is not a first-line agent for histoplasmosis."
+  },
+  {
+   "q": "A patient with a history of severe liver disease (Child-Pugh class C) presents with a probable esophageal candidiasis. Which antifungal drug is most appropriate for treatment?",
+   "o": [
+    "Amphotericin B",
+    "Fluconazole",
+    "Itraconazole",
+    "Ketoconazole",
+    "Voriconazole"
+   ],
+   "a": 1,
+   "e": "Fluconazole is the drug of choice for esophageal candidiasis in patients with severe liver disease. Itraconazole and ketoconazole are contraindicated due to their hepatotoxicity. Amphotericin B is reserved for severe or refractory cases. Voriconazole is not first-line for this indication."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the primary target of most antifungal drugs and explain how targeting it reduces toxicity to human cells.",
+   "marks": 5,
+   "answer": "Ergosterol is the primary target. It is the main sterol in fungal cell membranes, whereas human membranes mainly contain cholesterol. Drugs binding ergosteror disrupt fungal membrane integrity and create pores, causing cell death. Because human cells lack ergosterol, selective toxicity limits host damage. Some drugs instead inhibit ergosterol synthesis or cell wall synthesis, also sparing human cells."
+  },
+  {
+   "q": "A patient with advanced HIV has fever, headache and confusion. Cryptococcal meningitis is suspected. Name the two main drug classes used for induction and state the key toxicity that limits use of the polyene in low-resource hospitals.",
+   "marks": 5,
+   "answer": "Induction uses a polyene, usually amphotericin B, combined with flucytosine, a pyrimidine analogue. Amphotericin B binds ergosteror and disrupts the fungal membrane. Its major toxicity is kidney injury, often with electrolyte wasting, which is hard to monitor where serum creatinine and electrolytes are unavailable."
+  },
+  {
+   "q": "List three adverse effects of azole antifungals and one clinically important drug interaction.",
+   "marks": 5,
+   "answer": "Azoles can cause liver injury, gastrointestinal upset and skin rash. Ketoconazole can suppress adrenal steroid synthesis and cause adrenal insufficiency. Azoles inhibit cytochrome P450 enzymes, raising levels of many co-prescribed medicines such as some antiepileptics or anticoagulants and increasing toxicity."
+  },
+  {
+   "q": "Why is nystatin not used for systemic fungal infections?",
+   "marks": 5,
+   "answer": "Nystatin is a polyene that binds ergosteror but is not absorbed from the gastrointestinal tract. It acts only on mucosal surfaces and is used for oral or intestinal candidosis. It therefore cannot reach deep tissues or the bloodstream and has no role in systemic disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the major classes of antifungal drugs, their mechanisms of action, spectrum, clinical uses and important adverse effects.",
+   "marks": 20,
+   "answer": "**Polyenes (8 marks)** Amphotericin B and nystatin bind ergosterol in the fungal cell membrane and form pores, disrupting membrane integrity. Amphotericin B has broad activity against Candida, Cryptococcus, Aspergillus and endemic dimorphic fungi and is used for serious systemic infections, often with flucytosine for cryptococcal meningitis. Nystatin is not absorbed and is used only for mucosal candidosis. Major toxicity of amphotericin B is kidney injury with electrolyte disturbance; infusion reactions and anaemia also occur. **Azoles (8 marks)** Fluconazole, itraconazole, voriconazole and ketoconazole inhibit fungal lanosterol demethylase, reducing ergosterol synthesis and damaging the membrane. Fluconazole treats candidosis and cryptococcal meningitis and has good cerebrospinal fluid penetration. Itraconazole treats histoplasmosis and some other dimorphic infections. Voriconazole is first-line for invasive aspergillosis. Adverse effects include liver injury, rash, gut upset and, with ketoconazole, adrenal suppression. Azoles inhibit cytochrome P450 and interact with many drugs. **Echinocandins (4 marks)** Caspofungin, micafungin and anidulafungin inhibit beta-glucan synthase, blocking cell wall synthesis. They are used mainly for invasive Candida and Aspergillus infections and are given intravenously. They are generally well tolerated, with fever, rash and liver enzyme changes reported. **Other agents (0 marks)** Flucytosine inhibits fungal DNA and RNA synthesis and is used mainly with amphotericin B for cryptococcal meningitis; bone marrow suppression and liver toxicity limit use."
+  }
+ ],
+ "related": [
+  "Endemic mycoses",
+  "Histoplasmosis",
+  "Blastomycosis",
+  "Aspergillosis",
+  "Valley fever",
+  "Opportunistic fungal infections",
+  "Adrenal insufficiency",
+  "Polyene antifungals"
+ ],
+ "kind": "pharmacology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2027-01-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2027-01-01",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
