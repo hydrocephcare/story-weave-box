@@ -1,737 +1,737 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "games": [
   {
-   "id": "2027-01-01-1",
-   "title": "Mechanisms of Hormone Action: quick quiz",
+   "id": "2027-01-02-1",
+   "title": "Biochemistry Mid-Semester Exam — 2019: quick quiz",
    "game": "quiz",
-   "topic": "Mechanisms of Hormone Action",
+   "topic": "Biochemistry Mid-Semester Exam — 2019",
    "year": 1,
    "blurb": "Quiz for Year 1 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which of the following best describes the primary mechanism by which peptide hormones exert their effects on target cells?",
+     "q": "Which enzyme catalyzes the rate‑limiting step of glycolysis?",
      "options": [
-      "Binding to intracellular nuclear receptors and directly altering gene transcription",
-      "Activation of G protein‑coupled receptors leading to second messenger cascades",
-      "Insertion into the plasma membrane to form ion channels",
-      "Direct inhibition of mitochondrial oxidative phosphorylation"
+      "Hexokinase",
+      "Phosphofructokinase‑1",
+      "Pyruvate kinase",
+      "Glyceraldehyde‑3‑phosphate dehydrogenase"
      ],
      "correct": 1,
-     "explanation": "Peptide hormones bind to cell‑surface G protein‑coupled receptors, triggering second messenger pathways.",
+     "explanation": "Phosphofructokinase‑1 is the key regulatory enzyme controlling glycolytic flux.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "The hormone cortisol primarily acts through which type of intracellular receptor?",
+     "q": "What is the primary function of the mitochondrial enzyme pyruvate dehydrogenase complex?",
      "options": [
-      "Tyrosine kinase receptor",
-      "G protein‑coupled receptor",
-      "Cytoplasmic glucocorticoid receptor that translocates to the nucleus",
-      "Ligand‑gated ion channel"
+      "Convert pyruvate to lactate",
+      "Oxidize fatty acids to acetyl‑CoA",
+      "Decarboxylate pyruvate to acetyl‑CoA for the TCA cycle",
+      "Synthesize glucose from pyruvate"
      ],
      "correct": 2,
-     "explanation": "Cortisol diffuses into the cell, binds a cytoplasmic glucocorticoid receptor, and the complex moves to the nucleus to modulate transcription.",
+     "explanation": "The complex links glycolysis to the TCA cycle by forming acetyl‑CoA from pyruvate.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which second messenger is most commonly associated with the action of catecholamines on β‑adrenergic receptors?",
+     "q": "Which of the following amino acids is strictly essential in the human diet?",
      "options": [
-      "cAMP",
-      "IP₃/DAG",
-      "Ca²⁺ influx through voltage‑gated channels",
-      "cGMP"
+      "Alanine",
+      "Glutamine",
+      "Leucine",
+      "Serine"
+     ],
+     "correct": 2,
+     "explanation": "Leucine cannot be synthesized by humans and must be obtained from food.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the urea cycle, which enzyme directly generates arginine from argininosuccinate?",
+     "options": [
+      "Argininosuccinate synthase",
+      "Argininosuccinate lyase",
+      "Ornithine transcarbamylase",
+      "Carbamoyl phosphate synthetase I"
+     ],
+     "correct": 1,
+     "explanation": "Argininosuccinate lyase cleaves argininosuccinate to produce arginine and fumarate.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which enzyme in glutathione metabolism requires riboflavin‑derived FAD as a cofactor?",
+     "options": [
+      "Glutathione reductase",
+      "Glutathione peroxidase",
+      "γ‑Glutamylcysteine synthetase",
+      "Glutathione S‑transferase"
      ],
      "correct": 0,
-     "explanation": "β‑adrenergic receptors are Gs‑coupled, stimulating adenylate cyclase to raise intracellular cAMP.",
+     "explanation": "Glutathione reductase uses FAD (derived from riboflavin) to reduce oxidized glutathione (GSSG) back to GSH.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Thyroid hormones (T₃ and T₄) require which of the following steps before they can bind their nuclear receptors?",
+     "q": "What is the predominant form of calcium transport across the sarcoplasmic reticulum membrane in cardiac muscle?",
      "options": [
-      "Phosphorylation by protein kinase A",
-      "Conversion of T₄ to T₃ by deiodinase enzymes",
-      "Binding to a membrane G protein‑coupled receptor",
-      "Cleavage of a signal peptide in the endoplasmic reticulum"
-     ],
-     "correct": 1,
-     "explanation": "T₄ is converted to the more active T₃ by deiodinases, after which T₃ enters the nucleus to bind its receptor.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following hormones uses a JAK‑STAT signaling pathway after binding to its receptor?",
-     "options": [
-      "Insulin",
-      "Erythropoietin",
-      "Oxytocin",
-      "Aldosterone"
-     ],
-     "correct": 1,
-     "explanation": "Erythropoietin binds a type I cytokine receptor that activates JAK kinases and STAT transcription factors.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "The rapid, non‑genomic actions of steroid hormones are mediated primarily through:",
-     "options": [
-      "Direct DNA binding of the steroid‑receptor complex",
-      "Activation of membrane‑bound steroid receptors that couple to second messengers",
-      "Inhibition of ribosomal RNA synthesis",
-      "Stimulation of mitochondrial ATP synthase"
-     ],
-     "correct": 1,
-     "explanation": "Some steroids act via membrane receptors that trigger second‑messenger cascades, producing fast effects.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which ion channel is directly opened by the binding of the hormone acetylcholine at the neuromuscular junction?",
-     "options": [
-      "Voltage‑gated Na⁺ channel",
-      "Ligand‑gated Na⁺/K⁺ channel (nicotinic)",
-      "Calcium‑activated K⁺ channel",
-      "cAMP‑gated Cl⁻ channel"
-     ],
-     "correct": 1,
-     "explanation": "Acetylcholine binds nicotinic receptors, which are ligand‑gated Na⁺/K⁺ channels.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following best explains the concept of “down‑regulation” of hormone receptors?",
-     "options": [
-      "Increased synthesis of receptors in response to high hormone levels",
-      "Internalisation and degradation of receptors after prolonged exposure to high hormone concentrations",
-      "Enhanced affinity of receptors for their ligand",
-      "Conversion of receptors from high‑ to low‑affinity isoforms"
-     ],
-     "correct": 1,
-     "explanation": "Down‑regulation involves receptor internalisation and degradation after sustained high hormone exposure.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "The second messenger diacylglycerol (DAG) primarily activates which enzyme?",
-     "options": [
-      "Adenylate cyclase",
-      "Protein kinase A",
-      "Protein kinase C",
-      "Phospholipase C"
+      "Na⁺/Ca²⁺ exchanger",
+      "Voltage‑gated L‑type calcium channel",
+      "SERCA pump (Ca²⁺‑ATPase)",
+      "Passive diffusion through aquaporins"
      ],
      "correct": 2,
-     "explanation": "DAG, generated by phospholipase C, activates protein kinase C.",
+     "explanation": "The SERCA pump actively transports Ca²⁺ back into the sarcoplasmic reticulum during relaxation.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which hormone is an example of a peptide that acts via a receptor tyrosine kinase (RTK) mechanism?",
+     "q": "Which lipoprotein class is primarily responsible for reverse cholesterol transport?",
      "options": [
-      "Vasopressin",
-      "Insulin",
-      "Epinephrine",
-      "Progesterone"
+      "Chylomicrons",
+      "Very‑low‑density lipoprotein (VLDL)",
+      "Low‑density lipoprotein (LDL)",
+      "High‑density lipoprotein (HDL)"
      ],
-     "correct": 1,
-     "explanation": "Insulin binds the insulin receptor, a receptor tyrosine kinase that autophosphorylates and initiates intracellular signaling.",
+     "correct": 3,
+     "explanation": "HDL collects cholesterol from peripheral tissues and returns it to the liver.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "During oxidative phosphorylation, which complex of the electron transport chain pumps protons from the matrix to the intermembrane space?",
+     "options": [
+      "Complex II (succinate‑dehydrogenase)",
+      "Complex III (cytochrome bc₁ complex)",
+      "Complex IV (cytochrome c oxidase)",
+      "Both B and C"
+     ],
+     "correct": 3,
+     "explanation": "Complexes III and IV both translocate protons across the inner mitochondrial membrane.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following best describes the structure of a typical DNA polymerase active site?",
+     "options": [
+      "A zinc finger motif that binds RNA",
+      "A Rossmann fold that binds NAD⁺",
+      "A palm‑fingers‑thumb architecture that coordinates dNTPs",
+      "A β‑propeller domain that interacts with histones"
+     ],
+     "correct": 2,
+     "explanation": "DNA polymerases have a palm‑fingers‑thumb structure that positions the incoming dNTP for catalysis.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the context of enzyme kinetics, what does a Lineweaver‑Burk plot linearise?",
+     "options": [
+      "The Michaelis‑Menten hyperbola (1/V versus 1/[S])",
+      "The Hill equation (log⁡(Y/(1‑Y)) versus log⁡[S])",
+      "The Arrhenius relationship (ln k versus 1/T)",
+      "The van ’t Hoff plot (ln K versus 1/T)"
+     ],
+     "correct": 0,
+     "explanation": "A Lineweaver‑Burk plot is the double‑reciprocal of the Michaelis‑Menten equation.",
      "ai": true,
      "kind": "mcq"
     }
    ]
   },
   {
-   "id": "2027-01-01-2",
-   "title": "Research Methodology and Introduction to Research — Notes: quick quiz",
+   "id": "2027-01-02-2",
+   "title": "Medical Physiology Paper I: BMP2104 Paper I, 2018: quick quiz",
    "game": "quiz",
-   "topic": "Research Methodology and Introduction to Research — Notes",
+   "topic": "Medical Physiology Paper I: BMP2104 Paper I, 2018",
    "year": 2,
    "blurb": "Quiz for Year 2 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which of the following best defines a case-control study?",
+     "q": "Which of the following best describes the Frank-Starling mechanism in the heart?",
      "options": [
-      "A study that follows a cohort over time to assess incidence of disease",
-      "A study that compares exposure frequencies between individuals with a disease and those without",
-      "A randomized trial assigning participants to intervention or placebo",
-      "A cross‑sectional survey measuring prevalence at a single point in time"
+      "Increased heart rate leads to increased contractility",
+      "Greater ventricular end‑diastolic volume results in a stronger contraction",
+      "Sympathetic stimulation reduces ventricular compliance",
+      "Decreased preload enhances stroke volume"
      ],
      "correct": 1,
-     "explanation": "Case‑control studies compare past exposures between cases and controls.",
+     "explanation": "The Frank-Starling law states that increased preload (end‑diastolic volume) stretches myocardial fibers, enhancing contractile force.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "In epidemiology, the term 'confounding' refers to:",
+     "q": "During a normal inspiratory effort, intrapleural pressure:",
      "options": [
-      "Random error due to small sample size",
-      "A variable that is associated with both exposure and outcome, distorting the true association",
-      "Systematic bias introduced by the investigator’s expectations",
-      "The loss of participants during follow‑up"
-     ],
-     "correct": 1,
-     "explanation": "A confounder is linked to both exposure and outcome, potentially biasing the effect estimate.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "The appropriate statistical test to compare the mean systolic blood pressure between two independent groups is:",
-     "options": [
-      "Chi‑square test",
-      "Paired t‑test",
-      "Independent samples t‑test",
-      "Wilcoxon signed‑rank test"
+      "Becomes more positive relative to atmospheric pressure",
+      "Remains unchanged",
+      "Becomes more negative relative to atmospheric pressure",
+      "Equals atmospheric pressure"
      ],
      "correct": 2,
-     "explanation": "An independent samples t‑test compares means of two unrelated groups.",
+     "explanation": "Inspiration generates a more negative intrapleural pressure, facilitating lung expansion.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which measure of association is most suitable for a cohort study?",
+     "q": "Which ion is the primary determinant of the resting membrane potential in most neurons?",
      "options": [
-      "Odds ratio",
-      "Relative risk",
-      "Prevalence ratio",
-      "Hazard ratio"
-     ],
-     "correct": 1,
-     "explanation": "Relative risk directly compares incidence between exposed and unexposed groups in a cohort.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "A researcher wishes to estimate the prevalence of hypertension in a city with a 95% confidence interval of ±2%. Which sample size principle should be applied?",
-     "options": [
-      "Power calculation based on effect size",
-      "Formula for estimating a proportion with specified precision",
-      "Sample size for detecting a difference between two means",
-      "Cox regression sample size estimation"
-     ],
-     "correct": 1,
-     "explanation": "Estimating a proportion with a desired margin of error uses the precision‑based sample size formula.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "In a randomized controlled trial, blinding of participants and investigators primarily reduces:",
-     "options": [
-      "Selection bias",
-      "Information (measurement) bias",
-      "Confounding",
-      "Loss to follow‑up"
-     ],
-     "correct": 1,
-     "explanation": "Blinding minimizes measurement bias by preventing knowledge of allocation from influencing outcomes.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "The p‑value of 0.04 in a hypothesis test indicates:",
-     "options": [
-      "The probability that the null hypothesis is true is 4%",
-      "There is a 4% chance that the observed data occurred by random variation alone, assuming the null is true",
-      "The study has 96% power",
-      "The effect size is clinically significant"
-     ],
-     "correct": 1,
-     "explanation": "A p‑value of 0.04 means there is a 4% probability of the observed result under the null hypothesis.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following is an example of a continuous variable?",
-     "options": [
-      "Blood type (A, B, AB, O)",
-      "Number of cigarettes smoked per day",
-      "Presence or absence of diabetes",
-      "Stage of cancer (I–IV)"
-     ],
-     "correct": 1,
-     "explanation": "Number of cigarettes per day can take any value within a range, making it continuous.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "When conducting a systematic review, the primary purpose of a PRISMA flow diagram is to:",
-     "options": [
-      "Assess the quality of each included study",
-      "Display the statistical heterogeneity among studies",
-      "Illustrate the number of records identified, screened, excluded, and included",
-      "Calculate the pooled effect size"
+      "Sodium (Na⁺)",
+      "Calcium (Ca²⁺)",
+      "Potassium (K⁺)",
+      "Chloride (Cl⁻)"
      ],
      "correct": 2,
-     "explanation": "The PRISMA diagram tracks the flow of studies through the review process.",
+     "explanation": "The resting membrane potential is mainly set by the K⁺ concentration gradient and its membrane permeability.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "In survival analysis, the hazard ratio of 0.75 for a new drug versus standard therapy implies:",
+     "q": "The primary site of aldosterone synthesis in the adrenal cortex is:",
      "options": [
-      "A 25% reduction in the odds of the event",
-      "A 25% reduction in the instantaneous risk of the event at any time point",
-      "A 75% increase in survival time",
-      "No difference in survival because the confidence interval is not given"
+      "Zona glomerulosa",
+      "Zona fasciculata",
+      "Zona reticularis",
+      "Medulla"
+     ],
+     "correct": 0,
+     "explanation": "Aldosterone is produced in the zona glomerulosa, the outermost layer of the adrenal cortex.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following best explains the Bohr effect?",
+     "options": [
+      "Increased CO₂ and H⁺ shift the oxyhemoglobin dissociation curve to the right, decreasing hemoglobin affinity for O₂",
+      "Increased temperature shifts the curve to the right, enhancing O₂ release",
+      "Decreased 2,3‑BPG reduces hemoglobin affinity for O₂",
+      "Higher pH increases hemoglobin affinity for CO₂"
+     ],
+     "correct": 0,
+     "explanation": "The Bohr effect describes how elevated CO₂ and H⁺ (lower pH) shift the O₂‑hemoglobin dissociation curve to the right, facilitating O₂ delivery to metabolically active tissues.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which hormone is secreted by the posterior pituitary and directly increases water reabsorption in the kidney collecting ducts?",
+     "options": [
+      "Aldosterone",
+      "Antidiuretic hormone (ADH)",
+      "Atrial natriuretic peptide",
+      "Renin"
      ],
      "correct": 1,
-     "explanation": "A hazard ratio of 0.75 indicates a 25% lower instantaneous risk of the event with the new drug.",
+     "explanation": "ADH (vasopressin) from the posterior pituitary inserts aquaporin‑2 channels, enhancing water reabsorption.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The primary function of type I (slow‑twitch) skeletal muscle fibers is:",
+     "options": [
+      "Rapid, powerful contractions",
+      "Sustained, fatigue‑resistant activity",
+      "Generation of heat through shivering",
+      "Fast relaxation after contraction"
+     ],
+     "correct": 1,
+     "explanation": "Type I fibers are oxidative, rich in mitochondria, and suited for prolonged, low‑intensity activity.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the renal nephron, the majority of sodium reabsorption occurs in:",
+     "options": [
+      "Proximal convoluted tubule",
+      "Loop of Henle (descending limb)",
+      "Distal convoluted tubule",
+      "Collecting duct"
+     ],
+     "correct": 0,
+     "explanation": "Approximately 65‑70% of filtered Na⁺ is reabsorbed in the proximal convoluted tubule.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following best characterises the action potential in cardiac Purkinje fibers?",
+     "options": [
+      "Short duration, no plateau phase",
+      "Long duration with a prominent plateau phase",
+      "Rapid upstroke followed by immediate repolarisation",
+      "Absence of a fast Na⁺ influx"
+     ],
+     "correct": 1,
+     "explanation": "Purkinje fibers have a prolonged action potential due to a sustained Ca²⁺ plateau.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "During exercise, the increase in ventilation is primarily driven by:",
+     "options": [
+      "Elevated arterial CO₂ tension sensed by peripheral chemoreceptors",
+      "Decreased arterial O₂ tension sensed by central chemoreceptors",
+      "Increased temperature stimulating hypothalamic thermoreceptors",
+      "Activation of pulmonary stretch receptors"
+     ],
+     "correct": 0,
+     "explanation": "Peripheral chemoreceptors respond to rising PaCO₂ (and falling PaO₂) during exercise, stimulating ventilation.",
      "ai": true,
      "kind": "mcq"
     }
    ]
   },
   {
-   "id": "2027-01-01-3",
-   "title": "Blood Grouping and Blood Typing — Notes: case showdown",
+   "id": "2027-01-02-3",
+   "title": "Lung Pathology — Must-Know — Notes: case showdown",
    "game": "case",
-   "topic": "Blood Grouping and Blood Typing — Notes",
+   "topic": "Lung Pathology — Must-Know — Notes",
    "year": 3,
    "blurb": "Case Showdown for Year 3 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A 28‑year‑old woman requires an emergency caesarean section. Her blood sample shows forward grouping as A positive, but reverse grouping shows weak agglutination with B cells. Which step should be taken next?",
+     "q": "A 62‑year‑old man with a 45‑pack‑year smoking history presents with a 3‑month history of progressive dyspnea and a non‑productive cough. Chest X‑ray shows a 3 cm peripheral mass in the right upper lobe with pleural retraction. Which is the most likely diagnosis?",
      "options": [
-      "Proceed with transfusion of O‑negative blood",
-      "Repeat the reverse grouping using pooled B cells",
-      "Perform an adsorption test to rule out a cold auto‑antibody",
-      "Accept the forward grouping and ignore the reverse result"
+      "Squamous cell carcinoma",
+      "Adenocarcinoma",
+      "Small cell carcinoma",
+      "Pulmonary hamartoma"
      ],
-     "correct": 2,
-     "explanation": "A cold auto‑antibody can cause weak reverse grouping reactions and should be investigated before transfusion.",
+     "correct": 1,
+     "explanation": "Peripheral lung masses in smokers are most commonly adenocarcinoma.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 45‑year‑old man with chronic liver disease is being typed for a planned liver transplant. His forward grouping is AB, but his serum shows strong agglutination with both A and B cells. What is the most likely explanation?",
+     "q": "A 28‑year‑old woman presents with episodic wheezing, dyspnea, and a dry cough that improve with inhaled bronchodilators. Spirometry shows an FEV1/FVC ratio of 0.68 that normalizes after bronchodilator use. What is the next best step in management?",
      "options": [
-      "He has the Bombay phenotype (hh)",
-      "He has a mixed‑field agglutination due to recent transfusion",
-      "He possesses a strong IgM anti‑A and anti‑B auto‑antibody",
-      "He is a true AB individual with a technical error in reverse typing"
+      "Start inhaled corticosteroids",
+      "Obtain high‑resolution CT of the chest",
+      "Prescribe a short‑acting beta‑agonist as needed",
+      "Refer for bronchial thermoplasty"
+     ],
+     "correct": 2,
+     "explanation": "A short‑acting beta‑agonist is the first‑line reliever for mild intermittent asthma.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 55‑year‑old man with a history of chronic bronchitis presents with fever, increased sputum purulence, and dyspnea. Chest auscultation reveals diffuse crackles and a new right lower zone consolidation. Which organism is most likely responsible?",
+     "options": [
+      "Streptococcus pneumoniae",
+      "Pseudomonas aeruginosa",
+      "Mycoplasma pneumoniae",
+      "Legionella pneumophila"
      ],
      "correct": 0,
-     "explanation": "The Bombay phenotype lacks H antigen, causing strong reactions with A and B cells despite forward AB typing.",
+     "explanation": "Streptococcus pneumoniae is the most common cause of acute exacerbation pneumonia in COPD.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 60‑year‑old female undergoing orthopedic surgery has a pre‑operative blood sample that shows forward grouping O negative, but her serum reacts strongly with O cells. What is the most appropriate next step?",
+     "q": "A 70‑year‑old ex‑smoker undergoes a low‑dose CT scan for lung cancer screening, which reveals a 6 mm solid nodule in the left lower lobe with smooth borders. What is the appropriate next step?",
      "options": [
-      "Give O‑negative packed red cells immediately",
-      "Perform an antibody screen to detect unexpected antibodies",
-      "Repeat the forward grouping using a different anti‑D reagent",
-      "Ignore the reaction as it is likely a clerical error"
-     ],
-     "correct": 1,
-     "explanation": "A strong reaction with O cells suggests the presence of an unexpected antibody that must be identified before transfusion.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 32‑year‑old trauma patient requires massive transfusion. His initial blood grouping shows forward type B positive, but his serum does not react with any test cells. Which blood component is safest to give first?",
-     "options": [
-      "Group‑specific B‑positive packed red cells",
-      "Group‑specific O‑negative packed red cells",
-      "Group‑specific O‑positive packed red cells",
-      "Group‑specific AB‑positive plasma"
-     ],
-     "correct": 1,
-     "explanation": "In massive transfusion, O‑negative red cells are safest when the antibody screen is pending.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 55‑year‑old man with a history of multiple transfusions shows forward grouping as A positive, but his serum reacts with A cells. Which phenomenon best explains this finding?",
-     "options": [
-      "A weak sub‑group of A (A2)",
-      "A cold auto‑antibody causing pan‑reactivity",
-      "A mixed‑field reaction from recent transfusion",
-      "A technical error in the reverse typing procedure"
+      "Immediate surgical resection",
+      "PET‑CT scan",
+      "Repeat low‑dose CT in 12 months",
+      "Bronchoscopy with biopsy"
      ],
      "correct": 2,
-     "explanation": "Recent transfusion can cause mixed‑field agglutination, leading to unexpected reactions with the patient's own cells.",
+     "explanation": "Small (<8 mm) solid nodules with low risk features are best managed with interval CT surveillance.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 22‑year‑old female donor is being screened for blood donation. Her forward grouping is O negative, but her serum shows strong agglutination with A, B, and O cells. What is the most likely blood group?",
+     "q": "A 45‑year‑old man presents with progressive dyspnea, non‑productive cough, and digital clubbing. High‑resolution CT shows diffuse subpleural reticulation with honeycombing predominantly in the lower lobes. Which diagnosis is most likely?",
      "options": [
-      "Bombay Rh‑negative (hh, Rh‑)",
-      "True O negative with a cold auto‑antibody",
-      "Group O with a technical error in reverse typing",
-      "Group AB with a weak anti‑A and anti‑B"
+      "Usual interstitial pneumonia (IPF)",
+      "Sarcoidosis",
+      "Silicosis",
+      "Hypersensitivity pneumonitis"
      ],
      "correct": 0,
-     "explanation": "The Bombay phenotype lacks H antigen, causing agglutination with all common red cells despite being O typed.",
+     "explanation": "Usual interstitial pneumonia (idiopathic pulmonary fibrosis) shows basal honeycombing and subpleural reticulation.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "During pre‑operative testing, a patient’s forward grouping is B positive, but his serum reacts with B cells and also shows a weak reaction with A cells. Which test should be performed next?",
+     "q": "A 30‑year‑old woman presents with a 2‑week history of low‑grade fever, night sweats, and a non‑productive cough. Chest X‑ray shows bilateral hilar lymphadenopathy. Which test will most likely confirm the diagnosis?",
      "options": [
-      "Direct antiglobulin test (DAT)",
-      "Enzyme‑treated cell panel for sub‑group identification",
-      "Adsorption‑elution study to remove auto‑antibodies",
-      "Repeat forward grouping with a different anti‑B reagent"
-     ],
-     "correct": 2,
-     "explanation": "An adsorption‑elution study helps differentiate auto‑antibodies from allo‑antibodies causing unexpected reactions.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 70‑year‑old man scheduled for coronary artery bypass grafting has forward grouping AB positive, but his serum shows strong agglutination with all test cells, including O cells. What is the most appropriate management?",
-     "options": [
-      "Transfuse AB‑positive packed red cells",
-      "Perform an antibody screen and identify any clinically significant antibodies before transfusion",
-      "Give O‑negative packed red cells as emergency release",
-      "Cancel the surgery until blood grouping can be repeated"
+      "Serum ACE level",
+      "Bronchoalveolar lavage with CD4/CD8 ratio",
+      "Sputum culture for Mycobacterium tuberculosis",
+      "Pulmonary function test showing restrictive pattern"
      ],
      "correct": 1,
-     "explanation": "A strong pan‑reactivity suggests the presence of clinically significant antibodies that must be identified prior to transfusion.",
+     "explanation": "An elevated CD4/CD8 ratio in BAL fluid is characteristic of sarcoidosis.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 68‑year‑old man with a long history of asbestos exposure presents with progressive dyspnea and a dry cough. Chest X‑ray shows pleural plaques and a unilateral pleural effusion. Cytology of the effusion reveals malignant cells. What is the most likely diagnosis?",
+     "options": [
+      "Malignant mesothelioma",
+      "Bronchioloalveolar carcinoma",
+      "Pulmonary embolism",
+      "Tuberculous pleuritis"
+     ],
+     "correct": 0,
+     "explanation": "Asbestos exposure with pleural plaques and malignant pleural effusion is classic for mesothelioma.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 22‑year‑old college student presents with sudden onset pleuritic chest pain and dyspnea after a long flight. D‑dimer is elevated. Which investigation is the most appropriate next step?",
+     "options": [
+      "Ventilation‑perfusion (V/Q) scan",
+      "Chest X‑ray",
+      "CT pulmonary angiography",
+      "Echocardiography"
+     ],
+     "correct": 2,
+     "explanation": "CT pulmonary angiography is the gold standard for diagnosing pulmonary embolism in this setting.",
      "ai": true,
      "kind": "case"
     }
    ]
   },
   {
-   "id": "2027-01-01-4",
-   "title": "Mount Kenya University MBChB Year 4 CAT 1 — 2022 (Paper 2): case showdown",
+   "id": "2027-01-02-4",
+   "title": "Valvular heart disease: case showdown",
    "game": "case",
-   "topic": "Mount Kenya University MBChB Year 4 CAT 1 — 2022 (Paper 2)",
+   "topic": "Valvular heart disease",
    "year": 4,
    "blurb": "Case Showdown for Year 4 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A 68‑year‑old man presents with sudden onset of severe, tearing chest pain radiating to the back, blood pressure 190/110 mmHg in the right arm and 140/90 mmHg in the left arm. He is diaphoretic and has a new diastolic murmur. What is the most likely diagnosis?",
+     "q": "A 68‑year‑old man presents with progressive dyspnoea on exertion, orthopnoea and a loud, harsh systolic murmur best heard at the right upper sternal border radiating to the carotids. What is the most likely diagnosis?",
      "options": [
-      "Acute myocardial infarction",
-      "Aortic dissection (Stanford type A)",
-      "Pulmonary embolism",
-      "Pericarditis"
-     ],
-     "correct": 1,
-     "explanation": "The asymmetrical blood pressures, tearing pain, and diastolic murmur suggest an acute Stanford type A aortic dissection.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 45‑year‑old woman with a 2‑week history of progressive dyspnea, dry cough, and low‑grade fever has bilateral basal crackles and a non‑productive cough. Chest X‑ray shows diffuse interstitial infiltrates. Which is the next best step in management?",
-     "options": [
-      "Start empirical broad‑spectrum antibiotics",
-      "Obtain high‑resolution CT of the chest",
-      "Prescribe inhaled bronchodilators",
-      "Order serum antineutrophil cytoplasmic antibodies (ANCA)"
-     ],
-     "correct": 1,
-     "explanation": "High‑resolution CT is the imaging modality of choice to characterize interstitial lung disease.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 72‑year‑old man with known hypertension presents with sudden unilateral weakness, facial droop, and slurred speech lasting 20 minutes, now resolved. His NIHSS score is 0. What is the most appropriate next step?",
-     "options": [
-      "Administer intravenous tissue plasminogen activator (tPA)",
-      "Begin aspirin 325 mg orally",
-      "Arrange urgent carotid duplex ultrasound",
-      "Observe and discharge home"
-     ],
-     "correct": 2,
-     "explanation": "In a transient ischemic attack, urgent carotid imaging is needed to assess for high‑grade stenosis.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 30‑year‑old man presents with fever, sore throat, and a diffuse maculopapular rash. Laboratory tests reveal a white blood cell count of 2,000/µL with neutropenia. Which diagnosis is most likely?",
-     "options": [
-      "Streptococcal pharyngitis",
-      "Infectious mononucleosis",
-      "Acute HIV infection",
-      "Measles"
-     ],
-     "correct": 2,
-     "explanation": "Acute HIV infection often presents with fever, pharyngitis, rash, and transient neutropenia.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 55‑year‑old woman with type 2 diabetes reports polyuria, polydipsia, and a fasting glucose of 210 mg/dL. Physical exam shows dry mucous membranes and a blood pressure of 150/95 mmHg. Which medication should be added next?",
-     "options": [
-      "Metformin",
-      "Insulin glargine",
-      "Lisinopril",
-      "Acarbose"
-     ],
-     "correct": 2,
-     "explanation": "In a hypertensive diabetic patient, an ACE inhibitor like lisinopril provides renal protection and blood pressure control.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 62‑year‑old man with a 40‑pack‑year smoking history presents with a chronic cough and weight loss. Sputum cytology shows malignant cells. Staging CT reveals a 3‑cm peripheral mass in the right upper lobe without nodal involvement. What is the best definitive treatment?",
-     "options": [
-      "Surgical lobectomy",
-      "Concurrent chemoradiotherapy",
-      "Bronchoscopic laser therapy",
-      "Palliative care"
+      "Aortic stenosis",
+      "Mitral regurgitation",
+      "Pulmonary hypertension",
+      "Tricuspid regurgitation"
      ],
      "correct": 0,
-     "explanation": "A solitary peripheral NSCLC without nodal disease is best managed with surgical resection (lobectomy).",
+     "explanation": "The described murmur and symptoms are classic for severe aortic stenosis.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 24‑year‑old woman presents with episodic palpitations, sweating, and headaches. Blood pressure is 180/110 mmHg, and plasma metanephrines are markedly elevated. Which is the next best step?",
+     "q": "A 55‑year‑old woman with a history of rheumatic fever develops fatigue, ankle swelling and a blowing holosystolic murmur heard best at the apex radiating to the axilla. Which valve is primarily affected?",
      "options": [
-      "Start propranolol and schedule adrenalectomy",
-      "Begin high‑dose corticosteroids",
-      "Refer for renal artery angioplasty",
-      "Initiate thiazide diuretic therapy"
+      "Mitral valve",
+      "Aortic valve",
+      "Pulmonary valve",
+      "Tricuspid valve"
      ],
      "correct": 0,
-     "explanation": "Alpha‑blockade (e.g., phenoxybenzamine) followed by beta‑blockade and surgical removal is the treatment of pheochromocytoma.",
+     "explanation": "A holosystolic murmur radiating to the axilla indicates mitral regurgitation, often rheumatic in origin.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 70‑year‑old man with chronic kidney disease stage 4 presents with fatigue, pallor, and a hemoglobin of 8.5 g/dL. Iron studies show low ferritin and low transferrin saturation. What is the most appropriate next step?",
+     "q": "A 72‑year‑old man with known severe aortic stenosis is now asymptomatic but echocardiography shows a mean gradient of 45 mmHg and a valve area of 0.7 cm². What is the next best step in management?",
      "options": [
-      "Oral ferrous sulfate supplementation",
-      "Intravenous iron sucrose",
-      "Erythropoietin‑stimulating agent alone",
-      "Blood transfusion"
+      "Schedule elective aortic valve replacement",
+      "Start high‑dose diuretics",
+      "Begin beta‑blocker therapy",
+      "Observe and repeat echo in 12 months"
      ],
-     "correct": 1,
-     "explanation": "Intravenous iron is preferred in CKD patients due to poor oral absorption and the need for rapid repletion.",
+     "correct": 0,
+     "explanation": "Severe, asymptomatic aortic stenosis with high gradient warrants timely valve replacement.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 60‑year‑old woman presents with exertional dyspnoea, a mid‑diastolic rumbling murmur at the apex and an opening snap. Which condition best explains these findings?",
+     "options": [
+      "Mitral stenosis",
+      "Aortic regurgitation",
+      "Pulmonary stenosis",
+      "Tricuspid stenosis"
+     ],
+     "correct": 0,
+     "explanation": "An opening snap and diastolic rumble at the apex are characteristic of mitral stenosis.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 45‑year‑old man with a history of intravenous drug use presents with fever, a new holosystolic murmur at the left lower sternal border and septic pulmonary emboli on CT. Which valve is most likely involved?",
+     "options": [
+      "Tricuspid valve",
+      "Mitral valve",
+      "Aortic valve",
+      "Pulmonary valve"
+     ],
+     "correct": 0,
+     "explanation": "In IV drug users, right‑sided endocarditis typically affects the tricuspid valve.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 70‑year‑old woman with chronic hypertension develops a late‑systolic crescendo‑decrescendo murmur best heard at the left upper sternal border that increases with squatting. What is the most likely diagnosis?",
+     "options": [
+      "Aortic sclerosis",
+      "Aortic stenosis",
+      "Hypertrophic obstructive cardiomyopathy",
+      "Pulmonary flow murmur"
+     ],
+     "correct": 2,
+     "explanation": "A murmur that intensifies with squatting and is late‑systolic suggests hypertrophic obstructive cardiomyopathy.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 58‑year‑old man with a bicuspid aortic valve is found to have a diastolic decrescendo murmur best heard along the left sternal border. Which valve lesion does this represent?",
+     "options": [
+      "Aortic regurgitation",
+      "Mitral regurgitation",
+      "Pulmonary regurgitation",
+      "Tricuspid regurgitation"
+     ],
+     "correct": 0,
+     "explanation": "A diastolic decrescendo murmur at the left sternal border is typical of aortic regurgitation.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 65‑year‑old patient with severe mitral regurgitation is being evaluated for surgery. Which echocardiographic finding would most strongly indicate the need for mitral valve repair or replacement?",
+     "options": [
+      "Left ventricular end‑diastolic dimension > 65 mm",
+      "Mild left atrial enlargement",
+      "Normal pulmonary artery pressure",
+      "Ejection fraction > 60 %"
+     ],
+     "correct": 0,
+     "explanation": "A markedly dilated left ventricle (LVEDD > 65 mm) signals advanced disease and surgical indication.",
      "ai": true,
      "kind": "case"
     }
    ]
   },
   {
-   "id": "2027-01-01-5",
-   "title": "Ophthalmology: Clinical Revision Guide: drug duel",
+   "id": "2027-01-02-5",
+   "title": "Dental Health: drug duel",
    "game": "drug",
-   "topic": "Ophthalmology: Clinical Revision Guide",
+   "topic": "Dental Health",
    "year": 5,
    "blurb": "Drug Duel for Year 5 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which class of drugs is primarily used to reduce intra‑ocular pressure by decreasing aqueous humor production in open‑angle glaucoma?",
+     "q": "Which class of antibiotics is most commonly prescribed for acute odontogenic infections due to its activity against anaerobic oral flora?",
      "options": [
-      "Beta‑adrenergic antagonists",
-      "Carbonic anhydrase inhibitors",
-      "Prostaglandin analogues",
-      "Alpha‑2 adrenergic agonists"
+      "Macrolides",
+      "Penicillins with beta-lactamase inhibitor",
+      "Fluoroquinolones",
+      "Tetracyclines"
      ],
      "correct": 1,
-     "explanation": "Carbonic anhydrase inhibitors lower intra‑ocular pressure by inhibiting aqueous humor secretion.",
+     "explanation": "Amoxicillin-clavulanate (a penicillin with beta‑lactamase inhibitor) provides broad coverage of aerobic and anaerobic oral bacteria.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "What is the main mechanism of action of prostaglandin analogues such as latanoprost in the treatment of glaucoma?",
+     "q": "What is the primary mechanism of action of chlorhexidine mouthwash in preventing dental plaque formation?",
      "options": [
-      "Increase trabecular outflow",
-      "Decrease ciliary body blood flow",
-      "Increase uveoscleral outflow",
-      "Block adrenergic receptors in the iris"
-     ],
-     "correct": 2,
-     "explanation": "Prostaglandin analogues increase uveoscleral outflow, reducing intra‑ocular pressure.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which adverse effect is most characteristic of topical corticosteroid eye drops?",
-     "options": [
-      "Corneal epithelial toxicity",
-      "Increased intra‑ocular pressure",
-      "Systemic hypertension",
-      "Retinal detachment"
+      "Inhibition of bacterial DNA gyrase",
+      "Disruption of bacterial cell membrane integrity",
+      "Blocking of glucosyltransferase enzymes",
+      "Chelation of calcium ions in plaque matrix"
      ],
      "correct": 1,
-     "explanation": "Topical ocular steroids can cause steroid‑induced ocular hypertension.",
+     "explanation": "Chlorhexidine is a cationic bisbiguanide that binds to bacterial membranes, causing leakage of intracellular contents.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Timolol, a non‑selective beta‑blocker, is contraindicated in which of the following patients?",
+     "q": "Which adverse effect is most closely associated with long‑term systemic use of tetracycline antibiotics in children?",
      "options": [
-      "A patient with well‑controlled asthma",
-      "A patient with hypertension",
-      "A patient with diabetes mellitus type 2",
-      "A patient with open‑angle glaucoma"
+      "Nephrotoxicity",
+      "Permanent discoloration of developing teeth",
+      "Hepatotoxicity",
+      "Peripheral neuropathy"
      ],
-     "correct": 0,
-     "explanation": "Non‑selective beta‑blockers can precipitate bronchospasm in asthmatic patients.",
+     "correct": 1,
+     "explanation": "Tetracyclines bind to calcium in developing dentin, leading to yellow‑brown discoloration of permanent teeth.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which drug is a cholinergic agonist used to treat acute angle‑closure glaucoma by opening the trabecular meshwork?",
+     "q": "For management of postoperative dental pain, which drug class provides analgesia by inhibiting cyclooxygenase and also reduces inflammation?",
      "options": [
-      "Pilocarpine",
-      "Brimonidine",
-      "Dorzolamide",
-      "Travoprost"
-     ],
-     "correct": 0,
-     "explanation": "Pilocarpine stimulates muscarinic receptors, causing miosis and opening of the trabecular meshwork.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "What is the primary therapeutic use of oral acetazolamide in ophthalmology?",
-     "options": [
-      "Management of bacterial conjunctivitis",
-      "Prevention of postoperative endophthalmitis",
-      "Acute reduction of intra‑ocular pressure in angle‑closure glaucoma",
-      "Treatment of age‑related macular degeneration"
+      "Opioids",
+      "Selective COX‑2 inhibitors",
+      "Non‑steroidal anti‑inflammatory drugs (NSAIDs)",
+      "Local anesthetic agents"
      ],
      "correct": 2,
-     "explanation": "Acetazolamide, a systemic carbonic anhydrase inhibitor, rapidly lowers intra‑ocular pressure in acute angle‑closure attacks.",
+     "explanation": "NSAIDs inhibit COX enzymes, decreasing prostaglandin synthesis, thereby providing analgesic and anti‑inflammatory effects.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which of the following is a common ocular side effect of systemic tetracycline antibiotics?",
+     "q": "Which of the following is a characteristic adverse effect of systemic fluoroquinolones that dentists should be aware of when prescribing for oral infections?",
      "options": [
-      "Photophobia",
-      "Corneal ulceration",
-      "Pseudotumor cerebri",
-      "Dry eye syndrome"
-     ],
-     "correct": 2,
-     "explanation": "Systemic tetracyclines can cause intracranial hypertension (pseudotumor cerebri) presenting with visual disturbances.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Brimonidine, an alpha‑2 adrenergic agonist, can cause which characteristic ocular adverse effect?",
-     "options": [
-      "Conjunctival hyperemia",
-      "Corneal edema",
-      "Mydriasis",
-      "Retinal toxicity"
+      "Tendon rupture, especially of the Achilles tendon",
+      "Severe gingival hyperplasia",
+      "Hypersalivation",
+      "Increased risk of dental caries"
      ],
      "correct": 0,
-     "explanation": "Brimonidine frequently causes mild conjunctival hyperemia as a local side effect.",
+     "explanation": "Fluoroquinolones carry a risk of tendinopathy and tendon rupture, a concern for patients with limited mobility.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "What is the mechanism by which topical fluoride preparations reduce dental caries?",
+     "options": [
+      "Inhibition of bacterial protein synthesis",
+      "Formation of fluorapatite that is more resistant to acid demineralisation",
+      "Stimulation of salivary flow",
+      "Blocking of dentinal tubules"
+     ],
+     "correct": 1,
+     "explanation": "Fluoride ions replace hydroxyl groups in hydroxyapatite to form fluorapatite, which is less soluble in acidic conditions.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which drug is the drug of choice for treating oral candidiasis (thrush) in immunocompromised patients?",
+     "options": [
+      "Clotrimazole lozenges",
+      "Nystatin oral suspension",
+      "Fluconazole tablets",
+      "Miconazole gel"
+     ],
+     "correct": 2,
+     "explanation": "Fluconazole, an oral azole antifungal, achieves systemic concentrations effective against Candida species in immunocompromised hosts.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "A patient develops a metallic taste and dysgeusia after starting a medication for bone health. Which drug class is most likely responsible?",
+     "options": [
+      "Bisphosphonates",
+      "Calcium channel blockers",
+      "Anticholinergic agents",
+      "Beta‑blockers"
+     ],
+     "correct": 0,
+     "explanation": "Bisphosphonates, used for osteoporosis and metastatic bone disease, commonly cause dysgeusia and a metallic taste.",
      "ai": true,
      "kind": "drug"
     }
    ]
   },
   {
-   "id": "2027-01-01-6",
-   "title": "Oncology and Palliative Care: Clinical Revision Guide: drug duel",
+   "id": "2027-01-02-6",
+   "title": "Reproductive Health: drug duel",
    "game": "drug",
-   "topic": "Oncology and Palliative Care: Clinical Revision Guide",
+   "topic": "Reproductive Health",
    "year": 6,
    "blurb": "Drug Duel for Year 6 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which class of drug does temozolomide belong to?",
+     "q": "Which of the following drug classes is considered the first-line oral therapy for ovulation induction in women with polycystic ovary syndrome (PCOS)?",
      "options": [
-      "Alkylating agent",
-      "Antimetabolite",
-      "Tyrosine kinase inhibitor",
-      "Monoclonal antibody"
+      "Selective estrogen receptor modulators (SERMs)",
+      "Aromatase inhibitors",
+      "Gonadotropin‑releasing hormone (GnRH) agonists",
+      "Insulin sensitizers"
      ],
-     "correct": 0,
-     "explanation": "Temozolomide is an oral alkylating agent used primarily for glioblastoma.",
+     "correct": 1,
+     "explanation": "Current international guidelines recommend aromatase inhibitors (e.g., letrozole) as the preferred first‑line oral agent for ovulation induction in PCOS, superseding clomiphene citrate.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "What is the primary mechanism of action of bisphosphonates such as zoledronic acid in cancer patients?",
+     "q": "What is the primary mechanism of action of mifepristone when used for medical termination of early pregnancy?",
      "options": [
-      "Inhibition of osteoclast-mediated bone resorption",
-      "Stimulation of osteoblast activity",
-      "Blocking VEGF receptors",
-      "Inducing DNA cross‑linking in tumor cells"
+      "Inhibition of progesterone receptors",
+      "Stimulation of uterine prostaglandin synthesis",
+      "Blockade of oxytocin receptors",
+      "Antagonism of estrogen receptors"
      ],
      "correct": 0,
-     "explanation": "Bisphosphonates bind to hydroxyapatite and inhibit osteoclasts, reducing skeletal-related events.",
+     "explanation": "Mifepristone acts as a progesterone receptor antagonist, leading to decidual breakdown.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which adverse effect is most characteristic of high‑dose methotrexate therapy in oncology?",
+     "q": "Which adverse effect is most characteristic of combined oral contraceptive pills (COCPs) containing ethinyl estradiol and a progestin?",
      "options": [
-      "Mucositis and myelosuppression",
-      "Peripheral neuropathy",
-      "Cardiotoxicity",
-      "Pulmonary fibrosis"
+      "Hyperkalemia",
+      "Increased risk of venous thromboembolism",
+      "Hypoglycemia",
+      "Peripheral neuropathy"
      ],
-     "correct": 0,
-     "explanation": "Methotrexate commonly causes mucosal ulceration and bone‑marrow suppression, especially at high doses.",
+     "correct": 1,
+     "explanation": "COCPs increase the risk of venous thromboembolism due to estrogen‑induced changes in coagulation.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "For which indication is the opioid drug buprenorphine most appropriate in palliative care?",
+     "q": "A 28‑year‑old woman with a history of recurrent miscarriage is found to have antiphospholipid antibody syndrome. Which drug is most appropriate for secondary prophylaxis during pregnancy?",
      "options": [
-      "Management of moderate to severe cancer pain with a ceiling effect on respiratory depression",
-      "Treatment of neuropathic pain only",
-      "First‑line therapy for breakthrough pain",
-      "Prevention of opioid‑induced constipation"
+      "Low‑dose aspirin alone",
+      "Warfarin",
+      "Low‑molecular‑weight heparin (LMWH) plus low‑dose aspirin",
+      "Clopidogrel"
      ],
-     "correct": 0,
-     "explanation": "Buprenorphine is a partial μ‑opioid agonist providing analgesia with a lower risk of respiratory depression.",
+     "correct": 2,
+     "explanation": "LMWH combined with low‑dose aspirin is the recommended regimen for antiphospholipid syndrome in pregnancy.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which drug class does pembrolizumab belong to?",
+     "q": "Which of the following is a characteristic adverse effect of the GnRH antagonist cetrorelix when used for controlled ovarian stimulation?",
      "options": [
-      "PD‑1 checkpoint inhibitor monoclonal antibody",
-      "CTLA‑4 inhibitor",
-      "mTOR inhibitor",
-      "VEGF receptor tyrosine kinase inhibitor"
+      "Ovarian hyperstimulation syndrome (OHSS)",
+      "Hot flashes and vasomotor symptoms",
+      "Severe hepatic toxicity",
+      "Permanent infertility"
      ],
-     "correct": 0,
-     "explanation": "Pembrolizumab is a monoclonal antibody that blocks the PD‑1 receptor, enhancing anti‑tumour immunity.",
+     "correct": 1,
+     "explanation": "GnRH antagonists can cause transient vasomotor symptoms such as hot flashes due to rapid estrogen decline.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "What is the main pharmacological reason for prescribing dexamethasone in patients with raised intracranial pressure due to brain tumours?",
+     "q": "In the management of premature ovarian insufficiency, which hormone replacement regimen best mimics the natural menstrual cycle?",
      "options": [
-      "Reduction of vasogenic oedema by stabilising the blood‑brain barrier",
-      "Direct cytotoxic effect on tumour cells",
-      "Inhibition of cerebrospinal fluid production",
-      "Enhancement of cerebral blood flow"
+      "Continuous combined estrogen‑progestogen therapy",
+      "Cyclic estrogen therapy followed by progestogen for 10‑12 days",
+      "Transdermal testosterone alone",
+      "High‑dose oral progesterone alone"
      ],
-     "correct": 0,
-     "explanation": "Dexamethasone decreases vasogenic oedema by tightening capillary endothelial tight junctions.",
+     "correct": 1,
+     "explanation": "Cyclic estrogen with a progestogen add‑back for 10‑12 days reproduces a monthly withdrawal bleed similar to a natural cycle.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which of the following is a characteristic adverse effect of the anti‑emetic drug ondansetron?",
+     "q": "Which drug is the drug of choice for the treatment of severe hyperemesis gravidarum refractory to conventional anti‑emetics?",
      "options": [
-      "QT interval prolongation",
-      "Severe constipation",
-      "Hypoglycaemia",
-      "Nephrotoxicity"
+      "Metoclopramide",
+      "Ondansetron",
+      "Dopamine antagonist (e.g., promethazine)",
+      "Intravenous vitamin B6 (pyridoxine) alone"
      ],
-     "correct": 0,
-     "explanation": "Ondansetron can prolong the QT interval, especially when combined with other QT‑prolonging agents.",
+     "correct": 1,
+     "explanation": "Ondansetron, a 5‑HT3 receptor antagonist, is the most effective anti‑emetic for refractory hyperemesis gravidarum.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "In palliative care, which drug is the first‑line treatment for dyspnoea caused by cancer‑related pleural effusion?",
+     "q": "A 35‑year‑old woman with a history of estrogen‑dependent breast cancer requires contraception. Which method is contraindicated?",
      "options": [
-      "Low‑dose oral morphine",
-      "Furosemide",
-      "Theophylline",
-      "Nebulised ipratropium"
+      "Copper intrauterine device (IUD)",
+      "Progestogen‑only implant",
+      "Combined oral contraceptive pill",
+      "Levonorgestrel emergency contraception"
      ],
-     "correct": 0,
-     "explanation": "Low‑dose oral morphine is recommended to relieve cancer‑related dyspnoea by reducing the perception of breathlessness.",
+     "correct": 2,
+     "explanation": "Combined estrogen‑containing contraceptives are contraindicated in estrogen‑dependent breast cancer due to potential tumor stimulation.",
      "ai": true,
      "kind": "drug"
     }
